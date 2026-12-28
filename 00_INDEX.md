@@ -24,6 +24,7 @@ tags: [index, tableau-de-bord]
 - [[Ce_qui_est_non_prouve]]
 - [[Tests_empiriques_de_Dieu]] : ce qui a déjà été tenté
 - [[Plan_d_action]] : ce que nous pouvons faire
+- [[Dossier_Dieu_Bilan]] : arguments pour et contre Dieu, règles et bilan
 
 ## 02 Domaines où l'IA peut mesurer
 - [[Datation_et_Paleographie_IA]]
@@ -40,6 +41,7 @@ tags: [index, tableau-de-bord]
 - [[Defi_Reduction_Simple]]
 - [[Conjectures_et_Hypotheses]]
 - [[Lean4_Squelette]]
+- [[Preuve_de_la_Trinite_AFP]]
 
 ## Sources
 - [[04_Sources_et_References]]

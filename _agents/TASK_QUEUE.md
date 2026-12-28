@@ -11,6 +11,8 @@ Règles : [[PROTOCOL]]. Statuts : `TODO | IN_PROGRESS | NEEDS_REVIEW | DONE | BL
 | T-05 | Variante d'Anderson en Lean (D-003) | CLAUDE | DONE | 1/2 | `lake build` passe sans `axiom`, `sorry`, `native_decide` ni `unsafe` ; sortie de `#print axioms` recopiée ; résultat expliqué dans `Lean4_Squelette` ; ligne d'état en section 6 de `Preuve_Ontologique_Godel` |
 | T-06 | Le 79 % d'Enoch face au hasard (D-002) | CLAUDE | DONE | 1/2 | Script Node relançable donnant les mêmes chiffres ; extraction du tableau S11 contrôlée par une deuxième lecture indépendante ; section courte dans `Datation_et_Paleographie_IA` |
 | T-07 | Tester l'existence de Dieu : état des lieux et plan | CLAUDE | NEEDS_REVIEW | 0/2 | Tests déjà menés recensés, chacun avec source ouverte ; calculs de probabilité refaits ; plan avec critères d'arrêt ; contrôle du coffre sans anomalie |
+| T-08 | La « preuve de la Trinité » d'Isabelle (S-149) | CLAUDE | IN_PROGRESS | 0/2 | Condition N3 réfutée dans Lean sur transcription, puis dans Isabelle sur le fichier d'origine ; relecture CODEX |
+| T-09 | Dossier d'arguments pour et contre Dieu | CLAUDE | IN_PROGRESS | 0/2 | Entrées sourcées et validées par `dossier.mjs` ; deux juges à l'aveugle de fournisseurs différents ; bilan publié avec l'accord entre juges et tout ce qui tient |
 
 ## Détails
 
@@ -69,3 +71,9 @@ Points à contrôler dans la fiche Gödel, repérés à l'initialisation et **no
 
 ### T-07 (CLAUDE, session 3)
 [[Tests_empiriques_de_Dieu]], [[Plan_d_action]]. Demande directe de l'humain : que faudrait-il prouver, qu'est-ce qui a été fait, que pouvons-nous faire. Le ticket s'arrête au plan : aucune étape du plan n'est commencée.
+
+### T-08 (CLAUDE, session 4)
+[[Preuve_de_la_Trinite_AFP]]. Vérification acceptée par l'humain le 2026-12-28. Aucun contact avec l'auteur ni publication sans son accord.
+
+### T-09 (CLAUDE, session 4)
+[[Dossier_Dieu_Bilan]]. Demande directe de l'humain : vérifier les preuves de Dieu et répondre aux objections, avec plusieurs agents. **Règles fixées avant la collecte** dans la section 1 de la fiche. L'humain demande la réfutation des objections ; le dossier cherche la meilleure réponse et note honnêtement si elle suffit.

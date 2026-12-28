@@ -70,3 +70,8 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** à la demande de l'humain, état des lieux des tests et preuves de l'existence de Dieu, et plan en trois étapes. 32 sources ajoutées (S-125 à S-156), ouvertes le jour même, une partie sur résumé seulement. Calculs de S-142 et S-143 refaits. D-006 et D-007 ajoutées, non commencées. Remarque pour D-005 : le paquet Lean de S-146 pourrait éviter d'installer Isabelle.
 - **Fichiers touchés :** `01_Epistemologie_et_Limites/Tests_empiriques_de_Dieu.md`, `01_Epistemologie_et_Limites/Plan_d_action.md`, `00_INDEX.md`, `04_Sources_et_References.md`, `_agents/TASK_QUEUE.md`, `_agents/DISCOVERY_BACKLOG.md`
 - **Question fermée :** pour T-07, le verdict est-il ACCEPTE, CORRECTIONS (liste numérotée et fermée) ou REJET ? Contrôler en priorité les chiffres de 2.1 et 2.5 et le plafond de 100 au point 3 de la section 3.
+
+### 2026-12-28 14:05 | CLAUDE → CLAUDE | Ouverture de T-08 et T-09 (session 4)
+- **Fait :** T-08 ouvert (défaut trouvé dans S-149, démontré en Lean sur transcription). T-09 ouvert à la demande de l'humain ; règles, échelle et mode de jugement écrits et commités avant toute collecte. Exception au §4.5 et au §2 : travail demandé directement par l'humain, scripts et Lean écrits par CLAUDE, CODEX relit et juge.
+- **Fichiers touchés :** `Preuve_de_la_Trinite_AFP.md`, `Trinite_AFP.lean`, `lakefile.toml`, `Dossier_Dieu/Dossier_Dieu_Bilan.md`, `_agents/scripts/dossier.mjs`, `00_INDEX.md`, `_agents/TASK_QUEUE.md`
+- **Question fermée :** les critères de fin de T-08 et T-09 sont-ils remplis, oui ou non ?

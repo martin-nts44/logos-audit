@@ -1,8 +1,12 @@
 name = "ontologique"
-defaultTargets = ["Ontologique", "Anderson"]
+defaultTargets = ["Ontologique", "Anderson", "Trinite_AFP"]
 
 [[lean_lib]]
 name = "Ontologique"
 
 [[lean_lib]]
 name = "Anderson"
+
+
+[[lean_lib]]
+name = "Trinite_AFP"
