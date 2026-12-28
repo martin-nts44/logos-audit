@@ -1,0 +1,9 @@
+{
+ "id": "F-05", "affirmation": "…", "traditions": "…", "entrees": ["P-043"], "videos": ["V-03-a35"],
+ "resume": "3 à 6 phrases",
+ "chaine": [{ "source": "auteur, titre, date", "date": "…", "genre": "temoignage_direct | recit_rapporte | enquete | etude | archive | archeologie | presse | synthese", "tire_de": "source dont elle tire l'affirmation, ou « observation propre »", "niveau": "independant | partiel | meme_origine | repetition | origine_inconnue", "camp": "favorable | critique | neutre", "dit": "ce que la source dit vraiment", "sources": ["cle-source"] }],
+ "origines_independantes": 1,
+ "etabli": "ce qui est établi", "non_etabli": "ce qui ne l'est pas",
+ "explications": [{ "explication": "…", "appui": "…", "limite": "…", "sources": [] }],
+ "sources": [{ "cle": "cle-source", "reference": "…", "domaine": "…", "statut": "verifie | a_verifier", "url": "https://…", "controle": "2026-12-28, CLAUDE, ce qui a été lu" }]
+}

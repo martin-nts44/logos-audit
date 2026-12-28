@@ -4,6 +4,8 @@
  *
  *   node _agents/scripts/corpus/corpus.mjs texte <C-xx>      contrôle une fiche de texte
  *   node _agents/scripts/corpus/corpus.mjs video <V-xx>      contrôle une fiche de vidéo
+ *   node _agents/scripts/corpus/corpus.mjs traduction <groupe>   contrôle un groupe de passages traduits (T-11)
+ *   node _agents/scripts/corpus/corpus.mjs affirmation <F-xx>    contrôle une affirmation remontée à ses origines
  *   node _agents/scripts/corpus/corpus.mjs verifier          contrôle toutes les fiches présentes
  *   node _agents/scripts/corpus/corpus.mjs empreintes        recalcule les SHA-256 des fichiers présents dans data/raw
  *   node _agents/scripts/corpus/corpus.mjs fiches            écrit Corpus_Textes.md et Corpus_Videos.md
@@ -131,6 +133,67 @@ export function verifierVideo(id) {
   return e;
 }
 
+const GROUPES = { hebreu: [1, 18], grec: [19, 35], arabe: [36, 48], sanskrit: [49, 60], avestique: [61, 64], pali: [65, 74], sumerien: [75, 80], henoch: [81, 90] };
+const presents = dossier => existsSync(resolve(racine, dossier)) ? readdirSync(resolve(racine, dossier)).filter(f => f.endsWith('.json')).map(f => f.replace('.json', '')).sort() : [];
+
+export function verifierTraduction(groupe) {
+  const f = lireJson(resolve(racine, 'data/traductions', groupe + '.json'));
+  const e = [];
+  const [debut, fin] = GROUPES[groupe] ?? [];
+  if (!debut) return ['groupe inconnu ' + groupe];
+  if (!plein(f.traducteur)) e.push('traducteur manquant');
+  const { citer, finir } = sources(f, e);
+  const vus = new Set((f.passages ?? []).map(p => p.id));
+  for (let n = debut; n <= fin; n++) if (!vus.has('L-' + String(n).padStart(3, '0'))) e.push('L-' + String(n).padStart(3, '0') + ' manquant');
+  if (vus.size !== f.passages?.length || vus.size !== fin - debut + 1) e.push('nombre de passages inattendu');
+  for (const p of f.passages ?? []) {
+    const exiger = (o, cles, ou) => { for (const k of cles) if (!plein(o?.[k])) e.push(`${p.id} : champ vide ${ou}${k}`); };
+    exiger(p, ['reference', 'tradition', 'langue', 'raison_confiance', 'effet'], '');
+    if (!['traduit', 'partiel', 'absent'].includes(p.statut)) e.push(p.id + ' : statut invalide');
+    for (const x of p.entrees ?? []) if (!entrees.has(x)) e.push(`${p.id} : entrée inconnue ${x}`);
+    citer(p.sources, p.id);
+    for (const v of p.variantes ?? []) { exiger(v, ['temoin', 'lecture', 'effet'], 'variantes.'); citer(v.sources, p.id); }
+    if (p.statut === 'absent') continue;
+    exiger(p, ['texte', 'translitteration', 'litterale', 'lisible'], '');
+    exiger(p.temoin, ['nom', 'date', 'methode_date', 'acces', 'lu', 'restitue'], 'temoin.');
+    exiger(p.edition, ['nom', 'difference'], 'edition.');
+    exiger(p.comparaison, ['traduction', 'note'], 'comparaison.');
+    if (!['manuscrit', 'temoin_complet', 'edition'].includes(p.temoin?.type)) e.push(p.id + ' : temoin.type invalide');
+    if (!['accord', 'nuance', 'divergence'].includes(p.comparaison?.constat)) e.push(p.id + ' : comparaison.constat invalide');
+    if (!['elevee', 'moyenne', 'faible'].includes(p.confiance)) e.push(p.id + ' : confiance invalide');
+    if (!p.sources?.length) e.push(p.id + ' : sans source');
+    if (!p.mots?.length) e.push(p.id + ' : mot à mot manquant');
+    for (const m of p.mots ?? []) exiger(m, ['forme', 'base', 'analyse', 'sens'], 'mots.');
+    for (const c of p.choix ?? []) exiger(c, ['mot', 'sens_possibles', 'retenu', 'raison'], 'choix.');
+  }
+  finir();
+  return e;
+}
+
+const NIVEAUX = ['independant', 'partiel', 'meme_origine', 'repetition', 'origine_inconnue'];
+export function verifierAffirmation(id) {
+  const f = lireJson(resolve(racine, 'data/affirmations', id + '.json'));
+  const e = [];
+  if (f.id !== id) e.push('id différent du nom de fichier');
+  for (const k of ['affirmation', 'traditions', 'resume', 'etabli', 'non_etabli']) if (!plein(f[k])) e.push('champ vide ' + k);
+  for (const x of f.entrees ?? []) if (!entrees.has(x)) e.push('entrée inconnue ' + x);
+  const { citer, finir } = sources(f, e);
+  if (!f.chaine?.length) e.push('chaîne vide');
+  for (const c of f.chaine ?? []) {
+    for (const k of ['source', 'date', 'tire_de', 'dit']) if (!plein(c[k])) e.push('chaîne, champ vide ' + k);
+    if (!NIVEAUX.includes(c.niveau)) e.push('niveau invalide ' + c.niveau);
+    if (!['temoignage_direct', 'recit_rapporte', 'enquete', 'etude', 'archive', 'archeologie', 'presse', 'synthese'].includes(c.genre)) e.push('genre invalide ' + c.genre);
+    if (!['favorable', 'critique', 'neutre'].includes(c.camp)) e.push('camp invalide ' + c.camp);
+    if (!c.sources?.length) e.push('chaîne sans source : ' + c.source);
+    citer(c.sources, 'chaîne');
+  }
+  if (f.origines_independantes !== (f.chaine ?? []).filter(c => c.niveau === 'independant').length) e.push('origines_independantes ne correspond pas à la chaîne');
+  if (!f.explications?.length) e.push('explications manquantes');
+  for (const x of f.explications ?? []) { for (const k of ['explication', 'appui', 'limite']) if (!plein(x[k])) e.push('explication, champ vide ' + k); citer(x.sources, 'explication'); }
+  finir();
+  return e;
+}
+
 const STATUTS = ['present', 'meilleure_version', 'nouveau', 'doute'];
 const tri = () => lireJson(resolve(racine, 'data/tri.json'));
 
@@ -237,11 +300,15 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   let erreurs;
   if (cmd === 'texte') erreurs = verifierTexte(id);
   else if (cmd === 'video') erreurs = verifierVideo(id);
+  else if (cmd === 'traduction') erreurs = verifierTraduction(id);
+  else if (cmd === 'affirmation') erreurs = verifierAffirmation(id);
   else if (cmd === 'empreintes') erreurs = empreintes();
   else if (cmd === 'fiches') erreurs = fiches();
   else if (cmd === 'verifier') {
     erreurs = [...lister('texte').flatMap(x => verifierTexte(x).map(m => x + ' ' + m)),
-      ...lister('video').flatMap(x => verifierVideo(x).map(m => x + ' ' + m)), ...verifierTri()];
+      ...lister('video').flatMap(x => verifierVideo(x).map(m => x + ' ' + m)), ...verifierTri(),
+      ...presents('data/traductions').flatMap(x => verifierTraduction(x).map(m => x + ' : ' + m)),
+      ...presents('data/affirmations').flatMap(x => verifierAffirmation(x).map(m => x + ' ' + m))];
     console.log(`${lister('texte').length} textes, ${lister('video').length} vidéos`);
   } else { console.error('commande inconnue'); process.exit(1); }
   for (const x of erreurs) console.log(x);
