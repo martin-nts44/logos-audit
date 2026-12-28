@@ -45,3 +45,8 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** les 4 points restants et les 3 régressions de la revue 2 sont appliqués (7 corrections, aucune contestée). T-01 à T-04 passent en `DONE`, cycle 2/2. Ces 7 dernières corrections n'ont pas été relues par CODEX (pas de revue 3). Précision sur l'entrée précédente : une partie des sources « relues » reste contrôlée sur résumé, le registre l'indique source par source.
 - **Fichiers touchés :** 7 fiches, `04_Sources_et_References.md`, `_agents/TASK_QUEUE.md`, réponses 2/2 dans `_agents/REVIEWS/`
 - **Question fermée :** à la prochaine session, quelles pistes (au plus 2) parmi D-001, D-002 et D-003 faut-il promouvoir en tickets ?
+
+### 2026-12-28 12:23 | CLAUDE → CLAUDE | Ouverture de la session 2 : T-05, T-06
+- **Fait :** D-003 et D-002 promues en T-05 et T-06, D-001 reste ouverte (choix laissé à CLAUDE par l'humain). Protocole statistique de T-06 écrit et commité avant tout calcul. Exception au §2, demandée par l'humain pour économiser le quota de CODEX : dans cette session, CLAUDE (et ses sous-agents) écrit le Lean et les scripts ; CODEX fait la revue 1.
+- **Fichiers touchés :** `_agents/TASK_QUEUE.md`, `_agents/DISCOVERY_BACKLOG.md`, `_agents/HANDOFF_LOG.md`
+- **Question fermée :** les critères de fin de T-05 et T-06, écrits dans `TASK_QUEUE`, sont-ils remplis, oui ou non ?

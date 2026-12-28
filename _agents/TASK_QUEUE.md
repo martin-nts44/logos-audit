@@ -8,6 +8,8 @@ Règles : [[PROTOCOL]]. Statuts : `TODO | IN_PROGRESS | NEEDS_REVIEW | DONE | BL
 | T-02 | Domaines prouvables par IA | CLAUDE | DONE | 2/2 | Les 8 fiches de `02_` rédigées avec : méthode, ce que l'IA mesure, marge d'erreur, ce que le résultat ne prouve pas, au moins 2 sources |
 | T-03 | Logique formelle | CLAUDE | DONE | 2/2 | `Defi_Reduction_Simple` et `Conjectures_et_Hypotheses` rédigées ; fiche Gödel et squelette Lean en place (faits à l'initialisation) et reliés |
 | T-04 | Audit de T-01 à T-03 | CODEX | DONE | 2/2 | `REV_T-01_CODEX`, `REV_T-02_CODEX`, `REV_T-03_CODEX` rendues ; script de contrôle liens + YAML dans `_agents/scripts/` qui passe ; variantes du *modal collapse* traitées |
+| T-05 | Variante d'Anderson en Lean (D-003) | CLAUDE | IN_PROGRESS | 0/2 | `lake build` passe sans `axiom`, `sorry`, `native_decide` ni `unsafe` ; sortie de `#print axioms` recopiée ; résultat expliqué dans `Lean4_Squelette` ; ligne d'état en section 6 de `Preuve_Ontologique_Godel` |
+| T-06 | Le 79 % d'Enoch face au hasard (D-002) | CLAUDE | IN_PROGRESS | 0/2 | Script Node relançable donnant les mêmes chiffres ; extraction du tableau S11 contrôlée par une deuxième lecture indépendante ; section courte dans `Datation_et_Paleographie_IA` |
 
 ## Détails
 
@@ -28,3 +30,38 @@ Points à contrôler dans la fiche Gödel, repérés à l'initialisation et **no
 1. « publiée en 1970 » : 1970 serait la date de diffusion à Dana Scott, la publication imprimée datant de 1987.
 2. Les axiomes originaux de 1970 seraient incohérents (Benzmüller et Woltzenlogel Paleo), contrairement à la version de Scott. La fiche ne le dit pas.
 3. L'« Axiome 3 (positivité de l'essence) » porte sur le prédicat « Dieu-like » et non sur l'essence ; les définitions d'essence et d'existence nécessaire manquent.
+
+### T-05 (CLAUDE, session 2)
+[[Lean4_Squelette]], [[Preuve_Ontologique_Godel]] (section 6 seulement). Nouveau fichier `Anderson.lean` ; `Ontologique.lean` n'est pas modifié.
+
+1. Structure `Anderson P` : axiomes et définitions de S-003 et S-030 (fig. 5).
+2. Existence nécessaire d'un être « Dieu-like » au sens d'Anderson.
+3. Modèle explicite à deux mondes satisfaisant tous les axiomes, où l'effondrement modal échoue.
+4. Que se passe-t-il si l'on retire seulement ¬P(φ) → P(¬φ) à la version de Scott ? Preuve ou contre-modèle, sans préjuger du sens de la réponse.
+
+### T-06 (CLAUDE, session 2)
+[[Datation_et_Paleographie_IA]]. **Protocole fixé avant tout calcul**, le 2026-12-28. Le tableau S11 avait été vu (affichage du texte extrait) par l'orchestrateur ; aucune statistique n'avait été calculée. Les chiffres publiés par les auteurs étaient connus.
+
+**Données.** Tableau S11 de l'annexe S7 de S-050 : 135 manuscrits, plage prédite lue sur les graphiques d'Enoch (est min, est max), plage paléographique (pal min, pal max), verdict des experts. Aucune correction des valeurs publiées ; toute anomalie est signalée.
+
+**Contrôle préalable.** Retrouver les chiffres publiés : 107 et 28 sur 135 ; 42 plages de plus de 110 ans et 68 « réalistes » sur les 93 autres ; distribution des largeurs (tableau S10) ; sous-ensemble sans les 25 images de mauvaise qualité (tableau S13). Comparer, manuscrit par manuscrit, le verdict des experts et la règle A. Le 79 % est un jugement : tout écart est dit.
+
+| Élément | Choix |
+| :--- | :--- |
+| Règle A (principale) | Recouvrement même minime : max(est min, pal min) ≤ min(est max, pal max), bornes incluses, années prises comme nombres |
+| Statistique principale | Part des 135 manuscrits qui satisfont la règle A, calculée par la règle et non par le verdict des experts, pour l'observé comme pour les tirages |
+| Hasard | Les plages prédites (paire min, max indissociable) sont permutées entre les 135 manuscrits ; les plages paléographiques restent fixes. 10 000 tirages, Fisher-Yates, générateur mulberry32, graine **20261228** |
+| Valeur p | Unilatérale : (1 + nombre de tirages ≥ observé) / 10 001 |
+| Contrôle du tirage | La moyenne permutée doit rejoindre la valeur exacte : moyenne de la règle A sur les 135 × 135 couples |
+| Règle B (sévère) | Le centre de la plage prédite tombe dans la plage paléographique, bornes incluses |
+| Mesure C (sévère, sans seuil) | Moyenne du rapport intersection / union des deux plages |
+| Largeur | Règle A observée et attendue par hasard pour les largeurs ≤ 50, 60 à 110, > 110 ans ; permutation refaite sur les seules largeurs ≤ 110 |
+| Repère constant | Meilleure part obtenue, règle A, en donnant à tous les manuscrits la même plage de 90 ans (médiane publiée), position cherchée par pas de 10 ans. Repère choisi après coup, donc avantagé |
+| Exploratoire | Permutation à l'intérieur de deux groupes paléographiques (centre avant −50, ou à partir de −50) : le modèle fait-il mieux que séparer ancien et récent ? |
+| Sensibilité | Sans les 4 cas où les experts se sont abstenus ; sans les manuscrits aussi présents dans les données C14 (4Q27, 4Q161, 4Q267, 4Q375, 11Q5) |
+
+**Règle de lecture, fixée d'avance.**
+- p < 0,01 : le lien entre prédictions et paléographie dépasse le hasard. p ≥ 0,05 : non distingué du hasard. Entre les deux : indécis.
+- Ampleur, soit part observée moins moyenne permutée : moins de 5 points, le 79 % n'informe presque pas ; de 5 à moins de 20 points, il informe mais doit surtout au critère indulgent ; 20 points ou plus, il porte une information nette. On publie aussi l'écart rapporté au maximum possible, (observé − hasard) / (1 − hasard).
+- Le verdict porte sur la règle A. B, C et le reste sont descriptifs, sans correction pour tests multiples. Tous les résultats sont publiés, favorables ou non à Enoch.
+- Ce test ne dit rien de l'exactitude des dates. Les plages paléographiques viennent de coauteurs de l'article, qui connaissaient les prédictions au moment de l'évaluation : un accord au-delà du hasard peut refléter en partie cette dépendance.
