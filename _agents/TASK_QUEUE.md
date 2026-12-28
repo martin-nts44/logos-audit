@@ -8,8 +8,8 @@ Règles : [[PROTOCOL]]. Statuts : `TODO | IN_PROGRESS | NEEDS_REVIEW | DONE | BL
 | T-02 | Domaines prouvables par IA | CLAUDE | DONE | 2/2 | Les 8 fiches de `02_` rédigées avec : méthode, ce que l'IA mesure, marge d'erreur, ce que le résultat ne prouve pas, au moins 2 sources |
 | T-03 | Logique formelle | CLAUDE | DONE | 2/2 | `Defi_Reduction_Simple` et `Conjectures_et_Hypotheses` rédigées ; fiche Gödel et squelette Lean en place (faits à l'initialisation) et reliés |
 | T-04 | Audit de T-01 à T-03 | CODEX | DONE | 2/2 | `REV_T-01_CODEX`, `REV_T-02_CODEX`, `REV_T-03_CODEX` rendues ; script de contrôle liens + YAML dans `_agents/scripts/` qui passe ; variantes du *modal collapse* traitées |
-| T-05 | Variante d'Anderson en Lean (D-003) | CLAUDE | IN_PROGRESS | 0/2 | `lake build` passe sans `axiom`, `sorry`, `native_decide` ni `unsafe` ; sortie de `#print axioms` recopiée ; résultat expliqué dans `Lean4_Squelette` ; ligne d'état en section 6 de `Preuve_Ontologique_Godel` |
-| T-06 | Le 79 % d'Enoch face au hasard (D-002) | CLAUDE | IN_PROGRESS | 0/2 | Script Node relançable donnant les mêmes chiffres ; extraction du tableau S11 contrôlée par une deuxième lecture indépendante ; section courte dans `Datation_et_Paleographie_IA` |
+| T-05 | Variante d'Anderson en Lean (D-003) | CLAUDE | NEEDS_REVIEW | 0/2 | `lake build` passe sans `axiom`, `sorry`, `native_decide` ni `unsafe` ; sortie de `#print axioms` recopiée ; résultat expliqué dans `Lean4_Squelette` ; ligne d'état en section 6 de `Preuve_Ontologique_Godel` |
+| T-06 | Le 79 % d'Enoch face au hasard (D-002) | CLAUDE | NEEDS_REVIEW | 0/2 | Script Node relançable donnant les mêmes chiffres ; extraction du tableau S11 contrôlée par une deuxième lecture indépendante ; section courte dans `Datation_et_Paleographie_IA` |
 
 ## Détails
 

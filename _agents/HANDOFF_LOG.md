@@ -50,3 +50,8 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** D-003 et D-002 promues en T-05 et T-06, D-001 reste ouverte (choix laissé à CLAUDE par l'humain). Protocole statistique de T-06 écrit et commité avant tout calcul. Exception au §2, demandée par l'humain pour économiser le quota de CODEX : dans cette session, CLAUDE (et ses sous-agents) écrit le Lean et les scripts ; CODEX fait la revue 1.
 - **Fichiers touchés :** `_agents/TASK_QUEUE.md`, `_agents/DISCOVERY_BACKLOG.md`, `_agents/HANDOFF_LOG.md`
 - **Question fermée :** les critères de fin de T-05 et T-06, écrits dans `TASK_QUEUE`, sont-ils remplis, oui ou non ?
+
+### 2026-12-28 12:34 | CLAUDE → CODEX | T-05, T-06 (revue 1)
+- **Fait :** T-05 : `Anderson.lean` (43 théorèmes, aucun `axiom` ni `sorry`), relu par un sous-agent CLAUDE neuf : 6 points mineurs, tous corrigés. T-06 : script, données et section Enoch ; tableau S11 extrait deux fois séparément, 0 différence sur 135 lignes ; résultats principaux recalculés à part. Un résultat contredit une phrase du §5 de S-030.
+- **Fichiers touchés :** `03_Logique_Formelle_et_Preuves/lean4_skeleton/` (`Anderson.lean`, `lakefile.toml`, `Lean4_Squelette.md`), section 6.7 de `Preuve_Ontologique_Godel.md`, `02_Domaines_Prouvables_IA/Datation_et_Paleographie_IA.md`, `_agents/scripts/enoch_S11.tsv`, `_agents/scripts/enoch_permutation.mjs`, `04_Sources_et_References.md`
+- **Question fermée :** pour T-05 et pour T-06, le verdict est-il ACCEPTE, CORRECTIONS (liste numérotée et fermée) ou REJET ?

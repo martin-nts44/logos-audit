@@ -225,12 +225,14 @@ theorem Scott.sans_1b (h : Scott P) : ScottSans1b P where
   a4 := h.a4
   a5 := h.a5
 
+/-- « Être x dans le monde u » est une essence de x en u. -/
+theorem essence_isolante (x : E) (u : W) : Essence (fun y t => y = x ∧ t = u) x u :=
+  ⟨⟨rfl, rfl⟩, fun _ hx _ _ ⟨ey, et⟩ => ey ▸ et ▸ hx⟩
+
 /-- Il y a au plus un monde. La propriété qui isole un couple suffit. -/
 theorem sans_1b_monde_unique (h : ScottSans1b P) (v w : W) : v = w := by
   obtain ⟨u, x, ne⟩ := instance_possible h.a1a h.a2 (h.a5 w)
-  have ess : Essence (fun y t => y = x ∧ t = u) x u :=
-    ⟨⟨rfl, rfl⟩, fun _ hx _ _ ⟨ey, et⟩ => ey ▸ et ▸ hx⟩
-  have unique : ∀ t, t = u := fun t => let ⟨_, _, e⟩ := ne _ ess t; e
+  have unique : ∀ t, t = u := fun t => let ⟨_, _, e⟩ := ne _ (essence_isolante x u) t; e
   exact (unique v).trans (unique w).symm
 
 /-- Sans (1b), le théorème de Scott subsiste dans ce plongement. -/
@@ -263,6 +265,31 @@ theorem sans_1b_strictement_plus_faible :
     exact h1b (fun y _ => y = true) () (fun tous => nomatch tous false) true rfl
   · intro t2
     exact nomatch (t2 true () (dieu true ())).2 (fun y _ => y = true) rfl () false (dieu _ _)
+
+/-- Mélange d'Anderson (note 14) avec les définitions de Scott, sans (1b) :
+    seul le témoin de l'existence nécessaire doit exister dans le monde considéré. -/
+structure ScottMixteSans1b (Existe : E → W → Prop) (P : Positivite W E) : Prop where
+  a1a : ∀ φ, Valide (fun w => P (Non φ) w → ¬ P φ w)
+  a2 : ∀ φ ψ, Valide (fun w => P φ w → (∀ v x, φ x v → ψ x v) → P ψ w)
+  a3 : Valide (P (Dieu P))
+  a5 : Valide (P (fun x w => ∀ φ, Essence φ x w → ∀ v, ∃ y, Existe y v ∧ φ y v))
+
+theorem mixte_sans_1b_monde_unique (h : ScottMixteSans1b Existe P) (v w : W) : v = w := by
+  obtain ⟨u, x, ne⟩ := instance_possible h.a1a h.a2 (h.a5 w)
+  have unique : ∀ t, t = u := fun t => let ⟨_, _, _, e⟩ := ne _ (essence_isolante x u) t; e
+  exact (unique v).trans (unique w).symm
+
+theorem mixte_sans_1b_dieu_necessaire (h : ScottMixteSans1b Existe P) :
+    Valide (Box (fun v => ∃ x, Existe x v ∧ Dieu P x v)) := by
+  intro w v
+  obtain ⟨u, x, gx⟩ := instance_possible h.a1a h.a2 (h.a3 w)
+  obtain rfl := mixte_sans_1b_monde_unique h u v
+  obtain ⟨y, ey, e, _⟩ := gx _ (h.a5 u) _ (essence_isolante x u) u
+  exact ⟨x, e ▸ ey, gx⟩
+
+theorem mixte_sans_1b_effondrement (h : ScottMixteSans1b Existe P) (p : W → Prop) :
+    Valide (fun w => p w → Box p w) :=
+  fun w hw v => mixte_sans_1b_monde_unique h w v ▸ hw
 
 /-! ### Même question dans le cadre de S-030 : accès symétrique (KB),
     quantificateurs actualistes, figure 3 privée de A1b -/
@@ -324,6 +351,19 @@ theorem kb_sans_1b_effondrement (h : ScottKBSans1b R Existe P) (p : W → Prop) 
     ∀ w, p w → ∀ v, R w v → p v :=
   fun _ hw _ r => kb_sans_1b_acces_trivial h r ▸ hw
 
+/-- Ces hypothèses ne sont pas contradictoires : un modèle où (1b) est faux. -/
+theorem kb_sans_1b_satisfiable : ∃ Q : Positivite Unit Bool,
+    ScottKBSans1b (fun _ _ => True) (fun _ _ => True) Q ∧ ¬ Axiome1b Q := by
+  refine ⟨fun φ _ => ∀ y, φ y (), ?_, fun h1b =>
+    h1b (fun y _ => y = true) () (fun tous => nomatch tous false) true rfl⟩
+  constructor
+  · exact fun _ _ r => r
+  · exact fun _ _ non oui => non true (oui true)
+  · exact fun _ _ _ pos imp y => imp () trivial y trivial (pos y)
+  · exact fun _ _ _ pos eq y => (eq () trivial y).mpr fun ψ z => pos ψ z y
+  · exact fun _ _ pos _ _ => pos
+  · exact fun _ y _ ess _ _ => ⟨y, trivial, ess.1⟩
+
 end CadreS030
 
 /-! ## 7. Scott sans (1b), domaine de propriétés restreint -/
@@ -368,6 +408,17 @@ theorem restreint_1b_dieu_necessaire (h : ScottRSans1b D P)
   have pos : P ψ u := Classical.byContradiction fun non =>
     gx _ (h.non ψ dψ) (h1b ψ dψ u non) hx
   exact gy ψ dψ (h.a4 ψ dψ u pos t)
+
+/-- Il suffit que `D` contienne les propriétés qui isolent un couple :
+    il y a alors au plus un monde, même sans (1b). -/
+theorem isolantes_suffisent (h : ScottRSans1b D P)
+    (iso : ∀ (x : E) (u : W), D (fun y t => y = x ∧ t = u)) (v w : W) : v = w := by
+  obtain ⟨u, x, ne⟩ : ∃ u x, ExistenceR D x u := Classical.byContradiction fun vide =>
+    h.a1a _ h.existence w (h.a2 _ _ h.existence (h.non _ h.existence) w (h.a5 w)
+      fun v x hx _ => vide ⟨v, x, hx⟩) (h.a5 w)
+  have unique : ∀ t, t = u := fun t =>
+    let ⟨_, _, e⟩ := ne _ (iso x u) ⟨⟨rfl, rfl⟩, fun _ _ hx _ _ ⟨a, b⟩ => a ▸ b ▸ hx⟩ t; e
+  exact (unique v).trans (unique w).symm
 
 /-- Mondes : suites de booléens. `φ` ne regarde que les `N` premiers termes.
     Le domaine `Fini` réunit ces propriétés ; aucune n'isole un monde. -/
@@ -512,8 +563,7 @@ theorem sens_transporter {c : Nat → Bool} (hc : c 0 = false) (A : Formule) :
     exact fun ρ _ _ => ⟨fun h => surj fun v x r => (ih ρ x v).mp (h v x ((repere x v).mp r)),
       fun h v x r => (ih ρ x v).mpr (h _ x ((repere x v).mpr r))⟩
 
-/-- Toute propriété définissable avec des paramètres du domaine est dans le
-    domaine. Les paramètres d'une formule sont en nombre fini, d'où un `N` commun. -/
+/-- Cas où tous les paramètres ne regardent que les `N` premiers termes. -/
 theorem fini_comprehension (A : Formule) (ρ : Nat → Propriete (Nat → Bool) Unit)
     (hρ : ∃ N, ∀ n, DependDe N (ρ n)) : Fini (A.sens ρ) := by
   obtain ⟨N, dep⟩ := hρ
@@ -529,6 +579,56 @@ theorem fini_comprehension (A : Formule) (ρ : Nat → Propriete (Nat → Bool) 
   have sym := sens_transporter (hc 0 (Nat.succ_pos N)) A ρ x f
   rwa [fixe, image] at sym
 
+/-- Au-delà de cette borne, les rangs de l'environnement ne servent pas. -/
+def Formule.borne : Formule → Nat
+  | .possede n => n + 1
+  | .non A => A.borne
+  | .et A B => A.borne + B.borne
+  | .nec A => A.borne
+  | .toutIndividu A => A.borne
+  | .toutePropriete A => A.borne
+  | .positive A => A.borne
+
+theorem sens_local (A : Formule) : ∀ ρ ρ', (∀ n, n < A.borne → ρ n = ρ' n) → A.sens ρ = A.sens ρ' := by
+  induction A with
+  | possede n => exact fun _ _ h => h n (Nat.lt_succ_self n)
+  | non A ih => intro ρ ρ' h; simp only [Formule.sens]; rw [ih ρ ρ' h]
+  | et A B a b =>
+    intro ρ ρ' h; simp only [Formule.sens]
+    rw [a ρ ρ' fun n hn => h n (Nat.lt_of_lt_of_le hn (Nat.le_add_right _ _)),
+        b ρ ρ' fun n hn => h n (Nat.lt_of_lt_of_le hn (Nat.le_add_left _ _))]
+  | nec A ih => intro ρ ρ' h; simp only [Formule.sens]; rw [ih ρ ρ' h]
+  | toutIndividu A ih => intro ρ ρ' h; simp only [Formule.sens]; rw [ih ρ ρ' h]
+  | positive A ih => intro ρ ρ' h; simp only [Formule.sens]; rw [ih ρ ρ' h]
+  | toutePropriete A ih =>
+    intro ρ ρ' h
+    have : ∀ φ, A.sens (ajouter φ ρ) = A.sens (ajouter φ ρ') := fun φ => ih _ _ fun n hn => by
+      cases n with
+      | zero => rfl
+      | succ n => exact h n (Nat.lt_of_succ_lt hn)
+    simp only [Formule.sens, this]
+
+theorem borne_commune (ρ : Nat → Propriete (Nat → Bool) Unit) (h : ∀ n, Fini (ρ n)) :
+    ∀ k, ∃ N, ∀ n, n < k → DependDe N (ρ n)
+  | 0 => ⟨0, fun _ hn => absurd hn (Nat.not_lt_zero _)⟩
+  | k + 1 => by
+    obtain ⟨N, hN⟩ := borne_commune ρ h k
+    obtain ⟨M, hM⟩ := h k
+    refine ⟨N + M, fun n hn x f g e => ?_⟩
+    rcases Nat.lt_succ_iff_lt_or_eq.mp hn with l | rfl
+    · exact hN n l x f g fun m hm => e m (Nat.lt_of_lt_of_le hm (Nat.le_add_right _ _))
+    · exact hM x f g fun m hm => e m (Nat.lt_of_lt_of_le hm (Nat.le_add_left _ _))
+
+/-- Compréhension : une formule à paramètres quelconques du domaine définit une
+    propriété du domaine. -/
+theorem comprehension_complete (A : Formule) (ρ : Nat → Propriete (Nat → Bool) Unit)
+    (h : ∀ n, Fini (ρ n)) : Fini (A.sens ρ) := by
+  obtain ⟨N, hN⟩ := borne_commune ρ h A.borne
+  rw [sens_local A ρ (fun n => if n < A.borne then ρ n else fun _ _ => True) fun n hn => by simp [hn]]
+  refine fini_comprehension A _ ⟨N, fun n => ?_⟩
+  by_cases hn : n < A.borne
+  · simpa [hn] using hN n hn
+  · simp only [hn, ite_false]; exact fun _ _ _ _ => Iff.rfl
 end Restreint
 
 #print axioms instance_possible
@@ -547,16 +647,22 @@ end Restreint
 #print axioms anderson_1b_effondrement
 #print axioms anderson_var_1b_effondrement
 #print axioms Scott.sans_1b
+#print axioms essence_isolante
 #print axioms sans_1b_monde_unique
 #print axioms sans_1b_dieu_necessaire
 #print axioms sans_1b_effondrement
 #print axioms sans_1b_strictement_plus_faible
+#print axioms mixte_sans_1b_monde_unique
+#print axioms mixte_sans_1b_dieu_necessaire
+#print axioms mixte_sans_1b_effondrement
 #print axioms kb_dieu_positive
 #print axioms kb_instance_possible
 #print axioms kb_sans_1b_acces_trivial
 #print axioms kb_sans_1b_dieu_necessaire
 #print axioms kb_sans_1b_effondrement
+#print axioms kb_sans_1b_satisfiable
 #print axioms restreint_1b_dieu_necessaire
+#print axioms isolantes_suffisent
 #print axioms repere_fini
 #print axioms fini_sans_essence
 #print axioms dieu_repere
@@ -565,5 +671,8 @@ end Restreint
 #print axioms transporter_fini
 #print axioms sens_transporter
 #print axioms fini_comprehension
+#print axioms sens_local
+#print axioms borne_commune
+#print axioms comprehension_complete
 
 end LogosAudit

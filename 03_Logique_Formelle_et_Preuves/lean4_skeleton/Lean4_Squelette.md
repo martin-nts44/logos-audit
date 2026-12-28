@@ -100,10 +100,15 @@ Dans cette section, (1a) est P(¬φ) → ¬P(φ) et (1b) est ¬P(φ) → P(¬φ)
 | `sans_1b_dieu_necessaire` | Scott sans (1b) : □∃x G(x) | `ScottSans1b` `a1a`, `a2`, `a3`, `a5` |
 | `sans_1b_effondrement` | Scott sans (1b) : p → □p | `ScottSans1b` `a1a`, `a2`, `a5` |
 | `sans_1b_strictement_plus_faible` | Un modèle de Scott sans (1b) où (1b) est faux et où G n'est pas une essence | aucune, modèle explicite |
-| `kb_sans_1b_dieu_necessaire`, `kb_sans_1b_effondrement` | Mêmes résultats avec la figure 3 de S-030 privée de A1b | `ScottKBSans1b`, sans `a4` |
+| `mixte_sans_1b_dieu_necessaire` | Même théorème, quantificateurs mixtes d'Anderson (note 14), témoin existant | `ScottMixteSans1b` `a1a`, `a2`, `a3`, `a5` |
+| `mixte_sans_1b_effondrement` | Même effondrement, quantificateurs mixtes | `ScottMixteSans1b` `a1a`, `a2`, `a5` |
+| `kb_sans_1b_dieu_necessaire` | Même théorème, figure 3 de S-030 privée de A1b | `ScottKBSans1b` `sym`, `a1a`, `a2`, `a3`, `a5` |
+| `kb_sans_1b_effondrement` | Même effondrement, même cadre | `ScottKBSans1b` `sym`, `a1a`, `a2`, `a5` |
+| `kb_sans_1b_satisfiable` | Ces hypothèses ont un modèle où (1b) est faux | aucune, modèle explicite |
+| `isolantes_suffisent` | Un domaine `D` qui contient les propriétés isolantes n'admet qu'un monde, sans (1b) | `ScottRSans1b` et la condition sur `D` |
 | `restreint_1b_dieu_necessaire` | Propriétés limitées à un domaine `D`, avec (1b) : □∃x G(x) | `ScottRSans1b` et (1b) sur `D` |
 | `restreint_sans_1b_contre_modele` | Il existe un `D` où, sans (1b), le théorème et l'effondrement sont faux | aucune, modèle explicite |
-| `fini_comprehension` | Ce `D` contient toute propriété définissable dans le langage `Formule` | aucune |
+| `comprehension_complete` | Ce `D` contient toute propriété définissable dans le langage `Formule` | paramètres pris dans `D` |
 
 ### Retirer seulement (1b) à la version de Scott
 
@@ -111,19 +116,19 @@ Dans cette section, (1a) est P(¬φ) → ¬P(φ) et (1b) est ¬P(φ) → P(¬φ)
 
 - **Raison.** NE est positive, donc possédée par un `x` dans un monde `u`. La propriété « être `x` et être dans `u` » est une essence de `x` en `u`. Elle doit être instanciée dans tout monde. Il n'y a donc qu'un monde. Le possible, le vrai et le nécessaire y coïncident.
 - **Ce que l'on perd.** Le théorème 2 de Scott (G est une essence) devient faux dans certains modèles. La preuve habituelle est bloquée, pas la conclusion.
-- **De quoi cela dépend.** Il faut que les quantificateurs parcourent toutes les fonctions `E → W → Prop`, dont celle qui isole un couple. L'accès universel n'est pas indispensable : la symétrie suffit (`kb_sans_1b_effondrement`).
+- **De quoi cela dépend.** Il suffit que le domaine de propriétés contienne celles qui isolent un couple (individu, monde) (`isolantes_suffisent`). C'est le cas s'il contient toutes les fonctions `E → W → Prop`. L'accès universel n'est pas indispensable : la symétrie suffit (`kb_sans_1b_effondrement`).
 
 **Avec un domaine de propriétés restreint, les deux peuvent tomber.** [PROUVÉ] Dans `restreint_sans_1b_contre_modele`, les mondes sont les suites de booléens. Le domaine réunit les propriétés qui ne regardent qu'un nombre fini de termes. Aucune n'isole un monde, donc aucun individu n'a d'essence, et NE est vraie partout sans rien imposer. Les axiomes de Scott sans (1b) tiennent, mais G n'est pas instanciée dans tous les mondes. Si l'on garde (1b), le théorème revient, pour tout domaine contenant G et NE et clos par négation.
 
-`fini_comprehension` montre que ce domaine n'est pas arbitraire : il est clos par définition de propriétés, avec des paramètres du domaine. C'est la condition de Henkin, pour un langage avec □, les quantificateurs sur individus et propriétés, et le prédicat de positivité. Ce langage ne quantifie pas sur les ensembles de propriétés. Le modèle n'a qu'un individu.
+`comprehension_complete` montre que ce domaine n'est pas arbitraire : il est clos par définition de propriétés, avec des paramètres du domaine. C'est la condition de Henkin, pour un langage avec □, les quantificateurs sur individus et propriétés, et le prédicat de positivité. Ce langage ne quantifie pas sur les ensembles de propriétés. Le modèle n'a qu'un individu.
 
 Conséquence : l'effet de (1b) dépend de la sémantique du second ordre. Avec toutes les propriétés, (1b) n'est pas nécessaire au théorème de Scott. Avec un domaine de Henkin, son retrait peut faire perdre à la fois le théorème et l'effondrement.
 
 ### Confrontation avec les sources
 
 - **S-003, note 9 : confirmée.** Anderson annonce que (1b), ajoutée à ses définitions, rend l'effondrement. C'est `anderson_1b_effondrement`.
-- **S-003, p. 296-297 : pas de contradiction.** Anderson dit que son changement bloque le corollaire 2. Il ne dit pas que retirer (1b) suffit. Sa sémantique (note 14) admet toutes les fonctions des mondes vers les ensembles d'individus. L'argument de la propriété isolante devrait donc s'y appliquer : abandonner (1b) seul n'y éviterait pas l'effondrement. Lean le démontre pour les quantificateurs possibilistes et pour ceux de S-030, pas pour le mélange exact d'Anderson.
-- **S-030, §5 : contredite sur un point.** Les auteurs écrivent que, sans A1b, l'existence nécessaire ne suivrait plus, et que les outils d'Isabelle/HOL peuvent le confirmer (« not shown here »). Avec les définitions des figures 1 et 3 et la logique KB, `kb_sans_1b_dieu_necessaire` démontre le contraire. Le fichier de leur test n'est pas montré : on ignore ce qu'ils ont testé. La preuve n'a pas été rejouée dans Isabelle. Le reste de leur §5 n'est pas en cause.
+- **S-003, p. 296-297 : pas de contradiction.** Anderson dit que son changement bloque le corollaire 2. Il ne dit pas que retirer (1b) suffit. Sa sémantique (note 14) admet toutes les fonctions des mondes vers les ensembles d'individus. L'argument de la propriété isolante s'y applique : avec les définitions de Scott, abandonner (1b) seul n'y évite pas l'effondrement (`mixte_sans_1b_effondrement`).
+- **S-030, §5 : contredite sur un point.** Les auteurs écrivent que, sans A1b, l'existence nécessaire ne suivrait plus, et que les outils d'Isabelle/HOL peuvent le confirmer (« not shown here »). Avec les définitions des figures 1 et 3 et la logique KB, `kb_sans_1b_dieu_necessaire` démontre le contraire. Le fichier de leur test n'est pas montré : on ignore ce qu'ils ont testé. La preuve n'a pas été rejouée dans Isabelle. Les hypothèses employées ont un modèle (`kb_sans_1b_satisfiable`) : le résultat ne tient pas à une contradiction cachée. Leurs résultats sur la variante d'Anderson (fig. 5) ne sont pas en cause. La raison qu'ils donnent aux autres modifications (« therefore ») l'est, dans ce cadre.
 - **S-030, fig. 5 : concordante.** Leur contre-modèle à l'effondrement a deux mondes et un individu, comme `anderson_sans_effondrement`.
 
 ### Le modèle d'Anderson, tel qu'écrit
@@ -158,7 +163,7 @@ Conséquence : l'effet de (1b) dépend de la sémantique du second ordre. Avec t
 
 ### Sortie de `#print axioms`
 
-Dans `lean4_skeleton`, `lake build` termine avec le code 0, sans avertissement. Sortie brute de `lake env lean Anderson.lean` :
+Dans `lean4_skeleton`, `lake build` termine avec le code 0, sans avertissement. Sortie de `lake env lean Anderson.lean`, copiée telle quelle :
 
 ```text
 'LogosAudit.instance_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -177,16 +182,22 @@ Dans `lean4_skeleton`, `lake build` termine avec le code 0, sans avertissement. 
 'LogosAudit.anderson_1b_effondrement' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LogosAudit.anderson_var_1b_effondrement' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LogosAudit.Scott.sans_1b' does not depend on any axioms
+'LogosAudit.essence_isolante' does not depend on any axioms
 'LogosAudit.sans_1b_monde_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LogosAudit.sans_1b_dieu_necessaire' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LogosAudit.sans_1b_effondrement' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LogosAudit.sans_1b_strictement_plus_faible' does not depend on any axioms
+'LogosAudit.mixte_sans_1b_monde_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogosAudit.mixte_sans_1b_dieu_necessaire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogosAudit.mixte_sans_1b_effondrement' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LogosAudit.kb_dieu_positive' does not depend on any axioms
 'LogosAudit.kb_instance_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LogosAudit.kb_sans_1b_acces_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LogosAudit.kb_sans_1b_dieu_necessaire' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LogosAudit.kb_sans_1b_effondrement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogosAudit.kb_sans_1b_satisfiable' does not depend on any axioms
 'LogosAudit.restreint_1b_dieu_necessaire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogosAudit.isolantes_suffisent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LogosAudit.repere_fini' depends on axioms: [propext]
 'LogosAudit.fini_sans_essence' depends on axioms: [propext]
 'LogosAudit.dieu_repere' depends on axioms: [propext, Quot.sound]
@@ -195,6 +206,9 @@ Dans `lean4_skeleton`, `lake build` termine avec le code 0, sans avertissement. 
 'LogosAudit.transporter_fini' depends on axioms: [propext]
 'LogosAudit.sens_transporter' depends on axioms: [propext, Quot.sound]
 'LogosAudit.fini_comprehension' depends on axioms: [propext, Quot.sound]
+'LogosAudit.sens_local' depends on axioms: [propext, Quot.sound]
+'LogosAudit.borne_commune' does not depend on any axioms
+'LogosAudit.comprehension_complete' depends on axioms: [propext, Quot.sound]
 ```
 
 Aucune ligne ne contient `sorryAx`. Les trois axiomes cités sont ceux de la logique classique de Lean. Le modèle `anderson_sans_effondrement` n'en utilise aucun.
