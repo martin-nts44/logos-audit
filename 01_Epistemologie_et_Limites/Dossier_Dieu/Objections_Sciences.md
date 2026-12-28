@@ -16,12 +16,12 @@ tags: [recherche, dieu, dossier, contre]
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
 | O-076 | La science se passe très bien de l'hypothèse Dieu | Affaibli |
-| O-077 | Le Dieu bouche-trou recule à chaque découverte | Tient (provisoire) |
-| O-078 | La physique fait naître l'univers de rien, sans créateur | Affaibli (provisoire) |
-| O-079 | Un univers sans premier instant ne laisse aucune place à un créateur | Affaibli (provisoire) |
+| O-077 | Le Dieu bouche-trou recule à chaque découverte | Tient |
+| O-078 | La physique fait naître l'univers de rien, sans créateur | Affaibli |
+| O-079 | Un univers sans premier instant ne laisse aucune place à un créateur | Affaibli |
 | O-080 | La science n'a pas prouvé que l'univers a commencé | Tient |
-| O-081 | L'énergie totale de l'univers est nulle, il n'a rien coûté | Affaibli (provisoire) |
-| O-082 | Le multivers explique le réglage fin sans régleur | Ouvert (provisoire) |
+| O-081 | L'énergie totale de l'univers est nulle, il n'a rien coûté | Affaibli |
+| O-082 | Le multivers explique le réglage fin sans régleur | Ouvert |
 | O-083 | Un univers immense et presque partout mortel n'est pas fait pour nous | Ouvert |
 | O-084 | L'évolution explique le vivant sans concepteur | Affaibli |
 | O-085 | Des organes mal conçus contredisent un concepteur direct | Tient |
@@ -38,12 +38,12 @@ tags: [recherche, dieu, dossier, contre]
 | O-096 | Genèse 1 contredit la cosmologie | Tient |
 | O-097 | La génétique exclut un couple unique et récent | Tient |
 | O-098 | L'intelligence artificielle montre que l'esprit n'a pas besoin d'âme | Affaibli |
-| O-099 | Le rasoir d'Ockham : un univers sans Dieu est plus simple | Ouvert (provisoire) |
+| O-099 | Le rasoir d'Ockham : un univers sans Dieu est plus simple | Ouvert |
 | O-100 | La mort de l'univers contredit l'idée d'un but | Affaibli |
 
 ## O-076 La science se passe très bien de l'hypothèse Dieu
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Dieu créateur en général, traité comme une hypothèse explicative
 - **L'objection** (Phrase attribuée à Laplace face à Bonaparte, 1802 ; repris aujourd'hui par Victor Stenger et Richard Dawkins) : Newton faisait encore intervenir Dieu pour expliquer la disposition et la stabilité du système solaire. Laplace a remplacé cette intervention par un calcul. Aujourd'hui, aucune théorie scientifique n'a besoin de citer Dieu pour prédire ou expliquer quoi que ce soit. Une hypothèse qui n'ajoute rien à nos explications ne mérite pas d'être crue : c'est le sens de la réplique attribuée à Laplace, « je n'ai pas eu besoin de cette hypothèse ».
@@ -56,7 +56,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-077 Le Dieu bouche-trou recule à chaque découverte
 
-**Verdict provisoire :** Tient (un seul juge)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
 
 - **Vise :** Dieu invoqué pour expliquer un phénomène naturel que la science n'explique pas encore
 - **L'objection** (Argument courant depuis le XIXe siècle ; aussi défendu par des croyants comme Henry Drummond, 1894) : On a longtemps vu l'action directe de Dieu dans la foudre, les maladies, la marche des planètes ou la forme des espèces. À chaque fois, on a trouvé des causes naturelles, et le mouvement est toujours allé dans le même sens. Il est donc imprudent de dire : « la science n'explique pas ceci, donc c'est Dieu ». L'ignorance d'aujourd'hui n'est pas une preuve.
@@ -64,11 +64,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Cette réponse met Dieu à l'abri, elle ne sauve pas la preuve par l'ignorance, que Drummond lui-même abandonne. Quant aux « limites de principe », il faut les démontrer, sinon ce sont des trous comme les autres.
 - **Ce qui changerait le verdict :** Un cas bien documenté où une explication surnaturelle aurait remplacé durablement une explication naturelle, grâce à une prédiction vérifiée.
 - **Motif du juge 1 :** Contre l'usage de Dieu pour combler un trou de la science, l'argument est solide, et des croyants comme Drummond le font eux-mêmes. Il ne dit rien contre un Dieu défendu par d'autres raisons, ce qui n'est pas la cible.
+- **Motif du juge 2 :** La cible est étroite : Dieu utilisé pour combler une ignorance actuelle. Contre cela l'argument est solide, et des croyants comme Drummond le reprennent ; la réponse défend un autre Dieu que celui visé.
 - **Sources :** S-238, S-236, S-014
 
 ## O-078 La physique fait naître l'univers de rien, sans créateur
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** L'idée qu'il faut un créateur pour qu'il existe quelque chose plutôt que rien
 - **L'objection** (Alexander Vilenkin, 1982, pour le modèle ; Lawrence Krauss, 2012, pour la conclusion contre Dieu) : En cosmologie quantique, qui applique à l'univers entier la physique de l'infiniment petit, un univers minuscule peut apparaître sans espace, sans temps et sans matière avant lui. Alexander Vilenkin a proposé un tel modèle en 1982 : l'événement a une certaine probabilité et ne demande aucune cause. Lawrence Krauss en tire que la physique répond à la vieille question « pourquoi y a-t-il quelque chose plutôt que rien ? ». Le créateur devient inutile.
@@ -76,11 +77,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Le croyant ne part pas non plus du néant absolu : il part de Dieu, et ne dit pas pourquoi Dieu existe plutôt que rien. Le modèle garde aussi un intérêt : il montre qu'un début de l'univers n'exige pas forcément une matière préalable, ni un créateur.
 - **Ce qui changerait le verdict :** Une théorie confirmée qui montrerait que les lois elles-mêmes ne pouvaient pas ne pas exister ferait tenir l'objection.
 - **Motif du juge 1 :** Le « rien » de ces modèles contient déjà des lois physiques, donc la question « pourquoi quelque chose plutôt que rien ? » n'est pas résolue. Reste un point modeste : un début de l'univers n'exige pas forcément une matière préalable ni une cause extérieure.
+- **Motif du juge 2 :** Le « rien » de départ obéit déjà à des lois quantiques, donc la question « pourquoi quelque chose plutôt que rien ? » n'a pas reçu de réponse. Il reste qu'un début de l'univers n'exige pas forcément une matière préalable, dans un modèle encore spéculatif.
 - **Sources :** S-239, S-025
 
 ## O-079 Un univers sans premier instant ne laisse aucune place à un créateur
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** Dieu créateur en général
 - **L'objection** (Stephen Hawking, 1988) : Dans le modèle « sans bord » de James Hartle et Stephen Hawking (1983), le temps cesse de se comporter comme un temps ordinaire tout près du Big Bang. L'univers n'a alors pas de premier instant, comme la surface de la Terre n'a pas de bord au pôle Sud. Sans premier instant, il n'y a aucun moment où Dieu aurait mis le monde en route. D'où la question de Hawking : « Quelle place, alors, pour un créateur ? »
@@ -88,11 +90,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Un Dieu qui soutient tout de la même façon à chaque instant ne laisse aucune trace que la cosmologie pourrait repérer. Et si un tel modèle était confirmé, l'argument populaire « le Big Bang prouve le Créateur » perdrait son appui.
 - **Ce qui changerait le verdict :** Une preuve que « créer » ne peut avoir d'autre sens que « déclencher un premier instant », jointe à une confirmation du modèle sans bord.
 - **Motif du juge 1 :** L'argument suppose que créer veut dire agir au premier instant, alors que la création comme soutien permanent du monde n'est pas touchée. Il garde sa force contre la preuve populaire tirée du Big Bang.
+- **Motif du juge 2 :** L'argument suppose que créer veut dire lancer le monde à un premier instant, alors que la tradition classique parle d'un monde soutenu à chaque moment ; le modèle est en plus une proposition non confirmée. Il garde sa force seulement contre l'idée que le Big Bang prouverait à lui seul un créateur.
 - **Sources :** S-235, S-025
 
 ## O-080 La science n'a pas prouvé que l'univers a commencé
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'affirmation que la cosmologie a prouvé un commencement absolu de l'univers (argument du kalam)
 - **L'objection** (Sean Carroll, Graham Oppy ; nombreux cosmologistes) : L'argument du kalam dit : tout ce qui commence a une cause, l'univers a commencé, donc il a une cause. Or le Big Bang décrit un état très chaud et très dense il y a 13,8 milliards d'années, pas forcément le début de tout. Pour aller plus loin, il faudrait une théorie qui unisse gravitation et physique quantique, et aucune n'est encore confirmée. Plusieurs modèles étudiés prévoient un « avant », des cycles ou un passé sans début.
@@ -105,7 +108,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-081 L'énergie totale de l'univers est nulle, il n'a rien coûté
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** Dieu créateur, comme source indispensable de l'énergie et de la matière
 - **L'objection** (Lawrence Krauss, Victor Stenger ; idée physique reprise par Alexander Vilenkin) : L'énergie de la gravitation est négative et peut compenser exactement l'énergie positive de la matière. Pour un univers fermé, c'est-à-dire refermé sur lui-même comme la surface d'une sphère, la relativité donne un total égal à zéro. Un tel univers peut donc apparaître sans violer la conservation de l'énergie. Personne n'a eu à fournir quoi que ce soit, donc aucun créateur n'est nécessaire.
@@ -113,11 +116,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** L'argument garde une valeur défensive : on ne peut pas dire que la conservation de l'énergie interdit à l'univers d'apparaître naturellement. Mais il répond ainsi à une objection contre l'athéisme, il ne fournit pas une raison de rejeter Dieu.
 - **Ce qui changerait le verdict :** Une démonstration que toute chose dont le bilan d'énergie est nul n'a besoin d'aucune explication.
 - **Motif du juge 1 :** Un total d'énergie nul n'est pas l'absence de tout, et ce total n'est même pas bien défini pour tout univers. L'argument montre seulement que la conservation de l'énergie n'interdit pas une apparition naturelle.
+- **Motif du juge 2 :** Un total nul n'explique pas pourquoi il y a un monde et des lois, et ce zéro ne vaut clairement que pour un univers fermé. L'argument montre seulement que la conservation de l'énergie n'interdit pas une apparition naturelle.
 - **Sources :** S-239, S-241, S-253
 
 ## O-082 Le multivers explique le réglage fin sans régleur
 
-**Verdict provisoire :** Ouvert (un seul juge)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
 
 - **Vise :** L'argument du réglage fin en faveur d'un créateur
 - **L'objection** (Steven Weinberg, Leonard Susskind, Martin Rees) : Plusieurs constantes de la physique semblent tomber dans une plage étroite qui permet la vie : c'est le « réglage fin ». S'il existe un très grand nombre d'univers aux constantes différentes, il est normal que certains permettent la vie. Et nous ne pouvons nous trouver que dans l'un de ceux-là. Le physicien Steven Weinberg compare cela à Darwin : une apparence de réglage, sans régleur bienveillant.
@@ -125,11 +129,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** La faute de raisonnement est contestée, car nous n'aurions jamais pu observer un univers sans vie. L'idée de multivers est aussi suggérée par des théories proposées pour d'autres raisons, comme l'inflation (une expansion très rapide au début de l'univers). L'hypothèse d'un Dieu régleur n'est pas plus facile à tester.
 - **Ce qui changerait le verdict :** Une trace observable d'autres univers renforcerait l'objection. Une théorie fondamentale qui fixerait les constantes sans multivers la rendrait inutile.
 - **Motif du juge 1 :** Le multivers expliquerait bien le réglage s'il existait, mais il n'est pas observé et l'on ne sait pas y calculer les probabilités. Le reproche de faute de raisonnement est lui aussi disputé, donc aucun camp ne l'emporte.
+- **Motif du juge 2 :** Le multivers n'est pas observé et sa valeur comme explication est contestée, mais l'objection de la faute de raisonnement l'est tout autant. Chaque camp s'appuie sur une hypothèse que l'autre peut raisonnablement refuser.
 - **Sources :** S-028, S-235
 
 ## O-083 Un univers immense et presque partout mortel n'est pas fait pour nous
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : affaibli)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu dont les humains seraient le souci principal
 - **L'objection** (Nicholas Everitt, 2004 ; Michael Martin) : L'univers observable mesure environ 93 milliards d'années-lumière et a 13,8 milliards d'années. Notre espèce n'en occupe qu'un point, depuis moins de 0,003 % de sa durée. Presque partout ailleurs, nous mourrions aussitôt. Un Dieu qui s'intéresse d'abord aux humains aurait plutôt fait un monde à leur échelle : la découverte de cette immensité rend donc ce Dieu moins probable.
@@ -142,7 +147,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-084 L'évolution explique le vivant sans concepteur
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Dieu créateur en général
 - **L'objection** (Charles Darwin, 1859, pour la théorie ; Richard Dawkins, 1986, pour la conclusion contre Dieu) : Avant Darwin, l'œil ou l'aile semblaient exiger un concepteur. La sélection naturelle, par laquelle les variations utiles se transmettent davantage, produit l'apparence d'un plan sans plan. La parenté de toutes les espèces est confirmée par les fossiles et par la génétique. Richard Dawkins en conclut que Dieu a perdu son meilleur appui et que le vivant ne montre ni but ni intention.
@@ -155,7 +160,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-085 Des organes mal conçus contredisent un concepteur direct
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La création directe de chaque espèce par un concepteur qui viserait le meilleur plan
 - **L'objection** (Richard Dawkins, 2009 ; Jerry Coyne, 2009 ) : Le nerf qui commande le larynx part du cerveau, descend dans la poitrine, contourne un gros vaisseau et remonte dans le cou. Chez les plus grandes girafes, le trajet approche 5 mètres pour relier deux points voisins. Tous les vertébrés à quatre membres ont ce même détour, parce que le nerf se met en place chez l'embryon avant que le cou ne s'allonge. La parenté des espèces l'explique ; un ingénieur partant de zéro n'aurait pas fait cela.
@@ -168,7 +173,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-086 Des milliards d'années et des extinctions massives : un étrange chemin vers nous
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu tout-puissant et bon qui aurait voulu l'être humain dès le départ
 - **L'objection** (David Hull, 1991 ; Philip Kitcher, 2007) : La vie a plus de 3 milliards d'années, notre espèce quelques centaines de milliers. Presque toutes les espèces apparues ont disparu ; la crise de la fin du Permien, il y a environ 250 millions d'années, a supprimé environ 81 % des espèces marines (les 96 % souvent cités sont une estimation ancienne, corrigée en 2016). Le paléontologue David Raup note que ces disparitions ne frappent guère les espèces les moins bien adaptées en particulier. Pour un être tout-puissant qui voulait des humains, ce chemin paraît démesuré et gaspilleur.
@@ -181,7 +186,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-087 Les mutations sont dues au hasard, donc personne ne nous a voulus
 
-**Verdict :** Affaibli (juge 1 : réfuté ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu qui a voulu l'apparition des humains (providence)
 - **L'objection** (Jacques Monod, 1970 ; Stephen Jay Gould, 1989) : L'évolution se nourrit de mutations, c'est-à-dire de changements de l'ADN qui se produisent au hasard par rapport aux besoins de l'être vivant. Stephen Jay Gould en tirait que, si l'on rejouait le film de la vie depuis le début, on n'obtiendrait presque sûrement rien de semblable aux formes actuelles. L'humain serait un accident de parcours, pas un projet.
@@ -194,7 +199,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-088 La vie est née de la chimie, sans intervention
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'affirmation qu'il a fallu une intervention divine pour que la vie apparaisse
 - **L'objection** (Position courante des chercheurs, depuis Alexandre Oparine (années 1920) et Stanley Miller (1953)) : Des molécules importantes pour le vivant se forment par des réactions chimiques ordinaires. La vie est apparue tôt : les plus anciens fossiles non disputés ont au moins 3,35 milliards d'années. Les spécialistes décrivent un long processus par étapes, et non un événement soudain. Rien n'indique qu'une intervention extérieure ait été nécessaire.
@@ -207,7 +212,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-089 Le monde physique est fermé et l'énergie se conserve : Dieu ne peut pas agir
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : réfuté)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** Un Dieu qui agit dans le monde (miracles, réponses aux prières)
 - **L'objection** (Version classique depuis Leibniz contre l'action de l'âme sur le corps ; David Papineau, Evan Fales) : Chaque événement physique semble avoir une cause physique qui suffit à l'expliquer : on parle de clôture causale. De plus, l'énergie se conserve. Si Dieu déplaçait un seul atome, de l'énergie apparaîtrait sans source physique, ce qui n'a jamais été établi en laboratoire. Un Dieu qui agit dans le monde est donc exclu par la physique.
@@ -220,7 +225,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-090 La conscience dépend du cerveau, donc l'âme ne survit pas
 
-**Verdict :** Tient (juge 1 : ouvert ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
 
 - **Vise :** Une âme immatérielle capable de penser sans le corps et de survivre à la mort
 - **L'objection** (Bertrand Russell, Paul Churchland, Paul Draper) : Une anesthésie suspend la conscience, et une lésion du cerveau peut changer la mémoire, le caractère ou le jugement moral. Dans une étude de 2007, six patients atteints dans une zone précise de l'avant du cerveau tranchaient autrement certains dilemmes moraux. Si chaque faculté attribuée à l'âme dépend du cerveau, il est peu crédible qu'elle continue quand tout le cerveau est détruit.
@@ -233,7 +238,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-091 Le cerveau décide avant nous : ni libre arbitre, ni péché
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Le libre arbitre que supposent la responsabilité et le jugement devant Dieu
 - **L'objection** (Benjamin Libet, 1983, pour l'expérience ; Sam Harris, 2012, pour la conclusion) : En 1983, Benjamin Libet observe une activité du cerveau, le « potentiel de préparation », qui commence avant le moment où la personne dit avoir décidé de bouger. Le cerveau aurait donc décidé avant elle. Si le libre arbitre est une illusion, les idées de péché, de mérite et de jugement divin s'effondrent.
@@ -246,7 +251,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-092 La physique quantique montre des événements sans cause
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : affaibli)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Le principe « tout ce qui commence a une cause », utilisé pour prouver Dieu
 - **L'objection** (Quentin Smith, 1993 ; Alexander Vilenkin) : Un atome radioactif se désintègre à un moment que rien ne fixe d'avance, selon la lecture courante de la mécanique quantique. On connaît la probabilité, mais il n'y a pas de raison pour cet instant plutôt qu'un autre. S'il existe des événements sans cause suffisante, l'univers peut en être un. Vilenkin l'écrit : la naissance quantique de l'univers n'a besoin d'aucune cause.
@@ -259,7 +264,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-093 Les lois de la nature rendent les miracles impossibles
 
-**Verdict :** Affaibli (juge 1 : réfuté ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** La possibilité même des miracles, si Dieu existe
 - **L'objection** (Voltaire, 1764 ; sous une autre forme, Spinoza, 1670) : Une loi de la nature ne souffre pas d'exception : c'est ce qui la distingue d'une simple habitude. Un miracle serait une violation de ces lois. Voltaire en concluait que l'idée même de miracle se contredit, car une loi ne peut pas être à la fois immuable et violée. Il n'y aurait donc même pas à examiner les témoignages.
@@ -272,7 +277,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-094 Les essais cliniques montrent que la prière ne guérit pas
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'affirmation que prier pour des malades améliore leur santé de façon mesurable
 - **L'objection** (Victor Stenger, 2007 ; Richard Dawkins, 2006) : Des essais médicaux ont testé la prière comme un médicament, en répartissant les malades au hasard. Dans l'un des plus grands, sur 1 802 opérés du cœur, les complications ont touché 52 % des malades pour qui l'on priait et 51 % des autres. Une synthèse de dix essais et 7 646 malades ne trouve pas d'effet clair. Si Dieu guérissait davantage ceux pour qui l'on prie, cela aurait dû se voir.
@@ -285,7 +290,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-095 Le dessein intelligent n'est pas une science
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Le dessein intelligent présenté comme une théorie scientifique rivale de l'évolution
 - **L'objection** (Kenneth Miller, Robert Pennock ; juge John E. Jones, 2005) : Le dessein intelligent affirme que certains systèmes vivants sont « irréductiblement complexes » : ils cesseraient de marcher si l'on retirait une pièce, donc ils n'auraient pas pu se former par étapes. Or une pièce peut avoir servi d'abord à autre chose, puis avoir été réutilisée. En 2005, au procès de Dover, un juge fédéral américain a conclu, après avoir entendu les experts des deux camps, que ce n'est pas une science. Il relève l'absence de recherches et de publications relues par des pairs.
@@ -298,7 +303,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-096 Genèse 1 contredit la cosmologie
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La lecture littérale de Genèse 1 comme compte rendu exact et daté
 - **L'objection** (Argument courant depuis le XVIIIe siècle ; Richard Dawkins, Jerry Coyne) : Genèse 1 raconte une création en six jours, avec la Terre et les plantes avant le Soleil et les étoiles, qui n'arrivent qu'au quatrième jour. Les mesures donnent un univers d'environ 13,8 milliards d'années, dans lequel des étoiles ont existé bien avant la Terre. Ni la durée ni l'ordre ne correspondent. Un récit dicté par le créateur ne devrait pas se tromper sur la création.
@@ -311,7 +316,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-097 La génétique exclut un couple unique et récent
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Adam et Ève comme seuls ancêtres de toute l'humanité, il y a quelques milliers d'années
 - **L'objection** (Francisco Ayala, Dennis Venema) : L'ADN des humains actuels garde la trace de la taille des populations passées. Il indique une population nombreuse depuis plusieurs centaines de milliers d'années, et non un couple isolé. Calcul fait ici : avec le taux de mutation usuel, un couple sans diversité de départ vivant il y a 6 000 ans laisserait aujourd'hui une différence pour environ 190 000 lettres d'ADN entre deux personnes, alors qu'on en observe environ une pour 1 300. Même la forte chute de population annoncée en 2023, contestée depuis, laisse environ 1 280 individus reproducteurs, il y a plus de 800 000 ans.
@@ -324,7 +329,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-098 L'intelligence artificielle montre que l'esprit n'a pas besoin d'âme
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Une âme immatérielle indispensable pour penser
 - **L'objection** (Argument courant en ligne ; dans la lignée de Daniel Dennett) : On a longtemps dit que raisonner, parler ou créer demandait une âme. Des programmes écrivent, traduisent et démontrent aujourd'hui des théorèmes, sans que personne leur en attribue une. Si la pensée est un calcul qu'une machine peut faire, l'âme n'explique plus rien. Une pièce centrale de l'image religieuse de l'homme devient inutile.
@@ -337,7 +342,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-099 Le rasoir d'Ockham : un univers sans Dieu est plus simple
 
-**Verdict provisoire :** Ouvert (un seul juge)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
 
 - **Vise :** Un Dieu unique, tout-puissant, omniscient et parfaitement bon
 - **L'objection** (Paul Draper ; Graham Oppy ; Bertrand Russell) : À pouvoir explicatif égal, mieux vaut l'hypothèse la plus simple : c'est le rasoir d'Ockham. Croyants et athées admettent l'univers et ses lois ; le croyant ajoute un esprit sans corps, tout-puissant, omniscient et parfaitement bon. Cette hypothèse très précise affirme beaucoup plus que « le monde physique est premier ». Elle part donc avec une probabilité faible et, si les indices sont partagés, elle reste improbable.
@@ -345,11 +350,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Un esprit infini n'est simple qu'en apparence : il faut préciser sa bonté, son savoir et ses intentions. Et dire « Dieu l'a voulu » n'explique un détail du monde que si l'on sait pourquoi il l'aurait voulu. Le désaccord porte donc sur la façon de mesurer la simplicité, et aucune ne fait l'unanimité.
 - **Ce qui changerait le verdict :** Une mesure de la simplicité acceptée par les deux camps et applicable à des hypothèses aussi générales.
 - **Motif du juge 1 :** Les deux camps ne mesurent pas la simplicité de la même façon : un seul être sans limites pour Swinburne, une hypothèse très chargée pour l'autre camp. Ils ne s'accordent pas non plus sur l'égalité de pouvoir explicatif.
+- **Motif du juge 2 :** Tout dépend de la façon de mesurer la simplicité : pour Swinburne un être sans limites est simple, pour Draper il affirme beaucoup. Les deux camps contestent aussi que le pouvoir explicatif soit égal.
 - **Sources :** S-026, S-235
 
 ## O-100 La mort de l'univers contredit l'idée d'un but
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu bon qui donne un but durable à l'univers et à l'humanité
 - **L'objection** (Bertrand Russell, 1903 ; Steven Weinberg, 1977) : L'avenir prévu par la cosmologie est un univers qui se dilue et se refroidit jusqu'à ce qu'aucune vie n'y soit plus possible : c'est la mort thermique. Bertrand Russell en tirait en 1903 que toutes les œuvres humaines finiront sous les débris d'un univers en ruine. Un Dieu qui aurait fait l'univers pour la vie ne le destinerait pas à la mort.

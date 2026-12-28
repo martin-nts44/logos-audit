@@ -1,0 +1,26 @@
+name: Contrôles
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions: { contents: read }
+jobs:
+  depot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: node _agents/scripts/check_vault.mjs
+      - run: node _agents/scripts/liens.mjs
+      - name: Les pages générées correspondent aux données
+        run: node _agents/scripts/dossier.mjs fiches && git diff --exit-code
+      - run: node _agents/scripts/enoch_permutation.mjs
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: 03_Logique_Formelle_et_Preuves/lean4_skeleton
+      - name: Aucun raccourci dans les preuves
+        run: "! grep -nwE 'sorry|native_decide|axiom' 03_Logique_Formelle_et_Preuves/lean4_skeleton/*.lean | grep -v 'print axioms'"

@@ -16,34 +16,34 @@ tags: [recherche, dieu, dossier, pour]
 | Réf. | Argument | Verdict |
 | :--- | :--- | :--- |
 | P-001 | L'être tel que rien de plus grand ne peut être pensé | Affaibli |
-| P-002 | Si Dieu est possible, alors il existe | Ouvert (provisoire) |
+| P-002 | Si Dieu est possible, alors il existe | Ouvert |
 | P-003 | La preuve ontologique de Gödel | Ouvert |
 | P-004 | Premier moteur et cause première | Ouvert |
-| P-005 | Si tout pouvait disparaître, il n'y aurait plus rien (troisième voie) | Réfuté (provisoire) |
+| P-005 | Si tout pouvait disparaître, il n'y aurait plus rien (troisième voie) | Réfuté |
 | P-006 | Le plus et le moins supposent un maximum (quatrième voie) | Réfuté |
 | P-007 | L'ordre et la stabilité des lois de la nature | Ouvert |
 | P-008 | Tout ce qui commence a une cause (kalam) | Ouvert |
 | P-009 | Un passé infini serait impossible (hôtel de Hilbert, Faucheurs) | Affaibli |
-| P-010 | Pourquoi y a-t-il quelque chose plutôt que rien ? | Ouvert (provisoire) |
-| P-011 | Sans Dieu, pas de devoirs moraux objectifs | Ouvert (provisoire) |
+| P-010 | Pourquoi y a-t-il quelque chose plutôt que rien ? | Ouvert |
+| P-011 | Sans Dieu, pas de devoirs moraux objectifs | Ouvert |
 | P-012 | Le naturalisme scie la branche de la raison | Ouvert |
 | P-013 | La conscience et son accord avec le corps | Ouvert |
-| P-014 | L'efficacité étonnante des mathématiques | Ouvert (provisoire) |
+| P-014 | L'efficacité étonnante des mathématiques | Ouvert |
 | P-015 | Les vérités éternelles demandent un esprit éternel | Ouvert |
 | P-016 | La beauté du monde et de la musique | Affaibli |
 | P-017 | Le désir d'infini et le besoin de sens | Affaibli |
 | P-018 | Des millions de personnes ont fait l'expérience de Dieu | Ouvert |
-| P-019 | On peut croire en Dieu sans preuve et sans être irrationnel | Ouvert (provisoire) |
+| P-019 | On peut croire en Dieu sans preuve et sans être irrationnel | Ouvert |
 | P-020 | Presque toute l'humanité a cru au divin | Affaibli |
-| P-021 | Le pari de Pascal | Affaibli (provisoire) |
+| P-021 | Le pari de Pascal | Affaibli |
 | P-022 | Un faisceau d'indices qui rend Dieu probable | Ouvert |
-| P-023 | Celui qui nie Dieu s'appuie déjà sur lui | Affaibli (provisoire) |
+| P-023 | Celui qui nie Dieu s'appuie déjà sur lui | Affaibli |
 | P-024 | Le monde n'existe que perçu par un esprit (Berkeley, simulation) | Affaibli |
-| P-025 | Le théorème d'incomplétude prouverait Dieu | Réfuté (provisoire) |
+| P-025 | Le théorème d'incomplétude prouverait Dieu | Réfuté |
 
 ## P-001 L'être tel que rien de plus grand ne peut être pensé
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Existence d'un être parfait, prouvée par la seule idée qu'on en a
 - **L'argument** (Anselme de Cantorbéry, XIe siècle) : Nous comprenons l'idée d'un être tel que rien de plus grand ne puisse être pensé. S'il n'existait que dans la pensée, on pourrait penser quelque chose de plus grand : le même être, existant aussi en réalité. Ce serait contradictoire, puisque rien ne peut le dépasser. Donc cet être existe aussi en réalité.
@@ -56,7 +56,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-002 Si Dieu est possible, alors il existe
 
-**Verdict provisoire :** Ouvert (un seul juge)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
 
 - **Vise :** Existence nécessaire d'un être parfait
 - **L'argument** (Alvin Plantinga, XXe siècle) : Dieu est défini comme un être de grandeur maximale : s'il existe, il existe dans tous les mondes possibles, c'est-à-dire dans toutes les façons dont la réalité aurait pu être. Or il semble possible qu'un tel être existe, car l'idée ne contient pas de contradiction visible. En logique S5, une logique courante du possible et du nécessaire, ce qui est peut-être nécessaire est nécessaire. Donc Dieu existe, et il ne pouvait pas ne pas exister.
@@ -64,11 +64,12 @@ tags: [recherche, dieu, dossier, pour]
 - **Réplique :** Des défenseurs cherchent cette raison indépendante, appelée brise-symétrie. Ils soutiennent par exemple que des perfections pures ne peuvent pas se contredire, ou qu'un être nécessaire est possible parce qu'il pourrait expliquer le monde. D'autres sont plus modestes : l'argument montrerait qu'il est raisonnable de croire en Dieu, pas que tout le monde y est obligé.
 - **Ce qui changerait le verdict :** Un brise-symétrie accepté par des gens des deux camps, ou la preuve que la notion d'être parfait est contradictoire.
 - **Motif du juge 1 :** La déduction est valide, mais tout repose sur « Dieu est possible », et la prémisse inverse donne la conclusion inverse. L'absence de contradiction visible ne suffit pas à trancher, et les raisons de préférer l'une des deux restent disputées.
+- **Motif du juge 2 :** La déduction est valide, tout se joue sur la prémisse « il est possible qu'un tel être existe ». La prémisse inverse est aussi plausible à première vue, et les raisons de préférer l'une à l'autre restent disputées.
 - **Sources :** S-024
 
 ## P-003 La preuve ontologique de Gödel
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Existence nécessaire d'un être ayant toutes les propriétés positives
 - **L'argument** (Kurt Gödel, vers 1941 puis 1970 ; version corrigée par Dana Scott) : Certaines propriétés sont « positives », comme des perfections. Une propriété ou sa négation est positive, jamais les deux, et ce qui découle d'une propriété positive l'est aussi. Être divin, c'est avoir toutes les propriétés positives, et cela est positif, tout comme exister nécessairement. De ces axiomes on déduit qu'un être divin est possible, puis qu'il existe nécessairement.
@@ -81,7 +82,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-004 Premier moteur et cause première
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Une cause première non causée, qui soutient le monde à chaque instant
 - **L'argument** (Aristote ; Thomas d'Aquin (première et deuxième voies), XIIIe siècle) : En ce moment même, certaines choses n'agissent que parce qu'une autre les fait agir : la pierre avance parce que le bâton la pousse, le bâton parce que la main le pousse. Dans une telle chaîne, chaque maillon ne fait que transmettre ce qu'il reçoit. Si tous recevaient et qu'aucun ne donnait de lui-même, rien ne serait transmis. Il faut donc une première source qui agit sans rien recevoir, maintenant, et pas seulement dans un lointain passé.
@@ -94,7 +95,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-005 Si tout pouvait disparaître, il n'y aurait plus rien (troisième voie)
 
-**Verdict provisoire :** Réfuté (un seul juge)
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, autre Claude : réfuté)
 
 - **Vise :** Un être nécessaire, prouvé par le raisonnement sur le temps tel qu'il est écrit dans la Somme
 - **L'argument** (Thomas d'Aquin (troisième voie), XIIIe siècle) : Les choses que nous voyons naissent et périssent : elles peuvent ne pas exister. Ce qui peut ne pas exister, à un moment donné, n'existe pas. Si tout était ainsi, il y aurait eu un moment où rien n'existait, et rien n'aurait pu commencer ensuite. Puisqu'il y a quelque chose, il faut un être qui ne peut pas ne pas exister.
@@ -102,11 +103,12 @@ tags: [recherche, dieu, dossier, pour]
 - **Réplique :** Haldane répond que Thomas d'Aquin ne parle pas du temps mais d'un ordre de dépendance : si tout ce qui dépend d'autre chose était retiré, il ne resterait rien. Lu ainsi, le texte échappe à l'erreur. Mais il devient alors l'argument de la contingence, traité dans une autre entrée, et il faut le défendre autrement.
 - **Ce qui changerait le verdict :** Un principe justifié qui permette de passer de l'absence de chaque chose à l'absence de toutes ensemble.
 - **Motif du juge 1 :** Passer de « chaque chose manque à un moment » à « à un moment tout manque » est une faute de logique, et la cible est bien la version écrite avec le temps. La lecture par la dépendance est plus solide, mais c'est un autre argument.
+- **Motif du juge 2 :** De « chaque chose est absente à un moment », on ne peut pas tirer « à un moment, tout est absent » : c'est une faute de logique nette. La lecture par la dépendance l'évite, mais c'est un autre argument que celui sur le temps visé ici.
 - **Sources :** S-336, S-025
 
 ## P-006 Le plus et le moins supposent un maximum (quatrième voie)
 
-**Verdict :** Réfuté (juge 1 : réfuté ; juge 2 : réfuté)
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
 
 - **Vise :** Un être suprêmement parfait, source de toute perfection
 - **L'argument** (Thomas d'Aquin (quatrième voie), XIIIe siècle) : Nous disons que des choses sont plus ou moins bonnes, vraies ou nobles. Le plus et le moins se mesurent par rapport à un maximum. Ce qui possède une perfection au plus haut point est la cause de tout ce qui la possède à un moindre degré. Il existe donc un être suprêmement bon et vrai, cause de l'être et de la bonté de toute chose.
@@ -119,7 +121,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-007 L'ordre et la stabilité des lois de la nature
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : affaibli)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Une intelligence puissante à l'origine des régularités de la nature, pas forcément le Dieu des religions
 - **L'argument** (Thomas d'Aquin (cinquième voie) ; John Foster, 2004 ; Tyler Hildebrand et Thomas Metcalf, 2021) : Des corps sans intelligence se comportent toujours de la même façon, et cela depuis des milliards d'années. Thomas d'Aquin y voyait des flèches dirigées par un archer. Dans la version moderne, une nature sans lois régulières serait de loin le cas le plus probable si rien ne l'organisait. Une volonté qui a des buts a presque toujours besoin de régularités, donc elle explique mieux que le hasard qu'il y ait des lois.
@@ -132,7 +134,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-008 Tout ce qui commence a une cause (kalam)
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : affaibli)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Un créateur personnel de l'univers, hors du temps
 - **L'argument** (Al-Ghazali, XIe siècle ; William Lane Craig, depuis 1979) : Tout ce qui commence à exister a une cause. L'univers a commencé à exister. Donc l'univers a une cause. Puisque cette cause est à l'origine du temps, de l'espace et de la matière, elle est elle-même hors du temps, immatérielle et très puissante, et seul un être libre peut décider de produire un effet nouveau.
@@ -145,7 +147,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-009 Un passé infini serait impossible (hôtel de Hilbert, Faucheurs)
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Commencement de l'univers, prémisse clé du kalam
 - **L'argument** (William Lane Craig (hôtel) ; José Benardete, Robert Koons, Alexander Pruss (Faucheurs), XXe et XXIe siècles) : Un hôtel infini et complet pourrait encore loger de nouveaux clients, ce qui paraît absurde dans la réalité. Plus fort encore : imaginons un passé sans début et, chaque année, un Faucheur chargé de tuer Fred s'il est encore vivant. Fred ne peut pas avoir survécu, mais aucun Faucheur ne peut l'avoir tué, car un autre serait passé avant. Un passé infini permettrait donc une situation contradictoire. Le passé est fini et l'univers a commencé.
@@ -158,7 +160,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-010 Pourquoi y a-t-il quelque chose plutôt que rien ?
 
-**Verdict provisoire :** Ouvert (un seul juge)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
 
 - **Vise :** Un être nécessaire, distinct de l'univers
 - **L'argument** (Gottfried Wilhelm Leibniz, XVIIIe siècle ; Alexander Pruss, XXIe siècle) : Ce qui aurait pu ne pas exister demande une explication : c'est le principe de raison suffisante. L'univers aurait pu ne pas exister, ou être différent. L'expliquer par une autre chose du même genre repousse la question, même si la série remonte à l'infini. L'explication complète doit donc être un être qui ne pouvait pas ne pas exister.
@@ -166,11 +168,12 @@ tags: [recherche, dieu, dossier, pour]
 - **Réplique :** Pruss répond qu'un choix libre explique sans rendre inévitable : on comprend un acte par ses raisons, même si un autre choix était possible. Accepter des faits bruts quand cela arrange saperait la recherche scientifique, qui suppose que les choses ont des explications. Et si la matière était l'être nécessaire, tout ce qui en découle le serait aussi, ce qui heurte notre idée que les choses auraient pu être différentes.
 - **Ce qui changerait le verdict :** Une preuve du principe de raison suffisante, ou un cas incontestable de fait sans explication.
 - **Motif du juge 1 :** L'argument repose sur le principe que tout ce qui aurait pu ne pas être a une explication, que l'on peut raisonnablement refuser ou défendre. Même accepté, il mène à un être nécessaire, pas encore à Dieu.
+- **Motif du juge 2 :** L'argument repose sur l'idée que tout ce qui aurait pu ne pas être a une explication ; le critique peut admettre un fait brut. Chaque choix a un prix reconnu, et aucun des deux n'est démontré.
 - **Sources :** S-025
 
 ## P-011 Sans Dieu, pas de devoirs moraux objectifs
 
-**Verdict provisoire :** Ouvert (un seul juge)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
 
 - **Vise :** Un Dieu bon, source des obligations morales
 - **L'argument** (Emmanuel Kant (version pratique), C. S. Lewis, Robert Adams, C. Stephen Evans, William Lane Craig) : Certains actes sont mal quoi qu'en pensent les gens, comme torturer un enfant pour s'amuser. Une obligation de ce type nous est adressée, elle s'impose à tous et la violer nous rend coupables. Cela ressemble à une exigence venant d'une personne qui a autorité sur tous, pas à un fait de physique. Un Dieu bon est donc la meilleure explication de l'existence de vrais devoirs.
@@ -178,11 +181,12 @@ tags: [recherche, dieu, dossier, pour]
 - **Réplique :** Robert Adams répond que Dieu est bon par nature et que ses ordres visent ce bien : ils ne sont donc ni arbitraires ni inutiles. Des faits moraux sans rien derrière eux paraissent plus étranges encore qu'une source personnelle. Reste une version plus modeste : une évolution sans but n'aurait sélectionné que des croyances utiles, si bien que notre connaissance du bien serait un heureux hasard, sauf si elle a été voulue.
 - **Ce qui changerait le verdict :** Une théorie reconnue de l'obligation morale sans Dieu qui explique son autorité, ou la preuve qu'aucune ne le peut.
 - **Motif du juge 1 :** Le raisonnement est correct, mais ses prémisses sont disputées : des athées admettent des devoirs réels sans Dieu, d'autres nient qu'il y ait de tels devoirs. La réponse d'Adams à la vieille question du bien et de l'ordre divin est sérieuse sans faire l'unanimité.
+- **Motif du juge 2 :** Le croyant pense qu'un vrai devoir demande quelqu'un qui oblige ; l'athée réaliste pense que des vérités morales de base suffisent. Les deux prémisses sont défendues sérieusement et aucune n'est démontrée.
 - **Sources :** S-338, S-342, S-348
 
 ## P-012 Le naturalisme scie la branche de la raison
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : affaibli)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Le naturalisme, l'idée que seule la nature existe. L'argument ne vise pas à prouver directement Dieu
 - **L'argument** (C. S. Lewis, 1947 ; Victor Reppert, 1998 ; Alvin Plantinga, depuis 1993) : Si la nature seule existe, nos pensées sont produites par des processus qui ignorent le vrai et le faux. Pour Lewis et Reppert, on ne peut plus dire alors que nous acceptons une conclusion parce qu'elle est bien démontrée. Plantinga ajoute que l'évolution retient les comportements utiles, pas les croyances vraies. Le naturaliste aurait donc une raison de se méfier de toutes ses croyances, y compris du naturalisme.
@@ -195,7 +199,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-013 La conscience et son accord avec le corps
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un esprit créateur à l'origine de la conscience, contre l'idée que tout est physique
 - **L'argument** (Richard Swinburne ; J. P. Moreland ; Brian Cutter et Dustin Crummett, 2025) : Nous ne sommes pas seulement des corps qui réagissent : nous ressentons des couleurs, des douleurs, des joies. La science peut dresser la liste des liens entre cerveau et vécu, mais elle n'explique pas pourquoi ces liens existent. De plus, ils tombent étonnamment juste : la douleur accompagne ce qu'on fuit, et nos paroles sur nos sensations correspondent à nos sensations. Un Dieu qui veut des êtres conscients rend tout cela attendu.
@@ -208,7 +212,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-014 L'efficacité étonnante des mathématiques
 
-**Verdict provisoire :** Ouvert (un seul juge)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
 
 - **Vise :** Un esprit créateur ayant conçu le monde selon des mathématiques
 - **L'argument** (Eugene Wigner, 1960 (sans conclure à Dieu) ; William Lane Craig, XXIe siècle) : Des mathématiciens inventent des théories abstraites pour leur beauté, et les physiciens découvrent plus tard qu'elles décrivent le monde avec une grande précision. Le physicien Eugene Wigner parlait d'un « miracle » et d'un cadeau que nous ne comprenons pas. Des objets abstraits n'agissent sur rien, donc cet accord devrait surprendre. Si Dieu a construit le monde selon un plan mathématique, il s'explique.
@@ -216,11 +220,12 @@ tags: [recherche, dieu, dossier, pour]
 - **Réplique :** Craig répond justement sur ce point : le monde aurait pu être un chaos, ou n'avoir qu'une structure très pauvre. Son élégance n'était pas obligée, et elle appelle une explication. Franklin admet qu'un tel argument mérite l'examen, mais il dit que c'est un argument du dessein, tiré d'un fait qui aurait pu être autre, et non une preuve tirée de l'accord des mathématiques et du réel.
 - **Ce qui changerait le verdict :** Un cas où une mathématique s'applique au monde sans qu'aucune structure commune ne l'explique.
 - **Motif du juge 1 :** L'étonnement dépend de la façon de voir les mathématiques, comme un monde à part ou comme l'étude des structures du réel, et ce point est disputé. On peut aussi noter que beaucoup de mathématiques viennent de la physique et qu'on retient surtout les succès ; la question des lois élégantes reste.
+- **Motif du juge 2 :** L'argument suppose des mathématiques séparées du monde ; Franklin suppose qu'elles étudient des structures présentes dans les choses. Les deux vues sont défendables, et la question des lois élégantes reste posée dans les deux cas.
 - **Sources :** S-345, S-044
 
 ## P-015 Les vérités éternelles demandent un esprit éternel
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : affaibli)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Un esprit personnel, immatériel et nécessaire
 - **L'argument** (Augustin, Leibniz ; James Anderson et Greg Welty, 2011) : Les lois de la logique et des mathématiques seraient vraies même sans aucun humain. Ce qui est vrai doit exister d'une certaine manière, et ce qui est nécessairement vrai existe nécessairement. Or une vérité parle de quelque chose, et seules les pensées ont ce pouvoir d'être « à propos » de quelque chose. Ces vérités sont donc les pensées d'un esprit qui existe nécessairement.
@@ -233,7 +238,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-016 La beauté du monde et de la musique
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un créateur bon, qui aime la beauté
 - **L'argument** (Peter Kreeft et Ronald Tacelli (musique de Bach) ; Alvin Plantinga (argument de Mozart)) : Le monde est beau bien au-delà de ce qui sert à survivre, et nous sommes capables de le voir : montagnes, ciel étoilé, musique de Bach. Pour Plantinga, goûter Mozart, ce n'est pas seulement avoir une impression : c'est saisir quelque chose de réel. Un Dieu bon a une raison de créer un monde beau et des êtres qui le goûtent. Un univers sans but n'en avait aucune.
@@ -246,7 +251,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-017 Le désir d'infini et le besoin de sens
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Une réalité transcendante qui comble l'homme, identifiée à Dieu
 - **L'argument** (C. S. Lewis, XXe siècle ; Peter Kreeft ; William Lane Craig pour le sens de la vie) : Nos désirs naturels correspondent à quelque chose de réel : la faim à la nourriture, la soif à l'eau. Or nous portons un désir que rien ici-bas ne comble, un besoin de bonheur sans fin et de sens ultime. Le plus probable est donc que son objet existe au-delà de ce monde. Sans Dieu, ajoute-t-on souvent, la vie n'aurait finalement aucun sens, et personne ne peut vraiment vivre ainsi.
@@ -259,7 +264,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-018 Des millions de personnes ont fait l'expérience de Dieu
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Une réalité divine perçue par des croyants
 - **L'argument** (Richard Swinburne (principe de crédulité), William Alston, Jerome Gellman) : En l'absence de raison contraire, il est raisonnable de croire que les choses sont comme elles nous apparaissent : c'est ainsi que nous nous fions à nos yeux et à notre mémoire. Or, à toutes les époques, un très grand nombre de personnes disent avoir senti la présence de Dieu. À moins de prouver que Dieu n'existe pas, ou que ces expériences sont trompeuses, il faut leur accorder du poids.
@@ -272,7 +277,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-019 On peut croire en Dieu sans preuve et sans être irrationnel
 
-**Verdict provisoire :** Ouvert (un seul juge)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
 
 - **Vise :** Le reproche « croire en Dieu sans preuve est irrationnel ». L'argument ne donne pas de raison de croire que Dieu existe
 - **L'argument** (Alvin Plantinga, William Alston, Nicholas Wolterstorff, depuis les années 1980) : Nous croyons sans démonstration que le passé a existé ou que les autres ont un esprit. Exiger que toute croyance soit évidente ou prouvée est une règle qui ne satisfait pas son propre critère. La foi en Dieu peut être une croyance de base du même genre, éveillée par la vie elle-même. Et si Dieu existe, il nous a sans doute donné la capacité de le connaître : on ne peut donc pas dire que la foi est irrationnelle sans montrer d'abord qu'elle est fausse.
@@ -280,11 +285,12 @@ tags: [recherche, dieu, dossier, pour]
 - **Réplique :** Plantinga répond qu'une croyance de base n'est pas à l'abri : elle tombe si on lui oppose une bonne raison, comme la Citrouille qui ne vient jamais. Le fait que d'autres puissent tenir le même discours montre seulement qu'il faut discuter de la vérité de chaque croyance. William Alston ajoute qu'une façon de connaître n'a pas besoin d'être partagée par tous pour être fiable. L'argument est défensif : il laisse au critique la charge de montrer que la foi est fausse, pas seulement sans preuve.
 - **Ce qui changerait le verdict :** Un critère de rationalité accepté des deux côtés, qui garde la mémoire et la perception mais écarte la croyance en Dieu, ou l'inverse.
 - **Motif du juge 1 :** La critique de la règle « tout doit être prouvé » est forte, mais il reste disputé que la foi soit une croyance de base comme la mémoire. La dernière phrase va aussi trop loin : on peut affaiblir la rationalité d'une croyance sans prouver qu'elle est fausse, par exemple en montrant que sa source est peu fiable.
+- **Motif du juge 2 :** L'argument est défensif et la Grande Citrouille ne le détruit pas, car une croyance de base peut être battue par de bonnes raisons. Mais la prémisse centrale, que la foi en Dieu soit une croyance de base du même genre que la mémoire, est rejetée raisonnablement par l'autre camp.
 - **Sources :** S-351, S-350
 
 ## P-020 Presque toute l'humanité a cru au divin
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Une réalité divine en général
 - **L'argument** (Cicéron ; Peter Kreeft et Ronald Tacelli ; Linda Zagzebski, 2011) : Dans presque toutes les cultures et à toutes les époques, les hommes ont cru à une réalité divine. Si nous faisons confiance à notre propre jugement, nous devons accorder un crédit de départ à celui des autres, surtout quand ils sont nombreux. Il serait étonnant que presque tout le monde se soit trompé sur un point aussi central. Cet accord est donc un indice en faveur de Dieu.
@@ -297,7 +303,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-021 Le pari de Pascal
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** La décision de croire ou de chercher Dieu. Ce n'est pas une preuve de son existence
 - **L'argument** (Blaise Pascal, XVIIe siècle) : La raison ne permet pas de trancher si Dieu existe, mais il faut bien vivre d'une façon ou d'une autre. Si je parie sur Dieu et qu'il existe, je gagne un bien infini ; s'il n'existe pas, je perds peu. Un gain infini, même peu probable, vaut plus que tout gain fini. Il est donc raisonnable de vivre comme si Dieu existait et de chercher la foi.
@@ -305,11 +311,12 @@ tags: [recherche, dieu, dossier, pour]
 - **Réplique :** On peut réparer le calcul : entre plusieurs gains infinis, choisir le plus probable, ce qui écarte les dieux inventés pour l'objection. D'autres auteurs comparent des rapports de gains au lieu d'infinis bruts et obtiennent des versions valides. Pour une personne qui hésite vraiment entre une foi précise et l'incroyance, le pari garde ainsi une force : il invite à chercher, plutôt qu'à croire sur commande.
 - **Ce qui changerait le verdict :** Une théorie de la décision admise pour les gains infinis, qui départage aussi les religions rivales.
 - **Motif du juge 1 :** Tel quel, le calcul ne conclut pas : il vaut pour des religions opposées et même pour un choix à pile ou face. Une version réparée garde un intérêt pour quelqu'un qui hésite vraiment entre une seule foi et l'incroyance.
+- **Motif du juge 2 :** Le calcul tel quel ne marche pas : d'autres dieux promettent aussi l'infini, et toute décision qui garde une petite chance de foi a la même valeur infinie. Une version réparée garde un sens pour quelqu'un qui hésite entre une foi précise et l'incroyance.
 - **Sources :** S-353, S-347
 
 ## P-022 Un faisceau d'indices qui rend Dieu probable
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : affaibli)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Le Dieu du théisme classique, présenté comme probable et non comme prouvé
 - **L'argument** (Richard Swinburne, 1979 et 2004) : Aucun argument isolé ne prouve Dieu, mais une enquête ne repose pas sur une seule trace. L'existence de l'univers, ses lois, la conscience, le sens moral, les récits de miracles et l'expérience religieuse sont chacun plus attendus si Dieu existe. Dieu est aussi une hypothèse simple. En combinant ces indices avec la règle de Bayes, qui corrige une probabilité à chaque information, on trouve que Dieu existe plus probablement que non.
@@ -322,7 +329,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-023 Celui qui nie Dieu s'appuie déjà sur lui
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** Le Dieu de la Bible comme seule condition possible de la raison
 - **L'argument** (Cornelius Van Til, Greg Bahnsen, XXe siècle) : Pour argumenter, il faut admettre les lois de la logique, la régularité de la nature et des valeurs comme l'honnêteté. Seul le Dieu chrétien donnerait un fondement à tout cela. L'athée emprunte donc à la vision chrétienne les outils avec lesquels il la combat. Dieu serait la condition même de toute pensée, et sa négation se détruirait elle-même.
@@ -330,11 +337,12 @@ tags: [recherche, dieu, dossier, pour]
 - **Réplique :** Le défenseur répond que cet argument n'est pas un raisonnement ordinaire mais une mise en demeure : que l'incroyant dise sur quoi reposent la logique et la confiance dans la nature. La question est sérieuse, et aucune réponse ne fait l'unanimité. Mais « tu n'as pas de fondement » ne prouve pas « le mien est le seul ». Un Dieu autre que celui de la Bible conviendrait peut-être aussi bien.
 - **Ce qui changerait le verdict :** Une démonstration que tout fondement de la logique autre que le Dieu chrétien est impossible, et pas seulement incomplet.
 - **Motif du juge 1 :** L'argument affirme que seul le Dieu de la Bible peut fonder la raison, sans écarter les autres fondements possibles, et avoir besoin d'une croyance ne la rend pas vraie. La question du fondement de la logique reste sérieuse.
+- **Motif du juge 2 :** Avoir besoin de la logique pour penser ne montre pas que seul le Dieu de la Bible peut la fonder, et rien n'écarte toutes les autres visions du monde. Il reste une question sérieuse posée à l'incroyant : sur quoi reposent la logique et la confiance dans la nature ?
 - **Sources :** S-355, S-356
 
 ## P-024 Le monde n'existe que perçu par un esprit (Berkeley, simulation)
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un esprit infini qui produit le monde sensible
 - **L'argument** (George Berkeley, XVIIIe siècle ; arguments en ligne inspirés de Nick Bostrom, 2003) : Nous ne connaissons jamais la matière elle-même, seulement nos perceptions. Une perception ne peut exister que dans un esprit, et mes sensations ne dépendent pas de ma volonté. Elles viennent donc d'un autre esprit, et leur ordre immense suppose un esprit très puissant et très sage. Une version récente dit : si notre monde est une simulation informatique, il a un créateur, lui aussi.
@@ -347,7 +355,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-025 Le théorème d'incomplétude prouverait Dieu
 
-**Verdict provisoire :** Réfuté (un seul juge)
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, autre Claude : réfuté)
 
 - **Vise :** L'affirmation que les théorèmes d'incomplétude prouvent Dieu ou l'appuient
 - **L'argument** (Argument fréquent en ligne et dans des écrits populaires) : Gödel a démontré en 1931 que tout système mathématique assez riche contient des vérités qu'il ne peut pas prouver. L'univers et la raison humaine seraient donc incomplets : il existerait des vérités hors de portée de toute démonstration. Il faudrait alors quelque chose, ou quelqu'un, au-delà du système pour les fonder. Ce serait Dieu.
@@ -355,6 +363,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Réplique :** On peut dire plus modestement que le théorème ruine l'espoir d'un système unique qui prouverait toutes les vérités mathématiques. Cela invite à l'humilité, et certains y voient un appui à l'idée que la vérité dépasse nos règles. Mais cette idée est compatible avec Dieu comme avec l'athéisme : elle ne plaide pour aucun des deux.
 - **Ce qui changerait le verdict :** Rien dans les mathématiques connues : il faudrait un argument entièrement différent, qui ne repose pas sur ce théorème.
 - **Motif du juge 1 :** Le théorème porte sur certains systèmes formels, pas sur l'univers ni sur la raison en général. Une phrase non prouvable dans l'un peut l'être dans un autre, donc le passage à un fondement divin est un contresens.
+- **Motif du juge 2 :** C'est un contresens : le théorème porte sur des systèmes d'axiomes précis, pas sur l'univers ni sur la raison, et une phrase non prouvable dans l'un peut l'être dans un autre. Rien n'y demande un esprit au-delà du système.
 - **Sources :** S-027
 
 ## Liens du coffre

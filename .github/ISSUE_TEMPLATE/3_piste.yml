@@ -1,0 +1,15 @@
+name: Prendre une piste ouverte
+description: Annoncer que vous travaillez sur une piste, ou en proposer une
+labels: [piste]
+body:
+  - type: input
+    id: piste
+    attributes:
+      label: Piste
+      description: Voir DEV/Pistes_ouvertes.md
+    validations: { required: true }
+  - type: textarea
+    id: plan
+    attributes:
+      label: Comment comptez-vous faire, et qu'est-ce qui montrerait que ça échoue ?
+    validations: { required: true }

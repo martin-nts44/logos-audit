@@ -1,0 +1,26 @@
+name: Proposer un argument ou une réponse
+description: Un argument pour ou contre Dieu, ou une meilleure réponse à un argument existant
+labels: [argument]
+body:
+  - type: input
+    id: ref
+    attributes:
+      label: Argument concerné
+      description: Son numéro (par exemple O-012 ou P-010), ou « nouveau »
+    validations: { required: true }
+  - type: textarea
+    id: texte
+    attributes:
+      label: L'argument ou la réponse
+      description: Dans sa forme la plus forte, en quelques phrases
+    validations: { required: true }
+  - type: input
+    id: cible
+    attributes:
+      label: Ce qu'il vise exactement
+      placeholder: Un dieu créateur en général, un Dieu parfaitement bon, une lecture littérale de la Bible…
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Liens, livres, pages. Dites ce que vous avez vraiment lu

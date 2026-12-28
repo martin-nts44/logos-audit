@@ -16,34 +16,34 @@ tags: [recherche, dieu, dossier, contre]
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
 | O-126 | Jésus n’a jamais existé | Affaibli |
-| O-127 | Jésus serait une copie d’Horus, de Mithra ou d’Osiris | Réfuté (provisoire) |
+| O-127 | Jésus serait une copie d’Horus, de Mithra ou d’Osiris | Réfuté |
 | O-128 | Aucun historien de son temps ne parle de Jésus | Affaibli |
-| O-129 | Le passage de Josèphe sur Jésus serait un faux | Affaibli (provisoire) |
+| O-129 | Le passage de Josèphe sur Jésus serait un faux | Affaibli |
 | O-130 | Matthieu détourne les prophéties de leur sens | Tient |
 | O-131 | Les Évangiles sont anonymes et tardifs | Tient |
 | O-132 | Les récits de la résurrection se contredisent | Juges en désaccord |
-| O-133 | Judas meurt de deux façons différentes | Affaibli (provisoire) |
+| O-133 | Judas meurt de deux façons différentes | Affaibli |
 | O-134 | Les deux généalogies de Jésus ne concordent pas | Tient |
 | O-135 | Le recensement de Quirinius est mal daté | Tient |
 | O-136 | Le massacre des innocents aurait été inventé | Affaibli |
 | O-137 | Morts revenus et ténèbres : des prodiges que personne d’autre ne signale | Tient |
-| O-138 | La fin de Marc et la femme adultère ont été ajoutées | Tient (provisoire) |
+| O-138 | La fin de Marc et la femme adultère ont été ajoutées | Tient |
 | O-139 | 400 000 variantes : le texte d’origine serait perdu | Affaibli |
-| O-140 | Des lettres du Nouveau Testament portent de faux noms | Tient (provisoire) |
+| O-140 | Des lettres du Nouveau Testament portent de faux noms | Juges en désaccord |
 | O-141 | Jésus avait annoncé la fin pour sa génération | Ouvert |
 | O-142 | Constantin et Nicée auraient inventé la divinité de Jésus et choisi la Bible | Réfuté |
-| O-143 | La divinité de Jésus aurait grandi avec le temps | Affaibli (provisoire) |
+| O-143 | La divinité de Jésus aurait grandi avec le temps | Affaibli |
 | O-144 | L’Église aurait caché les autres évangiles | Affaibli |
 | O-145 | Tombeau vide et apparitions : vol, erreur ou visions de deuil | Ouvert |
 | O-146 | Aucun témoignage ne suffit pour croire un miracle | Affaibli |
-| O-147 | D’autres faiseurs de miracles antiques : Apollonios, Vespasien | Affaibli (provisoire) |
+| O-147 | D’autres faiseurs de miracles antiques : Apollonios, Vespasien | Affaibli |
 | O-148 | Le martyre des apôtres est mal attesté | Tient |
 | O-149 | La Trinité n’est pas dans la Bible | Ouvert |
-| O-150 | Punir un innocent à la place des coupables est injuste | Ouvert (provisoire) |
+| O-150 | Punir un innocent à la place des coupables est injuste | Ouvert |
 
 ## O-126 Jésus n’a jamais existé
 
-**Verdict :** Affaibli (juge 1 : réfuté ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** Existence historique de Jésus, base de toute la foi chrétienne
 - **L'objection** (Bruno Bauer (XIXe siècle), Arthur Drews, G. A. Wells, Robert Price, Richard Carrier (XXIe siècle)) : Aucun texte écrit du vivant de Jésus ne parle de lui. Les lettres de Paul, plus anciennes que les Évangiles, disent très peu de sa vie. Selon la version la plus travaillée, celle de Richard Carrier, les premiers chrétiens croyaient en un être céleste, que l’on a ensuite placé dans l’histoire. Certains ajoutent que le village de Nazareth n’existait pas à cette époque.
@@ -56,19 +56,20 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-127 Jésus serait une copie d’Horus, de Mithra ou d’Osiris
 
-**Verdict provisoire :** Réfuté (un seul juge)
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, autre Claude : réfuté)
 
 - **Vise :** Originalité et historicité du récit de Jésus
 - **L'objection** (Film Zeitgeist (2007), Dorothy Murdock dite Acharya S ; forme plus ancienne chez des comparatistes du XIXe siècle) : Des dieux plus anciens auraient eu la même biographie : né d’une vierge un 25 décembre, entouré de douze disciples, crucifié, ressuscité le troisième jour. Jésus ne serait que la version juive de ce mythe. Au IIe siècle, le chrétien Justin disait lui-même aux païens que ses affirmations ne différaient pas de ce qu’ils croyaient sur les fils de Jupiter.
-- **Réponse** (histoire, critique textuelle) : Les ressemblances précises ne sont pas dans les textes anciens. Chez Plutarque, Isis conçoit Harpocrate, la forme enfant d’Horus, en s’unissant à Osiris mort : ce n’est pas une naissance virginale. Le Mithra romain surgit d’un rocher, déjà jeune homme, et son grand acte est de tuer un taureau. La Bible ne donne aucune date de naissance pour Jésus, et le 25 décembre n’apparaît chez les chrétiens qu’au IVe siècle.
+- **Réponse** (histoire, critique textuelle) : Les ressemblances précises ne sont pas dans les textes anciens. Chez Plutarque, Isis conçoit Harpocrate, la forme enfant d’Horus, en s’unissant à Osiris mort : ce n’est pas une naissance virginale. Le Mithra romain surgit d’un rocher, déjà jeune homme, et son grand acte est de tuer un taureau. La Bible ne donne aucune date de naissance pour Jésus, et le 25 décembre n’est attesté avec certitude chez les chrétiens qu’au IVe siècle.
 - **Réplique :** Des parallèles généraux restent réels : fils de dieu, héros élevés au ciel, repas sacrés. Des croyants ont pu raconter Jésus avec les mots de leur époque. Mais une influence sur la manière de raconter n’est pas une copie. Justin lui-même écrit qu’aucun de ces fils de Jupiter n’a été crucifié.
 - **Ce qui changerait le verdict :** Un texte ou une image d’avant le Ier siècle montrant l’un de ces dieux né d’une vierge, crucifié, puis ressuscité.
 - **Motif du juge 1 :** Les ressemblances précises (vierge, 25 décembre, douze disciples, croix, troisième jour) ne se trouvent pas dans les sources anciennes sur Horus, Mithra ou Osiris. Des parallèles généraux existent, mais ils ne font pas une copie.
+- **Motif du juge 2 :** Les ressemblances précises (vierge, douze disciples, croix, troisième jour) ne se trouvent pas dans les textes anciens sur Horus, Mithra ou Osiris. Des thèmes généraux communs existent, mais cela n'en fait pas une copie.
 - **Sources :** S-290, S-291, S-292
 
 ## O-128 Aucun historien de son temps ne parle de Jésus
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Récit d’un Jésus connu de toute la région et auteur de miracles publics éclatants
 - **L'objection** (John Remsburg (1909), David Fitzgerald ; argument très fréquent en ligne) : Jésus aurait attiré des foules et fait des miracles publics, mais aucun auteur de son vivant n’en dit un mot. Justus de Tibériade, un Juif de Galilée de la génération suivante, a écrit une chronique des rois juifs. Au IXe siècle, Photius la lit encore et s’étonne qu’elle ne mentionne même pas la venue du Christ. Les premières mentions non chrétiennes sûres viennent de Josèphe et de Tacite, soixante à quatre-vingt-cinq ans après les faits.
@@ -81,7 +82,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-129 Le passage de Josèphe sur Jésus serait un faux
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** Usage de Josèphe comme preuve historique indépendante de Jésus et de sa résurrection
 - **L'objection** (Critiques depuis le XVIIe siècle ; Ken Olson pour un faux complet, Daniel Schwartz pour une rédaction chrétienne (aujourd’hui)) : Un paragraphe des Antiquités juives (livre 18), appelé Testimonium Flavianum, dit que Jésus « était le Christ » et qu’il est apparu vivant le troisième jour. Un Juif resté juif n’a pas pu écrire cela. Au IIIe siècle, Origène, qui lit Josèphe, affirme que celui-ci ne croyait pas que Jésus était le Christ. Le passage aurait donc été fabriqué par un chrétien, et la meilleure preuve extérieure disparaît.
@@ -89,11 +90,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Les tests de style sur quatre-vingt-dix mots ne tranchent pas. Un calcul récent penche même vers Eusèbe, l’évêque chez qui le passage apparaît en premier, mais son résultat change selon les traits choisis. On ne peut donc pas bâtir une preuve de la résurrection sur ce paragraphe. Même authentique, il rapporterait seulement, vers l’an 93, ce que disaient les chrétiens.
 - **Ce qui changerait le verdict :** Un manuscrit ou une citation du passage antérieurs à Eusèbe, ou un test de style au taux d’erreur connu sur des textes aussi courts.
 - **Motif du juge 1 :** Le faux complet n'est pas démontré : la notice retouchée est l'avis le plus courant, et la mention du livre 20 suffit comme indice de l'existence de Jésus. L'argument reste bon contre l'usage de ce texte comme preuve de la résurrection.
+- **Motif du juge 2 :** Conclure que tout le paragraphe est un faux dépasse les indices : la thèse la plus courante est un texte authentique retouché, et le livre 20 mentionne encore Jésus. Il reste vrai que ce passage ne peut pas servir de preuve indépendante de la résurrection.
 - **Sources :** S-286, S-040, S-041, S-046, S-114, S-115, S-116
 
 ## O-130 Matthieu détourne les prophéties de leur sens
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Argument selon lequel ces textes prédisaient Jésus et prouvent l’origine divine de la Bible
 - **L'objection** (Critique juive ancienne, comme celle prêtée à Tryphon face à Justin (IIe siècle) ; exégèse historique moderne) : Matthieu présente la naissance de Jésus comme l’accomplissement de textes qui parlent d’autre chose. En Ésaïe 7.14, le mot hébreu désigne une jeune femme, pas forcément vierge, et l’enfant est un signe pour le roi Achaz, menacé par deux rois de son temps. En Osée 11.1, « j’appelai mon fils hors d’Égypte » parle d’Israël, au passé. Quant à « il sera appelé Nazaréen », cette phrase ne se trouve nulle part dans l’Ancien Testament.
@@ -106,7 +108,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-131 Les Évangiles sont anonymes et tardifs
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Idée que les Évangiles sont les récits de témoins directs, sûrement identifiés
 - **L'objection** (Critique historique depuis le XIXe siècle ; Bart Ehrman et Richard Carrier aujourd’hui) : Aucun des quatre Évangiles ne nomme son auteur dans son texte. La plupart des historiens les datent entre 70 et 100 environ, soit quarante à soixante-dix ans après les faits. Luc reconnaît travailler sur ce que d’autres ont transmis. Les noms de Matthieu, Marc, Luc et Jean auraient été ajoutés au IIe siècle pour donner de l’autorité à ces livres.
@@ -119,7 +121,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-132 Les récits de la résurrection se contredisent
 
-**Verdict :** Juges en désaccord (juge 1 : tient ; juge 2 : affaibli)
+**Verdict :** Juges en désaccord (juge 1, Claude : tient ; juge 2, Codex : affaibli)
 
 - **Vise :** Inerrance biblique : l’idée que chaque détail des Évangiles est exact
 - **L'objection** (Celse et Porphyre (IIe et IIIe siècles), Hermann Reimarus (XVIIIe siècle), Bart Ehrman) : Chez Marc, un jeune homme est assis dans le tombeau et les femmes « ne dirent rien à personne ». Chez Matthieu, un ange leur parle, puis Jésus vient à leur rencontre en chemin. Chez Jean, Marie de Magdala voit seulement la pierre ôtée et court dire qu’on a enlevé le corps. Matthieu place la rencontre avec les onze en Galilée, alors que chez Luc Jésus leur dit, le premier soir, de rester à Jérusalem.
@@ -132,7 +134,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-133 Judas meurt de deux façons différentes
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** Inerrance biblique : l’idée que chaque détail du Nouveau Testament est exact
 - **L'objection** (Exemple classique de la critique biblique depuis les Lumières ; très repris en ligne) : Selon Matthieu 27, Judas rend l’argent et se pend, puis les prêtres achètent un champ, appelé « champ du sang » à cause du prix payé. Selon Actes 1, Judas acquiert lui-même le champ avec cet argent, il tombe, et ses entrailles se répandent, d’où le nom. La mort, l’acheteur et l’origine du nom diffèrent. Matthieu attribue en plus à Jérémie une citation dont les trente pièces et le potier viennent de Zacharie 11.
@@ -140,11 +142,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** L’accord s’obtient en ajoutant une corde rompue ou un corps décomposé, dont aucun texte ne parle. Un lecteur des Actes comprend que Judas a profité de l’argent ; un lecteur de Matthieu comprend qu’il l’a rendu par remords. La contradiction n’est pas démontrée au sens strict, mais la lecture naturelle est celle de deux traditions différentes.
 - **Ce qui changerait le verdict :** Une source du Ier siècle, indépendante des deux récits, sur l’achat du champ ou la mort de Judas.
 - **Motif du juge 1 :** Une contradiction stricte n'est pas prouvée, car on peut accorder les deux récits en ajoutant des détails. Ces ajouts sont forcés, et la réponse oublie la citation attribuée à Jérémie : la lecture naturelle reste celle de deux traditions différentes.
+- **Motif du juge 2 :** Les deux récits peuvent être accordés sans contradiction stricte, donc l'erreur n'est pas démontrée. Mais l'accord demande des détails absents des textes, et la lecture naturelle reste celle de deux traditions différentes, à quoi s'ajoute la citation attribuée à Jérémie.
 - **Sources :** S-287
 
 ## O-134 Les deux généalogies de Jésus ne concordent pas
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Exactitude historique des deux généalogies, lues comme des listes complètes
 - **L'objection** (Difficulté déjà discutée dans l’Antiquité ; critique moderne depuis David Strauss (XIXe siècle)) : Matthieu et Luc donnent chacun les ancêtres de Joseph. Après David et jusqu’à Joseph, Matthieu compte 26 noms et Luc 41 ; entre Zorobabel et Joseph, ils n’ont aucun nom identique, et le père de Joseph s’appelle Jacob chez l’un, Héli chez l’autre. Matthieu annonce trois séries de quatorze générations. Mais il saute quatre rois cités en 1 Chroniques 3 (Achazia, Joas, Amatsia, Jojakim), et sa dernière série n’apporte que treize noms nouveaux.
@@ -157,7 +160,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-135 Le recensement de Quirinius est mal daté
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Exactitude historique de Luc 2.1-2
 - **L'objection** (David Strauss et Emil Schürer (XIXe siècle), Richard Carrier (XXIe siècle)) : Luc 2 place la naissance de Jésus pendant un recensement fait quand Quirinius gouvernait la Syrie. Josèphe date ce recensement de l’an 6 après J.-C., quand Rome annexe la Judée. Or Matthieu fait naître Jésus sous le roi Hérode, mort en 4 avant J.-C. selon la date la plus courante. L’écart est d’environ neuf ans, et l’on ne connaît aucun cas clair de recensement romain dans le royaume d’un roi allié.
@@ -170,7 +173,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-136 Le massacre des innocents aurait été inventé
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Exactitude historique de Matthieu 2.16
 - **L'objection** (La plupart des biographes modernes d’Hérode, dont A. H. M. Jones, Michael Grant et Samuel Sandmel) : Matthieu raconte qu’Hérode fit tuer tous les enfants de deux ans et moins à Bethléhem. Josèphe, qui détaille longuement les crimes d’Hérode, n’en dit rien, et Luc non plus. Le récit ressemble à celui de Moïse échappant au Pharaon et sert à citer Jérémie. Il aurait été composé pour présenter Jésus comme un nouveau Moïse.
@@ -183,7 +186,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-137 Morts revenus et ténèbres : des prodiges que personne d’autre ne signale
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Lecture littérale de Matthieu 27.45-53
 - **L'objection** (Edward Gibbon pour les ténèbres (XVIIIe siècle) ; Bart Ehrman et beaucoup d’exégètes pour les saints ressuscités) : À la mort de Jésus, Matthieu décrit trois heures de ténèbres, un séisme, et des saints morts qui sortent de leurs tombeaux et apparaissent à beaucoup de gens dans Jérusalem. Aucun autre auteur du Nouveau Testament ne parle de ces morts revenus, et Josèphe non plus. Les ténèbres ne peuvent pas être une éclipse de Soleil : la Pâque tombe à la pleine lune, et une éclipse totale dure moins de huit minutes. Des événements aussi publics auraient dû laisser des traces.
@@ -196,7 +199,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-138 La fin de Marc et la femme adultère ont été ajoutées
 
-**Verdict provisoire :** Tient (un seul juge)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
 
 - **Vise :** Authenticité de ces deux passages, et idée d’un texte biblique transmis sans aucun ajout
 - **L'objection** (Consensus large de la critique textuelle ; popularisé par Bart Ehrman (2005)) : Dans deux des plus anciens manuscrits complets, l’Évangile de Marc s’arrête à 16.8 : les femmes fuient le tombeau et ne disent rien. Les douze versets suivants, avec les apparitions, les serpents et l’ascension, sont un ajout. Le récit de la femme adultère (Jean 7.53 à 8.11) manque aussi dans les plus anciens témoins et change de place selon les manuscrits. Des générations de croyants ont donc lu comme Parole de Dieu des pages que les auteurs n’ont pas écrites.
@@ -204,11 +207,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Ces réponses limitent les dégâts sans contester l’objection. Si deux passages de douze versets ont pu s’ajouter et se répandre dans la plupart des copies, des retouches plus anciennes que nos manuscrits restent possibles sans être visibles. Et le plus ancien des Évangiles, dans son texte sûr, ne raconte aucune apparition de Jésus ressuscité.
 - **Ce qui changerait le verdict :** Des manuscrits grecs du IIe ou du IIIe siècle contenant ces passages à leur place actuelle.
 - **Motif du juge 1 :** L'ajout de ces deux passages est admis par presque tous les spécialistes, croyants compris, et la réponse le reconnaît. Cela suffit contre l'idée d'un texte transmis sans aucun ajout, mais pas contre la foi en la résurrection.
+- **Motif du juge 2 :** Les manuscrits montrent clairement que ces deux passages sont des ajouts, et la réponse l'admet. Elle limite seulement les conséquences pour la foi, ce qui n'est pas la cible.
 - **Sources :** S-078, S-085, S-287, S-295
 
 ## O-139 400 000 variantes : le texte d’origine serait perdu
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Fiabilité du texte du Nouveau Testament
 - **L'objection** (Bart Ehrman, Misquoting Jesus (2005) ; très repris en ligne et dans la polémique musulmane) : Nous n’avons aucun original du Nouveau Testament, seulement des copies de copies. Elles contiennent des centaines de milliers de différences, plus que le livre ne compte de mots, aime dire Bart Ehrman. Les premiers fragments sont postérieurs de plusieurs dizaines d’années aux originaux. On ne saurait donc plus ce que les auteurs ont écrit.
@@ -221,7 +225,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-140 Des lettres du Nouveau Testament portent de faux noms
 
-**Verdict provisoire :** Tient (un seul juge)
+**Verdict :** Juges en désaccord (juge 1, Claude : tient ; juge 2, autre Claude : affaibli)
 
 - **Vise :** Idée que chaque lettre du Nouveau Testament a été écrite par l’auteur qu’elle nomme
 - **L'objection** (Ferdinand Christian Baur (XIXe siècle), Bart Ehrman (Forgery and Counterforgery, 2013)) : Treize lettres portent le nom de Paul, mais beaucoup de spécialistes n’en jugent que sept sûrement de lui. Les lettres à Timothée et à Tite s’écartent des autres par leur langue. La seconde lettre de Pierre était déjà discutée dans l’Antiquité, comme le note Eusèbe. Écrire sous le nom d’un apôtre pour se faire obéir est une tromperie, indigne d’un livre inspiré.
@@ -229,11 +233,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** L’explication par le secrétaire peut tout excuser si elle ne prédit rien de vérifiable. Les anciens prenaient la question au sérieux : 2 Thessaloniciens 2.2 met en garde contre une lettre attribuée à tort à Paul, et Eusèbe rejette les livres qu’il juge fabriqués par des hérétiques sous le nom des apôtres. Pour 2 Pierre, le doute ancien et le doute moderne se rejoignent.
 - **Ce qui changerait le verdict :** Une méthode au taux d’erreur mesuré sur des lettres grecques du Ier siècle, ou une citation très ancienne attribuant ces lettres à un autre.
 - **Motif du juge 1 :** Il suffit d'une seule lettre mal attribuée, et pour 2 Pierre comme pour les Pastorales le doute repose sur bien plus que le style. La réponse montre surtout que ce n'était pas toujours une tromperie, ce qui ne sauve pas l'idée que chaque lettre est de l'auteur nommé.
+- **Motif du juge 2 :** Le style seul ne tranche pas pour les lettres de Paul, et parler de tromperie dans tous les cas est discuté. Mais le dossier contre 2 Pierre reste fort, avec des doutes anciens et modernes, et un seul cas suffirait contre l'idée que chaque lettre est bien de l'auteur nommé.
 - **Sources :** S-301, S-295, S-287, S-047, S-048, S-068, S-069, S-070
 
 ## O-141 Jésus avait annoncé la fin pour sa génération
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Jésus infaillible et divin de la foi chrétienne classique
 - **L'objection** (Hermann Reimarus (XVIIIe siècle), Johannes Weiss, Albert Schweitzer (1906), Dale Allison, Bart Ehrman) : Jésus dit que certains de ses auditeurs ne mourront pas avant d’avoir vu le royaume de Dieu venir avec puissance (Marc 9.1). Après avoir décrit la venue du Fils de l’homme sur les nuées, il ajoute : « cette génération ne passera point, que tout cela n’arrive » (Marc 13.30). Paul écrit de même « nous les vivants, restés pour l’avènement du Seigneur ». Cette génération est morte et le monde continue. C. S. Lewis, pourtant chrétien, y voyait le verset le plus embarrassant de la Bible.
@@ -246,7 +251,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-142 Constantin et Nicée auraient inventé la divinité de Jésus et choisi la Bible
 
-**Verdict :** Réfuté (juge 1 : réfuté ; juge 2 : réfuté)
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
 
 - **Vise :** Origine chrétienne ancienne de la foi en Jésus et du Nouveau Testament
 - **L'objection** (Dan Brown (2003), documentaires et vidéos en ligne ; légende ancienne sur le tri des livres, reprise par Voltaire) : Selon un récit popularisé par le Da Vinci Code, l’empereur Constantin réunit les évêques à Nicée en 325 et leur fait voter la divinité de Jésus, jusque-là simple prophète. Il aurait aussi choisi les quatre Évangiles et écarté les autres. Le christianisme serait donc une création politique du IVe siècle. Il est vrai que l’empereur a convoqué le concile et menacé d’exil ceux qui refusaient de signer.
@@ -259,7 +264,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-143 La divinité de Jésus aurait grandi avec le temps
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** Divinité de Jésus au sens de la foi chrétienne classique
 - **L'objection** (Wilhelm Bousset (1913), Bart Ehrman (How Jesus Became God, 2014)) : Dans les trois premiers Évangiles, Jésus ne dit jamais « je suis Dieu ». Romains 1.4 le dit « déclaré Fils de Dieu avec puissance » par sa résurrection, et la formule la plus haute, « la Parole était Dieu », vient de Jean, vers la fin du Ier siècle. Pour Bart Ehrman, un prophète humain a été élevé au rang divin par ses disciples, après des visions. Sa divinité serait une croyance qui a grandi, pas un enseignement de Jésus.
@@ -267,11 +272,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Une croyance précoce reste celle des disciples, pas forcément celle de Jésus. Paula Fredriksen admet ces titres élevés chez Paul, mais rappelle qu’au Ier siècle le divin avait des degrés : être divin n’était pas être le Dieu unique. Elle ajoute que si l’identité de Jésus avec Dieu avait été claire dès l’an 50, on ne comprendrait plus les disputes des trois siècles suivants.
 - **Ce qui changerait le verdict :** Une source des années 30 ou 40 disant comment Jésus parlait de lui-même, ou comment ses premiers disciples le priaient.
 - **Motif du juge 1 :** L'idée d'une divinité ajoutée peu à peu se heurte à Paul, qui parle déjà très tôt d'un Christ existant avant sa naissance. Reste debout le point modeste : une croyance ancienne des disciples n'est pas forcément l'enseignement de Jésus.
+- **Motif du juge 2 :** Une montée lente vers la divinité ne va pas avec les dates : Paul parle déjà d'un Christ préexistant avant les Évangiles. Reste un point sérieux : une croyance précoce des disciples n'est pas forcément l'enseignement de Jésus lui-même.
 - **Sources :** S-302, S-303, S-304, S-287
 
 ## O-144 L’Église aurait caché les autres évangiles
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Idée que les quatre Évangiles sont les meilleures sources sur Jésus et que le tri a été honnête
 - **L'objection** (Elaine Pagels pour la diversité des premiers christianismes (1979) ; romans et documentaires pour la version du complot) : À côté des quatre Évangiles, il existait ceux de Thomas, de Pierre, de Marie ou de Judas. Ils montrent un autre Jésus, parfois un maître de sagesse sans récit de croix ni de résurrection. Des évêques les ont condamnés, et plusieurs n’ont reparu que dans les sables d’Égypte, comme à Nag Hammadi en 1945. L’Église aurait donc gardé la version qui lui convenait et fait disparaître les autres.
@@ -284,7 +290,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-145 Tombeau vide et apparitions : vol, erreur ou visions de deuil
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Argument historique en faveur de la résurrection de Jésus
 - **L'objection** (Hermann Reimarus (corps volé, XVIIIe siècle), David Strauss (visions, XIXe siècle), Gerd Lüdemann, Bart Ehrman) : Un tombeau vide a des causes ordinaires : corps déplacé ou volé, erreur de tombe, histoire née plus tard. Les Romains laissaient souvent les crucifiés sans sépulture. Les apparitions peuvent être des visions de deuil : 30 à 60 % des endeuillés disent percevoir le défunt, et 14 à 26 % le voir. Chacune de ces causes est plus banale qu’un mort revenu à la vie.
@@ -297,7 +303,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-146 Aucun témoignage ne suffit pour croire un miracle
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Toute preuve d’une religion par des miracles rapportés
 - **L'objection** (David Hume, « Des miracles » (1748)) : Un miracle contredit ce que toute l’expérience confirme : les morts ne reviennent pas. Un témoin, lui, peut se tromper ou mentir, et cela arrive tous les jours. Selon David Hume, il ne faudrait donc croire au miracle que si la fausseté du témoignage était encore plus étonnante, et ce cas ne s’est jamais présenté. Les religions rivales avancent d’ailleurs des miracles attestés de la même façon.
@@ -310,7 +316,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-147 D’autres faiseurs de miracles antiques : Apollonios, Vespasien
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** Caractère unique des miracles de Jésus et leur valeur de preuve
 - **L'objection** (Hiéroclès (vers 300), David Hume (1748), Bart Ehrman) : Jésus n’est pas un cas unique. Apollonios de Tyane, philosophe du Ier siècle, aurait réveillé une jeune fille morte à Rome. Selon Suétone, l’empereur Vespasien rendit la vue à un aveugle avec sa salive et guérit un boiteux devant une grande foule. Si l’on refuse ces miracles, il faut refuser ceux de Jésus ; si on les accepte, les siens ne prouvent plus qu’il vient de Dieu.
@@ -318,11 +324,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Ces différences comptent, mais ce sont des différences de degré. Suétone écrit environ cinquante ans après la scène, à peu près l’écart entre Jésus et les Évangiles. L’Antiquité recevait donc facilement ce genre de récit. Un miracle raconté, à lui seul, ne suffit pas à désigner le vrai Dieu.
 - **Ce qui changerait le verdict :** Un récit de miracle rival, contemporain des faits et porté par plusieurs sources indépendantes, ou à l’inverse un critère accepté par tous qui ne retienne que ceux de Jésus.
 - **Motif du juge 1 :** Le choix « tout accepter ou tout refuser » est trop simple, car les témoignages n'ont ni la même date ni la même qualité. L'argument garde un point : un récit de miracle ne suffit pas seul, d'autant que Tacite rapporte aussi les guérisons de Vespasien en invoquant des témoins.
+- **Motif du juge 2 :** Le « tout ou rien » ne tient pas, car les dossiers n'ont ni la même date ni le même contexte ; celui de Vespasien est pourtant meilleur que présenté, puisque Tacite en parle aussi. Il reste qu'un récit de miracle, à lui seul, ne suffit pas à désigner le vrai Dieu.
 - **Sources :** S-291, S-012
 
 ## O-148 Le martyre des apôtres est mal attesté
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Affirmation courante que les Douze sont morts martyrs pour ce qu’ils avaient vu, utilisée comme preuve de la résurrection
 - **L'objection** (Candida Moss (2013), Bart Ehrman) : On répète que les apôtres sont presque tous morts pour avoir dit que Jésus était vivant, et que personne ne meurt pour ce qu’il sait faux. Mais pour la plupart d’entre eux, les sources sont tardives, légendaires et contradictoires. Sean McDowell, pourtant défenseur de la résurrection, ne donne la plus haute probabilité qu’à quatre martyres : Pierre, Paul, Jacques fils de Zébédée et Jacques frère de Jésus. Et selon Josèphe, ce dernier fut lapidé pour violation de la loi, sans mention de la résurrection.
@@ -335,7 +342,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-149 La Trinité n’est pas dans la Bible
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : affaibli)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Doctrine de la Trinité présentée comme enseignement de la Bible
 - **L'objection** (Michel Servet et Fausto Socin (XVIe siècle), Isaac Newton, unitariens, Témoins de Jéhovah, théologiens musulmans) : Le mot « Trinité » n’est pas dans la Bible, et le Nouveau Testament n’expose nulle part un Dieu en trois personnes égales. Le verset qui s’en approchait le plus, 1 Jean 5.7 dans les anciennes Bibles, est un ajout : il ne figure que dans une dizaine de manuscrits grecs, tous du Xe siècle ou plus récents. La doctrine n’est fixée qu’au IVe siècle. Un point aussi central aurait dû être dit clairement.
@@ -348,7 +355,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-150 Punir un innocent à la place des coupables est injuste
 
-**Verdict provisoire :** Ouvert (un seul juge)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
 
 - **Vise :** Substitution pénale : l’idée que Dieu punit Jésus à la place des coupables
 - **L'objection** (Fausto Socin (XVIe siècle), Adolf von Harnack (1899), théologiennes féministes (depuis 1989)) : Selon une explication très répandue, Dieu a puni Jésus à notre place. Or punir un innocent ne rend pas le coupable moins coupable, et un tribunal qui accepterait cet échange serait injuste. Et si Dieu veut pardonner, il peut le faire sans faire mourir quelqu’un. L’historien Adolf von Harnack reprochait déjà à ce genre de théorie de décrire un puissant irrité qui exige réparation.
@@ -356,6 +363,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Le consentement ne suffit pas : on peut payer l’amende d’un ami, pas purger sa peine de prison pour meurtre. Les autres modèles évitent l’injustice, mais doivent alors expliquer pourquoi une mort violente était nécessaire. Et la version pénale reste, dans beaucoup d’églises, présentée comme le cœur du message.
 - **Ce qui changerait le verdict :** Un principe de justice largement accepté qui permette de transférer une faute grave, ou l’abandon de la version pénale par ceux qui la défendent.
 - **Motif du juge 1 :** L'idée qu'une peine ne se transfère pas est très forte, mais les défenseurs répondent par le consentement et par le fait que le juge prend la peine sur lui. Le désaccord porte sur ce qu'est une peine juste ; les autres modèles, eux, sortent de la cible.
+- **Motif du juge 2 :** L'argument suppose qu'une peine grave ne peut jamais passer à un innocent, même volontaire ; les défenseurs répondent que ce volontaire est le juge lui-même. Les autres modèles de salut ne défendent pas la cible, ils la quittent.
 - **Sources :** S-302, S-387
 
 ## Liens du coffre

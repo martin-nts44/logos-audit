@@ -48,24 +48,34 @@ tags: [methode, dieu, dossier, arguments]
 
 ## 3. Bilan au 2026-12-28
 
-225 entrées : 175 objections contre Dieu, 50 arguments pour. 227 sources ajoutées au registre (S-160 à S-387). **Résultat partiel :** le juge 1 (Claude) a tout noté ; le juge 2 (Codex) a noté 150 entrées sur 225 avant d'atteindre sa limite d'utilisation. Les 75 autres verdicts sont provisoires et marqués comme tels.
+225 entrées : 175 objections contre Dieu, 50 arguments pour. 227 sources ajoutées au registre (S-160 à S-387). Toutes sont jugées deux fois.
+
+**Écart à la règle fixée au départ.** Le juge 1 est Claude pour toutes les entrées. Le juge 2 est Codex pour 150 entrées ; il a ensuite atteint sa limite d'utilisation. Les 75 dernières ont donc été notées par un second Claude Opus, qui n'a pas vu les premiers verdicts. Décision du responsable du projet, le 2026-12-28.
 
 ### Verdicts
 
+<!-- bilan : tableau écrit par dossier.mjs, ne pas modifier -->
+
 | | Réfuté | Affaibli | Ouvert | Tient | Juges en désaccord | Total |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Objections **contre** Dieu | 10 | 66 | 47 | 48 | 4 | 175 |
-| dont confirmées par deux juges | 8 | 42 | 34 | 35 | 4 | 123 |
+| Objections **contre** Dieu | 10 | 66 | 47 | 47 | 5 | 175 |
 | Arguments **pour** Dieu | 10 | 24 | 16 | 0 | 0 | 50 |
-| dont confirmés par deux juges | 5 | 12 | 10 | 0 | 0 | 27 |
 
-Accord entre les deux juges sur les 150 entrées communes : 83 % (kappa de Cohen 0,76). Sur ces mêmes entrées, Codex est un peu plus tranché : il classe moins souvent « ouvert ».
+<!-- fin du bilan -->
 
-### Ce que visent les 48 objections qui tiennent
+| Second juge | Entrées | Accord avec le premier | Kappa de Cohen |
+| :--- | ---: | ---: | ---: |
+| Codex | 150 | 83 % | 0,76 |
+| Autre Claude | 75 | 96 % | 0,94 |
+| Ensemble | 225 | 88 % | 0,82 |
+
+`[PROBABILISTE]` Deux Claude s'accordent nettement plus qu'un Claude et un Codex, sur des entrées réparties au hasard. **Le second avis d'un même modèle est donc peu indépendant** : il confirme surtout la constance de Claude. Les 75 verdicts concernés sont à prendre avec plus de prudence, et un juge d'un autre fournisseur reste le bienvenu ([[Pistes_ouvertes]]). Chaque fiche indique qui a jugé.
+
+### Ce que visent les 47 objections qui tiennent
 
 | Cible | Nombre | Entrées |
 | :--- | ---: | :--- |
-| Une lecture littérale ou un auteur traditionnel de la Bible | 16 | O-046, O-096, O-097, O-101, O-103, O-106, O-110, O-112, O-114, O-119, O-131, O-134, O-135, O-137, O-138, O-140 |
+| Une lecture littérale ou un auteur traditionnel de la Bible | 15 | O-046, O-096, O-097, O-101, O-103, O-106, O-110, O-112, O-114, O-119, O-131, O-134, O-135, O-137, O-138 |
 | Une preuve ou un signe avancé en faveur de Dieu | 13 | O-037, O-047, O-048, O-077, O-080, O-085, O-088, O-094, O-095, O-115, O-130, O-148, O-160 |
 | Une doctrine ou une explication précise | 10 | O-004, O-009, O-017, O-019, O-020, O-022, O-028, O-053, O-067, O-090 |
 | **Un Dieu parfaitement bon ou aimant** | 6 | O-007, O-013, O-026, O-120, O-121, O-122 |
@@ -76,14 +86,14 @@ Aucune ne vise l'existence d'un dieu créateur en général. Les objections qui 
 ### Lecture
 
 - `[DÉBATTU]` Aucun argument du dossier n'établit que Dieu existe, et aucun n'établit qu'il n'existe pas.
-- **Le « 48 contre 0 » n'est pas un score.** Les objections visent souvent une cible étroite, donc facile à atteindre. La plupart des arguments pour visent l'existence de Dieu ou d'un créateur, cible bien plus grande.
+- **Le « 47 contre 0 » n'est pas un score.** Les objections visent souvent une cible étroite, donc facile à atteindre. La plupart des arguments pour visent l'existence de Dieu ou d'un créateur, cible bien plus grande.
 - Le cœur du débat est le mal et le silence de Dieu : dans ces deux lots, presque rien n'est réfuté, d'un côté comme de l'autre.
 - Les meilleurs arguments pour Dieu restent ouverts : contingence (P-010), conscience (P-013), ajustement fin (P-027), expérience religieuse (P-018).
 - Plusieurs idées répandues tombent des deux côtés : Jésus copié sur Horus (O-127), la religion cause de la plupart des guerres (O-166), le code de la Bible (P-040), les huit prophéties de Stoner (P-039).
 
 ### Corrections faites après les jugements
 
-Les juges ont signalé des faits douteux. Vérifiés par CLAUDE, les points fondés ont été corrigés dans O-017, O-046, O-086, O-101, O-103, O-109, O-110, O-150, O-164, O-168 et P-039. Les juges n'ont donc pas vu ces versions corrigées ; aucun n'a signalé que son verdict en dépendait. Le texte soumis aux juges est conservé dans `aveugle.json`.
+Les juges ont signalé des faits douteux. Vérifiés par CLAUDE, les points fondés ont été corrigés dans O-017, O-046, O-086, O-101, O-103, O-109, O-110, O-150, O-164, O-168 et P-039, puis une nuance de date dans O-127. Les juges n'ont donc pas vu ces versions corrigées ; aucun n'a signalé que son verdict en dépendait. Le texte soumis aux juges est conservé dans `aveugle.json`.
 
 ### Réserves
 

@@ -16,21 +16,21 @@ tags: [recherche, dieu, dossier, contre]
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
 | O-101 | 600 000 hommes ont quitté l'Égypte : un chiffre impossible | Tient |
-| O-102 | L'Exode n'a laissé aucune trace, donc il n'a pas eu lieu | Affaibli (provisoire) |
-| O-103 | Jéricho et Aï n'étaient plus des villes quand Josué les aurait prises | Tient (provisoire) |
+| O-102 | L'Exode n'a laissé aucune trace, donc il n'a pas eu lieu | Affaibli |
+| O-103 | Jéricho et Aï n'étaient plus des villes quand Josué les aurait prises | Tient |
 | O-104 | David et Salomon sont des légendes | Affaibli |
 | O-105 | L'Ancien Testament est une fiction tardive, sans aucune valeur historique | Réfuté |
-| O-106 | Aucun déluge n'a recouvert la Terre, aucune arche n'a sauvé les animaux | Tient (provisoire) |
+| O-106 | Aucun déluge n'a recouvert la Terre, aucune arche n'a sauvé les animaux | Tient |
 | O-107 | Le déluge de la Bible est copié sur des mythes plus anciens | Affaibli |
 | O-108 | Genèse 1 et Genèse 2 se contredisent | Affaibli |
 | O-109 | Les langues ne viennent pas de la tour de Babel | Juges en désaccord |
 | O-110 | Personne n'a vécu 900 ans | Tient |
 | O-111 | Abraham ne pouvait pas avoir de chameaux | Affaibli |
-| O-112 | Moïse n'a pas écrit les cinq premiers livres | Tient (provisoire) |
+| O-112 | Moïse n'a pas écrit les cinq premiers livres | Tient |
 | O-113 | Yahvé était d'abord un dieu parmi d'autres, avec une épouse | Ouvert |
 | O-114 | Le livre de Daniel a été écrit après les événements qu'il « prédit » | Tient |
-| O-115 | La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée | Tient (provisoire) |
-| O-116 | Le livre d'Isaïe a plusieurs auteurs, et Cyrus n'était pas prédit | Affaibli (provisoire) |
+| O-115 | La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée | Tient |
+| O-116 | Le livre d'Isaïe a plusieurs auteurs, et Cyrus n'était pas prédit | Affaibli |
 | O-117 | « La vierge concevra » est une erreur de traduction | Affaibli |
 | O-118 | Jonas et Esther sont des romans, pas de l'histoire | Affaibli |
 | O-119 | Les livres des Rois et des Chroniques se contredisent | Tient |
@@ -38,12 +38,12 @@ tags: [recherche, dieu, dossier, contre]
 | O-121 | La loi de Moïse autorise l'esclavage | Tient |
 | O-122 | Dieu fait lapider un homme qui ramasse du bois | Tient |
 | O-123 | Dieu demande ou accepte des sacrifices humains (Isaac, la fille de Jephté) | Affaibli |
-| O-124 | Le soleil ne s'est pas arrêté pour Josué | Affaibli (provisoire) |
-| O-125 | La Bible décrit un ciel solide et un lièvre qui rumine | Affaibli (provisoire) |
+| O-124 | Le soleil ne s'est pas arrêté pour Josué | Affaibli |
+| O-125 | La Bible décrit un ciel solide et un lièvre qui rumine | Affaibli |
 
 ## O-101 600 000 hommes ont quitté l'Égypte : un chiffre impossible
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La lecture littérale des chiffres de l'Exode et des Nombres
 - **L'objection** (Reimarus (XVIIIe siècle), Colenso (1862), la plupart des historiens aujourd'hui) : La Bible compte environ 600 000 hommes en âge de combattre à la sortie d'Égypte (Exode 12.37), puis 603 550 (Nombres 1.46). Avec les femmes et les enfants, cela fait plus de deux millions de personnes, une foule démesurée pour l'époque. Le texte s'accorde mal avec lui-même : 22 273 fils aînés seulement (Nombres 3.43) pour 603 550 hommes adultes, soit 27 hommes pour un seul fils aîné. Et un tel peuple, quarante ans dans le désert, aurait laissé des traces partout.
@@ -56,7 +56,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-102 L'Exode n'a laissé aucune trace, donc il n'a pas eu lieu
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** La réalité historique d'une sortie d'Égypte, même modeste, sur laquelle s'appuient le judaïsme et le christianisme
 - **L'objection** (Israel Finkelstein et Neil Silberman (2001) ; état des lieux chez Carol Meyers (2005)) : Après plus d'un siècle de fouilles, aucun texte égyptien ne mentionne Moïse ni le départ d'un groupe d'esclaves. Rien n'indique une grande migration dans le Sinaï. Cadès-Barnéa, étape majeure du récit, n'a pas livré d'habitat de l'époque supposée. Les premiers villages israélites ressemblent à ceux des Cananéens du pays. L'Exode serait donc une légende.
@@ -64,11 +64,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** « Plausible » n'est pas « prouvé », et Meyers dit que les défenses de l'Exode ne vont pas plus loin. Plus on réduit l'événement pour expliquer le silence, plus on s'éloigne du récit, avec son peuple immense et son armée noyée. La stèle de Mérenptah place Israël en Canaan, sans dire qu'il vient d'Égypte.
 - **Ce qui changerait le verdict :** Vers « tient » : la preuve que le récit a été inventé tardivement. Vers « refute » : une inscription égyptienne ou un site du Sinaï attestant ce départ.
 - **Motif du juge 1 :** Le silence des fouilles pèse contre le grand récit avec un peuple immense, mais pas contre le départ d'un petit groupe, que la cible inclut. On peut dire « non prouvé », pas « cela n'a pas eu lieu ».
+- **Motif du juge 2 :** L'absence de traces pèse lourd contre un départ massif comme dans le récit. Contre une sortie modeste, qui est la cible, elle ne suffit pas, car un petit groupe n'aurait presque rien laissé.
 - **Sources :** S-260, S-279
 
 ## O-103 Jéricho et Aï n'étaient plus des villes quand Josué les aurait prises
 
-**Verdict provisoire :** Tient (un seul juge)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
 
 - **Vise :** Le récit de Josué comme compte rendu exact d'une conquête militaire rapide
 - **L'objection** (Kathleen Kenyon pour Jéricho, Joseph Callaway pour Aï, la majorité des archéologues) : Josué 1 à 12 raconte une conquête rapide de Canaan. À Jéricho, le carbone 14 (une méthode de datation) place la destruction à la fin du XVIIe ou au XVIe siècle av. J.-C., bien avant Josué. À Aï, les fouilles n'ont trouvé aucune occupation à l'époque voulue. Sur 31 villes que Josué dit conquises, une seule, Béthel, correspond aux fouilles selon l'exégète Carol Meyers (2005) ; le cas d'Haçor est discuté.
@@ -76,11 +77,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** L'exagération explique les mots, pas l'absence de villes à prendre. Le carbone 14 exclut une destruction vers 1400, et le défenseur de cette date admet que la mesure ne tranche pas pour lui. La Commission biblique pontificale, organe catholique, écrit elle-même que ces pages ne se présentent pas comme des récits historiques.
 - **Ce qui changerait le verdict :** Une ville habitée et détruite à la bonne époque, datée sans s'appuyer sur la Bible, à Jéricho et sur le site d'Aï.
 - **Motif du juge 1 :** Les fouilles de Jéricho et d'Aï contredisent un compte rendu exact d'une conquête rapide, et la réponse passe elle-même à une lecture non littérale. Les autres dates ou lieux proposés restent très minoritaires.
+- **Motif du juge 2 :** Contre un compte rendu exact d'une conquête rapide, les fouilles de Jéricho et d'Aï sont très solides. Les réponses (style exagéré, autre site pour Aï) renoncent à l'exactitude ou restent minoritaires.
 - **Sources :** S-098, S-099, S-260, S-262, S-269, S-279, S-280
 
 ## O-104 David et Salomon sont des légendes
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** L'existence de David et celle d'un royaume en Juda au Xe siècle av. J.-C.
 - **L'objection** (Thompson, Lemche et Davies (école dite « minimaliste », années 1990) ; version modérée : Israel Finkelstein) : Aucune inscription de leur temps ne nomme David ou Salomon. Selon la « chronologie basse », qui rajeunit les couches archéologiques de plusieurs décennies, les grands bâtiments attribués à Salomon seraient l'œuvre de rois plus tardifs. Jérusalem aurait été alors un gros bourg. Le grand royaume uni serait une légende écrite plus tard à la gloire de Juda.
@@ -93,7 +95,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-105 L'Ancien Testament est une fiction tardive, sans aucune valeur historique
 
-**Verdict :** Réfuté (juge 1 : réfuté ; juge 2 : réfuté)
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
 
 - **Vise :** Toute valeur historique de l'Ancien Testament
 - **L'objection** (Version courante en ligne ; forme universitaire, plus nuancée : l'école « minimaliste » (Davies, Whitelam, Thompson)) : Les livres de l'Ancien Testament ont été mis en forme des siècles après les faits, par des auteurs qui défendaient une religion. Les récits les plus célèbres (Abraham, Moïse, Josué) ne sont pas confirmés hors de la Bible. On ne peut donc rien en tirer pour l'histoire. C'est de la littérature religieuse, pas un témoignage.
@@ -106,7 +108,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-106 Aucun déluge n'a recouvert la Terre, aucune arche n'a sauvé les animaux
 
-**Verdict provisoire :** Tient (un seul juge)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
 
 - **Vise :** La lecture littérale d'un déluge mondial et de l'arche de Noé
 - **L'objection** (L'ensemble de la géologie moderne ; Phil Senter (2011) contre la « géologie du déluge ») : Genèse 7 dit que l'eau a couvert toutes les hautes montagnes sous le ciel. Or les roches de presque toutes les époques gardent des sols, des nids, des dunes et des traces de pas, formés à l'air libre. Des séries de cernes d'arbres datées avec sûreté remontent à plus de 12 000 ans, sans coupure vers 2300 av. J.-C., date tirée des généalogies hébraïques. Couvrir l'Everest demanderait environ trois fois toute l'eau de la planète (calcul fait pour ce dossier), et aucun bateau ne pourrait loger toutes les espèces terrestres.
@@ -114,11 +116,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** La première réponse échoue sur ses propres travaux : en réunissant les études de géologues créationnistes, Phil Senter montre qu'elles excluent, étage par étage, une Terre entièrement sous l'eau. La lecture régionale force un texte qui parle de « toutes les hautes montagnes sous le ciel entier ». La lecture symbolique ne défend pas le déluge mondial : elle y renonce.
 - **Ce qui changerait le verdict :** Une même couche de dépôt marin, de même âge, présente sur tous les continents, avec une coupure nette dans les cernes d'arbres et les glaces.
 - **Motif du juge 1 :** La géologie, les cernes d'arbres et la quantité d'eau excluent un déluge mondial récent. Les lectures régionale ou symbolique abandonnent la lecture littérale visée.
+- **Motif du juge 2 :** Contre un déluge mondial pris à la lettre, la géologie, les cernes d'arbres et la quantité d'eau sont décisifs. Les lectures régionale ou symbolique abandonnent la cible au lieu de la défendre.
 - **Sources :** S-266, S-052, S-269, S-270, S-279
 
 ## O-107 Le déluge de la Bible est copié sur des mythes plus anciens
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** L'inspiration divine et l'originalité de la Genèse
 - **L'objection** (Débat ouvert par George Smith (1872) et Friedrich Delitzsch (1902) ; dépendance admise par la plupart des exégètes) : Des récits de Mésopotamie (l'Irak actuel), plus anciens que la Genèse, racontent déjà cette histoire. Un dieu avertit un homme, qui construit un bateau enduit de bitume, lâche des oiseaux pour trouver la terre, puis offre un sacrifice. Une copie du poème d'Atrahasis date d'environ 1635 av. J.-C. La Genèse n'est donc pas une révélation, mais un mythe recyclé.
@@ -131,7 +134,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-108 Genèse 1 et Genèse 2 se contredisent
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** L'inspiration de la Genèse, et sa lecture comme compte rendu exact de la création
 - **L'objection** (Exégèse critique depuis Astruc (1753) et Wellhausen (XIXe siècle) ; objection très courante en ligne) : Dans Genèse 1, Dieu crée les plantes, puis les animaux, puis l'homme et la femme ensemble. Dans Genèse 2, l'homme vient d'abord, puis le jardin, puis les animaux, et la femme en dernier. Le nom de Dieu et le style changent aussi. Ce sont deux récits différents mis bout à bout. Un livre venu de Dieu ne se contredirait pas dès sa deuxième page.
@@ -144,7 +147,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-109 Les langues ne viennent pas de la tour de Babel
 
-**Verdict :** Juges en désaccord (juge 1 : tient ; juge 2 : affaibli)
+**Verdict :** Juges en désaccord (juge 1, Claude : tient ; juge 2, Codex : affaibli)
 
 - **Vise :** La lecture littérale de Genèse 11 comme origine de toutes les langues
 - **L'objection** (Linguistes et historiens de l'écriture ; objection courante en ligne) : Selon Genèse 11, toute la terre parlait une seule langue jusqu'à ce que Dieu la brouille à Babel. Or l'écriture apparaît en Mésopotamie et en Égypte vers 3400 à 3200 av. J.-C., et les textes des siècles suivants notent des langues différentes, dont le sumérien, sans parenté connue. Ces débuts se placent environ mille ans avant la date que donnent les généalogies hébraïques. Les langues du monde ne sortent donc pas d'un événement unique à Babel.
@@ -157,7 +160,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-110 Personne n'a vécu 900 ans
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La lecture littérale des âges de la Genèse
 - **L'objection** (Critique biblique moderne ; objection courante en ligne) : Adam vit 930 ans et Mathusalem 969 ans, ce que rien ne confirme en biologie. Les chiffres ont l'air construits : les 30 nombres d'Adam à Noé (Genèse 5 et 9) finissent tous par 0, 2, 5, 7 ou 9, ce que le hasard donnerait environ deux fois sur un million, même en tenant compte des additions et du choix de la série après coup (calcul fait pour ce dossier). Les versions anciennes se contredisent aussi. Dans la Bible grecque, Mathusalem vit encore 14 ans après le déluge, sans avoir été dans l'arche : Augustin discutait déjà cette difficulté au Ve siècle.
@@ -170,7 +173,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-111 Abraham ne pouvait pas avoir de chameaux
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** L'ancienneté et la fiabilité des récits sur Abraham, Isaac et Jacob
 - **L'objection** (William Albright, Israel Finkelstein ; Lidar Sapir-Hen et Erez Ben-Yosef pour les datations (2013-2014)) : La Genèse donne des chameaux de transport à Abraham et à Jacob, que l'on place entre 2000 et 1500 av. J.-C. Or des chercheurs de Tel-Aviv ont daté les os de chameaux domestiques de la vallée de l'Arava, au sud d'Israël : ils apparaissent vers la fin du Xe siècle av. J.-C. C'est un anachronisme, un détail d'une époque glissé dans une autre : le récit a donc été écrit bien plus tard, et n'est pas un souvenir fiable.
@@ -183,7 +186,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-112 Moïse n'a pas écrit les cinq premiers livres
 
-**Verdict provisoire :** Tient (un seul juge)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
 
 - **Vise :** L'attribution à Moïse de tout le Pentateuque
 - **L'objection** (Ibn Ezra à mots couverts (XIIe siècle), Spinoza (1670), Wellhausen (1878)) : La tradition attribue à Moïse tout le Pentateuque, les cinq premiers livres de la Bible. Or Deutéronome 34 raconte sa mort, et dit que personne ne connaît sa tombe « jusqu'à ce jour ». Genèse 36.31 parle du temps « avant qu'un roi règne sur Israël », ce qui suppose des rois déjà connus. Genèse 12.6 dit que les Cananéens étaient « alors » dans le pays, comme une chose passée. Le texte a donc été écrit bien après lui.
@@ -191,11 +194,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** C'est accepter l'objection : l'attribution traditionnelle est abandonnée. Un « noyau de Moïse » reste une hypothèse, sans manuscrit pour l'appuyer. Pour des chrétiens, une gêne demeure, car dans l'Évangile Jésus dit que Moïse « a écrit » à son sujet (Jean 5.46).
 - **Ce qui changerait le verdict :** Un manuscrit du Pentateuque, ou une longue citation, daté d'avant l'époque des rois.
 - **Motif du juge 1 :** Le récit de sa mort et les phrases écrites après coup montrent que Moïse n'a pas tout écrit, et la réponse l'accepte. Un noyau ancien reste possible, mais ce n'est plus la cible.
+- **Motif du juge 2 :** Le récit de sa mort et les indices d'une époque plus tardive montrent que Moïse n'a pas écrit tout le Pentateuque. La réponse d'un noyau ancien complété accorde ce point.
 - **Sources :** S-273, S-279
 
 ## O-113 Yahvé était d'abord un dieu parmi d'autres, avec une épouse
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : affaibli)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Le monothéisme (un seul Dieu) comme révélation reçue dès l'origine d'Israël
 - **L'objection** (William Dever et Mark S. Smith pour le dossier historique ; version populaire très courante en ligne) : Des inscriptions hébraïques des IXe et VIIIe siècles av. J.-C., à Kuntillet Ajrud, bénissent par Yahvé et par « Ashéra », nom d'une déesse. Dans Deutéronome 32.8, un manuscrit de Qumrân dit que le Très-Haut partagea les nations selon le nombre des « fils de Dieu » ; le texte hébreu courant porte « fils d'Israël ». Le Psaume 82 montre Dieu jugeant au milieu des dieux. Le Dieu unique serait donc le produit d'une lente évolution humaine, pas d'une révélation.
@@ -208,7 +212,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-114 Le livre de Daniel a été écrit après les événements qu'il « prédit »
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Le livre de Daniel comme prédiction écrite au VIe siècle av. J.-C.
 - **L'objection** (Porphyre (vers 300) ; la grande majorité des exégètes critiques) : Le livre se présente comme venu du VIe siècle av. J.-C. Ses visions suivent avec précision les rois grecs jusqu'à la persécution d'Antiochus IV, vers 167. Ensuite, elles ne collent plus : Daniel 11.40-45 annonce une nouvelle conquête de l'Égypte et la fin du roi près de Jérusalem, alors qu'il est mort en Perse. Le philosophe Porphyre le disait déjà vers 300 : l'auteur raconte le passé, et se trompe dès qu'il devine l'avenir.
@@ -221,7 +225,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-115 La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée
 
-**Verdict provisoire :** Tient (un seul juge)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
 
 - **Vise :** La prophétie biblique comme prédiction toujours exacte, utilisée comme preuve de Dieu
 - **L'objection** (Abraham Kuenen (1875) ; Kris Udd (2005) reconnaît l'échec dans une revue évangélique) : Ézéchiel 26 annonce, au nom de Dieu, que le roi Nabuchodonosor entrera dans Tyr, la rasera, et qu'elle ne sera plus jamais rebâtie. Le siège dura treize ans, mais l'île ne fut pas détruite : elle garda des rois et un commerce. Ézéchiel 29.18 l'admet : l'armée n'a reçu « aucun salaire » de Tyr. Or Deutéronome 18.22 dit qu'une parole qui ne se réalise pas ne vient pas de Dieu.
@@ -229,11 +233,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Udd écarte lui-même les deux premières : le texte désigne Nabuchodonosor, Alexandre a laissé la plus grande partie de la ville debout, et rien n'indique que Tyr se soit repentie. Il conclut que Dieu peut modifier ses plans. Mais une annonce qui peut changer sans avertir ne peut plus servir de preuve.
 - **Ce qui changerait le verdict :** Un document montrant que Nabuchodonosor a pris et détruit l'île de Tyr.
 - **Motif du juge 1 :** Le texte vise Nabuchodonosor et une ruine définitive, qui n'a pas eu lieu, et Ézéchiel 29.18 le laisse voir. Les réponses par Alexandre ou par une condition cachée ne sauvent pas l'idée d'une prédiction toujours exacte.
+- **Motif du juge 2 :** Le texte annonce la ruine de Tyr par Nabuchodonosor, et Ézéchiel 29.18 reconnaît que le siège n'a pas payé. Les réponses (Alexandre, annonce conditionnelle) s'éloignent du texte ou renoncent à la prédiction toujours exacte.
 - **Sources :** S-278, S-269
 
 ## O-116 Le livre d'Isaïe a plusieurs auteurs, et Cyrus n'était pas prédit
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** L'inspiration du livre d'Isaïe, et l'annonce de Cyrus longtemps à l'avance
 - **L'objection** (Döderlein et Eichhorn (XVIIIe siècle), Bernhard Duhm (1892)) : Le prophète Isaïe a vécu au VIIIe siècle av. J.-C. Mais les chapitres 40 à 55 parlent à des exilés à Babylone, plus de cent cinquante ans après, et nomment le roi perse Cyrus (Isaïe 44.28 et 45.1). Les chapitres 56 à 66 supposent le retour d'exil. Le livre a donc plusieurs auteurs, et la célèbre prédiction de Cyrus a été écrite de son vivant.
@@ -241,11 +246,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Si l'auteur est contemporain de Cyrus, il n'y a plus de prédiction à montrer. L'argument ne vient d'ailleurs pas seulement du nom : ces chapitres ne disent pas que Jérusalem sera détruite, ils parlent de ses ruines comme d'un fait présent. Et le livre ne signale nulle part le changement d'auteur, ce qui a trompé ses lecteurs pendant des siècles.
 - **Ce qui changerait le verdict :** Vers « refute » : un manuscrit contenant Isaïe 45 daté d'avant 600 av. J.-C. Vers « tient » : un argument montrant qu'un recueil à plusieurs mains ne peut pas être inspiré.
 - **Motif du juge 1 :** L'argument est très fort contre l'annonce de Cyrus longtemps à l'avance, car ces chapitres supposent déjà l'exil et les ruines. Mais il n'atteint pas l'autre moitié de la cible : un livre à plusieurs mains peut être tenu pour inspiré.
+- **Motif du juge 2 :** La pluralité d'auteurs est très bien établie et retire à l'annonce de Cyrus sa valeur de prédiction. Mais elle ne touche pas l'autre moitié de la cible : un livre à plusieurs mains peut être tenu pour inspiré.
 - **Sources :** S-276, S-265, S-269
 
 ## O-117 « La vierge concevra » est une erreur de traduction
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Isaïe 7.14 comme prédiction directe de Jésus et, par là, la naissance virginale
 - **L'objection** (Tryphon, dans le dialogue écrit par Justin (IIe siècle) ; la plupart des exégètes pour le sens du mot) : Matthieu 1.23 cite Isaïe 7.14 : « la vierge concevra ». Mais l'hébreu dit « almah », une jeune femme en âge de se marier, sans préciser qu'elle est vierge. Le signe s'adresse au roi Achaz, vers 735 av. J.-C. : avant que l'enfant sache choisir le bien, les deux rois qui le menacent auront disparu (Isaïe 7.16). La naissance virginale de Jésus reposerait donc sur un mot mal traduit et un verset sorti de son contexte.
@@ -258,7 +264,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-118 Jonas et Esther sont des romans, pas de l'histoire
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** L'exactitude historique de ces deux livres et, par extension, la fiabilité de toute la Bible
 - **L'objection** (Critique biblique moderne ; objection courante en ligne) : Jonas survit trois jours dans un poisson, et toute Ninive se convertit, sans aucune trace dans les documents assyriens. Esther enchaîne les coups de théâtre à la cour perse, et même l'introduction de la Bible catholique américaine parle d'une composition libre, non d'un document historique. Si des livres entiers sont inventés, comment se fier au reste ?
@@ -271,7 +277,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-119 Les livres des Rois et des Chroniques se contredisent
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'idée que la Bible, telle qu'elle nous est parvenue, ne contient aucune erreur
 - **L'objection** (Voltaire et Thomas Paine (XVIIIe siècle) ; nombreuses listes en ligne) : 2 Rois 8.26 donne 22 ans au roi Achazia quand il monte sur le trône ; le texte hébreu de 2 Chroniques 22.2 lui en donne 42. Or son père est mort à 40 ans : le fils serait plus vieux que lui. Joakin a 18 ans dans 2 Rois 24.8, et 8 ans dans 2 Chroniques 36.9. En 2 Samuel 24.1, Dieu pousse David à compter le peuple ; en 1 Chroniques 21.1, c'est Satan. La Bible contient donc des erreurs.
@@ -284,7 +290,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-120 Dieu ordonne des massacres, même de nourrissons
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Un Dieu parfaitement bon qui aurait réellement donné ces ordres
 - **L'objection** (Marcion (IIe siècle), Thomas Paine (XVIIIe siècle), Richard Dawkins (2006)) : Deutéronome 20.16-17 ordonne de ne rien laisser en vie dans les villes de Canaan. En 1 Samuel 15.3, Dieu fait dire à Saül de tuer chez les Amalécites hommes, femmes, enfants et nourrissons. En Nombres 31, on tue les garçons et on garde les filles vierges. Aujourd'hui, on parlerait de génocide. Un Dieu parfaitement bon ne peut pas ordonner de tuer des nourrissons.
@@ -297,7 +303,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-121 La loi de Moïse autorise l'esclavage
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La loi de Moïse comme norme morale parfaite donnée par Dieu
 - **L'objection** (Critiques de la Bible depuis les débats sur l'abolition (XIXe siècle) ; Hector Avalos (2011)) : Lévitique 25.44-46 permet d'acheter des esclaves étrangers, de les garder à vie et de les laisser en héritage comme un bien. Exode 21.20-21 ne punit pas le maître si l'esclave battu survit un jour ou deux, car il est « son argent ». La même loi interdit sans exception le porc et le travail du sabbat. Dieu pouvait donc interdire l'esclavage, et il ne l'a pas fait.
@@ -310,7 +316,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-122 Dieu fait lapider un homme qui ramasse du bois
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Un Dieu juste et bon comme auteur de ces peines
 - **L'objection** (Sam Harris et Richard Dawkins (années 2000) ; objection très courante en ligne) : La loi de Moïse prévoit la lapidation (mise à mort à coups de pierres) pour l'idolâtrie, l'adultère ou un fils rebelle. En Nombres 15.32-36, un homme ramasse du bois le jour du sabbat, et Dieu lui-même ordonne de le lapider. Ce n'est pas une coutume tolérée, c'est un ordre. Une telle peine, pour une faute sans victime, n'est pas digne d'un Dieu juste et bon.
@@ -323,7 +329,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-123 Dieu demande ou accepte des sacrifices humains (Isaac, la fille de Jephté)
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu parfaitement bon, et l'idée que la Bible condamne toujours le sacrifice humain
 - **L'objection** (Emmanuel Kant (1798) à propos d'Abraham ; critiques actuels de la religion) : En Genèse 22, Dieu demande à Abraham d'offrir son fils en sacrifice, et le loue d'avoir accepté. En Juges 11, Jephté promet à Dieu de sacrifier ce qui sortira de sa maison, reçoit la victoire, puis offre sa fille. Aucun ange ne l'arrête, et le texte ne le blâme pas. Un Dieu bon ne demanderait pas cela, même pour une épreuve.
@@ -336,7 +342,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-124 Le soleil ne s'est pas arrêté pour Josué
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** La lecture littérale de ce miracle et, par là, la fiabilité de la Bible
 - **L'objection** (Débat célèbre depuis l'affaire Galilée (XVIIe siècle) ; objection courante en ligne) : Josué 10.13 dit que le soleil s'arrêta au milieu du ciel pendant presque un jour entier. Cela suppose que le soleil tourne autour de la Terre. En réalité, il faudrait stopper la rotation de la planète, avec des effets catastrophiques partout. Le récit est donc un mythe, et la Bible se trompe sur le ciel.
@@ -344,11 +350,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Le verset 14 prend le récit au sérieux : « il n'y a pas eu de jour comme celui-là ». L'éclipse est choisie après coup : un autre auteur compte 26 grandes éclipses dans la région entre 1300 et 1000 av. J.-C., et en préfère une autre. Une éclipse coupe la lumière, alors que le texte allonge le jour. Et un miracle qui aurait bouleversé la planète entière sans laisser de trace demande de très bonnes preuves.
 - **Ce qui changerait le verdict :** Vers « tient » : la preuve que l'auteur voulait décrire un arrêt réel du soleil, et rien d'autre. Vers « refute » : un texte ancien indépendant décrivant le même phénomène, au même moment.
 - **Motif du juge 1 :** Dire que le soleil s'arrête décrit ce qu'on voit et ne prouve pas une erreur d'astronomie, et le passage cite un poème. Reste debout la version modeste : un arrêt réel du soleil pendant un jour n'est appuyé par aucune trace, et l'éclipse colle mal au verset 14.
+- **Motif du juge 2 :** Décrire le soleil tel qu'on le voit n'est pas enseigner une théorie, et si Dieu existe un miracle ne peut pas être exclu d'avance : « donc c'est un mythe » va trop loin. Reste que la lecture littérale demande un bouleversement planétaire dont on n'a aucune trace, et que l'éclipse colle mal au verset 14.
 - **Sources :** S-269, S-123, S-112
 
 ## O-125 La Bible décrit un ciel solide et un lièvre qui rumine
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** L'inspiration divine de la Bible, au nom de ses erreurs scientifiques
 - **L'objection** (Critiques de la Bible depuis le XVIIIe siècle ; objection très courante en ligne (« la Bible dit que la Terre est plate »)) : Genèse 1 parle d'un « firmament », une voûte solide qui retient des eaux au-dessus du ciel. L'univers biblique ressemble à celui des peuples voisins, avec une terre posée sous cette voûte. Lévitique 11 dit que le lièvre rumine, ce qui est faux, et range la chauve-souris parmi les oiseaux. Le créateur de l'univers n'aurait pas inspiré un livre qui se trompe ainsi sur sa création.
@@ -356,6 +363,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Le lièvre n'est pas un ruminant, et « remâcher » n'est pas « avaler ses crottes ». Seely montre surtout que la voûte solide n'était pas une façon de parler : on y croyait. Il faut donc une règle claire pour séparer ce que la Bible enseigne de ce qu'elle suppose à tort. Sans elle, on risque de dire « ce n'était pas le sujet » chaque fois qu'elle se trompe. L'idée d'une Bible exacte en science, elle, ne tient plus.
 - **Ce qui changerait le verdict :** Vers « tient » : un argument montrant que Dieu ne peut inspirer qu'un texte sans erreur dans tous les domaines. Vers « refute » : la preuve que ces mots hébreux n'avaient pas ce sens.
 - **Motif du juge 1 :** L'argument est bon contre une Bible exacte en science. Il n'atteint pas l'inspiration elle-même si Dieu parle à travers les idées d'une époque, même si les croyants doivent alors dire comment ils trient.
+- **Motif du juge 2 :** Les erreurs relevées sont réelles et ruinent l'idée d'une Bible exacte en science. Elles ne suffisent pas contre l'inspiration en général, car beaucoup de croyants admettent un message donné avec les idées fausses de l'époque.
 - **Sources :** S-281, S-284, S-269, S-279
 
 ## Liens du coffre

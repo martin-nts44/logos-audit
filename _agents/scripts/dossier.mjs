@@ -3,20 +3,23 @@
  * Dossier « pour et contre Dieu » (T-09).
  *
  *   node _agents/scripts/dossier.mjs verifier <fichier.json>   contrôle un lot d'auteur
- *   node _agents/scripts/dossier.mjs assembler <dossier>       réunit A*.json, écrit arguments.json et aveugle.json
+ *   node _agents/scripts/dossier.mjs ajouter <lot.json>        ajoute un lot aux données et affiche ses sources
  *   node _agents/scripts/dossier.mjs juge <fichier.json> [partie.json]   contrôle un fichier de jugements
  *   node _agents/scripts/dossier.mjs bilan                     calcule les verdicts finaux et les statistiques
- *   node _agents/scripts/dossier.mjs fiches                    écrit les fiches Markdown
+ *   node _agents/scripts/dossier.mjs fiches                    écrit les fiches, la liste publique et les tableaux du README
  *
- * Données : _agents/scripts/dossier/{arguments,juge_1,juge_2}.json. Juge 1 : Claude ; juge 2 : Codex.
+ * Données : _agents/scripts/dossier/{arguments,juge_1,juge_2}.json. Juge 1 : Claude. Juge 2 : champ « juge »,
+ * « codex » par défaut, « claude » pour les entrées notées par un second Claude.
  */
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const racine = fileURLToPath(new URL('../../', import.meta.url));
 const donnees = resolve(racine, '_agents/scripts/dossier');
 const sortie = resolve(racine, '01_Epistemologie_et_Limites/Dossier_Dieu');
+// Date de la dernière modification des données, à changer à la main : les fiches restent identiques d'un jour à l'autre.
+const JOUR = '2026-12-28';
 const lire = f => JSON.parse(readFileSync(f, 'utf8').replace(/^\uFEFF/, ''));
 const ecrire = (f, o) => writeFileSync(f, JSON.stringify(o, null, 1) + '\n');
 
@@ -81,28 +84,27 @@ function verifier(fichier) {
   return erreurs;
 }
 
-function assembler(dossier) {
+/** Ajoute ou remplace un lot. Le texte déjà soumis aux juges (aveugle.json) n'est jamais réécrit. */
+function ajouter(fichier) {
+  const erreurs = verifier(fichier);
+  if (erreurs.length) return erreurs;
+  const lot = lire(fichier);
+  const charger = f => existsSync(resolve(donnees, f)) ? lire(resolve(donnees, f)) : [];
   mkdirSync(donnees, { recursive: true });
-  const entrees = [];
-  const sources = [];
-  for (const f of readdirSync(dossier).filter(f => /^A\d\.json$/.test(f)).sort()) {
-    const chemin = resolve(dossier, f);
-    const erreurs = verifier(chemin);
-    if (erreurs.length) throw new Error(f + '\n  ' + erreurs.join('\n  '));
-    const lot = lire(chemin);
-    for (const e of lot.entrees) entrees.push({ ...e, lot: lot.lot, sens: LOTS[lot.lot].sens });
-    sources.push(...lot.sources);
-  }
-  ecrire(resolve(donnees, 'arguments.json'), entrees);
+  const autres = charger('arguments.json').filter(e => e.lot !== lot.lot);
+  const entrees = lot.entrees.map(e => ({ ...e, lot: lot.lot, sens: LOTS[lot.lot].sens }));
+  ecrire(resolve(donnees, 'arguments.json'), [...autres, ...entrees].sort((a, b) => a.id.localeCompare(b.id)));
   // Les juges ne voient ni le verdict de l'auteur, ni les sources (elles trahissent parfois le camp).
-  ecrire(resolve(donnees, 'aveugle.json'), entrees.map(({ id, titre, argument, cible, reponse, replique }) =>
-    ({ id, titre, argument, cible, reponse, replique })));
-  // La seconde moitié sert seulement au registre.
+  const aveugle = charger('aveugle.json');
+  const soumis = new Set(aveugle.map(e => e.id));
+  const nouveaux = entrees.filter(e => !soumis.has(e.id)).map(({ id, titre, argument, cible, reponse, replique }) =>
+    ({ id, titre, argument, cible, reponse, replique }));
+  ecrire(resolve(donnees, 'aveugle.json'), [...aveugle, ...nouveaux]);
   const connues = registreIds();
-  const lignes = sources.filter(s => !connues.has(s.id)).sort((a, b) => a.id.localeCompare(b.id))
+  const lignes = lot.sources.filter(s => !connues.has(s.id)).sort((a, b) => a.id.localeCompare(b.id))
     .map(s => `| ${s.id} | ${s.reference} | ${s.domaine} | ${s.statut} | ${s.url ?? ''} | ${s.controle} |`);
-  writeFileSync(resolve(dossier, 'registre_a_ajouter.md'), lignes.join('\n') + '\n');
-  console.log(entrees.length + ' entrées, ' + lignes.length + ' sources à ajouter.');
+  if (lignes.length) console.log('Lignes à ajouter à la fin de 04_Sources_et_References.md :\n' + lignes.join('\n'));
+  return [];
 }
 
 function verifierJuge(fichier, partie) {
@@ -142,12 +144,13 @@ function bilan() {
   const lignes = args.map(e => {
     const a = j1.get(e.id), b = j2.get(e.id);
     // Sans second juge, le verdict du premier est provisoire et compté à part.
-    return { ...e, juge_1: a, juge_2: b, provisoire: !b, verdict: b ? trancher(a.verdict, b.verdict) : a.verdict };
+    const verdict = a && b ? trancher(a.verdict, b.verdict) : (a ?? b)?.verdict ?? 'attente';
+    return { ...e, juge_1: a ?? b, juge_2: a ? b : undefined, provisoire: !(a && b), verdict };
   });
   const compter = (l, f) => Object.fromEntries([...VERDICTS, 'litige'].map(v => [v, l.filter(e => f(e) === v).length]));
   const stats = {};
   for (const sens of ['contre', 'pour']) {
-    const l = lignes.filter(e => e.sens === sens);
+    const l = lignes.filter(e => e.sens === sens && e.juge_1);
     const d = l.filter(e => !e.provisoire);
     stats[sens] = {
       total: l.length,
@@ -162,42 +165,85 @@ function bilan() {
     };
   }
   stats.ensemble = kappa(lignes.filter(e => !e.provisoire).map(e => [e.juge_1.verdict, e.juge_2.verdict]));
+  const parJuge = nom => lignes.filter(e => !e.provisoire && (e.juge_2.juge ?? 'codex') === nom);
+  for (const nom of ['codex', 'claude']) {
+    const l = parJuge(nom);
+    if (l.length) stats['second_juge_' + nom] = { total: l.length, ...kappa(l.map(e => [e.juge_1.verdict, e.juge_2.verdict])) };
+  }
   stats.par_lot = Object.fromEntries(Object.keys(LOTS).map(k => [k, compter(lignes.filter(e => e.lot === k), e => e.verdict)]));
   return { lignes, stats };
 }
 
 const ETIQUETTE = {
   refute: 'Réfuté', affaibli: 'Affaibli', ouvert: 'Ouvert', tient: 'Tient', litige: 'Juges en désaccord',
+  attente: 'Pas encore jugé',
 };
+
+const suffixe = e => e.provisoire && e.juge_1 ? ' (provisoire)' : '';
 
 function fiches() {
   const { lignes } = bilan();
   mkdirSync(sortie, { recursive: true });
-  const jour = new Date().toISOString().slice(0, 10);
   for (const [k, c] of Object.entries(LOTS)) {
     const l = lignes.filter(e => e.lot === k);
     if (!l.length) continue;
     const nom = c.sens === 'contre' ? 'objection' : 'argument';
     const texte = ['---', `titre: "${c.titre}"`, 'domaine: "epistemologie"', 'statut_epistemique: "debattu"',
-      'auteur_initial: "claude"', `verifie_par: "${l.some(e => e.provisoire) ? 'aucun' : 'codex'}"`, 'confiance: "moyenne"', `derniere_maj: "${jour}"`,
+      'auteur_initial: "claude"', `verifie_par: "${l.every(e => e.juge_2 && (e.juge_2.juge ?? 'codex') === 'codex') ? 'codex' : 'aucun'}"`, 'confiance: "moyenne"', `derniere_maj: "${JOUR}"`,
       `tags: [recherche, dieu, dossier, ${c.sens}]`, '---', '', `# ${c.titre}`, '',
       `${l.length} ${nom}s **${c.sens} Dieu**. Règles et bilan : [[Dossier_Dieu_Bilan]]. Fiche écrite par \`dossier.mjs\` : corriger les données, pas ce fichier.`, '',
       `| Réf. | ${c.sens === 'contre' ? 'Objection' : 'Argument'} | Verdict |`, '| :--- | :--- | :--- |',
-      ...l.map(e => `| ${e.id} | ${e.titre} | ${ETIQUETTE[e.verdict]}${e.provisoire ? ' (provisoire)' : ''} |`), ''];
+      ...l.map(e => `| ${e.id} | ${e.titre} | ${ETIQUETTE[e.verdict]}${suffixe(e)} |`), ''];
     for (const e of l) {
       texte.push(`## ${e.id} ${e.titre}`, '',
-        e.provisoire ? `**Verdict provisoire :** ${ETIQUETTE[e.verdict]} (un seul juge)`
-          : `**Verdict :** ${ETIQUETTE[e.verdict]} (juge 1 : ${ETIQUETTE[e.juge_1.verdict].toLowerCase()} ; juge 2 : ${ETIQUETTE[e.juge_2.verdict].toLowerCase()})`, '',
+        !e.juge_1 ? '**Pas encore jugé**' : e.provisoire ? `**Verdict provisoire :** ${ETIQUETTE[e.verdict]} (un seul juge)`
+          : `**Verdict :** ${ETIQUETTE[e.verdict]} (juge 1, Claude : ${ETIQUETTE[e.juge_1.verdict].toLowerCase()} ; juge 2, ${(e.juge_2.juge ?? 'codex') === 'codex' ? 'Codex' : 'autre Claude'} : ${ETIQUETTE[e.juge_2.verdict].toLowerCase()})`, '',
         `- **Vise :** ${e.cible}`, `- **L'${nom}** (${e.defenseur}) : ${e.argument}`,
         `- **${c.sens === 'contre' ? 'Réponse' : 'Critique'}** (${e.natures.join(', ').replaceAll('_', ' ')}) : ${e.reponse}`,
         `- **Réplique :** ${e.replique}`, `- **Ce qui changerait le verdict :** ${e.changerait}`,
-        `- **Motif du juge 1 :** ${e.juge_1.motif}`, ...(e.provisoire ? [] : [`- **Motif du juge 2 :** ${e.juge_2.motif}`]),
+        ...(e.juge_1 ? [`- **Motif du juge 1 :** ${e.juge_1.motif}`] : []), ...(e.provisoire ? [] : [`- **Motif du juge 2 :** ${e.juge_2.motif}`]),
         `- **Sources :** ${e.sources.join(', ')}`, '');
     }
     texte.push('## Liens du coffre', '- [[00_INDEX]]', '- [[Dossier_Dieu_Bilan]]', '- [[04_Sources_et_References]]', '');
     writeFileSync(resolve(sortie, c.fiche + '.md'), texte.join('\n'));
   }
-  console.log('Fiches écrites dans ' + sortie);
+  pagesPubliques(lignes);
+  console.log('Fiches et pages publiques écrites.');
+}
+
+/** Ancre d'un titre telle que GitHub la calcule. */
+export const ancre = t => t.toLowerCase().replace(/[^\p{L}\p{M}\p{N}\p{Pc}\- ]/gu, '').replaceAll(' ', '-');
+
+const DEBUT = '<!-- bilan : tableau écrit par dossier.mjs, ne pas modifier -->', FIN = '<!-- fin du bilan -->';
+
+function pagesPubliques(lignes) {
+  const colonnes = ['refute', 'affaibli', 'ouvert', 'tient', 'litige'];
+  const rang = (titre, l) => `| ${titre} | ${colonnes.map(v => l.filter(e => e.verdict === v).length).join(' | ')} | ${l.filter(e => e.juge_1).length} |`;
+  const tableau = [DEBUT, '', '| | Réfuté | Affaibli | Ouvert | Tient | Juges en désaccord | Total |',
+    '| :--- | ---: | ---: | ---: | ---: | ---: | ---: |',
+    rang('Objections **contre** Dieu', lignes.filter(e => e.sens === 'contre')),
+    rang('Arguments **pour** Dieu', lignes.filter(e => e.sens === 'pour')), '', FIN].join('\n');
+  for (const f of ['README.md', 'GRAND_PUBLIC/Comprendre.md', '01_Epistemologie_et_Limites/Dossier_Dieu/Dossier_Dieu_Bilan.md']) {
+    const chemin = resolve(racine, f);
+    const texte = readFileSync(chemin, 'utf8').replace(/\r\n/g, '\n');
+    const [a, b] = [texte.indexOf(DEBUT), texte.indexOf(FIN)];
+    if (a < 0 || b < a) throw new Error(f + ' : repères du bilan absents');
+    writeFileSync(chemin, texte.slice(0, a) + tableau + texte.slice(b + FIN.length));
+  }
+  const page = ['# Tous les arguments, sur une page', '',
+    `${lignes.length} arguments, une ligne chacun. Cliquez sur un titre pour lire l'argument, la réponse, la réplique, l'avis des deux juges et les sources.`, '',
+    '**Réfuté** : une erreur démontrable. **Affaibli** : ne prouve pas tout ce qu\'il annonce. **Ouvert** : chaque camp peut raisonnablement garder sa position. **Tient** : pas de bonne réponse connue, contre la cible précise de l\'argument.', '',
+    'Page écrite automatiquement. Pour comprendre la méthode : [Comprendre le projet](Comprendre.md).', ''];
+  for (const [k, c] of Object.entries(LOTS)) {
+    const l = lignes.filter(e => e.lot === k);
+    if (!l.length) continue;
+    page.push(`## ${c.sens === 'contre' ? 'Contre Dieu' : 'Pour Dieu'} : ${c.titre}`, '', '| Réf. | Argument | Ce qu\'il vise | Verdict |', '| :--- | :--- | :--- | :--- |');
+    for (const e of l) {
+      page.push(`| ${e.id} | [${e.titre}](../01_Epistemologie_et_Limites/Dossier_Dieu/${c.fiche}.md#${ancre(e.id + ' ' + e.titre)}) | ${e.cible} | ${ETIQUETTE[e.verdict]}${suffixe(e)} |`);
+    }
+    page.push('');
+  }
+  writeFileSync(resolve(racine, 'GRAND_PUBLIC/Tous_les_arguments.md'), page.join('\n'));
 }
 
 const [cmd, cible, partie] = process.argv.slice(2);
@@ -207,7 +253,7 @@ const rendre = erreurs => {
   process.exitCode = erreurs.length ? 1 : 0;
 };
 if (cmd === 'verifier') rendre(verifier(resolve(cible)));
-else if (cmd === 'assembler') assembler(resolve(cible));
+else if (cmd === 'ajouter') rendre(ajouter(resolve(cible)));
 else if (cmd === 'juge') rendre(verifierJuge(resolve(cible), partie));
 else if (cmd === 'bilan') console.log(JSON.stringify(bilan().stats, null, 1));
 else if (cmd === 'fiches') fiches();

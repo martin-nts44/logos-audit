@@ -1,0 +1,21 @@
+name: Contester un verdict ou signaler une erreur
+description: Un verdict injuste, un fait faux, une source mal citée, une preuve qui ne marche pas
+labels: [erreur]
+body:
+  - type: input
+    id: ou
+    attributes:
+      label: Où ?
+      description: Numéro de l'argument, de la source (S-…) ou nom du fichier
+    validations: { required: true }
+  - type: textarea
+    id: quoi
+    attributes:
+      label: Qu'est-ce qui ne va pas ?
+    validations: { required: true }
+  - type: textarea
+    id: preuve
+    attributes:
+      label: Comment le savez-vous ?
+      description: Source, calcul, contre-exemple ou message d'erreur
+    validations: { required: true }

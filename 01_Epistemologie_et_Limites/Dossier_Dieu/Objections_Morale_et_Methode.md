@@ -15,35 +15,35 @@ tags: [recherche, dieu, dossier, contre]
 
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
-| O-151 | C'est au croyant de prouver : la théière de Russell | Affaibli (provisoire) |
+| O-151 | C'est au croyant de prouver : la théière de Russell | Affaibli |
 | O-152 | Aucune preuve de Dieu, donc Dieu n'existe pas | Ouvert |
 | O-153 | Une affirmation extraordinaire demande des preuves extraordinaires | Ouvert |
 | O-154 | Dieu est irréfutable, donc vide : le jardinier invisible et ses parodies | Affaibli |
-| O-155 | Dieu est une hypothèse inutile : le rasoir d'Ockham | Ouvert (provisoire) |
+| O-155 | Dieu est une hypothèse inutile : le rasoir d'Ockham | Ouvert |
 | O-156 | Le mot « Dieu » n'a aucun sens : le positivisme logique | Réfuté |
 | O-157 | Et qui a créé Dieu ? | Affaibli |
 | O-158 | La foi, c'est croire sans preuve | Affaibli |
-| O-159 | Des gens aussi compétents pensent le contraire | Ouvert (provisoire) |
+| O-159 | Des gens aussi compétents pensent le contraire | Ouvert |
 | O-160 | Le pari de Pascal marche pour n'importe quel dieu | Tient |
 | O-161 | Le dilemme d'Euthyphron | Affaibli |
 | O-162 | Le bien et le mal existent très bien sans Dieu | Ouvert |
 | O-163 | Une morale de carotte et de bâton | Juges en désaccord |
-| O-164 | Les croyants ne sont pas meilleurs que les autres | Tient (provisoire) |
+| O-164 | Les croyants ne sont pas meilleurs que les autres | Tient |
 | O-165 | Adorer un Dieu, c'est renoncer à juger par soi-même | Affaibli |
 | O-166 | La religion est la cause de la plupart des guerres | Réfuté |
-| O-167 | Croisades, Inquisition, bûchers : on a tué au nom de Dieu | Ouvert (provisoire) |
-| O-168 | L'Église contre la science : l'affaire Galilée | Affaibli (provisoire) |
+| O-167 | Croisades, Inquisition, bûchers : on a tué au nom de Dieu | Ouvert |
+| O-168 | L'Église contre la science : l'affaire Galilée | Affaibli |
 | O-169 | L'Église enseignait la Terre plate et a tué Hypatie pour sa science | Réfuté |
 | O-170 | Les Églises ont justifié l'esclavage | Tient |
-| O-171 | Les abus sexuels et leur couverture par l'Église | Tient (provisoire) |
+| O-171 | Les abus sexuels et leur couverture par l'Église | Tient |
 | O-172 | Un Dieu masculin au service des hommes | Juges en désaccord |
 | O-173 | Un Dieu d'amour ne condamnerait pas l'homosexualité | Ouvert |
-| O-174 | « Dieu est mort » | Affaibli (provisoire) |
+| O-174 | « Dieu est mort » | Affaibli |
 | O-175 | Mieux vaut que Dieu n'existe pas | Affaibli |
 
 ## O-151 C'est au croyant de prouver : la théière de Russell
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** La position de départ du débat : l'athée n'aurait rien à prouver, le croyant tout
 - **L'objection** (Bertrand Russell (1952), Antony Flew (« présomption d'athéisme », 1972)) : Celui qui affirme doit prouver, pas celui qui doute. Russell imagine une théière en orbite entre la Terre et Mars, trop petite pour être vue : personne ne peut montrer qu'elle n'existe pas, et personne n'y croit pour autant. Demander aux sceptiques de réfuter Dieu serait la même erreur. Flew en tire une règle : comme un accusé est présumé innocent, on part de l'absence de croyance.
@@ -51,11 +51,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Un athée peut se passer de certitude. S'il montre que Dieu est très peu probable au départ, des indices qui ne tranchent pas laissent l'inexistence bien plus probable. Le philosophe Paul Draper juge cette version nettement plus sérieuse que la théière. Mais elle demande un vrai argument sur la probabilité de départ, pas une simple règle de débat.
 - **Ce qui changerait le verdict :** Une raison acceptable par les deux camps de juger Dieu très improbable avant tout examen des indices. L'objection serait alors solide contre un Dieu tout-puissant et parfaitement bon.
 - **Motif du juge 1 :** La théière répond bien à « prouvez que Dieu n'existe pas », mais elle ne dispense pas de raisons celui qui affirme qu'il n'existe pas. La comparaison suppose aussi que Dieu est aussi peu probable au départ, ce qui demande un argument.
+- **Motif du juge 2 :** La théière montre bien qu'on n'a pas à croire faute de réfutation. Mais celui qui affirme « Dieu n'existe pas » doit aussi donner ses raisons, donc l'athée n'est pas dispensé de tout.
 - **Sources :** S-310, S-026
 
 ## O-152 Aucune preuve de Dieu, donc Dieu n'existe pas
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu qui agit dans le monde et veut être connu
 - **L'objection** (Robert McLaughlin (1984) ; argument nommé « l'argument de l'absence d'arguments » par Gary Gutting (2013)) : L'absence de preuve compte quand on devrait en trouver une. Si l'on annonce un éléphant dans la pièce et qu'on ne voit rien, on conclut qu'il n'y est pas. Un Dieu qui agit et veut être connu devrait laisser des traces claires. On n'en trouve pas, donc il n'existe probablement pas.
@@ -68,7 +69,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-153 Une affirmation extraordinaire demande des preuves extraordinaires
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Les récits de miracles et l'existence d'un Dieu qui intervient dans le monde
 - **L'objection** (Carl Sagan (1979), après David Hume (1748) et Laplace) : Plus une affirmation va contre ce qu'on sait, plus il faut d'indices solides. « J'ai vu un chien » demande peu ; « un mort est revenu à la vie » demande énormément. Or on n'offre que des témoignages anciens, des expériences intimes et des raisonnements disputés. C'est trop peu pour ce qu'on affirme.
@@ -81,7 +82,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-154 Dieu est irréfutable, donc vide : le jardinier invisible et ses parodies
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Les affirmations du type « Dieu nous aime » quand aucun fait ne peut compter contre elles
 - **L'objection** (Antony Flew (1950), d'après John Wisdom ; parodies en ligne : licorne rose invisible, monstre en spaghettis volant) : Un explorateur dit qu'un jardinier entretient une clairière. On guette, on pose une clôture, on lâche des chiens : rien, et il répond que le jardinier est invisible, silencieux et sans odeur. En quoi diffère-t-il alors d'un jardinier qui n'existe pas ? De même, si ni la mort d'un enfant ni une prière sans effet ne peuvent compter contre « Dieu nous aime », cette phrase ne dit plus rien. Les parodies comme le monstre en spaghettis volant font voir qu'inventer un être intestable est gratuit.
@@ -94,7 +95,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-155 Dieu est une hypothèse inutile : le rasoir d'Ockham
 
-**Verdict provisoire :** Ouvert (un seul juge)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
 
 - **Vise :** Dieu présenté comme explication du monde
 - **L'objection** (Très courant chez les athées modernes ; déjà formulé comme objection par Thomas d'Aquin (XIIIe siècle)) : Entre deux explications qui marchent aussi bien, on garde celle qui suppose le moins de choses. C'est le « rasoir d'Ockham ». La nature suffit à expliquer ce qu'on observe. Dieu ajoute un être immense et invisible sans rien expliquer de plus : il est de trop.
@@ -102,11 +103,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Il faut bien s'arrêter quelque part, et s'arrêter à l'univers économise un être. Un esprit qui sait tout n'est peut-être simple que dans sa définition. Draper propose une version plus prudente : à indices égaux, l'idée que la matière existait avant tout esprit est bien plus probable que celle d'un Dieu parfait.
 - **Ce qui changerait le verdict :** Une explication complète de l'existence de l'univers sans aucun fait laissé sans raison rendrait l'objection très forte. Un fait que seul un créateur expliquerait la ferait tomber.
 - **Motif du juge 1 :** Le rasoir ne joue que si la nature explique aussi bien, or c'est justement le point disputé pour l'existence du monde et de ses lois. S'arrêter à l'univers ou à Dieu dépend de prémisses que chaque camp refuse à l'autre.
+- **Motif du juge 2 :** Le rasoir est une bonne règle, mais « la nature suffit » est justement ce que le croyant conteste, pour l'existence du monde et de ses lois. Savoir s'il vaut mieux s'arrêter à l'univers ou à Dieu reste disputé.
 - **Sources :** S-313, S-326, S-026, S-025
 
 ## O-156 Le mot « Dieu » n'a aucun sens : le positivisme logique
 
-**Verdict :** Réfuté (juge 1 : réfuté ; juge 2 : réfuté)
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
 
 - **Vise :** Le sens même des phrases religieuses
 - **L'objection** (Alfred Ayer, *Langage, vérité et logique* (1936), d'après le Cercle de Vienne) : Une phrase n'a de sens que dans deux cas : elle est vraie par définition, comme en mathématiques, ou une observation peut parler pour ou contre elle. « Dieu existe » n'entre dans aucun des deux. Ce n'est donc pas une phrase fausse, mais une phrase vide. Il n'y a même rien à discuter.
@@ -119,7 +121,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-157 Et qui a créé Dieu ?
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Les arguments qui remontent de l'univers à une cause première
 - **L'objection** (David Hume (XVIIIe siècle), Bertrand Russell (XXe siècle) ; question reprise par Stephen Hawking (1988)) : Si tout a une cause, Dieu doit en avoir une aussi. Et si une chose peut exister sans cause, pourquoi pas l'univers lui-même ? Ajouter Dieu ne fait que repousser la question d'un cran.
@@ -132,7 +134,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-158 La foi, c'est croire sans preuve
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** La foi comme façon de se faire une opinion, pas l'existence de Dieu
 - **L'objection** (William Clifford (1877) ; repris par les « nouveaux athées » des années 2000) : Avoir la foi, c'est tenir pour vrai ce qu'on ne peut pas montrer. Or, écrit Clifford, il est mauvais « toujours, partout et pour quiconque » de croire quelque chose sur des indices insuffisants. La foi serait donc un défaut de méthode présenté comme une vertu.
@@ -145,7 +147,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-159 Des gens aussi compétents pensent le contraire
 
-**Verdict provisoire :** Ouvert (un seul juge)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
 
 - **Vise :** La certitude religieuse et, au même titre, la certitude athée
 - **L'objection** (David Christensen et Richard Feldman (années 2000), Philip Kitcher (2014)) : Des personnes aussi intelligentes, honnêtes et informées que moi étudient les mêmes arguments et concluent l'inverse. Rien d'indépendant de ma conclusion ne montre que c'est moi qui raisonne le mieux. Je devrais donc baisser fortement ma confiance, voire suspendre mon jugement sur Dieu.
@@ -153,11 +155,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** « J'ai mieux pesé les raisons » : chaque camp peut le dire, donc cela ne départage personne. Qu'une règle conseille parfois de douter d'elle-même ne la rend pas fausse. Et si l'on prend les philosophes comme pairs, l'équilibre n'est pas parfait : 67 % penchent vers l'athéisme et 19 % vers le théisme dans l'enquête PhilPapers 2020, ce qui compte comme indice sans rien trancher.
 - **Ce qui changerait le verdict :** Une règle admise sur ce qu'il faut faire quand des pairs sont en désaccord, ou un moyen indépendant de savoir quel camp juge le mieux en matière religieuse.
 - **Motif du juge 1 :** La règle « baisse ta confiance devant un désaccord entre pairs » est défendue et refusée par des philosophes sérieux, et l'on discute aussi de qui compte comme pair. L'argument vise d'ailleurs autant l'athée sûr de lui que le croyant.
+- **Motif du juge 2 :** Faut-il baisser sa confiance quand des gens aussi compétents pensent l'inverse ? Les philosophes sont eux-mêmes partagés sur cette règle, et chaque camp a des raisons sérieuses.
 - **Sources :** S-316, S-023
 
 ## O-160 Le pari de Pascal marche pour n'importe quel dieu
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Le pari de Pascal présenté comme raison suffisante de devenir chrétien, pas l'existence de Dieu
 - **L'objection** (Denis Diderot (1746), J. L. Mackie (1982)) : Pascal dit : pariez sur Dieu, la mise est limitée et le gain infini. Mais le même calcul vaut pour tout dieu qui promettrait un bonheur infini : un imam raisonnerait tout aussi bien ainsi, notait Diderot. Ces dieux se contredisent, et certains pourraient punir le mauvais pari. Le pari ne dit donc pas en quoi croire.
@@ -170,7 +173,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-161 Le dilemme d'Euthyphron
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** L'idée que le bien et le mal dépendent de Dieu, pas son existence
 - **L'objection** (Platon (IVe siècle av. J.-C.), repris par de nombreux philosophes modernes) : Dieu commande-t-il une chose parce qu'elle est bonne, ou est-elle bonne parce qu'il la commande ? Dans le premier cas, le bien existe avant lui et ne dépend pas de lui. Dans le second, la cruauté deviendrait bonne s'il l'ordonnait, et « Dieu est bon » ne voudrait plus rien dire. Dans les deux cas, Dieu ne fonde pas la morale.
@@ -183,7 +186,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-162 Le bien et le mal existent très bien sans Dieu
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** L'argument « sans Dieu, pas de morale », pas l'existence de Dieu
 - **L'objection** (Erik Wielenberg, David Enoch, Russ Shafer-Landau (XXIe siècle)) : « Torturer un enfant pour s'amuser est mal » est vrai, que Dieu existe ou non. Des philosophes soutiennent que de telles vérités sont premières, un peu comme celles des mathématiques : elles n'ont besoin d'aucun auteur. La morale n'est donc ni une preuve de Dieu ni une raison d'en avoir besoin.
@@ -196,7 +199,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-163 Une morale de carotte et de bâton
 
-**Verdict :** Juges en désaccord (juge 1 : affaibli ; juge 2 : tient)
+**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** La morale religieuse fondée sur le ciel et l'enfer
 - **L'objection** (Argument courant, dans l'esprit de Kant (XVIIIe siècle) ; très répandu en ligne) : Faire le bien pour gagner le ciel ou éviter l'enfer, c'est être prudent, pas être bon. L'incroyant qui aide sans rien attendre agit plus moralement. La religion ramène donc la morale à un marché ou à la peur d'un gendarme.
@@ -209,7 +212,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-164 Les croyants ne sont pas meilleurs que les autres
 
-**Verdict provisoire :** Tient (un seul juge)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
 
 - **Vise :** L'idée qu'il faut croire en Dieu pour bien se conduire, pas l'existence de Dieu
 - **L'objection** (Argument courant ; données réunies par John Michael Kelly, Stephanie Kramer et Azim Shariff (2024)) : Dans 34 pays sondés, 45 % des gens (médiane) disent qu'il faut croire en Dieu pour être moral. Les mesures ne suivent pas. Une synthèse de 237 échantillons (811 663 personnes) trouve un lien de 0,06, sur une échelle qui va jusqu'à 1, entre la religion et les bonnes actions réellement observées. Traduit grossièrement : entre une personne plus religieuse et une moins religieuse prises au hasard, la première fait mieux 52 à 53 fois sur 100, selon la méthode de calcul. On peut donc être bon sans croire.
@@ -217,11 +220,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Rien de cela ne sauve l'idée visée : les non-croyants se conduisent à très peu près aussi bien. L'écart entre ce que les plus religieux disent d'eux et ce qu'ils font peut aussi venir d'une image flatteuse de soi, piste que les auteurs retiennent. Si la foi transforme les gens, l'effet moyen est trop petit pour servir de signe de Dieu.
 - **Ce qui changerait le verdict :** Des études solides, fondées sur des actes et non sur des déclarations, montrant un écart net et causé par la foi.
 - **Motif du juge 1 :** Un lien aussi faible montre que des non-croyants se conduisent bien, ce qui suffit contre l'idée que la foi est nécessaire pour être moral. La réponse déplace le sujet sans défendre cette idée.
+- **Motif du juge 2 :** L'idée visée, qu'il faudrait croire en Dieu pour bien se conduire, est contredite par un écart aussi petit entre croyants et non-croyants. La réponse défend la religion sur d'autres points, sans sauver cette idée.
 - **Sources :** S-321, S-320
 
 ## O-165 Adorer un Dieu, c'est renoncer à juger par soi-même
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu qui mériterait une obéissance sans aucune condition
 - **L'objection** (James Rachels (1971, version de 1997)) : Dieu, par définition, mérite d'être adoré. Adorer, c'est reconnaître à quelqu'un un droit illimité d'être obéi. Or une personne morale garde toujours le dernier mot sur ce qu'elle juge bien : elle ne peut céder ce jugement à personne. Aucun être ne peut donc mériter l'adoration, et Dieu ne peut pas exister.
@@ -234,7 +238,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-166 La religion est la cause de la plupart des guerres
 
-**Verdict :** Réfuté (juge 1 : réfuté ; juge 2 : réfuté)
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
 
 - **Vise :** L'affirmation historique « la plupart des guerres viennent de la religion »
 - **L'objection** (Idée très répandue ; Sam Harris et Charles Kimball (années 2000)) : Croisades, guerres de religion, djihad, Irlande du Nord, Proche-Orient : l'histoire serait surtout faite de tueries au nom de Dieu. La foi rend l'ennemi diabolique et tout compromis impossible. Sans religion, la plupart des guerres n'auraient pas eu lieu.
@@ -247,7 +251,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-167 Croisades, Inquisition, bûchers : on a tué au nom de Dieu
 
-**Verdict provisoire :** Ouvert (un seul juge)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
 
 - **Vise :** La prétention des Églises à être guidées par Dieu, pas l'existence de Dieu
 - **L'objection** (Voltaire (XVIIIe siècle) et la critique moderne des Églises) : Pendant des siècles, des chrétiens ont tué et torturé en disant obéir à Dieu, avec l'accord de papes et de théologiens. Ce n'étaient pas des dérapages isolés, mais des institutions avec leurs juges et leurs règles. Une Église guidée par un Dieu d'amour ne devrait pas produire cela.
@@ -255,11 +259,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Quelques milliers de gens tués pour leurs idées par une institution qui se dit sainte suffisent à poser le problème. Montrer que d'autres ont fait pire n'excuse rien. Dire « ce n'étaient pas de vrais chrétiens » est trop facile quand les juges suivaient les règles de l'Église de leur temps. Le reproche fait à l'institution reste donc entier.
 - **Ce qui changerait le verdict :** Des archives montrant que ces violences ont été imposées aux Églises contre leur volonté affaibliraient encore l'objection. Une doctrine officielle qui les présenterait toujours comme voulues par Dieu la renforcerait.
 - **Motif du juge 1 :** Les faits sont établis, et ils pèsent lourd contre une Église qui serait un guide moral sûr. Mais beaucoup de croyants pensent que Dieu guide son Église sans empêcher les fautes graves de ses chefs : tout dépend de ce que « guidée par Dieu » veut dire.
+- **Motif du juge 2 :** Les faits sont établis, et comparer avec d'autres crimes ne répond pas au reproche. Mais tout dépend de ce que « guidée par Dieu » promet : beaucoup de croyants y voient une aide sur l'essentiel, pas une garantie contre les fautes graves, ce que le critique juge trop commode.
 - **Sources :** S-334, S-323
 
 ## O-168 L'Église contre la science : l'affaire Galilée
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** L'autorité des Églises sur le savoir et l'accord entre foi et science
 - **L'objection** (J. W. Draper et A. D. White (XIXe siècle) dans sa version populaire ; Gregory Dawes (2016) dans sa version savante) : Galilée disait vrai : la Terre tourne. En 1633, l'Inquisition l'oblige à renier cette idée et l'assigne à résidence jusqu'à sa mort ; le livre de Copernic reste à l'Index, la liste des livres interdits, jusqu'en 1835. Ce serait le cas typique d'une guerre permanente entre la foi et la science, où la foi finit toujours par reculer.
@@ -267,11 +272,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Même devant une preuve incomplète, on n'a pas répondu à Galilée par des arguments, mais par un procès. Le tribunal l'a condamné comme « véhémentement suspect d'hérésie » pour une idée vraie, au nom de la Bible : il s'est donc trompé dans le domaine où il disait avoir autorité. Dawes, qui a réexaminé les documents du procès, soutient qu'il s'agissait bien d'un conflit entre religion et science.
 - **Ce qui changerait le verdict :** Une étude large montrant que les Églises ont freiné la science la plupart du temps renforcerait l'objection. Montrer que la Bible n'a joué aucun rôle dans la condamnation l'affaiblirait.
 - **Motif du juge 1 :** L'erreur et la contrainte exercée sur Galilée sont réelles et touchent l'autorité de l'Église sur la nature. La « guerre permanente » entre foi et science, elle, est rejetée par la plupart des historiens.
+- **Motif du juge 2 :** La « guerre permanente » entre foi et science est rejetée par la plupart des historiens. Mais l'erreur d'un tribunal d'Église, qui a condamné une idée vraie au nom de la Bible, reste un coup réel contre son autorité sur le savoir.
 - **Sources :** S-324
 
 ## O-169 L'Église enseignait la Terre plate et a tué Hypatie pour sa science
 
-**Verdict :** Réfuté (juge 1 : réfuté ; juge 2 : réfuté)
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
 
 - **Vise :** Le christianisme accusé d'avoir éteint la science antique pendant mille ans
 - **L'objection** (Récit fixé au XIXe siècle (Washington Irving, Antoine-Jean Letronne) ; très répandu en ligne) : Au Moyen Âge, l'Église aurait enseigné que la Terre était plate, et Christophe Colomb aurait dû braver cette croyance. Des chrétiens avaient déjà massacré la savante Hypatie, à Alexandrie, en 415, parce qu'elle faisait de la science. La religion aurait ainsi éteint le savoir antique pour mille ans.
@@ -284,7 +290,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-170 Les Églises ont justifié l'esclavage
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Les Églises comme guides moraux clairs et sûrs, pas l'existence de Dieu
 - **L'objection** (Critique ancienne, reprise par des abolitionnistes croyants et par des athées modernes) : Posséder un être humain est un mal évident. Si Dieu guidait ses Églises, elles l'auraient dit nettement dès le début. Or, pendant des siècles, des chrétiens ont eu des esclaves et l'ont justifié. La grande Convention baptiste du Sud, aux États-Unis, reconnaît que l'esclavage a joué un rôle dans sa fondation en 1845, et le Vatican a demandé pardon en 2023 pour l'usage fait de bulles papales du XVe siècle contre des peuples autochtones.
@@ -297,7 +303,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-171 Les abus sexuels et leur couverture par l'Église
 
-**Verdict provisoire :** Tient (un seul juge)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
 
 - **Vise :** L'Église catholique en France comme institution moralement fiable dans la protection des mineurs, pas l'existence de Dieu
 - **L'objection** (Associations de victimes ; commission indépendante présidée par Jean-Marc Sauvé (CIASE, 2021)) : L'Église catholique se présente comme un guide moral. Or, en France, de 1950 à 2020, environ 216 000 personnes, adultes aujourd'hui, ont été agressées pendant leur minorité par des prêtres ou des religieux (entre 165 000 et 270 000), et 330 000 en comptant les laïcs liés à l'Église. La commission conclut que l'institution a longtemps voulu d'abord se protéger, avec une indifférence « complète et même cruelle » envers les victimes. Sur ce point, elle n'a pas été digne de la confiance qu'elle réclamait.
@@ -305,11 +311,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Des statisticiens publics ont réexaminé l'enquête : la marge est incertaine, mais l'ordre de grandeur leur paraît acceptable. Hors famille et amis, l'Église est le milieu le plus touché : 1,16 % des adultes ont été agressés enfants par une personne liée à elle, contre 0,34 % à l'école publique. La commission parle d'un phénomène systémique, pas de quelques cas isolés. Rappeler que Dieu n'est pas en cause est juste, mais ne répond pas au reproche.
 - **Ce qui changerait le verdict :** Une nouvelle enquête, mieux échantillonnée, donnant un ordre de grandeur bien plus faible, ou des archives montrant que l'institution signalait et sanctionnait normalement ces actes.
 - **Motif du juge 1 :** L'ampleur et la protection de l'institution sont établies par une enquête que l'Église avait elle-même demandée, et la dispute porte sur la marge du chiffre. Dire que Dieu n'est pas en cause est juste, mais ce n'est pas la cible.
+- **Motif du juge 2 :** Contre la cible précise, la fiabilité de l'institution pour protéger les mineurs, les conclusions de la commission sont solides. La discussion porte sur la marge du chiffre, pas sur le caractère systémique ni sur la couverture des faits.
 - **Sources :** S-327
 
 ## O-172 Un Dieu masculin au service des hommes
 
-**Verdict :** Juges en désaccord (juge 1 : affaibli ; juge 2 : tient)
+**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** L'image masculine de Dieu et les institutions qui réservent l'autorité aux hommes, pas l'existence d'un créateur
 - **L'objection** (Mary Daly (1973), Rosemary Radford Ruether et la philosophie féministe de la religion) : Les religions monothéistes parlent de Dieu au masculin : Père, Seigneur, Roi. Cette image a servi à placer l'homme au-dessus de la femme dans la famille, l'Église et la loi. Des philosophes féministes y voient une idole : un Dieu dessiné à l'image des hommes qui commandaient. Ce Dieu-là ressemble à une invention.
@@ -322,7 +329,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-173 Un Dieu d'amour ne condamnerait pas l'homosexualité
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** La morale sexuelle enseignée au nom de Dieu par l'Église catholique et d'autres, pas l'existence de Dieu
 - **L'objection** (Critique courante depuis les années 1970, portée aussi par des chrétiens) : Le Catéchisme catholique dit les actes homosexuels « intrinsèquement désordonnés ». Or une relation aimante entre adultes consentants ne fait de tort à personne. Ce rejet blesse : dans une enquête américaine auprès de jeunes LGBT, avoir des parents dont la religion condamne l'homosexualité allait avec environ deux fois plus de tentatives de suicide dans l'année. Un Dieu d'amour ne peut pas vouloir cela.
@@ -335,7 +342,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-174 « Dieu est mort »
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** La foi chrétienne comme base commune de la culture et de la morale en Europe
 - **L'objection** (Friedrich Nietzsche, *Le Gai Savoir*, § 125 (1882) et § 343 (1887)) : Nietzsche ne parle pas d'un décès : il dit que la foi au Dieu chrétien n'est plus croyable en Europe. L'événement est immense, car toute une morale reposait dessus. Il serait malhonnête de garder cette morale en faisant comme si le sol tenait encore. Il faut avoir le courage de créer ses propres valeurs.
@@ -343,11 +350,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Nietzsche visait l'Europe, et il y a vu juste en bonne partie : en 2020, les chrétiens étaient passés sous la moitié de la population en France (46 %) et au Royaume-Uni (49 %). Les personnes sans religion augmentent malgré une natalité plus faible, parce que beaucoup quittent la foi de leur enfance. Mais cela mesure ce que les gens croient, pas ce qui est vrai.
 - **Ce qui changerait le verdict :** Un retour durable de la foi en Europe démentirait le diagnostic. Pour devenir un argument contre Dieu, il faudrait montrer que la foi recule parce que ses raisons ont été réfutées.
 - **Motif du juge 1 :** Le recul de la foi comme base commune est réel dans plusieurs pays d'Europe. Mais ce constat ne montre ni que cette foi n'est plus croyable, ni que la morale tombe avec elle, ni qu'il faut créer ses propres valeurs.
+- **Motif du juge 2 :** Le recul de la foi comme base commune est réel dans une partie de l'Europe. Mais « plus croyable » décrit une société et non la vérité, et l'idée que toute la morale tombe avec la foi, ou qu'il faut créer ses valeurs, est contestée par des croyants comme par des athées.
 - **Sources :** S-332, S-320
 
 ## O-175 Mieux vaut que Dieu n'existe pas
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** L'idée que l'existence de Dieu serait une bonne nouvelle pour tous et, chez Schellenberg, un Dieu parfaitement bon
 - **L'objection** (Thomas Nagel (1997), Guy Kahane (2011), J. L. Schellenberg (2018)) : « J'espère qu'il n'y a pas de Dieu », écrit Nagel. Un Dieu qui voit tout supprime l'intimité ; s'il nous a faits pour son propre but, nous sommes ses outils ; s'il commande, nous restons des enfants. Pour certains, une vie bâtie sur l'indépendance perdrait son sens. On peut même aller plus loin : un Dieu parfait n'enlèverait aucun vrai bien à personne, donc si son existence en enlève un, il n'existe pas.

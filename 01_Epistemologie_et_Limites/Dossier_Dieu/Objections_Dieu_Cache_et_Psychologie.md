@@ -17,33 +17,33 @@ tags: [recherche, dieu, dossier, contre]
 | :--- | :--- | :--- |
 | O-026 | Des gens sincères ne croient pas, sans faute de leur part | Tient |
 | O-027 | La croyance en Dieu suit la carte du monde | Ouvert |
-| O-028 | Que deviennent ceux qui n’ont jamais entendu parler de Jésus ? | Tient (provisoire) |
+| O-028 | Que deviennent ceux qui n’ont jamais entendu parler de Jésus ? | Tient |
 | O-029 | S’il existait, Dieu pourrait se montrer clairement | Ouvert |
-| O-030 | Dieu se tait même pour ceux qui le cherchent de tout leur cœur | Ouvert (provisoire) |
+| O-030 | Dieu se tait même pour ceux qui le cherchent de tout leur cœur | Ouvert |
 | O-031 | Les premiers humains n’avaient pas l’idée d’un Dieu unique | Ouvert |
-| O-032 | Les religions se contredisent, donc elles sont sans doute toutes fausses | Affaibli (provisoire) |
+| O-032 | Les religions se contredisent, donc elles sont sans doute toutes fausses | Affaibli |
 | O-033 | Des gens aussi intelligents et honnêtes que vous pensent le contraire | Ouvert |
-| O-034 | « Vous êtes déjà athée de tous les autres dieux, j’en retire un de plus » | Affaibli (provisoire) |
+| O-034 | « Vous êtes déjà athée de tous les autres dieux, j’en retire un de plus » | Affaibli |
 | O-035 | Tous les anciens dieux sont morts, le vôtre suivra | Affaibli |
 | O-036 | Né ailleurs, vous auriez une autre religion | Affaibli |
 | O-037 | Des expériences et des conversions dans tous les sens | Tient |
 | O-038 | Notre cerveau voit des êtres partout, et Dieu en serait un effet | Affaibli |
 | O-039 | L’homme a fait Dieu à son image | Affaibli |
-| O-040 | On croit par besoin : le désir d’un père et la peur de la mort | Affaibli (provisoire) |
+| O-040 | On croit par besoin : le désir d’un père et la peur de la mort | Affaibli |
 | O-041 | La religion est l’opium du peuple | Affaibli |
 | O-042 | Les dieux qui punissent auraient été inventés pour tenir les foules | Affaibli |
-| O-043 | Les prophètes étaient peut-être épileptiques | Affaibli (provisoire) |
+| O-043 | Les prophètes étaient peut-être épileptiques | Affaibli |
 | O-044 | Un casque magnétique ferait rencontrer Dieu en laboratoire | Réfuté |
-| O-045 | Une drogue peut donner la même rencontre avec Dieu | Ouvert (provisoire) |
-| O-046 | « Tout ce que vous demanderez, je le ferai » : les prières restent sans effet | Tient (provisoire) |
+| O-045 | Une drogue peut donner la même rencontre avec Dieu | Ouvert |
+| O-046 | « Tout ce que vous demanderez, je le ferai » : les prières restent sans effet | Tient |
 | O-047 | Pourquoi Dieu ne guérit-il jamais les amputés ? | Tient |
 | O-048 | On compte les prières exaucées et on oublie les autres | Tient |
-| O-049 | Les plus intelligents et les grands savants ne croient pas | Affaibli (provisoire) |
-| O-050 | Les pays les moins croyants vont très bien | Affaibli (provisoire) |
+| O-049 | Les plus intelligents et les grands savants ne croient pas | Affaibli |
+| O-050 | Les pays les moins croyants vont très bien | Affaibli |
 
 ## O-026 Des gens sincères ne croient pas, sans faute de leur part
 
-**Verdict :** Tient (juge 1 : ouvert ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
 
 - **Vise :** Un Dieu personnel parfaitement aimant, toujours ouvert à une relation consciente avec chacun
 - **L'objection** (John L. Schellenberg, depuis 1993) : Un Dieu parfaitement aimant voudrait que chacun puisse entrer en relation avec lui à tout moment, sauf celui qui lui ferme la porte. Or on ne peut pas commencer une relation avec quelqu’un dont on ignore l’existence. Pourtant, des gens cherchent honnêtement, ne refusent rien, et ne croient pas. Donc ce Dieu-là n’existe pas.
@@ -56,7 +56,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-027 La croyance en Dieu suit la carte du monde
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : affaibli)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu aimant qui voudrait être connu de tous les humains dès cette vie
 - **L'objection** (Stephen Maitzen, 2006) : L’Arabie saoudite compte au moins 95 % de croyants en un Dieu unique ; la Thaïlande, bouddhiste à 95 %, en compte au plus 5 % (chiffres de Maitzen). Les raisons données pour expliquer l’incroyance, comme un cœur mal disposé ou le besoin de mûrir, ne peuvent pas être vingt fois plus fréquentes d’un pays à l’autre. Si la religion est un produit de l’histoire et de la culture, cette carte est exactement ce qu’on attend. Elle est donc un indice contre un Dieu qui voudrait être connu de tous.
@@ -69,7 +69,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-028 Que deviennent ceux qui n’ont jamais entendu parler de Jésus ?
 
-**Verdict provisoire :** Tient (un seul juge)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
 
 - **Vise :** La doctrine stricte « pas de salut sans foi explicite en Jésus avant la mort », tenue avec un Dieu juste qui aime tout le monde et veut le salut de tous
 - **L'objection** (Objection très ancienne ; discutée aujourd’hui par John Hick et William L. Craig) : Selon une estimation démographique, environ 55 milliards d’humains sur 117 sont nés avant l’an 1, soit 47 %. S’y ajoutent les peuples d’Amérique, d’Océanie et d’ailleurs, restés sans contact avec le christianisme pendant des siècles. S’il faut croire en Jésus avant de mourir pour être sauvé, une grande part de l’humanité est exclue sans y être pour rien. Un Dieu juste qui veut le salut de tous ne ferait pas cela.
@@ -77,11 +77,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** La première réponse ne réfute pas l’objection : elle lui donne raison contre la doctrine stricte. L’hypothèse de Craig est logiquement possible, mais rien ne permet de la vérifier. Elle suppose que des peuples entiers, nés au mauvais endroit, auraient tous dit non, ce qui ressemble à une défense construite pour la circonstance.
 - **Ce qui changerait le verdict :** Une raison indépendante de penser que tous les non-évangélisés perdus auraient refusé, ou une explication montrant qu’exiger une foi impossible à avoir peut être juste.
 - **Motif du juge 1 :** Contre la doctrine stricte jointe à un Dieu juste qui veut sauver tout le monde, les réponses solides abandonnent la doctrine. L'hypothèse de Craig est seulement possible en logique, et rien ne la rend plausible à l'échelle de peuples entiers.
+- **Motif du juge 2 :** Contre la doctrine stricte jointe à un Dieu qui veut le salut de tous, l'objection reste entière. La plupart des réponses abandonnent cette doctrine, et l'hypothèse de Craig est seulement possible, sans rien qui la rende croyable.
 - **Sources :** S-186, S-187, S-188
 
 ## O-029 S’il existait, Dieu pourrait se montrer clairement
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu tout-puissant qui veut que les humains sachent qu’il existe
 - **L'objection** (Argument courant ; formes proches chez Theodore Drange et J. L. Schellenberg) : Un Dieu tout-puissant pourrait se faire connaître sans ambiguïté : une voix entendue par tous, un message inscrit dans le ciel, des signes publics et répétés. S’il veut être connu, cela ne lui coûterait rien. Or nous avons des textes anciens, des témoignages et des expériences privées. L’une des rares recherches directes, celle d’un message caché dans la plus vieille lumière de l’univers, n’a rien trouvé d’évident. Cette discrétion s’explique plus simplement s’il n’y a personne.
@@ -94,7 +95,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-030 Dieu se tait même pour ceux qui le cherchent de tout leur cœur
 
-**Verdict provisoire :** Ouvert (un seul juge)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
 
 - **Vise :** Un Dieu qui promet d’être trouvé par ceux qui le cherchent sincèrement
 - **L'objection** (Variante de l’argument de J. L. Schellenberg, fréquente dans les récits de perte de la foi) : Jésus promet : « Cherchez, et vous trouverez », car « celui qui cherche trouve » (Matthieu 7.7-8). Pourtant, des croyants prient pendant des années sans rien sentir, et certains perdent la foi après avoir tout essayé. Mère Teresa décrit dans ses lettres environ 45 ans de vide et une « terrible séparation » d’avec Dieu. Un père aimant ne reste pas muet devant un enfant qui l’appelle, surtout quand cet enfant souffre.
@@ -102,11 +103,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Cette lecture aide ceux qui gardent la foi, mais elle ne dit rien de ceux qui ont cherché aussi sincèrement et l’ont perdue. Si la présence ressentie compte pour Dieu et si son absence compte comme une étape vers lui, aucune expérience ne peut plus démentir la promesse.
 - **Ce qui changerait le verdict :** Un signe distinctif, fixé d’avance, qui séparerait la « nuit obscure » d’une simple absence. Ou une étude suivant sur la durée des personnes qui cherchent sincèrement.
 - **Motif du juge 1 :** Le croyant dit que trouver n'est pas ressentir et que la promesse ne fixe pas de délai ; l'autre camp répond qu'une promesse que rien ne peut démentir ne dit plus grand-chose. Le cas de ceux qui cherchent sincèrement et perdent la foi reste sérieux, sans être décisif.
+- **Motif du juge 2 :** La réponse suppose que trouver Dieu peut se faire sans rien sentir et sans délai ; l'objection suppose qu'un chercheur sincère devrait finir par trouver de façon reconnaissable. Ceux qui perdent la foi après une vraie recherche pèsent lourd, mais leur cas ne peut pas être tranché de l'extérieur.
 - **Sources :** S-185, S-189, S-207
 
 ## O-031 Les premiers humains n’avaient pas l’idée d’un Dieu unique
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : affaibli)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu unique et aimant qui aurait voulu une relation consciente avec les humains dès le début
 - **L'objection** (Jason Marsh, 2013) : Une reconstitution fondée sur 33 sociétés de chasseurs-cueilleurs place l’animisme, l’idée que la nature est animée par des esprits, à la racine des religions. Un dieu créateur suprême n’apparaît que dans 39 % de ces sociétés, et un créateur actif dans la vie des hommes dans 15 %. Pendant des dizaines de milliers d’années, des humains n’auraient donc pas cru en Dieu, faute d’en avoir l’idée, et sans rien refuser. Un Dieu qui veut être connu de tous n’aurait pas fait des esprits aussi mal orientés.
@@ -119,7 +121,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-032 Les religions se contredisent, donc elles sont sans doute toutes fausses
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** Les religions révélées particulières et, par extension, l’idée de Dieu
 - **L'objection** (David Hume, 1748 ; Bertrand Russell, XXe siècle) : Jésus est Dieu pour le christianisme, il ne l’est pas pour l’islam, et le bouddhisme se passe de créateur. Sur ces points, une seule de ces doctrines au plus peut être vraie. Or toutes s’appuient sur le même genre de preuves : textes sacrés, miracles, témoignages. Hume en conclut que les miracles des religions rivales s’affaiblissent les uns les autres, comme des témoins qui se contredisent. Le plus probable est que la méthode est mauvaise et que toutes se trompent.
@@ -127,11 +129,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Une leçon sérieuse demeure. La méthode « mon texte sacré et mes témoins me le disent » se trompe forcément dans la plupart des cas, puisqu’elle mène à des conclusions opposées. Celui qui l’emploie doit donc montrer, avec des raisons que les autres peuvent examiner, pourquoi elle marcherait chez lui.
 - **Ce qui changerait le verdict :** Montrer que toutes les religions ont vraiment des preuves de même force ferait remonter l’argument. Une religion aux preuves nettement meilleures, reconnues hors de ses rangs, le ferait tomber.
 - **Motif du juge 1 :** « Une seule au plus est vraie » ne donne pas « toutes sont fausses », et encore moins « pas de Dieu ». La version modeste tient : une méthode qui mène à des résultats opposés doit être justifiée autrement.
+- **Motif du juge 2 :** « Une seule au plus est vraie » ne donne pas « toutes sont fausses », et encore moins « pas de Dieu ». La version modeste tient : s'appuyer seulement sur un texte sacré et des témoins est une méthode qui se trompe souvent, donc il faut des raisons vérifiables par les autres.
 - **Sources :** S-191, S-192
 
 ## O-033 Des gens aussi intelligents et honnêtes que vous pensent le contraire
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : affaibli)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** La certitude d’avoir raison contre les autres religions et contre les incroyants, pas l’existence de Dieu elle-même
 - **L'objection** (Richard Feldman, 2007 ; J. L. Schellenberg, 2000) : Sur Dieu, des personnes également informées, intelligentes et sincères arrivent à des conclusions opposées. Quand deux bons élèves trouvent deux résultats différents à la même addition, aucun ne devrait rester sûr de lui avant d’avoir vérifié. Ici, il n’existe pas de moyen neutre de vérifier. Il faudrait donc suspendre son jugement, et le croyant devrait devenir agnostique.
@@ -144,7 +147,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-034 « Vous êtes déjà athée de tous les autres dieux, j’en retire un de plus »
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** Le Dieu unique des monothéismes, présenté comme un dieu parmi d’autres
 - **L'objection** (Stephen F. Roberts, slogan sur Usenet vers 1995 ; Richard Dawkins ; version plus exigeante de John Loftus) : Vous ne croyez ni à Zeus, ni à Thor, ni à des milliers d’autres dieux. Vous les écartez parce que les preuves manquent et que leurs récits ressemblent à des inventions humaines. Appliquez le même examen à votre propre Dieu, comme si vous n’aviez pas grandi avec lui. Vous comprendrez alors pourquoi d’autres l’écartent aussi.
@@ -152,11 +155,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** La version modeste survit : il faut juger sa propre religion avec la même sévérité que celle des autres. Et le Dieu que les fidèles prient n’est pas seulement une cause première : il parle, choisit un peuple, répond aux demandes. Sur ces points, la comparaison avec les anciens dieux redevient légitime.
 - **Ce qui changerait le verdict :** Montrer que les raisons d’écarter Zeus s’appliquent une par une au Dieu unique ferait remonter l’argument. Un examen aussi sévère des deux côtés, réussi par une seule religion, le ferait tomber.
 - **Motif du juge 1 :** Rejeter mille dieux n'oblige pas à rejeter le dernier, surtout si les raisons de croire en lui sont d'un autre type. La demande de juger sa religion aussi sévèrement que les autres reste juste.
+- **Motif du juge 2 :** Rejeter tous les dieux sauf un n'oblige pas à rejeter le dernier, et les raisons d'écarter Zeus ne valent pas toutes contre un Dieu cause de tout. La règle de prudence reste bonne : examiner sa propre religion aussi sévèrement que celle des autres.
 - **Sources :** S-193
 
 ## O-035 Tous les anciens dieux sont morts, le vôtre suivra
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Le Dieu des religions actuelles
 - **L'objection** (H. L. Mencken, 1922 ; argument très repris en ligne) : Jupiter ou Huitzilopochtli ont eu des temples, des prêtres et des fidèles sincères, et presque plus personne ne les prie. Mencken dressait en 1922 une longue liste de ces dieux « du plus haut rang », crus par des millions de gens et tous oubliés. Si tant de dieux tenus pour certains étaient des inventions, le plus raisonnable est de penser que le Dieu actuel en est une de plus.
@@ -169,7 +173,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-036 Né ailleurs, vous auriez une autre religion
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** La confiance du croyant dans sa propre religion
 - **L'objection** (Montaigne, XVIe siècle ; John Stuart Mill, XIXe ; John Hick, XXe) : En Inde, en Israël, au Nigeria et en Thaïlande, au moins 95 % des adultes gardent la religion de leur enfance. Né à Riyad, un chrétien convaincu serait très probablement un musulman convaincu. Sa croyance vient donc du hasard de la naissance, pas d’un contact avec la vérité. Une croyance qui change avec l’adresse des parents ne mérite pas une grande confiance.
@@ -182,7 +186,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-037 Des expériences et des conversions dans tous les sens
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L’expérience intérieure ou la conversion présentée comme preuve d’une religion précise
 - **L'objection** (Discuté par William James, 1902, et par la philosophie de la religion actuelle) : Certains font l’expérience d’un Dieu créateur et parfait, d’autres d’une conscience immense et impersonnelle, d’autres encore d’un vide ultime. Des gens se convertissent dans chaque direction, y compris vers l’incroyance, avec la même certitude intime. Ces expériences décrivent des réalités incompatibles. Le sentiment intérieur de vérité ne permet donc pas de savoir quelle religion est vraie.
@@ -195,7 +199,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-038 Notre cerveau voit des êtres partout, et Dieu en serait un effet
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** La croyance en Dieu prise comme indice de son existence
 - **L'objection** (Stewart Guthrie, Pascal Boyer et Justin Barrett pour le mécanisme ; la conclusion sceptique est ajoutée par d’autres) : Mieux vaut prendre le vent pour un lion que l’inverse : l’évolution nous aurait donné un détecteur d’êtres vivants trop sensible. Ajoutez notre habitude de deviner des intentions et notre goût pour les histoires un peu étranges, et vous obtenez des esprits, puis des dieux. Cette machine fabriquerait des dieux qu’il y en ait ou non. Que tant de gens croient en Dieu n’est donc pas un indice qu’il existe.
@@ -208,7 +212,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-039 L’homme a fait Dieu à son image
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Le Dieu personnel, et surtout la prétention de connaître sa volonté
 - **L'objection** (Xénophane, VIe siècle av. J.-C. ; Ludwig Feuerbach, 1841 ; étude de Nicholas Epley, 2009) : Xénophane remarquait déjà que les dieux des Éthiopiens sont noirs et ceux des Thraces roux aux yeux bleus. Feuerbach en a fait une théorie : Dieu est l’homme agrandi et projeté dans le ciel. Des psychologues l’ont testé en 2009 : les croyants prêtent à Dieu leurs propres opinions plus encore qu’ils ne les prêtent aux autres gens. Et quand on modifie leur avis, celui qu’ils attribuent à Dieu bouge avec. Dieu fonctionne comme un miroir.
@@ -221,7 +225,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-040 On croit par besoin : le désir d’un père et la peur de la mort
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** La croyance en un Dieu protecteur et en une vie après la mort
 - **L'objection** (Sigmund Freud, 1927 ; l’idée que la peur a créé les dieux est antique) : Selon Freud, la religion exauce nos vœux les plus anciens : un père protecteur, une justice finale, une vie qui ne s’arrête pas. Une croyance qui tombe aussi exactement sur nos désirs est suspecte. Et puisqu’on connaît sa source psychologique, on n’a plus besoin de supposer qu’elle est vraie.
@@ -229,11 +233,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Freud ajoute que cette découverte change beaucoup notre attitude, et il a raison sur un point : quand on souhaite fort une chose, il faut exiger de meilleures preuves. La même synthèse laisse aussi penser que la peur est la plus forte chez les indécis, ce qui va avec l’idée d’une foi qui rassure. L’argument ne réfute pas Dieu, mais il retire sa valeur de preuve à « j’en ai besoin, je le sens ».
 - **Ce qui changerait le verdict :** Des données montrant que la peur ou le désir suffisent à produire la foi, et que celle-ci disparaît avec eux, le renforceraient. Une foi fréquente là où elle contrarie tous les désirs l’affaiblirait.
 - **Motif du juge 1 :** L'origine d'une croyance dans un désir ne montre pas qu'elle est fausse, Freud le dit lui-même, et le lien mesuré avec la peur de la mort est faible. L'argument retire seulement sa valeur de preuve au besoin ressenti.
+- **Motif du juge 2 :** L'origine d'une croyance ne dit pas si elle est vraie, Freud l'admet, et le lien mesuré avec la peur de la mort est faible. Il reste une bonne règle : le désir de croire n'est pas une preuve et demande plus de prudence.
 - **Sources :** S-199, S-200
 
 ## O-041 La religion est l’opium du peuple
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** La religion comme institution et comme consolation ; Dieu par extension
 - **L'objection** (Karl Marx, 1843-1844) : Pour Marx, la religion est « le soupir de la créature opprimée » : un calmant face à une misère réelle, qui aide aussi à la supporter sans rien changer. Des faits vont dans ce sens : une étude mondiale montre que les gens deviennent plus religieux après un tremblement de terre proche. Si la croyance monte avec le malheur, c’est qu’elle sert à consoler, pas à décrire le monde.
@@ -246,7 +251,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-042 Les dieux qui punissent auraient été inventés pour tenir les foules
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Le Dieu moral qui voit tout, récompense et punit
 - **L'objection** (Ara Norenzayan et ses collègues pour la théorie des « grands dieux » ; la conclusion « donc Dieu est une invention » est ajoutée par d’autres) : Dans un village, tout le monde se surveille ; dans une ville d’inconnus, il est plus facile de tricher. Les groupes qui croyaient en un dieu qui voit tout et punit auraient mieux coopéré, auraient grandi et remplacé les autres. Le Dieu moral des grandes religions serait donc un outil de contrôle social sélectionné par l’histoire, pas une découverte.
@@ -259,7 +264,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-043 Les prophètes étaient peut-être épileptiques
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** L’origine divine des visions fondatrices
 - **L'objection** (Hypothèse médicale ancienne à propos de Paul, de Mahomet ou de Jeanne d’Arc, reprise dans la vulgarisation des neurosciences) : Certaines crises d’épilepsie du lobe temporal, une zone située sur le côté du cerveau, s’accompagnent d’extase, de voix et du sentiment d’une présence divine. Des récits fondateurs y ressemblent : Paul tombe, voit une lumière, entend une voix et reste aveugle trois jours. Si un trouble du cerveau suffit à produire cela, Dieu n’est plus nécessaire pour expliquer les révélations.
@@ -267,11 +272,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** La comparaison avec la pomme a une limite : les autres peuvent toucher la pomme. Quand une vision n’a pas de contrôle extérieur, et que l’on connaît des causes naturelles capables de produire la même chose, l’explication naturelle garde un avantage. On ne peut pas la prouver pour Paul, mais on ne peut pas non plus l’écarter.
 - **Ce qui changerait le verdict :** Un dossier historique assez détaillé pour poser un vrai diagnostic, ce qui est peu probable. Ou, dans l’autre sens, une vision ancienne contenant une information vérifiable et impossible à connaître.
 - **Motif du juge 1 :** Un diagnostic à vingt siècles de distance n'est pas vérifiable, ces crises sont rares, et une cause dans le cerveau ne dit pas si l'expérience est vraie ou fausse. Reste une explication naturelle possible, qui baisse la valeur de preuve des visions.
+- **Motif du juge 2 :** Un diagnostic à vingt siècles de distance n'est pas vérifiable, ces crises sont rares, et une cause dans le cerveau ne dit pas si l'expérience est vraie. Il reste qu'une explication naturelle est possible et qu'une vision sans contrôle extérieur est une preuve faible.
 - **Sources :** S-204, S-207
 
 ## O-044 Un casque magnétique ferait rencontrer Dieu en laboratoire
 
-**Verdict :** Réfuté (juge 1 : réfuté ; juge 2 : réfuté)
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
 
 - **Vise :** Les expériences de présence divine et, à travers elles, l’existence de Dieu
 - **L'objection** (Michael Persinger, années 1980 à 2010, très repris dans la presse) : Le chercheur Michael Persinger a construit un « casque de Dieu » qui envoie de faibles champs magnétiques sur les tempes. Selon ses résultats, jusqu’à 80 % des gens sentiraient alors une présence invisible. On saurait donc déclencher la rencontre avec Dieu en appuyant sur un bouton. Dieu ne serait qu’un effet du cerveau.
@@ -284,7 +290,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-045 Une drogue peut donner la même rencontre avec Dieu
 
-**Verdict provisoire :** Ouvert (un seul juge)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : affaibli)
 
 - **Vise :** La valeur de preuve des expériences mystiques
 - **L'objection** (Argument courant depuis les années 1960 ; données de Roland Griffiths et son équipe, 2019) : Des milliers de personnes disent avoir rencontré Dieu ou une « réalité ultime » sous psilocybine, LSD, ayahuasca ou DMT. Une enquête de 2019 a comparé leurs récits à ceux de gens qui n’avaient rien pris : ils se ressemblent de façon frappante. Environ deux tiers de ceux qui se disaient athées avant ne le faisaient plus après. Si une molécule suffit à produire l’expérience et la conviction, l’expérience ne prouve rien sur Dieu.
@@ -292,11 +298,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Avec une lunette, on peut vérifier autrement que l’étoile est là ; avec une drogue, ce contrôle manque. Les mêmes substances font aussi voir des choses que personne ne croit réelles. Sans critère pour trier, l’expérience reste un indice faible pour ceux qui ne l’ont pas vécue.
 - **Ce qui changerait le verdict :** Un critère indépendant qui séparerait les rencontres véritables des hallucinations. Ou des informations vérifiables, obtenues pendant ces expériences et impossibles à connaître autrement.
 - **Motif du juge 1 :** Produire l'expérience par une molécule fait baisser sa valeur de preuve, mais ne montre pas qu'elle est toujours trompeuse. Voir la drogue comme une illusion ou comme une ouverture dépend de ce que chacun admet au départ, même si le manque de contrôle extérieur pèse contre l'expérience.
+- **Motif du juge 2 :** Qu'une molécule déclenche l'expérience ne montre pas que l'expérience est toujours trompeuse, donc « ne prouve rien » est trop fort. Mais sans contrôle extérieur, elle reste un indice faible, surtout pour ceux qui ne l'ont pas vécue.
 - **Sources :** S-206, S-207
 
 ## O-046 « Tout ce que vous demanderez, je le ferai » : les prières restent sans effet
 
-**Verdict provisoire :** Tient (un seul juge)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
 
 - **Vise :** La promesse biblique d’exaucement, comprise au sens littéral et sans condition
 - **L'objection** (Critique courante ; essais cliniques menés de 1988 à 2006) : Jésus promet : « Tout ce que vous demanderez en priant, croyez que vous l’avez reçu, et vous le verrez s’accomplir » (Marc 11.24), et « tout ce que vous demanderez en mon nom, je le ferai » (Jean 14.13). Or des croyants sincères prient pour un enfant malade, et l’enfant meurt. Le plus grand essai sur des malades priés pendant leurs soins trouve 52 % de complications avec prière, contre 51 % sans, parmi ceux qui ne savaient pas si l’on priait pour eux. Prise au mot, la promesse est fausse.
@@ -304,11 +311,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Ces conditions donnent raison à l’objection : telle qu’elle est écrite chez Marc et chez Jean, la promesse ne tient pas sans ajout. Et avec la clause « si Dieu le veut », tous les résultats deviennent compatibles avec elle : elle ne prédit plus rien qu’on puisse constater.
 - **Ce qui changerait le verdict :** Des essais solides et reproduits montrant un effet net de la prière. Ou un argument montrant que ces phrases ne pouvaient pas être comprises comme une promesse générale par leurs premiers lecteurs.
 - **Motif du juge 1 :** Prise au mot et sans condition, la promesse est démentie par l'expérience et par le Nouveau Testament lui-même (Luc 22.42). Ajouter « si Dieu le veut » sauve la foi, mais abandonne la lecture visée.
+- **Motif du juge 2 :** Prise à la lettre et sans condition, la promesse est démentie par l'expérience la plus courante. La réponse ajoute des conditions tirées d'autres textes, donc elle abandonne la lecture visée.
 - **Sources :** S-125, S-126, S-207
 
 ## O-047 Pourquoi Dieu ne guérit-il jamais les amputés ?
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Un Dieu qui accorderait régulièrement, à la prière, des guérisons physiques visibles
 - **L'objection** (Marshall Brain, site du même nom, années 2000 ; la remarque est plus ancienne à propos de Lourdes) : On attribue à la prière des guérisons de cancers, de douleurs ou de paralysies, des maux qui peuvent aussi reculer seuls ou avoir été mal diagnostiqués. Une jambe amputée, elle, ne repousse jamais chez l’humain, et ce miracle-là serait indiscutable. Or c’est justement là que les guérisons s’arrêtent. Si Dieu guérissait sur demande, rien n’expliquerait que ses miracles évitent les seuls cas sans ambiguïté.
@@ -321,7 +329,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-048 On compte les prières exaucées et on oublie les autres
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L’idée que Dieu répond aux prières, appuyée sur des témoignages personnels
 - **L'objection** (Anecdote antique reprise par Francis Bacon, 1620) : On montrait à un sceptique les tableaux offerts par des rescapés de naufrages qui avaient prié ; il demanda où étaient les portraits des noyés qui avaient prié aussi. Nous retenons ce qui confirme nos idées et oublions le reste : c’est le biais de confirmation. Le calcul est simple : trois prières par semaine pour des choses qui ont une chance sur dix d’arriver donnent en moyenne une quinzaine d’« exaucements » par an, par pur hasard. Les témoignages ne prouvent donc pas que Dieu répond.
@@ -334,7 +342,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-049 Les plus intelligents et les grands savants ne croient pas
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** L’idée que la raison ou la science conduisent à Dieu ; Dieu par extension
 - **L'objection** (Argument courant ; études de Miron Zuckerman, d’Edward Larson et Larry Witham) : Une synthèse de 89 études trouve un lien négatif entre intelligence et religiosité. À l’Académie des sciences américaine, 7 % seulement des membres interrogés en 1998 disaient croire en un Dieu personnel, contre près de 28 % des grands savants de 1914. Une vaste enquête de 2020 compte environ 67 % d’athées parmi les philosophes, contre 19 % de croyants. Quand ceux qui réfléchissent le mieux ne croient pas, c’est un indice sérieux.
@@ -342,11 +350,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Les philosophes, eux, étudient ces arguments, et la majorité n’est pas convaincue. On peut soupçonner que les croyants évitent ces métiers, mais ce soupçon vaut dans l’autre sens pour les facultés de théologie. L’argument ne prouve pas que Dieu n’existe pas, mais il suffit contre ceux qui disent que la raison y mène tout droit.
 - **Ce qui changerait le verdict :** Des études qui suivraient les mêmes personnes et montreraient que l’examen des arguments, et non le milieu, fait perdre ou gagner la foi.
 - **Motif du juge 1 :** Le lien avec l'intelligence est très faible, et l'avis de savants d'un autre domaine n'est pas une preuve. Le désaccord des philosophes compte contre l'idée que la raison mène tout droit à Dieu, mais la fiche oublie que les spécialistes de philosophie de la religion sont, eux, en majorité croyants.
+- **Motif du juge 2 :** Le lien avec l'intelligence est très faible, il varie selon les pays, et être savant ne rend pas expert sur Dieu. L'avis majoritaire des philosophes reste un indice contre l'idée que la raison mène tout droit à Dieu.
 - **Sources :** S-209
 
 ## O-050 Les pays les moins croyants vont très bien
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** L’idée que la foi est nécessaire à une société bonne ; la vérité de la religion par extension
 - **L'objection** (Argument courant ; Phil Zuckerman, Gregory Paul, années 2000) : Les pays les plus religieux sont en général les plus pauvres, alors que le Japon ou les Pays-Bas, où les gens sans religion sont majoritaires, comptent parmi les plus riches et les plus sûrs. La part des sans-religion a encore augmenté dans le monde entre 2010 et 2020. On vit donc bien sans Dieu, et la foi recule quand on n’en a plus besoin. Cela ressemble au destin d’une béquille, pas à celui d’une vérité.
@@ -354,6 +363,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Ces faits suffisent contre une affirmation très répandue : sans Dieu, une société s’effondrerait. Et si la foi rendait les peuples meilleurs ou mieux protégés, on s’attendrait à le voir dans les comparaisons entre pays, ce qui n’est pas le cas. L’argument ne touche donc pas l’existence de Dieu, mais il touche ceux qui la défendent par ses bienfaits.
 - **Ce qui changerait le verdict :** Pour l’affirmation sociale, un effondrement durable de sociétés sécularisées à cause de la perte de la foi. Pour l’existence de Dieu, aucune statistique de ce genre ne peut trancher.
 - **Motif du juge 1 :** L'existence de pays peu croyants et prospères suffit contre l'idée que la foi est nécessaire à une société bonne. Mais passer de « on vit bien sans » à « ce n'est pas vrai » est une faute de raisonnement.
+- **Motif du juge 2 :** Les faits suffisent contre l'idée qu'une société s'effondre sans la foi. Mais passer de « on vit bien sans » à « c'est faux » ne suit pas, et le lien entre richesse et recul religieux ne prouve pas une cause.
 - **Sources :** S-202, S-194
 
 ## Liens du coffre

@@ -2,41 +2,61 @@
 
 # logos-audit
 
-Coffre de recherche en Markdown (Obsidian) sur les questions **vérifiables** liées à l'histoire des textes chrétiens, aux conjectures associées et à la logique formelle. Le travail est mené par deux agents : Claude Code (recherche et synthèse) et Codex (contre-expertise).
+**Peut-on prouver que Dieu existe ? Que valent les preuves, et que valent les objections ?**
 
-> [!warning] Avertissement épistémologique
-> Ce dépôt ne cherche ni à prouver ni à réfuter l'existence de Dieu ou la vérité d'une foi. Il sépare ce qui est établi, ce qui est probable, ce qui est débattu et ce qui relève de la métaphysique. Une déduction valide n'établit pas la vérité de ses prémisses. La datation d'un manuscrit n'établit pas la vérité de son contenu. Les textes sont produits par des modèles d'IA, qui peuvent se tromper ou inventer des références : seules les sources marquées `verifie` dans le registre ont été ouvertes et contrôlées.
+Ce projet passe au crible les arguments pour et contre Dieu avec la même grille dans les deux sens. Des IA cherchent, écrivent et se contredisent. Chaque affirmation a une source, et les preuves logiques sont vérifiées par ordinateur. Tout est public et refaisable.
 
-## Méthode
+> [!IMPORTANT]
+> Ce dépôt ne prétend ni prouver ni réfuter Dieu. **Aucune des 225 entrées examinées ne prouve que Dieu existe, et aucune ne prouve qu'il n'existe pas.** Les textes sont écrits par des IA et aucun spécialiste humain ne les a encore relus.
 
-1. Chaque fiche porte un en-tête YAML avec son statut épistémique et son niveau de confiance.
-2. L'agent auteur rédige, l'autre agent attaque : deux cycles de revue au maximum.
-3. Un désaccord persistant est remis à un humain au lieu d'être prolongé.
-4. Les nouvelles pistes sont notées dans un backlog et ne sont pas traitées dans la session qui les découvre.
+## Où aller ?
 
-Le détail est dans [`_agents/PROTOCOL.md`](_agents/PROTOCOL.md).
-
-## Architecture
-
-| Chemin | Contenu |
+| Vous voulez… | Ouvrez |
 | :--- | :--- |
-| `00_INDEX.md` | Tableau de bord, point d'entrée du coffre |
-| `_agents/` | Protocole, file des tâches, journal de relais, backlog, revues |
-| `01_Epistemologie_et_Limites/` | Limites de la science et de l'IA, non-prouvé |
-| `02_Domaines_Prouvables_IA/` | Domaines où une méthode mesurable existe |
-| `03_Logique_Formelle_et_Preuves/` | Preuve ontologique, conjectures, squelette Lean 4 |
-| `04_Sources_et_References.md` | Registre bibliographique |
-| `CLAUDE.md` / `AGENTS.md` | Instructions d'entrée de Claude Code et de Codex |
+| **Comprendre, sans bagage particulier** | [Comprendre le projet](GRAND_PUBLIC/Comprendre.md) |
+| Parcourir les arguments un par un | [Tous les arguments, sur une page](GRAND_PUBLIC/Tous_les_arguments.md) |
+| **Vérifier vous-même les preuves** | [Vérifier les preuves](DEV/Verifier_les_preuves.md) |
+| Prendre une piste ouverte | [Pistes ouvertes](DEV/Pistes_ouvertes.md) |
+| **Contribuer**, avec ou sans IA | [CONTRIBUTING.md](CONTRIBUTING.md) |
+| Reprendre le travail là où l'IA s'est arrêtée | [Mémoire du projet](DEV/Memoire_du_projet.md) |
 
-## Utilisation
+## Résultats
 
-Ouvrir le dossier comme coffre Obsidian. Les liens internes sont des `[[wikilinks]]`.
+### 225 arguments jugés
 
-Vérification du squelette Lean 4 (toolchain fixée dans `lean-toolchain`) :
+<!-- bilan : tableau écrit par dossier.mjs, ne pas modifier -->
 
-```sh
-cd 03_Logique_Formelle_et_Preuves/lean4_skeleton
-lake build
-```
+| | Réfuté | Affaibli | Ouvert | Tient | Juges en désaccord | Total |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Objections **contre** Dieu | 10 | 66 | 47 | 47 | 5 | 175 |
+| Arguments **pour** Dieu | 10 | 24 | 16 | 0 | 0 | 50 |
 
-La compilation contrôle que les énoncés sont bien typés. Les théorèmes marqués `sorry` ne sont pas démontrés.
+<!-- fin du bilan -->
+
+« Tient » vaut contre la **cible précise** de l'argument, souvent étroite pour les objections (une lecture littérale du Déluge, par exemple). Ce n'est donc pas un score. Règles, accord entre juges et limites : [bilan complet](01_Epistemologie_et_Limites/Dossier_Dieu/Dossier_Dieu_Bilan.md).
+
+### Ce que vous pouvez vérifier vous-même
+
+| Résultat | Preuve |
+| :--- | :--- |
+| Une « preuve de la nécessité de la Trinité » publiée en 2026 demande trois éléments distincts à un type qui n'en a que deux. Sa condition est impossible à remplir. | [Fiche](03_Logique_Formelle_et_Preuves/Preuve_de_la_Trinite_AFP.md), [Isabelle](03_Logique_Formelle_et_Preuves/isabelle_controle/Controle.thy), [Lean](03_Logique_Formelle_et_Preuves/lean4_skeleton/Trinite_AFP.lean) |
+| L'argument de Gödel, dans la version de Scott, est valide, mais ses axiomes rendent nécessaire tout ce qui est vrai. Sa version de 1970 se contredit. (Résultats déjà connus, revérifiés ici.) | [Fiche](03_Logique_Formelle_et_Preuves/Preuve_Ontologique_Godel.md), [Lean](03_Logique_Formelle_et_Preuves/lean4_skeleton/Ontologique.lean) |
+| La variante d'Anderson évite ce défaut, et l'on sait dire quel axiome le ramène. | [Fiche](03_Logique_Formelle_et_Preuves/lean4_skeleton/Lean4_Squelette.md), [Lean](03_Logique_Formelle_et_Preuves/lean4_skeleton/Anderson.lean) |
+| L'IA Enoch, qui date les manuscrits de la mer Morte, annonce 79 % de résultats « réalistes ». Avec un critère très proche (80,7 %), le hasard seul en donnerait déjà 57,8 %. | [Fiche](02_Domaines_Prouvables_IA/Datation_et_Paleographie_IA.md), [script](_agents/scripts/enoch_permutation.mjs) |
+| Un calcul célèbre donne à Dieu 67 % de chances d'exister. En changeant un seul de ses six chiffres, on obtient 17 % ou 95 %. | [Fiche](01_Epistemologie_et_Limites/Tests_empiriques_de_Dieu.md) |
+
+## Ce qu'on trouve dans le dépôt
+
+| Dossier | Contenu |
+| :--- | :--- |
+| [`GRAND_PUBLIC/`](GRAND_PUBLIC/) | Explications simples et liste des arguments |
+| [`DEV/`](DEV/) | Vérifier, reprendre, contribuer |
+| [`01_Epistemologie_et_Limites/`](01_Epistemologie_et_Limites/) | Ce que la science et l'IA peuvent trancher, [tests déjà tentés](01_Epistemologie_et_Limites/Tests_empiriques_de_Dieu.md), dossier pour et contre Dieu |
+| [`02_Domaines_Prouvables_IA/`](02_Domaines_Prouvables_IA/) | Datation, archéologie, style, manuscrits, astronomie |
+| [`03_Logique_Formelle_et_Preuves/`](03_Logique_Formelle_et_Preuves/) | Preuves vérifiées en Lean 4 et Isabelle |
+| [`04_Sources_et_References.md`](04_Sources_et_References.md) | Toutes les sources, avec ce qui a été réellement lu |
+| [`_agents/`](_agents/) | Règles de travail, journal, revues, scripts et données |
+
+## Une erreur ? Un meilleur argument ?
+
+C'est le but. Ouvrez une [issue](https://github.com/martin-nts44/logos-audit/issues/new/choose) : pas besoin de savoir coder. Un argument bien réfuté vaut autant qu'un argument confirmé, d'où qu'il vienne.

@@ -3,900 +3,1575 @@
   "id": "O-001",
   "verdict": "affaibli",
   "motif": "La contradiction exige que la bonté exclue même un mal inséparable d’un bien. La possibilité de choix libres que Dieu ne pourrait dicter suffit à laisser cette prémisse sans preuve.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-002",
   "verdict": "affaibli",
   "motif": "La possibilité que tous choisissent bien ne garantit pas que Dieu puisse obtenir ce résultat en laissant chacun décider. La réplique dépend d’une autre conception de la liberté.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-003",
+  "verdict": "ouvert",
+  "motif": "La réponse suppose qu'une bonté forgée par ses propres choix vaut mieux qu'une bonté reçue ; l'objection le nie, avec les bébés morts et Dieu lui-même en exemple. Ce jugement de valeur n'est tranché par aucun des deux camps.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-004",
   "verdict": "tient",
   "motif": "Si un enfant peut grandir auprès de Dieu sans choix moral terrestre, les épreuves ne sont pas indispensables à chacun. Le nombre exact de décès ne change rien à ce contre-exemple.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-005",
   "verdict": "ouvert",
   "motif": "Limiter les conséquences atroces préserverait de nombreux choix et protégerait les victimes. Reste à savoir si les mêmes responsabilités seraient possibles avec une telle garantie de secours.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-006",
   "verdict": "ouvert",
   "motif": "Le poids des souffrances apparemment gratuites dépend de nos chances de reconnaître une justification éventuelle. Multiplier les cas ne règle pas la question si une même raison peut tous les couvrir.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-007",
   "verdict": "tient",
   "motif": "Le rôle biologique des douleurs et leur persistance sans bénéfice apparent donnent un indice comparatif en faveur de l’indifférence. D’autres indices pourraient le compenser sans annuler cette observation.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-008",
   "verdict": "ouvert",
   "motif": "La confiance reste possible si la véracité divine est mieux fondée que nos attentes sur les maux permis. Le débat porte sur les raisons de traiter ces deux jugements différemment.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-009",
   "verdict": "tient",
   "motif": "Une seule maladie animale antérieure aux humains suffit contre la thèse universelle. Restreindre la faute aux humains ou invoquer les anges change la cause proposée.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-010",
   "verdict": "ouvert",
   "motif": "Les douleurs protectrices expliquent mal les souffrances prolongées de nombreuses proies. La possibilité de produire les mêmes biens avec moins de souffrance reste discutée, car une création achevée ne précise pas comment y parvenir.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-011",
   "verdict": "ouvert",
   "motif": "La stabilité des lois et la vulnérabilité des bâtiments expliquent une partie du risque. Le désaccord subsiste sur les moyens de prévenir certaines catastrophes sans compromettre d’autres biens.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-012",
   "verdict": "ouvert",
   "motif": "La nécessité de variations biologiques ne justifie aucune agonie particulière. L’objection dépend de ce qu’on peut raisonnablement conclure de l’absence de raison visible pour l’enfant.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-013",
   "verdict": "tient",
   "motif": "Un bénéfice collectif ne dit pas comment Dieu reste bon envers chaque victime. La réparation personnelle envisagée par Adams ajoute justement ce qui manque aux raisons générales visées.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-014",
   "verdict": "ouvert",
   "motif": "Les délivrances bibliques fragilisent l’idée que toute intervention détruirait la liberté. Reste à savoir si comprendre en partie la bonté divine impose de comprendre cette absence de secours.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-015",
   "verdict": "ouvert",
   "motif": "Les miracles admis obligent à expliquer pourquoi certains secours seraient prioritaires. Le désaccord porte sur ce que la bonté exige quand une intervention sert aussi de signe.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-016",
   "verdict": "ouvert",
   "motif": "Un seuil imprécis laisse possible un excès massif de souffrance. Le désaccord porte sur la quantité de mal qu’on pourrait éviter en préservant les biens recherchés.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-017",
+  "verdict": "tient",
+  "motif": "L'inégalité massive selon le lieu et l'époque de naissance contredit un dosage selon le mérite ou la force. Les textes chrétiens cités rejettent eux-mêmes cette idée, et un dosage invisible n'explique rien.",
+  "alerte": "« Environ 15 % des enfants meurent au Niger » doit préciser l'âge : ce chiffre correspond plutôt à la mort avant 15 ans. Avant 5 ans, les estimations récentes sont autour de 11 à 12 %.",
+  "juge": "claude"
+ },
+ {
+  "id": "O-018",
+  "verdict": "ouvert",
+  "motif": "Des souffrances qui détruisent la personne sont un vrai problème pour Hick, qui ne s'en sort qu'en prolongeant la formation après la mort. Cette suite est justement une prémisse que le critique refuse et que le croyant peut admettre.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-019",
   "verdict": "tient",
   "motif": "Même si la victime approuve finalement sa vie, cet accord ne montre pas pourquoi il fallait permettre la torture. La félicité finale seule laisse cette question entière.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-020",
   "verdict": "tient",
   "motif": "Même une privation peut engager la responsabilité de celui qui aurait pu y remédier. La théorie du mal comme manque ne justifie donc pas à elle seule sa permission.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-021",
   "verdict": "affaibli",
   "motif": "Que les maux survenus soient finalement réparés ne rend pas préférable de les laisser arriver. La croyance peut affaiblir une motivation à secourir sans abolir le devoir.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-022",
   "verdict": "tient",
   "motif": "Être représenté peut expliquer qu’on subisse des conséquences sans avoir agi. Il manque toujours une raison d’attribuer au nouveau-né une faute personnelle.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-023",
+  "verdict": "ouvert",
+  "motif": "L'argument suppose que la faute est finie et close ; les défenseurs répondent qu'elle continue ou qu'elle se mesure à Dieu. Ces prémisses sont contestables, surtout celle du rang de l'offensé, mais pas démontrées fausses.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-024",
   "verdict": "ouvert",
   "motif": "La liberté du damné ne décharge pas le créateur de sa décision initiale. La conclusion dépend toutefois du jugement que toute existence vouée à cette fin est un tort envers celui qui la reçoit.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-025",
   "verdict": "ouvert",
   "motif": "Le retournement des justifications oblige à expliquer pourquoi on privilégie le bien. Sa portée dépend du lien contesté entre connaissance parfaite, liberté et volonté du bien.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-026",
   "verdict": "tient",
   "motif": "Pour la cible qui promet une relation consciente toujours accessible, un chercheur sincère incapable de croire pose directement problème. Espérer que quelqu’un existe ne suffit pas à reconnaître sa présence, et un délai abandonne la disponibilité permanente.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-027",
   "verdict": "affaibli",
   "motif": "La transmission sociale explique une part du regroupement même si Dieu existe. La persistance des écarts reste gênante pour une connaissance universelle dès cette vie.",
-  "alerte": "Le plafond de 5 % de monothéistes en Thaïlande ne découle pas de l’affiliation bouddhiste, qui ne mesure pas directement les croyances individuelles."
+  "alerte": "Le plafond de 5 % de monothéistes en Thaïlande ne découle pas de l’affiliation bouddhiste, qui ne mesure pas directement les croyances individuelles.",
+  "juge": "codex"
+ },
+ {
+  "id": "O-028",
+  "verdict": "tient",
+  "motif": "Contre la doctrine stricte jointe à un Dieu qui veut le salut de tous, l'objection reste entière. La plupart des réponses abandonnent cette doctrine, et l'hypothèse de Craig est seulement possible, sans rien qui la rende croyable.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-029",
   "verdict": "ouvert",
   "motif": "Des signes plus clairs pourraient informer sans forcer l’amour. Leur absence pèse selon la priorité qu’un tel Dieu donnerait à une reconnaissance publique par rapport à ses autres buts.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-030",
+  "verdict": "ouvert",
+  "motif": "La réponse suppose que trouver Dieu peut se faire sans rien sentir et sans délai ; l'objection suppose qu'un chercheur sincère devrait finir par trouver de façon reconnaissable. Ceux qui perdent la foi après une vraie recherche pèsent lourd, mais leur cas ne peut pas être tranché de l'extérieur.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-031",
   "verdict": "affaibli",
   "motif": "La rareté des créateurs actifs dans l’échantillon pose une difficulté pour une relation universelle dès l’origine. La reconstitution ne permet pas de dater une longue absence de cette croyance dans toute l’humanité.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-032",
+  "verdict": "affaibli",
+  "motif": "« Une seule au plus est vraie » ne donne pas « toutes sont fausses », et encore moins « pas de Dieu ». La version modeste tient : s'appuyer seulement sur un texte sacré et des témoins est une méthode qui se trompe souvent, donc il faut des raisons vérifiables par les autres.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-033",
   "verdict": "affaibli",
   "motif": "Un désaccord entre interlocuteurs compétents donne des raisons de réduire sa certitude. Il ne rend pas obligatoire la suspension de tout jugement lorsque les éléments accessibles à chacun diffèrent.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-034",
+  "verdict": "affaibli",
+  "motif": "Rejeter tous les dieux sauf un n'oblige pas à rejeter le dernier, et les raisons d'écarter Zeus ne valent pas toutes contre un Dieu cause de tout. La règle de prudence reste bonne : examiner sa propre religion aussi sévèrement que celle des autres.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-035",
   "verdict": "affaibli",
   "motif": "La disparition des cultes montre la fragilité d’un appel à la ferveur collective. Elle ne permet pas de classer les croyances actuelles parmi les inventions sans comparer leurs fondements.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-036",
   "verdict": "affaibli",
   "motif": "La transmission de convictions incompatibles justifie de réexaminer une foi héritée. Les chiffres de fidélité familiale ne disent pas quelles raisons chaque adulte a depuis examinées.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-037",
   "verdict": "tient",
   "motif": "Une même certitude accompagne des doctrines incompatibles. La confiance personnelle et l’hypothèse d’une source commune ne donnent aucun moyen de choisir entre elles par cette certitude seule.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-038",
   "verdict": "affaibli",
   "motif": "Les erreurs de détection possibles réduisent la portée du nombre de croyants. Il faudrait encore établir que ce mécanisme explique la diffusion de la croyance aussi bien en l’absence de Dieu.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-039",
   "verdict": "affaibli",
   "motif": "Le déplacement des opinions attribuées à Dieu révèle un biais dans le jugement des croyants. Il ne permet de conclure ni que tout discernement est vain ni que son objet est fictif.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-040",
+  "verdict": "affaibli",
+  "motif": "L'origine d'une croyance ne dit pas si elle est vraie, Freud l'admet, et le lien mesuré avec la peur de la mort est faible. Il reste une bonne règle : le désir de croire n'est pas une preuve et demande plus de prudence.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-041",
   "verdict": "affaibli",
   "motif": "La réaction aux séismes appuie la fonction consolatrice de la religion. Elle ne permet de conclure ni à la passivité politique générale ni à la fausseté des croyances.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-042",
   "verdict": "affaibli",
   "motif": "La coopération peut favoriser la diffusion de la croyance sans expliquer sa naissance ni exclure sa vérité. L’ordre historique incertain fragilise encore le scénario proposé.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-043",
+  "verdict": "affaibli",
+  "motif": "Un diagnostic à vingt siècles de distance n'est pas vérifiable, ces crises sont rares, et une cause dans le cerveau ne dit pas si l'expérience est vraie. Il reste qu'une explication naturelle est possible et qu'une vision sans contrôle extérieur est une preuve faible.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-044",
   "verdict": "refute",
   "motif": "Même une impression de présence produite sur commande ne prouverait pas que toute expérience semblable est illusoire. L’effet magnétique lui-même manque de confirmation indépendante.",
-  "alerte": "Le déclenchement fiable d’une présence par le champ magnétique est douteux au vu de l’essai en double aveugle sans effet."
+  "alerte": "Le déclenchement fiable d’une présence par le champ magnétique est douteux au vu de l’essai en double aveugle sans effet.",
+  "juge": "codex"
+ },
+ {
+  "id": "O-045",
+  "verdict": "affaibli",
+  "motif": "Qu'une molécule déclenche l'expérience ne montre pas que l'expérience est toujours trompeuse, donc « ne prouve rien » est trop fort. Mais sans contrôle extérieur, elle reste un indice faible, surtout pour ceux qui ne l'ont pas vécue.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "O-046",
+  "verdict": "tient",
+  "motif": "Prise à la lettre et sans condition, la promesse est démentie par l'expérience la plus courante. La réponse ajoute des conditions tirées d'autres textes, donc elle abandonne la lecture visée.",
+  "alerte": "« Le plus grand essai recensé » est à préciser : l'essai de Leibovici (2001) portait sur 3 393 patients, contre environ 1 800 pour celui cité ici. Il était rétroactif et très contesté, donc on peut l'écarter, mais il faut le dire.",
+  "juge": "claude"
  },
  {
   "id": "O-047",
   "verdict": "tient",
   "motif": "Des guérisons régulières et visibles rendent surprenante l’absence de repousse humaine solidement documentée. Le récit contesté de Calanda ne suffit pas à expliquer cette répartition.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-048",
   "verdict": "tient",
   "motif": "Compter les seules réussites ne permet pas de savoir si elles dépassent ce que produirait le hasard. Un récit soigneusement vérifié peut lui aussi avoir été sélectionné pour son succès.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-049",
+  "verdict": "affaibli",
+  "motif": "Le lien avec l'intelligence est très faible, il varie selon les pays, et être savant ne rend pas expert sur Dieu. L'avis majoritaire des philosophes reste un indice contre l'idée que la raison mène tout droit à Dieu.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "O-050",
+  "verdict": "affaibli",
+  "motif": "Les faits suffisent contre l'idée qu'une société s'effondre sans la foi. Mais passer de « on vit bien sans » à « c'est faux » ne suit pas, et le lien entre richesse et recul religieux ne prouve pas une cause.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "O-051",
+  "verdict": "affaibli",
+  "motif": "Avec la définition classique (pouvoir tout ce qui n'est pas contradictoire), le paradoxe disparaît ; de plus, pouvoir créer la pierre ne veut pas dire qu'elle existe déjà. Il reste efficace contre la définition naïve « pouvoir faire absolument tout ».",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-052",
   "verdict": "ouvert",
   "motif": "Limiter la puissance aux actes compatibles avec la nature de chacun rendrait la définition trop faible. Reste à savoir si mal agir ajoute réellement un pouvoir ou traduit un défaut de maîtrise.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-053",
   "verdict": "tient",
   "motif": "La logique classique rend toute conclusion dérivable dans ce cas. Une logique qui bloque cette conséquence conserve des règles et abandonne donc la dispense totale revendiquée.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-054",
   "verdict": "ouvert",
   "motif": "La nécessité des vérités arithmétiques ne tranche pas la question de savoir si elles exigent des objets indépendants. Si ces objets existent ainsi, limiter la création aux choses contingentes concède le point visé.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-055",
   "verdict": "ouvert",
   "motif": "Si la croyance divine passée est fixée indépendamment du choix, la conclusion suit. Le désaccord porte sur la possibilité que cette croyance aurait été différente si le choix avait été autre.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-056",
+  "verdict": "affaibli",
+  "motif": "Savoir ce qu'on fera ne force pas à le faire : si Dieu avait choisi autrement, il aurait su autrement. Le dilemme échoue donc, mais il reste une vraie difficulté à parler de choix chez un être qui ne délibère jamais.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "O-057",
+  "verdict": "affaibli",
+  "motif": "Le théorème interdit de ranger toutes les vérités dans un ensemble, mais on peut dire que Dieu connaît chaque vérité sans supposer cet ensemble. Une difficulté réelle demeure sur la façon de parler de « toutes les vérités » sans paradoxe.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-058",
   "verdict": "refute",
   "motif": "Gödel limite ce que peut démontrer un système dont on peut énumérer mécaniquement les axiomes. Rien dans l’omniscience ne lui impose cette méthode.",
-  "alerte": "L’énoncé initial omet la condition d’énumération effective des axiomes, indispensable pour exclure l’arithmétique vraie complète."
+  "alerte": "L’énoncé initial omet la condition d’énumération effective des axiomes, indispensable pour exclure l’arithmétique vraie complète.",
+  "juge": "codex"
+ },
+ {
+  "id": "O-059",
+  "verdict": "refute",
+  "motif": "Le théorème limite ce qu'un programme peut calculer, pas ce qui est vrai ni ce qui peut être su autrement. Le programme contrariant ne gêne qu'une prédiction qu'on lui communique ; « aucun être ne pourrait tout prévoir » ne suit pas.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-060",
   "verdict": "affaibli",
   "motif": "Le dilemme suppose que la phrase autoréférente ait une valeur de vérité déterminée. Répéter ce qu’elle semble dire ne montre pas qu’elle remplisse cette condition.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-061",
   "verdict": "refute",
   "motif": "La possibilité de se croire omniscient à tort ne démontre pas l’impossibilité de l’être. Le raisonnement circulaire confond ce qu’un savoir englobe avec ce qui le justifie.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-062",
   "verdict": "ouvert",
   "motif": "La découverte que le maladroit est soi-même change la conduite. La question est de savoir si elle révèle une vérité inaccessible à autrui ou donne un nouvel accès au même fait.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-063",
   "verdict": "ouvert",
   "motif": "L’objection suppose que le présent ajoute un fait aux événements datés. L’utilité pratique de savoir que le moment est venu ne tranche pas cette question pour un être hors du temps.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-064",
+  "verdict": "ouvert",
+  "motif": "L'argument suppose que créer demande un avant et un après ; la réponse suppose qu'une dépendance sans durée a un sens. Aucune contradiction stricte n'est montrée, mais le passage d'une volonté éternelle à un effet qui commence reste mal expliqué.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-065",
   "verdict": "affaibli",
   "motif": "Un plan immuable peut prévoir un don à condition qu’une demande soit faite. L’objection exclut le changement d’avis et laisse ouverte la justice de cette condition.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-066",
   "verdict": "ouvert",
   "motif": "La nécessité de l’acte ne se transmet au monde que si cet acte détermine son effet. Reste à comprendre comment un choix intentionnel identique pourrait viser des mondes différents.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-067",
+  "verdict": "tient",
+  "motif": "Si toute vérité a une raison qui la rend inévitable et si le point de départ est nécessaire, tout devient nécessaire : la déduction est valide. La réponse de Pruss abandonne l'une des trois thèses, donc elle confirme l'argument contre sa cible.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-068",
   "verdict": "affaibli",
   "motif": "Une raison de favoriser le bien d’autrui peut guider un choix sans combler un manque ni imposer ce choix. Reste à expliquer le choix particulier de créer.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-069",
+  "verdict": "ouvert",
+  "motif": "Tout repose sur la règle « il aurait pu faire mieux, donc il est moins parfait ». Un camp la trouve évidente, l'autre la rejette raisonnablement quand aucun maximum n'existe ; aucune des deux positions n'est démontrée.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-070",
   "verdict": "affaibli",
   "motif": "La contradiction vaut pour une lecture précise du mot « est ». Distinguer les critères pour compter les personnes et les dieux suffit à contester le dilemme, même si cette distinction demande une explication.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-071",
   "verdict": "ouvert",
   "motif": "La distinction des natures évite la contradiction si une seule personne peut disposer de deux accès différents au savoir. La cohérence de cette unité personnelle reste débattue.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-072",
+  "verdict": "affaibli",
+  "motif": "Ne connaître que des personnes avec un corps ne rend pas l'idée contraire incohérente, ce que des athées comme Mackie admettent. La version modeste garde du poids : tout ce qu'on observe lie la pensée à un cerveau.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-073",
   "verdict": "ouvert",
   "motif": "Certains attributs admettent un maximum intelligible, mais leur compatibilité avec une bonté maximale reste à établir. Pouvoir accomplir davantage de bien ne signifie pas forcément devenir meilleur.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-074",
   "verdict": "affaibli",
   "motif": "La contradiction exige que la justice impose toujours la peine entière et que la miséricorde la réduise toujours. Les droits des victimes limitent le pardon sans établir ces deux obligations universelles.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-075",
   "verdict": "affaibli",
   "motif": "La richesse du savoir attribué à Dieu soulève une question sur sa simplicité. Elle ne donne aucune probabilité pour son existence sans modèle de formation aléatoire.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-076",
   "verdict": "affaibli",
   "motif": "Le succès des explications naturelles réduit le besoin d’interventions particulières. Il ne tranche pas la valeur d’une explication de l’existence des lois elles-mêmes.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-077",
+  "verdict": "tient",
+  "motif": "La cible est étroite : Dieu utilisé pour combler une ignorance actuelle. Contre cela l'argument est solide, et des croyants comme Drummond le reprennent ; la réponse défend un autre Dieu que celui visé.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "O-078",
+  "verdict": "affaibli",
+  "motif": "Le « rien » de départ obéit déjà à des lois quantiques, donc la question « pourquoi quelque chose plutôt que rien ? » n'a pas reçu de réponse. Il reste qu'un début de l'univers n'exige pas forcément une matière préalable, dans un modèle encore spéculatif.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "O-079",
+  "verdict": "affaibli",
+  "motif": "L'argument suppose que créer veut dire lancer le monde à un premier instant, alors que la tradition classique parle d'un monde soutenu à chaque moment ; le modèle est en plus une proposition non confirmée. Il garde sa force seulement contre l'idée que le Big Bang prouverait à lui seul un créateur.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-080",
   "verdict": "tient",
   "motif": "Même sous ses hypothèses, le théorème établit que certaines trajectoires ont une longueur passée finie. Cela ne démontre pas un début absolu de toute réalité physique.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-081",
+  "verdict": "affaibli",
+  "motif": "Un total nul n'explique pas pourquoi il y a un monde et des lois, et ce zéro ne vaut clairement que pour un univers fermé. L'argument montre seulement que la conservation de l'énergie n'interdit pas une apparition naturelle.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "O-082",
+  "verdict": "ouvert",
+  "motif": "Le multivers n'est pas observé et sa valeur comme explication est contestée, mais l'objection de la faute de raisonnement l'est tout autant. Chaque camp s'appuie sur une hypothèse que l'autre peut raisonnablement refuser.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-083",
   "verdict": "affaibli",
   "motif": "La faible place occupée par les humains contredit une attente de monde à leur échelle. La priorité que leur donnerait un créateur n’impose toutefois aucune proportion entre importance et étendue.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-084",
   "verdict": "affaibli",
   "motif": "La sélection explique l’adaptation sans exiger une fabrication directe des organes. Elle ne tranche pas la question d’une intention à l’origine du processus.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-085",
   "verdict": "tient",
   "motif": "Le développement hérité explique à la fois le détour et son allongement avec le cou. Aucun avantage comparable du détour chez la girafe ne vient appuyer la conception directe optimale.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-086",
   "verdict": "affaibli",
   "motif": "Vouloir les humains dès le départ laisse place à d’autres fins qui donnent une valeur aux espèces disparues. La souffrance animale soulève une difficulté distincte.",
-  "alerte": "Le chiffre de 96 % est une estimation haute ancienne concernant les espèces marines, extrapolée ici à toutes les espèces."
+  "alerte": "Le chiffre de 96 % est une estimation haute ancienne concernant les espèces marines, extrapolée ici à toutes les espèces.",
+  "juge": "codex"
  },
  {
   "id": "O-087",
   "verdict": "affaibli",
   "motif": "Le hasard relatif aux besoins biologiques ne renseigne pas sur une intention divine. L’histoire évolutive ne manifeste cependant aucun projet humain identifiable par cette méthode.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-088",
   "verdict": "tient",
   "motif": "Les étapes chimiques connues offrent des pistes vérifiables. L’absence de reconstitution complète ne fournit aucune raison de tenir une intervention divine pour indispensable.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-089",
   "verdict": "refute",
   "motif": "La conservation de l’énergie ne démontre ni la clôture causale ni l’impossibilité de toute action extérieure. L’absence de signal expérimental est une conclusion plus limitée.",
-  "alerte": "Déplacer un atome ne crée pas nécessairement d’énergie, car un transfert ou un changement de direction peut conserver le total."
+  "alerte": "Déplacer un atome ne crée pas nécessairement d’énergie, car un transfert ou un changement de direction peut conserver le total.",
+  "juge": "codex"
  },
  {
   "id": "O-090",
   "verdict": "tient",
   "motif": "Les lésions modifient jusqu’aux préférences et au jugement de la personne. L’hypothèse du cerveau instrument ne prévoit pas à elle seule une dépendance aussi profonde, qui rend la survie autonome moins crédible.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-091",
   "verdict": "affaibli",
   "motif": "Une activité antérieure à la prise de conscience ne signale pas forcément une décision arrêtée. Son absence dans certains choix réfléchis limite encore la portée de l’expérience pour la responsabilité morale.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-092",
   "verdict": "affaibli",
   "motif": "La désintégration met en difficulté l’exigence d’une cause qui fixe chaque instant. Elle reste compatible avec une cause probabiliste et ne décrit pas le commencement de l’univers.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-093",
   "verdict": "affaibli",
   "motif": "La contradiction disparaît si les lois décrivent les processus naturels en l’absence d’intervention extérieure. Il reste à évaluer la crédibilité des témoignages.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-094",
   "verdict": "tient",
   "motif": "Les essais ne montrent pas de bénéfice fiable de la prière supplémentaire testée. Les prières éventuelles des proches limitent la portée du résultat sans établir un effet mesurable.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-095",
   "verdict": "tient",
   "motif": "Une pièce indispensable aujourd’hui a pu servir ailleurs ou remplacer un support disparu. La dépendance actuelle des pièces ne fournit donc aucun test positif du dessein.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-096",
   "verdict": "tient",
   "motif": "Même en allongeant les jours, le récit place les plantes avant le Soleil. Les lectures symboliques renoncent justement à la chronologie littérale en cause.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-097",
   "verdict": "tient",
   "motif": "Une population déjà présente ou un couple très ancien abandonne une condition de la cible. La diversité observée et son histoire restent incompatibles avec une origine exclusive récente selon les mécanismes connus.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-098",
   "verdict": "affaibli",
   "motif": "Les machines montrent que certaines opérations abstraites peuvent être automatisées. Leur réussite ne suffit pas à identifier toute pensée à ces opérations.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-099",
+  "verdict": "ouvert",
+  "motif": "Tout dépend de la façon de mesurer la simplicité : pour Swinburne un être sans limites est simple, pour Draper il affirme beaucoup. Les deux camps contestent aussi que le pouvoir explicatif soit égal.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-100",
   "verdict": "affaibli",
   "motif": "La fin de la vie dans cet univers fragilise l’idée qu’il lui servira toujours de demeure. Un but durable peut pourtant se réaliser au-delà de cette phase.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-101",
   "verdict": "tient",
   "motif": "Le total des contributions confirme la lecture en milliers et rend difficile la réduction à quelques troupes. Même sans ratio familial précis, l’ampleur démographique et les traces attendues restent problématiques.",
-  "alerte": "Les 50 garçons par mère ne découlent pas directement des recensements. Les premiers-nés mâles comptés ne donnent pas le nombre de mères, et les hommes recensés ont un âge minimum différent."
+  "alerte": "Les 50 garçons par mère ne découlent pas directement des recensements. Les premiers-nés mâles comptés ne donnent pas le nombre de mères, et les hommes recensés ont un âge minimum différent.",
+  "juge": "codex"
+ },
+ {
+  "id": "O-102",
+  "verdict": "affaibli",
+  "motif": "L'absence de traces pèse lourd contre un départ massif comme dans le récit. Contre une sortie modeste, qui est la cible, elle ne suffit pas, car un petit groupe n'aurait presque rien laissé.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "O-103",
+  "verdict": "tient",
+  "motif": "Contre un compte rendu exact d'une conquête rapide, les fouilles de Jéricho et d'Aï sont très solides. Les réponses (style exagéré, autre site pour Aï) renoncent à l'exactitude ou restent minoritaires.",
+  "alerte": "« Une seule ville, Béthel, correspond aux fouilles » est douteux : Haçor, elle aussi dans la liste de Josué, a une destruction bien attestée au XIIIe siècle av. J.-C., et on la cite d'habitude à côté de Béthel. L'argument tient même avec deux villes.",
+  "juge": "claude"
  },
  {
   "id": "O-104",
   "verdict": "affaibli",
   "motif": "La mention d’une maison de David donne du poids à un fondateur historique. La taille et la puissance du royaume restent bien plus incertaines que son existence.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-105",
   "verdict": "refute",
   "motif": "L’accord de sources indépendantes sur Ézéchias et son tribut suffit à réfuter le rejet de toute valeur historique. Les divergences sur d’autres détails imposent un examen au cas par cas.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-106",
+  "verdict": "tient",
+  "motif": "Contre un déluge mondial pris à la lettre, la géologie, les cernes d'arbres et la quantité d'eau sont décisifs. Les lectures régionale ou symbolique abandonnent la cible au lieu de la défendre.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-107",
   "verdict": "affaibli",
   "motif": "Les parallèles rendent douteuse l’originalité de la trame du déluge. L’inspiration pourrait porter sur la transformation du récit, même si on ne peut la déceler par cette comparaison.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-108",
   "verdict": "affaibli",
   "motif": "L’ordre apparent des événements complique une chronologie commune. La juxtaposition de récits aux visées différentes reste compatible avec une inspiration qui ne garantirait pas cette chronologie.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-109",
   "verdict": "affaibli",
   "motif": "La diversité linguistique ancienne contredit une Babel tardive. Les dates des généalogies et des premiers écrits ne suffisent pas à exclure tout événement plus ancien.",
-  "alerte": "L’attribution des toutes premières tablettes proto-cunéiformes au sumérien est incertaine, car leurs signes comptables indiquent peu la langue parlée."
+  "alerte": "L’attribution des toutes premières tablettes proto-cunéiformes au sumérien est incertaine, car leurs signes comptables indiquent peu la langue parlée.",
+  "juge": "codex"
  },
  {
   "id": "O-110",
   "verdict": "tient",
   "motif": "La structure des âges et les écarts entre traditions rendent la chronologie littérale peu crédible, même sans le calcul proposé. La lecture symbolique renonce à cette chronologie.",
-  "alerte": "Genèse 5 donne neuf triplets complets puis l’âge de Noé à la naissance de ses fils. Les totaux dépendent des deux autres nombres, ce qui compromet le calcul sur trente tirages."
+  "alerte": "Genèse 5 donne neuf triplets complets puis l’âge de Noé à la naissance de ses fils. Les totaux dépendent des deux autres nombres, ce qui compromet le calcul sur trente tirages.",
+  "juge": "codex"
  },
  {
   "id": "O-111",
   "verdict": "affaibli",
   "motif": "Les dates locales et les autres indices suggèrent une rédaction tardive. Ils ne permettent ni d’exclure des animaux importés plus tôt ni de dater tous les souvenirs transmis.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-112",
+  "verdict": "tient",
+  "motif": "Le récit de sa mort et les indices d'une époque plus tardive montrent que Moïse n'a pas écrit tout le Pentateuque. La réponse d'un noyau ancien complété accorde ce point.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-113",
   "verdict": "affaibli",
   "motif": "La diversité des cultes anciens rend plausible une évolution du monothéisme. Les inscriptions ne permettent pas de départager une pratique originelle et un abandon précoce d’une révélation.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-114",
   "verdict": "tient",
   "motif": "La rupture de précision au moment de la mort d’Antiochus favorise une rédaction des visions pendant la crise. Le changement de personnage proposé à cet endroit manque d’indice indépendant.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-115",
+  "verdict": "tient",
+  "motif": "Le texte annonce la ruine de Tyr par Nabuchodonosor, et Ézéchiel 29.18 reconnaît que le siège n'a pas payé. Les réponses (Alexandre, annonce conditionnelle) s'éloignent du texte ou renoncent à la prédiction toujours exacte.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "O-116",
+  "verdict": "affaibli",
+  "motif": "La pluralité d'auteurs est très bien établie et retire à l'annonce de Cyrus sa valeur de prédiction. Mais elle ne touche pas l'autre moitié de la cible : un livre à plusieurs mains peut être tenu pour inspiré.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-117",
   "verdict": "affaibli",
   "motif": "Le délai indiqué à Achaz compromet la prédiction directe de Jésus. La traduction grecque antérieure et le récit de Luc empêchent toutefois de réduire la croyance entière à une erreur de Matthieu.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-118",
   "verdict": "affaibli",
   "motif": "Les indices littéraires et historiques invitent à douter d’une chronique exacte dans ces deux livres. Même une citation de Jonas comme signe ne garantit pas son historicité et ne décide rien pour les autres livres.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-119",
   "verdict": "tient",
   "motif": "Les âges incompatibles attestent une erreur dans au moins une version transmise. Pouvoir la corriger grâce à d’autres manuscrits confirme justement son existence.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-120",
   "verdict": "tient",
   "motif": "Si l’ordre de tuer les nourrissons a réellement été donné, les crimes des adultes ne justifient pas de les viser. L’interprétation figurée écarte cette hypothèse au lieu de la défendre.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-121",
   "verdict": "tient",
   "motif": "Les protections accordées aux esclaves laissent intact le droit de transmettre des personnes en héritage. Justifier cette permission comme concession historique abandonne sa valeur de norme morale parfaite.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-122",
   "verdict": "tient",
   "motif": "Les garanties de procédure et les restrictions ultérieures ne justifient pas la peine elle-même. Le récit du bois impose encore d’expliquer en quoi la mort serait proportionnée à cette faute.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-123",
   "verdict": "affaibli",
   "motif": "L’ordre initial à Abraham reste moralement difficile malgré le dénouement. En revanche, la victoire de Jephté et le silence du narrateur ne suffisent pas à faire de son vœu une exigence divine.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-124",
+  "verdict": "affaibli",
+  "motif": "Décrire le soleil tel qu'on le voit n'est pas enseigner une théorie, et si Dieu existe un miracle ne peut pas être exclu d'avance : « donc c'est un mythe » va trop loin. Reste que la lecture littérale demande un bouleversement planétaire dont on n'a aucune trace, et que l'éclipse colle mal au verset 14.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "O-125",
+  "verdict": "affaibli",
+  "motif": "Les erreurs relevées sont réelles et ruinent l'idée d'une Bible exacte en science. Elles ne suffisent pas contre l'inspiration en général, car beaucoup de croyants admettent un message donné avec les idées fausses de l'époque.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-126",
   "verdict": "affaibli",
   "motif": "Les contacts de Paul et la mention de Jacques chez Josèphe favorisent une personne historique. La rareté des témoignages précoces limite surtout la précision de la biographie.",
-  "alerte": "L’affirmation annexe selon laquelle Nazareth était inexistante se heurte aux vestiges d’occupation du début de l’époque romaine."
+  "alerte": "L’affirmation annexe selon laquelle Nazareth était inexistante se heurte aux vestiges d’occupation du début de l’époque romaine.",
+  "juge": "codex"
+ },
+ {
+  "id": "O-127",
+  "verdict": "refute",
+  "motif": "Les ressemblances précises (vierge, douze disciples, croix, troisième jour) ne se trouvent pas dans les textes anciens sur Horus, Mithra ou Osiris. Des thèmes généraux communs existent, mais cela n'en fait pas une copie.",
+  "alerte": "Nuance : un passage du commentaire d'Hippolyte sur Daniel (début du IIIe siècle) donne déjà le 25 décembre, mais son authenticité est discutée. « Seulement au IVe siècle » vaut donc pour les témoins sûrs.",
+  "juge": "claude"
  },
  {
   "id": "O-128",
   "verdict": "affaibli",
   "motif": "Le silence des sources conservées invite à la prudence sur l’étendue de la renommée de Jésus. La perte des textes et les sujets choisis par les chroniqueurs empêchent de conclure que personne hors du groupe ne l’a remarqué.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-129",
+  "verdict": "affaibli",
+  "motif": "Conclure que tout le paragraphe est un faux dépasse les indices : la thèse la plus courante est un texte authentique retouché, et le livre 20 mentionne encore Jésus. Il reste vrai que ce passage ne peut pas servir de preuve indépendante de la résurrection.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-130",
   "verdict": "tient",
   "motif": "Le contexte des passages explique leur sens ancien sans annonce précise de Jésus. Une relecture à partir de sa vie ne fournit pas la prédiction indépendante requise pour la preuve.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-131",
   "verdict": "tient",
   "motif": "Même les attributions traditionnelles font de Marc un intermédiaire et Luc décrit sa collecte de témoignages. La date et le motif d’un ajout des titres restent conjecturaux, mais la certitude invoquée manque.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-132",
   "verdict": "affaibli",
   "motif": "Le silence des femmes et les consignes sur les lieux créent des tensions réelles. Des visites distinctes ou un récit condensé restent possibles, au prix d’hypothèses supplémentaires.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-133",
+  "verdict": "affaibli",
+  "motif": "Les deux récits peuvent être accordés sans contradiction stricte, donc l'erreur n'est pas démontrée. Mais l'accord demande des détails absents des textes, et la lecture naturelle reste celle de deux traditions différentes, à quoi s'ajoute la citation attribuée à Jérémie.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-134",
   "verdict": "tient",
   "motif": "Les omissions vérifiables chez Matthieu excluent déjà deux listes complètes. Une différence entre filiation légale et biologique pourrait expliquer deux pères sans rétablir les générations manquantes.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-135",
   "verdict": "tient",
   "motif": "Le recensement attesté sous Quirinius reste postérieur à la mort d’Hérode même avec la date tardive proposée. Aucune preuve indépendante ne vient établir le recensement antérieur requis.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-136",
   "verdict": "affaibli",
   "motif": "Les parallèles avec Moïse éclairent la rédaction du récit. Ni ces parallèles ni le silence de sources sélectives ne suffisent à établir son invention.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-137",
   "verdict": "tient",
   "motif": "L’apparition publique de nombreux morts reste sans confirmation indépendante dans les sources invoquées. La lecture symbolique concède précisément la difficulté de la lecture littérale.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-138",
+  "verdict": "tient",
+  "motif": "Les manuscrits montrent clairement que ces deux passages sont des ajouts, et la réponse l'admet. Elle limite seulement les conséquences pour la foi, ce qui n'est pas la cible.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-139",
   "verdict": "affaibli",
   "motif": "Compter les variantes sans tenir compte des copies et de leur accord exagère l’incertitude. Des doutes locaux et la possibilité de changements très anciens demeurent.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-140",
+  "verdict": "affaibli",
+  "motif": "Le style seul ne tranche pas pour les lettres de Paul, et parler de tromperie dans tous les cas est discuté. Mais le dossier contre 2 Pierre reste fort, avec des doutes anciens et modernes, et un seul cas suffirait contre l'idée que chaque lettre est bien de l'auteur nommé.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-141",
   "verdict": "ouvert",
   "motif": "Le langage du jugement et le délai annoncé favorisent la lecture d’une attente imminente. Les images de Daniel et le contexte de la chute du Temple permettent aussi de discuter ce qui devait arriver dans ce délai.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-142",
   "verdict": "refute",
   "motif": "Paul et Pline attestent une dévotion au Christ bien avant Constantin, et Irénée défend déjà quatre Évangiles. La pression impériale à Nicée ne modifie pas cette chronologie.",
-  "alerte": "Le portrait de Jésus comme simple prophète jusqu’en 325 et le choix des quatre Évangiles par Nicée contredisent les sources antérieures et les actes connus."
+  "alerte": "Le portrait de Jésus comme simple prophète jusqu’en 325 et le choix des quatre Évangiles par Nicée contredisent les sources antérieures et les actes connus.",
+  "juge": "codex"
+ },
+ {
+  "id": "O-143",
+  "verdict": "affaibli",
+  "motif": "Une montée lente vers la divinité ne va pas avec les dates : Paul parle déjà d'un Christ préexistant avant les Évangiles. Reste un point sérieux : une croyance précoce des disciples n'est pas forcément l'enseignement de Jésus lui-même.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-144",
   "verdict": "affaibli",
   "motif": "Le rejet de certains textes a pu réduire leur transmission. Cela ne montre ni leur priorité historique ni une volonté de supprimer des témoignages plus fiables.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-145",
   "verdict": "ouvert",
   "motif": "Plusieurs causes ordinaires peuvent se combiner, mais leur fréquence isolée ne donne pas celle de l’ensemble. La comparaison dépend du crédit accordé aux apparitions collectives et de la possibilité initiale du miracle.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-146",
   "verdict": "affaibli",
   "motif": "Des témoignages suffisamment fiables et indépendants pourraient surmonter une faible probabilité initiale. La dépendance entre récits reste une objection sérieuse à examiner dans chaque cas.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-147",
+  "verdict": "affaibli",
+  "motif": "Le « tout ou rien » ne tient pas, car les dossiers n'ont ni la même date ni le même contexte ; celui de Vespasien est pourtant meilleur que présenté, puisque Tacite en parle aussi. Il reste qu'un récit de miracle, à lui seul, ne suffit pas à désigner le vrai Dieu.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-148",
   "verdict": "tient",
   "motif": "Les sources documentent seulement quelques morts et précisent rarement ce qu’une rétractation aurait changé. Paul et Jacques frère de Jésus ne font d’ailleurs pas partie des Douze.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-149",
   "verdict": "affaibli",
   "motif": "L’absence de formule explicite fragilise la prétention à un enseignement évident. Elle laisse possible une déduction à partir de plusieurs passages, dont le sens reste débattu.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-150",
+  "verdict": "ouvert",
+  "motif": "L'argument suppose qu'une peine grave ne peut jamais passer à un innocent, même volontaire ; les défenseurs répondent que ce volontaire est le juge lui-même. Les autres modèles de salut ne défendent pas la cible, ils la quittent.",
+  "alerte": "Mark Murphy est mal placé dans la réponse : à ma connaissance, il juge la substitution pénale incohérente et propose autre chose, la « punition vicariante ». Son idée ne défend donc pas la version visée.",
+  "juge": "claude"
+ },
+ {
+  "id": "O-151",
+  "verdict": "affaibli",
+  "motif": "La théière montre bien qu'on n'a pas à croire faute de réfutation. Mais celui qui affirme « Dieu n'existe pas » doit aussi donner ses raisons, donc l'athée n'est pas dispensé de tout.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-152",
   "verdict": "ouvert",
   "motif": "Le désir divin d’être connu rend plausible l’attente de signes accessibles. Leur degré de clarté attendu et la valeur des indices disponibles restent disputés.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-153",
   "verdict": "ouvert",
   "motif": "La force requise dépend de la probabilité initiale du miracle et de la fiabilité des témoignages pris ensemble. Le calcul fictif ne règle ni l’une ni l’autre.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-154",
   "verdict": "affaibli",
   "motif": "Soustraire une affirmation à toute observation contraire lui retire sa portée comme prévision empirique. Cela ne démontre pas qu’elle soit dépourvue de sens.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-155",
+  "verdict": "ouvert",
+  "motif": "Le rasoir est une bonne règle, mais « la nature suffit » est justement ce que le croyant conteste, pour l'existence du monde et de ses lois. Savoir s'il vaut mieux s'arrêter à l'univers ou à Dieu reste disputé.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-156",
   "verdict": "refute",
   "motif": "Le critère de vérification invoqué laisse passer les phrases qu’il devait exclure. Le proposer comme règle pour les sciences ne démontre plus une absence de sens.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-157",
   "verdict": "affaibli",
   "motif": "La règle des causes ne vise que ce qui commence ou dépend d’autre chose. Il reste à justifier pourquoi la réalité physique elle-même ne pourrait être nécessaire.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-158",
   "verdict": "affaibli",
   "motif": "Une confiance raisonnée peut dépasser la démonstration sans manquer d’indices. La critique vise mieux une certitude que rien ne pourrait corriger.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-159",
+  "verdict": "ouvert",
+  "motif": "Faut-il baisser sa confiance quand des gens aussi compétents pensent l'inverse ? Les philosophes sont eux-mêmes partagés sur cette règle, et chaque camp a des raisons sérieuses.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-160",
   "verdict": "tient",
   "motif": "Plusieurs croyances incompatibles offrent le même gain infini. Les départager exige un critère supplémentaire que le pari seul ne fournit pas.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-161",
   "verdict": "affaibli",
   "motif": "Identifier le bien à une nature divine nécessaire échappe au choix entre décret arbitraire et règle extérieure. Il reste à expliquer pourquoi cette nature ferait autorité.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-162",
   "verdict": "ouvert",
   "motif": "Des devoirs objectifs sans législateur offrent une alternative au fondement divin. Le désaccord porte sur la capacité de vérités premières impersonnelles à obliger quelqu’un.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-163",
   "verdict": "tient",
   "motif": "Agir uniquement pour éviter une peine ou obtenir une récompense relève du calcul personnel. La distinction chrétienne entre peur, salaire et amour confirme la critique de cette motivation précise.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-164",
+  "verdict": "tient",
+  "motif": "L'idée visée, qu'il faudrait croire en Dieu pour bien se conduire, est contredite par un écart aussi petit entre croyants et non-croyants. La réponse défend la religion sur d'autres points, sans sauver cette idée.",
+  "alerte": "Petit écart de calcul : pour deux personnes prises au hasard, un lien de 0,06 donne environ 52 fois sur 100, pas 53, avec la méthode qui donne 54 à 55 % pour un lien de 0,14 dans l'entrée O-049. La conclusion ne change pas.",
+  "juge": "claude"
  },
  {
   "id": "O-165",
   "verdict": "affaibli",
   "motif": "Devoir vérifier la source d’un ordre limite la soumission aveugle. Cela ne montre pas qu’un être réellement parfait serait indigne d’obéissance une fois reconnu.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-166",
   "verdict": "refute",
   "motif": "Quelques conflits célèbres ne représentent pas l’ensemble des guerres. Les décomptes cités contredisent la majorité annoncée et la présence d’un enjeu religieux ne suffit même pas à établir une cause indispensable.",
-  "alerte": "L’affirmation que la plupart des guerres auraient été évitées sans religion est contredite par les proportions historiques citées."
+  "alerte": "L’affirmation que la plupart des guerres auraient été évitées sans religion est contredite par les proportions historiques citées.",
+  "juge": "codex"
+ },
+ {
+  "id": "O-167",
+  "verdict": "ouvert",
+  "motif": "Les faits sont établis, et comparer avec d'autres crimes ne répond pas au reproche. Mais tout dépend de ce que « guidée par Dieu » promet : beaucoup de croyants y voient une aide sur l'essentiel, pas une garantie contre les fautes graves, ce que le critique juge trop commode.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "O-168",
+  "verdict": "affaibli",
+  "motif": "La « guerre permanente » entre foi et science est rejetée par la plupart des historiens. Mais l'erreur d'un tribunal d'Église, qui a condamné une idée vraie au nom de la Bible, reste un coup réel contre son autorité sur le savoir.",
+  "alerte": "La réplique dit que le tribunal a « déclaré hérétique » l'idée. À nuancer : ce sont les experts consultés en 1616 qui l'ont qualifiée ainsi ; la sentence de 1633 parle d'une doctrine fausse et contraire à l'Écriture et condamne Galilée pour forte suspicion d'hérésie.",
+  "juge": "claude"
  },
  {
   "id": "O-169",
   "verdict": "refute",
   "motif": "Les écrits médiévaux sur la sphéricité terrestre contredisent la thèse d’une doctrine ecclésiale de la Terre plate. Le meurtre d’Hypatie ne démontre pas une suppression millénaire de la science.",
-  "alerte": "La querelle autour de Colomb concernait notamment la distance à parcourir sur une Terre ronde. Le témoignage de Socrate situe le meurtre d’Hypatie dans un conflit politique."
+  "alerte": "La querelle autour de Colomb concernait notamment la distance à parcourir sur une Terre ronde. Le témoignage de Socrate situe le meurtre d’Hypatie dans un conflit politique.",
+  "juge": "codex"
  },
  {
   "id": "O-170",
   "verdict": "tient",
   "motif": "Les opposants chrétiens à l’esclavage ont coexisté avec des institutions qui le justifiaient. Ce désaccord durable suffit à écarter la prétention à une direction morale claire et constante sur cette question.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-171",
+  "verdict": "tient",
+  "motif": "Contre la cible précise, la fiabilité de l'institution pour protéger les mineurs, les conclusions de la commission sont solides. La discussion porte sur la marge du chiffre, pas sur le caractère systémique ni sur la couverture des faits.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-172",
   "verdict": "tient",
   "motif": "La doctrine reconnaît des images maternelles mais laisse intacte la question de l’usage du masculin pour légitimer une autorité réservée aux hommes. C’est précisément cet usage que vise la critique.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "O-173",
   "verdict": "ouvert",
   "motif": "Les souffrances rapportées comptent contre la condamnation, sans en établir seules les effets. Le désaccord porte sur la valeur morale d’une union aimante et sur la nécessité de son orientation vers la procréation.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "O-174",
+  "verdict": "affaibli",
+  "motif": "Le recul de la foi comme base commune est réel dans une partie de l'Europe. Mais « plus croyable » décrit une société et non la vérité, et l'idée que toute la morale tombe avec la foi, ou qu'il faut créer ses valeurs, est contestée par des croyants comme par des athées.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "O-175",
   "verdict": "affaibli",
   "motif": "La perte d’intimité peut compter contre le souhait de certains de vivre sous un regard divin. Rien ne montre que la bonté parfaite doive préserver tous les biens possibles à la fois.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "P-001",
   "verdict": "affaibli",
   "motif": "Même si la perfection admet un maximum, il reste à montrer que penser ce maximum exige qu’il soit réalisé. La réponse sur les îles laisse ce passage sans justification.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "P-002",
+  "verdict": "ouvert",
+  "motif": "La déduction est valide, tout se joue sur la prémisse « il est possible qu'un tel être existe ». La prémisse inverse est aussi plausible à première vue, et les raisons de préférer l'une à l'autre restent disputées.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "P-003",
   "verdict": "ouvert",
   "motif": "La version de Scott donne la conclusion si ses axiomes sont admis. Les variantes corrigent certaines conséquences gênantes sans établir que réunir toutes les perfections est en soi une propriété positive.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "P-004",
   "verdict": "ouvert",
   "motif": "La chaîne formelle ne tranche pas la question de savoir si un pouvoir entièrement reçu exige une source indépendante. L’exemple du bâton suppose déjà une telle source pour le mouvement considéré.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "P-005",
+  "verdict": "refute",
+  "motif": "De « chaque chose est absente à un moment », on ne peut pas tirer « à un moment, tout est absent » : c'est une faute de logique nette. La lecture par la dépendance l'évite, mais c'est un autre argument que celui sur le temps visé ici.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "P-006",
   "verdict": "refute",
   "motif": "Une comparaison n’implique aucun maximum réalisé, et un maximum ne cause pas à lui seul les autres degrés. La théorie de la participation introduit une nouvelle prémisse pour franchir ces deux étapes.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "P-007",
   "verdict": "affaibli",
   "motif": "Un agent poursuivant des buts pourrait vouloir un monde régulier. Rien ne permet de mesurer à quel point cet ordre serait improbable sans lui.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "P-008",
   "verdict": "affaibli",
   "motif": "Même si l’univers a commencé et possède une cause, rien ne réserve à une personne le pouvoir de fonder un temps fini. Distinguer vouloir et agir ne montre pas comment ce passage se fait hors du temps.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "P-009",
   "verdict": "affaibli",
   "motif": "L’hôtel ne contient aucune contradiction. Le paradoxe des Faucheurs exclut leur combinaison particulière sans établir qu’un passé infini devrait permettre cette combinaison.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "P-010",
+  "verdict": "ouvert",
+  "motif": "L'argument repose sur l'idée que tout ce qui aurait pu ne pas être a une explication ; le critique peut admettre un fait brut. Chaque choix a un prix reconnu, et aucun des deux n'est démontré.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "P-011",
+  "verdict": "ouvert",
+  "motif": "Le croyant pense qu'un vrai devoir demande quelqu'un qui oblige ; l'athée réaliste pense que des vérités morales de base suffisent. Les deux prémisses sont défendues sérieusement et aucune n'est démontrée.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "P-012",
   "verdict": "affaibli",
   "motif": "Une cause cérébrale peut réaliser un raisonnement valide. La difficulté à expliquer ce lien ne montre pas que la sélection rend nos facultés globalement suspectes.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "P-013",
   "verdict": "ouvert",
   "motif": "L’accord entre vécu et comportement appelle une explication distincte si le vécu peut varier indépendamment du cerveau. Le partisan de leur identité conteste précisément cette possibilité.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "P-014",
+  "verdict": "ouvert",
+  "motif": "L'argument suppose des mathématiques séparées du monde ; Franklin suppose qu'elles étudient des structures présentes dans les choses. Les deux vues sont défendables, et la question des lois élégantes reste posée dans les deux cas.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "P-015",
   "verdict": "affaibli",
   "motif": "La nécessité d’un contenu vrai ne suffit pas à rendre nécessaire un acte individuel de pensée. Attribuer ce contenu à un seul esprit dans tous les mondes exige donc une prémisse supplémentaire.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "P-016",
   "verdict": "affaibli",
   "motif": "L’absence de projet cosmique n’empêche ni des préférences naturelles ni des artistes de produire de la beauté. Même une beauté objective demanderait une comparaison plus solide des deux explications.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "P-017",
   "verdict": "affaibli",
   "motif": "La faim fournit une analogie avec un besoin dont on connaît déjà l’objet. Elle ne permet pas de préférer un objet transcendant à une tendance durable à chercher de nouveaux buts.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "P-018",
   "verdict": "ouvert",
   "motif": "Le désaccord porte sur la confiance initiale due à une expérience privée quand les interprétations divergent. Une cause cérébrale ne tranche pas davantage que le nombre de témoignages.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "P-019",
+  "verdict": "ouvert",
+  "motif": "L'argument est défensif et la Grande Citrouille ne le détruit pas, car une croyance de base peut être battue par de bonnes raisons. Mais la prémisse centrale, que la foi en Dieu soit une croyance de base du même genre que la mémoire, est rejetée raisonnablement par l'autre camp.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "P-020",
   "verdict": "affaibli",
   "motif": "La transmission familiale réduit le nombre de jugements indépendants et les croyances partagent peu de contenu précis. Leur récurrence entre cultures garde un poids possible.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "P-021",
+  "verdict": "affaibli",
+  "motif": "Le calcul tel quel ne marche pas : d'autres dieux promettent aussi l'infini, et toute décision qui garde une petite chance de foi a la même valeur infinie. Une version réparée garde un sens pour quelqu'un qui hésite entre une foi précise et l'incroyance.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "P-022",
   "verdict": "affaibli",
   "motif": "Plusieurs indices peuvent renforcer une hypothèse sans porter sa probabilité au-dessus de la moitié. Les poids retenus, leurs dépendances et le point de départ restent à justifier.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "P-023",
+  "verdict": "affaibli",
+  "motif": "Avoir besoin de la logique pour penser ne montre pas que seul le Dieu de la Bible peut la fonder, et rien n'écarte toutes les autres visions du monde. Il reste une question sérieuse posée à l'incroyant : sur quoi reposent la logique et la confiance dans la nature ?",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "P-024",
   "verdict": "affaibli",
   "motif": "Une perception involontaire peut avoir une cause extérieure sans que cette cause soit un esprit. Même une simulation intentionnelle pourrait dépendre de créateurs finis.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "P-025",
+  "verdict": "refute",
+  "motif": "C'est un contresens : le théorème porte sur des systèmes d'axiomes précis, pas sur l'univers ni sur la raison, et une phrase non prouvable dans l'un peut l'être dans un autre. Rien n'y demande un esprit au-delà du système.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "P-026",
   "verdict": "affaibli",
   "motif": "La limite passée de certaines trajectoires ne suffit pas à exclure une phase physique antérieure. La création reste compatible avec ces résultats sans en découler.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "P-027",
+  "verdict": "ouvert",
+  "motif": "L'argument suppose qu'on peut parler de probabilité pour les constantes et deviner ce que Dieu voudrait ; la critique suppose qu'on ne le peut pas, ou qu'il existe d'autres univers. Aucune de ces prémisses n'est établie.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "P-028",
   "verdict": "affaibli",
   "motif": "La faible part des états compatibles avec ce début demande une explication. Sans distribution des états initiaux ni raison de prévoir cet ordre sous un créateur, elle ne désigne aucun choix.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "P-029",
+  "verdict": "refute",
+  "motif": "Le calcul est mal posé : il vise une seule suite exacte tirée d'un coup, alors que beaucoup de suites conviennent et que des essais peuvent s'accumuler. Dire que ce genre d'information vient toujours d'un esprit est aussi faux, car la sélection en produit ; l'origine de la vie reste ouverte, ce qui n'est pas un indice d'intelligence.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "P-030",
   "verdict": "refute",
   "motif": "Retirer une pièce du système actuel ne reconstitue pas son histoire. Des étapes utiles à une autre fonction suffisent à invalider la déduction d’impossibilité, même si leur succession exacte reste inconnue.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "P-031",
+  "verdict": "affaibli",
+  "motif": "Les vitesses mesurées restent compatibles avec la sélection naturelle, l'événement s'étale sur des millions d'années, et des traces animales plus anciennes existent, ce que la réponse aurait pu dire. Reste un épisode inhabituel dont les causes sont discutées, ce qui ne désigne pas un concepteur.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "P-032",
   "verdict": "refute",
   "motif": "Une mesure physique ne requiert pas par définition une conscience. Même en adoptant cette interprétation, rien ne démontre la nécessité d’une observation permanente par un esprit unique.",
-  "alerte": "Présenter la conscience comme condition établie de la mesure confond une interprétation controversée avec un résultat expérimental."
+  "alerte": "Présenter la conscience comme condition établie de la mesure confond une interprétation controversée avec un résultat expérimental.",
+  "juge": "codex"
  },
  {
   "id": "P-033",
   "verdict": "ouvert",
   "motif": "Les témoignages anciens rendent compte de convictions précoces. La préférence pour une intervention divine unique dépend de la plausibilité qu’on lui accorde face à plusieurs expériences humaines distinctes.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "P-034",
   "verdict": "affaibli",
   "motif": "Les femmes étaient des visiteuses plausibles pour les soins funéraires, ce qui limite l’argument contre l’invention. Même un tombeau réellement vide laisse ouverte la cause de la disparition.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
  },
  {
   "id": "P-035",
   "verdict": "affaibli",
   "motif": "Accepter des risques pour son témoignage rend une fraude moins plausible. Les témoins peuvent cependant se tromper sur ce qu’ils ont vécu, et les conditions du martyre restent mal connues.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "P-036",
+  "verdict": "affaibli",
+  "motif": "Multiplier treize témoins comme s'ils étaient indépendants gonfle énormément le résultat, et le calcul suppose des Évangiles déjà fiables. Un soutien plus faible peut rester, mais il dépend alors surtout de la probabilité de départ.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "P-037",
+  "verdict": "affaibli",
+  "motif": "Le texte est bien antérieur à Jésus, mais son sens est disputé, et les premiers chrétiens ont raconté la Passion avec ce texte en tête : la ressemblance peut s'expliquer sans prédiction. Elle reste frappante sur quelques points, sans imposer une annonce inspirée.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "P-038",
+  "verdict": "refute",
+  "motif": "Le compte est faux : il y a 173 882 jours entre les deux dates de l'ère julienne, pas 173 880 (calcul que j'ai refait). La date de départ et l'année de 360 jours sont aussi choisies pour tomber juste ; un rapprochement général avec l'époque de Jésus est un autre argument.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "P-039",
   "verdict": "refute",
   "motif": "Multiplier des fréquences séparées comme si des épisodes liés étaient indépendants invalide le calcul. Réduire les estimations ne corrige pas cette erreur.",
-  "alerte": "Le plafond de 100 avancé en réponse exige que l’inspiration littéraire suffise à produire les huit correspondances. Sa seule probabilité de 1 % ne le garantit pas."
+  "alerte": "Le plafond de 100 avancé en réponse exige que l’inspiration littéraire suffise à produire les huit correspondances. Sa seule probabilité de 1 % ne le garantit pas.",
+  "juge": "codex"
+ },
+ {
+  "id": "P-040",
+  "verdict": "refute",
+  "motif": "Le résultat vient de la liberté laissée dans le choix des surnoms : on obtient aussi bien avec Guerre et Paix, et l'effet disparaît avec des experts indépendants. Le seuil d'une chance sur 60 000 ne prouve donc rien.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "P-041",
+  "verdict": "affaibli",
+  "motif": "L'écart entre laboratoires porte sur un siècle, pas sur treize, et la mesure par rayons X dépend de conditions de conservation supposées ; même un drap du Ier siècle ne serait pas forcément celui de Jésus. La critique du prélèvement unique et la demande d'un nouveau test restent justifiées.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "P-042",
+  "verdict": "affaibli",
+  "motif": "Champignons, bactéries et tests mal adaptés expliquent la plupart des signes, et un groupe AB, partagé par des millions de gens, ne désigne pas une même personne. Quelques cas aux tests contradictoires restent à étudier, sans mener à la présence du Christ.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "P-043",
+  "verdict": "affaibli",
+  "motif": "Le Soleil n'a pas bougé, et passer d'un phénomène lumineux mal compris au Dieu catholique est un saut. Reste un fait rare : une date annoncée d'avance et de très nombreux témoins d'un phénomène dont l'explication est discutée.",
+  "alerte": "",
+  "juge": "claude"
+ },
+ {
+  "id": "P-044",
+  "verdict": "affaibli",
+  "motif": "Un témoignage de 1556 parle déjà d'un peintre indien, et « aucun peintre n'aurait pu » n'est appuyé par aucune analyse indépendante publiée ; l'étude de 1979 reconnaissait d'ailleurs des ajouts faits à la main. Des questions techniques peuvent rester, sans montrer un miracle.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "P-045",
   "verdict": "affaibli",
   "motif": "La rapidité de certaines guérisons mérite examen. Sans comparaison avec des malades semblables, leur rareté ne permet pas de privilégier une intervention divine.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "P-046",
+  "verdict": "affaibli",
+  "motif": "Les récits confirmés sont fragiles (moment incertain, confirmations tardives), le test de l'image cachée n'a rien donné, et même un succès parlerait de la conscience, pas de Dieu. Quelques cas restent difficiles à expliquer et les tests sont encore trop petits pour exclure tout.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "P-047",
   "verdict": "affaibli",
   "motif": "Les copies aident à retrouver le texte et les inscriptions confirment certains détails du cadre. Ni les unes ni les autres ne fournissent des témoins indépendants des miracles.",
-  "alerte": ""
+  "alerte": "",
+  "juge": "codex"
+ },
+ {
+  "id": "P-048",
+  "verdict": "affaibli",
+  "motif": "Une croissance d'environ 3 % par an est remarquable mais reste humaine, et l'exemple d'Israël est en partie choisi parce qu'il a survécu : « inexplicable sans Dieu » n'est pas établi. Il reste deux histoires rares, qui peuvent servir de signe à celui qui croit déjà.",
+  "alerte": "",
+  "juge": "claude"
  },
  {
   "id": "P-049",
   "verdict": "refute",
   "motif": "Les descriptions antiques démentent la prétendue impossibilité de connaître ces grandes étapes sans microscope. Le développement des muscles et du squelette se chevauche aussi.",
-  "alerte": "La formation des os suivie de leur habillage par la chair ne correspond pas à deux stades successifs distincts de l’embryologie moderne."
+  "alerte": "La formation des os suivie de leur habillage par la chair ne correspond pas à deux stades successifs distincts de l’embryologie moderne.",
+  "juge": "codex"
+ },
+ {
+  "id": "P-050",
+  "verdict": "refute",
+  "motif": "Une croyance peut faire du bien et être fausse : passer de « utile » à « vraie » est une faute de raisonnement, que les deux camps devraient admettre. L'étude mesure la présence au culte et vaudrait pour toute religion dont les fidèles vont bien.",
+  "alerte": "",
+  "juge": "claude"
  }
 ]

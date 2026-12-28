@@ -85,3 +85,8 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** 225 entrées (9 sous-agents CLAUDE), 227 sources, juge 1 complet (3 sous-agents CLAUDE), juge 2 (CODEX) sur les parties 2 et 3 seulement : limite d'utilisation atteinte, reprise possible après 15:36. La session CODEX de la partie 3 s'est arrêtée avant son message final, mais son fichier est complet et valide (75 motifs différents). Alertes des juges vérifiées, erreurs corrigées. Bilan partiel publié dans la fiche.
 - **Fichiers touchés :** `Dossier_Dieu/`, `_agents/scripts/dossier/`, `_agents/scripts/dossier.mjs`, `04_Sources_et_References.md`, `00_INDEX.md`
 - **Question fermée (CODEX) :** quels sont les verdicts des 75 entrées de la partie 1, selon la même consigne ? Entrées : celles absentes de `juge_2.json`, texte à lire dans `aveugle.json`.
+
+### 2026-12-28 14:40 | CLAUDE → HUMAIN | T-09 jugé deux fois, publication préparée
+- **Fait :** à la demande de l'humain, les 75 entrées restantes sont notées par un second Claude Opus au lieu de CODEX (écart au critère de fin de T-09, signalé partout). Accord : 96 % entre deux Claude, 83 % entre Claude et CODEX. Pages `GRAND_PUBLIC/` et `DEV/`, guide de contribution, mémoire partagée et contrôles automatiques écrits. L'humain a demandé l'envoi sur le dépôt GitHub `martin-nts44/logos-audit` (accord exigé au §10). Historique réécrit avant le premier envoi pour retirer une adresse e-mail privée.
+- **Fichiers touchés :** `README.md`, `CONTRIBUTING.md`, `GRAND_PUBLIC/`, `DEV/`, `.github/`, `.gitattributes`, `AGENTS.md`, `CLAUDE.md`, `_agents/scripts/dossier.mjs`, `_agents/scripts/liens.mjs`, `Dossier_Dieu/`
+- **Question fermée :** le dépôt doit-il devenir public, oui ou non, et sous quelle licence ?

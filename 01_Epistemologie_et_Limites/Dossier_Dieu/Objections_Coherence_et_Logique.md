@@ -15,35 +15,35 @@ tags: [recherche, dieu, dossier, contre]
 
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
-| O-051 | La pierre que Dieu ne peut pas soulever | Affaibli (provisoire) |
+| O-051 | La pierre que Dieu ne peut pas soulever | Affaibli |
 | O-052 | Un Dieu incapable de faire le mal n’est pas tout-puissant | Ouvert |
 | O-053 | Un Dieu au-dessus de la logique ne veut plus rien dire | Tient |
 | O-054 | Les nombres et la logique existeraient sans Dieu | Ouvert |
 | O-055 | Si Dieu sait d’avance ce que je ferai, je ne suis pas libre | Ouvert |
-| O-056 | Dieu connaît ses propres décisions, donc il ne choisit pas | Affaibli (provisoire) |
-| O-057 | Il n’existe pas d’ensemble de toutes les vérités (Cantor) | Affaibli (provisoire) |
+| O-056 | Dieu connaît ses propres décisions, donc il ne choisit pas | Affaibli |
+| O-057 | Il n’existe pas d’ensemble de toutes les vérités (Cantor) | Affaibli |
 | O-058 | Gödel aurait prouvé qu’on ne peut pas tout savoir | Réfuté |
-| O-059 | Le problème de l’arrêt : même Dieu ne pourrait pas tout prévoir | Réfuté (provisoire) |
+| O-059 | Le problème de l’arrêt : même Dieu ne pourrait pas tout prévoir | Réfuté |
 | O-060 | « Dieu ne croit pas que cette phrase est vraie » | Affaibli |
 | O-061 | Dieu ne pourrait pas savoir qu’il sait tout | Réfuté |
 | O-062 | Avoir peur, pécher, être moi : un savoir que Dieu n’aurait pas | Ouvert |
 | O-063 | Dieu sait-il quelle heure il est ? | Ouvert |
-| O-064 | Un Dieu hors du temps ne pourrait rien créer | Ouvert (provisoire) |
+| O-064 | Un Dieu hors du temps ne pourrait rien créer | Ouvert |
 | O-065 | Prier un Dieu qui ne change pas est inutile | Affaibli |
 | O-066 | Un Dieu parfaitement simple rendrait le monde obligatoire | Ouvert |
-| O-067 | Si tout a une raison qui l’impose, Dieu n’a pas pu créer librement | Tient (provisoire) |
+| O-067 | Si tout a une raison qui l’impose, Dieu n’a pas pu créer librement | Tient |
 | O-068 | Un être parfait n’aurait aucune raison de créer | Affaibli |
-| O-069 | Dieu aurait toujours pu créer un monde meilleur | Ouvert (provisoire) |
+| O-069 | Dieu aurait toujours pu créer un monde meilleur | Ouvert |
 | O-070 | Trois personnes et un seul Dieu : une erreur de calcul ? | Affaibli |
 | O-071 | Jésus omniscient et ignorant à la fois | Ouvert |
-| O-072 | Une personne sans corps et sans lieu serait une idée absurde | Affaibli (provisoire) |
+| O-072 | Une personne sans corps et sans lieu serait une idée absurde | Affaibli |
 | O-073 | « Le plus grand être possible », comme « le plus grand nombre » | Ouvert |
 | O-074 | Parfaitement juste ou parfaitement miséricordieux, pas les deux | Affaibli |
 | O-075 | Dieu serait encore plus complexe que ce qu’il explique | Affaibli |
 
 ## O-051 La pierre que Dieu ne peut pas soulever
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** La toute-puissance en général, dans toutes les religions qui l’affirment
 - **L'objection** (Paradoxe ancien ; forme moderne chez J. L. Mackie (1955) ; très répandu en ligne) : Un être tout-puissant peut-il créer une pierre si lourde qu’il ne peut pas la soulever ? S’il ne peut pas la créer, il y a une chose qu’il ne peut pas faire. S’il peut la créer, il y aurait une chose qu’il ne pourrait pas soulever. Dans les deux cas il n’est pas tout-puissant, donc l’idée de toute-puissance se contredit.
@@ -51,11 +51,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Fabriquer un objet que son propre fabricant ne peut pas soulever est une action possible : un maçon le fait. Si « tout-puissant » veut dire « capable de toute action possible pour quelqu’un », le paradoxe reste entier. Il oblige donc à abandonner la définition la plus spontanée, et la définition corrigée peut sembler faite sur mesure pour y échapper.
 - **Ce qui changerait le verdict :** Trouver une contradiction dans la définition par les situations possibles renforcerait l’argument ; montrer que cette définition est bien le sens ordinaire du mot le réfuterait.
 - **Motif du juge 1 :** Si la toute-puissance veut dire produire tout ce qui ne se contredit pas, la pierre demandée n'est pas une chose possible et le paradoxe disparaît. Il garde sa force contre la définition naïve « pouvoir faire n'importe quoi ».
+- **Motif du juge 2 :** Avec la définition classique (pouvoir tout ce qui n'est pas contradictoire), le paradoxe disparaît ; de plus, pouvoir créer la pierre ne veut pas dire qu'elle existe déjà. Il reste efficace contre la définition naïve « pouvoir faire absolument tout ».
 - **Sources :** S-210, S-222
 
 ## O-052 Un Dieu incapable de faire le mal n’est pas tout-puissant
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu à la fois tout-puissant et bon par nature, c’est-à-dire incapable de mal agir
 - **L'objection** (Nelson Pike (1969), Wes Morriston (2001)) : Mentir ou être cruel sont des actions possibles : n’importe quel humain peut les faire. Un Dieu parfaitement bon par nature ne peut pas les faire. Il y a donc des choses que nous pouvons faire et que Dieu ne peut pas faire. Soit il n’est pas tout-puissant, soit sa bonté n’est pas garantie.
@@ -68,7 +69,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-053 Un Dieu au-dessus de la logique ne veut plus rien dire
 
-**Verdict :** Tient (juge 1 : tient ; juge 2 : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L’affirmation précise que Dieu n’est soumis à aucune logique et peut rendre vraies les contradictions ; pas le Dieu de la théologie classique
 - **L'objection** (Argument classique contre la thèse attribuée à Descartes ; accepté par Thomas d’Aquin comme par des sceptiques) : Face aux paradoxes, on répond souvent que Dieu est au-dessus de la logique et peut rendre vraie une contradiction. Mais si une seule contradiction est vraie, les règles ordinaires du raisonnement permettent d’en tirer n’importe quoi, par exemple que Dieu ment ou qu’il n’existe pas. Dire « Dieu est bon » n’exclut alors plus « Dieu n’est pas bon ». Placer Dieu hors de toute logique ne le protège donc pas : cela vide de sens ce qu’on affirme de lui.
@@ -81,7 +82,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-054 Les nombres et la logique existeraient sans Dieu
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu créateur de tout sans exception et ne dépendant de rien (aséité)
 - **L'objection** (Problème discuté surtout entre philosophes croyants : Alvin Plantinga (1980), Peter van Inwagen (2009), William Lane Craig (2016)) : 2 + 2 = 4 reste vrai quoi qu’il arrive, et personne ne peut le changer. Si les nombres et les lois logiques existent réellement et nécessairement, rien ne les a créés, pas même Dieu. Dieu n’est donc pas l’origine de tout. Il dépendrait même d’eux, puisque ses qualités, comme « être tout-puissant », seraient des propriétés qui existent sans lui.
@@ -94,7 +95,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-055 Si Dieu sait d’avance ce que je ferai, je ne suis pas libre
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu qui connaît d’avance et sans erreur possible des actes humains libres, au sens où l’homme pourrait agir autrement
 - **L'objection** (Nelson Pike (1965) pour la forme moderne ; problème déjà traité par Boèce, Thomas d’Aquin et Guillaume d’Ockham) : Hier, Dieu savait sans erreur possible ce que je ferai demain. Le passé est fixé : je ne peux plus rien à ce que Dieu croyait hier. Or cette croyance passée entraîne à coup sûr mon acte de demain. Je ne peux donc rien non plus à mon acte de demain, et il n’est pas libre.
@@ -107,7 +108,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-056 Dieu connaît ses propres décisions, donc il ne choisit pas
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** Un Dieu personnel, libre, tout-puissant et connaissant tout l’avenir
 - **L'objection** (Dan Barker, Theodore Drange (1998), Michael Martin (1990) ; repris par Richard Dawkins (2006)) : Un Dieu qui sait tout connaît d’avance ses propres actes. Il ne peut donc ni changer d’avis ni faire autre chose que ce qu’il sait déjà. Soit il ne sait pas tout, soit il ne peut pas tout. Et un être qui n’a jamais plusieurs options ouvertes n’est pas libre.
@@ -115,11 +116,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Il reste un vrai prix. Délibérer, c’est ne pas encore savoir ce qu’on fera : un tel Dieu ne délibère donc jamais, et sa volonté ressemble plus à un état fixe qu’à un choix. Richard Swinburne, pourtant croyant, juge le conflit assez sérieux pour admettre que Dieu limite lui-même son savoir de l’avenir.
 - **Ce qui changerait le verdict :** La preuve qu’un choix libre exige d’ignorer d’abord ce qu’on choisira renforcerait l’argument ; un accord sur le contraire le réfuterait.
 - **Motif du juge 1 :** Savoir qu'on fera A n'oblige pas à faire A : si Dieu avait choisi B, il aurait su B. Il reste une difficulté plus modeste, un Dieu qui sait déjà tout ne délibère pas comme nous.
+- **Motif du juge 2 :** Savoir ce qu'on fera ne force pas à le faire : si Dieu avait choisi autrement, il aurait su autrement. Le dilemme échoue donc, mais il reste une vraie difficulté à parler de choix chez un être qui ne délibère jamais.
 - **Sources :** S-213, S-228
 
 ## O-057 Il n’existe pas d’ensemble de toutes les vérités (Cantor)
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** Un Dieu omniscient, défini comme celui qui connaît toutes les vérités
 - **L'objection** (Patrick Grim (1984, 1988)) : Cantor a prouvé qu’un ensemble, même infini, a toujours plus de sous-ensembles que d’éléments. Supposons l’ensemble de toutes les vérités. À chacun de ses sous-ensembles correspond une vérité propre, par exemple « telle vérité en fait partie ». Il y aurait donc plus de vérités que toutes les vérités, ce qui est absurde : cet ensemble n’existe pas. Un être omniscient connaîtrait exactement cet ensemble, donc il n’existe pas non plus.
@@ -127,11 +129,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Grim maintient pourtant que l’omniscience est impossible. Il a refait l’argument sans aucun ensemble, en parlant seulement de « ces vérités-là » et de relations entre elles, et le blocage réapparaît. Il l’utilise alors au cas par cas, contre chaque affirmation d’omniscience, sans énoncer de conclusion générale. Il reste au moins ceci : « toutes les vérités » n’est pas une collection ordinaire, et la façon d’en parler sans paradoxe reste discutée.
 - **Ce qui changerait le verdict :** Une preuve que parler de « chaque vérité » exige un ensemble de toutes les vérités ferait tenir l’argument ; une théorie acceptée des totalités sans paradoxe le réfuterait.
 - **Motif du juge 1 :** Le théorème interdit un ensemble de toutes les vérités, mais savoir chaque vérité ne demande pas que cet ensemble existe. La version de Grim sans ensemble garde une vraie difficulté sur la façon de parler de « toutes les vérités ».
+- **Motif du juge 2 :** Le théorème interdit de ranger toutes les vérités dans un ensemble, mais on peut dire que Dieu connaît chaque vérité sans supposer cet ensemble. Une difficulté réelle demeure sur la façon de parler de « toutes les vérités » sans paradoxe.
 - **Sources :** S-211, S-224, S-225, S-226
 
 ## O-058 Gödel aurait prouvé qu’on ne peut pas tout savoir
 
-**Verdict :** Réfuté (juge 1 : réfuté ; juge 2 : réfuté)
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
 
 - **Vise :** Un Dieu omniscient
 - **L'objection** (Argument courant en ligne ; variante technique de Patrick Grim (1988, 1991)) : Gödel a démontré que tout système de règles sans contradiction, assez riche pour l’arithmétique, laisse des vérités qu’il ne peut pas prouver. Il existerait donc des vérités hors de portée de toute connaissance complète. Un esprit qui connaîtrait toutes les vérités, même seulement celles sur les nombres, serait alors impossible.
@@ -144,7 +147,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-059 Le problème de l’arrêt : même Dieu ne pourrait pas tout prévoir
 
-**Verdict provisoire :** Réfuté (un seul juge)
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, autre Claude : réfuté)
 
 - **Vise :** Un Dieu omniscient
 - **L'objection** (Argument courant en ligne, transposé de la démonstration d’Alan Turing) : Turing a démontré qu’aucun programme ne peut dire, pour tous les programmes, lesquels s’arrêtent et lesquels tournent sans fin. On peut même écrire un programme contrariant : il demande ce qu’on prédit de lui, puis fait l’inverse. Si la prédiction est « il s’arrête », il continue ; si elle est « il continue », il s’arrête. Aucun être ne pourrait donc tout prévoir.
@@ -152,11 +155,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Une limite réelle demeure : même Dieu ne peut pas annoncer une prédiction vraie à une machine, ou à une personne, qui fait toujours l’inverse de ce qu’on lui annonce. Cela gêne l’idée d’un Dieu qui pourrait toujours dire à chacun ce qu’il va faire. Mais cette limite porte sur ce qui peut être annoncé, pas sur ce qui peut être su.
 - **Ce qui changerait le verdict :** Une preuve que connaître un fait exige toujours de le calculer par une méthode finie, ou que le savoir de Dieu est forcément accessible au programme.
 - **Motif du juge 1 :** Turing montre une limite des programmes, pas une limite de ce qui est vrai ou de ce qui peut être su autrement que par un calcul. Le programme contrariant bloque seulement une prédiction qu'on lui annonce, donc « aucun être ne peut tout prévoir » ne suit pas.
+- **Motif du juge 2 :** Le théorème limite ce qu'un programme peut calculer, pas ce qui est vrai ni ce qui peut être su autrement. Le programme contrariant ne gêne qu'une prédiction qu'on lui communique ; « aucun être ne pourrait tout prévoir » ne suit pas.
 - **Sources :** S-223
 
 ## O-060 « Dieu ne croit pas que cette phrase est vraie »
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu qui connaît toutes les vérités et ne se trompe jamais
 - **L'objection** (Patrick Grim (1983, 2000)) : Prenons la phrase : « Dieu ne croit pas que cette phrase est vraie. » Si elle est vraie, il y a une vérité que Dieu ne croit pas. Si elle est fausse, Dieu la croit vraie, donc il se trompe. Dans les deux cas Dieu n’est pas omniscient, et on peut écrire une telle phrase pour n’importe quel candidat.
@@ -169,7 +173,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-061 Dieu ne pourrait pas savoir qu’il sait tout
 
-**Verdict :** Réfuté (juge 1 : réfuté ; juge 2 : réfuté)
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
 
 - **Vise :** Un Dieu omniscient
 - **L'objection** (Version populaire en ligne ; version savante de Dennis Whitcomb (années 2010)) : Pour tout savoir, il faut aussi savoir qu’on sait tout. Or un être peut croire tout savoir et se tromper, parce que quelque chose lui est caché sans qu’il puisse s’en douter. Une version savante ajoute un cercle : son omniscience repose en partie sur le fait qu’il se sait omniscient, et ce savoir repose lui-même sur son omniscience. Rien ne peut reposer sur soi-même, donc l’omniscience serait impossible.
@@ -182,7 +186,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-062 Avoir peur, pécher, être moi : un savoir que Dieu n’aurait pas
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu omniscient, distinct de ses créatures et sans défaut
 - **L'objection** (Patrick Grim (1985), à partir de Norman Kretzmann (1966) et John Perry (1979)) : Certaines choses ne se savent qu’en les vivant : la peur, l’ignorance, le remords d’une faute. Un Dieu parfait ne les a jamais vécues de l’intérieur. De plus, quand je comprends « c’est moi qui renverse le sucre », je sais quelque chose que les autres ne savent que sous la forme « c’est lui ». Personne d’autre que moi ne peut avoir ce savoir, donc Dieu ne sait pas tout.
@@ -195,7 +199,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-063 Dieu sait-il quelle heure il est ?
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu omniscient et immuable, ou hors du temps ; pas un Dieu qui vit dans le temps
 - **L'objection** (Avicenne, Franz Brentano, Norman Kretzmann (1966)) : Ce qui est vrai maintenant change sans cesse : il est midi, puis il ne l’est plus. Un être omniscient doit savoir quelle heure il est en ce moment. Son savoir change donc à chaque instant. Il ne peut pas être à la fois omniscient et immuable.
@@ -208,7 +212,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-064 Un Dieu hors du temps ne pourrait rien créer
 
-**Verdict provisoire :** Ouvert (un seul juge)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
 
 - **Vise :** Un Dieu hors du temps ou immuable, créateur d’un univers qui a commencé
 - **L'objection** (Theodore Drange (1998) ; questions déjà discutées par Augustin et Thomas d’Aquin) : Créer, c’est faire venir à l’existence : il faut un avant et un après. Un Dieu hors du temps, ou qui ne change jamais, ne peut donc ni décider, ni commencer, ni répondre à quelqu’un. Il ne peut pas non plus créer le temps, puisqu’il n’y a aucun moment pour le faire. Et si sa volonté éternelle suffisait à produire le monde, le monde devrait être éternel comme elle.
@@ -216,11 +220,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Un acte sans durée et une volonté sans avant ni après étirent ces mots au-delà de ce que nous comprenons. Si la volonté de Dieu est complète et éternelle, rien n’explique que son effet ne le soit pas. Même Craig, qui place Dieu hors du temps sans la création et dans le temps avec elle, reconnaît la difficulté : la phase sans temps semble venir avant l’autre, ce qui serait déjà du temps.
 - **Ce qui changerait le verdict :** Une théorie de la cause qui montre soit qu’une cause doit précéder son effet, soit qu’un choix peut exister sans aucune durée.
 - **Motif du juge 1 :** Une cause sans antériorité et une volonté éternelle d'un effet qui commence ne sont pas clairement contradictoires. Mais on n'explique pas bien pourquoi l'effet ne serait pas éternel lui aussi, et les croyants eux-mêmes sont divisés.
+- **Motif du juge 2 :** L'argument suppose que créer demande un avant et un après ; la réponse suppose qu'une dépendance sans durée a un sens. Aucune contradiction stricte n'est montrée, mais le passage d'une volonté éternelle à un effet qui commence reste mal expliqué.
 - **Sources :** S-215, S-228, S-229
 
 ## O-065 Prier un Dieu qui ne change pas est inutile
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu immuable, omniscient et parfaitement bon, à qui l’on adresse des demandes
 - **L'objection** (Objection ancienne, déjà traitée par Thomas d’Aquin ; discussion moderne depuis Eleonore Stump (1979)) : Si Dieu ne change jamais, aucune prière ne peut le faire changer d’avis. S’il sait tout et veut déjà le meilleur, il fera ce qui est bon sans qu’on le demande. Et si la chose demandée n’est pas bonne, il ne la fera pas. Demander quelque chose à Dieu ne peut donc rien changer.
@@ -233,7 +238,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-066 Un Dieu parfaitement simple rendrait le monde obligatoire
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu absolument simple, doctrine classique notamment chez Thomas d’Aquin ; pas Dieu en général
 - **L'objection** (Alvin Plantinga (1980), J. P. Moreland et William Lane Craig (2003), Ryan Mullins (2016), tous croyants) : Selon la théologie classique, Dieu est « simple » : il n’a aucune partie, il est identique à sa bonté, à son savoir et à son acte de créer. Or une bonté ou un savoir est une propriété, et une propriété ne pense pas. Surtout, si Dieu existe nécessairement et s’il est identique à son acte de créer ce monde, cet acte est nécessaire lui aussi. Ce monde ne pouvait alors pas ne pas exister : plus rien n’aurait pu être autrement (on parle d’effondrement modal), et Dieu n’a rien choisi.
@@ -246,7 +251,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-067 Si tout a une raison qui l’impose, Dieu n’a pas pu créer librement
 
-**Verdict provisoire :** Tient (un seul juge)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
 
 - **Vise :** La combinaison de trois thèses : Dieu existe nécessairement, il a créé librement, et toute vérité a une raison qui la rend inévitable ; pas Dieu seul
 - **L'objection** (Peter van Inwagen (1983)) : Supposons que toute vérité qui aurait pu être fausse ait une raison suffisante, au sens fort : une raison qui la rend inévitable. Prenons l’ensemble de ces vérités. Sa raison ne peut pas en faire partie, sinon elle s’expliquerait elle-même ; c’est donc une vérité nécessaire, par exemple la nature de Dieu. Mais ce qui découle inévitablement du nécessaire est nécessaire. Rien n’aurait donc pu être autrement, et Dieu n’a pas choisi librement de créer.
@@ -254,11 +259,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Cette réponse abandonne l’une des trois thèses, la raison qui rend inévitable : elle confirme donc l’argument contre sa cible. Elle laisse aussi une question ouverte : pourquoi ce monde plutôt qu’un autre, si la même bonté expliquait aussi bien les deux ? Nous avons refait la démonstration dans le logiciel Lean : avec ces prémisses, un seul monde est possible.
 - **Ce qui changerait le verdict :** Une faute trouvée dans la démonstration, ou une raison de rejeter la règle « aucune vérité qui aurait pu être fausse ne s’explique elle-même ».
 - **Motif du juge 1 :** Avec une raison qui rend tout inévitable et un point de départ nécessaire, plus rien n'est libre, et la réponse de Pruss abandonne justement cette raison forte. On peut discuter le droit de réunir toutes les vérités en un seul ensemble, mais cela ne sauve pas clairement les trois thèses ensemble.
+- **Motif du juge 2 :** Si toute vérité a une raison qui la rend inévitable et si le point de départ est nécessaire, tout devient nécessaire : la déduction est valide. La réponse de Pruss abandonne l'une des trois thèses, donc elle confirme l'argument contre sa cible.
 - **Sources :** S-025
 
 ## O-068 Un être parfait n’aurait aucune raison de créer
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu parfait, qui se suffit à lui-même, et créateur du monde
 - **L'objection** (Theodore Drange (1998)) : Un être parfait ne manque de rien. Or on agit pour obtenir quelque chose qu’on n’a pas : créer un univers suppose un besoin ou un désir. Un Dieu parfait n’avait donc aucune raison de créer. S’il l’a fait par besoin, il n’était pas parfait ; s’il l’a fait sans raison, son acte est arbitraire.
@@ -271,7 +277,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-069 Dieu aurait toujours pu créer un monde meilleur
 
-**Verdict provisoire :** Ouvert (un seul juge)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
 
 - **Vise :** Un créateur insurpassable en bonté, dans l’hypothèse où aucun monde possible n’est le meilleur
 - **L'objection** (William Rowe (1993, 2004) ; discuté par Klaas Kraay) : Pour chaque monde que Dieu pourrait créer, on peut en imaginer un meilleur, par exemple avec une créature heureuse de plus. Quel que soit son choix, Dieu aurait donc pu faire mieux. Or celui qui aurait pu mieux agir aurait pu être meilleur. Aucun créateur ne peut donc être insurpassable, et le Dieu parfait n’existe pas.
@@ -279,11 +285,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Ne pas être fautif n’est pas être insurpassable. À puissance égale, un créateur qui choisirait un monde bien meilleur semblerait mieux agir. Et si l’on suppose au contraire qu’il existe un meilleur monde, le problème change de forme : un Dieu parfait ne pouvait créer que celui-là, donc il n’était pas libre, et le nôtre devrait être ce meilleur monde.
 - **Ce qui changerait le verdict :** Un accord sur la façon de juger un choix dans une suite infinie d’options toujours meilleures.
 - **Motif du juge 1 :** Tout dépend de la règle « qui aurait pu mieux faire est moins bon » dans une suite sans maximum. William Rowe la défend, Langtry et d'autres la refusent, chacun avec des raisons sérieuses.
+- **Motif du juge 2 :** Tout repose sur la règle « il aurait pu faire mieux, donc il est moins parfait ». Un camp la trouve évidente, l'autre la rejette raisonnablement quand aucun maximum n'existe ; aucune des deux positions n'est démontrée.
 - **Sources :** S-213
 
 ## O-070 Trois personnes et un seul Dieu : une erreur de calcul ?
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** La Trinité chrétienne : un seul Dieu, trois personnes distinctes
 - **L'objection** (Objection ancienne des unitariens, du judaïsme et de l’islam ; forme logique examinée par Dale Tuggy) : Le Père est Dieu et le Fils est Dieu, mais le Père n’est pas le Fils, et il n’y a qu’un Dieu. Si « est Dieu » veut dire « est identique à Dieu », alors le Père est le Fils, car deux choses identiques à une troisième sont identiques entre elles. Si « est Dieu » veut dire « est un dieu », il y a plusieurs dieux. Dans les deux cas la doctrine se contredit.
@@ -296,7 +303,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-071 Jésus omniscient et ignorant à la fois
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Jésus vrai Dieu et vrai homme, en une seule personne (définition du concile de Chalcédoine)
 - **L'objection** (John Hick (1993)) : Selon le christianisme, Jésus est une seule personne, pleinement Dieu et pleinement homme. Or Dieu sait tout, et Jésus dit ignorer le jour de la fin (Marc 13, 32). Dieu n’a pas de commencement et ne dépend de rien ; Jésus naît, se fatigue et meurt. Un même individu ne peut pas avoir et ne pas avoir la même propriété, donc l’Incarnation est contradictoire.
@@ -309,7 +316,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-072 Une personne sans corps et sans lieu serait une idée absurde
 
-**Verdict provisoire :** Affaibli (un seul juge)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
 
 - **Vise :** Un Dieu personnel et immatériel
 - **L'objection** (Kai Nielsen, Theodore Drange (1998) ; difficulté du lien causal chez Jaegwon Kim (1973, 2005)) : Toutes les personnes que nous connaissons ont un corps. Penser, vouloir, agir, s’adresser à quelqu’un : ces mots s’apprennent sur des êtres qui ont un corps et une place. On ne voit pas non plus ce qui relierait un esprit situé nulle part à un effet précis dans la matière. L’idée d’un Dieu qui serait une personne sans corps ni lieu est donc incohérente.
@@ -317,11 +324,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Comprendre une histoire ne prouve pas que la chose soit possible. Tout ce que nous observons lie la pensée au fonctionnement d’un cerveau, et cela reste un indice sérieux contre un esprit sans support. Dire que Dieu agit sur la matière par sa seule volonté nomme le lien sans l’expliquer.
 - **Ce qui changerait le verdict :** Une démonstration que la pensée est par définition un processus physique ferait tenir l’argument ; un cas établi de pensée sans support physique le réfuterait.
 - **Motif du juge 1 :** Que toutes les personnes connues aient un corps ne rend pas l'idée contraire incohérente. La version modeste tient : le lien constant entre pensée et cerveau est un indice contre un esprit sans support.
+- **Motif du juge 2 :** Ne connaître que des personnes avec un corps ne rend pas l'idée contraire incohérente, ce que des athées comme Mackie admettent. La version modeste garde du poids : tout ce qu'on observe lie la pensée à un cerveau.
 - **Sources :** S-228, S-231, S-232
 
 ## O-073 « Le plus grand être possible », comme « le plus grand nombre »
 
-**Verdict :** Ouvert (juge 1 : ouvert ; juge 2 : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Dieu défini comme l’être le plus grand possible, celui qui réunit toutes les perfections au plus haut degré (Anselme)
 - **L'objection** (C. D. Broad (1953) ; question déjà posée par Leibniz) : On définit souvent Dieu comme le plus grand être possible. Mais « le plus grand nombre entier » a l’air clair et ne désigne rien : il y en a toujours un plus grand. L’amour, la joie ou le bien accompli semblent eux aussi sans maximum. Et même si chaque qualité avait un maximum, rien ne garantit qu’elles aillent toutes ensemble. Avec trois qualités dont on ne peut réunir que deux, on obtient trois êtres indépassables et aucun « plus grand » (exemple vérifié dans le logiciel Lean).
@@ -334,7 +342,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-074 Parfaitement juste ou parfaitement miséricordieux, pas les deux
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu juge, parfaitement juste et parfaitement miséricordieux
 - **L'objection** (Objection qu’Anselme de Cantorbéry s’adresse à lui-même (vers 1077) ; forme moderne de Theodore Drange (1998)) : Un juge parfaitement juste donne à chaque coupable exactement la peine qu’il mérite. Un juge parfaitement miséricordieux donne moins que la peine méritée. On ne peut pas faire les deux pour la même faute. Dieu ne peut donc pas être à la fois parfaitement juste et parfaitement miséricordieux.
@@ -347,7 +355,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-075 Dieu serait encore plus complexe que ce qu’il explique
 
-**Verdict :** Affaibli (juge 1 : affaibli ; juge 2 : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu concepteur, invoqué pour expliquer la complexité du monde
 - **L'objection** (Richard Dawkins (2006), sous le nom de « Boeing 747 ultime ») : Un être capable de concevoir l’univers et de tout savoir doit être au moins aussi complexe que ce qu’il conçoit. Or plus une chose est complexe, moins il est probable qu’elle existe par hasard. Dieu serait donc encore plus improbable que ce qu’il devait expliquer. L’hypothèse ajoute un mystère plus grand au lieu d’en ôter un.
