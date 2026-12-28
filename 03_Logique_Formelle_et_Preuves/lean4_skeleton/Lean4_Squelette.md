@@ -3,7 +3,7 @@ titre: "Squelette Lean 4 de la preuve ontologique"
 domaine: "logique-formelle"
 statut_epistemique: "methodologie"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "claude"
 confiance: "faible"
 derniere_maj: "2026-12-28"
 tags: [lean4, logique-modale, godel, audit-codex]

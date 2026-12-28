@@ -123,3 +123,58 @@ Contrôle CODEX du 28 décembre 2026. 74 identifiants distincts. La conformité 
 | 11 | Appliqué | Rareté présentée comme hypothèse, condition d'indépendance sous chaque hypothèse, stabilité des taux après présélection et seuil de 5,9 % indiqués. |
 | 12 | Appliqué | `[PROUVÉ]` limité à ce que dit la note NET ; absence de collation déclarée. Les 90 mots sont attribués à Schmidt (S-041, ouverte depuis en texte intégral), comptage non refait. |
 | 13 | Appliqué | Les deux sens d'« ouvert » sont définis séparément ; « toujours » restreint aux classifieurs sans option de rejet. |
+
+## Revue 2/2
+
+**Verdict :** CORRECTIONS
+
+| # | Point de la revue 1 | Conforme oui ou non | Preuve ou reste à faire |
+|---:|---|---|---|
+| 1 | Indépendance des manuscrits | Oui | Datation §11 et « Test peu indépendant ». Les cinq identifiants figurent bien dans S15, S16 et S19 de S-050. Le retrait d'un point est distingué du retrait d'un manuscrit. |
+| 2 | Comparaison Hell-Date | Oui | §§5–6 donnent 54 et 806 lignes, la pénalité maximale, les 20 blancs et la portée descriptive de 41 contre 55 ans. |
+| 3 | Encre et portée des taux de restitution | Non | Restauration §§1, 10–13. Métal probabiliste, effectifs et longueurs corrigés. « 61,8 % des cas » sur 7 811 inscriptions omet encore la pondération par longueur. Voir R3. |
+| 4 | Neighbor joining et concours | Oui | Transmission §§2, 4, 6 et tableau. NJ identifié, RHM06 et PAUP hors concours, 76 % au tableau et 64,4 % pour le vainqueur. |
+| 5 | Ancrage de 586 et écart régional | Oui | Archéologie §7 et « Écart régional ». Destruction, attribution et ancrage historique séparés. Les 14 à 21 ans portent sur la combinaison de dix échantillons, 2510 ± 7 BP, dans l'erreur de mesure. |
+| 6 | Recherche parmi les dix premiers | Oui | Réseaux §§6–8 et 13. Les dénominateurs sont 1 189 et 106 reprises. CSE-trin passe de 0,75 à 0,29 avec bruit. TSDAE obtient 0,60 et un F1 maximal de 0,73 en détection. |
+| 7 | Portée des carnets | Oui | Réponse courte et §§16–17. Les 4 336 absences concernent les collations étudiées. Les autres travaux éventuels et l'ensemble des Pères restent hors de cette conclusion. |
+| 8 | Borne de Chao1 | Oui | Réseaux distingue estimation sous modèle et certitude. À observé fixe O, la perte 1 − O/N croît avec N. La contradiction de S-088 est signalée. |
+| 9 | Temps apparent et lever | Oui | Astronomie §11. Le cadran donne environ 11 min avec le lever publié et 15 min avec le lever calculé. Les incertitudes sont indiquées et la visibilité reste ouverte. |
+| 10 | Seuil local des éclipses | Oui | §15. Les 26 entrées et la magnitude locale > 0,8 sont bien rapportées à Beth Horon. L'attribution supplémentaire du modèle de ΔT est à rectifier en R15. |
+| 11 | Rareté et indépendance conditionnelle | Non | Interpolations distingue le scénario, la stabilité des taux et le seuil de 5,9 %. « Ne rende pas […] plus probable » n'exprime pas l'indépendance et la condition est présentée comme nécessaire à tout gain. Voir R11. |
+| 12 | NET et comptage du Testimonium | Oui | La preuve est bornée à la note et au décompte SBLGNT. Les témoins sont attribués à la NET. Les 90 mots sont explicitement rapportés à S-041, chap. 4, qui donne lui-même cet effectif. |
+| 13 | Sens d'ensemble ouvert | Oui | Stylométrie, méthode et PAN. Rejet, attribution et vérification par paires sont distingués. Auteurs et univers de fiction sont absents de l'entraînement. |
+
+### Régressions ou griefs bloquants
+
+| # | Fichier | Problème | Preuve | Correction demandée | Gravité |
+|---:|---|---|---|---|---|
+| R3 | `Restauration_et_Lecture_Fragments.md` | Reste du point 3. Le §10 présente une moyenne par longueur comme une proportion brute. | S-062, méthodes, métriques de restitution. Pour l'exactitude comme pour le taux d'erreur, chaque longueur de 1 à 10 reçoit un poids de 1/10 indépendamment de son effectif. | Écrire « Sur le jeu de 7 811 inscriptions, Ithaca obtient 61,8 % d'exactitude au premier choix et 26,3 % d'erreur par caractère. Ces scores et ceux des humains sont des moyennes à poids égaux des dix scores par longueur de lacune. » Garder la réserve sur le sous-ensemble humain. | mineur |
+| R11 | `Detection_Interpolations_Locales.md` | Point 11. Une dépendance positive peut laisser un gain d'information. Une dépendance négative satisfait la formulation sans donner l'indépendance. | Soient deux signaux positifs de probabilités individuelles 0,8 sous ajout et 0,2 sous authenticité. Probabilités conjointes respectives 0,70 et 0,10, supérieures aux produits 0,64 et 0,04. Le rapport passe pourtant de 4 à 7. | Remplacer la première phrase sur l'accord par « Pour multiplier les rapports de vraisemblance individuels, il suffit que les signaux soient indépendants conditionnellement à l'ajout et conditionnellement à l'authenticité. Sinon, évaluer le second signal sachant le premier sous chaque hypothèse. » | mineur |
+| R14 | `Archeologie_et_Chronologie.md` | §12. « Des mêmes auteurs » rattache les modèles à l'étude de 2005. | S-100, conclusions et bibliographie. La date proche de 900 est attribuée notamment à Boaretto, Jull, Gilboa et Sharon (2005). Les modèles C2 et C3 sont ceux de Mazar et Bronk Ramsey (2008). | Remplacer « Deux modèles bayésiens des mêmes auteurs, Mazar et Bronk Ramsey » par « En 2008, les modèles bayésiens C2 et C3 de Mazar et Bronk Ramsey ». | mineur |
+| R15 | `Coherence_Astronomique_et_Calendaire.md` | §15 et « Circularité ». Le tableau est attribué à un modèle de ΔT propre à Khalisi et les deux études sont censées affiner ΔT. | S-112, tableau 1 et discussion des éléments de Bessel. Khalisi borne ΔT pour 1131 et se réfère à Espenak et à Morrison–Stephenson. Le tableau n'annonce pas de loi de ΔT propre aux 26 entrées. S-123, « The Earth's rotation » et conclusion, extrapole une loi existante et en discute la validité sous condition. | Au §15 écrire « d'après le tableau 1 de S-112 » à la place de « selon son propre modèle de ΔT ». Dans « Circularité » écrire « S-112 resserre la plage de ΔT pour 1131. S-123 extrapole la loi de ΔT jusqu'en 1207 et juge cette extrapolation confortée si l'identification est correcte. Ces inférences dépendent de l'interprétation du récit. » | mineur |
+| R16 | `Datation_et_Paleographie_IA.md` et registre, S-117 | « Pas de séquence stratigraphique » et « absence de stratigraphie » sont plus catégoriques que l'objection attribuée à Finkelstein. | S-117, p. 162–163. Il dit difficile de fonder un modèle bayésien sur un ordre chronologique relatif sûr à Qumrân. Cela n'établit pas l'absence de toute stratigraphie. Le stockage du parchemin est bien une possibilité. | Écrire dans les deux passages « difficulté à établir un ordre chronologique relatif assez sûr pour contraindre le modèle bayésien ». Conserver la réserve sur le stockage. | mineur |
+
+**Contrôle du calcul du §11.** À partir de S-106, ligne 04904, l'approximation symétrique de la sortie d'ombre donne 16 h 12 min 54 s UT. Avec Astronomy Engine 2.1.19, ΔT fixé à 10 202 s, 31,78° N, 35,23° E et altitude nulle, l'angle horaire solaire donne 18 h 30 min 31 s au cadran. Le lever calculé donne 18 h 15 min 37 s. Les écarts sont donc de 10 min 31 s et 14 min 54 s. L'approximation par disques et mouvement uniforme donne environ 9 % au lever recalculé (distance minimale 0,6813 rayon terrestre, rayon lunaire 0,2725, magnitude 0,5764, demi-durée 85,05 min). Le calcul garde les contacts du catalogue. Il ne valide ni une observation ni l'horizon réel.
+
+### Sources ouvertes
+
+Contrôle CODEX du 28 décembre 2026. Lecture ciblée des originaux ou de leurs copies locales, y compris les annexes de la première revue.
+
+- Datation et restauration. S-050, S5.9.1 et S9, S-053, tableau 6, S-056, résumé et citations secondaires uniquement, S-059, S-062 et S-063, méthodes et résultats. [S-117](https://www.tandfonline.com/doi/pdf/10.1080/09018328.2026.2742841), p. 161–163, difficultés de stratigraphie et stockage possible du support. [S-118](https://arxiv.org/pdf/2611.12969), 97 % et 54 % par page sur un autre corpus.
+- Stylométrie. [S-065](https://raw.githubusercontent.com/computationalstylistics/preprints/master/Eder_Does_size_matter.pdf) et communication de 2017, seuils et échantillonnage. S-067, S-068, S-069, S-072, notamment fig. 9. S-069, p. 196 et 207, distingue l'excès d'hapax dans les lettres à Timothée du déficit significatif d'ellipses dans Éphésiens.
+- Testimonium. [S-041](https://doi.org/10.1093/9780191957697.001.0001), chap. 4, tableaux et p. 133–134. [S-114](https://pure.rug.nl/ws/portalfiles/portal/1490239819/mason-2026-the-historical-jesus-new-evidence-or-new-techniques.pdf), p. 79 et conclusion. [S-116](https://doi.org/10.5281/zenodo.24602716), notice DataCite et archive locale v1.1.1, empreinte conforme à la notice Zenodo conservée. Lecture de `core_cs89.json`, `robust/repr_align/summary.txt` et de l'audit, sans exécuter le code. Sensibilité 0,9699, spécificité 0,9731. Les rapports Josèphe/Eusèbe sont de 1 contre 1 063 (caractères, 89 mots) et 13 contre 1 (mots, 61 mots).
+- Transmission et patristique. S-080, tableau et note hors concours, S-086, S-087, S-088, S-091, S-093, [S-119](https://workingfortheword.com/episodes-chirho/50-an-interview-with-andrew-blaski-busting-another-textual-criticism-myth), entretien, et [S-121](https://www.thetextofthegospels.com/2020/06/), scénario. S-120 refusée (403), contenu non vérifié.
+- Archéologie. S-098, [S-100](https://doi.org/10.1017/S0033822200033506), S-101, S-103 (résumé OpenAlex et communiqué seulement), [S-124](https://physicsworld.com/a/carbon-dating-confirms-origins-of-biblical-tunnel/), compte rendu.
+- Astronomie. S-106, S-107, [S-112](https://arxiv.org/pdf/2102.09402), [S-122](https://articles.adsabs.harvard.edu/pdf/1990QJRAS..31...53S), p. 53, 64–65, et [S-123](https://doi.org/10.1093/astrogeo/atx178), calcul et conclusion.
+
+Pas de collation des témoins, de réentraînement, de recalibration radiocarbone ni de reprise exhaustive des contrôles de la première revue.
+
+### Réponse de l'auteur 2/2
+
+| # | Appliqué / Contesté | Justification |
+|---:|---|---|
+| R3 | Appliqué | Moyennes à poids égaux par longueur de lacune indiquées pour Ithaca et les humains ; réserve sur le sous-ensemble conservée. |
+| R11 | Appliqué | Indépendance conditionnelle présentée comme suffisante pour multiplier les rapports ; cas dépendant ajouté. |
+| R14 | Appliqué | Modèles C2 et C3 datés de 2008 et attribués à Mazar et Bronk Ramsey. |
+| R15 | Appliqué | Renvoi au tableau 1 de S-112 ; opérations de S-112 et S-123 distinguées. |
+| R16 | Appliqué | Formulation remplacée dans la fiche et au registre. |

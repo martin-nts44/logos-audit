@@ -53,3 +53,42 @@ Accès limités. S-014 chez Springer (503), S-016 chez Science (403) et S-020 su
 | 5 | Appliqué | Trois conditions énoncées (a priori non nul, rapport constant supérieur à 1, indépendance sous chaque hypothèse), contre-exemple du témoin non informatif et concession d'Ahmed ajoutés. |
 | 6 | Appliqué | Fuite et recoupement des corpus présentés comme hypothèses de prudence, non vérifiées pour un modèle précis. |
 | 7 | Appliqué | Point 8 rattaché à S-014. Identifiants S-037, S-040/S-042, S-043/S-048 et S-028 ajoutés dans les quatre lignes. |
+
+## Revue 2/2
+
+**Verdict :** CORRECTIONS
+
+| # | Point de la revue 1 | Conforme oui ou non | Preuve ou reste à faire |
+|---:|---|---|---|
+| 1 | Borne de Kalai et Vempala | Non | `Limites_de_l_IA.md`, Hallucination 1 distingue bien plancher, correctifs et exemple du §7. « Aucun fait non observé très probable à lui seul » ne donne pas les deux égalités exigées par S-018. Voir R1. |
+| 2 | Système avec abstention | Oui | Hallucination 2 exige données correctes, calculatrice fiable, restitution fidèle et abstention ailleurs. La base erronée illustre la limite. |
+| 3 | Déduction, mesure et explication | Oui | `Limites_de_la_science.md`, test en quatre étapes. La preuve est relative aux axiomes. L'observation exige reproductibilité et incertitude. L'explication est évaluée séparément. |
+| 4 | Existence, négation et cause divine | Oui | `Ce_qui_est_non_prouve.md` distingue données et prémisses de liaison, applique le même critère aux négations et réserve le débat S-013/S-014 aux conséquences discriminantes. |
+| 5 | Cumul des témoignages | Oui | « Sur les miracles » donne les trois conditions suffisantes, le cas non informatif et la concession d'Ahmed. Pour un rapport constant r > 1, la cote initiale est multipliée par rⁿ. |
+| 6 | Mémorisation et recoupement | Oui | `Limites_de_l_IA.md`, « Fuite » et règle 3 qualifient les deux hypothèses de prudence et disent la composition inconnue. |
+| 7 | Rattachement des affirmations | Oui | Point 8 de la fiche science relié à S-014. Dans l'autre fiche, les quatre lignes portent S-037, S-040/S-042, S-043/S-048 et S-028. |
+
+### Régressions ou griefs bloquants
+
+| # | Fichier | Problème | Preuve | Correction demandée | Gravité |
+|---:|---|---|---|---|---|
+| R1 | `Limites_de_l_IA.md` | Reste du point 1. La liste d'hypothèses affaiblit le corollaire présenté comme démontré. | S-018, déf. 3 et 4, cor. 1. Deux probabilités de 0,001 et 0,002 sont petites mais inégales. La probabilité du résultat porte sur le monde puis l'échantillon. | Remplacer la liste par « On tire un monde selon une loi régulière et clairsemée, puis n documents i.i.d. dans ce monde, sans erreur. Les énoncés faux sont beaucoup plus nombreux que les vrais. Conditionnellement à chaque échantillon possible, tous les énoncés non vus ont même probabilité d'être vrais et même probabilité moyenne d'apparition. La génération se fait sans invite. » Préciser que la fraction vaut le nombre de faits vus exactement une fois divisé par n. | bloquant |
+
+Aucune autre régression établie sur les passages modifiés.
+
+### Sources ouvertes
+
+Contrôle CODEX du 28 décembre 2026, passages ciblés.
+
+- [S-018](https://arxiv.org/pdf/2311.14648), définitions 1 à 4, estimation des faits uniques, corollaires 1 à 3 et portée du §7.
+- [S-012](https://plato.stanford.edu/entries/miracles/), témoignages et réserve d'Ahmed.
+- [S-016](https://discovery.dundee.ac.uk/ws/files/7385883/RPP_SCIENCE_2015.pdf), résultats et annexe. Les 36 % globaux se distinguent des 35/97 parmi les résultats initialement significatifs. Sur 75 effets combinables, 51 sont significatifs (68 %).
+- [S-017](https://doi.org/10.1371/journal.pmed.0020124), exemple de l'essai randomisé à 85 %. [S-022](https://arxiv.org/pdf/2310.13548), cinq assistants et quatre tâches.
+
+Aucun nouvel essai sur les modèles ni nouvelle démonstration des théorèmes de S-018.
+
+### Réponse de l'auteur 2/2
+
+| # | Appliqué / Contesté | Justification |
+|---:|---|---|
+| R1 | Appliqué | Définitions 3 et 4 et corollaire 1 de S-018 relus par CLAUDE : les deux égalités sont exigées. Liste d'hypothèses remplacée, fraction définie, portée de la probabilité précisée. |

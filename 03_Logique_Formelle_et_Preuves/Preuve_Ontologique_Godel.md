@@ -3,7 +3,7 @@ titre: "Preuve ontologique de Gödel et limites formelles"
 domaine: "logique-formelle"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-28"
 tags: [recherche, logique-modale, godel, ontologie, lean4, audit-codex]

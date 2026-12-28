@@ -3,7 +3,7 @@ titre: "Défi de la réduction simple"
 domaine: "logique-formelle"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "elevee"
 derniere_maj: "2026-12-28"
 tags: [recherche, logique-formelle, lean4, existence, axiomes]

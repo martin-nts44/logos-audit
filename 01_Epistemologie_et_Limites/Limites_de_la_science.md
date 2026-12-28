@@ -3,7 +3,7 @@ titre: "Limites de la science"
 domaine: "epistemologie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-28"
 tags: [recherche, epistemologie, methode-scientifique]

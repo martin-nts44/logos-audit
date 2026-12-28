@@ -3,7 +3,7 @@ titre: "Conjectures et hypothèses"
 domaine: "conjectures"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-28"
 tags: [recherche, conjectures, source-q, testimonium, amanuensis, incompletude, fine-tuning]
@@ -58,7 +58,7 @@ tags: [recherche, conjectures, source-q, testimonium, amanuensis, incompletude, 
 ## Incomplétude de Gödel : portée et abus
 
 - `[PROUVÉ]` Premier théorème (forme de Gödel et Rosser) : toute théorie classique cohérente, dont les axiomes sont récursivement énumérables et qui contient l'arithmétique Q de Robinson, laisse des énoncés de son langage ni prouvables ni réfutables (S-027).
-- `[PROUVÉ]` Second théorème, sous des conditions plus fortes : une extension cohérente et effectivement axiomatisée de l'arithmétique de Peano ne prouve pas l'énoncé qui code sa propre cohérence. Ce codage doit être l'habituel, avec un prédicat de prouvabilité qui respecte les conditions de Hilbert, Bernays et Löb (S-027).
+- `[PROUVÉ]` Second théorème, sous des conditions plus fortes : une extension cohérente et effectivement axiomatisée de l'arithmétique de Peano ne prouve pas l'énoncé qui code sa propre cohérence. Pour cette théorie T, cet énoncé est $\mathrm{Con}(T) \equiv \neg \mathrm{Prov}_T(\ulcorner 0 = 1 \urcorner)$, où $\mathrm{Prov}_T$ exprime la prouvabilité dans T et respecte les conditions de Hilbert, Bernays et Löb, et où les crochets désignent le numéro de Gödel (S-027).
 - `[PROUVÉ]` Il s'agit d'énoncés indécidables *dans ce système*. Le théorème ne fournit pas d'énoncé « absolument indémontrable » (S-027).
 - `[DÉBATTU]` L'usage contre le mécanisme (l'esprit surpasserait toute machine, Lucas et Penrose) : l'encyclopédie de Stanford y voit des arguments problématiques, avec un large consensus sur leur échec (S-027).
 - **Saut logique.** « Incomplétude, donc Dieu » : les tentatives de ce type reposent sur un ou plusieurs contresens, dont l'idée d'un énoncé absolument indémontrable (S-027). « Incomplétude, donc pas de Dieu » serait le même saut.

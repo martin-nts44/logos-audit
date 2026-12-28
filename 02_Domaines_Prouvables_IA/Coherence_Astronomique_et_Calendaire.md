@@ -3,7 +3,7 @@ titre: "Cohérence astronomique et calendaire"
 domaine: "astronomie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-28"
 tags: [recherche, astronomie, calendrier, eclipses, chronologie]
@@ -53,7 +53,7 @@ Trois niveaux sont à séparer :
 
 13. `[DÉBATTU]` **Mort d'Hérode.** Flavius Josèphe la place entre une éclipse de Lune et la Pâque. Deux candidates dominent : le 13 mars 4 av. J.-C., 29 jours avant la Pâque, et le 10 janvier 1 av. J.-C., 89 jours avant (S-110). La première était partielle (magnitude 0,3577), la seconde totale (S-106). La date de 4 av. J.-C. est la plus suivie ; Steinmann défend 1 av. J.-C. (S-110). Le ciel fournit les candidates, pas le choix.
 14. `[DÉBATTU]` **Étoile de Bethléem.** Conjonctions, comètes et novas ont toutes été proposées. Schaefer juge qu'aucune preuve ne permet de choisir entre elles, car chaque décennie compte en moyenne 12 événements célestes spectaculaires. Il défend plutôt l'hypothèse de Molnar, un horoscope royal du 17 avril 6 av. J.-C. (S-111). Ce choix suppose lui aussi qu'Hérode soit mort en 4 av. J.-C. L'idée d'un récit sans événement céleste fait aussi partie des réponses proposées (S-111).
-15. `[DÉBATTU]` **Josué 10.** L'éclipse annulaire du 30 octobre 1207 av. J.-C. est réelle (S-106). L'identifier au « soleil arrêté » est une proposition, défendue par Humphreys et Waddington (2017), qui lisent « cesser de briller » et y voient la seule éclipse annulaire visible de Gabaon entre 1500 et 1050 av. J.-C. Leur conclusion reste conditionnelle (S-123). Khalisi la rejette et préfère l'éclipse totale du 30 septembre 1131 av. J.-C. (S-112). Il recense 26 éclipses de magnitude locale supérieure à 0,8 à Beth Horon entre 1300 et 1000 av. J.-C., selon son propre modèle de ΔT : en trouver une qui convienne n'est donc pas surprenant.
+15. `[DÉBATTU]` **Josué 10.** L'éclipse annulaire du 30 octobre 1207 av. J.-C. est réelle (S-106). L'identifier au « soleil arrêté » est une proposition, défendue par Humphreys et Waddington (2017), qui lisent « cesser de briller » et y voient la seule éclipse annulaire visible de Gabaon entre 1500 et 1050 av. J.-C. Leur conclusion reste conditionnelle (S-123). Khalisi la rejette et préfère l'éclipse totale du 30 septembre 1131 av. J.-C. (S-112). Il recense 26 éclipses de magnitude locale supérieure à 0,8 à Beth Horon entre 1300 et 1000 av. J.-C., d'après le tableau 1 de S-112 : en trouver une qui convienne n'est donc pas surprenant.
 
 ## Ce que l'IA mesure réellement
 
@@ -70,7 +70,7 @@ Trois niveaux sont à séparer :
 | Lecture du texte | Non chiffrable | Dominante pour Josué et l'étoile |
 
 - **Choix après coup.** Le ciel offre beaucoup d'événements. Une coïncidence n'a de poids que si le critère était fixé avant la recherche.
-- **Circularité.** Utiliser l'éclipse de Josué pour affiner ΔT, comme le font S-112 et S-123, suppose déjà que le texte décrit cette éclipse.
+- **Circularité.** S-112 resserre la plage de ΔT pour 1131. S-123 extrapole la loi de ΔT jusqu'en 1207 et juge cette extrapolation confortée si l'identification est correcte. Ces inférences dépendent de l'interprétation du récit : elles supposent déjà qu'il décrit cette éclipse.
 - **Dépendances en chaîne.** La date d'Hérode borne la naissance de Jésus, qui borne le choix de l'étoile. Ces résultats ne sont pas indépendants.
 - **Équinoxe.** `[PROBABILISTE]` Le cas de l'an 37 (Pâque le 19 avril plutôt que le 21 mars) illustre une Pâque tardive, mais il reste compatible avec la règle de l'équinoxe (S-108). Il ne réfute donc pas, seul, les dates de 30 et 33.
 

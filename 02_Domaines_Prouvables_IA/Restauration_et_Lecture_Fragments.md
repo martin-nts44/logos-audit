@@ -3,7 +3,7 @@ titre: "Restauration et lecture de fragments"
 domaine: "restauration"
 statut_epistemique: "probabiliste"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-28"
 tags: [recherche, restauration, tomographie, palimpseste, herculanum]
@@ -55,7 +55,7 @@ Trois familles de techniques de lecture :
 
 ### Restitution de lacunes
 
-10. `[PROBABILISTE]` **Ithaca** (2022, inscriptions grecques) : sur 7 811 inscriptions de test, sa première proposition est juste dans **61,8 %** des cas, avec 26,3 % d'erreur par caractère. Deux évaluateurs humains, sur un sous-ensemble seulement, atteignent 25,3 % sans l'outil et 71,7 % avec lui (S-062). Les taux humains et celui du modèle ne portent donc pas sur le même échantillon.
+10. `[PROBABILISTE]` **Ithaca** (2022, inscriptions grecques) : sur un jeu de 7 811 inscriptions, il obtient **61,8 %** d'exactitude au premier choix et 26,3 % d'erreur par caractère. Deux évaluateurs humains, sur un sous-ensemble seulement, atteignent 25,3 % sans l'outil et 71,7 % avec lui (S-062). Tous ces scores sont des moyennes à poids égaux des dix scores par longueur de lacune, pas des proportions brutes de cas. Les taux humains et celui du modèle ne portent pas sur le même échantillon.
 11. `[PROBABILISTE]` Condition à ne pas oublier : on a masqué de 1 à 10 caractères dans du texte **intact** (S-062). Une vraie lacune peut être plus longue, et ses bords abîmés.
 12. `[PROBABILISTE]` **Aeneas** (2025, inscriptions latines) : jusqu'à 20 caractères, l'erreur est de 40,5 % si la longueur est donnée, et de **66,1 %** si elle est inconnue (S-063, tableau 2). Le texte de l'article parle d'une hausse de « 15 % seulement », ce qui ne correspond pas à l'écart du tableau.
 13. `[PROBABILISTE]` Avec 23 épigraphistes et 60 inscriptions, l'erreur sur des lacunes de 1 à 10 caractères, de longueur connue, passe de 39,0 % (humains seuls) à 21,4 % (humains aidés). Le modèle seul est à 23,1 % (S-063).

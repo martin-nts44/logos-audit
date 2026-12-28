@@ -3,7 +3,7 @@ titre: "Stylométrie et paternité"
 domaine: "stylometrie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-28"
 tags: [recherche, stylometrie, paternite, paul, delta, pan]

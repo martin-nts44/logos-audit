@@ -3,7 +3,7 @@ titre: "Archéologie et chronologie"
 domaine: "archeologie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-28"
 tags: [recherche, archeologie, chronologie, radiocarbone]
@@ -51,7 +51,7 @@ La confrontation demande trois étapes séparées : dater l'objet, l'identifier 
 
 10. `[PROBABILISTE]` **Jéricho, la mesure.** Six échantillons de céréales donnent en moyenne 3306 ± 7 BP. Onze charbons sur douze donnent en moyenne 3370 ± 6 BP, plus vieux, comme attendu pour du bois ; le douzième, aberrant, est écarté. Les auteurs placent la destruction à la fin du XVIIe ou au XVIe siècle av. J.-C., avec une calibration qu'ils disent préliminaire (par exemple 1601-1566 ou 1561-1524 av. J.-C.). Ils excluent une destruction vers 1400 (S-098).
 11. `[DÉBATTU]` **Jéricho, l'interprétation.** La position dominante juge le récit de Josué 6 contraire aux fouilles, sans ville fortifiée vers 1230 av. J.-C. Une position minoritaire date la destruction d'environ 1400 av. J.-C. d'après la céramique et les scarabées, et la rapproche du récit. Son défenseur reconnaît que le C14 ne tranche pas en sa faveur (S-099).
-12. `[DÉBATTU]` **Chronologie haute ou basse du Fer.** La transition Fer I / Fer II est placée vers 1000 av. J.-C. par la chronologie classique, vers 900 par une étude de 2005. Deux modèles bayésiens des mêmes auteurs, Mazar et Bronk Ramsey, donnent 961-942 ou 948-919 (à 68 %), contre 992-961 à Tel Rehov (S-100). L'enjeu : quels vestiges rattacher au Xe siècle, époque que la Bible associe à David et Salomon.
+12. `[DÉBATTU]` **Chronologie haute ou basse du Fer.** La transition Fer I / Fer II est placée vers 1000 av. J.-C. par la chronologie classique, vers 900 par une étude de 2005. En 2008, les modèles bayésiens C2 et C3 de Mazar et Bronk Ramsey donnent 961-942 ou 948-919 (à 68 %), contre 992-961 à Tel Rehov (S-100). L'enjeu : quels vestiges rattacher au Xe siècle, époque que la Bible associe à David et Salomon.
 13. `[DÉBATTU]` **Recensement de Quirinius.** Luc 2 lie la naissance de Jésus à un recensement sous Quirinius. Or ce gouverneur n'est connu en Syrie qu'en 6-7 apr. J.-C., alors qu'Hérode est généralement dit mort en 4 av. J.-C. L'écart est d'environ dix ans. Certains y voient une erreur de Luc. D'autres traduisent « avant » le recensement de Quirinius (S-104). Aucune donnée matérielle citée ici n'établit ce recensement antérieur.
 
 ## Ce que l'IA mesure réellement

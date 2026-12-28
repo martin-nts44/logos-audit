@@ -3,7 +3,7 @@ titre: "Détection d'interpolations locales"
 domaine: "critique-textuelle"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-28"
 tags: [recherche, critique-textuelle, interpolation, stylometrie, taux-de-base, testimonium]
@@ -23,7 +23,7 @@ tags: [recherche, critique-textuelle, interpolation, stylometrie, taux-de-base, 
 - **Externe : témoins manuscrits** qui omettent le passage, le déplacent ou le marquent d'un signe.
 - **Externe : citations anciennes** qui l'ignorent ou le connaissent. Voir [[Reseaux_Citations_Patristiques]].
 
-L'accord entre les deux familles a du poids à une condition : que l'erreur de l'une ne rende pas l'erreur de l'autre plus probable, que le passage soit authentique ou ajouté. Ce n'est pas acquis. On teste souvent le style d'un passage parce que les manuscrits l'ont déjà rendu suspect.
+Pour multiplier les rapports de vraisemblance des deux signaux, il suffit qu'ils soient indépendants si le passage est ajouté, et indépendants aussi s'il est authentique. Sinon, il faut évaluer le second signal en sachant le premier, sous chaque hypothèse. L'indépendance n'est pas acquise ici. On teste souvent le style d'un passage parce que les manuscrits l'ont déjà rendu suspect.
 
 ## Ce que l'IA mesure réellement
 

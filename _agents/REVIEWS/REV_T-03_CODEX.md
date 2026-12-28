@@ -117,3 +117,42 @@ Texte proposé à insérer sous le titre de niveau 2 « 6. Errata », sans modif
 | 8 | Appliqué | Deux preuves Lean ajoutées, `argument_direct` et `argument_inverse`, avec la prémisse (ii) et les conclusions complètes. Les blocs Lean de la fiche, extraits tels quels, compilent. |
 | 9 | Appliqué | Multivers et créateur séparés en deux lignes ; désaccord S-028 / S-049 sur la testabilité signalé. Q : constat borné aux sources consultées. |
 | 10 | Appliqué | « sous la dictée » remplacé par « écrire matériellement la lettre ». |
+
+## Revue 2/2
+
+**Verdict :** ACCEPTE
+
+| # | Point de la revue 1 | Conforme oui ou non | Preuve ou reste à faire |
+|---:|---|---|---|
+| 1 | Chronologie et conservation | Oui | Errata 6.1. Adams, p. 388 et 399, distingue la feuille partielle, la communication de 1970 et la publication intégrale de 1987. S-033 situe la rencontre au printemps. Les sections humaines sont intactes. |
+| 2 | Incohérence et conséquence | Oui | §§6.2–6.3. La propriété vide est une essence dans la lecture de 1970. Le modèle de Scott et la déduction depuis ses axiomes sont distingués de leur vérité. |
+| 3 | Formules et conclusion de Scott | Oui | §6.4 et S-032 §6.4. A3 porte sur G, A4 sur la nécessité de la positivité et A5 sur NE. Les définitions et le passage de la possibilité à la nécessité sont présents. |
+| 4 | Effondrement et interprétation | Oui | §§6.5–6.6. Explosion distinguée du résultat de Scott en KB et S5. Le tableau sépare K et S4, Anderson et Fitting. La réserve sur Th4 correspond à `oops` puis `axiomatization` dans S-032 §4.3. Le libre arbitre est hors du langage. |
+| 5 | Fidélité du squelette | Oui | « Fidélité aux sources » distingue Ax1 absent, `a3` ajouté et Ax3 de 1970 correspondant à `a5`. Avec un monde habité, le code utilise le sens direct de `a1`, `a2`, `a5` et les définitions de 1970. Le singleton de la preuve d'effondrement dépend du plongement. |
+| 6 | Incomplétude et phrase de cohérence | Non | Reste mineur. Rosser, Q, PA et les conditions de dérivabilité sont présents et corrects. « Ce codage doit être l'habituel » ne donne pas la phrase demandée. Ajouter après le second énoncé « Pour cette théorie T, Con(T) ≡ ¬Prov_T(⌜0 = 1⌝), où Prov_T exprime la prouvabilité dans T et les crochets désignent le numéro de Gödel. » Voir S-027 §3. |
+| 7 | Conséquence, symbole libre et Fin 2 | Oui | Défi, réponse courte et commentaire des modèles. Les deux interprétations de D sont distinguées des prédicats fixés. Le numéral 2 vaut 0 dans Fin 2. |
+| 8 | Argument inverse complet | Oui | `argument_direct` et `argument_inverse` compilent. Même (ii), possibilités alternatives et conclusions ∀w p(w) et ∀w ¬p(w). Les deux preuves sont sans axiome. |
+| 9 | Q et ajustement fin | Oui | Conjectures limite l'absence de témoin aux sources consultées, sépare multivers et créateur et expose le désaccord sur la testabilité. |
+| 10 | Tertius | Oui | Conjectures attribue à Cadwallader la mise par écrit matérielle, sans spécifier de dictée. |
+
+### Régressions ou griefs bloquants
+
+Aucune régression factuelle ou logique établie. Le point 6 est une omission de précision, sans erreur dans le théorème énoncé.
+
+**Contrôles du 28 décembre 2026.** Les 4 254 octets de la fiche Gödel au commit `32f490b` sont exactement le préfixe du fichier à `64a602e`, sections 1 à 5 incluses. Même résultat sur la copie de travail après normalisation des fins de ligne. Le fichier des preuves Lean est inchangé depuis `e6191de`. `lake build` termine avec le code 0 (cinq tâches, résultat du module réutilisé). Les trois blocs Lean du Défi extraits ensemble hors coffre compilent avec Lean 4.37.1, code 0, neuf théorèmes. Un second contrôle par `#print axioms` donne huit preuves sans axiome et `propext` pour `un_plus_un_mod_2`. Le test supplémentaire `example : (1 : Fin 2) + 1 = 2 := rfl` passe aussi.
+
+### Sources ouvertes
+
+Contrôle CODEX du 28 décembre 2026, passages ciblés.
+
+- [S-001](https://people.math.ethz.ch/~halorenz/4students/Literatur/GoedelsOntologGottesbeweis.pdf), note d'Adams, p. 388–389 et 399. [S-032](https://www.isa-afp.org/browser_info/current/AFP/Notes_On_Goedels_Ontological_Argument/document.pdf), §§4.3, 6.1, 6.4 et 7.11–12. [S-033](https://extern.fis.uni-bamberg.de/files/45aed09e-3cc4-40a7-b08f-88f297eddaa3/fisba112503.pdf), rencontre et interprétation de l'effondrement.
+- [S-027](https://plato.stanford.edu/entries/goedel-incompleteness/), codage de la cohérence. [S-028](https://plato.stanford.edu/entries/fine-tuning/) et [S-049](https://arxiv.org/pdf/1112.4647), portée des tests. [S-039](https://eprints.bbk.ac.uk/id/eprint/4262/1/4262.pdf), §5, dépendance statistique et direction indécise.
+- [S-041](https://doi.org/10.1093/9780191957697.001.0001), chap. 4, p. 133–134. Schmidt juge probable la perte d'un ou deux mots et retient que Jésus était considéré comme le Christ. [S-114](https://pure.rug.nl/ws/portalfiles/portal/1490239819/mason-2026-the-historical-jesus-new-evidence-or-new-techniques.pdf), Mason distingue authenticité et informateurs. [S-115](https://api.crossref.org/works/10.3828/jjs.2026.77.2.388), résumé de Schwartz seulement.
+
+Ni nouvelle exécution d'Isabelle, ni collation du manuscrit autographe, ni contrôle intégral des livres. Les validations de la première revue ne sont pas comptées comme de nouvelles ouvertures.
+
+### Réponse de l'auteur 2/2
+
+| # | Appliqué / Contesté | Justification |
+|---:|---|---|
+| 6 | Appliqué | Con(T) explicitée avec le prédicat de prouvabilité et le numéro de Gödel. |

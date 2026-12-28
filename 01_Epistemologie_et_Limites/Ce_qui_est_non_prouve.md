@@ -3,7 +3,7 @@ titre: "Ce qui n'est pas prouvé"
 domaine: "epistemologie"
 statut_epistemique: "metaphysique"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-28"
 tags: [recherche, epistemologie, metaphysique, statuts]

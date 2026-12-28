@@ -3,7 +3,7 @@ titre: "Datation et paléographie assistées par IA"
 domaine: "datation"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-28"
 tags: [recherche, datation, paleographie, radiocarbone, qumran]
@@ -56,7 +56,7 @@ Trois mesures différentes, à ne pas confondre :
 - **Validation indulgente.** `[PROUVÉ]` Le chiffre de 79 % de prédictions « réalistes » vient de deux paléographes coauteurs de l'article. Un recouvrement même minime avec leur propre estimation suffisait (S-050, annexe S7). Ce n'est pas un taux d'exactitude.
 - **Test peu indépendant.** `[PROUVÉ]` Les 13 images de test viennent des mêmes manuscrits que les 62 images d'entraînement ; 4Q27, par exemple, figure des deux côtés. Les auteurs ajoutent un test qui retire un point à la fois (S-050). Il mesure la réponse à des images inédites, pas à des manuscrits inédits : d'autres images du même manuscrit peuvent rester dans l'entraînement. Une prépublication de 2026 relève ce défaut. Sur un autre corpus hébreu et une autre tâche, la justesse passe de 97 % à 54 % des pages quand les manuscrits testés sont inconnus du modèle ; Enoch n'a pas été mesuré ainsi (S-118).
 - **Contamination.** `[PROBABILISTE]` De l'huile de ricin, appliquée dans les années 1950 pour mieux lire les rouleaux, peut rajeunir la date C14. L'étude de 2025 ajoute un nettoyage chimique spécifique (S-050).
-- **Critiques publiées.** `[DÉBATTU]` C. Rollston juge les dates de 4Q114 « beaucoup trop hautes », car Daniel 7-12 évoque la profanation du Temple en 167 av. J.-C. Y. Adler répond qu'un désaccord avec la chronologie admise ne suffit pas à réfuter l'étude (S-057). Deux précisions : 230-160 est la plage C14, pas la prédiction d'Enoch, et elle contient les années 167 à 160. Je n'ai pas trouvé de réfutation du modèle Enoch évaluée par les pairs. Dans une revue savante, I. Finkelstein juge toutefois que le C14 de Qumrân ne resserre que modestement les dates : pas de séquence stratigraphique, et un parchemin a pu être stocké des décennies avant l'écriture. Il défend par ailleurs des textes bibliques tardifs (S-117).
+- **Critiques publiées.** `[DÉBATTU]` C. Rollston juge les dates de 4Q114 « beaucoup trop hautes », car Daniel 7-12 évoque la profanation du Temple en 167 av. J.-C. Y. Adler répond qu'un désaccord avec la chronologie admise ne suffit pas à réfuter l'étude (S-057). Deux précisions : 230-160 est la plage C14, pas la prédiction d'Enoch, et elle contient les années 167 à 160. Je n'ai pas trouvé de réfutation du modèle Enoch évaluée par les pairs. Dans une revue savante, I. Finkelstein juge toutefois que le C14 de Qumrân ne resserre que modestement les dates : il est difficile d'y établir un ordre chronologique relatif assez sûr pour contraindre un modèle bayésien, et un parchemin a pu être stocké des décennies avant l'écriture. Il défend par ailleurs des textes bibliques tardifs (S-117).
 - **Désaccord entre méthodes.** `[DÉBATTU]` Pour le rouleau d'En-Gedi, le C14 indique le IIIe ou IVe siècle ; la paléographie a proposé le Ier ou IIe (S-059). Voir [[Restauration_et_Lecture_Fragments]].
 
 ### Le cas du papyrus P52

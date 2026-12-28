@@ -3,7 +3,7 @@ titre: "Limites de l'IA"
 domaine: "epistemologie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-28"
 tags: [recherche, epistemologie, ia, hallucination, calibration]
@@ -29,7 +29,7 @@ tags: [recherche, epistemologie, ia, hallucination, calibration]
 
 ### Hallucination
 
-1. `[PROUVÉ]` (théorème, sous hypothèses) Pour un modèle de langage pré-entraîné, le taux de faussetés sur des faits « arbitraires » est, avec forte probabilité, **au moins** égal à la part des faits vus une seule fois à l'entraînement, moins l'erreur de calibration et deux termes correctifs (S-018, corollaire 1). C'est un plancher, pas une prédiction du taux réel. Hypothèses : documents tirés indépendamment d'un monde fixe, données sans erreur, génération sans invite, beaucoup plus d'énoncés faux que de vrais, aucun fait non observé très probable à lui seul. Les auteurs construisent aussi un exemple proche de ce plancher (§7), ce qui ne plafonne pas le taux des autres modèles.
+1. `[PROUVÉ]` (théorème, sous hypothèses) Pour un modèle de langage pré-entraîné, le taux de faussetés sur des faits « arbitraires » est, avec forte probabilité, **au moins** égal à la part des faits vus une seule fois à l'entraînement, moins l'erreur de calibration et deux termes correctifs (S-018, corollaire 1). C'est un plancher, pas une prédiction du taux réel. Cette part est le nombre de faits vus exactement une fois, divisé par le nombre *n* de documents. Hypothèses : on tire un monde selon une loi régulière et clairsemée, puis *n* documents indépendants et de même loi dans ce monde, sans erreur. Les énoncés faux sont beaucoup plus nombreux que les vrais. Pour chaque échantillon possible, tous les énoncés non vus ont la même probabilité d'être vrais et la même probabilité moyenne d'apparaître. La génération se fait sans invite. La « forte probabilité » porte sur le tirage du monde et de l'échantillon. Les auteurs construisent aussi un exemple proche de ce plancher (§7), ce qui ne plafonne pas le taux des autres modèles.
 2. Ce résultat ne dit **pas** que toute IA hallucine toujours : ses auteurs l'écrivent. Ils n'y voient pas de fatalité statistique pour l'arithmétique, ni pour les références bibliographiques, qui apparaissent en général plusieurs fois dans les données (S-018). `[PROUVÉ]` (par construction) Un système sans hallucination **peut** exister : une base de réponses correctes, une calculatrice fiable, une restitution fidèle, et « je ne sais pas » partout ailleurs (S-019). L'abstention ne suffit pas à elle seule : une base fausse donne des réponses fausses.
 3. `[DÉBATTU]` Selon Kalai et ses coauteurs, les hallucinations persistent parce que les évaluations récompensent la réponse au hasard plutôt que l'aveu d'incertitude (S-019). C'est une explication argumentée, dans une prépublication.
 4. `[PROBABILISTE]` Sur 636 références produites dans 84 textes, 55 % de celles de GPT-3.5 et 18 % de celles de GPT-4 étaient inventées (S-020). Ces taux portent sur des modèles de 2023 et sur 42 sujets. Ils ne se transposent pas aux modèles actuels, dans un sens ni dans l'autre.
