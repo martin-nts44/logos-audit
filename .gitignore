@@ -1,0 +1,44 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Obsidian : état local et caches
+.obsidian/workspace*.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
+
+# Agents : réglages locaux et fichiers temporaires
+.claude/settings.local.json
+.claude/worktrees/
+.codex/
+graphify-out/
+_tmp/
+*.tmp
+*.bak
+*.swp
+*.log
+
+# Compilation
+.lake/
+*.olean
+*.ilean
+node_modules/
+__pycache__/
+*.pyc
+
+# Données lourdes (images de manuscrits, poids de modèles, corpus bruts)
+data/raw/
+*.tif
+*.tiff
+*.h5
+*.ckpt
+*.safetensors
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini

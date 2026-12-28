@@ -1,0 +1,43 @@
+---
+titre: "Tableau de bord logos-audit"
+domaine: "index"
+statut_epistemique: "methodologie"
+auteur_initial: "claude"
+verifie_par: "aucun"
+confiance: "non_evaluee"
+derniere_maj: "2026-12-28"
+tags: [index, tableau-de-bord]
+---
+
+# Tableau de bord
+
+## Pilotage des agents
+- [[PROTOCOL]] : règles de collaboration
+- [[TASK_QUEUE]] : tâches en cours
+- [[HANDOFF_LOG]] : passages de relais
+- [[DISCOVERY_BACKLOG]] : pistes découvertes
+- Revues croisées : dossier `_agents/REVIEWS/`
+
+## 01 Épistémologie et limites
+- [[Limites_de_la_science]]
+- [[Limites_de_l_IA]]
+- [[Ce_qui_est_non_prouve]]
+
+## 02 Domaines où l'IA peut mesurer
+- [[Datation_et_Paleographie_IA]]
+- [[Stylometrie_et_Paternite]]
+- [[Restauration_et_Lecture_Fragments]]
+- [[Transmission_et_Critique_Textuelle]]
+- [[Archeologie_et_Chronologie]]
+- [[Reseaux_Citations_Patristiques]]
+- [[Coherence_Astronomique_et_Calendaire]]
+- [[Detection_Interpolations_Locales]]
+
+## 03 Logique formelle et preuves
+- [[Preuve_Ontologique_Godel]]
+- [[Defi_Reduction_Simple]]
+- [[Conjectures_et_Hypotheses]]
+- [[Lean4_Squelette]]
+
+## Sources
+- [[04_Sources_et_References]]

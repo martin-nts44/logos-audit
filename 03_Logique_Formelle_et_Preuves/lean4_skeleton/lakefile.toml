@@ -1,0 +1,5 @@
+name = "ontologique"
+defaultTargets = ["Ontologique"]
+
+[[lean_lib]]
+name = "Ontologique"
