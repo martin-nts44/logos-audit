@@ -29,6 +29,7 @@ tags: [index, tableau-de-bord]
   - Pour : [[Preuves_Philosophiques]], [[Preuves_Scientifiques_et_Historiques]]
 - [[Corpus_Ecritures_et_Arguments]] : textes sacrés et vidéos, règles et état (T-10)
   - [[Corpus_Textes]] : inventaire des 17 textes
+  - [[Traductions_Anciennes]] : 90 passages traduits depuis les plus anciens témoins (T-11)
   - [[Corpus_Videos]] : arguments et faits relevés dans les 10 premières vidéos
 
 ## 02 Domaines où l'IA peut mesurer

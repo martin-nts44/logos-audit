@@ -197,8 +197,44 @@ Phase 1 et 10 premières vidéos faites. Arrêt pour accord de l'humain. Détail
 - **Fichier ajouté :** `data/tri.json`, qui garde l'avis des deux lecteurs. Il n'était pas prévu en section 7.
 - **À trancher par l'humain :** SuttaCentral demande, hors licence, que son contenu ne serve pas à créer des jeux de données pour l'IA générative. Ici il sert seulement à la lecture et au comptage.
 
+## 10. Suite, règles écrites avant de collecter
+
+Accord de l'humain reçu le 2026-12-28 pour les 20 vidéos au plus, les sources en ligne et l'ajout des arguments nouveaux.
+
+**Choix des vidéos.** 17 cases remplies, 3 vides (R8, K5, K6) faute de résultat conforme. Chaque résultat examiné et chaque rejet sont dans `data/recherche_videos.json`. YouTube traduit certains titres : la langue a été contrôlée sur la fiche technique. Trois précisions ont dû être décidées **en voyant la liste des résultats**, donc après coup :
+
+- des sous-titres traduits par une machine, ou un doublage automatique, ne comptent pas comme sous-titres dans la langue de la case ;
+- pour R1 à R9, « le sujet » est la tradition de la case et la question de Dieu ou de l'absolu ;
+- pour K1 à K11, le titre doit annoncer la critique elle-même, pas une réponse à cette critique.
+
+**Affirmations à remonter (phase 3).** Liste fermée. Pour chacune : chaque source avec sa date et son origine, le niveau d'indépendance de la section 4, le nombre d'origines séparées, ce qui est établi, ce qui ne l'est pas, et les explications en concurrence. Une même grille pour toutes les traditions.
+
+| ID | Affirmation |
+| :--- | :--- |
+| F-01 | L'univers a eu un commencement |
+| F-02 | Un peuple attendait un sauveur au Ier siècle, selon des auteurs non chrétiens |
+| F-03 | Jésus a existé et a été crucifié sous Ponce Pilate |
+| F-04 | Des disciples ont dit avoir vu Jésus vivant après sa mort |
+| F-05 | Une foule a vu une forme lumineuse à Zeitoun en 1968 |
+| F-06 | Une foule a vu le soleil bouger à Fatima en 1917 |
+| F-07 | Des guérisons restent inexpliquées à Lourdes |
+| F-08 | Les expériences de mort imminente sont les mêmes partout |
+| F-09 | Des personnes ont porté des stigmates d'origine inexpliquée |
+| F-10 | Des corps de saints ou de maîtres ne se décomposent pas (chrétiens et bouddhistes) |
+| F-11 | Des enfants se souviennent d'une vie passée |
+| F-12 | Des statues hindoues ont bu du lait en septembre 1995 |
+| F-13 | Le Coran contient un savoir impossible au VIIe siècle |
+| F-14 | La Lune a été fendue du temps de Mahomet |
+| F-15 | La morale a des racines dans l'évolution |
+| F-16 | L'Exode a laissé, ou non, des traces archéologiques |
+| F-17 | La religion rend plus généreux, ou plus violent |
+| F-18 | Plus on est savant, moins on croit |
+
+**Ajout au dossier (phase 4).** Un lot A10 pour les objections nouvelles, un lot A11 pour les arguments pour Dieu. Chaque entrée a une réponse et une réplique, comme les 225 premières, et reste « pas encore jugée ». Les meilleures versions vont dans une liste de propositions, sans toucher au texte jugé. Les arguments déjà présents reçoivent seulement la référence de la vidéo.
+
 ## Liens du coffre
 - [[00_INDEX]]
+- [[Traductions_Anciennes]]
 - [[Corpus_Textes]]
 - [[Corpus_Videos]]
 - [[Dossier_Dieu_Bilan]]

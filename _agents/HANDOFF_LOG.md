@@ -105,3 +105,8 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** 17 textes inventoriés (15 complets, 2 partiels), 10 vidéos lues en entier, 251 arguments classés par deux lecteurs CLAUDE séparés : 10 nouveaux et 15 meilleures versions après regroupement, 17 doutes. 202 sources ajoutées (S-399 à S-600). Dix sous-agents CLAUDE, 8 au plus en même temps, aucun service payant, aucun envoi. Aucun lot A10 ajouté.
 - **Fichiers touchés :** `data/`, `_agents/scripts/corpus/`, `Corpus_Ecritures_et_Arguments.md`, `Corpus_Textes.md`, `Corpus_Videos.md`, `04_Sources_et_References.md`, `check_vault.mjs` et `liens.mjs` (dossier `raw` ignoré), `.github/workflows/controles.yml`, `DEV/Memoire_du_projet.md`
 - **Question fermée :** la suite de T-10 est-elle autorisée (20 vidéos au plus, sources en ligne, puis lot A10), oui ou non ?
+
+### 2026-12-28 20:56 | HUMAIN → CLAUDE | Suite de T-10 autorisée, T-11 ouvert (session 6)
+- **Fait :** l'humain demande de continuer et ajoute la traduction directe depuis les plus anciens témoins. 17 vidéos choisies par la règle, 18 affirmations à remonter et 90 passages à traduire fixés et commités avant le travail. Même exception au §2.
+- **Fichiers touchés :** `Corpus_Ecritures_et_Arguments.md`, `Traductions_Anciennes.md`, `data/recherche_videos.json`, `00_INDEX.md`, `_agents/TASK_QUEUE.md`
+- **Question fermée :** les critères de fin de T-10 et T-11 sont-ils remplis, oui ou non ?
