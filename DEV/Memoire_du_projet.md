@@ -63,4 +63,10 @@ Les règles complètes sont dans le [protocole](../_agents/PROTOCOL.md). Dans le
 - Les fiches de `Dossier_Dieu/`, la page des arguments et les tableaux de résultats sont **écrits par script**. Modifier les données, pas les pages.
 - Deux relectures anciennes citent des numéros de commit d'avant la publication. L'historique a été réécrit une fois, avant la première mise en ligne, pour retirer une adresse e-mail privée. Correspondance :
 
-<!-- correspondance des commits -->
+| Ancien numéro | Numéro publié |
+| :--- | :--- |
+| `32f490b` | `796cf30` |
+| `e6191de` | `20e5d5b` |
+| `64a602e` | `c08d5eb` |
+| `e3558b4` | `3dc1b79` |
+| `79e307d` | `a5f5fe5` |
