@@ -1,30 +1,87 @@
 ---
 titre: "Datation et paléographie assistées par IA"
 domaine: "datation"
-statut_epistemique: "non_evalue"
+statut_epistemique: "debattu"
 auteur_initial: "claude"
 verifie_par: "aucun"
-confiance: "non_evaluee"
+confiance: "moyenne"
 derniere_maj: "2026-12-28"
-tags: [recherche, datation, a-rediger]
+tags: [recherche, datation, paleographie, radiocarbone, qumran]
 ---
 
 # Datation et paléographie assistées par IA
 
-> À rédiger (ticket `T-02`). Aucun contenu n'a encore été établi.
-
 **Question directrice :** Avec quelle précision date-t-on un manuscrit en combinant paléographie, apprentissage et radiocarbone ?
+
+**Réponse courte :** à quelques décennies près dans les meilleurs cas, et souvent à un siècle près. Le radiocarbone date le support, pas l'écriture. La paléographie date un style, par comparaison. Un modèle entraîné sur l'un ou l'autre hérite de leurs erreurs. Aucune des méthodes examinées ici ne donne l'année d'un manuscrit non daté, ni ne dit si son texte est vrai.
 
 ## Méthode
 
+Trois mesures différentes, à ne pas confondre :
+
+| Méthode | Ce qui est mesuré | Ce qu'on en déduit |
+| :--- | :--- | :--- |
+| Radiocarbone (C14) | Le carbone 14 restant dans le support | Quand l'animal ou la plante est mort |
+| Paléographie | La ressemblance avec des écritures déjà datées | Une période de style |
+| Apprentissage | Des formes d'encre converties en nombres | Une date prédite, relative aux exemples d'entraînement |
+
+1. `[PROUVÉ]` Pour un parchemin, l'événement daté par le C14 est la mort de l'animal (S-051). L'écriture est donc en principe postérieure, d'une durée que le C14 ne donne pas.
+2. `[PROUVÉ]` Un âge C14 brut n'est pas une date. Il faut le convertir avec une courbe de calibration, révisée quand de nouvelles données arrivent ; la version internationale de 2020 est IntCal20 (S-052).
+3. `[PROUVÉ]` Pour la période des manuscrits de la mer Morte, la calibration donne souvent deux plages possibles, car la courbe n'est pas monotone (S-050).
+4. `[PROBABILISTE]` La paléographie compare un manuscrit non daté à des écritures datées. Il n'existe pas de méthode unifiée admise par tous les experts (S-053).
+
 ## Ce que l'IA mesure réellement
+
+### Erreur des experts et d'un réseau, sur des dates connues
+
+5. `[PROBABILISTE]` Test rare et utile : des papyrus grecs hellénistiques dont l'année est écrite dans le texte. Cinq experts ont daté 54 images de lignes, tirées de 18 images. Leur erreur absolue moyenne va de **41 à 228 ans** selon l'expert. En retirant les réponses vides, elle va encore de 41 à 175 ans (S-053).
+6. `[PROBABILISTE]` Sur ce corpus, le réseau de neurones se trompe d'environ **55 ans** en moyenne. Avec une tolérance de 55 ans de part et d'autre, il classe bien près de 60 % des cas (S-053). Le meilleur expert fait mieux que lui en moyenne.
+7. `[PROBABILISTE]` L'accord entre ces experts est très faible (kappa de Fleiss : 0,03). Le réseau transféré sans réentraînement à l'autre corpus de papyrus, d'une autre époque, échoue complètement (S-053). Un bon score ne vaut que pour la population testée.
+
+### Les scribes du grand rouleau d'Isaïe (2021)
+
+8. `[PROBABILISTE]` L'étude mesure une rupture de forme entre les deux moitiés du rouleau, vers les colonnes 27 à 29 (S-007). Elle ne date rien : elle compare des mains.
+9. `[DÉBATTU]` Les auteurs concluent à deux scribes. Ils admettent ne pas pouvoir exclure tout à fait un changement d'instrument, la fatigue ou une blessure, et signalent que la plupart des spécialistes supposaient un seul copiste (S-007). Le mémoire de B. H. Parker, fondé sur les pratiques de copie, défend un scribe principal unique travaillant en deux étapes (S-058). La rupture est mesurée ; sa cause est interprétée.
+
+### Enoch : C14 et style d'écriture à Qumrân (2025)
+
+10. `[PROBABILISTE]` Le modèle est entraîné sur **24 manuscrits** datés au C14. Son écart moyen est de **27,9 à 30,7 ans** (S-050). C'est l'écart avec les dates C14, elles-mêmes incertaines, et non avec une date d'écriture connue.
+11. `[PROBABILISTE]` Les plages C14 qui servent d'étalon ont en moyenne 135 ans de large, pics mineurs compris. Sur 135 manuscrits non datés, 42 prédictions (31 %) couvrent plus de 110 ans (S-050, annexe S7).
+12. `[DÉBATTU]` Selon les auteurs, beaucoup de rouleaux seraient plus anciens qu'on ne le pensait. Sur 26 échantillons, 9 ont une plage C14 sans recouvrement avec les estimations paléographiques antérieures, toujours dans le sens plus ancien (S-050, annexe S4).
 
 ## Marge d'erreur et biais
 
+- **Circularité.** `[PROUVÉ]` Les auteurs d'Enoch ont évité d'entraîner le modèle sur des dates paléographiques, ce qui est un vrai progrès. Mais, quand le C14 laissait deux plages, la paléographie a servi à choisir (S-050).
+- **Exemple parlant, 4Q114 (Daniel 8-11).** `[PROBABILISTE]` Le C14 donne deux plages : 355-285 av. J.-C. (49,5 %) et 230-160 av. J.-C. (45,9 %). La plus ancienne, légèrement plus probable, a été écartée par comparaison d'écritures (S-050, annexes S2 et S4). La plage « acceptée » 230-160 n'est donc pas un résultat C14 pur.
+- **Validation indulgente.** `[PROUVÉ]` Le chiffre de 79 % de prédictions « réalistes » vient de deux paléographes coauteurs de l'article. Un recouvrement même minime avec leur propre estimation suffisait (S-050, annexe S7). Ce n'est pas un taux d'exactitude.
+- **Test peu indépendant.** `[PROUVÉ]` Les 13 images de test viennent des mêmes manuscrits que les 62 images d'entraînement ; 4Q27, par exemple, figure des deux côtés. Les auteurs ajoutent un test où chaque échantillon est retiré à tour de rôle, plus probant (S-050).
+- **Contamination.** `[PROBABILISTE]` De l'huile de ricin, appliquée dans les années 1950 pour mieux lire les rouleaux, peut rajeunir la date C14. L'étude de 2025 ajoute un nettoyage chimique spécifique (S-050).
+- **Critiques publiées.** `[DÉBATTU]` C. Rollston juge les dates de 4Q114 « beaucoup trop hautes », car Daniel 7-12 évoque la profanation du Temple en 167 av. J.-C. Y. Adler répond qu'un désaccord avec la chronologie admise ne suffit pas à réfuter l'étude (S-057). Deux précisions : 230-160 est la plage C14, pas la prédiction d'Enoch, et elle contient les années 167 à 160. Je n'ai pas trouvé de réfutation évaluée par les pairs.
+- **Désaccord entre méthodes.** `[DÉBATTU]` Pour le rouleau d'En-Gedi, le C14 indique le IIIe ou IVe siècle ; la paléographie a proposé le Ier ou IIe (S-059). Voir [[Restauration_et_Lecture_Fragments]].
+
+### Le cas du papyrus P52
+
+13. `[PROUVÉ]` La date courante, « vers 125 », repose uniquement sur l'écriture (S-054).
+14. `[DÉBATTU]` Pour B. Nongbri, la paléographie ne permet pas une telle précision et la fourchette possible s'étend jusqu'au IIIe siècle (S-054). P. Orsini et W. Clarysse concluent qu'aucun papyrus du Nouveau Testament n'est du Ier siècle et que très peu datent du IIe, dans sa seconde moitié (S-056).
+15. `[DÉBATTU]` L'erreur est possible dans les deux sens. « P52 prouve que Jean est écrit avant 125 » dépasse la donnée, et c'est l'usage que Nongbri critique (S-055). « P52 est du IIIe siècle » la dépasse aussi : une fourchette élargie n'est pas une date tardive démontrée.
+
 ## Ce que le résultat ne prouve pas
+
+- L'ancienneté d'un manuscrit ne prouve pas la véracité de son contenu ([[PROTOCOL]] §7). Elle donne au mieux une date limite avant laquelle le texte existait.
+- La date d'une copie n'est pas celle de la composition. Dire que 4Q114 date « du temps de l'auteur présumé » dépend aussi d'une datation littéraire de Daniel, qui n'est pas une mesure.
+- Un modèle d'accord avec les experts qui l'ont étalonné ou évalué ne les confirme pas de façon indépendante.
+- Une erreur moyenne de 30 ans n'est pas une garantie pour un manuscrit donné : c'est une moyenne sur un petit groupe.
+- Deux mains différentes ne disent rien, seules, sur l'unité d'auteur du livre d'Isaïe. Voir [[Stylometrie_et_Paternite]].
 
 ## Sources
 
+S-007, S-050, S-051, S-052, S-053, S-054, S-055, S-056, S-057, S-058, S-059 : voir [[04_Sources_et_References]].
+Lues sur résumé ou extrait seulement : S-052, S-054, S-055, S-056, S-058. S-053 est une prépublication lue en texte intégral.
+
 ## Liens du coffre
 - [[00_INDEX]]
+- [[Limites_de_l_IA]]
+- [[Restauration_et_Lecture_Fragments]]
+- [[Archeologie_et_Chronologie]]
+- [[Transmission_et_Critique_Textuelle]]
 - [[04_Sources_et_References]]
