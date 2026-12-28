@@ -7,8 +7,8 @@ jobs:
   depot:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with: { node-version: 24 }
       - run: node _agents/scripts/check_vault.mjs
       - run: node _agents/scripts/liens.mjs
@@ -18,7 +18,7 @@ jobs:
   lean:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: leanprover/lean-action@v1
         with:
           lake-package-directory: 03_Logique_Formelle_et_Preuves/lean4_skeleton

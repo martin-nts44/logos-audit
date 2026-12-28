@@ -90,3 +90,8 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** à la demande de l'humain, les 75 entrées restantes sont notées par un second Claude Opus au lieu de CODEX (écart au critère de fin de T-09, signalé partout). Accord : 96 % entre deux Claude, 83 % entre Claude et CODEX. Pages `GRAND_PUBLIC/` et `DEV/`, guide de contribution, mémoire partagée et contrôles automatiques écrits. L'humain a demandé l'envoi sur le dépôt GitHub `martin-nts44/logos-audit` (accord exigé au §10). Historique réécrit avant le premier envoi pour retirer une adresse e-mail privée.
 - **Fichiers touchés :** `README.md`, `CONTRIBUTING.md`, `GRAND_PUBLIC/`, `DEV/`, `.github/`, `.gitattributes`, `AGENTS.md`, `CLAUDE.md`, `_agents/scripts/dossier.mjs`, `_agents/scripts/liens.mjs`, `Dossier_Dieu/`
 - **Question fermée :** le dépôt doit-il devenir public, oui ou non, et sous quelle licence ?
+
+### 2026-12-28 14:50 | CLAUDE → HUMAIN | Dépôt envoyé sur GitHub, en privé
+- **Fait :** 15 commits envoyés sur `martin-nts44/logos-audit`, dépôt laissé **privé**. Contrôles automatiques réussis (coffre, liens, pages générées, Enoch, Lean). 225 ancres vérifiées sur le rendu GitHub. E-mail privé absent de l'historique envoyé.
+- **Fichiers touchés :** `.github/workflows/controles.yml`, `_agents/HANDOFF_LOG.md`
+- **Question fermée :** passage en public et licence : oui ou non, et laquelle ?
