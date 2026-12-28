@@ -1,0 +1,1352 @@
+[
+ {
+  "id": "O-001",
+  "verdict": "affaibli",
+  "motif": "La contradiction stricte demande qu'un être bon supprime toujours tout mal qu'il peut supprimer, ce qui n'est pas une vérité nécessaire ; Mackie l'a en partie concédé. Les versions fondées sur les probabilités ou sur les maux atroces restent debout.",
+  "alerte": ""
+ },
+ {
+  "id": "O-002",
+  "verdict": "ouvert",
+  "motif": "Si la liberté exclut que Dieu fixe le résultat, un monde possible peut lui être inaccessible ; si elle est compatible avec un bon caractère reçu, l'argument passe. Le désaccord sur la nature de la liberté est réel et non tranché.",
+  "alerte": ""
+ },
+ {
+  "id": "O-003",
+  "verdict": "ouvert",
+  "motif": "L'idée d'un caractère forgé par des choix répond en partie, mais les bébés morts et la bonté de Dieu lui-même montrent qu'une bonté non gagnée semble possible. Tout dépend de la valeur que l'on donne à un caractère acquis par soi-même.",
+  "alerte": ""
+ },
+ {
+  "id": "O-004",
+  "verdict": "tient",
+  "motif": "La cible dit que l'épreuve terrestre est nécessaire à chaque personne, et la réponse de Grégoire de Nysse accorde le contraire. On peut défendre la bonté de Dieu envers ces enfants, mais pas cette nécessité.",
+  "alerte": ""
+ },
+ {
+  "id": "O-005",
+  "verdict": "ouvert",
+  "motif": "L'argument est solide si Dieu a les mêmes devoirs qu'un témoin humain et si aucun bien ne justifie de laisser faire. Le croyant rejette l'une ou l'autre de ces prémisses, au prix d'un sens moins ordinaire du mot « bon ».",
+  "alerte": ""
+ },
+ {
+  "id": "O-006",
+  "verdict": "ouvert",
+  "motif": "Rowe suppose que ne voir aucune raison est un bon indice qu'il n'y en a pas ; le théisme sceptique le conteste, à un prix élevé pour notre jugement moral. La borne de Tooley dépend aussi de la probabilité de départ, comme la réplique le reconnaît.",
+  "alerte": ""
+ },
+ {
+  "id": "O-007",
+  "verdict": "ouvert",
+  "motif": "L'indice de Draper est sérieux, car il compare deux hypothèses au lieu d'exiger une preuve. Son poids final dépend des autres indices et de ce qu'on croit pouvoir prévoir d'un Dieu bon, deux points raisonnablement disputés.",
+  "alerte": ""
+ },
+ {
+  "id": "O-008",
+  "verdict": "ouvert",
+  "motif": "Le parallèle entre un mal permis pour une raison cachée et un mensonge pour une raison cachée est sérieux. Mais le croyant peut soutenir qu'on sait sans écarter toute tromperie, ou que mentir est exclu par la nature de Dieu : ces points se discutent.",
+  "alerte": ""
+ },
+ {
+  "id": "O-009",
+  "verdict": "tient",
+  "motif": "Les fossiles montrent maladie et mort bien avant l'humain, et les deux premières réponses abandonnent la thèse visée. La réponse oublie celle de William Dembski (Dieu aurait appliqué d'avance les effets du péché), mais elle est ajoutée pour les besoins de la cause et fait payer les animaux avant la faute.",
+  "alerte": ""
+ },
+ {
+  "id": "O-010",
+  "verdict": "ouvert",
+  "motif": "La « seule voie » de Southgate est une conjecture, mais l'argument suppose de son côté qu'un tout-puissant disposait d'une autre voie vers les mêmes biens. Aucun des deux points n'est démontré.",
+  "alerte": ""
+ },
+ {
+  "id": "O-011",
+  "verdict": "ouvert",
+  "motif": "Le besoin de lois stables est une réponse sérieuse, mais elle n'explique pas pourquoi un tout-puissant n'aurait pas choisi d'autres lois ou des interventions discrètes. On ne sait pas montrer si une meilleure physique était possible.",
+  "alerte": ""
+ },
+ {
+  "id": "O-012",
+  "verdict": "ouvert",
+  "motif": "C'est l'une des formes les plus fortes du problème du mal, car aucun agresseur libre n'est en cause et l'enfant n'en tire rien. Elle suppose pourtant qu'aucune raison inconnue ne peut exister, ce que le croyant refuse sans pouvoir donner cette raison.",
+  "alerte": ""
+ },
+ {
+  "id": "O-013",
+  "verdict": "tient",
+  "motif": "Contre une défense faite seulement de raisons générales, l'argument est solide : un bien d'ensemble ne montre pas que Dieu est bon envers la victime. L'issue d'Adams le confirme, car elle passe par un bien donné à chaque victime.",
+  "alerte": ""
+ },
+ {
+  "id": "O-014",
+  "verdict": "ouvert",
+  "motif": "Wyschogrod renonce à comprendre et accorde donc l'essentiel à Jonas, mais Berkovits garde une réponse par la liberté humaine. Cette réponse s'accorde mal avec les délivrances de la Bible, sans être réfutée.",
+  "alerte": ""
+ },
+ {
+  "id": "O-015",
+  "verdict": "ouvert",
+  "motif": "L'objection est forte, car elle ferme l'excuse « Dieu n'intervient jamais ». Mais elle suppose que nous saurions quels cas Dieu devrait choisir, ce que le croyant conteste ; et l'idée du miracle comme simple signe n'explique pas l'absence dans les pires cas.",
+  "alerte": ""
+ },
+ {
+  "id": "O-016",
+  "verdict": "ouvert",
+  "motif": "L'absence de seuil exact répond à « un mal de moins aurait suffi », pas vraiment aux masses de souffrance. Mais juger qu'il y en a « beaucoup trop » suppose de connaître les biens en jeu, ce que le croyant refuse d'accorder.",
+  "alerte": ""
+ },
+ {
+  "id": "O-017",
+  "verdict": "tient",
+  "motif": "La répartition des morts d'enfants suit le lieu et l'époque, pas le mérite ni la force, et la réponse abandonne presque toute l'idée visée. Un dosage que personne ne peut constater n'est pas une défense.",
+  "alerte": "« Environ 15 % des enfants meurent au Niger » me paraît trop haut : les estimations de l'ONU que je connais pour 2022-2023 donnent plutôt 11 à 12 % avant cinq ans, soit environ quarante fois les pays les plus sûrs. À vérifier avec la date et la source ; le verdict ne change pas."
+ },
+ {
+  "id": "O-018",
+  "verdict": "ouvert",
+  "motif": "L'argument montre que la souffrance ne forme pas toujours ici-bas, mais Hick l'admet et compte sur une suite après la mort. Tout dépend donc de cette suite, que l'autre camp refuse, et la question « pourquoi pas sans cancer ? » reste sans bonne réponse.",
+  "alerte": ""
+ },
+ {
+  "id": "O-019",
+  "verdict": "tient",
+  "motif": "Réparer un mal ne montre pas qu'on avait le droit de le permettre, et l'accord donné après coup par la victime ne le montre pas non plus. Beaucoup de philosophes croyants l'admettent et cherchent une autre raison que le seul bonheur futur.",
+  "alerte": ""
+ },
+ {
+  "id": "O-020",
+  "verdict": "tient",
+  "motif": "Même si tout mal était un manque, il faudrait encore dire pourquoi un tout-puissant laisse ce manque : ne pas nourrir un enfant est aussi une faute. Augustin lui-même ajoute une autre explication.",
+  "alerte": ""
+ },
+ {
+  "id": "O-021",
+  "verdict": "affaibli",
+  "motif": "Nos devoirs dépendent de ce que nous savons, et ce que Dieu peut permettre n'est pas ce que nous pouvons laisser faire. L'argument garde une force plus limitée contre l'idée que chaque souffrance profite toujours à la victime.",
+  "alerte": ""
+ },
+ {
+  "id": "O-022",
+  "verdict": "tient",
+  "motif": "Être tenu pour coupable d'un acte commis avant sa naissance heurte l'idée même de culpabilité, et un représentant non choisi n'y change rien. La version catholique échappe à l'objection en abandonnant la culpabilité héritée ; l'idée que nous étions réellement « un » avec Adam reste très peu défendue.",
+  "alerte": ""
+ },
+ {
+  "id": "O-023",
+  "verdict": "ouvert",
+  "motif": "L'argument est fort si la faute est finie, mais les défenseurs répondent que le damné continue de vouloir sa faute. Les deux camps ne s'accordent ni sur la mesure de la faute, ni sur la possibilité d'un refus libre et sans fin.",
+  "alerte": ""
+ },
+ {
+  "id": "O-024",
+  "verdict": "ouvert",
+  "motif": "Le théisme ouvert et l'universalisme quittent la cible, et la réponse de Craig n'est qu'une possibilité. Mais une réponse connue manque ici : si la connaissance de l'avenir dépend de ce qui arrivera vraiment, Dieu ne peut pas s'en servir pour décider de ne pas créer la personne ; la prémisse centrale reste donc discutable.",
+  "alerte": ""
+ },
+ {
+  "id": "O-025",
+  "verdict": "ouvert",
+  "motif": "Le parallèle de Law est fort contre les excuses seules, mais le croyant peut défendre une différence de fond entre bien et mal (le mal comme manque, la bonté liée à la connaissance parfaite). Ces thèses sont contestées sans être réfutées.",
+  "alerte": ""
+ },
+ {
+  "id": "O-026",
+  "verdict": "ouvert",
+  "motif": "Le raisonnement est valide et l'existence d'incroyants sincères est bien appuyée. Le désaccord porte sur la prémisse que l'amour parfait exige une relation consciente possible à tout moment, que chaque camp peut raisonnablement accepter ou refuser.",
+  "alerte": ""
+ },
+ {
+  "id": "O-027",
+  "verdict": "ouvert",
+  "motif": "La carte des croyances est mieux prévue par la culture seule, sauf si l'on ajoute des hypothèses sur le salut et la transmission entre humains. Ces ajouts sont raisonnables pour certains croyants et refusés par d'autres.",
+  "alerte": ""
+ },
+ {
+  "id": "O-028",
+  "verdict": "tient",
+  "motif": "Contre la doctrine stricte jointe à un Dieu juste qui veut sauver tout le monde, les réponses solides abandonnent la doctrine. L'hypothèse de Craig est seulement possible en logique, et rien ne la rend plausible à l'échelle de peuples entiers.",
+  "alerte": ""
+ },
+ {
+  "id": "O-029",
+  "verdict": "ouvert",
+  "motif": "L'argument suppose que Dieu veut avant tout être reconnu comme un fait, ce que beaucoup de croyants refusent. Mais dire qu'un signe clair détruirait la liberté est aussi une prémisse contestable, que les récits bibliques eux-mêmes affaiblissent.",
+  "alerte": ""
+ },
+ {
+  "id": "O-030",
+  "verdict": "ouvert",
+  "motif": "Le croyant dit que trouver n'est pas ressentir et que la promesse ne fixe pas de délai ; l'autre camp répond qu'une promesse que rien ne peut démentir ne dit plus grand-chose. Le cas de ceux qui cherchent sincèrement et perdent la foi reste sérieux, sans être décisif.",
+  "alerte": ""
+ },
+ {
+  "id": "O-031",
+  "verdict": "ouvert",
+  "motif": "L'étude suggère qu'un dieu actif n'était pas une idée première, mais elle ne permet que des déductions indirectes sur un passé très lointain. Le reste dépend d'un point disputé : un Dieu aimant devait-il se faire connaître clairement dès le début ?",
+  "alerte": ""
+ },
+ {
+  "id": "O-032",
+  "verdict": "affaibli",
+  "motif": "« Une seule au plus est vraie » ne donne pas « toutes sont fausses », et encore moins « pas de Dieu ». La version modeste tient : une méthode qui mène à des résultats opposés doit être justifiée autrement.",
+  "alerte": ""
+ },
+ {
+  "id": "O-033",
+  "verdict": "ouvert",
+  "motif": "Faut-il suspendre son jugement face à un désaccord entre gens compétents ? Les philosophes eux-mêmes sont divisés sur cette règle. Elle touche aussi l'athée, et le croyant peut contester que les deux camps aient les mêmes données.",
+  "alerte": ""
+ },
+ {
+  "id": "O-034",
+  "verdict": "affaibli",
+  "motif": "Rejeter mille dieux n'oblige pas à rejeter le dernier, surtout si les raisons de croire en lui sont d'un autre type. La demande de juger sa religion aussi sévèrement que les autres reste juste.",
+  "alerte": ""
+ },
+ {
+  "id": "O-035",
+  "verdict": "affaibli",
+  "motif": "Qu'une croyance ait été abandonnée ne montre pas qu'elle était fausse, ni que la suivante l'est. Il reste une leçon plus modeste : la ferveur et le nombre des fidèles ne prouvent rien.",
+  "alerte": ""
+ },
+ {
+  "id": "O-036",
+  "verdict": "affaibli",
+  "motif": "Le fait statistique est solide, mais passer de « croyance héritée » à « aucun contact avec la vérité » ne suit pas, et l'argument touche aussi l'athée. Il reste que celui qui n'a que la transmission familiale devrait baisser sa confiance.",
+  "alerte": ""
+ },
+ {
+  "id": "O-037",
+  "verdict": "tient",
+  "motif": "Des certitudes intérieures égales mènent à des doctrines incompatibles, donc elles ne peuvent pas prouver une religion précise. Alston défend le droit de croire de celui qui vit l'expérience, et Hick renonce aux doctrines : aucun ne rétablit cette preuve.",
+  "alerte": ""
+ },
+ {
+  "id": "O-038",
+  "verdict": "affaibli",
+  "motif": "Le détecteur d'êtres trop sensible est une hypothèse mal confirmée, et l'origine d'une croyance ne montre pas qu'elle est fausse. Il reste une version modeste : le grand nombre de croyants est un indice plus faible qu'on ne le dit.",
+  "alerte": ""
+ },
+ {
+  "id": "O-039",
+  "verdict": "affaibli",
+  "motif": "L'étude montre que les croyants projettent leurs avis sur Dieu, pas que Dieu est inventé, car on projette aussi ses idées sur des personnes réelles. Il reste une critique solide de la prétention à connaître sa volonté par l'intuition.",
+  "alerte": ""
+ },
+ {
+  "id": "O-040",
+  "verdict": "affaibli",
+  "motif": "L'origine d'une croyance dans un désir ne montre pas qu'elle est fausse, Freud le dit lui-même, et le lien mesuré avec la peur de la mort est faible. L'argument retire seulement sa valeur de preuve au besoin ressenti.",
+  "alerte": ""
+ },
+ {
+  "id": "O-041",
+  "verdict": "affaibli",
+  "motif": "Qu'une croyance console ne dit pas si elle est vraie, donc le passage à Dieu ne marche pas. La critique de la religion comme moyen de faire accepter l'injustice garde des exemples historiques solides.",
+  "alerte": ""
+ },
+ {
+  "id": "O-042",
+  "verdict": "affaibli",
+  "motif": "L'ordre historique entre dieux moraux et grandes sociétés est disputé, et l'utilité d'une croyance ne montre pas qu'elle est fausse. Il reste une explication sociale possible, qui affaiblit l'indice tiré de la diffusion de ces croyances.",
+  "alerte": ""
+ },
+ {
+  "id": "O-043",
+  "verdict": "affaibli",
+  "motif": "Un diagnostic à vingt siècles de distance n'est pas vérifiable, ces crises sont rares, et une cause dans le cerveau ne dit pas si l'expérience est vraie ou fausse. Reste une explication naturelle possible, qui baisse la valeur de preuve des visions.",
+  "alerte": ""
+ },
+ {
+  "id": "O-044",
+  "verdict": "refute",
+  "motif": "L'effet annoncé n'a pas été retrouvé en double aveugle par une équipe indépendante, et la suggestion explique mieux les sensations. De plus, provoquer une sensation ne montrerait pas que son objet n'existe pas.",
+  "alerte": ""
+ },
+ {
+  "id": "O-045",
+  "verdict": "ouvert",
+  "motif": "Produire l'expérience par une molécule fait baisser sa valeur de preuve, mais ne montre pas qu'elle est toujours trompeuse. Voir la drogue comme une illusion ou comme une ouverture dépend de ce que chacun admet au départ, même si le manque de contrôle extérieur pèse contre l'expérience.",
+  "alerte": ""
+ },
+ {
+  "id": "O-046",
+  "verdict": "tient",
+  "motif": "Prise au mot et sans condition, la promesse est démentie par l'expérience et par le Nouveau Testament lui-même (Luc 22.42). Ajouter « si Dieu le veut » sauve la foi, mais abandonne la lecture visée.",
+  "alerte": "« Le plus grand essai recensé » est douteux : l'essai de Leibovici (2001) comptait plus de 3 000 patients, contre environ 1 800 pour celui cité, même s'il portait sur une prière faite après coup. De plus, 52 % contre 51 % compare seulement les malades qui ne savaient pas si l'on priait pour eux."
+ },
+ {
+  "id": "O-047",
+  "verdict": "tient",
+  "motif": "Un Dieu qui guérirait régulièrement et visiblement devrait aussi le faire là où le corps ne se répare pas seul. Le cas de Calanda est unique et disputé, et l'idée de signes rares abandonne la cible.",
+  "alerte": ""
+ },
+ {
+  "id": "O-048",
+  "verdict": "tient",
+  "motif": "Sans le compte des prières restées sans effet, des témoignages d'exaucement ne mesurent rien. La réponse rappelle avec raison qu'un cas précis n'est pas réfuté pour autant, mais l'argument ne dit pas cela : il dit que ces récits ne prouvent pas.",
+  "alerte": ""
+ },
+ {
+  "id": "O-049",
+  "verdict": "affaibli",
+  "motif": "Le lien avec l'intelligence est très faible, et l'avis de savants d'un autre domaine n'est pas une preuve. Le désaccord des philosophes compte contre l'idée que la raison mène tout droit à Dieu, mais la fiche oublie que les spécialistes de philosophie de la religion sont, eux, en majorité croyants.",
+  "alerte": ""
+ },
+ {
+  "id": "O-050",
+  "verdict": "affaibli",
+  "motif": "L'existence de pays peu croyants et prospères suffit contre l'idée que la foi est nécessaire à une société bonne. Mais passer de « on vit bien sans » à « ce n'est pas vrai » est une faute de raisonnement.",
+  "alerte": ""
+ },
+ {
+  "id": "O-051",
+  "verdict": "affaibli",
+  "motif": "Si la toute-puissance veut dire produire tout ce qui ne se contredit pas, la pierre demandée n'est pas une chose possible et le paradoxe disparaît. Il garde sa force contre la définition naïve « pouvoir faire n'importe quoi ».",
+  "alerte": ""
+ },
+ {
+  "id": "O-052",
+  "verdict": "ouvert",
+  "motif": "Tout dépend du sens de « tout-puissant » : pouvoir faire tout ce qui est possible pour lui, ou avoir le plus grand pouvoir imaginable. La première définition évite la contradiction, mais l'exemple de McEar montre qu'elle peut devenir trop facile.",
+  "alerte": ""
+ },
+ {
+  "id": "O-053",
+  "verdict": "tient",
+  "motif": "Contre un Dieu affranchi de toute logique, l'argument est solide : dès qu'une phrase doit en exclure une autre, on accepte des règles. La logique paraconsistante reste une logique, et la théologie classique donne raison à l'objection.",
+  "alerte": ""
+ },
+ {
+  "id": "O-054",
+  "verdict": "ouvert",
+  "motif": "L'argument ne marche que si les nombres sont des choses qui existent réellement et sans dépendre de rien, ce que le croyant peut refuser raisonnablement. Mais chacune des sorties proposées (rien de tel n'existe, pensées de Dieu, exception) a un coût réel.",
+  "alerte": ""
+ },
+ {
+  "id": "O-055",
+  "verdict": "ouvert",
+  "motif": "La version complète est valide, donc le débat porte sur les prémisses : le savoir de Dieu est-il un fait passé et fixé, et faut-il pouvoir faire autrement pour être libre ? Chaque camp a des raisons sérieuses de refuser la prémisse de l'autre.",
+  "alerte": ""
+ },
+ {
+  "id": "O-056",
+  "verdict": "affaibli",
+  "motif": "Savoir qu'on fera A n'oblige pas à faire A : si Dieu avait choisi B, il aurait su B. Il reste une difficulté plus modeste, un Dieu qui sait déjà tout ne délibère pas comme nous.",
+  "alerte": ""
+ },
+ {
+  "id": "O-057",
+  "verdict": "affaibli",
+  "motif": "Le théorème interdit un ensemble de toutes les vérités, mais savoir chaque vérité ne demande pas que cet ensemble existe. La version de Grim sans ensemble garde une vraie difficulté sur la façon de parler de « toutes les vérités ».",
+  "alerte": ""
+ },
+ {
+  "id": "O-058",
+  "verdict": "refute",
+  "motif": "C'est un contresens sur Gödel : son théorème porte sur les systèmes dont un programme peut lister les axiomes, pas sur tout esprit ni sur la vérité. Une phrase impossible à prouver dans un système peut l'être dans un autre ou être connue autrement ; la version de Grim est un autre argument.",
+  "alerte": ""
+ },
+ {
+  "id": "O-059",
+  "verdict": "refute",
+  "motif": "Turing montre une limite des programmes, pas une limite de ce qui est vrai ou de ce qui peut être su autrement que par un calcul. Le programme contrariant bloque seulement une prédiction qu'on lui annonce, donc « aucun être ne peut tout prévoir » ne suit pas.",
+  "alerte": ""
+ },
+ {
+  "id": "O-060",
+  "verdict": "affaibli",
+  "motif": "Pour un être omniscient, la phrase devient le paradoxe du menteur, et l'argument oublie le cas où elle n'exprime aucune affirmation. Il reste une difficulté plus modeste : définir « toutes les vérités » demande une solution à ce paradoxe.",
+  "alerte": ""
+ },
+ {
+  "id": "O-061",
+  "verdict": "refute",
+  "motif": "Le premier raisonnement confond celui qui croit à tort tout savoir et celui qui sait vraiment tout. Le second prouve trop : ses principes interdiraient à quiconque de savoir que quelqu'un sait quelque chose. Demander comment Dieu le saurait est une question, pas une preuve d'impossibilité.",
+  "alerte": ""
+ },
+ {
+  "id": "O-062",
+  "verdict": "ouvert",
+  "motif": "Si être omniscient veut dire connaître toutes les vérités, Dieu peut savoir que j'ai peur sans avoir peur. Mais on dispute encore pour savoir si « c'est moi » est une vérité de plus ou seulement un autre point de vue.",
+  "alerte": ""
+ },
+ {
+  "id": "O-063",
+  "verdict": "ouvert",
+  "motif": "L'argument marche si le temps passe réellement, et échoue si tous les moments existent au même titre. Les deux théories du temps ont des défenseurs sérieux, donc rien n'est tranché.",
+  "alerte": ""
+ },
+ {
+  "id": "O-064",
+  "verdict": "ouvert",
+  "motif": "Une cause sans antériorité et une volonté éternelle d'un effet qui commence ne sont pas clairement contradictoires. Mais on n'explique pas bien pourquoi l'effet ne serait pas éternel lui aussi, et les croyants eux-mêmes sont divisés.",
+  "alerte": ""
+ },
+ {
+  "id": "O-065",
+  "verdict": "affaibli",
+  "motif": "Une prière peut compter sans faire changer Dieu d'avis, s'il a prévu de donner en réponse à une demande. L'objection garde sa force contre l'image d'un Dieu que l'on persuade, et l'injustice envers ceux pour qui personne ne prie reste à expliquer.",
+  "alerte": ""
+ },
+ {
+  "id": "O-066",
+  "verdict": "ouvert",
+  "motif": "Il manque une prémisse à l'argument : que le même acte divin ne puisse avoir qu'un seul effet. Les défenseurs de la simplicité la refusent, mais on voit alors mal en quoi Dieu a choisi.",
+  "alerte": ""
+ },
+ {
+  "id": "O-067",
+  "verdict": "tient",
+  "motif": "Avec une raison qui rend tout inévitable et un point de départ nécessaire, plus rien n'est libre, et la réponse de Pruss abandonne justement cette raison forte. On peut discuter le droit de réunir toutes les vérités en un seul ensemble, mais cela ne sauve pas clairement les trois thèses ensemble.",
+  "alerte": ""
+ },
+ {
+  "id": "O-068",
+  "verdict": "affaibli",
+  "motif": "L'argument suppose que toute action comble un manque, alors qu'on peut aussi agir pour le bien d'un autre. Il reste une question plus modeste et sérieuse : si la bonté pousse à créer, Dieu était-il libre de ne pas le faire ?",
+  "alerte": ""
+ },
+ {
+  "id": "O-069",
+  "verdict": "ouvert",
+  "motif": "Tout dépend de la règle « qui aurait pu mieux faire est moins bon » dans une suite sans maximum. William Rowe la défend, Langtry et d'autres la refusent, chacun avec des raisons sérieuses.",
+  "alerte": ""
+ },
+ {
+  "id": "O-070",
+  "verdict": "affaibli",
+  "motif": "Le choix entre deux sens de « est Dieu » n'est pas complet : une lecture par identité relative évite la contradiction formelle. Il reste une version plus modeste et sérieuse : l'identité ordinaire est exclue, et la solution de rechange est coûteuse et contestée.",
+  "alerte": ""
+ },
+ {
+  "id": "O-071",
+  "verdict": "ouvert",
+  "motif": "Il y a contradiction seulement si Jésus sait et ignore sous le même rapport, ce que le modèle des deux esprits refuse. Mais ce modèle ressemble à deux personnes, et l'on peut raisonnablement douter qu'il respecte la doctrine.",
+  "alerte": ""
+ },
+ {
+  "id": "O-072",
+  "verdict": "affaibli",
+  "motif": "Que toutes les personnes connues aient un corps ne rend pas l'idée contraire incohérente. La version modeste tient : le lien constant entre pensée et cerveau est un indice contre un esprit sans support.",
+  "alerte": ""
+ },
+ {
+  "id": "O-073",
+  "verdict": "ouvert",
+  "motif": "La comparaison montre qu'on ne peut pas supposer gratuitement que l'être parfait est possible, mais elle ne prouve pas qu'il est impossible. Savoir si la bonté ou l'amour ont un maximum reste disputé.",
+  "alerte": ""
+ },
+ {
+  "id": "O-074",
+  "verdict": "affaibli",
+  "motif": "L'incompatibilité vient d'une définition stricte de la justice ; si être juste, c'est ne léser personne, pardonner n'est pas injuste. Restent deux difficultés plus modestes : les autres victimes, et le choix d'épargner l'un plutôt que l'autre.",
+  "alerte": ""
+ },
+ {
+  "id": "O-075",
+  "verdict": "affaibli",
+  "motif": "« Complexe donc improbable » vaut pour des objets assemblés par hasard, et une explication n'a pas besoin d'être elle-même expliquée pour être bonne. Il reste que la simplicité de Dieu et sa probabilité de départ doivent être défendues.",
+  "alerte": ""
+ },
+ {
+  "id": "O-076",
+  "verdict": "affaibli",
+  "motif": "Le succès de la science sans Dieu vient en partie de sa méthode et ne répond pas à la question de savoir pourquoi il y a un monde et des lois. Il reste que Dieu n'est pas utile comme hypothèse scientifique, et que le croyant doit donner d'autres raisons.",
+  "alerte": ""
+ },
+ {
+  "id": "O-077",
+  "verdict": "tient",
+  "motif": "Contre l'usage de Dieu pour combler un trou de la science, l'argument est solide, et des croyants comme Drummond le font eux-mêmes. Il ne dit rien contre un Dieu défendu par d'autres raisons, ce qui n'est pas la cible.",
+  "alerte": ""
+ },
+ {
+  "id": "O-078",
+  "verdict": "affaibli",
+  "motif": "Le « rien » de ces modèles contient déjà des lois physiques, donc la question « pourquoi quelque chose plutôt que rien ? » n'est pas résolue. Reste un point modeste : un début de l'univers n'exige pas forcément une matière préalable ni une cause extérieure.",
+  "alerte": ""
+ },
+ {
+  "id": "O-079",
+  "verdict": "affaibli",
+  "motif": "L'argument suppose que créer veut dire agir au premier instant, alors que la création comme soutien permanent du monde n'est pas touchée. Il garde sa force contre la preuve populaire tirée du Big Bang.",
+  "alerte": ""
+ },
+ {
+  "id": "O-080",
+  "verdict": "tient",
+  "motif": "La cible est l'idée d'une preuve, et le principal auteur du théorème dit lui-même « probablement ». Le théorème suppose une expansion moyenne positive et ne décrit pas ce qu'il y a au-delà de la limite.",
+  "alerte": ""
+ },
+ {
+  "id": "O-081",
+  "verdict": "affaibli",
+  "motif": "Un total d'énergie nul n'est pas l'absence de tout, et ce total n'est même pas bien défini pour tout univers. L'argument montre seulement que la conservation de l'énergie n'interdit pas une apparition naturelle.",
+  "alerte": ""
+ },
+ {
+  "id": "O-082",
+  "verdict": "ouvert",
+  "motif": "Le multivers expliquerait bien le réglage s'il existait, mais il n'est pas observé et l'on ne sait pas y calculer les probabilités. Le reproche de faute de raisonnement est lui aussi disputé, donc aucun camp ne l'emporte.",
+  "alerte": ""
+ },
+ {
+  "id": "O-083",
+  "verdict": "ouvert",
+  "motif": "L'argument dit seulement que cette immensité rend ce Dieu moins probable, ce qui dépend du monde qu'on attendait de lui. Le croyant refuse cette attente, car un être tout-puissant ne manque pas de place, mais il ne montre pas que l'immensité était prévisible.",
+  "alerte": ""
+ },
+ {
+  "id": "O-084",
+  "verdict": "affaibli",
+  "motif": "L'évolution ruine bien l'argument tiré des organes fabriqués un par un. Elle ne dit rien d'un Dieu créateur en général, qui pourrait agir par des lois et des causes naturelles.",
+  "alerte": ""
+ },
+ {
+  "id": "O-085",
+  "verdict": "tient",
+  "motif": "La cible précise que le concepteur vise le meilleur plan, donc l'objection « on ignore ses buts » ne la protège pas. Le détour du nerf s'explique par l'histoire de l'embryon et la parenté des espèces, pas par un plan choisi librement.",
+  "alerte": ""
+ },
+ {
+  "id": "O-086",
+  "verdict": "affaibli",
+  "motif": "L'idée de gaspillage ne convient pas à un être aux moyens illimités, et les espèces disparues ont pu avoir leur propre valeur. Ce qui reste debout est une autre question : la souffrance animale accumulée pendant ce long chemin.",
+  "alerte": "Le chiffre de 96 % pour la fin du Permien est l'estimation haute de Raup (1979) et concerne les espèces marines. Des calculs plus récents donnent plutôt environ 81 % (Stanley, 2016)."
+ },
+ {
+  "id": "O-087",
+  "verdict": "refute",
+  "motif": "Le mot « hasard » change de sens en route : en biologie il veut dire « sans lien avec les besoins de l'organisme », pas « voulu par personne ». Même des philosophes non croyants, comme Elliott Sober, admettent que la théorie ne dit rien sur ce point.",
+  "alerte": ""
+ },
+ {
+  "id": "O-088",
+  "verdict": "tient",
+  "motif": "Contre l'affirmation qu'une intervention divine était nécessaire, l'argument suffit : rien ne l'indique, et une étape encore inexpliquée n'est pas une preuve. Il ne montre pas que la chimie a suffi, ce que le titre affirme trop vite.",
+  "alerte": ""
+ },
+ {
+  "id": "O-089",
+  "verdict": "affaibli",
+  "motif": "La conservation de l'énergie vaut pour un système sur lequel rien d'extérieur n'agit : elle ne peut donc pas exclure une action extérieure. Il reste une version plus modeste : aucune expérience contrôlée ne montre une telle action.",
+  "alerte": ""
+ },
+ {
+  "id": "O-090",
+  "verdict": "ouvert",
+  "motif": "La dépendance envers le cerveau est un indice fort contre une âme qui pense seule, car la lésion change la personne même. Mais elle ne tranche pas entre production et instrument, et l'expérience vécue reste inexpliquée.",
+  "alerte": ""
+ },
+ {
+  "id": "O-091",
+  "verdict": "affaibli",
+  "motif": "Le signal de Libet peut venir de simples fluctuations du cerveau et n'apparaît pas pour des choix importants, donc il ne montre pas que le cerveau décide avant nous. La question plus générale du déterminisme reste posée.",
+  "alerte": ""
+ },
+ {
+  "id": "O-092",
+  "verdict": "ouvert",
+  "motif": "Le résultat dépend de deux points non tranchés : la bonne lecture de la mécanique quantique, et le droit d'appeler « cause » ce qui rend un effet seulement probable. L'atome existe avant sa désintégration, ce qui rend fragile la comparaison avec un univers entier.",
+  "alerte": ""
+ },
+ {
+  "id": "O-093",
+  "verdict": "refute",
+  "motif": "La contradiction vient seulement d'une définition qui exclut d'avance toute intervention ; l'argument suppose ce qu'il doit prouver. Même l'athée Mackie rejette cette impossibilité, et l'argument de Hume est différent.",
+  "alerte": ""
+ },
+ {
+  "id": "O-094",
+  "verdict": "tient",
+  "motif": "Les grands essais ne trouvent aucun effet clair, ce qui suffit contre l'idée d'un effet mesurable. La réponse rappelle avec raison que seule la prière d'inconnus sur commande a été testée, mais elle n'apporte aucune mesure positive.",
+  "alerte": ""
+ },
+ {
+  "id": "O-095",
+  "verdict": "tient",
+  "motif": "Le dessein intelligent n'a pas produit de programme de recherche testable, et son argument principal échoue sur le fond parce qu'une pièce peut changer de fonction. La réponse a raison de dire qu'un juge ne tranche pas la science et que Dieu n'est pas touché, mais ce n'est pas la cible.",
+  "alerte": ""
+ },
+ {
+  "id": "O-096",
+  "verdict": "tient",
+  "motif": "La durée et l'ordre de Genèse 1 ne correspondent pas aux mesures si on lit le texte comme un compte rendu daté. Les réponses consistent à abandonner cette lecture, qui est justement la cible.",
+  "alerte": ""
+ },
+ {
+  "id": "O-097",
+  "verdict": "tient",
+  "motif": "Contre un couple à la fois unique et vieux de quelques milliers d'années, les données génétiques sont nettes. Les réponses de Swamidass et de Hössjer et Gauger abandonnent chacune l'un de ces deux traits.",
+  "alerte": ""
+ },
+ {
+  "id": "O-098",
+  "verdict": "affaibli",
+  "motif": "Réussir une tâche ne montre ni compréhension ni expérience vécue, et « la pensée est un calcul » est ici supposé, pas prouvé. Il reste que certaines capacités autrefois citées comme signes de l'âme n'en sont plus.",
+  "alerte": ""
+ },
+ {
+  "id": "O-099",
+  "verdict": "ouvert",
+  "motif": "Les deux camps ne mesurent pas la simplicité de la même façon : un seul être sans limites pour Swinburne, une hypothèse très chargée pour l'autre camp. Ils ne s'accordent pas non plus sur l'égalité de pouvoir explicatif.",
+  "alerte": ""
+ },
+ {
+  "id": "O-100",
+  "verdict": "affaibli",
+  "motif": "Le Dieu visé n'a jamais été censé garder ce monde pour toujours : la foi chrétienne annonce sa fin et une création nouvelle. Il reste une remarque plus modeste : la physique ne donne aucun signe d'un but durable.",
+  "alerte": ""
+ },
+ {
+  "id": "O-101",
+  "verdict": "tient",
+  "motif": "Les chiffres pris à la lettre sont incompatibles avec le nombre de fils aînés et avec l'absence de traces. La lecture par « troupes » est contredite par le calcul d'Exode 38, et de toute façon elle abandonne la lecture littérale.",
+  "alerte": "« Autant que toute l'Égypte de l'époque » est douteux : les estimations courantes pour le Nouvel Empire vont plutôt d'environ 3 à 4 millions. Même ordre de grandeur, donc la conclusion n'est pas touchée."
+ },
+ {
+  "id": "O-102",
+  "verdict": "affaibli",
+  "motif": "Le silence des fouilles pèse contre le grand récit avec un peuple immense, mais pas contre le départ d'un petit groupe, que la cible inclut. On peut dire « non prouvé », pas « cela n'a pas eu lieu ».",
+  "alerte": ""
+ },
+ {
+  "id": "O-103",
+  "verdict": "tient",
+  "motif": "Les fouilles de Jéricho et d'Aï contredisent un compte rendu exact d'une conquête rapide, et la réponse passe elle-même à une lecture non littérale. Les autres dates ou lieux proposés restent très minoritaires.",
+  "alerte": "« Une seule ville sur 31, Béthel » est douteux : Haçor a été détruite par le feu au XIIIe siècle av. J.-C. et elle est souvent citée comme une correspondance possible avec Josué 11, même si l'auteur de l'incendie est discuté."
+ },
+ {
+  "id": "O-104",
+  "verdict": "affaibli",
+  "motif": "La stèle de Tel Dan rend l'existence de David très probable, et des fouilles appuient un pouvoir organisé en Juda au Xe siècle. L'objection reste bonne contre un grand empire et les richesses de Salomon, qui ne sont pas attestés.",
+  "alerte": ""
+ },
+ {
+  "id": "O-105",
+  "verdict": "refute",
+  "motif": "Dire qu'on ne peut rien en tirer pour l'histoire est faux : le prisme de Sennachérib et les tablettes de Babylone confirment des rois et des événements de la fin de la monarchie. Le doute reste justifié pour les périodes plus anciennes, mais c'est une autre thèse.",
+  "alerte": ""
+ },
+ {
+  "id": "O-106",
+  "verdict": "tient",
+  "motif": "La géologie, les cernes d'arbres et la quantité d'eau excluent un déluge mondial récent. Les lectures régionale ou symbolique abandonnent la lecture littérale visée.",
+  "alerte": ""
+ },
+ {
+  "id": "O-107",
+  "verdict": "affaibli",
+  "motif": "La dépendance envers les récits de Mésopotamie est très probable et ruine l'originalité de l'histoire. Mais « repris d'un mythe » n'entraîne pas « non inspiré », car reprendre un récit peut servir à lui faire dire autre chose.",
+  "alerte": ""
+ },
+ {
+  "id": "O-108",
+  "verdict": "affaibli",
+  "motif": "L'ordre des événements diffère vraiment, donc la lecture comme compte rendu exact est touchée. L'inspiration du livre ne l'est pas forcément, car celui qui a réuni les deux récits a gardé la différence sans chercher à la cacher.",
+  "alerte": ""
+ },
+ {
+  "id": "O-109",
+  "verdict": "tient",
+  "motif": "Des langues sans parenté connue sont attestées bien avant la date tirée des généalogies, et la linguistique ne trouve aucun événement unique de ce genre. La lecture symbolique abandonne la cible.",
+  "alerte": "« L'écriture […] note déjà des langues différentes, dont le sumérien » dès 3400-3200 av. J.-C. est trop affirmatif : la langue des toutes premières tablettes est discutée, et le sumérien n'est identifié avec sûreté que quelques siècles plus tard. La conclusion n'en dépend pas."
+ },
+ {
+  "id": "O-110",
+  "verdict": "tient",
+  "motif": "Rien en biologie ne soutient ces âges, et les versions anciennes du texte ne donnent pas les mêmes chiffres. La réponse par les nombres symboliques abandonne la lecture littérale visée.",
+  "alerte": "Genèse 5 contient 28 nombres de ce type et non 30 (on arrive à 30 en ajoutant les 350 et 950 ans de Noé, Genèse 9.28-29). Le « moins d'une fois sur un million » est aussi fragile : le total de chaque vie est la somme des deux autres nombres, et le groupe de cinq chiffres a été repéré après coup. En corrigeant les deux, je trouve une borne d'environ 6 sur un million : cela reste très improbable, mais ce n'est plus « moins d'un sur un million »."
+ },
+ {
+  "id": "O-111",
+  "verdict": "affaibli",
+  "motif": "Le détail des chameaux en Canaan est probablement un anachronisme et indique une rédaction ou une mise à jour tardive. Mais il ne suffit pas à montrer que tout le récit est sans souvenir ancien.",
+  "alerte": ""
+ },
+ {
+  "id": "O-112",
+  "verdict": "tient",
+  "motif": "Le récit de sa mort et les phrases écrites après coup montrent que Moïse n'a pas tout écrit, et la réponse l'accepte. Un noyau ancien reste possible, mais ce n'est plus la cible.",
+  "alerte": ""
+ },
+ {
+  "id": "O-113",
+  "verdict": "ouvert",
+  "motif": "Les inscriptions et Deutéronome 32 s'accordent avec une évolution à partir de plusieurs dieux. Ils s'accordent aussi avec un culte mêlé que les prophètes condamnaient, et les données ne suffisent pas à départager les deux lectures.",
+  "alerte": ""
+ },
+ {
+  "id": "O-114",
+  "verdict": "tient",
+  "motif": "L'exactitude jusqu'à Antiochus IV puis l'erreur sur sa fin s'expliquent très bien par une rédaction vers 167-164. Repousser la suite à un avenir lointain est une réponse sans appui dans le texte, et accepter la date tardive abandonne la cible.",
+  "alerte": ""
+ },
+ {
+  "id": "O-115",
+  "verdict": "tient",
+  "motif": "Le texte vise Nabuchodonosor et une ruine définitive, qui n'a pas eu lieu, et Ézéchiel 29.18 le laisse voir. Les réponses par Alexandre ou par une condition cachée ne sauvent pas l'idée d'une prédiction toujours exacte.",
+  "alerte": ""
+ },
+ {
+  "id": "O-116",
+  "verdict": "affaibli",
+  "motif": "L'argument est très fort contre l'annonce de Cyrus longtemps à l'avance, car ces chapitres supposent déjà l'exil et les ruines. Mais il n'atteint pas l'autre moitié de la cible : un livre à plusieurs mains peut être tenu pour inspiré.",
+  "alerte": ""
+ },
+ {
+  "id": "O-117",
+  "verdict": "affaibli",
+  "motif": "Le contexte d'Achaz ruine bien la prédiction directe. Mais Matthieu suit la traduction grecque des Juifs, et Luc raconte la conception virginale sans citer ce verset : la croyance ne repose donc pas seulement sur un mot mal traduit.",
+  "alerte": ""
+ },
+ {
+  "id": "O-118",
+  "verdict": "affaibli",
+  "motif": "Le constat sur Jonas et Esther est bien appuyé, mais l'extension à toute la Bible ne suit pas, car ces livres sont de genres différents. Il reste que le genre doit être fixé par de bons critères, et pas seulement après l'objection.",
+  "alerte": ""
+ },
+ {
+  "id": "O-119",
+  "verdict": "tient",
+  "motif": "La cible est la Bible telle qu'elle nous est parvenue, et une faute de copie y est bien une erreur. Parler d'un original parfait mais perdu change de cible.",
+  "alerte": ""
+ },
+ {
+  "id": "O-120",
+  "verdict": "tient",
+  "motif": "La cible est un Dieu parfaitement bon qui aurait vraiment donné ces ordres : dire que rien n'a eu lieu ou que c'est symbolique l'abandonne. L'idée d'un jugement n'explique pas la mise à mort de nourrissons, sauf à changer le sens du mot « bon ».",
+  "alerte": ""
+ },
+ {
+  "id": "O-121",
+  "verdict": "tient",
+  "motif": "Le texte permet d'acheter des étrangers, de les garder à vie et de les léguer. Dire que Dieu tolérait un mal de l'époque revient à admettre que cette loi n'est pas la norme morale parfaite.",
+  "alerte": ""
+ },
+ {
+  "id": "O-122",
+  "verdict": "tient",
+  "motif": "Le texte attribue l'ordre à Dieu lui-même, et la peine est sans proportion avec la faute. Les réponses (adoucissements tardifs, loi dépassée) reviennent à ne plus faire d'un Dieu parfaitement juste l'auteur direct de cette peine.",
+  "alerte": ""
+ },
+ {
+  "id": "O-123",
+  "verdict": "affaibli",
+  "motif": "Dans le cas de Jephté, Dieu ne demande rien, et le récit d'Abraham s'arrête avant le sacrifice, avec ailleurs des condamnations nettes. Restent l'ordre donné et loué en Genèse 22, et des textes gênants comme Exode 22.29 et Ézéchiel 20.25-26.",
+  "alerte": ""
+ },
+ {
+  "id": "O-124",
+  "verdict": "affaibli",
+  "motif": "Dire que le soleil s'arrête décrit ce qu'on voit et ne prouve pas une erreur d'astronomie, et le passage cite un poème. Reste debout la version modeste : un arrêt réel du soleil pendant un jour n'est appuyé par aucune trace, et l'éclipse colle mal au verset 14.",
+  "alerte": ""
+ },
+ {
+  "id": "O-125",
+  "verdict": "affaibli",
+  "motif": "L'argument est bon contre une Bible exacte en science. Il n'atteint pas l'inspiration elle-même si Dieu parle à travers les idées d'une époque, même si les croyants doivent alors dire comment ils trient.",
+  "alerte": ""
+ },
+ {
+  "id": "O-126",
+  "verdict": "refute",
+  "motif": "Paul connaît le frère de Jésus, Josèphe et Tacite le mentionnent, et Nazareth a livré des vestiges du Ier siècle. La thèse ne tient qu'en ajoutant une explication spéciale pour chaque source, et presque tous les historiens, croyants ou non, la rejettent.",
+  "alerte": ""
+ },
+ {
+  "id": "O-127",
+  "verdict": "refute",
+  "motif": "Les ressemblances précises (vierge, 25 décembre, douze disciples, croix, troisième jour) ne se trouvent pas dans les sources anciennes sur Horus, Mithra ou Osiris. Des parallèles généraux existent, mais ils ne font pas une copie.",
+  "alerte": ""
+ },
+ {
+  "id": "O-128",
+  "verdict": "affaibli",
+  "motif": "Le silence pèse peu, car la plupart des écrits de l'époque sont perdus et un prédicateur de Galilée intéressait peu Rome. Il reste une version modeste : la renommée de Jésus était sans doute plus locale que certains versets ne le disent.",
+  "alerte": ""
+ },
+ {
+  "id": "O-129",
+  "verdict": "affaibli",
+  "motif": "Le faux complet n'est pas démontré : la notice retouchée est l'avis le plus courant, et la mention du livre 20 suffit comme indice de l'existence de Jésus. L'argument reste bon contre l'usage de ce texte comme preuve de la résurrection.",
+  "alerte": ""
+ },
+ {
+  "id": "O-130",
+  "verdict": "tient",
+  "motif": "Dans leur contexte, ces textes parlent d'autre chose, et « Nazaréen » ne se trouve nulle part dans l'Ancien Testament. La lecture typologique défend l'honnêteté de Matthieu, mais elle abandonne la preuve par la prédiction, qui est la cible.",
+  "alerte": ""
+ },
+ {
+  "id": "O-131",
+  "verdict": "tient",
+  "motif": "Contre l'idée de témoins directs et sûrement identifiés, l'argument est solide : textes sans nom d'auteur dans le récit, dépendance envers Marc, attributions connues surtout au IIe siècle. Papias lui-même ne fait pas de Marc un témoin direct.",
+  "alerte": ""
+ },
+ {
+  "id": "O-132",
+  "verdict": "tient",
+  "motif": "Contre l'exactitude de chaque détail, les écarts sur les lieux, les messages et les réactions sont réels, et les accorder demande des scènes qu'aucun Évangile ne raconte. L'accord sur l'essentiel est vrai, mais ce n'est pas la cible.",
+  "alerte": ""
+ },
+ {
+  "id": "O-133",
+  "verdict": "affaibli",
+  "motif": "Une contradiction stricte n'est pas prouvée, car on peut accorder les deux récits en ajoutant des détails. Ces ajouts sont forcés, et la réponse oublie la citation attribuée à Jérémie : la lecture naturelle reste celle de deux traditions différentes.",
+  "alerte": ""
+ },
+ {
+  "id": "O-134",
+  "verdict": "tient",
+  "motif": "Lues comme des listes complètes et exactes, les deux généalogies ne passent pas : Matthieu saute des rois et compte trois fois quatorze. Les explications par le lévirat ou par Marie ne reposent sur aucun témoignage et ne réparent pas ces sauts.",
+  "alerte": ""
+ },
+ {
+  "id": "O-135",
+  "verdict": "tient",
+  "motif": "L'écart entre Hérode et le recensement de l'an 6 est bien établi, et aucune des trois issues ne repose sur un document. La traduction par « avant » est peu naturelle en grec.",
+  "alerte": ""
+ },
+ {
+  "id": "O-136",
+  "verdict": "affaibli",
+  "motif": "Le silence de Josèphe prouve peu pour un village de quelques centaines d'habitants, donc l'invention n'est pas démontrée. Une source unique, le parallèle avec Moïse et le récit différent de Luc laissent quand même un doute sérieux.",
+  "alerte": ""
+ },
+ {
+  "id": "O-137",
+  "verdict": "tient",
+  "motif": "Des morts vus par beaucoup de gens en ville auraient dû laisser une trace, au moins chez les autres auteurs chrétiens. La lecture symbolique abandonne la cible, et la mention de Thallus, perdue et indirecte, ne concerne que les ténèbres.",
+  "alerte": ""
+ },
+ {
+  "id": "O-138",
+  "verdict": "tient",
+  "motif": "L'ajout de ces deux passages est admis par presque tous les spécialistes, croyants compris, et la réponse le reconnaît. Cela suffit contre l'idée d'un texte transmis sans aucun ajout, mais pas contre la foi en la résurrection.",
+  "alerte": ""
+ },
+ {
+  "id": "O-139",
+  "verdict": "affaibli",
+  "motif": "Le grand nombre de variantes vient du grand nombre de copies, et la plupart sont sans effet sur le sens, ce qu'Ehrman admet aussi. Reste une incertitude réelle mais locale, et un manque de données sur les premières décennies.",
+  "alerte": ""
+ },
+ {
+  "id": "O-140",
+  "verdict": "tient",
+  "motif": "Il suffit d'une seule lettre mal attribuée, et pour 2 Pierre comme pour les Pastorales le doute repose sur bien plus que le style. La réponse montre surtout que ce n'était pas toujours une tromperie, ce qui ne sauve pas l'idée que chaque lettre est de l'auteur nommé.",
+  "alerte": ""
+ },
+ {
+  "id": "O-141",
+  "verdict": "ouvert",
+  "motif": "La lecture simple de Marc 9.1 et 13.30 favorise nettement l'objection, et Marc 8.38 s'accorde mal avec l'année 70. Mais la lecture par Daniel 7 et l'idée de prophétie conditionnelle sont défendues par des spécialistes sérieux et ne sont pas réfutées.",
+  "alerte": ""
+ },
+ {
+  "id": "O-142",
+  "verdict": "refute",
+  "motif": "Des textes antérieurs de deux siècles et plus (Paul, Pline, Irénée) montrent déjà le culte de Jésus et les quatre Évangiles. Nicée n'a pas choisi la Bible, et aucun des deux camps n'y tenait Jésus pour un simple homme.",
+  "alerte": ""
+ },
+ {
+  "id": "O-143",
+  "verdict": "affaibli",
+  "motif": "L'idée d'une divinité ajoutée peu à peu se heurte à Paul, qui parle déjà très tôt d'un Christ existant avant sa naissance. Reste debout le point modeste : une croyance ancienne des disciples n'est pas forcément l'enseignement de Jésus.",
+  "alerte": ""
+ },
+ {
+  "id": "O-144",
+  "verdict": "affaibli",
+  "motif": "Ces textes étaient discutés et rejetés au grand jour, et ils sont en général plus tardifs que les quatre Évangiles : l'idée d'une version d'origine cachée ne tient pas. Il reste vrai que le tri a été long, disputé, et que les textes condamnés ont cessé d'être recopiés.",
+  "alerte": ""
+ },
+ {
+  "id": "O-145",
+  "verdict": "ouvert",
+  "motif": "Aucune cause ordinaire n'explique bien l'ensemble à elle seule, mais plusieurs peuvent s'additionner. Le choix dépend surtout de la probabilité que l'on donne au départ à un miracle.",
+  "alerte": ""
+ },
+ {
+  "id": "O-146",
+  "verdict": "affaibli",
+  "motif": "La version forte est fausse : assez de témoins vraiment indépendants peuvent rendre un miracle probable, et la chance de départ dépend de ce qu'on pense de Dieu. Il reste une exigence raisonnable que peu de récits remplissent.",
+  "alerte": ""
+ },
+ {
+  "id": "O-147",
+  "verdict": "affaibli",
+  "motif": "Le choix « tout accepter ou tout refuser » est trop simple, car les témoignages n'ont ni la même date ni la même qualité. L'argument garde un point : un récit de miracle ne suffit pas seul, d'autant que Tacite rapporte aussi les guérisons de Vespasien en invoquant des témoins.",
+  "alerte": ""
+ },
+ {
+  "id": "O-148",
+  "verdict": "tient",
+  "motif": "L'affirmation courante sur les Douze n'est pas soutenue par les sources. Des quatre cas solides cités, deux seulement font partie des Douze (Pierre et Jacques fils de Zébédée), et la version réduite de l'argument ne prouve que la sincérité.",
+  "alerte": ""
+ },
+ {
+  "id": "O-149",
+  "verdict": "ouvert",
+  "motif": "Le Nouveau Testament n'énonce pas la doctrine, mais il contient des affirmations qu'elle cherche à tenir ensemble. Qu'une telle déduction compte comme « enseignée par la Bible » se discute, même entre chrétiens.",
+  "alerte": ""
+ },
+ {
+  "id": "O-150",
+  "verdict": "ouvert",
+  "motif": "L'idée qu'une peine ne se transfère pas est très forte, mais les défenseurs répondent par le consentement et par le fait que le juge prend la peine sur lui. Le désaccord porte sur ce qu'est une peine juste ; les autres modèles, eux, sortent de la cible.",
+  "alerte": "Mark Murphy est cité comme un appui à la version pénale, alors qu'à ma connaissance il rejette la substitution pénale comme incohérente et propose à sa place une autre idée, la « punition vicariale ». La réponse devrait le dire."
+ },
+ {
+  "id": "O-151",
+  "verdict": "affaibli",
+  "motif": "La théière répond bien à « prouvez que Dieu n'existe pas », mais elle ne dispense pas de raisons celui qui affirme qu'il n'existe pas. La comparaison suppose aussi que Dieu est aussi peu probable au départ, ce qui demande un argument.",
+  "alerte": ""
+ },
+ {
+  "id": "O-152",
+  "verdict": "ouvert",
+  "motif": "Le principe de l'éléphant est correct, mais tout dépend des traces que Dieu devrait laisser et de la valeur des indices avancés par les croyants. Contre un Dieu qui veut être connu, l'objection rejoint celle du Dieu caché, qui reste discutée.",
+  "alerte": ""
+ },
+ {
+  "id": "O-153",
+  "verdict": "ouvert",
+  "motif": "La règle est juste si « extraordinaire » veut dire « très improbable au départ ». Mais les deux camps n'accordent pas la même probabilité de départ à Dieu ni la même valeur aux témoignages, et l'argument ne tranche pas cela.",
+  "alerte": ""
+ },
+ {
+  "id": "O-154",
+  "verdict": "affaibli",
+  "motif": "Ne pas pouvoir être testé ne rend pas une phrase vide de sens, et beaucoup de croyants admettent que des faits comptent contre leur foi. Il reste une version modeste : une affirmation compatible avec tout ne peut pas non plus être confirmée par des faits.",
+  "alerte": ""
+ },
+ {
+  "id": "O-155",
+  "verdict": "ouvert",
+  "motif": "Le rasoir ne joue que si la nature explique aussi bien, or c'est justement le point disputé pour l'existence du monde et de ses lois. S'arrêter à l'univers ou à Dieu dépend de prémisses que chaque camp refuse à l'autre.",
+  "alerte": ""
+ },
+ {
+  "id": "O-156",
+  "verdict": "refute",
+  "motif": "Le critère de sens échoue sur ses propres bases : les versions d'Ayer laissent passer n'importe quelle phrase, et le critère ne se satisfait pas lui-même. Croyants et athées l'ont largement abandonné sous cette forme.",
+  "alerte": ""
+ },
+ {
+  "id": "O-157",
+  "verdict": "affaibli",
+  "motif": "La première phrase attaque un principe (« tout a une cause ») que les défenseurs sérieux ne soutiennent pas. La deuxième reste valable : il faut encore montrer pourquoi l'univers ne pourrait pas être lui-même le fait ultime.",
+  "alerte": ""
+ },
+ {
+  "id": "O-158",
+  "verdict": "affaibli",
+  "motif": "La définition donnée n'est pas celle des grandes Églises, et la règle de Clifford a du mal à satisfaire sa propre exigence. L'argument reste valable contre une foi dont la certitude dépasse de loin ses raisons.",
+  "alerte": ""
+ },
+ {
+  "id": "O-159",
+  "verdict": "ouvert",
+  "motif": "La règle « baisse ta confiance devant un désaccord entre pairs » est défendue et refusée par des philosophes sérieux, et l'on discute aussi de qui compte comme pair. L'argument vise d'ailleurs autant l'athée sûr de lui que le croyant.",
+  "alerte": ""
+ },
+ {
+  "id": "O-160",
+  "verdict": "tient",
+  "motif": "Contre le pari pris comme raison suffisante de devenir chrétien, l'objection est solide. Trier les dieux selon leur probabilité revient à demander des preuves, et le problème des paris mixtes s'ajoute au reste.",
+  "alerte": ""
+ },
+ {
+  "id": "O-161",
+  "verdict": "affaibli",
+  "motif": "Le dilemme simple oublie une troisième voie : le bien serait la nature même de Dieu, donc ni au-dessus de lui ni décidé au hasard. Il garde sa force contre l'idée que Dieu crée le bien par simple décret, et la question peut être reposée un cran plus haut.",
+  "alerte": ""
+ },
+ {
+  "id": "O-162",
+  "verdict": "ouvert",
+  "motif": "L'athée peut prendre certaines vérités morales comme premières, tout comme le croyant prend la bonté de Dieu. Mais ce que sont ces devoirs sans personne pour les fonder, et comment nous les connaissons, reste discuté entre philosophes sérieux.",
+  "alerte": ""
+ },
+ {
+  "id": "O-163",
+  "verdict": "affaibli",
+  "motif": "L'idéal enseigné est d'aimer le bien pour lui-même, donc l'argument vise un usage et non toute la morale religieuse. La critique de la peur de l'enfer comme moyen de faire obéir reste debout.",
+  "alerte": ""
+ },
+ {
+  "id": "O-164",
+  "verdict": "tient",
+  "motif": "Un lien aussi faible montre que des non-croyants se conduisent bien, ce qui suffit contre l'idée que la foi est nécessaire pour être moral. La réponse déplace le sujet sans défendre cette idée.",
+  "alerte": "Le « 53 fois sur 100 » est discutable : pour un lien de 0,06 entre deux personnes prises au hasard, le calcul usuel (0,5 + arcsin(r)/pi) donne environ 52. C'est cette méthode qui donne les 54 à 55 % de l'entrée O-049 ; les deux fiches ne semblent pas utiliser la même."
+ },
+ {
+  "id": "O-165",
+  "verdict": "affaibli",
+  "motif": "Si Dieu est parfaitement bon, lui obéir n'oblige jamais à trahir son jugement, donc la conclusion « Dieu ne peut pas exister » ne suit pas. L'argument garde sa force contre l'obéissance aveugle.",
+  "alerte": ""
+ },
+ {
+  "id": "O-166",
+  "verdict": "refute",
+  "motif": "L'affirmation historique est fausse d'après tous les comptages disponibles, même grossiers : les guerres surtout religieuses sont une nette minorité. Dire que la religion pèse dans beaucoup de conflits récents est une autre thèse.",
+  "alerte": ""
+ },
+ {
+  "id": "O-167",
+  "verdict": "ouvert",
+  "motif": "Les faits sont établis, et ils pèsent lourd contre une Église qui serait un guide moral sûr. Mais beaucoup de croyants pensent que Dieu guide son Église sans empêcher les fautes graves de ses chefs : tout dépend de ce que « guidée par Dieu » veut dire.",
+  "alerte": ""
+ },
+ {
+  "id": "O-168",
+  "verdict": "affaibli",
+  "motif": "L'erreur et la contrainte exercée sur Galilée sont réelles et touchent l'autorité de l'Église sur la nature. La « guerre permanente » entre foi et science, elle, est rejetée par la plupart des historiens.",
+  "alerte": "La réplique dit que le tribunal « a déclaré hérétique une idée vraie » : c'est imprécis. Ce sont les experts de 1616 qui ont jugé l'idée formellement hérétique ; la sentence de 1633 la dit fausse et contraire à l'Écriture, et déclare Galilée « véhémentement suspect d'hérésie »."
+ },
+ {
+  "id": "O-169",
+  "verdict": "refute",
+  "motif": "L'Église médiévale n'enseignait pas la Terre plate : c'est une légende du XIXe siècle. Hypatie a bien été tuée par des chrétiens, mais la source la plus proche l'explique par un conflit politique, pas par sa science.",
+  "alerte": ""
+ },
+ {
+  "id": "O-170",
+  "verdict": "tient",
+  "motif": "Des Églises ont justifié l'esclavage pendant des siècles, ce qui suffit contre l'idée de guides moraux clairs et sûrs. Les voix contraires, réelles et importantes, montrent justement que le message n'était pas clair.",
+  "alerte": ""
+ },
+ {
+  "id": "O-171",
+  "verdict": "tient",
+  "motif": "L'ampleur et la protection de l'institution sont établies par une enquête que l'Église avait elle-même demandée, et la dispute porte sur la marge du chiffre. Dire que Dieu n'est pas en cause est juste, mais ce n'est pas la cible.",
+  "alerte": ""
+ },
+ {
+  "id": "O-172",
+  "verdict": "affaibli",
+  "motif": "L'usage fait d'une image ne montre pas qu'elle est inventée, et la doctrine dit elle-même que Dieu n'est ni homme ni femme. La critique du langage tout au masculin et des institutions réservées aux hommes reste debout.",
+  "alerte": ""
+ },
+ {
+  "id": "O-173",
+  "verdict": "ouvert",
+  "motif": "L'argument suppose qu'un acte sans tort pour autrui n'est pas mauvais ; la loi naturelle de Finnis et George refuse cette prémisse, avec ses propres difficultés, comme le cas des couples stériles. L'enquête montre une association, pas une cause.",
+  "alerte": ""
+ },
+ {
+  "id": "O-174",
+  "verdict": "affaibli",
+  "motif": "Le recul de la foi comme base commune est réel dans plusieurs pays d'Europe. Mais ce constat ne montre ni que cette foi n'est plus croyable, ni que la morale tombe avec elle, ni qu'il faut créer ses propres valeurs.",
+  "alerte": ""
+ },
+ {
+  "id": "O-175",
+  "verdict": "affaibli",
+  "motif": "Souhaiter que Dieu n'existe pas ne montre rien, et l'idée qu'un Dieu parfait n'enlèverait jamais aucun bien à personne est très contestable. La version prudente reste debout : à certains égards, pour certaines personnes, Dieu serait une perte.",
+  "alerte": ""
+ },
+ {
+  "id": "P-001",
+  "verdict": "affaibli",
+  "motif": "La parodie de l'île montre que le même raisonnement prouverait trop, et comparer une chose pensée à une chose réelle est une prémisse non justifiée. Il reste une version plus modeste, fondée sur l'existence nécessaire, qui est un autre argument.",
+  "alerte": ""
+ },
+ {
+  "id": "P-002",
+  "verdict": "ouvert",
+  "motif": "La déduction est valide, mais tout repose sur « Dieu est possible », et la prémisse inverse donne la conclusion inverse. L'absence de contradiction visible ne suffit pas à trancher, et les raisons de préférer l'une des deux restent disputées.",
+  "alerte": ""
+ },
+ {
+  "id": "P-003",
+  "verdict": "ouvert",
+  "motif": "Dans sa version corrigée, la déduction est juste, donc tout repose sur les axiomes. Rien ne dit de façon indépendante quelles propriétés sont « positives », et ces axiomes rendent tout nécessaire, ce que beaucoup refusent, croyants compris.",
+  "alerte": ""
+ },
+ {
+  "id": "P-004",
+  "verdict": "ouvert",
+  "motif": "Tout dépend d'une prémisse disputée : une chaîne de causes sans premier maillon est-elle impossible, ou seulement sans explication finale ? L'argument suppose aussi que le monde a besoin d'être soutenu à chaque instant, et il ne montre pas que toutes les chaînes mènent à une seule et même source.",
+  "alerte": ""
+ },
+ {
+  "id": "P-005",
+  "verdict": "refute",
+  "motif": "Passer de « chaque chose manque à un moment » à « à un moment tout manque » est une faute de logique, et la cible est bien la version écrite avec le temps. La lecture par la dépendance est plus solide, mais c'est un autre argument.",
+  "alerte": ""
+ },
+ {
+  "id": "P-006",
+  "verdict": "refute",
+  "motif": "Les deux principes généraux sont faux : on compare des nombres sans maximum, et le plus haut degré d'une qualité n'est pas la cause de tous les autres, comme le montre l'exemple du feu. La version thomiste n'est pas plus modeste : elle ajoute une théorie de la participation qu'il faudrait prouver.",
+  "alerte": ""
+ },
+ {
+  "id": "P-007",
+  "verdict": "ouvert",
+  "motif": "Le croyant juge qu'un ordre aussi général demande une explication ; l'athée peut raisonnablement y voir un fait de base ou la nature même des choses. L'idée qu'un monde sans lois serait « plus probable » n'a pas de mesure admise par tous.",
+  "alerte": ""
+ },
+ {
+  "id": "P-008",
+  "verdict": "ouvert",
+  "motif": "Le raisonnement est valide, mais ses prémisses (toute chose qui commence a une cause, l'univers a commencé) sont acceptées ou refusées raisonnablement. Le passage à une cause personnelle est l'étape la plus fragile.",
+  "alerte": ""
+ },
+ {
+  "id": "P-009",
+  "verdict": "affaibli",
+  "motif": "L'hôtel de Hilbert est étrange mais pas contradictoire, et la contradiction des Faucheurs vient de la consigne elle-même. Pour condamner tout passé infini, il faut un principe de plus, qui est contesté ; il reste un argument sérieux contre certaines chaînes infinies de causes.",
+  "alerte": ""
+ },
+ {
+  "id": "P-010",
+  "verdict": "ouvert",
+  "motif": "L'argument repose sur le principe que tout ce qui aurait pu ne pas être a une explication, que l'on peut raisonnablement refuser ou défendre. Même accepté, il mène à un être nécessaire, pas encore à Dieu.",
+  "alerte": ""
+ },
+ {
+  "id": "P-011",
+  "verdict": "ouvert",
+  "motif": "Le raisonnement est correct, mais ses prémisses sont disputées : des athées admettent des devoirs réels sans Dieu, d'autres nient qu'il y ait de tels devoirs. La réponse d'Adams à la vieille question du bien et de l'ordre divin est sérieuse sans faire l'unanimité.",
+  "alerte": ""
+ },
+ {
+  "id": "P-012",
+  "verdict": "ouvert",
+  "motif": "Anscombe montre qu'une cause dans le cerveau et de bonnes raisons peuvent aller ensemble, mais Reppert et Plantinga contestent que cela suffise. Tout dépend de la probabilité que l'évolution donne des facultés fiables, que chaque camp estime autrement.",
+  "alerte": ""
+ },
+ {
+  "id": "P-013",
+  "verdict": "ouvert",
+  "motif": "Personne n'explique aujourd'hui pourquoi un état du cerveau est ressenti, et le croyant y voit un signe d'un esprit premier. L'autre camp peut raisonnablement refuser ce passage : état physique, loi de base ou limite provisoire de nos théories.",
+  "alerte": ""
+ },
+ {
+  "id": "P-014",
+  "verdict": "ouvert",
+  "motif": "L'étonnement dépend de la façon de voir les mathématiques, comme un monde à part ou comme l'étude des structures du réel, et ce point est disputé. On peut aussi noter que beaucoup de mathématiques viennent de la physique et qu'on retient surtout les succès ; la question des lois élégantes reste.",
+  "alerte": ""
+ },
+ {
+  "id": "P-015",
+  "verdict": "ouvert",
+  "motif": "L'argument demande d'accepter que les vérités logiques sont des choses qui existent et que seules des pensées peuvent être « à propos » de quelque chose. On peut raisonnablement refuser les deux, et ses auteurs reconnaissent que la preuve n'est pas incontestable.",
+  "alerte": ""
+ },
+ {
+  "id": "P-016",
+  "verdict": "affaibli",
+  "motif": "Une explication ordinaire du sens de la beauté existe, et la laideur doit aussi être comptée, donc le passage à un créateur bon n'est pas établi. Il reste un petit indice possible, parmi d'autres.",
+  "alerte": ""
+ },
+ {
+  "id": "P-017",
+  "verdict": "affaibli",
+  "motif": "La règle « tout désir naturel a un objet réel » vient de cas comme la faim, et l'étendre à l'infini suppose ce qu'il faut montrer. Le besoin de sens ne prouve pas non plus que Dieu existe ; il reste un indice faible.",
+  "alerte": ""
+ },
+ {
+  "id": "P-018",
+  "verdict": "ouvert",
+  "motif": "L'argument demande seulement d'accorder du poids à ces expériences. Tout dépend de savoir si le principe de confiance s'applique encore quand les témoins se contredisent et qu'aucun contrôle extérieur n'existe, ce qui se discute raisonnablement des deux côtés.",
+  "alerte": ""
+ },
+ {
+  "id": "P-019",
+  "verdict": "ouvert",
+  "motif": "La critique de la règle « tout doit être prouvé » est forte, mais il reste disputé que la foi soit une croyance de base comme la mémoire. La dernière phrase va aussi trop loin : on peut affaiblir la rationalité d'une croyance sans prouver qu'elle est fausse, par exemple en montrant que sa source est peu fiable.",
+  "alerte": ""
+ },
+ {
+  "id": "P-020",
+  "verdict": "affaibli",
+  "motif": "L'accord est vague, et les avis ne sont pas indépendants puisque la religion se transmet surtout par la famille et la société. Il reste au mieux un indice faible, ce que le défenseur admet.",
+  "alerte": ""
+ },
+ {
+  "id": "P-021",
+  "verdict": "affaibli",
+  "motif": "Tel quel, le calcul ne conclut pas : il vaut pour des religions opposées et même pour un choix à pile ou face. Une version réparée garde un intérêt pour quelqu'un qui hésite vraiment entre une seule foi et l'incroyance.",
+  "alerte": ""
+ },
+ {
+  "id": "P-022",
+  "verdict": "ouvert",
+  "motif": "La méthode est correcte, mais le résultat dépend de la probabilité de départ, du poids de chaque indice et de celui du mal, que chaque camp évalue autrement. Personne n'a de mesure commune pour trancher.",
+  "alerte": ""
+ },
+ {
+  "id": "P-023",
+  "verdict": "affaibli",
+  "motif": "L'argument affirme que seul le Dieu de la Bible peut fonder la raison, sans écarter les autres fondements possibles, et avoir besoin d'une croyance ne la rend pas vraie. La question du fondement de la logique reste sérieuse.",
+  "alerte": ""
+ },
+ {
+  "id": "P-024",
+  "verdict": "affaibli",
+  "motif": "Le fait que mes sensations ne dépendent pas de moi peut aussi s'expliquer par un monde matériel, que l'argument écarte sans le réfuter. Même si on l'accorde, on obtient « un autre esprit », pas un esprit infini, et un auteur de simulation serait un être limité.",
+  "alerte": ""
+ },
+ {
+  "id": "P-025",
+  "verdict": "refute",
+  "motif": "Le théorème porte sur certains systèmes formels, pas sur l'univers ni sur la raison en général. Une phrase non prouvable dans l'un peut l'être dans un autre, donc le passage à un fondement divin est un contresens.",
+  "alerte": ""
+ },
+ {
+  "id": "P-026",
+  "verdict": "affaibli",
+  "motif": "Le théorème dit que l'expansion ne se prolonge pas sans fin vers le passé, pas qu'il n'y avait rien avant : la « preuve » d'un commencement absolu n'est pas là. Il reste une version modeste : un commencement est possible et s'accorde avec une création.",
+  "alerte": ""
+ },
+ {
+  "id": "P-027",
+  "verdict": "ouvert",
+  "motif": "Le fait physique est assez bien admis, mais la probabilité des constantes et ce que Dieu voudrait restent des suppositions disputées. Le multivers, principale solution rivale, est tout aussi peu vérifié.",
+  "alerte": ""
+ },
+ {
+  "id": "P-028",
+  "verdict": "affaibli",
+  "motif": "Le nombre mesure une taille dans un ensemble d'états ; il ne devient une chance que si l'état initial est tiré au sort à égalité, ce que rien n'établit. « Un choix, pas un hasard » oublie aussi la possibilité d'une loi. Il reste un vrai fait inexpliqué : un départ très ordonné.",
+  "alerte": ""
+ },
+ {
+  "id": "P-029",
+  "verdict": "affaibli",
+  "motif": "Le calcul vise une seule suite exacte obtenue d'un coup, alors que beaucoup de suites conviennent et que le tri fait naître de l'information sans auteur. Il reste une vraie question ouverte, l'apparition du premier système qui se copie, mais une question ouverte n'est pas une preuve.",
+  "alerte": ""
+ },
+ {
+  "id": "P-030",
+  "verdict": "refute",
+  "motif": "Il est faux qu'un système incomplet ne serve à rien : ses pièces peuvent avoir eu une autre fonction, ce que la biologie observe. Que toutes les étapes du flagelle ne soient pas connues ne rend pas l'évolution impossible, et cette impossibilité est ce que l'argument affirmait.",
+  "alerte": ""
+ },
+ {
+  "id": "P-031",
+  "verdict": "affaibli",
+  "motif": "Les vitesses mesurées restent compatibles avec l'évolution, qui n'est pas du pur hasard puisqu'elle trie, et des traces d'animaux existent déjà avant le Cambrien. Il reste seulement un événement inhabituel dont les causes sont discutées, ce qui ne désigne pas un concepteur.",
+  "alerte": ""
+ },
+ {
+  "id": "P-032",
+  "verdict": "refute",
+  "motif": "En physique, « mesurer » ne veut pas dire « être vu par une conscience » : une interaction avec un appareil ou avec l'environnement suffit à la pratique. L'argument se détruit aussi lui-même, car un observateur permanent empêcherait les superpositions qu'on observe en laboratoire.",
+  "alerte": ""
+ },
+ {
+  "id": "P-033",
+  "verdict": "affaibli",
+  "motif": "Les faits admis portent sur ce que les disciples ont cru vivre ; passer à la résurrection dépend de la probabilité accordée d'avance à Dieu, que l'argument ne fournit pas. Il reste une version modeste : si l'on admet déjà un Dieu qui agit, la résurrection devient une hypothèse sérieuse.",
+  "alerte": ""
+ },
+ {
+  "id": "P-034",
+  "verdict": "affaibli",
+  "motif": "Le rôle des femmes est un indice réel contre une invention pure, mais un tombeau vide peut avoir une cause ordinaire, comme un corps déplacé. À lui seul, il ne mène ni à la résurrection ni au Dieu chrétien.",
+  "alerte": ""
+ },
+ {
+  "id": "P-035",
+  "verdict": "affaibli",
+  "motif": "L'argument écarte assez bien le mensonge organisé, mais un témoin sincère peut se tromper. Il ne vaut en outre que pour quelques personnes bien attestées, pas pour tous les apôtres.",
+  "alerte": ""
+ },
+ {
+  "id": "P-036",
+  "verdict": "affaibli",
+  "motif": "Le chiffre de 10^44 vient surtout de treize témoins multipliés comme s'ils étaient indépendants, et il suppose des Évangiles déjà fiables. Il peut rester un indice pour qui accepte ces récits, mais pas une quasi-certitude.",
+  "alerte": ""
+ },
+ {
+  "id": "P-037",
+  "verdict": "affaibli",
+  "motif": "La ressemblance est réelle et le texte est antérieur, mais il ne se présente pas clairement comme une annonce. Le serviteur peut être Israël, et les récits de la Passion ont été écrits avec ce chapitre en tête, donc l'annonce inspirée n'est pas la seule explication.",
+  "alerte": ""
+ },
+ {
+  "id": "P-038",
+  "verdict": "refute",
+  "motif": "La précision au jour près est fausse : le compte ne tombe pas juste, la date de départ est contestée même par un défenseur de la prophétie, et l'année 32 convient mal. Le choix entre plusieurs décrets, durées et longueurs d'année enlève sa force au résultat.",
+  "alerte": ""
+ },
+ {
+  "id": "P-039",
+  "verdict": "refute",
+  "motif": "Le calcul multiplie des avis d'étudiants comme s'ils étaient des mesures indépendantes, compte un verset hors de son contexte (Zacharie 13, 6) et ignore que les récits ont pu être écrits à partir des textes. Ce sont des erreurs de méthode que les deux camps devraient admettre.",
+  "alerte": "« En multipliant les réponses, il trouve une chance sur 10^17 » est inexact : de mémoire, le produit de Stoner est d'environ 1 sur 10^28, et il obtient 10^17 après division par le nombre d'hommes ayant vécu (environ 10^11)."
+ },
+ {
+  "id": "P-040",
+  "verdict": "refute",
+  "motif": "Le résultat dépend de la liberté de choisir les surnoms : avec la même liberté, on l'obtient dans Guerre et Paix, et il disparaît avec des experts indépendants. L'effet statistique annoncé n'est donc pas établi.",
+  "alerte": ""
+ },
+ {
+  "id": "P-041",
+  "verdict": "affaibli",
+  "motif": "L'écart entre laboratoires porte sur un siècle, pas sur treize, et la mesure par rayons X dépend d'une température passée supposée. Reste debout la demande d'un nouveau test et l'énigme de l'image, qui ne prouvent ni Jésus ni la résurrection.",
+  "alerte": ""
+ },
+ {
+  "id": "P-042",
+  "verdict": "affaibli",
+  "motif": "Des microbes, des tests peu fiables sur des échantillons abîmés et un faux rapport affaiblissent beaucoup le dossier, et aucun profil ADN ne relie les cas à une même personne. Quelques observations de fibres restent mal expliquées et mériteraient un contrôle indépendant.",
+  "alerte": ""
+ },
+ {
+  "id": "P-043",
+  "verdict": "affaibli",
+  "motif": "Le Soleil n'a pas bougé, et les effets d'un regard fixé sur un soleil voilé, ajoutés à l'attente de la foule, expliquent une bonne part des récits. Il reste une annonce faite d'avance et des témoignages nombreux, donc un fait curieux mais pas une signature divine.",
+  "alerte": ""
+ },
+ {
+  "id": "P-044",
+  "verdict": "affaibli",
+  "motif": "L'absence de dessin préparatoire n'exclut pas un peintre, les silhouettes dans les yeux peuvent venir de l'imagination, et un témoignage de 1556 parle d'une peinture indienne. Il reste une bonne conservation et un manque d'analyses récentes, pas un miracle montré.",
+  "alerte": ""
+ },
+ {
+  "id": "P-045",
+  "verdict": "affaibli",
+  "motif": "« Inexpliqué » ne veut pas dire « causé par Dieu », et il manque un groupe de comparaison pour savoir combien de guérisons semblables arrivent ailleurs. Quelques cas restent étonnants et méritent l'examen, sans porter la conclusion.",
+  "alerte": ""
+ },
+ {
+  "id": "P-046",
+  "verdict": "affaibli",
+  "motif": "Rien ne prouve que ces perceptions aient lieu pendant l'arrêt du cerveau, et les tests avec image cachée n'ont donné aucun succès. Quelques cas restent difficiles à expliquer, mais on est loin d'une âme prouvée, et plus loin encore de Dieu.",
+  "alerte": ""
+ },
+ {
+  "id": "P-047",
+  "verdict": "affaibli",
+  "motif": "Un texte bien copié et un décor exact ne prouvent pas les miracles racontés, et encore moins un Dieu. La version modeste tient : le texte n'a pas été réécrit tardivement et son cadre est réel.",
+  "alerte": ""
+ },
+ {
+  "id": "P-048",
+  "verdict": "affaibli",
+  "motif": "Une croissance d'environ 3 % par an n'a rien d'inexplicable, et la survie d'un peuple est un exemple retenu parce qu'il a réussi. Cela reste remarquable et peut servir de signe à un croyant, pas de preuve.",
+  "alerte": ""
+ },
+ {
+  "id": "P-049",
+  "verdict": "refute",
+  "motif": "L'argument repose sur l'idée que personne ne pouvait savoir, et c'est faux : des textes grecs bien plus anciens décrivent déjà des étapes semblables. De plus, dans l'embryon, les os ne sont pas formés d'abord puis habillés de chair : muscles et squelette se développent en même temps.",
+  "alerte": ""
+ },
+ {
+  "id": "P-050",
+  "verdict": "refute",
+  "motif": "Passer de « cela fait du bien » à « c'est vrai » est une faute de raisonnement, et l'étude mesure la présence au culte, pas la vérité d'une foi. Les données sont sérieuses, mais elles répondent à une autre question, celle de la santé.",
+  "alerte": ""
+ }
+]

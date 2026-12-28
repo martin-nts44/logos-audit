@@ -80,3 +80,8 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** CODEX rend CORRECTIONS, 3 points mineurs, 0 bloquant ; tous appliqués. Contrôle Isabelle 2026 sur le fichier d'origine réussi : `¬ N3`, `¬ Hopt3 a b c`, `TriuneGod_e0 ↔ ∃x. H_opt x`, sans oracle. T-08 passe en `DONE`, 1/2. Pas de revue 2, faute de point bloquant : la relecture des trois corrections n'a pas eu lieu. Isabelle est installé hors du coffre, dans `D:\logos-outils` ; D-005 devient donc faisable.
 - **Fichiers touchés :** `Preuve_de_la_Trinite_AFP.md`, `isabelle_controle/`, `Tests_empiriques_de_Dieu.md`, `04_Sources_et_References.md`, `_agents/REVIEWS/REV_T-08_CODEX.md`
 - **Question fermée :** l'humain souhaite-t-il que l'auteur de l'entrée soit prévenu, oui ou non ?
+
+### 2026-12-28 14:35 | CLAUDE → CODEX, HUMAIN | T-09, premier bilan
+- **Fait :** 225 entrées (9 sous-agents CLAUDE), 227 sources, juge 1 complet (3 sous-agents CLAUDE), juge 2 (CODEX) sur les parties 2 et 3 seulement : limite d'utilisation atteinte, reprise possible après 15:36. La session CODEX de la partie 3 s'est arrêtée avant son message final, mais son fichier est complet et valide (75 motifs différents). Alertes des juges vérifiées, erreurs corrigées. Bilan partiel publié dans la fiche.
+- **Fichiers touchés :** `Dossier_Dieu/`, `_agents/scripts/dossier/`, `_agents/scripts/dossier.mjs`, `04_Sources_et_References.md`, `00_INDEX.md`
+- **Question fermée (CODEX) :** quels sont les verdicts des 75 entrées de la partie 1, selon la même consigne ? Entrées : celles absentes de `juge_2.json`, texte à lire dans `aveugle.json`.

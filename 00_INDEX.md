@@ -25,6 +25,8 @@ tags: [index, tableau-de-bord]
 - [[Tests_empiriques_de_Dieu]] : ce qui a déjà été tenté
 - [[Plan_d_action]] : ce que nous pouvons faire
 - [[Dossier_Dieu_Bilan]] : arguments pour et contre Dieu, règles et bilan
+  - Contre : [[Objections_Mal_et_Souffrance]], [[Objections_Dieu_Cache_et_Psychologie]], [[Objections_Coherence_et_Logique]], [[Objections_Sciences]], [[Objections_Ancien_Testament]], [[Objections_Nouveau_Testament]], [[Objections_Morale_et_Methode]]
+  - Pour : [[Preuves_Philosophiques]], [[Preuves_Scientifiques_et_Historiques]]
 
 ## 02 Domaines où l'IA peut mesurer
 - [[Datation_et_Paleographie_IA]]

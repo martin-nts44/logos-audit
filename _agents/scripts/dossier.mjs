@@ -4,11 +4,11 @@
  *
  *   node _agents/scripts/dossier.mjs verifier <fichier.json>   contrôle un lot d'auteur
  *   node _agents/scripts/dossier.mjs assembler <dossier>       réunit A*.json, écrit arguments.json et aveugle.json
- *   node _agents/scripts/dossier.mjs juge <fichier.json>       contrôle un fichier de jugements
+ *   node _agents/scripts/dossier.mjs juge <fichier.json> [partie.json]   contrôle un fichier de jugements
  *   node _agents/scripts/dossier.mjs bilan                     calcule les verdicts finaux et les statistiques
  *   node _agents/scripts/dossier.mjs fiches                    écrit les fiches Markdown
  *
- * Données : _agents/scripts/dossier/{arguments,juge_1,juge_2}.json
+ * Données : _agents/scripts/dossier/{arguments,juge_1,juge_2}.json. Juge 1 : Claude ; juge 2 : Codex.
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -105,8 +105,8 @@ function assembler(dossier) {
   console.log(entrees.length + ' entrées, ' + lignes.length + ' sources à ajouter.');
 }
 
-function verifierJuge(fichier) {
-  const attendus = new Set(lire(resolve(donnees, 'aveugle.json')).map(e => e.id));
+function verifierJuge(fichier, partie) {
+  const attendus = new Set(lire(partie ? resolve(partie) : resolve(donnees, 'aveugle.json')).map(e => e.id));
   const erreurs = [];
   const vus = new Set();
   for (const j of lire(fichier)) {
@@ -141,22 +141,27 @@ function bilan() {
   const [j1, j2] = ['juge_1.json', 'juge_2.json'].map(f => new Map(lire(resolve(donnees, f)).map(j => [j.id, j])));
   const lignes = args.map(e => {
     const a = j1.get(e.id), b = j2.get(e.id);
-    return { ...e, juge_1: a, juge_2: b, verdict: trancher(a.verdict, b.verdict) };
+    // Sans second juge, le verdict du premier est provisoire et compté à part.
+    return { ...e, juge_1: a, juge_2: b, provisoire: !b, verdict: b ? trancher(a.verdict, b.verdict) : a.verdict };
   });
   const compter = (l, f) => Object.fromEntries([...VERDICTS, 'litige'].map(v => [v, l.filter(e => f(e) === v).length]));
   const stats = {};
   for (const sens of ['contre', 'pour']) {
     const l = lignes.filter(e => e.sens === sens);
+    const d = l.filter(e => !e.provisoire);
     stats[sens] = {
       total: l.length,
+      deux_juges: d.length,
       auteur: compter(l, e => e.verdict_auteur),
       juge_1: compter(l, e => e.juge_1.verdict),
-      juge_2: compter(l, e => e.juge_2.verdict),
-      final: compter(l, e => e.verdict),
-      ...kappa(l.map(e => [e.juge_1.verdict, e.juge_2.verdict])),
+      juge_1_meme_base: compter(d, e => e.juge_1.verdict),
+      juge_2: compter(d, e => e.juge_2.verdict),
+      final_deux_juges: compter(d, e => e.verdict),
+      final_provisoire: compter(l.filter(e => e.provisoire), e => e.verdict),
+      ...kappa(d.map(e => [e.juge_1.verdict, e.juge_2.verdict])),
     };
   }
-  stats.ensemble = kappa(lignes.map(e => [e.juge_1.verdict, e.juge_2.verdict]));
+  stats.ensemble = kappa(lignes.filter(e => !e.provisoire).map(e => [e.juge_1.verdict, e.juge_2.verdict]));
   stats.par_lot = Object.fromEntries(Object.keys(LOTS).map(k => [k, compter(lignes.filter(e => e.lot === k), e => e.verdict)]));
   return { lignes, stats };
 }
@@ -174,18 +179,19 @@ function fiches() {
     if (!l.length) continue;
     const nom = c.sens === 'contre' ? 'objection' : 'argument';
     const texte = ['---', `titre: "${c.titre}"`, 'domaine: "epistemologie"', 'statut_epistemique: "debattu"',
-      'auteur_initial: "claude"', 'verifie_par: "codex"', 'confiance: "moyenne"', `derniere_maj: "${jour}"`,
+      'auteur_initial: "claude"', `verifie_par: "${l.some(e => e.provisoire) ? 'aucun' : 'codex'}"`, 'confiance: "moyenne"', `derniere_maj: "${jour}"`,
       `tags: [recherche, dieu, dossier, ${c.sens}]`, '---', '', `# ${c.titre}`, '',
       `${l.length} ${nom}s **${c.sens} Dieu**. Règles et bilan : [[Dossier_Dieu_Bilan]]. Fiche écrite par \`dossier.mjs\` : corriger les données, pas ce fichier.`, '',
       `| Réf. | ${c.sens === 'contre' ? 'Objection' : 'Argument'} | Verdict |`, '| :--- | :--- | :--- |',
-      ...l.map(e => `| ${e.id} | ${e.titre} | ${ETIQUETTE[e.verdict]} |`), ''];
+      ...l.map(e => `| ${e.id} | ${e.titre} | ${ETIQUETTE[e.verdict]}${e.provisoire ? ' (provisoire)' : ''} |`), ''];
     for (const e of l) {
       texte.push(`## ${e.id} ${e.titre}`, '',
-        `**Verdict :** ${ETIQUETTE[e.verdict]} (juge 1 : ${ETIQUETTE[e.juge_1.verdict].toLowerCase()} ; juge 2 : ${ETIQUETTE[e.juge_2.verdict].toLowerCase()})`, '',
+        e.provisoire ? `**Verdict provisoire :** ${ETIQUETTE[e.verdict]} (un seul juge)`
+          : `**Verdict :** ${ETIQUETTE[e.verdict]} (juge 1 : ${ETIQUETTE[e.juge_1.verdict].toLowerCase()} ; juge 2 : ${ETIQUETTE[e.juge_2.verdict].toLowerCase()})`, '',
         `- **Vise :** ${e.cible}`, `- **L'${nom}** (${e.defenseur}) : ${e.argument}`,
         `- **${c.sens === 'contre' ? 'Réponse' : 'Critique'}** (${e.natures.join(', ').replaceAll('_', ' ')}) : ${e.reponse}`,
         `- **Réplique :** ${e.replique}`, `- **Ce qui changerait le verdict :** ${e.changerait}`,
-        `- **Motif du juge 1 :** ${e.juge_1.motif}`, `- **Motif du juge 2 :** ${e.juge_2.motif}`,
+        `- **Motif du juge 1 :** ${e.juge_1.motif}`, ...(e.provisoire ? [] : [`- **Motif du juge 2 :** ${e.juge_2.motif}`]),
         `- **Sources :** ${e.sources.join(', ')}`, '');
     }
     texte.push('## Liens du coffre', '- [[00_INDEX]]', '- [[Dossier_Dieu_Bilan]]', '- [[04_Sources_et_References]]', '');
@@ -194,7 +200,7 @@ function fiches() {
   console.log('Fiches écrites dans ' + sortie);
 }
 
-const [cmd, cible] = process.argv.slice(2);
+const [cmd, cible, partie] = process.argv.slice(2);
 const rendre = erreurs => {
   for (const e of erreurs) console.log(e);
   console.log(erreurs.length ? erreurs.length + ' erreur(s)' : 'OK');
@@ -202,7 +208,7 @@ const rendre = erreurs => {
 };
 if (cmd === 'verifier') rendre(verifier(resolve(cible)));
 else if (cmd === 'assembler') assembler(resolve(cible));
-else if (cmd === 'juge') rendre(verifierJuge(resolve(cible)));
+else if (cmd === 'juge') rendre(verifierJuge(resolve(cible), partie));
 else if (cmd === 'bilan') console.log(JSON.stringify(bilan().stats, null, 1));
 else if (cmd === 'fiches') fiches();
 else if (cmd) { console.error('commande inconnue'); process.exitCode = 1; }

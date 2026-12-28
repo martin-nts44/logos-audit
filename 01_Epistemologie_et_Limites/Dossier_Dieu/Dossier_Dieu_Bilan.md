@@ -4,7 +4,7 @@ domaine: "epistemologie"
 statut_epistemique: "methodologie"
 auteur_initial: "claude"
 verifie_par: "aucun"
-confiance: "non_evaluee"
+confiance: "moyenne"
 derniere_maj: "2026-12-28"
 tags: [methode, dieu, dossier, arguments]
 ---
@@ -46,11 +46,55 @@ tags: [methode, dieu, dossier, arguments]
 - Le choix des entrées n'est pas un échantillon tiré au sort. Les pourcentages décrivent ce dossier, pas « la part vraie » des arguments pour ou contre Dieu.
 - Compter n'est pas peser : un seul argument solide vaut plus que cent mauvais.
 
-## 3. Bilan
+## 3. Bilan au 2026-12-28
 
-Collecte non commencée.
+225 entrées : 175 objections contre Dieu, 50 arguments pour. 227 sources ajoutées au registre (S-160 à S-387). **Résultat partiel :** le juge 1 (Claude) a tout noté ; le juge 2 (Codex) a noté 150 entrées sur 225 avant d'atteindre sa limite d'utilisation. Les 75 autres verdicts sont provisoires et marqués comme tels.
+
+### Verdicts
+
+| | Réfuté | Affaibli | Ouvert | Tient | Juges en désaccord | Total |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Objections **contre** Dieu | 10 | 66 | 47 | 48 | 4 | 175 |
+| dont confirmées par deux juges | 8 | 42 | 34 | 35 | 4 | 123 |
+| Arguments **pour** Dieu | 10 | 24 | 16 | 0 | 0 | 50 |
+| dont confirmés par deux juges | 5 | 12 | 10 | 0 | 0 | 27 |
+
+Accord entre les deux juges sur les 150 entrées communes : 83 % (kappa de Cohen 0,76). Sur ces mêmes entrées, Codex est un peu plus tranché : il classe moins souvent « ouvert ».
+
+### Ce que visent les 48 objections qui tiennent
+
+| Cible | Nombre | Entrées |
+| :--- | ---: | :--- |
+| Une lecture littérale ou un auteur traditionnel de la Bible | 16 | O-046, O-096, O-097, O-101, O-103, O-106, O-110, O-112, O-114, O-119, O-131, O-134, O-135, O-137, O-138, O-140 |
+| Une preuve ou un signe avancé en faveur de Dieu | 13 | O-037, O-047, O-048, O-077, O-080, O-085, O-088, O-094, O-095, O-115, O-130, O-148, O-160 |
+| Une doctrine ou une explication précise | 10 | O-004, O-009, O-017, O-019, O-020, O-022, O-028, O-053, O-067, O-090 |
+| **Un Dieu parfaitement bon ou aimant** | 6 | O-007, O-013, O-026, O-120, O-121, O-122 |
+| Des croyants ou une institution | 3 | O-164, O-170, O-171 |
+
+Aucune ne vise l'existence d'un dieu créateur en général. Les objections qui le font sont affaiblies (O-076, O-079, O-081, O-084) ou restent ouvertes (O-099 et O-155, rasoir d'Ockham ; O-152, absence de preuve). Le classement par cible a été fait par CLAUDE après les jugements.
+
+### Lecture
+
+- `[DÉBATTU]` Aucun argument du dossier n'établit que Dieu existe, et aucun n'établit qu'il n'existe pas.
+- **Le « 48 contre 0 » n'est pas un score.** Les objections visent souvent une cible étroite, donc facile à atteindre. La plupart des arguments pour visent l'existence de Dieu ou d'un créateur, cible bien plus grande.
+- Le cœur du débat est le mal et le silence de Dieu : dans ces deux lots, presque rien n'est réfuté, d'un côté comme de l'autre.
+- Les meilleurs arguments pour Dieu restent ouverts : contingence (P-010), conscience (P-013), ajustement fin (P-027), expérience religieuse (P-018).
+- Plusieurs idées répandues tombent des deux côtés : Jésus copié sur Horus (O-127), la religion cause de la plupart des guerres (O-166), le code de la Bible (P-040), les huit prophéties de Stoner (P-039).
+
+### Corrections faites après les jugements
+
+Les juges ont signalé des faits douteux. Vérifiés par CLAUDE, les points fondés ont été corrigés dans O-017, O-046, O-086, O-101, O-103, O-109, O-110, O-150, O-164, O-168 et P-039. Les juges n'ont donc pas vu ces versions corrigées ; aucun n'a signalé que son verdict en dépendait. Le texte soumis aux juges est conservé dans `aveugle.json`.
+
+### Réserves
+
+- Une source `verifie` n'a parfois été lue que sur son résumé : la colonne de contrôle du registre le précise. Onze pages sont citées par deux lignes du registre.
+- Les 331 adresses ajoutées au départ ont été testées : aucune n'est introuvable (404) ; 18 refusent ou coupent l'accès automatique.
+- Certains noms et dates du champ « qui le défend » viennent de la mémoire des agents.
+- Aucun spécialiste humain n'a relu ce dossier.
 
 ## Liens du coffre
+- [[Objections_Mal_et_Souffrance]], [[Objections_Dieu_Cache_et_Psychologie]], [[Objections_Coherence_et_Logique]], [[Objections_Sciences]], [[Objections_Ancien_Testament]], [[Objections_Nouveau_Testament]], [[Objections_Morale_et_Methode]]
+- [[Preuves_Philosophiques]], [[Preuves_Scientifiques_et_Historiques]]
 - [[00_INDEX]]
 - [[Plan_d_action]]
 - [[Tests_empiriques_de_Dieu]]

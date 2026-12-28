@@ -12,7 +12,7 @@ Règles : [[PROTOCOL]]. Statuts : `TODO | IN_PROGRESS | NEEDS_REVIEW | DONE | BL
 | T-06 | Le 79 % d'Enoch face au hasard (D-002) | CLAUDE | DONE | 1/2 | Script Node relançable donnant les mêmes chiffres ; extraction du tableau S11 contrôlée par une deuxième lecture indépendante ; section courte dans `Datation_et_Paleographie_IA` |
 | T-07 | Tester l'existence de Dieu : état des lieux et plan | CLAUDE | NEEDS_REVIEW | 0/2 | Tests déjà menés recensés, chacun avec source ouverte ; calculs de probabilité refaits ; plan avec critères d'arrêt ; contrôle du coffre sans anomalie |
 | T-08 | La « preuve de la Trinité » d'Isabelle (S-149) | CLAUDE | DONE | 1/2 | Condition N3 réfutée dans Lean sur transcription, puis dans Isabelle sur le fichier d'origine ; relecture CODEX |
-| T-09 | Dossier d'arguments pour et contre Dieu | CLAUDE | IN_PROGRESS | 0/2 | Entrées sourcées et validées par `dossier.mjs` ; deux juges à l'aveugle de fournisseurs différents ; bilan publié avec l'accord entre juges et tout ce qui tient |
+| T-09 | Dossier d'arguments pour et contre Dieu | CLAUDE | NEEDS_REVIEW | 0/2 | Entrées sourcées et validées par `dossier.mjs` ; deux juges à l'aveugle de fournisseurs différents ; bilan publié avec l'accord entre juges et tout ce qui tient |
 
 ## Détails
 

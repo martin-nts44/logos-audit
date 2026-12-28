@@ -359,7 +359,7 @@
  {
   "id": "O-017",
   "titre": "« Dieu n'envoie que ce qu'on peut porter » : la répartition des malheurs dit le contraire",
-  "argument": "On dit souvent que Dieu dose les épreuves selon le mérite, le besoin ou la force de chacun. Or le malheur dépend surtout du lieu et de la date de naissance. Environ 15 % des enfants meurent au Niger, contre 0,3 % dans les pays les plus sûrs, soit cinquante fois plus. Les bébés nés au Niger ne sont ni plus coupables ni plus forts. Une telle carte ressemble à une loterie, pas à une attention personnelle.",
+  "argument": "On dit souvent que Dieu dose les épreuves selon le mérite, le besoin ou la force de chacun. Or le malheur dépend surtout du lieu et de la date de naissance. Au Niger, environ 11 % des enfants meurent avant cinq ans, contre 0,24 % au Japon ou en Finlande, soit plus de quarante fois plus. Les bébés nés au Niger ne sont ni plus coupables ni plus forts. Une telle carte ressemble à une loterie, pas à une attention personnelle.",
   "defenseur": "Thème du livre de Job ; version statistique contemporaine, fréquente en ligne",
   "cible": "L'idée que Dieu répartit les épreuves selon le mérite, le besoin ou la force de chacun",
   "natures": [
@@ -374,7 +374,8 @@
   "sources": [
    "S-178",
    "S-177",
-   "S-183"
+   "S-183",
+   "S-386"
   ],
   "lot": "A1",
   "sens": "contre"
@@ -981,7 +982,7 @@
  {
   "id": "O-046",
   "titre": "« Tout ce que vous demanderez, je le ferai » : les prières restent sans effet",
-  "argument": "Jésus promet : « Tout ce que vous demanderez en priant, croyez que vous l’avez reçu, et vous le verrez s’accomplir » (Marc 11.24), et « tout ce que vous demanderez en mon nom, je le ferai » (Jean 14.13). Or des croyants sincères prient pour un enfant malade, et l’enfant meurt. Le plus grand essai recensé sur la prière à distance trouve 52 % de complications chez les malades pour qui l’on priait, contre 51 % chez les autres. Prise au mot, la promesse est fausse.",
+  "argument": "Jésus promet : « Tout ce que vous demanderez en priant, croyez que vous l’avez reçu, et vous le verrez s’accomplir » (Marc 11.24), et « tout ce que vous demanderez en mon nom, je le ferai » (Jean 14.13). Or des croyants sincères prient pour un enfant malade, et l’enfant meurt. Le plus grand essai sur des malades priés pendant leurs soins trouve 52 % de complications avec prière, contre 51 % sans, parmi ceux qui ne savaient pas si l’on priait pour eux. Prise au mot, la promesse est fausse.",
   "defenseur": "Critique courante ; essais cliniques menés de 1988 à 2006",
   "cible": "La promesse biblique d’exaucement, comprise au sens littéral et sans condition",
   "natures": [
@@ -1846,7 +1847,7 @@
  {
   "id": "O-086",
   "titre": "Des milliards d'années et des extinctions massives : un étrange chemin vers nous",
-  "argument": "La vie a plus de 3 milliards d'années, notre espèce quelques centaines de milliers. Presque toutes les espèces apparues ont disparu ; la crise de la fin du Permien, il y a environ 250 millions d'années, en a supprimé environ 96 %. Le paléontologue David Raup note que ces disparitions ne frappent guère les espèces les moins bien adaptées en particulier. Pour un être tout-puissant qui voulait des humains, ce chemin paraît démesuré et gaspilleur.",
+  "argument": "La vie a plus de 3 milliards d'années, notre espèce quelques centaines de milliers. Presque toutes les espèces apparues ont disparu ; la crise de la fin du Permien, il y a environ 250 millions d'années, a supprimé environ 81 % des espèces marines (les 96 % souvent cités sont une estimation ancienne, corrigée en 2016). Le paléontologue David Raup note que ces disparitions ne frappent guère les espèces les moins bien adaptées en particulier. Pour un être tout-puissant qui voulait des humains, ce chemin paraît démesuré et gaspilleur.",
   "defenseur": "David Hull, 1991 ; Philip Kitcher, 2007",
   "cible": "Un Dieu tout-puissant et bon qui aurait voulu l'être humain dès le départ",
   "natures": [
@@ -1859,7 +1860,8 @@
   "verdict_auteur": "ouvert",
   "sources": [
    "S-246",
-   "S-247"
+   "S-247",
+   "S-385"
   ],
   "lot": "A4",
   "sens": "contre"
@@ -2175,7 +2177,7 @@
  {
   "id": "O-101",
   "titre": "600 000 hommes ont quitté l'Égypte : un chiffre impossible",
-  "argument": "La Bible compte environ 600 000 hommes en âge de combattre à la sortie d'Égypte (Exode 12.37), puis 603 550 (Nombres 1.46). Avec les femmes et les enfants, cela fait plus de deux millions de personnes, autant que toute l'Égypte de l'époque. Le texte s'accorde mal avec lui-même : 22 273 fils aînés seulement (Nombres 3.43) pour une telle foule donneraient environ 50 garçons par mère. Et un tel peuple, quarante ans dans le désert, aurait laissé des traces partout.",
+  "argument": "La Bible compte environ 600 000 hommes en âge de combattre à la sortie d'Égypte (Exode 12.37), puis 603 550 (Nombres 1.46). Avec les femmes et les enfants, cela fait plus de deux millions de personnes, une foule démesurée pour l'époque. Le texte s'accorde mal avec lui-même : 22 273 fils aînés seulement (Nombres 3.43) pour 603 550 hommes adultes, soit 27 hommes pour un seul fils aîné. Et un tel peuple, quarante ans dans le désert, aurait laissé des traces partout.",
   "defenseur": "Reimarus (XVIIIe siècle), Colenso (1862), la plupart des historiens aujourd'hui",
   "cible": "La lecture littérale des chiffres de l'Exode et des Nombres",
   "natures": [
@@ -2220,7 +2222,7 @@
  {
   "id": "O-103",
   "titre": "Jéricho et Aï n'étaient plus des villes quand Josué les aurait prises",
-  "argument": "Josué 1 à 12 raconte une conquête rapide de Canaan. À Jéricho, le carbone 14 (une méthode de datation) place la destruction à la fin du XVIIe ou au XVIe siècle av. J.-C., bien avant Josué. À Aï, les fouilles n'ont trouvé aucune occupation à l'époque voulue. Sur 31 villes que Josué dit conquises, une seule, Béthel, correspond aux fouilles.",
+  "argument": "Josué 1 à 12 raconte une conquête rapide de Canaan. À Jéricho, le carbone 14 (une méthode de datation) place la destruction à la fin du XVIIe ou au XVIe siècle av. J.-C., bien avant Josué. À Aï, les fouilles n'ont trouvé aucune occupation à l'époque voulue. Sur 31 villes que Josué dit conquises, une seule, Béthel, correspond aux fouilles selon l'exégète Carol Meyers (2005) ; le cas d'Haçor est discuté.",
   "defenseur": "Kathleen Kenyon pour Jéricho, Joseph Callaway pour Aï, la majorité des archéologues",
   "cible": "Le récit de Josué comme compte rendu exact d'une conquête militaire rapide",
   "natures": [
@@ -2361,7 +2363,7 @@
  {
   "id": "O-109",
   "titre": "Les langues ne viennent pas de la tour de Babel",
-  "argument": "Selon Genèse 11, toute la terre parlait une seule langue jusqu'à ce que Dieu la brouille à Babel. Or l'écriture apparaît en Mésopotamie et en Égypte vers 3400 à 3200 av. J.-C., et note déjà des langues différentes, dont le sumérien, sans parenté connue. C'est environ mille ans avant la date que donnent les généalogies hébraïques. Les langues du monde ne sortent donc pas d'un événement unique à Babel.",
+  "argument": "Selon Genèse 11, toute la terre parlait une seule langue jusqu'à ce que Dieu la brouille à Babel. Or l'écriture apparaît en Mésopotamie et en Égypte vers 3400 à 3200 av. J.-C., et les textes des siècles suivants notent des langues différentes, dont le sumérien, sans parenté connue. Ces débuts se placent environ mille ans avant la date que donnent les généalogies hébraïques. Les langues du monde ne sortent donc pas d'un événement unique à Babel.",
   "defenseur": "Linguistes et historiens de l'écriture ; objection courante en ligne",
   "cible": "La lecture littérale de Genèse 11 comme origine de toutes les langues",
   "natures": [
@@ -2384,7 +2386,7 @@
  {
   "id": "O-110",
   "titre": "Personne n'a vécu 900 ans",
-  "argument": "Adam vit 930 ans et Mathusalem 969 ans, ce que rien ne confirme en biologie. Les chiffres ont l'air construits : dans Genèse 5, les 30 nombres finissent tous par 0, 2, 5, 7 ou 9, ce que le hasard donnerait moins d'une fois sur un million (calcul fait pour ce dossier). Les versions anciennes se contredisent aussi. Dans la Bible grecque, Mathusalem vit encore 14 ans après le déluge, sans avoir été dans l'arche : Augustin discutait déjà cette difficulté au Ve siècle.",
+  "argument": "Adam vit 930 ans et Mathusalem 969 ans, ce que rien ne confirme en biologie. Les chiffres ont l'air construits : les 30 nombres d'Adam à Noé (Genèse 5 et 9) finissent tous par 0, 2, 5, 7 ou 9, ce que le hasard donnerait environ deux fois sur un million, même en tenant compte des additions et du choix de la série après coup (calcul fait pour ce dossier). Les versions anciennes se contredisent aussi. Dans la Bible grecque, Mathusalem vit encore 14 ans après le déluge, sans avoir été dans l'arche : Augustin discutait déjà cette difficulté au Ve siècle.",
   "defenseur": "Critique biblique moderne ; objection courante en ligne",
   "cible": "La lecture littérale des âges de la Genèse",
   "natures": [
@@ -3305,12 +3307,13 @@
    "theologie",
    "philosophie"
   ],
-  "reponse": "L’Église ancienne n’a jamais fixé une seule explication de la manière dont la mort de Jésus sauve. D’autres modèles ne parlent pas de punition : libération du mal, union de Dieu avec les humains, exemple qui transforme. Même dans la version pénale, Jésus est volontaire et, pour les chrétiens, il est Dieu lui-même : le juge prend la peine sur lui au lieu de la rejeter sur un tiers. Le philosophe Mark Murphy ajoute que voir un être aimé souffrir à sa place est déjà une peine pour le coupable.",
+  "reponse": "L’Église ancienne n’a jamais fixé une seule explication de la manière dont la mort de Jésus sauve. D’autres modèles ne parlent pas de punition : libération du mal, union de Dieu avec les humains, exemple qui transforme. Même dans la version pénale, Jésus est volontaire et, pour les chrétiens, il est Dieu lui-même : le juge prend la peine sur lui au lieu de la rejeter sur un tiers. Le philosophe Mark Murphy, qui rejette la version pénale, en propose une autre : voir un être aimé souffrir à cause de soi est déjà une peine pour le coupable, qui est donc bien celui qu'on punit.",
   "replique": "Le consentement ne suffit pas : on peut payer l’amende d’un ami, pas purger sa peine de prison pour meurtre. Les autres modèles évitent l’injustice, mais doivent alors expliquer pourquoi une mort violente était nécessaire. Et la version pénale reste, dans beaucoup d’églises, présentée comme le cœur du message.",
   "changerait": "Un principe de justice largement accepté qui permette de transférer une faute grave, ou l’abandon de la version pénale par ceux qui la défendent.",
   "verdict_auteur": "ouvert",
   "sources": [
-   "S-302"
+   "S-302",
+   "S-387"
   ],
   "lot": "A6",
   "sens": "contre"
@@ -3589,7 +3592,7 @@
  {
   "id": "O-164",
   "titre": "Les croyants ne sont pas meilleurs que les autres",
-  "argument": "Dans 34 pays sondés, 45 % des gens (médiane) disent qu'il faut croire en Dieu pour être moral. Les mesures ne suivent pas. Une synthèse de 237 échantillons (811 663 personnes) trouve un lien de 0,06, sur une échelle qui va jusqu'à 1, entre la religion et les bonnes actions réellement observées. Traduit grossièrement : entre une personne plus religieuse et une moins religieuse prises au hasard, la première fait mieux environ 53 fois sur 100. On peut donc être bon sans croire.",
+  "argument": "Dans 34 pays sondés, 45 % des gens (médiane) disent qu'il faut croire en Dieu pour être moral. Les mesures ne suivent pas. Une synthèse de 237 échantillons (811 663 personnes) trouve un lien de 0,06, sur une échelle qui va jusqu'à 1, entre la religion et les bonnes actions réellement observées. Traduit grossièrement : entre une personne plus religieuse et une moins religieuse prises au hasard, la première fait mieux 52 à 53 fois sur 100, selon la méthode de calcul. On peut donc être bon sans croire.",
   "defenseur": "Argument courant ; données réunies par John Michael Kelly, Stephanie Kramer et Azim Shariff (2024)",
   "cible": "L'idée qu'il faut croire en Dieu pour bien se conduire, pas l'existence de Dieu",
   "natures": [
@@ -3678,7 +3681,7 @@
    "histoire"
   ],
   "reponse": "L'affaire est réelle, la « guerre permanente » ne l'est pas : la grande majorité des spécialistes juge cette thèse superficielle et partisane. Le procès a mêlé science, politique et brouille avec un pape qui avait été son ami. Sa preuve préférée, tirée des marées, était fausse, et ses juges pouvaient trouver sa démonstration incomplète. Des historiens soutiennent même que des idées chrétiennes ont aidé la science moderne à naître. Enfin, l'erreur d'un tribunal d'Église en astronomie ne dit rien sur l'existence de Dieu.",
-  "replique": "Même devant une preuve incomplète, on n'a pas répondu à Galilée par des arguments, mais par un procès. Le tribunal a déclaré hérétique une idée vraie, au nom de la Bible : il s'est donc trompé dans le domaine où il disait avoir autorité. Dawes, qui a réexaminé les documents du procès, soutient qu'il s'agissait bien d'un conflit entre religion et science.",
+  "replique": "Même devant une preuve incomplète, on n'a pas répondu à Galilée par des arguments, mais par un procès. Le tribunal l'a condamné comme « véhémentement suspect d'hérésie » pour une idée vraie, au nom de la Bible : il s'est donc trompé dans le domaine où il disait avoir autorité. Dawes, qui a réexaminé les documents du procès, soutient qu'il s'agissait bien d'un conflit entre religion et science.",
   "changerait": "Une étude large montrant que les Églises ont freiné la science la plupart du temps renforcerait l'objection. Montrer que la Bible n'a joué aucun rôle dans la condamnation l'affaiblirait.",
   "verdict_auteur": "affaibli",
   "sources": [
@@ -4651,7 +4654,7 @@
  {
   "id": "P-039",
   "titre": "Huit prophéties accomplies : une chance sur 10^17",
-  "argument": "Peter Stoner a pris huit prophéties, comme la naissance à Bethléem, l’entrée sur un âne, les trente pièces d’argent et la crucifixion. Il a demandé à des classes d’étudiants quelle part des hommes a rempli chacune. En multipliant les réponses, il trouve une chance sur 10^17 qu’un homme les ait toutes accomplies par hasard. C’est comme trouver une pièce marquée dans un Texas couvert de pièces sur soixante centimètres.",
+  "argument": "Peter Stoner a pris huit prophéties, comme la naissance à Bethléem, l’entrée sur un âne, les trente pièces d’argent et la crucifixion. Il a demandé à des classes d’étudiants quelle part des hommes a rempli chacune. En multipliant les réponses, il obtient une chance sur 10^28 par homme, puis une sur 10^17 qu’au moins un homme ayant vécu les ait toutes accomplies par hasard. C’est comme trouver une pièce marquée dans un Texas couvert de pièces sur soixante centimètres.",
   "defenseur": "Peter Stoner, Science Speaks (milieu du XXe siècle), repris dans d’innombrables sermons",
   "cible": "Dieu chrétien, par le calcul des prophéties",
   "natures": [
