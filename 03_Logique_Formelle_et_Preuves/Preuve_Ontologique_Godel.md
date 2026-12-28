@@ -115,3 +115,5 @@ Corrections sourcées des sections 1 à 5, dont le texte est conservé tel quel.
 Réserve : pour la seconde correction de Benzmüller et Scott, une étape (Th4) est posée comme axiome dans le document Isabelle, faute de reconstruction par les outils de confiance (S-032, §4.3 ; S-033, note 30).
 
 **6.6 Existence et prédicat** (§3). L'existence nécessaire n'est pas ici une propriété « de premier ordre standard » : sa définition quantifie sur des propriétés. L'objection philosophique demeure `[DÉBATTU]` (S-029).
+
+**6.7 Variante d'Anderson, état au 2026-12-28.** `[PROUVÉ]` Formalisée en Lean (`Anderson.lean`) : existence nécessaire, modèle à deux mondes sans effondrement, retour de l'effondrement si l'on rajoute $\neg P(\varphi) \rightarrow P(\neg \varphi)$. Retirer ce seul axiome à la version de Scott ne supprime ni le théorème ni l'effondrement quand toutes les propriétés sont admises ; les deux peuvent tomber dans un domaine de propriétés restreint. Détails et désaccord avec S-030 : [[Lean4_Squelette]].

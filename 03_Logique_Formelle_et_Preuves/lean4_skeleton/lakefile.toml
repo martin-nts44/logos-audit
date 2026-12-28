@@ -1,5 +1,8 @@
 name = "ontologique"
-defaultTargets = ["Ontologique"]
+defaultTargets = ["Ontologique", "Anderson"]
 
 [[lean_lib]]
 name = "Ontologique"
+
+[[lean_lib]]
+name = "Anderson"
