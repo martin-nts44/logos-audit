@@ -49,6 +49,26 @@ Trois mesures différentes, à ne pas confondre :
 11. `[PROBABILISTE]` Les plages C14 qui servent d'étalon ont en moyenne 135 ans de large, pics mineurs compris. Le modèle a ensuite été appliqué à 135 manuscrits, évalués après coup par les auteurs ; 42 prédictions (31 %) couvrent plus de 110 ans (S-050, annexe S7). L'article les dit « non datés », mais au moins cinq d'entre eux (4Q27, 4Q161, 4Q267, 4Q375, 11Q5) figurent aussi dans les données datées au C14 (annexe S9). Ce ne sont donc pas 135 manuscrits inconnus du modèle.
 12. `[DÉBATTU]` Selon les auteurs, beaucoup de rouleaux seraient plus anciens qu'on ne le pensait. Sur 26 échantillons, 9 ont une plage C14 sans recouvrement avec les estimations paléographiques antérieures, toujours dans le sens plus ancien (S-050, annexe S4).
 
+### Le 79 % face au hasard
+
+Question : quelle part de prédictions « réalistes » obtiendrait-on en redistribuant au hasard les plages d'Enoch entre les 135 manuscrits ? Protocole fixé avant le calcul ([[TASK_QUEUE]], T-06), données de S-050 (annexe S7), script `_agents/scripts/enoch_permutation.mjs`, 10 000 tirages.
+
+- `[PROUVÉ]` Le verdict des experts coïncide avec une règle simple : les deux plages se touchent, ou non. Elle redonne leurs 131 verdicts tranchés, sans écart. Sur les 4 cas où ils se sont abstenus, comptés « non réalistes » dans le 79 %, elle dit oui pour 4Q379 et 4Q398, non pour 4Q73 et 4Q522. D'où 109 sur 135 (80,7 %) au lieu de 107 (79 %).
+
+| Mesure | Observé | Hasard | Écart (points) |
+| :--- | ---: | ---: | ---: |
+| **Recouvrement même minime (mesure principale)** | 80,7 % | 57,8 % | 22,9 |
+| Même règle, 93 plages prédites de 110 ans au plus | 75,3 % | 48,1 % | 27,2 |
+| Centre de la prédiction dans la plage des experts | 36,3 % | 23,8 % | 12,5 |
+| Intersection / union des plages, en moyenne | 24,5 % | 17,9 % | 6,6 |
+| Recouvrement, hasard limité à deux groupes (ancien, récent) | 80,7 % | 73,2 % | 7,5 |
+
+- `[PROBABILISTE]` Lecture fixée d'avance, sur la mesure principale : le lien entre prédictions et paléographie dépasse le hasard (p = 0,0001, minimum possible avec 10 000 tirages ; aucun tirage au-dessus de 71,1 %) et le 79 % porte une information nette (20 points ou plus). L'écart vaut 54,3 % du maximum possible. Le résultat tient sans les 4 abstentions et sans les 5 manuscrits aussi datés au C14.
+- `[PROBABILISTE]` Le critère reste indulgent : le hasard seul donne déjà 57,8 %. Une même plage de 90 ans donnée à tous (100 à 10 av. J.-C.) obtient aussi 109 sur 135 ; elle est choisie après coup, donc avantagée. Test exploratoire : à l'intérieur des groupes ancien et récent, l'écart tombe à 7,5 points (p = 0,0008) : une grande part du signal consiste à séparer ces deux groupes.
+- `[PROUVÉ]` L'article publie un test binomial, p = 4,44 × 10⁻¹² (S-050). Cette valeur se retrouve avec un taux de hasard de 50 % (test bilatéral), et non avec les 20 cases de 25 ans qu'il évoque. Ce n'est pas le hasard mesuré ici.
+- **Limites.** Ce test ne dit rien de l'exactitude des dates. Les paléographes sont coauteurs et connaissaient les prédictions ; ils disent aussi avoir tenu compte des résultats C14 (S-050, annexe S7). L'accord peut refléter en partie cette dépendance.
+- **Écarts dans la source.** Le tableau des largeurs (S10) diffère du tableau S11 pour au moins 6 manuscrits, et la largeur moyenne publiée, 98,76 ans, ne se retrouve ni dans l'un ni dans l'autre (98,07 et 98,55). Sans effet sur les 107, 42 et 68 publiés, qui se retrouvent.
+
 ## Marge d'erreur et biais
 
 - **Circularité.** `[PROUVÉ]` Les auteurs d'Enoch ont évité d'entraîner le modèle sur des dates paléographiques, ce qui est un vrai progrès. Mais, quand le C14 laissait deux plages, la paléographie a servi à choisir (S-050).

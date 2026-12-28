@@ -1,0 +1,150 @@
+# Tableau S11 (135 manuscrits) et tableau S13 (25 images de mauvaise qualité), annexe S7 de S-050
+# Source : Popović et al. 2025, PLOS ONE, doi 10.1371/journal.pone.0323185, annexe S7 datée du 9 avril 2025, pages 9 à 13
+# URL : https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0323185.s007
+# Licence : l'article porte "Creative Commons Attribution License" (libre réutilisation avec mention des auteurs et de la source). L'annexe ne porte pas de mention propre.
+# Extraction : 2026-12-28, agent CLAUDE. Texte lu dans l'ordre du flux PDF (pdftotext -raw), comparé ligne à ligne aux ordonnées du flux de contenu (135 lignes identiques), puis pages 10 et 11 relues à l'image.
+# Appariement contrôlé : 4Q379 = commentaire 2, 4Q398 = commentaire 3, 4Q522 = commentaire 4, 4Q319 = plage -70 à -60 (note 1 du tableau).
+# Années : négatif = avant notre ère. est_* = plage lue sur les graphiques d'Enoch ; pal_* = estimation des paléographes. Valeurs telles que publiées.
+# mauvaise_image : 1 si l'image du manuscrit figure au tableau S13.
+# Anomalies (rien n'est corrigé) :
+#  - 5-6Hev45 : plage paléographique réduite à une seule année, 134 à 134.
+#  - 4Q91 : borne paléographique 1, alors que les autres plages 1-50 sont notées -1 à 50.
+#  - 4Q319 : plage choisie par les auteurs hors de la zone 200-100 av. J.-C., pourtant jugée probable par leur propre note.
+#  - Les largeurs de S11 ne redonnent pas exactement le tableau S10 (au moins 6 manuscrits diffèrent) ; détail dans la sortie de enoch_permutation.mjs.
+#  - 4Q394 et 4Q319 (100 ans), 4Q109 (100 ans) : plages paléographiques plus larges que les 50 ans habituels, comme l'annexe l'admet.
+ms	est_min	est_max	verdict	pal_min	pal_max	mauvaise_image
+1QapGen	-50	-1	realistic	-50	-1	0
+1QHa	-140	-1	realistic	-50	-1	0
+1QIsaa	-200	-100	realistic	-175	-125	0
+1QpHab	-40	10	realistic	-25	25	0
+1QS	-190	-100	realistic	-150	-100	0
+2Q3	-40	130	realistic	-50	-1	0
+2Q14	-310	-100	too old	-75	-25	1
+2Q24	-40	10	realistic	-50	-1	0
+3Q6	-10	120	realistic	-25	25	0
+4Q13	-40	20	realistic	-50	-1	0
+4Q27	-30	20	realistic	-75	-25	0
+4Q28	30	120	too young	-200	-150	0
+4Q38	-30	10	realistic	-50	-1	0
+4Q38a	-190	-60	too old	-50	-1	0
+4Q53	-40	10	too young	-150	-100	1
+4Q57	-80	120	realistic	-1	50	0
+4Q58	30	120	realistic	-1	50	0
+4Q73	-40	10	see comment 1	-100	-50	0
+4Q76	-190	-150	realistic	-175	-125	0
+4Q83	-210	-150	realistic	-175	-125	0
+4Q84	-200	-50	realistic	-50	-1	0
+4Q85	-140	70	realistic	25	75	0
+4Q86	30	120	too young	-75	-25	1
+4Q87	-40	90	realistic	-25	25	0
+4Q88	-190	20	realistic	-100	-50	1
+4Q89	-50	120	realistic	25	75	0
+4Q90	-30	-10	realistic	-75	-25	0
+4Q91	-40	10	realistic	1	50	0
+4Q92	-190	-100	realistic	-100	-50	0
+4Q93	-50	30	realistic	-75	-25	0
+4Q94	-30	20	realistic	-50	-1	0
+4Q95	-30	90	realistic	-50	-1	0
+4Q96	-30	10	realistic	-50	-1	0
+4Q97	-50	10	realistic	-50	-1	0
+4Q98	-190	-150	too old	-50	-1	1
+4Q98a	-40	-10	realistic	-75	-25	0
+4Q98b	-10	120	realistic	25	75	1
+4Q98c	10	120	realistic	25	75	1
+4Q98f	-30	60	too young	-100	-50	1
+4Q98g	-200	-150	realistic	-175	-125	1
+4Q109	-300	-240	realistic	-250	-150	0
+4Q160	-200	-110	realistic	-175	-125	0
+4Q161	-40	80	realistic	-50	-1	0
+4Q163	-190	-1	realistic	-125	-75	0
+4Q166	-40	70	realistic	-50	-1	0
+4Q167	-50	120	realistic	-50	-1	0
+4Q171	-50	70	realistic	-50	-1	0
+4Q175	-150	-1	realistic	-150	-100	0
+4Q184	-40	80	realistic	-50	-1	0
+4Q185	-190	-80	realistic	-100	-50	0
+4Q196	-190	-110	too old	-100	-50	1
+4Q203	-170	-60	too old	-50	-1	0
+4Q212	-100	30	realistic	-75	-25	0
+4Q215	-30	70	realistic	-50	-1	0
+4Q215a	-30	20	realistic	-50	-1	0
+4Q216	-190	-110	too old	-75	-25	0
+4Q227	-40	30	realistic	-50	-1	0
+4Q252	-40	20	realistic	-50	-1	0
+4Q256	-40	10	realistic	-75	-25	0
+4Q258	-50	20	realistic	-50	-1	0
+4Q266	-190	-100	realistic	-100	-50	0
+4Q267	-170	20	realistic	-50	-1	0
+4Q271	-40	20	realistic	-75	-25	0
+4Q272	-50	10	realistic	-75	-25	0
+4Q274	-170	-40	realistic	-75	-25	0
+4Q276	-30	60	realistic	-75	-25	0
+4Q277	-30	110	realistic	-75	-25	0
+4Q284a	-160	80	realistic	-50	-1	1
+4Q301	-40	-1	realistic	-75	-25	0
+4Q303	-30	110	realistic	-50	-1	0
+4Q319	-70	-60	realistic	-125	-25	0
+4Q325	-40	40	realistic	-50	-1	0
+4Q373	-300	-240	too old	-100	-50	1
+4Q375	-30	20	realistic	-50	-1	0
+4Q379	-190	-100	see comment 2	-125	-75	1
+4Q390	-30	70	realistic	-75	-25	0
+4Q391	-200	-110	realistic	-125	-75	0
+4Q394	-200	-110	too old	-100	-1	0
+4Q397	-40	60	realistic	-50	-1	0
+4Q398	-30	10	see comment 3	-75	-25	1
+4Q409	-30	20	realistic	-50	-1	0
+4Q410	-40	80	realistic	-50	-1	0
+4Q422	-190	-110	realistic	-150	-100	0
+4Q426	-190	-50	realistic	-100	-50	0
+4Q431	-30	120	realistic	-50	-1	0
+4Q432	-160	120	realistic	-50	-1	1
+4Q434	-30	20	realistic	-75	-25	0
+4Q436	-30	20	realistic	-50	-1	0
+4Q437	-40	20	realistic	-50	-1	0
+4Q439	-40	70	realistic	-25	25	0
+4Q442	-10	120	realistic	-50	-1	0
+4Q448	-30	10	too young	-100	-50	1
+4Q457	-40	-10	too young	-150	-100	1
+4Q471a	-160	20	realistic	-50	-1	0
+4Q473	-30	20	realistic	-50	-1	0
+4Q474	-30	20	realistic	-50	-1	0
+4Q475	-30	120	realistic	-50	-1	0
+4Q476	-30	120	realistic	-50	-1	0
+4Q492	30	120	too young	-75	-25	1
+4Q493	-40	70	realistic	-75	-25	0
+4Q494	-30	20	realistic	-50	-1	0
+4Q501	-30	20	realistic	-75	-25	0
+4Q508	-190	-110	too old	-50	-1	1
+4Q511	-30	80	realistic	-50	-1	0
+4Q522	-200	-110	see comment 4	-100	-50	0
+4Q525	-50	10	realistic	-50	-1	0
+4Q530	-30	10	too young	-125	-75	1
+4Q531	-30	20	realistic	-50	-1	0
+4Q540	-40	30	too young	-150	-100	1
+4Q542	-50	20	too young	-125	-75	0
+4Q544	-200	-110	realistic	-150	-100	0
+4Q545	-200	-100	realistic	-125	-75	0
+4Q547	-200	-120	realistic	-125	-75	0
+4Q554	-200	-50	realistic	-75	-25	0
+4Q557	-200	-120	realistic	-150	-100	0
+4Q577	-50	10	too young	-125	-75	1
+5-6Hev1b	-40	120	realistic	50	100	0
+5-6Hev45	-40	120	too old	134	134	0
+5Q5	-200	-150	too old	-25	25	1
+6Q18	-160	120	realistic	-50	-1	1
+11Q5	10	120	realistic	25	75	0
+11Q6	30	120	realistic	-1	50	0
+11Q7	30	120	realistic	-1	50	0
+11Q8	-30	20	too old	25	75	0
+11Q13	-80	20	realistic	-50	-1	0
+11Q14	-40	120	realistic	-1	50	0
+11Q18	-40	120	realistic	-50	-1	0
+11Q19	-40	-1	realistic	-25	25	0
+11Q20	-90	120	realistic	-25	25	0
+Mas1e	-50	30	realistic	-1	50	0
+Mas1f	-200	-100	too old	25	75	1
+MasJosh	-30	20	realistic	-50	-1	0
+Mur88	-50	120	realistic	25	75	0
+Nash	-200	-110	realistic	-175	-125	0
+Sdeir1	-40	120	realistic	75	125	0
