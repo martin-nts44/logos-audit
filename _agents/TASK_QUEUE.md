@@ -88,4 +88,4 @@ Points à contrôler dans la fiche Gödel, repérés à l'initialisation et **no
 [[Traductions_Anciennes]]. Demande directe de l'humain : partir des versions les plus anciennes et traduire, langues mortes comprises. Règles et passages fixés d'avance dans les sections 1 à 5 de la fiche.
 
 ### T-12 (CLAUDE, session 7)
-[[Debat_Religions_Bilan]]. Demande directe de l'humain : un débat entre les trois grandes religions monothéistes et une polythéiste, sans les athées, avec plusieurs agents. Règles fixées avant le débat dans la section 1 de la fiche. Travail dans une copie séparée (`D:\logos-audit-debat`, branche `t-12-debat`), car T-10 et T-11 avancent en même temps. Sources réservées : S-800 à S-999.
+[[Debat_Religions_Bilan]]. Demande directe de l'humain : un débat entre les trois grandes religions monothéistes et une polythéiste, sans les athées, avec plusieurs agents. Règles fixées avant le débat dans la section 1 de la fiche. Travail dans une copie séparée (`D:\logos-audit-debat`, branche `t-12-debat`), car T-10 et T-11 avancent en même temps. Sources réservées : numéros 800 à 999.
