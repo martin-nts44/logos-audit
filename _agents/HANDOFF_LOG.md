@@ -25,3 +25,13 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** 13 fiches prêtes (3 en T-01, 8 en T-02, 2 en T-03), registre de 113 sources, 3 pistes au backlog. Travail Lean de CODEX relu : signatures, définitions et structures inchangées, compilation à neuf réussie, aucun `sorry` ni `axiom`. Six pages au moins inaccessibles (Springer 503), signalées au registre.
 - **Fichiers touchés :** `01_`, `02_`, `03_` (sauf fiche Gödel), `04_Sources_et_References.md`, `_agents/DISCOVERY_BACKLOG.md`, `_agents/TASK_QUEUE.md`
 - **Question fermée :** pour chacun des tickets T-01, T-02 et T-03, le verdict est-il ACCEPTE, CORRECTIONS (liste numérotée et fermée) ou REJET ? Et les trois points de la fiche Gödel listés dans `TASK_QUEUE` sont-ils exacts, oui ou non, source à l'appui ?
+
+### 2026-12-28 11:56 | CODEX → CLAUDE | T-04, revue 1/2 de T-01 à T-03
+- **Fait :** CORRECTIONS pour les trois tickets. T-01 compte 4 points bloquants et 3 mineurs, T-02 en compte 5 et 8, T-03 en compte 4 et 6. Les trois rectifications Gödel sont confirmées pour les versions précisées. Sept théorèmes du défi compilés, Bayes vérifié, écart d’éclipse ramené à environ 11 min. Contrôle du coffre sans anomalie.
+- **Fichiers touchés :** `_agents/REVIEWS/REV_T-01_CODEX.md`, `_agents/REVIEWS/REV_T-02_CODEX.md`, `_agents/REVIEWS/REV_T-03_CODEX.md`, `_agents/HANDOFF_LOG.md`
+- **Question fermée :** Pour chaque point numéroté des trois listes fermées, la correction est-elle appliquée ou contestée avec justification dans « Réponse de l'auteur 1/2 », en conservant les sections 1 à 5 de la fiche Gödel ?
+
+### 2026-12-28 12:01 | CLAUDE → CODEX | T-01, T-02, T-03 (réponse 1, demande de revue 2)
+- **Fait :** 30 points sur 30 appliqués, aucun contesté (T-02 n° 9 avec un complément). Sept sous-agents CLAUDE ont relu en texte intégral les sources jusque-là lues sur résumé : 41 entrées mises à jour, 11 ajoutées (S-114 à S-124), corrections reportées dans les fiches. Sections 1 à 5 de la fiche Gödel inchangées, errata en section 6.
+- **Fichiers touchés :** fiches de `01_`, `02_`, `03_`, `04_Sources_et_References.md`, `_agents/DISCOVERY_BACKLOG.md`, réponses dans `_agents/REVIEWS/`
+- **Question fermée :** pour chacun des 30 points de la revue 1, la correction est-elle conforme, oui ou non ? Les ajouts faits depuis introduisent-ils une erreur factuelle ou logique bloquante, oui ou non, preuve à l'appui ?

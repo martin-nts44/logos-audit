@@ -13,7 +13,7 @@ tags: [recherche, critique-textuelle, interpolation, stylometrie, taux-de-base, 
 
 **Question directrice :** Peut-on détecter statistiquement un passage ajouté, et avec quel taux de faux positifs sur des cas connus ?
 
-**Réponse courte :** en partie, quand les blocs sont longs et les auteurs bien distincts. Pour un ajout de quelques lignes dans un texte antique, nous n'avons trouvé aucune méthode validée, ni aucun taux de faux positifs mesuré. Les ajouts solidement établis dans le Nouveau Testament l'ont été surtout grâce aux manuscrits. Un signal de style isolé désigne un passage à examiner, pas un faux.
+**Réponse courte :** en partie, quand les blocs sont longs et les auteurs bien distincts. Pour un ajout de quelques lignes dans un texte antique, nous n'avons trouvé aucune méthode validée, ni aucun taux de faux positifs relu par des pairs. Un dépôt récent mesure des taux d'erreur sur 89 mots, mais seulement pour distinguer Josèphe d'Eusèbe (S-116). Les ajouts solidement établis dans le Nouveau Testament l'ont été surtout grâce aux manuscrits. Un signal de style isolé désigne un passage à examiner, pas un faux.
 
 ## Méthode
 
@@ -23,7 +23,7 @@ tags: [recherche, critique-textuelle, interpolation, stylometrie, taux-de-base, 
 - **Externe : témoins manuscrits** qui omettent le passage, le déplacent ou le marquent d'un signe.
 - **Externe : citations anciennes** qui l'ignorent ou le connaissent. Voir [[Reseaux_Citations_Patristiques]].
 
-Les deux familles sont en principe indépendantes. C'est leur accord qui a du poids.
+L'accord entre les deux familles a du poids à une condition : que l'erreur de l'une ne rende pas l'erreur de l'autre plus probable, que le passage soit authentique ou ajouté. Ce n'est pas acquis. On teste souvent le style d'un passage parce que les manuscrits l'ont déjà rendu suspect.
 
 ## Ce que l'IA mesure réellement
 
@@ -51,34 +51,37 @@ Elle mesure une **rupture locale** de style. Un changement d'auteur en produit p
 | Femme adultère (Jean 7.53-8.11) | Absente de P66, P75, Sinaïticus, Vaticanus ; placée à cinq autres endroits au moins selon les témoins |
 | Comma johannique (1 Jean 5.7-8) | Seulement dix manuscrits grecs tardifs, dont une partie en marge ; aucun témoin grec sûr dans le texte avant le XIVe siècle |
 
-- `[PROUVÉ]` (fait matériel) Ces absences et ces déplacements s'observent dans les témoins, sans statistique (S-078).
+- `[PROUVÉ]` (ce que dit la note) Ces absences et ces déplacements sont rapportés par les notes de la NET Bible (S-078). Nous n'avons collationné ni les manuscrits ni une édition critique.
 - `[PROBABILISTE]` La conclusion « ajout postérieur » reste une inférence. Elle est très forte pour le comma. Elle est largement admise pour les deux autres, avec une minorité opposée (Lunn pour Marc, Robinson pour Jean, cités en S-078).
 - `[PROBABILISTE]` La note juge aussi le style non marcien et non johannique, mais elle donne le dernier mot aux témoins externes pour Jean (S-078). C'est un jugement de philologue, sans taux d'erreur.
 - Ces cas peuvent servir à tester un détecteur. Réserve : ils sont célèbres, et un modèle de langage a probablement lu les commentaires. Voir [[Limites_de_l_IA]].
 
 ### Cas débattu : 1 Corinthiens 14.34-35
 
-- `[PROUVÉ]` (fait matériel) Aucun manuscrit connu n'omet ces versets. Des témoins « occidentaux » (D, F, G) les placent après le verset 40 (S-078).
-- `[DÉBATTU]` Payne y voit un ajout : ce déplacement et un signe marginal du Vaticanus l'indiqueraient (S-079). Fellows et Krans répondent que ce signe est une simple marque de paragraphe (S-079).
+- `[PROBABILISTE]` Selon la NET Bible, aucun manuscrit connu n'omet ces versets, et des témoins « occidentaux » (D, F, G) les placent après le verset 40 (S-078).
+- `[DÉBATTU]` Payne y voit un ajout : ce déplacement et un signe marginal du Vaticanus l'indiqueraient (S-079). Fellows et Krans répondent que ce signe est une simple marque de paragraphe (S-079). Fellows ne se prononce pas ici sur l'origine des versets : il conteste le signe, pas l'hypothèse d'un ajout.
 - `[DÉBATTU]` Les notes de la NET Bible défendent l'authenticité et supposent, « par conjecture », une addition marginale de Paul lui-même (S-078).
 - `[PROBABILISTE]` Un test par retrait ne soutient pas l'interpolation (S-073). Sa portée est faible : il retire ensemble 11.2-16 et 14.34-35, compte un seul trait (les exhortations) et n'utilise que 10 retraits au hasard.
 - `[PROUVÉ]` (comptage) Les deux versets font 36 mots dans l'édition SBLGNT (S-066). C'est bien moins que la plus petite fenêtre de PAN 2011.
 
 ### Testimonium Flavianum
 
-- `[PROUVÉ]` (comptage) Le passage compte environ 90 mots (S-040), moins qu'une unité du test grec ci-dessus.
-- `[DÉBATTU]` La stylométrie y est invoquée en faveur de l'authenticité (S-041). En sens inverse, Hansen juge que l'essentiel du vocabulaire ne serait pas problématique pour un scribe chrétien (S-042). Une ressemblance avec Luc 24 est aussi relevée (S-045).
+- Le passage compte 90 mots selon Schmidt (S-041, comptage non refait ici), moins qu'une unité du test grec ci-dessus.
+- `[DÉBATTU]` Schmidt compare la fréquence des mots du passage à celle de Josèphe et la trouve normale (S-041). Dans le chapitre lu, il ne donne pas de taux d'erreur et n'applique pas ce calcul à un autre auteur. S. Mason, pourtant favorable, rappelle que la stylométrie demande en général un échantillon plus long (S-114).
+- `[PROBABILISTE]` Un test déposé par A. Adair, sans relecture par les pairs constatée, sépare Josèphe d'Eusèbe avec 97 % de sensibilité et 97 % de spécificité sur des passages réservés. Il fait pencher le passage vers Eusèbe avec des groupes de lettres (1 063 contre 1). Le résultat dépend des traits choisis : une variante fondée sur les mots, à 61 mots, penche vers Josèphe (13 contre 1). Et un tel score « n'est pas propre à Eusèbe » (S-116). C'est un cas typique d'ensemble fermé à deux candidats.
+- `[DÉBATTU]` Hansen, en réponse à Bermejo-Rubio, juge que l'essentiel du vocabulaire ne serait pas problématique pour un scribe chrétien (S-042). Une ressemblance avec Luc 24 est aussi relevée (S-045).
 - Une retouche de quelques mots dans une notice authentique est le cas le plus difficile : le reste du passage masque l'écart. Origène fournit un argument externe (S-046). Voir [[Conjectures_et_Hypotheses]].
 
 ## Marge d'erreur et biais
 
 ### Le problème du taux de base
 
-Les interpolations sont rares par rapport au nombre de passages examinés. Même un bon détecteur produit alors surtout de fausses alertes.
+Si les interpolations sont rares parmi les passages examinés, ce qui est ici une hypothèse et non une mesure, un détecteur imparfait peut produire surtout de fausses alertes. Tout dépend de son taux de faux positifs.
 
 **Illustration (chiffres inventés pour l'exemple, non mesurés).** Un corpus de 100 passages contient 2 ajouts. Le détecteur trouve 80 % des ajouts et se trompe sur 5 % des passages authentiques.
 - Vraies alertes : 2 × 0,80 = 1,6. Fausses alertes : 98 × 0,05 = 4,9. Probabilité qu'un passage signalé soit un ajout : 1,6 / (1,6 + 4,9) ≈ **25 %**.
-- Si un indice manuscrit indépendant portait au départ cette probabilité à 50 %, le même signal donnerait 0,80 / (0,80 + 0,05) ≈ **94 %**.
+- Si un indice manuscrit indépendant portait au départ cette probabilité à 50 %, le même signal donnerait 0,80 / (0,80 + 0,05) ≈ **94 %**. Ce calcul suppose que les taux de 80 % et de 5 % restent les mêmes sur les passages ainsi présélectionnés.
+- Avec ces deux taux, les fausses alertes ne sont majoritaires que si moins de 5,9 % des passages sont des ajouts.
 
 Le même score vaut donc peu seul, et beaucoup s'il confirme un indice externe. Le résultat dépend du taux de base, que personne ne connaît pour les lettres de Paul ou pour Josèphe.
 
@@ -94,11 +97,11 @@ Le même score vaut donc peu seul, et beaucoup s'il confirme un indice externe. 
 - « Présent dans tous les manuscrits » n'exclut pas un ajout antérieur à nos copies. Mais cette hypothèse exige un argument propre, sinon elle devient irréfutable.
 - Un ajout n'est pas forcément une fraude (une note marginale peut entrer dans le texte), ni forcément faux dans son contenu.
 
-**Ce qui n'est pas validé :** à notre connaissance, aucun détecteur n'a été évalué en aveugle sur les ajouts établis du Nouveau Testament, avec un taux de faux positifs publié. Notre recherche n'était pas exhaustive.
+**Ce qui n'est pas validé :** à notre connaissance, aucun détecteur n'a été évalué en aveugle sur les ajouts établis du Nouveau Testament, avec un taux de faux positifs publié. Le test S-116 porte sur Josèphe et n'a été ni relancé ni relu ici. Notre recherche n'était pas exhaustive.
 
 ## Sources
 
-S-040 à S-042, S-045, S-046, S-066, S-073 à S-079 : voir [[04_Sources_et_References]]. S-041 et S-042 ne sont contrôlées que sur leur résumé, ainsi que les réponses de Fellows et de Krans (S-079). S-078 est une note de traduction qui prend parti, pas une édition critique.
+S-041, S-042, S-045, S-046, S-066, S-073 à S-079, S-114, S-116 : voir [[04_Sources_et_References]]. S-042 n'est contrôlée que sur son résumé, ainsi que la réponse de Krans (S-079) ; celle de Fellows a été lue en entier. S-078 est une note de traduction qui prend parti, pas une édition critique.
 
 ## Liens du coffre
 - [[00_INDEX]]

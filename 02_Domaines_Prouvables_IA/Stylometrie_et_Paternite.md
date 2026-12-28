@@ -20,7 +20,7 @@ tags: [recherche, stylometrie, paternite, paul, delta, pan]
 - **Mots fréquents.** `[PROBABILISTE]` Les mots outils (articles, prépositions, conjonctions) ont un taux assez stable ; les mots porteurs de sens suivent le sujet traité (S-006).
 - **Delta de Burrows.** On compare les fréquences des mots les plus courants, puis on attribue le texte à l'auteur le plus proche. C'est la méthode classique testée par Eder (S-065).
 - **Vérification d'auteur.** On ne demande plus « lequel ? » mais « ces deux textes ont-ils le même auteur ? ». Le système rend un score entre 0 et 1, et peut s'abstenir (S-067).
-- **Ensemble fermé ou ouvert.** Dans un ensemble fermé, le vrai auteur est supposé figurer dans la liste : la méthode désigne toujours quelqu'un, même à tort. Dans un ensemble ouvert, il peut en être absent. Une lettre antique anonyme relève presque toujours du second cas.
+- **Ensemble fermé ou ouvert, deux sens à ne pas confondre.** *Pour une attribution parmi des candidats*, « fermé » suppose que le vrai auteur est dans la liste ; un classifieur sans option de rejet désigne alors quelqu'un, même à tort. « Ouvert » admet qu'il en soit absent, cas habituel d'une lettre antique anonyme. *Dans la campagne PAN 2021*, « ouvert » veut dire que les auteurs et les univers de fiction des paires de test n'ont pas été vus à l'entraînement (S-067).
 
 ## Ce que l'IA mesure réellement
 
@@ -36,7 +36,7 @@ Un score mesure une proximité de style **relative** aux textes choisis pour la 
 
 ### Les campagnes PAN
 
-- `[PROBABILISTE]` PAN 2021, ensemble ouvert : le meilleur système atteint une aire sous la courbe (AUC) de 0,987 et un score c@1 de 0,950 sur 19 999 paires (S-067). Le c@1 est une exactitude qui tient compte des abstentions. L'ensemble ouvert ne s'est pas révélé plus difficile que le fermé, pour ce type de textes et avec cet entraînement massif.
+- `[PROBABILISTE]` PAN 2021, ensemble ouvert (au sens de PAN) : le meilleur système atteint une aire sous la courbe (AUC) de 0,987 et un score c@1 de 0,950 sur 19 999 paires (S-067). Le c@1 est une exactitude qui tient compte des abstentions. L'ensemble ouvert ne s'est pas révélé plus difficile que le fermé, pour ce type de textes et avec cet entraînement massif.
 - `[PROUVÉ]` (description) Population : *fanfiction* en anglais, avec jusqu'à 276 000 paires d'entraînement (S-067).
 - `[DÉBATTU]` Les organisateurs se demandent si la tâche n'était pas « trop facile » et ne garantissent pas le transfert à d'autres langues ou genres (S-067). **Rien ici ne valide ces systèmes pour le grec antique.**
 
@@ -44,9 +44,9 @@ Un score mesure une proximité de style **relative** aux textes choisis pour la 
 
 | Étude | Méthode | Résultat | Sens |
 | :--- | :--- | :--- | :--- |
-| Kenny 1986, cité par Mealand (S-071) | Statistiques de style (détail non contrôlé) | « Aucune raison de rejeter » l'hypothèse de 12 lettres d'un seul auteur « exceptionnellement polyvalent » | Compatible avec l'unité |
-| Van Nes 2017 (S-069) | Régression linéaire sur 5 particularités | Une seule diffère significativement, dans 1 et 2 Timothée | Contre l'argument linguistique d'inauthenticité |
-| Savoy 2019 (S-068) | Delta, distance de Labbé, imposteurs | Romains, Galates, 1-2 Corinthiens ensemble ; Colossiens-Éphésiens et les Pastorales à part, d'auteurs qui semblent ne pas être Paul | Contre l'unité |
+| Kenny 1986, cité par Mealand (S-071) | 99 traits de langue, dont 95 analysés (d'après van Nes, S-069) | « Aucune raison de rejeter » l'hypothèse de 12 lettres (toutes sauf Tite) d'un seul auteur « exceptionnellement polyvalent » | Compatible avec l'unité |
+| Van Nes 2017 (S-069) | Régression linéaire sur 5 particularités | Une seule diffère significativement dans 1 et 2 Timothée ; Éphésiens a aussi peu d'ellipses. L'auteur précise que cette méthode ne peut pas départager des auteurs | Contre l'argument linguistique d'inauthenticité |
+| Savoy 2019 (S-068) | Delta, distance de Labbé, imposteurs | Romains, Galates, 1-2 Corinthiens ensemble ; Colossiens-Éphésiens et les Pastorales à part, d'auteurs qui semblent ne pas être Paul | Plutôt contre l'unité des 13 lettres ; l'auteur ne confirme aucune des hypothèses à 4, 7 ou 10 lettres |
 | Rosa 2025 (S-070) | Regroupement automatique, avec 6 lettres de l'empereur Julien | Julien (IVe siècle) tombe dans le même groupe que presque toutes les lettres de Paul | Contre la méthode |
 
 - `[DÉBATTU]` Ces études ne convergent pas. Selon Rosa, les travaux de la fin du XXe siècle retenaient de 4 à 12 lettres authentiques (S-070).
@@ -58,19 +58,19 @@ Un score mesure une proximité de style **relative** aux textes choisis pour la 
 
 ### Longueur
 
-- `[PROBABILISTE]` Eder, sur des corpus d'auteurs connus : sous 5 000 mots, l'attribution des romans anglais est médiocre ; sous 3 000, « désastreuse ». Pour la prose latine, environ 2 500 mots suffisent ; pour la poésie latine et anglaise, 3 500 (S-065).
+- `[PROBABILISTE]` Eder, sur des corpus d'auteurs connus : sous 5 000 mots, l'attribution des romans anglais est médiocre ; sous 3 000, « désastreuse ». Pour la prose latine, environ 2 500 mots suffisent ; pour la prose grecque ancienne (72 textes, 8 auteurs), « juste un peu plus ». Pour la poésie grecque, latine et anglaise, environ 3 000 suffisent en général, avec des erreurs importantes occasionnelles. Ces seuils valent pour des mots tirés au hasard dans l'œuvre ; avec des passages continus, les résultats sont toujours moins bons (S-065).
 - `[PROBABILISTE]` En 2017, il abaisse le seuil à moins de 2 000 mots pour de nombreux textes. Mais quelques romans ne sont **jamais** bien attribués, quelle que soit la longueur, et rien ne le signale d'avance pour un texte anonyme (S-065).
 - `[PROUVÉ]` (comptage) Dans l'édition SBLGNT, seules Romains (7 055 mots) et 1 Corinthiens (6 812) dépassent 5 000 mots. Huit lettres sur treize sont sous 2 000, dont Tite (659) et Philémon (334) (S-066).
 
-Ces seuils viennent d'autres langues et d'autres genres. Ils invitent à la prudence, ils ne fixent pas de limite exacte pour le grec du Nouveau Testament.
+Eder a testé le grec ancien, mais en prose non romanesque et en poésie épique, pas sur des lettres du Ier siècle. Ces seuils invitent à la prudence, ils ne fixent pas de limite exacte pour le grec du Nouveau Testament.
 
 ### Ce qui fait varier le style sans changer d'auteur
 
 - **Genre.** `[PROBABILISTE]` Chez Rosa, les évangiles et les Actes forment un groupe, et la plupart des lettres un autre, quel que soit l'auteur : le genre y pèse plus que l'auteur (S-070).
 - **Sujet.** `[PROBABILISTE]` Mosteller et Wallace y voient un risque majeur ; même les pronoms et les auxiliaires leur paraissent dangereux (S-006).
 - **Âge, émotion, oralité.** `[DÉBATTU]` Van Nes les juge capables d'expliquer la variation entre lettres de Paul (S-069). Ce sont des explications possibles, pas des effets mesurés chez Paul.
-- **Secrétaire.** `[PROBABILISTE]` Un cas mesuré existe, en latin du XIIe siècle. Deux textes attribués à Hildegarde de Bingen, produits sous le secrétariat de Guibert de Gembloux, sont rapprochés de Guibert et non d'elle (S-072). Un secrétaire **peut** donc dominer le signal. Cela ne montre pas que ce fut le cas pour Paul ; le rôle de Tertius reste discuté (S-043, S-048).
-- **Édition et copie.** `[PROUVÉ]` (fait matériel) Les scribes de Hildegarde corrigeaient ses mots grammaticaux, ceux-là mêmes que la méthode compte (S-072). Dans le n° 58 du *Federalist*, un seul *upon* supprimé par une édition déplace le logarithme des cotes de 2,8 (S-006).
+- **Secrétaire.** `[PROBABILISTE]` Un cas mesuré existe, en latin du XIIe siècle. Deux textes attribués à Hildegarde de Bingen, produits sous le secrétariat de Guibert de Gembloux, sont rapprochés de Guibert et non d'elle (S-072). Un secrétaire **pourrait** donc dominer le signal, mais les auteurs n'excluent pas que Guibert ait lui-même composé ces deux textes. À l'inverse, les lettres de Hildegarde qu'il a révisées ne se rapprochent pas de lui (S-072). Rien de cela ne montre ce qui s'est passé pour Paul ; le rôle de Tertius reste discuté (S-043, S-048).
+- **Édition et copie.** `[PROUVÉ]` (fait matériel) Les scribes de Hildegarde corrigeaient ses mots grammaticaux, ceux-là mêmes que la méthode compte ; le constat porte sur une page d'un manuscrit de travail (S-072). Dans le n° 58 du *Federalist*, un seul *upon* supprimé par une édition déplace le logarithme des cotes de 2,8 (S-006).
 
 ### Pas de référence indépendante
 
@@ -89,7 +89,7 @@ Ces seuils viennent d'autres langues et d'autres genres. Ils invitent à la prud
 
 ## Sources
 
-S-006, S-043, S-048, S-065 à S-072 : voir [[04_Sources_et_References]]. S-043 et S-068 ne sont contrôlées que sur le résumé, S-069 sur le résumé long publié par l'auteur, S-071 sur l'extrait de l'éditeur. Pour S-065 et S-072, les versions de congrès ont été lues, pas les articles de revue. Pour S-006, l'article de 1963 a été lu, pas le livre de 1964.
+S-006, S-043, S-048, S-065 à S-072 : voir [[04_Sources_et_References]]. S-043 n'est contrôlée que sur le résumé, S-071 sur l'extrait de l'éditeur et sur van Nes. S-065 et S-068 ont été lues en version d'auteur ; S-069 (thèse de 2017) et S-072 (article), pour les passages cités. Pour S-006, l'article de 1963 a été lu, pas le livre de 1964.
 
 ## Liens du coffre
 - [[00_INDEX]]

@@ -37,7 +37,7 @@ Trois familles de techniques de lecture :
 
 ### En-Gedi (2016) : lire sans ouvrir
 
-1. `[PROUVÉ]` Un rouleau brûlé et impossible à ouvrir a livré deux colonnes du Lévitique. L'encre y est plus dense que le support aux rayons X, sans doute parce qu'elle contient un métal (S-059). Le cas est plus favorable que celui d'Herculanum.
+1. `[PROUVÉ]` Un rouleau brûlé et impossible à ouvrir a livré deux colonnes du Lévitique. L'encre y est plus dense que le support aux rayons X (S-059). `[PROBABILISTE]` Les auteurs en déduisent qu'elle contient un métal, sans analyse chimique directe. Le cas est plus favorable que celui d'Herculanum.
 2. `[PROUVÉ]` La même édition distingue lecture et reconstruction : sur **35 lignes**, 18 sont conservées et 17 reconstituées (S-059). Dire que « 35 lignes ont été lues » serait faux.
 
 ### Herculanum (2023 à 2026) : détecter l'encre
@@ -55,10 +55,10 @@ Trois familles de techniques de lecture :
 
 ### Restitution de lacunes
 
-10. `[PROBABILISTE]` **Ithaca** (2022, inscriptions grecques) : sa première proposition est juste dans **61,8 %** des cas, avec 26,3 % d'erreur par caractère. Deux évaluateurs humains sans l'outil atteignent 25,3 %, et 71,7 % avec lui (S-062).
+10. `[PROBABILISTE]` **Ithaca** (2022, inscriptions grecques) : sur 7 811 inscriptions de test, sa première proposition est juste dans **61,8 %** des cas, avec 26,3 % d'erreur par caractère. Deux évaluateurs humains, sur un sous-ensemble seulement, atteignent 25,3 % sans l'outil et 71,7 % avec lui (S-062). Les taux humains et celui du modèle ne portent donc pas sur le même échantillon.
 11. `[PROBABILISTE]` Condition à ne pas oublier : on a masqué de 1 à 10 caractères dans du texte **intact** (S-062). Une vraie lacune peut être plus longue, et ses bords abîmés.
 12. `[PROBABILISTE]` **Aeneas** (2025, inscriptions latines) : jusqu'à 20 caractères, l'erreur est de 40,5 % si la longueur est donnée, et de **66,1 %** si elle est inconnue (S-063, tableau 2). Le texte de l'article parle d'une hausse de « 15 % seulement », ce qui ne correspond pas à l'écart du tableau.
-13. `[PROBABILISTE]` Avec 23 épigraphistes et 60 inscriptions, l'erreur sur 10 caractères passe de 39,0 % (humains seuls) à 21,4 % (humains aidés). Le modèle seul est à 23,1 % (S-063).
+13. `[PROBABILISTE]` Avec 23 épigraphistes et 60 inscriptions, l'erreur sur des lacunes de 1 à 10 caractères, de longueur connue, passe de 39,0 % (humains seuls) à 21,4 % (humains aidés). Le modèle seul est à 23,1 % (S-063).
 
 ## Marge d'erreur et biais
 

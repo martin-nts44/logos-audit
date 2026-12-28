@@ -39,8 +39,8 @@ La confrontation demande trois étapes séparées : dater l'objet, l'identifier 
 ### Éléments appuyés
 
 5. `[PROUVÉ]` **Ponce Pilate.** Un bloc de calcaire trouvé à Césarée en 1961 porte « [Po]ntius Pilatus / [praef]ectus Iudae[a]e » (S-096). Il atteste l'homme et son titre de préfet. Il ne dit rien du procès de Jésus.
-6. `[PROBABILISTE]` **Tunnel de Siloé.** Le C14 et l'uranium-thorium le placent à l'âge du Fer II et écartent une construction au IIe siècle av. J.-C. (S-095). Les auteurs en concluent que le texte biblique est exact. Cette conclusion dépasse la mesure : une date d'époque ne désigne pas, seule, le roi Ézéchias. `[DÉBATTU]` Sneh et ses coauteurs estiment que le chantier a demandé au moins quatre ans et l'attribuent plutôt à Manassé, au début du VIIe siècle ; leur modèle géologique est contesté par deux auteurs du camp adverse (S-113). Le résumé consulté ne donne pas l'intervalle, qui n'est donc pas cité ici.
-7. `[PROUVÉ]` **Chute de Jérusalem.** La destruction de 586 av. J.-C. repose sur l'accord entre chroniques babyloniennes, textes bibliques et couches de destruction en Juda (S-101).
+6. `[PROBABILISTE]` **Tunnel de Siloé.** Le C14 et l'uranium-thorium le placent à l'âge du Fer II et écartent une construction au IIe siècle av. J.-C. (S-095). Les auteurs en concluent que le texte biblique est exact. Cette conclusion dépasse la mesure : une date d'époque ne désigne pas, seule, le roi Ézéchias. `[DÉBATTU]` Sneh et ses coauteurs estiment que le chantier a demandé au moins quatre ans et l'attribuent plutôt à Manassé, au début du VIIe siècle ; deux partisans de la datation classique contestent leur modèle géologique, c'est-à-dire le mode de creusement plus que la date (S-113). L'article de 2003 n'a pas pu être ouvert. Un compte rendu donne environ 800 à 510 av. J.-C. pour les végétaux de l'enduit (S-124) : cet intervalle couvre Ézéchias et Manassé, il ne les départage pas.
+7. **Chute de Jérusalem.** `[PROUVÉ]` Des couches de destruction sont observées en Juda (S-101). `[PROBABILISTE]` Leur rattachement à la prise de la ville par les Babyloniens repose sur leur accord avec les chroniques babyloniennes et les textes bibliques. La date de 586 av. J.-C. est une date *historique* adoptée par l'étude pour caler son modèle ; ce n'est pas un résultat du C14 (S-101).
 
 ### Un cas qui va dans les deux sens
 
@@ -49,9 +49,9 @@ La confrontation demande trois étapes séparées : dater l'objet, l'identifier 
 
 ### Cas difficiles
 
-10. `[PROBABILISTE]` **Jéricho, la mesure.** Six échantillons de céréales donnent en moyenne 3306 ± 7 BP. Douze charbons donnent 3370 ± 6 BP, plus vieux, comme attendu pour du bois. Les auteurs placent la destruction à la fin du XVIIe ou au XVIe siècle av. J.-C., avec une calibration qu'ils disent préliminaire (S-098).
+10. `[PROBABILISTE]` **Jéricho, la mesure.** Six échantillons de céréales donnent en moyenne 3306 ± 7 BP. Onze charbons sur douze donnent en moyenne 3370 ± 6 BP, plus vieux, comme attendu pour du bois ; le douzième, aberrant, est écarté. Les auteurs placent la destruction à la fin du XVIIe ou au XVIe siècle av. J.-C., avec une calibration qu'ils disent préliminaire (par exemple 1601-1566 ou 1561-1524 av. J.-C.). Ils excluent une destruction vers 1400 (S-098).
 11. `[DÉBATTU]` **Jéricho, l'interprétation.** La position dominante juge le récit de Josué 6 contraire aux fouilles, sans ville fortifiée vers 1230 av. J.-C. Une position minoritaire date la destruction d'environ 1400 av. J.-C. d'après la céramique et les scarabées, et la rapproche du récit. Son défenseur reconnaît que le C14 ne tranche pas en sa faveur (S-099).
-12. `[DÉBATTU]` **Chronologie haute ou basse du Fer.** La transition Fer I / Fer II est placée vers 1000 av. J.-C. par la chronologie classique, vers 900 par une étude de 2005. Des modèles bayésiens concurrents donnent 961-942 ou 948-919 (à 68 %), contre 992-961 à Tel Rehov (S-100). L'enjeu : quels vestiges rattacher au Xe siècle, époque que la Bible associe à David et Salomon.
+12. `[DÉBATTU]` **Chronologie haute ou basse du Fer.** La transition Fer I / Fer II est placée vers 1000 av. J.-C. par la chronologie classique, vers 900 par une étude de 2005. Deux modèles bayésiens des mêmes auteurs, Mazar et Bronk Ramsey, donnent 961-942 ou 948-919 (à 68 %), contre 992-961 à Tel Rehov (S-100). L'enjeu : quels vestiges rattacher au Xe siècle, époque que la Bible associe à David et Salomon.
 13. `[DÉBATTU]` **Recensement de Quirinius.** Luc 2 lie la naissance de Jésus à un recensement sous Quirinius. Or ce gouverneur n'est connu en Syrie qu'en 6-7 apr. J.-C., alors qu'Hérode est généralement dit mort en 4 av. J.-C. L'écart est d'environ dix ans. Certains y voient une erreur de Luc. D'autres traduisent « avant » le recensement de Quirinius (S-104). Aucune donnée matérielle citée ici n'établit ce recensement antérieur.
 
 ## Ce que l'IA mesure réellement
@@ -60,11 +60,11 @@ L'apprentissage automatique repère et classe. Il ne valide pas un récit.
 
 14. `[PROBABILISTE]` **Détection de sites.** En Mésopotamie, un modèle appliqué à des images satellite atteint 62,57 % d'exactitude en évaluation automatique. Le chiffre passe à 80,40 % après correction par des archéologues des sites devenus invisibles (précision 86,58 %, rappel 79,14 %) (S-102).
 15. `[PROBABILISTE]` Dans une zone test de 104 km², il retrouve 17 des 20 sites présumés et propose une vingtaine de formes en plus, pour la plupart inutiles. Transporté en Ouzbékistan, il n'identifie plus que 25 à 30 % des sites (S-102).
-16. `[PROBABILISTE]` **Céramique.** Un modèle classe cinq types de poterie japonaise Sue avec 93,2 % d'exactitude, sur 917 pièces numérisées en 3D et étiquetées par des experts (S-103). Il apprend leur classement ; il ne le vérifie pas. Rien ne montre que ce score vaille pour la céramique du Levant.
+16. `[PROBABILISTE]` **Céramique.** Un modèle classe cinq types de poterie japonaise Sue avec un score F1 macro moyen de 0,932 (le communiqué parle de « 93,2 % d'exactitude »), sur 917 pièces numérisées en 3D et étiquetées par des experts (S-103). Il apprend leur classement ; il ne le vérifie pas. Rien ne montre que ce score vaille pour la céramique du Levant.
 
 ## Marge d'erreur et biais
 
-- **Écart régional du C14.** `[PROBABILISTE]` Dix échantillons liés à la destruction de 586 av. J.-C. s'écartent de 14 à 21 ans de la courbe standard (S-101). C'est peu pour une époque, beaucoup pour départager deux règnes.
+- **Écart régional du C14.** `[PROBABILISTE]` La date *combinée* de dix échantillons liés à la destruction de 586 av. J.-C. (2510 ± 7 BP) s'écarte de 14 à 21 ans de la courbe standard. Les auteurs précisent que cet écart reste dans l'erreur de mesure (S-101). Il ne vaut donc pas pour chaque échantillon et ne prouve pas un décalage régional. S'il était réel, il compterait pour départager deux règnes.
 - **Précision et exactitude.** Une moyenne à ± 7 ans C14 peut donner un intervalle historique bien plus large (S-098).
 - **Vieux bois.** Un charbon date la croissance de l'arbre, pas l'incendie. À Jéricho, les graines donnent un résultat plus récent que les charbons (S-098).
 - **Circularité.** Dater une couche par la Bible, puis dire que la couche confirme la Bible, ne prouve rien. L'erreur inverse existe : écarter un texte par principe, puis conclure à l'absence de source.
@@ -83,9 +83,9 @@ L'apprentissage automatique repère et classe. Il ne valide pas un récit.
 
 ## Sources
 
-S-095, S-096, S-097, S-098, S-099, S-100, S-101, S-102, S-103, S-104, S-113 : voir [[04_Sources_et_References]].
+S-095, S-096, S-097, S-098, S-099, S-100, S-101, S-102, S-103, S-104, S-113, S-124 : voir [[04_Sources_et_References]].
 
-Lues sur résumé seulement : S-095, S-098, S-100, S-113. S-103 est lue sur le communiqué de l'université, pas dans l'article. S-096 est une notice épigraphique. S-099 et S-104 défendent la compatibilité avec le récit biblique : leur exposé du problème est utilisé, leur conclusion est présentée comme une position.
+Lues sur résumé seulement : S-095, S-113. S-103 est lue sur le résumé et le communiqué de l'université, pas dans l'article. S-124 est un compte rendu de seconde main de S-095. S-096 est une notice épigraphique. S-099 et S-104 défendent la compatibilité avec le récit biblique : leur exposé du problème est utilisé, leur conclusion est présentée comme une position.
 
 ## Liens du coffre
 - [[00_INDEX]]

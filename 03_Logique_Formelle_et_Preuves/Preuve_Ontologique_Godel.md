@@ -68,3 +68,50 @@ Les **théorèmes d'incomplétude de Gödel (1931)** portent sur les systèmes f
   2. Préparer un squelette de vérification (Lean 4, Coq ou Isabelle/HOL) distinguant *validité syntaxique* et *plausibilité sémantique*.
   3. Contrôler les liens `[[wikilinks]]` et l'absence de citations inventées dans [[04_Sources_et_References]].
 - **Règle anti-boucle :** maximum 2 allers-retours sur ce fichier sans ajout de source primaire vérifiée.
+
+---
+
+## 6. Errata
+
+Corrections sourcées des sections 1 à 5, dont le texte est conservé tel quel. Elles résultent de la revue [[REV_T-03_CODEX]] et d'une lecture des sources par CLAUDE. **En cas de contradiction, cette section prévaut.** Preuves Lean : [[Lean4_Squelette]].
+
+**6.1 Chronologie** (synthèse : « 1941, publiée en 1970 »). La date de publication est inexacte.
+- Une feuille datée par Gödel « ca. 1941 » contient une partie seulement des idées (S-001, note introductive de R. M. Adams).
+- En février 1970, selon Adams, Gödel montre le texte à Dana Scott, qui en expose une version en séminaire à Princeton à l'automne (S-001). Scott parle lui-même du printemps 1970 (S-033).
+- Première impression : **1987**, en annexe de Sobel (S-001 ; S-003, note 1). Puis *Collected Works*, vol. III, 1995.
+
+**6.2 Incohérence de la version de 1970** (synthèse et §1, non signalée). `[PROUVÉ]` Pris à la lettre, les axiomes et définitions du manuscrit de 1970 se contredisent (S-005, §4 ; S-032, §4.1 ; preuve Lean `godel1970_incoherent`, sur un fragment commun). Cause : la définition d'essence n'exige pas que l'individu possède la propriété. La propriété vide devient alors une essence de tout individu, et l'existence nécessaire réclame qu'elle soit réalisée. La version de Scott ajoute cette clause et admet un modèle (S-005 ; preuve Lean `scott_satisfiable`).
+
+**6.3 Cohérence et conséquence** (§1 : « si l'ensemble d'axiomes de Gödel est cohérent, alors il existe un être… »). La cohérence ne suffit pas : une théorie cohérente n'est pas vraie pour autant. Il faut lire : *si les axiomes, dans la version de Scott, sont vrais, alors* un être « Dieu-like » existe nécessairement. `[MÉTAPHYSIQUE]` La vérité de ces axiomes n'est pas établie par la logique.
+
+**6.4 Formules** (§2). `[PROUVÉ]` Numérotation de Scott, selon S-032 (§6.4). Elle varie d'une édition à l'autre.
+
+| Élément | Énoncé |
+| :--- | :--- |
+| Positivité $P$ | Notion primitive, non définie ; les axiomes la contraignent |
+| A1, A2 | Comme au §2 |
+| **A3** | $P(G)$ : être « Dieu-like » est une propriété positive. L'axiome porte sur $G$, **pas sur l'essence** |
+| **A4** (manquant) | $P(\varphi) \rightarrow \Box P(\varphi)$ |
+| **A5** (distinct de A3) | $P(NE)$ : l'existence nécessaire est positive |
+| **Essence** (manquante) | $\varphi(x) \wedge \forall \psi\,(\psi(x) \rightarrow \Box \forall y\,(\varphi(y) \rightarrow \psi(y)))$. Le premier terme, $\varphi(x)$, est absent du manuscrit de 1970 |
+| **Existence nécessaire** (manquante) | $NE(x) \iff \forall \varphi\,(\varphi \text{ essence de } x \rightarrow \Box \exists y\, \varphi(y))$ |
+| Conclusion | A1 à A3 donnent $\Diamond \exists x\, G(x)$ ; avec A4, A5 et les définitions, on obtient $\Box \exists x\, G(x)$. La formule du point 6 n'est qu'une étape |
+
+**6.5 Effondrement modal** (§3 : « Invalide l'intuition de contingence et de libre arbitre »).
+- `[PROUVÉ]` La version de Scott entraîne $p \rightarrow \Box p$ pour toute proposition $p$, en logique KB comme en S5 (S-030, S-032 ; preuve Lean `effondrement_modal`, en S5). « L'axiome de Scott » n'en est pas la cause : ce sont les axiomes de sa version pris ensemble, dans une logique où l'accès est symétrique.
+- Aucun axiome unique n'est responsable. Les corrections agissent à des endroits différents (tableau ci-dessous).
+- `[DÉBATTU]` Le résultat **contredit** la contingence ; il ne réfute pas le libre arbitre, notion absente du langage formel. Benzmüller et Scott jugent même raisonnable de penser que Gödel souhaitait cette conséquence (S-033).
+
+| Version | Cohérente | Effondrement | Clause en cause | Source |
+| :--- | :--- | :--- | :--- | :--- |
+| Gödel, manuscrit de 1970 | non | trivial (tout se déduit d'une contradiction) | Essence sans $\varphi(x)$ | S-005, S-032 |
+| Scott, KB ou S5 | oui | **oui** | Axiomes A1 à A5 et accès symétrique | S-005, S-032 |
+| Scott, K seule ou S4 | oui | non | Sans symétrie ; la conclusion ne suit plus en général | S-032 |
+| Gödel corrigé par Benzmüller et Scott (deux façons) | oui | **oui** | Clause $\varphi(x)$ ajoutée, ou inclusion restreinte aux propriétés non vides | S-032, S-033 |
+| Anderson 1990 | oui | non | Abandon de $\neg P(\varphi) \rightarrow P(\neg \varphi)$, et définitions de $G$ et de l'essence modifiées | S-003, S-030 |
+| Fitting | oui | non | $P$ porte sur les extensions des propriétés | S-030 |
+| Variantes simplifiées (Benzmüller 2020) | oui | non | Sans A4, A5 ni essence | S-031 |
+
+Réserve : pour la seconde correction de Benzmüller et Scott, une étape (Th4) est posée comme axiome dans le document Isabelle, faute de reconstruction par les outils de confiance (S-032, §4.3 ; S-033, note 30).
+
+**6.6 Existence et prédicat** (§3). L'existence nécessaire n'est pas ici une propriété « de premier ordre standard » : sa définition quantifie sur des propriétés. L'objection philosophique demeure `[DÉBATTU]` (S-029).

@@ -34,8 +34,8 @@ Trois mesures différentes, à ne pas confondre :
 
 ### Erreur des experts et d'un réseau, sur des dates connues
 
-5. `[PROBABILISTE]` Test rare et utile : des papyrus grecs hellénistiques dont l'année est écrite dans le texte. Cinq experts ont daté 54 images de lignes, tirées de 18 images. Leur erreur absolue moyenne va de **41 à 228 ans** selon l'expert. En retirant les réponses vides, elle va encore de 41 à 175 ans (S-053).
-6. `[PROBABILISTE]` Sur ce corpus, le réseau de neurones se trompe d'environ **55 ans** en moyenne. Avec une tolérance de 55 ans de part et d'autre, il classe bien près de 60 % des cas (S-053). Le meilleur expert fait mieux que lui en moyenne.
+5. `[PROBABILISTE]` Test rare et utile : des papyrus grecs hellénistiques dont l'année est écrite dans le texte. Cinq experts ont daté 54 images de lignes, tirées de 18 images. Leur erreur absolue moyenne va de **41 à 228 ans** selon l'expert. Une réponse laissée vide reçoit l'erreur maximale, ce qui alourdit le score (20 vides pour un expert). Sans les vides, l'erreur va encore de 41 à 175 ans (S-053).
+6. `[PROBABILISTE]` Sur ce corpus, le réseau de neurones se trompe d'environ **55 ans** en moyenne. Avec une tolérance de 55 ans de part et d'autre, il classe bien près de 60 % des cas (S-053). Ce score porte sur 806 lignes, celui des experts sur 54. Comparer 41 et 55 ans reste donc descriptif : aucune supériorité n'a été testée à données égales.
 7. `[PROBABILISTE]` L'accord entre ces experts est très faible (kappa de Fleiss : 0,03). Le réseau transféré sans réentraînement à l'autre corpus de papyrus, d'une autre époque, échoue complètement (S-053). Un bon score ne vaut que pour la population testée.
 
 ### Les scribes du grand rouleau d'Isaïe (2021)
@@ -46,7 +46,7 @@ Trois mesures différentes, à ne pas confondre :
 ### Enoch : C14 et style d'écriture à Qumrân (2025)
 
 10. `[PROBABILISTE]` Le modèle est entraîné sur **24 manuscrits** datés au C14. Son écart moyen est de **27,9 à 30,7 ans** (S-050). C'est l'écart avec les dates C14, elles-mêmes incertaines, et non avec une date d'écriture connue.
-11. `[PROBABILISTE]` Les plages C14 qui servent d'étalon ont en moyenne 135 ans de large, pics mineurs compris. Sur 135 manuscrits non datés, 42 prédictions (31 %) couvrent plus de 110 ans (S-050, annexe S7).
+11. `[PROBABILISTE]` Les plages C14 qui servent d'étalon ont en moyenne 135 ans de large, pics mineurs compris. Le modèle a ensuite été appliqué à 135 manuscrits, évalués après coup par les auteurs ; 42 prédictions (31 %) couvrent plus de 110 ans (S-050, annexe S7). L'article les dit « non datés », mais au moins cinq d'entre eux (4Q27, 4Q161, 4Q267, 4Q375, 11Q5) figurent aussi dans les données datées au C14 (annexe S9). Ce ne sont donc pas 135 manuscrits inconnus du modèle.
 12. `[DÉBATTU]` Selon les auteurs, beaucoup de rouleaux seraient plus anciens qu'on ne le pensait. Sur 26 échantillons, 9 ont une plage C14 sans recouvrement avec les estimations paléographiques antérieures, toujours dans le sens plus ancien (S-050, annexe S4).
 
 ## Marge d'erreur et biais
@@ -54,16 +54,16 @@ Trois mesures différentes, à ne pas confondre :
 - **Circularité.** `[PROUVÉ]` Les auteurs d'Enoch ont évité d'entraîner le modèle sur des dates paléographiques, ce qui est un vrai progrès. Mais, quand le C14 laissait deux plages, la paléographie a servi à choisir (S-050).
 - **Exemple parlant, 4Q114 (Daniel 8-11).** `[PROBABILISTE]` Le C14 donne deux plages : 355-285 av. J.-C. (49,5 %) et 230-160 av. J.-C. (45,9 %). La plus ancienne, légèrement plus probable, a été écartée par comparaison d'écritures (S-050, annexes S2 et S4). La plage « acceptée » 230-160 n'est donc pas un résultat C14 pur.
 - **Validation indulgente.** `[PROUVÉ]` Le chiffre de 79 % de prédictions « réalistes » vient de deux paléographes coauteurs de l'article. Un recouvrement même minime avec leur propre estimation suffisait (S-050, annexe S7). Ce n'est pas un taux d'exactitude.
-- **Test peu indépendant.** `[PROUVÉ]` Les 13 images de test viennent des mêmes manuscrits que les 62 images d'entraînement ; 4Q27, par exemple, figure des deux côtés. Les auteurs ajoutent un test où chaque échantillon est retiré à tour de rôle, plus probant (S-050).
+- **Test peu indépendant.** `[PROUVÉ]` Les 13 images de test viennent des mêmes manuscrits que les 62 images d'entraînement ; 4Q27, par exemple, figure des deux côtés. Les auteurs ajoutent un test qui retire un point à la fois (S-050). Il mesure la réponse à des images inédites, pas à des manuscrits inédits : d'autres images du même manuscrit peuvent rester dans l'entraînement. Une prépublication de 2026 relève ce défaut. Sur un autre corpus hébreu et une autre tâche, la justesse passe de 97 % à 54 % des pages quand les manuscrits testés sont inconnus du modèle ; Enoch n'a pas été mesuré ainsi (S-118).
 - **Contamination.** `[PROBABILISTE]` De l'huile de ricin, appliquée dans les années 1950 pour mieux lire les rouleaux, peut rajeunir la date C14. L'étude de 2025 ajoute un nettoyage chimique spécifique (S-050).
-- **Critiques publiées.** `[DÉBATTU]` C. Rollston juge les dates de 4Q114 « beaucoup trop hautes », car Daniel 7-12 évoque la profanation du Temple en 167 av. J.-C. Y. Adler répond qu'un désaccord avec la chronologie admise ne suffit pas à réfuter l'étude (S-057). Deux précisions : 230-160 est la plage C14, pas la prédiction d'Enoch, et elle contient les années 167 à 160. Je n'ai pas trouvé de réfutation évaluée par les pairs.
+- **Critiques publiées.** `[DÉBATTU]` C. Rollston juge les dates de 4Q114 « beaucoup trop hautes », car Daniel 7-12 évoque la profanation du Temple en 167 av. J.-C. Y. Adler répond qu'un désaccord avec la chronologie admise ne suffit pas à réfuter l'étude (S-057). Deux précisions : 230-160 est la plage C14, pas la prédiction d'Enoch, et elle contient les années 167 à 160. Je n'ai pas trouvé de réfutation du modèle Enoch évaluée par les pairs. Dans une revue savante, I. Finkelstein juge toutefois que le C14 de Qumrân ne resserre que modestement les dates : pas de séquence stratigraphique, et un parchemin a pu être stocké des décennies avant l'écriture. Il défend par ailleurs des textes bibliques tardifs (S-117).
 - **Désaccord entre méthodes.** `[DÉBATTU]` Pour le rouleau d'En-Gedi, le C14 indique le IIIe ou IVe siècle ; la paléographie a proposé le Ier ou IIe (S-059). Voir [[Restauration_et_Lecture_Fragments]].
 
 ### Le cas du papyrus P52
 
 13. `[PROUVÉ]` La date courante, « vers 125 », repose uniquement sur l'écriture (S-054).
-14. `[DÉBATTU]` Pour B. Nongbri, la paléographie ne permet pas une telle précision et la fourchette possible s'étend jusqu'au IIIe siècle (S-054). P. Orsini et W. Clarysse concluent qu'aucun papyrus du Nouveau Testament n'est du Ier siècle et que très peu datent du IIe, dans sa seconde moitié (S-056).
-15. `[DÉBATTU]` L'erreur est possible dans les deux sens. « P52 prouve que Jean est écrit avant 125 » dépasse la donnée, et c'est l'usage que Nongbri critique (S-055). « P52 est du IIIe siècle » la dépasse aussi : une fourchette élargie n'est pas une date tardive démontrée.
+14. `[DÉBATTU]` Pour B. Nongbri, la paléographie ne permet pas une telle précision et la fourchette possible s'étend jusqu'au IIIe siècle (S-054). P. Orsini et W. Clarysse concluent qu'aucun papyrus du Nouveau Testament n'est du Ier siècle et que très peu datent du IIe : P52, P90 et P104, probablement tous dans sa seconde moitié. Leur tableau donne 125-175 pour P52 (S-056, d'après deux comptes rendus qui citent l'article).
+15. `[DÉBATTU]` L'erreur est possible dans les deux sens. « P52 prouve que Jean est écrit avant 125 » dépasse la donnée, et c'est l'usage que Nongbri critique (S-055). « P52 est du IIIe siècle » la dépasse aussi : une fourchette élargie n'est pas une date tardive démontrée, et Nongbri le dit lui-même (S-055).
 
 ## Ce que le résultat ne prouve pas
 
@@ -75,8 +75,8 @@ Trois mesures différentes, à ne pas confondre :
 
 ## Sources
 
-S-007, S-050, S-051, S-052, S-053, S-054, S-055, S-056, S-057, S-058, S-059 : voir [[04_Sources_et_References]].
-Lues sur résumé ou extrait seulement : S-052, S-054, S-055, S-056, S-058. S-053 est une prépublication lue en texte intégral.
+S-007, S-050, S-051, S-052, S-053, S-054, S-055, S-056, S-057, S-058, S-059, S-117, S-118 : voir [[04_Sources_et_References]].
+Texte intégral non accessible : S-054, S-055, S-056 (résumés, plus citations par l'auteur ou des comptes rendus). S-058 et S-117 lues en partie. S-053 et S-118 sont des prépublications.
 
 ## Liens du coffre
 - [[00_INDEX]]

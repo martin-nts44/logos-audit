@@ -46,7 +46,13 @@ Dans `a1`, la flèche → va de `P (Non φ) w` vers `¬ P φ w`. Le lemme `non_i
 - **Modèle de Scott.** `scott_satisfiable` prend `W = E = Unit` et `P φ w = φ () ()`. Pour `a5`, la clause de possession de `Essence` fournit le témoin dans l'unique monde. Les cinq champs sont simultanément satisfaits dans un modèle non vide.
 - **Variante 1970.** Sans cette clause, la propriété toujours fausse est une essence de tout individu. `ExistenceNecessaire1970` exigerait alors un témoin de `False`. Cela contredit directement la double négation obtenue avec `a5` et `non_impossible`. Cette preuve n'utilise aucun champ de Scott.
 
-La fidélité des définitions aux sources primaires reste à auditer (`S-001`, `S-004`, `S-005`). Ces sources n'ont pas été ouvertes pour ce contrôle.
+### Fidélité aux sources
+
+- **Scott.** Les définitions de « Dieu-like », d'essence et d'existence nécessaire, et les cinq champs de `Scott`, correspondent à la version possibiliste de S-032 (§6.4), avec un accès universel au lieu d'un accès symétrique.
+- **Gödel 1970 : ce n'est pas une transcription du manuscrit.** `Godel1970` reprend les cinq champs de `Scott` et change seulement l'essence et l'existence nécessaire. Correspondance avec la numérotation de S-032 (§6.1) : `a1` pour Ax2a, `a2` pour Ax4, `a4` pour Ax2b, `a5` pour Ax3. L'axiome de conjonction du manuscrit (Ax1) manque, et `a3` (P(G)) est ajouté.
+- **Conséquence.** La contradiction n'utilise que `a1` (→), `a2`, `a5` et la définition d'essence de 1970, tous présents dans S-032. Elle ne vient donc ni de l'ajout ni de l'omission. Elle concorde avec S-005 (§4) et S-032 (§4.1 et 6.1).
+- **Effondrement.** La preuve publiée passe par G, T3 et la symétrie de l'accès (S-032, §6.4). La nôtre passe par la propriété qui isole le couple (individu, monde). Elle dépend du plongement, où une propriété peut nommer un monde. Il ne faut pas en conclure qu'un argument sans `a3` ni `a4` a été publié pour Scott, ni qu'il vaudrait dans un langage modal sans noms de mondes.
+- **Portée du cadre.** Sans symétrie de l'accès (K seule ou S4), la version de Scott admet des contre-modèles à l'effondrement, mais sa conclusion ne suit plus en général (S-032, §5.3 et 7.11-12).
 
 ## Validité et plausibilité
 

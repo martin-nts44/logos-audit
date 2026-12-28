@@ -13,7 +13,7 @@ tags: [recherche, logique-formelle, lean4, existence, axiomes]
 
 **Question directrice :** Quelle différence entre une vérité relative à des axiomes (1 + 1 = 2) et une affirmation d'existence réelle ?
 
-**Réponse courte :** `1 + 1 = 2` se démontre dès qu'on a fixé une structure. « Un être de telle sorte existe » ne se démontre que si l'existence est déjà contenue dans les hypothèses. Ramener la seconde affirmation à la première demande de prouver ces hypothèses, et c'est là que tout le désaccord se trouve.
+**Réponse courte :** `1 + 1 = 2` se démontre dès qu'on a fixé une structure. « Un être de telle sorte existe » se démontre aussi, si c'est une conséquence des hypothèses, qu'elle y soit écrite en clair ou cachée. Pour passer à l'existence réelle, il faut justifier ces hypothèses, et c'est là que se trouve le désaccord.
 
 ## Vérité dans un système : exemple vérifiable en Lean
 
@@ -27,7 +27,7 @@ theorem un_plus_un : (1 : Nat) + 1 = 2 := rfl
 theorem un_plus_un_mod_2 : (1 : Fin 2) + 1 = 0 := rfl
 ```
 
-Le second exemple ne contredit pas le premier. Il montre que `1 + 1 = 2` est vrai *des entiers naturels*, tels que définis, et non d'un symbole « 1 » pris hors contexte. *Principia Mathematica* (Whitehead et Russell) a de même établi `1 + 1 = 2` à l'intérieur d'un système explicite, après de longs préliminaires (S-036).
+Le second exemple ne contredit pas le premier. Il montre que `1 + 1 = 2` est vrai *des entiers naturels*, tels que définis, et non d'un symbole « 1 » pris hors contexte. (Dans `Fin 2`, l'écriture `2` désigne aussi 0 : `1 + 1 = 2` y reste accepté, mais il ne dit plus la même chose.) *Principia Mathematica* (Whitehead et Russell) a de même établi `1 + 1 = 2` à l'intérieur d'un système explicite, après de longs préliminaires (S-036).
 
 `#print axioms` indique ce qu'une preuve suppose. `un_plus_un` ne dépend d'aucun axiome. La documentation de Lean avertit qu'une preuve appuyée sur un axiome ne vaut que si cet axiome est vrai et cohérent avec les autres, et que Lean ne peut pas contrôler cette cohérence (S-035).
 
@@ -47,7 +47,7 @@ theorem modele_sans : ∃ (E : Type) (D : E → Prop), ¬ ∃ x, D x :=
   ⟨Unit, fun _ => False, fun ⟨_, h⟩ => h⟩
 ```
 
-`[PROUVÉ]` Le théorème `dragon` est valide et n'apprend rien sur les dragons. Les deux derniers montrent que, pour un prédicat quelconque, l'existence n'est ni un théorème de logique ni une contradiction.
+`[PROUVÉ]` Le théorème `dragon` est valide et n'apprend rien sur les dragons. Les deux derniers changent l'interprétation du symbole `D` : pour un prédicat sur lequel on ne suppose rien, l'existence n'est ni un théorème de logique ni une contradiction. Cela ne vaut pas de tout prédicat fixé : « être égal à soi-même » a un exemple dès que le domaine n'est pas vide, « être différent de soi-même » n'en a jamais.
 
 Pour passer à une existence réelle, il faut donc un apport extérieur :
 
@@ -70,9 +70,18 @@ theorem possible_necessaire {W : Type} (p : W → Prop)
 -- 6. ... et « possiblement non nécessaire » entraîne « non nécessaire ».
 theorem possible_non_necessaire {W : Type} (p : W → Prop)
     (h : ∃ _ : W, ¬ ∀ v, p v) : ¬ ∀ v, p v := h.elim fun _ hv => hv
+
+-- 7. L'argument complet : (ii) et « possiblement p » donnent « nécessairement p ».
+theorem argument_direct {W : Type} (p : W → Prop)
+    (ii : ∀ w, p w → ∀ v, p v) (i : ∃ v, p v) : ∀ w, p w :=
+  fun w => i.elim fun v hv => ii v hv w
+-- 8. L'argument inverse : (ii) et « possiblement non p » donnent « nécessairement non p ».
+theorem argument_inverse {W : Type} (p : W → Prop)
+    (ii : ∀ w, p w → ∀ v, p v) (i : ∃ v, ¬ p v) : ∀ w, ¬ p w :=
+  fun w hw => i.elim fun v hv => hv (ii w hw v)
 ```
 
-`[PROUVÉ]` Les deux déductions sont valides, sans axiome. La seconde sert à l'argument inverse : « il est possible que Dieu n'existe pas », joint à (ii), donne « nécessairement, Dieu n'existe pas ».
+`[PROUVÉ]` Ces déductions sont valides, sans axiome. Les énoncés 7 et 8 ont la même prémisse (ii) et des conclusions opposées : « nécessairement, Dieu existe » et « nécessairement, Dieu n'existe pas ». Seule change la prémisse de possibilité. On ne peut pas admettre les deux à la fois.
 
 `[DÉBATTU]` C'est le **problème de symétrie**. L'encyclopédie de Stanford le présente comme peut-être l'objection la plus importante à cet argument (S-024). La logique ne départage pas les deux prémisses de possibilité : il faut une raison extérieure d'en préférer une. Des défenseurs de l'argument proposent de telles raisons, et leur succès est discuté.
 

@@ -46,14 +46,14 @@ Trois niveaux sont à séparer :
 ### L'éclipse de Lune du 3 avril 33
 
 10. `[PROUVÉ]` Il y a bien eu une éclipse partielle de Lune ce jour-là : magnitude 0,5764 au catalogue de la NASA (S-106).
-11. `[PROBABILISTE]` À Jérusalem, la Lune se serait levée vers 18 h 20, avec environ 20 % du disque encore dans l'ombre (S-107). Un calcul de contrôle fait pour cette fiche, à partir du catalogue (S-106), place la fin de l'ombre vers 18 h 34, heure locale moyenne. La marge est d'environ un quart d'heure, pour une erreur type sur ΔT d'environ 4 minutes.
-12. `[DÉBATTU]` Les auteurs y voient la « lune changée en sang » d'Actes 2,20 (S-107). Gonzalez conclut que la fin de l'éclipse était visible en conditions normales. Mais il juge probable qu'un vent de sable (khamsin) l'ait masquée ce jour-là. Il retire donc cet argument en faveur de 33 (S-109). De plus, Actes 2 cite une prophétie de Joël, et les commentateurs sont divisés sur son accomplissement (S-107) : y lire un phénomène observé est un choix d'interprétation.
+11. `[PROBABILISTE]` Humphreys et Waddington placent le lever de Lune à Jérusalem vers 18 h 20, **heure de cadran solaire**, avec environ 20 % du disque encore dans l'ombre (S-107). Deux calculs de contrôle faits pour ce coffre, à partir du catalogue (S-106), placent la fin de l'ombre vers 18 h 34 en temps solaire moyen, soit **18 h 31 au cadran**. L'ombre partielle serait donc restée environ 11 minutes après le lever publié. Avec un lever recalculé sur un horizon idéal (18 h 16 au cadran), l'écart est d'environ 15 minutes, et moins de 10 % du disque serait dans l'ombre au lever. L'erreur type sur ΔT ajoute 4 à 5 minutes d'incertitude ; le relief, la réfraction et la météo s'y ajoutent. Une colline à l'est réduirait ou annulerait cet écart. Ces chiffres ne disent pas que l'éclipse était visible à l'œil nu.
+12. `[DÉBATTU]` Les auteurs y voient la « lune changée en sang » d'Actes 2,20 (S-107). Gonzalez conclut que la fin de l'éclipse était visible en conditions normales. Mais il juge probable qu'un vent de sable (khamsin) l'ait masquée ce jour-là. Il retire donc cet argument en faveur de 33 (S-109). De plus, Actes 2 cite une prophétie de Joël, et les commentateurs sont divisés sur son accomplissement (S-107) : y lire un phénomène observé est un choix d'interprétation. Schaefer (1990) va plus loin : dans un ciel clair, la Lune n'aurait été repérée qu'à environ 3,4° de hauteur, une fois l'ombre partie ou presque. Selon lui, même un observateur expérimenté n'aurait rien remarqué (S-122).
 
 ## Autres dossiers
 
 13. `[DÉBATTU]` **Mort d'Hérode.** Flavius Josèphe la place entre une éclipse de Lune et la Pâque. Deux candidates dominent : le 13 mars 4 av. J.-C., 29 jours avant la Pâque, et le 10 janvier 1 av. J.-C., 89 jours avant (S-110). La première était partielle (magnitude 0,3577), la seconde totale (S-106). La date de 4 av. J.-C. est la plus suivie ; Steinmann défend 1 av. J.-C. (S-110). Le ciel fournit les candidates, pas le choix.
 14. `[DÉBATTU]` **Étoile de Bethléem.** Conjonctions, comètes et novas ont toutes été proposées. Schaefer juge qu'aucune preuve ne permet de choisir entre elles, car chaque décennie compte en moyenne 12 événements célestes spectaculaires. Il défend plutôt l'hypothèse de Molnar, un horoscope royal du 17 avril 6 av. J.-C. (S-111). Ce choix suppose lui aussi qu'Hérode soit mort en 4 av. J.-C. L'idée d'un récit sans événement céleste fait aussi partie des réponses proposées (S-111).
-15. `[DÉBATTU]` **Josué 10.** L'éclipse annulaire du 30 octobre 1207 av. J.-C. est réelle (S-106). L'identifier au « soleil arrêté » est une proposition. Khalisi la rejette et préfère l'éclipse totale du 30 septembre 1131 av. J.-C. (S-112). Il recense 26 éclipses de magnitude supérieure à 0,8 en Palestine entre 1300 et 1000 av. J.-C. : en trouver une qui convienne n'est donc pas surprenant.
+15. `[DÉBATTU]` **Josué 10.** L'éclipse annulaire du 30 octobre 1207 av. J.-C. est réelle (S-106). L'identifier au « soleil arrêté » est une proposition, défendue par Humphreys et Waddington (2017), qui lisent « cesser de briller » et y voient la seule éclipse annulaire visible de Gabaon entre 1500 et 1050 av. J.-C. Leur conclusion reste conditionnelle (S-123). Khalisi la rejette et préfère l'éclipse totale du 30 septembre 1131 av. J.-C. (S-112). Il recense 26 éclipses de magnitude locale supérieure à 0,8 à Beth Horon entre 1300 et 1000 av. J.-C., selon son propre modèle de ΔT : en trouver une qui convienne n'est donc pas surprenant.
 
 ## Ce que l'IA mesure réellement
 
@@ -70,7 +70,7 @@ Trois niveaux sont à séparer :
 | Lecture du texte | Non chiffrable | Dominante pour Josué et l'étoile |
 
 - **Choix après coup.** Le ciel offre beaucoup d'événements. Une coïncidence n'a de poids que si le critère était fixé avant la recherche.
-- **Circularité.** Utiliser l'éclipse de Josué pour affiner ΔT, comme le fait S-112, suppose déjà que le texte décrit cette éclipse.
+- **Circularité.** Utiliser l'éclipse de Josué pour affiner ΔT, comme le font S-112 et S-123, suppose déjà que le texte décrit cette éclipse.
 - **Dépendances en chaîne.** La date d'Hérode borne la naissance de Jésus, qui borne le choix de l'étoile. Ces résultats ne sont pas indépendants.
 - **Équinoxe.** `[PROBABILISTE]` Le cas de l'an 37 (Pâque le 19 avril plutôt que le 21 mars) illustre une Pâque tardive, mais il reste compatible avec la règle de l'équinoxe (S-108). Il ne réfute donc pas, seul, les dates de 30 et 33.
 
@@ -83,9 +83,9 @@ Trois niveaux sont à séparer :
 
 ## Sources
 
-S-105, S-106, S-107, S-108, S-109, S-110, S-111, S-112 : voir [[04_Sources_et_References]].
+S-105, S-106, S-107, S-108, S-109, S-110, S-111, S-112, S-122, S-123 : voir [[04_Sources_et_References]].
 
-S-109 est lue sur le résumé et le début de l'article. Pour S-108, seules les sections utiles ont été lues. La critique de B. Schaefer sur la visibilité de l'éclipse de 33 (1990) et l'article de Humphreys et Waddington sur Josué (2017) n'ont pas pu être ouverts : leurs arguments ne sont pas détaillés ici.
+S-109 est lue sur le résumé et le début de l'article. Pour S-108, seules les sections utiles ont été lues.
 
 ## Liens du coffre
 - [[00_INDEX]]

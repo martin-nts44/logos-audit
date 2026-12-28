@@ -37,25 +37,28 @@ Une limite pratique peut reculer. Une limite logique ne recule pas. La limite de
 
 ### Limites pratiques
 
-4. `[PROBABILISTE]` Un résultat publié n'est pas un résultat établi. Sur 100 expériences de psychologie parues en 2008 dans trois revues de premier plan, un tiers à la moitié environ des résultats ont été retrouvés à la réplication, selon le critère retenu (S-016). Ce taux ne se transpose pas tel quel à d'autres disciplines.
-5. `[PROBABILISTE]` Un modèle statistique conclut que, dans des conditions fréquentes de faible puissance et de biais, la majorité des résultats annoncés comme positifs peuvent être faux (S-017). C'est une conséquence du modèle et de ses paramètres, pas un comptage.
+4. `[PROBABILISTE]` Un résultat publié n'est pas un résultat établi. Sur 100 études de psychologie parues en 2008 dans trois revues de premier plan, 36 % des réplications étaient significatives, 39 % ont été jugées réussies par les équipes, et 47 % des effets originaux tombaient dans l'intervalle de confiance de la réplication. En combinant original et réplication, 68 % des effets restent significatifs, à condition de supposer les originaux sans biais (S-016). Les auteurs ignorent dans quelle mesure cela vaut pour le reste de la psychologie ou d'autres disciplines.
+5. `[PROBABILISTE]` Un modèle statistique conclut que, quand peu des hypothèses testées sont vraies au départ, que la puissance est faible ou que le biais est fort, la majorité des résultats annoncés comme positifs peuvent être faux. Le même modèle donne environ 85 % de résultats vrais pour un essai randomisé bien conduit dont l'hypothèse avait une chance sur deux (S-017). C'est une conséquence du modèle et de ses paramètres, pas un comptage.
 6. `[DÉBATTU]` L'ampleur et même le nom de la « crise de la réplication » sont discutés ; certains auteurs parlent plutôt de révolution de la crédibilité (S-015).
 
 ### Limites de domaine
 
 7. `[DÉBATTU]` **La science peut-elle évaluer une hypothèse surnaturelle ?** Deux positions :
    - *Limite de principe.* Les explications scientifiques reposent sur des processus naturels et des tests empiriques ; la foi, les valeurs et le sens du monde dépassent la science (Ayala, S-013).
-   - *Limite de fait.* La science s'en tient aux causes naturelles parce que cette stratégie a réussi. Elle peut donc évaluer une hypothèse surnaturelle qui a des conséquences observables, et Boudry et ses coauteurs jugent le bilan uniformément négatif (S-014, résumé lu de seconde main).
-8. `[MÉTAPHYSIQUE]` L'énoncé « rien n'existe en dehors de ce que la science étudie » n'est pas un résultat scientifique. L'énoncé contraire non plus. Une règle de travail (chercher des causes naturelles) n'est pas une thèse sur ce qui existe.
+   - *Limite de fait.* La science s'en tient aux causes naturelles parce que cette stratégie a réussi. Elle peut donc évaluer une hypothèse surnaturelle qui a des conséquences observables, et Boudry et ses coauteurs jugent le bilan uniformément négatif. Ils admettent qu'on écarte une hypothèse construite pour échapper à tout test (S-014).
+8. `[MÉTAPHYSIQUE]` L'énoncé « rien n'existe en dehors de ce que la science étudie » n'est pas un résultat scientifique. L'énoncé contraire non plus. Une règle de travail (chercher des causes naturelles) n'est pas une thèse sur ce qui existe : S-014 la défend justement comme un engagement provisoire et révocable.
 9. `[DÉBATTU]` Pour un événement passé unique, la question n'est pas « est-ce reproductible ? » mais « que devrait-on observer aujourd'hui si c'était vrai, et si c'était faux ? ». Appliqué aux récits de miracles, ce raisonnement oppose l'argument de Hume et ses critiques bayésiennes (S-012).
 
 ## Test pratique utilisé dans ce coffre
 
 Pour chaque affirmation, dans l'ordre :
 
-1. Quelle observation serait plus probable si elle était vraie que si elle était fausse ? S'il n'y en a aucune : `[MÉTAPHYSIQUE]`.
-2. Cette observation est-elle accessible, avec quelle marge d'erreur ? Si oui : `[PROBABILISTE]`, ou `[PROUVÉ]` si elle est reproductible avec marge annoncée.
-3. Des spécialistes lisent-ils les mêmes données autrement ? Si oui : `[DÉBATTU]`.
+1. **Est-ce une déduction ?** Si elle est démontrée depuis des axiomes énoncés : `[PROUVÉ]`, relativement à ces axiomes. Leur vérité est une autre question, à étiqueter à part.
+2. **Sinon, quelle observation serait plus probable si elle était vraie que si elle était fausse ?** S'il n'y en a aucune, même en principe : `[MÉTAPHYSIQUE]`.
+3. **L'observation elle-même** est-elle reproductible, avec une marge d'erreur annoncée ? Si oui, cette observation est `[PROUVÉ]`.
+4. **L'explication tirée de l'observation** s'évalue séparément : `[PROBABILISTE]` si l'inférence est quantifiable, `[DÉBATTU]` si des spécialistes lisent autrement les mêmes données.
+
+Le statut d'une mesure ne passe jamais à son explication. Une corrélation mesurée avec précision reste compatible avec plusieurs causes (S-010).
 
 ## Ce qui ne peut pas être conclu
 
@@ -66,7 +69,7 @@ Pour chaque affirmation, dans l'ordre :
 
 ## Sources
 
-S-009, S-010, S-011, S-012, S-013, S-014 (`a_verifier`), S-015, S-016, S-017 : voir [[04_Sources_et_References]].
+S-009, S-010, S-011, S-012, S-013, S-014, S-015, S-016, S-017 : voir [[04_Sources_et_References]].
 
 ## Liens du coffre
 - [[00_INDEX]]

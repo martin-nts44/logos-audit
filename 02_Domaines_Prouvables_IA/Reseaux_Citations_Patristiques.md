@@ -13,7 +13,7 @@ tags: [recherche, patristique, citations, biais-de-survie]
 
 **Question directrice :** Que révèlent les graphes de citations sur la circulation des textes, et quels biais de survie les faussent ?
 
-**Réponse courte :** ils montrent quels passages bibliques sont repris, par qui et à quelle fréquence, dans les œuvres qui nous restent. Ils ne montrent pas toute la circulation réelle : beaucoup d'œuvres ont disparu et les allusions échappent souvent aux outils. Un lien dans le graphe est une ressemblance à expliquer, pas une dépendance démontrée. L'idée qu'on pourrait réécrire tout le Nouveau Testament à partir des Pères repose sur une anecdote que les notes de son auteur supposé contredisent.
+**Réponse courte :** ils montrent quels passages bibliques sont repris, par qui et à quelle fréquence, dans les œuvres qui nous restent. Ils ne montrent pas toute la circulation réelle : beaucoup d'œuvres ont disparu et les allusions échappent souvent aux outils. Un lien dans le graphe est une ressemblance à expliquer, pas une dépendance démontrée. L'idée qu'on pourrait réécrire tout le Nouveau Testament à partir des Pères repose sur une anecdote sans preuve, que les notes conservées de son auteur supposé n'appuient pas.
 
 ## Méthode
 
@@ -43,8 +43,8 @@ tags: [recherche, patristique, citations, biais-de-survie]
 
 5. `[PROBABILISTE]` L'outil littéral ne se trompe presque jamais, mais manque 94 % des phrases concernées avec ses réglages par défaut (S-091).
 6. `[PROBABILISTE]` Le 0,73 est un maximum : le seuil a été choisi sur les réponses du test elles-mêmes. En usage réel, il faut s'attendre à moins (S-091).
-7. `[PROBABILISTE]` Trouver le bon verset est une autre tâche. Le meilleur modèle le place dans ses dix premières propositions pour 75 % des phrases latines (S-091).
-8. `[PROBABILISTE]` En grec, la preuve est mince : une seule œuvre d'Athanase, 393 phrases, 106 reprises. Le bon verset est dans les dix premiers dans 58 % des cas (S-091).
+7. `[PROBABILISTE]` Trouver le bon verset est une autre tâche, mesurée seulement sur les 1 189 phrases dont on sait déjà qu'elles contiennent une reprise. Un autre modèle (CSE-trin) y place au moins un verset de référence dans ses dix premières propositions pour 75 % de ces phrases ; LaBerta-TSDAE, le meilleur en détection, n'atteint que 60 % (S-091).
+8. `[PROBABILISTE]` En grec, la preuve est mince : une seule œuvre d'Athanase, 393 phrases, dont 106 avec une reprise. Sur ces 106 phrases, un verset de référence est dans les dix premiers dans 58 % des cas (S-091).
 9. `[PROBABILISTE]` Sur Clément d'Alexandrie, indexer les variantes anciennes de la Septante fait passer ce rappel à dix d'environ 0,4 à près de 0,7. Mais 18 des 78 requêtes (23 %) restent sans résultat positif. Le test est limité au Pentateuque (S-092).
 
 **Et les graphes ?** Les auteurs de ce dernier outil précisent qu'il « identifie des connexions possibles » et ne reconstruit pas encore le réseau qui leur donne sens (S-092). Dans les sources consultées, aucun graphe de citations patristiques n'est publié avec un taux d'erreur mesuré sur ses liens.
@@ -59,13 +59,13 @@ tags: [recherche, patristique, citations, biais-de-survie]
 
 **Limites de ce modèle**
 
-- `[PROBABILISTE]` L'estimateur donne un minimum de pertes. Les auteurs écrivent que davantage de textes ont pu disparaître (S-088).
+- `[PROBABILISTE]` L'estimateur donne, *sous les hypothèses du modèle*, l'estimation d'un minimum de pertes, donc d'un maximum de survie. Ce n'est pas une borne certaine. Les auteurs écrivent que davantage de textes ont pu disparaître, mais parlent aussi de « borne supérieure de la perte », formule qui contredit cette lecture (S-088).
 - `[PROBABILISTE]` Il traite comme équivalents des manuscrits d'époques très différentes. Un modèle qui simule copies et destructions dans le temps trouve, pour le corpus français, 40 à 50 % d'œuvres survivantes et environ 1 % de manuscrits, contre 53,5 % et 5,4 %. Appliqué à ces données simulées, l'estimateur surévaluait la survie d'un facteur 2 (S-089, prépublication).
 - **Transposition non validée.** Ces chiffres concernent des romans médiévaux en langue vernaculaire. Les œuvres des Pères ont pu être conservées selon d'autres critères (usage, autorité, orthodoxie). Aucune source consultée n'applique ce modèle à la littérature patristique. Il ne faut donc pas écrire « 68 % des Pères ont survécu ».
 
 ### Autres biais
 
-13. `[PROBABILISTE]` **Bruit de transcription.** Avec des erreurs de lecture automatique simulées, le même modèle ne place plus le bon verset dans les dix premiers que dans 29 % des cas, au lieu de 75 % (S-091).
+13. `[PROBABILISTE]` **Bruit de transcription.** Avec des erreurs de lecture automatique simulées, CSE-trin ne place plus un verset de référence dans les dix premiers que pour 29 % des phrases avec reprise, au lieu de 75 % (S-091).
 14. `[PROBABILISTE]` **Référence imparfaite.** Un outil peut être compté en erreur alors qu'il propose un parallèle pertinent que l'index humain n'avait pas retenu (S-092). La précision mesurée est donc relative à cet index.
 15. **Effet de volume** (conséquence logique, non chiffrée ici). Un auteur dont beaucoup d'œuvres survivent paraît central. Il faut comparer des fréquences, pas des totaux.
 
@@ -73,8 +73,8 @@ tags: [recherche, patristique, citations, biais-de-survie]
 
 **« On pourrait reconstituer tout le Nouveau Testament, sauf onze versets, à partir des Pères. »**
 
-16. `[PROBABILISTE]` L'origine est une anecdote de troisième main sur David Dalrymple (Lord Hailes, mort en 1792). Une étude de ses carnets, conservés à la National Library of Scotland, y relève 4 336 versets sans citation sur 7 956, soit environ 54 %, dans le cas le plus favorable (S-093).
-17. `[PROBABILISTE]` Ce chiffre a ses propres limites. L'étude est publiée par un site d'apologétique musulmane, donc partie prenante. Les carnets sont inachevés, les critères de Dalrymple inconnus et ses éditions antérieures à 1792. Les 54 % réfutent l'anecdote. Ils ne mesurent pas ce que les Pères citent réellement (S-093).
+16. `[PROBABILISTE]` L'origine est une anecdote de troisième main sur David Dalrymple (Lord Hailes, mort en 1792). Une étude de ses carnets, conservés à la National Library of Scotland, y relève 4 336 versets sans citation sur 7 956, soit environ 54 %, en retenant la meilleure collation pour chaque livre (S-093).
+17. `[PROBABILISTE]` Ce chiffre a ses propres limites. L'étude est publiée par un site d'apologétique musulmane, donc partie prenante. Les carnets sont inachevés, les critères de Dalrymple inconnus et ses éditions antérieures à 1792. Les collations étudiées contredisent la reconstitution alléguée et la laissent sans preuve. Elles ne disent pas ce que Dalrymple a pu trouver ou affirmer ailleurs, ni ce que les Pères citent réellement (S-093). A. Blaski, chez un éditeur évangélique, juge aussi l'argument infondé ; il reprend ce chiffre sans refaire le comptage (S-119).
 18. (argument) Même une couverture complète ne suffirait pas. Pour reconnaître une citation et la mettre à sa place, on s'appuie sur un Nouveau Testament déjà connu. Sans lui, il manquerait l'ordre des passages et souvent le moyen de choisir entre deux formes du même verset.
 
 **À égalité, deux conclusions trop rapides**
@@ -86,7 +86,7 @@ Un réseau dense ne prouve pas non plus une influence directe : une source commu
 
 ## Sources
 
-S-085, S-088 à S-094 : voir [[04_Sources_et_References]]. S-089 et S-091 sont des prépublications. S-092 est le texte d'une conférence invitée. De S-085, seuls l'introduction et un passage d'E. J. Epp ont été lus. S-090 est la présentation du projet par son financeur : l'accès au site de BiblIndex a été refusé, et le nombre actuel de références n'a pas été contrôlé.
+S-085, S-088 à S-094, S-119 : voir [[04_Sources_et_References]]. S-089 et S-091 sont des prépublications. S-092 est le texte d'une conférence invitée. De S-085, seuls l'introduction et un passage d'E. J. Epp ont été lus. S-090 est la présentation du projet par son financeur : l'accès au site de BiblIndex a été refusé, et le nombre actuel de références n'a pas été contrôlé.
 
 ## Liens du coffre
 - [[00_INDEX]]
