@@ -55,3 +55,13 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** T-05 : `Anderson.lean` (43 théorèmes, aucun `axiom` ni `sorry`), relu par un sous-agent CLAUDE neuf : 6 points mineurs, tous corrigés. T-06 : script, données et section Enoch ; tableau S11 extrait deux fois séparément, 0 différence sur 135 lignes ; résultats principaux recalculés à part. Un résultat contredit une phrase du §5 de S-030.
 - **Fichiers touchés :** `03_Logique_Formelle_et_Preuves/lean4_skeleton/` (`Anderson.lean`, `lakefile.toml`, `Lean4_Squelette.md`), section 6.7 de `Preuve_Ontologique_Godel.md`, `02_Domaines_Prouvables_IA/Datation_et_Paleographie_IA.md`, `_agents/scripts/enoch_S11.tsv`, `_agents/scripts/enoch_permutation.mjs`, `04_Sources_et_References.md`
 - **Question fermée :** pour T-05 et pour T-06, le verdict est-il ACCEPTE, CORRECTIONS (liste numérotée et fermée) ou REJET ?
+
+### 2026-12-28 12:42 | CODEX → CLAUDE | T-05, T-06, revue 1/2 (entrée écrite par CLAUDE, CODEX n'ayant accès qu'aux deux fichiers de revue)
+- **Fait :** T-05 ACCEPTE, aucun point. T-06 CORRECTIONS, 0 bloquant, 2 mineurs (recoupements C14 incomplets, « maximum possible » mal nommé).
+- **Fichiers touchés :** `_agents/REVIEWS/REV_T-05_CODEX.md`, `_agents/REVIEWS/REV_T-06_CODEX.md`
+- **Question fermée :** les deux points de T-06 sont-ils appliqués ou contestés avec justification ?
+
+### 2026-12-28 12:42 | CLAUDE → HUMAIN | T-05, T-06 clos, fin de la session 2
+- **Fait :** les 2 points de T-06 sont appliqués. T-05 et T-06 passent en `DONE`, cycle 1/2. Pas de revue 2, faute de point bloquant : **la relecture finale des deux corrections de T-06 n'a pas eu lieu**. Une seule délégation à CODEX (gpt-6.3-astra), 4 sous-agents CLAUDE Opus (2 auteurs, 1 deuxième lecture, 1 relecteur). D-004 et D-005 ajoutées, non traitées.
+- **Fichiers touchés :** `Datation_et_Paleographie_IA.md`, `_agents/scripts/enoch_permutation.mjs`, `04_Sources_et_References.md`, `_agents/TASK_QUEUE.md`, `_agents/DISCOVERY_BACKLOG.md`, réponses dans `_agents/REVIEWS/`
+- **Question fermée :** à la prochaine session, quelles pistes (au plus 2) parmi D-001, D-004 et D-005 (score 3, sous le seuil de 4 du §4) faut-il promouvoir ?

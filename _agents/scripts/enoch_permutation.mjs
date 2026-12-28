@@ -76,7 +76,7 @@ function permuter(groupes, mesure) {
 }
 function afficher(nom, r) {
   console.log(`${nom} (n = ${r.n})
-  observé ${pc(r.observe)} | hasard ${pc(r.hasard)} (exact ${pc(r.exact)}) | écart ${(100 * (r.observe - r.hasard)).toFixed(1)} points | écart / maximum possible ${pc((r.observe - r.hasard) / (1 - r.hasard))}
+  observé ${pc(r.observe)} | hasard ${pc(r.hasard)} (exact ${pc(r.exact)}) | écart ${(100 * (r.observe - r.hasard)).toFixed(1)} points | part de l'écart entre le hasard et 100 % : ${pc((r.observe - r.hasard) / (1 - r.hasard))}
   tirages : écart-type ${(100 * r.ecartType).toFixed(2)} points ; quantiles 2,5 / 50 / 97,5 % = ${pc(r.q025)} / ${pc(r.q50)} / ${pc(r.q975)} ; max ${pc(r.max)} ; ${r.auMoins} tirage(s) >= observé ; p = ${r.p.toFixed(5)}`);
 }
 
@@ -177,4 +177,13 @@ const C14 = ['4Q27', '4Q161', '4Q267', '4Q375', '11Q5'];
 const sansC14 = M.filter(m => !C14.includes(m.ms));
 assert.equal(sansC14.length, 130, 'manuscrits C14 introuvables');
 afficher('Sans les 4 abstentions', permuter([decides], regleA));
-afficher('Sans les 5 manuscrits aussi datés au C14', permuter([sansC14], regleA));
+afficher('Sans les 5 cotes du protocole aussi présentes dans les données C14', permuter([sansC14], regleA));
+
+// Recoupements relevés par la revue 1 : 5-6Hev1b (annexe S9, tableaux S15 et S16) et 4Q319,
+// même manuscrit que 4Q259 (annexe S7, note du tableau S11). Puis manuscrits d'essais
+// d'entraînement complémentaires (tableau S17), dont l'emploi final n'est pas vérifié.
+titre('9. Hors protocole, ajouté après la revue 1');
+const sans = liste => { const g = M.filter(m => !liste.includes(m.ms)); assert.equal(g.length, 135 - liste.length); return g; };
+const sept = [...C14, '5-6Hev1b', '4Q319'];
+afficher('Sans les 7 manuscrits présents à l\'entraînement', permuter([sans(sept)], regleA));
+afficher('Sans ces 7 ni 1QIsaa, 1QpHab, 1QS, 11Q19', permuter([sans([...sept, '1QIsaa', '1QpHab', '1QS', '11Q19'])], regleA));
