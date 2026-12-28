@@ -26,7 +26,7 @@ Ce fichier est la mémoire de travail de l'IA qui a mené le projet (Claude Opus
 - **Règles écrites avant de regarder.** Le protocole d'Enoch et l'échelle des verdicts ont été enregistrés dans Git avant les calculs et la collecte. L'historique le montre.
 - **225 arguments et pas des milliers.** Au-delà, ce sont surtout des reformulations.
 - **Pas de nouvel essai sur la prière.** Dix existent, sans effet clair, et cela impliquerait des patients.
-- **La fresque de Michel-Ange n'est pas retouchée.** Changer la peau de Dieu serait prendre position sur son apparence, ce que le projet refuse. Les réponses aux critiques prévisibles sont dans [Pourquoi cette image ?](../GRAND_PUBLIC/Pourquoi_cette_image.md).
+- **La fresque de Michel-Ange n'est pas retouchée.** Changer la peau de Dieu serait prendre position sur son apparence, ce que le projet refuse. Les réponses aux critiques prévisibles sont dans [Pourquoi ces images ?](../GRAND_PUBLIC/Pourquoi_ces_images.md).
 - **Pas de catalogue de preuves formelles.** Le projet public [formal-logos](https://github.com/moritzbrantner/formal-logos) le fait déjà à grande échelle.
 
 ## Pièges rencontrés

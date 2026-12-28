@@ -1,0 +1,48 @@
+# Pourquoi ces images ?
+
+Le projet tient en trois verbes : **croire, douter, vérifier**. La page d'accueil les illustre avec des œuvres du catholicisme et du monde musulman sunnite, toujours par deux, à la même taille.
+
+## La bannière
+
+![Détail de La Création d'Adam de Michel-Ange : la main d'Adam et la main de Dieu se tendent sans se toucher](../assets/banniere.jpg)
+
+C'est un détail de [*La Création d'Adam*](https://commons.wikimedia.org/wiki/File:%27Adam%27s_Creation_Sistine_Chapel_ceiling%27_by_Michelangelo_JBU33cut.jpg), peinte par Michel-Ange en 1511 au plafond de la chapelle Sixtine. Les deux doigts ne se touchent pas. Notre question tient dans cet écart : peut-on le franchir par une preuve ? L'image ne donne pas la réponse, et ce projet [ne prétend pas l'avoir](Comprendre.md).
+
+**En une phrase : c'est Dieu vu par un peintre de 1511, pas Dieu vu par nous.**
+
+## Les six œuvres
+
+| | Catholicisme | Islam sunnite |
+| :--- | :--- | :--- |
+| **Croire** | [*L'Angélus*](https://en.wikipedia.org/wiki/The_Angelus_(painting)), Jean-François Millet, 1857-1859. Une femme et un homme arrêtent leur travail pour une prière catholique. | [*À la porte de la mosquée*](https://www.metmuseum.org/art/collection/search/919381), Osman Hamdi Bey, Istanbul, 1879. Un homme est assis devant l'entrée, où l'on a laissé ses chaussures. |
+| **Douter** | [*L'Incrédulité de saint Thomas*](https://en.wikipedia.org/wiki/The_Incredulity_of_Saint_Thomas_(Caravaggio)), Le Caravage, vers 1601-1602. Thomas refuse de croire tant qu'il n'a pas touché. | [*Le grand Ebussuud enseignant le droit*](https://www.metmuseum.org/art/collection/search/447807), Bagdad, milieu du XVIe siècle. [Ebussuud](https://en.wikipedia.org/wiki/Ebussuud_Efendi), juriste sunnite et grand mufti ottoman, avait pour charge de répondre aux questions. |
+| **Vérifier** | [*Copernic, conversation avec Dieu*](https://en.wikipedia.org/wiki/Astronomer_Copernicus,_or_Conversations_with_God), Jan Matejko, 1873. L'astronome était aussi [chanoine](https://plato.stanford.edu/entries/copernicus/) de la cathédrale que l'on voit derrière lui. | [*L'observatoire d'Istanbul*](https://commons.wikimedia.org/wiki/File:Taqi_al_din.jpg), manuscrit ottoman, fin du XVIe siècle. Les astronomes de [Taqi al-Din](https://en.wikipedia.org/wiki/Constantinople_observatory_of_Taqi_ad-Din) mesurent le ciel. |
+
+**Ces images ne disent pas que les religions ont toujours aimé vérifier.** Rome a mis le livre de Copernic [à l'Index en 1616](https://en.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium), et l'observatoire d'Istanbul, achevé en 1577, a été [détruit en 1580](https://en.wikipedia.org/wiki/Constantinople_observatory_of_Taqi_ad-Din).
+
+## Vos questions
+
+**Pensez-vous que Dieu ressemble à l'homme de la bannière ?** Non, nous n'en disons rien. L'Église catholique elle-même enseigne que Dieu [n'est ni homme ni femme, et qu'il est pur esprit](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_6_man.html).
+
+**Pourquoi un Dieu blanc, âgé et masculin ?** Parce que Michel-Ange l'a peint ainsi. Cela renseigne sur son époque, pas sur Dieu, et encore moins sur la valeur des gens : pour nous, aucune couleur de peau et aucun sexe ne vaut plus qu'un autre.
+
+**Pourquoi ne pas avoir changé sa couleur de peau ?** Parce que nous montrons l'œuvre telle qu'elle est. La modifier reviendrait à donner notre avis sur l'apparence de Dieu, et ce n'est pas notre sujet. D'autres ont fait ce choix : en 2017, Harmonia Rosales a peint Dieu et Adam en femmes noires. [Certains l'ont accusée de blasphème](https://theweek.com/speedreads/704224/chicago-artist-portrays-god-adam-black-women-called-disgrace), [d'autres d'appropriation culturelle](https://www.americamagazine.org/arts-culture/2017/06/06/afro-latina-artist-reimagines-michelangelos-creation-adam/). Elle avait le droit de peindre Dieu ainsi, comme Michel-Ange à sa façon.
+
+**Ma religion interdit de représenter Dieu ou les prophètes.** Nous le savons, et nous ne voulons blesser personne. La Bible hébraïque [interdit les images sculptées](https://www.sefaria.org/Exodus.20.4), Maïmonide écrit que Dieu [n'a ni corps ni forme](https://www.sefaria.org/Mishneh_Torah%2C_Foundations_of_the_Torah.1.8), et le Coran dit que [rien ne Lui ressemble](https://quran.com/42/11). Dieu et Jésus n'apparaissent ici que dans des œuvres catholiques, montrées comme des œuvres d'art. Muhammad n'est représenté nulle part, et les œuvres du monde musulman ne montrent que des savants et un fidèle.
+
+**Pourquoi seulement le catholicisme et l'islam sunnite ?** C'est un choix du responsable du projet, pas un classement. Le judaïsme, les autres chrétiens, les chiites, les religions d'Asie et les athées ont la même place dans la discussion. Une œuvre à proposer ? [Dites-le-nous](https://github.com/martin-nts44/logos-audit/issues/new/choose).
+
+**Des images religieuses pour un projet neutre ?** La remarque est juste. Nous les avons choisies parce qu'elles racontent bien nos trois verbes. Elles ne changent rien aux verdicts : la même grille sert pour tous les arguments, dans les deux sens.
+
+**Et l'égalité ?** Femmes et hommes, de toutes origines, croyants ou non : nous tenons tout le monde pour égal. Ce n'est pas un résultat de ce projet, c'est la règle pour y discuter. On critique des idées, jamais la valeur d'une personne.
+
+## Crédits
+
+- **Bannière :** Michel-Ange, 1511, domaine public ; photographie de Jörg Bittner Unna, 2011, domaine public. Recadrée, avec le titre ajouté. Rien n'a été repeint.
+- **Millet, Le Caravage, Matejko, observatoire d'Istanbul :** domaine public, fichiers de Wikimedia Commons.
+- **Osman Hamdi Bey (2025.264) et Ebussuud (25.83.9) :** Metropolitan Museum of Art, New York, domaine public.
+- Les six œuvres sont recadrées au même format, sans autre retouche.
+- **Logo :** les deux mains redessinées d'après la photographie de la fresque, avec les couleurs mesurées dessus. Le fond bleu et le disque doré sont ajoutés.
+- **Lettres :** [EB Garamond](https://github.com/google/fonts/tree/main/ofl/ebgaramond), police libre.
+
+Sources enregistrées dans le [registre](../04_Sources_et_References.md) : `S-388` à `S-398`.

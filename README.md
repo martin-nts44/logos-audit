@@ -1,15 +1,21 @@
-![Détail de La Création d'Adam de Michel-Ange : la main d'Adam et la main de Dieu se tendent sans se toucher. Texte : logos-audit, peut-on prouver que Dieu existe ?](assets/banniere.jpg)
+![Détail de La Création d'Adam de Michel-Ange : la main d'Adam et la main de Dieu se tendent sans se toucher. Texte : logos-audit. Croire, douter, vérifier.](assets/banniere.jpg)
 
 # logos-audit
 
-**Que valent les preuves de l'existence de Dieu, et que valent les objections ?**
+**Peut-on prouver que Dieu existe ? Que valent les preuves, et que valent les objections ?**
 
 Ce projet passe au crible les arguments pour et contre Dieu avec la même grille dans les deux sens. Des IA cherchent, écrivent et se contredisent. Chaque affirmation a une source, et les preuves logiques sont vérifiées par ordinateur. Tout est public et refaisable.
 
-**Femmes et hommes, de toutes origines, croyants ou non : égaux et en paix.** Ici, on discute des idées, jamais de la valeur des personnes. [Pourquoi cette image ?](GRAND_PUBLIC/Pourquoi_cette_image.md)
+**Femmes et hommes, de toutes origines, croyants ou non : égaux et en paix.** Ici, on discute des idées, jamais de la valeur des personnes. [Pourquoi ces images ?](GRAND_PUBLIC/Pourquoi_ces_images.md)
 
 > [!IMPORTANT]
 > Ce dépôt ne prétend ni prouver ni réfuter Dieu. **Aucune des 225 entrées examinées ne prouve que Dieu existe, et aucune ne prouve qu'il n'existe pas.** Les textes sont écrits par des IA et aucun spécialiste humain ne les a encore relus.
+
+<p align="center">
+<img src="assets/oeuvres/croire_millet.jpg" width="49%" alt="Une femme et un homme prient dans un champ, la tête baissée">
+<img src="assets/oeuvres/croire_hamdi_bey.jpg" width="49%" alt="Un homme en vert est assis sur un tapis devant la porte d'une mosquée">
+<br><sub><b>Croire.</b> À gauche, deux paysans catholiques s'arrêtent pour prier (Millet, 1857-1859). À droite, un homme assis à la porte d'une mosquée ottomane (Osman Hamdi Bey, 1879).</sub>
+</p>
 
 ## Où aller ?
 
@@ -26,6 +32,12 @@ Ce projet passe au crible les arguments pour et contre Dieu avec la même grille
 
 ### 225 arguments jugés
 
+<p align="center">
+<img src="assets/oeuvres/douter_caravage.jpg" width="49%" alt="Saint Thomas pose le doigt dans la plaie du Christ, sous le regard de deux apôtres">
+<img src="assets/oeuvres/douter_ebussuud.jpg" width="49%" alt="Un grand mufti enseigne, entouré de savants assis avec des livres">
+<br><sub><b>Douter.</b> À gauche, saint Thomas refuse de croire sans toucher (Le Caravage, vers 1601). À droite, Ebussuud, grand mufti ottoman chargé de répondre aux questions, enseigne le droit (XVIe siècle).</sub>
+</p>
+
 <!-- bilan : tableau écrit par dossier.mjs, ne pas modifier -->
 
 | | Réfuté | Affaibli | Ouvert | Tient | Juges en désaccord | Total |
@@ -38,6 +50,12 @@ Ce projet passe au crible les arguments pour et contre Dieu avec la même grille
 « Tient » vaut contre la **cible précise** de l'argument, souvent étroite pour les objections (une lecture littérale du Déluge, par exemple). Ce n'est donc pas un score. Règles, accord entre juges et limites : [bilan complet](01_Epistemologie_et_Limites/Dossier_Dieu/Dossier_Dieu_Bilan.md).
 
 ### Ce que vous pouvez vérifier vous-même
+
+<p align="center">
+<img src="assets/oeuvres/verifier_copernic.jpg" width="49%" alt="Copernic regarde le ciel la nuit, un compas à la main, à côté de son schéma du système solaire">
+<img src="assets/oeuvres/verifier_istanbul.jpg" width="49%" alt="Des astronomes ottomans utilisent un astrolabe, des compas et des équerres">
+<br><sub><b>Vérifier.</b> À gauche, Copernic, astronome et chanoine (Matejko, 1873). À droite, les astronomes de l'observatoire d'Istanbul et leurs instruments (fin du XVIe siècle).</sub>
+</p>
 
 | Résultat | Preuve |
 | :--- | :--- |
