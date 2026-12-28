@@ -1,0 +1,817 @@
+[
+ {
+  "id": "CH-03",
+  "axe": "propheties",
+  "titre": "Isaïe 53, copié avant Jésus, décrit un juste souffrant pour les fautes d'autrui",
+  "argument": "Le texte existe avant Jésus : le grand rouleau d'Isaïe de Qumrân l'atteste. Son serviteur est méprisé, frappé pour les fautes d'autrui, silencieux, retranché de la terre des vivants, mis au tombeau. Puis il voit une descendance, et beaucoup sont rendus justes. Les chrétiens n'ont pas inventé l'idée de souffrance pour autrui : Rachi la lit aussi, mais l'applique à Israël souffrant pour les nations. La vraie question est donc : qui ? Dans ce chapitre, le serviteur porte la faute de « nous tous » et souffre pour la faute de « mon peuple ». Il s'en distingue. Jésus, tué, puis proclamé vivant et source de pardon, répond à cet ensemble mieux qu'à un détail isolé.",
+  "faits": [
+   "Le grand rouleau 1QIsa-a est daté de 150-100 avant notre ère par l'écriture et de 356-103 par le carbone 14. Il contient tout le chapitre 53, colonne 44 dans la transcription consultée.",
+   "En 53,11, trois rouleaux de Qumrân (1QIsa-a, 1QIsa-b, 4QIsa-d) et la Septante ont « lumière » : « il verra la lumière ». Le texte massorétique, Aquila, Symmaque et Théodotion ne l'ont pas.",
+   "Le Talmud de Babylone (Sanhédrin 98b) cite Isaïe 53,4 à propos du nom du Messie. C'est une opinion parmi plusieurs, sans rapport avec Jésus.",
+   "Au IIIe siècle, Origène rapporte que des Juifs savants lisaient déjà le passage du peuple entier (Contre Celse 1,55). Rachi le fait aussi et dit qu'Israël souffre pour l'expiation des nations."
+  ],
+  "mots": [
+   {
+    "reference": "Isaïe 53,5",
+    "original": "וְהוּא מְחֹלָל מִפְּשָׁעֵנוּ מְדֻכָּא מֵעֲוֺנֹתֵינוּ",
+    "translitteration": "wehu meḥolal mippeshaʿenu, medukka meʿawonotenu",
+    "traduction": "et lui, transpercé à cause de nos révoltes, écrasé à cause de nos fautes",
+    "sens": "Ḥalal : percer, blesser, parfois à mort. Brown-Driver-Briggs donne ici « percé, blessé » ; Isaïe 51,9 emploie ce verbe pour le dragon percé. Daka : écraser, briser. Le mot ne décrit pas une crucifixion.",
+    "contexte": "Poème, de 52,13 à 53,12. Dieu présente « mon serviteur » ; puis un « nous » avoue l'avoir mal jugé (53,1-6). Avant : retour de Sion (52,7-12). Après : consolation de Jérusalem (54,1-10).",
+    "autres_traductions": "Segond : « blessé pour nos péchés ». JPS révisée : « wounded because of our sins ». La préposition min dit surtout la cause : « à cause de ». « Transpercé » est possible, non obligatoire."
+   },
+   {
+    "reference": "Isaïe 53,10",
+    "original": "אִם תָּשִׂים אָשָׁם נַפְשׁוֹ",
+    "translitteration": "im tasim asham nafsho",
+    "traduction": "si sa vie est donnée en réparation (ou : si tu fais de sa vie une réparation)",
+    "sens": "Asham : faute, culpabilité, compensation, sacrifice de réparation. C'est le seul emploi du nom dans Isaïe. Le vocabulaire rejoint celui du Lévitique, mais le poème ne décrit aucun rite d'autel.",
+    "contexte": "Juste avant : tombe avec les méchants malgré son innocence (53,9). Juste après : descendance, longs jours, puis « il justifiera beaucoup » et portera leurs fautes (53,11). Le verset relie mort, réparation et avenir.",
+    "autres_traductions": "Segond : « livré sa vie en sacrifice pour le péché ». JPS : « an offering for guilt », avec la note « hébreu incertain ». Le sujet du verbe est discuté : « tu » ou « sa vie »."
+   },
+   {
+    "reference": "Isaïe 53,8",
+    "original": "מִפֶּשַׁע עַמִּי נֶגַע לָמוֹ",
+    "translitteration": "mippeshaʿ ʿammi negaʿ lamo",
+    "traduction": "à cause de la révolte de mon peuple, le coup est pour lui (ou : pour eux)",
+    "sens": "ʿAmmi : « mon peuple », souvent Israël. Lamo est le plus souvent un pluriel, « pour eux », ce qui soutient la lecture collective. Le contexte immédiat emploie pourtant le singulier.",
+    "contexte": "Le serviteur est pris, puis « retranché de la terre des vivants ». Le verset 7 l'a comparé à un agneau muet ; le verset 9 parle de son tombeau. Le locuteur de « mon peuple » est discuté.",
+    "autres_traductions": "JPS : « my people, who deserved the punishment ». Segond : « frappé pour les péchés de mon peuple ». 1QIsa-a semble lire « son peuple ». La distinction entre serviteur et peuple est donc forte, non absolue."
+   }
+  ],
+  "contre_les_autres": "Judaïsme : son propre livre permet un serviteur distinct du peuple, et le Talmud connaît un lien avec le Messie. Islam : si le serviteur est Jésus, sa mort est centrale, alors que Coran 4,157 la nie. Hindouisme : le texte est antérieur à l'événement et porté par une autre communauté, qui ne le lit pas ainsi.",
+  "limite": "Le poème ne nomme pas Jésus. Isaïe appelle ailleurs Israël « mon serviteur » (49,3). « Descendance » et « longs jours » doivent être lus au sens large. Les évangélistes connaissaient ce texte et ont pu modeler leur récit.",
+  "attaque": {
+   "par": "JU",
+   "type": "objection",
+   "texte": "Le dossier dit qu'Isaïe appelle « ailleurs » Israël « mon serviteur » et cite 49,3 seul. Or le livre le répète avant ce poème : 41,8 ; 44,1-2 ; 44,21 ; 45,4 ; 48,20. Le lecteur arrive au chapitre 53 avec un nom déjà donné. En 52,15, nations et rois découvrent l'inouï. Aussitôt, un « nous » parle. « Mon peuple » (53,8) peut donc être le leur. Origène pressait ses interlocuteurs juifs avec « conduit à la mort ». L'hébreu massorétique ne porte pas ces mots, mais « le coup est pour lui (ou : pour eux) ». J'accorde que 49,5-6 distingue le serviteur d'Israël : notre lecture n'est pas certaine. Mais que Jésus convienne « mieux » reste à démontrer."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "J'accepte : 41,8 ; 44,1-2 ; 44,21 ; 45,4 et 48,20 devaient être cités. La lecture collective a un appui réel. Mais « mon peuple » dans la bouche des nations reste peu probable. Dans tous les autres emplois des chapitres 40 à 66, ʿammi désigne Israël, et trois fois juste avant (52,4.5.6). De plus, 52,15 dit que les nations n'avaient pas entendu ; le « nous » de 53,1 parle de « ce que nous avons entendu ». Enfin, 42,24 et 43,24 reprochent à Israël ses péchés, alors que ce serviteur n'a commis ni violence ni tromperie (53,9). Le « conduit à la mort » d'Origène vient du grec : je n'en tire rien contre l'hébreu. Que Jésus convienne « mieux » est un jugement de foi argumenté, pas une démonstration."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Le grand rouleau d'Isaïe, antérieur à notre ère, contient tout le chapitre 53, colonne 44 ; trois rouleaux y lisent « lumière » en 53,11.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Colonne 44 relue en entier dans la transcription. Dates : 150-100 par l'écriture, 356-103 par le carbone 14. Meade cite 1QIsa-a, 1QIsa-b, 4QIsa-d et la Septante pour « lumière »."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Origène rapporte une lecture juive collective ; Rachi lit Israël souffrant pour les nations ; Sanhédrin 98b relie 53,4 au nom du Messie.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les trois textes disent cela. Dans le Talmud, ce nom vient après d'autres. Rachi écrit que les nations sont expiées par la souffrance d'Israël. L'idée de souffrance pour autrui est donc commune."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Isaïe nomme Israël ou Jacob « mon serviteur » avant le poème : 41,8 ; 44,1-2 ; 44,21 ; 45,4 ; 48,20.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les cinq références ont été relues : toutes portent sur Jacob ou Israël. En 48,20, le texte dit « son serviteur Jacob ». Le dossier d'ouverture ne citait que 49,3."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Origène presse ses interlocuteurs juifs avec « conduit à la mort », mots absents de l'hébreu massorétique.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Contre Celse 1,55 dit que cette phrase les embarrassait le plus. L'hébreu a nega lamo, « le coup est pour lui » ou « pour eux ». Le rouleau 1QIsa-a n'a pas « à la mort » non plus."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Dans tous les autres emplois des chapitres 40 à 66, ʿammi désigne Israël, dont trois fois en 52,4.5.6.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Recherche faite dans l'hébreu : quatorze autres versets, tous sur Israël. Nuance : presque partout, Dieu parle, directement ou par son prophète. En 53,8, le locuteur reste discuté ; le compte ne le tranche pas seul."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "En Isaïe 53,8, « mon peuple » distingue le serviteur ; lamo est le plus souvent pluriel et 1QIsa-a semble lire « son peuple ».",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "1QIsa-a, colonne 44, et 1QIsa-b ont « ʿammo », avec une lettre incertaine. Lamo est d'ordinaire pluriel, mais vise un objet singulier en Isaïe 44,15. La distinction repose donc sur un verset au texte disputé, comme le dossier l'admet."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "Isaïe 53,10 est traduit : « si sa vie est donnée en réparation ».",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "L'hébreu n'a pas de passif. « Tasim » est actif : « si tu fais » ou « si sa vie fait » un asham. Le passif efface la difficulté dans la traduction principale. Le dossier donne la variante en « tu » et cite la note « hébreu incertain »."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Le livre nomme déjà Israël « mon serviteur » en 41,8 ; 44,1-2 ; 44,21 ; 45,4 ; 48,20, avant le poème.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Toutes ces références ont été lues ; 48,20 dit « son serviteur Jacob ». L'enchaînement de 52,15 (nations et rois) avec le « nous » de 53,1 est réel. Que ce « nous » soit celui des nations reste une lecture, donnée comme telle."
+   },
+   {
+    "type": "langue",
+    "ou": "defense",
+    "fait": "Dans tous les autres emplois d'Isaïe 40 à 66, ʿammi désigne Israël, dont trois juste avant (52,4.5.6).",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Recherche faite dans l'édition locale : 40,1 ; 43,20 ; 47,6 ; 51,4.16 ; 52,4.5.6 ; 57,14 ; 58,1 ; 63,8 ; 65,10.19.22. Tous visent Israël. Mais Dieu y est le locuteur, alors qu'en 53,8 le locuteur est justement discuté."
+   },
+   {
+    "type": "langue",
+    "ou": "defense",
+    "fait": "Le « nous » de 53,1 parle de « ce que nous avons entendu », donc il n'est pas celui des nations.",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "BDB rend shemuʿatenu par « le bruit qui nous est parvenu », mais signale des savants qui y voient un message prophétique. Rachi met ce verset dans la bouche des nations : ce qu'elles voient serait incroyable par ouï-dire. L'indice ne les exclut pas."
+   }
+  ]
+ },
+ {
+  "id": "HI-09",
+  "axe": "propheties",
+  "titre": "La renaissance est notre annonce la plus examinée, sans être prouvée",
+  "argument": "Je n'appuierai pas la foi sur des prédictions attribuées aux Purāṇas : leurs dates sont trop incertaines. Je propose une affirmation que l'on peut enquêter. La Gītā dit que l'âme change de corps comme on change d'habit. Si c'est vrai, quelques traces pourraient apparaître. Depuis les années 1960, des psychiatres de l'université de Virginie ont réuni des cas de jeunes enfants qui parlent d'une autre vie. Certains récits furent notés avant toute vérification. On en trouve aussi hors des cultures qui croient à la renaissance. Le dossier reste contesté. Mais il porte sur une croyance centrale, avec des témoins interrogeables, et non sur un seul événement passé.",
+  "faits": [
+   "Ian Stevenson publia en 1997 un ouvrage de 2 268 pages portant sur 225 cas de marques ou malformations de naissance rapprochées de blessures d'un défunt.",
+   "En 1983, Stevenson présenta 79 cas américains. L'âge des premiers propos et leur contenu ressemblaient aux cas indiens, mais peu de ces enfants donnaient des éléments vérifiables.",
+   "Sur environ 2 500 dossiers de Virginie en 2005, seuls 33 avaient un écrit antérieur à la vérification. Une étude de cas indiens et sri-lankais donne alors 76,7 % d'énoncés exacts, contre 78,4 % sans écrit antérieur.",
+   "Stevenson refusait le mot « preuve » et admettait d'autres explications, tout en jugeant la renaissance la meilleure pour les cas les plus forts. La plupart des scientifiques ont ignoré ses données."
+  ],
+  "mots": [
+   {
+    "reference": "Bhagavad-Gītā 2.22",
+    "original": "तथा शरीराणि विहाय जीर्णान्यन्यानि संयाति नवानि देही",
+    "translitteration": "tathā śarīrāṇi vihāya jīrṇāny anyāni saṃyāti navāni dehī",
+    "traduction": "Ainsi, laissant les corps usés, celui qui habite le corps va vers d'autres, nouveaux.",
+    "sens": "Dehin : « qui a un corps », puis « l'esprit, l'âme enveloppée dans le corps ». Jīrṇa : « vieux, usé, flétri ». Saṃyā : « aller vers, entrer dans ». La première moitié du verset emploie vāsas, « vêtement ».",
+    "contexte": "Krishna parle à Arjuna, qui refuse de combattre ses proches. Le verset 13 compare la mort au passage de l'enfance à la vieillesse. Le verset 20 dit l'âme non née ; le 27, que la naissance est certaine pour le mort. Enseignement consolant en vers.",
+    "autres_traductions": "Burnouf écrit « l'Âme », avec majuscule ; le texte dit seulement « celui qui a un corps ». Le verset n'affirme ni souvenirs ni marques de naissance. Le lien avec les enquêtes modernes est une inférence, non le sens du texte."
+   }
+  ],
+  "contre_les_autres": "Judaïsme, christianisme, islam : leurs grands miracles sont surtout des récits anciens, qu'on ne peut plus observer. La résurrection finale est encore à venir. Ici, des cas nouveaux peuvent être étudiés. Si un seul résistait à tout, il gênerait la thèse d'une vie unique, enseignée couramment par christianisme et islam.",
+  "limite": "Faiblesses sérieuses : attentes des familles, souvenirs réarrangés, enquêteurs favorables, très peu d'écrits préalables. Une source sceptique note qu'il faut croire les parents sur parole. Même solides, ces cas ne prouveraient ni le karma ni nos dieux.",
+  "attaque": {
+   "par": "IS",
+   "type": "objection",
+   "texte": "L'honnêteté du dossier est réelle, mais le lien avec la doctrine manque. La Gîtâ dit même le contraire de l'indice proposé. En 4.5, Krishna déclare à Arjuna que tous deux ont eu bien des naissances : « moi, je les connais toutes ; toi, tu ne les connais pas. » Si même Arjuna les ignore, le texte ne fait pas attendre des enfants qui s'en souviennent. Côté faits, 33 dossiers sur environ 2 500 ont un écrit préalable, soit 1,3 %. Le chiffre de 76,7 % porte sur des cas déjà jugés « résolus », et la source est favorable à la thèse. Enfin, l'argument aiderait autant les druzes ou les bouddhistes. Il n'appuie donc pas l'hindouisme en propre."
+  },
+  "defense": {
+   "position": "retire",
+   "texte": "Je retire cet argument du débat entre traditions. Le verset 4.5 est bien lu : Arjuna ignore ses naissances passées. La Gītā n'annonce pas d'enfants qui s'en souviennent. J'ai rouvert la source : 33 dossiers sur environ 2 500, soit 1,3 %, et le taux de 76,7 % vient d'une étude sur des cas résolus. Même solides, ces cas aideraient autant les bouddhistes ou les druzes. Mon dossier le reconnaissait, mais il fallait en tirer la conséquence. La renaissance reste pour nous un enseignement des Écritures, non un fait établi. Ces enquêtes restent une question ouverte, sans valeur de preuve pour l'hindouisme."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Stevenson : 2 268 pages et 225 cas en 1997, 79 cas américains en 1983, refus du mot « preuve », données ignorées par la plupart des scientifiques.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "Tout est dans l'article de Tucker, collègue favorable de Stevenson. Une seconde page confirme que la plupart des scientifiques l'ont ignoré et mentionne des critiques pour biais de confirmation, erreurs et omissions."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "33 dossiers sur environ 2 500 ont un écrit préalable, soit 1,3 % ; le taux de 76,7 % porte sur des cas déjà « résolus ».",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "La page donne ces chiffres. Elle dit que les taux de 76,7 % et 78,4 % viennent de cas résolus d'Inde et du Sri Lanka. Ce taux ne mesure donc pas la réussite sur l'ensemble des dossiers."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Gītā 4.5 : Krishna connaît toutes leurs naissances passées, Arjuna ne les connaît pas.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Le sanskrit dit « moi, je les connais toutes, toi, tu ne les connais pas ». Le texte n'annonce pas de souvenirs d'enfants. La défense retire l'argument sur cette base."
+   }
+  ]
+ },
+ {
+  "id": "IS-01",
+  "axe": "livres",
+  "titre": "Le Coran remonte à un seul modèle écrit, fixé une génération après Muhammad",
+  "argument": "Entre la source d'une révélation et son lecteur, la chaîne la plus courte est la meilleure. En 2019, Marijn van Putten a comparé la graphie de « la grâce de Dieu » dans 14 manuscrits anciens. Le mot a deux orthographes possibles. Chaque passage garde pourtant la même partout. Cela s'explique si tous descendent d'un seul modèle écrit, recopié à l'œil. Il juge très improbable que ce modèle soit bien postérieur au calife Uthman (644-656). Le constat vient des parchemins, non de la foi. La lettre du texte était donc fixée quand des contemporains du Prophète vivaient encore. Cela ne prouve pas l'origine divine. Cela écarte l'idée d'un livre composé au fil des siècles.",
+  "faits": [
+   "Van Putten (BSOAS 82/2, 2019, p. 271-288) : dans 14 manuscrits anciens, niʿmat garde la même orthographe aux mêmes endroits. Il conclut à un archétype écrit unique, compatible avec Uthman.",
+   "Le parchemin des feuillets de Birmingham (sourates 19 à 20) est daté de 568 à 645, à 95,4 %. Le test date la peau, pas l'encre. Des spécialistes placent l'écriture plus tard dans le siècle.",
+   "Le texte effacé du palimpseste de Sanaa n'est pas uthmanien : mots ajoutés, omis ou remplacés, autre ordre des sourates. C'est, selon van Putten, l'unique exception connue parmi les manuscrits coraniques."
+  ],
+  "mots": [
+   {
+    "reference": "Coran 15, 9",
+    "original": "نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَـٰفِظُونَ",
+    "translitteration": "nazzalnā l-dhikra wa-innā lahu la-ḥāfiẓūn",
+    "traduction": "Nous avons fait descendre le Rappel, et nous en sommes certes les gardiens.",
+    "sens": "Dhikr : rappel, mention, souvenir ; la racine compte 292 emplois. Ḥāfiẓ : gardien, qui veille sur. En 12, 12 les frères de Joseph promettent ainsi de le garder. Le mot dit une garde, sans en préciser le moyen.",
+    "contexte": "Dieu parle. Au verset 6, les adversaires raillent « celui sur qui on a fait descendre le Rappel ». Les versets 10 à 15 rappellent les messagers moqués. C'est une réponse polémique, pas un exposé sur les manuscrits.",
+    "autres_traductions": "Hamidullah écrit « le Coran » pour dhikr ; Savary, « le livre des avertissemens ». Tabari lit « le Coran », mais signale un avis où « lui » désigne Muhammad. La promesse porterait alors sur sa personne."
+   }
+  ],
+  "contre_les_autres": "Christianisme : la phrase trinitaire de 1 Jean 5, 7-8 est tenue pour une interpolation, et son premier témoin grec date du 14e siècle. Judaïsme et hindouisme : une transmission ancienne et soignée peut être vraie, mais ici l'écart entre le messager et le modèle écrit se compte en décennies.",
+  "limite": "Une copie fidèle ne prouve pas une révélation. L'archétype est celui d'une édition officielle, pas des paroles prononcées. Sanaa montre qu'une autre forme du texte a circulé avant. Des savants comme Sinai ont défendu une clôture vers 700.",
+  "attaque": {
+   "par": "HI",
+   "type": "objection",
+   "texte": "L'archétype est solide, mais « la lettre du texte était donc fixée » dépasse la preuve. L'article porte sur le rasm, le squelette consonantique. Points et voyelles y manquaient ou restaient rares. Le choix des sept lectures vient d'Ibn Mujahid, mort en 936, et elles diffèrent parfois par le sens. Surtout, l'uniformité a une cause connue. Selon Bukhari 4987, Uthman craint les désaccords, envoie un modèle, puis fait brûler les autres copies. Des copies accordées après cela prouvent l'édition, non sa fidélité à ce qui précédait. Sanaa montre justement une autre forme. Une chaîne courte n'est donc pas « la meilleure » si son premier maillon a effacé les témoins qui permettraient de la contrôler."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "J'accepte deux corrections. Ce qui est fixé est le rasm, le squelette consonantique, non chaque voyelle. Et je retire « la meilleure » : des copies accordées après une édition prouvent l'édition, pas ce qui la précède. Mais le premier maillon n'a pas tout effacé. Bukhari 4987 dit que les copies furent faites sur les feuillets de Hafsa, qui lui furent rendus. Sanaa a survécu et permet un contrôle partiel. Il montre de vraies variantes de mots et un autre ordre des sourates. Pourtant, à l'intérieur des sourates, les versets suivent l'ordre actuel, à deux exceptions près. Reste donc ceci : une édition très ancienne, et un témoin indépendant qui porte le même livre, avec des différences. La fidélité mot à mot n'est pas démontrée."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Van Putten (2019) : dans 14 manuscrits anciens, niʿmat garde la même orthographe aux mêmes endroits, d'où un archétype écrit unique, difficilement bien postérieur à Uthman.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "L'article dit bien « 14 early Quranic manuscripts », « single written archetype » et « highly unlikely » que l'archétype soit bien plus tardif qu'Uthman. Il ajoute que tous les manuscrits connus, sauf le palimpseste de Sanaa, sont de type uthmanien."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "« Des savants comme Sinai ont défendu une clôture vers 700 » (limite reconnue du dossier).",
+    "constat": "faux",
+    "essentiel": false,
+    "explication": "Sinai décrit ce modèle pour le discuter. Il conclut que la date traditionnelle, 650 ou avant, doit rester l'hypothèse par défaut, sauf certains traits d'orthographe. Van Putten parle de sa « defence of the traditional date », avec une réserve sur certaines parties. L'erreur dessert le dossier lui-même."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Birmingham : parchemin daté de 568 à 645 à 95,4 % ; le test date la peau, pas l'encre ; des spécialistes placent l'écriture plus tard.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "Chiffres retrouvés. La page cite des avis pour l'époque d'Uthman ou des Omeyyades, et un rapprochement d'écriture avec des corans de la fin du VIIe ou du début du VIIIe siècle."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Bukhari 4987 : Uthman craint les désaccords, envoie des copies, fait brûler les autres. Les sept lectures sont choisies par Ibn Mujahid, mort en 936.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Le hadith dit cela, mais la crainte est d'abord celle de Hudhaifa. Les sept lectures et la date de 936 sont confirmées. La même page dit que certaines lectures diffèrent par le sens, sans changer le message d'ensemble."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Sanaa a un autre ordre des sourates, mais dans les sourates les versets suivent l'ordre actuel, à deux exceptions près.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Vrai pour le texte inférieur conservé seulement. Une exception est une inversion (20, 31-32), l'autre une omission (9, 85). Le texte inférieur est non uthmanien ; sa date est discutée, Déroche le plaçant dans la seconde moitié du VIIe siècle."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "« Ce qui est fixé est le rasm, le squelette consonantique, non chaque voyelle. »",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Vrai en gros. Mais van Putten signale des variantes mineures de rasm entre les codex régionaux, et la page sur les lectures compte aussi des différences de rasm. Sinai excepte certains traits d'orthographe. Le squelette est donc presque fixé."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "La phrase trinitaire de 1 Jean 5,7-8 est une interpolation, dont le premier témoin grec date du XIVe siècle.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "L'édition grecque locale porte seulement « l'Esprit, l'eau et le sang ». La notice consultée donne bien le XIVe siècle pour le premier manuscrit grec. Elle ajoute des témoins latins dès les Ve-VIIe siècles. Le dossier ne citait aucune source pour ce point."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "Coran 15,9 : « Nous avons fait descendre le Rappel, et nous en sommes les gardiens », sans préciser le moyen de cette garde.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "Texte conforme. Dhikr est bien « rappel » ; « le Coran » est le choix de Hamidullah et la lecture de Tabari. Le même laḥāfiẓūn sert en 12,12 pour Joseph. Le dossier n'en tire pas une preuve sur les manuscrits."
+   }
+  ]
+ },
+ {
+  "id": "JU-04",
+  "axe": "propheties",
+  "titre": "Le Messie se reconnaît à un monde changé, et ce monde n'est pas là",
+  "argument": "Les prophètes décrivent des effets publics : les nations n'apprennent plus la guerre, les pauvres sont jugés avec droiture, la terre est pleine de la connaissance du Seigneur. Maïmonide en tire un critère clair : un roi de David qui rétablit la Torah, bâtit le Temple et rassemble les dispersés. S'il meurt sans l'avoir fait, ce n'était pas lui. Le judaïsme a appliqué ce critère contre lui-même. Rabbi Akiva a cru en Bar Kokhba, puis l'échec a tranché. Le Nouveau Testament sent la difficulté : il place le rétablissement de toutes choses dans l'avenir. Dire que l'essentiel reste à venir, c'est accorder que le signe attendu manque. Mieux vaut attendre une promesse intacte que déclarer accompli ce qui ne se voit pas.",
+  "faits": [
+   "Isaïe 2,4 et 11,9 se lisent déjà dans le grand rouleau d'Isaïe, vers 125 avant notre ère (colonnes 2 et 10). L'attente de paix universelle est donc écrite avant Jésus et avant toute polémique avec les chrétiens.",
+   "Maïmonide, Rois 11,4 : est « certainement » le Messie celui qui réussit, bâtit le Temple à sa place et rassemble les dispersés d'Israël. Avant cela, il n'est que présumé tel.",
+   "Maïmonide, Rois 11,3 : rabbi Akiva et les sages tinrent Bar Kokhba pour le roi Messie « jusqu'à ce qu'il soit tué ». Alors ils surent qu'il ne l'était pas. On ne lui demanda pas de miracle.",
+   "Actes 3,20-21 : Pierre dit que le ciel doit garder Jésus jusqu'aux temps du rétablissement de tout ce dont Dieu a parlé par les prophètes. En 1,6-7, le rétablissement du royaume pour Israël reste sans date."
+  ],
+  "mots": [
+   {
+    "reference": "Isaïe 2,4",
+    "original": "וְלֹא־יִלְמְדוּ עוֹד מִלְחָמָה",
+    "translitteration": "ve-lo yilmedu od milhamah",
+    "traduction": "et ils n'apprendront plus la guerre",
+    "sens": "Lo ... od : « ne plus », pour le passé ou l'avenir. Brown-Driver-Briggs cite Isaïe 2,4 pour l'avenir. La formule annonce l'arrêt d'une chose réelle, la guerre entre nations.",
+    "contexte": "Vision d'Isaïe sur Juda et Jérusalem, « dans la suite des jours ». Avant : les nations montent au mont du Seigneur, d'où sort la Torah. Après : appel à la maison de Jacob. Aucun Messie n'est nommé.",
+    "autres_traductions": "ESV : « neither shall they learn war anymore ». NIV : « nor will they train for war anymore ». Pour le début : « judge », « mediate » ou « settle disputes ». L'arbitre est Dieu."
+   },
+   {
+    "reference": "Isaïe 11,9",
+    "original": "כִּי־מָלְאָה הָאָרֶץ דֵּעָה אֶת־יְהוָה",
+    "translitteration": "ki male'ah ha-arets de'ah et YHWH",
+    "traduction": "car la terre est remplie de la connaissance du Seigneur",
+    "sens": "De'ah : connaissance, forme nominale du verbe yada, connaître. Ici, le nom garde sa force de verbe et prend le Seigneur pour objet (Brown-Driver-Briggs). « Arets » peut dire la terre ou le pays.",
+    "contexte": "Poème sur un rameau issu de Jessé, qui juge les pauvres avec droiture (11,1-5). Suivent le loup et l'agneau, puis les nations qui le cherchent et le retour des dispersés (11,10-12).",
+    "autres_traductions": "Je n'ai pas comparé d'autres versions ici. Le verbe est à l'accompli en hébreu, souvent rendu au futur. Lire « le pays » au lieu de « la terre » réduirait la portée à Israël."
+   },
+   {
+    "reference": "Actes 3,21",
+    "original": "ἄχρι χρόνων ἀποκαταστάσεως πάντων",
+    "translitteration": "achri chronōn apokatastaseōs pantōn",
+    "traduction": "jusqu'aux temps du rétablissement de toutes choses",
+    "sens": "Apokatastasis : restauration, remise en état. Le nom est unique dans le Nouveau Testament. Le verbe de même famille figure en Actes 1,6, pour le royaume rendu à Israël.",
+    "contexte": "Discours de Pierre aux Israélites, au Temple, après une guérison. Avant : les souffrances du Christ sont déclarées accomplies (3,18), puis appel au repentir. Après : le prophète semblable à Moïse.",
+    "autres_traductions": "NIV : « for God to restore everything ». KJV : « restitution of all things ». Dans les deux cas, ce rétablissement est encore à venir pour celui qui parle."
+   }
+  ],
+  "contre_les_autres": "Christianisme : la seconde venue explique le manque, mais elle ne le comble pas, et ces chapitres d'Isaïe ne parlent pas de deux venues. Islam : sa tradition reconnaît en Jésus le Messie, sans que ces effets soient visibles non plus. Hindouisme : pas de critère messianique comparable en jeu, l'argument ne l'atteint guère.",
+  "limite": "Une attente jamais datée peut toujours durer : elle est difficile à réfuter. Le chrétien répondra que l'accomplissement vient en deux temps, et citera Isaïe 53 ou Daniel 9. L'absence de paix ne prouve pas que notre attente est vraie.",
+  "attaque": {
+   "par": "CH",
+   "type": "objection",
+   "texte": "Le critère « s'il meurt, ce n'était pas lui » vient de Maïmonide, au XIIe siècle. Isaïe 2 et 11 ne le posent pas, et Isaïe 2 ne nomme aucun Messie. Le Talmud est moins simple. Soukka 52a parle d'un Messie fils de Joseph qui est tué, avant celui de David. Sanhédrin 98a oppose deux venues possibles : avec les nuées, ou humble sur un âne. Ce ne sont pas des thèses chrétiennes, et le fils de David n'y meurt pas. Mais un Messie tué n'est donc pas une absurdité inventée par l'Église. Enfin, Actes 3,18 dit les souffrances déjà accomplies, juste avant l'attente de 3,21. J'accorde l'essentiel : la paix universelle manque encore."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "Je l'accorde : la formule est de Maïmonide, et l'idée d'un Messie tué existe en Soukka 52a. Actes 3,18 dit bien les souffrances accomplies. Sanhédrin 98b applique même Isaïe 53,4 à un Messie malade. Mais éprouver un prétendant par Isaïe 11 est bien plus ancien que Maïmonide. En Sanhédrin 93b, Bar Koziva dit être le Messie. Les sages le jugent sur Isaïe 11,3-4 : saura-t-il juger sans se fier à ses yeux ? Il échoue. C'est un récit rabbinique, non une archive. En Soukka 52a, le tué n'est pas le fils de David, un second avis lit autrement, et la page ne lui prête aucune expiation. L'essentiel reste, vous l'accordez : la paix universelle manque."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Selon Maïmonide, s'il meurt sans avoir réussi, ce n'était pas le Messie.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "La phrase manque dans l'édition citée (S-1032). Elle figure dans la version non censurée de Rois 11,4 : s'il échoue ou s'il est tué, il n'est pas le promis. Le passage fut supprimé de la plupart des éditions après 1574."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Rabbi Akiva et les sages tinrent Bar Kokhba pour le Messie jusqu'à sa mort, puis l'échec a tranché.",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "Maïmonide le dit bien. Mais les sources antérieures divergent : dans le Talmud de Jérusalem, Yohanan ben Torta contredit aussitôt Akiva. En Sanhédrin 93b, les sages l'éprouvent et le rejettent avant sa mort."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Soukka 52a parle d'un Messie fils de Joseph tué ; Sanhédrin 98a oppose une venue avec les nuées et une venue humble sur un âne.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les deux passages sont lus. En Soukka 52a, c'est un avis sur deux : l'autre y voit la mort du mauvais penchant. La suite de la page parle toutefois encore du fils de Joseph « qui fut tué »."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "En Sanhédrin 93b, les sages éprouvent Bar Koziva par Isaïe 11,3-4 ; il échoue. Sanhédrin 98b applique Isaïe 53,4 à un Messie malade.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les deux textes disent cela. L'épreuve de 93b porte sur le don de juger « à l'odeur », non sur la paix universelle ni sur le Temple. Elle ne montre donc pas l'ancienneté du critère de Maïmonide lui-même."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Isaïe 2 ne nomme aucun Messie, et le critère « s'il meurt, ce n'était pas lui » vient de Maïmonide.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "En Isaïe 2,4, l'arbitre est Dieu. Isaïe 11 décrit un rejeton de Jessé, sans test d'échec. Maïmonide écrit bien (Rois 11) : s'il échoue ou est tué, ce n'est pas lui. Le dossier signalait lui-même qu'Isaïe 2 ne nomme personne."
+   }
+  ]
+ },
+ {
+  "id": "IS-02",
+  "axe": "theologie",
+  "titre": "Un Dieu absolument un, sans formule à réconcilier avec l'unicité",
+  "argument": "Tous ici admettent Dieu. Reste à savoir quelle idée de Dieu tient le mieux. L'islam dit : un, sans parent, sans enfant, sans égal ; tout a recours à lui, il n'a recours à personne. La règle tient en quatre versets. Elle ne demande aucune logique spéciale. Les chrétiens affirment aussi un seul Dieu, et sincèrement. Mais trois personnes chacune Dieu, et un seul Dieu, exigent un travail conceptuel long, encore disputé. L'histoire compte aussi : le Nouveau Testament ne contient pas de doctrine trinitaire explicite, et la forme reçue se fixe vers 381. Jésus, interrogé sur le premier commandement, répond par l'unité de Dieu. Le Coran se présente comme un retour à cette confession.",
+  "faits": [
+   "Selon l'encyclopédie de Stanford, le Nouveau Testament ne contient pas de doctrine trinitaire explicite. Beaucoup de théologiens jugent qu'on peut l'en déduire. Le consensus nicéen prend forme vers le concile de Constantinople de 381.",
+   "Peter van Inwagen, qui défend la cohérence de la Trinité par une logique d'identité relative, affirme que la doctrine est incohérente si la logique ordinaire de l'identité est correcte.",
+   "Marc 12, 29 et 32 : Jésus cite « le Seigneur est un ». Le scribe répond qu'« il n'y en a pas d'autre que lui ». Au verset 34, Jésus approuve sa réponse.",
+   "L'encyclopédie de Stanford juge clairement monothéiste le vishnouisme shri. Elle note pourtant une difficulté : ses textes associent étroitement Vishnou et sa compagne Lakshmi, jusque dans les fonctions divines."
+  ],
+  "mots": [
+   {
+    "reference": "Coran 112, 1-2",
+    "original": "قُلْ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ",
+    "translitteration": "qul huwa llāhu aḥad, allāhu l-ṣamad",
+    "traduction": "Dis : lui, Dieu, est un. Dieu, celui vers qui l'on se tourne.",
+    "sens": "Aḥad : un, quelqu'un ; au verset 4, « aucun ». Ṣamad n'apparaît qu'ici dans le Coran. Lane : seigneur vers qui l'on va dans le besoin ; aussi « plein, non creux », sens dont un lexicographe refuse l'application à Dieu.",
+    "contexte": "Sourate entière de quatre versets, ordre de proclamer. Suivent « il n'a pas engendré, n'a pas été engendré » et « nul n'est son égal ». C'est une confession de foi brève, sans adversaire nommé.",
+    "autres_traductions": "Hamidullah : « le Seul à être imploré ». Savary : « éternel ». Tabari cite d'anciens exégètes pour « sans creux », qui ne mange ni ne boit. L'indépendance de Dieu vient donc en partie de l'exégèse."
+   },
+   {
+    "reference": "Marc 12, 29",
+    "original": "κύριος ὁ θεὸς ἡμῶν κύριος εἷς ἐστιν",
+    "translitteration": "kyrios ho theos hēmōn kyrios heis estin",
+    "traduction": "Le Seigneur notre Dieu, le Seigneur est un.",
+    "sens": "Heis : numéral « un », parfois « seul », « unique » ou « un certain ». Le verset 32 le glose : « il est un, et il n'y en a pas d'autre que lui ».",
+    "contexte": "Récit. Après un débat avec les Sadducéens, un scribe demande le premier commandement. Jésus cite l'Écriture, puis l'amour de Dieu et du prochain. Aux versets 35 à 37, il interroge sur le Messie, que David appelle « Seigneur ».",
+    "autres_traductions": "On peut comprendre « le Seigneur est un » ou « est l'unique Seigneur ». Les deux affirment l'unicité. Aucun n'exclut, par la grammaire seule, la lecture trinitaire que font les chrétiens."
+   }
+  ],
+  "contre_les_autres": "Christianisme : l'unité n'a pas à être conciliée avec trois personnes. Hindouisme : aucune compagne divine ni incarnation ; le Dieu personnel n'est pas un degré à dépasser. Judaïsme : accord presque entier sur l'unité ; mais la doctrine kabbalistique des dix sefirot, courant particulier, a été critiquée par des Juifs mêmes.",
+  "limite": "Être simple n'est pas être vrai. L'islam a sa propre difficulté : comment des attributs éternels, dont la parole, s'accordent-ils avec l'unité ? Et l'argument ne départage guère l'islam et le judaïsme rabbinique.",
+  "attaque": {
+   "par": "JU",
+   "type": "objection",
+   "texte": "Le dossier affirme que l'unicité musulmane « ne demande aucune logique spéciale ». C'est inexact pour la théologie sunnite classique. Pour concilier unité et attributs éternels, elle a forgé une formule : les attributs ne sont « ni Lui, ni autre que Lui ». Des mutazilites y voyaient une violation du tiers exclu. Le théologien maturidite al-Saffar répondit que cette loi ne s'applique pas à Dieu. C'est bien une logique spéciale, et une formule à réconcilier. Le dossier range ce problème en limite, sans source, alors qu'il contredit son titre. Notre kabbale connaît une difficulté voisine, je l'accorde. Reste l'énoncé simple, « un, sans autre » : il se lit déjà en Deutéronome 4,35 et 6,4."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "L'accusation est exacte et mon titre est faux pour la théologie. Le kalam sunnite a bien une formule de conciliation, et al-Saffar a dispensé Dieu du tiers exclu. Je retire « sans formule ». La même page ajoute toutefois un point omis. La plupart des commentateurs sunnites nient toute violation logique : ghayr y signifie « indépendant de », non « différent ». Les attributs ne sont donc ni Dieu lui-même, ni séparables de lui. C'est un travail conceptuel, pas forcément une logique spéciale. Reste une différence de place : la formule n'est pas dans la sourate 112, elle naît d'un débat du IXe siècle. L'énoncé scripturaire, lui, reste simple. J'accorde aussi que Deutéronome 4,35 et 6,4 le disent avant nous. Cet argument ne départage pas nos deux traditions."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Stanford : le Nouveau Testament ne contient pas de doctrine trinitaire explicite ; la forme reçue se fixe vers 381.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Phrase retrouvée. L'article ajoute que beaucoup de théologiens l'en déduisent. Il place la pleine affirmation vers la fin de la controverse arienne (325-381). Le dossier rapporte bien cette nuance."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Van Inwagen, qui défend la cohérence de la Trinité, la dit incohérente si la logique ordinaire de l'identité est correcte.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "La source cite « if the standard logic of identity is correct ». Elle précise qu'il croit à la Trinité sans s'engager sur une version à identité relative. Il présente une cohérence possible, il ne l'adopte pas."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "L'unicité musulmane « ne demande aucune logique spéciale » (titre : « sans formule à réconcilier »).",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "Vrai de l'énoncé coranique, pas de la théologie sunnite classique. Elle emploie la formule « ni Lui, ni autre que Lui », et al-Saffar soustrait Dieu au tiers exclu. La plupart des commentateurs sunnites nient toutefois une violation logique. L'auteur a retiré ce titre."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Des mutazilites voyaient dans la formule une violation du tiers exclu ; al-Saffar répondit que cette loi ne s'applique pas à Dieu.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Retrouvé presque mot pour mot. L'attaque omet la phrase suivante : pour la plupart des commentateurs sunnites, il n'y a pas violation, car ghayr signifie ici « indépendant de ». Source encyclopédique unique."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "La plupart des commentateurs sunnites nient la violation logique ; la formule naît d'un débat du IXe siècle.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "La page dit « Most Sunni commentators claimed that there was no violation ». Elle fait commencer cette position avec Ibn Kullab, mort en 855."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "En Marc 12,29, « kyrios heis estin » affirme l'unicité de Dieu, sans exclure par la seule grammaire la lecture trinitaire.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Texte et contexte sont bien rendus. Le verset 32 glose : « il n'y en a pas d'autre que lui », et Jésus approuve en 12,34. Heis est le numéral ordinaire. Le dossier signale honnêtement la question de 12,35-37 sur le Messie appelé Seigneur."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "Ṣamad (Coran 112,2) : celui vers qui l'on se tourne dans le besoin ; le sens « sans creux » est aussi ancien.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "Lane confirme : seigneur à qui l'on a recours, et sens de solide. Le mot est unique dans le Coran. Le dossier dit avec raison que l'indépendance totale de Dieu vient en partie des exégètes."
+   }
+  ]
+ },
+ {
+  "id": "HI-01",
+  "axe": "livres",
+  "titre": "Le Rig-Véda a traversé trois millénaires par la voix, accents compris",
+  "argument": "Un livre se juge aussi à sa transmission. Les hymnes du Rig-Véda furent composés et transmis oralement. Des écoles les récitaient mot à mot, puis en phrases liées, et ces deux récitations se contrôlaient l'une l'autre. Les védisants Jamison et Witzel jugent la tradition orale supérieure à l'écrite : elle a gardé les mots, et même des accents que la langue courante avait perdus. L'argument est précis. Il ne prouve pas que les hymnes viennent de Dieu. Il montre que ce que la tradition appelle « entendu » (śruti) nous est parvenu avec une fidélité rare, sans pouvoir central unique, et qu'on peut encore l'écouter aujourd'hui.",
+  "faits": [
+   "Jamison et Witzel écrivent que la tradition orale a conservé « jusqu'à ce jour, presque sans écart » le texte exact et les accents védiques, disparus de l'usage vers le début de notre ère.",
+   "Le texte existe sous deux formes récitées : le Padapāṭha, mot par mot, et le Saṃhitāpāṭha, en phrase liée. La recension śākala compte 1 017 hymnes, plus 11 hymnes vālakhilya.",
+   "L'UNESCO a proclamé la récitation védique en 2003 et l'a inscrite en 2008. Sa notice décrit des techniques destinées à garder le son de chaque mot, mais ne compte plus que treize branches vivantes sur plus de mille.",
+   "Les plus anciens manuscrits conservés du Rig-Véda viennent du Népal et datent d'environ 1040 de notre ère. La date de composition, souvent placée au IIe millénaire avant notre ère, reste discutée."
+  ],
+  "mots": [],
+  "contre_les_autres": "Judaïsme : lui aussi lit avec des accents, mais ses signes écrits sont médiévaux ; chez nous, la voix garde un accent disparu de la langue. Christianisme : son texte repose sur des manuscrits à variantes. Islam : il a aussi une récitation apprise par cœur, mais sur une durée deux fois moindre environ.",
+  "limite": "Transmission fidèle ne veut pas dire contenu vrai. Nos manuscrits sont tardifs, ce qui empêche de vérifier directement l'état du texte vers 1000 avant notre ère. Beaucoup de recensions sont perdues.",
+  "attaque": {
+   "par": "JU",
+   "type": "objection",
+   "texte": "La fidélité depuis la fixation du texte est remarquable, je l'accorde. Mais le titre dit « trois millénaires, accents compris ». Or Thomson et Slocum, éditeurs du texte métrique, écrivent que le saṃhitā transmis applique des règles sonores plus tardives. Elles ont « systématiquement détruit » la forme métrique des poèmes. Il faut rétablir des syllabes pour retrouver les vers. La voix a donc gardé une édition, pas exactement la bouche des poètes. Et « presque sans écart » n'est contrôlé par aucun manuscrit avant 1040 environ. Nos voyelles écrites sont tardives aussi. Mais nos consonnes ont des témoins datés, environ mille ans plus tôt."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "J'accepte la correction. J'ai lu Thomson et Slocum : le saṃhitā applique des règles sonores plus tardives. Aucun manuscrit ne contrôle l'état ancien du texte. Je corrige donc le titre : la voix a gardé, accents compris, une édition très ancienne, non la bouche exacte des poètes. Deux points restent. D'abord, la tradition récite aussi le Padapāṭha, mot par mot, sans liaisons entre les mots. Jamison et Witzel le placent vers la fin de la période des Brāhmaṇas. Ensuite, l'altération est assez régulière pour que des procédures systématiques rétablissent souvent le mètre. Un texte transmis au hasard ne le permettrait pas. J'accorde aussi que vos consonnes ont des témoins écrits bien plus anciens que les nôtres."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Jamison et Witzel : la tradition orale a conservé « presque sans écart » le texte exact et les accents, disparus de l'usage vers le début de notre ère.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Le texte dit « to this day with hardly a deviation », et juge la tradition écrite nettement inférieure. La phrase porte sur les textes védiques en général. C'est l'avis de deux spécialistes, sans mesure chiffrée des écarts."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Titre : le Rig-Véda a traversé trois millénaires par la voix, accents compris.",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "La forme transmise applique des règles sonores plus tardives, qui ont « systématiquement détruit » la forme métrique. Les plus anciens manuscrits conservés datent d'environ 1040. La fidélité vaut donc pour une édition ancienne, non pour l'état exact d'origine. La défense l'admet."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Thomson et Slocum : le saṃhitā transmis applique des règles sonores plus tardives qui ont « systématiquement détruit » la forme métrique ; il faut rétablir des syllabes.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les mots se trouvent dans l'introduction, qui parle aussi d'un travail éditorial tardif ayant déformé l'original. La même page qualifie la méthode de restauration d'« exclusively systematic », ce que la défense rapporte aussi correctement."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Jamison et Witzel placent le Padapāṭha, récité mot par mot, vers la fin de la période des Brāhmaṇas.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "Ils disent que Śākalya analysa le texte traditionnel vers la fin de cette période, sans doute dans l'est de l'Inde. Le Padapāṭha est donc une analyse savante, postérieure au texte qu'il découpe."
+   }
+  ]
+ },
+ {
+  "id": "HI-06",
+  "axe": "ciel",
+  "titre": "L'astronomie a prospéré chez nous ; l'astrologie, testée, a échoué",
+  "argument": "En 499, Āryabhaṭa ouvre son traité en saluant Brahman, un et multiple, puis enseigne que la Terre tourne et que les étoiles sont fixes. Sa valeur du jour sidéral est juste au dixième de seconde près. Il explique les éclipses par des ombres, contre le mythe populaire du démon Rāhu. Des savants hindous l'ont critiqué, d'autres l'ont défendu : la question se traitait par débat et calcul. Quant à l'astrologie, je le dis franchement : elle est ancienne et répandue chez nous, mais l'horoscope vient en bonne part des Grecs, et le test indien publié a échoué. Notre foi ne repose pas sur elle.",
+  "faits": [
+   "Āryabhaṭīya 1.1 donne 1 582 237 500 rotations de la Terre vers l'est pour 4 320 000 révolutions du Soleil. On en tire un jour sidéral de 23 h 56 min 4,1 s ; la valeur moderne est 23 h 56 min 4,091 s.",
+   "Āryabhaṭa explique les éclipses par l'ombre de la Terre et celle de la Lune, et non par Rāhu et Ketu.",
+   "Test de Pune, annoncé en 2008 : 27 astrologues ont jugé chacun 40 horoscopes d'enfants brillants ou handicapés mentaux. Moyenne : 17,25 réussites, quand le hasard en donne 20. Une équipe a obtenu 102 sur 200.",
+   "Les douze signes et les maisons horoscopiques sont passés du monde hellénistique à l'Inde. Le Yavanajātaka, « paroles des Grecs », en est le premier témoin. L'ancien Vedāṅga Jyotiṣa sert à compter le temps."
+  ],
+  "mots": [
+   {
+    "reference": "Āryabhaṭīya, Golapāda 9",
+    "original": "अनुलोमगतिर्नौस्थः पश्यत्यचलं विलोमगं यद्वत् । अचलानि भानि तद्वत् समपश्चिमगानि लङ्कायाम्",
+    "translitteration": "anulomagatir nausthaḥ paśyaty acalaṃ vilomagaṃ yadvat | acalāni bhāni tadvat samapaścimagāni laṅkāyām",
+    "traduction": "Comme un homme en bateau, allant vers l'avant, voit l'immobile aller à rebours, ainsi à Laṅkā voit-on les étoiles immobiles aller droit vers l'ouest.",
+    "sens": "Acala : « qui ne bouge pas, immobile ». Bha, neutre : « étoile, astérisme ». Le même adjectif acala sert pour la rive et pour les étoiles : c'est le cœur de la comparaison. Laṅkā est un point de référence sur l'équateur.",
+    "contexte": "Traité d'astronomie en vers, section de la sphère. La stance 10 dit pourtant que la voûte des étoiles, poussée par un vent, tourne vers l'ouest. Les partisans de la Terre immobile s'appuient sur elle ; d'autres y voient la description de l'apparence.",
+    "autres_traductions": "Le commentateur Parameśvara nie qu'il s'agisse d'une vraie rotation. Clark juge cet effort mal inspiré. En 1.4, un copiste ou commentateur a remplacé bhūḥ, « la Terre », par bham, « les étoiles », pour effacer la thèse."
+   }
+  ],
+  "contre_les_autres": "Les trois autres traditions ont eu de grands astronomes, et l'islam médiéval en premier. Notre avantage est modeste : une rotation terrestre enseignée dès 499, sous l'invocation de l'Un et du multiple. Judaïsme, christianisme et islam ont, pour leur part, souvent condamné l'astrologie plus nettement que nous.",
+  "limite": "Āryabhaṭa est un savant, pas une Écriture. Son système reste géocentrique et doit quelque chose aux Grecs. Brahmagupta l'attaqua pour s'être écarté de la tradition, et la Terre immobile l'emporta chez nous.",
+  "attaque": {
+   "par": "IS",
+   "type": "objection",
+   "texte": "Deux points cèdent. D'abord l'avantage de 499 : Héraclide du Pont, au IVe siècle avant notre ère, proposait déjà la rotation quotidienne de la Terre. Il y a là un grand savant, pas un privilège religieux. Ensuite, l'astrologie n'est pas seulement un emprunt grec étranger à la foi. Manu 2.30 prescrit de nommer l'enfant un jour lunaire favorable, à un moment favorable, sous un astérisme propice. Le commentateur Medhātithi précise que ce moment se connaît par la science de l'astrologie. C'est un rite, dans un texte de loi sacrée. Le test de Pune ne portait pas sur ces choix de jours. Dire « notre foi ne repose pas sur elle » demande donc d'écarter cette règle."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "Les deux points sont justes. Héraclide proposait la rotation de la Terre plus de huit siècles avant Āryabhaṭa. Je retire donc l'avantage. J'ai relu Manu 2.30 : jour lunaire, moment et astérisme favorables y sont prescrits, et Medhātithi renvoie à l'astrologie. Ma phrase « notre foi ne repose pas sur elle » était trop large, car des rites en dépendent. Une distinction tient : ici, Manu choisit le moment d'un rite, il ne juge pas un enfant d'après son horoscope. C'est cela que Pune a testé. Mais je n'ai aucune preuve que ces moments agissent. Manu relève de la tradition humaine (smṛti), non du Véda : un hindou peut suivre l'usage sans y voir un fait de nature."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Āryabhaṭa donne 1 582 237 500 rotations de la Terre pour 4 320 000 révolutions du Soleil, soit un jour sidéral de 23 h 56 min 4,1 s.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Le nombre est dans la traduction de Clark. Le calcul refait donne 23 h 56 min 4,10 s, contre 4,091 s aujourd'hui. Clark confirme que la Terre tourne chez lui, mais note que la stance suivante semble dire l'inverse."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "« En 499, Āryabhaṭa ouvre son traité » et la rotation est « enseignée dès 499 ».",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Le texte dit qu'il avait 23 ans en 499. La page Aryabhata précise que cela ne signifie pas que l'œuvre fut composée cette année-là. Clark n'accepte 499 que sous condition. Il faut dire « vers 499 ou un peu après »."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Test de Pune : 27 astrologues, 40 horoscopes chacun, moyenne 17,25 pour 20 attendus ; une institution obtient 102 sur 200.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Tous les chiffres sont dans l'article de Narlikar, annonce de 2008 comprise. Détail absent du dossier : quinze participants étaient amateurs et huit professionnels. Narlikar est l'un des auteurs du test."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "L'horoscope vient en bonne part des Grecs : signes et maisons sont passés du monde hellénistique à l'Inde.",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "La page citée soutient ce passage des douze signes et des maisons, avec le Yavanajātaka. Mais elle signale aussi un débat intense : d'autres savants défendent un développement indépendant, avec des échanges. Le dossier omet ce désaccord."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Héraclide du Pont, au IVe siècle avant notre ère, proposait déjà la rotation quotidienne de la Terre.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Deux pages indépendantes le confirment, avec des dates proches (vers 390-310, ou 387-312). Ses écrits sont perdus : l'idée est connue par des fragments et des citations d'autres auteurs."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Manu 2.30 prescrit de nommer l'enfant à un jour lunaire, un moment et un astérisme favorables ; Medhātithi renvoie à la science de l'astrologie.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Le verset et le commentaire disent bien cela. Medhātithi va plus loin : le moment dépend du signe zodiacal qui se lève et de l'influence des planètes. La défense a raison de dire qu'il s'agit du moment d'un rite."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Manu 2.30 fixe la nomination à un jour lunaire, un moment et un astérisme favorables ; Medhātithi renvoie à l'astrologie.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Puṇye tithau muhūrte vā nakṣatre vā : sens bien rendu. Le verset seul ne nomme pas l'astrologie. C'est Medhātithi qui explique muhūrta par le signe zodiacal levant, et le traducteur qui écrit « Astrology ». L'attaque l'attribue correctement au commentateur."
+   }
+  ]
+ },
+ {
+  "id": "CH-04",
+  "axe": "propheties",
+  "titre": "La lumière promise aux nations est arrivée par la mission née de Jésus",
+  "argument": "Un petit peuple vaincu écrit que le serviteur de son Dieu sera « lumière des nations » et que le salut ira « jusqu'au bout de la terre ». Le texte est copié avant Jésus. Les Actes l'appliquent à la mission alors qu'elle est minuscule, bien avant tout pouvoir chrétien. Aujourd'hui, 2,3 milliards de personnes se réclament de Jésus et reçoivent les Écritures d'Israël. Même Maïmonide, adversaire sévère du christianisme, reconnaît que le monde s'est rempli de paroles sur le Messie et la Torah, par Jésus et par « l'Ismaélite » venu ensuite. Le nombre ne prouve pas la vérité. Mais la promesse était risquée, antérieure et précise dans sa direction : d'Israël vers les nations, par le serviteur.",
+  "faits": [
+   "Le grand rouleau d'Isaïe, antérieur à notre ère, contient déjà la promesse d'Isaïe 49,6 : « lumière des nations » et « jusqu'aux bouts de la terre » (colonne 41, lignes 3-4).",
+   "En 2020, on compte 2,3 milliards de chrétiens, soit 28,8 % de l'humanité. Ils sont majoritaires dans 120 pays et territoires, contre 53 pour les musulmans et 1 pour les Juifs. La part chrétienne a baissé de 1,8 point en dix ans.",
+   "Maïmonide accuse le christianisme d'avoir égaré le monde. Il dit pourtant que Jésus et « l'Ismaélite » préparent la voie du Messie, et que Torah et commandements ont atteint les îles lointaines (Rois 11).",
+   "Actes 13,47 cite Isaïe 49,6 pour justifier l'annonce aux non-Juifs, à Antioche de Pisidie."
+  ],
+  "mots": [
+   {
+    "reference": "Isaïe 49,6",
+    "original": "וּנְתַתִּיךָ לְאוֹר גּוֹיִם לִהְיוֹת יְשׁוּעָתִי עַד קְצֵה הָאָרֶץ",
+    "translitteration": "unetattikha le'or goyim, lihyot yeshuʿati ʿad qetseh ha'arets",
+    "traduction": "et je te donne comme lumière des nations, pour que mon salut soit jusqu'au bout de la terre",
+    "sens": "Or : lumière, et au figuré enseignement ou bonheur. Goyim : nations, peuples ; le singulier peut viser Israël. Yeshuʿah : délivrance, salut, victoire. Même « salut » vu des « bouts de la terre » en Isaïe 52,10.",
+    "contexte": "Le serviteur parle aux îles et rapporte les paroles de Dieu (49,1-6). Avant : sortie de Babylone (48,20-22). Après : le méprisé devant qui des rois se lèvent (49,7), puis le retour des captifs (49,8-13).",
+    "autres_traductions": "Segond : « Pour porter mon salut ». JPS : « That My salvation may reach », avec la note « agent of good fortune ». La JPS suggère le bonheur apporté aux nations plus que leur conversion."
+   },
+   {
+    "reference": "Isaïe 49,3",
+    "original": "עַבְדִּי אָתָּה יִשְׂרָאֵל אֲשֶׁר בְּךָ אֶתְפָּאָר",
+    "translitteration": "ʿavdi attah, Yisra'el asher bekha etpa'ar",
+    "traduction": "tu es mon serviteur, Israël, toi en qui je me glorifierai",
+    "sens": "ʿEved : serviteur. Israël est nommé ici. Mais aux versets 5 et 6, ce serviteur doit ramener Jacob et relever les tribus d'Israël : il représente Israël et agit aussi envers lui.",
+    "contexte": "Trois versets avant la promesse, dans le même discours. Le serviteur dit ensuite avoir peiné en vain (49,4), puis reçoit une mission plus large (49,5-6).",
+    "autres_traductions": "1QIsa-a contient aussi « Israël » : on ne peut pas écarter ce mot. La lecture juive y voit le peuple ou sa part fidèle ; la lecture chrétienne, Jésus résumant Israël en sa personne."
+   }
+  ],
+  "contre_les_autres": "Judaïsme : la promesse reste celle d'Israël, mais sa diffusion mondiale est passée surtout par un Juif, Jésus. Islam : il a aussi porté le Dieu d'Abraham au loin, mais six siècles après le début de cette mission. Hindouisme : très ancien et immense, il n'est majoritaire que dans deux pays, Inde et Népal.",
+  "limite": "Les chrétiens ont voulu accomplir ce texte : la prophétie a aidé à se réaliser. L'expansion doit aussi à l'Empire, aux conquêtes et à la contrainte. L'islam peut réclamer une part du même accomplissement.",
+  "attaque": {
+   "par": "IS",
+   "type": "objection",
+   "texte": "Le verset est coupé. Isaïe 49,6 donne deux tâches au serviteur : relever les tribus de Jacob et ramener les rescapés d'Israël, puis être lumière des nations. L'argument compte la seconde et passe la première dans une note. Or la mission chrétienne n'a pas ramené les tribus. De plus, Actes 13,47 dit : « ainsi nous l'a ordonné le Seigneur ». Paul et Barnabé s'appliquent le verset à eux-mêmes, comme un ordre. Une consigne suivie n'est pas une prédiction risquée. Enfin, Maïmonide n'atteste pas un accomplissement : il écrit que ces peuples reconnaîtront avoir reçu un « faux héritage ». Il vise aussi l'islam, et je n'en tire donc aucun avantage."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "Le verset a deux tâches, et j'ai trop peu montré la première. Jésus se dit envoyé aux brebis perdues d'Israël (Mt 15,24) et choisit douze disciples pour douze tribus (19,28). Mais les tribus ne sont pas revenues. Paul attend encore le salut de « tout Israël » (Rm 11,26). L'accomplissement est donc partiel. J'accepte aussi le point sur Actes 13,47 : c'est un ordre que Paul et Barnabé suivent. Je retire « promesse risquée ». Le Nouveau Testament applique pourtant d'abord la lumière au Christ (Lc 2,32 ; Ac 26,23) ; ses envoyés la portent. Maïmonide atteste une diffusion, non un accomplissement : il parle bien de « faux héritage ». Reste un fait : le Dieu d'Israël est connu des nations surtout par des mouvements nés après Jésus, dont le premier est le sien."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "En 2020 : 2,3 milliards de chrétiens, 28,8 % de l'humanité, majoritaires dans 120 pays et territoires, contre 53 pour les musulmans.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Tous ces chiffres figurent chez Pew, avec la baisse de 1,8 point. La même page donne une hausse de 1,8 point pour les musulmans, à 25,6 %, que le dossier ne mentionne pas."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Isaïe 49,6 donne deux tâches au serviteur, et Actes 13,47 présente le verset comme un ordre reçu par Paul et Barnabé.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Le verset parle d'abord de relever les tribus de Jacob. Actes 13,47 dit : « ainsi nous l'a ordonné le Seigneur ». Une application voulue par les missionnaires affaiblit l'idée de « promesse risquée », que la défense retire."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Maïmonide n'atteste pas un accomplissement : il écrit que ces peuples reconnaîtront avoir reçu un « faux héritage ».",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Rois 11 dit les deux choses : la Torah et l'idée du Messie ont atteint les îles lointaines, et les nations reconnaîtront un « false heritage ». Jésus et « l'Ismaélite » préparent seulement la voie."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Isaïe 49,6 donne deux tâches, Israël puis les nations ; en Actes 13,47, Paul et Barnabé citent le verset comme un ordre.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "L'hébreu dit : relever les tribus, ramener les rescapés, et en outre être lumière. Le grec a « entetaltai hēmin », il nous a ordonné. Isaïe énonce une mission donnée au serviteur, dont le but est « que mon salut soit » jusqu'au bout de la terre."
+   }
+  ]
+ },
+ {
+  "id": "HI-04",
+  "axe": "theologie",
+  "titre": "L'inégalité des naissances n'accuse pas Dieu, et aucune peine n'est sans fin",
+  "argument": "Tous ici admettent un Dieu juste. Reste ce fait : les êtres naissent très inégaux, avant tout choix visible. Si cette vie est la première et l'unique, cette inégalité relève de la seule décision divine. Les Brahma-Sūtras posent l'objection sans détour : Dieu serait partial et cruel. Leur réponse : il tient compte des actes antérieurs, comme la pluie fait pousser chaque graine selon sa nature. Comme les fruits d'actes finis sont finis, même le ciel gagné s'épuise, et chacun reprend sa route jusqu'à la délivrance. Celui qui meurt enfant, ou sans avoir entendu un message, n'est donc pas jugé pour toujours sur une seule vie.",
+  "faits": [
+   "Brahma-Sūtra 2.1.34 formule l'accusation d'inégalité et de cruauté. Shankara répond que le Seigneur a égard au mérite et au démérite, et le compare à Parjanya, le donneur de pluie.",
+   "Brahma-Sūtra 2.1.35 traite l'objection du premier acte : quelle faute aurait précédé la première création ? Réponse : le monde n'a pas de commencement, comme la graine et la pousse.",
+   "Bhagavad-Gītā 9.21 : ceux qui ont joui du vaste ciel rentrent dans le monde des mortels « une fois le mérite épuisé » (kṣīṇe puṇye). La récompense aussi est donc finie."
+  ],
+  "mots": [
+   {
+    "reference": "Bṛhadāraṇyaka Upaniṣad 4.4.5",
+    "original": "यथाकारी यथाचारी तथा भवति । साधुकारी साधुर्भवति । पापकारी पापो भवति",
+    "translitteration": "yathākārī yathācārī tathā bhavati | sādhukārī sādhur bhavati | pāpakārī pāpo bhavati",
+    "traduction": "Tel il agit, tel il se conduit, tel il devient. Qui fait le bien devient bon, qui fait le mal devient mauvais.",
+    "sens": "Kārin : « qui fait, qui agit ». Pāpa : « mauvais, méchant », mais aussi « misérable, bas ». Kratu, dans la suite du passage : « dessein, résolution ». Le même mot désigne ailleurs le sacrifice.",
+    "contexte": "Yājñavalkya enseigne au roi Janaka. Les sections 1-4 décrivent la mort et l'âme qui passe à un autre corps, comme une chenille d'un brin d'herbe à l'autre. Les sections 6-7 disent comment, le désir éteint, le mortel devient immortel.",
+    "autres_traductions": "Herold : « Agissant bien, il devient bon ». Hume traduit la suite par désir, résolution, acte. « Devenir pāpa » peut se lire au sens moral ou au sens d'une condition misérable. Les deux lectures se tiennent."
+   },
+   {
+    "reference": "Brahma-Sūtra 2.1.34",
+    "original": "वैषम्यनैर्घृण्ये न सापेक्षत्वात् तथा हि दर्शयति",
+    "translitteration": "vaiṣamyanairghṛṇye na sāpekṣatvāt tathā hi darśayati",
+    "traduction": "Ni partialité ni cruauté, car il y a prise en compte ; ainsi le montre l'Écriture.",
+    "sens": "Vaiṣamya : « inégalité », puis « injustice, dureté ». Sāpekṣa : « ayant égard à, dépendant de ». Le mot dit que l'action divine tient compte d'autre chose que d'elle-même. Il ne nomme pas cette autre chose.",
+    "contexte": "Traité en aphorismes. Le sūtra 33 dit que créer est un jeu pour Dieu. Le 34 répond à l'objection morale, le 35 à celle du premier acte, le 36 fonde l'absence de commencement sur la raison et l'Écriture.",
+    "autres_traductions": "Thibaut : « à cause de ses égards » pour le mérite et le démérite, mots mis entre parenthèses. L'édition Wisdomlib parle de prise en considération d'autres raisons. Le karma est donc fourni par le commentaire, non par l'aphorisme seul."
+   }
+  ],
+  "contre_les_autres": "Christianisme et islam : leur enseignement majoritaire joint une seule vie à une peine sans fin pour certains ; faute finie, sanction infinie. Judaïsme rabbinique : il limite souvent la peine, et sa mystique connaît la transmigration, mais l'inégalité de naissance y reste d'ordinaire un mystère de Dieu.",
+  "limite": "Le karma peut servir à accuser les victimes. Chāndogya 5.10.7 lie la conduite passée à la naissance de caste, jusqu'au caṇḍāla. Punir sans souvenir de la faute reste une vraie difficulté.",
+  "attaque": {
+   "par": "JU",
+   "type": "objection",
+   "texte": "Le titre promet qu'« aucune peine n'est sans fin ». La Gītā, citée par le dossier, dit autre chose en 16,19-20. Krishna jette « à jamais » (ajasram) les cruels dans des matrices démoniaques. De naissance en naissance, « sans jamais m'atteindre », ils vont vers la voie la plus basse. Des écoles l'adoucissent, mais la lecture sévère de Madhva a donc un appui. Ensuite, le karma ne résout pas l'inégalité : il la recule. Dire la série sans commencement n'explique pas pourquoi elle existe sous un Dieu juste. Et l'enfant qui meurt paie une faute qu'il ignore. Notre Talmud garde aussi, pour certains, une peine « de générations en générations » (Rosh Hashana 17a) : je ne prétends pas à l'innocence."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "Le titre était trop absolu. Je dis maintenant : « pour la plupart de nos écoles ». Ajasram signifie bien « sans cesse, à jamais », et Madhva y trouve un appui. Mais la suite ouvre une issue : libéré du désir, de la colère et de l'avidité, l'homme « va vers le but suprême » (16.22). En 4.36, même le pire pécheur traverse le mal par la connaissance. Rāmānuja comprend 16.19 comme un cycle de renaissances prolongé. J'accorde que l'absence de commencement n'explique pas pourquoi la série existe. Elle écarte seulement un premier décret arbitraire. L'enfant qui souffre d'une faute ignorée reste notre difficulté la plus lourde. L'argument garde ceci : une seule vie brève ne fixe pas tout."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Brahma-Sūtra 2.1.34-35 : Shankara répond à l'accusation d'inégalité et de cruauté par le mérite, le démérite, Parjanya et un monde sans commencement.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "La traduction de Thibaut contient l'accusation, la comparaison avec Parjanya, la graine et la pousse, et l'absence de commencement. La seconde édition ouverte confirme que le sūtra lui-même ne nomme pas le mérite."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Titre : « aucune peine n'est sans fin ».",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "Ce n'est pas vrai de tout l'hindouisme. Madhva enseigne une classe d'âmes vouées à un enfer éternel et une autre à la transmigration sans fin. Le dossier le signale dans ses divergences, et la défense restreint le titre à « la plupart » des écoles."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Gītā 16.19-20 : Krishna jette sans cesse les cruels dans des matrices démoniaques ; naissance après naissance, sans l'atteindre, ils vont vers la voie la plus basse.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les deux versets disent bien cela en sanskrit. L'objection ne cite pas la suite : 16.21-22 ouvre une issue à qui se libère du désir, de la colère et de l'avidité."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Rosh Hashana 17a garde aussi, pour certains, une peine « de générations en générations ».",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "Le texte distingue des pécheurs jugés douze mois, puis consumés, et d'autres jugés « for generations and generations » dans la géhenne. L'aveu de l'attaquant est fidèle à la page."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Rāmānuja comprend Gītā 16.19 comme un cycle de renaissances prolongé.",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "Le commentaire de 16.19 dit bien « prolonging the cycle of reincarnation ». Mais celui de 16.20 ajoute que ces êtres « n'atteignent jamais » Krishna et s'enfoncent toujours plus bas. La défense ne rapporte que la moitié adoucie. L'issue de 16.22 est exacte."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Gītā 16.19-20 : Krishna jette « à jamais » (ajasram) les cruels dans des matrices démoniaques, vers la voie la plus basse.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Ajasra : « non entravé, perpétuel » ; ajasram : « perpétuellement, à jamais ». Il peut donc dire « sans cesse ». Āsurī yoni et adhamā gati sont bien rendus. Les versets 21-22 ouvrent ensuite une issue à qui quitte désir, colère et avidité."
+   },
+   {
+    "type": "langue",
+    "ou": "defense",
+    "fait": "Rāmānuja comprend 16.19 comme un cycle de renaissances prolongé, ce qui adoucit le verset.",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Il parle bien d'un cycle prolongé en 16.19. Mais son commentaire de 16.20, non signalé, dit que ces êtres n'atteignent jamais Krishna et descendent toujours plus bas. En 16.22, l'homme libéré est l'homme en général, non expressément ces cruels."
+   }
+  ]
+ }
+]

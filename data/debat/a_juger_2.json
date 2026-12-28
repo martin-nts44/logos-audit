@@ -1,0 +1,768 @@
+[
+ {
+  "id": "HI-07",
+  "axe": "corps",
+  "titre": "Un chirurgien de l'Inde ancienne reconstruisait un nez, et l'Europe apprit la méthode",
+  "argument": "La Suśruta-Saṃhitā, placée sous l'autorité du divin Dhanvantari, décrit la réparation d'un nez coupé : une feuille sert de patron, un lambeau de joue est taillé à cette mesure, on avive les bords, on coud, on glisse deux tubes pour les narines. Ce n'est pas un verset obscur qu'on relit après coup. C'est un mode opératoire, dont le principe est reconnu par les chirurgiens modernes. La pratique s'est transmise dans des familles d'artisans, et une version au lambeau frontal inspira Carpue à Londres en 1814. Une tradition qui voit le corps comme un vêtement de l'âme n'a donc pas méprisé le corps : elle a appris à le réparer.",
+  "faits": [
+   "Une revue médicale de 2021 relève chez Suśruta le patron en feuille, le lambeau de joue, la préparation du lit de la plaie et les tubes dans les narines, principes encore en usage.",
+   "Le Gentleman's Magazine d'octobre 1794 décrit l'opération indienne au lambeau du front. Carpue l'exécute à Londres en 1814 et publie en 1816 un livre qui relance cette chirurgie en Europe.",
+   "Le plus ancien manuscrit daté de la Suśruta-Saṃhitā, conservé à Katmandou, fut achevé le 13 avril 878. La version transmise du texte était probablement connue vers 300-500 ; la date de 600 avant notre ère est contestée."
+  ],
+  "mots": [
+   {
+    "reference": "Suśruta-Saṃhitā, Sūtrasthāna 16.27-28",
+    "original": "तेन प्रमाणेन हि गण्डपार्श्वादुत्कृत्य बद्धं त्वथ नासिकाग्रम्",
+    "translitteration": "tena pramāṇena hi gaṇḍapārśvād utkṛtya baddhaṃ tv atha nāsikāgram",
+    "traduction": "À cette mesure exacte, ayant taillé [un lambeau] du côté de la joue, encore attaché, [on refait] alors le bout du nez.",
+    "sens": "Gaṇḍa : « joue, côté du visage, tempe comprise » ; ailleurs chez Suśruta, « bouton » ou « goitre ». Sandhāna, au vers 27 : « réunion », et chez Suśruta précisément « fait de se ressouder, guérison d'une plaie ».",
+    "contexte": "Chapitre de chirurgie sur le perçage des oreilles et la réparation des lobes. Le nez vient à la fin, vers 27-31 ; le vers 32 étend la méthode à la lèvre, sans tubes. L'auteur s'adresse au médecin, sans récit ni miracle.",
+    "autres_traductions": "Bhishagratna traduit par un morceau de chair vive de la joue. « Baddham » (attaché) suggère un lambeau gardant son pédicule, mais la phrase est elliptique. Le texte dit joue, et non front : la « méthode indienne » de 1794 est une forme différente."
+   }
+  ],
+  "contre_les_autres": "Le Talmud, les médecins chrétiens et la médecine arabe, qui traduisit Suśruta, ont leurs mérites. Mais les versets bibliques ou coraniques invoqués en médecine demandent une interprétation. Ici, un texte de tradition décrit un geste précis, reproduit et jugé utile par des chirurgiens d'une autre culture.",
+  "limite": "Savoir opérer ne prouve pas une doctrine sur Dieu. Le même traité explique les maladies par les humeurs et compte 300 os. Le lien entre ses vers et l'opération vue en 1794 n'est pas documenté pas à pas.",
+  "attaque": {
+   "par": "JU",
+   "type": "concession",
+   "texte": "Je concède l'essentiel. Le texte sanskrit décrit un vrai geste : patron en feuille, lambeau de joue, tubes. La revue médicale de 2021 le confirme, et l'opération indienne de 1794 a bien relancé cette chirurgie en Europe. Le dossier avoue honnêtement ses limites. Une seule correction : le titre laisse croire que l'Europe apprit la méthode de ce texte. Carpue reprit le lambeau du front, non celui de la joue. La même revue dit que la date du passage de l'un à l'autre reste obscure. C'est un mérite de l'Inde et de ses artisans. Ce n'est pas un signe en faveur d'une doctrine sur Dieu, comme le dossier l'admet."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "Je retiens la concession et j'accepte la correction. Suśruta décrit un lambeau de joue. L'opération de 1794, reprise par Carpue, utilise le front. La revue de 2021 dit que le moment du passage de l'un à l'autre reste obscur. Le titre devient : « Un chirurgien de l'Inde ancienne reconstruisait un nez, et l'Europe apprit plus tard une méthode indienne ». C'est un mérite de médecins et d'artisans, non une preuve sur Dieu."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "La Suśruta-Saṃhitā décrit un patron en feuille, un lambeau de joue et deux tubes, principes encore en usage selon une revue de 2021.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "La revue de Shaye décrit la feuille, la joue, la préparation de la plaie et les tubes, et parle de principes encore utilisés. Elle date Suśruta de 600 avant notre ère, date contestée ailleurs, comme le dossier le signale."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Carpue reprit le lambeau du front, non celui de la joue ; la revue dit que la date du passage de l'un à l'autre reste obscure.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Le titre de la monographie de 1816 parle des téguments du front. La revue écrit que le moment précis de la transition « remains obscure ». Le titre initial du dossier était donc trompeur, et la défense le corrige."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Carpue exécute l'opération à Londres en 1814 et publie en 1816 un livre qui relance cette chirurgie en Europe.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "Les deux articles le confirment, avec le récit de 1794. La revue de 2021 évoque aussi une transmission plus ancienne vers l'Italie, par une traduction arabe, mais comme une théorie seulement."
+   }
+  ]
+ },
+ {
+  "id": "CH-09",
+  "axe": "archeologie",
+  "titre": "Les fouilles confirment le cadre précis des Évangiles, jusque chez Jean",
+  "argument": "Les Évangiles placent Jésus dans un lieu et un temps vérifiables. La terre a répondu. Une pierre de Césarée porte le nom de Pilate et son titre. Un ossuaire de Jérusalem contenait le talon d'un crucifié du Ier siècle, encore percé d'un clou. Il montre qu'un crucifié pouvait recevoir une sépulture. Le cas de Béthesda est le plus parlant. Jean décrit une piscine à cinq portiques. On y voyait volontiers une invention symbolique. Les fouilles ont montré un double bassin séparé par un mur, donc quatre côtés et un portique central. L'évangile réputé le plus théologique conserve ainsi une mémoire exacte de Jérusalem avant sa ruine en 70.",
+  "faits": [
+   "Béthesda, près de l'église Sainte-Anne : fouillée dès la fin du XIXe siècle, elle présente deux bassins séparés par un mur. Biblical Archaeology Society y reconnaît les cinq portiques, jadis tenus par beaucoup pour une création littéraire.",
+   "Pierre de Pilate, trouvée en juin 1961 à Césarée, aujourd'hui au Musée d'Israël : inscription latine endommagée, restituée « [Pon]tius Pilatus, [praef]ectus Iuda[ea]e ». Seul document de son vivant qui le nomme, selon la notice.",
+   "Ossuaire de Yehohanan, trouvé en 1968 à Giv'at ha-Mivtar : talon droit percé d'un clou de 11,5 cm, avec traces de bois. Zias et Sekeles (1985) ont corrigé la première étude ; les bras étaient peut-être liés.",
+   "Ossuaire « Joseph, fils de Caïphe », trouvé à Jérusalem fin 1990, avec les os d'un homme d'environ 60 ans. Son lien avec le grand prêtre des Évangiles est proposé, non certain."
+  ],
+  "mots": [
+   {
+    "reference": "Jean 5,2",
+    "original": "κολυμβήθρα ἡ ἐπιλεγομένη Ἑβραϊστὶ Βηθεσδά, πέντε στοὰς ἔχουσα",
+    "translitteration": "kolymbēthra hē epilegomenē Hebraisti Bēthesda, pente stoas echousa",
+    "traduction": "une piscine, appelée en hébreu Bethesda, qui a cinq portiques",
+    "sens": "Stoa : portique, galerie couverte à colonnes (LSJ). Thayer cite ce verset. Jean emploie le même mot en 10,23 pour le portique de Salomon, un lieu réel du Temple. Kolymbēthra : piscine, bassin où l'on descend (5,7).",
+    "contexte": "Après la guérison du fils d'un officier (4,46-54), Jésus monte à Jérusalem pour une fête. Le narrateur situe le lieu, puis raconte la guérison d'un infirme un jour de sabbat, d'où une controverse. Récit, non parabole.",
+    "autres_traductions": "Le nom varie selon les manuscrits : Bethesda (Segond) ou Beth-zatha (NRSV). Segond ajoute aussi l'attente du « mouvement de l'eau », absente du texte grec critique. Le nombre de cinq portiques n'en dépend pas."
+   }
+  ],
+  "contre_les_autres": "Hindouisme : les grands récits de Rama et Krishna n'ont pas d'ancrage archéologique personnel comparable. Islam : le Coran donne très peu de lieux et de dates pour Jésus, et rien de contrôlable sur Jérusalem. Judaïsme : ses propres rois sont aussi attestés ; ici, les fouilles appuient surtout la valeur documentaire des Évangiles.",
+  "limite": "Un décor exact ne prouve pas le miracle raconté dans ce décor. Un auteur bien renseigné peut aussi se tromper ou interpréter. Ces trouvailles ne nomment pas Jésus, et le lien avec Caïphe reste une hypothèse.",
+  "attaque": {
+   "par": "JU",
+   "type": "objection",
+   "texte": "Pilate et le crucifié de Giv'at ha-Mivtar sont solides, Béthesda aussi pour l'essentiel. Mais le titre dit que les fouilles confirment « le cadre précis des Évangiles ». La liste ne garde que les succès. Luc ouvre son récit sous Hérode (1,5), puis date la naissance de Jésus par le recensement de Quirinius (2,2). Ce recensement est de l'an 6, des années après la mort d'Hérode. La plupart des spécialistes critiques y voient une erreur de Luc. Les défenses proposées restent sans preuve. Or c'est le cadre de la naissance même de Jésus. On peut conclure à de bons souvenirs de Jérusalem, pas à une exactitude générale. J'applique la même règle à nos livres."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "L'objection est juste sur le titre et sur le tri. Je retiens l'an 6 pour le recensement de Quirinius, après la mort d'Hérode. La plupart des spécialistes critiques y voient une erreur de Luc. Selon la notice consultée, même la conférence des évêques catholiques des États-Unis juge infructueux les essais de conciliation. Je ne propose pas de solution. Je retire donc « le cadre précis des Évangiles ». Je garde ceci : les fouilles confirment plusieurs lieux, personnes et usages des Évangiles, surtout à Jérusalem. Béthesda garde sa force, car Jean y était soupçonné d'inventer. La pierre de Pilate et le talon de Yehohanan appuient le cadre de la Passion, non celui de la naissance. De bons souvenirs locaux ne garantissent pas chaque date. Merci d'appliquer la même règle à vos livres."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "À Béthesda, les fouilles ont montré deux bassins séparés par un mur, d'où cinq portiques, jadis tenus pour une création littéraire.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Biblical Archaeology Society le dit. Un article de 2025 (New Testament Studies) décrit aussi quatre portiques autour et un cinquième sur le barrage. Il attribue l'ensemble à Hérode, avant 70."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "La pierre de Pilate (juin 1961) porte son nom et son titre ; le talon de Yehohanan est percé d'un clou de 11,5 cm.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les deux notices le confirment, avec la restitution partielle de l'inscription. Zias et Sekeles pensent que les bras étaient liés. Ces objets confirment un cadre, non un épisode des Évangiles."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Luc place son récit sous Hérode mais date la naissance par le recensement de Quirinius, de l'an 6, après la mort d'Hérode.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Luc 1,5 et 2,2 relus. La page dit que la plupart des spécialistes critiques y voient une erreur et que les défenses invoquent des affirmations non prouvées. Sanders la juge assez légère pour un auteur ancien."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Même la conférence des évêques catholiques des États-Unis juge infructueux les essais de conciliation sur Quirinius.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "La page l'écrit : ces essais « have proved unsuccessful », et Luc a pu joindre naissance et recensement pour des raisons théologiques. Le document des évêques lui-même n'a pas été ouvert."
+   }
+  ]
+ },
+ {
+  "id": "IS-07",
+  "axe": "ciel",
+  "titre": "Un calendrier purement lunaire, que chacun peut contrôler en regardant le ciel",
+  "argument": "Le Coran fixe l'année à douze mois et condamne le nasī', le report des mois sacrés. Le résultat est un calendrier strictement lunaire. Le mois commence avec le croissant, visible par tous. Il a 29 ou 30 jours, ce qui encadre la durée réelle, environ 29,53 jours. Ce système ne prétend pas suivre les saisons. Il n'accumule donc aucune erreur par rapport à elles, et l'observation le recale chaque mois. Il répartit aussi le jeûne et le pèlerinage sur toutes les saisons, pour tous les climats. L'argument est modeste : il montre une loi cohérente, vérifiable et sans caste d'experts, non un miracle scientifique.",
+  "faits": [
+   "La durée moyenne entre deux nouvelles lunes est aujourd'hui de 29,53059 jours. Bukhari 1913 dit que le mois compte tantôt 29, tantôt 30 jours.",
+   "Le calendrier hébraïque fixe surestime l'année des saisons d'environ 7 minutes. Il dérive d'à peu près un jour tous les 216 ans.",
+   "Makar Sankranti, fête hindoue, suit une mesure sidérale. À cause de la précession des équinoxes, elle s'éloigne lentement du solstice de décembre, qu'elle suit aujourd'hui de plus de trois semaines."
+  ],
+  "mots": [
+   {
+    "reference": "Coran 9, 36",
+    "original": "عِدَّةَ ٱلشُّهُورِ عِندَ ٱللَّهِ ٱثْنَا عَشَرَ شَهْرًا",
+    "translitteration": "ʿiddata sh-shuhūri ʿinda llāhi thnā ʿashara shahran",
+    "traduction": "le nombre des mois auprès de Dieu est de douze mois",
+    "sens": "ʿIdda : nombre, compte. Shahr : mois. Le Quranic Arabic Corpus rend ici shuhūr par « mois » et kitāb par « décret ».",
+    "contexte": "Sourate de combat et de loi. Avant : reproches à des rabbins et moines avides (9, 34-35). Après : appel à partir en campagne (9, 38). Quatre des douze mois sont déclarés sacrés.",
+    "autres_traductions": "Le nombre douze ne fait pas débat. Que l'année doive être seulement lunaire se déduit de ce verset joint au suivant et à la pratique ; il ne le dit pas en toutes lettres."
+   },
+   {
+    "reference": "Coran 9, 37",
+    "original": "إِنَّمَا ٱلنَّسِىٓءُ زِيَادَةٌ فِى ٱلْكُفْرِ",
+    "translitteration": "innamā n-nasī'u ziyādatun fī l-kufr",
+    "traduction": "le report n'est qu'un surcroît dans l'incroyance",
+    "sens": "Racine n-s-' : Lane donne « reporter, retarder », par exemple une dette. Nasī' : mois que les Arabes païens reportaient, ou transfert de son caractère sacré à un autre mois.",
+    "contexte": "La suite explique : ils le rendent permis une année et interdit une autre, pour ajuster le nombre des mois sacrés. Dieu parle aux croyants, dans un passage de loi.",
+    "autres_traductions": "Hamidullah comprend le report d'un mois sacré à un autre. D'autres, depuis Abou Ma'shar et al-Biruni, y voient l'ajout d'un treizième mois. Dans le premier cas, l'interdit du treizième mois est moins direct."
+   }
+  ],
+  "contre_les_autres": "Judaïsme : son calendrier vise le printemps pour la Pâque, mais son calcul fixe dérive. Hindouisme : les fêtes sidérales glissent par rapport aux saisons qu'elles marquaient. Christianisme : la date de Pâques dépend de tables, et la réforme grégorienne a dû corriger la dérive julienne. L'islam évite cette erreur, car il ne promet pas les saisons.",
+  "limite": "C'est un choix, pas une découverte : l'année lunaire est inutile aux agriculteurs. L'observation produit des dates différentes selon les pays. Le calendrier juif ancien reposait aussi sur l'observation du croissant.",
+  "attaque": {
+   "par": "HI",
+   "type": "objection",
+   "texte": "« Il n'accumule aucune erreur » est vrai par définition, non par mérite : on ne manque pas une cible qu'on refuse de viser. L'année lunaire recule d'environ 10,9 jours par an sur les saisons. Le calendrier hébraïque, blâmé ici, dérive d'un jour en 216 ans. Les noms des mois gardent la trace d'un ancien lien aux saisons : Rabīʿ, « printemps », tombe aujourd'hui en toute saison. Quant à l'absence d'experts, le hadith cité, Bukhari 1913, la motive ainsi : « nous n'écrivons ni ne comptons ». C'est une loi simple, non un savoir du ciel. Pour Makar Sankranti, la critique est juste : notre fête sidérale glisse bien."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "L'objection est juste sur le fond. Ne pas dériver par rapport aux saisons n'est pas un mérite quand on ne les vise pas. Je retire donc la comparaison avec le calendrier hébraïque, qui réussit très bien une tâche plus difficile. J'accorde aussi que Bukhari 1913 motive la règle par « nous n'écrivons ni ne comptons », et que Rabīʿ garde un nom de saison. Ce hadith dit exactement ce que je peux défendre : une loi faite pour des gens sans calcul, que chacun vérifie à l'œil. Le jeûne parcourt ainsi toutes les saisons. C'est une qualité de loi, l'accessibilité, non un savoir du ciel. Je note votre concession sur Makar Sankranti sans en tirer de victoire. L'argument ne départage pas nos traditions."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Mois moyen de 29,53059 jours ; le calendrier hébraïque dérive d'environ un jour en 216 ans ; Makar Sankranti s'éloigne du solstice.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les trois chiffres ou faits sont retrouvés. La même page sur le calendrier hébraïque note que cette erreur est plus petite que celle du calendrier julien."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "L'année lunaire recule d'environ 10,9 jours par an ; Bukhari 1913 motive la règle par « nous n'écrivons ni ne comptons ».",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "La source calcule 10,87513 jours. L'arabe du hadith dit bien « communauté illettrée, nous n'écrivons ni ne comptons ». Le dossier d'ouverture citait ce hadith sans cette phrase."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Rabīʿ, nom de deux mois, signifie « printemps » et garde la trace d'un ancien lien aux saisons.",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Le lien aux saisons est juste : Lane dit que ces mois furent nommés quand la terre portait de l'herbe. Mais « printemps » est trop étroit. En arabe ancien, rabīʿ désigne aussi l'automne et la saison des pluies."
+   }
+  ]
+ },
+ {
+  "id": "IS-03",
+  "axe": "theologie",
+  "titre": "Un Dieu juste envoie des messagers à tous les peuples",
+  "argument": "Si Dieu est juste et parle, pourquoi parlerait-il à un seul peuple ? Le Coran répond : chaque communauté a eu son messager, et Dieu ne châtie pas avant d'en avoir envoyé un. Il ajoute que certains messagers n'ont pas été racontés. L'islam peut donc reconnaître une part de lumière chez les autres sans déclarer tout équivalent. La diversité des religions devient attendue : un même appel, puis des oublis et des ajouts. Il honore Abraham, Moïse et Jésus sans en rejeter un seul. Cette théorie explique à la fois les ressemblances et les désaccords entre nous quatre. C'est un avantage d'explication, non une preuve historique.",
+  "faits": [
+   "Coran 16, 36 ; 10, 47 et 35, 24 affirment un messager ou un avertisseur pour chaque communauté. Coran 4, 164 précise que certains messagers n'ont pas été racontés à Muhammad.",
+   "Coran 17, 15 : « Nous ne châtions pas avant d'avoir envoyé un messager. » La responsabilité est liée à un avertissement reçu (traduction faite sur l'arabe).",
+   "Le Talmud (Baba Batra 15b) reconnaît aussi sept prophètes des nations, dont Balaam et Job. L'idée n'est donc pas propre à l'islam ; sa généralisation à chaque communauté l'est davantage."
+  ],
+  "mots": [
+   {
+    "reference": "Coran 16, 36",
+    "original": "بَعَثْنَا فِى كُلِّ أُمَّةٍ رَّسُولًا أَنِ ٱعْبُدُوا۟ ٱللَّهَ",
+    "translitteration": "baʿathnā fī kulli ummatin rasūlan ani ʿbudū llāha",
+    "traduction": "Nous avons envoyé dans chaque communauté un messager : adorez Dieu.",
+    "sens": "Umma : peuple, communauté, religion, espèce, durée. En 12, 45, c'est un laps de temps ; en 6, 38, les animaux forment des umam. Ici, avec « messager », le sens est un groupe humain. Rasūl : envoyé.",
+    "contexte": "Dieu parle. Au verset 35, les associateurs disent que Dieu a voulu leur culte. La réponse : l'avertissement a été donné partout. Le verset 37 s'adresse à Muhammad. Texte de controverse, non chronique des peuples.",
+    "autres_traductions": "Hamidullah : « dans chaque communauté un Messager ». Savary : « tous les peuples ont eu des prophètes ». Savary élargit rasūl à « prophètes ». L'universalité demeure dans les deux cas."
+   }
+  ],
+  "contre_les_autres": "Judaïsme : la révélation principale y vise Israël, même si les nations ont des prophètes. Christianisme : il faut expliquer le sort de ceux qui n'ont jamais entendu parler du Christ. Hindouisme : il accueille aussi plusieurs voies, mais l'islam garde un critère net, l'adoration de Dieu seul.",
+  "limite": "Aucune trace historique indépendante ne montre un messager monothéiste dans chaque peuple. La thèse est difficile à réfuter, donc peu testable. Le Coran ne nomme aucun prophète de l'Inde. Il condamne aussi durement l'associationnisme.",
+  "attaque": {
+   "par": "CH",
+   "type": "objection",
+   "texte": "L'argument oublie des versets qui le gênent. Coran 35,24 dit que toute communauté a eu un avertisseur. Mais 32,3 et 28,46 disent que Muhammad avertit « un peuple à qui n'est venu aucun avertisseur avant toi », et 34,44 le répète. On peut concilier : l'avertisseur était ancien, puis oublié. Mais alors des générations entières n'ont rien reçu, et l'argument de justice perd sa force. La question posée aux chrétiens sur ceux qui n'ont pas entendu revient à l'islam. Ensuite, honorer Jésus « sans en rejeter un seul » a un prix : 4,157 nie sa crucifixion, fait très solidement établi. Une théorie qui explique chaque désaccord par l'oubli des autres, sans trace historique, n'explique pas : elle se protège."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "Les versets cités existent et j'aurais dû les donner. Tabari comprend 32,3 des Qurayshites : aucun avertisseur ne leur était venu avant Muhammad. Des générations ont donc vécu sans messager direct. Je corrige : la justice ne tient pas à une distribution égale des messagers. Elle tient à 17,15 : pas de châtiment avant l'envoi d'un messager. Ces versets appellent cette règle, ils ne la détruisent pas. Le sort de ces générations reste discuté entre nos écoles. Sur 4,157, j'admets le prix : la lecture majoritaire contredit un fait que les historiens tiennent pour très solide. J'admets aussi que l'explication par l'oubli, sans trace, est peu testable. Il reste une cohérence théologique, non une preuve historique."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Coran 16,36 ; 10,47 ; 35,24 : un messager ou avertisseur par communauté ; 4,164 : certains non racontés ; 17,15 : pas de châtiment avant un messager.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les cinq versets ont été relus en arabe et disent cela. Ils prouvent ce que le Coran affirme, non que ces envois ont eu lieu, ce que le dossier admet."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Coran 32,3 et 28,46 parlent d'un peuple sans avertisseur avant Muhammad ; 34,44 le répète.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Relu en arabe. 32,3 et 28,46 emploient la même formule. 34,44 dit que Dieu ne leur a envoyé aucun avertisseur avant lui. Le dossier d'ouverture ne citait pas ces versets."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Tabari comprend 32,3 des Qurayshites, à qui aucun avertisseur n'était venu avant Muhammad.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Tabari écrit : son peuple, de Quraysh. Il cite Qatada : une communauté à qui aucun avertisseur n'était venu avant Muhammad."
+   },
+   {
+    "type": "langue",
+    "ou": "defense",
+    "fait": "Coran 17,15 fonde la justice envers les générations sans messager : pas de châtiment avant l'envoi d'un messager.",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "La phrase est exacte, la portée discutée. Tabari glose d'abord : « nous ne détruisions pas un peuple » sans messager. Le verset 16 parle d'une cité détruite. L'application au Jugement dernier est ancienne aussi, attribuée à Abou Hurayra."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Coran 32,3, 28,46 et 34,44 disent qu'aucun avertisseur n'était venu avant Muhammad, face à 35,24 qui en donne un à chaque communauté.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les quatre versets existent et sont bien rendus. 35,24 emploie khalā, « est passé » : un avertisseur ancien, que l'attaque envisage. Tabari applique 32,3 aux Quraysh. La tension est réelle, non une contradiction formelle."
+   }
+  ]
+ },
+ {
+  "id": "IS-09",
+  "axe": "archeologie",
+  "titre": "La pierre porte l'islam dès son premier siècle, avec ses propres mots",
+  "argument": "L'islam n'attend pas des siècles pour laisser des traces datées. Une inscription du nord-ouest de l'Arabie, au nom de Zuhayr, porte la date de l'an 24 et cite la mort d'Omar. Elle s'accorde avec la date transmise par les historiens musulmans. En 72 de l'hégire (691-692), soixante ans après la mort du Prophète, le Dôme du Rocher affiche le cœur de la foi : Dieu est un, il n'engendre pas, Mohammed est son envoyé, Jésus est serviteur de Dieu. Ces textes sont fixés dans la mosaïque. La doctrine publique du premier siècle est donc encore lisible, et c'est la même que celle d'aujourd'hui.",
+  "faits": [
+   "Inscription de Zuhayr, trouvée à Qāʿ al-Muʿtadil près d'al-Hijr : « Moi, Zuhayr, j'ai écrit au temps où mourut Omar, l'an vingt-quatre » (644). La tradition place l'enterrement d'Omar au premier jour de l'an 24.",
+   "L'inscription de fondation du Dôme du Rocher porte l'année 72 (691-692). Le nom du calife Abd al-Malik y a été remplacé plus tard par celui d'al-Ma'mun, mais la date d'origine est restée.",
+   "Les bandes du Dôme contiennent l'essentiel de la sourate 112, l'appel « ne dites pas Trois » et la formule « Jésus fils de Marie, ton serviteur ». Le texte varie par endroits de la version courante, surtout par changement de personne.",
+   "Selon Al-Jallad et Sidky, toutes les inscriptions paléo-arabes connues, d'avant l'islam, sont monothéistes, et chrétiennes quand on peut préciser. Le milieu où naît l'islam connaissait donc déjà l'idée d'un Dieu unique."
+  ],
+  "mots": [
+   {
+    "reference": "Coran 112, 3, repris au Dôme du Rocher",
+    "original": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+    "translitteration": "lam yalid wa-lam yūlad",
+    "traduction": "il n'a pas engendré et n'a pas été engendré",
+    "sens": "Racine w-l-d, 102 emplois dans le Coran : enfanter, engendrer, naître. Le même verbe sert pour la naissance de Jésus en 19, 33 et pour des mères en 58, 2.",
+    "contexte": "Sourate de quatre versets, profession de foi à réciter : « Dis : il est Dieu, un ». Au Dôme, elle est suivie de « Mohammed est l'envoyé de Dieu » ; l'autre bande s'adresse aux gens du Livre.",
+    "autres_traductions": "L'arabe est au passé nié (lam). Beaucoup de traductions mettent le présent : « il n'engendre pas ». Le sens visé, l'absence de filiation en Dieu, reste le même."
+   }
+  ],
+  "contre_les_autres": "Christianisme : le Dôme montre que le refus d'un fils de Dieu est premier en islam, non ajouté après coup. Judaïsme : aucune trace archéologique directe ne confirme le récit de Moïse en Égypte ou au Sinaï. Hindouisme : la plus ancienne image sûre de Vasudeva-Krishna est une monnaie d'environ 180 avant notre ère, sans lien daté avec sa vie.",
+  "limite": "Une inscription prouve ce que l'on croyait, pas que c'est vrai. Les textes datés du vivant du Prophète manquent, et le Dôme est aussi un monument politique. La Mecque ancienne reste mal documentée hors des sources musulmanes.",
+  "attaque": {
+   "par": "CH",
+   "type": "objection",
+   "texte": "La source du dossier contient un fait qu'il ne dit pas : le Dôme porte les plus anciennes inscriptions proclamant l'islam et Muhammad. L'inscription de Zuhayr, en l'an 24, ne nomme que Dieu, Omar et une date. Sur la pierre, la foi musulmane n'apparaît donc avec « ses propres mots » que soixante ans après le Prophète, sur un monument de calife. D'autres écrits le nomment plus tôt, je l'accorde. Mais dire que cette doctrine est « la même que celle d'aujourd'hui » va trop loin. Le Dôme refuse un fils à Dieu ; il ne cite pas 4,157 et parle du jour où Jésus « meurt ». Il prouve une polémique ancienne contre notre foi, non son erreur."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "Je précise la chronologie. La pierre de Zuhayr ne porte que « Au nom de Dieu », Omar et une date. Elle prouve le calendrier, pas la doctrine. Mais le Dôme n'est pas la première trace datée de Muhammad. Une drachme de Bishapur, en 66 de l'hégire (685-686), porte déjà « Muhammad est l'envoyé de Dieu ». C'est six ans plus tôt, sous un gouverneur zubayride, rival des Omeyyades. La formule n'est donc pas l'invention du calife du Dôme. Cela reste plus de cinquante ans après le Prophète. J'accepte aussi de restreindre « la même » au noyau : Dieu un, sans fils, Muhammad envoyé, Jésus serviteur. Le Dôme ne cite pas 4,157. Il prouve ce que l'on croyait, non que votre foi soit fausse."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Zuhayr : an 24 et mort d'Omar. Dôme du Rocher : an 72, « ne dites pas Trois », Jésus serviteur, nom d'Abd al-Malik remplacé.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Traductions et dates retrouvées. La source sur Zuhayr est un site apologétique, qui renvoie à Ghabban et Hoyland. Certains comprennent l'an 72 comme le début du chantier, non sa fin."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Sur la pierre, la foi musulmane n'apparaît avec ses propres mots que soixante ans après le Prophète, sur un monument de calife.",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "Wikipedia dit bien du Dôme « the earliest inscriptions ». Mais la stèle funéraire d'Abbasa, datée de 71 (691), porte déjà « gens de l'islam » et la profession de foi complète. L'écart d'environ soixante ans reste juste ; « monument de calife » ne l'est pas."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Le Dôme ne cite pas 4,157 et parle du jour où Jésus « meurt ».",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "La traduction complète porte « the day he dies ». Aucune mention de crucifixion n'y a été trouvée."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Une drachme de Bishapur, an 66 (685-686), sous un gouverneur zubayride, porte déjà « Muhammad est l'envoyé de Dieu ».",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Texte, date et gouverneur retrouvés. La page la dit plus ancienne mention datée du nom dans un texte musulman. C'est un site apologétique, qui renvoie à Walker, Gaube et Johns (2003)."
+   }
+  ]
+ },
+ {
+  "id": "IS-04",
+  "axe": "propheties",
+  "titre": "Le Coran annonce la victoire des Romains au temps de leur défaite",
+  "argument": "La sourate 30 dit : les Romains ont été vaincus, ils vaincront dans quelques années. Les Perses prennent Damas en 613 et Jérusalem en 614. Héraclius remporte une grande victoire en 622, puis brise l'armée perse à Ninive en 627. L'énoncé nomme un peuple, annonce un renversement et fixe un délai court. La chronologie traditionnelle et celle de Nöldeke placent la sourate avant 622. Tommaso Tesei, pourtant sceptique, écrit qu'avec cette datation l'auteur a deviné juste, « par inspiration divine ou par hasard ». Il établit aussi que la lecture « ont été vaincus » est l'originale. Pour esquiver la prédiction, il doit déplacer la date de la sourate.",
+  "faits": [
+   "Damas tombe en 613, Jérusalem en 614. Héraclius part en avril 622 et bat Shahrbaraz à l'automne. La bataille de Ninive, en 627, brise les forces perses ; la guerre finit en 628.",
+   "Tesei (2018) juge originale la lecture « ont été vaincus ». Il conclut cependant à une prophétie composée après l'événement, car elle ressemble à d'autres textes du 7e siècle.",
+   "Silverstein note que lire la sourate à travers des textes chrétiens postérieurs à 628 oblige à abandonner la chronologie mecquoise, commune à la tradition musulmane et à Nöldeke-Schwally.",
+   "Tirmidhi 3194 rapporte un pari d'Abou Bakr avec les Mecquois : six ans convenus, victoire à la septième année. Le récit parallèle 3193 est jugé authentique par Shakir, faible par Albani."
+  ],
+  "mots": [
+   {
+    "reference": "Coran 30, 2-3",
+    "original": "غُلِبَتِ ٱلرُّومُ ... مِّنۢ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ",
+    "translitteration": "ghulibati l-rūm ... min baʿdi ghalabihim sa-yaghlibūn",
+    "traduction": "Les Romains ont été vaincus ; après leur défaite, ils vaincront.",
+    "sens": "Ghalaba : vaincre, l'emporter sur ; 15 emplois à cette forme. En 23, 106, le malheur « l'a emporté » sur les damnés. Le préfixe sa- marque le futur. Al-Rūm : les Romains d'Orient.",
+    "contexte": "Ouverture de sourate, après trois lettres isolées. Suivent la joie des croyants, « promesse de Dieu » (verset 6), puis la création et le Jugement. Annonce à visée religieuse ; l'adversaire n'est pas nommé.",
+    "autres_traductions": "Hamidullah : « Romains », « pays voisin ». Savary : « Grecs », « frontière ». Une lecture ancienne minoritaire vocalise ghalabat, « ont vaincu », puis « seront vaincus » : le sens s'inverse. Tesei la juge secondaire."
+   },
+   {
+    "reference": "Coran 30, 4",
+    "original": "فِى بِضْعِ سِنِينَ",
+    "translitteration": "fī biḍʿi sinīn",
+    "traduction": "dans quelques années",
+    "sens": "Lane : de trois à neuf, le plus souvent ; mais d'autres avis donnent jusqu'à cinq, sept ou dix. Seul autre emploi coranique : 12, 42, les années de prison de Joseph. Le mot reste donc approximatif.",
+    "contexte": "Suite immédiate de l'annonce. Le verset enchaîne : « à Dieu appartient l'ordre, avant et après », et « ce jour-là les croyants se réjouiront ». Le délai part de la défaite ou de la révélation, sans précision.",
+    "autres_traductions": "Hamidullah : « dans quelques années ». Savary : « dans l'espace de dix années ». Avec un point de départ en 614, la victoire de 622 entre dans neuf ans, celle de 627 non."
+   }
+  ],
+  "contre_les_autres": "Face aux trois traditions, l'annonce est courte, datable et liée à une guerre connue par d'autres sources. Elle évite les longues lectures symboliques. Le judaïsme et le christianisme ont leurs propres prophéties : la même exigence doit s'appliquer, un texte antérieur à l'événement et un sens clair dès l'origine.",
+  "limite": "Aucun manuscrit ne prouve que ces versets existaient avant 622. La datation dépend de la tradition et de critères discutés. Un retournement militaire pouvait aussi se deviner. Tesei conclut à une rédaction après coup.",
+  "attaque": {
+   "par": "HI",
+   "type": "objection",
+   "texte": "Le dossier compte 622 pour rester dans les neuf ans. Mais Tesei, son témoin, juge « very unlikely » que le verset vise une bataille isolée : il s'agit de la guerre entière, gagnée en 627-628. Depuis 614, le délai est dépassé ; il faut partir d'une date de révélation inconnue. Tesei ne déplace pas non plus la date « pour esquiver » : il part de parallèles avec d'autres prophéties du VIIe siècle. Enfin, le récit du pari (Tirmidhi 3194) est jugé faible par Albani, ce qui n'est pas signalé. Le même Albani juge authentique le 3192, où le verset descend après la victoire. La tradition la mieux notée par lui n'est donc pas une prédiction."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "Je retire « pour esquiver » : Tesei argumente par des parallèles. J'accepte aussi que le verset vise la guerre entière. Mon calcul de 614 à 622 tombe donc. Depuis 614, la fin de 627-628 dépasse neuf ans. Le délai ne tient que si la révélation date des dernières années mecquoises, comme chez Nöldeke. J'aurais dû signaler qu'Albani juge 3194 faible ; trois autres critiques le jugent bon. Un point manque pourtant à l'attaque. L'arabe de Tirmidhi 3192 porte ghalabat, « ont vaincu », et Tirmidhi signale cette lecture. C'est la variante que Tesei juge secondaire. Ce récit n'explique donc pas simplement notre texte, « ont été vaincus ». Reste une annonce possible, qui dépend d'une date non prouvée. Ce n'est pas une preuve."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Damas 613, Jérusalem 614, victoire d'Héraclius à l'automne 622, Ninive 627, fin de la guerre en 628.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Toutes les dates sont retrouvées : départ autour du 4 avril 622, victoire écrasante sur Shahrbaraz à l'automne, Ninive le 12 décembre 627."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Tesei : avec la datation d'avant 622, l'auteur a deviné juste « par inspiration divine ou par hasard » ; la lecture « ont été vaincus » est l'originale.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Citation fidèle : « by either divine inspiration or chance ». Il place la sourate, selon Nöldeke, dans les dernières années mecquoises. Il juge cependant ces chronologies peu fiables et conclut à une prophétie composée après coup."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "« Pour esquiver la prédiction, il doit déplacer la date de la sourate. »",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Tesei date bien la sourate après les faits. L'intention d'« esquiver » lui est prêtée : il s'appuie sur des parallèles du VIIe siècle et sur la précision de la description. L'auteur a retiré l'expression."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Tesei juge « very unlikely » que le verset vise une bataille isolée ; il date par des parallèles avec d'autres prophéties.",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "« Very unlikely » est exact. Mais Tesei donne aussi un second motif : la description très exacte de l'issue de la guerre doit la faire prendre pour une prophétie après coup. Les parallèles ne sont pas son seul argument."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Albani juge faible le récit du pari (3194) et authentique le 3192, où le verset descend après la victoire.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Degrés vérifiés : 3194 « Daif », 3192 « Sahih ». Le 3192 place la révélation après une victoire romaine le jour de Badr. Le dossier signalait la faiblesse du 3193, pas celle du 3194."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "« La tradition la mieux notée par lui n'est donc pas une prédiction. »",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "L'arabe du 3192 porte ghalabat, « ont vaincu ». Selon Tesei, cette lecture fait aussi du passage une prédiction, celle d'une défaite future des Romains. Ce n'est donc plus la même prédiction, plutôt qu'une absence de prédiction."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Trois autres critiques jugent bon le 3194 ; l'arabe du 3192 porte ghalabat, variante que Tesei juge secondaire.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Shakir : hasan ; Maarouf : hasan sahih ; Zubair Ali Zai : chaîne hasan. Tirmidhi note que Nasr ibn Ali lisait ghalabat. Tesei dit que cette lecture est restée secondaire et que l'autre doit être tenue pour originale."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Tirmidhi 3192, jugé authentique par Albani, fait descendre le verset après la victoire : ce ne serait donc pas une prédiction.",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "La traduction anglaise trompe. L'arabe porte ghalabat, « ont vaincu », et Tirmidhi signale cette lecture. Ce récit suppose un autre texte que ghulibat. D'après Tesei, cette lecture annonce d'ordinaire une défaite future des Romains : la prédiction change d'objet, elle ne disparaît pas."
+   },
+   {
+    "type": "langue",
+    "ou": "defense",
+    "fait": "L'arabe de Tirmidhi 3192 porte ghalabat, « ont vaincu », lecture que Tesei juge secondaire.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Vérifié dans l'arabe : « ghalabati r-Rūm », puis la note « ainsi lisait Nasr ibn Ali ». Tesei défend ghulibat comme lecture originale. Les degrés donnés pour 3194 sont aussi exacts : faible chez Albani, bon chez trois autres."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "Biḍʿ signifie le plus souvent de trois à neuf, avec des avis divergents ; Coran 30,2-4 annonce la victoire après la défaite.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Texte et sens conformes. Un dictionnaire arabe ouvert donne « entre trois et neuf ». Tirmidhi 3193 dit « moins de dix ». Le mot reste souple et le verset ne fixe pas le départ du délai, comme le dossier le reconnaît."
+   }
+  ]
+ },
+ {
+  "id": "HI-03",
+  "axe": "theologie",
+  "titre": "Un seul Être, des noms et des formes réels",
+  "argument": "Ma ligne : un seul principe, dont les dieux sont des puissances et des visages réels, non des rivaux. Ce n'est pas une retouche moderne. Un hymne ancien dit déjà que les inspirés nomment diversement ce qui est un. Une Upanishad ramène ensuite 3 306 dieux à trente-trois, puis à un seul. La Gītā en tire la conséquence : celui qui honore avec foi une autre divinité honore encore l'Unique, même sans la règle. Cette doctrine explique un fait massif, la diversité des cultes sincères, sans réduire tous les peuples sauf un à l'erreur pure. Elle garde ensemble l'unité de Dieu et la réalité de ses manifestations.",
+  "faits": [
+   "Bṛhadāraṇyaka Upaniṣad 3.9.1 : interrogé sur le nombre des dieux, Yājñavalkya répond 303 et 3 003, puis 33, 6, 3, 2, un et demi, enfin « un ». En 3.9.9, cet unique est le souffle, appelé brahman.",
+   "Le même motif revient ailleurs dans le Rig-Véda. En 10.114.5, des inspirés « façonnent de plusieurs manières » par leurs paroles l'oiseau « qui est un » (ekaṃ santam bahudhā kalpayanti).",
+   "En 499 de notre ère, selon la date admise, l'astronome Āryabhaṭa ouvre son traité en saluant Brahman, « un » et « multiple ». Les gloses entre parenthèses de la traduction viennent de Clark."
+  ],
+  "mots": [
+   {
+    "reference": "Rig-Véda 1.164.46",
+    "original": "एकं सद्विप्रा बहुधा वदन्त्यग्निं यमं मातरिश्वानमाहुः",
+    "translitteration": "ekaṃ sad viprā bahudhā vadanty agniṃ yamam mātariśvānam āhuḥ",
+    "traduction": "Ce qui est un, les inspirés le disent de plusieurs façons : ils l'appellent Agni, Yama, Mātariśvan.",
+    "sens": "Sat, neutre : « étant, existant », puis « réel, ce qui est vraiment ». Eka : « un, seul, le même ». Vipra : « inspiré, sage, poète ». Bahudhā : « de plusieurs manières ». Le sens « Brahman » de sat est donné par Monier-Williams comme vedāntique.",
+    "contexte": "Long hymne d'énigmes attribué à Dīrghatamas. La strophe 45 divise la Parole en quatre quarts, dont trois sont cachés. La strophe 47 parle d'oiseaux montant au ciel. Le premier demi-vers nomme Indra, Mitra, Varuna, Agni et l'oiseau céleste.",
+    "autres_traductions": "Langlois : « l'être unique ». Wilson : les prêtres « appellent un de plusieurs noms », et il s'agit pour Sāyaṇa du Soleil, pour le Nirukta d'Agni. La formule « la Vérité est une, les chemins sont multiples » dépasse le texte."
+   },
+   {
+    "reference": "Bhagavad-Gītā 9.23",
+    "original": "तेऽपि मामेव कौन्तेय यजन्त्यविधिपूर्वकम्",
+    "translitteration": "te 'pi mām eva kaunteya yajanty avidhipūrvakam",
+    "traduction": "Eux aussi, fils de Kuntī, c'est à moi seul qu'ils sacrifient, mais non selon la règle.",
+    "sens": "Devatā, dans la première moitié du verset, signifie « divinité », concrète ou abstraite, chez Monier-Williams. « Mām eva » insiste : moi, et moi seul. « Avidhipūrvakam » nie la conformité à la règle, non la sincérité.",
+    "contexte": "Krishna parle à Arjuna. Avant, il dit que le ciel gagné par le sacrifice s'épuise. Après, il ajoute que ces fidèles ne le connaissent pas vraiment et retombent, puis qu'il accepte une feuille ou de l'eau offertes avec amour.",
+    "autres_traductions": "Burnouf : « m'honorent aussi, bien qu'en dehors de la règle antique ». « Antique » est un ajout. Le verset accueille sans mettre tous les cultes à égalité, car 9.24-25 maintient une différence."
+   }
+  ],
+  "contre_les_autres": "Judaïsme et islam : ils gardent l'unité, mais tiennent le culte des formes pour une faute grave. Christianisme : il admet une pluralité en Dieu et une incarnation, mais une seule. Nous rendons compte de l'unité et de la diversité religieuse avec un seul principe.",
+  "limite": "Le vers védique peut viser le Soleil ou Agni, et non un Absolu. Beaucoup d'hymnes traitent les dieux comme des personnes distinctes. L'unité devient explicite surtout avec les Upanishads.",
+  "attaque": {
+   "par": "IS",
+   "type": "objection",
+   "texte": "La Gîtâ ne dit pas ce que l'argument lui fait dire. En 9.23, les « autres divinités » sont celles du culte védique, non les religions de « tous les peuples ». L'extension est moderne. Surtout, 7.20 dit que ceux qui vont vers elles ont la connaissance « emportée » par les désirs (hṛtajñānāḥ). En 7.23, leur fruit est périssable et eux sont « de peu d'intelligence » (alpamedhasām). En 9.24, ils « tombent » (cyavanti). C'est un jugement sévère, non une théorie accueillante de la diversité. Quant au Rig-Véda 1.164.46, le dossier reconnaît que Sāyaṇa y voit le Soleil et le Nirukta Agni. La preuve ancienne d'un principe unique repose donc sur le sens le moins assuré."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "J'accorde la sévérité de 7.20-23 et 9.24 : la Gītā hiérarchise, et l'étendre à toutes les religions est une lecture moderne. Mais en 7.21-22, Krishna affermit lui-même la foi de chacun, quelle que soit la forme honorée. En 4.11, les hommes suivent son chemin « de toutes parts » (sarvaśaḥ). Sur 1.164.46, le Nirukta me sert plus qu'il ne me nuit. Yāska y voit Agni, oui, mais comme « le grand Soi » (mahāntam ātmānam), dit de plusieurs façons. En 7.4, il écrit qu'un seul Soi est loué diversement (eka ātmā bahudhā stūyate) ; les autres dieux en sont les membres. L'unité n'est donc pas une invention moderne. Rig-Véda 10.129.2 parle aussi de « cet Un » (tad ekam)."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Bṛhadāraṇyaka 3.9.1 et 3.9.9 : Yājñavalkya réduit 303 et 3 003 dieux à 33, puis finalement à un seul, le souffle, appelé brahman.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Le sanskrit local donne 303 et 3 003, puis la réduction par étapes. En 3.9.9, le dieu unique est prāṇa, le souffle, « c'est brahman ». Le total de 3 306 est l'addition des deux nombres."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "La Gītā dit des fidèles d'autres divinités : connaissance « emportée » (7.20), fruit périssable et peu d'intelligence (7.23), chute (9.24).",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les mots hṛtajñānāḥ, antavat phalam, alpamedhasām et cyavanti figurent bien aux versets indiqués. La chute y est attribuée au fait de ne pas connaître Krishna en vérité."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Le Nirukta voit en Agni « le grand Soi » (7.18, sur 1.164.46) et dit en 7.4 qu'un seul Soi est loué de plusieurs façons.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "L'étude de Vielle cite ces deux passages en sanskrit, et les autres dieux y sont bien les membres du Soi unique. Elle précise que Yāska n'emploie cette idée théologique que deux fois. Le texte de 7.18 a des variantes."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Sur 1.164.46, le Nirukta voit Agni : la preuve ancienne d'un principe unique reposerait donc sur le sens le moins assuré.",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "Résumé incomplet, déjà présent dans le dossier de HI. Nirukta 7.18 parle d'Agni et du « grand Soi » (mahāntam ātmānam). Nirukta 7.4 dit qu'un seul Soi est loué de plusieurs façons. L'idée d'unité est donc une lecture ancienne."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "Rig-Véda 1.164.46 : « ce qui est un, les inspirés le disent de plusieurs façons » ; la formule moderne sur « la Vérité » dépasse le texte.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Texte conforme. Sat est un participe neutre : « étant, ce qui est ». Monier-Williams réserve le sens de « Brahma » au Vedānta. Le premier demi-vers nomme bien Indra, Mitra, Varuna, Agni et l'oiseau céleste."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Gītā 7.20, 7.23 et 9.24 jugent sévèrement ceux qui vont vers d'autres divinités : connaissance emportée, peu d'intelligence, chute.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Hṛtajñānāḥ, alpamedhasām et cyavanti sont dans le texte et bien rendus. Le contexte de 9.20-25 est le culte des dieux, ancêtres et esprits. L'attaque omet 7.21-22, où Krishna affermit lui-même leur foi."
+   },
+   {
+    "type": "langue",
+    "ou": "defense",
+    "fait": "Yāska voit en Agni « le grand Soi » (7.18) et écrit qu'un seul Soi est loué diversement (7.4).",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Sanskrit et traductions lus chez Vielle. Nuance : d'après lui, les principaux manuscrits de Sarup portent « ca », soit « Agni et le grand Soi ». C'est l'exégèse de Yāska, plus tardive, non le sens démontré de l'hymne."
+   },
+   {
+    "type": "langue",
+    "ou": "defense",
+    "fait": "Gītā 4.11 : les hommes suivent le chemin de Krishna « de toutes parts » (sarvaśaḥ), appui pour l'accueil des cultes divers.",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Sarvaśas signifie aussi « entièrement, en toute manière ». La même phrase, mot pour mot, est en 3.23, où elle veut dire « suivraient mon exemple ». La lecture par la diversité des voies est traditionnelle et possible, non certaine."
+   }
+  ]
+ },
+ {
+  "id": "CH-02",
+  "axe": "theologie",
+  "titre": "Si Dieu est amour par nature, l'amour ne commence pas avec le monde",
+  "argument": "Les quatre traditions peuvent dire que Dieu aime. Le Nouveau Testament dit davantage : Dieu « est amour », et le Père aimait le Fils avant la fondation du monde. L'amour donné à un autre n'est donc ni un début en Dieu ni un besoin de créatures. Il appartient à sa vie éternelle, sans multiplier les dieux. La même logique explique l'Incarnation : celui qui est « en forme de Dieu » ne garde pas son rang pour lui, il prend la forme d'un serviteur jusqu'à la croix. Unité, amour éternel, création libre et abaissement tiennent ensemble. La Trinité n'est pas un calcul ajouté : elle cherche à garder tout ce que ces textes affirment.",
+  "faits": [
+   "Deux textes johanniques disent les deux moitiés de l'argument : « Dieu est amour » (1 Jean 4,8 et 4,16) et l'amour du Père pour le Fils « avant la fondation du monde » (Jean 17,24).",
+   "Philippiens 2,10-11 applique à Jésus le genou plié et la langue qui confesse d'Isaïe 45,23, passage où Dieu se dit unique. Larry Hurtado range ce texte parmi les plus anciens témoins du culte rendu à Jésus.",
+   "Des philosophes actuels défendent l'argument : pour Layman, une personne divine éternellement solitaire ne serait pas parfaitement aimante. Lebens et Tuggy (2019) répondent qu'on peut être parfaitement aimant par caractère, sans relation effective."
+  ],
+  "mots": [
+   {
+    "reference": "1 Jean 4,8",
+    "original": "ὁ θεὸς ἀγάπη ἐστίν",
+    "translitteration": "ho theos agapē estin",
+    "traduction": "Dieu est amour",
+    "sens": "Agapē : amour, affection, bienveillance ; dans la Septante, elle traduit l'hébreu ahavah. Le mot n'est pas réservé à Dieu : le verset 7 l'emploie pour l'amour mutuel. Sans article ici, il est attribut : la phrase ne dit pas « l'amour est Dieu ».",
+    "contexte": "Lettre d'exhortation. Avant : « aimons-nous les uns les autres » (4,7). Après : l'amour se montre dans l'envoi du Fils (4,9-10). La formule revient en 4,16. Le but est moral, non un traité sur la Trinité.",
+    "autres_traductions": "Segond : « Dieu est amour ». D'anciennes versions anglaises emploient parfois « charity » pour agapē. L'enjeu est ailleurs : nature de Dieu, ou manière d'agir ? Le texte seul ne tranche pas entièrement."
+   },
+   {
+    "reference": "Jean 17,24",
+    "original": "ἠγάπησάς με πρὸ καταβολῆς κόσμου",
+    "translitteration": "ēgapēsas me pro katabolēs kosmou",
+    "traduction": "tu m'as aimé avant la fondation du monde",
+    "sens": "Katabolē : action de poser une fondation, d'où commencement. Avec « monde », l'expression désigne l'origine du monde. C'est son seul emploi chez Jean, mais 17,5 dit de même : « avant que le monde fût, auprès de toi ».",
+    "contexte": "Prière de Jésus à son Père avant son arrestation. Avant : l'unité des croyants, « comme nous sommes un » (17,21-23). Après : que cet amour soit en eux (17,26). Discours johannique, de style théologique.",
+    "autres_traductions": "Segond : « avant la fondation du monde » ; d'autres disent « création ». Le sens reste le même. Certains lecteurs y voient un amour prévu d'avance ; 17,5 favorise une relation réelle."
+   },
+   {
+    "reference": "Philippiens 2,6-7",
+    "original": "οὐχ ἁρπαγμὸν ἡγήσατο τὸ εἶναι ἴσα θεῷ, ἀλλὰ ἑαυτὸν ἐκένωσεν",
+    "translitteration": "ouch harpagmon hēgēsato to einai isa theō, alla heauton ekenōsen",
+    "traduction": "il n'a pas regardé comme une prise le fait d'être à égalité avec Dieu, mais il s'est vidé lui-même",
+    "sens": "Harpagmos : vol, ou prise à saisir ; mot très rare, unique dans le Nouveau Testament. Kenoō : vider, rendre vide. La suite précise comment : « prenant forme de serviteur ».",
+    "contexte": "Paul demande aux Philippiens l'humilité (2,3-4) et donne le Christ en exemple (2,5). Suivent la croix (2,8), l'élévation (2,9) et l'hommage universel (2,10-11). Passage poétique, peut-être antérieur à Paul.",
+    "autres_traductions": "Segond : « une proie à arracher ». Pour Hoover, Fee ou Wright : un avantage à exploiter, donc une égalité déjà possédée. Pour Ehrman : un rang non encore possédé. L'argument préfère la première lecture, sans la dire certaine."
+   }
+  ],
+  "contre_les_autres": "Islam : Dieu y est « le Très-Aimant » (85,14), mais sans autre personne éternellement aimée en lui. Judaïsme : même force pour l'unité, même question sur l'amour avant toute créature. Hindouisme : en Gîtâ 4,8, le divin naît aussi pour ruiner les méchants ; ici, il meurt pour des pécheurs. Les courants dévotionnels restent les plus proches.",
+  "limite": "L'argument ne prouve pas exactement trois personnes. L'unitarien peut répondre que Dieu possède éternellement la disposition d'aimer. Le mot « Trinité » n'est pas dans ces versets : la doctrine est une synthèse ultérieure.",
+  "attaque": {
+   "par": "HI",
+   "type": "objection",
+   "texte": "Jean 17,24 ne porte pas ce poids. Éphésiens 1,4 emploie la même expression, pro katabolēs kosmou, pour des créatures : Dieu « nous » a choisis avant la fondation du monde. Être visé par Dieu avant le monde n'exige donc pas d'exister éternellement. Jean 17,5 aide le chrétien, mais il s'agit alors de deux, non de trois. Quant à 1 Jean 4,8, le dossier admet que le texte ne tranche pas entre nature et action. La comparaison avec la Gītā est aussi inégale. On oppose 4,8 à la croix, en taisant 2 Thessaloniciens 1,7-9, où Jésus revient punir d'une « ruine éternelle ». On tait aussi Gītā 9,30-31 : même le grand pécheur qui aime Dieu ne périt pas."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "Éphésiens 1,4 porte bien la même expression pour des créatures. Jean 17,24 seul ne suffit donc pas. Le poids passe à 17,5 : « la gloire que j'avais auprès de toi avant que le monde fût ». Le verbe est à l'imparfait : il s'agit d'avoir, non d'être seulement prévu. Jean 1,1 dit aussi que la Parole était auprès de Dieu au commencement. Éphésiens nous dit choisis « en lui ». Ces textes montrent deux, non trois : le dossier l'admet déjà, et la Trinité entière demande d'autres textes. Sur la Gītā, j'ai mal comparé. 2 Thessaloniciens 1,7-9 parle aussi de châtiment, et Gītā 9,31 promet que le dévot ne périt pas. Je retire cette opposition. Reste un contraste plus étroit : l'abaissement jusqu'à la mort (Ph 2,8)."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Layman juge qu'une personne éternellement solitaire ne serait pas parfaitement aimante ; Lebens et Tuggy répondent par le trait de caractère.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "L'article de Stanford rapporte les deux positions. Layman parle d'une « plausibilité considérable », non d'une preuve. L'objection de Lebens et Tuggy vise nommément Swinburne et « de tels arguments »."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Éphésiens 1,4 emploie pro katabolēs kosmou pour des croyants choisis par Dieu, comme Jean 17,24 pour l'amour du Fils.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "L'expression grecque est identique dans les deux versets. On la trouve aussi en 1 Pierre 1,20, au sujet du Christ « connu d'avance ». L'expression seule ne prouve donc pas une existence éternelle."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Le dossier tait 2 Thessaloniciens 1,7-9 (« ruine éternelle ») et Gītā 9,30-31, où même le grand pécheur dévot ne périt pas.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "Les deux passages disent bien cela : olethron aiōnion en 2 Th 1,9 ; « na me bhaktaḥ praṇaśyati » en Gītā 9,31. Aucun des deux n'est cité sous CH-02. La défense retire la comparaison."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Jean 17,5 parle d'une gloire que Jésus « avait » auprès du Père avant que le monde fût.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Le grec porte eichon, « j'avais », avec « avant que le monde fût, auprès de toi ». Le texte met en scène deux personnes, non trois, ce que la défense dit elle-même."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Éphésiens 1,4 emploie pro katabolēs kosmou pour des créatures, comme Jean 17,24 pour le Fils.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les trois mots sont identiques dans les deux versets. L'expression date un acte avant le monde ; elle ne prouve pas seule que son objet existe déjà. Les verbes diffèrent toutefois : « choisir » en Éphésiens, « aimer » en Jean."
+   },
+   {
+    "type": "langue",
+    "ou": "defense",
+    "fait": "En Jean 17,5, l'imparfait eichon montre qu'il s'agit d'avoir, « non d'être seulement prévu ».",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "La forme est bien un imparfait, et « auprès de toi » avec Jean 1,1 rend une possession réelle très naturelle. Mais le temps du verbe n'exclut pas à lui seul un sens de projet. Le dossier disait plus justement que 17,5 « favorise » cette lecture."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "En Gītā 4,8, « le divin naît aussi pour ruiner les méchants », en contraste avec le Christ mort pour des pécheurs.",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Vināśāya ca duṣkṛtām est bien rendu. Mais le verset commence par la protection des bons et finit par l'établissement du dharma. Le « aussi » ne suffit pas à le dire. 9.30-31 accueille même le grand pécheur dévot. CH a retiré le contraste."
+   }
+  ]
+ },
+ {
+  "id": "JU-03",
+  "axe": "propheties",
+  "titre": "Dispersé, châtié, jamais supprimé : Israël est encore là",
+  "argument": "Le Lévitique et Jérémie ne promettent pas un succès. Ils annoncent une histoire étrange : l'exil parmi les ennemis, la correction, et pourtant pas d'anéantissement. Jérémie lie la durée d'Israël comme peuple à celle du soleil et de la lune. La prédiction était risquée : des royaumes voisins ont perdu langue, culte et nom. Le texte est peut-être né de l'exil babylonien. Mais des copies antérieures à 70 existent. Elles précèdent donc la ruine du second Temple, la longue dispersion romaine et médiévale, la Shoah et le retour moderne d'une grande part du peuple. Ce peuple prie encore ce Dieu et lit ce livre en hébreu. Ce n'est pas une preuve mathématique. C'est une attente précise que l'histoire n'a pas démentie.",
+  "faits": [
+   "Le manuscrit 2Q13, trouvé à Qumrân et placé entre 30 avant et 68 de notre ère, conserve des fragments de Jérémie 46,27-28. La fin, « de toi je ne ferai pas extermination », tombe dans une lacune restituée par les éditeurs.",
+   "Le grand rouleau d'Isaïe, vers 125 avant notre ère, porte déjà Isaïe 11,12 : Dieu rassemblera « les dispersés de Juda » des extrémités de la terre. Il écrit « des coins », sans le « quatre » du texte massorétique.",
+   "Le Pew Research Center estime les juifs à près de 15 millions en 2020, contre 16,6 millions en 1939. 46 % vivent au Moyen-Orient et en Afrique du Nord, principalement en Israël.",
+   "La diaspora ne naît pas en 70 : elle existe depuis l'exil du VIe siècle avant notre ère. Les défaites de 70 et de 135 l'ont aggravée par l'esclavage et l'émigration. L'image d'une expulsion unique et totale est contestée."
+  ],
+  "mots": [
+   {
+    "reference": "Jérémie 46,28 (parallèle 30,11)",
+    "original": "וְאֹתְךָ לֹא־אֶעֱשֶׂה כָלָה וְיִסַּרְתִּיךָ לַמִּשְׁפָּט",
+    "translitteration": "ve-otkha lo e'eseh khalah ve-yissartikha la-mishpat",
+    "traduction": "et de toi je ne ferai pas extermination, mais je te corrigerai selon le droit",
+    "sens": "Kalah : achèvement, destruction complète, anéantissement (Brown-Driver-Briggs). Même tournure avec « lo » en Jérémie 5,18. Le mot nie la fin totale, non la souffrance ni les pertes.",
+    "contexte": "Oracle de salut adressé à Jacob, placé après l'oracle contre l'Égypte (46,26). Dieu parle. Avant : retour de la captivité (46,27). Après commence l'oracle contre les Philistins. Genre poétique.",
+    "autres_traductions": "NIV : « though I completely destroy all the nations ». NASB : « I shall make a full end ». La première lit une concession, la seconde une annonce. La promesse faite à Israël reste la même."
+   },
+   {
+    "reference": "Jérémie 31,36",
+    "original": "יִשְׁבְּתוּ מִהְיוֹת גּוֹי לְפָנַי כָּל־הַיָּמִים",
+    "translitteration": "yishbetu mihyot goy le-fanay kol ha-yamim",
+    "traduction": "[si ces lois cessaient, la semence d'Israël aussi] cesserait d'être une nation devant moi, tous les jours",
+    "sens": "Goy : nation, peuple. Le dictionnaire classe ce verset parmi les emplois qui visent Israël. Le même mot désigne les autres nations en 46,28. Il n'implique pas un État moderne.",
+    "contexte": "Dieu parle par Jérémie, juste après la nouvelle alliance promise « à la maison d'Israël et à la maison de Juda » (31,31-34). Avant : soleil, lune, étoiles. Après : reconstruction de Jérusalem.",
+    "autres_traductions": "NIV : « ever cease being a nation ». NLT paraphrase : « to reject my people Israel ». La paraphrase efface la durée comme nation, que l'hébreu dit explicitement."
+   },
+   {
+    "reference": "Lévitique 26,44",
+    "original": "לֹא־מְאַסְתִּים וְלֹא־גְעַלְתִּים לְכַלֹּתָם לְהָפֵר בְּרִיתִי אִתָּם",
+    "translitteration": "lo me'astim ve-lo ge'altim le-khallotam le-hafer beriti ittam",
+    "traduction": "je ne les ai pas rejetés ni pris en dégoût au point de les exterminer, de rompre mon alliance",
+    "sens": "Le-khallotam vient du verbe kalah, finir, consumer, racine du nom de Jérémie 46,28. Le chapitre emploie aussi « ga'al », prendre en dégoût, pour Israël envers les lois (26,43) : la réponse divine n'est pas symétrique.",
+    "contexte": "Fin des bénédictions et malédictions de l'alliance, au Sinaï. Avant : exil « au pays de leurs ennemis » et aveu des fautes. Après : souvenir de l'alliance des anciens. Genre juridique et exhortatif.",
+    "autres_traductions": "Je n'ai pas comparé d'autres traductions pour ce verset. Les verbes au passé se rendent souvent par un futur, puisque la scène est annoncée. Cela ne change pas la promesse."
+   }
+  ],
+  "contre_les_autres": "Christianisme : l'idée qu'une Église remplace Israël heurte Jérémie 31,36, qui suit la nouvelle alliance. Beaucoup de chrétiens l'admettent aujourd'hui. Islam : le peuple de la première alliance n'a pas été aboli avec elle. Hindouisme : il a duré aussi, et en plus grand nombre, mais surtout sur sa terre. Ici, la durée en exil était l'annonce même.",
+  "limite": "L'annonce peut aider à s'accomplir : qui y croit s'y tient. Zoroastriens et Samaritains ont survécu aussi. La fin annoncée des autres nations n'est pas littéralement vérifiée. Beaucoup situent ces textes pendant ou après l'exil.",
+  "attaque": {
+   "par": "HI",
+   "type": "objection",
+   "texte": "L'argument trie dans son propre oracle. En Jérémie 46,27, Jacob revient, tranquille, « et nul ne le trouble » (ve-ein maharid). Puis 46,28 annonce la fin (kalah) de « toutes les nations » où il fut dispersé. Le même mot est promis à elles, refusé à Israël. Or l'Égypte, terre de dispersion, existe encore ; 46,26 annonce même qu'elle sera de nouveau habitée. Et après le retour, Israël a été troublé, jusqu'à la Shoah. On garde donc le tiers réussi, et l'on conclut que « l'histoire n'a pas démenti » l'attente. La limite avoue l'échec pour les nations, mais la conclusion n'en tient pas compte. La survie d'Israël est réelle et admirable. L'oracle entier, lui, n'est pas vérifié."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "J'ai relu 46,25-28, et la critique porte. L'oracle contient trois annonces. Israël ne sera pas exterminé : cela tient jusqu'ici. Il sera tranquille, « et nul ne le trouble » : cela n'est pas accompli. Les nations de sa dispersion prendront fin : pris à la lettre, c'est faux pour l'Égypte. Je retire donc « l'histoire n'a pas démentie » pour l'oracle entier. Le croyant attend le reste, mais une attente n'est pas une vérification. Ce qui demeure est plus étroit. La survie dans l'exil est annoncée aussi en Lévitique 26,44, au milieu du châtiment, et en Jérémie 31,36, sans la fin des nations. Ce point précis était risqué, et il s'observe."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Des copies antérieures à 70 existent de la promesse de Jérémie et du Lévitique.",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "Dans 2Q13, « de toi je ne ferai pas extermination » est entièrement restitué. Lévitique 26,44 n'est retrouvé que cité, avec lacunes, en 4Q463. Jérémie 31,36 n'a pas été retrouvé dans ce jeu de rouleaux. L'antériorité reste probable, mais moins directement attestée."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Pew estime les juifs à près de 15 millions en 2020, contre 16,6 millions en 1939, dont 46 % au Moyen-Orient et en Afrique du Nord.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les trois chiffres figurent dans l'étude du 9 juin 2025. La hausse mondiale est de 6 % entre 2010 et 2020."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "L'oracle promet aussi que nul ne troublera Jacob et annonce la fin de toutes les nations de sa dispersion.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "L'hébreu de 46,27-28 porte bien les deux annonces, avec le même mot « kalah » pour les nations et pour Israël. 46,26 annonce que l'Égypte sera de nouveau habitée. La défense l'accorde."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Jérémie 46,27-28 annonce aussi un repos sans trouble et la fin (kalah) des nations de la dispersion ; 46,26 dit l'Égypte rehabitée.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les trois points sont dans l'hébreu. Kalah, destruction complète selon BDB, est affirmé des nations et nié d'Israël dans la même phrase. 2Q13 conserve « sans que nul ne trouble ». Le dossier ne le signalait que dans sa limite."
+   }
+  ]
+ }
+]

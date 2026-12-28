@@ -45,7 +45,8 @@ const net = s => String(s ?? '').replace(/\s*[—–]\s*/g, ' : ').replace(/\s+/
 const cle = u => /^https?:/.test(u) ? u.replace(/^https?:\/\/(www\.)?/, '').replace(/[#].*$/, '').replace(/\/$/, '') : u;
 
 /** Ajoute des sources au fichier commun, une ligne par adresse, et rend la table clé locale → S-NNN. */
-function ajouterSources(liste, qui) {
+const partagees = new Map(); // clés vues chez tous les agents d'une même étape
+function ajouterSources(liste, qui, muet) {
   const toutes = si('sources.json', []);
   const table = {};
   for (const brute of liste) {
@@ -58,11 +59,22 @@ function ajouterSources(liste, qui) {
       vue = { id: 'S-' + (PREMIER + toutes.length), reference: net(s.reference), url: s.url.trim(), statut: s.statut, controle: net(s.controle), par: [] };
       toutes.push(vue);
     } else if (vue.statut !== 'verifie' && s.statut === 'verifie') Object.assign(vue, { statut: 'verifie', controle: net(s.controle) });
-    if (!vue.par.includes(qui)) vue.par.push(qui);
-    table[s.cle] = vue.id;
+    if (!muet && !vue.par.includes(qui)) vue.par.push(qui);
+    table[s.cle.toLowerCase()] = vue.id;
+    const k = s.cle.toLowerCase();
+    if (!partagees.has(k)) partagees.set(k, new Set());
+    partagees.get(k).add(vue.id);
   }
   ecrire('sources.json', toutes);
-  return cles => (cles ?? []).map(c => /^S-\d{4}$/.test(c) ? c : table[c] ?? '?' + c);
+  // Clé propre à l'agent d'abord, puis clé d'un autre agent si elle ne désigne qu'une seule source.
+  const chercher = c => {
+    if (/^S-\d{4}$/.test(c)) return c;
+    const k = c.toLowerCase().trim(), nues = [k, k.replace(/^(ju|ch|is|hi)-/, '')];
+    for (const n of nues) if (table[n]) return table[n];
+    for (const n of [...nues, ...['ju-', 'ch-', 'is-', 'hi-'].map(p => p + k)]) if (partagees.get(n)?.size === 1) return [...partagees.get(n)][0];
+    return '?' + c;
+  };
+  return cles => [...new Set((cles ?? []).map(chercher))];
 }
 
 function ouverture(fichier) {
@@ -95,6 +107,8 @@ function ouverture(fichier) {
 function echanges(fichier) {
   const { attaques, dossiers, langue } = sortie(fichier);
   const att = [], que = [], def = [], con = [];
+  const suivi = [...attaques, ...dossiers.flatMap(d => [d.defense, d.controle]), ...langue];
+  suivi.forEach((x, i) => ajouterSources(x.sources, 'clés ' + i, true));
   for (const a of attaques) {
     const ids = ajouterSources(a.sources, 'attaque ' + a.code);
     for (const x of a.attaques) att.push({ id: x.id, par: a.code, type: x.type, texte: net(x.texte), sources: ids(x.sources) });
@@ -109,6 +123,11 @@ function echanges(fichier) {
   for (const l of langue) {
     const ids = ajouterSources(l.sources, 'philologue ' + l.lot);
     for (const c of l.constats) con.push({ id: c.id, ou: c.ou, type: 'langue', fait: net(c.fait), constat: c.constat, essentiel: c.essentiel, explication: net(c.explication), sources: ids(c.sources) });
+  }
+  for (const k of si('corrections.json', [])) {
+    const c = con.find(x => x.id === k.id && x.ou === k.ou && x.fait.startsWith(k.debut));
+    if (!c || c[k.champ] !== k.avant) throw new Error('correction sans objet : ' + k.id);
+    c[k.champ] = k.apres;
   }
   ecrire('attaques.json', att); ecrire('questions.json', que); ecrire('defenses.json', def); ecrire('constats.json', con);
   console.log(att.length, 'attaques,', que.length, 'questions,', def.length, 'réponses,', con.length, 'constats');
@@ -161,7 +180,9 @@ function aJuger() {
     return { id: q.id, par: q.par, cible: q.cible, titre: q.titre, question: q.texte, reponse: d.texte, constats: constats(q.id) };
   });
   for (let i = questions.length - 1; i > 0; i--) { const j = Math.floor(hasard() * (i + 1)); [questions[i], questions[j]] = [questions[j], questions[i]]; }
-  ecrire('a_juger.json', { arguments: items, questions });
+  // Cinq parties pour la lecture : quatre fois neuf arguments, puis les questions.
+  for (let i = 0; i < 4; i++) ecrire(`a_juger_${i + 1}.json`, items.slice(9 * i, 9 * i + 9));
+  ecrire('a_juger_5.json', questions);
   console.log(items.length, 'arguments,', questions.length, 'questions à juger');
 }
 

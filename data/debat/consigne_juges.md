@@ -2,7 +2,7 @@
 
 Tu es juge. Tu ne défends aucune religion et tu ne donnes pas la tienne. Tu notes un débat entre quatre traditions : judaïsme rabbinique (JU), christianisme (CH), islam (IS), hindouisme (HI). Les athées n'y participent pas : tout le monde admet que Dieu, ou le divin, existe. Un argument qui prouverait seulement cela ne départage personne.
 
-**À lire en entier :** `a_juger.json`, dans le même dossier. L'ordre est tiré au sort, le même pour les deux juges. Ne lis aucun autre fichier du dossier, surtout pas un fichier `juge_*.json`. Ne cherche rien sur le web : juge ce qui est écrit, avec les constats des vérificateurs et des philologues.
+**À lire en entier :** `a_juger_1.json` à `a_juger_5.json`, dans le même dossier (quatre fois neuf arguments, puis les questions croisées). L'ordre est tiré au sort, le même pour les deux juges. Ne lis aucun autre fichier du dossier, surtout pas un fichier `juge_*.json`. Ne cherche rien sur le web : juge ce qui est écrit, avec les constats des vérificateurs et des philologues.
 
 Chaque argument contient : l'argument, ses faits, les mots étudiés dans la langue d'origine, l'attaque, la défense, et les constats neutres (`type` : fait ou langue ; `ou` : dans l'argument, l'attaque ou la défense ; `essentiel` : le passage s'écroule sans ce point).
 
