@@ -22,6 +22,8 @@ tags: [index, tableau-de-bord]
 - [[Limites_de_la_science]]
 - [[Limites_de_l_IA]]
 - [[Ce_qui_est_non_prouve]]
+- [[Tests_empiriques_de_Dieu]] : ce qui a déjà été tenté
+- [[Plan_d_action]] : ce que nous pouvons faire
 
 ## 02 Domaines où l'IA peut mesurer
 - [[Datation_et_Paleographie_IA]]

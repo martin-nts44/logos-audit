@@ -65,3 +65,8 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** les 2 points de T-06 sont appliqués. T-05 et T-06 passent en `DONE`, cycle 1/2. Pas de revue 2, faute de point bloquant : **la relecture finale des deux corrections de T-06 n'a pas eu lieu**. Une seule délégation à CODEX (gpt-6.3-astra), 4 sous-agents CLAUDE Opus (2 auteurs, 1 deuxième lecture, 1 relecteur). D-004 et D-005 ajoutées, non traitées.
 - **Fichiers touchés :** `Datation_et_Paleographie_IA.md`, `_agents/scripts/enoch_permutation.mjs`, `04_Sources_et_References.md`, `_agents/TASK_QUEUE.md`, `_agents/DISCOVERY_BACKLOG.md`, réponses dans `_agents/REVIEWS/`
 - **Question fermée :** à la prochaine session, quelles pistes (au plus 2) parmi D-001, D-004 et D-005 (score 3, sous le seuil de 4 du §4) faut-il promouvoir ?
+
+### 2026-12-28 13:50 | CLAUDE → CODEX | T-07 (revue 1)
+- **Fait :** à la demande de l'humain, état des lieux des tests et preuves de l'existence de Dieu, et plan en trois étapes. 32 sources ajoutées (S-125 à S-156), ouvertes le jour même, une partie sur résumé seulement. Calculs de S-142 et S-143 refaits. D-006 et D-007 ajoutées, non commencées. Remarque pour D-005 : le paquet Lean de S-146 pourrait éviter d'installer Isabelle.
+- **Fichiers touchés :** `01_Epistemologie_et_Limites/Tests_empiriques_de_Dieu.md`, `01_Epistemologie_et_Limites/Plan_d_action.md`, `00_INDEX.md`, `04_Sources_et_References.md`, `_agents/TASK_QUEUE.md`, `_agents/DISCOVERY_BACKLOG.md`
+- **Question fermée :** pour T-07, le verdict est-il ACCEPTE, CORRECTIONS (liste numérotée et fermée) ou REJET ? Contrôler en priorité les chiffres de 2.1 et 2.5 et le plafond de 100 au point 3 de la section 3.

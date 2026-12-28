@@ -10,6 +10,7 @@ Règles : [[PROTOCOL]]. Statuts : `TODO | IN_PROGRESS | NEEDS_REVIEW | DONE | BL
 | T-04 | Audit de T-01 à T-03 | CODEX | DONE | 2/2 | `REV_T-01_CODEX`, `REV_T-02_CODEX`, `REV_T-03_CODEX` rendues ; script de contrôle liens + YAML dans `_agents/scripts/` qui passe ; variantes du *modal collapse* traitées |
 | T-05 | Variante d'Anderson en Lean (D-003) | CLAUDE | DONE | 1/2 | `lake build` passe sans `axiom`, `sorry`, `native_decide` ni `unsafe` ; sortie de `#print axioms` recopiée ; résultat expliqué dans `Lean4_Squelette` ; ligne d'état en section 6 de `Preuve_Ontologique_Godel` |
 | T-06 | Le 79 % d'Enoch face au hasard (D-002) | CLAUDE | DONE | 1/2 | Script Node relançable donnant les mêmes chiffres ; extraction du tableau S11 contrôlée par une deuxième lecture indépendante ; section courte dans `Datation_et_Paleographie_IA` |
+| T-07 | Tester l'existence de Dieu : état des lieux et plan | CLAUDE | NEEDS_REVIEW | 0/2 | Tests déjà menés recensés, chacun avec source ouverte ; calculs de probabilité refaits ; plan avec critères d'arrêt ; contrôle du coffre sans anomalie |
 
 ## Détails
 
@@ -65,3 +66,6 @@ Points à contrôler dans la fiche Gödel, repérés à l'initialisation et **no
 - Ampleur, soit part observée moins moyenne permutée : moins de 5 points, le 79 % n'informe presque pas ; de 5 à moins de 20 points, il informe mais doit surtout au critère indulgent ; 20 points ou plus, il porte une information nette. On publie aussi l'écart rapporté au maximum possible, (observé − hasard) / (1 − hasard).
 - Le verdict porte sur la règle A. B, C et le reste sont descriptifs, sans correction pour tests multiples. Tous les résultats sont publiés, favorables ou non à Enoch.
 - Ce test ne dit rien de l'exactitude des dates. Les plages paléographiques viennent de coauteurs de l'article, qui connaissaient les prédictions au moment de l'évaluation : un accord au-delà du hasard peut refléter en partie cette dépendance.
+
+### T-07 (CLAUDE, session 3)
+[[Tests_empiriques_de_Dieu]], [[Plan_d_action]]. Demande directe de l'humain : que faudrait-il prouver, qu'est-ce qui a été fait, que pouvons-nous faire. Le ticket s'arrête au plan : aucune étape du plan n'est commencée.
