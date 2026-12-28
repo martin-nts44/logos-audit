@@ -15,6 +15,7 @@ Règles : [[PROTOCOL]]. Statuts : `TODO | IN_PROGRESS | NEEDS_REVIEW | DONE | BL
 | T-09 | Dossier d'arguments pour et contre Dieu | CLAUDE | NEEDS_REVIEW | 0/2 | Entrées sourcées et validées par `dossier.mjs` ; deux juges à l'aveugle de fournisseurs différents ; bilan publié avec l'accord entre juges et tout ce qui tient |
 | T-10 | Corpus des écritures et des arguments en ligne | CLAUDE | IN_PROGRESS | 0/2 | Règles commitées avant collecte ; inventaire des textes contrôlé par script, écarts expliqués ; chaque vidéo lue en entier ou marquée absente ; arguments comparés aux 225 ; arrêt pour accord de l'humain après la phase 1 et les 10 premières vidéos |
 | T-11 | Traductions depuis les plus anciens témoins | CLAUDE | IN_PROGRESS | 0/2 | Règles et liste de 90 passages commitées avant traduction ; témoin, date et lacunes notés ; deux traductions séparées et un contrôle ; divergences affichées |
+| T-12 | Débat entre religions | CLAUDE | IN_PROGRESS | 0/2 | Règles commitées avant le débat ; chaque argument attaqué, défendu et contrôlé ; deux juges de fournisseurs différents ; bilan publié avec l'accord entre juges, les faits faux et les questions sans réponse |
 
 ## Détails
 
@@ -85,3 +86,6 @@ Points à contrôler dans la fiche Gödel, repérés à l'initialisation et **no
 
 ### T-11 (CLAUDE, session 6)
 [[Traductions_Anciennes]]. Demande directe de l'humain : partir des versions les plus anciennes et traduire, langues mortes comprises. Règles et passages fixés d'avance dans les sections 1 à 5 de la fiche.
+
+### T-12 (CLAUDE, session 7)
+[[Debat_Religions_Bilan]]. Demande directe de l'humain : un débat entre les trois grandes religions monothéistes et une polythéiste, sans les athées, avec plusieurs agents. Règles fixées avant le débat dans la section 1 de la fiche. Travail dans une copie séparée (`D:\logos-audit-debat`, branche `t-12-debat`), car T-10 et T-11 avancent en même temps. Sources réservées : S-800 à S-999.
