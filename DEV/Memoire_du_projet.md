@@ -17,6 +17,7 @@ Ce fichier est la mémoire de travail de l'IA qui a mené le projet (Claude Opus
 | T-08 | « Preuve » de la Trinité | clos, contrôlé dans Isabelle et relu par Codex |
 | T-09 | 225 arguments pour et contre | jugés deux fois ; les textes n'ont pas été relus par un humain |
 | T-10 | Textes sacrés et arguments en ligne | textes et 10 premières vidéos faits ; **arrêté, attend l'accord du responsable** |
+| T-12 | Débat entre judaïsme, christianisme, islam et hindouisme | jugé deux fois (Claude et Codex) ; la synthèse n'a pas été relue |
 
 **T-10, ce qui reste après accord :** 20 vidéos au plus avec la règle déjà écrite (d'abord judaïsme, hindouisme, bouddhisme, puis des voix critiques : on en est à 8 voix croyantes contre 1), les sources en ligne, le lot A10 avec les 10 arguments nouveaux, puis le jugement à l'aveugle par deux fournisseurs. Règles, état et écarts : [Corpus](../01_Epistemologie_et_Limites/Corpus_Ecritures_et_Arguments.md). Ce travail est dans la branche locale `t-10-corpus`, pas encore envoyée.
 
@@ -30,6 +31,7 @@ Ce fichier est la mémoire de travail de l'IA qui a mené le projet (Claude Opus
 - **225 arguments et pas des milliers.** Au-delà, ce sont surtout des reformulations.
 - **Pas de nouvel essai sur la prière.** Dix existent, sans effet clair, et cela impliquerait des patients.
 - **La fresque de Michel-Ange n'est pas retouchée.** Changer la peau de Dieu serait prendre position sur son apparence, ce que le projet refuse. Les réponses aux critiques prévisibles sont dans [Pourquoi ces images ?](../GRAND_PUBLIC/Pourquoi_ces_images.md).
+- **Débat entre religions (T-12) : même quota d'arguments pour tous**, quel que soit le nombre d'avocats, et pas de classement général. Les attentes de l'humain sur le résultat n'ont pas été données aux agents.
 - **Pas de catalogue de preuves formelles.** Le projet public [formal-logos](https://github.com/moritzbrantner/formal-logos) le fait déjà à grande échelle.
 
 ## Pièges rencontrés
@@ -44,6 +46,8 @@ Ce fichier est la mémoire de travail de l'IA qui a mené le projet (Claude Opus
 - **Des sous-titres « humains » peuvent être automatiques.** Sur YouTube, ceux de V-06 sont la transcription automatique mot pour mot. Comparer les deux pistes. Les sous-titres ne disent pas non plus qui parle : dans un débat, l'attribution est déduite du contenu.
 - **Les rouleaux bibliques de Qumrân sont complétés par les éditeurs.** 56 % des lettres du jeu de données sont restituées, souvent d'après le texte hébreu courant. Les retirer avant toute comparaison, sinon on compare le texte à lui-même.
 - **Le Coran « Hamidullah » en ligne n'est pas celui de 1959**, mais très probablement la révision de Médine, qui change des mots. Vérifier l'arabe avant d'appuyer un argument sur un mot. Dans les fichiers `.txt` de Tanzil, la basmala est collée au verset 1 : utiliser le XML.
+- **Les mots trompent plus que les dates.** Dans T-12, 39 % des points de langue contrôlés avaient un défaut, contre 21 % des faits. Faire contrôler la langue d'origine et le contexte par un agent à part.
+- **Le nom de la case n'est pas la thèse.** L'avocat du « polythéisme » a défendu un seul Être sous plusieurs formes : le polythéisme strict n'a pas été testé.
 - **La Bible du Rabbinat de Sefaria n'est pas mot pour mot l'imprimé de 1899.** Contrôler sur les images avant de citer.
 
 ## Faiblesses connues
@@ -68,6 +72,7 @@ Les règles complètes sont dans le [protocole](../_agents/PROTOCOL.md). Dans le
 
 ## Détails techniques utiles
 
+- **Débat (T-12).** `data/debat/` contient tout ; `debat.mjs verifier` contrôle, `debat.mjs fiches` réécrit les pages. `lire.mjs <adresse> [motif]` ouvre une page, un PDF ou une API en texte brut. Ne pas réécrire `a_juger_*.json` : c'est ce que les juges ont lu.
 - **Corpus (T-10).** `data/raw/` (340 Mo) n'est pas dans Git. Pour le refaire : `node _agents/scripts/corpus/bible.mjs telecharger`, puis `coran_qumran.mjs`, `anciens.mjs`, `inde.mjs`, et `sous_titres.mjs` pour les vidéos (il faut `uv`, qui lance l'outil libre yt-dlp). `corpus.mjs empreintes` dit si un fichier a changé, `corpus.mjs verifier` contrôle les fiches, `corpus.mjs fiches` réécrit les deux pages.
 - `data/videos/` garde l'avis du premier lecteur, `data/tri.json` l'avis du second, la décision et le regroupement des doublons. C'est `tri.json` qui fait foi.
 - Firecrawl et Composio sont facturés : non utilisés, à la demande du responsable.

@@ -1,0 +1,377 @@
+{
+ "verdicts": [
+  {
+   "id": "CH-03",
+   "verdict": "ouvert",
+   "miroir": "partiel",
+   "motif": "Le poème antérieur à Jésus décrit bien une souffrance pour autrui. L’innocence du serviteur et l’usage de « mon peuple » favorisent une distinction. Israël est pourtant déjà nommé serviteur et l’identité du locuteur en 53,8 reste disputée.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-09",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "Les témoignages permettent de nouvelles enquêtes. La Gītā ne prédit toutefois aucun souvenir d’enfant. Seuls 33 dossiers comportent un écrit préalable et le taux de réussite cité concerne des cas déjà résolus. Il reste une hypothèse également accessible à d’autres traditions de renaissance.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-01",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "Les graphies communes des quatorze manuscrits appuient fortement un modèle écrit précoce. Sanaa, les variantes régionales du squelette consonantique et les lectures de sens différents empêchent de conclure que toute la lettre du Coran était fixée en une génération.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-04",
+   "verdict": "ouvert",
+   "miroir": "propre",
+   "motif": "La paix annoncée manque selon les deux camps. Isaïe 11 associe des effets publics au descendant de Jessé, sans fixer sa mort comme échéance. Le choix décisif reste de reconnaître le Messie seulement après ces effets ou d’admettre un accomplissement en deux temps.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-02",
+   "verdict": "refute",
+   "miroir": "partage",
+   "motif": "La formule sunnite sur les attributs éternels contredit directement le titre. Comprendre « autre » comme « indépendant » peut lever la difficulté logique, mais constitue précisément une conciliation. La brièveté de la sourate 112 ne suffit pas à établir cette supériorité théologique.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-01",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "Les accents conservés et la régularité des transformations témoignent d’une transmission soigneuse. Les liaisons tardives ont pourtant modifié le mètre. Les deux récitations contrôlent une édition ancienne, sans garantir trois millénaires de fidélité à la diction des poètes.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-06",
+   "verdict": "affaibli",
+   "miroir": "partage",
+   "motif": "Le calcul du jour sidéral et l’échec des horoscopes à Pune résistent. Héraclide avait déjà proposé la rotation terrestre. Surtout, le choix rituel d’un moment favorable chez Manu engage bien une pratique religieuse que Pune n’a pas testée.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-04",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "La diffusion mondiale est attestée, jusque chez Maïmonide. Les missionnaires suivaient délibérément cet ordre et le retour des tribus, autre tâche du même verset, reste attendu. La diffusion seule ne vérifie donc pas la promesse de salut par le serviteur.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-04",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "Une succession sans commencement écarte un premier décret arbitraire. Elle laisse entière la justice d’une peine dont la faute est oubliée. L’épuisement du mérite céleste ne garantit pas la fin de toute peine, que Madhva conteste expressément.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-07",
+   "verdict": "affaibli",
+   "miroir": "partage",
+   "motif": "Le traité décrit précisément une reconstruction par la joue, et Carpue a bien appris une technique indienne. Le lambeau venait alors du front. Faute de filiation documentée entre les deux procédés, le titre confond deux réussites distinctes.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-09",
+   "verdict": "affaibli",
+   "miroir": "partage",
+   "motif": "Les cinq portiques de Béthesda confirment un détail remarquable de Jean. Pilate et la sépulture possible d’un crucifié renforcent ce cadre local. Le décalage entre Hérode et le recensement de Quirinius empêche d’étendre cette précision à l’ensemble des Évangiles.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-07",
+   "verdict": "tient",
+   "miroir": "partage",
+   "motif": "L’observation du croissant et les mois de 29 ou 30 jours constituent bien une règle accessible sans calcul savant, malgré les écarts locaux. Le décalage saisonnier est prévu par ce choix. Il n’en découle aucun avantage sur les calendriers qui suivent les saisons.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-03",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "Un messager ancien par communauté reste compatible avec des générations sans avertissement. L’envoi ne garantit donc pas la réception. En 17,15, le châtiment peut viser la destruction collective. L’oubli supposé des messages divergents n’établit aucun avantage explicatif vérifiable.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-09",
+   "verdict": "tient",
+   "miroir": "partiel",
+   "motif": "Le Dôme atteste dès le premier siècle de l’hégire les affirmations précises sur Dieu, Muhammad et Jésus. La stèle et la monnaie confirment que la profession de foi dépasse ce monument. Le silence sur la crucifixion limite seulement la portée doctrinale.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-04",
+   "verdict": "affaibli",
+   "miroir": "propre",
+   "motif": "La lecture la mieux étayée annonce bien un retournement romain. La victoire finale de 627-628 dépasse le délai usuel depuis 614. Une révélation mecquoise tardive permettrait l’accord, mais sa date reste incertaine. Le récit de Tirmidhi 3192 suppose une autre vocalisation.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-03",
+   "verdict": "tient",
+   "miroir": "propre",
+   "motif": "L’Upanishad ramène les dieux à un seul et Yāska les décrit comme ses membres. Krishna affermit même la foi adressée à d’autres formes. La hiérarchie des cultes laisse intacte cette conception ancienne, dont l’application à toutes les religions est une extension moderne.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-02",
+   "verdict": "ouvert",
+   "miroir": "partiel",
+   "motif": "Jean 17,5 et 17,24 ensemble favorisent une relation antérieure au monde. Reste à savoir si l’amour parfait exige éternellement un autre effectivement aimé ou si une disposition suffit. L’imparfait seul ne tranche rien et l’argument ne prétend pas déduire trois personnes.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-03",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "La survie d’Israël correspond à une promesse répétée, même hors de Jérémie 46. Mais les mots décisifs manquent dans le fragment invoqué et la sécurité de Jacob comme la disparition des nations ne sont pas constatées. La vérification demeure sélective.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-07",
+   "verdict": "affaibli",
+   "miroir": "partage",
+   "motif": "Rabbi préfère l’explication étrangère du trajet nocturne du soleil, avec une preuve erronée. Le texte enregistre une préférence, plus faible que la victoire annoncée. Maïmonide commente un autre débat, celui de la sphère, et la règle générale lui appartient.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-08",
+   "verdict": "affaibli",
+   "miroir": "partage",
+   "motif": "Jérémie interdit la peur et Yohanan exempte Israël. Maïmonide rejette bien l’astrologie comme fausse. Mais Carlson examine les thèmes de naissance, tandis que le choix des jours favorables demeure admis dans certains usages. L’appui expérimental est donc indirect.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-02",
+   "verdict": "affaibli",
+   "miroir": "partage",
+   "motif": "Deutéronome 4 associe clairement exclusivité du culte et interdiction des images. Ne voir aucune forme au Horeb ne démontre pas l’incorporalité. Les variantes de 32,8 et 32,43 rendent aussi fragile la prétention à une doctrine sans retouche ni difficulté comparable.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-06",
+   "verdict": "tient",
+   "miroir": "partage",
+   "motif": "Bukhari 1059 répète le refus du présage individuel jusque dans le récit de la frayeur. L’avertissement religieux et les projectiles de 67,5 ne rétablissent aucun lien entre éclipse et décès. La coïncidence contestée avec la mort d’Ibrahim reste dispensable.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-08",
+   "verdict": "refute",
+   "miroir": "partage",
+   "motif": "Le raisonnement assimile le péché du vin et du jeu à un bilan sanitaire, puis étend une moyenne à chaque personne. Les estimations par âge et par région contredisent cette généralisation. La prudence envers l’alcool demeure défendable sur d’autres bases.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-02",
+   "verdict": "tient",
+   "miroir": "partiel",
+   "motif": "Le traité invoque ensemble, comme garants divins, les figures védiques identifiées. Leur parenté iranienne et l’évolution du culte de Varuna ne changent pas cette attestation. Le toponyme égyptien rend la priorité incertaine sans fournir une invocation aussi explicite.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-07",
+   "verdict": "tient",
+   "miroir": "partage",
+   "motif": "Augustin refuse explicitement que l’étude des horoscopes produise les réponses qu’il admire. Pune appuie ce scepticisme pour la tâche testée. L’explication par les esprits reste sans appui, mais elle ne rétablit aucun pouvoir prédictif du thème natal.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-01",
+   "verdict": "tient",
+   "miroir": "partiel",
+   "motif": "Paul cite une formule antérieure à sa lettre, connaît Céphas et Jacques et affirme prêcher le même message qu’eux. Cela suffit à relier la proclamation ancienne à des témoins nommés. Le dossier reconnaissait déjà que la source précise restait déduite.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-01",
+   "verdict": "affaibli",
+   "miroir": "partage",
+   "motif": "Massada et En-Gedi attestent une forme consonantique très stable et permettent de contrôler certains passages avant le Coran. Les témoins couvrent une fraction du texte. La variante de Deutéronome 32,8 montre qu’une autre forme circulait, avec une différence de sens.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-05",
+   "verdict": "affaibli",
+   "miroir": "propre",
+   "motif": "Les traités donnent bien des durées en milliards d’années. La Gītā ne chiffre pas le yuga et aucun passage védique cité ne le fait. L’ancienneté attribuée aux humanités impose aussi une réinterprétation. Seule l’échelle de temps résiste à la comparaison.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-08",
+   "verdict": "affaibli",
+   "miroir": "partage",
+   "motif": "Le lien entre Matthieu 25 et l’œuvre de Basile est documenté. La source invoquée reconnaît pourtant des établissements de soins indiens antérieurs. Les données sur la Basiliade ne permettent même pas de la classer sûrement comme hôpital au sens moderne.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-09",
+   "verdict": "tient",
+   "miroir": "partage",
+   "motif": "La répétition des décès entre sœurs suffit à suspendre le rite. Le passage sur le sang des familles renforce même l’observation, contrairement à la réserve commune aux deux camps. La prudence juridique ne dépend pas du diagnostic rétrospectif d’hémophilie.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-06",
+   "verdict": "tient",
+   "miroir": "partiel",
+   "motif": "La forme courte gravée à Jérusalem conserve le Nom et la suite caractéristique des bénédictions. Kuntillet Ajrud montre que certains mots circulaient dans des cultes différents. Cette diversité laisse intacte la continuité de la formule, distincte de celle du culte entier.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-08",
+   "verdict": "tient",
+   "miroir": "propre",
+   "motif": "Le pilier nomme le diplomate grec, sa qualité de bhāgavata et le dieu honoré. Même un geste diplomatique atteste ce culte public avant le christianisme. Ni conversion intérieure, ni mission organisée, ni exclusivité du titre divin ne sont nécessaires à cette conclusion.",
+   "alerte": "L’affirmation qu’Héliodore est né hors de l’Inde paraît injustifiée. La mention de Taxila indique sa provenance, sans établir son lieu de naissance."
+  },
+  {
+   "id": "CH-05",
+   "verdict": "tient",
+   "miroir": "partiel",
+   "motif": "L’exécution sous Pilate bénéficie d’attestations convergentes et d’un accord historique exceptionnel. La substitution rapportée chez Basilide n’offre aucun témoignage comparable. La conclusion atteint précisément la négation majoritaire de la crucifixion, sans établir le sens salvifique de la mort.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-05",
+   "verdict": "tient",
+   "miroir": "partage",
+   "motif": "Deux archives étrangères recoupent les défaites royales, le tribut d’or et la captivité de Joiakin. Les écarts sur l’argent et les dates interdisent une validation détaillée. Ils ne défont pas le cadre historique revendiqué, commun à plusieurs traditions.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-06",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "Paul relie bien une proclamation précoce aux premiers responsables. La qualifier d’immédiate et de publique excède la datation assurée du noyau. Les cinq cents restent anonymes et pourraient être un ajout de Paul. Le verbe d’apparition ne départage pas les explications.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-05",
+   "verdict": "tient",
+   "miroir": "partiel",
+   "motif": "Thomas nomme le chef des Arabes et Sebeos recoupe le monothéisme abrahamique et plusieurs interdits précis. Ces éléments suffisent pour situer très tôt le fondateur et sa prédication générale, malgré les échos discordants de la Doctrina et l’absence de citation coranique.",
+   "alerte": ""
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q-JU-IS",
+   "issue": "partielle",
+   "motif": "La réponse écarte une réécriture tardive et reconnaît le sens probable de « frère ». Le rapprochement avec Isaïe 42 suppose une Torah élargie et ne permet pas d’identifier Muhammad dans le Pentateuque."
+  },
+  {
+   "id": "Q-JU-HI",
+   "issue": "partielle",
+   "motif": "La distinction entre description et prescription est pertinente. Mais Satyakāma est présumé brahmane et le sommeil profond suspend tous les statuts. Le lien entre faute et naissance demeure."
+  },
+  {
+   "id": "Q-CH-HI",
+   "issue": "partielle",
+   "motif": "Kavaṣa fournit un précédent contre l’exclusion, sans établir un droit général au Véda. Refuser de juger les personnes laisse inexpliqué pourquoi leur naissance resterait imputable à leurs actes."
+  },
+  {
+   "id": "Q-IS-JU",
+   "issue": "repondue",
+   "motif": "La réponse distingue transmission et mémoire collective, documente les oublis reconnus et abandonne explicitement la chaîne sans perte. La comparaison entre célébrations ne suppose pas la disparition de toute Pâque."
+  },
+  {
+   "id": "Q-CH-JU",
+   "issue": "partielle",
+   "motif": "L’attente du retour des sacrifices explique la suspension. L’équivalence expiatoire reste une décision rabbinique. Lévitique 26 ajoute à l’aveu et à l’humilité l’acquittement de la faute en exil."
+  },
+  {
+   "id": "Q-HI-IS",
+   "issue": "partielle",
+   "motif": "La réponse reconnaît l’absence de groupe attesté et distingue victoire et approbation doctrinale. Reporter la victoire jusqu’à Muhammad ou la limiter à un argument demeure une lecture tardive sans confirmation indépendante."
+  },
+  {
+   "id": "Q-IS-CH",
+   "issue": "partielle",
+   "motif": "La réponse reconnaît que les deux natures relèvent d’une synthèse. Hébreux décrit l’apprentissage de l’obéissance. Rien dans les passages cités n’attribue expressément l’ignorance de l’heure à la seule humanité du Fils."
+  },
+  {
+   "id": "Q-CH-IS",
+   "issue": "repondue",
+   "motif": "La réponse reconnaît l’absence de témoin du premier siècle. Elle explique comment, chez Tabari, Dieu soutient la foi des disciples malgré leur erreur de bonne foi et reconnaît le coût historique de cette lecture."
+  },
+  {
+   "id": "Q-IS-HI",
+   "issue": "partielle",
+   "motif": "La réponse précise à qui va la prière et justifie la distinction pratique entre âme et créateur. La cohérence invoquée ne fournit toutefois aucun arbitrage commun sur leur identité ultime."
+  },
+  {
+   "id": "Q-HI-CH",
+   "issue": "partielle",
+   "motif": "La chute du Temple fournit un événement contemporain. La séparation proposée laisse en suspens « en ces jours-là » et le rassemblement des élus. La condition de repentance vient d’autres textes."
+  },
+  {
+   "id": "Q-JU-CH",
+   "issue": "partielle",
+   "motif": "Le verset 29 permet de distinguer les signes de ce qui approche. Mais « tout cela » suit immédiatement la venue sur les nuées. Son exclusion reste possible et insuffisamment justifiée."
+  },
+  {
+   "id": "Q-HI-JU",
+   "issue": "repondue",
+   "motif": "La réponse admet la lecture gênante et distingue attribution et commandement. Elle situe ailleurs l’interdit universel. Son fondement explicite est la loi rabbinique de Noé, Jérémie annonçant seulement la disparition des dieux."
+  }
+ ],
+ "axes": [
+  {
+   "axe": "livres",
+   "mieux_etaye": "IS",
+   "motif": "Les graphies récurrentes de quatorze manuscrits fournissent un contrôle matériel particulièrement précoce sur une édition commune. Sanaa en précise les limites. Paul documente surtout un résumé de foi, et les témoins hébreux anciens laissent voir plusieurs formes concurrentes."
+  },
+  {
+   "axe": "histoire",
+   "mieux_etaye": "CH",
+   "motif": "La crucifixion est le point où les sources historiques départagent le plus nettement deux affirmations opposées du débat. L’existence de Muhammad, les rois de Juda et l’ancienneté des invocations védiques sont bien attestés mais moins contestés par les rivaux."
+  },
+  {
+   "axe": "theologie",
+   "mieux_etaye": "HI",
+   "motif": "L’Upanishad, Yāska et la Gītā donnent des appuis distincts à une conception originale de l’unité qui conserve un rôle aux cultes multiples. Cette cohérence résiste à l’objection sur leur hiérarchie. Les arguments d’unicité juif et musulman se recouvrent largement."
+  },
+  {
+   "axe": "ciel",
+   "mieux_etaye": "aucune",
+   "motif": "Le refus des horoscopes est partagé et les essais ne portent pas sur tous les usages discutés. Le calcul d’Āryabhaṭa distingue un savant. Ni la simplicité du calendrier lunaire ni les longues durées cosmologiques ne départagent les doctrines."
+  },
+  {
+   "axe": "corps",
+   "mieux_etaye": "JU",
+   "motif": "La présomption de risque entre sœurs modifie directement l’obligation rituelle dans un texte d’autorité. Ce lien documenté entre observation et décision religieuse distingue le dossier. La chirurgie indienne est précise, mais sa transmission exacte à l’Europe reste incertaine."
+  },
+  {
+   "axe": "archeologie",
+   "mieux_etaye": "IS",
+   "motif": "Le Dôme atteste une position qui départage directement les traditions sur la filiation divine de Jésus. La monnaie et la stèle élargissent l’attestation de la profession de foi. Les autres objets documentent surtout des pratiques cultuelles anciennes ou un cadre narratif."
+  },
+  {
+   "axe": "propheties",
+   "mieux_etaye": "aucune",
+   "motif": "La victoire romaine manque d’une date d’annonce assurée. Les lectures du serviteur restent concurrentes. La survie d’Israël et la diffusion chrétienne ne vérifient qu’une partie des annonces invoquées. Les souvenirs d’enfants ne sont pas annoncés dans la Gītā."
+  }
+ ],
+ "equipes": [
+  {
+   "equipe": "JU",
+   "point_fort": "Le rapprochement des récits royaux avec les archives assyriennes et babyloniennes est précis. La décision sur les quatre sœurs montre aussi comment une observation familiale infléchit le droit religieux.",
+   "point_faible": "La stabilité d’une branche textuelle est parfois étendue à toute la Torah. La survie d’Israël reçoit davantage de poids que les autres annonces du même oracle."
+  },
+  {
+   "equipe": "CH",
+   "point_fort": "Le dossier distingue solidement la crucifixion, la proclamation précoce de Pâques et l’interprétation salvifique. La première contredit directement une lecture rivale sur un fait historique contrôlable.",
+   "point_faible": "Paul est le seul témoin à écrire de première main sur les apparitions. La lecture qui limite « tout cela » à la chute du Temple explique mal l’enchaînement de Marc 13."
+  },
+  {
+   "equipe": "IS",
+   "point_fort": "Manuscrits, monnaie, inscriptions et récits extérieurs permettent de comparer très tôt le texte, la confession publique et plusieurs traits de la prédication de Muhammad.",
+   "point_faible": "La négation majoritaire de la crucifixion reste sans témoin du premier siècle. Les explications proposées pour concilier cette négation avec le soutien divin aux disciples reposent sur des traditions tardives divergentes."
+  },
+  {
+   "equipe": "HI",
+   "point_fort": "Le traité du Mitanni et le pilier d’Héliodore donnent des repères extérieurs précis. Yāska et les Upanishads étayent solidement l’ancienneté d’une lecture unitaire de la pluralité divine.",
+   "point_faible": "Le karma laisse subsister la difficulté morale des naissances défavorisées. Les exceptions invoquées contre la caste ne défont ni le lien scripturaire avec la conduite passée ni les exclusions approuvées par Shankara."
+  }
+ ]
+}

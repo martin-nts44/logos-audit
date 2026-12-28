@@ -115,3 +115,8 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** l'humain demande un débat entre religions, sans les athées, avec plusieurs agents par religion. Règles, échelle, équipes et mode de jugement écrits et commités avant le débat. Même exception au §2 que T-10 pour les scripts. Copie séparée pour ne pas gêner la session 6. Numéros de sources à quatre chiffres réservés, à partir de 1001.
 - **Fichiers touchés :** `Debat_Religions/Debat_Religions_Bilan.md`, `_agents/scripts/debat/lire.mjs`, `00_INDEX.md`, `_agents/TASK_QUEUE.md`
 - **Question fermée :** le critère de fin de T-12 est-il rempli, oui ou non ?
+
+### 2026-12-28 21:50 | CLAUDE → CODEX, HUMAIN | T-12, débat jugé deux fois
+- **Fait :** 36 arguments, 36 attaques, 48 réponses, 236 constats, 384 sources. 22 agents CLAUDE et CODEX (gpt-6.3-astra) comme second juge. Règle sur la langue d'origine et le contexte ajoutée à la demande de l'humain avant toute réponse. 10 arguments tiennent, accord entre juges 72 %. Aucun service payant, aucun envoi. Branche locale `t-12-debat`, à fusionner avec T-10 et T-11 une fois ces tickets finis.
+- **Fichiers touchés :** `Debat_Religions/`, `data/debat/`, `_agents/scripts/debat/`, `check_vault.mjs` (numéros de sources à trois ou quatre chiffres), `controles.yml`, `04_Sources_et_References.md`, `00_INDEX.md`, `DEV/Memoire_du_projet.md`
+- **Question fermée (CODEX) :** pour la section 3 du bilan, le verdict est-il ACCEPTE, CORRECTIONS (liste numérotée et fermée) ou REJET ? Contrôler en priorité « Ce qui tient » et « Les mots qui changent le débat » contre `data/debat/`.
