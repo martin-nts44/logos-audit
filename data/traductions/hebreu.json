@@ -529,13 +529,13 @@
     "constat": "accord",
     "note": "Elle traduit « Let there be a dome in the midst of the waters ». La NET Bible met « expanse » et parle d’air sous pression, tout en notant que des poètes bibliques voyaient quelque chose de dur et brillant."
    },
-   "confiance": "elevee",
-   "raison_confiance": "Rouleau ancien bien lisible, texte identique partout, sens du mot appuyé par la racine, les autres emplois et la plus ancienne traduction. Réserve : le mot n’affirme pas la dureté à lui seul.",
+   "confiance": "moyenne",
+   "raison_confiance": "Rouleau ancien bien lisible, texte identique partout, sens du mot appuyé par la racine, les autres emplois et la plus ancienne traduction. Réserve : le mot n’affirme pas la dureté à lui seul. Abaissée de « élevée » à « moyenne » après le contrôle : le second traducteur lit autrement le mot dont dépend l’argument.",
    "entrees": [
     "O-125",
     "O-096"
    ],
-   "effet": "O-125 : l’objection sort renforcée. Le mot, le contexte et la Septante vont vers une voûte ferme qui retient de l’eau ; « atmosphère » n’est pas une traduction naturelle. La réponse de Paul Seely (la voûte était bien crue solide, mais le texte enseigne autre chose) n’est pas touchée. O-096 : rien de nouveau.",
+   "effet": "O-125 : l’objection garde sa force, sans être démontrée par ce mot seul, puisque le second traducteur choisit « étendue ». Le mot, le contexte et la Septante vont vers une voûte ferme qui retient de l’eau ; « atmosphère » n’est pas une traduction naturelle. La réponse de Paul Seely (la voûte était bien crue solide, mais le texte enseigne autre chose) n’est pas touchée. O-096 : rien de nouveau.",
    "sources": [
     "dss-abegg",
     "oshb",

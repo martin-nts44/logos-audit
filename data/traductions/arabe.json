@@ -1854,8 +1854,8 @@
     "constat": "nuance",
     "note": "Arberry garde l’image : « a mass all sewn up, and then We unstitched them ». Hamidullah révisé : « une masse compacte ». Savary comprend la pluie : « nous avons fait descendre la pluie qui donne la vie à toutes les plantes »."
    },
-   "confiance": "elevee",
-   "raison_confiance": "Texte très ancien, lisible en entier, sans variante sur les mots discutés. Les mots sont sûrs ; ce qu’ils décrivent ne l’est pas, et c’est dit.",
+   "confiance": "moyenne",
+   "raison_confiance": "Texte très ancien, lisible en entier, sans variante sur les mots discutés. Les mots sont sûrs ; ce qu’ils décrivent ne l’est pas, et c’est dit. Abaissée de « élevée » à « moyenne » après le contrôle : le second traducteur lit autrement le mot dont dépend l’argument.",
    "entrees": [
     "P-026",
     "P-049"

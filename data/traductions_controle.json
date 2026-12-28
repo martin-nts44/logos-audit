@@ -1,0 +1,2369 @@
+{
+ "traducteur_b": "Codex, gpt-6.3-astra",
+ "lecteur": "Claude Opus 5.6 (même modèle que le traducteur A)",
+ "methode": "90 textes mélangés, sans référence, langue indiquée. L’arabe a été donné dans sa forme vocalisée usuelle.",
+ "passages": [
+  {
+   "id": "L-001",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Au commencement Dieu créa [les cieux et la terre. Et] la terre [était] désolation et vide, et obscurité sur la fac[e de l’abîme, et le souffle de Dieu pla]nait [sur la face des eaux]. Et Dieu dit « Que la lumière soit. » [Et la lumière fut.]",
+    "lisible": "Au commencement, Dieu créa le ciel et la terre. La terre était déserte et vide. L’obscurité couvrait l’abîme et le souffle de Dieu planait à la surface des eaux. Dieu dit « Que la lumière soit. » Et la lumière fut.",
+    "confiance": "moyenne",
+    "raison": "La première proposition peut introduire une subordonnée temporelle. Le groupe désignant le souffle est fourni dans les crochets.",
+    "mots_difficiles": [
+     {
+      "mot": "בראשית ברא",
+      "sens_possibles": "au commencement Dieu créa, lorsque Dieu commença à créer",
+      "retenu": "au commencement Dieu créa"
+     },
+     {
+      "mot": "תהו ובהו",
+      "sens_possibles": "désolation et vide, étendue informe et déserte, chaos",
+      "retenu": "désolation et vide"
+     },
+     {
+      "mot": "רוח אלהים",
+      "sens_possibles": "souffle de Dieu, esprit de Dieu, vent de Dieu ou vent puissant",
+      "retenu": "souffle de Dieu"
+     },
+     {
+      "mot": "מרחפת",
+      "sens_possibles": "planant, voletant, frémissant au-dessus",
+      "retenu": "planait"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-002",
+   "constat": "divergence",
+   "note": "Raqia : A lit « voûte », B « étendue ». B garde pourtant « voûte » et « surface martelée » parmi les sens possibles. O-125 (ciel solide) dépend de ce mot : le mot seul ne tranche pas.",
+   "b": {
+    "litterale": "Et Dieu dit « Qu’il y ait une étendue au milieu des eaux et qu’elle sé[pare les eaux des eaux. » Et] Dieu [fit] l’étendue et sépara les eaux qui sont au-dess[ous de l’étendue des eaux qui sont] au-dessus de l’étendue. Et il en fut ainsi. Et Dieu appela l’étendue c[ieux. Et il y eut un soir et il y eut un matin], deuxième jour.",
+    "lisible": "Dieu dit « Qu’une étendue se forme au milieu des eaux pour séparer les eaux les unes des autres. » Dieu fit cette étendue et sépara les eaux du dessous de celles du dessus. Il en fut ainsi. Dieu appela cette étendue « ciel ». Il y eut un soir et un matin. Ce fut le deuxième jour.",
+    "confiance": "elevee",
+    "raison": "La position des eaux est définie par les deux prépositions opposées. La matière de l’étendue n’est pas spécifiée.",
+    "mots_difficiles": [
+     {
+      "mot": "רקיע",
+      "sens_possibles": "étendue déployée, voûte, surface étirée ou martelée",
+      "retenu": "étendue"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-003",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Et YHWH Dieu façonna l’humain, poussière tirée du sol, et souffla dans ses narines un souffle de vie, et l’humain devint un être vivant.",
+    "lisible": "YHWH Dieu modela l’être humain avec de la poussière du sol. Il lui souffla dans les narines le souffle de vie et l’humain devint un être vivant.",
+    "confiance": "elevee",
+    "raison": "La dernière construction indique ce que devient l’humain. Le rapprochement sonore entre humain et sol se perd en français.",
+    "mots_difficiles": [
+     {
+      "mot": "הָאָדָם",
+      "sens_possibles": "l’humain, l’homme, le terrien par rapprochement avec le sol",
+      "retenu": "l’humain"
+     },
+     {
+      "mot": "נֶפֶשׁ חַיָּה",
+      "sens_possibles": "être vivant, âme vivante, créature animée",
+      "retenu": "être vivant"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-004",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Et YHWH Dieu façonna à partir du sol tout animal des champs et tout oiseau des cieux et les amena à l’humain pour voir comment il appellerait chacun. Et de quelque nom que l’humain appelle chaque être vivant, ce serait là son nom.",
+    "lisible": "YHWH Dieu modela avec la terre tous les animaux des champs et tous les oiseaux du ciel. Il les amena à l’être humain pour voir quel nom il leur donnerait. Chaque être vivant porta le nom que l’humain lui donna.",
+    "confiance": "elevee",
+    "raison": "Les deux premiers verbes se suivent dans la même forme narrative. Le dernier groupe désigne chaque vivant nommé.",
+    "mots_difficiles": [
+     {
+      "mot": "וַיִּצֶר",
+      "sens_possibles": "il façonna, il avait façonné si l’on comprend un retour en arrière",
+      "retenu": "il façonna"
+     },
+     {
+      "mot": "נֶפֶשׁ חַיָּה",
+      "sens_possibles": "être vivant, âme vivante, créature animée",
+      "retenu": "être vivant"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-005",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Et Dieu dit à [Moïse « Je s]erai qui je serai. » Et il dit « Ainsi diras-tu aux fils d’Israël “Je serai m’a envoyé vers [vous].” »",
+    "lisible": "Dieu dit à Moïse « Je serai qui je serai. » Puis il ajouta « Dis aux Israélites que “Je serai” m’a envoyé vers vous. »",
+    "confiance": "moyenne",
+    "raison": "La forme verbale est répétée en guise de désignation. L’inaccompli ne suffit pas à fixer la nuance temporelle.",
+    "mots_difficiles": [
+     {
+      "mot": "אהיה",
+      "sens_possibles": "je serai, je serai là, je suis selon la valeur de l’inaccompli",
+      "retenu": "je serai"
+     },
+     {
+      "mot": "אשר",
+      "sens_possibles": "qui, ce que, comme",
+      "retenu": "qui"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-006",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "[Moi, Y]HWH ton Dieu, qui t’ai [fait sortir] du pays d’É[gypte. Tu n’auras pas] d’autres dieux [devant] ma face. Tu ne feras pas [pour toi de statue ni aucune figure] de ce qui est dans les cieux en haut, de ce qui est sur la terre [en bas et de ce qui est dans les eau]x sous la terre. Tu ne te prosterneras pas devant eux [et ne les serviras pas, car] moi, YHWH ton Dieu, je suis un dieu jaloux, qui demand[e compte de la faute des pères aux fil]s, aux troisièmes et aux quatrièmes, parmi ceux qui me haïssent, [et qui fais grâce à des milliers], à ceux qui m’aiment et gardent mes commandements. […] Tu ne commettras pas d’adultère. Tu ne commettras pas de meurtre. Tu ne [voleras] pas. Tu ne [déposeras] pas contre ton prochain en témoin de fausseté. Tu ne convoiteras pas [la femme de ton prochain. Tu ne] désireras pas la m[a]ison de ton prochain, son cham[p, son esclave, sa servante, son b]œuf, son âne et tout ce qui est à ton prochain.",
+    "lisible": "Je suis YHWH ton Dieu, qui t’ai fait sortir d’Égypte. Tu n’auras pas d’autres dieux devant moi. Ne te fais ni statue ni image de ce qui est au ciel, sur terre ou dans les eaux sous la terre. Ne te prosterne pas devant eux et ne les sers pas. Moi, YHWH ton Dieu, je suis un dieu jaloux. Chez ceux qui me haïssent, je fais répondre les enfants des fautes de leurs pères jusqu’à la troisième et à la quatrième génération. J’accorde ma faveur à des milliers de ceux qui m’aiment et observent mes commandements. […] Ne commets ni adultère ni meurtre. Ne vole pas. Ne porte pas de faux témoignage contre ton prochain. Ne convoite pas sa femme. Ne désire ni sa maison, ni son champ, ni son esclave, ni sa servante, ni son bœuf, ni son âne, ni rien de ce qui lui appartient.",
+    "confiance": "elevee",
+    "raison": "La syntaxe du texte complété est régulière. Plusieurs objets et une partie des sanctions ne sont présents que dans les restitutions.",
+    "mots_difficiles": [
+     {
+      "mot": "על פני",
+      "sens_possibles": "devant ma face, en ma présence, en plus de moi",
+      "retenu": "devant moi"
+     },
+     {
+      "mot": "פקד עון",
+      "sens_possibles": "tenir compte de la faute, la faire payer, en demander compte",
+      "retenu": "demander compte de la faute"
+     },
+     {
+      "mot": "לאלפים",
+      "sens_possibles": "à des milliers, à des milliers de générations",
+      "retenu": "à des milliers"
+     },
+     {
+      "mot": "תרצח",
+      "sens_possibles": "commettre un homicide, assassiner",
+      "retenu": "commettre un meurtre"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-007",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Et si un homme frappe son esclave ou sa servante avec le bâton et que celui-ci meure sous sa main, vengeance sera sûrement tirée. Seulement, s’il tient un jour ou deux jours, il ne sera pas vengé, car il est son argent.",
+    "lisible": "Si un homme frappe son esclave, homme ou femme, à coups de bâton et que l’esclave meure sous ses coups, sa mort devra être vengée. Mais si l’esclave survit un jour ou deux, il ne sera pas vengé, car il représente l’argent de son maître.",
+    "confiance": "elevee",
+    "raison": "Le délai et la justification sont explicites. Le passif laisse l’auteur et la forme de la vengeance indéterminés.",
+    "mots_difficiles": [
+     {
+      "mot": "נָקֹם יִנָּקֵם",
+      "sens_possibles": "il sera vengé, sanction sera exercée, sans indication de la peine",
+      "retenu": "sa mort sera vengée"
+     },
+     {
+      "mot": "יַעֲמֹד",
+      "sens_possibles": "tenir debout, tenir bon, rester en vie",
+      "retenu": "survivre"
+     },
+     {
+      "mot": "כַסְפּוֹ",
+      "sens_possibles": "son argent, son bien évalué en argent",
+      "retenu": "son argent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-008",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Et ton esclave et ta servante qui seront à toi, c’est parmi les nations qui sont autour de vous, parmi elles que vous achèterez esclave et servante. Et aussi parmi les fils des résidents qui séjournent avec vous, parmi eux vous achèterez, et parmi leur famille qui est avec vous, qu’ils ont engendrée dans votre pays. Ils seront pour vous une propriété. Vous les transmettrez à vos fils après vous pour en hériter comme propriété. Pour toujours vous les ferez travailler. Mais sur vos frères, les fils d’Israël, l’un sur son frère, tu ne domineras pas avec dureté.",
+    "lisible": "Vous achèterez vos esclaves, hommes et femmes, parmi les peuples voisins. Vous pourrez aussi en acheter parmi les enfants des étrangers installés chez vous et parmi les membres de leurs familles qu’ils ont engendrés dans votre pays. Ils seront votre propriété. Vous les léguerez à vos fils, qui en hériteront comme d’un bien. Vous pourrez les garder à votre service pour toujours. Quant à vos frères israélites, aucun de vous ne doit dominer son frère avec brutalité.",
+    "confiance": "elevee",
+    "raison": "Les verbes d’achat et de transmission s’appliquent aux personnes. La restriction finale précise le groupe qu’elle concerne.",
+    "mots_difficiles": [
+     {
+      "mot": "תִּקְנוּ",
+      "sens_possibles": "vous acquerrez, vous achèterez, vous pourrez acheter",
+      "retenu": "vous achèterez"
+     },
+     {
+      "mot": "אֲחֻזָּה",
+      "sens_possibles": "possession, propriété transmissible, patrimoine",
+      "retenu": "propriété"
+     },
+     {
+      "mot": "לְעֹלָם",
+      "sens_possibles": "pour toujours, à perpétuité, lié à la propriété ou au service",
+      "retenu": "pour toujours, lié au service"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-009",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Quand [le Très-Haut donna leur héritage aux nations, quand il sépara les fils d’Adam, il fixa les frontières des peuples selon le nombre des] fils de Dieu. [Car la part de YHWH est son peuple, Jacob le lot de son héritage.]",
+    "lisible": "Quand le Très-Haut attribua leur héritage aux nations et sépara les humains, il fixa les frontières des peuples d’après le nombre des fils de Dieu. Le peuple de YHWH est sa part, Jacob est le lot qui lui revient en héritage.",
+    "confiance": "moyenne",
+    "raison": "Les mots fils de Dieu sont conservés. Le cadre et presque toute la syntaxe viennent de la restitution donnée.",
+    "mots_difficiles": [
+     {
+      "mot": "בהנחי[ל … גוים]",
+      "sens_possibles": "donner aux nations un héritage, répartir les nations en héritage",
+      "retenu": "donner aux nations leur héritage"
+     },
+     {
+      "mot": "בני אלוהים",
+      "sens_possibles": "fils de Dieu, fils des dieux, êtres divins",
+      "retenu": "fils de Dieu"
+     },
+     {
+      "mot": "חבל",
+      "sens_possibles": "corde de mesure, portion délimitée, lot",
+      "retenu": "lot"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-010",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Alors Josué parla à YHWH le jour où YHWH livra l’Amorite devant les fils d’Israël et dit aux yeux d’Israël « Soleil, à Gabaon, reste immobile, et lune, dans la vallée d’Ayyalôn ! » Et le soleil resta immobile et la lune s’arrêta jusqu’à ce que la nation se fût vengée de ses ennemis. Cela n’est-il pas écrit sur le livre du Juste ? Et le soleil se tint au milieu des cieux et ne se hâta pas de se coucher durant environ un jour entier.",
+    "lisible": "Le jour où YHWH livra les Amorites aux Israélites, Josué s’adressa à YHWH. Devant tout Israël il dit « Soleil, arrête-toi à Gabaon, et toi, lune, dans la vallée d’Ayyalôn ! » Le soleil s’immobilisa et la lune s’arrêta jusqu’à ce que le peuple se soit vengé de ses ennemis. Cela n’est-il pas écrit dans le livre du Juste ? Le soleil resta au milieu du ciel et tarda à se coucher pendant à peu près un jour entier.",
+    "confiance": "elevee",
+    "raison": "Le verbe appliqué à la lune et la reprise sur la position du soleil soutiennent le sens d’arrêt.",
+    "mots_difficiles": [
+     {
+      "mot": "דּוֹם",
+      "sens_possibles": "tais-toi, reste tranquille, immobilise-toi",
+      "retenu": "reste immobile"
+     },
+     {
+      "mot": "הַיָּשָׁר",
+      "sens_possibles": "le droit, le juste, nom ou titre Yashar",
+      "retenu": "le Juste"
+     },
+     {
+      "mot": "כְּיוֹם תָּמִים",
+      "sens_possibles": "environ un jour entier, comme un jour complet",
+      "retenu": "environ un jour entier"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-011",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Jephté voua un vœu à YHWH et dit « Si vraiment tu donnes les fils d’Ammon en ma main, alors celui qui sortira des portes de ma maison à ma rencontre, quand je reviendrai en paix de chez les fils d’Ammon, celui-là sera à YHWH et je le ferai monter en offrande brûlée. »",
+    "lisible": "Jephté fit ce vœu à YHWH. « Si tu me livres les Ammonites et que je reviens sain et sauf de chez eux, quiconque sortira de chez moi pour m’accueillir appartiendra à YHWH et je l’offrirai en holocauste. »",
+    "confiance": "elevee",
+    "raison": "La reprise du sujet et les deux verbes liés donnent la suite du vœu. Rien ne précise qui sortira.",
+    "mots_difficiles": [
+     {
+      "mot": "הַיּוֹצֵא",
+      "sens_possibles": "celui ou ce qui sort, sans indication d’espèce",
+      "retenu": "celui qui sortira"
+     },
+     {
+      "mot": "וְהַעֲלִיתִהוּ עוֹלָה",
+      "sens_possibles": "et je l’offrirai en holocauste, ou, si on lit la liaison comme disjonctive, ou je l’offrirai",
+      "retenu": "et je l’offrirai en holocauste"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-012",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Maintenant va et frappe Amalec. Vous vouerez à l’interdit tout ce qui est à lui. Tu ne l’épargneras pas et tu feras mourir depuis l’homme jusqu’à la femme, depuis le petit enfant jusqu’au nourrisson, depuis le bœuf jusqu’à la bête de petit bétail, depuis le chameau jusqu’à l’âne.",
+    "lisible": "Va maintenant frapper Amalec. Vous vouerez à la destruction tout ce qui lui appartient. Ne l’épargne pas. Mets à mort hommes et femmes, enfants et nourrissons, bœufs et petit bétail, chameaux et ânes.",
+    "confiance": "elevee",
+    "raison": "L’ordre explicite de faire mourir et la liste précisent le sens de l’interdit. Le passage au pluriel est dans le texte.",
+    "mots_difficiles": [
+     {
+      "mot": "וְהַחֲרַמְתֶּם",
+      "sens_possibles": "vous mettrez à part sous interdit, vous vouerez à la destruction",
+      "retenu": "vous vouerez à l’interdit, ici à la destruction"
+     },
+     {
+      "mot": "שֶׂה",
+      "sens_possibles": "mouton ou chèvre, tête de petit bétail",
+      "retenu": "bête de petit bétail"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-013",
+   "constat": "nuance",
+   "note": "« On l’appellera » ou « il lui donnera le nom ». B signale un mot de trop dans le rouleau (הוה). Accord sur « la jeune femme ».",
+   "b": {
+    "litterale": "C’est pourquoi YHWH, הוה, vous donnera [un signe. V]oici la jeune femme enceinte et enfantant un fils, et il appellera son nom Emmanuel.",
+    "lisible": "C’est pourquoi YHWH vous donnera un signe. Voici que la jeune femme est enceinte et va mettre au monde un fils. Il lui donnera le nom d’Emmanuel. Le mot הוה après YHWH reste inexpliqué.",
+    "confiance": "faible",
+    "raison": "La suite יהוה הוה est irrégulière, le temps de l’annonce reste ouvert et le sujet masculin de וקרא n’est pas identifié.",
+    "mots_difficiles": [
+     {
+      "mot": "הוה",
+      "sens_possibles": "répétition partielle du nom précédent, forme verbale ou graphie irrégulière d’un pronom",
+      "retenu": "הוה non résolu"
+     },
+     {
+      "mot": "העלמה",
+      "sens_possibles": "la jeune femme, la jeune fille, sans précision certaine sur la virginité",
+      "retenu": "la jeune femme"
+     },
+     {
+      "mot": "הרה",
+      "sens_possibles": "enceinte, sur le point d’être enceinte dans une annonce",
+      "retenu": "enceinte"
+     },
+     {
+      "mot": "וקרא",
+      "sens_possibles": "il appellera, on appellera, ou impératif masculin et appelle",
+      "retenu": "il appellera"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-014",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Afin qu’ils sachent, du lever du soleil et du couchant, que rien n’est en dehors de moi. Moi, YHWH, et nul autre, formant la lumière et créant l’obscurité, faisant le bien et créant le mal. Moi, YHWH, faisant tout cela.",
+    "lisible": "Que l’on sache du levant au couchant qu’en dehors de moi il n’y a rien. Je suis YHWH, il n’y en a pas d’autre. Je forme la lumière et je crée les ténèbres. Je fais le bien et je crée le mal. C’est moi, YHWH, qui fais tout cela.",
+    "confiance": "elevee",
+    "raison": "Les participes se répondent par paires. Le premier terme de la seconde paire est bien טוב dans cet extrait.",
+    "mots_difficiles": [
+     {
+      "mot": "טוב / רע",
+      "sens_possibles": "bien et mal, bonheur et malheur, ce qui profite et ce qui nuit",
+      "retenu": "bien et mal"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-015",
+   "constat": "divergence",
+   "note": "A lit « percé (ou profané) », B « blessé ». B lit aussi « si tu offres sa vie » là où A lit « s’il donne sa vie ». P-037 dépend en partie de ces mots. Accord sur « il verra la lumière ».",
+   "b": {
+    "litterale": "Et YHWH a voulu l’écraser et il l’a blessé. Si tu fais de sa vie une offrande de réparation, il verra une descendance et prolongera ses jours, et le désir de YHWH réussira dans sa main. Du labeur de sa vie il verra la lumière et sera rassasié. Par sa connaissance, le juste, son serviteur, justifiera beaucoup de gens et leurs fautes, lui les portera.",
+    "lisible": "YHWH a voulu le broyer et l’a blessé. Si tu offres sa vie en réparation, il verra sa descendance et vivra longtemps. Par lui, ce que veut YHWH aboutira. Après sa peine, il verra la lumière et sera comblé. Par son savoir, le juste, son serviteur, fera reconnaître beaucoup de gens comme justes. Lui-même portera leurs fautes.",
+    "confiance": "faible",
+    "raison": "Le texte sans voyelles laisse plusieurs répartitions des sujets et des objets. Je conserve אור, lumière, et le possessif de עבדו, son serviteur.",
+    "mots_difficiles": [
+     {
+      "mot": "ויחללהו",
+      "sens_possibles": "il le blessa, le transperça, le profana selon la lecture de חלל",
+      "retenu": "il l’a blessé"
+     },
+     {
+      "mot": "תשים אשם נפשו",
+      "sens_possibles": "tu fais de sa vie une offrande de réparation, sa personne présente une réparation",
+      "retenu": "tu fais de sa vie une offrande de réparation"
+     },
+     {
+      "mot": "ובדעתו",
+      "sens_possibles": "par son savoir, par la connaissance qu’on a de lui, avec rattachement possible à rassasié",
+      "retenu": "par sa connaissance, lié au verbe suivant"
+     },
+     {
+      "mot": "יצדיק צדיק עבדו לרבים",
+      "sens_possibles": "le juste, son serviteur, justifiera beaucoup de gens, ou il fera reconnaître son serviteur juste devant beaucoup",
+      "retenu": "le juste, son serviteur, justifiera beaucoup de gens"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-016",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Soixante-dix septaines ont été décrétées sur ton peuple et sur ta ville sainte pour enfermer la rébellion, sceller les péchés, expier la faute, faire venir une justice de toujours, sceller vision et prophète et oindre un saint des saints. Sache et comprends. Depuis la sortie d’une parole pour rétablir et bâtir Jérusalem jusqu’à un oint, un chef, sept septaines. Et pendant soixante-deux septaines elle reviendra et sera bâtie, place et fossé, et cela dans la détresse des temps. Après les soixante-deux septaines un oint sera retranché et il n’y a rien pour lui. La ville et le sanctuaire, le peuple d’un chef qui vient les détruira. Sa fin dans le flot, et jusqu’à la fin, guerre, désolations décrétées. Il rendra forte une alliance pour la multitude, une septaine, et à la moitié de la septaine il fera cesser sacrifice et offrande. Et sur une aile d’abominations, un dévastateur, jusqu’à ce que ruine et décision se déversent sur le dévastateur.",
+    "lisible": "Une durée de soixante-dix périodes de sept est fixée pour ton peuple et ta ville sainte. Elle doit contenir la révolte, sceller les péchés, expier la faute, apporter une justice éternelle, sceller la vision et le prophète et consacrer par l’onction ce qui est très saint. Sache le comprendre. Entre la parole ordonnant de rétablir et rebâtir Jérusalem et l’arrivée d’un chef qui a reçu l’onction, il y aura sept périodes de sept. Pendant soixante-deux périodes de sept, la ville sera rebâtie avec une place et un fossé, dans des temps difficiles. Après ces soixante-deux périodes, un oint sera éliminé et n’aura rien. Le peuple d’un chef à venir détruira la ville et le sanctuaire. Sa fin viendra dans un flot. Jusqu’à la fin il y aura guerre et dévastations décrétées. Il affermira une alliance pour la multitude durant une période de sept. À mi-période, il fera cesser les sacrifices et les offrandes. Sur une aile d’abominations se tiendra un dévastateur, jusqu’à ce que la ruine décidée se déverse sur lui.",
+    "confiance": "faible",
+    "raison": "On peut aussi joindre les sept et les soixante-deux septaines avant la reconstruction. Les sujets de la dernière séquence, la cible de l’onction et l’image de l’aile restent incertains.",
+    "mots_difficiles": [
+     {
+      "mot": "שָׁבֻעִים",
+      "sens_possibles": "semaines, groupes de sept, éventuellement de sept années",
+      "retenu": "septaines, sans unité ajoutée"
+     },
+     {
+      "mot": "מָשִׁיחַ נָגִיד",
+      "sens_possibles": "un oint qui est chef, un chef consacré, messie comme titre",
+      "retenu": "un oint, un chef"
+     },
+     {
+      "mot": "וְאֵין לוֹ",
+      "sens_possibles": "il n’a rien, il n’a personne, rien ne lui revient",
+      "retenu": "il n’y a rien pour lui"
+     },
+     {
+      "mot": "כְּנַף שִׁקּוּצִים מְשֹׁמֵם",
+      "sens_possibles": "sur une aile ou une extrémité d’abominations, un dévastateur ou une chose dévastatrice",
+      "retenu": "sur une aile d’abominations, un dévastateur"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-017",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "[Car des chien]s m’ont encerclé, une bande de malfaisants m’a entouré, כארו ses mains (?) et mes pieds.",
+    "lisible": "[Car des chiens m’ont encerclé.] Une bande de malfaiteurs m’a entouré. Puis vient כארו, peut-être « ils ont creusé », suivi de « ses mains » ou « mes mains », et « mes pieds ».",
+    "confiance": "faible",
+    "raison": "La graphie du mot central n’identifie pas un verbe sûr et les deux possessifs ne concordent pas à première lecture.",
+    "mots_difficiles": [
+     {
+      "mot": "כארו",
+      "sens_possibles": "forme obscure, ils ont creusé ou percé si variante de כרו, comme un lion supposerait une autre finale",
+      "retenu": "כארו"
+     },
+     {
+      "mot": "ידיה",
+      "sens_possibles": "ses mains à elle, graphie irrégulière possible pour mes mains par parallèle avec mes pieds",
+      "retenu": "ses mains (?)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-018",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Et le šāfān, car il fait remonter la gerāh mais ne fend pas le sabot, il est impur pour vous. Et la ʾarnevet, car elle fait remonter la gerāh mais n’a pas fendu le sabot, elle est impure pour vous.",
+    "lisible": "Le daman est impur pour vous, car il rumine mais n’a pas le sabot fendu. Le lièvre aussi est impur pour vous, car il rumine mais n’a pas le sabot fendu.",
+    "confiance": "elevee",
+    "raison": "Les deux descriptions se répètent avec les accords propres à chaque animal. Je conserve l’affirmation du texte sur la rumination.",
+    "mots_difficiles": [
+     {
+      "mot": "שָּׁפָן",
+      "sens_possibles": "daman, identification ancienne aussi comme lapin",
+      "retenu": "daman"
+     },
+     {
+      "mot": "מַעֲלֵה גֵרָה",
+      "sens_possibles": "fait remonter la nourriture à remâcher, rumine",
+      "retenu": "rumine"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-019",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Voici, la parthenos portera dans son ventre et enfantera un fils, et ils appelleront son nom Emmanuel, ce qui traduit est « Avec nous, Dieu ».",
+    "lisible": "Voici que la vierge sera enceinte et mettra au monde un fils. On l’appellera Emmanuel, ce qui veut dire « Dieu est avec nous ».",
+    "confiance": "elevee",
+    "raison": "Les futurs et l’explication du nom sont explicites. Le mot grec peut aussi désigner une jeune fille par son statut.",
+    "mots_difficiles": [
+     {
+      "mot": "παρθενος",
+      "sens_possibles": "vierge, jeune fille non mariée",
+      "retenu": "vierge"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-020",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Et voici, le rideau du sanctuaire fut déchiré de haut en bas en deux, la terre fut secouée et les rochers se fendirent. Les tombeaux furent ouverts et beaucoup de corps des saints endormis furent relevés. Et, sortis des tombeaux après son relèvement, ils entrèrent dans la ville sainte et se montrèrent à beaucoup.",
+    "lisible": "Le rideau du sanctuaire se déchira en deux du haut en bas. La terre trembla, les rochers se fendirent, les tombes s’ouvrirent et de nombreux corps de saints qui s’étaient endormis se relevèrent. Sortis des tombes après sa résurrection, ils entrèrent dans la ville sainte et apparurent à beaucoup de gens.",
+    "confiance": "elevee",
+    "raison": "Les actions sont nettes. Le grec passe des corps au neutre aux personnes au masculin et laisse une latitude sur le repère temporel.",
+    "mots_difficiles": [
+     {
+      "mot": "κεκοιμημενων",
+      "sens_possibles": "endormis, morts par euphémisme",
+      "retenu": "endormis"
+     },
+     {
+      "mot": "μετα την εγερσιν αυτου",
+      "sens_possibles": "après sa résurrection, lié à la sortie ou à l’entrée",
+      "retenu": "lié à la sortie"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-021",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Amen, je vous dis que cette génération ne passera certainement pas jusqu’à ce que tout cela arrive. Le ciel et la terre passeront, mais mes paroles ne passeront pas. Quant à ce jour-là ou à l’heure, personne ne sait, pas même un ange au ciel, ni le Fils, sinon le Père.",
+    "lisible": "Je vous l’assure, tout cela arrivera avant que cette génération disparaisse. Le ciel et la terre passeront, mes paroles resteront. Quant au jour ou à l’heure, seul le Père les connaît. Même un ange au ciel, même le Fils les ignorent.",
+    "confiance": "elevee",
+    "raison": "La négation est renforcée et l’exception est délimitée. Le texte donne ange au singulier.",
+    "mots_difficiles": [
+     {
+      "mot": "γενεα",
+      "sens_possibles": "génération, ensemble de contemporains, lignée",
+      "retenu": "génération"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-022",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Et à la neuvième heure Jésus cria d’une grande voix « Élôï, Élôï, lama zabaphthanei », ce qui, traduit, est « Mon Dieu, à quoi m’as-tu abandonné ? »",
+    "lisible": "À la neuvième heure, Jésus cria très fort « Élôï, Élôï, lama zabaphthanei », ce qui se traduit par « Mon Dieu, pourquoi m’as-tu abandonné ? »",
+    "confiance": "elevee",
+    "raison": "Le grec donne sa propre traduction du cri. Il ne répète pas mon Dieu dans cette explication.",
+    "mots_difficiles": [
+     {
+      "mot": "εις τι",
+      "sens_possibles": "dans quel but, pourquoi",
+      "retenu": "pourquoi"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-023",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Et étant sorties, elles s’enfuirent du tombeau, car tremblement et saisissement les tenaient. Et à personne elles ne dirent rien, car elles avaient peur.",
+    "lisible": "Elles sortirent et s’enfuirent loin du tombeau, tremblantes et bouleversées. Elles ne dirent rien à personne, car elles avaient peur.",
+    "confiance": "elevee",
+    "raison": "Les deux explications introduites par γαρ et la double négation sont claires.",
+    "mots_difficiles": [
+     {
+      "mot": "εκστασις",
+      "sens_possibles": "stupeur, transport, état hors de soi",
+      "retenu": "saisissement"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-024",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Or il arriva en ces jours-là que sortit de chez César Auguste un décret pour que toute la terre habitée se fasse inscrire. Cette inscription eut lieu la première, Quirinius gouvernant la Syrie.",
+    "lisible": "En ces jours-là, César Auguste promulgua un décret ordonnant le recensement de toute la terre habitée. Ce premier recensement eut lieu pendant que Quirinius gouvernait la Syrie.",
+    "confiance": "elevee",
+    "raison": "Le génitif avec participe et nom propre se lit naturellement comme circonstance temporelle. Aucun titre administratif précis n’est indiqué.",
+    "mots_difficiles": [
+     {
+      "mot": "οικουμενην",
+      "sens_possibles": "terre habitée, monde connu, empire selon le contexte",
+      "retenu": "terre habitée"
+     },
+     {
+      "mot": "πρωτη",
+      "sens_possibles": "première, pour la première fois, antérieure si on lui rattache le génitif suivant",
+      "retenu": "première"
+     },
+     {
+      "mot": "ηγεμονευοντος",
+      "sens_possibles": "gouvernant, exerçant le commandement, sans titre de fonction précis",
+      "retenu": "gouvernant"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-025",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Et il arriva, pendant qu’ils conversaient et discutaient ensemble, que Jésus lui-même, s’étant approché, faisait route avec eux. Mais leurs yeux étaient retenus pour ne pas le reconnaître.",
+    "lisible": "Pendant qu’ils parlaient et débattaient, Jésus lui-même les rejoignit et marcha avec eux. Quelque chose empêchait leurs yeux de le reconnaître.",
+    "confiance": "elevee",
+    "raison": "Le passif ne nomme aucune cause à l’empêchement et l’infinitif précise ce qui est empêché.",
+    "mots_difficiles": []
+   }
+  },
+  {
+   "id": "L-026",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Au commencement était le logos et le logos était auprès de [Dieu] et le logos était Dieu.",
+    "lisible": "Au commencement, la Parole existait. La Parole était auprès de Dieu et la Parole était Dieu.",
+    "confiance": "elevee",
+    "raison": "Dans la dernière proposition, l’article marque logos comme sujet malgré l’ordre des mots. La portée de l’attribut reste interprétable.",
+    "mots_difficiles": [
+     {
+      "mot": "λογος",
+      "sens_possibles": "parole, discours, raison, principe rationnel",
+      "retenu": "logos, Parole"
+     },
+     {
+      "mot": "προς",
+      "sens_possibles": "auprès de, tourné vers, en relation avec",
+      "retenu": "auprès de"
+     },
+     {
+      "mot": "θ̅ς̅",
+      "sens_possibles": "Dieu, de nature divine, un dieu selon la compréhension de l’attribut sans article",
+      "retenu": "Dieu, attribut du logos"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-027",
+   "constat": "nuance",
+   "note": "« Un Dieu, l’Unique » ou « Dieu, unique en son genre ». Accord : le papyrus a « Dieu », pas « Fils ».",
+   "b": {
+    "litterale": "Dieu, personne ne l’a jamais vu. Dieu unique en son genre, celui qui est dans le sein du Père, celui-là a fait connaître.",
+    "lisible": "Personne n’a jamais vu Dieu. Celui qui est Dieu, unique en son genre, et qui se trouve dans le sein du Père, c’est lui qui l’a fait connaître.",
+    "confiance": "moyenne",
+    "raison": "L’abréviation donne Dieu à deux reprises. La construction de l’épithète et l’objet du dernier verbe restent ouverts.",
+    "mots_difficiles": [
+     {
+      "mot": "μονογενης θ̅ς̅",
+      "sens_possibles": "Dieu unique en son genre, Dieu seul engendré, l’unique qui est Dieu",
+      "retenu": "Dieu unique en son genre"
+     },
+     {
+      "mot": "εις τον κολπον",
+      "sens_possibles": "dans le sein, tourné vers la poitrine, dans l’intimité",
+      "retenu": "dans le sein"
+     },
+     {
+      "mot": "εξηγησατο",
+      "sens_possibles": "a raconté, expliqué, fait connaître, sans objet exprimé",
+      "retenu": "a fait connaître"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-028",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Jésus leur dit « Amen, amen, je vous dis, avant qu’Abraham vienne à l’être, moi, je suis. »",
+    "lisible": "Jésus leur dit « Je vous le dis en vérité, avant qu’Abraham ne vienne à l’existence, moi, je suis. »",
+    "confiance": "elevee",
+    "raison": "Le présent de la déclaration contraste explicitement avec l’infinitif désignant la venue à l’existence d’Abraham.",
+    "mots_difficiles": [
+     {
+      "mot": "γενεσθαι",
+      "sens_possibles": "venir à l’existence, naître, devenir",
+      "retenu": "venir à l’existence"
+     },
+     {
+      "mot": "εγω ειμι",
+      "sens_possibles": "je suis, j’existe, c’est moi",
+      "retenu": "moi, je suis"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-029",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Jésus lui dit « Moi, je suis le chemin et la vérité et la vie. Personne ne vient vers le Père sinon par moi. »",
+    "lisible": "Jésus lui dit « Je suis le chemin, la vérité et la vie. Personne ne vient au Père sans passer par moi. »",
+    "confiance": "elevee",
+    "raison": "Les trois attributs et l’exception introduite par sinon ne présentent pas d’ambiguïté syntaxique.",
+    "mots_difficiles": []
+   }
+  },
+  {
+   "id": "L-030",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Et ayant jeté les pièces d’argent dans le sanctuaire, il se retira et, s’en étant allé, se pendit. / Celui-ci donc acquit un terrain avec le salaire de l’injustice et, se trouvant la face en avant, éclata par le milieu et toutes ses entrailles se répandirent.",
+    "lisible": "Il jeta les pièces d’argent dans le sanctuaire, partit et alla se pendre. / Cet homme acheta un terrain avec le prix de son injustice. Il bascula la tête en avant, son corps s’ouvrit par le milieu et toutes ses entrailles se répandirent.",
+    "confiance": "elevee",
+    "raison": "Les deux séquences sont traduites séparément. La seconde précise la position du corps sans nommer la cause du basculement.",
+    "mots_difficiles": [
+     {
+      "mot": "εκτησατο",
+      "sens_possibles": "acquit, se procura, acheta",
+      "retenu": "acquit"
+     },
+     {
+      "mot": "πρηνης γενομενος",
+      "sens_possibles": "se trouvant face contre terre, tombant en avant, tête la première",
+      "retenu": "se trouvant la face en avant"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-031",
+   "constat": "nuance",
+   "note": "« Établi » ou « désigné ». B laisse « déclaré » parmi les sens possibles.",
+   "b": {
+    "litterale": "Au sujet de son Fils, issu de la s[e]mence de David selon la chair, désigné Fils de Dieu en puissance selon l’esprit de sainteté à partir de la résurrection de morts, Jésus Christ notre Seigneur.",
+    "lisible": "Il s’agit de son Fils, Jésus Christ notre Seigneur, descendant de David selon la chair et désigné Fils de Dieu en puissance selon l’esprit de sainteté, à partir de la résurrection des morts.",
+    "confiance": "moyenne",
+    "raison": "Les deux participes se rapportent au Fils. Le moment et la nature de la désignation dépendent de la portée des compléments.",
+    "mots_difficiles": [
+     {
+      "mot": "ορισθεντος",
+      "sens_possibles": "déterminé, établi, désigné, déclaré",
+      "retenu": "désigné"
+     },
+     {
+      "mot": "εν δυναμει",
+      "sens_possibles": "désigné avec puissance, ou Fils de Dieu en puissance",
+      "retenu": "Fils de Dieu en puissance"
+     },
+     {
+      "mot": "εξ αναστασεως νεκρων",
+      "sens_possibles": "à partir du relèvement des morts, en vertu d’une résurrection d’entre les morts",
+      "retenu": "à partir de la résurrection de morts"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-032",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "C’est pourquoi, de même que par un seul homme le péché est entré dans le monde et par le péché la mort, et qu’ainsi la mort a passé à tous les hommes, du fait que tous ont péché…",
+    "lisible": "Voilà pourquoi, de même que le péché est entré dans le monde par un seul homme, et la mort par le péché, et qu’ainsi la mort a atteint tous les humains parce que tous ont péché…",
+    "confiance": "moyenne",
+    "raison": "La comparaison reste suspendue. La dernière liaison peut exprimer la cause ou se rattacher à un antécédent.",
+    "mots_difficiles": [
+     {
+      "mot": "εφ ω",
+      "sens_possibles": "parce que, moyennant quoi, en qui si le relatif remonte à l’homme",
+      "retenu": "du fait que"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-033",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Car je vous ai transmis parmi les premières choses ce que moi aussi j’ai reçu, que Christ mourut pour nos péchés selon les Écritures, [et qu’]il fut enseveli et qu’il a été relevé le [jour] troisième selon les Écr[itures, et qu’]il apparut à Céphas, puis [aux Douze. Ensuite il apparut à plus de cinq cents frères en une seule fois, dont la plupart] demeurent jusqu’à présent, mais quelques-uns se sont endormis. Ensuite il apparut à Jacques, puis à tous les envoyés. En dernier de tous, comme à l’avorton, il apparut à moi aussi.",
+    "lisible": "Je vous ai transmis en premier lieu ce que j’avais moi-même reçu. Le Christ est mort pour nos péchés selon les Écritures. Il a été enseveli et il a été relevé le troisième jour selon les Écritures. Il est apparu à Céphas, puis aux Douze, puis à plus de cinq cents frères à la fois. La plupart vivent encore, quelques-uns se sont endormis. Ensuite il est apparu à Jacques, puis à tous les apôtres. En tout dernier lieu il m’est apparu à moi aussi, comme à un avorton.",
+    "confiance": "elevee",
+    "raison": "La séquence des apparitions est claire dans le texte complété. La mention des Douze et le nombre de frères dépendent ici de la restitution.",
+    "mots_difficiles": [
+     {
+      "mot": "εν πρωτοις",
+      "sens_possibles": "parmi les premières choses transmises, parmi les plus importantes",
+      "retenu": "en premier lieu"
+     },
+     {
+      "mot": "ωφθη",
+      "sens_possibles": "il fut vu, il apparut, il se laissa voir",
+      "retenu": "il apparut"
+     },
+     {
+      "mot": "εκτρωματι",
+      "sens_possibles": "fruit d’une fausse couche, avorton, enfant né avant terme",
+      "retenu": "avorton"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-034",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Lui qui, se trouvant en forme de Dieu, ne jugea pas qu’être à égalité avec Dieu fût un harpagmos, mais se vida lui-même, prenant forme d’esclave, devenant à la ressemblance d’un homme et trouvé, quant à l’aspect, comme un homme.",
+    "lisible": "Bien qu’il ait eu la forme de Dieu, il ne considéra pas l’égalité avec Dieu comme une prise à saisir. Il se vida lui-même en prenant la forme d’un esclave. Il devint semblable à un homme et fut reconnu à son apparence comme un homme.",
+    "confiance": "moyenne",
+    "raison": "Le contraste avec la forme d’esclave est clair. Le nom harpagmos ne tranche pas entre acquérir un avantage et profiter d’un avantage acquis.",
+    "mots_difficiles": [
+     {
+      "mot": "μορφη",
+      "sens_possibles": "forme, apparence caractéristique, condition",
+      "retenu": "forme"
+     },
+     {
+      "mot": "αρπαγμον",
+      "sens_possibles": "action de ravir, butin à saisir ou à garder, avantage à exploiter",
+      "retenu": "harpagmos, prise à saisir à titre possible"
+     },
+     {
+      "mot": "εκενωσεν",
+      "sens_possibles": "vida, dépouilla, réduisit à rien",
+      "retenu": "se vida lui-même"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-035",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Car trois sont ceux qui témoignent, l’esprit et l’eau et le sang, et les trois sont vers l’un.",
+    "lisible": "Car il y a trois témoins, l’esprit, l’eau et le sang. Tous trois s’accordent sur un même point.",
+    "confiance": "elevee",
+    "raison": "Les trois témoins sont nommés. La préposition finale marque une orientation commune.",
+    "mots_difficiles": [
+     {
+      "mot": "πνευμα",
+      "sens_possibles": "souffle, esprit",
+      "retenu": "esprit"
+     },
+     {
+      "mot": "εις το εν",
+      "sens_possibles": "vers une seule chose, en vue d’un même but, en accord",
+      "retenu": "vers l’un, accord des témoignages"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-036",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Au nom de Dieu, le Tout-Miséricordieux, le Miséricordieux. La louange est à Dieu, seigneur des mondes, le Tout-Miséricordieux, le Miséricordieux, possesseur du jour de la rétribution. C’est toi que nous adorons et c’est de toi que nous demandons l’aide. Guide-nous sur la voie droite, la voie de ceux que tu as comblés de bienfaits, autres que ceux sur qui la colère est tombée et que ceux qui s’égarent.",
+    "lisible": "Au nom de Dieu, plein de miséricorde et de compassion. Louange à Dieu, Seigneur des mondes, plein de miséricorde et de compassion, maître du jour de la rétribution. C’est toi que nous adorons et toi dont nous demandons l’aide. Conduis-nous sur le droit chemin, celui des gens que tu as favorisés, loin du chemin de ceux qui ont encouru la colère et de ceux qui se sont égarés.",
+    "confiance": "elevee",
+    "raison": "La vocalisation donne le possesseur du jour. Les pronoms mis en tête et la forme passive finale sont conservés.",
+    "mots_difficiles": [
+     {
+      "mot": "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+      "sens_possibles": "deux formes de la même racine exprimant la miséricorde intense ou constante, distinction exacte incertaine",
+      "retenu": "le Tout-Miséricordieux, le Miséricordieux"
+     },
+     {
+      "mot": "ٱلدِّينِ",
+      "sens_possibles": "rétribution, jugement, reddition des comptes",
+      "retenu": "rétribution"
+     },
+     {
+      "mot": "ٱلْمَغْضُوبِ عَلَيْهِمْ",
+      "sens_possibles": "ceux contre lesquels on est irrité, ceux qui ont encouru la colère",
+      "retenu": "ceux qui ont encouru la colère, sans agent nommé"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-037",
+   "constat": "nuance",
+   "note": "« Trône » ou « siège ».",
+   "b": {
+    "litterale": "Dieu, nulle divinité sinon lui, le Vivant, le Qayyūm. Ni somnolence ni sommeil ne le prennent. À lui ce qui est dans les cieux et ce qui est sur la terre. Qui donc intercède auprès de lui sinon avec sa permission ? Il sait ce qui est devant leurs mains et ce qui est derrière eux. Ils n’embrassent rien de son savoir sauf ce qu’il a voulu. Son siège s’étend aux cieux et à la terre et leur garde à tous deux ne lui pèse pas. Et il est le Très-Haut, le Grand.",
+    "lisible": "Dieu est le seul dieu, le Vivant, celui qui se tient par lui-même et soutient tout. Il n’est pris ni de somnolence ni de sommeil. Tout ce qui est dans les cieux et sur la terre lui appartient. Qui peut intercéder auprès de lui sans sa permission ? Il sait ce qui est devant eux et derrière eux. De son savoir ils ne saisissent que ce qu’il veut. Son siège embrasse les cieux et la terre, et les garder ne lui coûte aucun effort. Il est le Très-Haut, le Grand.",
+    "confiance": "elevee",
+    "raison": "La série de propositions se suit nettement. Le titre initial et les images spatiales permettent plusieurs développements.",
+    "mots_difficiles": [
+     {
+      "mot": "ٱلْقَيُّومُ",
+      "sens_possibles": "celui qui subsiste par lui-même, qui se tient constamment debout, qui maintient les autres",
+      "retenu": "Qayyūm, celui qui subsiste et soutient"
+     },
+     {
+      "mot": "مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ",
+      "sens_possibles": "ce qui est devant eux et derrière eux, leur avenir et leur passé, ou l’inverse selon le point de vue",
+      "retenu": "devant eux et derrière eux"
+     },
+     {
+      "mot": "كُرْسِيُّهُ",
+      "sens_possibles": "son siège, son trône, son autorité par image",
+      "retenu": "son siège"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-038",
+   "constat": "nuance",
+   "note": "« La remise de soi à Dieu » ou « l’islam » : les deux traducteurs donnent les deux sens.",
+   "b": {
+    "litterale": "Et quiconque recherche autre chose que l’islām comme religion, cela ne sera pas accepté de lui et lui, dans la dernière vie, sera des perdants.",
+    "lisible": "Si quelqu’un cherche une religion autre que l’islam, elle ne sera pas acceptée de lui. Dans l’au-delà, il comptera parmi les perdants.",
+    "confiance": "elevee",
+    "raison": "Le refus au passif et la conséquence sont explicites. La portée du nom islām reste ouverte.",
+    "mots_difficiles": [
+     {
+      "mot": "ٱلْإِسْلَـٰمِ",
+      "sens_possibles": "soumission, fait de se remettre à Dieu, islam comme nom de religion",
+      "retenu": "islām, islam"
+     },
+     {
+      "mot": "دِينًا",
+      "sens_possibles": "religion, obéissance, manière de pratiquer le culte",
+      "retenu": "religion"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-039",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Et pour leur parole « Nous avons tué le Messie, Jésus fils de Marie, messager de Dieu. » Or ils ne l’ont pas tué et ne l’ont pas crucifié, mais il leur en a été donné l’apparence. Ceux qui ont divergé à son sujet sont certes dans le doute à son propos. Ils n’en ont aucune connaissance, sinon qu’ils suivent la conjecture. Et ils ne l’ont pas tué, assurément.",
+    "lisible": "Et pour avoir dit « Nous avons tué le Messie, Jésus fils de Marie, messager de Dieu. » Ils ne l’ont ni tué ni crucifié, mais c’est ainsi que les choses leur ont paru. Ceux qui sont en désaccord à ce sujet en doutent. Ils n’en savent rien et s’en tiennent à des suppositions. Assurément, ils ne l’ont pas tué.",
+    "confiance": "moyenne",
+    "raison": "Les deux négations sont formelles. Le passif ne nomme aucun substitut et la portée finale de la certitude reste discutable.",
+    "mots_difficiles": [
+     {
+      "mot": "شُبِّهَ لَهُمْ",
+      "sens_possibles": "cela leur fut rendu semblable, quelqu’un leur fut rendu ressemblant, il leur en fut donné l’apparence",
+      "retenu": "il leur en a été donné l’apparence, sans sujet identifié"
+     },
+     {
+      "mot": "فِيهِ",
+      "sens_possibles": "à son sujet, au sujet de l’événement",
+      "retenu": "à ce sujet"
+     },
+     {
+      "mot": "يَقِينًا",
+      "sens_possibles": "assurément ils ne l’ont pas tué, ou ils ne l’ont pas tué avec certitude",
+      "retenu": "assurément, ils ne l’ont pas tué"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-040",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Lorsque les mois sacrés se seront écoulés, tuez les associateurs où que vous les trouviez, prenez-les, assiégez-les et postez-vous contre eux à tout poste de guet. S’ils se repentent, établissent la prière et donnent la zakāt, laissez libre leur chemin. Dieu est certes enclin au pardon, miséricordieux. Et si l’un des associateurs te demande protection, accorde-lui protection jusqu’à ce qu’il entende la parole de Dieu. Puis fais-le parvenir à son lieu de sûreté. Cela parce qu’ils sont des gens qui ne savent pas.",
+    "lisible": "Une fois les mois sacrés passés, tuez ceux qui donnent des associés à Dieu partout où vous les trouverez. Capturez-les, assiégez-les et guettez-les à chaque poste. S’ils se repentent, accomplissent la prière et versent la zakāt, laissez-les aller. Dieu pardonne et fait miséricorde. Si l’un d’eux te demande asile, protège-le jusqu’à ce qu’il ait entendu la parole de Dieu, puis conduis-le là où il sera en sécurité. C’est parce que ce sont des gens qui ne savent pas.",
+    "confiance": "elevee",
+    "raison": "Le repère temporel, la première condition et la demande individuelle de protection sont explicites. La seconde adresse est au singulier.",
+    "mots_difficiles": [
+     {
+      "mot": "ٱلْمُشْرِكِينَ",
+      "sens_possibles": "ceux qui associent des partenaires à Dieu, polythéistes",
+      "retenu": "ceux qui donnent des associés à Dieu"
+     },
+     {
+      "mot": "ٱحْصُرُوهُمْ",
+      "sens_possibles": "cernez-les, bloquez-les, assiégez-les",
+      "retenu": "assiégez-les"
+     },
+     {
+      "mot": "ٱلزَّكَوٰةَ",
+      "sens_possibles": "aumône prescrite, prélèvement de purification",
+      "retenu": "zakāt"
+     },
+     {
+      "mot": "ٱسْتَجَارَكَ",
+      "sens_possibles": "sollicite ton voisinage protecteur, demande asile ou protection",
+      "retenu": "te demande protection"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-041",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "C’est moi, moi, ton Seigneur. Ôte donc tes deux sandales. Tu es dans la vallée sanctifiée, Ṭuwā. Et moi, je t’ai choisi. Écoute donc ce qui est révélé. C’est moi, moi, Dieu. Nulle divinité sinon moi. Adore-moi donc et établis la prière pour mon souvenir.",
+    "lisible": "Je suis ton Seigneur. Retire tes sandales, tu es dans la vallée sacrée de Ṭuwā. Je t’ai choisi. Écoute ce qui t’est révélé. Je suis Dieu, il n’y a pas d’autre dieu que moi. Adore-moi et accomplis la prière pour te souvenir de moi.",
+    "confiance": "elevee",
+    "raison": "Les pronoms insistants et les impératifs structurent l’adresse. Ṭuwā se lit naturellement en apposition à la vallée.",
+    "mots_difficiles": [
+     {
+      "mot": "طُوًى",
+      "sens_possibles": "nom de la vallée, ou indication de redoublement, deux fois",
+      "retenu": "Ṭuwā"
+     },
+     {
+      "mot": "لِذِكْرِى",
+      "sens_possibles": "pour te souvenir de moi, pour me mentionner, pour mon rappel",
+      "retenu": "pour te souvenir de moi"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-042",
+   "constat": "divergence",
+   "note": "A lit « fermés » puis « ouverts », chacun de son côté ; B lit « soudés » puis « séparés » l’un de l’autre, et note l’autre sens. La lecture « Big Bang » (P-026) dépend de ce choix.",
+   "b": {
+    "litterale": "Et ceux qui ont refusé de croire n’ont-ils pas vu que les cieux et la terre étaient tous deux une fermeture et que nous les avons ouverts tous deux ? Et nous avons fait à partir de l’eau toute chose vivante. Ne croiront-ils donc pas ?",
+    "lisible": "Ceux qui ne croient pas n’ont-ils pas vu que les cieux et la terre étaient soudés et que nous les avons séparés ? Nous avons fait de l’eau tout ce qui vit. Ne croiront-ils donc pas ?",
+    "confiance": "moyenne",
+    "raison": "Le duel désigne les cieux et la terre ensemble. L’image ne décide pas si chacun était fermé ou si les deux étaient joints.",
+    "mots_difficiles": [
+     {
+      "mot": "رَتْقًا",
+      "sens_possibles": "jointure, masse soudée, état fermé de chacun des deux",
+      "retenu": "état de fermeture, soudés"
+     },
+     {
+      "mot": "فَفَتَقْنَـٰهُمَا",
+      "sens_possibles": "nous les avons ouverts chacun, fendus ou séparés l’un de l’autre",
+      "retenu": "ouverts, séparés"
+     },
+     {
+      "mot": "مِنَ ٱلْمَآءِ",
+      "sens_possibles": "à partir de l’eau, au moyen de l’eau",
+      "retenu": "à partir de l’eau"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-043",
+   "constat": "divergence",
+   "note": "ʿAlaqa : A lit « caillot qui s’accroche », B garde le mot arabe et propose « masse qui s’accroche », « sang coagulé » ou « sangsue ». P-049 dépend de ce mot, qui reste ouvert.",
+   "b": {
+    "litterale": "Et certes nous avons créé l’humain d’un extrait d’argile. Puis nous en avons fait une goutte dans un séjour ferme. Puis nous avons créé de la goutte une ʿalaqa, puis créé de la ʿalaqa une bouchée, puis créé de la bouchée des os, puis revêtu les os de chair. Ensuite nous l’avons fait surgir en une autre création. Béni donc soit Dieu, le meilleur des créateurs !",
+    "lisible": "Nous avons créé l’être humain à partir d’un extrait d’argile. Nous en avons ensuite fait une goutte placée en lieu sûr. De cette goutte nous avons fait une ʿalaqa, peut-être une masse qui s’accroche, puis de celle-ci un morceau de la taille d’une bouchée. De ce morceau nous avons fait des os et nous les avons habillés de chair. Puis nous en avons fait une autre création. Béni soit Dieu, le meilleur des créateurs !",
+    "confiance": "moyenne",
+    "raison": "La succession et l’image du vêtement sont explicites. Le terme ʿalaqa admet des images distinctes que le passage ne départage pas.",
+    "mots_difficiles": [
+     {
+      "mot": "سُلَـٰلَةٍ",
+      "sens_possibles": "extrait, substance tirée de quelque chose, descendance",
+      "retenu": "extrait"
+     },
+     {
+      "mot": "نُطْفَةً",
+      "sens_possibles": "petite goutte, goutte de liquide séminal",
+      "retenu": "goutte"
+     },
+     {
+      "mot": "عَلَقَةً",
+      "sens_possibles": "chose accrochée, sang coagulé, sangsue",
+      "retenu": "ʿalaqa, peut-être masse qui s’accroche"
+     },
+     {
+      "mot": "مُضْغَةً",
+      "sens_possibles": "bouchée, morceau à mâcher, petit morceau de chair",
+      "retenu": "bouchée"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-044",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Ou ceux qui ont commis les mauvaises actions ont-ils pensé que nous les rendrions comme ceux qui ont cru et fait les bonnes actions, égales leur vie et leur mort ? Mauvais est ce qu’ils jugent ! Dieu a créé les cieux et la terre selon le vrai et pour que chaque âme soit rétribuée selon ce qu’elle a acquis, et ils ne subiront pas d’injustice.",
+    "lisible": "Ceux qui ont fait le mal pensent-ils que nous les traiterons comme ceux qui ont cru et fait le bien, à égalité dans la vie et dans la mort ? Comme ils jugent mal ! Dieu a créé les cieux et la terre en toute justice et pour que chacun reçoive le prix de ses actes. Personne ne sera lésé.",
+    "confiance": "moyenne",
+    "raison": "La comparaison générale est claire. La portée de l’égalité et le référent du possessif pluriel ne sont pas univoques.",
+    "mots_difficiles": [
+     {
+      "mot": "سَوَاءً مَّحْيَاهُمْ وَمَمَاتُهُمْ",
+      "sens_possibles": "égalité des deux groupes dans la vie et la mort, ou équivalence entre leur vie et leur mort",
+      "retenu": "égalité des groupes dans la vie et la mort"
+     },
+     {
+      "mot": "بِٱلْحَقِّ",
+      "sens_possibles": "selon la vérité, à bon droit, en toute justice",
+      "retenu": "selon le vrai"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-045",
+   "constat": "divergence",
+   "note": "A lit « nous en avons l’ample puissance », B « capables de donner de l’ampleur ». Les deux gardent l’idée d’élargir comme possible. L’expansion de l’univers (P-026) n’est ni imposée ni exclue par le mot.",
+   "b": {
+    "litterale": "Et le ciel, nous l’avons bâti avec force et nous sommes assurément mūsiʿūn.",
+    "lisible": "Le ciel, nous l’avons construit avec puissance et nous sommes assurément capables de donner de l’ampleur.",
+    "confiance": "moyenne",
+    "raison": "Le participe final n’a pas d’objet exprimé et ne précise pas si l’action se poursuit. Il peut aussi caractériser les moyens du sujet.",
+    "mots_difficiles": [
+     {
+      "mot": "بِأَيْي۟دٍ",
+      "sens_possibles": "avec force, avec puissance, à distinguer du mot proche pour mains",
+      "retenu": "avec force"
+     },
+     {
+      "mot": "لَمُوسِعُونَ",
+      "sens_possibles": "qui rendent vaste, qui élargissent, qui possèdent d’amples moyens",
+      "retenu": "mūsiʿūn, capables de donner de l’ampleur"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-046",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Ou bien ont-ils été créés à partir d’aucune chose ? Ou bien sont-ils, eux, les créateurs ? Ou bien ont-ils créé les cieux et la terre ? Bien plutôt, ils n’ont pas de certitude.",
+    "lisible": "Ont-ils donc été créés à partir de rien ? Sont-ils eux-mêmes les créateurs ? Ont-ils créé les cieux et la terre ? En fait, ils n’en ont pas la certitude.",
+    "confiance": "moyenne",
+    "raison": "La série interrogative est claire. La première question peut viser l’origine matérielle ou la cause et la deuxième ne donne aucun objet.",
+    "mots_difficiles": [
+     {
+      "mot": "مِنْ غَيْرِ شَىْءٍ",
+      "sens_possibles": "à partir de rien, sans cause, sans rien qui les crée",
+      "retenu": "à partir de rien"
+     },
+     {
+      "mot": "ٱلْخَـٰلِقُونَ",
+      "sens_possibles": "les créateurs, leurs propres créateurs si l’on complète l’objet",
+      "retenu": "les créateurs"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-047",
+   "constat": "nuance",
+   "note": "As-samad : « maître vers qui tous se tournent » pour A, sens indécidable pour B.",
+   "b": {
+    "litterale": "Dis « Lui, Dieu, un. Dieu, le ṣamad. Il n’a pas engendré et n’a pas été engendré. Et il n’y a eu pour lui personne qui lui soit égal. »",
+    "lisible": "Dis « Il est Dieu, unique. Dieu est le ṣamad. Il n’a engendré personne et personne ne l’a engendré. Nul n’est son égal. »",
+    "confiance": "moyenne",
+    "raison": "Les négations sont limpides. Aucun complément ne permet de trancher le sens du second attribut.",
+    "mots_difficiles": [
+     {
+      "mot": "ٱلصَّمَدُ",
+      "sens_possibles": "maître vers qui l’on se tourne dans le besoin, celui qui se suffit, ce qui est plein et sans creux",
+      "retenu": "ṣamad, sens précis indécidable ici"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-048",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Les hommes ont charge des femmes en vertu de ce par quoi Dieu a avantagé les uns par rapport aux autres et en vertu de ce qu’ils ont dépensé de leurs biens. Les femmes de bien sont obéissantes, gardiennes de ce qui est absent par ce que Dieu a gardé. Celles dont vous craignez l’insoumission, exhortez-les, délaissez-les dans les lits et frappez-les. Si elles vous obéissent, ne cherchez pas de voie contre elles. Dieu est certes haut, grand.",
+    "lisible": "Les hommes ont la responsabilité et l’autorité sur les femmes du fait que Dieu a avantagé les uns par rapport aux autres et qu’ils ont dépensé de leurs biens. Les femmes vertueuses sont obéissantes et préservent dans l’absence ce que Dieu a préservé. Si vous craignez leur insoumission, adressez-leur des remontrances, délaissez-les au lit et frappez-les. Si elles vous obéissent, ne cherchez plus de moyen d’agir contre elles. Dieu est élevé et grand.",
+    "confiance": "moyenne",
+    "raison": "Les impératifs sont explicites. La portée de la charge des hommes et la construction de la garde en l’absence le sont moins.",
+    "mots_difficiles": [
+     {
+      "mot": "قَوَّٰمُونَ عَلَى",
+      "sens_possibles": "chargés de veiller sur, responsables de l’entretien de, ayant autorité sur",
+      "retenu": "ont charge de"
+     },
+     {
+      "mot": "قَـٰنِتَـٰتٌ",
+      "sens_possibles": "obéissantes, dévouées, pieuses, objet de l’obéissance non nommé",
+      "retenu": "obéissantes"
+     },
+     {
+      "mot": "نُشُوزَهُنَّ",
+      "sens_possibles": "leur insoumission, leur hostilité, leur éloignement conjugal",
+      "retenu": "leur insoumission"
+     },
+     {
+      "mot": "وَٱضْرِبُوهُنَّ",
+      "sens_possibles": "frappez-les, le verbe prend aussi ailleurs des sens de déplacement ou de séparation selon sa construction",
+      "retenu": "frappez-les, avec pronom objet direct"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-049",
+   "constat": "divergence",
+   "note": "Dernière strophe : A lit « si quelqu’un l’a faite ou non », B « s’est-elle établie ou non ». Le verbe permet les deux. L’hymne ne pose donc pas à coup sûr la question d’un créateur. Autre écart, strophe 1 : « bougeait » ou « couvrait ». Accord sur le doute final.",
+   "b": {
+    "litterale": "1. Le non-étant n’était pas, l’étant n’était pas alors. Il n’y avait pas d’espace intermédiaire ni de ciel au-delà. Qu’est-ce qui enveloppait, où, sous la protection de qui ? Y avait-il de l’eau, insondable, profonde ? 2. Il n’y avait pas de mort, pas d’immortalité alors. Il n’y avait pas de signe de la nuit ni du jour. Cela, l’Un, respirait sans vent, de sa force propre. Autre que cela, au-delà, il n’y avait rien. 3. Ténèbres il y avait, cachées par les ténèbres au commencement. Tout ceci était eau indistincte. Ce qui était abhu, recouvert de vide, cela, l’Un, naquit par la puissance de la chaleur. 4. Le désir au commencement se développa sur cela, lui qui fut la première semence de la pensée. Cherchant dans leur cœur par la réflexion, les poètes trouvèrent le lien de l’étant dans le non-étant. 5. En travers était tendu leur rayon. Était-ce en bas ? Était-ce en haut ? Il y avait des porteurs de semence, il y avait des puissances. Force propre en bas, impulsion au-delà. 6. Qui sait vraiment ? Qui ici dira d’où elle est née, d’où vient cette émission ? Les dieux sont postérieurs à l’émission de ceci. Alors qui sait d’où cela est venu ? 7. Cette émission, d’où elle est venue, si elle s’est établie ou non, celui qui la surveille au plus haut ciel, lui sans doute le sait, ou peut-être ne le sait-il pas.",
+    "lisible": "Alors, il n’y avait ni non-être ni être, ni espace intermédiaire ni ciel au-delà. Qu’est-ce qui couvrait quoi ? Où et sous la garde de qui ? Y avait-il des eaux profondes, insondables ? Il n’y avait ni mort ni immortalité, aucun signe qui distingue la nuit du jour. L’Un respirait sans vent, par sa propre force. Rien d’autre n’existait au-delà. Au commencement les ténèbres cachaient les ténèbres. Tout était eau indistincte. Enveloppé de vide, ce que le texte appelle abhu, l’Un, naquit de la puissance de la chaleur. Le désir apparut d’abord sur lui, première semence de la pensée. Les poètes cherchèrent en leur cœur et découvrirent par la réflexion ce qui lie l’être au non-être. Leur rayon s’étendait de travers. Était-ce en bas ou en haut ? Il y avait des porteurs de semence et des puissances, en bas la force propre, au-delà l’impulsion. Qui sait vraiment, qui peut dire d’où est née cette création ? Les dieux sont venus après elle. Qui sait donc d’où elle vient ? D’où a-t-elle surgi ? S’est-elle établie ou non ? Celui qui veille sur elle au plus haut du ciel le sait sans doute. Ou peut-être l’ignore-t-il aussi.",
+    "confiance": "faible",
+    "raison": "Le questionnement final est net, mais les référents des strophes 3 à 5, le terme abhu et le sujet de दधे modifient fortement le récit possible.",
+    "mots_difficiles": [
+     {
+      "mot": "अभ्व्",
+      "sens_possibles": "abhu, ce qui est en devenir, puissance indistincte, vide ou immensité selon l’analyse",
+      "retenu": "abhu"
+     },
+     {
+      "mot": "तपस्",
+      "sens_possibles": "chaleur, ardeur créatrice, effort ascétique",
+      "retenu": "chaleur"
+     },
+     {
+      "mot": "रश्मिः",
+      "sens_possibles": "rayon lumineux, corde ou ligne tendue",
+      "retenu": "rayon"
+     },
+     {
+      "mot": "दधे",
+      "sens_possibles": "elle s’est établie, elle a été établie, il l’a établie",
+      "retenu": "elle s’est établie"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-050",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Ils l’appellent Indra, Mitra, Varuṇa, Agni. Et lui est l’oiseau céleste aux belles ailes, Garutmān. Ce qui est un, les inspirés le disent de multiples façons. Ils l’appellent Agni, Yama, Mātariśvan.",
+    "lisible": "On l’appelle Indra, Mitra, Varuṇa ou Agni. C’est aussi Garutmān, l’oiseau céleste aux belles ailes. Les poètes inspirés parlent de bien des manières de ce qui est un. Ils le nomment Agni, Yama ou Mātariśvan.",
+    "confiance": "elevee",
+    "raison": "Les deux séries de noms encadrent une expression au neutre. Celle-ci n’énonce pas de substantif masculin pour dieu.",
+    "mots_difficiles": [
+     {
+      "mot": "गरुत्मान्",
+      "sens_possibles": "l’ailé, celui qui a des ailes, nom Garutmān",
+      "retenu": "Garutmān"
+     },
+     {
+      "mot": "एकं सद्",
+      "sens_possibles": "ce qui est un, l’étant unique, l’unique réalité",
+      "retenu": "ce qui est un"
+     },
+     {
+      "mot": "विप्राः",
+      "sens_possibles": "poètes inspirés, sages, officiants",
+      "retenu": "poètes inspirés"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-051",
+   "constat": "nuance",
+   "note": "Noms des groupes traduits par A, gardés en sanskrit par B.",
+   "b": {
+    "litterale": "1. Le Puruṣa a mille têtes, mille yeux, mille pieds. Ayant enveloppé la terre de tout côté, il la dépassa de dix doigts. 2. Le Puruṣa seul est tout ceci, ce qui a été et ce qui sera, et maître de l’immortalité, de ce qui croît par la nourriture. 3. Telle est sa grandeur, et plus grand encore est le Puruṣa. Un quart de lui, ce sont tous les êtres. Trois quarts de lui sont immortels au ciel. 11. Quand ils divisèrent le Puruṣa, en combien de parts le répartirent-ils ? Qu’appelle-t-on sa bouche, que sont ses deux bras, ses deux cuisses, ses deux pieds ? 12. Le brahmane était sa bouche, du rājanya on fit ses deux bras. Ses deux cuisses, ce fut le vaiśya. De ses deux pieds naquit le śūdra.",
+    "lisible": "Le Puruṣa aux mille têtes, aux mille yeux et aux mille pieds entourait la terre et la dépassait de dix largeurs de doigt. Il est tout ce qui a été et sera. Il règne sur l’immortalité et sur ce qui grandit en se nourrissant. Si grand soit-il, il est plus grand encore. Tous les êtres ne forment qu’un quart de lui. Les trois autres quarts sont immortels au ciel. […] En combien de parts l’ont-ils partagé ? Que nomme-t-on sa bouche, ses bras, ses cuisses et ses pieds ? Le brahmane était sa bouche. L’homme de lignée royale devint ses bras. Le vaiśya était ses cuisses. De ses pieds naquit le śūdra.",
+    "confiance": "moyenne",
+    "raison": "Le partage et les correspondances corporelles sont explicites. Le rattachement de la relative sur la nourriture est moins sûr.",
+    "mots_difficiles": [
+     {
+      "mot": "पुरुषः",
+      "sens_possibles": "homme, personne, figure humaine englobant le monde",
+      "retenu": "Puruṣa"
+     },
+     {
+      "mot": "यदन्नेनातिरोहति",
+      "sens_possibles": "ce qui croît par la nourriture, lorsqu’il grandit par la nourriture, ce qu’il dépasse grâce à elle",
+      "retenu": "ce qui croît par la nourriture"
+     },
+     {
+      "mot": "पाद",
+      "sens_possibles": "pied, quart d’un tout",
+      "retenu": "quart en 3, pied en 11 et 12"
+     },
+     {
+      "mot": "राजन्यः",
+      "sens_possibles": "homme de lignée royale, membre de la noblesse guerrière",
+      "retenu": "rājanya, membre de la classe royale"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-052",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Alors Vidagdha Śākalya lui demanda « Combien de dieux, Yājñavalkya ? » Il répondit précisément par cette nivid, autant qu’on en dit dans la nivid de tous les dieux. « Trois et trois centaines, trois et trois milliers. » Il dit « Om. Combien de dieux au juste, Yājñavalkya ? — Trente-trois. » Il dit « Om. Combien de dieux au juste, Yājñavalkya ? — Six. » Il dit « Om. Combien de dieux au juste, Yājñavalkya ? — Trois. » Il dit « Om. Combien de dieux au juste, Yājñavalkya ? — Deux. » Il dit « Om. Combien de dieux au juste, Yājñavalkya ? — Un et demi. » Il dit « Om. Combien de dieux au juste, Yājñavalkya ? — Un. » Il dit « Om. Quels sont ces trois et trois centaines, trois et trois milliers ? »",
+    "lisible": "Vidagdha Śākalya demanda à Yājñavalkya combien il y avait de dieux. Il reçut pour réponse le décompte de la formule rituelle adressée à tous les dieux. « Trois cent trois et trois mille trois. — Bien. Combien au juste, Yājñavalkya ? — Trente-trois. — Bien. Combien au juste ? — Six. — Bien. Combien au juste ? — Trois. — Bien. Combien au juste ? — Deux. — Bien. Combien au juste ? — Un et demi. — Bien. Combien au juste ? — Un. — Bien. Qui sont donc ces trois cent trois et ces trois mille trois ? »",
+    "confiance": "elevee",
+    "raison": "La question revient avec un nombre différent à chaque fois. Les deux groupes initiaux et le nombre fractionnaire sont explicites.",
+    "mots_difficiles": [
+     {
+      "mot": "nividā",
+      "sens_possibles": "formule d’invocation, énumération liturgique",
+      "retenu": "formule rituelle"
+     },
+     {
+      "mot": "om",
+      "sens_possibles": "syllabe rituelle, marque d’acquiescement",
+      "retenu": "Om, bien"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-053",
+   "constat": "nuance",
+   "note": "« Non, non » ou « pas ainsi, pas ainsi ».",
+   "b": {
+    "litterale": "La forme de cette personne-ci est comme une étoffe teinte au māhārajana, comme de la laine de mouton pâle, comme un indragopa, comme une flamme de feu, comme un lotus blanc, comme un éclair soudain. Pareille à un éclair soudain devient la splendeur de qui sait ainsi. Et maintenant l’indication « Pas ainsi, pas ainsi ». Car il n’y a rien d’autre de supérieur à ce « pas ainsi ». Et maintenant le nom « Vérité de la vérité ». Les souffles vitaux sont en vérité la vérité. Celui-ci est leur vérité.",
+    "lisible": "Cette personne a l’apparence d’un tissu teint au māhārajana, d’une laine pâle, d’un insecte indragopa, d’une flamme, d’un lotus blanc ou d’un éclair. Qui sait cela a l’éclat soudain de la foudre. Puis vient l’indication « Pas ainsi, pas ainsi ». Rien ne dépasse cette formule. Son nom est « Le vrai du vrai ». Les souffles vitaux sont le vrai et cette personne est ce qu’ils ont de vrai.",
+    "confiance": "moyenne",
+    "raison": "Les comparaisons sont distinctes. La délimitation de la citation négative dans l’explication qui suit est délicate.",
+    "mots_difficiles": [
+     {
+      "mot": "māhārajanam",
+      "sens_possibles": "teint avec un colorant appelé mahārajana, nuance jaune ou rouge discutée",
+      "retenu": "teint au māhārajana"
+     },
+     {
+      "mot": "indragopa",
+      "sens_possibles": "nom d’un petit animal rouge, identification précise incertaine",
+      "retenu": "indragopa"
+     },
+     {
+      "mot": "neti neti",
+      "sens_possibles": "pas ainsi, pas ainsi, ou pas ceci, pas ceci",
+      "retenu": "pas ainsi, pas ainsi"
+     },
+     {
+      "mot": "na hy etasmād iti nety anyat param asti",
+      "sens_possibles": "rien de supérieur à cette négation, ou il n’est rien d’autre au-delà de cela, d’où la négation",
+      "retenu": "rien de supérieur à ce « pas ainsi »"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-054",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "1. « L’étant seul, mon cher, était ceci au commencement, un seul, sans second. À ce propos certains disent “Le non-étant seul était ceci au commencement, un seul, sans second. De ce non-étant naquit l’étant.” 2. Mais d’où donc, mon cher, en serait-il ainsi ? dit-il. Comment du non-étant l’étant naîtrait-il ? C’est bien l’étant seul, mon cher, qui était ceci au commencement, un seul, sans second. 3. Il considéra “Que je sois multiple, que je me reproduise.” Il émit le tejas. Ce tejas considéra “Que je sois multiple, que je me reproduise.” Il émit les eaux. C’est pourquoi, partout où un homme brûle ou transpire, c’est du tejas même que naissent alors les eaux. »",
+    "lisible": "« Mon cher, au commencement, tout ceci était l’être seul, un, sans second. Certains disent qu’au commencement il n’y avait que le non-être, un, sans second, et que de ce non-être est né l’être. Mais comment serait-ce possible, mon cher ? Comment l’être pourrait-il naître du non-être ? Au commencement, tout ceci était bien l’être seul, un, sans second. Il se dit “Que je devienne multiple, que je me reproduise.” Il produisit la chaleur lumineuse. Celle-ci se dit à son tour “Que je devienne multiple, que je me reproduise.” Elle produisit les eaux. Voilà pourquoi, lorsqu’un homme a très chaud ou transpire, c’est de la chaleur que naît l’eau. »",
+    "confiance": "elevee",
+    "raison": "La reprise de la thèse initiale distingue la position citée de celle du locuteur. Le dernier exemple favorise une lecture thermique de tejas.",
+    "mots_difficiles": [
+     {
+      "mot": "sat / asat",
+      "sens_possibles": "ce qui est et ce qui n’est pas, être et non-être, réel et irréel",
+      "retenu": "étant et non-étant"
+     },
+     {
+      "mot": "tejas",
+      "sens_possibles": "feu, éclat, chaleur, énergie lumineuse",
+      "retenu": "tejas, chaleur lumineuse"
+     },
+     {
+      "mot": "śocati",
+      "sens_possibles": "brûle, est enfiévré, éprouve du chagrin",
+      "retenu": "brûle"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-055",
+   "constat": "nuance",
+   "note": "« Tu es cela » pour les deux ; B note aussi « tu es ainsi ».",
+   "b": {
+    "litterale": "« Ce qui est cette subtilité, tout ceci a cela pour soi. Cela est le vrai. Cela est le soi. Cela, tu l’es, Śvetaketu. » « Que le vénérable me fasse comprendre encore une fois. » « Ainsi soit-il, mon cher », dit-il.",
+    "lisible": "« Tout ce qui est ici a pour essence cette réalité subtile. C’est le vrai, c’est le soi. Tu es cela, Śvetaketu. » « Maître, explique-le-moi encore. » « Bien, mon cher », répondit-il.",
+    "confiance": "elevee",
+    "raison": "Le dialogue et les reprises démonstratives sont nets. La portée philosophique de soi reste ouverte.",
+    "mots_difficiles": [
+     {
+      "mot": "aṇimā",
+      "sens_possibles": "finesse extrême, petitesse, essence subtile",
+      "retenu": "subtilité"
+     },
+     {
+      "mot": "ātman",
+      "sens_possibles": "soi, essence propre, principe intérieur",
+      "retenu": "soi"
+     },
+     {
+      "mot": "tat tvam asi",
+      "sens_possibles": "tu es cela, tu es ainsi si tat est adverbial",
+      "retenu": "tu es cela"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-056",
+   "constat": "nuance",
+   "note": "Le soi « subit » plaisir et douleur, ou « ne commande pas » à leur cause.",
+   "b": {
+    "litterale": "2. Le temps, la nature propre, la nécessité, le hasard, les éléments, la matrice, le puruṣa, voilà ce qu’il faut examiner. Mais non leur conjonction, du fait de l’existence du soi, car le soi n’est pas maître de la cause du plaisir et de la douleur. 3. Suivant le yoga de méditation, ils virent la puissance propre du dieu, cachée par ses qualités propres, lui qui seul préside à toutes ces causes liées au temps et au soi.",
+    "lisible": "Faut-il envisager le temps, la nature, la nécessité, le hasard, les éléments, la matrice ou le puruṣa ? Leur combinaison est écartée en raison de l’existence du soi. Le soi, lui, ne commande pas à ce qui cause le plaisir et la douleur. Par la pratique de la méditation, ils virent la puissance propre du dieu, voilée par ses qualités. Lui seul gouverne toutes ces causes liées au temps et au soi.",
+    "confiance": "moyenne",
+    "raison": "L’énumération et la vision se lisent bien. Le lien logique de l’ablatif et les rapports entre les noms composés sont ambigus.",
+    "mots_difficiles": [
+     {
+      "mot": "puruṣa",
+      "sens_possibles": "homme, personne, principe conscient",
+      "retenu": "puruṣa"
+     },
+     {
+      "mot": "ātmabhāvād",
+      "sens_possibles": "en raison de l’existence du soi, du fait de leur nature propre, en raison de la présence du soi",
+      "retenu": "du fait de l’existence du soi"
+     },
+     {
+      "mot": "devātmaśaktim",
+      "sens_possibles": "puissance propre du dieu, puissance du soi divin, puissance qui est le soi divin",
+      "retenu": "puissance propre du dieu"
+     },
+     {
+      "mot": "kālātmayuktāni",
+      "sens_possibles": "liées au temps et au soi, munies du temps comme principe",
+      "retenu": "liées au temps et au soi"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-057",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "19. Celui qui tient celui-ci pour un tueur et celui qui le pense tué, ces deux-là ne comprennent pas. Celui-ci ne tue pas et n’est pas tué. 20. Il ne naît ni ne meurt jamais. Ce n’est pas non plus qu’ayant été il ne sera plus. Non né, perpétuel, durable, ancien, celui-ci n’est pas tué quand le corps est tué.",
+    "lisible": "Celui qui pense qu’il tue et celui qui le croit tué se trompent tous les deux. Il ne tue pas et on ne le tue pas. Jamais il ne naît ni ne meurt. Il ne cesse pas d’exister après avoir existé. Sans naissance, éternel, immuable et ancien, il n’est pas tué quand on tue le corps.",
+    "confiance": "elevee",
+    "raison": "L’alternance entre tuer et être tué est explicite et le corps est distingué du référent du pronom.",
+    "mots_difficiles": [
+     {
+      "mot": "enam / ayam",
+      "sens_possibles": "le, celui-ci, référent masculin qui pourrait être le soi mais que l’extrait ne nomme pas",
+      "retenu": "celui-ci, il"
+     },
+     {
+      "mot": "nāyaṃ bhūtvā bhavitā vā na bhūyaḥ",
+      "sens_possibles": "ayant été, il ne cessera pas d’être, ou il n’est pas de ceux qui deviennent puis ne sont plus",
+      "retenu": "ce n’est pas qu’ayant été il ne sera plus"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-058",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "7. Chaque fois en effet qu’il y a déclin du dharma, descendant de Bharata, et montée de l’adharma, alors moi, je me produis moi-même. 8. Pour la sauvegarde des gens de bien et la destruction de ceux qui agissent mal, pour le rétablissement du dharma, je viens à l’existence âge après âge.",
+    "lisible": "Descendant de Bharata, chaque fois que l’ordre juste décline et que le désordre s’élève, je me manifeste de moi-même. D’âge en âge je viens au monde pour protéger les gens de bien, détruire ceux qui font le mal et rétablir l’ordre juste.",
+    "confiance": "elevee",
+    "raison": "La corrélation temporelle et les trois buts sont explicites. Le mode de la manifestation reste indéfini.",
+    "mots_difficiles": [
+     {
+      "mot": "dharma",
+      "sens_possibles": "ordre juste, devoir, loi, conduite droite",
+      "retenu": "dharma, ordre juste"
+     },
+     {
+      "mot": "ātmānaṃ sṛjāmi",
+      "sens_possibles": "je me projette, je me crée, je me manifeste",
+      "retenu": "je me produis moi-même"
+     },
+     {
+      "mot": "saṃbhavāmi",
+      "sens_possibles": "je nais, je viens à l’existence, j’apparais",
+      "retenu": "je viens à l’existence"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-059",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "23. Même ceux qui, dévoués à d’autres divinités, offrent un sacrifice, pénétrés de confiance, eux aussi, fils de Kuntī, c’est à moi seul qu’ils sacrifient, sans suivre la règle. […] 29. Je suis égal envers tous les êtres. Nul ne m’est odieux ni cher. Mais ceux qui me servent avec dévotion sont en moi et moi aussi en eux.",
+    "lisible": "Fils de Kuntī, même les fidèles d’autres divinités qui sacrifient avec foi m’offrent à moi seul leur sacrifice, sans le faire selon la règle. […] Je suis impartial envers tous les êtres. Je ne hais ni ne préfère personne. Pourtant, ceux qui m’honorent avec dévotion sont en moi et je suis aussi en eux.",
+    "confiance": "elevee",
+    "raison": "L’insistance sur le destinataire du sacrifice et le rapport réciproque final sont marqués par les particules et les locatifs.",
+    "mots_difficiles": [
+     {
+      "mot": "avidhipūrvakam",
+      "sens_possibles": "sans suivre la prescription, d’une façon incorrecte, hors du rite prescrit",
+      "retenu": "sans suivre la règle"
+     },
+     {
+      "mot": "bhajanti",
+      "sens_possibles": "servent, honorent, se consacrent à",
+      "retenu": "servent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-060",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Le glorieux Bienheureux dit « Je suis le Temps, auteur de la destruction des mondes, devenu puissant, ici à l’œuvre pour rassembler les mondes. Même sans toi, ils ne seront plus, tous ces guerriers qui se tiennent dans les armées opposées. »",
+    "lisible": "Le Bienheureux dit « Je suis le Temps, puissant destructeur des mondes. Je suis ici pour les résorber. Même sans toi, tous les combattants rangés dans les armées adverses disparaîtront. »",
+    "confiance": "elevee",
+    "raison": "La destruction et la disparition des guerriers orientent le sens des termes qui pourraient aussi désigner un rassemblement.",
+    "mots_difficiles": [
+     {
+      "mot": "kālaḥ",
+      "sens_possibles": "temps, heure fatale, mort",
+      "retenu": "le Temps"
+     },
+     {
+      "mot": "lokān",
+      "sens_possibles": "mondes, peuples, habitants des mondes",
+      "retenu": "mondes"
+     },
+     {
+      "mot": "samāhartum",
+      "sens_possibles": "rassembler, reprendre en soi, anéantir",
+      "retenu": "rassembler, résorber"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-061",
+   "constat": "divergence",
+   "note": "A : ce sont deux façons d’agir, la meilleure et la mauvaise. B : un esprit est meilleur, l’autre mauvais. O-001 et O-020 en dépendent (le mal est-il un être ou un choix ?). Accord sur le rêve et sur les jumeaux.",
+   "b": {
+    "litterale": "3. Or les deux esprits premiers, qui, jumeaux, en songe [se firent entendre], sont, en pensée, en parole et en acte, le meilleur et le mauvais. Entre eux les bien avisés discernèrent droitement, non les mal avisés. 4. Quand ces deux esprits se rencontrèrent, au commencement ils posèrent la vie et la non-vie, et comment l’existence sera à la fin, la pire pour les tenants de la Tromperie, mais pour le fidèle à l’Ordre, la meilleure pensée. 5. De ces deux esprits, celui de la Tromperie choisit d’accomplir les pires choses, et l’esprit le plus bienfaisant, qui se vêt des pierres les plus dures, choisit l’Ordre, de même que ceux qui satisferont le Seigneur Mazda par des actes vrais, avec résolution.",
+    "lisible": "Au début, deux esprits jumeaux se firent entendre en rêve. L’un était meilleur, l’autre mauvais, en pensée, en parole et en actes. Les sages surent les distinguer, les insensés échouèrent. Quand ils se rencontrèrent, ils établirent la vie et la non-vie et fixèrent le sort final. Aux partisans du mensonge reviendrait l’existence la pire, au juste la meilleure pensée. L’esprit trompeur choisit de faire le pire. Le plus bienfaisant, vêtu des pierres les plus dures, choisit l’ordre vrai. Ainsi font aussi ceux qui, par leurs actes sincères, voudront plaire au Seigneur Mazda.",
+    "confiance": "moyenne",
+    "raison": "Le contraste des choix est net. La révélation initiale, l’image du vêtement et la fin de la strophe 5 sont moins sûres.",
+    "mots_difficiles": [
+     {
+      "mot": "xᵛafənā [asruu]ātəm",
+      "sens_possibles": "furent entendus en rêve, se manifestèrent dans le sommeil",
+      "retenu": "se firent entendre en songe"
+     },
+     {
+      "mot": "mainiiū",
+      "sens_possibles": "deux esprits, deux dispositions mentales",
+      "retenu": "deux esprits"
+     },
+     {
+      "mot": "aṣ̌əm",
+      "sens_possibles": "vérité, ordre juste, rectitude",
+      "retenu": "l’Ordre"
+     },
+     {
+      "mot": "asə̄nō",
+      "sens_possibles": "pierres, voûte pierreuse du ciel selon l’image",
+      "retenu": "pierres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-062",
+   "constat": "nuance",
+   "note": "« Qui a fait » ou « qui soutient » les eaux et les plantes.",
+   "b": {
+    "litterale": "3. Ceci je te demande, dis-moi droitement, Seigneur. Qui donc, par engendrement, est le premier père de l’Ordre ? Qui donc a donné au soleil et aux étoiles leur chemin ? Par qui la lune croît-elle et décroît-elle ? De toi, Mazda, je désire apprendre cela et d’autres choses. 4. Ceci je te demande, dis-moi droitement, Seigneur. Qui donc a tenu la terre en bas et les cieux à l’abri de la chute ? Qui les eaux et les plantes ? Qui a attelé au vent et aux nuages les deux rapides ? Qui donc, Mazda, est l’artisan de la bonne pensée ? 5. Ceci je te demande, dis-moi droitement, Seigneur. Quel bon artisan a établi lumières et ténèbres ? Quel bon artisan a établi sommeil et veille ? Qui les aurores, le milieu du jour et les nuits, qui rappellent à l’homme attentif sa tâche ?",
+    "lisible": "Seigneur, réponds-moi franchement. Qui a engendré le premier l’ordre vrai ? Qui a tracé la route du soleil et des étoiles ? Qui fait croître et décroître la lune ? C’est de toi, Mazda, que je veux apprendre cela et le reste. Seigneur, réponds-moi franchement. Qui maintient la terre en bas et empêche le ciel de tomber ? Qui soutient les eaux et les plantes ? Qui a attelé au vent et aux nuages cette paire rapide ? Mazda, qui a fait la bonne pensée ? Seigneur, réponds-moi franchement. Quel habile artisan a fait la lumière et l’obscurité, le sommeil et la veille ? Qui a fait l’aube, midi et la nuit, qui rappellent son travail à celui qui y veille ?",
+    "confiance": "moyenne",
+    "raison": "Les questions répétées balisent la syntaxe. Le duel de l’attelage et la formule qui clôt la dernière question restent elliptiques.",
+    "mots_difficiles": [
+     {
+      "mot": "aṣ̌ahiiā",
+      "sens_possibles": "de la vérité, de la rectitude, de l’ordre",
+      "retenu": "de l’Ordre"
+     },
+     {
+      "mot": "duuąnmaibiiascā",
+      "sens_possibles": "aux nuages, aux masses de vapeur ou aux brumes",
+      "retenu": "aux nuages"
+     },
+     {
+      "mot": "āsū",
+      "sens_possibles": "les deux rapides, attelage rapide sous-entendu",
+      "retenu": "les deux rapides"
+     },
+     {
+      "mot": "arəϑahiiā",
+      "sens_possibles": "de la tâche, du but à atteindre, de l’affaire à traiter",
+      "retenu": "sa tâche"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-063",
+   "constat": "divergence",
+   "note": "A lit « celui qui rend la vie viendra », B « les vivants recevront l’immortalité ». Une personne ou un état : la grammaire est discutée. Accord sur « les morts se relèveront ».",
+   "b": {
+    "litterale": "89. Lorsqu’il accompagnera le victorieux des saoš́iiaṇt et aussi les autres compagnons, lorsqu’il rendra l’existence fraṣ̌a, sans vieillissement, sans mort, sans dépérissement, sans pourriture, vivant toujours, toujours prospère, ayant pouvoir à volonté, lorsque les morts se relèveront, que viendra pour les vivants l’immortalité, que l’existence se fera fraṣ̌a à souhait. 90. Les créatures deviendront immortelles, celles qui relèvent de l’Ordre. La Tromperie de là s’en ira, d’où même elle était venue pour la destruction du juste, de sa semence et de son être. Alors, mare nāṣ̌ātaēca mairiiō aϑa ratuš, peut-être « et le mairiiō disparaîtra aussi », ratuš.",
+    "lisible": "Quand il rejoindra le victorieux parmi les bienfaiteurs et leurs autres compagnons, il renouvellera l’existence. Elle ne connaîtra plus ni vieillesse, ni mort, ni déclin, ni corruption. Elle vivra et prospérera toujours, libre d’exercer son pouvoir. Les morts se relèveront, les vivants recevront l’immortalité et l’existence sera renouvelée à souhait. Les créatures qui relèvent de l’ordre vrai seront immortelles. La Tromperie s’en ira par où elle était venue pour détruire le juste, sa descendance et son existence. La fin annonce encore une disparition, avec les termes obscurs mairiiō et ratuš.",
+    "confiance": "faible",
+    "raison": "La transformation du monde est lisible. Le sujet d’ouverture manque et la syntaxe des derniers vers ne permet pas de dire sûrement qui disparaît et quand.",
+    "mots_difficiles": [
+     {
+      "mot": "saoš́iiaṇtąm",
+      "sens_possibles": "des bienfaiteurs, des sauveurs à venir, nom d’une fonction",
+      "retenu": "des saoš́iiaṇt, bienfaiteurs"
+     },
+     {
+      "mot": "fraṣ̌əm",
+      "sens_possibles": "excellent, merveilleux, revivifié ou renouvelé",
+      "retenu": "fraṣ̌a, renouvelé"
+     },
+     {
+      "mot": "druxš",
+      "sens_possibles": "mensonge, tromperie, puissance personnifiée du faux",
+      "retenu": "la Tromperie"
+     },
+     {
+      "mot": "mairiiō aϑa ratuš",
+      "sens_possibles": "être destructeur ou malfaiteur et juge, maître ou moment fixé, rapport incertain",
+      "retenu": "mairiiō et ratuš sans résoudre la syntaxe"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-064",
+   "constat": "nuance",
+   "note": "Seconde moitié rendue autrement, même idée.",
+   "b": {
+    "litterale": "L’aṣ̌a est le bien le meilleur. Il est bonheur. Bonheur à celui pour qui l’aṣ̌a est pour le meilleur aṣ̌a.",
+    "lisible": "L’ordre vrai est le meilleur des biens. Il est bonheur. Heureux celui pour qui l’ordre vrai vaut en vue de l’ordre vrai le plus excellent.",
+    "confiance": "moyenne",
+    "raison": "La répétition est sûre. La dernière formule est sans verbe et son datif se prête à plusieurs rapports.",
+    "mots_difficiles": [
+     {
+      "mot": "aṣ̌əm",
+      "sens_possibles": "vérité, rectitude, juste ordre",
+      "retenu": "aṣ̌a, ordre vrai"
+     },
+     {
+      "mot": "uštā",
+      "sens_possibles": "bonheur, selon le désir, souhait de bonheur",
+      "retenu": "bonheur"
+     },
+     {
+      "mot": "hiiat̰ aṣ̌āi vahištāi aṣ̌əm",
+      "sens_possibles": "pour qui la rectitude est en vue de la meilleure rectitude, parce que la rectitude est au service du meilleur ordre",
+      "retenu": "pour qui l’aṣ̌a est pour le meilleur aṣ̌a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-065",
+   "constat": "nuance",
+   "note": "Détail de l’image de la roue. Accord sur le point utile : « rapides comme l’esprit », et non « faits d’esprit ».",
+   "b": {
+    "litterale": "Les dhama ont le mental pour avant-coureur, le mental pour chef, le mental pour élan. Si c’est avec un mental corrompu qu’on parle [ou] agit, alors la peine suit cet homme comme la roue sur la trace de la bête de trait. Les dhama ont le mental pour avant-coureur, le mental pour chef, le mental pour élan. Si c’est avec un mental limpide qu’on parle ou agit, alors le bonheur suit cet homme comme une ombre qui suit pas à pas.",
+    "lisible": "L’esprit précède les phénomènes, les dirige et leur donne leur élan. Si quelqu’un parle ou agit l’esprit corrompu, la souffrance le suit comme la roue suit les pas de l’animal qui tire. L’esprit précède les phénomènes, les dirige et leur donne leur élan. Si quelqu’un parle ou agit l’esprit clair, le bonheur le suit comme son ombre.",
+    "confiance": "moyenne",
+    "raison": "Le parallélisme fixe les conséquences. Le composé en java et la fin de la première comparaison demandent une interprétation.",
+    "mots_difficiles": [
+     {
+      "mot": "dhama",
+      "sens_possibles": "phénomènes, états mentaux, qualités",
+      "retenu": "phénomènes"
+     },
+     {
+      "mot": "maṇojava",
+      "sens_possibles": "qui ont l’impulsion du mental, rapides comme la pensée",
+      "retenu": "qui ont le mental pour élan"
+     },
+     {
+      "mot": "vahaṇe pathi",
+      "sens_possibles": "sur le chemin du véhicule, sur la trace de l’animal qui tire",
+      "retenu": "sur la trace de la bête de trait"
+     },
+     {
+      "mot": "prasaneṇa",
+      "sens_possibles": "clair, serein, confiant",
+      "retenu": "limpide"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-066",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Il y a, moines, du non-né, du non-devenu, du non-fait, du non-composé. Si, moines, il n’y avait pas ce non-né, non-devenu, non-fait, non-composé, aucune sortie du né, du devenu, du fait, du composé ne serait ici discernable. Mais puisqu’il y a, moines, du non-né, du non-devenu, du non-fait, du non-composé, une sortie du né, du devenu, du fait, du composé se discerne.",
+    "lisible": "Moines, il existe ce qui n’est pas né, n’est pas venu à être, n’a pas été fait ni composé. Sans cela, on ne verrait ici aucune issue hors de ce qui est né, est venu à être, a été fait et composé. Puisque ce qui n’est pas né, devenu, fait ni composé existe, on peut discerner cette issue.",
+    "confiance": "elevee",
+    "raison": "Les quatre adjectifs neutres reviennent dans la condition et dans sa reprise affirmative sans substantif supplémentaire.",
+    "mots_difficiles": [
+     {
+      "mot": "asaṃkhataṃ",
+      "sens_possibles": "non composé, non conditionné, non fabriqué",
+      "retenu": "non composé"
+     },
+     {
+      "mot": "nissaraṇaṃ",
+      "sens_possibles": "sortie, échappée, délivrance",
+      "retenu": "issue"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-067",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Quand le monde se déploie, une demeure de Brahmā vide apparaît. Alors un certain être, par épuisement de sa durée de vie ou par épuisement de son mérite, tombe du groupe des Rayonnants et renaît dans la demeure vide de Brahmā. Là, fait de pensée, se nourrissant de joie, lumineux par lui-même, allant dans les airs, demeurant dans la beauté, il reste un temps très long. À force d’avoir vécu là seul si longtemps, il lui vient déplaisir et agitation. « Ah ! Si d’autres êtres aussi venaient à cet état ! » Alors d’autres êtres aussi, par épuisement de leur durée de vie ou de leur mérite, tombent du groupe des Rayonnants et renaissent dans la demeure de Brahmā en compagnie de cet être. Eux aussi y sont faits de pensée, se nourrissant de joie, lumineux par eux-mêmes, allant dans les airs, demeurant dans la beauté. Ils restent un temps très long. Alors, moines, à l’être rené le premier vient cette pensée « Je suis Brahmā, le grand Brahmā, dominateur, indompté, voyant tout, exerçant le pouvoir, seigneur, auteur, créateur, le premier, ordonnateur, maître, père de ceux qui sont et seront. Ces êtres ont été créés par moi. Pour quelle raison ? Auparavant il m’est venu ceci “Ah ! Si d’autres êtres aussi venaient à cet état !” Ainsi il y a eu mon souhait mental et ces êtres sont venus à cet état. » Aux êtres renés ensuite vient aussi cette pensée « Ce vénérable est Brahmā, le grand Brahmā, dominateur, indompté, voyant tout, exerçant le pouvoir, seigneur, auteur, créateur, le premier, ordonnateur, maître, père de ceux qui sont et seront. Nous avons été créés par ce vénérable Brahmā. Pour quelle raison ? Nous l’avons vu ici rené le premier et nous, nous sommes renés après. »",
+    "lisible": "Quand le monde se déploie, un palais de Brahmā apparaît, vide. Un être quitte les Rayonnants parce que sa vie ou son mérite est épuisé. Il renaît dans ce palais. Il est fait de pensée, se nourrit de joie, brille de lui-même, parcourt les airs et demeure dans la beauté pendant très longtemps. À la longue, la solitude lui pèse et l’inquiète. Il souhaite que d’autres êtres viennent partager cet état. D’autres aussi quittent les Rayonnants quand leur vie ou leur mérite est épuisé et renaissent auprès de lui. Eux aussi sont faits de pensée, se nourrissent de joie, brillent de leur propre lumière, parcourent les airs et demeurent très longtemps dans la beauté. Moines, le premier arrivé se dit alors « Je suis Brahmā, le grand Brahmā. Je domine sans être dominé, je vois tout et j’exerce le pouvoir. Je suis le seigneur, l’auteur, le créateur, le premier, l’ordonnateur, le maître, le père des êtres présents et futurs. Je les ai créés. Pourquoi ? J’ai souhaité que d’autres viennent ici et ils sont venus. » Ceux qui sont arrivés ensuite se disent « Ce vénérable est Brahmā, le grand Brahmā. Il domine sans être dominé, voit tout et exerce le pouvoir. Il est le seigneur, l’auteur, le créateur, le premier, l’ordonnateur, le maître, le père des êtres présents et futurs. C’est lui qui nous a créés. Pourquoi ? Nous avons vu qu’il était né ici avant nous et nous sommes nés ensuite. »",
+    "confiance": "elevee",
+    "raison": "Le récit distingue les circonstances des renaissances des deux raisonnements cités. Quelques titres sont moins précis que la succession des événements.",
+    "mots_difficiles": [
+     {
+      "mot": "vivaṭṭamāne",
+      "sens_possibles": "se déployant, se reformant, entrant en expansion",
+      "retenu": "se déployant"
+     },
+     {
+      "mot": "Ābhassarakāyā",
+      "sens_possibles": "du groupe des êtres rayonnants, de la classe des Ābhassara",
+      "retenu": "du groupe des Rayonnants"
+     },
+     {
+      "mot": "sañjitā",
+      "sens_possibles": "ordonnateur, vainqueur, celui qui tient sous son pouvoir",
+      "retenu": "ordonnateur"
+     },
+     {
+      "mot": "bhūta-bhavyānaṃ",
+      "sens_possibles": "des êtres devenus et à venir, des êtres présents et futurs",
+      "retenu": "de ceux qui sont et seront"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-068",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Il est, moines, certains ascètes et brahmanes qui parlent ainsi et ont cette vue « Tout ce que ressent cet individu humain, agréable, pénible ou ni pénible ni agréable, tout cela a pour cause la création d’un seigneur. » […] Je leur dis ceci « Alors, vénérables, vous ôterez la vie à cause de la création d’un seigneur […] vous aurez des vues fausses à cause de la création d’un seigneur. » Or, moines, chez ceux qui en reviennent à la création d’un seigneur comme à l’essentiel, il n’y a ni désir ni effort concernant ce qui est à faire et ce qui n’est pas à faire. Ainsi, ce qui est à faire et à ne pas faire n’étant pas saisi comme vrai et ferme, chez ceux qui vivent oublieux et sans garde, il n’y a pas pour eux-mêmes de prétention fondée au nom d’ascète.",
+    "lisible": "Moines, certains ascètes et brahmanes soutiennent que tout ce qu’une personne ressent, plaisir, douleur ou sensation neutre, vient de l’acte créateur d’un seigneur. […] Je leur dis « Dans ce cas, vénérables, c’est par l’acte créateur d’un seigneur que vous tuerez […] et que vous aurez des opinions fausses. » Ceux qui font de cette création l’explication décisive n’ont ni volonté ni ardeur à distinguer ce qu’il faut faire de ce qu’il faut éviter. Faute de reconnaître dans cette distinction quelque chose de réel et de sûr, ils vivent sans attention ni vigilance et ne peuvent légitimement se dire ascètes.",
+    "confiance": "moyenne",
+    "raison": "La thèse et la réplique sont explicites. La dernière expression peut porter sur le titre d’ascète ou sur son discours.",
+    "mots_difficiles": [
+     {
+      "mot": "issaranimmānahetu",
+      "sens_possibles": "du fait de la création ou de l’intervention d’un maître souverain, d’un dieu",
+      "retenu": "à cause de la création d’un seigneur"
+     },
+     {
+      "mot": "sahadhammiko samaṇavādo",
+      "sens_possibles": "affirmation justifiée de sa qualité d’ascète, discours d’ascète conforme à la règle",
+      "retenu": "prétention fondée au nom d’ascète"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-069",
+   "constat": "nuance",
+   "note": "« Maladie » ou « perte de maîtrise ».",
+   "b": {
+    "litterale": "Ainsi ai-je entendu. En un [temps], le Bienheureux [séjournait à Baraṇasī, à Hiṣivaḏaṇa, au parc des gazelles. Là le Bienheureux] s’adresse aux cinq moines. « [La forme], moines, est non-soi. [Si la forme ici, moines, était le soi], cette forme ne conduirait pas à l’impuissance et à la douleur et l’on obtiendrait [de la forme “Que la forme] soit ainsi, que la forme ne soit pas ainsi.” Parce que cette for[me est non-soi, pour cela] la forme conduit à l’impuissance et à la douleur et l’on n’obtient pas [de la forme “Que la forme] soit ainsi, que la forme ne soit pas ainsi.” De même aussi la sensation, la perception, les formations et la conscience, moines, sont non-soi. »",
+    "lisible": "Voici ce que j’ai entendu. Un jour, à Baraṇasī, dans le parc des gazelles de Hiṣivaḏaṇa, le Bienheureux dit aux cinq moines « La forme corporelle n’est pas le soi. Si elle l’était, elle ne conduirait ni à la perte de maîtrise ni à la douleur. On pourrait obtenir qu’elle soit comme ceci et non comme cela. Puisqu’elle n’est pas le soi, elle entraîne perte de maîtrise et douleur et on ne peut pas lui imposer d’être ainsi ou autrement. Il en va de même de la sensation, de la perception, des formations et de la conscience. Elles ne sont pas le soi. »",
+    "confiance": "moyenne",
+    "raison": "Les deux hypothèses opposées rendent le raisonnement lisible. Plusieurs éléments sont restitués et les formes gandhariennes avasae et ithu ami restent délicates.",
+    "mots_difficiles": [
+     {
+      "mot": "ruo",
+      "sens_possibles": "forme, aspect matériel, corps",
+      "retenu": "forme corporelle"
+     },
+     {
+      "mot": "aṇatva",
+      "sens_possibles": "non-soi, dépourvu de soi, qui n’est pas le soi",
+      "retenu": "qui n’est pas le soi"
+     },
+     {
+      "mot": "avasae",
+      "sens_possibles": "absence de maîtrise, impuissance, état subi",
+      "retenu": "impuissance"
+     },
+     {
+      "mot": "ithu ami",
+      "sens_possibles": "transition vers les autres termes, segmentation incertaine",
+      "retenu": "de même aussi"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-070",
+   "constat": "nuance",
+   "note": "« Ce n’est pas mon moi » : découpage des mots discuté par les deux.",
+   "b": {
+    "litterale": "Ce monde, Kaccāyana, s’appuie le plus souvent sur une dualité, l’existence et la non-existence. Pour qui voit avec une juste sagesse le surgissement du monde tel qu’il est, la non-existence à propos du monde n’a pas lieu. Pour qui voit avec une juste sagesse la cessation du monde telle qu’elle est, l’existence à propos du monde n’a pas lieu. Ce monde, Kaccāyana, est le plus souvent lié par l’attachement, la saisie et la fixation. Mais celui-ci ne va pas à cet attachement et à cette saisie, à cette assise de l’esprit, à cette tendance à la fixation, ne s’en saisit pas, ne s’y établit pas, « attā na me ». Il ne doute ni n’hésite « C’est seulement la souffrance qui, surgissant, surgit, la souffrance qui, cessant, cesse. » Il en a une connaissance indépendante d’autrui. Voilà jusqu’où va la vue juste, Kaccāna. « Tout existe » est un extrême, Kaccāyana. « Rien n’existe » est le second. Sans aller à ces deux extrêmes, le Tathāgata enseigne par le milieu la doctrine. L’ignorance conditionne les formations, les formations conditionnent la conscience […] Ainsi surgit toute cette masse de souffrance. De l’effacement et de la cessation sans reste de l’ignorance vient la cessation des formations, de la cessation des formations la cessation de la conscience […] Ainsi cesse toute cette masse de souffrance.",
+    "lisible": "Kaccāyana, le monde s’appuie d’ordinaire sur deux idées, exister et ne pas exister. Qui voit clairement comment le monde apparaît ne retient pas l’idée de sa non-existence. Qui voit clairement comment il cesse ne retient pas celle de son existence. Les gens sont généralement enchaînés par ce à quoi ils s’attachent, s’agrippent et se fixent. Celui dont il est ici question ne s’y accroche pas et n’en fait pas son point d’appui. Viennent alors les mots ambigus « attā na me », peut-être « le soi n’est pas à moi ». Il sait sans hésitation et sans dépendre d’autrui que seule la souffrance apparaît et disparaît. Voilà la vue juste. « Tout existe » et « Rien n’existe » sont les deux extrêmes. Le Tathāgata enseigne au milieu des deux. L’ignorance conditionne les formations, qui conditionnent la conscience […] Voilà comment apparaît toute cette souffrance. Quand l’ignorance disparaît entièrement, les formations cessent, et quand elles cessent, la conscience cesse […] Voilà comment toute cette souffrance prend fin.",
+    "confiance": "moyenne",
+    "raison": "Le raisonnement et les deux chaînes sont nets. La séquence attā na me telle qu’espacée laisse incertain le contenu attribué à la pensée.",
+    "mots_difficiles": [
+     {
+      "mot": "atthitā / natthitā",
+      "sens_possibles": "existence et inexistence, idées d’existence et d’inexistence",
+      "retenu": "existence et non-existence comme positions"
+     },
+     {
+      "mot": "attā na me",
+      "sens_possibles": "le soi n’est pas à moi, ou autre découpage de la suite autour de attā et me",
+      "retenu": "attā na me, lecture négative possible"
+     },
+     {
+      "mot": "saṅkhārā",
+      "sens_possibles": "formations, activités de construction, impulsions volitionnelles",
+      "retenu": "formations"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-071",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Comme si, Māluṅkyāputta, un homme était transpercé d’une flèche empoisonnée, fortement enduite, et que ses amis et compagnons, ses parents et proches par le sang fissent venir un médecin extracteur de flèches. Il dirait « Je ne retirerai pas cette flèche tant que je ne connaîtrai pas l’homme qui m’a transpercé, guerrier, brahmane, vessa ou sudda. » […] Cela resterait inconnu de cet homme, Māluṅkyāputta, et l’homme mourrait. Tout de même, Māluṅkyāputta, si quelqu’un disait « Je ne mènerai pas la vie sainte auprès du Bienheureux tant que le Bienheureux ne m’aura pas déclaré si le monde est éternel ou non éternel […] ou si, après la mort, le Tathāgata ni n’est ni n’est pas », cela resterait sans réponse de la part du Tathāgata, Māluṅkyāputta, et cet individu mourrait.",
+    "lisible": "Māluṅkyāputta, imagine un homme blessé par une flèche couverte de poison. Ses proches et ses amis appellent un chirurgien. Le blessé refuse de retirer la flèche avant de savoir à quel groupe appartient le tireur, guerriers, brahmanes, gens du commun ou serviteurs. […] Il mourrait avant de le savoir. Il en irait de même pour qui refuserait de mener la vie religieuse auprès du Bienheureux avant que celui-ci lui dise si le monde est éternel ou non […] ou si après la mort il n’est vrai du Tathāgata ni qu’il existe ni qu’il n’existe pas. Il mourrait sans que le Tathāgata ait répondu.",
+    "confiance": "elevee",
+    "raison": "Les deux séquences hypothétiques se répondent mot pour mot. Les extraits omis restent en suspens.",
+    "mots_difficiles": [
+     {
+      "mot": "vesso vā suddo vā",
+      "sens_possibles": "noms de groupes sociaux, producteurs ou marchands et gens de service",
+      "retenu": "vessa ou sudda"
+     },
+     {
+      "mot": "n’ eva hoti na na hoti",
+      "sens_possibles": "ni il est ni il n’est, double rejet de l’existence et de la non-existence",
+      "retenu": "ni n’est ni n’est pas"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-072",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Sans commencement discernable, moines, est cette errance. On ne distingue pas de limite première pour les êtres qui courent et errent, entravés par l’ignorance, liés par la soif. Supposons, moines, qu’un homme taille l’herbe, le bois, les branches et les feuilles de ce Jambudīpa, les réunisse, en fasse des bouts de quatre doigts chacun et les dépose en disant « Celle-ci est ma mère, celle-ci la mère de ma mère. » Les mères de la mère de cet homme ne seraient pas épuisées, moines, quand l’herbe, le bois, les branches et les feuilles de ce Jambudīpa arriveraient à épuisement complet. Pour quelle raison ? Sans commencement discernable, moines, est cette errance. On ne distingue pas de limite première pour les êtres qui courent et errent, entravés par l’ignorance, liés par la soif. Si longtemps, moines, vous avez éprouvé la souffrance, éprouvé ce qui est aigu, éprouvé le malheur, agrandi le charnier. C’est bien assez, moines, pour se lasser de toutes les formations, assez pour s’en détacher, assez pour se libérer.",
+    "lisible": "Moines, on ne voit pas où commence le cycle des existences. On ne peut remonter jusqu’au début de la course des êtres que l’ignorance entrave et que le désir enchaîne. Qu’un homme rassemble toute l’herbe, le bois, les branches et les feuilles du Jambudīpa et les coupe en morceaux longs de quatre doigts. Qu’il les pose un à un en disant « Voici ma mère, puis la mère de ma mère. » Il manquerait de morceaux avant d’avoir fini de compter ses mères de mère en mère. Pourquoi ? Parce qu’on ne voit aucun début à ce cycle où errent les êtres entravés par l’ignorance et enchaînés par le désir. Depuis si longtemps vous avez connu la souffrance, la douleur intense, la ruine et fait grandir le charnier. Voilà de quoi vous lasser de tout ce qui est composé, vous en détacher et vous libérer.",
+    "confiance": "elevee",
+    "raison": "La seconde proposition explique la première et l’image du décompte est complète. La dernière énumération est plus condensée.",
+    "mots_difficiles": [
+     {
+      "mot": "anamataggā",
+      "sens_possibles": "dont on ne conçoit pas le commencement, sans commencement",
+      "retenu": "sans commencement discernable"
+     },
+     {
+      "mot": "kaṭasi",
+      "sens_possibles": "lieu où sont déposés les morts, cimetière, amas de corps",
+      "retenu": "charnier"
+     },
+     {
+      "mot": "sabbasaṅkhāresu",
+      "sens_possibles": "toutes les formations, toutes les choses conditionnées",
+      "retenu": "tout ce qui est composé"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-073",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Allons, maintenant, moines, je m’adresse à vous. « Les formations ont pour nature de se défaire. Par la vigilance, accomplissez. » Ce fut la dernière parole du Tathāgata.",
+    "lisible": "« Moines, voici ce que je vous dis maintenant. Tout ce qui est composé est voué à disparaître. Restez vigilants et allez jusqu’au bout. » Ce furent les derniers mots du Tathāgata.",
+    "confiance": "elevee",
+    "raison": "La propriété des formations et l’instrument de l’action sont explicites, le but ne l’est pas.",
+    "mots_difficiles": [
+     {
+      "mot": "saṃkhārā",
+      "sens_possibles": "formations, choses composées ou conditionnées",
+      "retenu": "formations"
+     },
+     {
+      "mot": "sampādetha",
+      "sens_possibles": "accomplissez, menez à bien, parvenez au but",
+      "retenu": "accomplissez, sans objet exprimé"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-074",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Siddham. Avec l’ignorance pour condition, les formations. Avec les formations pour condition, la conscience. Avec la conscience pour condition, le nom et la forme. Avec le nom et la forme pour condition, les six bases. Avec les six bases pour condition, le contact. Avec le contact pour condition, la sensation. Avec la sensation pour condition, la soif. Avec la soif pour condition, la saisie. Avec la saisie pour condition, le devenir. Avec le devenir pour condition, la naissance. Avec la naissance pour condition surviennent vieillesse, mort, chagrin, lamentation, douleur, détresse et désespoir. Ainsi surgit cette masse entière de souffrance.",
+    "lisible": "Que cela réussisse ! L’ignorance conditionne les formations, qui conditionnent la conscience. Celle-ci conditionne le nom et la forme, qui conditionnent les six bases de perception. De ces bases dépend le contact, du contact la sensation, de la sensation le désir, du désir l’attachement, de l’attachement le devenir et du devenir la naissance. Avec la naissance viennent vieillesse et mort, chagrin, plaintes, douleur, détresse et désespoir. C’est ainsi qu’apparaît toute cette souffrance.",
+    "confiance": "elevee",
+    "raison": "Chaque terme revient comme condition du suivant. La coupure interne du dernier composé ne brouille guère l’énumération.",
+    "mots_difficiles": [
+     {
+      "mot": "Siddham",
+      "sens_possibles": "accompli, formule de bon augure souhaitant le succès",
+      "retenu": "Siddham, que cela réussisse"
+     },
+     {
+      "mot": "saṅkhāra",
+      "sens_possibles": "formations, activités de construction, volitions",
+      "retenu": "formations"
+     },
+     {
+      "mot": "upādānā",
+      "sens_possibles": "prise, appropriation, attachement",
+      "retenu": "saisie"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-075",
+   "constat": "nuance",
+   "note": "A traduit une expression que B garde telle quelle, sens inconnu. Accord sur les sept jours et le bateau.",
+   "b": {
+    "litterale": "1. Les tempêtes, les tempêtes, les vents, tous ensemble se levèrent. 2. Le déluge balaya par-dessus, kab dug₄-ga. 3–5. Sept jours, sept nuits, après que le déluge eut balayé le pays, après que les tempêtes eurent secoué encore et encore le gros bateau sur les grandes eaux, 6. Utu sortit, mettant la lumière au ciel et sur terre.",
+    "lisible": "Tous les vents de tempête se levèrent ensemble. Le déluge déferla, kab dug₄-ga. Pendant sept jours et sept nuits, il balaya le pays et les tempêtes secouèrent le gros bateau sur les grandes eaux. Puis Utu parut et éclaira le ciel et la terre.",
+    "confiance": "moyenne",
+    "raison": "La durée, le bateau et la venue d’Utu sont reconnaissables. Le complément précis de la deuxième ligne demeure obscur.",
+    "mots_difficiles": [
+     {
+      "mot": "ugu kab dug₄-ga",
+      "sens_possibles": "expression obscure pouvant qualifier la surface ou ce sur quoi passe le déluge",
+      "retenu": "par-dessus, kab dug₄-ga"
+     },
+     {
+      "mot": "gur₄-gur₄",
+      "sens_possibles": "très gros, massif, renflé",
+      "retenu": "gros"
+     },
+     {
+      "mot": "ud ĝa₂-ĝa₂",
+      "sens_possibles": "établir le jour, répandre la lumière",
+      "retenu": "mettre la lumière"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-076",
+   "constat": "nuance",
+   "note": "A nomme des « déesses de la naissance », B garde les signes sans les identifier. Accord sur l’argile.",
+   "b": {
+    "litterale": "29. À sa mère Namma il adresse la voix. 30. « Ma mère, la créature dont tu as posé le nom existe, attache-lui le port du panier des dieux. 31. Quand tu auras pétri le cœur de l’argile au-dessus de l’Abzu, 32. SIG₇-EN et SIG₇-ḪI pinceront l’argile pour toi. Toi, mets-y les membres. 33. Que Ninmaḫ agisse au-dessus de toi. […] 37. Ma mère, toi, quand tu auras fixé son destin, que Ninmaḫ lui attache le port du panier. »",
+    "lisible": "Il s’adresse à sa mère Namma. « Ma mère, la créature que tu as nommée existe. Impose-lui le travail des dieux, le port du panier. Pétris le cœur de l’argile qui se trouve au-dessus de l’Abzu. SIG₇-EN et SIG₇-ḪI en détacheront des morceaux pour toi. Donne-lui ses membres. Que Ninmaḫ travaille au-dessus de toi. […] Ma mère, fixe son destin et que Ninmaḫ lui impose le port du panier. »",
+    "confiance": "faible",
+    "raison": "Le façonnage et le destin sont reconnaissables. La nature des auxiliaires, la première injonction et le rôle exact de Ninmaḫ restent incertains.",
+    "mots_difficiles": [
+     {
+      "mot": "mud mu-ĝar-ra-zu",
+      "sens_possibles": "créature que tu as nommée, forme ou être que tu as établi",
+      "retenu": "créature que tu as nommée"
+     },
+     {
+      "mot": "zub-sig₃",
+      "sens_possibles": "port du panier, corvée",
+      "retenu": "port du panier"
+     },
+     {
+      "mot": "SIG₇-EN SIG₇-ḪI",
+      "sens_possibles": "groupes de signes pouvant désigner des auxiliaires, lecture incertaine",
+      "retenu": "SIG₇-EN et SIG₇-ḪI"
+     },
+     {
+      "mot": "an-ta-zu",
+      "sens_possibles": "au-dessus de toi, en position supérieure auprès de toi",
+      "retenu": "au-dessus de toi"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-077",
+   "constat": "nuance",
+   "note": "Détails des premières lignes. Accord sur le ciel séparé de la terre.",
+   "b": {
+    "litterale": "1–3. En ces jours, en ces jours lointains, en ces nuits, en ces nuits reculées, en ces années, en ces années lointaines, 4–5. aux jours anciens, quand ce qui convient fut manifesté, aux jours anciens, quand ce qui convient fut dûment loué, 6–7. quand le pain fut étalé dans les sanctuaires du pays, quand la cuisson se fit dans les fours du pays, 8–9. quand le ciel fut éloigné de la terre, quand la terre fut délimitée à part du ciel, 10. quand le nom de l’humanité fut posé, 11–13. quand An eut emporté le ciel, qu’Enlil eut emporté la terre et qu’à Ereškigal le kur eut été donné comme présent…",
+    "lisible": "C’était en ces jours, ces nuits et ces années d’un lointain passé, aux temps anciens où l’on fit paraître ce qui convient et où on le célébra comme il se doit. On disposait le pain dans les sanctuaires du pays et l’on cuisait dans ses fours. Le ciel avait été séparé de la terre, la terre mise à part du ciel et l’humanité avait reçu son nom. An avait pris le ciel, Enlil la terre et Ereškigal avait reçu en cadeau le kur, le monde d’en bas…",
+    "confiance": "moyenne",
+    "raison": "Les formules temporelles et la séparation du ciel et de la terre sont claires. Les objets des premiers rites et le type de don sont moins sûrs.",
+    "mots_difficiles": [
+     {
+      "mot": "niĝ₂-du₇",
+      "sens_possibles": "ce qui convient, ce qui est accompli ou nécessaire",
+      "retenu": "ce qui convient"
+     },
+     {
+      "mot": "niĝ₂-tab",
+      "sens_possibles": "chose cuite, opération de cuire ou de faire chauffer",
+      "retenu": "cuisson"
+     },
+     {
+      "mot": "kur",
+      "sens_possibles": "montagne, pays étranger, monde souterrain",
+      "retenu": "kur, monde d’en bas"
+     },
+     {
+      "mot": "saĝ rig₇",
+      "sens_possibles": "présent, don nuptial, dot",
+      "retenu": "présent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-078",
+   "constat": "divergence",
+   "note": "Écarts nets sur les lignes 30, 31, 100 à 103, que B juge en partie intraduisibles. Accord sur la ligne qui porte l’argument : jamais une mère n’a mis au monde un enfant sans faute.",
+   "b": {
+    "litterale": "28. Je suis un jeune homme, je sais, mon [savoir] ne va pas droit avec moi. 29. Ce que j’ai dit de vrai est entré dans le mensonge. 30. L’homme de mensonge m’a couvert d’un vent du sud, il a saisi pour lui le šu-kin. 31. Moi qui ne connais pas mon bras, ma-ra-pe-la₂-en. 32. Du malheur, tu m’as offert en présent les lieux tout nouveaux. […] 98. Mon dieu, toi, tu es le père qui m’a engendré, que mon regard [se lève] vers toi. […] 100. Jusqu’à quand ne t’informeras-tu pas de moi, ne chercheras-tu pas ma place ? 101. Comme un taureau, que je me lève (?) vers cela, je ne me lève pas pour toi (?). 102. Je ne saisis pas la juste trace (?). 103. Ils disent, les jeunes gens qui savent beaucoup, une parole vraie et droite. 104. Jamais une mère n’a enfanté un fils qui n’ait de faute. 105. kuš₂ la-ba-sa₂, depuis les temps anciens il n’y a pas eu de troupe sans faute.",
+    "lisible": "Je suis jeune et instruit, mais mon savoir ne me sert guère. Mes paroles vraies passent pour des mensonges. Un menteur m’a enveloppé d’un vent du sud et a pris le šu-kin. Je ne connais pas ma force, ma-ra-pe-la₂-en. Tu m’as donné en présent de nouveaux lieux de souffrance. […] Mon dieu, tu es le père qui m’a engendré. Que mes yeux se lèvent vers toi ! […] Jusqu’à quand te désintéresseras-tu de moi sans chercher où je suis ? Comme un taureau, je voudrais me lever, mais je ne me lève pas pour toi. Je ne suis pas la bonne piste. Ces dernières lignes sont obscures. Les jeunes gens très instruits disent avec justesse que jamais une mère n’a mis au monde un fils sans faute. kuš₂ la-ba-sa₂. Depuis toujours, aucune troupe n’a été sans faute.",
+    "confiance": "faible",
+    "raison": "Les lignes 30 à 32 et 101 à 102 ont des agents et des expressions difficiles à identifier. L’adresse au dieu et la maxime de 104 sont plus sûres.",
+    "mots_difficiles": [
+     {
+      "mot": "u₁₈-lu / šu-kin",
+      "sens_possibles": "vent du sud ou tempête, second terme et objet saisi peu clairs",
+      "retenu": "vent du sud, šu-kin"
+     },
+     {
+      "mot": "ma-ra-pe-la₂-en",
+      "sens_possibles": "forme verbale de lecture incertaine, rapport au destinataire probable",
+      "retenu": "ma-ra-pe-la₂-en"
+     },
+     {
+      "mot": "⸢ga(?)⸣-ši-ib-zig₃",
+      "sens_possibles": "que je me lève, que je le fasse lever, préfixe incertain",
+      "retenu": "que je me lève (?)"
+     },
+     {
+      "mot": "kuš₂ la-ba-sa₂",
+      "sens_possibles": "fatigue ou effort et idée d’atteindre ou d’égaler, liaison obscure",
+      "retenu": "kuš₂ la-ba-sa₂"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-079",
+   "constat": "nuance",
+   "note": "Mot obscur gardé par B. Accord : la version ancienne ne nomme pas Ziusudra.",
+   "b": {
+    "litterale": "A. Oreille, connaissant la parole, vivant au pays, [Šuruppag] uru₈{rum}, oreille, connaissant la parole, vivant au pays. Šuruppag donna conseil au fils. « Mon fils, je vais donner conseil, prête-moi l’oreille. » B. En ces [jours], en ces jours lointains, en ces nuits, en ces nuits reculées, en ces [années], en ces années lointaines, en ce temps-là, doué d’oreille, de parole habile, connaissant la parole, vivant au pays, Šuruppag, doué d’oreille, de parole habile, connaissant la parole, vivant au pays, Šuruppag donna des conseils à son fils. Šuruppag, fils d’Ubara-Tutu, donna des conseils à Ziusudra son fils. « Mon fils, je vais donner conseil, saisis mon conseil. Ziusudra, je vais te dire une parole, prête attention. Ne rejette pas mon conseil, ne transgresse pas ma parole. Le conseil d’un vieillard est chose précieuse, que ton cou s’y porte. »",
+    "lisible": "A. Un homme à l’écoute, connaisseur de la parole, qui vivait dans le pays, [Šuruppag] uru₈{rum}, à l’écoute, connaisseur de la parole, vivant dans le pays. Šuruppag conseilla son fils. « Mon fils, je vais te conseiller. Écoute-moi. » B. En ces jours lointains, en ces nuits reculées, en ces années lointaines vivait dans le pays un homme de discernement, habile à parler et connaisseur des mots. C’était Šuruppag, qui avait ces qualités et vivait dans le pays. Il conseilla son fils. Šuruppag, fils d’Ubara-Tutu, donna ces conseils à son fils Ziusudra. « Mon fils, retiens les conseils que je vais te donner. Ziusudra, écoute bien mes paroles. Ne rejette pas mes conseils et ne va pas contre mes paroles. Les conseils d’un ancien sont précieux, incline la tête pour les recevoir. »",
+    "confiance": "moyenne",
+    "raison": "Les injonctions et la filiation de B sont nettes. Les groupes nominaux de A, plus courts, ne se laissent pas tous relier sûrement.",
+    "mots_difficiles": [
+     {
+      "mot": "ĝeštug₂",
+      "sens_possibles": "oreille, compréhension, sagesse",
+      "retenu": "oreille, discernement"
+     },
+     {
+      "mot": "uru₈{rum}",
+      "sens_possibles": "épithète ou élément de nom mal identifié",
+      "retenu": "uru₈{rum}"
+     },
+     {
+      "mot": "gu₂-zu ḫe₂-em-ši-ĝal₂",
+      "sens_possibles": "porte ton cou vers cela, incline-toi, prête attention",
+      "retenu": "incline la tête pour les recevoir"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-080",
+   "constat": "nuance",
+   "note": "Lignes d’ouverture découpées autrement.",
+   "b": {
+    "litterale": "A, colonne 1. Le [prince], le prince, de la [maison] sortit. [Le dieu] Enlil, le prince, de la [maison] sortit. […] Colonne 2. [Une ligne perdue.] Keš comme une couronne, la tête dressée. PA.DUN₃, lieu doux, porteur d’émerveillement. Maison de Keš, les pays […] […] B. Le prince, le prince sortit de la maison. Enlil, le prince, sortit de la maison. Le prince, en royauté, sortit de la maison. Enlil sur les pays leva et releva les yeux. Pour Enlil le pays de lui-même se souleva. Les quatre coins du ciel pour Enlil verdirent comme un verger. Keš se tenait là pour lui, tête levée. Keš, sa tête levée parmi les pays ! Enlil prononça la louange de Keš.",
+    "lisible": "Dans la version ancienne, le prince sort de la maison. Enlil, le prince, sort de la maison. […] Après une ligne perdue, Keš dresse la tête comme une couronne. PA.DUN₃, lieu agréable et admirable. Maison de Keš, les pays […] Dans la version courante, le prince, le prince sort de la maison. Enlil, le prince, en sort. Le prince en sort en roi. Enlil promène son regard sur les pays. La terre se soulève d’elle-même pour lui. Les quatre coins du ciel verdissent pour lui comme un verger. Keš se dresse devant lui, la tête haute. Comme Keš lève la tête parmi les pays ! Enlil chante sa louange.",
+    "confiance": "faible",
+    "raison": "La seconde colonne ancienne est mutilée. Le groupe PA.DUN₃ et l’analyse du refrain restent incertains même en rapprochant les deux versions.",
+    "mots_difficiles": [
+     {
+      "mot": "nam-nun-ne₂ / nam₂ nun-e",
+      "sens_possibles": "dignité princière, le prince, découpage différent selon les versions",
+      "retenu": "le prince"
+     },
+     {
+      "mot": "PA.DUN₃",
+      "sens_possibles": "lecture du groupe de signes incertaine, désignation possible d’un lieu ou bâtiment",
+      "retenu": "PA.DUN₃"
+     },
+     {
+      "mot": "kur ni₂-ba",
+      "sens_possibles": "la montagne, le pays ou les terres, de soi-même ou dans sa majesté",
+      "retenu": "le pays de lui-même"
+     },
+     {
+      "mot": "nam-lugal-la",
+      "sens_possibles": "royauté, en qualité de roi",
+      "retenu": "en royauté"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-081",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Araméen. [Quand il viendra avec les myria]des de ses saint[s pour faire jugement sur tout et détruire tous les méchants, il convaincra toute ch]air au sujet des œuvr[es de leur méchanceté, toutes celles qu’ils ont commises et dites en agissant méchamment, et de toutes les paroles] hautaines et dures [qu’ont dites contre lui les pécheurs méchants]. Grec. Car il vient avec ses myriades et ses saints faire jugement contre tous. Il détruira tous les impies et convaincra toute chair au sujet de toutes les œuvres de leur impiété qu’ils ont commises dans l’impiété, des dures paroles qu’ils ont dites et de tout ce qu’ont dit contre lui les pécheurs impies. Guèze. Et voici, il est venu avec des myriades de saints pour faire jugement sur eux, perdre les méchants et demander compte à toute chair de tout ce qu’ont fait et dirigé contre lui les pécheurs et les méchants. Jude. Voici, le Seigneur est venu avec ses saintes myriades pour faire jugement contre tous et convaincre tous les impies de toutes les œuvres de leur impiété qu’ils ont commises dans l’impiété et de toutes les duretés qu’ont dites contre lui les pécheurs impies.",
+    "lisible": "Araméen, largement restitué. Quand il viendra avec ses saints par dizaines de milliers, il jugera tout, détruira tous les méchants et reprochera à tous les humains leurs mauvaises actions et les paroles hautaines et dures que les pécheurs ont prononcées contre lui. Grec. Il vient avec ses myriades et ses saints juger tout le monde. Il détruira tous les impies et confondra tous les humains pour leurs actes impies, leurs paroles dures et tout ce que les pécheurs impies ont dit contre lui. Guèze. Le voici venu avec des myriades de saints pour les juger, détruire les méchants et demander compte à tous les humains de tout ce que les pécheurs et les méchants ont fait contre lui. Jude. Le Seigneur est venu avec ses saintes myriades juger tout le monde et confondre tous les impies pour leurs actes impies et toutes les paroles dures que les pécheurs impies ont dites contre lui.",
+    "confiance": "moyenne",
+    "raison": "L’araméen repose surtout sur des compléments éditoriaux. Les autres témoins distinguent les temps, les destinataires du reproche et la mention de destruction.",
+    "mots_difficiles": [
+     {
+      "mot": "רברבן",
+      "sens_possibles": "grandes, grandiloquentes, arrogantes",
+      "retenu": "hautaines"
+     },
+     {
+      "mot": "ἐλέγξει",
+      "sens_possibles": "confondra, convaincra de faute, réprimandera",
+      "retenu": "convaincra de faute"
+     },
+     {
+      "mot": "ወረሰዩ ላዕሌሁ",
+      "sens_possibles": "et ont placé sur lui, dirigé contre lui, fait à son encontre",
+      "retenu": "dirigé contre lui"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-082",
+   "constat": "nuance",
+   "note": "Temps des verbes. Accord sur « fils d’homme » et sur le choix par le Seigneur.",
+   "b": {
+    "litterale": "Et là je vis celui à qui était une tête de jours, et sa tête était comme de la laine blanche. Avec lui, un autre dont le visage était comme l’aspect d’un humain, et plein de grâce était son visage, comme un des anges saints. J’interrogeai un des anges qui marchait avec moi et m’avait montré toutes les choses cachées, au sujet de ce fils d’homme. Qui est-il, d’où est-il et pourquoi marche-t-il avec la Tête des jours ? Il me répondit et me dit « Celui-ci est le fils d’homme à qui est échue la justice. La justice a demeuré avec lui. Il dévoilera tous les trésors de ce qui est caché, car le Seigneur des esprits l’a choisi, et sa part a vaincu tout devant le Seigneur des esprits, en droiture, pour toujours. »",
+    "lisible": "Là, je vis celui qu’on appelle la Tête des jours. Sa tête était comme de la laine blanche. Un autre était avec lui. Il avait un visage humain plein de grâce, comme l’un des saints anges. Je demandai à l’ange qui m’accompagnait et m’avait montré tous les secrets qui était ce fils d’homme, d’où il venait et pourquoi il marchait avec la Tête des jours. Il me répondit « C’est le fils d’homme à qui appartient la justice. Elle a habité avec lui. Il dévoilera tous les trésors cachés, car le Seigneur des esprits l’a choisi. Sa part l’a emporté sur tout devant le Seigneur des esprits, en toute droiture, pour toujours. »",
+    "confiance": "moyenne",
+    "raison": "Le dialogue est suivi, mais la première tournure possessive et le rapport de la part à la victoire finale sont difficiles à rendre.",
+    "mots_difficiles": [
+     {
+      "mot": "ርእሰ መዋዕል",
+      "sens_possibles": "tête des jours, chef ou commencement des jours",
+      "retenu": "Tête des jours"
+     },
+     {
+      "mot": "ወልደ ሰብእ",
+      "sens_possibles": "fils d’homme, être humain, désignation individuelle",
+      "retenu": "fils d’homme"
+     },
+     {
+      "mot": "ወዘክፍሉ ኲሎ ሞአ",
+      "sens_possibles": "sa part a tout vaincu, ce qui lui revient a prévalu sur tout",
+      "retenu": "sa part a vaincu tout"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-083",
+   "constat": "divergence",
+   "note": "Verset 5 : pour A, les peuples chantent le nom du Seigneur des esprits ; pour B, ils chantent aussi pour le fils d’homme. O-143 en dépend. Accord sur « avant la création du monde ».",
+   "b": {
+    "litterale": "Et à cette heure fut appelé ce fils d’homme auprès du Seigneur des esprits, et son nom devant la Tête des jours. Et avant que fussent créés le soleil et les signes, avant que fussent faites les étoiles du ciel, son nom fut appelé devant le Seigneur des esprits. Il sera bâton pour les justes et les saints, afin qu’ils s’appuient sur lui et ne tombent pas. Il est lumière des nations et il sera espérance pour ceux qui souffrent dans leur cœur. Ils tomberont et se prosterneront devant lui, tous ceux qui habitent sur la terre sèche, et ils le béniront et le loueront et chanteront pour lui, pour le nom du Seigneur des esprits. Et pour cela il fut choisi et caché devant lui avant que le monde fût créé et jusqu’à toujours devant lui.",
+    "lisible": "À cette heure, ce fils d’homme fut appelé auprès du Seigneur des esprits et son nom fut prononcé devant la Tête des jours. Avant la création du soleil, des signes et des étoiles du ciel, son nom avait été prononcé devant le Seigneur des esprits. Il sera le bâton sur lequel les justes et les saints s’appuieront pour ne pas tomber. Il est la lumière des nations et sera l’espoir de ceux qui souffrent dans leur cœur. Tous les habitants de la terre ferme tomberont à ses pieds et se prosterneront devant lui. Ils le béniront, le loueront et chanteront pour lui, pour le nom du Seigneur des esprits. C’est pourquoi il fut choisi et tenu caché devant lui depuis avant la création du monde et pour toujours.",
+    "confiance": "moyenne",
+    "raison": "La chronologie est nette. Le changement possible de référent des pronoms dans la louange et la dernière phrase reste apparent.",
+    "mots_difficiles": [
+     {
+      "mot": "ተጸውዐ",
+      "sens_possibles": "fut appelé, convoqué, nommé",
+      "retenu": "fut appelé"
+     },
+     {
+      "mot": "መቅድመ",
+      "sens_possibles": "devant, en présence de, antérieurement à",
+      "retenu": "devant"
+     },
+     {
+      "mot": "ተአምር",
+      "sens_possibles": "signes, prodiges, signes célestes",
+      "retenu": "signes"
+     },
+     {
+      "mot": "ሎቱ ለስመ",
+      "sens_possibles": "pour lui, pour le nom, ou reprise explicative du pronom par le nom",
+      "retenu": "pour lui, pour le nom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-084",
+   "constat": "nuance",
+   "note": "B sépare les deux versions, A les réunit.",
+   "b": {
+    "litterale": "Grec. Voici les paroles [cachées qu’a prononcées] Jésus le vivant et [qu’a écrites Judas appelé] aussi Thomas. Il dit « [Quiconque trouve l’interprétation] de ces paroles ne goûtera certainement pas [la mort]. » [Jésus dit] « Que celui qui cherche ne cesse [de chercher jusqu’à ce qu’il] trouve. Quand il trouvera, [il sera saisi de stupeur] et, stupéfait, régnera [et, ayant régné, se reposera]. » Jésus dit « [Si] ceux qui nous tirent [vous disent “Voici] le royaume au ciel”, les oiseaux du ciel [vous devanceront. S’ils disent] qu’il est sous la terre, les poissons de la mer [entreront avant] vous. Et le royaume [de Dieu est] au-dedans de vous [et au-dehors. Qui se] connaît le trouvera. [Quand vous] vous connaîtrez, [vous saurez que vous êtes fils] du Père vivant. [Si vous ne] vous connaissez pas, vous êtes dans [la pauvreté] et vous êtes la pauvreté. » Copte. Voici les paroles cachées que Jésus le vivant a dites et que Didyme Judas Thomas a écrites. Il dit « Qui trouve l’interprétation de ces paroles ne goûtera pas la mort. » Jésus dit « Que celui qui cherche ne cesse de chercher jusqu’à ce qu’il trouve. Quand il trouvera, il sera troublé et, une fois troublé, s’émerveillera et régnera sur le Tout. » Jésus dit « Si ceux qui vous conduisent vous disent “Voici, le royaume est dans le ciel”, alors les oiseaux du ciel vous devanceront. S’ils vous disent “Il est dans la mer”, alors les poissons vous devanceront. Mais le royaume est au-dedans de vous et en dehors de vous. Quand vous vous connaîtrez, alors on vous connaîtra et vous comprendrez que vous êtes les enfants du Père vivant. Si vous ne vous connaissez pas, alors vous êtes dans une pauvreté et vous êtes la pauvreté. »",
+    "lisible": "En grec, Judas, aussi appelé Thomas, a écrit les paroles secrètes de Jésus vivant. Jésus dit « Qui en découvre le sens ne goûtera pas la mort. Continuez à chercher jusqu’à trouver. Celui qui trouve sera stupéfait, puis il régnera et enfin se reposera. Si ceux qui nous entraînent vous disent que le royaume est au ciel, les oiseaux y seront avant vous. S’ils le placent sous terre, les poissons de la mer y entreront avant vous. Le royaume de Dieu est en vous et au-dehors. Qui se connaît le trouvera. En vous connaissant, vous saurez que vous êtes fils du Père vivant. Sinon vous vivez dans la pauvreté et vous êtes la pauvreté. » En copte, Didyme Judas Thomas a écrit les paroles secrètes de Jésus vivant. Jésus dit « Qui en découvre le sens ne goûtera pas la mort. Que celui qui cherche poursuive jusqu’à trouver. Il sera troublé, puis émerveillé, et régnera sur le Tout. Si vos guides vous disent que le royaume est au ciel, les oiseaux vous y précéderont. S’ils vous disent qu’il est dans la mer, les poissons vous précéderont. Le royaume est en vous et hors de vous. Quand vous vous connaîtrez, vous serez connus et comprendrez que vous êtes les enfants du Père vivant. Sinon vous vivez dans la pauvreté et vous êtes la pauvreté. »",
+    "confiance": "moyenne",
+    "raison": "Des propositions grecques entières dépendent des restitutions. Les lieux, la suite de la recherche et la connaissance de soi diffèrent entre les deux témoins.",
+    "mots_difficiles": [
+     {
+      "mot": "ἕλκοντες ἡμᾶς",
+      "sens_possibles": "ceux qui nous tirent, nous entraînent, nous attirent",
+      "retenu": "ceux qui nous entraînent"
+     },
+     {
+      "mot": "ἐντὸς ὑμῶν",
+      "sens_possibles": "en vous, parmi vous",
+      "retenu": "au-dedans de vous"
+     },
+     {
+      "mot": "ⲡⲧⲏⲣϥ",
+      "sens_possibles": "tout, le Tout, l’univers",
+      "retenu": "le Tout"
+     },
+     {
+      "mot": "ⲥⲉⲛⲁⲥⲟⲩⲱ⳯ⲧⲏⲛⲉ",
+      "sens_possibles": "ils vous connaîtront, on vous connaîtra",
+      "retenu": "on vous connaîtra"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-085",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Grec. Soulève la pierre et là tu me trouveras. Fends le bois et moi, je suis là. Copte. Jésus dit « Moi, je suis la lumière, celle qui est au-dessus d’eux tous. Moi, je suis le Tout. De moi le Tout est sorti et jusqu’à moi le Tout est parvenu. Fendez un bois, moi, je suis là. Levez la pierre et vous me trouverez là. »",
+    "lisible": "Grec. « Soulève la pierre, tu m’y trouveras. Fends le bois, j’y suis. » Copte. Jésus dit « Je suis la lumière au-dessus de tous. Je suis le Tout. Tout est sorti de moi et tout est arrivé jusqu’à moi. Fendez un morceau de bois, j’y suis. Soulevez la pierre, vous m’y trouverez. »",
+    "confiance": "elevee",
+    "raison": "L’ordre des deux gestes est inversé et le copte seul donne ici les déclarations sur la lumière et le Tout.",
+    "mots_difficiles": [
+     {
+      "mot": "ⲡⲧⲏⲣϥ",
+      "sens_possibles": "le Tout, toutes choses, l’univers",
+      "retenu": "le Tout"
+     },
+     {
+      "mot": "ⲡⲱϩ ϣⲁⲣⲟⲉⲓ",
+      "sens_possibles": "est parvenu jusqu’à moi, m’a atteint",
+      "retenu": "est parvenu jusqu’à moi"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-086",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Simon Pierre leur dit « Que Mariham sorte du milieu de nous, car les femmes ne sont pas dignes de la vie. » Jésus dit « Voici, moi, je la conduirai afin de la faire mâle, pour qu’elle aussi devienne un esprit vivant semblable à vous, les mâles. Car toute femme qui se fera mâle entrera dans le royaume des cieux. »",
+    "lisible": "Simon Pierre leur dit « Que Mariham nous quitte, car les femmes ne méritent pas la vie. » Jésus dit « Je la guiderai pour faire d’elle un homme, afin qu’elle devienne elle aussi un esprit vivant comme vous, les hommes. Toute femme qui se fera homme entrera dans le royaume des cieux. »",
+    "confiance": "elevee",
+    "raison": "L’opposition des sexes est répétée. Les formes personnelles distinguent ce que fera Jésus de ce que fera chaque femme.",
+    "mots_difficiles": [
+     {
+      "mot": "ⲥⲱⲕ",
+      "sens_possibles": "tirer, entraîner, guider",
+      "retenu": "conduire"
+     },
+     {
+      "mot": "ϩⲟⲟⲩⲧ",
+      "sens_possibles": "mâle, homme de sexe masculin",
+      "retenu": "mâle"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-087",
+   "constat": "nuance",
+   "note": "Moment de la nuit : début ou fin.",
+   "b": {
+    "litterale": "35. La nuit où pointait le jour du Seigneur, les soldats montant la garde deux par deux à chaque tour, une grande voix se fit dans le ciel. 36. Ils virent les cieux ouverts et deux hommes descendus de là, ayant beaucoup d’éclat, s’approcher du tombeau. 37. Cette pierre jetée contre la porte roula d’elle-même et se retira de côté. Le tombeau s’ouvrit et les deux jeunes gens entrèrent. 38. À cette vue les soldats réveillèrent le centurion et les anciens, car eux aussi étaient là à garder. 39. Comme ils racontaient ce qu’ils avaient vu, de nouveau ils voient trois hommes sortis du tombeau, les deux soutenant l’un, et une croix les suivant. 40. La tête des deux allait jusqu’au ciel et celle de celui qu’ils conduisaient par la main dépassait les cieux. 41. Ils entendaient une voix venant des cieux dire « As-tu proclamé aux endormis ? » 42. Et depuis la croix s’entendait en réponse le mot « Oui ».",
+    "lisible": "À la fin de la nuit, quand se levait le jour du Seigneur, les soldats se relayaient deux par deux. Une voix puissante retentit dans le ciel. Ils virent les cieux s’ouvrir et deux hommes resplendissants en descendre et s’approcher du tombeau. La pierre placée contre l’entrée roula d’elle-même sur le côté. Le tombeau s’ouvrit et les deux jeunes hommes entrèrent. Les soldats réveillèrent le centurion et les anciens, qui étaient là eux aussi pour veiller. Tandis qu’ils racontaient ce qu’ils avaient vu, ils virent trois hommes sortir du tombeau. Deux soutenaient le troisième et une croix les suivait. La tête des deux atteignait le ciel. Celle de l’homme qu’ils tenaient par la main dépassait les cieux. Une voix venue des cieux demanda « As-tu prêché à ceux qui dorment ? » De la croix vint la réponse « Oui. »",
+    "confiance": "elevee",
+    "raison": "Le grec désigne expressément la croix qui suit et la provenance de la réponse. Le contenu de la proclamation reste implicite.",
+    "mots_difficiles": [
+     {
+      "mot": "φωνή",
+      "sens_possibles": "voix, bruit, son",
+      "retenu": "voix"
+     },
+     {
+      "mot": "κοιμωμένοις",
+      "sens_possibles": "ceux qui dorment, les morts",
+      "retenu": "les endormis"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-088",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Quant au baptême, baptisez ainsi. Ayant dit d’abord toutes ces choses, baptisez dans le nom du Père et du Fils et de l’Esprit saint, dans de l’eau vivante.",
+    "lisible": "Pour le baptême, commencez par dire tout ce qui précède. Baptisez ensuite au nom du Père, du Fils et de l’Esprit saint dans de l’eau courante.",
+    "confiance": "elevee",
+    "raison": "L’ordre des gestes est marqué par le participe et la formule cite les trois noms sous un seul substantif.",
+    "mots_difficiles": [
+     {
+      "mot": "ὕδατι ζῶντι",
+      "sens_possibles": "eau vivante, eau vive qui coule",
+      "retenu": "eau courante"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-089",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Je te demande, enfant, de lever les yeux vers le ciel et la terre, de voir tout ce qui est en eux et de savoir que ce n’est pas à partir de choses existantes que Dieu les a faits, et que le genre des humains vient ainsi à l’être.",
+    "lisible": "Mon enfant, regarde le ciel, la terre et tout ce qu’ils contiennent. Comprends que Dieu les a faits sans partir de choses qui existaient déjà. C’est aussi ainsi que l’humanité vient à l’existence.",
+    "confiance": "elevee",
+    "raison": "La négation précède le groupe indiquant la provenance. La comparaison finale porte sur la venue à l’existence.",
+    "mots_difficiles": [
+     {
+      "mot": "οὐκ ἐξ ὄντων",
+      "sens_possibles": "sans partir d’êtres existants, à partir de rien par inférence",
+      "retenu": "sans partir de choses existantes"
+     }
+    ]
+   }
+  },
+  {
+   "id": "L-090",
+   "constat": "accord",
+   "note": "Même sens.",
+   "b": {
+    "litterale": "Car ta main toute-puissante, qui aussi créa le monde à partir d’une matière sans forme, ne manquait pas de moyens pour envoyer contre eux une multitude d’ours ou des lions hardis.",
+    "lisible": "Ta main toute-puissante, qui a créé le monde à partir de matière informe, pouvait aisément lancer contre eux une foule d’ours ou des lions intrépides.",
+    "confiance": "elevee",
+    "raison": "La préposition marque la matière de départ et l’infinitif complète le verbe exprimant le manque de moyens.",
+    "mots_difficiles": []
+   }
+  }
+ ]
+}

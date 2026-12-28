@@ -8,7 +8,7 @@
  *   node _agents/scripts/corpus/corpus.mjs affirmation <F-xx>    contrôle une affirmation remontée à ses origines
  *   node _agents/scripts/corpus/corpus.mjs verifier          contrôle toutes les fiches présentes
  *   node _agents/scripts/corpus/corpus.mjs empreintes        recalcule les SHA-256 des fichiers présents dans data/raw
- *   node _agents/scripts/corpus/corpus.mjs fiches            écrit Corpus_Textes.md et Corpus_Videos.md
+ *   node _agents/scripts/corpus/corpus.mjs fiches            écrit les pages Corpus_Textes, Corpus_Videos, Corpus_Affirmations et Traductions_Passages
  */
 import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -170,6 +170,19 @@ export function verifierTraduction(groupe) {
   return e;
 }
 
+export function verifierControle() {
+  const c = lireJson(resolve(racine, 'data/traductions_controle.json'));
+  const attendus = presents('data/traductions').flatMap(g => lireJson(resolve(racine, 'data/traductions', g + '.json')).passages.map(p => p.id));
+  const e = [];
+  const vus = new Set(c.passages.map(p => p.id));
+  for (const id of attendus) if (!vus.has(id)) e.push(id + ' sans contrôle');
+  for (const p of c.passages) {
+    if (!['accord', 'nuance', 'divergence'].includes(p.constat) || !plein(p.note)) e.push(p.id + ' : contrôle incomplet');
+    if (!plein(p.b?.lisible) || !plein(p.b?.litterale)) e.push(p.id + ' : traduction B manquante');
+  }
+  return e;
+}
+
 const NIVEAUX = ['independant', 'partiel', 'meme_origine', 'repetition', 'origine_inconnue'];
 export function verifierAffirmation(id) {
   const f = lireJson(resolve(racine, 'data/affirmations', id + '.json'));
@@ -276,8 +289,68 @@ function fiches() {
       ...v.passages_douteux.map(d => `| ${lien(v, d.minute)} | ${cellule(d.lu)} | ${cellule(d.probable)} | ${cellule(d.effet)} |`), '');
   }
   writeFileSync(sortie('Corpus_Videos.md'), [...q, ...pied].join('\n'));
-  console.log('Corpus_Textes.md et Corpus_Videos.md écrits.');
+  affirmations(sortie);
+  passages(sortie);
+  console.log('Pages du corpus écrites.');
   return [];
+}
+
+const NOMS_NIVEAU = { independant: '**indépendant**', partiel: 'partiel', meme_origine: 'même origine', repetition: 'répétition', origine_inconnue: 'origine inconnue' };
+const piedAvec = lien => pied.map(l => l === '- [[Corpus_Ecritures_et_Arguments]]' ? `- [[${lien}]]` : l);
+
+function affirmations(sortie) {
+  const l = presents('data/affirmations').map(x => lireJson(resolve(racine, 'data/affirmations', x + '.json')));
+  if (!l.length) return;
+  const p = [...entete('Corpus : affirmations remontées à leur origine', 'corpus, sources, independance'),
+    'Page écrite par `corpus.mjs` à partir de `data/affirmations/` : corriger les données, pas cette page. Définition de « indépendant » : [[Corpus_Ecritures_et_Arguments]], section 4.', '',
+    'Le nombre d\'origines porte sur l\'affirmation telle qu\'elle est écrite. **Il ne dit rien d\'une cause divine.** Un témoignage prouve que quelqu\'un l\'a raconté.', '',
+    '| ID | Affirmation | Origines indépendantes | Sources examinées |', '| :--- | :--- | ---: | ---: |',
+    ...l.map(f => `| ${f.id} | ${cellule(f.affirmation)} | ${f.origines_independantes} | ${f.chaine.length} |`), ''];
+  for (const f of l) {
+    p.push(`## ${f.id} ${cellule(f.affirmation)}`, '', f.resume, '', `- **Établi :** ${f.etabli}`, `- **Pas établi :** ${f.non_etabli}`,
+      `- **Entrées du dossier :** ${(f.entrees ?? []).join(', ') || 'aucune'}. **Vidéos :** ${(f.videos ?? []).join(', ') || 'aucune'}`, '',
+      '| Source | Date | Tire l\'affirmation de | Niveau | Camp | Ce qu\'elle dit | Réf. |', '| :--- | :--- | :--- | :--- | :--- | :--- | :--- |',
+      ...f.chaine.map(c => `| ${cellule(c.source)} | ${cellule(c.date)} | ${cellule(c.tire_de)} | ${NOMS_NIVEAU[c.niveau]} | ${c.camp} | ${cellule(c.dit)} | ${c.sources.join(', ')} |`), '',
+      '| Explication | Appui | Limite |', '| :--- | :--- | :--- |',
+      ...f.explications.map(x => `| ${cellule(x.explication)} | ${cellule(x.appui)} | ${cellule(x.limite)} |`), '');
+  }
+  writeFileSync(sortie('Corpus_Affirmations.md'), [...p, ...piedAvec('Corpus_Ecritures_et_Arguments')].join('\n'));
+}
+
+const TITRES = { hebreu: 'Hébreu', grec: 'Grec du Nouveau Testament', arabe: 'Arabe du Coran', sanskrit: 'Sanskrit', avestique: 'Avestique', pali: 'Pali et gandhari', sumerien: 'Sumérien', henoch: 'Hénoch, apocryphes et livres grecs' };
+const TYPES = { manuscrit: 'manuscrit', temoin_complet: 'plus ancien témoin complet', edition: 'édition savante' };
+const CONFIANCE = { elevee: 'élevée', moyenne: 'moyenne', faible: 'faible' };
+
+function passages(sortie) {
+  const noms = Object.keys(GROUPES).filter(g => presents('data/traductions').includes(g));
+  if (!noms.length) return;
+  const controle = lireJson(resolve(racine, 'data/traductions_controle.json'));
+  const c = new Map(controle.passages.map(x => [x.id, x]));
+  const groupes = noms.map(g => [g, lireJson(resolve(racine, 'data/traductions', g + '.json')).passages]);
+  const tous = groupes.flatMap(([, l]) => l);
+  const p = [...entete('Traductions : les 90 passages', 'corpus, traduction, manuscrits'),
+    'Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traductions_controle.json` : corriger les données, pas cette page. Règles et limites : [[Traductions_Anciennes]]. L\'analyse de chaque mot est dans les données.', '',
+    '**A** : Claude Opus 5.6, qui a cherché le témoin et analysé les mots. **B** : Codex, qui a reçu le texte nu, sans référence. Entre crochets : lettres perdues, restituées par un éditeur.', '',
+    '| ID | Passage | Témoin traduit | Date | A et B | Confiance |', '| :--- | :--- | :--- | :--- | :--- | :--- |',
+    ...tous.map(x => `| ${x.id} | ${cellule(x.reference)} | ${cellule(x.temoin.nom)} | ${cellule(x.temoin.date)} | ${c.get(x.id).constat} | ${CONFIANCE[x.confiance]} |`), ''];
+  for (const [g, l] of groupes) {
+    p.push(`## ${TITRES[g]}`, '');
+    for (const x of l) {
+      const k = c.get(x.id);
+      p.push(`### ${x.id} ${cellule(x.reference)}`, '',
+        `- **Témoin :** ${cellule(x.temoin.nom)} (${TYPES[x.temoin.type]}), ${cellule(x.temoin.date)}. Date connue par : ${cellule(x.temoin.methode_date)}. [Page ouverte](${x.temoin.acces.match(/https?:\/\/[^\s)]+/)?.[0] ?? '#'})`,
+        `- **Lu :** ${cellule(x.temoin.lu)} **Restitué :** ${cellule(x.temoin.restitue)}`,
+        `- **Texte :** ${cellule(x.texte)}`, `- **Translittération :** ${cellule(x.translitteration)}`,
+        `- **Mot à mot (A) :** ${cellule(x.litterale)}`, `- **Traduction A :** ${cellule(x.lisible)}`, `- **Traduction B :** ${cellule(k.b.lisible)}`,
+        `- **A et B, ${k.constat} :** ${cellule(k.note)}`,
+        ...(x.choix?.length ? [`- **Mots ouverts :** ${x.choix.map(m => `*${cellule(m.mot)}* : ${cellule(m.sens_possibles)}. Retenu : ${cellule(m.retenu)}`).join(' ; ')}`] : []),
+        ...(x.variantes?.length ? [`- **Autres témoins :** ${x.variantes.map(v => `${cellule(v.temoin)} : ${cellule(v.lecture)} (${cellule(v.effet)})`).join(' ; ')}`] : []),
+        `- **Traduction publiée, ${x.comparaison.constat} :** ${cellule(x.comparaison.traduction)}. ${cellule(x.comparaison.note)}`,
+        `- **Confiance ${CONFIANCE[x.confiance]} :** ${cellule(x.raison_confiance)}`,
+        `- **Effet sur le dossier${x.entrees?.length ? ' (' + x.entrees.join(', ') + ')' : ''} :** ${cellule(x.effet)}`, `- **Sources :** ${x.sources.join(', ')}`, '');
+    }
+  }
+  writeFileSync(sortie('Traductions_Passages.md'), [...p, ...piedAvec('Traductions_Anciennes')].join('\n'));
 }
 
 function empreintes() {
@@ -307,7 +380,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   else if (cmd === 'verifier') {
     erreurs = [...lister('texte').flatMap(x => verifierTexte(x).map(m => x + ' ' + m)),
       ...lister('video').flatMap(x => verifierVideo(x).map(m => x + ' ' + m)), ...verifierTri(),
-      ...presents('data/traductions').flatMap(x => verifierTraduction(x).map(m => x + ' : ' + m)),
+      ...presents('data/traductions').flatMap(x => verifierTraduction(x).map(m => x + ' : ' + m)), ...verifierControle(),
       ...presents('data/affirmations').flatMap(x => verifierAffirmation(x).map(m => x + ' ' + m))];
     console.log(`${lister('texte').length} textes, ${lister('video').length} vidéos`);
   } else { console.error('commande inconnue'); process.exit(1); }
