@@ -1,0 +1,63 @@
+{
+ "id": "C-03",
+ "titre": "La Sainte Bible, Louis Segond 1910",
+ "tradition": "christianisme (protestant)",
+ "role": "traduction",
+ "langue": "français",
+ "edition": "Traduction de Louis Segond, révision de 1910 ; texte numérique eBible.org fraLSG, archive USFM du 2026-12-25, tirée d’un fichier préparé en 2011-2012",
+ "adresse": "https://ebible.org/Scriptures/fraLSG_usfm.zip",
+ "licence": {
+  "nom": "Domaine public",
+  "url": "https://ebible.org/fraLSG/copyright.htm",
+  "publiable": "oui",
+  "controle": "2026-12-28, page lue : « Cette Bible est dans le domaine public. Il n’est pas protégé par copyright. »"
+ },
+ "statut": "complet",
+ "fichiers": 69,
+ "comptes": [
+  {
+   "unite": "livres",
+   "attendu": 66,
+   "trouve": 66,
+   "explication": null
+  },
+  {
+   "unite": "chapitres",
+   "attendu": 1189,
+   "trouve": 1189,
+   "explication": null
+  },
+  {
+   "unite": "versets",
+   "attendu": null,
+   "trouve": 31170,
+   "explication": "Ancien Testament 23 211, Nouveau Testament 7 959. Aucun verset vide. Longueur comparée à l’hébreu et au grec sur les 1 119 chapitres qui ont le même nombre de versets : aucun chapitre tronqué. Hors Torah, 1 verset de moins que C-01 : deux versets hébreux réunis dans 1 Chroniques 12 et dans Job 34, et un verset en plus, Néhémie 7.68 (chevaux et mulets), que le codex de Leningrad n’a pas."
+  },
+  {
+   "unite": "Torah : versets",
+   "attendu": 5853,
+   "trouve": 5852,
+   "explication": "Genèse 1533, Exode 1213, Lévitique 859, Nombres 1288, Deutéronome 959. Référence : C-01. Le seul verset d’écart est Nombres 25.19 (« Après cette plaie »), placé ici au début de 26.1. Les autres chapitres différents (hébreu/français) se compensent, car la coupure entre deux chapitres est décalée : Genèse 31-32 (54+33 / 55+32), Exode 21-22 (37+30 / 36+31), Nombres 16-17 (35+28 / 50+13), Deutéronome 12-13 (31+19 / 32+18), 22-23 (29+26 / 30+25), 28-29 (69+28 / 68+29). Rien ne manque."
+  }
+ ],
+ "date_composition": {
+  "historiens": "Traduction moderne : Ancien Testament paru en 1874, Bible complète à Oxford en 1880, révision en 1910. Pour les textes traduits, voir C-01 et C-02.",
+  "tradition": "Sans objet pour une traduction moderne. Pour les textes traduits, voir C-01 et C-02.",
+  "sources": [
+   "S-401",
+   "S-402"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Sans objet : traduction imprimée, première parution en 1874 (Ancien Testament) et 1880 (Bible complète). Le Nouveau Testament suit l’édition grecque de Tischendorf. Pour les manuscrits, voir C-01 et C-02.",
+  "sources": [
+   "S-401"
+  ]
+ },
+ "dependances": "Traduction de C-01 et de C-02 : jamais un témoin de plus. La Torah n’est pas comptée une seconde fois ici. Le Nouveau Testament cite l’Ancien, souvent d’après la Septante, et Matthieu et Luc partagent de la matière avec Marc : ces liens passent dans la traduction.",
+ "manques": "Les introductions, les intertitres et les renvois du fichier ne sont pas de Segond ; leur licence propre n’est pas indiquée à part, et ils ne sont pas comptés. Défauts du fichier : espaces en trop après certaines apostrophes, et un verset de plus à la fin de Marc 9 et de Marc 10. La page d’eBible place la première édition en 1910, ce qui contredit le Dictionnaire historique de la Suisse (1880). Le texte n’a pas été comparé à un exemplaire imprimé de 1910.",
+ "autres_sources": [
+  "S-397",
+  "S-037"
+ ]
+}

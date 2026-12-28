@@ -1,0 +1,151 @@
+{
+ "id": "C-14",
+ "titre": "Véda (les quatre recueils d’hymnes et de formules, ou samhitas)",
+ "tradition": "hindouisme",
+ "role": "mixte",
+ "langue": "sanskrit védique (original), français (Rig-Véda seulement)",
+ "edition": "Rig-Véda : Aufrecht, Bonn 1877, saisie Van Nooten et Holland, GRETIL, version du 3 octobre 2019. Atharva-Véda, école Shaunaka : Orlandi 1991, comparé à Roth et Whitney 1856, GRETIL, révision d’août 2009. Sama-Véda, école Kauthuma : saisie A. Pandey 1998, GRETIL 2020. Yajur-Véda noir, école Maitrayani : Schroeder 1881-1886, GRETIL 2016. Yajur-Véda blanc (Vajasaneyi Madhyandina, 40 pages) et Yajur-Véda noir (Taittiriya, sans accents, 44 pages) : Wikisource sanskrit, numéro de révision dans chaque fichier. Français : A. Langlois, « Rig Véda ou Livre des hymnes », édition de 1870 (première parution au milieu du XIXe siècle, 1851 selon Wikisource), Wikisource, texte validé.",
+ "adresse": "https://gretil.sub.uni-goettingen.de/gretil.html",
+ "licence": {
+  "nom": "plusieurs : CC BY-NC-SA 4.0 (Rig-Véda GRETIL), CC BY-SA 4.0 (pages Wikisource), conditions propres (Sama, Atharva, Maitrayani)",
+  "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_Rgveda-edAufrecht.txt",
+  "publiable": "non",
+  "controle": "2026-12-28, CLAUDE, « non » vaut pour l’ensemble, à cause de trois fichiers. Rig-Véda : l’en-tête dit CC BY-NC-SA 4.0, donc publiable sans but commercial. Sama-Véda : même licence, mais l’en-tête garde la note de 1998 qui exige l’accord écrit du saisisseur pour toute publication. Maitrayani : usage savant libre avec citation, usage commercial interdit (conditions TITUS). Atharva-Véda : « conditions du fichier source », sans licence écrite. Vajasaneyi et Taittiriya : CC BY-SA 4.0 (pied de page Wikisource). Langlois, mort en 1854 : domaine public, page Wikisource sous CC BY-SA 4.0, publiable."
+ },
+ "statut": "complet",
+ "fichiers": 162,
+ "comptes": [
+  {
+   "unite": "Rig-Véda, livres",
+   "attendu": 10,
+   "trouve": 10,
+   "explication": null
+  },
+  {
+   "unite": "Rig-Véda, hymnes",
+   "attendu": 1028,
+   "trouve": 1028,
+   "explication": "par livre : 191, 43, 62, 58, 87, 75, 104, 103, 114, 191. Les 1 028 comprennent les 11 hymnes Valakhilya : 1 017 + 11"
+  },
+  {
+   "unite": "Rig-Véda, hymnes Valakhilya (8, 49 à 59)",
+   "attendu": 11,
+   "trouve": 11,
+   "explication": "placés dans le livre 8 par cette édition"
+  },
+  {
+   "unite": "Rig-Véda, versets",
+   "attendu": 10552,
+   "trouve": 10552,
+   "explication": null
+  },
+  {
+   "unite": "Atharva-Véda (Shaunaka), livres",
+   "attendu": 20,
+   "trouve": 20,
+   "explication": null
+  },
+  {
+   "unite": "Atharva-Véda (Shaunaka), hymnes",
+   "attendu": 730,
+   "trouve": 731,
+   "explication": "le portail indien annonce 730. Le fichier suit la numérotation de Roth et Whitney et indique une autre numérotation entre crochets : les éditions ne coupent pas les hymnes de la même façon. L’hymne en plus n’a pas été identifié"
+  },
+  {
+   "unite": "Atharva-Véda (Shaunaka), versets",
+   "attendu": 5987,
+   "trouve": 5839,
+   "explication": "148 de moins que le portail indien. Aucun hymne n’est absent ni vide. Cause probable : découpage différent des passages en prose. Non expliqué en détail"
+  },
+  {
+   "unite": "Sama-Véda (Kauthuma), versets",
+   "attendu": 1875,
+   "trouve": 1875,
+   "explication": "quatre numéros sont mal imprimés dans le fichier (1133, 1179, 1211, 1592), le texte y est"
+  },
+  {
+   "unite": "Yajur-Véda blanc (Vajasaneyi), chapitres",
+   "attendu": 40,
+   "trouve": 40,
+   "explication": null
+  },
+  {
+   "unite": "Yajur-Véda blanc (Vajasaneyi), sections",
+   "attendu": 1975,
+   "trouve": 1975,
+   "explication": null
+  },
+  {
+   "unite": "Yajur-Véda noir (Taittiriya), livres",
+   "attendu": 7,
+   "trouve": 7,
+   "explication": null
+  },
+  {
+   "unite": "Yajur-Véda noir (Taittiriya), chapitres",
+   "attendu": 44,
+   "trouve": 44,
+   "explication": null
+  },
+  {
+   "unite": "Yajur-Véda noir (Taittiriya), sections",
+   "attendu": 651,
+   "trouve": 651,
+   "explication": null
+  },
+  {
+   "unite": "Yajur-Véda noir (Maitrayani), livres",
+   "attendu": 4,
+   "trouve": 4,
+   "explication": null
+  },
+  {
+   "unite": "Yajur-Véda noir (Maitrayani), chapitres",
+   "attendu": 54,
+   "trouve": 54,
+   "explication": null
+  },
+  {
+   "unite": "Traduction Langlois, lectures (8 sections de 8)",
+   "attendu": 64,
+   "trouve": 64,
+   "explication": null
+  },
+  {
+   "unite": "Traduction Langlois, hymnes",
+   "attendu": 1017,
+   "trouve": 1017,
+   "explication": "Langlois saute les 11 hymnes Valakhilya : après le chant à Soma (8, 48) vient le chant à Agni (8, 60). Il numérote par section, lecture et hymne, pas par livre et hymne"
+  }
+ ],
+ "date_composition": {
+  "historiens": "Rig-Véda : fin du IIe millénaire avant notre ère (université de Cologne), environ 1200 (encyclopédie IEP), plus de 3 500 ans pour l’UNESCO. Le désaccord est ancien : le portail indien cite des estimations de 1200 (Max Müller) à 4500 avant notre ère (Jacobi), et plus haut encore. Le texte a été composé sur plusieurs siècles, sans date écrite dedans. Le Rig-Véda est tenu pour le plus ancien des quatre.",
+  "tradition": "Sans date : le Véda est tenu pour éternel et sans auteur humain (apaurusheya). Les sages l’ont « vu » ou entendu, ils ne l’ont pas écrit.",
+  "sources": [
+   "S-449",
+   "S-450",
+   "S-451",
+   "S-453",
+   "S-452",
+   "S-458"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Les manuscrits sont très tardifs, car le texte a d’abord été transmis par cœur. Les deux plus anciens manuscrits d’un Véda connus de Witzel en 2018 sont ceux du Yajur-Véda blanc (Vajasaneyi, chapitres 1 à 20), vers 1150 de notre ère : l’un de la vallée de Katmandou, l’autre retrouvé au Tibet occidental. Ils sont datés par l’écriture, sans date écrite. Pour le Rig-Véda : un manuscrit partiel daté de 1361 (Bénarès), puis 1464 pour le plus ancien daté de la collection de Pune (UNESCO). Le projet népalo-allemand parle d’un manuscrit védique du XIe siècle ; Witzel classe les textes de 1040 à 1064 parmi les textes annexes, pas parmi les Védas. Écart avec la composition : plus de deux mille ans.",
+  "sources": [
+   "S-459",
+   "S-452",
+   "S-460"
+  ]
+ },
+ "dependances": "Les quatre recueils ne sont pas quatre témoins séparés. Le Sama-Véda reprend surtout le Rig-Véda : selon le portail indien, 1 771 de ses 1 875 versets en viennent. Environ 1 200 versets de l’Atharva-Véda en viennent aussi. Les trois Yajur-Véda gardés ici sont des versions voisines d’un même fonds. Le chapitre 40 du Vajasaneyi est l’Isha Upanishad, comptée aussi dans C-15. La traduction de Langlois n’est pas un témoin de plus. L’âge et la bonne conservation du texte ne prouvent pas ce qu’il affirme.",
+ "manques": "Traduction française libre : seulement le Rig-Véda, et sans les 11 hymnes Valakhilya. Les autres Védas n’ont ici aucune traduction. Texte de Langlois : ancien, libre et littéraire, à ne pas citer comme une traduction savante. GRETIL ne donne ni le Vajasaneyi ni le Taittiriya (« restricted download » chez TITUS) : pris sur Wikisource sanskrit, dont l’édition de départ n’est pas indiquée. Pas gardés : Atharva-Véda Paippalada et hymnes annexes (Khila), présents sur GRETIL ; Kathaka, Kapishthala et Kanva, absents.",
+ "autres_sources": [
+  "S-454",
+  "S-455",
+  "S-456",
+  "S-457",
+  "S-461",
+  "S-462"
+ ]
+}

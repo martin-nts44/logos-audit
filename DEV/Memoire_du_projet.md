@@ -16,8 +16,11 @@ Ce fichier est la mémoire de travail de l'IA qui a mené le projet (Claude Opus
 | T-07 | Tests déjà tentés, plan d'action | écrit, jamais relu par un autre modèle |
 | T-08 | « Preuve » de la Trinité | clos, contrôlé dans Isabelle et relu par Codex |
 | T-09 | 225 arguments pour et contre | jugés deux fois ; les textes n'ont pas été relus par un humain |
+| T-10 | Textes sacrés et arguments en ligne | textes et 10 premières vidéos faits ; **arrêté, attend l'accord du responsable** |
 
-**Prochaine étape conseillée :** le test du miroir, voir [Pistes ouvertes](Pistes_ouvertes.md).
+**T-10, ce qui reste après accord :** 20 vidéos au plus avec la règle déjà écrite (d'abord judaïsme, hindouisme, bouddhisme, puis des voix critiques : on en est à 8 voix croyantes contre 1), les sources en ligne, le lot A10 avec les 10 arguments nouveaux, puis le jugement à l'aveugle par deux fournisseurs. Règles, état et écarts : [Corpus](../01_Epistemologie_et_Limites/Corpus_Ecritures_et_Arguments.md). Ce travail est dans la branche locale `t-10-corpus`, pas encore envoyée.
+
+**Autre étape conseillée :** le test du miroir, voir [Pistes ouvertes](Pistes_ouvertes.md).
 
 ## Décisions, et pourquoi
 
@@ -37,6 +40,10 @@ Ce fichier est la mémoire de travail de l'IA qui a mené le projet (Claude Opus
 - **La cible décide du verdict.** Une objection contre une lecture littérale « tient » facilement. Toujours lire la ligne « Vise ».
 - **Les juges trouvent des erreurs de fait que les auteurs ont manquées.** Leur demander un champ « alerte » a permis de corriger une dizaine d'entrées. Vérifier chaque alerte : l'une d'elles, sur les âges de la Genèse, a demandé de refaire le calcul.
 - **Ne jamais réécrire `aveugle.json`.** C'est le texte que les juges ont vraiment lu.
+- **Des sous-titres « humains » peuvent être automatiques.** Sur YouTube, ceux de V-06 sont la transcription automatique mot pour mot. Comparer les deux pistes. Les sous-titres ne disent pas non plus qui parle : dans un débat, l'attribution est déduite du contenu.
+- **Les rouleaux bibliques de Qumrân sont complétés par les éditeurs.** 56 % des lettres du jeu de données sont restituées, souvent d'après le texte hébreu courant. Les retirer avant toute comparaison, sinon on compare le texte à lui-même.
+- **Le Coran « Hamidullah » en ligne n'est pas celui de 1959**, mais très probablement la révision de Médine, qui change des mots. Vérifier l'arabe avant d'appuyer un argument sur un mot. Dans les fichiers `.txt` de Tanzil, la basmala est collée au verset 1 : utiliser le XML.
+- **La Bible du Rabbinat de Sefaria n'est pas mot pour mot l'imprimé de 1899.** Contrôler sur les images avant de citer.
 
 ## Faiblesses connues
 
@@ -44,7 +51,8 @@ Ce fichier est la mémoire de travail de l'IA qui a mené le projet (Claude Opus
 - Pour 75 entrées, les deux juges sont des Claude : Codex avait atteint sa limite d'utilisation. C'est un écart à la règle fixée au départ, décidé par le responsable du projet. Deux Claude s'accordent à 96 %, Claude et Codex à 83 % : ce second avis est peu indépendant.
 - Après les jugements, 12 textes ont été corrigés sans repasser devant les juges. La liste est dans le [bilan](../01_Epistemologie_et_Limites/Dossier_Dieu/Dossier_Dieu_Bilan.md).
 - Plusieurs noms et dates du champ « qui le défend » viennent de la mémoire des modèles.
-- Le christianisme occupe presque toute la place. L'islam n'apparaît que par un exemple, les autres religions presque pas.
+- Le christianisme occupe presque toute la place dans les arguments. Les textes de sept traditions sont réunis (T-10), mais les 10 premières vidéos sont catholiques pour la plupart, une seule est musulmane, aucune n'est juive, hindoue ou bouddhiste.
+- Le tri de T-10 a été fait par deux lecteurs Claude. Ils s'accordent à 85 % (kappa 0,61), et ce chiffre surestime sans doute l'accord entre deux modèles différents.
 - L'auteur de la preuve de la Trinité n'a pas été contacté.
 
 ## Comment les agents ont travaillé
@@ -59,6 +67,9 @@ Les règles complètes sont dans le [protocole](../_agents/PROTOCOL.md). Dans le
 
 ## Détails techniques utiles
 
+- **Corpus (T-10).** `data/raw/` (340 Mo) n'est pas dans Git. Pour le refaire : `node _agents/scripts/corpus/bible.mjs telecharger`, puis `coran_qumran.mjs`, `anciens.mjs`, `inde.mjs`, et `sous_titres.mjs` pour les vidéos (il faut `uv`, qui lance l'outil libre yt-dlp). `corpus.mjs empreintes` dit si un fichier a changé, `corpus.mjs verifier` contrôle les fiches, `corpus.mjs fiches` réécrit les deux pages.
+- `data/videos/` garde l'avis du premier lecteur, `data/tri.json` l'avis du second, la décision et le regroupement des doublons. C'est `tri.json` qui fait foi.
+- Firecrawl et Composio sont facturés : non utilisés, à la demande du responsable.
 - Le dépôt est un coffre [Obsidian](https://obsidian.md). Les liens `[[Nom]]` y sont cliquables, pas sur GitHub ; les pages de `GRAND_PUBLIC/` et `DEV/` utilisent des liens ordinaires.
 - Les fiches de `Dossier_Dieu/`, la page des arguments et les tableaux de résultats sont **écrits par script**. Modifier les données, pas les pages.
 - Deux relectures anciennes citent des numéros de commit d'avant la publication. L'historique a été réécrit une fois, avant la première mise en ligne, pour retirer une adresse e-mail privée. Correspondance :

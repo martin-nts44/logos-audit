@@ -6,8 +6,9 @@
  *   node _agents/scripts/corpus/corpus.mjs video <V-xx>      contrôle une fiche de vidéo
  *   node _agents/scripts/corpus/corpus.mjs verifier          contrôle toutes les fiches présentes
  *   node _agents/scripts/corpus/corpus.mjs empreintes        recalcule les SHA-256 des fichiers présents dans data/raw
+ *   node _agents/scripts/corpus/corpus.mjs fiches            écrit Corpus_Textes.md et Corpus_Videos.md
  */
-import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { brut, lireJson, manifeste, racine, sha256 } from './commun.mjs';
@@ -16,6 +17,9 @@ const dossiers = { texte: 'data/inventaire', video: 'data/videos' };
 const fiche = (genre, id) => resolve(racine, dossiers[genre], id + '.json');
 export const lister = genre => existsSync(resolve(racine, dossiers[genre]))
   ? readdirSync(resolve(racine, dossiers[genre])).filter(f => /^[CV]-\d{2}\.json$/.test(f)).map(f => f.slice(0, 4)).sort() : [];
+/** Statut de chaque source du registre commun. */
+const registre = new Map([...readFileSync(resolve(racine, '04_Sources_et_References.md'), 'utf8')
+  .matchAll(/^\| (S-\d{3}) \|(?:[^|\n]*\|){2} (\w+) \|/gm)].map(m => [m[1], m[2]]));
 const entrees = new Set(lireJson(resolve(racine, '_agents/scripts/dossier/arguments.json')).map(e => e.id));
 
 const plein = s => typeof s === 'string' && s.trim().length > 0;
@@ -41,7 +45,7 @@ function sources(f, erreurs) {
   const citer = (liste, ou) => {
     for (const c of liste ?? []) {
       citees.add(c);
-      if (!cles.has(c) && !/^S-\d{3}$/.test(c)) erreurs.push(`${ou} cite ${c}, absente des sources de la fiche`);
+      if (!cles.has(c) && !registre.has(c)) erreurs.push(`${ou} cite ${c}, absente de la fiche et du registre`);
     }
   };
   return { citer, finir: () => { for (const c of cles) if (!citees.has(c)) erreurs.push(c + ' jamais citée'); } };
@@ -115,7 +119,7 @@ export function verifierVideo(id) {
     if (!['exact', 'imprecis', 'faux', 'non_verifiable'].includes(c.constat)) e.push(ou + ' : constat invalide');
     if (c.constat !== 'non_verifiable' && !c.sources?.length) e.push(ou + ' : sans source');
     citer(c.sources, ou);
-    if (c.constat === 'faux' && !(c.sources ?? []).some(s => /^S-\d{3}$/.test(s) || f.sources?.some(x => x.cle === s && x.statut === 'verifie'))) e.push(ou + ' : « faux » exige une source ouverte');
+    if (c.constat === 'faux' && !(c.sources ?? []).some(s => registre.get(s) === 'verifie' || f.sources?.some(x => x.cle === s && x.statut === 'verifie'))) e.push(ou + ' : « faux » exige une source ouverte');
   }
   finir();
   if (!Array.isArray(f.passages_douteux)) e.push('passages_douteux : liste requise, même vide');
@@ -124,6 +128,92 @@ export function verifierVideo(id) {
     if (!plein(p.lu) || !plein(p.probable) || !plein(p.effet)) e.push('passage douteux incomplet');
   }
   return e;
+}
+
+const STATUTS = ['present', 'meilleure_version', 'nouveau', 'doute'];
+const tri = () => lireJson(resolve(racine, 'data/tri.json'));
+
+/** data/tri.json : avis des deux lecteurs, décision, et regroupement des doublons entre vidéos. */
+export function verifierTri() {
+  const { groupes, arguments: liste } = tri();
+  const e = [];
+  const proposes = new Map(lister('video').flatMap(v => lireJson(fiche('video', v)).arguments ?? []).map(a => [a.id, a.rapprochement.statut]));
+  const vus = new Map(liste.map(a => [a.id, a]));
+  for (const id of proposes.keys()) if (!vus.has(id)) e.push(id + ' absent du tri');
+  for (const a of liste) {
+    if (!proposes.has(a.id)) e.push(a.id + ' : argument inconnu');
+    else if (proposes.get(a.id) !== a.lecteur_1) e.push(a.id + ' : avis du lecteur 1 modifié');
+    if ([a.lecteur_1, a.lecteur_2, a.final].some(s => !STATUTS.includes(s))) e.push(a.id + ' : statut invalide');
+    if (a.lecteur_1 === a.lecteur_2 ? a.final !== a.lecteur_1 : !plein(a.arbitrage)) e.push(a.id + ' : décision sans raison');
+    for (const x of a.entrees) if (!entrees.has(x)) e.push(`${a.id} : entrée inconnue ${x}`);
+    if (['nouveau', 'meilleure_version'].includes(a.final) && !a.groupe) e.push(a.id + ' : sans groupe');
+  }
+  for (const g of groupes) {
+    for (const m of g.membres) if (vus.get(m)?.final !== g.statut || vus.get(m)?.groupe !== g.id) e.push(`${g.id} : membre incohérent ${m}`);
+    if (g.points.length !== 4 || g.points.some(p => p !== 0 && p !== 1)) e.push(g.id + ' : quatre points attendus');
+  }
+  return e;
+}
+
+const NOM = { present: 'déjà présent', meilleure_version: 'meilleure version', nouveau: '**nouveau**', doute: 'doute' };
+const PUBLIER = { oui: 'oui', non_commercial: 'sans but commercial', non: 'non' };
+const cellule = s => String(s ?? '').replace(/\s+/g, ' ').replaceAll('|', '/').trim();
+const nombre = n => String(n).replace(/\B(?=(\d{3})+$)/g, ' ');
+const entete = (titre, tags) => ['---', `titre: "${titre}"`, 'domaine: "epistemologie"', 'statut_epistemique: "methodologie"', 'auteur_initial: "claude"',
+  'verifie_par: "aucun"', 'confiance: "moyenne"', `derniere_maj: "${JOUR}"`, `tags: [${tags}]`, '---', '', '# ' + titre, ''];
+const pied = ['## Liens du coffre', '- [[00_INDEX]]', '- [[Corpus_Ecritures_et_Arguments]]', '- [[04_Sources_et_References]]', ''];
+// À changer à la main quand les données changent : les pages restent identiques d'un jour à l'autre.
+const JOUR = '2026-12-28';
+
+function fiches() {
+  const sortie = nom => resolve(racine, '01_Epistemologie_et_Limites', nom);
+  const textes = lister('texte').map(x => lireJson(fiche('texte', x)));
+  const p = [...entete('Corpus : inventaire des textes', 'corpus, textes, inventaire'),
+    'Page écrite par `corpus.mjs` à partir de `data/inventaire/` : corriger les données, pas cette page. Règles et limites : [[Corpus_Ecritures_et_Arguments]].', '',
+    '| ID | Texte | Langue | État | Publiable |', '| :--- | :--- | :--- | :--- | :--- |',
+    ...textes.map(t => `| ${t.id} | ${cellule(t.titre)} | ${cellule(t.langue)} | ${t.statut} | ${PUBLIER[t.licence.publiable]} |`), ''];
+  for (const t of textes) {
+    const dates = manifeste(t.id).map(l => l.date.slice(0, 10)).sort();
+    p.push(`## ${t.id} ${t.titre}`, '', `- **Édition :** ${t.edition}`, `- **Adresse :** ${t.adresse}`,
+      `- **Téléchargé :** ${dates[0]}${dates.at(-1) !== dates[0] ? ' au ' + dates.at(-1) : ''}, ${nombre(t.fichiers)} fichier(s), empreintes dans \`data/manifestes/${t.id}.json\``,
+      `- **Licence :** ${t.licence.nom} (${t.licence.url}). ${t.licence.controle}`,
+      `- **Composition, selon les historiens :** ${t.date_composition.historiens}`, `- **Composition, selon la tradition :** ${t.date_composition.tradition}`,
+      `- **Plus ancien manuscrit :** ${t.plus_ancien_manuscrit.texte}`, `- **Liens avec d'autres textes :** ${t.dependances}`, `- **Manques et doutes :** ${t.manques}`,
+      `- **Sources :** ${[...new Set([...t.date_composition.sources, ...t.plus_ancien_manuscrit.sources, ...(t.autres_sources ?? [])])].join(', ')}`, '',
+      '| Compte | Attendu | Trouvé | Remarque |', '| :--- | ---: | ---: | :--- |',
+      ...t.comptes.map(c => `| ${cellule(c.unite)} | ${c.attendu == null ? '' : nombre(c.attendu)} | ${nombre(c.trouve)} | ${cellule(c.explication)} |`), '');
+  }
+  writeFileSync(sortie('Corpus_Textes.md'), [...p, ...pied].join('\n'));
+
+  const { groupes, arguments: liste } = tri();
+  const final = new Map(liste.map(a => [a.id, a]));
+  const videos = lister('video').map(x => lireJson(fiche('video', x)));
+  const lien = (v, m) => `[${m}](${v.url}&t=${enSecondes(m)}s)`;
+  const q = [...entete('Corpus : vidéos et arguments relevés', 'corpus, videos, arguments'),
+    'Page écrite par `corpus.mjs` à partir de `data/videos/` et `data/tri.json` : corriger les données, pas cette page. Règles et limites : [[Corpus_Ecritures_et_Arguments]]. Le résumé de chaque argument est dans les données.', '',
+    'Le classement dit si un argument est déjà dans le dossier. **Il ne dit rien de sa vérité.**', '',
+    '| ID | Chaîne | Position défendue | Arguments | Nouveaux | Meilleures versions | Doutes |', '| :--- | :--- | :--- | ---: | ---: | ---: | ---: |',
+    ...videos.map(v => { const n = s => v.arguments.filter(a => final.get(a.id).final === s).length;
+      return `| ${v.id} | [${cellule(v.chaine)}](${v.url}) | ${v.categorie} | ${v.arguments.length} | ${n('nouveau')} | ${n('meilleure_version')} | ${n('doute')} |`; }), '',
+    '## Arguments nouveaux et meilleures versions', '',
+    'Un même argument vu dans plusieurs vidéos compte une fois. Points : absent ou mieux formulé, cible précise, fait contrôlable, source retrouvable.', '',
+    '| Réf. | Camp | Argument | Où | Entrées proches | Points | À examiner |', '| :--- | :--- | :--- | :--- | :--- | ---: | :--- |',
+    ...groupes.map(g => `| ${g.id} | ${g.sens} | ${cellule(g.titre)} | ${g.membres.join(', ')} | ${g.entrees.join(', ')} | ${g.points.reduce((a, b) => a + b)}/4 | ${cellule(g.faiblesse)} |`), ''];
+  for (const v of videos) {
+    q.push(`## ${v.id} ${cellule(v.titre_reel)}`, '',
+      `- **Chaîne :** ${v.chaine}, ${v.date_publication}, ${Math.round(v.duree_s / 60)} min, ${nombre(v.vues)} vues le jour du relevé`,
+      `- **Position :** ${v.categorie}. **Tradition :** ${v.tradition}`, `- **Orateurs :** ${v.intervenants.map(i => `${i.nom} (${i.role})`).join(' ; ')}`,
+      `- **Sous-titres :** ${v.sous_titres.type}, lecture ${v.sous_titres.lecture}`, `- **Résumé :** ${v.resume}`, `- **Limites :** ${v.limites}`, '',
+      '| Réf. | Minute | Qui | Argument | Sens | Classement | Entrées |', '| :--- | :--- | :--- | :--- | :--- | :--- | :--- |',
+      ...v.arguments.map(a => `| ${a.id.slice(5)} | ${lien(v, a.minute)} | ${cellule(a.qui)} | ${cellule(a.titre)} | ${a.sens} | ${NOM[final.get(a.id).final]}${final.get(a.id).groupe ? ' (' + final.get(a.id).groupe + ')' : ''} | ${a.rapprochement.entrees.join(', ')} |`), '');
+    if (v.faits.length) q.push('**Faits contrôlés**', '', '| Minute | Affirmation | Constat | Ce que dit la source | Sources |', '| :--- | :--- | :--- | :--- | :--- |',
+      ...v.faits.map(c => `| ${lien(v, c.minute)} | ${cellule(c.affirmation)} | ${c.constat.replace('_', ' ')} | ${cellule(c.explication)} | ${(c.sources ?? []).join(', ')} |`), '');
+    if (v.passages_douteux.length) q.push('**Passages douteux des sous-titres**', '', '| Minute | Lu | Lecture probable | Effet |', '| :--- | :--- | :--- | :--- |',
+      ...v.passages_douteux.map(d => `| ${lien(v, d.minute)} | ${cellule(d.lu)} | ${cellule(d.probable)} | ${cellule(d.effet)} |`), '');
+  }
+  writeFileSync(sortie('Corpus_Videos.md'), [...q, ...pied].join('\n'));
+  console.log('Corpus_Textes.md et Corpus_Videos.md écrits.');
+  return [];
 }
 
 function empreintes() {
@@ -147,9 +237,10 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   if (cmd === 'texte') erreurs = verifierTexte(id);
   else if (cmd === 'video') erreurs = verifierVideo(id);
   else if (cmd === 'empreintes') erreurs = empreintes();
+  else if (cmd === 'fiches') erreurs = fiches();
   else if (cmd === 'verifier') {
     erreurs = [...lister('texte').flatMap(x => verifierTexte(x).map(m => x + ' ' + m)),
-      ...lister('video').flatMap(x => verifierVideo(x).map(m => x + ' ' + m))];
+      ...lister('video').flatMap(x => verifierVideo(x).map(m => x + ' ' + m)), ...verifierTri()];
     console.log(`${lister('texte').length} textes, ${lister('video').length} vidéos`);
   } else { console.error('commande inconnue'); process.exit(1); }
   for (const x of erreurs) console.log(x);

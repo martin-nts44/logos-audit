@@ -1,0 +1,56 @@
+{
+ "id": "C-05",
+ "titre": "Torah, Bible du Rabbinat français (1899)",
+ "tradition": "judaïsme",
+ "role": "traduction",
+ "langue": "français",
+ "edition": "« Bible du Rabbinat 1899 [fr] » sur Sefaria : traduction des membres du Rabbinat français sous la direction de Zadoc Kahn, tome I, Paris, Durlacher, 1899 ; cinq livres pris par l’API v3",
+ "adresse": "https://www.sefaria.org/api/v3/texts/Genesis?version=french%7CBible%20du%20Rabbinat%201899%20%5Bfr%5D",
+ "licence": {
+  "nom": "Domaine public",
+  "url": "https://www.sefaria.org/api/texts/versions/Genesis",
+  "publiable": "oui",
+  "controle": "2026-12-28, champ « license » : « Public Domain » dans les cinq fichiers ; source indiquée par Sefaria : https://fr.wikisource.org/wiki/Bible_du_Rabbinat_1899"
+ },
+ "statut": "complet",
+ "fichiers": 5,
+ "comptes": [
+  {
+   "unite": "livres",
+   "attendu": 5,
+   "trouve": 5,
+   "explication": null
+  },
+  {
+   "unite": "chapitres",
+   "attendu": 187,
+   "trouve": 187,
+   "explication": null
+  },
+  {
+   "unite": "versets",
+   "attendu": 5853,
+   "trouve": 5846,
+   "explication": "Genèse 1533, Exode 1210, Lévitique 859, Nombres 1288, Deutéronome 956. Référence : C-01. 7 versets d’écart, tous dus au découpage. Exode 20 (26/23) et Deutéronome 5 (33/30) : les quatre commandements courts (meurtre, adultère, vol, faux témoignage) forment un seul verset, 20.13 et 5.17, donc 3 de moins à chaque fois. Nombres 25 (19/18) : 25.19 est placé au début de 26.1. Les 184 autres chapitres ont le même nombre de versets que l’hébreu. Aucun verset vide, aucun chapitre tronqué."
+  }
+ ],
+ "date_composition": {
+  "historiens": "Traduction moderne, parue en 1899, faite à partir du Pentateuque de Lazare Wogue. Pour le texte traduit, voir C-01.",
+  "tradition": "Sans objet pour une traduction moderne. Pour la Torah elle-même, voir C-01.",
+  "sources": [
+   "S-410"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Sans objet : traduction imprimée en 1899. Elle suit le texte hébreu traditionnel sans correction, selon son avant-propos. Pour les manuscrits, voir C-01.",
+  "sources": [
+   "S-410"
+  ]
+ },
+ "dependances": "Traduction de la Torah, déjà comptée dans C-01 : ce n’est ni un texte de plus ni un témoin de plus. Le Nouveau Testament cite la Torah, souvent d’après la Septante et non d’après l’hébreu traduit ici.",
+ "manques": "Le texte de Sefaria n’est pas la copie exacte du livre de 1899. Contrôlé sur les images du livre : Genèse 30.11 y finit par « Et elle le nomma Gad », absent de Sefaria ; Genèse 1.1 y dit « avait créé » et non « créa » ; Sefaria écrit « Léa » pour « Lia ». Genèse 4.18 saute Methouchaël, mais le livre imprimé aussi. Fautes de saisie éparses (« enfata », « tin » pour « un »). Deux versets coupés autrement que l’hébreu : Exode 32.11-12 et Genèse 36.11-12. Comparaison mot à mot avec Wikisource sur les cinq livres : aucune autre omission de deux mots ou plus, mais plusieurs pages de Wikisource ne sont pas relues et peuvent venir du même fichier. Notes du livre absentes.",
+ "autres_sources": [
+  "S-411",
+  "S-397"
+ ]
+}

@@ -1,0 +1,643 @@
+{
+ "id": "V-02",
+ "url": "https://www.youtube.com/watch?v=0AhcTJZjvs0",
+ "titre_reel": "Les Preuves sur l'Univers qui me font Croire en Dieu",
+ "chaine": "Le catho de service",
+ "date_publication": "2025-12-28",
+ "duree_s": 1400,
+ "vues": 46928,
+ "langue": "fr",
+ "categorie": "croyante",
+ "tradition": "catholicisme",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-02.txt",
+  "sha256": "00f212d4533223c0c27d133d8ec0a19dc38c0253f3e9dcf7fbd3d26cef0f83b3",
+  "lecture": "entière, de 0:00 à la fin (23:20)"
+ },
+ "intervenants": [
+  {
+   "nom": "Le catho de service",
+   "role": "orateur unique ; il se présente par le nom de sa chaîne et se dit chrétien catholique"
+  }
+ ],
+ "resume": "L'orateur veut montrer sans parler de religion que Dieu existe nécessairement. Il donne trois raisons de penser que l'univers a commencé : un temps infini ne peut pas être traversé, un univers éternel aurait épuisé son énergie, et un théorème de 2003 exclut une expansion sans début. Il applique ensuite le principe de causalité et décrit la cause obtenue : hors du temps, spirituelle, libre, consciente. Il répond aux objections courantes : vide quantique, univers cycliques, multivers, « qui a créé Dieu ? ». Il termine en disant que l'athéisme demande plus de foi que la croyance et que l'objection du mal se détruit elle-même.",
+ "arguments": [
+  {
+   "id": "V-02-a01",
+   "minute": "1:41",
+   "qui": "Le catho de service",
+   "titre": "On ne peut pas arriver à aujourd'hui en venant de l'infini",
+   "resume": "En comptant 1, 2, 3, on n'arrive jamais à l'infini. De la même façon, si le passé était infini, il aurait fallu traverser une infinité de secondes pour arriver à maintenant, et on n'y serait pas encore. Le temps a donc eu un début. Comme il est lié à l'espace et à la matière, l'univers entier a commencé.",
+   "sens": "pour",
+   "vise": "Un passé fini, donc un début du temps, de l'espace et de la matière",
+   "source_citee": "Einstein, pour le lien entre temps, espace et matière ; aucune source pour l’argument lui-même",
+   "citation": "on peut pas provenir de l'infini et arriver à maintenant",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "P-009",
+     "P-008"
+    ],
+    "note": "La conclusion est celle de P-009, mais la raison centrale est différente. P-009 s'appuie sur l'hôtel infini et sur les Faucheurs : un passé infini rendrait possible une situation absurde. Ici c'est la traversée : une suite faite pas à pas ne peut pas être infinie. P-009 répond sur la taille des ensembles et sur la consigne des Faucheurs, pas sur la traversée. Il faut une autre réponse. Le philosophe Wes Morriston demande pourquoi une suite faite pas à pas devrait avoir un premier terme : l'image d'un départ « depuis l'infini » suppose un point de départ, et un passé sans début n'en a pas. Ajoutons que, dans ce cas, chaque moment passé reste à une distance finie d'aujourd'hui. Le débat continue : Zarepour (2022) juge que l'exemple souvent opposé à cet argument ne suffit pas à le régler."
+   },
+   "sources": [
+    "S-488",
+    "S-489"
+   ]
+  },
+  {
+   "id": "V-02-a02",
+   "minute": "3:02",
+   "qui": "Le catho de service",
+   "titre": "Tout ce qui commence a une cause, donc l’univers a une cause",
+   "resume": "Une pomme qui tombe, un produit bleu dans un tube, un micro, des parents : tout ce qui commence a une cause. L'univers a commencé, il a donc une cause. L'orateur précise à 16:36 que la règle ne vise pas tout ce qui existe, mais seulement ce qui commence.",
+   "sens": "pour",
+   "vise": "Une cause de l'univers",
+   "source_citee": "principe de causalité",
+   "citation": "Tout ce qui a commencé à exister a une cause",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-008"
+    ],
+    "note": "C'est P-008, avec les mêmes prémisses. Les exemples sont ceux que vise sa réponse : ils concernent des choses faites dans le temps, à partir d'une matière."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-02-a03",
+   "minute": "4:08",
+   "qui": "Le catho de service",
+   "titre": "Un univers éternel serait déjà éteint",
+   "resume": "Un feu qui brûle encore a été allumé il n'y a pas très longtemps, sinon il ne resterait que des cendres. Le Soleil aussi consomme sa réserve. L'univers entier use son énergie et va vers un état uniforme où plus rien ne se passe. S'il existait depuis toujours, il y serait déjà arrivé. Il a donc un début, et une cause.",
+   "sens": "pour",
+   "vise": "Un début de l'univers, tiré de la physique de l'énergie",
+   "source_citee": "deuxième loi de la thermodynamique (mal transcrite)",
+   "citation": "Si l'univers brûlait depuis toujours, il serait déjà éteint",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "P-026",
+     "P-028",
+     "O-100"
+    ],
+    "note": "Aucune entrée ne tire un début de l'usure de l'énergie. P-026 s'appuie sur l'expansion et sur le théorème de 2003, et sa réponse porte sur les limites de ce théorème. P-028 parle de l'ordre initial comme d'un réglage. O-100 utilise la mort thermique contre l'idée d'un but. Aucune de ces réponses ne traite ce raisonnement, connu depuis les années 1860. Une réponse doit examiner trois points : l'univers est-il un système isolé et fini ? L'énergie peut-elle se diluer sans jamais atteindre un maximum, comme dans certains modèles cycliques ? Et un état de départ ordonné est-il un commencement absolu ? L'argument est sérieux : Vilenkin l'emploie lui-même contre les anciens univers cycliques. Le livre « Dieu, la science, les preuves », que l'orateur ne cite pas, lui consacre un chapitre."
+   },
+   "sources": [
+    "S-490",
+    "S-239",
+    "S-496"
+   ]
+  },
+  {
+   "id": "V-02-a04",
+   "minute": "6:23",
+   "qui": "Le catho de service",
+   "titre": "Le théorème de 2003 prouverait que l’univers a commencé",
+   "resume": "Trois physiciens ont montré qu'un univers qui s'étend a obligatoirement un début. Or le nôtre s'étend. Le théorème ne dépend pas de ce qui s'est passé avant le mur de Planck, ni même de la théorie d'Einstein. Vilenkin en conclut que les cosmologistes ne peuvent plus s'abriter derrière un univers éternel.",
+   "sens": "pour",
+   "vise": "Un début de l'univers, établi par les mathématiques",
+   "source_citee": "Borde, Guth et Vilenkin (2003) ; Vilenkin, deux citations",
+   "citation": "Il n'y a plus d'issue de secours",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-026",
+     "O-080"
+    ],
+    "note": "C'est le cœur de P-026, avec la même source. O-080 répond déjà sur les conditions du théorème et sur des solutions publiées en 2022 qui y échappent. Les citations de Vilenkin renforcent la présentation, pas la preuve."
+   },
+   "sources": [
+    "S-360",
+    "S-240",
+    "S-239"
+   ]
+  },
+  {
+   "id": "V-02-a05",
+   "minute": "8:29",
+   "qui": "Le catho de service",
+   "titre": "Refuser le principe de causalité, ce serait renoncer à la science",
+   "resume": "Le principe ne se démontre pas : c'est un point de départ, comme un axiome. Un sismographe qui bouge ou des plaques sur la peau font toujours chercher une cause. Si des choses pouvaient apparaître sans cause, plus aucune science, plus aucun médicament n'aurait de sens.",
+   "sens": "pour",
+   "vise": "La solidité du principe « tout ce qui commence a une cause »",
+   "source_citee": "exemples de la sismologie et de la médecine",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-008",
+     "P-010",
+     "O-092"
+    ],
+    "note": "La réplique de P-010 dit déjà que des faits sans explication saperaient la recherche. O-092 discute la valeur du principe en physique quantique. Il reste un écart : chercher des causes à l'intérieur de l'univers n'oblige pas à en donner une à l'univers entier."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-02-a06",
+   "minute": "9:41",
+   "qui": "Le catho de service",
+   "titre": "La cause est hors du temps, immatérielle, et ce n'est pas une abstraction",
+   "resume": "La cause du temps, de l'espace et de la matière ne peut dépendre d'aucun des trois. Elle est donc éternelle et immatérielle. Parmi les choses immatérielles, on connaît les abstractions, comme un nombre ou un cercle, mais elles ne causent rien. La cause de l'univers agit : elle est donc de nature spirituelle.",
+   "sens": "pour",
+   "vise": "Une réalité éternelle, spirituelle et puissante, que l'orateur appelle Dieu",
+   "source_citee": "aucune",
+   "citation": "Ce sont des abstractions mais n'ont pas de pouvoir causal",
+   "rapprochement": {
+    "statut": "meilleure_version",
+    "entrees": [
+     "P-008"
+    ],
+    "note": "P-008 donne déjà une cause hors du temps, immatérielle et puissante, mais passe à la personne par le choix libre. L'élimination des objets abstraits est une prémisse de plus, et elle rend le passage vers « spirituelle » moins rapide. Elle pourrait compter dans le verdict si la liste des possibilités était complète. Or rien ne montre qu'une chose sans matière soit forcément une abstraction ou un esprit : l'orateur dit « par définition », il ne le démontre pas."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-02-a07",
+   "minute": "11:42",
+   "qui": "Le catho de service",
+   "titre": "Dieu n'avait besoin de rien : il a créé librement et gratuitement",
+   "resume": "La cause existait sans l'univers, elle n'en a donc pas besoin. L'univers et nous-mêmes aurions pu être tout autres, avec d'autres lois. Si les choses sont ainsi et pas autrement, c'est qu'il y a eu un choix. Et créer sans rien y gagner est un don.",
+   "sens": "pour",
+   "vise": "Une cause libre, volontaire et généreuse",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-008",
+     "P-010",
+     "O-068"
+    ],
+    "note": "P-008 parle déjà d'un être libre et P-010 d'un univers qui aurait pu être différent. La création comme don sans besoin est la réponse donnée en O-068. La réplique de O-068 reste ouverte : pourquoi ce choix plutôt qu'un autre ?"
+   },
+   "sources": []
+  },
+  {
+   "id": "V-02-a08",
+   "minute": "12:47",
+   "qui": "Le catho de service",
+   "titre": "Une cause sans conscience ne peut pas produire de la conscience",
+   "resume": "Le monde contient de la conscience, de l'intelligence et de la raison. Un effet ne peut pas dépasser sa cause. La cause doit donc posséder ces qualités. À 21:07, l'orateur reprend l'idée contre l'athée, qui devrait croire que la raison, la vie, la conscience et la morale viennent de leur contraire.",
+   "sens": "pour",
+   "vise": "Une cause de l'univers consciente, intelligente et rationnelle",
+   "source_citee": "aucune ; principe d’une cause proportionnée à son effet",
+   "citation": "Il faut une cause proportionnée à l'effet",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-013",
+     "P-012",
+     "P-006"
+    ],
+    "note": "Hésitation entre `meilleure_version` et `nouveau`. P-013 part aussi de la conscience et P-012 de la raison, mais pour dire que la nature les explique mal. Ici la raison est une règle générale : la cause contient ce qu'elle donne. P-006 utilise une règle proche, celle d'un maximum qui cause le reste. Aucune réponse ne discute directement cette règle. On peut lui opposer des effets nouveaux nés de l'organisation des parties : aucune molécule d'eau n'est liquide à elle seule. Savoir si la conscience est de ce type reste disputé."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-02-a09",
+   "minute": "13:25",
+   "qui": "Le catho de service",
+   "titre": "Le vide quantique n’est pas rien",
+   "resume": "On objecte que des particules apparaissent sans cause dans le vide quantique, et que l'univers a pu faire de même. L'orateur répond que ce vide obéit à des lois et possède de l'énergie. C'est déjà quelque chose. Passer d'un état de la matière à un autre n'est pas sortir de rien.",
+   "sens": "pour",
+   "vise": "L'objection « des choses apparaissent sans cause en physique quantique »",
+   "source_citee": "David Albert, article du New York Times",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-078",
+     "O-092"
+    ],
+    "note": "L'objection et la réponse sont dans O-078 et O-092. La citation de David Albert est une bonne source de plus, elle ne change pas la raison."
+   },
+   "sources": [
+    "S-492"
+   ]
+  },
+  {
+   "id": "V-02-a10",
+   "minute": "14:10",
+   "qui": "Le catho de service",
+   "titre": "Le néant ne produit rien, donc quelque chose a toujours existé",
+   "resume": "Le néant n'a rien, même pas de possibilités, et il ne peut rien produire. Puisque des choses existent, il n'y a jamais eu de néant. Quelque chose a donc toujours existé. Ce n'est pas l'univers, qui a commencé : c'est sa cause.",
+   "sens": "pour",
+   "vise": "Une réalité sans commencement, identifiée à la cause de l'univers",
+   "source_citee": "aucune",
+   "citation": "il y a quelque chose qui a toujours existé",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-005",
+     "P-008"
+    ],
+    "note": "P-005 dit déjà que si rien n'avait existé, rien n'aurait pu commencer, et P-008 que rien ne sort du néant. La réponse de P-005 s'applique : dire qu'à chaque moment il y a eu quelque chose ne prouve pas qu'une même chose a toujours été là. Tout repose ensuite sur le début de l'univers, défendu ailleurs dans la vidéo."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-02-a11",
+   "minute": "14:35",
+   "qui": "Le catho de service",
+   "titre": "Une suite d'univers ou de causes ne peut pas être infinie",
+   "resume": "Peut-être y a-t-il eu d'autres univers avant le nôtre, qui se sont effondrés l'un après l'autre. Mais leur nombre ne peut pas être infini, sinon notre tour ne serait jamais venu. Il en va de même pour les causes. Il faut un premier maillon, qui n'a lui-même pas de cause.",
+   "sens": "pour",
+   "vise": "L'objection des univers cycliques ; une première cause sans cause",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-080",
+     "P-004"
+    ],
+    "note": "O-080 traite les modèles cycliques et P-004 la chaîne des causes, avec la remarque qu'une chaîne sans premier maillon n'est pas contradictoire. La raison donnée ici est de nouveau la traversée de l'infini, comptée une fois en a01."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-02-a12",
+   "minute": "16:08",
+   "qui": "Le catho de service",
+   "titre": "Personne n’a créé Dieu, car il n’a pas commencé",
+   "resume": "La règle dit que ce qui commence a une cause, pas que tout en a une. Dieu n'a pas commencé, la question ne se pose donc pas pour lui. L'univers pourrait-il jouer ce rôle ? Non, puisqu'il a eu un début.",
+   "sens": "pour",
+   "vise": "L'objection « qui a créé Dieu ? » et l'idée d'un univers éternel",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-157"
+    ],
+    "note": "Même objection et même réponse que O-157. La réplique de O-157 vise le point faible : si une chose peut exister sans cause, il faut montrer que l'univers ou son premier état ne le peut pas."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-02-a13",
+   "minute": "16:57",
+   "qui": "Le catho de service",
+   "titre": "On refuse Dieu par habitude ou pour échapper à ses exigences",
+   "resume": "Changer de vision du monde prend du temps. Chacun a des biais. Certains ne veulent pas des devoirs moraux qu'entraînerait l'existence de Dieu, ou évitent de penser à la mort et au sens de la vie. À 18:59, l'orateur parle aussi de raisons émotionnelles ou d'une fausse image de Dieu.",
+   "sens": "pour",
+   "vise": "L'objection « si c'est si clair, pourquoi tout le monde ne croit-il pas ? »",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-026",
+     "O-033"
+    ],
+    "note": "O-026 et O-033 examinent ce désaccord. O-026 juge que nier l'existence d'incroyants sincères est la réponse la plus faible. Chercher les motifs cachés de l'autre marche dans les deux sens : O-040 fait la même chose avec les croyants. Cela ne remplace pas l'examen des raisons."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-02-a14",
+   "minute": "17:47",
+   "qui": "Le catho de service",
+   "titre": "L'humanité a cru pendant des millénaires, l'athéisme est tout récent",
+   "resume": "Presque toute l'humanité a cru pendant des milliers d'années. L'athéisme organisé en système n'aurait que quelques siècles et ne serait bien installé que dans la culture occidentale. Il serait un nouveau-né dans l'histoire.",
+   "sens": "pour",
+   "vise": "Une réalité divine en général",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-020"
+    ],
+    "note": "Même raison que P-020 : l'accord de l'humanité. La jeunesse d'une idée ne dit rien de sa vérité : la physique moderne est encore plus récente. La partie historique est contrôlée dans les faits."
+   },
+   "sources": [
+    "S-494"
+   ]
+  },
+  {
+   "id": "V-02-a15",
+   "minute": "18:06",
+   "qui": "Le catho de service",
+   "titre": "Un multivers aurait lui aussi besoin d’un réglage",
+   "resume": "S'il existe une infinité d'univers, on retombe sur l'impossibilité de l'infini. Et s'il y en a seulement beaucoup, il faut une machine qui les fabrique tous un peu différents. Qui a réglé cette machine ? Si elle choisit elle-même, c'est qu'elle ressemble à Dieu.",
+   "sens": "pour",
+   "vise": "L'objection du multivers contre le réglage fin et contre un créateur",
+   "source_citee": "aucune",
+   "citation": "qui aurait réglé une telle machine",
+   "rapprochement": {
+    "statut": "meilleure_version",
+    "entrees": [
+     "O-082",
+     "P-027",
+     "P-028"
+    ],
+    "note": "O-082 répond au multivers par l'absence d'observation et par le problème des probabilités, sans dire que le mécanisme lui-même demanderait un réglage. P-028 le dit seulement pour l'inflation et l'ordre initial. Cette réponse en plus peut peser sur le verdict de O-082. Elle reste à prouver : il faudrait montrer que ce mécanisme a des réglages, et qu'ils sont aussi étroits. L'autre moitié, l'infini impossible, ne suit pas de a01 : des univers existant ensemble ne se parcourent pas un par un."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-02-a16",
+   "minute": "18:40",
+   "qui": "Le catho de service",
+   "titre": "Contre Dieu, il n'y aurait que des hypothèses invérifiables",
+   "resume": "D'un côté il y aurait des arguments, de l'autre des scénarios que personne ne peut vérifier. Tant que ces arguments n'ont pas été réfutés, ils l'emportent par défaut. Rester athée serait alors un choix d'idéologie ou d'émotion, pas de raison (jusqu'à 21:03).",
+   "sens": "methode",
+   "vise": "La charge de la preuve : l'athéisme devrait réfuter ou céder",
+   "source_citee": "aucune",
+   "citation": "ces arguments restent gagnants par défaut",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-151",
+     "O-152"
+    ],
+    "note": "C'est O-151 retourné. Sa réponse vaut pour les deux camps : « prouvez que j'ai tort, sinon j'ai raison » n'est pas une règle valable. Un argument non réfuté n'est pas encore une preuve, et suspendre son jugement reste possible. Des arguments contre Dieu existent aussi, comme O-001 à O-030 : dire qu'il n'y en a pas est inexact."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-02-a17",
+   "minute": "19:15",
+   "qui": "Le catho de service",
+   "titre": "Des lois réglées au milliardième près",
+   "resume": "Les lois de l'univers seraient si finement réglées qu'un écart minuscule suffirait à empêcher notre existence. L'orateur le dit en une phrase, à l'appui de sa conclusion.",
+   "sens": "pour",
+   "vise": "Un auteur des lois de l’univers",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-027"
+    ],
+    "note": "C'est P-027 en une phrase, avec un chiffre sans source. Voir les faits."
+   },
+   "sources": [
+    "S-028"
+   ]
+  },
+  {
+   "id": "V-02-a18",
+   "minute": "19:24",
+   "qui": "Le catho de service",
+   "titre": "Un programme informatique aurait confirmé la nécessité de Dieu",
+   "resume": "Un professeur a confié la question à un programme de logique. Le résultat serait que Dieu existe nécessairement, sans aucun recours à la foi. Nier Dieu serait donc plus irrationnel que l'affirmer.",
+   "sens": "pour",
+   "vise": "L'existence nécessaire de Dieu, par la logique",
+   "source_citee": "Christoph Benzmüller (nom mal transcrit) ; sources annoncées en commentaire épinglé, non consultées",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-003"
+    ],
+    "note": "Il s'agit de la preuve de Gödel, traitée en P-003. L'orateur ne nomme pas Gödel et ne dit pas que le résultat dépend d'axiomes discutés."
+   },
+   "sources": [
+    "S-495",
+    "S-005"
+   ]
+  },
+  {
+   "id": "V-02-a19",
+   "minute": "20:17",
+   "qui": "Le catho de service",
+   "titre": "Si Dieu existait, le mal ne devrait pas exister",
+   "resume": "L'orateur cite cette objection et la range parmi les opinions liées à l'émotion. Il affirme qu'elle est fausse et que de vraies réponses existent, mais il les renvoie à une autre vidéo.",
+   "sens": "contre",
+   "vise": "Un Dieu bon et tout-puissant",
+   "source_citee": "objection courante, rapportée par l’orateur",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-001",
+     "O-006"
+    ],
+    "note": "C'est O-001. Aucune réponse n'est donnée ici, sauf celle de a21. Dire qu'il s'agit d'émotions laisse de côté les formes logiques et probabilistes de l'objection."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-02-a20",
+   "minute": "21:27",
+   "qui": "Le catho de service",
+   "titre": "Si tout est matière, personne n'est responsable de ses actes",
+   "resume": "L'athée devrait croire que tout se réduit à la matière. Il n'y aurait alors ni bien ni mal objectif. Nos actes seraient fixés par la matière, et ni les saints ni les criminels n'en seraient responsables.",
+   "sens": "pour",
+   "vise": "Un fondement non matériel de la morale et de la liberté",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-011",
+     "O-162",
+     "O-091"
+    ],
+    "note": "Le bien et le mal sans Dieu sont dans P-011 et O-162, la liberté face au cerveau dans O-091. Deux passages sont trop rapides : être athée n'oblige pas à dire que tout est matière, et O-162 rappelle que beaucoup de philosophes athées admettent des vérités morales objectives."
+   },
+   "sources": [
+    "S-023"
+   ]
+  },
+  {
+   "id": "V-02-a21",
+   "minute": "21:41",
+   "qui": "Le catho de service",
+   "titre": "L'objection du mal se détruirait elle-même",
+   "resume": "Sans Dieu, rien ne serait mauvais en soi : une fusillade dans une école ne serait qu'un déplacement de matière. Or s'indigner, c'est croire qu'il y a là un vrai mal, donc une morale objective, donc un Dieu. Celui qui invoque le mal contre Dieu supposerait ainsi ce qu'il nie.",
+   "sens": "pour",
+   "vise": "Le problème du mal, retourné en faveur de Dieu",
+   "source_citee": "aucune",
+   "citation": "s'indigner, c'est donc croire qu'il y a là un mal",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-011",
+     "O-001"
+    ],
+    "note": "Hésitation entre `nouveau` et `meilleure_version` : une réponse de plus à O-001, faite avec la prémisse de P-011. Aucune entrée ne retourne ainsi l'objection du mal. La réponse de P-011 vise bien la prémisse, puisque des athées admettent des vérités morales de base. Mais elle ne dit pas l'essentiel : l'objection du mal peut partir de l'idée de bonté du croyant, pour montrer un désaccord à l'intérieur de sa position. Elle peut aussi parler seulement de souffrance, comme O-007, sans aucune morale objective."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-02-a22",
+   "minute": "22:30",
+   "qui": "Le catho de service",
+   "titre": "Que les religions se contredisent ne prouve pas qu'elles sont toutes fausses",
+   "resume": "Les contradictions entre religions montrent que les hommes cherchent Dieu de façons différentes. L'une d'elles peut avoir raison, en partie ou entièrement.",
+   "sens": "pour",
+   "vise": "L'objection tirée des religions qui se contredisent",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-032"
+    ],
+    "note": "C'est la réponse écrite en O-032. La réplique demeure : il faut des raisons que les autres puissent examiner."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "4:37",
+   "qui": "Le catho de service",
+   "affirmation": "Le Soleil brûle depuis 4,6 milliards d'années et s'éteindra dans environ 5 milliards d'années.",
+   "constat": "exact",
+   "explication": "La NASA donne une formation il y a environ 4,6 milliards d'années et encore 5 milliards d'années environ avant la fin. Le mot « brûler » est une image : il s'agit de fusion nucléaire.",
+   "sources": [
+    "S-493"
+   ]
+  },
+  {
+   "minute": "5:11",
+   "qui": "Le catho de service",
+   "affirmation": "La deuxième loi de la thermodynamique montre qu'un univers éternel serait déjà épuisé.",
+   "constat": "imprecis",
+   "explication": "L'argument est réel et ancien. L'historien Helge Kragh le date des années 1860 et note qu'il n'a pas convaincu les astronomes de l'époque. Il suppose un univers isolé et sans limite d'usure. Vilenkin explique que les anciens univers cycliques ont été abandonnés pour cette raison, mais que l'entropie peut grandir sans atteindre un maximum si le volume grandit aussi. Il écarte alors ces modèles par un autre moyen, le théorème de 2003. La thermodynamique seule ne suffit donc pas.",
+   "sources": [
+    "S-490",
+    "S-239"
+   ]
+  },
+  {
+   "minute": "6:28",
+   "qui": "Le catho de service",
+   "affirmation": "Le théorème de Borde, Guth et Vilenkin dit que tout univers qui s'étend a obligatoirement un début.",
+   "constat": "imprecis",
+   "explication": "La date de 2003 et l'indépendance envers la théorie de la gravitation sont exactes. Mais la condition porte sur une expansion positive en moyenne, et le résultat est qu'une telle histoire ne peut pas être prolongée sans fin vers le passé : il faut une autre physique à la frontière. Les auteurs citent un vrai commencement comme une possibilité parmi d'autres. En 2022, trois physiciens ont décrit des solutions sans limite dans le passé malgré cette condition. L'orateur signale qu'il simplifie et affiche la formule exacte à l'écran, que les sous-titres ne donnent pas.",
+   "sources": [
+    "S-360",
+    "S-240"
+   ]
+  },
+  {
+   "minute": "7:28",
+   "qui": "Le catho de service",
+   "affirmation": "Vilenkin écrit que les cosmologistes ne peuvent plus se cacher derrière un univers éternel.",
+   "constat": "exact",
+   "explication": "La phrase est bien attribuée à son livre Many Worlds in One (2006), page 176 ; nous l'avons lue dans une citation en anglais, pas dans le livre. L'autre passage cité, sur l'absence d'hypothèse à propos de la matière et de la gravité, correspond à ce qu'il écrit dans un article de 2015. Il manque une information importante : dans ce même article, Vilenkin refuse la suite de l'argument et soutient que l'univers peut apparaître sans cause.",
+   "sources": [
+    "S-491",
+    "S-239"
+   ]
+  },
+  {
+   "minute": "13:47",
+   "qui": "Le catho de service",
+   "affirmation": "Le physicien quantique David Albert a écrit dans le New York Times que le vide quantique est une configuration de matière.",
+   "constat": "exact",
+   "explication": "La critique du livre de Krauss, parue en mars 2012, dit bien que ces états de vide sont, comme des girafes ou des réfrigérateurs, des arrangements particuliers de matière élémentaire. Le passage a été lu dans la longue citation reproduite par le biologiste Jerry Coyne, la page du journal étant bloquée. Albert est professeur de philosophie et docteur en physique.",
+   "sources": [
+    "S-492"
+   ]
+  },
+  {
+   "minute": "17:51",
+   "qui": "Le catho de service",
+   "affirmation": "L'athéisme en système n'a que quelques siècles, après des millénaires de croyance générale.",
+   "constat": "imprecis",
+   "explication": "Nous n'avons pas contrôlé la date de l'athéisme « en système ». Mais l'historien Tim Whitmarsh (Cambridge) montre que des athées existaient déjà dans l'Antiquité grecque et conteste l'idée d'une humanité naturellement croyante. « L'ensemble de l'humanité » est donc trop fort.",
+   "sources": [
+    "S-494"
+   ]
+  },
+  {
+   "minute": "19:17",
+   "qui": "Le catho de service",
+   "affirmation": "Si les lois changeaient d'un milliardième de milliardième de milliardième de pour cent, nous n'existerions pas.",
+   "constat": "imprecis",
+   "explication": "Ce chiffre vaut 10^-29, et l'orateur ne donne pas de source. La marge dépend beaucoup de la grandeur étudiée. L'encyclopédie de Stanford donne environ 50 % pour la force nucléaire forte et un facteur dix pour les irrégularités de départ. Pour l'énergie du vide, la valeur observée est au contraire de 10^50 à 10^123 fois plus petite que celle attendue. Un seul chiffre ne peut pas convenir à toutes les lois.",
+   "sources": [
+    "S-028"
+   ]
+  },
+  {
+   "minute": "19:25",
+   "qui": "Le catho de service",
+   "affirmation": "Christoph Benzmüller conclut par ordinateur que l'existence de Dieu est nécessaire à tout système de pensée logique.",
+   "constat": "imprecis",
+   "explication": "En 2013, Benzmüller et Woltzenlogel Paleo ont vérifié par ordinateur que la preuve de Gödel est bien enchaînée. Le communiqué de leur université sépare deux questions : l'enchaînement, contrôlé, et le choix des axiomes, laissé à la philosophie et à la théologie. Le résultat vaut donc si l'on accepte ces axiomes, pas pour tout système logique. Les mêmes auteurs ont ensuite trouvé une contradiction dans le manuscrit d'origine de Gödel. La phrase citée n'a pas été retrouvée ; nous ne pouvons pas dire si elle est de lui.",
+   "sources": [
+    "S-495",
+    "S-005"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "4:12",
+   "lu": "ne laisser que descendre",
+   "probable": "ne laisser que des cendres",
+   "effet": "a03, sens rétabli"
+  },
+  {
+   "minute": "5:11",
+   "lu": "la seconde lote thermodynamique",
+   "probable": "la seconde loi de la thermodynamique",
+   "effet": "a03, source de l’argument"
+  },
+  {
+   "minute": "6:07",
+   "lu": "mur de planque",
+   "probable": "mur de Planck",
+   "effet": "a04, sens rétabli"
+  },
+  {
+   "minute": "6:25",
+   "lu": "Arwin Bord, Alan Gut et Alexander Vilankin",
+   "probable": "Arvind Borde, Alan Guth et Alexander Vilenkin",
+   "effet": "a04, noms confirmés par l’article de 2003"
+  },
+  {
+   "minute": "13:55",
+   "lu": "ne démontrant rien que quelque chose puisse surgir de rien",
+   "probable": "ne démontre en rien que quelque chose puisse surgir de rien",
+   "effet": "a09, sens rétabli par le texte de David Albert"
+  },
+  {
+   "minute": "14:00",
+   "lu": "les intrication quantique",
+   "probable": "peut-être « les fluctuations quantiques » ; « intrications » est aussi possible",
+   "effet": "a09 ; l’intrication n’est pas une création de particules, le raisonnement porte sur les fluctuations du vide"
+  },
+  {
+   "minute": "14:10",
+   "lu": "Le néant sait rien du tout",
+   "probable": "Le néant, c’est rien du tout",
+   "effet": "a10, sens rétabli"
+  },
+  {
+   "minute": "15:47",
+   "lu": "qui est cacausé",
+   "probable": "qui est incausé",
+   "effet": "a11, sens rétabli par la suite"
+  },
+  {
+   "minute": "19:25",
+   "lu": "Christophe Bens Müller",
+   "probable": "Christoph Benzmüller",
+   "effet": "a18, nom confirmé"
+  },
+  {
+   "minute": "21:25",
+   "lu": "atâé, atâté",
+   "probable": "athée",
+   "effet": "a20, sans effet"
+  },
+  {
+   "minute": "22:12",
+   "lu": "beaucoup de fois",
+   "probable": "beaucoup de foi",
+   "effet": "sans effet sur un argument"
+  }
+ ],
+ "limites": "Un seul orateur : les objections sont celles qu'il choisit et reformule. Elles sont notées avec sa réponse, dans un seul argument ; seule l'objection du mal, laissée sans réponse, est comptée à part. Il annonce des sources en commentaire épinglé et une formule affichée à l'écran : ni l'un ni l'autre n'est dans les fichiers disponibles. Lien avec V-03 et V-04 : la vidéo ne cite pas le livre « Dieu, la science, les preuves », mais elle en suit plusieurs étapes, et l'image du feu de cheminée pour la fin de l'énergie se trouve aussi dans V-04, vers 30:40, dans la bouche des auteurs du livre. Un emprunt est probable, sans être prouvé : pour l'argument de la mort thermique, l'indépendance est à noter `origine_inconnue`. Les deux citations de Vilenkin circulent aussi chez des auteurs américains du kalam, comme William Lane Craig. Le livre de Vilenkin et l'article du New York Times n'ont pas été ouverts directement."
+}

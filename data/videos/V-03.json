@@ -1,0 +1,1086 @@
+{
+ "id": "V-03",
+ "url": "https://www.youtube.com/watch?v=Tb9T-W7erY0",
+ "titre_reel": "Dieu existe, mais Jésus est-il vraiment Dieu? L’ENQUÊTE INÉDITE Olivier Bonnassies & Alberto Maalouf",
+ "chaine": "1000 Raisons De Croire",
+ "date_publication": "2026-10-17",
+ "duree_s": 2377,
+ "vues": 175026,
+ "langue": "fr",
+ "categorie": "croyante",
+ "tradition": "catholicisme",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-03.txt",
+  "sha256": "51a2181ae4bb0b91de50db4c79316ba0c4416213d4a4265d79eab3c7a281e955",
+  "lecture": "entière, de 0:00 à la fin (39:37)"
+ },
+ "intervenants": [
+  {
+   "nom": "Olivier Bonnassies",
+   "role": "invité, auteur de « 1000 raisons de croire en Jésus » et coauteur de « Dieu, la science, les preuves »"
+  },
+  {
+   "nom": "Alberto Maalouf",
+   "role": "animateur, qui interroge et approuve"
+  }
+ ],
+ "resume": "Olivier Bonnassies présente deux livres. Le premier donne des raisons de croire en Dieu : cause première, début et réglage de l'univers, morale, conscience et physique quantique. Le second cherche à montrer que ce Dieu est celui de Jésus. Il classe pour cela des signes surnaturels, avec au sommet la résurrection et le témoignage des apôtres, puis l'expansion chrétienne, les saints, les hosties, les stigmates, les apparitions, Lourdes, le linceul de Turin et Zeitoun. Il affirme qu'aucune autre religion n'a de preuves de ce genre. Il explique enfin pourquoi des gens intelligents ne croient pas : dispositions intérieures, liberté et difficulté à changer de vision du monde. L'animateur partage ses idées et ne porte presque aucune contradiction.",
+ "arguments": [
+  {
+   "id": "V-03-a01",
+   "minute": "0:56",
+   "qui": "Olivier Bonnassies",
+   "titre": "Dieu, cause première de tout ce qui existe",
+   "resume": "Tout ce qui nous entoure aurait pu ne pas exister. La question « pourquoi y a-t-il quelque chose plutôt que rien ? » demande donc une réponse. Cette réponse est une cause qui a tout créé.",
+   "sens": "pour",
+   "vise": "Une cause qui fait exister toutes les choses qui pourraient ne pas exister",
+   "source_citee": "Leibniz (nom probable, mal transcrit) : pourquoi quelque chose plutôt que rien ?",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-010",
+     "P-004"
+    ],
+    "note": "Même conclusion et même raison que P-010 : ce qui aurait pu ne pas être demande une explication. L'orateur dit « cause première », ce qui rejoint aussi P-004, mais il n'ajoute aucune prémisse."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a02",
+   "minute": "1:08",
+   "qui": "Olivier Bonnassies",
+   "titre": "Si l'univers a un début, il a une cause extérieure",
+   "resume": "Le temps, l'espace et la matière sont liés et commencent ensemble. Leur cause doit donc être en dehors d'eux. L'orateur ajoute que plusieurs raisonnements scientifiques rendent impossible un temps infini dans le passé, sans dire lesquels.",
+   "sens": "pour",
+   "vise": "Une cause hors du temps, de l'espace et de la matière",
+   "source_citee": "« sept ou huit » raisonnements scientifiques contre un passé infini, non nommés",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-008",
+     "P-026",
+     "P-009"
+    ],
+    "note": "C'est l'argument de P-008, appuyé sur la science comme P-026. Les raisonnements annoncés ne sont pas donnés, donc aucune donnée nouvelle ne peut être examinée."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a03",
+   "minute": "1:21",
+   "qui": "Olivier Bonnassies",
+   "titre": "Le réglage de l'univers est trop précis pour le hasard",
+   "resume": "Les anciens voyaient un ordre dans le monde. La science sait maintenant chiffrer cet ordre : données initiales, quatre forces, lois de la physique, de la chimie et du vivant. Le résultat est si improbable qu'il faut chercher une cause, comme devant quelqu'un qui gagnerait au loto chaque jour pendant 25 ans.",
+   "sens": "pour",
+   "vise": "Un concepteur intelligent des lois et des données de départ",
+   "source_citee": "Les anciens (preuve « téléologique ») ; aucun travail scientifique nommé",
+   "citation": "comme si tu gagnais au loto tous les toutes les jours pendant 25 ans",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-027",
+     "P-007",
+     "P-028"
+    ],
+    "note": "Même raison que P-027. L'image du loto est une nouvelle façon de dire l'improbabilité, pas une donnée : P-027 répond déjà que personne ne connaît de tirage au sort des constantes. La comparaison chiffrée est contrôlée dans les faits."
+   },
+   "sources": [
+    "S-028"
+   ]
+  },
+  {
+   "id": "V-03-a04",
+   "minute": "1:55",
+   "qui": "Olivier Bonnassies",
+   "titre": "Si nous ne sommes que matière, il n’y a ni bien ni mal",
+   "resume": "Un être fait seulement de matière soumise aux lois physiques n'a aucune raison d'être moral. Écraser un moustique ou un enfant ne serait qu'un déplacement d'atomes. Or chacun sent que ce n'est pas la même chose : le bien et le mal existent donc, et l'athéisme ne peut pas les fonder.",
+   "sens": "pour",
+   "vise": "Un fondement non matériel de l'obligation morale",
+   "source_citee": "Kant (impératif moral)",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-011",
+     "O-162"
+    ],
+    "note": "Même conclusion et même raison centrale que P-011. L'exemple du moustique et de l'enfant est une illustration, pas une prémisse de plus."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a05",
+   "minute": "2:32",
+   "qui": "Olivier Bonnassies",
+   "titre": "Partout et toujours, les expériences de mort imminente racontent la même chose",
+   "resume": "Sur tous les continents et à toutes les époques, les gens proches de la mort décriraient le même vécu : l'âme quitte le corps et rejoint un monde de lumière et d'amour. Cet accord général montrerait que l'homme n'est pas que matière, et il correspondrait à ce que dit la foi chrétienne.",
+   "sens": "pour",
+   "vise": "Une âme qui se sépare du corps, et l'accord de ces récits avec la foi chrétienne",
+   "source_citee": "aucune étude citée",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-046",
+     "P-018"
+    ],
+    "note": "Hésitation entre `present` et `nouveau`. La conclusion est celle de P-046, mais la raison est différente : P-046 s'appuie sur des détails vérifiés pendant un arrêt du cœur, ici c'est la ressemblance des récits partout dans le monde. La réponse de P-046 (image cachée, moment mal établi) ne traite pas cette ressemblance. Celle de P-018 sur les témoignages qui convergent ou se contredisent en traite une partie. La prémisse est en plus trop forte, voir les faits."
+   },
+   "sources": [
+    "S-498",
+    "S-133"
+   ]
+  },
+  {
+   "id": "V-03-a06",
+   "minute": "2:52",
+   "qui": "Olivier Bonnassies",
+   "titre": "Au fond de la matière il n'y a que des mathématiques, donc un esprit",
+   "resume": "Quand on descend jusqu'aux composants ultimes, on ne trouverait plus de matière, mais des équations et des fonctions d'onde, qui donnent des probabilités. Des mathématiques demandent un esprit qui les tient. Des faits comme l'intrication quantique supposeraient aussi un autre niveau de réalité que l'espace ordinaire.",
+   "sens": "pour",
+   "vise": "Un esprit qui soutient la réalité physique",
+   "source_citee": "Yves Dupont, « L’empreinte de Dieu dans le monde quantique »",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-015",
+     "P-032",
+     "P-014"
+    ],
+    "note": "Hésitation entre `nouveau` et `meilleure_version`. Ce n'est pas l'argument de l'observateur de P-032, donc la réponse sur la décohérence ne suffit pas. Le passage « les mathématiques demandent un esprit » est celui de P-015, qui répond que des objets mathématiques pourraient n'être ni matériels ni mentaux. L'étape « la matière n'est que mathématiques » n'est dans aucune entrée. Elle confond peut-être la description et la chose décrite, et les physiciens ne sont pas d'accord sur ce que représente la fonction d'onde."
+   },
+   "sources": [
+    "S-366"
+   ]
+  },
+  {
+   "id": "V-03-a07",
+   "minute": "3:36",
+   "qui": "Olivier Bonnassies",
+   "titre": "Tous les hommes ont senti quelque chose derrière la beauté du monde",
+   "resume": "À toutes les époques, les hommes ont deviné une présence derrière le monde. Sa grandeur et sa beauté conduisent à penser à son auteur, comme le disent le livre de la Sagesse et saint Paul. Un sentiment aussi général aurait un poids.",
+   "sens": "pour",
+   "vise": "Une réalité divine en général",
+   "source_citee": "Livre de la Sagesse (13, 5, référence non donnée) ; saint Paul",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-020",
+     "P-016"
+    ],
+    "note": "L'accord du genre humain est la raison de P-020, la beauté qui mène à l'auteur est celle de P-016. Leur réunion n'ajoute pas de prémisse."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a08",
+   "minute": "3:58",
+   "qui": "Olivier Bonnassies",
+   "titre": "Plus la connaissance progresse, plus il est difficile d’être athée",
+   "resume": "Les découvertes s'accumulent et les arguments en faveur de Dieu deviennent plus nombreux et plus précis. L'orateur compare avec la Terre plate, à 25:01 : on peut de moins en moins la défendre parce que les preuves contraires s'ajoutent. Nier Dieu suivrait le même chemin.",
+   "sens": "pour",
+   "vise": "L'idée que le mouvement général des sciences va vers Dieu",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-077",
+     "P-022"
+    ],
+    "note": "Hésitation entre `present` et `nouveau`. C'est l'argument inverse de O-077, où chaque découverte fait reculer Dieu : la raison centrale est la direction prise par l'histoire des connaissances, et aucune entrée ne la défend dans ce sens. Mais P-022 répond déjà qu'un nombre d'indices ne vaut rien sans leur force, que personne ne mesure. La comparaison avec la Terre plate est fragile : ici, les spécialistes ne sont pas d'accord, et 67 % des philosophes interrogés en 2020 penchent vers l'athéisme."
+   },
+   "sources": [
+    "S-023"
+   ]
+  },
+  {
+   "id": "V-03-a09",
+   "minute": "4:06",
+   "qui": "Olivier Bonnassies",
+   "titre": "Être athée oblige à croire des choses incroyables",
+   "resume": "Celui qui nie Dieu devrait accepter toute une liste d'affirmations difficiles, par exemple être certain que l'univers n'a pas eu de début. L'athéisme demanderait donc plus de croyance que la foi.",
+   "sens": "pour",
+   "vise": "L'athéisme présenté comme la position la plus coûteuse à tenir",
+   "source_citee": "aucune",
+   "citation": "il faut croire des tas de choses absolument incroyables",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-151",
+     "P-022"
+    ],
+    "note": "La réponse et la réplique de O-151 traitent ce point : celui qui dit « Dieu n'existe pas » doit donner ses raisons, mais il peut se passer de certitude. L'exemple donné ne marche donc que contre un athée qui se dit certain. P-022 examine le poids total des indices."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a10",
+   "minute": "4:59",
+   "qui": "Olivier Bonnassies",
+   "titre": "Une voix intérieure indique le bien et le mal",
+   "resume": "Chacun peut découvrir en lui une voix qui lui montre le bien, le vrai et la valeur de l'amour. L'orateur y voit la voix de Dieu. C'est la deuxième de ses trois enquêtes, et il reconnaît qu'elle ne mène pas très loin sans révélation.",
+   "sens": "pour",
+   "vise": "Un Dieu qui parle à la conscience de chacun",
+   "source_citee": "aucune ici ; Newman est cité plus loin, à 32:00",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-011",
+     "P-018"
+    ],
+    "note": "P-011 dit déjà que l'obligation ressemble à une exigence venue d'une personne qui a autorité sur tous. La version de Newman part de l'expérience intérieure plutôt que d'une théorie de la morale, mais la raison reste la même."
+   },
+   "sources": [
+    "S-523"
+   ]
+  },
+  {
+   "id": "V-03-a11",
+   "minute": "5:38",
+   "qui": "Olivier Bonnassies",
+   "titre": "Seul le surnaturel signe Dieu, et seul le christianisme l’aurait à ce degré",
+   "resume": "Les révélations se contredisent, il faut donc un critère : un fait que Dieu seul peut produire. L'orateur classe les signes en quatre groupes : la résurrection ; les grandes preuves (prophéties, expansion, Église, saints) ; les signes qui désignent une religion précise ; les phénomènes étranges présents partout. Des prodiges existent ailleurs, mais seulement dans le quatrième groupe. Ils n'annulent donc pas ceux du christianisme.",
+   "sens": "pour",
+   "vise": "Le christianisme comme seule révélation vraie, par le tri des miracles",
+   "source_citee": "Thomas d’Aquin (le surnaturel, signature de Dieu)",
+   "citation": "seul le surnaturel est la véritable signature de Dieu",
+   "rapprochement": {
+    "statut": "meilleure_version",
+    "entrees": [
+     "O-032",
+     "O-147"
+    ],
+    "note": "Même question que O-032 et O-147, avec une réponse de plus. O-032 demande au croyant de montrer pourquoi sa méthode marcherait chez lui. O-147 dit qu'un miracle raconté ne suffit pas à désigner le vrai Dieu. Distinguer les prodiges qui désignent une religion de ceux qui n'en désignent aucune répond à ces deux points. Cela pourrait changer le verdict si le tri était exact, mais il repose sur l'affirmation qu'aucune autre religion n'a de signes de ce genre, contredite par les faits contrôlés ici."
+   },
+   "sources": [
+    "S-499",
+    "S-503",
+    "S-505"
+   ]
+  },
+  {
+   "id": "V-03-a12",
+   "minute": "6:01",
+   "qui": "Olivier Bonnassies",
+   "titre": "La résurrection serait la confirmation donnée par Dieu à Jésus",
+   "resume": "Si Jésus est ressuscité, seul Dieu a pu le faire, et il ne s'agit pas d'un simple retour à la vie mais d'un corps nouveau, qui ne meurt plus. Un tel fait désigne Jésus comme unique et donne du poids à sa promesse d'une vie éternelle. L'orateur dit lui-même que tout dépend de la question : est-ce vrai ?",
+   "sens": "pour",
+   "vise": "L'identité divine de Jésus et sa promesse de vie éternelle",
+   "source_citee": "Les prophètes (terre nouvelle, cieux nouveaux) ; Évangiles",
+   "citation": "si vraiment Jésus est ressuscité, alors là c'est surnaturel au carré",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-033"
+    ],
+    "note": "P-033 mène au Dieu chrétien par la résurrection. Ici le raisonnement est au conditionnel et la preuve est renvoyée au témoignage des apôtres, voir a15."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a13",
+   "minute": "6:39",
+   "qui": "Olivier Bonnassies",
+   "titre": "Jésus est l'homme qui a eu le plus d'influence",
+   "resume": "Aucun homme n'aurait autant marqué le monde. Le christianisme est la première religion et il a coupé l'histoire en deux (29:31). Cette influence montrerait que Jésus est à part. À la fin, l'orateur en tire une conclusion plus modeste : cela justifie au moins une enquête.",
+   "sens": "pour",
+   "vise": "La place unique de Jésus, comme raison de le prendre au sérieux",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-048",
+     "P-020"
+    ],
+    "note": "La raison est le succès historique, comme dans P-048. P-020 rappelle qu'une foule immense peut se tromper. Le christianisme est bien la première religion, avec 28,8 % de l'humanité en 2020 selon Pew. La version modeste, « cela mérite un examen », est raisonnable et ne demande aucun verdict sur Dieu."
+   },
+   "sources": [
+    "S-194"
+   ]
+  },
+  {
+   "id": "V-03-a14",
+   "minute": "7:50",
+   "qui": "Olivier Bonnassies",
+   "titre": "Le témoignage de gens fiables est une preuve",
+   "resume": "Jésus n'aurait jamais demandé de croire sans raison. Thomas avait déjà la parole de dix compagnons, et cela aurait dû lui suffire. Quand des personnes fiables affirment avoir vu quelque chose, c'est une vraie preuve, et la plupart des gens n'en auront pas d'autre.",
+   "sens": "methode",
+   "vise": "L’idée qu’il faudrait voir soi-même pour croire",
+   "source_citee": "Évangile de Jean (épisode de Thomas)",
+   "citation": "c'est même la preuve suprême quand des des gens fiables vous disent",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-146",
+     "O-158"
+    ],
+    "note": "O-146 discute déjà la force d'un témoignage pour un miracle, avec un calcul et la condition d'indépendance des témoins. Le point sur une foi qui ne demande pas la crédulité est dans la réponse de O-158. Dire « preuve suprême » va plus loin que ce que ces entrées accordent."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a15",
+   "minute": "8:17",
+   "qui": "Olivier Bonnassies",
+   "titre": "Les apôtres ont tout supporté pour ce qu’ils disaient avoir vu",
+   "resume": "Des hommes simples et peu courageux auraient changé d'un coup après avoir vu Jésus vivant pendant quarante jours. Ils sont partis souffrir et mourir sans jamais se rétracter. À 20:07, l'orateur précise : on peut mourir pour une idée fausse, mais eux témoignaient d'un fait vu et touché. Un menteur n'irait pas jusque-là.",
+   "sens": "pour",
+   "vise": "La vérité du témoignage sur la résurrection",
+   "source_citee": "Pascal (les histoires dont les témoins se feraient égorger) ; Évangiles",
+   "citation": "au nom de cette vérité qu'ils ont jamais reniée",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-035",
+     "O-148",
+     "P-033"
+    ],
+    "note": "C'est P-035 presque mot pour mot, y compris la différence entre mourir pour une croyance et mourir pour ce qu'on dit avoir vu. La réponse reste la même : la sincérité n'exclut pas l'erreur, et le martyre n'est bien attesté que pour quelques-uns."
+   },
+   "sources": [
+    "S-309"
+   ]
+  },
+  {
+   "id": "V-03-a16",
+   "minute": "8:53",
+   "qui": "Olivier Bonnassies",
+   "titre": "Une expansion sans armes et contre le pouvoir, unique dans l’histoire",
+   "resume": "Le christianisme s'est étendu au milieu des persécutions, contre le pouvoir politique. Toutes les autres grandes expansions seraient passées par la force militaire. La durée de l'Église et sa fécondité, citées à 9:48, vont dans le même sens.",
+   "sens": "pour",
+   "vise": "L'origine divine du christianisme et de l'Église",
+   "source_citee": "aucune ; comparaison avec Alexandre, Gengis Khan, Mahomet, Napoléon, les nazis et les communistes",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-048"
+    ],
+    "note": "P-048 contient déjà l'idée d'un groupe sans armée ni argent qui gagne l'Empire. La comparaison avec les autres expansions est une donnée en plus, mais elle est fausse telle qu'elle est dite, voir les faits. Elle ne peut donc pas renforcer l'argument."
+   },
+   "sources": [
+    "S-500",
+    "S-502"
+   ]
+  },
+  {
+   "id": "V-03-a17",
+   "minute": "9:30",
+   "qui": "Olivier Bonnassies",
+   "titre": "Des milliers de gens disent avoir rencontré Jésus",
+   "resume": "Après la résurrection viendraient des « répliques » : des milliers d'apparitions, de saints, de miracles et de rencontres personnelles. Un ami de l'orateur, à 35:15, dit avoir senti une présence et s'être converti. Un tel nombre de récits ne s'expliquerait pas s'il n'y avait rien.",
+   "sens": "pour",
+   "vise": "Un Christ vivant, qui continue de se manifester",
+   "source_citee": "aucune ; le livre « 1000 raisons de croire en Jésus »",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-018",
+     "P-022"
+    ],
+    "note": "Même raison que P-018 : le grand nombre de personnes qui disent avoir vécu une expérience de Dieu. L'addition de cas est traitée dans P-022."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a18",
+   "minute": "9:47",
+   "qui": "Olivier Bonnassies",
+   "titre": "Des prophéties se sont accomplies",
+   "resume": "L'accomplissement de prophéties fait partie des grandes preuves mises en avant par l'Église, et on ne les trouverait que dans le christianisme. L'orateur les nomme sans donner d'exemple.",
+   "sens": "pour",
+   "vise": "Le Dieu de la Bible, par des annonces réalisées",
+   "source_citee": "aucun texte cité",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-037",
+     "P-038",
+     "P-039"
+    ],
+    "note": "Simple rappel d'un argument déjà examiné sous trois formes. Aucun exemple n'est donné, il n'y a donc rien de plus à contrôler."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a19",
+   "minute": "9:52",
+   "qui": "Olivier Bonnassies",
+   "titre": "Les saints et la vague de charité",
+   "resume": "Le christianisme aurait produit des saints et un mouvement de charité qu'on ne trouverait nulle part ailleurs. Ce serait une preuve lourde, au même rang que l'expansion ou les prophéties.",
+   "sens": "pour",
+   "vise": "L’origine divine du christianisme, par ses fruits",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-050",
+     "O-164",
+     "P-048"
+    ],
+    "note": "Hésitation entre `present` et `nouveau`. P-050 traite « la foi a de bons effets, donc elle est vraie » et O-164 montre un lien moyen très faible entre religion et bonnes actions. Mais la raison ici est l'existence de vies exceptionnelles, pas une moyenne, et cette forme n'est dans aucune entrée. L'orateur ne la développe pas. Le mot « que dans le christianisme » demanderait une comparaison avec d'autres traditions, qu'il ne fait pas."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a20",
+   "minute": "10:03",
+   "qui": "Olivier Bonnassies",
+   "titre": "Des hosties deviennent un morceau de cœur, toujours de groupe AB",
+   "resume": "Dans des miracles eucharistiques, du pain consacré deviendrait du tissu de cœur humain, avec toujours le même groupe sanguin, AB. Cette répétition ne pourrait pas être un hasard.",
+   "sens": "pour",
+   "vise": "La présence réelle du Christ dans l’hostie",
+   "source_citee": "aucune étude citée",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-042"
+    ],
+    "note": "Même conclusion et même raison que P-042, qui donne déjà l'argument du groupe AB et la réponse des analyses récentes."
+   },
+   "sources": [
+    "S-376",
+    "S-377"
+   ]
+  },
+  {
+   "id": "V-03-a21",
+   "minute": "10:14",
+   "qui": "Olivier Bonnassies",
+   "titre": "Les stigmates reproduisent les plaies de Jésus",
+   "resume": "Des personnes portent des plaies aux endroits où Jésus a été percé. Ces plaies ne seraient pas naturelles, et leur place désignerait une religion précise. L'orateur reconnaît que l'endroit varie, parfois le poignet, parfois la main.",
+   "sens": "pour",
+   "vise": "Le Dieu chrétien, par une marque corporelle qui désigne Jésus",
+   "source_citee": "Padre Pio, François d’Assise",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-045",
+     "P-042"
+    ],
+    "note": "Hésitation entre `present` et `nouveau`. Les stigmates ne sont dans aucune entrée. La partie générale de P-045, « inexpliqué ne veut pas dire expliqué par Dieu », s'applique. Mais ni P-045 ni P-042 ne traitent les explications propres à ce cas : plaies que la personne se fait elle-même, maladies de peau, effet de l'image qu'on a de la croix. La variation entre main et poignet, admise par l'orateur, compte plutôt contre l'idée d'une copie exacte."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a22",
+   "minute": "10:36",
+   "qui": "Olivier Bonnassies",
+   "titre": "Dans les apparitions, on voit Jésus ou Marie, jamais Mahomet ni Bouddha",
+   "resume": "Chrétiens, athées, juifs ou musulmans, ceux qui ont une apparition verraient toujours Jésus, Marie ou un saint. Personne n'aurait vu Mahomet, Bouddha ou Moon. La raison serait simple : Jésus et Marie sont vivants, grâce à la résurrection.",
+   "sens": "pour",
+   "vise": "Le christianisme, par le contenu des apparitions",
+   "source_citee": "aucune",
+   "citation": "Il y a jamais aucune apparition de Mahomet ou aucune apparition de Bouddha",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "P-018",
+     "O-037"
+    ],
+    "note": "P-018 additionne les expériences de Dieu, et sa réponse est qu'elles se contredisent. Ici la raison est inverse et précise : elles ne se contrediraient pas, car toutes les apparitions désigneraient le même camp. Cette asymétrie n'est dans aucune entrée, et la réponse de P-018 ne suffit pas, puisqu'elle affirme le contraire sans parler des apparitions. Il faut une réponse de fait : des apparitions de Mahomet et de bouddhas sont bien rapportées, voir les faits. L'argument est donc nouveau, mais sa prémisse est fausse telle qu'elle est dite."
+   },
+   "sources": [
+    "S-503",
+    "S-504",
+    "S-505"
+   ]
+  },
+  {
+   "id": "V-03-a23",
+   "minute": "11:16",
+   "qui": "Olivier Bonnassies",
+   "titre": "Corps conservés, lévitations, bilocations : le surnaturel existe",
+   "resume": "Des corps qui ne se décomposent pas, des personnes vues à deux endroits ou soulevées du sol, des expériences de mort imminente : ces faits montreraient que la matière n'est pas tout. L'orateur admet qu'on en rapporte dans beaucoup de traditions.",
+   "sens": "pour",
+   "vise": "L’existence de faits surnaturels, sans désigner une religion",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-045",
+     "P-046",
+     "O-147"
+    ],
+    "note": "Autres exemples d'une même raison : un fait inexpliqué aurait une cause surnaturelle. P-045 y répond déjà. O-147 ajoute que des prodiges rapportés partout ne désignent aucun Dieu, ce que l'orateur accorde."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a24",
+   "minute": "12:28",
+   "qui": "Olivier Bonnassies",
+   "titre": "Les raisons ne suffisent pas : il faut aussi être disposé et choisir",
+   "resume": "Si les raisons sont si fortes, pourquoi des gens informés ne croient-ils pas ? Parce que la foi demande trois choses : des raisons, une disposition intérieure et un choix libre. Des intérêts, un entourage ou des renoncements peuvent freiner. L'orateur ajoute que certains cherchent sincèrement et n'ont pas encore trouvé.",
+   "sens": "pour",
+   "vise": "L’objection tirée des gens intelligents qui ne croient pas",
+   "source_citee": "John Henry Newman, « Grammaire de l’assentiment »",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-026",
+     "O-033",
+     "O-029"
+    ],
+    "note": "Réponse déjà discutée : O-026 traite les incroyants sincères et le délai, O-029 la liberté laissée par Dieu. L'orateur évite la forme la plus faible, puisqu'il admet qu'on peut chercher honnêtement sans croire. L'argument vaut aussi dans l'autre sens : un croyant a lui aussi des intérêts et un entourage."
+   },
+   "sources": [
+    "S-522"
+   ]
+  },
+  {
+   "id": "V-03-a25",
+   "minute": "14:48",
+   "qui": "Olivier Bonnassies",
+   "titre": "Nous avons besoin d’aimer, donc besoin de Jésus",
+   "resume": "Nous sommes faits à l'image d'un Dieu qui est amour. C'est pourquoi nous avons besoin d'aimer et d'être aimés, et notre bonheur se trouve là. Jésus répond à ce besoin. L'orateur ajoute aussitôt que le besoin ne suffit pas et que la question reste celle de la vérité.",
+   "sens": "pour",
+   "vise": "Un Dieu amour, qui répond au besoin humain",
+   "source_citee": "Bible (l’homme à l’image de Dieu, Dieu est amour)",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-017"
+    ],
+    "note": "Même raison que P-017 : un désir profond correspondrait à un objet réel. La réponse de P-017 et celle de O-040 sur les croyances nées du besoin s'appliquent."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a26",
+   "minute": "15:11",
+   "qui": "Olivier Bonnassies (objection qu’il rapporte)",
+   "titre": "4 000 religions fausses, ou 3 999 ?",
+   "resume": "Il existerait environ 4 000 religions. Le croyant en rejette déjà 3 999 : l'athée n'en retire qu'une de plus. L'orateur trouve que la remarque n'est pas entièrement fausse, car des religions qui se contredisent ne peuvent pas être toutes vraies.",
+   "sens": "contre",
+   "vise": "La prétention d’une religion à être la seule vraie",
+   "source_citee": "plaisanterie attribuée aux athées",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-034",
+     "O-032"
+    ],
+    "note": "C'est le slogan de O-034, avec un nombre. La réponse est la même : rejeter tous les suspects sauf un n'oblige pas à innocenter le dernier."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a27",
+   "minute": "15:32",
+   "qui": "Olivier Bonnassies",
+   "titre": "Des religions qui se contredisent ne peuvent pas être toutes vraies",
+   "resume": "Christianisme et islam sont en désaccord sur Dieu, sur Jésus, sur Mahomet, sur le livre, sur la ville sainte et sur la loi. Les deux peuvent être faux, mais ils ne peuvent pas être vrais ensemble. Il faut donc chercher et comparer les preuves au lieu de dire que tout se vaut.",
+   "sens": "methode",
+   "vise": "L’idée que toutes les religions se valent",
+   "source_citee": "aucune ; comparaison entre christianisme et islam",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-032"
+    ],
+    "note": "O-032 accorde ce point : une seule de ces doctrines au plus peut être vraie, et cela se juge au cas par cas. Dire que les deux religions ne sont d'accord « sur rien » est exagéré : un Dieu unique et créateur, par exemple, leur est commun."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a28",
+   "minute": "16:06",
+   "qui": "Olivier Bonnassies",
+   "titre": "L’islam s’expliquerait entièrement par des causes humaines",
+   "resume": "L'orateur soutient qu'aucun fait surnaturel n'appuie l'islam et que son histoire se comprend par des intérêts humains. L'islam serait donc une création des hommes. Il l'affirme ici sans détailler.",
+   "sens": "contre",
+   "vise": "L’origine divine de l’islam",
+   "source_citee": "aucune ; débats de l’orateur avec des musulmans",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-152",
+     "O-032"
+    ],
+    "note": "Le raisonnement « aucune preuve surnaturelle, donc origine humaine » est celui de O-152, appliqué à une religion. Une autre religion ne rend pas un argument nouveau. Il faut le même critère partout : des explications humaines existent aussi pour l'expansion du christianisme (P-048). Des musulmans avancent de leur côté des signes, comme celui examiné en P-049. Dire qu'il n'y en a aucun demande de les étudier un par un."
+   },
+   "sources": [
+    "S-383"
+   ]
+  },
+  {
+   "id": "V-03-a29",
+   "minute": "17:50",
+   "qui": "Olivier Bonnassies et Alberto Maalouf",
+   "titre": "Seule l’Église catholique enquêterait à fond sur ses miracles",
+   "resume": "Avant de déclarer un saint, un diocèse puis Rome enquêtent séparément pendant des années, et il faut ensuite des miracles contrôlés. À Lourdes, la guérison doit être soudaine, complète, durable et sans explication. Aucune autre religion ne ferait ce travail. Les miracles retenus seraient donc bien plus sûrs que de simples récits.",
+   "sens": "pour",
+   "vise": "La fiabilité des miracles reconnus par l’Église",
+   "source_citee": "Dicastère pour les causes des saints ; règles de Lourdes",
+   "citation": "Personne ne fait ça dans le ailleurs que dans l'Église chrétienne",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-045"
+    ],
+    "note": "P-045 part déjà des enquêtes médicales de Lourdes et du petit nombre de cas retenus. La procédure des saints est un second exemple de la même raison. La réponse reste valable : « inexpliqué » ne veut pas dire « expliqué par Dieu », et des historiens relèvent des diagnostics douteux. L'enquête est aussi menée par l'institution intéressée au résultat."
+   },
+   "sources": [
+    "S-506",
+    "S-507",
+    "S-137"
+   ]
+  },
+  {
+   "id": "V-03-a30",
+   "minute": "20:03",
+   "qui": "Alberto Maalouf",
+   "titre": "Des extrémistes meurent aussi pour une croyance fausse",
+   "resume": "L'animateur remarque qu'on peut être convaincu d'une chose fausse et que des extrémistes meurent pour leurs croyances. Mourir pour une idée ne prouve donc pas qu'elle est vraie. L'invité répond par la différence entre une idée transmise et un fait vu.",
+   "sens": "contre",
+   "vise": "La valeur du martyre comme preuve",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-035",
+     "O-148"
+    ],
+    "note": "L'objection et sa réponse sont toutes deux dans P-035."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a31",
+   "minute": "20:44",
+   "qui": "Olivier Bonnassies",
+   "titre": "Douze hommes ont vécu avec Jésus : ils ne pouvaient pas se tromper de personne",
+   "resume": "Jésus a choisi douze hommes qui ont partagé sa vie pendant trois ans et demi. Ils le connaissaient assez bien pour certifier que l'homme revu après la mort était le même, et pas un autre. Ce serait le sens de ce long temps passé ensemble.",
+   "sens": "pour",
+   "vise": "L’identité entre le crucifié et celui que les disciples disent avoir revu",
+   "source_citee": "Évangiles (appel des Douze)",
+   "citation": null,
+   "rapprochement": {
+    "statut": "meilleure_version",
+    "entrees": [
+     "P-035",
+     "P-033",
+     "O-145"
+    ],
+    "note": "Même raison centrale que P-035, avec une prémisse en plus. La réponse de P-035 est qu'un témoin sincère peut se tromper : l'argument vise justement cette porte, en disant que des proches ne confondent pas un ami avec un autre. Il écarte bien la confusion de personne. Il n'écarte pas les visions de deuil (O-145), où l'on reconnaît aussi un proche. De plus, les Évangiles racontent eux-mêmes que des disciples n'ont pas reconnu Jésus tout de suite (Luc 24, 16 ; Jean 20, 14)."
+   },
+   "sources": [
+    "S-512",
+    "S-513"
+   ]
+  },
+  {
+   "id": "V-03-a32",
+   "minute": "22:50",
+   "qui": "Olivier Bonnassies",
+   "titre": "Des musulmans et des juifs se convertissent après une rencontre soudaine",
+   "resume": "Des musulmans se convertissent. Un juif très pratiquant, qui n'aurait jamais entendu parler de Jésus, aurait entendu une voix lui dire que Jésus est le Messie. De tels retournements n'arriveraient que pour le Christ.",
+   "sens": "pour",
+   "vise": "Le Christ vivant, par des conversions que rien n’annonçait",
+   "source_citee": "récits que l’orateur dit connaître",
+   "citation": "ça n'arrive que pour le Christ",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-037",
+     "P-018"
+    ],
+    "note": "O-037 vise exactement cet usage des conversions et rappelle qu'il y en a dans toutes les directions, y compris vers l'incroyance. Le mot « que pour le Christ » n'est appuyé sur aucune comparaison."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a33",
+   "minute": "25:28",
+   "qui": "Olivier Bonnassies",
+   "titre": "Le linceul de Turin porte une image unique",
+   "resume": "On aurait exhumé des dizaines de milliers de linceuls, et un seul porte une image. Cette image serait exceptionnelle à tout point de vue, ce que la science n'aurait montré qu'à partir du XIXe siècle.",
+   "sens": "pour",
+   "vise": "Le linceul comme trace de Jésus et de sa résurrection",
+   "source_citee": "« la science », sans étude nommée",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-041"
+    ],
+    "note": "P-041 traite le linceul et reconnaît que l'origine de l'image reste discutée. L'unicité de l'image est un détail en plus : elle rend l'objet curieux, elle ne donne ni sa date ni sa cause. L'orateur ne parle pas de la datation au carbone 14."
+   },
+   "sources": [
+    "S-374",
+    "S-514"
+   ]
+  },
+  {
+   "id": "V-03-a34",
+   "minute": "25:50",
+   "qui": "Olivier Bonnassies",
+   "titre": "Maria Valtorta aurait décrit des faits qu’elle ne pouvait pas connaître",
+   "resume": "Cette femme malade, qui ne quittait pas son lit, a décrit la vie de Jésus dans des centaines de scènes. Elles seraient assez précises pour en tirer un calendrier. Elle ne connaissait pas la Terre sainte, et des découvertes auraient ensuite confirmé ses détails. Elle les aurait donc reçus d'en haut.",
+   "sens": "pour",
+   "vise": "L’origine surnaturelle de ses visions, donc la vérité de la vie de Jésus qu’elles racontent",
+   "source_citee": "Maria Valtorta ; « la science » et des découvertes archéologiques non nommées",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-049",
+     "P-047"
+    ],
+    "note": "Hésitation entre `present` et `nouveau`. La forme est celle de P-049 : un texte dit ce que son auteur ne pouvait pas savoir. P-047 ajoute qu'un décor exact ne prouve pas le récit. Mais ces réponses portent sur des textes anciens. Ici il faudrait savoir ce qu'une Italienne des années 1940 pouvait lire, et compter aussi les erreurs, ce que l'orateur ne fait pas. Le Vatican a rappelé en 2025 que ces visions ne peuvent pas être tenues pour surnaturelles."
+   },
+   "sources": [
+    "S-516",
+    "S-517"
+   ]
+  },
+  {
+   "id": "V-03-a35",
+   "minute": "26:11",
+   "qui": "Olivier Bonnassies et Alberto Maalouf",
+   "titre": "À Zeitoun, une foule a vu Marie sur une église",
+   "resume": "Au Caire, des garagistes musulmans auraient vu une forme lumineuse sur le toit d'une église. Jusqu'à 250 000 personnes, chrétiennes et musulmanes, l'auraient vue ensuite. La police, qui croyait à un trucage, aurait fait couper le courant sur 15 km, et la forme serait apparue quand même. Des images existeraient.",
+   "sens": "pour",
+   "vise": "Un signe public et surnaturel en faveur du christianisme",
+   "source_citee": "témoins, police, photos et vidéos ; aucune référence donnée",
+   "citation": null,
+   "rapprochement": {
+    "statut": "meilleure_version",
+    "entrees": [
+     "P-043"
+    ],
+    "note": "Même raison centrale que P-043 à Fatima : un signe vu par une foule, avec des témoins non croyants. Mais plusieurs réponses de P-043 ne marchent pas ici : il ne s'agit pas du soleil, le phénomène aurait duré des mois et non une journée, et des photos montreraient la lumière elle-même. Ces données pourraient changer le verdict si elles étaient établies. Les sources ouvertes se contredisent sur plusieurs points, voir les faits."
+   },
+   "sources": [
+    "S-519",
+    "S-521",
+    "S-518"
+   ]
+  },
+  {
+   "id": "V-03-a36",
+   "minute": "27:11",
+   "qui": "Olivier Bonnassies",
+   "titre": "Les signes sont rares et cachés : il faut les chercher",
+   "resume": "Il y aurait des milliers de raisons de croire, mais noyées parmi des milliards de milliards d'événements. On peut passer sa vie à côté si l'on ne cherche pas. Dieu laisserait un voile pour respecter la liberté de chacun.",
+   "sens": "pour",
+   "vise": "L’objection « si Dieu existait, on le verrait »",
+   "source_citee": "Évangile (« qui cherche trouve »)",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-029",
+     "O-152",
+     "O-048"
+    ],
+    "note": "La liberté et le Dieu discret sont dans O-029, l'absence de traces évidentes dans O-152. L'argument se retourne en partie : parmi un nombre aussi immense d'événements, des coïncidences étonnantes sont attendues sans aucun miracle. C'est la leçon de O-048 : il faut compter aussi le reste."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a37",
+   "minute": "28:53",
+   "qui": "Olivier Bonnassies (objection qu’il rapporte)",
+   "titre": "Le christianisme ressemble à un conte de fées",
+   "resume": "Les bons récompensés, les proches retrouvés, le bonheur sans fin : la promesse est si belle qu'on pense au Père Noël. L'orateur reconnaît que cette beauté rend méfiant, et il en tire la nécessité d'une enquête sur les raisons de croire.",
+   "sens": "contre",
+   "vise": "La promesse d’une éternité heureuse",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-040"
+    ],
+    "note": "C'est O-040 : une croyance qui tombe exactement sur nos désirs est suspecte, sans être fausse pour autant. La conclusion de l'orateur, chercher de meilleures preuves, est aussi celle de la réplique de O-040."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a38",
+   "minute": "33:27",
+   "qui": "un auditeur, cité par Olivier Bonnassies",
+   "titre": "S’il y avait des preuves, tout incroyant serait inculte, idiot ou méchant",
+   "resume": "Si l'existence de Dieu était prouvée, l'incroyant aurait trois explications : il ne connaît pas les preuves, il ne les comprend pas, ou il les refuse par mauvaise volonté. Aucune ne convient à beaucoup de gens honnêtes et instruits. Ce ne seraient donc pas de vraies preuves.",
+   "sens": "contre",
+   "vise": "L’affirmation qu’il existe de vraies preuves de Dieu",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-033",
+     "O-159"
+    ],
+    "note": "Même raison centrale que O-033 et O-159 : des gens aussi compétents et honnêtes pensent le contraire. La forme en trois cas la rend plus frappante, sans ajouter de prémisse."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-03-a39",
+   "minute": "33:45",
+   "qui": "Olivier Bonnassies",
+   "titre": "On ne change pas de vision du monde en cinq minutes",
+   "resume": "Chacun vit dans une vision du monde cohérente, reçue depuis l'enfance. Même les savants ont d'abord refusé des idées nouvelles, puis en ont eu peur, avant de les trouver évidentes. Un incroyant peut donc résister à de bonnes raisons sans être ni idiot ni méchant. L'orateur dit avoir lui-même mis trois ans à changer.",
+   "sens": "pour",
+   "vise": "L’objection précédente : le désaccord ne viendrait ni de l’ignorance ni de la méchanceté",
+   "source_citee": "Saint Paul (le voile) ; Thomas Kuhn, « La structure des révolutions scientifiques »",
+   "citation": null,
+   "rapprochement": {
+    "statut": "meilleure_version",
+    "entrees": [
+     "O-033",
+     "O-159"
+    ],
+    "note": "Une réponse de plus à O-033 et O-159, qui ne donnent pas d'explication du désaccord. Elle est utile, car elle n'accuse personne. Mais elle vaut dans les deux sens : un croyant est lui aussi dans une vision du monde reçue, ce que l'orateur admet à 32:28. Elle explique qu'on puisse résister à une vérité comme à une erreur, sans dire laquelle des deux est en jeu. Les trois étapes attribuées à l'histoire des sciences n'ont pas été retrouvées dans la présentation de Kuhn consultée."
+   },
+   "sources": [
+    "S-524"
+   ]
+  }
+ ],
+ "faits": [
+  {
+   "minute": "1:48",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Le réglage de l'univers est aussi improbable que gagner au loto tous les jours pendant 25 ans.",
+   "constat": "non_verifiable",
+   "explication": "Calcul refait : la FDJ donne 1 chance sur 19 068 840 pour le gros lot. Le gagner 9 131 jours de suite fait environ une chance sur 10^66 477. L'orateur ne dit pas quelle mesure donnerait ce nombre. Les écarts cités par l'encyclopédie de Stanford pour l'énergie du vide vont de 10^50 à 10^123, soit 7 à 17 gros lots de suite et non 25 ans. Le nombre de Penrose (P-028), lui, dépasse de très loin 25 ans. L'image ne correspond donc à aucun calcul identifié, et une improbabilité suppose de toute façon un tirage au sort des constantes, que personne ne connaît.",
+   "sources": [
+    "S-497",
+    "S-028"
+   ]
+  },
+  {
+   "minute": "2:33",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Sur tous les continents et dans tous les siècles, les gens vivent la même chose dans une expérience de mort imminente.",
+   "constat": "imprecis",
+   "explication": "La synthèse de Bruce Greyson (2015), favorable à l'étude de ces récits, dit que rencontrer d'autres êtres et d'autres lieux semble presque universel. Mais le tunnel et la revue de vie viennent surtout de cultures chrétiennes et bouddhistes et sont rares chez les peuples autochtones d'Amérique du Nord, d'Australie et du Pacifique. Il y a donc un fond commun et de vraies différences.",
+   "sources": [
+    "S-498"
+   ]
+  },
+  {
+   "minute": "5:42",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Pour Thomas d'Aquin, le surnaturel est la signature de Dieu.",
+   "constat": "exact",
+   "explication": "Dans la Somme (IIIa, question 43, article 1), Thomas écrit que des œuvres que Dieu seul peut faire confirment un enseignement, comme le sceau de l'anneau du roi garantit une lettre. Le mot « signature » résume bien cette image.",
+   "sources": [
+    "S-499"
+   ]
+  },
+  {
+   "minute": "8:33",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Les apôtres sont partis partout donner leur vie, et c'est attesté de manière historique.",
+   "constat": "imprecis",
+   "explication": "Sean McDowell, qui défend cet argument, ne donne la plus haute probabilité de martyre qu'à quatre personnes : Pierre, Paul et les deux Jacques. Thomas serait plus probable que non. Il écrit qu'on ne peut pas montrer que tous sont morts martyrs. Il retient en revanche leur volonté de souffrir et l'absence de rétractation connue.",
+   "sources": [
+    "S-309"
+   ]
+  },
+  {
+   "minute": "9:07",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Toutes les autres grandes expansions sont passées par la force militaire ; celle du christianisme est unique.",
+   "constat": "faux",
+   "explication": "Le bouddhisme est arrivé en Chine par des moines qui suivaient les routes de la soie et ont trouvé leur public chez les marchands. L'islam s'est aussi étendu en Asie du Sud-Est surtout par le commerce, sans grande conquête. De son côté, le christianisme a parfois été imposé : le règlement de Charlemagne pour la Saxe punit de mort celui qui refuse le baptême. L'orateur a raison pour les trois premiers siècles chrétiens, pas pour la comparaison générale.",
+   "sources": [
+    "S-500",
+    "S-501",
+    "S-502"
+   ]
+  },
+  {
+   "minute": "10:11",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Dans les miracles eucharistiques, le sang est toujours du groupe AB.",
+   "constat": "imprecis",
+   "explication": "L'étude polonaise de 2025 a examiné 25 cas : aucun n'a montré la présence de sang humain, donc aucun groupe sanguin n'y est établi. Le groupe AB est annoncé pour quelques cas célèbres, et l'étude de Kearse et Ligaj examine les limites de ces analyses. « Toujours pareil » ne décrit pas l'ensemble des cas.",
+   "sources": [
+    "S-377",
+    "S-376"
+   ]
+  },
+  {
+   "minute": "10:50",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Il n'y a jamais eu d'apparition de Mahomet ni de Bouddha.",
+   "constat": "faux",
+   "explication": "Ahmad al-Tijani a fondé la grande confrérie soufie Tijaniyya après avoir dit, en 1781, voir Mahomet et recevoir son ordre. La Dar al-Ifta d'Égypte, institution musulmane officielle, cite des savants pour qui l'on peut voir le Prophète éveillé ou en rêve. En Chine, les groupes liés au moine Huiyuan méditaient sur le bouddha Amitabha pour en recevoir des visions, et Shandao était vénéré pour ses visions. Ces récits ne sont pas prouvés pour autant, mais ils existent, comme les récits chrétiens.",
+   "sources": [
+    "S-503",
+    "S-504",
+    "S-505"
+   ]
+  },
+  {
+   "minute": "18:40",
+   "qui": "Olivier Bonnassies et Alberto Maalouf",
+   "affirmation": "L'Église enquête avec un avocat du diable, un saint coûte un million d'euros, et une guérison de Lourdes doit être instantanée et durer dix ans.",
+   "constat": "imprecis",
+   "explication": "La double enquête, l'examen séparé des miracles et l'avis de médecins sont exacts. Mais l'opposant officiel appelé avocat du diable a disparu avec la réforme de 1983 : le promoteur de la foi existe encore, avec un autre rôle. Le coût moyen publié d'après des documents du Vatican est d'environ 500 000 euros pour une béatification. À Lourdes, la guérison soudaine et sans rechute fait partie des règles anciennes, mais des historiens notent que 8 des 25 guérisons étudiées entre 1947 et 1976 ont pris des jours, des mois ou des années, et que ces règles semblent abandonnées depuis 2006-2008. Le délai de dix ans n'a pas été retrouvé dans les sources ouvertes.",
+   "sources": [
+    "S-506",
+    "S-507",
+    "S-508",
+    "S-137"
+   ]
+  },
+  {
+   "minute": "20:07",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Pascal dit ne croire que les histoires dont les témoins se feraient égorger.",
+   "constat": "exact",
+   "explication": "La phrase est bien dans les Pensées (fragment 593 de l'édition Brunschvicg). Elle vient dans une note sur l'histoire de la Chine, où Pascal compare la Chine et Moïse, et non à propos des apôtres.",
+   "sources": [
+    "S-509"
+   ]
+  },
+  {
+   "minute": "20:57",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Les douze ont tous constaté la mort de Jésus et sont tous témoins de la résurrection.",
+   "constat": "imprecis",
+   "explication": "L'Évangile de Marc raconte que tous l'abandonnèrent à l'arrestation (14, 50). Il ne cite à la croix que des femmes qui regardent de loin, et deux d'entre elles voient où on le met (15, 40-47). Jean place un disciple au pied de la croix. Que les autres aient su Jésus mort est vraisemblable, mais les textes n'en font pas des témoins directs.",
+   "sources": [
+    "S-510",
+    "S-511"
+   ]
+  },
+  {
+   "minute": "25:36",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "On a exhumé des dizaines de milliers de linceuls, et aucun autre ne porte d'image.",
+   "constat": "imprecis",
+   "explication": "Pris à la lettre, c'est faux : l'Égypte romaine a laissé des linceuls de lin peints avec le portrait du mort, comme celui du musée Getty (220-250). L'orateur pense sans doute à une empreinte de corps non peinte ; dans ce sens plus étroit, nous n'avons pas trouvé de second cas. Le drap est connu en Occident depuis les années 1350, et c'est bien une photo de 1898 qui a lancé son étude moderne.",
+   "sources": [
+    "S-514",
+    "S-515",
+    "S-374"
+   ]
+  },
+  {
+   "minute": "25:52",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Maria Valtorta a décrit des faits qu'elle ne pouvait pas connaître, et la science permet aujourd'hui de le prouver.",
+   "constat": "non_verifiable",
+   "explication": "L'orateur ne nomme aucune étude, et aucune vérification indépendante n'a été trouvée dans le temps de ce travail. Ce qui est établi : le dicastère pour la Doctrine de la foi a rappelé le 22 février 2025 que ces visions ne peuvent pas être tenues pour surnaturelles et sont des formes littéraires. Un critique jésuite, Mitch Pacwa, relève des erreurs, dont des tournevis à l'époque de Jésus. Le passage reproduit n'a pas été contrôlé dans l'ouvrage.",
+   "sources": [
+    "S-516",
+    "S-517"
+   ]
+  },
+  {
+   "minute": "26:16",
+   "qui": "Olivier Bonnassies et Alberto Maalouf",
+   "affirmation": "À Zeitoun, 250 000 personnes ont vu une forme lumineuse, malgré une coupure de courant sur 15 km, et des vidéos existent.",
+   "constat": "non_verifiable",
+   "explication": "Établi : en 1968, des foules, des étrangers et la presse sont venus pendant des mois, comme le rapporte l'anthropologue Cynthia Nelson, et l'Église copte a reconnu les faits. Non établi : le nombre de témoins va de 250 000 à plus d'un million selon les auteurs. La coupure ou la fouille porte sur 15 miles (24 km) dans les récits catholiques, sans source d'origine. Un article catholique parle d'images diffusées à la télévision égyptienne, alors qu'une enquête sceptique n'a trouvé aucun film. Aucune explication naturelle proposée ne fait non plus l'unanimité.",
+   "sources": [
+    "S-518",
+    "S-519",
+    "S-520",
+    "S-521"
+   ]
+  },
+  {
+   "minute": "32:00",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Newman, proclamé docteur de l'Église, appelle la conscience le premier vicaire du Christ.",
+   "constat": "exact",
+   "explication": "Léon XIV l'a proclamé docteur de l'Église le 1er novembre 2025. Dans sa Lettre au duc de Norfolk, Newman écrit que la conscience est « the aboriginal Vicar of Christ », le vicaire premier, d'origine. La formule de l'orateur est fidèle.",
+   "sources": [
+    "S-522",
+    "S-523"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "0:21",
+   "lu": "Il est rationnel de pas croire en Dieu",
+   "probable": "il est irrationnel de ne pas croire en Dieu (dit clairement à 22:11)",
+   "effet": "sens inversé par les sous-titres ; aucun argument n’en dépend"
+  },
+  {
+   "minute": "1:01",
+   "lu": "la question de l’évnisme",
+   "probable": "la question de Leibniz",
+   "effet": "source citée dans a01"
+  },
+  {
+   "minute": "2:52",
+   "lu": "une dernière petite euh preuve qui est fi Yves Dupont",
+   "probable": "une dernière petite preuve ; Yves Dupont a publié un livre",
+   "effet": "auteur cité dans a06 ; titre et auteur vus dans des résultats de recherche de libraires, aucune page ouverte"
+  },
+  {
+   "minute": "3:44",
+   "lu": "font par analogie contempler leur hauteur",
+   "probable": "font contempler par analogie leur auteur (Sagesse 13, 5)",
+   "effet": "a07, sens rétabli par la citation"
+  },
+  {
+   "minute": "9:15",
+   "lu": "c’est toujours la militaire",
+   "probable": "c’est toujours la force militaire, ou la conquête militaire",
+   "effet": "a16 ; le sens est clair, la fin de phrase manque"
+  },
+  {
+   "minute": "22:45",
+   "lu": "ressusciter des morts, pas une personne mais 50000",
+   "probable": "ressuscité des morts, vu non par une personne mais par 50 000",
+   "effet": "chiffre douteux et sans source ; a32 ne s’appuie pas dessus"
+  },
+  {
+   "minute": "25:52",
+   "lu": "il y a 7 700 visions",
+   "probable": "peut-être « il y a sept… 700 visions », un mot repris",
+   "effet": "a34 : nous écrivons « des centaines de scènes », sans choisir un nombre"
+  },
+  {
+   "minute": "33:12",
+   "lu": "Dieu, la science, l’épreuve",
+   "probable": "Dieu, la science, les preuves",
+   "effet": "titre du livre de l’orateur, sans effet"
+  },
+  {
+   "minute": "33:29",
+   "lu": "je suis un culte",
+   "probable": "je suis inculte",
+   "effet": "a38, sens rétabli"
+  },
+  {
+   "minute": "34:28",
+   "lu": "si le soleil du toit tu es c’est nul",
+   "probable": "sans doute : si le Soleil était au centre ; on lui répond que c’est nul",
+   "effet": "a39, sans effet sur l’argument"
+  }
+ ],
+ "limites": "Vidéo publiée par la chaîne qui porte le nom du livre présenté : c'est une présentation, sans contradicteur. V-04 a le même invité, Olivier Bonnassies, et s'appuie sur le même livre de science : V-03 et V-04 ne comptent pas pour deux sources indépendantes. Les 40 premières secondes sont un montage d'extraits ; les arguments y sont repris, et la minute notée est celle où ils sont exposés dans l'entretien. Les sous-titres automatiques ne disent pas qui parle : l'attribution à l'un ou à l'autre est faite d'après le sens, et elle est moins sûre pour Lourdes (19:02) et Zeitoun (26:11). Beaucoup de preuves sont seulement nommées, avec renvoi au livre : la fiche juge ce qui est dit dans la vidéo, pas les dossiers du livre, qui n'ont pas été ouverts. Pour Zeitoun et Maria Valtorta, aucune étude indépendante complète n'a été lue."
+}

@@ -1,0 +1,276 @@
+{
+ "id": "V-10",
+ "url": "https://www.youtube.com/watch?v=eTiHfDK_CFA",
+ "titre_reel": "Peut on prouver l'existence de Dieu ?",
+ "chaine": "Kurious",
+ "date_publication": "2019-05-07",
+ "duree_s": 229,
+ "vues": 15241,
+ "langue": "fr",
+ "categorie": "croyante",
+ "tradition": "aucune annoncée",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-10.txt",
+  "sha256": "1266b3d63cb125fcdb64b342756d2982b65f1449055af624d1ddd844d006276e",
+  "lecture": "entière, de 0:00 à la fin (3:49)"
+ },
+ "intervenants": [
+  {
+   "nom": "intervenant 1",
+   "role": "voix de la chaîne Kurious, non nommée dans la vidéo ni dans la description"
+  }
+ ],
+ "resume": "Courte présentation de six arguments classiques pour l'existence de Dieu : ontologique, cosmologique, par l'ordre du monde, moral, par les traits propres à l'homme, et par l'accord des peuples. L'orateur refuse le mot « preuves », car Dieu ne peut pas être vérifié. Il ajoute que cela ne gêne pas les croyants, puisque Dieu dépasse le monde. L'absence de preuve ne montre pas non plus que Dieu n'existe pas. Il conclut que ces arguments ressemblent à des indices laissés par Dieu, et qu'il paraît raisonnable d'y croire. Une vidéo suivante doit comparer le polythéisme et le monothéisme.",
+ "arguments": [
+  {
+   "id": "V-10-a01",
+   "minute": "0:23",
+   "qui": "intervenant 1 (voix de la chaîne Kurious)",
+   "titre": "L'argument ontologique",
+   "resume": "Dieu est parfait, donc il a toutes les qualités de la perfection. L'existence en fait partie, car une chose qui n'existe pas n'est pas parfaite. Dieu existe donc nécessairement.",
+   "sens": "pour",
+   "vise": "Existence d'un être parfait, tirée de sa définition",
+   "source_citee": "aucune",
+   "citation": "ce qui n'existe pas n'est pas parfait",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-001"
+    ],
+    "note": "Même passage de la définition à l'existence que P-001."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-10-a02",
+   "minute": "0:40",
+   "qui": "intervenant 1 (voix de la chaîne Kurious)",
+   "titre": "L'argument cosmologique",
+   "resume": "Tout ce qui existe a une cause : j'existe grâce à mes parents, eux grâce aux leurs, et ainsi de suite. L'univers existe, il a donc une cause. Pour ne pas remonter sans fin, il faut s'arrêter à une cause qui n'a pas de cause et qui a en elle-même sa raison d'être. On l'appelle Dieu.",
+   "sens": "pour",
+   "vise": "Une cause première sans cause",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-004",
+     "P-008",
+     "O-157"
+    ],
+    "note": "P-004 traite la cause première et P-008 le début de l'univers. La vidéo part d'une règle plus faible que ces deux entrées : si tout ce qui existe a une cause, la cause première n'échappe à la règle que par exception. L'objection de O-157 (et qui a créé Dieu ?) la touche donc directement."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-10-a03",
+   "minute": "1:13",
+   "qui": "intervenant 1 (voix de la chaîne Kurious)",
+   "titre": "L'ordre du monde suppose une intelligence",
+   "resume": "La nature est trop complexe et trop bien ordonnée pour ne pas venir d'un esprit très sage et très puissant. Voltaire compare l'univers à une horloge, qui ne va pas sans horloger.",
+   "sens": "pour",
+   "vise": "Une intelligence à l'origine de l'ordre de la nature",
+   "source_citee": "Voltaire, vers sur l'horloge et l'horloger",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-007"
+    ],
+    "note": "Argument de P-007, sous sa forme ancienne. La réponse de O-084 (la sélection naturelle) vaut pour la partie qui concerne le vivant."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-10-a04",
+   "minute": "1:33",
+   "qui": "intervenant 1 (voix de la chaîne Kurious)",
+   "titre": "L'argument moral",
+   "resume": "Sans Dieu, la morale n'aurait pas de raison d'être. Or elle existe. Dieu existe donc, puisque c'est lui qui lui donne un sens.",
+   "sens": "pour",
+   "vise": "Un Dieu source de la morale",
+   "source_citee": "aucune",
+   "citation": "c'est lui qui donne du sens à la morale",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-011"
+    ],
+    "note": "C'est P-011, en version très courte. La vidéo ne distingue pas l'existence de morales humaines, que personne ne nie, et celle de devoirs valables pour tous, qui est le point discuté."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-10-a05",
+   "minute": "1:45",
+   "qui": "intervenant 1 (voix de la chaîne Kurious)",
+   "titre": "Un esprit et un sens moral ne peuvent pas venir de nulle part",
+   "resume": "L'homme se distingue du reste de la nature par sa personnalité, son esprit et son sens moral. Ces traits doivent avoir une origine. Il faut donc un Dieu qui soit lui aussi une personne, capable de penser et de juger le bien.",
+   "sens": "pour",
+   "vise": "Un Dieu personnel, à l'origine de l'esprit humain",
+   "source_citee": "« argument anthropologique », sans auteur",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-013",
+     "P-011"
+    ],
+    "note": "Même conclusion que P-013 (un esprit créateur à l'origine du nôtre) et même raison : la nature seule n'y suffirait pas. La vidéo ajoute l'idée qu'une cause doit posséder ce qu'elle donne. C'est la règle de Descartes en V-06-a02, et elle n'est discutée dans aucune entrée. Elle est contestable, car un effet peut avoir des qualités que ses causes n'ont pas."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-10-a06",
+   "minute": "2:05",
+   "qui": "intervenant 1 (voix de la chaîne Kurious)",
+   "titre": "L'accord des peuples",
+   "resume": "Tous les peuples auraient une religion, sous une forme ou une autre. Ce serait le signe qu'une forme de divinité existe.",
+   "sens": "pour",
+   "vise": "Une réalité divine en général",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-020"
+    ],
+    "note": "C'est P-020. La vidéo parle de preuve pour cet argument, là où P-020 parle d'un indice."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-10-a07",
+   "minute": "2:26",
+   "qui": "intervenant 1 (voix de la chaîne Kurious)",
+   "titre": "Dieu dépasse le monde, il est donc normal qu'on ne puisse pas le prouver",
+   "resume": "Dieu ne peut pas être vérifié, donc pas prouvé. Cela ne gêne pas le croyant : Dieu est différent du monde qu'il a fait. S'il pouvait être prouvé, il serait à notre portée, et ce ne serait plus Dieu.",
+   "sens": "methode",
+   "vise": "L'objection « personne n'a prouvé Dieu »",
+   "source_citee": "aucune",
+   "citation": "si on pouvait le prouver au contraire ça voudrait dire qu'il serait à notre portée",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-152",
+     "O-154",
+     "P-019"
+    ],
+    "note": "Aucune entrée ne tire l'impossibilité d'une preuve de la grandeur de Dieu. Mais deux répliques y répondent en bonne partie : O-152 (dire après coup que Dieu ne laisse pas de traces ressemble à une retouche) et O-154 (ce qui est compatible avec tout ne peut pas être confirmé non plus). L'argument se heurte aussi à la fin de la vidéo, qui parle d'indices. Thème voisin de V-06-a01."
+   },
+   "sources": [
+    "S-573"
+   ]
+  },
+  {
+   "id": "V-10-a08",
+   "minute": "3:00",
+   "qui": "intervenant 1 (voix de la chaîne Kurious)",
+   "titre": "L'absence de preuve ne prouve pas l'absence de Dieu",
+   "resume": "On ne peut pas prouver que Dieu n'existe pas. Et ne pas avoir de preuve de son existence n'est pas une preuve du contraire. L'athéisme n'a donc pas gagné.",
+   "sens": "methode",
+   "vise": "Le passage de « pas de preuve » à « Dieu n'existe pas »",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-152",
+     "O-151"
+    ],
+    "note": "C'est la discussion de O-152. Le dossier est plus précis que la vidéo : l'absence de preuve compte quand on devrait en trouver, et elle ne compte pas sinon."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-10-a09",
+   "minute": "3:15",
+   "qui": "intervenant 1 (voix de la chaîne Kurious)",
+   "titre": "Des indices qui, ensemble, rendent la foi raisonnable",
+   "resume": "Aucun de ces arguments ne prouve Dieu, mais on peut les voir comme des indices qu'il aurait laissés. Pris ensemble, ils rendent la croyance logique et sensée.",
+   "sens": "pour",
+   "vise": "Le caractère raisonnable de la croyance en Dieu",
+   "source_citee": "aucune",
+   "citation": "des indices semés par dieu pour les hommes",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-022"
+    ],
+    "note": "Même idée que P-022, sans calcul. Dire que ces indices sont laissés par Dieu suppose déjà la conclusion."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "1:23",
+   "qui": "intervenant 1 (voix de la chaîne Kurious)",
+   "affirmation": "Voltaire écrit que l'univers l'embarrasse et qu'une horloge suppose un horloger",
+   "constat": "exact",
+   "explication": "Les deux vers sont dans Les Cabales, satire de 1772. La transcription automatique les déforme, mais ils se reconnaissent sans doute possible.",
+   "sources": [
+    "S-589"
+   ]
+  },
+  {
+   "minute": "0:40",
+   "qui": "intervenant 1 (voix de la chaîne Kurious)",
+   "affirmation": "L'argument cosmologique dit que tout ce qui existe a une cause",
+   "constat": "imprecis",
+   "explication": "Les versions défendues par les philosophes sont plus étroites : tout ce qui aurait pu ne pas exister, ou tout ce qui commence, a une cause. La règle de la vidéo se contredit dès qu'on pose une cause sans cause.",
+   "sources": [
+    "S-025"
+   ]
+  },
+  {
+   "minute": "2:56",
+   "qui": "intervenant 1 (voix de la chaîne Kurious)",
+   "affirmation": "Tous les croyants admettraient que Dieu ne se prouve pas",
+   "constat": "faux",
+   "explication": "L'Église catholique enseigne le contraire. Le Catéchisme (§ 31) parle de preuves de l'existence de Dieu, au sens d'arguments convergents, et le § 36 cite Vatican I : la raison peut connaître Dieu avec certitude. La vidéo V-08 du même corpus conclut dans ce sens. D'autres croyants, comme Pascal, pensent en effet que Dieu ne se démontre pas.",
+   "sources": [
+    "S-573",
+    "S-317"
+   ]
+  },
+  {
+   "minute": "2:05",
+   "qui": "intervenant 1 (voix de la chaîne Kurious)",
+   "affirmation": "Tous les peuples ont une religion, sous une forme ou une autre",
+   "constat": "imprecis",
+   "explication": "La religion est très répandue, mais pas partout majoritaire. Pew compte 24,2 % d'humains sans religion en 2020, dont 90 % de la population en Chine et 57 % au Japon. Une partie de ces personnes a pourtant des croyances ou des pratiques spirituelles. Aucun relevé peuple par peuple n'a été ouvert, donc le mot « tous » n'est pas contrôlé.",
+   "sources": [
+    "S-320"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "0:51",
+   "lu": "une cause mais une cause qu'ils soient l1 causé ; une cause un cause et",
+   "probable": "une cause qui soit incausée ; une cause incausée",
+   "effet": "Concerne V-10-a02, sens sûr"
+  },
+  {
+   "minute": "1:25",
+   "lu": "je ne puisse songer que cette horloge existé n'est point d'horloger",
+   "probable": "je ne puis songer que cette horloge existe et n'ait point d'horloger",
+   "effet": "Vers de Voltaire, retrouvé dans l'édition"
+  },
+  {
+   "minute": "2:26",
+   "lu": "embête particulièrement incroyants ; les croyants non en vérité aucun problème",
+   "probable": "embête particulièrement les croyants ; les croyants n'ont en vérité aucun problème",
+   "effet": "Concerne V-10-a07 : le premier mot peut se lire à l'envers, mais la suite tranche"
+  },
+  {
+   "minute": "3:27",
+   "lu": "c'était curieux",
+   "probable": "c'était Kurious",
+   "effet": "Signature de la chaîne, sans effet"
+  }
+ ],
+ "limites": "Sous-titres automatiques, vidéo de moins de quatre minutes : chaque argument tient en une ou deux phrases, sans auteur sauf Voltaire. Les versions relevées sont donc plus faibles que celles du dossier. Classement « croyante » : le ton est celui d'une présentation, mais la conclusion est qu'il semble logique de croire en Dieu. Les arguments sont rapportés, l'orateur ne les défend pas un par un."
+}

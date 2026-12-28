@@ -1,0 +1,449 @@
+{
+ "id": "V-08",
+ "url": "https://www.youtube.com/watch?v=pbNWOS67Go8",
+ "titre_reel": "Dieu existe, en voici trois preuves",
+ "chaine": "Frère Paul-Adrien",
+ "date_publication": "2022-11-02",
+ "duree_s": 615,
+ "vues": 170271,
+ "langue": "fr",
+ "categorie": "croyante",
+ "tradition": "catholicisme",
+ "sous_titres": {
+  "type": "humain",
+  "fichier": "data/raw/videos/V-08.txt",
+  "sha256": "f152bac2c776e67927e1d3bb8a71f0fcbd7768033fde853a77f16b2b03e0fba0",
+  "lecture": "entière, de 0:03 à la fin (10:15), puis comparée à la transcription automatique V-08.auto.txt : 92 % de mots communs, dans le même ordre"
+ },
+ "intervenants": [
+  {
+   "nom": "Frère Paul-Adrien",
+   "role": "religieux, auteur de la chaîne, défend les trois preuves"
+  },
+  {
+   "nom": "Kévin",
+   "role": "personnage d'étudiant croyant qui fait des objections, dans un dialogue écrit d'avance"
+  }
+ ],
+ "resume": "Dialogue mis en scène entre un religieux et un étudiant croyant mais peu convaincu par les preuves de Dieu. Trois preuves sont proposées : l'univers a une cause, l'univers a été conçu, la vie a un sens. L'étudiant oppose le Big Bang, le fait brut, le grand nombre d'étoiles, le multivers, les progrès de la science et l'idée que l'on donne soi-même un sens à sa vie. Le religieux dit qu'aucune preuve ne suffit seule : elles s'enchaînent, de la cause première à un Dieu source du bien. L'étudiant conclut que la raison peut atteindre avec certitude un Dieu éternel et personnel.",
+ "arguments": [
+  {
+   "id": "V-08-a01",
+   "minute": "0:45",
+   "qui": "Frère Paul-Adrien",
+   "titre": "L'univers aurait pu ne pas exister, il a donc une cause",
+   "resume": "Une chose qui n'est pas nécessaire doit son existence à une cause. Nous appliquons cette règle à une tache de café comme aux planètes. L'univers aurait pu ne pas exister. Il a donc lui aussi une cause, qui explique en dernier ressort pourquoi il est là.",
+   "sens": "pour",
+   "vise": "Une cause ultime de l'univers",
+   "source_citee": "aucune ; « loi de la causalité »",
+   "citation": "Tout ce qui aurait pu ne pas exister a une cause",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-010",
+     "P-008"
+    ],
+    "note": "C'est l'argument de P-010 : ce qui n'est pas nécessaire demande une explication. La règle est bien formulée, ce qui évite l'objection « qui a créé Dieu ? » sous sa forme simple (O-157)."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-08-a02",
+   "minute": "1:52",
+   "qui": "Kévin (rôle de l'étudiant)",
+   "titre": "Le Big Bang suffit comme cause",
+   "resume": "La cause de l'univers est connue : c'est la singularité du Big Bang. Au départ il n'y avait rien, puis l'univers est apparu. Dieu n'est pas utile.",
+   "sens": "contre",
+   "vise": "L'idée qu'il faut un créateur pour expliquer l'univers",
+   "source_citee": "aucune ; « en physique »",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-078",
+     "O-076"
+    ],
+    "note": "Même raison que O-078 (la physique rend compte du début) et O-076 (l'hypothèse Dieu est inutile), sous une forme plus faible : O-078 s'appuie sur un modèle, ici rien n'est expliqué."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-08-a03",
+   "minute": "2:13",
+   "qui": "Frère Paul-Adrien",
+   "titre": "Le Big Bang lui-même demande une cause",
+   "resume": "Une singularité ne sort pas de nulle part, car rien ne sort du néant. Il reste à dire pourquoi il y a eu un Big Bang et pourquoi il y a un univers.",
+   "sens": "pour",
+   "vise": "Une cause au-delà du Big Bang",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-008",
+     "P-010",
+     "P-026"
+    ],
+    "note": "C'est la réplique de P-008 (rien ne sort du néant) et la question de P-010. La réponse de P-008 s'applique : parler d'une cause du début du temps ne va pas de soi."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-08-a04",
+   "minute": "2:58",
+   "qui": "Frère Paul-Adrien",
+   "titre": "D'où viennent les lois de la physique ?",
+   "resume": "Nous vivons dans un univers qui a des lois. Il est étonnant qu'il en ait, et il faut se demander d'où elles viennent.",
+   "sens": "pour",
+   "vise": "Une source des lois de la nature",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-007",
+     "P-010"
+    ],
+    "note": "Point de départ de P-007. La vidéo pose la question sans développer l'argument."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-08-a05",
+   "minute": "3:07",
+   "qui": "Kévin (rôle de l'étudiant)",
+   "titre": "L'univers existe, et c'est tout",
+   "resume": "On peut admettre que l'univers est là sans raison. Aucune explication n'est nécessaire.",
+   "sens": "contre",
+   "vise": "La règle selon laquelle tout ce qui aurait pu ne pas être a une cause",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-010",
+     "O-157"
+    ],
+    "note": "C'est la réponse écrite dans P-010 (l'univers est peut-être un fait brut) et la réplique de O-157."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-08-a06",
+   "minute": "3:22",
+   "qui": "Frère Paul-Adrien",
+   "titre": "Accepter un fait brut, c'est abandonner l'esprit scientifique",
+   "resume": "Dire « c'est comme ça » revient à ne plus appliquer la loi de cause à effet. Or cette loi est à la base de la démarche scientifique. Par cohérence, un scientifique devrait donc admettre une cause ultime de l'univers.",
+   "sens": "pour",
+   "vise": "Le principe de causalité, étendu à l'univers entier",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-010"
+    ],
+    "note": "La réplique de P-010 dit la même chose : accepter des faits bruts quand cela arrange saperait la recherche. Point non réglé dans la vidéo : la science relie des états du monde entre eux, elle n'a jamais eu à expliquer le monde entier."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-08-a07",
+   "minute": "3:56",
+   "qui": "Frère Paul-Adrien",
+   "titre": "Les constantes de l'univers sont trop bien réglées pour être un hasard",
+   "resume": "Des constantes de la physique ont une valeur si précise qu'un écart à la 120e décimale empêcherait les planètes. Réunir en plus les ingrédients de la vie serait aussi improbable que toucher une cible d'un mètre à l'autre bout de l'univers. Le hasard est donc écarté. Les lois de la nature n'imposent pas non plus ces valeurs. Il reste que l'univers a été conçu pour abriter la vie.",
+   "sens": "pour",
+   "vise": "Un concepteur qui voulait la vie",
+   "source_citee": "« les physiciens », sans nom",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-027",
+     "P-007"
+    ],
+    "note": "C'est P-027, avec le tri habituel en trois cas : hasard, loi ou dessein. Les réponses de P-027 s'appliquent, surtout celle-ci : personne ne connaît les chances de départ des constantes. Écarter les lois de la nature demanderait une raison, et la vidéo n'en donne pas."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-08-a08",
+   "minute": "5:27",
+   "qui": "Kévin (rôle de l'étudiant)",
+   "titre": "Avec autant d'étoiles, la vie devait bien apparaître quelque part",
+   "resume": "Il existe un nombre immense de galaxies et d'étoiles. Il n'est donc pas étonnant que la vie soit née sur au moins une planète. Le religieux répond que l'on compare deux ordres de grandeur sans rapport.",
+   "sens": "contre",
+   "vise": "L'argument du réglage fin",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-082"
+    ],
+    "note": "Même raison que O-082 (beaucoup d'essais rendent un cas rare normal), avec des planètes au lieu d'univers. La forme est plus faible : les constantes sont les mêmes dans toutes les galaxies, donc multiplier les planètes n'explique pas leur valeur."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-08-a09",
+   "minute": "5:45",
+   "qui": "Kévin (rôle de l'étudiant)",
+   "titre": "Le multivers explique le réglage",
+   "resume": "S'il existe beaucoup d'univers, il fallait bien que l'un d'eux permette la vie.",
+   "sens": "contre",
+   "vise": "L'argument du réglage fin",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-082",
+     "P-027"
+    ],
+    "note": "C'est O-082, en une phrase."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-08-a10",
+   "minute": "6:01",
+   "qui": "Frère Paul-Adrien",
+   "titre": "Le multivers confond le possible et le réel",
+   "resume": "Imaginer d'autres univers ne les rend pas réels. L'idée ne tiendrait pas non plus du point de vue logique : elle convient à la science-fiction.",
+   "sens": "pour",
+   "vise": "L'explication du réglage par le multivers",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-082",
+     "P-027"
+    ],
+    "note": "La réponse de O-082 dit déjà qu'aucun autre univers n'a été observé. Dire que le multivers échoue en logique est affirmé sans raison, et O-082 ne va pas jusque-là."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-08-a11",
+   "minute": "6:20",
+   "qui": "Kévin (rôle de l'étudiant)",
+   "titre": "La science fera des progrès et réduira le mystère",
+   "resume": "Ce qui paraît improbable aujourd'hui trouvera peut-être une explication demain.",
+   "sens": "contre",
+   "vise": "L'argument du réglage fin",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-077"
+    ],
+    "note": "C'est le Dieu bouche-trou de O-077."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-08-a12",
+   "minute": "6:25",
+   "qui": "Frère Paul-Adrien",
+   "titre": "Plus la science avance, plus elle découvre des coïncidences",
+   "resume": "C'est l'inverse qui se passe : chaque progrès fait apparaître de nouveaux réglages improbables. Tout paraît si bien ajusté que cela semble voulu.",
+   "sens": "pour",
+   "vise": "L'objection du Dieu bouche-trou",
+   "source_citee": "aucune",
+   "citation": "plus on découvre de nouvelles coïncidences improbables",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-077",
+     "P-027"
+    ],
+    "note": "Idée absente du dossier : la réponse de O-077 dit que les succès passés ne garantissent rien, elle ne dit pas que le mouvement s'inverse. Si c'était établi, la réponse serait plus forte. Mais la vidéo ne donne aucun exemple ni aucun chiffre, et des réglages célèbres ont aussi reçu des propositions d'explication. On hésite donc entre présent et meilleure version."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-08-a13",
+   "minute": "6:47",
+   "qui": "Frère Paul-Adrien",
+   "titre": "Sans Dieu, la vie n'a pas de sens",
+   "resume": "Un univers sans origine, une mort définitive, un bien qui n'est qu'une idée à nous : tout cela rend la vie absurde. Des philosophes athées l'ont dit eux-mêmes. Or personne n'est heureux dans une vie vide de sens, le scientifique pas plus qu'un autre. Il faut donc que Dieu existe.",
+   "sens": "pour",
+   "vise": "Un Dieu qui donne un sens à la vie",
+   "source_citee": "Camus ; Bertrand Russell",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-017"
+    ],
+    "note": "P-017 contient cet argument, y compris « personne ne peut vraiment vivre ainsi ». Sa réponse suffit : qu'il soit triste que Dieu n'existe pas ne montre pas qu'il existe. L'annonce d'un raisonnement par l'absurde ne marche pas non plus : absurde veut dire ici « privé de sens », pas « contradictoire »."
+   },
+   "sources": [
+    "S-528",
+    "S-259"
+   ]
+  },
+  {
+   "id": "V-08-a14",
+   "minute": "7:33",
+   "qui": "Kévin (rôle de l'étudiant)",
+   "titre": "C'est à nous de donner un sens à notre vie",
+   "resume": "Si la vie n'a pas de sens au départ, chacun peut lui en donner un.",
+   "sens": "contre",
+   "vise": "L'argument du sens de la vie",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-017"
+    ],
+    "note": "La réponse de P-017 défend la même idée avec des vies humaines qui ont du sens quelle que soit la réponse sur Dieu."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-08-a15",
+   "minute": "7:42",
+   "qui": "Frère Paul-Adrien",
+   "titre": "On ne peut pas donner un sens que l'on n'a pas",
+   "resume": "Personne ne donne ce qu'il ne possède pas. Un sens que l'on se fabrique reste donc artificiel. Au mieux, on fait semblant. À la fin, on aura eu de la chance, pas une vie qui avait un sens. L'étudiant ajoute que se donner un sens est un luxe de gens riches.",
+   "sens": "pour",
+   "vise": "L'idée d'un sens créé par l'homme",
+   "source_citee": "une personne malheureuse, citée de mémoire par l'étudiant",
+   "citation": "Tu ne peux pas donner ce que tu n'as pas.",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-017"
+    ],
+    "note": "P-017 ne contient pas ce principe, qui attaque directement sa réponse : une vie comme celle de Mandela n'aurait qu'un sens artificiel. C'est donc peut-être une meilleure version. Mais le principe est affirmé sans preuve et souffre des exceptions : des lettres sans signification forment une phrase qui en a une. La réplique modérée de P-017 (Dieu donnerait un sens ultime) s'en approche déjà."
+   },
+   "sources": [
+    "S-572"
+   ]
+  },
+  {
+   "id": "V-08-a16",
+   "minute": "8:08",
+   "qui": "Frère Paul-Adrien",
+   "titre": "Les trois preuves s'enchaînent",
+   "resume": "Aucune preuve ne suffit seule. La première donne une cause éternelle et incréée, qui pourrait être celle des bouddhistes ou des philosophes. La deuxième ajoute que cette cause pense et poursuit un but. La troisième ajoute qu'elle est la source du bien et du bonheur. On arrive ainsi au Dieu des religions, que la révélation fait connaître ensuite.",
+   "sens": "pour",
+   "vise": "Le passage d'une cause première au Dieu des religions",
+   "source_citee": "l'horloger de Voltaire ; le nirvana bouddhique, comme comparaison",
+   "citation": "Aucune de ces trois preuves n'est suffisante si on la prend toute seule",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-022",
+     "P-004",
+     "P-006"
+    ],
+    "note": "P-022 additionne des indices, qui pèsent chacun un peu. Ici c'est une chaîne : chaque maillon ajoute une qualité à Dieu. La différence compte, car une chaîne ne vaut pas plus que ses maillons. Trois étapes sûres à 90 % ne donnent que 73 % ensemble, à 70 % elles donnent 34 % (étapes supposées indépendantes). Il manque aussi une raison de dire que la cause, le concepteur et la source du bien sont un seul être : c'est la réponse de P-006. Le problème est donc connu, mais l'enchaînement n'est décrit nulle part."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "4:00",
+   "qui": "Frère Paul-Adrien",
+   "affirmation": "La constante de Planck permet de dire à quelle vitesse l'univers s'étend",
+   "constat": "faux",
+   "explication": "La constante de Planck (6,626 × 10⁻³⁴ J/Hz) relie l'énergie et la fréquence en physique quantique. L'effet décrit est celui de la constante cosmologique, qui mesure l'énergie du vide. Les sous-titres humains et automatiques donnent le même mot : l'erreur vient de la vidéo. L'argument tient si l'on corrige le nom.",
+   "sources": [
+    "S-570",
+    "S-028"
+   ]
+  },
+  {
+   "minute": "4:22",
+   "qui": "Frère Paul-Adrien",
+   "affirmation": "Si l'on change ces constantes à la 120e décimale, les planètes n'existent plus",
+   "constat": "imprecis",
+   "explication": "Le nombre 120 vient d'une seule constante, la constante cosmologique : sa valeur est environ 10¹²⁰ fois plus petite que l'estimation naïve de la théorie. Il ne vaut pas pour la vitesse de la lumière ou la gravitation, citées juste avant. Notre calcul : en unités de Planck, l'énergie du vide vaut environ 10⁻¹²³, et changer la 120e décimale la multiplierait par près de 900. Or les galaxies ne supportent que quelques ordres de grandeur. La phrase est donc à peu près juste pour cette constante et dans ces unités, fausse pour les autres.",
+   "sources": [
+    "S-028",
+    "S-253"
+   ]
+  },
+  {
+   "minute": "4:45",
+   "qui": "Frère Paul-Adrien",
+   "affirmation": "Réunir les conditions de la vie revient à toucher une cible d'un mètre à l'autre bout de l'univers",
+   "constat": "non_verifiable",
+   "explication": "Aucune source n'est donnée et personne ne sait calculer cette probabilité. L'image elle-même se calcule : pour un tir au hasard vers une cible d'un mètre au bord de l'univers visible, la chance est d'environ 3 sur 10⁵⁵. C'est très petit, mais sans lien avec le nombre 120 cité juste avant.",
+   "sources": [
+    "S-242",
+    "S-028"
+   ]
+  },
+  {
+   "minute": "2:03",
+   "qui": "Kévin (rôle de l'étudiant)",
+   "affirmation": "La singularité est un point d'espace-temps infini, d'où vient l'univers",
+   "constat": "imprecis",
+   "explication": "Une singularité n'est pas un point ni un objet situé quelque part. C'est un endroit où la description géométrique cesse de marcher. Dans les modèles usuels, aucun instant ne correspond au Big Bang. Il ne peut donc pas servir de cause, ce qui donne raison au religieux sur ce point précis.",
+   "sources": [
+    "S-571"
+   ]
+  },
+  {
+   "minute": "7:09",
+   "qui": "Frère Paul-Adrien",
+   "affirmation": "Camus et Bertrand Russell, philosophes athées, parlent d'une philosophie de l'absurde",
+   "constat": "imprecis",
+   "explication": "C'est vrai de Camus. Mais il n'en conclut pas que l'homme sans Dieu est malheureux : il faut, écrit-il, imaginer Sisyphe heureux. Russell n'emploie pas ce mot dans le texte ouvert. Il parle en 1903 d'un ferme désespoir comme point de départ, puis d'une vie libre et digne malgré tout. Aucun des deux ne soutient l'étape clé de l'argument.",
+   "sources": [
+    "S-528",
+    "S-259"
+   ]
+  },
+  {
+   "minute": "7:55",
+   "qui": "Kévin (rôle de l'étudiant)",
+   "affirmation": "Se donner un sens à sa vie est un truc de gens riches",
+   "constat": "faux",
+   "explication": "Une étude sur 132 pays, avec les données de l'institut Gallup, trouve l'inverse : le sentiment que sa vie a un sens est plus fort dans les pays pauvres. Les auteurs l'expliquent en partie par une religiosité plus élevée. Ce résultat contredit la phrase, mais il va plutôt dans le sens d'un lien entre religion et sens de la vie. Il ne dit rien de l'existence de Dieu.",
+   "sources": [
+    "S-572"
+   ]
+  },
+  {
+   "minute": "9:56",
+   "qui": "Kévin (rôle de l'étudiant)",
+   "affirmation": "L'Église catholique tient pour un dogme que la raison peut connaître Dieu avec certitude",
+   "constat": "exact",
+   "explication": "Le Catéchisme (§ 36) cite le concile Vatican I : Dieu peut être connu avec certitude par la lumière naturelle de la raison. Le § 35 parle d'un Dieu personnel. Le § 31 précise que ces preuves ne sont pas du même genre que celles des sciences.",
+   "sources": [
+    "S-573"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "4:00",
+   "lu": "constante de Planck",
+   "probable": "constante cosmologique",
+   "effet": "Les deux transcriptions disent Planck : erreur de la vidéo, voir les faits"
+  },
+  {
+   "minute": "7:55",
+   "lu": "un truc de gens riche",
+   "probable": "un truc de gens riches",
+   "effet": "Sans effet sur le sens"
+  },
+  {
+   "minute": "6:47",
+   "lu": "passage absent de la transcription automatique (6:44 à 7:09, et objection de 7:33)",
+   "probable": "lu seulement dans les sous-titres humains",
+   "effet": "Concerne V-08-a13 et V-08-a14, sans second texte pour comparer"
+  }
+ ],
+ "limites": "Le dialogue est écrit d'avance : les objections de Kévin sont celles que l'auteur a choisies, et l'étudiant finit convaincu. Elles ne représentent donc pas les meilleures critiques possibles. Le résumé suit les sous-titres humains, qui abrègent parfois l'oral. L'affirmation que la loi de causalité est à l'origine de la science (3:35) n'a pas été contrôlée : c'est une thèse de philosophie, pas un fait simple. La remarque sur les réglages qui auraient reçu des explications n'a pas été sourcée ici."
+}

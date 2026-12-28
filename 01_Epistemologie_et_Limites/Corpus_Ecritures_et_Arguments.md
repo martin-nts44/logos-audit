@@ -165,7 +165,41 @@ Les champs exacts sont écrits et contrôlés par `_agents/scripts/corpus/corpus
 
 **Arrêt prévu :** après les textes (phase 1) et les 10 premières vidéos (phase 2), le travail s'arrête et attend l'accord de l'humain. Aucun lot A10 n'est ajouté au dossier avant cet accord.
 
+## 8. État au 2026-12-28
+
+Phase 1 et 10 premières vidéos faites. Arrêt pour accord de l'humain. Détail : [[Corpus_Textes]] et [[Corpus_Videos]].
+
+**Textes.** 17 fiches : 15 complètes, 2 partielles (Qumrân, apocryphes chrétiens). 1 545 fichiers avec leur empreinte. Comptes principaux refaits par une seconde méthode, sans écart : 39 livres, 929 chapitres et 187 pour la Torah ; 66 livres dans Segond ; 114 sourates et 6 236 versets dans les deux Coran numérotés. Un seul écart reste **non expliqué** : l'Atharva-Véda a 5 839 versets au lieu de 5 987.
+
+**Vidéos.** Dix sur dix lues en entier, 4 h 45. 251 arguments relevés : 158 pour, 69 contre, 24 sur la méthode. 104 faits contrôlés : 27 exacts, 52 imprécis, 18 faux, 7 non vérifiables. 97 passages douteux dans les sous-titres.
+
+| Classement final | Arguments relevés | Après regroupement des doublons |
+| :--- | ---: | ---: |
+| Déjà présent | 202 | |
+| Meilleure version | 19 | 15 |
+| **Nouveau** | 13 | **10** (6 pour, 4 contre) |
+| Doute | 17 | |
+
+`[PROBABILISTE]` Les deux lecteurs donnent le même classement dans 85 % des cas (214 sur 251, kappa de Cohen 0,61). Les 37 désaccords ont été tranchés un par un, avec la raison écrite dans `data/tri.json`. Le second lecteur ne voyait pas l'avis du premier, mais **les deux sont des Claude** : leur accord est peu indépendant.
+
+**Voix.** 7 croyantes, 2 neutres, 1 débat, soit 8 voix croyantes contre 1 critique. Six vidéos sur dix ont un orateur catholique, une est musulmane, aucune ne représente le judaïsme, l'hindouisme ou le bouddhisme. Le nombre d'arguments pour et contre reflète ce choix, pas l'état du débat.
+
+**Origines séparées.** V-01 et V-09 ont le même orateur croyant. V-03 et V-04 ont un auteur en commun, et V-02 reprend une image de V-04. Pour un argument commun, chacun de ces groupes compte pour une origine.
+
+## 9. Écarts aux règles
+
+- **Sources de remplacement.** Qumrân : le site demandé montre des images et interdit la copie, les transcriptions viennent de `ETCBC/dss`. Sumérien : l'archive d'Oxford ne répondait pas, copie de 2019 prise dans la Wayback Machine. Deux recueils du Yajur-Véda et quatre Upanishads manquent sur GRETIL, pris sur Wikisource. `sacred-texts.com` limite les robots à un texte par jour : non utilisé.
+- **Comptes attendus.** Pour les textes marqués « à établir » en section 1, et pour le détail du canon pali, le compte attendu a été écrit pendant la collecte, pas avant.
+- **Coran de Hamidullah.** Le fichier disponible est très probablement la révision de Médine, pas la traduction de 1959.
+- **Bible du Rabbinat.** La version de Sefaria diffère de l'imprimé de 1899 à trois endroits au moins.
+- **Lecture automatique non relue** pour plusieurs traductions anciennes (apocryphes, Hénoch de 1906, Vendidad et Yashts, Upanishads).
+- **Sources secondaires.** Quelques dates reposent sur Wikipédia ou un site de vulgarisation, faute de mieux. Chaque fiche le dit.
+- **Fichier ajouté :** `data/tri.json`, qui garde l'avis des deux lecteurs. Il n'était pas prévu en section 7.
+- **À trancher par l'humain :** SuttaCentral demande, hors licence, que son contenu ne serve pas à créer des jeux de données pour l'IA générative. Ici il sert seulement à la lecture et au comptage.
+
 ## Liens du coffre
 - [[00_INDEX]]
+- [[Corpus_Textes]]
+- [[Corpus_Videos]]
 - [[Dossier_Dieu_Bilan]]
 - [[04_Sources_et_References]]

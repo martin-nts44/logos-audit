@@ -1,0 +1,148 @@
+{
+ "id": "C-12",
+ "titre": "Apocryphes chrétiens (13 écrits)",
+ "tradition": "christianisme ancien",
+ "role": "mixte",
+ "langue": "copte, grec, latin ; traductions française et anglaise",
+ "edition": "Copte : Thomas, Coptic SCRIPTORIUM, commit 6fb5145. Grec : Didachè, Barnabé, Hermas, texte de K. Lake revu par J. Tauber et S. Macdonald, 2019, commit a07f920 ; Pierre et Apocalypse de Pierre, A. Lods, 1893 ; C. Tischendorf, Evangelia apocrypha, 1876 ; R. A. Lipsius, Acta apostolorum apocrypha, 1891. Français : C. Michel, 1914 ; G. Brunet, 1848 ; L. Vouaux, 1913 ; G. Bonet-Maury, 1884 ; A. Lelong, 1912 ; Hemmer, Oger et Laurent, 1907. Anglais : M. M. Mattison (Thomas, Marie, Philippe, Judas) ; Roberts et Donaldson ; M. R. James, 1924",
+ "adresse": "https://www.earlychristianwritings.com/",
+ "licence": {
+  "nom": "Mixte : domaine public, CC BY 4.0 (Thomas copte), CC BY-SA 4.0 (Didachè, Barnabé, Hermas en grec) ; un fichier en lecture seulement",
+  "url": "https://www.luminescence-llc.net/gospels",
+  "publiable": "oui",
+  "controle": "2026-12-28, CLAUDE, Mattison : « committed to the public domain and may be freely copied and used, changed or unchanged, for any purpose ». Thomas copte : en-tête du fichier, CC-BY 4.0. Pères apostoliques grecs : README du dépôt, CC BY-SA 4.0. Livres de 1848 à 1914 : auteurs morts depuis plus de 70 ans d’après la BnF (Brunet 1896, Vouaux 1914, Bonet-Maury 1919, Michel 1929, Lelong 1933). Le site Early Christian Writings est protégé dans sa mise en page : seules les traductions anciennes qu’il reproduit sont libres. EXCEPTION à ne pas publier : Hemmer, Oger et Laurent 1907 (Barnabé en français), dates de mort d’Oger et de Laurent non trouvées ; fichier rangé dans « lecture_seulement »."
+ },
+ "statut": "partiel",
+ "fichiers": 26,
+ "comptes": [
+  {
+   "unite": "Thomas : paroles, copte",
+   "attendu": 114,
+   "trouve": 114,
+   "explication": null
+  },
+  {
+   "unite": "Thomas : paroles, anglais",
+   "attendu": 114,
+   "trouve": 114,
+   "explication": null
+  },
+  {
+   "unite": "Pierre : chapitres, anglais",
+   "attendu": 14,
+   "trouve": 14,
+   "explication": null
+  },
+  {
+   "unite": "Pierre et Apocalypse : fragments grecs entiers",
+   "attendu": 2,
+   "trouve": 2,
+   "explication": null
+  },
+  {
+   "unite": "Marie : pages conservées du codex, anglais",
+   "attendu": null,
+   "trouve": 9,
+   "explication": "Pages 7 à 10 et 15 à 19. Les pages 1 à 6 et 11 à 14 du codex sont perdues."
+  },
+  {
+   "unite": "Philippe : pages du codex, anglais",
+   "attendu": null,
+   "trouve": 36,
+   "explication": "Pages 51 à 86 du codex II de Nag Hammadi : le texte entier."
+  },
+  {
+   "unite": "Judas : pages du codex, anglais",
+   "attendu": null,
+   "trouve": 26,
+   "explication": "Pages 33 à 58 du codex Tchacos, avec des lacunes signalées par des crochets."
+  },
+  {
+   "unite": "Protévangile : chapitres, anglais",
+   "attendu": 25,
+   "trouve": 23,
+   "explication": "Les chapitres 1 et 25 sont là, mais la page ne leur met pas de numéro. La traduction française va du premier au dernier chapitre."
+  },
+  {
+   "unite": "Enfance selon Thomas : chapitres, anglais",
+   "attendu": 19,
+   "trouve": 19,
+   "explication": null
+  },
+  {
+   "unite": "Nicodème, Actes de Pilate : chapitres, anglais",
+   "attendu": 16,
+   "trouve": 15,
+   "explication": "Le titre du chapitre 4 manque dans la page ; son texte est là, à la suite du chapitre 3."
+  },
+  {
+   "unite": "Nicodème, Descente aux enfers : chapitres, anglais",
+   "attendu": 13,
+   "trouve": 13,
+   "explication": null
+  },
+  {
+   "unite": "Paul et Thècle : chapitres, anglais",
+   "attendu": 43,
+   "trouve": 42,
+   "explication": "Le chapitre 33 est là, mais la page l’imprime « 38 » par erreur."
+  },
+  {
+   "unite": "Apocalypse de Pierre, fragment d’Akhmîm : versets, anglais",
+   "attendu": 34,
+   "trouve": 34,
+   "explication": null
+  },
+  {
+   "unite": "Didachè : chapitres, grec",
+   "attendu": 16,
+   "trouve": 16,
+   "explication": null
+  },
+  {
+   "unite": "Barnabé : chapitres, grec",
+   "attendu": 21,
+   "trouve": 21,
+   "explication": null
+  },
+  {
+   "unite": "Hermas : visions, préceptes et similitudes, grec",
+   "attendu": 27,
+   "trouve": 27,
+   "explication": "5 visions, 12 préceptes, 10 similitudes, numérotés de 1 à 27 dans le fichier."
+  },
+  {
+   "unite": "traductions françaises en OCR, du début à la fin",
+   "attendu": 7,
+   "trouve": 7,
+   "explication": "Protévangile, Enfance selon Thomas, Nicodème, Paul et Thècle, Didachè, Barnabé, Hermas : première et dernière phrases retrouvées. OCR non relu."
+  }
+ ],
+ "date_composition": {
+  "historiens": "Fourchettes du site Early Christian Writings, larges parce que les spécialistes ne sont pas d’accord (apr. J.-C.) : Thomas 50-140 ; Pierre 70-160 ; Marie 120-180 ; Philippe 180-250 ; Judas 130-170 ; Protévangile 140-170 ; Enfance selon Thomas 140-170 ; Actes de Pilate 150-255, mais Quasten place l’ouvrage actuel au début du Ve siècle ; Actes de Paul 150-200 ; Apocalypse de Pierre 100-150 ; Didachè 50-120 ; Barnabé 80-120 ; Hermas 100-160.",
+  "tradition": "Presque tous se disent l’œuvre d’un apôtre ou d’un témoin, donc du Ier siècle. Le Protévangile se dit écrit par Jacques, juste après la mort d’Hérode. L’Évangile de Nicodème dit traduire un récit hébreu de Nicodème, sous l’empereur Théodose. L’Évangile de Judas porte le nom d’un disciple, mais Irénée le dit fabriqué par un groupe, vers 180. Pour Hermas, le canon de Muratori parle d’un auteur frère de Pie, évêque de Rome vers 140-154.",
+  "sources": [
+   "S-439",
+   "S-440",
+   "S-305"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Thomas : papyrus grecs d’Oxyrhynque, fin du IIe et IIIe siècle ; texte complet en copte, codex II de Nag Hammadi, IVe siècle. Pierre : codex d’Akhmîm, VIe-VIIe siècle ; deux papyrus d’Oxyrhynque des IIe-IIIe siècles lui sont parfois rattachés, sans certitude. Marie : papyrus grecs du IIIe siècle ; codex copte de Berlin, Ve siècle. Philippe : codex II de Nag Hammadi, IVe siècle. Judas : codex Tchacos, IVe siècle. Protévangile : papyrus Bodmer V, IVe siècle. Enfance selon Thomas : papyrus de Hambourg 1011, IVe-Ve siècle. Nicodème : palimpseste latin de Vienne 563, Ve siècle. Actes de Paul : papyrus grecs des IIIe-IVe siècles. Apocalypse de Pierre : fragments grecs des IVe-Ve siècles, version longue en guèze dans deux manuscrits, l’un des XVe-XVIe siècles, l’autre peut-être du XVIIIe. Didachè : papyrus d’Oxyrhynque 1782, fin du IVe siècle ; texte complet copié en 1056. Barnabé : codex Sinaiticus, IVe siècle, et un papyrus daté entre 300 et 450. Hermas : codex Sinaiticus, IVe siècle ; un papyrus de Hermopolis serait du IIe siècle (à vérifier). Les pages lues donnent des siècles, sans dire la méthode ; la date de copie de la Didachè est écrite par le copiste.",
+  "sources": [
+   "S-440",
+   "S-441",
+   "S-439",
+   "S-400",
+   "S-442",
+   "S-443"
+  ]
+ },
+ "dependances": "Ces écrits ne sont pas des témoins séparés des évangiles du Nouveau Testament. Protévangile : il reprend les récits de naissance ; Nasscal y voit un écho de Matthieu. Enfance selon Thomas : elle finit par le récit de Luc sur Jésus à douze ans. Actes de Pilate : ils combinent des détails des quatre évangiles. Débat ouvert pour Pierre (dépendant selon Brown, indépendant selon Cameron) et pour Thomas (indépendant selon Patterson et Davies ; dépendant au moins de Matthieu et de Luc selon Gathercole et Goodacre). Barnabé et la Didachè partagent la leçon des « deux chemins ». Coran : le Protévangile (Marie au temple, tirage au sort de son gardien) et l’Enfance selon Thomas (oiseaux d’argile) ont des récits proches du Coran (3, 37 et 44 ; 3, 49 et 5, 110, versets contrôlés dans C-06 et C-08) ; plusieurs études portent sur ce lien. Se ressembler ne veut pas dire avoir vu la même chose séparément. Un écrit ancien n’est pas vrai pour autant, et un écrit refusé par l’Église n’est pas faux pour cette seule raison.",
+ "manques": "Écrit par écrit. Thomas : copte et anglais ; pas de français libre trouvé ; fragments grecs non récupérés. Pierre : grec et anglais ; pas de français libre trouvé. Marie, Philippe, Judas : anglais seulement ; copte absent (pas d’édition libre trouvée), pas de français libre trouvé. Protévangile et Enfance selon Thomas : grec et français en OCR, anglais propre. Nicodème : français et grec-latin en OCR ; le grec de Tischendorf est très abîmé par l’OCR. Paul et Thècle : grec et français en OCR, anglais propre ; seule cette partie des Actes de Paul est comptée. Apocalypse de Pierre : fragment grec d’Akhmîm et anglais (qui traduit aussi la version éthiopienne) ; guèze absent, pas de français libre trouvé. Didachè : grec, français en OCR. Barnabé : grec et anglais ; français en OCR, à lire seulement. Hermas : grec, français en OCR mal accentué ; à partir de la similitude IX, 30, une grande partie du texte du fichier est en latin, car le grec est perdu. Aucun OCR n’a été relu.",
+ "autres_sources": [
+  "S-306",
+  "S-444",
+  "S-445"
+ ]
+}

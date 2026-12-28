@@ -1,0 +1,94 @@
+{
+ "id": "C-16",
+ "titre": "Bhagavad-Gita",
+ "tradition": "hindouisme",
+ "role": "mixte",
+ "langue": "sanskrit (original), français (traduction)",
+ "edition": "Sanskrit : extrait de l’édition critique du Mahabharata (BORI, Pune), saisie M. Tokunaga revue par J. Smith, GRETIL ; et texte courant, ancienne version GRETIL sans édition nommée. Français : Émile-Louis Burnouf, « La Bhagavad-Gîtâ, ou le Chant du Bienheureux », 1861, Wikisource, texte validé, numéro de révision dans chaque fichier.",
+ "adresse": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm",
+ "licence": {
+  "nom": "non précisée (sanskrit), domaine public et CC BY-SA 4.0 (Burnouf sur Wikisource)",
+  "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm",
+  "publiable": "non",
+  "controle": "2026-12-28, CLAUDE, « non » vaut pour le sanskrit : les deux fichiers GRETIL disent « for reference purposes only » et « terms of usage as for source file », sans licence. La traduction de Burnouf (1821-1907) est dans le domaine public, page Wikisource sous CC BY-SA 4.0 : elle est publiable."
+ },
+ "statut": "complet",
+ "fichiers": 21,
+ "comptes": [
+  {
+   "unite": "Édition critique, chapitres",
+   "attendu": 18,
+   "trouve": 18,
+   "explication": null
+  },
+  {
+   "unite": "Édition critique, versets",
+   "attendu": 700,
+   "trouve": 700,
+   "explication": "par chapitre : 47, 72, 43, 42, 29, 47, 30, 28, 34, 42, 55, 20, 34, 27, 20, 24, 28, 78"
+  },
+  {
+   "unite": "Texte courant, chapitres",
+   "attendu": 18,
+   "trouve": 18,
+   "explication": null
+  },
+  {
+   "unite": "Texte courant, dernier verset de chaque chapitre, total",
+   "attendu": 700,
+   "trouve": 701,
+   "explication": "le texte courant ajoute au début du chapitre 13 une question d’Arjuna (« prakṛtiṃ puruṣaṃ caiva »). L’édition critique, le texte commenté par Shankara et Burnouf commencent par la réponse de Krishna (« idaṃ śarīraṃ »). Trois numéros sont absents ou mal imprimés dans ce fichier, d’où le compte par dernier verset"
+  },
+  {
+   "unite": "Texte courant, versets du chapitre 13",
+   "attendu": 34,
+   "trouve": 35,
+   "explication": "verset ajouté au début, voir ci-dessus"
+  },
+  {
+   "unite": "Traduction Burnouf, chapitres",
+   "attendu": 18,
+   "trouve": 18,
+   "explication": null
+  },
+  {
+   "unite": "Traduction Burnouf, versets",
+   "attendu": 700,
+   "trouve": 700,
+   "explication": "même nombre que l’édition critique dans chaque chapitre"
+  },
+  {
+   "unite": "Demi-vers identiques, Gita et Katha",
+   "attendu": null,
+   "trouve": 2,
+   "explication": "Gita 2, 19 et 2, 20 ; mêmes lettres, sans compter les demi-vers proches"
+  },
+  {
+   "unite": "Demi-vers identiques, Gita et Shvetashvatara",
+   "attendu": null,
+   "trouve": 3,
+   "explication": "Gita 13, 13 et 13, 14 ; même règle"
+  }
+ ],
+ "date_composition": {
+  "historiens": "Le plus souvent entre 200 avant et 200 après notre ère ; les avis vont du VIe siècle avant au IVe siècle après. Le poème paraît inséré dans le Mahabharata, dont la date est elle-même discutée.",
+  "tradition": "Paroles de Krishna à Arjuna sur le champ de bataille de Kurukshetra, mises en 700 vers par Vyasa. La chronologie traditionnelle place cette guerre vers 3102 avant notre ère : l’inscription d’Aihole (634-635) compte 3 735 ans depuis elle. Pour l’indianiste Fleet, cette ère a été calculée par des astronomes environ 3 500 ans après son point de départ.",
+  "sources": [
+   "S-466",
+   "S-467",
+   "S-468",
+   "S-469",
+   "S-470"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Plus ancien manuscrit : non trouvé pendant ce travail, donc non affirmé. Plus ancien témoin complet du texte : le commentaire de Shankara, VIIIe siècle de notre ère (la date des copies de ce commentaire n’a pas été cherchée). Il annonce déjà 700 vers. L’édition critique est une reconstruction faite à partir de manuscrits du Mahabharata.",
+  "sources": [
+   "S-465",
+   "S-468"
+  ]
+ },
+ "dependances": "La Gita fait partie du Mahabharata (livre 6, chapitres 23 à 40 de l’édition critique) : ce n’est pas un livre indépendant. Elle partage des vers avec la Katha et la Shvetashvatara (C-15) et son cadre rappelle la Katha. Les deux versions sanskrites et la traduction sont un seul témoin. Les faits du récit ne sont connus que par l’épopée et la tradition.",
+ "manques": "Date et cote du plus ancien manuscrit. Licence du texte sanskrit. Autre version sanskrite connue mais absente ici : celle du Cachemire. Une seconde traduction française libre existe sur Wikisource (Senart, 1922), non gardée pour ne pas multiplier les copies.",
+ "autres_sources": []
+}
