@@ -27,6 +27,7 @@ tags: [index, tableau-de-bord]
 - [[Dossier_Dieu_Bilan]] : arguments pour et contre Dieu, règles et bilan
   - Contre : [[Objections_Mal_et_Souffrance]], [[Objections_Dieu_Cache_et_Psychologie]], [[Objections_Coherence_et_Logique]], [[Objections_Sciences]], [[Objections_Ancien_Testament]], [[Objections_Nouveau_Testament]], [[Objections_Morale_et_Methode]]
   - Pour : [[Preuves_Philosophiques]], [[Preuves_Scientifiques_et_Historiques]]
+- [[Corpus_Ecritures_et_Arguments]] : textes sacrés et vidéos, règles et état (T-10)
 
 ## 02 Domaines où l'IA peut mesurer
 - [[Datation_et_Paleographie_IA]]

@@ -95,3 +95,8 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** 15 commits envoyés sur `martin-nts44/logos-audit`, dépôt laissé **privé**. Contrôles automatiques réussis (coffre, liens, pages générées, Enoch, Lean). 225 ancres vérifiées sur le rendu GitHub. E-mail privé absent de l'historique envoyé.
 - **Fichiers touchés :** `.github/workflows/controles.yml`, `_agents/HANDOFF_LOG.md`
 - **Question fermée :** passage en public et licence : oui ou non, et laquelle ?
+
+### 2026-12-28 14:51 | CLAUDE → CLAUDE | Ouverture de T-10 (session 5)
+- **Fait :** T-10 ouvert à la demande de l'humain. Textes retenus, choix des vidéos, définition de « indépendant », tri et format des données écrits et commités avant toute collecte. Exception au §2, comme pour T-05 à T-09 : CLAUDE écrit les scripts. Travail dans la branche locale `t-10-corpus`, sans envoi.
+- **Fichiers touchés :** `Corpus_Ecritures_et_Arguments.md`, `00_INDEX.md`, `_agents/TASK_QUEUE.md`, `_agents/HANDOFF_LOG.md`
+- **Question fermée :** les critères de fin de T-10 sont-ils remplis, oui ou non ?
