@@ -74,28 +74,28 @@
   "historiens": "Tobie : début du IIe siècle av. J.-C. Siracide : hébreu entre 196 av. J.-C. et l’époque des Maccabées (vers 180), traduit en grec entre 132 et 116. Judith : entre l’époque des Maccabées et le début du Ier siècle av. J.-C. 1 Maccabées : vers 100 av. J.-C. 2 Maccabées : lettres de 143 ou 124 av. J.-C., récit entre 150 av. J.-C. et 70 apr. J.-C. Sagesse : très discuté, entre la fin du IIIe siècle av. J.-C. et 38 apr. J.-C. Baruch : parties assemblées entre 165 av. J.-C. et 70 apr. J.-C. Épître de Jérémie : avant 100 av. J.-C. si le fragment 7Q2 en vient bien.",
   "tradition": "Sagesse : Salomon, selon les titres anciens et les Pères des trois premiers siècles. Baruch : Baruch, disciple de Jérémie, à Babylone, la cinquième année après l’incendie de Jérusalem (VIe siècle av. J.-C.). Épître de Jérémie : Jérémie lui-même, avant l’exil. Siracide : Jésus ben Sira, et son petit-fils pour le grec, qui se dit arrivé en Égypte la trente-huitième année d’Évergète. Pour Tobie, Judith et les Maccabées : aucune date traditionnelle trouvée dans les sources ouvertes.",
   "sources": [
-   "S-403",
-   "S-404",
-   "S-405",
-   "S-406",
-   "S-407",
-   "S-408"
+   "S-414",
+   "S-415",
+   "S-416",
+   "S-417",
+   "S-418",
+   "S-419"
   ]
  },
  "plus_ancien_manuscrit": {
   "texte": "Tobie : quatre manuscrits araméens et un hébreu de la grotte 4 de Qumrân. Siracide : fragment 2Q18, chapitre 51 dans le rouleau 11QPsa et rouleau de Massada, vers 50 av. J.-C. à 70 apr. J.-C. Épître de Jérémie : fragment grec 7Q2, vers 100 av. J.-C., identification possible seulement. Judith : ostracon du Caire 215, fin du IIIe siècle. Grands manuscrits grecs : Vaticanus et Sinaiticus, IVe siècle. Premier témoin non recherché pour Sagesse, Baruch 1-5, 1 et 2 Maccabées et les ajouts à Esther et à Daniel.",
   "sources": [
-   "S-403",
-   "S-404",
+   "S-414",
+   "S-415",
+   "S-416",
    "S-405",
-   "S-394",
-   "S-400"
+   "S-411"
   ]
  },
  "dependances": "Les deux traductions françaises n’ajoutent aucun témoin. Elles ne suivent pas toutes le même texte : dans la néo-Crampon, Judith suit la Vulgate latine (même début, même nombre de versets dans les 16 chapitres) et Tobie la forme longue du Sinaiticus, alors que le grec de Brenton donne la forme courte ; Giguet traduit le grec de la Septante. Sagesse, Judith et l’Épître de Jérémie s’appuient sur des livres de C-01. 2 Maccabées résume l’histoire de Jason de Cyrène ; Josèphe dépend de 1 et 2 Maccabées pour cette période. Le Nouveau Testament emploie la Septante, et l’Épître aux Hébreux connaît 2 Maccabées.",
  "manques": "Dates et premiers manuscrits des ajouts à Esther et à Daniel non établis. Le manuscrit de base de l’édition de Brenton n’a pas été contrôlé. Dans le grec, les numéros absents du Siracide (par exemple 26.19-27) sont probablement ceux de la forme longue, que Brenton ne donne pas : explication non vérifiée verset par verset. La néo-Crampon est une modernisation de 2022, pas le texte de Crampon. Transcription de Giguet : quelques numéros fautifs (Judith 11.48 pour 18), découpage propre (Siracide 1 532 versets), songe de Mardochée sans numéro. Mots mal lus possibles dans les deux textes numérisés.",
  "autres_sources": [
-  "S-397",
-  "S-409"
+  "S-408",
+  "S-420"
  ]
 }

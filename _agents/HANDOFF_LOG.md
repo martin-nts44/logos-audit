@@ -102,6 +102,6 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Question fermée :** les critères de fin de T-10 sont-ils remplis, oui ou non ?
 
 ### 2026-12-28 15:59 | CLAUDE → HUMAIN | T-10, arrêt prévu après la phase 1 et 10 vidéos
-- **Fait :** 17 textes inventoriés (15 complets, 2 partiels), 10 vidéos lues en entier, 251 arguments classés par deux lecteurs CLAUDE séparés : 10 nouveaux et 15 meilleures versions après regroupement, 17 doutes. 202 sources ajoutées (S-388 à S-589). Dix sous-agents CLAUDE, 8 au plus en même temps, aucun service payant, aucun envoi. Aucun lot A10 ajouté.
+- **Fait :** 17 textes inventoriés (15 complets, 2 partiels), 10 vidéos lues en entier, 251 arguments classés par deux lecteurs CLAUDE séparés : 10 nouveaux et 15 meilleures versions après regroupement, 17 doutes. 202 sources ajoutées (S-399 à S-600). Dix sous-agents CLAUDE, 8 au plus en même temps, aucun service payant, aucun envoi. Aucun lot A10 ajouté.
 - **Fichiers touchés :** `data/`, `_agents/scripts/corpus/`, `Corpus_Ecritures_et_Arguments.md`, `Corpus_Textes.md`, `Corpus_Videos.md`, `04_Sources_et_References.md`, `check_vault.mjs` et `liens.mjs` (dossier `raw` ignoré), `.github/workflows/controles.yml`, `DEV/Memoire_du_projet.md`
 - **Question fermée :** la suite de T-10 est-elle autorisée (20 vidéos au plus, sources en ligne, puis lot A10), oui ou non ?

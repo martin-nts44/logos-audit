@@ -56,27 +56,27 @@
   "historiens": "Textes écrits et remaniés pendant plusieurs siècles. Première grande période d’écriture en Juda aux VIIIe-VIe siècles av. J.-C., avec des morceaux peut-être du IXe siècle. Une grande part, surtout la Torah, doit sa forme à l’époque perse (VIe-IIIe siècles av. J.-C.). Daniel est placé vers 167-164 av. J.-C. Désaccord actif : certains jugent impossible une grande rédaction en Judée entre 600 et 200 av. J.-C., d’autres rejettent leurs arguments.",
   "tradition": "La Torah est écrite par Moïse, après le don du Sinaï en l’an 2448 du calendrier juif (1312 av. J.-C. dans cette chronologie). Selon le Talmud, Josué écrit son livre, Samuel le sien, Juges et Ruth, David les Psaumes avec dix anciens, Jérémie son livre et les Rois, les hommes de la Grande Assemblée Ézéchiel, les Douze, Daniel et Esther, Esdras son livre et une partie des Chroniques. Cela va du XIIIe ou XIVe siècle au Ve siècle av. J.-C. environ.",
   "sources": [
-   "S-388",
-   "S-389",
+   "S-399",
+   "S-400",
    "S-276",
-   "S-390",
-   "S-391"
+   "S-401",
+   "S-402"
   ]
  },
  "plus_ancien_manuscrit": {
   "texte": "Trois réponses selon la question. Plus ancien passage : deux amulettes d’argent de Ketef Hinnom (Jérusalem), avec une bénédiction proche de Nombres 6.24-26, datées du VIe siècle av. J.-C. (Israel Museum) ou des VIIIe-VIe siècles (Biblical Archaeology Society) ; ce ne sont pas des copies d’un livre. Plus anciennes copies de livres : manuscrits de Qumrân, IIIe siècle av. J.-C. au Ier siècle, environ 230, tous les livres sauf Esther, le plus souvent en fragments. Plus ancien manuscrit complet : codex de Leningrad, base de C-01, daté de 1008 (1010 selon l’université de Californie du Sud). Datation : contexte de fouille et écriture pour les amulettes ; écriture et carbone 14 pour Qumrân.",
   "sources": [
-   "S-392",
-   "S-393",
-   "S-394",
-   "S-395",
-   "S-396",
+   "S-403",
+   "S-404",
+   "S-405",
+   "S-406",
+   "S-407",
    "S-050"
   ]
  },
  "dependances": "La Torah est comptée ici, une seule fois. C-03 (Segond) et C-05 (Rabbinat) en sont des traductions : elles n’ajoutent aucun témoin. La Septante (C-04) traduit un texte hébreu parfois différent : elle aide à connaître le texte, pas les faits racontés. Le Nouveau Testament (C-02) cite ces livres, souvent d’après la Septante. Les livres se citent et se complètent entre eux (Chroniques reprend Samuel et Rois). Une concordance entre ces textes n’est donc pas une confirmation indépendante.",
  "manques": "Texte d’un seul manuscrit médiéval, pas une édition critique : les variantes de Qumrân et de la Septante n’y sont pas. Néhémie 7.68 (chevaux et mulets), présent dans C-03, n’y est pas. Quand la tradition écrit un mot et en lit un autre (ketiv et qeré), le mot écrit est dans le texte et le mot lu dans une note, non comptée. Le dépôt dit que l’analyse des mots est encore en cours. Écart d’un ou deux ans entre les sources sur la date du codex de Leningrad, non tranché ici.",
  "autres_sources": [
-  "S-397"
+  "S-408"
  ]
 }

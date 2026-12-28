@@ -44,20 +44,20 @@
   "historiens": "Traduction moderne : Ancien Testament paru en 1874, Bible complète à Oxford en 1880, révision en 1910. Pour les textes traduits, voir C-01 et C-02.",
   "tradition": "Sans objet pour une traduction moderne. Pour les textes traduits, voir C-01 et C-02.",
   "sources": [
-   "S-401",
-   "S-402"
+   "S-412",
+   "S-413"
   ]
  },
  "plus_ancien_manuscrit": {
   "texte": "Sans objet : traduction imprimée, première parution en 1874 (Ancien Testament) et 1880 (Bible complète). Le Nouveau Testament suit l’édition grecque de Tischendorf. Pour les manuscrits, voir C-01 et C-02.",
   "sources": [
-   "S-401"
+   "S-412"
   ]
  },
  "dependances": "Traduction de C-01 et de C-02 : jamais un témoin de plus. La Torah n’est pas comptée une seconde fois ici. Le Nouveau Testament cite l’Ancien, souvent d’après la Septante, et Matthieu et Luc partagent de la matière avec Marc : ces liens passent dans la traduction.",
  "manques": "Les introductions, les intertitres et les renvois du fichier ne sont pas de Segond ; leur licence propre n’est pas indiquée à part, et ils ne sont pas comptés. Défauts du fichier : espaces en trop après certaines apostrophes, et un verset de plus à la fin de Marc 9 et de Marc 10. La page d’eBible place la première édition en 1910, ce qui contredit le Dictionnaire historique de la Suisse (1880). Le texte n’a pas été comparé à un exemplaire imprimé de 1910.",
  "autres_sources": [
-  "S-397",
+  "S-408",
   "S-037"
  ]
 }

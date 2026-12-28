@@ -38,19 +38,19 @@
   "historiens": "Traduction moderne, parue en 1899, faite à partir du Pentateuque de Lazare Wogue. Pour le texte traduit, voir C-01.",
   "tradition": "Sans objet pour une traduction moderne. Pour la Torah elle-même, voir C-01.",
   "sources": [
-   "S-410"
+   "S-421"
   ]
  },
  "plus_ancien_manuscrit": {
   "texte": "Sans objet : traduction imprimée en 1899. Elle suit le texte hébreu traditionnel sans correction, selon son avant-propos. Pour les manuscrits, voir C-01.",
   "sources": [
-   "S-410"
+   "S-421"
   ]
  },
  "dependances": "Traduction de la Torah, déjà comptée dans C-01 : ce n’est ni un texte de plus ni un témoin de plus. Le Nouveau Testament cite la Torah, souvent d’après la Septante et non d’après l’hébreu traduit ici.",
  "manques": "Le texte de Sefaria n’est pas la copie exacte du livre de 1899. Contrôlé sur les images du livre : Genèse 30.11 y finit par « Et elle le nomma Gad », absent de Sefaria ; Genèse 1.1 y dit « avait créé » et non « créa » ; Sefaria écrit « Léa » pour « Lia ». Genèse 4.18 saute Methouchaël, mais le livre imprimé aussi. Fautes de saisie éparses (« enfata », « tin » pour « un »). Deux versets coupés autrement que l’hébreu : Exode 32.11-12 et Genèse 36.11-12. Comparaison mot à mot avec Wikisource sur les cinq livres : aucune autre omission de deux mots ou plus, mais plusieurs pages de Wikisource ne sont pas relues et peuvent venir du même fichier. Notes du livre absentes.",
  "autres_sources": [
-  "S-411",
-  "S-397"
+  "S-422",
+  "S-408"
  ]
 }

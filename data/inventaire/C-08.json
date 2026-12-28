@@ -38,14 +38,14 @@
   "historiens": "Première édition en 1959, avec une préface de Louis Massignon. Révision par le Complexe du roi Fahd, à Médine, en 1990 puis 2000. Pour l'original arabe, voir C-06",
   "tradition": "Aucune date traditionnelle pour une traduction. Pour l'original : révélation d'environ 610 à 632, texte fixé sous Uthman vers 650 (voir C-06)",
   "sources": [
-   "S-425",
-   "S-412"
+   "S-436",
+   "S-423"
   ]
  },
  "plus_ancien_manuscrit": {
   "texte": "Sans objet pour une traduction du XXe siècle. Pour l'arabe, voir C-06",
   "sources": [
-   "S-425"
+   "S-436"
   ]
  },
  "dependances": "Traduction du même texte que C-06 : aucun témoin de plus. La révision de Médine n'est pas neutre : elle a changé des mots de Hamidullah dans un sens doctrinal (3.85 : « la Soumission » devient « l'Islam ») et ajouté au texte des détails venus des commentaires (12.23 : « Zulikha », nom absent de l'arabe). Un argument tiré d'un mot de cette traduction doit être vérifié sur C-06",

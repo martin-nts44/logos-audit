@@ -122,27 +122,27 @@
   "historiens": "Fourchettes du site Early Christian Writings, larges parce que les spécialistes ne sont pas d’accord (apr. J.-C.) : Thomas 50-140 ; Pierre 70-160 ; Marie 120-180 ; Philippe 180-250 ; Judas 130-170 ; Protévangile 140-170 ; Enfance selon Thomas 140-170 ; Actes de Pilate 150-255, mais Quasten place l’ouvrage actuel au début du Ve siècle ; Actes de Paul 150-200 ; Apocalypse de Pierre 100-150 ; Didachè 50-120 ; Barnabé 80-120 ; Hermas 100-160.",
   "tradition": "Presque tous se disent l’œuvre d’un apôtre ou d’un témoin, donc du Ier siècle. Le Protévangile se dit écrit par Jacques, juste après la mort d’Hérode. L’Évangile de Nicodème dit traduire un récit hébreu de Nicodème, sous l’empereur Théodose. L’Évangile de Judas porte le nom d’un disciple, mais Irénée le dit fabriqué par un groupe, vers 180. Pour Hermas, le canon de Muratori parle d’un auteur frère de Pie, évêque de Rome vers 140-154.",
   "sources": [
-   "S-439",
-   "S-440",
+   "S-450",
+   "S-451",
    "S-305"
   ]
  },
  "plus_ancien_manuscrit": {
   "texte": "Thomas : papyrus grecs d’Oxyrhynque, fin du IIe et IIIe siècle ; texte complet en copte, codex II de Nag Hammadi, IVe siècle. Pierre : codex d’Akhmîm, VIe-VIIe siècle ; deux papyrus d’Oxyrhynque des IIe-IIIe siècles lui sont parfois rattachés, sans certitude. Marie : papyrus grecs du IIIe siècle ; codex copte de Berlin, Ve siècle. Philippe : codex II de Nag Hammadi, IVe siècle. Judas : codex Tchacos, IVe siècle. Protévangile : papyrus Bodmer V, IVe siècle. Enfance selon Thomas : papyrus de Hambourg 1011, IVe-Ve siècle. Nicodème : palimpseste latin de Vienne 563, Ve siècle. Actes de Paul : papyrus grecs des IIIe-IVe siècles. Apocalypse de Pierre : fragments grecs des IVe-Ve siècles, version longue en guèze dans deux manuscrits, l’un des XVe-XVIe siècles, l’autre peut-être du XVIIIe. Didachè : papyrus d’Oxyrhynque 1782, fin du IVe siècle ; texte complet copié en 1056. Barnabé : codex Sinaiticus, IVe siècle, et un papyrus daté entre 300 et 450. Hermas : codex Sinaiticus, IVe siècle ; un papyrus de Hermopolis serait du IIe siècle (à vérifier). Les pages lues donnent des siècles, sans dire la méthode ; la date de copie de la Didachè est écrite par le copiste.",
   "sources": [
-   "S-440",
-   "S-441",
-   "S-439",
-   "S-400",
-   "S-442",
-   "S-443"
+   "S-451",
+   "S-452",
+   "S-450",
+   "S-411",
+   "S-453",
+   "S-454"
   ]
  },
  "dependances": "Ces écrits ne sont pas des témoins séparés des évangiles du Nouveau Testament. Protévangile : il reprend les récits de naissance ; Nasscal y voit un écho de Matthieu. Enfance selon Thomas : elle finit par le récit de Luc sur Jésus à douze ans. Actes de Pilate : ils combinent des détails des quatre évangiles. Débat ouvert pour Pierre (dépendant selon Brown, indépendant selon Cameron) et pour Thomas (indépendant selon Patterson et Davies ; dépendant au moins de Matthieu et de Luc selon Gathercole et Goodacre). Barnabé et la Didachè partagent la leçon des « deux chemins ». Coran : le Protévangile (Marie au temple, tirage au sort de son gardien) et l’Enfance selon Thomas (oiseaux d’argile) ont des récits proches du Coran (3, 37 et 44 ; 3, 49 et 5, 110, versets contrôlés dans C-06 et C-08) ; plusieurs études portent sur ce lien. Se ressembler ne veut pas dire avoir vu la même chose séparément. Un écrit ancien n’est pas vrai pour autant, et un écrit refusé par l’Église n’est pas faux pour cette seule raison.",
  "manques": "Écrit par écrit. Thomas : copte et anglais ; pas de français libre trouvé ; fragments grecs non récupérés. Pierre : grec et anglais ; pas de français libre trouvé. Marie, Philippe, Judas : anglais seulement ; copte absent (pas d’édition libre trouvée), pas de français libre trouvé. Protévangile et Enfance selon Thomas : grec et français en OCR, anglais propre. Nicodème : français et grec-latin en OCR ; le grec de Tischendorf est très abîmé par l’OCR. Paul et Thècle : grec et français en OCR, anglais propre ; seule cette partie des Actes de Paul est comptée. Apocalypse de Pierre : fragment grec d’Akhmîm et anglais (qui traduit aussi la version éthiopienne) ; guèze absent, pas de français libre trouvé. Didachè : grec, français en OCR. Barnabé : grec et anglais ; français en OCR, à lire seulement. Hermas : grec, français en OCR mal accentué ; à partir de la similitude IX, 30, une grande partie du texte du fichier est en latin, car le grec est perdu. Aucun OCR n’a été relu.",
  "autres_sources": [
   "S-306",
-  "S-444",
-  "S-445"
+  "S-455",
+  "S-456"
  ]
 }

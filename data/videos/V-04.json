@@ -129,7 +129,7 @@
    },
    "sources": [
     "S-182",
-    "S-527",
+    "S-538",
     "S-023"
    ]
   },
@@ -257,7 +257,7 @@
    },
    "sources": [
     "S-028",
-    "S-530"
+    "S-541"
    ]
   },
   {
@@ -325,7 +325,7 @@
     "note": "C'est l'autre face d'O-049, qui donne déjà des chiffres dans les deux sens. L'écart d'âge est une donnée de plus, mais il ne dit rien de sa cause, comme l'orateur le reconnaît."
    },
    "sources": [
-    "S-526"
+    "S-537"
    ]
   },
   {
@@ -347,7 +347,7 @@
     "note": "C'est un argument d'autorité. La réponse d'O-049 s'applique dans ce sens aussi : être brillant en physique ne rend pas expert sur Dieu. Un savant peut employer « Dieu » ou « miracle » comme une image ; il faudrait lire chaque citation dans son contexte."
    },
    "sources": [
-    "S-532"
+    "S-543"
    ]
   },
   {
@@ -371,7 +371,7 @@
     "note": "La conclusion est proche de P-026, mais la raison est autre : elle vient du deuxième principe de la thermodynamique, date du XIXe siècle et tiendrait sans le Big Bang. La réponse de P-026 porte sur le théorème de Borde, Guth et Vilenkin et sur la contraction avant l'expansion ; elle ne dit rien de l'objection « avec un passé infini, tout serait déjà éteint ». P-028 parle du faible désordre du début, pas de la durée du passé. Une réponse complète devrait traiter trois points : la loi s'applique-t-elle à l'univers entier et à un passé sans limite ; une fin n'exige pas en soi un début ; « a commencé » ne donne pas « quelqu'un l'a allumé »."
    },
    "sources": [
-    "S-529",
+    "S-540",
     "S-235"
    ]
   },
@@ -394,7 +394,7 @@
     "note": "Hésitation entre « present » et « meilleure_version ». Le rapprochement entre Big Bang et création est dans P-026, qui rappelle que Lemaître en était lui-même gêné, et O-096 montre que l'ordre et les durées de Genèse 1 ne correspondent pas. En revanche, le témoignage d'adversaires qui reconnaissent la conséquence n'est dans aucune entrée. Il montre ce que des savants ont pensé, pas que l'univers a été créé."
    },
    "sources": [
-    "S-529",
+    "S-540",
     "S-361"
    ]
   },
@@ -438,8 +438,8 @@
    },
    "sources": [
     "S-247",
-    "S-535",
-    "S-536"
+    "S-546",
+    "S-547"
    ]
   },
   {
@@ -460,7 +460,7 @@
     "note": "P-029 contient l'information codée de l'ADN, et sa réplique dit déjà que le tri naturel ne commence qu'avec un système qui se copie. La réponse reste valable : beaucoup de suites différentes peuvent faire le même travail."
    },
    "sources": [
-    "S-539"
+    "S-550"
    ]
   },
   {
@@ -502,7 +502,7 @@
     "note": "Hésitation entre « present » et « nouveau ». O-097 défend la thèse inverse et répond à la conclusion : l'ADN indique une population nombreuse, pas un couple isolé. Mais il ne parle ni du chromosome Y ni des mitochondries, qui sont la raison donnée ici. La donnée ne changerait pas le verdict, car elle est mal comprise : ces deux ancêtres n'étaient ni un couple, ni seuls. L'origine commune des humains, elle, est bien établie."
    },
    "sources": [
-    "S-540",
+    "S-551",
     "S-256"
    ]
   },
@@ -526,7 +526,7 @@
     "note": "Hésitation entre « present » et « meilleure_version ». P-046 repose sur des détails vus hors du corps puis confirmés ; ici, la raison principale est l'accord des récits, même chez des incroyants, ce que la réponse de P-046 ne traite pas. P-018 et O-045 s'en approchent : un noyau commun peut aussi venir d'un cerveau commun. La prémisse est exagérée (voir les faits contrôlés), ce qui affaiblit cette version."
    },
    "sources": [
-    "S-541"
+    "S-552"
    ]
   },
   {
@@ -549,7 +549,7 @@
    },
    "sources": [
     "S-378",
-    "S-543"
+    "S-554"
    ]
   },
   {
@@ -570,7 +570,7 @@
     "note": "Ce sont les deux premiers points de la réponse de P-043 : le Soleil n'a pas bougé, et fixer un soleil voilé peut donner des impressions de couleur et de mouvement."
    },
    "sources": [
-    "S-543"
+    "S-554"
    ]
   },
   {
@@ -613,8 +613,8 @@
     "note": "Même raison centrale que P-038 et P-039 : des prédictions accomplies. Mais une prémisse s'ajoute et peut se contrôler : l'attente existait avant les récits chrétiens, et un auteur non chrétien, Josèphe, l'atteste. Elle répond en partie à la réplique d'O-130 (une ressemblance reconnue après coup) et à ce que demande la réplique de P-039 (des textes déjà lus comme messianiques avant Jésus). Limites : Josèphe applique l'oracle à Vespasien, l'attente prouve une lecture et non une prédiction juste, et d'autres religions attendent aussi un sauveur."
    },
    "sources": [
-    "S-544",
-    "S-545"
+    "S-555",
+    "S-556"
    ]
   },
   {
@@ -637,7 +637,7 @@
     "note": "O-050 dit déjà que la foi recule quand on n'en a plus besoin, et O-174 qu'une idée peut cesser d'être crue sans être fausse. L'explication se retourne aussi : si l'on croyait par peur de la faim et de la maladie, cela rejoint O-040."
    },
    "sources": [
-    "S-525"
+    "S-536"
    ]
   },
   {
@@ -669,7 +669,7 @@
    "constat": "exact",
    "explication": "Une étude Ifop de 2021 trouve 51 % de Français qui ne croient pas en Dieu, contre 66 % de croyants en 1947.",
    "sources": [
-    "S-525"
+    "S-536"
    ]
   },
   {
@@ -679,8 +679,8 @@
    "constat": "imprecis",
    "explication": "Pour Sartre, c'est exact : il cite la phrase attribuée à Dostoïevski et en fait le point de départ de l'existentialisme. Pour Camus, non : dans L'Homme révolté, il part de l'absence de Dieu, mais soutient que la révolte crée des valeurs, de la dignité et de la solidarité. Et « tous les athées cohérents » est trop fort : dans l'enquête PhilPapers 2020 (page rouverte), 62 % des philosophes penchent pour le réalisme moral et 67 % pour l'athéisme, donc une partie accepte les deux. Dawkins n'a pas été contrôlé.",
    "sources": [
-    "S-527",
-    "S-528",
+    "S-538",
+    "S-539",
     "S-023"
    ]
   },
@@ -713,7 +713,7 @@
    "explication": "Beaucoup de physiciens admettent que certaines valeurs comptent pour la vie. Mais l'ampleur est discutée : Fred Adams conclut que les plages favorables sont assez larges, et la Stanford Encyclopedia présente aussi les objections sur les probabilités.",
    "sources": [
     "S-028",
-    "S-530"
+    "S-541"
    ]
   },
   {
@@ -723,7 +723,7 @@
    "constat": "imprecis",
    "explication": "La tendance est juste, les détails non. L'enquête Pew de 2009 porte sur les membres d'une association scientifique (AAAS), pas sur les docteurs. On arrive à 51 % en ajoutant 33 % qui croient en Dieu et 18 % qui croient en un esprit universel ou une puissance supérieure ; 41 % ne croient ni à l'un ni à l'autre. Le même total donne 66 % à 18-34 ans, 51 % à 35-49 ans, 50 % à 50-64 ans et 46 % à partir de 65 ans. Pour Dieu seul : 42, 37, 32 et 28 %.",
    "sources": [
-    "S-526"
+    "S-537"
    ]
   },
   {
@@ -743,7 +743,7 @@
    "constat": "exact",
    "explication": "Dans un livre de 1908, Arrhenius écrit que, si l'univers avait commencé, toute son énergie serait née au moment de la création, ce qu'il juge inconcevable. Il en tire qu'il faut chercher des cas où la loi de Clausius ne vaut pas, et propose les nébuleuses. Rien dans ce passage ne montre qu'il était furieux.",
    "sources": [
-    "S-529"
+    "S-540"
    ]
   },
   {
@@ -764,7 +764,7 @@
    "explication": "L'écart est réel : la Stanford Encyclopedia donne de 10^50 à 10^123 selon les hypothèses. Mais la limite est moins serrée : des valeurs supérieures de quelques ordres de grandeur laissent encore se former des galaxies, et la marge grandit si d'autres paramètres changent aussi (facteur 10^10 ou plus selon Adams).",
    "sources": [
     "S-028",
-    "S-530"
+    "S-541"
    ]
   },
   {
@@ -774,7 +774,7 @@
    "constat": "faux",
    "explication": "L'idée générale est juste : la durée des étoiles dépend beaucoup de ce rapport. Les chiffres sont faux. Selon Fred Adams, des étoiles fonctionnent encore avec une gravité jusqu'à un million de fois plus forte, et aussi avec une gravité aussi faible qu'on veut. D'après sa formule 139, une gravité dix fois plus forte ferait durer une étoile de la masse du Soleil environ un million d'années (calcul fait ici), pas trois ans ; une gravité plus faible l'allongerait.",
    "sources": [
-    "S-530"
+    "S-541"
    ]
   },
   {
@@ -784,7 +784,7 @@
    "constat": "imprecis",
    "explication": "Dicke a bien posé ce problème, dans un texte publié en 1970. Mais il y parle d'un écart de 0,1 %. Une précision d'environ une part sur 10^14 vient d'un texte de Dicke et Peebles en 1979. De plus, ce problème est souvent expliqué par l'inflation, et des auteurs soutiennent qu'il repose sur un malentendu.",
    "sources": [
-    "S-531"
+    "S-542"
    ]
   },
   {
@@ -794,8 +794,8 @@
    "constat": "imprecis",
    "explication": "La phrase vient bien d'une lettre du 24 janvier 1936 à une écolière. Mais la même lettre dit qu'un savant n'est pas porté à croire qu'une prière change les événements, et que ce sentiment diffère de la religiosité des gens plus naïfs. Dans un texte de 1941, Einstein voit dans l'idée d'un Dieu personnel la source principale des conflits entre science et religion. Il ne décrit pas un créateur qui aurait réglé l'univers pour nous.",
    "sources": [
-    "S-532",
-    "S-533"
+    "S-543",
+    "S-544"
    ]
   },
   {
@@ -805,7 +805,7 @@
    "constat": "imprecis",
    "explication": "C'est une lettre privée à Hooker du 1er février 1871, et une simple supposition, que Darwin accompagne d'un grand « si ». Il parle d'une petite mare chaude avec des sels, de la lumière, de la chaleur et de l'électricité ; il n'y a ni volcan ni cellule toute faite.",
    "sources": [
-    "S-534"
+    "S-545"
    ]
   },
   {
@@ -815,7 +815,7 @@
    "constat": "faux",
    "explication": "C'est l'inverse. Quelques essais existaient avant, comme celui du groupe de Calvin, mais deux spécialistes font commencer la chimie prébiotique avec l'article de Stanley Miller du 15 mai 1953. Ce domaine existe toujours : une synthèse de 2020 en décrit les écoles rivales.",
    "sources": [
-    "S-535",
+    "S-546",
     "S-247"
    ]
   },
@@ -826,8 +826,8 @@
    "constat": "faux",
    "explication": "Crick est né en Angleterre. L'ADN a été isolé dès 1869 par le Suisse Friedrich Miescher. En 1953, Watson et Crick ont décrit la structure de l'ADN. L'erreur ne ruine pas l'idée principale : la cellule s'est bien révélée très complexe.",
    "sources": [
-    "S-537",
-    "S-538"
+    "S-548",
+    "S-549"
    ]
   },
   {
@@ -837,7 +837,7 @@
    "constat": "imprecis",
    "explication": "Vrai si l'on parle d'une cellule sortie toute faite d'une mare, et aucune explication ne fait l'accord des spécialistes. Faux si l'on parle de la piste elle-même : une étude publiée en 2017 dans PNAS modélise la formation de l'ARN dans de petites mares chaudes, et plusieurs théories rivales sont étudiées.",
    "sources": [
-    "S-536",
+    "S-547",
     "S-247"
    ]
   },
@@ -848,7 +848,7 @@
    "constat": "imprecis",
    "explication": "La première séquence complète compte 3,055 milliards de paires de bases. L'orateur corrige lui-même la seconde partie juste après : il parle alors de « trop de choses » modifiées. Deux personnes diffèrent d'ailleurs par environ une lettre sur 1 300 (O-097), sans que l'ADN perde son sens.",
    "sources": [
-    "S-539"
+    "S-550"
    ]
   },
   {
@@ -866,7 +866,7 @@
    "constat": "faux",
    "explication": "Il existe bien un dernier ancêtre commun pour le chromosome Y et un autre pour les mitochondries. Mais l'équipe de Stanford qui les a datés précise qu'ils n'étaient probablement pas exactement contemporains, qu'ils n'étaient ni le seul homme ni la seule femme de leur temps, et que d'autres ont aussi des descendants aujourd'hui. L'orateur nuance un peu (pas exactement Adam et Ève), puis parle quand même d'un couple unique. L'origine commune des humains reste vraie.",
    "sources": [
-    "S-540"
+    "S-551"
    ]
   },
   {
@@ -876,7 +876,7 @@
    "constat": "imprecis",
    "explication": "Alexander écrit qu'il se disait chrétien, mais plus de nom que par conviction. Il ne croyait pas à une vie après la mort et allait peu à l'église. « Totalement incroyant » simplifie donc, sans inverser le sens.",
    "sources": [
-    "S-542"
+    "S-553"
    ]
   },
   {
@@ -886,7 +886,7 @@
    "constat": "faux",
    "explication": "Une étude de 154 récits conclut qu'aucun élément n'est présent dans tous : la paix dans 80 %, la lumière vive dans 69 %. L'ordre change aussi, et la suite la plus fréquente ne se retrouve que dans six récits. Les auteurs notent quand même assez de traits communs pour parler d'un même phénomène.",
    "sources": [
-    "S-541"
+    "S-552"
    ]
   },
   {
@@ -916,7 +916,7 @@
    "constat": "imprecis",
    "explication": "La foule et l'annonce sont rares. Mais le physicien Auguste Meessen recense une douzaine de lieux où des miracles du soleil semblables ont été décrits, dont Tilly-sur-Seulles en 1901 et Heroldsbach en 1949.",
    "sources": [
-    "S-543"
+    "S-554"
    ]
   },
   {
@@ -926,7 +926,7 @@
    "constat": "non_verifiable",
    "explication": "Leur courrier ne peut pas être contrôlé. Des explications naturelles sont toutefois publiées : Meessen défend un effet de la rétine et du cerveau après un long regard vers le soleil, et Dalleur en discute six, dont la sienne, avant de les rejeter toutes. Elles sont contestées, mais elles existent.",
    "sources": [
-    "S-543",
+    "S-554",
     "S-378"
    ]
   },
@@ -937,7 +937,7 @@
    "constat": "exact",
    "explication": "Matthieu 11.2-3 contient la question de Jean-Baptiste, posée depuis sa prison par ses disciples. Josèphe rapporte qu'un oracle des livres sacrés annonçait pour cette époque un maître du monde venu de Judée, et que cela a poussé à la guerre. Il l'applique lui-même à l'empereur Vespasien.",
    "sources": [
-    "S-544"
+    "S-555"
    ]
   },
   {
@@ -947,8 +947,8 @@
    "constat": "faux",
    "explication": "D'autres traditions attendent un sauveur annoncé par leurs textes : le Saoshyant des zoroastriens, idée présente dès les Gathas, ou le bouddha futur Maitreya, que des textes bouddhistes décrivent en détail. Ce qui reste particulier est l'ampleur historique prise par le cas de Jésus.",
    "sources": [
-    "S-545",
-    "S-546"
+    "S-556",
+    "S-557"
    ]
   }
  ],

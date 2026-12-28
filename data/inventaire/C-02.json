@@ -38,8 +38,8 @@
   "historiens": "Position majoritaire : lettres de Paul non discutées vers 48-62 ; Marc 65-73, Matthieu 70-75, Luc et Actes 80-95, Jean 80-110, Apocalypse 93-96, lettres à Timothée et à Tite 90-110, 2 Pierre 110-120. Dates basses (Robinson, Bernier) : l’essentiel avant 70. Dates hautes (Sturdy) : plusieurs livres entre 110 et 150.",
   "tradition": "Écrit par des apôtres ou leurs proches, au Ier siècle. Selon Irénée (IIe siècle) : Matthieu pendant que Pierre et Paul prêchent à Rome, Marc, interprète de Pierre, après leur départ, Luc, compagnon de Paul, puis Jean à Éphèse ; la vision de l’Apocalypse vers la fin du règne de Domitien.",
   "sources": [
-   "S-398",
-   "S-399",
+   "S-409",
+   "S-410",
    "S-301"
   ]
  },
@@ -49,13 +49,13 @@
    "S-054",
    "S-055",
    "S-056",
-   "S-400"
+   "S-411"
   ]
  },
  "dependances": "Cite l’Ancien Testament (C-01), le plus souvent d’après la Septante grecque : une annonce suivie de son accomplissement dans le Nouveau Testament n’est pas deux témoins séparés, car les auteurs connaissaient le texte ancien. Matthieu et Luc partagent de la matière avec Marc, et entre eux (hypothèse Q ou autre) : les trois ne comptent pas pour trois sources sur un même récit. Jude cite Hénoch (C-11). C-03 en est une traduction, pas un témoin de plus.",
  "manques": "Le texte est une reconstruction d’éditeur, pas un manuscrit. Les variantes (dossier sblgntapp du dépôt) ne sont pas reprises. Le README annonce l’ajout de Jn 7.53-8.11 en version 1.2, mais le dernier commit l’a retiré : le passage n’est pas dans les fichiers. Les deux fins de Marc (16.8 courte et 16.9-20 longue) sont gardées entre doubles crochets. Romains 16.24 est gardé, 16.25-27 est absent, sans explication dans les fichiers pris.",
  "autres_sources": [
   "S-037",
-  "S-397"
+  "S-408"
  ]
 }

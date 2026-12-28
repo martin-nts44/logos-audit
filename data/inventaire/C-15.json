@@ -122,19 +122,19 @@
   "historiens": "Olivelle (Encyclopaedia Britannica) : du milieu du Ve siècle au IIe siècle avant notre ère pour les treize. Encyclopédie IEP : 700 à 500 pour Brihadaranyaka, Chandogya, Taittiriya, Aitareya et Kaushitaki ; 300 à 100 pour les huit autres. Olivelle avertit qu’une précision plus fine que quelques siècles est aussi stable qu’un château de cartes. Plusieurs textes ont été composés par couches.",
   "tradition": "Fin du Véda (Vedanta), donc révélées, sans auteur humain et sans date, comme le reste du Véda.",
   "sources": [
-   "S-463",
-   "S-450",
-   "S-464",
-   "S-457",
-   "S-453"
+   "S-474",
+   "S-461",
+   "S-475",
+   "S-468",
+   "S-464"
   ]
  },
  "plus_ancien_manuscrit": {
   "texte": "Transmission orale longue, manuscrits très tardifs. Wikipédia place les plus anciens manuscrits connus entre le XIe et le XIIIe siècle de notre ère, en citant un manuscrit népalais sur feuilles de palmier du Shatapatha-Brahmana (école Kanva), qui contient la Brihadaranyaka (XIIe-XIIIe siècle) : point non contrôlé, le catalogue de Hambourg ne répondait pas. Le projet népalo-allemand confirme seulement un manuscrit védique du XIe siècle, sans dire lequel. Aucun manuscrit daté n’a été trouvé pour chacune des treize. Témoin indirect plus ancien : les commentaires de Shankara, VIIIe siècle, plus anciens commentaires complets conservés sur dix d’entre elles.",
   "sources": [
-   "S-464",
-   "S-460",
-   "S-465"
+   "S-475",
+   "S-471",
+   "S-476"
   ]
  },
  "dependances": "Chaque Upanishad est rattachée à un des quatre Védas (C-14) : ce sont des textes d’une même tradition, pas des témoins séparés. L’Isha est le chapitre 40 du Yajur-Véda blanc, déjà présent dans C-14. Les Upanishads se citent et reprennent des récits communs. La Gita (C-16) partage des vers avec la Katha et la Shvetashvatara (cinq demi-vers identiques comptés par script). Les trois traductions ne sont pas des témoins de plus. Des ressemblances avec d’autres traditions ne prouvent pas une origine séparée.",

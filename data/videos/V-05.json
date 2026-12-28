@@ -199,7 +199,7 @@
     "note": "Même procédé que l'île parfaite de Gaunilon dans P-001. Descartes avait prévu l'objection avec l'exemple d'un cheval ailé (Méditation cinquième) : selon lui, l'existence est inséparable de l'idée de Dieu seulement."
    },
    "sources": [
-    "S-547"
+    "S-558"
    ]
   },
   {
@@ -365,7 +365,7 @@
     "note": "La conclusion (Dieu est les mathématiques, sans esprit distinct) et la méthode (comparer deux listes d'attributs) ne sont dans aucune entrée. Mais la réponse de P-015 touche déjà le premier pas : une phrase peut être vraie partout sans qu'il existe une chose appelée « vérité ». Elle ne répond pas au reste, où chaque mot change de sens : contenir une suite de chiffres n'est pas savoir, décrire une loi n'est pas commander, être valable partout n'est pas être présent. D'où le doute, entre « nouveau » et variante de P-015."
    },
    "sources": [
-    "S-552"
+    "S-563"
    ]
   }
  ],
@@ -407,7 +407,7 @@
    "constat": "faux",
    "explication": "Pascal est mort le 19 août 1662. Le pari vient de ses notes, publiées après sa mort sous le titre de Pensées, en 1670.",
    "sources": [
-    "S-548"
+    "S-559"
    ]
   },
   {
@@ -427,7 +427,7 @@
    "constat": "imprecis",
    "explication": "La date de 1941 est bonne : une première version est datée d'environ 1941. Mais Gödel est né en 1906 et mort en 1978 : c'est un mathématicien du 20e siècle, et il n'a rien publié en 1987. D'autres ont publié ses notes après sa mort.",
    "sources": [
-    "S-549",
+    "S-560",
     "S-034",
     "S-003"
    ]
@@ -439,7 +439,7 @@
    "constat": "non_verifiable",
    "explication": "Aucune trace trouvée de cette carte. On connaît quatre longues lettres de 1961 à sa mère, mais elles portent sur la vie après la mort. L'essai ouvert dit aussi qu'il n'avait rien publié de ses idées religieuses et ne montrait sa preuve qu'à des proches, à la fin de sa vie.",
    "sources": [
-    "S-550"
+    "S-561"
    ]
   },
   {
@@ -449,7 +449,7 @@
    "constat": "faux",
    "explication": "La correction utile vient du logicien Dana Scott, au début des années 1970. Benzmüller et Woltzenlogel Paleo ont annoncé le premier contrôle par ordinateur en août 2013. En 2016, ils ont montré que le manuscrit de départ se contredit et que la version de Scott est cohérente.",
    "sources": [
-    "S-551",
+    "S-562",
     "S-005"
    ]
   },
@@ -460,7 +460,7 @@
    "constat": "faux",
    "explication": "L'ordinateur a contrôlé une seule chose : si l'on accepte les axiomes de Scott, l'existence nécessaire d'un être divin en découle. Un système logique sans ces axiomes ne dit rien de Dieu. La vidéo le reconnaît d'ailleurs à 7:29, en disant que le théorème n'affirme pas une existence réelle.",
    "sources": [
-    "S-551",
+    "S-562",
     "S-005"
    ]
   },
@@ -482,8 +482,8 @@
    "constat": "imprecis",
    "explication": "C'est une conjecture présentée comme un fait : on ne sait pas si pi est un nombre normal, propriété qui le garantirait. Notre calcul sur le premier million de décimales trouve 99,99 % des suites de 5 chiffres, 63,2 % de celles de 6 et 9,5 % de celles de 7, comme si les chiffres étaient tirés au hasard. Même si la conjecture est vraie, pi contiendrait aussi tous les faux numéros du loto, sans rien qui signale le bon. Et il faudrait en moyenne un repère aussi long que le message pour le retrouver : cela ne fait donc aucune connaissance.",
    "sources": [
-    "S-552",
-    "S-553"
+    "S-563",
+    "S-564"
    ]
   },
   {
@@ -493,7 +493,7 @@
    "constat": "imprecis",
    "explication": "La NASA dit seulement que nous n'en voyons qu'une partie finie. Les mesures sont compatibles avec un espace plat, ce qui laisse possible un univers infini. La comparaison « pi infini, univers fini » repose donc sur un point non établi.",
    "sources": [
-    "S-554"
+    "S-565"
    ]
   },
   {
@@ -503,7 +503,7 @@
    "constat": "imprecis",
    "explication": "Dans L'Essayeur (1623), Galilée écrit que le grand livre de l'univers est écrit en langue mathématique, avec des triangles et des cercles. Dieu n'est pas nommé dans cette phrase. La formule de la vidéo circule beaucoup, mais ce n'est pas ce texte.",
    "sources": [
-    "S-555"
+    "S-566"
    ]
   },
   {
@@ -513,7 +513,7 @@
    "constat": "faux",
    "explication": "Le mot vient du latin scientia, qui veut dire connaissance ou savoir. L'argument de 10:23 tient sans cette étymologie.",
    "sources": [
-    "S-556"
+    "S-567"
    ]
   }
  ],

@@ -42,8 +42,8 @@
     "note": "La conclusion est celle de P-009, mais la raison centrale est différente. P-009 s'appuie sur l'hôtel infini et sur les Faucheurs : un passé infini rendrait possible une situation absurde. Ici c'est la traversée : une suite faite pas à pas ne peut pas être infinie. P-009 répond sur la taille des ensembles et sur la consigne des Faucheurs, pas sur la traversée. Il faut une autre réponse. Le philosophe Wes Morriston demande pourquoi une suite faite pas à pas devrait avoir un premier terme : l'image d'un départ « depuis l'infini » suppose un point de départ, et un passé sans début n'en a pas. Ajoutons que, dans ce cas, chaque moment passé reste à une distance finie d'aujourd'hui. Le débat continue : Zarepour (2022) juge que l'exemple souvent opposé à cet argument ne suffit pas à le régler."
    },
    "sources": [
-    "S-488",
-    "S-489"
+    "S-499",
+    "S-500"
    ]
   },
   {
@@ -85,9 +85,9 @@
     "note": "Aucune entrée ne tire un début de l'usure de l'énergie. P-026 s'appuie sur l'expansion et sur le théorème de 2003, et sa réponse porte sur les limites de ce théorème. P-028 parle de l'ordre initial comme d'un réglage. O-100 utilise la mort thermique contre l'idée d'un but. Aucune de ces réponses ne traite ce raisonnement, connu depuis les années 1860. Une réponse doit examiner trois points : l'univers est-il un système isolé et fini ? L'énergie peut-elle se diluer sans jamais atteindre un maximum, comme dans certains modèles cycliques ? Et un état de départ ordonné est-il un commencement absolu ? L'argument est sérieux : Vilenkin l'emploie lui-même contre les anciens univers cycliques. Le livre « Dieu, la science, les preuves », que l'orateur ne cite pas, lui consacre un chapitre."
    },
    "sources": [
-    "S-490",
+    "S-501",
     "S-239",
-    "S-496"
+    "S-507"
    ]
   },
   {
@@ -215,7 +215,7 @@
     "note": "L'objection et la réponse sont dans O-078 et O-092. La citation de David Albert est une bonne source de plus, elle ne change pas la raison."
    },
    "sources": [
-    "S-492"
+    "S-503"
    ]
   },
   {
@@ -315,7 +315,7 @@
     "note": "Même raison que P-020 : l'accord de l'humanité. La jeunesse d'une idée ne dit rien de sa vérité : la physique moderne est encore plus récente. La partie historique est contrôlée dans les faits."
    },
    "sources": [
-    "S-494"
+    "S-505"
    ]
   },
   {
@@ -398,7 +398,7 @@
     "note": "Il s'agit de la preuve de Gödel, traitée en P-003. L'orateur ne nomme pas Gödel et ne dit pas que le résultat dépend d'axiomes discutés."
    },
    "sources": [
-    "S-495",
+    "S-506",
     "S-005"
    ]
   },
@@ -493,7 +493,7 @@
    "constat": "exact",
    "explication": "La NASA donne une formation il y a environ 4,6 milliards d'années et encore 5 milliards d'années environ avant la fin. Le mot « brûler » est une image : il s'agit de fusion nucléaire.",
    "sources": [
-    "S-493"
+    "S-504"
    ]
   },
   {
@@ -503,7 +503,7 @@
    "constat": "imprecis",
    "explication": "L'argument est réel et ancien. L'historien Helge Kragh le date des années 1860 et note qu'il n'a pas convaincu les astronomes de l'époque. Il suppose un univers isolé et sans limite d'usure. Vilenkin explique que les anciens univers cycliques ont été abandonnés pour cette raison, mais que l'entropie peut grandir sans atteindre un maximum si le volume grandit aussi. Il écarte alors ces modèles par un autre moyen, le théorème de 2003. La thermodynamique seule ne suffit donc pas.",
    "sources": [
-    "S-490",
+    "S-501",
     "S-239"
    ]
   },
@@ -525,7 +525,7 @@
    "constat": "exact",
    "explication": "La phrase est bien attribuée à son livre Many Worlds in One (2006), page 176 ; nous l'avons lue dans une citation en anglais, pas dans le livre. L'autre passage cité, sur l'absence d'hypothèse à propos de la matière et de la gravité, correspond à ce qu'il écrit dans un article de 2015. Il manque une information importante : dans ce même article, Vilenkin refuse la suite de l'argument et soutient que l'univers peut apparaître sans cause.",
    "sources": [
-    "S-491",
+    "S-502",
     "S-239"
    ]
   },
@@ -536,7 +536,7 @@
    "constat": "exact",
    "explication": "La critique du livre de Krauss, parue en mars 2012, dit bien que ces états de vide sont, comme des girafes ou des réfrigérateurs, des arrangements particuliers de matière élémentaire. Le passage a été lu dans la longue citation reproduite par le biologiste Jerry Coyne, la page du journal étant bloquée. Albert est professeur de philosophie et docteur en physique.",
    "sources": [
-    "S-492"
+    "S-503"
    ]
   },
   {
@@ -546,7 +546,7 @@
    "constat": "imprecis",
    "explication": "Nous n'avons pas contrôlé la date de l'athéisme « en système ». Mais l'historien Tim Whitmarsh (Cambridge) montre que des athées existaient déjà dans l'Antiquité grecque et conteste l'idée d'une humanité naturellement croyante. « L'ensemble de l'humanité » est donc trop fort.",
    "sources": [
-    "S-494"
+    "S-505"
    ]
   },
   {
@@ -566,7 +566,7 @@
    "constat": "imprecis",
    "explication": "En 2013, Benzmüller et Woltzenlogel Paleo ont vérifié par ordinateur que la preuve de Gödel est bien enchaînée. Le communiqué de leur université sépare deux questions : l'enchaînement, contrôlé, et le choix des axiomes, laissé à la philosophie et à la théologie. Le résultat vaut donc si l'on accepte ces axiomes, pas pour tout système logique. Les mêmes auteurs ont ensuite trouvé une contradiction dans le manuscrit d'origine de Gödel. La phrase citée n'a pas été retrouvée ; nous ne pouvons pas dire si elle est de lui.",
    "sources": [
-    "S-495",
+    "S-506",
     "S-005"
    ]
   }

@@ -67,8 +67,8 @@
     "note": "Cet argument est absent des 225 entrées : aucun texte (argument, réponse, réplique) ne cite Descartes ni l'origine de l'idée d'infini. Il part d'un fait (nous avons cette idée) et remonte à sa cause. P-017 parle d'un désir qui doit avoir un objet, pas d'une idée qui doit avoir une cause : ses réponses (règle tirée des désirs ordinaires, insatisfaction utile pour survivre) ne touchent pas l'origine d'une idée. P-001 tire l'existence de la définition ; l'île parfaite de Gaunilon n'y répond pas, car Descartes demande d'où vient l'idée, pas ce qu'elle contient. P-006 part de degrés observés dans les choses. La bonne réponse serait autre : contester la règle de la cause, ou montrer que nous formons l'idée nous-mêmes (V-06-a03 et a04). La Méditation troisième donne la source exacte."
    },
    "sources": [
-    "S-557",
-    "S-559"
+    "S-568",
+    "S-570"
    ]
   },
   {
@@ -90,8 +90,8 @@
     "note": "Objection à un argument absent du dossier, donc absente elle aussi. À ranger comme réponse à V-06-a02, pas comme une entrée de plus. O-073 est la plus proche (une expression claire peut ne rien désigner), mais elle vise la définition d'Anselme. La vidéo ne dit pas que Descartes a répondu d'avance : dans la même Méditation, il soutient que l'on connaît le fini par comparaison avec l'infini, et non l'inverse. Gassendi lui a fait une objection voisine, et Descartes l'a rejetée de nouveau. Le débat reste donc ouvert."
    },
    "sources": [
-    "S-557",
-    "S-558"
+    "S-568",
+    "S-569"
    ]
   },
   {
@@ -113,7 +113,7 @@
     "note": "Même remarque que pour a03 : réponse à V-06-a02, à ne pas compter comme une entrée séparée. O-038 explique la croyance en Dieu par un mécanisme du cerveau, pas l'origine de l'idée d'infini. Limite de l'objection : une étendue sans bord visible donne l'idée d'une chose très grande ou indéfinie. Il faut encore expliquer le passage à un être parfait. Gassendi propose mieux : nous agrandissons par la pensée des qualités humaines comme le savoir ou la bonté."
    },
    "sources": [
-    "S-558"
+    "S-569"
    ]
   },
   {
@@ -135,7 +135,7 @@
     "note": "La méthode est connue : P-001 (l'île de Gaunilon) et O-025 (le dieu mauvais) montrent aussi qu'un raisonnement prouve trop. Mais la cible est un argument absent du dossier. L'exemple est fragile : dans la même Méditation, Descartes dit que les idées de choses qui ne sont pas peuvent venir de moi seul, de ce qui me manque. L'idée du néant ne demanderait donc aucune cause extérieure."
    },
    "sources": [
-    "S-557"
+    "S-568"
    ]
   },
   {
@@ -156,7 +156,7 @@
     "note": "Même passage de la définition à l'existence que P-001, avec l'existence comptée parmi les perfections."
    },
    "sources": [
-    "S-547"
+    "S-558"
    ]
   },
   {
@@ -178,7 +178,7 @@
     "note": "P-001 conclut déjà que l'argument échoue parce que comprendre une idée ne donne pas la chose, et P-002 dit qu'il ne convainc que ceux qui acceptent la conclusion. À signaler : P-001 et P-002 ne citent pas Kant, et sa formule la plus connue (exister n'ajoute rien au contenu d'une idée) manque aussi dans la vidéo."
    },
    "sources": [
-    "S-560"
+    "S-571"
    ]
   },
   {
@@ -199,7 +199,7 @@
     "note": "C'est la raison que P-001 prête à Thomas d'Aquin : comprendre le mot ne montre pas que la chose existe hors de la pensée. L'exemple de Kant (cent thalers) est une autre image de la même idée."
    },
    "sources": [
-    "S-560"
+    "S-571"
    ]
   },
   {
@@ -272,7 +272,7 @@
    "constat": "exact",
    "explication": "La Méditation troisième le dit presque dans ces termes : moi qui suis fini, je n'aurais pas l'idée d'une substance infinie si une substance vraiment infinie ne l'avait mise en moi.",
    "sources": [
-    "S-557"
+    "S-568"
    ]
   },
   {
@@ -282,8 +282,8 @@
    "constat": "exact",
    "explication": "La Méditation troisième en donne une autre encore, que la vidéo ne traite pas : pourquoi j'existe, moi qui ai cette idée, si ni moi ni mes parents ne suffisent à l'expliquer. À 15:21, l'expression « les deux arguments énoncés par Descartes » peut donc tromper.",
    "sources": [
-    "S-557",
-    "S-559"
+    "S-568",
+    "S-570"
    ]
   },
   {
@@ -293,7 +293,7 @@
    "constat": "exact",
    "explication": "La Critique de la raison pure parle d'une misérable tautologie et compare cent thalers réels et cent thalers possibles (« dollars » dans la traduction lue). La vidéo laisse de côté la raison principale : être n'est pas un vrai prédicat, donc exister n'ajoute rien à l'idée d'une chose.",
    "sources": [
-    "S-560"
+    "S-571"
    ]
   },
   {
@@ -303,9 +303,9 @@
    "constat": "exact",
    "explication": "Kant a été élevé dans le piétisme et écrit qu'il a dû limiter le savoir pour faire place à la croyance. Il propose ailleurs une raison morale de croire en Dieu. Mais ce que l'on sait des motifs d'un auteur ne rend pas son argument plus juste.",
    "sources": [
-    "S-561",
-    "S-560",
-    "S-562"
+    "S-572",
+    "S-571",
+    "S-573"
    ]
   },
   {
@@ -315,7 +315,7 @@
    "constat": "imprecis",
    "explication": "Pour Spinoza, le corps et l'esprit sont une même chose vue de deux façons, et aucun n'agit sur l'autre. L'interaction est plutôt la thèse de Descartes, avec ses difficultés. Aucun argument sur Dieu n'en dépend. Le livre de Damasio n'a pas été ouvert.",
    "sources": [
-    "S-563"
+    "S-574"
    ]
   },
   {
@@ -325,7 +325,7 @@
    "constat": "imprecis",
    "explication": "Le mot est bien négatif, mais l'origine jugée probable est un latin populaire « ne gentem », où la négation porte sur gens (les gens, un peuple) et non sur l'être.",
    "sources": [
-    "S-564"
+    "S-575"
    ]
   }
  ],

@@ -128,23 +128,23 @@
   "historiens": "Désaccord net. Pour une partie des spécialistes, l’essentiel des Suttas et du Vinaya (sans le Parivara) est composé avant le milieu du IIIe siècle avant notre ère. Pour G. Schopen, on ne peut pas remonter plus haut que la mise par écrit, dernier quart du Ier siècle avant notre ère, et le contenu exact n’est assuré qu’aux Ve et VIe siècles de notre ère. Le recueil contient des couches d’âges différents.",
   "tradition": "Paroles du Bouddha récitées par 500 moines au premier concile, à Rajagaha, l’année de sa mort (544 ou 480 avant notre ère selon la chronologie suivie) : le Vinaya par Upali, les Suttas par Ananda. L’Abhidhamma aurait été prêché par le Bouddha dans un monde divin. Le tout est mis par écrit au Sri Lanka sous le roi Vattagamani, vers 100 avant notre ère ou en 29-17 selon les sources.",
   "sources": [
-   "S-471",
-   "S-472",
-   "S-473"
+   "S-482",
+   "S-483",
+   "S-484"
   ]
  },
  "plus_ancien_manuscrit": {
   "texte": "Aucun manuscrit complet ancien. Plus anciens textes canoniques en pali conservés : extraits gravés sur 20 feuilles d’or trouvées à Khin Ba (Sri Ksetra, Birmanie), datés par l’écriture du milieu ou de la fin du Ve siècle de notre ère, et plaques d’or de Maunggan, Ve-VIe siècle. Plus ancien manuscrit sur feuilles de palmier : un fragment isolé conservé à Katmandou, vers 850. Entre la mise par écrit traditionnelle et ces témoins, il y a environ cinq siècles. Les rouleaux du Gandhara sont plus anciens (Ier siècle avant à IIIe siècle après notre ère), mais ils sont en gandhari, pas en pali.",
   "sources": [
-   "S-474",
-   "S-475",
-   "S-476",
-   "S-460"
+   "S-485",
+   "S-486",
+   "S-487",
+   "S-471"
   ]
  },
  "dependances": "Les recueils palis se répètent beaucoup entre eux : une même phrase dans dix discours reste une seule tradition. La plupart des discours des quatre premiers Nikayas ont un ou plusieurs parallèles dans les Agamas chinois, souvent proches : cela montre un fonds commun à plusieurs écoles bouddhistes, pas un témoin séparé des faits racontés. Wynne ne compte ni l’Abhidhamma ni le Parivara dans la partie ancienne du canon. Les traductions ne sont pas des témoins de plus. L’ancienneté du texte ne prouve pas ce qu’il affirme.",
  "manques": "Dans ce dépôt : pas d’Abhidhamma traduit ; en anglais, rien ou presque pour Vimanavatthu, Petavatthu, Apadana, Buddhavamsa, Niddesa, Patisambhidamagga, Netti, Petakopadesa, 83 Jatakas sur 547 et la moitié du Milindapanha ; pas de commentaires anciens dans la partie comptée ; une seule édition du pali dans la partie comptée (sixième concile), sans les éditions de la Pali Text Society, de Ceylan ou du Siam. Les anciennes traductions du site SuttaCentral sont dans un autre dépôt (sc-data), non pris. Français libre : seulement le Dhammapada en entier. L’archive contient aussi des textes chinois, sanskrits et d’autres langues, non comptés ici.",
  "autres_sources": [
-  "S-477"
+  "S-488"
  ]
 }
