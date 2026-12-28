@@ -587,7 +587,7 @@
    "minute": "19:53",
    "qui": "Matthieu Raffray (abbé)",
    "titre": "Sans Dieu, l'univers n'a pas de raison d'être",
-   "resume": "Dire que l'univers n'a pas de cause, c'est dire que des choses arrivent sans raison. Refuser Dieu, c'est donc accepter un monde irrationnel.",
+   "resume": "Un univers sans cause serait un univers où des choses arrivent sans raison. Refuser Dieu obligerait donc à accepter un monde irrationnel.",
    "sens": "pour",
    "vise": "Une raison ultime de l'univers",
    "source_citee": "aucune",
@@ -1168,7 +1168,7 @@
    "minute": "45:32",
    "qui": "Matthieu Raffray (abbé)",
    "titre": "Dieu donne la vie, il peut la reprendre sans injustice",
-   "resume": "Dieu est le maître de la vie et de la mort. Que quelqu'un meure n'est pas une injustice de sa part. L'orateur l'applique aussi au déluge : Dieu ne massacre pas, il reprend ce qu'il a donné.",
+   "resume": "La vie est un don de Dieu, et il reste libre de la reprendre : aucune mort n'est donc une injustice de sa part. L'orateur l'applique aussi au déluge, qui ne serait pas un massacre.",
    "sens": "pour",
    "vise": "La bonté de Dieu face aux morts ordonnées ou permises dans la Bible",
    "source_citee": "aucune",
@@ -1523,7 +1523,7 @@
    "minute": "57:34",
    "qui": "Matthieu Raffray (abbé)",
    "titre": "L'enfer n'est pas une vengeance, c'est un éloignement choisi",
-   "resume": "Dieu ne se venge pas. À la mort, celui qui a refusé Dieu toute sa vie continue de s'éloigner de lui. L'âme est fixée dans l'état où elle se trouve. Celui qui n'a pas la haine de Dieu peut aller au ciel.",
+   "resume": "L'enfer n'est pas une vengeance. Une personne qui a dit non à Dieu pendant sa vie garde ce choix après la mort, car l'âme reste dans l'état où la mort la trouve. Celui qui n'a pas la haine de Dieu peut aller au ciel.",
    "sens": "pour",
    "vise": "La justice de Dieu malgré l'enfer",
    "source_citee": "la foi catholique, sans référence",
@@ -1882,7 +1882,7 @@
   },
   {
    "minute": "11:14",
-   "lu": "Voltaire était convaincu de ça m'embarrasse et je ne puis que l'univers existe que cet horloge existe et n'est pas d'horlogé",
+   "lu": "je ne puis que l'univers existe que cet horloge existe et n'est pas d'horlogé",
    "probable": "vers de Voltaire sur l'univers qui l'embarrasse et l'horloge sans horloger",
    "effet": "V-09-a11 ; le texte exact n'a pas été rouvert"
   },
@@ -1900,7 +1900,7 @@
   },
   {
    "minute": "18:51",
-   "lu": "la définition de Dieu c'est celui qui est causé. Il faut qu'il y ait un cacausé",
+   "lu": "celui qui est causé […] qu'il y ait un cacausé",
    "probable": "celui qui est incausé ; il faut un incausé",
    "effet": "V-09-a26 : la lecture brute dirait le contraire de l'argument"
   },
@@ -1930,19 +1930,19 @@
   },
   {
    "minute": "54:50",
-   "lu": "Jul César, plus que Ah non, si bah on a des textes de Jul César donc on en sait plus",
+   "lu": "Jul César, plus que Ah non […] on en sait plus",
    "probable": "un orateur avance César, l'autre le corrige aussitôt",
    "effet": "V-09-a67 ; la première phrase est attribuée à Matthieu Raffray, la correction à Thomas C. Durand"
   },
   {
    "minute": "55:11",
-   "lu": "Il était grand blond et aux yeux bleus. D'ailleurs, il y a des gens qui ont écrit sur Jésus de son vivant",
+   "lu": "grand blond et aux yeux bleus […] écrit sur Jésus de son vivant",
    "probable": "la première phrase est une plaisanterie ; la seconde est corrigée juste après",
    "effet": "qui parle est incertain ; aucun argument n'en dépend"
   },
   {
    "minute": "59:39",
-   "lu": "vous pensez que quelqu'un qui a fait du mal doit être puni. Alors on ramass les choses à la place. Vous vous croyez qu'il y a un juge ?",
+   "lu": "on ramass les choses à la place. Vous vous croyez qu'il y a un juge",
    "probable": "échange coupé ; la question sur le juge vient de Matthieu Raffray",
    "effet": "V-09-a33, attribution probable"
   },

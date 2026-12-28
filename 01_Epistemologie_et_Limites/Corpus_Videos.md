@@ -506,7 +506,7 @@ Un même argument vu dans plusieurs vidéos compte une fois. Points : absent ou 
 | Minute | Lu | Lecture probable | Effet |
 | :--- | :--- | :--- | :--- |
 | [0:00](https://www.youtube.com/watch?v=kV319mkU8W8&t=0s) | mais celui-là salam aleykoum | formule d'ouverture en arabe, mal transcrite | Sans effet |
-| [4:48](https://www.youtube.com/watch?v=kV319mkU8W8&t=288s) | qui a massacré Staline etc penser que tous ces gens-là ils se sont Hitler notamment il s'est suicidés | ceux qui ont massacré, Staline et d'autres ; Hitler notamment s'est suicidé | Concerne V-07-a06 : la phrase est hachée, et on ne peut pas dire si l'orateur range Staline parmi les suicidés |
+| [4:48](https://www.youtube.com/watch?v=kV319mkU8W8&t=288s) | qui a massacré Staline etc […] ils se sont Hitler notamment | ceux qui ont massacré, Staline et d'autres ; Hitler notamment s'est suicidé | Concerne V-07-a06 : la phrase est hachée, et on ne peut pas dire si l'orateur range Staline parmi les suicidés |
 | [5:08](https://www.youtube.com/watch?v=kV319mkU8W8&t=308s) | tu n'écoutable de rien tu n'as pas comme une massacre | tu n'es comptable de rien, tu n'as pas commis de massacre | Concerne la réponse à V-07-a05, sens sûr |
 | [5:41](https://www.youtube.com/watch?v=kV319mkU8W8&t=341s) | le jour des contes | le Jour des comptes | Sens sûr |
 | [6:12](https://www.youtube.com/watch?v=kV319mkU8W8&t=372s) | que la puce soit | formule de salut en arabe, mal transcrite | Sans effet |
@@ -557,7 +557,7 @@ Un même argument vu dans plusieurs vidéos compte une fois. Points : absent ou 
 | :--- | :--- | :--- | :--- |
 | [4:00](https://www.youtube.com/watch?v=pbNWOS67Go8&t=240s) | constante de Planck | constante cosmologique | Les deux transcriptions disent Planck : erreur de la vidéo, voir les faits |
 | [7:55](https://www.youtube.com/watch?v=pbNWOS67Go8&t=475s) | un truc de gens riche | un truc de gens riches | Sans effet sur le sens |
-| [6:47](https://www.youtube.com/watch?v=pbNWOS67Go8&t=407s) | passage absent de la transcription automatique (6:44 à 7:09, et objection de 7:33) | lu seulement dans les sous-titres humains | Concerne V-08-a13 et V-08-a14, sans second texte pour comparer |
+| [6:47](https://www.youtube.com/watch?v=pbNWOS67Go8&t=407s) | (passage absent de la transcription automatique, 6:44 à 7:09 et 7:33) | lu seulement dans les sous-titres humains | Concerne V-08-a13 et V-08-a14, sans second texte pour comparer |
 
 ## V-09 Dieu existe-t-il ? Un athée et un croyant débattent.
 
@@ -677,17 +677,17 @@ Un même argument vu dans plusieurs vidéos compte une fois. Points : absent ou 
 | [3:23](https://www.youtube.com/watch?v=TSyYf_Kokos&t=203s) | Moi, je suis gnostique | ignostique (celui qui demande d'abord une définition de Dieu), peut-être agnostique | V-09-a02 ; la suite de la phrase soutient « ignostique », le sens contraire de « gnostique » |
 | [5:05](https://www.youtube.com/watch?v=TSyYf_Kokos&t=305s) | le su de Turin (à 13:37 : du Saint du spè de Turin) | le suaire de Turin | V-09-a04, lecture sûre |
 | [7:08](https://www.youtube.com/watch?v=TSyYf_Kokos&t=428s) | cette nuance que vous avez avec les menac | probablement Olivier Bonnassies, coauteur du livre « Dieu, la science, les preuves » cité juste après | sans effet |
-| [11:14](https://www.youtube.com/watch?v=TSyYf_Kokos&t=674s) | Voltaire était convaincu de ça m'embarrasse et je ne puis que l'univers existe que cet horloge existe et n'est pas d'horlogé | vers de Voltaire sur l'univers qui l'embarrasse et l'horloge sans horloger | V-09-a11 ; le texte exact n'a pas été rouvert |
+| [11:14](https://www.youtube.com/watch?v=TSyYf_Kokos&t=674s) | je ne puis que l'univers existe que cet horloge existe et n'est pas d'horlogé | vers de Voltaire sur l'univers qui l'embarrasse et l'horloge sans horloger | V-09-a11 ; le texte exact n'a pas été rouvert |
 | [16:25](https://www.youtube.com/watch?v=TSyYf_Kokos&t=985s) | qu'on sépare le déisme l'utéisme | qu'on sépare le déisme et le théisme | V-09-a25 |
 | [17:27](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1047s) | Est-ce que Dieu est pas capable de s'éclairement pour que tout le monde comprenne | de s'exprimer clairement | V-09-a23 |
-| [18:51](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1131s) | la définition de Dieu c'est celui qui est causé. Il faut qu'il y ait un cacausé | celui qui est incausé ; il faut un incausé | V-09-a26 : la lecture brute dirait le contraire de l'argument |
+| [18:51](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1131s) | celui qui est causé […] qu'il y ait un cacausé | celui qui est incausé ; il faut un incausé | V-09-a26 : la lecture brute dirait le contraire de l'argument |
 | [41:30](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2490s) | peut-être que c'est le bakou l'homme | peut-être le baculum, un os absent chez l'homme, proposé pour la « côte » d'Adam | sans effet |
 | [42:31](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2551s) | les domaines idées ont fonctionne par la population | les hominidés fonctionnent par population | V-09-a48 |
 | [43:52](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2632s) | Lévitique 21 | mots bien lus ; c'est l'orateur qui se trompe de livre (Exode 21) | V-09-a44, voir les faits |
 | [48:37](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2917s) | des hommes qui veulent lapider la terre | la femme adultère (Jean 8) | sans effet |
-| [54:50](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3290s) | Jul César, plus que Ah non, si bah on a des textes de Jul César donc on en sait plus | un orateur avance César, l'autre le corrige aussitôt | V-09-a67 ; la première phrase est attribuée à Matthieu Raffray, la correction à Thomas C. Durand |
-| [55:11](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3311s) | Il était grand blond et aux yeux bleus. D'ailleurs, il y a des gens qui ont écrit sur Jésus de son vivant | la première phrase est une plaisanterie ; la seconde est corrigée juste après | qui parle est incertain ; aucun argument n'en dépend |
-| [59:39](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3579s) | vous pensez que quelqu'un qui a fait du mal doit être puni. Alors on ramass les choses à la place. Vous vous croyez qu'il y a un juge ? | échange coupé ; la question sur le juge vient de Matthieu Raffray | V-09-a33, attribution probable |
+| [54:50](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3290s) | Jul César, plus que Ah non […] on en sait plus | un orateur avance César, l'autre le corrige aussitôt | V-09-a67 ; la première phrase est attribuée à Matthieu Raffray, la correction à Thomas C. Durand |
+| [55:11](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3311s) | grand blond et aux yeux bleus […] écrit sur Jésus de son vivant | la première phrase est une plaisanterie ; la seconde est corrigée juste après | qui parle est incertain ; aucun argument n'en dépend |
+| [59:39](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3579s) | on ramass les choses à la place. Vous vous croyez qu'il y a un juge | échange coupé ; la question sur le juge vient de Matthieu Raffray | V-09-a33, attribution probable |
 | [1:03:01](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3781s) | si le dieu 16 peut vous barrer votre nom | si le diocèse peut vous barrer votre nom | V-09-a77 |
 | [1:04:46](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3886s) | dans la Bible c'est écrit 13e génération Cham et compagnie | peut-être « 3e, 4e génération » (Exode 20, 5), puis Cham (Genèse 9) | V-09-a78 ; lecture non certaine, l'orateur dit ne pas avoir vérifié |
 | [1:06:50](https://www.youtube.com/watch?v=TSyYf_Kokos&t=4010s) | Je vois le bien que j'aimerais faire que pour Jean je ne fais pas | que pourtant je ne fais pas (Romains 7, 19) | sans effet |

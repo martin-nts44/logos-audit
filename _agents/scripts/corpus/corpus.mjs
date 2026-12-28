@@ -126,6 +126,7 @@ export function verifierVideo(id) {
   for (const p of f.passages_douteux ?? []) {
     minute(p.minute, 'passage douteux');
     if (!plein(p.lu) || !plein(p.probable) || !plein(p.effet)) e.push('passage douteux incomplet');
+    if (mots(p.lu ?? '') > 15) e.push(`passage douteux ${p.minute} : extrait de plus de 15 mots`);
   }
   return e;
 }
