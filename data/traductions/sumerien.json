@@ -1,0 +1,1516 @@
+{
+ "groupe": "sumerien",
+ "traducteur": "claude-opus-5-6 (Claude Opus 5.6, Anthropic), traducteur A",
+ "passages": [
+  {
+   "id": "L-075",
+   "reference": "Récit du déluge sumérien (ETCSL 1.7.4), segment D, lignes 1 à 6 : arrivée du déluge",
+   "tradition": "Sumérien, Mésopotamie ancienne",
+   "langue": "sumérien",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Tablette de Nippur CBS 10673 + CBS 10867 (Penn Museum, CDLI P265876), seul témoin connu de ces lignes",
+    "type": "manuscrit",
+    "date": "période paléo-babylonienne, vers 1900-1600 av. J.-C. d’après CDLI",
+    "methode_date": "période donnée par la fiche CDLI, qui ne dit pas par quel moyen ; pas de carbone 14 signalé. ETCSL place la plupart de ces copies d’école au XVIIIe siècle av. J.-C. (S-442)",
+    "acces": "https://cdli.earth/P265876",
+    "lu": "Les six lignes : la translittération ETCSL n’y signale aucun signe perdu. La photo de la tablette a été ouverte ; je ne l’ai pas relue signe par signe.",
+    "restitue": "Rien dans ces six lignes. Mais la tablette est cassée : ETCSL compte environ 38 lignes perdues juste avant ce segment et 33 après lui."
+   },
+   "texte": "1. im-ḫul-im-ḫul {tum₉}si-si-ig du₃-a-bi teš₂-bi i₃-sug₂-ge-eš / 2. a-ma-ru ugu kab dug₄-ga ba-an-da-ab-ur₃-e / 3. ud 7-am₃ ĝi₆ 7-am₃ / 4. a-ma-ru kalam-ma ba-ur₃-ra-ta / 5. {ĝiš}ma₂ gur₄-gur₄ a gal-la im-ḫul tuku₄-tuku₄-a-ta / 6. {d}utu i-im-ma-ra-e₃ an ki-a ud ĝa₂-ĝa₂",
+   "translitteration": "Le champ « texte » est déjà une translittération savante, signe par signe, tirée d’ETCSL ({ } = signe qui se lit sans se prononcer). Lecture suivie, approximative : imḫul-imḫul sisig duabi tešbi isugeš / amaru ugu kab-duga banda’abure / ud imin-am ĝi imin-am / amaru kalama ba’urata / ma gurgur a gala imḫul tuktuka’ata / Utu immara’e an ki’a ud ĝaĝa",
+   "edition": {
+    "nom": "Texte ETCSL 1.7.4, repris par ePSD2 (Q000357)",
+    "difference": "Aucune : un seul témoin, donc pas de texte composite pour ces lignes. ETCSL l’appelle « composite » par habitude."
+   },
+   "variantes": [
+    {
+     "temoin": "Tablette d’Ur, UET 6, 61 + 503 + 691 + 701 (CDLI P346146)",
+     "lecture": "Une deuxième copie du récit existe. Ses lignes conservées parlent des débuts et de la royauté donnée aux villes ; l’arrivée du déluge n’y est pas.",
+     "effet": "Le récit n’est donc plus connu par une seule tablette, contrairement à ce qui est souvent dit. Mais le passage du déluge, lui, repose toujours sur la seule tablette de Nippur.",
+     "sources": [
+      "epsd2-p346146",
+      "peterson-2018"
+     ]
+    },
+    {
+     "temoin": "Tablette MS 3026, collection Schøyen, origine inconnue (CDLI P252032)",
+     "lecture": "Non publiée en détail. La fiche de la collection dit qu’elle partage des lignes du début du récit et donne des leçons nouvelles.",
+     "effet": "Ne peut pas servir de contrôle ici : texte non accessible, et provenance non établie.",
+     "sources": [
+      "schoyen-3026"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "im-ḫul-im-ḫul",
+     "base": "im-ḫul",
+     "analyse": "nom redoublé",
+     "sens": "vents mauvais, tempêtes destructrices (tous)"
+    },
+    {
+     "forme": "{tum₉}si-si-ig",
+     "base": "si-si-ig",
+     "analyse": "nom",
+     "sens": "souffle, coup de vent"
+    },
+    {
+     "forme": "du₃-a-bi",
+     "base": "du₃-a",
+     "analyse": "nom + possessif",
+     "sens": "leur totalité, tous"
+    },
+    {
+     "forme": "teš₂-bi",
+     "base": "teš₂",
+     "analyse": "nom + possessif",
+     "sens": "ensemble"
+    },
+    {
+     "forme": "i₃-sug₂-ge-eš",
+     "base": "gub (su₈-g)",
+     "analyse": "verbe, 3e pluriel, radical pluriel",
+     "sens": "se tenaient, se dressèrent"
+    },
+    {
+     "forme": "a-ma-ru",
+     "base": "a-ma-ru",
+     "analyse": "nom",
+     "sens": "déluge, inondation"
+    },
+    {
+     "forme": "ugu",
+     "base": "ugu",
+     "analyse": "nom employé comme préposition",
+     "sens": "dessus, par-dessus"
+    },
+    {
+     "forme": "kab dug₄-ga",
+     "base": "kab₂ dug₄",
+     "analyse": "verbe composé au participe",
+     "sens": "sens inconnu ici (ETCSL laisse un blanc)"
+    },
+    {
+     "forme": "ba-an-da-ab-ur₃-e",
+     "base": "ur₃",
+     "analyse": "verbe",
+     "sens": "balayait, passait en rasant"
+    },
+    {
+     "forme": "ud",
+     "base": "ud",
+     "analyse": "nom",
+     "sens": "jour"
+    },
+    {
+     "forme": "7-am₃",
+     "base": "7",
+     "analyse": "nombre + « être »",
+     "sens": "c’est sept"
+    },
+    {
+     "forme": "ĝi₆",
+     "base": "ĝi₆",
+     "analyse": "nom",
+     "sens": "nuit"
+    },
+    {
+     "forme": "kalam-ma",
+     "base": "kalam",
+     "analyse": "nom + locatif",
+     "sens": "dans le Pays (Sumer)"
+    },
+    {
+     "forme": "ba-ur₃-ra-ta",
+     "base": "ur₃",
+     "analyse": "verbe nominalisé + « après »",
+     "sens": "après qu’il eut balayé"
+    },
+    {
+     "forme": "{ĝiš}ma₂",
+     "base": "ma₂",
+     "analyse": "nom",
+     "sens": "bateau"
+    },
+    {
+     "forme": "gur₄-gur₄",
+     "base": "gur₄",
+     "analyse": "verbe redoublé",
+     "sens": "très gros, énorme"
+    },
+    {
+     "forme": "a gal-la",
+     "base": "a, gal",
+     "analyse": "nom + verbe d’état",
+     "sens": "grande eau, grandes eaux"
+    },
+    {
+     "forme": "tuku₄-tuku₄-a-ta",
+     "base": "tuku₄",
+     "analyse": "verbe redoublé + « après »",
+     "sens": "après avoir secoué, ballotté"
+    },
+    {
+     "forme": "{d}utu",
+     "base": "utu",
+     "analyse": "nom divin",
+     "sens": "Utu, le dieu Soleil"
+    },
+    {
+     "forme": "i-im-ma-ra-e₃",
+     "base": "e₃",
+     "analyse": "verbe",
+     "sens": "sortit"
+    },
+    {
+     "forme": "an ki-a",
+     "base": "an, ki",
+     "analyse": "noms + locatif",
+     "sens": "(sur) le ciel et la terre"
+    },
+    {
+     "forme": "ĝa₂-ĝa₂",
+     "base": "ĝar",
+     "analyse": "verbe redoublé",
+     "sens": "posant, mettant"
+    }
+   ],
+   "litterale": "1. Les vents mauvais, les coups de vent, tous, ensemble, se tenaient (là). 2. Le déluge balayait par-dessus les kab-dug₄-ga (sens inconnu). 3. Sept jours, sept nuits, 4. après que le déluge eut balayé le Pays, 5. après que le vent mauvais eut ballotté l’énorme bateau (sur) les grandes eaux, 6. Utu sortit, posant le jour sur le ciel et la terre.",
+   "lisible": "Toutes les tempêtes et tous les vents se levèrent ensemble, et le déluge passa par-dessus tout. Pendant sept jours et sept nuits, le déluge balaya le Pays et les vents ballottèrent l’énorme bateau sur les grandes eaux. Puis Utu, le Soleil, sortit et éclaira le ciel et la terre.",
+   "choix": [
+    {
+     "mot": "kalam",
+     "sens_possibles": "« le Pays », c’est-à-dire Sumer ; « la terre » en général",
+     "retenu": "le Pays",
+     "raison": "C’est le sens donné par ETCSL. Pour l’univers entier, le texte dit « ciel et terre » à la ligne 6. L’étendue de l’eau n’est donc pas dite ici ; ailleurs (segment C, ligne 23), la décision est de détruire « la semence de l’humanité »."
+    },
+    {
+     "mot": "kab dug₄-ga",
+     "sens_possibles": "mesure ou jauge (lemme ETCSL) ; récipient (traduction turque de CDLI) ; un lieu",
+     "retenu": "non traduit",
+     "raison": "Aucun sens sûr : ETCSL laisse un blanc."
+    },
+    {
+     "mot": "a gal-la im-ḫul",
+     "sens_possibles": "« grandes vagues et tempête » ; « la tempête sur les grandes eaux »",
+     "retenu": "la seconde lecture, avec réserve",
+     "raison": "La grammaire de la ligne permet les deux."
+    }
+   ],
+   "comparaison": {
+    "traduction": "ETCSL t.1.7.4, J. Black et al., 1998-2006 (« the flood had swept over the land »)",
+    "constat": "accord",
+    "note": "Même récit. Seule différence : ETCSL comprend « vagues et tempêtes », ici « la tempête sur les grandes eaux ». Cela ne change pas le sens."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Six lignes entières et langue claire, mais un seul témoin, un mot inconnu (kab dug₄-ga) et une grammaire parfois irrégulière. Le sumérien n’a pas de langue parente connue : plusieurs sens restent discutés.",
+   "entrees": [
+    "O-107",
+    "O-106"
+   ],
+   "effet": "O-107 : le texte confirme qu’un déluge avec un grand bateau et un homme sauvé était raconté en sumérien, sur une tablette bien plus ancienne que tout manuscrit de la Genèse. Trois limites. 1) La date de copie est large (1900-1600) : on ne peut pas dire cette tablette plus ancienne que la copie d’Atrahasis citée dans l’argument (vers 1635). 2) Le bitume et les oiseaux de l’argument ne sont dans aucune ligne conservée du récit sumérien ; ils viennent d’autres récits. La tablette étant cassée, leur absence ne prouve rien. 3) Le déluge dure ici sept jours, pas quarante. La ressemblance ne dit pas à elle seule qui dépend de qui. O-106 : le mot « Pays » ne suffit pas à prouver un déluge mondial ni une crue locale.",
+   "sources": [
+    "etcsl",
+    "cdli-p265876",
+    "lisman-2013",
+    "S-442",
+    "S-268"
+   ]
+  },
+  {
+   "id": "L-076",
+   "reference": "Enki et Ninmah (ETCSL 1.1.2), lignes 29 à 33 et 37 : l’homme fait d’argile",
+   "tradition": "Sumérien, Mésopotamie ancienne",
+   "langue": "sumérien",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Tablette de Nippur CBS 2168 + 2202 + 11327 + 12738 + 13386 + N 1889 (Penn Museum, CDLI P259234)",
+    "type": "manuscrit",
+    "date": "période paléo-babylonienne, vers 1900-1600 av. J.-C. d’après CDLI",
+    "methode_date": "période donnée par la fiche CDLI, qui ne dit pas par quel moyen ; pas de carbone 14 signalé. ETCSL place la plupart de ces copies d’école au XVIIIe siècle av. J.-C. (S-442)",
+    "acces": "https://cdli.earth/P259234",
+    "lu": "Lignes 29 à 33 et 37, d’après la partition de J. Lisman (2013), où cette tablette est le seul témoin paléo-babylonien de ces lignes, et d’après ETCSL. Photo non relue signe par signe.",
+    "restitue": "Rien dans ces lignes. Le début du texte (lignes 1 à 3) est en revanche cassé : le verbe « créer » d’ETCSL y est une restitution."
+   },
+   "texte": "29. ama-ni {d}namma-ra gu₃ mu-un-na-de₂-e / 30. ama-ĝu₁₀ mud mu-ĝar-ra-zu i₃-ĝal₂-la-am₃ zub-sig₃ diĝir-re-e-ne keše₂-i₃ / 31. šag₄ im ugu abzu-ka u₃-mu-e-ni-in-šar₂ / 32. SIG₇-EN SIG₇-ḪI im mu-e-kir₃-kir₃-re-ne za-e me-dim₂ u₃-mu-e-ni-ĝal₂ / 33. {d}nin-maḫ-e an-ta-zu ḫe₂-ak-e / 37. ama-ĝu₁₀ za-e nam-bi u₃-mu-e-tar {d}nin-maḫ zub-sig₃-bi ḫe₂-keše₂",
+   "translitteration": "Le champ « texte » est déjà une translittération savante (ETCSL). Les lettres capitales marquent des signes dont la lecture n’est pas sûre. Lecture suivie, approximative : amani Nammara gu munnadee / amaĝu mud muĝarrazu iĝallam zubsig diĝirrene kešei / šag im ugu abzuka umueninšar / SIG₇-EN SIG₇-ḪI im muekirkirrene zae medim umueniĝal / Ninmaḫe antazu ḫeake / amaĝu zae nambi umuetar Ninmaḫ zubsigbi ḫekeše",
+   "edition": {
+    "nom": "Texte composite ETCSL 1.1.2 ; édition de Lisman, 2013",
+    "difference": "Ligne 30 : ETCSL lit keše₂-i₃, Lisman keš₂-da-ni ; dans les deux cas, « attache-lui la corbeille ». Lignes 34 à 36, une liste de déesses, non traduites ici."
+   },
+   "variantes": [
+    {
+     "temoin": "Copies bilingues de Ninive, K 1711 + 2168 + 4896 + 4932, Ier millénaire av. J.-C.",
+     "lecture": "Ligne 32 : ša₃-tur₃, « matrice », à la place de SIG₇-EN SIG₇-ḪI",
+     "effet": "Mille ans plus tard, les scribes comprennent « la matrice » ou « la déesse de la naissance ». Cela aide à traduire, sans prouver le sens d’origine. Lignes 30 à 32 très abîmées.",
+     "sources": [
+      "lisman-2013"
+     ]
+    },
+    {
+     "temoin": "W. G. Lambert, cité par Lisman, 2013",
+     "lecture": "Ligne 30 : mud compris comme « sang »",
+     "effet": "« il y a le sang que tu as mis de côté » : l’homme serait fait d’argile et de sang divin, comme dans Atrahasis. Lisman refuse cette lecture, car le texte ne dit pas d’où viendrait ce sang.",
+     "sources": [
+      "lisman-2013"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ama-ni",
+     "base": "ama",
+     "analyse": "nom + possessif",
+     "sens": "sa mère"
+    },
+    {
+     "forme": "{d}namma-ra",
+     "base": "namma",
+     "analyse": "nom divin + datif",
+     "sens": "à Namma, déesse des eaux"
+    },
+    {
+     "forme": "gu₃ mu-un-na-de₂-e",
+     "base": "gu₃ de₂",
+     "analyse": "verbe composé",
+     "sens": "il s’adresse à elle (litt. : il verse la voix)"
+    },
+    {
+     "forme": "ama-ĝu₁₀",
+     "base": "ama",
+     "analyse": "nom + possessif",
+     "sens": "ma mère"
+    },
+    {
+     "forme": "mud",
+     "base": "mud",
+     "analyse": "verbe ou nom",
+     "sens": "créer, création (autre mot de même son : sang)"
+    },
+    {
+     "forme": "mu-ĝar-ra-zu",
+     "base": "ĝar",
+     "analyse": "verbe nominalisé + possessif",
+     "sens": "que tu as posé, prévu"
+    },
+    {
+     "forme": "i₃-ĝal₂-la-am₃",
+     "base": "ĝal₂",
+     "analyse": "verbe + « être »",
+     "sens": "existe bien, existera"
+    },
+    {
+     "forme": "zub-sig₃",
+     "base": "dusu",
+     "analyse": "nom, emprunt à l’akkadien",
+     "sens": "corbeille pour porter la terre"
+    },
+    {
+     "forme": "diĝir-re-e-ne",
+     "base": "diĝir",
+     "analyse": "nom pluriel, génitif",
+     "sens": "des dieux"
+    },
+    {
+     "forme": "keše₂-i₃",
+     "base": "keše₂",
+     "analyse": "verbe",
+     "sens": "attache"
+    },
+    {
+     "forme": "šag₄ im",
+     "base": "šag₄, im",
+     "analyse": "noms",
+     "sens": "le cœur de l’argile, l’argile"
+    },
+    {
+     "forme": "ugu abzu-ka",
+     "base": "ugu, abzu",
+     "analyse": "noms au génitif",
+     "sens": "du dessus de l’abzu, les eaux souterraines"
+    },
+    {
+     "forme": "u₃-mu-e-ni-in-šar₂",
+     "base": "šar₂",
+     "analyse": "verbe, action antérieure",
+     "sens": "quand (on) aura pétri, remué"
+    },
+    {
+     "forme": "SIG₇-EN SIG₇-ḪI",
+     "base": "lecture inconnue",
+     "analyse": "nom",
+     "sens": "déesses de la naissance ?"
+    },
+    {
+     "forme": "mu-e-kir₃-kir₃-re-ne",
+     "base": "kir₃",
+     "analyse": "verbe redoublé, 3e pluriel",
+     "sens": "elles détacheront en pinçant"
+    },
+    {
+     "forme": "me-dim₂",
+     "base": "me-dim₂",
+     "analyse": "nom",
+     "sens": "forme, membres"
+    },
+    {
+     "forme": "u₃-mu-e-ni-ĝal₂",
+     "base": "ĝal₂",
+     "analyse": "verbe, action antérieure",
+     "sens": "quand tu auras fait exister"
+    },
+    {
+     "forme": "{d}nin-maḫ-e",
+     "base": "nin-maḫ",
+     "analyse": "nom divin",
+     "sens": "Ninmah, « dame sublime »"
+    },
+    {
+     "forme": "an-ta-zu",
+     "base": "an-ta",
+     "analyse": "nom + possessif",
+     "sens": "ton aide, ta compagne"
+    },
+    {
+     "forme": "ḫe₂-ak-e",
+     "base": "ak",
+     "analyse": "verbe, souhait",
+     "sens": "qu’elle fasse, qu’elle soit"
+    },
+    {
+     "forme": "nam-bi",
+     "base": "nam",
+     "analyse": "nom + possessif",
+     "sens": "son (leur) destin"
+    },
+    {
+     "forme": "u₃-mu-e-tar",
+     "base": "tar",
+     "analyse": "verbe, action antérieure",
+     "sens": "quand tu auras tranché, décidé"
+    },
+    {
+     "forme": "zub-sig₃-bi",
+     "base": "dusu",
+     "analyse": "nom + possessif",
+     "sens": "sa (leur) corbeille"
+    },
+    {
+     "forme": "ḫe₂-keše₂",
+     "base": "keše₂",
+     "analyse": "verbe, souhait",
+     "sens": "qu’elle attache"
+    }
+   ],
+   "litterale": "29. À sa mère Namma il s’adresse : 30. « Ma mère, la création que tu as posée existe ; attache(-lui) la corbeille des dieux. 31. Quand (on) aura remué le cœur de l’argile du dessus de l’abzu, 32. les SIG₇-EN SIG₇-ḪI détacheront l’argile ; toi, quand tu auras fait exister la forme, 33. que Ninmah soit ton aide. […] 37. Ma mère, toi, quand tu auras décidé son destin, que Ninmah lui attache la corbeille. »",
+   "lisible": "Enki dit à sa mère Namma : « Ma mère, la créature à laquelle tu as pensé va exister. Fais-lui porter la corbeille des dieux. Quand l’argile prise au-dessus des eaux souterraines sera pétrie, les déesses de la naissance en détacheront des morceaux. Quand tu lui auras donné sa forme, Ninmah t’aidera. Ma mère, quand tu auras décidé de son destin, Ninmah lui attachera la corbeille. »",
+   "choix": [
+    {
+     "mot": "mud",
+     "sens_possibles": "« créer, créature » ; « sang »",
+     "retenu": "créature",
+     "raison": "Le verbe mud est déjà employé pour Enki aux lignes 12, 26 et 28, au sens de créer. La lecture « sang » (Lambert) rapproche le texte d’Atrahasis, mais aucun mot du passage ne dit d’où viendrait ce sang. Le choix reste discuté."
+    },
+    {
+     "mot": "SIG₇-EN SIG₇-ḪI",
+     "sens_possibles": "déesses de la naissance ; matrice",
+     "retenu": "déesses de la naissance",
+     "raison": "Verbe au pluriel ligne 32, et des déesses nommées lignes 34 et 35 ; expression connue seulement ici."
+    },
+    {
+     "mot": "zub-sig₃",
+     "sens_possibles": "corbeille de terrassier ; corvée",
+     "retenu": "corbeille",
+     "raison": "Objet concret ; il signifie le travail forcé à la place des dieux."
+    }
+   ],
+   "comparaison": {
+    "traduction": "ETCSL t.1.1.2, 1999 (« My mother, the creature you planned will really come into existence ») ; Lisman, 2013",
+    "constat": "nuance",
+    "note": "Accord avec ETCSL et Lisman. Désaccord avec Lambert sur un seul mot, mud : créature ou sang."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Lignes entières, mais un mot à deux sens (mud) et une expression connue ici seulement. Le sumérien n’a pas de langue parente connue : plusieurs sens restent discutés.",
+   "entrees": [],
+   "effet": "Aucun argument du dossier. À noter pour la Genèse (L-003) : l’homme fait d’argile se trouve déjà en sumérien, vers 1900-1600 av. J.-C. Le but est différent : ici, l’homme est fait pour travailler à la place des dieux, et aucun souffle divin n’est donné. Le passage ne parle pas de sang de façon sûre. O-107 porte sur le déluge et n’est pas touché.",
+   "sources": [
+    "etcsl",
+    "cdli-p259234",
+    "lisman-2013",
+    "epsd2-glossaire"
+   ]
+  },
+  {
+   "id": "L-077",
+   "reference": "Gilgamesh, Enkidu et les Enfers (ETCSL 1.8.1.4, version A), lignes 1 à 13",
+   "tradition": "Sumérien, Mésopotamie ancienne",
+   "langue": "sumérien",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Texte composite ETCSL, établi sur de nombreuses tablettes ; dix portent une partie de ces lignes chez Lisman, dont N 1452 (Nippur, lignes 1 à 13 presque entières) et UET 6, 55 (Ur)",
+    "type": "edition",
+    "date": "période paléo-babylonienne, vers 1900-1600 av. J.-C. d’après CDLI pour toutes les copies recensées",
+    "methode_date": "période donnée par la fiche CDLI, qui ne dit pas par quel moyen ; pas de carbone 14 signalé. ETCSL place la plupart de ces copies d’école au XVIIIe siècle av. J.-C. (S-442)",
+    "acces": "https://web.archive.org/web/20190115024629/http://ota.ox.ac.uk/desc/2518",
+    "lu": "Les treize lignes, chacune sur plusieurs tablettes, d’après la partition de J. Lisman (2013).",
+    "restitue": "Rien : aucune ligne ne dépend d’un complément moderne. Mais le texte suivi est un assemblage de plusieurs tablettes, pas la copie d’une seule."
+   },
+   "texte": "1. ud re-a ud su₃-ra₂ re-a / 2. ĝi₆ re-a ĝi₆ ba₉-ra₂ re-a / 3. mu re-a mu su₃-ra₂ re-a / 4. ud ul niĝ₂-du₇-e pa e₃-a-ba / 5. ud ul niĝ₂-du₇-e mi₂ zid dug₄-ga-a-ba / 6. eš₃ kalam-ma-ka ninda šu₂-a-ba / 7. {im}šu-rin-na kalam-ma-ka niĝ₂-tab ak-a-ba / 8. an ki-ta ba-da-ba₉-ra₂-a-ba / 9. ki an-ta ba-da-sur-ra-a-ba / 10. mu nam-lu₂-u₁₈-lu ba-an-ĝar-ra-a-ba / 11. ud an-ne₂ an ba-an-de₆-a-ba / 12. {d}en-lil₂-le ki ba-an-de₆-a-ba / 13. {d}ereš-ki-gal-la-ra kur-ra saĝ rig₇-bi-še₃ im-ma-ab-rig₇-a-ba",
+   "translitteration": "Le champ « texte » est déjà une translittération savante (ETCSL). Lecture suivie, approximative : ud re’a ud sura re’a / ĝi re’a ĝi bara re’a / mu re’a mu sura re’a / ud ul niĝdu’e pa e’aba / ud ul niĝdu’e mi zid duga’aba / eš kalamaka ninda šu’aba / šurina kalamaka niĝtab aka’aba / an kita badabara’aba / ki anta badasura’aba / mu namlu’ulu banĝara’aba / ud Ane an bande’aba / Enlile ki bande’aba / Ereškigalara kura saĝ rigbiše immabriga’aba",
+   "edition": {
+    "nom": "ETCSL 1.8.1.4 ; partition de Lisman, 2013",
+    "difference": "Lignes 4 et 5 : ETCSL lit niĝ₂-du₇ (« ce qui convient »), Lisman niĝ₂-ul (« choses éternelles ») ; ce sont les mêmes signes. Lignes 8 et 9 : le préfixe du verbe varie d’une tablette à l’autre (ba-da-, ba-ra-, ba-ta-), sans changer le sens."
+   },
+   "variantes": [
+    {
+     "temoin": "Trois tablettes d’Abu Salabikh, IAS 136, 113 et 203, vers 2500 av. J.-C.",
+     "lecture": "« Enlil, qui a séparé le ciel de la terre, qui a séparé la terre du ciel »",
+     "effet": "Le motif est écrit six siècles au moins avant les copies de ce poème. Là, un dieu fait l’action ; ici, personne n’est nommé aux lignes 8 et 9.",
+     "sources": [
+      "lisman-2013"
+     ]
+    },
+    {
+     "temoin": "J. van Dijk, cité par Lisman, 2013",
+     "lecture": "Ligne 10 : numun, « semence », au lieu de mu, « nom »",
+     "effet": "« quand la semence de l’humanité fut établie ». Lisman note que les tablettes ont bien mu, « nom ».",
+     "sources": [
+      "lisman-2013"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ud",
+     "base": "ud",
+     "analyse": "nom",
+     "sens": "jour"
+    },
+    {
+     "forme": "re-a",
+     "base": "re",
+     "analyse": "démonstratif éloigné",
+     "sens": "ce … -là"
+    },
+    {
+     "forme": "su₃-ra₂",
+     "base": "sud",
+     "analyse": "verbe d’état",
+     "sens": "lointain"
+    },
+    {
+     "forme": "ĝi₆",
+     "base": "ĝi₆",
+     "analyse": "nom",
+     "sens": "nuit"
+    },
+    {
+     "forme": "ba₉-ra₂",
+     "base": "bad",
+     "analyse": "verbe d’état",
+     "sens": "éloigné, reculé"
+    },
+    {
+     "forme": "mu",
+     "base": "mu",
+     "analyse": "nom",
+     "sens": "année (lignes 3) ; nom (ligne 10)"
+    },
+    {
+     "forme": "ul",
+     "base": "ul",
+     "analyse": "nom",
+     "sens": "temps ancien"
+    },
+    {
+     "forme": "niĝ₂-du₇-e",
+     "base": "niĝ₂-du₇",
+     "analyse": "nom",
+     "sens": "ce qui convient, le nécessaire (ou niĝ₂-ul : choses éternelles)"
+    },
+    {
+     "forme": "pa e₃-a-ba",
+     "base": "pa e₃",
+     "analyse": "verbe composé nominalisé",
+     "sens": "quand (cela) fut rendu visible"
+    },
+    {
+     "forme": "mi₂ zid dug₄-ga-a-ba",
+     "base": "mi₂ dug₄",
+     "analyse": "verbe composé nominalisé",
+     "sens": "quand (cela) fut bien soigné"
+    },
+    {
+     "forme": "eš₃",
+     "base": "eš₃",
+     "analyse": "nom",
+     "sens": "sanctuaire"
+    },
+    {
+     "forme": "kalam-ma-ka",
+     "base": "kalam",
+     "analyse": "nom, génitif et locatif",
+     "sens": "du Pays"
+    },
+    {
+     "forme": "ninda",
+     "base": "ninda",
+     "analyse": "nom",
+     "sens": "pain"
+    },
+    {
+     "forme": "šu₂-a-ba",
+     "base": "šu₂",
+     "analyse": "verbe nominalisé",
+     "sens": "quand (il) fut goûté (sens propre : couvrir)"
+    },
+    {
+     "forme": "{im}šu-rin-na",
+     "base": "šu-rin-na",
+     "analyse": "nom",
+     "sens": "four"
+    },
+    {
+     "forme": "niĝ₂-tab ak-a-ba",
+     "base": "niĝ₂-tab ak",
+     "analyse": "verbe composé",
+     "sens": "quand le feu du four fut mis"
+    },
+    {
+     "forme": "an ki-ta",
+     "base": "an, ki",
+     "analyse": "noms + « loin de »",
+     "sens": "le ciel, de la terre"
+    },
+    {
+     "forme": "ba-da-ba₉-ra₂-a-ba",
+     "base": "bad",
+     "analyse": "verbe nominalisé",
+     "sens": "quand il se fut éloigné, eut été séparé"
+    },
+    {
+     "forme": "ki an-ta",
+     "base": "ki, an",
+     "analyse": "noms + « loin de »",
+     "sens": "la terre, du ciel"
+    },
+    {
+     "forme": "ba-da-sur-ra-a-ba",
+     "base": "sur",
+     "analyse": "verbe nominalisé",
+     "sens": "quand elle eut été délimitée"
+    },
+    {
+     "forme": "nam-lu₂-u₁₈-lu",
+     "base": "nam-lu₂-ulu₃",
+     "analyse": "nom",
+     "sens": "humanité"
+    },
+    {
+     "forme": "ba-an-ĝar-ra-a-ba",
+     "base": "ĝar",
+     "analyse": "verbe nominalisé",
+     "sens": "quand (il) fut posé, établi"
+    },
+    {
+     "forme": "an-ne₂",
+     "base": "an",
+     "analyse": "nom divin, agent",
+     "sens": "An, dieu du ciel"
+    },
+    {
+     "forme": "ba-an-de₆-a-ba",
+     "base": "de₆",
+     "analyse": "verbe nominalisé",
+     "sens": "quand il eut emporté, pris"
+    },
+    {
+     "forme": "{d}en-lil₂-le",
+     "base": "en-lil₂",
+     "analyse": "nom divin, agent",
+     "sens": "Enlil"
+    },
+    {
+     "forme": "{d}ereš-ki-gal-la-ra",
+     "base": "ereš-ki-gal-la",
+     "analyse": "nom divin, datif",
+     "sens": "à Ereshkigal, reine du monde d’en bas"
+    },
+    {
+     "forme": "kur-ra",
+     "base": "kur",
+     "analyse": "nom",
+     "sens": "montagne, pays, monde d’en bas"
+    },
+    {
+     "forme": "im-ma-ab-rig₇-a-ba",
+     "base": "rig₇",
+     "analyse": "verbe nominalisé",
+     "sens": "quand on (l’)eut offert en cadeau"
+    }
+   ],
+   "litterale": "1. En ces jours-là, en ces jours lointains, 2. en ces nuits-là, en ces nuits reculées, 3. en ces années-là, en ces années lointaines, 4. quand, au temps ancien, ce qui convient fut rendu visible, 5. quand, au temps ancien, ce qui convient fut bien soigné, 6. quand le pain fut goûté dans les sanctuaires du Pays, 7. quand le feu fut mis dans les fours du Pays, 8. quand le ciel se fut éloigné de la terre, 9. quand la terre eut été délimitée du ciel, 10. quand le nom de l’humanité fut établi, 11. quand An eut emporté le ciel, 12. quand Enlil eut emporté la terre, 13. quand le monde d’en bas eut été offert en cadeau à Ereshkigal…",
+   "lisible": "En ces jours lointains, en ces nuits et ces années lointaines, quand les choses nécessaires apparurent et qu’on en prit soin, quand on goûta le pain dans les sanctuaires du Pays et qu’on alluma ses fours ; quand le ciel fut séparé de la terre et la terre du ciel, quand le nom de l’humanité fut établi ; quand An prit le ciel, qu’Enlil prit la terre, et que le monde d’en bas fut donné à Ereshkigal…",
+   "choix": [
+    {
+     "mot": "ba-da-ba₉-ra₂-a-ba",
+     "sens_possibles": "« s’être éloigné » (seul) ; « avoir été séparé » (par quelqu’un)",
+     "retenu": "séparé, sans dire par qui",
+     "raison": "Aucun agent n’est écrit. Des textes plus anciens nomment Enlil, mais pas celui-ci."
+    },
+    {
+     "mot": "niĝ₂-du₇ ou niĝ₂-ul",
+     "sens_possibles": "« ce qui convient » ; « choses éternelles »",
+     "retenu": "ce qui convient",
+     "raison": "Mêmes signes, deux lectures défendues ; aucun argument n’en dépend."
+    },
+    {
+     "mot": "kur",
+     "sens_possibles": "montagne ; pays étranger ; monde des morts",
+     "retenu": "monde d’en bas",
+     "raison": "Il est donné à Ereshkigal, reine des morts, et s’ajoute au ciel et à la terre."
+    },
+    {
+     "mot": "mu",
+     "sens_possibles": "nom ; renom ; année",
+     "retenu": "nom",
+     "raison": "« Établir le nom » : donner l’existence ou la renommée. Le texte ne dit pas comment l’homme a été fait."
+    }
+   ],
+   "comparaison": {
+    "traduction": "ETCSL t.1.8.1.4, 1998-2006 (« when the heavens had been separated from the earth ») ; Lisman, 2013",
+    "constat": "nuance",
+    "note": "Même sens. ETCSL ajoute « pour la première fois » aux lignes 5 et 6 ; Lisman fait remarquer que ces mots ne sont pas dans le sumérien, et ils ne sont pas repris ici."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Chaque ligne est lue sur plusieurs tablettes et les traductions publiées s’accordent. Mais ces tablettes ont été lues dans une partition publiée, pas sur l’image, et il reste un doute sur niĝ₂-du₇ et sur l’action de séparer, faite ou subie. Le sumérien n’a pas de langue parente connue : plusieurs sens restent discutés.",
+   "entrees": [
+    "O-107",
+    "O-125"
+   ],
+   "effet": "O-107 vise l’originalité de la Genèse. Ce prologue montre que l’idée du ciel séparé de la terre au commencement est mésopotamienne et ancienne : poème vers 1900-1600, formule plus courte vers 2500 av. J.-C. Mais le texte ne parle pas de création à partir de rien, ni d’un dieu unique, ni d’un ordre en jours. O-125 dit que l’univers biblique ressemble à celui des voisins : ici on trouve bien trois étages (ciel, terre, monde d’en bas), mais rien sur une voûte solide. Même motif en Coran 21,30 (L-042) : il était écrit plus de deux mille ans avant.",
+   "sources": [
+    "etcsl",
+    "lisman-2013",
+    "cdli-gilgamesh",
+    "S-442"
+   ]
+  },
+  {
+   "id": "L-078",
+   "reference": "L’homme et son dieu (ETCSL 5.2.4), lignes 28 à 32, 98 et 100 à 105 : la plainte",
+   "tradition": "Sumérien, Mésopotamie ancienne",
+   "langue": "sumérien",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Texte composite ETCSL, établi sur six tablettes selon CDLI, dont CBS 8321 + (CDLI P263162) et CBS 13394 (P268474), trouvées à Nippur",
+    "type": "edition",
+    "date": "période paléo-babylonienne, vers 1900-1600 av. J.-C. d’après CDLI",
+    "methode_date": "période donnée par la fiche CDLI, qui ne dit pas par quel moyen ; pas de carbone 14 signalé. ETCSL place la plupart de ces copies d’école au XVIIIe siècle av. J.-C. (S-442)",
+    "acces": "https://web.archive.org/web/20190115024629/http://ota.ox.ac.uk/desc/2518",
+    "lu": "Toutes les lignes, avec quelques signes abîmés aux lignes 98, 100 et 101 (entre ⸢ ⸣).",
+    "restitue": "Un signe à la ligne 28 ; la fin de la ligne 98. Je n’ai pas trouvé quelle tablette porte chaque ligne : la partition de CDLI n’est pas alignée pour ce texte."
+   },
+   "texte": "28. ĝuruš-me-en zu-me-en [niĝ₂]-zu-ĝu₁₀ si nu-mu-da-sa₂-e / 29. zid dug₄-ga-ĝu₁₀ lul-še₃ i₃-kur₉ / 30. lu₂-lul-la-ke₄ u₁₈-lu mu-un-dul šu-kin mu-un-na-dab₅ / 31. a₂ nu-zu-ĝu₁₀ ma-ra-pe-la₂-en / 32. du-lum-ma ki gibil-gibil-la-bi saĝ-e-eš mu-e-rig₇ / 98. diĝir-ĝu₁₀ za-e a-a ugu-ĝu₁₀-me-en igi-ĝu₁₀ ḫe₂-⸢ši⸣-[…-il₂] / 100. en-na-me-⸢še₃⸣ en₃-ĝu₁₀ nu-tar-re-en ki-ĝu₁₀ nu-kiĝ₂-kiĝ₂-en / 101. gud-gin₇ ⸢ga(?)⸣-ši-ib-zig₃ nu-mu-ra-ab-zig₃-ge-⸢en₆⸣ / 102. us₂ zid nu-mu-ub-dab₅-be₂-en / 103. mi-ni-ib-be₂-ne šul gal-an-zu-ne inim zid si sa₂ / 104. ud na-me dumu nam-tag nu-tuku ama-a-ni nu-tu-ud / 105. kuš₂ la-ba-sa₂ erin₂ nam-tag nu-tuku ul-ta nu-ĝal₂-la-am₃",
+   "translitteration": "Le champ « texte » est déjà une translittération savante (ETCSL). Lecture suivie, approximative : ĝurušmen zumen niĝzuĝu si numudasa’e / zid dugaĝu lulše ikur / lulullake ulu mundul šukin munnadab / a nuzuĝu marapelan / dulum-a ki gibilgibilabi saĝeš muerig / diĝirĝu zae aya uguĝumen igiĝu ḫeši…il / ename-še enĝu nutaren kiĝu nukiĝkiĝen / gudgin gašibzig numurabzigen / us zid numubdaben / minibene šul galanzune inim zid si sa / ud name dumu namtag nutuku ama’ani nutud / kuš labasa erin namtag nutuku ulta nuĝalam",
+   "edition": {
+    "nom": "ETCSL 5.2.4",
+    "difference": "Texte suivi tel quel. La ligne 99, abîmée, n’est pas traduite."
+   },
+   "variantes": [],
+   "mots": [
+    {
+     "forme": "ĝuruš-me-en",
+     "base": "ĝuruš",
+     "analyse": "nom + « être », 1re personne",
+     "sens": "je suis un homme jeune"
+    },
+    {
+     "forme": "zu-me-en",
+     "base": "zu",
+     "analyse": "verbe + « être »",
+     "sens": "je suis de ceux qui savent"
+    },
+    {
+     "forme": "[niĝ₂]-zu-ĝu₁₀",
+     "base": "niĝ₂-zu",
+     "analyse": "nom + possessif",
+     "sens": "mon savoir"
+    },
+    {
+     "forme": "si nu-mu-da-sa₂-e",
+     "base": "si sa₂",
+     "analyse": "verbe composé, négation",
+     "sens": "ne va pas droit avec moi"
+    },
+    {
+     "forme": "zid dug₄-ga-ĝu₁₀",
+     "base": "zid dug₄",
+     "analyse": "adjectif + verbe nominalisé",
+     "sens": "ma parole vraie"
+    },
+    {
+     "forme": "lul-še₃",
+     "base": "lul",
+     "analyse": "nom + « vers »",
+     "sens": "en mensonge"
+    },
+    {
+     "forme": "i₃-kur₉",
+     "base": "kur₉",
+     "analyse": "verbe",
+     "sens": "est entrée, a tourné"
+    },
+    {
+     "forme": "lu₂-lul-la-ke₄",
+     "base": "lu₂-lul-la",
+     "analyse": "nom, agent",
+     "sens": "l’homme de mensonge"
+    },
+    {
+     "forme": "u₁₈-lu",
+     "base": "ulu₃",
+     "analyse": "nom",
+     "sens": "vent du sud"
+    },
+    {
+     "forme": "mu-un-dul",
+     "base": "dul",
+     "analyse": "verbe",
+     "sens": "m’a couvert"
+    },
+    {
+     "forme": "a₂ nu-zu-ĝu₁₀",
+     "base": "a₂, zu",
+     "analyse": "nom + verbe à la négation",
+     "sens": "mon bras qui ne sait pas"
+    },
+    {
+     "forme": "ma-ra-pe-la₂-en",
+     "base": "pe-el",
+     "analyse": "verbe",
+     "sens": "(m’)a souillé, déshonoré devant toi"
+    },
+    {
+     "forme": "du-lum-ma",
+     "base": "du-lum",
+     "analyse": "nom",
+     "sens": "peine, souffrance"
+    },
+    {
+     "forme": "gibil-gibil-la-bi",
+     "base": "gibil",
+     "analyse": "verbe redoublé",
+     "sens": "toujours nouvelle"
+    },
+    {
+     "forme": "saĝ-e-eš mu-e-rig₇",
+     "base": "saĝ-e-eš rig₇",
+     "analyse": "verbe composé, 2e personne",
+     "sens": "tu (me l’)as donnée en cadeau"
+    },
+    {
+     "forme": "diĝir-ĝu₁₀",
+     "base": "diĝir",
+     "analyse": "nom + possessif",
+     "sens": "mon dieu"
+    },
+    {
+     "forme": "a-a ugu-ĝu₁₀-me-en",
+     "base": "a-a, ugu",
+     "analyse": "noms + « être », 2e personne",
+     "sens": "tu es le père qui m’a engendré"
+    },
+    {
+     "forme": "igi-ĝu₁₀",
+     "base": "igi",
+     "analyse": "nom + possessif",
+     "sens": "mon œil, mon visage"
+    },
+    {
+     "forme": "en-na-me-⸢še₃⸣",
+     "base": "en-na-me-še₃",
+     "analyse": "interrogatif",
+     "sens": "jusqu’à quand"
+    },
+    {
+     "forme": "en₃-ĝu₁₀ nu-tar-re-en",
+     "base": "en₃ tar",
+     "analyse": "verbe composé, 2e personne, négation",
+     "sens": "tu ne demandes pas après moi"
+    },
+    {
+     "forme": "ki-ĝu₁₀ nu-kiĝ₂-kiĝ₂-en",
+     "base": "ki kiĝ₂",
+     "analyse": "verbe composé, 2e personne, négation",
+     "sens": "tu ne cherches pas mon lieu"
+    },
+    {
+     "forme": "us₂ zid",
+     "base": "us₂, zid",
+     "analyse": "nom + adjectif",
+     "sens": "le chemin droit"
+    },
+    {
+     "forme": "gal-an-zu-ne",
+     "base": "gal-an-zu",
+     "analyse": "adjectif pluriel",
+     "sens": "sages"
+    },
+    {
+     "forme": "inim zid si sa₂",
+     "base": "inim, zid, si sa₂",
+     "analyse": "nom + adjectif + verbe",
+     "sens": "parole vraie et droite"
+    },
+    {
+     "forme": "ud na-me",
+     "base": "ud, na-me",
+     "analyse": "nom + indéfini",
+     "sens": "aucun jour, jamais"
+    },
+    {
+     "forme": "dumu",
+     "base": "dumu",
+     "analyse": "nom",
+     "sens": "enfant"
+    },
+    {
+     "forme": "nam-tag",
+     "base": "nam-tag",
+     "analyse": "nom",
+     "sens": "faute, offense"
+    },
+    {
+     "forme": "nu-tuku",
+     "base": "tuku",
+     "analyse": "verbe à la négation",
+     "sens": "qui n’a pas"
+    },
+    {
+     "forme": "nu-tu-ud",
+     "base": "tud",
+     "analyse": "verbe à la négation",
+     "sens": "n’a (pas) mis au monde"
+    },
+    {
+     "forme": "kuš₂ la-ba-sa₂",
+     "base": "kuš₂, sa₂",
+     "analyse": "verbes, négation",
+     "sens": "la fatigue n’y suffit pas (sens peu sûr)"
+    },
+    {
+     "forme": "erin₂",
+     "base": "erin₂",
+     "analyse": "nom",
+     "sens": "troupe, gens, ouvriers"
+    },
+    {
+     "forme": "ul-ta",
+     "base": "ul",
+     "analyse": "nom + « depuis »",
+     "sens": "depuis les temps anciens"
+    },
+    {
+     "forme": "nu-ĝal₂-la-am₃",
+     "base": "ĝal₂",
+     "analyse": "verbe à la négation + « être »",
+     "sens": "il n’en existe pas"
+    }
+   ],
+   "litterale": "28. Je suis un homme jeune, je suis de ceux qui savent ; mon savoir ne va pas droit avec moi. 29. Ma parole vraie a tourné en mensonge. 30. L’homme de mensonge m’a couvert (comme) le vent du sud, il m’a fait m’incliner (?). 31. Mon bras qui ne sait pas m’a déshonoré devant toi. 32. Tu m’as donné en cadeau une souffrance toujours nouvelle. […] 98. Mon dieu, toi, tu es le père qui m’a engendré ; [relève] mon visage. […] 100. Jusqu’à quand ne demanderas-tu pas après moi, ne chercheras-tu pas où je suis ? 101. Comme un taureau je voudrais me lever vers toi, tu ne me laisses pas me lever. 102. Tu ne me laisses pas prendre le chemin droit. 103. Ils disent, les jeunes hommes sages, une parole vraie et droite : 104. « Jamais une mère n’a mis au monde un enfant sans faute. 105. La fatigue n’y suffit pas (?), des gens sans faute, depuis les temps anciens, il n’en existe pas. »",
+   "lisible": "« Je suis jeune, je suis instruit, mais mon savoir ne me réussit pas. Quand je dis vrai, on en fait un mensonge. Le menteur m’a renversé comme le vent du sud. Sans le savoir, je me suis déshonoré devant toi. Tu m’as donné une souffrance toujours nouvelle. Mon dieu, tu es le père qui m’a donné la vie : relève mon visage. Jusqu’à quand resteras-tu sans t’occuper de moi, sans me chercher ? Je voudrais me lever vers toi, et tu ne me laisses pas faire. Les sages disent une parole juste : “Jamais une mère n’a mis au monde un enfant sans faute ; depuis toujours, personne n’est sans faute.” »",
+   "choix": [
+    {
+     "mot": "nam-tag",
+     "sens_possibles": "faute, offense envers un dieu ; péché ; culpabilité ou peine qui en résulte",
+     "retenu": "faute",
+     "raison": "Le glossaire ePSD2 donne « péché, offense ». « Péché » est possible, mais il ferait penser à une doctrine chrétienne que le texte ne contient pas."
+    },
+    {
+     "mot": "dumu nam-tag nu-tuku … nu-tu-ud",
+     "sens_possibles": "« tout enfant naît déjà coupable » ; « personne ne reste sans faute »",
+     "retenu": "non tranché",
+     "raison": "La phrase dit que l’enfant sans faute n’existe pas. Elle ne dit pas que la faute vient des parents ou d’un ancêtre."
+    },
+    {
+     "mot": "kuš₂ la-ba-sa₂",
+     "sens_possibles": "« l’effort ne réussit pas » ; « la fatigue n’égale pas »",
+     "retenu": "la fatigue n’y suffit pas",
+     "raison": "Sens peu sûr ; ETCSL met aussi des points d’interrogation."
+    },
+    {
+     "mot": "erin₂",
+     "sens_possibles": "troupe ; ouvrier",
+     "retenu": "gens",
+     "raison": "Le mot désigne un groupe d’hommes. ETCSL choisit « ouvrier »."
+    }
+   ],
+   "comparaison": {
+    "traduction": "ETCSL t.5.2.4, 1998-2006 (« Never has a sinless child been born to its mother »)",
+    "constat": "accord",
+    "note": "Même sens. ETCSL écrit sinless, « sans péché » ; ici « sans faute »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "La ligne 104 est claire. Les lignes 30, 32 et 105 sont difficiles, et je n’ai pas pu contrôler les tablettes une par une. Le sumérien n’a pas de langue parente connue : plusieurs sens restent discutés.",
+   "entrees": [
+    "O-022",
+    "O-030"
+   ],
+   "effet": "O-022 (faute héritée d’Adam) : l’idée que tout être humain est en faute existait hors de la Bible, vers 1900-1600 av. J.-C., sans Adam. Cela affaiblit l’idée qu’elle serait propre à la Bible. Mais la ligne ne dit pas que la faute est héritée : elle n’aide donc ni ne réfute la doctrine visée. O-030 (silence de Dieu) : le reproche « jusqu’à quand ? » est très ancien. Dans la suite du poème, le dieu entend l’homme ; le texte n’est pas écrit contre les dieux.",
+   "sources": [
+    "etcsl",
+    "cdli-homme-dieu",
+    "epsd2-glossaire",
+    "S-442"
+   ]
+  },
+  {
+   "id": "L-079",
+   "reference": "Instructions de Shuruppak (ETCSL 5.6.1), lignes 1 à 13",
+   "tradition": "Sumérien, Mésopotamie ancienne",
+   "langue": "sumérien",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Tablette d’Abu Salabikh IM 70204 + (AbS-T 393 + 305, CDLI P010233), colonne 1, lignes 1 à 8",
+    "type": "manuscrit",
+    "date": "Dynastique archaïque IIIa, vers 2600-2500 av. J.-C. d’après CDLI",
+    "methode_date": "période donnée par CDLI et ePSD2, sans dire par quel moyen ; pas de carbone 14 signalé",
+    "acces": "https://cdli.earth/P010233",
+    "lu": "Huit lignes, dont une partie des signes est abîmée. La copie dessinée montre le bord du haut de la tablette : rien n’est perdu avant la première ligne.",
+    "restitue": "Le nom de Shuruppak à la ligne 3, assuré par les lignes 6 et suivantes."
+   },
+   "texte": "A. Tablette d’Abu Salabikh, vers 2600-2500 av. J.-C. : 1. ⸢ĝeštug₂⸣ inim zu / 2. ⸢kalam⸣ ti-la / 3. [šuruppag] uru₈{rum} / 4. ⸢ĝeštug⸣ inim zu / 5. kalam ti-la / 6. šuruppag dumu na ⸢na⸣-mu-degₓ / 7. dumu-ĝu₁₀ na ga-degₓ / 8. ⸢ĝeštug₂⸣ ḫe₂-⸢ma⸣-ak — B. Version courante, vers 1900-1600 av. J.-C., texte composite ETCSL : 1. [ud] re-a ud su₃-ra₂ re-a / 2. ⸢ĝi₆⸣ re-a ĝi₆ ba₉-ra₂ re-a / 3. [mu] re-a mu su₃-ra₂ re-a / 4. ud-ba ĝeštug₂ tuku inim galam inim zu-a kalam-ma til₃-la-a / 5. šuruppag{ki} ĝeštug₂ tuku inim galam inim zu-a kalam-ma til₃-la-a / 6. šuruppag{ki}-e dumu-ni-ra na na-mu-un-de₅-de₅ / 7. šuruppag{ki} dumu ubara-tu-tu-ke₄ / 8. zi-ud-su₃-ra₂ dumu-ni-ra na na-mu-un-de₅-de₅ / 9. dumu-ĝu₁₀ na ga-de₅ na de₅-ĝu₁₀ ḫe₂-dab₅ / 10. zi-ud-su₃-ra₂ inim ga-ra-ab-⸢dug₄⸣ ĝizzal ḫe₂-em-ši-ak / 11. na de₅-ga-ĝu₁₀ šu nam-bi₂-bar-re / 12. inim dug₄-ga-ĝu₁₀ na-ab-ta-bal-e-de₃ / 13. na de₅ ab-ba niĝ₂ kal-la-am₃ gu₂-zu ḫe₂-em-ši-ĝal₂",
+   "translitteration": "Le champ « texte » est déjà une translittération savante (A : ePSD2 ; B : ETCSL). Lecture suivie de A, approximative : ĝeštug inim zu / kalam tila / Šuruppag urum / ĝeštug inim zu / kalam tila / Šuruppag dumu na namudeg / dumuĝu na gadeg / ĝeštug ḫema’ak",
+   "edition": {
+    "nom": "ETCSL 5.6.1, version courante",
+    "difference": "Grande différence. À Abu Salabikh, il n’y a ni « en ces jours lointains » (lignes 1 à 3), ni « fils d’Ubar-Tutu », ni Ziusudra, ni l’insistance des lignes 11 à 13. Le fils n’a pas de nom."
+   },
+   "variantes": [
+    {
+     "temoin": "Tablette d’Adab, OIM A 645 + A 649 (CDLI P222243), vers 2600-2500 av. J.-C.",
+     "lecture": "šuruppak[{ki}] UR₂-AŠ dumu-ni-ra na mu-na-de₅-de₅ (colonne 2)",
+     "effet": "« Shuruppak donne des conseils à son fils » : le fils n’est pas nommé non plus dans ce qui reste. Le début est cassé.",
+     "sources": [
+      "cdli-shuruppak"
+     ]
+    },
+    {
+     "temoin": "Copies paléo-babyloniennes, vers 1900-1600 av. J.-C.",
+     "lecture": "zi-ud-su₃-ra₂ dumu-ni-ra, « à Ziusudra, son fils »",
+     "effet": "Le héros du déluge entre dans ces conseils. Les deux copies du IIIe millénaire ne l’ont pas dans leurs lignes conservées.",
+     "sources": [
+      "etcsl",
+      "cdli-shuruppak"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "⸢ĝeštug₂⸣",
+     "base": "ĝeštug",
+     "analyse": "nom",
+     "sens": "oreille, intelligence (A)"
+    },
+    {
+     "forme": "inim zu",
+     "base": "inim, zu",
+     "analyse": "nom + verbe",
+     "sens": "qui connaît les mots"
+    },
+    {
+     "forme": "⸢kalam⸣ ti-la",
+     "base": "kalam, til₃",
+     "analyse": "nom + verbe",
+     "sens": "qui vit dans le Pays"
+    },
+    {
+     "forme": "uru₈{rum}",
+     "base": "murum ?",
+     "analyse": "nom, lecture peu sûre",
+     "sens": "parent par alliance ? (A ; la version B a « fils d’Ubar-Tutu »)"
+    },
+    {
+     "forme": "šuruppag dumu na ⸢na⸣-mu-degₓ",
+     "base": "na de₅",
+     "analyse": "verbe composé",
+     "sens": "Shuruppak au fils donna conseil (A)"
+    },
+    {
+     "forme": "dumu-ĝu₁₀",
+     "base": "dumu",
+     "analyse": "nom + possessif",
+     "sens": "mon fils"
+    },
+    {
+     "forme": "na ga-degₓ",
+     "base": "na de₅",
+     "analyse": "verbe composé, volonté, 1re personne",
+     "sens": "je veux donner un conseil (A)"
+    },
+    {
+     "forme": "⸢ĝeštug₂⸣ ḫe₂-⸢ma⸣-ak",
+     "base": "ĝeštug ak",
+     "analyse": "verbe composé, souhait",
+     "sens": "qu’on y prête l’oreille (A)"
+    },
+    {
+     "forme": "re-a",
+     "base": "re",
+     "analyse": "démonstratif éloigné",
+     "sens": "ce … -là (B)"
+    },
+    {
+     "forme": "su₃-ra₂",
+     "base": "sud",
+     "analyse": "verbe d’état",
+     "sens": "lointain (B)"
+    },
+    {
+     "forme": "ba₉-ra₂",
+     "base": "bad",
+     "analyse": "verbe d’état",
+     "sens": "reculé (B)"
+    },
+    {
+     "forme": "ĝeštug₂ tuku",
+     "base": "ĝeštug₂ tuku",
+     "analyse": "nom + verbe",
+     "sens": "qui a l’oreille, intelligent (B)"
+    },
+    {
+     "forme": "inim galam",
+     "base": "inim, galam",
+     "analyse": "nom + verbe d’état",
+     "sens": "paroles habiles (B)"
+    },
+    {
+     "forme": "šuruppag{ki}-e",
+     "base": "šuruppag",
+     "analyse": "nom propre, agent",
+     "sens": "Shuruppak (nom d’une ville et de l’homme)"
+    },
+    {
+     "forme": "dumu-ni-ra",
+     "base": "dumu",
+     "analyse": "nom + possessif + datif",
+     "sens": "à son fils"
+    },
+    {
+     "forme": "na na-mu-un-de₅-de₅",
+     "base": "na de₅",
+     "analyse": "verbe composé redoublé",
+     "sens": "donna des conseils"
+    },
+    {
+     "forme": "dumu ubara-tu-tu-ke₄",
+     "base": "dumu, ubara-tu-tu",
+     "analyse": "nom + nom propre",
+     "sens": "le fils d’Ubar-Tutu"
+    },
+    {
+     "forme": "zi-ud-su₃-ra₂",
+     "base": "zi-ud-su₃-ra₂",
+     "analyse": "nom propre",
+     "sens": "Ziusudra, « vie de jours lointains »"
+    },
+    {
+     "forme": "ḫe₂-dab₅",
+     "base": "dab₅",
+     "analyse": "verbe, souhait",
+     "sens": "qu’il soit saisi, retenu"
+    },
+    {
+     "forme": "inim ga-ra-ab-⸢dug₄⸣",
+     "base": "inim dug₄",
+     "analyse": "verbe composé, 1re personne",
+     "sens": "je veux te dire une parole"
+    },
+    {
+     "forme": "ĝizzal ḫe₂-em-ši-ak",
+     "base": "ĝizzal ak",
+     "analyse": "verbe composé, souhait",
+     "sens": "prête attention"
+    },
+    {
+     "forme": "šu nam-bi₂-bar-re",
+     "base": "šu bar",
+     "analyse": "verbe composé, interdiction",
+     "sens": "ne laisse pas tomber"
+    },
+    {
+     "forme": "na-ab-ta-bal-e-de₃",
+     "base": "bal",
+     "analyse": "verbe, interdiction",
+     "sens": "ne passe pas outre"
+    },
+    {
+     "forme": "ab-ba",
+     "base": "ab-ba",
+     "analyse": "nom",
+     "sens": "ancien, vieil homme, père"
+    },
+    {
+     "forme": "niĝ₂ kal-la-am₃",
+     "base": "niĝ₂, kal",
+     "analyse": "nom + verbe + « être »",
+     "sens": "c’est une chose précieuse"
+    },
+    {
+     "forme": "gu₂-zu ḫe₂-em-ši-ĝal₂",
+     "base": "gu₂ ĝal₂",
+     "analyse": "verbe composé, souhait",
+     "sens": "plies-y ta nuque, soumets-toi"
+    }
+   ],
+   "litterale": "A. 1. Celui qui a l’oreille, qui connaît les mots, 2. qui vit dans le Pays, 3. [Shuruppak], l’uru₈-rum (sens peu sûr), 4. celui qui a l’oreille, qui connaît les mots, 5. qui vit dans le Pays, 6. Shuruppak à (son) fils donna conseil : 7. « Mon fils, je veux donner un conseil ; 8. qu’on y prête l’oreille. » — B. 1. En ces jours-là, en ces jours lointains, 2. en ces nuits-là, en ces nuits reculées, 3. en ces années-là, en ces années lointaines, 4. en ce temps, celui qui a l’oreille, aux paroles habiles, qui connaît les mots, qui vit dans le Pays, 5. Shuruppak, qui a l’oreille, aux paroles habiles, qui connaît les mots, qui vit dans le Pays, 6. Shuruppak à son fils donna des conseils, 7. Shuruppak, le fils d’Ubar-Tutu, 8. à Ziusudra, son fils, donna des conseils : 9. « Mon fils, je veux donner un conseil, que mon conseil soit retenu. 10. Ziusudra, je veux te dire une parole, prête attention. 11. Ne laisse pas tomber mon conseil. 12. Ne passe pas outre la parole que j’ai dite. 13. Le conseil d’un ancien est chose précieuse, plies-y ta nuque. »",
+   "lisible": "Vers 2600-2500 av. J.-C. : « Un homme intelligent, qui savait parler, vivait dans le Pays : Shuruppak. Il donna des conseils à son fils : “Mon fils, je veux te donner un conseil, écoute-le.” » Vers 1900-1600 av. J.-C. : « En ces jours lointains, en ces nuits et ces années lointaines, un homme intelligent, aux paroles habiles, vivait dans le Pays. Shuruppak, fils d’Ubar-Tutu, donna des conseils à son fils Ziusudra : “Mon fils, retiens mon conseil. Ziusudra, écoute ma parole. Ne la néglige pas, ne lui désobéis pas. Le conseil d’un ancien est précieux : obéis-lui.” »",
+   "choix": [
+    {
+     "mot": "uru₈{rum}",
+     "sens_possibles": "parent par alliance (lemme ePSD2) ; titre ou surnom ancien",
+     "retenu": "laissé en sumérien",
+     "raison": "Aucun sens sûr ; plus tard, les scribes ont à cette place « fils d’Ubar-Tutu »."
+    },
+    {
+     "mot": "šuruppag",
+     "sens_possibles": "la ville ; un homme portant ce nom",
+     "retenu": "un homme",
+     "raison": "Il a un fils et il parle."
+    },
+    {
+     "mot": "ĝeštug₂",
+     "sens_possibles": "oreille ; intelligence",
+     "retenu": "intelligence",
+     "raison": "En sumérien, avoir l’oreille, c’est comprendre."
+    }
+   ],
+   "comparaison": {
+    "traduction": "ETCSL t.5.6.1, 1999 (« gave instructions to his son Zi-ud-sura »)",
+    "constat": "accord",
+    "note": "Accord pour la version B. ETCSL ne traduit pas la version d’Abu Salabikh ; pour elle, je me suis appuyé sur les lemmes d’ePSD2 et sur le parallèle avec B."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "B est sûr. A est court, abîmé, dans une écriture qui note peu la grammaire, et un mot reste inconnu ; mais l’absence de Ziusudra se vérifie dans toutes les lignes conservées, y compris dans la phrase finale (revers, colonne 7). Le sumérien n’a pas de langue parente connue : plusieurs sens restent discutés.",
+   "entrees": [
+    "O-107"
+   ],
+   "effet": "O-107 s’appuie sur des récits plus anciens que la Genèse. Comme ce texte existe déjà vers 2600-2500 av. J.-C. et que sa version courante nomme Ziusudra, on pourrait croire que le héros du déluge est attesté dès cette époque. Les deux copies anciennes ne le permettent pas : le fils y est sans nom, et le mot « crue » (uru₅) n’y sert que d’image dans un conseil. Ziusudra n’apparaît que dans les copies d’environ 1900-1600. Cela ne sauve pas l’originalité de la Genèse, toujours plus récente ; cela retire une preuve d’ancienneté trop haute.",
+   "sources": [
+    "epsd2-earlylit",
+    "cdli-shuruppak",
+    "etcsl",
+    "S-442"
+   ]
+  },
+  {
+   "id": "L-080",
+   "reference": "Hymne au temple de Kesh (ETCSL 4.80.2), lignes 1 à 9",
+   "tradition": "Sumérien, Mésopotamie ancienne",
+   "langue": "sumérien",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Tablette d’Abu Salabikh IM 70193 (AbS-T 284, CDLI P010248), colonnes 1 et 2",
+    "type": "manuscrit",
+    "date": "Dynastique archaïque IIIa, vers 2600-2500 av. J.-C. d’après CDLI",
+    "methode_date": "période donnée par CDLI, sans dire par quel moyen ; pas de carbone 14 signalé",
+    "acces": "https://cdli.earth/P010248",
+    "lu": "Le début (Enlil sort de la maison) et la phrase sur Kesh qui dresse la tête. Copie dessinée et translittération ouvertes.",
+    "restitue": "Le mot « maison », perdu deux fois, et une partie du nom d’Enlil. Le bas de chaque colonne manque : les lignes 3 à 6 de la version courante ne sont pas conservées ici."
+   },
+   "texte": "A. Tablette d’Abu Salabikh, vers 2600-2500 av. J.-C. — Colonne 1 : 1. nam-[nun]-ne₂ / 2. nam-nun-ne₂ / 3. [e₂]-ta / 4. nam-ta-e₃ / 5. [{d}]⸢en⸣-lil / 6. nam-nun-ne₂ / 7. [e₂]-ta / 8. nam-ta-e₃ / [lacune] Colonne 2 : [1 ligne perdue] / 2. keš₃ men-gin₇ / 3. saĝ mu-ĝal₂ / 4. PA.DUN₃ ki du₁₀ / 5. u₆ tum₂-ma / 6. e₂ keš₃ / 7. kur-kur-[…] / [lacune] — B. Version courante, vers 1900-1600 av. J.-C., texte composite ETCSL : 1. nam₂ nun-e nam₂ nun-e e₂-ta nam-ta-ab-e₃ / 2. {d}en-lil₂ nam₂ nun-e e₂-ta nam-ta-ab-e₃ / 3. nam₂ nun-e nam-lugal-la e₂-ta nam-ta-ab-e₃ / 4. {d}en-lil₂ kur-kur-ra igi mi-ni-in-il₂-il₂-i / 5. {d}en-lil₂-ra kur ni₂-ba mu-na-il₂-il₂-i / 6. an ub-da 4 {d}en-lil₂-ra {ĝiš}kiri₆-gin₇ mu-na-sig₇ / 7. keš₃{ki} saĝ il₂ mu-na-ni-in-ĝal₂ / 8. keš₃{ki} kur-kur-ra saĝ il₂-bi / 9. {d}en-lil₂-le keš₃{ki} za₃-mi₂ am₃-ma-ab-be₂",
+   "translitteration": "Le champ « texte » est déjà une translittération savante (A : CDLI ; B : ETCSL). Lecture suivie de A, approximative : namnune namnune eta namta’e / Enlil namnune eta namta’e / […] Keš mengin saĝ muĝal / … ki dug u tuma / e Keš kurkur…",
+   "edition": {
+    "nom": "ETCSL 4.80.2, version courante",
+    "difference": "Même mouvement et mêmes images. A écrit nam-nun, « grandeur princière », là où B écrit nam₂ nun, « seigneur prince ». A dit que Kesh dresse la tête « comme une couronne »."
+   },
+   "variantes": [
+    {
+     "temoin": "Autres fragments d’Abu Salabikh, IAS 308, 309 et 311 (CDLI P226038, P226039, P226041)",
+     "lecture": "[keš₃-gin₇ rib-ba lu₂ an]-ga-tum₂ / ur-saĝ {d}aš₈-gi₄-gin₇ rib-ba ama an-ga-du₂",
+     "effet": "Le refrain « Quelqu’un fera-t-il jamais naître aussi grand que Kesh, aussi grand que son héros Ashgi ? » existait déjà vers 2600-2500. L’hymne a donc gardé son refrain, presque mot pour mot, pendant plus de six siècles de copies.",
+     "sources": [
+      "cdli-kesh"
+     ]
+    },
+    {
+     "temoin": "Édition composite de CDLI",
+     "lecture": "ege-nun-e au lieu de nam₂ nun-e",
+     "effet": "Même signe lu autrement : « le seigneur princier ». Le sens ne change pas.",
+     "sources": [
+      "cdli-kesh"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "nam-nun-ne₂",
+     "base": "nam-nun",
+     "analyse": "nom",
+     "sens": "grandeur princière, magnificence (A)"
+    },
+    {
+     "forme": "[e₂]-ta",
+     "base": "e₂",
+     "analyse": "nom + « depuis »",
+     "sens": "de la maison (le temple)"
+    },
+    {
+     "forme": "nam-ta-e₃",
+     "base": "e₃",
+     "analyse": "verbe",
+     "sens": "sortit (A)"
+    },
+    {
+     "forme": "keš₃",
+     "base": "keš₃",
+     "analyse": "nom de lieu",
+     "sens": "Kesh"
+    },
+    {
+     "forme": "men-gin₇",
+     "base": "men",
+     "analyse": "nom + « comme »",
+     "sens": "comme une couronne (A)"
+    },
+    {
+     "forme": "saĝ mu-ĝal₂",
+     "base": "saĝ ĝal₂",
+     "analyse": "nom + verbe",
+     "sens": "a (dressé) la tête (A)"
+    },
+    {
+     "forme": "ki du₁₀",
+     "base": "ki, du₁₀",
+     "analyse": "nom + verbe d’état",
+     "sens": "bon lieu (A)"
+    },
+    {
+     "forme": "u₆ tum₂-ma",
+     "base": "u₆ tum₂",
+     "analyse": "nom + verbe",
+     "sens": "digne d’admiration (A)"
+    },
+    {
+     "forme": "nam₂ nun-e",
+     "base": "nam₂, nun",
+     "analyse": "noms",
+     "sens": "le seigneur, le prince (B)"
+    },
+    {
+     "forme": "{d}en-lil₂",
+     "base": "en-lil₂",
+     "analyse": "nom divin",
+     "sens": "Enlil, chef des dieux de Sumer"
+    },
+    {
+     "forme": "nam-ta-ab-e₃",
+     "base": "e₃",
+     "analyse": "verbe",
+     "sens": "sortit (B)"
+    },
+    {
+     "forme": "nam-lugal-la",
+     "base": "nam-lugal",
+     "analyse": "nom, génitif",
+     "sens": "de la royauté, royalement"
+    },
+    {
+     "forme": "kur-kur-ra",
+     "base": "kur",
+     "analyse": "nom redoublé",
+     "sens": "sur tous les pays"
+    },
+    {
+     "forme": "igi mi-ni-in-il₂-il₂-i",
+     "base": "igi il₂",
+     "analyse": "verbe composé redoublé",
+     "sens": "il leva les yeux"
+    },
+    {
+     "forme": "kur ni₂-ba mu-na-il₂-il₂-i",
+     "base": "il₂",
+     "analyse": "nom + réfléchi + verbe",
+     "sens": "les pays se levèrent d’eux-mêmes pour lui"
+    },
+    {
+     "forme": "an ub-da 4",
+     "base": "an, ub",
+     "analyse": "noms + nombre",
+     "sens": "les quatre coins du ciel"
+    },
+    {
+     "forme": "{ĝiš}kiri₆-gin₇",
+     "base": "kiri₆",
+     "analyse": "nom + « comme »",
+     "sens": "comme un verger, un jardin"
+    },
+    {
+     "forme": "mu-na-sig₇",
+     "base": "sig₇",
+     "analyse": "verbe",
+     "sens": "verdirent pour lui"
+    },
+    {
+     "forme": "saĝ il₂",
+     "base": "saĝ il₂",
+     "analyse": "nom + verbe",
+     "sens": "tête levée"
+    },
+    {
+     "forme": "za₃-mi₂ am₃-ma-ab-be₂",
+     "base": "za₃-mi₂ dug₄",
+     "analyse": "verbe composé",
+     "sens": "il dit la louange"
+    }
+   ],
+   "litterale": "A. Colonne 1. [Dans] la grandeur princière, la grandeur princière, il sortit de la [maison]. Enlil, [dans] la grandeur princière, sortit de la [maison]. [lacune] Colonne 2. Kesh, comme une couronne, a (dressé) la tête ; … (mots obscurs) bon lieu, digne d’admiration ; maison de Kesh, [sur] les pays… [lacune] — B. 1. Le seigneur, le prince, le seigneur, le prince, sortit de la maison. 2. Enlil, le seigneur, le prince, sortit de la maison. 3. Le seigneur, le prince, de la royauté, sortit de la maison. 4. Enlil sur tous les pays leva les yeux. 5. Pour Enlil les pays se levèrent d’eux-mêmes. 6. Les quatre coins du ciel, pour Enlil, comme un verger verdirent. 7. Kesh, tête levée, était là pour lui. 8. Kesh, dans tous les pays, tête levée : 9. Enlil dit la louange de Kesh.",
+   "lisible": "Vers 2600-2500 av. J.-C. : « Dans sa grandeur de prince, Enlil sortit de la maison. […] Kesh dresse la tête comme une couronne ; c’est un bon lieu, digne d’admiration. » Vers 1900-1600 av. J.-C. : « Le seigneur prince, Enlil, sortit royalement de la maison. Il leva les yeux sur tous les pays, et les pays se levèrent pour lui. Les quatre coins du ciel verdirent pour lui comme un jardin. Là se tenait Kesh, la tête levée ; et parce que Kesh levait la tête parmi tous les pays, Enlil fit l’éloge de Kesh. »",
+   "choix": [
+    {
+     "mot": "nam-nun-ne₂ (A)",
+     "sens_possibles": "« grandeur princière » ; autre écriture de « seigneur prince »",
+     "retenu": "grandeur princière",
+     "raison": "Le glossaire ePSD2 donne « magnificence ». L’écriture ancienne note peu les terminaisons : l’autre sens reste possible."
+    },
+    {
+     "mot": "e₂",
+     "sens_possibles": "maison ; temple",
+     "retenu": "maison",
+     "raison": "Quelques lignes plus loin, « maison Kesh » désigne le temple ; le texte ne dit pas de quelle maison Enlil sort."
+    },
+    {
+     "mot": "kur-kur",
+     "sens_possibles": "pays ; montagnes",
+     "retenu": "pays",
+     "raison": "Le contexte parle de l’autorité d’Enlil sur les terres."
+    }
+   ],
+   "comparaison": {
+    "traduction": "ETCSL t.4.80.2, 1998-2006 (« The princely lord came forth royally from the house »)",
+    "constat": "accord",
+    "note": "Accord pour B. Pour A, aucune traduction libre n’a été trouvée ; « grandeur princière » vient du glossaire ePSD2."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "B est sûr. A est court et cassé, et deux mots de la colonne 2 restent obscurs (PA.DUN₃). Le sumérien n’a pas de langue parente connue : plusieurs sens restent discutés.",
+   "entrees": [
+    "O-031",
+    "P-020"
+   ],
+   "effet": "Avec les Instructions de Shuruppak, c’est une des œuvres sumériennes attestées le plus tôt (S-442). Cet hymne honore plusieurs dieux, avec un chef, Enlil. P-020 (presque toute l’humanité a cru au divin) : le texte va dans ce sens pour Sumer vers 2600-2500 av. J.-C. O-031 (les premiers humains n’avaient pas l’idée d’un Dieu unique) : le plus ancien écrit accessible ici montre des dieux multiples, pas un dieu unique. Mais il est vieux de moins de cinq mille ans et ne dit rien des croyances d’avant l’écriture.",
+   "sources": [
+    "cdli-kesh",
+    "etcsl",
+    "epsd2-glossaire",
+    "S-442"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "cle": "etcsl",
+   "reference": "J. A. Black, G. Cunningham, J. Ebeling, E. Flückiger-Hawker, E. Robson, J. Taylor, G. Zólyomi, The Electronic Text Corpus of Sumerian Literature, édition révisée, Oxford, 1998-2006, textes 1.7.4, 1.1.2, 1.8.1.4, 5.2.4, 5.6.1 et 4.80.2",
+   "domaine": "textes primaires",
+   "statut": "verifie",
+   "url": "https://web.archive.org/web/20190115024629/http://ota.ox.ac.uk/desc/2518",
+   "controle": "2026-12-28, CLAUDE, copie locale C-10 lue par script : translittérations avec lemmes, listes de tablettes et traductions anglaises des six textes. Licence CC BY-NC-SA 3.0"
+  },
+  {
+   "cle": "epsd2-glossaire",
+   "reference": "Electronic Pennsylvania Sumerian Dictionary 2, corpus littéraire et glossaire (epsd2/literary), University of Pennsylvania, ORACC",
+   "domaine": "dictionnaire",
+   "statut": "verifie",
+   "url": "https://oracc.museum.upenn.edu/json/epsd2-literary.zip",
+   "controle": "2026-12-28, CLAUDE, archive de 2022 ouverte par script : glossaire consulté pour mud, ur, til, kal, galam, namtaga, namnun, dupsik, murum, rig, pel"
+  },
+  {
+   "cle": "epsd2-p346146",
+   "reference": "ePSD2, tablette P346146, « Ur Sumerian Flood », UET 6, 61 + 503 + 691 + 701",
+   "domaine": "textes primaires",
+   "statut": "verifie",
+   "url": "https://oracc.museum.upenn.edu/json/epsd2-literary.zip",
+   "controle": "2026-12-28, CLAUDE, translittération lue en entier : 32 débuts de lignes, animaux absents, royauté, Eridu, Enlil ; aucun passage sur l’arrivée du déluge"
+  },
+  {
+   "cle": "peterson-2018",
+   "reference": "J. Peterson, « The Divine Appointment of the First Antediluvian King: Newly Recovered Content from the Ur Version of the Sumerian Flood Story », Journal of Cuneiform Studies 70, 2018, p. 37-51",
+   "domaine": "textes primaires",
+   "statut": "verifie",
+   "url": "https://api.openalex.org/works/doi:10.5615/jcunestud.70.2018.0037",
+   "controle": "2026-12-28, CLAUDE, résumé seul lu dans OpenAlex : manuscrit d’Ur nouvellement reconstitué, avec la nomination du premier roi, Alulim d’Eridu ; article entier non ouvert"
+  },
+  {
+   "cle": "schoyen-3026",
+   "reference": "The Schøyen Collection, notice MS 3026, « The Sumerian Flood Story »",
+   "domaine": "manuscrits",
+   "statut": "verifie",
+   "url": "https://www.schoyencollection.com/literature-collection/sumerian-literature-collection/sumerian-flood-story-ms-3026",
+   "controle": "2026-12-28, CLAUDE, notice lue : quart de tablette, 19e-18e siècle av. J.-C. selon la collection, « probablement Larsa », lignes communes au début du récit, Ziusudra prêtre d’Enki. Fiche CDLI P252032 ouverte aussi : provenance incertaine, édition de K. Volk annoncée"
+  },
+  {
+   "cle": "cdli-p265876",
+   "reference": "CDLI, fiche P265876, CDLI Literary 000357, ex. 1, avec photo",
+   "domaine": "manuscrits",
+   "statut": "verifie",
+   "url": "https://cdli.earth/P265876",
+   "controle": "2026-12-28, CLAUDE, fiche et photo ouvertes : CBS 10673 + CBS 10867, Nippur, paléo-babylonien (vers 1900-1600 av. J.-C.), tablette cassée ; page du composite Q000357 ouverte : trois témoins"
+  },
+  {
+   "cle": "cdli-p259234",
+   "reference": "CDLI, fiche P259234, CDLI Literary 000333, ex. 1",
+   "domaine": "manuscrits",
+   "statut": "verifie",
+   "url": "https://cdli.earth/P259234",
+   "controle": "2026-12-28, CLAUDE, fiche ouverte : CBS 2168 + 2202 + 11327 + 12738 + 13386 + N 1889, Nippur, paléo-babylonien ; liste des six témoins du composite Q000333, dont deux de Ninive et un néo-babylonien"
+  },
+  {
+   "cle": "cdli-gilgamesh",
+   "reference": "CDLI, composite Q000364, Gilgamesh, Enkidu et les Enfers, liste des témoins et partition",
+   "domaine": "manuscrits",
+   "statut": "verifie",
+   "url": "https://cdli.earth/artifacts/composites-score/Q000364",
+   "controle": "2026-12-28, CLAUDE, page ouverte : 75 témoins, tous paléo-babyloniens dans la recherche CDLI ; texte et traduction des lignes 1 à 13"
+  },
+  {
+   "cle": "cdli-homme-dieu",
+   "reference": "CDLI, composite Q000788, « Man and his God », et fiches P263162 et P268474",
+   "domaine": "manuscrits",
+   "statut": "verifie",
+   "url": "https://cdli.earth/artifacts/composites-score/Q000788",
+   "controle": "2026-12-28, CLAUDE, pages ouvertes : six tablettes paléo-babyloniennes, cinq de Nippur ; partition non alignée sur les tablettes"
+  },
+  {
+   "cle": "cdli-shuruppak",
+   "reference": "CDLI, composite Q000782, Instructions de Shuruppak, et fiches P010233 (Abu Salabikh) et P222243 (Adab)",
+   "domaine": "manuscrits",
+   "statut": "verifie",
+   "url": "https://cdli.earth/P010233",
+   "controle": "2026-12-28, CLAUDE, fiche P010233 et copie dessinée ouvertes, translittération de P222243 lue en entier, partition du composite ouverte : deux témoins du Dynastique archaïque IIIa, les autres plus récents"
+  },
+  {
+   "cle": "epsd2-earlylit",
+   "reference": "ePSD2, corpus littéraire du Dynastique archaïque (epsd2/earlylit), texte P010233 = R. D. Biggs, OIP 99, 256 + 323",
+   "domaine": "textes primaires",
+   "statut": "verifie",
+   "url": "https://oracc.museum.upenn.edu/json/epsd2-earlylit.zip",
+   "controle": "2026-12-28, CLAUDE, translittération et lemmes lus par script ; « šuruppag » dans 7 lignes (une fois restitué), Ziusudra et Ubar-Tutu jamais dans les lignes conservées. Données CC0"
+  },
+  {
+   "cle": "cdli-kesh",
+   "reference": "CDLI, composite Q000751, Hymne au temple de Kesh, et fiches P010248, P226038, P226039 et P226041 (Abu Salabikh)",
+   "domaine": "manuscrits",
+   "statut": "verifie",
+   "url": "https://cdli.earth/P010248",
+   "controle": "2026-12-28, CLAUDE, fiche et copie dessinée de P010248 ouvertes, translittérations des quatre fragments lues, partition du composite ouverte"
+  },
+  {
+   "cle": "lisman-2013",
+   "reference": "J. J. W. Lisman, At the beginning… Cosmogony, theogony and anthropogeny in Sumerian texts of the third and second millennium BCE, thèse, université de Leyde, 2013",
+   "domaine": "histoire des textes",
+   "statut": "verifie",
+   "url": "https://web.archive.org/web/20190218000952/https://openaccess.leidenuniv.nl/bitstream/handle/1887/20756/Lisman-Thesis-Core.pdf;jsessionid=E0049C0DC69C2A21ECC890F3870BD427?sequence=7",
+   "controle": "2026-12-28, CLAUDE, PDF lu par passages : § 2.1.1b (Abu Salabikh, IAS 136, 113, 203), 2.1.7, 2.1.8, et annexes 7, 8a et 8e avec partitions, commentaires et discussion de « mud »"
+  }
+ ]
+}

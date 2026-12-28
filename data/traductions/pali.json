@@ -1,0 +1,2896 @@
+{
+ "groupe": "pali",
+ "traducteur": "claude-opus-5-6 (Claude Opus 5.6, Anthropic), traducteur A",
+ "passages": [
+  {
+   "id": "L-065",
+   "reference": "Dhammapada 1-2 (Dharmapada de Khotan, vers 201-202)",
+   "tradition": "bouddhisme",
+   "langue": "gandhari (témoin principal), pali (texte de référence)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Dharmapada de Khotan (catalogue Gandhari.org CKM 77), rouleau d’écorce de bouleau en écriture kharosthi, lignes 214 et 215",
+    "type": "manuscrit",
+    "date": "100 à 200 de notre ère",
+    "methode_date": "Date donnée par le catalogue Gandhari.org ; la page ouverte ne dit pas par quel moyen, et je n’ai pas vu de mesure au carbone 14 pour ce rouleau.",
+    "acces": "https://gandhari.org/main/viewer/getTextViewer.php?db=gandhari&txtID=2153&multiEd=1&hideTitle=1&catID=1&hAdjustPX=60",
+    "lu": "Les deux vers entiers, soit 36 mots sur 37, d’après la transcription de S. Baums et A. Glass. J’ai ouvert la transcription, pas une photo du rouleau.",
+    "restitue": "Un seul mot, « va » (« ou »), entre crochets au premier vers : le copiste l’a oublié, les éditeurs l’ajoutent parce qu’il est écrit au second."
+   },
+   "texte": "maṇopuvagama dhama maṇośeṭha maṇojava maṇasa hi praduṭheṇa bhaṣadi [va] karodi va tado ṇa duhu amedi cako va vahaṇe pathi ◦ maṇopuvagama dhama maṇośeṭha maṇojava maṇasa hi prasaneṇa bhaṣadi va karodi va tado ṇa suhu amedi chaya va aṇukamiṇi ◦",
+   "translitteration": "maṇopuvagama dhama, maṇośeṭha maṇojava / maṇasa hi praduṭheṇa bhaṣadi va karodi va / tado ṇa duhu amedi, cako va vahaṇe pathi // maṇopuvagama dhama, maṇośeṭha maṇojava / maṇasa hi prasaneṇa bhaṣadi va karodi va / tado ṇa suhu amedi, chaya va aṇukamiṇi. La page donne le texte en lettres latines, pas en signes kharosthi ; l’écriture d’origine ne note pas les voyelles longues.",
+   "edition": {
+    "nom": "Dhammapada pali, édition O. von Hinüber et K. R. Norman (Pali Text Society, 1995), saisie GRETIL ; même texte dans l’édition du sixième concile",
+    "difference": "Une différence change le sens. Le pali écrit manomayā (« faits d’esprit »), le manuscrit gandhari écrit maṇojava (« rapides comme l’esprit »). Autres écarts sans effet : « car » (hi) au lieu de « si » (ce) ; la roue suit « le char sur la route » au lieu du « pas de la bête qui tire » ; l’ombre « accompagne » au lieu de « ne s’en va pas »."
+   },
+   "variantes": [
+    {
+     "temoin": "Pali, éditions PTS (1995) et sixième concile",
+     "lecture": "manopubbaṅgamā dhammā manoseṭṭhā manomayā",
+     "effet": "« Les choses sont précédées par l’esprit, elles ont l’esprit pour chef, elles sont faites d’esprit. » C’est la seule des recensions ouvertes ici qui dise « faites d’esprit ».",
+     "sources": [
+      "gretil-dhp",
+      "cscd"
+     ]
+    },
+    {
+     "temoin": "Dharmapada de Patna, vers 1-2 (autre recension, édition M. Cone)",
+     "lecture": "manopūrvvaṃgamā dhammā manośreṣṭhā manojavā",
+     "effet": "Même mot que le manuscrit de Khotan : « rapides comme l’esprit ».",
+     "sources": [
+      "gretil-patna"
+     ]
+    },
+    {
+     "temoin": "Udanavarga sanskrit 31,23-24 (édition F. Bernhard)",
+     "lecture": "manaḥpūrvaṃgamā dharmā manaḥśreṣṭhā manojavāḥ",
+     "effet": "Encore « rapides comme l’esprit ». La version tibétaine de ce recueil, traduite en 1883, dit la même chose (« the mind is swift »), mais elle dépend du texte sanskrit : ce n’est pas un témoin de plus.",
+     "sources": [
+      "gretil-uv",
+      "rockhill"
+     ]
+    },
+    {
+     "temoin": "Autres manuscrits gandhari du Dharmapada (Londres, CKM 18 ; collection dispersée, « Split 3 »)",
+     "lecture": "vers absent des parties conservées",
+     "effet": "Ils ne tranchent pas.",
+     "sources": [
+      "gandhari-dhpk",
+      "baums"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "maṇopuvagama",
+     "base": "manopuvaṃgama (sanskrit manaḥpūrvaṃgama, pali manopubbaṅgama)",
+     "analyse": "adjectif composé, pluriel, accordé à dhama",
+     "sens": "précédé par l’esprit, qui a l’esprit marchant devant"
+    },
+    {
+     "forme": "dhama",
+     "base": "dharma (pali dhamma)",
+     "analyse": "nom, pluriel, sujet",
+     "sens": "les choses, les états, ce qui arrive en nous"
+    },
+    {
+     "forme": "maṇośeṭha",
+     "base": "manosreṭha (pali manoseṭṭha)",
+     "analyse": "adjectif composé, pluriel",
+     "sens": "qui a l’esprit pour maître, pour meilleur"
+    },
+    {
+     "forme": "maṇojava",
+     "base": "manojava",
+     "analyse": "adjectif composé, pluriel : maṇo « esprit » + java « vitesse »",
+     "sens": "rapide comme l’esprit"
+    },
+    {
+     "forme": "maṇasa",
+     "base": "maṇas (pali mano)",
+     "analyse": "nom, singulier, instrumental",
+     "sens": "avec l’esprit, par l’esprit"
+    },
+    {
+     "forme": "hi",
+     "base": "hi",
+     "analyse": "particule",
+     "sens": "car, en effet"
+    },
+    {
+     "forme": "praduṭheṇa",
+     "base": "praduṭha (sanskrit praduṣṭa, pali paduṭṭha)",
+     "analyse": "participe passé, singulier, instrumental",
+     "sens": "gâté, corrompu, mauvais"
+    },
+    {
+     "forme": "bhaṣadi",
+     "base": "bhaṣ- (pali bhāsati)",
+     "analyse": "verbe, présent, 3e personne du singulier",
+     "sens": "on parle"
+    },
+    {
+     "forme": "va",
+     "base": "va (pali vā)",
+     "analyse": "particule placée après le mot",
+     "sens": "ou"
+    },
+    {
+     "forme": "karodi",
+     "base": "kar- (pali karoti)",
+     "analyse": "verbe, présent, 3e personne du singulier",
+     "sens": "on fait, on agit"
+    },
+    {
+     "forme": "tado",
+     "base": "tado (sanskrit tataḥ, pali tato)",
+     "analyse": "adverbe",
+     "sens": "de là, alors"
+    },
+    {
+     "forme": "ṇa",
+     "base": "pronom (pali naṃ)",
+     "analyse": "accusatif singulier",
+     "sens": "le, celui-là"
+    },
+    {
+     "forme": "duhu",
+     "base": "dukha (pali dukkha)",
+     "analyse": "nom, singulier, sujet",
+     "sens": "la souffrance, le malheur"
+    },
+    {
+     "forme": "amedi",
+     "base": "aṃvedi (sanskrit anveti, pali anveti)",
+     "analyse": "verbe, présent, 3e personne du singulier",
+     "sens": "suit"
+    },
+    {
+     "forme": "cako",
+     "base": "cakra (pali cakka)",
+     "analyse": "nom, singulier, sujet",
+     "sens": "la roue"
+    },
+    {
+     "forme": "va (après un nom)",
+     "base": "iva",
+     "analyse": "particule de comparaison",
+     "sens": "comme"
+    },
+    {
+     "forme": "vahaṇe",
+     "base": "vahana (sanskrit vāhana)",
+     "analyse": "nom, singulier, locatif",
+     "sens": "dans le char, dans l’attelage"
+    },
+    {
+     "forme": "pathi",
+     "base": "paṃtha (sanskrit pathin)",
+     "analyse": "nom, singulier, locatif",
+     "sens": "sur la route"
+    },
+    {
+     "forme": "prasaneṇa",
+     "base": "prasaṃna (sanskrit prasanna, pali pasanna)",
+     "analyse": "participe passé, singulier, instrumental",
+     "sens": "clair, apaisé, confiant"
+    },
+    {
+     "forme": "suhu",
+     "base": "suha (pali sukha)",
+     "analyse": "nom, singulier, sujet",
+     "sens": "le bonheur"
+    },
+    {
+     "forme": "chaya",
+     "base": "chaya (pali chāyā)",
+     "analyse": "nom, singulier, sujet",
+     "sens": "l’ombre"
+    },
+    {
+     "forme": "aṇukamiṇi",
+     "base": "anugami (sanskrit anugāmin)",
+     "analyse": "adjectif, féminin singulier",
+     "sens": "qui suit, qui accompagne"
+    }
+   ],
+   "litterale": "Les choses [sont] précédées par l’esprit, [elles ont] l’esprit pour maître, [elles sont] rapides comme l’esprit. Car avec un esprit gâté on parle ou on agit : alors la souffrance le suit, comme la roue dans l’attelage, sur la route. Les choses [sont] précédées par l’esprit, [elles ont] l’esprit pour maître, [elles sont] rapides comme l’esprit. Car avec un esprit clair on parle ou on agit : alors le bonheur le suit, comme une ombre qui accompagne.",
+   "lisible": "L’esprit marche devant toute chose ; il commande, et elles vont aussi vite que lui. Si l’on parle ou si l’on agit avec un esprit mauvais, la souffrance nous suit, comme la roue suit l’attelage sur la route. L’esprit marche devant toute chose ; il commande, et elles vont aussi vite que lui. Si l’on parle ou si l’on agit avec un esprit clair, le bonheur nous suit, comme une ombre fidèle.",
+   "choix": [
+    {
+     "mot": "maṇojava, face au pali manomayā",
+     "sens_possibles": "« rapide comme l’esprit » (gandhari, Patna, sanskrit) ou « fait d’esprit, produit par l’esprit » (pali)",
+     "retenu": "« rapide comme l’esprit »",
+     "raison": "C’est ce qui est écrit dans le plus ancien manuscrit, et le dictionnaire de gandhari ne donne que ce sens. Je ne sais pas laquelle des deux lectures est la première : trois recensions contre une ne font pas une preuve."
+    },
+    {
+     "mot": "dhama (dhamma)",
+     "sens_possibles": "l’enseignement ; les choses en général ; les états de l’esprit",
+     "retenu": "« les choses »",
+     "raison": "La suite parle de parler et d’agir, donc plutôt de ce qui se passe en nous. Je garde un mot large, et je le signale : « les états intérieurs » est défendable."
+    },
+    {
+     "mot": "maṇomaya, dans le pali",
+     "sens_possibles": "« fait de la matière de l’esprit » ou « né de l’esprit »",
+     "retenu": "non retenu ici, mais ambigu",
+     "raison": "Le dictionnaire de la PTS donne les deux ; l’ancien commentaire pali comprend « produit par l’esprit »."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Thanissaro Bhikkhu, Dhammapada 1-2, 1997 (Access to Insight), d’après le pali",
+    "constat": "divergence",
+    "note": "Il traduit le pali : « preceded by the heart, ruled by the heart, made of the heart ». Le désaccord vient du texte de départ (manomayā), pas de la traduction. La traduction de Rockhill (1883), faite sur le tibétain, dit au contraire « the mind is swift », comme ici."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "Texte presque entièrement lu, mots connus du dictionnaire de gandhari, et même lecture dans deux autres recensions. Reste une hésitation légère sur l’image de la roue (vahaṇe pathi) et sur le sens exact de « choses ».",
+   "entrees": [
+    "P-024"
+   ],
+   "effet": "P-024 : on pourrait citer ce vers, en pali, pour dire que « tout est fait d’esprit ». Le mot « fait d’esprit » n’existe que dans la version pali ; le plus ancien manuscrit et deux autres recensions disent « rapide comme l’esprit ». Et même en pali, le vers parle de morale (l’intention, puis la souffrance ou le bonheur), pas de la matière du monde. Il ne peut donc pas servir d’appui à l’idée que le monde n’existe que dans un esprit. Dans l’autre sens, cela ne réfute pas P-024, qui repose sur Berkeley et non sur ce texte.",
+   "sources": [
+    "gandhari-dhpk",
+    "gandhari-dico",
+    "gretil-dhp",
+    "gretil-patna",
+    "gretil-uv",
+    "cscd",
+    "ped",
+    "comparatif",
+    "ati-dhp",
+    "rockhill",
+    "S-487"
+   ]
+  },
+  {
+   "id": "L-066",
+   "reference": "Udana 8.3 (Pataligamiya-vagga 3)",
+   "tradition": "bouddhisme",
+   "langue": "pali",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition de la Pali Text Society, Udāna, P. Steinthal, p. 80-81, saisie GRETIL (Dhammakaya)",
+    "type": "edition",
+    "date": "1885 pour l’édition",
+    "methode_date": "Édition : date de publication. Date de composition discutée : avant le milieu du IIIe siècle av. J.-C. pour une partie des historiens, plus tard pour d’autres (S-482). Le plus ancien pali écrit conservé est du Ve siècle (S-485), et il ne porte pas ce passage.",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/udana_pu.htm",
+    "lu": "Le passage entier dans l’édition, qui ne signale aucune variante pour ces lignes. Aucun manuscrit ancien de ce passage n’a été ouvert. L’édition se sert de manuscrits que la page ouverte ne date pas. Aucun parallèle en gandhari : l’inventaire de S. Baums dit qu’on ne sait pas si un Udana complet a été écrit dans cette langue.",
+    "restitue": "rien"
+   },
+   "texte": "atthi bhikkhave ajātaṃ abhūtaṃ akataṃ asaṃkhataṃ, no ce taṃ bhikkhave abhavissa ajātaṃ abhūtaṃ akataṃ asaṅkhataṃ, na yidha jātassa bhūtassa katassa saṅkhatassa nissaraṇaṃ paññāyetha. yasmā ca kho bhikkhave atthi ajātaṃ abhūtaṃ akataṃ asaṅkhataṃ, tasmā jātassa bhūtassa katassa saṅkhatassa nissaraṇaṃ paññāyatī 'ti.",
+   "translitteration": "Le pali n’a pas d’écriture à lui : chaque pays bouddhiste l’a copié dans la sienne. L’édition de la Pali Text Society l’imprime en lettres latines, donc le champ « texte » est déjà la translittération. Orthographe de l’édition gardée (asaṃkhataṃ et asaṅkhataṃ sont le même mot).",
+   "edition": {
+    "nom": "Édition du sixième concile (Chaṭṭha Saṅgāyana), Udana 73",
+    "difference": "aucune qui change le sens (nayidha pour na yidha, cetaṃ pour ce taṃ)"
+   },
+   "variantes": [
+    {
+     "temoin": "Itivuttaka 43, dans le même canon pali (édition E. Windisch)",
+     "lecture": "mêmes phrases, puis un poème : « ajātaṃ asamuppannaṃ asokaṃ virajaṃ padaṃ »",
+     "effet": "Le poème donne un nom au « non-né » : padaṃ, « un lieu, un état ». Il l’appelle aussi « l’apaisement des constructions » (suite du poème). C’est un état, pas quelqu’un.",
+     "sources": [
+      "gretil-iti"
+     ]
+    },
+    {
+     "temoin": "Udanavarga sanskrit 26,21",
+     "lecture": "ajāte sati jātasya vaden niḥsaraṇaṃ sadā / asaṃskṛtaṃ ca sampaśyan saṃskṛtāt parimucyate",
+     "effet": "« S’il y a du non-né, on peut toujours parler d’une sortie pour ce qui est né ; en voyant le non-composé, on est libéré du composé. » Même logique, même absence de personne.",
+     "sources": [
+      "gretil-uv"
+     ]
+    },
+    {
+     "temoin": "Ancien commentaire pali de l’Udana (édition du sixième concile)",
+     "lecture": "« tayidaṃ nibbānaṃ atthi, bhikkhave » ; akataṃ : « na yena kenaci kata »",
+     "effet": "La tradition theravada y voit le nibbana, qui existe réellement et n’est pas un simple mot. Elle précise qu’il n’est fait par rien ni par personne, même pas par une cause unique. Elle ne parle pas d’un dieu.",
+     "sources": [
+      "vri-att"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "atthi",
+     "base": "atthi (racine as)",
+     "analyse": "verbe, présent, 3e personne du singulier",
+     "sens": "il y a, il existe"
+    },
+    {
+     "forme": "bhikkhave",
+     "base": "bhikkhu",
+     "analyse": "nom, pluriel, vocatif",
+     "sens": "moines !"
+    },
+    {
+     "forme": "ajātaṃ",
+     "base": "a- + jāta",
+     "analyse": "participe passé négatif, neutre singulier, sans nom à côté",
+     "sens": "non né, non produit"
+    },
+    {
+     "forme": "abhūtaṃ",
+     "base": "a- + bhūta",
+     "analyse": "participe passé négatif, neutre singulier",
+     "sens": "non devenu"
+    },
+    {
+     "forme": "akataṃ",
+     "base": "a- + kata",
+     "analyse": "participe passé négatif, neutre singulier",
+     "sens": "non fait"
+    },
+    {
+     "forme": "asaṃkhataṃ",
+     "base": "a- + saṅkhata",
+     "analyse": "participe passé négatif, neutre singulier",
+     "sens": "non composé, non conditionné"
+    },
+    {
+     "forme": "no ce",
+     "base": "no + ce",
+     "analyse": "négation + conjonction",
+     "sens": "si … ne … pas"
+    },
+    {
+     "forme": "taṃ",
+     "base": "ta",
+     "analyse": "pronom, neutre singulier",
+     "sens": "cela"
+    },
+    {
+     "forme": "abhavissa",
+     "base": "bhavati",
+     "analyse": "conditionnel, 3e personne du singulier",
+     "sens": "il y avait eu, il y avait"
+    },
+    {
+     "forme": "na yidha",
+     "base": "na + idha",
+     "analyse": "négation + adverbe",
+     "sens": "pas ici"
+    },
+    {
+     "forme": "jātassa",
+     "base": "jāta",
+     "analyse": "participe, singulier, génitif",
+     "sens": "de ce qui est né"
+    },
+    {
+     "forme": "bhūtassa",
+     "base": "bhūta",
+     "analyse": "participe, singulier, génitif",
+     "sens": "de ce qui est devenu"
+    },
+    {
+     "forme": "katassa",
+     "base": "kata",
+     "analyse": "participe, singulier, génitif",
+     "sens": "de ce qui est fait"
+    },
+    {
+     "forme": "saṅkhatassa",
+     "base": "saṅkhata",
+     "analyse": "participe, singulier, génitif",
+     "sens": "de ce qui est composé"
+    },
+    {
+     "forme": "nissaraṇaṃ",
+     "base": "nissaraṇa",
+     "analyse": "nom neutre, singulier, sujet",
+     "sens": "sortie, issue, moyen de s’échapper"
+    },
+    {
+     "forme": "paññāyetha",
+     "base": "paññāyati",
+     "analyse": "optatif passif, 3e personne du singulier",
+     "sens": "serait connu, se verrait"
+    },
+    {
+     "forme": "yasmā ca kho",
+     "base": "ya",
+     "analyse": "conjonction",
+     "sens": "mais puisque"
+    },
+    {
+     "forme": "tasmā",
+     "base": "ta",
+     "analyse": "adverbe",
+     "sens": "pour cela, donc"
+    },
+    {
+     "forme": "paññāyatī",
+     "base": "paññāyati",
+     "analyse": "présent passif, 3e personne du singulier",
+     "sens": "est connu, se voit"
+    }
+   ],
+   "litterale": "Il y a, moines, [du] non-né, non-devenu, non-fait, non-composé. Si, moines, il n’y avait pas ce non-né, non-devenu, non-fait, non-composé, aucune sortie du né, du devenu, du fait, du composé ne serait connue ici. Mais puisque, moines, il y a [du] non-né, non-devenu, non-fait, non-composé, pour cela une sortie du né, du devenu, du fait, du composé est connue.",
+   "lisible": "Moines, il y a quelque chose qui n’est pas né, pas devenu, pas fait, pas assemblé. Sans cela, on ne verrait ici aucune sortie pour ce qui est né, devenu, fait, assemblé. Mais parce que cela existe, on voit une sortie pour ce qui est né, devenu, fait, assemblé.",
+   "choix": [
+    {
+     "mot": "ajātaṃ",
+     "sens_possibles": "1. un être qui n’est pas né ; 2. un état ou un lieu sans naissance ; 3. le simple fait de ne plus naître",
+     "retenu": "« du non-né », sans choisir entre 2 et 3",
+     "raison": "Le mot est au neutre et aucun nom ne l’accompagne : rien ne permet d’y lire « un Être ». Le poème d’Itivuttaka 43 l’appelle « un état » (padaṃ). Le texte dit bien « il y a », donc 2 est le plus naturel, mais des savants défendent 3 (« sans naissance »)."
+    },
+    {
+     "mot": "nissaraṇaṃ",
+     "sens_possibles": "départ, résultat, abandon, issue",
+     "retenu": "« sortie »",
+     "raison": "Dictionnaire de la PTS : « going out, departure… escape ». La phrase oppose le né et ce qui permet d’en sortir."
+    },
+    {
+     "mot": "asaṃkhataṃ",
+     "sens_possibles": "« non composé », « non fabriqué », « non conditionné »",
+     "retenu": "« non-composé », « pas assemblé »",
+     "raison": "Le mot veut dire « mis ensemble » avec une négation ; « inconditionné » ajoute un vocabulaire de philosophie européenne."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Thanissaro Bhikkhu, Udana 8.3, 2012 (Access to Insight)",
+    "constat": "nuance",
+    "note": "Il écrit « There is, monks, an unborn — unbecome — unmade — unfabricated ». Même sens. L’article « an » fait un peu plus penser à une chose. Sa note signale le débat : certains savants préfèrent « without birth », ce qu’il refuse."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Le texte est stable d’une édition à l’autre et la grammaire est claire. Mais il vient d’une édition moderne, sans manuscrit ancien ouvert, et le sens de « non-né » (état réel ou simple absence de naissance) reste discuté.",
+   "entrees": [
+    "P-020",
+    "P-010",
+    "O-032"
+   ],
+   "effet": "P-020 et O-032 : on peut être tenté de voir ici un Dieu caché. Le texte affirme bien qu’il existe quelque chose de non produit, ce qui va plus loin qu’un simple refus de tout absolu. Mais il ne lui donne ni volonté, ni parole, ni rôle de créateur : on ne peut pas le compter comme une croyance en un Dieu créateur, seulement comme une réalité ultime impersonnelle. P-010 : la forme ressemble à l’argument de l’être nécessaire (du produit, on passe au non produit), mais la raison donnée est autre. Le texte ne dit pas « sans cela, rien n’existerait », il dit « sans cela, on ne pourrait pas en sortir ».",
+   "sources": [
+    "gretil-ud",
+    "gretil-iti",
+    "gretil-uv",
+    "cscd",
+    "vri-att",
+    "ped",
+    "baums",
+    "ati-ud",
+    "S-482",
+    "S-485"
+   ]
+  },
+  {
+   "id": "L-067",
+   "reference": "Digha-Nikaya 1 (Brahmajala-sutta), 2.3-2.5, vol. I p. 17-18",
+   "tradition": "bouddhisme",
+   "langue": "pali",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition de la Pali Text Society, Dīgha-Nikāya I, T. W. Rhys Davids et J. E. Carpenter, p. 17-18, saisie GRETIL",
+    "type": "edition",
+    "date": "1890 pour l’édition",
+    "methode_date": "Édition : date de publication. Date de composition discutée : avant le milieu du IIIe siècle av. J.-C. pour une partie des historiens, plus tard pour d’autres (S-482). Le plus ancien pali écrit conservé est du Ve siècle (S-485), et il ne porte pas ce passage.",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/1_digh/dighn1pu.htm",
+    "lu": "Les trois paragraphes entiers dans l’édition. Aucun manuscrit ancien de ce passage n’a été ouvert. L’édition se sert de manuscrits que la page ouverte ne date pas. Aucun parallèle en gandhari : dans ce recueil, seuls trois autres textes sont connus dans cette langue (inventaire de S. Baums).",
+    "restitue": "rien"
+   },
+   "texte": "Vivaṭṭamāne loke suññaṃ Brahma-vimānaṃ pātu-bhavati. Ath' aññataro satto āyukkhayā vā puñña-kkhayā vā Ābhassarakāyā cavitvā suññaṃ Brahma-vimānaṃ upapajjati. So tattha hoti manomayo pīti-bhakkho sayaṃ-pabho antalikkha-caro subhaṭṭhāyī, cīraṃ dīghaṃ addhānaṃ tiṭṭhati. Tassa tattha ekakassa dīgha-rattaṃ nibbusitattā anabhirati paritassanā uppajjati: \"Aho vata aññe pi sattā itthattaṃ āgaccheyyun\" ti. Atha aññatare pi sattā āyukkhayā vā puñña-kkhayā vā Ābhassara-kāyā cavitvā Brahmavimānaṃ upapajjanti tassa sattassa sahavyataṃ. Te pi tattha honti manomayā pīti-bhakkhā sayaṃ-pabhā antalikkhacarā subhaṭṭhāyino, cīraṃ dīghaṃ addhānaṃ tiṭṭhanti. Tatra, bhikkhave, yo so satto paṭhamaṃ upapanno tassa evaṃ hoti: \"Aham asmi Brahmā Mahā-brahmā abhibhū anabhibhūto aññadatthu-daso vasavattī issaro kattā nimmātā seṭṭho sañjitā vasī pitā bhūta-bhavyānaṃ. Mayā ime sattā nimmitā. Taṃ kissa hetu? Mamaṃ hi pubbe etad ahosi: ‘Aho vata aññe pi sattā itthattaṃ āgaccheyyun ti. Iti mamañ ca mano-paṇidhi, ime ca sattā itthattaṃ āgatā\" ti. Ye pi te sattā pacchā upapannā tesam pi evaṃ hoti: \"Ayaṃ kho bhavaṃ Brahmā Mahābrahmā abhibhū anabhibhūto aññadatthu-daso vasavattī issaro kattā nimmātā seṭṭho sañjitā vasī pitā bhūtabhavyānaṃ. Iminā mayaṃ bhotā Brahmunā nimmitā. Taṃ kissa hetu? Imaṃ mayaṃ hi addasāma idha paṭhamaṃ upapannaṃ, mayaṃ pana amhā pacchā upapannā ti.\"",
+   "translitteration": "Le pali n’a pas d’écriture à lui : chaque pays bouddhiste l’a copié dans la sienne. L’édition de la Pali Text Society l’imprime en lettres latines, donc le champ « texte » est déjà la translittération. Les traits d’union sont ceux de l’édition. Les numéros de paragraphe ont été ôtés.",
+   "edition": {
+    "nom": "Édition du sixième concile, Digha 1, paragraphes 40 à 42",
+    "difference": "aucune qui change le sens : sajitā au lieu de sañjitā (« ordonnateur »), bhabyānaṃ au lieu de bhavyānaṃ"
+   },
+   "variantes": [
+    {
+     "temoin": "Manuscrit birman cité en note par l’édition PTS (sigle Bp)",
+     "lecture": "nimmitā, sajitā au lieu de nimmātā, sañjitā",
+     "effet": "Même idée : « créateur », « celui qui fait naître ou qui ordonne ». Aucun effet.",
+     "sources": [
+      "gretil-dn1"
+     ]
+    },
+    {
+     "temoin": "Digha 11, même recueil, p. 221-222",
+     "lecture": "mêmes titres pour Brahma, puis : « Aham pi kho bhikkhu na jānāmi »",
+     "effet": "Un moine demande à ce même Brahma où cessent les quatre éléments. Brahma répète ses titres, le prend à part et avoue : « Moi non plus, moine, je ne sais pas. » Le recueil critique donc deux fois la même figure.",
+     "sources": [
+      "gretil-dn1"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "vivaṭṭamāne loke",
+     "base": "vivaṭṭati + loka",
+     "analyse": "participe présent + nom, locatif absolu",
+     "sens": "quand le monde se déploie, recommence"
+    },
+    {
+     "forme": "suññaṃ",
+     "base": "suñña",
+     "analyse": "adjectif, neutre singulier",
+     "sens": "vide"
+    },
+    {
+     "forme": "Brahma-vimānaṃ",
+     "base": "brahma + vimāna",
+     "analyse": "nom composé, neutre singulier",
+     "sens": "palais céleste de Brahma"
+    },
+    {
+     "forme": "pātu-bhavati",
+     "base": "pātubhavati",
+     "analyse": "verbe, présent, singulier",
+     "sens": "apparaît"
+    },
+    {
+     "forme": "satto",
+     "base": "satta",
+     "analyse": "nom, singulier",
+     "sens": "un être vivant"
+    },
+    {
+     "forme": "āyukkhayā",
+     "base": "āyu + khaya",
+     "analyse": "nom composé, ablatif",
+     "sens": "par épuisement de sa durée de vie"
+    },
+    {
+     "forme": "puñña-kkhayā",
+     "base": "puñña + khaya",
+     "analyse": "nom composé, ablatif",
+     "sens": "par épuisement de son mérite"
+    },
+    {
+     "forme": "Ābhassarakāyā",
+     "base": "ābhassara + kāya",
+     "analyse": "nom composé, ablatif",
+     "sens": "du groupe des dieux « rayonnants »"
+    },
+    {
+     "forme": "cavitvā",
+     "base": "cavati",
+     "analyse": "absolutif",
+     "sens": "étant tombé, ayant quitté cette vie"
+    },
+    {
+     "forme": "upapajjati",
+     "base": "upapajjati",
+     "analyse": "verbe, présent, singulier",
+     "sens": "renaît"
+    },
+    {
+     "forme": "manomayo",
+     "base": "manomaya",
+     "analyse": "adjectif, masculin singulier",
+     "sens": "fait d’esprit"
+    },
+    {
+     "forme": "pīti-bhakkho",
+     "base": "pīti + bhakkha",
+     "analyse": "adjectif composé",
+     "sens": "nourri de joie"
+    },
+    {
+     "forme": "sayaṃ-pabho",
+     "base": "sayaṃ + pabhā",
+     "analyse": "adjectif composé",
+     "sens": "lumineux par lui-même"
+    },
+    {
+     "forme": "antalikkha-caro",
+     "base": "antalikkha + cara",
+     "analyse": "adjectif composé",
+     "sens": "qui va dans les airs"
+    },
+    {
+     "forme": "subhaṭṭhāyī",
+     "base": "subha + ṭhāyin",
+     "analyse": "adjectif composé",
+     "sens": "qui demeure dans la beauté"
+    },
+    {
+     "forme": "dīghaṃ addhānaṃ",
+     "base": "dīgha + addhan",
+     "analyse": "adjectif + nom, accusatif de durée",
+     "sens": "pendant un temps long"
+    },
+    {
+     "forme": "tiṭṭhati",
+     "base": "tiṭṭhati",
+     "analyse": "verbe, présent, singulier",
+     "sens": "reste"
+    },
+    {
+     "forme": "ekakassa",
+     "base": "ekaka",
+     "analyse": "adjectif, génitif singulier",
+     "sens": "à lui, seul"
+    },
+    {
+     "forme": "dīgha-rattaṃ nibbusitattā",
+     "base": "dīgharattaṃ + nivasati",
+     "analyse": "adverbe + nom abstrait à l’ablatif",
+     "sens": "pour avoir habité là longtemps"
+    },
+    {
+     "forme": "anabhirati",
+     "base": "anabhirati",
+     "analyse": "nom féminin, singulier",
+     "sens": "manque de joie, ennui"
+    },
+    {
+     "forme": "paritassanā",
+     "base": "paritassanā",
+     "analyse": "nom féminin, singulier",
+     "sens": "inquiétude, envie agitée"
+    },
+    {
+     "forme": "aho vata",
+     "base": "aho + vata",
+     "analyse": "exclamation",
+     "sens": "ah ! si seulement"
+    },
+    {
+     "forme": "itthattaṃ",
+     "base": "itthatta",
+     "analyse": "nom neutre, accusatif",
+     "sens": "cet état-ci, cette existence"
+    },
+    {
+     "forme": "āgaccheyyun",
+     "base": "āgacchati",
+     "analyse": "optatif, pluriel",
+     "sens": "puissent-ils venir"
+    },
+    {
+     "forme": "sahavyataṃ",
+     "base": "sahavyatā",
+     "analyse": "nom féminin, accusatif",
+     "sens": "la compagnie"
+    },
+    {
+     "forme": "paṭhamaṃ upapanno",
+     "base": "paṭhama + upapajjati",
+     "analyse": "adverbe + participe passé",
+     "sens": "né le premier"
+    },
+    {
+     "forme": "Aham asmi",
+     "base": "ahaṃ + as",
+     "analyse": "pronom + verbe",
+     "sens": "je suis"
+    },
+    {
+     "forme": "Brahmā Mahā-brahmā",
+     "base": "brahman",
+     "analyse": "nom propre, nominatif",
+     "sens": "Brahma, le Grand Brahma"
+    },
+    {
+     "forme": "abhibhū",
+     "base": "abhibhū",
+     "analyse": "nom",
+     "sens": "vainqueur, maître"
+    },
+    {
+     "forme": "anabhibhūto",
+     "base": "an- + abhibhūta",
+     "analyse": "participe négatif",
+     "sens": "jamais vaincu"
+    },
+    {
+     "forme": "aññadatthu-daso",
+     "base": "aññadatthu + dasa",
+     "analyse": "adjectif composé",
+     "sens": "qui voit absolument tout"
+    },
+    {
+     "forme": "vasavattī",
+     "base": "vasa + vattin",
+     "analyse": "adjectif",
+     "sens": "qui exerce le pouvoir"
+    },
+    {
+     "forme": "issaro",
+     "base": "issara",
+     "analyse": "nom",
+     "sens": "seigneur"
+    },
+    {
+     "forme": "kattā",
+     "base": "kattar",
+     "analyse": "nom d’agent",
+     "sens": "auteur, celui qui fait"
+    },
+    {
+     "forme": "nimmātā",
+     "base": "nimmātar",
+     "analyse": "nom d’agent",
+     "sens": "créateur, constructeur"
+    },
+    {
+     "forme": "seṭṭho",
+     "base": "seṭṭha",
+     "analyse": "adjectif",
+     "sens": "le meilleur, le plus haut"
+    },
+    {
+     "forme": "sañjitā",
+     "base": "sañjitar",
+     "analyse": "nom d’agent",
+     "sens": "celui qui crée ou qui donne à chacun sa place"
+    },
+    {
+     "forme": "vasī",
+     "base": "vasin",
+     "analyse": "nom",
+     "sens": "maître"
+    },
+    {
+     "forme": "pitā",
+     "base": "pitar",
+     "analyse": "nom",
+     "sens": "père"
+    },
+    {
+     "forme": "bhūta-bhavyānaṃ",
+     "base": "bhūta + bhavya",
+     "analyse": "composé, génitif pluriel",
+     "sens": "de ceux qui sont et de ceux qui seront"
+    },
+    {
+     "forme": "mayā … nimmitā",
+     "base": "ahaṃ + nimmita",
+     "analyse": "pronom à l’instrumental + participe passé",
+     "sens": "créés par moi"
+    },
+    {
+     "forme": "taṃ kissa hetu",
+     "base": "ka + hetu",
+     "analyse": "formule",
+     "sens": "pour quelle raison ?"
+    },
+    {
+     "forme": "mano-paṇidhi",
+     "base": "mano + paṇidhi",
+     "analyse": "nom composé",
+     "sens": "souhait de l’esprit"
+    },
+    {
+     "forme": "āgatā",
+     "base": "āgacchati",
+     "analyse": "participe passé, pluriel",
+     "sens": "venus"
+    },
+    {
+     "forme": "pacchā upapannā",
+     "base": "pacchā + upapajjati",
+     "analyse": "adverbe + participe passé",
+     "sens": "nés après"
+    },
+    {
+     "forme": "bhavaṃ, bhotā",
+     "base": "bhavant",
+     "analyse": "nominatif, instrumental",
+     "sens": "le seigneur, par le seigneur (terme de respect)"
+    },
+    {
+     "forme": "addasāma",
+     "base": "passati",
+     "analyse": "aoriste, 1re personne du pluriel",
+     "sens": "nous avons vu"
+    }
+   ],
+   "litterale": "Quand le monde se déploie, un palais de Brahma vide apparaît. Alors un certain être, par épuisement de sa vie ou par épuisement de son mérite, quitte le groupe des Rayonnants et renaît dans le palais de Brahma vide. Là il est fait d’esprit, nourri de joie, lumineux par lui-même, allant dans les airs, demeurant dans la beauté ; il reste un temps très long. À lui, seul là depuis longtemps, viennent un manque de joie et une inquiétude : « Ah ! si d’autres êtres aussi pouvaient venir en cet état ! » Alors d’autres êtres aussi, par épuisement de leur vie ou de leur mérite, quittent le groupe des Rayonnants et renaissent dans le palais de Brahma, en compagnie de cet être. Eux aussi sont là faits d’esprit, nourris de joie, lumineux par eux-mêmes, allant dans les airs, demeurant dans la beauté ; ils restent un temps très long. Alors, moines, à cet être né le premier vient cette pensée : « Je suis Brahma, le Grand Brahma, vainqueur, invaincu, voyant tout, puissant, seigneur, auteur, créateur, le plus haut, ordonnateur, maître, père de ceux qui sont et de ceux qui seront. Ces êtres sont créés par moi. Pour quelle raison ? Avant, en effet, j’ai eu cette pensée : “Ah ! si d’autres êtres aussi pouvaient venir en cet état !” Tel fut le souhait de mon esprit, et ces êtres sont venus en cet état. » Et aux êtres nés après vient aussi cette pensée : « Ce seigneur est Brahma, le Grand Brahma, vainqueur, invaincu, voyant tout, puissant, seigneur, auteur, créateur, le plus haut, ordonnateur, maître, père de ceux qui sont et de ceux qui seront. Nous sommes créés par ce seigneur Brahma. Pour quelle raison ? Parce que nous l’avons vu né ici le premier, et que nous, nous sommes nés après. »",
+   "lisible": "Quand le monde recommence, un palais céleste apparaît, vide. Un être, arrivé au bout de sa vie ou de son mérite dans un ciel plus haut, renaît dans ce palais. Il y vit très longtemps, seul. Il s’ennuie et s’inquiète : « Si seulement d’autres venaient ici ! » D’autres êtres, eux aussi au bout de leur vie ou de leur mérite, renaissent alors à côté de lui. Le premier se dit : « Je suis Brahma, le Grand Brahma, celui que rien ne domine, qui voit tout, le seigneur, l’auteur, le créateur, le père de tous ceux qui sont et qui seront. C’est moi qui ai créé ces êtres. La preuve : j’ai souhaité leur venue, et les voilà. » Et les autres se disent : « C’est lui, Brahma, le créateur. C’est lui qui nous a créés. La preuve : il était là avant nous. »",
+   "choix": [
+    {
+     "mot": "vivaṭṭati / saṃvaṭṭati",
+     "sens_possibles": "« se déploie » / « se replie », ou l’inverse",
+     "retenu": "vivaṭṭati = « se déploie, recommence »",
+     "raison": "Le dictionnaire de la PTS donne aussi le sens inverse pour l’autre verbe. Mais ici le palais apparaît quand le monde vivaṭṭati : c’est donc un début de cycle."
+    },
+    {
+     "mot": "nimmātā, nimmitā",
+     "sens_possibles": "« fabriquer », « créer », « faire apparaître par un pouvoir »",
+     "retenu": "« créateur », « créés »",
+     "raison": "Le texte aligne kattā (« celui qui fait ») et nimmātā. Il n’emploie aucun mot pour « à partir de rien »."
+    },
+    {
+     "mot": "manomayo",
+     "sens_possibles": "« fait d’esprit » ou « né de l’esprit »",
+     "retenu": "« fait d’esprit »",
+     "raison": "Il décrit ici la nature du corps d’êtres célestes. Rien à voir avec l’idée que tout le monde matériel serait dans un esprit."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Bhikkhu Bodhi, « The All-embracing Net of Views », 2010 (Access to Insight)",
+    "constat": "accord",
+    "note": "Il écrit « the Lord, the Maker and Creator, the Supreme Being, the Ordainer, the Almighty ». Même sens. « Almighty » pour vasī est un peu plus fort que « maître »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte clair, variantes sans effet, accord avec la traduction publiée. Pas « élevée », car il vient d’une édition moderne sans manuscrit ancien ouvert.",
+   "entrees": [
+    "O-032",
+    "O-039",
+    "P-020"
+   ],
+   "effet": "O-032 dit que le bouddhisme « se passe de créateur ». Ce texte va plus loin : il raconte comment la croyance en un créateur serait née, par une erreur de raisonnement (« il était là avant nous, donc il nous a faits »). O-039 et P-020 : c’est une explication très ancienne de la foi en un créateur par autre chose que la vérité, qui convient à l’argument sceptique. Deux limites. 1) Le récit vise Brahma, un être né dans un monde déjà là, dont la suite dit seulement qu’il vit « plus longtemps » que les autres ; il ne vise pas un Dieu sans commencement et hors du monde, dont il ne parle pas. 2) Montrer comment une croyance a pu naître ne prouve pas qu’elle est fausse. Le texte n’est pas neutre non plus : il défend une école contre une autre.",
+   "sources": [
+    "gretil-dn1",
+    "cscd",
+    "ped",
+    "baums",
+    "ati-dn1",
+    "S-482",
+    "S-485"
+   ]
+  },
+  {
+   "id": "L-068",
+   "reference": "Anguttara-Nikaya 3.61 (numéro 62 dans l’édition birmane), partie sur le créateur, vol. I p. 173-174",
+   "tradition": "bouddhisme",
+   "langue": "pali",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition de la Pali Text Society, Aṅguttara-Nikāya I, R. Morris, p. 173-174, saisie GRETIL",
+    "type": "edition",
+    "date": "1885 pour l’édition",
+    "methode_date": "Édition : date de publication. Date de composition discutée : avant le milieu du IIIe siècle av. J.-C. pour une partie des historiens, plus tard pour d’autres (S-482). Le plus ancien pali écrit conservé est du Ve siècle (S-485), et il ne porte pas ce passage.",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/4_angu/angut1pu.htm",
+    "lu": "La thèse, puis la réponse, entières dans l’édition. Aucun manuscrit ancien de ce passage n’a été ouvert. L’édition se sert de manuscrits que la page ouverte ne date pas. Aucun parallèle en gandhari de ce discours. Mais un fragment gandhari d’un recueil de même nature contient l’expression « créé par un seigneur » : voir les variantes.",
+    "restitue": "rien. Le signe […] marque la partie sautée ici (la même discussion à propos des actes passés). Le « pe » est dans l’édition : il abrège une liste."
+   },
+   "texte": "Santi bhikkhave eke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino -- yaṃ kiñcāyaṃ purisapuggalo paṭisaṃvedeti sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā sabbaṃ taṃ issaranimmānahetū ti. […] Tyāhaṃ evaṃ vadāmi:-- Tena h' āyasmanto pāṇātipātino bhavissanti issaranimmānahetu . . . pe . . . micchādiṭṭhino bhavissanti issaranimmānahetu. Issaranimmānānaṃ kho pana bhikkhave sārato paccāgacchataṃ na hoti chando vā vāyāmo vā idaṃ vā karaṇīyaṃ idaṃ vā akaraṇīyan ti. Iti karaṇīyākaraṇīye kho pana saccato thetato anupalabbhiyamāne muṭṭhasatīnaṃ anārakkhānaṃ viharataṃ na hoti paccattaṃ sahadhammiko samaṇavādo.",
+   "translitteration": "Le pali n’a pas d’écriture à lui : chaque pays bouddhiste l’a copié dans la sienne. L’édition de la Pali Text Society l’imprime en lettres latines, donc le champ « texte » est déjà la translittération. ",
+   "edition": {
+    "nom": "Édition du sixième concile, Anguttara 3.62",
+    "difference": "Une seule utile : « Issaranimmānaṃ kho pana… » (« à la création par un seigneur ») là où la PTS imprime « Issaranimmānānaṃ », un pluriel qui se construit mal, sans doute une faute. Le sens ne change pas. L’édition birmane écrit aussi la liste en entier."
+   },
+   "variantes": [
+    {
+     "temoin": "Fragment gandhari Hirayama 18 (feuille de palmier que le catalogue Gandhari.org range dans l’Ekottarikagama, CKM 99, autrefois CKM 67 ; 200 à 300 de notre ère), verso, ligne 3",
+     "lecture": "/// ? n. n evi iśvaranirmito ◦ dharma praticaü///[paṃna …]",
+     "effet": "« … et pas créé par un seigneur ; les choses [sont] nées sous conditions … » Ce n’est PAS une copie d’Anguttara 3.61 : c’est un vers, très abîmé, dont le contexte est perdu et dont je n’ai pas pu lire l’édition complète (2016). Il montre seulement que la formule « pas créé par un seigneur » était bien écrite par des bouddhistes du Gandhara vers le IIIe siècle.",
+     "sources": [
+      "gandhari-ea",
+      "gandhari-dico"
+     ]
+    },
+    {
+     "temoin": "Ancien commentaire pali de l’Anguttara (édition du sixième concile)",
+     "lecture": "issaranimmānakāraṇā, issarena nimmitattā",
+     "effet": "Il explique : « à cause de la création par un seigneur, c’est-à-dire parce qu’on a été créé par un seigneur ». Cela confirme que « seigneur » est l’auteur de la création.",
+     "sources": [
+      "vri-att"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "santi",
+     "base": "atthi (racine as)",
+     "analyse": "verbe, présent, pluriel",
+     "sens": "il y a"
+    },
+    {
+     "forme": "eke",
+     "base": "eka",
+     "analyse": "pronom, pluriel",
+     "sens": "certains"
+    },
+    {
+     "forme": "samaṇabrāhmaṇā",
+     "base": "samaṇa + brāhmaṇa",
+     "analyse": "nom composé, pluriel",
+     "sens": "ascètes et brahmanes"
+    },
+    {
+     "forme": "evaṃvādino",
+     "base": "evaṃ + vādin",
+     "analyse": "adjectif composé, pluriel",
+     "sens": "qui disent ainsi"
+    },
+    {
+     "forme": "evaṃdiṭṭhino",
+     "base": "evaṃ + diṭṭhin",
+     "analyse": "adjectif composé, pluriel",
+     "sens": "qui ont cette opinion"
+    },
+    {
+     "forme": "yaṃ kiñci",
+     "base": "ya + ka",
+     "analyse": "pronom, neutre",
+     "sens": "tout ce que"
+    },
+    {
+     "forme": "purisapuggalo",
+     "base": "purisa + puggala",
+     "analyse": "nom composé, singulier",
+     "sens": "une personne humaine"
+    },
+    {
+     "forme": "paṭisaṃvedeti",
+     "base": "paṭisaṃvedeti",
+     "analyse": "verbe, présent, singulier",
+     "sens": "ressent, éprouve"
+    },
+    {
+     "forme": "sukhaṃ, dukkhaṃ",
+     "base": "sukha, dukkha",
+     "analyse": "neutre singulier",
+     "sens": "agréable, douloureux"
+    },
+    {
+     "forme": "adukkhamasukhaṃ",
+     "base": "a-dukkha + a-sukha",
+     "analyse": "composé, neutre",
+     "sens": "ni douloureux ni agréable"
+    },
+    {
+     "forme": "sabbaṃ taṃ",
+     "base": "sabba + ta",
+     "analyse": "pronom, neutre",
+     "sens": "tout cela"
+    },
+    {
+     "forme": "issaranimmānahetū",
+     "base": "issara + nimmāna + hetu",
+     "analyse": "nom composé en fonction d’adverbe",
+     "sens": "à cause de la création par un seigneur"
+    },
+    {
+     "forme": "āyasmanto",
+     "base": "āyasmant",
+     "analyse": "nom, vocatif pluriel",
+     "sens": "messieurs, vénérables"
+    },
+    {
+     "forme": "pāṇātipātino",
+     "base": "pāṇa + atipātin",
+     "analyse": "nom, pluriel",
+     "sens": "ceux qui tuent des êtres vivants"
+    },
+    {
+     "forme": "bhavissanti",
+     "base": "bhavati",
+     "analyse": "futur, 3e personne du pluriel",
+     "sens": "seront (conséquence logique)"
+    },
+    {
+     "forme": "micchādiṭṭhino",
+     "base": "micchā + diṭṭhin",
+     "analyse": "nom, pluriel",
+     "sens": "ceux qui ont des idées fausses"
+    },
+    {
+     "forme": "sārato",
+     "base": "sāra",
+     "analyse": "nom, ablatif en -to",
+     "sens": "comme l’essentiel, comme le cœur"
+    },
+    {
+     "forme": "paccāgacchataṃ",
+     "base": "paccāgacchati",
+     "analyse": "participe présent, génitif pluriel",
+     "sens": "pour ceux qui reviennent à, s’appuient sur"
+    },
+    {
+     "forme": "chando",
+     "base": "chanda",
+     "analyse": "nom, singulier",
+     "sens": "envie, volonté"
+    },
+    {
+     "forme": "vāyāmo",
+     "base": "vāyāma",
+     "analyse": "nom, singulier",
+     "sens": "effort"
+    },
+    {
+     "forme": "karaṇīyaṃ",
+     "base": "karaṇīya",
+     "analyse": "adjectif verbal, neutre",
+     "sens": "à faire, ce qu’on doit faire"
+    },
+    {
+     "forme": "akaraṇīyan",
+     "base": "a- + karaṇīya",
+     "analyse": "adjectif verbal négatif",
+     "sens": "à ne pas faire"
+    },
+    {
+     "forme": "saccato thetato",
+     "base": "sacca, theta",
+     "analyse": "deux adverbes en -to",
+     "sens": "pour de vrai et de façon sûre"
+    },
+    {
+     "forme": "anupalabbhiyamāne",
+     "base": "an- + upalabbhati",
+     "analyse": "participe passif, locatif",
+     "sens": "quand on ne le trouve pas"
+    },
+    {
+     "forme": "muṭṭhasatīnaṃ",
+     "base": "muṭṭha + sati",
+     "analyse": "composé, génitif pluriel",
+     "sens": "à l’attention perdue"
+    },
+    {
+     "forme": "anārakkhānaṃ",
+     "base": "an- + ārakkha",
+     "analyse": "adjectif, génitif pluriel",
+     "sens": "sans protection, sans garde"
+    },
+    {
+     "forme": "viharataṃ",
+     "base": "viharati",
+     "analyse": "participe présent, génitif pluriel",
+     "sens": "pour ceux qui vivent"
+    },
+    {
+     "forme": "paccattaṃ",
+     "base": "paccatta",
+     "analyse": "adverbe",
+     "sens": "pour soi-même"
+    },
+    {
+     "forme": "sahadhammiko",
+     "base": "saha + dhamma",
+     "analyse": "adjectif",
+     "sens": "justifié, conforme à la règle"
+    },
+    {
+     "forme": "samaṇavādo",
+     "base": "samaṇa + vāda",
+     "analyse": "nom composé",
+     "sens": "le fait de se dire ascète"
+    }
+   ],
+   "litterale": "Il y a, moines, certains ascètes et brahmanes qui disent ainsi, qui pensent ainsi : « Tout ce que cette personne humaine ressent, agréable, douloureux ou ni douloureux ni agréable, tout cela est à cause de la création par un seigneur. » […] Je leur dis ainsi : « Alors, messieurs, on sera tueur d’êtres vivants à cause de la création par un seigneur … et on aura des idées fausses à cause de la création par un seigneur. » Or, moines, pour ceux qui reviennent à la création par un seigneur comme à l’essentiel, il n’y a ni volonté ni effort, ni « ceci est à faire » ni « ceci n’est pas à faire ». Et quand ce qui est à faire et à ne pas faire ne se trouve pas pour de vrai et de façon sûre, ceux qui vivent l’attention perdue, sans garde, ne peuvent pas, pour eux-mêmes, se dire ascètes à bon droit.",
+   "lisible": "Certains ascètes et brahmanes disent : « Tout ce qu’une personne ressent, agréable, douloureux ou neutre, vient de ce qu’un seigneur l’a créé. » […] Je leur réponds : « Alors, si quelqu’un tue, c’est à cause de cette création ; s’il a des idées fausses, c’est aussi à cause d’elle. » Quand on met tout sur le compte d’un seigneur qui a créé, il ne reste ni volonté ni effort, ni « je dois faire ceci », ni « je ne dois pas faire cela ». Et celui pour qui il n’y a plus vraiment de choses à faire et à ne pas faire vit sans attention et sans garde : il ne peut plus se dire ascète à bon droit.",
+   "choix": [
+    {
+     "mot": "issara",
+     "sens_possibles": "« seigneur, chef, maître » (sens courant) ou « dieu créateur »",
+     "retenu": "« un seigneur »",
+     "raison": "Avec le mot « création », il s’agit bien d’un créateur, et le dictionnaire classe ce passage là. Je garde « seigneur » parce que le texte ne nomme ni Brahma ni un dieu unique."
+    },
+    {
+     "mot": "issara-nimmāna-hetu",
+     "sens_possibles": "« à cause de la création par un seigneur » ou « à cause de ce qu’un seigneur a créé »",
+     "retenu": "le premier",
+     "raison": "Le composé permet les deux, et l’ancien commentaire explique : « parce qu’on a été créé par un seigneur ». Dans les deux cas, le seigneur est la cause de tout ce que l’on ressent."
+    },
+    {
+     "mot": "hetu",
+     "sens_possibles": "« cause » ou « raison, but »",
+     "retenu": "« à cause de »",
+     "raison": "La troisième thèse du même passage est « sans cause ni condition » : on parle bien de causes."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Thanissaro Bhikkhu, Tittha Sutta (Anguttara 3.61), Access to Insight",
+    "constat": "nuance",
+    "note": "Il écrit « caused by a supreme being’s act of creation ». Même raisonnement. « Supreme being » en dit plus que le mot issara, « seigneur »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Raisonnement et mots clairs, confirmés par l’ancien commentaire. Mais le texte vient d’une édition moderne, avec une faute probable, et sans manuscrit ancien ouvert.",
+   "entrees": [
+    "O-032",
+    "O-055",
+    "P-011"
+   ],
+   "effet": "O-032 : ce texte montre que le canon pali ne se contente pas d’ignorer l’idée d’un créateur, il la discute. O-055 est l’argument le plus proche : ici la liberté n’est pas menacée par ce que Dieu sait, mais par le fait qu’il causerait tout. P-011 : le texte dit l’inverse de l’argument moral. Selon lui, si un seigneur cause tout, il n’y a plus de devoir ; un croyant répondra que Dieu crée des êtres libres et ne cause pas leurs choix. Limite importante : la cible est « TOUT ce qu’on ressent vient de la création ». Le passage ne prouve pas qu’aucun créateur n’existe, et il rejette de la même façon deux autres thèses, « tout vient des actes passés » et « tout est sans cause ».",
+   "sources": [
+    "gretil-an1",
+    "cscd",
+    "vri-att",
+    "gandhari-ea",
+    "gandhari-dico",
+    "ped",
+    "ati-an3",
+    "S-482",
+    "S-485"
+   ]
+  },
+  {
+   "id": "L-069",
+   "reference": "Samyutta-Nikaya 22.59 (discours sur le non-soi), début",
+   "tradition": "bouddhisme",
+   "langue": "gandhari (témoin principal), pali (texte de référence)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Collection Robert Senior, rouleau 22, deuxième texte (catalogue Gandhari.org CKM 254), lignes 8 à 14, écorce de bouleau, écriture kharosthi",
+    "type": "manuscrit",
+    "date": "vers 140 de notre ère",
+    "methode_date": "Une inscription sur le pot où étaient les rouleaux porte « année 12 » ; les éditeurs la rapprochent d’une étude au carbone 14 et proposent environ 140. Le carbone 14 date l’écorce, pas l’encre.",
+    "acces": "https://gandhari-texts.sydney.edu.au/s/gbt/item/25",
+    "lu": "Environ 65 % des lettres du passage. Sont lus : « ainsi ai-je entendu, un temps », « il s’adresse aux cinq moines », « moines, non-soi » (la lettre t manque), « cette forme ne conduirait pas au mal, à la souffrance », « la forme conduit au mal, à la souffrance, et on n’obtient pas », « de même la sensation, la perception, les constructions ». J’ai ouvert la photo : le bord gauche du rouleau est perdu, comme la transcription le dit.",
+    "restitue": "Environ 35 % des lettres, entre crochets : toutes les fins de ligne, dont « si la forme était soi ». Les éditeurs les complètent grâce au paragraphe suivant du même rouleau (sur la conscience, lignes 14 à 18), qui répète la même phrase et est mieux conservé, et grâce au pali."
+   },
+   "texte": "eva me śuḏe eka sa[ma]e bhayava [Baraṇas̱ia viharaḏi Hiṣ̱ivaḏaṇa rmiaḏava tatra ho bhayava] pacea bhikhu amatreḏi [ruo] bhikṣava aṇa[t]va [ruo iḏa bhikṣava atva bhaviśe] ṇa iḏa ruo avasae duhae sabatiye labh[es̱a ya ruo eva va] ruo bhodi eva ruo ma hahuṣ̱i yaspaḏ ayi ru[o aṇatva taspi] ruo avasae duhae sabataḏi ṇo ya labhadi [ruo eva va ruo] bhodi eva ruo ma ahuṣ̱i ithu ami veḏaṇa saña sakhara viñaṇa bhikṣava aṇatva",
+   "translitteration": "Le site donne le texte en lettres latines. Mot à mot en sanskrit, d’après la transposition des éditeurs (lignes 9 à 11) : rūpam bhikṣavaḥ anātmā … na idam rūpam ābādhāya duḥkhāya saṃvarteta, labhyeta ca rūpe evam eva rūpam bhavati, evam rūpam mā bhūt. Quelques signes lus mais abîmés sont signalés sur Gandhari.org et ne sont pas distingués ici.",
+   "edition": {
+    "nom": "Samyutta-Nikaya 22.59, édition L. Feer (Pali Text Society, vol. III, 1890), p. 66",
+    "difference": "Même raisonnement, même ordre. Trois petites différences : le gandhari ajoute « à la souffrance » (duhae) après « au mal » ; il dit « que la forme soit ainsi », là où le pali dit « que MA forme soit ainsi » (me) ; il abrège les trois groupes suivants en une ligne (« de même… »), là où le pali les développe."
+   },
+   "variantes": [
+    {
+     "temoin": "Pali, édition PTS",
+     "lecture": "Rūpam bhikkhave anattā || rūpañ ca bhikkhave attā abhavissa nayidaṃ rūpaṃ ābādhāya saṃvatteyya labbhetha ca rūpe Evaṃ me rūpaṃ hotu evaṃ me rūpaṃ mā aho sīti || Yasmā ca kho bhikkhave rūpam anattā tasmā rūpam ābādhāya saṃvattati || na ca labbhati rūpe Evam me rūpaṃ hotu evaṃ me rūpaṃ mā ahosīti",
+     "effet": "« La forme, moines, est non-soi. Si la forme était soi, elle ne conduirait pas au mal, et on obtiendrait pour la forme : “que ma forme soit ainsi, que ma forme ne soit pas ainsi.” » Le mot « ma » rend l’argument plus personnel : c’est le pouvoir de commander à son corps qui est nié.",
+     "sources": [
+      "gretil-sn3"
+     ]
+    },
+    {
+     "temoin": "Pali, édition du sixième concile",
+     "lecture": "Rūpañca hidaṃ, bhikkhave, attā abhavissa",
+     "effet": "Aucun effet.",
+     "sources": [
+      "cscd"
+     ]
+    },
+    {
+     "temoin": "Commentaire en gandhari de la British Library (rouleau 9, 1 à 100 de notre ère), ligne 114",
+     "lecture": "… · aṇica · dukha · aṇatva · …",
+     "effet": "« … impermanent, souffrance, non-soi … » Ce n’est pas ce discours, mais la même suite de trois mots, écrite un siècle plus tôt environ. Le mot « non-soi » est donc attesté par écrit dès le Ier siècle.",
+     "sources": [
+      "gandhari-nirdesa"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "eva me śuḏe",
+     "base": "eva, ma-, śruta",
+     "analyse": "adverbe + pronom à l’instrumental + participe",
+     "sens": "ainsi par moi entendu"
+    },
+    {
+     "forme": "eka samae",
+     "base": "eka + samaya",
+     "analyse": "complément de temps",
+     "sens": "un temps, une fois"
+    },
+    {
+     "forme": "bhayava",
+     "base": "bhagavant",
+     "analyse": "nom, singulier",
+     "sens": "le Bienheureux"
+    },
+    {
+     "forme": "Baraṇas̱ia viharaḏi",
+     "base": "Baraṇasi + viharati",
+     "analyse": "locatif + verbe au présent (restitué)",
+     "sens": "demeure à Bénarès"
+    },
+    {
+     "forme": "rmiaḏava",
+     "base": "mṛgadāva",
+     "analyse": "nom, locatif (restitué)",
+     "sens": "au parc des gazelles"
+    },
+    {
+     "forme": "pacea",
+     "base": "paṃcaka",
+     "analyse": "adjectif, pluriel",
+     "sens": "le groupe des cinq"
+    },
+    {
+     "forme": "bhikhu",
+     "base": "bhikṣu",
+     "analyse": "nom, pluriel",
+     "sens": "moines"
+    },
+    {
+     "forme": "amatreḏi",
+     "base": "amaṃtredi (pali āmanteti)",
+     "analyse": "verbe, présent, singulier",
+     "sens": "s’adresse à"
+    },
+    {
+     "forme": "ruo",
+     "base": "ruva (pali rūpa)",
+     "analyse": "nom, singulier",
+     "sens": "la forme, le corps"
+    },
+    {
+     "forme": "bhikṣava",
+     "base": "bhikṣu",
+     "analyse": "nom, vocatif pluriel",
+     "sens": "moines !"
+    },
+    {
+     "forme": "aṇatva",
+     "base": "anatva (sanskrit anātman, pali anattā)",
+     "analyse": "nom, singulier, attribut",
+     "sens": "non-soi, « pas un soi »"
+    },
+    {
+     "forme": "iḏa",
+     "base": "pronom (pali idaṃ)",
+     "analyse": "neutre singulier",
+     "sens": "ceci, cette"
+    },
+    {
+     "forme": "atva",
+     "base": "atva (sanskrit ātman, pali attā)",
+     "analyse": "nom, singulier, attribut (restitué ici, lu à la ligne 15)",
+     "sens": "soi"
+    },
+    {
+     "forme": "bhaviśe",
+     "base": "bhodi (pali abhavissa)",
+     "analyse": "verbe « être », forme d’hypothèse (restitué ici, lu à la ligne 15)",
+     "sens": "était, serait"
+    },
+    {
+     "forme": "ṇa",
+     "base": "na",
+     "analyse": "négation",
+     "sens": "ne … pas"
+    },
+    {
+     "forme": "avasae",
+     "base": "abasa (pali ābādha)",
+     "analyse": "nom, datif",
+     "sens": "au mal, à la maladie"
+    },
+    {
+     "forme": "duhae",
+     "base": "dukha (pali dukkha)",
+     "analyse": "nom, datif",
+     "sens": "à la souffrance"
+    },
+    {
+     "forme": "sabatiye",
+     "base": "saṃvatadi (pali saṃvatteyya)",
+     "analyse": "verbe, optatif, singulier",
+     "sens": "conduirait"
+    },
+    {
+     "forme": "labhes̱a",
+     "base": "labhadi (pali labbhetha)",
+     "analyse": "verbe passif, optatif (seul le début est lu)",
+     "sens": "serait obtenu, serait possible"
+    },
+    {
+     "forme": "eva va",
+     "base": "eva",
+     "analyse": "adverbe",
+     "sens": "ainsi"
+    },
+    {
+     "forme": "bhodi",
+     "base": "bhodi",
+     "analyse": "verbe, présent, 3e personne du singulier",
+     "sens": "est, devient"
+    },
+    {
+     "forme": "ma hahuṣ̱i, ma ahuṣ̱i",
+     "base": "ma + bhodi",
+     "analyse": "négation de l’ordre + passé",
+     "sens": "qu’elle ne soit pas"
+    },
+    {
+     "forme": "yaspaḏ ayi",
+     "base": "yaspa + ayi",
+     "analyse": "conjonction + pronom",
+     "sens": "puisque cette"
+    },
+    {
+     "forme": "taspi",
+     "base": "taspi",
+     "analyse": "adverbe (restitué)",
+     "sens": "pour cela"
+    },
+    {
+     "forme": "sabataḏi",
+     "base": "saṃvatadi (pali saṃvattati)",
+     "analyse": "verbe, présent, singulier",
+     "sens": "conduit"
+    },
+    {
+     "forme": "ṇo ya labhadi",
+     "base": "labhadi (pali labbhati)",
+     "analyse": "négation + verbe",
+     "sens": "et on n’obtient pas"
+    },
+    {
+     "forme": "ithu ami",
+     "base": "iṃthu",
+     "analyse": "adverbe",
+     "sens": "de même, de cette façon"
+    },
+    {
+     "forme": "veḏaṇa",
+     "base": "vedana (pali vedanā)",
+     "analyse": "nom, singulier",
+     "sens": "la sensation"
+    },
+    {
+     "forme": "saña",
+     "base": "saṃña (pali saññā)",
+     "analyse": "nom, singulier",
+     "sens": "la perception"
+    },
+    {
+     "forme": "sakhara",
+     "base": "saṃkhara (pali saṅkhārā)",
+     "analyse": "nom, pluriel",
+     "sens": "les constructions, les élans de la volonté"
+    },
+    {
+     "forme": "viñaṇa",
+     "base": "viñana (pali viññāṇa)",
+     "analyse": "nom, singulier",
+     "sens": "la conscience"
+    }
+   ],
+   "litterale": "Ainsi l’ai-je entendu. Une fois, le Bienheureux [demeure à Bénarès, à Hiṣivaḏaṇa, au parc des gazelles. Là, le Bienheureux] s’adresse aux cinq moines : « [La forme], moines, [est] non-soi. [Si cette forme, moines, était soi,] cette forme ne conduirait pas au mal, à la souffrance, et on obt[iendrait pour la forme : ainsi] soit la forme, ainsi la forme ne soit pas. Puisque cette fo[rme est non-soi, pour cela] la forme conduit au mal, à la souffrance, et on n’obtient pas [pour la forme : ainsi] soit [la forme], ainsi la forme ne soit pas. De même la sensation, la perception, les constructions. La conscience, moines, [est] non-soi. »",
+   "lisible": "Voici ce que j’ai entendu. Un jour, [à Bénarès, au parc des gazelles,] le Bienheureux dit aux cinq moines : « Le corps, moines, n’est pas un soi. [S’il était un soi,] il ne mènerait pas à la maladie et à la souffrance, et l’on pourrait lui commander : “sois comme ceci, ne sois pas comme cela”. Mais comme le corps n’est [pas un soi], il mène à la maladie et à la souffrance, et l’on ne peut pas lui commander. Il en va de même de la sensation, de la perception et des constructions de l’esprit. La conscience non plus, moines, n’est pas un soi. » (Les mots entre crochets sont restitués.)",
+   "choix": [
+    {
+     "mot": "aṇatva (pali anattā)",
+     "sens_possibles": "1. « pas un soi, non-soi » (nom) ; 2. « sans soi » (adjectif) ; 3. « il n’y a pas de soi du tout »",
+     "retenu": "« non-soi », « n’est pas un soi »",
+     "raison": "Le mot garde la même forme quel que soit le genre de ce qui précède : il se comporte comme un nom. Le dictionnaire de gandhari dit « not a self ». Le sens 3 est une conclusion qu’on tire du texte, ce n’est pas ce que dit la phrase."
+    },
+    {
+     "mot": "ruo (rūpa)",
+     "sens_possibles": "« forme », « matière », « corps »",
+     "retenu": "« forme » dans la version littérale, « corps » dans la lisible",
+     "raison": "On lui demande de ne pas être malade : il s’agit d’abord du corps."
+    },
+    {
+     "mot": "avasae (ābādha)",
+     "sens_possibles": "« oppression » ou « maladie »",
+     "retenu": "« mal », « maladie »",
+     "raison": "Le gandhari ajoute « souffrance », ce qui va dans ce sens."
+    }
+   ],
+   "comparaison": {
+    "traduction": "M. Allon, S. Majcher et I. McCrabb, édition du rouleau 22, 2020 (traduction du même manuscrit)",
+    "constat": "accord",
+    "note": "Ils écrivent « this form would not lead to affliction and suffering ». Même construction et même sens ; ils traduisent aussi « not-self »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Traduction sûre, mais un peu plus d’un tiers des lettres est restitué, dont la condition « si la forme était soi ». La restitution est solide, car la même phrase est lue plus bas dans le rouleau et dans le pali.",
+   "entrees": [
+    "O-090",
+    "P-018"
+   ],
+   "effet": "O-090 : ce texte refuse aussi qu’on prenne le corps, les sensations ou la conscience pour un soi durable. Mais sa raison n’est pas le cerveau : c’est qu’on ne leur commande pas et qu’ils font souffrir. On ne peut donc pas le présenter comme une annonce des neurosciences. Il ne dit pas non plus « l’âme n’existe pas » : il dit de cinq choses précises qu’elles ne sont pas un soi. P-018 : il confirme que l’expérience de « l’absence de tout moi », citée contre l’argument, est bien une tradition ancienne, écrite dès le Ier ou le IIe siècle. Son âge ne dit rien de sa vérité.",
+   "sources": [
+    "sydney-rs22",
+    "gandhari-rs22",
+    "gandhari-dico",
+    "gretil-sn3",
+    "cscd",
+    "ped",
+    "sydney-senior",
+    "baums"
+   ]
+  },
+  {
+   "id": "L-070",
+   "reference": "Samyutta-Nikaya 12.15 (à Kaccayana), paragraphes 4 à 8, vol. II p. 17",
+   "tradition": "bouddhisme",
+   "langue": "pali",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition de la Pali Text Society, Saṃyutta-Nikāya II, L. Feer, p. 17, saisie GRETIL",
+    "type": "edition",
+    "date": "1888 pour l’édition",
+    "methode_date": "Édition : date de publication. Date de composition discutée : avant le milieu du IIIe siècle av. J.-C. pour une partie des historiens, plus tard pour d’autres (S-482). Le plus ancien pali écrit conservé est du Ve siècle (S-485) ; il porte la formule de la fin (voir L-074), pas le reste.",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyu2pu.htm",
+    "lu": "Le passage entier dans l’édition. Aucun manuscrit ancien de ce passage n’a été ouvert. L’édition se sert de manuscrits que la page ouverte ne date pas. Aucun parallèle en gandhari trouvé dans le corpus de Gandhari.org ni dans l’inventaire de S. Baums. Un parallèle sanskrit existe.",
+    "restitue": "rien ; « pe » est dans l’édition et abrège la formule des douze conditions"
+   },
+   "texte": "Dvayanissito khvāyaṃ Kaccāyana loko yebhuyyena atthitañ ceva natthitañ ca || Lokasamudayaṃ kho Kaccāyana yathābhūtaṃ sammappaññāya passato yā loke natthitā sā na hoti || lokanirodhaṃ kho Kaccāyana yathābhūtaṃ sammappaññāya passato yā loke atthitā sā na hoti || Upāyupādānābhinivesavinibandho khvāyaṃ Kaccāyana loko yebhuyyena || tañcāyaṃ upāyupādānām cetaso adhiṭṭhānam abhinivesānusayaṃ na upeti na upādiyati nādhiṭṭhāti attā na me ti || Dukkham eva uppajjamānam uppajjati dukkhaṃ nirujjhamānaṃ nirujjhatīti na kaṅkhati na vicikicchati aparapaccayā ñāṇam evassa ettha hoti || Ettavatā kho Kaccāna sammādiṭṭhi hoti || Sabbam atthīti kho Kaccāyana ayam eko anto || Sabbaṃ natthīti ayam dutiyo anto || Ete te Kaccāyana ubho ante anupagamma majjhena Tathāgato dhammam deseti || Avijjāpaccayā saṅkhārā || saṅkhārapaccayā viññāṇam || pe || Evam etassa kevalassa dukkhakkhandhassa samudayo hoti || Avijjāya tveva asesavirāganirodhā saṅkhāranirodho || saṅkhāranirodhā viññāṇanirodho || pe|| Evam etassa kevalassa dukkhakkhandhassa nirodho hotīti",
+   "translitteration": "Le pali n’a pas d’écriture à lui : chaque pays bouddhiste l’a copié dans la sienne. L’édition de la Pali Text Society l’imprime en lettres latines, donc le champ « texte » est déjà la translittération. Les doubles barres sont la ponctuation de l’édition ; les numéros de paragraphe ont été ôtés.",
+   "edition": {
+    "nom": "Édition du sixième concile, Samyutta 12.15",
+    "difference": "Une différence à noter : « attā me ti » (« mon soi ») au lieu de « attā na me ti » (« ce n’est pas mon soi »). Voir les variantes. Le reste est identique, au nom près (Kaccāna, Kaccāyana)."
+   },
+   "variantes": [
+    {
+     "temoin": "Sanskrit, Nidanasamyukta de Tourfan, sutra 19 (édition C. Tripathi, 1962)",
+     "lecture": "dvayaṃ niśrito ’yaṃ kātyāyana loko yad bhūyasāstitāñ ca niśrito nāstitāñ ca … ātmā meti … ity etāv ubhāv antāv anupagamya madhyamayā pratipadā tathāgato dharmaṃ deśayati",
+     "effet": "Même enseignement dans une autre école : le monde s’appuie sur « existence » et « non-existence », et l’enseignement évite les deux bords. Il lit « mon soi », comme l’édition birmane. Il ne contient pas les phrases « tout existe », « tout n’existe pas ».",
+     "sources": [
+      "gretil-nidsa"
+     ]
+    },
+    {
+     "temoin": "Pali du sixième concile",
+     "lecture": "nādhiṭṭhāti – ‘attā me’ti",
+     "effet": "« Il ne se fixe pas sur “mon soi”. » Avec le texte de la PTS, on comprend : « il ne s’y fixe pas, [voyant que] ce n’est pas mon soi ». Dans les deux cas, l’idée d’un moi est écartée.",
+     "sources": [
+      "cscd",
+      "gretil-sn2"
+     ]
+    },
+    {
+     "temoin": "Sanskrit : Nagarjuna, Mulamadhyamakakarika 15,7 (philosophe plus tardif)",
+     "lecture": "kātyāyanāvavāde cāstīti nāstīti cobhayam",
+     "effet": "Ce philosophe cite nommément cet enseignement à Katyayana : il le connaissait donc comme un texte faisant autorité. C’est une citation, pas un manuscrit.",
+     "sources": [
+      "gretil-mmk"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "dvayanissito",
+     "base": "dvaya + nissita",
+     "analyse": "adjectif composé, singulier",
+     "sens": "appuyé sur une paire, sur deux choses"
+    },
+    {
+     "forme": "loko",
+     "base": "loka",
+     "analyse": "nom, singulier",
+     "sens": "le monde, les gens"
+    },
+    {
+     "forme": "yebhuyyena",
+     "base": "yebhuyyena",
+     "analyse": "adverbe",
+     "sens": "pour la plus grande part"
+    },
+    {
+     "forme": "atthitañ",
+     "base": "atthitā",
+     "analyse": "nom abstrait féminin, accusatif",
+     "sens": "le fait d’exister, « il y a »"
+    },
+    {
+     "forme": "natthitañ",
+     "base": "natthitā",
+     "analyse": "nom abstrait féminin, accusatif",
+     "sens": "le fait de ne pas exister, « il n’y a pas »"
+    },
+    {
+     "forme": "lokasamudayaṃ",
+     "base": "loka + samudaya",
+     "analyse": "nom composé, accusatif",
+     "sens": "l’apparition du monde"
+    },
+    {
+     "forme": "yathābhūtaṃ",
+     "base": "yathā + bhūta",
+     "analyse": "adverbe",
+     "sens": "comme c’est réellement"
+    },
+    {
+     "forme": "sammappaññāya",
+     "base": "sammā + paññā",
+     "analyse": "nom composé, instrumental",
+     "sens": "avec une juste sagesse"
+    },
+    {
+     "forme": "passato",
+     "base": "passati",
+     "analyse": "participe présent, génitif singulier",
+     "sens": "pour celui qui voit"
+    },
+    {
+     "forme": "sā na hoti",
+     "base": "ta + hoti",
+     "analyse": "pronom + négation + verbe",
+     "sens": "cela n’est pas"
+    },
+    {
+     "forme": "lokanirodhaṃ",
+     "base": "loka + nirodha",
+     "analyse": "nom composé, accusatif",
+     "sens": "la cessation du monde"
+    },
+    {
+     "forme": "upāyupādānābhinivesavinibandho",
+     "base": "upāya + upādāna + abhinivesa + vinibandha",
+     "analyse": "composé, singulier",
+     "sens": "enchaîné par l’approche, la prise et l’attachement"
+    },
+    {
+     "forme": "cetaso adhiṭṭhānam",
+     "base": "ceto + adhiṭṭhāna",
+     "analyse": "génitif + nom",
+     "sens": "point d’appui de la pensée"
+    },
+    {
+     "forme": "abhinivesānusayaṃ",
+     "base": "abhinivesa + anusaya",
+     "analyse": "nom composé, accusatif",
+     "sens": "tendance cachée à s’attacher"
+    },
+    {
+     "forme": "na upeti, na upādiyati, nādhiṭṭhāti",
+     "base": "upeti, upādiyati, adhiṭṭhāti",
+     "analyse": "trois verbes au présent, niés",
+     "sens": "il n’y va pas, ne le prend pas, ne s’y fixe pas"
+    },
+    {
+     "forme": "attā na me",
+     "base": "attan + ahaṃ",
+     "analyse": "nom + négation + pronom",
+     "sens": "ce n’est pas mon soi"
+    },
+    {
+     "forme": "dukkham",
+     "base": "dukkha",
+     "analyse": "nom neutre, singulier",
+     "sens": "la souffrance, l’insatisfaction"
+    },
+    {
+     "forme": "uppajjamānam uppajjati",
+     "base": "uppajjati",
+     "analyse": "participe + verbe",
+     "sens": "naît en naissant"
+    },
+    {
+     "forme": "nirujjhamānaṃ nirujjhatī",
+     "base": "nirujjhati",
+     "analyse": "participe + verbe",
+     "sens": "cesse en cessant"
+    },
+    {
+     "forme": "na kaṅkhati na vicikicchati",
+     "base": "kaṅkhati, vicikicchati",
+     "analyse": "verbes niés",
+     "sens": "il ne doute pas, il n’hésite pas"
+    },
+    {
+     "forme": "aparapaccayā",
+     "base": "a- + para + paccaya",
+     "analyse": "adverbe",
+     "sens": "sans dépendre d’un autre"
+    },
+    {
+     "forme": "ñāṇam",
+     "base": "ñāṇa",
+     "analyse": "nom neutre",
+     "sens": "savoir"
+    },
+    {
+     "forme": "sammādiṭṭhi",
+     "base": "sammā + diṭṭhi",
+     "analyse": "nom composé",
+     "sens": "vue juste"
+    },
+    {
+     "forme": "sabbam atthī",
+     "base": "sabba + atthi",
+     "analyse": "phrase",
+     "sens": "tout existe"
+    },
+    {
+     "forme": "sabbaṃ natthī",
+     "base": "sabba + natthi",
+     "analyse": "phrase",
+     "sens": "tout n’existe pas, rien n’existe"
+    },
+    {
+     "forme": "anto",
+     "base": "anta",
+     "analyse": "nom, singulier",
+     "sens": "bord, extrême"
+    },
+    {
+     "forme": "anupagamma",
+     "base": "an- + upagacchati",
+     "analyse": "absolutif nié",
+     "sens": "sans aller vers"
+    },
+    {
+     "forme": "majjhena",
+     "base": "majjha",
+     "analyse": "nom, instrumental",
+     "sens": "par le milieu"
+    },
+    {
+     "forme": "dhammam deseti",
+     "base": "dhamma + deseti",
+     "analyse": "nom + verbe",
+     "sens": "enseigne la doctrine"
+    },
+    {
+     "forme": "avijjāpaccayā",
+     "base": "avijjā + paccaya",
+     "analyse": "nom composé, ablatif",
+     "sens": "avec l’ignorance pour condition"
+    },
+    {
+     "forme": "saṅkhārā",
+     "base": "saṅkhāra",
+     "analyse": "nom, pluriel",
+     "sens": "les constructions, les élans de la volonté"
+    },
+    {
+     "forme": "viññāṇam",
+     "base": "viññāṇa",
+     "analyse": "nom neutre",
+     "sens": "la conscience"
+    },
+    {
+     "forme": "kevalassa dukkhakkhandhassa",
+     "base": "kevala + dukkha + khandha",
+     "analyse": "génitif",
+     "sens": "de toute cette masse de souffrance"
+    },
+    {
+     "forme": "asesavirāganirodhā",
+     "base": "asesa + virāga + nirodha",
+     "analyse": "nom composé, ablatif",
+     "sens": "par l’effacement et la cessation sans reste"
+    }
+   ],
+   "litterale": "Ce monde, Kaccāyana, est pour la plus grande part appuyé sur une paire : l’existence et la non-existence. Mais pour celui, Kaccāyana, qui voit l’apparition du monde comme elle est réellement, avec une juste sagesse, ce qui est “non-existence” dans le monde n’est pas. Pour celui, Kaccāyana, qui voit la cessation du monde comme elle est réellement, avec une juste sagesse, ce qui est “existence” dans le monde n’est pas. Ce monde, Kaccāyana, est pour la plus grande part enchaîné par l’approche, la prise et l’attachement. Mais lui, cette approche, cette prise, cet appui de la pensée, cette tendance à s’attacher, il n’y va pas, ne les prend pas, ne s’y fixe pas : “ce n’est pas mon soi”. “C’est seulement la souffrance qui naît en naissant, la souffrance qui cesse en cessant” : il n’en doute pas, il n’hésite pas ; en cela son savoir ne dépend pas d’un autre. Voilà, Kaccāna, jusqu’où va la vue juste. “Tout existe”, Kaccāyana, c’est un bord. “Tout n’existe pas”, c’est le second bord. Sans aller vers ces deux bords, Kaccāyana, le Tathāgata enseigne la doctrine par le milieu : avec l’ignorance pour condition, les constructions ; avec les constructions pour condition, la conscience ; et ainsi de suite. Ainsi a lieu l’apparition de toute cette masse de souffrance. Mais par l’effacement et la cessation sans reste de l’ignorance, cessation des constructions ; par la cessation des constructions, cessation de la conscience ; et ainsi de suite. Ainsi a lieu la cessation de toute cette masse de souffrance.",
+   "lisible": "Kaccāyana, les gens raisonnent presque toujours avec deux idées : « cela existe » et « cela n’existe pas ». Mais celui qui voit bien comment le monde apparaît ne dit plus « cela n’existe pas ». Et celui qui voit bien comment le monde cesse ne dit plus « cela existe ». Les gens sont presque toujours attachés, ils saisissent, ils s’accrochent. Lui ne s’accroche pas ; il ne se dit pas « c’est mon moi ». Il voit seulement de la souffrance qui naît et de la souffrance qui cesse. Il n’en doute pas, et il le sait par lui-même. Voilà la vue juste. « Tout existe » est un extrême. « Rien n’existe » est l’autre extrême. Sans aller vers l’un ni vers l’autre, le Bouddha enseigne par le milieu : à cause de l’ignorance, les constructions de l’esprit ; à cause d’elles, la conscience, et ainsi de suite. C’est ainsi que naît toute cette masse de souffrance. Et quand l’ignorance s’efface complètement, tout le reste cesse aussi.",
+   "choix": [
+    {
+     "mot": "atthitā / natthitā",
+     "sens_possibles": "« existence » et « non-existence » ; ou les opinions « il y a », « il n’y a pas » (éternel contre anéanti)",
+     "retenu": "« existence » et « non-existence »",
+     "raison": "Ce sont des noms tirés des verbes « il y a » et « il n’y a pas ». Le texte vise des façons de penser le monde ; je ne tranche pas entre les deux emplois."
+    },
+    {
+     "mot": "loka",
+     "sens_possibles": "« l’univers » ou « le monde vécu, les gens »",
+     "retenu": "« le monde » (littéral), « les gens » (lisible, là où il « s’appuie » et « s’attache »)",
+     "raison": "Un univers ne s’attache à rien. Le mot glisse d’un sens à l’autre dans le même passage."
+    },
+    {
+     "mot": "sabbaṃ natthi",
+     "sens_possibles": "« tout n’existe pas » ou « rien n’existe »",
+     "retenu": "« rien n’existe » dans la version lisible",
+     "raison": "Mot à mot « tout, il n’y a pas ». En français, « tout n’existe pas » pourrait vouloir dire « certaines choses manquent », ce qui serait faux ici."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Thanissaro Bhikkhu, Kaccayanagotta Sutta (Samyutta 12.15), Access to Insight",
+    "constat": "accord",
+    "note": "Il écrit « this world is supported by … a polarity, that of existence & non-existence ». Même sens. Il suit la lecture « my self », comme l’édition birmane et le sanskrit."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte solide, confirmé par un parallèle sanskrit d’une autre école. Mais il vient d’une édition moderne, une lecture hésite (« mon soi » ou « pas mon soi »), et le sens exact d’« existence » est discuté.",
+   "entrees": [
+    "P-010",
+    "O-053"
+   ],
+   "effet": "P-010 demande « pourquoi y a-t-il quelque chose plutôt que rien ? ». Ce texte refuse de choisir entre « tout existe » et « rien n’existe », mais il parle de la façon dont les gens s’attachent au monde, pas de l’origine de l’univers : il ne répond donc pas à la question. O-053 : on pourrait y voir une pensée qui dépasse la logique. Le texte n’affirme aucune contradiction ; il rejette deux généralisations (« tout », « rien ») et met à la place une suite de conditions.",
+   "sources": [
+    "gretil-sn2",
+    "cscd",
+    "gretil-nidsa",
+    "gretil-mmk",
+    "ped",
+    "baums",
+    "ati-sn12",
+    "S-482",
+    "S-485"
+   ]
+  },
+  {
+   "id": "L-071",
+   "reference": "Majjhima-Nikaya 63 (petit discours à Malunkyaputta), la flèche, vol. I p. 429-430",
+   "tradition": "bouddhisme",
+   "langue": "pali",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition de la Pali Text Society, Majjhima-Nikāya I, V. Trenckner, p. 429-430, saisie GRETIL",
+    "type": "edition",
+    "date": "1888 pour l’édition",
+    "methode_date": "Édition : date de publication. Date de composition discutée : avant le milieu du IIIe siècle av. J.-C. pour une partie des historiens, plus tard pour d’autres (S-482). Le plus ancien pali écrit conservé est du Ve siècle (S-485), et il ne porte pas ce passage.",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/2_majjh/majjn1pu.htm",
+    "lu": "Le début de la comparaison et sa conclusion, entiers dans l’édition. Aucun manuscrit ancien de ce passage n’a été ouvert. L’édition se sert de manuscrits que la page ouverte ne date pas. Aucun parallèle en gandhari de la flèche. La liste des questions sans réponse, elle, est lisible en partie dans un manuscrit gandhari : voir les variantes.",
+    "restitue": "rien. Le signe […] marque la partie sautée ici : le blessé veut aussi savoir le nom de l’archer, sa taille, sa couleur, son village, puis le type d’arc, de corde, de bois, de plume et de pointe. Le « pe » est dans l’édition."
+   },
+   "texte": "Seyyathā pi Māluṅkyāputta puriso sallena viddho assa savisena gāḷhapalepanena, tassa mittāmaccā ñātisālohitā bhisakkaṃ sallakattaṃ upaṭṭhapeyyuṃ. So evaṃ vadeyya: na tāvāhaṃ imaṃ sallaṃ āharissāmi yāva na taṃ purisaṃ jānāmi yen' amhi viddho: khattiyo vā brāhmaṇo vā vesso vā suddo vā ti. […] Aññātam-eva taṃ Māluṅkyāputta tena purisena assa atha so puriso kālaṃ kareyya. Evam-eva kho Māluṅkyāputta yo evaṃ vadeyya: Na tāvāhaṃ Bhagavati brahmacariyaṃ carissāmi yāva me Bhagavā na byākarissati: sassato loko ti vā asassato loko ti vā --pe-- n' eva hoti na na hoti tathāgato param-maraṇā ti vā ti, abyākatam-eva taṃ Māluṅkyāputta Tathāgatena assa atha so puggalo kālaṃ kareyya.",
+   "translitteration": "Le pali n’a pas d’écriture à lui : chaque pays bouddhiste l’a copié dans la sienne. L’édition de la Pali Text Society l’imprime en lettres latines, donc le champ « texte » est déjà la translittération. ",
+   "edition": {
+    "nom": "Édition du sixième concile, Majjhima 126",
+    "difference": "aucune qui change le sens (nom écrit Mālukyaputta)"
+   },
+   "variantes": [
+    {
+     "temoin": "Manuscrit gandhari de l’Ekottarikagama (catalogue CKM 99, feuilles de palmier de Bamiyan, 200 à 300 de notre ère), fragment 9, parallèle d’Anguttara 10.93",
+     "lecture": "… aśaśvato logo atago※ anata ◦ ta jivo ◦ ta śari[ro …] … bhoti na ca bhoti na nu bhoti tadagato para marana …",
+     "effet": "« … le monde n’est pas éternel, il a une fin, il est sans fin, la vie est ceci, le corps [est cela] … le Tathagata existe et n’existe pas, ni n’existe ni n’existe pas après la mort … » C’est la même liste de questions que celle de Majjhima 63, dans un autre discours. Elle était donc fixée et écrite au Gandhara vers le IIIe siècle. Là, chaque réponse est traitée comme une chose « produite sous conditions, donc passagère ».",
+     "sources": [
+      "gandhari-ea",
+      "gretil-an5"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "seyyathā pi",
+     "base": "seyyathā",
+     "analyse": "adverbe de comparaison",
+     "sens": "c’est comme si"
+    },
+    {
+     "forme": "puriso",
+     "base": "purisa",
+     "analyse": "nom, singulier",
+     "sens": "un homme"
+    },
+    {
+     "forme": "sallena",
+     "base": "salla",
+     "analyse": "nom neutre, instrumental",
+     "sens": "par une flèche"
+    },
+    {
+     "forme": "viddho",
+     "base": "vijjhati",
+     "analyse": "participe passé",
+     "sens": "percé"
+    },
+    {
+     "forme": "assa",
+     "base": "atthi (racine as)",
+     "analyse": "optatif, 3e personne du singulier",
+     "sens": "serait"
+    },
+    {
+     "forme": "savisena",
+     "base": "sa- + visa",
+     "analyse": "adjectif, instrumental",
+     "sens": "empoisonnée"
+    },
+    {
+     "forme": "gāḷhapalepanena",
+     "base": "gāḷha + palepana",
+     "analyse": "adjectif composé, instrumental",
+     "sens": "enduite d’une couche épaisse"
+    },
+    {
+     "forme": "mittāmaccā",
+     "base": "mitta + amacca",
+     "analyse": "nom composé, pluriel",
+     "sens": "amis et compagnons"
+    },
+    {
+     "forme": "ñātisālohitā",
+     "base": "ñāti + sālohita",
+     "analyse": "nom composé, pluriel",
+     "sens": "parents et gens du même sang"
+    },
+    {
+     "forme": "bhisakkaṃ",
+     "base": "bhisakka",
+     "analyse": "nom, accusatif",
+     "sens": "un médecin"
+    },
+    {
+     "forme": "sallakattaṃ",
+     "base": "salla + kattar",
+     "analyse": "nom, accusatif",
+     "sens": "un chirurgien, celui qui retire les flèches"
+    },
+    {
+     "forme": "upaṭṭhapeyyuṃ",
+     "base": "upaṭṭhapeti",
+     "analyse": "optatif, pluriel",
+     "sens": "feraient venir"
+    },
+    {
+     "forme": "vadeyya",
+     "base": "vadati",
+     "analyse": "optatif, singulier",
+     "sens": "dirait"
+    },
+    {
+     "forme": "na tāva … yāva na",
+     "base": "tāva, yāva",
+     "analyse": "conjonctions liées",
+     "sens": "pas … tant que … ne … pas"
+    },
+    {
+     "forme": "āharissāmi",
+     "base": "āharati",
+     "analyse": "futur, 1re personne du singulier",
+     "sens": "j’enlèverai"
+    },
+    {
+     "forme": "jānāmi",
+     "base": "jānāti",
+     "analyse": "présent, 1re personne",
+     "sens": "je connais"
+    },
+    {
+     "forme": "khattiyo, brāhmaṇo, vesso, suddo",
+     "base": "khattiya, brāhmaṇa, vessa, sudda",
+     "analyse": "noms, singulier",
+     "sens": "guerrier, brahmane, homme du peuple, serviteur (les quatre classes)"
+    },
+    {
+     "forme": "aññātam",
+     "base": "a- + ñāta",
+     "analyse": "participe négatif, neutre",
+     "sens": "inconnu"
+    },
+    {
+     "forme": "kālaṃ kareyya",
+     "base": "kāla + karoti",
+     "analyse": "expression : « faire son temps »",
+     "sens": "mourrait"
+    },
+    {
+     "forme": "brahmacariyaṃ carissāmi",
+     "base": "brahmacariya + carati",
+     "analyse": "nom + futur",
+     "sens": "je mènerai la vie sainte"
+    },
+    {
+     "forme": "byākarissati",
+     "base": "byākaroti",
+     "analyse": "futur, 3e personne",
+     "sens": "répondra, expliquera"
+    },
+    {
+     "forme": "sassato loko",
+     "base": "sassata + loka",
+     "analyse": "phrase",
+     "sens": "le monde est éternel"
+    },
+    {
+     "forme": "asassato loko",
+     "base": "a- + sassata + loka",
+     "analyse": "phrase",
+     "sens": "le monde n’est pas éternel"
+    },
+    {
+     "forme": "n’ eva hoti na na hoti",
+     "base": "hoti",
+     "analyse": "double négation",
+     "sens": "ni n’existe ni n’existe pas"
+    },
+    {
+     "forme": "tathāgato",
+     "base": "tathāgata",
+     "analyse": "nom",
+     "sens": "le Tathāgata (le Bouddha, un éveillé)"
+    },
+    {
+     "forme": "param-maraṇā",
+     "base": "paraṃ + maraṇa",
+     "analyse": "adverbe",
+     "sens": "après la mort"
+    },
+    {
+     "forme": "abyākatam",
+     "base": "a- + byākata",
+     "analyse": "participe négatif, neutre",
+     "sens": "laissé sans réponse"
+    },
+    {
+     "forme": "puggalo",
+     "base": "puggala",
+     "analyse": "nom, singulier",
+     "sens": "la personne"
+    }
+   ],
+   "litterale": "C’est, Māluṅkyāputta, comme si un homme était percé d’une flèche empoisonnée, enduite d’une couche épaisse. Ses amis et compagnons, ses parents et gens de son sang feraient venir un médecin, un chirurgien. Lui dirait ainsi : « Je n’enlèverai pas cette flèche tant que je ne connais pas l’homme par qui je suis percé : guerrier, ou brahmane, ou homme du peuple, ou serviteur. » […] Cela resterait inconnu de cet homme, Māluṅkyāputta, et cet homme mourrait. De même, Māluṅkyāputta, celui qui dirait ainsi : « Je ne mènerai pas la vie sainte auprès du Bienheureux tant que le Bienheureux ne m’aura pas répondu : le monde est éternel, ou le monde n’est pas éternel … ou le Tathāgata ni n’existe ni n’existe pas après la mort », cela resterait sans réponse du Tathāgata, Māluṅkyāputta, et cette personne mourrait.",
+   "lisible": "Imagine un homme touché par une flèche couverte de poison. Ses amis et sa famille appellent un médecin. Mais il dit : « Je ne laisserai pas retirer cette flèche avant de savoir qui m’a tiré dessus : un guerrier, un prêtre, un homme du peuple ou un serviteur ? » […] Il mourrait sans avoir la réponse. De même, Māluṅkyāputta, celui qui dirait : « Je ne suivrai pas le Bienheureux tant qu’il ne m’aura pas dit si le monde est éternel ou non, … ou si un éveillé existe ou n’existe pas après la mort » mourrait lui aussi, et le Bouddha n’aurait toujours pas répondu.",
+   "choix": [
+    {
+     "mot": "abyākatam",
+     "sens_possibles": "« non expliqué », « non déclaré », « mis de côté »",
+     "retenu": "« laissé sans réponse »",
+     "raison": "Le discours dit plus loin pourquoi : répondre ne sert pas à faire cesser la souffrance. Il ne dit ni que le Bouddha ignore la réponse, ni que la question n’a pas de sens."
+    },
+    {
+     "mot": "tathāgato",
+     "sens_possibles": "le Bouddha lui-même, ou tout être éveillé",
+     "retenu": "gardé tel quel, expliqué par « un éveillé »",
+     "raison": "Le dictionnaire dit que l’origine du mot est incertaine."
+    },
+    {
+     "mot": "āharissāmi",
+     "sens_possibles": "« j’enlèverai » ou « je laisserai enlever »",
+     "retenu": "« j’enlèverai » (littéral)",
+     "raison": "La forme est active, mais c’est le médecin qui agit : la version lisible le dit."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Thanissaro Bhikkhu, Cula-Malunkyovada Sutta (Majjhima 63), Access to Insight",
+    "constat": "accord",
+    "note": "Il écrit « I won’t have this arrow removed until I know… ». Même sens. Il traduit loka par « cosmos », je garde « monde »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte simple, deux éditions d’accord, traduction publiée d’accord. Pas « élevée », car il vient d’une édition moderne sans manuscrit ancien ouvert.",
+   "entrees": [
+    "O-079",
+    "O-080",
+    "P-009",
+    "O-090"
+   ],
+   "effet": "O-079, O-080 et P-009 : le Bouddha de ce texte refuse de dire si le monde est éternel ou non. On ne peut donc citer ce discours ni pour un univers sans début, ni contre. O-090 : la même liste contient « l’âme et le corps sont-ils une seule chose ? », aussi laissée sans réponse ; ce texte n’est donc pas un appui pour le matérialisme, ni pour l’âme séparée. Il rejoint l’idée proposée en M-06 (une explication hors de notre portée), avec une différence : ici la question est jugée inutile pour guérir, pas impossible à résoudre. Un croyant ou un sceptique peut répondre qu’une question peut être importante même si elle ne guérit pas.",
+   "sources": [
+    "gretil-mn1",
+    "gretil-an5",
+    "cscd",
+    "gandhari-ea",
+    "ped",
+    "baums",
+    "ati-mn63",
+    "S-482",
+    "S-485"
+   ]
+  },
+  {
+   "id": "L-072",
+   "reference": "Samyutta-Nikaya 15.1 (l’herbe et le bois), paragraphes 3 à 7, vol. II p. 178",
+   "tradition": "bouddhisme",
+   "langue": "pali",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition de la Pali Text Society, Saṃyutta-Nikāya II, L. Feer, p. 178, saisie GRETIL",
+    "type": "edition",
+    "date": "1888 pour l’édition",
+    "methode_date": "Édition : date de publication. Date de composition discutée : avant le milieu du IIIe siècle av. J.-C. pour une partie des historiens, plus tard pour d’autres (S-482). Le plus ancien pali écrit conservé est du Ve siècle (S-485), et il ne porte pas ce passage.",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyu2pu.htm",
+    "lu": "Le passage entier dans l’édition, avec ses notes de variantes. Aucun manuscrit ancien de ce passage n’a été ouvert. L’édition se sert de manuscrits que la page ouverte ne date pas. Aucun parallèle en gandhari de ce discours. Un discours voisin est lisible en partie : voir les variantes.",
+    "restitue": "rien"
+   },
+   "texte": "Anamataggāyaṃ bhikkhave saṃsāro pubbākoṭi na paññāyati avijjānīvaraṇānaṃ sattānaṃ taṇhāsaṃyojanānaṃ sandhāvataṃ saṃsarataṃ || Seyyathāpi bhikkhave purisoyaṃ imasmiṃ Jambudīpe tiṇakaṭṭhasākhā palāsaṃ tacchetvā ekajjhaṃ saṃharitvā caturaṅgulaṃ caturaṅgulaṃ ghaṭikaṃ karitvā nikkhippeyya || Ayaṃ me mātā tassā me mātu ayam mātā ti || Apariyādinnā ca bhikkhave tassa purisassa mātu mātaro assu || atha imasmiṃ Jambudīpe tiṇakaṭṭhasākhā palāsaṃ parikkhayam pariyādānaṃ gaccheyya || Taṃ kissa hetu || Anamataggāyaṃ bhikkhave saṃsāro pubbakoṭi na pannāyati avijjānīvaraṇānaṃ sattānaṃ taṇhāsaṃyojanānaṃ sandhāvataṃ saṃsarataṃ || Evaṃ dīgharattam vo bhikkhave dukkham paccanubhūtam tibbam paccanubhūtaṃ vyasanaṃ paccanubhūtaṃ kaṭasi vaḍḍhitā || Yāvañcidam bhikkhave alam eva sabbasaṅkhāresu nibbindituṃ alaṃ virajjituṃ alaṃ vimuccitunti",
+   "translitteration": "Le pali n’a pas d’écriture à lui : chaque pays bouddhiste l’a copié dans la sienne. L’édition de la Pali Text Society l’imprime en lettres latines, donc le champ « texte » est déjà la translittération. Les doubles barres sont la ponctuation de l’édition ; les numéros de paragraphe ont été ôtés.",
+   "edition": {
+    "nom": "Édition du sixième concile, Samyutta 15.1",
+    "difference": "anamataggoyaṃ (« sans commencement connaissable [est] ce… ») au lieu de anamataggāyaṃ. Les manuscrits de Ceylan cités par la PTS ont la même lecture. Aucun effet sur le sens."
+   },
+   "variantes": [
+    {
+     "temoin": "Ancien commentaire pali du Samyutta (édition du sixième concile)",
+     "lecture": "anu amataggo … ñāṇena anugantvāpi amataggo aviditaggo … Pubbā koṭi na paññāyatīti purimamariyādā na dissati",
+     "effet": "Il explique : même en remontant par la connaissance pendant cent ans ou mille ans, le bout reste inconnu ; « la limite d’avant ne se voit pas ». C’est le sens « qu’on ne peut pas connaître », pas « qui n’existe pas ». Il ajoute que le bout d’après ne se voit pas non plus.",
+     "sources": [
+      "vri-att"
+     ]
+    },
+    {
+     "temoin": "Anguttara 10.61, même canon pali",
+     "lecture": "Purimā bhikkhave koṭi na paññāyati avijjāya ‘ito pubbe avijjā nāhosi, atha pacchā sambhavī' ti, evañ c' etaṃ bhikkhave vuccati. Atha ca pana paññāyati ‘idappaccayā avijjā' ti. Avijjam p' ahaṃ bhikkhave sāhāraṃ vadāmi, no anāhāraṃ.",
+     "effet": "« On n’aperçoit pas, moines, de premier bout de l’ignorance, en disant : “avant ceci il n’y avait pas d’ignorance, ensuite elle est apparue”. Pourtant on aperçoit que l’ignorance a une condition. » Ici la formule va plus loin : on ne trouve pas de moment où cela aurait commencé.",
+     "sources": [
+      "gretil-an5"
+     ]
+    },
+    {
+     "temoin": "Gandhari, Ekottarikagama (catalogue CKM 99, 200 à 300 de notre ère), fragment 7",
+     "lecture": "… yapracaga bhavatriṣ̄na … anaharo ko ya aharo bhavatriṣ̄naya a[vija …]",
+     "effet": "« … la soif d’exister a une condition … Quel est l’aliment de la soif d’exister ? L’ig[norance] … » C’est le discours frère d’Anguttara 10.62, où le pali emploie la même formule « on n’aperçoit pas de premier bout ». Cette formule elle-même est dans la partie perdue du manuscrit : elle n’est donc pas attestée ici.",
+     "sources": [
+      "gandhari-ea",
+      "gretil-an5"
+     ]
+    },
+    {
+     "temoin": "Sanskrit : Nagarjuna, Mulamadhyamakakarika 11,1 (philosophe plus tardif)",
+     "lecture": "pūrvā prajñāyate koṭir nety uvāca mahāmuniḥ / saṃsāro ’navarāgro hi nāsyādir nāpi paścimam",
+     "effet": "« Le grand sage a dit : on n’aperçoit pas de premier bout. Car le cycle est sans bas ni haut, il n’a ni début ni fin. » La tradition sanskrite a remplacé le mot par anavarāgra et l’a compris comme « sans début ». C’est un pas de plus que le pali.",
+     "sources": [
+      "gretil-mmk"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "anamataggāyaṃ",
+     "base": "anamatagga + ayaṃ",
+     "analyse": "adjectif + pronom",
+     "sens": "dont le bout (le commencement) n’est pas connu ; origine du mot incertaine"
+    },
+    {
+     "forme": "saṃsāro",
+     "base": "saṃsāra",
+     "analyse": "nom, singulier",
+     "sens": "le cycle des naissances, « la course continue »"
+    },
+    {
+     "forme": "pubbākoṭi",
+     "base": "pubba + koṭi",
+     "analyse": "adjectif + nom, singulier",
+     "sens": "premier bout, limite d’avant"
+    },
+    {
+     "forme": "na paññāyati",
+     "base": "paññāyati",
+     "analyse": "verbe passif, présent, nié",
+     "sens": "ne se voit pas, n’est pas connu"
+    },
+    {
+     "forme": "avijjānīvaraṇānaṃ",
+     "base": "avijjā + nīvaraṇa",
+     "analyse": "adjectif composé, génitif pluriel",
+     "sens": "que l’ignorance empêche"
+    },
+    {
+     "forme": "sattānaṃ",
+     "base": "satta",
+     "analyse": "nom, génitif pluriel",
+     "sens": "des êtres"
+    },
+    {
+     "forme": "taṇhāsaṃyojanānaṃ",
+     "base": "taṇhā + saṃyojana",
+     "analyse": "adjectif composé, génitif pluriel",
+     "sens": "que la soif attache"
+    },
+    {
+     "forme": "sandhāvataṃ saṃsarataṃ",
+     "base": "sandhāvati, saṃsarati",
+     "analyse": "participes présents, génitif pluriel",
+     "sens": "qui courent et tournent de vie en vie"
+    },
+    {
+     "forme": "Jambudīpe",
+     "base": "jambudīpa",
+     "analyse": "nom propre, locatif",
+     "sens": "dans le pays du jambosier (l’Inde, le monde connu)"
+    },
+    {
+     "forme": "tiṇakaṭṭhasākhā palāsaṃ",
+     "base": "tiṇa + kaṭṭha + sākhā + palāsa",
+     "analyse": "noms",
+     "sens": "herbe, bois, branches et feuilles"
+    },
+    {
+     "forme": "tacchetvā",
+     "base": "tacchati",
+     "analyse": "absolutif",
+     "sens": "ayant coupé, taillé (autre lecture : chetvā, « ayant coupé »)"
+    },
+    {
+     "forme": "ekajjhaṃ saṃharitvā",
+     "base": "ekajjhaṃ + saṃharati",
+     "analyse": "adverbe + absolutif",
+     "sens": "ayant rassemblé au même endroit"
+    },
+    {
+     "forme": "caturaṅgulaṃ",
+     "base": "catu + aṅgula",
+     "analyse": "adjectif",
+     "sens": "long de quatre doigts"
+    },
+    {
+     "forme": "ghaṭikaṃ",
+     "base": "ghaṭikā",
+     "analyse": "nom, accusatif",
+     "sens": "petit bâton"
+    },
+    {
+     "forme": "nikkhippeyya",
+     "base": "nikkhipati",
+     "analyse": "optatif, singulier",
+     "sens": "poserait"
+    },
+    {
+     "forme": "mātā, mātu",
+     "base": "mātar",
+     "analyse": "nom, nominatif et génitif",
+     "sens": "mère, de la mère"
+    },
+    {
+     "forme": "apariyādinnā",
+     "base": "a- + pariyādinna",
+     "analyse": "participe négatif, pluriel",
+     "sens": "pas épuisées"
+    },
+    {
+     "forme": "parikkhayam pariyādānaṃ gaccheyya",
+     "base": "parikkhaya, pariyādāna, gacchati",
+     "analyse": "noms + optatif",
+     "sens": "arriverait à épuisement, à sa fin"
+    },
+    {
+     "forme": "dīgharattam",
+     "base": "dīgha + ratta",
+     "analyse": "adverbe",
+     "sens": "pendant longtemps"
+    },
+    {
+     "forme": "paccanubhūtam",
+     "base": "paccanubhavati",
+     "analyse": "participe passé, neutre",
+     "sens": "éprouvé"
+    },
+    {
+     "forme": "tibbam",
+     "base": "tibba",
+     "analyse": "adjectif pris comme nom",
+     "sens": "douleur vive"
+    },
+    {
+     "forme": "vyasanaṃ",
+     "base": "vyasana",
+     "analyse": "nom neutre",
+     "sens": "malheur, ruine"
+    },
+    {
+     "forme": "kaṭasi vaḍḍhitā",
+     "base": "kaṭasī + vaḍḍheti",
+     "analyse": "nom + participe",
+     "sens": "le cimetière a été agrandi"
+    },
+    {
+     "forme": "alam eva",
+     "base": "alaṃ",
+     "analyse": "adverbe",
+     "sens": "c’est assez pour"
+    },
+    {
+     "forme": "sabbasaṅkhāresu",
+     "base": "sabba + saṅkhāra",
+     "analyse": "composé, locatif pluriel",
+     "sens": "à l’égard de toutes les choses composées"
+    },
+    {
+     "forme": "nibbindituṃ, virajjituṃ, vimuccitun",
+     "base": "nibbindati, virajjati, vimuccati",
+     "analyse": "infinitifs",
+     "sens": "se lasser, se détacher, se libérer"
+    }
+   ],
+   "litterale": "Sans commencement connu, moines, [est] ce cycle : on n’aperçoit pas de premier bout, pour les êtres que l’ignorance empêche, que la soif attache, qui courent et tournent. C’est, moines, comme si un homme coupait l’herbe, le bois, les branches et les feuilles de ce Jambudīpa, les rassemblait en un seul lieu, en faisait des bâtons de quatre doigts et les posait : « voici ma mère, voici la mère de cette mère ». Les mères de la mère de cet homme, moines, ne seraient pas épuisées, que l’herbe, le bois, les branches et les feuilles de ce Jambudīpa arriveraient à épuisement, à leur fin. Pour quelle raison ? Sans commencement connu, moines, [est] ce cycle : on n’aperçoit pas de premier bout, pour les êtres que l’ignorance empêche, que la soif attache, qui courent et tournent. Ainsi, pendant longtemps, moines, vous avez éprouvé la souffrance, éprouvé la douleur vive, éprouvé le malheur, agrandi le cimetière. C’est donc assez, moines, pour se lasser de toutes les choses composées, assez pour s’en détacher, assez pour s’en libérer.",
+   "lisible": "Moines, on ne connaît pas de commencement à ce cycle des vies. On n’en voit pas le premier bout, pour les êtres aveuglés par l’ignorance et attachés par la soif, qui courent d’une vie à l’autre. Imaginez un homme qui couperait toute l’herbe, tout le bois, toutes les branches et toutes les feuilles de l’Inde, en ferait de petits bâtons et les poserait un par un en disant : « Voici ma mère. Voici la mère de ma mère. » Il n’aurait plus un seul bâton avant d’être arrivé au bout de ses aïeules. Pourquoi ? Parce qu’on ne connaît pas de commencement à ce cycle. Voilà longtemps, moines, que vous souffrez, que vous connaissez la douleur et le malheur, et que vous remplissez les cimetières. C’est assez pour se lasser de tout ce qui est composé, s’en détacher et s’en libérer.",
+   "choix": [
+    {
+     "mot": "anamatagga",
+     "sens_possibles": "1. « dont le commencement n’est pas connu » (ana + mata « pensé » + agga « bout ») ; 2. « dont le commencement ne peut pas être connu » ; 3. « sans commencement ni fin »",
+     "retenu": "« sans commencement connu »",
+     "raison": "L’origine du mot est incertaine : le dictionnaire de la PTS cite quatre explications et traduit « whose beginning and end are alike unthinkable ». La phrase suivante aide : « on n’aperçoit pas de premier bout ». Elle parle de ce qu’on voit, pas de ce qui est. Le sens 3 est celui de la tradition sanskrite, plus tardive."
+    },
+    {
+     "mot": "na paññāyati",
+     "sens_possibles": "« n’est pas connu, ne se voit pas » ou « n’existe pas »",
+     "retenu": "« on n’aperçoit pas »",
+     "raison": "Dictionnaire : « to be known, to be clear or evident, to be perceived ». Le même verbe est dans L-066 (« une sortie est connue »)."
+    },
+    {
+     "mot": "saṃsāro",
+     "sens_possibles": "« l’univers » ou « le passage de vie en vie »",
+     "retenu": "« le cycle des vies »",
+     "raison": "Le texte parle des êtres qui renaissent et de leurs mères, pas des étoiles ni de la matière."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Thanissaro Bhikkhu, Samyutta 15.3 (même formule d’ouverture), 1997, Access to Insight",
+    "constat": "accord",
+    "note": "Il écrit « From an inconstruable beginning comes transmigration. A beginning point is not evident ». Même sens : le début n’est pas visible. Le discours 15.1 lui-même n’est pas traduit sur ce site."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "La phrase est claire, et l’ancien commentaire va dans le même sens. Mais l’origine du mot clé est incertaine, et le texte vient d’une édition moderne sans manuscrit ancien ouvert.",
+   "entrees": [
+    "P-009",
+    "P-008",
+    "O-079",
+    "O-080"
+   ],
+   "effet": "On pourrait citer ce texte comme l’affirmation d’un univers « sans commencement ». Il dit moins que cela, de deux façons : il dit qu’on ne VOIT pas de début, et il parle du cycle des vies, pas de l’univers physique. On ne peut donc pas le citer contre P-008 et P-009 comme la preuve qu’une tradition affirme un passé infini. Il ne soutient pas non plus ces arguments : la comparaison des mères traite une suite d’aïeules sans fin visible comme une chose pensable, sans y voir de contradiction, à la différence de P-009 et de N-02. O-079 et O-080 ne sont pas touchés : ce n’est pas un texte de cosmologie.",
+   "sources": [
+    "gretil-sn2",
+    "gretil-an5",
+    "cscd",
+    "vri-att",
+    "gandhari-ea",
+    "gretil-mmk",
+    "ped",
+    "baums",
+    "ati-sn15",
+    "S-482",
+    "S-485"
+   ]
+  },
+  {
+   "id": "L-073",
+   "reference": "Digha-Nikaya 16 (Mahaparinibbana-sutta), 6.7, dernières paroles du Bouddha, vol. II p. 156",
+   "tradition": "bouddhisme",
+   "langue": "pali",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition de la Pali Text Society, Dīgha-Nikāya II, T. W. Rhys Davids et J. E. Carpenter, p. 156, saisie GRETIL",
+    "type": "edition",
+    "date": "1903 pour l’édition",
+    "methode_date": "Édition : date de publication. Date de composition discutée : avant le milieu du IIIe siècle av. J.-C. pour une partie des historiens, plus tard pour d’autres (S-482). Le plus ancien pali écrit conservé est du Ve siècle (S-485), et il ne porte pas ce passage.",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/1_digh/dighn2pu.htm",
+    "lu": "La phrase entière dans l’édition. Aucun manuscrit ancien de ce passage n’a été ouvert. L’édition se sert de manuscrits que la page ouverte ne date pas. Un manuscrit gandhari du même récit existe (Bamiyan, catalogue CKM 66), mais ses fragments conservés ne contiennent pas les dernières paroles.",
+    "restitue": "rien"
+   },
+   "texte": "Handa dāni bhikkhave āmantayāmi vo: \"Vayadhammā saṃkhārā, appamādena sampādethāti.\" Ayaṃ Tathāgatassa pacchimā vācā.",
+   "translitteration": "Le pali n’a pas d’écriture à lui : chaque pays bouddhiste l’a copié dans la sienne. L’édition de la Pali Text Society l’imprime en lettres latines, donc le champ « texte » est déjà la translittération. ",
+   "edition": {
+    "nom": "Édition du sixième concile, Digha 16, paragraphe 218",
+    "difference": "aucune"
+   },
+   "variantes": [
+    {
+     "temoin": "Sanskrit, Mahaparinirvanasutra 42,11 (manuscrits de Tourfan, édition E. Waldschmidt)",
+     "lecture": "aṅga bhikṣavas tūṣṇīṃ bhavata vyayadharmāḥ sarvasaṃskārāḥ || iyaṃ tatra tathāgatasya paścimā (vācā)",
+     "effet": "« Allons, moines, gardez le silence : toutes les choses composées ont pour nature de disparaître. Telle fut la dernière [parole] du Tathagata. » Les deux écoles s’accordent sur « les choses composées disparaissent », mais pas sur le reste : « par l’attention, menez à bien » n’est pas dans le sanskrit. On ne peut donc pas dire que l’exhortation est attestée partout.",
+     "sources": [
+      "gretil-mps"
+     ]
+    },
+    {
+     "temoin": "Gandhari, Dharmapada de Khotan, vers 181 (100 à 200 de notre ère)",
+     "lecture": "aṇica vada saghara upadavayadharmiṇo upajiti niruj̄adi teṣa uvaśamo suho",
+     "effet": "« Impermanentes, hélas, [sont] les constructions, elles ont pour nature d’apparaître et de disparaître ; apparues, elles cessent ; leur apaisement [est] le bonheur. » Ce n’est pas la dernière parole, mais le vers que le récit, en pali comme en sanskrit, fait dire au dieu Sakka juste après la mort du Bouddha. Il contient la même idée et presque les mêmes mots (saghara, vayadharmiṇo) : dans tout le corpus de Gandhari.org, la recherche de vayadharma- ne donne que ce vers.",
+     "sources": [
+      "gandhari-dhpk",
+      "gretil-mps",
+      "gretil-dn2"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "handa",
+     "base": "handa",
+     "analyse": "particule d’appel",
+     "sens": "allons !, eh bien !"
+    },
+    {
+     "forme": "dāni",
+     "base": "dāni (idāni)",
+     "analyse": "adverbe",
+     "sens": "maintenant"
+    },
+    {
+     "forme": "bhikkhave",
+     "base": "bhikkhu",
+     "analyse": "nom, vocatif pluriel",
+     "sens": "moines !"
+    },
+    {
+     "forme": "āmantayāmi",
+     "base": "āmanteti",
+     "analyse": "verbe, présent, 1re personne du singulier",
+     "sens": "je m’adresse à, j’appelle"
+    },
+    {
+     "forme": "vo",
+     "base": "tumhe",
+     "analyse": "pronom, 2e personne du pluriel",
+     "sens": "vous"
+    },
+    {
+     "forme": "vayadhammā",
+     "base": "vaya + dhamma",
+     "analyse": "adjectif composé, pluriel",
+     "sens": "dont la nature est de disparaître"
+    },
+    {
+     "forme": "saṃkhārā",
+     "base": "saṅkhāra",
+     "analyse": "nom, pluriel, sujet",
+     "sens": "les choses composées, les constructions"
+    },
+    {
+     "forme": "appamādena",
+     "base": "appamāda (a- + pamāda)",
+     "analyse": "nom, singulier, instrumental",
+     "sens": "par l’attention, sans négligence"
+    },
+    {
+     "forme": "sampādethā",
+     "base": "sampādeti",
+     "analyse": "impératif, 2e personne du pluriel",
+     "sens": "menez à bien, accomplissez"
+    },
+    {
+     "forme": "ti",
+     "base": "iti",
+     "analyse": "particule",
+     "sens": "fin de citation"
+    },
+    {
+     "forme": "ayaṃ",
+     "base": "ima",
+     "analyse": "pronom, féminin singulier",
+     "sens": "voici, celle-ci"
+    },
+    {
+     "forme": "Tathāgatassa",
+     "base": "tathāgata",
+     "analyse": "nom, génitif singulier",
+     "sens": "du Tathāgata"
+    },
+    {
+     "forme": "pacchimā",
+     "base": "pacchima",
+     "analyse": "adjectif, féminin singulier",
+     "sens": "dernière"
+    },
+    {
+     "forme": "vācā",
+     "base": "vācā",
+     "analyse": "nom féminin, singulier",
+     "sens": "parole"
+    }
+   ],
+   "litterale": "« Allons, maintenant, moines, je m’adresse à vous : les choses composées [ont pour] nature de disparaître ; par l’attention, menez à bien. » Voilà la dernière parole du Tathāgata.",
+   "lisible": "« Allons, moines, je vous le dis maintenant : tout ce qui est composé finit par disparaître. Soyez attentifs, et allez au bout de votre tâche. » Ce fut la dernière parole du Bouddha.",
+   "choix": [
+    {
+     "mot": "saṃkhārā",
+     "sens_possibles": "« les choses composées » (tout ce qui est produit par des conditions) ou « les élans de la volonté » (l’un des cinq groupes)",
+     "retenu": "« les choses composées »",
+     "raison": "Il s’agit ici d’une loi générale, au moment d’une mort. Dans L-069 et L-074 le même mot a l’autre sens. Le dictionnaire de la PTS le classe parmi les plus difficiles."
+    },
+    {
+     "mot": "sampādethā",
+     "sens_possibles": "« efforcez-vous », « accomplissez », sans complément",
+     "retenu": "« menez à bien »",
+     "raison": "Le verbe veut dire « faire aboutir ». Le texte ne dit pas quoi. Tout complément est un ajout du traducteur, y compris « votre tâche » dans ma version lisible."
+    },
+    {
+     "mot": "appamāda",
+     "sens_possibles": "« zèle », « vigilance », « attention »",
+     "retenu": "« attention »",
+     "raison": "Mot à mot « non-négligence ». Le dictionnaire cite l’explication ancienne : ne pas s’éloigner de l’attention."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Sister Vajira et Francis Story, Maha-parinibbana Sutta (Digha 16), Access to Insight",
+    "constat": "nuance",
+    "note": "Ils écrivent « All compounded things are subject to vanish. Strive with earnestness! » Même sens. « All » (toutes) n’est pas dans le pali de cette phrase, mais il est dans le sanskrit."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Phrase courte et claire, éditions d’accord. Mais aucun manuscrit ancien ne la porte, et la version sanskrite a une autre deuxième moitié.",
+   "entrees": [],
+   "effet": "aucun argument du dossier. À noter : ces mots ne sont pas une thèse de physique. On ne peut pas les citer à l’appui de N-01 (« l’univers s’use, donc il a commencé ») ni d’O-100 : le texte dit que les choses produites finissent, pas que tout a commencé à un moment donné.",
+   "sources": [
+    "gretil-dn2",
+    "cscd",
+    "gretil-mps",
+    "gandhari-dhpk",
+    "gandhari-mps",
+    "ped",
+    "ati-dn16",
+    "S-482",
+    "S-485"
+   ]
+  },
+  {
+   "id": "L-074",
+   "reference": "Feuilles d’or de Khin Ba (Sri Ksetra, Birmanie), premier extrait, feuilles I à III, ligne 1 : la chaîne des conditions",
+   "tradition": "bouddhisme",
+   "langue": "pali",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Livre de vingt feuilles d’or trouvé dans le tertre de Khin Ba, Sri Ksetra (Hmawza), fouilles de 1926-1927 ; feuilles I et II, et début de III",
+    "type": "manuscrit",
+    "date": "milieu ou fin du Ve siècle de notre ère",
+    "methode_date": "Forme de l’écriture (avis de H. Falk, rapporté par J. Stargardt, S-485). N. R. Ray (1946) proposait le IVe ou le Ve siècle. Aucune mesure physique : l’or ne se date pas au carbone 14.",
+    "acces": "https://archive.org/details/in.ernet.dli.2015.24219",
+    "lu": "Tout l’extrait. La lecture est celle de U Lu Pe Win (1940), reproduite par N. R. Ray (1946, p. 37-38). J’ai ouvert une photo libre des feuilles I à IV et comparé signe par signe : pour les six lignes des feuilles I et II et le début de la feuille III, le nombre et l’ordre des signes correspondent. Je ne sais pas lire seul cette écriture : ma vérification suit la lecture publiée. L’étude de H. Falk (1997) n’a pas pu être ouverte.",
+    "restitue": "rien. Les chiffres romains et arabes entre parenthèses donnent la feuille et la ligne ; ils ne sont pas sur l’or."
+   },
+   "texte": "Siddham Āvijjapaccayā saṅkhāra saṅkhārapaccayā viññāṇa (I-1) viññāṇapaccayā nāmarūpaṃ nāmarūpapaccayā saḷāyatanaṃ (I-2) saḷāyatana paccayā phasso phassapaccayā vedanā vedanapaccayā (I-3) taṇhā taṇhapaccayā upādānā upādānapaccayā bhavo bhava paccayā (II-1) jāti jātipaccayā jarā maraṇaṃ sokaparidevita-dumkhado (II-2) manussupāyāsa sambhavanti. Evametassakevalassa dukkhakhandha (II-3) ssa samudayo hotī ti.",
+   "translitteration": "Écriture ancienne du sud de l’Inde, proche de celle des Pallava et des Kadamba. Le texte ci-dessus est la translittération publiée, avec ses coupures de mots modernes. Elle garde les particularités du graveur : saṅkhāra et viññāṇa sans marque finale, dumkha pour dukkha.",
+   "edition": {
+    "nom": "Samyutta-Nikaya 12.1, édition L. Feer (Pali Text Society, vol. II, 1888), p. 1",
+    "difference": "Même chaîne, même ordre, mêmes douze termes. Écarts d’orthographe, et un mot : l’or porte paridevita (« ce qui est lamenté »), les éditions paridevā (« lamentations »). Le sens ne change pas. L’or commence par siddham, formule de bon augure absente du canon."
+   },
+   "variantes": [
+    {
+     "temoin": "Pali, édition PTS, Samyutta 12.1",
+     "lecture": "Avijjāpaccayā bhikkhave saṅkhārā || saṅkhārapaccayā viññānaṃ || viññāṇapaccayā nāmarūpaṃ || nāmarūpapaccayā saḷāyatanaṃ || saḷāyatanapaccayā phasso || phassapaccayā vedanā || vedanāpaccayā taṇhā || taṇhapaccayā upādānaṃ || upādānapaccayā bhavo || bhavapaccayā jāti || jātipaccayā jarāmaraṇaṃ soka-parideva-dukkhadomanassupāyāsā sambhavanti || Evam etassa kevalassa dukkhakkhandhassa samudayo hoti",
+     "effet": "Texte de référence. Environ quatorze siècles séparent les feuilles d’or des éditions imprimées, et la formule est restée la même. Cela montre une copie très soigneuse, pas que le contenu soit vrai.",
+     "sources": [
+      "gretil-sn2"
+     ]
+    },
+    {
+     "temoin": "Suite du même extrait, feuilles III à V (lecture Lu Pe Win, dans Ray)",
+     "lecture": "Āvijjāya tveva asesavirāganirodhā saṅkhāranirodho … Evametassakevalassa dumkhakhandhassa nirodho hotī ti",
+     "effet": "La chaîne est ensuite dite dans l’autre sens : l’ignorance cesse, donc tout cesse. Les feuilles III et IV sont sur la photo, la V n’y est pas. Non traduit ici.",
+     "sources": [
+      "ray"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "siddham",
+     "base": "siddha",
+     "analyse": "participe, neutre",
+     "sens": "réussite ! (formule de début)"
+    },
+    {
+     "forme": "avijjapaccayā",
+     "base": "avijjā + paccaya",
+     "analyse": "nom composé, ablatif",
+     "sens": "avec l’ignorance pour condition"
+    },
+    {
+     "forme": "saṅkhāra",
+     "base": "saṅkhāra",
+     "analyse": "nom, pluriel",
+     "sens": "les constructions, les élans de la volonté"
+    },
+    {
+     "forme": "saṅkhārapaccayā",
+     "base": "saṅkhāra + paccaya",
+     "analyse": "nom composé, ablatif",
+     "sens": "avec les constructions pour condition"
+    },
+    {
+     "forme": "viññāṇa",
+     "base": "viññāṇa",
+     "analyse": "nom, singulier",
+     "sens": "la conscience"
+    },
+    {
+     "forme": "nāmarūpaṃ",
+     "base": "nāma + rūpa",
+     "analyse": "nom composé, neutre",
+     "sens": "le nom et la forme : l’esprit et le corps"
+    },
+    {
+     "forme": "saḷāyatanaṃ",
+     "base": "cha (« six ») + āyatana",
+     "analyse": "nom composé, neutre",
+     "sens": "les six domaines des sens"
+    },
+    {
+     "forme": "phasso",
+     "base": "phassa",
+     "analyse": "nom, singulier",
+     "sens": "le contact"
+    },
+    {
+     "forme": "vedanā",
+     "base": "vedanā",
+     "analyse": "nom féminin, singulier",
+     "sens": "la sensation"
+    },
+    {
+     "forme": "taṇhā",
+     "base": "taṇhā",
+     "analyse": "nom féminin, singulier",
+     "sens": "la soif, le désir"
+    },
+    {
+     "forme": "upādānā",
+     "base": "upādāna",
+     "analyse": "nom, singulier (forme du graveur)",
+     "sens": "la prise, l’attachement ; aussi « le combustible »"
+    },
+    {
+     "forme": "bhavo",
+     "base": "bhava",
+     "analyse": "nom, singulier",
+     "sens": "le devenir, une existence"
+    },
+    {
+     "forme": "jāti",
+     "base": "jāti",
+     "analyse": "nom féminin, singulier",
+     "sens": "la naissance"
+    },
+    {
+     "forme": "jarā maraṇaṃ",
+     "base": "jarā, maraṇa",
+     "analyse": "noms, singulier",
+     "sens": "la vieillesse et la mort"
+    },
+    {
+     "forme": "sokaparidevita",
+     "base": "soka + paridevita",
+     "analyse": "début de composé",
+     "sens": "chagrin et lamentation"
+    },
+    {
+     "forme": "dumkhado manussupāyāsa",
+     "base": "dukkha + domanassa + upāyāsa",
+     "analyse": "fin de composé, pluriel (coupé en deux par la ligne)",
+     "sens": "douleur, tristesse et désespoir"
+    },
+    {
+     "forme": "sambhavanti",
+     "base": "sambhavati",
+     "analyse": "verbe, présent, pluriel",
+     "sens": "se produisent"
+    },
+    {
+     "forme": "evametassa",
+     "base": "evaṃ + eta",
+     "analyse": "adverbe + pronom, génitif",
+     "sens": "ainsi, de cette"
+    },
+    {
+     "forme": "kevalassa",
+     "base": "kevala",
+     "analyse": "adjectif, génitif",
+     "sens": "entière"
+    },
+    {
+     "forme": "dukkhakhandhassa",
+     "base": "dukkha + khandha",
+     "analyse": "nom composé, génitif",
+     "sens": "masse de souffrance"
+    },
+    {
+     "forme": "samudayo",
+     "base": "samudaya",
+     "analyse": "nom, singulier",
+     "sens": "l’apparition, l’origine"
+    },
+    {
+     "forme": "hotī ti",
+     "base": "hoti + iti",
+     "analyse": "verbe + fin de citation",
+     "sens": "a lieu"
+    }
+   ],
+   "litterale": "Réussite ! Avec l’ignorance pour condition, les constructions ; avec les constructions pour condition, la conscience ; avec la conscience pour condition, le nom et la forme ; avec le nom et la forme pour condition, les six domaines ; avec les six domaines pour condition, le contact ; avec le contact pour condition, la sensation ; avec la sensation pour condition, la soif ; avec la soif pour condition, la prise ; avec la prise pour condition, le devenir ; avec le devenir pour condition, la naissance ; avec la naissance pour condition, vieillesse et mort, chagrin et lamentation, douleur, tristesse et désespoir se produisent. Ainsi a lieu l’apparition de toute cette masse de souffrance.",
+   "lisible": "Que cela réussisse ! À cause de l’ignorance viennent les constructions de l’esprit ; à cause d’elles, la conscience ; puis l’esprit et le corps ; puis les six sens ; puis le contact ; puis la sensation ; puis le désir ; puis l’attachement ; puis une nouvelle existence ; puis la naissance ; et à cause de la naissance viennent la vieillesse, la mort, le chagrin, les plaintes, la douleur, la tristesse et le désespoir. C’est ainsi que naît toute cette masse de souffrance.",
+   "choix": [
+    {
+     "mot": "paccayā",
+     "sens_possibles": "« à cause de » (cause) ou « avec … pour condition »",
+     "retenu": "« avec … pour condition » (littéral), « à cause de » (lisible)",
+     "raison": "Le mot veut dire « ce sur quoi on s’appuie ». Il ne dit pas que la première chose suffit à produire la seconde. « À cause de » est plus simple, mais un peu trop fort."
+    },
+    {
+     "mot": "saṅkhāra",
+     "sens_possibles": "« choses composées » ou « élans de la volonté »",
+     "retenu": "« constructions »",
+     "raison": "Dans cette chaîne, c’est un terme de psychologie. Je garde un mot qui laisse voir le lien avec « composé »."
+    },
+    {
+     "mot": "avijjā en tête",
+     "sens_possibles": "première cause absolue, ou simple point de départ de la liste",
+     "retenu": "point de départ",
+     "raison": "Le texte ne dit pas que l’ignorance n’a pas de condition. Un autre discours du canon dit même qu’elle en a (Anguttara 10.61, voir L-072)."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Thanissaro Bhikkhu, Samyutta 12.2 (même formule), Access to Insight",
+    "constat": "accord",
+    "note": "Il écrit « From ignorance as a requisite condition come fabrications ». Même chaîne, même sens. Je n’ai pas trouvé en accès libre une traduction faite sur les feuilles d’or."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "Manuscrit complet et lisible, transcription publiée, photo comparée signe par signe, formule répétée dans de nombreux passages du canon (Ray en donne la liste). La date, elle, reste une estimation d’après l’écriture.",
+   "entrees": [
+    "P-004",
+    "O-032"
+   ],
+   "effet": "O-032 : le plus ancien texte pali écrit que l’on possède explique l’origine de la souffrance par une suite de conditions, sans parler d’un créateur. Ce silence n’est pas un refus : la chaîne n’explique que la souffrance, pas l’existence de l’univers. P-004 : ce n’est pas une chaîne de causes qui remonte à une première. L’ignorance ouvre la liste sans être dite « première cause ». On ne peut donc pas s’en servir comme d’un argument de la première cause, ni comme d’une réfutation.",
+   "sources": [
+    "S-485",
+    "ray",
+    "zenodo-khinba",
+    "gretil-sn2",
+    "gretil-an5",
+    "ped",
+    "ati-sn12b"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "cle": "gandhari-dhpk",
+   "reference": "S. Baums et A. Glass, Gandhari.org, « Khotan Dharmapada A » (CKM 77.1), transcription",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gandhari.org/main/viewer/getTextViewer.php?db=gandhari&txtID=2153&multiEd=1&hideTitle=1&catID=1&hAdjustPX=60",
+   "controle": "2026-12-28, CLAUDE, transcription entière téléchargée ; vers 181, 201 et 202 lus, comparés par script au texte cité ; date 100-200 dans la fiche du catalogue. Aucune licence trouvée pour les textes : court passage seulement"
+  },
+  {
+   "cle": "gandhari-dico",
+   "reference": "S. Baums et A. Glass, A Dictionary of Gandhari, Gandhari.org",
+   "domaine": "dictionnaire",
+   "statut": "verifie",
+   "url": "https://gandhari.org/dictionary",
+   "controle": "2026-12-28, CLAUDE, articles lus : manojava (« swift like the mind »), manopuvaṃgama, manosreṭha, vahana, paṃtha, anugami, anatva (« not a self »), abasa, saṃvatadi, labhadi, isparaniṃmida (« created by a lord »)"
+  },
+  {
+   "cle": "gandhari-rs22",
+   "reference": "S. Baums et A. Glass, Gandhari.org, « Senior 22 » (CKM 254.1), transcription avec restitutions",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gandhari.org/main/viewer/getTextViewer.php?db=gandhari&txtID=2341&multiEd=1&hideTitle=1&catID=1&hAdjustPX=60",
+   "controle": "2026-12-28, CLAUDE, lignes 8 à 24 lues, comparées par script au texte cité ; signes de restitution expliqués dans la préface du dictionnaire"
+  },
+  {
+   "cle": "sydney-rs22",
+   "reference": "M. Allon, S. Majcher et I. McCrabb, « Aṇatvalakṣaṇa Sutra », Journal of Gandharan Buddhist Texts, 2020, édition en ligne, université de Sydney",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gandhari-texts.sydney.edu.au/s/gbt/item/25",
+   "controle": "2026-12-28, CLAUDE, notice, photo du rouleau, transposition en sanskrit et traduction lues ; le fichier de signes ne distingue pas lu et restitué, d’où le recours à Gandhari.org ; la page de la revue (DOI 10.30722/JGBT.2020.001) refuse l’accès (403)"
+  },
+  {
+   "cle": "sydney-senior",
+   "reference": "Université de Sydney, Gandharan Buddhist Texts, « The Robert Senior Collection »",
+   "domaine": "manuscrits",
+   "statut": "verifie",
+   "url": "https://gandhari-texts.sydney.edu.au/s/gbt/item-set/7",
+   "controle": "2026-12-28, CLAUDE, page lue : inscription du pot « année 12 », date proposée vers 140 de notre ère, étude au carbone 14 citée (Allon et autres 2006)"
+  },
+  {
+   "cle": "gandhari-ea",
+   "reference": "S. Baums et A. Glass, Gandhari.org, « Ekottarikāgama » (CKM 99.1) et « Hirayama 18 » (CKM 67), transcriptions d’après Jantrasrisalai, Lenz, Lin et Salomon 2016",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gandhari.org/main/viewer/getTextViewer.php?db=gandhari&txtID=2143&multiEd=1&hideTitle=1&catID=1&hAdjustPX=60",
+   "controle": "2026-12-28, CLAUDE, les deux transcriptions lues (la seconde a le numéro 2175) : « n evi iśvaranirmito ◦ dharma praticaü- », fragments 7 et 9 ; date 200-300 au catalogue ; l’édition de 2016 n’a pas pu être ouverte pour ces fragments"
+  },
+  {
+   "cle": "gandhari-nirdesa",
+   "reference": "S. Baums et A. Glass, Gandhari.org, « Nirdeśa 2 (BL 9) » (CKM 4.4), transcription",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gandhari.org/main/viewer/getTextViewer.php?db=gandhari&txtID=2085&multiEd=1&hideTitle=1&catID=1&hAdjustPX=60",
+   "controle": "2026-12-28, CLAUDE, ligne 114 lue : aṇica, dukha, aṇatva ; date 1-100 au catalogue"
+  },
+  {
+   "cle": "gandhari-mps",
+   "reference": "S. Baums et A. Glass, Gandhari.org, « Mahāparinirvāṇa-sūtra » (CKM 66.1), transcription d’après Allon et Salomon 2000",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gandhari.org/main/viewer/getTextViewer.php?db=gandhari&txtID=2142&multiEd=1&hideTitle=1&catID=1&hAdjustPX=60",
+   "controle": "2026-12-28, CLAUDE, tous les fragments parcourus : les dernières paroles n’y sont pas"
+  },
+  {
+   "cle": "baums",
+   "reference": "S. Baums, « Canon and Commentary in the Earliest Buddhist Manuscripts », Oxford Research Encyclopedia of Religion, 2022",
+   "domaine": "manuscrits",
+   "statut": "verifie",
+   "url": "https://stefanbaums.com/publications/baums_2022_2.pdf",
+   "controle": "2026-12-28, CLAUDE, p. 1 à 6 lues : liste des textes canoniques connus en gandhari, recueil par recueil ; trois Dharmapada ; doute sur l’existence d’un Udana écrit"
+  },
+  {
+   "cle": "gretil-dhp",
+   "reference": "Dhammapada, éd. O. von Hinüber et K. R. Norman, Pali Text Society, 1995, saisie GRETIL",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/dhampdpu.htm",
+   "controle": "2026-12-28, CLAUDE, vers 1 et 2 lus. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
+  },
+  {
+   "cle": "gretil-ud",
+   "reference": "Udāna, éd. P. Steinthal, Pali Text Society, 1885, saisie GRETIL",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/udana_pu.htm",
+   "controle": "2026-12-28, CLAUDE, p. 80-81 lues, avec les notes de la version annotée. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
+  },
+  {
+   "cle": "gretil-iti",
+   "reference": "Itivuttaka, éd. E. Windisch, Pali Text Society, saisie GRETIL",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/itivutpu.htm",
+   "controle": "2026-12-28, CLAUDE, discours 43 lu. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
+  },
+  {
+   "cle": "gretil-dn1",
+   "reference": "Dīgha-Nikāya I, éd. T. W. Rhys Davids et J. E. Carpenter, Pali Text Society, 1890, saisie GRETIL",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/1_digh/dighn1pu.htm",
+   "controle": "2026-12-28, CLAUDE, p. 17-19 et 221-222 lues, avec les notes de la version annotée. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
+  },
+  {
+   "cle": "gretil-dn2",
+   "reference": "Dīgha-Nikāya II, éd. T. W. Rhys Davids et J. E. Carpenter, Pali Text Society, 1903, saisie GRETIL",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/1_digh/dighn2pu.htm",
+   "controle": "2026-12-28, CLAUDE, p. 155-156 lues, avec la version annotée. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
+  },
+  {
+   "cle": "gretil-mn1",
+   "reference": "Majjhima-Nikāya I, éd. V. Trenckner, Pali Text Society, 1888, saisie GRETIL",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/2_majjh/majjn1pu.htm",
+   "controle": "2026-12-28, CLAUDE, discours 63 lu, p. 426-431. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
+  },
+  {
+   "cle": "gretil-sn2",
+   "reference": "Saṃyutta-Nikāya II, éd. L. Feer, Pali Text Society, 1888, saisie GRETIL",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyu2pu.htm",
+   "controle": "2026-12-28, CLAUDE, discours 12.1, 12.15 et 15.1 lus, avec les notes de la version annotée. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
+  },
+  {
+   "cle": "gretil-sn3",
+   "reference": "Saṃyutta-Nikāya III, éd. L. Feer, Pali Text Society, 1890, saisie GRETIL",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyu3pu.htm",
+   "controle": "2026-12-28, CLAUDE, discours 22.59 lu, p. 66-67. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
+  },
+  {
+   "cle": "gretil-an1",
+   "reference": "Aṅguttara-Nikāya I, éd. R. Morris, Pali Text Society, 1885, saisie GRETIL",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/4_angu/angut1pu.htm",
+   "controle": "2026-12-28, CLAUDE, discours 3.61, p. 173-175 lues, avec les notes de la version annotée. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
+  },
+  {
+   "cle": "gretil-an5",
+   "reference": "Aṅguttara-Nikāya V, éd. E. Hardy, Pali Text Society, 1900, saisie GRETIL",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/4_angu/angut5pu.htm",
+   "controle": "2026-12-28, CLAUDE, débuts des discours 10.61 et 10.62 lus, et le début de 10.93 (questions posées à Anathapindika). Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
+  },
+  {
+   "cle": "cscd",
+   "reference": "Chaṭṭha Saṅgāyana Tipiṭaka (sixième concile), Vipassana Research Institute, tipitaka.org, textes",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://tipitaka.org/romn/",
+   "controle": "2026-12-28, CLAUDE, les neuf passages palis relus dans cette édition et comparés à la PTS. Le site encourage l’usage pour la recherche et demande d’être cité ; pas de licence libre trouvée"
+  },
+  {
+   "cle": "vri-att",
+   "reference": "Chaṭṭha Saṅgāyana, tipitaka.org, anciens commentaires (Aṭṭhakathā) de l’Udana, du Samyutta 15 et de l’Anguttara 3",
+   "domaine": "commentaire ancien",
+   "statut": "verifie",
+   "url": "https://tipitaka.org/romn/cscd/s0503a.att8.xml",
+   "controle": "2026-12-28, CLAUDE, explications lues d’ajātaṃ (Udana 8.3), d’anamatagga (fichier s0302a.att3) et d’issaranimmānahetu (fichier s0402a.att25)"
+  },
+  {
+   "cle": "ped",
+   "reference": "T. W. Rhys Davids et W. Stede, The Pali Text Society’s Pali-English Dictionary, université de Chicago (DSAL)",
+   "domaine": "dictionnaire",
+   "statut": "verifie",
+   "url": "https://dsal.uchicago.edu/dictionaries/pali/",
+   "controle": "2026-12-28, CLAUDE, environ 170 articles lus, dont anamatagga, issara, nimmāna, nissaraṇa, mano (manomaya, manojava), attan, sañjitar, sankhāra, appamāda, paññāyati"
+  },
+  {
+   "cle": "gretil-patna",
+   "reference": "Dharmapada de Patna, éd. M. Cone, Journal of the Pali Text Society 13, 1989, saisie GRETIL",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_patna-dharmapada.txt",
+   "controle": "2026-12-28, CLAUDE, vers 1 et 2 lus, avec le renvoi à l’Udanavarga. Usage : CC BY-NC-SA 4.0."
+  },
+  {
+   "cle": "gretil-uv",
+   "reference": "Udānavarga, éd. F. Bernhard, 1965, saisie GRETIL",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_udAnavarga.txt",
+   "controle": "2026-12-28, CLAUDE, vers 26,20 à 26,25, 31,23 et 31,24 lus. Usage : CC BY-NC-SA 4.0."
+  },
+  {
+   "cle": "gretil-nidsa",
+   "reference": "Nidānasaṃyukta, éd. C. Tripathi, Sanskrittexte aus den Turfanfunden 8, 1962, saisie GRETIL",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_nidAnasaMyukta.txt",
+   "controle": "2026-12-28, CLAUDE, sutra 19 (Katyayana) lu en entier. Usage : CC BY-NC-SA 4.0."
+  },
+  {
+   "cle": "gretil-mps",
+   "reference": "Mahāparinirvāṇasūtra, éd. E. Waldschmidt, 1950-1951, saisie GRETIL",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mahAparinirvANasUtra.txt",
+   "controle": "2026-12-28, CLAUDE, paragraphes 42.5 à 44.6 lus ; 42.11 est donné sans parenthèses, donc lu dans les manuscrits. Usage : CC BY-NC-SA 4.0."
+  },
+  {
+   "cle": "gretil-mmk",
+   "reference": "Nāgārjuna, Mūlamadhyamakakārikā, saisie GRETIL",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_nAgArjuna-mUlamadhyamakakArikA.txt",
+   "controle": "2026-12-28, CLAUDE, vers 11,1 et 15,7 lus. Usage : CC BY-NC-SA 4.0."
+  },
+  {
+   "cle": "comparatif",
+   "reference": "Ānandajoti Bhikkhu, A Comparative Edition of the Dhammapada, chapitre 1, ancient-buddhist-texts.net",
+   "domaine": "texte ancien",
+   "statut": "verifie",
+   "url": "https://ancient-buddhist-texts.net/Buddhist-Texts/C3-Comparative-Dhammapada/CD-01-Yamaka.htm",
+   "controle": "2026-12-28, CLAUDE, les deux premiers vers lus côte à côte : manomayā en pali, manojavā ou maṇojava à Patna, en gandhari et en sanskrit"
+  },
+  {
+   "cle": "rockhill",
+   "reference": "W. W. Rockhill, Udânavarga, traduit du tibétain, Trübner, 1883",
+   "domaine": "traduction",
+   "statut": "verifie",
+   "url": "https://archive.org/details/udnavargacolle00bkah",
+   "controle": "2026-12-28, CLAUDE, chapitre 31, vers 23 et 24 lus dans le texte numérisé"
+  },
+  {
+   "cle": "ati-dhp",
+   "reference": "Thanissaro Bhikkhu, Dhammapada 1, Access to Insight, 1997",
+   "domaine": "traduction",
+   "statut": "verifie",
+   "url": "https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.01.than.html",
+   "controle": "2026-12-28, CLAUDE, vers 1 et 2 lus. Usage : CC BY-NC 4.0 ; moins de 15 mots cités."
+  },
+  {
+   "cle": "ati-ud",
+   "reference": "Thanissaro Bhikkhu, Udana 8.3, Access to Insight, 2012",
+   "domaine": "traduction",
+   "statut": "verifie",
+   "url": "https://www.accesstoinsight.org/tipitaka/kn/ud/ud.8.03.than.html",
+   "controle": "2026-12-28, CLAUDE, traduction et note 1 lues. Usage : CC BY-NC 4.0 ; moins de 15 mots cités."
+  },
+  {
+   "cle": "ati-dn1",
+   "reference": "Bhikkhu Bodhi, Brahmajala Sutta (Digha 1), Access to Insight, 2010",
+   "domaine": "traduction",
+   "statut": "verifie",
+   "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.01.0.bodh.html",
+   "controle": "2026-12-28, CLAUDE, passage sur Brahma lu. Usage : moins de 15 mots cités"
+  },
+  {
+   "cle": "ati-an3",
+   "reference": "Thanissaro Bhikkhu, Tittha Sutta (Anguttara 3.61), Access to Insight",
+   "domaine": "traduction",
+   "statut": "verifie",
+   "url": "https://www.accesstoinsight.org/tipitaka/an/an03/an03.061.than.html",
+   "controle": "2026-12-28, CLAUDE, partie sur le créateur lue. Usage : moins de 15 mots cités"
+  },
+  {
+   "cle": "ati-sn12",
+   "reference": "Thanissaro Bhikkhu, Kaccayanagotta Sutta (Samyutta 12.15), Access to Insight",
+   "domaine": "traduction",
+   "statut": "verifie",
+   "url": "https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.015.than.html",
+   "controle": "2026-12-28, CLAUDE, traduction lue. Usage : moins de 15 mots cités"
+  },
+  {
+   "cle": "ati-sn12b",
+   "reference": "Thanissaro Bhikkhu, Samyutta 12.2, Access to Insight",
+   "domaine": "traduction",
+   "statut": "verifie",
+   "url": "https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html",
+   "controle": "2026-12-28, CLAUDE, début de la chaîne lu. Usage : moins de 15 mots cités"
+  },
+  {
+   "cle": "ati-mn63",
+   "reference": "Thanissaro Bhikkhu, Cula-Malunkyovada Sutta (Majjhima 63), Access to Insight",
+   "domaine": "traduction",
+   "statut": "verifie",
+   "url": "https://www.accesstoinsight.org/tipitaka/mn/mn.063.than.html",
+   "controle": "2026-12-28, CLAUDE, passage de la flèche lu. Usage : moins de 15 mots cités"
+  },
+  {
+   "cle": "ati-sn15",
+   "reference": "Thanissaro Bhikkhu, Assu Sutta (Samyutta 15.3), Access to Insight, 1997",
+   "domaine": "traduction",
+   "statut": "verifie",
+   "url": "https://www.accesstoinsight.org/tipitaka/sn/sn15/sn15.003.than.html",
+   "controle": "2026-12-28, CLAUDE, formule d’ouverture lue ; le discours 15.1 n’est pas sur ce site (pages essayées : 404). Usage : CC BY-NC 4.0 ; moins de 15 mots cités."
+  },
+  {
+   "cle": "ati-dn16",
+   "reference": "Sister Vajira et F. Story, Maha-parinibbana Sutta (Digha 16), Access to Insight",
+   "domaine": "traduction",
+   "statut": "verifie",
+   "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html",
+   "controle": "2026-12-28, CLAUDE, dernières paroles lues. Usage : moins de 15 mots cités"
+  },
+  {
+   "cle": "ray",
+   "reference": "N. R. Ray, An Introduction to the Study of Theravada Buddhism in Burma, université de Calcutta, 1946, p. 37-44",
+   "domaine": "manuscrits",
+   "statut": "verifie",
+   "url": "https://archive.org/details/in.ernet.dli.2015.24219",
+   "controle": "2026-12-28, CLAUDE, p. 37, 38 et 44 lues sur l’image des pages : transcription des feuilles d’or d’après U Lu Pe Win (rapport de 1938-1939) ; p. 39-40 lues dans le texte numérisé"
+  },
+  {
+   "cle": "zenodo-khinba",
+   "reference": "Sri Ksetra, Bago, Myanmar. Materials from the Khin Ba Mound, jeu de photos, Zenodo 22306300",
+   "domaine": "manuscrits",
+   "statut": "verifie",
+   "url": "https://zenodo.org/records/22306300",
+   "controle": "2026-12-28, CLAUDE, photo « Sutra folios » ouverte : feuilles I à IV, signes comptés et comparés à la transcription. Usage : CC BY 4.0"
+  }
+ ]
+}

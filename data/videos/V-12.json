@@ -1,0 +1,712 @@
+{
+ "id": "V-12",
+ "url": "https://www.youtube.com/watch?v=jI3WSr7-KU4",
+ "titre_reel": "L'invention de la religion juive, une leçon du professeur Henri Atlan",
+ "chaine": "ECUJE",
+ "date_publication": "2014-03-19",
+ "duree_s": 5002,
+ "vues": 571506,
+ "langue": "fr",
+ "categorie": "neutre",
+ "tradition": "judaïsme (philosophie et kabbale)",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-12.txt",
+  "sha256": "8642c8ef75162b88e3e9c045f270d49ef43f8d6172cf5aaf9caf11ddf7ce6d14",
+  "lecture": "entière, de 0:11 à la fin"
+ },
+ "intervenants": [
+  {
+   "nom": "Henri Atlan",
+   "role": "professeur, conférencier"
+  },
+  {
+   "nom": "présentateur, sans doute Franklin Rausky",
+   "role": "ouvre et conclut la séance ; ce nom est celui du directeur des études donné par la description, il n'est pas dit dans la vidéo"
+  },
+  {
+   "nom": "intervenant 1",
+   "role": "homme du public, conteste la conférence à 58:43"
+  },
+  {
+   "nom": "intervenant 2",
+   "role": "personne du public, objecte à 1:02:20"
+  }
+ ],
+ "resume": "Le conférencier défend une thèse d'histoire : le judaïsme comme religion fondée sur des croyances obligatoires date du Moyen Âge. Avant, dit-il, c'était surtout une loi, des rites et une étude. Maïmonide a voulu imposer des articles de foi, et il n'a été suivi qu'en partie. La kabbale parle d'un Infini dont on ne peut rien dire, très loin du Dieu personnel des religions. Il conclut qu'un juif orthodoxe n'a pas besoin de croire en ce Dieu-là. Il ne soutient pas que Dieu n'existe pas. Dans le public, deux personnes lui répondent, par la sortie d'Égypte, par l'idée d'un commandant derrière les commandements et par le sens des sacrifices.",
+ "arguments": [
+  {
+   "id": "V-12-a01",
+   "minute": "6:04",
+   "qui": "Henri Atlan",
+   "titre": "Le judaïsme comme religion à dogmes est né au Moyen Âge",
+   "resume": "Des articles de foi n'apparaissent dans le judaïsme que vers les IXe et Xe siècles, puis avec Maïmonide au XIIe, en réponse au christianisme et à l'islam. Prise comme ensemble de croyances obligatoires, la religion juive serait donc la troisième des religions monothéistes, pas la première.",
+   "sens": "contre",
+   "vise": "L'idée que le judaïsme repose depuis l'origine sur la foi en un Dieu unique",
+   "source_citee": "Philippe Borgeaud, Aux origines de l'histoire des religions ; Menachem Kellner ; Saadia Gaon ; Maïmonide",
+   "citation": "le judaïsme n'est par chronologiquement la première religion monothéiste mais en fait la troisième",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-149",
+     "O-143",
+     "O-113"
+    ],
+    "note": "Même raison que O-149 et O-143 : une doctrine fixée tard, absente des textes fondateurs, n'est pas l'enseignement d'origine. Une autre religion ne rend pas l'argument nouveau. La réponse de O-149 vaut ici : une formule tardive peut résumer une idée ancienne. O-113 couvre la partie sur le monothéisme. L'orateur parle du statut de la croyance, pas de l'existence de Dieu."
+   },
+   "sources": [
+    "letemps-borgeaud"
+   ]
+  },
+  {
+   "id": "V-12-a02",
+   "minute": "9:16",
+   "qui": "Henri Atlan",
+   "titre": "Dans beaucoup de traditions, faire compte avant croire",
+   "resume": "On juge toutes les religions d'après le modèle chrétien, où l'on appartient parce que l'on croit. Or chez les Romains, en Inde, en Chine, au Japon et dans le judaïsme ancien, ce sont les rites et la conduite qui viennent d'abord. Les croyances suivent, et elles varient.",
+   "sens": "methode",
+   "vise": "L'idée qu'une religion est d'abord une foi en un dieu",
+   "source_citee": "John Scheid, Quand faire, c'est croire ; Philippe Borgeaud ; Sylvie Anne Goldberg (prénom mal transcrit) ; Exode, « nous ferons et nous entendrons »",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-158",
+     "P-020"
+    ],
+    "note": "Hésitation. Aucune entrée ne dit cela. O-158 discute ce qu'est la foi, sans demander si elle est le centre de toute religion. L'idée affaiblit P-020 : si l'on appartient par des rites, compter les fidèles ne compte pas des croyants. Mais l'orateur ne tire pas cette conclusion, et l'argument porte sur la définition d'une religion plus que sur Dieu."
+   },
+   "sources": [
+    "letemps-borgeaud"
+   ]
+  },
+  {
+   "id": "V-12-a03",
+   "minute": "11:19",
+   "qui": "Henri Atlan",
+   "titre": "On peut être juif orthodoxe sans croire au Dieu de la religion",
+   "resume": "Dire « je suis chrétien et athée » n'a pas de sens, dire « je suis juif et athée » en a un, même pour un juif orthodoxe qui étudie et pratique. Le Talmud, quand il règle la conversion, annonce au candidat les malheurs du peuple et quelques commandements, sans lui demander de croire. L'appartenance passe par le peuple, l'étude et la pratique.",
+   "sens": "contre",
+   "vise": "La foi en Dieu comme condition pour être juif, même orthodoxe",
+   "source_citee": "Talmud sur la conversion ; Menachem Kellner, Must a Jew Believe Anything?",
+   "citation": "il n'est pas nécessaire de croire en l'existence de dieu de la religion",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-158",
+     "P-019"
+    ],
+    "note": "Hésitation entre « nouveau » et hors du champ. La raison n'est dans aucune entrée, et O-158 ne lui répond pas. Mais elle ne vise ni l'existence de Dieu ni un de ses attributs : elle vise la place de la foi dans une religion. Limites : le même passage du Talmud parle au candidat des punitions, des récompenses et du monde à venir, ce qui suppose déjà quelqu'un qui juge ; et l'intervenant 2 le relève (a16)."
+   },
+   "sources": [
+    "yevamot-export"
+   ]
+  },
+  {
+   "id": "V-12-a04",
+   "minute": "22:59",
+   "qui": "Henri Atlan, qui rapporte Hasdaï Crescas",
+   "titre": "On ne peut pas commander à quelqu'un de croire",
+   "resume": "Croire ou ne pas croire n'est pas une décision : on ne devient pas convaincu parce qu'on le veut. Un commandement ne peut porter que sur ce qui dépend de nous. Un ordre de croire n'a donc pas de sens, et il ne peut pas figurer parmi les commandements de la Torah.",
+   "sens": "contre",
+   "vise": "L'idée que Dieu ordonne de croire en lui, et par suite que l'incroyance est une désobéissance",
+   "source_citee": "Hasdaï Crescas, contre Maïmonide",
+   "citation": "ne peut pas être le résultat d'une décision de la volonté",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-026",
+     "P-021",
+     "O-158"
+    ],
+    "note": "La raison centrale, « la croyance ne dépend pas de la volonté », n'est dans aucune entrée. O-026 parle d'incroyants sincères pour conclure contre un Dieu aimant ; sa réponse (un délai peut servir la foi) ne dit pas comment on pourrait obéir à un ordre de croire. P-021 effleure le point en une phrase, « croire sur commande », sans le discuter. Le texte de Crescas a été ouvert : il donne bien cette raison et demande même comment une croyance pourrait mériter récompense ou punition. Il ajoute qu'un commandement suppose déjà un commandant connu. À examiner : on peut choisir de chercher, d'écouter ou de fuir une question, et l'ordre peut viser cela. Crescas était lui-même croyant : il refuse l'ordre, pas Dieu."
+   },
+   "sources": [
+    "crescas-export"
+   ]
+  },
+  {
+   "id": "V-12-a05",
+   "minute": "27:07",
+   "qui": "Henri Atlan, qui rapporte Maïmonide",
+   "titre": "Pour Maïmonide, Dieu n'est pas cru mais démontré",
+   "resume": "Chez Maïmonide, dire que Dieu existe, qu'il est un et qu'il n'a pas de corps n'est pas un acte de foi. C'est un savoir, démontré par Aristote, que toute personne raisonnable peut acquérir. Celui qui ne sait pas démontrer doit se fier à ceux qui savent.",
+   "sens": "pour",
+   "vise": "L'existence, l'unité et l'incorporalité de Dieu, connues par la raison",
+   "source_citee": "Maïmonide, Guide des égarés, I, 36 ; Aristote",
+   "citation": "il s'agissait de science d'un savoir certain que tout homme raisonnable",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-004",
+     "O-158"
+    ],
+    "note": "L'idée renvoie aux preuves d'Aristote par le premier moteur, jugées dans P-004. O-158 contient déjà la réponse « la foi s'appuie sur des raisons ». L'orateur rapporte cette position sans la défendre. La longue citation du Guide (I, 36) a été comparée à la traduction de Munk : elle est fidèle."
+   },
+   "sources": [
+    "guide-munk"
+   ]
+  },
+  {
+   "id": "V-12-a06",
+   "minute": "28:08",
+   "qui": "Henri Atlan, qui rapporte le Talmud et Maïmonide",
+   "titre": "Ceux qui suivent l'usage de leurs pères ne sont pas de vrais idolâtres",
+   "resume": "Si le rejet des idoles s'impose à tous les fils de Noé, la plus grande partie de l'humanité semble condamnée. Le Talmud l'évite : les peuples étrangers ne font que garder la coutume de leurs parents. Ils ne sont donc pas jugés comme des idolâtres.",
+   "sens": "pour",
+   "vise": "Le reproche d'injustice fait à un Dieu qui condamnerait ceux qui sont nés ailleurs",
+   "source_citee": "Talmud (Houlin 13b, non nommé) ; Maïmonide, Guide des égarés, I, 36",
+   "citation": "les étrangers ne sont pas idolâtre ils ne font que maintenir",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-028",
+     "O-027",
+     "O-036"
+    ],
+    "note": "C'est la réponse de O-028 dans une autre religion : celui qui ignore sans faute de sa part n'est pas condamné. La citation du Talmud est exacte. À noter : dans le Guide, Maïmonide emploie la formule pour refuser une excuse au juif qui prête un corps à Dieu, pas d'abord pour excuser les peuples."
+   },
+   "sources": [
+    "houlin-export",
+    "guide-munk"
+   ]
+  },
+  {
+   "id": "V-12-a07",
+   "minute": "32:37",
+   "qui": "Henri Atlan, qui rapporte Maïmonide",
+   "titre": "Quand la raison démontre, on lit le verset comme une image",
+   "resume": "La Torah parle de la main de Dieu ou dit qu'il descend. Puisque la raison montre qu'il n'a pas de corps, ces mots sont des images : la Torah parle le langage des hommes. La même règle vaudrait pour le récit de la création si l'éternité du monde était un jour démontrée.",
+   "sens": "methode",
+   "vise": "L'accord entre le texte sacré et la science, contre la lecture littérale",
+   "source_citee": "Maïmonide, Guide des égarés",
+   "citation": "la torah parle un langage humain",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-096",
+     "O-125"
+    ],
+    "note": "C'est la réponse de O-096 (Augustin) et de O-125 (la Bible parle avec les images de son temps), avec un auteur juif. La réplique de O-125 reste valable : il faut une règle claire, sinon on dit « c'est une image » chaque fois que le texte se trompe. Maïmonide met une limite que l'orateur ne donne pas, voir les faits."
+   },
+   "sources": [
+    "guide-munk"
+   ]
+  },
+  {
+   "id": "V-12-a08",
+   "minute": "34:22",
+   "qui": "Henri Atlan",
+   "titre": "Une preuve de Dieu liée à la science d'une époque tombe avec elle",
+   "resume": "Les preuves de Maïmonide s'appuyaient sur la physique et la métaphysique d'Aristote, tenues alors pour la science même. Un ou deux siècles plus tard, cette science a perdu son autorité. Ce qui était un savoir démontré est redevenu un simple article de foi.",
+   "sens": "contre",
+   "vise": "Les preuves de Dieu qui reposent sur la physique de leur temps",
+   "source_citee": "histoire de la réception de Maïmonide",
+   "citation": "après un ou deux siècles toute cette construction s'écroule",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-004",
+     "O-077",
+     "P-007"
+    ],
+    "note": "Hésitation entre « présent » et « meilleure version ». O-077 vise les preuves tirées de l'ignorance ; ici la preuve partait d'une science affirmée, mais fausse. La réplique de P-007 touche le point en une ligne : un bon argument ne dépend pas du détail de la physique du moment. Ce serait un avertissement utile face aux preuves par le Big Bang ou le réglage fin (P-026, P-027). Limite : P-004, telle qu'elle est écrite dans le dossier, n'utilise plus cette physique."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-12-a09",
+   "minute": "35:44",
+   "qui": "Henri Atlan, qui rapporte Nahmanide et la kabbale",
+   "titre": "Un Dieu sans aucun lien avec le corps n'est pas la seule tradition juive",
+   "resume": "Maïmonide dit que les traductions araméennes effacent toujours l'idée d'un corps de Dieu. Nahmanide vérifie verset par verset et montre que ce n'est pas le cas. Pour la kabbale, l'image de Dieu se lit même dans la forme du corps humain, comme le suggère un verset de Job.",
+   "sens": "contre",
+   "vise": "L'incorporalité de Dieu présentée comme un dogme juif évident",
+   "source_citee": "Nahmanide, commentaire de la Torah ; Onkelos ; Job",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-072",
+     "O-039"
+    ],
+    "note": "Hésitation. O-072 attaque l'idée d'une personne sans corps par la logique ; ici la raison vient de l'histoire des textes : la tradition elle-même n'est pas d'accord. Aucune entrée ne le dit. Mais Nahmanide critique une méthode de traduction, il n'affirme pas que Dieu a un corps, et l'orateur parle d'images et de structures, pas d'un corps réel."
+   },
+   "sources": [
+    "ramban-export"
+   ]
+  },
+  {
+   "id": "V-12-a10",
+   "minute": "38:56",
+   "qui": "Henri Atlan",
+   "titre": "La Bible demande un seul culte, elle ne nie pas les autres dieux",
+   "resume": "Au temps du Temple, Israël se distinguait par le culte rendu à une seule divinité, dans un seul lieu. La Bible parle souvent d'autres dieux et dit que celui d'Israël est plus fort. Ce n'est pas encore croire qu'il n'existe qu'un seul Dieu. Beaucoup de philosophes grecs et romains étaient, eux, déjà monothéistes.",
+   "sens": "contre",
+   "vise": "Le monothéisme comme révélation propre à Israël dès l'origine",
+   "source_citee": "Bible, versets non précisés",
+   "citation": "on dit que le dieu d'israël était plus fort que tous les autres",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-113",
+     "O-031"
+    ],
+    "note": "C'est O-113, avec d'autres exemples. Des versets vont dans ce sens, comme Exode 15, 11 et 18, 11. La réponse de O-113 vaut aussi : une idée découverte peu à peu peut être vraie, et son histoire ne dit pas si Dieu existe."
+   },
+   "sources": [
+    "exode-export",
+    "S-275"
+   ]
+  },
+  {
+   "id": "V-12-a11",
+   "minute": "44:50",
+   "qui": "Henri Atlan",
+   "titre": "De l'Infini on ne peut rien dire, pas même qu'il est une personne",
+   "resume": "Les noms hébreux que l'on traduit par « Dieu » désignent, pour les kabbalistes, des aspects abstraits projetés sur les forces de la nature. Au-delà il y a l'Infini, dont on ne peut rien affirmer : ni qu'il est une personne, ni même qu'il existe. Il ressemble plus au brahman hindou, à l'Un des néoplatoniciens ou à la substance de Spinoza qu'au Dieu des croyants.",
+   "sens": "contre",
+   "vise": "Le Dieu personnel des religions",
+   "source_citee": "la kabbale ; le Gaon de Vilna ; Spinoza ; les néoplatoniciens",
+   "citation": "on ne peut même pas dire qu'il existe",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-072",
+     "O-039",
+     "O-154"
+    ],
+    "note": "Hésitation entre « présent » et « nouveau ». La raison, « un infini ne supporte aucune description, donc pas celle d'une personne », n'est l'argument d'aucune entrée. Mais la réponse de O-039 en couvre une partie (critiquer les images de Dieu purifie l'idée de Dieu), et O-154 pose la question inverse : si l'on ne peut rien en dire, qu'affirme-t-on encore ? L'orateur donne surtout une description et peu de raisons. La même prémisse sert à un croyant dans V-11-a20. La source citée va moins loin, voir les faits."
+   },
+   "sources": [
+    "hidabroot-gaon"
+   ]
+  },
+  {
+   "id": "V-12-a12",
+   "minute": "47:19",
+   "qui": "Henri Atlan",
+   "titre": "La foi est une expérience intime, elle ne peut pas être une condition rationnelle",
+   "resume": "La foi mérite le respect quand elle reste tolérante, mais elle est subjective et assez mystérieuse. On l'a ou on ne l'a pas, on la gagne ou on la perd, et on ne peut guère la transmettre à un autre. Une étude qui ne l'exige pas au départ, comme celle de la kabbale, serait donc plus rationnelle.",
+   "sens": "contre",
+   "vise": "La foi comme point de départ obligé de l'étude et de la pratique",
+   "source_citee": "aucune",
+   "citation": "un phénomène essentiellement subjectif",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-158",
+     "P-019",
+     "O-037"
+    ],
+    "note": "Même raison que O-158 : croire sans pouvoir montrer n'est pas une méthode. O-037 dit aussi que l'expérience intérieure ne fait autorité que pour celui qui la vit. P-019 est la réponse croyante : une croyance peut être raisonnable sans être démontrable à tous. Un texte de kabbale repose lui aussi sur des points de départ non démontrés."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-12-a13",
+   "minute": "53:49",
+   "qui": "Henri Atlan, qui rapporte le Maharal de Prague",
+   "titre": "Un infini ne peut pas donner un message directement à un homme fini",
+   "resume": "La Michna dit que Moïse a reçu la Torah « du Sinaï », pas « de Dieu ». L'explication serait celle-ci : une sagesse infinie ne peut pas passer telle quelle dans un esprit fini, même très grand. La Torah de Moïse est donc une porte d'entrée, que l'étude des maîtres renouvelle, et non le texte de Dieu à l'état pur.",
+   "sens": "contre",
+   "vise": "La dictée directe d'un texte sacré par Dieu",
+   "source_citee": "Maharal de Prague, sur la Michna Avot 1, 1",
+   "citation": "il est inconcevable que ce soit donnée directement à un homme",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-112",
+     "O-029",
+     "O-039"
+    ],
+    "note": "La raison centrale, la distance entre un auteur infini et un lecteur fini, n'est dans aucune entrée. O-112 parle de l'auteur humain du Pentateuque, à partir d'indices dans le texte ; sa réponse (l'inspiration ne dépend pas d'un auteur unique) ne traite pas cette impossibilité. O-029 et M-07 disent pourquoi Dieu passerait par des intermédiaires, pas qu'il y serait obligé. L'argument vaut contre toute dictée mot à mot, donc aussi pour le Coran. À examiner : un être tout-puissant peut adapter un message à celui qui l'écoute, et une parole finie d'un auteur infini n'est pas contradictoire. Le Maharal donne d'autres raisons que celle-là, voir les faits."
+   },
+   "sources": [
+    "maharal-export"
+   ]
+  },
+  {
+   "id": "V-12-a14",
+   "minute": "59:03",
+   "qui": "intervenant 1 (public)",
+   "titre": "Tout un peuple est sorti d'Égypte et le célèbre chaque année depuis",
+   "resume": "Un auditeur répond au conférencier : ce n'est pas l'invention d'un philosophe du Moyen Âge. Un peuple entier est sorti d'Égypte et a reçu les commandements au Sinaï. Ses descendants le célèbrent en famille tous les ans depuis plus de trois mille ans.",
+   "sens": "pour",
+   "vise": "La réalité de la sortie d'Égypte et du don de la Torah, garantie par la mémoire du peuple",
+   "source_citee": "la fête de Pâque ; la date traditionnelle de l'an 2448",
+   "citation": "nous célébrons cet événement tous les ans",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-146",
+     "O-102",
+     "O-101"
+    ],
+    "note": "Même argument que V-11-a02, la révélation devant tout un peuple, connue comme argument du Kouzari. Cette version insiste sur la transmission : une fête célébrée chaque année par des familles entières. Aucune des 225 entrées ne dit qu'une mémoire nationale ne peut pas être inventée. O-102 discute les traces de l'Exode et O-146 les témoins d'un miracle, sans répondre à ce point. À examiner : une fête peut naître ou changer de sens avec le temps, et la Bible raconte elle-même une interruption, voir les faits."
+   },
+   "sources": [
+    "rois-export",
+    "S-260"
+   ]
+  },
+  {
+   "id": "V-12-a15",
+   "minute": "59:44",
+   "qui": "intervenant 1 (public)",
+   "titre": "Un commandement suppose quelqu'un qui commande",
+   "resume": "On parle de commandements. Le mot n'a de sens que s'il y a un commandant. Celui qui met ses phylactères le matin prononce d'ailleurs le nom de Dieu : pratiquer, c'est déjà s'adresser à lui.",
+   "sens": "pour",
+   "vise": "Un Dieu personnel, auteur des commandements",
+   "source_citee": "la bénédiction du matin ; les 613 commandements",
+   "citation": "commandement signifie qu'il ya un commandant",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-011",
+     "O-162"
+    ],
+    "note": "Même raison que P-011 : une obligation vient d'une personne qui a autorité. Ici elle porte sur des lois religieuses et non sur la morale. La réponse est proche de celle de O-162 : une règle peut s'imposer sans auteur divin, ou venir d'hommes. Le mot montre ce que croyaient ceux qui l'emploient, pas que le commandant existe. Crescas part de la même prémisse pour dire que croire ne peut pas être un commandement (a04)."
+   },
+   "sources": [
+    "crescas-export"
+   ]
+  },
+  {
+   "id": "V-12-a16",
+   "minute": "1:02:20",
+   "qui": "intervenant 2 (public)",
+   "titre": "Des sacrifices et des punitions supposent quelqu'un en face",
+   "resume": "Dans le judaïsme ancien, on offrait des sacrifices, donc à quelqu'un. On craignait d'être puni si l'on n'observait pas les commandements, donc par quelqu'un. La foi en un être supérieur est là depuis l'origine, même sans liste de dogmes.",
+   "sens": "pour",
+   "vise": "La thèse d'un judaïsme ancien fait de rites sans croyance",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-113",
+     "P-020"
+    ],
+    "note": "Hésitation. Aucune entrée ne dit qu'une pratique contient une croyance cachée. C'est une bonne objection à a02 et a03, mais elle porte sur l'histoire du judaïsme, pas sur l'existence de Dieu. Le conférencier répond que l'on sacrifiait au Dieu d'Israël, comme d'autres à leurs dieux, sans affirmer qu'il est le seul : cela rejoint O-113 et accorde l'essentiel à l'objection."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-12-a17",
+   "minute": "1:08:01",
+   "qui": "Henri Atlan",
+   "titre": "Les religions qui se disent seules vraies entrent en rivalité",
+   "resume": "Le christianisme et l'islam se sont présentés comme la vraie religion et sont entrés aussitôt en concurrence avec le judaïsme. L'hostilité contre les juifs y a été plus forte que dans des sociétés à plusieurs dieux, où chacun garde les siens. L'orateur nuance : il y avait aussi une hostilité romaine, surtout politique.",
+   "sens": "contre",
+   "vise": "Les monothéismes qui prétendent détenir seuls la vérité",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-166",
+     "O-167",
+     "O-032"
+    ],
+    "note": "C'est l'idée de O-166 : la foi rend l'ennemi mauvais et le compromis difficile. Les réponses de O-166 et O-167 s'appliquent : les conflits ont plusieurs causes, et la faute des hommes ne dit rien de l'existence de Dieu. L'orateur rappelle lui-même plus loin des violences contre les juifs à l'époque romaine, avant l'empire chrétien."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-12-a18",
+   "minute": "1:11:18",
+   "qui": "Henri Atlan",
+   "titre": "« Dieu me l'ordonne » ferme la discussion",
+   "resume": "Quand une identité repose sur des conduites, on peut négocier avec la société, et le judaïsme admet que la loi du pays l'emporte. Quand elle repose sur un dogme, celui qui dit obéir à Dieu n'a plus rien à discuter.",
+   "sens": "contre",
+   "vise": "L'autorité d'un ordre divin dans la vie commune",
+   "source_citee": "principe talmudique : la loi du pays est la loi",
+   "citation": "on peut plus rien dire il n'y a pas de discussion possible",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-165",
+     "O-166"
+    ],
+    "note": "Même raison que O-165 : une obéissance sans condition remplace le jugement. La réponse de O-165 vaut ici : un croyant peut juger qu'un ordre injuste ne vient pas de Dieu. Une conduite obligatoire peut d'ailleurs être aussi peu négociable qu'une croyance."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "13:07",
+   "qui": "Henri Atlan",
+   "affirmation": "Le mot hébreu dat, qui veut dire religion aujourd'hui, apparaît pour la première fois dans le livre d'Esther, au sens de décret du roi de Perse",
+   "constat": "imprecis",
+   "explication": "Dans Esther, le mot désigne bien la loi ou le décret royal (1, 8 ; 1, 19 ; 3, 14). Mais il est aussi dans la partie araméenne d'Esdras, un livre lié lui aussi à la cour de Perse, où il désigne la loi du Dieu du ciel (7, 12 ; 7, 14 ; 7, 26). Il sert donc déjà pour une loi religieuse. Il figure enfin dans Deutéronome 33, 2, un verset difficile. Le sens est « loi », pas « foi » : l'idée principale de l'orateur tient. L'origine perse du mot n'a pas été contrôlée.",
+   "sources": [
+    "esdras-export"
+   ]
+  },
+  {
+   "minute": "18:23",
+   "qui": "Henri Atlan, qui suit Philippe Borgeaud",
+   "affirmation": "Cicéron fait venir le mot religion de relire, recueillir avec soin, et non de relier",
+   "constat": "exact",
+   "explication": "Cicéron le dit dans La Nature des dieux (II, 72) : sont appelés religieux ceux qui reprennent avec soin et comme en relisant tout ce qui touche au culte des dieux. Une étymologie donnée par un auteur ancien n'est pas pour autant la bonne aux yeux des linguistes.",
+   "sources": [
+    "ciceron-dnd"
+   ]
+  },
+  {
+   "minute": "22:15",
+   "qui": "Henri Atlan, qui suit Menachem Kellner",
+   "affirmation": "Maïmonide est le seul à compter des articles de foi parmi les 613 commandements ; on n'en trouve chez aucun autre décisionnaire",
+   "constat": "faux",
+   "explication": "Trois recueils médiévaux de commandements au moins le font aussi. Le Sefer HaHinoukh a pour commandement 25 de croire que le monde a un seul Dieu. Le Sefer Mitsvot Gadol commence ses commandements positifs par celui de croire que c'est Dieu qui a donné la Torah au Sinaï. Le Sefer Mitsvot Katan commence par savoir que celui qui a créé le ciel et la terre gouverne seul. L'orateur répète ce point à 1:13:22 en invitant à vérifier. Il reste vrai que Crescas et d'autres ont refusé de compter la foi comme un commandement.",
+   "sources": [
+    "mitsvot-export",
+    "crescas-export"
+   ]
+  },
+  {
+   "minute": "24:41",
+   "qui": "Henri Atlan",
+   "affirmation": "Le texte du Talmud sur la conversion ne demande nulle part au candidat de croire ; Maïmonide ajoute cette exigence",
+   "constat": "exact",
+   "explication": "Le texte de Yevamot 47a rappelle les malheurs d'Israël, accepte aussitôt le candidat, puis lui apprend quelques commandements, les punitions et les récompenses. Aucune profession de foi n'est demandée, même si l'on parle du monde à venir. Maïmonide reprend ce texte et ajoute que l'on enseigne d'abord, et longuement, l'unité de Dieu et l'interdit des idoles.",
+   "sources": [
+    "yevamot-export"
+   ]
+  },
+  {
+   "minute": "33:57",
+   "qui": "Henri Atlan",
+   "affirmation": "Maïmonide dit que, si Aristote avait démontré l'éternité du monde, il faudrait lire la Genèse comme une métaphore",
+   "constat": "imprecis",
+   "explication": "Guide des égarés, II, 25 est plus partagé. Maïmonide dit bien que les portes de l'interprétation ne sont pas fermées et que l'éternité n'est pas démontrée. Il accepterait une lecture imagée pour l'éternité selon Platon. Mais pour l'éternité selon Aristote, où tout arrive par nécessité, il écrit que cela détruirait la base de la religion et ses miracles, et que, si elle était démontrée, toute la religion tomberait. L'accord avec la science a donc chez lui une limite.",
+   "sources": [
+    "guide-munk"
+   ]
+  },
+  {
+   "minute": "35:44",
+   "qui": "Henri Atlan",
+   "affirmation": "Nahmanide montre, verset par verset, que les traductions araméennes n'écartent pas toujours l'idée d'un corps de Dieu, contre ce que dit Maïmonide",
+   "constat": "exact",
+   "explication": "Le commentaire de Nahmanide sur Genèse 46, 1 fait bien cela. Il relève qu'Onkelos traduit mot à mot la main droite, le doigt ou les yeux de Dieu, et qu'il adapte ailleurs des versets sans aucun risque de ce genre. Il conclut que la règle proposée par Maïmonide n'est pas celle du traducteur. Il ne dit pas pour autant que Dieu a un corps.",
+   "sources": [
+    "ramban-export"
+   ]
+  },
+  {
+   "minute": "48:01",
+   "qui": "Henri Atlan",
+   "affirmation": "Selon le Gaon de Vilna, on ne peut même pas dire de l'Infini qu'il existe",
+   "constat": "imprecis",
+   "explication": "Le passage a été lu dans une citation, pas dans l'édition. Il interdit en effet de penser l'Infini et de lui donner même le titre d'existence nécessaire. Mais le même passage dit que nous connaissons sa volonté et sa providence par ses actes, et il bénit son nom. Refuser une description n'est donc pas chez lui remplacer le Dieu de la religion par un principe sans volonté.",
+   "sources": [
+    "hidabroot-gaon"
+   ]
+  },
+  {
+   "minute": "53:49",
+   "qui": "Henri Atlan",
+   "affirmation": "Le Maharal explique que Moïse a reçu la Torah du Sinaï, et non de Dieu, parce qu'un infini ne peut rien donner directement à un homme fini",
+   "constat": "imprecis",
+   "explication": "Le Maharal pose bien la question, au début de son commentaire sur Avot. Dans les paragraphes lus, ses raisons sont autres. Dieu donne la sagesse à tous et n'est pas le maître particulier de Moïse, et parler d'un lien de maître à élève manquerait de respect envers Dieu. Il écrit même que Moïse a appris de Dieu, sans en être digne, et que la voix venait au Sinaï puis à lui. Il y a donc une distance entre les deux, mais pas une impossibilité.",
+   "sources": [
+    "maharal-export"
+   ]
+  },
+  {
+   "minute": "59:03",
+   "qui": "intervenant 1 (public)",
+   "affirmation": "Le peuple juif célèbre la sortie d'Égypte tous les ans depuis plus de trois mille ans",
+   "constat": "imprecis",
+   "explication": "La fête est très ancienne, mais la Bible ne décrit pas une pratique sans coupure. Selon 2 Rois 22 et 23, un rouleau de la Loi est retrouvé dans le Temple sous le roi Josias, qui s'alarme que les ancêtres ne l'aient pas suivi. Le texte ajoute qu'aucune Pâque semblable n'avait été célébrée depuis le temps des Juges. La date de l'an 2448 est traditionnelle ; aucune trace directe de l'Exode n'est connue.",
+   "sources": [
+    "rois-export",
+    "S-260"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "6:04",
+   "lu": "la religion juive est une création relativement b sentent",
+   "probable": "une création relativement récente",
+   "effet": "Argument a01 : confirmé par la suite, « instituée au Moyen Âge »"
+  },
+  {
+   "minute": "10:18",
+   "lu": "il en est de même du judaïsme biblique est à munich",
+   "probable": "du judaïsme biblique et talmudique",
+   "effet": "Argument a02 : précise de quel judaïsme il parle"
+  },
+  {
+   "minute": "10:38",
+   "lu": "s'inspire de la formule biblique nascimbeni chemin",
+   "probable": "naassé vé-nichma, « nous ferons et nous entendrons » (Exode 24, 7)",
+   "effet": "Argument a02 : traduction donnée juste après, sans doute sur le sens"
+  },
+  {
+   "minute": "13:28",
+   "lu": "pour la première fois que dans le midi latestère",
+   "probable": "la Méguilat Esther, le livre d'Esther",
+   "effet": "Fait sur le mot dat : lecture sûre, le roi de Perse est nommé ensuite"
+  },
+  {
+   "minute": "18:23",
+   "lu": "n'ont pas de libérer mais de les gérer",
+   "probable": "non pas de ligare (relier) mais de legere (recueillir, relire)",
+   "effet": "Fait sur Cicéron : confirmé par le texte latin"
+  },
+  {
+   "minute": "20:08",
+   "lu": "aux environs des 9e et 10e siècle avec sa diagonale",
+   "probable": "avec Saadia Gaon",
+   "effet": "Argument a01 : même nom déformé à 1:13:22 et 1:14:08"
+  },
+  {
+   "minute": "21:12",
+   "lu": "mister you believe in sync est ce qu'un juif doit croire",
+   "probable": "Must a Jew Believe Anything?, livre de Menachem Kellner",
+   "effet": "Arguments a01 et a03 : titre traduit par l'orateur, lecture sûre"
+  },
+  {
+   "minute": "22:37",
+   "lu": "et razai trescases qui lui est un chef de la communauté de saragosse",
+   "probable": "Hasdaï Crescas",
+   "effet": "Argument a04 : le lieu, l'époque et la critique d'Aristote confirment le nom"
+  },
+  {
+   "minute": "36:48",
+   "lu": "au contraire le tlm eloïne cd de la bible",
+   "probable": "le tsélem Elohim de la Bible, l'image de Dieu",
+   "effet": "Argument a09 : traduit dans la phrase suivante"
+  },
+  {
+   "minute": "47:40",
+   "lu": "de la théologie en étapes sont laides sauf l'infini donc",
+   "probable": "de la théologie en est absent ; seul l'Ein Sof, l'Infini, y est",
+   "effet": "Argument a11 : phrase clé, début mal lisible ; le sens est donné par la suite"
+  },
+  {
+   "minute": "48:01",
+   "lu": "suivant le gang vilna grands alpinistes au xviiie siècle",
+   "probable": "suivant le Gaon de Vilna, grand talmudiste au XVIIIe siècle",
+   "effet": "Argument a11 et fait lié : nom sûr"
+  },
+  {
+   "minute": "53:49",
+   "lu": "le maroc de prague s'arrête sur la première phase",
+   "probable": "le Maharal de Prague s'arrête sur la première phrase",
+   "effet": "Argument a13 : nom sûr, aussi déformé en « moral de pâques » à 54:50"
+  }
+ ],
+ "limites": "Sous-titres automatiques seuls, sans ponctuation ; noms propres et mots hébreux très déformés. Minutes calées sur des blocs de vingt secondes. Classement « neutre » : l'orateur écarte le Dieu personnel des religions comme condition du judaïsme, mais il ne soutient pas que Dieu n'existe pas. C'est surtout une leçon d'histoire : plusieurs arguments rapportent un auteur ancien, et la colonne « qui » le dit. Une lecture inversée d'une maxime (49:08, « ce qui est au-dessus provient de toi ») n'a pas été comptée, faute de raison donnée pour la croire vraie. La plupart des questions du public ne contiennent pas d'argument. Les livres de Borgeaud, Scheid, Goldberg et Kellner n'ont pas été ouverts. Les textes juifs ont été lus dans l'export public de Sefaria ; le texte du Maharal et celui de Crescas en hébreu.",
+ "sources": [
+  {
+   "cle": "letemps-borgeaud",
+   "reference": "« Quand la religion n'existait pas encore », compte rendu de P. Borgeaud, Aux origines de l'histoire des religions (Seuil, 2004), Le Temps",
+   "domaine": "histoire des religions",
+   "statut": "verifie",
+   "url": "https://www.letemps.ch/culture/religion-nexistait",
+   "controle": "2026-12-28, CLAUDE, article lu : pratique avant dogme chez les Grecs et les Romains, religion au sens propre apparue avec le christianisme ; la longue citation faite par l'orateur n'a pas été comparée au livre (T-10, V-12)"
+  },
+  {
+   "cle": "yevamot-export",
+   "reference": "Talmud de Babylone, Yevamot 47a, trad. anglaise William Davidson ; Maïmonide, Mishneh Torah, Unions interdites 14, 1-2, trad. E. Touger, export public de Sefaria",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Seder%20Nashim/Yevamot/English/merged.json ; https://storage.googleapis.com/sefaria-export/json/Halakhah/Mishneh%20Torah/Sefer%20Kedushah/Mishneh%20Torah%2C%20Forbidden%20Intercourse/English/merged.json",
+   "controle": "2026-12-28, CLAUDE, passages lus : accueil du candidat sans profession de foi, punitions et monde à venir ; ajout de Maïmonide sur l'unité de Dieu (T-10, V-12)"
+  },
+  {
+   "cle": "crescas-export",
+   "reference": "Hasdaï Crescas, Or Hachem (Lumière de l'Éternel), introduction et II, 5, 5, texte hébreu et introduction en anglais, export public de Sefaria",
+   "domaine": "philosophie juive, texte primaire",
+   "statut": "verifie",
+   "url": "https://storage.googleapis.com/sefaria-export/json/Jewish%20Thought/Rishonim/Ohr%20Hashem/Hebrew/merged.json ; https://storage.googleapis.com/sefaria-export/json/Jewish%20Thought/Rishonim/Ohr%20Hashem/English/merged.json",
+   "controle": "2026-12-28, CLAUDE, passages lus : pas de commandement sans commandant déjà connu, un commandement ne porte que sur ce qui dépend du choix, trois raisons pour dire que la croyance n'en dépend pas (T-10, V-12)"
+  },
+  {
+   "cle": "guide-munk",
+   "reference": "Maïmonide, Guide des égarés, trad. S. Munk, Paris, 1856, I, 36 et II, 25, export public de Sefaria",
+   "domaine": "philosophie juive, texte primaire",
+   "statut": "verifie",
+   "url": "https://storage.googleapis.com/sefaria-export/json/Jewish%20Thought/Rishonim/Guide%20for%20the%20Perplexed/English/Guide%20des%20%C3%A9gar%C3%A9s%2C%20trans.%20by%20Salomon%20Munk%2C%20Paris%2C%201856%20%5Bfr%5D.json",
+   "controle": "2026-12-28, CLAUDE, fin de I, 36 et II, 25 lus en français : incroyance pire que l'idolâtrie, usage des pères ; éternité non démontrée, lecture imagée possible selon Platon, religion renversée selon Aristote (T-10, V-12)"
+  },
+  {
+   "cle": "houlin-export",
+   "reference": "Talmud de Babylone, Houlin 13b, trad. anglaise William Davidson, export public de Sefaria",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Seder%20Kodashim/Chullin/English/merged.json",
+   "controle": "2026-12-28, CLAUDE, phrase lue : les étrangers hors de la terre d'Israël ne sont pas idolâtres, ils gardent la coutume de leurs ancêtres (T-10, V-12)"
+  },
+  {
+   "cle": "ramban-export",
+   "reference": "Nahmanide, commentaire sur Genèse 46, 1, trad. anglaise, export public de Sefaria",
+   "domaine": "exégèse juive, texte primaire",
+   "statut": "verifie",
+   "url": "https://storage.googleapis.com/sefaria-export/json/Tanakh/Rishonim%20on%20Tanakh/Ramban/Torah/Ramban%20on%20Genesis/English/merged.json",
+   "controle": "2026-12-28, CLAUDE, une grande partie de la discussion sur Onkelos et Maïmonide lue : contre-exemples de la main, du doigt et des yeux (T-10, V-12)"
+  },
+  {
+   "cle": "exode-export",
+   "reference": "Exode 15, 11 et 18, 11, trad. JPS révisée, export public de Sefaria",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://storage.googleapis.com/sefaria-export/json/Tanakh/Torah/Exodus/English/THE%20JPS%20TANAKH%20Gender-Sensitive%20Edition.json",
+   "controle": "2026-12-28, CLAUDE, deux versets lus : nul n'est comme toi parmi les êtres célestes ; plus grand que tous les dieux (T-10, V-12)"
+  },
+  {
+   "cle": "hidabroot-gaon",
+   "reference": "Gaon de Vilna, Likoutei HaGra, passage sur le tsimtsoum, cité en hébreu dans une réponse du site Hidabroot, question 14410",
+   "domaine": "kabbale",
+   "statut": "verifie",
+   "url": "https://www.hidabroot.org/question/14410",
+   "controle": "2026-12-28, CLAUDE, citation lue en hébreu : interdit de penser l'Infini et de lui donner même le titre d'existence nécessaire, volonté et providence connues par ses actes ; source de seconde main, édition non ouverte (T-10, V-12)"
+  },
+  {
+   "cle": "maharal-export",
+   "reference": "Maharal de Prague, Derekh Hayyim, sur Avot 1, 1, texte hébreu, export public de Sefaria",
+   "domaine": "exégèse juive, texte primaire",
+   "statut": "verifie",
+   "url": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Acharonim%20on%20Mishnah/Derekh%20Chayyim/Hebrew/merged.json",
+   "controle": "2026-12-28, CLAUDE, début du commentaire lu en hébreu : pourquoi « du Sinaï », Dieu maître de tous et non de Moïse seul, respect dû à Dieu ; le reste du livre n'a pas été lu (T-10, V-12)"
+  },
+  {
+   "cle": "rois-export",
+   "reference": "2 Rois 22, 8-13 et 23, 21-23, trad. JPS révisée, export public de Sefaria",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://storage.googleapis.com/sefaria-export/json/Tanakh/Prophets/II%20Kings/English/THE%20JPS%20TANAKH%20Gender-Sensitive%20Edition.json",
+   "controle": "2026-12-28, CLAUDE, versets lus : rouleau retrouvé, ancêtres qui n'ont pas obéi, aucune Pâque semblable depuis les Juges (T-10, V-12)"
+  },
+  {
+   "cle": "esdras-export",
+   "reference": "Esther 1, 3, 4, 8 et 9, Esdras 7 et Deutéronome 33, 2, texte hébreu et araméen, export public de Sefaria",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://storage.googleapis.com/sefaria-export/json/Tanakh/Writings/Ezra/Hebrew/merged.json ; https://storage.googleapis.com/sefaria-export/json/Tanakh/Writings/Esther/Hebrew/merged.json",
+   "controle": "2026-12-28, CLAUDE, emplois du mot dat relevés par script puis lus : décret royal dans Esther, loi du Dieu du ciel dans Esdras 7 (T-10, V-12)"
+  },
+  {
+   "cle": "ciceron-dnd",
+   "reference": "Cicéron, De natura deorum, II, 72, texte latin, The Latin Library",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://www.thelatinlibrary.com/cicero/nd2.shtml",
+   "controle": "2026-12-28, CLAUDE, passage lu en latin : religiosi ex relegendo (T-10, V-12)"
+  },
+  {
+   "cle": "mitsvot-export",
+   "reference": "Sefer HaHinoukh, commandement 25 (trad. anglaise) ; Sefer Mitsvot Gadol, commandements positifs, liste, n° 1 (hébreu) ; Sefer Mitsvot Katan, liste, premier jour (hébreu), export public de Sefaria",
+   "domaine": "droit juif, texte primaire",
+   "statut": "verifie",
+   "url": "https://storage.googleapis.com/sefaria-export/json/Halakhah/Sifrei%20Mitzvot/Sefer%20HaChinukh/English/merged.json ; https://storage.googleapis.com/sefaria-export/json/Halakhah/Sifrei%20Mitzvot/Sefer%20Mitzvot%20Gadol/Hebrew/merged.json ; https://storage.googleapis.com/sefaria-export/json/Halakhah/Sifrei%20Mitzvot/Sefer%20Mitzvot%20Katan/Hebrew/merged.json",
+   "controle": "2026-12-28, CLAUDE, trois passages lus : croire en un seul Dieu, croire que Dieu a donné la Torah, savoir que le créateur gouverne seul (T-10, V-12)"
+  }
+ ]
+}
