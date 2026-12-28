@@ -17,7 +17,7 @@ tags: [methode, dieu, debat, religions]
 
 **La question :** une fois ce point admis, quelle tradition les faits appuient-ils le mieux, et que reste-t-il de chaque argument quand les trois autres l'ont attaqué ?
 
-La section 1 a été écrite et enregistrée dans Git **avant le débat**. Ce qui change ensuite est noté dans « Écarts aux règles ».
+La section 1 a été écrite et enregistrée dans Git **avant le débat**. La partie « Les mots et leur sens » a été ajoutée à la demande de l'humain quelques minutes après un premier lancement, arrêté pour cela : aucun argument n'avait encore été rendu, et les avocats ont recommencé avec la règle complète. Ce qui change ensuite est noté dans « Écarts aux règles ».
 
 ## 1. Règles
 
@@ -55,7 +55,7 @@ Une équipe présente au moins un argument par domaine, ou dit « je passe » av
 1. **Ouverture.** Sept avocats, sans se voir, présentent leurs arguments avec leurs sources. Chaque argument dit ce qu'il favorise **par rapport aux trois autres** et reconnaît sa limite.
 2. **Attaque.** Chaque équipe lit tout. Chaque argument reçoit une attaque, d'un adversaire désigné par un tour de rôle fixe. Chaque équipe pose aussi une question croisée à chacune des trois autres. L'attaquant peut dire « je concède ».
 3. **Défense.** L'équipe visée répond à tout, et déclare chaque argument `maintenu`, `nuance` ou `retire`.
-4. **Contrôle des faits.** Quatre vérificateurs neutres, un par dossier, rouvrent les sources des faits décisifs, chez l'attaqué comme chez l'attaquant.
+4. **Contrôle des faits et de la langue.** Quatre vérificateurs neutres, un par dossier, rouvrent les sources des faits décisifs, chez l'attaqué comme chez l'attaquant. Deux philologues neutres, un pour l'hébreu, l'araméen et le grec, un pour l'arabe et le sanskrit, contrôlent les mots, les traductions et le contexte.
 5. **Jugement.** Deux juges de fournisseurs différents (Claude et Codex) notent tout séparément, dans un ordre tiré au sort, le même pour les deux.
 
 ### Les faits
@@ -66,6 +66,17 @@ Une équipe présente au moins un argument par domaine, ou dit « je passe » av
 - Constat des vérificateurs : `exact`, `imprecis`, `faux` ou `non_verifiable`. `faux` exige une source ouverte.
 - On critique des idées et des textes, jamais des croyants.
 - Aucun service payant.
+
+### Les mots et leur sens
+
+Demandé par l'humain : partir de bonnes traductions, du sens réel des mots, et du contexte.
+
+- **La langue d'origine d'abord.** Un verset qui sert d'argument est lu en hébreu, araméen, grec, arabe ou sanskrit. Une traduction moderne ne suffit pas.
+- **Pour chaque mot décisif :** le mot d'origine, ses sens attestés dans un dictionnaire savant ouvert, son emploi ailleurs dans le même livre, et au moins deux traductions reconnues quand elles divergent.
+- **Le contexte :** ce qui précède et ce qui suit, qui parle, à qui, et dans quel genre de texte (loi, poème, récit, vision).
+- **Pas d'anachronisme.** Un sens apparu après le texte, ou né d'une découverte moderne, n'est pas prêté à l'auteur ancien.
+- **Traduction, lecture traditionnelle et sens du texte sont trois choses.** On dit laquelle on utilise. Une lecture traditionnelle est légitime dans sa tradition, mais ne prouve rien aux autres équipes.
+- Un argument qui dépend d'un choix de traduction le dit.
 
 ### L'échelle
 
