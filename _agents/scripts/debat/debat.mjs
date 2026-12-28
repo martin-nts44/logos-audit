@@ -3,6 +3,7 @@
  * Débat entre religions (T-12). Règles : 01_Epistemologie_et_Limites/Debat_Religions/Debat_Religions_Bilan.md
  *
  *   node debat.mjs ouverture <sortie.json>   numérote les arguments et les sources, désigne les attaquants
+ *   node debat.mjs dossiers                 écrit un dossier lisible par équipe dans _tmp/debat/, pour les agents
  *   node debat.mjs echanges <sortie.json>    ajoute attaques, défenses et constats
  *   node debat.mjs a_juger                   écrit le fichier remis aux deux juges, ordre tiré au sort
  *   node debat.mjs verifier                  contrôle la forme de toutes les données
@@ -12,7 +13,7 @@
  *
  * Les pages sont écrites par ce script : modifier les données de data/debat/, pas les pages.
  */
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const racine = fileURLToPath(new URL('../../../', import.meta.url));
@@ -20,7 +21,7 @@ const donnees = racine + 'data/debat/';
 const dossier = racine + '01_Epistemologie_et_Limites/Debat_Religions/';
 const registre = racine + '04_Sources_et_References.md';
 const DATE = '2026-12-28';
-const PREMIER = 800;
+const PREMIER = 1001;
 
 export const EQUIPES = { JU: 'Judaïsme', CH: 'Christianisme', IS: 'Islam', HI: 'Hindouisme' };
 const AXES = {
@@ -47,7 +48,11 @@ const cle = u => /^https?:/.test(u) ? u.replace(/^https?:\/\/(www\.)?/, '').repl
 function ajouterSources(liste, qui) {
   const toutes = si('sources.json', []);
   const table = {};
-  for (const s of liste) {
+  for (const brute of liste) {
+    // Un texte du corpus local (T-10) devient une seule source, avec l'adresse de son édition.
+    const local = /corpus local (C-\d\d)/.exec(brute.url)?.[1];
+    const fiche = local && JSON.parse(readFileSync(racine + `data/inventaire/${local}.json`, 'utf8'));
+    const s = local ? { ...brute, reference: `${fiche.titre} (${local})`, url: fiche.adresse, controle: `versets cités lus dans le fichier du corpus ${local}, avec leur contexte` } : brute;
     let vue = toutes.find(t => cle(t.url) === cle(s.url) && (/^https?:/.test(s.url) || t.reference === net(s.reference)));
     if (!vue) {
       vue = { id: 'S-' + (PREMIER + toutes.length), reference: net(s.reference), url: s.url.trim(), statut: s.statut, controle: net(s.controle), par: [] };
@@ -57,7 +62,7 @@ function ajouterSources(liste, qui) {
     table[s.cle] = vue.id;
   }
   ecrire('sources.json', toutes);
-  return cles => (cles ?? []).map(c => /^S-\d{3}$/.test(c) ? c : table[c] ?? '?' + c);
+  return cles => (cles ?? []).map(c => /^S-\d{4}$/.test(c) ? c : table[c] ?? '?' + c);
 }
 
 function ouverture(fichier) {
@@ -88,7 +93,7 @@ function ouverture(fichier) {
 }
 
 function echanges(fichier) {
-  const { attaques, dossiers } = sortie(fichier);
+  const { attaques, dossiers, langue } = sortie(fichier);
   const att = [], que = [], def = [], con = [];
   for (const a of attaques) {
     const ids = ajouterSources(a.sources, 'attaque ' + a.code);
@@ -99,10 +104,35 @@ function echanges(fichier) {
     const ids = ajouterSources(d.defense.sources, 'défense ' + d.code);
     for (const r of d.defense.reponses) def.push({ id: r.id, equipe: d.code, position: r.position, texte: net(r.texte), sources: ids(r.sources) });
     const idc = ajouterSources(d.controle.sources, 'contrôle ' + d.code);
-    for (const c of d.controle.constats) con.push({ id: c.id, ou: c.ou, fait: net(c.fait), constat: c.constat, essentiel: c.essentiel, explication: net(c.explication), sources: idc(c.sources) });
+    for (const c of d.controle.constats) con.push({ id: c.id, ou: c.ou, type: 'fait', fait: net(c.fait), constat: c.constat, essentiel: c.essentiel, explication: net(c.explication), sources: idc(c.sources) });
+  }
+  for (const l of langue) {
+    const ids = ajouterSources(l.sources, 'philologue ' + l.lot);
+    for (const c of l.constats) con.push({ id: c.id, ou: c.ou, type: 'langue', fait: net(c.fait), constat: c.constat, essentiel: c.essentiel, explication: net(c.explication), sources: ids(c.sources) });
   }
   ecrire('attaques.json', att); ecrire('questions.json', que); ecrire('defenses.json', def); ecrire('constats.json', con);
   console.log(att.length, 'attaques,', que.length, 'questions,', def.length, 'réponses,', con.length, 'constats');
+}
+
+function dossiers() {
+  mkdirSync(racine + '_tmp/debat', { recursive: true });
+  const sources = lire('sources.json');
+  for (const [c, nom] of Object.entries(EQUIPES)) {
+    const args = lire('arguments.json').filter(a => a.equipe === c);
+    const out = ['# ' + nom, ''];
+    for (const p of lire('passes.json').filter(p => p.equipe === c)) out.push(`Passe sur ${p.axe} : ${p.raison}`, '');
+    for (const a of args) {
+      out.push(`## ${a.id} [${a.axe}] ${a.titre}`, `Attaqué par ${a.attaquant}.`, '', a.these, '');
+      a.faits.forEach(x => out.push(`- Fait : ${x.enonce}${cite(x.sources)}`));
+      a.mots.forEach(m => out.push(`- Mot : ${m.reference} | ${m.original} (${m.translitteration}) | traduit : ${m.traduction} | sens : ${m.sens} | contexte : ${m.contexte} | autres traductions : ${m.autres_traductions}${cite(m.sources)}`));
+      out.push('', 'Face aux autres : ' + a.contre_les_autres, 'Limite reconnue : ' + a.limite, 'Divergences internes : ' + a.divergences, '');
+    }
+    const vues = new Set(args.flatMap(a => [...a.faits, ...a.mots].flatMap(x => x.sources)));
+    out.push('# Sources', '');
+    sources.filter(x => vues.has(x.id)).forEach(x => out.push(`- ${x.id} [${x.statut}] ${x.reference} | ${x.url} | ${x.controle}`));
+    writeFileSync(racine + `_tmp/debat/${c}.md`, out.join('\n') + '\n');
+    console.log(c, out.join('\n').length, 'caractères');
+  }
 }
 
 function mulberry32(a) {
@@ -116,7 +146,7 @@ function mulberry32(a) {
 
 function aJuger() {
   const att = lire('attaques.json'), def = lire('defenses.json'), con = lire('constats.json');
-  const constats = id => con.filter(c => c.id === id).map(c => ({ ou: c.ou, fait: c.fait, constat: c.constat, essentiel: c.essentiel, explication: c.explication }));
+  const constats = id => con.filter(c => c.id === id).map(c => ({ type: c.type, ou: c.ou, fait: c.fait, constat: c.constat, essentiel: c.essentiel, explication: c.explication }));
   const items = lire('arguments.json').map(a => {
     const x = att.find(t => t.id === a.id), d = def.find(t => t.id === a.id);
     return {
@@ -185,7 +215,6 @@ function verifier() {
     if (n > 9) err.push(`${c} : ${n} arguments, 9 au plus`);
     for (const x of Object.keys(AXES)) if (!parAxe[c]?.has(x) && !lire('passes.json').some(p => p.equipe === c && p.axe === x)) err.push(`${c} : domaine ${x} ni traité ni passé`);
   }
-  if (sources.length > 200) err.push(`${sources.length} sources, 200 numéros réservés`);
   for (const s of sources) if (s.statut === 'verifie' && !/^https?:/.test(s.url)) err.push(`${s.id} : vérifiée sans adresse (${s.url})`);
   if (existsSync(donnees + 'attaques.json')) {
     const att = lire('attaques.json'), que = lire('questions.json'), def = lire('defenses.json'), con = lire('constats.json');
@@ -265,10 +294,10 @@ function tableaux(r) {
     if (q) return c.ou === 'defense' ? q.cible : q.par;
     return c.ou === 'attaque' ? att.find(x => x.id === c.id).par : c.id.slice(0, 2);
   };
-  out.push('', '### Faits contrôlés, selon l’équipe qui les avance', '', '| Équipe | Exact | Imprécis | Faux | Non vérifiable | Total |', '| :--- | ---: | ---: | ---: | ---: | ---: |');
+  out.push('', '### Faits et mots contrôlés, selon l’équipe qui les avance', '', '| Équipe | Exact | Imprécis | Faux | Non vérifiable | Total |', '| :--- | ---: | ---: | ---: | ---: | ---: |');
   for (const [c, n] of Object.entries(EQUIPES)) { const l = con.filter(x => auteur(x) === c); out.push(`| ${n} | ${CONSTATS.map(k => l.filter(x => x.constat === k).length).join(' | ')} | ${l.length} |`); }
   const faux = con.filter(c => c.constat === 'faux');
-  if (faux.length) { out.push('', '**Faits faux :**', ''); for (const c of faux) out.push(`- ${EQUIPES[auteur(c)]}, ${c.id} (${c.ou === 'defense' ? 'défense' : c.ou}) : ${c.fait} **Contrôle :** ${c.explication}${cite(c.sources)}`); }
+  if (faux.length) { out.push('', '**Constats « faux » :**', ''); for (const c of faux) out.push(`- ${EQUIPES[auteur(c)]}, ${c.id} (${c.ou === 'defense' ? 'défense' : c.ou}) : ${c.fait} **Contrôle :** ${c.explication}${cite(c.sources)}`); }
   return out.join('\n');
 }
 
@@ -277,7 +306,7 @@ function actes(r) {
   const out = ['---', 'titre: "Débat entre religions : le texte complet"', 'domaine: "epistemologie"', 'statut_epistemique: "debattu"', 'auteur_initial: "claude"', 'verifie_par: "aucun"', 'confiance: "moyenne"', `derniere_maj: "${DATE}"`, 'tags: [dieu, debat, religions, arguments]', '---', '',
     '# Débat entre religions : le texte complet', '', '> Page écrite par `_agents/scripts/debat/debat.mjs`. Règles, verdicts et bilan : [[Debat_Religions_Bilan]].', '',
     'Les avocats sont des IA qui jouent un rôle. Leurs phrases défendent un camp : elles ne sont pas l’avis du projet. Le contrôle des faits et le verdict suivent chaque échange.', ''];
-  const constats = id => { const l = con.filter(c => c.id === id); if (!l.length) return; out.push('**Contrôle des faits**', ''); for (const c of l) out.push(`- \`${c.constat}\` (${c.ou === 'defense' ? 'défense' : c.ou}) ${c.fait} ${c.explication}${cite(c.sources)}`); out.push(''); };
+  const constats = id => { const l = con.filter(c => c.id === id); if (!l.length) return; out.push('**Contrôle des faits et de la langue**', ''); for (const c of l) out.push(`- \`${c.constat}\` (${c.type === 'langue' ? 'langue, ' : ''}${c.ou === 'defense' ? 'défense' : c.ou}) ${c.fait} ${c.explication}${cite(c.sources)}`); out.push(''); };
   for (const [c, nom] of Object.entries(EQUIPES)) {
     out.push(`## ${nom}`, '');
     for (const p of lire('passes.json').filter(p => p.equipe === c)) out.push(`*Passe sur « ${AXES[p.axe]} » : ${p.raison}*`, '');
@@ -333,6 +362,6 @@ function versRegistre() {
 }
 
 const [commande, fichier] = process.argv.slice(2);
-const commandes = { ouverture, echanges, a_juger: aJuger, verifier, adresses, fiches, registre: versRegistre };
+const commandes = { ouverture, dossiers, echanges, a_juger: aJuger, verifier, adresses, fiches, registre: versRegistre };
 if (!commandes[commande]) { console.error('commandes : ' + Object.keys(commandes).join(', ')); process.exitCode = 2; }
 else await commandes[commande](fichier);

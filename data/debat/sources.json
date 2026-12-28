@@ -1,0 +1,2613 @@
+[
+ {
+  "id": "S-1001",
+  "reference": "Bible hébraïque (Tanakh), Torah comprise (C-01)",
+  "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "statut": "verifie",
+  "controle": "versets cités lus dans le fichier du corpus C-01, avec leur contexte",
+  "par": [
+   "JU-A",
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1002",
+  "reference": "Transcriptions de Qumrân de M. Abegg, jeu ETCBC/dss (CC BY-NC 4.0)",
+  "url": "https://github.com/ETCBC/dss",
+  "statut": "verifie",
+  "controle": "Copie locale C-09 : 1QIsa-a col. 2, 10 et 11 (Is 2,4 ; 11,9 ; 11,12) et 2Q13 frag. 7-8 (Jr 46,27-28, avec lacunes) lus.",
+  "par": [
+   "JU-A",
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1003",
+  "reference": "Nouveau Testament (C-02)",
+  "url": "https://github.com/Faithlife/SBLGNT/tree/489e9591fcb25c7d13c953247376aec4e3b5f431",
+  "statut": "verifie",
+  "controle": "versets cités lus dans le fichier du corpus C-02, avec leur contexte",
+  "par": [
+   "JU-A",
+   "CH-B",
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1004",
+  "reference": "Coran (C-06)",
+  "url": "https://tanzil.net/download/",
+  "statut": "verifie",
+  "controle": "versets cités lus dans le fichier du corpus C-06, avec leur contexte",
+  "par": [
+   "JU-A",
+   "CH-A",
+   "CH-B",
+   "IS-A",
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1005",
+  "reference": "« En-Gedi Scroll », Wikipédia en anglais, d'après Segal et al., Textus 26 (2016), et Longacre, Textus 27 (2018)",
+  "url": "https://en.wikipedia.org/wiki/En-Gedi_Scroll",
+  "statut": "verifie",
+  "controle": "Date 210-390 à 88,9 %, désaccord Yardeni-Longacre, 18 lignes complètes et 17 partielles, identité avec le codex de Leningrad.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1006",
+  "reference": "Emanuel Tov, « Judean Desert Texts Outside Qumran », TheTorah.com, 2017",
+  "url": "https://thetorah.com/article/judean-desert-texts-outside-qumran",
+  "statut": "verifie",
+  "controle": "Notes de l'article lues : texte consonantique « virtually identical » au texte médiéval ; résumé de Young (DSD 9, 2002) sur Qumrân et les autres sites.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1007",
+  "reference": "Talmud de Babylone, Kiddoushin 30a, Sefaria (hébreu et anglais)",
+  "url": "https://www.sefaria.org/api/v3/texts/Kiddushin.30a?version=english",
+  "statut": "verifie",
+  "controle": "Les premiers sages comptaient les lettres ; Rav Yosef : nous ne sommes pas experts en graphies pleines et défectives.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1008",
+  "reference": "Talmud de Jérusalem, Taanit 4,2, traduction H. W. Guggenheimer, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Taanit.4.2?version=english",
+  "statut": "verifie",
+  "controle": "Récit des trois rouleaux de la cour du Temple et de leurs variantes, dont Deutéronome 33,27.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1009",
+  "reference": "Quranic Arabic Corpus, analyse mot à mot de Coran 5,43",
+  "url": "https://corpus.quran.com/wordbyword.jsp?chapter=5&verse=43",
+  "statut": "verifie",
+  "controle": "waʿindahumu : « while they (have) with them », particule circonstancielle et adverbe de lieu ; al-tawrāt : nom propre.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1010",
+  "reference": "Yasaf (Strong 3254), avec Brown-Driver-Briggs, Bible Hub",
+  "url": "https://biblehub.com/hebrew/3254.htm",
+  "statut": "verifie",
+  "controle": "Sens « ajouter, augmenter » et emploi adverbial « encore » lus.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1011",
+  "reference": "Temunah (Strong 8544), avec Brown-Driver-Briggs, Bible Hub",
+  "url": "https://biblehub.com/hebrew/8544.htm",
+  "statut": "verifie",
+  "controle": "Sens « likeness, form », dix emplois, dont Dt 4,12-25 et Nb 12,8.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1012",
+  "reference": "Deutéronome 4,15, traductions parallèles, Bible Hub",
+  "url": "https://biblehub.com/parallel/deuteronomy/4-15.htm",
+  "statut": "verifie",
+  "controle": "NIV, ESV « no form » ; titre KJV « no manner of similitude ».",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1013",
+  "reference": "Ehad : Klein, BDB Augmented Strong et Jastrow, Sefaria",
+  "url": "https://www.sefaria.org/api/words/אחד",
+  "statut": "verifie",
+  "controle": "Sens : un (nombre), chacun, un certain, seul, premier.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1014",
+  "reference": "Deutéronome 6,4, traductions parallèles, Bible Hub",
+  "url": "https://biblehub.com/parallel/deuteronomy/6-4.htm",
+  "statut": "verifie",
+  "controle": "NIV et ESV « the LORD is one » ; NLT et ISV « the LORD alone ».",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1015",
+  "reference": "Deutéronome 4,35, interlinéaire, Bible Hub",
+  "url": "https://biblehub.com/interlinear/deuteronomy/4-35.htm",
+  "statut": "verifie",
+  "controle": "Analyse des mots en, od, milvaddo ; versions Berean et Young lues.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1016",
+  "reference": "Bad (Strong 905), Bible Hub",
+  "url": "https://biblehub.com/hebrew/905.htm",
+  "statut": "verifie",
+  "controle": "Sens « à part, seul, en dehors de » avec préposition.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1017",
+  "reference": "Od (Strong 5750), avec Brown-Driver-Briggs, Bible Hub",
+  "url": "https://biblehub.com/hebrew/5750.htm",
+  "statut": "verifie",
+  "controle": "« lo ... od » : « no more » ; Isaïe 2,4 cité parmi les emplois au futur.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1018",
+  "reference": "« History of Trinitarian Doctrines », supplément à l'article « Trinity », Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/trinity/trinity-history.html",
+  "statut": "verifie",
+  "controle": "Sections 1 et 2.2 : pas de doctrine trinitaire explicite dans le NT ; pleine affirmation vers la fin de la controverse arienne ; section 3.2 : 325-381.",
+  "par": [
+   "JU-A",
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1019",
+  "reference": "Maïmonide, Mishneh Torah, Fondements de la Torah 1,7-8, trad. E. Touger, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Mishneh_Torah,_Foundations_of_the_Torah.1.7-8?version=english",
+  "statut": "verifie",
+  "controle": "Unité ni de genre ni de corps ; citations de Dt 6,4, 4,39 et 4,15.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1020",
+  "reference": "Tossefta, Sanhédrin 13, Sefaria (hébreu)",
+  "url": "https://www.sefaria.org/api/v3/texts/Tosefta_Sanhedrin.13.1?version=hebrew",
+  "statut": "verifie",
+  "controle": "Hébreu lu : rabbi Yehoshua, des justes parmi les nations ont part au monde à venir ; il répond à un avis contraire.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1021",
+  "reference": "David Sedley, « Rav Moshe Taku: non-Rationalist Judaism », Hakirah / Hashkafa Circle",
+  "url": "https://www.hashkafacircle.com/journal/R3_DS_Taku.pdf",
+  "statut": "verifie",
+  "controle": "Citations de Maïmonide, Repentir 3,7, et de la glose du Raavad ; l'auteur note que le Raavad n'approuve pas la corporalité. Appuie le champ divergences de l'argument théologique.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1022",
+  "reference": "« 2Q13 Jeremiah », Dead Sea Scrolls Bible Translations",
+  "url": "https://dssenglishbible.com/scroll2Q13.htm",
+  "statut": "verifie",
+  "controle": "Date 30 avant à 68 après ; contenu dont Jérémie 46,27-28.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1023",
+  "reference": "« Isaiah Scroll », Wikipédia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Isaiah_Scroll",
+  "statut": "verifie",
+  "controle": "Date vers 125 avant notre ère, fourchettes radiocarbone et écriture, plus de 2 600 variantes.",
+  "par": [
+   "JU-A",
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1024",
+  "reference": "« Book of Jeremiah », Wikipédia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Book_of_Jeremiah",
+  "statut": "verifie",
+  "controle": "Version grecque plus courte d'environ un huitième, souvent jugée plus ancienne ; livre remanié après le prophète. Appuie les limites des arguments 1 et 3.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1025",
+  "reference": "« Masoretic Text », Wikipédia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Masoretic_Text",
+  "statut": "verifie",
+  "controle": "Codex de Leningrad, plus ancien manuscrit complet, daté de 1009. Appuie la thèse de l'argument 1.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1026",
+  "reference": "Pew Research Center, « Jewish population change », 9 juin 2025",
+  "url": "https://www.pewresearch.org/religion/2025/06/09/jewish-population-change/",
+  "statut": "verifie",
+  "controle": "Près de 15 millions en 2020, 16,6 millions en 1939, 46 % au Moyen-Orient et en Afrique du Nord.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1027",
+  "reference": "« Jewish diaspora », Wikipédia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+  "statut": "verifie",
+  "controle": "Diaspora antérieure à 70, effets des défaites de 70 et 135, critique de l'idée d'une expulsion unique.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1028",
+  "reference": "Kalah (Strong 3617), avec Brown-Driver-Briggs, Bible Hub",
+  "url": "https://biblehub.com/hebrew/3617.htm",
+  "statut": "verifie",
+  "controle": "Sens « completion, complete destruction, annihilation » ; Jr 5,18, 30,11 et 46,28 cités ; racine verbale H3615.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1029",
+  "reference": "Jérémie 46,28, traductions parallèles, Bible Hub",
+  "url": "https://biblehub.com/parallel/jeremiah/46-28.htm",
+  "statut": "verifie",
+  "controle": "NIV « Though I completely destroy » ; NASB 1977 « I shall make a full end ».",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1030",
+  "reference": "Goy (Strong 1471), avec Brown-Driver-Briggs, Bible Hub",
+  "url": "https://biblehub.com/hebrew/1471.htm",
+  "statut": "verifie",
+  "controle": "Sens « nation, people » ; Jérémie 31,36 classé parmi les emplois visant Israël.",
+  "par": [
+   "JU-A",
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1031",
+  "reference": "Jérémie 31,36, traductions parallèles, Bible Hub",
+  "url": "https://biblehub.com/parallel/jeremiah/31-36.htm",
+  "statut": "verifie",
+  "controle": "NIV « ever cease being a nation » ; NLT « to reject my people Israel ».",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1032",
+  "reference": "Maïmonide, Mishneh Torah, Rois et guerres 11,4, trad. E. Touger, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Mishneh_Torah,_Kings_and_Wars.11.4?version=english",
+  "statut": "verifie",
+  "controle": "Présumé Messie, puis certain s'il bâtit le Temple et rassemble les dispersés.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1033",
+  "reference": "Maïmonide, Mishneh Torah, Rois et guerres 11,3, trad. E. Touger, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Mishneh_Torah,_Kings_and_Wars.11.3?version=english",
+  "statut": "verifie",
+  "controle": "Rabbi Akiva et Bar Kozibah, tenu pour Messie jusqu'à sa mort ; aucun signe demandé.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1034",
+  "reference": "Maïmonide, Mishneh Torah, Rois et guerres 12,1-2, trad. E. Touger, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Mishneh_Torah,_Kings_and_Wars.12.1-2?version=english",
+  "statut": "verifie",
+  "controle": "Le loup et l'agneau lus comme métaphore ; le monde garde son cours. Appuie le champ divergences de l'argument 4.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1035",
+  "reference": "Talmud de Babylone, Sanhédrin 97b, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Sanhedrin.97b?version=english",
+  "statut": "verifie",
+  "controle": "Malédiction contre ceux qui calculent la fin ; débat de Rav et Shmuel, Eliezer et Yehoshua, sur le repentir. Appuie les divergences de l'argument 4.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1036",
+  "reference": "Apokatastasis (Strong 605), avec Thayer, Bible Hub",
+  "url": "https://biblehub.com/greek/605.htm",
+  "statut": "verifie",
+  "controle": "Sens « restoration », un seul emploi dans le NT, Actes 3,21 ; verbe apparenté apokathistēmi.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1037",
+  "reference": "Actes 3,21, traductions parallèles, Bible Hub",
+  "url": "https://biblehub.com/parallel/acts/3-21.htm",
+  "statut": "verifie",
+  "controle": "NIV « for God to restore everything » ; titre KJV « restitution of all things ».",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1038",
+  "reference": "Isaïe 2,4, traductions parallèles, Bible Hub",
+  "url": "https://biblehub.com/parallel/isaiah/2-4.htm",
+  "statut": "verifie",
+  "controle": "ESV « learn war anymore » ; NIV « train for war anymore » ; « judge », « mediate », « settle disputes ».",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1039",
+  "reference": "De'ah (Strong 1844), avec Brown-Driver-Briggs, Bible Hub",
+  "url": "https://biblehub.com/hebrew/1844.htm",
+  "statut": "verifie",
+  "controle": "Sens « knowledge » ; note sur Isaïe 11,9, où le nom garde sa force verbale.",
+  "par": [
+   "JU-A"
+  ]
+ },
+ {
+  "id": "S-1040",
+  "reference": "Annales de Sennachérib, prisme Rassam, trad. M. Cogan et H. Tadmor, encadré de la Biblical Archaeology Society",
+  "url": "https://library.biblicalarchaeology.org/sidebar/sennacherib-boasts-of-his-conquests-in-judah/",
+  "statut": "verifie",
+  "controle": "Lu : « 30 talents of gold, 800 talents of silver », envoi à Ninive, terres données aux rois philistins.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1041",
+  "reference": "« Sennacherib's Annals », Wikipedia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Sennacherib%27s_Annals",
+  "statut": "verifie",
+  "controle": "Lu : 46 villes fortifiées, « caged bird », aucune mention de la prise de Jérusalem.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1042",
+  "reference": "« Jehoiachin's Rations Tablets », Wikipedia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Jehoiachin%27s_Rations_Tablets",
+  "statut": "verifie",
+  "controle": "Lu : VAT 16378, vers 595-570, rations pour le roi de Juda et ses cinq fils, traduction des tablettes.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1043",
+  "reference": "Entrée kikkar, Brown-Driver-Briggs abrégé et Jastrow, Sefaria",
+  "url": "https://www.sefaria.org/api/words/%D7%9B%D7%9B%D7%A8",
+  "statut": "verifie",
+  "controle": "Lu : rond, district, pain rond, poids ou talent ; Jastrow : 3000 sicles.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1044",
+  "reference": "2 Rois 18,14, traductions parallèles, Bible Hub",
+  "url": "https://biblehub.com/2_kings/18-14.htm",
+  "statut": "verifie",
+  "controle": "Lu : ESV et KJV « thirty talents of gold », NLT « one ton of gold ».",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1045",
+  "reference": "« Ketef Hinnom scrolls », Wikipedia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Ketef_Hinnom_scrolls",
+  "statut": "verifie",
+  "controle": "Lu : découverte 1979, datation, objection de Renz et Röllig, réserve de Pitard, texte hébreu de KH2, conclusions de l'édition de 2004.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1046",
+  "reference": "G. Barkay, M. J. Lundberg, A. G. Vaughn, B. Zuckerman, « The Amulets from Ketef Hinnom: A New Edition and Evaluation », BASOR 334, 2004, p. 41-71",
+  "url": "https://api.crossref.org/works/10.2307/4150106",
+  "statut": "a_verifier",
+  "controle": "Notice Crossref ouverte : titre, revue, volume, pages, date confirmés. Article lui-même non lu.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1047",
+  "reference": "Torah, Bible du Rabbinat français (1899) (C-05)",
+  "url": "https://www.sefaria.org/api/v3/texts/Genesis?version=french%7CBible%20du%20Rabbinat%201899%20%5Bfr%5D",
+  "statut": "verifie",
+  "controle": "versets cités lus dans le fichier du corpus C-05, avec leur contexte",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1048",
+  "reference": "Strong 1288, barakh, avec Brown-Driver-Briggs, Bible Hub",
+  "url": "https://biblehub.com/hebrew/1288.htm",
+  "statut": "verifie",
+  "controle": "Lu : « kneel, bless ».",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1049",
+  "reference": "Strong 8104, shamar, avec Brown-Driver-Briggs, Bible Hub",
+  "url": "https://biblehub.com/hebrew/8104.htm",
+  "statut": "verifie",
+  "controle": "Lu : « keep, watch, preserve », et protéger.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1050",
+  "reference": "Nombres 6,24, traductions parallèles, Bible Hub",
+  "url": "https://biblehub.com/numbers/6-24.htm",
+  "statut": "verifie",
+  "controle": "Lu : « keep you » (ESV, KJV, NASB) et « protect you » (NLT).",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1051",
+  "reference": "Musée du Louvre, notice « Stèle de Mesha », AO 5066",
+  "url": "https://collections.louvre.fr/en/ark:/53355/cl010120339",
+  "statut": "verifie",
+  "controle": "Lu : -830 à -805, basalte, 34 lignes, reprise de territoires moabites sur Israël.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1052",
+  "reference": "« Mesha Stele », Wikipedia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Mesha_Stele",
+  "statut": "verifie",
+  "controle": "Lu : plus ancienne mention certaine de YHWH hors Bible, réserve de Lemaire sur la date, débat sur la ligne 31.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1053",
+  "reference": "Talmud de Babylone, Pessahim 94b, édition William Davidson, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Pesachim.94b?version=source&version=english",
+  "statut": "verifie",
+  "controle": "Hébreu et anglais lus : dispute sur le soleil la nuit, phrase de Rabbi, argument des sources, passages voisins.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1054",
+  "reference": "Entrée ra'ah, forme nif'al, dictionnaires de Sefaria (section Klein)",
+  "url": "https://www.sefaria.org/api/words/%D7%A8%D7%90%D7%94",
+  "statut": "verifie",
+  "controle": "Lu : être vu, apparaître, sembler, et en hébreu postbiblique « was approved of ».",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1055",
+  "reference": "Maïmonide, Mishné Torah, Sanctification du nouveau mois 17,24, Sefaria (trad. Touger)",
+  "url": "https://www.sefaria.org/api/v3/texts/Mishneh_Torah%2C_Sanctification_of_the_New_Month.17.24?version=source&version=english",
+  "statut": "verifie",
+  "controle": "Hébreu et anglais lus : livres des sages de Grèce, auteur prophète ou des nations indifférent devant la preuve.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1056",
+  "reference": "Maïmonide, Mishné Torah, Sanctification du nouveau mois 6,3, Sefaria (trad. Touger)",
+  "url": "https://www.sefaria.org/api/v3/texts/Mishneh_Torah%2C_Sanctification_of_the_New_Month.6.3?version=source&version=english",
+  "statut": "verifie",
+  "controle": "Lu : 29 jours, 12 heures, 793 parts entre deux conjonctions moyennes.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1057",
+  "reference": "Maïmonide, Guide des égarés II, 8, traduction anglaise du domaine public, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Guide_for_the_Perplexed%2C_Part_2.8?version=english",
+  "statut": "verifie",
+  "controle": "Lu : les sages ont abandonné leur théorie astronomique pour celle d'autrui ; chacun accepte ce qui est prouvé.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1058",
+  "reference": "« Hebrew calendar », Wikipedia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Hebrew_calendar",
+  "statut": "verifie",
+  "controle": "Lu : 29,530594 jours, origine babylonienne (Système B), moins d'une seconde d'écart, dérive d'un jour en 216 ans.",
+  "par": [
+   "JU-B",
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1059",
+  "reference": "J. Brown, « Rosh Hashanah 25 », Talmudology, citant S. Stern, Calendar and Community",
+  "url": "https://www.talmudology.com/jeremybrownmdgmailcom/category/Rosh+Hashanah+25",
+  "statut": "verifie",
+  "controle": "Lu : Stern tient les 793 parts de Rosh Hashana 25a pour une interpolation, peut-être de la fin de l'époque des Gueonim.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1060",
+  "reference": "Talmud de Babylone, Chabbat 156a, édition William Davidson, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Shabbat.156a?version=source&version=english",
+  "statut": "verifie",
+  "controle": "Hébreu et anglais lus : Rabbi Hanina, Rabbi Yohanan, citation de Jérémie 10,2, Abraham et son astrologie.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1061",
+  "reference": "Maïmonide, Mishné Torah, Lois sur l'idolâtrie, chapitre 11, Sefaria (trad. Touger)",
+  "url": "https://www.sefaria.org/api/v3/texts/Mishneh_Torah%2C_Foreign_Worship_and_Customs_of_the_Nations.11?version=source&version=english",
+  "statut": "verifie",
+  "controle": "Lu : interdit des jours favorables, coups pour un acte fondé sur l'astrologie, « falsehood and lies », « emptiness and vanity ».",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1062",
+  "reference": "« Shawn Carlson », Wikipedia en anglais, résumant l'article de Nature",
+  "url": "https://en.wikipedia.org/wiki/Shawn_Carlson",
+  "statut": "verifie",
+  "controle": "Lu : 28 astrologues, plus de 100 thèmes, double aveugle, résultat au niveau du hasard.",
+  "par": [
+   "JU-B",
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1063",
+  "reference": "S. Carlson, « A double-blind test of astrology », Nature 318, 1985, p. 419-425",
+  "url": "https://api.crossref.org/works/10.1038/318419a0",
+  "statut": "verifie",
+  "controle": "Notice lue : titre, auteur, revue, volume, pages, date. L'article lui-même n'a pas été ouvert.",
+  "par": [
+   "JU-B",
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1064",
+  "reference": "« Hindu astrology », Wikipedia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Hindu_astrology",
+  "statut": "verifie",
+  "controle": "Lu : usage pour nom, mariage, emménagement ; section scientifique : aucune preuve trouvée.",
+  "par": [
+   "JU-B",
+   "CH-B",
+   "IS-B",
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1065",
+  "reference": "Entrée ot, Brown-Driver-Briggs abrégé et Jastrow, Sefaria",
+  "url": "https://www.sefaria.org/api/words/%D7%90%D7%95%D7%AA",
+  "statut": "verifie",
+  "controle": "Lu : signe, marque, étendard, miracle, présage (« omen »), avertissement.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1066",
+  "reference": "Strong 2865, hatat, avec Brown-Driver-Briggs, Bible Hub",
+  "url": "https://biblehub.com/hebrew/2865.htm",
+  "statut": "verifie",
+  "controle": "Lu : « be shattered, dismayed », avec renvoi à Jérémie 17,18.",
+  "par": [
+   "JU-B",
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1067",
+  "reference": "Jérémie 10,2, traductions parallèles, Bible Hub",
+  "url": "https://biblehub.com/jeremiah/10-2.htm",
+  "statut": "verifie",
+  "controle": "Lu : KJV et ESV « dismayed », BSB « terrified », « for/because » contre « though/although ».",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1068",
+  "reference": "Entrée mazzal, dictionnaire Jastrow, Sefaria",
+  "url": "https://www.sefaria.org/api/words/%D7%9E%D7%96%D7%9C",
+  "statut": "verifie",
+  "controle": "Lu : constellation, planète, destin ; traduction de Chabbat 156a, « not dependent on nativity ».",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1069",
+  "reference": "Talmud de Babylone, Yevamot 64b, édition William Davidson, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Yevamot.64b?version=source&version=english",
+  "statut": "verifie",
+  "controle": "Hébreu lu : règle des deux ou trois fils, quatre sœurs de Sepphoris, Rava, Rabbi Yohanan, Abbayé, veuves.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1070",
+  "reference": "Entrée hazaq, Jastrow et Brown-Driver-Briggs, Sefaria",
+  "url": "https://www.sefaria.org/api/words/%D7%97%D7%96%D7%A7",
+  "statut": "verifie",
+  "controle": "Lu : être ferme, fort ; emploi rabbinique « to presume », lié à hazaqa.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1071",
+  "reference": "Article sur Exode 4 et l'hémophilie, Haematologica 111(1), janvier 2026, doi 10.3324/haematol.2025.288580",
+  "url": "https://haematologica.org/article/view/12202",
+  "statut": "verifie",
+  "controle": "Lu : plus ancienne référence à l'hémophilie liée à l'X attribuée au Talmud, quatre sœurs de Tzippori. Sa thèse sur Exode 4 n'est pas reprise.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1072",
+  "reference": "I. M. Nilsson, « Haemophilia, then and now », Sydsven Medicinhist Sallsk Arsskr 31, 1994, p. 33-52, résumé PubMed 11640407",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11640407&rettype=abstract&retmode=text",
+  "statut": "verifie",
+  "controle": "Résumé lu, dans une requête groupée : plus ancienne description connue dans le Talmud, Otto en 1803.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1073",
+  "reference": "Maïmonide, Mishné Torah, Lois de la circoncision 1,18, Sefaria (trad. Touger)",
+  "url": "https://www.sefaria.org/api/v3/texts/Mishneh_Torah%2C_Circumcision.1.18?version=source&version=english",
+  "statut": "verifie",
+  "controle": "Lu : deux fils morts, report pour le troisième, même père ou non, priorité du danger de mort.",
+  "par": [
+   "JU-B"
+  ]
+ },
+ {
+  "id": "S-1074",
+  "reference": "The Greek New Testament: SBL Edition, éd. Michael W. Holmes, 2010 (copie locale C-02)",
+  "url": "https://github.com/LogosBible/SBLGNT",
+  "statut": "verifie",
+  "controle": "Lus en local (adresse publique non ouverte) : 1 Co 11,23 ; 15,1-19 ; Ga 1,15-24 ; Ph 2,1-13 ; 1 Jn 4,7-19 ; Jn 17,5.14-26 ; Ac 13,44-49.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1075",
+  "reference": "Westminster Leningrad Codex, livre d'Isaïe, édition Open Scriptures (copie locale C-01)",
+  "url": "https://github.com/openscriptures/morphhb",
+  "statut": "verifie",
+  "controle": "Lus en local (adresse publique non ouverte) : Isaïe 42,1-8 ; 45,20-25 ; 49,1-13 ; 52,10 à 53,12. Emplois d'asham recherchés dans tout le livre.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1076",
+  "reference": "La Sainte Bible, Louis Segond 1910 (C-03)",
+  "url": "https://ebible.org/Scriptures/fraLSG_usfm.zip",
+  "statut": "verifie",
+  "controle": "versets cités lus dans le fichier du corpus C-03, avec leur contexte",
+  "par": [
+   "CH-A",
+   "CH-B",
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1077",
+  "reference": "« First Epistle to the Corinthians », Wikipedia (en)",
+  "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians",
+  "statut": "verifie",
+  "controle": "Date 53-57, papyrus 46 (175-225), la plupart des spécialistes voient une tradition antérieure en 15,3-7.",
+  "par": [
+   "CH-A",
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1078",
+  "reference": "« 1 Corinthians 15 », Wikipedia (en), section « Date and origin »",
+  "url": "https://en.wikipedia.org/wiki/1_Corinthians_15",
+  "statut": "verifie",
+  "controle": "Datations du Jesus Seminar, de Koester et de Lüdemann ; réserves d'Ehrman ; désaccord de Marxsen.",
+  "par": [
+   "CH-A",
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1079",
+  "reference": "« Papyrus 46 », Wikipedia (en)",
+  "url": "https://en.wikipedia.org/wiki/Papyrus_46",
+  "statut": "verifie",
+  "controle": "Date 175-225, épîtres de Paul, variante propre au papyrus en 1 Co 15,47.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1080",
+  "reference": "« Birmingham Quran manuscript », Wikipedia (en)",
+  "url": "https://en.wikipedia.org/wiki/Birmingham_Quran_manuscript",
+  "statut": "verifie",
+  "controle": "Parchemin daté par radiocarbone de 568-645, à 95,4 %. Appuie la limite de l'argument sur les livres.",
+  "par": [
+   "CH-A",
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1081",
+  "reference": "La Bhagavad-Gîtâ, trad. Émile-Louis Burnouf, 1861, chapitre 4 (copie locale C-16)",
+  "url": "https://fr.wikisource.org/wiki/La_Bhagavad-Gîtâ,_ou_le_Chant_du_Bienheureux/Chapitre_4",
+  "statut": "verifie",
+  "controle": "Lus en copie locale : 4,6-9, dont 4,8 « pour la ruine des méchants ». Traduction française seulement, sanskrit non contrôlé.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1082",
+  "reference": "Liddell-Scott-Jones, παραδίδωμι",
+  "url": "https://lsj.gr/wiki/παραδίδωμι",
+  "statut": "verifie",
+  "controle": "Sens lus : transmettre, faire passer par tradition, enseigner une doctrine.",
+  "par": [
+   "CH-A",
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1083",
+  "reference": "Liddell-Scott-Jones, παραλαμβάνω",
+  "url": "https://lsj.gr/wiki/παραλαμβάνω",
+  "statut": "verifie",
+  "controle": "Sens lus : recevoir d'un autre, succéder à une charge, hériter des rites ou usages.",
+  "par": [
+   "CH-A",
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1084",
+  "reference": "Liddell-Scott-Jones et Abbott-Smith, ἀγάπη",
+  "url": "https://lsj.gr/wiki/ἀγάπη",
+  "statut": "verifie",
+  "controle": "Sens lus : amour, amour de Dieu et de l'homme, amour fraternel ; équivalent d'ahavah dans la Septante.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1085",
+  "reference": "Bible Hub, Strong 26, avec Thayer",
+  "url": "https://biblehub.com/greek/26.htm",
+  "statut": "verifie",
+  "controle": "Sens lus : affection, bienveillance, amour ; traduction « charity » dans la King James.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1086",
+  "reference": "Liddell-Scott-Jones, καταβολή",
+  "url": "https://lsj.gr/wiki/καταβολή",
+  "statut": "verifie",
+  "controle": "Sens lus : pose d'une fondation, commencement, expression « fondation du monde ».",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1087",
+  "reference": "Liddell-Scott-Jones, ἁρπαγμός",
+  "url": "https://lsj.gr/wiki/ἁρπαγμός",
+  "statut": "verifie",
+  "controle": "Sens lus : vol, rapt ; prise à saisir, avec renvoi à Philippiens 2,6.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1088",
+  "reference": "Liddell-Scott-Jones, κενόω",
+  "url": "https://lsj.gr/wiki/κενόω",
+  "statut": "verifie",
+  "controle": "Sens lus : vider, rendre vide, laisser vide.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1089",
+  "reference": "« Philippians 2 », Wikipedia (en)",
+  "url": "https://en.wikipedia.org/wiki/Philippians_2",
+  "statut": "verifie",
+  "controle": "Débat sur morphē et harpagmos (Ehrman contre Hoover, Fee, Wright), poème peut-être antérieur à Paul, citation d'Isaïe 45.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1090",
+  "reference": "Larry W. Hurtado, The Binitarian Pattern of Earliest Christian Devotion and Early Doctrinal Development, dépôt de l'Université d'Édimbourg",
+  "url": "https://era.ed.ac.uk/bitstreams/71117d8a-67ea-420f-b69c-a7bfb0ee9b73/download",
+  "statut": "verifie",
+  "controle": "Philippiens 2,6-11 parmi les plus anciens textes ; lecture d'Isaïe 45,22-25 appliquée à Jésus et à Dieu.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1091",
+  "reference": "Dale Tuggy, « Trinity », Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/trinity/",
+  "statut": "verifie",
+  "controle": "Arguments de Swinburne et de Layman sur l'amour parfait ; objection de Lebens et Tuggy (2019).",
+  "par": [
+   "CH-A",
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1092",
+  "reference": "« Isaiah 53 », Wikipedia (en)",
+  "url": "https://en.wikipedia.org/wiki/Isaiah_53",
+  "statut": "verifie",
+  "controle": "Rouleaux contenant le chapitre, 1QIsa-a pour tous les versets ; histoire des interprétations juives et chrétiennes.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1093",
+  "reference": "John Meade, « He Will See Light in Isaiah 53:11 », Evangelical Textual Criticism, avril 2020",
+  "url": "https://evangelicaltextualcriticism.blogspot.com/2020/04/he-will-see-light-in-isaiah-5311.html",
+  "statut": "verifie",
+  "controle": "Liste des témoins avec et sans « lumière » ; l'auteur préfère la leçon longue.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1094",
+  "reference": "Talmud de Babylone, Sanhédrin 98b, William Davidson Edition, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Sanhedrin.98b?version=english",
+  "statut": "verifie",
+  "controle": "« Le lépreux de la maison de Rabbi » comme nom du Messie, avec citation d'Isaïe 53,4, parmi d'autres noms.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1095",
+  "reference": "Origène, Contre Celse, livre 1, chapitres 54-55, New Advent",
+  "url": "https://www.newadvent.org/fathers/04161.htm",
+  "statut": "verifie",
+  "controle": "Interlocuteurs juifs appliquant le passage au peuple entier ; réponse d'Origène par « les fautes de mon peuple ».",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1096",
+  "reference": "Rachi, commentaire sur Isaïe 53, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Isaiah.53?version=english",
+  "statut": "verifie",
+  "controle": "Sur 53,3-4 : le serviteur est Israël, dont la souffrance fait expiation pour les nations.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1097",
+  "reference": "Bible Hub, Strong 2490, Brown-Driver-Briggs",
+  "url": "https://biblehub.com/hebrew/2490.htm",
+  "statut": "verifie",
+  "controle": "Sens « percer » ; Isaïe 51,9 et 53,5 cités, « percé, blessé à cause de nos transgressions ».",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1098",
+  "reference": "Bible Hub, Strong 817, Brown-Driver-Briggs",
+  "url": "https://biblehub.com/hebrew/817.htm",
+  "statut": "verifie",
+  "controle": "Sens lus : faute, culpabilité, compensation, sacrifice de réparation.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1099",
+  "reference": "Sefaria, dictionnaires (BDB, Jastrow, Klein), entrée אשם ; entrées דכא et חלל consultées aussi",
+  "url": "https://www.sefaria.org/api/words/אשם",
+  "statut": "verifie",
+  "controle": "Asham : faute, compensation, sacrifice de réparation. Daka : écraser, briser. Ḥalal : percer, blesser à mort.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1100",
+  "reference": "Isaïe, THE JPS TANAKH: Gender-Sensitive Edition (Revised JPS), 2023, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Isaiah.53.8-11?version=english",
+  "statut": "verifie",
+  "controle": "Lus : 53,8-11 avec la note « hébreu incertain » ; 53,5 et 49,6 ouverts à des adresses voisines.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1101",
+  "reference": "Bible Hub, Strong 216, Brown-Driver-Briggs",
+  "url": "https://biblehub.com/hebrew/216.htm",
+  "statut": "verifie",
+  "controle": "Sens propres et figurés de « lumière » ; Isaïe 42,6 et 49,6 cités.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1102",
+  "reference": "Bible Hub, Strong 3444, Brown-Driver-Briggs",
+  "url": "https://biblehub.com/hebrew/3444.htm",
+  "statut": "verifie",
+  "controle": "Sens lus : délivrance, salut, victoire ; Isaïe 52,10 cité.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1103",
+  "reference": "C. Hackett et al., How the Global Religious Landscape Changed From 2010 to 2020, Pew Research Center, 9 juin 2025",
+  "url": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+  "statut": "verifie",
+  "controle": "2,3 milliards, 28,8 %, baisse de 1,8 point ; majorités : 120 chrétiennes, 53 musulmanes, 1 juive, 2 hindoues.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1104",
+  "reference": "Maïmonide, Mishné Torah, Lois des rois et des guerres, chapitre 11, trad. Eliyahu Touger, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Mishneh_Torah%2C_Kings_and_Wars.11?version=english",
+  "statut": "verifie",
+  "controle": "Critique de Jésus et du christianisme ; Jésus et « l'Ismaélite » préparent la voie ; diffusion jusqu'aux îles lointaines.",
+  "par": [
+   "CH-A"
+  ]
+ },
+ {
+  "id": "S-1105",
+  "reference": "Wikipedia, « Tacitus on Jesus » (cite Annales 15,44, trad. Church et Brodribb)",
+  "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
+  "statut": "verifie",
+  "controle": "Texte de 15,44 lu en traduction ; date vers 116 ; consensus sur l'authenticité ; source de Tacite inconnue.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1106",
+  "reference": "Wikipedia, « Crucifixion of Jesus »",
+  "url": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus",
+  "statut": "verifie",
+  "controle": "Consensus quasi universel sur le fait, pas sur les détails ; date exacte discutée, 3 avril 33 cité. La date du 7 avril 30 n'a pas été relue mot à mot.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1107",
+  "reference": "Wikipedia, « Josephus on Jesus »",
+  "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+  "statut": "verifie",
+  "controle": "Antiquités vers 93-94 ; noyau authentique selon l'avis général ; passage sur Jacques largement admis.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1108",
+  "reference": "Talmud de Babylone, Sanhédrin 43a, éd. Koren-Steinsaltz, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Sanhedrin.43a?version=english",
+  "statut": "verifie",
+  "controle": "Baraïta sur Jésus le Nazaréen, pendu la veille de Pâque, avec mention de lapidation, lue en anglais.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1109",
+  "reference": "Quranic Arabic Corpus, mot à mot, Coran 4:157",
+  "url": "https://corpus.quran.com/wordbyword.jsp?chapter=4&verse=157",
+  "statut": "verifie",
+  "controle": "Shubbiha analysé : verbe forme II, passif, accompli, 3e personne du masculin singulier.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1110",
+  "reference": "Quranic Arabic Corpus, dictionnaire, racine sh-b-h",
+  "url": "https://corpus.quran.com/qurandictionary.jsp?q=$bh",
+  "statut": "verifie",
+  "controle": "Douze emplois de la racine ; forme II une seule fois (4:157) ; forme VI en 2:70, 2:118, 3:7, 13:16.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1111",
+  "reference": "Lane, Arabic-English Lexicon, et autres dictionnaires, racine شبه, Arabic Lexicon (Hawramani)",
+  "url": "https://arabiclexicon.hawramani.com/search/شبه",
+  "statut": "verifie",
+  "controle": "Sens « rendre semblable » et, avec ʿalayhi, « être rendu confus ou douteux » retrouvés.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1112",
+  "reference": "Le Coran, traduction de Savary (C-07)",
+  "url": "https://fr.wikisource.org/wiki/Coran_Savary",
+  "statut": "verifie",
+  "controle": "versets cités lus dans le fichier du corpus C-07, avec leur contexte",
+  "par": [
+   "CH-B",
+   "IS-A",
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1113",
+  "reference": "James Ware, « The Resurrection of Jesus in the Pre-Pauline Formula of 1 Cor 15.3-5 », New Testament Studies 60/4, 2014",
+  "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/resurrection-of-jesus-in-the-prepauline-formula-of-1-cor-1535/B98A7CB0EDE64897CAFEE83263BE6289",
+  "statut": "verifie",
+  "controle": "Résumé seul lu : formule antérieure à Paul, arguments courants des deux camps jugés insuffisants.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1114",
+  "reference": "Strong 3880 et Thayer, paralambanō, BibleHub",
+  "url": "https://biblehub.com/greek/3880.htm",
+  "statut": "verifie",
+  "controle": "Thayer : « recevoir quelque chose de transmis ».",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1115",
+  "reference": "Liddell-Scott-Jones, ὁράω",
+  "url": "https://lsj.gr/wiki/ὁράω",
+  "statut": "verifie",
+  "controle": "Passif : être vu, apparaître ; apparition en vision avec ὤφθη, Juges 13,3 grec.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1116",
+  "reference": "1 Corinthiens 15,5, traductions parallèles, BibleHub",
+  "url": "https://biblehub.com/parallel/1_corinthians/15-5.htm",
+  "statut": "verifie",
+  "controle": "« Appeared to » (ESV, NIV) et « was seen by/of » (Douay, King James) comparés.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1117",
+  "reference": "Didachè, trad. anglaise, New Advent",
+  "url": "https://www.newadvent.org/fathers/0714.htm",
+  "statut": "verifie",
+  "controle": "Chapitre 3 : interdiction d'être enchanteur ou astrologue, car cela engendre l'idolâtrie.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1118",
+  "reference": "Augustin, La Cité de Dieu, livre V, New Advent",
+  "url": "https://www.newadvent.org/fathers/120105.htm",
+  "statut": "verifie",
+  "controle": "Chapitres 1 et 2 : argument des jumeaux contre l'astrologie retrouvé.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1119",
+  "reference": "J. V. Narlikar, « An Indian Test of Indian Astrology » (repris de Skeptical Inquirer, 2013)",
+  "url": "https://thoughtnaction.antisuperstition.org/an-indian-test-of-indian-astrology/",
+  "statut": "verifie",
+  "controle": "27 astrologues, 40 horoscopes chacun, moyenne 17,25 pour 20 attendus ; institution : 102 sur 200.",
+  "par": [
+   "CH-B",
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1120",
+  "reference": "Talmud de Babylone, Shabbat 156a, éd. Koren-Steinsaltz, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Shabbat.156a?version=english",
+  "statut": "verifie",
+  "controle": "Rabbi Hanina contre Rabbi Yohanan et Rav, avec appui sur Jérémie 10,2.",
+  "par": [
+   "CH-B",
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1121",
+  "reference": "Jérémie 10,1-10, texte massorétique, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Jeremiah.10.1-10",
+  "statut": "verifie",
+  "controle": "Hébreu des versets 1 à 10 lu ; versets 11-16 et chapitre 9 non relus.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1122",
+  "reference": "Dictionnaires Sefaria (BDB abrégé, Jastrow, Klein), אות",
+  "url": "https://www.sefaria.org/api/words/אות",
+  "statut": "verifie",
+  "controle": "Sens signe, présage, miracle, avertissement retrouvés.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1123",
+  "reference": "Strong 226 et Brown-Driver-Briggs, ot, BibleHub",
+  "url": "https://biblehub.com/hebrew/226.htm",
+  "statut": "verifie",
+  "controle": "BDB, sens 8 : Jérémie 10,2, changements du ciel pris comme présages ; 32,20 parmi les signes.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1124",
+  "reference": "Sunan Abi Dawoud, hadith 3905, trad. anglaise",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-abudawud/3905.json",
+  "statut": "verifie",
+  "controle": "Celui qui apprend l'astrologie acquiert une branche de la magie.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1125",
+  "reference": "Maïmonide, Mishné Torah, Lois de l'idolâtrie 11,8, trad. Touger, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Mishneh_Torah,_Foreign_Worship_and_Customs_of_the_Nations.11.8?version=english",
+  "statut": "verifie",
+  "controle": "Définition du devin qui fixe des jours favorables par l'astrologie ; l'interdit lui-même, au paragraphe voisin, non relu.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1126",
+  "reference": "Thomas d'Aquin, Somme théologique II-II, q. 95, New Advent",
+  "url": "https://www.newadvent.org/summa/3095.htm",
+  "statut": "verifie",
+  "controle": "Article sur la divination par les astres : actes libres soustraits à la causalité des corps célestes.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1127",
+  "reference": "L. Cilliers et F. P. Retief, « The evolution of the hospital from antiquity to the end of the middle ages », Curationis 25/4, 2002",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=14509111&rettype=abstract&retmode=text",
+  "statut": "verifie",
+  "controle": "Résumé lu : origine chrétienne de l'hôpital moderne, soins anciens en Inde, supériorité de l'islam médiéval.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1128",
+  "reference": "Gary B. Ferngren, Medicine and Health Care in Early Christianity, Johns Hopkins University Press, 2009",
+  "url": "https://muse.jhu.edu/book/3348",
+  "statut": "verifie",
+  "controle": "Présentation de l'éditeur seule lue : causes naturelles admises, premiers hôpitaux, contribution chrétienne singulière.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1129",
+  "reference": "Article sur la Basiliade de Césarée, Religions 15/7, 793, MDPI, 2024",
+  "url": "https://www.mdpi.com/2077-1444/15/7/793",
+  "statut": "verifie",
+  "controle": "Fondation en 372, léproserie, lien avec Mt 25,35-40, débat sur la fonction médicale.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1130",
+  "reference": "Grégoire de Nazianze, Discours 43, § 63, New Advent",
+  "url": "https://www.newadvent.org/fathers/310243.htm",
+  "statut": "verifie",
+  "controle": "« Behold the new city, the storehouse of piety » retrouvé au § 63.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1131",
+  "reference": "Julien l'Apostat, Lettres, trad. anglaise, tertullian.org",
+  "url": "https://www.tertullian.org/fathers/julian_apostate_letters_1_trans.htm",
+  "statut": "verifie",
+  "controle": "Phrase sur les Galiléens qui soutiennent aussi les pauvres païens, et sur les juifs, retrouvée.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1132",
+  "reference": "Wikipedia, « History of hospitals »",
+  "url": "https://en.wikipedia.org/wiki/History_of_hospitals",
+  "statut": "verifie",
+  "controle": "Faxian et l'hôpital gratuit de Pataliputra au Ve siècle ; Ashoka cité par des sources secondaires ; Basile.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1133",
+  "reference": "Liddell-Scott-Jones et Bailly, ἐπισκέπτομαι",
+  "url": "https://lsj.gr/wiki/ἐπισκέπτομαι",
+  "statut": "verifie",
+  "controle": "Bailly : visiter un malade, porter secours ; Thayer cite Mt 25,36 et 43.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1134",
+  "reference": "Strong 1980 et Thayer, episkeptomai, BibleHub",
+  "url": "https://biblehub.com/greek/1980.htm",
+  "statut": "verifie",
+  "controle": "Thayer : visiter, dont les malades, Mt 25,36.43.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1135",
+  "reference": "Matthieu 25,36, traductions parallèles, BibleHub",
+  "url": "https://biblehub.com/parallel/matthew/25-36.htm",
+  "statut": "verifie",
+  "controle": "« Visited » (King James), « looked after » (NIV), « took care of » (NET) comparés.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1136",
+  "reference": "Biblical Archaeology Society, « The Bethesda Pool, Site of One of Jesus' Miracles »",
+  "url": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/jerusalem/the-bethesda-pool-site-of-one-of-jesus-miracles/",
+  "statut": "verifie",
+  "controle": "Deux bassins, mur central, portique de chaque côté ; scepticisme antérieur ; thèse du bain rituel de von Wahlde.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1137",
+  "reference": "Wikipedia, « Pool of Bethesda »",
+  "url": "https://en.wikipedia.org/wiki/Pool_of_Bethesda",
+  "statut": "verifie",
+  "controle": "Fouilles de Schick puis de 1964, site près de Sainte-Anne, hypothèse d'un lieu d'Asclépios.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1138",
+  "reference": "T. McDougall, « Pools of Bethesda », Carleton University, 2014",
+  "url": "https://carleton.ca/studyisrael/2014/tiffany-mcdougall-pools-bethesda/",
+  "statut": "verifie",
+  "controle": "Citation de Jean 5 avec la forme « Beth-zatha » ; travail d'étudiante, utilisé pour cette seule variante.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1139",
+  "reference": "Wikipedia, « Pilate stone »",
+  "url": "https://en.wikipedia.org/wiki/Pilate_stone",
+  "statut": "verifie",
+  "controle": "Découverte en juin 1961, inscription restituée, titre de préfet, conservée au Musée d'Israël.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1140",
+  "reference": "Wikipedia, « Jehohanan » (cite Zias et Sekeles, 1985)",
+  "url": "https://en.wikipedia.org/wiki/Jehohanan",
+  "statut": "verifie",
+  "controle": "Ossuaire trouvé en 1968, talon droit percé, clou de 11,5 cm, erreurs de Haas corrigées.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1141",
+  "reference": "Wikipedia, « Caiaphas ossuary »",
+  "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
+  "statut": "verifie",
+  "controle": "Trouvé fin 1990, inscription « Joseph fils de Caïphe », homme de 60 ans, identification proposée.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1142",
+  "reference": "Liddell-Scott-Jones, στοά",
+  "url": "https://lsj.gr/wiki/στοά",
+  "statut": "verifie",
+  "controle": "Portique, galerie couverte à colonnes ; Jean 10,23 cité.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1143",
+  "reference": "Strong 4745 et Thayer, stoa, BibleHub",
+  "url": "https://biblehub.com/greek/4745.htm",
+  "statut": "verifie",
+  "controle": "Thayer : portique couvert, Jean 5,2 ; portique de Salomon, Jean 10,23.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1144",
+  "reference": "Wikipedia, « Islamic views on Jesus' death »",
+  "url": "https://en.wikipedia.org/wiki/Islamic_views_on_Jesus%27_death",
+  "statut": "verifie",
+  "controle": "Substitution, récits de Tabari, auteurs ismaéliens admettant la crucifixion, parallèles gnostiques.",
+  "par": [
+   "CH-B"
+  ]
+ },
+ {
+  "id": "S-1145",
+  "reference": "Marijn van Putten, « The Grace of God as evidence for a written Uthmanic archetype », Bulletin of SOAS 82/2, 2019, p. 271-288",
+  "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/grace-of-god-as-evidence-for-a-written-uthmanic-archetype-the-importance-of-shared-orthographic-idiosyncrasies/23C45AC7BC649A5228E0DA6F6BA15C06",
+  "statut": "verifie",
+  "controle": "Résumé, introduction, conclusion lus : 14 manuscrits, archétype écrit unique, date proche d'Uthman, Sanaa à part, Sinai vers 700.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1146",
+  "reference": "« Sanaa manuscript », Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sanaa_manuscript",
+  "statut": "verifie",
+  "controle": "Texte inférieur différent du texte uthmanien : mots ajoutés, omis, remplacés ; ordre des sourates différent.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1147",
+  "reference": "Le Coran, traduction de Hamidullah (C-08)",
+  "url": "https://tanzil.net/trans/",
+  "statut": "verifie",
+  "controle": "versets cités lus dans le fichier du corpus C-08, avec leur contexte",
+  "par": [
+   "IS-A",
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1148",
+  "reference": "Quranic Arabic Corpus, dictionnaire, racine ḥ-f-ẓ, Université de Leeds",
+  "url": "https://corpus.quran.com/qurandictionary.jsp?q=HfZ",
+  "statut": "verifie",
+  "controle": "44 emplois de la racine ; ḥāfiẓūn en 12,12 et 15,9.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1149",
+  "reference": "Quranic Arabic Corpus, dictionnaire, racine dh-k-r, Université de Leeds",
+  "url": "https://corpus.quran.com/qurandictionary.jsp?q=%2Akr",
+  "statut": "verifie",
+  "controle": "292 emplois de la racine ; dhikr en 15,6 et 15,9, souvenir en 13,28.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1150",
+  "reference": "Tabari, Commentaire du Coran, sur 15, 9 (arabe), api.quran.com",
+  "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/15:9",
+  "statut": "verifie",
+  "controle": "Tabari lit « le Coran » et rapporte l'avis selon lequel le pronom désigne Muhammad.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1151",
+  "reference": "« Monotheism », Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/monotheism/",
+  "statut": "verifie",
+  "controle": "Vishnouisme shri jugé monothéiste, difficulté liée à Lakshmi ; critiques juives des sefirot ; Kabbale comme courant particulier.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1152",
+  "reference": "Strong 1520, heis, Bible Hub",
+  "url": "https://biblehub.com/greek/1520.htm",
+  "statut": "verifie",
+  "controle": "Numéral « un », aussi « seul », « un certain », « premier ».",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1153",
+  "reference": "Quranic Arabic Corpus, dictionnaire, racine ʾ-ḥ-d, Université de Leeds",
+  "url": "https://corpus.quran.com/qurandictionary.jsp?q=AHd",
+  "statut": "verifie",
+  "controle": "aḥad en 112,1 et 112,4 ; emplois au sens de « quelqu'un ».",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1154",
+  "reference": "Quranic Arabic Corpus, dictionnaire, racine ṣ-m-d, Université de Leeds",
+  "url": "https://corpus.quran.com/qurandictionary.jsp?q=Smd",
+  "statut": "verifie",
+  "controle": "La racine n'apparaît qu'une fois, en 112,2.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1155",
+  "reference": "Lane, Arabic-English Lexicon, et autres dictionnaires, racine ṣ-m-d, Arabic Lexicon",
+  "url": "https://arabiclexicon.hawramani.com/search/%D8%B5%D9%85%D8%AF",
+  "statut": "verifie",
+  "controle": "Seigneur vers qui l'on a recours ; aussi plein, non creux, sens refusé pour Dieu par une autorité citée.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1156",
+  "reference": "Tabari, Commentaire du Coran, sur 112, 2 (arabe), api.quran.com",
+  "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/112:2",
+  "statut": "verifie",
+  "controle": "Désaccord des anciens ; sens « sans creux, ne mange ni ne boit » attribué à Ibn Abbas et Mujahid.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1157",
+  "reference": "Quranic Arabic Corpus, dictionnaire, racine ʾ-m-m, Université de Leeds",
+  "url": "https://corpus.quran.com/qurandictionary.jsp?q=Amm",
+  "statut": "verifie",
+  "controle": "umma en 10,47 et 16,36 au sens de communauté ; en 12,45 au sens de durée.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1158",
+  "reference": "Dictionnaires arabes réunis, racine ʾ-m-m, Arabic Lexicon",
+  "url": "https://arabiclexicon.hawramani.com/search/%D8%A3%D9%85%D9%85",
+  "statut": "verifie",
+  "controle": "umma : nation, peuple, voie, religion, espèce, période.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1159",
+  "reference": "Talmud de Babylone, Baba Batra 15b, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Bava_Batra.15b?version=english",
+  "statut": "verifie",
+  "controle": "Sept prophètes ont prophétisé aux nations, dont Balaam et Job ; le statut de Job est discuté.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1160",
+  "reference": "« Byzantine-Sasanian War of 602-628 », Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+  "statut": "verifie",
+  "controle": "Damas 613, Jérusalem 614, départ d'Héraclius en avril 622, victoire à l'automne, Ninive 627, fin 628.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1161",
+  "reference": "Tommaso Tesei, « The Romans Will Win! Q 30:2-7 in Light of 7th c. Political Eschatology », Der Islam 95/1, 2018",
+  "url": "https://almuslih.org/wp-content/uploads/Library/Tesei%20-%20'The%20Romans%20Will%20Win'.pdf",
+  "statut": "verifie",
+  "controle": "Quatre lectures, la première jugée originale, datation avant 622 chez Nöldeke, conclusion : prophétie après l'événement.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1162",
+  "reference": "Adam Silverstein, « Q 30: 2-5 in Near Eastern Context », Der Islam, 2020",
+  "url": "https://almuslih.org/wp-content/uploads/2024/10/Silverstein-Adam-Q.30-verses-2-to-5.pdf",
+  "statut": "verifie",
+  "controle": "Lire par des textes postérieurs à 628 impose d'abandonner la chronologie mecquoise de la tradition et de Nöldeke-Schwally.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1163",
+  "reference": "Tirmidhi, Jamiʿ, hadith 3194 (traduction anglaise)",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-tirmidhi/3194.json",
+  "statut": "verifie",
+  "controle": "Pari d'Abou Bakr, terme de six ans, victoire des Romains la septième année.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1164",
+  "reference": "Tirmidhi, Jamiʿ, hadith 3193 (traduction anglaise)",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-tirmidhi/3193.json",
+  "statut": "verifie",
+  "controle": "Pari avec un terme de cinq ans ; Shakir : authentique, Albani : faible.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1165",
+  "reference": "Tirmidhi, Jamiʿ, hadith 3192 (traduction anglaise)",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-tirmidhi/3192.json",
+  "statut": "verifie",
+  "controle": "Victoire romaine le jour de Badr, puis descente du passage ; joie des croyants.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1166",
+  "reference": "Quranic Arabic Corpus, dictionnaire, racine gh-l-b, Université de Leeds",
+  "url": "https://corpus.quran.com/qurandictionary.jsp?q=glb",
+  "statut": "verifie",
+  "controle": "31 emplois de la racine, 15 du verbe à la forme I ; 23,106 ; 30,2 et 30,3.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1167",
+  "reference": "Quranic Arabic Corpus, dictionnaire, racine b-ḍ-ʿ, Université de Leeds",
+  "url": "https://corpus.quran.com/qurandictionary.jsp?q=bDE",
+  "statut": "verifie",
+  "controle": "Le nom biḍʿ apparaît deux fois dans le Coran.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1168",
+  "reference": "Lane, Arabic-English Lexicon, racine b-ḍ-ʿ, Arabic Lexicon",
+  "url": "https://arabiclexicon.hawramani.com/search/%D8%A8%D8%B6%D8%B9",
+  "statut": "verifie",
+  "controle": "De trois à neuf, avec avis divergents : cinq, sept, dix ; cite Coran 30 et 12,42.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1169",
+  "reference": "« Johannine Comma », Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johannine_Comma",
+  "statut": "verifie",
+  "controle": "Interpolation selon la critique moderne ; plus ancien manuscrit grec du 14e siècle ; absente des versions anciennes. Appuie « contre les autres », argument livres.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1170",
+  "reference": "« Shia view of the Quran », Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Shia_view_of_the_Quran",
+  "statut": "verifie",
+  "controle": "Même texte pour la majorité ; partisans anciens d'omissions ; al-Saduq opposé. Appuie « divergences », argument livres.",
+  "par": [
+   "IS-A"
+  ]
+ },
+ {
+  "id": "S-1171",
+  "reference": "Wikipedia, « Doctrina Jacobi », avec renvois à Shoemaker 2021 et Anthony 2014",
+  "url": "https://en.wikipedia.org/wiki/Doctrina_Jacobi",
+  "statut": "verifie",
+  "controle": "Datation majoritaire vers 634, datations tardives de Anthony, Déroche et Dagron, passage sur le prophète venu avec les Sarrasins, jugé faux.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1172",
+  "reference": "Wikipedia, « Thomas the Presbyter », d'après Hoyland 1997 et Palmer 1993",
+  "url": "https://en.wikipedia.org/wiki/Thomas_the_Presbyter",
+  "statut": "verifie",
+  "controle": "Chronique de 640, manuscrit unique copié en 724, bataille du 4 février 634 à l'est de Gaza, « Tayyaye of Muhmd ».",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1173",
+  "reference": "Wikipedia, « Historicity of Muhammad », avec extraits de Hoyland et de Thomson",
+  "url": "https://en.wikipedia.org/wiki/Historicity_of_Muhammad",
+  "statut": "verifie",
+  "controle": "Extrait de Sebeos sur Mahmet, marchand ; première mention explicite chez Thomas ; thèse du nom comme titre ; pauvreté des sources sur La Mecque.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1174",
+  "reference": "Wikipedia, « Constitution of Medina »",
+  "url": "https://en.wikipedia.org/wiki/Constitution_of_Medina",
+  "statut": "verifie",
+  "controle": "Texte connu seulement par citations ; presque tous les historiens l'acceptent, Crone comprise ; argument de Wellhausen (1889).",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1175",
+  "reference": "Quranic Arabic Corpus, analyse mot à mot de 3, 144",
+  "url": "https://corpus.quran.com/wordbyword.jsp?chapter=3&verse=144",
+  "statut": "verifie",
+  "controle": "muḥammadun analysé comme nom propre, rasūlun comme nom « messager », khalat « ont passé ».",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1176",
+  "reference": "Arabic Lexicon (Hawramani), racine ḥ-m-d, dont le lexique de Lane",
+  "url": "https://arabiclexicon.hawramani.com/search/%D8%AD%D9%85%D8%AF",
+  "statut": "verifie",
+  "controle": "Entrée muḥammad : homme beaucoup loué, ou loué à plusieurs reprises, doué de nombreuses qualités louables.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1177",
+  "reference": "Sahih al-Bukhari, livre des éclipses, n° 1042, texte arabe",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari/1042.json",
+  "statut": "verifie",
+  "controle": "Texte arabe lu, d'après Ibn Omar : ni pour la mort ni pour la vie de quelqu'un ; n° 1040, 1041 et 1060 lus aussi.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1178",
+  "reference": "Sahih al-Bukhari, livre des éclipses, n° 1043, texte arabe",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari/1043.json",
+  "statut": "verifie",
+  "controle": "D'après al-Mughira : éclipse le jour de la mort d'Ibrahim, rumeur des gens, réponse du Prophète.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1179",
+  "reference": "Amina Inloes, « Eclipses in Hadith », Religions 17 (5), 544, 30 avril 2026, MDPI",
+  "url": "https://www.mdpi.com/2077-1444/17/5/544",
+  "statut": "verifie",
+  "controle": "Éclipse du 27 janvier 632 admise ; mort d'Ibrahim ce jour-là contestée ; version d'al-Kafi traduite ; récits d'éclipse de Karbala.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1180",
+  "reference": "Wikipedia, « Astrology in the medieval Islamic world », d'après Livingston 1971",
+  "url": "https://en.wikipedia.org/wiki/Astrology_in_the_medieval_Islamic_world",
+  "statut": "verifie",
+  "controle": "Réfutations d'Ibn Qayyim (Mercure, points imaginaires), position nuancée d'Avicenne.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1181",
+  "reference": "Arabic Lexicon (Hawramani), racine k-s-f, dictionnaires arabes anciens",
+  "url": "https://arabiclexicon.hawramani.com/search/%D9%83%D8%B3%D9%81",
+  "statut": "verifie",
+  "controle": "Variantes kasafa et khasafa dans ce hadith ; usage courant : kusūf pour le soleil, khusūf pour la lune.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1182",
+  "reference": "Quranic Arabic Corpus, analyse mot à mot de 6, 97",
+  "url": "https://corpus.quran.com/wordbyword.jsp?chapter=6&verse=97",
+  "statut": "verifie",
+  "controle": "nujūm « étoiles », li-tahtadū « afin que vous vous guidiez », terre et mer.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1183",
+  "reference": "Quranic Arabic Corpus, dictionnaire, racine n-j-m",
+  "url": "https://corpus.quran.com/qurandictionary.jsp?q=njm",
+  "statut": "verifie",
+  "controle": "13 emplois du nom najm ; 7, 54 ; 16, 12 ; 16, 16 lus.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1184",
+  "reference": "Sunan Abi Dawoud, livre de la divination et des présages, n° 3905, texte arabe",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-abudawud/3905.json",
+  "statut": "verifie",
+  "controle": "Texte arabe et traduction anglaise lus, d'après Ibn Abbas ; degré « hasan » donné par Al-Albani et Abdul Hamid.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1185",
+  "reference": "Arabic Lexicon (Hawramani), racine n-j-m, dont le dictionnaire de Salmoné (1889)",
+  "url": "https://arabiclexicon.hawramani.com/search/%D9%86%D8%AC%D9%85",
+  "statut": "verifie",
+  "controle": "ʿilm an-nujūm rendu par astronomie, ʿilm at-tanjīm par astrologie.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1186",
+  "reference": "Maïmonide, Mishneh Torah, Lois sur l'idolâtrie 11, 16, Sefaria",
+  "url": "https://www.sefaria.org/api/v3/texts/Mishneh_Torah,_Foreign_Worship_and_Customs_of_the_Nations.11.16?version=english",
+  "statut": "verifie",
+  "controle": "Toutes ces pratiques sont déclarées fausseté et vanité.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1187",
+  "reference": "Wikipedia, « Lunar month »",
+  "url": "https://en.wikipedia.org/wiki/Lunar_month",
+  "statut": "verifie",
+  "controle": "Durée moyenne du mois synodique : 29,53059 jours.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1188",
+  "reference": "Sahih al-Bukhari, livre du jeûne, n° 1913, texte arabe",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari/1913.json",
+  "statut": "verifie",
+  "controle": "Le mois est « ainsi et ainsi », glosé tantôt 29, tantôt 30 jours.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1189",
+  "reference": "Wikipedia, « Makar Sankranti »",
+  "url": "https://en.wikipedia.org/wiki/Makar_Sankranti",
+  "statut": "verifie",
+  "controle": "Mesure sidérale, 14 ou 15 janvier contre 21 décembre pour le début d'Uttarayana, éloignement dû à la précession.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1190",
+  "reference": "Quranic Arabic Corpus, analyse mot à mot de 9, 36",
+  "url": "https://corpus.quran.com/wordbyword.jsp?chapter=9&verse=36",
+  "statut": "verifie",
+  "controle": "ʿiddata « nombre », shuhūr « mois », ithnā ʿashara « douze », kitāb « décret ».",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1191",
+  "reference": "Arabic Lexicon (Hawramani), racine n-s-', dont le lexique de Lane",
+  "url": "https://arabiclexicon.hawramani.com/search/%D9%86%D8%B3%D8%A3",
+  "statut": "verifie",
+  "controle": "nasa'a : reporter, retarder ; nasī' : mois reporté par les Arabes païens, transfert du caractère sacré, renvoi à 9, 37.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1192",
+  "reference": "Wikipedia, « Islamic calendar »",
+  "url": "https://en.wikipedia.org/wiki/Islamic_calendar",
+  "statut": "verifie",
+  "controle": "Débat sur nasī' (report ou intercalation, Abou Ma'shar, al-Biruni) ; observation contre calcul ; usage chiite de Rabi' al-awwal.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1193",
+  "reference": "GBD 2016 Alcohol Collaborators, « Alcohol use and burden for 195 countries and territories, 1990-2016 », Lancet 392, 1015-1035, 2018",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30146330&rettype=abstract&retmode=text",
+  "statut": "verifie",
+  "controle": "Résumé lu : septième facteur de risque, premier chez les 15-49 ans, 12,2 % et 3,8 %, minimum à zéro verre (0 à 0,8).",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1194",
+  "reference": "GBD 2020 Alcohol Collaborators, Lancet 400, 2022, notice PubMed 35843246",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35843246&rettype=abstract&retmode=text",
+  "statut": "verifie",
+  "controle": "Résumé lu : courbe en J à partir de 40 ans, minimum de 0,114 à 1,87 verre par jour.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1195",
+  "reference": "Arabic Lexicon (Hawramani), racine '-th-m, dont le lexique de Lane",
+  "url": "https://arabiclexicon.hawramani.com/search/%D8%A5%D8%AB%D9%85",
+  "statut": "verifie",
+  "controle": "ithm : péché, crime, faute, désobéissance, pour laquelle on mérite punition.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1196",
+  "reference": "Quranic Arabic Corpus, dictionnaire, racine '-th-m",
+  "url": "https://corpus.quran.com/qurandictionary.jsp?q=Avm",
+  "statut": "verifie",
+  "controle": "48 emplois de la racine, 35 du nom ithm ; 2, 173 ; 2, 182 ; 2, 219 lus.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1197",
+  "reference": "Quranic Arabic Corpus, dictionnaire, racine n-f-ʿ",
+  "url": "https://corpus.quran.com/qurandictionary.jsp?q=nfE",
+  "statut": "verifie",
+  "controle": "manāfiʿ et nafʿ rendus par « avantages » et « utilité » en 2, 219.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1198",
+  "reference": "Arabic Lexicon (Hawramani), racine kh-m-r, dont le lexique de Lane",
+  "url": "https://arabiclexicon.hawramani.com/search/%D8%AE%D9%85%D8%B1",
+  "statut": "verifie",
+  "controle": "khamr : jus de raisin enivrant, ou tout jus enivrant ; nom rattaché à l'idée de voiler.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1199",
+  "reference": "Sahih al-Bukhari, livre des boissons, n° 5585, traduction anglaise",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/5585.json",
+  "statut": "verifie",
+  "controle": "D'après Aïcha : toute boisson qui enivre est interdite.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1200",
+  "reference": "Wikipedia, « Khamr »",
+  "url": "https://en.wikipedia.org/wiki/Khamr",
+  "statut": "verifie",
+  "controle": "Divergence hanafite sur la définition de khamr ; avis des autres écoles sunnites ; mention des bektachis et des alaouites.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1201",
+  "reference": "Wikipedia, « Religion and alcohol »",
+  "url": "https://en.wikipedia.org/wiki/Religion_and_alcohol",
+  "statut": "verifie",
+  "controle": "Canon 924 sur le vin de messe, adventistes abstinents, règles hindoues variant selon la caste.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1202",
+  "reference": "Islamic Awareness, « The Inscription of Zuhayr », d'après Ghabban et Hoyland",
+  "url": "https://www.islamic-awareness.org/history/islam/inscriptions/kuficsaud",
+  "statut": "verifie",
+  "controle": "Site apologétique musulman. Traduction, date 24, lieu, accord avec la date de la mort d'Omar, registre de l'UNESCO.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1203",
+  "reference": "Wikipedia, « Dome of the Rock »",
+  "url": "https://en.wikipedia.org/wiki/Dome_of_the_Rock",
+  "statut": "verifie",
+  "controle": "Date 72 (691-692), nom d'Abd al-Malik remplacé, écarts avec le texte coranique courant, premières inscriptions nommant l'islam et Mohammed.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1204",
+  "reference": "Islamic Awareness, « The Arabic Islamic Inscriptions on the Dome of the Rock »",
+  "url": "https://www.islamic-awareness.org/history/islam/inscriptions/dotr",
+  "statut": "verifie",
+  "controle": "Site apologétique musulman. Traduction complète des bandes : sourate 112, « ne dites pas Trois », Jésus serviteur, année 72.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1205",
+  "reference": "Quranic Arabic Corpus, dictionnaire, racine w-l-d",
+  "url": "https://corpus.quran.com/qurandictionary.jsp?q=wld",
+  "statut": "verifie",
+  "controle": "102 emplois ; 19, 33 ; 58, 2 ; 112, 3 lus.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1206",
+  "reference": "Wikipedia, « Paleo-Arabic », d'après Al-Jallad et Sidky",
+  "url": "https://en.wikipedia.org/wiki/Paleo-Arabic",
+  "statut": "verifie",
+  "controle": "Toutes les inscriptions paléo-arabes connues dites monothéistes, chrétiennes quand on peut préciser.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1207",
+  "reference": "Wikipedia, « Moses », section Historicity",
+  "url": "https://en.wikipedia.org/wiki/Moses",
+  "statut": "verifie",
+  "controle": "Majorité pour une figure légendaire, possibilité d'un personnage réel ; pas de trace en Égypte ou au Sinaï.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1208",
+  "reference": "Wikipedia, « Krishna », sections sur les sources anciennes",
+  "url": "https://en.wikipedia.org/wiki/Krishna",
+  "statut": "verifie",
+  "controle": "Vasudeva héros divin des Vrishnis, monnaie d'Agathocle vers 180 avant notre ère, pilier d'Héliodore.",
+  "par": [
+   "IS-B"
+  ]
+ },
+ {
+  "id": "S-1209",
+  "reference": "S. W. Jamison et M. Witzel, Vedic Hinduism, version en ligne (University of Kentucky)",
+  "url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
+  "statut": "verifie",
+  "controle": "Lu : transmission orale « hardly a deviation », accents conservés, accord hittite-mitannien vers 1380, religion védique dite prédécesseur de l'hindouisme.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1210",
+  "reference": "Rigveda, Wikipédia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Rigveda",
+  "statut": "verifie",
+  "controle": "Lu : padapāṭha et saṃhitāpāṭha, 1 017 hymnes plus 11, manuscrits du Népal vers 1040, datation discutée.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1211",
+  "reference": "UNESCO, Tradition of Vedic chanting, patrimoine immatériel, n° 00062",
+  "url": "https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062",
+  "statut": "verifie",
+  "controle": "Lu : proclamation 2003, inscription 2008, techniques pour garder le son, treize branches sur plus de mille.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1212",
+  "reference": "Extraits du traité Suppiluliuma-Shattiwaza d'après G. Beckman, site Heritage Institute (K. E. Eduljee)",
+  "url": "https://heritageinstitute.com/zoroastrianism/ranghaya/suppiluliuma_shattiwaza_treaty.htm",
+  "statut": "verifie",
+  "controle": "Lu : KBo 1 1, liste des témoins avec Mitra-gods, Varuna-gods, Indra, Nasatya-gods. Reproduction de seconde main.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1213",
+  "reference": "Mitanni, Wikipédia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Mitanni",
+  "statut": "verifie",
+  "controle": "Lu : quatre dieux invoqués dans les traités de Hattusa ; CTH 51 et 52 datés de la seconde moitié du XIVe siècle.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1214",
+  "reference": "Merneptah Stele, Wikipédia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Merneptah_Stele",
+  "statut": "verifie",
+  "controle": "Lu : vers 1208 avant notre ère, plus ancienne référence textuelle à un groupe nommé Israël.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1215",
+  "reference": "Ṛgveda-Saṃhitā, éd. Aufrecht, texte GRETIL (corpus local C-14)",
+  "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_Rgveda-edAufrecht.xml",
+  "statut": "verifie",
+  "controle": "Fichier local lu : 1.164.15-24 et 30-50, 10.114.5, 10.124 à 10.126. L'adresse publique vient de l'en-tête du fichier.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1216",
+  "reference": "Véda (les quatre recueils d’hymnes et de formules, ou samhitas) (C-14)",
+  "url": "https://gretil.sub.uni-goettingen.de/gretil.html",
+  "statut": "verifie",
+  "controle": "versets cités lus dans le fichier du corpus C-14, avec leur contexte",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1217",
+  "reference": "H. H. Wilson, Rig Veda 1.164.46, avec notes de Sāyaṇa, 1866, Wisdom Library",
+  "url": "https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc830789.html",
+  "statut": "verifie",
+  "controle": "Lu : texte sanskrit en devanāgarī, traduction, Soleil selon Sāyaṇa, Agni selon le Nirukta.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1218",
+  "reference": "Bhagavad-Gita (C-16)",
+  "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm",
+  "statut": "verifie",
+  "controle": "versets cités lus dans le fichier du corpus C-16, avec leur contexte",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1219",
+  "reference": "W. E. Clark, The Āryabhaṭīya of Āryabhaṭa, University of Chicago Press, 1930, Wikisource",
+  "url": "https://en.wikisource.org/wiki/%C4%80ryabha%E1%B9%AD%C4%ABya_of_%C4%80ryabha%E1%B9%ADa",
+  "statut": "verifie",
+  "controle": "Lus : invocation à Brahman un et multiple, 1.1, critique de Brahmagupta, bhūḥ changé en bham, avis sur Parameśvara, date de 499.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1220",
+  "reference": "Aryabhata, Wikipédia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Aryabhata",
+  "statut": "verifie",
+  "controle": "Lus : jour sidéral 23 h 56 min 4,1 s, valeur moderne, éclipses par ombres contre Rāhu et Ketu.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1221",
+  "reference": "Are Aryabhata's and Galilean Relativity Equivalent?, arXiv 0802.3884, 2008",
+  "url": "https://arxiv.org/pdf/0802.3884",
+  "statut": "verifie",
+  "controle": "Lus : stances 9 et 10 du Golapāda en sanskrit (caractères abîmés à l'extraction, graphie rétablie) et traduction.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1222",
+  "reference": "Manusmṛti 1.72 avec commentaire de Medhātithi, trad. G. Jha, Wisdom Library",
+  "url": "https://www.wisdomlib.org/hinduism/book/manusmriti-with-the-commentary-of-medhatithi/d/doc145503.html",
+  "statut": "verifie",
+  "controle": "Lu : texte sanskrit et traduction, mille yugas des dieux font un jour de Brahmā. Page voisine de 1.71 lue aussi pour la divergence.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1223",
+  "reference": "Kalpa (time), Wikipédia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Kalpa_(time)",
+  "statut": "verifie",
+  "controle": "Lu : kalpa de 4,32 milliards d'années, mille cycles de yugas, définition dans les Purāṇas.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1224",
+  "reference": "U.S. Geological Survey, Geologic Time: Age of the Earth",
+  "url": "https://pubs.usgs.gov/gip/geotime/age.html",
+  "statut": "verifie",
+  "controle": "Lu : 4,54 milliards d'années, incertitude inférieure à 1 %.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1225",
+  "reference": "Anno Mundi, Wikipédia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Anno_Mundi",
+  "statut": "verifie",
+  "controle": "Lus : ère byzantine au 1er septembre 5509 avant notre ère d'après la Septante ; création en 3761 pour l'ère juive (références).",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1226",
+  "reference": "G. Thibaut, Vedānta-Sūtras avec commentaire de Shankara (SBE 34), Projet Gutenberg n° 16295",
+  "url": "https://www.gutenberg.org/cache/epub/16295/pg16295.txt",
+  "statut": "verifie",
+  "controle": "Lus : 2.1.34 (Parjanya, mérite et démérite, Kauṣītaki 3.8) et 2.1.35 (monde sans commencement).",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1227",
+  "reference": "Brahma-Sūtras avec commentaire de Shankara, 2.1.34, Wisdom Library",
+  "url": "https://www.wisdomlib.org/hinduism/book/brahma-sutras/d/doc63662.html",
+  "statut": "verifie",
+  "controle": "Lu : sūtra en devanāgarī et translittéré, mot à mot, traduction.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1228",
+  "reference": "D. A. Shaye, revue sur l'histoire de la reconstruction du nez, 2021, PMC8270507",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270507/",
+  "statut": "verifie",
+  "controle": "Lus : feuille, joue, tubes, familles d'artisans, lettre d'octobre 1794, Carpue 1814 et 1816. Date Suśruta de 600 avant notre ère, sans la discuter.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1229",
+  "reference": "M. F. Freshwater, Joseph Constantine Carpue and the Bicentennial of the Birth of Modern Plastic Surgery, Aesthetic Surgery Journal, 2015",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4520582/",
+  "statut": "verifie",
+  "controle": "Lu : étude commencée en septembre 1814, monographie de 1816, intérêt relancé en Europe, origine dans un récit venu d'Inde.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1230",
+  "reference": "Suśruta-Saṃhitā, Sūtrasthāna 16-30, texte sanskrit, Wikisource",
+  "url": "https://sa.wikisource.org/wiki/सुश्रुतसंहिता/सूत्रस्थानम्/अध्याय_१६-३०",
+  "statut": "verifie",
+  "controle": "Lus en sanskrit : 16.7 à 16.32, dont la réparation du nez en 27-31, et le colophon du chapitre.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1231",
+  "reference": "Sushruta Samhita, Wikipédia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Sushruta_Samhita",
+  "statut": "verifie",
+  "controle": "Lus : manuscrit du 13 avril 878, date de Hoernlé contestée, texte à plusieurs mains, 300 et 360 os.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1232",
+  "reference": "Heliodorus pillar, Wikipédia en anglais",
+  "url": "https://en.wikipedia.org/wiki/Heliodorus_pillar",
+  "statut": "verifie",
+  "controle": "Lus : inscription en brāhmī, translittération, traduction de Salomon, fouilles 1963-1965, avis de Falk et Dahlquist.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1233",
+  "reference": "J. B. Tucker, Ian Stevenson and Cases of the Reincarnation Type, Journal of Scientific Exploration, 2008",
+  "url": "https://med.virginia.edu/perceptual-studies/wp-content/uploads/sites/360/2015/11/REI36Tucker-1.pdf",
+  "statut": "verifie",
+  "controle": "Lus : 225 cas, 2 268 pages, 79 cas américains, refus du mot preuve, critiques. Auteur favorable et collègue de Stevenson.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1234",
+  "reference": "Reincarnation Cases with Records Made Before Verifications, Psi Encyclopedia, Society for Psychical Research",
+  "url": "https://open-data.spr.ac.uk/articles/reincarnation-cases-records-made-verifications/",
+  "statut": "verifie",
+  "controle": "Lus : 33 cas sur environ 2 500, taux de 76,7 % et 78,4 % (Schouten et Stevenson 1998). Source favorable à la parapsychologie.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1235",
+  "reference": "R. T. Carroll, Ian Stevenson, The Skeptic's Dictionary",
+  "url": "https://skepdic.com/stevenson.html",
+  "statut": "verifie",
+  "controle": "Lu : un écrit parental antérieur oblige à croire le parent sur parole. Source de la limite sceptique sur la renaissance.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1236",
+  "reference": "Monier-Williams, Sanskrit-English Dictionary, nāsatya, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=nAsatya&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : « helpful, kind », nom des Aśvin, étymologies rejetées.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1237",
+  "reference": "Monier-Williams, sat, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=sat&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : étant, réel, ce qui est vraiment ; sens vedāntique signalé.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1238",
+  "reference": "Monier-Williams, eka, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=eka&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : un, seul, le même.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1239",
+  "reference": "Monier-Williams, vipra, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=vipra&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : inspiré, sage, poète, plus tard brahmane.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1240",
+  "reference": "Monier-Williams, bahudhā, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=bahuDA&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : de plusieurs manières, parties, formes.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1241",
+  "reference": "Monier-Williams, devatā, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=devatA&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : divinité, concrète et abstraite ; image d'une divinité.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1242",
+  "reference": "Monier-Williams, kārin, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=kArin&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : qui fait, qui agit, surtout en fin de composé.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1243",
+  "reference": "Monier-Williams, pāpa, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=pApa&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : mauvais, méchant, misérable, bas ; péché.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1244",
+  "reference": "Monier-Williams, kratu, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=kratu&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : dessein, résolution, avec renvoi à cette Upanishad ; aussi rite sacrificiel.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1245",
+  "reference": "Monier-Williams, vaiṣamya, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=vEzamya&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : inégalité, disproportion, injustice, dureté.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1246",
+  "reference": "Monier-Williams, sāpekṣa, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=sApekza&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : ayant égard à, présupposant, dépendant de.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1247",
+  "reference": "Monier-Williams, yuga, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=yuga&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : joug, génération, cycle de cinq ans, âge du monde, total de 4 320 000 ans, Kali en 3102 avant notre ère.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1248",
+  "reference": "Monier-Williams, acala, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=acala&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : qui ne bouge pas, immobile. Le féminin acalā désigne aussi la terre.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1249",
+  "reference": "Monier-Williams, bha, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Ba&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : au neutre, étoile, planète, astérisme, maison lunaire.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1250",
+  "reference": "Monier-Williams, gaṇḍa, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=gaRqa&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : joue, côté du visage avec la tempe ; chez Suśruta aussi bouton, goitre.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1251",
+  "reference": "Monier-Williams, saṃdhāna, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=saMDAna&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : réunion ; chez Suśruta, ressouder, guérison d'une plaie.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1252",
+  "reference": "Monier-Williams, bhāgavata, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=BAgavata&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : relatif à Bhagavat (Vishnu ou Krishna), adorateur de Vishnu.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1253",
+  "reference": "Monier-Williams, devadeva, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=devadeva&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : « god of gods », dit de Brahmā, Shiva, Ganesha et de Vishnu-Krishna en Gītā 10.15.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1254",
+  "reference": "Monier-Williams, vāsudeva, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=vAsudeva&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : patronyme de Krishna ; aussi un roi des Puṇḍra.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1255",
+  "reference": "Monier-Williams, dehin, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=dehin&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : qui a un corps ; l'esprit, l'âme enveloppée dans le corps.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1256",
+  "reference": "Monier-Williams, jīrṇa, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=jIrRa&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : vieux, usé, flétri.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1257",
+  "reference": "Monier-Williams, saṃyā, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=saMyA&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : aller ensemble, aller vers, entrer dans, atteindre un état.",
+  "par": [
+   "HI-A"
+  ]
+ },
+ {
+  "id": "S-1258",
+  "reference": "Monier-Williams, vāsas, Cologne",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=vAsas&filter=roman&accent=no&transLit=slp1",
+  "statut": "verifie",
+  "controle": "Lu : étoffe, vêtement.",
+  "par": [
+   "HI-A"
+  ]
+ }
+]

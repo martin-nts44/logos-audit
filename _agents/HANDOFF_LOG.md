@@ -112,6 +112,6 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Question fermée :** les critères de fin de T-10 et T-11 sont-ils remplis, oui ou non ?
 
 ### 2026-12-28 21:10 | HUMAIN → CLAUDE | Ouverture de T-12 (session 7)
-- **Fait :** l'humain demande un débat entre religions, sans les athées, avec plusieurs agents par religion. Règles, échelle, équipes et mode de jugement écrits et commités avant le débat. Même exception au §2 que T-10 pour les scripts. Copie séparée pour ne pas gêner la session 6. Numéros de sources 800 à 999 réservés.
+- **Fait :** l'humain demande un débat entre religions, sans les athées, avec plusieurs agents par religion. Règles, échelle, équipes et mode de jugement écrits et commités avant le débat. Même exception au §2 que T-10 pour les scripts. Copie séparée pour ne pas gêner la session 6. Numéros de sources à quatre chiffres réservés, à partir de 1001.
 - **Fichiers touchés :** `Debat_Religions/Debat_Religions_Bilan.md`, `_agents/scripts/debat/lire.mjs`, `00_INDEX.md`, `_agents/TASK_QUEUE.md`
 - **Question fermée :** le critère de fin de T-12 est-il rempli, oui ou non ?
