@@ -1,10 +1,12 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
+![Détail de La Création d'Adam de Michel-Ange : la main d'Adam et la main de Dieu se tendent sans se toucher. Texte : logos-audit, peut-on prouver que Dieu existe ?](assets/banniere.jpg)
 
 # logos-audit
 
-**Peut-on prouver que Dieu existe ? Que valent les preuves, et que valent les objections ?**
+**Que valent les preuves de l'existence de Dieu, et que valent les objections ?**
 
 Ce projet passe au crible les arguments pour et contre Dieu avec la même grille dans les deux sens. Des IA cherchent, écrivent et se contredisent. Chaque affirmation a une source, et les preuves logiques sont vérifiées par ordinateur. Tout est public et refaisable.
+
+**Femmes et hommes, de toutes origines, croyants ou non : égaux et en paix.** Ici, on discute des idées, jamais de la valeur des personnes. [Pourquoi cette image ?](GRAND_PUBLIC/Pourquoi_cette_image.md)
 
 > [!IMPORTANT]
 > Ce dépôt ne prétend ni prouver ni réfuter Dieu. **Aucune des 225 entrées examinées ne prouve que Dieu existe, et aucune ne prouve qu'il n'existe pas.** Les textes sont écrits par des IA et aucun spécialiste humain ne les a encore relus.
