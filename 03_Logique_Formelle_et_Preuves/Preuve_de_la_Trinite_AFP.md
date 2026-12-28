@@ -3,8 +3,8 @@ titre: "La « preuve de la nécessité de la Trinité » (AFP, 2026)"
 domaine: "logique-formelle"
 statut_epistemique: "prouve"
 auteur_initial: "claude"
-verifie_par: "aucun"
-confiance: "moyenne"
+verifie_par: "codex"
+confiance: "elevee"
 derniere_maj: "2026-12-28"
 tags: [recherche, trinite, isabelle, lean4, audit]
 ---
@@ -23,16 +23,16 @@ tags: [recherche, trinite, isabelle, lean4, audit]
 
 ## Résultats
 
-1. `[PROUVÉ]` (relativement aux définitions transcrites) **`N3` est faux.** Parmi trois booléens, deux sont égaux ; leurs arguments sont donc comparables, ce que la définition interdit. Preuve Lean : `TriniteAFP.N3_faux`, valable quel que soit le prédicat `H_opt`.
-2. `[PROUVÉ]` (même réserve) **`TriuneGod_e0` ne parle pas de trois.** Cette formule n'exige pas que a, b, c soient différents. Elle équivaut à « il existe au moins un candidat » (`TriniteAFP.triune_un_seul`).
+1. `[PROUVÉ]` **`N3` est faux.** Parmi trois booléens, deux sont égaux ; leurs arguments sont donc comparables, ce que la définition interdit. Démontré dans Isabelle sur le fichier d'origine non modifié (`Controle.thy`, théorème `N3_faux`). En Lean, `TriniteAFP.N3_faux` réfute une condition nécessaire de `N3` (les trois témoins et leur soutien conjoint, sans les trois clauses finales), quel que soit `H_opt` ; cela suffit. `Hopt3` contient le même obstacle et est réfuté aussi. L'auteur démontre lui-même, dans une autre section, qu'il n'existe pas trois booléens distincts (`no_three_distinct_bools`, l. 989), sans en tirer cette conséquence.
+2. `[PROUVÉ]` **`TriuneGod_e0` ne parle pas de trois.** Cette formule n'exige pas que a, b, c soient différents. Elle équivaut à « il existe au moins un candidat » (théorème `triune_un_seul`, en Isabelle et en Lean).
 3. Les lemmes qui concluent `N3` (`OnlyN3_from_Hopt3_unboxed`, `force_N3_from_exhaust_and_exclusions`, `N3_forced_clean`, `Trinity_actuality`) sont corrects mais **conditionnels**. Puisque `N3` est faux, leurs hypothèses ne peuvent jamais être toutes réunies.
 4. Le cas « quatre ou plus » n'est pas exclu par `noN4` : ce lemme suppose `¬ N4plus` pour conclure `¬ N4plus`.
-5. Le « modèle authentique » de la Trinité est trouvé sur un **autre** type, `P`, abstrait, avec l'option `card P = 3` : le nombre d'éléments est fixé à la main.
+5. **Ce qui reste vrai chez l'auteur.** Sur un autre type, `P`, abstrait et muni de sa propre opération, la formule `Trinity_nonvacuousP` admet un vrai modèle à trois éléments distincts (`card P = 3`, `card U = 3`). CODEX en a reconstruit un à la main. Mais aux mêmes tailles, la formule contraire a aussi un modèle, et l'auteur l'écrit : la formule n'est « pas imposée par les définitions seules ». Trois est donc **possible** sur `P`, pas nécessaire. D'autres passages donnent « au moins trois si une arête existe », ou une unicité sous hypothèses.
 
 ## Portée
 
-- Isabelle n'a commis aucune erreur : chaque lemme est bien démontré. C'est la lecture qu'en fait le texte qui ne suit pas. Le fichier affirme avoir « déjà prouvé N3 » ; il a prouvé des implications dont la prémisse est impossible.
-- Le même phénomène a été trouvé en 2013 dans le manuscrit de Gödel de 1970 (S-005), où les axiomes se contredisaient. Voir [[Preuve_Ontologique_Godel]].
+- Isabelle n'a commis aucune erreur : le fichier d'origine compile. C'est la lecture du §17.2 qui ne suit pas. Elle affirme que `N3` est « déjà prouvé » ; les quatre lemmes examinés sont des implications dont les hypothèses ne peuvent pas être réunies.
+- La théorie elle-même n'est **pas** contradictoire : c'est une condition particulière qui est impossible. Le cas de Gödel en 1970 est différent, puisque ses axiomes se contredisaient (S-005). Voir [[Preuve_Ontologique_Godel]].
 - Aucune critique publiée de cette entrée n'a été trouvée le 2026-12-28. L'auteur n'a pas été contacté.
 
 ## Ce qui ne peut pas être conclu
@@ -45,8 +45,8 @@ tags: [recherche, trinite, isabelle, lean4, audit]
 | Contrôle | État |
 | :--- | :--- |
 | Transcription Lean (`Trinite_AFP.lean`), sans `sorry` ni `axiom` | fait, `lake build` réussi |
-| Contrôle dans Isabelle sur le fichier d'origine | en cours |
-| Relecture indépendante (CODEX) | demandée |
+| Isabelle 2026, fichier d'origine du 2026-10-26 : `N3_faux`, `Hopt3_faux`, `triune_un_seul`, sans oracle | fait, session `Controle` construite sans erreur (`isabelle_controle/`) |
+| Relecture indépendante, [[REV_T-08_CODEX]] | faite, 3 points mineurs appliqués |
 
 ## Sources
 

@@ -92,7 +92,7 @@ L'IA n'a donc rien découvert : elle a amplifié un réglage de départ. C'est l
 - L'argument de Gödel est vérifié par machine, et l'incohérence de sa version de 1970 a été trouvée par un prouveur automatique (S-005). Voir [[Preuve_Ontologique_Godel]].
 - En 2026, Benzmüller a porté en Lean 4 les trente théories de Gödel et de Scott (S-146). Un article compagnon règle trois questions laissées ouvertes ; des agents d'IA ont ensuite résolu plusieurs questions qu'il posait à son tour (S-147).
 - Le projet public `formal-logos` formalise en Lean un « dossier pour l'existence de Dieu », y compris le problème du mal et celui du Dieu caché. Il compte plus de 4 800 fichiers Lean. Sa propre conclusion : l'existence de Dieu n'est **pas établie**, les dérivations restent conditionnelles à leurs prémisses (S-148).
-- Une entrée de 2026 des archives d'Isabelle prétend dériver une structure trinitaire sans axiome ajouté (S-149, introduction lue seulement). Sans axiome ajouté, tout repose sur les définitions choisies : le problème est déplacé, pas résolu.
+- Une entrée de 2026 des archives d'Isabelle prétend dériver une structure trinitaire sans axiome ajouté (S-149). Contrôle fait : la condition « N = 3 » y est impossible à satisfaire. Voir [[Preuve_de_la_Trinite_AFP]].
 - Pour l'argument cosmologique, Romero et Pérez jugent que la version *kalam* change de sens au mot « cause » en cours de route (S-145).
 
 **Conséquence pour nous :** refaire un catalogue de preuves formelles n'apporterait presque rien de neuf.
