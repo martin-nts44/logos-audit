@@ -9,16 +9,19 @@ Rappels : aucun envoi, aucune publication, aucun service payant, 8 agents au plu
 - Branche créée depuis `t-10-corpus`, `t-12-debat` fusionnée, contrôles passés.
 - Règles de T-13 écrites avant tout jugement : `Revisions_des_Arguments.md`.
 - 02h58 : J-01 : 26 entrées jugées par Claude et Codex, 75 rejugées par Codex, anciens avis archivés (`archive_juge_2_claude.json`).
+- 03h07 : Lot R-01 : 11 versions 2 écrites, 36 faits contrôlés, feuille des juges faite. Mémoire rangée (T-15, C1), examen de début de nuit : 37/40 sans, 40/40 avec. Lean : `Passe_Infini.lean` compile.
 
 ## En cours
-- Lots R-01, R-02, R-03 : attaquants et défenseurs (sortie dans `_tmp/lots/R-0N_attaque.json` et `_defense.json`). Dossiers prêts jusqu'à R-07 : ils couvrent toutes les entrées ouvertes ou en désaccord.
-- Examen de mémoire : auteur au travail (`MEMOIRE/examen/`). **Ne pas ouvrir `cachees.json`.**
-- Site : B1 (données, serveur) et B2 (design, pages) au travail ; B3 (tests, sécurité) à lancer ensuite.
+- R-01 : juges Claude et Codex (`data/revisions/R-01_claude.json`, `R-01_codex.json`).
+- R-02 et R-03 : vérificateurs (`_tmp/lots/R-0N_controles.json`) ; mes choix sont déjà écrits (`_tmp/lots/R-0N_choix.json`), à ajuster selon les contrôles, puis `assembler`, `verifier`, `a_juger`.
+- R-04 : attaque et défense. R-05 à R-07 : dossiers prêts dans `_tmp/lots/`.
+- Site : B1, B2, B3 au travail (échanges dans `site/docs/Demandes.md`).
+- Nouvelles preuves : consigne et plages prêtes (A12 : O-189 à O-196, S-3700 à S-3749 ; A13 : P-064 à P-071, S-3750 à S-3799).
 
 ## Prochaine action exacte
-- Dès que l'attaque et la défense d'un lot sont là : `revisions.mjs faits R-0N`, vérificateur, puis version 2 dans `data/revisions/R-0N.json`, `a_juger`, juges Claude et Codex.
-- Dès que l'examen est écrit : passage sans mémoire, puis remplir `MEMOIRE/`, puis passage avec mémoire.
-- À la fin : mettre à jour les textes de README, Comprendre, Pistes ouvertes, Vérifier les preuves (251 entrées ; P-040 est passé de réfuté à affaibli ; plus aucune entrée à deux Claude).
+- Quand un vérificateur finit : lire `node _tmp/lire_ctl.mjs R-0N`, corriger les choix, assembler, faire juger.
+- Garder 8 agents : R-05, R-06, R-07, puis recherche pour et contre, puis entrées qui tiennent.
+- Vers 5h : critique de design par un agent neuf, examen de fin de nuit, rapport. **Tout commiter à 5h45.**
 
 ## Choix faits à la place du responsable
 - L'heure limite de 6h réduit le programme : priorité à l'ordre donné (« si le temps manque »).

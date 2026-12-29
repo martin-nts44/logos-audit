@@ -140,7 +140,7 @@ function assembler(nom, fichierChoix) {
   let registre = readFileSync(reg, 'utf8').replace(/\r\n/g, '\n');
   const cle = u => u.replace(/^https?:\/\/(www\.)?/, '').replace(/#.*$/, '').replace(/\/$/, '');
   const connues = new Map([...registre.matchAll(/^\| (S-\d{3,4}) \|.*?(https?:\/\/[^\s|]+)/gm)].map(m => [cle(m[2]), m[1]]));
-  let n = Math.max(3000, ...[...registre.matchAll(/^\| S-(3\d{3}) \|/gm)].map(m => Number(m[1])));
+  let n = Math.max(3000, ...[...registre.matchAll(/^\| S-(3\d{3}) \|/gm)].map(m => Number(m[1])).filter(x => x < 3700)); // 3700 et plus : lots A12 et A13
   const lignes = [], net = s => String(s ?? '').replace(/[|\n]+/g, ' ').replace(/\s+/g, ' ').trim();
   const texteDe = (v, origine, id) => {
     if (v === '=') return origine;

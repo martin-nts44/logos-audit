@@ -43,6 +43,9 @@ export const LOTS = {
   // T-10 : arguments relevés dans des vidéos et absents des 225 premières entrées.
   A10: { sens: 'contre', titre: 'Objections entendues en ligne', fiche: 'Objections_Entendues_en_Ligne', ids: ['O', 176, 188], src: [2700, 2749] },
   A11: { sens: 'pour', titre: 'Arguments pour Dieu entendus en ligne', fiche: 'Preuves_Entendues_en_Ligne', ids: ['P', 51, 63], src: [2750, 2799] },
+  // T-13 : quatre sujets restés en « doute » au tri de T-10, et des pistes nouvelles. Les versions 2 utilisent S-3001 à S-3699.
+  A12: { sens: 'contre', titre: 'Objections nouvelles', fiche: 'Objections_Nouvelles', ids: ['O', 189, 196], src: [3700, 3749] },
+  A13: { sens: 'pour', titre: 'Arguments nouveaux pour Dieu', fiche: 'Preuves_Nouvelles', ids: ['P', 64, 71], src: [3750, 3799] },
 };
 
 const numero = id => Number(id.slice(2));
