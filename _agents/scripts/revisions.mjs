@@ -1,0 +1,197 @@
+#!/usr/bin/env node
+/**
+ * Révisions des arguments (T-13). Règles : 01_Epistemologie_et_Limites/Dossier_Dieu/Revisions_des_Arguments.md
+ *
+ *   node revisions.mjs attente                      prépare les 26 + 75 entrées à juger (ordre tiré au sort)
+ *   node revisions.mjs file                         affiche l'ordre des tentatives
+ *   node revisions.mjs dossier R-01 O-109 P-052 …   écrit dans _tmp/lots/ ce que lisent l'attaquant et le défenseur
+ *   node revisions.mjs faits R-01                   réunit les faits à contrôler
+ *   node revisions.mjs verifier [R-01]              contrôle la forme des lots de révision
+ *   node revisions.mjs a_juger R-01                 mêle les versions 2 à 10 témoins, sous des codes
+ *   node revisions.mjs juge <a_juger.json> <avis.json>   contrôle un fichier d'avis
+ *   node revisions.mjs bilan                        verdicts des versions 2, stabilité des juges sur les témoins
+ *
+ * Données : data/revisions/. Un lot R-NN.json contient les tentatives et les versions 2 ;
+ * R-NN_a_juger.json est le texte exact lu par les juges ; R-NN_codes.json dit qui est qui ;
+ * R-NN_claude.json et R-NN_codex.json sont leurs avis.
+ */
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+
+const racine = fileURLToPath(new URL('../../', import.meta.url));
+const dossier = resolve(racine, '_agents/scripts/dossier');
+export const revisions = resolve(racine, 'data/revisions');
+const GRAINE = 20261229;
+const lire = f => JSON.parse(readFileSync(f, 'utf8').replace(/^\uFEFF/, ''));
+const lireSi = (f, d) => existsSync(f) ? lire(f) : d;
+const ecrire = (f, o) => writeFileSync(f, JSON.stringify(o, null, 1) + '\n');
+const VERDICTS = ['refute', 'affaibli', 'ouvert', 'tient'];
+const CHAMPS = ['titre', 'argument', 'cible', 'reponse', 'replique'];
+
+/** Tirage reproductible (mulberry32 + Fisher-Yates). */
+export function melanger(liste, graine) {
+  let a = graine >>> 0;
+  const h = () => { a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  const l = [...liste];
+  for (let i = l.length - 1; i > 0; i--) { const j = Math.floor(h() * (i + 1)); [l[i], l[j]] = [l[j], l[i]]; }
+  return l;
+}
+
+const trancher = (a, b) => {
+  const [i, j] = [VERDICTS.indexOf(a), VERDICTS.indexOf(b)];
+  return Math.abs(i - j) > 1 ? 'litige' : VERDICTS[Math.max(i, j)];
+};
+const args = () => lire(resolve(dossier, 'arguments.json'));
+const avis = n => new Map(lire(resolve(dossier, `juge_${n}.json`)).map(j => [j.id, j]));
+const texte = (e, code) => ({ code, ...Object.fromEntries(CHAMPS.map(k => [k, e[k]])) });
+
+/** Prépare des feuilles pour les juges : même texte que la version 1, codes à la place des numéros. */
+function attente() {
+  const aveugle = new Map(lire(resolve(dossier, 'aveugle.json')).map(e => [e.id, e]));
+  const [j1, j2] = [avis(1), avis(2)];
+  const neuves = [...aveugle.keys()].filter(id => !j1.has(id));
+  const deuxClaude = [...j2.values()].filter(j => j.juge === 'claude').map(j => j.id);
+  const feuille = (nom, ids, prefixe) => {
+    const codes = Object.fromEntries(ids.map((id, i) => [`${prefixe}${String(i + 1).padStart(3, '0')}`, id]));
+    ecrire(resolve(revisions, nom + '_codes.json'), codes);
+    ecrire(resolve(revisions, nom + '_a_juger.json'), Object.entries(codes).map(([c, id]) => texte(aveugle.get(id), c)));
+    console.log(nom, ids.length);
+  };
+  feuille('J-01_claude', melanger(neuves, GRAINE), 'A');
+  const tout = melanger([...neuves, ...deuxClaude], GRAINE + 1);
+  const moitie = Math.ceil(tout.length / 2);
+  feuille('J-01_codex1', tout.slice(0, moitie), 'B');
+  feuille('J-01_codex2', tout.slice(moitie), 'C');
+}
+
+/** Verdicts de la version 1 : { id, verdict, j1, j2 }. */
+export function version1() {
+  const [j1, j2] = [avis(1), avis(2)];
+  return args().filter(e => j1.has(e.id) && j2.has(e.id)).map(e => ({ id: e.id, sens: e.sens, lot: e.lot, j1: j1.get(e.id), j2: j2.get(e.id), verdict: trancher(j1.get(e.id).verdict, j2.get(e.id).verdict) }));
+}
+
+/** Ordre des tentatives, fixé par les règles : désaccords, nouvelles ouvertes, anciennes ouvertes, celles qui tiennent. */
+export function file() {
+  const v = version1();
+  const nouvelle = e => ['A10', 'A11'].includes(e.lot);
+  const groupes = [v.filter(e => e.verdict === 'litige'), v.filter(e => e.verdict === 'ouvert' && nouvelle(e)), v.filter(e => e.verdict === 'ouvert' && !nouvelle(e)), v.filter(e => e.verdict === 'tient')];
+  return groupes.flatMap((g, i) => melanger(g.map(e => e.id).sort(), GRAINE + 10 + i));
+}
+
+export const lots = () => existsSync(revisions) ? readdirSync(revisions).filter(f => /^R-\d\d\.json$/.test(f)).sort().map(f => ({ nom: f.slice(0, 4), entrees: lire(resolve(revisions, f)) })) : [];
+
+/** Tout ce qu'un attaquant ou un défenseur doit savoir sur les entrées d'un lot, dans un fichier hors de Git. */
+function dossierLot(nom, ids) {
+  const par = new Map(args().map(e => [e.id, e])), v1 = new Map(version1().map(e => [e.id, e]));
+  const propositions = lire(resolve(racine, 'data/propositions.json'));
+  const passages = readdirSync(resolve(racine, 'data/traductions')).flatMap(f => lire(resolve(racine, 'data/traductions', f)).passages.map(p => ({ ...p, fichier: 'data/traductions/' + f })));
+  const affirmations = readdirSync(resolve(racine, 'data/affirmations')).map(f => ({ ...lire(resolve(racine, 'data/affirmations', f)), fichier: 'data/affirmations/' + f }));
+  mkdirSync(resolve(racine, '_tmp/lots'), { recursive: true });
+  ecrire(resolve(racine, '_tmp/lots', nom + '.json'), ids.map(id => {
+    const { verdict_auteur, lot, ...e } = par.get(id), v = v1.get(id);
+    return { ...e, verdict_actuel: v.verdict, avis_anciens_juges: [v.j1, v.j2].map(({ verdict, motif, alerte }) => ({ verdict, motif, alerte })),
+      corrections_proposees: propositions.filter(p => p.entrees.includes(id)).map(p => `${p.id} : ${p.constat} ${p.proposition}`),
+      passages_anciens: passages.filter(p => (p.entrees ?? []).includes(id)).map(p => `${p.id} ${p.reference} (${p.fichier})`),
+      affirmations_remontees: affirmations.filter(a => (a.entrees ?? []).includes(id)).map(a => `${a.id} ${a.affirmation} (${a.fichier})`) };
+  }));
+  console.log('_tmp/lots/' + nom + '.json', ids.length);
+}
+
+/** Réunit les faits avancés par les deux camps, numérotés, pour le vérificateur. */
+function faits(nom) {
+  const l = ['attaque', 'defense'].flatMap(c => lireSi(resolve(racine, '_tmp/lots', `${nom}_${c}.json`), []).flatMap(e => (e.faits ?? []).map(f => ({ id: e.id, avance_par: c, ...f }))));
+  const tri = l.sort((a, b) => a.id.localeCompare(b.id)).map((f, i) => ({ n: i + 1, ...f }));
+  ecrire(resolve(racine, '_tmp/lots', nom + '_faits.json'), tri);
+  console.log(nom, tri.length, 'faits,', tri.filter(f => f.decisif).length, 'décisifs');
+}
+
+function verifier(seul) {
+  const erreurs = [], ids = new Set(args().map(e => e.id)), vus = new Set();
+  const registre = readFileSync(resolve(racine, '04_Sources_et_References.md'), 'utf8');
+  for (const { nom, entrees } of lots()) {
+    if (seul && nom !== seul) continue;
+    for (const e of entrees) {
+      const dire = m => erreurs.push(`${nom} ${e.id} ${m}`);
+      if (!ids.has(e.id)) dire('inconnu');
+      if (vus.has(e.id)) dire('déjà tenté dans un autre lot'); vus.add(e.id);
+      for (const k of ['attaque', 'defense', 'reponse', 'replique', 'resume']) if (!e[k]?.trim()) dire('champ vide ' + k);
+      for (const c of e.controles ?? []) if (!['exact', 'imprecis', 'faux', 'non_verifiable'].includes(c.constat)) dire('constat inconnu ' + c.constat);
+      for (const s of e.sources ?? []) if (!registre.includes(`\n| ${s} |`)) dire(s + ' absente du registre');
+      for (const k of ['reponse', 'replique']) if (/\bS-\d{3,4}\b/.test(e[k] ?? '')) dire('identifiant de source dans ' + k);
+    }
+  }
+  return erreurs;
+}
+
+function aJuger(nom) {
+  const f = resolve(revisions, nom + '_a_juger.json');
+  if (existsSync(f)) throw new Error(f + ' existe déjà : ce que les juges ont lu ne se réécrit pas.');
+  const lot = lots().find(l => l.nom === nom);
+  const par = new Map(args().map(e => [e.id, e]));
+  const aveugle = new Map(lire(resolve(dossier, 'aveugle.json')).map(e => [e.id, e]));
+  const tentes = new Set(lots().flatMap(l => l.entrees.map(e => e.id)));
+  const dejaTemoins = new Set(lots().flatMap(l => Object.values(lireSi(resolve(revisions, l.nom + '_codes.json'), {})).filter(c => c.temoin).map(c => c.id)));
+  const n = Number(nom.slice(2));
+  // Un témoin a été jugé par Claude et par Codex, et n'est retenté dans aucun lot déjà écrit.
+  const possibles = version1().filter(e => (e.j2.juge ?? 'codex') === 'codex' && !tentes.has(e.id) && !dejaTemoins.has(e.id)).map(e => e.id).sort();
+  const temoins = melanger(possibles, GRAINE + 100 + n).slice(0, 10);
+  const items = melanger([
+    ...lot.entrees.map(e => ({ id: e.id, temoin: false, e: { ...par.get(e.id), ...(e.argument ? { argument: e.argument } : {}), reponse: e.reponse, replique: e.replique } })),
+    ...temoins.map(id => ({ id, temoin: true, e: aveugle.get(id) })),
+  ], GRAINE + 200 + n);
+  const code = i => `K${n}${String(i + 1).padStart(2, '0')}`;
+  ecrire(resolve(revisions, nom + '_codes.json'), Object.fromEntries(items.map((x, i) => [code(i), { id: x.id, temoin: x.temoin }])));
+  ecrire(f, items.map((x, i) => texte(x.e, code(i))));
+  console.log(nom, lot.entrees.length, 'révisions et', temoins.length, 'témoins');
+}
+
+function juge(feuille, fichier) {
+  const attendus = new Set(lire(feuille).map(e => e.code)), vus = new Set(), erreurs = [];
+  for (const j of lire(fichier)) {
+    if (!attendus.has(j.code)) erreurs.push(j.code + ' inconnu');
+    if (vus.has(j.code)) erreurs.push(j.code + ' en double'); vus.add(j.code);
+    if (!VERDICTS.includes(j.verdict)) erreurs.push(j.code + ' verdict invalide');
+    if (!j.motif?.trim()) erreurs.push(j.code + ' sans motif');
+  }
+  for (const c of attendus) if (!vus.has(c)) erreurs.push(c + ' non jugé');
+  return erreurs;
+}
+
+/** Résultats des versions 2 et stabilité des juges sur les témoins. */
+export function bilan() {
+  const v1 = new Map(version1().map(e => [e.id, e]));
+  const entrees = [], temoins = { claude: [], codex: [] };
+  for (const { nom, entrees: l } of lots()) {
+    const codes = lireSi(resolve(revisions, nom + '_codes.json'), {});
+    const [a, b] = ['claude', 'codex'].map(q => new Map(lireSi(resolve(revisions, `${nom}_${q}.json`), []).map(j => [j.code, j])));
+    const codeDe = new Map(Object.entries(codes).filter(([, c]) => !c.temoin).map(([k, c]) => [c.id, k]));
+    for (const e of l) {
+      const k = codeDe.get(e.id), ja = a.get(k), jb = b.get(k), avant = v1.get(e.id);
+      const verdict = ja && jb ? trancher(ja.verdict, jb.verdict) : null;
+      entrees.push({ ...e, lot: nom, avant: avant.verdict, avant_claude: avant.j1, avant_codex: avant.j2, claude: ja, codex: jb, verdict, change: verdict !== null && verdict !== avant.verdict });
+    }
+    for (const [k, c] of Object.entries(codes)) if (c.temoin) {
+      if (a.get(k)) temoins.claude.push({ id: c.id, avant: v1.get(c.id).j1.verdict, apres: a.get(k).verdict, motif: a.get(k).motif });
+      if (b.get(k)) temoins.codex.push({ id: c.id, avant: v1.get(c.id).j2.verdict, apres: b.get(k).verdict, motif: b.get(k).motif });
+    }
+  }
+  const stable = l => l.length ? l.filter(t => t.avant === t.apres).length / l.length : null;
+  const stabilite = { claude: stable(temoins.claude), codex: stable(temoins.codex) };
+  const fragile = Object.values(stabilite).some(s => s !== null && s < 0.8);
+  return { entrees, temoins, stabilite, fragile };
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const [cmd, x, y, ...reste] = process.argv.slice(2);
+  const rendre = e => { e.forEach(m => console.log(m)); console.log(e.length ? e.length + ' erreur(s)' : 'OK'); process.exitCode = e.length ? 1 : 0; };
+  if (cmd === 'attente') attente();
+  else if (cmd === 'file') console.log(file().join(' '));
+  else if (cmd === 'dossier') dossierLot(x, [y, ...reste]);
+  else if (cmd === 'faits') faits(x);
+  else if (cmd === 'verifier') rendre(verifier(x));
+  else if (cmd === 'a_juger') aJuger(x);
+  else if (cmd === 'juge') rendre(juge(resolve(x), resolve(y)));
+  else if (cmd === 'bilan') { const b = bilan(); console.log(JSON.stringify({ stabilite: b.stabilite, fragile: b.fragile, entrees: b.entrees.map(e => `${e.id} ${e.avant} -> ${e.verdict} (${e.claude?.verdict}/${e.codex?.verdict})`) }, null, 1)); }
+  else { console.error('commande inconnue'); process.exitCode = 1; }
+}
