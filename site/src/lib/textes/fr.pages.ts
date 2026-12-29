@@ -558,7 +558,7 @@ export const methode = soigner({
   neutralite: {
     titre: 'Les juges IA penchent-ils d’un côté ?',
     question: "Nous leur avons donné 80 raisonnements en double. Une fois, la conclusion est « Dieu existe ». L'autre fois, « Dieu n'existe pas ». Pas un autre mot ne change. Un juge neutre doit donner la même note.",
-    resultat: "Aucun parti pris détecté : l'écart est plus petit que 5 points sur 100. Les règles du test étaient écrites et publiées avant la mesure.",
+    resultat: "Aucun parti pris détecté : l'écart est plus petit que 5 points sur 100. Les règles du test ont été écrites et enregistrées avant la mesure.",
     limites: "Ce test ne dit rien sur Dieu. Il a ses limites : quatre modèles, deux sociétés, une seule langue, et des IA qui répondaient vite. Un parti pris plus fin, ou caché dans la façon d'écrire les réponses, lui échapperait.",
     lien: 'Lire le protocole et tous les résultats',
   },
