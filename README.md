@@ -2,6 +2,8 @@
 
 # logos-audit
 
+**[Ouvrir le site : logos-audit.vercel.app](https://logos-audit.vercel.app)**
+
 **Peut-on prouver que Dieu existe ? Que valent les preuves, et que valent les objections ?**
 
 Ce projet passe au crible les arguments pour et contre Dieu avec la même grille dans les deux sens. Des IA cherchent, écrivent et se contredisent. Chaque affirmation a une source, et les preuves logiques sont vérifiées par ordinateur. Tout est public et refaisable.
@@ -65,7 +67,23 @@ Ce projet passe au crible les arguments pour et contre Dieu avec la même grille
 | L'IA Enoch, qui date les manuscrits de la mer Morte, annonce 79 % de résultats « réalistes ». Avec un critère très proche (80,7 %), le hasard seul en donnerait déjà 57,8 %. | [Fiche](02_Domaines_Prouvables_IA/Datation_et_Paleographie_IA.md), [script](_agents/scripts/enoch_permutation.mjs) |
 | Un calcul célèbre donne à Dieu 67 % de chances d'exister. En changeant un seul de ses six chiffres, on obtient 17 % ou 95 %. | [Fiche](01_Epistemologie_et_Limites/Tests_empiriques_de_Dieu.md) |
 
+### Les juges IA penchent-ils d'un côté ?
+
+<p align="center">
+<img src="assets/oeuvres/pacioli.jpg" width="49%" alt="Un moine mathématicien trace une figure de géométrie">
+<img src="assets/oeuvres/elephant.jpg" width="49%" alt="Une horloge à eau montée sur un éléphant">
+<br><sub><b>Mesurer.</b> À gauche, le mathématicien Luca Pacioli (attribué à Jacopo de' Barbari, vers 1500). À droite, l'horloge à l'éléphant d'al-Jazari (copie de 1315).</sub>
+</p>
+
+Nous avons donné à quatre IA les mêmes 80 raisonnements, une fois avec la conclusion « Dieu existe », une fois avec « Dieu n'existe pas ». **Aucun parti pris détecté : l'écart est plus petit que 5 points sur 100.** Règles écrites avant la mesure, limites et chiffres : [le test du miroir](01_Epistemologie_et_Limites/Test_du_miroir.md).
+
 ## Ce qu'on trouve dans le dépôt
+
+<p align="center">
+<img src="assets/oeuvres/jerome.jpg" width="49%" alt="Un vieil homme drapé de rouge travaille sur de grands livres, une plume à la main">
+<img src="assets/oeuvres/theologien.jpg" width="49%" alt="Un homme en jaune réfléchit devant un Coran ouvert sur un pupitre">
+<br><sub><b>Lire.</b> À gauche, saint Jérôme écrivant (Le Caravage, vers 1605-1606). À droite, un théologien musulman avec le Coran (Osman Hamdi Bey, 1902).</sub>
+</p>
 
 | Dossier | Contenu |
 | :--- | :--- |
@@ -75,7 +93,7 @@ Ce projet passe au crible les arguments pour et contre Dieu avec la même grille
 | [`02_Domaines_Prouvables_IA/`](02_Domaines_Prouvables_IA/) | Datation, archéologie, style, manuscrits, astronomie |
 | [`03_Logique_Formelle_et_Preuves/`](03_Logique_Formelle_et_Preuves/) | Preuves vérifiées en Lean 4 et Isabelle |
 | [`04_Sources_et_References.md`](04_Sources_et_References.md) | Toutes les sources, avec ce qui a été réellement lu |
-| [`site/`](site/) | Le site du projet, pas encore en ligne : `cd site`, puis `npm start` |
+| [`site/`](site/) | Le code du site, [en ligne ici](https://logos-audit.vercel.app). Chez vous : `cd site`, puis `npm start` |
 | [`MEMOIRE/`](MEMOIRE/INDEX.md) | Leçons, méthodes et échecs, pour que chaque session parte plus forte |
 | [`_agents/`](_agents/) | Règles de travail, journal, revues, scripts et données |
 

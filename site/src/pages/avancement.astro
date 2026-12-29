@@ -6,10 +6,11 @@ import { avancements, dateLongue, nombre, suivi as t, typo } from '../lib/textes
 import { changements, listerArguments, statistiques } from '../lib/contenu';
 import { base } from '../lib/base';
 import { propositionsAcceptees } from '../lib/propositions';
+import { vitrine } from '../lib/vitrine';
 
 const s = statistiques();
 // Les envois acceptés viennent de la base. Si elle est absente, la page s'affiche quand même.
-const acceptees = await base()
+const acceptees = vitrine() ? [] : await base()
   .then((b) => propositionsAcceptees(b, 12))
   .catch(() => []);
 const ordre = ['propose', 'verification', 'examen', 'juge', 'revoir'] as const;

@@ -287,6 +287,7 @@ async function importer() {
   const fuites = controler(donnees, filtre, { autorises: EXPRESSIONS_ORDINAIRES });
   if (fuites.length) throw new Arret(`Des extraits non publiables seraient affichés :\n- ${fuites.slice(0, 20).join('\n- ')}`);
 
+  donnees.miroir = lireSi('data/miroir/resultats.json', null);
   donnees.meta = { importe, empreinte: createHash('sha256').update(JSON.stringify(libres)).digest('hex').slice(0, 16), commit: git('rev-parse', '--short', 'HEAD') || null, retraits: filtre.retires.map(({ ou, id }) => ({ ou, id })), avertissements };
   mkdirSync(sortie, { recursive: true });
   for (const [nom, v] of Object.entries(donnees)) {

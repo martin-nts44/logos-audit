@@ -16,3 +16,16 @@ Ton rôle : **contre-expert sceptique** (vérification logique et mathématique,
 Tu ne réécris pas le fond d'une fiche dont Claude est l'auteur : tu rends une revue dans `_agents/REVIEWS/`. Tu peux corriger directement les erreurs purement mécaniques (lien cassé, YAML invalide) en le notant dans le journal.
 
 Environnement : Windows, Node.js disponible, Lean 4 disponible, Python non installé. Écris les scripts en Node.js.
+
+## Images : des peintures, par défaut
+
+Demande du responsable, le 2026-12-29. **Toute page faite pour être lue par le public est illustrée par des peintures, sans qu'on ait à le demander** : site, `README.md`, `GRAND_PUBLIC/`, `DEV/`, bilans.
+
+1. Domaine public vérifié sur la fiche du musée ou de Wikimedia Commons, avec auteur, date et ligne au registre des sources. Jamais d'image faite par une IA.
+2. L'œuvre telle quelle : on peut cadrer et réduire, jamais retoucher.
+3. **Toujours par deux** : une œuvre du monde catholique et une œuvre du monde musulman sunnite, même taille, côte à côte. Les deux répondent au sujet de la page.
+4. Aucun prophète représenté par une œuvre du monde musulman. Pas d'œuvre qui se moque d'une religion ou d'un peuple.
+5. Texte alternatif qui décrit ce que l'on voit. Une légende ne dit que ce que sa source dit.
+6. Pas de peinture au milieu d'un tableau, d'une preuve ou d'une fiche d'argument : elle accompagne, elle n'argumente pas.
+
+Prendre d'abord dans `assets/oeuvres/` (listées dans `site/src/lib/oeuvres.ts`). Pour en ajouter une : `site/scripts/oeuvres.mjs`.

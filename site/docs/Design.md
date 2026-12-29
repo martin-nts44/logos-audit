@@ -8,7 +8,9 @@ Sur la fresque de Michel-Ange, les deux doigts ne se touchent pas. Tout le site 
 
 - **Les verdicts sont un trait.** Tient : le trait est entier. Ouvert : il est interrompu, comme les doigts. Affaibli : il s'effrite. Réfuté : il est cassé, les deux moitiés sont décalées. Désaccord : deux traits qui ne disent pas la même chose. Le mot est toujours écrit à côté.
 - **Le séparateur `.ecart`** : deux traits qui s'avancent et s'arrêtent avant de se toucher.
-- **Les œuvres vont par deux** : une catholique, une sunnite, même taille. Le verbe se tient dans l'espace entre elles.
+- **L'accueil s'ouvre sur la fresque.** Le titre est posé sur l'enduit nu, au-dessus des deux mains. Rien n'est retouché : deux cadrages, un couché pour l'ordinateur, un debout pour le téléphone (`public/fresque-*`).
+- **Les œuvres vont par deux** : une du monde catholique, une du monde sunnite, même taille. Sur l'accueil, le verbe se tient dans l'espace entre elles.
+- **Le diptyque** (`Diptyque.astro`) ouvre chaque grande page : le texte à gauche, deux peintures à droite, la seconde plus basse, comme les deux mains. Les œuvres entières sont dans la galerie, `/images`.
 - **Les pages de détail** ont leurs titres dans la marge, comme les manchettes d'une édition savante.
 
 Lecture du projet : un ouvrage de référence pour tout le monde, au téléphone d'abord. Calme, dense juste ce qu'il faut, presque sans mouvement.
@@ -34,7 +36,7 @@ Le jour, on agit en bleu ; la nuit, en or. Échelle des verdicts dans les graphi
 1. **Égalité.** Mêmes place, taille et couleurs pour chaque camp et chaque religion. Ordre fixe : « contre » puis « pour », et l'alphabet pour les religions. Jamais rouge contre vert.
 2. **Rien par la couleur seule.** Un mot, une forme ou un nombre dit la même chose.
 3. **Pas de carte pour faire joli.** On groupe avec l'espace et un trait. Un fond gris veut dire : texte ancien, action à faire, ou limite à lire.
-4. **Les images ne sont jamais modifiées.** La grande image porte un titre dans ses pixels : l'accueil en montre la partie sans lettres, par simple cadrage CSS. L'image entière est sur `/images`. Les copies `.webp` sont des réductions, sans autre changement.
+4. **Des peintures par défaut** (demande du responsable, 2026-12-29). Une nouvelle grande page reçoit sa paire dans `src/lib/oeuvres.ts`. Domaine public, jamais d'IA, jamais de retouche : on cadre et on réduit avec `scripts/oeuvres.mjs`. Pas de peinture sur une fiche d'argument : elle accompagne, elle n'argumente pas. Les copies `.webp` sont des réductions, sans autre changement.
 5. **Une ligne au plus par idée, en français simple.** Textes dans `src/lib/textes/fr.pages.ts`. La fonction `typo()` pose les espaces insécables et les apostrophes.
 6. **Un texte ancien garde sa langue et son sens.** `langueDe()` et `morceaux()` (`src/components/outils.ts`) posent `lang` et `dir`, même au milieu d'une phrase française. Les lettres restituées restent entre crochets, en plus clair.
 7. **Tout marche sans JavaScript.** La recherche demande la même page au serveur et remplace la liste : une seule règle de tri, une adresse qui se partage. `.si-js` et `.sans-js` montrent ce qui convient.

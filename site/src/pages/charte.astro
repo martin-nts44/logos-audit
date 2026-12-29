@@ -1,14 +1,18 @@
 ---
 import Base from '../layouts/Base.astro';
+import Diptyque from '../components/Diptyque.astro';
 import Blocs from '../components/Blocs.astro';
 import { charte as t } from '../lib/textes/fr.pages';
 ---
 
 <Base titre={t.titre} description={t.description}>
   <div class="page">
-    <header class="page-tete">
-      <h1>{t.titre}</h1>
-      <p class="chapeau">{t.chapeau}</p>
+    <header class="page-tete tete-oeuvres">
+      <div class="tete-texte">
+        <h1>{t.titre}</h1>
+        <p class="chapeau">{t.chapeau}</p>
+      </div>
+      <Diptyque paire="egalite" />
     </header>
     <Blocs sections={t.sections} />
     <p class="section"><a class="bouton" href="/proposer">Proposer un argument</a></p>

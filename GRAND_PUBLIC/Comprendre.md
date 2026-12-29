@@ -1,5 +1,11 @@
 # Comprendre le projet
 
+<p align="center">
+<img src="../assets/oeuvres/emmaus.jpg" width="49%" alt="Trois hommes marchent de dos sur un chemin, sous de grands arbres">
+<img src="../assets/oeuvres/foret.jpg" width="49%" alt="Un chemin clair entre dans une forêt très verte">
+<br><sub><b>Se mettre en route.</b> À gauche, le chemin d'Emmaüs (Robert Zünd, 1877). À droite, une forêt (Şeker Ahmed Paşa, 1894).</sub>
+</p>
+
 Cinq minutes de lecture, sans mot compliqué.
 
 ## La question

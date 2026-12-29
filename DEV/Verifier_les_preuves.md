@@ -1,5 +1,11 @@
 # Vérifier les preuves
 
+<p align="center">
+<img src="../assets/oeuvres/balance.jpg" width="49%" alt="Une femme tient une petite balance devant une fenêtre">
+<img src="../assets/oeuvres/tortues.jpg" width="49%" alt="Un homme en longue robe rouge regarde des tortues à ses pieds">
+<br><sub><b>Peser, avec patience.</b> À gauche, La Femme à la balance (Vermeer, vers 1662-1664). À droite, Le Dresseur de tortues (Osman Hamdi Bey, 1906).</sub>
+</p>
+
 Rien ici ne demande de nous croire. Chaque commande part de la racine du dépôt.
 
 ## Ce qu'il faut

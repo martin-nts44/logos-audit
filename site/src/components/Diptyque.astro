@@ -1,0 +1,31 @@
+---
+/* Deux peintures debout, côte à côte, qui ne se touchent pas : l'écart de la fresque, encore. */
+import { PAIRES, type NomPaire } from '../lib/oeuvres';
+import { typo } from '../lib/textes/fr.pages';
+interface Props {
+  paire: NomPaire;
+}
+const oeuvres = PAIRES[Astro.props.paire];
+---
+
+<div class="diptyque">
+  {
+    oeuvres.map((o) => (
+      <figure>
+        <img
+          src={`/oeuvres/${o.fichier}-p800.webp`}
+          srcset={`/oeuvres/${o.fichier}-p480.webp 480w, /oeuvres/${o.fichier}-p800.webp 800w`}
+          sizes="(max-width: 60rem) 45vw, 18rem"
+          alt={typo(o.alt)}
+          width="800"
+          height="1000"
+          decoding="async"
+        />
+        <figcaption>
+          <cite>{typo(o.titre)}</cite>
+          <span>{typo(o.auteur)}</span>
+        </figcaption>
+      </figure>
+    ))
+  }
+</div>

@@ -3,6 +3,9 @@ import Base from '../layouts/Base.astro';
 import Blocs from '../components/Blocs.astro';
 import { typo } from '../lib/textes/fr.pages';
 import { CONSERVATION } from '../lib/purge';
+import { vitrine } from '../lib/vitrine';
+
+const ferme = vitrine();
 
 // Les durées viennent du programme qui efface : la page ne peut pas dire autre chose que ce qu'il fait.
 const duree = (ms: number) => {
@@ -64,6 +67,12 @@ const apres = [
       <h1>Confidentialité</h1>
       <p class="chapeau">Nous gardons le moins possible, le moins longtemps possible.</p>
     </header>
+    {ferme && (
+      <div class="encart section-ferme">
+        <p><strong>Aujourd’hui, le site ne garde rien de vous.</strong> {typo("Le formulaire est fermé : il n'y a ni base de données, ni e-mail, ni compte. Tout ce qui parle plus bas des propositions décrit ce qui se passera quand il ouvrira.")}</p>
+        <p>{typo("Notre hébergeur, Vercel, une société américaine, reçoit votre adresse internet pour vous envoyer les pages, comme tout hébergeur. Il la garde selon ses propres règles : [sa page de confidentialité](https://vercel.com/legal/privacy-policy) (en anglais).").split(/\[([^\]]+)\]\(([^)]+)\)/).map((m, i) => i === 1 ? <a href="https://vercel.com/legal/privacy-policy">{m}</a> : i === 2 ? null : m)}</p>
+      </div>
+    )}
     <Blocs sections={avant} />
     <section class="section durees">
       <h2>Combien de temps</h2>

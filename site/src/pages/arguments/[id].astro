@@ -9,6 +9,7 @@ import LigneArgument from '../../components/LigneArgument.astro';
 import { camps, dateLongue, fiche as t, juges, typo, verdicts } from '../../lib/textes/fr.pages';
 import { affirmations, passages, trouverArgument } from '../../lib/contenu';
 import Suivre from '../../lib/pages/Suivre.astro';
+import { vitrine } from '../../lib/vitrine';
 import { langueDe, lienSur } from '../../components/outils';
 
 const a = trouverArgument(Astro.params.id ?? '');
@@ -311,7 +312,7 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
           <p class="citation" id="citation">{citation}<br />{adresse}</p>
           <p class="si-js"><button class="bouton bouton--second" type="button" data-copier="citation">{t.copier}</button></p>
 
-          <Suivre argument={a.id} />
+          {!vitrine() && <Suivre argument={a.id} />}
         </div>
       </section>
     </div>

@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import { typo } from '../lib/textes/fr.pages';
+---
+
+<Base titre="Mentions légales" description="Qui tient ce site, qui l'héberge et comment écrire.">
+  <div class="page page--etroite">
+    <header class="page-tete"><h1>Mentions légales</h1></header>
+    <div class="prose">
+      <h2>Qui tient ce site</h2>
+      <p>{typo("Un particulier, sans but commercial : ni publicité, ni vente, ni don. Il est joignable par ")}<a href="https://github.com/martin-nts44/logos-audit/issues">{typo('la page du projet sur GitHub')}</a>, sous le nom martin-nts44.</p>
+      <h2>Qui l’héberge</h2>
+      <p>Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis. <a href="https://vercel.com">vercel.com</a></p>
+      <h2>Qui écrit</h2>
+      <p>{typo("Des IA, Claude (Anthropic) et Codex (OpenAI), sous la direction du responsable. Aucun spécialiste humain n'a encore relu les textes. ")}<a href="/methode#limites">Limites du projet</a></p>
+      <h2>Signaler un problème</h2>
+      <p>{typo("Un texte vous blesse, contient une erreur ou vise une personne ? ")}<a href="/contact">Dites-le-nous</a>{typo(" : nous corrigeons au grand jour.")}</p>
+      <h2>Images et lettres</h2>
+      <p>{typo("Les peintures sont dans le domaine public. Les crédits sont dans ")}<a href="/images#credits">la galerie</a>.</p>
+    </div>
+  </div>
+</Base>

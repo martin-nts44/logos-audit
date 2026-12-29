@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Diptyque from '../../components/Diptyque.astro';
 import SchemaSources from '../../components/SchemaSources.astro';
 import { origines as t, pluriel, typo } from '../../lib/textes/fr.pages';
 import { affirmations } from '../../lib/contenu';
@@ -10,10 +11,13 @@ const ind = (n: number) => (n === 0 ? 'aucune ne compte comme origine indépenda
 
 <Base titre={t.titre} description={t.description} actif="/origines">
   <div class="page">
-    <header class="page-tete">
-      <h1>{t.titre}</h1>
-      <p class="chapeau">{t.chapeau}</p>
-      <p class="petit">{t.avis}</p>
+    <header class="page-tete tete-oeuvres">
+      <div class="tete-texte">
+        <h1>{t.titre}</h1>
+        <p class="chapeau">{t.chapeau}</p>
+        <p class="petit">{t.avis}</p>
+      </div>
+      <Diptyque paire="origines" />
     </header>
     <p class="legende petit">
       <svg viewBox="0 0 12 12" width="14" height="14" aria-hidden="true"><circle cx="6" cy="6" r="4.4" class="a"></circle></svg> source indépendante

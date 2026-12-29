@@ -11,6 +11,12 @@ tags: [methode, dieu, debat, religions]
 
 # Débat entre religions
 
+<p align="center">
+<img src="../../assets/oeuvres/disputa.jpg" width="49%" alt="Autour d'un autel, des théologiens discutent avec des livres">
+<img src="../../assets/oeuvres/ibadat.jpg" width="49%" alt="Dans une cour, un empereur écoute des savants assis en cercle, dont deux prêtres en noir">
+<br><sub><b>Débattre.</b> À gauche, La Dispute du saint sacrement (Raphaël, 1509-1510). À droite, des jésuites à la cour de l'empereur Akbar (peinture moghole).</sub>
+</p>
+
 **But (T-12), demandé par l'humain :** faire débattre les trois grandes religions monothéistes et une religion polythéiste, à partir des livres, de l'histoire, de la théologie, du ciel, du corps et de l'archéologie.
 
 **Ce débat ne concerne pas les athées.** Toutes les équipes admettent au départ que Dieu, ou le divin, existe. Un argument qui prouverait seulement cela ne compte pas : il aide tout le monde.

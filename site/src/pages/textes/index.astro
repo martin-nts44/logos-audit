@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Diptyque from '../../components/Diptyque.astro';
 import Riche from '../../components/Riche.astro';
 import { nombre, textesAnciens as t, typo } from '../../lib/textes/fr.pages';
 import { passages, textes } from '../../lib/contenu';
@@ -16,10 +17,13 @@ const debut = (x: string) => court(x.replace(/\([\d,.: -]+\)|[[\]]/g, '').trim()
 
 <Base titre={t.titre} description={t.description} actif="/textes">
   <div class="page">
-    <header class="page-tete">
-      <h1>{t.titre}</h1>
-      <p class="chapeau">{t.chapeau}</p>
-      <p class="petit">{t.avis}</p>
+    <header class="page-tete tete-oeuvres">
+      <div class="tete-texte">
+        <h1>{t.titre}</h1>
+        <p class="chapeau">{t.chapeau}</p>
+        <p class="petit">{t.avis}</p>
+      </div>
+      <Diptyque paire="textes" />
     </header>
 
     <nav class="sommaire" aria-label="Aller à un livre">

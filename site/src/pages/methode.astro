@@ -1,20 +1,26 @@
 ---
 import Base from '../layouts/Base.astro';
+import Diptyque from '../components/Diptyque.astro';
 import Blocs from '../components/Blocs.astro';
 import Echelle from '../components/Echelle.astro';
 import ProgresMemoire from '../components/ProgresMemoire.astro';
 import { methode as t, verdicts } from '../lib/textes/fr.pages';
-import { progresMemoire } from '../lib/contenu';
+import Neutralite from '../components/Neutralite.astro';
+import { miroir, progresMemoire } from '../lib/contenu';
 
 const progres = progresMemoire();
+const neutralite = miroir();
 ---
 
 <Base titre={t.titre} description={t.description} actif="/methode">
   <div class="page">
-    <header class="page-tete">
-      <h1>{t.titre}</h1>
-      <p class="chapeau">{t.chapeau}</p>
-      <p class="petit"><a href="#limites">Aller directement aux limites</a></p>
+    <header class="page-tete tete-oeuvres">
+      <div class="tete-texte">
+        <h1>{t.titre}</h1>
+        <p class="chapeau">{t.chapeau}</p>
+        <p class="petit"><a href="#limites">Aller directement aux limites</a></p>
+      </div>
+      <Diptyque paire="methode" />
     </header>
 
     <Blocs sections={t.etapes.slice(0, 3)} />
@@ -28,6 +34,23 @@ const progres = progresMemoire();
     </section>
 
     <div class="section"><Blocs sections={t.etapes.slice(3)} /></div>
+
+    {
+      neutralite && (
+        <section class="section" id="neutralite">
+          <h2>{t.neutralite.titre}</h2>
+          <div class="prose">
+            <p>{t.neutralite.question}</p>
+            <p><strong>{t.neutralite.resultat}</strong></p>
+          </div>
+          <Neutralite donnees={neutralite} />
+          <div class="prose">
+            <p>{t.neutralite.limites}</p>
+            <p><a href="https://github.com/martin-nts44/logos-audit/blob/main/01_Epistemologie_et_Limites/Test_du_miroir.md">{t.neutralite.lien}</a></p>
+          </div>
+        </section>
+      )
+    }
 
     <div class="section limites"><Blocs sections={t.limites} /></div>
 

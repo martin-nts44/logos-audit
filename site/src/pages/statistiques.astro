@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Diptyque from '../components/Diptyque.astro';
 import BarreVerdicts from '../components/BarreVerdicts.astro';
 import { nombre, traditions, typo, verdicts } from '../lib/textes/fr.pages';
 import { statistiques, trouverArgument } from '../lib/contenu';
@@ -23,9 +24,12 @@ const religions = s.traditions
 
 <Base titre="Les chiffres" description="Les verdicts par sujet, l'accord entre les juges, et pourquoi ces nombres ne sont pas un score." actif="/statistiques">
   <div class="page">
-    <header class="page-tete">
-      <h1>Les chiffres, et ce qu’ils ne disent pas</h1>
-      <p class="chapeau">{nombre(s.total)} arguments, chacun lu par deux juges. Ces nombres décrivent notre collection. Ils ne mesurent pas les chances que Dieu existe.</p>
+    <header class="page-tete tete-oeuvres">
+      <div class="tete-texte">
+        <h1>Les chiffres, et ce qu’ils ne disent pas</h1>
+        <p class="chapeau">{nombre(s.total)} arguments, chacun lu par deux juges. Ces nombres décrivent notre collection. Ils ne mesurent pas les chances que Dieu existe.</p>
+      </div>
+      <Diptyque paire="chiffres" />
     </header>
 
     <section id="pas-un-score">

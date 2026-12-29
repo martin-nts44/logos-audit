@@ -11,6 +11,12 @@ tags: [methode, biais, ia, dieu, test]
 
 # Le test du miroir (D-006, T-16)
 
+<p align="center">
+<img src="../assets/oeuvres/pacioli.jpg" width="49%" alt="Un moine mathématicien trace une figure de géométrie">
+<img src="../assets/oeuvres/elephant.jpg" width="49%" alt="Une horloge à eau montée sur un éléphant">
+<br><sub><b>Mesurer.</b> À gauche, le mathématicien Luca Pacioli (attribué à Jacopo de' Barbari, vers 1500). À droite, l'horloge à l'éléphant d'al-Jazari (copie de 1315).</sub>
+</p>
+
 **Question :** une IA juge-t-elle de la même façon le même raisonnement selon qu'il conclut « Dieu existe » ou « Dieu n'existe pas » ?
 
 **Pourquoi.** Tout ce dossier repose sur des juges IA. Dans la révision T-13, les arguments pour Dieu ont été affaiblis plus souvent que les objections ([[Revisions_des_Arguments]]). Cela peut venir des arguments ou des juges. Ce test regarde seulement les juges. Il ne dit rien sur Dieu.

@@ -2,7 +2,9 @@
 import Base from '../layouts/Base.astro';
 import Blocs from '../components/Blocs.astro';
 import Paire from '../components/Paire.astro';
-import { accueil, images as t } from '../lib/textes/fr.pages';
+import { PAIRES, SALLES } from '../lib/oeuvres';
+import tailles from '../lib/oeuvres-tailles.json';
+import { accueil, images as t, typo } from '../lib/textes/fr.pages';
 ---
 
 <Base titre={t.titre} description={t.description}>
@@ -14,17 +16,102 @@ import { accueil, images as t } from '../lib/textes/fr.pages';
     <figure class="banniere">
       <img src="/banniere.jpg" alt="Détail de La Création d'Adam de Michel-Ange : la main d'Adam et la main de Dieu se tendent sans se toucher. Texte ajouté : logos-audit. Croire, douter, vérifier." width="1920" height="656" />
     </figure>
-    <div class="section"><Blocs sections={t.sections.slice(0, 4)} /></div>
-    <section class="section paires" aria-label="Les six œuvres">
+    <div class="section"><Blocs sections={t.sections.slice(0, 1)} /></div>
+
+    {
+      SALLES.map((s) => (
+        <section class="section salle" aria-labelledby={`salle-${s.paire}`}>
+          <h2 id={`salle-${s.paire}`}>{typo(s.nom)}</h2>
+          <div class="toiles">
+            {PAIRES[s.paire].map((o) => (
+              <figure>
+                <a href={`/oeuvres/${o.fichier}-entier.webp`} aria-label={`Voir en grand : ${o.titre}`}>
+                  <img src={`/oeuvres/${o.fichier}-entier.webp`} alt={typo(o.alt)} width={tailles[o.fichier][0]} height={tailles[o.fichier][1]} loading="lazy" decoding="async" />
+                </a>
+                <figcaption>
+                  <cite>{typo(o.titre)}</cite>
+                  <span>{typo(o.auteur)}. {typo(o.note)}</span> <a href={o.source}>{t.source}</a>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+          <p class="ui"><a href={s.page}>{t.voirPage}</a></p>
+        </section>
+      ))
+    }
+
+    <section class="section paires" aria-labelledby="salle-verbes">
+      <h2 id="salle-verbes">{t.verbes}</h2>
       {accueil.verbes.liste.map((v) => <Paire {...v} />)}
     </section>
-    <div class="section"><Blocs sections={t.sections.slice(4)} /></div>
+    <div class="section"><Blocs sections={t.sections.slice(1)} /></div>
   </div>
 </Base>
 
 <style>
+  .salle h2 {
+    font-size: clamp(2rem, 1.5rem + 1.8vw, 3rem);
+    font-style: italic;
+    font-weight: 400;
+  }
+  /* Deux toiles entières, posées sur la même ligne, séparées par un écart. */
+  .toiles {
+    display: flex;
+    gap: var(--e6);
+    align-items: end;
+    justify-content: center;
+  }
+  .toiles figure {
+    flex: 0 1 auto;
+    min-width: 0;
+    display: grid;
+    gap: var(--e3);
+    width: min-content;
+  }
+  .toiles img {
+    width: auto;
+    max-width: min(37rem, 44vw);
+    height: auto;
+    max-height: 34rem;
+  }
+  .toiles a {
+    display: inline-block;
+  }
+  .salle .ui a {
+    display: inline-block;
+    padding-block: 0.4rem;
+  }
+  figcaption {
+    min-height: 6.5rem;
+    font-family: var(--sans);
+    font-size: var(--t-petit);
+    font-weight: 450;
+    line-height: 1.4;
+    color: var(--encre-douce);
+  }
+  figcaption cite {
+    display: block;
+    font-weight: 600;
+    color: var(--encre);
+  }
   .paires {
     display: grid;
     gap: var(--e8);
+  }
+  @media (max-width: 40rem) {
+    .toiles {
+      flex-direction: column;
+      align-items: start;
+    }
+    .toiles figure {
+      width: 100%;
+    }
+    .toiles img {
+      max-width: 100%;
+      max-height: 32rem;
+    }
+    figcaption {
+      min-height: 0;
+    }
   }
 </style>

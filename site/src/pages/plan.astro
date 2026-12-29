@@ -15,7 +15,6 @@ const s = statistiques();
             <h2>{b.titre}</h2>
             <ul class="liste-nue">
               {b.liens.map((l) => <li><a href={l.href}>{l.nom}</a></li>)}
-              {b.titre === 'Lire' && <li><a href="/images">Pourquoi ces images ?</a></li>}
             </ul>
           </section>
         ))
