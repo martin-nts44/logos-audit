@@ -42,12 +42,12 @@ Ce projet passe au crible les arguments pour et contre Dieu avec la même grille
 
 | | Réfuté | Affaibli | Ouvert | Tient | Juges en désaccord | Total |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Objections **contre** Dieu | 10 | 94 | 28 | 55 | 3 | 190 |
-| Arguments **pour** Dieu | 10 | 45 | 8 | 2 | 0 | 65 |
+| Objections **contre** Dieu | 10 | 99 | 31 | 38 | 12 | 190 |
+| Arguments **pour** Dieu | 10 | 46 | 7 | 2 | 0 | 65 |
 
 <!-- fin du bilan -->
 
-« Tient » vaut contre la **cible précise** de l'argument, souvent étroite pour les objections (une lecture littérale du Déluge, par exemple). Ce n'est donc pas un score. 77 arguments ont subi une vraie tentative de réfutation : [ce qui a changé et ce qui a résisté](01_Epistemologie_et_Limites/Dossier_Dieu/Revisions_des_Arguments.md). Règles, accord entre juges et limites : [bilan complet](01_Epistemologie_et_Limites/Dossier_Dieu/Dossier_Dieu_Bilan.md).
+« Tient » vaut contre la **cible précise** de l'argument, souvent étroite pour les objections (une lecture littérale du Déluge, par exemple). Ce n'est donc pas un score. 128 arguments ont subi une vraie tentative de réfutation : [ce qui a changé et ce qui a résisté](01_Epistemologie_et_Limites/Dossier_Dieu/Revisions_des_Arguments.md). Règles, accord entre juges et limites : [bilan complet](01_Epistemologie_et_Limites/Dossier_Dieu/Dossier_Dieu_Bilan.md).
 
 ### Ce que vous pouvez vérifier vous-même
 

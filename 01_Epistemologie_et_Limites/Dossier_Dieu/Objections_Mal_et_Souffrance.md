@@ -18,25 +18,25 @@ tags: [recherche, dieu, dossier, contre]
 | O-001 | Le trilemme d'Épicure : un Dieu tout-puissant et bon, et pourtant le mal | Affaibli |
 | O-002 | Dieu pouvait créer des êtres libres qui choisissent toujours le bien | Ouvert (version 2) |
 | O-003 | Si l'on est libre et sans péché au ciel, pourquoi ne pas avoir créé le ciel directement ? | Ouvert (version 2) |
-| O-004 | Des milliards de bébés morts : l'épreuve terrestre n'est donc pas nécessaire | Tient |
+| O-004 | Des milliards de bébés morts : l'épreuve terrestre n'est donc pas nécessaire | Tient (version 2) |
 | O-005 | Toute personne bonne empêcherait un crime atroce qu'elle peut arrêter sans risque | Ouvert (version 2) |
 | O-006 | Des souffrances apparemment inutiles rendent Dieu improbable | Ouvert (version 2) |
-| O-007 | La douleur et le plaisir suivent la biologie, pas la morale | Tient |
+| O-007 | La douleur et le plaisir suivent la biologie, pas la morale | Ouvert (version 2) |
 | O-008 | Si les raisons de Dieu nous dépassent, sa parole n'est plus fiable | Affaibli (version 2) |
-| O-009 | La souffrance animale existait bien avant l'humain | Tient |
+| O-009 | La souffrance animale existait bien avant l'humain | Affaibli (version 2) |
 | O-010 | Créer par l'évolution, c'est créer par la lutte, la faim et la mort | Ouvert (version 2) |
 | O-011 | Séismes, tsunamis, épidémies : un mal sans coupable humain | Tient (version 2) |
 | O-012 | Des enfants naissent pour souffrir et mourir : maladies de naissance et cancers | Ouvert (version 2) |
-| O-013 | Certains maux détruisent le sens d'une vie entière | Tient |
+| O-013 | Certains maux détruisent le sens d'une vie entière | Tient (version 2) |
 | O-014 | Auschwitz et le silence de Dieu | Ouvert (version 2) |
 | O-015 | Dieu ferait des miracles, mais pas à Auschwitz | Ouvert (version 2) |
 | O-016 | Même si un peu de mal est utile, il y en a beaucoup trop | Ouvert (version 2) |
-| O-017 | « Dieu n'envoie que ce qu'on peut porter » : la répartition des malheurs dit le contraire | Tient |
+| O-017 | « Dieu n'envoie que ce qu'on peut porter » : la répartition des malheurs dit le contraire | Tient (version 2) |
 | O-018 | La souffrance brise aussi : elle ne fait pas toujours grandir | Affaibli (version 2) |
-| O-019 | Un paradis futur ne justifie pas la torture d'un enfant | Tient |
-| O-020 | Dire que le mal n'est qu'une absence de bien ne disculpe pas Dieu | Tient |
+| O-019 | Un paradis futur ne justifie pas la torture d'un enfant | Tient (version 2) |
+| O-020 | Dire que le mal n'est qu'une absence de bien ne disculpe pas Dieu | Tient (version 2) |
 | O-021 | Si Dieu tire toujours un bien du mal, pourquoi l'empêcher ? | Affaibli |
-| O-022 | Punir les descendants pour la faute d'Adam est injuste | Tient |
+| O-022 | Punir les descendants pour la faute d'Adam est injuste | Juges en désaccord (version 2) |
 | O-023 | Une faute finie ne mérite pas une peine infinie | Affaibli (version 2) |
 | O-024 | Pourquoi créer des personnes que l'on sait damnées ? | Affaibli (version 2) |
 | O-025 | Et si Dieu était mauvais ? Les mêmes arguments marcheraient | Ouvert (version 2) |
@@ -113,7 +113,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-004 Des milliards de bébés morts : l'épreuve terrestre n'est donc pas nécessaire
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'idée que la vie terrestre et ses épreuves sont nécessaires à chaque personne pour atteindre le bien ultime
 - **L'objection** (Michael Tooley pour l'objection ; question déjà affrontée par Grégoire de Nysse (IVe siècle) ; ordre de grandeur calculé pour ce dossier) : On justifie souvent la souffrance par le but de la vie terrestre : y choisir librement, y grandir, y être mis à l'épreuve. Or, dans les sociétés du passé étudiées, environ un nouveau-né sur quatre mourait avant un an. Appliqué aux quelque 105 milliards de naissances estimées jusqu'en 1900, cela donne un ordre de grandeur de 25 à 30 milliards de personnes mortes sans avoir pu faire un seul choix moral. Si Dieu les conduit quand même au bonheur ultime, l'épreuve terrestre n'était pas nécessaire. S'il ne les y conduit pas, elles sont perdues sans avoir rien choisi.
@@ -123,6 +123,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** La cible dit que l'épreuve terrestre est nécessaire à chaque personne, et la réponse de Grégoire de Nysse accorde le contraire. On peut défendre la bonté de Dieu envers ces enfants, mais pas cette nécessité.
 - **Motif du juge 2 :** Si un enfant peut grandir auprès de Dieu sans choix moral terrestre, les épreuves ne sont pas indispensables à chacun. Le nombre exact de décès ne change rien à ce contre-exemple.
 - **Sources :** S-160, S-173, S-172, S-178
+
+### O-004, version 2 (lot R-11)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque limite la conclusion : l'épreuve n'est pas nécessaire à chacun, et l'on pourrait choisir après la mort. La défense répond que l'on accorde alors qu'on peut mûrir sans cette épreuve.
+- **Réponse, version 2 :** L'exemple des nouveau-nés réfute une thèse précise : chacun devrait passer par l'épreuve terrestre. Il ne montre pas que cette épreuve est inutile à ceux qui la vivent. Un chemin peut être un vrai bien sans être le seul. Ensuite, le choix entre deux branches est incomplet. L'argument dit que ces enfants sont soit sauvés sans épreuve, soit perdus sans avoir choisi. Il oublie une troisième possibilité : grandir et choisir après la mort. Cette idée est difficile à vérifier, mais elle suffit à ouvrir le dilemme. Le titre devrait donc préciser « pas nécessaire à chacun ». Avec cette limite, l'argument reste solide, mais il touche une thèse étroite.
+- **Réplique, version 2 :** Dire que ces enfants grandissent après la mort est une réponse généreuse, et elle peut suffire à défendre la bonté de Dieu envers eux. Mais elle accorde qu’on peut mûrir et rejoindre Dieu sans connaître ici la maladie, la guerre ou le deuil. On peut alors répondre que la vie terrestre donne un bien en plus : un caractère formé par l’effort. Il faut choisir. Si ce bien est indispensable, des enfants en sont privés pour toujours sans l’avoir décidé. S’il ne l’est pas, ou s’ils peuvent l’obtenir autrement, il ne peut plus servir à dire que l’épreuve terrestre était nécessaire. La souffrance a peut-être une autre justification, mais pas celle-là. Un seul enfant suffit à poser le problème ; ils sont des milliards.
+- **Attaque tentée :** Le contre-exemple vaut contre une nécessité pour chaque personne, mais le titre conclut que l'épreuve terrestre n'est pas nécessaire, sans cette limite, et la seconde branche oublie un choix possible après la mort. (type : logique, force : moyenne)
+- **Défense tentée :** Dans les sociétés du passé étudiées, environ un nouveau-né sur quatre mourait avant un an, sans avoir fait un seul choix moral. Si ces enfants peuvent atteindre le bien ultime, l’épreuve terrestre n’est pas nécessaire à chacun. S’ils ne le peuvent pas, ils sont perdus sans l’avoir choisi. L’idée d’une épreuve indispensable à tous ne tient donc pas.
+- **Faits contrôlés :** Dans l'échantillon historique réuni par Volk et Atkinson, 27 % des nouveau-nés en moyenne mouraient avant un an. [exact] ; Grégoire décrit une progression régulière de l'âme, qui reçoit le bonheur selon sa capacité : celle du nourrisson en reçoit d'abord peu, puis davantage à mesure qu'elle grandit. Il précise que son état n'est pas égal à celui de l'homme vertueux. [exact]
+- **Motif de Claude :** Des enfants morts sans aucun choix moral suffisent contre l'idée que l'épreuve terrestre est nécessaire à chacun. Les faire grandir après la mort accorde justement que le bien ultime s'atteint autrement.
+- **Motif de Codex :** Si un enfant peut mûrir et atteindre le bien ultime après sa mort, son épreuve terrestre ne lui était pas indispensable. Sinon, il en est privé avant tout choix moral, et l’utilité de l’épreuve pour d’autres ne résout pas ce problème.
+- **Sources ajoutées :** S-2722, S-3138
 
 ## O-005 Toute personne bonne empêcherait un crime atroce qu'elle peut arrêter sans risque
 
@@ -182,7 +196,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-007 La douleur et le plaisir suivent la biologie, pas la morale
 
-**Verdict :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
 
 - **Vise :** Un Dieu tout-puissant et parfaitement bon, comparé à une réalité indifférente à notre bien
 - **L'objection** (Paul Draper (1989), à la suite de David Hume (1779)) : La douleur et le plaisir servent surtout à survivre et à se reproduire, chez l'animal comme chez l'humain. Ils touchent aussi des êtres sans vie morale, et beaucoup de douleurs ne servent même à rien, comme une longue agonie. C'est ce qu'on attend si aucune puissance ne se soucie de notre bien : Paul Draper l'appelle l'hypothèse d'indifférence. Avec un Dieu parfaitement bon, on attendrait un lien visible entre souffrance et bien moral. Ces faits sont donc des indices contre lui, à peser selon les règles des probabilités.
@@ -192,6 +206,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** L'indice de Draper est sérieux, car il compare deux hypothèses au lieu d'exiger une preuve. Son poids final dépend des autres indices et de ce qu'on croit pouvoir prévoir d'un Dieu bon, deux points raisonnablement disputés.
 - **Motif du juge 2 :** Le rôle biologique des douleurs et leur persistance sans bénéfice apparent donnent un indice comparatif en faveur de l’indifférence. D’autres indices pourraient le compenser sans annuler cette observation.
 - **Sources :** S-160, S-026, S-162
+
+### O-007, version 2 (lot R-11)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il change.
+
+- **Résumé de la tentative :** L'attaque demande pourquoi un Dieu bon devrait rendre visible le lien entre douleur et mérite. La défense répond que, si l'on ne peut rien prévoir de lui, la beauté du monde ne compte pas non plus.
+- **Réponse, version 2 :** Tout repose sur une phrase affirmée sans preuve : avec un Dieu bon, « on attendrait un lien visible » entre souffrance et bien moral. Pour que l'indice compte, il faut savoir ce qu'un tel Dieu ferait probablement. Or un monde où chaque douleur suivrait visiblement le mérite aurait aussi un défaut : on ferait le bien pour éviter la douleur. Un Dieu bon pourrait donc avoir une raison de ne pas établir ce lien. Cela ne rend pas l'indice nul, et la charge de proposer cette raison revient au croyant. Mais l'argument ne donne ni probabilité ni méthode pour l'estimer. Il montre une piste sérieuse, pas une différence mesurée entre les deux hypothèses.
+- **Réplique, version 2 :** L’argument ne dit pas que la souffrance prouve l’absence de Dieu. Il compare deux idées et demande laquelle rend le mieux compte de ce que l’on voit. Répondre que Dieu a peut-être des raisons cachées est possible. Mais si l’on ne peut rien prévoir de ce que ferait un être bon, on ne peut pas non plus présenter la beauté du monde ou son ordre comme ce que l’on attendait de lui. La règle doit être la même dans les deux sens. D’autres indices peuvent compenser celui-ci, et il faut alors les peser. Encore faut-il qu’ils parlent de bonté : une cause puissante mais indifférente expliquerait aussi des lois stables. L’indice reste donc sur la balance, même pour celui qui juge que l’ensemble penche vers Dieu.
+- **Attaque tentée :** Pas d'erreur décisive : l'argument se présente comme un indice comparatif, pas comme une preuve. (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** Le plaisir et la douleur suivent surtout les besoins de la survie, touchent des êtres sans vie morale et dépassent souvent toute utilité connue. On s’y attend si la réalité est indifférente à notre bien, beaucoup moins si un être tout-puissant et parfaitement bon la dirige. C’est donc un indice réel contre lui, à peser avec les autres.
+- **Faits contrôlés :** Draper soutient que les faits de plaisir et de douleur sont plus probables selon l'hypothèse d'indifférence que selon le théisme. [exact] ; La conclusion de Draper suppose que la probabilité de départ du théisme ne dépasse pas celle de l'hypothèse d'indifférence ; elle suppose aussi que les deux sont incompatibles. [exact]
+- **Motif de Claude :** L'indice compte seulement si un Dieu bon rendait probable un lien visible entre souffrance et bien moral. Le croyant peut raisonnablement le nier, et son contradicteur peut raisonnablement refuser des raisons qui restent inconnues.
+- **Motif de Codex :** Le rôle biologique de la douleur jusque chez les animaux cadre avec l’indifférence. Le poids de cet indice dépend de ce qu’une bonté parfaite devrait épargner ou rendre compréhensible, et l’exemple du mérite n’éclaire guère les agonies animales.
+- **Sources ajoutées :** S-160
 
 ## O-008 Si les raisons de Dieu nous dépassent, sa parole n'est plus fiable
 
@@ -222,7 +250,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-009 La souffrance animale existait bien avant l'humain
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La thèse que toute maladie, toute souffrance et toute mort viennent du péché humain
 - **L'objection** (Argument courant depuis la découverte des temps géologiques ; Michael Tooley ; point concédé par le théologien Neil Messer (2026)) : Une explication chrétienne répandue dit que la douleur, la maladie et la mort sont entrées dans le monde par le péché des premiers humains. Or on a trouvé un cancer des os sur le fémur d'un parent ancien des tortues, vieux de 240 millions d'années. Notre espèce, elle, n'a que quelques centaines de milliers d'années. Une cause ne peut pas venir des centaines de millions d'années après son effet.
@@ -233,6 +261,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Une seule maladie animale antérieure aux humains suffit contre la thèse universelle. Restreindre la faute aux humains ou invoquer les anges change la cause proposée.
 - **Textes traduits depuis un témoin ancien :** L-032 (Romains 5,12). Voir [[Traductions_Passages]]
 - **Sources :** S-174, S-173, S-175, S-160, S-178
+
+### O-009, version 2 (lot R-09)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque trouve une réponse oubliée, celle de Dembski : Dieu aurait appliqué d'avance les effets d'une faute qu'il connaissait. La défense répond que rien ne l'indique et que des animaux auraient payé pour rien.
+- **Réponse, version 2 :** L'argument oublie une réponse qui garde pourtant la thèse visée. William Dembski accepte l'ancienneté de la Terre et soutient que Dieu, connaissant d'avance la faute humaine, en a appliqué les effets au monde avant même l'arrivée des humains. Dans ce cas, aucun effet ne remonte le temps : Dieu agit d'abord, en vue d'un acte futur qu'il connaît. La règle « la cause vient avant l'effet » ne suffit donc pas à conclure. Cette réponse coûte cher : elle fait souffrir des animaux pendant des millions d'années pour une faute pas encore commise. Mais cela relève de la justice de Dieu, pas d'une impossibilité de dates. L'argument doit ajouter cette étape.
+- **Réplique, version 2 :** La maladie et la mort suffisent, même si l'on discute de ce que ressentait un animal fossile : la thèse visée les attribue elles aussi au péché. Reste l'idée d'un effet donné d'avance. Un Dieu hors du temps pourrait agir en vue d'un acte futur, donc ce n'est pas absurde. Mais rien dans les fossiles ni dans le récit de la Genèse ne l'indique : dans le texte, le malheur suit la faute. Et cette solution aggrave la question morale, puisque d'innombrables animaux auraient payé pour une faute que personne n'avait encore commise. Limiter la mort due au péché à la mort humaine est plus raisonnable, et des croyants le font depuis longtemps ; c'est alors abandonner l'explication de toute souffrance par le péché humain.
+- **Attaque tentée :** L'argument suppose que Dieu ne peut pas agir d'avance à cause d'une faute future qu'il connaît. (type : logique, force : moyenne)
+- **Défense tentée :** Une tumeur osseuse a été trouvée sur un animal vieux de 240 millions d'années, bien avant les premiers humains. La maladie et la mort animales n'ont donc pas commencé après une faute humaine. La thèse selon laquelle toute maladie, toute souffrance et toute mort viennent dans le temps du péché humain est exclue par les fossiles.
+- **Faits contrôlés :** Dembski soutient que Dieu, omniscient et tout-puissant, peut agir d'avance en anticipant les événements, en particulier les actions humaines, et l'applique à la Chute. [exact] ; Un ostéosarcome, tumeur osseuse très maligne, a été décrit sur le fémur de Pappochelys rosinae, parent ancien des tortues vieux de 240 millions d'années. [exact]
+- **Motif de Claude :** La seule chronologie ne suffit pas : un Dieu qui connaît l'avenir pourrait appliquer d'avance les effets de la faute. Le fossile écarte la version simple où le mal suit le péché dans le temps, et laisse à l'autre un lourd problème de justice.
+- **Motif de Codex :** Le cancer fossile exclut que la maladie ait commencé après la faute humaine. La chronologie seule ne peut exclure une décision divine antérieure prise en prévision de cette faute, même si rien ici ne la confirme.
+- **Sources ajoutées :** S-3114, S-174
 
 ## O-010 Créer par l'évolution, c'est créer par la lutte, la faim et la mort
 
@@ -320,7 +362,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-013 Certains maux détruisent le sens d'une vie entière
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Un Dieu bon envers chaque personne, défendu par des raisons générales comme la liberté ou l'ordre du monde
 - **L'objection** (Marilyn McCord Adams (1986, 1999), philosophe chrétienne qui en fait un défi à son propre camp) : Marilyn McCord Adams appelle « horreurs » les maux qui donnent, à celui qui les subit ou les commet, une raison de douter que sa vie soit encore un bien pour lui. Elle cite la torture qui brise la personnalité, l'inceste ou la mort lente par la faim. Dire que ces maux servent la liberté en général ou l'ordre du monde ne donne rien à la victime. Or un Dieu bon devrait l'être envers chaque personne, pas seulement envers l'ensemble.
@@ -330,6 +372,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Contre une défense faite seulement de raisons générales, l'argument est solide : un bien d'ensemble ne montre pas que Dieu est bon envers la victime. L'issue d'Adams le confirme, car elle passe par un bien donné à chaque victime.
 - **Motif du juge 2 :** Un bénéfice collectif ne dit pas comment Dieu reste bon envers chaque victime. La réparation personnelle envisagée par Adams ajoute justement ce qui manque aux raisons générales visées.
 - **Sources :** S-161, S-164, S-167
+
+### O-013, version 2 (lot R-08)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque rappelle que Marilyn Adams parle d'un doute qui peut être levé. La défense répond que les raisons générales, seules, ne le lèvent pas.
+- **Réponse, version 2 :** Le titre dit que certains maux « détruisent » le sens d'une vie entière. Marilyn Adams dit moins : ils donnent, à première vue, une raison de douter que cette vie puisse garder un sens positif. Ce doute peut être levé, et elle pense justement que Dieu peut vaincre l'horreur dans la vie de la personne touchée. L'argument ne montre donc pas qu'un Dieu bon et de telles horreurs sont incompatibles. Il montre qu'une défense par le bien général est incomplète. Sur ce point précis, il résiste : dire à la victime que le monde y gagne ne montre pas que Dieu a été bon envers elle.
+- **Réplique, version 2 :** La réponse par l'union avec Dieu est la plus sérieuse, mais elle confirme l'argument : elle abandonne le bilan d'ensemble et promet un bien à chaque victime. C'est ce qui manquait. Quant à la liberté, la victime en profite elle aussi en général ; mais celui qu'on torture jusqu'à briser sa personnalité, ou l'enfant qui meurt de faim, perd justement la possibilité d'en user. Lui dire que le système est bon dans l'ensemble ne répond pas à sa question. Il reste en outre une différence entre racheter et permettre : promettre de guérir une blessure n'explique pas pourquoi on l'a laissée faire. L'argument ne démontre pas que Dieu n'existe pas ; il montre que les raisons générales, seules, ne suffisent pas.
+- **Attaque tentée :** Pas d'erreur décisive contre les défenses faites seulement de raisons générales. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Certains maux donnent à la personne qui les vit une raison de douter que sa vie entière soit encore un bien pour elle. Les justifier par un avantage général, comme la liberté ou l'ordre du monde, ne montre pas que Dieu a été bon envers cette personne. Une défense de Dieu doit donc dire ce qu'il fait pour chaque victime, et pas seulement pour l'ensemble.
+- **Faits contrôlés :** Selon Trakakis, Marilyn Adams définit les maux horribles comme ceux dont la participation (les subir ou les commettre) donne, à première vue, une raison de douter que la vie de la personne puisse être pour elle un grand bien dans l'ensemble. Elle cite notamment la torture, l'inceste parental et la mort lente par la faim. [exact]
+- **Motif de Claude :** Un gain pour la liberté en général ou l'ordre du monde ne montre pas une bonté envers la victime brisée. La réponse d'Adams passe par un bien donné à chaque personne, ce qui confirme l'insuffisance des raisons générales visées.
+- **Motif de Codex :** Un bien pour l’ensemble ne montre pas en quoi Dieu a été bon envers la victime privée jusqu’à l’usage de sa liberté. L’union avec Dieu proposée en réponse ajoute justement le bien personnel qui manquait à cette défense.
+- **Sources ajoutées :** S-3083
 
 ## O-014 Auschwitz et le silence de Dieu
 
@@ -416,7 +472,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-017 « Dieu n'envoie que ce qu'on peut porter » : la répartition des malheurs dit le contraire
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'idée que Dieu répartit les épreuves selon le mérite, le besoin ou la force de chacun
 - **L'objection** (Thème du livre de Job ; version statistique contemporaine, fréquente en ligne) : On dit souvent que Dieu dose les épreuves selon le mérite, le besoin ou la force de chacun. Or le malheur dépend surtout du lieu et de la date de naissance. Au Niger, environ 11 % des enfants meurent avant cinq ans, contre 0,24 % au Japon ou en Finlande, soit plus de quarante fois plus. Les bébés nés au Niger ne sont ni plus coupables ni plus forts. Une telle carte ressemble à une loterie, pas à une attention personnelle.
@@ -428,6 +484,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** tient. L'inégalité massive selon le lieu et l'époque de naissance contredit un dosage selon le mérite ou la force. Les textes chrétiens cités rejettent eux-mêmes cette idée, et un dosage invisible n'explique rien.
 - **Entendu dans :** [V-21 à 6:51](https://www.youtube.com/watch?v=q0HrSuRozPg&t=411s)
 - **Sources :** S-178, S-177, S-183, S-386
+
+### O-017, version 2 (lot R-08)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque note que les chiffres mesurent la mort, pas les épreuves, et que Paul parle de la tentation. La défense garde le cas de l'enfant qui meurt à deux ans.
+- **Réponse, version 2 :** Les chiffres sont bons, mais ils mesurent la mortalité, pas les épreuves de chacun ni sa capacité à les porter. Une moyenne nationale ne peut donc pas réfuter directement un dosage personnel et caché. De plus, le verset souvent cité, chez Paul, parle de la tentation et promet une issue pour y résister ; il ne dit pas que les malheurs sont répartis selon la force. L'argument touche donc surtout un proverbe, non ce texte. Contre ce proverbe, il reste solide : un nourrisson qui meurt n'a pas « porté » son épreuve, et personne ne montre pourquoi les bébés du Niger auraient mérité ou supporté davantage.
+- **Réplique, version 2 :** Que la pauvreté et les choix humains expliquent l'écart, c'est justement le point : le risque suit l'accès aux soins, l'eau et l'époque, non les qualités de l'enfant. Dire que Dieu seul voit le dosage ne peut pas être réfuté, mais ne donne aucune raison d'y croire. Et la formule se heurte à un fait simple : un enfant qui meurt à deux ans n'a pas reçu une épreuve à sa mesure, il y a succombé. L'argument ne prétend pas que Dieu n'existe pas, ni que toute souffrance est vide de sens. Il écarte une phrase de consolation qui peut blesser, car elle laisse entendre que les plus frappés étaient choisis pour l'être. Les Évangiles refusent eux aussi de lier le malheur à la faute de la victime.
+- **Attaque tentée :** Pas d'erreur décisive contre un dosage selon le mérite, le besoin ou la force. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Si Dieu dosait les malheurs selon le mérite, le besoin ou la force de chacun, le risque de mourir petit enfant ne devrait pas dépendre à ce point du pays de naissance. Or il est plus de quarante fois plus élevé au Niger qu'au Japon. Rien ne permet de dire que ces enfants diffèrent en mérite ou en force. L'idée du dosage n'a donc aucun appui dans les faits.
+- **Faits contrôlés :** En 2024, la mortalité avant cinq ans est de 110,7 pour mille naissances vivantes au Niger, contre 2,4 au Japon et en Finlande. [exact]
+- **Motif de Claude :** Une moyenne nationale n'exclut pas un dosage caché, mais le risque suit le lieu et les soins, et un nourrisson qui meurt n'a pas porté son épreuve. L'idée d'une répartition selon le mérite ou la force n'a plus d'appui.
+- **Motif de Codex :** L’écart entre les risques de décès suit les conditions de vie sans raison avancée de supposer un écart comparable de mérite ou de force chez les nourrissons. Un dosage secret reste concevable, mais n’explique pas cette répartition.
+- **Sources ajoutées :** S-3101
 
 ## O-018 La souffrance brise aussi : elle ne fait pas toujours grandir
 
@@ -460,7 +530,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-019 Un paradis futur ne justifie pas la torture d'un enfant
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'idée que le bonheur éternel suffit à justifier que Dieu ait permis des souffrances atroces
 - **L'objection** (Ivan Karamazov chez Dostoïevski (1880) ; James P. Sterba (2021)) : Ivan Karamazov imagine l'harmonie finale, où tout serait compris et pardonné. Il la refuse : elle ne vaut pas les larmes d'un seul enfant torturé. Dédommager n'est pas justifier : verser une fortune à celui qu'on a laissé torturer ne rend pas innocent. Et si le bonheur pouvait être donné sans la torture, celle-ci n'avait aucune raison d'être.
@@ -471,9 +541,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Même si la victime approuve finalement sa vie, cet accord ne montre pas pourquoi il fallait permettre la torture. La félicité finale seule laisse cette question entière.
 - **Sources :** S-182, S-167, S-161
 
+### O-019, version 2 (lot R-09)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque rappelle que le refus d'Ivan est un cri, pas une démonstration. La défense garde la différence entre réparer et avoir eu raison de permettre.
+- **Réponse, version 2 :** Il faut séparer Ivan du raisonnement. Dans le roman, Ivan dit qu'il garderait son indignation « même s'il avait tort ». Son refus est un cri moral, pas une démonstration que l'harmonie finale est injuste. L'exemple de la fortune est aussi imparfait : l'argent ne guérit pas une vie, alors que le paradis est censé la rendre pleinement bonne aux yeux de la victime. L'argument ne prouve donc pas qu'aucune raison ne pourrait justifier la permission du mal. Mais il ne le prétend pas. Sa thèse est plus étroite : le bonheur futur, à lui seul, ne donne pas cette raison. Réparer après coup n'explique pas pourquoi on n'a rien empêché. Là, il résiste.
+- **Réplique, version 2 :** Imaginons qu'on laisse torturer un enfant que l'on pouvait sauver, puis qu'on lui offre une vie merveilleuse. Il peut être heureux, pardonner, et même aimer sa vie. Personne n'en conclut qu'on avait raison de ne rien faire. L'accord de la victime compte pour dire si sa vie est bonne ; il ne dit pas si l'acte était permis. L'idée d'un bien infini rend la question encore plus nette : si ce bonheur peut être donné sans la torture, la torture n'a rien apporté. Il faut donc une autre raison, par exemple un bien impossible sans ce risque. Des croyants en proposent, et elles doivent être jugées pour elles-mêmes. L'argument ne nie pas le paradis et ne méprise pas l'espoir : il refuse qu'on lui fasse dire plus qu'il ne dit.
+- **Attaque tentée :** Pas d'erreur décisive : dédommager une victime ne suffit pas à justifier qu'on l'ait laissée souffrir. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Un bonheur futur peut consoler la victime et réparer sa vie, mais il ne montre pas que Dieu avait raison de permettre la torture. Une compensation, même immense, n'est pas une justification. Pour justifier, il faudrait un bien qui ne pouvait pas être obtenu autrement. Le paradis seul ne donne pas cette raison.
+- **Faits contrôlés :** Ivan admet que la mère pardonne pour sa propre souffrance, mais lui refuse le droit de pardonner celle de son enfant, même si l'enfant pardonnait. [exact]
+- **Motif de Claude :** Un bonheur donné après coup, et possible sans la torture, n'explique pas pourquoi elle a été permise. La réponse doit chercher une autre raison que le paradis seul, ce qui est justement la thèse.
+- **Motif de Codex :** Même si la victime juge finalement sa vie bonne, ce jugement ne dit pas pourquoi il était permis de laisser faire. Il manque une raison de ne pas lui avoir donné le même bonheur en la protégeant.
+- **Sources ajoutées :** S-3124
+
 ## O-020 Dire que le mal n'est qu'une absence de bien ne disculpe pas Dieu
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'idée, souvent lue en ligne (« le mal est au bien ce que le froid est à la chaleur »), que le mal n'étant qu'une absence, Dieu n'a pas à en répondre
 - **L'objection** (Todd Calder et d'autres philosophes contemporains ; Arthur Schopenhauer (XIXe siècle) pour le caractère positif de la douleur) : Pour Augustin, le mal n'est pas une chose créée mais un manque : la maladie est l'absence de santé. On en tire souvent que Dieu n'a pas à en répondre. Or une douleur vive n'est pas une simple absence de plaisir, c'est une expérience bien présente, et le sadique ne manque pas seulement de bonté, il désire faire mal. De plus, laisser un enfant mourir de faim n'est qu'une absence de nourriture, et c'est pourtant une faute.
@@ -485,6 +569,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-21 à 4:08](https://www.youtube.com/watch?v=q0HrSuRozPg&t=248s)
 - **Textes traduits depuis un témoin ancien :** L-061 (Yasna 30, 3-5 (Gathas, les deux esprits)) ; L-014 (Isaïe 45,6-7). Voir [[Traductions_Passages]]
 - **Sources :** S-165, S-168, S-173
+
+### O-020, version 2 (lot R-09)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque rappelle qu'une privation est le manque d'un bien dû, pas une simple absence. La défense répond que c'est justement de ce manque qu'il faut rendre compte.
+- **Réponse, version 2 :** La théorie ne dit pas que tout mal est une simple absence. Elle parle d'une privation : le manque d'un bien qu'un être devrait avoir. Une pierre qui ne voit pas ne souffre d'aucun mal ; un humain privé de la vue, si. L'enfant privé de nourriture confirme donc cette définition au lieu de la contredire. Le sadique n'est pas non plus un contre-exemple évident : sa volonté existe, mais elle est privée de l'ordre qu'elle devrait avoir. L'exemple de la douleur reste plus difficile. Et la conclusion principale tient : appeler le mal une privation ne dit pas pourquoi Dieu la permet. L'argument réfute l'excuse, pas la théorie d'Augustin.
+- **Réplique, version 2 :** Il est vrai que nul n'est tenu de donner tous les biens possibles. Ne pas avoir d'ailes n'est pas une injustice. Mais la théorie du mal comme manque parle elle-même d'un bien qui devrait être là : la vue pour un œil, la nourriture pour un enfant. C'est de ce manque qu'il faut rendre compte. La douleur utile ne règle pas non plus la question : certaines douleurs n'avertissent de rien que l'on puisse éviter, et elles font souffrir quand même. L'argument tient d'ailleurs sans trancher ce que la douleur est au fond. Augustin l'a vu : après avoir défini le mal comme absence, il ajoute que Dieu ne le permettrait pas s'il ne pouvait en tirer un bien. C'est cette seconde réponse qui doit être défendue.
+- **Attaque tentée :** L'argument confond parfois une simple absence avec une privation, c'est-à-dire le manque d'un bien qui devrait être là. (type : contresens, force : moyenne)
+- **Défense tentée :** Même si tout mal était un manque, cela dirait ce qu'est le mal, non pourquoi un Dieu tout-puissant le laisse exister. Laisser un enfant manquer de nourriture quand on peut le nourrir est une faute, bien que la faim soit un manque. L'idée du mal comme absence ne suffit donc pas à disculper Dieu.
+- **Faits contrôlés :** Thomas distingue l'absence de bien au sens négatif, qui n'est pas un mal, et au sens privatif, qui en est un, comme la cécité, privation de la vue. [exact] ; Calder écrit que la théorie de la privation n'est qu'une solution partielle : même si Dieu ne crée aucun mal, il reste à expliquer pourquoi il permet ces privations. [exact] ; Augustin écrit que Dieu ne permettrait aucun mal dans ses œuvres s'il n'était assez tout-puissant et bon pour tirer un bien même du mal. [exact]
+- **Motif de Claude :** La faim de l'enfant illustre la théorie de la privation plus qu'elle ne la contredit, mais un manque de ce qui devrait être là demande encore une explication. L'excuse visée tombe, et Augustin lui-même doit ajouter une autre raison.
+- **Motif de Codex :** Un enfant qui manque de nourriture illustre à la fois une privation et une omission qui peut être coupable. Définir ainsi le mal laisse donc à justifier la décision de le permettre.
+- **Sources ajoutées :** S-3120, S-165, S-3121
 
 ## O-021 Si Dieu tire toujours un bien du mal, pourquoi l'empêcher ?
 
@@ -502,7 +600,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-022 Punir les descendants pour la faute d'Adam est injuste
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La culpabilité héritée : l'idée que Dieu tient chaque enfant pour coupable du péché d'Adam
 - **L'objection** (Critique ancienne (Pélage, Ve siècle) ; Thomas Talbott et Philip Quinn aujourd'hui) : Augustin et Calvin enseignent que chaque enfant naît coupable du péché d'Adam et mérite déjà d'être condamné. Or on n'est coupable que de ce que l'on a fait ou pu éviter. Aucun tribunal juste ne condamnerait un nouveau-né pour un acte commis avant sa naissance. La Bible dit elle-même que « le fils ne portera pas la faute de son père » (Ézéchiel 18, 20).
@@ -514,6 +612,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-09 à 1:04:25](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3865s), [V-09 à 1:05:06](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3906s)
 - **Textes traduits depuis un témoin ancien :** L-044 (Coran 45,21-22) ; L-032 (Romains 5,12) ; L-006 (Exode 20,2-6 et 20,13-17) ; L-078 (L’homme et son dieu (ETCSL 5.2.4), lignes 28 à 32, 98 et 100 à 105 : la plainte). Voir [[Traductions_Passages]]
 - **Sources :** S-163, S-164, S-172, S-183
+
+### O-022, version 2 (lot R-08)
+
+**Verdict en vigueur :** Juges en désaccord (Claude : affaibli ; Codex : tient). Il change.
+
+- **Résumé de la tentative :** L'attaque montre que Calvin nie punir un innocent pour la faute d'un autre. La défense répond que la corruption héritée reste, elle aussi, un état que personne n'a choisi.
+- **Réponse, version 2 :** L'argument vise mal Calvin. Celui-ci n'enseigne pas qu'un enfant innocent est puni pour l'acte d'un autre : il le nie en toutes lettres. Selon lui, chacun reçoit d'Adam une nature réellement corrompue, et c'est cette corruption, devenue la sienne, qui est condamnée. Il ajoute pourtant que la malédiction de tous vient de la faute d'Adam. Citer Ézéchiel, « le fils ne portera pas la faute de son père », ne suffit donc pas contre lui. Le tribunal qui juge un nouveau-né pour un acte ancien est une image inexacte de sa doctrine. Il reste une objection sérieuse : peut-on être coupable d'un état que l'on n'a pas choisi ? Mais c'est un autre argument, qu'il faut formuler et défendre. Le titre, lui, ne touche que les versions où la faute d'Adam est directement imputée.
+- **Réplique, version 2 :** Un représentant peut engager les autres dans des conséquences : un pays paie la dette signée par son chef. Mais personne ne dit que le bébé né après la signature est coupable de l'avoir signée. C'est cette différence entre subir et mériter qui porte l'argument. La culpabilité héritée n'est pas une caricature : elle a été enseignée, et quelques auteurs la défendent encore. L'enseignement catholique actuel l'évite, en parlant d'un état et non d'un acte. Il confirme ainsi le principe de l'objection : une faute personnelle ne se transmet pas par naissance. Chez Calvin, l'enfant est condamné pour sa propre corruption, mais il la reçoit d'Adam sans l'avoir choisie : la question du mérite demeure.
+- **Attaque tentée :** L'argument attribue à Calvin une punition pour la faute d'un autre, alors que Calvin rejette expressément cette formule. (type : cible, force : forte)
+- **Défense tentée :** Être coupable suppose d'avoir fait, voulu ou pu éviter quelque chose. Un nouveau-né n'a rien fait de tel. Le tenir pour coupable du péché d'Adam, et digne d'être condamné pour cela, est donc injuste. L'argument vise la culpabilité héritée, non l'idée que nous naissons dans un monde ou un état blessé.
+- **Faits contrôlés :** Calvin nie que des innocents portent sans l'avoir mérité la faute d'Adam : pour lui, chacun est condamné pour sa propre corruption. Mais il ajoute aussitôt que tous sont sous la malédiction par suite de la transgression d'Adam, qui nous a entraînés dans la culpabilité, et que nous tenons de lui la peine et la souillure qui la mérite. [imprécis] ; La culpabilité originelle est défendue par très peu de philosophes, même si William Wainwright la juge essentielle à la doctrine du péché originel. [exact] ; Le Catéchisme dit que le péché originel, quoique propre à chacun, n'a chez aucun descendant d'Adam le caractère d'une faute personnelle ; c'est une privation de la sainteté et de la justice originelles. [exact]
+- **Motif de Claude :** L'argument range Calvin parmi ceux qui punissent l'enfant pour l'acte d'un autre, alors que Calvin condamne une corruption devenue celle de l'enfant. Le principe « subir n'est pas mériter » reste fort contre la seule imputation directe de la faute d'Adam.
+- **Motif de Codex :** Un représentant peut transmettre les conséquences de son acte sans en transmettre la culpabilité. La distinction faite par Calvin corrige le choix de l’exemple mais laisse entière l’objection à l’imputation directe de la faute d’Adam.
+- **Sources ajoutées :** S-3097, S-164, S-3098
 
 ## O-023 Une faute finie ne mérite pas une peine infinie
 

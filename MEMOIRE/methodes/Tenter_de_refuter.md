@@ -15,6 +15,6 @@ date: 2026-12-29
 
 **Économie :** un seul agent peut attaquer deux lots, un seul en contrôler deux, un seul en juger deux. L'effort moyen a suffi. Durée d'un lot : environ 12 minutes.
 
-**Ce qu'il ne faut pas attendre :** 77 tentatives n'ont donné aucune réfutation de plus. Le gain habituel est de passer d'« ouvert » à « affaibli », ou de corriger un fait (5 % de croyants en Thaïlande : faux ; Harnack visait Anselme).
+**Ce qu'il ne faut pas attendre :** 128 tentatives n'ont donné aucune réfutation de plus. Le gain habituel est de passer d'« ouvert » à « affaibli », ou de corriger un fait (5 % de croyants en Thaïlande : faux ; Harnack visait Anselme).
 
-**Preuve.** `data/revisions/R-01.json` à `R-07.json`, `Revisions_des_Arguments.md`.
+**Preuve.** `data/revisions/R-01.json` à `R-11.json`, `Revisions_des_Arguments.md`.

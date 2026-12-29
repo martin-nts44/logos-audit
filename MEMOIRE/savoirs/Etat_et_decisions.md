@@ -15,13 +15,13 @@ date: 2026-12-29
 | T-09 | Dossier d'arguments | 255 entrées, toutes jugées par Claude et Codex |
 | T-10, T-11 | Textes, vidéos, 90 passages traduits | faits, aucun spécialiste humain n'a relu |
 | T-12 | Débat entre religions | jugé deux fois, synthèse non relue |
-| T-13 | Tentatives de réfutation | 77 faites, aucune réfutation nouvelle ; restent les entrées qui tiennent |
+| T-13 | Tentatives de réfutation | 128 faites, aucune réfutation nouvelle ; toutes les entrées ouvertes ou solides ont été attaquées une fois |
 | T-14 | Site (`site/`) | tourne sur ce PC avec `npm start`, pas en ligne |
 | T-15 | Mémoire | en place, mesurée par un examen trop facile |
 
 Branche locale `nuit-arguments-site` : elle réunit `t-10-corpus` et `t-12-debat`. **Rien n'est envoyé sur GitHub.** Numéros de sources : 1001 à 1384 (T-12), 2001 à 2776 (T-10, T-11), 3001 à 3699 (versions 2), 3700 à 3799 (lots A12 et A13).
 
-**Suite conseillée :** le test du miroir (D-006), car les arguments pour Dieu sont affaiblis plus souvent que les objections et personne ne sait si cela vient des arguments ou des juges.
+**Test du miroir (D-006), fait le 2026-12-29 :** aucun parti pris détecté des juges IA selon la conclusion, écart plus petit que 5 points sur 100. Les arguments pour Dieu sont affaiblis plus souvent : ce test n'accuse pas les juges.
 
 ## Décisions, et pourquoi
 

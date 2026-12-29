@@ -15,35 +15,35 @@ tags: [recherche, dieu, dossier, contre]
 
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
-| O-101 | 600 000 hommes ont quitté l'Égypte : un chiffre impossible | Tient |
+| O-101 | 600 000 hommes ont quitté l'Égypte : un chiffre impossible | Tient (version 2) |
 | O-102 | L'Exode n'a laissé aucune trace, donc il n'a pas eu lieu | Affaibli |
-| O-103 | Jéricho et Aï n'étaient plus des villes quand Josué les aurait prises | Tient |
+| O-103 | Jéricho et Aï n'étaient plus des villes quand Josué les aurait prises | Tient (version 2) |
 | O-104 | David et Salomon sont des légendes | Affaibli |
 | O-105 | L'Ancien Testament est une fiction tardive, sans aucune valeur historique | Réfuté |
-| O-106 | Aucun déluge n'a recouvert la Terre, aucune arche n'a sauvé les animaux | Tient |
+| O-106 | Aucun déluge n'a recouvert la Terre, aucune arche n'a sauvé les animaux | Tient (version 2) |
 | O-107 | Le déluge de la Bible est copié sur des mythes plus anciens | Affaibli |
 | O-108 | Genèse 1 et Genèse 2 se contredisent | Affaibli |
 | O-109 | Les langues ne viennent pas de la tour de Babel | Juges en désaccord (version 2) |
-| O-110 | Personne n'a vécu 900 ans | Tient |
+| O-110 | Personne n'a vécu 900 ans | Juges en désaccord (version 2) |
 | O-111 | Abraham ne pouvait pas avoir de chameaux | Affaibli |
-| O-112 | Moïse n'a pas écrit les cinq premiers livres | Tient |
+| O-112 | Moïse n'a pas écrit les cinq premiers livres | Tient (version 2) |
 | O-113 | Yahvé était d'abord un dieu parmi d'autres, avec une épouse | Ouvert (version 2) |
-| O-114 | Le livre de Daniel a été écrit après les événements qu'il « prédit » | Tient |
-| O-115 | La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée | Tient |
+| O-114 | Le livre de Daniel a été écrit après les événements qu'il « prédit » | Tient (version 2) |
+| O-115 | La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée | Tient (version 2) |
 | O-116 | Le livre d'Isaïe a plusieurs auteurs, et Cyrus n'était pas prédit | Affaibli |
 | O-117 | « La vierge concevra » est une erreur de traduction | Affaibli |
 | O-118 | Jonas et Esther sont des romans, pas de l'histoire | Affaibli |
-| O-119 | Les livres des Rois et des Chroniques se contredisent | Tient |
-| O-120 | Dieu ordonne des massacres, même de nourrissons | Tient |
-| O-121 | La loi de Moïse autorise l'esclavage | Tient |
-| O-122 | Dieu fait lapider un homme qui ramasse du bois | Tient |
+| O-119 | Les livres des Rois et des Chroniques se contredisent | Tient (version 2) |
+| O-120 | Dieu ordonne des massacres, même de nourrissons | Tient (version 2) |
+| O-121 | La loi de Moïse autorise l'esclavage | Tient (version 2) |
+| O-122 | Dieu fait lapider un homme qui ramasse du bois | Tient (version 2) |
 | O-123 | Dieu demande ou accepte des sacrifices humains (Isaac, la fille de Jephté) | Affaibli |
 | O-124 | Le soleil ne s'est pas arrêté pour Josué | Affaibli |
 | O-125 | La Bible décrit un ciel solide et un lièvre qui rumine | Affaibli |
 
 ## O-101 600 000 hommes ont quitté l'Égypte : un chiffre impossible
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La lecture littérale des chiffres de l'Exode et des Nombres
 - **L'objection** (Reimarus (XVIIIe siècle), Colenso (1862), la plupart des historiens aujourd'hui) : La Bible compte environ 600 000 hommes en âge de combattre à la sortie d'Égypte (Exode 12.37), puis 603 550 (Nombres 1.46). Avec les femmes et les enfants, cela fait plus de deux millions de personnes, une foule démesurée pour l'époque. Le texte s'accorde mal avec lui-même : 22 273 fils aînés seulement (Nombres 3.43) pour 603 550 hommes adultes, soit 27 hommes pour un seul fils aîné. Et un tel peuple, quarante ans dans le désert, aurait laissé des traces partout.
@@ -54,6 +54,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Le total des contributions confirme la lecture en milliers et rend difficile la réduction à quelques troupes. Même sans ratio familial précis, l’ampleur démographique et les traces attendues restent problématiques.
 - **Affirmations remontées à leur origine :** F-16 (L'Exode a laissé, ou non, des traces archéologiques). Voir [[Corpus_Affirmations]]
 - **Sources :** S-261, S-269, S-260
+
+### O-101, version 2 (lot R-11)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque demande des phrases plus prudentes sur les traces et sur les fils aînés. La défense montre, par le compte de l'argent, que le texte veut bien dire 603 550 hommes.
+- **Réponse, version 2 :** Le rapport de 27 pour un compare deux listes différentes. Les fils aînés sont comptés dès l'âge d'un mois, alors que les 603 550 sont des hommes en âge de combattre. On ne peut donc pas en tirer directement le nombre d'enfants par famille. Certains défenseurs ajoutent que seuls les aînés nés après la sortie d'Égypte auraient été comptés, ce que le texte ne dit pas clairement. Enfin, « des traces partout » est trop affirmatif : un campement nomade laisse moins de restes qu'une ville. Ces remarques demandent des phrases plus prudentes. Elles ne rendent pas plausible une marche de deux millions de personnes, et le rejet des chiffres pris à la lettre reste bien fondé.
+- **Réplique, version 2 :** Traduire « mille » par « troupe » est une idée intelligente, mais le texte la contredit. Chaque homme verse un demi-sicle d’argent, et le total donné est de 301 775 sicles : exactement la moitié de 603 550. Ce compte n’a de sens que si l’auteur pensait à 603 550 hommes. On peut supposer qu’un scribe a mal compris une liste plus ancienne, mais on reconnaît alors que le nombre écrit est faux. Quant aux traces, un petit groupe de nomades peut en effet passer inaperçu. Deux millions de personnes pendant quarante ans, c’est tout autre chose. Plus on réduit le groupe pour expliquer le silence du désert, plus on s’éloigne du chiffre de la Bible. L’objection ne demande rien de plus.
+- **Attaque tentée :** Pas d'erreur décisive : le total de deux millions et l'écart avec les fils aînés suffisent contre la lecture littérale. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Prises à la lettre, les listes de l’Exode donnent plus de 600 000 hommes, donc environ deux millions de personnes. Ce nombre s’accorde mal avec les 22 273 fils aînés du même récit et avec l’absence de traces connues. Et le compte de l’argent en Exode 38 confirme que l’auteur parle bien de milliers. Le chiffre littéral n’est donc pas crédible.
+- **Faits contrôlés :** Le total de 100 talents et 1 775 sicles, soit 301 775 sicles, correspond à un demi-sicle pour chacun des 603 550 hommes. [exact]
+- **Motif de Claude :** Plus de deux millions de personnes pendant quarante ans restent invraisemblables, et la réponse accorde le rejet des chiffres littéraux. Le total de l'argent versé confirme que le texte entend bien 603 550 hommes.
+- **Motif de Codex :** Le total des demi-sicles confirme que le texte compte bien des centaines de milliers d’hommes. Même sans déduire une taille de famille du rapport des deux listes, le manque de traces reste difficile à expliquer pour une telle foule pendant quarante ans.
+- **Sources ajoutées :** S-3143
 
 ## O-102 L'Exode n'a laissé aucune trace, donc il n'a pas eu lieu
 
@@ -72,7 +86,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-103 Jéricho et Aï n'étaient plus des villes quand Josué les aurait prises
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Le récit de Josué comme compte rendu exact d'une conquête militaire rapide
 - **L'objection** (Kathleen Kenyon pour Jéricho, Joseph Callaway pour Aï, la majorité des archéologues) : Josué 1 à 12 raconte une conquête rapide de Canaan. À Jéricho, le carbone 14 (une méthode de datation) place la destruction à la fin du XVIIe ou au XVIe siècle av. J.-C., bien avant Josué. À Aï, les fouilles n'ont trouvé aucune occupation à l'époque voulue. Sur 31 villes que Josué dit conquises, une seule, Béthel, correspond aux fouilles selon l'exégète Carol Meyers (2005) ; le cas d'Haçor est discuté.
@@ -84,6 +98,21 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** tient. Contre un compte rendu exact d'une conquête rapide, les fouilles de Jéricho et d'Aï sont très solides. Les réponses (style exagéré, autre site pour Aï) renoncent à l'exactitude ou restent minoritaires.
 - **Affirmations remontées à leur origine :** F-16 (L'Exode a laissé, ou non, des traces archéologiques). Voir [[Corpus_Affirmations]]
 - **Sources :** S-098, S-099, S-260, S-262, S-269, S-279, S-280
+
+### O-103, version 2 (lot R-08)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque corrige un fait : Josué 12 compte 31 rois vaincus, pas 31 villes prises. L'argument a été corrigé. La défense garde Jéricho et Aï.
+- **Argument corrigé :** Josué 1 à 12 raconte une conquête rapide de Canaan. À Jéricho, le carbone 14 (une méthode de datation) place la destruction à la fin du XVIIe ou au XVIe siècle av. J.-C., bien avant Josué. À Aï, les fouilles n'ont trouvé aucune occupation à l'époque voulue. Josué 12 dresse aussi la liste de 31 rois vaincus ; parmi leurs villes, une seule, Béthel, correspond aux fouilles selon l'exégète Carol Meyers (2005), et le cas d'Haçor est discuté.
+- **Réponse, version 2 :** Le bilan « une ville sur 31 » compte peu. Josué 12 compte des rois vaincus, pas des villes prises et détruites. La liste comprend le roi de Jérusalem et celui de Gézer. Or le livre dit lui-même que les Jébuséens restent à Jérusalem et que les Cananéens restent à Gézer. On ne peut donc pas attendre une couche de destruction dans chacune des 31 villes, ni compter chaque absence comme un échec. Ce chiffre ne doit pas porter l'argument. Le cœur de l'argument ne tombe pas pour autant : pour Jéricho et Aï, Josué raconte bien une prise et une destruction, et les fouilles ne les trouvent pas à la bonne époque.
+- **Réplique, version 2 :** À Jéricho, il ne s'agit pas seulement d'un silence : on a trouvé une ville détruite, et ses céréales brûlées ont été datées bien plus tôt que le récit ne le demande, selon un calcul que ses auteurs disaient encore préliminaire. À Aï, le site habituel a été fouillé longuement, sans occupation à la bonne époque ; proposer un autre lieu est permis, mais il faut alors y montrer une ville prise. Chaque cas peut recevoir une excuse particulière ; c'est leur accumulation, sur les deux villes les plus mises en avant, qui pèse. On dit aussi que Josué exagère, comme d'autres récits de victoire de son temps. C'est plausible, et la Bible elle-même montre des Cananéens restés sur place. Mais l'accepter, c'est cesser de lire Josué comme un compte rendu exact. L'argument ne nie ni la présence ancienne d'Israël en Canaan, ni la valeur religieuse du livre.
+- **Attaque tentée :** Josué ne dit pas que 31 villes ont été conquises : il dresse une liste de 31 rois vaincus. (type : fait, force : moyenne)
+- **Défense tentée :** Pris comme compte rendu exact d'une conquête rapide, le livre de Josué se heurte aux fouilles. À Jéricho, la grande destruction est datée de la fin du XVIIe ou du XVIe siècle av. J.-C., et à Aï on n'a trouvé aucune ville habitée à l'époque supposée. Les deux premières victoires racontées en détail ne correspondent donc pas au terrain.
+- **Faits contrôlés :** Josué 12 énumère trente et un rois battus par Josué et Israël, dont ceux de Jérusalem (v. 10) et de Gézer (v. 12). [exact] ; Josué 15, 63 dit que les fils de Juda ne purent pas chasser les Jébusites, habitants de Jérusalem, et que ceux-ci y vivent avec les fils de Juda « jusqu'à ce jour ». Il ne dit pas en toutes lettres que la ville n'a pas été prise. [imprécis] ; Josué 16, 10 dit que les Cananéens de Gézer ne furent pas chassés ; ils restèrent en Éphraïm « jusqu'à ce jour » et furent soumis au travail forcé. [exact] ; Un étalonnage que les auteurs disent préliminaire place la destruction finale de la Jéricho du Bronze moyen à la fin du XVIIe ou au XVIe siècle av. J.-C. Ils ajoutent qu'on ne peut être plus affirmatif avant d'avoir vérifié l'exactitude des courbes d'étalonnage. [imprécis] ; Zevit écrit que les fouilles n'ont livré aucune trace d'occupation humaine à Aï pendant la période où les Israélites se seraient installés en Canaan. [exact]
+- **Motif de Claude :** Le bilan des 31 rois est un mauvais indice, mais Josué raconte la prise et la destruction de Jéricho et d'Aï, que les fouilles ne trouvent pas à la bonne époque. Invoquer l'exagération du récit revient à abandonner le compte rendu exact.
+- **Motif de Codex :** Le récit décrit bien la destruction de Jéricho et d’Aï. La date trop ancienne de la première et l’absence d’occupation au site habituel de la seconde pèsent contre son exactitude, indépendamment du décompte des rois.
+- **Sources ajoutées :** S-3103, S-3104, S-3105, S-3106, S-3107
 
 ## O-104 David et Salomon sont des légendes
 
@@ -114,7 +143,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-106 Aucun déluge n'a recouvert la Terre, aucune arche n'a sauvé les animaux
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La lecture littérale d'un déluge mondial et de l'arche de Noé
 - **L'objection** (L'ensemble de la géologie moderne ; Phil Senter (2011) contre la « géologie du déluge ») : Genèse 7 dit que l'eau a couvert toutes les hautes montagnes sous le ciel. Or les roches de presque toutes les époques gardent des sols, des nids, des dunes et des traces de pas, formés à l'air libre. Des séries de cernes d'arbres datées avec sûreté remontent à plus de 12 000 ans, sans coupure vers 2300 av. J.-C., date tirée des généalogies hébraïques. Couvrir l'Everest demanderait environ trois fois toute l'eau de la planète (calcul fait pour ce dossier), et aucun bateau ne pourrait loger toutes les espèces terrestres.
@@ -127,6 +156,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-09 à 1:01:00](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3660s)
 - **Textes traduits depuis un témoin ancien :** L-075 (Récit du déluge sumérien (ETCSL 1.7.4), segment D, lignes 1 à 6 : arrivée du déluge). Voir [[Traductions_Passages]]
 - **Sources :** S-266, S-052, S-269, S-270, S-279
+
+### O-106, version 2 (lot R-08)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur trouvée contre un déluge mondial récent. L'attaque retire l'exemple de l'Everest. La défense garde les sols, les traces et les anneaux des arbres.
+- **Réponse, version 2 :** Le point le plus fragile est l'Everest. Calculer l'eau nécessaire pour le couvrir suppose des montagnes aussi hautes à l'époque du récit, ce que les défenseurs d'un déluge mondial contestent. De même, l'arche n'aurait pas dû contenir toutes les espèces actuelles si l'on compte des groupes plus larges. Ces deux exemples ne tranchent donc pas seuls. Mais l'argument n'en a pas besoin : des sols, des nids et des traces formés à l'air libre, à de nombreux niveaux, ne vont pas avec une Terre entièrement noyée au même moment. Contre la lecture littérale, il résiste ; contre une inondation régionale ou un récit symbolique, il ne dit rien.
+- **Réplique, version 2 :** Un miracle peut expliquer d'où vient l'eau. Il n'explique pas pourquoi la Terre ne porte pas la marque de son passage. Les arbres ont continué à former des anneaux que l'on peut raccorder les uns aux autres, et des animaux ont creusé et marché sur des sols secs dans des couches que l'on attribue au déluge. Il faudrait donc un second miracle, qui efface les traces du premier et en fabrique d'autres : plus aucune observation ne pourrait alors compter. Des géologues qui croient au déluge ont eux-mêmes montré, couche après couche, que telle ou telle roche n'a pas pu se déposer sous une Terre entièrement noyée. Une inondation régionale ou un récit symbolique restent possibles, mais ce sont d'autres lectures.
+- **Attaque tentée :** Pas d'erreur trouvée contre un déluge mondial récent. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Un déluge couvrant toutes les montagnes il y a environ 4 300 ans aurait laissé une coupure partout. Or les anneaux des arbres se suivent sans interruption bien au-delà de cette date, et de nombreuses couches de roche gardent des sols, des nids et des traces formés à l'air libre. Le déluge mondial récent, lu à la lettre, est donc exclu par les données.
+- **Faits contrôlés :** Selon Senter, plusieurs géologues partisans du déluge ont donné des raisons géologiquement solides d'exclure que certaines couches se soient déposées pendant l'année du déluge, ou du moins quand toute la planète était sous l'eau. Il ajoute que, mises ensemble, leurs études excluent toute la colonne géologique. [exact] ; Fondée sur les anneaux d'arbres, la courbe IntCal20 est un enregistrement entièrement atmosphérique jusqu'à environ 13 900 ans avant 1950 ; au-delà, elle s'appuie sur d'autres archives, jusqu'à 55 000 ans. [exact]
+- **Motif de Claude :** Même sans l'Everest ni le nombre d'espèces, des sols, nids et traces formés à l'air libre à de nombreux niveaux et des cernes continus excluent une Terre entièrement noyée. La réponse l'admet contre la lecture littérale, seule visée.
+- **Motif de Codex :** Changer la hauteur des montagnes ou le nombre d’animaux embarqués ne rend compte ni de la continuité des cernes à la date proposée ni des sols piétinés à l’air libre dans les couches attribuées au déluge.
+- **Sources ajoutées :** S-266, S-052
 
 ## O-107 Le déluge de la Bible est copié sur des mythes plus anciens
 
@@ -186,7 +229,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-110 Personne n'a vécu 900 ans
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La lecture littérale des âges de la Genèse
 - **L'objection** (Critique biblique moderne ; objection courante en ligne) : Adam vit 930 ans et Mathusalem 969 ans, ce que rien ne confirme en biologie. Les chiffres ont l'air construits : les 30 nombres d'Adam à Noé (Genèse 5 et 9) finissent tous par 0, 2, 5, 7 ou 9, ce que le hasard donnerait environ deux fois sur un million, même en tenant compte des additions et du choix de la série après coup (calcul fait pour ce dossier). Les versions anciennes se contredisent aussi. Dans la Bible grecque, Mathusalem vit encore 14 ans après le déluge, sans avoir été dans l'arche : Augustin discutait déjà cette difficulté au Ve siècle.
@@ -196,6 +239,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Rien en biologie ne soutient ces âges, et les versions anciennes du texte ne donnent pas les mêmes chiffres. La réponse par les nombres symboliques abandonne la lecture littérale visée.
 - **Motif du juge 2 :** La structure des âges et les écarts entre traditions rendent la chronologie littérale peu crédible, même sans le calcul proposé. La lecture symbolique renonce à cette chronologie.
 - **Sources :** S-270, S-271, S-268, S-269
+
+### O-110, version 2 (lot R-10)
+
+**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque corrige deux appuis : la survie de Mathusalem au déluge dépend des manuscrits, et des âges arrondis donneraient aussi des chiffres non dus au hasard. La défense garde le fond : personne n'a vécu 969 ans.
+- **Réponse, version 2 :** Deux preuves sont présentées plus fortement qu'elles ne le sont. D'abord, « dans la Bible grecque, Mathusalem vit encore 14 ans après le déluge » n'est pas vrai de toutes les copies. Augustin, cité par l'argument, signale trois manuscrits grecs, un latin et un syriaque où il meurt six ans avant. Il s'agit donc peut-être d'une erreur de copie, comme il le pensait. Ensuite, le calcul montre seulement que les chiffres ne sont pas tirés au hasard. Des âges simplement arrondis, souvent à 0 ou à 5, donneraient aussi un résultat anormal. Il ne prouve donc pas une invention. L'absence de tout appui biologique pour des vies de 900 ans reste, elle, l'argument solide.
+- **Réplique, version 2 :** Dire que Dieu a pu accorder de telles vies est possible, mais ce n’est pas un indice qu’il l’a fait. Et même dans ce cas, il resterait à choisir entre des versions qui ne donnent pas les mêmes chiffres, dont une fait vivre Mathusalem après le déluge sans l’avoir mis dans l’arche. Un croyant du Ve siècle, Augustin, voyait déjà le problème. La lecture symbolique est bien plus solide, mais elle donne raison à l’objection : si 969 honore un ancêtre au lieu de compter ses années, personne n’a vécu 969 ans. On ne peut pas alors additionner ces nombres pour dater la création. Le texte peut garder un sens religieux, il ne fournit plus une chronologie.
+- **Attaque tentée :** Deux appuis sont trop forts : la survie de Mathusalem au déluge dépend des manuscrits, et le calcul de hasard n'exclut pas de simples âges arrondis. (type : fait, force : moyenne)
+- **Défense tentée :** Rien en biologie ne rend crédibles des vies humaines de 900 ans, et les textes qui les rapportent ne s’accordent pas. Dans la version grecque suivie par Augustin, Mathusalem survit même quatorze ans au déluge, alors qu’il n’est pas dans l’arche. Ces âges ne peuvent donc pas servir de données historiques exactes.
+- **Faits contrôlés :** Augustin mentionne trois manuscrits grecs, un latin et un syriaque, d'accord entre eux, où Mathusalem meurt six ans avant le déluge. Il en tire qu'en cas de désaccord il vaut mieux croire la langue d'origine. [exact] ; Selon les manuscrits suivis par Augustin (issus du grec), Mathusalem vit quatorze ans après le déluge, alors qu'il n'est pas dans l'arche. Augustin signale plus loin d'autres manuscrits, dont trois grecs, sans cette difficulté. [exact]
+- **Motif de Claude :** Aucun appui biologique ne permet des vies de 900 ans, et la réponse garde ce point comme solide. Les réserves sur les manuscrits et le calcul touchent des preuves secondaires, sans rétablir la lecture littérale.
+- **Motif de Codex :** Des arrondis pourraient produire des terminaisons atypiques, et les copies grecques divergent sur la mort de Mathusalem. L’absence d’appui biologique pour des vies de neuf siècles reste une objection sérieuse.
+- **Sources ajoutées :** S-271
 
 ## O-111 Abraham ne pouvait pas avoir de chameaux
 
@@ -212,7 +269,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-112 Moïse n'a pas écrit les cinq premiers livres
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'attribution à Moïse de tout le Pentateuque
 - **L'objection** (Ibn Ezra à mots couverts (XIIe siècle), Spinoza (1670), Wellhausen (1878)) : La tradition attribue à Moïse tout le Pentateuque, les cinq premiers livres de la Bible. Or Deutéronome 34 raconte sa mort, et dit que personne ne connaît sa tombe « jusqu'à ce jour ». Genèse 36.31 parle du temps « avant qu'un roi règne sur Israël », ce qui suppose des rois déjà connus. Genèse 12.6 dit que les Cananéens étaient « alors » dans le pays, comme une chose passée. Le texte a donc été écrit bien après lui.
@@ -224,6 +281,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** tient. Le récit de sa mort et les indices d'une époque plus tardive montrent que Moïse n'a pas écrit tout le Pentateuque. La réponse d'un noyau ancien complété accorde ce point.
 - **Affirmations remontées à leur origine :** F-16 (L'Exode a laissé, ou non, des traces archéologiques). Voir [[Corpus_Affirmations]]
 - **Sources :** S-273, S-279
+
+### O-112, version 2 (lot R-09)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque rappelle que le Talmud attribue déjà à Josué, selon un avis, les huit derniers versets. La défense répond que l'on accorde alors l'essentiel : tout n'est pas de Moïse.
+- **Réponse, version 2 :** L'exemple le plus frappant ne surprend pas la tradition. Le Talmud rapporte déjà que Josué a écrit les huit derniers versets de la Torah, ceux qui racontent la mort de Moïse ; un autre avis les attribue à Moïse. Deutéronome 34 réfute donc une attribution sans aucune exception, mais pas la position ancienne qui admet ces huit versets. De même, quelques remarques tardives peuvent être des ajouts : elles ne donnent pas, à elles seules, la date de tout le texte. La conclusion « le texte a donc été écrit bien après lui » est trop large. Ce qui est établi est plus limité : Moïse n'a pas écrit chaque ligne du Pentateuque tel que nous l'avons.
+- **Réplique, version 2 :** Écrire d'avance sa mort serait concevable pour un prophète, mais le texte ne prend pas ce ton : il regarde en arrière, avec les mots « jusqu'à ce jour ». Parler de quelques ajouts de scribes est une réponse plus sérieuse. Elle accorde pourtant l'essentiel : tout n'est pas de Moïse, et il faut alors distinguer ce qui vient de lui par des indices, non par la seule tradition. L'argument ne prouve pas que Moïse n'a rien écrit ni qu'il n'a pas existé. Il montre qu'on ne peut plus citer les cinq livres entiers comme son témoignage direct. Beaucoup de croyants l'acceptent sans renoncer à leur foi, parce qu'un texte peut être tenu pour inspiré sans avoir un auteur unique.
+- **Attaque tentée :** La tradition juive ancienne n'attribue pas unanimement à Moïse les versets qui racontent sa mort. (type : cible, force : moyenne)
+- **Défense tentée :** Le Pentateuque raconte la mort de Moïse et dit que personne n'a connu son tombeau « jusqu'à ce jour ». Il parle aussi d'un temps « avant qu'un roi règne » sur Israël. Ces phrases viennent d'un narrateur placé après Moïse. L'attribution à Moïse de tout le Pentateuque, mot pour mot, est donc fausse, même s'il a pu écrire certains textes.
+- **Faits contrôlés :** Une baraïta du Talmud attribue à Josué les huit derniers versets de la Torah. Mais la page suivante (15a) dit que ce point est disputé : pour Rabbi Shimon, Moïse les écrivit lui-même, avec des larmes, sous la dictée de Dieu. [imprécis] ; Deutéronome 34, 6 dit que personne n'a connu le sépulcre de Moïse « jusqu'à ce jour ». [exact]
+- **Motif de Claude :** La tradition excepte parfois les huit derniers versets, et des ajouts ne datent pas tout le livre. Mais admettre ces ajouts, comme Genèse 36.31, c'est déjà renoncer à l'attribution de tout le Pentateuque à Moïse, seule visée.
+- **Motif de Codex :** Le récit de la mort de Moïse regarde déjà vers le passé en parlant de sa tombe « jusqu’à ce jour ». Attribuer ces quelques lignes à Josué suffit à abandonner l’attribution intégrale, sans dater le reste des livres.
+- **Sources ajoutées :** S-3115, S-3116
 
 ## O-113 Yahvé était d'abord un dieu parmi d'autres, avec une épouse
 
@@ -257,7 +328,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-114 Le livre de Daniel a été écrit après les événements qu'il « prédit »
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Le livre de Daniel comme prédiction écrite au VIe siècle av. J.-C.
 - **L'objection** (Porphyre (vers 300) ; la grande majorité des exégètes critiques) : Le livre se présente comme venu du VIe siècle av. J.-C. Ses visions suivent avec précision les rois grecs jusqu'à la persécution d'Antiochus IV, vers 167. Ensuite, elles ne collent plus : Daniel 11.40-45 annonce une nouvelle conquête de l'Égypte et la fin du roi près de Jérusalem, alors qu'il est mort en Perse. Le philosophe Porphyre le disait déjà vers 300 : l'auteur raconte le passé, et se trompe dès qu'il devine l'avenir.
@@ -269,9 +340,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Textes traduits depuis un témoin ancien :** L-016 (Daniel 9,24-27). Voir [[Traductions_Passages]]
 - **Sources :** S-277, S-276, S-269, S-050
 
+### O-114, version 2 (lot R-10)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque limite la preuve aux visions, ou à la forme finale du livre. La défense répond que les prédictions sont justement dans les visions.
+- **Réponse, version 2 :** La preuve avancée vient des visions, surtout du chapitre 11 : des détails justes jusqu'à la persécution, puis une fin qui ne correspond plus. Elle date donc ces visions. Le titre, lui, parle du livre entier. Or un livre peut réunir des récits plus anciens et des visions plus récentes : les histoires de Daniel à la cour ne sont pas datées par ce raisonnement. Il faudrait écrire que les visions, ou la forme finale du livre, datent de la crise. Cette correction ne sauve pas la cible, car c'est justement dans les visions que se trouvent les prédictions. Dire que la fin du chapitre parle d'un avenir lointain reste possible, mais le texte ne signale pas clairement ce saut.
+- **Réplique, version 2 :** Le raisonnement n’exclut pas les prophéties d’avance. Il compare deux explications. Si l’auteur connaissait l’avenir, rien ne laissait attendre que son exactitude s’arrête juste à la crise d’Antiochus. S’il écrivait pendant cette crise, c’est exactement ce que l’on attend. Dire que les derniers versets sautent vers un ennemi futur est possible, mais le texte continue à parler du même conflit sans annoncer de changement clair de personnage. Quant à la copie de Qumrân, le carbone 14 lui donne deux périodes possibles, dont l’une convient à la date tardive : elle ne tranche pas. Une Bible catholique accepte d’ailleurs cette lecture sans cesser de tenir le livre pour inspiré.
+- **Attaque tentée :** Pas d'erreur décisive contre la cible ; seule la formule « le livre a été écrit après » est trop globale. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Daniel 11 suit de près l’histoire des rois grecs jusqu’à la persécution d’Antiochus IV, puis cesse de correspondre aux faits au moment de sa fin. Un texte exact jusqu’à une date et inexact ensuite s’explique au mieux s’il a été écrit à cette date. Ces visions datent donc très probablement des années 160 av. J.-C., pas du VIe siècle.
+- **Faits contrôlés :** La note de la Bible catholique américaine dit que les événements de Daniel 11.40-45 ne correspondent plus à l'histoire de l'époque maccabéenne, et qu'Antiochus est en fait mort en Perse. [exact]
+- **Motif de Claude :** Une exactitude qui s'arrête à la crise d'Antiochus est ce qu'on attend d'un auteur de cette époque, et les prédictions se trouvent justement dans ces visions. Des récits de cour plus anciens ne rétablissent pas une prédiction du VIe siècle.
+- **Motif de Codex :** La précision du récit jusqu’à la crise d’Antiochus puis son erreur sur la mort du roi s’expliquent bien si la vision date de cette crise. L’ancienneté possible des récits de cour ne change pas la date probable de la prédiction.
+- **Sources ajoutées :** S-3134
+
 ## O-115 La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La prophétie biblique comme prédiction toujours exacte, utilisée comme preuve de Dieu
 - **L'objection** (Abraham Kuenen (1875) ; Kris Udd (2005) reconnaît l'échec dans une revue évangélique) : Ézéchiel 26 annonce, au nom de Dieu, que le roi Nabuchodonosor entrera dans Tyr, la rasera, et qu'elle ne sera plus jamais rebâtie. Le siège dura treize ans, mais l'île ne fut pas détruite : elle garda des rois et un commerce. Ézéchiel 29.18 l'admet : l'armée n'a reçu « aucun salaire » de Tyr. Or Deutéronome 18.22 dit qu'une parole qui ne se réalise pas ne vient pas de Dieu.
@@ -282,6 +367,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** La survie de Tyr après le siège contredit la lecture qui promet sa destruction définitive par le roi nommé. Invoquer Alexandre ou un changement de plan sans condition annoncée ne rétablit pas l’exactitude prédictive revendiquée.
 - **Ancien avis d'un second Claude, remplacé par Codex :** tient. Le texte annonce la ruine de Tyr par Nabuchodonosor, et Ézéchiel 29.18 reconnaît que le siège n'a pas payé. Les réponses (Alexandre, annonce conditionnelle) s'éloignent du texte ou renoncent à la prédiction toujours exacte.
 - **Sources :** S-278, S-269
+
+### O-115, version 2 (lot R-11)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque rappelle que des menaces bibliques peuvent être levées, comme à Ninive. La défense répond qu'aucun repentir de Tyr n'est signalé.
+- **Réponse, version 2 :** La meilleure réserve porte sur la dernière étape. L'argument applique la règle du Deutéronome comme si toute annonce de malheur était une prédiction sans condition. Or la Bible connaît des menaces qui ne s'accomplissent pas, comme celle contre Ninive, sans traiter le prophète de menteur. On peut donc contester que l'échec suffise à dire que la parole ne vient pas de Dieu. Mais cette défense a un coût. Rien dans l'annonce contre Tyr ne signale une condition, et le livre reconnaît lui-même que l'armée n'a pas eu son salaire. Si une prédiction peut changer sans avertir, elle ne peut plus servir de preuve par son exactitude. La cible reste donc atteinte.
+- **Réplique, version 2 :** Le texte parle bien de plusieurs nations, mais il nomme un seul roi et décrit son siège, son entrée et ses destructions. Faire intervenir Alexandre, deux siècles et demi plus tard, sauve une partie de l’annonce sans expliquer ce qui est dit de Nabuchodonosor. De plus, Tyr existait encore des siècles plus tard : Paul y débarque et y reste sept jours (Actes 21). Quant à la condition cachée, le récit de Jonas raconte que Ninive change de conduite ; ici, aucun repentir de Tyr n’est signalé. On peut admettre que Dieu modifie ses projets. Mais si une annonce sans condition visible peut ne pas se réaliser et rester vraie, son succès ne prouve plus rien non plus. Le livre garde honnêtement la trace de l’écart.
+- **Attaque tentée :** Aucune erreur décisive trouvée : le roi est nommé, et Ézéchiel 29.18 reconnaît l'absence de salaire tiré de Tyr. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Ézéchiel 26 nomme Nabuchodonosor, annonce la ruine de Tyr et dit qu’elle ne sera plus rebâtie. Quelques chapitres plus loin, Ézéchiel 29 reconnaît que ce roi et son armée n’ont retiré « aucun salaire » de Tyr, et leur promet l’Égypte à la place. La prédiction ne s’est donc pas réalisée comme annoncée, et ne peut pas servir de preuve.
+- **Faits contrôlés :** L'annonce nomme Nabuchodonosor (v. 7) et dit que Tyr ne sera plus rebâtie (v. 14). Elle parle aussi de « nations nombreuses » (v. 3). [exact] ; Ézéchiel 29.18 dit que ni Nabuchodonosor ni son armée n'ont retiré de salaire de Tyr ; Dieu lui donne l'Égypte en échange (v. 19-20). [exact]
+- **Motif de Claude :** Le livre reconnaît lui-même que Nabuchodonosor n'a pas tiré de Tyr le salaire attendu, et l'annonce ne signale aucune condition. Supposer une condition cachée retire à la prophétie sa valeur de preuve, ce qui est la cible.
+- **Motif de Codex :** La persistance de Tyr cadre mal avec l’annonce de sa disparition définitive. Une condition tacite pourrait expliquer l’écart, mais elle retire à l’annonce la valeur de prédiction toujours exacte qu’on lui prête.
+- **Sources ajoutées :** S-3147, S-3148
 
 ## O-116 Le livre d'Isaïe a plusieurs auteurs, et Cyrus n'était pas prédit
 
@@ -326,7 +425,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-119 Les livres des Rois et des Chroniques se contredisent
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'idée que la Bible, telle qu'elle nous est parvenue, ne contient aucune erreur
 - **L'objection** (Voltaire et Thomas Paine (XVIIIe siècle) ; nombreuses listes en ligne) : 2 Rois 8.26 donne 22 ans au roi Achazia quand il monte sur le trône ; le texte hébreu de 2 Chroniques 22.2 lui en donne 42. Or son père est mort à 40 ans : le fils serait plus vieux que lui. Joakin a 18 ans dans 2 Rois 24.8, et 8 ans dans 2 Chroniques 36.9. En 2 Samuel 24.1, Dieu pousse David à compter le peuple ; en 1 Chroniques 21.1, c'est Satan. La Bible contient donc des erreurs.
@@ -337,9 +436,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Les âges incompatibles attestent une erreur dans au moins une version transmise. Pouvoir la corriger grâce à d’autres manuscrits confirme justement son existence.
 - **Sources :** S-269, S-279
 
+### O-119, version 2 (lot R-08)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque range les écarts d'âge parmi les fautes de copie. La défense répond que c'est justement une erreur dans le texte reçu.
+- **Réponse, version 2 :** Les trois exemples n'ont pas la même force. Les âges d'Achazia et de Joakin sont de vrais écarts, mais ils touchent des nombres faciles à mal copier : ils montrent un accident de transmission, pas forcément une erreur des auteurs. Le cas de David n'est pas une contradiction stricte : dire que Dieu l'a poussé et dire que Satan l'a poussé s'excluent seulement si une action ne peut avoir qu'une cause. On peut y voir deux explications théologiques différentes. L'argument ne réfute donc pas ceux qui limitent l'absence d'erreur au texte original. Contre une Bible reçue sans la moindre erreur, en revanche, un seul nombre faux suffit, et il tient.
+- **Réplique, version 2 :** Oui, il s'agit très probablement d'une faute de copie, et c'est précisément une erreur dans le texte transmis. Nul besoin d'un spécialiste pour la voir : le père devient roi à 32 ans, règne huit ans et meurt, puis son plus jeune fils lui succède à 42 ans. Dire que l'original était exact est une hypothèse raisonnable sur ce chiffre, mais cela protège un livre que personne ne peut ouvrir, non celui qu'on lit. Pour le recensement de David, on peut accorder les deux versions en disant que Dieu a laissé agir Satan ; ce n'est pas une preuve d'erreur aussi nette, mais un récit clairement réécrit. Le cas d'Achazia suffit à lui seul. La conclusion reste modeste : elle vise l'absence totale d'erreur, pas la valeur religieuse de la Bible.
+- **Attaque tentée :** Pas d'erreur décisive contre la cible, qui est la Bible telle qu'elle nous est parvenue. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Dans le texte hébreu courant, le livre des Chroniques donne 42 ans à Achazia à son avènement, alors que son père vient de mourir à 40 ans. Un tel âge est impossible, et les Rois disent 22. La Bible telle qu'elle a été transmise contient donc au moins une erreur, même si elle est petite et facile à corriger.
+- **Faits contrôlés :** 2 Chroniques 21, 20 et 22, 1-2 : Joram devient roi à 32 ans et règne huit ans ; Achazia, son plus jeune fils, lui succède à 42 ans. [exact]
+- **Motif de Claude :** La cible est la Bible telle qu'elle nous est parvenue : un fils de 42 ans succédant à un père mort à 40 ans y est une erreur, même si elle vient d'un copiste. La faiblesse de l'exemple du recensement n'y change rien.
+- **Motif de Codex :** Les 42 ans attribués à Achazia à son avènement le rendent plus âgé que son père mort à 40 ans. Une faute de copie suffit à expliquer cet écart et constitue précisément une erreur du texte transmis.
+- **Sources ajoutées :** S-3102
+
 ## O-120 Dieu ordonne des massacres, même de nourrissons
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Un Dieu parfaitement bon qui aurait réellement donné ces ordres
 - **L'objection** (Marcion (IIe siècle), Thomas Paine (XVIIIe siècle), Richard Dawkins (2006)) : Deutéronome 20.16-17 ordonne de ne rien laisser en vie dans les villes de Canaan. En 1 Samuel 15.3, Dieu fait dire à Saül de tuer chez les Amalécites hommes, femmes, enfants et nourrissons. En Nombres 31, on tue les garçons et on garde les filles vierges. Aujourd'hui, on parlerait de génocide. Un Dieu parfaitement bon ne peut pas ordonner de tuer des nourrissons.
@@ -352,9 +465,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Textes traduits depuis un témoin ancien :** L-006 (Exode 20,2-6 et 20,13-17) ; L-012 (1 Samuel 15,3) ; L-057 (Bhagavad-Gita 2, 19-20) ; L-060 (Bhagavad-Gita 11, 32). Voir [[Traductions_Passages]]
 - **Sources :** S-269, S-279, S-280, S-260
 
+### O-120, version 2 (lot R-09)
+
+**Verdict en vigueur :** Tient (Claude : ouvert ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque note que la prémisse morale est posée, et que Nombres 31 rapporte les mots de Moïse. La défense répond qu'avoir le droit de reprendre une vie n'explique pas l'ordre donné à des soldats.
+- **Réponse, version 2 :** La phrase « un Dieu parfaitement bon ne peut pas ordonner cela » est posée, pas démontrée. Un croyant peut répondre que l'auteur de la vie a des droits que nous n'avons pas, ou que nous ignorons ses raisons. L'argument mêle aussi des textes différents : un ordre de Dieu en Deutéronome et en Samuel, mais, en Nombres 31, des consignes que le récit met dans la bouche de Moïse. Il faut les distinguer. Ces remarques ne suffisent pourtant pas. Avoir le droit de reprendre une vie n'explique pas pourquoi charger des soldats de tuer des nourrissons. Si l'ordre a été réellement donné, la difficulté reste entière. C'est surtout la réalité de cet ordre que l'on peut contester.
+- **Réplique, version 2 :** On peut soutenir que Dieu, maître de la vie, a le droit de la reprendre. Mais ici il ne laisse pas seulement mourir : il commande à des hommes de tuer des nourrissons de leurs mains. Et avoir un droit ne montre pas qu'il est bon d'en user ainsi. L'exagération est plausible pour les bilans de victoire ; elle convient moins à un ordre qui nomme les nourrissons. Reste la réponse la plus forte : l'ordre n'a pas eu lieu, et des auteurs anciens ont prêté à Dieu les usages de leur temps. L'Église catholique elle-même note que ces textes ne se présentent pas comme des récits historiques. Cette réponse sauve la bonté de Dieu, mais elle donne raison à l'argument : un Dieu parfaitement bon n'a pas donné cet ordre.
+- **Attaque tentée :** Pas d'erreur décisive contre un Dieu parfaitement bon qui aurait réellement donné ces ordres. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** En 1 Samuel 15, Dieu ordonne de tuer hommes, femmes, enfants et nourrissons, et Saül est rejeté pour ne pas avoir obéi jusqu'au bout. Un nourrisson n'est coupable de rien. Si cet ordre a réellement été donné, il est incompatible avec une bonté parfaite au sens où nous comprenons ce mot. Il faut donc renoncer à l'ordre réel ou changer le sens du mot « bon ».
+- **Faits contrôlés :** 1 Samuel 15, 3 nomme les enfants et les nourrissons dans l'ordre transmis à Saül par Samuel au nom de l'Éternel. [exact] ; La Commission note que la législation du Deutéronome prescrivant l'extermination des Cananéens a pris une forme écrite quand ces populations n'existaient plus sur la terre d'Israël. Elle en tire qu'il faut redéfinir le genre littéraire de ces textes et ne pas lire cette loi au sens littéral. [exact]
+- **Motif de Claude :** La conclusion dépend du principe qu'un Dieu bon ne peut jamais commander à des hommes de tuer des nourrissons. Ce principe est très fort, mais celui qui reconnaît à l'auteur de la vie des droits ou des raisons inconnues le rejette, sans le réfuter.
+- **Motif de Codex :** Le passage de Samuel nomme les nourrissons et suffit à poser la difficulté. Même si Dieu peut reprendre la vie, ce droit ne justifie pas de charger des soldats de les tuer.
+- **Sources ajoutées :** S-3122, S-279
+
 ## O-121 La loi de Moïse autorise l'esclavage
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La loi de Moïse comme norme morale parfaite donnée par Dieu
 - **L'objection** (Critiques de la Bible depuis les débats sur l'abolition (XIXe siècle) ; Hector Avalos (2011)) : Lévitique 25.44-46 permet d'acheter des esclaves étrangers, de les garder à vie et de les laisser en héritage comme un bien. Exode 21.20-21 ne punit pas le maître si l'esclave battu survit un jour ou deux, car il est « son argent ». La même loi interdit sans exception le porc et le travail du sabbat. Dieu pouvait donc interdire l'esclavage, et il ne l'a pas fait.
@@ -367,9 +494,24 @@ tags: [recherche, dieu, dossier, contre]
 - **Textes traduits depuis un témoin ancien :** L-006 (Exode 20,2-6 et 20,13-17) ; L-007 (Exode 21,20-21) ; L-008 (Lévitique 25,44-46). Voir [[Traductions_Passages]]
 - **Sources :** S-280, S-269
 
+### O-121, version 2 (lot R-11)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque corrige deux détails : la loi punit le maître si l'esclave meurt sous les coups, et le sabbat a une exception pour le culte. L'argument a été corrigé. La défense garde l'achat et l'héritage des étrangers.
+- **Argument corrigé :** Lévitique 25.44-46 permet d'acheter des esclaves étrangers, de les garder à vie et de les laisser en héritage comme un bien. Exode 21.20-21 punit le maître si l'esclave meurt sous les coups, mais pas s'il survit un jour ou deux, car il est « son argent ». La même loi interdit le porc, et le travail du sabbat sauf pour le culte. Dieu pouvait donc interdire l'esclavage, et il ne l'a pas fait.
+- **Réponse, version 2 :** L'argument cite des textes réels, mais il faut les lire en entier. La loi ne laisse pas le maître libre de tout faire : elle le punit si l'esclave meurt sous ses coups, prévoit sa libération en cas de blessure grave et son repos le jour du sabbat. On peut y voir une étape : Dieu limite une pratique que tout le monde connaissait alors, sans l'approuver. Comparer avec le porc ou le sabbat ne prouve pas non plus que Dieu aurait dû tout interdire d'un coup. Mais cette réponse ne renverse pas la conclusion : le Lévitique permet clairement d'acheter des étrangers, de les garder et de les léguer.
+- **Réplique, version 2 :** La loi contient de vraies protections : repos, libération en cas de blessure grave, punition du maître qui tue. Il faut les compter. Mais le service pour dette concerne surtout les Hébreux. Pour les étrangers, le texte parle d’achat, de propriété et d’héritage, et le même chapitre interdit de traiter les Israélites de cette façon. L’auteur voyait donc bien la différence entre servir et être possédé. L’idée d’une éducation par étapes est la meilleure réponse, mais elle dit que cette loi était provisoire et imparfaite. C’est ce que soutient l’objection. Elle doit aussi expliquer pourquoi d’autres habitudes ont été interdites d’un coup, et pas celle-ci. On peut garder ce texte comme une étape de l’histoire ; on ne peut plus le présenter comme un modèle moral parfait.
+- **Attaque tentée :** Deux détails sont inexacts ou incomplets : l'interdit du travail le jour du sabbat a une exception, et Exode 21.20, qui punit la mort de l'esclave battu, est omis. (type : fait, force : moyenne)
+- **Défense tentée :** Lévitique 25 autorise à acheter des étrangers, à les posséder et à les laisser en héritage. Exode 21 punit le maître dont l’esclave meurt sous les coups, mais pas si l’esclave survit un jour ou deux, « car c’est son argent ». Une loi qui permet de posséder des personnes n’est pas une norme morale parfaite, même si elle limite certains abus.
+- **Faits contrôlés :** Lévitique 25.44-46 permet d'acheter des esclaves étrangers, de les posséder et de les léguer ; il interdit de dominer durement les frères israélites. [exact] ; Le maître est puni si l'esclave meurt sous sa main, mais pas s'il survit un jour ou deux, « car c'est son argent ». [exact]
+- **Motif de Claude :** Le Lévitique permet clairement d'acheter des étrangers, de les garder et de les léguer, et la réponse l'admet. En faire une étape provisoire, c'est accorder que cette loi n'est pas une norme morale parfaite.
+- **Motif de Codex :** Le Lévitique autorise à léguer des étrangers comme des biens alors qu’il protège les Israélites de ce traitement. Les limites imposées au maître atténuent les abus sans justifier cette permission comme norme morale parfaite.
+- **Sources ajoutées :** S-3144, S-3145
+
 ## O-122 Dieu fait lapider un homme qui ramasse du bois
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Un Dieu juste et bon comme auteur de ces peines
 - **L'objection** (Sam Harris et Richard Dawkins (années 2000) ; objection très courante en ligne) : La loi de Moïse prévoit la lapidation (mise à mort à coups de pierres) pour l'idolâtrie, l'adultère ou un fils rebelle. En Nombres 15.32-36, un homme ramasse du bois le jour du sabbat, et Dieu lui-même ordonne de le lapider. Ce n'est pas une coutume tolérée, c'est un ordre. Une telle peine, pour une faute sans victime, n'est pas digne d'un Dieu juste et bon.
@@ -380,6 +522,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Les garanties de procédure et les restrictions ultérieures ne justifient pas la peine elle-même. Le récit du bois impose encore d’expliquer en quoi la mort serait proportionnée à cette faute.
 - **Entendu dans :** [V-24 à 31:30](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=1890s), [V-24 à 36:42](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=2202s)
 - **Sources :** S-282, S-279, S-269
+
+### O-122, version 2 (lot R-08)
+
+**Verdict en vigueur :** Tient (Claude : ouvert ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque replace l'épisode après la règle sur la faute commise par mépris de Dieu. La défense répond que cela explique la gravité, pas la mise à mort.
+- **Réponse, version 2 :** « Dieu fait lapider un homme qui ramasse du bois » décrit l'acte, mais pas la faute telle que le texte la présente. Juste avant, Nombres 15 distingue les erreurs involontaires et la faute commise « la main levée », c'est-à-dire par mépris de Dieu. Le récit suit aussitôt et peut en être l'exemple. Dans cette alliance, violer le sabbat est une révolte publique contre l'autorité qui fonde le peuple. L'argument devrait donc s'en prendre à cette peine pour révolte religieuse, au lieu de laisser croire à une affaire de bois. Cette précision explique la gravité donnée à l'acte. Elle ne montre pas que la mort était une peine juste : la difficulté morale demeure.
+- **Réplique, version 2 :** Admettons que le geste ait été une révolte contre l'alliance. Il reste une faute religieuse, sans victime, et la réponse est la mort, donnée par tout le peuple. La gravité d'un symbole n'explique pas à elle seule pourquoi l'exclusion n'aurait pas suffi. L'idée d'une éducation par étapes éclaire les lois où Dieu limite une violence déjà présente. Ici, selon le récit, on ne savait pas quoi faire de l'homme, et c'est la parole de Dieu qui introduit la mise à mort. Les garanties de la tradition juive, comme l'extrême rareté des exécutions, sont admirables ; elles montrent surtout que des croyants ont eux-mêmes ressenti le besoin d'écarter cette peine. Pour lever la difficulté, il faut dire que Dieu n'a pas réellement donné cet ordre.
+- **Attaque tentée :** Pas d'erreur décisive, mais l'argument omet le contexte immédiat, qui parle de révolte volontaire contre Dieu. (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** Dans Nombres 15, Dieu lui-même ordonne de tuer un homme qui a ramassé du bois le jour du sabbat. Le texte ne décrit pas une coutume qu'il tolère, mais un ordre qu'il donne. La peine paraît sans proportion avec l'acte, qui ne blesse personne. Si l'on tient cet ordre pour réel, il est difficile de l'attribuer à un Dieu parfaitement juste et bon.
+- **Faits contrôlés :** Le récit (Nombres 15, 32-36) suit immédiatement la loi sur la faute commise « à main levée » (v. 30-31). Le texte ne dit pas expressément que l'homme a agi ainsi. [exact] ; Le récit dit que l'homme fut mis en prison, car ce qu'on devait lui faire n'avait pas été déclaré, puis que l'Éternel ordonna sa mort par lapidation. [exact]
+- **Motif de Claude :** La faute « la main levée » explique la gravité donnée au geste, sans montrer que la mort était juste. Le conflit porte sur une prémisse morale : une révolte religieuse sans victime peut-elle mériter la mort quand Dieu est le législateur ?
+- **Motif de Codex :** Même en admettant un défi délibéré à l’alliance, la réponse explique pourquoi le geste est grave sans justifier la mise à mort. Elle ne dit pas pourquoi une sanction qui épargne la vie aurait été insuffisante.
+- **Sources ajoutées :** S-3108, S-3109
 
 ## O-123 Dieu demande ou accepte des sacrifices humains (Isaac, la fille de Jephté)
 

@@ -28,14 +28,14 @@ tags: [recherche, dieu, dossier, contre]
 | O-161 | Le dilemme d'Euthyphron | Affaibli |
 | O-162 | Le bien et le mal existent très bien sans Dieu | Tient (version 2) |
 | O-163 | Une morale de carotte et de bâton | Affaibli (version 2) |
-| O-164 | Les croyants ne sont pas meilleurs que les autres | Tient |
+| O-164 | Les croyants ne sont pas meilleurs que les autres | Juges en désaccord (version 2) |
 | O-165 | Adorer un Dieu, c'est renoncer à juger par soi-même | Affaibli |
 | O-166 | La religion est la cause de la plupart des guerres | Réfuté |
 | O-167 | Croisades, Inquisition, bûchers : on a tué au nom de Dieu | Ouvert (version 2) |
 | O-168 | L'Église contre la science : l'affaire Galilée | Affaibli |
 | O-169 | L'Église enseignait la Terre plate et a tué Hypatie pour sa science | Réfuté |
-| O-170 | Les Églises ont justifié l'esclavage | Tient |
-| O-171 | Les abus sexuels et leur couverture par l'Église | Tient |
+| O-170 | Les Églises ont justifié l'esclavage | Juges en désaccord (version 2) |
+| O-171 | Les abus sexuels et leur couverture par l'Église | Tient (version 2) |
 | O-172 | Un Dieu masculin au service des hommes | Juges en désaccord (version 2) |
 | O-173 | Un Dieu d'amour ne condamnerait pas l'homosexualité | Ouvert (version 2) |
 | O-174 | « Dieu est mort » | Affaibli (version 2) |
@@ -333,7 +333,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-164 Les croyants ne sont pas meilleurs que les autres
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'idée qu'il faut croire en Dieu pour bien se conduire, pas l'existence de Dieu
 - **L'objection** (Argument courant ; données réunies par John Michael Kelly, Stephanie Kramer et Azim Shariff (2024)) : Dans 34 pays sondés, 45 % des gens (médiane) disent qu'il faut croire en Dieu pour être moral. Les mesures ne suivent pas. Une synthèse de 237 échantillons (811 663 personnes) trouve un lien de 0,06, sur une échelle qui va jusqu'à 1, entre la religion et les bonnes actions réellement observées. Traduit grossièrement : entre une personne plus religieuse et une moins religieuse prises au hasard, la première fait mieux 52 à 53 fois sur 100, selon la méthode de calcul. On peut donc être bon sans croire.
@@ -346,6 +346,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-04 à 16:04](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=964s), [V-09 à 47:57](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2877s), [V-09 à 51:43](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3103s), [V-20 à 17:51](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1071s), [V-27 à 4:09](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=249s), [V-27 à 53:30](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=3210s)
 - **Affirmations remontées à leur origine :** F-17 (La religion rend plus généreux, ou plus violent). Voir [[Corpus_Affirmations]]
 - **Sources :** S-321, S-320
+
+### O-164, version 2 (lot R-09)
+
+**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque montre que l'étude compare des degrés de religiosité, pas des croyants et des non-croyants. La défense garde la version simple : des non-croyants agissent bien, donc croire n'est pas nécessaire pour cela.
+- **Réponse, version 2 :** L'étude ne mesure pas exactement ce que le titre annonce. Elle relie un degré de religiosité à la conduite ; elle ne compare pas simplement des croyants à des non-croyants. Une personne peu pratiquante peut croire en Dieu, et les auteurs signalent de fortes différences entre les résultats. Le 0,06 ne donne donc pas directement l'écart moral entre les deux groupes, encore moins l'effet de la foi. Le titre est aussi trop absolu, car le lien trouvé est petit mais positif. En revanche, la conclusion modeste ne dépend pas de ce chiffre : s'il existe des non-croyants qui agissent bien, croire n'est pas nécessaire pour bien agir. C'est ce point simple qui résiste.
+- **Réplique, version 2 :** L'idée visée est simple : sans croire en Dieu, une personne ne pourrait pas bien se conduire. Pour l'écarter, il suffit que des non-croyants se conduisent bien, et les mesures vont dans ce sens. L'héritage religieux d'une culture est une question intéressante, mais elle est différente : même s'il a compté, il montre qu'une personne peut agir bien sans croire elle-même. Les limites des tests sont réelles, et la vie quotidienne peut cacher un écart un peu plus grand ; le lien monte quand les gens décrivent leur propre conduite, ce qui peut venir d'une mesure plus large ou d'une image flatteuse de soi. Rien de cela ne rend la foi nécessaire. Ces chiffres ne disent pas non plus que la religion rend mauvais, ni que Dieu n'existe pas.
+- **Attaque tentée :** L'étude compare des degrés de religiosité, pas directement des croyants et des non-croyants, et une corrélation ne suffit pas à établir la conclusion sur la croyance. (type : logique, force : moyenne)
+- **Défense tentée :** Beaucoup de gens pensent qu'il faut croire en Dieu pour être moral. Or, dans une grande synthèse d'études, le lien entre religion et bonnes actions observées est positif mais très faible (0,06). Les plus religieux et les moins religieux se conduisent donc de façon très proche. La foi n'est pas une condition nécessaire pour bien agir.
+- **Faits contrôlés :** La synthèse porte sur l'individu (701 effets, 811 663 participants) et trouve un lien positif de 0,13 entre religiosité et conduite prosociale, avec une forte hétérogénéité, surtout selon le type de mesure. [exact] ; Le lien est de 0,15 pour la conduite prosociale déclarée et de 0,06 pour la conduite mesurée directement ; les auteurs proposent trois interprétations possibles de cet écart. [exact]
+- **Motif de Claude :** Le lien de 0,06 mesure la religiosité et non l'écart entre croyants et non-croyants, donc le titre est trop fort. Mais la cible est la nécessité de croire, et l'existence de non-croyants qui agissent bien suffit à l'écarter.
+- **Motif de Codex :** Un faible lien entre degré de religiosité et bonnes actions renseigne peu sur le cas précis des personnes sans croyance en Dieu. Un seul exemple de bonne conduite chez elles suffirait, mais le chiffre global ne le fournit pas.
+- **Sources ajoutées :** S-3125, S-3126
 
 ## O-165 Adorer un Dieu, c'est renoncer à juger par soi-même
 
@@ -437,7 +451,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-170 Les Églises ont justifié l'esclavage
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Les Églises comme guides moraux clairs et sûrs, pas l'existence de Dieu
 - **L'objection** (Critique ancienne, reprise par des abolitionnistes croyants et par des athées modernes) : Posséder un être humain est un mal évident. Si Dieu guidait ses Églises, elles l'auraient dit nettement dès le début. Or, pendant des siècles, des chrétiens ont eu des esclaves et l'ont justifié. La grande Convention baptiste du Sud, aux États-Unis, reconnaît que l'esclavage a joué un rôle dans sa fondation en 1845, et le Vatican a demandé pardon en 2023 pour l'usage fait de bulles papales du XVe siècle contre des peuples autochtones.
@@ -450,9 +464,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Textes traduits depuis un témoin ancien :** L-006 (Exode 20,2-6 et 20,13-17) ; L-008 (Lévitique 25,44-46). Voir [[Traductions_Passages]]
 - **Sources :** S-328, S-329
 
+### O-170, version 2 (lot R-11)
+
+**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque montre que la déclaration du Vatican de 2023 porte sur les terres des peuples autochtones, pas sur l'esclavage. La défense garde les baptistes du Sud et la lettre papale de 1839.
+- **Réponse, version 2 :** Un des deux exemples ne prouve pas ce qu'on lui fait dire. La déclaration du Vatican de 2023 traite de la « doctrine de la découverte », c'est-à-dire du droit que des colons s'attribuaient sur les terres des peuples autochtones. Elle reconnaît que des bulles n'ont pas assez respecté l'égale dignité de ces peuples, et demande pardon. Ce n'est pas un aveu d'avoir justifié l'esclavage ; le texte rappelle même que des papes l'ont condamné. Pour ce point, il faudrait citer directement les bulles du XVe siècle et ce qu'elles autorisaient. L'exemple des baptistes du Sud suffit à montrer qu'une Église a failli. Il ne suffit pas, seul, à juger toutes « les Églises » du titre.
+- **Réplique, version 2 :** Le rôle de chrétiens dans l’abolition est réel et il faut le dire. Mais l’objection ne prétend pas que tous ont défendu l’esclavage. Elle demande si les Églises ont donné une direction claire. Or les défenseurs de l’esclavage n’étaient pas seulement des croyants qui désobéissaient : ils avaient des arguments religieux et des institutions avec eux. Les baptistes du Sud ont eux-mêmes reconnu que beaucoup de leurs prédécesseurs avaient défendu le droit de posséder des esclaves. En 1839 encore, le pape condamnait la traite en rappelant que les apôtres avaient exhorté les esclaves à obéir. Si l’enseignement était évident, il a manqué de clarté là où des millions de vies en dépendaient. La foi a pu inspirer le combat ; elle n’a pas suffi à le trancher.
+- **Attaque tentée :** La preuve vaticane est décalée : la déclaration de 2023 porte sur la « doctrine de la découverte » et les terres des peuples autochtones, pas sur une justification de l'esclavage. (type : source, force : moyenne)
+- **Défense tentée :** Pendant des siècles, des Églises et des croyants ont justifié la possession d’êtres humains, pendant que d’autres croyants la combattaient avec la même Bible. Sur un mal aussi grave, un guide moral clair et sûr n’aurait pas laissé durer un tel désaccord. Sur l’esclavage, les Églises n’ont donc pas été ce guide.
+- **Faits contrôlés :** La déclaration de 2023 juge qu'il faut reconnaître « ces erreurs », reconnaître les effets terribles des politiques d'assimilation et la souffrance des peuples autochtones, et demander pardon. « Ces erreurs » renvoie à ce qui précède : des bulles qui ne reflétaient pas assez l'égale dignité de ces peuples, et des actes immoraux parfois commis sans opposition des autorités de l'Église. [imprécis] ; La Convention baptiste du Sud reconnaît que beaucoup de ses anciens ont défendu le droit de posséder des esclaves, et ont participé à l'esclavage américain, l'ont soutenu ou l'ont accepté. [exact]
+- **Motif de Claude :** Des institutions chrétiennes ont défendu l'esclavage avec des arguments religieux, comme l'ont reconnu les baptistes du Sud ; la direction donnée n'était donc ni claire ni sûre. L'exemple du Vatican est mal employé, mais la conclusion n'en dépend pas.
+- **Motif de Codex :** L’aveu des baptistes du Sud établit une défaillance institutionnelle précise. La déclaration sur les terres autochtones ne suffit pas à étendre ce constat sur l’esclavage à l’ensemble des Églises.
+- **Sources ajoutées :** S-3139, S-3140
+
 ## O-171 Les abus sexuels et leur couverture par l'Église
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'Église catholique en France comme institution moralement fiable dans la protection des mineurs, pas l'existence de Dieu
 - **L'objection** (Associations de victimes ; commission indépendante présidée par Jean-Marc Sauvé (CIASE, 2021)) : L'Église catholique se présente comme un guide moral. Or, en France, de 1950 à 2020, environ 216 000 personnes, adultes aujourd'hui, ont été agressées pendant leur minorité par des prêtres ou des religieux (entre 165 000 et 270 000), et 330 000 en comptant les laïcs liés à l'Église. La commission conclut que l'institution a longtemps voulu d'abord se protéger, avec une indifférence « complète et même cruelle » envers les victimes. Sur ce point, elle n'a pas été digne de la confiance qu'elle réclamait.
@@ -463,6 +491,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Le constat que l’institution a longtemps fait passer sa protection avant celle des enfants suffit à justifier le reproche. L’incertitude sur le nombre de victimes et les mesures prises ensuite ne changent pas ces choix passés.
 - **Ancien avis d'un second Claude, remplacé par Codex :** tient. Contre la cible précise, la fiabilité de l'institution pour protéger les mineurs, les conclusions de la commission sont solides. La discussion porte sur la marge du chiffre, pas sur le caractère systémique ni sur la couverture des faits.
 - **Sources :** S-327
+
+### O-171, version 2 (lot R-10)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur trouvée. L'attaque demande d'écrire que le nombre de victimes est une estimation. La défense répond que le reproche porte sur la réaction de l'institution, pas sur le chiffre.
+- **Réponse, version 2 :** La seule prudence à demander porte sur la forme. L'argument écrit qu'environ 216 000 personnes « ont été agressées », comme un nombre compté. C'est une estimation, tirée d'une enquête auprès de 28 010 personnes choisies par quotas. Il vaudrait mieux écrire « selon une estimation ». La commission reconnaît aussi des décisions importantes depuis 2000, même si elle les juge souvent tardives et inégalement appliquées : le reproche vise donc surtout une longue période, sans dire que rien n'a changé. Ces précisions ne renversent pas la conclusion. Le constat que l'institution a longtemps cherché d'abord à se protéger ne dépend pas du nombre exact de victimes.
+- **Réplique, version 2 :** Le nombre exact peut être discuté : la commission donne elle-même une fourchette, de 165 000 à 270 000. Mais le reproche principal ne dépend pas de ce chiffre. Il porte sur la réaction de l’institution, qui s’est longtemps protégée avant de protéger les victimes. Dire que la famille est un lieu plus dangereux est exact, mais une autre comparaison compte : parmi les lieux fréquentés hors de la famille et des amis, l’Église est celui où l’enquête trouve la proportion la plus élevée, devant les colonies de vacances et l’école publique. Les mesures prises depuis 2000 sont réelles ; la commission les juge souvent tardives. Enfin, une institution qui enseigne la morale peut être jugée sur la façon dont elle a traité des enfants.
+- **Attaque tentée :** Aucune erreur trouvée : les chiffres et la citation principale correspondent au résumé du rapport, et la conclusion est limitée. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Une enquête commandée par l’Église elle-même estime à environ 216 000 les mineurs agressés par des clercs ou des religieux en France depuis 1950. Elle conclut surtout que l’institution a très longtemps cherché d’abord à se protéger. Dans la protection des enfants, l’Église catholique en France n’a donc pas été moralement fiable.
+- **Faits contrôlés :** La commission conclut que l'Église catholique a très longtemps voulu d'abord se protéger comme institution, avec une indifférence complète et même cruelle envers les victimes. Elle reconnaît des décisions importantes depuis 2000 et surtout 2016, jugées tardives, inégalement appliquées et globalement insuffisantes. [exact] ; En France métropolitaine, 1,16 % des personnes de plus de 18 ans ont été agressées, mineures, par une personne liée à l'Église (0,82 % par un clerc, un religieux ou une religieuse), contre 0,36 % dans les colonies et camps de vacances et 0,34 % à l'école publique. Hors famille et amis, l'Église est le milieu où cette prévalence est la plus élevée. [imprécis]
+- **Motif de Claude :** Le manquement de l'institution repose sur le constat qu'elle s'est longtemps protégée avant les victimes, et non sur le nombre exact. La réponse demande une précision de forme et confirme la conclusion.
+- **Motif de Codex :** La commission décrit une institution qui a longtemps privilégié sa propre protection au détriment des mineurs. Ni l’incertitude sur le nombre de victimes ni les réformes ultérieures n’effacent ce constat pour la période en cause.
+- **Sources ajoutées :** S-327
 
 ## O-172 Un Dieu masculin au service des hommes
 

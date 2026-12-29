@@ -46,22 +46,22 @@ tags: [methode, dieu, dossier, revisions]
 
 ## 2. Résultats
 
-Travail de la nuit du 2026-12-29 : 7 lots, toutes les entrées ouvertes ou en désaccord au début du travail, et 3 des entrées qui tiennent.
+Travail du 2026-12-29, en deux fois. La nuit : lots R-01 à R-07, toutes les entrées ouvertes ou en désaccord, et 3 de celles qui tenaient. Le soir : lots R-08 à R-11, les 51 dernières entrées jamais tentées. **Tout ce qui n'était pas déjà réfuté ou affaibli a donc été attaqué une fois.**
 
 <!-- revisions : écrit par revisions.mjs, ne pas modifier -->
 
-**77 tentatives : 38 verdicts changent, 39 résistent.** 0 argument nouvellement réfuté par les deux juges.
+**128 tentatives : 56 verdicts changent, 72 résistent.** 0 argument nouvellement réfuté par les deux juges.
 
 | | Réfuté | Affaibli | Ouvert | Tient | Désaccord |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | Contre Dieu, version 1 | 10 | 73 | 50 | 51 | 6 |
-| Contre Dieu, en vigueur | 10 | 94 | 28 | 55 | 3 |
+| Contre Dieu, en vigueur | 10 | 99 | 31 | 38 | 12 |
 | Pour Dieu, version 1 | 10 | 34 | 19 | 2 | 0 |
-| Pour Dieu, en vigueur | 10 | 45 | 8 | 2 | 0 |
+| Pour Dieu, en vigueur | 10 | 46 | 7 | 2 | 0 |
 
-Faits contrôlés à la source : 218, dont 164 exacts, 54 imprécis (réécrits plus justement ou laissés de côté), 0 faux, 0 non vérifiables.
+Faits contrôlés à la source : 329, dont 258 exacts, 71 imprécis (réécrits plus justement ou laissés de côté), 0 faux, 0 non vérifiables.
 
-Témoins : Claude redonne son propre verdict dans 91 % des cas (70 témoins), Codex dans 91 %. Au-dessus du seuil de 80 % fixé d’avance.
+Témoins : Claude redonne son propre verdict dans 90 % des cas (110 témoins), Codex dans 88 %. Au-dessus du seuil de 80 % fixé d’avance.
 
 ### Ce qui a changé
 
@@ -105,6 +105,24 @@ Témoins : Claude redonne son propre verdict dans 91 % des cas (70 témoins), Co
 | P-018 | Des millions de personnes ont fait l'expérience de Dieu | Ouvert | Affaibli | L'attaque montre que la règle change en route : pour douter d'un témoin, un bon indice suffit. La défense réduit la conclusion : le monde visible n'est peut-être pas tout. |
 | P-022 | Un faisceau d'indices qui rend Dieu probable | Ouvert | Affaibli | L'attaque refait le calcul : sept indices qui doublent les chances mènent à 56 % ou à 11 % selon le départ, et le mal est oublié. La défense garde la pesée d'ensemble, sans le résultat. |
 | O-167 | Croisades, Inquisition, bûchers : on a tué au nom de Dieu | Tient | Ouvert | Tentative sans succès : l'argument sort renforcé par la bulle de 1520, où Léon X rejette l'idée que brûler les hérétiques soit contraire à l'Esprit. |
+| P-065 | Sans justice finale, la morale nous demanderait l’impossible | Ouvert | Affaibli | L'attaque sépare « viser une justice complète » et « être sûr qu'elle arrivera ». La défense garde le problème : pour une victime morte sans avoir été entendue, il n'y a plus rien à viser. |
+| O-022 | Punir les descendants pour la faute d'Adam est injuste | Tient | Désaccord | L'attaque montre que Calvin nie punir un innocent pour la faute d'un autre. La défense répond que la corruption héritée reste, elle aussi, un état que personne n'a choisi. |
+| O-088 | La vie est née de la chimie, sans intervention | Tient | Désaccord | L'attaque montre que le titre dépasse la preuve : une voie chimique plausible n'est pas une voie établie. La défense l'accorde et garde ceci : personne n'a montré qu'une intervention était nécessaire. |
+| O-137 | Morts revenus et ténèbres : des prodiges que personne d’autre ne signale | Tient | Affaibli | L'attaque corrige le titre : Marc et Luc rapportent aussi les ténèbres. La défense garde les morts revenus, que seul Matthieu raconte. |
+| O-085 | Des organes mal conçus contredisent un concepteur direct | Tient | Désaccord | Aucune erreur décisive trouvée. L'attaque demande de mesurer ce que coûte le détour du nerf. La défense répond que le même détour chez tous s'explique par la parenté, pas par le meilleur plan. |
+| O-009 | La souffrance animale existait bien avant l'humain | Tient | Affaibli | L'attaque trouve une réponse oubliée, celle de Dembski : Dieu aurait appliqué d'avance les effets d'une faute qu'il connaissait. La défense répond que rien ne l'indique et que des animaux auraient payé pour rien. |
+| O-097 | La génétique exclut un couple unique et récent | Tient | Désaccord | L'attaque montre que le calcul des 190 000 lettres suppose un couple sans diversité de départ. La défense déplace la preuve : le seul modèle publié s'accorde avec un couple d'environ 500 000 ans, pas de quelques milliers. |
+| O-164 | Les croyants ne sont pas meilleurs que les autres | Tient | Désaccord | L'attaque montre que l'étude compare des degrés de religiosité, pas des croyants et des non-croyants. La défense garde la version simple : des non-croyants agissent bien, donc croire n'est pas nécessaire pour cela. |
+| O-026 | Des gens sincères ne croient pas, sans faute de leur part | Tient | Ouvert | L'attaque vise la prémisse qui porte tout : on pourrait commencer une relation avec quelqu'un dont on espère seulement l'existence. La défense répond qu'un amour compatible avec n'importe quel silence ne veut plus rien dire. |
+| O-094 | Les essais cliniques montrent que la prière ne guérit pas | Tient | Affaibli | L'attaque montre que les essais comparent une prière ajoutée à une situation où d'autres prient peut-être déjà. La défense garde le constat : aucun effet mesurable n'a été montré. |
+| O-067 | Si tout a une raison qui l’impose, Dieu n’a pas pu créer librement | Tient | Ouvert | L'attaque montre qu'il manque une étape : dire ce que veut dire « libre ». La défense répond que garder le mot sans le pouvoir de faire autrement change ce que l'on voulait défendre. |
+| O-110 | Personne n'a vécu 900 ans | Tient | Désaccord | L'attaque corrige deux appuis : la survie de Mathusalem au déluge dépend des manuscrits, et des âges arrondis donneraient aussi des chiffres non dus au hasard. La défense garde le fond : personne n'a vécu 969 ans. |
+| O-090 | La conscience dépend du cerveau, donc l'âme ne survit pas | Tient | Désaccord | L'attaque montre que le titre dépasse la preuve : les lésions ne concernent que des vivants, et Thomas d'Aquin admettait déjà cette dépendance. La défense garde un indice, pas une démonstration. |
+| O-007 | La douleur et le plaisir suivent la biologie, pas la morale | Tient | Ouvert | L'attaque demande pourquoi un Dieu bon devrait rendre visible le lien entre douleur et mérite. La défense répond que, si l'on ne peut rien prévoir de lui, la beauté du monde ne compte pas non plus. |
+| O-047 | Pourquoi Dieu ne guérit-il jamais les amputés ? | Tient | Désaccord | L'attaque montre que « rien n'expliquerait » et « les seuls cas » vont trop loin. La défense garde le constat : les guérisons rapportées ressemblent à celles qui sont possibles sans miracle. |
+| O-170 | Les Églises ont justifié l'esclavage | Tient | Désaccord | L'attaque montre que la déclaration du Vatican de 2023 porte sur les terres des peuples autochtones, pas sur l'esclavage. La défense garde les baptistes du Sud et la lettre papale de 1839. |
+| O-189 | Le criminel repenti est sauvé, l’incroyant généreux est perdu | Tient | Affaibli | L'attaque montre que le criminel de l'argument se repent, et que la foi visée est une confiance, pas une opinion. La défense garde la question : pourquoi refuser le remède à qui, de bonne foi, n'y a pas cru ? |
+| O-053 | Un Dieu au-dessus de la logique ne veut plus rien dire | Tient | Affaibli | L'attaque montre un glissement : pouvoir rendre vraie une contradiction n'est pas dire qu'une contradiction est vraie. La défense garde le reproche contre ceux qui passent de « incompréhensible » à « bon » selon les besoins. |
 
 ### Ce qui a résisté
 
@@ -149,6 +167,39 @@ Témoins : Claude redonne son propre verdict dans 91 % des cas (70 témoins), Co
 | O-155 | Dieu est une hypothèse inutile : le rasoir d'Ockham | Ouvert | Ouvert | L'attaque dit que « la nature suffit » est affirmé, pas montré. La défense limite le rasoir à la charge de la preuve. |
 | O-160 | Le pari de Pascal marche pour n'importe quel dieu | Tient | Tient | Tentative sans succès contre le pari pris seul. La défense ajoute un défaut interne : à gain infini, tirer à pile ou face vaut autant que parier. |
 | O-080 | La science n'a pas prouvé que l'univers a commencé | Tient | Tient | Tentative sans succès contre le mot « prouvé ». Vilenkin, cité en entier, dit « probablement », et la question reste ouverte en 2022. |
+| O-048 | On compte les prières exaucées et on oublie les autres | Tient | Tient | Aucune erreur décisive trouvée. L'attaque rappelle qu'un cas très improbable, annoncé d'avance, demanderait un examen à part. La défense l'accepte et demande comment le cas a été choisi. |
+| O-131 | Les Évangiles sont anonymes et tardifs | Tient | Tient | L'attaque montre que le silence du récit ne prouve pas un livre sans nom, et que l'ajout des noms « pour l'autorité » est une hypothèse. La défense garde la version modeste : ni Marc ni Luc ne sont présentés comme témoins. |
+| O-017 | « Dieu n'envoie que ce qu'on peut porter » : la répartition des malheurs dit le contraire | Tient | Tient | Aucune erreur décisive trouvée. L'attaque note que les chiffres mesurent la mort, pas les épreuves, et que Paul parle de la tentation. La défense garde le cas de l'enfant qui meurt à deux ans. |
+| O-119 | Les livres des Rois et des Chroniques se contredisent | Tient | Tient | Aucune erreur décisive trouvée. L'attaque range les écarts d'âge parmi les fautes de copie. La défense répond que c'est justement une erreur dans le texte reçu. |
+| O-013 | Certains maux détruisent le sens d'une vie entière | Tient | Tient | Aucune erreur décisive trouvée. L'attaque rappelle que Marilyn Adams parle d'un doute qui peut être levé. La défense répond que les raisons générales, seules, ne le lèvent pas. |
+| O-103 | Jéricho et Aï n'étaient plus des villes quand Josué les aurait prises | Tient | Tient | L'attaque corrige un fait : Josué 12 compte 31 rois vaincus, pas 31 villes prises. L'argument a été corrigé. La défense garde Jéricho et Aï. |
+| O-095 | Le dessein intelligent n'est pas une science | Tient | Tient | L'attaque sépare « réfuté » et « pas scientifique », et écarte le procès de Dover comme preuve. La défense garde deux points : l'impossibilité affirmée par Behe n'est pas montrée, et il manque une prédiction positive. |
+| O-106 | Aucun déluge n'a recouvert la Terre, aucune arche n'a sauvé les animaux | Tient | Tient | Aucune erreur trouvée contre un déluge mondial récent. L'attaque retire l'exemple de l'Everest. La défense garde les sols, les traces et les anneaux des arbres. |
+| O-122 | Dieu fait lapider un homme qui ramasse du bois | Tient | Tient | L'attaque replace l'épisode après la règle sur la faute commise par mépris de Dieu. La défense répond que cela explique la gravité, pas la mise à mort. |
+| O-134 | Les deux généalogies de Jésus ne concordent pas | Tient | Tient | Aucune erreur décisive trouvée. L'attaque rappelle qu'une liste peut sauter des noms ou suivre un droit de succession. La défense répond que la liste n'est alors plus complète. |
+| O-112 | Moïse n'a pas écrit les cinq premiers livres | Tient | Tient | L'attaque rappelle que le Talmud attribue déjà à Josué, selon un avis, les huit derniers versets. La défense répond que l'on accorde alors l'essentiel : tout n'est pas de Moïse. |
+| P-064 | Dieu est au-delà de toute description : les objections viseraient une image, pas lui | Tient | Tient | L'attaque montre que l'argument écarte seulement un Dieu avec un corps ou des humeurs, pas toutes les objections. La défense l'accorde et laisse entière la question du mal. |
+| O-148 | Le martyre des apôtres est mal attesté | Tient | Tient | Aucune erreur décisive trouvée. L'attaque ajoute les cas de Thomas et d'André, et rappelle que l'argument sérieux porte sur des hommes prêts à souffrir. La défense répond que ce n'est plus « presque tous sont morts martyrs ». |
+| O-020 | Dire que le mal n'est qu'une absence de bien ne disculpe pas Dieu | Tient | Tient | L'attaque rappelle qu'une privation est le manque d'un bien dû, pas une simple absence. La défense répond que c'est justement de ce manque qu'il faut rendre compte. |
+| O-120 | Dieu ordonne des massacres, même de nourrissons | Tient | Tient | Aucune erreur décisive trouvée. L'attaque note que la prémisse morale est posée, et que Nombres 31 rapporte les mots de Moïse. La défense répond qu'avoir le droit de reprendre une vie n'explique pas l'ordre donné à des soldats. |
+| O-135 | Le recensement de Quirinius est mal daté | Tient | Tient | Aucune erreur décisive trouvée. L'attaque apporte le cas des Clites, recensés « à la manière romaine » chez un roi allié. La défense répond que rien ne place Quirinius en Syrie du vivant d'Hérode. |
+| O-019 | Un paradis futur ne justifie pas la torture d'un enfant | Tient | Tient | Aucune erreur décisive trouvée. L'attaque rappelle que le refus d'Ivan est un cri, pas une démonstration. La défense garde la différence entre réparer et avoir eu raison de permettre. |
+| O-037 | Des expériences et des conversions dans tous les sens | Tient | Tient | Aucune erreur décisive trouvée. L'attaque note que personne n'a mesuré si la certitude est « la même » partout. La défense répond que, pour choisir entre ces certitudes, il faut une autre preuve. |
+| P-059 | Deux niveaux de réalité : l’absolu, et le Dieu que l’on prie | Tient | Tient | L'attaque montre que l'image du pot et de l'argile ne convient pas à Shankara, pour qui l'absolu ne se transforme pas. La défense garde le point visé : distinguer deux niveaux n'est pas se contredire. |
+| O-077 | Le Dieu bouche-trou recule à chaque découverte | Tient | Tient | Aucune erreur décisive trouvée. L'attaque note qu'une liste de succès ne donne pas un taux de succès. La défense répond que l'ignorance ne serait pas une preuve, même si elle durait toujours. |
+| O-138 | La fin de Marc et la femme adultère ont été ajoutées | Tient | Tient | Aucune erreur trouvée. L'attaque sépare la question de l'auteur et celle de l'autorité religieuse. La défense répond que la transmission sans ajout, elle, est bien écartée. |
+| O-046 | « Tout ce que vous demanderez, je le ferai » : les prières restent sans effet | Tient | Tient | L'attaque montre que les deux versets portent une condition : croire sans douter, demander en son nom. La défense prend le cas de Paul, qui croit, prie trois fois et ne reçoit pas ce qu'il demande. |
+| O-114 | Le livre de Daniel a été écrit après les événements qu'il « prédit » | Tient | Tient | Aucune erreur décisive trouvée. L'attaque limite la preuve aux visions, ou à la forme finale du livre. La défense répond que les prédictions sont justement dans les visions. |
+| O-096 | Genèse 1 contredit la cosmologie | Tient | Tient | Aucune erreur décisive trouvée. L'attaque rappelle qu'un texte ne se trompe que sur ce qu'il affirme. La défense répond que l'objection vise seulement ceux qui y lisent un rapport exact. |
+| O-171 | Les abus sexuels et leur couverture par l'Église | Tient | Tient | Aucune erreur trouvée. L'attaque demande d'écrire que le nombre de victimes est une estimation. La défense répond que le reproche porte sur la réaction de l'institution, pas sur le chiffre. |
+| O-184 | Prouver Dieu par un livre qui tire son autorité de Dieu, c’est tourner en rond | Tient | Tient | Aucune erreur trouvée. L'attaque rappelle que beaucoup de croyants donnent d'abord des raisons de croire le livre. La défense répond que ce n'est alors plus le raisonnement critiqué. |
+| O-004 | Des milliards de bébés morts : l'épreuve terrestre n'est donc pas nécessaire | Tient | Tient | L'attaque limite la conclusion : l'épreuve n'est pas nécessaire à chacun, et l'on pourrait choisir après la mort. La défense répond que l'on accorde alors qu'on peut mûrir sans cette épreuve. |
+| O-101 | 600 000 hommes ont quitté l'Égypte : un chiffre impossible | Tient | Tient | Aucune erreur décisive trouvée. L'attaque demande des phrases plus prudentes sur les traces et sur les fils aînés. La défense montre, par le compte de l'argent, que le texte veut bien dire 603 550 hommes. |
+| O-121 | La loi de Moïse autorise l'esclavage | Tient | Tient | L'attaque corrige deux détails : la loi punit le maître si l'esclave meurt sous les coups, et le sabbat a une exception pour le culte. L'argument a été corrigé. La défense garde l'achat et l'héritage des étrangers. |
+| O-028 | Que deviennent ceux qui n’ont jamais entendu parler de Jésus ? | Tient | Tient | L'attaque montre que Thomas d'Aquin n'exigeait pas une foi explicite avant la venue de Jésus : le chiffre de 55 milliards vise à côté. La défense garde les peuples nés plus tard et jamais atteints. |
+| O-182 | Un être divin peut se croire créateur et se tromper | Tient | Tient | L'attaque montre que le récit gnostique n'est pas parallèle : son chef crée réellement, il se trompe en se croyant seul. La défense garde le récit bouddhique, et la question du témoin que personne ne peut contrôler. |
+| O-115 | La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée | Tient | Tient | Aucune erreur décisive trouvée. L'attaque rappelle que des menaces bibliques peuvent être levées, comme à Ninive. La défense répond qu'aucun repentir de Tyr n'est signalé. |
+| O-130 | Matthieu détourne les prophéties de leur sens | Tient | Tient | L'attaque montre que le titre accuse Matthieu plus que la preuve ne le permet. La défense l'accorde et garde ceci : ces versets ne sont pas des prédictions contrôlables. |
 
 <!-- fin des revisions -->
 
@@ -159,6 +210,9 @@ Témoins : Claude redonne son propre verdict dans 91 % des cas (70 témoins), Co
 - Ce qui résiste le mieux chez les croyants : la contingence (P-010), la conscience (P-013), l'ajustement fin (P-027). Chez les critiques : la souffrance des enfants (O-012), Auschwitz (O-014), les souffrances sans raison visible (O-006).
 - Le second avis d'un autre fournisseur compte : sur les 75 entrées rejugées, Codex est d'accord avec Claude dans 84 % des cas, contre 96 % entre deux Claude. Trois verdicts ont changé (O-167, O-174, P-040).
 
+- **Les 51 dernières, le soir :** aucune erreur décisive trouvée, 33 verdicts résistent et 18 changent. Neuf passent en désaccord, le plus souvent parce qu'un juge corrige un titre trop fort et que l'autre juge seulement la cible. Neuf autres descendent à « affaibli » ou « ouvert ».
+- **Ce qui résiste le mieux après attaque :** les contradictions de chiffres et de dates dans la Bible lue à la lettre (O-119, O-134, O-135, O-101), le Déluge mondial (O-106), et deux objections morales (O-013, O-019).
+
 ### Erreurs vues après le jugement
 
 Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 3.
@@ -168,7 +222,15 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 - **O-172.** Le Coran n'appelle pas Dieu « Père » : l'argument ne vaut pas pour toutes les religions monothéistes.
 - **O-109.** Le texte ne prouve pas que plusieurs langues existaient avant 3500 av. J.-C. ; c'est ce qui manque pour l'accord des juges.
 
+- **O-137.** Le titre dit que personne d'autre ne signale ces prodiges : Marc et Luc rapportent aussi les ténèbres. Seuls les morts revenus sont propres à Matthieu.
+- **O-028.** Les 55 milliards de personnes nées avant l'an 1 ne concernent pas la version de Thomas d'Aquin, qui admet pour elles une foi implicite.
+- **O-170.** La déclaration du Vatican de 2023 porte sur la « doctrine de la découverte », pas sur l'esclavage. Ce n'est pas un aveu de l'avoir justifié.
+- **O-182.** Dans le récit gnostique, le chef ignorant crée vraiment son monde. Il se trompe en se croyant le seul Dieu.
+- **O-094.** L'essai comptait trois groupes ; 52 % et 51 % valent pour les deux groupes qui ignoraient si l'on priait pour eux.
+
 ### Écarts aux règles
+
+- **Deux arguments corrigés avant le jugement du soir** (O-103, O-121), sur un fait contrôlé, comme la règle le permet.
 
 - **Lot R-01 formé avant la fin des jugements en attente**, pour ne pas laisser les agents sans travail : les cinq désaccords, puis six entrées ouvertes déjà jugées par Codex. L'ordre prévu passait par les nouvelles entrées d'abord.
 - **Le spécialiste des langues n'a pas été un agent à part** : le vérificateur a contrôlé les mots anciens.

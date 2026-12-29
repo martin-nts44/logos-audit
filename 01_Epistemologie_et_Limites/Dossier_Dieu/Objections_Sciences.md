@@ -16,7 +16,7 @@ tags: [recherche, dieu, dossier, contre]
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
 | O-076 | La science se passe très bien de l'hypothèse Dieu | Affaibli |
-| O-077 | Le Dieu bouche-trou recule à chaque découverte | Tient |
+| O-077 | Le Dieu bouche-trou recule à chaque découverte | Tient (version 2) |
 | O-078 | La physique fait naître l'univers de rien, sans créateur | Affaibli |
 | O-079 | Un univers sans premier instant ne laisse aucune place à un créateur | Affaibli |
 | O-080 | La science n'a pas prouvé que l'univers a commencé | Tient (version 2) |
@@ -24,19 +24,19 @@ tags: [recherche, dieu, dossier, contre]
 | O-082 | Le multivers explique le réglage fin sans régleur | Affaibli (version 2) |
 | O-083 | Un univers immense et presque partout mortel n'est pas fait pour nous | Ouvert (version 2) |
 | O-084 | L'évolution explique le vivant sans concepteur | Affaibli |
-| O-085 | Des organes mal conçus contredisent un concepteur direct | Tient |
+| O-085 | Des organes mal conçus contredisent un concepteur direct | Juges en désaccord (version 2) |
 | O-086 | Des milliards d'années et des extinctions massives : un étrange chemin vers nous | Affaibli |
 | O-087 | Les mutations sont dues au hasard, donc personne ne nous a voulus | Affaibli |
-| O-088 | La vie est née de la chimie, sans intervention | Tient |
+| O-088 | La vie est née de la chimie, sans intervention | Juges en désaccord (version 2) |
 | O-089 | Le monde physique est fermé et l'énergie se conserve : Dieu ne peut pas agir | Affaibli |
-| O-090 | La conscience dépend du cerveau, donc l'âme ne survit pas | Tient |
+| O-090 | La conscience dépend du cerveau, donc l'âme ne survit pas | Juges en désaccord (version 2) |
 | O-091 | Le cerveau décide avant nous : ni libre arbitre, ni péché | Affaibli |
 | O-092 | La physique quantique montre des événements sans cause | Affaibli (version 2) |
 | O-093 | Les lois de la nature rendent les miracles impossibles | Affaibli |
-| O-094 | Les essais cliniques montrent que la prière ne guérit pas | Tient |
-| O-095 | Le dessein intelligent n'est pas une science | Tient |
-| O-096 | Genèse 1 contredit la cosmologie | Tient |
-| O-097 | La génétique exclut un couple unique et récent | Tient |
+| O-094 | Les essais cliniques montrent que la prière ne guérit pas | Affaibli (version 2) |
+| O-095 | Le dessein intelligent n'est pas une science | Tient (version 2) |
+| O-096 | Genèse 1 contredit la cosmologie | Tient (version 2) |
+| O-097 | La génétique exclut un couple unique et récent | Juges en désaccord (version 2) |
 | O-098 | L'intelligence artificielle montre que l'esprit n'a pas besoin d'âme | Affaibli |
 | O-099 | Le rasoir d'Ockham : un univers sans Dieu est plus simple | Ouvert (version 2) |
 | O-100 | La mort de l'univers contredit l'idée d'un but | Affaibli |
@@ -57,7 +57,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-077 Le Dieu bouche-trou recule à chaque découverte
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Dieu invoqué pour expliquer un phénomène naturel que la science n'explique pas encore
 - **L'objection** (Argument courant depuis le XIXe siècle ; aussi défendu par des croyants comme Henry Drummond, 1894) : On a longtemps vu l'action directe de Dieu dans la foudre, les maladies, la marche des planètes ou la forme des espèces. À chaque fois, on a trouvé des causes naturelles, et le mouvement est toujours allé dans le même sens. Il est donc imprudent de dire : « la science n'explique pas ceci, donc c'est Dieu ». L'ignorance d'aujourd'hui n'est pas une preuve.
@@ -69,6 +69,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** tient. La cible est étroite : Dieu utilisé pour combler une ignorance actuelle. Contre cela l'argument est solide, et des croyants comme Drummond le reprennent ; la réponse défend un autre Dieu que celui visé.
 - **Entendu dans :** [V-08 à 6:20](https://www.youtube.com/watch?v=pbNWOS67Go8&t=380s), [V-09 à 11:35](https://www.youtube.com/watch?v=TSyYf_Kokos&t=695s), [V-09 à 15:44](https://www.youtube.com/watch?v=TSyYf_Kokos&t=944s), [V-09 à 25:02](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1502s), [V-20 à 5:45](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=345s), [V-20 à 9:52](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=592s), [V-20 à 15:29](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=929s), [V-20 à 23:51](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1431s)
 - **Sources :** S-238, S-236, S-014
+
+### O-077, version 2 (lot R-10)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque note qu'une liste de succès ne donne pas un taux de succès. La défense répond que l'ignorance ne serait pas une preuve, même si elle durait toujours.
+- **Réponse, version 2 :** L'argument raconte une série sans exception : « à chaque fois » et « toujours ». Mais il ne cite que des énigmes déjà résolues. Une liste faite uniquement de succès ne peut pas montrer un taux de succès : il faudrait aussi compter les questions restées ouvertes. L'histoire invoquée appuie donc moins qu'elle ne le semble l'idée que tous les trous se fermeront. Il faut aussi distinguer deux façons de raisonner. Dire « on ne sait pas, donc c'est Dieu » est mauvais. Dire « ce fait précis s'explique mieux par Dieu que par ses rivaux » est une comparaison, à juger sur ses raisons. La conclusion prudente reste juste, mais elle n'atteint que la première façon.
+- **Réplique, version 2 :** L’argument n’a pas besoin de promettre que la science expliquera tout. Même si un phénomène restait mystérieux pour toujours, « nous ne savons pas » ne deviendrait pas « c’est Dieu ». Il faudrait une raison positive de penser à lui plutôt qu’à une autre cause. C’est ce que doit fournir celui qui parle de l’existence des lois ou de la conscience : s’il donne cette raison, il ne s’appuie plus sur un trou, et l’objection ne le vise plus. S’il ne la donne pas, il en est toujours au même raisonnement. Le reproche n’est d’ailleurs pas réservé aux athées : l’évangéliste Henry Drummond le faisait en 1894 au nom de sa foi, car un Dieu logé dans nos ignorances rétrécit à chaque découverte.
+- **Attaque tentée :** Pas d'erreur décisive : la conclusion (l'ignorance n'est pas une preuve) tient même si l'historique est exagéré. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** « La science n’explique pas ce phénomène, donc Dieu l’a produit » est un mauvais raisonnement. Ne pas connaître la cause ne dit pas laquelle est la bonne. L’histoire le confirme : pour la foudre, les maladies ou les espèces, des causes naturelles ont remplacé l’action directe de Dieu. Un trou dans nos connaissances n’est donc pas une preuve de Dieu.
+- **Faits contrôlés :** Drummond, auteur croyant, critique les esprits pieux qui cherchent dans la science des trous à remplir avec Dieu : « Comme si Dieu vivait dans des trous ? » [exact]
+- **Motif de Claude :** Passer de « la science n'explique pas ceci » à « c'est Dieu » reste une faute, même si certains trous ne se ferment jamais. La réponse reconnaît ce point et ne défend qu'un autre raisonnement, fondé sur des raisons positives.
+- **Motif de Codex :** Même une énigme qui resterait sans solution ne donnerait à elle seule aucune raison de choisir Dieu parmi les causes possibles. La conclusion ne dépend donc pas du nombre de succès passés de la science.
+- **Sources ajoutées :** S-238
 
 ## O-078 La physique fait naître l'univers de rien, sans créateur
 
@@ -223,7 +237,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-085 Des organes mal conçus contredisent un concepteur direct
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La création directe de chaque espèce par un concepteur qui viserait le meilleur plan
 - **L'objection** (Richard Dawkins, 2009 ; Jerry Coyne, 2009 ) : Le nerf qui commande le larynx part du cerveau, descend dans la poitrine, contourne un gros vaisseau et remonte dans le cou. Chez les plus grandes girafes, le trajet approche 5 mètres pour relier deux points voisins. Tous les vertébrés à quatre membres ont ce même détour, parce que le nerf se met en place chez l'embryon avant que le cou ne s'allonge. La parenté des espèces l'explique ; un ingénieur partant de zéro n'aurait pas fait cela.
@@ -233,6 +247,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** La cible précise que le concepteur vise le meilleur plan, donc l'objection « on ignore ses buts » ne la protège pas. Le détour du nerf s'explique par l'histoire de l'embryon et la parenté des espèces, pas par un plan choisi librement.
 - **Motif du juge 2 :** Le développement hérité explique à la fois le détour et son allongement avec le cou. Aucun avantage comparable du détour chez la girafe ne vient appuyer la conception directe optimale.
 - **Sources :** S-244, S-245, S-243
+
+### O-085, version 2 (lot R-09)
+
+**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque demande de mesurer ce que coûte le détour du nerf. La défense répond que le même détour chez tous s'explique par la parenté, pas par le meilleur plan.
+- **Réponse, version 2 :** L'exemple prouve moins que le titre ne le dit. Un nerf long n'est pas forcément un organe « mal conçu » : il faut montrer que le détour coûte vraiment quelque chose à l'animal et qu'un autre plan ferait mieux dans tout son développement. L'argument compare le trajet à celui que tracerait un ingénieur, sans mesurer ce coût. Il ne montre pas non plus que plusieurs « organes » sont mal faits, car il n'en examine qu'un. Mais la meilleure lecture résiste : un même détour chez tous ces animaux, expliqué par leur développement et leur parenté, s'accorde mal avec des espèces dessinées une à une selon le meilleur plan.
+- **Réplique, version 2 :** Que ce nerf serve aussi à d'autres organes sur son trajet ne règle pas la question : des branches séparées pourraient les desservir sans que la commande du larynx fasse l'aller et retour. Et une utilité quelconque ne suffit pas ; il faudrait montrer que ce détour est la meilleure solution, chez la grenouille comme chez la girafe. Si l'on répond que les buts du concepteur sont inconnus, l'objection s'arrête, mais l'idée du « meilleur plan » aussi : on ne peut plus admirer les organes bien faits comme une signature. L'explication par la parenté, elle, dit pourquoi le même trajet se retrouve partout et pourquoi il s'allonge avec le cou. L'argument vise cette création espèce par espèce, non un Dieu qui créerait par l'évolution.
+- **Attaque tentée :** Pas d'erreur décisive contre un concepteur direct qui viserait toujours le meilleur plan. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Chez tous les vertébrés à quatre membres, le nerf du larynx descend dans la poitrine, contourne un gros vaisseau et remonte dans le cou, même chez la girafe. Le développement de l'embryon et la parenté des espèces expliquent ce détour commun. Un concepteur créant chaque espèce à part, et visant le meilleur plan, n'avait aucune raison connue de le répéter.
+- **Faits contrôlés :** Le trajet récurrent du nerf est commun à tous les tétrapodes actuels ; le nerf apparaît tôt chez l'embryon, avant que le développement du cou ne sépare les arcs pharyngiens et aortiques. [exact]
+- **Motif de Claude :** Le coût exact du détour n'est pas mesuré, mais le même trajet chez tous les tétrapodes s'explique par la parenté et le développement, pas par un meilleur plan choisi espèce par espèce. La réponse l'accorde contre cette cible étroite.
+- **Motif de Codex :** La parenté explique pourquoi le trajet du nerf s’allonge avec le cou. Pour exclure un plan optimal, il faudrait encore montrer que des branches séparées feraient mieux sur tout le développement de l’animal.
+- **Sources ajoutées :** S-244
 
 ## O-086 Des milliards d'années et des extinctions massives : un étrange chemin vers nous
 
@@ -264,7 +292,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-088 La vie est née de la chimie, sans intervention
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'affirmation qu'il a fallu une intervention divine pour que la vie apparaisse
 - **L'objection** (Position courante des chercheurs, depuis Alexandre Oparine (années 1920) et Stanley Miller (1953)) : Des molécules importantes pour le vivant se forment par des réactions chimiques ordinaires. La vie est apparue tôt : les plus anciens fossiles non disputés ont au moins 3,35 milliards d'années. Les spécialistes décrivent un long processus par étapes, et non un événement soudain. Rien n'indique qu'une intervention extérieure ait été nécessaire.
@@ -275,6 +303,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Les étapes chimiques connues offrent des pistes vérifiables. L’absence de reconstitution complète ne fournit aucune raison de tenir une intervention divine pour indispensable.
 - **Entendu dans :** [V-04 à 38:48](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=2328s)
 - **Sources :** S-247
+
+### O-088, version 2 (lot R-08)
+
+**Verdict en vigueur :** Juges en désaccord (Claude : affaibli ; Codex : tient). Il change.
+
+- **Résumé de la tentative :** L'attaque montre que le titre dépasse la preuve : une voie chimique plausible n'est pas une voie établie. La défense l'accorde et garde ceci : personne n'a montré qu'une intervention était nécessaire.
+- **Réponse, version 2 :** Le titre conclut trop vite. Former des molécules utiles n'est pas former un être vivant, et une vie apparue tôt ne dit pas comment elle est apparue. Les faits cités rendent une voie chimique plausible ; ils n'établissent pas que la chimie a suffi. La synthèse de 2020 utilisée par l'argument dit elle-même que la liste des accords entre spécialistes s'arrête vite. Dire « rien n'indique une intervention » n'est pas prouver « il n'y en a pas eu ». L'argument garde une version juste et plus modeste : notre ignorance actuelle ne prouve pas qu'il fallait un acte divin. Son titre devrait donc devenir : « On n'a pas montré qu'une intervention était nécessaire ».
+- **Réplique, version 2 :** Il faut distinguer deux phrases. « La chimie a suffi » n'est pas démontré, et le titre va trop loin s'il l'affirme. « Une intervention était nécessaire » ne l'est pas davantage, et c'est elle que vise l'argument. Pour l'établir, il faudrait montrer qu'aucune voie naturelle n'est possible, et pas seulement que nous ne la connaissons pas encore. Quant à l'organisation du vivant, elle rappelle nos machines, mais toutes les intelligences que nous connaissons sont elles-mêmes vivantes : l'analogie ne dit pas comment la première vie est née. La piste chimique a au moins un avantage : elle propose des étapes que l'on peut essayer et voir échouer. Un Dieu qui agirait par les lois de la nature n'est pas concerné.
+- **Attaque tentée :** Le titre affirme que la vie est née sans intervention, alors que l'argument montre seulement qu'aucune intervention n'est établie. (type : logique, force : forte)
+- **Défense tentée :** Rien de ce que l'on sait n'oblige à faire intervenir Dieu pour expliquer l'apparition de la vie. Des recherches décrivent un processus chimique par étapes, dont certaines peuvent être testées. L'absence d'explication complète est une question ouverte, non la preuve d'une intervention. L'affirmation « il a fallu un miracle » n'est donc pas établie.
+- **Faits contrôlés :** Après avoir cité quelques points d'accord (ancienneté de la vie, processus long, départ abiotique simple), les auteurs écrivent que la liste ne va guère plus loin. [exact] ; Les auteurs constatent que la liste des points d'accord sur l'origine de la vie ne va guère plus loin que les quelques points qu'ils citent. [exact]
+- **Motif de Claude :** Des molécules utiles et une vie précoce rendent la voie chimique plausible, mais n'établissent pas que la vie est née « sans intervention », comme le dit le titre. Il reste que la nécessité d'une intervention n'est pas démontrée.
+- **Motif de Codex :** La formation de molécules laisse des étapes à expliquer. Cette lacune ne suffit pas à établir qu’une intervention divine était indispensable, même si le titre va trop loin en donnant la voie chimique pour acquise.
+- **Sources ajoutées :** S-247
 
 ## O-089 Le monde physique est fermé et l'énergie se conserve : Dieu ne peut pas agir
 
@@ -292,7 +334,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-090 La conscience dépend du cerveau, donc l'âme ne survit pas
 
-**Verdict :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
 
 - **Vise :** Une âme immatérielle capable de penser sans le corps et de survivre à la mort
 - **L'objection** (Bertrand Russell, Paul Churchland, Paul Draper) : Une anesthésie suspend la conscience, et une lésion du cerveau peut changer la mémoire, le caractère ou le jugement moral. Dans une étude de 2007, six patients atteints dans une zone précise de l'avant du cerveau tranchaient autrement certains dilemmes moraux. Si chaque faculté attribuée à l'âme dépend du cerveau, il est peu crédible qu'elle continue quand tout le cerveau est détruit.
@@ -305,6 +347,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Textes traduits depuis un témoin ancien :** L-003 (Genèse 2,7) ; L-069 (Samyutta-Nikaya 22.59 (discours sur le non-soi), début) ; L-071 (Majjhima-Nikaya 63 (petit discours à Malunkyaputta), la flèche, vol. I p. 429-430) ; L-057 (Bhagavad-Gita 2, 19-20). Voir [[Traductions_Passages]]
 - **Affirmations remontées à leur origine :** F-08 (Les expériences de mort imminente sont les mêmes partout) ; F-11 (Des enfants se souviennent d'une vie passée). Voir [[Corpus_Affirmations]]
 - **Sources :** S-250, S-026, S-249
+
+### O-090, version 2 (lot R-10)
+
+**Verdict en vigueur :** Juges en désaccord (Claude : affaibli ; Codex : tient). Il change.
+
+- **Résumé de la tentative :** L'attaque montre que le titre dépasse la preuve : les lésions ne concernent que des vivants, et Thomas d'Aquin admettait déjà cette dépendance. La défense garde un indice, pas une démonstration.
+- **Réponse, version 2 :** Les faits cités montrent que, chez une personne vivante, penser dépend du cerveau. Mais ce n'est pas une surprise pour tous les défenseurs de l'âme. Dès le XIIIe siècle, Thomas d'Aquin disait que l'âme unie au corps ne comprend qu'en s'appuyant sur des images liées à des organes. Il lui attribuait un autre mode de connaissance après la mort. On peut trouver cette seconde idée gratuite, mais les lésions ne la testent pas : elles ne concernent que des vivants. L'argument donne donc un indice, comme son texte le dit avec « peu crédible ». Son titre, « donc l'âme ne survit pas », annonce une conclusion que ces faits ne permettent pas de tirer.
+- **Réplique, version 2 :** On compare parfois l’âme à un musicien et le cerveau à son violon : une âme indépendante reste alors possible. Mais regardons ce que cette image prévoit. Un violoniste privé de son instrument garde ses souvenirs, ses goûts et son jugement ; il ne peut seulement plus jouer. Or une lésion peut toucher les souvenirs, le caractère ou la manière de juger, c’est-à-dire le musicien lui-même. On peut répondre que l’âme a besoin du cerveau pour tout cela, mais alors que lui reste-t-il pour penser après la mort ? L’expérience vécue demeure une vraie énigme. Elle montre que notre explication est incomplète, pas qu’une personne avec sa mémoire survit sans cerveau. L’indice n’est pas une démonstration, mais il penche nettement d’un côté.
+- **Attaque tentée :** Le titre dit « donc l'âme ne survit pas », alors que les faits montrent une dépendance pendant la vie, que des défenseurs de l'âme prévoyaient déjà. (type : logique, force : forte)
+- **Défense tentée :** Des lésions du cerveau modifient la mémoire, le caractère et même certains jugements moraux, et une anesthésie suspend la conscience. Une dépendance aussi profonde est attendue si le cerveau produit l’esprit, et bien moins si l’âme peut penser seule. C’est un indice sérieux contre une âme qui continuerait à penser une fois le cerveau détruit.
+- **Faits contrôlés :** Pour Thomas, l'âme unie au corps comprend en se tournant vers des images situées dans des organes ; séparée, elle comprend en se tournant vers des objets purement intelligibles. Il ajoute aussitôt que comprendre sans ces images ne lui est pas naturel. [exact] ; Chez six patients, une lésion des deux côtés du cortex préfrontal ventromédian donne des jugements anormalement « utilitaristes » sur certains dilemmes moraux très chargés d'émotion ; leurs jugements restent normaux dans les autres classes de dilemmes. [exact] ; Draper juge que la forte dépendance de l'esprit envers le cerveau est plus attendue si le physique est premier que si Dieu existe, une fois admis que la conscience existe. Il accorde que l'existence même de la conscience semble, elle, plus probable si Dieu existe. [exact]
+- **Motif de Claude :** Les lésions et l'anesthésie montrent une dépendance chez des vivants, ce qui ne permet pas le « donc l'âme ne survit pas » du titre. L'indice contre une pensée sans cerveau reste sérieux, surtout quand la mémoire et le jugement sont touchés.
+- **Motif de Codex :** Les lésions modifient jusqu’aux souvenirs et au jugement de la personne dont on envisage la survie. Un autre mode de pensée après la mort reste concevable, mais rien ici ne vient l’appuyer face à cet indice.
+- **Sources ajoutées :** S-3136, S-3137, S-026
 
 ## O-091 Le cerveau décide avant nous : ni libre arbitre, ni péché
 
@@ -364,7 +420,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-094 Les essais cliniques montrent que la prière ne guérit pas
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'affirmation que prier pour des malades améliore leur santé de façon mesurable
 - **L'objection** (Victor Stenger, 2007 ; Richard Dawkins, 2006) : Des essais médicaux ont testé la prière comme un médicament, en répartissant les malades au hasard. Dans l'un des plus grands, sur 1 802 opérés du cœur, les complications ont touché 52 % des malades pour qui l'on priait et 51 % des autres. Une synthèse de dix essais et 7 646 malades ne trouve pas d'effet clair. Si Dieu guérissait davantage ceux pour qui l'on prie, cela aurait dû se voir.
@@ -377,9 +433,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Affirmations remontées à leur origine :** F-07 (Des guérisons restent inexpliquées à Lourdes). Voir [[Corpus_Affirmations]]
 - **Sources :** S-125, S-126, S-128, S-130
 
+### O-094, version 2 (lot R-10)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque montre que les essais comparent une prière ajoutée à une situation où d'autres prient peut-être déjà. La défense garde le constat : aucun effet mesurable n'a été montré.
+- **Réponse, version 2 :** Ces essais ne comparent pas des malades pour qui l'on prie et des malades pour qui personne ne prie. Ils comparent des malades qui reçoivent en plus la prière d'un groupe organisé et d'autres qui ne la reçoivent pas. On ne peut pas empêcher les familles de prier dans les deux groupes. Le résultat montre donc qu'aucun gain n'a été établi pour cette prière ajoutée, pas que « la prière ne guérit pas ». La phrase « cela aurait dû se voir » suppose un groupe sans prière qui n'a pas été vérifié. La synthèse citée parle d'ailleurs de résultats « équivoques ». L'argument reste bon contre celui qui prétend que ces essais prouvent un effet, mais son titre dit plus que ses preuves.
+- **Réplique, version 2 :** Ces essais ne prouvent pas que la prière ne guérit jamais personne. Ils répondent à une question plus simple : quand on ajoute des prières pour un groupe de malades, va-t-il mieux en moyenne ? Dans l’essai cité, non : 52 % de complications contre 51 %. Que des proches aient prié dans les deux groupes peut masquer un effet, mais ne peut pas en démontrer un. De même, si Dieu refuse de se laisser tester, l’absence de résultat s’explique, mais on renonce alors à dire que l’effet se constate. Celui qui affirme une amélioration mesurable doit montrer la mesure. Pour l’instant, elle manque. La prière garde son sens de relation, de demande ou de réconfort, que ces essais n’évaluent pas.
+- **Attaque tentée :** Le titre conclut que « la prière ne guérit pas », alors que les essais comparent une prière organisée ajoutée à une situation où d'autres prières n'ont pas été exclues. (type : logique, force : forte)
+- **Défense tentée :** Affirmer que prier pour un malade améliore sa santé de façon mesurable, c’est annoncer un résultat que l’on peut tester. Or un essai sur 1 802 opérés du cœur ne trouve aucun effet de la prière sur les complications, et une synthèse de dix essais ne trouve pas d’effet clair. Cet effet mesurable n’est donc pas établi.
+- **Faits contrôlés :** La synthèse étudie la prière d'intercession ajoutée aux soins habituels. Elle juge les résultats équivoques : quelques études suggèrent un effet positif, la plupart non, et rien ne permet de la recommander ni de la déconseiller. Les auteurs ne sont pas convaincus qu'il faille d'autres essais. [exact] ; Selon certains critiques de ces études, il serait difficile de garantir qu'un groupe ne reçoit aucune prière, puisqu'on ne peut empêcher les gens de prier pour ceux qu'ils connaissent. [imprécis] ; Chez les malades qui ne savaient pas si l'on priait pour eux, les complications touchent 52 % (315/604) des malades avec prière et 51 % (304/597) sans prière. Elles touchent 59 % (352/601) de ceux qui se savaient l'objet de prières. [exact] ; La synthèse ne trouve pas d'effet clair sur la mortalité (risque relatif 0,77, intervalle de 0,51 à 1,16, études hétérogènes) et juge l'ensemble équivoque. [exact]
+- **Motif de Claude :** Les essais comparent une prière organisée ajoutée à son absence, sans groupe vraiment privé de prière, donc « la prière ne guérit pas » va trop loin. Reste qu'aucun gain mesurable n'a été établi, et c'est à celui qui l'affirme de le montrer.
+- **Motif de Codex :** Si les familles prient dans les deux groupes, un effet de la première prière pourrait rester invisible. Les essais n’établissent aucun bénéfice mesurable des prières supplémentaires qu’ils répartissent au hasard.
+- **Sources ajoutées :** S-3128, S-219, S-3129
+
 ## O-095 Le dessein intelligent n'est pas une science
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Le dessein intelligent présenté comme une théorie scientifique rivale de l'évolution
 - **L'objection** (Kenneth Miller, Robert Pennock ; juge John E. Jones, 2005) : Le dessein intelligent affirme que certains systèmes vivants sont « irréductiblement complexes » : ils cesseraient de marcher si l'on retirait une pièce, donc ils n'auraient pas pu se former par étapes. Or une pièce peut avoir servi d'abord à autre chose, puis avoir été réutilisée. En 2005, au procès de Dover, un juge fédéral américain a conclu, après avoir entendu les experts des deux camps, que ce n'est pas une science. Il relève l'absence de recherches et de publications relues par des pairs.
@@ -390,9 +460,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Une pièce indispensable aujourd’hui a pu servir ailleurs ou remplacer un support disparu. La dépendance actuelle des pièces ne fournit donc aucun test positif du dessein.
 - **Sources :** S-252, S-014, S-243
 
+### O-095, version 2 (lot R-08)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque sépare « réfuté » et « pas scientifique », et écarte le procès de Dover comme preuve. La défense garde deux points : l'impossibilité affirmée par Behe n'est pas montrée, et il manque une prédiction positive.
+- **Réponse, version 2 :** L'argument mélange deux questions. Montrer qu'une pièce a pu servir à autre chose répond au raisonnement de Behe : c'est dire qu'il est faux ou insuffisant. Cela ne montre pas qu'il n'est pas scientifique, car une hypothèse que l'on peut réfuter est justement ouverte à l'examen. Le juge de Dover a tranché une affaire d'enseignement public ; il précise que ces arguments « peuvent être vrais » et ne prend pas position là-dessus. Son avis n'est donc pas une preuve scientifique. Il reste le meilleur motif : l'absence d'un programme de recherche avec ses propres prédictions. C'est lui, et non le procès, qui porte la conclusion.
+- **Réplique, version 2 :** On peut laisser de côté le tribunal et la définition de la science : l'argument tient sans eux. La complexité irréductible affirme une impossibilité. Pour écarter une impossibilité, il suffit de montrer une voie ouverte : une pièce peut avoir eu un autre rôle avant d'être réutilisée, comme des os de mâchoire devenus des os de l'oreille moyenne. Retracer l'histoire exacte de chaque système est un autre travail, que la biologie doit mener au cas par cas. Behe a lui-même reconnu un défaut dans sa définition : retirer une pièce d'un système achevé ne dit pas comment il s'est construit. Enfin, une difficulté de l'évolution ne serait pas un résultat du dessein : il faudrait une prédiction positive. Rien de cela ne touche l'existence de Dieu.
+- **Attaque tentée :** L'argument mélange deux reproches : une thèse réfutée par des faits et une thèse qui ne serait pas scientifique. (type : logique, force : moyenne)
+- **Défense tentée :** Le dessein intelligent se présente comme une théorie scientifique rivale de l'évolution. Mais son argument central, la complexité irréductible, ne montre pas qu'un système n'a pas pu se former par étapes, car une pièce peut changer de rôle. Et il ne propose pas de théorie testable sur ce que le concepteur aurait fait, quand et comment. Il échoue donc comme science.
+- **Faits contrôlés :** Le juge ne prend pas position sur la vérité des arguments du dessein intelligent, juge que ce n'est pas de la science, et retient parmi trois raisons que ses attaques contre l'évolution ont été réfutées par la communauté scientifique. [exact] ; Selon la décision, Behe a reconnu dans « Reply to My Critics » un défaut de sa conception : sa définition porte sur le retrait d'une pièce d'un système existant, non sur la tâche réelle de la sélection naturelle. Il espérait le corriger ; la décision note qu'il ne l'a pas fait. [exact] ; La décision rapporte le témoignage de Kevin Padian, qui donne les os de l'oreille moyenne des mammifères, issus d'os de la mâchoire, comme exemple d'exaptation. [exact]
+- **Motif de Claude :** Le procès de Dover ne prouve rien en science, mais la réutilisation de pièces lève l'impossibilité affirmée et l'absence de programme de recherche suffit contre le statut de théorie rivale. La réponse reconnaît que ce dernier motif porte la conclusion.
+- **Motif de Codex :** Le retrait d’une pièce teste le fonctionnement actuel du système et laisse ouverte son histoire. Même une étape évolutive inexpliquée ne fournirait aucune prédiction propre au dessein qui permettrait de le départager de l’évolution.
+- **Sources ajoutées :** S-252
+
 ## O-096 Genèse 1 contredit la cosmologie
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La lecture littérale de Genèse 1 comme compte rendu exact et daté
 - **L'objection** (Argument courant depuis le XVIIIe siècle ; Richard Dawkins, Jerry Coyne) : Genèse 1 raconte une création en six jours, avec la Terre et les plantes avant le Soleil et les étoiles, qui n'arrivent qu'au quatrième jour. Les mesures donnent un univers d'environ 13,8 milliards d'années, dans lequel des étoiles ont existé bien avant la Terre. Ni la durée ni l'ordre ne correspondent. Un récit dicté par le créateur ne devrait pas se tromper sur la création.
@@ -405,9 +489,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Textes traduits depuis un témoin ancien :** L-001 (Genèse 1,1-3) ; L-002 (Genèse 1,6-8). Voir [[Traductions_Passages]]
 - **Sources :** S-253, S-254, S-236
 
+### O-096, version 2 (lot R-10)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque rappelle qu'un texte ne se trompe que sur ce qu'il affirme. La défense répond que l'objection vise seulement ceux qui y lisent un rapport exact.
+- **Réponse, version 2 :** La comparaison est juste si Genèse 1 est un compte rendu daté. Mais la dernière phrase va plus loin : « un récit dicté par le créateur ne devrait pas se tromper sur la création ». Un texte ne se trompe que sur ce qu'il affirme. Si l'ordre des jours sert à organiser un message religieux, il n'est pas une erreur d'astronomie. Pour passer de la lecture littérale au texte lui-même, il faudrait d'abord montrer que l'auteur voulait donner une chronologie. L'argument ne le fait pas. Il réfute donc une façon de lire Genèse 1, comme sa cible l'annonce, mais il ne prouve pas à lui seul que le texte se trompe ou qu'il ne peut pas être inspiré.
+- **Réplique, version 2 :** Allonger les jours règle la durée, pas l’ordre : les arbres fruitiers viennent toujours avant le Soleil. Dire que le Soleil existait déjà et devient seulement visible ajoute au récit une idée qu’il n’exprime pas, puisqu’on y lit que Dieu « fit » les deux grands luminaires. Quant à Augustin, il montre qu’un croyant n’est pas obligé de prendre ce texte pour un calendrier, et il a raison sur ce point. Mais l’objection ne vise pas tous les croyants : elle vise ceux qui y lisent un rapport exact, et ils existent encore. Pour les autres, le texte affirme que tout dépend d’un seul Dieu. Cela n’est pas réfuté par la cosmologie, mais ce n’est pas non plus une connaissance scientifique donnée d’avance.
+- **Attaque tentée :** Aucune erreur décisive : contre une lecture littérale et datée, la durée et l'ordre suffisent. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Genèse 1 place les plantes au troisième jour, puis le Soleil et les étoiles au quatrième. Les mesures décrivent un univers d’environ 13,8 milliards d’années, où des étoiles existaient bien avant la Terre et ses plantes. Lu comme un compte rendu exact, le récit se trompe donc à la fois sur la durée et sur l’ordre.
+- **Faits contrôlés :** Dans Genèse 1, la végétation apparaît le troisième jour (v. 11-13) et les luminaires sont faits le quatrième (v. 14-19). [exact] ; La mission WMAP a fixé l'âge de l'univers à 13,77 milliards d'années, à moins d'un demi pour cent près. [exact]
+- **Motif de Claude :** Pris comme un compte rendu daté, le récit se trompe sur la durée et sur l'ordre, puisque les plantes y précèdent le Soleil. La réponse sauve une lecture religieuse du texte, qui n'est pas la cible.
+- **Motif de Codex :** Même en allongeant les jours, la chronologie littérale place les plantes avant le Soleil. Une lecture religieuse qui renonce à dater les événements laisse cette difficulté entière pour la lecture visée.
+- **Sources ajoutées :** S-2077, S-3135
+
 ## O-097 La génétique exclut un couple unique et récent
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Adam et Ève comme seuls ancêtres de toute l'humanité, il y a quelques milliers d'années
 - **L'objection** (Francisco Ayala, Dennis Venema) : L'ADN des humains actuels garde la trace de la taille des populations passées. Il indique une population nombreuse depuis plusieurs centaines de milliers d'années, et non un couple isolé. Calcul fait ici : avec le taux de mutation usuel, un couple sans diversité de départ vivant il y a 6 000 ans laisserait aujourd'hui une différence pour environ 190 000 lettres d'ADN entre deux personnes, alors qu'on en observe environ une pour 1 300. Même la forte chute de population annoncée en 2023, contestée depuis, laisse environ 1 280 individus reproducteurs, il y a plus de 800 000 ans.
@@ -419,6 +517,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-09 à 39:05](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2345s)
 - **Textes traduits depuis un témoin ancien :** L-003 (Genèse 2,7). Voir [[Traductions_Passages]]
 - **Sources :** S-255, S-256, S-236
+
+### O-097, version 2 (lot R-09)
+
+**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque montre que le calcul des 190 000 lettres suppose un couple sans diversité de départ. La défense déplace la preuve : le seul modèle publié s'accorde avec un couple d'environ 500 000 ans, pas de quelques milliers.
+- **Réponse, version 2 :** Le calcul mis en avant ne vise pas toute la cible. Il suppose un couple « sans diversité de départ ». Or un croyant qui admet un couple créé peut admettre qu'il portait déjà un ADN varié. Une partie des différences actuelles viendrait alors de lui, et non de mutations accumulées. Le chiffre de 190 000 ne réfute donc pas ce cas. Il faut un autre test : la fréquence des variantes et la façon dont elles restent liées. Hössjer et Gauger l'ont utilisé et annoncent un accord avec les données vers 500 000 ans ; une date plus récente est seulement suggérée. Cela ne sauve pas un couple de 6 000 ans, mais le calcul simple ne suffit pas à l'exclure.
+- **Réplique, version 2 :** On propose parfois un couple dont les descendants se seraient mêlés à une population déjà là : ce serait un ancêtre de tous, non le seul point de départ. Quant à un couple qui portait déjà un ADN varié, il ne se réfute pas par un simple comptage des mutations. Mais deux personnes ne portent à elles deux que quatre copies de chaque partie de l'ADN, et il faut encore retrouver la façon dont les variantes sont réparties aujourd'hui dans l'humanité. Les chercheurs qui défendent ce modèle l'ont montré compatible avec les données pour un couple d'environ 500 000 ans ; ils jugent une date plus récente possible en changeant des hypothèses, sans le démontrer pour quelques milliers d'années. L'ADN ne dit rien contre un Adam symbolique ou ancêtre parmi d'autres.
+- **Attaque tentée :** Le calcul des 190 000 lettres n'exclut qu'un couple sans diversité de départ, alors que la cible ne pose pas cette condition. (type : logique, force : moyenne)
+- **Défense tentée :** Si toute l'humanité descendait uniquement d'un couple vivant il y a quelques milliers d'années, notre ADN serait beaucoup plus uniforme, sauf à supposer une diversité placée d'avance dans ce couple. Les études de l'ADN indiquent une population ancestrale qui n'est pas tombée à deux personnes dans cette période. Un couple à la fois unique et récent n'est donc pas soutenu par les données.
+- **Faits contrôlés :** Le modèle est comparé aux spectres de fréquences des allèles et au déséquilibre de liaison. Les auteurs jugent un couple unique compatible avec les données à une date aussi récente que 500 000 ans, et suggèrent qu'avec de légères modifications des hypothèses, 100 000 ans ou moins est possible. 500 000 ans n'est donc pas la seule date annoncée. [imprécis] ; Swamidass écrit que la population ancestrale ne semble jamais être tombée à un seul couple dans les dernières centaines de milliers d'années. Il précise que cela n'exclut pas un couple dont nous descendrions tous par généalogie. [exact] ; Hössjer et Gauger jugent un couple unique aussi récent que 500 000 ans compatible avec les données, et suggèrent que 100 000 ans ou moins est possible avec de légères modifications de leurs hypothèses. [exact]
+- **Motif de Claude :** Le calcul des mutations ne vaut pas contre un couple créé avec un ADN varié, mais la trace d'une population nombreuse et ancienne demeure. Même les défenseurs d'un couple unique arrivent vers 500 000 ans, sans rien démontrer pour quelques milliers d'années.
+- **Motif de Codex :** Le calcul des mutations exclut un couple récent sans diversité initiale. Pour un couple déjà divers, la limite de quatre copies par région doit encore être confrontée aux variantes observées sur quelques millénaires, ce que le résultat à 500 000 ans ne fait pas.
+- **Sources ajoutées :** S-3117, S-255
 
 ## O-098 L'intelligence artificielle montre que l'esprit n'a pas besoin d'âme
 

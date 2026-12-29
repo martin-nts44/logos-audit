@@ -23,7 +23,7 @@ tags: [recherche, dieu, dossier, pour]
 | P-056 | Celui qui dit « je suis la vérité » dit vrai ou il est fou | Affaibli |
 | P-057 | Au Sinaï, tout un peuple a vu : on ne peut pas inventer une mémoire nationale | Affaibli |
 | P-058 | La science change sans cesse, elle ne peut donc pas juger la foi | Affaibli |
-| P-059 | Deux niveaux de réalité : l’absolu, et le Dieu que l’on prie | Tient |
+| P-059 | Deux niveaux de réalité : l’absolu, et le Dieu que l’on prie | Tient (version 2) |
 | P-060 | Le karma : la souffrance est la suite de nos actes, pas une décision de Dieu | Affaibli (version 2) |
 | P-061 | Un malheur personnel n’ajoute pas de raison nouvelle contre Dieu | Affaibli |
 | P-062 | « Dieu est, mais Dieu n’existe pas » : la question de l’existence serait mal posée | Affaibli |
@@ -157,7 +157,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-059 Deux niveaux de réalité : l’absolu, et le Dieu que l’on prie
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Le reproche de contradiction fait à l’Advaita : un absolu unique et sans qualité, avec un Dieu personnel que l’on prie
 - **L'argument** (Shankara (VIIIe siècle) et l’école de l’Advaita Vedanta) : On reproche à une grande école hindoue, l’Advaita (« non-dualité »), de se contredire : il n’y aurait qu’un absolu, brahman, sans aucune qualité, et pourtant on prie un Dieu personnel, Ishvara. Shankara répond par deux points de vue. Un pot d’argile n’est rien sans l’argile : il existe, mais d’une façon dépendante, donc moins réelle. De même, le monde, celui qui prie et Ishvara existent pour l’expérience commune ; au niveau ultime, il n’y a que brahman. Deux affirmations se contredisent seulement si elles sont faites du même point de vue. Ici, on prie Ishvara et on cherche à connaître brahman, sans contradiction.
@@ -168,6 +168,20 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** L’Advaita ne dit pas qu’Ishvara est à la fois personnel et dépourvu de qualités au même niveau de réalité. La difficulté de savoir qui se trompe sur la multiplicité ne rétablit pas cette contradiction précise.
 - **Entendu dans :** [V-13 à 2:16](https://www.youtube.com/watch?v=ylxJCh8aNxs&t=136s)
 - **Sources :** S-476, S-2768
+
+### P-059, version 2 (lot R-10)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque montre que l'image du pot et de l'argile ne convient pas à Shankara, pour qui l'absolu ne se transforme pas. La défense garde le point visé : distinguer deux niveaux n'est pas se contredire.
+- **Critique, version 2 :** Distinguer deux points de vue évite bien une contradiction de mots. Mais l'exemple choisi ne prouve pas ce qu'il faudrait. Un pot dépend de l'argile parce que l'argile a vraiment pris cette forme. Or, pour Shankara, l'absolu ne se transforme jamais réellement en monde. L'image exacte est plutôt celle de la corde que l'on prend pour un serpent. Le monde et le Dieu que l'on prie ne sont alors pas seulement « moins réels » : du point de vue ultime, il ne reste que brahman. L'argument adoucit donc le prix à payer. Il répond au reproche de contradiction, mais en présentant comme une simple dépendance ce que l'école finit par écarter au niveau ultime.
+- **Réplique, version 2 :** Dire « moins réel » n’est pas dire « existe et n’existe pas ». C’est distinguer ce qui existe par soi et ce qui n’existe qu’en dépendant d’autre chose. Un reflet dans l’eau n’est pas rien : on le voit, on peut le décrire, et il disparaît sans son modèle. Shankara place le monde dans ce cas, entre le réel ultime et l’impossible, comme un cercle carré. Prier Ishvara a donc un sens là où il y a quelqu’un qui prie. Reste la question la plus dure : qui se trompe en voyant un monde multiple ? Elle montre peut-être que l’explication est incomplète. Mais une explication incomplète n’est pas une contradiction entre le Dieu que l’on prie et l’absolu, qui était le seul reproche examiné ici.
+- **Attaque tentée :** La défense évite la contradiction logique, mais l'image du pot et de l'argile ne montre pas comment un absolu sans changement peut soutenir un monde et un Dieu personnel. (type : logique, force : moyenne)
+- **Défense tentée :** Deux affirmations ne se contredisent que si elles portent sur la même chose, sous le même rapport. L’Advaita dit que le Dieu personnel existe au niveau de l’expérience commune, et que seul brahman, sans qualité, existe au niveau ultime. Le second niveau fonde le premier. On peut juger cette doctrine fausse ou coûteuse, mais elle n’est pas contradictoire.
+- **Faits contrôlés :** Selon l'article, la hiérarchie de deux ordres de réalité, liés de façon asymétrique, évite leur contradiction mutuelle. Il précise que cette relation disparaît au niveau ultime, où seul demeure Brahman. [exact] ; Selon Ramanuja, l'ignorance ne peut pas expliquer l'existence des individus, car elle suppose déjà un individu capable d'être ignorant. [exact]
+- **Motif de Claude :** Le seul reproche visé est la contradiction, et la réponse reconnaît que la distinction des points de vue l'évite. Le statut illusoire du monde et l'origine de l'erreur sont des difficultés réelles, mais différentes.
+- **Motif de Codex :** La personne qui prie et le Dieu qu’elle invoque relèvent de l’expérience commune, tandis que l’unicité sans qualités est affirmée au niveau ultime. Les limites de l’image du pot ne montrent pas que ces deux affirmations se contredisent au même niveau.
+- **Sources ajoutées :** S-476, S-2768
 
 ## P-060 Le karma : la souffrance est la suite de nos actes, pas une décision de Dieu
 

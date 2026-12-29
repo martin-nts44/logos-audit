@@ -19,7 +19,7 @@ On peut par contre tester des affirmations plus précises. « Prier à distance 
 1. Des IA ont écrit 255 arguments sous leur forme **la plus forte** : 190 contre Dieu, 65 pour.
 2. Pour chacun, elles ont cherché la meilleure réponse, puis la meilleure réplique à cette réponse.
 3. Deux juges IA, Claude et Codex, ont noté chaque argument, sans connaître l'avis de l'auteur ni celui de l'autre juge.
-4. Pour 77 arguments encore ouverts, une IA a cherché l'erreur décisive et une autre a défendu l'argument, puis les juges ont noté de nouveau. [Résultat](../01_Epistemologie_et_Limites/Dossier_Dieu/Revisions_des_Arguments.md) : 38 verdicts ont changé, 39 ont résisté.
+4. Pour les 128 arguments qui n'étaient ni réfutés ni affaiblis, une IA a cherché l'erreur décisive et une autre a défendu l'argument, puis les juges ont noté de nouveau. [Résultat](../01_Epistemologie_et_Limites/Dossier_Dieu/Revisions_des_Arguments.md) : 56 verdicts ont changé, 72 ont résisté.
 
 | Verdict | Ce que ça veut dire |
 | :--- | :--- |
@@ -32,8 +32,8 @@ On peut par contre tester des affirmations plus précises. « Prier à distance 
 
 | | Réfuté | Affaibli | Ouvert | Tient | Juges en désaccord | Total |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Objections **contre** Dieu | 10 | 94 | 28 | 55 | 3 | 190 |
-| Arguments **pour** Dieu | 10 | 45 | 8 | 2 | 0 | 65 |
+| Objections **contre** Dieu | 10 | 99 | 31 | 38 | 12 | 190 |
+| Arguments **pour** Dieu | 10 | 46 | 7 | 2 | 0 | 65 |
 
 <!-- fin du bilan -->
 

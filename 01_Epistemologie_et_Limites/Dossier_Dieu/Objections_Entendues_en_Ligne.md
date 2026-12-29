@@ -21,9 +21,9 @@ tags: [recherche, dieu, dossier, contre]
 | O-179 | Ses contemporains juifs, les mieux placés pour juger, ne l’ont pas cru | Affaibli |
 | O-180 | Un Dieu infini ne peut pas dicter un texte à un homme fini | Affaibli |
 | O-181 | La flèche empoisonnée : la question de Dieu ne guérit personne | Affaibli |
-| O-182 | Un être divin peut se croire créateur et se tromper | Tient |
+| O-182 | Un être divin peut se croire créateur et se tromper | Tient (version 2) |
 | O-183 | « Pourquoi quelque chose plutôt que rien ? » est une question mal posée | Affaibli |
-| O-184 | Prouver Dieu par un livre qui tire son autorité de Dieu, c’est tourner en rond | Tient |
+| O-184 | Prouver Dieu par un livre qui tire son autorité de Dieu, c’est tourner en rond | Tient (version 2) |
 | O-185 | Dans la Genèse, les eaux sont déjà là avant la première parole | Tient (version 2) |
 | O-186 | Si Dieu est la nature elle-même, personne n’a créé le mal | Affaibli |
 | O-187 | Un Dieu bienveillant aurait donné des conseils qui sauvent des vies | Ouvert (version 2) |
@@ -129,7 +129,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-182 Un être divin peut se croire créateur et se tromper
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La parole d’un être supérieur, ou de ses fidèles, prise comme preuve suffisante qu’il a créé le monde
 - **L'objection** (Digha Nikaya 1, texte bouddhique ; Livre des secrets de Jean, texte gnostique retrouvé à Nag Hammadi) : Un ancien texte bouddhique raconte ceci. Un être renaît le premier dans un ciel vide et souhaite de la compagnie. D’autres y renaissent ensuite, pour des raisons qui leur sont propres. Il croit les avoir créés, puisqu’il l’avait souhaité. Eux le croient aussi, puisqu’il était là avant eux. Personne ne ment. Un texte chrétien gnostique montre de même un faux créateur qui se dit seul Dieu, par ignorance. Un être très puissant et sincère peut donc se tromper sur son propre rôle. Sa parole seule, ou celle de ses fidèles, ne suffit pas.
@@ -140,6 +140,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Pour l’auditeur, la même déclaration sincère peut venir d’un créateur ou d’un être qui a pris la succession des événements pour son œuvre. L’accès direct du vrai créateur à son acte ne donne à l’auditeur aucun moyen de les départager sur parole.
 - **Entendu dans :** [V-16 à 11:23](https://www.youtube.com/watch?v=Q6m28472q6Q&t=683s)
 - **Sources :** S-2309, S-2044, S-2712, S-2707
+
+### O-182, version 2 (lot R-11)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque montre que le récit gnostique n'est pas parallèle : son chef crée réellement, il se trompe en se croyant seul. La défense garde le récit bouddhique, et la question du témoin que personne ne peut contrôler.
+- **Réponse, version 2 :** L'argument s'appuie sur deux récits, mais le second ne raconte pas la même chose. Dans le Livre des secrets de Jean, le chef ignorant n'est pas un « faux créateur » : il crée et organise réellement son monde, et des anges sortent de lui. Son erreur est de se dire le seul Dieu, alors qu'il existe plus haut que lui. Ce texte montre donc qu'un vrai créateur peut ignorer sa propre origine. Il ne montre pas qu'un être peut se croire créateur à tort. Seul le récit bouddhique illustre ce point. La conclusion reste défendable, car une seule possibilité d'erreur suffit à rendre la parole insuffisante. Mais l'exemple gnostique doit être corrigé ou retiré.
+- **Réplique, version 2 :** On croit un témoin ordinaire parce qu’on sait à peu près comment les gens voient, se souviennent et se trompent, et parce qu’on peut recouper. Rien de tel ici : nous n’avons aucune expérience de créateurs fiables ou non, et personne d’autre n’a assisté à l’événement. La possibilité d’erreur n’est donc pas un doute exagéré, c’est une question que l’on n’a aucun moyen de régler par la parole seule. Dieu pourrait-il donner une certitude directe ? Peut-être, mais ce serait alors ce don, et non la déclaration, qui ferait la différence. Et celui qui n’a pas reçu cette certitude resterait devant une simple affirmation. Le récit n’a pas besoin d’être vrai : il sert d’exemple, comme une expérience de pensée.
+- **Attaque tentée :** Le texte gnostique n'est pas un cas parallèle : son chef ignorant crée réellement son monde ; il se trompe en se croyant le seul Dieu, pas en se croyant créateur. (type : contresens, force : moyenne)
+- **Défense tentée :** Un être puissant pourrait se croire créateur de bonne foi et se tromper, comme le Brahma d’un ancien récit bouddhique, qui prend une coïncidence pour l’effet de son souhait. Pour celui qui l’écoute, sa déclaration serait la même que celle d’un vrai créateur. La parole seule ne suffit donc pas à prouver qu’un être a créé le monde.
+- **Faits contrôlés :** Dans ce texte, le chef ignorant crée et organise son monde, avec une puissance prise à sa mère et sans avoir vu le modèle qu'il imite ; il se dit ensuite seul Dieu, à tort. [exact] ; Dans le récit, le premier être arrivé conclut qu'il a créé les autres, parce qu'il avait d'abord souhaité leur venue ; ils étaient venus par l'épuisement de leur durée de vie ou de leur mérite. [exact]
+- **Motif de Claude :** Il suffit qu'un être sincère et puissant puisse se tromper sur son rôle pour que sa seule parole ne prouve pas la création. Le récit bouddhique illustre cette possibilité, même sans l'exemple gnostique.
+- **Motif de Codex :** Dans le récit bouddhique, le premier arrivé et les suivants confondent tous l’ordre des arrivées avec un lien de création. Ce seul exemple montre pourquoi leur sincérité commune ne suffit pas à vérifier le rôle du premier.
+- **Sources ajoutées :** S-2712, S-2044
 
 ## O-183 « Pourquoi quelque chose plutôt que rien ? » est une question mal posée
 
@@ -157,7 +171,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-184 Prouver Dieu par un livre qui tire son autorité de Dieu, c’est tourner en rond
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Un livre saint employé comme preuve de l’existence de Dieu devant quelqu’un qui en doute
 - **L'objection** (René Descartes (1641) ; Thomas d’Aquin (XIIIe siècle) pour le recours à la raison. Tous deux croyants) : « Dieu existe, car le livre le dit ; le livre dit vrai, car il vient de Dieu. » Pour accepter la seconde phrase, il faut déjà admettre la première. Descartes, croyant, l’écrit aux théologiens de Paris : les incroyants y verraient un cercle. Thomas d’Aquin disait déjà que, face à ceux qui ne reconnaissent pas les mêmes Écritures, il faut recourir à la raison naturelle. De plus, le même raisonnement prouverait aussi bien tous les livres qui se disent révélés, alors qu’ils se contredisent.
@@ -168,6 +182,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Si l’unique garantie de la parole du livre est son origine divine, le lecteur doit déjà accorder l’existence qu’on veut lui prouver. Une enquête indépendante sur les faits donnerait à la preuve un autre fondement.
 - **Entendu dans :** [V-18 à 24:27](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1467s), [V-27 à 28:21](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1701s)
 - **Sources :** S-2174, S-2715, S-2707, S-2716
+
+### O-184, version 2 (lot R-10)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur trouvée. L'attaque rappelle que beaucoup de croyants donnent d'abord des raisons de croire le livre. La défense répond que ce n'est alors plus le raisonnement critiqué.
+- **Réponse, version 2 :** On peut seulement reprocher à l'argument de viser une forme très simple. Beaucoup de croyants ne disent pas « le livre est vrai parce qu'il vient de Dieu, et Dieu existe parce que le livre le dit ». Ils avancent d'abord des raisons de faire confiance au livre : témoignages, histoire, effets sur la vie. Dans ce cas, il n'y a pas de cercle, seulement des raisons à examiner une par une. L'argument ne doit donc pas servir à écarter toute preuve qui cite un texte religieux. Mais il ne le prétend pas : sa cible est précise. Contre une preuve dont la seule garantie est l'origine divine du livre, le reproche de tourner en rond est exact, et des croyants l'ont fait eux-mêmes.
+- **Réplique, version 2 :** S’appuyer sur des témoignages ou des faits que l’on peut contrôler, c’est très bien : le livre devient alors un document que l’on examine comme un autre. Mais ce n’est plus le raisonnement critiqué, où le livre est cru parce qu’il vient de Dieu. Quant aux sens, il est vrai qu’on ne peut pas les justifier sans s’en servir. Cela peut montrer qu’un croyant a le droit de faire confiance à son livre ; cela n’en fait pas une preuve pour celui qui ne partage pas cette confiance. Avec ce seul argument, il devrait accepter tout livre qui se dit divin. Descartes, qui croyait en Dieu, en avait conclu qu’on ne pouvait pas proposer ce raisonnement aux incroyants, et qu’il fallait passer par la raison.
+- **Attaque tentée :** Aucune erreur trouvée : si l'origine divine est la seule garantie du livre, la preuve suppose bien ce qu'elle doit montrer. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** « Dieu existe, car le livre le dit ; le livre dit vrai, car il vient de Dieu » suppose au départ ce qu’il faut prouver. Pour quelqu’un qui doute de Dieu, l’autorité divine du livre est aussi douteuse que Dieu. Cette preuve ne peut donc pas le convaincre, et elle servirait aussi bien à des livres qui se contredisent.
+- **Faits contrôlés :** Descartes tient pour absolument vrai qu'il faut croire en Dieu parce que l'Écriture l'enseigne, et l'Écriture parce qu'elle vient de Dieu ; mais il admet qu'on ne peut le proposer aux infidèles, qui pourraient y voir un cercle. [exact]
+- **Motif de Claude :** Quand la seule garantie du livre est son origine divine, la preuve suppose bien ce qu'elle doit établir devant celui qui doute. Appuyer le livre sur des témoignages contrôlables est un autre raisonnement, que l'argument ne vise pas.
+- **Motif de Codex :** Le sceptique devrait déjà admettre Dieu pour accepter la seule garantie donnée à la parole du livre. Des témoignages vérifiables apporteraient une prémisse indépendante, absente de la preuve examinée.
+- **Sources ajoutées :** S-2174
 
 ## O-185 Dans la Genèse, les eaux sont déjà là avant la première parole
 
