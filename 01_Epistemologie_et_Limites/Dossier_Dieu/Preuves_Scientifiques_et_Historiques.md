@@ -22,7 +22,7 @@ tags: [recherche, dieu, dossier, pour]
 | P-030 | Certains organes du vivant ne peuvent pas s’être formés par étapes | Réfuté |
 | P-031 | L’explosion cambrienne est trop brusque pour l’évolution | Affaibli |
 | P-032 | La mécanique quantique prouve qu’un esprit crée la réalité | Réfuté |
-| P-033 | La résurrection explique le mieux les « faits minimaux » | Ouvert |
+| P-033 | La résurrection explique le mieux les « faits minimaux » | Affaibli (version 2) |
 | P-034 | Le tombeau vide, découvert par des femmes | Affaibli |
 | P-035 | Les apôtres sont morts en martyrs : on ne meurt pas pour un mensonge | Affaibli |
 | P-036 | Un calcul de probabilité rend la résurrection presque certaine | Affaibli |
@@ -146,7 +146,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-033 La résurrection explique le mieux les « faits minimaux »
 
-**Verdict :** Ouvert (juge 1, Claude : affaibli ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : affaibli ; juge 2, Codex : ouvert)
 
 - **Vise :** Dieu chrétien, par la résurrection de Jésus
 - **L'argument** (Gary Habermas, Michael Licona) : Gary Habermas a classé environ 3 400 publications et ne garde que les faits admis par presque tous les spécialistes, croyants ou non. Jésus est mort crucifié. Peu après, ses disciples ont vécu des expériences qu’ils ont prises pour des apparitions. Paul, qui persécutait les chrétiens, a vécu quelque chose de semblable et s’est converti ; on ajoute souvent Jacques, frère de Jésus et d’abord sceptique. La résurrection explique tout cela d’un seul coup, alors que chaque hypothèse naturelle n’en explique qu’une partie.
@@ -159,6 +159,20 @@ tags: [recherche, dieu, dossier, pour]
 - **Textes traduits depuis un témoin ancien :** L-039 (Coran 4,157) ; L-025 (Luc 24,15-16) ; L-033 (1 Corinthiens 15,3-8). Voir [[Traductions_Passages]]
 - **Affirmations remontées à leur origine :** F-03 (Jésus a existé et a été crucifié sous Ponce Pilate) ; F-04 (Des disciples ont dit avoir vu Jésus vivant après sa mort). Voir [[Corpus_Affirmations]]
 - **Sources :** S-367, S-012, S-370
+
+### P-033, version 2 (lot R-03)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque montre que l'accord des spécialistes tient à une phrase vague. La défense s'appuie sur Paul, adversaire devenu témoin, et sur ses rencontres avec Pierre et Jacques.
+- **Critique, version 2 :** L'argument tire sa force d'un accord entre spécialistes croyants et incroyants. Mais cet accord porte sur une phrase vague : des disciples ont vécu des expériences qu'ils ont prises pour des apparitions. Le savant athée Gerd Lüdemann l'accepte, et il y voit de simples visions. Dès qu'on précise, avec un corps touché et des repas partagés, l'accord disparaît. Lydia McGrew, philosophe chrétienne qui croit à la résurrection, juge elle-même que des expériences aussi floues ne suffisent pas à le montrer avec une grande confiance. La comparaison finale est aussi inégale : elle oppose un miracle qui explique tout à des causes naturelles prises une par une, alors qu'elles peuvent s'additionner. Le seul témoin direct qui écrit est Paul ; les « plus de cinq cents » tiennent dans une phrase, et le verbe grec « apparaître » convient aussi à une vision. Il reste une croyance très ancienne et sincère, qu'il faut expliquer, mais pas une preuve que la résurrection l'explique le mieux.
+- **Réplique, version 2 :** Oui, un seul homme écrit ce qu'il a vécu lui-même. Mais c'est le témoin le plus gênant pour une explication par le deuil : Paul combattait ce groupe et n'avait rien à y gagner. Et il n'est pas isolé : il a passé quinze jours chez Pierre et a rencontré Jacques, frère de Jésus, tous deux cités dans sa liste des apparitions. Il pouvait donc vérifier auprès d'eux. Les disciples connaissaient Jésus de près, ce qui rend peu crédible une simple confusion de personne. Chaque cas peut recevoir une cause naturelle, mais une cause différente à chaque fois. Le point de départ compte, c'est vrai ; il compte aussi pour celui qui fixe d'avance le miracle à zéro.
+- **Attaque tentée :** L'accord des spécialistes n'est obtenu qu'en laissant vague le mot « expériences » ; ainsi vidés, ces faits ne permettent plus de préférer la résurrection à des visions. (type : logique, force : forte)
+- **Défense tentée :** Trois faits sont admis bien au-delà des croyants : Jésus est mort crucifié, des disciples ont cru le voir vivant, et Paul, qui persécutait leur groupe, a changé de camp après une expérience semblable. Une seule cause rend compte des trois ; les explications naturelles doivent en réunir plusieurs. Conclusion : pour qui tient l'existence de Dieu pour une vraie possibilité, la résurrection est une explication sérieuse, et ces faits la rendent plus probable qu'avant.
+- **Faits contrôlés :** Lydia McGrew, qui défend la résurrection par la fiabilité des Évangiles, juge que les expériences laissées vagues par la méthode des faits minimaux ne suffisent pas à montrer « avec un haut degré de confiance » que les disciples avaient raison d'y croire. Elle refuse à cette méthode le titre d'argument fort, pas toute valeur. [imprécis] ; Plus les apparitions sont décrites avec richesse, moins il y a d'accord entre spécialistes sceptiques ; plus on les réduit, moins elles soutiennent la conclusion. [exact] ; Le fait retenu par Habermas est que les disciples ont vécu des expériences « qu'ils ont prises pour des apparitions » de Jésus ressuscité ; de même pour Paul, ce qu'il « pensait » être une apparition. [exact] ; Paul dit avoir persécuté l'Église à outrance, puis, trois ans après, être monté à Jérusalem, y être resté quinze jours chez Céphas et n'avoir vu d'autre apôtre que Jacques, le frère du Seigneur. [exact] ; Paul transmet un enseignement qu'il dit avoir reçu (παρέδωκα... ὃ καὶ παρέλαβον) : mort, mise au tombeau, résurrection, apparition à Céphas puis aux Douze. Il cite ensuite plus de cinq cents frères, Jacques, tous les apôtres, et lui-même. Le « que » (ὅτι) de la formule s'arrête au verset 5 : rien ne dit que Jacques en faisait partie, et la dernière apparition est son propre témoignage. Le verbe ὤφθη (« il apparut, fut vu ») sert aussi pour des visions : il ne tranche pas. [imprécis]
+- **Motif de Claude :** L'accord des spécialistes porte sur des expériences vécues, pas sur un corps ressuscité, et des causes naturelles peuvent s'additionner. Une croyance ancienne et la conversion de Paul restent à expliquer, sans que le miracle soit établi comme meilleure explication.
+- **Motif de Codex :** Le cas de Paul résiste à l’explication par le deuil, mais ses rencontres avec Pierre et Jacques ne disent pas ce qu’ils ont vérifié ensemble. Les faits admis laissent ouverte la nature des apparitions et ne suffisent donc pas à classer la résurrection devant les explications combinées.
+- **Sources ajoutées :** S-3053, S-012, S-367, S-3054, S-3055
 
 ## P-034 Le tombeau vide, découvert par des femmes
 

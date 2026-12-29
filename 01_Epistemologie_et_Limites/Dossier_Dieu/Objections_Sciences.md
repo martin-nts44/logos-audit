@@ -21,7 +21,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-079 | Un univers sans premier instant ne laisse aucune place à un créateur | Affaibli |
 | O-080 | La science n'a pas prouvé que l'univers a commencé | Tient |
 | O-081 | L'énergie totale de l'univers est nulle, il n'a rien coûté | Affaibli |
-| O-082 | Le multivers explique le réglage fin sans régleur | Ouvert |
+| O-082 | Le multivers explique le réglage fin sans régleur | Affaibli (version 2) |
 | O-083 | Un univers immense et presque partout mortel n'est pas fait pour nous | Ouvert |
 | O-084 | L'évolution explique le vivant sans concepteur | Affaibli |
 | O-085 | Des organes mal conçus contredisent un concepteur direct | Tient |
@@ -137,7 +137,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-082 Le multivers explique le réglage fin sans régleur
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** L'argument du réglage fin en faveur d'un créateur
 - **L'objection** (Steven Weinberg, Leonard Susskind, Martin Rees) : Plusieurs constantes de la physique semblent tomber dans une plage étroite qui permet la vie : c'est le « réglage fin ». S'il existe un très grand nombre d'univers aux constantes différentes, il est normal que certains permettent la vie. Et nous ne pouvons nous trouver que dans l'un de ceux-là. Le physicien Steven Weinberg compare cela à Darwin : une apparence de réglage, sans régleur bienveillant.
@@ -149,6 +149,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. Le multivers n'est pas observé et sa valeur comme explication est contestée, mais l'objection de la faute de raisonnement l'est tout autant. Chaque camp s'appuie sur une hypothèse que l'autre peut raisonnablement refuser.
 - **Entendu dans :** [V-04 à 23:33](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1413s), [V-08 à 5:27](https://www.youtube.com/watch?v=pbNWOS67Go8&t=327s), [V-08 à 5:45](https://www.youtube.com/watch?v=pbNWOS67Go8&t=345s), [V-08 à 6:01](https://www.youtube.com/watch?v=pbNWOS67Go8&t=361s), [V-18 à 14:50](https://www.youtube.com/watch?v=eiurNQntyqQ&t=890s), [V-20 à 2:02](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=122s), [V-22 à 3:53](https://www.youtube.com/watch?v=lB54ddOWvIA&t=233s), [V-22 à 15:04](https://www.youtube.com/watch?v=lB54ddOWvIA&t=904s)
 - **Sources :** S-028, S-235
+
+### O-082, version 2 (lot R-02)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque rappelle que Weinberg écrit « peut expliquer » et avoue une confiance bien moindre que pour Darwin. La défense ajoute sa prévision réussie sur la constante cosmologique.
+- **Réponse, version 2 :** La comparaison avec Darwin est coupée trop tôt. Steven Weinberg écrit que le multivers « peut » expliquer le réglage, pas qu’il l’explique. Et juste après, il prévient : il y a une grande différence de confiance entre les deux. L’évolution par sélection naturelle est établie ; sur le multivers, il conseille de garder l’esprit ouvert et note que les savants sont très partagés. L’argument repose donc sur un « si » : s’il existe énormément d’univers, et si leurs constantes varient assez, alors le nôtre n’étonne plus. Aucun de ces deux « si » n’est vérifié. L’argument montre qu’un régleur n’est pas la seule réponse imaginable. Il ne montre pas que le réglage est expliqué, et l'on peut demander si la machine à univers ne devrait pas être réglée elle aussi.
+- **Réplique, version 2 :** Le multivers a déjà servi à faire une prévision risquée. En 1987, Weinberg calcule que la constante cosmologique, si elle varie d'un univers à l'autre, ne peut pas dépasser une certaine valeur. Avant sa mesure, ses collègues et lui écrivent qu'une valeur beaucoup trop petite ruinerait leur explication. On la mesure ensuite : elle n'est pas nulle, et pas trop petite, même si Weinberg la trouve encore un peu basse. L'hypothèse d'un régleur n'a pas, à notre connaissance, donné de chiffre comparable. Pour la machine à univers, il faut encore montrer qu'elle a des réglages aussi étroits : la question est ouverte, pas perdue. Enfin, le reproche du joueur est contesté, car nous ne pouvions observer qu'un univers où la vie est possible. Le régleur n'est donc pas la seule explication en course.
+- **Attaque tentée :** Le titre dit que le multivers « explique » ; Weinberg écrit qu’il « peut » expliquer, et il marque aussitôt la grande différence de certitude avec Darwin. L’argument reste conditionnel, donc sans erreur décisive. (type : source, force : moyenne)
+- **Défense tentée :** S'il existe un très grand nombre d'univers aux constantes variées, il est normal que certains permettent la vie, et nous ne pouvons nous trouver que dans l'un d'eux. Le réglage apparent n'exige alors aucun régleur. Cette idée n'est pas une pure échappatoire : elle est suggérée par l'inflation et la théorie des cordes, et elle a déjà pris un risque réussi sur la constante cosmologique. Elle offre donc une explication rivale sérieuse, non établie.
+- **Faits contrôlés :** Dans la même phrase où il compare avec Darwin et Wallace, Weinberg écrit que le paysage des cordes « peut » (may) expliquer pourquoi les constantes permettent la vie sans créateur bienveillant. [exact] ; Quelques lignes plus loin, Weinberg reconnaît une grande différence de confiance : l’évolution est établie, alors que sur le multivers il convient de garder l’esprit ouvert. [exact] ; Weinberg raconte en 2005 qu’avant la mesure, Martel, Shapiro et lui avaient fourni un argument fort pour abandonner l’explication par le multivers si la valeur se révélait trop petite. La valeur mesurée ne l’était pas trop, mais il ajoute aussitôt qu’elle est « encore un peu basse » : une valeur aussi petite n’avait que 12 % de chances d’être observée, puis 15,6 % après un nouveau calcul, et 7,2 % avec un autre réglage. [imprécis] ; Vilenkin écrit que la valeur non nulle de la constante cosmologique a été prédite par ce type de raisonnement bien avant d’être observée. Il précise que ces prédictions sont statistiques, et il est lui-même l’un des auteurs de ces calculs. [exact] ; Beaucoup de physiciens pensent que l’inflation jointe à la théorie des cordes suggère une version précise du multivers ; mais ces scénarios concrets sont extrêmement difficiles à tester. [exact]
+- **Motif de Claude :** L'existence de nombreux univers aux constantes variées n'est pas établie, donc le réglage n'est pas « expliqué ». Il reste que le régleur n'est pas la seule explication possible, ce qui prive l'argument adverse d'une conclusion automatique.
+- **Motif de Codex :** La prévision sur la constante cosmologique donne du poids à l’hypothèse. Elle ne montre pas que les univers sont assez nombreux et leurs constantes assez variées pour rendre probable l’apparition de la vie quelque part.
+- **Sources ajoutées :** S-3038, S-3039, S-028
 
 ## O-083 Un univers immense et presque partout mortel n'est pas fait pour nous
 

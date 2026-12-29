@@ -27,7 +27,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-110 | Personne n'a vécu 900 ans | Tient |
 | O-111 | Abraham ne pouvait pas avoir de chameaux | Affaibli |
 | O-112 | Moïse n'a pas écrit les cinq premiers livres | Tient |
-| O-113 | Yahvé était d'abord un dieu parmi d'autres, avec une épouse | Ouvert |
+| O-113 | Yahvé était d'abord un dieu parmi d'autres, avec une épouse | Ouvert (version 2) |
 | O-114 | Le livre de Daniel a été écrit après les événements qu'il « prédit » | Tient |
 | O-115 | La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée | Tient |
 | O-116 | Le livre d'Isaïe a plusieurs auteurs, et Cyrus n'était pas prédit | Affaibli |
@@ -227,7 +227,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-113 Yahvé était d'abord un dieu parmi d'autres, avec une épouse
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Le monothéisme (un seul Dieu) comme révélation reçue dès l'origine d'Israël
 - **L'objection** (William Dever et Mark S. Smith pour le dossier historique ; version populaire très courante en ligne) : Des inscriptions hébraïques des IXe et VIIIe siècles av. J.-C., à Kuntillet Ajrud, bénissent par Yahvé et par « Ashéra », nom d'une déesse. Dans Deutéronome 32.8, un manuscrit de Qumrân dit que le Très-Haut partagea les nations selon le nombre des « fils de Dieu » ; le texte hébreu courant porte « fils d'Israël ». Le Psaume 82 montre Dieu jugeant au milieu des dieux. Le Dieu unique serait donc le produit d'une lente évolution humaine, pas d'une révélation.
@@ -239,6 +239,21 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-12 à 38:56](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=2336s)
 - **Textes traduits depuis un témoin ancien :** L-006 (Exode 20,2-6 et 20,13-17) ; L-009 (Deutéronome 32,8-9). Voir [[Traductions_Passages]]
 - **Sources :** S-274, S-275, S-269
+
+### O-113, version 2 (lot R-03)
+
+**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque sépare l'histoire d'une croyance et sa vérité : « pas d'une révélation » ne suit pas. La défense ajoute la collecte d'Éléphantine et limite la conclusion à un Dieu unique connu dès l'origine.
+- **Argument corrigé :** Des inscriptions hébraïques des IXe et VIIIe siècles av. J.-C., à Kuntillet Ajrud, bénissent par Yahvé et par « son Ashéra », une déesse ou l'objet sacré qui porte son nom. Dans Deutéronome 32.8, un manuscrit de Qumrân dit que le Très-Haut partagea les nations selon le nombre des « fils de Dieu » ; le texte hébreu courant porte « fils d'Israël ». Le Psaume 82 montre Dieu jugeant au milieu des dieux. Le Dieu unique serait donc le produit d'une lente évolution humaine, pas d'une révélation.
+- **Réponse, version 2 :** Les faits cités sont sérieux : les inscriptions de Kuntillet Ajrud existent, et « fils de Dieu » se lit bien dans un manuscrit de Qumrân. L'erreur est dans le dernier pas. Une histoire lente montre comment une idée est venue, pas si elle est vraie, ni si Dieu y a eu part. Mark Smith, cité ici comme appui, décrit cette même évolution ; selon un recenseur, il se range pourtant du côté des croyants critiques. De plus, les inscriptions disent ce que des gens pratiquaient. La Bible le dit aussi, puisqu'elle dénonce le culte d'Ashéra. Elles ne disent pas ce que tous croyaient. L'argument touche donc une thèse précise, celle d'un monothéisme clair et complet dès le début d'Israël. Il ne touche pas une révélation progressive, et il ne peut pas conclure « pas d'une révélation ».
+- **Réplique, version 2 :** L'explication par l'infidélité suppose qu'une règle claire existait déjà et qu'on la violait. Or à Éléphantine, on ne voit pas des coupables qui se cachent : une liste tenue avec soin nomme plus de cent donateurs de la garnison juive, puis partage l'argent entre YHW, Eshembéthel et Anatbéthel, trois dieux, ou trois aspects d'un seul selon certains. Le Temple de Jérusalem lui-même a abrité une idole d'Ashéra, selon la Bible. Et le vieux poème de Deutéronome 32 a été changé : là où un rouleau de Qumrân lit « fils de Dieu », le texte courant lit « fils d'Israël ». On retouche rarement un texte qui ne gêne personne. L'argument ne prouve pas que Dieu n'existe pas ; il touche l'idée d'un Dieu unique connu dès l'origine d'Israël.
+- **Attaque tentée :** La conclusion « pas d'une révélation » ne suit pas : montrer qu'une croyance s'est formée lentement ne dit pas si Dieu y est pour quelque chose. Seule la version « reçue en une fois dès l'origine » est touchée. (type : logique, force : forte)
+- **Défense tentée :** Les traces les plus anciennes montrent Yahvé au milieu d'autres êtres divins : bénédictions par Yahvé et « son Ashéra », nations partagées selon les « fils de Dieu », idole d'Ashéra dans le Temple. Vers 400 av. J.-C. encore, la garnison juive d'Éléphantine partage une collecte entre YHW et deux autres divinités. Le monothéisme strict est donc l'aboutissement d'une histoire, pas un point de départ connu de tout Israël.
+- **Faits contrôlés :** Smith termine The Memoirs of God par une postface où il parle un peu de sa foi et de l'inspiration ; le recenseur y voit un « critique croyant ». Source de seconde main : une recension. [exact] ; Vers 400 av. J.-C., une liste de la garnison judéenne d'Éléphantine répartit 31 karsh et 8 sicles : 12 karsh et 6 sicles pour YHW, 7 karsh pour Eshembéthel, 12 karsh pour Anatbéthel (il manque 2 sicles au compte). L'en-tête, lui, dit que l'argent est donné « à YHW le dieu » (ליהו אלהא) seulement ; l'éditeur juge le sens de ce mélange incertain. [exact] ; La portée d'Éléphantine est discutée. Pour Anatbéthel et Eshembéthel, les dieux de la liste : autres dieux adorés à côté de Yahvé, ou simples aspects de Yahvé. Le choix « épouse ou aspect de Yahvé » porte sur Anat-Yahu, nommée dans un autre papyrus (AP 44). [imprécis]
+- **Motif de Claude :** Les inscriptions et la variante de Deutéronome 32.8 pèsent contre un monothéisme clair dès l'origine. Mais une évolution lente n'exclut pas une révélation, et une pratique attestée ne dit pas ce que tous tenaient pour la règle.
+- **Motif de Codex :** Les dons publics et la présence d’une idole au Temple rendent plausible que la règle du Dieu unique se soit imposée tardivement. Pour y voir des écarts à une révélation déjà reçue, il faut établir l’ancienneté de cette règle, que les témoignages sur les cultes ne permettent pas de dater.
+- **Sources ajoutées :** S-3044, S-3045, S-3046
 
 ## O-114 Le livre de Daniel a été écrit après les événements qu'il « prédit »
 

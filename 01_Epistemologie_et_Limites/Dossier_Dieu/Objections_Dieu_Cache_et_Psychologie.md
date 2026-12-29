@@ -16,13 +16,13 @@ tags: [recherche, dieu, dossier, contre]
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
 | O-026 | Des gens sincères ne croient pas, sans faute de leur part | Tient |
-| O-027 | La croyance en Dieu suit la carte du monde | Ouvert |
+| O-027 | La croyance en Dieu suit la carte du monde | Ouvert (version 2) |
 | O-028 | Que deviennent ceux qui n’ont jamais entendu parler de Jésus ? | Tient |
 | O-029 | S’il existait, Dieu pourrait se montrer clairement | Ouvert |
-| O-030 | Dieu se tait même pour ceux qui le cherchent de tout leur cœur | Ouvert |
+| O-030 | Dieu se tait même pour ceux qui le cherchent de tout leur cœur | Affaibli (version 2) |
 | O-031 | Les premiers humains n’avaient pas l’idée d’un Dieu unique | Ouvert |
 | O-032 | Les religions se contredisent, donc elles sont sans doute toutes fausses | Affaibli |
-| O-033 | Des gens aussi intelligents et honnêtes que vous pensent le contraire | Ouvert |
+| O-033 | Des gens aussi intelligents et honnêtes que vous pensent le contraire | Affaibli (version 2) |
 | O-034 | « Vous êtes déjà athée de tous les autres dieux, j’en retire un de plus » | Affaibli |
 | O-035 | Tous les anciens dieux sont morts, le vôtre suivra | Affaibli |
 | O-036 | Né ailleurs, vous auriez une autre religion | Affaibli |
@@ -57,7 +57,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-027 La croyance en Dieu suit la carte du monde
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu aimant qui voudrait être connu de tous les humains dès cette vie
 - **L'objection** (Stephen Maitzen, 2006) : L’Arabie saoudite compte au moins 95 % de croyants en un Dieu unique ; la Thaïlande, bouddhiste à 95 %, en compte au plus 5 % (chiffres de Maitzen). Les raisons données pour expliquer l’incroyance, comme un cœur mal disposé ou le besoin de mûrir, ne peuvent pas être vingt fois plus fréquentes d’un pays à l’autre. Si la religion est un produit de l’histoire et de la culture, cette carte est exactement ce qu’on attend. Elle est donc un indice contre un Dieu qui voudrait être connu de tous.
@@ -68,6 +68,21 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** La transmission sociale explique une part du regroupement même si Dieu existe. La persistance des écarts reste gênante pour une connaissance universelle dès cette vie.
 - **Entendu dans :** [V-12 à 28:08](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=1688s), [V-20 à 20:53](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1253s)
 - **Sources :** S-185, S-194
+
+### O-027, version 2 (lot R-02)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** Le chiffre central était faux : « 5 % de croyants en Thaïlande » était déduit de l'étiquette bouddhiste, et une enquête directe trouve 48 %. L'argument est corrigé avec les vrais chiffres.
+- **Argument corrigé :** La croyance en Dieu se regroupe par pays. Dans une enquête du Pew Research Center publiée en 2023, 99 % des adultes d’Indonésie disent croire en Dieu, contre 48 % en Thaïlande et 44 % au Cambodge. Les raisons données pour expliquer l’incroyance, comme un cœur mal disposé ou le besoin de mûrir, ne suivent pas les frontières. Si la religion est un produit de l’histoire et de la culture, cette carte est ce qu’on attend. Elle est donc un indice contre un Dieu qui voudrait être connu de tous.
+- **Réponse, version 2 :** Appartenir à une religion et croire en Dieu sont deux choses différentes : près de la moitié des Thaïlandais, presque tous bouddhistes, disent croire en Dieu. Le mot « Dieu » ne désigne d’ailleurs pas la même chose partout. Surtout, la manière dont une croyance se transmet ne dit pas si elle est vraie : on apprend aussi les sciences dans certains pays plus que dans d’autres. Un croyant peut dire que Dieu passe par des humains, pour les associer à son œuvre, et qu’il ne juge pas chacun sur ce qu’il n’a pas pu connaître. Beaucoup de traditions l’enseignent. L’argument ne vaut donc que contre un Dieu qui exigerait de tous, dès cette vie, la même croyance.
+- **Réplique, version 2 :** Un écart de 99 à 44 entre pays d'une même région demande une explication. Dire que Dieu passe par les humains explique le regroupement, mais au prix d'une question : pourquoi faire dépendre d'un voisin ce que l'on dit être le plus important ? Dieu pouvait donner à tous l'essentiel, puis laisser les humains se transmettre le reste. C'est d'ailleurs ce que Paul affirme : ce que l'on peut connaître de Dieu est manifeste pour les hommes. La carte s'accorde mal avec cette phrase. La réponse la plus solide, celle d'un salut ouvert à tous sans condition de croyance, réduit l'injustice, mais elle renonce à un Dieu qui veut être connu de tous dès maintenant.
+- **Attaque tentée :** Le chiffre « au plus 5 % » de croyants en Thaïlande est faux : il est déduit de l’étiquette bouddhiste, alors qu’une enquête directe trouve 48 % d’adultes qui disent croire en Dieu. (type : fait, force : forte)
+- **Défense tentée :** La croyance en Dieu se regroupe par pays : dans une enquête publiée en 2023, 99 % des adultes en Indonésie disent croire en Dieu, contre 48 % en Thaïlande et 44 % au Cambodge. La mauvaise volonté ou le besoin de mûrir ne se répartissent pas selon les frontières ; la transmission par la famille et la culture, si. Cette carte est donc plus attendue si la religion vient des humains que si un Dieu veut être connu de tous dès cette vie. C'est un indice, pas une preuve.
+- **Faits contrôlés :** 48 % des adultes de Thaïlande répondent oui à « Croyez-vous en Dieu, ou non ? » (50 % répondent non). La question ne dit pas de quel Dieu il s’agit. [exact] ; Parmi les bouddhistes thaïlandais, 37 % de ceux qui ont fini le secondaire et 45 % des moins instruits disent croire en Dieu ; le tableau complet donne 42 % pour l’ensemble des bouddhistes du pays. [exact] ; Maitzen écrit que la Thaïlande est bouddhiste à 95 % « et donc » croyante en un Dieu à 5 % au plus : le chiffre est déduit de l’appartenance religieuse, pas mesuré. [exact] ; Selon l’enquête Pew publiée en 2023, 99 % des adultes disent croire en Dieu en Indonésie, 48 % en Thaïlande et 44 % au Cambodge. Le plafond de 5 % est donc démenti pour la croyance déclarée. Limite : la question ne définit pas « Dieu », alors que Maitzen parle d’un Dieu personnel et créateur, et Pew note que peu de bouddhistes sont tout à fait certains de cette croyance. [exact] ; Maitzen déduit ses 5 % de la part de bouddhistes. Baker-Hytch (2016) répond que la répartition inégale est à peu près aussi probable avec Dieu que sans lui, à condition que le sort éternel ne dépende pas de ce que l’on croit à sa mort, hypothèse qu’il juge bien plus probable que son contraire si Dieu existe. [exact]
+- **Motif de Claude :** La carte inégale de la croyance est un indice réel contre un Dieu voulant être connu de tous dès maintenant. Son poids dépend d'une prémisse disputée : un tel Dieu passerait-il ou non par la transmission humaine, avec ses retards ?
+- **Motif de Codex :** L’enquête porte bien sur la croyance, mais le mot « Dieu » peut changer de sens selon le pays. La force de l’écart dépend de ce qu’on pense qu’un Dieu aimant voudrait faire reconnaître à chacun malgré ces différences de culture.
+- **Sources ajoutées :** S-3036, S-3037, S-185
 
 ## O-028 Que deviennent ceux qui n’ont jamais entendu parler de Jésus ?
 
@@ -101,7 +116,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-030 Dieu se tait même pour ceux qui le cherchent de tout leur cœur
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu qui promet d’être trouvé par ceux qui le cherchent sincèrement
 - **L'objection** (Variante de l’argument de J. L. Schellenberg, fréquente dans les récits de perte de la foi) : Jésus promet : « Cherchez, et vous trouverez », car « celui qui cherche trouve » (Matthieu 7.7-8). Pourtant, des croyants prient pendant des années sans rien sentir, et certains perdent la foi après avoir tout essayé. Mère Teresa décrit dans ses lettres environ 45 ans de vide et une « terrible séparation » d’avec Dieu. Un père aimant ne reste pas muet devant un enfant qui l’appelle, surtout quand cet enfant souffre.
@@ -114,6 +129,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-04 à 1:13:08](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=4388s), [V-09 à 25:44](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1544s)
 - **Textes traduits depuis un témoin ancien :** L-078 (L’homme et son dieu (ETCSL 5.2.4), lignes 28 à 32, 98 et 100 à 105 : la plainte). Voir [[Traductions_Passages]]
 - **Sources :** S-185, S-189, S-207
+
+### O-030, version 2 (lot R-03)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque retire l'exemple de Mère Teresa, qui disait avoir entendu Jésus en 1946 et a gardé la foi. La défense s'appuie sur ceux qui ont cherché et ne croient plus.
+- **Réponse, version 2 :** L'exemple de Mère Teresa est mal choisi. Elle disait avoir vécu en 1946 des expériences très fortes et entendu la voix de Jésus. Le vide est venu après, avec un court répit, et elle a gardé sa vie religieuse jusqu'à sa mort. Son cas montre une présence qui n'est plus ressentie, pas un Dieu resté muet devant quelqu'un qui le cherche. Le texte de Matthieu ne promet pas non plus une sensation : la suite dit que le Père donnera « de bonnes choses » à ceux qui demandent. L'argument confond donc ne rien sentir et ne rien trouver. Mais il garde sa force pour un autre cas, qu'il cite trop vite : ceux qui ont cherché sincèrement et ont fini par ne plus croire. C'est ce cas qu'il faudrait documenter.
+- **Réplique, version 2 :** Le texte guide la lecture : juste après la promesse, Jésus parle d'un père à qui son enfant demande du pain. On comprend un secours que l'enfant peut reconnaître, pas une réponse qu'il ne remarquera jamais. Dire « ce sera après la mort » reste possible, mais la promesse n'aide alors plus celui qui cherche aujourd'hui. Quant à la sincérité, la mettre en doute chaque fois que la recherche échoue, c'est décider la réponse d'avance. Le cas le plus fort n'est pas celui de Mère Teresa, qui a gardé la foi : c'est celui des anciens croyants qui aimeraient croire encore et n'y arrivent plus. La « nuit obscure » explique l'épreuve de ceux qui restent ; elle n'explique pas ceux que cette nuit a fait partir.
+- **Attaque tentée :** L'exemple principal ne montre pas ce qu'on lui fait dire : Mère Teresa disait avoir entendu la voix de Jésus en 1946, avant ses années de vide. Le cas de ceux qui cherchent et perdent la foi reste entier, donc l'erreur n'est pas décisive. (type : fait, force : moyenne)
+- **Défense tentée :** Jésus promet sans réserve que « celui qui cherche trouve », et compare Dieu à un père qui ne donne pas une pierre à l'enfant qui demande du pain. Or des gens cherchent longtemps, sans mauvaise volonté visible, et perdent une foi qu'ils voudraient retrouver. Soit la promesse, prise au sens ordinaire, est démentie, soit on la redéfinit au point qu'aucune vie humaine ne pourrait la démentir.
+- **Faits contrôlés :** En 1946, dans un train vers Darjeeling, Mère Teresa a vécu ce qu'elle appelait « un appel dans l'appel » : des expériences mystiques intenses, dont la voix de Jésus. L'article ajoute que ce souvenir a rendu les années de vide encore plus déroutantes. [exact] ; Le passage de Matthieu 7, 7-11 se termine par la promesse que le Père donnera « de bonnes choses à ceux qui les lui demandent ». [exact] ; La promesse est générale (« quiconque demande reçoit, celui qui cherche trouve ») et suivie de l'image du père qui ne donne pas une pierre à son fils qui demande du pain. [exact] ; Parmi les cas sur lesquels Schellenberg s'appuie pour dire qu'il existe des non-croyants sans mauvaise volonté figurent ceux qui ont perdu la foi et ne demanderaient qu'à la retrouver. [exact]
+- **Motif de Claude :** Mère Teresa a gardé la foi après des expériences fortes, et Matthieu ne promet pas une sensation : ne rien sentir n'est pas ne rien trouver. L'objection garde sa force pour les chercheurs sincères qui finissent par ne plus croire.
+- **Motif de Codex :** Mère Teresa rapporte avoir entendu Jésus avant les années de silence, et la promesse ne précise pas que sa présence sera toujours ressentie. Le cas plus probant de ceux qui cherchent encore sans parvenir à croire reste sans témoignage détaillé dans le texte.
+- **Sources ajoutées :** S-3050, S-3051, S-185
 
 ## O-031 Les premiers humains n’avaient pas l’idée d’un Dieu unique
 
@@ -149,7 +178,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-033 Des gens aussi intelligents et honnêtes que vous pensent le contraire
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** La certitude d’avoir raison contre les autres religions et contre les incroyants, pas l’existence de Dieu elle-même
 - **L'objection** (Richard Feldman, 2007 ; J. L. Schellenberg, 2000) : Sur Dieu, des personnes également informées, intelligentes et sincères arrivent à des conclusions opposées. Quand deux bons élèves trouvent deux résultats différents à la même addition, aucun ne devrait rester sûr de lui avant d’avoir vérifié. Ici, il n’existe pas de moyen neutre de vérifier. Il faudrait donc suspendre son jugement, et le croyant devrait devenir agnostique.
@@ -159,6 +188,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Faut-il suspendre son jugement face à un désaccord entre gens compétents ? Les philosophes eux-mêmes sont divisés sur cette règle. Elle touche aussi l'athée, et le croyant peut contester que les deux camps aient les mêmes données.
 - **Motif du juge 2 :** Un désaccord entre interlocuteurs compétents donne des raisons de réduire sa certitude. Il ne rend pas obligatoire la suspension de tout jugement lorsque les éléments accessibles à chacun diffèrent.
 - **Sources :** S-191
+
+### O-033, version 2 (lot R-03)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. La défense resserre la conclusion : baisser sa confiance, pas devenir agnostique.
+- **Réponse, version 2 :** L'argument repose sur une règle : face à un égal qui pense le contraire, il faut suspendre son jugement. Mais des philosophes également compétents sont en désaccord sur cette règle. Si on l'applique à elle-même, il faut donc la suspendre aussi. Ses défenseurs répondent qu'elle fait exception pour elle-même, ce qui demande une raison de plus. L'exemple de l'addition aide moins qu'il ne semble : on s'y arrête parce qu'on peut refaire le calcul ensemble. Sur Dieu, le texte dit justement que cette vérification n'existe pas. Enfin, un désaccord peut demander de baisser sa certitude sans obliger à ne plus rien croire. L'argument reste une bonne leçon de modestie pour les deux camps, sans prouver que l'agnosticisme est obligatoire.
+- **Réplique, version 2 :** Qu'une règle soit discutée ne la rend pas fausse : au pire, on doit la tenir elle aussi avec prudence, ce qui va dans le même sens. Quant à l'expérience intérieure, elle existe dans des religions qui se contredisent. Plantinga reconnaît lui-même que sa défense vaudrait aussi pour les fidèles d'autres religions. Si chacun peut dire « moi, j'ai vu », cette phrase ne permet pas de savoir qui a vu juste. Il faudrait une raison que l'autre puisse contrôler. Enfin, en politique et en morale, nous gardons nos convictions parce qu'il faut agir ; cela justifie d'agir, pas d'être certain. L'argument ne demande pas d'abandonner sa foi, mais de cesser de tenir pour évident que les autres se trompent.
+- **Attaque tentée :** Pas d'erreur décisive : le raisonnement se tient si l'on accepte la règle de l'égal poids. Cette règle est très contestée, et elle vise aussi celui qui l'énonce, mais ses défenseurs ont des réponses. (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** Si des personnes aussi informées, intelligentes et sincères que moi concluent le contraire, et si je n'ai aucune raison indépendante de croire qu'elles se trompent plus que moi, je dois baisser ma confiance. Sur Dieu, ce désaccord dure depuis des siècles et suit souvent le lieu de naissance. La certitude d'avoir raison, religieuse ou athée, n'est donc pas justifiée ; une croyance prudente peut l'être.
+- **Faits contrôlés :** L'auto-réfutation est présentée comme une objection importante contre la règle du poids égal et les règles proches ; l'article cite huit auteurs ou groupes de travaux qui la portent et neuf qui y répondent. [exact] ; Plantinga admet que la même défense pourrait bien valoir pour les fidèles d'autres religions qui tiennent leur foi pour la seule vraie. [exact] ; Des défenseurs de la règle répondent que se retourner contre elle-même ne la rend pas fausse ; mais l'article concède que, dans certaines circonstances, on ne pourrait alors plus y croire raisonnablement. [imprécis]
+- **Motif de Claude :** L'obligation de suspendre son jugement ne suit pas : la règle est elle-même disputée entre égaux, et l'addition se vérifie alors que Dieu non. La leçon contre une certitude tranquille reste debout, pas le devoir de devenir agnostique.
+- **Motif de Codex :** Le désaccord entre personnes aussi bien informées donne une raison de revoir sa certitude. La réplique admet elle-même qu’on peut le faire en gardant la foi, alors que l’argument exige de devenir agnostique.
+- **Sources ajoutées :** S-3041, S-191
 
 ## O-034 « Vous êtes déjà athée de tous les autres dieux, j’en retire un de plus »
 

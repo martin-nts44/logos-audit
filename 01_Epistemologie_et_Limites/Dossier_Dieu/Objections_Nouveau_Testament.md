@@ -34,12 +34,12 @@ tags: [recherche, dieu, dossier, contre]
 | O-142 | Constantin et Nicée auraient inventé la divinité de Jésus et choisi la Bible | Réfuté |
 | O-143 | La divinité de Jésus aurait grandi avec le temps | Affaibli |
 | O-144 | L’Église aurait caché les autres évangiles | Affaibli |
-| O-145 | Tombeau vide et apparitions : vol, erreur ou visions de deuil | Ouvert |
+| O-145 | Tombeau vide et apparitions : vol, erreur ou visions de deuil | Ouvert (version 2) |
 | O-146 | Aucun témoignage ne suffit pour croire un miracle | Affaibli |
 | O-147 | D’autres faiseurs de miracles antiques : Apollonios, Vespasien | Affaibli |
 | O-148 | Le martyre des apôtres est mal attesté | Tient |
 | O-149 | La Trinité n’est pas dans la Bible | Ouvert |
-| O-150 | Punir un innocent à la place des coupables est injuste | Ouvert |
+| O-150 | Punir un innocent à la place des coupables est injuste | Tient (version 2) |
 
 ## O-126 Jésus n’a jamais existé
 
@@ -364,7 +364,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-145 Tombeau vide et apparitions : vol, erreur ou visions de deuil
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Argument historique en faveur de la résurrection de Jésus
 - **L'objection** (Hermann Reimarus (corps volé, XVIIIe siècle), David Strauss (visions, XIXe siècle), Gerd Lüdemann, Bart Ehrman) : Un tombeau vide a des causes ordinaires : corps déplacé ou volé, erreur de tombe, histoire née plus tard. Les Romains laissaient souvent les crucifiés sans sépulture. Les apparitions peuvent être des visions de deuil : 30 à 60 % des endeuillés disent percevoir le défunt, et 14 à 26 % le voir. Chacune de ces causes est plus banale qu’un mort revenu à la vie.
@@ -376,6 +376,21 @@ tags: [recherche, dieu, dossier, contre]
 - **Textes traduits depuis un témoin ancien :** L-039 (Coran 4,157) ; L-025 (Luc 24,15-16) ; L-033 (1 Corinthiens 15,3-8) ; L-087 (Évangile de Pierre 35-42). Voir [[Traductions_Passages]]
 - **Affirmations remontées à leur origine :** F-04 (Des disciples ont dit avoir vu Jésus vivant après sa mort). Voir [[Corpus_Affirmations]]
 - **Sources :** S-307, S-308, S-286, S-287
+
+### O-145, version 2 (lot R-03)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque montre que deux des causes s'excluent et que « souvent » est trop fort pour les crucifiés sans sépulture. La défense additionne les causes et répond sur Paul et sur les groupes.
+- **Argument corrigé :** Un tombeau vide a des causes ordinaires : corps déplacé ou volé, erreur de tombe, histoire née plus tard. Les Romains laissaient parfois les crucifiés sans sépulture. Les apparitions peuvent être des visions de deuil : 30 à 60 % des endeuillés disent percevoir le défunt, et 14 à 26 % le voir. Chacune de ces causes est plus banale qu’un mort revenu à la vie.
+- **Réponse, version 2 :** Dire que chaque cause est plus banale qu'un mort revenu à la vie est vrai, mais ne suffit pas. Il faut encore qu'elles expliquent ensemble ce que l'on sait. Or deux d'entre elles s'excluent : si le corps est resté sans sépulture, il n'y a ni tombe vide, ni erreur de tombe, ni vol. L'étude de Cook montre que les gouverneurs avaient le choix, et Josèphe écrit que les Juifs enterraient les crucifiés avant le coucher du soleil. Enfin, les chiffres sur le deuil concernent des proches endeuillés, donc pas Paul, qui était un adversaire. Reste une version plus solide : plusieurs causes ordinaires qui s'additionnent. Elle n'est pas réfutée, mais elle doit être défendue comme un ensemble.
+- **Réplique, version 2 :** Additionner des causes n'est pas une faiblesse quand chacune est courante : la plupart des grands événements ont plusieurs causes. Paul n'était pas en deuil, c'est vrai, mais il écrit des années après les faits et parle d'une révélation, sans décrire de corps. Pour les groupes, nous n'avons aucun récit signé d'un membre : surtout une liste transmise par Paul. Or des perceptions partagées existent : des familles en deuil disent sentir ensemble la présence d'un enfant mort, sans le voir, et au Caire, à partir de 1968, des foules ont dit voir la Vierge alors que des voisins ne voyaient qu'une lumière. Quant à l'idée de résurrection, ces disciples l'attendaient déjà pour la fin des temps : elle donnait un sens tout prêt à ce qu'ils vivaient.
+- **Attaque tentée :** L'argument compare chaque cause prise seule à une résurrection, alors qu'il faut comparer ce que l'ensemble des causes explique ; et deux de ses causes s'annulent, car un crucifié laissé sans sépulture n'a pas de tombeau à trouver vide. Pas d'erreur décisive : la version cumulée évite ce défaut. (type : logique, force : moyenne)
+- **Défense tentée :** Aucune cause ordinaire n'a besoin de tout expliquer seule. Un corps dont on perd la trace, une ou deux visions marquantes (Pierre en deuil, Paul en crise), puis des récits qui grandissent en passant de bouche en bouche : chaque étape est connue ailleurs. Conclusion : à celui qui n'admet pas déjà un Dieu qui agit, les textes ne donnent pas de quoi préférer un retour à la vie à cette suite de causes connues.
+- **Faits contrôlés :** Selon le résumé de Cook, les autorités provinciales avaient le choix, et les textes grecs et romains montrent les deux cas : corps laissés à se décomposer sur place, corps enterrés. [exact] ; Josèphe dit que les Juifs prenaient tant soin des sépultures qu'ils descendaient et enterraient avant le coucher du soleil même les condamnés mis en croix (τοὺς ἐκ καταδίκης ἀνεσταυρωμένους πρὸ δύντος ἡλίου καθελεῖν τε καὶ θάπτειν). Il décrit une coutume juive, en racontant des corps jetés sans sépulture par les Iduméens ; il ne parle pas de l'accord des Romains. [exact] ; Une étude citée décrit, chez des familles mexicaines-américaines ayant perdu un enfant, une « présence ressentie » partagée en famille, recherchée et entretenue par des rites. Il s'agit d'une présence ressentie, pas d'une vision de groupe, et la même revue cite aussi une famille en désaccord sur ces perceptions. [imprécis] ; À Zeitoun (Le Caire, du 2 avril 1968 au 29 mai 1971), des foules ont dit voir la Vierge ; souvent, d'autres personnes présentes ne voyaient rien, ou seulement une lumière. L'origine du phénomène reste discutée. [exact]
+- **Motif de Claude :** L'absence de sépulture et l'erreur de tombe s'excluent, mais d'autres combinaisons ordinaires restent possibles, sans être établies. Le jugement final dépend de ce que l'on accorde d'avance au miracle face à une addition de causes banales.
+- **Motif de Codex :** Les chiffres sur le deuil rendent certaines apparitions plausibles, mais ne s’appliquent pas à Paul. On peut combiner plusieurs causes ordinaires sans encore avoir montré que cette combinaison explique mieux le tombeau et les témoignages réunis.
+- **Sources ajoutées :** S-3042, S-3043, S-308, S-2411
 
 ## O-146 Aucun témoignage ne suffit pour croire un miracle
 
@@ -437,7 +452,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-150 Punir un innocent à la place des coupables est injuste
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Substitution pénale : l’idée que Dieu punit Jésus à la place des coupables
 - **L'objection** (Fausto Socin (XVIe siècle), Adolf von Harnack (1899), théologiennes féministes (depuis 1989)) : Selon une explication très répandue, Dieu a puni Jésus à notre place. Or punir un innocent ne rend pas le coupable moins coupable, et un tribunal qui accepterait cet échange serait injuste. Et si Dieu veut pardonner, il peut le faire sans faire mourir quelqu’un. L’historien Adolf von Harnack reprochait déjà à ce genre de théorie de décrire un puissant irrité qui exige réparation.
@@ -449,6 +464,21 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. L'argument suppose qu'une peine grave ne peut jamais passer à un innocent, même volontaire ; les défenseurs répondent que ce volontaire est le juge lui-même. Les autres modèles de salut ne défendent pas la cible, ils la quittent.
 - **Textes traduits depuis un témoin ancien :** L-015 (Isaïe 53,10-11). Voir [[Traductions_Passages]]
 - **Sources :** S-302, S-387
+
+### O-150, version 2 (lot R-03)
+
+**Verdict en vigueur :** Tient (Claude : ouvert ; Codex : tient). Il change.
+
+- **Résumé de la tentative :** L'attaque montre que Harnack visait la théorie d'Anselme, pas la punition d'un remplaçant, et cite David Lewis sur les amendes. La défense garde le cœur : une faute grave ne se transfère pas.
+- **Argument corrigé :** Selon une explication très répandue, Dieu a puni Jésus à notre place. Or punir un innocent ne rend pas le coupable moins coupable, et un tribunal qui accepterait cet échange serait injuste. Et si Dieu veut pardonner, il peut le faire sans faire mourir quelqu’un.
+- **Réponse, version 2 :** L'argument vise une théorie, la peine subie à notre place, et pas les autres façons de comprendre la croix. Chez Anselme par exemple, Jésus n'est pas puni : il offre à Dieu un bien qui rend la peine inutile. Contre la théorie visée, l'argument est sérieux, mais moins net qu'il n'y paraît. Le philosophe David Lewis, qui n'était pas croyant, remarque que nous refusons qu'un ami fasse la prison d'un meurtrier, mais que nous acceptons qu'il paie une lourde amende, qui est pourtant une vraie peine. Selon lui, croyants et athées sont partagés sur ce point. L'argument montre donc une forte tension avec notre idée de la justice, surtout pour les fautes graves. Il ne montre pas que tout échange de peine est injuste par principe.
+- **Réplique, version 2 :** Le consentement enlève la contrainte, pas l'injustice : aucun tribunal n'exécuterait une mère volontaire à la place de son fils meurtrier. Que le juge soit lui-même la victime change le portrait de Dieu, plus généreux que cruel, mais pas la question : la peine tombe toujours sur celui qui n'a rien fait. Les exemples du droit ne vont pas assez loin. Une amende est une somme d'argent, que n'importe qui peut verser. Un employeur répond des dégâts parce qu'il dirigeait le travail, et on ne le met pas à mort pour le crime de son employé. Si l'on répond que Dieu fixe librement les règles, il pouvait aussi pardonner sans cette mort. Il faut alors une autre explication de la croix que la punition d'un innocent.
+- **Attaque tentée :** Harnack est appelé contre la mauvaise théorie : il critiquait Anselme, chez qui, selon Harnack lui-même, le Christ ne subit aucune peine. Le cœur de l'argument (une faute grave ne se transfère pas) ne dépend pas de lui et reste sérieux. (type : cible, force : moyenne)
+- **Défense tentée :** Une peine grave exprime un blâme contre celui qui a commis la faute. Infligée à un innocent, même volontaire, elle ne blâme plus personne à juste titre et laisse le coupable aussi coupable. La Bible pose elle-même ce principe : « on fera mourir chacun pour son péché ». Prise au sens strict, l'idée que Dieu punit Jésus à la place des coupables est donc injuste selon nos principes et selon ce texte.
+- **Faits contrôlés :** Pour Harnack, la théorie d'Anselme n'est pas une théorie de la souffrance pénale, « car le Christ ne subit pas de peine » : il offre un bien dont la valeur compense la perte. [exact] ; La phrase de Harnack sur le puissant irrité vise Anselme, donc la théorie de la satisfaction. L'encyclopédie la donne toutefois comme exemple des critiques adressées à la satisfaction et à la substitution pénale ensemble. [exact] ; Lewis dit que tout le monde, athées compris, a deux avis à la fois sur la substitution pénale : chacun refuse qu'un ami purge la peine de prison, mais accepte qu'il paie l'amende. Il y voit un léger indice que les deux camps ont peut-être raison, pas une défense de la substitution. [exact] ; Deutéronome 24, 16 interdit de mettre à mort les pères pour les fils ou les fils pour les pères : « chacun pour son péché » (אִישׁ בְּחֶטְאוֹ יוּמָתוּ). C'est une règle pour les tribunaux, qui ne parle pas d'un volontaire. Ézéchiel 18, 20 n'est pas une loi mais une parole de Dieu sur la responsabilité de chacun. [exact] ; L'encyclopédie de Stanford présente l'objection d'immoralité comme « peut-être la plus influente » et l'étend au tiers volontaire. Elle donne aussitôt deux réponses : l'autorité de Dieu (Craig) et des conditions rares où ce serait justifié (Strabbing). [exact] ; En supposant que punir, c'est exprimer une condamnation, Murphy juge la substitution pénale incohérente. Mais il défend une version proche, la peine vicariante, qu'il croit possible et juste ; et l'encyclopédie cite trois objections à son argument (Hill et Jedwab, Thurow, Craig). [imprécis]
+- **Motif de Claude :** L'objection repose sur l'idée qu'une peine grave ne se transfère jamais, même avec consentement. L'exemple de l'amende de Lewis montre que nos jugements sont partagés, sans prouver que l'échange soit juste pour une mise à mort.
+- **Motif de Codex :** Un ami peut fournir l’argent de l’amende sans que le tribunal le condamne à la place du coupable. Cet exemple ne justifie donc pas que la peine de mort elle-même frappe un innocent, même volontaire, dans la théorie visée.
+- **Sources ajoutées :** S-3061, S-3060, S-3062, S-3063, S-387
 
 ## Liens du coffre
 - [[00_INDEX]]

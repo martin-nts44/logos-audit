@@ -17,14 +17,14 @@ tags: [recherche, dieu, dossier, pour]
 | :--- | :--- | :--- |
 | P-051 | L’univers s’use, il ne peut donc pas exister depuis toujours | Affaibli |
 | P-052 | On ne peut pas traverser un passé infini, instant après instant | Affaibli |
-| P-053 | L’idée d’infini ne peut venir que d’un être infini (Descartes) | Ouvert |
+| P-053 | L’idée d’infini ne peut venir que d’un être infini (Descartes) | Affaibli (version 2) |
 | P-054 | « Je suis celui qui suis » : le nom donné à Moïse serait déjà l’être nécessaire | Affaibli |
 | P-055 | Les visions désigneraient un seul camp : Jésus et Marie, jamais Mahomet ni Bouddha | Affaibli |
 | P-056 | Celui qui dit « je suis la vérité » dit vrai ou il est fou | Affaibli |
 | P-057 | Au Sinaï, tout un peuple a vu : on ne peut pas inventer une mémoire nationale | Affaibli |
 | P-058 | La science change sans cesse, elle ne peut donc pas juger la foi | Affaibli |
 | P-059 | Deux niveaux de réalité : l’absolu, et le Dieu que l’on prie | Tient |
-| P-060 | Le karma : la souffrance est la suite de nos actes, pas une décision de Dieu | Ouvert |
+| P-060 | Le karma : la souffrance est la suite de nos actes, pas une décision de Dieu | Affaibli (version 2) |
 | P-061 | Un malheur personnel n’ajoute pas de raison nouvelle contre Dieu | Affaibli |
 | P-062 | « Dieu est, mais Dieu n’existe pas » : la question de l’existence serait mal posée | Affaibli |
 | P-063 | Un homme qui ne savait pas lire n’a pas pu composer le Coran | Réfuté |
@@ -59,7 +59,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-053 L’idée d’infini ne peut venir que d’un être infini (Descartes)
 
-**Verdict :** Ouvert (juge 1, Claude : affaibli ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : affaibli ; juge 2, Codex : ouvert)
 
 - **Vise :** Un être infini, seule cause possible de l’idée que nous en avons
 - **L'argument** (René Descartes, Méditations métaphysiques, troisième méditation (1641)) : Je doute, je désire, il me manque quelque chose : je suis un être limité. Pourtant j’ai l’idée d’un être infini et parfait. D’où vient-elle ? Une cause doit avoir au moins autant de réalité que son effet, sinon une partie de l’effet sortirait de rien. Descartes applique cette règle aux idées : ce qu’elles représentent doit aussi avoir une cause suffisante. Je peux former seul l’idée d’une pierre ou d’un animal, pas celle d’un être qui me dépasse sans mesure. Cette idée a donc été mise en moi par un être réellement infini, comme la marque de l’ouvrier sur son ouvrage.
@@ -70,6 +70,20 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** Si nous formons l’idée de perfection en retirant mentalement des limites connues, une cause finie peut suffire. Descartes inverse cet ordre en faisant de la perfection la condition pour reconnaître un manque, et l’exemple de la suite des nombres ne tranche pas entre ces deux lectures.
 - **Entendu dans :** [V-06 à 2:37](https://www.youtube.com/watch?v=dykLwHWB7qk&t=157s)
 - **Sources :** S-568, S-569, S-570, S-2753
+
+### P-053, version 2 (lot R-02)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque sépare « penser à l'infini » et « avoir quelque chose d'infini dans l'esprit ». La défense accorde que « ne peut venir que » est trop fort et garde un indice.
+- **Critique, version 2 :** Avoir l’idée d’un être infini n’est pas avoir quelque chose d’infini dans la tête. Descartes l’accorde à moitié : comme pensée, cette idée n’a besoin que de mon esprit. Il ajoute que ce qu’elle représente réclame une cause aussi grande que la chose représentée. Il présente cette règle comme évidente, sans la prouver. Or on peut viser une chose par une courte description, sans rien posséder de sa grandeur : « un être sans aucune limite » se comprend avec deux idées ordinaires, la limite et son absence. Gassendi le disait déjà : cette idée est bâtie à partir des qualités humaines, et elle reste très pauvre à côté de ce qu’elle vise. Si la règle n’est pas admise, la preuve s’arrête là.
+- **Réplique, version 2 :** Descartes distingue ce qui grandit sans cesse et ce à quoi rien ne manque. La suite des nombres est toujours en chemin ; grandir par degrés est même, dit-il, le signe d'une imperfection. L'exemple n'explique donc pas l'idée d'une perfection achevée. Quant à « ôter les limites », il faut déjà savoir ce qui serait une limite et dans quel sens aller : pour juger mon savoir incomplet, je le mesure à un savoir complet. Sur la règle de la cause, Descartes donne un cas ordinaire : si quelqu'un a l'idée d'une machine très ingénieuse, on demande où il l'a prise, chez un autre ou dans son propre génie. Le contenu d'une idée demande donc bien une explication. L'idée d'un être parfait mérite au moins la même question.
+- **Attaque tentée :** L’argument passe de « mon idée désigne un être infini » à « il y a dans mon idée une réalité infinie qui demande une cause infinie » ; ce passage repose sur une règle affirmée comme évidente, pas démontrée. (type : logique, force : forte)
+- **Défense tentée :** J'ai l'idée d'un être à qui rien ne manque. Cette idée n'est pas celle d'une chose très grande, que l'on pourrait encore agrandir : elle pose d'emblée une perfection complète. Or c'est par elle que je me reconnais limité. Elle ne semble donc pas fabriquée à partir de mes limites. Comme l'idée d'une machine géniale, elle appelle une explication à la hauteur de son contenu. Un être réellement infini en est une, et Descartes soutient que c'est la seule.
+- **Faits contrôlés :** Descartes tient pour manifeste, par la lumière naturelle, qu’il y a au moins autant de réalité dans la cause que dans l’effet, puis il étend cette règle à ce que les idées représentent. [exact] ; Descartes dit que l’idée, comme façon de penser, ne demande pas d’autre réalité formelle que celle de l’esprit. Mais la phrase suivante ajoute que, pour représenter telle chose plutôt qu’une autre, l’idée doit avoir une cause qui ait au moins autant de réalité que ce qu’elle représente. [exact] ; Descartes soutient qu’il a « en quelque façon » la notion de l’infini avant celle du fini, car il ne pourrait pas savoir qu’il lui manque quelque chose sans l’idée d’un être plus parfait à qui se comparer. [exact] ; Pour appuyer sa règle, Descartes prend l’idée d’une machine très ingénieuse, dont on a le droit de demander l’origine : l’avoir vue ailleurs, avoir appris la mécanique, ou avoir assez de génie pour l’inventer seul. Dans tous les cas, dit-il, l’ingéniosité doit se trouver réellement dans la cause première de l’idée. [exact]
+- **Motif de Claude :** La règle selon laquelle le contenu d'une idée exige une cause aussi grande que son objet est posée sans preuve, et une origine par négation des limites reste possible. L'être infini n'est donc pas la « seule cause possible », même si l'origine de l'idée mérite une explication.
+- **Motif de Codex :** L’exemple de la machine justifie de chercher comment une idée a été formée. Il ne justifie pas la règle décisive selon laquelle la cause de l’idée doit posséder toute la perfection représentée.
+- **Sources ajoutées :** S-568, S-3035
 
 ## P-054 « Je suis celui qui suis » : le nom donné à Moïse serait déjà l’être nécessaire
 
@@ -157,7 +171,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-060 Le karma : la souffrance est la suite de nos actes, pas une décision de Dieu
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** L’injustice et la cruauté reprochées à Dieu devant des souffrances inégales
 - **L'argument** (Brahma-sutras 2, 1, 34-36, avec le commentaire de l’école de Shankara. L’idée du karma existe aussi, sous d’autres formes, dans le jaïnisme et le bouddhisme) : Pourquoi l’un naît-il dans la misère et l’autre dans l’abondance ? Si Dieu en décide sans raison, il est injuste. Les Brahma-sutras, texte de base d’une grande tradition hindoue, répondent qu’il tient compte de ce que chacun a fait, dans cette vie et dans les précédentes. Il est comme la pluie, qui aide chaque graine à pousser selon sa nature. Et il n’y a pas eu de première vie où Dieu aurait distribué des chances inégales, car la série des vies n’a pas de commencement. Nos malheurs sont donc la suite de nos actes. Dieu n’est ni partial ni cruel.
@@ -168,6 +182,20 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** Une règle commune fondée sur des vies antérieures pourrait écarter le favoritisme si ces vies étaient établies. Même alors, appliquer la même règle à tous ne garantit pas que les souffrances imposées soient proportionnées aux fautes.
 - **Entendu dans :** [V-14 à 4:27](https://www.youtube.com/watch?v=vn6szyVLUgU&t=267s)
 - **Sources :** S-2035, S-2769, S-2770, S-2032
+
+### P-060, version 2 (lot R-02)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque cite le commentaire de Shankara, où le Seigneur répartit les sorts et fait même faire la mauvaise action. La défense présente le karma comme une réponse au reproche de favoritisme, si l'on admet les vies passées.
+- **Critique, version 2 :** Le texte cité ne dit pas que Dieu n’y est pour rien. Pour Shankara, c’est bien le Seigneur qui donne à chacun son sort, en regardant ses actes passés. Et pour le prouver, il cite un passage où Dieu « fait faire une mauvaise action » à celui qu’il veut abaisser. Si Dieu est aussi derrière la faute, la faute n’excuse plus la peine. On répond que les actes d’avant en décident ; mais la question revient à chaque vie, et l’on n’arrive jamais à une première faute libre. Enfin, comment sait-on que nos malheurs viennent de nos actes ? Shankara répond que l’Écriture le dit. C’est une raison pour celui qui y croit déjà, pas une preuve que la victime d’une famine a mérité son sort.
+- **Réplique, version 2 :** Le recul sans fin n'est pas ici un défaut : c'est la réponse. Le reproche demandait qui a distribué les premières chances inégales. S'il n'y a pas eu de première fois, personne ne l'a fait, et chaque sort s'explique par la vie d'avant. Sur la proportion, l'image du texte n'est pas celle d'un juge qui choisit une peine, mais celle d'une graine qui donne sa plante. Une vie très dure peut alors venir d'actes accumulés sur beaucoup de vies, ce que l'on ne peut pas juger à partir d'une seule. L'oubli gêne la leçon, pas la justice : un criminel qui perd la mémoire reste coupable. Enfin, croire au karma n'autorise pas à mépriser une victime ni à lui refuser de l'aide, car ce refus serait un acte de plus. L'argument tient donc comme défense, si l'on admet les vies passées.
+- **Attaque tentée :** Le titre dit que la souffrance n’est pas une décision de Dieu, mais le commentaire cité dit que c’est le Seigneur qui répartit les sorts, et il invoque un texte où Dieu fait faire la mauvaise action elle-même. (type : source, force : forte)
+- **Défense tentée :** Si chaque naissance suit des vies antérieures où l'on a librement agi, alors l'inégalité des départs n'est pas un choix de Dieu entre des gens égaux : chacun reçoit la suite de ce qu'il a fait. Et comme la série n'a pas de début, il n'y a jamais eu de première distribution arbitraire. Sous cette hypothèse, le reproche de favoritisme tombe. C'est une défense cohérente de la justice de Dieu, pas une preuve que ces vies ont existé.
+- **Faits contrôlés :** Shankara dit que le Seigneur crée des conditions inégales en tenant compte du mérite et du démérite, et que l’inégalité n’est donc pas sa faute. Il cite comme preuve la Kaushitaki Upanishad (3, 8) : le Seigneur fait faire une bonne action à celui qu’il veut élever, et une mauvaise à celui qu’il veut abaisser (« adho ninishate »). La note du traducteur précise que, pour les commentateurs, on ne doit pas en tirer une injustice : les actes passés de chacun déterminent ses actes présents. [exact] ; À la question « comment le sait-on ? », Shankara répond que l’Écriture le déclare : il cite deux Upanishads, puis la Bhagavad-Gita. Il donne aussi, juste avant, une comparaison : la pluie est la cause commune, les graines font la différence. [exact] ; Les sutras 2.1.34 à 36 et leur commentaire répondent au reproche de partialité et de cruauté : Dieu tient compte des mérites, comme la pluie aide chaque graine selon sa nature, et la création n’a pas de commencement, si bien que la question d’une première création ne se pose pas. [exact] ; Silvestre répond qu’un juge n’est pas injuste s’il condamne un criminel qui a oublié son crime ; il admet que la peine perd alors de sa valeur éducative. Il rappelle que Chadha et Trakakis (2007), puis Sharma (2008), ont critiqué l’analyse de Kaufman, et que Kaufman a répondu aux premiers. [exact]
+- **Motif de Claude :** La série sans commencement écarte bien une première distribution inégale, mais seulement si l'on admet les vies passées. L'affirmation que nos malheurs sont la suite de nos actes n'est pas établie, et le Seigneur qui « fait faire » le mal brouille la disculpation.
+- **Motif de Codex :** Une suite de vies sans commencement écarte le problème du premier partage des chances. Elle n’explique pas pourquoi la faute justifie la peine si le Seigneur pousse lui-même la personne à la commettre.
+- **Sources ajoutées :** S-3032, S-2035, S-2770
 
 ## P-061 Un malheur personnel n’ajoute pas de raison nouvelle contre Dieu
 

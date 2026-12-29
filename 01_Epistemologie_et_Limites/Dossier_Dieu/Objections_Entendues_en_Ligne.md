@@ -15,7 +15,7 @@ tags: [recherche, dieu, dossier, contre]
 
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
-| O-176 | La morale vient de l’évolution et de la vie en groupe | Ouvert |
+| O-176 | La morale vient de l’évolution et de la vie en groupe | Affaibli (version 2) |
 | O-177 | Sans Adam réel, le salut par Jésus n’a plus d’objet | Affaibli |
 | O-178 | Mourir trois jours n’est pas un vrai sacrifice | Affaibli |
 | O-179 | Ses contemporains juifs, les mieux placés pour juger, ne l’ont pas cru | Affaibli |
@@ -24,14 +24,14 @@ tags: [recherche, dieu, dossier, contre]
 | O-182 | Un être divin peut se croire créateur et se tromper | Tient |
 | O-183 | « Pourquoi quelque chose plutôt que rien ? » est une question mal posée | Affaibli |
 | O-184 | Prouver Dieu par un livre qui tire son autorité de Dieu, c’est tourner en rond | Tient |
-| O-185 | Dans la Genèse, les eaux sont déjà là avant la première parole | Ouvert |
+| O-185 | Dans la Genèse, les eaux sont déjà là avant la première parole | Tient (version 2) |
 | O-186 | Si Dieu est la nature elle-même, personne n’a créé le mal | Affaibli |
-| O-187 | Un Dieu bienveillant aurait donné des conseils qui sauvent des vies | Ouvert |
-| O-188 | Le bien viendrait de Dieu, et le mal seulement de moi | Ouvert |
+| O-187 | Un Dieu bienveillant aurait donné des conseils qui sauvent des vies | Ouvert (version 2) |
+| O-188 | Le bien viendrait de Dieu, et le mal seulement de moi | Affaibli (version 2) |
 
 ## O-176 La morale vient de l’évolution et de la vie en groupe
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** L’idée d’un bien valable partout et toujours, dont part la preuve de Dieu par la morale
 - **L'objection** (Sharon Street (2006), Richard Joyce (2006) pour une version plus sceptique) : Des animaux s’entraident, et dans soixante sociétés étudiées on loue à peu près les mêmes règles : aider les siens, rendre, partager. L’évolution et la vie en groupe suffisent à expliquer ce sens moral. Or la sélection garde ce qui aide à survivre, pas ce qui serait vrai en soi : tomber juste sur un bien absolu serait un pur hasard, note la philosophe Sharon Street. La morale dépend donc de ce à quoi nous tenons. Elle n’est pas arbitraire, car nos besoins sont réels, mais il n’y a pas de bien absolu à fonder, ni par Dieu ni autrement.
@@ -42,6 +42,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** L’avantage de l’entraide peut expliquer pourquoi nous l’approuvons. Même si la sélection ne garantissait aucun accès fiable au bien absolu, cela laisserait entière la question de son existence.
 - **Entendu dans :** [V-09 à 37:23](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2243s), [V-18 à 3:26](https://www.youtube.com/watch?v=eiurNQntyqQ&t=206s), [V-20 à 16:10](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=970s), [V-21 à 19:14](https://www.youtube.com/watch?v=q0HrSuRozPg&t=1154s), [V-27 à 7:13](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=433s)
 - **Sources :** S-2089, S-2515, S-2517, S-2700, S-2701
+
+### O-176, version 2 (lot R-02)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque montre que l'origine d'une idée ne décide pas de l'existence du bien. La défense abandonne « il n'y a pas de bien absolu » et garde : rien ici n'oblige à en admettre un.
+- **Réponse, version 2 :** Le raisonnement saute deux marches. D’abord, montrer que nos idées morales viennent de l’évolution pourrait nous faire douter de les connaître ; cela ne montre pas que le bien absolu n’existe pas. Richard Joyce, cité comme défenseur, sépare lui-même les deux : des jugements « sans justification » d’un côté, « probablement faux » de l’autre, et le second demande un argument de plus. Ensuite, tomber juste ne serait un « pur hasard » que si rien ne guide l’évolution. Si Dieu existe, il a pu vouloir des êtres capables de reconnaître le bien. L’argument vise une preuve de Dieu, mais il suppose dès le départ que Dieu n’y est pour rien. Il embarrasse surtout ceux qui croient à un bien absolu sans Dieu.
+- **Réplique, version 2 :** L'argument n'a pas besoin de prouver que le bien absolu n'existe pas. La preuve de Dieu par la morale doit d'abord établir que ce bien existe. Si nos intuitions s'expliquent aussi bien sans lui, ce point de départ n'est plus acquis. Répondre que Dieu a guidé l'évolution pour que nous voyions juste est cohérent, mais suppose Dieu : on ne peut pas s'en servir pour le prouver. La comparaison avec le calcul ne sauve pas tout : bien compter les prédateurs aide à survivre parce que le compte est juste, alors qu'aimer ses enfants aide à survivre, qu'il existe ou non un devoir absolu de le faire. Et réfléchir, c'est souvent trier nos intuitions avec d'autres intuitions. Le tyran cohérent est un prix réel, mais une conséquence pénible n'est pas une erreur.
+- **Attaque tentée :** La conclusion « il n’y a pas de bien absolu, ni par Dieu ni autrement » ne suit pas : l’argument toucherait au mieux notre moyen de connaître ce bien, et le « pur hasard » suppose déjà qu’aucun Dieu ne guide l’évolution. (type : logique, force : decisive)
+- **Défense tentée :** L'entraide aide un groupe à survivre, et l'on retrouve à peu près les mêmes règles de coopération dans soixante sociétés. Cela suffit à expliquer notre sens moral sans supposer un bien absolu. Et si la sélection garde ce qui aide à survivre, elle ne nous donne aucune raison de penser que nos intuitions atteignent un tel bien. On n'a donc pas de raison d'en poser un, ni d'en partir pour prouver Dieu. Nos valeurs restent réelles, car elles naissent de besoins communs.
+- **Faits contrôlés :** Selon Evans, ce n’est pas l’évolution seule qui rend improbable un savoir moral objectif, mais l’évolution jointe au naturalisme, c’est-à-dire à l’idée qu’elle n’est pas guidée. [exact] ; D’après le résumé de Berker, Joyce tire de l’origine évolutive que nos jugements moraux sont injustifiés ; pour dire qu’ils sont probablement faux, il ajoute autre chose : une raison indépendante de penser que des exigences morales sont peu probables. C’est un résumé de cours, pas le livre de Joyce. [exact] ; L’argument de Street, tel que FitzPatrick le résume : la sélection a favorisé les croyances utiles à la reproduction, vraies ou non ; si les vérités morales sont indépendantes de nous, il serait donc un pur hasard que nos croyances les atteignent. Street en conclut qu’il faut renoncer au réalisme moral plutôt qu’à toute morale justifiée. [exact] ; Selon Evans, une bonne part de la force de l’argument vient de l’évolution jointe au naturalisme. Si Dieu a guidé l’évolution pour créer des êtres capables de vie morale, il n’est pas étonnant que leurs croyances morales soient en grande partie justes. [exact]
+- **Motif de Claude :** Expliquer l'origine de nos jugements moraux peut ôter leur justification, pas montrer qu'« il n'y a pas de bien absolu ». La version modeste demeure : la preuve par la morale ne peut plus prendre ce bien pour acquis.
+- **Motif de Codex :** L’avantage que procure le soin des enfants explique qu’on y tienne même sans connaître de devoir absolu. Cela fragilise une preuve fondée sur cette intuition, mais laisse entière la question de l’existence du devoir.
+- **Sources ajoutées :** S-573, S-3033, S-2089
 
 ## O-177 Sans Adam réel, le salut par Jésus n’a plus d’objet
 
@@ -157,7 +171,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-185 Dans la Genèse, les eaux sont déjà là avant la première parole
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** L’idée que Genèse 1 enseigne une création de toutes choses à partir de rien
 - **L'objection** (Un philosophe anonyme face à Rabban Gamliel, dans la Genèse Rabba, recueil juif ancien ; Rachi pour la grammaire, sans la conclusion) : Au verset 2, avant que Dieu dise un mot, il y a déjà une terre informe, un abîme et des eaux. Le texte ne dit jamais « que les eaux soient ». Le verset 1 peut se lire « Quand Dieu commença à créer… » : c’est le choix d’une grande traduction savante, la NRSVue, et Rachi, commentateur juif du Moyen Âge, l’expliquait déjà ainsi. Dieu mettrait alors en ordre une matière déjà là. Des croyants anciens l’ont compris de cette façon : la Sagesse (11.17) parle d’une matière sans forme, et Justin, chrétien du IIe siècle, dit que Dieu en a tiré le monde.
@@ -168,6 +182,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Si le premier verset rapporte une première action, il peut inclure les eaux, tandis que la lecture par « quand » laisse leur origine en suspens. Les deux lectures ont des appuis dans les traductions citées.
 - **Entendu dans :** [V-18 à 1:04:24](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3864s)
 - **Sources :** S-2077, S-2078, S-2261, S-2262, S-2242, S-2259, S-2291, S-2717, S-2718
+
+### O-185, version 2 (lot R-02)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. La défense montre que la NET Bible, citée par la critique, favorise elle aussi un verset 1 servant de titre.
+- **Réponse, version 2 :** La meilleure critique porte sur ce que l’on tire du silence. Le texte ne dit pas d’où viennent les eaux ; il ne dit pas non plus qu’elles existaient sans Dieu. Rachi, cité à l’appui, lit bien « quand Dieu commença à créer », mais il parle lui-même de la création des eaux : pour lui, elles sont venues avant la terre, pas avant Dieu. La Genèse laisserait alors la question ouverte, au lieu d’enseigner une matière déjà là. Cela ne renverse pourtant pas l’argument, qui vise seulement l’idée que cette page enseigne clairement une création à partir de rien. Sur ce point précis, il tient : la grammaire permet les deux lectures, et Justin, au IIe siècle, lisait déjà le passage ainsi.
+- **Réplique, version 2 :** Lire une phrase complète ne règle pas la question. La NET Bible fait ce choix, et ses notes jugent pourtant que la suite du récit favorise nettement un verset 1 servant de résumé : le « ciel » est nommé au verset 8 et la « terre » au verset 10. Dans ce cas, disent-elles, la Genèse ne raconte pas l'origine de la matière. L'argument ne repose donc plus sur un seul point de grammaire. Rachi remarque lui aussi que le texte n'a pas dit quand les eaux furent créées. Quant aux autres versets, comme ceux d'Isaïe ou des Proverbes, ils montrent ce que d'autres auteurs bibliques affirment, pas ce que dit cette page. La création à partir de rien peut être une doctrine biblique et vraie : elle n'est simplement pas enseignée ici.
+- **Attaque tentée :** Pas d’erreur décisive : l’argument dit seulement que Genèse 1 n’enseigne pas clairement une création à partir de rien, et ses appuis sont exacts. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Genèse 1 ne dit pas que Dieu crée les eaux : au verset 2, elles sont là avant sa première parole. Et ce constat ne dépend pas de la traduction du verset 1. Même lu « Au commencement, Dieu créa », ce verset peut être le titre du chapitre, car le ciel n'est fait qu'au deuxième jour et la terre sèche au troisième. Le chapitre, pris seul, raconte la mise en ordre du monde. Il n'enseigne pas une création à partir de rien, et il ne la nie pas non plus.
+- **Faits contrôlés :** La NET Bible traduit « Au commencement, Dieu créa », mais sa note juge que la suite du récit favorise nettement un verset 1 servant de résumé, ce qui suppose une matière déjà là quand Dieu parle au verset 3. La même note ajoute que cette lecture ne nie pas que la Bible enseigne ailleurs une création à partir de rien : elle dit seulement que la Genèse ne l’affirme pas ici. [exact] ; Dans les versets 2 à 10, les eaux sont déjà là, puis séparées et rassemblées ; aucune phrase ne dit « que les eaux soient ». Le deuxième jour, Dieu fait l’étendue (raqia) et la nomme ciel ; le troisième, le sec apparaît et il le nomme terre. Mais le fait oublie le verset 1, qui dit déjà, avec les mêmes mots hébreux, que Dieu créa « les cieux et la terre » : on peut y lire un résumé du récit, ou un premier acte qui comprend les eaux. [imprécis]
+- **Motif de Claude :** La page ne dit pas d'où viennent les eaux, et sa grammaire permet une lecture sans création à partir de rien. La réponse concède ce point : l'origine divine des eaux peut être crue, mais Genèse 1 ne l'enseigne pas clairement.
+- **Motif de Codex :** Même lu comme une phrase complète, le premier verset peut résumer la mise en ordre racontée ensuite. On peut donc croire, comme Rachi, que Dieu a créé les eaux sans trouver dans cette page un enseignement sur leur création à partir de rien.
+- **Sources ajoutées :** S-3034, S-2077
 
 ## O-186 Si Dieu est la nature elle-même, personne n’a créé le mal
 
@@ -185,7 +213,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-187 Un Dieu bienveillant aurait donné des conseils qui sauvent des vies
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu bon qui sait tout, présenté comme l’auteur d’un livre saint
 - **L'objection** (Tim Sledge, ancien pasteur baptiste, et Bob Seidensticker, auteurs critiques de la religion (XXIe siècle)) : Pendant presque toute l’histoire, environ un enfant sur deux est mort avant l’âge adulte. Un Dieu qui sait tout connaissait les microbes. Quelques phrases auraient suffi, sans aucune théorie : faites bouillir l’eau, lavez-vous les mains avant de toucher une plaie ou une femme qui accouche. Les livres saints règlent en détail les sacrifices, ou la cuisson d’un chevreau, mais ne disent pas cela. C’est ce qu’on attend d’auteurs qui savaient seulement ce que l’on savait à leur époque.
@@ -197,9 +225,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-23 à 18:06](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=1086s)
 - **Sources :** S-2720, S-2722, S-2721, S-2723, S-2724
 
+### O-187, version 2 (lot R-02)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque montre que l'eau bouillie était connue dans l'Antiquité : le silence n'est donc pas de l'ignorance sur ce point. La défense passe à l'eau salée et sucrée et aux mains lavées, plus solides.
+- **Réponse, version 2 :** L’argument lit le silence des livres saints comme un signe d’ignorance. Cela ne marche pas pour l’eau bouillie. Vers 400 avant notre ère, un traité attribué à Hippocrate demande déjà de faire bouillir l’eau de pluie, contre l’odeur et la toux il est vrai, et Hérodote raconte que le roi de Perse voyage avec de l’eau bouillie. Se taire là-dessus montre donc un choix de sujet, pas un savoir manquant. Il n’est pas sûr non plus que « quelques phrases » auraient suffi : au XIXe siècle, Semmelweis a dit clairement de se laver les mains, et on l’a rejeté. Reste la question la plus forte, que cela ne règle pas : pourquoi un Dieu bon n’aurait-il rien dit pour les femmes qui accouchent ?
+- **Réplique, version 2 :** Ces livres ne parlent pas que de salut : le Lévitique détaille même comment gratter et recrépir les murs d'une maison tachée. Le sujet n'était donc pas interdit. Les règles citées montrent aussi qu'un conseil pouvait passer sans théorie, ce qui rend l'absence des plus utiles plus étonnante. À Vienne, en 1847, les mains lavées font chuter les morts en couches avant que l'on connaisse les microbes. L'exemple le plus fort est l'eau avec du sel et du sucre : environ 70 millions de vies sauvées depuis les années 1970. Quant à la valeur de la découverte, elle ne demandait pas ce prix : il reste assez à chercher, et les enfants morts avant n'en ont rien reçu. Dieu peut avoir une raison inconnue de se taire. Cela rend le silence possible, pas attendu.
+- **Attaque tentée :** L’un des deux exemples ne prouve pas l’ignorance des auteurs : faire bouillir l’eau était déjà conseillé et pratiqué dans l’Antiquité, et l’idée que quelques phrases auraient suffi n’est pas établie. (type : fait, force : forte)
+- **Défense tentée :** Presque toujours dans l'histoire, environ un enfant sur deux est mort avant l'âge adulte. Des gestes simples, qui ne demandent pas de connaître les microbes, auraient évité une part de ces décès : se laver les mains avant un accouchement, faire bouillir l'eau, donner de l'eau salée et sucrée à un enfant qui a la diarrhée. Aucun livre saint ne les enseigne clairement. Ce silence est plus attendu d'auteurs humains que d'un Dieu bon qui sait tout. C'est un indice, pas une preuve.
+- **Faits contrôlés :** Le traité dit bien que l’eau de pluie doit être bouillie (aphepsesthai), sinon elle sent mauvais et donne enrouement, toux et voix grave : il ne parle pas de maladies mortelles et réserve ce conseil à l’eau de pluie. « Filtrer » est moins sûr : le texte grec courant porte un autre mot (aposepesthai), et le traducteur Adams dit suivre une correction proposée par Coray, que Littré hésitait à admettre. [imprécis] ; Hérodote rapporte que le roi de Perse, partout où il marche, est suivi de nombreux chariots portant dans des vases d’argent de l’eau bouillie du Choaspès, la seule rivière dont il boit. Il ne dit pas pourquoi on la fait bouillir. [exact] ; Dans des sociétés et des époques très diverses, environ la moitié des enfants mouraient ; le taux mondial est passé d’environ 50 % à 4 %. [exact] ; On estime qu’un simple mélange d’eau, de sel et de sucre a sauvé environ 70 millions de vies entre la fin des années 1970 et 2019. C’est un ordre de grandeur : plus de 50 millions d’enfants de 1982 à 2007, soit environ 2 millions par an, prolongés jusqu’en 2019. [exact]
+- **Motif de Claude :** L'eau bouillie déjà connue affaiblit un exemple, mais l'absence de conseils vitaux, surtout pour les accouchements, reste mieux attendue d'auteurs humains. Le désaccord porte sur ce qu'un Dieu bon devrait mettre dans un livre saint.
+- **Motif de Codex :** L’usage ancien de l’eau bouillie montre qu’un auteur pouvait connaître ce procédé et le passer sous silence. L’absence de conseils pour prévenir les morts en couches reste surprenante dans un livre qui donne des consignes domestiques détaillées.
+- **Sources ajoutées :** S-3025, S-3026, S-2722, S-3027
+
 ## O-188 Le bien viendrait de Dieu, et le mal seulement de moi
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** La doctrine qui attribue à Dieu seul le bien que je fais, et à moi seul le mal
 - **L'objection** (Objection entendue dans un débat en ligne ; elle prolonge la querelle entre Augustin et Pélage sur la grâce (Ve siècle)) : En 529, le concile d’Orange déclare que l’homme n’a en propre que le mensonge et le péché, et que Dieu est à l’œuvre chaque fois que nous faisons le bien. On lit aussi dans le Coran que le bien vient de Dieu, et le mal de soi-même (4.79). C’est tenir deux comptes différents. Si c’est Dieu qui agit quand j’agis bien, je n’y suis pour rien ; mais alors, quand j’agis mal, c’est qu’il n’a pas agi. Je suis l’auteur des deux, ou d’aucun. Être un instrument pour le bien et un coupable pour le mal n’est pas juste.
@@ -210,6 +252,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** La collaboration libre écarte la thèse que Dieu seul fait le bien. Pour la thèse stricte, tout dépend de la responsabilité que garde celui à qui manque une aide décisive, et de la nécessité de juger le mérite et la faute selon la même règle.
 - **Entendu dans :** [V-27 à 52:49](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=3169s)
 - **Sources :** S-2725, S-2710, S-2175, S-2726, S-2727
+
+### O-188, version 2 (lot R-02)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque trouve un contresens : Coran 4.79 parle de ce qui arrive, pas de ce que l'on fait, et le concile d'Orange dit « en nous et avec nous ». La défense garde l'argument contre la seule thèse stricte de la grâce donnée à certains.
+- **Réponse, version 2 :** Les deux textes cités disent moins, ou autre chose. Dans le Coran (4.79), l'arabe parle d'abord de « ce qui t'atteint » : un bonheur ou un malheur qui arrive, comme une bonne récolte ou une sécheresse. Un commentateur ancien l'a étendu aux actes, mais ce n'est pas le sens premier. Quant au concile d'Orange, il dit bien que l'homme ne peut rien de bon sans Dieu, mais aussi que Dieu agit « en nous et avec nous » pour que nous fassions le bien. L'homme n'est donc pas un simple instrument. Le choix « auteur des deux, ou d'aucun » oublie ce cas : agir vraiment, mais avec une aide. L'objection ne vaut que contre ceux qui nient toute part de l'homme.
+- **Réplique, version 2 :** L'appel à Susan Wolf se retourne contre la doctrine. Pour elle, on peut louer quelqu'un qui ne pouvait pas agir autrement, mais on ne peut blâmer que celui qui était capable de bien faire. Or c'est justement ce qui manque à celui qui n'a pas reçu l'aide décisive. Thomas d'Aquin admet que Dieu ne donne pas à certains une aide qui leur aurait évité de pécher ; il compare Dieu au pilote qui ne dirige pas le navire. Mais on demande des comptes à un pilote qui pouvait sauver le navire et ne l'a pas fait, sauf s'il n'y était pas tenu. Dire « Dieu agit avec nous » ne suffit pas non plus : si ma coopération est elle-même un don, la question revient ; si elle vient de moi, il y a un bien qui vient de moi. C'est cette seconde voie qui répond à l'objection, et elle abandonne la thèse stricte.
+- **Attaque tentée :** Les deux textes cités ne disent pas ce que l’argument leur fait dire : Coran 4.79 parle de ce qui arrive à quelqu’un, pas de ses bonnes ou mauvaises actions, et le concile d’Orange dit que l’homme agit avec Dieu. (type : contresens, force : decisive)
+- **Défense tentée :** L'argument vise la thèse stricte : sans une aide de Dieu que je ne maîtrise pas, je ne peux pas faire le bien ; avec elle, je le fais. Si cette aide me manque, je ne pouvais pas bien agir, et il est injuste de me le reprocher. Si je pouvais bien agir sans elle, alors le bien vient aussi de moi. On ne peut pas tenir ensemble les trois idées : tout le bien vient de Dieu seul, l'aide n'est pas donnée à tous, et la faute est entièrement à moi.
+- **Faits contrôlés :** En 4.79, « asabaka » veut dire « t’atteint, t’arrive » : le verset parle d’abord de ce qui arrive à quelqu’un. Al-Qurtubi le dit : s’il s’agissait de fautes, on lirait « ma asabta », ce que tu as fait. Mais les actes ne sont pas absents : pour Tabari, Qatada et d’autres, le mal qui t’arrive vient « de toi » parce qu’il punit ton péché. Et un commentateur ancien cité par Tabari, Abu al-Aliya, rapporte ce verset aux bonnes et aux mauvaises actions. [imprécis] ; Pour le verset 4.78, Ibn Kathir explique le bien par les bonnes récoltes et les enfants, et le mal par la sécheresse, la famine et la mort des enfants ou des bêtes. Pour 4.79, il ajoute que le mal t’arrive à cause de tes actes et de tes péchés. [exact] ; Le canon 9 dit que, chaque fois que nous faisons le bien, Dieu agit « en nous et avec nous » pour que nous le fassions. Le canon 20 dit deux choses : Dieu fait dans l’homme beaucoup de biens que l’homme ne fait pas, et l’homme ne fait aucun bien que Dieu ne lui donne de faire. L’homme agit donc bien, mais le fait laisse de côté la première moitié du canon, qui s’intitule « L’homme ne peut rien de bon sans Dieu ». [imprécis] ; Selon Susan Wolf, une conduite louable ne demande pas d’avoir pu agir autrement, mais une conduite blâmable le demande : il serait déraisonnable de blâmer quelqu’un qui ne pouvait pas agir selon le vrai et le bien. [exact] ; Thomas d’Aquin admet que Dieu ne donne pas à certains une aide qui leur aurait évité de pécher. Il nie pourtant que Dieu soit cause du péché, car Dieu agit selon sa sagesse et sa justice : un pilote n’est cause du naufrage que s’il pouvait et devait gouverner le navire. [exact] ; Le canon 22 dit que nul n’a en propre que mensonge et péché, et que toute vérité ou justice en l’homme vient de Dieu ; le canon 9 dit que Dieu agit en nous et avec nous (« in nobis atque nobiscum ») quand nous faisons le bien. [exact]
+- **Motif de Claude :** Le choix « auteur des deux, ou d'aucun » oublie l'action humaine aidée, et les textes cités ne disent pas que Dieu agit seul. L'asymétrie reste injuste contre la thèse stricte où l'homme n'aurait aucune part au bien.
+- **Motif de Codex :** Le concile admet que l’homme agit avec Dieu, ce qui contredit l’idée qu’il serait un simple instrument. Contre la doctrine stricte visée, l’objection garde sa force si Dieu refuse une aide indispensable et reproche ensuite à l’homme de ne pas avoir fait le bien.
+- **Sources ajoutées :** S-3028, S-3029, S-3030, S-3031, S-2726, S-2725
 
 ## Liens du coffre
 - [[00_INDEX]]

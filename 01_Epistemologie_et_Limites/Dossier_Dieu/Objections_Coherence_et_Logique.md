@@ -19,7 +19,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-052 | Un Dieu incapable de faire le mal n’est pas tout-puissant | Ouvert |
 | O-053 | Un Dieu au-dessus de la logique ne veut plus rien dire | Tient |
 | O-054 | Les nombres et la logique existeraient sans Dieu | Ouvert |
-| O-055 | Si Dieu sait d’avance ce que je ferai, je ne suis pas libre | Ouvert |
+| O-055 | Si Dieu sait d’avance ce que je ferai, je ne suis pas libre | Ouvert (version 2) |
 | O-056 | Dieu connaît ses propres décisions, donc il ne choisit pas | Affaibli |
 | O-057 | Il n’existe pas d’ensemble de toutes les vérités (Cantor) | Affaibli |
 | O-058 | Gödel aurait prouvé qu’on ne peut pas tout savoir | Réfuté |
@@ -28,14 +28,14 @@ tags: [recherche, dieu, dossier, contre]
 | O-061 | Dieu ne pourrait pas savoir qu’il sait tout | Réfuté |
 | O-062 | Avoir peur, pécher, être moi : un savoir que Dieu n’aurait pas | Ouvert |
 | O-063 | Dieu sait-il quelle heure il est ? | Ouvert |
-| O-064 | Un Dieu hors du temps ne pourrait rien créer | Ouvert |
+| O-064 | Un Dieu hors du temps ne pourrait rien créer | Ouvert (version 2) |
 | O-065 | Prier un Dieu qui ne change pas est inutile | Affaibli |
 | O-066 | Un Dieu parfaitement simple rendrait le monde obligatoire | Ouvert |
 | O-067 | Si tout a une raison qui l’impose, Dieu n’a pas pu créer librement | Tient |
 | O-068 | Un être parfait n’aurait aucune raison de créer | Affaibli |
 | O-069 | Dieu aurait toujours pu créer un monde meilleur | Ouvert |
 | O-070 | Trois personnes et un seul Dieu : une erreur de calcul ? | Affaibli |
-| O-071 | Jésus omniscient et ignorant à la fois | Ouvert |
+| O-071 | Jésus omniscient et ignorant à la fois | Ouvert (version 2) |
 | O-072 | Une personne sans corps et sans lieu serait une idée absurde | Affaibli |
 | O-073 | « Le plus grand être possible », comme « le plus grand nombre » | Ouvert |
 | O-074 | Parfaitement juste ou parfaitement miséricordieux, pas les deux | Affaibli |
@@ -100,7 +100,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-055 Si Dieu sait d’avance ce que je ferai, je ne suis pas libre
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu qui connaît d’avance et sans erreur possible des actes humains libres, au sens où l’homme pourrait agir autrement
 - **L'objection** (Nelson Pike (1965) pour la forme moderne ; problème déjà traité par Boèce, Thomas d’Aquin et Guillaume d’Ockham) : Hier, Dieu savait sans erreur possible ce que je ferai demain. Le passé est fixé : je ne peux plus rien à ce que Dieu croyait hier. Or cette croyance passée entraîne à coup sûr mon acte de demain. Je ne peux donc rien non plus à mon acte de demain, et il n’est pas libre.
@@ -112,6 +112,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-27 à 50:02](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=3002s)
 - **Textes traduits depuis un témoin ancien :** L-037 (Coran 2,255 (verset du Trône)) ; L-068 (Anguttara-Nikaya 3.61 (numéro 62 dans l’édition birmane), partie sur le créateur, vol. I p. 173-174) ; L-060 (Bhagavad-Gita 11, 32). Voir [[Traductions_Passages]]
 - **Sources :** S-212
+
+### O-055, version 2 (lot R-03)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur trouvée : dans cette version le raisonnement est valide. On ne peut que refuser une prémisse, surtout « hier, Dieu savait ».
+- **Réponse, version 2 :** Il n'y a pas de faute de logique dans cette version : si toutes les étapes sont vraies, la conclusion suit. La meilleure critique vise la première phrase, « hier, Dieu savait ». Pour Boèce et Thomas d'Aquin, Dieu ne croit rien « hier », car il n'est pas dans le temps. L'argument ne touche donc que les croyants qui placent Dieu dans le temps, à moins d'une étape de plus. On peut aussi demander si « je ne peux plus rien au passé » vaut pour une croyance qui n'existe que parce que je vais agir : si j'agissais autrement, Dieu aurait cru autre chose. Ces réponses sont sérieuses mais discutées. Elles déplacent le débat, elles ne montrent pas une erreur que le défenseur devrait reconnaître.
+- **Réplique, version 2 :** Que la croyance de Dieu vienne de mon choix dit d'où elle vient, pas qu'elle reste modifiable. Une fois qu'un fait a eu lieu, il a eu lieu, quelle qu'en soit la cause. Si Dieu a annoncé mon acte à un prophète la veille, l'annonce est faite : pour agir autrement, il faudrait qu'elle n'ait jamais été dite. Dire que les croyances de Dieu sont une exception au passé fixé, sans autre raison que sauver la doctrine, ressemble à une règle sur mesure. Placer Dieu hors du temps déplace le problème sans le régler : un Dieu éternel pourrait faire graver aujourd'hui dans la pierre ce que je ferai demain. Les théistes ouverts ont tiré la leçon : ils limitent la prescience pour garder la liberté.
+- **Attaque tentée :** Aucune erreur trouvée : dans cette version, la conclusion suit des prémisses. On peut seulement refuser une prémisse, surtout celle qui place le savoir de Dieu « hier ». (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Hier, Dieu croyait sans erreur possible que je ferais A demain. Je ne peux plus rien au passé, donc rien à cette croyance ; et si elle a existé, A arrive forcément. Je ne peux donc pas éviter A. Le raisonnement est valide. Conclusion : on ne peut pas tenir à la fois un Dieu dans le temps qui connaît l'avenir sans erreur et une liberté qui exige de pouvoir faire autrement, sauf à renoncer à la fixité du passé.
+- **Faits contrôlés :** Il y a un accord pour dire que l'argument de base, « ou quelque chose de proche », est valide : si toutes les prémisses sont vraies, la conclusion suit. [exact] ; Boèce et Thomas d'Aquin refusent la première prémisse (« hier, Dieu croyait que... »), car Dieu et ses croyances ne sont pas dans le temps. L'article signale une réplique : le même argument peut être refait avec un savoir hors du temps. [exact] ; Il y a un accord sur la validité de l'argument de base ; celui qui veut garder à la fois la prescience infaillible et la liberté doit donc trouver une prémisse fausse. On peut aussi accepter la conclusion. [imprécis] ; Selon les auteurs de l'article, les conceptions du savoir divin proposées pour que les croyances passées de Dieu ne soient pas des faits fixés n'ont pas de motif indépendant : il est « difficile d'éviter la conclusion » que la solution d'Ockham est taillée sur mesure. Ce jugement porte sur ces conceptions-là ; la définition de Plantinga est traitée à part (§ 2.5). [imprécis]
+- **Motif de Claude :** Le raisonnement est valide, donc tout se joue sur ses prémisses : Dieu croyait-il « hier », et sa croyance est-elle fixée comme un fait passé ordinaire ? Boèce ou Ockham le nient, les théistes ouverts l'acceptent, sans erreur évidente d'un côté.
+- **Motif de Codex :** Le désaccord porte sur ce qui doit rester identique dans le passé quand on envisage un autre choix. Une annonce déjà gravée rend la difficulté concrète, mais savoir d’avance n’implique pas d’avoir fait une telle annonce.
+- **Sources ajoutées :** S-212
 
 ## O-056 Dieu connaît ses propres décisions, donc il ne choisit pas
 
@@ -224,7 +238,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-064 Un Dieu hors du temps ne pourrait rien créer
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu hors du temps ou immuable, créateur d’un univers qui a commencé
 - **L'objection** (Theodore Drange (1998) ; questions déjà discutées par Augustin et Thomas d’Aquin) : Créer, c’est faire venir à l’existence : il faut un avant et un après. Un Dieu hors du temps, ou qui ne change jamais, ne peut donc ni décider, ni commencer, ni répondre à quelqu’un. Il ne peut pas non plus créer le temps, puisqu’il n’y a aucun moment pour le faire. Et si sa volonté éternelle suffisait à produire le monde, le monde devrait être éternel comme elle.
@@ -236,6 +250,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. L'argument suppose que créer demande un avant et un après ; la réponse suppose qu'une dépendance sans durée a un sens. Aucune contradiction stricte n'est montrée, mais le passage d'une volonté éternelle à un effet qui commence reste mal expliqué.
 - **Entendu dans :** [V-18 à 1:09:33](https://www.youtube.com/watch?v=eiurNQntyqQ&t=4173s), [V-21 à 15:05](https://www.youtube.com/watch?v=q0HrSuRozPg&t=905s)
 - **Sources :** S-215, S-228, S-229
+
+### O-064, version 2 (lot R-03)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque relève que « éternel » change de sens et que la conclusion est déjà dans la définition de « créer ». La défense garde une tension : créer sans temps, c'est soutenir, pas faire commencer.
+- **Réponse, version 2 :** L'argument gagne par sa définition. Il pose que créer demande un avant et un après, donc qu'un Dieu hors du temps ne crée pas. Mais c'est justement ce qui est en discussion : pour Thomas d'Aquin, créer n'est pas un changement qui se déroule, c'est faire dépendre une chose de soi, sans mouvement ni temps. Demander à quel moment Dieu a créé le temps suppose un temps avant le temps, ce qui est impossible pour tout le monde. La dernière phrase joue sur le mot « éternel ». Pour Dieu, il veut dire hors du temps ; pour le monde, sans début. Une volonté hors du temps n'a pas attendu une durée infinie avant d'agir. L'argument garde du poids contre un Dieu qui dure dans le temps sans changer, et il reste à expliquer ce qu'est un choix sans durée.
+- **Réplique, version 2 :** L'exemple de la volonté datée marche pour nous parce que nous attendons : je décide lundi d'agir mardi, et le temps fait le reste. Hors du temps, rien n'attend. Pour garder l'idée, on peut dire que le monde entier, avec son premier instant, dépend de Dieu sans être « venu » à l'existence. C'est cohérent, mais on a changé de sens : créer veut alors dire « soutenir », plus « faire commencer ». La cause simultanée ne suffit pas non plus : être simultané, c'est déjà être dans le temps. Craig, qui défend un vrai commencement, en tire la conséquence : pour lui, Dieu entre dans le temps en créant. C'est donner raison à l'argument contre un Dieu toujours hors du temps.
+- **Attaque tentée :** Le mot « éternel » change de sens : hors du temps pour Dieu, sans début pour le monde. Et la première phrase met la conclusion dans la définition de « créer ». (type : logique, force : forte)
+- **Défense tentée :** Soit la volonté éternelle de Dieu suffit à produire le monde, et l'on ne voit pas pourquoi le monde aurait un début ; soit elle ne suffit pas, et il se passe en Dieu quelque chose de plus, donc un changement. Un Dieu totalement hors du temps et un monde qui commence vraiment vont donc mal ensemble : le croyant doit lâcher l'un des deux ou renoncer à expliquer le lien.
+- **Faits contrôlés :** Drange tire l'exigence d'un « avant » de la définition même de « créer » : « faire venir à l'existence ». Il l'affirme, sans autre démonstration dans ce passage. [exact] ; Thomas d'Aquin écrit que Dieu conserve les choses par la continuation de l'action qui leur donne l'existence, action « sans mouvement ni temps ». [exact] ; Boèce distingue l'éternité hors du temps, que Dieu seul possède, et la durée sans fin, qu'il attribue au monde en suivant Platon. [exact] ; Craig soutient que Dieu est hors du temps sans la création et dans le temps avec elle. [exact] ; Craig reconnaît la difficulté : la phase sans temps semble venir avant l'autre, ce qui serait incohérent. Il propose une réponse : « avant » la création, il n'y a ni intervalle, ni plus tôt, ni plus tard. [exact]
+- **Motif de Claude :** Si créer veut dire faire commencer, l'objection porte ; si créer veut dire faire dépendre de soi, elle tombe. Chaque camp a des raisons pour sa définition, et le choix sans durée reste obscur sans être démontré impossible.
+- **Motif de Codex :** La réplique admet qu’un univers doté d’un premier instant pourrait dépendre tout entier d’une volonté hors du temps. L’objection atteint une décision qui succéderait à une attente, sans établir que créer exige une telle succession chez le créateur.
+- **Sources ajoutées :** S-228, S-3052, S-215
 
 ## O-065 Prier un Dieu qui ne change pas est inutile
 
@@ -321,7 +349,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-071 Jésus omniscient et ignorant à la fois
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Jésus vrai Dieu et vrai homme, en une seule personne (définition du concile de Chalcédoine)
 - **L'objection** (John Hick (1993)) : Selon le christianisme, Jésus est une seule personne, pleinement Dieu et pleinement homme. Or Dieu sait tout, et Jésus dit ignorer le jour de la fin (Marc 13, 32). Dieu n’a pas de commencement et ne dépend de rien ; Jésus naît, se fatigue et meurt. Un même individu ne peut pas avoir et ne pas avoir la même propriété, donc l’Incarnation est contradictoire.
@@ -332,6 +360,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** La distinction des natures évite la contradiction si une seule personne peut disposer de deux accès différents au savoir. La cohérence de cette unité personnelle reste débattue.
 - **Textes traduits depuis un témoin ancien :** L-021 (Marc 13,30-32) ; L-034 (Philippiens 2,6-7). Voir [[Traductions_Passages]]
 - **Sources :** S-218
+
+### O-071, version 2 (lot R-03)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque complète la règle logique : la contradiction n'existe que « sous le même rapport ». La défense répond que savoir appartient à quelqu'un, pas à une partie de lui.
+- **Réponse, version 2 :** La règle logique est citée sans sa fin. Une contradiction demande qu'une chose ait et n'ait pas la même propriété en même temps et sous le même rapport. Or la définition visée parle déjà ainsi : le Christ est de même nature que le Père « selon la divinité », et que nous « selon l'humanité ». Elle ne le dit pas du savoir, mais les théologiens l'y étendent. On ne peut donc pas passer directement de « il sait tout » et « il ignore le jour » à « c'est contradictoire ». Il faudrait d'abord prouver que l'ignorance concerne la personne entière, sans précision possible. C'est là que l'argument garde sa force : dire qu'une même personne sait et ignore au même moment reste très difficile à comprendre. Il montre une obscurité, pas encore une contradiction.
+- **Réplique, version 2 :** Le couteau est tranchant par sa lame et pas par son manche parce qu'il a des parties. Mais savoir n'est pas une propriété de partie : c'est quelqu'un qui sait. Si le Fils sait par son esprit divin, alors le Fils sait, et « le Fils ne sait pas » est faux. Pour l'éviter, il faut deux sujets, et l'on tombe sur deux personnes, ce que la doctrine refuse. La kénose sauve la logique à un prix élevé : si l'on peut cesser de tout savoir en restant Dieu, tout savoir ne fait plus partie de ce qu'est Dieu. L'embarras se voit jusque dans le Catéchisme catholique, qui explique que ce que Jésus dit ignorer, il a déclaré ailleurs ne pas avoir mission de le révéler. Le texte de Marc, lui, dit plus simplement qu'il ne sait pas.
+- **Attaque tentée :** La règle citée est incomplète : avoir et ne pas avoir une propriété n'est contradictoire que sous le même rapport, et la définition de Chalcédoine précise justement le rapport. La contradiction n'est donc pas démontrée, mais l'unité de la personne reste à expliquer. (type : logique, force : forte)
+- **Défense tentée :** La doctrine dit qu'il y a un seul sujet, le Fils, vrai Dieu et vrai homme. En Marc 13, 32, c'est « le Fils » qui ignore le jour, pas une partie de lui. S'il est Dieu, il le sait. Le même sujet sait donc et ne sait pas la même chose au même moment. Parler de deux natures dit d'où viennent les deux propriétés, mais ne dit pas comment une seule personne peut les avoir toutes les deux.
+- **Faits contrôlés :** Chalcédoine dit le Christ consubstantiel au Père « selon la divinité » et à nous « selon l'humanité » (κατὰ τὴν θεότητα, κατὰ τὴν ἀνθρωπότητα), et « le caractère propre de chaque nature » sauvegardé (τῆς ἰδιότητος ἑκατέρας φύσεως, au singulier), dans une seule personne. Le texte applique ce « selon » à la substance et à la naissance, pas au savoir : l'étendre à l'ignorance de Jésus est une interprétation. [imprécis] ; La règle de non-contradiction, telle qu'Aristote la formule, dit que rien ne peut à la fois être et ne pas être « en même temps et sous le même rapport ». [exact] ; Le Catéchisme dit que la connaissance humaine de Jésus « ne pouvait pas en soi être illimitée » (§ 472), mais qu'il avait la pleine intelligence des desseins qu'il venait révéler, et que ce qu'il reconnaît ignorer, il déclare ailleurs ne pas être envoyé pour le révéler (§ 474). [exact] ; Thomas Senor soutient que dire « ignorant en tant qu'homme, omniscient en tant que Dieu » ne supprime pas la contradiction, puisque le même Christ est réellement les deux. L'article présente ensuite d'autres solutions. [exact]
+- **Motif de Claude :** La formule « selon la divinité, selon l'humanité » évite la contradiction si le savoir peut se dire d'une nature. L'objecteur soutient que seul quelqu'un sait, jamais une nature : ce point de métaphysique n'est tranché ni par l'un ni par l'autre.
+- **Motif de Codex :** La formule de Marc attribue l’ignorance au Fils, ce qui donne du poids à la lecture de la réplique. Le point disputé reste de savoir si une seule personne peut connaître par son esprit divin ce qui échappe à son esprit humain sans devenir deux sujets.
+- **Sources ajoutées :** S-3058, S-218, S-3059, S-3060
 
 ## O-072 Une personne sans corps et sans lieu serait une idée absurde
 

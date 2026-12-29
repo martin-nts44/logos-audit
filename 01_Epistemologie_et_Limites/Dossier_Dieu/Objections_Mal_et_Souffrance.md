@@ -30,9 +30,9 @@ tags: [recherche, dieu, dossier, contre]
 | O-013 | Certains maux détruisent le sens d'une vie entière | Tient |
 | O-014 | Auschwitz et le silence de Dieu | Ouvert |
 | O-015 | Dieu ferait des miracles, mais pas à Auschwitz | Ouvert (version 2) |
-| O-016 | Même si un peu de mal est utile, il y en a beaucoup trop | Ouvert |
+| O-016 | Même si un peu de mal est utile, il y en a beaucoup trop | Ouvert (version 2) |
 | O-017 | « Dieu n'envoie que ce qu'on peut porter » : la répartition des malheurs dit le contraire | Tient |
-| O-018 | La souffrance brise aussi : elle ne fait pas toujours grandir | Ouvert |
+| O-018 | La souffrance brise aussi : elle ne fait pas toujours grandir | Affaibli (version 2) |
 | O-019 | Un paradis futur ne justifie pas la torture d'un enfant | Tient |
 | O-020 | Dire que le mal n'est qu'une absence de bien ne disculpe pas Dieu | Tient |
 | O-021 | Si Dieu tire toujours un bien du mal, pourquoi l'empêcher ? | Affaibli |
@@ -277,7 +277,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-016 Même si un peu de mal est utile, il y en a beaucoup trop
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu tout-puissant et parfaitement bon, à qui l'on accorde qu'un certain mal peut servir
 - **L'objection** (David Hume (1779) ; William Rowe) : Admettons qu'un monde sérieux exige des dangers et des efforts. Il n'exige pas autant de cancers, de famines et de tortures, ni des douleurs aussi intenses. Hume remarquait déjà que la douleur n'est pas nécessaire pour nous faire agir : une baisse de plaisir suffirait. Un Dieu parfaitement bon réduirait le mal au minimum utile, et rien n'indique que notre monde soit à ce minimum.
@@ -287,6 +287,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** L'absence de seuil exact répond à « un mal de moins aurait suffi », pas vraiment aux masses de souffrance. Mais juger qu'il y en a « beaucoup trop » suppose de connaître les biens en jeu, ce que le croyant refuse d'accorder.
 - **Motif du juge 2 :** Un seuil imprécis laisse possible un excès massif de souffrance. Le désaccord porte sur la quantité de mal qu’on pourrait éviter en préservant les biens recherchés.
 - **Sources :** S-171, S-182, S-160
+
+### O-016, version 2 (lot R-02)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque dit que « je ne vois pas à quoi cela sert » n'est pas « cela ne sert à rien ». La défense répond par un cas réel : la mortalité des enfants a presque disparu sans que le monde cesse d'être sérieux.
+- **Réponse, version 2 :** L’argument glisse d’une phrase à une autre. « Je ne vois pas à quoi sert toute cette souffrance » ne veut pas encore dire « elle ne sert à rien » : il faudrait connaître tous les biens en jeu. L’exemple de Hume est aussi moins solide qu’il paraît. Le médecin Paul Brand a voulu protéger des malades qui ne sentaient plus la douleur, avec des signaux d’alerte artificiels. Son équipe a fini par juger que le signal devait être désagréable pour être suivi. Une simple baisse de plaisir pourrait donc ne pas suffire, au moins pour des corps comme les nôtres. Mais un Dieu tout-puissant n’était pas tenu à ces corps, et rien de cela n’explique les tortures ou les famines. La critique affaiblit la preuve, sans la renverser.
+- **Réplique, version 2 :** Qu'il n'y ait pas de seuil exact explique une goutte de trop, pas un océan. La baisse de la mortalité des enfants donne un cas réel, à grande échelle : presque toute cette souffrance a reculé, et personne ne juge notre monde trop facile pour être sérieux. On répond que vaincre la maladie est un bien en soi. C'est vrai, mais un monde commençant à dix enfants morts sur cent laissait déjà beaucoup à vaincre. Et ce bien va surtout aux générations suivantes, non aux enfants morts avant. Reste l'idée d'un bien que nous ne voyons pas. Elle est possible, mais elle a un coût : si aucune quantité de mal ne peut compter contre Dieu, il devient difficile de dire que le bien du monde compte en sa faveur.
+- **Attaque tentée :** « Rien n’indique que notre monde soit à ce minimum » n’est pas « notre monde dépasse ce minimum » : l’argument tire un excès réel d’une absence d’information. Ce n’est pas décisif, car il peut se dire en termes de probabilité. (type : logique, force : moyenne)
+- **Défense tentée :** Accordons qu'un monde sérieux exige des dangers. Il n'en exige pas autant. Pendant des millénaires, environ un enfant sur deux est mort avant l'âge adulte ; aujourd'hui, c'est environ 4 %. Le monde actuel garde pourtant de vrais dangers, du courage, de la compassion et des choix graves. Une masse immense de souffrance pouvait donc manquer sans que ces biens disparaissent. Cela compte contre un Dieu tout-puissant et parfaitement bon.
+- **Faits contrôlés :** Tooley écrit que, si l’on conteste que ces maux auraient pu être évités sans perte, il faut sans doute ajouter une étape inductive : passer de ce que nous savons de ces maux à leur valeur tout compte fait, y compris des choses qui peuvent nous échapper. Il décrit là une version de l’argument du mal ; il ne dit pas que cette étape est impossible. [exact] ; À l’échelle mondiale, la part des enfants qui meurent (la carte de la page compte jusqu’à 15 ans) est passée d’environ 50 % à 4 %. [exact] ; Kraay montre que la réponse « pas de minimum » suppose un Dieu qui se contente d’un résultat « assez bon », idée qu’il juge très peu justifiée ; la réponse de van Inwagen est donc, au mieux, incomplète. Dans le même article, il soutient aussi que les trois répliques déjà publiées contre van Inwagen échouent. [exact]
+- **Motif de Claude :** L'argument porte sur la quantité et l'intensité, que l'utilité d'un certain mal n'explique pas. Tout repose sur le droit de conclure de l'excès apparent à l'excès réel, accordé par les uns et refusé par les autres au nom de biens inconnus.
+- **Motif de Codex :** Le recul de la mortalité infantile montre qu’un monde moins douloureux laisse encore place à l’effort. Reste à savoir si cette comparaison suffit pour juger qu’un monde épargné dès le départ aurait conservé tous les biens en jeu.
+- **Sources ajoutées :** S-160, S-2722, S-171
 
 ## O-017 « Dieu n'envoie que ce qu'on peut porter » : la répartition des malheurs dit le contraire
 
@@ -305,7 +319,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-018 La souffrance brise aussi : elle ne fait pas toujours grandir
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** La théodicée de John Hick (une théodicée est une explication qui veut justifier Dieu) : la souffrance est permise pour former des personnes mûres
 - **L'objection** (Michael Tooley ; William Rowe ; données de psychologie récentes) : John Hick voit le monde comme un lieu où se forme l'âme : sans danger ni épreuve, pas de courage ni de compassion. Mais une démence efface le caractère au lieu de le former, et le bébé malade n'apprend rien. La « croissance après le traumatisme » est elle-même en partie une impression : dans une étude américaine menée pendant la pandémie, la croissance ressentie correspondait peu aux progrès mesurés. Un bon éducateur n'emploierait pas un moyen aussi aveugle.
@@ -317,6 +331,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. Des souffrances qui détruisent la personne sont un vrai problème pour Hick, qui ne s'en sort qu'en prolongeant la formation après la mort. Cette suite est justement une prémisse que le critique refuse et que le croyant peut admettre.
 - **Entendu dans :** [V-14 à 3:07](https://www.youtube.com/watch?v=vn6szyVLUgU&t=187s), [V-14 à 10:43](https://www.youtube.com/watch?v=vn6szyVLUgU&t=643s)
 - **Sources :** S-160, S-161, S-181
+
+### O-018, version 2 (lot R-03)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque montre que Hick ne dit pas que chaque épreuve fait grandir ici-bas. La défense répond que tout le poids passe alors sur l'après-mort.
+- **Réponse, version 2 :** Le titre vise une idée que Hick ne défend pas. Il ne dit pas que chaque épreuve fait grandir celui qui la subit : il admet la tragédie et compte sur une formation qui continue après la mort. La démence ou la maladie d'un bébé ne le contredisent donc pas directement. L'étude américaine ne tranche pas non plus : elle montre que les gens évaluent mal leurs propres progrès. Elle ne montre pas que l'épreuve ne forme jamais, et elle trouve même qu'une tendance durable à se voir grandir va avec de vrais progrès. Reste le point fort de l'argument : pourquoi un moyen aussi inégal, et pourquoi des souffrances aussi extrêmes ? Ce point ne dépend pas de l'étude, et l'appel à l'au-delà n'y répond pas complètement.
+- **Réplique, version 2 :** Si tout s'achève après la mort, c'est ce second temps qui fait le travail. Il faut alors dire pourquoi la démence ou le cancer d'un enfant étaient nécessaires avant, et cette raison manque. La réponse par la compassion fait du malade un moyen de rendre les autres meilleurs, ce qu'un bon éducateur refuserait. Elle n'explique pas non plus la quantité : un monde avec moins de maladies d'enfants garderait assez d'épreuves pour apprendre le courage. Enfin, l'impression d'avoir grandi trompe souvent : dans une étude américaine suivie dans le temps, elle correspondait peu aux progrès mesurés. L'argument ne dit pas qu'aucune épreuve ne fait grandir ; il dit que cette explication ne couvre pas les pires cas.
+- **Attaque tentée :** L'argument réfute « la souffrance fait toujours grandir ici-bas », ce que Hick ne dit pas : sa théorie prévoit l'échec sur terre et une suite après la mort. Il reste la vraie question du moyen aveugle, donc l'erreur n'est pas décisive. (type : cible, force : moyenne)
+- **Défense tentée :** Si la souffrance servait à former les personnes, elle devrait tomber à peu près là où elle forme. Or elle frappe des bébés, efface la mémoire et le caractère des malades atteints de démence, et l'accumulation de malheurs dans l'enfance va avec plus de drogue et de violence à l'âge adulte. Ici-bas, le lien entre souffrance et progrès est trop faible et trop aveugle pour que former les âmes explique la quantité et la répartition du mal.
+- **Faits contrôlés :** Un texte de cours signé du nom de Hick dit que cette explication a besoin de l'au-delà pour être « pleinement satisfaisante », et ajoute aussitôt que, même sans lui, elle donne déjà une raison. Ce texte a été remanié (il parle d'internet) : on ne peut pas le citer comme les mots exacts de Hick. Sur le fond, l'IEP confirme que sa théodicée est tournée vers une perfection future. [imprécis] ; L'étude trouve aussi qu'une tendance durable à croire que l'on grandit dans l'épreuve va plus nettement avec un gain réel de ressources ; les auteurs concluent quand même que les gens rapportent mal leurs propres progrès. [exact] ; Sur 37 études et 253 719 personnes, les adultes ayant connu au moins quatre malheurs dans l'enfance ont un risque accru pour les 23 problèmes de santé étudiés, le plus fortement pour l'usage problématique de drogue et la violence contre soi ou autrui. C'est un lien statistique, et les résultats varient beaucoup d'une étude à l'autre pour près de la moitié des problèmes. [exact] ; Dans cette étude menée aux États-Unis pendant la pandémie, la croissance ressentie est « en grande partie sans rapport » avec les changements mesurés et paraît donc « en grande partie illusoire ». L'échantillon, recruté en ligne, ne représente pas tout le pays. [exact]
+- **Motif de Claude :** Hick admet que des épreuves brisent et place la suite après la mort, et l'étude sur la croissance ressentie ne tranche pas. Mais la démence et les maladies d'enfants restent sans raison claire dans un projet qui veut former des personnes.
+- **Motif de Codex :** Hick admet que certaines épreuves détruisent des capacités et situe une partie de la formation après la mort. Les cas cités lui laissent néanmoins à expliquer pourquoi des épreuves moins cruelles ne suffiraient pas à former le courage.
+- **Sources ajoutées :** S-3047, S-3048, S-3049
 
 ## O-019 Un paradis futur ne justifie pas la torture d'un enfant
 

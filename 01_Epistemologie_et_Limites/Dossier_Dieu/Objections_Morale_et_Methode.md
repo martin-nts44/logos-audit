@@ -23,7 +23,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-156 | Le mot « Dieu » n'a aucun sens : le positivisme logique | Réfuté |
 | O-157 | Et qui a créé Dieu ? | Affaibli |
 | O-158 | La foi, c'est croire sans preuve | Affaibli |
-| O-159 | Des gens aussi compétents pensent le contraire | Ouvert |
+| O-159 | Des gens aussi compétents pensent le contraire | Affaibli (version 2) |
 | O-160 | Le pari de Pascal marche pour n'importe quel dieu | Tient |
 | O-161 | Le dilemme d'Euthyphron | Affaibli |
 | O-162 | Le bien et le mal existent très bien sans Dieu | Tient (version 2) |
@@ -38,7 +38,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-171 | Les abus sexuels et leur couverture par l'Église | Tient |
 | O-172 | Un Dieu masculin au service des hommes | Juges en désaccord (version 2) |
 | O-173 | Un Dieu d'amour ne condamnerait pas l'homosexualité | Ouvert |
-| O-174 | « Dieu est mort » | Juges en désaccord |
+| O-174 | « Dieu est mort » | Affaibli (version 2) |
 | O-175 | Mieux vaut que Dieu n'existe pas | Affaibli |
 
 ## O-151 C'est au croyant de prouver : la théière de Russell
@@ -161,7 +161,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-159 Des gens aussi compétents pensent le contraire
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** La certitude religieuse et, au même titre, la certitude athée
 - **L'objection** (David Christensen et Richard Feldman (années 2000), Philip Kitcher (2014)) : Des personnes aussi intelligentes, honnêtes et informées que moi étudient les mêmes arguments et concluent l'inverse. Rien d'indépendant de ma conclusion ne montre que c'est moi qui raisonne le mieux. Je devrais donc baisser fortement ma confiance, voire suspendre mon jugement sur Dieu.
@@ -173,6 +173,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. Faut-il baisser sa confiance quand des gens aussi compétents pensent l'inverse ? Les philosophes sont eux-mêmes partagés sur cette règle, et chaque camp a des raisons sérieuses.
 - **Entendu dans :** [V-03 à 33:27](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=2007s)
 - **Sources :** S-316, S-023
+
+### O-159, version 2 (lot R-02)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque sépare « aussi intelligent que moi » et « aussi fiable que moi sur Dieu ». La défense limite la conclusion à une confiance plus modeste, égale pour les deux camps.
+- **Réponse, version 2 :** L’argument mélange deux choses : être aussi intelligent que moi, et avoir autant de chances que moi de tomber juste sur Dieu. La règle « baisse ta confiance » ne vaut que dans le second cas. Pour une multiplication, on peut le vérifier d’avance. Pour Dieu, non : juger si l’autre est fiable oblige à prendre parti sur l’âme, la morale, l’histoire, les miracles. Adam Elga, qui défend pourtant cette règle, soutient qu’elle n’oblige pas à suspendre son jugement sur les grandes questions, car on n’y tient pas vraiment l’autre pour aussi fiable que soi. Le désaccord reste une bonne raison de se relire et d’être modeste. Il ne suffit pas, à lui seul, pour imposer le doute, ni au croyant ni à l’athée.
+- **Réplique, version 2 :** Qu'une règle conseille de douter d'elle-même la rend plus difficile à défendre, pas fausse : elle peut rester la meilleure prudence, avec une confiance modérée. Le cas de l'esclavage est sérieux, mais il ne va pas contre elle sans autre examen : ceux qui le défendaient y avaient souvent intérêt, ce qui est justement une raison extérieure de moins se fier à leur jugement. Entre un croyant et un athée honnêtes, on trouve rarement une raison de ce genre. « J'ai mieux pesé les raisons » ne départage personne, car chaque camp peut le dire. La conclusion raisonnable reste modeste : on peut garder sa position, continuer à en donner les raisons, et la tenir avec moins d'assurance que si personne de compétent ne la refusait.
+- **Attaque tentée :** Ne pas pouvoir prouver que je raisonne mieux n’est pas une raison de croire que l’autre raisonne aussi bien sur ce sujet ; or la règle ne vaut qu’entre personnes jugées aussi fiables sur la question précise. (type : logique, force : forte)
+- **Défense tentée :** Des personnes aussi intelligentes, honnêtes et informées que moi étudient les mêmes arguments et concluent l'inverse. Si je n'ai aucune raison, extérieure au débat lui-même, de penser que je raisonne mieux qu'elles, leur désaccord est un signe que je peux me tromper. Je devrais alors baisser ma confiance. Cela vaut autant pour l'athée sûr de lui que pour le croyant sûr de lui, et cela n'oblige pas toujours à suspendre son jugement.
+- **Faits contrôlés :** Elga écrit qu’il « semble manifestement faux » de devoir suspendre son jugement sur une question politique ou morale parce que des amis aussi réfléchis et informés pensent autrement. Mais il défend la règle qui donne un poids égal aux pairs : il présente ce point comme une difficulté pour elle, puis répond que la règle n’entraîne pas cette conséquence. Quand le désaccord est moins profond, il admet qu’elle oblige à donner un vrai poids à l’avis de l’autre. [imprécis] ; Selon Elga, dans les cas réels et embrouillés, on ne compte en général pas ses contradicteurs comme des pairs, même intelligents et informés, car on les juge aussi dans l’erreur sur les questions voisines. C’est sa façon de défendre la règle du poids égal, pas de la rejeter. [exact] ; Dans l’enquête de 2009 menée dans 99 grands départements, 73 % des philosophes acceptaient l’athéisme ou penchaient vers lui, mais 72 % des spécialistes de philosophie de la religion acceptaient le théisme ou penchaient vers lui. La même page rapporte que Draper et Nichols attribuent ce second chiffre en partie à des biais favorables à la religion, et que des croyants invoquent des biais inverses. [exact] ; Certains défenseurs de la règle répondent que, au pire, elle ne peut pas être crue raisonnablement dans certaines circonstances, ce qui ne montre pas qu’elle est fausse. [exact]
+- **Motif de Claude :** Savoir si l'autre est vraiment aussi fiable sur Dieu engage déjà les questions disputées, si bien que la forte baisse de confiance ou la suspension n'est pas imposée. Une perte d'assurance pour les deux camps reste raisonnable.
+- **Motif de Codex :** Le désaccord d’un interlocuteur compétent invite à revoir son assurance. Pour imposer une forte baisse de confiance, il faudrait encore montrer que les deux jugements sont aussi fiables sur cette question précise.
+- **Sources ajoutées :** S-3040, S-316, S-3041
 
 ## O-160 Le pari de Pascal marche pour n'importe quel dieu
 
@@ -425,7 +439,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-174 « Dieu est mort »
 
-**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** La foi chrétienne comme base commune de la culture et de la morale en Europe
 - **L'objection** (Friedrich Nietzsche, *Le Gai Savoir*, § 125 (1882) et § 343 (1887)) : Nietzsche ne parle pas d'un décès : il dit que la foi au Dieu chrétien n'est plus croyable en Europe. L'événement est immense, car toute une morale reposait dessus. Il serait malhonnête de garder cette morale en faisant comme si le sol tenait encore. Il faut avoir le courage de créer ses propres valeurs.
@@ -437,6 +451,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Le recul de la foi comme base commune est réel dans une partie de l'Europe. Mais « plus croyable » décrit une société et non la vérité, et l'idée que toute la morale tombe avec la foi, ou qu'il faut créer ses valeurs, est contestée par des croyants comme par des athées.
 - **Entendu dans :** [V-04 à 1:05:08](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=3908s), [V-06 à 16:29](https://www.youtube.com/watch?v=dykLwHWB7qk&t=989s), [V-09 à 1:02:41](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3761s)
 - **Sources :** S-332, S-320
+
+### O-174, version 2 (lot R-02)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque voit deux sauts : de « on croit moins » à « ce n'est plus croyable », puis à « il faut créer ses valeurs ». La défense garde le défi : dire pourquoi on conserve la morale sans son ancienne base.
+- **Réponse, version 2 :** Nietzsche décrit un vrai recul, mais il en tire trop. Que beaucoup d’Européens ne croient plus ne montre pas que la foi soit devenue impossible à croire. Il pense aussi que la morale chrétienne tombe avec Dieu, parce que le christianisme formerait un tout où l’homme ne peut pas savoir seul ce qui est bien. Or l’un des plus anciens textes chrétiens nuance ce point : pour Paul, des païens qui n’ont pas la loi en portent l’œuvre écrite dans leur cœur. Enfin, même si l’ancienne base cédait, il ne s’ensuivrait pas que chacun doive inventer ses valeurs. On pourrait chercher une autre base, ou garder ce que l’on a de bonnes raisons de garder.
+- **Réplique, version 2 :** Le chiffre mondial répond à côté : Nietzsche parle de l'Europe, où la foi chrétienne a cessé d'être une évidence partagée dans plusieurs pays. Et il ne prétend pas prouver par un sondage que Dieu n'existe pas. Son défi porte sur la suite : on ne peut pas abandonner la foi et garder, sans nouvelle raison, l'idée que chaque vie a une valeur égale et sacrée. On peut lui répondre par une autre base, comme la raison ou nos besoins communs. Mais fournir cette base, c'est accepter son exigence, pas la réfuter. Il ajoutait qu'expliquer comment la croyance est née rend inutile la preuve que Dieu n'existe pas : ce point-là est bien plus fragile, car l'origine d'une idée ne dit pas si elle est vraie.
+- **Attaque tentée :** L’argument passe d’un fait de société (on croit moins) à une valeur (ce n’est plus croyable), puis à un devoir (créer ses valeurs), sans raison pour aucun des deux pas. (type : logique, force : forte)
+- **Défense tentée :** Nietzsche fait un constat et en tire une conséquence. Le constat : en Europe, la foi au Dieu chrétien n'est plus une base commune qu'on peut tenir pour acquise. La conséquence : la morale chrétienne forme un tout, et l'on ne peut pas retirer Dieu en gardant le reste comme allant de soi. Celui qui ne croit plus doit donc refonder ses valeurs, ou dire pourquoi il garde celles-là.
+- **Faits contrôlés :** Au § 343, Nietzsche annonce comme un événement que la foi au Dieu chrétien n’est plus croyable (« unglaubwürdig geworden »), sans en donner de preuve à cet endroit. Il propose une explication plus loin dans le même livre (§ 357) : l’exigence de vérité, née de la morale chrétienne elle-même, aurait fini par ne plus supporter cette foi. [exact] ; Nietzsche donne d’abord une autre raison : le christianisme est un système, et si l’on en retire la foi en Dieu, tout se brise. Il ajoute que le christianisme suppose que l’homme ne sait pas, et ne peut pas savoir, ce qui est bon ou mauvais pour lui, et que sa morale est un ordre venu d’en haut. L’ignorance de l’homme est donc une partie de sa raison, pas toute sa raison. [imprécis] ; Paul écrit que, quand des païens qui n’ont pas la loi font par nature ce qu’elle demande, ils montrent l’œuvre de la loi écrite dans leur cœur, et que leur conscience en témoigne. [exact] ; Au § 343, Nietzsche explique lui-même « Dieu est mort » : la foi au Dieu chrétien a cessé d’être croyable (« unglaubwürdig geworden »), et cela commence à jeter ses premières ombres sur l’Europe. [exact] ; Nietzsche soutient que celui qui abandonne la foi chrétienne perd tout droit à la morale chrétienne, parce que le christianisme est un système dont on ne peut retirer la foi en Dieu sans briser le tout. [exact]
+- **Motif de Claude :** Le recul de la foi comme base commune et la demande d'une nouvelle justification restent solides. Mais il ne s'ensuit ni que cette foi soit incroyable, ni qu'il faille créer ses valeurs : une autre base pour la morale est possible.
+- **Motif de Codex :** Là où la foi cesse d’être une évidence commune, elle ne suffit plus à justifier une morale pour tous. Chercher des raisons communes de conserver certaines valeurs reste possible, ce qui écarte l’obligation de les inventer.
+- **Sources ajoutées :** S-332, S-3023, S-3024
 
 ## O-175 Mieux vaut que Dieu n'existe pas
 
