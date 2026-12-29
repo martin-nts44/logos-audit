@@ -1,6 +1,6 @@
 # Tous les arguments, sur une page
 
-251 arguments, une ligne chacun. Cliquez sur un titre pour lire l'argument, la réponse, la réplique, l'avis des deux juges et les sources.
+255 arguments, une ligne chacun, dont 4 pas encore jugés. Cliquez sur un titre pour lire l'argument, la réponse, la réplique, l'avis des deux juges et les sources.
 
 **Réfuté** : une erreur démontrable. **Affaibli** : ne prouve pas tout ce qu'il annonce. **Ouvert** : chaque camp peut raisonnablement garder sa position. **Tient** : pas de bonne réponse connue, contre la cible précise de l'argument.
 
@@ -311,3 +311,17 @@ Page écrite automatiquement. Pour comprendre la méthode : [Comprendre le proje
 | P-061 | [Un malheur personnel n’ajoute pas de raison nouvelle contre Dieu](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Entendues_en_Ligne.md#p-061-un-malheur-personnel-najoute-pas-de-raison-nouvelle-contre-dieu) | Le passage de « ce malheur m’est arrivé » à « j’ai une raison nouvelle de ne plus croire », chez quelqu’un qui connaissait déjà les maux du monde | Affaibli |
 | P-062 | [« Dieu est, mais Dieu n’existe pas » : la question de l’existence serait mal posée](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Entendues_en_Ligne.md#p-062--dieu-est-mais-dieu-nexiste-pas---la-question-de-lexistence-serait-mal-posée) | Le sens de la question « Dieu existe-t-il ? » et la demande d’une preuve | Affaibli |
 | P-063 | [Un homme qui ne savait pas lire n’a pas pu composer le Coran](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Entendues_en_Ligne.md#p-063-un-homme-qui-ne-savait-pas-lire-na-pas-pu-composer-le-coran) | L’idée que Mahomet a composé lui-même le Coran | Réfuté |
+
+## Contre Dieu : Objections nouvelles
+
+| Réf. | Argument | Ce qu'il vise | Verdict |
+| :--- | :--- | :--- | :--- |
+| O-189 | [Le criminel repenti est sauvé, l’incroyant généreux est perdu](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Nouvelles.md#o-189-le-criminel-repenti-est-sauvé-lincroyant-généreux-est-perdu) | La doctrine selon laquelle la foi, et non la conduite, décide du salut, de sorte qu’un incroyant sincère et bon est perdu ; pas l’existence de Dieu | Pas encore jugé |
+| O-190 | [Tout change et tout dépend d’autre chose : un Dieu immuable n’a pas sa place](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Nouvelles.md#o-190-tout-change-et-tout-dépend-dautre-chose--un-dieu-immuable-na-pas-sa-place) | Un Dieu créateur unique, éternel et immuable ; pas un Dieu qui change ou qui agit dans le temps | Pas encore jugé |
+
+## Pour Dieu : Arguments nouveaux pour Dieu
+
+| Réf. | Argument | Ce qu'il vise | Verdict |
+| :--- | :--- | :--- | :--- |
+| P-064 | [Dieu est au-delà de toute description : les objections viseraient une image, pas lui](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Nouvelles.md#p-064-dieu-est-au-delà-de-toute-description--les-objections-viseraient-une-image-pas-lui) | Les objections qui supposent un Dieu semblable à nous, avec un corps, des émotions ou des qualités humaines agrandies ; ce n’est pas une preuve de son existence | Pas encore jugé |
+| P-065 | [Sans justice finale, la morale nous demanderait l’impossible](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Nouvelles.md#p-065-sans-justice-finale-la-morale-nous-demanderait-limpossible) | Un Dieu juge, qui accorde finalement le bonheur avec la vertu ; chez Kant, une raison pratique d’y croire et non une démonstration | Pas encore jugé |

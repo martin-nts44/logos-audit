@@ -3,6 +3,8 @@
  * Révisions des arguments (T-13). Règles : 01_Epistemologie_et_Limites/Dossier_Dieu/Revisions_des_Arguments.md
  *
  *   node revisions.mjs attente                      prépare les 26 + 75 entrées à juger (ordre tiré au sort)
+ *   node revisions.mjs nouvelles J-02               feuille des entrées sans aucun juge ; avis dans J-02_claude.json et J-02_codex.json
+ *   node revisions.mjs integrer_nouvelles J-02      range ces avis dans juge_1.json et juge_2.json
  *   node revisions.mjs integrer                     range ces avis dans juge_1.json et juge_2.json, archive ceux du second Claude
  *   node revisions.mjs file                         affiche l'ordre des tentatives
  *   node revisions.mjs dossier R-01 O-109 P-052 …   écrit dans _tmp/lots/ ce que lisent l'attaquant et le défenseur
@@ -65,6 +67,26 @@ function attente() {
   const moitie = Math.ceil(tout.length / 2);
   feuille('J-01_codex1', tout.slice(0, moitie), 'B');
   feuille('J-01_codex2', tout.slice(moitie), 'C');
+}
+
+/** Feuille des entrées que personne n'a jugées, dans un ordre tiré au sort. Refuse d'écraser une feuille existante. */
+function nouvelles(nom) {
+  const f = resolve(revisions, nom + '_a_juger.json');
+  if (existsSync(f)) throw new Error('feuille déjà faite');
+  const j1 = avis(1), l = lire(resolve(dossier, 'aveugle.json')).filter(e => !j1.has(e.id));
+  const ordre = melanger(l, GRAINE + Number(nom.slice(2)) * 1000), code = i => 'N' + nom.slice(2) + String(i + 1).padStart(2, '0');
+  ecrire(resolve(revisions, nom + '_codes.json'), Object.fromEntries(ordre.map((e, i) => [code(i), e.id])));
+  ecrire(f, ordre.map((e, i) => texte(e, code(i))));
+  console.log(nom, l.length);
+}
+function integrerNouvelles(nom) {
+  const codes = lire(resolve(revisions, nom + '_codes.json'));
+  for (const [n, q] of [[1, 'claude'], [2, 'codex']]) {
+    const f = resolve(dossier, `juge_${n}.json`), l = lire(f), vus = new Set(l.map(j => j.id));
+    const plus = lire(resolve(revisions, `${nom}_${q}.json`)).map(({ code, verdict, motif, alerte }) => ({ id: codes[code], verdict, motif, alerte: alerte ?? '' })).filter(j => !vus.has(j.id));
+    ecrire(f, [...l, ...plus].sort((a, b) => a.id.localeCompare(b.id)));
+    console.log(q, plus.length, 'avis rangés');
+  }
 }
 
 /** Range les avis de J-01 à leur place. Les avis du second Claude, remplacés par ceux de Codex, sont archivés. */
@@ -256,6 +278,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const rendre = e => { e.forEach(m => console.log(m)); console.log(e.length ? e.length + ' erreur(s)' : 'OK'); process.exitCode = e.length ? 1 : 0; };
   if (cmd === 'attente') attente();
   else if (cmd === 'integrer') integrer();
+  else if (cmd === 'nouvelles') nouvelles(x);
+  else if (cmd === 'integrer_nouvelles') integrerNouvelles(x);
   else if (cmd === 'file') console.log(file().join(' '));
   else if (cmd === 'dossier') dossierLot(x, [y, ...reste]);
   else if (cmd === 'faits') faits(x);
