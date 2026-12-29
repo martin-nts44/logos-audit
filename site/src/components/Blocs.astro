@@ -1,0 +1,58 @@
+---
+/* Textes des pages fixes : une chaîne est un paragraphe, une liste de chaînes est une liste.
+   Dans le texte : [mots](/adresse) pour un lien, **mots** pour insister. */
+interface Section {
+  id?: string;
+  titre?: string;
+  blocs: readonly (string | readonly string[])[];
+}
+interface Props {
+  sections: readonly Section[];
+}
+const { sections } = Astro.props;
+const lire = (t: string) =>
+  t.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/).filter(Boolean).map((m) => {
+    const l = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(m);
+    if (l) return { t: l[1], href: l[2] };
+    if (m.startsWith('**')) return { t: m.slice(2, -2), fort: true };
+    return { t: m };
+  });
+---
+
+{
+  sections.map((s) => (
+    <section class="bloc" id={s.id}>
+      {s.titre && <h2>{s.titre}</h2>}
+      {s.blocs.map((b) =>
+        typeof b === 'string' ? (
+          <p>{lire(b).map((m) => (m.href ? <a href={m.href}>{m.t}</a> : m.fort ? <strong>{m.t}</strong> : m.t))}</p>
+        ) : (
+          <ul>
+            {b.map((x) => (
+              <li>{lire(x).map((m) => (m.href ? <a href={m.href}>{m.t}</a> : m.fort ? <strong>{m.t}</strong> : m.t))}</li>
+            ))}
+          </ul>
+        ),
+      )}
+    </section>
+  ))
+}
+
+<style>
+  .bloc {
+    max-width: var(--lecture);
+    scroll-margin-top: var(--e6);
+  }
+  .bloc + .bloc {
+    margin-block-start: var(--e7);
+  }
+  h2 {
+    margin-block-end: var(--e3);
+  }
+  .bloc > * + *:not(h2 + *) {
+    margin-block-start: var(--e4);
+  }
+  li + li {
+    margin-block-start: var(--e2);
+  }
+</style>

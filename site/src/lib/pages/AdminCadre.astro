@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import type { Session } from '../admin';
+import { admin as t } from '../textes/fr.formulaires';
+
+interface Props { titre: string; session: Session; actif: 'file' | 'courriels' | 'journal' }
+const { titre, session, actif } = Astro.props;
+const liens = { file: '/admin', courriels: '/admin/courriels', journal: '/admin/journal' } as const;
+---
+
+<Base titre={`${titre}, ${t.titre.toLowerCase()}`} description={t.titre} indexer={false}>
+  <div class="page">
+    <nav class="fil" aria-label={t.titre}>
+      <ol>{(Object.keys(liens) as (keyof typeof liens)[]).map(k => <li><a href={liens[k]} aria-current={k === actif ? 'page' : undefined}>{t.menu[k]}</a></li>)}</ol>
+    </nav>
+    <header class="page-tete"><h1>{titre}</h1></header>
+    <div class="pile"><slot /></div>
+    <form class="section" method="post" action="/admin/connexion"><input type="hidden" name="csrf" value={session.csrf} /><input type="hidden" name="action" value="sortir" /><p class="boutons"><button class="bouton bouton--discret" type="submit">{t.sortir}</button></p></form>
+  </div>
+</Base>

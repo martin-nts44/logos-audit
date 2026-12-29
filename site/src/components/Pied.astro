@@ -1,0 +1,26 @@
+---
+import { commun } from '../lib/textes/fr.pages';
+---
+
+<footer class="pied">
+  <div class="pied-dedans">
+    <div class="pied-avis">
+      <p>{commun.egalite}</p>
+      <p>{commun.avisIA}</p>
+    </div>
+    {
+      commun.pied.map((bloc) => (
+        <nav aria-label={bloc.titre}>
+          <h2>{bloc.titre}</h2>
+          <ul>
+            {bloc.liens.map((l) => (
+              <li>
+                <a href={l.href}>{l.nom}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      ))
+    }
+  </div>
+</footer>

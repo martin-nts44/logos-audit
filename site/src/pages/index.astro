@@ -1,0 +1,292 @@
+---
+import Base from '../layouts/Base.astro';
+import Paire from '../components/Paire.astro';
+import Echelle from '../components/Echelle.astro';
+import { accueil as t, avancements, dateLongue, nombre, typo } from '../lib/textes/fr.pages';
+import { changements, statistiques } from '../lib/contenu';
+
+const s = statistiques();
+const contre = s.domaines.filter((d) => d.camp === 'contre');
+const pour = s.domaines.filter((d) => d.camp === 'pour');
+const etats = (['propose', 'verification', 'examen', 'juge', 'revoir'] as const).map((k) => ({
+  ...avancements[k],
+  n: s.avancement[k],
+}));
+const derniers = changements().slice(0, 4);
+---
+
+<Base titre={t.titre} description={t.description} actif="/">
+  <section class="ouverture">
+    <div class="ouverture-texte">
+      <h1>{t.h1}</h1>
+      <p class="chapeau">{t.chapeau}</p>
+      <div class="boutons">
+        <a class="bouton" href="/arguments">{t.boutonLire}</a>
+        <a class="bouton bouton--second" href="/parcours">{t.boutonDebuter}</a>
+      </div>
+    </div>
+    <figure>
+      <div class="frise">
+        <img src="/banniere.jpg" alt={t.frise.alt} width="1920" height="656" fetchpriority="high" decoding="async" />
+      </div>
+      <figcaption class="petit">
+        {t.frise.legende} <a href="/images">{t.frise.lien}</a>
+      </figcaption>
+    </figure>
+  </section>
+
+  <div class="page suite">
+    <section class="trente">
+      <h2>{t.trente.titre}</h2>
+      <div class="prose">
+        {t.trente.textes.map((p) => <p>{p}</p>)}
+        <p><strong>{t.trente.conclusion}</strong></p>
+      </div>
+      <h3 class="pour-lecteur">{t.trente.echelle}</h3>
+      <div class="trente-echelle"><Echelle /></div>
+    </section>
+
+    <section class="section verbes">
+      <h2 class="pour-lecteur">{t.verbes.titre}</h2>
+      {t.verbes.liste.map((v) => <Paire {...v} />)}
+    </section>
+  </div>
+
+  <section class="egalite">
+    <hr class="ecart" />
+    <h2>{t.egalite.titre}</h2>
+    <p>{t.egalite.texte} <a href="/charte">{t.egalite.lien}</a></p>
+    <hr class="ecart" />
+  </section>
+
+  <div class="page suite">
+    <section>
+      <h2>{t.themes.titre}</h2>
+      <div class="themes">
+        {
+          [
+            { titre: t.themes.contre, liste: contre },
+            { titre: t.themes.pour, liste: pour },
+          ].map((c) => (
+            <div>
+              <h3>{c.titre}</h3>
+              <ul class="liste-nue">
+                {c.liste.map((d) => (
+                  <li>
+                    <a href={`/arguments?domaine=${d.code}`}>{typo(d.titre)}</a> <span class="chiffres">{nombre(d.total)}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+      </div>
+      <p class="petit themes-note">
+        {t.themes.note} <a href="/statistiques#pas-un-score">{t.themes.noteLien}</a>
+      </p>
+    </section>
+
+    <section class="section aujourdhui">
+      <div>
+        <h2>{t.aujourdhui.titre}</h2>
+        <dl class="etats">
+          {
+            etats.map((e) => (
+              <div>
+                <dt>{e.nom}</dt>
+                <dd class="chiffres">{nombre(e.n)}</dd>
+              </div>
+            ))
+          }
+        </dl>
+        <p class="ui"><a href="/avancement">{t.aujourdhui.lien}</a></p>
+      </div>
+      <div>
+        <h3>{t.aujourdhui.changements}</h3>
+        <ul class="liste-nue changements">
+          {
+            derniers.map((c) => (
+              <li>
+                <time datetime={c.date}>{dateLongue(c.date)}</time>
+                <span>{c.id ? <a href={`/arguments/${c.id}`}>{typo(c.texte)}</a> : typo(c.texte)}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+
+    <section class="section proposer">
+      <h2>{t.proposer.titre}</h2>
+      <p>{t.proposer.texte}</p>
+      <a class="bouton" href="/proposer">{t.proposer.bouton}</a>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .ouverture-texte {
+    max-width: calc(var(--page) + 2 * var(--marge));
+    margin-inline: auto;
+    padding: clamp(1.75rem, 5vw, 3.75rem) var(--marge) clamp(1.5rem, 3.5vw, 2.75rem);
+  }
+  h1 {
+    font-size: var(--t-geant);
+    line-height: 1;
+    letter-spacing: -0.022em;
+  }
+  .ouverture .chapeau {
+    margin-block: var(--e4) var(--e5);
+    max-width: 38rem;
+  }
+  /* La bannière porte déjà le titre, écrit dans l'image. On montre la partie sans lettres :
+     x de 300 à 1500 et y de 335 à 656 sur 1920 x 656. L'image elle-même n'est pas modifiée. */
+  .frise {
+    overflow: hidden;
+    aspect-ratio: 1200 / 321;
+    background: #b7b3ac;
+  }
+  .frise img {
+    width: 160%;
+    max-width: none;
+    margin-inline-start: -25%;
+    margin-block-start: -27.92%;
+  }
+  figcaption {
+    max-width: calc(var(--page) + 2 * var(--marge));
+    margin-inline: auto;
+    padding: var(--e3) var(--marge) 0;
+  }
+  .suite {
+    padding-block-start: var(--e8);
+  }
+  .trente {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
+    gap: var(--e5) var(--e7);
+  }
+  .trente-echelle {
+    grid-column: 1 / -1;
+    margin-block-start: var(--e5);
+  }
+  .verbes {
+    display: grid;
+    gap: var(--e8);
+  }
+  .egalite {
+    padding: var(--e6) var(--marge);
+    text-align: center;
+  }
+  .egalite h2 {
+    max-width: 23ch;
+    margin: var(--e8) auto var(--e4);
+    font-size: clamp(1.875rem, 1.35rem + 2.3vw, 3.5rem);
+    line-height: 1.12;
+    letter-spacing: -0.012em;
+  }
+  .egalite p {
+    max-width: 36rem;
+    margin: 0 auto var(--e8);
+    color: var(--encre-douce);
+  }
+  .themes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--e6) var(--e8);
+    margin-block: var(--e5);
+  }
+  .themes h3 {
+    margin-block-end: var(--e2);
+  }
+  .themes li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: var(--e4);
+  }
+  .themes a {
+    padding-block: 0.4rem;
+  }
+  .themes span {
+    font-family: var(--sans);
+    font-size: var(--t-ui);
+    color: var(--encre-douce);
+  }
+  .aujourdhui {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    gap: var(--e6) var(--e8);
+  }
+  .etats {
+    margin-block: var(--e5) var(--e4);
+    font-family: var(--sans);
+    font-size: 1.1875rem;
+    font-weight: 450;
+  }
+  .etats > div {
+    display: flex;
+    justify-content: space-between;
+    padding-block: var(--e1);
+  }
+  .etats dd {
+    margin: 0;
+    font-weight: 650;
+  }
+  .changements li {
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+    gap: var(--e1) var(--e4);
+  }
+  .changements li + li {
+    margin-block-start: var(--e3);
+  }
+  .aujourdhui h3 {
+    margin-block: 0.4rem var(--e4);
+  }
+  time {
+    font-family: var(--sans);
+    font-size: var(--t-ui);
+    color: var(--encre-douce);
+    padding-block-start: 0.15rem;
+  }
+  .proposer {
+    padding: clamp(1.5rem, 4vw, 3.5rem);
+    background: var(--fond-creux);
+    border-radius: var(--rayon);
+  }
+  .proposer h2 {
+    margin-block-end: var(--e3);
+  }
+  .proposer p {
+    max-width: 38rem;
+    margin-block-end: var(--e5);
+  }
+
+  @media (max-width: 52rem) {
+    .trente,
+    .aujourdhui,
+    .themes {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .changements li {
+      grid-template-columns: 1fr;
+    }
+  }
+  /* Sur téléphone, on se rapproche des mains : x de 440 à 1080. */
+  @media (max-width: 40rem) {
+    .frise {
+      aspect-ratio: 640 / 321;
+    }
+    .frise img {
+      width: 300%;
+      margin-inline-start: -68.75%;
+      margin-block-start: -52.34%;
+    }
+    .suite {
+      padding-block-start: var(--e7);
+    }
+    .ouverture .boutons .bouton {
+      width: 100%;
+    }
+  }
+</style>

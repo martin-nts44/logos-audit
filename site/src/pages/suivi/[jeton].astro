@@ -1,0 +1,81 @@
+---
+import Base from '../../layouts/Base.astro';
+import Introuvable from '../../lib/pages/Introuvable.astro';
+import { base } from '../../lib/base';
+import { trouverArgument } from '../../lib/contenu';
+import { permis } from '../../lib/limites';
+import { PRECISION_MAX, repondrePrecision, voirSuivi } from '../../lib/propositions';
+import { nettoyer } from '../../lib/texte';
+import { erreurs as E, statuts, suivi as t, types, typo, verdictsCourriel, type VerdictProposition } from '../../lib/textes/fr.formulaires';
+import { formulaire, jourLong, qui } from '../../lib/visiteur';
+
+const b = await base();
+let p = await voirSuivi(b, Astro.params.jeton);
+let erreur = '', brouillon = '', fait = false;
+if (!p) Astro.response.status = 404;
+else if (Astro.request.method === 'POST' && p.statut === 'precision') {
+  const v = (await formulaire(Astro.request))?.get('precision');
+  brouillon = nettoyer(typeof v === 'string' ? v : '');
+  if (brouillon.length < 10) erreur = t.precision.courte;
+  else if (brouillon.length > PRECISION_MAX) erreur = t.precision.longue;
+  else if (!await permis(b, 'precision', qui(Astro))) erreur = E.limite;
+  if (erreur) Astro.response.status = 422;
+  else {
+    fait = await repondrePrecision(b, Astro.params.jeton, brouillon);
+    p = await voirSuivi(b, Astro.params.jeton);
+  }
+}
+const lie = p?.lie_a ? trouverArgument(p.lie_a) : undefined, vise = p?.argument_id ? trouverArgument(p.argument_id) : undefined;
+const nomVerdict = (v: string) => Object.hasOwn(verdictsCourriel, v) ? verdictsCourriel[v as VerdictProposition].nom : v;
+---
+
+<Base titre={t.titre} description={t.titre} indexer={false}>
+  <div class="page page--etroite">
+    {!p ? <Introuvable /> : (
+      <Fragment>
+        <header class="page-tete"><h1>{typo(t.titre)}</h1><p class="chapeau">{typo(t.chapeau)}</p></header>
+        <div class="pile">
+        <div class="encart encart--note" role="status" data-statut={p.statut}>
+          <h2>{statuts[p.statut].nom}</h2>
+          <p>{typo(fait ? t.precision.faite : statuts[p.statut].aide)}</p>
+          <p class="petit">{types[p.type].nom}. {t.envoye} {jourLong(p.cree_le)}.</p>
+        </div>
+        {p.verdict && (
+          <section class="prose">
+            <h2>{typo(`${t.verdict} : ${nomVerdict(p.verdict)}`)}</h2>
+            <p>{typo(verdictsCourriel[p.verdict].sens)}</p>
+            <h3>{t.raison}</h3>
+            <p>{p.verdict_raison}</p>
+            {p.avis && p.avis.length > 0 && <Fragment><h3>{t.avis}</h3><ul>{p.avis.map(a => <li><strong>{typo(`${a.juge} : ${nomVerdict(a.verdict)}.`)}</strong> {a.motif}</li>)}</ul></Fragment>}
+          </section>
+        )}
+        {p.message && <section class="prose"><h2>{t.message}</h2>{p.message.split(/\n+/).map(l => <p>{l}</p>)}</section>}
+        {lie && <p><a href={`/arguments/${lie.id}`}>{typo(`${t.lien} : ${lie.titre}`)}</a></p>}
+        {p.statut === 'precision' && (
+          <form class="formulaire" method="post">
+            <div class="champ">
+              <label for="precision">{t.precision.titre}</label>
+              <p class="aide" id="aide-precision">{t.precision.aide}</p>
+              <textarea id="precision" name="precision" rows="6" maxlength={PRECISION_MAX} required aria-describedby={erreur ? 'aide-precision erreur-precision' : 'aide-precision'} aria-invalid={erreur ? 'true' : undefined}>{brouillon}</textarea>
+              {erreur && <p class="erreur" id="erreur-precision" role="alert">{typo(erreur)}</p>}
+            </div>
+            <p class="boutons"><button class="bouton" type="submit">{t.precision.bouton}</button></p>
+          </form>
+        )}
+        <section class="prose">
+          <h2>{t.votreTexte}</h2>
+          {vise && <p>{typo(`${t.vise} :`)} <a href={`/arguments/${vise.id}`}>{typo(vise.titre)}</a></p>}
+          {p.texte.split(/\n+/).map(l => <p>{l}</p>)}
+          {p.source && <p>{typo(`${t.source} : `)}{p.source}</p>}
+          {p.precision && <Fragment><h3>{t.precision.titre}</h3>{p.precision.split(/\n+/).map(l => <p>{l}</p>)}</Fragment>}
+        </section>
+        <p class="boutons">
+          {p.verdict && <a class="bouton bouton--second" href={`/proposer?type=contestation${lie ?? vise ? `&argument=${(lie ?? vise)!.id}` : ''}`}>{t.contester}</a>}
+          <a class="bouton bouton--danger" href={`/desinscription/${Astro.params.jeton}`}>{t.effacer}</a>
+        </p>
+        <p class="petit">{typo(p.courriel ? t.adresseGardee : t.adresseEffacee)}</p>
+        </div>
+      </Fragment>
+    )}
+  </div>
+</Base>

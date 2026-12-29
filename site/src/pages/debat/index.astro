@@ -1,0 +1,214 @@
+---
+import '../../styles/arguments.css';
+import Base from '../../layouts/Base.astro';
+import Verdict from '../../components/Verdict.astro';
+import Riche from '../../components/Riche.astro';
+import { debatTextes as t, typo } from '../../lib/textes/fr.pages';
+import { debat } from '../../lib/contenu';
+
+const d = debat();
+// Ordre alphabétique partout : aucune tradition n'est mise en avant.
+const equipes = Object.entries(d.equipes).sort((a, b) => a[1].localeCompare(b[1], 'fr'));
+const rang = (e: string) => equipes.findIndex(([k]) => k === e);
+const nomRetenu = (r: string) => d.equipes[r] ?? t.retenus[r] ?? r;
+const axes = Object.entries(d.axes).map(([k, nom]) => ({
+  k,
+  nom,
+  liste: d.arguments.filter((a) => a.axe === k).sort((a, b) => rang(a.equipe) - rang(b.equipe) || a.id.localeCompare(b.id)),
+  bilan: d.bilanAxes.find((b) => b.axe === k),
+}));
+const questions = [...d.questions].sort((a, b) => rang(a.par) - rang(b.par) || rang(a.cible) - rang(b.cible));
+---
+
+<Base titre={t.titre} description={t.description} actif="/debat">
+  <div class="page">
+    <header class="page-tete">
+      <h1>{t.titre}</h1>
+      <p class="chapeau">{t.chapeau}</p>
+    </header>
+
+    <div class="regles">
+      <section>
+        <h2>{t.commentTitre}</h2>
+        <ol>{t.comment.map((x) => <li>{x}</li>)}</ol>
+      </section>
+      <p class="encart encart--note">{t.attention}</p>
+    </div>
+
+    <section class="section">
+      <h2>{t.axes}</h2>
+      {
+        axes.map((x) => (
+          <section class="axe" id={x.k}>
+            <h3>{typo(x.nom)}</h3>
+            <ul class="lignes">
+              {x.liste.map((a) => (
+                <li class="ligne">
+                  <h4 class="ligne-titre">
+                    <a href={`/debat/${a.id}`}>{typo(a.titre)}</a>
+                  </h4>
+                  <p class="ligne-cible">{d.equipes[a.equipe]}</p>
+                  <p class="ligne-etat">
+                    <Verdict verdict={a.verdict} />
+                  </p>
+                </li>
+              ))}
+            </ul>
+            {x.bilan && (
+              <details class="bilan">
+                <summary>
+                  {t.retenu} <strong>{nomRetenu(x.bilan.retenu)}</strong>
+                </summary>
+                {x.bilan.avis.map((v) => (
+                  <p>
+                    <b>
+                      {v.juge}, {nomRetenu(v.mieux_etaye)} :
+                    </b>{' '}
+                    <Riche texte={v.motif} />
+                  </p>
+                ))}
+              </details>
+            )}
+          </section>
+        ))
+      }
+    </section>
+
+    <section class="section">
+      <h2>{t.equipes}</h2>
+      <div class="equipes">
+        {
+          equipes.map(([k, nom]) => (
+            <section>
+              <h3>{nom}</h3>
+              {d.bilanEquipes
+                .find((b) => b.equipe === k)
+                ?.avis.map((v) => (
+                  <div class="point">
+                    <p class="petit">Selon {v.juge}</p>
+                    <p><em>{t.fort} :</em> <Riche texte={v.point_fort} /></p>
+                    <p><em>{t.faible} :</em> <Riche texte={v.point_faible} /></p>
+                  </div>
+                ))}
+            </section>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>{t.questions}</h2>
+      <p class="prose intro">{t.questionsTexte}</p>
+      {
+        questions.map((q) => (
+          <details class="depli" id={q.id}>
+            <summary>
+              <span>
+                {typo(q.titre)}
+                <span class="petit bloc">
+                  {d.equipes[q.par]} à {d.equipes[q.cible]}. {t.issues[q.issue] ?? q.issue}
+                </span>
+              </span>
+            </summary>
+            <div class="depli-corps prose">
+              <h3>La question</h3>
+              <p><Riche texte={q.texte} /></p>
+              {q.reponse && (
+                <>
+                  <h3>La réponse</h3>
+                  <p><Riche texte={q.reponse.texte} /></p>
+                </>
+              )}
+              <h3>{t.avis}</h3>
+              {q.avis.map((v) => (
+                <p>
+                  <b>
+                    {v.juge}, {(t.issues[v.issue] ?? v.issue).toLowerCase()} :
+                  </b>{' '}
+                  <Riche texte={v.motif} />
+                </p>
+              ))}
+            </div>
+          </details>
+        ))
+      }
+    </section>
+  </div>
+</Base>
+
+<style>
+  .regles {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: var(--e6) var(--e8);
+    align-items: center;
+  }
+  .regles h2 {
+    font-size: var(--t-h3);
+    margin-block-end: var(--e3);
+  }
+  .regles li + li {
+    margin-block-start: var(--e1);
+  }
+  .regles .encart {
+    font-family: var(--serif);
+    font-size: var(--t-texte);
+  }
+  .axe + .axe {
+    margin-block-start: var(--e7);
+  }
+  .axe h3 {
+    font-size: 1.625rem;
+    padding-block-end: var(--e2);
+    border-block-end: 1px solid var(--trait-fort);
+  }
+  .bilan {
+    margin-block-start: var(--e2);
+    padding: var(--e3) var(--e4);
+    background: var(--fond-creux);
+    border-radius: var(--rayon);
+    font-family: var(--sans);
+    font-size: var(--t-ui);
+    font-weight: 450;
+  }
+  .bilan > summary {
+    min-height: 1.75rem;
+  }
+  .bilan p {
+    max-width: 48rem;
+    margin-block-start: var(--e3);
+  }
+  .equipes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--e7) var(--e8);
+  }
+  .equipes h3 {
+    font-size: 1.625rem;
+    margin-block-end: var(--e2);
+  }
+  .point + .point {
+    margin-block-start: var(--e4);
+  }
+  .point p + p {
+    margin-block-start: var(--e1);
+  }
+  .intro {
+    margin-block-end: var(--e4);
+  }
+  .bloc {
+    display: block;
+    margin-block-start: 0.2rem;
+  }
+  .depli-corps h3 {
+    font-size: var(--t-texte);
+    font-weight: 600;
+    margin-block-end: calc(-1 * var(--e3));
+  }
+  @media (max-width: 52rem) {
+    .regles,
+    .equipes {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

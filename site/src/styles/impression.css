@@ -1,0 +1,59 @@
+@media print {
+  :root,
+  :root[data-theme] {
+    color-scheme: light;
+    --fond: #fff;
+    --fond-creux: #fff;
+    --surface: #fff;
+    --marque-fond: #fff;
+    --encre: #000;
+    --encre-douce: #333;
+    --trait: #999;
+    --trait-fort: #555;
+    --lien: #000;
+    font-size: 11pt;
+  }
+
+  @page {
+    margin: 18mm 16mm;
+  }
+
+  .entete,
+  .pied,
+  .fil,
+  .boutons,
+  .lien-evitement,
+  .pas-imprimer,
+  .si-js,
+  form {
+    display: none !important;
+  }
+
+  .page {
+    max-width: none;
+    padding: 0;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  figure,
+  li,
+  blockquote {
+    break-inside: avoid;
+  }
+
+  .encart {
+    border: 1px solid #999;
+  }
+
+  /* Une adresse cliquable se lit aussi sur le papier. */
+  .adresse-imprimee a[href^='http']::after {
+    content: ' (' attr(href) ')';
+    font-size: 0.85em;
+    word-break: break-all;
+  }
+}

@@ -1,0 +1,11 @@
+---
+import { morceaux } from './outils';
+interface Props {
+  texte: string;
+  /** Identifiant de la page elle-même : pas de lien vers soi. */
+  sauf?: string;
+}
+const { texte, sauf } = Astro.props;
+---
+
+{morceaux(texte, sauf).map((m) => m.href ? <a href={m.href}>{m.t}</a> : m.lang ? <bdi lang={m.lang} dir={m.dir}>{m.t}</bdi> : m.em ? <em>{m.t}</em> : m.t)}

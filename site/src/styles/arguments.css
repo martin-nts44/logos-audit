@@ -1,0 +1,108 @@
+/* Lignes d'arguments : partagées par la liste, les voisins, les favoris et le parcours. */
+.lignes {
+  list-style: none;
+  padding: 0;
+}
+
+.ligne {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 13rem;
+  gap: var(--e1) var(--e6);
+  padding-block: var(--e4);
+}
+
+/* Longue liste : le navigateur ne dessine que ce qui se voit. */
+#liste .ligne {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 6.5rem;
+}
+
+@media print {
+  #liste .ligne {
+    content-visibility: visible;
+  }
+}
+
+.ligne + .ligne {
+  border-block-start: 1px solid var(--trait);
+}
+
+.ligne-titre {
+  font-size: 1.3125rem;
+  font-weight: 500;
+  line-height: 1.25;
+  text-wrap: pretty;
+}
+
+.ligne-titre a {
+  color: var(--encre);
+  text-decoration-color: transparent;
+}
+
+/* Toute la ligne se touche, mais un seul lien est annoncé. */
+.ligne-titre a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.ligne:hover .ligne-titre a {
+  color: var(--lien-survol);
+  text-decoration-color: currentColor;
+}
+
+.ligne-titre a:focus-visible {
+  outline: none;
+}
+
+.ligne:has(.ligne-titre a:focus-visible) {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.ligne-cible {
+  grid-column: 1;
+  font-family: var(--sans);
+  font-size: var(--t-ui);
+  font-weight: 450;
+  line-height: 1.4;
+  color: var(--encre-douce);
+}
+
+.ligne-cible span {
+  font-weight: 600;
+}
+
+.ligne-etat {
+  grid-area: 1 / 2 / 3 / 3;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding-block-start: 0.2rem;
+}
+
+.ligne-camp {
+  font-family: var(--sans);
+  font-size: var(--t-petit);
+  font-weight: 450;
+  color: var(--encre-douce);
+  padding-inline-start: 2.75rem;
+}
+
+@media (max-width: 44rem) {
+  .ligne {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--e2);
+  }
+  .ligne-etat {
+    grid-area: auto;
+    flex-direction: row;
+    align-items: baseline;
+    gap: var(--e4);
+    padding: 0;
+  }
+  .ligne-camp {
+    padding: 0;
+  }
+}

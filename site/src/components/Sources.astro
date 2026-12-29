@@ -1,0 +1,68 @@
+---
+import type { Source } from '../lib/types';
+import { dateLongue, typo } from '../lib/textes/fr.pages';
+import { lienSur, lireControle } from './outils';
+import Riche from './Riche.astro';
+
+interface Props {
+  sources: Source[];
+}
+const { sources } = Astro.props;
+---
+
+<ol class="sources adresse-imprimee">
+  {
+    sources.map((s) => {
+      const c = lireControle(s.controle ?? '');
+      const url = lienSur(s.url);
+      return (
+        <li id={s.id}>
+          <p class="ref">
+            {url ? (
+              <a href={url} rel="noopener noreferrer external">
+                {typo(s.reference)}
+              </a>
+            ) : (
+              typo(s.reference)
+            )}
+          </p>
+          <p class="petit">
+            {s.statut === 'verifie' ? (
+              <>
+                <b>Ouverte{c.date && ` le ${dateLongue(c.date)}`}.</b>{' '}
+              </>
+            ) : (
+              <>
+                <b>Pas encore vérifiée.</b>{' '}
+              </>
+            )}
+            {c.lu && <Riche texte={`Ce qui a été lu : ${c.lu}`} />}
+          </p>
+        </li>
+      );
+    })
+  }
+</ol>
+
+<style>
+  .sources {
+    list-style: none;
+    padding: 0;
+  }
+  li + li {
+    margin-block-start: var(--e5);
+  }
+  .ref {
+    line-height: 1.4;
+  }
+  .ref a {
+    overflow-wrap: anywhere;
+  }
+  .petit {
+    margin-block-start: var(--e1);
+  }
+  b {
+    font-weight: 650;
+    color: var(--encre);
+  }
+</style>

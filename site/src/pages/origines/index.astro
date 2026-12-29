@@ -1,0 +1,122 @@
+---
+import Base from '../../layouts/Base.astro';
+import SchemaSources from '../../components/SchemaSources.astro';
+import { origines as t, pluriel, typo } from '../../lib/textes/fr.pages';
+import { affirmations } from '../../lib/contenu';
+
+const liste = affirmations();
+const ind = (n: number) => (n === 0 ? 'aucune origine indépendante' : `dont ${pluriel(n, 'indépendante')}`);
+---
+
+<Base titre={t.titre} description={t.description} actif="/origines">
+  <div class="page">
+    <header class="page-tete">
+      <h1>{t.titre}</h1>
+      <p class="chapeau">{t.chapeau}</p>
+    </header>
+    <p class="legende petit">
+      <svg viewBox="0 0 12 12" width="14" height="14" aria-hidden="true"><circle cx="6" cy="6" r="4.4" class="a"></circle></svg> source indépendante
+      <svg viewBox="0 0 12 12" width="14" height="14" aria-hidden="true"><circle cx="6" cy="6" r="4.4"></circle><path d="M6 1.6A4.4 4.4 0 0 0 6 10.4Z" class="a"></path></svg> en partie
+      <svg viewBox="0 0 12 12" width="14" height="14" aria-hidden="true"><circle cx="6" cy="6" r="4.4"></circle></svg> reprise d’une autre, ou origine inconnue
+    </p>
+    <ul class="liste liste-nue">
+      {
+        liste.map((f) => (
+          <li>
+            <h2>
+              <a href={`/origines/${f.id}`}>{typo(f.affirmation)}</a>
+            </h2>
+            <p class="resume">{typo(f.etabli.length > 190 ? `${f.etabli.slice(0, 190).replace(/\s\S*$/, '')} …` : f.etabli)}</p>
+            <div class="compte">
+              <SchemaSources chaine={f.chaine} mini />
+              <p class="petit">
+                {pluriel(f.chaine.length, 'source')},<br />{ind(f.origines_independantes)}
+              </p>
+            </div>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</Base>
+
+<style>
+  .page-tete {
+    margin-block-end: var(--e6);
+  }
+  .legende {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--e1) var(--e2);
+    padding-block-end: var(--e3);
+    border-block-end: 1px solid var(--trait-fort);
+  }
+  .legende svg:not(:first-child) {
+    margin-inline-start: var(--e4);
+  }
+  .legende circle {
+    fill: var(--fond);
+    stroke: var(--lien);
+    stroke-width: 1.4;
+  }
+  .legende .a {
+    fill: var(--lien);
+  }
+  .liste > li {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 13rem;
+    gap: var(--e2) var(--e7);
+    padding-block: var(--e5);
+  }
+  .liste > li + li {
+    border-block-start: 1px solid var(--trait);
+  }
+  h2 {
+    font-size: 1.5625rem;
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+  h2 a {
+    color: var(--encre);
+    text-decoration-color: transparent;
+  }
+  h2 a::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+  li:hover h2 a {
+    color: var(--lien-survol);
+    text-decoration-color: currentColor;
+  }
+  h2 a:focus-visible {
+    outline: none;
+  }
+  li:has(a:focus-visible) {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+  }
+  .resume {
+    max-width: 44rem;
+    line-height: 1.42;
+    color: var(--encre-douce);
+  }
+  .compte {
+    grid-area: 1 / 2 / 3 / 3;
+    padding-block-start: 0.6rem;
+  }
+  .compte p {
+    margin-block-start: var(--e2);
+  }
+  @media (max-width: 52rem) {
+    .liste > li {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .compte {
+      grid-area: auto;
+      padding: 0;
+    }
+  }
+</style>

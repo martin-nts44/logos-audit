@@ -1,0 +1,48 @@
+---
+/* Texte ancien : les lettres restituées (entre crochets) sont en encre plus claire, crochets gardés. */
+import { langueDe } from './outils';
+
+interface Props {
+  texte: string;
+  langue: string;
+  class?: string;
+}
+const { texte, langue, class: classe } = Astro.props;
+const l = langueDe(texte, langue);
+// Une police par écriture, même quand un passage mélange plusieurs langues.
+const plages: [RegExp, string][] = [
+  [/\p{Script=Hebrew}/u, 'he'],
+  [/\p{Script=Arabic}/u, 'ar'],
+  [/\p{Script=Coptic}/u, 'cop'],
+  [/\p{Script=Ethiopic}/u, 'gez'],
+  [/\p{Script=Greek}/u, 'grc'],
+  [/\p{Script=Devanagari}/u, 'sa-Deva'],
+];
+const lignes = texte.split(/\n+/).map((ligne) =>
+  ligne.split(/(\[[^\]]*\])/).filter(Boolean).map((t) => ({ t, restitue: t.startsWith('[') })),
+);
+const codesLigne = lignes.map((m) => {
+  const brut = m.map((x) => x.t).join('');
+  const premier = /\p{L}/u.exec(brut)?.[0] ?? '';
+  return plages.find(([r]) => r.test(premier))?.[1];
+});
+---
+
+<div class:list={['ancien', classe]} lang={l.lang} dir={l.dir}>
+  {
+    lignes.map((m, i) => (
+      <p lang={codesLigne[i] && codesLigne[i] !== l.lang ? codesLigne[i] : undefined} dir={codesLigne[i] === 'he' || codesLigne[i] === 'ar' ? 'rtl' : undefined}>
+        {m.map((x) => (x.restitue ? <span class="restitue">{x.t}</span> : x.t))}
+      </p>
+    ))
+  }
+</div>
+
+<style>
+  .ancien > p + p {
+    margin-block-start: var(--e2);
+  }
+  .restitue {
+    color: var(--encre-douce);
+  }
+</style>

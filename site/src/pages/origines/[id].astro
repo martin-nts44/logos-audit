@@ -1,0 +1,204 @@
+---
+import '../../styles/arguments.css';
+import '../../styles/fiche.css';
+import Base from '../../layouts/Base.astro';
+import Riche from '../../components/Riche.astro';
+import Sources from '../../components/Sources.astro';
+import SchemaSources from '../../components/SchemaSources.astro';
+import LigneArgument from '../../components/LigneArgument.astro';
+import { nombre, origines as t, typo } from '../../lib/textes/fr.pages';
+import { affirmations, trouverArgument } from '../../lib/contenu';
+import { lienSur, majuscule } from '../../components/outils';
+
+const liste = affirmations();
+const f = liste.find((x) => x.id === (Astro.params.id ?? '').toUpperCase());
+if (!f) return Astro.rewrite('/404');
+if (Astro.params.id !== f.id) return Astro.redirect(`/origines/${f.id}`, 301);
+const lies = f.arguments.map((id) => trouverArgument(id)).filter((x) => x !== undefined);
+const n = f.origines_independantes;
+const phrase =
+  n === 0
+    ? `Nous avons suivi ${nombre(f.chaine.length)} sources. Aucune ne compte comme une origine indépendante pour cette phrase précise.`
+    : `Nous avons suivi ${nombre(f.chaine.length)} sources. ${n === 1 ? 'Une seule est vraiment indépendante' : `${nombre(n)} sont vraiment indépendantes`} des autres.`;
+---
+
+<Base titre={typo(f.affirmation)} description={`D'où vient cette idée ? ${phrase}`} actif="/origines">
+  <article class="page fiche">
+    <nav class="fil" aria-label="Fil d'Ariane"><ol><li><a href="/origines">{t.titre}</a></li></ol></nav>
+    <header class="page-tete">
+      <h1>{typo(f.affirmation)}</h1>
+      <p class="chapeau"><Riche texte={f.resume} sauf={f.id} /></p>
+    </header>
+
+    <section class="etabli" aria-label="Ce qui est établi, ce qui ne l'est pas">
+      <div>
+        <h2>{t.etabli}</h2>
+        <p><Riche texte={f.etabli} sauf={f.id} /></p>
+      </div>
+      <div>
+        <h2>{t.nonEtabli}</h2>
+        <p><Riche texte={f.non_etabli} sauf={f.id} /></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>{t.schema}</h2>
+      <p class="prose phrase">{typo(phrase)}</p>
+      <SchemaSources chaine={f.chaine} />
+      <p class="petit note">Chaque numéro renvoie à la liste ci-dessous. Les sources sont dans l’ordre de l’enquête.</p>
+    </section>
+
+    <section class="section">
+      <h2>{t.chaine}</h2>
+      <ol class="chaine liste-nue">
+        {
+          f.chaine.map((m, i) => (
+            <li id={`source-${i + 1}`}>
+              <span class="num chiffres" aria-hidden="true">{i + 1}</span>
+              <div>
+                <h3><Riche texte={m.source} sauf={f.id} /></h3>
+                <p class="petit">
+                  {majuscule(typo(m.date))}. {t.genres[m.genre] ?? m.genre}, {t.niveaux[m.niveau] ?? m.niveau}, {t.camps[m.camp] ?? m.camp}.
+                </p>
+                <p class="dit"><Riche texte={m.dit} sauf={f.id} /></p>
+                <p class="ui"><b>Tiré de :</b> <Riche texte={m.tire_de} sauf={f.id} /></p>
+                {m.sources.length > 0 && (
+                  <details class="voir">
+                    <summary>
+                      {m.sources.length > 1 ? `Voir les ${m.sources.length} références` : 'Voir la référence'}
+                    </summary>
+                    <Sources sources={m.sources} />
+                  </details>
+                )}
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    {
+      f.explications.length > 0 && (
+        <section class="section">
+          <h2>{t.explications}</h2>
+          <ul class="explications liste-nue">
+            {f.explications.map((e) => (
+              <li>
+                <h3><Riche texte={e.explication} sauf={f.id} /></h3>
+                <p><em>{t.appui}</em> <Riche texte={e.appui} sauf={f.id} /></p>
+                <p><em>{t.limite}</em> <Riche texte={e.limite} sauf={f.id} /></p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    {
+      lies.length > 0 && (
+        <section class="section pas-imprimer">
+          <h2>{t.arguments}</h2>
+          <ul class="lignes">{lies.map((a) => <LigneArgument a={a} />)}</ul>
+        </section>
+      )
+    }
+
+    {
+      f.entendu.length > 0 && (
+        <section class="section">
+          <h2>{t.entendu}</h2>
+          <ul class="liste-nue entendu">
+            {f.entendu.map((e) => (
+              <li>
+                <a href={lienSur(e.url)} rel="noopener noreferrer external">{typo(e.titre)}</a>
+                <span class="petit chiffres">à {e.minute}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+  </article>
+</Base>
+
+<style>
+  .etabli {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--e5) var(--e8);
+  }
+  .etabli > div {
+    border-block-start: 3px solid var(--lien);
+    padding-block-start: var(--e3);
+  }
+  .etabli h2 {
+    font-size: var(--t-h3);
+    margin-block-end: var(--e2);
+  }
+  .phrase {
+    margin-block: calc(-1 * var(--e3)) var(--e5);
+  }
+  .note {
+    margin-block-start: var(--e3);
+  }
+  .chaine > li {
+    display: grid;
+    grid-template-columns: 2.25rem minmax(0, var(--lecture));
+    gap: var(--e4);
+    scroll-margin-top: var(--e5);
+  }
+  .chaine > li + li {
+    margin-block-start: var(--e6);
+  }
+  .num {
+    font-size: 1.75rem;
+    line-height: 1.1;
+    color: var(--encre-douce);
+    text-align: end;
+  }
+  .chaine h3,
+  .explications h3 {
+    font-size: 1.3125rem;
+    font-weight: 500;
+    line-height: 1.3;
+  }
+  .dit {
+    margin-block: var(--e2);
+  }
+  .voir {
+    margin-block-start: var(--e2);
+  }
+  .voir > summary {
+    display: inline-flex;
+    align-items: center;
+    min-height: 1.875rem;
+    font-family: var(--sans);
+    font-size: var(--t-ui);
+    font-weight: 500;
+    color: var(--lien);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  .voir[open] > summary {
+    margin-block-end: var(--e3);
+  }
+  .explications {
+    max-width: var(--lecture);
+  }
+  .explications li + li {
+    margin-block-start: var(--e5);
+  }
+  .explications p {
+    margin-block-start: var(--e1);
+  }
+  @media (max-width: 52rem) {
+    .etabli {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .chaine > li {
+      grid-template-columns: 1.75rem minmax(0, 1fr);
+      gap: var(--e3);
+    }
+  }
+</style>

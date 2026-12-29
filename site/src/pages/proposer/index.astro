@@ -1,0 +1,161 @@
+---
+import Base from '../../layouts/Base.astro';
+import Verdict from '../../components/Verdict.astro';
+import { base } from '../../lib/base';
+import { proches, trouverArgument } from '../../lib/contenu';
+import { transport } from '../../lib/courriels/transport';
+import { jetonDepart } from '../../lib/limites';
+import { deposer, lireSaisie, saisieVide, TEXTE_MAX, type Champ, type Depot, type Saisie } from '../../lib/propositions';
+import { commun, erreurs as E, proposer as t, types, typo } from '../../lib/textes/fr.formulaires';
+import { catalogue, formulaire, qui } from '../../lib/visiteur';
+
+let saisie: Saisie = { ...saisieVide };
+let erreurs: Partial<Record<Champ, string>> = {};
+let recu: Extract<Depot, { ok: true }> | null = null;
+
+if (Astro.request.method === 'POST') {
+  const f = await formulaire(Astro.request);
+  if (!f) erreurs = { formulaire: E.expire };
+  else {
+    saisie = lireSaisie(f);
+    try {
+      const r = await deposer(await base(), f, qui(Astro), catalogue);
+      if (r.ok) recu = r;
+      else erreurs = r.erreurs;
+    } catch (e) {
+      console.error('Proposition non enregistrée :', e instanceof Error ? e.message : 'erreur inconnue');
+      erreurs = { formulaire: commun.panne };
+      Astro.response.status = 503;
+    }
+  }
+  if (Object.keys(erreurs).length && Astro.response.status === 200) Astro.response.status = erreurs.formulaire === E.limite ? 429 : 422;
+} else {
+  const p = Astro.url.searchParams, type = p.get('type'), argument = p.get('argument');
+  if (type && Object.hasOwn(types, type)) saisie.type = type;
+  if (argument && trouverArgument(argument)) saisie.argument = trouverArgument(argument)!.id;
+}
+
+const ORDRE: Champ[] = ['formulaire', 'type', 'argument', 'camp', 'texte', 'source', 'pseudo', 'courriel', 'garder', 'consentement'];
+const liste = ORDRE.filter(c => erreurs[c]);
+const vise = saisie.argument ? trouverArgument(saisie.argument) : undefined;
+const voisins = recu ? proches(saisie.texte, 5).filter(a => a.id !== vise?.id).slice(0, 4) : [];
+const lien = recu?.jeton ? new URL(`/suivi/${recu.jeton}`, Astro.url).href : null;
+const decrit = (...ids: (string | false | undefined)[]) => ids.filter(Boolean).join(' ') || undefined;
+const faux = (c: Champ) => erreurs[c] ? 'true' : undefined;
+---
+
+<Base titre={recu ? t.recu.titre : t.titre} description={t.description} actif="/proposer" indexer={!recu && !liste.length}>
+  <div class="page page--etroite">
+    {recu ? (
+      <Fragment>
+        <header class="page-tete"><h1>{typo(t.recu.titre)}</h1></header>
+        <div class="pile">
+        <div class="encart encart--succes" role="status">
+          <p>{typo(recu.aConfirmer ? t.recu.avecCourriel : t.recu.sansCourriel)}</p>
+          {lien && (
+            <div class="champ">
+              <label for="lien-suivi">{t.recu.lien}</label>
+              <input id="lien-suivi" type="text" readonly value={lien} data-lien-suivi />
+              <p class="boutons">
+                <button type="button" class="bouton bouton--second" data-copier="lien-suivi" hidden>{t.recu.copier}</button>
+                <a href={lien}>{t.recu.ouvrir}</a>
+              </p>
+              <p class="petit" id="etat-actions" role="status"></p>
+            </div>
+          )}
+          {recu.aConfirmer && transport().local && <p class="petit">{typo(commun.essai)}</p>}
+        </div>
+        {voisins.length > 0 && (
+          <section class="prose">
+            <h2>{typo(t.proches.titre)}</h2>
+            <p>{typo(t.proches.apres)}</p>
+            <ul>{voisins.map(a => <li><a href={`/arguments/${a.id}`}>{typo(a.titre)}</a> <Verdict verdict={a.verdict} /></li>)}</ul>
+          </section>
+        )}
+        </div>
+      </Fragment>
+    ) : (
+      <Fragment>
+        <header class="page-tete"><h1>{typo(t.titre)}</h1><p class="chapeau">{typo(t.chapeau)}</p></header>
+        <div class="pile">
+        <p>{typo(t.regles)} <a href="/charte">Charte</a></p>
+        {liste.length > 0 && (
+          <div class="encart encart--erreur" role="alert" tabindex="-1" data-erreurs>
+            <h2>{liste.length > 1 ? commun.erreursPlusieurs : commun.erreurs}</h2>
+            <ul>{liste.map(c => <li>{c === 'formulaire' ? typo(erreurs[c]!) : <a href={`#champ-${c}`}>{typo(erreurs[c]!)}</a>}</li>)}</ul>
+          </div>
+        )}
+        <form class="formulaire" method="post" action="/proposer" data-proposer>
+          <input type="hidden" name="depart" value={jetonDepart()} />
+          <fieldset class="champ" id="champ-type" aria-describedby={erreurs.type && 'erreur-type'}>
+            <legend>{typo(t.type)}</legend>
+            {Object.entries(types).map(([code, x]) => (
+              <div><label class="case"><input type="radio" name="type" value={code} checked={saisie.type === code} required /><span>{x.nom}<br /><small>{typo(x.aide)}</small></span></label></div>
+            ))}
+            {erreurs.type && <p class="erreur" id="erreur-type">{typo(erreurs.type)}</p>}
+          </fieldset>
+
+          <div class="champ" data-argument>
+            <label for="champ-argument">{t.argument} <span class="facultatif">(sauf pour un nouvel argument)</span></label>
+            <p class="aide" id="aide-argument">{typo(t.argumentAide)}</p>
+            <input id="champ-argument" name="argument" type="text" value={saisie.argument} maxlength="10" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby={decrit('aide-argument', vise && 'titre-argument', erreurs.argument && 'erreur-argument')} aria-invalid={faux('argument')} />
+            {vise && <p class="petit" id="titre-argument">{typo(vise.titre)}</p>}
+            {erreurs.argument && <p class="erreur" id="erreur-argument">{typo(erreurs.argument)}</p>}
+          </div>
+
+          <fieldset class="champ" id="champ-camp" aria-describedby={erreurs.camp && 'erreur-camp'}>
+            <legend>{typo(t.camp)}</legend>
+            {(['contre', 'pour', ''] as const).map(c => <div><label class="case"><input type="radio" name="camp" value={c} checked={saisie.camp === c} /><span>{t.camps[c]}</span></label></div>)}
+            {erreurs.camp && <p class="erreur" id="erreur-camp">{typo(erreurs.camp)}</p>}
+          </fieldset>
+
+          <div class="champ">
+            <label for="champ-texte">{t.texte}</label>
+            <p class="aide" id="aide-texte">{typo(t.texteAide)}</p>
+            <textarea id="champ-texte" name="texte" rows="8" maxlength={TEXTE_MAX} required aria-describedby={decrit('aide-texte', erreurs.texte && 'erreur-texte')} aria-invalid={faux('texte')} data-texte>{saisie.texte}</textarea>
+            {erreurs.texte && <p class="erreur" id="erreur-texte">{typo(erreurs.texte)}</p>}
+          <div class="encart encart--note" data-proches hidden>
+            <h2>{typo(t.proches.titre)}</h2>
+            <p>{typo(t.proches.aide)}</p>
+            <ul data-proches-liste></ul>
+          </div>
+          <p class="pour-lecteur" role="status" data-proches-annonce></p>
+          </div>
+
+          <div class="champ">
+            <label for="champ-source">{t.source} <span class="facultatif">{commun.facultatif}</span></label>
+            <p class="aide" id="aide-source">{typo(t.sourceAide)}</p>
+            <input id="champ-source" name="source" type="text" maxlength="500" value={saisie.source} aria-describedby={decrit('aide-source', erreurs.source && 'erreur-source')} aria-invalid={faux('source')} />
+            {erreurs.source && <p class="erreur" id="erreur-source">{typo(erreurs.source)}</p>}
+          </div>
+          <div class="champ">
+            <label for="champ-pseudo">{t.pseudo} <span class="facultatif">{commun.facultatif}</span></label>
+            <p class="aide" id="aide-pseudo">{typo(t.pseudoAide)}</p>
+            <input id="champ-pseudo" name="pseudo" type="text" maxlength="40" autocomplete="nickname" value={saisie.pseudo} aria-describedby={decrit('aide-pseudo', erreurs.pseudo && 'erreur-pseudo')} aria-invalid={faux('pseudo')} />
+            {erreurs.pseudo && <p class="erreur" id="erreur-pseudo">{typo(erreurs.pseudo)}</p>}
+          </div>
+          <div class="champ">
+            <label for="champ-courriel">{t.courriel} <span class="facultatif">{commun.facultatif}</span></label>
+            <p class="aide" id="aide-courriel">{typo(t.courrielAide)}</p>
+            <input id="champ-courriel" name="courriel" type="email" maxlength="254" autocomplete="email" value={saisie.courriel} aria-describedby={decrit('aide-courriel', erreurs.courriel && 'erreur-courriel')} aria-invalid={faux('courriel')} />
+            {erreurs.courriel && <p class="erreur" id="erreur-courriel">{typo(erreurs.courriel)}</p>}
+            <div><label class="case"><input id="champ-garder" type="checkbox" name="garder" value="1" checked={saisie.garder} aria-describedby={erreurs.garder && 'erreur-garder'} aria-invalid={faux('garder')} /><span>{typo(t.garder)}</span></label></div>
+            {erreurs.garder && <p class="erreur" id="erreur-garder">{typo(erreurs.garder)}</p>}
+          </div>
+          <div class="champ">
+            <div><label class="case"><input id="champ-consentement" type="checkbox" name="consentement" value="1" required aria-describedby={erreurs.consentement && 'erreur-consentement'} aria-invalid={faux('consentement')} /><span>{typo(t.consentement)}</span></label></div>
+            {erreurs.consentement && <p class="erreur" id="erreur-consentement">{typo(erreurs.consentement)}</p>}
+            <p class="petit"><a href="/confidentialite">{t.confidentialite}</a></p>
+          </div>
+          <div class="piege" aria-hidden="true">
+            <label for="champ-site">{t.piege}</label>
+            <input id="champ-site" name="site_web" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+          <p class="boutons"><button class="bouton" type="submit">{t.envoyer}</button></p>
+        </form>
+        </div>
+      </Fragment>
+    )}
+  </div>
+  <script src="../../lib/navigateur/proposer.ts"></script>
+</Base>

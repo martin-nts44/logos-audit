@@ -1,0 +1,141 @@
+/* Jetons : couleurs, lettres, espaces. Voir docs/Design.md.
+   Bleu #16305c et or #e0ac3f : mesurés dans assets/icon.svg.
+   Gris du fond : l'enduit de la fresque (#b7b3ac), éclairci. */
+
+:root {
+  color-scheme: light;
+
+  --fond: #f6f5f4;
+  --fond-creux: #eae8e5;
+  --surface: #fdfdfc;
+  --encre: #151d2e;
+  --encre-douce: #485166;
+  --trait: #cbc7c1;
+  --trait-fort: #7b7f89;
+  --lien: #16305c;
+  --lien-survol: #2b569f;
+  --action: #16305c;
+  --action-survol: #24488a;
+  --sur-action: #fdfdfc;
+  --marque: #e0ac3f;
+  --marque-encre: #75510c;
+  --marque-fond: #f6ead0;
+  --alerte: #8a2f35;
+  --alerte-fond: #f5e6e5;
+  --focus: #16305c;
+
+  /* Échelle des verdicts : un seul bleu, du plus clair au plus foncé. */
+  --v-refute: #93a9cf;
+  --v-affaibli: #6484bb;
+  --v-ouvert: #3a5f9f;
+  --v-tient: #16305c;
+  --v-litige: #b07d1a;
+  --v-attente: #a5a199;
+
+  --serif: 'EB Garamond Variable', 'EB Garamond', 'Noto Serif Hebrew Variable', 'Amiri',
+    'Noto Serif Devanagari Variable', 'Noto Sans Coptic', 'Noto Serif Ethiopic Variable',
+    'Noto Sans Brahmi', Garamond, 'Times New Roman', serif;
+  --sans: 'Ysabeau Office Variable', 'Noto Serif Hebrew Variable', 'Amiri',
+    'Noto Serif Devanagari Variable', 'Noto Sans Coptic', 'Noto Serif Ethiopic Variable',
+    'Noto Sans Brahmi', 'Segoe UI', system-ui, sans-serif;
+
+  --t-petit: 0.9375rem;
+  --t-ui: 1.0625rem;
+  --t-texte: 1.25rem;
+  --t-chapeau: clamp(1.3125rem, 1.2rem + 0.5vw, 1.5625rem);
+  --t-h3: 1.4375rem;
+  --t-h2: clamp(1.75rem, 1.55rem + 0.9vw, 2.375rem);
+  --t-h1: clamp(2.25rem, 1.85rem + 1.9vw, 3.5rem);
+  --t-geant: clamp(3rem, 1.9rem + 5.2vw, 6.25rem);
+
+  --e1: 0.25rem;
+  --e2: 0.5rem;
+  --e3: 0.75rem;
+  --e4: 1rem;
+  --e5: 1.5rem;
+  --e6: 2rem;
+  --e7: 3rem;
+  --e8: 4.5rem;
+  --e9: 7rem;
+
+  --marge: clamp(1.125rem, 4.5vw, 4rem);
+  --page: 78rem;
+  --lecture: 41rem;
+  --rayon: 3px;
+  --duree: 160ms;
+  --sortie: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+:root[data-theme='sombre'] {
+  color-scheme: dark;
+  --fond: #0e182b;
+  --fond-creux: #0a1220;
+  --surface: #16233c;
+  --encre: #ebe8e3;
+  --encre-douce: #b5bdcd;
+  --trait: #31415f;
+  --trait-fort: #8492ad;
+  --lien: #c3d4f4;
+  --lien-survol: #ffffff;
+  --action: #e0ac3f;
+  --action-survol: #edc267;
+  --sur-action: #0e182b;
+  --marque: #e0ac3f;
+  --marque-encre: #ebc46f;
+  --marque-fond: #2b2a24;
+  --alerte: #f1b4b0;
+  --alerte-fond: #35222c;
+  --focus: #e0ac3f;
+  --v-refute: #4d679a;
+  --v-affaibli: #6f8cc2;
+  --v-ouvert: #9cb5e2;
+  --v-tient: #dbe6fb;
+  --v-litige: #e0ac3f;
+  --v-attente: #7f8794;
+}
+
+/* Même liste que ci-dessus, quand le téléphone est en mode sombre et que rien n'a été choisi. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --fond: #0e182b;
+    --fond-creux: #0a1220;
+    --surface: #16233c;
+    --encre: #ebe8e3;
+    --encre-douce: #b5bdcd;
+    --trait: #31415f;
+    --trait-fort: #8492ad;
+    --lien: #c3d4f4;
+    --lien-survol: #ffffff;
+    --action: #e0ac3f;
+    --action-survol: #edc267;
+    --sur-action: #0e182b;
+    --marque: #e0ac3f;
+    --marque-encre: #ebc46f;
+    --marque-fond: #2b2a24;
+    --alerte: #f1b4b0;
+    --alerte-fond: #35222c;
+    --focus: #e0ac3f;
+    --v-refute: #4d679a;
+    --v-affaibli: #6f8cc2;
+    --v-ouvert: #9cb5e2;
+    --v-tient: #dbe6fb;
+    --v-litige: #e0ac3f;
+    --v-attente: #7f8794;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --encre-douce: var(--encre);
+    --trait: var(--trait-fort);
+  }
+}
+
+/* Taille du texte choisie par la personne : tout est en rem, tout suit. */
+:root[data-taille='grand'] {
+  font-size: 118.75%;
+}
+:root[data-taille='tres-grand'] {
+  font-size: 137.5%;
+}

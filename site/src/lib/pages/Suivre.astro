@@ -1,0 +1,24 @@
+---
+/* Formulaire d'abonnement à un argument, à poser dans une fiche : <Suivre argument={a.id} />. Marche sans JavaScript. */
+import { jetonDepart } from '../limites';
+import { proposer, suivre as t, typo } from '../textes/fr.formulaires';
+
+interface Props { argument: string }
+const { argument } = Astro.props;
+---
+
+<details class="depli pas-imprimer" id="suivre">
+  <summary>{t.titre}</summary>
+  <form class="formulaire depli-corps" method="post" action="/api/suivre">
+    <input type="hidden" name="argument" value={argument} />
+    <input type="hidden" name="depart" value={jetonDepart()} />
+    <div class="champ">
+      <label for="suivre-courriel">{proposer.courriel}</label>
+      <p class="aide" id="suivre-aide">{typo(t.aide)}</p>
+      <input id="suivre-courriel" name="courriel" type="email" autocomplete="email" maxlength="254" required aria-describedby="suivre-aide" />
+    </div>
+    <div class="piege" aria-hidden="true"><label for="suivre-site">{proposer.piege}</label><input id="suivre-site" name="site_web" type="text" tabindex="-1" autocomplete="off" /></div>
+    <label class="case"><input type="checkbox" name="consentement" value="1" required /><span>{typo(t.consentement)}</span></label>
+    <p class="boutons"><button class="bouton bouton--second" type="submit">{t.bouton}</button></p>
+  </form>
+</details>

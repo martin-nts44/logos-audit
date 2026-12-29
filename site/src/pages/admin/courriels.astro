@@ -1,0 +1,30 @@
+---
+import Cadre from '../../lib/pages/AdminCadre.astro';
+import { lireSession } from '../../lib/admin';
+import { base } from '../../lib/base';
+import { exemples } from '../../lib/courriels/modeles';
+import { masquerCourriel } from '../../lib/texte';
+import { admin as t, commun, typo } from '../../lib/textes/fr.formulaires';
+import { dateHeure } from '../../lib/visiteur';
+
+const session = lireSession(Astro.cookies);
+if (!session) return Astro.redirect('/admin/connexion', 303);
+const modeles = Astro.url.searchParams.has('modeles');
+const recus = modeles ? [] : await (await base()).requete('select id, modele, destinataire, sujet, texte, html, etat, cree_le from courriels order by cree_le desc limit 100');
+const liste = modeles ? exemples().map((m, i) => ({ ...m, id: `modele-${i}`, destinataire: '', cree_le: null })) : recus;
+---
+
+<Cadre titre={t.menu.courriels} session={session} actif="courriels">
+  <p>{typo(commun.essai)}</p>
+  <p>{modeles ? <a href="/admin/courriels">Messages préparés</a> : <a href="/admin/courriels?modeles">Voir tous les modèles</a>}</p>
+  {liste.length === 0 && <p>{t.vide}</p>}
+  {liste.map(m => (
+    <details class="depli" data-courriel data-modele={m.modele}>
+      <summary>{m.sujet} <span class="petit">{m.cree_le ? `${masquerCourriel(m.destinataire)}, ${dateHeure(m.cree_le)}` : m.modele}</span></summary>
+      <div class="depli-corps">
+        {m.texte.split('\n\n').map((l: string) => <p>{l.split('\n').map((x, i) => <Fragment>{i > 0 && <br />}{/^https?:\/\/\S+$/.test(x) ? <a href={x}>{x}</a> : x}</Fragment>)}</p>)}
+        <details><summary>Version HTML</summary><pre tabindex="0"><code>{m.html}</code></pre></details>
+      </div>
+    </details>
+  ))}
+</Cadre>

@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import { commun, nombre, plan as t, typo } from '../lib/textes/fr.pages';
+import { statistiques } from '../lib/contenu';
+const s = statistiques();
+---
+
+<Base titre={t.titre} description={t.description}>
+  <div class="page">
+    <header class="page-tete"><h1>{t.titre}</h1></header>
+    <div class="colonnes">
+      {
+        commun.pied.map((b) => (
+          <section>
+            <h2>{b.titre}</h2>
+            <ul class="liste-nue">
+              {b.liens.map((l) => <li><a href={l.href}>{l.nom}</a></li>)}
+              {b.titre === 'Lire' && <li><a href="/images">Pourquoi ces images ?</a></li>}
+            </ul>
+          </section>
+        ))
+      }
+      <section>
+        <h2>{t.sujets}</h2>
+        <ul class="liste-nue">
+          {s.domaines.map((d) => <li><a href={`/arguments?domaine=${d.code}`}>{typo(d.titre)}</a> <span class="petit">{nombre(d.total)}</span></li>)}
+        </ul>
+      </section>
+      <section>
+        <h2>{t.machines}</h2>
+        <ul class="liste-nue">
+          <li><a href="/flux.xml">Flux RSS des changements</a></li>
+          <li><a href="/api/arguments.json">Tous les arguments en JSON</a></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .colonnes {
+    columns: 3 18rem;
+    column-gap: var(--e7);
+  }
+  section {
+    break-inside: avoid;
+    margin-block-end: var(--e6);
+  }
+  h2 {
+    font-size: var(--t-h3);
+    margin-block-end: var(--e2);
+  }
+  li a {
+    display: inline-block;
+    padding-block: 0.25rem;
+  }
+</style>

@@ -1,0 +1,45 @@
+---
+import Base from '../../layouts/Base.astro';
+import { csrfValide, empreinteAdmin, fermerSession, lireSession, ouvrirSession, verifierMotDePasse } from '../../lib/admin';
+import { base } from '../../lib/base';
+import { noter } from '../../lib/journal';
+import { permis } from '../../lib/limites';
+import { admin as t, typo } from '../../lib/textes/fr.formulaires';
+import { formulaire, qui } from '../../lib/visiteur';
+
+const ouverte = empreinteAdmin() !== null;
+let erreur = '';
+if (ouverte && Astro.request.method === 'POST') {
+  const f = await formulaire(Astro.request), b = await base();
+  if (f?.get('action') === 'sortir') {
+    const s = lireSession(Astro.cookies);
+    if (s && csrfValide(s, f.get('csrf'))) fermerSession(Astro.cookies);
+    return Astro.redirect('/admin/connexion', 303);
+  }
+  const mot = f?.get('mot');
+  // La limite passe avant le calcul du mot de passe, volontairement lent : on ne peut pas occuper la machine avec des essais.
+  if (!await permis(b, 'connexion', qui(Astro))) { erreur = t.limite; Astro.response.status = 429; }
+  else if (typeof mot === 'string' && await verifierMotDePasse(mot)) {
+    ouvrirSession(Astro.cookies, Astro.url.protocol === 'https:');
+    await noter(b, 'administration', 'connexion');
+    return Astro.redirect('/admin', 303);
+  } else { erreur = t.refuse; Astro.response.status = 401; await noter(b, 'administration', 'connexion refusée'); }
+} else if (!ouverte) Astro.response.status = 503;
+else if (lireSession(Astro.cookies)) return Astro.redirect('/admin', 303);
+---
+
+<Base titre={t.connexion} description={t.titre} indexer={false}>
+  <div class="page page--etroite">
+    <header class="page-tete"><h1>{t.titre}</h1></header>
+    {!ouverte ? <div class="encart encart--note"><p>{typo(t.ferme)}</p></div> : (
+      <form class="formulaire" method="post">
+        <div class="champ">
+          <label for="mot">{t.motDePasse}</label>
+          <input id="mot" name="mot" type="password" autocomplete="current-password" required maxlength="200" aria-invalid={erreur ? 'true' : undefined} aria-describedby={erreur ? 'erreur-mot' : undefined} />
+          {erreur && <p class="erreur" id="erreur-mot" role="alert">{typo(erreur)}</p>}
+        </div>
+        <p class="boutons"><button class="bouton" type="submit">{t.entrer}</button></p>
+      </form>
+    )}
+  </div>
+</Base>

@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import Introuvable from '../../lib/pages/Introuvable.astro';
+import { base } from '../../lib/base';
+import { confirmer, voirConfirmation } from '../../lib/propositions';
+import { confirmer as t, typo } from '../../lib/textes/fr.formulaires';
+import { catalogue } from '../../lib/visiteur';
+
+const b = await base();
+const objet = await voirConfirmation(b, Astro.params.jeton);
+// Ouvrir le lien ne change rien : certains antivirus ouvrent tous les liens d'un e-mail. Seul le bouton confirme.
+const fait = Astro.request.method === 'POST' ? await confirmer(b, Astro.params.jeton) : null;
+const perdu = Astro.request.method === 'POST' ? !fait : !objet;
+if (perdu) Astro.response.status = 404;
+const titreArgument = objet?.suivi ? catalogue(objet.suivi.argument_id)?.titre ?? objet.suivi.argument_id : '';
+---
+
+<Base titre={fait ? t.fait.titre : t.titre} description={t.titre} indexer={false}>
+  <div class="page page--etroite">
+    {perdu ? <Introuvable /> : fait ? (
+      <Fragment>
+        <header class="page-tete"><h1>{typo(t.fait.titre)}</h1></header>
+        <div class="pile">
+        <div class="encart encart--succes" role="status"><p>{typo(objet?.suivi ? t.fait.suivi : t.fait.proposition)}</p></div>
+        {fait.jetonSuivi && <p class="boutons"><a class="bouton" href={`/suivi/${fait.jetonSuivi}`}>{t.fait.lien}</a></p>}
+        </div>
+      </Fragment>
+    ) : (
+      <Fragment>
+        <header class="page-tete"><h1>{typo(t.titre)}</h1></header>
+        <div class="pile">
+        <p>{typo(objet!.suivi ? t.suivi(titreArgument) : t.proposition)}</p>
+        <form method="post"><p class="boutons"><button class="bouton" type="submit">{t.bouton}</button></p></form>
+        </div>
+      </Fragment>
+    )}
+  </div>
+</Base>

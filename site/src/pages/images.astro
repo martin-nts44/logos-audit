@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import Blocs from '../components/Blocs.astro';
+import Paire from '../components/Paire.astro';
+import { accueil, images as t } from '../lib/textes/fr.pages';
+---
+
+<Base titre={t.titre} description={t.description}>
+  <div class="page">
+    <header class="page-tete">
+      <h1>{t.titre}</h1>
+      <p class="chapeau">{t.chapeau}</p>
+    </header>
+    <figure class="banniere">
+      <img src="/banniere.jpg" alt="Détail de La Création d'Adam de Michel-Ange : la main d'Adam et la main de Dieu se tendent sans se toucher. Texte ajouté : logos-audit. Croire, douter, vérifier." width="1920" height="656" />
+    </figure>
+    <div class="section"><Blocs sections={t.sections.slice(0, 4)} /></div>
+    <section class="section paires" aria-label="Les six œuvres">
+      {accueil.verbes.liste.map((v) => <Paire {...v} />)}
+    </section>
+    <div class="section"><Blocs sections={t.sections.slice(4)} /></div>
+  </div>
+</Base>
+
+<style>
+  .paires {
+    display: grid;
+    gap: var(--e8);
+  }
+</style>

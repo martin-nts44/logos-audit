@@ -1,0 +1,76 @@
+---
+import { commun } from '../lib/textes/fr.pages';
+
+interface Props {
+  actif?: string;
+}
+const { actif } = Astro.props;
+const liens = commun.menu;
+---
+
+<header class="entete">
+  <div class="entete-dedans">
+    <a class="marque" href="/" aria-current={actif === '/' ? 'page' : undefined}>
+      <img src="/icon-96.png" alt="" width="36" height="36" />
+      <span>logos-audit</span>
+    </a>
+
+    <nav class="nav-large" aria-label="Menu principal">
+      <ul class="nav-liste">
+        {
+          liens.map((l) => (
+            <li>
+              <a href={l.href} aria-current={actif === l.href ? 'page' : undefined}>
+                {l.nom}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <details class="affichage si-js" data-panneau>
+      <summary>Affichage</summary>
+      <div class="panneau">
+        <fieldset>
+          <legend>Couleurs</legend>
+          <div class="choix" data-reglage="theme">
+            <button type="button" value="" aria-pressed="true">Automatique</button>
+            <button type="button" value="clair" aria-pressed="false">Clair</button>
+            <button type="button" value="sombre" aria-pressed="false">Sombre</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Taille du texte</legend>
+          <div class="choix" data-reglage="taille">
+            <button type="button" value="" aria-pressed="true">Normale</button>
+            <button type="button" value="grand" aria-pressed="false">Grande</button>
+            <button type="button" value="tres-grand" aria-pressed="false">Très grande</button>
+          </div>
+        </fieldset>
+      </div>
+    </details>
+
+    <a class="bouton proposer-large" href="/proposer">Proposer un argument</a>
+
+    <details class="menu" data-panneau>
+      <summary>Menu</summary>
+      <div class="panneau">
+        <nav aria-label="Menu">
+          <ul class="nav-liste">
+            {
+              liens.map((l) => (
+                <li>
+                  <a href={l.href} aria-current={actif === l.href ? 'page' : undefined}>
+                    {l.nom}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+          <a class="bouton" href="/proposer">Proposer un argument</a>
+        </nav>
+      </div>
+    </details>
+  </div>
+</header>

@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import { erreurs, liste } from '../lib/textes/fr.pages';
+const t = erreurs.introuvable;
+Astro.response.status = 404;
+---
+
+<Base titre={t.titre} description={t.texte} indexer={false}>
+  <div class="page page--etroite">
+    <header class="page-tete">
+      <h1>{t.titre}</h1>
+      <p class="chapeau">{t.texte}</p>
+    </header>
+    <hr class="ecart" />
+    <form class="formulaire" action="/arguments" method="get" role="search">
+      <div class="champ">
+        <label for="q">{liste.recherche}</label>
+        <input id="q" name="q" type="search" maxlength="200" enterkeyhint="search" />
+      </div>
+      <div class="boutons">
+        <button class="bouton" type="submit">{t.bouton}</button>
+        <a class="bouton bouton--discret" href="/plan">Plan du site</a>
+      </div>
+    </form>
+  </div>
+</Base>
+
+<style>
+  form {
+    margin-block-start: var(--e6);
+  }
+</style>

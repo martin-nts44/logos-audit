@@ -1,0 +1,158 @@
+---
+import '../../styles/fiche.css';
+import Base from '../../layouts/Base.astro';
+import Verdict from '../../components/Verdict.astro';
+import Riche from '../../components/Riche.astro';
+import Sources from '../../components/Sources.astro';
+import { debatTextes as t, juges, typo, verdicts } from '../../lib/textes/fr.pages';
+import { debat } from '../../lib/contenu';
+import { langueDe } from '../../components/outils';
+
+const d = debat();
+const a = d.arguments.find((x) => x.id === (Astro.params.id ?? '').toUpperCase());
+if (!a) return Astro.rewrite('/404');
+if (Astro.params.id !== a.id) return Astro.redirect(`/debat/${a.id}`, 301);
+const ids = [...a.faits, ...a.mots, a.attaque, a.defense, ...a.constats].flatMap((x) => x?.sources ?? []);
+const sources = [...new Set(ids)].map((id) => d.sources[id]).filter((x) => x !== undefined);
+---
+
+<Base titre={typo(a.titre)} description={`${d.equipes[a.equipe]}, ${d.axes[a.axe].toLowerCase()}. ${a.these.slice(0, 140)}`} actif="/debat">
+  <article class="page fiche">
+    <nav class="fil" aria-label="Fil d'Ariane">
+      <ol>
+        <li><a href="/debat">Débat entre religions</a></li>
+        <li><a href={`/debat#${a.axe}`}>{typo(d.axes[a.axe])}</a></li>
+      </ol>
+    </nav>
+    <header class="fiche-tete">
+      <h1>{typo(a.titre)}</h1>
+      <div class="fiche-verdict">
+        <Verdict verdict={a.verdict} grand />
+        <p>{verdicts[a.verdict].court}</p>
+      </div>
+      <p class="ui fiche-meta"><span>Défendu au nom de cette tradition : {d.equipes[a.equipe]}</span></p>
+    </header>
+    <hr class="ecart" />
+
+    <div class="fiche-corps">
+      <section class="rubrique">
+        <h2>{t.these}</h2>
+        <div class="fiche-texte"><p><Riche texte={a.these} /></p></div>
+      </section>
+      <section class="rubrique">
+        <h2>{t.faits}</h2>
+        <ul class="faits">{a.faits.map((f) => <li><Riche texte={f.enonce} /></li>)}</ul>
+      </section>
+      {
+        a.mots.length > 0 && (
+          <section class="rubrique">
+            <h2>{t.mots}</h2>
+            <ul class="liste-nue mots-debat">
+              {a.mots.map((m) => {
+                const l = m.original ? langueDe(m.original, '') : undefined;
+                return (
+                  <li>
+                    <h3><Riche texte={m.reference} /></h3>
+                    {m.original && l ? (
+                      <p class="extrait" lang={l.lang} dir={l.dir}>{m.original}</p>
+                    ) : (
+                      <p class="petit">{t.sansOriginal}</p>
+                    )}
+                    {m.translitteration && <p class="petit"><i>{m.translitteration}</i></p>}
+                    <p>« <Riche texte={m.traduction} /> »</p>
+                    <p><Riche texte={m.sens} /></p>
+                    <p><em>{t.contexte}</em> <Riche texte={m.contexte} /></p>
+                    <p><em>{t.autres}</em> <Riche texte={m.autres_traductions} /></p>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        )
+      }
+      <section class="rubrique">
+        <h2>{t.autresTraditions}</h2>
+        <div class="fiche-texte"><p><Riche texte={a.contre_les_autres} /></p></div>
+      </section>
+      <section class="rubrique">
+        <h2>{t.limite}</h2>
+        <div class="fiche-texte"><p><Riche texte={a.limite} /></p></div>
+      </section>
+      <section class="rubrique">
+        <h2>{t.divergences}</h2>
+        <div class="fiche-texte"><p><Riche texte={a.divergences} /></p></div>
+      </section>
+      {
+        a.attaque && (
+          <section class="rubrique">
+            <h2>{t.attaque}</h2>
+            <div class="fiche-texte">
+              <p class="petit">{t.types[a.attaque.type] ?? a.attaque.type} présentée au nom de cette tradition : {d.equipes[a.attaque.par]}</p>
+              <p><Riche texte={a.attaque.texte} /></p>
+            </div>
+          </section>
+        )
+      }
+      {
+        a.defense && (
+          <section class="rubrique">
+            <h2>{t.defense}</h2>
+            <div class="fiche-texte">
+              <p class="petit">{t.positions[a.defense.position] ?? a.defense.position}</p>
+              <p><Riche texte={a.defense.texte} /></p>
+            </div>
+          </section>
+        )
+      }
+      <section class="rubrique">
+        <h2>{t.avis}</h2>
+        <div class="pile">
+          <ul class="avis liste-nue">
+            {
+              a.avis.map((v) => (
+                <li>
+                  <h3>{juges[v.juge]}</h3>
+                  <Verdict verdict={v.verdict} />
+                  <p><Riche texte={v.motif} /></p>
+                </li>
+              ))
+            }
+          </ul>
+          {t.miroirs[a.miroir] && <p><em>{t.miroir} :</em> {t.miroirs[a.miroir]}</p>}
+        </div>
+      </section>
+      {
+        a.constats.length > 0 && (
+          <section class="rubrique">
+            <h2>{t.controle}</h2>
+            <ul class="faits">
+              {a.constats.map((c) => (
+                <li>
+                  <strong>{(t.constats[c.constat] ?? c.constat).replace(/^./, (x) => x.toUpperCase())}.</strong> <Riche texte={c.fait} />{' '}
+                  <span class="petit"><Riche texte={c.explication} /></span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+      <section class="rubrique">
+        <h2>{t.sources}</h2>
+        <Sources sources={sources} />
+      </section>
+    </div>
+    <p class="petit fiche-avis">Texte écrit par des IA. Aucun spécialiste humain ne l’a encore relu.</p>
+  </article>
+</Base>
+
+<style>
+  .faits li + li {
+    margin-block-start: var(--e3);
+  }
+  .mots-debat li + li {
+    margin-block-start: var(--e6);
+  }
+  .mots-debat p {
+    margin-block-start: var(--e2);
+  }
+</style>

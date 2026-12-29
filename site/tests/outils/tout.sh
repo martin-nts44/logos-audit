@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# Construit une fois, puis lance des groupes indépendants en même temps (13 navigateurs au plus). Résumé à la fin.
+#   bash tests/outils/tout.sh            tout
+#   bash tests/outils/tout.sh pages      un ou plusieurs groupes : pages, axe-ordinateur, axe-telephone, parcours, securite
+# SANS_BUILD=1 : garde la construction précédente.
+cd "$(dirname "$0")/../.." || exit 1
+mkdir -p tests/.tmp
+groupes=("$@"); [ $# -eq 0 ] && groupes=(pages axe-ordinateur axe-telephone parcours securite)
+if [ "${SANS_BUILD:-}" != 1 ]; then env -u SITE_URL node node_modules/astro/bin/astro.mjs build --outDir tests/.tmp/dist > tests/.tmp/construction.log 2>&1 || { tail -30 tests/.tmp/construction.log; exit 1; }; fi
+i=0
+for g in "${groupes[@]}"; do
+  case $g in
+    pages) a=(--project=ordinateur --project=telephone pages); o=4 ;;
+    axe-ordinateur) a=(--project=ordinateur accessibilite); o=3 ;;
+    axe-telephone) a=(--project=telephone accessibilite); o=3 ;;
+    parcours) a=(--project=ecriture --project=ecriture-telephone parcours); o=2 ;;
+    securite) a=(--project=ecriture securite); o=2 ;;
+    *) echo "groupe inconnu : $g"; exit 1 ;;
+  esac
+  rm -f "tests/.tmp/resultats-$i.json"
+  LOT=$i SANS_BUILD=1 OUVRIERS=$o node node_modules/@playwright/test/cli.js test "${a[@]}" > "tests/.tmp/$g.log" 2>&1 &
+  i=$((i + 1))
+done
+wait
+node tests/outils/resume.mjs "$i"
