@@ -21,10 +21,10 @@ Une erreur vue deux fois devient un contrôle dans un script. Une méthode réus
 
 ## Les règles qui ont le plus servi
 
-- **Sources :** ouvrir la page (L-001), dire ce qui a été lu (L-002), compter les origines et non les auteurs (L-007), contrôler l'édition (L-020).
+- **Sources :** ouvrir la page (L-001), dire ce qui a été lu (L-002), lire la phrase d'après (L-033), compter les origines et non les auteurs (L-007), contrôler l'édition (L-020).
 - **Chiffres :** effectif et dénominateur (L-005), même unité avant de soustraire (L-006), indépendance avant de multiplier (L-008), comparer au hasard (L-017).
 - **Logique :** borne n'est pas prédiction (L-003), mesure n'est pas explication (L-004), preuve vraie et vide (L-009), valide n'est pas vrai (L-010), silence n'est pas absence (L-025).
-- **Jugement :** lire la cible (L-012), deux fournisseurs (L-013), case « alerte » (L-014), ne jamais réécrire ce que les juges ont lu (L-015), règle commitée avant (L-016).
+- **Jugement :** lire la cible (L-012), deux fournisseurs (L-013), case « alerte » (L-014), ne jamais réécrire ce que les juges ont lu (L-015), règle commitée avant (L-016), réplique qui répond à la critique affichée (L-032).
 - **Langues :** lettres restituées (L-018), mots à plusieurs sens (L-019), textes sus par cœur (L-031).
 - **Technique :** corriger les données, pas les pages (L-027), plages de numéros (L-028), contrôler le fichier d'un agent coupé (L-029), adresse Git (L-030).
 
@@ -42,9 +42,10 @@ Une erreur vue deux fois devient un contrôle dans un script. Une méthode réus
 | Lean, Isabelle, Gödel, Trinité | [logique](savoirs/Logique_verifiee.md) |
 | Débat entre religions | [débat](savoirs/Religions_en_debat.md) |
 | Ce qu'on a le droit de montrer | [droits](savoirs/Textes_et_droits.md) |
+| Site : lancer, administrer, héberger | `site/ARCHITECTURE.md`, `site/docs/` |
 | Fichiers et commandes | [technique](savoirs/Fichiers_et_commandes.md) |
 
-**Méthodes, étape par étape :** [juger à l'aveugle](methodes/Juger_a_l_aveugle.md), [remonter à l'origine](methodes/Remonter_a_l_origine.md), [traduire un témoin ancien](methodes/Traduire_un_temoin_ancien.md), [choisir des vidéos](methodes/Choisir_des_videos.md), [plusieurs agents](methodes/Faire_travailler_plusieurs_agents.md).
+**Méthodes, étape par étape :** [juger à l'aveugle](methodes/Juger_a_l_aveugle.md), [remonter à l'origine](methodes/Remonter_a_l_origine.md), [traduire un témoin ancien](methodes/Traduire_un_temoin_ancien.md), [choisir des vidéos](methodes/Choisir_des_videos.md), [plusieurs agents](methodes/Faire_travailler_plusieurs_agents.md), [tenter de réfuter](methodes/Tenter_de_refuter.md).
 
 **Déjà tenté sans succès :** [second Claude à la place de Codex](echecs/Verifier_par_un_second_Claude.md), [sites fermés aux robots](echecs/Sources_fermees.md), [essai sur la prière](echecs/Essai_sur_la_priere.md), [annoncer une preuve de Dieu](echecs/Annoncer_une_preuve_de_Dieu.md). Les tentatives de réfutation sont dans `data/revisions/`.
 

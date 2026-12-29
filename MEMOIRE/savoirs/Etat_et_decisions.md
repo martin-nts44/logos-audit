@@ -10,19 +10,18 @@ date: 2026-12-29
 
 | Ticket | Sujet | État |
 | :--- | :--- | :--- |
-| T-01 à T-04 | Cadre, domaines mesurables, logique | clos |
-| T-05 | Variante d'Anderson en Lean | clos |
-| T-06 | Le 79 % d'Enoch face au hasard | clos |
+| T-01 à T-06, T-08 | Cadre, domaines mesurables, logique, Enoch, Trinité | clos |
 | T-07 | Tests déjà tentés, plan d'action | écrit, jamais relu par un autre modèle |
-| T-08 | « Preuve » de la Trinité | clos, contrôlé dans Isabelle et relu par Codex |
-| T-09 | 225 arguments pour et contre | jugés deux fois ; les textes n'ont pas été relus par un humain |
-| T-10 | Textes sacrés et arguments en ligne | fait : 17 textes, 27 vidéos, 18 affirmations remontées, 26 arguments nouveaux **pas encore jugés** |
-| T-11 | 90 passages traduits depuis les plus anciens témoins | fait deux fois, par Claude puis Codex ; aucun spécialiste humain n'a relu |
-| T-12 | Débat entre judaïsme, christianisme, islam et hindouisme | jugé deux fois (Claude et Codex) ; la synthèse n'a pas été relue |
+| T-09 | Dossier d'arguments | 255 entrées, toutes jugées par Claude et Codex |
+| T-10, T-11 | Textes, vidéos, 90 passages traduits | faits, aucun spécialiste humain n'a relu |
+| T-12 | Débat entre religions | jugé deux fois, synthèse non relue |
+| T-13 | Tentatives de réfutation | 77 faites, aucune réfutation nouvelle ; restent les entrées qui tiennent |
+| T-14 | Site (`site/`) | tourne sur ce PC avec `npm start`, pas en ligne |
+| T-15 | Mémoire | en place, mesurée par un examen trop facile |
 
-**En cours, demandé par le responsable le 2026-12-29 :** dans la branche locale `nuit-arguments-site`, qui réunit `t-10-corpus` et `t-12-debat` : juger les 26 entrées nouvelles et tenter de réfuter les entrées ouvertes (T-13), construire le site (T-14), ranger la mémoire (T-15). Rien n'est encore envoyé. Numéros de sources : T-12 de 1001 à 1384, T-10 et T-11 à partir de 2001, T-13 à partir de 3001.
+Branche locale `nuit-arguments-site` : elle réunit `t-10-corpus` et `t-12-debat`. **Rien n'est envoyé sur GitHub.** Numéros de sources : 1001 à 1384 (T-12), 2001 à 2776 (T-10, T-11), 3001 à 3699 (versions 2), 3700 à 3799 (lots A12 et A13).
 
-**Autre étape conseillée :** le test du miroir, voir [Pistes ouvertes](../../DEV/Pistes_ouvertes.md).
+**Suite conseillée :** le test du miroir (D-006), car les arguments pour Dieu sont affaiblis plus souvent que les objections et personne ne sait si cela vient des arguments ou des juges.
 
 ## Décisions, et pourquoi
 
@@ -38,13 +37,13 @@ date: 2026-12-29
 ## Faiblesses connues
 
 - Auteurs, juges et relecteur sont des IA. Claude est à la fois auteur, juge et rédacteur du bilan.
-- Pour 75 entrées, les deux juges sont des Claude : Codex avait atteint sa limite d'utilisation. C'est un écart à la règle fixée au départ, décidé par le responsable du projet. Deux Claude s'accordent à 96 %, Claude et Codex à 83 % : ce second avis est peu indépendant.
+- Sur 255 entrées, un avis vient toujours de Claude, qui est aussi l'auteur, l'attaquant, le défenseur et le rédacteur du bilan. Claude et Codex s'accordent à 83 %.
 - Après les jugements, 12 textes ont été corrigés sans repasser devant les juges. La liste est dans le [bilan](../../01_Epistemologie_et_Limites/Dossier_Dieu/Dossier_Dieu_Bilan.md).
 - Plusieurs noms et dates du champ « qui le défend » viennent de la mémoire des modèles.
-- Le christianisme occupe encore la plus grande place dans les 225 entrées jugées. Les 26 nouvelles apportent des arguments juifs, hindous, bouddhistes et musulmans. Le protestantisme n'est représenté par aucune vidéo.
+- Le christianisme occupe encore la plus grande place dans les 255 entrées. Les 26 nouvelles apportent des arguments juifs, hindous, bouddhistes et musulmans. Le protestantisme n'est représenté par aucune vidéo.
 - Le tri de T-10 dépend des lecteurs : 85 % d'accord entre deux Claude, 76 % entre Claude et Codex (kappa 0,46). Claude a arbitré.
 - Les traductions de T-11 n'ont été relues par aucun spécialiste. Les deux modèles ont pu réciter des versions connues : le test D-008 le mesurerait.
-- 48 arguments restent en « doute ». Quatre sujets reviennent souvent : un Dieu au-delà de toute description, la justice finale, le salut par la foi, l'impermanence.
+- 48 arguments relevés dans les vidéos restent en « doute ». Les quatre sujets qui revenaient ont une entrée depuis le 2026-12-29 (O-189, O-190, P-064, P-065).
 - L'auteur de la preuve de la Trinité n'a pas été contacté.
 
 ## Comment les agents ont travaillé

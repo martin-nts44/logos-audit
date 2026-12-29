@@ -118,7 +118,8 @@ export function file() {
   const v = version1();
   const nouvelle = e => ['A10', 'A11'].includes(e.lot);
   const groupes = [v.filter(e => e.verdict === 'litige'), v.filter(e => e.verdict === 'ouvert' && nouvelle(e)), v.filter(e => e.verdict === 'ouvert' && !nouvelle(e)), v.filter(e => e.verdict === 'tient')];
-  return groupes.flatMap((g, i) => melanger(g.map(e => e.id).sort(), GRAINE + 10 + i));
+  const faites = new Set(lots().flatMap(l => l.entrees.map(e => e.id))); // une seule tentative par entrée
+  return groupes.flatMap((g, i) => melanger(g.map(e => e.id).sort(), GRAINE + 10 + i)).filter(id => !faites.has(id));
 }
 
 export const lots = () => existsSync(revisions) ? readdirSync(revisions).filter(f => /^R-\d\d\.json$/.test(f)).sort().map(f => ({ nom: f.slice(0, 4), entrees: lire(resolve(revisions, f)) })) : [];
@@ -247,6 +248,8 @@ function juge(feuille, fichier) {
     if (!j.motif?.trim()) erreurs.push(j.code + ' sans motif');
   }
   for (const c of attendus) if (!vus.has(c)) erreurs.push(c + ' non jugé');
+  const motifs = new Map();
+  for (const j of lire(fichier)) { const m = j.motif?.trim(); if (motifs.has(m)) erreurs.push(`${j.code} et ${motifs.get(m)} : même motif, jugement en série ?`); motifs.set(m, j.code); }
   return erreurs;
 }
 

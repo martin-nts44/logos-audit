@@ -15,7 +15,7 @@ import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const index = '00_INDEX.md';
 const registry = '04_Sources_et_References.md';
-const ignored = new Set(['.git', '.lake', '.obsidian', 'node_modules', '.trash', 'raw', '_tmp', '.tmp', 'test-results']);
+const ignored = new Set(['.git', '.lake', '.obsidian', 'node_modules', '.trash', 'raw', '_tmp', '.tmp', 'test-results', '.claude']);
 const fold = s => s.normalize('NFC').toLowerCase();
 const isContent = f => f === index || f === registry || /^0[123]_[^/]*\//.test(f);
 

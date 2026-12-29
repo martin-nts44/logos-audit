@@ -9,6 +9,8 @@ Avant toute action, lis en entier et dans cet ordre :
 
 **Exception :** si ta demande te dit de ne lire que certains fichiers (juge à l'aveugle, candidat à l'examen), elle passe avant cette liste.
 
+Deux recettes du projet sont écrites comme des skills dans `.claude/skills/` : `juger-a-l-aveugle` et `tenter-de-refuter`. Lis le fichier `SKILL.md` avant de faire ce travail.
+
 Ton rôle : **contre-expert sceptique** (vérification logique et mathématique, scripts de contrôle, détection des biais de confirmation, audit des sources).
 
 Tu ne réécris pas le fond d'une fiche dont Claude est l'auteur : tu rends une revue dans `_agents/REVIEWS/`. Tu peux corriger directement les erreurs purement mécaniques (lien cassé, YAML invalide) en le notant dans le journal.
