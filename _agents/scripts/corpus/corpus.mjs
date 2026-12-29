@@ -248,7 +248,8 @@ export function verifierPropositions() {
 
 const NOM = { present: 'déjà présent', meilleure_version: 'meilleure version', nouveau: '**nouveau**', doute: 'doute' };
 const PUBLIER = { oui: 'oui', non_commercial: 'sans but commercial', non: 'non' };
-const cellule = s => String(s ?? '').replace(/\s+/g, ' ').replaceAll('|', '/').trim();
+/** « ](» dans un texte transcrit ne doit pas devenir un lien Markdown. */
+const cellule = s => String(s ?? '').replace(/\s+/g, ' ').replaceAll('|', '/').replaceAll('](', ']\\(').trim();
 const nombre = n => String(n).replace(/\B(?=(\d{3})+$)/g, ' ');
 const entete = (titre, tags) => ['---', `titre: "${titre}"`, 'domaine: "epistemologie"', 'statut_epistemique: "methodologie"', 'auteur_initial: "claude"',
   'verifie_par: "aucun"', 'confiance: "moyenne"', `derniere_maj: "${JOUR}"`, `tags: [${tags}]`, '---', '', '# ' + titre, ''];
