@@ -259,7 +259,7 @@ Les quatre phases sont faites. Le jugement des entrées nouvelles reste à faire
 - **Protestantisme non représenté** (case R8 vide), ainsi que deux cases critiques (K5, K6).
 - **Compte des origines.** La section 4 ne prévoyait pas le cas d'une source qui contredit l'affirmation. Convention prise pendant le travail : elle est notée `partiel` ou `meme_origine` et ne compte pas comme appui.
 - **Statuts « doute ».** Quatre sujets reviennent sans être tranchés et mériteraient une entrée : un Dieu au-delà de toute description, l'exigence d'une justice finale, le salut par la foi plutôt que par les actes, l'impermanence.
-- **Numéros de sources** à partir de S-2001, car S-1001 à S-1384 sont pris par T-12.
+- **Numéros de sources** à partir de 2001, car les numéros 1001 à 1384 sont pris par T-12.
 
 ## Liens du coffre
 - [[00_INDEX]]
