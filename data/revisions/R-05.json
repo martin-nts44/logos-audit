@@ -1,0 +1,325 @@
+[
+ {
+  "id": "O-069",
+  "resume": "Aucune erreur décisive trouvée. L'attaque dit qu'un meilleur résultat ne prouve pas une plus grande bonté. La défense répond qu'un choix toujours dépassable n'est pas « insurpassable ».",
+  "reponse": "L'argument juge le créateur sur son résultat. Imaginons deux personnes aussi généreuses l'une que l'autre, qui tirent au sort une somme à donner, sans limite haute. L'une donne plus que l'autre : est-elle meilleure pour autant ? Un résultat plus grand ne prouve donc pas une bonté plus grande. De plus, dans une suite sans fin, la règle « tu aurais pu faire mieux » condamne tous les choix d'avance, même le plus généreux. Elle ne sépare plus le bon du moins bon. Un choix « assez bon » peut alors être raisonnable. Enfin, l'argument tient pour acquis qu'aucun monde n'est le meilleur, ce que des philosophes contestent. Il reste une vraie question : un être parfait devrait-il pouvoir être dépassé dans ses œuvres ?",
+  "replique": "Se contenter d'un résultat « assez bon » est sage quand chercher mieux coûte du temps ou des efforts. Un être tout-puissant n'a aucun de ces coûts. S'il s'arrête à un monde alors qu'un monde bien plus heureux était offert au même prix, il n'est pas coupable, mais il n'est pas non plus insurpassable, et c'est ce mot qui définit le Dieu parfait. L'exemple du plus grand nombre le montre d'ailleurs : personne n'est fautif d'en choisir un petit, mais personne ne peut dire non plus que son choix est indépassable. Si l'on préfère dire qu'il existe un meilleur monde, il faut alors soutenir que c'est le nôtre, avec toutes ses souffrances. Le croyant doit donc choisir : renoncer à « insurpassable », ou expliquer pourquoi un meilleur choix ne dit rien de la bonté de celui qui choisit.",
+  "attaque": "Pas d'erreur décisive : le raisonnement est valide et l'hypothèse « aucun monde n'est le meilleur » est annoncée dans la cible. Le point faible est le passage du résultat à l'agent : un monde meilleur ne prouve pas un créateur meilleur. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Supposons que, pour tout monde que Dieu peut créer, il en existe un meilleur qu'il peut créer aussi, sans que cela lui coûte rien. Quel que soit son choix, un choix meilleur était donc possible. Or, par définition, un Dieu parfait est insurpassable. Si un meilleur choix signale une bonté plus grande, aucun créateur n'est insurpassable, et ce Dieu-là ne peut pas exister. L'argument ne parle pas de faute : il parle d'un sommet qui n'existe pas.",
+  "limite": "Le passage du monde meilleur à l'agent meilleur reste une prémisse, pas une évidence : si la bonté est une qualité de la volonté, deux créateurs également bons peuvent faire des mondes inégaux. L'argument dépend aussi de l'hypothèse qu'aucun monde n'est le meilleur, et il ne touche pas un Dieu très bon mais dépassable.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "L'idée qu'il n'y a pas de meilleur monde n'est pas inventée par les athées : elle semble dominer dans la philosophie de la religion actuelle, y compris chez Plantinga et Swinburne.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Kraay écrit que l'idée d'une suite infinie de mondes toujours meilleurs « semble » être la vue dominante en philosophie analytique de la religion, et cite Plantinga et Swinburne. Il ajoute que beaucoup jugent le choix de Dieu libre dans ce cas, et que d'autres en tirent un argument athée. « Pas inventée par les athées » est une déduction.",
+    "url": "https://plato.stanford.edu/entries/divine-freedom/"
+   }
+  ],
+  "sources": [
+   "S-213"
+  ]
+ },
+ {
+  "id": "O-083",
+  "resume": "L'attaque montre que des chrétiens admettaient déjà un ciel immense, bien avant les télescopes. La défense garde l'attente déçue, surtout pour la durée.",
+  "reponse": "L'argument dit que l'immensité du ciel contredit ce que la foi faisait attendre. Pour l'espace, l'histoire dit autre chose. Au VIe siècle, le chrétien Boèce écrivait déjà que la Terre n'est qu'un point comparée au ciel, et il en tirait une leçon de modestie. En 1440, Nicolas de Cues, futur cardinal, soutenait, à partir de sa réflexion sur Dieu, que l'univers n'a ni centre fixe ni bord. Un monde « à notre échelle » n'était donc pas une attente évidente de la foi. Il faut d'ailleurs de vieilles étoiles pour fabriquer le carbone de nos corps, et rien n'interdit que Dieu aime les galaxies pour elles-mêmes. L'argument suppose aussi, sans le montrer, que l'importance d'un être se mesure à la place qu'il occupe. Il garde une force sur la durée : ces auteurs n'annonçaient pas des milliards d'années sans humains.",
+  "replique": "Le problème n'est pas le gaspillage, c'est l'attente. Dire qu'il faut de vieilles étoiles pour fabriquer le carbone est vrai avec nos lois, mais un tout-puissant choisit les lois. Cette contrainte pèse donc sur un univers sans Dieu, pas sur lui, et l'explication par les étoiles renforce l'argument au lieu de l'affaiblir. On peut imaginer que Dieu aimait aussi les galaxies pour elles-mêmes. C'est possible, mais on ajoute alors un but après avoir vu le résultat. Et si les humains ne sont plus le souci principal de Dieu, l'argument a touché sa cible : il vise seulement le Dieu dont nous serions le centre. Il compare deux attentes, comme un médecin pèse un symptôme, et ne prétend pas conclure à lui seul.",
+  "attaque": "L'argument présente l'immensité du ciel comme une découverte contraire à ce que la foi faisait attendre. Or des penseurs chrétiens l'avaient déjà admise, et l'un d'eux l'avait déduite de Dieu, bien avant les télescopes. Cela atteint la partie « espace », pas la partie « durée ». (type : fait, force : forte)",
+  "defense": "Sans Dieu, si la vie naît par des causes naturelles, il faut un univers vieux et vaste : c'est la seule sorte d'univers où nous pouvions apparaître. Avec un Dieu tout-puissant occupé d'abord des humains, bien d'autres mondes étaient possibles, dont des mondes à notre échelle. Un univers de 13,8 milliards d'années où notre espèce occupe moins de 0,003 % de la durée était donc plus attendu sans ce Dieu qu'avec lui. C'est un indice contre lui, pas une preuve.",
+  "limite": "On ne peut pas chiffrer ce que Dieu aurait préféré : l'indice reste faible, et un croyant pour qui les humains ne sont pas le seul but de la création n'est pas touché. L'argument ne pèse que « toutes choses égales par ailleurs ». La petitesse de la Terre face au ciel était aussi remarquée bien avant les télescopes : la surprise porte surtout sur la durée et sur l'ampleur.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Boèce, vers 524, tient pour démontré par l'astronomie que la Terre n'est qu'un point comparée au ciel.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Boèce fait dire à la Philosophie que, selon les démonstrations de l'astronomie, le globe terrestre n'est qu'un point comparé au ciel, et n'occupe pour ainsi dire aucune place. Il s'en sert pour rabaisser la gloire humaine, pas pour parler de l'existence de Dieu. La date « vers 524 » n'a pas été retrouvée dans la page.",
+    "url": "https://www.gutenberg.org/cache/epub/14328/pg14328.txt"
+   },
+   {
+    "fait": "Everitt présente bien l'argument comme une baisse de probabilité, pas comme une réfutation.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Everitt, cité par Thomas, dit que la science moderne « réduit nettement la probabilité » que le théisme soit vrai : c'est une baisse de probabilité, pas une réfutation. Citation de seconde main.",
+    "url": "https://theconversation.com/does-the-size-of-the-universe-prove-god-doesnt-exist-86645"
+   }
+  ],
+  "sources": [
+   "S-3076",
+   "S-242"
+  ]
+ },
+ {
+  "id": "O-153",
+  "resume": "L'attaque accepte la règle mais pas la conclusion « c'est trop peu », jamais chiffrée. La défense répond sur l'indépendance des témoins.",
+  "reponse": "La règle est juste, mais elle ne donne pas le résultat à elle seule. Pour dire « c'est trop peu », il faut deux choses : à quel point le fait est improbable au départ, et combien pèsent les indices réunis. L'argument affirme la conclusion sans donner ni l'une ni l'autre. Dès 1837, Charles Babbage a montré par le calcul qu'assez de témoins indépendants et plutôt fiables peuvent dépasser toute improbabilité fixée d'avance. La vraie question est donc : les témoins sont-ils indépendants ? Elle se règle dossier par dossier. Enfin, l'argument mélange deux cibles : un miracle daté, qui demande des témoins, et l'existence de Dieu, qui se discute surtout par des raisonnements.",
+  "replique": "Le calcul de Babbage est exact, mais il exige des témoins vraiment indépendants. Or des récits transmis dans une même communauté partagent leurs sources, leurs espoirs et leurs erreurs. Dès qu'une cause commune peut tout expliquer, ajouter des témoins n'ajoute presque plus rien. Cette règle n'est pas une invention contre la foi : un chrétien l'applique aux prodiges de l'islam, un musulman à ceux du christianisme. Celui qui croit déjà en Dieu part d'une probabilité plus haute, c'est vrai. Mais alors le miracle ne prouve plus Dieu, puisqu'il s'appuie sur lui. Pour quelqu'un qui n'a pas encore tranché, il faut des témoignages dont on a montré l'indépendance, et c'est ce qui manque le plus souvent.",
+  "attaque": "La règle est bonne, mais la conclusion « c'est trop peu » n'en découle pas : il faudrait dire combien la chose est improbable au départ et combien pèsent les indices. L'argument ne donne ni l'un ni l'autre. Ce n'est pas décisif, car un critique peut tenter de compléter. (type : logique, force : moyenne)",
+  "defense": "La force d'un témoignage a un plafond : le risque que toute la tradition repose sur une même erreur, une même copie ou une même invention. Si ce risque est d'un sur mille, aucun nombre de témoins liés entre eux ne peut multiplier la probabilité du fait par plus de mille. Pour un événement tenu au départ pour un sur un million, cela ne suffit pas. Un miracle connu seulement par des récits anciens liés entre eux n'est donc pas établi pour qui n'y croit pas déjà.",
+  "limite": "La règle ne fixe pas la probabilité de départ de Dieu ni d'un miracle : elle ne montre pas que Dieu n'existe pas, ni qu'aucun témoignage ne pourrait jamais suffire. Les raisonnements en faveur de Dieu (cause première, ordre du monde) ne sont pas des témoignages et doivent être jugés à part. Les nombres donnés ici sont des exemples.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Babbage soutient qu'on peut toujours fixer un nombre de témoins indépendants dont l'erreur commune serait plus improbable que le miracle.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Babbage pose une condition que le fait oublie : si l'on trouve des témoins indépendants « qui disent plus souvent vrai que faux », on peut toujours fixer un nombre de témoins dont l'erreur commune serait plus improbable que le miracle. La page signale juste après l'objection d'Ahmed (2015) : cette indépendance manque sans doute toujours.",
+    "url": "https://plato.stanford.edu/entries/miracles/"
+   },
+   {
+    "fait": "L'indépendance des témoignages est la condition du calcul favorable aux miracles, et elle ne va pas de soi.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "McGrew et Larmer écrivent que l'indépendance des témoignages, nécessaire à ce calcul simplifié, ne doit pas être supposée à la légère. Ahmed va plus loin et la dit sans doute toujours violée, mais la page ajoute qu'il reconnaît lui-même qu'une version de l'argument survit sans elle, si le rapport des probabilités ne tend pas trop vite vers 1.",
+    "url": "https://plato.stanford.edu/entries/miracles/"
+   }
+  ],
+  "sources": [
+   "S-012"
+  ]
+ },
+ {
+  "id": "P-004",
+  "resume": "L'attaque montre qu'une chaîne présente peut finir sur une chose ordinaire, comme un muscle ou une pile. La défense insiste sur un pouvoir reçu, qu'une chaîne sans fin n'expliquerait pas.",
+  "reponse": "Reprenons l'exemple. Le bâton pousse la pierre, la main pousse le bâton. Et la main ? Elle dépense une énergie déjà stockée dans le muscle. Une pile ou un ressort tendu font de même : ils donnent maintenant sans rien recevoir maintenant. La chaîne a donc bien un premier maillon, mais c'est une chose ordinaire, qui a reçu sa réserve plus tôt. L'argument prouve au mieux cela. Il ne mène pas à une cause « non causée qui soutient le monde ». Pour y arriver, il faut ajouter que toute chose reçoit son existence à chaque instant. C'est une autre thèse, à défendre pour elle-même. La logique seule n'interdit pas non plus une chaîne sans premier maillon : nous l'avons vérifié par ordinateur. Et rien ne dit que toutes les chaînes finissent à la même source.",
+  "replique": "La vérification en Lean porte sur l'ordre des maillons : on peut ranger des flèches sans fin, c'est vrai. Mais l'argument parle d'autre chose, d'un pouvoir reçu. Imaginez que chacun prête un livre qu'il a lui-même emprunté : ajouter des emprunteurs à l'infini n'explique pas qu'il y ait un livre. Thomas d'Aquin fait lui-même la différence. Il admet qu'une suite de pères et de fils puisse remonter sans fin, car le père engendre par lui-même. Il refuse seulement la chaîne où chaque cause n'agit que par la précédente. Cette idée n'est pas réservée aux croyants : beaucoup de métaphysiciens d'aujourd'hui jugent que l'être, sans fondement, serait toujours remis à plus tard. Le critique doit donc dire d'où vient le pouvoir, pas seulement que la chaîne est pensable.",
+  "attaque": "Même si toute chaîne présente s'arrête, elle peut s'arrêter à une chose ordinaire qui dépense une réserve reçue plus tôt. « Ne reçoit rien maintenant, dans cette chaîne » n'est pas « n'a pas de cause » ni « soutient le monde ». Le texte ne contient pas l'étape qui mènerait à sa cible. (type : cible, force : forte)",
+  "defense": "Certaines chaînes de causes ne font que transmettre : le bâton pousse la pierre seulement parce que la main le pousse, au même moment. Si chaque maillon n'a son pouvoir que par emprunt, allonger la chaîne, même sans fin, n'ajoute que des emprunteurs. Que quelque chose agisse vraiment demande donc au moins une source qui a ce pouvoir sans l'emprunter. L'argument ne dit rien d'un début dans le temps et n'établit pas, à lui seul, que cette source est unique ni qu'elle est Dieu.",
+  "limite": "Le principe « un pouvoir emprunté exige un propriétaire » est une intuition forte, pas un théorème : des philosophes défendent une dépendance sans fond. Le passage à une seule source, puis à un Dieu intelligent et bon, ne peut pas être sauvé avec cet argument seul. Il faut écrire « au moins une source », et non « une première source ».",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Thomas d'Aquin passe directement de « un premier moteur que rien d'autre ne meut » à Dieu, avec l'exemple du bâton et de la main.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Dans cet article, Thomas conclut à « un premier moteur que rien d'autre ne meut », puis ajoute aussitôt « et tous comprennent que c'est Dieu », après l'exemple du bâton et de la main. Il traite ensuite les attributs de Dieu à part, dès la question 3 (simplicité, perfection, unité) : le passage n'est direct que dans cet article.",
+    "url": "https://en.wikisource.org/wiki/Summa_Theologiae/First_Part/Question_2"
+   },
+   {
+    "fait": "Thomas d'Aquin accepte une série infinie dans le temps et ne refuse que la série où chaque cause est requise en même temps pour l'effet.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Thomas juge impossible une série infinie de causes requises « par soi » (per se) pour un effet, comme pierre, bâton, main, mais non une série infinie « par accident », comme les générations d'hommes. Le texte ne dit pas « en même temps » : c'est une lecture courante de « par soi ». Et il dit qu'une telle série n'est pas impossible, non qu'elle a existé.",
+    "url": "https://isidore.co/aquinas/summa/FP/FP046.html"
+   }
+  ],
+  "sources": [
+   "S-3077",
+   "S-3078"
+  ]
+ },
+ {
+  "id": "P-019",
+  "resume": "L'attaque trouve la dernière phrase trop forte : on peut ôter ses raisons à une croyance sans la montrer fausse. La défense montre qu'une croyance de base reste ouverte aux objections.",
+  "reponse": "La première moitié tient : exiger une preuve pour toute croyance est une règle qui ne se prouve pas elle-même. Mais la conclusion va trop loin. On peut montrer qu'une croyance n'est plus raisonnable sans montrer qu'elle est fausse. Je vois des objets bleus, puis j'apprends qu'une lampe bleue les éclaire : ils sont peut-être bleus, mais j'ai bien moins de raisons de le croire. Plantinga admet ce genre d'objection, et il l'emploie lui-même contre l'athéisme naturaliste. D'ailleurs, un fidèle de n'importe quelle religion, ou de la Grande Citrouille, pourrait tenir le même discours. Un critique peut donc viser la source de la foi sans prouver que Dieu n'existe pas. Il doit encore apporter ce doute précis : dire seulement « tu n'as pas de preuve » ne suffit pas.",
+  "replique": "Une croyance de base n'est pas une croyance protégée. Plantinga le dit : si on lui oppose une bonne raison, il faut l'abandonner ou y répondre. La Grande Citrouille tombe ainsi, puisqu'elle ne vient jamais. Que d'autres religions puissent utiliser le même raisonnement ne le détruit pas : cela montre qu'il faut discuter de la vérité de chacune, au lieu de les écarter toutes d'avance pour manque de preuve. Quant au désaccord, il est réel, mais nous gardons aussi des convictions morales et politiques que d'autres cultures refusent, sans nous juger irrationnels. William Alston ajoute que nos sens eux-mêmes ne se vérifient que par nos sens. Demander à la foi une garantie extérieure, c'est lui demander plus qu'à la perception.",
+  "attaque": "La dernière phrase est fausse : on peut montrer qu'une croyance n'est pas rationnelle sans montrer qu'elle est fausse, en montrant que sa source n'est pas fiable. Plantinga l'admet, et il s'en sert lui-même contre le naturalisme. Le reste de l'argument n'est pas touché. (type : logique, force : forte)",
+  "defense": "Nous nous fions à la mémoire, aux sens et à l'esprit des autres sans pouvoir les prouver sans cercle. Exiger une preuve pour toute croyance est donc une règle que personne ne respecte. La foi en Dieu peut être une croyance de base de ce genre, ouverte à la critique. Le manque de preuve ne suffit donc pas à la rendre irrationnelle : il faut montrer qu'elle est fausse, qu'elle vient d'une source peu fiable, ou qu'une bonne raison s'y oppose.",
+  "limite": "La dernière phrase de l'entrée va trop loin et doit être corrigée : on peut montrer qu'une croyance est mal fondée sans prouver qu'elle est fausse, par exemple si sa source est peu fiable. Le désaccord entre religions reste une raison sérieuse de baisser sa confiance. Et l'argument ne donne aucune raison de croire que Dieu existe.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Apprendre qu'une lumière bleue éclaire les objets retire la justification de les croire bleus, même si la croyance est vraie.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "L'article dit que, pour les philosophes qui voient dans ces raisons contraires des états d'esprit, apprendre l'éclairage bleu fait que la croyance, même vraie, n'est plus justifiée « ou plus au même degré ». La perte peut donc être partielle, et elle se répare : regarder l'objet sous une lumière normale rend la justification.",
+    "url": "https://iep.utm.edu/defeaters-in-epistemology/"
+   },
+   {
+    "fait": "Pour Plantinga, une croyance de base peut être renversée : elle n'est pas à l'abri de la critique.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon Bolos et Scott, Plantinga tient la croyance en Dieu pour « de base » mais ouverte à la réfutation : face à une raison contraire, il faudrait l'abandonner, sauf si l'on peut répondre à cette raison.",
+    "url": "https://iep.utm.edu/ref-epis/"
+   }
+  ],
+  "sources": [
+   "S-3079",
+   "S-351"
+  ]
+ },
+ {
+  "id": "O-025",
+  "resume": "Aucune erreur décisive trouvée. L'attaque écarte le dieu mauvais par une autre voie que la quantité de bien. La défense répond que ce n'est pas ainsi que nous l'écartons d'habitude.",
+  "reponse": "L'argument suppose qu'on écarte le dieu mauvais parce qu'il y a trop de bien dans le monde. Beaucoup le font, mais ce n'est pas la seule voie. Pour Richard Swinburne, un être qui connaît tout et que rien ne contraint verrait ce qui est bien et le ferait : un dieu tout-puissant et mauvais serait alors impossible, quel que soit l'état du monde. Si cette voie est bonne, les deux dieux ne sont pas à égalité, et retourner les excuses ne suffit plus. D'autres disent que le mal n'est qu'un manque de bien. Mais cette voie est discutée : il faut admettre que connaître le bien pousse à le faire. Le défi de Law garde donc sa force contre ceux qui n'ont que des excuses à offrir, sans raison propre de dire que Dieu est bon.",
+  "replique": "Law répond d'avance à la première critique : son défi tient même si l'idée d'un dieu mauvais est contradictoire. Car ce n'est pas pour cela que nous l'écartons d'habitude. Nous regardons le monde, nous y voyons trop de bien, et cela nous suffit. Pourquoi alors trop de mal ne suffirait-il pas contre le Dieu bon ? Quant à la théorie du mal comme simple manque, John Collins a repris ses principaux arguments : la plupart se retournent pour faire du bien un manque. Et dire que nous ne pouvons rien juger du tout a un prix élevé : le croyant ne pourrait plus écarter le dieu mauvais en regardant le monde, ni voir dans la beauté des choses un signe de bonté. Il reste possible de défendre le Dieu bon, mais il faut une raison propre, et c'est tout ce que l'argument demande.",
+  "attaque": "Pas d'erreur décisive. L'argument est présenté comme un défi, et il pose bien la question de Law. Sa limite : le parallèle des excuses ne dit rien à celui qui écarte le dieu mauvais pour une autre raison que la quantité de bien dans le monde. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Presque tout le monde écarte un dieu tout-puissant et mauvais parce que le monde contient trop de bien. Or les excuses qui sauvent le Dieu bon (la liberté, l'épreuve, des raisons cachées) sauveraient aussi le dieu mauvais, une fois retournées. Si elles ne suffisent pas dans un cas, elles ne suffisent pas dans l'autre. Celui qui trouve le Dieu bon nettement plus raisonnable doit donc donner une raison de plus, tirée d'ailleurs que de ces excuses.",
+  "limite": "L'argument ne montre pas que Dieu n'existe pas ; il vise la bonté, pas l'existence. Collins reconnaît qu'un argument récent, celui de David Oderberg, résiste au retournement facile, même s'il lui trouve un défaut, et sa conclusion est donnée comme provisoire. Isaïe 45,7 n'aide pas ici : face à « paix », le mot hébreu traduit par « mal » peut vouloir dire « malheur ».",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Swinburne soutient que savoir complet et liberté complète entraînent la perfection morale.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon Murphy, Swinburne (1993) soutient que savoir complet et liberté complète entraînent la perfection morale. Murphy signale aussitôt qu'il a lui-même rejeté cet argument (2022, p. 42-47).",
+    "url": "https://plato.stanford.edu/entries/perfect-goodness/"
+   },
+   {
+    "fait": "Law précise que son défi reste valable même si un dieu mauvais est logiquement impossible.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Law écrit que son défi peut encore servir même si l'idée d'un dieu mauvais se révélait incohérente : si le bien du monde suffit à rejeter un dieu mauvais, pourquoi le mal ne suffirait-il pas à rejeter un dieu bon ? C'est la défense de l'auteur lui-même, pas un avis extérieur.",
+    "url": "https://stephenlaw.blogspot.com/2024/09/philosophers-on-god-evil-god-challenge.html"
+   }
+  ],
+  "sources": [
+   "S-3080",
+   "S-3081"
+  ]
+ },
+ {
+  "id": "O-008",
+  "resume": "Aucune erreur décisive trouvée. L'attaque dit que « ne pas pouvoir exclure » n'est pas « aussi probable ». La défense demande si Dieu laisserait un autre nous tromper en son nom.",
+  "reponse": "Le dilemme est sérieux, mais sa dernière phrase va trop loin. Ne pas pouvoir exclure un mensonge n'est pas une raison de le croire aussi probable que la vérité. Nous n'excluons presque jamais qu'un ami ait une raison cachée de nous mentir, et nous pouvons pourtant lui faire confiance. Laisser arriver un mal n'est pas non plus mentir soi-même. Il faudrait montrer que la confiance en Dieu ne repose sur rien d'autre que notre ignorance de ses raisons. L'argument touche aussi un seul type de croyant : celui qui répond au mal en disant que les raisons de Dieu nous échappent. Celui qui propose des raisons, comme la liberté, n'est pas visé. Pour le premier, la difficulté reste réelle : nous n'avons pas d'autre moyen de vérifier une promesse sur l'au-delà.",
+  "replique": "Admettons que Dieu ne mente jamais. Il reste une question : pourrait-il laisser quelqu'un d'autre nous tromper en son nom, pour une raison qui nous dépasse ? S'il peut permettre qu'un enfant soit torturé, on ne voit pas comment exclure qu'il permette une fausse révélation. La différence entre faire et laisser faire ne protège donc pas la promesse. La Bible connaît d'ailleurs ce cas : au premier livre des Rois, Dieu envoie un esprit de mensonge dans la bouche des prophètes d'Achab, pour le punir. La comparaison avec un ami aide peu, car la parole d'un ami se vérifie peu à peu. Personne ne peut vérifier l'au-delà. Le croyant garde une issue : dire que la bonté de Dieu exclut certains maux. Mais alors nous pouvons aussi demander lesquels.",
+  "attaque": "Pas d'erreur décisive contre le dilemme. Seule la dernière phrase dépasse ce qui est montré : « nous ne pouvons pas exclure un mensonge » ne donne pas « la promesse est aussi incertaine que les raisons du mal ». (type : logique, force : faible)",
+  "defense": "Si les raisons de Dieu nous dépassent au point qu'on ne puisse pas juger les maux qu'il permet, on ne peut pas non plus juger improbable qu'il permette que nous soyons trompés sur sa parole. Or le salut et l'au-delà ne sont connus que par cette parole, sans autre moyen de contrôle. Il faut donc choisir : soit nos jugements sur les raisons de Dieu valent quelque chose, et le mal compte contre lui ; soit ils ne valent rien, et la promesse perd sa garantie.",
+  "limite": "L'argument ne touche que celui qui répond au mal par « ses raisons nous dépassent ». Il ne montre pas que la révélation est fausse. Un croyant peut fonder sa confiance autrement, par exemple sur un miracle ou une expérience, et rejeter l'idée qu'il faille écarter toute tromperie avant de savoir. Dans le récit d'Achab, le prophète Michée révèle la ruse au roi : ce n'est pas une tromperie cachée jusqu'au bout. D'autres versets disent que Dieu ne ment pas (Tite 1,2).",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Wielenberg présente son raisonnement comme au moins aussi plausible qu'une réponse courante des théistes sceptiques.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Wielenberg affirme que ce raisonnement est au moins aussi plausible qu'une réponse courante des théistes sceptiques au mal. Il en tire un dilemme : ou bien le théisme sceptique mène à douter des paroles de Dieu, ou bien cette réponse au mal échoue.",
+    "url": "https://www.cambridge.org/core/journals/religious-studies/article/abs/sceptical-theism-and-divine-lies/CC865D9C5DA391DFC7563C7C10FE2E23"
+   },
+   {
+    "fait": "L'encyclopédie de Stanford confirme que la réponse « on connaît le monde autrement » est moins plausible pour l'au-delà, connu seulement par révélation.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "L'encyclopédie expose cette critique plus qu'elle ne la confirme : « des critiques soutiennent » que, pour l'au-delà, connu seulement par révélation, la réponse « on connaît le monde autrement » est moins plausible. La phrase est de Perrine, mais elle fait partie de l'exposé de l'objection.",
+    "url": "https://plato.stanford.edu/entries/skeptical-theism/"
+   }
+  ],
+  "sources": [
+   "S-169",
+   "S-162"
+  ]
+ },
+ {
+  "id": "O-073",
+  "resume": "L'attaque montre qu'Anselme ne dit pas « le plus grand de tous » mais « rien de plus grand ». La défense répond que la possibilité d'un tel être n'est pas gratuite.",
+  "reponse": "L'argument confond deux expressions. « Le plus grand de tous » veut dire : plus grand que chacun des autres. « Indépassable » veut dire : rien de plus grand n'est possible. Anselme emploie la seconde : « quelque chose tel que rien de plus grand ne peut être pensé ». Il a même reproché à son critique Gaunilon de l'avoir remplacée par la première. Or, dans l'exemple des trois qualités, trois êtres sont indépassables : la formule d'Anselme est satisfaite, et non vide. L'exemple montre seulement qu'il pourrait y en avoir plusieurs, ce qui gêne la croyance en un Dieu unique. On peut aussi parler de la meilleure combinaison de qualités, dont certaines, comme le savoir, semblent avoir un maximum. Quant aux qualités sans maximum, comme l'amour, la difficulté reste ouverte. L'argument oblige à prouver que l'être parfait est possible, il ne montre pas qu'il est impossible.",
+  "replique": "Même le plafond du savoir est discuté. Patrick Grim s'appuie sur un théorème de Cantor pour soutenir qu'il n'existe pas d'ensemble de toutes les vérités : on en trouve toujours de nouvelles. Plantinga répond qu'on peut savoir chaque vérité sans qu'elles forment un ensemble. La question reste donc ouverte, elle n'est pas réglée. La « meilleure combinaison » ne suffit pas non plus : Broad montre qu'avec trois qualités dont deux seulement vont ensemble, on obtient trois êtres indépassables et aucun « plus grand ». Enfin, la bonté sans défaut a bien un sommet, mais l'amour qui se donne n'en a pas d'évident. Celui qui ne garde que ce qui a un sommet doit dire ce qu'il a retiré. L'argument ne dit pas que Dieu est impossible : il dit que sa possibilité n'est pas gratuite.",
+  "attaque": "La seconde moitié ne touche pas la formule d'Anselme. Il ne dit pas « le plus grand de tous », il dit « tel que rien de plus grand ne peut être pensé ». Or l'exemple donné (trois êtres indépassables) contient trois êtres qui répondent à cette formule. (type : cible, force : forte)",
+  "defense": "« Le plus grand être possible » ne désigne quelque chose que si deux conditions sont remplies : chaque perfection a un sommet, et tous ces sommets vont ensemble. Aucune des deux n'est démontrée. Si l'une manque, l'expression est aussi vide que « le plus grand nombre entier ». On ne peut donc pas partir de cette définition et supposer que cet être est possible : il faut d'abord le prouver, et c'est à celui qui s'en sert de le faire.",
+  "limite": "L'argument ne prouve aucune contradiction : il ne montre pas que l'être parfait est impossible. Il touche surtout les preuves qui partent de la définition de Dieu, pas celles qui partent du monde. Si la bonté est une qualité de la volonté et non une quantité de bien accompli, elle peut avoir un maximum.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Anselme définit Dieu comme ce dont rien de plus grand ne peut être pensé.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Anselme écrit : « nous croyons que tu es quelque chose dont rien de plus grand ne peut être pensé » (chapitre 2). C'est présenté comme un article de foi, qui sert ensuite de définition dans l'argument.",
+    "url": "https://www.thelatinlibrary.com/anselmproslogion.html"
+   },
+   {
+    "fait": "C. D. Broad conclut que, sans compatibilité de toutes les qualités, l'expression est vide comme « le plus grand entier possible ».",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Broad conclut que, si toutes les qualités positives ne sont pas compatibles entre elles, l'expression « un être tel que rien de plus grand ne peut être imaginé » est vide, comme « le plus grand entier possible ». C'est une condition : la citation ne montre pas que les qualités de Dieu sont incompatibles.",
+    "url": "https://iep.utm.edu/anselm-ontological-argument/"
+   }
+  ],
+  "sources": [
+   "S-3082",
+   "S-220"
+  ]
+ },
+ {
+  "id": "O-011",
+  "resume": "Aucune erreur décisive trouvée. L'attaque relève un « donc » trop rapide et des interventions peut-être invisibles. La défense demande quelques interventions rares, pas une autre physique.",
+  "reponse": "Le « donc » va trop vite. Que personne n'ait voulu ces séismes n'exclut pas tout lien avec la liberté. Richard Swinburne soutient que nous apprenons par les maux naturels comment un mal arrive et comment l'éviter, et que sans ce savoir nos choix n'auraient pas de poids. L'argument n'examine pas cette réponse. Autre point : si une intervention passe inaperçue, nous ne pouvons pas savoir combien ont eu lieu. « Il ne l'a pas fait » vaut pour Lisbonne et pour 2004, pas pour tous les cas. Des bâtiments fragiles font aussi une partie des morts, et l'on ne sait pas où fixer la limite. Mais ces remarques ne règlent pas le fond. Il est difficile de croire que des centaines de milliers de morts étaient nécessaires pour apprendre, et l'objection garde ici presque toute sa force.",
+  "replique": "L'argument ne demande pas une autre physique. On n'a donc pas à prouver qu'une planète sans séismes était possible : il suffit de quelques interventions rares et invisibles. David Hume le disait déjà : une vague un peu plus haute, un peu de vent favorable, et le cours du monde changerait sans que la nature paraisse troublée. Les croyants qui admettent des miracles ne peuvent d'ailleurs pas dire que Dieu s'interdit d'agir. Peut-être évite-t-il déjà d'autres désastres. Mais cette idée ne se vérifie pas, et elle servirait à excuser n'importe quel bilan. Il est vrai qu'une limite précise est difficile à fixer ; cela n'empêche pas de juger les cas clairs, et 228 000 morts en un jour en est un. Les bâtiments fragiles expliquent une partie des bilans, pas la mort d'enfants sur une plage.",
+  "attaque": "Pas d'erreur décisive : les bilans sont des ordres de grandeur admis et la difficulté est réelle. Un « donc » est trop rapide : que personne n'ait voulu un séisme ne suffit pas à écarter toute explication par la liberté. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Le tsunami de 2004 a tué environ 228 000 personnes, sans qu'aucun humain l'ait voulu. Pour l'éviter, un Dieu tout-puissant n'avait pas besoin de changer les lois de la nature : il suffisait qu'une faille cède plus lentement, sans que personne le remarque. Les lois seraient restées stables, et la liberté humaine entière. Ni la liberté ni le besoin d'un monde régulier n'expliquent donc qu'il ait laissé faire. Ce mal compte contre un Dieu à la fois tout-puissant et bon.",
+  "limite": "L'argument rend ce Dieu moins probable, il ne le réfute pas : on ne peut pas exclure un bien caché ou une raison inconnue. Il ne dit rien contre un dieu qui ne serait pas tout-puissant. La part humaine dans les bilans (constructions, alertes) est réelle. Le nombre de morts de Lisbonne est une estimation incertaine.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Swinburne a proposé une explication des maux naturels par le libre arbitre.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Trakakis présente la théodicée de Swinburne pour le mal naturel : pas de choix libre sans savoir comment causer ou empêcher le mal, et ce savoir ne viendrait que de l'expérience du mal naturel. Il la donne comme une proposition parmi d'autres, sans la valider.",
+    "url": "https://iep.utm.edu/evil-evi/"
+   },
+   {
+    "fait": "Des interventions qui passeraient inaperçues auraient pu empêcher de grandes catastrophes, sans rendre l'action humaine impossible.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Tooley donne deux arguments distincts. Un : des miracles occasionnels, même visibles, ne rendraient pas l'action humaine impossible, car ils seraient très rares. Deux : beaucoup des plus grands maux auraient pu être empêchés par des interventions non détectées, comme pour les séismes ou les tsunamis. Le fait les fond en un seul ; ce sont des arguments de Tooley, non des constats.",
+    "url": "https://plato.stanford.edu/entries/evil/"
+   }
+  ],
+  "sources": [
+   "S-3083",
+   "S-160"
+  ]
+ },
+ {
+  "id": "O-173",
+  "resume": "L'attaque montre que l'enquête citée mesure une difficulté à parler en famille, pas l'effet d'une doctrine. La défense s'en passe : absence de tort, et règle inégale avec les couples stériles.",
+  "argument": "Le Catéchisme catholique dit les actes homosexuels « intrinsèquement désordonnés ». Or une relation aimante entre adultes consentants ne fait de tort à personne. Ce rejet blesse : dans une enquête américaine auprès de jeunes LGBT, ceux pour qui les croyances des parents rendaient plus difficile de leur parler de sexualité avaient fait environ deux fois plus de tentatives de suicide dans l'année. Un Dieu d'amour ne peut pas vouloir cela.",
+  "reponse": "Le chiffre mesure une difficulté à parler en famille, pas l'effet d'un enseignement. Les auteurs précisent qu'on ne peut pas en tirer une cause. Une autre étude, menée à New York, a comparé les milieux religieux eux-mêmes : elle trouve davantage de rejet de soi, mais pas d'effet principal sur la santé mentale. L'Église catholique dit par ailleurs juger des actes, qui doivent rester du genre qui donne la vie, et non des personnes. Reste la question morale : une relation aimante et consentie peut-elle être mauvaise ? L'argument répond non sans discuter la thèse adverse. C'est là que se joue le débat, pas dans ce chiffre.",
+  "replique": "Dire que l'acte du couple stérile est « du genre » qui donne la vie décrit une forme biologique. Il reste à expliquer pourquoi cette forme compterait moralement quand on sait qu'aucune vie n'en viendra. L'encyclopédie de Stanford juge que les défenseurs hésitent : tantôt ils mettent l'amour au centre, ce qui ouvre la porte aux couples de même sexe, tantôt la procréation, et la règle paraît réduite à un geste. Quant à la séparation entre actes et personnes, le même Catéchisme appelle aussi « objectivement désordonnée » la tendance elle-même, pas seulement les actes. Une personne peut donc raisonnablement se sentir visée, même accueillie avec respect. L'enquête ne prouve pas une cause, mais l'argument tient sans elle : il repose sur l'absence de tort et sur la règle inégale.",
+  "attaque": "L'enquête ne mesure pas ce que l'argument lui fait dire. La question posée était : les croyances de vos parents ont-elles rendu plus difficile de leur parler de votre sexualité ? Elle mesure une difficulté familiale, pas l'effet d'une doctrine. Le cœur moral de l'argument n'est pas réfuté pour autant. (type : source, force : forte)",
+  "defense": "L'Église catholique dit les actes homosexuels « intrinsèquement désordonnés » parce qu'ils ferment l'acte sexuel au don de la vie. Mais elle marie des couples dont elle sait qu'ils sont stériles, et leur mariage est pleinement valable. Ce qui fait la valeur de ces unions est alors l'amour fidèle et l'entraide, et des couples de même sexe peuvent y répondre. Condamner une relation aimante qui ne fait de tort à personne n'est donc pas ce qu'on attend d'un Dieu d'amour.",
+  "limite": "L'objection vise un enseignement, pas l'existence de Dieu : un croyant peut conclure que l'Église se trompe. Elle suppose qu'un acte sans victime n'est pas mauvais, ce que la loi naturelle refuse. L'enquête date de 2000, a été faite en ligne avec des volontaires, et sa question portait sur la difficulté d'en parler à ses parents à cause de leur religion : la phrase de l'entrée doit être corrigée dans ce sens.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La variable « croyances parentales contre l'homosexualité » vient d'une question sur la difficulté d'en parler aux parents.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Dans l'étude, la variable « croyances religieuses parentales contre l'homosexualité » vient d'une seule question : les croyances de vos parents ont-elles rendu plus difficile de leur parler de votre sexualité ? 1 146 personnes sur 2 399 (47,8 %) ont répondu oui. Elle ne mesure donc pas directement ce que croient les parents.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4706071/"
+   },
+   {
+    "fait": "Le droit de l'Église catholique dit que la stérilité n'interdit pas et n'annule pas le mariage ; seule l'impuissance définitive et antérieure l'annule.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le canon 1084 dit que l'impuissance antérieure et perpétuelle annule le mariage (§ 1) et que la stérilité ne l'interdit ni ne l'annule (§ 3), sauf tromperie visée par le canon 1098. « Seule » vaut pour la comparaison avec la stérilité : d'autres empêchements existent (canons 1083, 1085, etc.).",
+    "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html"
+   }
+  ],
+  "sources": [
+   "S-3084",
+   "S-3085"
+  ]
+ },
+ {
+  "id": "P-008",
+  "resume": "L'attaque accepte « l'univers a une cause » mais pas le pas vers une cause libre : un atome se désintègre sans rien décider. La défense limite la cause personnelle à une préférence, pas une preuve.",
+  "reponse": "Le début du raisonnement est valide, si l'on accorde que l'univers entier a commencé : que chaque chose ait commencé ne le prouve pas. C'est la fin qui ne suit pas. Elle dit que seul un être libre peut produire un effet nouveau. Or un atome radioactif reste le même pendant des années, puis se désintègre à un moment que rien ne fixe d'avance : l'effet est nouveau, et personne n'a rien décidé. Le défenseur dira que l'atome existe dans le temps. C'est vrai, mais toutes les personnes que nous connaissons aussi. De plus, « nouveau » veut dire : qui n'était pas là avant. Si la cause est hors du temps, il n'y a pas d'avant. Même si l'univers a une cause, l'argument ne montre donc pas qu'elle est quelqu'un. Il établit au mieux « une cause », pas « un créateur personnel ».",
+  "replique": "L'argument ne passe pas des parties au tout. « Chaque chose a commencé, donc l'univers a commencé » serait faux, car des choses peuvent se succéder sans fin. Ce passage ne devient valable que si une même limite écarte toutes les parties à la fois. C'est ce que donne un passé fini, et le défenseur le soutient à part, par des arguments contre un passé infini et par la physique de l'expansion. Le principe « rien ne sort de rien » ne vient pas non plus de la seule observation des objets : s'il était faux pour l'univers, on ne voit pas pourquoi il serait vrai pour le reste. Quant à la cause personnelle, un être libre peut commencer une chose sans y être forcé par un état précédent. C'est une raison de la préférer, pas une preuve.",
+  "attaque": "Le premier raisonnement (tout ce qui commence a une cause, donc l'univers) est valide. C'est le dernier pas, vers une cause libre, qui ne suit pas : un effet nouveau peut venir d'une chose sans volonté, et le mot « nouveau » suppose un avant que l'argument vient de supprimer. (type : logique, force : forte)",
+  "defense": "Rien ne sort de rien : ce qui commence à exister a une cause. Commencer, ici, veut dire avoir un passé fini, sans temps juste avant. Si l'univers entier, avec le temps lui-même, a un passé fini, alors il a commencé et il a une cause. Cette cause ne peut pas être une partie de l'univers : elle ne dépend ni de son temps, ni de son espace, ni de sa matière. Que cette cause soit une personne est une étape de plus, plausible pour le croyant, mais non démontrée.",
+  "limite": "Le passage à une cause personnelle, libre et « très puissante » ne peut pas être sauvé comme démonstration : Morriston répond qu'exercer un pouvoir est déjà un acte dans le temps. Le début absolu n'est pas établi non plus. Le théorème de 2003 dit seulement que l'expansion ne suffit pas à décrire le passé ; ses auteurs citent un commencement comme une possibilité parmi d'autres. La version qui tient est : « si l'univers a commencé, il est raisonnable de lui chercher une cause hors de lui ».",
+  "propositions": [
+   "R-42"
+  ],
+  "controles": [
+   {
+    "fait": "Craig soutient qu'une cause éternelle et impersonnelle aurait donné un univers éternel, donc que la cause est un agent libre. Morriston répond que la même difficulté touche une intention éternelle.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Craig soutient qu'une cause éternelle et impersonnelle aurait donné un univers éternel ; Morriston répond que c'est aussi vrai d'une intention éternelle, si elle suffit à produire l'effet. La suite compte : Craig répond que l'agent doit aussi exercer son pouvoir, et Morriston réplique que cet exercice serait un acte dans le temps.",
+    "url": "https://plato.stanford.edu/entries/cosmological-argument/"
+   },
+   {
+    "fait": "Craig définit « commencer » par un passé fini, sans exiger un temps d'avant : la définition s'applique à l'univers entier, sans passer par ses parties.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Craig et Sinclair (2009) écrivent qu'une chose a un commencement si le temps de son existence est fini, sans exiger de premier instant ; en 1992, Craig demandait qu'il n'y ait pas de temps juste avant où la chose existe. Cela répond à Grünbaum, pour qui commencer exige un temps d'avant. « Sans passer par ses parties » n'est pas dans la source : c'est une déduction de la défense.",
+    "url": "https://plato.stanford.edu/entries/cosmological-argument/"
+   }
+  ],
+  "sources": [
+   "S-025"
+  ]
+ }
+]
