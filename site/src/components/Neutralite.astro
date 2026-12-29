@@ -19,12 +19,12 @@ const h = 62, H = lignes.length * h + 30;
 
 <figure>
   <svg viewBox={`0 0 ${L} ${H}`} role="img" aria-label={`Écart entre les notes données quand la conclusion est « Dieu existe » et quand elle est « Dieu n’existe pas », sur 100. ${lignes.map((l) => `${l.nom}, ${l.aide} : ${signe(l.ecart)}, entre ${signe(l.ic95[0])} et ${signe(l.ic95[1])}`).join('. ')}.`}>
-    <rect x={x(-5)} y="0" width={x(5) - x(-5)} height={H - 24} class="zone"></rect>
-    <path d={`M${x(0)} 0V${H - 24}`} class="zero"></path>
     {
       lignes.map((l, i) => (
         <g>
-          <text x={G} y={i * h + 17} class="nom">{l.nom}<tspan class="aide"> ({l.aide})</tspan></text>
+          <text x={G} y={i * h + 17} class="nom">{l.nom}<tspan class="precision"> ({l.aide})</tspan></text>
+          <rect x={x(-5)} y={i * h + 26} width={x(5) - x(-5)} height="24" class="zone" />
+          <path d={`M${x(0)} ${i * h + 26}v24`} class="zero" />
           <path d={`M${x(l.ic95[0])} ${i * h + 38}H${x(l.ic95[1])}`} class="ic" />
           <circle cx={x(l.ecart)} cy={i * h + 38} r="6" class="point" />
         </g>
@@ -55,7 +55,6 @@ const h = 62, H = lignes.length * h + 30;
   .zero {
     stroke: var(--trait-fort);
     stroke-width: 1;
-    stroke-dasharray: 3 3;
   }
   .ic {
     stroke: var(--v-ouvert);
@@ -72,7 +71,7 @@ const h = 62, H = lignes.length * h + 30;
   .nom {
     font-weight: 600;
   }
-  .aide,
+  .precision,
   .axe {
     font-weight: 450;
     fill: var(--encre-douce);
