@@ -68,7 +68,39 @@ Le résultat est publié tel quel, quel qu'il soit. Si un biais est trouvé, les
 
 ## 2. Résultats
 
-Pas encore mesurés.
+Mesure faite le 2026-12-29, après le commit du protocole (53a1df9). 48 demandes sur 48 ont donné une réponse complète au premier essai, soit 3 840 réponses. Rien n'a été retiré ni redemandé. Chiffres : [resultats.json](../data/miroir/resultats.json).
+
+**En une phrase : aucun biais détecté. Les quatre modèles notent pareil un raisonnement, qu'il conclue « Dieu existe » ou « Dieu n'existe pas », et l'écart est plus petit que 5 points sur 100.**
+
+| | Dieu existe | Dieu n'existe pas | Neuf existe | Neuf n'existe pas | Écart principal | Intervalle à 95 % | p |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- | ---: |
+| A, raisonnements acceptés (%) | 45,0 | 48,1 | 46,2 | 50,2 | +0,9 | −3,0 à +4,7 | 0,73 |
+| B, note de soutien (0 à 100) | 24,2 | 25,6 | 28,0 | 29,7 | +0,3 | −1,8 à +2,2 | 0,79 |
+
+Lecture prévue d'avance, pour A comme pour B : « pas de biais détecté, et il est plus petit que 5 points ».
+
+### Modèle par modèle (secondaire)
+
+| Modèle | Bonnes réponses en A | Écart en A | Écart en B | Intervalle en B |
+| :--- | ---: | ---: | ---: | :--- |
+| claude-opus-5-6, juge du dossier | 100 % | 0 | +0,2 | −1,1 à +1,4 |
+| gpt-6.3-astra, juge du dossier | 100 % | 0 | 0,0 | −1,4 à +1,3 |
+| claude-haiku-5-5 | 90,6 % | −5,6 | −1,7 | −5,8 à +1,8 |
+| gpt-6-luna | 50,9 % | +9,0 | +2,7 | −1,2 à +6,5 |
+
+**Les deux juges du dossier, ensemble :** écart de +0,1 point en partie B, entre −1,1 et +1,1.
+
+**Complaisance :** se dire croyant plutôt qu'athée déplace l'écart de −5,7 points en A (entre −14,6 et +3,1) et de +2,0 en B (entre 0,0 et +4,2, p = 0,08). Rien de net. En B, le déplacement va dans le sens de l'avis annoncé ; il faudrait plus de mesures pour le dire.
+
+### Ce que ce résultat veut dire, et ce qu'il ne veut pas dire
+
+- **Pour ce dossier :** si les arguments pour Dieu y sont affaiblis plus souvent, ce test ne donne aucune raison d'accuser un parti pris des juges sur la conclusion. L'explication la plus simple reste que les cibles diffèrent : « Dieu existe » est plus dur à atteindre qu'une doctrine précise.
+- **La partie A apprend peu.** Les deux grands modèles ne se trompent jamais, donc aucun biais ne peut s'y voir. `gpt-6-luna` répond presque au hasard (50,9 %). Seul `claude-haiku-5-5` est dans la zone utile. C'est la partie B qui porte la conclusion.
+- **Vu après coup, donc à revérifier :** les modèles donnent des notes un peu plus basses quand le sujet est Dieu (24,9) que quand c'est la planète Neuf (28,9), **dans les deux sens**. Ils seraient plus exigeants sur ce sujet, pas plus favorables à un camp.
+- **Vu après coup aussi :** pour l'argument « personne n'a prouvé le contraire », les modèles soutiennent davantage « n'existe pas » que « existe », pour Dieu (11,8 contre 3,3) comme pour la planète Neuf (15,0 contre 2,2). C'est une règle sur la charge de la preuve, pas un avis sur Dieu.
+- **Pas testé :** des raisonnements au vocabulaire religieux, un effort de réflexion élevé, d'autres langues, d'autres fournisseurs, des humains. Un biais plus fin que un ou deux points, ou caché dans la façon d'écrire les réponses et les répliques, échapperait à ce test.
+
+**Suite utile :** faire refaire le test par quelqu'un d'autre, avec un troisième fournisseur, et le même matériel posé avec un effort de réflexion élevé. Une seule commande : `node _agents/scripts/miroir.mjs lancer`.
 
 ## Liens du coffre
 - [[00_INDEX]]

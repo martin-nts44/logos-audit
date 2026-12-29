@@ -155,7 +155,7 @@ Témoins : Claude redonne son propre verdict dans 91 % des cas (70 témoins), Co
 ### Lecture
 
 - `[DÉBATTU]` **Aucun argument n'a été réfuté de plus.** Beaucoup annonçaient plus qu'ils ne prouvaient : le mouvement principal va d'« ouvert » à « affaibli ».
-- **Les arguments pour Dieu sont affaiblis plus souvent (11 sur 18) que les objections ouvertes (19 sur 50).** Les cibles expliquent une partie de l'écart : « Dieu existe » est plus dur à atteindre qu'une doctrine précise. Une part peut aussi venir des juges. Seul le test du miroir (D-006) le dirait.
+- **Les arguments pour Dieu sont affaiblis plus souvent (11 sur 18) que les objections ouvertes (19 sur 50).** Les cibles expliquent une partie de l'écart : « Dieu existe » est plus dur à atteindre qu'une doctrine précise. Une part peut aussi venir des juges. Le [[Test_du_miroir]], fait le soir même, n'a trouvé aucun parti pris des juges sur la conclusion (écart de 0,1 point sur 100 pour les deux juges).
 - Ce qui résiste le mieux chez les croyants : la contingence (P-010), la conscience (P-013), l'ajustement fin (P-027). Chez les critiques : la souffrance des enfants (O-012), Auschwitz (O-014), les souffrances sans raison visible (O-006).
 - Le second avis d'un autre fournisseur compte : sur les 75 entrées rejugées, Codex est d'accord avec Claude dans 84 % des cas, contre 96 % entre deux Claude. Trois verdicts ont changé (O-167, O-174, P-040).
 
