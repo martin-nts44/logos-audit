@@ -10,12 +10,10 @@ const d = debat();
 // Ordre alphabétique partout : aucune tradition n'est mise en avant.
 const equipes = Object.entries(d.equipes).sort((a, b) => a[1].localeCompare(b[1], 'fr'));
 const rang = (e: string) => equipes.findIndex(([k]) => k === e);
-const nomRetenu = (r: string) => d.equipes[r] ?? t.retenus[r] ?? r;
 const axes = Object.entries(d.axes).map(([k, nom]) => ({
   k,
   nom,
   liste: d.arguments.filter((a) => a.axe === k).sort((a, b) => rang(a.equipe) - rang(b.equipe) || a.id.localeCompare(b.id)),
-  bilan: d.bilanAxes.find((b) => b.axe === k),
 }));
 const questions = [...d.questions].sort((a, b) => rang(a.par) - rang(b.par) || rang(a.cible) - rang(b.cible));
 ---
@@ -54,21 +52,6 @@ const questions = [...d.questions].sort((a, b) => rang(a.par) - rang(b.par) || r
                 </li>
               ))}
             </ul>
-            {x.bilan && (
-              <details class="bilan">
-                <summary>
-                  {t.retenu} <strong>{nomRetenu(x.bilan.retenu)}</strong>
-                </summary>
-                {x.bilan.avis.map((v) => (
-                  <p>
-                    <b>
-                      {v.juge}, {nomRetenu(v.mieux_etaye)} :
-                    </b>{' '}
-                    <Riche texte={v.motif} />
-                  </p>
-                ))}
-              </details>
-            )}
           </section>
         ))
       }
@@ -161,22 +144,6 @@ const questions = [...d.questions].sort((a, b) => rang(a.par) - rang(b.par) || r
     font-size: 1.625rem;
     padding-block-end: var(--e2);
     border-block-end: 1px solid var(--trait-fort);
-  }
-  .bilan {
-    margin-block-start: var(--e2);
-    padding: var(--e3) var(--e4);
-    background: var(--fond-creux);
-    border-radius: var(--rayon);
-    font-family: var(--sans);
-    font-size: var(--t-ui);
-    font-weight: 450;
-  }
-  .bilan > summary {
-    min-height: 1.75rem;
-  }
-  .bilan p {
-    max-width: 48rem;
-    margin-block-start: var(--e3);
   }
   .equipes {
     display: grid;

@@ -5,7 +5,7 @@ import { origines as t, pluriel, typo } from '../../lib/textes/fr.pages';
 import { affirmations } from '../../lib/contenu';
 
 const liste = affirmations();
-const ind = (n: number) => (n === 0 ? 'aucune origine indépendante' : `dont ${pluriel(n, 'indépendante')}`);
+const ind = (n: number) => (n === 0 ? 'aucune ne compte comme origine indépendante pour cette phrase précise' : `dont ${pluriel(n, 'indépendante')}`);
 ---
 
 <Base titre={t.titre} description={t.description} actif="/origines">
@@ -13,6 +13,7 @@ const ind = (n: number) => (n === 0 ? 'aucune origine indépendante' : `dont ${p
     <header class="page-tete">
       <h1>{t.titre}</h1>
       <p class="chapeau">{t.chapeau}</p>
+      <p class="petit">{t.avis}</p>
     </header>
     <p class="legende petit">
       <svg viewBox="0 0 12 12" width="14" height="14" aria-hidden="true"><circle cx="6" cy="6" r="4.4" class="a"></circle></svg> source indépendante
@@ -30,7 +31,7 @@ const ind = (n: number) => (n === 0 ? 'aucune origine indépendante' : `dont ${p
             <div class="compte">
               <SchemaSources chaine={f.chaine} mini />
               <p class="petit">
-                {pluriel(f.chaine.length, 'source')},<br />{ind(f.origines_independantes)}
+                {pluriel(f.chaine.length, 'source')},<br />{ind(f.origines_independantes)}{f.id === 'F-01' && ' (au sens d’un début absolu)'}
               </p>
             </div>
           </li>

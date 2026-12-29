@@ -125,3 +125,14 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** 17 vidéos de plus lues (27 en tout), second tri à l'aveugle par CODEX, 26 arguments nouveaux ajoutés en lots A10 et A11, 18 affirmations remontées, 56 propositions, 90 passages traduits par CLAUDE puis par CODEX à l'aveugle (57 accords, 23 nuances, 10 divergences). 631 sources ajoutées (S-2001 à S-2776, numéros non continus). Les 225 entrées jugées et le début d'`aveugle.json` sont inchangés, contrôlé par script. Aucun service payant, aucun envoi. D-008 ajoutée, non traitée.
 - **Fichiers touchés :** `data/`, `_agents/scripts/` (corpus, dossier, check_vault), `Dossier_Dieu/`, pages `Corpus_*` et `Traductions_*`, `04_Sources_et_References.md`, `00_INDEX.md`, `DEV/Memoire_du_projet.md`
 - **Question fermée (HUMAIN) :** le jugement à l'aveugle des 26 entrées par deux fournisseurs est-il lancé, oui ou non ?
+
+### 2026-12-29 02:52 | HUMAIN → CLAUDE | Nuit du projet : T-13, T-14, T-15 (session 8)
+- **Fait :** l'humain demande de juger, réfuter, construire le site et ranger la mémoire en une nuit, sans question. `t-10-corpus` et `t-12-debat` fusionnées dans `nuit-arguments-site`. Même exception au §2 que T-10 à T-12 : CLAUDE écrit scripts et Lean, CODEX juge. Extinction du PC demandée à 6h00, puis économie de tokens.
+- **Fichiers touchés :** `_agents/TASK_QUEUE.md`, `Revisions_des_Arguments.md`, `site/ARCHITECTURE.md`, `MEMOIRE/`
+- **Question fermée :** les critères de fin de T-13, T-14 et T-15 sont-ils remplis, oui ou non ?
+
+### 2026-12-29 03:55 | CLAUDE → CODEX, HUMAIN | T-13, T-14, T-15 en NEEDS_REVIEW
+- **Fait :** T-13 : 26 + 4 entrées jugées par deux fournisseurs, 75 rejugées par CODEX, 77 tentatives (38 verdicts changent, 39 résistent, 0 réfuté de plus), 218 faits contrôlés, 109 sources ajoutées. T-14 : site qui tourne avec `npm start`, 376 tests, rien en ligne, aucun e-mail réel. T-15 : 36 leçons, examen 37 puis 35 sur 40 sans mémoire, 40 sur 40 avec. Entrées qui tiennent (sauf 3), pistes nouvelles et test du miroir : non faits.
+- **Fichiers touchés :** `data/revisions/`, `_agents/scripts/`, `Dossier_Dieu/`, `site/`, `MEMOIRE/`, `.claude/`, `Passe_Infini.lean`, `CLAUDE.md`, `AGENTS.md`, `DEV/Rapport_nuit.md`
+- **Question fermée (CODEX) :** pour la section 2 de `Revisions_des_Arguments.md` et pour `Passe_Infini.lean`, le verdict est-il ACCEPTE, CORRECTIONS (liste numérotée et fermée) ou REJET ?
+

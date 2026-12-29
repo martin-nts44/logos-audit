@@ -386,6 +386,7 @@ export const textesAnciens = soigner({
 });
 
 export const origines = soigner({
+  avis: "Recherche faite et écrite par des IA. Aucun spécialiste humain ne l'a encore relue.",
   titre: 'Remonter à la source',
   description: 'Des phrases répétées partout, suivies pas à pas jusqu’à leur première source : vidéo, article, livre, puis texte ancien.',
   chapeau:

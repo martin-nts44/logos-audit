@@ -80,7 +80,7 @@ const titre = deux ? `${typo(deux[0].titre)} et ${typo(deux[1].titre)}` : t.titr
               <div class="rang">
                 {deux.map((x) => (
                   <div>
-                    <p class="qui petit">{typo(x.titre)}</p>
+                    <p class="qui petit"><b>{camps[x.camp].phrase} :</b> {typo(x.titre)}</p>
                     <p><Riche texte={r.lire(x)} sauf={x.id} /></p>
                   </div>
                 ))}

@@ -27,7 +27,7 @@ const phrase =
     <nav class="fil" aria-label="Fil d'Ariane"><ol><li><a href="/origines">{t.titre}</a></li></ol></nav>
     <header class="page-tete">
       <h1>{typo(f.affirmation)}</h1>
-      <p class="chapeau"><Riche texte={f.resume} sauf={f.id} /></p>
+      <p class="petit">{t.avis}</p>
     </header>
 
     <section class="etabli" aria-label="Ce qui est établi, ce qui ne l'est pas">
@@ -44,6 +44,7 @@ const phrase =
     <section class="section">
       <h2>{t.schema}</h2>
       <p class="prose phrase">{typo(phrase)}</p>
+      <p class="prose"><Riche texte={f.resume} sauf={f.id} /></p>
       <SchemaSources chaine={f.chaine} />
       <p class="petit note">Chaque numéro renvoie à la liste ci-dessous. Les sources sont dans l’ordre de l’enquête.</p>
     </section>

@@ -96,7 +96,7 @@ test.describe('XSS', () => {
     // Retour avec erreurs : la saisie est réaffichée dans le formulaire.
     const texte = `${texteNeuf()} ${PIEGES.join(' ')}`;
     await remplir(page, { texte, source: PIEGES[1], pseudo: '"><svg onload=alert(1)>', courriel: 'a@b' });
-    await page.evaluate(() => document.querySelector<HTMLFormElement>('[data-proposer]')!.submit());
+    // remplir() a déjà envoyé le formulaire (« a@b » passe le contrôle du navigateur, pas celui du serveur). Un second envoi forcé ici tombait parfois pendant le changement de page.
     await expect(page.locator('[data-erreurs]')).toBeVisible();
     await expect(page.locator('[name=texte]')).toHaveValue(texte);
     await propre(page, 'formulaire réaffiché');
