@@ -34,7 +34,7 @@ Rien n'est en ligne aujourd'hui, et aucun e-mail ne part. Ce document dit ce qu'
 | Ensuite | **0,25 € les 1 000** | 10 € par mois pour 10 000 | 9 $ par mois à partir de 5 000 ; prix en euros **non vérifié** (page affichée en dollars) |
 | Données | Nuage européen de Scaleway | « Partenaire européen » | « Hébergé dans l'UE » |
 
-Une proposition demande trois ou quatre e-mails. 300 par mois suffisent donc pour environ 80 propositions. **Mon conseil : Scaleway**, sans abonnement. Brevo est surtout un outil de publicité : s'il est choisi, coupez le suivi des ouvertures et des clics.
+Une proposition demande deux à quatre e-mails. 300 par mois suffisent donc pour au moins 75 propositions. **Mon conseil : Scaleway**, sans abonnement. Brevo est surtout un outil de publicité : s'il est choisi, coupez le suivi des ouvertures et des clics.
 
 Il faudra écrire la classe d'envoi dans `src/lib/courriels/transport.ts` (la boîte locale montre la forme attendue), et garder la clé dans une variable d'environnement, jamais dans Git.
 

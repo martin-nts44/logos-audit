@@ -4,7 +4,7 @@ Contrôles faits le 2026-12-29 par un agent IA, sur le PC, avec des serveurs de 
 
 ## Ce qui est protégé, et par quel test
 
-Tests dans `tests/e2e/securite.spec.ts`. Lancer : `bash tests/outils/tout.sh securite`. Dernier passage, le 2026-12-29 à 3h35 : 28 sur 28.
+Tests dans `tests/e2e/securite.spec.ts`. Lancer : `bash tests/outils/tout.sh securite`. Dernier passage, le 2026-12-29 à 3h42 : 28 sur 28.
 
 | Attaque | Protection | Essayé |
 | :--- | :--- | :--- |
@@ -28,7 +28,7 @@ Tests dans `tests/e2e/securite.spec.ts`. Lancer : `bash tests/outils/tout.sh sec
 
 ## Ce qui n'est pas protégé
 
-1. **Une attaque par saturation.** Les limites comptent par adresse. Mille machines les contournent. Seul l'hébergeur ou un service devant le site peut aider.
+1. **Une attaque par saturation.** Les limites comptent par adresse. Mille machines les contournent. La page `/arguments?q=…` n'a aucune limite, contrairement à `/api/recherche` (240 par minute) : la recherche la plus lourde trouvée prend 34 ms, donc une trentaine par seconde occupent tout le site (`tests/outils/recherche-lente.mjs`). Seul l'hébergeur ou un service devant le site peut aider.
 2. **L'injection d'ordres pour une IA n'est pas « réglée ».** L'export est propre, mais aucune étiquette n'empêche à coup sûr une IA d'obéir à un texte. Un humain doit relire les verdicts avant de les importer, et les juges ne doivent avoir ni outil ni accès à Internet pendant ce travail.
 3. **Une copie de la base.** Les textes, les e-mails en attente et, pendant 7 jours, les messages avec leurs liens de confirmation, de suivi et d'effacement y sont lisibles. L'empreinte des jetons ne protège donc pas ces liens-là. Il faut chiffrer le disque et les sauvegardes.
 4. **Un seul mot de passe** pour toute l'administration, sans second facteur. Prendre celui que fabrique `npm run admin:motdepasse -- --hasard`. En ligne, limiter aussi `/admin` à votre adresse chez l'hébergeur.

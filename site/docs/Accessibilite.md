@@ -2,7 +2,7 @@
 
 **Aucune personne handicapée n'a essayé le site. Aucun vrai lecteur d'écran n'a été utilisé.** Tout ce qui suit vient de programmes. Ils voient bien les fautes de code ; ils ne savent pas si une page est agréable ou claire. On ne peut donc pas écrire « site conforme » : on peut écrire « aucune faute connue des tests automatiques ».
 
-Dernier passage, le 2026-12-29 à 3h35 : **218 contrôles d'accessibilité sur 218 réussis**, et 120 contrôles de pages sur 120. Défauts trouvés cette nuit puis corrigés : élément actif qui sortait de l'écran au clavier sur téléphone, mots arabes, hébreux et grecs annoncés dans la mauvaise langue, menu trop large en très grand texte, identifiants en double.
+Dernier passage, le 2026-12-29 à 3h42 : **218 contrôles d'accessibilité sur 218 réussis**, et 120 contrôles de pages sur 120. Défauts trouvés cette nuit puis corrigés : élément actif qui sortait de l'écran au clavier sur téléphone, mots arabes, hébreux et grecs annoncés dans la mauvaise langue, menu trop large en très grand texte, identifiants en double.
 
 ## Ce qui est testé à chaque fois
 
