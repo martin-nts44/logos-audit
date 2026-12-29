@@ -1,0 +1,442 @@
+[
+ {
+  "id": "O-163",
+  "resume": "L'attaque voit un saut de « agir pour la récompense » à « toute la morale religieuse ». La défense répond que la doctrine admet ce motif au lieu de le rejeter.",
+  "reponse": "Agir seulement pour une récompense, c'est bien du calcul. Mais l'argument en tire que la religion réduit la morale à ce calcul, et cela ne suit pas. La loi punit le meurtre ; cela ne prouve pas que chacun s'en abstient par peur de la prison. De même, croire au ciel ne dit pas pourquoi on aide son voisin. L'argument compare aussi le meilleur incroyant au croyant le plus intéressé. Surtout, ces religions ont fait la même critique : Antigone de Sokho, un sage cité dans la Mishna, demande de servir comme des serviteurs qui n'attendent pas de récompense, et Basile de Césarée place l'amour du bien au-dessus de la peur et de l'intérêt. Reste un reproche juste contre ceux qui font obéir par la peur de l'enfer.",
+  "replique": "L'idéal est beau, mais la doctrine officielle ne s'arrête pas là. Le concile de Trente condamne celui qui dirait que le juste pèche en faisant le bien en vue d'une récompense éternelle. Le Catéchisme appelle « don de Dieu » le regret né de la peur de l'enfer, et dit qu'il prépare au pardon dans la confession. Dans la Mishna aussi, un autre sage promet une grande récompense, au chapitre qui suit la phrase d'Antigone. La peur et l'intérêt sont donc des motifs reconnus, pas de simples abus de prédicateurs. Le Catéchisme juge lui-même ce regret « imparfait » : il donne raison à l'objection sur la valeur du motif. Que l'incroyant ait aussi des motifs mêlés ne change rien : chez lui non plus, ce n'est pas le calcul qui rend bon.",
+  "attaque": "Les deux premières phrases parlent d'un mobile (agir pour la récompense) ; la conclusion parle de toute la morale religieuse. Le « donc » saute de l'un à l'autre. (type : logique, force : decisive)",
+  "defense": "Une action faite pour gagner le ciel ou éviter l'enfer relève du calcul : si la récompense disparaissait, le motif disparaîtrait aussi. Elle peut être utile et juste, elle ne montre pas la bonté de celui qui agit. Or la doctrine chrétienne ne se contente pas de tolérer ce motif : elle l'admet, le défend et s'en sert. Dans la mesure où la religion motive ainsi, elle rend les gens prudents, pas bons.",
+  "limite": "« La religion ramène donc la morale à un marché » est trop large. L'idéal enseigné est l'amour, et Trente suppose que le but principal reste la gloire de Dieu. L'argument atteint un motif admis, pas toute la morale religieuse, et il ne dit rien de l'existence de Dieu. L'idée que l'incroyant agit « plus moralement » ne vaut que s'il agit vraiment sans intérêt.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La Mishna demande de servir Dieu sans attendre de récompense.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Dans la Mishna, un sage, Antigone de Sokho, demande de servir comme des serviteurs qui n'attendent pas de récompense, et il ajoute : « que la crainte du Ciel soit sur vous ». C'est la maxime d'un sage, pas la position de toute la Mishna : au chapitre suivant du même traité, Rabbi Tarfon promet au contraire une grande récompense (2,15-16). Le mot hébreu pras désigne, selon Maïmonide, un cadeau de faveur, distinct du salaire dû (sakhar).",
+    "url": "https://www.sefaria.org/api/texts/Pirkei_Avot.1.3?context=0"
+   },
+   {
+    "fait": "Le Catéchisme, citant Basile, oppose l'esclave (peur) et le mercenaire (salaire) à l'enfant qui obéit pour le bien lui-même.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Le Catéchisme, citant Basile, distingue l'esclave qui craint le châtiment, le mercenaire qui cherche la récompense et l'enfant qui obéit « pour le bien lui-même et l'amour de celui qui commande ».",
+    "url": "https://www.vatican.va/archive/FRA0013/__P60.HTM"
+   },
+   {
+    "fait": "Le concile de Trente condamne l'idée que le juste pèche quand il fait le bien en vue d'une récompense éternelle.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le canon 31 condamne l'idée que le juste pèche quand il fait le bien en vue d'une récompense éternelle. Le chapitre 11 de la même session précise que ce but accompagne le but principal, la gloire de Dieu ; le canon 26 dit que le juste doit espérer cette récompense.",
+    "url": "https://www.papalencyclicals.net/councils/trent/sixth-session.htm"
+   },
+   {
+    "fait": "Le Catéchisme appelle don de Dieu la contrition « imparfaite », née aussi de la peur de la damnation, et dit qu'elle dispose au pardon dans le sacrement.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le Catéchisme appelle don de Dieu la contrition « imparfaite », née de la laideur du péché ou de la peur de la damnation et des autres peines. Elle dispose à recevoir le pardon dans le sacrement, mais, seule, elle n'obtient pas le pardon des péchés graves.",
+    "url": "https://www.vatican.va/archive/ENG0015/__P4D.HTM"
+   }
+  ],
+  "sources": [
+   "S-3001",
+   "S-3002",
+   "S-3003",
+   "S-3004"
+  ]
+ },
+ {
+  "id": "O-172",
+  "resume": "L'attaque sépare l'usage d'une image et son origine. La défense abandonne « ce Dieu-là ressemble à une invention » et garde la critique de l'image, texte de Pie XI à l'appui.",
+  "reponse": "L'argument mélange deux questions. Une image a-t-elle servi à dominer les femmes ? Souvent, oui. Vient-elle pour autant d'une invention des hommes ? L'usage d'une idée ne dit pas son origine, ni si elle est vraie. Des spécialistes féministes préviennent d'ailleurs qu'un symbole peut aussi renverser l'ordre social au lieu de le copier. Le tableau est aussi trop simple : le Coran n'appelle pas Dieu « Père » et dit que rien ne lui ressemble. La Bible, elle, fait dire à Dieu « je suis Dieu, et non pas un homme », et le compare à une mère qui console. La critique des institutions réservées aux hommes tient toujours ; le passage à l'invention, non.",
+  "replique": "L'argument n'a pas besoin de prouver que Dieu est inventé : il vise l'image et ce qu'elle autorise. Sur ce point, la défense par le « mauvais usage » résiste mal. En 1930, Pie XI enseigne la « primauté du mari » et la « soumission » de la femme, et tire l'argument du parallèle entre le mari et le Christ. Il appelle cette structure une loi « établie et confirmée par Dieu ». C'est un pape qui parle, pas un prédicateur isolé. Et corriger la théorie sans changer les mots laisse agir l'image : les fidèles entendent chaque jour Père, Seigneur et Roi, rarement la note qui précise que Dieu n'a pas de sexe.",
+  "attaque": "La dernière phrase (« ce Dieu-là ressemble à une invention ») déduit l'origine d'une image de l'usage qu'on en a fait. Et « Père » n'est pas commun aux religions monothéistes : le Coran refuse ce langage. (type : logique, force : forte)",
+  "defense": "Dire en théorie que Dieu n'est ni homme ni femme, puis le nommer presque toujours au masculin, a servi à justifier l'autorité des hommes. Ce n'est pas un simple mauvais usage : des textes officiels ont présenté la primauté du mari comme une loi établie par Dieu, sur le modèle du Christ chef de l'Église. Cette image de Dieu porte donc la marque des sociétés d'hommes qui l'ont façonnée, et elle ne mérite pas l'autorité qu'on lui donne.",
+  "limite": "Je ne peux pas sauver la dernière phrase, « ce Dieu-là ressemble à une invention », si elle vise Dieu lui-même : l'usage injuste d'une image ne prouve pas l'inexistence de ce qu'elle désigne. Il faut la limiter à l'image. Pour le refus d'ordonner des femmes, Rome s'appuie sur le fait que le Christ était un homme, pas sur un Dieu masculin : le lien est donc indirect.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La source de l'entrée met en garde contre un lien de cause à effet simple entre un symbole religieux et l'ordre social.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "La SEP juge risqué de poser un lien de cause à effet simple et à sens unique entre un symbole religieux et la société. Elle dit que l'image du Dieu Père a servi à la fois à refléter et renforcer l'ordre social et à lui résister ; elle ne nie donc pas ce premier effet.",
+    "url": "https://plato.stanford.edu/entries/feminist-religion/"
+   },
+   {
+    "fait": "En 1930, Pie XI enseigne la primauté du mari et la soumission de la femme, en citant le parallèle entre le mari et le Christ.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "En 1930, Pie XI enseigne la primauté du mari et la soumission de la femme, en citant Éphésiens 5 (« le mari est la tête de la femme, comme le Christ est la tête de l'Église »). Il y met des limites : la femme garde sa liberté et sa dignité, n'a pas à obéir à une demande contraire à la raison, et dirige la famille si le mari manque à son devoir.",
+    "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19301231_casti-connubii.html"
+   }
+  ],
+  "sources": [
+   "S-330",
+   "S-3005"
+  ]
+ },
+ {
+  "id": "O-140",
+  "resume": "Aucune erreur décisive trouvée contre « chaque lettre est de l'auteur nommé ». La critique porte seulement sur le mot « tromperie ».",
+  "reponse": "Sur la question « qui a écrit ? », l'argument est sérieux et je n'y trouve pas d'erreur décisive. Il va plus vite sur la question « était-ce mentir ? ». Que des lettres ne soient pas de Paul ou de Pierre ne dit pas encore pourquoi on y a mis leur nom. Les historiens distinguent des cas : certains auteurs voulaient tromper, d'autres prolongeaient ou interprétaient la pensée d'un maître. Il faut donc le montrer lettre par lettre. Les cas ne se valent pas non plus : le doute est fort pour 2 Pierre et pour les lettres à Timothée et à Tite, bien moins net pour d'autres, comme 2 Thessaloniciens. « Écrit par un autre » est souvent probable ; « donc tromperie indigne » reste à prouver.",
+  "replique": "Supposons que ce soit une convention : l'auteur nommé n'est alors pas l'auteur réel, et l'argument a déjà gagné sur sa cible. Elle n'était d'ailleurs pas toujours acceptée. Tertullien raconte, vers l'an 200, qu'un prêtre d'Asie perdit sa charge après avoir avoué qu'il avait composé les Actes de Paul, « par amour de Paul ». Et l'auteur de 2 Pierre ne prolonge pas seulement une pensée : il se dit témoin de la Transfiguration. Quant au style, 2 Pierre n'en dépend pas : son contenu, ses emprunts à Jude et les doutes des anciens suffisent. C'est pourquoi la déclaration de Chicago, qui défend une Bible sans erreur, interdit de rejeter les auteurs que les textes se donnent.",
+  "attaque": "Pas d'erreur décisive : contre l'idée que chaque lettre est de l'auteur nommé, un seul cas solide suffit, et 2 Pierre en est un bon candidat. Seule la dernière phrase va trop loin. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Une seule lettre mal attribuée suffit contre l'idée que chaque lettre vient de l'auteur qu'elle nomme, et 2 Pierre est ce cas. Le doute ne repose pas sur le style seul : elle parle des Pères comme d'une génération déjà morte, connaît une collection des lettres de Paul, dépend de la lettre de Jude, et son attribution fut longtemps contestée dans l'Église ancienne. Même l'introduction de la Bible des évêques catholiques américains la présente comme écrite sous un nom d'emprunt.",
+  "limite": "« Tromperie » et « indigne d'un livre inspiré » ne sont pas démontrés pour chaque lettre : c'est un jugement discuté. Pour 2 Thessaloniciens, Colossiens et Éphésiens, le débat reste ouvert, et les ordinateurs ne le règlent pas. Le texte de Tertullien vise surtout un écrit qui laissait une femme enseigner et baptiser ; il ne prouve pas à lui seul que tout faux nom était puni.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Toute pseudépigraphie ancienne n'est pas un faux, même si certains auteurs voulaient tromper.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon Olivia Stewart Lester, certains auteurs anciens écrivaient sous un faux nom pour tromper, mais on ne peut pas appeler « faux » toute la pseudépigraphie : elle servait souvent à interpréter une figure ou un texte du passé.",
+    "url": "https://www.bibleodyssey.org/articles/pseudepigraphy/"
+   },
+   {
+    "fait": "L'introduction à 2 Pierre publiée par les évêques catholiques des États-Unis constate un large accord des spécialistes sur le nom d'emprunt.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "L'introduction à 2 Pierre, sur le site des évêques catholiques des États-Unis, constate un large accord des spécialistes modernes : la lettre est d'un auteur plus tardif qui l'a attribuée à Pierre « selon une convention littéraire répandue à l'époque ». La source parle donc de nom d'emprunt, pas de tromperie.",
+    "url": "https://bible.usccb.org/bible/2peter/0"
+   },
+   {
+    "fait": "Tertullien rapporte qu'un prêtre d'Asie, auteur d'un écrit circulant sous le nom de Paul, fut démis de sa charge après avoir avoué.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Tertullien rapporte qu'un prêtre d'Asie, auteur des Actes de Paul (un récit sur Paul, avec l'histoire de Thècle), fut confondu, avoua l'avoir fait par amour pour Paul et quitta sa charge (latin loco decessisse, que les traducteurs rendent par « fut démis »). Le latin édité par Evans dit « Acta Pauli, quae perperam scripta sunt » ; « sous le nom de Paul » vient de la traduction ANF. Tertullien le cite contre ceux qui s'appuient sur Thècle pour laisser des femmes enseigner et baptiser.",
+    "url": "https://www.tertullian.org/articles/evans_bapt/evans_bapt_text_trans.htm"
+   }
+  ],
+  "sources": [
+   "S-301",
+   "S-3006",
+   "S-3007"
+  ]
+ },
+ {
+  "id": "O-109",
+  "resume": "Aucune erreur décisive trouvée. L'indice des premières tablettes est remplacé par un plus solide : les matériaux du récit et le peuplement ancien de la Terre.",
+  "reponse": "Contre une tour de Babel datée par la Bible hébraïque, l'argument est solide : des tablettes d'Ebla, vers 2500 à 2250 avant notre ère, notent déjà deux langues très différentes. Mais il prouve moins que sa dernière phrase. Tout repose sur la date. Or les manuscrits ne sont pas d'accord : entre le Déluge et Abraham, le texte grec compte près de huit siècles de plus que l'hébreu. Et des langues « sans parenté connue » peuvent avoir une parenté trop ancienne pour être vue : cette ignorance ne prouve pas des origines séparées. L'argument écarte donc une Babel tardive, pas toute origine commune des langues. Pour la lecture littérale courante, cela suffit.",
+  "replique": "Reculer la date ne marche pas, car ce ne sont pas les généalogies qui datent la scène, ce sont ses matériaux. Briques cuites, bitume comme mortier et haute tour vont ensemble en Mésopotamie vers 3500 av. J.-C., pas des dizaines de milliers d'années plus tôt. Paul Seely, chercheur chrétien, publié dans une revue de théologie protestante, en conclut lui-même que l'événement arrive trop tard pour être l'origine de toutes les langues. Limiter « toute la terre » à une région, ou lire le récit comme une leçon sur l'orgueil, est possible. Mais dans les deux cas on ne soutient plus que les langues du monde viennent de Babel : c'est tout ce que l'objection affirme.",
+  "attaque": "Pas d'erreur décisive contre la lecture littérale datée par les généalogies hébraïques. Mais la conclusion générale (« pas d'événement unique ») dépend de cette date, et « sans parenté connue » ne veut pas dire « sans parenté ». (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Genèse 11 situe la scène dans une ville de Babylonie, avec briques cuites, bitume et haute tour. L'archéologie ne connaît pas cet ensemble avant 3500 av. J.-C. environ. Or, à cette date, des humains vivaient déjà depuis des millénaires en Australie, en Europe et en Amérique, et parlaient des langues différentes. Un événement à Babel arrive donc trop tard pour être l'origine de toutes les langues.",
+  "limite": "Il faut réécrire le passage sur l'écriture : la langue des toutes premières tablettes est discutée, et cet indice est moins fort que les matériaux et le peuplement ancien de la Terre. L'argument n'atteint ni la leçon du récit, ni un souvenir local, ni une langue mère très ancienne, que la linguistique ne peut ni prouver ni exclure.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Du Déluge à Abraham, le texte hébreu donne 292 ans, le samaritain 942 et le grec 1 072.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Du Déluge à la naissance d'Abraham, en additionnant les âges des pères, on obtient 292 ans dans le texte hébreu, 942 dans le samaritain et 1 072 dans le grec.",
+    "url": "https://asa3.org/ASA/PSCF/2003/PSCF12-03Hill.pdf"
+   },
+   {
+    "fait": "Un chercheur évangélique conclut que l'événement décrit est trop récent pour expliquer toutes les langues.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Si l'on prend Genèse 11 comme le compte rendu exact d'un événement, conclut Paul Seely, l'archéologie le place trop tard pour qu'il soit l'origine de toutes les langues. Il propose d'y voir une parole de Dieu adaptée aux idées de l'époque (l'« accommodation » de Calvin).",
+    "url": "https://www.galaxie.com/article/wtj63-1-03"
+   },
+   {
+    "fait": "Tour, ville, brique cuite et bitume donnent une date qui ne remonte pas avant 3500 av. J.-C. environ, alors que les humains étaient déjà dispersés depuis des millénaires.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon Seely, la ziggourat, la ville, la brique cuite et le bitume indiquent que la tour ne remonte pas avant 3500 av. J.-C. environ ; or, à cette date, les humains étaient dispersés sur toute la terre depuis des millénaires et parlaient déjà beaucoup de langues.",
+    "url": "https://www.asa3.org/ASA/PSCF/2007/PSCF3-07Seely.pdf"
+   }
+  ],
+  "sources": [
+   "S-270",
+   "S-3008",
+   "S-3009"
+  ]
+ },
+ {
+  "id": "O-132",
+  "resume": "L'attaque montre que l'ordre de rester à Jérusalem, « le premier soir », n'est pas daté par Luc. La défense déplace le poids sur la phrase dite aux femmes, changée de Marc à Luc.",
+  "reponse": "Deux récits se contredisent quand ils ne peuvent pas être vrais ensemble, pas quand l'un omet ce que l'autre raconte. Or le point le plus fort de la liste vacille. Lu seul, le chapitre de Luc semble placer l'ordre de rester à Jérusalem le premier soir, mais il ne donne pas de date. Le même auteur, au début des Actes, parle de quarante jours d'apparitions et place cet ordre peu avant la Pentecôte. Un voyage en Galilée entre-temps reste donc possible. Et chez Jean, Marie dit « nous ne savons où ils l'ont mis » : elle n'était sans doute pas seule. Le silence des femmes chez Marc, face à Matthieu où elles courent prévenir, reste la vraie difficulté pour qui défend l'exactitude de chaque détail.",
+  "replique": "Un récit peut taire un détail. Mais ici, une phrase change de sens. Chez Marc, le messager annonce que Jésus « vous précède en Galilée : c'est là que vous le verrez ». Chez Luc, la Galilée n'est plus un rendez-vous, c'est un souvenir : « il vous a parlé, lorsqu'il était encore en Galilée ». Et chez Luc, les femmes racontent tout, et les apparitions ont lieu à Jérusalem et tout près. La plupart des spécialistes pensent que Luc connaissait Marc : l'écart ressemble donc à une réécriture, pas à deux souvenirs mêlés. On peut toujours imaginer une suite de scènes qui sauve chaque verset. Mais cette méthode accorderait presque n'importe quels récits, et elle ne montre pas que ceux-ci sont exacts.",
+  "attaque": "Le point le plus net, l'ordre de rester à Jérusalem donné « le premier soir », n'est pas daté par Luc, et le même auteur le place dans les Actes au cours de quarante jours. (type : fait, force : forte)",
+  "defense": "Les récits ne diffèrent pas seulement par des oublis : ils donnent des consignes et des réactions difficiles à réunir. Chez Marc, les femmes ne disent rien à personne ; chez Matthieu, elles courent prévenir les disciples. Chez Marc et Matthieu, il faut aller en Galilée pour voir Jésus ; chez Luc, il apparaît à Jérusalem et dit d'y rester. L'idée que chaque détail est exact ne tient qu'en ajoutant des scènes qu'aucun Évangile ne raconte.",
+  "limite": "Une contradiction logique stricte n'est pas prouvée : une harmonisation reste possible, au prix d'ajouts. L'argument n'atteint pas une inerrance souple, qui admet que les évangélistes arrangent leurs récits. Il ne montre pas non plus que la résurrection n'a pas eu lieu : l'accord sur le tombeau vide et sur Marie de Magdala demeure.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "L'auteur de Luc place l'ordre de ne pas quitter Jérusalem dans une période de quarante jours, peu avant la Pentecôte.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Actes 1,3 parle d'apparitions pendant quarante jours ; l'ordre de ne pas quitter Jérusalem suit au verset 4, sans date propre, et le verset 5 annonce le baptême de l'Esprit « dans peu de jours » (grec : « après pas beaucoup de jours »). L'auteur place donc l'ordre vers la fin de cette période, peu avant la Pentecôte.",
+    "url": "https://bolls.life/get-text/FRLSG/44/1/"
+   },
+   {
+    "fait": "Luc 24,49 donne l'ordre sans date, juste avant le récit de l'Ascension.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Luc 24,49 ne porte pas de date et précède de peu l'Ascension (24,50-51). Mais le récit s'enchaîne sans coupure depuis le jour de la résurrection : « ce même jour » (v. 13), « à l'heure même » (v. 33), « tandis qu'ils parlaient » (v. 36). Lu seul, le chapitre place donc l'ordre le premier soir ; l'intervalle de quarante jours ne vient que d'Actes 1,3.",
+    "url": "https://bolls.life/get-text/FRLSG/42/24/"
+   },
+   {
+    "fait": "Chez Marc, l'ange donne rendez-vous en Galilée et les femmes ne disent rien ; chez Luc, la Galilée devient le lieu d'une parole passée.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Chez Marc, un « jeune homme » en robe blanche (grec neaniskos, et non « ange ») annonce que Jésus précède les disciples en Galilée, et les femmes ne disent rien à personne. Chez Luc, deux hommes rappellent une parole dite par Jésus « lorsqu'il était encore en Galilée », sans rendez-vous là-bas, et les femmes racontent tout (24,9). Dire que la Galilée « devient » autre chose suppose que Luc a retouché Marc : c'est une interprétation, pas le texte.",
+    "url": "https://www.biblegateway.com/passage/?search=Luc+24%3A6-7%3B+Marc+16%3A7-8%3B+Luc+24%3A49%3B+Actes+1%3A4%3B+Matthieu+28%3A8-10%3B+Jean+20%3A1-2&version=LSG"
+   },
+   {
+    "fait": "Chez Matthieu, les femmes courent prévenir les disciples.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Chez Matthieu, les femmes quittent le tombeau avec crainte et grande joie et courent porter la nouvelle aux disciples ; Jésus vient à leur rencontre en chemin.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthieu+28%3A8&version=LSG"
+   }
+  ],
+  "sources": [
+   "S-3010",
+   "S-3011",
+   "S-3012",
+   "S-3013"
+  ]
+ },
+ {
+  "id": "O-141",
+  "resume": "L'attaque lit « tout cela » comme les signes, pas la venue. La défense s'appuie sur Matthieu 16 et sur des théologiens chrétiens qui jugent le délai difficile à nier. Le contrôle a montré que le grec ne tranche pas.",
+  "reponse": "Tout dépend de ce que désigne « tout cela ». Juste avant, Jésus dit : « quand vous verrez ces choses arriver, sachez qu'il est proche ». Ces choses seraient donc les signes, pas la venue elle-même. Au début du chapitre, des mots grecs très proches visent d'abord la ruine du Temple, arrivée en 70, dans cette génération. Ces mots sont courants, et la lecture reste discutée. Puis Jésus change de sujet : « ce jour », personne ne le connaît, pas même le Fils. Lewis avouait bien son embarras, mais il y voyait aussitôt une forte preuve de l'honnêteté des Évangiles. Enfin, Paul écrit « nous les vivants », puis « soit que nous veillions, soit que nous dormions » : il ne fixe pas de date. Marc 9.1, juste après l'annonce d'une venue avec les anges, reste difficile.",
+  "replique": "La lecture par l'année 70 explique bien la chute du Temple, mais pas le reste. Chez Matthieu, la même phrase annonce que chacun sera jugé selon ses œuvres, juste avant de promettre que certains auditeurs le verront. Ignorer « le jour et l'heure » n'annule pas un délai : on peut ne pas connaître la date et affirmer qu'elle viendra du vivant de cette génération. Reste la prophétie conditionnelle. Mais les théologiens chrétiens qui la défendent, autour de Christopher Hays, jugent eux-mêmes difficile d'éviter le point de l'objection : Jésus a annoncé la fin pour cette génération, et cela n'est pas arrivé. La condition est leur explication de l'échec ; elle n'est pas écrite dans ces versets.",
+  "attaque": "« Tout cela » (Marc 13,30) est lu comme incluant la venue du Fils de l'homme, alors que le verset d'avant emploie les mêmes mots pour les signes qui la précèdent. Et la citation de Lewis est coupée de sa conclusion. (type : contresens, force : forte)",
+  "defense": "Dans les Évangiles, Jésus fixe un délai : certains auditeurs ne mourront pas avant la venue du royaume, et « cette génération » verra tout cela. Matthieu précise de quoi il parle : le Fils de l'homme vient avec ses anges et « rendra à chacun selon ses œuvres », « aussitôt après » la détresse. Ce jugement de tous n'a pas eu lieu dans le délai. Telle qu'elle est écrite, l'annonce ne s'est pas réalisée.",
+  "limite": "L'argument ne ferme pas la porte à une prophétie conditionnelle, que la Bible connaît ailleurs (Jonas à Ninive). Il suppose aussi que ces phrases remontent à Jésus. Il touche l'infaillibilité des annonces attribuées à Jésus, pas l'existence de Dieu, et il ne suffit pas à lui seul contre une foi qui admet un savoir humain limité (Marc 13.32).",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "En Marc 13,29, « ces choses » (tauta) précèdent la venue et l'annoncent ; en 13,4 les mêmes mots (tauta, panta) portent sur la ruine du Temple.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "En Marc 13,29, « ces choses » (tauta) précèdent la venue et montrent qu'« il » ou « c'est » proche : le grec n'a pas de sujet exprimé, « le Fils de l'homme » est ajouté par Segond. En 13,4, le premier tauta renvoie à la ruine du Temple (13,2) ; la suite, « toutes ces choses » (tauta… panta), peut viser la même chose ou davantage. L'expression entière revient en 13,30 (tauta panta), pas en 13,29. Tauta est un simple démonstratif : le même mot ne prouve pas qu'il désigne la même chose.",
+    "url": "https://bolls.life/get-text/TISCH/41/13/"
+   },
+   {
+    "fait": "Une équipe de théologiens chrétiens conclut que Jésus a annoncé la fin dans le délai d'une génération et que cela n'est pas arrivé.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "L'équipe de Hays conclut que Jésus a annoncé son retour et la fin dans le délai d'une génération, et juge difficile d'éviter la conclusion que cela ne s'est pas réalisé. Mais elle l'écrit dans un chapitre où elle dit jouer l'adversaire de l'espérance chrétienne, et elle affirme aussitôt croire qu'une explication convaincante de ce retard existe.",
+    "url": "https://ms.fortresspress.com/downloads/9781451465549_Excerpt%20from%20Chapter%201.pdf"
+   },
+   {
+    "fait": "Matthieu relie la venue promise du vivant de certains auditeurs au jugement de chacun, et la place « aussitôt après » la détresse.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Matthieu 16,27-28 place côte à côte la venue du Fils de l'homme pour rendre à chacun selon sa conduite et la promesse que certains auditeurs le verront venir dans son règne avant de mourir. Matthieu 24,29-30 met « aussitôt après » la détresse les signes dans le ciel, puis la venue sur les nuées. Que ces deux passages parlent de la même venue est une lecture naturelle, mais le texte ne le dit pas en toutes lettres.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthieu+16%3A27-28%3B+Marc+13%3A24-32%3B+Matthieu+24%3A29-34%3B+Marc+8%3A38-9%3A1&version=LSG"
+   }
+  ],
+  "sources": [
+   "S-3014",
+   "S-3015",
+   "S-3016"
+  ]
+ },
+ {
+  "id": "O-162",
+  "resume": "L'attaque accorde que la morale n'a pas besoin d'auteur, mais demande comment nous la connaissons. La défense renvoie la même question au croyant.",
+  "reponse": "Contre la phrase « sans Dieu, pas de morale », l'argument porte : il propose une autre explication sérieuse. Mais il conclut trop. Même si le mal de la torture n'a besoin d'aucun auteur, il reste à comprendre comment des êtres façonnés pour survivre en sont venus à le connaître. C'est là que Richard Swinburne, croyant, place son argument, tout en accordant que les vérités morales de base sont nécessaires. On peut donc accepter le point de départ et refuser la conclusion. Des défenseurs de la morale sans Dieu, comme David Enoch et Erik Wielenberg, reconnaissent que cette question pose un vrai problème à leur position. Enfin, dire « vrai, que Dieu existe ou non » suppose déjà ce qu'il faut montrer.",
+  "replique": "Placer Dieu à la source ne supprime pas le fait premier, cela le déplace. Si un devoir naît d'un ordre de Dieu, pourquoi faut-il obéir à Dieu ? Il faut déjà un devoir qui ne vienne pas de cet ordre. Et si l'on répond que Dieu est bon par nature, on s'arrête aussi à une vérité première. Swinburne, l'un des grands défenseurs de Dieu, l'accepte : l'existence de Dieu « ne change rien » au fait qu'il y a des vérités morales nécessaires. Pour la connaissance, la difficulté est partagée : le croyant doit déjà se fier à son sens du bien pour juger que Dieu est bon. Comprendre pourquoi la souffrance d'un autre compte demande de réfléchir, comme en mathématiques, pas de recevoir une révélation.",
+  "attaque": "La conclusion dépasse la prémisse : même si le bien et le mal n'ont besoin d'aucun auteur, la morale peut encore servir d'indice de Dieu par une autre voie, celle de notre connaissance du bien. (type : logique, force : forte)",
+  "defense": "« Torturer un enfant pour s'amuser est mal » ne dépend d'aucune décision, même divine. Si Dieu l'ordonnait, ce serait encore mal ; s'il n'existait pas, aussi. De telles vérités peuvent être premières, comme celles des mathématiques. Des croyants importants, dont le philosophe Richard Swinburne, admettent que les principes moraux de base sont nécessaires, avec ou sans Dieu. L'existence du bien et du mal ne prouve donc pas Dieu.",
+  "limite": "L'argument ne montre pas que des vérités morales sans Dieu existent vraiment, seulement que « sans Dieu, pas de morale » n'est pas établi. La façon dont nous connaissons ces vérités reste une vraie difficulté, et Swinburne y voit un indice, modeste, en faveur de Dieu. « Ni une raison d'en avoir besoin » va donc un peu trop loin.",
+  "propositions": [
+   "R-22"
+  ],
+  "controles": [
+   {
+    "fait": "Swinburne tient les vérités morales de base pour nécessaires, mais argumente à partir de la conscience morale.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Pour Swinburne, les vérités morales sont nécessaires, ou bien contingentes mais fondées sur des vérités nécessaires ; il argumente à partir du fait que nous en avons conscience. Selon la SEP, il ne juge pas cet argument très fort à lui seul : c'est un appui parmi d'autres.",
+    "url": "https://plato.stanford.edu/entries/moral-arguments-god/"
+   },
+   {
+    "fait": "Swinburne, philosophe chrétien, soutient que l'existence de Dieu ne change rien au fait qu'il y a des vérités morales nécessaires.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Swinburne écrit que l'existence de Dieu ne change rien au fait qu'il y a des vérités morales nécessaires. Il ajoute aussitôt qu'elle change beaucoup le contenu des devoirs contingents, le sérieux de la morale et la connaissance que nous en avons.",
+    "url": "https://users.ox.ac.uk/~orie0087/pdf_files/Papers%20from%20Philosophical%20Journals/Swinburne_2008-morality.pdf"
+   },
+   {
+    "fait": "Swinburne juge faible l'argument qui va des faits moraux à Dieu, mais estime que notre conscience morale demande une explication.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon la SEP, Swinburne pense que l'argument qui va des faits moraux à Dieu n'augmente que peu la probabilité de Dieu, mais que la conscience que nous avons de ces faits est surprenante et demande une explication. Même ce second argument n'apporte, à ses yeux, qu'un appui partiel.",
+    "url": "https://plato.stanford.edu/entries/moral-arguments-god/"
+   }
+  ],
+  "sources": [
+   "S-573",
+   "S-3017"
+  ]
+ },
+ {
+  "id": "O-015",
+  "resume": "Aucune erreur décisive trouvée. L'attaque conteste le passage de quelques interventions à toutes.",
+  "reponse": "L'argument va d'un cas à tous les cas. Que guérir un malade ne ruine ni la liberté ni la nature ne prouve pas qu'on puisse en dire autant d'interventions répétées contre les choix de milliers de personnes. Il suppose aussi que les miracles servent à secourir, et qu'il faudrait donc les répartir selon l'urgence. Or, dans la doctrine catholique, ils sont des signes, donnés à quelques-uns, et non le début d'un service de secours. L'objection vise surtout ceux qui voient en Dieu un dépanneur régulier. Elle garde pourtant une vraie force : un seul petit événement au bon moment aurait parfois suffi, et personne ne sait dire pourquoi il n'a pas eu lieu.",
+  "replique": "Dire que le miracle est un signe explique pourquoi il y en a peu, pas pourquoi ils tombent là plutôt qu'ailleurs. Un signe donné en arrêtant un massacre aurait parlé tout aussi clairement, et bien plus de gens l'auraient vu. Dire que les autres victimes reçoivent peut-être un bien aussi grand est possible, mais rien ne le montre pour un enfant tué. Quant aux raisons cachées, elles protègent la bonté de Dieu à un prix élevé : si nous ne pouvons pas juger une absence, nous ne pouvons pas non plus lire une guérison comme une marque d'amour. Chez un homme, presque tout le monde jugerait très grave de ne pas empêcher une atrocité quand il le peut.",
+  "attaque": "Pas d'erreur décisive. Le point faible est un passage de « certaines interventions ne ruinent rien » à « aucune ne ruinerait rien ». (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Celui qui croit aux miracles admet que Dieu peut agir dans le monde sans détruire ni la liberté ni la nature. Il ne peut donc plus expliquer par ces deux raisons l'absence de Dieu dans les pires cas. Guérir une personne et laisser faire un génocide, quand on peut empêcher les deux, demande une raison particulière. Tant qu'aucune n'est donnée, les récits de miracles rendent le problème du mal plus lourd, pas plus léger.",
+  "limite": "L'argument ne prouve pas qu'aucune raison n'existe : des raisons inconnues restent possibles. Il ne vise que le Dieu qui intervient, pas un créateur en général. Le parallèle avec un homme témoin d'un crime est contesté, car Dieu répond de l'ensemble du monde. La pensée de Wiles est ici connue par une étude universitaire, pas par son livre.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La SEP estime que cet argument d'Overall touche une certaine théologie, pas celle de beaucoup de croyants aux miracles.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "La SEP juge que cet argument d'Overall (un Dieu qui intervient devrait le faire plus souvent et plus équitablement) porte contre une certaine position théologique, mais que beaucoup de croyants aux miracles ne tiennent pas cette position. Elle n'explique pas laquelle et renvoie au débat entre Larmer et Overall ; Larmer est l'un des deux auteurs de l'article.",
+    "url": "https://plato.stanford.edu/entries/miracles/"
+   },
+   {
+    "fait": "Wiles conclut que si Dieu intervenait en une occasion moins grave, il serait coupable de n'avoir pas empêché Auschwitz.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon Jorysz, Wiles raisonne ainsi : Dieu n'est pas intervenu à Auschwitz, donc il a choisi de ne jamais intervenir ; s'il l'avait fait dans un cas moins grave, il serait coupable de n'avoir pas empêché le plus grand mal. La conclusion de Wiles est que Dieu n'intervient jamais, pas que Dieu est coupable.",
+    "url": "https://etheses.durham.ac.uk/id/eprint/5843/1/5843_3183.PDF"
+   }
+  ],
+  "sources": [
+   "S-012",
+   "S-3018"
+  ]
+ },
+ {
+  "id": "O-010",
+  "resume": "Aucune erreur décisive trouvée : les faits sont exacts, et tout repose sur l'existence d'une autre voie, ni prouvée ni exclue.",
+  "reponse": "Les faits sont justes, mais l'argument tient à une petite phrase : « alors qu'il en avait d'autres ». Personne n'a montré qu'on pouvait obtenir les mêmes êtres vivants par un chemin sans perte ; personne n'a montré le contraire non plus. Le tableau est aussi un peu forcé. Darwin précise qu'il emploie « lutte pour l'existence » dans un sens large et imagé, qui comprend la dépendance entre les êtres et le fait de laisser des descendants. Et dans la lettre même où il parle des guêpes, il dit ne pas pouvoir tout attribuer à la « force brute ». Reste que l'agonie de nombreux animaux est réelle, et que « nous ne savons pas s'il y avait mieux » n'est pas encore une explication.",
+  "replique": "Southgate pose lui-même la question : si une autre physique permet un monde sans douleur, pourquoi Dieu ne l'a-t-il pas créé tout de suite ? Il répond que, pour autant qu'on sache, seule l'évolution permet à des êtres complexes de se former sans intervention constante de Dieu. Mais le philosophe Mats Wahlberg objecte qu'un tout-puissant pourrait créer directement la copie exacte d'un pélican : ce serait un pélican, sans des millions d'années de morts. On répond que Dieu n'en aurait pas eu le plan sans l'évolution, ce qui convient mal à un Dieu qui sait tout. Il n'est donc pas besoin de prouver qu'une autre voie existait : c'est à celui qui dit « impossible » pour un tout-puissant de le montrer. Et la douleur des mammifères et des oiseaux suffit, sans compter les insectes.",
+  "attaque": "Pas d'erreur décisive : les faits cités sont exacts. Tout repose sur « alors qu'il en avait d'autres », qui est posé et non montré. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Si Dieu a choisi l'évolution, il a choisi une méthode où la faim, l'échec et la mort font le travail, bien avant toute faute humaine. Aucune liberté mal utilisée ne l'explique. Dire que c'était « la seule voie » limite beaucoup un tout-puissant qui choisit aussi les lois. Et les croyants qui espèrent un monde vivant sans souffrance admettent qu'un tel monde est possible. L'évolution est donc un indice sérieux contre un créateur à la fois tout-puissant et bon.",
+  "limite": "C'est un indice, pas une preuve : personne n'a montré qu'un autre monde donnerait exactement les mêmes biens, et la « seule voie » reste possible. La guêpe de Darwin est un exemple faible, car la conscience des chenilles est incertaine. L'argument ne touche ni un Dieu à la puissance limitée, ni ceux qui voient dans cette souffrance un monde abîmé, contraire à la volonté de Dieu.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La « seule voie » de Southgate est elle-même présentée comme une conjecture : aucun des deux camps n'a de démonstration.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Selon Messer, Southgate reconnaît qu'on ne peut pas savoir avec certitude si l'évolution était la seule voie, mais il y voit une conjecture bien informée, avec un solide appui scientifique. La source ne dit pas qu'« aucun des deux camps n'a de démonstration » : c'est une déduction de celui qui la cite.",
+    "url": "https://www.mdpi.com/2077-1444/17/2/136"
+   },
+   {
+    "fait": "Southgate pose lui-même la question d'un monde sans douleur créé dès le départ, et Wahlberg lui oppose la copie directe d'un pélican.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Southgate pose la question (pourquoi Dieu n'a-t-il pas créé dès le départ un monde sans douleur ?) et y répond aussitôt : pour autant qu'on sache, seule l'évolution permet à des créatures complexes de se former sans intervention constante de Dieu. Wahlberg lui objecte la copie directe, molécule par molécule, d'un pélican ; Sollereder, qui le cite, répond que le modèle de ce pélican vient lui-même de l'évolution.",
+    "url": "https://www.zygonjournal.org/article/id/14493/"
+   },
+   {
+    "fait": "Un théologien juge que la contrainte imposée à Dieu est supposée, et non démontrée, dans l'argument de la seule voie.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le théologien Ted Peters écrit que la contrainte imposée par l'évolution semble supposée dans l'argument de la seule voie, et non défendue pour elle-même. Il ajoute que la théodicée de Southgate ne se limite pas à cet argument.",
+    "url": "https://www.zygonjournal.org/article/id/14491/"
+   }
+  ],
+  "sources": [
+   "S-175",
+   "S-3019",
+   "S-3020"
+  ]
+ },
+ {
+  "id": "P-007",
+  "resume": "L'attaque conteste la mesure des « mondes possibles ». La défense renonce au chiffre et garde une simple comparaison entre deux explications.",
+  "reponse": "Dire qu'un monde sans lois serait « de loin le cas le plus probable » demande de compter les mondes possibles et de donner à chacun le même poids. Personne ne sait justifier ce poids, et les auteurs modernes de l'argument reconnaissent que ce principe a des objections bien connues. Sans lui, il reste une question légitime (pourquoi des lois ?), mais plus de comparaison chiffrée. La suite boite aussi : nous avons besoin de régularités pour atteindre nos buts parce que nos moyens sont limités. Une volonté assez puissante pour créer les lois pourrait viser ses buts directement. Enfin, Thomas d'Aquin raisonnait autrement : des corps sans pensée tendent vers un bien. Ce n'est pas un calcul de chances.",
+  "replique": "Pas besoin de mesurer tous les mondes possibles : il suffit de comparer. Un esprit qui a des buts donne une raison d'attendre de l'ordre ; le fait de base n'en donne aucune. Si l'on refusait toute comparaison de ce genre, on ne pourrait plus dire non plus qu'une pièce tombée mille fois sur pile est truquée. Dire que des lois « gouvernent » le monde ne fait que reculer la question : pourquoi des lois qui donnent de la régularité plutôt que du désordre ? La nature des choses explique mal des lois générales comme la conservation de l'énergie. Enfin, une explication peut être bonne sans être elle-même expliquée, sinon aucune ne le serait. Et l'ordre d'un esprit n'est pas du même genre que des régularités partout dans l'espace et le temps.",
+  "attaque": "« De loin le cas le plus probable » exige une mesure des mondes possibles que personne n'a. Et l'idée qu'une volonté « a presque toujours besoin de régularités » vient d'êtres limités comme nous, pas d'une volonté qui pourrait agir directement. (type : logique, force : forte)",
+  "defense": "La nature suit partout des lois simples et stables. Si rien ne l'explique, c'est une coïncidence immense, car il y a bien plus de façons d'être désordonné que d'être régulier. Une volonté qui poursuit des buts, quels qu'ils soient, a presque toujours besoin de régularités. L'ordre du monde s'accorde donc mieux avec une intelligence à son origine qu'avec l'absence de toute explication. C'est un indice, pas une preuve, et il ne dépend pas du détail de la physique.",
+  "limite": "La force exacte de l'indice ne peut pas être chiffrée, et ses défenseurs admettent que leur réponse au « fait de base » s'appuie sur un principe contesté. La comparaison avec la pièce est imparfaite : pour une pièce, nous connaissons les chances. L'argument ne montre pas que cet esprit est bon, unique, ou le Dieu d'une religion ; l'idée qu'« ordonner, c'est viser un bien » ne comble pas ce manque.",
+  "propositions": [
+   "R-38"
+  ],
+  "controles": [
+   {
+    "fait": "La réponse de Hildebrand et Metcalf au « fait brut » repose sur un principe d'indifférence dont ils accordent les difficultés connues.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon la SEP, la réponse de Hildebrand et Metcalf à ceux qui voient dans la régularité un fait brut repose sur un principe d'indifférence entre les mondes « humiens », dont ils accordent qu'il est exposé à des objections connues.",
+    "url": "https://plato.stanford.edu/entries/teleological-arguments/"
+   },
+   {
+    "fait": "Hildebrand et Metcalf soutiennent que les régularités sont bien plus attendues si une volonté divine existe que selon les théories rivales des lois.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon la SEP, Hildebrand et Metcalf soutiennent que les régularités sont bien plus probables si un être divin peut les vouloir que selon les théories rivales des lois ; cet être n'a pas besoin d'être le Dieu du théisme classique. La phrase qui le dit est « regularities are far more likely under divine voluntarism than under its rivals » ; l'extrait annoncé (la plupart des buts d'un esprit demandent des régularités) sert à répondre à une autre objection.",
+    "url": "https://plato.stanford.edu/entries/teleological-arguments/"
+   },
+   {
+    "fait": "Ils reprochent à la théorie des lois premières de seulement reculer la question d'un pas.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon la SEP, Hildebrand et Metcalf reprochent à la théorie de Maudlin (les lois sont premières) de reculer la question d'un pas plutôt que d'expliquer la régularité.",
+    "url": "https://plato.stanford.edu/entries/teleological-arguments/"
+   },
+   {
+    "fait": "Leur réponse au fait brut repose sur un principe d'indifférence dont ils admettent les difficultés connues.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Même fait que le n° 28 : leur réponse au fait brut repose sur un principe d'indifférence dont ils accordent qu'il est exposé à des objections connues. Les deux camps sont donc d'accord sur ce point.",
+    "url": "https://plato.stanford.edu/entries/teleological-arguments/"
+   }
+  ],
+  "sources": [
+   "S-354"
+  ]
+ },
+ {
+  "id": "P-015",
+  "resume": "L'attaque distingue l'acte de penser et ce qui est pensé. La défense cite trois philosophes du langage qui refusent aussi des contenus sans esprit, mais sans conclure à Dieu.",
+  "reponse": "Le mot « pensée » a ici deux sens. Il y a l'acte de penser, qui a lieu dans une tête, et ce qui est pensé. Si vous et moi pensons « 2 et 2 font 4 », il y a deux actes et un seul contenu. Ce qui est vrai de toute nécessité, c'est le contenu ; ce qui réclame un esprit, c'est l'acte. L'argument prend la nécessité du premier et le besoin d'esprit du second. Les auteurs modernes font cette distinction pour les pensées humaines, puis soutiennent que les contenus sont eux-mêmes des pensées de Dieu : c'est ce qu'il fallait montrer. Ils reconnaissent aussi que leur raisonnement donnerait au moins un esprit nécessaire, sans prouver qu'il n'y en a qu'un, et que ce n'est pas une preuve incontestable.",
+  "replique": "Le point le plus attaqué, « pas de contenu sans esprit », n'est pas une invention de croyants. Trois philosophes du langage réputés, Jeffrey King, Scott Soames et Jeff Speaks, refusent eux aussi l'idée d'objets qui parleraient du monde tout seuls, sans personne pour se le représenter. Soames le dit nettement : la source de ce pouvoir, ce sont les êtres qui pensent. Or des esprits comme les nôtres auraient pu ne pas exister, alors que la logique ne pouvait pas être fausse. Il faut donc choisir : nier que ces vérités existent toujours, admettre des objets qui représentent sans esprit, ou accepter un esprit nécessaire. Et la pensée d'un esprit lui appartient : une pensée nécessaire ne peut pas dépendre d'un esprit qui ne l'est pas.",
+  "attaque": "Le mot « pensée » change de sens : ce qui est nécessairement vrai, c'est un contenu ; ce qui a besoin d'un esprit, c'est l'acte de penser. Et rien ne fait passer de « au moins un esprit » à « un esprit ». (type : logique, force : forte)",
+  "defense": "Les lois de la logique sont vraies en toutes circonstances, même sans aucun humain. Être vrai, c'est représenter les choses comme elles sont, et représenter est le propre d'un esprit : une pierre ou une forme abstraite ne parle de rien. Si ces vérités sont nécessaires et si elles demandent un esprit, aucun esprit qui aurait pu ne pas exister ne peut les porter. Celui qui accepte ces points a une bonne raison d'admettre un esprit nécessaire.",
+  "limite": "Les deux premières sorties restent ouvertes, et King, Soames et Speaks ne concluent pas à Dieu : Speaks dit même que les propositions ne parlent de rien. L'argument montre au mieux qu'il existe au moins un esprit nécessaire. L'unicité, la puissance et la bonté de cet esprit demandent d'autres arguments. C'est un choix cohérent, pas une démonstration.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Les auteurs distinguent la pensée d'une personne et le contenu de cette pensée, qu'ils nomment proposition.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Dans une note, les auteurs distinguent les pensées humaines et leur contenu, par exemple des propositions. Mais leur thèse est que les propositions sont elles-mêmes des pensées, et les lois de la logique des pensées de Dieu. La distinction ne vaut donc, chez eux, que pour les pensées humaines.",
+    "url": "https://www.proginosko.com/docs/The_Lord_of_Non-Contradiction.pdf"
+   },
+   {
+    "fait": "Ils reconnaissent que l'argument donne au moins une personne nécessaire, sans prouver qu'elle est unique.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Les auteurs reconnaissent que l'argument montre au moins une personne qui existe nécessairement, et non une seule et unique. Ils y voient une conclusion compatible avec la Trinité.",
+    "url": "https://www.proginosko.com/docs/The_Lord_of_Non-Contradiction.pdf"
+   },
+   {
+    "fait": "King, Soames et Speaks rejettent tous trois l'idée de propositions qui représenteraient le monde même sans aucun sujet.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "King, Soames et Speaks rejettent tous trois l'idée de propositions qui représenteraient le monde par elles-mêmes, même sans aucun sujet. Ils n'en tirent pas la même leçon : pour Speaks, les propositions sont vraies ou fausses mais ne représentent rien. Rien dans ce passage ne conclut à un esprit nécessaire.",
+    "url": "https://ndpr.nd.edu/reviews/new-thinking-about-propositions/"
+   },
+   {
+    "fait": "Pour Soames, ce sont les êtres pensants qui sont la source de l'intentionnalité, le pouvoir d'être à propos de quelque chose.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Pour Soames, les agents (ceux qui perçoivent et pensent) sont la source de l'intentionnalité. Les propositions sont pour lui des types d'actes de pensée, que plusieurs agents peuvent répéter, et non les pensées d'un esprit particulier.",
+    "url": "https://dornsife.usc.edu/scottsoames/wp-content/uploads/sites/191/2023/11/Soames_Precis_Rethinking_Language.pdf"
+   },
+   {
+    "fait": "Anderson et Welty répondent à l'objection des esprits multiples : une pensée appartient par essence à l'esprit qui la produit.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Les auteurs répondent à l'objection des esprits contingents (dans chaque monde possible, un esprit différent, qui aurait pu ne pas exister, produirait ces pensées) : une pensée appartient par essence à l'esprit qui la produit, donc les pensées d'esprits contingents sont contingentes. Ils n'écartent pas l'idée de plusieurs esprits nécessaires : la note 33 admet que l'argument n'établit pas l'unicité.",
+    "url": "https://www.proginosko.com/docs/The_Lord_of_Non-Contradiction.pdf"
+   }
+  ],
+  "sources": [
+   "S-346",
+   "S-3021",
+   "S-3022"
+  ]
+ }
+]

@@ -212,3 +212,17 @@ Dans `lean4_skeleton`, `lake build` termine avec le code 0, sans avertissement. 
 ```
 
 Aucune ligne ne contient `sorryAx`. Les trois axiomes cités sont ceux de la logique classique de Lean. Le modèle `anderson_sans_effondrement` n'en utilise aucun.
+## Passé infini, et des parties au tout (`Passe_Infini.lean`)
+
+Écrit le 2026-12-29 pour T-13, quand un verdict dépendait d'un pas de logique. Aucun `axiom`, `sorry` ni `native_decide`. Pas encore relu par CODEX.
+
+| Théorème | Ce qu'il montre | Ce qu'il ne montre pas |
+| :--- | :--- | :--- |
+| `le_pas_ne_suit_pas` | `[PROUVÉ]` Un passé sans commencement où **chaque** instant est à un nombre fini de pas du présent est un modèle cohérent. « Pas de commencement » n'entraîne pas « une distance infinie à traverser » (P-052) | Que le passé réel est infini |
+| `compte_a_rebours`, `compte_decale` | `[PROUVÉ]` Un compte à rebours sans début peut dire chaque nombre et finir en 0. Le même compte décalé d'un jour est aussi cohérent | Pourquoi il finirait aujourd'hui : la logique laisse l'énigme entière |
+| `valide_si_premier_pas` | `[PROUVÉ]` Avec la prémisse « toute suite de pas a un premier pas », un passé sans commencement est impossible | Que cette prémisse est vraie : c'est ce qu'il fallait établir |
+| `pas_de_passage` | `[PROUVÉ]` « Chaque chose aurait pu ne pas exister » n'entraîne pas « il aurait pu ne rien y avoir » (P-008, P-010) | Que l'univers est nécessaire |
+| `passage_si_absences_se_cumulent` | `[PROUVÉ]` Le passage devient valide, pour toute liste finie de choses, si deux absences possibles sont possibles ensemble | Que cette condition est remplie dans le monde réel |
+
+`[MÉTAPHYSIQUE]` Ces résultats disent quelles prémisses il manque. Ils ne tranchent ni le commencement du monde, ni sa cause.
+
