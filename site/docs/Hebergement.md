@@ -2,7 +2,7 @@
 
 ## Aujourd'hui : en ligne chez Vercel, en lecture seule
 
-Décision du responsable, le 2026-12-29 : le site est chez Vercel, offre gratuite, à l'adresse https://logos-audit.vercel.app. Chaque envoi sur `main` le met à jour.
+Décision du responsable, le 2026-12-29 : le site est chez Vercel, offre gratuite, à l'adresse https://croire-douter-verifier.vercel.app. Chaque envoi sur `main` le met à jour.
 
 - **Tout se lit, rien ne s'envoie.** Sans `DATABASE_URL`, le site passe seul en lecture seule (`src/lib/vitrine.ts`) : pas de formulaire, pas d'administration, pas de suivi, aucun e-mail, aucune donnée gardée. « Proposer un argument » renvoie vers GitHub.
 - **Pourquoi :** un avis sur Dieu peut révéler une croyance. La partie « La loi, en France », plus bas, doit être faite et relue avant d'ouvrir le formulaire.

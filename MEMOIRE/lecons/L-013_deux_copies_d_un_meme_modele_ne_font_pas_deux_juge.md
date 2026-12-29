@@ -5,7 +5,7 @@ etat: prouve
 portee: general
 etiquettes: jugement, juges, accord, codex, claude
 date: 2026-12-29
-servi: 1
+servi: 2
 servi_le: 2026-12-29
 ---
 

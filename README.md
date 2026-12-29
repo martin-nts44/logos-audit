@@ -2,7 +2,7 @@
 
 # logos-audit
 
-**[Ouvrir le site : logos-audit.vercel.app](https://logos-audit.vercel.app)**
+**[Ouvrir le site : croire-douter-verifier.vercel.app](https://croire-douter-verifier.vercel.app)**
 
 **Peut-on prouver que Dieu existe ? Que valent les preuves, et que valent les objections ?**
 
@@ -93,7 +93,7 @@ Nous avons donné à quatre IA les mêmes 80 raisonnements, une fois avec la con
 | [`02_Domaines_Prouvables_IA/`](02_Domaines_Prouvables_IA/) | Datation, archéologie, style, manuscrits, astronomie |
 | [`03_Logique_Formelle_et_Preuves/`](03_Logique_Formelle_et_Preuves/) | Preuves vérifiées en Lean 4 et Isabelle |
 | [`04_Sources_et_References.md`](04_Sources_et_References.md) | Toutes les sources, avec ce qui a été réellement lu |
-| [`site/`](site/) | Le code du site, [en ligne ici](https://logos-audit.vercel.app). Chez vous : `cd site`, puis `npm start` |
+| [`site/`](site/) | Le code du site, [en ligne ici](https://croire-douter-verifier.vercel.app). Chez vous : `cd site`, puis `npm start` |
 | [`MEMOIRE/`](MEMOIRE/INDEX.md) | Leçons, méthodes et échecs, pour que chaque session parte plus forte |
 | [`_agents/`](_agents/) | Règles de travail, journal, revues, scripts et données |
 
