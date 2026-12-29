@@ -1,13 +1,9 @@
 ---
 import '../styles/arguments.css';
 import Base from '../layouts/Base.astro';
-import LigneArgument from '../components/LigneArgument.astro';
-import { favoris as t, pluriel } from '../lib/textes/fr.pages';
-import { trouverArgument } from '../lib/contenu';
+import { favoris as t } from '../lib/textes/fr.pages';
 
-// La liste vient du navigateur, dans l'adresse. Un numéro inconnu est ignoré.
-const ids = [...new Set((Astro.url.searchParams.get('ids') ?? '').split(',').slice(0, 300))];
-const liste = ids.map((id) => trouverArgument(id)).filter((a) => a !== undefined);
+// La liste reste dans le navigateur : c'est favoris-page.ts qui la montre.
 ---
 
 <Base titre={t.titre} description={t.description} indexer={false}>
@@ -17,20 +13,11 @@ const liste = ids.map((id) => trouverArgument(id)).filter((a) => a !== undefined
       <p class="chapeau">{t.chapeau}</p>
     </header>
     <div data-favoris-page>
-      {
-        liste.length > 0 ? (
-          <>
-            <p class="ui compte" role="status">{pluriel(liste.length, 'argument')}</p>
-            <ul class="lignes">{liste.map((a) => <LigneArgument a={a} niveau="h2" />)}</ul>
-          </>
-        ) : (
-          <div class="pile">
-            <p class="sans-js">{t.sansJs}</p>
-            <p class="si-js">{t.vide}</p>
-            <p><a class="bouton" href="/arguments">{t.parcourir}</a></p>
-          </div>
-        )
-      }
+      <div class="pile">
+        <p class="sans-js">{t.sansJs}</p>
+        <p class="si-js">{t.vide}</p>
+        <p><a class="bouton" href="/arguments">{t.parcourir}</a></p>
+      </div>
     </div>
     <div class="boutons actions si-js" data-favoris-actions hidden>
       <button class="bouton bouton--second" type="button" data-favoris-lien>{t.lien}</button>
@@ -42,7 +29,7 @@ const liste = ids.map((id) => trouverArgument(id)).filter((a) => a !== undefined
 </Base>
 
 <style>
-  .compte {
+  :global(.compte) {
     font-weight: 650;
     padding-block-end: var(--e3);
     border-block-end: 1px solid var(--trait-fort);

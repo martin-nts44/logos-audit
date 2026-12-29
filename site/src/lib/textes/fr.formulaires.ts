@@ -64,7 +64,7 @@ export const proposer = {
   courriel: 'Votre e-mail',
   courrielAide: 'Pour recevoir la réponse. Il ne sera jamais publié, et il est effacé après la réponse. Sans e-mail, vous aurez un lien secret à garder.',
   garder: "Prévenez-moi aussi si le verdict de l'argument change plus tard (mon e-mail est alors gardé jusqu'à ce que je me désinscrive).",
-  consentement: "J'accepte que mon texte soit lu par l'équipe du site, puis examiné par des IA de deux fournisseurs, sans mon e-mail ni mon pseudo. Je peux tout effacer à tout moment.",
+  consentement: "Mon texte peut révéler mes convictions religieuses ou philosophiques. J'accepte expressément qu'il soit lu par l'équipe du site, puis examiné par des IA de deux fournisseurs, sans mon e-mail ni mon pseudo. Je peux tout effacer à tout moment.",
   confidentialite: 'Ce que nous gardons, et combien de temps',
   piege: 'Ne remplissez pas ce champ',
   envoyer: 'Envoyer',
@@ -80,7 +80,7 @@ export const proposer = {
 export const suivre = {
   titre: 'Être prévenu si le verdict change',
   aide: "Un seul message par changement. Votre e-mail ne sert qu'à cela, et vous pouvez vous désinscrire en un clic.",
-  consentement: "J'accepte que mon e-mail soit gardé pour cet abonnement, jusqu'à ma désinscription.",
+  consentement: "Suivre un argument sur Dieu peut révéler mes convictions. J'accepte expressément que mon e-mail soit gardé pour cet abonnement, jusqu'à ma désinscription.",
   bouton: "M'abonner à cet argument",
 };
 

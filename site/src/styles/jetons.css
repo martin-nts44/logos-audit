@@ -25,10 +25,10 @@
   --focus: #16305c;
 
   /* Échelle des verdicts : un seul bleu, du plus clair au plus foncé. */
-  --v-refute: #93a9cf;
-  --v-affaibli: #6484bb;
-  --v-ouvert: #3a5f9f;
-  --v-tient: #16305c;
+  --v-refute: #758cba;
+  --v-affaibli: #506ea9;
+  --v-ouvert: #335590;
+  --v-tient: #152c55;
   --v-litige: #b07d1a;
   --v-attente: #a5a199;
 
@@ -86,9 +86,9 @@
   --alerte: #f1b4b0;
   --alerte-fond: #35222c;
   --focus: #e0ac3f;
-  --v-refute: #4d679a;
-  --v-affaibli: #6f8cc2;
-  --v-ouvert: #9cb5e2;
+  --v-refute: #5671a6;
+  --v-affaibli: #7893c8;
+  --v-ouvert: #a0b8e4;
   --v-tient: #dbe6fb;
   --v-litige: #e0ac3f;
   --v-attente: #7f8794;
@@ -116,9 +116,9 @@
     --alerte: #f1b4b0;
     --alerte-fond: #35222c;
     --focus: #e0ac3f;
-    --v-refute: #4d679a;
-    --v-affaibli: #6f8cc2;
-    --v-ouvert: #9cb5e2;
+    --v-refute: #5671a6;
+    --v-affaibli: #7893c8;
+    --v-ouvert: #a0b8e4;
     --v-tient: #dbe6fb;
     --v-litige: #e0ac3f;
     --v-attente: #7f8794;

@@ -1,6 +1,8 @@
 @media print {
+  /* Les trois écritures du thème : sinon le mode sombre du système gagne et le texte sort en gris pâle. */
   :root,
-  :root[data-theme] {
+  :root[data-theme],
+  :root:not([data-theme]) {
     color-scheme: light;
     --fond: #fff;
     --fond-creux: #fff;
@@ -11,6 +13,12 @@
     --trait: #999;
     --trait-fort: #555;
     --lien: #000;
+    --alerte: #000;
+    --marque-encre: #000;
+    --v-refute: #aaa;
+    --v-affaibli: #888;
+    --v-ouvert: #555;
+    --v-tient: #000;
     font-size: 11pt;
   }
 
@@ -44,6 +52,10 @@
   li,
   blockquote {
     break-inside: avoid;
+  }
+
+  .depli > summary::after {
+    content: none;
   }
 
   .encart {

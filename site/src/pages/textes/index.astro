@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Riche from '../../components/Riche.astro';
 import { nombre, textesAnciens as t, typo } from '../../lib/textes/fr.pages';
 import { passages, textes } from '../../lib/contenu';
-import { langueDe, lienSur } from '../../components/outils';
+import { langueDe, lienSur, melange } from '../../components/outils';
 
 const tous = passages();
 const groupes = Object.entries(t.groupes)
@@ -47,11 +47,17 @@ const debut = (x: string) => court(x.replace(/\([\d,.: -]+\)|[[\]]/g, '').trim()
                     <a href={`/textes/${p.id}`}>{typo(p.reference)}</a>
                   </h3>
                   <p class="lisible">{typo(court(p.lisible, 150))}</p>
-                  {p.texte && l && (
-                    <p class="debut" lang={l.lang} dir={l.dir}>
-                      {debut(p.texte)}
-                    </p>
-                  )}
+                  {p.texte &&
+                    l &&
+                    (melange(debut(p.texte)) ? (
+                      <p class="debut">
+                        <Riche texte={debut(p.texte)} />
+                      </p>
+                    ) : (
+                      <p class="debut" lang={l.lang} dir={l.dir}>
+                        {debut(p.texte)}
+                      </p>
+                    ))}
                   {p.controle && <p class="petit constat">{t.constats[p.controle.constat] ?? p.controle.constat}</p>}
                 </li>
               );
@@ -140,8 +146,6 @@ const debut = (x: string) => court(x.replace(/\([\d,.: -]+\)|[[\]]/g, '').trim()
     grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
     gap: var(--e1) var(--e7);
     padding-block: var(--e4);
-    content-visibility: auto;
-    contain-intrinsic-block-size: auto 6.5rem;
   }
   .passages > li + li {
     border-block-start: 1px solid var(--trait);

@@ -12,18 +12,6 @@
   padding-block: var(--e4);
 }
 
-/* Longue liste : le navigateur ne dessine que ce qui se voit. */
-#liste .ligne {
-  content-visibility: auto;
-  contain-intrinsic-block-size: auto 6.5rem;
-}
-
-@media print {
-  #liste .ligne {
-    content-visibility: visible;
-  }
-}
-
 .ligne + .ligne {
   border-block-start: 1px solid var(--trait);
 }
@@ -47,9 +35,11 @@
   inset: 0;
 }
 
-.ligne:hover .ligne-titre a {
-  color: var(--lien-survol);
-  text-decoration-color: currentColor;
+@media (hover: hover) {
+  .ligne:hover .ligne-titre a {
+    color: var(--lien-survol);
+    text-decoration-color: currentColor;
+  }
 }
 
 .ligne-titre a:focus-visible {
@@ -97,9 +87,9 @@
   }
   .ligne-etat {
     grid-area: auto;
-    flex-direction: row;
+    flex-flow: row wrap;
     align-items: baseline;
-    gap: var(--e4);
+    gap: var(--e1) var(--e4);
     padding: 0;
   }
   .ligne-camp {

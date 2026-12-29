@@ -8,7 +8,7 @@ import Sources from '../../components/Sources.astro';
 import LigneArgument from '../../components/LigneArgument.astro';
 import { camps, dateLongue, fiche as t, juges, typo, verdicts } from '../../lib/textes/fr.pages';
 import { affirmations, passages, trouverArgument } from '../../lib/contenu';
-import { jetonDepart } from '../../lib/limites';
+import Suivre from '../../lib/pages/Suivre.astro';
 import { langueDe, lienSur } from '../../components/outils';
 
 const a = trouverArgument(Astro.params.id ?? '');
@@ -48,6 +48,7 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
       <p class="ui fiche-meta">
         <span>{camps[a.camp].phrase}</span>
         <span class="chiffres">{a.id}</span>
+        {v.numero > 1 && <a href="#histoire">Texte revu, version {v.numero}</a>}
       </p>
     </header>
 
@@ -159,7 +160,7 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
 
       <section class="rubrique" id="sources">
         <h2>{t.sources}</h2>
-        <Sources sources={a.sources} />
+        <Sources sources={a.sources} ancres />
       </section>
 
       {
@@ -203,13 +204,14 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
               <details class="depli">
                 <summary>
                   <span>
-                    {x.change ? 'Tentative réussie' : 'Tentative sans effet'}, lot {x.lot}
+                    {x.change && x.apres
+                      ? typo(`Tentative réussie : de « ${verdicts[x.avant].nom.toLowerCase()} » à « ${verdicts[x.apres].nom.toLowerCase()} »`)
+                      : x.apres
+                        ? typo(`Tentative sans effet : le verdict reste « ${verdicts[x.avant].nom.toLowerCase()} »`)
+                        : 'Tentative en attente des juges'}
                   </span>
                 </summary>
                 <div class="depli-corps">
-                  <p class="ui">
-                    Avant : {verdicts[x.avant].nom}. Après : {x.apres ? verdicts[x.apres].nom : 'pas encore rejugé'}.
-                  </p>
                   {x.resume && <p><Riche texte={x.resume} sauf={a.id} /></p>}
                   <h3>L’attaque</h3>
                   <p><Riche texte={x.attaque} sauf={a.id} /></p>
@@ -308,25 +310,7 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
           <p class="citation" id="citation">{citation}<br />{adresse}</p>
           <p class="si-js"><button class="bouton bouton--second" type="button" data-copier="citation">{t.copier}</button></p>
 
-          <form class="suivre" action="/api/suivre" method="post">
-            <h3>{t.suivre.titre}</h3>
-            <input type="hidden" name="argument" value={a.id} />
-            <input type="hidden" name="depart" value={jetonDepart()} />
-            <div class="champ">
-              <label for="courriel">{t.suivre.label}</label>
-              <input id="courriel" name="courriel" type="email" autocomplete="email" maxlength="254" required aria-describedby="suivre-aide" />
-              <p class="aide" id="suivre-aide">{t.suivre.aide} <a href="/confidentialite">Confidentialité</a></p>
-            </div>
-            <label class="case">
-              <input type="checkbox" name="consentement" value="1" required />
-              <span>{t.suivre.accord}</span>
-            </label>
-            <div class="piege" aria-hidden="true">
-              <label for="site_web">Ne pas remplir</label>
-              <input id="site_web" name="site_web" type="text" tabindex="-1" autocomplete="off" />
-            </div>
-            <button class="bouton" type="submit">{t.suivre.bouton}</button>
-          </form>
+          <Suivre argument={a.id} />
         </div>
       </section>
     </div>

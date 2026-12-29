@@ -18,12 +18,16 @@ export async function servir({ port = Number(process.env.PORT ?? 4321), hote = p
   const { server: { server }, done } = startServer();
   await new Promise((ok, non) => { if (server.listening) ok(); server.once('listening', ok); done.catch(non); });
   // Avant le code d'Astro : pour une page, le middleware remplace ensuite ces valeurs par les siennes.
-  server.prependListener('request', (_, r) => {
+  const suite = server.listeners('request');
+  server.removeAllListeners('request');
+  server.on('request', (q, r) => {
     r.setHeader('X-Content-Type-Options', 'nosniff');
     r.setHeader('X-Frame-Options', 'DENY');
     r.setHeader('Referrer-Policy', 'same-origin');
     r.setHeader('Cross-Origin-Resource-Policy', 'same-origin');
     if (process.env.SITE_PUBLIC !== '1') r.setHeader('X-Robots-Tag', 'noindex, nofollow');
+    if (q.method === 'TRACE' || q.method === 'TRACK') return r.writeHead(405, { Allow: 'GET, HEAD, POST' }).end();
+    for (const f of suite) f.call(server, q, r);
   });
   server.requestTimeout = 30_000;
   const serveurs = [server];

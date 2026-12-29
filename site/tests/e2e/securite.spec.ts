@@ -1,10 +1,11 @@
 /** Le site vu par un attaquant. Chaque test ouvre ou partage un site de test isolé, jamais la vraie base. */
+import { spawnSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { request as demandeHttp } from 'node:http';
 import { join } from 'node:path';
 import type { APIRequestContext } from '@playwright/test';
-import { AFFIRMATIONS, ARGUMENTS, DEBAT, PAGES } from '../outils/contenu.ts';
-import { lancer, portDeLot, RACINE } from '../outils/lancer.mjs';
+import { AFFIRMATIONS, ARGUMENTS, DEBAT, PAGES, PASSAGES } from '../outils/contenu.ts';
+import { lancer, MOT_DE_PASSE, portDeLot, RACINE, TMP } from '../outils/lancer.mjs';
 import { administration, boite, courrielNeuf, depart, expect, exporter, lienVers, nouvelleIp, ouvrirProposition, proposer, remplir, test, texteNeuf, type Site } from '../outils/visiteur.ts';
 
 const DEPOT = join(RACINE, '..');
@@ -73,6 +74,7 @@ test.describe('en-têtes', () => {
       expect(r.status, c).toBeLessThan(600);
       expect(r.corps, c).not.toMatch(/node_modules|at \w+ \(|[A-Z]:\\|\/src\/|PGlite|postgres/i);
     }
+    for (const method of ['TRACE', 'PUT', 'DELETE', 'PROPFIND']) expect((await brut(site, '/', { method, headers: { Origin: site.adresse } })).status, method).toBeLessThan(500);
     expect((await request.post(`${site.adresse}/api/proposer`, { data: 'n’importe quoi', headers: { Origin: site.adresse, 'Content-Type': 'multipart/form-data; boundary=x' } })).status()).toBeLessThan(500);
     expect((await request.post(`${site.adresse}/api/proposer`, { data: '{"texte":1}', headers: { Origin: site.adresse, 'Content-Type': 'application/json' } })).status()).toBeLessThan(500);
   });
@@ -282,11 +284,14 @@ test.describe('robots et abus', () => {
     expect((await proposer(request, site, { texte: textes[3], depart: `${Date.now() - 60_000}.fausse-signature` })).r.status()).toBe(422);
     const { page: admin, contexte } = await administration(browser, site);
     await admin.goto('/admin?statut=toutes');
-    for (const t of textes) await expect(admin.locator('main')).not.toContainText(t.slice(-22));
+    for (const t of textes) await expect(admin.locator('main')).not.toContainText(t.slice(0, 40));
     await contexte.close();
   });
 
-  test('sans accord coché, rien n’est gardé', async ({ site, request }) => {
+  test('sans accord coché, rien n’est gardé ; l’accord dit que la donnée est sensible', async ({ site, request, page }) => {
+    await page.goto('/proposer');
+    await expect(page.locator('label:has([name=consentement])')).toContainText(/convictions/i);
+    await expect(page.locator('[name=consentement]'), 'jamais coché d’avance').not.toBeChecked();
     const { r, corps } = await proposer(request, site, { consentement: '' });
     expect(r.status()).toBe(422);
     expect(corps!.erreurs).toHaveProperty('consentement');
@@ -364,6 +369,30 @@ test.describe('chemins et redirections', () => {
     expect(await admin.content()).not.toContain('pirate.example');
     await contexte.close();
   });
+});
+
+test('en ligne, derrière un relais HTTPS : les formulaires marchent, le cookie est protégé, les faux noms sont refusés', async () => {
+  test.setTimeout(90_000);
+  const dist = join(TMP, `dist-relais-${process.env.LOT ?? 0}`);
+  const c = spawnSync(process.execPath, [join(RACINE, 'node_modules/astro/bin/astro.mjs'), 'build', '--outDir', dist], { cwd: RACINE, env: { ...process.env, SITE_URL: 'https://exemple.fr' }, encoding: 'utf8' });
+  expect(c.status, c.stderr).toBe(0);
+  const site = await lancer({ port: portDeLot(4433), dist, env: { SITE_URL: 'https://exemple.fr' } });
+  try {
+    const relais = (ip = nouvelleIp()) => ({ Host: 'exemple.fr', 'X-Forwarded-Proto': 'https', 'X-Forwarded-Host': 'exemple.fr', 'X-Forwarded-For': ip });
+    const page = await brut(site, '/proposer', { headers: relais() });
+    expect(page.status).toBe(200);
+    expect(page.headers['strict-transport-security']).toMatch(/max-age=\d{7,}/);
+    const jeton = /name="depart" value="([^"]+)"/.exec(page.corps)![1];
+    await new Promise(f => setTimeout(f, 3200));
+    const envoyer = (h: Record<string, string>) => brut(site, '/api/proposer', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded', ...h }, corps: new URLSearchParams({ type: 'argument', camp: 'pour', texte: texteNeuf(), consentement: '1', depart: jeton }).toString() });
+    expect((await envoyer({ ...relais(), Origin: 'https://exemple.fr' })).status, 'envoi normal').toBe(201);
+    expect((await envoyer({ ...relais(), Origin: 'https://pirate.example' })).status, 'origine étrangère').toBe(403);
+    expect((await envoyer({ ...relais(), Host: 'pirate.example', 'X-Forwarded-Host': 'pirate.example', Origin: 'https://pirate.example' })).status, 'faux nom de site').toBe(403);
+    const entree = await brut(site, '/admin/connexion', { method: 'POST', headers: { ...relais(), Origin: 'https://exemple.fr', 'Content-Type': 'application/x-www-form-urlencoded' }, corps: new URLSearchParams({ mot: MOT_DE_PASSE }).toString() });
+    expect(entree.status).toBe(303);
+    expect(String(entree.headers['set-cookie'])).toMatch(/Secure/);
+    expect(String(entree.headers['set-cookie'])).toMatch(/HttpOnly/);
+  } finally { await site.arreter(); }
 });
 
 test.describe('vie privée', () => {
@@ -453,7 +482,7 @@ test.describe('droits d’auteur', () => {
     const non = readdirSync(join(DEPOT, 'data', 'inventaire')).map(f => lireJson(`inventaire/${f}`)).filter(t => JSON.stringify(t).includes('"publiable":"non"')).map(t => t.id);
     expect(non.sort(), 'un nouveau texte bloqué demande un nouveau contrôle ici').toEqual(['C-08', 'C-14', 'C-16']);
 
-    const chemins = ['/api/arguments.json', '/flux.xml', ...PAGES, ...ARGUMENTS.map(a => `/arguments/${a.id}`), ...DEBAT.map(a => `/debat/${a.id}`), ...lireJson('../site/src/generated/passages.json').map((p: { id: string }) => `/textes/${p.id}`), ...AFFIRMATIONS.map(a => `/origines/${a.id}`)];
+    const chemins = ['/api/arguments.json', '/flux.xml', ...PAGES, ...ARGUMENTS.map(a => `/arguments/${a.id}`), ...DEBAT.map(a => `/debat/${a.id}`), ...PASSAGES.map(p => `/textes/${p.id}`), ...AFFIRMATIONS.map(a => `/origines/${a.id}`)];
     const pages = new Map<string, string>();
     for (const c of new Set(chemins)) { const r = await request.get(site.adresse + c); if (r.ok()) pages.set(c, c.includes('/api/') ? await r.text() : visible(await r.text())); }
     expect(pages.size).toBeGreaterThan(ARGUMENTS.length);
@@ -474,13 +503,19 @@ test.describe('droits d’auteur', () => {
     const videos = readdirSync(join(DEPOT, 'data/raw/videos')).filter(f => /^V-\d+\.txt$/.test(f)).map(f => [f, readFileSync(join(DEPOT, 'data/raw/videos', f), 'utf8').replace(/\[\d+:\d+(:\d+)?\]/g, ' ')] as [string, string]);
     const soustitres = indexer(videos, 21);
 
-    for (const [c, t] of pages) {
-      const m = mots(t), ligne = m.join(' ');
+    const fuites = (c: string, t: string) => {
+      const fautes: string[] = [], m = mots(t), ligne = m.join(' ');
       for (const s of suites(m, hamidullah, 8)) if (s.split(' ').length > 15 || entiers.has(s)) fautes.push(`${c} : Hamidullah ${hamidullah.get(s.split(' ').slice(0, 8).join(' '))}, « ${s} »`);
       for (const r of retires) if (ligne.includes(r)) fautes.push(`${c} : sanskrit bloqué « ${r} »`);
       for (const s of suites(m, soustitres, 21)) fautes.push(`${c} : sous-titres, « ${s.slice(0, 90)} »`);
       if (/data[\\/]raw|\b[A-Z]:\\/.test(t)) fautes.push(`${c} : chemin de fichier « ${/.{0,30}(data[\\/]raw|\b[A-Z]:\\).{0,30}/.exec(t)![0]} »`);
-    }
+      return fautes;
+    };
+    // Le contrôle sait-il trouver une fuite ? Un exemple de chaque sorte doit être signalé.
+    const verset = versets.find(([ou]) => ou === '2:177')![1], sousTitre = videos[0][1].slice(2000, 2600);
+    for (const [nom, t] of [['verset', `Avant. ${verset} Après.`], ['sanskrit', `Avant ${retires[0]} après`], ['sous-titres', sousTitre], ['chemin', 'voir data/raw/textes/x.txt']]) expect(fuites(nom, t), nom).not.toEqual([]);
+    expect(fuites('phrase libre', 'Le premier moteur immobile explique le mouvement mieux qu’une suite infinie de causes.')).toEqual([]);
+    for (const [c, t] of pages) fautes.push(...fuites(c, t));
     expect([...new Set(fautes)].slice(0, 25)).toEqual([]);
   });
 });

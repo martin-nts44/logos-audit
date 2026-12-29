@@ -213,6 +213,7 @@ html.avec-js .sans-js {
   @view-transition {
     navigation: auto;
   }
+  /* Changement de page : un fondu court, jamais un déplacement. */
   ::view-transition-old(root),
   ::view-transition-new(root) {
     animation-duration: 140ms;

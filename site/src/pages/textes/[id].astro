@@ -8,7 +8,7 @@ import Sources from '../../components/Sources.astro';
 import LigneArgument from '../../components/LigneArgument.astro';
 import { textesAnciens as t, typo } from '../../lib/textes/fr.pages';
 import { passages, trouverArgument } from '../../lib/contenu';
-import { langueDe, lienSur, majuscule } from '../../components/outils';
+import { langueDe, lienSur, majuscule, melange } from '../../components/outils';
 
 const tous = passages();
 const i = tous.findIndex((x) => x.id === (Astro.params.id ?? '').toUpperCase());
@@ -98,13 +98,16 @@ const constat = p.controle?.constat ?? '';
                     <Riche texte={m.sens} sauf={p.id} />
                   </span>
                   <span class="analyse" dir="ltr">
-                    {m.base && (
-                      <bdi lang={langueDe(m.base, p.langue).lang} dir={langueDe(m.base, p.langue).dir}>
-                        {m.base}
-                      </bdi>
-                    )}
+                    {m.base &&
+                      (melange(m.base) ? (
+                        <Riche texte={m.base} sauf={p.id} />
+                      ) : (
+                        <bdi lang={langueDe(m.base, p.langue).lang} dir={langueDe(m.base, p.langue).dir}>
+                          {m.base}
+                        </bdi>
+                      ))}
                     {m.base && m.analyse && ', '}
-                    {typo(m.analyse)}
+                    <Riche texte={m.analyse} sauf={p.id} />
                   </span>
                 </li>
               );
@@ -187,7 +190,7 @@ const constat = p.controle?.constat ?? '';
       }
       <section class="rubrique">
         <h2>{t.sources}</h2>
-        <Sources sources={p.sources} />
+        <Sources sources={p.sources} ancres />
       </section>
     </div>
 

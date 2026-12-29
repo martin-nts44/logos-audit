@@ -1,9 +1,14 @@
-/** Ce que le site doit montrer, lu dans src/generated (écrit par scripts/importer.mjs). */
-import { readFileSync } from 'node:fs';
+/**
+ * Ce que le site doit montrer : la copie de src/generated prise au moment de la construction (tests/.tmp/contenu).
+ * Un import fait pendant les tests ne change donc pas ce qui est attendu.
+ */
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Affirmation, Argument, Passage, Texte } from '../../src/lib/types.ts';
 
-const lire = <T>(nom: string): T => JSON.parse(readFileSync(join(import.meta.dirname, '..', '..', 'src', 'generated', `${nom}.json`), 'utf8'));
+const copie = join(import.meta.dirname, '..', '.tmp', 'contenu');
+export const DOSSIER = existsSync(copie) ? copie : join(import.meta.dirname, '..', '..', 'src', 'generated');
+const lire = <T>(nom: string): T => JSON.parse(readFileSync(join(DOSSIER, `${nom}.json`), 'utf8'));
 export const ARGUMENTS = lire<Argument[]>('arguments');
 export const TEXTES = lire<Texte[]>('textes');
 export const PASSAGES = lire<Passage[]>('passages');

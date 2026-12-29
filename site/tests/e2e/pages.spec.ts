@@ -304,9 +304,10 @@ test.describe('réglages d’affichage', () => {
 
   test('favoris : gardés dans le navigateur seulement', async ({ page }) => {
     const envois: string[] = [];
-    page.on('request', r => { if (r.method() !== 'GET') envois.push(r.url()); });
     const id = EXEMPLES[0];
-    await page.goto(`/arguments/${id}`);
+    await page.goto(`/arguments/${id}`, { waitUntil: 'networkidle' });
+    // Une adresse demandée finit dans le journal de l'hébergeur, à côté de l'adresse IP.
+    page.on('request', r => { if (r.method() !== 'GET' || decodeURIComponent(r.url()).includes(id)) envois.push(`${r.method()} ${r.url()}`); });
     await page.getByRole('button', { name: /favori/i }).first().click();
     await page.goto('/favoris');
     await expect(page.locator(`main a[href="/arguments/${id}"]`).first()).toBeVisible();

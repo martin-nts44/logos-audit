@@ -314,13 +314,6 @@ export const fiche = soigner({
   contester: 'Contester ce verdict',
   citer: 'Citer cette page',
   comparer: 'Mettre face à face',
-  suivre: {
-    titre: 'Être prévenu si le verdict change',
-    aide: 'Un e-mail de confirmation, puis un message seulement en cas de changement. Rien d’autre.',
-    accord: "J'accepte que mon e-mail soit gardé pour cela, et seulement pour cela.",
-    label: 'Votre e-mail',
-    bouton: 'Me prévenir',
-  },
   avis: "Texte écrit par des IA. Aucun spécialiste humain ne l'a encore relu.",
 });
 

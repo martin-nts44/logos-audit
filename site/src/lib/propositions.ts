@@ -21,7 +21,7 @@ export interface Proposition {
   exporte_le: Date | null; cree_le: Date; confirme_le: Date | null; repondu_le: Date | null; maj_le: Date;
 }
 
-export const CONSENTEMENT = '2026-12-29';
+export const CONSENTEMENT = '2026-12-29-expres';
 export const TEXTE_MIN = 20, TEXTE_MAX = 3000, PRECISION_MAX = 2000;
 
 export type Champ = 'type' | 'camp' | 'argument' | 'texte' | 'source' | 'pseudo' | 'courriel' | 'garder' | 'consentement' | 'formulaire';

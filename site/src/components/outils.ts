@@ -47,6 +47,11 @@ export function morceaux(texte: string, sauf?: string): Morceau[] {
   return sortie;
 }
 
+/** Du français et une autre écriture dans le même texte : chaque morceau doit porter sa propre langue. */
+export const melange = (t: string): boolean =>
+  /\p{Script=Latin}{2}/u.test(t) &&
+  /[\p{Script=Hebrew}\p{Script=Arabic}\p{Script=Greek}\p{Script=Coptic}\p{Script=Ethiopic}\p{Script=Devanagari}]/u.test(t);
+
 const codes: [RegExp, string][] = [
   [/hébreu/i, 'he'],
   [/araméen/i, 'arc'],
@@ -75,7 +80,7 @@ export function langueDe(texte: string, nom: string): { lang: string; dir: 'rtl'
 
 /** « 2026-12-28, CLAUDE, texte lu » : sépare la date, le lecteur et ce qui a été lu. */
 export function lireControle(c: string): { date?: string; par?: string; lu: string } {
-  const m = /^(\d{4}-\d{2}-\d{2}),\s*([A-ZÉÈ][A-ZÉÈ\d .-]{2,24}),\s*([\s\S]+)$/.exec(c);
+  const m = /^(\d{4}-\d{2}-\d{2}),\s*([A-ZÉÈ][A-ZÉÈ\d .-]{2,24})\s*[,:]\s*([\s\S]+)$/.exec(c);
   if (!m) return { lu: c };
   const nom = m[2].charAt(0) + m[2].slice(1).toLowerCase();
   return { date: m[1], par: nom, lu: m[3].charAt(0).toUpperCase() + m[3].slice(1) };

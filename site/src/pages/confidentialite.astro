@@ -12,6 +12,7 @@ const duree = (ms: number) => {
 const lignes = (
   [
     ['nonConfirmee', 'Proposition ou suivi jamais confirmé par e-mail', 'depuis l’envoi'],
+    ['enAttente', 'Proposition jamais traitée', 'depuis l’envoi'],
     ['sansReponse', 'Proposition à laquelle nous avons posé une question restée sans réponse', 'depuis la question'],
     ['refusee', 'Proposition refusée', 'depuis la réponse'],
     ['repondue', 'Proposition traitée : le texte seul, sans e-mail ni pseudo', 'depuis la réponse'],
@@ -26,7 +27,7 @@ const avant = [
     titre: 'Pour lire le site',
     blocs: [
       typo("Rien. Pas de compte, pas de publicité, pas de mesure d'audience, aucun fichier chargé depuis un autre site. Le site n'écrit pas de cookie quand vous le lisez."),
-      typo("Vos favoris, la couleur et la taille du texte restent dans votre navigateur. Quand vous ouvrez la page des favoris, leurs numéros sont envoyés au site pour afficher la liste, sans être gardés."),
+      typo("Vos favoris, la couleur et la taille du texte restent dans votre navigateur. La liste de vos favoris ne nous est jamais envoyée, même quand vous ouvrez leur page."),
     ],
   },
   {

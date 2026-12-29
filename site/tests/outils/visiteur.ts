@@ -22,7 +22,8 @@ export const test = base.extend<{ ip: string }, { site: Site }>({
 });
 export const nouvelleIp = () => `198.18.${randomInt(256)}.${randomInt(1, 255)}`;
 export const courrielNeuf = (nom = 'personne') => `${nom}.${Date.now().toString(36)}${randomInt(1e6)}@exemple.org`;
-export const texteNeuf = (t = 'Un argument de test sur le premier moteur immobile, la causalité et le mouvement') => `${t}, numéro ${Date.now().toString(36)}${randomInt(1e6)}.`;
+/** Le numéro est au début : les tests reconnaissent un texte à ses quarante premiers signes. */
+export const texteNeuf = (t = 'Un argument de test sur le premier moteur immobile, la causalité et le mouvement') => `N° ${Date.now().toString(36)}${randomInt(1e6)}. ${t}.`;
 
 /** Le formulaire refuse un envoi fait en moins de trois secondes : le jeton « depart » est pris, puis on attend. */
 const departs = new Map<string, { jeton: string; pret: number }>();

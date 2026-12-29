@@ -19,10 +19,10 @@ export const MOT_DE_PASSE = 'mot-de-passe-des-tests-4333';
 const sel = randomBytes(16);
 const EMPREINTE = ['scrypt', 2 ** 15, 8, 3, sel.toString('base64url'), scryptSync(MOT_DE_PASSE, sel, 32, { N: 2 ** 15, r: 8, p: 3, maxmem: 2 ** 28 }).toString('base64url')].join('$');
 
-/** @param {{ port: number, env?: Record<string, string | undefined> }} options */
-export async function lancer({ port, env = {} }) {
+/** @param {{ port: number, env?: Record<string, string | undefined>, dist?: string }} options */
+export async function lancer({ port, env = {}, dist = DIST }) {
   const entree = join(RACINE, 'scripts', 'serveur.mjs');
-  if (!existsSync(join(DIST, 'server', 'entry.mjs'))) throw new Error('Site non construit : lancez node tests/outils/serveur.mjs');
+  if (!existsSync(join(dist, 'server', 'entry.mjs'))) throw new Error('Site non construit : lancez node tests/outils/serveur.mjs');
   mkdirSync(BASES, { recursive: true });
   const base = mkdtempSync(join(BASES, `${port}-`));
   const adresse = `http://localhost:${port}`;
@@ -30,7 +30,7 @@ export async function lancer({ port, env = {} }) {
   const { DATABASE_URL: _a, SITE_SECRET: _b, ...propre } = process.env; // jamais la vraie base
   const reglages = {
     ...propre, NODE_ENV: 'production', HOST: 'localhost', PORT: String(port), SITE_URL: adresse,
-    DIST_DIR: DIST, DONNEES_DIR: base, ADMIN_EMPREINTE: EMPREINTE, PROXIES: '1', ...env,
+    DIST_DIR: dist, DONNEES_DIR: base, ADMIN_EMPREINTE: EMPREINTE, PROXIES: '1', ...env,
   };
   const ouvrir = () => {
     const p = spawn(process.execPath, [entree], { cwd: RACINE, env: reglages, stdio: ['ignore', 'pipe', 'pipe'] });

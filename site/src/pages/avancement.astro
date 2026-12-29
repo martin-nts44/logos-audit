@@ -4,11 +4,17 @@ import Base from '../layouts/Base.astro';
 import LigneArgument from '../components/LigneArgument.astro';
 import { avancements, dateLongue, nombre, suivi as t, typo } from '../lib/textes/fr.pages';
 import { changements, listerArguments, statistiques } from '../lib/contenu';
+import { base } from '../lib/base';
+import { propositionsAcceptees } from '../lib/propositions';
 
 const s = statistiques();
+// Les envois acceptés viennent de la base. Si elle est absente, la page s'affiche quand même.
+const acceptees = await base()
+  .then((b) => propositionsAcceptees(b, 12))
+  .catch(() => []);
 const ordre = ['propose', 'verification', 'examen', 'juge', 'revoir'] as const;
 const tous = listerArguments();
-const etapes = ordre.map((k) => ({ k, ...avancements[k], n: s.avancement[k], liste: tous.filter((a) => a.avancement === k) }));
+const etapes = ordre.map((k) => ({ k, ...avancements[k], n: s.avancement[k] + (k === 'propose' ? acceptees.length : 0), liste: tous.filter((a) => a.avancement === k) }));
 // Les arguments jugés se lisent dans la liste complète ; ici, on montre ce qui bouge.
 const enMouvement = etapes.filter((e) => e.k !== 'juge' && e.liste.length > 0);
 const c = s.corpus;
@@ -22,7 +28,14 @@ const chiffres: [number, string][] = [
   [c.videos, 'vidéos étudiées'],
   [c.debat + c.questions, 'échanges dans le débat entre religions'],
 ];
-const jours = Map.groupBy(changements(), (x) => x.date);
+const tousChangements = changements();
+// D'abord ce qui touche un argument ; le journal de travail, plus technique, vient ensuite, replié.
+const surArguments = tousChangements.filter((x) => x.id);
+const journal = Map.groupBy(
+  tousChangements.filter((x) => !x.id),
+  (x) => x.date,
+);
+const VISIBLES = 8;
 ---
 
 <Base titre={t.titre} description={t.description} actif="/avancement">
@@ -41,7 +54,7 @@ const jours = Map.groupBy(changements(), (x) => x.date);
               <h3>{e.nom}</h3>
               <p class="n chiffres">{nombre(e.n)}</p>
               <p class="petit">{e.aide}</p>
-              {e.n > 0 && (
+              {e.liste.length > 0 && (
                 <p class="ui">
                   <a href={`/arguments?avancement=${e.k}`}>
                     {t.voir}
@@ -54,6 +67,22 @@ const jours = Map.groupBy(changements(), (x) => x.date);
         }
       </ol>
     </section>
+
+    {
+      acceptees.length > 0 && (
+        <section class="section">
+          <h2>Proposé par des visiteurs</h2>
+          <p class="petit">Leurs textes ne sont pas publiés tels quels. Ils attendent leur tour.</p>
+          <ul class="propositions">
+            {acceptees.map((x) => (
+              <li>
+                {typo(x.titre)} <span class="petit">{dateLongue(new Date(x.date).toISOString())}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
 
     {
       enMouvement.map((e) => (
@@ -87,19 +116,52 @@ const jours = Map.groupBy(changements(), (x) => x.date);
       <section>
         <h2>{t.changements}</h2>
         {
-          [...jours].map(([date, liste]) => (
-            <div class="jour">
-              <h3>
-                <time datetime={date}>{dateLongue(date)}</time>
-              </h3>
-              <ul>
-                {liste.map((x) => (
-                  <li>{x.id ? <a href={`/arguments/${x.id}`}>{typo(x.texte)}</a> : typo(x.texte)}</li>
+          surArguments.length > 0 && (
+            <ul class="liste-nue recents">
+              {surArguments.slice(0, VISIBLES).map((x) => (
+                <li>
+                  <a href={`/arguments/${x.id}`}>{typo(x.texte)}</a>
+                  <time class="petit" datetime={x.date}>{dateLongue(x.date)}</time>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+        {
+          surArguments.length > VISIBLES && (
+            <details class="depli">
+              <summary>{surArguments.length - VISIBLES} autres arguments revus</summary>
+              <ul class="liste-nue recents depli-corps">
+                {surArguments.slice(VISIBLES).map((x) => (
+                  <li>
+                    <a href={`/arguments/${x.id}`}>{typo(x.texte)}</a>
+                    <time class="petit" datetime={x.date}>{dateLongue(x.date)}</time>
+                  </li>
                 ))}
               </ul>
-            </div>
-          ))
+            </details>
+          )
         }
+        <details class="depli">
+          <summary>Journal de travail du projet</summary>
+          <div class="depli-corps">
+            <p class="petit">Notes de travail, telles qu'elles sont écrites dans le dépôt.</p>
+            {
+              [...journal].map(([date, liste]) => (
+                <div class="jour">
+                  <h3>
+                    <time datetime={date}>{dateLongue(date)}</time>
+                  </h3>
+                  <ul>
+                    {liste.map((x) => (
+                      <li>{typo(x.texte)}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))
+            }
+          </div>
+        </details>
         <p class="ui"><a href="/flux.xml">{t.flux}</a></p>
       </section>
     </div>
@@ -136,6 +198,9 @@ const jours = Map.groupBy(changements(), (x) => x.date);
   .etapes .ui {
     margin-block-start: var(--e2);
   }
+  .propositions {
+    margin-block-start: var(--e4);
+  }
   .deux {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
@@ -161,6 +226,15 @@ const jours = Map.groupBy(changements(), (x) => x.date);
     font-size: 1.625rem;
     line-height: 1.1;
     text-align: end;
+  }
+  .recents li + li {
+    margin-block-start: var(--e3);
+  }
+  .recents time {
+    display: block;
+  }
+  .recents:not(.depli-corps) {
+    margin-block-end: var(--e5);
   }
   .jour + .jour {
     margin-block-start: var(--e5);

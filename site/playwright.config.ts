@@ -35,6 +35,9 @@ export default defineConfig({
     baseURL: ADRESSE,
     locale: 'fr-FR',
     timezoneId: 'Europe/Paris',
+    // Un geste bloqué dix secondes est un défaut : inutile d'attendre la fin du test.
+    actionTimeout: 10_000,
+    navigationTimeout: 15_000,
     // Lourd : seulement à la demande, avec TRACE=1.
     trace: process.env.TRACE === '1' ? 'retain-on-failure' : 'off',
     screenshot: 'only-on-failure',

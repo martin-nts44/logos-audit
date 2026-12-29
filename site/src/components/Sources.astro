@@ -1,13 +1,15 @@
 ---
 import type { Source } from '../lib/types';
-import { dateLongue, typo } from '../lib/textes/fr.pages';
+import { dateLongue } from '../lib/textes/fr.pages';
 import { lienSur, lireControle } from './outils';
 import Riche from './Riche.astro';
 
 interface Props {
   sources: Source[];
+  /** Une ancre par source. À éviter quand une même source peut revenir dans la page. */
+  ancres?: boolean;
 }
-const { sources } = Astro.props;
+const { sources, ancres = false } = Astro.props;
 ---
 
 <ol class="sources adresse-imprimee">
@@ -16,14 +18,14 @@ const { sources } = Astro.props;
       const c = lireControle(s.controle ?? '');
       const url = lienSur(s.url);
       return (
-        <li id={s.id}>
+        <li id={ancres ? s.id : undefined}>
           <p class="ref">
             {url ? (
               <a href={url} rel="noopener noreferrer external">
-                {typo(s.reference)}
+                <Riche texte={s.reference} sansLien />
               </a>
             ) : (
-              typo(s.reference)
+              <Riche texte={s.reference} sansLien />
             )}
           </p>
           <p class="petit">

@@ -142,18 +142,6 @@
   margin-block-start: var(--e6);
 }
 
-.suivre {
-  margin-block-start: var(--e6) !important;
-}
-
-.suivre h3 {
-  margin-block-end: var(--e3);
-}
-
-.suivre .case {
-  margin-block: var(--e2) var(--e3);
-}
-
 .voisins {
   padding-block-start: var(--e5);
 }

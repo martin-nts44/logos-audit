@@ -4,7 +4,7 @@
  * PORT=4333 node tests/outils/serveur.mjs      SANS_BUILD=1 : garde la construction précédente.
  */
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, rmSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { BASES, DIST, RACINE, TMP, lancer } from './lancer.mjs';
 
@@ -15,6 +15,7 @@ if (!(process.env.SANS_BUILD === '1' && existsSync(join(DIST, 'server', 'entry.m
   mkdirSync(TMP, { recursive: true });
   if (!existsSync(join(RACINE, 'src', 'generated', 'arguments.json'))) executer([join(RACINE, 'scripts', 'importer.mjs')]);
   executer([existsSync(astro) ? astro : join(RACINE, 'node_modules', 'astro', 'astro.js'), 'build', '--outDir', DIST]);
+  cpSync(join(RACINE, 'src', 'generated'), join(TMP, 'contenu'), { recursive: true });
 }
 // Bases des lancements précédents : créées par ces tests, jamais ailleurs que dans tests/.tmp.
 rmSync(BASES, { recursive: true, force: true, maxRetries: 3 });

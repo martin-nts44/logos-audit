@@ -57,7 +57,9 @@ test.describe('clavier', () => {
       let sorties = 0, memes = 0, dernier = '';
       for (let i = 0; i < 150 && !sorties; i++) {
         await page.keyboard.press('Tab');
-        const a = await actif(page);
+        let a = await actif(page);
+        // Le défilement vers l'élément peut être animé : on regarde quand il est fini.
+        for (let n = 0; a && !a.visible && n < 8; n++) { await page.waitForTimeout(100); a = await actif(page); }
         if (!a) { sorties++; break; }
         memes = a.cle === dernier ? memes + 1 : 0;
         dernier = a.cle;
@@ -104,6 +106,9 @@ test.describe('clavier', () => {
     await page.locator('main input[type=search]').first().focus();
     await page.keyboard.type(a.id);
     await page.keyboard.press('Enter');
+    // La liste complète contient déjà cet argument : on attend la liste filtrée, annoncée aux lecteurs d'écran.
+    await expect(page.locator('#compte')).toContainText(a.id);
+    await expect(page.locator('#resultats')).not.toHaveAttribute('aria-busy', 'true');
     const lien = page.locator(`main a[href^="/arguments/${a.id}"]`).first();
     await expect(lien).toBeVisible();
     await lien.focus();

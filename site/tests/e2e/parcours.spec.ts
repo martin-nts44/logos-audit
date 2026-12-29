@@ -185,6 +185,9 @@ test('suivre un argument depuis sa page, puis se désinscrire', async ({ page, b
   const courriel = courrielNeuf('suivi');
   await page.goto(`/arguments/${VISE}`);
   const debut = Date.now(), f = page.locator('form[action="/api/suivre"]');
+  // Le formulaire est replié : on l'ouvre comme un visiteur.
+  const volet = page.locator('details:has(form[action="/api/suivre"]) > summary');
+  if (await volet.count()) await volet.click();
   await f.locator('input[type=email]').fill(courriel);
   const accord = f.locator('[name=consentement][type=checkbox]');
   if (await accord.count()) await accord.check();

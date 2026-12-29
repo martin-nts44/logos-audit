@@ -1,6 +1,6 @@
 ---
 /* Texte ancien : les lettres restituées (entre crochets) sont en encre plus claire, crochets gardés. */
-import { langueDe } from './outils';
+import { langueDe, melange, morceaux } from './outils';
 
 interface Props {
   texte: string;
@@ -30,11 +30,21 @@ const codesLigne = lignes.map((m) => {
 
 <div class:list={['ancien', classe]} lang={l.lang} dir={l.dir}>
   {
-    lignes.map((m, i) => (
-      <p lang={codesLigne[i] && codesLigne[i] !== l.lang ? codesLigne[i] : undefined} dir={codesLigne[i] === 'he' || codesLigne[i] === 'ar' ? 'rtl' : undefined}>
-        {m.map((x) => (x.restitue ? <span class="restitue">{x.t}</span> : x.t))}
-      </p>
-    ))
+    lignes.map((m, i) =>
+      melange(m.map((x) => x.t).join('')) ? (
+        <p lang="fr" dir="ltr">
+          {m.map((x) => (
+            <span class:list={[x.restitue && 'restitue']}>
+              {morceaux(x.t).map((y) => (y.lang ? <bdi lang={y.lang} dir={y.dir}>{y.t}</bdi> : y.t))}
+            </span>
+          ))}
+        </p>
+      ) : (
+        <p lang={codesLigne[i] && codesLigne[i] !== l.lang ? codesLigne[i] : undefined} dir={codesLigne[i] === 'he' || codesLigne[i] === 'ar' ? 'rtl' : undefined}>
+          {m.map((x) => (x.restitue ? <span class="restitue">{x.t}</span> : x.t))}
+        </p>
+      ),
+    )
   }
 </div>
 
