@@ -34,6 +34,17 @@ const groupes: { titre: string | null; camp?: Camp; liste: Argument[] }[] =
         .filter((g) => g.liste.length)
     : [{ titre: null, liste: trouves }];
 const suggestions = trouves.length === 0 && q ? proches(q, 4) : [];
+/** Même recherche, autre camp : trois liens de même taille au-dessus de la liste. */
+const versCamp = (c?: Camp) => {
+  const p = new URLSearchParams(params);
+  p.delete('camp');
+  if (c) p.set('camp', c);
+  const s = p.toString();
+  return s ? `/arguments?${s}` : '/arguments';
+};
+const choixCamp = [{ nom: 'Tous', c: undefined }, { nom: camps.contre.nom, c: 'contre' as const }, { nom: camps.pour.nom, c: 'pour' as const }];
+// Sans filtre, chaque sujet est replié avec son nombre : les deux camps se voient d'un coup d'œil.
+const ouverts = actifs > 0 || Boolean(q);
 const parCamp = (c: Camp) => s.domaines.filter((d) => d.camp === c);
 ---
 
@@ -56,6 +67,7 @@ const parCamp = (c: Camp) => s.domaines.filter((d) => d.camp === c);
             maxlength="200"
             autocomplete="off"
             enterkeyhint="search"
+            placeholder=" "
             aria-describedby="q-aide"
           />
           <p class="aide" id="q-aide">{t.rechercheAide}</p>
@@ -133,6 +145,9 @@ const parCamp = (c: Camp) => s.domaines.filter((d) => d.camp === c);
           {trouves.length ? pluriel(trouves.length, 'argument') : t.vide.titre}{q && <> pour «&nbsp;{q}&nbsp;»</>}
         </p>
         <div id="liste">
+          <nav class="choix-camp" aria-label="Choisir un camp">
+            {choixCamp.map((x) => <a href={versCamp(x.c)} aria-current={f.camp === x.c ? 'true' : undefined}>{x.nom}</a>)}
+          </nav>
           {
             trouves.length === 0 && (
               <div class="vide pile">
@@ -151,20 +166,28 @@ const parCamp = (c: Camp) => s.domaines.filter((d) => d.camp === c);
           }
           {
             trouves.length > 0 &&
-              groupes.map((g) => (
-                <section class="groupe">
-                  {g.titre && (
-                    <h2>
-                      {g.titre} <span>{g.camp && camps[g.camp].court}</span>
-                    </h2>
-                  )}
+              groupes.map((g) => {
+                const lignes = (
                   <ul class="lignes">
                     {g.liste.map((a) => (
                       <LigneArgument a={a} niveau={g.titre ? 'h3' : 'h2'} />
                     ))}
                   </ul>
-                </section>
-              ))
+                );
+                return g.titre ? (
+                  <details class="groupe" open={ouverts}>
+                    <summary>
+                      <h2>{g.titre}</h2>
+                      <span>
+                        {g.camp && camps[g.camp].court}, {pluriel(g.liste.length, 'argument')}
+                      </span>
+                    </summary>
+                    {lignes}
+                  </details>
+                ) : (
+                  <section class="groupe">{lignes}</section>
+                );
+              })
           }
         </div>
       </section>
@@ -203,6 +226,37 @@ const parCamp = (c: Camp) => s.domaines.filter((d) => d.camp === c);
     gap: var(--e2);
     min-height: 2.875rem;
   }
+  .filtres > summary::after {
+    content: '+' / '';
+    margin-inline-start: auto;
+    font-size: 1.35rem;
+    font-weight: 400;
+    line-height: 1;
+  }
+  .filtres[open] > summary::after {
+    content: '−' / '';
+  }
+  .choix-camp {
+    display: flex;
+    gap: var(--e2);
+    padding-block: var(--e4) var(--e2);
+  }
+  .choix-camp a {
+    flex: 1 1 0;
+    display: grid;
+    place-items: center;
+    min-height: 2.75rem;
+    padding: 0.25rem 0.5rem;
+    border: 1px solid var(--trait-fort);
+    font-family: var(--sans);
+    font-size: var(--t-ui);
+    text-align: center;
+    text-decoration: none;
+  }
+  .choix-camp a[aria-current] {
+    border-width: 2px;
+    font-weight: 700;
+  }
   .filtres-corps {
     display: grid;
     gap: var(--e4);
@@ -226,23 +280,46 @@ const parCamp = (c: Camp) => s.domaines.filter((d) => d.camp === c);
     padding-block-end: var(--e3);
     border-block-end: 1px solid var(--trait-fort);
   }
-  .groupe + .groupe {
-    margin-block-start: var(--e7);
+  details.groupe {
+    border-block-end: 1px solid var(--trait);
   }
-  .groupe:first-child h2 {
-    margin-block-start: var(--e5);
+  details.groupe[open] {
+    padding-block-end: var(--e5);
+  }
+  .groupe summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 var(--e3);
+    padding-block: var(--e4);
+    padding-inline-end: 2rem;
+    position: relative;
+    cursor: pointer;
+    list-style: none;
+  }
+  .groupe summary::-webkit-details-marker {
+    display: none;
+  }
+  .groupe summary::after {
+    content: '+' / '';
+    position: absolute;
+    inset-inline-end: 0.25rem;
+    top: var(--e4);
+    font-family: var(--sans);
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+  .groupe[open] > summary::after {
+    content: '−' / '';
   }
   .groupe h2 {
-    font-size: 1.75rem;
-    margin-block-end: var(--e2);
+    font-size: 1.5rem;
+    margin: 0;
   }
-  .groupe h2 span {
+  .groupe summary span {
     font-family: var(--sans);
     font-size: var(--t-ui);
-    font-weight: 450;
-    letter-spacing: 0;
     color: var(--encre-douce);
-    margin-inline-start: var(--e2);
   }
   .vide {
     padding-block-start: var(--e5);
@@ -257,6 +334,10 @@ const parCamp = (c: Camp) => s.domaines.filter((d) => d.camp === c);
   }
 
   @media (max-width: 60rem) {
+    /* Pendant une recherche, les résultats remontent : le clavier du téléphone cache le bas de l'écran. */
+    .page:has(#q:not(:placeholder-shown)) :is(.chapeau, #q-aide) {
+      display: none;
+    }
     .cadre {
       grid-template-columns: minmax(0, 1fr);
       gap: var(--e5);

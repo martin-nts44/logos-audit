@@ -81,12 +81,12 @@ export const commun = soigner({
   avisIA:
     "Des IA ont écrit et jugé ces textes. Aucun spécialiste humain ne les a encore relus : gardez l'œil ouvert.",
   menu: [
+    { href: '/parcours', nom: 'Débuter' },
     { href: '/arguments', nom: 'Arguments' },
     { href: '/textes', nom: 'Textes anciens' },
     { href: '/origines', nom: 'Origines' },
-    { href: '/debat', nom: 'Débat' },
+    { href: '/debat', nom: 'Débat entre religions' },
     { href: '/methode', nom: 'Méthode' },
-    { href: '/avancement', nom: 'Avancement' },
   ],
   pied: [
     {
@@ -130,9 +130,11 @@ export const accueil = soigner({
   description:
     'Des arguments pour et contre Dieu, examinés avec les mêmes règles par des IA. Chacun reçoit un verdict, avec ses sources.',
   h1: 'Croire, douter, vérifier.',
-  chapeau: 'Des arguments pour et contre Dieu, examinés avec les mêmes règles. Chacun reçoit un verdict, avec ses sources.',
+  chapeau: 'Des arguments pour et contre Dieu, examinés par des IA avec les mêmes règles. Chacun reçoit un verdict, avec ses sources.',
   boutonLire: 'Lire les arguments',
   boutonDebuter: 'Débuter en cinq minutes',
+  chercher: 'Chercher un sujet : souffrance, Big Bang, Trinité…',
+  chercherBouton: 'Chercher',
   frise: {
     alt: "Détail de La Création d'Adam de Michel-Ange : la main d'Adam et la main de Dieu se tendent sans se toucher.",
     legende: "Michel-Ange, La Création d'Adam, 1511, détail. Les deux doigts ne se touchent pas : notre question tient dans cet écart.",

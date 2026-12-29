@@ -5,13 +5,12 @@ import { nombre, traditions, typo, verdicts } from '../lib/textes/fr.pages';
 import { statistiques, trouverArgument } from '../lib/contenu';
 
 const s = statistiques();
-const ct = s.camps.contre.verdicts.tient;
-const pt = s.camps.pour.verdicts.tient;
-const titreScore = typo(`Pourquoi « ${ct} contre ${pt} » n'est pas un score`);
-// Trois exemples de chaque côté, choisis dans le bilan du projet. Les textes viennent des fiches.
-const exemples = (ids: string[]) => ids.map((id) => trouverArgument(id)).filter((a) => a !== undefined);
-const etroites = exemples(['O-106', 'O-101', 'O-096']);
-const larges = exemples(['P-010', 'P-013', 'P-027']);
+// Exemples de même verdict (« tient ») des deux côtés, du plus large au plus étroit. Les textes viennent des fiches.
+const tiennent = (ids: string[]) => ids.map((id) => trouverArgument(id)).filter((a) => a !== undefined && a.verdict === 'tient');
+const exemples = [
+  { titre: 'Des objections qui tiennent', liste: tiennent(['O-011', 'O-140', 'O-106']) },
+  { titre: 'Des arguments pour Dieu qui tiennent', liste: tiennent(['P-059', 'P-064']) },
+];
 const colonnes = ['refute', 'affaibli', 'ouvert', 'tient', 'litige'] as const;
 const { total, accord, unCran, desaccord } = s.juges;
 const surDix = (n: number) => nombre(Math.round((n / total) * 100));
@@ -30,28 +29,24 @@ const religions = s.traditions
     </header>
 
     <section id="pas-un-score">
-      <h2>{titreScore}</h2>
+      <h2>Pourquoi on ne compte pas les points</h2>
       <div class="prose">
-        <p>{typo(`Dans notre collection, ${ct} arguments contre Dieu « tiennent », et ${pt === 0 ? 'aucun argument pour Dieu' : `${pt === 1 ? 'un seul argument' : `${pt} arguments`} pour Dieu`}. On pourrait croire à un match. Ce serait une erreur, car les deux camps ne tirent pas sur la même cible.`)}</p>
+        <p>{typo("Additionner les verdicts de chaque camp ne dirait pas qui a raison. Un argument peut viser l'existence de Dieu, une doctrine, ou une seule phrase d'un livre. Il « tient » contre sa cible, et contre elle seule. Regardez ce que visent ceux-ci.")}</p>
       </div>
       <div class="cibles">
-        <div>
-          <h3>Ce que visent des objections qui tiennent</h3>
-          <p class="petit">Des cibles étroites, faciles à toucher.</p>
-          <ul class="liste-nue">
-            {etroites.map((a) => <li><a href={`/arguments/${a.id}`}>{typo(a.titre)}</a><span>{typo(a.cible)}</span></li>)}
-          </ul>
-        </div>
-        <div>
-          <h3>Ce que visent les meilleurs arguments pour Dieu</h3>
-          <p class="petit">Une cible immense, bien plus dure à atteindre.</p>
-          <ul class="liste-nue">
-            {larges.map((a) => <li><a href={`/arguments/${a.id}`}>{typo(a.titre)}</a><span>{typo(a.cible)}</span></li>)}
-          </ul>
-        </div>
+        {
+          exemples.map((e) => (
+            <div>
+              <h3>{e.titre}</h3>
+              <ul class="liste-nue">
+                {e.liste.map((a) => <li><a href={`/arguments/${a!.id}`}>{typo(a!.titre)}</a><span>{typo(`Vise : ${a!.cible}`)}</span></li>)}
+              </ul>
+            </div>
+          ))
+        }
       </div>
       <div class="prose">
-        <p>Beaucoup de croyants acceptent sans difficulté que le Déluge n’a pas couvert toute la Terre. À l’inverse, un argument « ouvert » n’est pas un argument perdu : personne n’a trouvé de quoi le clore.</p>
+        <p>Notre choix d’arguments pèse aussi : nous avons écrit plus d’objections que d’arguments pour Dieu. Et un argument « ouvert » n’est pas un argument perdu : personne n’a trouvé de quoi le clore.</p>
       </div>
     </section>
 
@@ -76,7 +71,10 @@ const religions = s.traditions
                   <th scope="row">
                     <a href={`/arguments?domaine=${d.code}`}>{typo(d.titre)}</a>
                   </th>
-                  <td class="col-barre"><BarreVerdicts compte={d.verdicts} nom={typo(d.titre)} /></td>
+                  <td class="col-barre">
+                    <BarreVerdicts compte={d.verdicts} nom={typo(d.titre)} />
+                    <span class="en-mots" aria-hidden="true">{colonnes.filter((k) => d.verdicts[k]).map((k) => `${verdicts[k].nom} ${d.verdicts[k]}`).join(', ')}</span>
+                  </td>
                   {colonnes.map((k) => <td class="nombre">{nombre(d.verdicts[k])}</td>)}
                 </tr>
               ))
@@ -241,6 +239,36 @@ const religions = s.traditions
   }
   .religions dd {
     margin: 0;
+  }
+  .en-mots {
+    display: none;
+  }
+  /* Sur téléphone, les nombres passent sous la barre au lieu de sortir de l'écran. */
+  @media (max-width: 40rem) {
+    .grande .nombre,
+    .grande thead {
+      display: none;
+    }
+    .grande tr,
+    .grande th[scope='row'],
+    .grande td.col-barre {
+      display: block;
+      width: auto;
+      min-width: 0;
+      border: 0;
+      padding-inline: 0;
+    }
+    .grande tr {
+      padding-block: var(--e3);
+      border-block-end: 1px solid var(--trait);
+    }
+    .en-mots {
+      display: block;
+      font-family: var(--sans);
+      font-size: var(--t-petit, 0.9rem);
+      margin-block-start: 0.3rem;
+      color: var(--encre-douce);
+    }
   }
   @media (max-width: 52rem) {
     .cibles {

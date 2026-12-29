@@ -10,6 +10,9 @@ import { signer } from './secret.ts';
 import { courrielValide, empreinteTexte, nettoyer, uneLigne } from './texte.ts';
 import { erreurs as E, types, verdictsCourriel, type StatutProposition, type TypeProposition, type VerdictProposition } from './textes/fr.formulaires.ts';
 
+/** « O-012 Des enfants naissent… », choisi dans la liste, ou « o-12 », tapé à la main : on garde le numéro. */
+export const numeroDe = (t: string): string => { const m = /^\s*([OP])-?(\d{1,3})\b/i.exec(t); return m ? `${m[1].toUpperCase()}-${m[2].padStart(3, '0')}` : uneLigne(t).toUpperCase(); };
+
 /** Ce que le service a besoin de savoir d'un argument du site. */
 export interface Fiche { id: string; titre: string; verdict: string }
 export type Catalogue = (id: string) => Fiche | undefined;
@@ -32,7 +35,7 @@ const champ = (f: FormData, nom: string): string => { const v = f.get(nom); retu
 
 export function lireSaisie(f: FormData): Saisie {
   return {
-    type: champ(f, 'type'), camp: champ(f, 'camp'), argument: uneLigne(champ(f, 'argument')).toUpperCase(), texte: nettoyer(champ(f, 'texte')), source: uneLigne(champ(f, 'source')),
+    type: champ(f, 'type'), camp: champ(f, 'camp'), argument: numeroDe(champ(f, 'argument')), texte: nettoyer(champ(f, 'texte')), source: uneLigne(champ(f, 'source')),
     pseudo: uneLigne(champ(f, 'pseudo')), courriel: uneLigne(champ(f, 'courriel')).toLowerCase(), garder: champ(f, 'garder') === '1', consentement: champ(f, 'consentement') === '1',
   };
 }

@@ -67,6 +67,37 @@ function preparer(d: Document) {
   return p;
 }
 
+/** Vrai si une seule faute de frappe sépare deux mots : lettre en trop, oubliée, changée, ou deux lettres inversées. */
+export function presque(a: string, b: string): boolean {
+  if (Math.abs(a.length - b.length) > 1) return false;
+  let i = 0, j = a.length, k = b.length;
+  while (i < j && i < k && a[i] === b[i]) i++;
+  while (j > i && k > i && a[j - 1] === b[k - 1]) { j--; k--; }
+  const [x, y] = [a.slice(i, j), b.slice(i, k)];
+  return x.length + y.length <= 1 || (x.length === 1 && y.length === 1) || (x.length === 2 && y.length === 2 && x[0] === y[1] && x[1] === y[0]);
+}
+
+/** Second essai quand rien n'est trouvé : mots collés (« bigbang ») et fautes de frappe (« Big Bnag »). */
+function chercherTolerant(documents: Document[], termes: string[]): Resultat[] {
+  const colle = termes.join('');
+  const sortie: Resultat[] = [];
+  for (const d of documents) {
+    const champs = preparer(d);
+    let total = 0;
+    if (colle.length >= 5) for (const c of champs) if (c.texte.replaceAll(' ', '').includes(colle)) total = Math.max(total, 2 * c.poids);
+    if (!total) {
+      for (const t of termes) {
+        let meilleur = 0;
+        for (const c of champs) if (c.texte.includes(` ${t}`) || (t.length >= 4 && c.texte.split(' ').some(m => m.length >= 4 && presque(t, m)))) meilleur = Math.max(meilleur, c.poids);
+        if (!meilleur) { total = 0; break; }
+        total += meilleur;
+      }
+    }
+    if (total) sortie.push({ id: d.id, score: total });
+  }
+  return sortie.sort((a, b) => b.score - a.score || a.id.localeCompare(b.id));
+}
+
 /** Recherche : chaque mot tapé doit se trouver dans le document, en entier ou au début d'un mot. */
 export function chercher(documents: Document[], texte: string): Resultat[] {
   const demandes = normaliser(texte).split(' ').filter(Boolean);
@@ -89,5 +120,6 @@ export function chercher(documents: Document[], texte: string): Resultat[] {
     }
     if (complet) sortie.push({ id: d.id, score: total });
   }
+  if (!sortie.length) return chercherTolerant(documents, termes);
   return sortie.sort((a, b) => b.score - a.score || a.id.localeCompare(b.id));
 }

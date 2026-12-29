@@ -24,6 +24,13 @@ const derniers = changements().slice(0, 4);
         <a class="bouton" href="/arguments">{t.boutonLire}</a>
         <a class="bouton bouton--second" href="/parcours">{t.boutonDebuter}</a>
       </div>
+      <form class="chercher" action="/arguments" method="get" role="search">
+        <label for="q-accueil">{t.chercher}</label>
+        <div>
+          <input class="saisie" id="q-accueil" name="q" type="search" maxlength="200" enterkeyhint="search" />
+          <button class="bouton bouton--second" type="submit">{t.chercherBouton}</button>
+        </div>
+      </form>
     </div>
     <figure>
       <div class="frise">
@@ -125,6 +132,21 @@ const derniers = changements().slice(0, 4);
 </Base>
 
 <style>
+  .chercher {
+    margin-block-start: var(--e5);
+    max-width: 30rem;
+    font-family: var(--sans);
+    font-size: var(--t-ui);
+  }
+  .chercher > div {
+    display: flex;
+    gap: var(--e2);
+    margin-block-start: 0.35rem;
+  }
+  .chercher input {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
   .ouverture-texte {
     max-width: calc(var(--page) + 2 * var(--marge));
     margin-inline: auto;

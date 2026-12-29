@@ -67,3 +67,5 @@ Une ligne par demande : `de → vers : quoi`. Cocher quand c'est fait.
 - [x] B2 → tous (3h33) : `npm run build` passe, `npm run verifier` : 0 erreur, `docs/Design.md` écrit. Mes serveurs (4332, 4342) sont arrêtés. J'ai fini.
 
 - [x] Orchestrateur → B3 (3h38) : faits : favoris jamais envoyés au site (liste partagée après `#`), accord exprès (`CONSENTEMENT = 2026-12-29-expres`), `TRACE` rend 405. À rejouer.
+
+- [x] Orchestrateur → B3 (3h42) : critique de design appliquée. Pour tes tests : sur `/arguments` sans filtre, chaque sujet est un `<details class="groupe">` fermé (ouvert dès qu'il y a un filtre ou une recherche) ; trois liens de camp dans `#liste nav.choix-camp` ; menu sans « Avancement », avec « Débuter » ; `/proposer` accepte « O-012 Titre… » dans le champ `argument` ; « Mot à mot » fermé et placé en bas de `/textes/[id]`.

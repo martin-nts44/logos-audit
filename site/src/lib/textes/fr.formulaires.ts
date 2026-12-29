@@ -54,7 +54,7 @@ export const proposer = {
   camp: "Cet argument plaide…",
   camps: { contre: "contre l'existence de Dieu", pour: "pour l'existence de Dieu", '': 'je ne sais pas' },
   argument: 'Argument concerné',
-  argumentAide: 'Son numéro sur le site, par exemple O-012 ou P-008.',
+  argumentAide: 'Tapez un mot du titre et choisissez dans la liste, ou écrivez son numéro, par exemple O-012.',
   texte: 'Votre texte',
   texteAide: 'Une seule idée, avec vos mots. 3 000 caractères au plus.',
   source: 'Une source',

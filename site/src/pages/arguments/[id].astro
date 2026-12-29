@@ -50,6 +50,7 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
         <span class="chiffres">{a.id}</span>
         {v.numero > 1 && <a href="#histoire">Texte revu, version {v.numero}</a>}
       </p>
+      <p class="petit fiche-avis-tete">{t.avis}</p>
     </header>
 
     <hr class="ecart" />

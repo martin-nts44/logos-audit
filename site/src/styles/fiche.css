@@ -28,6 +28,11 @@
   color: var(--encre-douce);
 }
 
+.fiche-avis-tete {
+  grid-column: 1 / -1;
+  color: var(--encre-douce);
+}
+
 .fiche-corps {
   display: grid;
   gap: var(--e7);

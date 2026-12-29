@@ -22,5 +22,9 @@ for g in "${groupes[@]}"; do
   LOT=$i SANS_BUILD=1 OUVRIERS=$o node node_modules/@playwright/test/cli.js test "${a[@]}" > "tests/.tmp/$g.log" 2>&1 &
   i=$((i + 1))
 done
+if [ $# -eq 0 ]; then LOT=9 node tests/outils/flou.mjs > tests/.tmp/flou.log 2>&1 & fi
 wait
 node tests/outils/resume.mjs "$i"
+[ $# -eq 0 ] && { echo "Demandes absurdes :"; tr '\n' ' ' < tests/.tmp/flou.log; echo; }
+# Bases jetables de ce lancement (environ 40 Mo chacune), créées par ces tests.
+rm -rf tests/.tmp/bases-[0-9] tests/.tmp/dist-relais-[0-9]

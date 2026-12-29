@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Verdict from '../../components/Verdict.astro';
 import { base } from '../../lib/base';
-import { proches, trouverArgument } from '../../lib/contenu';
+import { listerArguments, proches, trouverArgument } from '../../lib/contenu';
 import { transport } from '../../lib/courriels/transport';
 import { jetonDepart } from '../../lib/limites';
 import { deposer, lireSaisie, saisieVide, TEXTE_MAX, type Champ, type Depot, type Saisie } from '../../lib/propositions';
@@ -98,7 +98,8 @@ const faux = (c: Champ) => erreurs[c] ? 'true' : undefined;
           <div class="champ" data-argument>
             <label for="champ-argument">{t.argument} <span class="facultatif">(sauf pour un nouvel argument)</span></label>
             <p class="aide" id="aide-argument">{typo(t.argumentAide)}</p>
-            <input id="champ-argument" name="argument" type="text" value={saisie.argument} maxlength="10" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby={decrit('aide-argument', vise && 'titre-argument', erreurs.argument && 'erreur-argument')} aria-invalid={faux('argument')} />
+            <input id="champ-argument" name="argument" type="text" value={saisie.argument} maxlength="200" autocomplete="off" spellcheck="false" list="tous-les-arguments" aria-describedby={decrit('aide-argument', vise && 'titre-argument', erreurs.argument && 'erreur-argument')} aria-invalid={faux('argument')} />
+            <datalist id="tous-les-arguments">{listerArguments().map((a) => <option value={`${a.id} ${a.titre}`} />)}</datalist>
             {vise && <p class="petit" id="titre-argument">{typo(vise.titre)}</p>}
             {erreurs.argument && <p class="erreur" id="erreur-argument">{typo(erreurs.argument)}</p>}
           </div>

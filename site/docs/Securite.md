@@ -4,7 +4,7 @@ Contrôles faits le 2026-12-29 par un agent IA, sur le PC, avec des serveurs de 
 
 ## Ce qui est protégé, et par quel test
 
-Tests dans `tests/e2e/securite.spec.ts`. Lancer : `bash tests/outils/tout.sh securite`.
+Tests dans `tests/e2e/securite.spec.ts`. Lancer : `bash tests/outils/tout.sh securite`. Dernier passage, le 2026-12-29 à 3h35 : 28 sur 28.
 
 | Attaque | Protection | Essayé |
 | :--- | :--- | :--- |
@@ -18,6 +18,8 @@ Tests dans `tests/e2e/securite.spec.ts`. Lancer : `bash tests/outils/tout.sh sec
 | Cookie d'administration volé ou modifié | Signé, 4 heures, invisible aux scripts, fermé à la déconnexion | Oui |
 | Envois en masse | 5 propositions par heure et par adresse ; 10 messages par jour vers un même e-mail ; champ piège ; 3 secondes au moins | 12 envois en même temps, 14 adresses différentes |
 | Textes énormes | 3 000 signes ; 512 Ko par envoi | 3 Mo, adresse de 12 000 signes |
+| Demandes absurdes | Une erreur ne montre ni chemin ni code | 812 demandes sur 32 routes et 7 formulaires : aucune erreur 500 (`tests/outils/flou.mjs`) |
+| Favoris, qui peuvent révéler une croyance | Ils restent dans le navigateur | Aucune adresse demandée ne contient un favori |
 | Sortir du dossier servi | Chemins nettoyés | 19 écritures |
 | Redirection vers un site pirate, faux nom de site | Aucune adresse prise dans la demande ; liens des e-mails fixés par `SITE_URL` | 11 écritures, `Host` et `X-Forwarded-Host` |
 | Ordres cachés pour les IA qui jugent | Le texte reste une donnée dans un champ, avec un avertissement lu avant lui | Un texte qui imite une réponse et une consigne |
@@ -38,7 +40,7 @@ Tests dans `tests/e2e/securite.spec.ts`. Lancer : `bash tests/outils/tout.sh sec
 
 ## Signaler un problème
 
-La page Contact n'a pas encore d'adresse vérifiée par ce test. Avant l'ouverture, il faut :
+**Aujourd'hui, il n'y a pas de voie privée** : la page Contact renvoie vers les demandes GitHub, qui sont publiques. Avant l'ouverture, il faut :
 
 - une adresse dédiée (par exemple `securite@` suivi du domaine), écrite sur la page Contact et dans `/.well-known/security.txt` ;
 - une promesse simple : réponse sous 7 jours, aucune poursuite contre une personne qui prévient sans abuser ;

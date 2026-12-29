@@ -79,45 +79,6 @@ const constat = p.controle?.constat ?? '';
       <p class="petit">{t.bNote} {t.avis}</p>
     </section>
 
-    {
-      p.mots.length > 0 && (
-        <section class="section">
-          <h2>{t.mots}</h2>
-          <p class="petit mots-note">{t.motsNote}</p>
-          <details class="mots-cadre" open={p.mots.length <= 30}>
-          <summary>{p.mots.length} mots</summary>
-          <ol class="mots liste-nue" dir={l.dir}>
-            {p.mots.map((m) => {
-              const lm = langueDe(m.forme, p.langue);
-              return (
-                <li>
-                  <span class="forme" lang={lm.lang} dir={lm.dir}>
-                    {m.forme}
-                  </span>
-                  <span class="sens" dir="ltr">
-                    <Riche texte={m.sens} sauf={p.id} />
-                  </span>
-                  <span class="analyse" dir="ltr">
-                    {m.base &&
-                      (melange(m.base) ? (
-                        <Riche texte={m.base} sauf={p.id} />
-                      ) : (
-                        <bdi lang={langueDe(m.base, p.langue).lang} dir={langueDe(m.base, p.langue).dir}>
-                          {m.base}
-                        </bdi>
-                      ))}
-                    {m.base && m.analyse && ', '}
-                    <Riche texte={m.analyse} sauf={p.id} />
-                  </span>
-                </li>
-              );
-            })}
-          </ol>
-          </details>
-        </section>
-      )
-    }
-
     <div class="fiche-corps section">
       {
         p.choix.length > 0 && (
@@ -193,6 +154,45 @@ const constat = p.controle?.constat ?? '';
         <Sources sources={p.sources} ancres />
       </section>
     </div>
+
+    {
+      p.mots.length > 0 && (
+        <section class="section">
+          <h2>{t.mots}</h2>
+          <p class="petit mots-note">{t.motsNote}</p>
+          <details class="mots-cadre">
+          <summary>{p.mots.length} mots</summary>
+          <ol class="mots liste-nue" dir={l.dir}>
+            {p.mots.map((m) => {
+              const lm = langueDe(m.forme, p.langue);
+              return (
+                <li>
+                  <span class="forme" lang={lm.lang} dir={lm.dir}>
+                    {m.forme}
+                  </span>
+                  <span class="sens" dir="ltr">
+                    <Riche texte={m.sens} sauf={p.id} />
+                  </span>
+                  <span class="analyse" dir="ltr">
+                    {m.base &&
+                      (melange(m.base) ? (
+                        <Riche texte={m.base} sauf={p.id} />
+                      ) : (
+                        <bdi lang={langueDe(m.base, p.langue).lang} dir={langueDe(m.base, p.langue).dir}>
+                          {m.base}
+                        </bdi>
+                      ))}
+                    {m.base && m.analyse && ', '}
+                    <Riche texte={m.analyse} sauf={p.id} />
+                  </span>
+                </li>
+              );
+            })}
+          </ol>
+          </details>
+        </section>
+      )
+    }
 
     {
       lies.length > 0 && (
