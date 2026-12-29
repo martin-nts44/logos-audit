@@ -1,0 +1,518 @@
+[
+ {
+  "id": "O-174",
+  "resume": "L'attaque voit deux sauts : de « on croit moins » à « ce n'est plus croyable », puis à « il faut créer ses valeurs ». La défense garde le défi : dire pourquoi on conserve la morale sans son ancienne base.",
+  "reponse": "Nietzsche décrit un vrai recul, mais il en tire trop. Que beaucoup d’Européens ne croient plus ne montre pas que la foi soit devenue impossible à croire. Il pense aussi que la morale chrétienne tombe avec Dieu, parce que le christianisme formerait un tout où l’homme ne peut pas savoir seul ce qui est bien. Or l’un des plus anciens textes chrétiens nuance ce point : pour Paul, des païens qui n’ont pas la loi en portent l’œuvre écrite dans leur cœur. Enfin, même si l’ancienne base cédait, il ne s’ensuivrait pas que chacun doive inventer ses valeurs. On pourrait chercher une autre base, ou garder ce que l’on a de bonnes raisons de garder.",
+  "replique": "Le chiffre mondial répond à côté : Nietzsche parle de l'Europe, où la foi chrétienne a cessé d'être une évidence partagée dans plusieurs pays. Et il ne prétend pas prouver par un sondage que Dieu n'existe pas. Son défi porte sur la suite : on ne peut pas abandonner la foi et garder, sans nouvelle raison, l'idée que chaque vie a une valeur égale et sacrée. On peut lui répondre par une autre base, comme la raison ou nos besoins communs. Mais fournir cette base, c'est accepter son exigence, pas la réfuter. Il ajoutait qu'expliquer comment la croyance est née rend inutile la preuve que Dieu n'existe pas : ce point-là est bien plus fragile, car l'origine d'une idée ne dit pas si elle est vraie.",
+  "attaque": "L’argument passe d’un fait de société (on croit moins) à une valeur (ce n’est plus croyable), puis à un devoir (créer ses valeurs), sans raison pour aucun des deux pas. (type : logique, force : forte)",
+  "defense": "Nietzsche fait un constat et en tire une conséquence. Le constat : en Europe, la foi au Dieu chrétien n'est plus une base commune qu'on peut tenir pour acquise. La conséquence : la morale chrétienne forme un tout, et l'on ne peut pas retirer Dieu en gardant le reste comme allant de soi. Celui qui ne croit plus doit donc refonder ses valeurs, ou dire pourquoi il garde celles-là.",
+  "limite": "Ce n'est pas un argument contre l'existence de Dieu. « N'est plus croyable » dépasse le constat : les chiffres montrent que l'on croit moins, pas que la foi est devenue indigne d'être crue. « Il faut créer ses propres valeurs » ne suit pas non plus : on peut refonder la morale sur autre chose qu'une création personnelle.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Au § 343, Nietzsche affirme que la foi au Dieu chrétien est devenue indigne de foi ; le passage l’annonce comme un événement et n’en donne pas de preuve.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Au § 343, Nietzsche annonce comme un événement que la foi au Dieu chrétien n’est plus croyable (« unglaubwürdig geworden »), sans en donner de preuve à cet endroit. Il propose une explication plus loin dans le même livre (§ 357) : l’exigence de vérité, née de la morale chrétienne elle-même, aurait fini par ne plus supporter cette foi.",
+    "url": "https://www.gutenberg.org/cache/epub/52881/pg52881.txt"
+   },
+   {
+    "fait": "Nietzsche fonde la chute de la morale chrétienne sur l’idée que le christianisme suppose l’homme incapable de connaître le bien.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Nietzsche donne d’abord une autre raison : le christianisme est un système, et si l’on en retire la foi en Dieu, tout se brise. Il ajoute que le christianisme suppose que l’homme ne sait pas, et ne peut pas savoir, ce qui est bon ou mauvais pour lui, et que sa morale est un ordre venu d’en haut. L’ignorance de l’homme est donc une partie de sa raison, pas toute sa raison.",
+    "url": "https://www.gutenberg.org/cache/epub/52263/pg52263.txt"
+   },
+   {
+    "fait": "Paul affirme que des païens sans la loi en montrent l’œuvre écrite dans leur cœur.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Paul écrit que, quand des païens qui n’ont pas la loi font par nature ce qu’elle demande, ils montrent l’œuvre de la loi écrite dans leur cœur, et que leur conscience en témoigne.",
+    "url": "https://bible-api.com/romans+2:14-15?translation=web"
+   },
+   {
+    "fait": "Au § 343, Nietzsche définit lui-même « Dieu est mort » : la foi au Dieu chrétien est devenue indigne d'être crue, et cela jette ses premières ombres sur l'Europe.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Au § 343, Nietzsche explique lui-même « Dieu est mort » : la foi au Dieu chrétien a cessé d’être croyable (« unglaubwürdig geworden »), et cela commence à jeter ses premières ombres sur l’Europe.",
+    "url": "https://www.gutenberg.org/cache/epub/52881/pg52881.txt"
+   },
+   {
+    "fait": "Nietzsche soutient que celui qui renonce à la foi chrétienne perd tout droit à la morale chrétienne, parce que le christianisme est un système.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Nietzsche soutient que celui qui abandonne la foi chrétienne perd tout droit à la morale chrétienne, parce que le christianisme est un système dont on ne peut retirer la foi en Dieu sans briser le tout.",
+    "url": "https://www.gutenberg.org/cache/epub/52263/pg52263.txt"
+   }
+  ],
+  "sources": [
+   "S-332",
+   "S-3023",
+   "S-3024"
+  ]
+ },
+ {
+  "id": "O-187",
+  "resume": "L'attaque montre que l'eau bouillie était connue dans l'Antiquité : le silence n'est donc pas de l'ignorance sur ce point. La défense passe à l'eau salée et sucrée et aux mains lavées, plus solides.",
+  "reponse": "L’argument lit le silence des livres saints comme un signe d’ignorance. Cela ne marche pas pour l’eau bouillie. Vers 400 avant notre ère, un traité attribué à Hippocrate demande déjà de faire bouillir l’eau de pluie, contre l’odeur et la toux il est vrai, et Hérodote raconte que le roi de Perse voyage avec de l’eau bouillie. Se taire là-dessus montre donc un choix de sujet, pas un savoir manquant. Il n’est pas sûr non plus que « quelques phrases » auraient suffi : au XIXe siècle, Semmelweis a dit clairement de se laver les mains, et on l’a rejeté. Reste la question la plus forte, que cela ne règle pas : pourquoi un Dieu bon n’aurait-il rien dit pour les femmes qui accouchent ?",
+  "replique": "Ces livres ne parlent pas que de salut : le Lévitique détaille même comment gratter et recrépir les murs d'une maison tachée. Le sujet n'était donc pas interdit. Les règles citées montrent aussi qu'un conseil pouvait passer sans théorie, ce qui rend l'absence des plus utiles plus étonnante. À Vienne, en 1847, les mains lavées font chuter les morts en couches avant que l'on connaisse les microbes. L'exemple le plus fort est l'eau avec du sel et du sucre : environ 70 millions de vies sauvées depuis les années 1970. Quant à la valeur de la découverte, elle ne demandait pas ce prix : il reste assez à chercher, et les enfants morts avant n'en ont rien reçu. Dieu peut avoir une raison inconnue de se taire. Cela rend le silence possible, pas attendu.",
+  "attaque": "L’un des deux exemples ne prouve pas l’ignorance des auteurs : faire bouillir l’eau était déjà conseillé et pratiqué dans l’Antiquité, et l’idée que quelques phrases auraient suffi n’est pas établie. (type : fait, force : forte)",
+  "defense": "Presque toujours dans l'histoire, environ un enfant sur deux est mort avant l'âge adulte. Des gestes simples, qui ne demandent pas de connaître les microbes, auraient évité une part de ces décès : se laver les mains avant un accouchement, faire bouillir l'eau, donner de l'eau salée et sucrée à un enfant qui a la diarrhée. Aucun livre saint ne les enseigne clairement. Ce silence est plus attendu d'auteurs humains que d'un Dieu bon qui sait tout. C'est un indice, pas une preuve.",
+  "limite": "L'argument ne vise qu'un Dieu auteur direct d'un livre saint, pas tout Dieu. Il ne prouve pas l'absence de toute raison de se taire. « Quelques phrases auraient suffi » est une estimation : faire bouillir l'eau demande du combustible, et une règle écrite n'est pas toujours suivie. La règle sur la peste et l'enfouissement des excréments sont de vrais conseils utiles : dire que ces livres « ne disent rien » serait faux.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le traité hippocratique « Des airs, des eaux et des lieux » demande de faire bouillir et de filtrer l’eau de pluie.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Le traité dit bien que l’eau de pluie doit être bouillie (aphepsesthai), sinon elle sent mauvais et donne enrouement, toux et voix grave : il ne parle pas de maladies mortelles et réserve ce conseil à l’eau de pluie. « Filtrer » est moins sûr : le texte grec courant porte un autre mot (aposepesthai), et le traducteur Adams dit suivre une correction proposée par Coray, que Littré hésitait à admettre.",
+    "url": "https://www.gutenberg.org/files/72583/72583-h/72583-h.htm"
+   },
+   {
+    "fait": "Hérodote rapporte que le roi de Perse fait transporter de l’eau bouillie du Choaspès dans ses campagnes.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Hérodote rapporte que le roi de Perse, partout où il marche, est suivi de nombreux chariots portant dans des vases d’argent de l’eau bouillie du Choaspès, la seule rivière dont il boit. Il ne dit pas pourquoi on la fait bouillir.",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt"
+   },
+   {
+    "fait": "Dans des sociétés et des époques très diverses, environ la moitié des enfants mouraient avant l'âge adulte ; le taux mondial est passé d'environ 50 % à 4 %.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Dans des sociétés et des époques très diverses, environ la moitié des enfants mouraient ; le taux mondial est passé d’environ 50 % à 4 %.",
+    "url": "https://ourworldindata.org/child-mortality-in-the-past"
+   },
+   {
+    "fait": "Un simple mélange d'eau, de sel et de sucre aurait sauvé environ 70 millions de vies depuis la fin des années 1970.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "On estime qu’un simple mélange d’eau, de sel et de sucre a sauvé environ 70 millions de vies entre la fin des années 1970 et 2019. C’est un ordre de grandeur : plus de 50 millions d’enfants de 1982 à 2007, soit environ 2 millions par an, prolongés jusqu’en 2019.",
+    "url": "https://ourworldindata.org/oral-rehydration-therapy"
+   }
+  ],
+  "sources": [
+   "S-3025",
+   "S-3026",
+   "S-2722",
+   "S-3027"
+  ]
+ },
+ {
+  "id": "O-188",
+  "resume": "L'attaque trouve un contresens : Coran 4.79 parle de ce qui arrive, pas de ce que l'on fait, et le concile d'Orange dit « en nous et avec nous ». La défense garde l'argument contre la seule thèse stricte de la grâce donnée à certains.",
+  "reponse": "Les deux textes cités disent moins, ou autre chose. Dans le Coran (4.79), l'arabe parle d'abord de « ce qui t'atteint » : un bonheur ou un malheur qui arrive, comme une bonne récolte ou une sécheresse. Un commentateur ancien l'a étendu aux actes, mais ce n'est pas le sens premier. Quant au concile d'Orange, il dit bien que l'homme ne peut rien de bon sans Dieu, mais aussi que Dieu agit « en nous et avec nous » pour que nous fassions le bien. L'homme n'est donc pas un simple instrument. Le choix « auteur des deux, ou d'aucun » oublie ce cas : agir vraiment, mais avec une aide. L'objection ne vaut que contre ceux qui nient toute part de l'homme.",
+  "replique": "L'appel à Susan Wolf se retourne contre la doctrine. Pour elle, on peut louer quelqu'un qui ne pouvait pas agir autrement, mais on ne peut blâmer que celui qui était capable de bien faire. Or c'est justement ce qui manque à celui qui n'a pas reçu l'aide décisive. Thomas d'Aquin admet que Dieu ne donne pas à certains une aide qui leur aurait évité de pécher ; il compare Dieu au pilote qui ne dirige pas le navire. Mais on demande des comptes à un pilote qui pouvait sauver le navire et ne l'a pas fait, sauf s'il n'y était pas tenu. Dire « Dieu agit avec nous » ne suffit pas non plus : si ma coopération est elle-même un don, la question revient ; si elle vient de moi, il y a un bien qui vient de moi. C'est cette seconde voie qui répond à l'objection, et elle abandonne la thèse stricte.",
+  "attaque": "Les deux textes cités ne disent pas ce que l’argument leur fait dire : Coran 4.79 parle de ce qui arrive à quelqu’un, pas de ses bonnes ou mauvaises actions, et le concile d’Orange dit que l’homme agit avec Dieu. (type : contresens, force : decisive)",
+  "defense": "L'argument vise la thèse stricte : sans une aide de Dieu que je ne maîtrise pas, je ne peux pas faire le bien ; avec elle, je le fais. Si cette aide me manque, je ne pouvais pas bien agir, et il est injuste de me le reprocher. Si je pouvais bien agir sans elle, alors le bien vient aussi de moi. On ne peut pas tenir ensemble les trois idées : tout le bien vient de Dieu seul, l'aide n'est pas donnée à tous, et la faute est entièrement à moi.",
+  "limite": "L'objection ne touche pas les croyants pour qui l'aide de Dieu est offerte à tous et peut être refusée : la faute est alors un refus, et l'homme pouvait bien agir. Elle doit aussi citer Orange en entier : le canon 9 dit « en nous et avec nous ». Le verset 4.79 du Coran suit un verset qui rapporte tout à Dieu. La phrase « je suis l'auteur des deux, ou d'aucun » est trop forte : une différence entre louange et blâme est défendable, mais elle ne sauve pas la thèse stricte.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Coran 4.79 emploie « mâ asâbaka », ce qui t’atteint ou t’arrive, et non un verbe d’action.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "En 4.79, « asabaka » veut dire « t’atteint, t’arrive » : le verset parle d’abord de ce qui arrive à quelqu’un. Al-Qurtubi le dit : s’il s’agissait de fautes, on lirait « ma asabta », ce que tu as fait. Mais les actes ne sont pas absents : pour Tabari, Qatada et d’autres, le mal qui t’arrive vient « de toi » parce qu’il punit ton péché. Et un commentateur ancien cité par Tabari, Abu al-Aliya, rapporte ce verset aux bonnes et aux mauvaises actions.",
+    "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/4:79"
+   },
+   {
+    "fait": "Ibn Kathir explique le bien et le mal du verset 4.78 par les récoltes, la sécheresse, la famine et la mort des proches.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Pour le verset 4.78, Ibn Kathir explique le bien par les bonnes récoltes et les enfants, et le mal par la sécheresse, la famine et la mort des enfants ou des bêtes. Pour 4.79, il ajoute que le mal t’arrive à cause de tes actes et de tes péchés.",
+    "url": "https://quran.com/an-nisa/79/tafsirs/en-tafisr-ibn-kathir"
+   },
+   {
+    "fait": "Le concile d’Orange dit que Dieu agit en nous et avec nous (canon 9) et que l’homme fait lui-même le bien que Dieu lui donne de faire (canon 20).",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Le canon 9 dit que, chaque fois que nous faisons le bien, Dieu agit « en nous et avec nous » pour que nous le fassions. Le canon 20 dit deux choses : Dieu fait dans l’homme beaucoup de biens que l’homme ne fait pas, et l’homme ne fait aucun bien que Dieu ne lui donne de faire. L’homme agit donc bien, mais le fait laisse de côté la première moitié du canon, qui s’intitule « L’homme ne peut rien de bon sans Dieu ».",
+    "url": "https://patristica.net/denzinger/enchiridion-symbolorum.html"
+   },
+   {
+    "fait": "Selon Susan Wolf, la conduite louable n'exige pas de pouvoir agir autrement, mais la conduite blâmable l'exige ; il serait déraisonnable de blâmer celui qui ne pouvait pas agir selon le bien.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon Susan Wolf, une conduite louable ne demande pas d’avoir pu agir autrement, mais une conduite blâmable le demande : il serait déraisonnable de blâmer quelqu’un qui ne pouvait pas agir selon le vrai et le bien.",
+    "url": "https://plato.stanford.edu/entries/compatibilism/"
+   },
+   {
+    "fait": "Thomas d'Aquin admet que Dieu ne donne pas à certains une aide qui leur aurait évité de pécher, tout en niant que Dieu soit cause du péché.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Thomas d’Aquin admet que Dieu ne donne pas à certains une aide qui leur aurait évité de pécher. Il nie pourtant que Dieu soit cause du péché, car Dieu agit selon sa sagesse et sa justice : un pilote n’est cause du naufrage que s’il pouvait et devait gouverner le navire.",
+    "url": "https://isidore.co/aquinas/english/summa/FS/FS079.html"
+   },
+   {
+    "fait": "Le concile d'Orange dit à la fois que l'homme n'a en propre que mensonge et péché (canon 22) et que Dieu agit en nous et avec nous quand nous faisons le bien (canon 9).",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le canon 22 dit que nul n’a en propre que mensonge et péché, et que toute vérité ou justice en l’homme vient de Dieu ; le canon 9 dit que Dieu agit en nous et avec nous (« in nobis atque nobiscum ») quand nous faisons le bien.",
+    "url": "https://sourcebooks.web.fordham.edu/basis/orange.txt"
+   }
+  ],
+  "sources": [
+   "S-3028",
+   "S-3029",
+   "S-3030",
+   "S-3031",
+   "S-2726",
+   "S-2725"
+  ]
+ },
+ {
+  "id": "P-060",
+  "resume": "L'attaque cite le commentaire de Shankara, où le Seigneur répartit les sorts et fait même faire la mauvaise action. La défense présente le karma comme une réponse au reproche de favoritisme, si l'on admet les vies passées.",
+  "reponse": "Le texte cité ne dit pas que Dieu n’y est pour rien. Pour Shankara, c’est bien le Seigneur qui donne à chacun son sort, en regardant ses actes passés. Et pour le prouver, il cite un passage où Dieu « fait faire une mauvaise action » à celui qu’il veut abaisser. Si Dieu est aussi derrière la faute, la faute n’excuse plus la peine. On répond que les actes d’avant en décident ; mais la question revient à chaque vie, et l’on n’arrive jamais à une première faute libre. Enfin, comment sait-on que nos malheurs viennent de nos actes ? Shankara répond que l’Écriture le dit. C’est une raison pour celui qui y croit déjà, pas une preuve que la victime d’une famine a mérité son sort.",
+  "replique": "Le recul sans fin n'est pas ici un défaut : c'est la réponse. Le reproche demandait qui a distribué les premières chances inégales. S'il n'y a pas eu de première fois, personne ne l'a fait, et chaque sort s'explique par la vie d'avant. Sur la proportion, l'image du texte n'est pas celle d'un juge qui choisit une peine, mais celle d'une graine qui donne sa plante. Une vie très dure peut alors venir d'actes accumulés sur beaucoup de vies, ce que l'on ne peut pas juger à partir d'une seule. L'oubli gêne la leçon, pas la justice : un criminel qui perd la mémoire reste coupable. Enfin, croire au karma n'autorise pas à mépriser une victime ni à lui refuser de l'aide, car ce refus serait un acte de plus. L'argument tient donc comme défense, si l'on admet les vies passées.",
+  "attaque": "Le titre dit que la souffrance n’est pas une décision de Dieu, mais le commentaire cité dit que c’est le Seigneur qui répartit les sorts, et il invoque un texte où Dieu fait faire la mauvaise action elle-même. (type : source, force : forte)",
+  "defense": "Si chaque naissance suit des vies antérieures où l'on a librement agi, alors l'inégalité des départs n'est pas un choix de Dieu entre des gens égaux : chacun reçoit la suite de ce qu'il a fait. Et comme la série n'a pas de début, il n'y a jamais eu de première distribution arbitraire. Sous cette hypothèse, le reproche de favoritisme tombe. C'est une défense cohérente de la justice de Dieu, pas une preuve que ces vies ont existé.",
+  "limite": "Les vies passées ne sont pas établies, et la théorie est très difficile à vérifier : l'argument ne convaincra pas celui qui ne les admet pas. La proportion entre faute et souffrance est affirmée, pas montrée. Pourquoi Dieu maintient une loi aussi dure reste sans réponse. « Nos malheurs sont donc la suite de nos actes », pris sans nuance, va trop loin : un discours attribué au Bouddha cite aussi la maladie, les saisons et les mauvais traitements.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Dans le commentaire du sutra cité, le Seigneur est présenté comme celui qui crée des conditions inégales en regardant les mérites, et une Upanishad citée comme preuve dit qu’il fait faire une mauvaise action à celui qu’il veut abaisser.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Shankara dit que le Seigneur crée des conditions inégales en tenant compte du mérite et du démérite, et que l’inégalité n’est donc pas sa faute. Il cite comme preuve la Kaushitaki Upanishad (3, 8) : le Seigneur fait faire une bonne action à celui qu’il veut élever, et une mauvaise à celui qu’il veut abaisser (« adho ninishate »). La note du traducteur précise que, pour les commentateurs, on ne doit pas en tirer une injustice : les actes passés de chacun déterminent ses actes présents.",
+    "url": "https://ibiblio.org/sripedia/ebooks/sbe34/sbe34173.htm"
+   },
+   {
+    "fait": "Shankara fonde l’idée que Dieu tient compte des actes sur une déclaration de l’Écriture.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "À la question « comment le sait-on ? », Shankara répond que l’Écriture le déclare : il cite deux Upanishads, puis la Bhagavad-Gita. Il donne aussi, juste avant, une comparaison : la pluie est la cause commune, les graines font la différence.",
+    "url": "https://ibiblio.org/sripedia/ebooks/sbe34/sbe34173.htm"
+   },
+   {
+    "fait": "Le texte et son commentaire répondent exactement au reproche de partialité et de cruauté, avec l'image de la pluie et de la graine, et nient toute première création.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Les sutras 2.1.34 à 36 et leur commentaire répondent au reproche de partialité et de cruauté : Dieu tient compte des mérites, comme la pluie aide chaque graine selon sa nature, et la création n’a pas de commencement, si bien que la question d’une première création ne se pose pas.",
+    "url": "https://www.wisdomlib.org/hinduism/book/brahma-sutras/d/doc63662.html"
+   },
+   {
+    "fait": "Silvestre répond à Kaufman que l'oubli du crime ne rend pas la peine injuste, et rappelle que Chadha et Trakakis (2007) puis Sharma (2008) ont contesté son analyse.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Silvestre répond qu’un juge n’est pas injuste s’il condamne un criminel qui a oublié son crime ; il admet que la peine perd alors de sa valeur éducative. Il rappelle que Chadha et Trakakis (2007), puis Sharma (2008), ont critiqué l’analyse de Kaufman, et que Kaufman a répondu aux premiers.",
+    "url": "https://dialnet.unirioja.es/descarga/articulo/5175211.pdf"
+   }
+  ],
+  "sources": [
+   "S-3032",
+   "S-2035",
+   "S-2770"
+  ]
+ },
+ {
+  "id": "O-176",
+  "resume": "L'attaque montre que l'origine d'une idée ne décide pas de l'existence du bien. La défense abandonne « il n'y a pas de bien absolu » et garde : rien ici n'oblige à en admettre un.",
+  "reponse": "Le raisonnement saute deux marches. D’abord, montrer que nos idées morales viennent de l’évolution pourrait nous faire douter de les connaître ; cela ne montre pas que le bien absolu n’existe pas. Richard Joyce, cité comme défenseur, sépare lui-même les deux : des jugements « sans justification » d’un côté, « probablement faux » de l’autre, et le second demande un argument de plus. Ensuite, tomber juste ne serait un « pur hasard » que si rien ne guide l’évolution. Si Dieu existe, il a pu vouloir des êtres capables de reconnaître le bien. L’argument vise une preuve de Dieu, mais il suppose dès le départ que Dieu n’y est pour rien. Il embarrasse surtout ceux qui croient à un bien absolu sans Dieu.",
+  "replique": "L'argument n'a pas besoin de prouver que le bien absolu n'existe pas. La preuve de Dieu par la morale doit d'abord établir que ce bien existe. Si nos intuitions s'expliquent aussi bien sans lui, ce point de départ n'est plus acquis. Répondre que Dieu a guidé l'évolution pour que nous voyions juste est cohérent, mais suppose Dieu : on ne peut pas s'en servir pour le prouver. La comparaison avec le calcul ne sauve pas tout : bien compter les prédateurs aide à survivre parce que le compte est juste, alors qu'aimer ses enfants aide à survivre, qu'il existe ou non un devoir absolu de le faire. Et réfléchir, c'est souvent trier nos intuitions avec d'autres intuitions. Le tyran cohérent est un prix réel, mais une conséquence pénible n'est pas une erreur.",
+  "attaque": "La conclusion « il n’y a pas de bien absolu, ni par Dieu ni autrement » ne suit pas : l’argument toucherait au mieux notre moyen de connaître ce bien, et le « pur hasard » suppose déjà qu’aucun Dieu ne guide l’évolution. (type : logique, force : decisive)",
+  "defense": "L'entraide aide un groupe à survivre, et l'on retrouve à peu près les mêmes règles de coopération dans soixante sociétés. Cela suffit à expliquer notre sens moral sans supposer un bien absolu. Et si la sélection garde ce qui aide à survivre, elle ne nous donne aucune raison de penser que nos intuitions atteignent un tel bien. On n'a donc pas de raison d'en poser un, ni d'en partir pour prouver Dieu. Nos valeurs restent réelles, car elles naissent de besoins communs.",
+  "limite": "« Il n'y a pas de bien absolu à fonder » n'est pas démontré : la conclusion juste est « rien ici n'oblige à en admettre un ». Celui qui est plus sûr que la torture est mal en soi que des prémisses de Street peut retourner l'argument : si l'évolution sans Dieu rend ce savoir improbable, c'est un appui pour Dieu (Linville). Les soixante sociétés montrent un accord sur la coopération, pas l'origine de toute la morale.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le caractère improbable du savoir moral vient de l’évolution jointe au naturalisme, pas de l’évolution seule.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon Evans, ce n’est pas l’évolution seule qui rend improbable un savoir moral objectif, mais l’évolution jointe au naturalisme, c’est-à-dire à l’idée qu’elle n’est pas guidée.",
+    "url": "https://plato.stanford.edu/entries/moral-arguments-god/"
+   },
+   {
+    "fait": "Joyce distingue deux étapes : l’origine évolutive rend les jugements moraux injustifiés ; dire qu’ils sont probablement faux demande des considérations supplémentaires.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "D’après le résumé de Berker, Joyce tire de l’origine évolutive que nos jugements moraux sont injustifiés ; pour dire qu’ils sont probablement faux, il ajoute autre chose : une raison indépendante de penser que des exigences morales sont peu probables. C’est un résumé de cours, pas le livre de Joyce.",
+    "url": "https://sberker.scholars.harvard.edu/sites/g/files/omnuum4776/files/2025-12/phil173-2022-lec8-evo.pdf"
+   },
+   {
+    "fait": "Le cœur de l'argument de Street : si les vérités morales sont indépendantes de nous, il serait un pur hasard que des croyances façonnées par la sélection les atteignent.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "L’argument de Street, tel que FitzPatrick le résume : la sélection a favorisé les croyances utiles à la reproduction, vraies ou non ; si les vérités morales sont indépendantes de nous, il serait donc un pur hasard que nos croyances les atteignent. Street en conclut qu’il faut renoncer au réalisme moral plutôt qu’à toute morale justifiée.",
+    "url": "https://plato.stanford.edu/entries/morality-biology/"
+   },
+   {
+    "fait": "La force de l'argument vient de l'évolution jointe au naturalisme, et non de l'évolution seule : un croyant peut y répondre par une évolution guidée.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon Evans, une bonne part de la force de l’argument vient de l’évolution jointe au naturalisme. Si Dieu a guidé l’évolution pour créer des êtres capables de vie morale, il n’est pas étonnant que leurs croyances morales soient en grande partie justes.",
+    "url": "https://plato.stanford.edu/entries/moral-arguments-god/"
+   }
+  ],
+  "sources": [
+   "S-573",
+   "S-3033",
+   "S-2089"
+  ]
+ },
+ {
+  "id": "O-185",
+  "resume": "Aucune erreur décisive trouvée. La défense montre que la NET Bible, citée par la critique, favorise elle aussi un verset 1 servant de titre.",
+  "reponse": "La meilleure critique porte sur ce que l’on tire du silence. Le texte ne dit pas d’où viennent les eaux ; il ne dit pas non plus qu’elles existaient sans Dieu. Rachi, cité à l’appui, lit bien « quand Dieu commença à créer », mais il parle lui-même de la création des eaux : pour lui, elles sont venues avant la terre, pas avant Dieu. La Genèse laisserait alors la question ouverte, au lieu d’enseigner une matière déjà là. Cela ne renverse pourtant pas l’argument, qui vise seulement l’idée que cette page enseigne clairement une création à partir de rien. Sur ce point précis, il tient : la grammaire permet les deux lectures, et Justin, au IIe siècle, lisait déjà le passage ainsi.",
+  "replique": "Lire une phrase complète ne règle pas la question. La NET Bible fait ce choix, et ses notes jugent pourtant que la suite du récit favorise nettement un verset 1 servant de résumé : le « ciel » est nommé au verset 8 et la « terre » au verset 10. Dans ce cas, disent-elles, la Genèse ne raconte pas l'origine de la matière. L'argument ne repose donc plus sur un seul point de grammaire. Rachi remarque lui aussi que le texte n'a pas dit quand les eaux furent créées. Quant aux autres versets, comme ceux d'Isaïe ou des Proverbes, ils montrent ce que d'autres auteurs bibliques affirment, pas ce que dit cette page. La création à partir de rien peut être une doctrine biblique et vraie : elle n'est simplement pas enseignée ici.",
+  "attaque": "Pas d’erreur décisive : l’argument dit seulement que Genèse 1 n’enseigne pas clairement une création à partir de rien, et ses appuis sont exacts. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Genèse 1 ne dit pas que Dieu crée les eaux : au verset 2, elles sont là avant sa première parole. Et ce constat ne dépend pas de la traduction du verset 1. Même lu « Au commencement, Dieu créa », ce verset peut être le titre du chapitre, car le ciel n'est fait qu'au deuxième jour et la terre sèche au troisième. Le chapitre, pris seul, raconte la mise en ordre du monde. Il n'enseigne pas une création à partir de rien, et il ne la nie pas non plus.",
+  "limite": "Le texte ne dit pas non plus que les eaux sont éternelles : le silence ne prouve pas une matière sans origine. La lecture du verset 1 comme première action reste défendue. Rachi ne peut pas servir d'allié pour une matière non créée : il parle bien d'eaux créées, avant la terre. L'argument vise une lecture de Genèse 1, pas l'existence de Dieu ni la doctrine de la création.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La NET Bible, qui traduit « Au commencement, Dieu créa », juge pourtant que le récit favorise nettement un verset 1 servant de résumé, donc une matière déjà là au verset 3.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La NET Bible traduit « Au commencement, Dieu créa », mais sa note juge que la suite du récit favorise nettement un verset 1 servant de résumé, ce qui suppose une matière déjà là quand Dieu parle au verset 3. La même note ajoute que cette lecture ne nie pas que la Bible enseigne ailleurs une création à partir de rien : elle dit seulement que la Genèse ne l’affirme pas ici.",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis+1%3A1-2&version=NET"
+   },
+   {
+    "fait": "Dans le récit, le ciel est fait et nommé le deuxième jour, la terre sèche le troisième ; les eaux sont séparées et rassemblées, jamais appelées à l'existence.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Dans les versets 2 à 10, les eaux sont déjà là, puis séparées et rassemblées ; aucune phrase ne dit « que les eaux soient ». Le deuxième jour, Dieu fait l’étendue (raqia) et la nomme ciel ; le troisième, le sec apparaît et il le nomme terre. Mais le fait oublie le verset 1, qui dit déjà, avec les mêmes mots hébreux, que Dieu créa « les cieux et la terre » : on peut y lire un résumé du récit, ou un premier acte qui comprend les eaux.",
+    "url": "https://ebible.org/fraLSG/GEN01.htm"
+   }
+  ],
+  "sources": [
+   "S-3034",
+   "S-2077"
+  ]
+ },
+ {
+  "id": "P-053",
+  "resume": "L'attaque sépare « penser à l'infini » et « avoir quelque chose d'infini dans l'esprit ». La défense accorde que « ne peut venir que » est trop fort et garde un indice.",
+  "reponse": "Avoir l’idée d’un être infini n’est pas avoir quelque chose d’infini dans la tête. Descartes l’accorde à moitié : comme pensée, cette idée n’a besoin que de mon esprit. Il ajoute que ce qu’elle représente réclame une cause aussi grande que la chose représentée. Il présente cette règle comme évidente, sans la prouver. Or on peut viser une chose par une courte description, sans rien posséder de sa grandeur : « un être sans aucune limite » se comprend avec deux idées ordinaires, la limite et son absence. Gassendi le disait déjà : cette idée est bâtie à partir des qualités humaines, et elle reste très pauvre à côté de ce qu’elle vise. Si la règle n’est pas admise, la preuve s’arrête là.",
+  "replique": "Descartes distingue ce qui grandit sans cesse et ce à quoi rien ne manque. La suite des nombres est toujours en chemin ; grandir par degrés est même, dit-il, le signe d'une imperfection. L'exemple n'explique donc pas l'idée d'une perfection achevée. Quant à « ôter les limites », il faut déjà savoir ce qui serait une limite et dans quel sens aller : pour juger mon savoir incomplet, je le mesure à un savoir complet. Sur la règle de la cause, Descartes donne un cas ordinaire : si quelqu'un a l'idée d'une machine très ingénieuse, on demande où il l'a prise, chez un autre ou dans son propre génie. Le contenu d'une idée demande donc bien une explication. L'idée d'un être parfait mérite au moins la même question.",
+  "attaque": "L’argument passe de « mon idée désigne un être infini » à « il y a dans mon idée une réalité infinie qui demande une cause infinie » ; ce passage repose sur une règle affirmée comme évidente, pas démontrée. (type : logique, force : forte)",
+  "defense": "J'ai l'idée d'un être à qui rien ne manque. Cette idée n'est pas celle d'une chose très grande, que l'on pourrait encore agrandir : elle pose d'emblée une perfection complète. Or c'est par elle que je me reconnais limité. Elle ne semble donc pas fabriquée à partir de mes limites. Comme l'idée d'une machine géniale, elle appelle une explication à la hauteur de son contenu. Un être réellement infini en est une, et Descartes soutient que c'est la seule.",
+  "limite": "La règle exacte (la cause doit posséder réellement tout ce que l'idée représente) n'est pas démontrée. L'exemple de la machine montre qu'il faut une explication, pas que celle-ci doit être infinie : un esprit fini peut inventer. L'explication de Gassendi et de Hume reste possible. Dire que cette idée ne peut venir « que » d'un être infini est donc trop fort ; l'argument tient au mieux comme un indice.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Descartes tire la règle de causalité de la « lumière naturelle » et l’applique ensuite aux idées.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Descartes tient pour manifeste, par la lumière naturelle, qu’il y a au moins autant de réalité dans la cause que dans l’effet, puis il étend cette règle à ce que les idées représentent.",
+    "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques/M%C3%A9ditation_troisi%C3%A8me"
+   },
+   {
+    "fait": "Descartes reconnaît que l’idée, comme façon de penser, ne demande pas d’autre réalité formelle que celle de l’esprit.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Descartes dit que l’idée, comme façon de penser, ne demande pas d’autre réalité formelle que celle de l’esprit. Mais la phrase suivante ajoute que, pour représenter telle chose plutôt qu’une autre, l’idée doit avoir une cause qui ait au moins autant de réalité que ce qu’elle représente.",
+    "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques/M%C3%A9ditation_troisi%C3%A8me"
+   },
+   {
+    "fait": "Descartes soutient que l'infini est connu avant le fini, car on ne se sait imparfait que par comparaison avec l'idée d'un être plus parfait.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Descartes soutient qu’il a « en quelque façon » la notion de l’infini avant celle du fini, car il ne pourrait pas savoir qu’il lui manque quelque chose sans l’idée d’un être plus parfait à qui se comparer.",
+    "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques/M%C3%A9ditation_troisi%C3%A8me"
+   },
+   {
+    "fait": "Pour justifier sa règle, Descartes prend l'exemple de l'idée d'une machine très ingénieuse, dont on a le droit de demander l'origine.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Pour appuyer sa règle, Descartes prend l’idée d’une machine très ingénieuse, dont on a le droit de demander l’origine : l’avoir vue ailleurs, avoir appris la mécanique, ou avoir assez de génie pour l’inventer seul. Dans tous les cas, dit-il, l’ingéniosité doit se trouver réellement dans la cause première de l’idée.",
+    "url": "https://www.gutenberg.org/files/4391/4391-0.txt"
+   }
+  ],
+  "sources": [
+   "S-568",
+   "S-3035"
+  ]
+ },
+ {
+  "id": "O-027",
+  "resume": "Le chiffre central était faux : « 5 % de croyants en Thaïlande » était déduit de l'étiquette bouddhiste, et une enquête directe trouve 48 %. L'argument est corrigé avec les vrais chiffres.",
+  "argument": "La croyance en Dieu se regroupe par pays. Dans une enquête du Pew Research Center publiée en 2023, 99 % des adultes d’Indonésie disent croire en Dieu, contre 48 % en Thaïlande et 44 % au Cambodge. Les raisons données pour expliquer l’incroyance, comme un cœur mal disposé ou le besoin de mûrir, ne suivent pas les frontières. Si la religion est un produit de l’histoire et de la culture, cette carte est ce qu’on attend. Elle est donc un indice contre un Dieu qui voudrait être connu de tous.",
+  "reponse": "Appartenir à une religion et croire en Dieu sont deux choses différentes : près de la moitié des Thaïlandais, presque tous bouddhistes, disent croire en Dieu. Le mot « Dieu » ne désigne d’ailleurs pas la même chose partout. Surtout, la manière dont une croyance se transmet ne dit pas si elle est vraie : on apprend aussi les sciences dans certains pays plus que dans d’autres. Un croyant peut dire que Dieu passe par des humains, pour les associer à son œuvre, et qu’il ne juge pas chacun sur ce qu’il n’a pas pu connaître. Beaucoup de traditions l’enseignent. L’argument ne vaut donc que contre un Dieu qui exigerait de tous, dès cette vie, la même croyance.",
+  "replique": "Un écart de 99 à 44 entre pays d'une même région demande une explication. Dire que Dieu passe par les humains explique le regroupement, mais au prix d'une question : pourquoi faire dépendre d'un voisin ce que l'on dit être le plus important ? Dieu pouvait donner à tous l'essentiel, puis laisser les humains se transmettre le reste. C'est d'ailleurs ce que Paul affirme : ce que l'on peut connaître de Dieu est manifeste pour les hommes. La carte s'accorde mal avec cette phrase. La réponse la plus solide, celle d'un salut ouvert à tous sans condition de croyance, réduit l'injustice, mais elle renonce à un Dieu qui veut être connu de tous dès maintenant.",
+  "attaque": "Le chiffre « au plus 5 % » de croyants en Thaïlande est faux : il est déduit de l’étiquette bouddhiste, alors qu’une enquête directe trouve 48 % d’adultes qui disent croire en Dieu. (type : fait, force : forte)",
+  "defense": "La croyance en Dieu se regroupe par pays : dans une enquête publiée en 2023, 99 % des adultes en Indonésie disent croire en Dieu, contre 48 % en Thaïlande et 44 % au Cambodge. La mauvaise volonté ou le besoin de mûrir ne se répartissent pas selon les frontières ; la transmission par la famille et la culture, si. Cette carte est donc plus attendue si la religion vient des humains que si un Dieu veut être connu de tous dès cette vie. C'est un indice, pas une preuve.",
+  "limite": "L'argument ne touche pas un Dieu qui ne fait pas dépendre le salut de la croyance et accepte que la rencontre vienne plus tard : pour lui, la carte n'est presque plus un indice. Le « vingt fois » de Maitzen ne tient pas pour la Thaïlande. Croire en « Dieu » peut aussi désigner des choses différentes selon les pays. Enfin, expliquer comment une croyance se transmet ne montre pas qu'elle est fausse.",
+  "propositions": [
+   "R-32"
+  ],
+  "controles": [
+   {
+    "fait": "48 % des adultes de Thaïlande disent croire en Dieu.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "48 % des adultes de Thaïlande répondent oui à « Croyez-vous en Dieu, ou non ? » (50 % répondent non). La question ne dit pas de quel Dieu il s’agit.",
+    "url": "https://www.pewresearch.org/religion/2023/09/12/religious-beliefs-3/"
+   },
+   {
+    "fait": "Chez les bouddhistes thaïlandais eux-mêmes, 37 % des plus instruits et 45 % des autres disent croire en Dieu.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Parmi les bouddhistes thaïlandais, 37 % de ceux qui ont fini le secondaire et 45 % des moins instruits disent croire en Dieu ; le tableau complet donne 42 % pour l’ensemble des bouddhistes du pays.",
+    "url": "https://www.pewresearch.org/religion/2023/09/12/religious-beliefs-3/"
+   },
+   {
+    "fait": "Maitzen déduit le chiffre de 5 % de l’appartenance bouddhiste, sans mesurer la croyance.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Maitzen écrit que la Thaïlande est bouddhiste à 95 % « et donc » croyante en un Dieu à 5 % au plus : le chiffre est déduit de l’appartenance religieuse, pas mesuré.",
+    "url": "https://www.wholereason.com/wp-content/uploads/2013/08/Maitzen_Hiddenness.pdf"
+   },
+   {
+    "fait": "Enquête Pew publiée en 2023 : 99 % des adultes croient en Dieu en Indonésie, 48 % en Thaïlande, 44 % au Cambodge ; le plafond de 5 % avancé par Maitzen pour la Thaïlande est donc démenti pour la croyance déclarée.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon l’enquête Pew publiée en 2023, 99 % des adultes disent croire en Dieu en Indonésie, 48 % en Thaïlande et 44 % au Cambodge. Le plafond de 5 % est donc démenti pour la croyance déclarée. Limite : la question ne définit pas « Dieu », alors que Maitzen parle d’un Dieu personnel et créateur, et Pew note que peu de bouddhistes sont tout à fait certains de cette croyance.",
+    "url": "https://www.pewresearch.org/religion/2023/09/12/religious-beliefs-3/"
+   },
+   {
+    "fait": "Maitzen déduit ses 5 % de la part de bouddhistes ; Baker-Hytch répond que la carte est à peu près aussi probable avec un Dieu qui ne lie pas le salut à la croyance.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Maitzen déduit ses 5 % de la part de bouddhistes. Baker-Hytch (2016) répond que la répartition inégale est à peu près aussi probable avec Dieu que sans lui, à condition que le sort éternel ne dépende pas de ce que l’on croit à sa mort, hypothèse qu’il juge bien plus probable que son contraire si Dieu existe.",
+    "url": "https://plato.stanford.edu/entries/divine-hiddenness/"
+   }
+  ],
+  "sources": [
+   "S-3036",
+   "S-3037",
+   "S-185"
+  ]
+ },
+ {
+  "id": "O-016",
+  "resume": "L'attaque dit que « je ne vois pas à quoi cela sert » n'est pas « cela ne sert à rien ». La défense répond par un cas réel : la mortalité des enfants a presque disparu sans que le monde cesse d'être sérieux.",
+  "reponse": "L’argument glisse d’une phrase à une autre. « Je ne vois pas à quoi sert toute cette souffrance » ne veut pas encore dire « elle ne sert à rien » : il faudrait connaître tous les biens en jeu. L’exemple de Hume est aussi moins solide qu’il paraît. Le médecin Paul Brand a voulu protéger des malades qui ne sentaient plus la douleur, avec des signaux d’alerte artificiels. Son équipe a fini par juger que le signal devait être désagréable pour être suivi. Une simple baisse de plaisir pourrait donc ne pas suffire, au moins pour des corps comme les nôtres. Mais un Dieu tout-puissant n’était pas tenu à ces corps, et rien de cela n’explique les tortures ou les famines. La critique affaiblit la preuve, sans la renverser.",
+  "replique": "Qu'il n'y ait pas de seuil exact explique une goutte de trop, pas un océan. La baisse de la mortalité des enfants donne un cas réel, à grande échelle : presque toute cette souffrance a reculé, et personne ne juge notre monde trop facile pour être sérieux. On répond que vaincre la maladie est un bien en soi. C'est vrai, mais un monde commençant à dix enfants morts sur cent laissait déjà beaucoup à vaincre. Et ce bien va surtout aux générations suivantes, non aux enfants morts avant. Reste l'idée d'un bien que nous ne voyons pas. Elle est possible, mais elle a un coût : si aucune quantité de mal ne peut compter contre Dieu, il devient difficile de dire que le bien du monde compte en sa faveur.",
+  "attaque": "« Rien n’indique que notre monde soit à ce minimum » n’est pas « notre monde dépasse ce minimum » : l’argument tire un excès réel d’une absence d’information. Ce n’est pas décisif, car il peut se dire en termes de probabilité. (type : logique, force : moyenne)",
+  "defense": "Accordons qu'un monde sérieux exige des dangers. Il n'en exige pas autant. Pendant des millénaires, environ un enfant sur deux est mort avant l'âge adulte ; aujourd'hui, c'est environ 4 %. Le monde actuel garde pourtant de vrais dangers, du courage, de la compassion et des choix graves. Une masse immense de souffrance pouvait donc manquer sans que ces biens disparaissent. Cela compte contre un Dieu tout-puissant et parfaitement bon.",
+  "limite": "L'argument ne prouve pas que cette souffrance était inutile : il montre que nous ne voyons pas à quoi elle servait. Un croyant peut répondre par une raison inconnue, une vie future ou la valeur de lois naturelles stables. L'ampleur du « trop » n'est pas mesurable. La critique de Kraay dit que la réponse de van Inwagen est incomplète, pas qu'elle est fausse.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le passage des maux connus à un jugement tout compte fait demande une étape inductive, qui inclut des choses que nous pouvons ignorer.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Tooley écrit que, si l’on conteste que ces maux auraient pu être évités sans perte, il faut sans doute ajouter une étape inductive : passer de ce que nous savons de ces maux à leur valeur tout compte fait, y compris des choses qui peuvent nous échapper. Il décrit là une version de l’argument du mal ; il ne dit pas que cette étape est impossible.",
+    "url": "https://plato.stanford.edu/entries/evil/"
+   },
+   {
+    "fait": "La part des enfants qui meurent avant l'âge adulte est passée d'environ 50 % à environ 4 % à l'échelle mondiale.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "À l’échelle mondiale, la part des enfants qui meurent (la carte de la page compte jusqu’à 15 ans) est passée d’environ 50 % à 4 %.",
+    "url": "https://ourworldindata.org/child-mortality-in-the-past"
+   },
+   {
+    "fait": "Kraay montre que la réponse « pas de minimum » suppose un Dieu qui se contente d'un « assez bien », idée qu'il juge trop peu justifiée.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Kraay montre que la réponse « pas de minimum » suppose un Dieu qui se contente d’un résultat « assez bon », idée qu’il juge très peu justifiée ; la réponse de van Inwagen est donc, au mieux, incomplète. Dans le même article, il soutient aussi que les trois répliques déjà publiées contre van Inwagen échouent.",
+    "url": "https://www.torontomu.ca/content/dam/philosophy/Kraay/papers/2014RS.pdf"
+   }
+  ],
+  "sources": [
+   "S-160",
+   "S-2722",
+   "S-171"
+  ]
+ },
+ {
+  "id": "O-082",
+  "resume": "L'attaque rappelle que Weinberg écrit « peut expliquer » et avoue une confiance bien moindre que pour Darwin. La défense ajoute sa prévision réussie sur la constante cosmologique.",
+  "reponse": "La comparaison avec Darwin est coupée trop tôt. Steven Weinberg écrit que le multivers « peut » expliquer le réglage, pas qu’il l’explique. Et juste après, il prévient : il y a une grande différence de confiance entre les deux. L’évolution par sélection naturelle est établie ; sur le multivers, il conseille de garder l’esprit ouvert et note que les savants sont très partagés. L’argument repose donc sur un « si » : s’il existe énormément d’univers, et si leurs constantes varient assez, alors le nôtre n’étonne plus. Aucun de ces deux « si » n’est vérifié. L’argument montre qu’un régleur n’est pas la seule réponse imaginable. Il ne montre pas que le réglage est expliqué, et l'on peut demander si la machine à univers ne devrait pas être réglée elle aussi.",
+  "replique": "Le multivers a déjà servi à faire une prévision risquée. En 1987, Weinberg calcule que la constante cosmologique, si elle varie d'un univers à l'autre, ne peut pas dépasser une certaine valeur. Avant sa mesure, ses collègues et lui écrivent qu'une valeur beaucoup trop petite ruinerait leur explication. On la mesure ensuite : elle n'est pas nulle, et pas trop petite, même si Weinberg la trouve encore un peu basse. L'hypothèse d'un régleur n'a pas, à notre connaissance, donné de chiffre comparable. Pour la machine à univers, il faut encore montrer qu'elle a des réglages aussi étroits : la question est ouverte, pas perdue. Enfin, le reproche du joueur est contesté, car nous ne pouvions observer qu'un univers où la vie est possible. Le régleur n'est donc pas la seule explication en course.",
+  "attaque": "Le titre dit que le multivers « explique » ; Weinberg écrit qu’il « peut » expliquer, et il marque aussitôt la grande différence de certitude avec Darwin. L’argument reste conditionnel, donc sans erreur décisive. (type : source, force : moyenne)",
+  "defense": "S'il existe un très grand nombre d'univers aux constantes variées, il est normal que certains permettent la vie, et nous ne pouvons nous trouver que dans l'un d'eux. Le réglage apparent n'exige alors aucun régleur. Cette idée n'est pas une pure échappatoire : elle est suggérée par l'inflation et la théorie des cordes, et elle a déjà pris un risque réussi sur la constante cosmologique. Elle offre donc une explication rivale sérieuse, non établie.",
+  "limite": "Aucun autre univers n'est observé, et Weinberg lui-même conseille de garder l'esprit ouvert. La réussite porte sur une seule constante et dépend d'hypothèses sur la répartition des valeurs. Le reproche du joueur et la machine à régler restent débattus. Un multivers n'exclut pas Dieu. L'objection affaiblit la preuve par le réglage fin ; elle ne montre pas qu'il n'y a pas de régleur.",
+  "propositions": [
+   "R-27"
+  ],
+  "controles": [
+   {
+    "fait": "Weinberg écrit que le paysage des cordes « peut » expliquer les constantes, dans la phrase même où il compare avec Darwin.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Dans la même phrase où il compare avec Darwin et Wallace, Weinberg écrit que le paysage des cordes « peut » (may) expliquer pourquoi les constantes permettent la vie sans créateur bienveillant.",
+    "url": "https://arxiv.org/pdf/hep-th/0511037"
+   },
+   {
+    "fait": "Weinberg reconnaît aussitôt que le multivers est bien moins assuré que l’évolution.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Quelques lignes plus loin, Weinberg reconnaît une grande différence de confiance : l’évolution est établie, alors que sur le multivers il convient de garder l’esprit ouvert.",
+    "url": "https://arxiv.org/pdf/hep-th/0511037"
+   },
+   {
+    "fait": "Avant la mesure de la constante cosmologique, Martel, Shapiro et Weinberg ont écrit qu'une valeur trop petite obligerait à abandonner l'explication par le multivers ; la valeur mesurée ne l'était pas.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Weinberg raconte en 2005 qu’avant la mesure, Martel, Shapiro et lui avaient fourni un argument fort pour abandonner l’explication par le multivers si la valeur se révélait trop petite. La valeur mesurée ne l’était pas trop, mais il ajoute aussitôt qu’elle est « encore un peu basse » : une valeur aussi petite n’avait que 12 % de chances d’être observée, puis 15,6 % après un nouveau calcul, et 7,2 % avec un autre réglage.",
+    "url": "https://arxiv.org/pdf/hep-th/0511037"
+   },
+   {
+    "fait": "Vilenkin présente la valeur non nulle de la constante cosmologique comme une prévision de ce type, faite bien avant l'observation.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Vilenkin écrit que la valeur non nulle de la constante cosmologique a été prédite par ce type de raisonnement bien avant d’être observée. Il précise que ces prédictions sont statistiques, et il est lui-même l’un des auteurs de ces calculs.",
+    "url": "https://ar5iv.labs.arxiv.org/html/astro-ph/0407586"
+   },
+   {
+    "fait": "Le multivers est suggéré par l'inflation jointe à la théorie des cordes, mais il est extrêmement difficile à tester.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Beaucoup de physiciens pensent que l’inflation jointe à la théorie des cordes suggère une version précise du multivers ; mais ces scénarios concrets sont extrêmement difficiles à tester.",
+    "url": "https://plato.stanford.edu/entries/fine-tuning/"
+   }
+  ],
+  "sources": [
+   "S-3038",
+   "S-3039",
+   "S-028"
+  ]
+ },
+ {
+  "id": "O-159",
+  "resume": "L'attaque sépare « aussi intelligent que moi » et « aussi fiable que moi sur Dieu ». La défense limite la conclusion à une confiance plus modeste, égale pour les deux camps.",
+  "reponse": "L’argument mélange deux choses : être aussi intelligent que moi, et avoir autant de chances que moi de tomber juste sur Dieu. La règle « baisse ta confiance » ne vaut que dans le second cas. Pour une multiplication, on peut le vérifier d’avance. Pour Dieu, non : juger si l’autre est fiable oblige à prendre parti sur l’âme, la morale, l’histoire, les miracles. Adam Elga, qui défend pourtant cette règle, soutient qu’elle n’oblige pas à suspendre son jugement sur les grandes questions, car on n’y tient pas vraiment l’autre pour aussi fiable que soi. Le désaccord reste une bonne raison de se relire et d’être modeste. Il ne suffit pas, à lui seul, pour imposer le doute, ni au croyant ni à l’athée.",
+  "replique": "Qu'une règle conseille de douter d'elle-même la rend plus difficile à défendre, pas fausse : elle peut rester la meilleure prudence, avec une confiance modérée. Le cas de l'esclavage est sérieux, mais il ne va pas contre elle sans autre examen : ceux qui le défendaient y avaient souvent intérêt, ce qui est justement une raison extérieure de moins se fier à leur jugement. Entre un croyant et un athée honnêtes, on trouve rarement une raison de ce genre. « J'ai mieux pesé les raisons » ne départage personne, car chaque camp peut le dire. La conclusion raisonnable reste modeste : on peut garder sa position, continuer à en donner les raisons, et la tenir avec moins d'assurance que si personne de compétent ne la refusait.",
+  "attaque": "Ne pas pouvoir prouver que je raisonne mieux n’est pas une raison de croire que l’autre raisonne aussi bien sur ce sujet ; or la règle ne vaut qu’entre personnes jugées aussi fiables sur la question précise. (type : logique, force : forte)",
+  "defense": "Des personnes aussi intelligentes, honnêtes et informées que moi étudient les mêmes arguments et concluent l'inverse. Si je n'ai aucune raison, extérieure au débat lui-même, de penser que je raisonne mieux qu'elles, leur désaccord est un signe que je peux me tromper. Je devrais alors baisser ma confiance. Cela vaut autant pour l'athée sûr de lui que pour le croyant sûr de lui, et cela n'oblige pas toujours à suspendre son jugement.",
+  "limite": "« Suspendre son jugement » est trop fort : la règle ne l'impose pas toujours, et des philosophes sérieux refusent même la baisse de confiance. On ne sait pas bien qui compte comme pair, surtout si l'expérience religieuse est une source de savoir. Les chiffres ne tranchent pas : la majorité des philosophes penchent vers l'athéisme, mais environ 72 % des spécialistes de philosophie de la religion penchaient vers le théisme en 2009. Citer le premier chiffre sans le second serait trompeur.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Elga juge clairement faux que l’on doive suspendre son jugement sur une question politique ou morale parce que des amis aussi bien informés sont en désaccord.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Elga écrit qu’il « semble manifestement faux » de devoir suspendre son jugement sur une question politique ou morale parce que des amis aussi réfléchis et informés pensent autrement. Mais il défend la règle qui donne un poids égal aux pairs : il présente ce point comme une difficulté pour elle, puis répond que la règle n’entraîne pas cette conséquence. Quand le désaccord est moins profond, il admet qu’elle oblige à donner un vrai poids à l’avis de l’autre.",
+    "url": "https://swh.princeton.edu/~adame/papers/refdis.pdf"
+   },
+   {
+    "fait": "Selon Elga, dans les cas réels et complexes, on ne compte en général pas ses contradicteurs comme des pairs, même intelligents et informés.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon Elga, dans les cas réels et embrouillés, on ne compte en général pas ses contradicteurs comme des pairs, même intelligents et informés, car on les juge aussi dans l’erreur sur les questions voisines. C’est sa façon de défendre la règle du poids égal, pas de la rejeter.",
+    "url": "https://swh.princeton.edu/~adame/papers/refdis.pdf"
+   },
+   {
+    "fait": "Dans l'enquête de 2009, 73 % des philosophes penchaient vers l'athéisme, mais 72 % des spécialistes de philosophie de la religion penchaient vers le théisme.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Dans l’enquête de 2009 menée dans 99 grands départements, 73 % des philosophes acceptaient l’athéisme ou penchaient vers lui, mais 72 % des spécialistes de philosophie de la religion acceptaient le théisme ou penchaient vers lui. La même page rapporte que Draper et Nichols attribuent ce second chiffre en partie à des biais favorables à la religion, et que des croyants invoquent des biais inverses.",
+    "url": "https://iep.utm.edu/rel-disa/"
+   },
+   {
+    "fait": "Des défenseurs de la règle répondent que son application à elle-même ne montre pas qu'elle est fausse.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Certains défenseurs de la règle répondent que, au pire, elle ne peut pas être crue raisonnablement dans certaines circonstances, ce qui ne montre pas qu’elle est fausse.",
+    "url": "https://plato.stanford.edu/entries/disagreement/"
+   }
+  ],
+  "sources": [
+   "S-3040",
+   "S-316",
+   "S-3041"
+  ]
+ }
+]
