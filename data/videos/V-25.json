@@ -68,7 +68,7 @@
    },
    "sources": [
     "S-305",
-    "eusebe-vc4"
+    "S-2150"
    ]
   },
   {
@@ -90,7 +90,7 @@
     "note": "O-144 parle déjà d'évêques qui condamnent et de textes qui disparaissent. Sa réplique garde la même part vraie : les textes condamnés ont cessé d'être recopiés. L'interdiction datée de 382 ne tient pas, voir les faits."
    },
    "sources": [
-    "burkitt-1913"
+    "S-2151"
    ]
   },
   {
@@ -133,7 +133,7 @@
     "note": "C'est la conclusion de O-144 : l'Église aurait gardé la version qui lui convenait. Le motif est supposé, pas montré : le film ne cite aucun évêque qui le dise. Le seul cas daté qu'il donne va dans un autre sens. Sérapion, évêque d'Antioche, a lu l'Évangile de Pierre, l'a trouvé en grande partie juste, et l'écarte pour ce qu'il ajoute à la doctrine."
    },
    "sources": [
-    "eusebe-he6"
+    "S-2149"
    ]
   },
   {
@@ -201,7 +201,7 @@
    "sources": [
     "S-450",
     "S-451",
-    "eusebe-he6"
+    "S-2149"
    ]
   },
   {
@@ -280,10 +280,10 @@
    "constat": "faux",
    "explication": "Le film ne parle ni du judaïsme ancien ni de l'écriture de l'Ancien Testament, et le mot « Vatican » n'y est pas prononcé. La description recopie le résumé français d'un autre film, « The Bible's Buried Secrets » (NOVA, 2008), diffusé en français sous le titre « Les secrets révélés de la Bible ». Le contenu correspond sans doute à l'épisode 3 de la série Biblical Mysteries Explained, « Les évangiles perdus » en français. Tous les textes cités sont publiés et traduits.",
    "sources": [
-    "nova-2008",
-    "breizh-bible",
-    "senscritique-bme",
-    "directv-bme"
+    "S-2143",
+    "S-2144",
+    "S-2145",
+    "S-2146"
    ]
   },
   {
@@ -293,8 +293,8 @@
    "constat": "faux",
    "explication": "La liste des livres interdits se trouve dans le « décret de Gélase ». L'étude d'Ernst von Dobschütz, résumée par F. C. Burkitt en 1913, montre que c'est l'œuvre d'un auteur anonyme du VIe siècle : elle cite un texte d'Augustin écrit vers 416. Même l'ancienne thèse d'un concile de 382 n'y rattachait pas le chapitre des livres interdits. Des lois punissant des hérétiques ont existé à cette époque ; je n'ai pas contrôlé si elles ont mené à des exécutions pour la possession de ces évangiles.",
    "sources": [
-    "burkitt-1913",
-    "gelase-nasscal"
+    "S-2151",
+    "S-2152"
    ]
   },
   {
@@ -304,8 +304,8 @@
    "constat": "exact",
    "explication": "Douze livres de papyrus et une partie d'un treizième, enfouis dans une jarre, avec 52 écrits. Le texte complet de Thomas n'existe que là, en copte. Deux détails sont à corriger : les livres ont environ seize siècles, pas dix-huit, et Thomas n'était pas qu'une légende, car des fragments grecs étaient publiés depuis 1897, reconnus comme tels après la découverte.",
    "sources": [
-    "wiki-nag-hammadi",
-    "wiki-thomas",
+    "S-2154",
+    "S-2153",
     "S-451"
    ]
   },
@@ -317,7 +317,7 @@
    "explication": "L'idée a été défendue, et l'est encore par certains. Mais le film date d'avant 2012, année où deux études séparées, de Simon Gathercole et de Mark Goodacre, concluent que Thomas dépend au moins de Matthieu et de Luc. La plupart des spécialistes le placent au IIe siècle. Un papyrus publié en 2023, daté du IIe siècle, contient des paroles proches de Thomas mêlées à d'autres proches de Matthieu et de Luc.",
    "sources": [
     "S-306",
-    "wiki-thomas",
+    "S-2153",
     "S-452"
    ]
   },
@@ -328,8 +328,8 @@
    "constat": "faux",
    "explication": "L'université d'Oslo présente un article de Hugo Lundhaug, paru en 2021, comme la première analyse au carbone 14 d'un codex de Nag Hammadi. Elle porte sur la couverture du codex I. Thomas est dans le codex II. La date donnée, le IVe siècle, reste raisonnable, mais elle vient de l'écriture et de papiers datés trouvés dans une autre reliure (341 à 348).",
    "sources": [
-    "lundhaug-2021",
-    "linjamaa-2024",
+    "S-2147",
+    "S-2148",
     "S-451"
    ]
   },
@@ -352,7 +352,7 @@
    "constat": "faux",
    "explication": "Aucun Évangile ne le dit. L'image vient surtout d'un sermon du pape Grégoire en 591, qui la confond avec deux autres femmes. L'Église catholique a cessé de les confondre dans son calendrier en 1969.",
    "sources": [
-    "wiki-madeleine"
+    "S-2155"
    ]
   },
   {
@@ -362,7 +362,7 @@
    "constat": "exact",
    "explication": "C'est Sérapion, évêque d'Antioche. Eusèbe cite sa lettre : il l'a d'abord laissé lire, puis l'a examiné et écarté pour des ajouts à la doctrine. Ce rejet précède Constantin de plus d'un siècle, ce que le film ne relève pas. Le manuscrit trouvé dans la tombe est, lui, daté aujourd'hui de la fin du VIe siècle ou du VIIe, un peu plus tôt que le VIIIe annoncé.",
    "sources": [
-    "eusebe-he6",
+    "S-2149",
     "S-451",
     "S-452"
    ]
@@ -374,9 +374,9 @@
    "constat": "imprecis",
    "explication": "Il aurait été trouvé près d'El Minya dans les années 1970, loin de Nag Hammadi. Le carbone 14 donne de 220 à 340. Surtout, la lecture d'un Judas héros est contestée depuis 2007, d'abord par April DeConick ; l'équipe de traduction lui a répondu. Une notice de 2025 note que Jésus le met à part comme « treizième démon » et lui dit qu'il n'entrera pas dans le royaume.",
    "sources": [
-    "wiki-tchacos",
-    "wiki-judas",
-    "gospel-thrillers",
+    "S-2156",
+    "S-2158",
+    "S-2157",
     "S-451"
    ]
   },
@@ -388,7 +388,7 @@
    "explication": "Les vingt décisions de Nicée ne contiennent aucune liste de livres, et le film le dit lui-même à 7:56. Irénée défendait déjà quatre Évangiles, pas un de plus, vers 180. Pour les cinquante Bibles, la lettre de Constantin existe bien, mais elle demande des copies des Écritures sans dire quels livres y mettre.",
    "sources": [
     "S-305",
-    "eusebe-vc4"
+    "S-2150"
    ]
   }
  ],
@@ -442,135 +442,5 @@
    "effet": "Sans effet sur un argument : le film répond que le papyrus est ancien."
   }
  ],
- "limites": "Origine : la vidéo est une copie, mise en ligne sous un titre et avec une description qui ne sont pas les siens. Identification probable : « Les évangiles perdus », épisode 3 de Biblical Mysteries Explained, série documentaire américaine de 2006 à 2009 selon les fiches, elles-mêmes en désaccord. Titre et sujet concordent (évangiles interdits de Marie, Pierre et Judas), mais aucun générique n'a pu être vu : ce n'est pas certain. Le film est de toute façon postérieur à 2006. Il dure en fait environ 43 minutes : à partir de 43:34, il recommence, avec des morceaux coupés et remis dans le désordre, et s'arrête au milieu d'une phrase. Les arguments sont notés à leur première minute. Aucun spécialiste n'est nommé, leurs titres ne peuvent donc pas être contrôlés. Le montage peut avoir retiré des nuances de leurs propos. Ne sont pas comptés : l'annonce que des techniques nouvelles confirmeraient les miracles (0:44), jamais suivie d'un seul exemple, et l'idée que les moines de Nag Hammadi auraient caché leurs livres le cœur lourd (41:21), donnée comme une supposition. Depuis ce film : dépendance de Thomas mieux étayée (2012), portrait de Judas corrigé (depuis 2007), premier carbone 14 sur un codex de Nag Hammadi (2021), nouveau papyrus proche de Thomas (2023).",
- "sources": [
-  {
-   "cle": "nova-2008",
-   "reference": "TheTVDB, NOVA, « The Bible's Buried Secrets », 18 novembre 2008",
-   "domaine": "audiovisuel",
-   "statut": "verifie",
-   "url": "https://www.thetvdb.com/series/nova/episodes/391945",
-   "controle": "2026-12-28, CLAUDE, fiche lue : résumé anglais et résumé français, identique au début de la description de la vidéo (T-10, V-25)"
-  },
-  {
-   "cle": "breizh-bible",
-   "reference": "Breizh-info, « Les secrets révélés de la Bible », 5 janvier 2021",
-   "domaine": "audiovisuel",
-   "statut": "verifie",
-   "url": "https://www.breizh-info.com/2021/01/05/156653/les-secrets-reveles-de-la-bible",
-   "controle": "2026-12-28, CLAUDE, page lue : titre français et même résumé que la description de la vidéo (T-10, V-25)"
-  },
-  {
-   "cle": "senscritique-bme",
-   "reference": "SensCritique, Biblical Mysteries Explained, saison 1",
-   "domaine": "audiovisuel",
-   "statut": "verifie",
-   "url": "https://www.senscritique.com/serie/biblical_mysteries_explained/15928804/S1",
-   "controle": "2026-12-28, CLAUDE, page lue : épisode 3 « Les évangiles perdus », titre d'origine The Lost Gospels of Judas, sur les évangiles de Thomas, Judas et Marie (T-10, V-25)"
-  },
-  {
-   "cle": "directv-bme",
-   "reference": "DIRECTV, Biblical Mysteries Explained, S1 E3, « Lost Books of the Bible »",
-   "domaine": "audiovisuel",
-   "statut": "verifie",
-   "url": "https://www.directv.com/guide/EPISODE/Biblical-Mysteries-Explained-Lost-Books-Of-The-Bible-f4f31680-6ae3-6fc7-b12b-d48104d90c01",
-   "controle": "2026-12-28, CLAUDE, fiche lue : 2009, évangiles interdits de Marie-Madeleine, Pierre et Judas (T-10, V-25)"
-  },
-  {
-   "cle": "lundhaug-2021",
-   "reference": "H. Lundhaug, « Dating and Contextualising the Nag Hammadi Codices and Their Texts », dans Texts in Context, BETL 319, Peeters, 2021, p. 117-142 (notice de l'université d'Oslo)",
-   "domaine": "datation",
-   "statut": "verifie",
-   "url": "https://tf.uio.no/english/research/projects/newcont/publications/hugo-lundhaug-%E2%80%9Cdating-and-contextualising-the-nag-.html",
-   "controle": "2026-12-28, CLAUDE, notice lue, article non ouvert : première analyse au carbone 14 d'un codex de Nag Hammadi (T-10, V-25)"
-  },
-  {
-   "cle": "linjamaa-2024",
-   "reference": "P. Linjamaa, chapitre « The Construction of Codex I », Cambridge University Press, 2024, p. 68-84",
-   "domaine": "datation",
-   "statut": "verifie",
-   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/22EC3863FC6285E3AA65EF677D347685/9781009441469c3_68-84.pdf/the-construction-of-codex-i-scribal-errors-as-clues-to-context.pdf",
-   "controle": "2026-12-28, CLAUDE, PDF ouvert, passage lu : carbone 14 sur la couverture en cuir du codex I ; papiers de 341, 346 et 348 dans la reliure du codex VII (T-10, V-25)"
-  },
-  {
-   "cle": "eusebe-he6",
-   "reference": "Eusèbe de Césarée, Histoire ecclésiastique 6.12, trad. anglaise (New Advent)",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://www.newadvent.org/fathers/250106.htm",
-   "controle": "2026-12-28, CLAUDE, chapitre lu : Sérapion d'Antioche, l'église de Rhossos et l'Évangile dit de Pierre, en grande partie juste mais avec des ajouts (T-10, V-25)"
-  },
-  {
-   "cle": "eusebe-vc4",
-   "reference": "Eusèbe de Césarée, Vie de Constantin, livre 4, trad. anglaise (New Advent)",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://www.newadvent.org/fathers/25024.htm",
-   "controle": "2026-12-28, CLAUDE, lettre de Constantin lue : commande de cinquante copies des Écritures pour les églises de sa ville, sans liste de livres (T-10, V-25)"
-  },
-  {
-   "cle": "burkitt-1913",
-   "reference": "F. C. Burkitt, recension de E. von Dobschütz, Das Decretum Gelasianum, Journal of Theological Studies 14, 1913, p. 469-471 (copie Tertullian.org)",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://www.tertullian.org/articles/burkitt_gelasianum.htm",
-   "controle": "2026-12-28, CLAUDE, recension lue en entier : cinq chapitres, le cinquième sur les livres apocryphes, citation d'Augustin vers 416, auteur anonyme entre 519 et 553 (T-10, V-25)"
-  },
-  {
-   "cle": "gelase-nasscal",
-   "reference": "e-Clavis: Christian Apocrypha, « Gelasian Decree », NASSCAL",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://www.nasscal.com/e-clavis-christian-apocrypha/gelasian-decree/",
-   "controle": "2026-12-28, CLAUDE, notice lue : document qui prétend venir d'un concile de Damase, attributions diverses selon les manuscrits (T-10, V-25)"
-  },
-  {
-   "cle": "wiki-thomas",
-   "reference": "Wikipédia en anglais, « Gospel of Thomas »",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Gospel_of_Thomas",
-   "controle": "2026-12-28, CLAUDE, texte lu par l'API du site, en partie : datation au IIe siècle pour la plupart, papyrus d'Oxyrhynque publiés en 1897 et 1904, papyrus 5575 publié en 2023 ; source secondaire (T-10, V-25)"
-  },
-  {
-   "cle": "wiki-nag-hammadi",
-   "reference": "Wikipédia en anglais, « Nag Hammadi library »",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
-   "controle": "2026-12-28, CLAUDE, texte lu par l'API du site : découverte de 1945, jarre, douze codex et une partie d'un treizième, 52 écrits, fragments d'Oxyrhynque reconnus ensuite ; source secondaire (T-10, V-25)"
-  },
-  {
-   "cle": "wiki-madeleine",
-   "reference": "Wikipédia en anglais, « Mary Magdalene »",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Mary_Magdalene",
-   "controle": "2026-12-28, CLAUDE, passages lus par l'API du site : aucune base dans les Évangiles, sermon de Grégoire en 591, calendrier de 1969 ; source secondaire (T-10, V-25)"
-  },
-  {
-   "cle": "wiki-tchacos",
-   "reference": "Wikipédia en anglais, « Codex Tchacos »",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Codex_Tchacos",
-   "controle": "2026-12-28, CLAUDE, texte lu par l'API du site : trouvé près d'El Minya dans les années 1970, longtemps mal conservé par des marchands ; source secondaire (T-10, V-25)"
-  },
-  {
-   "cle": "gospel-thrillers",
-   "reference": "A. S. Jacobs, Gospel Thrillers, page « The Gospel of Judas », Scalar, University of Southern California",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://scalar.usc.edu/works/gospel-thrillers/the-gospel-of-judas",
-   "controle": "2026-12-28, CLAUDE, page lue : livre et tribune de DeConick dans le New York Times, 1er décembre 2007, Judas en méchant et non en héros, réponse des traducteurs une semaine après (T-10, V-25)"
-  },
-  {
-   "cle": "wiki-judas",
-   "reference": "Wikipédia en anglais, « Gospel of Judas »",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Gospel_of_Judas",
-   "controle": "2026-12-28, CLAUDE, passages lus par l'API du site : carbone 14 de 220 à 340, critique d'A. DeConick contre l'image d'un Judas héros ; source secondaire (T-10, V-25)"
-  }
- ]
+ "limites": "Origine : la vidéo est une copie, mise en ligne sous un titre et avec une description qui ne sont pas les siens. Identification probable : « Les évangiles perdus », épisode 3 de Biblical Mysteries Explained, série documentaire américaine de 2006 à 2009 selon les fiches, elles-mêmes en désaccord. Titre et sujet concordent (évangiles interdits de Marie, Pierre et Judas), mais aucun générique n'a pu être vu : ce n'est pas certain. Le film est de toute façon postérieur à 2006. Il dure en fait environ 43 minutes : à partir de 43:34, il recommence, avec des morceaux coupés et remis dans le désordre, et s'arrête au milieu d'une phrase. Les arguments sont notés à leur première minute. Aucun spécialiste n'est nommé, leurs titres ne peuvent donc pas être contrôlés. Le montage peut avoir retiré des nuances de leurs propos. Ne sont pas comptés : l'annonce que des techniques nouvelles confirmeraient les miracles (0:44), jamais suivie d'un seul exemple, et l'idée que les moines de Nag Hammadi auraient caché leurs livres le cœur lourd (41:21), donnée comme une supposition. Depuis ce film : dépendance de Thomas mieux étayée (2012), portrait de Judas corrigé (depuis 2007), premier carbone 14 sur un codex de Nag Hammadi (2021), nouveau papyrus proche de Thomas (2023)."
 }

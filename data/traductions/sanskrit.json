@@ -29,7 +29,7 @@
      "lecture": "Les strophes 6 et 7 y sont citées avec les mêmes mots, « ou s’il ne le sait pas » compris.",
      "effet": "Le doute final n’est pas une fantaisie de copiste tardif : une autre branche du Véda l’a gardé.",
      "sources": [
-      "gretil-maitrayani"
+      "S-2336"
      ]
     }
    ],
@@ -749,11 +749,11 @@
    ],
    "effet": "L’hymne ne tranche pas entre créateur et absence de créateur : il pose la question et finit sur un doute. Il ne soutient pas une création à partir de rien (l’Un est déjà là, et le mot employé est « émission ») ni un univers sans cause. Il est surtout proche de M-06 : l’explication ultime nous échappe peut-être. On ne peut donc le citer ni comme preuve d’un Dieu créateur, ni comme annonce de la physique moderne. La phrase « les dieux sont venus après » montre que ce texte place les dieux dans le monde, pas à son origine.",
    "sources": [
-    "gretil-rig-veda",
-    "vedaweb-tei",
-    "grassmann-1873",
-    "monier-williams-1899",
-    "gretil-maitrayani",
+    "S-2331",
+    "S-2332",
+    "S-2333",
+    "S-2334",
+    "S-2336",
     "S-463",
     "S-470",
     "S-460"
@@ -786,7 +786,7 @@
      "lecture": "mêmes mots",
      "effet": "Confirme le texte. Ce n’est pas un second auteur : l’Atharva-Véda reprend la strophe.",
      "sources": [
-      "gretil-atharva-veda"
+      "S-2335"
      ]
     }
    ],
@@ -936,10 +936,10 @@
    ],
    "effet": "Le verset est un vrai appui ancien pour l’idée que plusieurs noms divins peuvent viser une même réalité ; il affaiblit donc un peu « les religions se contredisent, donc elles sont fausses » (O-032). Mais il ne parle que des dieux védiques entre eux, il dit « ce qui est un » au neutre et pas « un seul Dieu personnel ». L’étendre à toutes les religions du monde, c’est ajouter au texte.",
    "sources": [
-    "gretil-rig-veda",
-    "vedaweb-tei",
-    "grassmann-1873",
-    "gretil-atharva-veda",
+    "S-2331",
+    "S-2332",
+    "S-2333",
+    "S-2335",
     "S-463"
    ]
   },
@@ -970,7 +970,7 @@
      "lecture": "« le guerrier devint les deux bras » (rājanyò ’bhavat) au lieu de « fut fait » ; « son milieu » (mádhyaṃ) au lieu de « ses cuisses »",
      "effet": "Les groupes et leur ordre ne changent pas. Les parties du corps, elles, ont bougé.",
      "sources": [
-      "gretil-atharva-veda"
+      "S-2335"
      ]
     },
     {
@@ -978,7 +978,7 @@
      "lecture": "« maître de l’immortalité, qui fut avec un autre » (yád anyénā́bhavat sahá) au lieu de « qui croît au-delà par la nourriture »",
      "effet": "Montre que la fin de la strophe 2 n’était déjà plus bien comprise.",
      "sources": [
-      "gretil-atharva-veda"
+      "S-2335"
      ]
     },
     {
@@ -986,7 +986,7 @@
      "lecture": "sarvata spṛtvā, « ayant gagné de toutes parts », au lieu de viśvato vṛtvā, « ayant couvert de tous côtés »",
      "effet": "aucun sur l’argument",
      "sources": [
-      "wikisource-vajasaneyi-31"
+      "S-2337"
      ]
     }
    ],
@@ -1372,11 +1372,11 @@
    "entrees": [],
    "effet": "Aucun argument du dossier ne porte sur les castes. Si l’on en écrit un, il faut dire deux choses à la fois. D’un côté, le texte sacré place bien quatre groupes dans le corps de l’Homme premier, avec les serviteurs aux pieds : c’est un ordre social présenté comme aussi vieux que le monde. De l’autre, il ne pose aucune règle de naissance ni aucun interdit. Contrôle par script : vaiśya, śūdra et rājanya n’apparaissent qu’ici dans les 10 552 versets du Rig-Véda, dans un hymne que Grassmann dit « très tardif ». Le système des castes complet ne peut donc pas être lu dans ce seul verset.",
    "sources": [
-    "gretil-rig-veda",
-    "vedaweb-tei",
-    "grassmann-1873",
-    "gretil-atharva-veda",
-    "wikisource-vajasaneyi-31",
+    "S-2331",
+    "S-2332",
+    "S-2333",
+    "S-2335",
+    "S-2337",
     "S-463"
    ]
   },
@@ -1638,10 +1638,10 @@
    ],
    "effet": "Le texte passe de 3 306 dieux à un seul sans dire que les autres sont faux : « d’accord » à chaque étape. Compter les dieux de l’Inde comme 3 306 rivaux (O-034) est donc trop simple, car le texte lui-même les ramène à un. Mais ce « un » est le souffle, appelé brahman et « cela » (3, 9, 9) : ce n’est pas une preuve que tous croyaient au Dieu des monothéismes (P-020). Et les historiens placent ce texte entre 700 et 400 av. J.-C. environ : il ne dit rien de la croyance des premiers humains.",
    "sources": [
-    "gretil-brihadaranyaka",
-    "dcs-hellwig",
-    "monier-williams-1899",
-    "herold-1894",
+    "S-2338",
+    "S-2342",
+    "S-2334",
+    "S-2344",
     "S-461",
     "S-474",
     "S-476"
@@ -1958,11 +1958,11 @@
    ],
    "effet": "Une tradition très ancienne dit elle-même que toute description de l’absolu échoue. Cela peut servir des deux côtés. Pour O-156 et O-154, dire seulement « non » ne donne rien à vérifier. En sens inverse, le texte ne s’arrête pas à la négation : il donne aussitôt un nom positif, « le réel du réel ». Il ne s’agit donc pas d’un mot vide, mais le verset ne prouve pas que ce qu’il nomme existe.",
    "sources": [
-    "gretil-brihadaranyaka",
-    "dcs-hellwig",
-    "monier-williams-1899",
-    "hume-1921",
-    "herold-1894",
+    "S-2338",
+    "S-2342",
+    "S-2334",
+    "S-2343",
+    "S-2344",
     "S-474",
     "S-476"
    ]
@@ -2303,10 +2303,10 @@
    ],
    "effet": "Ce texte ancien pose exactement la question de P-008 et de O-078 : « comment l’être naîtrait-il du non-être ? » Il rejette clairement une naissance à partir de rien, ce qui va dans le sens de la première prémisse de P-008. Mais il n’en conclut pas à un créateur séparé du monde : l’être unique devient lui-même le monde. Il montre aussi que l’idée contraire, « l’être est né du non-être », avait déjà des défenseurs, cités ici loyalement.",
    "sources": [
-    "gretil-chandogya",
-    "dcs-hellwig",
-    "monier-williams-1899",
-    "hume-1921",
+    "S-2339",
+    "S-2342",
+    "S-2334",
+    "S-2343",
     "S-474",
     "S-476"
    ]
@@ -2338,7 +2338,7 @@
      "lecture": "sa ātmā atat tvam asi : « il est le Soi, tu n’es pas cela »",
      "effet": "Écrites à la suite, les syllabes sont les mêmes : coupées autrement, elles disent le contraire.",
      "sources": [
-      "madhva-vasu"
+      "S-2349"
      ]
     }
    ],
@@ -2523,12 +2523,12 @@
    ],
    "effet": "On cite souvent ce verset comme l’affirmation « ton âme est Dieu ». Le mot sanskrit ne permet pas d’en être sûr : la grammaire favorise aussi « c’est ainsi que tu es », et une grande école hindoue lit même le contraire. Il faut donc éviter d’en faire la preuve que l’hindouisme et le christianisme se contredisent sur ce point (O-032), ou la description sûre d’une expérience d’unité (O-037). Les écoles hindoues elles-mêmes sont en désaccord.",
    "sources": [
-    "gretil-chandogya",
-    "dcs-hellwig",
-    "monier-williams-1899",
-    "hume-1921",
-    "brereton-1986",
-    "madhva-vasu",
+    "S-2339",
+    "S-2342",
+    "S-2334",
+    "S-2343",
+    "S-2348",
+    "S-2349",
     "S-474",
     "S-476"
    ]
@@ -2839,10 +2839,10 @@
    ],
    "effet": "Texte utile : il dresse la liste des explications rivales du monde, dont la nécessité, le hasard et la nature des choses, bien avant nos débats. Il répond par un dieu qui gouverne ces causes. Mais la raison donnée pour les écarter est très courte (elles ne se réunissent pas seules, et le soi n’est pas maître), et la réponse finale vient d’une vision obtenue en méditant, pas d’une démonstration. Il montre que la question de P-010 est ancienne et partagée ; il n’apporte pas de preuve nouvelle.",
    "sources": [
-    "gretil-shvetashvatara",
-    "dcs-hellwig",
-    "monier-williams-1899",
-    "hume-1921",
+    "S-2340",
+    "S-2342",
+    "S-2334",
+    "S-2343",
     "S-461",
     "S-474"
    ]
@@ -2874,7 +2874,7 @@
      "lecture": "« le sage ne naît ni ne meurt ; il ne vient de nulle part, il n’est devenu personne » (vipaścin nāyaṃ kutaścin na babhūva kaścit) ; et « si le tueur pense tuer, si le tué se pense tué »",
      "effet": "La Gita reprend des vers plus anciens. Dans la Katha, il ne s’agit pas d’un guerrier à qui l’on demande de combattre.",
      "sources": [
-      "gretil-katha"
+      "S-2341"
      ]
     }
    ],
@@ -3077,11 +3077,11 @@
    ],
    "effet": "Sur O-090, le verset affirme que l’habitant du corps survit au corps : il l’affirme, il ne le prouve pas, et il ne répond pas au lien entre cerveau et conscience. Sur O-120 et M-10 (« Dieu donne la vie, il peut la reprendre »), le contexte compte : Krishna parle à un guerrier qui refuse de tuer les siens (1, 31 et 1, 37), et le verset 18 conclut « donc combats ». L’argument « on ne tue que le corps » peut donc justifier n’importe quelle mise à mort, et il faut lui appliquer la même exigence qu’aux textes bibliques.",
    "sources": [
-    "gretil-gita-critique",
-    "gretil-gita-courante",
-    "dcs-hellwig",
-    "gretil-katha",
-    "burnouf-1861",
+    "S-2345",
+    "S-2346",
+    "S-2342",
+    "S-2341",
+    "S-2347",
     "S-476",
     "S-477",
     "S-479"
@@ -3284,11 +3284,11 @@
    ],
    "effet": "Le passage dit clairement qu’un dieu se fait naître pour sauver l’ordre. Il ne parle ni de naissance d’une vierge, ni de mort pour les péchés, ni de résurrection : il ne soutient pas l’idée que Jésus serait une copie (O-127). Le but aussi est différent : protéger les bons et détruire les méchants, plusieurs fois, « d’âge en âge ». Contrôle par script : le mot avatāra n’apparaît nulle part dans la Gita, ni dans l’édition critique ni dans le texte courant. Le comparer au mot « incarnation » demande donc de la prudence.",
    "sources": [
-    "gretil-gita-critique",
-    "gretil-gita-courante",
-    "dcs-hellwig",
-    "monier-williams-1899",
-    "burnouf-1861",
+    "S-2345",
+    "S-2346",
+    "S-2342",
+    "S-2334",
+    "S-2347",
     "S-476",
     "S-477",
     "S-479"
@@ -3321,7 +3321,7 @@
      "lecture": "anyadevatābhaktā, un seul mot : « fidèles d’autres divinités »",
      "effet": "Séparé, on peut lire « ceux qui, fidèles, sacrifient à d’autres divinités ». L’idée ne change pas.",
      "sources": [
-      "gretil-gita-courante",
+      "S-2346",
       "S-479"
      ]
     }
@@ -3550,10 +3550,10 @@
    ],
    "effet": "Le texte donne une réponse à O-028 dans une autre religion : le culte sincère rendu à d’autres dieux atteint quand même le vrai. Il compte aussi pour O-160 : ici, se tromper de dieu n’empêche pas le culte d’arriver. Mais il ne dit pas que toutes les religions se valent (O-032) : la phrase finit par « pas selon la règle », tout est ramené à Krishna « seul », et le verset suivant (9, 24) ajoute que ceux qui ne le connaissent pas vraiment « tombent ». C’est une inclusion, pas une égalité. Citer la première moitié sans la fin trompe le lecteur.",
    "sources": [
-    "gretil-gita-critique",
-    "gretil-gita-courante",
-    "dcs-hellwig",
-    "burnouf-1861",
+    "S-2345",
+    "S-2346",
+    "S-2342",
+    "S-2347",
     "S-476",
     "S-477",
     "S-479"
@@ -3756,169 +3756,16 @@
    ],
    "effet": "Le dieu dit lui-même qu’il détruit les hommes. Ce n’est pas un ordre donné pour punir un peuple, comme en O-120, c’est une description du temps qui emporte tout ; mais dans le récit, elle sert à convaincre Arjuna de combattre. Si l’on lit « même sans toi », la mort des guerriers est déjà fixée, quoi que fasse Arjuna : c’est exactement la question de O-055 sur la liberté. Avec « excepté toi », cet argument disparaît. Il ne faut donc pas bâtir une thèse sur cette seule phrase.",
    "sources": [
-    "gretil-gita-critique",
-    "gretil-gita-courante",
-    "dcs-hellwig",
-    "monier-williams-1899",
-    "burnouf-1861",
+    "S-2345",
+    "S-2346",
+    "S-2342",
+    "S-2334",
+    "S-2347",
     "S-476",
     "S-477",
     "S-479"
    ]
   }
  ],
- "sources": [
-  {
-   "cle": "gretil-rig-veda",
-   "reference": "Rig-Véda, éd. T. Aufrecht, Bonn 1877, saisie B. van Nooten et G. Holland, GRETIL, version du 3 octobre 2019",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_Rgveda-edAufrecht.txt",
-   "controle": "2026-12-28, CLAUDE, fichier rouvert en ligne, identique à la copie locale : strophes 1, 164, 46 ; 10, 90, 1-3 et 11-12 ; 10, 129, 1-7 ; comptage par script de vaiśya, śūdra et rājanya"
-  },
-  {
-   "cle": "vedaweb-tei",
-   "reference": "VedaWeb (université de Cologne), fichiers TEI des livres 1 et 10 : texte accentué, devanagari de D. Eichler, padapatha, analyse grammaticale de Zurich, traductions de Geldner, Macdonell et Griffith",
-   "domaine": "indologie",
-   "statut": "verifie",
-   "url": "https://github.com/cceh/c-salt_vedaweb_tei",
-   "controle": "2026-12-28, CLAUDE, fichiers rv_book_01.tei et rv_book_10.tei téléchargés et lus pour les 13 strophes ; licences CC BY 4.0 et CC BY-NC-SA 4.0 selon les couches. Le site vedaweb.uni-koeln.de bloque les programmes : il n’a pas été ouvert"
-  },
-  {
-   "cle": "grassmann-1873",
-   "reference": "H. Grassmann, Wörterbuch zum Rig-Veda, 1873, édition numérique de Cologne",
-   "domaine": "lexicographie",
-   "statut": "verifie",
-   "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/GRAScan/2020/web/webtc/getword.php?key=svaDA&filter=roman&transLit=slp1&accent=no",
-   "controle": "2026-12-28, CLAUDE, entrées lues une à une : svadhā, praketa, ābhu, visṛṣṭi, adhyakṣa, avāta, mahiman, tapas, bandhu, raśmi, prayati, manīṣā, garutmat, rājanya, vaiśya, śūdra, brāhmaṇa (hymne « très tardif »)"
-  },
-  {
-   "cle": "monier-williams-1899",
-   "reference": "M. Monier-Williams, A Sanskrit-English Dictionary, 1899, édition numérique de Cologne",
-   "domaine": "lexicographie",
-   "statut": "verifie",
-   "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=kAla&filter=roman&transLit=slp1&accent=no",
-   "controle": "2026-12-28, CLAUDE, entrées lues une à une, dont kāla, asat, svadhā, ābhu, ādeśa, yadṛcchā, niyati, svabhāva, yoni, aṇiman, adhyardha, satya, māhārajana, indragopa, glāni, samāhṛ"
-  },
-  {
-   "cle": "gretil-atharva-veda",
-   "reference": "Atharva-Véda, école Shaunaka, C. Orlandi 1991, comparé à Roth et Whitney, GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs_acu.htm",
-   "controle": "2026-12-28, CLAUDE, fichier rouvert, identique à la copie locale : 9, 10, 28 et 19, 6, 1-7 lus"
-  },
-  {
-   "cle": "gretil-maitrayani",
-   "reference": "Maitrayani-Samhita, éd. L. von Schroeder, 1881-1886, GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/maitrs_pu.htm",
-   "controle": "2026-12-28, CLAUDE, fichier rouvert, identique à la copie locale : livre 4, page 179, deux strophes égales à Rig-Véda 10, 129, 6-7"
-  },
-  {
-   "cle": "wikisource-vajasaneyi-31",
-   "reference": "Vajasaneyi-Samhita (Yajur-Véda blanc), chapitre 31, Wikisource sanskrit, révision 401216",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A9%E0%A5%A7",
-   "controle": "2026-12-28, CLAUDE, page rouverte par l’interface de Wikisource, identique à la copie locale : strophes 1, 2, 3, 10 et 11 lues"
-  },
-  {
-   "cle": "gretil-brihadaranyaka",
-   "reference": "Brihadaranyaka-Upanishad, version Kanva, avec le commentaire attribué à Shankara, GRETIL, 2020 ; texte contrôlé sur l’édition Limaye et Vadekar, Poona 1958",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bRhadAraNyakopaniSadkANva-recension-comm.txt",
-   "controle": "2026-12-28, CLAUDE, fichier rouvert, identique à la copie locale : 2, 3, 6 et 3, 9, 1 à 3, 9, 9 lus"
-  },
-  {
-   "cle": "gretil-chandogya",
-   "reference": "Chandogya-Upanishad, avec le commentaire attribué à Shankara, GRETIL, 2020",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_chAndogyopaniSad-comm.txt",
-   "controle": "2026-12-28, CLAUDE, fichier rouvert, identique à la copie locale : 6, 2, 1-3 et 6, 8, 7 lus, avec le commentaire"
-  },
-  {
-   "cle": "gretil-shvetashvatara",
-   "reference": "Shvetashvatara-Upanishad, GRETIL, 2020 ; texte contrôlé sur l’édition Limaye et Vadekar, Poona 1958",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zvetAzvataropaniSad.txt",
-   "controle": "2026-12-28, CLAUDE, fichier rouvert, identique à la copie locale : 1, 1-3 lus"
-  },
-  {
-   "cle": "gretil-katha",
-   "reference": "Katha-Upanishad, d’après P. Olivelle 1998, GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kathopaniSad.txt",
-   "controle": "2026-12-28, CLAUDE, fichier rouvert, identique à la copie locale : 2, 18 et 2, 19 lus"
-  },
-  {
-   "cle": "dcs-hellwig",
-   "reference": "O. Hellwig, Digital Corpus of Sanskrit, fichiers annotés (CoNLL-U)",
-   "domaine": "linguistique",
-   "statut": "verifie",
-   "url": "https://github.com/OliverHellwig/sanskrit",
-   "controle": "2026-12-28, CLAUDE, fichiers lus : BĀU 2, 3 et 3, 9 ; ChU 6, 2 et 6, 8 ; ŚvetU 1 ; Bhagavad-Gita 2, 4, 9 et 11. Quelques formes mal notées par le corpus ont été corrigées à la main (somya, yājñavalkya)"
-  },
-  {
-   "cle": "hume-1921",
-   "reference": "R. E. Hume, The Thirteen Principal Upanishads, 1921",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://archive.org/download/thirteenprincipa00hume/thirteenprincipa00hume_djvu.txt",
-   "controle": "2026-12-28, CLAUDE, lecture automatique rouverte, identique à la copie locale : Brih. 2, 3, 6 ; Chand. 6, 2, 1-3 et 6, 8, 7 ; Shvet. 1, 1-3"
-  },
-  {
-   "cle": "herold-1894",
-   "reference": "A.-F. Hérold, L’Upanishad du grand Aranyaka, 1894",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://archive.org/download/lupanishaddugra00herogoog/lupanishaddugra00herogoog_djvu.txt",
-   "controle": "2026-12-28, CLAUDE, lecture automatique rouverte, identique à la copie locale : 2, 3, 6 et 3, 9, 1-2 lus"
-  },
-  {
-   "cle": "gretil-gita-critique",
-   "reference": "Bhagavad-Gita, extrait de l’édition critique du Mahabharata (BORI, Pune), saisie M. Tokunaga revue par J. Smith, GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm",
-   "controle": "2026-12-28, CLAUDE, fichier rouvert, identique à la copie locale : 1, 31 ; 1, 37 ; 2, 18-20 ; 4, 7-8 ; 9, 23-24 ; 9, 29 ; 11, 32 ; 12, 19 ; le mot avatāra n’y apparaît pas (comptage par script)"
-  },
-  {
-   "cle": "gretil-gita-courante",
-   "reference": "Bhagavad-Gita, texte courant, GRETIL, édition non nommée",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhagvg_u.htm",
-   "controle": "2026-12-28, CLAUDE, fichier rouvert, identique à la copie locale : mêmes versets comparés"
-  },
-  {
-   "cle": "burnouf-1861",
-   "reference": "É.-L. Burnouf, La Bhagavad-Gîtâ, ou le Chant du Bienheureux, 1861, Wikisource",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://fr.wikisource.org/wiki/La_Bhagavad-G%C3%AEt%C3%A2,_ou_le_Chant_du_Bienheureux",
-   "controle": "2026-12-28, CLAUDE, chapitres 2, 4, 9 et 11 rouverts par l’interface de Wikisource, identiques à la copie locale"
-  },
-  {
-   "cle": "brereton-1986",
-   "reference": "J. P. Brereton, « “Tat Tvam Asi” in Context », Zeitschrift der Deutschen Morgenländischen Gesellschaft 136, 1986, p. 98-109",
-   "domaine": "indologie",
-   "statut": "verifie",
-   "url": "https://www.ahandfulofleaves.org/documents/Articles/Tat%20Tvam%20Asi%20in%20Context_Brereton.pdf",
-   "controle": "2026-12-28, CLAUDE, article ouvert : tad est neutre, alors que tvam et animan ne le sont pas ; traduction proposée à la fin"
-  },
-  {
-   "cle": "madhva-vasu",
-   "reference": "Chandogya-Upanishad avec le commentaire de Madhva, traduction de Srisa Chandra Vasu, sur Wisdom Library",
-   "domaine": "tradition hindoue",
-   "statut": "verifie",
-   "url": "https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-madhva-commentary/d/doc626614.html",
-   "controle": "2026-12-28, CLAUDE, page lue : Madhva coupe « sa ātmā atat tvam asi », « tu n’es pas cela »"
-  }
- ]
+ "sources": []
 }

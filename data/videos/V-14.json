@@ -86,7 +86,7 @@
     "note": "C’est la théodicée de John Hick, visée par O-018. L’orateur la rapporte sans la défendre : il dit qu’elle vaut dans certains cas seulement, et qu’il ignore si l’histoire du papillon est vraie."
    },
    "sources": [
-    "carleton-papillon"
+    "S-2040"
    ]
   },
   {
@@ -130,8 +130,8 @@
     "note": "Aucune entrée ne contient le mot ni l’idée du karma. La plus proche, O-017, dit que les bébés pauvres ne sont pas plus coupables que les autres : le karma le conteste par des vies passées, et la réponse d’O-017, tirée de textes chrétiens, n’en dit rien. O-022 refuse qu’on paie la faute d’un autre : ici chacun paie la sienne. Points faibles : l’orateur ne mentionne pas les vies antérieures, sans lesquelles ses propres exemples (bébé, animal) restent sans réponse ; personne ne se souvient de la faute, on ne peut donc ni la contrôler ni s’en corriger ; cela peut faire porter le blâme aux victimes ; et si Dieu applique cette loi, on peut demander pourquoi il l’a voulue. Les Brahma-sutras (2, 1, 34-35) prévoient en partie l’objection : Dieu tient compte des mérites, et la série des vies n’a pas de début."
    },
    "sources": [
-    "brahma-sutra-2-1-34",
-    "sn-36-21"
+    "S-2035",
+    "S-2032"
    ]
   },
   {
@@ -153,7 +153,7 @@
     "note": "Les entrées sur le mal pèsent la souffrance elle-même ; aucune ne demande si un malheur vécu change le dossier de celui qui le vit. La réponse d’O-006 (nos limites pour juger) ne traite pas ce point. L’argument se retourne : il ne protège pas Dieu, il dit que l’objection valait déjà avant, ce que l’orateur admet pour lui-même. La conclusion de Smith, « ni raison de croire ni raison de ne pas croire », va donc trop loin. Et l’on peut répondre, avec O-062, que vivre une douleur fait comprendre ce que l’on savait seulement de loin."
    },
    "sources": [
-    "cnn-smith"
+    "S-2037"
    ]
   },
   {
@@ -176,7 +176,7 @@
     "note": "Hésitation entre présent et nouveau. L’impermanence n’est dans aucune entrée. Mais la réplique d’O-011 lui répond presque : un tout-puissant choisit aussi les lois et les conditions de départ, il pouvait donc faire un monde moins fragile. L’idée est forte si l’on ne suppose aucun créateur, comme le Bouddha ; elle aide moins celui qui en suppose un. Elle n’explique pas non plus les douleurs qui ne viennent pas d’une perte."
    },
    "sources": [
-    "dn-16"
+    "S-2034"
    ]
   },
   {
@@ -208,8 +208,8 @@
    "constat": "imprecis",
    "explication": "L’idée est commune à ces traditions, mais le Bouddha des textes palis refuse qu’elle explique tout. Dans le Samyutta Nikaya (36, 21), il donne aussi des causes comme le climat ou la maladie, et déclare dans l’erreur ceux qui rapportent toute sensation aux actes passés. L’Anguttara Nikaya (3, 61) critique la même thèse. De plus, ni ce bouddhisme ni le jaïnisme n’ont de Dieu créateur à innocenter.",
    "sources": [
-    "sn-36-21",
-    "an-3-61"
+    "S-2032",
+    "S-2033"
    ]
   },
   {
@@ -219,7 +219,7 @@
    "constat": "imprecis",
    "explication": "Le livre existe : A. L. Herman, The Problem of Evil and Indian Thought. Mais sa présentation annonce environ vingt et une solutions, ramenées à huit vraiment différentes, et présente l’auteur comme professeur à l’université du Wisconsin, à Stevens Point. Un passage à Hawaï n’est ni confirmé ni exclu.",
    "sources": [
-    "herman-livre"
+    "S-2036"
    ]
   },
   {
@@ -229,8 +229,8 @@
    "constat": "exact",
    "explication": "CNN rapporte que Smith évoque dans ses mémoires le meurtre de sa petite-fille Serena, lors d’un drame en mer lié à un joueur de basket célèbre, et sa mort le 30 décembre 2016 ; la causerie date de mai 2018. Une source secondaire précise que le crime de 2002 est présumé. La phrase prononcée à la radio n’a pas été retrouvée : l’orateur la tient d’une tierce personne.",
    "sources": [
-    "cnn-smith",
-    "dele-wikipedia"
+    "S-2037",
+    "S-2038"
    ]
   },
   {
@@ -240,7 +240,7 @@
    "constat": "exact",
    "explication": "C’est le contenu de ses dernières paroles dans le Digha Nikaya (16) : tout ce qui est composé doit disparaître, efforcez-vous avec soin. Le texte ne le présente pas comme une réponse au problème du mal.",
    "sources": [
-    "dn-16"
+    "S-2034"
    ]
   },
   {
@@ -250,7 +250,7 @@
    "constat": "non_verifiable",
    "explication": "L’orateur dit lui-même ne pas savoir si c’est vrai. La page de biologie ouverte explique que le papillon déploie ses ailes en y pompant un liquide après être sorti, ce qui ne soutient pas l’histoire. Aucune étude sur des papillons aidés n’a été retrouvée.",
    "sources": [
-    "carleton-papillon"
+    "S-2040"
    ]
   },
   {
@@ -260,7 +260,7 @@
    "constat": "exact",
    "explication": "Le sens est fidèle, les mots diffèrent. Dans Philosophies of India, Zimmer parle d’un optimisme suprême présent partout en Inde, malgré l’état très imparfait des affaires humaines. Page lue dans une copie numérisée, avec des fautes de lecture.",
    "sources": [
-    "zimmer-572"
+    "S-2039"
    ]
   }
  ],
@@ -320,79 +320,5 @@
    "effet": "sans effet"
   }
  ],
- "limites": "Sous-titres automatiques, sans ponctuation, avec des mots sanskrits et des noms déformés. Extrait d’une séance publique du 27 mai 2018, date donnée par la description ; la vidéo a été mise en ligne en 2019. L’orateur est honnête sur la faiblesse des réponses : il n’en juge aucune vraiment convaincante, y compris celles qu’il présente. Il est classé « croyant » parce qu’il défend la foi et décharge Dieu de la souffrance. Un développement (9:22 à 10:22) dit que la religion est optimiste, puisqu’elle promet une fin de la souffrance : il n’a pas été compté, car il porte sur l’humeur des religions, pas sur leur vérité. Le livre de Herman n’a pas été ouvert, seulement sa présentation.",
- "sources": [
-  {
-   "cle": "sn-36-21",
-   "reference": "Samyutta Nikaya 36.21 (Sivaka Sutta), trad. anglaise Thanissaro Bhikkhu, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/sn/sn36/sn36.021.than.html",
-   "controle": "2026-12-28, CLAUDE, texte lu : liste de causes des sensations, erreur de ceux qui rapportent tout aux actes passés (T-10, V-14)"
-  },
-  {
-   "cle": "an-3-61",
-   "reference": "Anguttara Nikaya 3.61 (Titthayatana Sutta), trad. anglaise Thanissaro Bhikkhu, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/an/an03/an03.061.than.html",
-   "controle": "2026-12-28, CLAUDE, passage lu : critique de trois thèses, tout vient des actes passés, d’un être suprême, ou de rien (T-10, V-14)"
-  },
-  {
-   "cle": "dn-16",
-   "reference": "Digha Nikaya 16 (Maha-parinibbana Sutta), trad. anglaise, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html",
-   "controle": "2026-12-28, CLAUDE, passage lu : dernières paroles sur les choses composées (T-10, V-14)"
-  },
-  {
-   "cle": "brahma-sutra-2-1-34",
-   "reference": "Brahma-sutras 2.1.34-35 avec commentaire, trad. anglaise, Wisdom Library",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.wisdomlib.org/hinduism/book/brahma-sutras/d/doc63662.html",
-   "controle": "2026-12-28, CLAUDE, versets et commentaire lus : ni partialité ni cruauté, Dieu tient compte des mérites, série sans début (T-10, V-14)"
-  },
-  {
-   "cle": "herman-livre",
-   "reference": "Présentation de A. L. Herman, The Problem of Evil and Indian Thought, Exotic India",
-   "domaine": "philosophie indienne",
-   "statut": "verifie",
-   "url": "https://www.exoticindiaart.com/book/details/problem-of-evil-and-indian-thought-ide768/",
-   "controle": "2026-12-28, CLAUDE, quatrième de couverture et notice d’auteur lues : vingt et une solutions ramenées à huit, Stevens Point (T-10, V-14)"
-  },
-  {
-   "cle": "cnn-smith",
-   "reference": "« Huston Smith », portrait de 2009 republié par CNN le 2 janvier 2017",
-   "domaine": "biographie",
-   "statut": "verifie",
-   "url": "https://edition.cnn.com/2017/01/02/us/huston-smith-daughter",
-   "controle": "2026-12-28, CLAUDE, passages lus : mort le 30 décembre 2016, meurtre de sa petite-fille Serena (T-10, V-14)"
-  },
-  {
-   "cle": "dele-wikipedia",
-   "reference": "« Bison Dele », Wikipédia en anglais",
-   "domaine": "biographie",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Bison_Dele",
-   "controle": "2026-12-28, CLAUDE, passage lu : disparition en mer en juillet 2002, Serena Karlan présumée tuée ; source secondaire (T-10, V-14)"
-  },
-  {
-   "cle": "zimmer-572",
-   "reference": "H. Zimmer, Philosophies of India, chapitre sur le Bodhisattva, page 572 de la copie numérisée",
-   "domaine": "philosophie indienne",
-   "statut": "verifie",
-   "url": "https://jainqq.org/pagetext/Philosophies_of_India/007309/572",
-   "controle": "2026-12-28, CLAUDE, page lue : optimisme suprême malgré le chaos des affaires humaines (T-10, V-14)"
-  },
-  {
-   "cle": "carleton-papillon",
-   "reference": "Carleton University, département de biologie, page sur la sortie du papillon",
-   "domaine": "biologie",
-   "statut": "verifie",
-   "url": "https://carleton.ca/biology/description/how-do-butterflies-evolve-from-the-cocoon-age-9/",
-   "controle": "2026-12-28, CLAUDE, page lue : liquide pompé dans les veines des ailes après la sortie (T-10, V-14)"
-  }
- ]
+ "limites": "Sous-titres automatiques, sans ponctuation, avec des mots sanskrits et des noms déformés. Extrait d’une séance publique du 27 mai 2018, date donnée par la description ; la vidéo a été mise en ligne en 2019. L’orateur est honnête sur la faiblesse des réponses : il n’en juge aucune vraiment convaincante, y compris celles qu’il présente. Il est classé « croyant » parce qu’il défend la foi et décharge Dieu de la souffrance. Un développement (9:22 à 10:22) dit que la religion est optimiste, puisqu’elle promet une fin de la souffrance : il n’a pas été compté, car il porte sur l’humeur des religions, pas sur leur vérité. Le livre de Herman n’a pas été ouvert, seulement sa présentation."
 }

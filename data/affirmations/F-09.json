@@ -22,8 +22,8 @@
    "camp": "favorable",
    "dit": "Il annonce cinq plaies : mains et pieds comme percés de clous, avec des marques noires, et un côté comme percé d'une lance, qui saignait parfois. Les traductions se contredisent : les marques dateraient de peu avant la mort, ou de longtemps avant.",
    "sources": [
-    "klaniczay",
-    "sabatier"
+    "S-2441",
+    "S-2442"
    ]
   },
   {
@@ -35,8 +35,8 @@
    "camp": "favorable",
    "dit": "Il relie la vision d'un ange à « l'impression des stigmates » dans le corps, deux ans avant la mort. D'autres récits venus de lui racontent la vision sans parler de plaies. Il n'était pas l'ami d'Élie, ce qui donne du poids à son accord.",
    "sources": [
-    "klaniczay",
-    "sabatier"
+    "S-2441",
+    "S-2442"
    ]
   },
   {
@@ -48,8 +48,8 @@
    "camp": "favorable",
    "dit": "C'est lui qui fixe le récit complet, avec la vision, la date et la forme des clous. Il ne dit pas avoir vu les plaies lui-même.",
    "sources": [
-    "sabatier",
-    "klaniczay"
+    "S-2442",
+    "S-2441"
    ]
   },
   {
@@ -61,8 +61,8 @@
    "camp": "favorable",
    "dit": "Le pape demande de croire aux plaies et reprend un évêque et des dominicains qui les contestaient. Des doutes existaient donc onze ans après la mort. Sa bulle de canonisation de 1228 n'en parlait pas clairement.",
    "sources": [
-    "sabatier",
-    "klaniczay"
+    "S-2442",
+    "S-2441"
    ]
   },
   {
@@ -74,7 +74,7 @@
    "camp": "neutre",
    "dit": "Frugoni pense qu'Élie a transformé des plaies de malade en signe divin. Trexler pense que François se les est faites. Miccoli et Benfatti jugent les plaies bien attestées ; pour Miccoli, leur cause ne peut pas être connue. Vauchez ne tranche pas.",
    "sources": [
-    "klaniczay"
+    "S-2441"
    ]
   },
   {
@@ -86,8 +86,8 @@
    "camp": "favorable",
    "dit": "Il décrit des plaies profondes et pense sentir un vide entre la paume et le dos de la main. Il conclut que la cause n'est pas naturelle. Il était envoyé par l'ordre de Padre Pio.",
    "sources": [
-    "caccioppoli",
-    "nyrb-luzzatto"
+    "S-2443",
+    "S-2444"
    ]
   },
   {
@@ -99,7 +99,7 @@
    "camp": "critique",
    "dit": "Il voit des croûtes très superficielles, sans os atteint. Il écarte la tromperie et propose une maladie nerveuse de la peau, entretenue par de la vieille teinture d'iode. Il avoue ne pas expliquer la symétrie parfaite des plaies.",
    "sources": [
-    "caccioppoli"
+    "S-2443"
    ]
   },
   {
@@ -111,7 +111,7 @@
    "camp": "favorable",
    "dit": "Il note que l'iode est arrêtée depuis plus de trois mois et que les plaies restent fraîches. Il écarte une cause chimique. Lui aussi est envoyé par l'ordre capucin.",
    "sources": [
-    "caccioppoli"
+    "S-2443"
    ]
   },
   {
@@ -123,9 +123,9 @@
    "camp": "critique",
    "dit": "Il parle de suggestion et d'esprit faible. Mais il n'a pas vu les plaies : on lui a refusé l'examen, faute d'autorisation. Son avis est donc souvent cité pour plus que ce qu'il vaut.",
    "sources": [
-    "caccioppoli",
-    "psi-pio",
-    "nyrb-luzzatto"
+    "S-2443",
+    "S-2446",
+    "S-2444"
    ]
   },
   {
@@ -137,9 +137,9 @@
    "camp": "favorable",
    "dit": "Il voit les plaies et écarte la fraude et la suggestion. Mais il note que les pieds ne saignent pas et que la paume n'est pas percée. Le Saint-Office avait aussi le témoignage d'un pharmacien : Padre Pio avait fait demander en secret de l'acide phénique et de la vératrine. Il a répondu : pour désinfecter des seringues et pour une farce.",
    "sources": [
-    "rossi-ewtn",
-    "psi-pio",
-    "nyrb-luzzatto"
+    "S-2445",
+    "S-2446",
+    "S-2444"
    ]
   },
   {
@@ -151,8 +151,8 @@
    "camp": "neutre",
    "dit": "Tous deux parlent d'hystérie et jugent les plaies sans doute vraies. Pendant 14 jours de surveillance, elle ne mange pas devant les sœurs, mais son poids et ses urines suggèrent le contraire. L'examen en clinique est refusé.",
    "sources": [
-    "seidl-neumann",
-    "braun-neumann"
+    "S-2447",
+    "S-2448"
    ]
   },
   {
@@ -164,7 +164,7 @@
    "camp": "neutre",
    "dit": "L'ADN du sang est celui de Thérèse Neumann. Cela écarte un sang d'animal ou d'un proche. Cela ne dit pas comment les plaies se sont ouvertes.",
    "sources": [
-    "rolf-adn"
+    "S-2449"
    ]
   },
   {
@@ -176,8 +176,8 @@
    "camp": "critique",
    "dit": "Des maladies rares donnent des signes proches, et des plaies volontaires sont prouvées chez certains, dont une femme de Calabre. Les auteurs parlent encore d'énigme et refusent une cause unique pour tous.",
    "sources": [
-    "kechichian",
-    "bonamonte"
+    "S-2451",
+    "S-2453"
    ]
   }
  ],
@@ -190,11 +190,11 @@
    "appui": "Cas prouvés ailleurs. Demande secrète d'acide phénique par Padre Pio. Pour Thérèse Neumann, un professeur de Bonn a noté qu'on le faisait sortir au moment où le sang frais apparaissait.",
    "limite": "Bignami et Rossi, qui ont vu Padre Pio, écartent la tromperie. Des bandages scellés huit jours n'auraient rien changé, mais ce contrôle était tenu par trois frères du couvent, et une autre source dit que l'essai a été arrêté.",
    "sources": [
-    "bonamonte",
-    "nyrb-luzzatto",
-    "wp-neumann",
-    "caccioppoli",
-    "psi-pio"
+    "S-2453",
+    "S-2444",
+    "S-2450",
+    "S-2443",
+    "S-2446"
    ]
   },
   {
@@ -202,9 +202,9 @@
    "appui": "Les cas suivent souvent une grande souffrance ou une extase. Des saignements de la peau sans blessure sont décrits en médecine. Padre Pio recopiait des lettres de Gemma Galgani, qui avait eu des stigmates.",
    "limite": "Aucun mécanisme connu ne produit de telles plaies fixes, au même endroit, pendant cinquante ans. Le mot « hystérie » de 1920 nommait l'inconnu plus qu'il ne l'expliquait.",
    "sources": [
-    "kechichian",
-    "nyrb-luzzatto",
-    "caccioppoli"
+    "S-2451",
+    "S-2444",
+    "S-2443"
    ]
   },
   {
@@ -212,7 +212,7 @@
    "appui": "Pour François, très malade, Frugoni pense qu'Élie a donné un sens religieux à des plaies ordinaires.",
    "limite": "Les critiques de Frugoni répondent que Léon et Élie s'accordent sur les marques. Cette idée ne convient pas à Padre Pio, examiné vivant et en public.",
    "sources": [
-    "klaniczay"
+    "S-2441"
    ]
   },
   {
@@ -220,116 +220,10 @@
    "appui": "Même idée des cinq plaies d'un cas à l'autre, vie religieuse intense. Celles de Padre Pio ont disparu sans trace à sa mort.",
    "limite": "Le modèle était connu de tous avant chaque cas. L'Église elle-même ne fait pas des stigmates une preuve de sainteté, et a mis Padre Pio sous surveillance pendant des années. « Inexpliqué » ne désigne pas l'auteur.",
    "sources": [
-    "bonamonte",
-    "nyrb-luzzatto",
-    "vatican-pio"
+    "S-2453",
+    "S-2444",
+    "S-2452"
    ]
-  }
- ],
- "sources": [
-  {
-   "cle": "klaniczay",
-   "reference": "G. Klaniczay, « Történész viták Assisi Szent Ferenc stigmáiról », Acta Pintériana 10, 2024, p. 35-47",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://epa.hu/03600/03624/00010/pdf/EPA03624_acta_pinteriana_2024_035-048.pdf",
-   "controle": "2026-12-28, CLAUDE, article hongrois lu en grande partie : lettre d'Élie, note de Léon, positions de Frugoni, Miccoli, Trexler, Vauchez et Benfatti (T-10, F-09)"
-  },
-  {
-   "cle": "sabatier",
-   "reference": "P. Sabatier, « Life of St. Francis of Assisi », annexe « Critical Study of the Stigmata », Project Gutenberg",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://www.gutenberg.org/ebooks/18787",
-   "controle": "2026-12-28, CLAUDE, annexe lue : lettre d'Élie, note de Léon, Celano, bulles de 1237, objections ; auteur protestant du XIXe siècle qui croit aux plaies et cherche une cause naturelle (T-10, F-09)"
-  },
-  {
-   "cle": "caccioppoli",
-   "reference": "« Medical and ecclesiastical examinations », recueil de rapports sur Padre Pio, caccioppoli.com",
-   "domaine": "médecine",
-   "statut": "verifie",
-   "url": "https://caccioppoli.com/6%20Examinations%20of%20the%20wounds.html",
-   "controle": "2026-12-28, CLAUDE, longs extraits traduits lus : Romanelli, Bignami, Festa, visite de Gemelli, bandages scellés, radios de 1954 ; site dévot, originaux non ouverts (T-10, F-09)"
-  },
-  {
-   "cle": "nyrb-luzzatto",
-   "reference": "A. Stille, « The Strange Victory of Padre Pio », The New York Review of Books, 25 octobre 2012, sur S. Luzzatto, Padre Pio: Miracles and Politics in a Secular Age",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://www.nybooks.com/articles/2012/10/25/strange-victory-padre-pio/",
-   "controle": "2026-12-28, CLAUDE, compte rendu lu : acide phénique et vératrine, réponse de Padre Pio, avis de Gemelli, lettres recopiées de Gemma Galgani, refus de Luzzatto de trancher ; livre non ouvert (T-10, F-09)"
-  },
-  {
-   "cle": "rossi-ewtn",
-   "reference": "« Details of first investigation into Padre Pio's stigmata revealed », EWTN News, 22 septembre 2008, d'après F. Castelli",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://www.ewtnnews.com/world/europe/details-of-first-investigation-into-padre-pios-stigmata-revealed",
-   "controle": "2026-12-28, CLAUDE, article lu (presse catholique) : visite de huit jours en juin 1921, 142 questions sous serment, fraude et suggestion écartées (T-10, F-09)"
-  },
-  {
-   "cle": "psi-pio",
-   "reference": "« Padre Pio », Psi Encyclopedia, Society for Psychical Research",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://psi-encyclopedia.spr.ac.uk/articles/padre-pio",
-   "controle": "2026-12-28, CLAUDE, notice lue en partie : paume non percée et pieds sans sang selon Rossi, bandages de Bignami retirés, avis de Gemelli ; site favorable au paranormal (T-10, F-09)"
-  },
-  {
-   "cle": "seidl-neumann",
-   "reference": "O. Seidl, « Zur Stigmatisation und Nahrungslosigkeit der Therese Neumann (1898-1962) », Der Nervenarzt 79(7), 2008, p. 836-843",
-   "domaine": "médecine",
-   "statut": "verifie",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/18437337/",
-   "controle": "2026-12-28, CLAUDE, résumé PubMed lu : diagnostic d'hystérie, poids et urines contre le jeûne annoncé, examen en clinique refusé ; article non ouvert (T-10, F-09)"
-  },
-  {
-   "cle": "braun-neumann",
-   "reference": "B. Braun, J. Demling, T. H. Loew, étude sur Thérèse de Konnersreuth, Der Nervenarzt 91(1), 2020, p. 64-72",
-   "domaine": "médecine",
-   "statut": "verifie",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30968195/",
-   "controle": "2026-12-28, CLAUDE, résumé PubMed lu : Ewald juge les plaies sans doute vraies et demande une observation à l'hôpital ; article non ouvert (T-10, F-09)"
-  },
-  {
-   "cle": "rolf-adn",
-   "reference": "B. Rolf, B. Bayer, K. Anslinger, « Wonder or fake », International Journal of Legal Medicine 120(2), 2006, p. 105-109",
-   "domaine": "médecine",
-   "statut": "verifie",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/16158311/",
-   "controle": "2026-12-28, CLAUDE, résumé PubMed lu : ADN des compresses identique à celui d'une enveloppe collée par Thérèse Neumann et compatible avec sa nièce (T-10, F-09)"
-  },
-  {
-   "cle": "wp-neumann",
-   "reference": "Wikipédia en anglais, « Therese Neumann »",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Therese_Neumann",
-   "controle": "2026-12-28, CLAUDE, passages sur les examens lus, faute d'accès aux livres : remarque du professeur Martini en mars 1928, d'après I. Wilson, 1988 (T-10, F-09)"
-  },
-  {
-   "cle": "kechichian",
-   "reference": "E. Kechichian et al., « Religious stigmata: a dermato-psychiatric approach and differential diagnosis », International Journal of Dermatology 57(8), 2018, p. 885-893",
-   "domaine": "médecine",
-   "statut": "verifie",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29624652/",
-   "controle": "2026-12-28, CLAUDE, résumé PubMed lu : environ 300 cas, maladies aux signes proches, simulation possible, « énigme » (T-10, F-09)"
-  },
-  {
-   "cle": "vatican-pio",
-   "reference": "« 23 September: Saint Pio of Pietrelcina », site de l'État de la Cité du Vatican",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://vaticanstate.va/en/news/739-23-september-saint-pio-of-pietrelcina.html",
-   "controle": "2026-12-28, CLAUDE, page lue : stigmates du 20 septembre 1918, disparus sans trace à la mort en 1968 (T-10, F-09)"
-  },
-  {
-   "cle": "bonamonte",
-   "reference": "D. Bonamonte et al., « Religious stigmata as malingering artifact: Report of a case and review of the literature », Medicine 95(49), 2016, e5354",
-   "domaine": "médecine",
-   "statut": "verifie",
-   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265984/",
-   "controle": "2026-12-28, CLAUDE, cas et discussion lus : plaies de Pâques chez une femme de Calabre, autres fraudes prouvées, position prudente de l'Église (T-10, F-09)"
   }
  ]
 }

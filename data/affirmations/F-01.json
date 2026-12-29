@@ -34,7 +34,7 @@
    "camp": "neutre",
    "dit": "Plus une galaxie est loin, plus elle semble s'éloigner vite. L'article ne parle pas de commencement. De 1948 aux années 1960, la théorie de l'état stationnaire acceptait l'expansion avec un univers d'âge infini : l'expansion seule ne prouve donc pas un début.",
    "sources": [
-    "hubble-1929",
+    "S-2361",
     "S-501"
    ]
   },
@@ -47,7 +47,7 @@
    "camp": "neutre",
    "dit": "Un rayonnement d'environ 3,5 K arrive de toutes les directions. Il a fait abandonner l'état stationnaire et montre une phase chaude et dense. Il ne montre pas un premier instant.",
    "sources": [
-    "penzias-1965",
+    "S-2362",
     "S-501"
    ]
   },
@@ -60,7 +60,7 @@
    "camp": "neutre",
    "dit": "La quantité de deutérium s'accorde, à deux écarts-types près, avec celle que prévoit la lumière fossile. Deux méthodes différentes décrivent les mêmes premières minutes. Rien n'est dit de ce qui précède.",
    "sources": [
-    "cooke-2018"
+    "S-2363"
    ]
   },
   {
@@ -72,7 +72,7 @@
    "camp": "neutre",
    "dit": "Les plus vieux amas ont environ 13,3 milliards d'années, d'où un univers d'environ 13,5 milliards d'années. L'accord avec le satellite Planck (13,8) est bon. C'est l'âge des étoiles et de la phase actuelle, pas la preuve qu'il n'y avait rien avant.",
    "sources": [
-    "valcin-2020",
+    "S-2364",
     "S-253"
    ]
   },
@@ -85,7 +85,7 @@
    "camp": "favorable",
    "dit": "Dieu crée le ciel et la terre « au commencement ». La note de la NET Bible signale deux lectures : la création de tout, ou un simple titre du récit, qui ne dirait alors rien de l'origine de la matière.",
    "sources": [
-    "genese-net"
+    "S-2365"
    ]
   },
   {
@@ -122,8 +122,8 @@
    "dit": "À la question du commencement, il répond « It probably did ». Dans une lettre de 2013, il parle d'un cas plausible, avec toujours des réserves. Il ajoute que le théorème ne dit rien sur Dieu.",
    "sources": [
     "S-239",
-    "mithani-2012",
-    "vilenkin-lettres"
+    "S-2102",
+    "S-2366"
    ]
   },
   {
@@ -135,7 +135,7 @@
    "camp": "critique",
    "dit": "Il écrit ne pas savoir si l'univers a commencé et soupçonne que non : « very likely eternal but nobody knows ». C'est un avis, pas un résultat.",
    "sources": [
-    "debat-carroll-craig"
+    "S-2367"
    ]
   },
   {
@@ -172,7 +172,7 @@
    "camp": "neutre",
    "dit": "Un passé éternel avec inflation finit très probablement sur une singularité, sauf conditions de départ très spéciales. Ce résultat est moins favorable aux modèles éternels que le précédent.",
    "sources": [
-    "geshnizjani-2023"
+    "S-2372"
    ]
   },
   {
@@ -184,9 +184,9 @@
    "camp": "critique",
    "dit": "Ils décrivent un univers sans premier instant, avec un temps symétrique ou des cycles. Ils montrent que l'idée tient sur le papier. Aucune observation ne les a confirmés.",
    "sources": [
-    "aguirre-2001",
-    "carroll-chen-2004",
-    "ijjas-2019"
+    "S-2368",
+    "S-2369",
+    "S-2370"
    ]
   },
   {
@@ -198,7 +198,7 @@
    "camp": "favorable",
    "dit": "Un univers à rebonds qui grandit à chaque cycle pour évacuer le désordre ne peut pas remonter sans fin dans le passé. Cela touche une famille de modèles, pas toutes.",
    "sources": [
-    "kinney-2021"
+    "S-2371"
    ]
   }
  ],
@@ -212,8 +212,8 @@
    "limite": "Elle prolonge une théorie là où elle cesse d'être fiable. Le même auteur y voit un événement quantique sans cause, pas une création.",
    "sources": [
     "S-239",
-    "mithani-2012",
-    "kinney-2021"
+    "S-2102",
+    "S-2371"
    ]
   },
   {
@@ -221,9 +221,9 @@
    "appui": "Des modèles précis avec un avant, des rebonds ou un temps symétrique existent, et Guth penche de ce côté.",
    "limite": "Aucun n'est confirmé, et chacun demande des conditions spéciales ou une physique encore inconnue.",
    "sources": [
-    "aguirre-2001",
-    "carroll-chen-2004",
-    "debat-carroll-craig",
+    "S-2368",
+    "S-2369",
+    "S-2367",
     "S-235"
    ]
   },
@@ -235,112 +235,6 @@
     "S-582",
     "S-235"
    ]
-  }
- ],
- "sources": [
-  {
-   "cle": "hubble-1929",
-   "reference": "E. Hubble, « A relation between distance and radial velocity among extra-galactic nebulae », Proceedings of the National Academy of Sciences 15, 1929, p. 168-173, texte reproduit par la NASA",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://science.nasa.gov/apod/a-relation-between-distance-and-radial-velocity-among-extra-galactic-nebulae/",
-   "controle": "2026-12-28, CLAUDE, texte lu : relation « roughly linear » entre distance et vitesse, vitesses publiées avant lui (T-10, F-01)"
-  },
-  {
-   "cle": "penzias-1965",
-   "reference": "A. A. Penzias, R. W. Wilson, « A Measurement of Excess Antenna Temperature at 4080 Mc/s », Astrophysical Journal 142, 1965, p. 419-421",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://articles.adsabs.harvard.edu/pdf/1965ApJ...142..419P",
-   "controle": "2026-12-28, CLAUDE, numérisation ouverte, premier paragraphe lu : environ 3,5 K de plus que prévu, dans toutes les directions (T-10, F-01)"
-  },
-  {
-   "cle": "cooke-2018",
-   "reference": "R. J. Cooke, M. Pettini, C. C. Steidel, « One Percent Determination of the Primordial Deuterium Abundance », Astrophysical Journal 855, 2018, arXiv 1710.11129",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/1710.11129",
-   "controle": "2026-12-28, CLAUDE, résumé lu : mesure du deutérium, accord à deux écarts-types avec Planck (T-10, F-01)"
-  },
-  {
-   "cle": "valcin-2020",
-   "reference": "D. Valcin et al., « Inferring the Age of the Universe with Globular Clusters », 2020, arXiv 2007.06594",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/2007.06594",
-   "controle": "2026-12-28, CLAUDE, résumé lu : amas de 13,32 milliards d'années, univers de 13,5, erreur systématique de 0,5, presque sans dépendre du modèle cosmologique (T-10, F-01)"
-  },
-  {
-   "cle": "genese-net",
-   "reference": "NET Bible, Genèse 1.1 et notes (Bible Gateway)",
-   "domaine": "texte biblique",
-   "statut": "verifie",
-   "url": "https://www.biblegateway.com/passage/?search=Genesis+1%3A1&version=NET",
-   "controle": "2026-12-28, CLAUDE, notes lues : deux lectures du verset, acte de création ou résumé du chapitre (T-10, F-01)"
-  },
-  {
-   "cle": "mithani-2012",
-   "reference": "A. Mithani, A. Vilenkin, « Did the universe have a beginning? », 2012, arXiv 1204.4658",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/1204.4658",
-   "controle": "2026-12-28, CLAUDE, résumé lu : trois scénarios sans début examinés, aucun jugé éternel vers le passé (T-10, F-01)"
-  },
-  {
-   "cle": "vilenkin-lettres",
-   "reference": "Lettres de A. Vilenkin à L. Krauss et à W. L. Craig, 2013, publiées sur Reasonable Faith, site apologétique",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://www.reasonablefaith.org/writings/question-answer/honesty-transparency-full-disclosure-and-the-borde-guth-vilenkin-theorem/",
-   "controle": "2026-12-28, CLAUDE, page ouverte, deux lettres lues : cas plausible pour un début, réserves, théorème limité à une image classique de l'espace-temps (T-10, F-01)"
-  },
-  {
-   "cle": "debat-carroll-craig",
-   "reference": "S. Carroll, W. L. Craig, « God and Cosmology », débat de 2014, transcription sur Reasonable Faith",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://www.reasonablefaith.org/media/debates/god-and-cosmology-the-existence-of-god-in-light-of-contemporary-cosmol/",
-   "controle": "2026-12-28, CLAUDE, transcription lue par passages : message de Guth lu par Carroll, réponse de Craig (T-10, F-01)"
-  },
-  {
-   "cle": "aguirre-2001",
-   "reference": "A. Aguirre, S. Gratton, « Steady-State Eternal Inflation », Physical Review D, 2002, arXiv astro-ph/0111191",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/astro-ph/0111191",
-   "controle": "2026-12-28, CLAUDE, résumé lu : modèle complet sans singularité ni début du temps (T-10, F-01)"
-  },
-  {
-   "cle": "carroll-chen-2004",
-   "reference": "S. M. Carroll, J. Chen, « Spontaneous Inflation and the Origin of the Arrow of Time », 2004, arXiv hep-th/0410270",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/hep-th/0410270",
-   "controle": "2026-12-28, CLAUDE, résumé lu : univers symétrique dans le temps à très grande échelle, désordre qui grandit sans limite (T-10, F-01)"
-  },
-  {
-   "cle": "ijjas-2019",
-   "reference": "A. Ijjas, P. J. Steinhardt, « A new kind of cyclic universe », 2019, arXiv 1904.08022",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/1904.08022",
-   "controle": "2026-12-28, CLAUDE, résumé lu : cycles avec rebond, taille qui grandit à chaque cycle (T-10, F-01)"
-  },
-  {
-   "cle": "kinney-2021",
-   "reference": "W. H. Kinney, N. K. Stein, « Cyclic Cosmology and Geodesic Completeness », 2021, arXiv 2110.15380",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/2110.15380",
-   "controle": "2026-12-28, CLAUDE, résumé lu : ces univers à rebonds sont incomplets vers le passé (T-10, F-01)"
-  },
-  {
-   "cle": "geshnizjani-2023",
-   "reference": "G. Geshnizjani, E. Ling, J. Quintin, « On the initial singularity and extendibility of flat quasi-de Sitter spacetimes », 2023, arXiv 2305.01676",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/2305.01676",
-   "controle": "2026-12-28, CLAUDE, résumé lu : inflation éternelle vers le passé très probablement singulière, sauf conditions très spéciales (T-10, F-01)"
   }
  ]
 }

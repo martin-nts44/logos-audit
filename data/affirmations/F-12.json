@@ -23,7 +23,7 @@
    "camp": "favorable",
    "dit": "Des personnes nommées disent avoir vu le lait disparaître de leur cuillère, au temple ou chez elles. Toutes les statues n'ont pas « accepté ». Une jeune fille échoue avec une cuillère en acier et réussit avec une en argent.",
    "sources": [
-    "toi-1995"
+    "S-2479"
    ]
   },
   {
@@ -35,7 +35,7 @@
    "camp": "favorable",
    "dit": "C'est l'un des premiers récits connus. Mais il n'est pas le premier : quelqu'un est déjà venu lui annoncer la nouvelle. La trace s'arrête à ce fidèle sans nom.",
    "sources": [
-    "fiftytwo"
+    "S-2483"
    ]
   },
   {
@@ -47,9 +47,9 @@
    "camp": "critique",
    "dit": "Sanal Edamaruku parle d'une annonce la veille à Haridwar et d'appels aux temples. Le gourou Chandraswami s'attribue le prodige. D'autres accusent des groupes nationalistes. Aucune enquête officielle n'a tranché.",
    "sources": [
-    "independent-1995",
-    "fiftytwo",
-    "toi-1995"
+    "S-2480",
+    "S-2483",
+    "S-2479"
    ]
   },
   {
@@ -61,7 +61,7 @@
    "camp": "neutre",
    "dit": "Le lait disparaît lentement devant une cinquantaine de personnes. Le président du temple, ingénieur, a essayé après l'appel d'un parent en Inde. Il connaît l'explication par l'écoulement et la refuse.",
    "sources": [
-    "lat-1995"
+    "S-2481"
    ]
   },
   {
@@ -73,7 +73,7 @@
    "camp": "favorable",
    "dit": "Des familles voient le lait partir pendant quatre jours. Un colonel ingénieur objecte que des statues pleines ne peuvent pas absorber des centaines de litres, et qu'aucun écoulement n'a été vu.",
    "sources": [
-    "hinduism-today"
+    "S-2482"
    ]
   },
   {
@@ -85,7 +85,7 @@
    "camp": "favorable",
    "dit": "Il a cherché un appareil et n'en a pas trouvé. L'offrande a disparu, et il ne voit pas d'explication. L'article ne dit pas s'il a cherché un écoulement sur la statue.",
    "sources": [
-    "toi-1995"
+    "S-2479"
    ]
   },
   {
@@ -97,7 +97,7 @@
    "camp": "critique",
    "dit": "Une statue d'argile vide la cuillère en une minute environ. Une carafe en plastique fait de même avec de l'eau. Leurs photographes ont vu des seaux se remplir derrière des temples.",
    "sources": [
-    "toi-1995"
+    "S-2479"
    ]
   },
   {
@@ -109,7 +109,7 @@
    "camp": "critique",
    "dit": "Le lait coloré coule le long de la statue. Le film est très mince et se voit mal sur du marbre blanc. C'est le service du gouvernement chargé de faire connaître la science.",
    "sources": [
-    "toi-1995"
+    "S-2479"
    ]
   },
   {
@@ -121,7 +121,7 @@
    "camp": "critique",
    "dit": "Cuillère tenue à plat : rien ne se passe. Cuillère penchée : elle se vide. Il parle de canular, ce qui va plus loin que ce que son essai montre.",
    "sources": [
-    "toi-1995"
+    "S-2479"
    ]
   },
   {
@@ -133,9 +133,9 @@
    "camp": "neutre",
    "dit": "La statue d'argent essayée par la police n'a rien pris. À la bourse, Ganesh a refusé. Le grand temple de Pune a affiché que son Ganesh ne buvait pas de lait.",
    "sources": [
-    "toi-1995",
-    "independent-1995",
-    "fiftytwo"
+    "S-2479",
+    "S-2480",
+    "S-2483"
    ]
   },
   {
@@ -147,7 +147,7 @@
    "camp": "critique",
    "dit": "Un cordonnier montre que son enclume « boit » de l'eau. À Panvel, on ajoute du curcuma au lait : le jaune coule sur le ventre de la statue. Récit écrit vingt-cinq ans après.",
    "sources": [
-    "fiftytwo"
+    "S-2483"
    ]
   },
   {
@@ -159,8 +159,8 @@
    "camp": "critique",
    "dit": "Ils répètent l'essai au lait coloré, parfois avec une mauvaise année. Le nom de scientifique donné par Wikipédia, Ross McDowall, n'a été retrouvé dans aucune source de 1995 ouverte ici.",
    "sources": [
-    "mcgill",
-    "wp-lait"
+    "S-2484",
+    "S-2485"
    ]
   }
  ],
@@ -173,9 +173,9 @@
    "appui": "Testée le jour même avec du lait coloré, une carafe, une enclume. Elle prévoit que cela marche pour toute forme pointue, quelle que soit la religion. Des seaux ont été trouvés pleins.",
    "limite": "Le même journal écrit que des statues de pierre « ne buvaient pas » dans les essais. Des témoins disent n'avoir vu aucun écoulement. Ce sont des points à vérifier, pas des réfutations.",
    "sources": [
-    "toi-1995",
-    "fiftytwo",
-    "hinduism-today"
+    "S-2479",
+    "S-2483",
+    "S-2482"
    ]
   },
   {
@@ -183,8 +183,8 @@
    "appui": "Vrai pour l'argile et la terre, selon les scientifiques cités.",
    "limite": "Ne marche pas pour le marbre, le métal ou le verre, ni pour de grandes quantités.",
    "sources": [
-    "toi-1995",
-    "fiftytwo"
+    "S-2479",
+    "S-2483"
    ]
   },
   {
@@ -192,8 +192,8 @@
    "appui": "Un psychiatre parle de crédulité, et des scientifiques proposés par le gouvernement ont parlé d'hypnose de masse.",
    "limite": "Explication faible : le lait quittait vraiment la cuillère, devant des journalistes et des sceptiques. La foule explique la vitesse de la rumeur et la lecture religieuse, pas le fait visible.",
    "sources": [
-    "independent-1995",
-    "lat-1995"
+    "S-2480",
+    "S-2481"
    ]
   },
   {
@@ -201,8 +201,8 @@
    "appui": "Une annonce la veille, des appels de nuit, des élections proches, un gourou qui revendique.",
    "limite": "Aucune enquête officielle. Même vraie, elle expliquerait qui a dit d'essayer, pas pourquoi la cuillère se vidait.",
    "sources": [
-    "independent-1995",
-    "fiftytwo"
+    "S-2480",
+    "S-2483"
    ]
   },
   {
@@ -210,67 +210,9 @@
    "appui": "Foules immenses, statues de matières et de pays différents, témoins sans intérêt.",
    "limite": "L'effet se produit aussi avec une carafe. Ce cas montre qu'une foule sincère, avec des ingénieurs et des professeurs, peut lire un fait ordinaire comme un miracle. La même prudence vaut pour les foules chrétiennes ou musulmanes.",
    "sources": [
-    "hinduism-today",
-    "toi-1995"
+    "S-2482",
+    "S-2479"
    ]
-  }
- ],
- "sources": [
-  {
-   "cle": "toi-1995",
-   "reference": "The Times of India, 22 septembre 1995, plusieurs articles recopiés le 23 septembre 1995, « Mumbai pages », Tata Institute of Fundamental Research",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://theory.tifr.res.in/bombay/leisure/trivia/ganapati-milk.html",
-   "controle": "2026-12-28, CLAUDE, page lue en entier : témoins, police, essai au bureau, lait coloré, trois temples, seaux, professeur Nair (T-10, F-12)"
-  },
-  {
-   "cle": "independent-1995",
-   "reference": "T. McGirk, « Hindu world divided by a 24-hour wonder », The Independent, 23 septembre 1995",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://www.independent.co.uk/news/uk/hindu-world-divided-by-a-24-hour-wonder-1602382.html",
-   "controle": "2026-12-28, CLAUDE, article lu en entier : Haridwar, appels anonymes, bourses, avis de D. Mohan, hypnose de masse (T-10, F-12)"
-  },
-  {
-   "cle": "lat-1995",
-   "reference": "« Hindu Faithful Say Statue Sips Milk », Los Angeles Times, 22 septembre 1995",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://www.latimes.com/archives/la-xpm-1995-09-22-me-48905-story.html",
-   "controle": "2026-12-28, CLAUDE, article lu en entier : temple de Chatsworth, appel venu d'Inde, lait qui disparaît lentement (T-10, F-12)"
-  },
-  {
-   "cle": "hinduism-today",
-   "reference": "« The Milk Miracle », Hinduism Today, 1er décembre 1995",
-   "domaine": "tradition hindoue",
-   "statut": "verifie",
-   "url": "https://hinduismtoday.com/magazine/december-1995/1995-12-the-milk-miracle/",
-   "controle": "2026-12-28, CLAUDE, article lu en entier : témoignages du Kenya, objection du colonel P. C. Bhardwaj ; revue favorable au miracle (T-10, F-12)"
-  },
-  {
-   "cle": "fiftytwo",
-   "reference": "S. Tatke, « Milk », Fifty Two, 6 novembre 2020",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://fiftytwo.in/story/milk/",
-   "controle": "2026-12-28, CLAUDE, article lu en grande partie : prêtre réveillé dans la nuit, enclume du cordonnier, curcuma, absence d'enquête officielle (T-10, F-12)"
-  },
-  {
-   "cle": "mcgill",
-   "reference": "« They drink milk, cry, sweat blood, and make gnocchi. Or do they? », Office for Science and Society, université McGill",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://mcgill.ca/oss/node/9867",
-   "controle": "2026-12-28, CLAUDE, article lu : explication par la capillarité et le colorant ; la page donne par erreur l'année 1985 (T-10, F-12)"
-  },
-  {
-   "cle": "wp-lait",
-   "reference": "Wikipédia en anglais, « Ganesha drinking milk miracle »",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Ganesha_drinking_milk_miracle",
-   "controle": "2026-12-28, CLAUDE, article lu : équipe attribuée à Ross McDowall, sans source de 1995 retrouvée pour ce nom (T-10, F-12)"
   }
  ]
 }

@@ -22,9 +22,9 @@
    "camp": "favorable",
    "dit": "Plus de 7 000 guérisons déclarées depuis 1858, 72 reconnues : 56 en France, 9 en Italie, 3 en Belgique et 4 ailleurs. Plus de 80 % sont des femmes. Le bureau dit constater une guérison sans explication connue, pas un miracle.",
    "sources": [
-    "specialiste",
-    "lourdes-musee",
-    "lourdes-bureau"
+    "S-2417",
+    "S-2418",
+    "S-2419"
    ]
   },
   {
@@ -36,7 +36,7 @@
    "camp": "favorable",
    "dit": "La décision est religieuse. Les sept premières datent d'avant le bureau : un seul professeur, Henri Vergez, avait examiné les malades. Trente-trois autres ont été reconnues entre 1907 et 1913.",
    "sources": [
-    "lourdes-bureau",
+    "S-2419",
     "S-137"
    ]
   },
@@ -61,7 +61,7 @@
    "camp": "neutre",
    "dit": "Il voit le ventre gonflé d'une malade jugée mourante se vider en une demi-heure. Le comité international a refusé ce cas en 1964, car on n'avait pas écarté un ventre gonflé d'origine nerveuse. C'est pourtant le récit le plus cité.",
    "sources": [
-    "jaki-carrel",
+    "S-2422",
     "S-137"
    ]
   },
@@ -74,7 +74,7 @@
    "camp": "favorable",
    "dit": "Vingt-sept médecins votent à bulletin secret, un seul contre. Le comité dit qu'elle était malade et qu'elle est guérie sans explication connue de lui. L'article lu ne donne pas la raison du vote contre.",
    "sources": [
-    "specialiste"
+    "S-2417"
    ]
   },
   {
@@ -86,7 +86,7 @@
    "camp": "favorable",
    "dit": "Une maladie grave des nerfs, la sclérose latérale primaire, disparaît en quelques semaines. Un service extérieur a confirmé le diagnostic. Le comité a voté « à la majorité », donc pas à l'unanimité.",
    "sources": [
-    "infovaticana-raco",
+    "S-2420",
     "S-138"
    ]
   },
@@ -111,7 +111,7 @@
    "camp": "critique",
    "dit": "Selon le compte rendu du Spectator, il trouve les preuves trop maigres. La plupart des cas seraient des guérisons normales accélérées, et aucun changement soudain n'est confirmé par des radios. Il n'a pas examiné les malades.",
    "sources": [
-    "spectator-west"
+    "S-2421"
    ]
   },
   {
@@ -124,7 +124,7 @@
    "dit": "Elle répète le chiffre et la formule du comité. Dix articles sur le même cas ne font pas dix preuves.",
    "sources": [
     "S-138",
-    "infovaticana-raco"
+    "S-2420"
    ]
   }
  ],
@@ -162,58 +162,8 @@
    "limite": "Le comité s'arrête à « inexpliqué ». Le nombre de cas baisse quand les moyens de diagnostic progressent, et aucun cas du type « membre qui repousse » n'est connu. L'enquête est organisée par l'institution intéressée au résultat.",
    "sources": [
     "S-137",
-    "specialiste"
+    "S-2417"
    ]
-  }
- ],
- "sources": [
-  {
-   "cle": "specialiste",
-   "reference": "« À Lourdes, quand les médecins enquêtent sur les guérisons inexpliquées », Le Spécialiste (Belgique), 15 août 2026",
-   "domaine": "médecine",
-   "statut": "verifie",
-   "url": "https://www.lespecialiste.be/fr/actualites/a-lourdes-quand-les-medecins-enquetent-sur-les-laquo-miracles-raquo-trois-belges-parmi-les-72-cas-reconnus.html",
-   "controle": "2026-12-28, CLAUDE, article lu en entier (presse médicale) : plus de 7 000 déclarations, 72 cas par pays, vote de 27 médecins dont un contre, critères cités par A. de Franciscis (T-10, F-07)"
-  },
-  {
-   "cle": "lourdes-musee",
-   "reference": "Sanctuaire de Lourdes, « Visiter le musée des Miraculés »",
-   "domaine": "médecine",
-   "statut": "verifie",
-   "url": "https://www.lourdes-france.com/fr/les-miracles/",
-   "controle": "2026-12-28, CLAUDE, page lue : 72 guérisons reconnues depuis 1858, la dernière en 2025, plus de 7 000 dossiers enregistrés (T-10, F-07)"
-  },
-  {
-   "cle": "lourdes-bureau",
-   "reference": "Sanctuaire de Lourdes, « The Medical Bureau of the Sanctuary »",
-   "domaine": "médecine",
-   "statut": "verifie",
-   "url": "https://www.lourdes-france.com/en/?p=780994",
-   "controle": "2026-12-28, CLAUDE, page lue : sept guérisons du 18 janvier 1862, création du bureau en 1883, comité de 1947 devenu international en 1954 (T-10, F-07)"
-  },
-  {
-   "cle": "infovaticana-raco",
-   "reference": "« Lourdes reconnaît son 72e miracle », InfoVaticana, 5 décembre 2026",
-   "domaine": "médecine",
-   "statut": "verifie",
-   "url": "https://infovaticana.com/fr/2026/12/05/lourdes-reconnait-son-72e-miracle-litalienne-antonia-raco-a-gueri-dune-sclerose-laterale-primaire/",
-   "controle": "2026-12-28, CLAUDE, article lu en entier (presse catholique, d'après le sanctuaire) : diagnostic de 2006, avis de Milan en 2013, vote à la majorité en novembre 2024 (T-10, F-07)"
-  },
-  {
-   "cle": "spectator-west",
-   "reference": "B. Inglis, « Faith Healing », The Spectator, 7 juin 1957, p. 10, compte rendu de D. J. West, Eleven Lourdes Miracles, Duckworth, 1957",
-   "domaine": "médecine",
-   "statut": "verifie",
-   "url": "https://archive.spectator.co.uk/article/7th-june-1957/10/faith-healing",
-   "controle": "2026-12-28, CLAUDE, compte rendu lu : conclusion de West citée, preuves jugées trop maigres ; le livre lui-même n'a pas été ouvert (T-10, F-07)"
-  },
-  {
-   "cle": "jaki-carrel",
-   "reference": "S. L. Jaki, « Two Lourdes Miracles and a Nobel Laureate: What Really Happened? », Catholic Culture",
-   "domaine": "médecine",
-   "statut": "verifie",
-   "url": "https://www.catholicculture.org/culture/library/view.cfm?id=2866",
-   "controle": "2026-12-28, CLAUDE, article lu en partie (auteur catholique favorable) : dossier 54, dépositions de trois médecins, refus du comité international en 1964 (T-10, F-07)"
   }
  ]
 }

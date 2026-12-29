@@ -62,7 +62,7 @@
     "note": "C’est O-049 réduit à un seul homme. Même réponse : être génial en physique ne rend pas expert sur Dieu. Le prix d’une lettre mesure la célébrité de son auteur, pas la vérité de ce qu’elle dit."
    },
    "sources": [
-    "einstein-christies"
+    "S-2081"
    ]
   },
   {
@@ -83,7 +83,7 @@
     "note": "C’est l’idée visée par O-020, avec la même image. L’argument d’O-020 lui répond : une douleur vive est une expérience bien présente, et laisser manquer le bien peut aussi être une faute. L’orateur a le mérite de signaler la fausse anecdote."
    },
    "sources": [
-    "snopes-einstein"
+    "S-2098"
    ]
   },
   {
@@ -255,7 +255,7 @@
     "note": "C’est l’argument de Freud dans O-040 : Dieu comme père protecteur. Même réponse : désirer un père ne prouve pas qu’il n’y en a pas. Einstein emploie une comparaison proche en 1934, où la religion de l’homme naïf prolonge le sentiment de l’enfant pour son père."
    },
    "sources": [
-    "einstein-ideas"
+    "S-2096"
    ]
   },
   {
@@ -297,7 +297,7 @@
     "note": "C’est la conclusion d’O-091 (sans libre arbitre, plus de péché ni de jugement), tirée ici du déterminisme en général et non d’une expérience sur le cerveau. La réplique d’O-091 dit que cette question est plus ancienne et pas tranchée. La vraie phrase d’Einstein, en 1941, va plus loin et manque dans la vidéo : si Dieu est tout-puissant, chaque acte humain est aussi son œuvre, et en punissant il se jugerait un peu lui-même."
    },
    "sources": [
-    "einstein-ideas"
+    "S-2096"
    ]
   },
   {
@@ -320,7 +320,7 @@
     "note": "Même conclusion qu’O-079, sans premier instant pas de créateur, avec le temps-bloc qu’O-063 utilise déjà. La réponse d’O-079 s’applique : créer peut vouloir dire faire exister l’ensemble. Il y a aussi une erreur de raisonnement : si tous les instants existent au même titre, l’univers peut quand même avoir un bord dans le passé, comme une route a un début."
    },
    "sources": [
-    "einstein-wikipedia"
+    "S-2082"
    ]
   },
   {
@@ -342,7 +342,7 @@
     "note": "Même argument que N-07 : la morale vient de la vie en commun, sans être absolue. Il est nouveau face aux 225 entrées, car O-162 s’appuie sur des vérités morales premières et ne défend pas une morale faite par les humains. Il ne compte pas une fois de plus. Même faiblesse que N-07 : dire d’où vient une règle ne dit pas pourquoi la suivre quand elle me coûte, ni pourquoi un groupe entier peut avoir tort. Einstein n’est pas un appui sûr ici (voir les faits)."
    },
    "sources": [
-    "einstein-ideas"
+    "S-2096"
    ]
   }
  ],
@@ -354,8 +354,8 @@
    "constat": "exact",
    "explication": "Lettre à Eric Gutkind du 3 janvier 1954, vendue 2 892 500 dollars chez Christie’s. Les phrases citées s’y trouvent, y compris sur la religion juive. Les traductions varient : « superstition primitive » chez Christie’s, « superstitions les plus enfantines » dans la presse de 2008.",
    "sources": [
-    "einstein-christies",
-    "jta-2008"
+    "S-2081",
+    "S-2094"
    ]
   },
   {
@@ -365,7 +365,7 @@
    "constat": "faux",
    "explication": "La traduction complète publiée par Christie’s a été lue. Einstein y parle du mot Dieu, de la Bible, du peuple juif, de Spinoza et de la causalité. Il n’y dit rien du mal ni de la souffrance. La « réponse d’Einstein » est une construction de la vidéo.",
    "sources": [
-    "einstein-christies"
+    "S-2081"
    ]
   },
   {
@@ -375,9 +375,9 @@
    "constat": "faux",
    "explication": "La lettre avait déjà été vendue à Londres en mai 2008, pour 170 000 livres, et la presse l’avait citée. Einstein a surtout publié ses idées lui-même : dans le New York Times Magazine en 1930, dans un colloque en 1941, dans une revue chrétienne en 1948. Aucune preuve d’une dissimulation n’est donnée.",
    "sources": [
-    "physicsworld-2008",
-    "einstein-christies",
-    "einstein-ideas"
+    "S-2095",
+    "S-2081",
+    "S-2096"
    ]
   },
   {
@@ -387,7 +387,7 @@
    "constat": "faux",
    "explication": "L’article « Religion and Science » a paru dans le New York Times Magazine le 9 novembre 1930. Il a été repris dans le recueil Ideas and Opinions en 1954, d’où sans doute la confusion. Le contenu résumé est juste : ni dogme, ni Dieu à l’image de l’homme.",
    "sources": [
-    "einstein-ideas"
+    "S-2096"
    ]
   },
   {
@@ -397,7 +397,7 @@
    "constat": "exact",
    "explication": "Snopes classe ce récit comme faux : rien de semblable dans les biographies d’Einstein, et le propos ne lui ressemble pas.",
    "sources": [
-    "snopes-einstein"
+    "S-2098"
    ]
   },
   {
@@ -407,8 +407,8 @@
    "constat": "faux",
    "explication": "Cette phrase n’est pas dans la lettre. Elle vient d’un livre de William Hermanns paru en 1983, qui rapporte des conversations de mémoire, bien après la mort d’Einstein. Elle peut refléter ses idées, mais on ne peut pas la citer comme un texte de lui.",
    "sources": [
-    "einstein-christies",
-    "hermanns-citation"
+    "S-2081",
+    "S-2097"
    ]
   },
   {
@@ -418,7 +418,7 @@
    "constat": "imprecis",
    "explication": "La phrase est de lui, mais ce n’est pas une réponse à une question. Il l’écrit à la famille de son ami Michele Besso, qui vient de mourir, et la présente comme une conviction de physicien. Il n’en tire rien sur le mal ni sur l’origine du monde.",
    "sources": [
-    "einstein-wikipedia"
+    "S-2082"
    ]
   },
   {
@@ -428,8 +428,8 @@
    "constat": "imprecis",
    "explication": "La lettre du 11 avril 1950 est adressée à Martha Munk. Einstein y écrit que l’esprit scientifique ne réfute pas l’attitude religieuse mais, dans un certain sens, la remplace : la vidéo laisse de côté cette réserve. Le prix de 125 000 dollars était celui demandé par la maison Raab ; la vente elle-même n’a pas été confirmée.",
    "sources": [
-    "livescience-munk",
-    "ynet-munk"
+    "S-2099",
+    "S-2100"
    ]
   },
   {
@@ -439,7 +439,7 @@
    "constat": "imprecis",
    "explication": "Il pensait bien que la morale est une affaire purement humaine. Mais en 1948 il écrit ne pas croire juste le point de vue dit « relativiste », même pour les choix moraux délicats, et trouve les religions proches sur l’essentiel. La vidéo lui prête la moitié qu’il refusait.",
    "sources": [
-    "einstein-ideas"
+    "S-2096"
    ]
   }
  ],
@@ -481,79 +481,5 @@
    "effet": "fait contrôlé ; un spectateur ne peut pas retrouver la lettre avec le nom entendu"
   }
  ],
- "limites": "Sous-titres automatiques. Narrateur non nommé ; il dit lire les vraies lettres et vérifier les sources, mais plusieurs attributions sont fausses. Des mots calqués de l’anglais et des hésitations étranges font penser à un texte traduit et peut-être à une voix de synthèse ; rien ne le signale dans la description, ce point reste un soupçon. Classement « critique » parce que la vidéo rejette un Dieu personnel et bon ; elle garde pourtant le mot « Dieu » pour la nature, et un second lecteur pourrait hésiter avec « neutre ». Les phrases sûres d’Einstein se mêlent aux idées de l’orateur : la colonne « source » le dit quand c’est contrôlé. La vraie remarque d’Einstein la plus proche du sujet, en 1941, manque dans la vidéo : si Dieu peut tout, les actes humains sont son œuvre, et comment accorder alors ses punitions avec sa justice ? L’étonnement devant l’ordre du monde (24:04) est un sentiment rapporté, sans conclusion : il n’a pas été compté. La naïveté prêtée aux croyants (11:38) vise, dans les lettres connues, l’idée d’un Dieu personnel, pas les personnes.",
- "sources": [
-  {
-   "cle": "einstein-christies",
-   "reference": "A. Einstein, lettre à Eric Gutkind, 3 janvier 1954, trad. anglaise complète et notice, Christie’s",
-   "domaine": "histoire des sciences",
-   "statut": "verifie",
-   "url": "https://www.christies.com/en/lot/lot-6167096",
-   "controle": "2026-12-28, CLAUDE, traduction complète lue : rien sur le mal ni sur un Dieu qui récompense ; prix de 2 892 500 dollars, vente antérieure à Londres le 15 mai 2008 (T-10, V-21)"
-  },
-  {
-   "cle": "jta-2008",
-   "reference": "« Einstein: Religion childish, Jews not chosen », Jewish Telegraphic Agency, 13 mai 2008",
-   "domaine": "presse",
-   "statut": "verifie",
-   "url": "https://www.jta.org/2008/05/13/default/einstein-religion-childish-jews-not-chosen",
-   "controle": "2026-12-28, CLAUDE, article lu : phrases de la lettre déjà citées en 2008, traduction différente (T-10, V-21)"
-  },
-  {
-   "cle": "physicsworld-2008",
-   "reference": "« Einstein letter fetches record amount at auction », Physics World, 16 mai 2008",
-   "domaine": "presse scientifique",
-   "statut": "verifie",
-   "url": "https://physicsworld.com/a/einstein-letter-fetches-record-amount-at-auction/",
-   "controle": "2026-12-28, CLAUDE, article lu : vente à Londres pour 170 000 livres, lettre gardée cinquante ans en collection privée (T-10, V-21)"
-  },
-  {
-   "cle": "einstein-ideas",
-   "reference": "A. Einstein, Ideas and Opinions, 1954, textes sur la religion (1930, 1934, 1941, 1948), PDF de l’université de Pittsburgh",
-   "domaine": "histoire des sciences",
-   "statut": "verifie",
-   "url": "https://sites.pitt.edu/~jdnorton/teaching/Einstein_graduate/pdfs/Einstein_About_Religion.pdf",
-   "controle": "2026-12-28, CLAUDE, passages lus : date de 1930, sentiment religieux cosmique, déterminisme, toute-puissance et responsabilité (1941), refus du point de vue relativiste (1948) (T-10, V-21)"
-  },
-  {
-   "cle": "hermanns-citation",
-   "reference": "« No Personal God », site Einstein and Religion, A. Lesikar, St. Cloud State University",
-   "domaine": "histoire des sciences",
-   "statut": "verifie",
-   "url": "https://einsteinandreligion.com/personal.html",
-   "controle": "2026-12-28, CLAUDE, page lue : phrase sur les lois donnée d’après W. Hermanns, Einstein and the Poet, 1983, p. 132 ; livre non ouvert (T-10, V-21)"
-  },
-  {
-   "cle": "snopes-einstein",
-   "reference": "B. Mikkelson, « Did Albert Einstein Humiliate an Atheist Professor? », Snopes, 2004",
-   "domaine": "vérification de faits",
-   "statut": "verifie",
-   "url": "https://www.snopes.com/fact-check/false-einstein-humiliates-professor/",
-   "controle": "2026-12-28, CLAUDE, article lu : récit classé faux (T-10, V-21)"
-  },
-  {
-   "cle": "einstein-wikipedia",
-   "reference": "« Religious and philosophical views of Albert Einstein », Wikipédia en anglais",
-   "domaine": "histoire des sciences",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Religious_and_philosophical_views_of_Albert_Einstein",
-   "controle": "2026-12-28, CLAUDE, passage lu : lettre de condoléances à la famille Besso ; source secondaire (T-10, V-21)"
-  },
-  {
-   "cle": "livescience-munk",
-   "reference": "« Science supersedes creationism, Einstein tells religious students in newly revealed letter », Live Science",
-   "domaine": "presse scientifique",
-   "statut": "verifie",
-   "url": "https://www.livescience.com/human-behavior/religion/science-supersedes-creationism-einstein-tells-religious-students-in-newly-revealed-letter",
-   "controle": "2026-12-28, CLAUDE, article lu : lettre à Martha Munk du 11 avril 1950, phrase complète avec sa réserve, 125 000 dollars (T-10, V-21)"
-  },
-  {
-   "cle": "ynet-munk",
-   "reference": "D. Edelson, « Rare Einstein letter on religion up for auction », Ynetnews",
-   "domaine": "presse",
-   "statut": "verifie",
-   "url": "https://www.ynetnews.com/jewish-world/article/s1qx411h5h",
-   "controle": "2026-12-28, CLAUDE, article lu : mise en vente avec un prix de départ de 125 000 dollars (T-10, V-21)"
-  }
- ]
+ "limites": "Sous-titres automatiques. Narrateur non nommé ; il dit lire les vraies lettres et vérifier les sources, mais plusieurs attributions sont fausses. Des mots calqués de l’anglais et des hésitations étranges font penser à un texte traduit et peut-être à une voix de synthèse ; rien ne le signale dans la description, ce point reste un soupçon. Classement « critique » parce que la vidéo rejette un Dieu personnel et bon ; elle garde pourtant le mot « Dieu » pour la nature, et un second lecteur pourrait hésiter avec « neutre ». Les phrases sûres d’Einstein se mêlent aux idées de l’orateur : la colonne « source » le dit quand c’est contrôlé. La vraie remarque d’Einstein la plus proche du sujet, en 1941, manque dans la vidéo : si Dieu peut tout, les actes humains sont son œuvre, et comment accorder alors ses punitions avec sa justice ? L’étonnement devant l’ordre du monde (24:04) est un sentiment rapporté, sans conclusion : il n’a pas été compté. La naïveté prêtée aux croyants (11:38) vise, dans les lettres connues, l’idée d’un Dieu personnel, pas les personnes."
 }

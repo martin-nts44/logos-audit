@@ -64,7 +64,7 @@
     "note": "P-019 dit la même chose dans un cadre chrétien : si Dieu existe, il nous a sans doute donné de quoi le connaître ; P-020 ajoute l’accord des peuples. Même réponse : toute religion peut se dire la religion naturelle. O-036 et O-038 lisent les faits dans l’autre sens : c’est la religion précise qui vient de l’éducation, et le penchant à voir des êtres partout vient de l’évolution. Un penchant inné n’est d’ailleurs pas forcément vrai."
    },
    "sources": [
-    "coran-30-30"
+    "S-2056"
    ]
   },
   {
@@ -85,7 +85,7 @@
     "note": "Même réponse qu’O-158, avec un texte musulman au lieu du Catéchisme : la foi n’est pas un mouvement aveugle. À noter : dans le verset, Abraham reçoit un signe visible. Celui qui doute aujourd’hui n’en reçoit pas, ce que demande O-029."
    },
    "sources": [
-    "coran-2-260"
+    "S-2057"
    ]
   },
   {
@@ -234,7 +234,7 @@
     "note": "La forme par élimination est neuve en apparence, mais chaque branche est déjà jugée : la matière aveugle par P-029 et O-084 (un tri accumule de l’ordre sans cuisinier), la nature par P-007, l’auto-création par O-078. Éliminer ne prouve que si la liste est complète : elle oublie l’évolution, un univers sans début et un fait sans explication. Passer d’« un créateur » à « unique » n’est pas justifié."
    },
    "sources": [
-    "nursi-eclairs"
+    "S-2058"
    ]
   },
   {
@@ -285,7 +285,7 @@
    "constat": "exact",
    "explication": "C’est le sens de la sourate 30, verset 30, dans la traduction de Hamidullah. Le verset identifie cette nature à la vraie religion ; la phrase « personne ne naît athée » est une conclusion de la vidéo, pas du verset.",
    "sources": [
-    "coran-30-30"
+    "S-2056"
    ]
   },
   {
@@ -295,7 +295,7 @@
    "constat": "imprecis",
    "explication": "La raison donnée est fidèle à la sourate 2, verset 260. Mais Abraham ne demande pas un signe que Dieu existe : il demande à voir comment les morts sont ramenés à la vie. Il s’adresse déjà à Dieu.",
    "sources": [
-    "coran-2-260"
+    "S-2057"
    ]
   },
   {
@@ -316,7 +316,7 @@
    "constat": "imprecis",
    "explication": "Le nombre est bien celui de Penrose, et il a en effet trop de chiffres pour les protons de l’univers. Mais il mesure la part des états possibles qui ressemblent au nôtre. Il ne devient une probabilité que si l’état de départ a été tiré au sort. Le physicien Robert Wald, qui juge lui aussi cet état très spécial, cherche plutôt une loi qui le fixerait.",
    "sources": [
-    "penrose-extrait",
+    "S-2059",
     "S-362"
    ]
   },
@@ -338,7 +338,7 @@
    "constat": "imprecis",
    "explication": "Le raisonnement est bien de lui : dans le Vingt-troisième Éclair, sur la nature, il pose quatre voies (les causes, la chose elle-même, la nature, la puissance divine), rejette les trois premières et garde la dernière. Mais ses images y sont une pharmacie et une machine à imprimer. Aucun robinet n’a été trouvé dans ce passage ; l’image vient d’ailleurs ou de la vidéo.",
    "sources": [
-    "nursi-eclairs"
+    "S-2058"
    ]
   }
  ],
@@ -362,39 +362,5 @@
    "effet": "sans effet"
   }
  ],
- "limites": "La transcription étudiée est la piste automatique. La chaîne a aussi mis en ligne une piste « français (Belgique) », lue en entier pour contrôle : elle corrige les trois passages douteux et ajoute deux mots arabes, sans changer un argument. Narrateur non nommé ; la description ne signale pas de voix de synthèse. Vidéo très dense : chaque raison tient en une ou deux phrases et aucune objection n’est présentée, sauf « qui a créé le Créateur ? ». Le mot tartib attribué à al-Razi n’a pas été contrôlé. La description donne une forme abîmée du premier nombre (« 10120 »). Une seule tradition est représentée, mais presque tous les arguments sont partagés avec des vidéos chrétiennes : ils ne comptent pas comme des origines séparées.",
- "sources": [
-  {
-   "cle": "coran-30-30",
-   "reference": "Coran 30.30, traduction de M. Hamidullah, API alquran.cloud",
-   "domaine": "texte religieux",
-   "statut": "verifie",
-   "url": "https://api.alquran.cloud/v1/ayah/30:30/fr.hamidullah",
-   "controle": "2026-12-28, CLAUDE, verset lu : nature donnée à l’origine aux hommes, identifiée à la religion droite (T-10, V-17)"
-  },
-  {
-   "cle": "coran-2-260",
-   "reference": "Coran 2.260, traduction de M. Hamidullah, API alquran.cloud",
-   "domaine": "texte religieux",
-   "statut": "verifie",
-   "url": "https://api.alquran.cloud/v1/ayah/2:260/fr.hamidullah",
-   "controle": "2026-12-28, CLAUDE, verset lu : Abraham demande à voir la résurrection des morts, pour rassurer son cœur (T-10, V-17)"
-  },
-  {
-   "cle": "nursi-eclairs",
-   "reference": "S. Nursi, The Flashes (Les Éclairs), Vingt-troisième Éclair « On Nature », trad. anglaise, PDF archive.org",
-   "domaine": "théologie",
-   "statut": "verifie",
-   "url": "https://ia600501.us.archive.org/34/items/RisalaNur/TheFlashes.pdf",
-   "controle": "2026-12-28, CLAUDE, introduction et début des trois voies lus : quatre voies seulement, image de la pharmacie ; recherche des mots robinet et fontaine sans résultat dans ce passage (T-10, V-17)"
-  },
-  {
-   "cle": "penrose-extrait",
-   "reference": "R. Penrose, The Emperor’s New Mind, extrait cité dans un fil de Physics Forums",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://www.physicsforums.com/threads/phase-space-volume-v-roger-penrose.482381/",
-   "controle": "2026-12-28, CLAUDE, extrait lu : précision d’une part sur 10^(10^123) dans le volume des états possibles ; livre non ouvert (T-10, V-17)"
-  }
- ]
+ "limites": "La transcription étudiée est la piste automatique. La chaîne a aussi mis en ligne une piste « français (Belgique) », lue en entier pour contrôle : elle corrige les trois passages douteux et ajoute deux mots arabes, sans changer un argument. Narrateur non nommé ; la description ne signale pas de voix de synthèse. Vidéo très dense : chaque raison tient en une ou deux phrases et aucune objection n’est présentée, sauf « qui a créé le Créateur ? ». Le mot tartib attribué à al-Razi n’a pas été contrôlé. La description donne une forme abîmée du premier nombre (« 10120 »). Une seule tradition est représentée, mais presque tous les arguments sont partagés avec des vidéos chrétiennes : ils ne comptent pas comme des origines séparées."
 }

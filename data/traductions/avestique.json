@@ -29,8 +29,8 @@
      "lecture": "xᵛafnā asruuātəm, jasaitəm, acištā, et hī au lieu de hə̄",
      "effet": "Confirme le mot « sommeil » et le verbe « ont été entendus ». Même copiste que J2 : ce n’est pas un témoin séparé.",
      "sources": [
-      "soas-yasna-k5",
-      "soas-yasna-apparat"
+      "S-2196",
+      "S-2197"
      ]
     },
     {
@@ -38,7 +38,7 @@
      "lecture": "traduit xᵛafnā par « eux-mêmes » : les deux esprits « ont fait entendre eux-mêmes » leurs lois",
      "effet": "La tradition zoroastrienne n’y lisait ni sommeil ni rêve. Le mot faisait déjà difficulté.",
      "sources": [
-      "darmesteter-yasna"
+      "S-2211"
      ]
     }
    ],
@@ -433,18 +433,18 @@
    ],
    "effet": "Une lecture répandue (voir le résumé d’Ahmadi) y voit une réponse au mal : deux esprits opposés dès l’origine, donc un Dieu bon qui n’est pas l’auteur du mal. Le mot d’origine oblige à la prudence. Le texte dit « jumeaux » et « entendus », pas « deux dieux », et la ligne décisive peut parler de deux façons d’agir. Si le dualisme est vrai, il échappe à O-001, mais au prix d’un Dieu qui n’est plus seul maître. Si c’est un choix moral, le passage ressemble à la défense par la liberté. Il ne peut servir de preuve sûre ni dans un sens ni dans l’autre.",
    "sources": [
-    "soas-yasna-j2",
-    "soas-yasna-k5",
-    "soas-yasna-apparat",
-    "muya-manuscrits",
-    "geldner-1896",
-    "avesta-org",
-    "texas-old-iranian",
-    "bartholomae-1904",
-    "kellens-2013-y30",
-    "kellens-2012-y30",
-    "ahmadi-2013",
-    "darmesteter-yasna",
+    "S-2195",
+    "S-2196",
+    "S-2197",
+    "S-2198",
+    "S-2199",
+    "S-2201",
+    "S-2204",
+    "S-2205",
+    "S-2206",
+    "S-2207",
+    "S-2209",
+    "S-2211",
     "S-457"
    ]
   },
@@ -831,16 +831,16 @@
    ],
    "effet": "Ce texte part du même étonnement que P-007 et P-010 : le chemin régulier des astres, la terre qui ne tombe pas, le retour du jour. Mais il pose des questions, il ne démontre pas. En demandant « qui ? » et non « quoi ? », il suppose déjà quelqu’un. Point à garder : le même « bon ouvrier » établit la lumière et les ténèbres, ce qui s’accorde mal avec un dualisme simple tiré de L-061, et se compare à Isaïe 45, 7 (L-014). Rien n’y annonce la science moderne.",
    "sources": [
-    "geldner-1896",
-    "titus-avesta",
-    "avesta-org",
-    "columbia-s1",
-    "digital-scriptorium-26198",
-    "muya-manuscrits",
-    "bartholomae-1904",
-    "kellens-2013-y44",
-    "irani-gathas",
-    "darmesteter-yasna",
+    "S-2199",
+    "S-2200",
+    "S-2201",
+    "S-2202",
+    "S-2203",
+    "S-2198",
+    "S-2205",
+    "S-2208",
+    "S-2210",
+    "S-2211",
     "S-457"
    ]
   },
@@ -871,8 +871,8 @@
      "lecture": "verbe au singulier, usəhištāt̰, au lieu du pluriel usəhištən",
      "effet": "Faute de copie probable. Le sujet « les morts » est au pluriel : le sens ne change pas.",
      "sources": [
-      "hintze-1994",
-      "geldner-1896"
+      "S-2213",
+      "S-2199"
      ]
     },
     {
@@ -880,7 +880,7 @@
      "lecture": "mare et marenasataeca, écrits de plusieurs façons",
      "effet": "La fin de la strophe 90 est abîmée. Kellens la juge « corrompu et incompréhensible », d’après Hintze. Aucun argument ne doit s’appuyer dessus.",
      "sources": [
-      "hintze-1994"
+      "S-2213"
      ]
     }
    ],
@@ -1208,11 +1208,11 @@
    ],
    "effet": "Le texte annonce bien un sauveur futur et des morts qui se relèvent. Mais, dans ce passage, ce sauveur ne meurt pas, ne ressuscite pas et ne porte pas les fautes des autres : il ne soutient pas l’idée que le récit de Jésus serait une copie (O-127). Pour savoir si l’Iran a influencé l’idée juive de résurrection, ce passage ne suffit pas : le plus ancien manuscrit est de 1591, la date de composition est une estimation, et une ressemblance ne dit pas qui a emprunté à qui.",
    "sources": [
-    "geldner-1896",
-    "titus-avesta",
-    "avesta-org",
-    "hintze-1994",
-    "darmesteter-yasht",
+    "S-2199",
+    "S-2200",
+    "S-2201",
+    "S-2213",
+    "S-2212",
     "S-457",
     "S-556"
    ]
@@ -1244,8 +1244,8 @@
      "lecture": "la prière complète, à Yasna 27, 14, selon l’apparat de Geldner ; ailleurs ces copies n’écrivent que « aṣ̌əm vohū vahištəm astī » et abrègent le reste (J2, folios 110 verso et 112 recto)",
      "effet": "Plus anciens témoins en écriture avestique. Même texte.",
      "sources": [
-      "geldner-1896",
-      "soas-yasna-j2"
+      "S-2199",
+      "S-2195"
      ]
     },
     {
@@ -1253,7 +1253,7 @@
      "lecture": "[wrt]m au lieu de [’rt]m au début, et les groupes coupés autrement",
      "effet": "Le début est perdu dans les deux cas : aucun effet sur le sens.",
      "sources": [
-      "cantera-2022"
+      "S-2217"
      ]
     }
    ],
@@ -1360,212 +1360,19 @@
    ],
    "effet": "Effet faible. La prière dit que l’ordre vrai est lui-même le bien, sans parler de récompense ni de punition : c’est un petit contre-exemple à « la religion ramène la morale à la carotte et au bâton » (O-163). Pour O-161, elle place le bien dans aṣ̌a et ne nomme aucun dieu qui le déciderait. Mais la seconde phrase est trop incertaine pour bâtir dessus. L’intérêt principal est ailleurs : cette copie montre que les mêmes mots ont voyagé jusqu’en Chine avec une autre prononciation, donc que la récitation gardait bien les mots et moins bien les sons.",
    "sources": [
-    "commons-or-8212-84",
-    "invisible-east-889",
-    "ashurov-2020",
-    "cantera-2022",
-    "titus-avesta",
-    "geldner-1896",
-    "soas-yasna-j2",
-    "darmesteter-yasna",
-    "wikipedia-ashem-vohu",
+    "S-2214",
+    "S-2215",
+    "S-2216",
+    "S-2217",
+    "S-2200",
+    "S-2199",
+    "S-2195",
+    "S-2211",
+    "S-2218",
     "S-459",
     "S-457"
    ]
   }
  ],
- "sources": [
-  {
-   "cle": "soas-yasna-j2",
-   "reference": "B. Peschl, « A Transcription of the Yasna in 500_J2 », Multimedia Yasna (MUYA), SOAS Londres, version 0.1, 2019, CC BY 4.0",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://transcriptions.soas.ac.uk/edition/Y28-Y30/AV_500_Y28-Y30.xml",
-   "controle": "2026-12-28, CLAUDE, fichier ouvert : Yasna 30, 3-5, folios 184 verso à 186 recto, avec les notes du transcripteur ; aussi AV_500_Y12-Y13.xml pour le début de l’Ashem Vohu, folios 110 verso et 112 recto"
-  },
-  {
-   "cle": "soas-yasna-k5",
-   "reference": "B. Peschl, « A Transcription of the Yasna in 510_K5 », Multimedia Yasna (MUYA), SOAS Londres, CC BY 4.0",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://transcriptions.soas.ac.uk/edition/Y28-Y30/AV_510_Y28-Y30.xml",
-   "controle": "2026-12-28, CLAUDE, fichier ouvert : Yasna 30, 3-5, folios 145 recto à 146 recto ; fichiers de Pt4, Mf4 et S1 lus aussi pour comparer"
-  },
-  {
-   "cle": "soas-yasna-apparat",
-   "reference": "B. Peschl, apparat critique du Yasna 28-30, Multimedia Yasna (MUYA), SOAS Londres",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://transcriptions.soas.ac.uk/edition/Y28-Y30/positive_apparatus_Y28-Y30.xml",
-   "controle": "2026-12-28, CLAUDE, fichier ouvert : texte de base et leçons de J2 et K5, mot par mot, pour Yasna 30, 3-5"
-  },
-  {
-   "cle": "muya-manuscrits",
-   "reference": "MUYA, « Edition and transcriptions of the Yasna », liste des manuscrits",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://muya.soas.ac.uk/tool/transcriptions-editions/",
-   "controle": "2026-12-28, CLAUDE, page lue : J2 (Bodleian Library) et K5 (Copenhague), 1323 ; chapitres transcrits : 0-13, 28-30, 56-72. Le chapitre 44 et la fin du 27 n’y sont pas"
-  },
-  {
-   "cle": "geldner-1896",
-   "reference": "K. F. Geldner, Avesta, the Sacred Books of the Parsis, Stuttgart, 1886-1896",
-   "domaine": "édition critique",
-   "statut": "verifie",
-   "url": "https://archive.org/details/dli.ministry.10011",
-   "controle": "2026-12-28, CLAUDE, images des pages ouvertes : Yasna p. 97-98 (27, 13-14), p. 148 (44, 3-5) ; Yasht p. 256-257 (19, 89-90), avec l’apparat ; introduction lue par passages : colophons de J2 (26 janvier 1323), K5 (17 novembre 1323) et F1 (21 janvier 1591)"
-  },
-  {
-   "cle": "titus-avesta",
-   "reference": "TITUS, Avestan Corpus, université de Francfort",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest045.htm ; https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest092.htm ; https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest028.htm",
-   "controle": "2026-12-28, CLAUDE, pages ouvertes : Yasna 44, 3-5 ; Yasht 19, 89-90 ; Yasna 27, 14. Reproduction soumise à autorisation : court passage seulement"
-  },
-  {
-   "cle": "avesta-org",
-   "reference": "Avesta, texte de Geldner saisi par J. H. Peterson, avesta.org",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://www.avesta.org/yasna/y28to34.htm ; https://www.avesta.org/yasna/y43to46.htm ; https://www.avesta.org/ka/yt19.htm",
-   "controle": "2026-12-28, CLAUDE, fichiers rouverts, identiques aux copies locales : Yasna 30, 3-5 ; 44, 3-5 ; Yasht 19, 89-90"
-  },
-  {
-   "cle": "columbia-s1",
-   "reference": "Université Columbia, manuscrit X892.5 Av3 N22, Yasna avec traduction sanskrite de Neryosangh (sigle S1), images sur archive.org",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://archive.org/details/ldpd_in00034334717_000",
-   "controle": "2026-12-28, CLAUDE, images n274, n275 et n276 ouvertes et agrandies (folios 140 verso à 141 verso) : tous les mots de Yasna 44, 3-5 y sont ; notice lue"
-  },
-  {
-   "cle": "digital-scriptorium-26198",
-   "reference": "Digital Scriptorium, notice DS26198 du manuscrit S1",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://search.digital-scriptorium.org/catalog/DS26198",
-   "controle": "2026-12-28, CLAUDE, notice lue : « between 1700 and 1896? »"
-  },
-  {
-   "cle": "texas-old-iranian",
-   "reference": "S. L. Harvey, W. P. Lehmann, J. Slocum, Old Iranian Online, leçon 4 (Yasna 30), université du Texas",
-   "domaine": "linguistique",
-   "statut": "verifie",
-   "url": "https://lrc.la.utexas.edu/eieol/aveol/40",
-   "controle": "2026-12-28, CLAUDE, leçon lue : analyse mot à mot de Yasna 30, 1-11 et traduction"
-  },
-  {
-   "cle": "bartholomae-1904",
-   "reference": "C. Bartholomae, Altiranisches Wörterbuch, 1904",
-   "domaine": "lexicographie",
-   "statut": "verifie",
-   "url": "https://archive.org/download/altiranischeswr00bartgoog/altiranischeswr00bartgoog_djvu.txt",
-   "controle": "2026-12-28, CLAUDE, lecture automatique ouverte, entrées sur Yasna 30, 3 et 44, 3-5 : « durch ein Traumgesicht als Zwillingspaar », advan, adə, nabah, dvąnman, vaxš, θwat, hvāpah, zaēman, arəm.piθwā, manaoθrī"
-  },
-  {
-   "cle": "kellens-2013-y30",
-   "reference": "J. Kellens, cours au Collège de France, 11 janvier 2013, résumé en ligne",
-   "domaine": "philologie",
-   "statut": "verifie",
-   "url": "https://www.college-de-france.fr/fr/agenda/cours/les-gathas-dites-de-zarathushtra-et-les-origines-du-mazdeisme-suite/les-gathas-dites-de-zarathushtra-et-les-origines-du-mazdeisme-suite-8",
-   "controle": "2026-12-28, CLAUDE, page lue : traduction de Yasna 30, 3 et 30, 4, discussion du dualisme"
-  },
-  {
-   "cle": "kellens-2012-y30",
-   "reference": "J. Kellens, cours au Collège de France, 21 décembre 2012, résumé en ligne (version anglaise de la page)",
-   "domaine": "philologie",
-   "statut": "verifie",
-   "url": "https://www.college-de-france.fr/en/agenda/lecture/the-zarathushtra-gathas-and-the-origins-of-mazdaism-continued/the-zarathushtra-gathas-and-the-origins-of-mazdaism-continued-6",
-   "controle": "2026-12-28, CLAUDE, page lue : syntaxe de Yasna 30, 3 ; hī est un duel ; les adjectifs neutres « meilleur » et « mauvais » ne peuvent pas décrire les deux esprits ; « pendant le sommeil »"
-  },
-  {
-   "cle": "kellens-2013-y44",
-   "reference": "J. Kellens, support du cours du 1er février 2013, « Le Yasna 44.3-7 », traduction de 2008",
-   "domaine": "philologie",
-   "statut": "verifie",
-   "url": "https://www.college-de-france.fr/sites/default/files/documents/jean-kellens/UPL2678241053441859880_130201_Support_JK.pdf",
-   "controle": "2026-12-28, CLAUDE, document lu : texte et traduction de Yasna 44, 3-5"
-  },
-  {
-   "cle": "ahmadi-2013",
-   "reference": "A. Ahmadi, « The Twins Stanza, Y 30.3 », Iranian Studies 46, 2013",
-   "domaine": "philologie",
-   "statut": "verifie",
-   "url": "https://www.cambridge.org/core/journals/iranian-studies/article/twins-stanza-y-303/8B9AA880795E328658F61735610CF4F0",
-   "controle": "2026-12-28, CLAUDE, résumé lu, article non ouvert : strophe toujours au centre des controverses, lecture dualiste et lecture rituelle"
-  },
-  {
-   "cle": "irani-gathas",
-   "reference": "D. J. Irani, The Gathas, traduction, sur avesta.org",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://www.avesta.org/dastur/Dinshaw_J_Irani_The_Gathas.pdf",
-   "controle": "2026-12-28, CLAUDE, document ouvert : Yasna 44, 3, « Who, but Thee, so arranged the moon »"
-  },
-  {
-   "cle": "darmesteter-yasna",
-   "reference": "J. Darmesteter, Le Zend-Avesta, vol. 1, 1892, Wikisource : Yasna 20, 30 et 44",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://fr.wikisource.org/wiki/Le_Zend-Avesta_(trad._Darmesteter)/Volume_I/YASNA/H%C3%A230.",
-   "controle": "2026-12-28, CLAUDE, pages rouvertes par l’interface de Wikisource, identiques aux copies locales : Hâ 20 (Ashem Vohu), Hâ 30 (3-5 et note 10 sur la version pehlevie), Hâ 44 (3-5)"
-  },
-  {
-   "cle": "darmesteter-yasht",
-   "reference": "J. Darmesteter, Le Zend-Avesta, vol. 2, 1892, lecture automatique",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://archive.org/download/lezendavestatrad02darm/lezendavestatrad02darm_djvu.txt",
-   "controle": "2026-12-28, CLAUDE, fichier rouvert, identique à la copie locale : Yasht 19, 89 et notes 124-125"
-  },
-  {
-   "cle": "hintze-1994",
-   "reference": "A. Hintze, Der Zamyād-Yašt, Wiesbaden, Reichert, 1994",
-   "domaine": "édition critique",
-   "statut": "verifie",
-   "url": "https://archive.org/details/HintzeA.DerZamyadYast",
-   "controle": "2026-12-28, CLAUDE, copie déposée par un utilisateur, livre protégé, lu et non recopié : texte, apparat, traduction et commentaire de Yasht 19, 11-12 et 19, 88-90"
-  },
-  {
-   "cle": "commons-or-8212-84",
-   "reference": "British Library, Or. 8212/84, image du International Dunhuang Programme reprise sur Wikimedia Commons, CC BY 2.5",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://commons.wikimedia.org/wiki/File:0-Or-8212-84-R-1-Recto-0-0.jpg",
-   "controle": "2026-12-28, CLAUDE, image ouverte et agrandie : deux premières lignes, quatre puis trois groupes de lettres, bord droit de la première ligne déchiré. Le site de Dunhuang bloque les programmes : il n’a pas été ouvert"
-  },
-  {
-   "cle": "invisible-east-889",
-   "reference": "Invisible East Digital Corpus, texte 889 (British Library, Or. 8212/84)",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://www.invisible-east.org/corpus/889/",
-   "controle": "2026-12-28, CLAUDE, notice lue : papier, 10 lignes, date inconnue, récit sur Zoroastre dit manichéen, les deux premières lignes sont l’Ashem Vohu ; renvoi à N. Sims-Williams 1976, p. 46-48"
-  },
-  {
-   "cle": "ashurov-2020",
-   "reference": "B. Ashurov, « Religions and Religious Space in Sogdian Culture », Sino-Platonic Papers 306, 2020, p. 19-21",
-   "domaine": "histoire des religions",
-   "statut": "verifie",
-   "url": "http://www.sino-platonic.org/complete/spp306_sogdian_religions.pdf",
-   "controle": "2026-12-28, CLAUDE, article ouvert, p. 20-21 : translittération des deux lignes et reconstruction de N. Sims-Williams (2000), « at least 300 years older than any surviving Avestan manuscript »"
-  },
-  {
-   "cle": "cantera-2022",
-   "reference": "A. Cantera, « On the Edge between Literacy and Orality », Oral Tradition 35/2, 2022",
-   "domaine": "philologie",
-   "statut": "verifie",
-   "url": "https://oraltradition.org/on-the-edge-between-literacy-and-orality/",
-   "controle": "2026-12-28, CLAUDE, article ouvert, passage lu : version de Dunhuang datée vers le Xe siècle, translittération, comparaison avec l’avestique, maintien de rt"
-  },
-  {
-   "cle": "wikipedia-ashem-vohu",
-   "reference": "Wikipédia en anglais, « Ashem vohu »",
-   "domaine": "histoire des religions",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Ashem_vohu",
-   "controle": "2026-12-28, CLAUDE, page lue : ambiguïtés de vohū, uštā et ahmāi d’après l’Encyclopaedia Iranica et M. Stausberg ; plusieurs traductions citées. L’article d’Iranica lui-même refuse les programmes et n’a pas été ouvert"
-  }
- ]
+ "sources": []
 }

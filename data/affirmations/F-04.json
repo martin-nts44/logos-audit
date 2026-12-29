@@ -30,8 +30,8 @@
    "camp": "favorable",
    "dit": "Il dit que Jésus lui est « aussi apparu ». En Galates, il parle de Dieu qui a voulu « révéler en moi son Fils ». Il ne décrit ni corps ni conversation. Il était alors un adversaire du groupe, pas un disciple en deuil.",
    "sources": [
-    "paul-lettres",
-    "date-1co"
+    "S-2381",
+    "S-2382"
    ]
   },
   {
@@ -43,8 +43,8 @@
    "camp": "favorable",
    "dit": "Apparitions à Céphas, aux Douze, à plus de cinq cents frères, à Jacques, à tous les apôtres. C'est l'attestation la plus ancienne pour les disciples. Ni lieu, ni date, ni nom pour les cinq cents. Le même verbe grec sert pour Paul et pour les autres.",
    "sources": [
-    "paul-lettres",
-    "ware-2014",
+    "S-2381",
+    "S-2395",
     "S-287"
    ]
   },
@@ -57,8 +57,8 @@
    "camp": "favorable",
    "dit": "Le tombeau est vide et un jeune homme annonce que les disciples verront Jésus en Galilée. Aucune apparition n'est racontée. Les femmes s'enfuient et ne disent rien.",
    "sources": [
-    "apparitions-lsg",
-    "date-marc",
+    "S-2393",
+    "S-2383",
     "S-078"
    ]
   },
@@ -71,7 +71,7 @@
    "camp": "favorable",
    "dit": "Apparitions à Marie de Magdala, à deux marcheurs, aux onze. Ce passage ne peut pas compter comme témoignage de Marc.",
    "sources": [
-    "apparitions-lsg",
+    "S-2393",
     "S-078"
    ]
   },
@@ -84,7 +84,7 @@
    "camp": "favorable",
    "dit": "Jésus apparaît aux femmes, puis aux onze sur une montagne de Galilée. Le texte ajoute que « quelques-uns eurent des doutes ».",
    "sources": [
-    "apparitions-lsg"
+    "S-2393"
    ]
   },
   {
@@ -96,7 +96,7 @@
    "camp": "favorable",
    "dit": "Les apparitions ont lieu à Jérusalem et tout près, pas en Galilée. Jésus se fait toucher et mange. L'auteur dit au début de son livre qu'il rapporte ce que d'autres ont transmis.",
    "sources": [
-    "apparitions-lsg",
+    "S-2393",
     "S-287"
    ]
   },
@@ -109,8 +109,8 @@
    "camp": "favorable",
    "dit": "Marie de Magdala, les disciples, Thomas, puis sept disciples au bord du lac. C'est le texte qui prétend le plus à un témoin direct, mais il est écrit à la troisième personne.",
    "sources": [
-    "apparitions-lsg",
-    "jean-synoptiques"
+    "S-2393",
+    "S-2384"
    ]
   },
   {
@@ -122,7 +122,7 @@
    "camp": "favorable",
    "dit": "Lumière, voix, cécité. En 9.7 les compagnons entendent la voix sans voir personne ; en 22.9 ils voient la lumière sans entendre la voix. Paul, lui, ne raconte pas ces détails.",
    "sources": [
-    "actes-paul"
+    "S-2394"
    ]
   },
   {
@@ -148,7 +148,7 @@
    "camp": "critique",
    "dit": "Qui a vu cela ? « A half-frantic woman », répond-il, et peut-être un autre du même groupe, par rêve ou par désir. Le plus ancien critique connu ne nie pas que des gens l'aient dit ; il l'explique autrement.",
    "sources": [
-    "celse-2-55"
+    "S-2396"
    ]
   },
   {
@@ -199,7 +199,7 @@
    "limite": "Il faut accepter un fait sans équivalent connu, et la seule source directe est brève et ne décrit pas ce qui a été vu.",
    "sources": [
     "S-367",
-    "paul-lettres"
+    "S-2381"
    ]
   },
   {
@@ -208,7 +208,7 @@
    "limite": "Cela explique moins bien les apparitions à des groupes et le cas de Paul, qui n'était pas en deuil.",
    "sources": [
     "S-308",
-    "paul-lettres",
+    "S-2381",
     "S-307"
    ]
   },
@@ -217,76 +217,10 @@
    "appui": "Marc ne raconte aucune apparition, les textes suivants en racontent de plus en plus détaillées, et les lieux changent.",
    "limite": "La liste de Paul est plus ancienne que Marc et contient déjà les apparitions : le noyau n'est pas une invention tardive.",
    "sources": [
-    "apparitions-lsg",
+    "S-2393",
     "S-078",
-    "paul-lettres"
+    "S-2381"
    ]
-  }
- ],
- "sources": [
-  {
-   "cle": "paul-lettres",
-   "reference": "Bible, trad. Louis Segond 1910 : 1 Corinthiens 15.1-11, Galates 1.11-24, 1 Thessaloniciens 2.14-16, 1 Timothée 6.13 (Bible Gateway)",
-   "domaine": "texte biblique",
-   "statut": "verifie",
-   "url": "https://www.biblegateway.com/passage/?search=1+Corinthiens+15%3A1-11&version=LSG",
-   "controle": "2026-12-28, CLAUDE, quatre passages lus : tradition reçue, liste des apparitions, visite à Céphas et à Jacques, mise à mort de Jésus, mention de Ponce Pilate (T-10, F-03 et F-04)"
-  },
-  {
-   "cle": "date-1co",
-   "reference": "P. Kirby, « 1 Corinthians », Early Christian Writings",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://www.earlychristianwritings.com/1corinthians.html",
-   "controle": "2026-12-28, CLAUDE, notice lue : lettre tenue pour authentique, datée vers 54 ou 55 (T-10, F-03 et F-04)"
-  },
-  {
-   "cle": "date-marc",
-   "reference": "P. Kirby, « Gospel of Mark », Early Christian Writings",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://www.earlychristianwritings.com/mark.html",
-   "controle": "2026-12-28, CLAUDE, notice ouverte : fourchette 65-80 (T-10, F-03 et F-04)"
-  },
-  {
-   "cle": "jean-synoptiques",
-   "reference": "J. D. Dvorak, « The Relationship Between John and the Synoptic Gospels », Journal of the Evangelical Theological Society 41/2, 1998, p. 201-213",
-   "domaine": "exégèse",
-   "statut": "verifie",
-   "url": "https://etsjets.org/wp-content/uploads/2010/06/files_JETS-PDFs_41_41-2_41-2-pp201-213-JETS.pdf",
-   "controle": "2026-12-28, CLAUDE, introduction lue : trois positions, dépendance, tradition commune, ou connaissance sans copie ; aucun accord (T-10, F-03 et F-04)"
-  },
-  {
-   "cle": "apparitions-lsg",
-   "reference": "Bible, trad. Louis Segond 1910 : Matthieu 28, Marc 16, Luc 24, Jean 20 et 21 (Bible Gateway)",
-   "domaine": "texte biblique",
-   "statut": "verifie",
-   "url": "https://www.biblegateway.com/passage/?search=Marc+16&version=LSG",
-   "controle": "2026-12-28, CLAUDE, les quatre récits ouverts : lieux, personnes et doutes relevés (T-10, F-04)"
-  },
-  {
-   "cle": "actes-paul",
-   "reference": "Bible, trad. Louis Segond 1910 : Actes 9.1-9 et 22.6-11 (Bible Gateway)",
-   "domaine": "texte biblique",
-   "statut": "verifie",
-   "url": "https://www.biblegateway.com/passage/?search=Actes+9%3A1-9&version=LSG",
-   "controle": "2026-12-28, CLAUDE, les deux récits lus : la différence entre 9.7 et 22.9 est constatée (T-10, F-04)"
-  },
-  {
-   "cle": "ware-2014",
-   "reference": "J. Ware, « The Resurrection of Jesus in the Pre-Pauline Formula of 1 Cor 15.3-5 », New Testament Studies 60(4), 2014, p. 475-498",
-   "domaine": "exégèse",
-   "statut": "verifie",
-   "url": "https://doi.org/10.1017/S0028688514000150",
-   "controle": "2026-12-28, CLAUDE, résumé de l'éditeur lu : formule antérieure à Paul, débat ancien sur son sens ; article payant non ouvert (T-10, F-04)"
-  },
-  {
-   "cle": "celse-2-55",
-   "reference": "Origène, Contre Celse 2.55 et 2.60, trad. anglaise (New Advent)",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.newadvent.org/fathers/04162.htm",
-   "controle": "2026-12-28, CLAUDE, passages lus : femme exaltée, rêve ou désir, et réponse d'Origène (T-10, F-04)"
   }
  ]
 }

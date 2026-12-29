@@ -43,7 +43,7 @@
     "note": "Aucune entrée n’examine un Dieu identique à la nature. O-034 parle du Dieu des philosophes comme de ce qui fait exister le monde, donc distinct du monde : sa réponse ne sauve pas ce Dieu-là. Point faible : l’argument vaut contre ceux qui disent encore « Dieu » par habitude, pas contre un croyant ordinaire. Et décider que seul un être surnaturel mérite ce nom est un choix de définition ; les spécialistes discutent encore pour savoir si Spinoza est athée ou panthéiste. V-21-a04 défend le Dieu que cet argument rejette."
    },
    "sources": [
-    "nadler-aeon",
+    "S-2080",
     "S-574"
    ]
   },
@@ -130,8 +130,8 @@
     "note": "La réplique d’O-005 dit que mettre Dieu hors de la morale change le sens de « bon », et la réplique d’O-154 dit qu’on retire les concessions une par une. O-008 vise les raisons qui nous échappent. Rien de plus ici, sauf l’image du déluge."
    },
    "sources": [
-    "genese-7",
-    "coran-7-64"
+    "S-2083",
+    "S-2084"
    ]
   },
   {
@@ -265,8 +265,8 @@
    "constat": "imprecis",
    "explication": "Il rejetait un Dieu personnel : la lettre à Gutkind (1954) est nette. Mais il refusait aussi l’étiquette d’athée, se disait agnostique, et se décrivait comme un incroyant profondément religieux. Il a répondu croire au Dieu de Spinoza, qui se montre dans l’harmonie des lois. « Image poétique » est donc une interprétation, défendable mais plus simple que ses textes.",
    "sources": [
-    "einstein-christies",
-    "einstein-wikipedia",
+    "S-2081",
+    "S-2082",
     "S-493"
    ]
   },
@@ -277,7 +277,7 @@
    "constat": "exact",
    "explication": "Dans un essai publié par Aeon, Nadler écrit que le mot « athée » convient mieux à Spinoza que « panthéiste », parce qu’il ne fait pas de la nature un objet de culte. L’encyclopédie de Stanford, dans un article du même auteur, montre que la question reste discutée. L’entretien donné à la chaîne n’a pas été écouté.",
    "sources": [
-    "nadler-aeon",
+    "S-2080",
     "S-574"
    ]
   },
@@ -288,8 +288,8 @@
    "constat": "imprecis",
    "explication": "Genèse 7 raconte la mort de tous les humains sauf ceux de l’arche ; ce texte est commun au judaïsme et au christianisme. Le Coran raconte aussi la noyade, mais du peuple qui refusait Noé, qui est sauvé avec les siens. « Presque toute » serait juste pour la Genèse ; pour le Coran, la portée mondiale n’est pas dite dans les versets lus.",
    "sources": [
-    "genese-7",
-    "coran-7-64"
+    "S-2083",
+    "S-2084"
    ]
   },
   {
@@ -349,47 +349,5 @@
    "effet": "sans effet"
   }
  ],
- "limites": "Sous-titres automatiques, assez propres. Thomas Durand est aussi l’un des deux débatteurs de V-09 : V-09 et V-19 ne sont pas deux origines séparées, et leurs arguments communs (Dieu mal défini, charge de la preuve, idée intestable) comptent pour une seule. Vidéo de bilan : la première phrase résume vingt arguments (contradictions des définitions, morale, absence de preuves) sans les développer ; elle n’a pas été comptée. Les vingt autres vidéos de la série n’ont pas été lues. L’orateur est honnête sur un point important : il dit n’avoir aucune preuve de l’inexistence de Dieu, ce que le titre ne laisse pas deviner. La phrase prêtée à Voltaire dans la description (absurdités, atrocités) est une adaptation : la onzième lettre des Questions sur les miracles, de 1765, dit que celui qui peut vous rendre absurde peut vous rendre injuste (texte lu sur Wikisource).",
- "sources": [
-  {
-   "cle": "nadler-aeon",
-   "reference": "S. Nadler, essai sur Spinoza et la tolérance, Aeon",
-   "domaine": "philosophie",
-   "statut": "verifie",
-   "url": "https://aeon.co/essays/at-a-time-of-zealotry-spinoza-matters-more-than-ever",
-   "controle": "2026-12-28, CLAUDE, passage lu : « athée » jugé plus juste que « panthéiste », la nature n’est pas objet de culte (T-10, V-19)"
-  },
-  {
-   "cle": "einstein-christies",
-   "reference": "A. Einstein, lettre à Eric Gutkind, 3 janvier 1954, trad. anglaise complète et notice, Christie’s",
-   "domaine": "histoire des sciences",
-   "statut": "verifie",
-   "url": "https://www.christies.com/en/lot/lot-6167096",
-   "controle": "2026-12-28, CLAUDE, traduction complète lue, et notice : mot de 1954 sur l’incroyant profondément religieux (T-10, V-19)"
-  },
-  {
-   "cle": "einstein-wikipedia",
-   "reference": "« Religious and philosophical views of Albert Einstein », Wikipédia en anglais",
-   "domaine": "histoire des sciences",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Religious_and_philosophical_views_of_Albert_Einstein",
-   "controle": "2026-12-28, CLAUDE, sections sur le Dieu personnel, l’agnosticisme et l’athéisme lues ; source secondaire, références données pour chaque lettre (T-10, V-19)"
-  },
-  {
-   "cle": "genese-7",
-   "reference": "Genèse 7, 21-23, texte anglais de la Jewish Publication Society, API Sefaria",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.sefaria.org/api/v3/texts/Genesis.7.21-23?version=english",
-   "controle": "2026-12-28, CLAUDE, versets lus : tous périssent sauf Noé et ceux de l’arche (T-10, V-19)"
-  },
-  {
-   "cle": "coran-7-64",
-   "reference": "Coran 7.64, 11.40 et 29.14, traduction de M. Hamidullah, API alquran.cloud",
-   "domaine": "texte religieux",
-   "statut": "verifie",
-   "url": "https://api.alquran.cloud/v1/ayah/7:64/fr.hamidullah",
-   "controle": "2026-12-28, CLAUDE, versets lus : noyade de ceux qui niaient, Noé envoyé à son peuple, croyants sauvés (T-10, V-19)"
-  }
- ]
+ "limites": "Sous-titres automatiques, assez propres. Thomas Durand est aussi l’un des deux débatteurs de V-09 : V-09 et V-19 ne sont pas deux origines séparées, et leurs arguments communs (Dieu mal défini, charge de la preuve, idée intestable) comptent pour une seule. Vidéo de bilan : la première phrase résume vingt arguments (contradictions des définitions, morale, absence de preuves) sans les développer ; elle n’a pas été comptée. Les vingt autres vidéos de la série n’ont pas été lues. L’orateur est honnête sur un point important : il dit n’avoir aucune preuve de l’inexistence de Dieu, ce que le titre ne laisse pas deviner. La phrase prêtée à Voltaire dans la description (absurdités, atrocités) est une adaptation : la onzième lettre des Questions sur les miracles, de 1765, dit que celui qui peut vous rendre absurde peut vous rendre injuste (texte lu sur Wikisource)."
 }

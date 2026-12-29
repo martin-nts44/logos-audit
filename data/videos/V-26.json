@@ -118,7 +118,7 @@
    "constat": "exact",
    "explication": "Il a une maîtrise de Calgary en 1987, un doctorat d'Oxford, et son livre fondateur paraît en 1993. L'argument date donc de la période 1987-1993, soit 24 à 30 ans avant cette vidéo de 2017. L'encyclopédie de Stanford fait bien partir le débat actuel de ce livre. Le thème du Dieu caché est, lui, bien plus ancien.",
    "sources": [
-    "wiki-schellenberg",
+    "S-2159",
     "S-185"
    ]
   },
@@ -129,8 +129,8 @@
    "constat": "imprecis",
    "explication": "La plupart des spécialistes l'accordent, mais ce n'est pas évident pour tous. Stephen Napier (2022) soutient que ces cas sont en fait des résistances, ou des cas qu'un Dieu aimant pourrait permettre. Andrew Blanton (2025) défend au contraire que cette incroyance est fréquente. Le sous-titre est abîmé à cet endroit : l'orateur a peut-être dit « perhaps obviously », ce qui serait plus prudent.",
    "sources": [
-    "napier-2022",
-    "blanton-2025"
+    "S-2160",
+    "S-2161"
    ]
   },
   {
@@ -176,31 +176,5 @@
    "effet": "V-26-a03, lecture sûre."
   }
  ],
- "limites": "Première partie sur cinq d'un cours de l'université d'Édimbourg : les quatre autres, où l'auteur répond sans doute aux objections, n'ont pas été vues. L'absence de réponse aux critiques ne doit donc pas lui être reprochée. L'argument est donné en six minutes, sans exemple de personne réelle. La conclusion « pas de Dieu » est dite sans réserve dans la vidéo ; c'est la description qui la limite à un Dieu personnel.",
- "sources": [
-  {
-   "cle": "wiki-schellenberg",
-   "reference": "Wikipédia en anglais, « J. L. Schellenberg »",
-   "domaine": "biographie",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/J._L._Schellenberg",
-   "controle": "2026-12-28, CLAUDE, texte lu par l'API du site : maîtrise à Calgary en 1987, doctorat d'Oxford, livre de 1993 ; source secondaire (T-10, V-26)"
-  },
-  {
-   "cle": "napier-2022",
-   "reference": "S. Napier, « Is there non-resistant non-belief? », Religious Studies 59, 2023, publié en ligne le 15 juillet 2022",
-   "domaine": "philosophie",
-   "statut": "verifie",
-   "url": "https://www.cambridge.org/core/product/21F4527C7306B350D49B46E2CB8BDDD0/core-reader",
-   "controle": "2026-12-28, CLAUDE, page ouverte, résumé lu : la prémisse est contestée, les cas supposés seraient des résistances ou des cas compatibles avec un Dieu aimant (T-10, V-26)"
-  },
-  {
-   "cle": "blanton-2025",
-   "reference": "A. Blanton, « Non-resistant non-belief is pervasive », Religious Studies 62(3), 2026, p. 547-567, en ligne en 2025",
-   "domaine": "philosophie",
-   "statut": "verifie",
-   "url": "https://doi.org/10.1017/S0034412525101261",
-   "controle": "2026-12-28, CLAUDE, article en accès libre ouvert, résumé et introduction lus : incroyance sans résistance jugée fréquente, liste de ceux qui en doutent, un seul cas suffit à l'argument (T-10, V-26)"
-  }
- ]
+ "limites": "Première partie sur cinq d'un cours de l'université d'Édimbourg : les quatre autres, où l'auteur répond sans doute aux objections, n'ont pas été vues. L'absence de réponse aux critiques ne doit donc pas lui être reprochée. L'argument est donné en six minutes, sans exemple de personne réelle. La conclusion « pas de Dieu » est dite sans réserve dans la vidéo ; c'est la description qui la limite à un Dieu personnel."
 }

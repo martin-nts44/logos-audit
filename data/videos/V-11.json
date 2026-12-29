@@ -42,7 +42,7 @@
     "note": "Même raison que O-039 et O-040 : on fabrique un dieu qui répond à nos envies. L'orateur l'applique aux autres religions et en sort la sienne parce qu'elle est exigeante. Cette exception ne suffit pas : beaucoup de religions exigeantes se contredisent entre elles. L'idée sur l'idolâtrie vient du Talmud (Sanhédrin 63b), qu'il ne nomme pas."
    },
    "sources": [
-    "talmud-export"
+    "S-2002"
    ]
   },
   {
@@ -65,10 +65,10 @@
     "note": "C'est l'argument de la révélation publique, connu comme argument du Kouzari. Sa forme complète, absente de la vidéo, ajoute une étape : on ne peut pas faire croire à tout un peuple que ses propres ancêtres ont vu cela si personne ne l'a jamais raconté. Aucune des 225 entrées ne contient cette raison. O-146 parle du nombre de témoins indépendants d'un miracle, pas d'une mémoire nationale impossible à inventer. O-101 et O-102 attaquent les chiffres et les traces de l'Exode, sans expliquer comment le récit aurait été accepté. À examiner : le nombre de témoins vient du récit lui-même, donc d'une seule source ; et la Bible raconte des oublis de la Loi (2 Rois 22 et 23), ce qui fragilise l'idée d'une transmission sans coupure. À noter aussi que l'islam emploie la même règle des transmissions multiples."
    },
    "sources": [
-    "bible-export",
-    "kuzari-export",
-    "maimonide-sinai",
-    "sep-halevi",
+    "S-2001",
+    "S-2003",
+    "S-2004",
+    "S-2005",
     "S-261"
    ]
   },
@@ -92,7 +92,7 @@
    "sources": [
     "S-285",
     "S-382",
-    "historytoday-thessalonique"
+    "S-2017"
    ]
   },
   {
@@ -114,7 +114,7 @@
     "note": "Hésitation entre « présent » et « nouveau ». Aucune entrée ne dit qu'une révélation ancienne interdit d'avance les suivantes. Mais la réplique de O-032 y répond en partie : employer son propre texte pour écarter les autres ne convainc que celui qui l'accepte déjà. L'allusion par les nombres relève de P-040, car le sens est trouvé après coup. Le texte est aussi moins net que dit : Deutéronome 13 rejette celui qui appelle à d'autres dieux, même si son signe se réalise, et Deutéronome 18 juge un prophète sur ses prédictions. Aucun des deux ne demande des témoins."
    },
    "sources": [
-    "bible-export"
+    "S-2001"
    ]
   },
   {
@@ -158,9 +158,9 @@
     "note": "Même raison centrale que P-049 : un texte ancien saurait ce que personne ne pouvait savoir. La donnée en plus est une affirmation risquée et contrôlable, sur tous les animaux du monde. La réponse de P-049 (un auteur grec le savait déjà) ne la traite pas. Mais la prémisse ne tient pas bien : voir les faits contrôlés. Le verset ne dit pas qu'il n'existe que quatre cas, c'est le Talmud qui le déduit. O-125 rappelle en outre que le lièvre ne rumine pas."
    },
    "sources": [
-    "bible-export",
-    "talmud-export",
-    "slifkin"
+    "S-2001",
+    "S-2002",
+    "S-2006"
    ]
   },
   {
@@ -224,7 +224,7 @@
     "note": "C'est P-027, le réglage fin, avec l'autorité d'un savant en plus. La phrase exacte n'a pas été retrouvée. Un article de 2020 résume une position voisine : Reeves disait ne pas croire au hasard et voir une forme d'intelligence dans l'univers, dont la nature reste à chercher. Ce n'est pas la conclusion de l'orateur. La formule citée garde d'ailleurs le hasard comme possibilité."
    },
    "sources": [
-    "reeves-aljazeera"
+    "S-2016"
    ]
   },
   {
@@ -270,7 +270,7 @@
    },
    "sources": [
     "S-253",
-    "topologie-cosmique"
+    "S-2010"
    ]
   },
   {
@@ -292,8 +292,8 @@
     "note": "C'est P-007, avec d'autres images. La réponse est la même : on sait d'où viennent les chapeaux et les tableaux, on ne l'a jamais observé pour un monde. O-084 ajoute que des processus sans auteur produisent de l'ordre par étapes, pas par une explosion d'un coup."
    },
    "sources": [
-    "midrash-temoura",
-    "bahya"
+    "S-2011",
+    "S-2012"
    ]
   },
   {
@@ -315,7 +315,7 @@
     "note": "Même raison que P-029 : une information présente dans le vivant demande un auteur. O-084 répond : la sélection naturelle conserve les réactions qui sauvent, sans que personne les enseigne. L'exemple du singe est mal choisi, voir les faits."
    },
    "sources": [
-    "cook-mineka"
+    "S-2013"
    ]
   },
   {
@@ -358,8 +358,8 @@
     "note": "Hésitation entre « présent » et « nouveau ». La raison ressemble à P-040 : un message caché que seul Dieu a pu écrire. La réponse de P-040 vaut en partie, car on choisit après coup où commencer à compter. Mais la conclusion est autre (auteur du corps, pas du texte biblique), et la vraie réponse est un fait : cette suite n'existe pas. P-029 parle de l'information de l'ADN, pas d'une signature."
    },
    "sources": [
-    "wang-adn",
-    "aig-adn"
+    "S-2014",
+    "S-2015"
    ]
   },
   {
@@ -403,7 +403,7 @@
     "note": "C'est P-020, et la réplique de P-020 dit déjà que le désaccord sur la nature du divin n'efface pas l'accord sur son existence. L'attribution est douteuse : cette idée n'a pas été retrouvée dans le Kouzari. Le roi y demande au contraire que Dieu se soit montré devant une foule qui l'a vu de ses yeux (1, 8), ce qui est l'argument a02."
    },
    "sources": [
-    "kuzari-export"
+    "S-2003"
    ]
   },
   {
@@ -563,10 +563,10 @@
    "constat": "faux",
    "explication": "Le verset nomme bien quatre animaux (Lévitique 11, 4 à 7), mais il ne dit pas qu'il n'y en a pas d'autre : c'est le Talmud qui le déduit pour le chameau et le porc (Houlin 59a). Le rabbin Natan Slifkin cite les pécaris et les lamas d'Amérique du Sud, qui n'ont eux aussi qu'un signe. Les ranger dans l'espèce du porc et du chameau est possible, mais discuté. Une étude de 2011 a aussi filmé 23 singes nasiques qui remâchent leur nourriture, sans sabots. Et le lièvre et le daman ne ruminent pas au sens actuel. La « gerboise » de l'orateur traduit le mot hébreu chafan, rendu par « daman » dans la traduction lue.",
    "sources": [
-    "bible-export",
-    "talmud-export",
-    "slifkin",
-    "matsuda"
+    "S-2001",
+    "S-2002",
+    "S-2006",
+    "S-2007"
    ]
   },
   {
@@ -576,9 +576,9 @@
    "constat": "imprecis",
    "explication": "La règle est bien dans la Michna Nidda 6, 9 et dans le Talmud, et elle est presque toujours juste. Mais il existe un cas limite : l'anguille cuchia a des écailles jusqu'à la tête, alors que les poissons de sa famille n'ont ni nageoires pectorales ni nageoires pelviennes à l'âge adulte. Il lui reste une nageoire dorsale très réduite, donc on peut discuter si la règle est violée.",
    "sources": [
-    "talmud-export",
-    "fishbase",
-    "wikipedia-synbranchidae"
+    "S-2002",
+    "S-2008",
+    "S-2009"
    ]
   },
   {
@@ -589,7 +589,7 @@
    "explication": "Aucune preuve de ce genre n'existe. Les résultats de Planck publiés en 2018 s'accordent avec un espace plat, sans dire s'il est fini ou infini. Un article de 2024 dans Physical Review Letters conclut que les observations laissent encore beaucoup de formes possibles pour l'univers. L'expression citée n'a été trouvée dans aucune des deux publications.",
    "sources": [
     "S-253",
-    "topologie-cosmique"
+    "S-2010"
    ]
   },
   {
@@ -599,7 +599,7 @@
    "constat": "imprecis",
    "explication": "Le texte dit que tout le peuple a perçu le tonnerre, les éclairs et la montagne qui fume, puis qu'il a reculé et demandé à Moïse de parler à sa place (Exode 20, 15 à 18). Il ne donne aucun nombre à cet endroit. Exode 12, 37 compte environ 600 000 hommes ; trois millions est un calcul fait à partir de là. Ce nombre vient donc du même livre que l'événement, et il est lui-même très contesté.",
    "sources": [
-    "bible-export",
+    "S-2001",
     "S-261"
    ]
   },
@@ -610,8 +610,8 @@
    "constat": "imprecis",
    "explication": "Le midrash Temoura raconte une scène proche : un hérétique demande qui a créé le monde, et Rabbi Akiva l'interroge sur son vêtement et le tisserand. Il n'y a ni Romain ni tableau dans ce passage. L'image du liquide renversé vient plutôt de Bahya ibn Paqouda, qui parle d'encre versée sur une feuille et d'une écriture bien formée. L'idée est bien ancienne et juive, mais les deux récits sont mêlés.",
    "sources": [
-    "midrash-temoura",
-    "bahya"
+    "S-2011",
+    "S-2012"
    ]
   },
   {
@@ -621,7 +621,7 @@
    "constat": "faux",
    "explication": "Des macaques élevés en laboratoire ont été testés par Cook et Mineka. Avant tout apprentissage, ils ne montraient pas plus de trouble devant un serpent en plastique que devant un bloc de bois. Ils prenaient peur après avoir vu un autre singe avoir peur. L'orateur a raison sur un point : cette peur s'apprend bien pour un serpent et pas pour des fleurs, ce qui suppose une disposition de naissance. D'autres réflexes animaux sont vraiment innés.",
    "sources": [
-    "cook-mineka"
+    "S-2013"
    ]
   },
   {
@@ -631,7 +631,7 @@
    "constat": "exact",
    "explication": "Le Talmud le dit presque ainsi (Kiddouchin 30b) : le Saint béni soit-il, qui donne l'âme, le père et la mère. Le passage lu parle de l'être humain ; l'étendre aux animaux est un ajout de l'orateur.",
    "sources": [
-    "talmud-export"
+    "S-2002"
    ]
   },
   {
@@ -641,8 +641,8 @@
    "constat": "faux",
    "explication": "Les paires de bases se suivent sans être groupées ainsi. La mesure de Wang en 1979 donne environ 10,4 paires par tour d'hélice, un nombre qui n'est même pas entier. La version courante parle de ponts de soufre disposés en 10, 5, 6 et 5 : ces ponts n'existent pas. Même un site créationniste, favorable à l'idée d'un créateur, écrit que tout l'argument s'effondre.",
    "sources": [
-    "wang-adn",
-    "aig-adn"
+    "S-2014",
+    "S-2015"
    ]
   },
   {
@@ -731,143 +731,5 @@
    "effet": "Argument a21 : nombre surprenant, mais répété, donc sans doute bien transcrit"
   }
  ],
- "limites": "Sous-titres automatiques seuls. Les mots hébreux et les noms propres sont souvent déformés, et une partie du passage sur la prière Alénou est illisible. Minutes calées sur des blocs de vingt secondes. Deux passages n'ont pas été comptés : la phrase sur les missiles et la protection divine (7:06), que l'orateur nuance aussitôt, et le rapprochement entre un nom de Dieu et le mot nature (33:10), donné sans conclusion. L'argument du Sinaï est court dans la vidéo ; sa forme complète est signalée dans la note et n'est pas prêtée à l'orateur. Les textes juifs ont été lus dans l'export public de Sefaria, en traduction anglaise.",
- "sources": [
-  {
-   "cle": "bible-export",
-   "reference": "Bible hébraïque, trad. JPS révisée (The JPS Tanakh, Gender-Sensitive Edition) : Exode 12, 37 et 20, 15-19 ; Lévitique 11, 3-7 ; Deutéronome 13, 2-6, 18, 20-22 et 34, 12 ; 2 Rois 22, 8-13 et 23, 21-23, export public de Sefaria",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://storage.googleapis.com/sefaria-export/json/Tanakh/Torah/Exodus/English/THE%20JPS%20TANAKH%20Gender-Sensitive%20Edition.json",
-   "controle": "2026-12-28, CLAUDE, versets lus en anglais ; Lévitique, Deutéronome et 2 Rois dans les fichiers de même nom du même export (T-10, V-11)"
-  },
-  {
-   "cle": "talmud-export",
-   "reference": "Michna Nidda 6, 9 ; Talmud de Babylone, Nidda 51b, Houlin 59a, Kiddouchin 30b, Sanhédrin 63b, trad. anglaise William Davidson, export public de Sefaria",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Seder%20Tahorot/Niddah/English/merged.json",
-   "controle": "2026-12-28, CLAUDE, passages lus : écailles et nageoires ; chameau et porc seuls de leur genre ; trois associés ; idolâtrie suivie pour permettre des unions interdites ; autres traités dans les fichiers voisins du même export (T-10, V-11)"
-  },
-  {
-   "cle": "kuzari-export",
-   "reference": "Juda Halévi, Kitab al Khazari (Kouzari), trad. anglaise H. Hirschfeld, 1905, export public de Sefaria",
-   "domaine": "philosophie juive, texte primaire",
-   "statut": "verifie",
-   "url": "https://storage.googleapis.com/sefaria-export/json/Jewish%20Thought/Rishonim/Kuzari/English/merged.json",
-   "controle": "2026-12-28, CLAUDE, livre 1, § 4 à 25, 47 à 50 et 83 à 89 lus : miracle devant une foule qui le voit, tradition ininterrompue, 600 000 hommes ; recherche par mots dans les cinq livres : « le monde entier n'est pas fou » non retrouvé (T-10, V-11)"
-  },
-  {
-   "cle": "maimonide-sinai",
-   "reference": "Maïmonide, Mishneh Torah, Fondements de la Torah 8, 1-3, trad. anglaise E. Touger ; Sefer HaHinoukh, introduction de l'auteur, export public de Sefaria",
-   "domaine": "philosophie juive, texte primaire",
-   "statut": "verifie",
-   "url": "https://storage.googleapis.com/sefaria-export/json/Halakhah/Mishneh%20Torah/Sefer%20Madda/Mishneh%20Torah%2C%20Foundations%20of%20the%20Torah/English/merged.json ; https://storage.googleapis.com/sefaria-export/json/Halakhah/Sifrei%20Mitzvot/Sefer%20HaChinukh/English/merged.json",
-   "controle": "2026-12-28, CLAUDE, passages lus : la foi en Moïse repose sur ce que le peuple a vu au Sinaï, pas sur les prodiges ; 600 000 témoins qui transmettent à leurs enfants, forme complète de l'argument (T-10, V-11)"
-  },
-  {
-   "cle": "sep-halevi",
-   "reference": "« Judah Halevi », Stanford Encyclopedia of Philosophy, § 6.2.1",
-   "domaine": "philosophie",
-   "statut": "verifie",
-   "url": "https://plato.stanford.edu/entries/halevi/",
-   "controle": "2026-12-28, CLAUDE, section lue : événements publics, transmission par chaînes multiples et séparées (tawatur), notion aussi centrale dans la culture musulmane (T-10, V-11)"
-  },
-  {
-   "cle": "slifkin",
-   "reference": "N. Slifkin, résumé de The Camel, the Hare and the Hyrax, blog Rationalist Judaism",
-   "domaine": "judaïsme et zoologie",
-   "statut": "verifie",
-   "url": "https://www.rationalistjudaism.com/p/camel-hare-and-hyrax",
-   "controle": "2026-12-28, CLAUDE, page lue : le verset n'affirme pas une liste complète, le Talmud la déduit ; lamas et pécaris n'ont aussi qu'un signe ; preuve jugée mal fondée. Auteur rabbin orthodoxe (T-10, V-11)"
-  },
-  {
-   "cle": "matsuda",
-   "reference": "I. Matsuda et al., « Regurgitation and remastication in the foregut-fermenting proboscis monkey (Nasalis larvatus) », Biology Letters 7, 2011, p. 786-789",
-   "domaine": "zoologie",
-   "statut": "verifie",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3169055/",
-   "controle": "2026-12-28, CLAUDE, résumé lu dans la notice Europe PMC : 23 singes libres remâchent des aliments régurgités, comportement moins régulier que chez les ruminants (T-10, V-11)"
-  },
-  {
-   "cle": "fishbase",
-   "reference": "FishBase, fiches Monopterus cuchia et Ophichthys (Monopterus) ichthyophoides",
-   "domaine": "zoologie",
-   "statut": "verifie",
-   "url": "https://fishbase.se/summary/5337 ; https://fishbase.se/summary/66178",
-   "controle": "2026-12-28, CLAUDE, deux fiches lues : nageoire dorsale rudimentaire chez cuchia ; écailles de cuchia étendues vers l'avant jusqu'à la tête (T-10, V-11)"
-  },
-  {
-   "cle": "wikipedia-synbranchidae",
-   "reference": "« Swamp eel » (famille Synbranchidae), Wikipédia en anglais",
-   "domaine": "zoologie",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Swamp_eel",
-   "controle": "2026-12-28, CLAUDE, description lue : pas de nageoires pectorales ni pelviennes chez l'adulte, dorsale et anale réduites à des replis ; source secondaire (T-10, V-11)"
-  },
-  {
-   "cle": "topologie-cosmique",
-   "reference": "Y. Akrami et al. (COMPACT Collaboration), « Promise of Future Searches for Cosmic Topology », Physical Review Letters 132, 2024, 171501",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/2210.11426",
-   "controle": "2026-12-28, CLAUDE, résumé lu : les observations laissent beaucoup de formes globales possibles pour l'univers (T-10, V-11)"
-  },
-  {
-   "cle": "midrash-temoura",
-   "reference": "Midrash Temoura, extraits traduits en anglais, « The Midrash on Exchange », The Posen Library of Jewish Culture and Civilization",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.posenlibrary.com/node/13020",
-   "controle": "2026-12-28, CLAUDE, passage lu : un hérétique, Rabbi Akiva, le vêtement et le tisserand, la maison et le maçon (T-10, V-11)"
-  },
-  {
-   "cle": "bahya",
-   "reference": "Bahya ibn Paqouda, Les Devoirs du cœur, premier traité, chapitre 6, trad. anglaise, export public de Sefaria",
-   "domaine": "philosophie juive, texte primaire",
-   "statut": "verifie",
-   "url": "https://storage.googleapis.com/sefaria-export/json/Jewish%20Thought/Rishonim/Duties%20of%20the%20Heart/Duties%20of%20the%20Heart/English/merged.json",
-   "controle": "2026-12-28, CLAUDE, passage lu : de l'encre versée sur une feuille ne produit pas une écriture ordonnée (T-10, V-11)"
-  },
-  {
-   "cle": "cook-mineka",
-   "reference": "M. Cook, S. Mineka, « Observational Conditioning of Fear to Fear-Relevant Versus Fear-Irrelevant Stimuli in Rhesus Monkeys », Journal of Abnormal Psychology 98(4), 1989, p. 448-459",
-   "domaine": "psychologie animale",
-   "statut": "verifie",
-   "url": "https://gwern.net/doc/psychology/animal/1989-cook.pdf",
-   "controle": "2026-12-28, CLAUDE, copie hébergée par un tiers, résumé, introduction et résultats de l'expérience 1 lus : 22 macaques de laboratoire, peu de trouble devant le serpent avant l'apprentissage, peur apprise pour le serpent et pas pour les fleurs (T-10, V-11)"
-  },
-  {
-   "cle": "wang-adn",
-   "reference": "J. C. Wang, « Helical repeat of DNA in solution », PNAS 76(1), 1979, p. 200-203",
-   "domaine": "biologie moléculaire",
-   "statut": "verifie",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC382905/",
-   "controle": "2026-12-28, CLAUDE, résumé lu : 10,4 paires de bases par tour en solution, à 0,1 près (T-10, V-11)"
-  },
-  {
-   "cle": "aig-adn",
-   "reference": "« Is “God in the DNA”? », Answers in Genesis",
-   "domaine": "apologétique, biologie",
-   "statut": "verifie",
-   "url": "https://answersingenesis.org/biology/is-god-in-the-dna",
-   "controle": "2026-12-28, CLAUDE, page lue en partie : les ponts de soufre en 10-5-6-5 n'existent pas, donc l'argument tombe. Site créationniste, donc pas hostile à la conclusion (T-10, V-11)"
-  },
-  {
-   "cle": "reeves-aljazeera",
-   "reference": "Article sur Hubert Reeves, Al Jazeera (en arabe), 30 novembre 2020",
-   "domaine": "histoire des sciences",
-   "statut": "verifie",
-   "url": "https://www.aljazeera.net/science/2020/11/30/%D9%87%D9%88%D8%A8%D9%8A%D8%B1-%D8%B1%D9%8A%D9%81%D8%8C-%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D9%81%D9%8A%D8%B2%D9%8A%D8%A7%D8%A1-%D8%A7%D9%84%D9%81%D9%84%D9%83%D9%8A%D8%A9-%D9%84%D8%A7",
-   "controle": "2026-12-28, CLAUDE, phrase lue en arabe et traduite : il ne croit pas au hasard, pense qu'une forme d'intelligence existe dans l'univers, à chercher ; la formule du chef d'orchestre n'y est pas (T-10, V-11)"
-  },
-  {
-   "cle": "historytoday-thessalonique",
-   "reference": "M. Lyons, « The Edict of Thessalonica », History Today 71(2), février 2021",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://www.historytoday.com/archive/months-past/edict-thessalonica",
-   "controle": "2026-12-28, CLAUDE, début de l'article lu : christianisme autorisé par Constantin en 313, édit de Théodose le 27 février 380 (T-10, V-11)"
-  }
- ]
+ "limites": "Sous-titres automatiques seuls. Les mots hébreux et les noms propres sont souvent déformés, et une partie du passage sur la prière Alénou est illisible. Minutes calées sur des blocs de vingt secondes. Deux passages n'ont pas été comptés : la phrase sur les missiles et la protection divine (7:06), que l'orateur nuance aussitôt, et le rapprochement entre un nom de Dieu et le mot nature (33:10), donné sans conclusion. L'argument du Sinaï est court dans la vidéo ; sa forme complète est signalée dans la note et n'est pas prêtée à l'orateur. Les textes juifs ont été lus dans l'export public de Sefaria, en traduction anglaise."
 }

@@ -29,8 +29,8 @@
      "lecture": "manopubbaṅgamā dhammā manoseṭṭhā manomayā",
      "effet": "« Les choses sont précédées par l’esprit, elles ont l’esprit pour chef, elles sont faites d’esprit. » C’est la seule des recensions ouvertes ici qui dise « faites d’esprit ».",
      "sources": [
-      "gretil-dhp",
-      "cscd"
+      "S-2306",
+      "S-2316"
      ]
     },
     {
@@ -38,7 +38,7 @@
      "lecture": "manopūrvvaṃgamā dhammā manośreṣṭhā manojavā",
      "effet": "Même mot que le manuscrit de Khotan : « rapides comme l’esprit ».",
      "sources": [
-      "gretil-patna"
+      "S-2319"
      ]
     },
     {
@@ -46,8 +46,8 @@
      "lecture": "manaḥpūrvaṃgamā dharmā manaḥśreṣṭhā manojavāḥ",
      "effet": "Encore « rapides comme l’esprit ». La version tibétaine de ce recueil, traduite en 1883, dit la même chose (« the mind is swift »), mais elle dépend du texte sanskrit : ce n’est pas un témoin de plus.",
      "sources": [
-      "gretil-uv",
-      "rockhill"
+      "S-2320",
+      "S-2325"
      ]
     },
     {
@@ -55,8 +55,8 @@
      "lecture": "vers absent des parties conservées",
      "effet": "Ils ne tranchent pas.",
      "sources": [
-      "gandhari-dhpk",
-      "baums"
+      "S-2297",
+      "S-2305"
      ]
     }
    ],
@@ -228,16 +228,16 @@
    ],
    "effet": "P-024 : on pourrait citer ce vers, en pali, pour dire que « tout est fait d’esprit ». Le mot « fait d’esprit » n’existe que dans la version pali ; le plus ancien manuscrit et deux autres recensions disent « rapide comme l’esprit ». Et même en pali, le vers parle de morale (l’intention, puis la souffrance ou le bonheur), pas de la matière du monde. Il ne peut donc pas servir d’appui à l’idée que le monde n’existe que dans un esprit. Dans l’autre sens, cela ne réfute pas P-024, qui repose sur Berkeley et non sur ce texte.",
    "sources": [
-    "gandhari-dhpk",
-    "gandhari-dico",
-    "gretil-dhp",
-    "gretil-patna",
-    "gretil-uv",
-    "cscd",
-    "ped",
-    "comparatif",
-    "ati-dhp",
-    "rockhill",
+    "S-2297",
+    "S-2298",
+    "S-2306",
+    "S-2319",
+    "S-2320",
+    "S-2316",
+    "S-2318",
+    "S-2324",
+    "S-2326",
+    "S-2325",
     "S-487"
    ]
   },
@@ -268,7 +268,7 @@
      "lecture": "mêmes phrases, puis un poème : « ajātaṃ asamuppannaṃ asokaṃ virajaṃ padaṃ »",
      "effet": "Le poème donne un nom au « non-né » : padaṃ, « un lieu, un état ». Il l’appelle aussi « l’apaisement des constructions » (suite du poème). C’est un état, pas quelqu’un.",
      "sources": [
-      "gretil-iti"
+      "S-2308"
      ]
     },
     {
@@ -276,7 +276,7 @@
      "lecture": "ajāte sati jātasya vaden niḥsaraṇaṃ sadā / asaṃskṛtaṃ ca sampaśyan saṃskṛtāt parimucyate",
      "effet": "« S’il y a du non-né, on peut toujours parler d’une sortie pour ce qui est né ; en voyant le non-composé, on est libéré du composé. » Même logique, même absence de personne.",
      "sources": [
-      "gretil-uv"
+      "S-2320"
      ]
     },
     {
@@ -284,7 +284,7 @@
      "lecture": "« tayidaṃ nibbānaṃ atthi, bhikkhave » ; akataṃ : « na yena kenaci kata »",
      "effet": "La tradition theravada y voit le nibbana, qui existe réellement et n’est pas un simple mot. Elle précise qu’il n’est fait par rien ni par personne, même pas par une cause unique. Elle ne parle pas d’un dieu.",
      "sources": [
-      "vri-att"
+      "S-2317"
      ]
     }
    ],
@@ -440,14 +440,14 @@
    ],
    "effet": "P-020 et O-032 : on peut être tenté de voir ici un Dieu caché. Le texte affirme bien qu’il existe quelque chose de non produit, ce qui va plus loin qu’un simple refus de tout absolu. Mais il ne lui donne ni volonté, ni parole, ni rôle de créateur : on ne peut pas le compter comme une croyance en un Dieu créateur, seulement comme une réalité ultime impersonnelle. P-010 : la forme ressemble à l’argument de l’être nécessaire (du produit, on passe au non produit), mais la raison donnée est autre. Le texte ne dit pas « sans cela, rien n’existerait », il dit « sans cela, on ne pourrait pas en sortir ».",
    "sources": [
-    "gretil-ud",
-    "gretil-iti",
-    "gretil-uv",
-    "cscd",
-    "vri-att",
-    "ped",
-    "baums",
-    "ati-ud",
+    "S-2307",
+    "S-2308",
+    "S-2320",
+    "S-2316",
+    "S-2317",
+    "S-2318",
+    "S-2305",
+    "S-2054",
     "S-482",
     "S-485"
    ]
@@ -479,7 +479,7 @@
      "lecture": "nimmitā, sajitā au lieu de nimmātā, sañjitā",
      "effet": "Même idée : « créateur », « celui qui fait naître ou qui ordonne ». Aucun effet.",
      "sources": [
-      "gretil-dn1"
+      "S-2309"
      ]
     },
     {
@@ -487,7 +487,7 @@
      "lecture": "mêmes titres pour Brahma, puis : « Aham pi kho bhikkhu na jānāmi »",
      "effet": "Un moine demande à ce même Brahma où cessent les quatre éléments. Brahma répète ses titres, le prend à part et avoue : « Moi non plus, moine, je ne sais pas. » Le recueil critique donc deux fois la même figure.",
      "sources": [
-      "gretil-dn1"
+      "S-2309"
      ]
     }
    ],
@@ -811,11 +811,11 @@
    ],
    "effet": "O-032 dit que le bouddhisme « se passe de créateur ». Ce texte va plus loin : il raconte comment la croyance en un créateur serait née, par une erreur de raisonnement (« il était là avant nous, donc il nous a faits »). O-039 et P-020 : c’est une explication très ancienne de la foi en un créateur par autre chose que la vérité, qui convient à l’argument sceptique. Deux limites. 1) Le récit vise Brahma, un être né dans un monde déjà là, dont la suite dit seulement qu’il vit « plus longtemps » que les autres ; il ne vise pas un Dieu sans commencement et hors du monde, dont il ne parle pas. 2) Montrer comment une croyance a pu naître ne prouve pas qu’elle est fausse. Le texte n’est pas neutre non plus : il défend une école contre une autre.",
    "sources": [
-    "gretil-dn1",
-    "cscd",
-    "ped",
-    "baums",
-    "ati-dn1",
+    "S-2309",
+    "S-2316",
+    "S-2318",
+    "S-2305",
+    "S-2044",
     "S-482",
     "S-485"
    ]
@@ -847,8 +847,8 @@
      "lecture": "/// ? n. n evi iśvaranirmito ◦ dharma praticaü///[paṃna …]",
      "effet": "« … et pas créé par un seigneur ; les choses [sont] nées sous conditions … » Ce n’est PAS une copie d’Anguttara 3.61 : c’est un vers, très abîmé, dont le contexte est perdu et dont je n’ai pas pu lire l’édition complète (2016). Il montre seulement que la formule « pas créé par un seigneur » était bien écrite par des bouddhistes du Gandhara vers le IIIe siècle.",
      "sources": [
-      "gandhari-ea",
-      "gandhari-dico"
+      "S-2302",
+      "S-2298"
      ]
     },
     {
@@ -856,7 +856,7 @@
      "lecture": "issaranimmānakāraṇā, issarena nimmitattā",
      "effet": "Il explique : « à cause de la création par un seigneur, c’est-à-dire parce qu’on a été créé par un seigneur ». Cela confirme que « seigneur » est l’auteur de la création.",
      "sources": [
-      "vri-att"
+      "S-2317"
      ]
     }
    ],
@@ -1078,13 +1078,13 @@
    ],
    "effet": "O-032 : ce texte montre que le canon pali ne se contente pas d’ignorer l’idée d’un créateur, il la discute. O-055 est l’argument le plus proche : ici la liberté n’est pas menacée par ce que Dieu sait, mais par le fait qu’il causerait tout. P-011 : le texte dit l’inverse de l’argument moral. Selon lui, si un seigneur cause tout, il n’y a plus de devoir ; un croyant répondra que Dieu crée des êtres libres et ne cause pas leurs choix. Limite importante : la cible est « TOUT ce qu’on ressent vient de la création ». Le passage ne prouve pas qu’aucun créateur n’existe, et il rejette de la même façon deux autres thèses, « tout vient des actes passés » et « tout est sans cause ».",
    "sources": [
-    "gretil-an1",
-    "cscd",
-    "vri-att",
-    "gandhari-ea",
-    "gandhari-dico",
-    "ped",
-    "ati-an3",
+    "S-2314",
+    "S-2316",
+    "S-2317",
+    "S-2302",
+    "S-2298",
+    "S-2318",
+    "S-2033",
     "S-482",
     "S-485"
    ]
@@ -1116,7 +1116,7 @@
      "lecture": "Rūpam bhikkhave anattā || rūpañ ca bhikkhave attā abhavissa nayidaṃ rūpaṃ ābādhāya saṃvatteyya labbhetha ca rūpe Evaṃ me rūpaṃ hotu evaṃ me rūpaṃ mā aho sīti || Yasmā ca kho bhikkhave rūpam anattā tasmā rūpam ābādhāya saṃvattati || na ca labbhati rūpe Evam me rūpaṃ hotu evaṃ me rūpaṃ mā ahosīti",
      "effet": "« La forme, moines, est non-soi. Si la forme était soi, elle ne conduirait pas au mal, et on obtiendrait pour la forme : “que ma forme soit ainsi, que ma forme ne soit pas ainsi.” » Le mot « ma » rend l’argument plus personnel : c’est le pouvoir de commander à son corps qui est nié.",
      "sources": [
-      "gretil-sn3"
+      "S-2313"
      ]
     },
     {
@@ -1124,7 +1124,7 @@
      "lecture": "Rūpañca hidaṃ, bhikkhave, attā abhavissa",
      "effet": "Aucun effet.",
      "sources": [
-      "cscd"
+      "S-2316"
      ]
     },
     {
@@ -1132,7 +1132,7 @@
      "lecture": "… · aṇica · dukha · aṇatva · …",
      "effet": "« … impermanent, souffrance, non-soi … » Ce n’est pas ce discours, mais la même suite de trois mots, écrite un siècle plus tôt environ. Le mot « non-soi » est donc attesté par écrit dès le Ier siècle.",
      "sources": [
-      "gandhari-nirdesa"
+      "S-2303"
      ]
     }
    ],
@@ -1359,14 +1359,14 @@
    ],
    "effet": "O-090 : ce texte refuse aussi qu’on prenne le corps, les sensations ou la conscience pour un soi durable. Mais sa raison n’est pas le cerveau : c’est qu’on ne leur commande pas et qu’ils font souffrir. On ne peut donc pas le présenter comme une annonce des neurosciences. Il ne dit pas non plus « l’âme n’existe pas » : il dit de cinq choses précises qu’elles ne sont pas un soi. P-018 : il confirme que l’expérience de « l’absence de tout moi », citée contre l’argument, est bien une tradition ancienne, écrite dès le Ier ou le IIe siècle. Son âge ne dit rien de sa vérité.",
    "sources": [
-    "sydney-rs22",
-    "gandhari-rs22",
-    "gandhari-dico",
-    "gretil-sn3",
-    "cscd",
-    "ped",
-    "sydney-senior",
-    "baums"
+    "S-2300",
+    "S-2299",
+    "S-2298",
+    "S-2313",
+    "S-2316",
+    "S-2318",
+    "S-2301",
+    "S-2305"
    ]
   },
   {
@@ -1396,7 +1396,7 @@
      "lecture": "dvayaṃ niśrito ’yaṃ kātyāyana loko yad bhūyasāstitāñ ca niśrito nāstitāñ ca … ātmā meti … ity etāv ubhāv antāv anupagamya madhyamayā pratipadā tathāgato dharmaṃ deśayati",
      "effet": "Même enseignement dans une autre école : le monde s’appuie sur « existence » et « non-existence », et l’enseignement évite les deux bords. Il lit « mon soi », comme l’édition birmane. Il ne contient pas les phrases « tout existe », « tout n’existe pas ».",
      "sources": [
-      "gretil-nidsa"
+      "S-2321"
      ]
     },
     {
@@ -1404,8 +1404,8 @@
      "lecture": "nādhiṭṭhāti – ‘attā me’ti",
      "effet": "« Il ne se fixe pas sur “mon soi”. » Avec le texte de la PTS, on comprend : « il ne s’y fixe pas, [voyant que] ce n’est pas mon soi ». Dans les deux cas, l’idée d’un moi est écartée.",
      "sources": [
-      "cscd",
-      "gretil-sn2"
+      "S-2316",
+      "S-2312"
      ]
     },
     {
@@ -1413,7 +1413,7 @@
      "lecture": "kātyāyanāvavāde cāstīti nāstīti cobhayam",
      "effet": "Ce philosophe cite nommément cet enseignement à Katyayana : il le connaissait donc comme un texte faisant autorité. C’est une citation, pas un manuscrit.",
      "sources": [
-      "gretil-mmk"
+      "S-2323"
      ]
     }
    ],
@@ -1658,13 +1658,13 @@
    ],
    "effet": "P-010 demande « pourquoi y a-t-il quelque chose plutôt que rien ? ». Ce texte refuse de choisir entre « tout existe » et « rien n’existe », mais il parle de la façon dont les gens s’attachent au monde, pas de l’origine de l’univers : il ne répond donc pas à la question. O-053 : on pourrait y voir une pensée qui dépasse la logique. Le texte n’affirme aucune contradiction ; il rejette deux généralisations (« tout », « rien ») et met à la place une suite de conditions.",
    "sources": [
-    "gretil-sn2",
-    "cscd",
-    "gretil-nidsa",
-    "gretil-mmk",
-    "ped",
-    "baums",
-    "ati-sn12",
+    "S-2312",
+    "S-2316",
+    "S-2321",
+    "S-2323",
+    "S-2318",
+    "S-2305",
+    "S-2327",
     "S-482",
     "S-485"
    ]
@@ -1696,8 +1696,8 @@
      "lecture": "… aśaśvato logo atago※ anata ◦ ta jivo ◦ ta śari[ro …] … bhoti na ca bhoti na nu bhoti tadagato para marana …",
      "effet": "« … le monde n’est pas éternel, il a une fin, il est sans fin, la vie est ceci, le corps [est cela] … le Tathagata existe et n’existe pas, ni n’existe ni n’existe pas après la mort … » C’est la même liste de questions que celle de Majjhima 63, dans un autre discours. Elle était donc fixée et écrite au Gandhara vers le IIIe siècle. Là, chaque réponse est traitée comme une chose « produite sous conditions, donc passagère ».",
      "sources": [
-      "gandhari-ea",
-      "gretil-an5"
+      "S-2302",
+      "S-2315"
      ]
     }
    ],
@@ -1908,13 +1908,13 @@
    ],
    "effet": "O-079, O-080 et P-009 : le Bouddha de ce texte refuse de dire si le monde est éternel ou non. On ne peut donc citer ce discours ni pour un univers sans début, ni contre. O-090 : la même liste contient « l’âme et le corps sont-ils une seule chose ? », aussi laissée sans réponse ; ce texte n’est donc pas un appui pour le matérialisme, ni pour l’âme séparée. Il rejoint l’idée proposée en M-06 (une explication hors de notre portée), avec une différence : ici la question est jugée inutile pour guérir, pas impossible à résoudre. Un croyant ou un sceptique peut répondre qu’une question peut être importante même si elle ne guérit pas.",
    "sources": [
-    "gretil-mn1",
-    "gretil-an5",
-    "cscd",
-    "gandhari-ea",
-    "ped",
-    "baums",
-    "ati-mn63",
+    "S-2311",
+    "S-2315",
+    "S-2316",
+    "S-2302",
+    "S-2318",
+    "S-2305",
+    "S-2051",
     "S-482",
     "S-485"
    ]
@@ -1946,7 +1946,7 @@
      "lecture": "anu amataggo … ñāṇena anugantvāpi amataggo aviditaggo … Pubbā koṭi na paññāyatīti purimamariyādā na dissati",
      "effet": "Il explique : même en remontant par la connaissance pendant cent ans ou mille ans, le bout reste inconnu ; « la limite d’avant ne se voit pas ». C’est le sens « qu’on ne peut pas connaître », pas « qui n’existe pas ». Il ajoute que le bout d’après ne se voit pas non plus.",
      "sources": [
-      "vri-att"
+      "S-2317"
      ]
     },
     {
@@ -1954,7 +1954,7 @@
      "lecture": "Purimā bhikkhave koṭi na paññāyati avijjāya ‘ito pubbe avijjā nāhosi, atha pacchā sambhavī' ti, evañ c' etaṃ bhikkhave vuccati. Atha ca pana paññāyati ‘idappaccayā avijjā' ti. Avijjam p' ahaṃ bhikkhave sāhāraṃ vadāmi, no anāhāraṃ.",
      "effet": "« On n’aperçoit pas, moines, de premier bout de l’ignorance, en disant : “avant ceci il n’y avait pas d’ignorance, ensuite elle est apparue”. Pourtant on aperçoit que l’ignorance a une condition. » Ici la formule va plus loin : on ne trouve pas de moment où cela aurait commencé.",
      "sources": [
-      "gretil-an5"
+      "S-2315"
      ]
     },
     {
@@ -1962,8 +1962,8 @@
      "lecture": "… yapracaga bhavatriṣ̄na … anaharo ko ya aharo bhavatriṣ̄naya a[vija …]",
      "effet": "« … la soif d’exister a une condition … Quel est l’aliment de la soif d’exister ? L’ig[norance] … » C’est le discours frère d’Anguttara 10.62, où le pali emploie la même formule « on n’aperçoit pas de premier bout ». Cette formule elle-même est dans la partie perdue du manuscrit : elle n’est donc pas attestée ici.",
      "sources": [
-      "gandhari-ea",
-      "gretil-an5"
+      "S-2302",
+      "S-2315"
      ]
     },
     {
@@ -1971,7 +1971,7 @@
      "lecture": "pūrvā prajñāyate koṭir nety uvāca mahāmuniḥ / saṃsāro ’navarāgro hi nāsyādir nāpi paścimam",
      "effet": "« Le grand sage a dit : on n’aperçoit pas de premier bout. Car le cycle est sans bas ni haut, il n’a ni début ni fin. » La tradition sanskrite a remplacé le mot par anavarāgra et l’a compris comme « sans début ». C’est un pas de plus que le pali.",
      "sources": [
-      "gretil-mmk"
+      "S-2323"
      ]
     }
    ],
@@ -2170,15 +2170,15 @@
    ],
    "effet": "On pourrait citer ce texte comme l’affirmation d’un univers « sans commencement ». Il dit moins que cela, de deux façons : il dit qu’on ne VOIT pas de début, et il parle du cycle des vies, pas de l’univers physique. On ne peut donc pas le citer contre P-008 et P-009 comme la preuve qu’une tradition affirme un passé infini. Il ne soutient pas non plus ces arguments : la comparaison des mères traite une suite d’aïeules sans fin visible comme une chose pensable, sans y voir de contradiction, à la différence de P-009 et de N-02. O-079 et O-080 ne sont pas touchés : ce n’est pas un texte de cosmologie.",
    "sources": [
-    "gretil-sn2",
-    "gretil-an5",
-    "cscd",
-    "vri-att",
-    "gandhari-ea",
-    "gretil-mmk",
-    "ped",
-    "baums",
-    "ati-sn15",
+    "S-2312",
+    "S-2315",
+    "S-2316",
+    "S-2317",
+    "S-2302",
+    "S-2323",
+    "S-2318",
+    "S-2305",
+    "S-2052",
     "S-482",
     "S-485"
    ]
@@ -2210,7 +2210,7 @@
      "lecture": "aṅga bhikṣavas tūṣṇīṃ bhavata vyayadharmāḥ sarvasaṃskārāḥ || iyaṃ tatra tathāgatasya paścimā (vācā)",
      "effet": "« Allons, moines, gardez le silence : toutes les choses composées ont pour nature de disparaître. Telle fut la dernière [parole] du Tathagata. » Les deux écoles s’accordent sur « les choses composées disparaissent », mais pas sur le reste : « par l’attention, menez à bien » n’est pas dans le sanskrit. On ne peut donc pas dire que l’exhortation est attestée partout.",
      "sources": [
-      "gretil-mps"
+      "S-2322"
      ]
     },
     {
@@ -2218,9 +2218,9 @@
      "lecture": "aṇica vada saghara upadavayadharmiṇo upajiti niruj̄adi teṣa uvaśamo suho",
      "effet": "« Impermanentes, hélas, [sont] les constructions, elles ont pour nature d’apparaître et de disparaître ; apparues, elles cessent ; leur apaisement [est] le bonheur. » Ce n’est pas la dernière parole, mais le vers que le récit, en pali comme en sanskrit, fait dire au dieu Sakka juste après la mort du Bouddha. Il contient la même idée et presque les mêmes mots (saghara, vayadharmiṇo) : dans tout le corpus de Gandhari.org, la recherche de vayadharma- ne donne que ce vers.",
      "sources": [
-      "gandhari-dhpk",
-      "gretil-mps",
-      "gretil-dn2"
+      "S-2297",
+      "S-2322",
+      "S-2310"
      ]
     }
    ],
@@ -2342,13 +2342,13 @@
    "entrees": [],
    "effet": "aucun argument du dossier. À noter : ces mots ne sont pas une thèse de physique. On ne peut pas les citer à l’appui de N-01 (« l’univers s’use, donc il a commencé ») ni d’O-100 : le texte dit que les choses produites finissent, pas que tout a commencé à un moment donné.",
    "sources": [
-    "gretil-dn2",
-    "cscd",
-    "gretil-mps",
-    "gandhari-dhpk",
-    "gandhari-mps",
-    "ped",
-    "ati-dn16",
+    "S-2310",
+    "S-2316",
+    "S-2322",
+    "S-2297",
+    "S-2304",
+    "S-2318",
+    "S-2034",
     "S-482",
     "S-485"
    ]
@@ -2380,7 +2380,7 @@
      "lecture": "Avijjāpaccayā bhikkhave saṅkhārā || saṅkhārapaccayā viññānaṃ || viññāṇapaccayā nāmarūpaṃ || nāmarūpapaccayā saḷāyatanaṃ || saḷāyatanapaccayā phasso || phassapaccayā vedanā || vedanāpaccayā taṇhā || taṇhapaccayā upādānaṃ || upādānapaccayā bhavo || bhavapaccayā jāti || jātipaccayā jarāmaraṇaṃ soka-parideva-dukkhadomanassupāyāsā sambhavanti || Evam etassa kevalassa dukkhakkhandhassa samudayo hoti",
      "effet": "Texte de référence. Environ quatorze siècles séparent les feuilles d’or des éditions imprimées, et la formule est restée la même. Cela montre une copie très soigneuse, pas que le contenu soit vrai.",
      "sources": [
-      "gretil-sn2"
+      "S-2312"
      ]
     },
     {
@@ -2388,7 +2388,7 @@
      "lecture": "Āvijjāya tveva asesavirāganirodhā saṅkhāranirodho … Evametassakevalassa dumkhakhandhassa nirodho hotī ti",
      "effet": "La chaîne est ensuite dite dans l’autre sens : l’ignorance cesse, donc tout cesse. Les feuilles III et IV sont sur la photo, la V n’y est pas. Non traduit ici.",
      "sources": [
-      "ray"
+      "S-2329"
      ]
     }
    ],
@@ -2562,335 +2562,14 @@
    "effet": "O-032 : le plus ancien texte pali écrit que l’on possède explique l’origine de la souffrance par une suite de conditions, sans parler d’un créateur. Ce silence n’est pas un refus : la chaîne n’explique que la souffrance, pas l’existence de l’univers. P-004 : ce n’est pas une chaîne de causes qui remonte à une première. L’ignorance ouvre la liste sans être dite « première cause ». On ne peut donc pas s’en servir comme d’un argument de la première cause, ni comme d’une réfutation.",
    "sources": [
     "S-485",
-    "ray",
-    "zenodo-khinba",
-    "gretil-sn2",
-    "gretil-an5",
-    "ped",
-    "ati-sn12b"
+    "S-2329",
+    "S-2330",
+    "S-2312",
+    "S-2315",
+    "S-2318",
+    "S-2328"
    ]
   }
  ],
- "sources": [
-  {
-   "cle": "gandhari-dhpk",
-   "reference": "S. Baums et A. Glass, Gandhari.org, « Khotan Dharmapada A » (CKM 77.1), transcription",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gandhari.org/main/viewer/getTextViewer.php?db=gandhari&txtID=2153&multiEd=1&hideTitle=1&catID=1&hAdjustPX=60",
-   "controle": "2026-12-28, CLAUDE, transcription entière téléchargée ; vers 181, 201 et 202 lus, comparés par script au texte cité ; date 100-200 dans la fiche du catalogue. Aucune licence trouvée pour les textes : court passage seulement"
-  },
-  {
-   "cle": "gandhari-dico",
-   "reference": "S. Baums et A. Glass, A Dictionary of Gandhari, Gandhari.org",
-   "domaine": "dictionnaire",
-   "statut": "verifie",
-   "url": "https://gandhari.org/dictionary",
-   "controle": "2026-12-28, CLAUDE, articles lus : manojava (« swift like the mind »), manopuvaṃgama, manosreṭha, vahana, paṃtha, anugami, anatva (« not a self »), abasa, saṃvatadi, labhadi, isparaniṃmida (« created by a lord »)"
-  },
-  {
-   "cle": "gandhari-rs22",
-   "reference": "S. Baums et A. Glass, Gandhari.org, « Senior 22 » (CKM 254.1), transcription avec restitutions",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gandhari.org/main/viewer/getTextViewer.php?db=gandhari&txtID=2341&multiEd=1&hideTitle=1&catID=1&hAdjustPX=60",
-   "controle": "2026-12-28, CLAUDE, lignes 8 à 24 lues, comparées par script au texte cité ; signes de restitution expliqués dans la préface du dictionnaire"
-  },
-  {
-   "cle": "sydney-rs22",
-   "reference": "M. Allon, S. Majcher et I. McCrabb, « Aṇatvalakṣaṇa Sutra », Journal of Gandharan Buddhist Texts, 2020, édition en ligne, université de Sydney",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gandhari-texts.sydney.edu.au/s/gbt/item/25",
-   "controle": "2026-12-28, CLAUDE, notice, photo du rouleau, transposition en sanskrit et traduction lues ; le fichier de signes ne distingue pas lu et restitué, d’où le recours à Gandhari.org ; la page de la revue (DOI 10.30722/JGBT.2020.001) refuse l’accès (403)"
-  },
-  {
-   "cle": "sydney-senior",
-   "reference": "Université de Sydney, Gandharan Buddhist Texts, « The Robert Senior Collection »",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://gandhari-texts.sydney.edu.au/s/gbt/item-set/7",
-   "controle": "2026-12-28, CLAUDE, page lue : inscription du pot « année 12 », date proposée vers 140 de notre ère, étude au carbone 14 citée (Allon et autres 2006)"
-  },
-  {
-   "cle": "gandhari-ea",
-   "reference": "S. Baums et A. Glass, Gandhari.org, « Ekottarikāgama » (CKM 99.1) et « Hirayama 18 » (CKM 67), transcriptions d’après Jantrasrisalai, Lenz, Lin et Salomon 2016",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gandhari.org/main/viewer/getTextViewer.php?db=gandhari&txtID=2143&multiEd=1&hideTitle=1&catID=1&hAdjustPX=60",
-   "controle": "2026-12-28, CLAUDE, les deux transcriptions lues (la seconde a le numéro 2175) : « n evi iśvaranirmito ◦ dharma praticaü- », fragments 7 et 9 ; date 200-300 au catalogue ; l’édition de 2016 n’a pas pu être ouverte pour ces fragments"
-  },
-  {
-   "cle": "gandhari-nirdesa",
-   "reference": "S. Baums et A. Glass, Gandhari.org, « Nirdeśa 2 (BL 9) » (CKM 4.4), transcription",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gandhari.org/main/viewer/getTextViewer.php?db=gandhari&txtID=2085&multiEd=1&hideTitle=1&catID=1&hAdjustPX=60",
-   "controle": "2026-12-28, CLAUDE, ligne 114 lue : aṇica, dukha, aṇatva ; date 1-100 au catalogue"
-  },
-  {
-   "cle": "gandhari-mps",
-   "reference": "S. Baums et A. Glass, Gandhari.org, « Mahāparinirvāṇa-sūtra » (CKM 66.1), transcription d’après Allon et Salomon 2000",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gandhari.org/main/viewer/getTextViewer.php?db=gandhari&txtID=2142&multiEd=1&hideTitle=1&catID=1&hAdjustPX=60",
-   "controle": "2026-12-28, CLAUDE, tous les fragments parcourus : les dernières paroles n’y sont pas"
-  },
-  {
-   "cle": "baums",
-   "reference": "S. Baums, « Canon and Commentary in the Earliest Buddhist Manuscripts », Oxford Research Encyclopedia of Religion, 2022",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://stefanbaums.com/publications/baums_2022_2.pdf",
-   "controle": "2026-12-28, CLAUDE, p. 1 à 6 lues : liste des textes canoniques connus en gandhari, recueil par recueil ; trois Dharmapada ; doute sur l’existence d’un Udana écrit"
-  },
-  {
-   "cle": "gretil-dhp",
-   "reference": "Dhammapada, éd. O. von Hinüber et K. R. Norman, Pali Text Society, 1995, saisie GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/dhampdpu.htm",
-   "controle": "2026-12-28, CLAUDE, vers 1 et 2 lus. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
-  },
-  {
-   "cle": "gretil-ud",
-   "reference": "Udāna, éd. P. Steinthal, Pali Text Society, 1885, saisie GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/udana_pu.htm",
-   "controle": "2026-12-28, CLAUDE, p. 80-81 lues, avec les notes de la version annotée. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
-  },
-  {
-   "cle": "gretil-iti",
-   "reference": "Itivuttaka, éd. E. Windisch, Pali Text Society, saisie GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/itivutpu.htm",
-   "controle": "2026-12-28, CLAUDE, discours 43 lu. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
-  },
-  {
-   "cle": "gretil-dn1",
-   "reference": "Dīgha-Nikāya I, éd. T. W. Rhys Davids et J. E. Carpenter, Pali Text Society, 1890, saisie GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/1_digh/dighn1pu.htm",
-   "controle": "2026-12-28, CLAUDE, p. 17-19 et 221-222 lues, avec les notes de la version annotée. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
-  },
-  {
-   "cle": "gretil-dn2",
-   "reference": "Dīgha-Nikāya II, éd. T. W. Rhys Davids et J. E. Carpenter, Pali Text Society, 1903, saisie GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/1_digh/dighn2pu.htm",
-   "controle": "2026-12-28, CLAUDE, p. 155-156 lues, avec la version annotée. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
-  },
-  {
-   "cle": "gretil-mn1",
-   "reference": "Majjhima-Nikāya I, éd. V. Trenckner, Pali Text Society, 1888, saisie GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/2_majjh/majjn1pu.htm",
-   "controle": "2026-12-28, CLAUDE, discours 63 lu, p. 426-431. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
-  },
-  {
-   "cle": "gretil-sn2",
-   "reference": "Saṃyutta-Nikāya II, éd. L. Feer, Pali Text Society, 1888, saisie GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyu2pu.htm",
-   "controle": "2026-12-28, CLAUDE, discours 12.1, 12.15 et 15.1 lus, avec les notes de la version annotée. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
-  },
-  {
-   "cle": "gretil-sn3",
-   "reference": "Saṃyutta-Nikāya III, éd. L. Feer, Pali Text Society, 1890, saisie GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyu3pu.htm",
-   "controle": "2026-12-28, CLAUDE, discours 22.59 lu, p. 66-67. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
-  },
-  {
-   "cle": "gretil-an1",
-   "reference": "Aṅguttara-Nikāya I, éd. R. Morris, Pali Text Society, 1885, saisie GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/4_angu/angut1pu.htm",
-   "controle": "2026-12-28, CLAUDE, discours 3.61, p. 173-175 lues, avec les notes de la version annotée. Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
-  },
-  {
-   "cle": "gretil-an5",
-   "reference": "Aṅguttara-Nikāya V, éd. E. Hardy, Pali Text Society, 1900, saisie GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/4_angu/angut5pu.htm",
-   "controle": "2026-12-28, CLAUDE, débuts des discours 10.61 et 10.62 lus, et le début de 10.93 (questions posées à Anathapindika). Usage : CC BY-SA 4.0 (Pali Text Society et Dhammakaya Foundation, 2015), travail savant."
-  },
-  {
-   "cle": "cscd",
-   "reference": "Chaṭṭha Saṅgāyana Tipiṭaka (sixième concile), Vipassana Research Institute, tipitaka.org, textes",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://tipitaka.org/romn/",
-   "controle": "2026-12-28, CLAUDE, les neuf passages palis relus dans cette édition et comparés à la PTS. Le site encourage l’usage pour la recherche et demande d’être cité ; pas de licence libre trouvée"
-  },
-  {
-   "cle": "vri-att",
-   "reference": "Chaṭṭha Saṅgāyana, tipitaka.org, anciens commentaires (Aṭṭhakathā) de l’Udana, du Samyutta 15 et de l’Anguttara 3",
-   "domaine": "commentaire ancien",
-   "statut": "verifie",
-   "url": "https://tipitaka.org/romn/cscd/s0503a.att8.xml",
-   "controle": "2026-12-28, CLAUDE, explications lues d’ajātaṃ (Udana 8.3), d’anamatagga (fichier s0302a.att3) et d’issaranimmānahetu (fichier s0402a.att25)"
-  },
-  {
-   "cle": "ped",
-   "reference": "T. W. Rhys Davids et W. Stede, The Pali Text Society’s Pali-English Dictionary, université de Chicago (DSAL)",
-   "domaine": "dictionnaire",
-   "statut": "verifie",
-   "url": "https://dsal.uchicago.edu/dictionaries/pali/",
-   "controle": "2026-12-28, CLAUDE, environ 170 articles lus, dont anamatagga, issara, nimmāna, nissaraṇa, mano (manomaya, manojava), attan, sañjitar, sankhāra, appamāda, paññāyati"
-  },
-  {
-   "cle": "gretil-patna",
-   "reference": "Dharmapada de Patna, éd. M. Cone, Journal of the Pali Text Society 13, 1989, saisie GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_patna-dharmapada.txt",
-   "controle": "2026-12-28, CLAUDE, vers 1 et 2 lus, avec le renvoi à l’Udanavarga. Usage : CC BY-NC-SA 4.0."
-  },
-  {
-   "cle": "gretil-uv",
-   "reference": "Udānavarga, éd. F. Bernhard, 1965, saisie GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_udAnavarga.txt",
-   "controle": "2026-12-28, CLAUDE, vers 26,20 à 26,25, 31,23 et 31,24 lus. Usage : CC BY-NC-SA 4.0."
-  },
-  {
-   "cle": "gretil-nidsa",
-   "reference": "Nidānasaṃyukta, éd. C. Tripathi, Sanskrittexte aus den Turfanfunden 8, 1962, saisie GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_nidAnasaMyukta.txt",
-   "controle": "2026-12-28, CLAUDE, sutra 19 (Katyayana) lu en entier. Usage : CC BY-NC-SA 4.0."
-  },
-  {
-   "cle": "gretil-mps",
-   "reference": "Mahāparinirvāṇasūtra, éd. E. Waldschmidt, 1950-1951, saisie GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mahAparinirvANasUtra.txt",
-   "controle": "2026-12-28, CLAUDE, paragraphes 42.5 à 44.6 lus ; 42.11 est donné sans parenthèses, donc lu dans les manuscrits. Usage : CC BY-NC-SA 4.0."
-  },
-  {
-   "cle": "gretil-mmk",
-   "reference": "Nāgārjuna, Mūlamadhyamakakārikā, saisie GRETIL",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_nAgArjuna-mUlamadhyamakakArikA.txt",
-   "controle": "2026-12-28, CLAUDE, vers 11,1 et 15,7 lus. Usage : CC BY-NC-SA 4.0."
-  },
-  {
-   "cle": "comparatif",
-   "reference": "Ānandajoti Bhikkhu, A Comparative Edition of the Dhammapada, chapitre 1, ancient-buddhist-texts.net",
-   "domaine": "texte ancien",
-   "statut": "verifie",
-   "url": "https://ancient-buddhist-texts.net/Buddhist-Texts/C3-Comparative-Dhammapada/CD-01-Yamaka.htm",
-   "controle": "2026-12-28, CLAUDE, les deux premiers vers lus côte à côte : manomayā en pali, manojavā ou maṇojava à Patna, en gandhari et en sanskrit"
-  },
-  {
-   "cle": "rockhill",
-   "reference": "W. W. Rockhill, Udânavarga, traduit du tibétain, Trübner, 1883",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://archive.org/details/udnavargacolle00bkah",
-   "controle": "2026-12-28, CLAUDE, chapitre 31, vers 23 et 24 lus dans le texte numérisé"
-  },
-  {
-   "cle": "ati-dhp",
-   "reference": "Thanissaro Bhikkhu, Dhammapada 1, Access to Insight, 1997",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.01.than.html",
-   "controle": "2026-12-28, CLAUDE, vers 1 et 2 lus. Usage : CC BY-NC 4.0 ; moins de 15 mots cités."
-  },
-  {
-   "cle": "ati-ud",
-   "reference": "Thanissaro Bhikkhu, Udana 8.3, Access to Insight, 2012",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/kn/ud/ud.8.03.than.html",
-   "controle": "2026-12-28, CLAUDE, traduction et note 1 lues. Usage : CC BY-NC 4.0 ; moins de 15 mots cités."
-  },
-  {
-   "cle": "ati-dn1",
-   "reference": "Bhikkhu Bodhi, Brahmajala Sutta (Digha 1), Access to Insight, 2010",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.01.0.bodh.html",
-   "controle": "2026-12-28, CLAUDE, passage sur Brahma lu. Usage : moins de 15 mots cités"
-  },
-  {
-   "cle": "ati-an3",
-   "reference": "Thanissaro Bhikkhu, Tittha Sutta (Anguttara 3.61), Access to Insight",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/an/an03/an03.061.than.html",
-   "controle": "2026-12-28, CLAUDE, partie sur le créateur lue. Usage : moins de 15 mots cités"
-  },
-  {
-   "cle": "ati-sn12",
-   "reference": "Thanissaro Bhikkhu, Kaccayanagotta Sutta (Samyutta 12.15), Access to Insight",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.015.than.html",
-   "controle": "2026-12-28, CLAUDE, traduction lue. Usage : moins de 15 mots cités"
-  },
-  {
-   "cle": "ati-sn12b",
-   "reference": "Thanissaro Bhikkhu, Samyutta 12.2, Access to Insight",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html",
-   "controle": "2026-12-28, CLAUDE, début de la chaîne lu. Usage : moins de 15 mots cités"
-  },
-  {
-   "cle": "ati-mn63",
-   "reference": "Thanissaro Bhikkhu, Cula-Malunkyovada Sutta (Majjhima 63), Access to Insight",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/mn/mn.063.than.html",
-   "controle": "2026-12-28, CLAUDE, passage de la flèche lu. Usage : moins de 15 mots cités"
-  },
-  {
-   "cle": "ati-sn15",
-   "reference": "Thanissaro Bhikkhu, Assu Sutta (Samyutta 15.3), Access to Insight, 1997",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/sn/sn15/sn15.003.than.html",
-   "controle": "2026-12-28, CLAUDE, formule d’ouverture lue ; le discours 15.1 n’est pas sur ce site (pages essayées : 404). Usage : CC BY-NC 4.0 ; moins de 15 mots cités."
-  },
-  {
-   "cle": "ati-dn16",
-   "reference": "Sister Vajira et F. Story, Maha-parinibbana Sutta (Digha 16), Access to Insight",
-   "domaine": "traduction",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html",
-   "controle": "2026-12-28, CLAUDE, dernières paroles lues. Usage : moins de 15 mots cités"
-  },
-  {
-   "cle": "ray",
-   "reference": "N. R. Ray, An Introduction to the Study of Theravada Buddhism in Burma, université de Calcutta, 1946, p. 37-44",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://archive.org/details/in.ernet.dli.2015.24219",
-   "controle": "2026-12-28, CLAUDE, p. 37, 38 et 44 lues sur l’image des pages : transcription des feuilles d’or d’après U Lu Pe Win (rapport de 1938-1939) ; p. 39-40 lues dans le texte numérisé"
-  },
-  {
-   "cle": "zenodo-khinba",
-   "reference": "Sri Ksetra, Bago, Myanmar. Materials from the Khin Ba Mound, jeu de photos, Zenodo 22306300",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://zenodo.org/records/22306300",
-   "controle": "2026-12-28, CLAUDE, photo « Sutra folios » ouverte : feuilles I à IV, signes comptés et comparés à la transcription. Usage : CC BY 4.0"
-  }
- ]
+ "sources": []
 }

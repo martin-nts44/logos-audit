@@ -42,7 +42,7 @@
     "note": "C'est O-080, avec d'autres articles. L'orateur est prudent : il dit que le débat est ouvert, pas que l'univers est éternel. Mais l'article dont il lit la première phrase conclut contre les modèles stables qu'il présente : voir les faits contrôlés."
    },
    "sources": [
-    "damour-vilenkin",
+    "S-2101",
     "S-240"
    ]
   },
@@ -67,7 +67,7 @@
    "sources": [
     "S-360",
     "S-240",
-    "aguirre-gratton"
+    "S-2107"
    ]
   },
   {
@@ -89,8 +89,8 @@
     "note": "La réponse de O-079 contient cette idée avec Thomas d'Aquin : un monde sans commencement mais créé ne serait pas contradictoire. La remarque sert les deux camps. Elle retire une preuve au croyant, et elle retire aussi à l'incroyant l'espoir de réfuter Dieu par un univers éternel."
    },
    "sources": [
-    "ellis-uct",
-    "ellis-iai"
+    "S-2104",
+    "S-2105"
    ]
   },
   {
@@ -112,7 +112,7 @@
     "note": "La réplique de O-082 donne la même raison pour le multivers : l'idée vient de théories proposées pour d'autres motifs. L'argument est bon contre une accusation d'intention, qui est la thèse de V-04-a17. L'exemple choisi est mal adapté : dans ce modèle, la paire d'univers sort de rien, elle n'existe pas depuis toujours."
    },
    "sources": [
-    "boyle-cpt"
+    "S-2108"
    ]
   },
   {
@@ -134,7 +134,7 @@
     "note": "C'est la réponse à N-02 (on ne peut pas traverser un passé infini), qui avait déjà été jugé absent des 225 entrées. P-009 parle de l'hôtel infini et des Faucheurs, pas de cette traversée, et sa réplique (aucun effet ne dépendrait d'une infinité de causes) ne touche pas la remarque de Russell. La réponse de P-004 dit seulement qu'une chaîne infinie n'est pas contradictoire. Point faible : dire qu'un temps infini suffit suppose qu'un temps infini a pu s'écouler, ce qui est justement discuté. L'argument montre donc que la preuve échoue, pas que le passé est infini."
    },
    "sources": [
-    "russell-1914",
+    "S-2109",
     "S-499",
     "S-500"
    ]
@@ -179,9 +179,9 @@
     "note": "Hésitation entre nouveau et présent. O-080 dit que le Big Bang n'est pas forcément le début de tout, ce qui est la moitié physique de l'argument. L'autre moitié n'est dans aucune entrée : le matérialisme ancien prédisait des mondes qui commencent, donc un début observé ne le réfute pas. Cela répond à V-04-a08, où un auteur du livre dit qu'un début absolu ferait tomber le matérialisme. Limite : un début absolu, s'il était prouvé, resterait un problème pour cette pensée. Dire qu'ils avaient « prédit » le Big Bang est exagéré."
    },
    "sources": [
-    "hippolyte",
-    "epicure-herodote",
-    "lucrece",
+    "S-2110",
+    "S-2111",
+    "S-2112",
     "S-242"
    ]
   },
@@ -267,7 +267,7 @@
     "note": "Le raisonnement est dans la réponse de P-028 : Robert Wald cherche la loi qui fixerait l'état de départ. La réplique de P-028 y répond aussi pour les constantes : une loi inconnue déplace la question, car il faut dire pourquoi cette loi permet la vie. P-027, qui porte sur les constantes, ne mentionne pas cette piste ; il pourrait renvoyer à P-028."
    },
    "sources": [
-    "einstein-constantes",
+    "S-2113",
     "S-028"
    ]
   },
@@ -290,7 +290,7 @@
    },
    "sources": [
     "S-028",
-    "tegmark-2003"
+    "S-2114"
    ]
   },
   {
@@ -335,7 +335,7 @@
     "note": "Même conclusion que O-082, avec une réponse en plus à un reproche que l'entrée ne traite pas : la complexité du multivers. L'idée de départ (l'ensemble est plus court à décrire qu'un de ses éléments) est dans la réponse de O-075, mais elle y sert à défendre Dieu. Elle pourrait changer la comparaison entre les deux hypothèses. Points faibles : il s'agit d'une simplicité de description, pas du nombre de choses qui existent ; elle ne vaut que pour le niveau 4, le plus spéculatif ; et Tegmark dit que la bonne mesure de la complexité n'est pas évidente. L'image du zéro n'est pas une preuve : écrire A - B = 0 ne rend pas A égal à zéro."
    },
    "sources": [
-    "tegmark-2003"
+    "S-2114"
    ]
   }
  ],
@@ -347,9 +347,9 @@
    "constat": "imprecis",
    "explication": "La phrase lue par l'orateur existe : c'est la première phrase d'un article de Damour et Vilenkin (2019). Mais elle ouvre un article qui conclut le contraire : pour l'univers oscillant étudié, il n'existe pas d'état quantique stable. En 2012, Mithani et Vilenkin jugeaient déjà que l'univers émergent, statique au départ, ne peut pas durer depuis toujours. Des modèles éternels sont bien étudiés et le débat reste ouvert, mais l'orateur ne dit pas que sa source est contre eux.",
    "sources": [
-    "damour-vilenkin",
-    "mithani-vilenkin",
-    "willeime-bgv"
+    "S-2101",
+    "S-2102",
+    "S-2103"
    ]
   },
   {
@@ -370,9 +370,9 @@
    "constat": "imprecis",
    "explication": "Ellis est bien quaker et cosmologiste. En 2004, dans la même déclaration publique, il se dit quaker et présente un modèle d'univers qui existe depuis toujours : les deux allaient donc ensemble pour lui. Le texte de 2018 n'a pas été retrouvé. Dans un entretien pour le site iai.tv, il est plus réservé : on ne sait pas si l'univers a commencé, et un passé infini ne pourrait jamais être prouvé. Le nom de famille manque dans les sous-titres ; il est déduit de « quaker » et de « cosmologiste ».",
    "sources": [
-    "ellis-uct",
-    "ellis-iai",
-    "ellis-maartens"
+    "S-2104",
+    "S-2105",
+    "S-2106"
    ]
   },
   {
@@ -382,7 +382,7 @@
    "constat": "imprecis",
    "explication": "Aguirre et Gratton (2003) décrivent bien un univers sans commencement en deux régions, qui échappe aux théorèmes. Mais ils expliquent que la flèche du temps s'inverse d'une région à l'autre, si bien que les deux s'étendent pour ceux qui y vivent. Et la surface qui les sépare n'est pas notre Big Bang : des bulles semblables à notre univers se forment à l'intérieur de l'espace en inflation. L'orateur a pu montrer un autre article ; le nom est mal transcrit.",
    "sources": [
-    "aguirre-gratton"
+    "S-2107"
    ]
   },
   {
@@ -392,7 +392,7 @@
    "constat": "imprecis",
    "explication": "Boyle, Finn et Turok ont bien proposé en 2018 une paire formée d'un univers et d'un anti-univers, avec une asymétrie opposée de chaque côté du Big Bang. Mais dans leur article, cette paire sort de rien. Ce modèle ne soutient donc pas un univers qui existe depuis toujours, alors qu'il est cité ici pour justifier ce type de structure.",
    "sources": [
-    "boyle-cpt"
+    "S-2108"
    ]
   },
   {
@@ -402,7 +402,7 @@
    "constat": "exact",
    "explication": "Le passage est dans Our Knowledge of the External World (1914). Russell ajoute que Kant prouve au mieux ceci : un monde sans début aurait déjà existé pendant un temps infini. Une nuance sur Kant : il donne aussi la preuve inverse, un monde sans commencement, pour montrer que la raison ne peut pas trancher. Il ne défend donc pas simplement l'argument des auteurs du livre, ce que la description de la vidéo reconnaît en partie.",
    "sources": [
-    "russell-1914"
+    "S-2109"
    ]
   },
   {
@@ -412,9 +412,9 @@
    "constat": "exact",
    "explication": "Démocrite, d'après Hippolyte : des mondes en nombre infini, dont certains naissent pendant que d'autres se détruisent. Épicure, lettre à Hérodote : l'univers a toujours été tel qu'il est, mais les mondes se forment et se défont. Lucrèce, livre V : un seul jour livrera la mer, la terre et le ciel à la ruine. Démocrite n'est connu ici que par un auteur chrétien plus tardif.",
    "sources": [
-    "hippolyte",
-    "epicure-herodote",
-    "lucrece"
+    "S-2110",
+    "S-2111",
+    "S-2112"
    ]
   },
   {
@@ -424,7 +424,7 @@
    "constat": "exact",
    "explication": "Dans ses notes autobiographiques de 1949, Einstein écrit qu'il n'y a pas de constantes arbitraires dans les lois fondamentales. Deux nuances. Il parle de nombres sans unité ; la vitesse de la lumière et la constante de Planck, citées par l'orateur, disparaissent par un simple choix d'unités. Et il présente cette idée comme une confiance personnelle, pas comme un résultat. Lu dans un article qui cite le passage, pas dans le livre.",
    "sources": [
-    "einstein-constantes"
+    "S-2113"
    ]
   },
   {
@@ -434,7 +434,7 @@
    "constat": "exact",
    "explication": "Dans Parallel Universes (2003), Tegmark décrit les quatre niveaux et écrit que le quatrième n'a pour ainsi dire aucune complexité algorithmique. Il s'en sert, comme l'orateur, contre le reproche fait au nom du rasoir d'Ockham. Il ajoute deux réserves absentes de la vidéo : la complexité dépend de la façon de coder les structures, et le problème de mesure est « grave » pour les niveaux 2 à 4.",
    "sources": [
-    "tegmark-2003"
+    "S-2114"
    ]
   }
  ],
@@ -500,119 +500,5 @@
    "effet": "V-22-a14 en dépend ; la suite (« toutes égal à zéro ») le confirme"
   }
  ],
- "limites": "Un seul orateur, sans contradicteur : les thèses du livre sont résumées par leur adversaire. Le livre lui-même n'a pas été ouvert ; pour ce que disent ses auteurs, voir V-03 et V-04. L'orateur montre des articles à l'écran sans toujours les nommer. Deux noms propres sont déduits (Ellis, Aguirre), et l'année 2018 donnée pour Ellis n'a pas été confirmée. N'ont pas été comptés comme arguments : l'affirmation que les croyants préfèrent un mystère à une explication (15:24), qui prête une intention, et la phrase disant que seul le Dieu de Spinoza serait rationnel (13:41), donnée sans raison. Non contrôlés : le détail des calculs de Vilenkin sur l'inflation et la comparaison avec le taoïsme. La taille de 90 milliards d'années-lumière est correcte à peu près (93 selon S-242). L'orateur l'appelle « volume de Hubble », comme Tegmark.",
- "sources": [
-  {
-   "cle": "damour-vilenkin",
-   "reference": "T. Damour, A. Vilenkin, « Quantum instability of an oscillating universe », arXiv 1907.04029 v2, 9 octobre 2019",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/1907.04029",
-   "controle": "2026-12-28, CLAUDE, résumé, introduction et conclusion lus dans le PDF : première phrase citée dans la vidéo ; conclusion, pas d'état quantique stationnaire pour un univers oscillant (T-10, V-22)"
-  },
-  {
-   "cle": "mithani-vilenkin",
-   "reference": "A. Mithani, A. Vilenkin, « Did the universe have a beginning? », arXiv 1204.4658, 2012",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/1204.4658",
-   "controle": "2026-12-28, CLAUDE, résumé et conclusion lus : inflation éternelle et modèle cyclique incomplets vers le passé, univers émergent instable au sens quantique (T-10, V-22)"
-  },
-  {
-   "cle": "willeime-bgv",
-   "reference": "C. Willeime, page « Non ! le théorème BGV ne prouve pas que l'univers a forcément une origine »",
-   "domaine": "philosophie",
-   "statut": "verifie",
-   "url": "https://www.willeime.com/big-bang2.htm",
-   "controle": "2026-12-28, CLAUDE, page de l'orateur lue : cite la première phrase de Damour et Vilenkin, sans dire la conclusion de l'article (T-10, V-22)"
-  },
-  {
-   "cle": "ellis-uct",
-   "reference": "G. Ellis, « Science and religion: pivotal debate of our time », University of Cape Town News, 23 mars 2004",
-   "domaine": "science et religion",
-   "statut": "verifie",
-   "url": "https://news.uct.ac.za/article/-2004-03-23-science-and-religion-pivotal-debate-of-our-time",
-   "controle": "2026-12-28, CLAUDE, début de la déclaration lu : quaker depuis 1974, modèle « éternel » qui a existé depuis toujours (T-10, V-22)"
-  },
-  {
-   "cle": "ellis-iai",
-   "reference": "G. Ellis, entretien avec A. Papazoglou, « The deep puzzle of the infinite universe », iai.tv",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://iai.tv/articles/george-ellis-we-cant-know-if-the-universe-had-a-beginning-auid-2298",
-   "controle": "2026-12-28, CLAUDE, passages lus : on ne sait pas si l'univers a commencé, un temps infini ne pourrait pas être prouvé (T-10, V-22)"
-  },
-  {
-   "cle": "ellis-maartens",
-   "reference": "G. Ellis, R. Maartens, « The Emergent Universe: inflationary cosmology with no singularity », arXiv gr-qc/0211082",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/gr-qc/0211082",
-   "controle": "2026-12-28, CLAUDE, résumé lu : univers fermé, statique au départ, sans singularité ni commencement du temps (T-10, V-22)"
-  },
-  {
-   "cle": "aguirre-gratton",
-   "reference": "A. Aguirre, S. Gratton, « Inflation without a beginning: a null boundary proposal », arXiv gr-qc/0301042, 2003",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/gr-qc/0301042",
-   "controle": "2026-12-28, CLAUDE, résumé et passages sur la flèche du temps lus dans le PDF : deux régions, flèches opposées, toutes deux en expansion au sens physique ; pas de singularité initiale (T-10, V-22)"
-  },
-  {
-   "cle": "boyle-cpt",
-   "reference": "L. Boyle, K. Finn, N. Turok, « CPT-Symmetric Universe », arXiv 1803.08928, 2018",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/1803.08928",
-   "controle": "2026-12-28, CLAUDE, résumé et passage sur l'asymétrie lus : paire univers et anti-univers sortant de rien, asymétrie matière-antimatière opposée de chaque côté (T-10, V-22)"
-  },
-  {
-   "cle": "russell-1914",
-   "reference": "B. Russell, Our Knowledge of the External World, 1914, leçon VI, Project Gutenberg",
-   "domaine": "philosophie",
-   "statut": "verifie",
-   "url": "https://www.gutenberg.org/cache/epub/37090/pg37090.txt",
-   "controle": "2026-12-28, CLAUDE, passage sur la première antinomie de Kant lu en entier : série infinie, temps fini, les deux preuves de Kant (T-10, V-22)"
-  },
-  {
-   "cle": "hippolyte",
-   "reference": "Hippolyte, Réfutation de toutes les hérésies, livre I, sur Démocrite, trad. anglaise, Bibliothek der Kirchenväter",
-   "domaine": "philosophie antique",
-   "statut": "verifie",
-   "url": "https://bkv.unifr.ch/en/works/cpg-1899/versions/the-refutation-of-all-heresies/divisions/16",
-   "controle": "2026-12-28, CLAUDE, chapitre sur Démocrite lu : mondes infinis, les uns naissent, les autres se détruisent en se heurtant (T-10, V-22)"
-  },
-  {
-   "cle": "epicure-herodote",
-   "reference": "Épicure, Lettre à Hérodote, trad. anglaise, copie de cours de S. Naragon (Manchester University)",
-   "domaine": "philosophie antique",
-   "statut": "verifie",
-   "url": "https://users.manchester.edu/Facstaff/SSNaragon/Online/texts/316/Epicurus,%20LetterHerodotus.pdf",
-   "controle": "2026-12-28, CLAUDE, passages lus : l'univers a toujours été tel qu'il est, les mondes se forment et se dissolvent (T-10, V-22)"
-  },
-  {
-   "cle": "lucrece",
-   "reference": "Lucrèce, De la nature des choses, livre V, trad. anglaise W. E. Leonard, Project Gutenberg",
-   "domaine": "philosophie antique",
-   "statut": "verifie",
-   "url": "https://www.gutenberg.org/cache/epub/785/pg785.txt",
-   "controle": "2026-12-28, CLAUDE, début du livre V lu : un seul jour livrera à la ruine la mer, la terre et le ciel (T-10, V-22)"
-  },
-  {
-   "cle": "einstein-constantes",
-   "reference": "G. Cohen-Tannoudji, « Lambda, the Fifth Foundational Constant Considered by Einstein », arXiv 1802.08317, qui cite les Autobiographical Notes d'Einstein (1949)",
-   "domaine": "histoire des sciences",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/1802.08317",
-   "controle": "2026-12-28, CLAUDE, citation lue dans le PDF : pas de constante arbitraire sans unité, principe fondé sur la confiance en la simplicité de la nature ; livre d'Einstein non ouvert (T-10, V-22)"
-  },
-  {
-   "cle": "tegmark-2003",
-   "reference": "M. Tegmark, « Parallel Universes », arXiv astro-ph/0302131, 2003",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://arxiv.org/abs/astro-ph/0302131",
-   "controle": "2026-12-28, CLAUDE, résumé et section finale lus dans le PDF : quatre niveaux, réponse au rasoir d'Ockham, niveau 4 presque sans complexité algorithmique, problème de mesure (T-10, V-22)"
-  }
- ]
+ "limites": "Un seul orateur, sans contradicteur : les thèses du livre sont résumées par leur adversaire. Le livre lui-même n'a pas été ouvert ; pour ce que disent ses auteurs, voir V-03 et V-04. L'orateur montre des articles à l'écran sans toujours les nommer. Deux noms propres sont déduits (Ellis, Aguirre), et l'année 2018 donnée pour Ellis n'a pas été confirmée. N'ont pas été comptés comme arguments : l'affirmation que les croyants préfèrent un mystère à une explication (15:24), qui prête une intention, et la phrase disant que seul le Dieu de Spinoza serait rationnel (13:41), donnée sans raison. Non contrôlés : le détail des calculs de Vilenkin sur l'inflation et la comparaison avec le taoïsme. La taille de 90 milliards d'années-lumière est correcte à peu près (93 selon S-242). L'orateur l'appelle « volume de Hubble », comme Tegmark."
 }

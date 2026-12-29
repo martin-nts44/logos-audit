@@ -125,7 +125,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, divergence :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle met dans le texte « When God began to create the heavens and the earth » et l’autre lecture en note. La NET Bible fait le choix inverse. Les deux lectures sont donc défendues par des savants ; ni les lettres ni le témoin ancien ne les départagent.
 - **Confiance moyenne :** Le texte est sûr : deux rouleaux, le Samaritain et le codex de Leningrad s’accordent. La construction de la première phrase reste ouverte.
 - **Effet sur le dossier (O-096, O-078, P-026) :** P-026 : le verset ne prouve pas à lui seul un commencement absolu, car la lecture « quand Dieu commença à créer » est possible. Dans l’autre sens, cette lecture n’oblige pas à dire que la matière existait depuis toujours : le texte n’en parle pas. O-078 : le mot « rien » n’est pas dans ces versets ; l’idée de création à partir de rien doit être défendue par d’autres textes. O-096 : la traduction ne change rien au désaccord sur l’ordre et la durée.
-- **Sources :** dss-abegg, oshb, iaa-fiches, dates-dseb, bdb-sefaria, gesenius-130, nrsvue, net-notes
+- **Sources :** S-2239, S-2240, S-2246, S-2248, S-2257, S-2259, S-2261, S-2262
 
 ### L-002 Genèse 1,6-8
 
@@ -142,7 +142,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle traduit « Let there be a dome in the midst of the waters ». La NET Bible met « expanse » et parle d’air sous pression, tout en notant que des poètes bibliques voyaient quelque chose de dur et brillant.
 - **Confiance moyenne :** Rouleau ancien bien lisible, texte identique partout, sens du mot appuyé par la racine, les autres emplois et la plus ancienne traduction. Réserve : le mot n’affirme pas la dureté à lui seul. Abaissée de « élevée » à « moyenne » après le contrôle : le second traducteur lit autrement le mot dont dépend l’argument.
 - **Effet sur le dossier (O-125, O-096) :** O-125 : l’objection garde sa force, sans être démontrée par ce mot seul, puisque le second traducteur choisit « étendue ». Le mot, le contexte et la Septante vont vers une voûte ferme qui retient de l’eau ; « atmosphère » n’est pas une traduction naturelle. La réponse de Paul Seely (la voûte était bien crue solide, mais le texte enseigne autre chose) n’est pas touchée. O-096 : rien de nouveau.
-- **Sources :** dss-abegg, oshb, iaa-fiches, dates-dseb, bdb-sefaria, nrsvue, net-notes
+- **Sources :** S-2239, S-2240, S-2246, S-2248, S-2257, S-2261, S-2262
 
 ### L-003 Genèse 2,7
 
@@ -159,7 +159,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle dit « the man became a living being ». La note de la NET Bible dit aussi que l’expression sert pour les animaux et pour les humains.
 - **Confiance moyenne :** Mots courants et sens clair, texte grec et samaritain d’accord. Mais le seul témoin hébreu lisible du verset entier date de 1008 environ.
 - **Effet sur le dossier (O-090, O-098, O-097) :** O-090 et O-098 : ce verset ne dit pas que l’homme reçoit une âme séparable du corps. Il devient un être vivant, comme les animaux. L’objection contre une âme immatérielle ne touche donc pas ce texte, et la réponse « l’espérance chrétienne porte sur la résurrection du corps » s’en trouve appuyée. Dans l’autre sens, on ne peut pas citer ce verset pour prouver une âme immortelle. Argument proposé M-08 (« Adam est le premier homme à avoir reçu une âme », lié à O-097) : le mot nefesh ne porte pas cette idée ici ; le don propre à l’homme dans ce récit est le souffle venu de Dieu.
-- **Sources :** oshb, S-406, S-407, bdb-sefaria, mam, nrsvue, S-269
+- **Sources :** S-2240, S-406, S-407, S-2257, S-2260, S-2261, S-269
 
 ### L-004 Genèse 2,19
 
@@ -176,7 +176,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle dit « out of the ground the Lord God formed every animal ». D’autres versions, comme la NIV citée par la note de la NET Bible, mettent « had formed ».
 - **Confiance moyenne :** Forme du verbe claire et appuyée par trois autres témoins anciens. Mais le seul texte hébreu complet lisible date de 1008 environ, et quelques grammairiens admettent l’autre lecture.
 - **Effet sur le dossier (O-108) :** O-108 : l’objection sort renforcée. Traduire « avait formé » pour effacer le désaccord avec Genèse 1 va contre l’usage du récit et contre les deux plus anciennes lectures connues, qui disent « encore ». La réponse « l’auteur voyait la différence et l’a gardée » n’est pas touchée : elle devient même la meilleure.
-- **Sources :** oshb, S-406, S-407, bdb-sefaria, mam, nrsvue, S-269
+- **Sources :** S-2240, S-406, S-407, S-2257, S-2260, S-2261, S-269
 
 ### L-005 Exode 3,14
 
@@ -193,7 +193,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, divergence :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle met « I am who I am » dans le texte et, en note, « or I will be what I will be ». La NET Bible garde aussi « je suis » et cite les partisans du futur.
 - **Confiance moyenne :** Texte très sûr : deux rouleaux lisent le verbe, et toutes les versions le supposent. Le temps du verbe reste ouvert, avec un avantage au futur.
 - **Effet sur le dossier (P-010, O-034) :** Argument proposé N-04 (« Je suis celui qui suis » serait déjà l’être nécessaire, lié à P-010 et O-034) : il s’appuie sur la Septante et la tradition latine, pas sur l’hébreu, qui parle au plus naturel d’une présence à venir. L’hébreu ne contient aucune définition de l’être. Dans l’autre sens, « je suis » n’est pas une faute, et une lecture juive aussi ancienne que la Septante comprenait déjà « Celui qui est » : l’argument reste possible comme interprétation, pas comme sens certain des mots.
-- **Sources :** dss-abegg, oshb, iaa-fiches, dates-dseb, S-496, nrsvue
+- **Sources :** S-2239, S-2240, S-2246, S-2248, S-496, S-2261
 
 ### L-006 Exode 20,2-6 et 20,13-17
 
@@ -210,7 +210,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** F. C. Burkitt, traduction du papyrus, Jewish Quarterly Review 15, 1903 (domaine public) ; et NRSVue, 2021. Burkitt : « Thou shalt not do murder. » NRSVue, sur le texte de l’Exode : « You shall not murder », avec « Or kill » en note.
 - **Confiance moyenne :** Mots clairs, et texte de la fin du Décalogue confirmé par 4Q41 en entier. Mais le papyrus est abîmé, sa date ne tient qu’à l’écriture, et il mêle deux livres.
 - **Effet sur le dossier (O-120, O-121, O-170, O-022, O-113) :** O-120 : on ne peut pas opposer simplement « tu ne tueras pas » aux ordres de guerre : le verbe ne vise pas la guerre. Cela enlève la contradiction de mots, pas la question morale. O-121, O-170 et argument proposé M-11 : le Décalogue ne condamne pas l’esclavage, et il nomme l’esclave et la servante parmi les biens du prochain ; l’objection en sort renforcée. Dans l’autre sens, le commandement du sabbat, entre les deux parties étudiées, donne le repos à l’esclave. O-022 : le texte dit bien que la faute des pères retombe sur les fils ; Ézéchiel 18, cité par l’objection, dit le contraire. O-113 : « pas d’autres dieux en face de moi » interdit un culte, sans nier que d’autres dieux existent.
-- **Sources :** cook-1903, burkitt-1903, nash-hewiki, nash-jvl, oshb, bdb-sefaria, nrsvue, net-notes
+- **Sources :** S-2253, S-2254, S-2255, S-2256, S-2240, S-2257, S-2261, S-2262
 
 ### L-007 Exode 21,20-21
 
@@ -227,7 +227,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle dit « the slave is the owner’s property » et « dies immediately » : deux explications du sens. L’hébreu dit « son argent » et « sous sa main ».
 - **Confiance moyenne :** Mots clairs et appuyés par le grec. Pas de rouleau ancien lisible, et le Samaritain donne une autre peine.
 - **Effet sur le dossier (O-121) :** O-121 : la phrase citée par l’objection, « car il est son argent », est bien dans l’hébreu, mot pour mot. Mais l’objection ne donne que la moitié de la loi : si l’esclave meurt sous les coups, sa mort est vengée, et le texte samaritain va jusqu’à la mort du maître. La réponse peut donc dire que la loi punit ce meurtre ; elle ne peut pas dire que le texte traite l’esclave comme un homme libre.
-- **Sources :** oshb, S-406, S-407, dss-abegg, bdb-sefaria, mam, nrsvue, S-269
+- **Sources :** S-2240, S-406, S-407, S-2239, S-2257, S-2260, S-2261, S-269
 
 ### L-008 Lévitique 25,44-46
 
@@ -244,7 +244,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle dit « These you may treat as slaves » et « for them to inherit as property ». Elle ne rend pas « pour toujours ».
 - **Confiance moyenne :** Mots courants, trois traditions d’accord sur le sens. Le témoin hébreu complet date de 1008 environ ; le rouleau ancien ne garde qu’une petite partie de deux versets.
 - **Effet sur le dossier (O-121, O-170) :** O-121 et O-170 : l’objection cite bien le texte. « Propriété », « héritage » et « pour toujours » sont dans l’hébreu, et la différence entre Israélites et étrangers est écrite noir sur blanc. Aucune traduction plus douce n’est défendable. En faveur de la réponse, la forme du verbe est une permission et non un ordre. Un détail joue dans les deux sens : « avec dureté » (perek) est le mot de l’oppression d’Israël en Égypte (Exode 1,14) ; la loi l’interdit envers un frère israélite et ne dit rien pour l’étranger.
-- **Sources :** oshb, S-406, S-407, bdb-sefaria, mam, nrsvue, S-269
+- **Sources :** S-2240, S-406, S-407, S-2257, S-2260, S-2261, S-269
 
 ### L-009 Deutéronome 32,8-9
 
@@ -261,7 +261,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle suit aussi le rouleau, et va plus loin : « according to the number of the gods ». Sa note cite Qumrân et le grec contre « the Israelites ».
 - **Confiance moyenne :** Les deux mots décisifs sont lus sans doute, et le grec va dans le même sens. Mais le rouleau a perdu le reste, et le lien entre le Très-Haut et YHWH reste discuté.
 - **Effet sur le dossier (O-113) :** O-113 : le fait de texte est solide. « Fils de Dieu » est lu, et non restitué, sur 4Q37. Les savants ouverts ici, de bords différents (E. Tov, M. Heiser, la NET Bible), y voient la lecture la plus ancienne ; pour Tov, « fils d’Israël » est la retouche volontaire d’un scribe gêné. Cela ne tranche pas la suite : Tov y lit un partage des peuples entre des dieux, Heiser un Dieu entouré d’êtres célestes créés. Le verset ne parle d’aucune épouse.
-- **Sources :** dss-abegg, oshb, iaa-fiches, dates-dseb, S-275, S-269, nrsvue, bdb-sefaria
+- **Sources :** S-2239, S-2240, S-2246, S-2248, S-275, S-269, S-2261, S-2257
 
 ### L-010 Josué 10,12-13
 
@@ -278,7 +278,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle dit « The sun stopped in midheaven and did not hurry to set ».
 - **Confiance moyenne :** Mots courants et traduction grecque d’accord sur l’arrêt. Mais aucun rouleau ancien ne garde ces versets : le témoin date de 1008 environ.
 - **Effet sur le dossier (O-124) :** O-124 : la lecture « cesser de briller », qui sert à proposer une éclipse, n’est pas appuyée par l’hébreu. Le second verbe et « ne se hâta pas de se coucher » parlent d’un arrêt ou d’un retard, et le grec comprend de même. En faveur de la réponse, le texte lui-même dit qu’il cite un recueil de poèmes : l’image poétique reste possible pour les paroles de Josué. Mais la phrase en prose qui suit reprend l’arrêt à son compte.
-- **Sources :** oshb, S-406, S-407, dss-abegg, iaa-fiches, bdb-sefaria, mam, nrsvue, S-269
+- **Sources :** S-2240, S-406, S-407, S-2239, S-2246, S-2257, S-2260, S-2261, S-269
 
 ### L-011 Juges 11,30-31
 
@@ -295,7 +295,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle choisit « whatever comes out of the doors of my house », donc « ce qui ». La NET Bible garde le masculin.
 - **Confiance moyenne :** Mots clairs, seule la personne ou la chose visée reste ouverte. Aucun rouleau ancien : le témoin date de 1008 environ.
 - **Effet sur le dossier (O-123) :** O-123 : l’objection écrit « ce qui sortira ». L’hébreu permet aussi « celui qui sortira », ce qui rend le vœu plus grave : Jephté pouvait penser à une personne. La lecture « consacrée au Temple et non brûlée » n’est pas appuyée par les mots du vœu. En faveur de la réponse, l’hébreu confirme que Dieu ne demande rien : seul Jephté parle.
-- **Sources :** oshb, S-406, S-407, dss-abegg, bdb-sefaria, mam, nrsvue, S-269
+- **Sources :** S-2240, S-406, S-407, S-2239, S-2257, S-2260, S-2261, S-269
 
 ### L-012 1 Samuel 15,3
 
@@ -312,7 +312,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle dit « kill both man and woman, child and infant ».
 - **Confiance moyenne :** Aucun mot douteux et grec d’accord. Mais aucun rouleau ancien ne garde le verset : le témoin date de 1008 environ.
 - **Effet sur le dossier (O-120) :** O-120 : l’objection cite bien le texte. Aucune autre traduction ne retire les nourrissons de l’ordre. La réponse « les récits de guerre exagéraient » peut s’appuyer sur la formule de totalité, mais elle parle de ce qui s’est passé, pas de ce que le verset ordonne. Argument proposé M-10 (Dieu peut reprendre la vie) : le verset est un ordre donné à des soldats, pas une mort permise.
-- **Sources :** oshb, S-406, S-407, dss-abegg, bdb-sefaria, mam, nrsvue, S-269
+- **Sources :** S-2240, S-406, S-407, S-2239, S-2257, S-2260, S-2261, S-269
 
 ### L-013 Isaïe 7,14
 
@@ -329,7 +329,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle dit « the young woman is with child ». Elle garde « Lord » et « elle appellera » du texte massorétique, là où le rouleau a YHWH et « on appellera ».
 - **Confiance élevée :** Rouleau très lisible, le plus ancien de tous, même mot décisif que la copie médiévale, sens confirmé par les sept emplois. Réserve : le moment de la grossesse et la personne qui donne le nom restent ouverts.
 - **Effet sur le dossier (O-117, O-130, P-039) :** O-117 et O-130 : l’objection est confirmée par un manuscrit écrit avant Jésus : l’hébreu dit « la jeune femme », pas « la vierge », et la phrase décrit une grossesse présente ou proche. La réponse est confirmée aussi : « vierge » vient bien de la traduction grecque et non de Matthieu, et aucun copiste n’a changé l’hébreu. L’expression « erreur de traduction » est trop forte : parthenos est un choix possible pour une jeune femme non mariée. Ce qui tombe, c’est l’idée que l’hébreu annonce clairement une vierge mère.
-- **Sources :** dss-abegg, oshb, S-439, S-050, isaie-moeller, isaie7-image, bdb-biblehub, S-269, nrsvue
+- **Sources :** S-2239, S-2240, S-439, S-050, S-2263, S-2265, S-2258, S-269, S-2261
 
 ### L-014 Isaïe 45,6-7
 
@@ -346,7 +346,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle dit « I make weal and create woe », bonheur et malheur, d’après le texte massorétique. Elle ferme la porte au sens moral ; le rouleau la laisse ouverte.
 - **Confiance moyenne :** Passage lu en entier sur un rouleau ancien. Mais le mot « bien » n’est que dans ce rouleau, et l’étendue du mot « mal » reste discutée.
 - **Effet sur le dossier (O-020, O-025, O-011) :** O-020 : le texte dit que Dieu « crée » (bara) le ra. Une lecture directe s’accorde mal avec l’idée que le mal n’est qu’un manque que Dieu n’a pas créé. Mais si ra veut dire malheur, le verset parle des catastrophes, pas du péché. O-011 : ce verset attribue le malheur à Dieu sans détour ; il ne le disculpe pas et ne donne pas d’excuse. O-025 : il ne dit pas que Dieu est mauvais, il refuse qu’un autre pouvoir soit la source du malheur.
-- **Sources :** dss-abegg, oshb, S-439, S-050, isaie-moeller, bdb-sefaria, nrsvue, S-269
+- **Sources :** S-2239, S-2240, S-439, S-050, S-2263, S-2257, S-2261, S-269
 
 ### L-015 Isaïe 53,10-11
 
@@ -363,7 +363,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, divergence :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle suit le texte massorétique : « Out of his anguish he shall see; he shall find satisfaction », sans le mot « lumière » ni variante signalée. Sa note dit que l’hébreu du verset 10 est incertain.
 - **Confiance moyenne :** Texte complet et « lumière » très bien attestée. Mais trois expressions restent ouvertes, et la leçon « percé ou profané » n’existe que dans ce rouleau.
 - **Effet sur le dossier (P-037, O-150) :** P-037 : le rouleau, écrit avant Jésus, ajoute « il verra la lumière », lecture confirmée par deux autres rouleaux et par le grec. Cela peut appuyer l’idée d’une vie après la souffrance, mais l’expression veut aussi dire simplement « vivre ». Le mot « percé » ne peut pas servir de preuve : il est isolé et peut vouloir dire « profané ». Dans l’autre sens, la réponse garde sa force : le serviteur doit voir une descendance et vivre longtemps, et le texte ne le nomme pas. O-150 : l’idée qu’un homme porte les fautes d’autres est bien dans l’hébreu, et le texte dit que YHWH l’a voulu.
-- **Sources :** dss-abegg, oshb, S-439, S-050, isaie-moeller, isaie53-image, bdb-sefaria, nrsvue, net-notes
+- **Sources :** S-2239, S-2240, S-439, S-050, S-2263, S-2264, S-2257, S-2261, S-2262
 
 ### L-016 Daniel 9,24-27
 
@@ -380,7 +380,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle coupe aussi après sept : « there shall be seven weeks, and for sixty-two weeks it shall be built again ». La NET Bible garde la coupure traditionnelle, tout en notant que l’accent et le verset 26 vont contre elle.
 - **Confiance faible :** Aucun rouleau ne garde ces versets, les versions grecques diffèrent entre elles, la coupure du verset 25 est ouverte et la fin du verset 27 est obscure.
 - **Effet sur le dossier (P-038, O-114, P-039) :** P-038 : le calcul des 483 ans demande d’additionner 7 et 62 septaines avant l’oint. L’hébreu ne l’impose pas, l’accent du codex dit le contraire, et le grec ancien n’a pas cette phrase. Il demande aussi « le Messie », alors que le texte dit « un oint ». L’argument repose donc sur une lecture possible, pas sur le sens certain. Dans l’autre sens, cette lecture n’est pas une invention moderne : Théodotion l’a déjà. O-114 : le texte parle d’un oint supprimé, de sacrifices arrêtés pendant une demi-période et d’abominations, ce qui convient à la crise de 167 av. J.-C. sans la nommer. Argument proposé M-05 (une attente du Messie) : 11Q13 montre qu’on reliait Daniel à un « oint » avant notre ère ou vers son début, mais il ne garde pas la citation.
-- **Sources :** oshb, S-406, S-407, dss-abegg, iaa-fiches, bdb-sefaria, mam, nrsvue, net-notes
+- **Sources :** S-2240, S-406, S-407, S-2239, S-2246, S-2257, S-2260, S-2261, S-2262
 
 ### L-017 Psaume 22,17
 
@@ -397,7 +397,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, divergence :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle traduit « they bound my hands and feet » et note que l’hébreu est incertain. La NET Bible écrit : « There is no decisive answer to the problem ».
 - **Confiance faible :** Les lettres du mot sont lues, mais son sens est inconnu, et les traducteurs anciens ne s’accordaient déjà pas.
 - **Effet sur le dossier (P-039) :** P-039 : Stoner compte « ils ont percé mes mains et mes pieds » parmi ses huit prophéties. Le rouleau montre qu’un texte juif ancien avait un verbe et non « comme un lion » : les chrétiens n’ont donc pas inventé cette lecture. Mais « percer » n’est qu’un sens possible parmi plusieurs, et une prophétie dont le mot central est inconnu ne peut pas recevoir une probabilité. Dans l’autre sens, dire que les chrétiens ont falsifié le verset est faux aussi : le grec, fait par des Juifs avant Jésus, dit déjà « ils ont creusé ».
-- **Sources :** dss-abegg, oshb, dates-textcanon, bdb-sefaria, net-notes, nrsvue, S-372
+- **Sources :** S-2239, S-2240, S-2249, S-2257, S-2262, S-2261, S-372
 
 ### L-018 Lévitique 11,5-6
 
@@ -414,7 +414,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** New Revised Standard Version Updated Edition (NRSVue), 2021. Elle dit « The hare, for even though it chews the cud, it does not have divided hoofs ».
 - **Confiance moyenne :** Sens clair, appuyé par le Samaritain, le grec et, en partie, le rouleau de Massada. Mais le verset entier n’est lisible en hébreu que dans des copies médiévales.
 - **Effet sur le dossier (O-125) :** O-125 : l’objection est confirmée. L’hébreu met le lièvre dans la même case que le chameau, avec la même expression, et ce texte existait déjà avant 73. L’explication par les crottes avalées une seconde fois n’est pas une traduction : le verbe dit « faire monter ». En faveur de la réponse, le mot gera n’est connu que par ces listes, et la loi classe des animaux d’après ce qu’on voit ; elle ne décrit pas un estomac.
-- **Sources :** oshb, S-406, S-407, bdb-sefaria, bdb-biblehub, mam, nrsvue, S-269
+- **Sources :** S-2240, S-406, S-407, S-2257, S-2258, S-2260, S-2261, S-269
 
 ## Grec du Nouveau Testament
 
@@ -433,7 +433,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « The virgin will conceive ». Même sens. Sa note dit qu’on ignore si Matthieu suit l’hébreu ou la Septante.
 - **Confiance élevée :** Texte lu en entier sur une photo du IVe siècle. Tous les témoins comparés ont le mot « parthenos » là où le verset est conservé. Le contexte fixe le sens.
 - **Effet sur le dossier (O-117, O-130) :** Dans un sens : le reproche « Matthieu a mal traduit » ne tient pas tel quel. Son mot grec est déjà celui de la Septante, et rien n’indique une retouche dans les copies. Dans l’autre : le mot grec ne prouve pas la virginité à lui seul, car il désigne d’abord une jeune fille ; la Septante l’emploie encore pour Dina après son viol. Matthieu change aussi « tu appelleras » en « on appellera ». Le débat se joue donc sur l’hébreu d’Isaïe (L-013) et sur le contexte, pas sur le grec de Matthieu.
-- **Sources :** vaticanus, cntr, ntvmr, sblgnt, S-066, lsj, abbott, lxx, S-296, net-nt
+- **Sources :** S-2221, S-2219, S-2220, S-2230, S-066, S-2232, S-2231, S-2234, S-296, S-2233
 
 ### L-020 Matthieu 27,51-53
 
@@ -450,7 +450,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « They came out of the tombs after his resurrection ». Même sens, même rattachement à « sortis ».
 - **Confiance moyenne :** Les mots sont sûrs. L’ordre des faits au verset 53 reste obscur en grec, et le Sinaiticus a un texte plus court.
 - **Effet sur le dossier (O-137) :** Dans un sens : ce n’est pas un ajout tardif, le récit est dans les deux plus anciens grands manuscrits, et déjà chez Origène. Le grec raconte des faits à la suite (« et… et… »), sans mot qui annonce une image ou une vision. Dans l’autre : la grammaire ne peut pas dire si l’auteur voulait un reportage ou un symbole. Le dossier dit que ces morts apparaissent « dans Jérusalem » : le grec dit « la sainte ville ».
-- **Sources :** vaticanus, cntr, sblgnt, S-066, abbott, lsj, net-nt
+- **Sources :** S-2221, S-2219, S-2230, S-066, S-2231, S-2232, S-2233
 
 ### L-021 Marc 13,30-32
 
@@ -467,7 +467,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « this generation will not pass away until all these things take place ». Même sens ; elle a « angels » au pluriel, comme les autres manuscrits.
 - **Confiance élevée :** Texte lu en entier, très stable dans les six manuscrits comparés. Seule l’étendue de « tout cela » reste discutée, et la traduction ne la tranche pas.
 - **Effet sur le dossier (O-141, O-071) :** O-141 : le grec appuie l’objection sur un point, car « cette génération » veut dire chez Marc les gens alors en vie. Il laisse une issue à la défense, car « tout cela » peut viser d’abord la ruine du Temple en 70. O-071 : « ni le Fils » est présent partout ; on ne peut pas répondre que c’est une faute de copiste.
-- **Sources :** vaticanus, cntr, sblgnt, S-066, abbott, lsj, net-nt
+- **Sources :** S-2221, S-2219, S-2230, S-066, S-2231, S-2232, S-2233
 
 ### L-022 Marc 15,34
 
@@ -484,7 +484,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « My God, my God, why have you forsaken me? ». Même sens ; elle suit les manuscrits qui répètent « mon Dieu ».
 - **Confiance moyenne :** Le sens de la question est sûr. La forme exacte des mots araméens ne l’est pas : le Vaticanus est ici fautif.
 - **Effet sur le dossier (O-139) :** Aucun argument du dossier ne cite ce verset. Il donne un exemple utile pour O-139 : même les dernières paroles de Jésus varient d’un manuscrit à l’autre, mais, parmi les manuscrits comparés, une seule variante, isolée, change le sens. Il montre aussi que le plus ancien témoin n’est pas toujours le meilleur.
-- **Sources :** vaticanus, cntr, sblgnt, S-066, abbott, lsj, net-nt
+- **Sources :** S-2221, S-2219, S-2230, S-066, S-2231, S-2232, S-2233
 
 ### L-023 Marc 16,8
 
@@ -501,7 +501,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « they said nothing to anyone, because they were afraid ». Même sens.
 - **Confiance élevée :** Texte lu en entier sur la photo, et fin du livre visible sur la page. Le Sinaiticus confirme.
 - **Effet sur le dossier (O-138, O-132, P-034) :** O-138 : confirmé de façon directe ; sur la page du Vaticanus, le livre s’arrête à « car elles avaient peur ». O-132 : le grec dit sans détour « rien à personne », alors que Matthieu et Luc font parler les femmes ; l’accord demande d’ajouter « d’abord » ou « en chemin ». P-034 : les femmes sont bien là dans le texte le plus sûr de Marc, mais Marc n’explique pas comment on a su ce qu’elles avaient vu. Rien de cela ne dit si le tombeau était vide.
-- **Sources :** vaticanus, cntr, sblgnt, S-066, S-078, S-411, abbott, net-nt
+- **Sources :** S-2221, S-2219, S-2230, S-066, S-078, S-411, S-2231, S-2233
 
 ### L-024 Luc 2,1-2
 
@@ -518,7 +518,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « This was the first registration, taken when Quirinius was governor of Syria ». Même choix pour « premier ».
 - **Confiance moyenne :** Texte sûr, mais la phrase du verset 2 est maladroite en grec et une autre lecture est possible.
 - **Effet sur le dossier (O-135, P-047) :** O-135 : le grec va plutôt dans le sens de l’objection. « Premier » pendant que Quirinius gouverne est la lecture simple, et aucune variante ancienne n’appuie « avant ». La réponse « avant » reste possible en grammaire, mais elle repose sur une tournure peu naturelle. Le texte ne dit pas la date : c’est Josèphe qui la donne. P-047 : même effet pour l’écart signalé sur ce recensement.
-- **Sources :** vaticanus, cntr, sblgnt, S-066, S-104, abbott, lsj, net-nt
+- **Sources :** S-2221, S-2219, S-2230, S-066, S-104, S-2231, S-2232, S-2233
 
 ### L-025 Luc 24,15-16
 
@@ -535,7 +535,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « but their eyes were kept from recognizing him ». Même sens, même passif.
 - **Confiance élevée :** Texte clair sur le papyrus et stable partout. Seul l’auteur de l’empêchement reste non dit.
 - **Effet sur le dossier (P-033, O-145, O-132) :** Touche aussi l’argument proposé M-03 (« les Douze connaissaient Jésus, donc pas de confusion »). Dans un sens : des disciples marchent avec lui sans le reconnaître, ce qui affaiblit cet argument. Dans l’autre : pour Luc, ce n’est pas une simple erreur de personne, car leurs yeux sont retenus puis ouverts. Ces deux marcheurs ne font d’ailleurs pas partie des Onze (Luc 24,33).
-- **Sources :** p75, cntr, nongbri-p75, orsini, sblgnt, S-066, abbott, lsj, net-nt
+- **Sources :** S-2222, S-2219, S-2228, S-2227, S-2230, S-066, S-2231, S-2232, S-2233
 
 ### L-026 Jean 1,1
 
@@ -552,7 +552,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « the Word was fully God ». Elle ajoute « fully », absent du grec, et l’explique : le nom sans article décrit la nature, pas la personne.
 - **Confiance moyenne :** Le texte est presque certain. Le sens exact de « Dieu » sans article est discuté depuis longtemps et ne se règle pas par la seule grammaire.
 - **Effet sur le dossier (O-143, O-149, O-142) :** O-143 et O-142 : la formule la plus haute est bien là dès les plus anciens papyrus de Jean, sans variante qui l’adoucisse. O-149 : elle ne dit pas la Trinité. Elle dit deux choses à la fois, « auprès de Dieu » et « Dieu », que la doctrine a voulu tenir ensemble plus tard. Un lecteur qui y voit un être divin distinct du Dieu unique ne viole pas la grammaire. Prudence pour O-142 : P66 et P75 sont peut-être du IVe siècle ; ils ne prouvent pas à eux seuls un texte d’avant Nicée (325).
-- **Sources :** bodmer-p66, p75, vaticanus, cntr, orsini, nongbri-p75, sblgnt, S-066, abbott, lsj, net-nt
+- **Sources :** S-2223, S-2222, S-2221, S-2219, S-2227, S-2228, S-2230, S-066, S-2231, S-2232, S-2233
 
 ### L-027 Jean 1,18
 
@@ -569,7 +569,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « The only one, himself God ». Même lecture du texte, plus tranchée dans la phrase. Segond (1910) a « le Fils unique », qui suit les copies plus tardives.
 - **Confiance moyenne :** La lecture « Dieu » est bien attestée et très lisible, mais les manuscrits se partagent et la construction reste discutée.
 - **Effet sur le dossier (O-143, O-149, O-142, O-139) :** O-143 et O-149 : dans les plus anciennes copies, ce verset appelle « Dieu » celui qui révèle le Père. La Bible Segond, que le dossier cite, a « Fils unique » : elle cache ce point. Mais le même verset dit que personne n’a vu Dieu, et distingue donc cet « Unique » du Père. O-139 : bon exemple d’une variante qui touche la doctrine et qui tient à une seule lettre. Ici, le texte courant du Moyen Âge est moins fort que le texte ancien : les copistes n’ont pas toujours « divinisé » davantage.
-- **Sources :** bodmer-p66, p75, vaticanus, cntr, orsini, nongbri-p75, sblgnt, S-066, S-287, abbott, lsj, net-nt
+- **Sources :** S-2223, S-2222, S-2221, S-2219, S-2227, S-2228, S-2230, S-066, S-287, S-2231, S-2232, S-2233
 
 ### L-028 Jean 8,58
 
@@ -586,7 +586,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « before Abraham came into existence, I am! ». Même sens. Sa note y voit une affirmation claire de divinité : c’est une interprétation, pas une traduction.
 - **Confiance moyenne :** Les mots sont sûrs et très lisibles. Leur portée (nom divin ou non) est discutée.
 - **Effet sur le dossier (O-143, O-149) :** O-143 : chez Jean, Jésus dit clairement exister avant Abraham ; aucune variante ancienne ne met un passé (« j’étais »). La phrase ne dit pourtant pas « je suis Dieu ». Dans le récit, ses auditeurs prennent des pierres : l’auteur montre qu’ils ont entendu un blasphème. Cela renseigne sur l’Évangile de Jean, pas sur ce que Jésus a vraiment dit. Touche aussi l’argument proposé N-06 (« il dit vrai ou il est fou »).
-- **Sources :** p75, bodmer-p66, cntr, nongbri-p75, orsini, sblgnt, S-066, lxx, abbott, net-nt
+- **Sources :** S-2222, S-2223, S-2219, S-2228, S-2227, S-2230, S-066, S-2234, S-2231, S-2233
 
 ### L-029 Jean 14,6
 
@@ -603,7 +603,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « No one comes to the Father except through me ». Même sens.
 - **Confiance élevée :** Texte complet et net sur la photo, stable dans tous les témoins comparés, mots courants.
 - **Effet sur le dossier (O-028) :** O-028 : la phrase est exclusive, « personne… sauf » ; on ne peut pas l’adoucir par la traduction. Mais elle ne dit pas qu’il faut connaître Jésus par son nom avant de mourir : « par moi » laisse la question ouverte. L’objection et la réponse de Vatican II restent donc toutes deux compatibles avec le grec. Touche aussi l’argument proposé N-06 : « je suis la vérité » est bien le texte.
-- **Sources :** bodmer-p66, cntr, orsini, sblgnt, S-066, abbott, net-nt
+- **Sources :** S-2223, S-2219, S-2227, S-2230, S-066, S-2231, S-2233
 
 ### L-030 Matthieu 27,5 et Actes 1,18
 
@@ -620,7 +620,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « hanged himself » et « falling headfirst he burst open in the middle ». Même sens dans les deux versets.
 - **Confiance moyenne :** Texte sûr dans les deux livres. Le mot πρηνής dans cette tournure laisse un petit doute.
 - **Effet sur le dossier (O-133) :** O-133 : les mots grecs disent bien deux choses différentes. Matthieu raconte une pendaison volontaire ; les Actes, une chute et un ventre ouvert, sans corde. Ils ne sont pas contraires au sens strict, car aucun ne nie l’autre, mais aucun mot ne fait le pont. Le sens « enflé » rendrait l’accord un peu plus facile ; il reste une supposition. L’écart sur l’acheteur du champ est plus net : le verbe des Actes désigne Judas lui-même.
-- **Sources :** vaticanus, cntr, sblgnt, S-066, abbott, lsj, net-nt
+- **Sources :** S-2221, S-2219, S-2230, S-066, S-2231, S-2232, S-2233
 
 ### L-031 Romains 1,3-4
 
@@ -637,7 +637,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « appointed the Son-of-God-in-power ». Même choix : « établi », et non « déclaré ». Segond (1910) a « déclaré ».
 - **Confiance moyenne :** Texte clair sur la photo et stable partout. « Établi » est bien fondé ; le lien de « avec puissance » reste discuté.
 - **Effet sur le dossier (O-143, O-126, O-142) :** O-143 : le dossier cite « déclaré Fils de Dieu ». Le grec dit plus fort : « établi ». Cela aide l’objection, car la résurrection y change le rang de Jésus. Mais la phrase commence par « son Fils », avant de parler de sa naissance et de la résurrection : pour Paul, il semble donc déjà Fils. O-126 : « né de la descendance de David selon la chair » décrit un homme, ce qui va mal avec un Jésus seulement céleste. O-142 : une copie trouvée attachée à un papier de 316 est probablement d’avant Nicée (325), ou de la même époque.
-- **Sources :** cntr, p10-photo, p10-date, vaticanus, vulgate, sblgnt, S-066, S-287, abbott, lsj, net-nt
+- **Sources :** S-2219, S-2225, S-2226, S-2221, S-2235, S-2230, S-066, S-287, S-2231, S-2232, S-2233
 
 ### L-032 Romains 5,12
 
@@ -654,7 +654,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « so death spread to all people because all sinned ». Même choix, avec une note sur les autres lectures.
 - **Confiance moyenne :** Texte sûr. La petite expression décisive a plusieurs sens possibles.
 - **Effet sur le dossier (O-022, O-009) :** O-022 : le grec ne dit pas « en qui tous ont péché ». La phrase latine lue par Augustin va plus loin que l’original, et l’idée d’une culpabilité reçue d’Adam perd là un appui. Elle n’est pas réfutée pour autant : Paul dit bien que le péché et la mort sont entrés « par un seul homme ». O-009 : ici, la mort passe « à tous les hommes » ; le verset ne parle pas des animaux. Touche aussi l’argument proposé N-08 (« sans Adam réel, le salut n’a plus d’objet ») : le grec met le péché de chacun à côté de celui du premier homme.
-- **Sources :** vaticanus, cntr, vulgate, augustin, sblgnt, S-066, abbott, net-nt
+- **Sources :** S-2221, S-2219, S-2235, S-2236, S-2230, S-066, S-2231, S-2233
 
 ### L-033 1 Corinthiens 15,3-8
 
@@ -671,7 +671,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « he appeared to more than 500 of the brothers and sisters at one time ». Même sens ; « and sisters » est un ajout, signalé dans sa note.
 - **Confiance élevée :** La plus grande partie est lue dans P46, le reste dans le Vaticanus, et les autres témoins s’accordent. La traduction laisse ouverte la nature des apparitions.
 - **Effet sur le dossier (P-033, O-145, O-132, O-138, P-034, O-126) :** P-033 : « transmis » et « reçu » montrent que Paul cite une liste plus ancienne que sa lettre. Mais le verbe d’apparition ne dit pas comment on a vu, ce qui laisse place aux visions (O-145). O-145 : « plus de cinq cents » est bien dans le texte ancien, même si ces mots sont perdus dans P46. P-034 et O-138 : la liste dit « enseveli », puis « relevé » ; elle ne parle ni d’un tombeau vide ni de femmes. O-126 : mourir et être enseveli décrivent un homme. Une liste ancienne n’est pas une preuve que les faits ont eu lieu.
-- **Sources :** csntm-p46, griffin, vaticanus, cntr, sblgnt, S-066, abbott, lsj, net-nt
+- **Sources :** S-2224, S-2229, S-2221, S-2219, S-2230, S-066, S-2231, S-2232, S-2233
 
 ### L-034 Philippiens 2,6-7
 
@@ -688,7 +688,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « something to be grasped », une chose à saisir. Segond (1910) a « une proie à arracher ». Focant (2016) comprend « avantage ». Le mot choisi ici évite de trancher.
 - **Confiance moyenne :** Le texte est net et ancien. Le mot central, harpagmos, reste sans sens certain ; toute preuve qui repose sur lui est fragile.
 - **Effet sur le dossier (O-143, O-142, O-071, O-149) :** O-142 : une copie que l’on place avant 250, bien avant Nicée (325), a déjà « en forme de Dieu » ; la date vient de l’écriture seule. O-143 : dans les deux lectures, celui qui était « en forme de Dieu » devient homme ; c’est un appui pour la réponse (Paul parle d’un Christ qui existait avant de naître). Mais on ne peut pas prouver par ce mot que Jésus avait déjà l’égalité avec Dieu, ni qu’il ne l’avait pas. O-071 : « il s’est vidé » est bien là, mais le verset ne dit pas qu’il a perdu un savoir ou un pouvoir. O-149 : le texte parle de Dieu et du Christ, pas de trois personnes.
-- **Sources :** csntm-p46, griffin, cntr, ntvmr, vaticanus, sblgnt, S-066, S-287, abbott, lsj, hoover, focant, net-nt
+- **Sources :** S-2224, S-2229, S-2219, S-2220, S-2221, S-2230, S-066, S-287, S-2231, S-2232, S-2237, S-2238, S-2233
 
 ### L-035 1 Jean 5,7-8
 
@@ -705,7 +705,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017). La NET a « the Spirit and the water and the blood, and these three are in agreement ». Même texte court, même sens.
 - **Confiance élevée :** Texte lu sur la photo, identique dans les trois plus anciens manuscrits grecs du passage. Mots simples.
 - **Effet sur le dossier (O-149, O-139, O-138) :** O-149 : confirmé sur la page même. Le verset ne parle pas du Père, de la Parole et de l’Esprit ; on ne peut pas s’en servir pour la Trinité. La réponse du dossier tient aussi, car la doctrine ne dépend pas de cette phrase. O-139 et O-138 : exemple d’un ajout qui touche la doctrine, mais que l’on repère facilement parce que les anciens manuscrits ne l’ont pas.
-- **Sources :** vaticanus, cntr, sblgnt, S-066, S-078, abbott, net-nt
+- **Sources :** S-2221, S-2219, S-2230, S-066, S-078, S-2231, S-2233
 
 ## Arabe du Coran
 
@@ -724,7 +724,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** A. J. Arberry, The Koran Interpreted, 1955 ; Savary, 1783. Arberry traduit 1,4 « the Master of the Day of Doom », Savary « le roi du jour du jugement » : les deux lectures canoniques, une chez chacun. Pour 1,7, Arberry écrit « against whom Thou art wrathful » : il fait de Dieu le sujet, alors que l’arabe reste au passif.
 - **Confiance moyenne :** Le sens est sûr et la sourate se lit presque en entier. Mais le témoin est daté par l’écriture seule, et le mot discuté de 1,4 y est perdu.
 - **Effet sur le dossier (O-074) :** Effet faible. La sourate joint un Dieu deux fois dit miséricordieux et un jour du jugement : c’est l’image visée par O-074. Elle affirme les deux, sans expliquer comment ils vont ensemble. Aucune des deux lectures de 1,4 ne change cela.
-- **Sources :** cc-manuscrits, cc-variantes, tanzil, qac, tabari, arberry, savary
+- **Sources :** S-2176, S-2177, S-2132, S-2181, S-2184, S-2192, S-2194
 
 ### L-037 Coran 2,255 (verset du Trône)
 
@@ -741,7 +741,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** A. J. Arberry, The Koran Interpreted, 1955 ; Hamidullah révisé à Médine. Arberry : « the Living, the Everlasting » ; Hamidullah révisé : « Celui qui subsiste par lui-même ». Deux choix pour qayyūm. Pour kursī, les deux mettent « Throne » et « Trône ». Hamidullah remplace aussi « entre leurs mains et derrière eux » par « leur passé et leur futur ».
 - **Confiance élevée :** Texte ancien lisible en entier sauf un mot sans enjeu, accord des témoins et des traductions. Deux mots gardent plusieurs sens, signalés.
 - **Effet sur le dossier (O-072, O-055, P-010) :** O-072 : le verset donne à Dieu un siège. Dès les premiers siècles, des commentateurs musulmans y ont vu soit un objet, soit une image de sa science. On ne peut donc s’en servir ni pour prouver que le Coran décrit un Dieu avec un corps, ni pour prouver qu’il l’exclut. P-010 : « qayyūm » ressemble à l’« être nécessaire », mais le mot dit surtout que Dieu soutient tout ; il ne contient pas le raisonnement. O-055 : le verset affirme une science que rien ne limite, sans dire si elle rend les actes obligés.
-- **Sources :** cc-manuscrits, cc-variantes, marx-jocham, tanzil, qac, lane, tabari, arberry, hamidullah
+- **Sources :** S-2176, S-2177, S-2178, S-2132, S-2181, S-2182, S-2184, S-2192, S-2193
 
 ### L-038 Coran 3,85
 
@@ -758,7 +758,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, divergence :** Hamidullah : édition de 1959 et révision de Médine ; Arberry, 1955. Selon J. Pink (S-436), Hamidullah avait d’abord écrit « la Soumission » ; la révision de Médine a mis « l’Islam ». Arberry écrit « another religion than Islam ». Le même verset est donc publié avec les deux sens, et la différence est doctrinale.
 - **Confiance moyenne :** Le texte est sûr et le même dans deux manuscrits anciens. Le mot décisif garde deux sens que le verset ne départage pas.
 - **Effet sur le dossier (O-028, O-032) :** Si islâm est le nom d’une religion, le verset exclut ceux qui en suivent une autre : O-028, dirigée contre une doctrine chrétienne, vaut alors aussi contre cette lecture de l’islam, et O-032 y trouve un exemple net de religions qui s’excluent. S’il veut dire « se remettre à Dieu », ces deux usages perdent beaucoup de force. Aucun des deux camps ne peut citer ce verset sans dire quel sens il choisit.
-- **Sources :** cc-manuscrits, cc-variantes, S-431, S-436, tanzil, qac, lane, tabari, cole, arberry, hamidullah
+- **Sources :** S-2176, S-2177, S-431, S-436, S-2132, S-2181, S-2182, S-2184, S-2186, S-2192, S-2193
 
 ### L-039 Coran 4,157
 
@@ -775,7 +775,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** A. J. Arberry, The Koran Interpreted, 1955 ; Hamidullah révisé ; Savary, 1783. Arberry : « only a likeness of that was shown to them » ; Hamidullah révisé : « ce n’était qu’un faux semblant » ; Savary : « Un corps fantastique a trompé leur barbarie ». Chacun donne un sujet différent au verbe : c’est la preuve que l’arabe ne le dit pas.
 - **Confiance moyenne :** Texte sûr dans quatre copies anciennes. Le sens de « šubbiha lahum » reste ouvert depuis les premiers commentaires.
 - **Effet sur le dossier (P-033, O-032, O-145) :** P-033 et O-145 : le verset nie que les adversaires de Jésus l’aient tué et crucifié. Il contredit donc, dans son sens le plus courant, le premier « fait minimal ». Mais il est écrit environ six siècles après, il ne donne ni témoin ni récit, et le mot clé est ambigu : ce n’est pas une source historique sur l’an 30, c’est l’affirmation d’une foi. À l’inverse, on ne peut pas dire sans nuance « le Coran enseigne qu’un sosie est mort à sa place » : cela vient des commentaires. O-032 garde ici un vrai exemple de désaccord entre religions sur un fait.
-- **Sources :** cc-manuscrits, cc-variantes, S-431, tanzil, qac, lane, tabari, reynolds, arberry, hamidullah, savary
+- **Sources :** S-2176, S-2177, S-431, S-2132, S-2181, S-2182, S-2184, S-2185, S-2192, S-2193, S-2194
 
 ### L-040 Coran 9,5-6
 
@@ -792,7 +792,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** A. J. Arberry, The Koran Interpreted, 1955 ; Hamidullah révisé. Même sens partout, sauf la fin de 9,6 : Arberry « a people who do not know », Hamidullah « des gens qui ne savent pas ». Les deux suivent le texte imprimé.
 - **Confiance moyenne :** Texte effacé, lu par des éditeurs sur des photos, avec des lettres incertaines. La traduction du reste est sûre et la même dans toutes les copies.
 - **Effet sur le dossier (O-166) :** Le verset 5 seul est un ordre de tuer. Lu avec 4, 6 et 7, il vise des polythéistes avec qui le pacte est rompu ou absent, excepte ceux qui ont tenu parole, et ordonne de protéger celui qui le demande. Mais l’arrêt des combats en 9,5 dépend de la prière et de l’aumône, donc de l’entrée dans l’islam, pas seulement de la fin des violences. Citer 9,5 sans 9,6 est trompeur, dire qu’il est « seulement défensif » l’est aussi. La variante « ne comprennent pas » ne change pas la règle. Rien ici ne modifie le comptage des guerres de O-166.
-- **Sources :** sadeghi-goudarzi, cc-manuscrits, cc-variantes, marx-jocham, S-430, S-425, tanzil, qac, tabari, arberry, hamidullah
+- **Sources :** S-2180, S-2176, S-2177, S-2178, S-430, S-425, S-2132, S-2181, S-2184, S-2192, S-2193
 
 ### L-041 Coran 20,12-14
 
@@ -809,7 +809,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** A. J. Arberry, The Koran Interpreted, 1955 ; Hamidullah révisé ; Savary, 1783. Arberry : « in the holy valley, Towa » ; Hamidullah : « la vallée sacrée, Tuwâ ». Tous suivent la forme corrigée et aucun ne signale l’autre.
 - **Confiance moyenne :** Texte très ancien et lisible, traduction sûre, sauf le mot Tuwa, dont la forme et le sens sont incertains.
 - **Effet sur le dossier (P-010) :** La scène est celle d’Exode 3 (les sandales ôtées, l’appel de Moïse), mais Dieu n’y dit pas « je suis celui qui suis ». Il dit seulement qu’il est Dieu et qu’il est seul. L’argument proposé N-04, qui tire de ce nom l’« être nécessaire » (P-010), ne peut pas s’appuyer sur ce passage. Pour l’histoire du texte : au VIIe siècle, un mot du Coran pouvait encore s’écrire de deux façons, et des copistes l’ont corrigé. Le sens du récit n’en est pas changé, mais on ne peut pas dire que pas une lettre n’a varié.
-- **Sources :** cc-manuscrits, cc-variantes, fedeli, S-423, S-424, marx-jocham, tanzil, qac, tabari, arberry, hamidullah, savary
+- **Sources :** S-2176, S-2177, S-2179, S-423, S-424, S-2178, S-2132, S-2181, S-2184, S-2192, S-2193, S-2194
 
 ### L-042 Coran 21,30
 
@@ -826,7 +826,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** A. J. Arberry, The Koran Interpreted, 1955 ; Hamidullah révisé ; Savary, 1783. Arberry garde l’image : « a mass all sewn up, and then We unstitched them ». Hamidullah révisé : « une masse compacte ». Savary comprend la pluie : « nous avons fait descendre la pluie qui donne la vie à toutes les plantes ».
 - **Confiance moyenne :** Texte très ancien, lisible en entier, sans variante sur les mots discutés. Les mots sont sûrs ; ce qu’ils décrivent ne l’est pas, et c’est dit. Abaissée de « élevée » à « moyenne » après le contrôle : le second traducteur lit autrement le mot dont dépend l’argument.
 - **Effet sur le dossier (P-026, P-049) :** Le verset est souvent cité comme une annonce du Big Bang, pour renforcer P-026, avec la méthode de P-049. Les mots n’y obligent pas. Ils parlent des cieux et de la terre, tous deux déjà là et fermés, puis ouverts ; la cosmologie ne place aucune Terre au début. Et Tabari (mort en 923), qui avait réuni les explications plus anciennes, préfère la pluie et les plantes. Dans l’autre sens : l’image d’une séparation est bien dans le texte, sans avoir été ajoutée par les modernes, et rien n’oblige à y voir une erreur. Le verset ne peut donc servir de preuve scientifique ni pour ni contre.
-- **Sources :** cc-manuscrits, cc-variantes, fedeli, S-423, marx-jocham, tanzil, qac, lane, tabari, arberry, hamidullah, savary
+- **Sources :** S-2176, S-2177, S-2179, S-423, S-2178, S-2132, S-2181, S-2182, S-2184, S-2192, S-2193, S-2194
 
 ### L-043 Coran 23,12-14
 
@@ -843,7 +843,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, divergence :** Hamidullah révisé à Médine ; A. J. Arberry, 1955 ; Savary, 1783. Pour ʿalaqa : Hamidullah révisé « une adhérence », Arberry « a clot », Savary « sang coagulé ». Pour muḍġa : « un embryon », « a tissue », « fœtus ». L’argument P-049 dépend de ce choix.
 - **Confiance moyenne :** Texte très ancien et presque entier, confirmé par deux autres copies. Le mot ʿalaqa garde deux sens.
 - **Effet sur le dossier (P-049) :** P-049 : l’arabe confirme la réponse du dossier et la précise. « Chose qui s’accroche » est un sens réel de la racine, pas une invention. Mais les premiers commentateurs ont compris « un morceau de sang », ce qui n’est pas la description que donne la science moderne. L’ordre « os, puis chair » est bien dans le texte. Le verset ne montre donc pas un savoir impossible au VIIe siècle ; il ne prouve pas non plus une copie d’un texte grec. Une précision en faveur de l’argument : la suite goutte, ʿalaqa, muḍġa, os, chair est la même dans les copies les plus anciennes : elle n’a pas été retouchée après coup.
-- **Sources :** cc-manuscrits, cc-variantes, fedeli, S-423, S-383, marx-jocham, tanzil, qac, lane, dictionnaires-arabes, tabari, arberry, hamidullah, savary
+- **Sources :** S-2176, S-2177, S-2179, S-423, S-383, S-2178, S-2132, S-2181, S-2182, S-2183, S-2184, S-2192, S-2193, S-2194
 
 ### L-044 Coran 45,21-22
 
@@ -860,7 +860,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** Hamidullah révisé à Médine ; A. J. Arberry, 1955. Arberry : « equal their living and their dying » ; Hamidullah : « dans leur vie et dans leur mort ». Même sens.
 - **Confiance élevée :** Texte ancien entier, lu sur la photo, mots courants, accord des traductions.
 - **Effet sur le dossier (O-023, O-074, O-022) :** Le verset pose trois idées : le mal et le bien ne sont pas traités de même, chacun répond de ce que lui-même a fait, et personne n’est lésé. Une faute héritée, visée par O-022, ne trouve donc pas d’appui ici. Mais le verset rend O-023 plus pressante pour lui aussi : si chacun reçoit seulement ce qu’il a acquis, sans injustice, il faut expliquer une peine sans fin pour une faute finie. Le verset ne parle pas de la durée de la peine. Pour O-074, il affirme la justice sans parler du pardon.
-- **Sources :** cc-manuscrits, cc-variantes, S-431, S-580, tanzil, qac, tabari, arberry, hamidullah
+- **Sources :** S-2176, S-2177, S-431, S-580, S-2132, S-2181, S-2184, S-2192, S-2193
 
 ### L-045 Coran 51,47
 
@@ -877,7 +877,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, divergence :** Hamidullah révisé à Médine ; A. J. Arberry, 1955 ; Savary, 1783. Hamidullah révisé : « Nous l’étendons [constamment] dans l’immensité ». Le mot « constamment » est un ajout, mis entre crochets par l’édition. Arberry : « We extend it wide ». Savary, bien avant l’astronomie moderne : « nous avons étendu leur voûte immense ». L’idée d’étendre est donc ancienne, celle d’une extension qui continue ne l’est pas.
 - **Confiance moyenne :** Texte sûr, lu sur la photo. Le mot décisif a deux sens attestés, et le verset ne permet pas de trancher.
 - **Effet sur le dossier (P-026, P-049) :** Le verset est cité comme une annonce de l’expansion de l’univers. Il faut pour cela choisir le sens 2, puis ajouter « sans cesse ». Tabari explique le mot par la richesse et la puissance, et donne « il l’a faite vaste » comme un autre avis. Dans l’autre sens, dire que « étendre » a été inventé après la découverte de l’expansion est faux : Savary l’écrit en 1783 et le Lisān le connaît. Résultat : mot ambigu, donc pas de preuve. P-026 ne gagne ni ne perd rien, et la méthode critiquée en P-049 (choisir après coup le sens moderne) se retrouve ici.
-- **Sources :** cc-manuscrits, cc-variantes, marx-jocham, tanzil, qac, lane, dictionnaires-arabes, tabari, arberry, hamidullah, savary
+- **Sources :** S-2176, S-2177, S-2178, S-2132, S-2181, S-2182, S-2183, S-2184, S-2192, S-2193, S-2194
 
 ### L-046 Coran 52,35-36
 
@@ -894,7 +894,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** Hamidullah révisé à Médine ; A. J. Arberry, 1955 ; Savary, 1783. Arberry : « created out of nothing » ; Hamidullah : « à partir de rien » ; Savary : « tirés du néant », puis « Se sont-ils créés eux-mêmes ? », où il ajoute « eux-mêmes ».
 - **Confiance moyenne :** Texte sûr et entier. L’expression clé a trois sens attestés.
 - **Effet sur le dossier (P-008, O-078) :** Ces versets ont la forme d’un argument : ni venus de rien, ni créés par eux-mêmes, donc un créateur, que le texte laisse deviner. C’est proche de P-008. Trois limites : le verset 35 parle des hommes, pas de l’univers entier ; il pose des questions, il ne prouve pas que « rien ne vient de rien » ; et la réponse « l’univers a toujours existé » n’y est pas examinée. Pour O-078, le texte ne dit rien d’un vide quantique. Il montre que la question est ancienne, pas que la réponse est juste.
-- **Sources :** cc-manuscrits, cc-variantes, marx-jocham, tanzil, qac, tabari, arberry, hamidullah, savary
+- **Sources :** S-2176, S-2177, S-2178, S-2132, S-2181, S-2184, S-2192, S-2193, S-2194
 
 ### L-047 Coran 112,1-4
 
@@ -911,7 +911,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** Hamidullah révisé à Médine ; A. J. Arberry, 1955 ; Savary, 1783. Accord partout, sauf ṣamad : Arberry « the Everlasting Refuge », Hamidullah révisé « Le Seul à être imploré pour ce que nous désirons », Savary « Il est éternel ». Trois sens différents pour un mot.
 - **Confiance moyenne :** Texte sûr, court, attesté dès 691-692. Un mot sur quinze, ṣamad, garde un sens incertain.
 - **Effet sur le dossier (O-070, O-149, O-032) :** La sourate affirme un Dieu un, sans fils, sans égal. Elle contredit la foi chrétienne si « engendrer » couvre aussi la naissance éternelle du Fils (O-032). Mais elle ne réfute pas O-070 ni la Trinité par un raisonnement : elle affirme. Des chrétiens peuvent répondre qu’ils nient eux aussi un engendrement charnel. Le texte ne nomme ni les chrétiens ni la Trinité. Pour O-149, il est sans effet : ce que dit la Bible se juge dans la Bible.
-- **Sources :** cc-manuscrits, cc-variantes, milwright, ia-dome, ia-dinar, tanzil, qac, lane, tabari, arberry, hamidullah, savary
+- **Sources :** S-2176, S-2177, S-2189, S-2190, S-2191, S-2132, S-2181, S-2182, S-2184, S-2192, S-2193, S-2194
 
 ### L-048 Coran 4,34
 
@@ -928,7 +928,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** Hamidullah révisé à Médine ; A. J. Arberry, 1955 ; Savary, 1783. Arberry : « and beat them » ; Hamidullah : « et frappez-les » ; Savary : « et même les frapper ». K. Ali, chercheuse musulmane, traduit aussi « strike them » et juge que toute différence de rang ne peut pas être retirée du verset sans forcer le texte.
 - **Confiance moyenne :** Le texte est très ancien et le même dans trois copies. « Frappez-les » est solide. Trois autres mots (qawwāmūn, qānitāt, nušūz) ont un sens discuté.
 - **Effet sur le dossier (O-172, O-161) :** O-172 : le verset donne une autorité aux maris et leur permet de frapper. Il nourrit donc l’objection contre les institutions qui en font une règle, comme elle vise des textes d’autres religions. Il ne dit rien du sexe de Dieu. O-161 : le croyant qui juge ce geste mauvais doit dire d’où il tire ce jugement, puisque le texte le prescrit ou au moins le permet ; s’il change la traduction parce que l’ordre lui paraît injuste, il admet une règle du bien qu’il connaît sans ce verset. Dans l’autre sens, l’idée de limiter le geste (pas de coups violents, seulement si le reste échoue) est déjà chez Tabari : ce n’est pas une invention moderne. Mais elle n’est pas dans le verset.
-- **Sources :** cc-manuscrits, cc-variantes, marx-jocham, S-431, tanzil, qac, lane, tabari, ali-kecia, qadri, arberry, hamidullah, savary
+- **Sources :** S-2176, S-2177, S-2178, S-431, S-2132, S-2181, S-2182, S-2184, S-2187, S-2188, S-2192, S-2193, S-2194
 
 ## Sanskrit
 
@@ -947,7 +947,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** K. F. Geldner, Der Rig-Veda (Harvard Oriental Series, réédition de 2003) ; A. A. Macdonell, Hymns from the Rigveda. Même sens pour l’ensemble, et même doute final. Geldner : « der allein weiß es, es sei denn, daß auch er es nicht weiß ». Différences sur ābhu (strophe 3), āvarīvaḥ (strophe 1) et la fin de la strophe 5.
 - **Confiance moyenne :** Texte bien transmis, grammaire claire, strophes 6-7 confirmées par un autre Véda. Mais aucun manuscrit ancien lu, et les strophes 3 et 5 restent obscures.
 - **Effet sur le dossier (P-010, P-008, O-078) :** L’hymne ne tranche pas entre créateur et absence de créateur : il pose la question et finit sur un doute. Il ne soutient pas une création à partir de rien (l’Un est déjà là, et le mot employé est « émission ») ni un univers sans cause. Il est surtout proche de M-06 : l’explication ultime nous échappe peut-être. On ne peut donc le citer ni comme preuve d’un Dieu créateur, ni comme annonce de la physique moderne. La phrase « les dieux sont venus après » montre que ce texte place les dieux dans le monde, pas à son origine.
-- **Sources :** gretil-rig-veda, vedaweb-tei, grassmann-1873, monier-williams-1899, gretil-maitrayani, S-463, S-470, S-460
+- **Sources :** S-2331, S-2332, S-2333, S-2334, S-2336, S-463, S-470, S-460
 
 ### L-050 Rig-Véda 1, 164, 46
 
@@ -964,7 +964,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** K. F. Geldner, Der Rig-Veda (Harvard Oriental Series, réédition de 2003). Geldner : « Was nur das Eine ist, benennen die Redekundigen vielfach. » Il met lui aussi l’Un au neutre et ne dit pas « Dieu ».
 - **Confiance moyenne :** Phrase courte, grammaire claire, texte repris à l’identique par l’Atharva-Véda. Mais édition moderne, et la chose désignée par « l’Un » n’est pas dite.
 - **Effet sur le dossier (O-032, O-034, P-020) :** Le verset est un vrai appui ancien pour l’idée que plusieurs noms divins peuvent viser une même réalité ; il affaiblit donc un peu « les religions se contredisent, donc elles sont fausses » (O-032). Mais il ne parle que des dieux védiques entre eux, il dit « ce qui est un » au neutre et pas « un seul Dieu personnel ». L’étendre à toutes les religions du monde, c’est ajouter au texte.
-- **Sources :** gretil-rig-veda, vedaweb-tei, grassmann-1873, gretil-atharva-veda, S-463
+- **Sources :** S-2331, S-2332, S-2333, S-2335, S-463
 
 ### L-051 Rig-Véda 10, 90, 1-3 et 11-12 (hymne à l’Homme premier)
 
@@ -981,7 +981,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** K. F. Geldner, Der Rig-Veda (Harvard Oriental Series, réédition de 2003). Geldner écrit que la bouche « ward zum Brahmanen », devint le brahmane : même rapport, vu dans l’autre sens. Il comprend autrement la fin de la strophe 2.
 - **Confiance moyenne :** Strophes 1, 3, 11 et 12 claires et confirmées par deux autres Védas. Fin de la strophe 2 incertaine. Pas de manuscrit ancien lu.
 - **Effet sur le dossier :** Aucun argument du dossier ne porte sur les castes. Si l’on en écrit un, il faut dire deux choses à la fois. D’un côté, le texte sacré place bien quatre groupes dans le corps de l’Homme premier, avec les serviteurs aux pieds : c’est un ordre social présenté comme aussi vieux que le monde. De l’autre, il ne pose aucune règle de naissance ni aucun interdit. Contrôle par script : vaiśya, śūdra et rājanya n’apparaissent qu’ici dans les 10 552 versets du Rig-Véda, dans un hymne que Grassmann dit « très tardif ». Le système des castes complet ne peut donc pas être lu dans ce seul verset.
-- **Sources :** gretil-rig-veda, vedaweb-tei, grassmann-1873, gretil-atharva-veda, wikisource-vajasaneyi-31, S-463
+- **Sources :** S-2331, S-2332, S-2333, S-2335, S-2337, S-463
 
 ### L-052 Brihadaranyaka-Upanishad 3, 9, 1 (combien de dieux ?)
 
@@ -997,7 +997,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** A.-F. Hérold, L’Upanishad du grand Aranyaka, 1894. Même suite de nombres et même formule « combien au juste de dieux ».
 - **Confiance moyenne :** Prose très simple, sans mot difficile. Mais le témoin est une édition moderne : aucun manuscrit ancien n’a été ouvert.
 - **Effet sur le dossier (O-034, O-032, P-020) :** Le texte passe de 3 306 dieux à un seul sans dire que les autres sont faux : « d’accord » à chaque étape. Compter les dieux de l’Inde comme 3 306 rivaux (O-034) est donc trop simple, car le texte lui-même les ramène à un. Mais ce « un » est le souffle, appelé brahman et « cela » (3, 9, 9) : ce n’est pas une preuve que tous croyaient au Dieu des monothéismes (P-020). Et les historiens placent ce texte entre 700 et 400 av. J.-C. environ : il ne dit rien de la croyance des premiers humains.
-- **Sources :** gretil-brihadaranyaka, dcs-hellwig, monier-williams-1899, herold-1894, S-461, S-474, S-476
+- **Sources :** S-2338, S-2342, S-2334, S-2344, S-461, S-474, S-476
 
 ### L-053 Brihadaranyaka-Upanishad 2, 3, 6 (« neti neti »)
 
@@ -1013,7 +1013,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** R. E. Hume, 1921 ; A.-F. Hérold, 1894. Hume : « Not thus! not so! », puis « nothing higher than this, that he is thus ». Hérold : « Car, quand on dit non, il n’y a rien au-delà. » Ma lecture est plus proche de Hérold.
 - **Confiance moyenne :** Mots connus, mais la phrase qui explique « non, non » se coupe de plusieurs façons. Édition moderne, aucun manuscrit ancien ouvert.
 - **Effet sur le dossier (O-156, O-154) :** Une tradition très ancienne dit elle-même que toute description de l’absolu échoue. Cela peut servir des deux côtés. Pour O-156 et O-154, dire seulement « non » ne donne rien à vérifier. En sens inverse, le texte ne s’arrête pas à la négation : il donne aussitôt un nom positif, « le réel du réel ». Il ne s’agit donc pas d’un mot vide, mais le verset ne prouve pas que ce qu’il nomme existe.
-- **Sources :** gretil-brihadaranyaka, dcs-hellwig, monier-williams-1899, hume-1921, herold-1894, S-474, S-476
+- **Sources :** S-2338, S-2342, S-2334, S-2343, S-2344, S-474, S-476
 
 ### L-054 Chandogya-Upanishad 6, 2, 1-3 (l’être au commencement)
 
@@ -1029,7 +1029,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** R. E. Hume, The Thirteen Principal Upanishads, 1921. Même sens pour l’essentiel : « How from Non-being could Being be produced? » Seule différence : Hume met « grieves », je mets « a chaud ».
 - **Confiance moyenne :** Prose claire, sens principal accepté par tous les traducteurs lus. Édition moderne, aucun manuscrit ancien ouvert.
 - **Effet sur le dossier (P-008, P-010, O-078) :** Ce texte ancien pose exactement la question de P-008 et de O-078 : « comment l’être naîtrait-il du non-être ? » Il rejette clairement une naissance à partir de rien, ce qui va dans le sens de la première prémisse de P-008. Mais il n’en conclut pas à un créateur séparé du monde : l’être unique devient lui-même le monde. Il montre aussi que l’idée contraire, « l’être est né du non-être », avait déjà des défenseurs, cités ici loyalement.
-- **Sources :** gretil-chandogya, dcs-hellwig, monier-williams-1899, hume-1921, S-474, S-476
+- **Sources :** S-2339, S-2342, S-2334, S-2343, S-474, S-476
 
 ### L-055 Chandogya-Upanishad 6, 8, 7 (« tat tvam asi »)
 
@@ -1046,7 +1046,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, divergence :** R. E. Hume, 1921 ; J. P. Brereton, 1986. Hume : « That art thou, Śvetaketu. » Brereton : « In that way are you, Svetaketu. » Les deux lectures sont affichées : le désaccord n’est pas résolu.
 - **Confiance faible :** Les mots sont simples, mais la phrase célèbre a trois lectures, dont deux s’opposent. Édition moderne, aucun manuscrit ancien ouvert.
 - **Effet sur le dossier (O-037, O-032) :** On cite souvent ce verset comme l’affirmation « ton âme est Dieu ». Le mot sanskrit ne permet pas d’en être sûr : la grammaire favorise aussi « c’est ainsi que tu es », et une grande école hindoue lit même le contraire. Il faut donc éviter d’en faire la preuve que l’hindouisme et le christianisme se contredisent sur ce point (O-032), ou la description sûre d’une expérience d’unité (O-037). Les écoles hindoues elles-mêmes sont en désaccord.
-- **Sources :** gretil-chandogya, dcs-hellwig, monier-williams-1899, hume-1921, brereton-1986, madhva-vasu, S-474, S-476
+- **Sources :** S-2339, S-2342, S-2334, S-2343, S-2348, S-2349, S-474, S-476
 
 ### L-056 Shvetashvatara-Upanishad 1, 2-3 (les causes possibles du monde)
 
@@ -1062,7 +1062,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** R. E. Hume, The Thirteen Principal Upanishads, 1921. Même liste et même réponse. Hume : « Time, or inherent nature, or necessity, or chance ». Il met « self-power of God », là où je laisse le lien plus ouvert.
 - **Confiance moyenne :** La liste des causes est claire. Le raisonnement de la strophe 2 et le composé devātmaśakti admettent plusieurs lectures. Édition moderne.
 - **Effet sur le dossier (P-010, P-008, O-157) :** Texte utile : il dresse la liste des explications rivales du monde, dont la nécessité, le hasard et la nature des choses, bien avant nos débats. Il répond par un dieu qui gouverne ces causes. Mais la raison donnée pour les écarter est très courte (elles ne se réunissent pas seules, et le soi n’est pas maître), et la réponse finale vient d’une vision obtenue en méditant, pas d’une démonstration. Il montre que la question de P-010 est ancienne et partagée ; il n’apporte pas de preuve nouvelle.
-- **Sources :** gretil-shvetashvatara, dcs-hellwig, monier-williams-1899, hume-1921, S-461, S-474
+- **Sources :** S-2340, S-2342, S-2334, S-2343, S-461, S-474
 
 ### L-057 Bhagavad-Gita 2, 19-20
 
@@ -1079,7 +1079,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** É.-L. Burnouf, 1861. Burnouf met « elle », l’âme, et comprend « elle n’est pas née jadis, elle ne doit pas renaître ». La fin de son verset 20 porte « née » pour « tuée » sur Wikisource, sans doute une faute.
 - **Confiance moyenne :** Vocabulaire simple, texte identique dans l’édition critique, le texte courant et Shankara. Une phrase à deux lectures, sans effet sur l’idée. Aucun manuscrit ancien ouvert.
 - **Effet sur le dossier (O-090, O-120) :** Sur O-090, le verset affirme que l’habitant du corps survit au corps : il l’affirme, il ne le prouve pas, et il ne répond pas au lien entre cerveau et conscience. Sur O-120 et M-10 (« Dieu donne la vie, il peut la reprendre »), le contexte compte : Krishna parle à un guerrier qui refuse de tuer les siens (1, 31 et 1, 37), et le verset 18 conclut « donc combats ». L’argument « on ne tue que le corps » peut donc justifier n’importe quelle mise à mort, et il faut lui appliquer la même exigence qu’aux textes bibliques.
-- **Sources :** gretil-gita-critique, gretil-gita-courante, dcs-hellwig, gretil-katha, burnouf-1861, S-476, S-477, S-479
+- **Sources :** S-2345, S-2346, S-2342, S-2341, S-2347, S-476, S-477, S-479
 
 ### L-058 Bhagavad-Gita 4, 7-8
 
@@ -1095,7 +1095,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** É.-L. Burnouf, 1861. Burnouf : « alors je me fais moi-même créature, et je nais d’âge en âge ». Le mot « créature » n’est pas dans le sanskrit.
 - **Confiance moyenne :** Phrase simple, texte identique dans l’édition critique, le texte courant et Shankara. Le mot dharma n’a pas d’équivalent français. Aucun manuscrit ancien ouvert.
 - **Effet sur le dossier (O-127, O-032) :** Le passage dit clairement qu’un dieu se fait naître pour sauver l’ordre. Il ne parle ni de naissance d’une vierge, ni de mort pour les péchés, ni de résurrection : il ne soutient pas l’idée que Jésus serait une copie (O-127). Le but aussi est différent : protéger les bons et détruire les méchants, plusieurs fois, « d’âge en âge ». Contrôle par script : le mot avatāra n’apparaît nulle part dans la Gita, ni dans l’édition critique ni dans le texte courant. Le comparer au mot « incarnation » demande donc de la prudence.
-- **Sources :** gretil-gita-critique, gretil-gita-courante, dcs-hellwig, monier-williams-1899, burnouf-1861, S-476, S-477, S-479
+- **Sources :** S-2345, S-2346, S-2342, S-2334, S-2347, S-476, S-477, S-479
 
 ### L-059 Bhagavad-Gita 9, 23 et 9, 29
 
@@ -1112,7 +1112,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** É.-L. Burnouf, 1861. Burnouf garde la réserve : « m’honorent aussi, bien qu’en dehors de la règle antique ».
 - **Confiance moyenne :** Phrases simples, texte presque identique dans les trois versions comparées. Aucun manuscrit ancien ouvert.
 - **Effet sur le dossier (O-028, O-032, O-160) :** Le texte donne une réponse à O-028 dans une autre religion : le culte sincère rendu à d’autres dieux atteint quand même le vrai. Il compte aussi pour O-160 : ici, se tromper de dieu n’empêche pas le culte d’arriver. Mais il ne dit pas que toutes les religions se valent (O-032) : la phrase finit par « pas selon la règle », tout est ramené à Krishna « seul », et le verset suivant (9, 24) ajoute que ceux qui ne le connaissent pas vraiment « tombent ». C’est une inclusion, pas une égalité. Citer la première moitié sans la fin trompe le lecteur.
-- **Sources :** gretil-gita-critique, gretil-gita-courante, dcs-hellwig, burnouf-1861, S-476, S-477, S-479
+- **Sources :** S-2345, S-2346, S-2342, S-2347, S-476, S-477, S-479
 
 ### L-060 Bhagavad-Gita 11, 32
 
@@ -1128,7 +1128,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, divergence :** É.-L. Burnouf, 1861. Burnouf : « le Temps destructeur du monde ; vieux », et « Excepté toi, il ne restera pas un seul des soldats ». Selon la lecture, Arjuna est inutile à la destruction, ou bien il en est le seul survivant.
 - **Confiance moyenne :** Le début est clair et le texte est le même partout. La phrase « même sans toi / excepté toi » reste double. Aucun manuscrit ancien ouvert.
 - **Effet sur le dossier (O-120, O-055) :** Le dieu dit lui-même qu’il détruit les hommes. Ce n’est pas un ordre donné pour punir un peuple, comme en O-120, c’est une description du temps qui emporte tout ; mais dans le récit, elle sert à convaincre Arjuna de combattre. Si l’on lit « même sans toi », la mort des guerriers est déjà fixée, quoi que fasse Arjuna : c’est exactement la question de O-055 sur la liberté. Avec « excepté toi », cet argument disparaît. Il ne faut donc pas bâtir une thèse sur cette seule phrase.
-- **Sources :** gretil-gita-critique, gretil-gita-courante, dcs-hellwig, monier-williams-1899, burnouf-1861, S-476, S-477, S-479
+- **Sources :** S-2345, S-2346, S-2342, S-2334, S-2347, S-476, S-477, S-479
 
 ## Avestique
 
@@ -1147,7 +1147,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, divergence :** J. Kellens, 2013 ; université du Texas ; C. Bartholomae, 1904. Kellens : « les deux mainiius qui, pendant le sommeil, ont été considérés comme jumeaux ». Texas : « twins who are revealed [to us] through dream ». Bartholomae parle d’une vision en rêve. Le désaccord porte aussi sur ce qui est « meilleur » ou « mauvais ».
 - **Confiance faible :** Texte presque entièrement lisible dans deux manuscrits datés, mais du même copiste et très tardifs. Surtout, la strophe 3 est une des plus discutées de l’Avesta, et une transmission orale de deux mille ans la précède.
 - **Effet sur le dossier (O-001, O-020) :** Une lecture répandue (voir le résumé d’Ahmadi) y voit une réponse au mal : deux esprits opposés dès l’origine, donc un Dieu bon qui n’est pas l’auteur du mal. Le mot d’origine oblige à la prudence. Le texte dit « jumeaux » et « entendus », pas « deux dieux », et la ligne décisive peut parler de deux façons d’agir. Si le dualisme est vrai, il échappe à O-001, mais au prix d’un Dieu qui n’est plus seul maître. Si c’est un choix moral, le passage ressemble à la défense par la liberté. Il ne peut servir de preuve sûre ni dans un sens ni dans l’autre.
-- **Sources :** soas-yasna-j2, soas-yasna-k5, soas-yasna-apparat, muya-manuscrits, geldner-1896, avesta-org, texas-old-iranian, bartholomae-1904, kellens-2013-y30, kellens-2012-y30, ahmadi-2013, darmesteter-yasna, S-457
+- **Sources :** S-2195, S-2196, S-2197, S-2198, S-2199, S-2201, S-2204, S-2205, S-2206, S-2207, S-2209, S-2211, S-457
 
 ### L-062 Yasna 44, 3-5 (Gathas, questions au Seigneur)
 
@@ -1163,7 +1163,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** J. Kellens, 2008 (cours de 2013) ; J. Darmesteter, 1892. Même suite de questions. Kellens : « Quel bon ouvrier a séparé la lumière-diurne des ténèbres ? » Darmesteter : « Quel bon artiste a fait la lumière et les ténèbres ? »
 - **Confiance moyenne :** Mots bien connus pour la plupart, texte stable dans les manuscrits et traducteurs proches. Mais témoin tardif, et quelques mots à deux sens (ϑβat̰, cazdōŋhuuaṇt).
 - **Effet sur le dossier (P-007, P-010) :** Ce texte part du même étonnement que P-007 et P-010 : le chemin régulier des astres, la terre qui ne tombe pas, le retour du jour. Mais il pose des questions, il ne démontre pas. En demandant « qui ? » et non « quoi ? », il suppose déjà quelqu’un. Point à garder : le même « bon ouvrier » établit la lumière et les ténèbres, ce qui s’accorde mal avec un dualisme simple tiré de L-061, et se compare à Isaïe 45, 7 (L-014). Rien n’y annonce la science moderne.
-- **Sources :** geldner-1896, titus-avesta, avesta-org, columbia-s1, digital-scriptorium-26198, muya-manuscrits, bartholomae-1904, kellens-2013-y44, irani-gathas, darmesteter-yasna, S-457
+- **Sources :** S-2199, S-2200, S-2201, S-2202, S-2203, S-2198, S-2205, S-2208, S-2210, S-2211, S-457
 
 ### L-063 Yasht 19, 89-90 (le sauveur à venir et les morts qui se relèvent)
 
@@ -1180,7 +1180,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** A. Hintze, 1994 ; J. Darmesteter, 1892. Hintze : « Wenn die Toten auferstehen werden, wird lebendig machend der Unvergängliche kommen ». Darmesteter : « les morts se relèveront », mais « un monde nouveau » et « l’immortalité viendra aux vivants ».
 - **Confiance moyenne :** La strophe 89 est claire et confirmée par les strophes 11, 19 et 23 du même Yasht. La strophe 90 est abîmée à la fin : pour elle seule, la confiance est faible. Manuscrit de base de 1591.
 - **Effet sur le dossier (O-127) :** Le texte annonce bien un sauveur futur et des morts qui se relèvent. Mais, dans ce passage, ce sauveur ne meurt pas, ne ressuscite pas et ne porte pas les fautes des autres : il ne soutient pas l’idée que le récit de Jésus serait une copie (O-127). Pour savoir si l’Iran a influencé l’idée juive de résurrection, ce passage ne suffit pas : le plus ancien manuscrit est de 1591, la date de composition est une estimation, et une ressemblance ne dit pas qui a emprunté à qui.
-- **Sources :** geldner-1896, titus-avesta, avesta-org, hintze-1994, darmesteter-yasht, S-457, S-556
+- **Sources :** S-2199, S-2200, S-2201, S-2213, S-2212, S-457, S-556
 
 ### L-064 Ashem Vohu (Yasna 27, 14)
 
@@ -1197,7 +1197,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** J. Darmesteter, 1892 (Hâ 20). Darmesteter : « La sainteté est le bien suprême, et c’est aussi le bonheur. » Première phrase de même sens, avec « sainteté » pour aṣ̌a. La fin diffère : « Bonheur à celui qui est saint de la sainteté suprême ».
 - **Confiance faible :** Le témoin est ancien et son texte bien identifié, mais lu ici d’après une translittération publiée. La première phrase est sûre pour l’essentiel ; la seconde moitié n’a pas de traduction acceptée par tous.
 - **Effet sur le dossier (O-161, O-163) :** Effet faible. La prière dit que l’ordre vrai est lui-même le bien, sans parler de récompense ni de punition : c’est un petit contre-exemple à « la religion ramène la morale à la carotte et au bâton » (O-163). Pour O-161, elle place le bien dans aṣ̌a et ne nomme aucun dieu qui le déciderait. Mais la seconde phrase est trop incertaine pour bâtir dessus. L’intérêt principal est ailleurs : cette copie montre que les mêmes mots ont voyagé jusqu’en Chine avec une autre prononciation, donc que la récitation gardait bien les mots et moins bien les sons.
-- **Sources :** commons-or-8212-84, invisible-east-889, ashurov-2020, cantera-2022, titus-avesta, geldner-1896, soas-yasna-j2, darmesteter-yasna, wikipedia-ashem-vohu, S-459, S-457
+- **Sources :** S-2214, S-2215, S-2216, S-2217, S-2200, S-2199, S-2195, S-2211, S-2218, S-459, S-457
 
 ## Pali et gandhari
 
@@ -1216,7 +1216,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, divergence :** Thanissaro Bhikkhu, Dhammapada 1-2, 1997 (Access to Insight), d’après le pali. Il traduit le pali : « preceded by the heart, ruled by the heart, made of the heart ». Le désaccord vient du texte de départ (manomayā), pas de la traduction. La traduction de Rockhill (1883), faite sur le tibétain, dit au contraire « the mind is swift », comme ici.
 - **Confiance élevée :** Texte presque entièrement lu, mots connus du dictionnaire de gandhari, et même lecture dans deux autres recensions. Reste une hésitation légère sur l’image de la roue (vahaṇe pathi) et sur le sens exact de « choses ».
 - **Effet sur le dossier (P-024) :** P-024 : on pourrait citer ce vers, en pali, pour dire que « tout est fait d’esprit ». Le mot « fait d’esprit » n’existe que dans la version pali ; le plus ancien manuscrit et deux autres recensions disent « rapide comme l’esprit ». Et même en pali, le vers parle de morale (l’intention, puis la souffrance ou le bonheur), pas de la matière du monde. Il ne peut donc pas servir d’appui à l’idée que le monde n’existe que dans un esprit. Dans l’autre sens, cela ne réfute pas P-024, qui repose sur Berkeley et non sur ce texte.
-- **Sources :** gandhari-dhpk, gandhari-dico, gretil-dhp, gretil-patna, gretil-uv, cscd, ped, comparatif, ati-dhp, rockhill, S-487
+- **Sources :** S-2297, S-2298, S-2306, S-2319, S-2320, S-2316, S-2318, S-2324, S-2326, S-2325, S-487
 
 ### L-066 Udana 8.3 (Pataligamiya-vagga 3)
 
@@ -1233,7 +1233,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** Thanissaro Bhikkhu, Udana 8.3, 2012 (Access to Insight). Il écrit « There is, monks, an unborn — unbecome — unmade — unfabricated ». Même sens. L’article « an » fait un peu plus penser à une chose. Sa note signale le débat : certains savants préfèrent « without birth », ce qu’il refuse.
 - **Confiance moyenne :** Le texte est stable d’une édition à l’autre et la grammaire est claire. Mais il vient d’une édition moderne, sans manuscrit ancien ouvert, et le sens de « non-né » (état réel ou simple absence de naissance) reste discuté.
 - **Effet sur le dossier (P-020, P-010, O-032) :** P-020 et O-032 : on peut être tenté de voir ici un Dieu caché. Le texte affirme bien qu’il existe quelque chose de non produit, ce qui va plus loin qu’un simple refus de tout absolu. Mais il ne lui donne ni volonté, ni parole, ni rôle de créateur : on ne peut pas le compter comme une croyance en un Dieu créateur, seulement comme une réalité ultime impersonnelle. P-010 : la forme ressemble à l’argument de l’être nécessaire (du produit, on passe au non produit), mais la raison donnée est autre. Le texte ne dit pas « sans cela, rien n’existerait », il dit « sans cela, on ne pourrait pas en sortir ».
-- **Sources :** gretil-ud, gretil-iti, gretil-uv, cscd, vri-att, ped, baums, ati-ud, S-482, S-485
+- **Sources :** S-2307, S-2308, S-2320, S-2316, S-2317, S-2318, S-2305, S-2054, S-482, S-485
 
 ### L-067 Digha-Nikaya 1 (Brahmajala-sutta), 2.3-2.5, vol. I p. 17-18
 
@@ -1250,7 +1250,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** Bhikkhu Bodhi, « The All-embracing Net of Views », 2010 (Access to Insight). Il écrit « the Lord, the Maker and Creator, the Supreme Being, the Ordainer, the Almighty ». Même sens. « Almighty » pour vasī est un peu plus fort que « maître ».
 - **Confiance moyenne :** Texte clair, variantes sans effet, accord avec la traduction publiée. Pas « élevée », car il vient d’une édition moderne sans manuscrit ancien ouvert.
 - **Effet sur le dossier (O-032, O-039, P-020) :** O-032 dit que le bouddhisme « se passe de créateur ». Ce texte va plus loin : il raconte comment la croyance en un créateur serait née, par une erreur de raisonnement (« il était là avant nous, donc il nous a faits »). O-039 et P-020 : c’est une explication très ancienne de la foi en un créateur par autre chose que la vérité, qui convient à l’argument sceptique. Deux limites. 1) Le récit vise Brahma, un être né dans un monde déjà là, dont la suite dit seulement qu’il vit « plus longtemps » que les autres ; il ne vise pas un Dieu sans commencement et hors du monde, dont il ne parle pas. 2) Montrer comment une croyance a pu naître ne prouve pas qu’elle est fausse. Le texte n’est pas neutre non plus : il défend une école contre une autre.
-- **Sources :** gretil-dn1, cscd, ped, baums, ati-dn1, S-482, S-485
+- **Sources :** S-2309, S-2316, S-2318, S-2305, S-2044, S-482, S-485
 
 ### L-068 Anguttara-Nikaya 3.61 (numéro 62 dans l’édition birmane), partie sur le créateur, vol. I p. 173-174
 
@@ -1267,7 +1267,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** Thanissaro Bhikkhu, Tittha Sutta (Anguttara 3.61), Access to Insight. Il écrit « caused by a supreme being’s act of creation ». Même raisonnement. « Supreme being » en dit plus que le mot issara, « seigneur ».
 - **Confiance moyenne :** Raisonnement et mots clairs, confirmés par l’ancien commentaire. Mais le texte vient d’une édition moderne, avec une faute probable, et sans manuscrit ancien ouvert.
 - **Effet sur le dossier (O-032, O-055, P-011) :** O-032 : ce texte montre que le canon pali ne se contente pas d’ignorer l’idée d’un créateur, il la discute. O-055 est l’argument le plus proche : ici la liberté n’est pas menacée par ce que Dieu sait, mais par le fait qu’il causerait tout. P-011 : le texte dit l’inverse de l’argument moral. Selon lui, si un seigneur cause tout, il n’y a plus de devoir ; un croyant répondra que Dieu crée des êtres libres et ne cause pas leurs choix. Limite importante : la cible est « TOUT ce qu’on ressent vient de la création ». Le passage ne prouve pas qu’aucun créateur n’existe, et il rejette de la même façon deux autres thèses, « tout vient des actes passés » et « tout est sans cause ».
-- **Sources :** gretil-an1, cscd, vri-att, gandhari-ea, gandhari-dico, ped, ati-an3, S-482, S-485
+- **Sources :** S-2314, S-2316, S-2317, S-2302, S-2298, S-2318, S-2033, S-482, S-485
 
 ### L-069 Samyutta-Nikaya 22.59 (discours sur le non-soi), début
 
@@ -1284,7 +1284,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** M. Allon, S. Majcher et I. McCrabb, édition du rouleau 22, 2020 (traduction du même manuscrit). Ils écrivent « this form would not lead to affliction and suffering ». Même construction et même sens ; ils traduisent aussi « not-self ».
 - **Confiance moyenne :** Traduction sûre, mais un peu plus d’un tiers des lettres est restitué, dont la condition « si la forme était soi ». La restitution est solide, car la même phrase est lue plus bas dans le rouleau et dans le pali.
 - **Effet sur le dossier (O-090, P-018) :** O-090 : ce texte refuse aussi qu’on prenne le corps, les sensations ou la conscience pour un soi durable. Mais sa raison n’est pas le cerveau : c’est qu’on ne leur commande pas et qu’ils font souffrir. On ne peut donc pas le présenter comme une annonce des neurosciences. Il ne dit pas non plus « l’âme n’existe pas » : il dit de cinq choses précises qu’elles ne sont pas un soi. P-018 : il confirme que l’expérience de « l’absence de tout moi », citée contre l’argument, est bien une tradition ancienne, écrite dès le Ier ou le IIe siècle. Son âge ne dit rien de sa vérité.
-- **Sources :** sydney-rs22, gandhari-rs22, gandhari-dico, gretil-sn3, cscd, ped, sydney-senior, baums
+- **Sources :** S-2300, S-2299, S-2298, S-2313, S-2316, S-2318, S-2301, S-2305
 
 ### L-070 Samyutta-Nikaya 12.15 (à Kaccayana), paragraphes 4 à 8, vol. II p. 17
 
@@ -1301,7 +1301,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** Thanissaro Bhikkhu, Kaccayanagotta Sutta (Samyutta 12.15), Access to Insight. Il écrit « this world is supported by … a polarity, that of existence & non-existence ». Même sens. Il suit la lecture « my self », comme l’édition birmane et le sanskrit.
 - **Confiance moyenne :** Texte solide, confirmé par un parallèle sanskrit d’une autre école. Mais il vient d’une édition moderne, une lecture hésite (« mon soi » ou « pas mon soi »), et le sens exact d’« existence » est discuté.
 - **Effet sur le dossier (P-010, O-053) :** P-010 demande « pourquoi y a-t-il quelque chose plutôt que rien ? ». Ce texte refuse de choisir entre « tout existe » et « rien n’existe », mais il parle de la façon dont les gens s’attachent au monde, pas de l’origine de l’univers : il ne répond donc pas à la question. O-053 : on pourrait y voir une pensée qui dépasse la logique. Le texte n’affirme aucune contradiction ; il rejette deux généralisations (« tout », « rien ») et met à la place une suite de conditions.
-- **Sources :** gretil-sn2, cscd, gretil-nidsa, gretil-mmk, ped, baums, ati-sn12, S-482, S-485
+- **Sources :** S-2312, S-2316, S-2321, S-2323, S-2318, S-2305, S-2327, S-482, S-485
 
 ### L-071 Majjhima-Nikaya 63 (petit discours à Malunkyaputta), la flèche, vol. I p. 429-430
 
@@ -1318,7 +1318,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** Thanissaro Bhikkhu, Cula-Malunkyovada Sutta (Majjhima 63), Access to Insight. Il écrit « I won’t have this arrow removed until I know… ». Même sens. Il traduit loka par « cosmos », je garde « monde ».
 - **Confiance moyenne :** Texte simple, deux éditions d’accord, traduction publiée d’accord. Pas « élevée », car il vient d’une édition moderne sans manuscrit ancien ouvert.
 - **Effet sur le dossier (O-079, O-080, P-009, O-090) :** O-079, O-080 et P-009 : le Bouddha de ce texte refuse de dire si le monde est éternel ou non. On ne peut donc citer ce discours ni pour un univers sans début, ni contre. O-090 : la même liste contient « l’âme et le corps sont-ils une seule chose ? », aussi laissée sans réponse ; ce texte n’est donc pas un appui pour le matérialisme, ni pour l’âme séparée. Il rejoint l’idée proposée en M-06 (une explication hors de notre portée), avec une différence : ici la question est jugée inutile pour guérir, pas impossible à résoudre. Un croyant ou un sceptique peut répondre qu’une question peut être importante même si elle ne guérit pas.
-- **Sources :** gretil-mn1, gretil-an5, cscd, gandhari-ea, ped, baums, ati-mn63, S-482, S-485
+- **Sources :** S-2311, S-2315, S-2316, S-2302, S-2318, S-2305, S-2051, S-482, S-485
 
 ### L-072 Samyutta-Nikaya 15.1 (l’herbe et le bois), paragraphes 3 à 7, vol. II p. 178
 
@@ -1335,7 +1335,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** Thanissaro Bhikkhu, Samyutta 15.3 (même formule d’ouverture), 1997, Access to Insight. Il écrit « From an inconstruable beginning comes transmigration. A beginning point is not evident ». Même sens : le début n’est pas visible. Le discours 15.1 lui-même n’est pas traduit sur ce site.
 - **Confiance moyenne :** La phrase est claire, et l’ancien commentaire va dans le même sens. Mais l’origine du mot clé est incertaine, et le texte vient d’une édition moderne sans manuscrit ancien ouvert.
 - **Effet sur le dossier (P-009, P-008, O-079, O-080) :** On pourrait citer ce texte comme l’affirmation d’un univers « sans commencement ». Il dit moins que cela, de deux façons : il dit qu’on ne VOIT pas de début, et il parle du cycle des vies, pas de l’univers physique. On ne peut donc pas le citer contre P-008 et P-009 comme la preuve qu’une tradition affirme un passé infini. Il ne soutient pas non plus ces arguments : la comparaison des mères traite une suite d’aïeules sans fin visible comme une chose pensable, sans y voir de contradiction, à la différence de P-009 et de N-02. O-079 et O-080 ne sont pas touchés : ce n’est pas un texte de cosmologie.
-- **Sources :** gretil-sn2, gretil-an5, cscd, vri-att, gandhari-ea, gretil-mmk, ped, baums, ati-sn15, S-482, S-485
+- **Sources :** S-2312, S-2315, S-2316, S-2317, S-2302, S-2323, S-2318, S-2305, S-2052, S-482, S-485
 
 ### L-073 Digha-Nikaya 16 (Mahaparinibbana-sutta), 6.7, dernières paroles du Bouddha, vol. II p. 156
 
@@ -1352,7 +1352,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** Sister Vajira et Francis Story, Maha-parinibbana Sutta (Digha 16), Access to Insight. Ils écrivent « All compounded things are subject to vanish. Strive with earnestness! » Même sens. « All » (toutes) n’est pas dans le pali de cette phrase, mais il est dans le sanskrit.
 - **Confiance moyenne :** Phrase courte et claire, éditions d’accord. Mais aucun manuscrit ancien ne la porte, et la version sanskrite a une autre deuxième moitié.
 - **Effet sur le dossier :** aucun argument du dossier. À noter : ces mots ne sont pas une thèse de physique. On ne peut pas les citer à l’appui de N-01 (« l’univers s’use, donc il a commencé ») ni d’O-100 : le texte dit que les choses produites finissent, pas que tout a commencé à un moment donné.
-- **Sources :** gretil-dn2, cscd, gretil-mps, gandhari-dhpk, gandhari-mps, ped, ati-dn16, S-482, S-485
+- **Sources :** S-2310, S-2316, S-2322, S-2297, S-2304, S-2318, S-2034, S-482, S-485
 
 ### L-074 Feuilles d’or de Khin Ba (Sri Ksetra, Birmanie), premier extrait, feuilles I à III, ligne 1 : la chaîne des conditions
 
@@ -1369,7 +1369,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** Thanissaro Bhikkhu, Samyutta 12.2 (même formule), Access to Insight. Il écrit « From ignorance as a requisite condition come fabrications ». Même chaîne, même sens. Je n’ai pas trouvé en accès libre une traduction faite sur les feuilles d’or.
 - **Confiance élevée :** Manuscrit complet et lisible, transcription publiée, photo comparée signe par signe, formule répétée dans de nombreux passages du canon (Ray en donne la liste). La date, elle, reste une estimation d’après l’écriture.
 - **Effet sur le dossier (P-004, O-032) :** O-032 : le plus ancien texte pali écrit que l’on possède explique l’origine de la souffrance par une suite de conditions, sans parler d’un créateur. Ce silence n’est pas un refus : la chaîne n’explique que la souffrance, pas l’existence de l’univers. P-004 : ce n’est pas une chaîne de causes qui remonte à une première. L’ignorance ouvre la liste sans être dite « première cause ». On ne peut donc pas s’en servir comme d’un argument de la première cause, ni comme d’une réfutation.
-- **Sources :** S-485, ray, zenodo-khinba, gretil-sn2, gretil-an5, ped, ati-sn12b
+- **Sources :** S-485, S-2329, S-2330, S-2312, S-2315, S-2318, S-2328
 
 ## Sumérien
 
@@ -1388,7 +1388,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** ETCSL t.1.7.4, J. Black et al., 1998-2006 (« the flood had swept over the land »). Même récit. Seule différence : ETCSL comprend « vagues et tempêtes », ici « la tempête sur les grandes eaux ». Cela ne change pas le sens.
 - **Confiance moyenne :** Six lignes entières et langue claire, mais un seul témoin, un mot inconnu (kab dug₄-ga) et une grammaire parfois irrégulière. Le sumérien n’a pas de langue parente connue : plusieurs sens restent discutés.
 - **Effet sur le dossier (O-107, O-106) :** O-107 : le texte confirme qu’un déluge avec un grand bateau et un homme sauvé était raconté en sumérien, sur une tablette bien plus ancienne que tout manuscrit de la Genèse. Trois limites. 1) La date de copie est large (1900-1600) : on ne peut pas dire cette tablette plus ancienne que la copie d’Atrahasis citée dans l’argument (vers 1635). 2) Le bitume et les oiseaux de l’argument ne sont dans aucune ligne conservée du récit sumérien ; ils viennent d’autres récits. La tablette étant cassée, leur absence ne prouve rien. 3) Le déluge dure ici sept jours, pas quarante. La ressemblance ne dit pas à elle seule qui dépend de qui. O-106 : le mot « Pays » ne suffit pas à prouver un déluge mondial ni une crue locale.
-- **Sources :** etcsl, cdli-p265876, lisman-2013, S-442, S-268
+- **Sources :** S-441, S-2353, S-2360, S-442, S-268
 
 ### L-076 Enki et Ninmah (ETCSL 1.1.2), lignes 29 à 33 et 37 : l’homme fait d’argile
 
@@ -1405,7 +1405,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** ETCSL t.1.1.2, 1999 (« My mother, the creature you planned will really come into existence ») ; Lisman, 2013. Accord avec ETCSL et Lisman. Désaccord avec Lambert sur un seul mot, mud : créature ou sang.
 - **Confiance moyenne :** Lignes entières, mais un mot à deux sens (mud) et une expression connue ici seulement. Le sumérien n’a pas de langue parente connue : plusieurs sens restent discutés.
 - **Effet sur le dossier :** Aucun argument du dossier. À noter pour la Genèse (L-003) : l’homme fait d’argile se trouve déjà en sumérien, vers 1900-1600 av. J.-C. Le but est différent : ici, l’homme est fait pour travailler à la place des dieux, et aucun souffle divin n’est donné. Le passage ne parle pas de sang de façon sûre. O-107 porte sur le déluge et n’est pas touché.
-- **Sources :** etcsl, cdli-p259234, lisman-2013, epsd2-glossaire
+- **Sources :** S-441, S-2354, S-2360, S-2350
 
 ### L-077 Gilgamesh, Enkidu et les Enfers (ETCSL 1.8.1.4, version A), lignes 1 à 13
 
@@ -1422,7 +1422,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** ETCSL t.1.8.1.4, 1998-2006 (« when the heavens had been separated from the earth ») ; Lisman, 2013. Même sens. ETCSL ajoute « pour la première fois » aux lignes 5 et 6 ; Lisman fait remarquer que ces mots ne sont pas dans le sumérien, et ils ne sont pas repris ici.
 - **Confiance moyenne :** Chaque ligne est lue sur plusieurs tablettes et les traductions publiées s’accordent. Mais ces tablettes ont été lues dans une partition publiée, pas sur l’image, et il reste un doute sur niĝ₂-du₇ et sur l’action de séparer, faite ou subie. Le sumérien n’a pas de langue parente connue : plusieurs sens restent discutés.
 - **Effet sur le dossier (O-107, O-125) :** O-107 vise l’originalité de la Genèse. Ce prologue montre que l’idée du ciel séparé de la terre au commencement est mésopotamienne et ancienne : poème vers 1900-1600, formule plus courte vers 2500 av. J.-C. Mais le texte ne parle pas de création à partir de rien, ni d’un dieu unique, ni d’un ordre en jours. O-125 dit que l’univers biblique ressemble à celui des voisins : ici on trouve bien trois étages (ciel, terre, monde d’en bas), mais rien sur une voûte solide. Même motif en Coran 21,30 (L-042) : il était écrit plus de deux mille ans avant.
-- **Sources :** etcsl, lisman-2013, cdli-gilgamesh, S-442
+- **Sources :** S-441, S-2360, S-2355, S-442
 
 ### L-078 L’homme et son dieu (ETCSL 5.2.4), lignes 28 à 32, 98 et 100 à 105 : la plainte
 
@@ -1438,7 +1438,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** ETCSL t.5.2.4, 1998-2006 (« Never has a sinless child been born to its mother »). Même sens. ETCSL écrit sinless, « sans péché » ; ici « sans faute ».
 - **Confiance moyenne :** La ligne 104 est claire. Les lignes 30, 32 et 105 sont difficiles, et je n’ai pas pu contrôler les tablettes une par une. Le sumérien n’a pas de langue parente connue : plusieurs sens restent discutés.
 - **Effet sur le dossier (O-022, O-030) :** O-022 (faute héritée d’Adam) : l’idée que tout être humain est en faute existait hors de la Bible, vers 1900-1600 av. J.-C., sans Adam. Cela affaiblit l’idée qu’elle serait propre à la Bible. Mais la ligne ne dit pas que la faute est héritée : elle n’aide donc ni ne réfute la doctrine visée. O-030 (silence de Dieu) : le reproche « jusqu’à quand ? » est très ancien. Dans la suite du poème, le dieu entend l’homme ; le texte n’est pas écrit contre les dieux.
-- **Sources :** etcsl, cdli-homme-dieu, epsd2-glossaire, S-442
+- **Sources :** S-441, S-2356, S-2350, S-442
 
 ### L-079 Instructions de Shuruppak (ETCSL 5.6.1), lignes 1 à 13
 
@@ -1455,7 +1455,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** ETCSL t.5.6.1, 1999 (« gave instructions to his son Zi-ud-sura »). Accord pour la version B. ETCSL ne traduit pas la version d’Abu Salabikh ; pour elle, je me suis appuyé sur les lemmes d’ePSD2 et sur le parallèle avec B.
 - **Confiance moyenne :** B est sûr. A est court, abîmé, dans une écriture qui note peu la grammaire, et un mot reste inconnu ; mais l’absence de Ziusudra se vérifie dans toutes les lignes conservées, y compris dans la phrase finale (revers, colonne 7). Le sumérien n’a pas de langue parente connue : plusieurs sens restent discutés.
 - **Effet sur le dossier (O-107) :** O-107 s’appuie sur des récits plus anciens que la Genèse. Comme ce texte existe déjà vers 2600-2500 av. J.-C. et que sa version courante nomme Ziusudra, on pourrait croire que le héros du déluge est attesté dès cette époque. Les deux copies anciennes ne le permettent pas : le fils y est sans nom, et le mot « crue » (uru₅) n’y sert que d’image dans un conseil. Ziusudra n’apparaît que dans les copies d’environ 1900-1600. Cela ne sauve pas l’originalité de la Genèse, toujours plus récente ; cela retire une preuve d’ancienneté trop haute.
-- **Sources :** epsd2-earlylit, cdli-shuruppak, etcsl, S-442
+- **Sources :** S-2358, S-2357, S-441, S-442
 
 ### L-080 Hymne au temple de Kesh (ETCSL 4.80.2), lignes 1 à 9
 
@@ -1472,7 +1472,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** ETCSL t.4.80.2, 1998-2006 (« The princely lord came forth royally from the house »). Accord pour B. Pour A, aucune traduction libre n’a été trouvée ; « grandeur princière » vient du glossaire ePSD2.
 - **Confiance moyenne :** B est sûr. A est court et cassé, et deux mots de la colonne 2 restent obscurs (PA.DUN₃). Le sumérien n’a pas de langue parente connue : plusieurs sens restent discutés.
 - **Effet sur le dossier (O-031, P-020) :** Avec les Instructions de Shuruppak, c’est une des œuvres sumériennes attestées le plus tôt (S-442). Cet hymne honore plusieurs dieux, avec un chef, Enlil. P-020 (presque toute l’humanité a cru au divin) : le texte va dans ce sens pour Sumer vers 2600-2500 av. J.-C. O-031 (les premiers humains n’avaient pas l’idée d’un Dieu unique) : le plus ancien écrit accessible ici montre des dieux multiples, pas un dieu unique. Mais il est vieux de moins de cinq mille ans et ne dit rien des croyances d’avant l’écriture.
-- **Sources :** cdli-kesh, etcsl, epsd2-glossaire, S-442
+- **Sources :** S-2359, S-441, S-2350, S-442
 
 ## Hénoch, apocryphes et livres grecs
 
@@ -1491,7 +1491,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** R. H. Charles, 1917, pour Hénoch (« He cometh with ten thousands of His holy ones »). Même sens. Charles mêle le guèze et le grec ; ici les textes sont traduits séparément, ce qui fait voir les écarts.
 - **Confiance moyenne :** Grec, guèze et Jude sont clairs. L’araméen, seul témoin de la langue d’origine, n’a que 26 lettres : il confirme cinq mots, pas la phrase.
 - **Effet sur le dossier (O-143) :** Aucun argument du dossier ne porte sur Jude citant Hénoch. Ce qui est établi : Jude cite ce passage, et cette partie d’Hénoch est placée au IIIe siècle av. J.-C. (S-443) ; Jude n’est donc pas un second témoin de la prophétie. O-143 (la divinité de Jésus aurait grandi avec le temps) est touché de loin : Jude emploie « Seigneur » dans une phrase qui, chez Hénoch, parle de Dieu. Si « Seigneur » désigne Jésus, c’est un signe de foi haute et ancienne ; mais le verset ne le dit pas. Citer Hénoch comme prophète ne prouve pas que le livre vienne d’Hénoch.
-- **Sources :** dss-abegg, leon-levy-4q204, swete-henoch, gez-dillmann, charles-1906, vaticanus, sblgnt, dclp-59976, dillmann-lexique, S-443
+- **Sources :** S-2239, S-2266, S-2267, S-2268, S-2269, S-2221, S-2230, S-2273, S-2271, S-443
 
 ### L-082 1 Hénoch 46,1-3 (Livre des Paraboles)
 
@@ -1508,7 +1508,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** R. H. Charles, 1917 (« This is the Son of Man who hath righteousness »). Même sens. Charles met des majuscules à « Son of Man » : il en fait un titre dès ce verset. Le guèze n’a pas de majuscules et écrit « ce fils d’homme ».
 - **Confiance moyenne :** Texte guèze clair et stable dans les manuscrits. Mais c’est une traduction éthiopienne, sans aucun témoin plus ancien que le XVe siècle ; l’original (grec, araméen ou hébreu) est perdu.
 - **Effet sur le dossier (O-143, O-141) :** O-143 : si les Paraboles datent d’avant les Évangiles ou de leur temps, l’idée d’un « fils d’homme » céleste choisi par Dieu existait déjà dans le judaïsme. La foi en un Jésus céleste n’aurait donc pas eu besoin d’une longue croissance ni d’une source païenne. Dans l’autre sens : ce livre manque à Qumrân, sa date est discutée, et il n’a été transmis que par des copistes chrétiens. Le poids de l’argument reste limité. O-141 emploie « Fils de l’homme » : le mot, à lui seul, veut d’abord dire « être humain ».
-- **Sources :** gez-dillmann, charles-1906, charles-1917, dillmann-lexique, S-443, S-444
+- **Sources :** S-2268, S-2269, S-2270, S-2271, S-443, S-444
 
 ### L-083 1 Hénoch 48,2-6 (Livre des Paraboles)
 
@@ -1525,7 +1525,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** R. H. Charles, 1917 (« hath he been chosen and hidden before Him, Before the creation of the world »). Même sens au verset 6. Au verset 5, Charles rapporte la louange au seul Seigneur des esprits ; le guèze de Dillmann garde un « lui » qui peut être le fils d’homme.
 - **Confiance moyenne :** Texte guèze clair, « avant la création » présent dans tous les manuscrits cités. Mais une seule langue de traduction, des copies au plus tôt du XVe siècle, faites par des chrétiens, et un sens discuté (existence réelle ou projet).
 - **Effet sur le dossier (O-143) :** O-143 : ce texte, tenu ici pour juif (J. T. Milik y voyait une œuvre chrétienne tardive, S-444), donne à un « fils d’homme » un nom prononcé avant la création, et fait tomber toute la terre devant lui. L’idée d’un envoyé présent auprès de Dieu avant le monde n’était donc pas étrangère au judaïsme : cela affaiblit la thèse d’une lente croissance, si le livre est bien du Ier siècle. Dans l’autre sens : il est « choisi » par Dieu, distinct de lui, et jamais appelé Dieu ; et la date comme la transmission sont incertaines. Le texte ne prouve pas la divinité de Jésus, il montre un vocabulaire disponible.
-- **Sources :** gez-dillmann, charles-1906, charles-1917, dillmann-lexique, martin-2023, cowan-2025, S-443, S-444
+- **Sources :** S-2268, S-2269, S-2270, S-2271, S-2274, S-2275, S-443, S-444
 
 ### L-084 Évangile selon Thomas, prologue et paroles 1 à 3
 
@@ -1542,7 +1542,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** M. M. Mattison, traduction du copte, domaine public (« These are the hidden sayings that the living Jesus spoke »). Même sens. Mattison traduit « your leaders », « vos chefs », là où le copte et le grec ont « ceux qui vous tirent ».
 - **Confiance moyenne :** Copte complet et clair. Le grec, plus ancien, est perdu à moitié ; sa partie lue suffit à montrer que le copte n’en est pas une copie exacte.
 - **Effet sur le dossier (O-144) :** O-144 (l’Église aurait caché les autres évangiles) : c’est le livre lui-même qui se présente comme fait de « paroles cachées » ; ce mot ne prouve pas que l’Église l’ait caché. Le papyrus grec montre aussi que Thomas circulait en Égypte au IIIe siècle et que son texte bougeait : entre les deux témoins, des phrases sont ajoutées, ôtées ou changées. On ne peut donc pas dater toute la version copte par le papyrus. Dans l’autre sens : un évangile de paroles, sans croix, était bien lu à cette époque.
-- **Sources :** dclp-654, thomas-scriptorium, lexique-copte, lsj, mattison-thomas, S-451, S-452
+- **Sources :** S-2276, S-2278, S-2279, S-2280, S-2281, S-451, S-452
 
 ### L-085 Évangile selon Thomas, parole 77
 
@@ -1559,7 +1559,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** M. M. Mattison, traduction du copte, domaine public (« The All has come from me and unfolds toward me »). Même sens général. Mattison comprend « se déploie vers moi » ; le verbe copte et sa préposition donnent plutôt « est parvenu jusqu’à moi ».
 - **Confiance élevée :** Les deux textes sont lisibles et simples. Le seul doute porte sur un verbe à deux sens, qui ne change pas l’essentiel.
 - **Effet sur le dossier (O-143, O-144) :** O-143 et O-144 : la phrase où Jésus dit « je suis le Tout » n’est attestée que dans la copie copte du IVe siècle. Le papyrus grec, plus ancien, a la seconde moitié ailleurs et sans elle ; comme il est incomplet, on ne peut pas dire que la première moitié n’existait pas. On ne peut donc pas s’en servir pour affirmer que « l’autre Jésus » de Thomas est plus simple et plus ancien : ici, c’est la version copte qui parle le plus haut. Cela ne dit pas non plus que Thomas soit entièrement tardif.
-- **Sources :** dclp-1, thomas-scriptorium, lexique-copte, mattison-thomas, S-451
+- **Sources :** S-2277, S-2278, S-2279, S-2281, S-451
 
 ### L-086 Évangile selon Thomas, parole 114
 
@@ -1575,7 +1575,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** A. Cwikla, Journal for Interdisciplinary Biblical Studies, 2019 (« I myself will guide her to make her male »). Accord complet. En revanche, M. M. Mattison traduit par une question (« am I to make her a man? ») et par « égale à vous » : le sens est alors l’inverse, et rien dans le copte ne l’impose.
 - **Confiance élevée :** Texte complet, mots courants, grammaire claire. Le sens profond de « mâle » reste discuté, pas la traduction.
 - **Effet sur le dossier (O-172, O-144) :** O-172 (un Dieu masculin au service des hommes) : ce texte chrétien ancien fait dire à Pierre que les femmes ne méritent pas la vie. Jésus refuse de la renvoyer et lui ouvre le royaume, mais à condition qu’elle devienne « mâle » : le masculin y reste la norme. C’est un appui réel à l’objection pour une partie du christianisme ancien ; ce n’est pas un texte du Nouveau Testament. O-144 : l’idée que les évangiles écartés étaient plus favorables aux femmes ne tient pas pour Thomas 114.
-- **Sources :** thomas-scriptorium, lexique-copte, cwikla-2019, mattison-thomas, S-451, S-452
+- **Sources :** S-2278, S-2279, S-2282, S-2281, S-451, S-452
 
 ### L-087 Évangile de Pierre 35-42
 
@@ -1592,7 +1592,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, nuance :** J. A. Robinson, 1892, sur Early Christian Writings (« two of them supporting one, and a cross following them »). Même récit. Robinson écrit une affirmation au verset 41, « Thou hast preached to them that sleep » ; ici, une question, comme Lods.
 - **Confiance moyenne :** Grec clair et éditions d’accord, mais un seul manuscrit, tardif, avec des fautes corrigées par les éditeurs, et que je n’ai pas vu.
 - **Effet sur le dossier (O-144, O-145) :** O-145 (la résurrection vue comme récit qui grandit) : ici, des gardes et des anciens voient Jésus sortir du tombeau, avec des géants et une croix qui parle. Aucun évangile du Nouveau Testament ne raconte la sortie elle-même. Le texte montre donc que des récits ont grandi : c’est un appui à l’objection. Dans l’autre sens, il fait voir par contraste la sobriété des quatre autres. O-144 : ce livre n’offre pas un Jésus plus simple ni plus historique ; son merveilleux est plus fort. La copie est du VIe-VIIe siècle : elle ne prouve rien sur la date de chaque détail.
-- **Sources :** lods-pierre, swete-pierre, dclp-59976, robinson-pierre, lsj, S-450, S-451
+- **Sources :** S-2283, S-2284, S-2273, S-2285, S-2280, S-450, S-451
 
 ### L-088 Didachè 7,1
 
@@ -1609,7 +1609,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** G. Bonet-Maury, 1884 (« Vous baptiserez dans de l’eau vive, au nom du Père »). Même sens. Bonet-Maury comprend aussi une eau courante.
 - **Confiance élevée :** Verset entier, lu sur le fac-similé, grec simple. Réserve : la copie est de 1056, bien après l’écriture du livre ; aucun papyrus connu ici ne contient ce chapitre.
 - **Effet sur le dossier (O-149) :** O-149 (la Trinité n’est pas dans la Bible) : la formule à trois noms est donc employée pour baptiser dans un écrit chrétien ancien hors du Nouveau Testament (50-120 selon S-450). Cela confirme l’usage, pas la doctrine : le verset ne dit pas que les trois sont égaux ni qu’ils sont un seul Dieu. Et la preuve matérielle est tardive : ce chapitre n’est lu que dans une copie de 1056, et le même livre emploie aussi « au nom du Seigneur » (9,5).
-- **Sources :** harris-1887, didache-grec, const-apost, bonet-maury, S-450, S-451
+- **Sources :** S-2286, S-2287, S-2288, S-2289, S-450, S-451
 
 ### L-089 2 Maccabées 7,28
 
@@ -1626,7 +1626,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, divergence :** Néo-Crampon Libre, 2022, CC BY-SA 4.0 (« sache que Dieu les a créés de rien »). Les deux traductions françaises du corpus (néo-Crampon et Giguet, 1872) disent « de rien ». La NETS, 2007, faite sur le grec critique, dit comme ici : « not make them out of things that existed ».
 - **Confiance élevée :** Verset entier lu sur le fac-similé du plus ancien manuscrit grec trouvé, confirmé par Swete. Ce qui reste discuté est la portée de la phrase, pas les mots.
 - **Effet sur le dossier (P-008, O-078) :** On cite souvent ce verset comme preuve biblique de la création à partir de rien. Le plus ancien manuscrit dit moins : « pas à partir de choses qui existaient ». « De rien » vient de la traduction latine. D’après Schmitz, les études de Schmuttermayr et de May concluent que le verset ne peut pas servir de texte de base à cette doctrine. Pour P-008 (kalam) et O-078 (le mot « rien ») : le croyant peut encore dire que le verset s’accorde avec une création sans matière préalable, car aucune matière n’est nommée ; il ne peut pas dire que le texte l’enseigne clairement. L’argument philosophique ne dépend pas de ce verset.
-- **Sources :** alexandrinus, swete-septante, brenton, schmitz-2mac, nets, neo-crampon, giguet, vulgate-2m, vaticanus, sinaiticus
+- **Sources :** S-2290, S-2291, S-2242, S-2292, S-2293, S-2294, S-2295, S-2296, S-2221, S-2272
 
 ### L-090 Sagesse 11,17
 
@@ -1643,7 +1643,7 @@ Page écrite par `corpus.mjs` à partir de `data/traductions/` et `data/traducti
 - **Traduction publiée, accord :** Néo-Crampon Libre, 2022, CC BY-SA 4.0 (« qui a fait le monde d’une matière informe ») ; NETS, 2007. Même sens dans les deux, et chez Giguet (1872).
 - **Confiance élevée :** Verset entier, lu sur l’image du Vaticanus, confirmé par le Sinaiticus ; mots clairs. Seule l’origine de la matière n’est pas dite.
 - **Effet sur le dossier (P-008, O-078, O-054) :** Dans la Bible catholique et orthodoxe, ce verset parle d’une création à partir d’une matière sans forme. La création à partir de rien n’est donc pas dite partout dans le texte biblique, et l’idée inverse y est même possible. Pour O-054 (un Dieu créateur de tout sans exception) : le verset ne tranche pas, car il ne dit pas qui a fait cette matière. P-008 et O-078 reposent sur la philosophie et la physique, pas sur ce verset ; il empêche seulement de dire « la Bible enseigne clairement la création à partir de rien ». À lire avec L-089 et L-001.
-- **Sources :** vaticanus, sinaiticus, swete-septante, brenton, neo-crampon, nets, giguet, lsj
+- **Sources :** S-2221, S-2272, S-2291, S-2242, S-2294, S-2293, S-2295, S-2280
 
 ## Liens du coffre
 - [[00_INDEX]]

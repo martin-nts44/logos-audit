@@ -53,9 +53,9 @@
     "note": "Même raison que P-049, avec le lait à la place de l'embryon. La réponse de P-049 vaut mot pour mot : l'argument suppose que personne ne pouvait savoir, or Aristote et le Talmud disaient déjà que le lait vient du sang. Le sens moderne est aussi choisi après coup : le verset ne parle ni de glande ni de sécrétion. Pour les commentateurs lus, il invite à admirer la bonté de Dieu."
    },
    "sources": [
-    "aristote-ga",
-    "talmud-bekhorot",
-    "tabari-16-66",
+    "S-2128",
+    "S-2129",
+    "S-2134",
     "S-383"
    ]
   },
@@ -77,7 +77,7 @@
     "note": "Argument classique de l'islam, absent des 225 entrées. P-049 part d'un savoir impossible à l'époque ; ici la raison est l'incapacité de l'homme à produire un texte. Sa réponse (un auteur grec le savait déjà) ne touche donc pas ce point. Il est très bref dans la vidéo. Sa forme forte, rapportée par l'Encyclopaedia of the Qur'an : s'il avait su écrire, on l'aurait accusé d'avoir copié. Points faibles : on peut composer et réciter sans savoir écrire, surtout dans une culture orale ; le mot arabe « ummi » a plusieurs sens ; et l'illettrisme est lui-même connu par la tradition (V-24-a03)."
    },
    "sources": [
-    "gunther-ummi"
+    "S-2139"
    ]
   },
   {
@@ -100,7 +100,7 @@
     "note": "Hésitation entre nouveau et présent. Aucune entrée ne traite ce cercle : prouver un livre par des textes qui le supposent déjà vrai. V-18-a23 dit la même chose de la Bible et a été jugé nouveau. Mais la réponse de P-047 s'en approche : un décor exact se trouve aussi dans des récits embellis. La forme de l'animateur est trop large : un historien peut garder un détail ordinaire d'un texte et laisser de côté ses miracles. Il faut une raison pour chaque détail, pas un rejet en bloc."
    },
    "sources": [
-    "gunther-ummi"
+    "S-2139"
    ]
   },
   {
@@ -123,7 +123,7 @@
     "note": "Hésitation entre présent et meilleure version. Même idée que M-12, une transmission orale soignée, appliquée à l'islam. P-047 défend un texte par le nombre de ses copies, et sa réponse vaut : mille copies parentes ne sont pas mille témoins. La donnée en plus est la chaîne de garants nommés, que l'on peut examiner. L'appelant ne la développe pas. L'animateur répond que les mêmes chaînes rapportent les miracles. Les savants musulmans jugent d'ailleurs certaines chaînes faibles : voir le hadith contrôlé plus bas."
    },
    "sources": [
-    "abudawud-2147"
+    "S-2142"
    ]
   },
   {
@@ -190,7 +190,7 @@
     "note": "O-048 donne la raison (compter les succès, oublier le reste) et O-125 l'applique aux erreurs scientifiques d'un texte sacré. Le hadith existe, dans le recueil de Bukhari. L'appelant répond que c'est un autre sujet. Une réponse plus solide existerait : un hadith n'a pas le rang du Coran, que les musulmans tiennent pour la parole même de Dieu."
    },
    "sources": [
-    "bukhari-5686"
+    "S-2140"
    ]
   },
   {
@@ -231,9 +231,9 @@
     "note": "La seconde partie est la réponse de P-049 : le sens moderne est choisi après coup. La première rappelle O-125. Mais elle vise un mot qui n'est pas dans l'arabe : le « mélange » vient de la traduction française, voir les faits contrôlés. La critique juste est plus simple : le verset ne décrit aucun mécanisme, donc il ne peut être ni confirmé ni réfuté en détail. Une réponse d'intelligence artificielle, sans référence, n'est pas une source."
    },
    "sources": [
-    "tanzil-16-66",
-    "tabari-16-66",
-    "pang-hartmann"
+    "S-2132",
+    "S-2134",
+    "S-2130"
    ]
   },
   {
@@ -256,7 +256,7 @@
     "note": "Même raison que O-121 : une loi dite divine permet un mal évident, donc elle n'est pas une norme parfaite. Un autre livre et un autre exemple ne rendent pas l'argument nouveau. O-172 porte sur l'autorité donnée aux hommes. Le verset dit bien « frappez-les » : la traduction L-048 du dépôt le confirme, dans trois copies anciennes."
    },
    "sources": [
-    "tanzil-16-66"
+    "S-2132"
    ]
   },
   {
@@ -279,8 +279,8 @@
     "note": "Hésitation entre nouveau et présent. La raison précise, le sens du mot fixé par les anciens commentateurs, n'est dans aucune entrée. Mais la réponse de O-121 a la même forme : la loi limite une pratique. Et sa réplique s'applique : limiter n'est pas interdire, et une règle de son temps n'est pas une norme parfaite. L'appelant a raison sur un point : la limite est ancienne, chez Tabari et Qurtubi, elle n'a pas été inventée récemment. Elle n'est pourtant pas dans le verset."
    },
    "sources": [
-    "qurtubi-4-34",
-    "tabari-4-34"
+    "S-2137",
+    "S-2138"
    ]
   },
   {
@@ -301,7 +301,7 @@
     "note": "O-121 utilise le même raisonnement : la loi de Moïse interdit sans exception le porc, elle pouvait donc interdire l'esclavage. M-11 raisonne aussi sur un silence. L'argument a une limite de fait : Qurtubi, lu dans la même émission, écrit qu'une compensation est due si les coups mènent à la mort. Il existe donc une sanction dans la tradition, pour les cas extrêmes."
    },
    "sources": [
-    "qurtubi-4-34"
+    "S-2137"
    ]
   },
   {
@@ -343,7 +343,7 @@
     "note": "Même raison que la réplique de O-120 : la lecture symbolique contredit le sens premier du texte. La lecture de Qurtubi est exacte sur ce point. Elle est incomplète : le même passage cite aussi Ibn Abbas, pour qui il s'agit d'un bâtonnet ou d'un objet semblable, ce qui donne en partie raison à l'appelant. Deux autres phrases traduites en direct sont fausses : voir les faits contrôlés."
    },
    "sources": [
-    "qurtubi-4-34"
+    "S-2137"
    ]
   },
   {
@@ -375,10 +375,10 @@
    "constat": "faux",
    "explication": "L'idée que le lait vient du sang est bien plus ancienne que le Coran. Aristote écrit que le lait est du sang « cuit », pas du sang gâté, et le Talmud de Babylone rapporte que le sang se transforme en lait. Côté moderne, une revue de 2007 place la fin des anciennes théories au XIXe siècle, et des travaux sur ce que le sang apporte aux protéines du lait datent au moins de 1938. L'appelant ne cite aucune étude. Ce qui est vrai : les éléments du lait viennent bien du sang.",
    "sources": [
-    "aristote-ga",
-    "talmud-bekhorot",
-    "pang-hartmann",
-    "mepham-1989"
+    "S-2128",
+    "S-2129",
+    "S-2130",
+    "S-2131"
    ]
   },
   {
@@ -388,8 +388,8 @@
    "constat": "imprecis",
    "explication": "La tradition musulmane l'affirme nettement, et l'appelant pouvait citer Coran 7,157 et 29,48, ce qu'il dit ignorer. Mais selon S. Günther, dans l'Encyclopaedia of the Qur'an, des recherches récentes comprennent « ummi » comme venant d'un peuple sans Écriture, et cette croyance semble s'être fixée au VIIIe siècle. Un hadith raconte aussi qu'il a écrit son nom. L'illettrisme est donc une tradition ancienne et discutée, pas un fait établi par des historiens.",
    "sources": [
-    "gunther-ummi",
-    "tanzil-16-66"
+    "S-2139",
+    "S-2132"
    ]
   },
   {
@@ -399,10 +399,10 @@
    "constat": "imprecis",
    "explication": "La biologie est exacte. Mais l'arabe dit « min bayni farthin wa-dam », « d'entre le contenu de la panse et le sang ». Le mot « mélange » est un ajout entre crochets dans la traduction de Hamidullah. Tabari (IXe-Xe siècle) et Ibn Kathir précisent même que le lait ne se mélange ni à l'un ni à l'autre. Le verset n'est donc ni faux pour cette raison, ni une description de la sécrétion : il ne nomme ni mamelle ni transformation.",
    "sources": [
-    "tanzil-16-66",
-    "hamidullah-16-66",
-    "tabari-16-66",
-    "ibn-kathir-16-66"
+    "S-2132",
+    "S-2133",
+    "S-2134",
+    "S-2135"
    ]
   },
   {
@@ -412,9 +412,9 @@
    "constat": "exact",
    "explication": "Tabari et Qurtubi rapportent tous deux la réponse d'Ibn Abbas, un compagnon du prophète : le coup non violent se donne « avec le siwak ou un objet semblable ». Ibn Kathir parle d'un coup sans violence. L'appelant avait donc raison, alors que l'émission le traite comme s'il inventait.",
    "sources": [
-    "qurtubi-4-34",
-    "tabari-4-34",
-    "ibn-kathir-4-34"
+    "S-2137",
+    "S-2138",
+    "S-2136"
    ]
   },
   {
@@ -424,7 +424,7 @@
    "constat": "faux",
    "explication": "Le texte dit l'inverse. L'arabe « fa-lā jarama idhā addā ilā l-halāk wajaba l-ḍamān » veut dire : il est certain que, si cela mène à la mort, une compensation est due. La même phrase vient de définir le coup permis comme celui qui ne casse pas d'os. L'erreur vient de « lā jarama », compris comme « pas de faute » alors qu'il signifie « assurément ». L'animateur hésitait à voix haute sur cette traduction.",
    "sources": [
-    "qurtubi-4-34"
+    "S-2137"
    ]
   },
   {
@@ -434,8 +434,8 @@
    "constat": "faux",
    "explication": "Le hadith dit que les épouses ne doivent laisser personne que le mari n'aime pas fouler ses tapis ou son lit. Qurtubi explique aussitôt le sens : ne pas laisser entrer chez lui une personne qu'il n'aime pas, et il précise que ce n'est pas l'adultère, puni autrement. La suite du même hadith demande de bien nourrir et vêtir l'épouse. Une voix conteste d'ailleurs la traduction sur le moment.",
    "sources": [
-    "qurtubi-4-34",
-    "abudawud-1905"
+    "S-2137",
+    "S-2141"
    ]
   },
   {
@@ -445,8 +445,8 @@
    "constat": "imprecis",
    "explication": "La phrase est bien dans le commentaire de Qurtubi, et dans les recueils d'Abu Dawud et d'Ibn Majah. Mais son authenticité est contestée : trois des quatre spécialistes modernes cités par la base consultée la jugent faible, un quatrième la juge acceptable. L'émission la donne comme une parole sûre du prophète. Elle montre au moins ce qu'un commentateur du XIIIe siècle trouvait normal de citer.",
    "sources": [
-    "qurtubi-4-34",
-    "abudawud-2147"
+    "S-2137",
+    "S-2142"
    ]
   },
   {
@@ -456,7 +456,7 @@
    "constat": "imprecis",
    "explication": "Beaucoup limitent le coup, mais « symbolique » est un mot moderne et « tous » est trop fort. Le commentaire qu'il cite dit aussi que la femme de haut rang se corrige par le reproche et celle de basse condition par le fouet, et il rapporte un hadith où l'homme n'a pas à répondre d'avoir frappé sa femme. Les textes de Nawawi et d'Ibn Achour qu'il nomme n'ont pas été ouverts.",
    "sources": [
-    "qurtubi-4-34"
+    "S-2137"
    ]
   },
   {
@@ -466,7 +466,7 @@
    "constat": "non_verifiable",
    "explication": "Aucune référence n'est donnée malgré plusieurs demandes. Nous n'en avons pas trouvé dans les textes ouverts. Qurtubi rapporte plutôt le contraire : une femme giflée se plaint, le prophète lui accorde d'abord de rendre le coup, puis le verset 4,34 arrive et cette décision est annulée. C'est un récit de commentateur, dont l'authenticité n'a pas été contrôlée.",
    "sources": [
-    "qurtubi-4-34"
+    "S-2137"
    ]
   }
  ],
@@ -544,127 +544,5 @@
    "effet": "V-24-a14, sens clair"
   }
  ],
- "limites": "Les sous-titres ne disent pas qui parle. L'attribution est déduite du contenu : elle est sûre pour l'animateur et l'appelant principal, incertaine pour les autres voix (a07, lecteur du verset à 9:27). L'arabe récité ou lu à voix haute est absent des sous-titres, donc les faits sur Qurtubi reposent sur le texte de son commentaire ouvert en ligne, pas sur ce qui a été prononcé. Face-à-face inégal : l'animateur coupe le micro, et l'appelant n'a ni ordinateur ni références. Ses arguments sont donc connus sous une forme plus faible que chez des défenseurs préparés, et leur échec ici ne dit rien de leur forme forte. N'ont pas été comptés comme arguments : les moqueries des deux côtés, les paris d'argent, et l'idée que si ce miracle échoue les autres échouent aussi (31:09), affirmée sans examen. Les textes de Nawawi et d'Ibn Achour cités par l'appelant n'ont pas été ouverts. Les dates d'Harvey ou de Claude Bernard, données par ChatGPT, n'ont pas été contrôlées. Les mots arabes ont été lus par nous, sans relecture par un arabisant.",
- "sources": [
-  {
-   "cle": "aristote-ga",
-   "reference": "Aristote, Génération des animaux, livre IV, chapitre 8 (777a), trad. anglaise A. L. Peck, Loeb, 1943, copie Internet Archive",
-   "domaine": "histoire des sciences",
-   "statut": "verifie",
-   "url": "https://archive.org/stream/generationofanim00arisuoft/generationofanim00arisuoft_djvu.txt",
-   "controle": "2026-12-28, CLAUDE, passage lu dans le texte numérisé : le lait est du sang élaboré, non du sang décomposé, critique d'Empédocle (T-10, V-24)"
-  },
-  {
-   "cle": "talmud-bekhorot",
-   "reference": "Talmud de Babylone, Bekhorot 6b, trad. anglaise, éd. Sefaria (William Davidson)",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.sefaria.org/Bekhorot.6b",
-   "controle": "2026-12-28, CLAUDE, passage lu par l'interface de Sefaria : le lait vient du sang, le sang se gâte et devient du lait ; avis contraire rapporté aussi (T-10, V-24)"
-  },
-  {
-   "cle": "pang-hartmann",
-   "reference": "W. W. Pang, P. E. Hartmann, « Initiation of human lactation: secretory differentiation and secretory activation », Journal of Mammary Gland Biology and Neoplasia 12(4), 2007, p. 211-221",
-   "domaine": "biologie",
-   "statut": "verifie",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/18027076/",
-   "controle": "2026-12-28, CLAUDE, résumé lu par l'interface de PubMed : théories depuis les Grecs, théorie du chyle jusqu'au XIXe siècle, puis éléments du lait reconnus comme venant du sang (T-10, V-24)"
-  },
-  {
-   "cle": "mepham-1989",
-   "reference": "T. B. Mepham, « Questions of validity in mammary physiology: methodology and ethics », Proceedings of the Nutrition Society 48, 1989",
-   "domaine": "biologie",
-   "statut": "verifie",
-   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/65C21BB43C48EB5F1A9455314765CF71/S0029665189000078a.pdf/questions-of-validity-in-mammary-physiology-methodology-and-ethics.pdf",
-   "controle": "2026-12-28, CLAUDE, PDF ouvert, passages lus : travaux de Graham et collègues, 1938, sur les précurseurs sanguins des protéines du lait (T-10, V-24)"
-  },
-  {
-   "cle": "tanzil-16-66",
-   "reference": "Coran 4,34, 7,157, 16,66 et 29,48, texte arabe, Tanzil, fichier XML du corpus C-06",
-   "domaine": "texte religieux",
-   "statut": "verifie",
-   "url": "https://tanzil.net/download/",
-   "controle": "2026-12-28, CLAUDE, versets lus en arabe dans le fichier : « min bayni farthin wa-damin », « wa-ḍribūhunna », « al-nabiyya l-ummiyya » (T-10, V-24)"
-  },
-  {
-   "cle": "hamidullah-16-66",
-   "reference": "Coran 16,66, traduction de M. Hamidullah, API alquran.cloud",
-   "domaine": "traductions",
-   "statut": "verifie",
-   "url": "https://api.alquran.cloud/v1/ayah/16:66/fr.hamidullah",
-   "controle": "2026-12-28, CLAUDE, verset lu : « mélange » est entre crochets, donc ajouté par le traducteur (T-10, V-24)"
-  },
-  {
-   "cle": "tabari-16-66",
-   "reference": "al-Tabari (mort en 923), Jami al-bayan, commentaire arabe de Coran 16,66",
-   "domaine": "commentaire ancien",
-   "statut": "verifie",
-   "url": "https://quran.com/16:66/tafsirs/ar-tafsir-al-tabari",
-   "controle": "2026-12-28, CLAUDE, fin du commentaire lue en arabe par l'interface de quran.com : lait dégagé du sang et du contenu de la panse, qui ne s'y sont pas mélangés (T-10, V-24)"
-  },
-  {
-   "cle": "ibn-kathir-16-66",
-   "reference": "Ibn Kathir (mort en 1373), commentaire de Coran 16,66, trad. anglaise abrégée",
-   "domaine": "commentaire ancien",
-   "statut": "verifie",
-   "url": "https://quran.com/16:66/tafsirs/en-tafisr-ibn-kathir",
-   "controle": "2026-12-28, CLAUDE, passage lu par l'interface de quran.com : sang, lait, urine et excréments suivent chacun leur chemin sans se mélanger (T-10, V-24)"
-  },
-  {
-   "cle": "ibn-kathir-4-34",
-   "reference": "Ibn Kathir (mort en 1373), commentaire de Coran 4,34, trad. anglaise abrégée",
-   "domaine": "commentaire ancien",
-   "statut": "verifie",
-   "url": "https://quran.com/4:34/tafsirs/en-tafisr-ibn-kathir",
-   "controle": "2026-12-28, CLAUDE, passage lu par l'interface de quran.com : coup sans violence après les deux autres étapes, hadith du pèlerinage d'adieu (T-10, V-24)"
-  },
-  {
-   "cle": "qurtubi-4-34",
-   "reference": "al-Qurtubi (mort en 1273), commentaire arabe de Coran 4,34",
-   "domaine": "commentaire ancien",
-   "statut": "verifie",
-   "url": "https://quran.com/4:34/tafsirs/ar-tafseer-al-qurtubi",
-   "controle": "2026-12-28, CLAUDE, questions 1, 7, 8 et 11 lues en arabe par l'interface de quran.com : occasion du verset, coup qui ne casse pas d'os, compensation en cas de mort, siwak d'après Ibn Abbas, fouet pour la femme de basse condition (T-10, V-24)"
-  },
-  {
-   "cle": "tabari-4-34",
-   "reference": "al-Tabari (mort en 923), Jami al-bayan, commentaire arabe de Coran 4,34",
-   "domaine": "commentaire ancien",
-   "statut": "verifie",
-   "url": "https://quran.com/4:34/tafsirs/ar-tafsir-al-tabari",
-   "controle": "2026-12-28, CLAUDE, passages sur le coup non violent lus en arabe par l'interface de quran.com : réponse d'Ibn Abbas, le siwak ou un objet semblable (T-10, V-24)"
-  },
-  {
-   "cle": "gunther-ummi",
-   "reference": "S. Günther, article « Ummi », Encyclopaedia of the Qur'an, vol. 5, Brill, 2006, copie de l'Université de Göttingen",
-   "domaine": "histoire des religions",
-   "statut": "verifie",
-   "url": "https://wwwt1.uni-goettingen.de/de/document/download/93ca6bdf24b34762a6937c355d2cd450.pdf/Guenther%20--%202006%20(art.%20UMMI%20-%20Encyclopaedia%20of%20the%20Qur'an%205).pdf",
-   "controle": "2026-12-28, CLAUDE, article lu dans le PDF : sens traditionnel et sens discutés, dogme formé vers le VIIIe siècle, argument classique de l'illettrisme comme preuve, récit de Hudaybiya (T-10, V-24)"
-  },
-  {
-   "cle": "bukhari-5686",
-   "reference": "Sahih al-Bukhari, hadith 5686, trad. anglaise, base hadith-api",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/5686.json",
-   "controle": "2026-12-28, CLAUDE, texte lu : lait et urine de chameau prescrits comme remède à des malades de Médine (T-10, V-24)"
-  },
-  {
-   "cle": "abudawud-1905",
-   "reference": "Sunan Abu Dawud, hadith 1905, récit de Jabir sur le pèlerinage d'adieu, trad. anglaise, base hadith-api",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-abudawud/1905.json",
-   "controle": "2026-12-28, CLAUDE, passage lu : ne laisser s'étendre sur vos lits personne que vous n'aimez pas, coup non sévère, nourriture et vêtements dus à l'épouse (T-10, V-24)"
-  },
-  {
-   "cle": "abudawud-2147",
-   "reference": "Sunan Abu Dawud, hadith 2147, et Sunan Ibn Majah, hadith 1986, base hadith-api",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-abudawud/2147.json",
-   "controle": "2026-12-28, CLAUDE, deux textes et avis sur leur authenticité lus : faible selon Albani, Arnaut et un troisième spécialiste, acceptable selon Zubair Ali Zai (T-10, V-24)"
-  }
- ]
+ "limites": "Les sous-titres ne disent pas qui parle. L'attribution est déduite du contenu : elle est sûre pour l'animateur et l'appelant principal, incertaine pour les autres voix (a07, lecteur du verset à 9:27). L'arabe récité ou lu à voix haute est absent des sous-titres, donc les faits sur Qurtubi reposent sur le texte de son commentaire ouvert en ligne, pas sur ce qui a été prononcé. Face-à-face inégal : l'animateur coupe le micro, et l'appelant n'a ni ordinateur ni références. Ses arguments sont donc connus sous une forme plus faible que chez des défenseurs préparés, et leur échec ici ne dit rien de leur forme forte. N'ont pas été comptés comme arguments : les moqueries des deux côtés, les paris d'argent, et l'idée que si ce miracle échoue les autres échouent aussi (31:09), affirmée sans examen. Les textes de Nawawi et d'Ibn Achour cités par l'appelant n'ont pas été ouverts. Les dates d'Harvey ou de Claude Bernard, données par ChatGPT, n'ont pas été contrôlées. Les mots arabes ont été lus par nous, sans relecture par un arabisant."
 }

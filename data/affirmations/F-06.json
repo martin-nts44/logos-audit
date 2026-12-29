@@ -24,7 +24,7 @@
    "camp": "neutre",
    "dit": "Il voit un soleil semblable à un disque d'argent mat, que l'on regarde sans effort. Puis il décrit ce que la foule voit : le soleil tremble et « danse ». Il note que d'autres disent voir le visage de la Vierge. Il laisse les savants juger.",
    "sources": [
-    "dcf"
+    "S-2412"
    ]
   },
   {
@@ -36,7 +36,7 @@
    "camp": "neutre",
    "dit": "Cette fois il écrit à la première personne : il a vu l'astre danser. Il refuse de choisir entre miracle et phénomène naturel. C'est le même témoin, pas un second.",
    "sources": [
-    "dcf"
+    "S-2412"
    ]
   },
   {
@@ -48,7 +48,7 @@
    "camp": "favorable",
    "dit": "C'est le récit le plus rapide. Le soleil s'approche des nuages et tourne comme une roue de feu, plus de huit minutes. Il ajoute que les enfants ont annoncé la paix pour ce jour ou bientôt.",
    "sources": [
-    "dcf"
+    "S-2412"
    ]
   },
   {
@@ -60,8 +60,8 @@
    "camp": "critique",
    "dit": "Il a vu les couleurs, la rotation et le soleil s'approcher. Mais un ou deux jours plus tard, devant un soleil à demi voilé, il a revu « les mêmes successions de couleurs, la même rotation ». Il en conclut que le seul fait extraordinaire tombe.",
    "sources": [
-    "ordem",
-    "reis"
+    "S-2413",
+    "S-2414"
    ]
   },
   {
@@ -73,7 +73,7 @@
    "camp": "favorable",
    "dit": "Presque tous décrivent un soleil qui tourne, des couleurs et une descente. Les quatre derniers déposent ensemble : même texte que le douzième, « parce qu'ils étaient ensemble ». Le vicaire dit ne pas avoir fait écrire les autres récits, puisqu'ils confirmaient.",
    "sources": [
-    "dcf"
+    "S-2412"
    ]
   },
   {
@@ -85,7 +85,7 @@
    "camp": "favorable",
    "dit": "Il décrit trois rotations du bord du soleil en 8 à 10 minutes. Il y voit un effet de l'atmosphère sur l'image du soleil, qu'il juge miraculeux par ses circonstances. Il ajoute que tous voient maintenant ces rotations, et que ce sera beaucoup d'imagination.",
    "sources": [
-    "dcf"
+    "S-2412"
    ]
   },
   {
@@ -97,7 +97,7 @@
    "camp": "favorable",
    "dit": "C'est le récit le plus précis : disque net et nacré, rotation rapide, puis descente d'un soleil rouge sang, paysage violet puis jaune. Il a testé et écarté un trouble de l'œil. Il écrit deux mois après, sans notes.",
    "sources": [
-    "dcf"
+    "S-2412"
    ]
   },
   {
@@ -109,7 +109,7 @@
    "camp": "neutre",
    "dit": "Toutes deux ont regardé le soleil et n'ont rien vu de ce que la foule criait. Sur une soixantaine de récits contrôlés par l'auteur, deux sont clairement négatifs. Les lettres d'origine n'ont pas été ouvertes ici.",
    "sources": [
-    "alexander"
+    "S-2415"
    ]
   },
   {
@@ -122,7 +122,7 @@
    "dit": "Des enfants sortent de l'école aux cris de la rue et voient le soleil descendre en zigzag. Un autre témoin raconte que le village noircissait des verres le matin pour regarder le soleil : il attendait donc un signe.",
    "sources": [
     "S-378",
-    "alexander"
+    "S-2415"
    ]
   },
   {
@@ -134,9 +134,9 @@
    "camp": "favorable",
    "dit": "La spécialiste de son œuvre, Cristina Nobre, dit n'avoir trouvé aucun écrit de lui sur ce fait. Selon Dalleur, il aurait vu une lumière à environ 66 degrés du soleil.",
    "sources": [
-    "dn-vieira",
+    "S-2416",
     "S-378",
-    "alexander"
+    "S-2415"
    ]
   },
   {
@@ -148,7 +148,7 @@
    "camp": "critique",
    "dit": "Un vrai mouvement du soleil aurait été enregistré, et il ne l'a pas été. L'évêque et la commission retournent l'argument : puisque rien n'est enregistré, le fait serait surnaturel.",
    "sources": [
-    "dcf"
+    "S-2412"
    ]
   },
   {
@@ -160,7 +160,7 @@
    "camp": "favorable",
    "dit": "Le rapport recopie trois récits déjà connus et parle de 70 000 personnes. Il conclut au surnaturel, surtout à cause de l'annonce. La lettre ajoute des témoins à des kilomètres, sans les nommer.",
    "sources": [
-    "dcf"
+    "S-2412"
    ]
   },
   {
@@ -197,8 +197,8 @@
    "appui": "Pinto Coelho, témoin du 13 octobre, a revu les mêmes effets un ou deux jours après. Garrett père dit que « tous » les voient ensuite. Les mêmes signes sont décrits les mois précédents et dans une douzaine d'autres lieux.",
    "limite": "Meessen a obtenu les couleurs, pas la rotation ni la chute. Garrett fils dit avoir écarté cet effet en fermant les yeux. Aucune lésion de l'œil n'est signalée. L'explication est sérieuse, mais elle n'a pas été reproduite en entier.",
    "sources": [
-    "ordem",
-    "dcf",
+    "S-2413",
+    "S-2412",
     "S-554",
     "S-378"
    ]
@@ -208,7 +208,7 @@
    "appui": "La pluie venait de cesser et des nuages légers passaient devant le soleil. Garrett père, favorable au miracle, parle lui-même d'un effet de l'atmosphère.",
    "limite": "Un voile de nuages explique le disque pâle, pas une rotation rapide ni une chute. Meessen juge exclue une cause seulement météorologique.",
    "sources": [
-    "dcf",
+    "S-2412",
     "S-554"
    ]
   },
@@ -217,8 +217,8 @@
    "appui": "Le signe était attendu à cette heure, les gens criaient, et certains ont vu la Vierge ou des croix, d'autres rien. Henrique Weiss raconte n'avoir rien vu en 1922, puis avoir vu en 1923 après qu'on lui eut dit d'insister.",
    "limite": "Seule, elle explique mal qu'un journaliste et un avocat réservés voient les mêmes couleurs et la même rotation que les fidèles.",
    "sources": [
-    "dcf",
-    "alexander"
+    "S-2412",
+    "S-2415"
    ]
   },
   {
@@ -226,51 +226,9 @@
    "appui": "Le lieu, le jour et l'heure étaient annoncés, ce qui est rare, et aucune explication n'a été vérifiée point par point.",
    "limite": "L'annonce attire la foule et la fait regarder le soleil : elle peut donc aussi causer l'effet. Des signes semblables ont été vus sans annonce, et l'annonce de la fin de la guerre était fausse.",
    "sources": [
-    "dcf",
+    "S-2412",
     "S-378"
    ]
-  }
- ],
- "sources": [
-  {
-   "cle": "dcf",
-   "reference": "Santuário de Fátima, « Documentação Crítica de Fátima. Seleção de documentos (1917-1930) », 2013",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://www.fatima.pt/files/upload/fontes/F001_DCF_selecao.pdf",
-   "controle": "2026-12-28, CLAUDE, documents 12, 13, 19, 21, 24, 28, 29 et 79 lus en portugais, en tout ou en grande partie, plus les passages sur le soleil du rapport du 13 avril 1930 et de la lettre pastorale du 13 octobre 1930 ; édition du sanctuaire (T-10, F-06)"
-  },
-  {
-   "cle": "ordem",
-   "reference": "D. Pinto Coelho (A. de F.), article d'A Ordem, 16 octobre 1917, transcription portugaise et traduction anglaise",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://slatestarcodex.com/Stuff/fatima_coelho.txt",
-   "controle": "2026-12-28, CLAUDE, transcription portugaise lue en entier ; l'image du journal est jointe sur le même site mais n'a pas été relue mot à mot (T-10, F-06)"
-  },
-  {
-   "cle": "reis",
-   "reference": "B. C. Reis, « Fátima: a recepção nos diários católicos (1917-1930) », Análise Social 36, 2001, p. 249-299",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://revistas.rcaap.pt/analisesocial/article/download/37141/25663/166577",
-   "controle": "2026-12-28, CLAUDE, pages 257 à 262 lues : article du 16 octobre 1917, auteur identifié comme Pinto Coelho, témoin présent qui conclut à des causes naturelles (T-10, F-06)"
-  },
-  {
-   "cle": "alexander",
-   "reference": "S. Alexander, « The Fatima Sun Miracle: Much More Than You Wanted To Know », Astral Codex Ten, 2025",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://www.astralcodexten.com/p/the-fatima-sun-miracle-much-more",
-   "controle": "2026-12-28, CLAUDE, article lu en grande partie : tri d'une soixantaine de récits, deux témoins négatifs cités, critique des témoins lointains ; auteur sceptique, blog et non revue savante (T-10, F-06)"
-  },
-  {
-   "cle": "dn-vieira",
-   "reference": "P. S. Luz, « O milagre do Sol, segundo Afonso Lopes Vieira », Diário de Notícias, 2020",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://www.dn.pt/arquivo/diario-de-noticias/o-milagre-do-sol-segundo-afonso-lopes-vieira-12903309.html",
-   "controle": "2026-12-28, CLAUDE, article lu : Cristina Nobre dit n'avoir rien trouvé d'écrit par le poète sur ce fait, connu par Costa Brochado (T-10, F-06)"
   }
  ]
 }

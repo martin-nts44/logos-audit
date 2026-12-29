@@ -149,7 +149,7 @@
     "note": "O-172 porte ce reproche contre les monothéismes. Sa réponse dit que Dieu n’est ni homme ni femme, et sa réplique objecte que cela change peu si l’on n’en parle qu’au masculin. L’argument apporte la donnée qui manque : une grande tradition parle vraiment de l’être suprême au féminin. Cela affaiblit la réplique pour l’idée de Dieu en général. Cela ne dit rien des institutions : l’orateur reconnaît lui-même du patriarcat dans l’hindouisme."
    },
    "sources": [
-    "witzel-femmes"
+    "S-2031"
    ]
   },
   {
@@ -191,8 +191,8 @@
    "constat": "imprecis",
    "explication": "La formule se lit au verset 20 du Vivekachudamani. La tradition donne ce texte à Shankara, mais des spécialistes en doutent : selon le traducteur John Grimes, la plupart des savants modernes rejettent cette attribution, qu’il défend pourtant comme possible. La présence de la formule dans ses commentaires sûrs n’a pas été contrôlée.",
    "sources": [
-    "vivekachudamani-20",
-    "vivekachudamani-auteur"
+    "S-2029",
+    "S-2030"
    ]
   },
   {
@@ -222,7 +222,7 @@
    "constat": "imprecis",
    "explication": "Pour le Rig-Véda, l’index ancien nomme une vingtaine de figures féminines comme auteurs. L’indianiste Michael Witzel juge que c’est une erreur courante : ces femmes parlent dans l’hymne, et c’est l’index qui en a fait des auteurs. Sur le fond l’orateur est donc proche de cet avis, mais sa phrase est absolue et la tradition hindoue dit autre chose.",
    "sources": [
-    "witzel-femmes"
+    "S-2031"
    ]
   }
  ],
@@ -246,31 +246,5 @@
    "effet": "V-13-a06, sens clair"
   }
  ],
- "limites": "Sous-titres mis en ligne par la chaîne, de bonne qualité. La piste automatique déforme presque tous les mots sanskrits (« mithya », « jagat », « Ishvara ») : sans la piste humaine, l’argument principal serait illisible. Vidéo de questions et réponses pour des personnes déjà proches de cette école : l’existence de brahman et d’Ishvara y est supposée, jamais démontrée. Elle est classée « croyante » parce que l’orateur défend un être suprême qui crée, gouverne et répond aux prières, même s’il le place sous un absolu impersonnel. L’Advaita est une école du Vedanta parmi d’autres : des écoles hindoues dévotionnelles refusent de tenir le Dieu personnel pour moins réel (point connu, non contrôlé ici), et la vidéo ne le dit pas. Le verset du Vivekachudamani a été lu en sanskrit et en anglais ; les commentaires de Shankara n’ont pas été ouverts, seulement leur présentation par l’encyclopédie de Stanford.",
- "sources": [
-  {
-   "cle": "vivekachudamani-20",
-   "reference": "Vivekachudamani, verset 20, texte sanskrit et trad. anglaise, Wisdom Library",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.wisdomlib.org/hinduism/book/vivekachudamani/d/doc144468.html",
-   "controle": "2026-12-28, CLAUDE, verset lu : brahma satyaṃ jaganmithyā (T-10, V-13)"
-  },
-  {
-   "cle": "vivekachudamani-auteur",
-   "reference": "« Vivekachudamani », Wikipédia en anglais, section sur l’auteur",
-   "domaine": "philosophie indienne",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Vivekachudamani",
-   "controle": "2026-12-28, CLAUDE, section lue : Isayeva et Mayeda contre l’attribution, Hacker pour, Ingalls contre, position de Grimes ; source secondaire (T-10, V-13)"
-  },
-  {
-   "cle": "witzel-femmes",
-   "reference": "M. Witzel, étude sur les femmes tenues pour auteurs d’hymnes du Rig-Véda, dépôt DASH de Harvard",
-   "domaine": "philologie védique",
-   "statut": "verifie",
-   "url": "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-afca-6bd4-e053-0100007fdf3b/content",
-   "controle": "2026-12-28, CLAUDE, introduction et cas d’Apala et de Ghosha lus : une vingtaine de figures féminines nommées par l’Anukramani, attribution jugée peu fiable (T-10, V-13)"
-  }
- ]
+ "limites": "Sous-titres mis en ligne par la chaîne, de bonne qualité. La piste automatique déforme presque tous les mots sanskrits (« mithya », « jagat », « Ishvara ») : sans la piste humaine, l’argument principal serait illisible. Vidéo de questions et réponses pour des personnes déjà proches de cette école : l’existence de brahman et d’Ishvara y est supposée, jamais démontrée. Elle est classée « croyante » parce que l’orateur défend un être suprême qui crée, gouverne et répond aux prières, même s’il le place sous un absolu impersonnel. L’Advaita est une école du Vedanta parmi d’autres : des écoles hindoues dévotionnelles refusent de tenir le Dieu personnel pour moins réel (point connu, non contrôlé ici), et la vidéo ne le dit pas. Le verset du Vivekachudamani a été lu en sanskrit et en anglais ; les commentaires de Shankara n’ont pas été ouverts, seulement leur présentation par l’encyclopédie de Stanford."
 }

@@ -130,8 +130,8 @@
    "sources": [
     "S-125",
     "S-126",
-    "masters-2006",
-    "hodge-2007"
+    "S-2115",
+    "S-2116"
    ]
   },
   {
@@ -177,8 +177,8 @@
     "note": "Hésitation entre présent et nouveau. Aucune entrée ne dit que le contenu des visions suit la doctrine discutée au même moment. Mais O-039 (le croyant retrouve ses propres idées en Dieu) et la réponse de Hick dans O-037 (une même réalité perçue à travers une culture) couvrent une partie du terrain. Point faible à contrôler : la date de Fatima ne va pas, et l'on répond souvent que les voyants étaient des enfants peu instruits."
    },
    "sources": [
-    "ineffabilis-deus",
-    "wiki-salette",
+    "S-2120",
+    "S-2121",
     "S-378"
    ]
   },
@@ -224,7 +224,7 @@
    "sources": [
     "S-253",
     "S-254",
-    "segond-v23"
+    "S-2122"
    ]
   },
   {
@@ -312,7 +312,7 @@
     "note": "Aucune entrée ne reproche à un livre saint ce qu'il tait. O-125 porte sur des erreurs, et sa réponse (la science n'est pas le sujet de la Bible) ne suffit pas : ici le reproche est moral, car ce silence coûte des vies. O-012 porte sur la maladie elle-même, pas sur l'aide refusée dans la révélation. Point faible important : l'exemple choisi est mauvais. Deutéronome 23, 12-13 ordonne justement d'aller hors du camp et de recouvrir ses excréments, et d'autres lois demandent de se laver les mains. La forme solide est donc : ni la cause des maladies, ni l'eau bouillie, ni le soin des plaies ne sont donnés."
    },
    "sources": [
-    "segond-v23"
+    "S-2122"
    ]
   },
   {
@@ -359,7 +359,7 @@
    },
    "sources": [
     "S-383",
-    "wiki-age-or"
+    "S-2123"
    ]
   },
   {
@@ -381,7 +381,7 @@
    },
    "sources": [
     "S-383",
-    "quran-23"
+    "S-2124"
    ]
   },
   {
@@ -403,8 +403,8 @@
    },
    "sources": [
     "S-383",
-    "quran-23",
-    "openstax-8-5"
+    "S-2124",
+    "S-2125"
    ]
   },
   {
@@ -437,7 +437,7 @@
    "constat": "exact",
    "explication": "Les deux résumés le disent. Masters : quatorze études, effet non différent de zéro, et conseil de ne plus financer ces recherches. Benson : 52 % de complications avec prière et 51 % sans, chez ceux qui ne savaient pas ; 59 % chez ceux qui se savaient priés. Les cas graves et les décès étaient semblables dans les trois groupes, ce que l'orateur ne dit pas.",
    "sources": [
-    "masters-2006",
+    "S-2115",
     "S-125"
    ]
   },
@@ -448,9 +448,9 @@
    "constat": "imprecis",
    "explication": "La conclusion principale manque. L'auteur, David Hodge, trouve un effet petit mais significatif en faveur de la prière (0,171 ; p = 0,015), et son université a annoncé que la prière marche. Il juge tout de même ce traitement non validé. Le lien avec la rigueur des études n'est pas dans le résumé ; il est peut-être dans l'article, non ouvert. Le neurologue Steven Novella critique cette synthèse, car elle garde une étude discréditée. Pour les malades suivis dans dix essais, la synthèse Cochrane ne trouve pas d'effet clair.",
    "sources": [
-    "hodge-2007",
-    "asu-hodge",
-    "novella-hodge",
+    "S-2116",
+    "S-2117",
+    "S-2118",
     "S-126"
    ]
   },
@@ -461,7 +461,7 @@
    "constat": "imprecis",
    "explication": "Presque exact. Entre 1978 et 2018, sept guérisons sont reconnues miraculeuses (1978, 1989, 1999, 2005, 2012, 2013, 2018), et une huitième, en 2011, est déclarée remarquable mais pas miraculeuse. Le total est de 72 depuis 1858. L'ordre de grandeur des visites est juste : plus de 200 millions entre 1952 et 2008.",
    "sources": [
-    "wiki-lourdes",
+    "S-2119",
     "S-137",
     "S-138"
    ]
@@ -473,8 +473,8 @@
    "constat": "imprecis",
    "explication": "Le dogme est défini par Pie IX le 8 décembre 1854. La Salette (1846) et Lourdes (1858) en sont proches. Fatima (1917) vient 63 ans plus tard. Il n'y a pas eu de vote : le pape a demandé par lettre l'avis des évêques en 1849, puis a décidé de sa propre autorité.",
    "sources": [
-    "ineffabilis-deus",
-    "wiki-salette",
+    "S-2120",
+    "S-2121",
     "S-378"
    ]
   },
@@ -485,7 +485,7 @@
    "constat": "imprecis",
    "explication": "Ce sont deux récits collés. Dans Genèse 1, les animaux viennent avant l'homme et la femme, créés ensemble. L'ordre homme, animaux, femme est celui de Genèse 2. La remarque utile reste vraie : dans Genèse 1, les plantes (versets 11-12) précèdent le Soleil (versets 14-16).",
    "sources": [
-    "segond-v23",
+    "S-2122",
     "S-269"
    ]
   },
@@ -507,7 +507,7 @@
    "constat": "faux",
    "explication": "Deutéronome 23, 12-13 demande un lieu hors du camp, et un outil pour creuser et recouvrir ses excréments. Exode 30, 19-21 fait laver mains et pieds aux prêtres, Lévitique 15, 11 parle de mains lavées. Le but annoncé est la pureté devant Dieu, pas la santé, et aucune cause des maladies n'est donnée.",
    "sources": [
-    "segond-v23"
+    "S-2122"
    ]
   },
   {
@@ -528,7 +528,7 @@
    "constat": "imprecis",
    "explication": "L'âge d'or est daté du VIIIe au XIVe siècle, avec les grandes traductions du grec à Bagdad. Le Coran est du VIIe siècle. Cette science ne peut donc pas expliquer son contenu. Des idées médicales grecques plus anciennes pouvaient en revanche circuler, sans que l'emprunt soit établi.",
    "sources": [
-    "wiki-age-or",
+    "S-2123",
     "S-383"
    ]
   },
@@ -539,8 +539,8 @@
    "constat": "faux",
    "explication": "Il s'agit très probablement de Keith Moore, professeur d'anatomie à Toronto. La base officielle des prix Nobel n'a qu'un lauréat Moore : Stanford Moore, chimie, 1972. Moore a bien écrit en 1986 un article favorable à cette lecture. En 2002, il aurait refusé d'en reparler à un journaliste. L'orateur montre l'extrait sans relever l'erreur.",
    "sources": [
-    "nobel-api",
-    "springer-moore"
+    "S-2126",
+    "S-2127"
    ]
   }
  ],
@@ -618,111 +618,5 @@
    "effet": "V-23-a18 : début illisible, il cache peut-être le nom d'un auteur cité. Le sens reste clair."
   }
  ],
- "limites": "Sous-titres automatiques sans ponctuation, avec beaucoup de mots mal lus. L'orateur dit lui-même que ses comparaisons gardent une part personnelle : aucune vraisemblance n'est chiffrée. Il annonce viser le catholicisme, mais décrit surtout une lecture littérale (monde de six mille ans, six jours). Les graphiques envoyés par les spectateurs (2:26 à 3:28) ne sont pas des arguments, et l'orateur précise qu'ils ne représentent pas la population. Hodge 2007 n'a été lu que par son résumé. La vidéo a un seul point de vue : les réponses des croyants n'y sont pas exposées, sauf un extrait sur le Coran.",
- "sources": [
-  {
-   "cle": "masters-2006",
-   "reference": "K. S. Masters, G. I. Spielmans, J. T. Goodson, « Are there demonstrable effects of distant intercessory prayer? A meta-analytic review », Annals of Behavioral Medicine 32(1), 2006, p. 21-26",
-   "domaine": "tests empiriques",
-   "statut": "verifie",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/16827626/",
-   "controle": "2026-12-28, CLAUDE, résumé PubMed lu : 14 études, effet global de 0,100 non différent de zéro, 0,012 sans une étude discutée, conseil de ne plus financer (T-10, V-23)"
-  },
-  {
-   "cle": "hodge-2007",
-   "reference": "D. R. Hodge, « A Systematic Review of the Empirical Literature on Intercessory Prayer », Research on Social Work Practice 17(2), 2007, p. 174-187",
-   "domaine": "tests empiriques",
-   "statut": "verifie",
-   "url": "https://api.openalex.org/works/doi:10.1177/1049731506296170",
-   "controle": "2026-12-28, CLAUDE, résumé lu dans la base OpenAlex, article payant non ouvert : effet petit mais significatif, g = -0,171, p = 0,015, intervention classée expérimentale (T-10, V-23)"
-  },
-  {
-   "cle": "asu-hodge",
-   "reference": "Arizona State University, « Does God answer prayer? ASU research says 'yes' », communiqué, 2007",
-   "domaine": "tests empiriques",
-   "statut": "verifie",
-   "url": "https://news.asu.edu/content/does-god-answer-prayer-asu-research-says-yes",
-   "controle": "2026-12-28, CLAUDE, communiqué lu : 17 études, effet net positif selon l'auteur, pas assez pour un traitement validé (T-10, V-23)"
-  },
-  {
-   "cle": "novella-hodge",
-   "reference": "S. Novella, « An Intercessory Prayer Hodge Podge », NeuroLogica Blog, 15 mars 2007",
-   "domaine": "tests empiriques",
-   "statut": "verifie",
-   "url": "https://theness.com/neurologicablog/?p=89",
-   "controle": "2026-12-28, CLAUDE, billet lu : critique de la synthèse de Hodge, qui mélange des mesures différentes et garde l'étude discréditée de Wirth (T-10, V-23)"
-  },
-  {
-   "cle": "wiki-lourdes",
-   "reference": "Wikipédia en français, « Guérisons de Lourdes »",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://fr.wikipedia.org/wiki/Gu%C3%A9risons_de_Lourdes",
-   "controle": "2026-12-28, CLAUDE, texte lu par l'API du site : liste datée des reconnaissances, 72 au total en 2025, cas de 2011 dit remarquable et non miraculeux ; source secondaire (T-10, V-23)"
-  },
-  {
-   "cle": "ineffabilis-deus",
-   "reference": "Pie IX, Ineffabilis Deus, 8 décembre 1854, trad. anglaise (New Advent)",
-   "domaine": "theologie",
-   "statut": "verifie",
-   "url": "https://www.newadvent.org/library/docs_pi09id.htm",
-   "controle": "2026-12-28, CLAUDE, texte ouvert, passages lus : lettre aux évêques du 2 février 1849, définition par l'autorité du pape, date (T-10, V-23)"
-  },
-  {
-   "cle": "wiki-salette",
-   "reference": "Wikipédia en français, « Notre-Dame de La Salette »",
-   "domaine": "histoire",
-   "statut": "verifie",
-   "url": "https://fr.wikipedia.org/wiki/Notre-Dame_de_La_Salette",
-   "controle": "2026-12-28, CLAUDE, texte lu par l'API du site : apparition rapportée le 19 septembre 1846 ; source secondaire (T-10, V-23)"
-  },
-  {
-   "cle": "segond-v23",
-   "reference": "Bible, trad. Louis Segond 1910 : Genèse 1, Exode 30.17-21, Lévitique 15.11, Deutéronome 23.10-15 (Bible Gateway)",
-   "domaine": "texte biblique",
-   "statut": "verifie",
-   "url": "https://www.biblegateway.com/passage/?search=Deut%C3%A9ronome+23:10-15&version=LSG",
-   "controle": "2026-12-28, CLAUDE, quatre passages ouverts et lus : ordre de la création, mains et pieds lavés, lieu hors du camp et outil pour creuser (T-10, V-23)"
-  },
-  {
-   "cle": "wiki-age-or",
-   "reference": "Wikipédia en anglais, « Islamic Golden Age »",
-   "domaine": "histoire des sciences",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Islamic_Golden_Age",
-   "controle": "2026-12-28, CLAUDE, introduction lue par l'API du site : du VIIIe au XIVe siècle, début sous Harun al-Rashid, traductions à Bagdad ; source secondaire (T-10, V-23)"
-  },
-  {
-   "cle": "quran-23",
-   "reference": "Coran 23, 13-14, texte arabe et traductions, dont Saheeh International et la traduction française de Hamidullah révisée (Quran.com)",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://quran.com/23/13",
-   "controle": "2026-12-28, CLAUDE, deux versets lus par l'API du site : « reposoir solide » glosé par « the womb », mot rendu par « adhérence » ou « grumeau de sang », os puis chair (T-10, V-23)"
-  },
-  {
-   "cle": "openstax-8-5",
-   "reference": "Anatomy and Physiology, section 8.5 « Development of the Appendicular Skeleton », OpenStax",
-   "domaine": "biologie",
-   "statut": "verifie",
-   "url": "https://openstax.org/books/anatomy-and-physiology/pages/8-5-development-of-the-appendicular-skeleton",
-   "controle": "2026-12-28, CLAUDE, section lue : même tissu d'origine pour os et muscle, cartilage des membres à la sixième semaine, début d'ossification du fémur à la fin de la septième (T-10, V-23)"
-  },
-  {
-   "cle": "nobel-api",
-   "reference": "Fondation Nobel, base des lauréats",
-   "domaine": "histoire des sciences",
-   "statut": "verifie",
-   "url": "https://api.nobelprize.org/2.1/laureates?name=moore",
-   "controle": "2026-12-28, CLAUDE, base interrogée : un seul lauréat nommé Moore, Stanford Moore, chimie, 1972 (T-10, V-23)"
-  },
-  {
-   "cle": "springer-moore",
-   "reference": "« Why Does an Ancient Text Ask Humanity to Think About Creation? », Springer Nature Research Communities",
-   "domaine": "histoire des sciences",
-   "statut": "verifie",
-   "url": "https://communities.springernature.com/posts/why-does-an-ancient-text-ask-humanity-to-think-about-creation",
-   "controle": "2026-12-28, CLAUDE, billet lu, partie sur K. Moore : professeur d'anatomie à Toronto, édition de 1983 avec al-Zindani, article de 1986, refus d'entretien rapporté en 2002 ; source secondaire (T-10, V-23)"
-  }
- ]
+ "limites": "Sous-titres automatiques sans ponctuation, avec beaucoup de mots mal lus. L'orateur dit lui-même que ses comparaisons gardent une part personnelle : aucune vraisemblance n'est chiffrée. Il annonce viser le catholicisme, mais décrit surtout une lecture littérale (monde de six mille ans, six jours). Les graphiques envoyés par les spectateurs (2:26 à 3:28) ne sont pas des arguments, et l'orateur précise qu'ils ne représentent pas la population. Hodge 2007 n'a été lu que par son résumé. La vidéo a un seul point de vue : les réponses des croyants n'y sont pas exposées, sauf un extrait sur le Coran."
 }

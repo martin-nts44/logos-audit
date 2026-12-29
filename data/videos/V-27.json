@@ -149,7 +149,7 @@
    },
    "sources": [
     "S-236",
-    "hirondelles-2013"
+    "S-2167"
    ]
   },
   {
@@ -233,8 +233,8 @@
     "note": "La réponse de O-083 dit que « rien n'oblige à croire que les humains sont son seul but ». Ici, on le montre par des textes précis, tous exacts. Cela affaiblit la cible de O-083, un Dieu dont les humains seraient le souci principal. Joe Bart l'admet (22:30). Limites : ces textes disent ce que la Bible enseigne, pas que Dieu existe, et ils rendent plus dure la question de la souffrance animale (O-009, O-010)."
    },
    "sources": [
-    "segond-v27",
-    "wlc-genese"
+    "S-2162",
+    "S-2163"
    ]
   },
   {
@@ -277,7 +277,7 @@
     "note": "Hésitation entre présent et nouveau. L'idée que chacun part de ses présupposés est au cœur de P-023, mais P-023 parle de la logique et des valeurs, pas des preuves en biologie. Joe Bart répond bien (26:16) : cela vaut autant pour la Bible, donc cela ne donne raison à personne. Surtout, une bonne lecture des faits annonce ce qu'on va trouver, et l'évolution l'a souvent fait. O-084 l'appuie sur les fossiles et la génétique."
    },
    "sources": [
-    "ucb-evolution"
+    "S-2164"
    ]
   },
   {
@@ -322,7 +322,7 @@
     "note": "Aucune entrée ne traite ce cercle. O-032 reproche aux textes sacrés de se contredire entre eux, pas de se garantir eux-mêmes, et sa réponse (l'un des témoins peut avoir raison) ne répond pas au cercle. Descartes, croyant, l'écrit déjà en 1641 aux théologiens : cette preuve ne peut pas être proposée aux incroyants. Point faible : l'argument ne vise pas Dieu, seulement une mauvaise preuve. Il ne touche pas celui qui utilise la Bible comme source historique ordinaire (P-033, P-047), ni une prophétie qu'on pourrait contrôler du dehors (P-037)."
    },
    "sources": [
-    "descartes-epitre"
+    "S-2174"
    ]
   },
   {
@@ -388,7 +388,7 @@
    },
    "sources": [
     "S-163",
-    "segond-v27"
+    "S-2162"
    ]
   },
   {
@@ -580,7 +580,7 @@
     "note": "Hésitation entre présent et nouveau. O-151 fait aussi de l'absence de croyance le point de départ, mais comme règle de débat, pas comme fait d'enfance. O-031 parle des premiers humains. Le fait est contrôlable et discuté, voir plus bas. Même vrai, il ne dit pas si Dieu existe : un enfant ne naît pas non plus avec l'idée de l'atome."
    },
    "sources": [
-    "tarzan-2013",
+    "S-2173",
     "S-190"
    ]
   },
@@ -624,8 +624,8 @@
     "note": "Aucune entrée ne relève cette différence de traitement. O-020 parle de la nature du mal, et sa réponse (le mal est un manque) dit pourquoi Dieu n'a pas créé le mal, pas pourquoi je n'aurais aucune part au bien. O-055 porte sur ce que Dieu sait d'avance. Réponse possible, non donnée dans la vidéo : dans le Catéchisme (§ 2008), l'homme collabore librement, et le mérite revient à Dieu d'abord, à lui ensuite. L'objection touche donc surtout la version entendue ici, où l'homme n'est bon en rien."
    },
    "sources": [
-    "cec-2008",
-    "segond-v27"
+    "S-2175",
+    "S-2162"
    ]
   },
   {
@@ -689,7 +689,7 @@
     "note": "Même conclusion que P-011. La réponse de Joe Bart est celle de a02 : ce que l'on sent comme juste change avec la société où l'on a grandi. Une partie commune peut exister sans désigner sa source."
    },
    "sources": [
-    "segond-v27"
+    "S-2162"
    ]
   }
  ],
@@ -701,9 +701,9 @@
    "constat": "imprecis",
    "explication": "Le fond est juste : l'ascendance commune est admise par la science. Les deux exemples sont trop forts. Un test d'ADN vendu au public voit bien quelques générations ; seule la lignée des mères remonte à une femme d'il y a environ 150 000 à 200 000 ans, commune à tous. Le coccyx est bien un reste de queue, mais des muscles du bassin et de la fesse y sont attachés.",
    "sources": [
-    "ucb-evolution",
-    "thetech-adn",
-    "spine-coccyx"
+    "S-2164",
+    "S-2165",
+    "S-2166"
    ]
   },
   {
@@ -713,8 +713,8 @@
    "constat": "exact",
    "explication": "Genèse 1, 22 bénit poissons et oiseaux avant l'homme (1, 28). Psaume 36, 7 et Jonas 4, 11 disent bien ce qu'il en dit. En hébreu, Genèse 1, 20 et 2, 7 emploient les mêmes mots, « nefesh haya », pour les animaux et pour l'homme. Le sens est « être vivant » : cela ne dit pas que l'âme survit à la mort.",
    "sources": [
-    "segond-v27",
-    "wlc-genese"
+    "S-2162",
+    "S-2163"
    ]
   },
   {
@@ -724,7 +724,7 @@
    "constat": "faux",
    "explication": "Le centre de l'université de Berkeley sur l'évolution range cette idée parmi les erreurs courantes. Les chercheurs discutent de la façon dont l'évolution agit, pas de son existence. Les découvertes depuis Darwin ont complété la théorie sans renverser l'ascendance commune ni la sélection.",
    "sources": [
-    "ucb-evolution",
+    "S-2164",
     "S-236"
    ]
   },
@@ -735,7 +735,7 @@
    "constat": "exact",
    "explication": "Charles et Mary Brown ont suivi une espèce, l'hirondelle à front blanc, au Nebraska pendant trente ans. Les oiseaux tués ont diminué, et ceux qui meurent encore ont des ailes plus longues que la moyenne. Les auteurs parlent de sélection, mais n'excluent pas d'autres causes, comme l'apprentissage. L'orateur parle à tort de nombreux oiseaux et de vols très longs.",
    "sources": [
-    "hirondelles-2013"
+    "S-2167"
    ]
   },
   {
@@ -745,7 +745,7 @@
    "constat": "imprecis",
    "explication": "Le verset existe : on jette le sort, mais la décision vient de l'Éternel (Proverbes 16, 33). La même Bible dit aussi que la course n'est pas aux plus rapides, car tout dépend du temps et des circonstances (Ecclésiaste 9, 11). Un verset seul ne résume donc pas la Bible sur le hasard.",
    "sources": [
-    "segond-v27"
+    "S-2162"
    ]
   },
   {
@@ -755,8 +755,8 @@
    "constat": "faux",
    "explication": "C'est l'inverse pour Hume. Dans les Dialogues, partie 9, un personnage juge absurde de vouloir démontrer un fait a priori, et en conclut qu'aucun être ne peut avoir son existence démontrée. L'encyclopédie de Stanford y voit la critique de Hume lui-même. Anselme, Descartes ou Samuel Clarke auraient été de bons exemples.",
    "sources": [
-    "hume-sep",
-    "hume-dialogues"
+    "S-2168",
+    "S-2169"
    ]
   },
   {
@@ -766,7 +766,7 @@
    "constat": "exact",
    "explication": "Sermon du 17 février 1856 sur la résurrection des morts. Spurgeon y compare un feu métaphorique à un coup métaphorique sur la tête, dont il se moquerait, puis affirme un feu réel. Cela montre ce que croyait ce prédicateur, pas que tous les chrétiens lisent ces textes ainsi.",
    "sources": [
-    "spurgeon-1856",
+    "S-2170",
     "S-163"
    ]
   },
@@ -777,7 +777,7 @@
    "constat": "imprecis",
    "explication": "La fin des renaissances est exacte. Mais dans un discours ancien, le moine Yamaka dit que celui qui est libéré est anéanti à la mort. Les autres moines le reprennent : le Bouddha ne dit pas cela. Sariputta l'amène ensuite à abandonner cette idée.",
    "sources": [
-    "yamaka-sutta"
+    "S-2171"
    ]
   },
   {
@@ -787,7 +787,7 @@
    "constat": "imprecis",
    "explication": "Les grandes traductions actuelles partent des textes hébreux, araméens et grecs, pas d'une traduction précédente. La vraie question porte sur les copies : environ un demi-million de variantes, dont peu touchent le sens. L'orateur corrige d'ailleurs lui-même à 49:22, où il parle d'un texte gardé avec grand soin. Reste une étape réelle : Jésus parlait sans doute araméen, et les Évangiles sont en grec.",
    "sources": [
-    "catholic-traductions",
+    "S-2172",
     "S-086"
    ]
   },
@@ -798,7 +798,7 @@
    "constat": "imprecis",
    "explication": "La question est disputée. Konika Banerjee et Paul Bloom (2013) lui donnent raison : les enfants n'ont pas d'idées de Dieu spontanées, et la religion dépend de la culture. Mais ils écrivent que beaucoup de chercheurs pensent le contraire, à cause de penchants naturels de l'esprit. L'expérience directe n'est pas faisable.",
    "sources": [
-    "tarzan-2013"
+    "S-2173"
    ]
   }
  ],
@@ -864,119 +864,5 @@
    "effet": "V-27-a02 : un exemple parmi d'autres, sans effet."
   }
  ],
- "limites": "Les sous-titres ne disent pas qui parle, et les deux voix se suivent parfois dans une même ligne. L'attribution est déduite du sens ; elle paraît sûre pour les arguments retenus. La vidéo du chrétien et la première vidéo de Joe Bart ne sont connues que par les extraits montrés : une forme plus complète de leurs arguments a pu être coupée. Le chrétien n'est pas nommé ici, et une recherche rapide ne l'a pas identifié. Malgré les deux voix, la vidéo n'est pas classée « débat » : l'auteur garde le dernier mot et choisit les coupures. Ne sont pas comptés, faute de raison donnée : l'idée que Dieu serait l'univers (8:16), le refus de croire à une âme (30:44), le reproche fait à l'Église catholique d'être une fausse Église (2:27) et l'affirmation que Jésus est la vérité (6:32 et 7:34). Les gros mots et les moqueries des deux côtés sont laissés de côté.",
- "sources": [
-  {
-   "cle": "segond-v27",
-   "reference": "Bible, trad. Louis Segond 1910 : Genèse 1, Psaume 36, Proverbes 1 et 16, Ecclésiaste 9, Jonas 4, Matthieu 7, Marc 10, Romains 2 (Bible Gateway)",
-   "domaine": "texte biblique",
-   "statut": "verifie",
-   "url": "https://www.biblegateway.com/passage/?search=Proverbes+16:33;Eccl%C3%A9siaste+9:11;Proverbes+1:7&version=LSG",
-   "controle": "2026-12-28, CLAUDE, versets lus un par un, sur le site et dans la copie locale du corpus C-03 (T-10, V-27)"
-  },
-  {
-   "cle": "wlc-genese",
-   "reference": "Genèse 1.20 et 2.7, texte hébreu du codex de Leningrad, Open Scriptures Hebrew Bible",
-   "domaine": "texte biblique",
-   "statut": "verifie",
-   "url": "https://github.com/openscriptures/morphhb",
-   "controle": "2026-12-28, CLAUDE, deux versets lus dans la copie locale du corpus C-01 : mêmes mots pour les animaux et pour l'homme (T-10, V-27)"
-  },
-  {
-   "cle": "ucb-evolution",
-   "reference": "Understanding Evolution, « Misconceptions about evolution », University of California Museum of Paleontology, Berkeley",
-   "domaine": "biologie",
-   "statut": "verifie",
-   "url": "https://evolution.berkeley.edu/misconceptions-about-evolution/",
-   "controle": "2026-12-28, CLAUDE, page lue, deux entrées : la théorie n'est pas en crise, le débat porte sur le comment, le darwinisme a été complété et non renversé (T-10, V-27)"
-  },
-  {
-   "cle": "thetech-adn",
-   "reference": "« How far back can an ancestry test go? », The Tech Interactive, Ask a Geneticist",
-   "domaine": "genetique",
-   "statut": "verifie",
-   "url": "https://thetech.org/ask-a-geneticist/how-far-back-can-ancestry-test-go",
-   "controle": "2026-12-28, CLAUDE, page lue : environ cinq générations pour les tests ordinaires, lignée des mères jusqu'à 150 000 à 200 000 ans (T-10, V-27)"
-  },
-  {
-   "cle": "spine-coccyx",
-   "reference": "« Soft Tissues and Essential Functions of the Coccyx », Spine-health",
-   "domaine": "anatomie",
-   "statut": "verifie",
-   "url": "https://www.spine-health.com/conditions/spine-anatomy/soft-tissues-and-essential-functions-coccyx",
-   "controle": "2026-12-28, CLAUDE, page lue : muscles et ligaments attachés au coccyx, soutien du bassin (T-10, V-27)"
-  },
-  {
-   "cle": "hirondelles-2013",
-   "reference": "« Where, oh where, has the road kill gone? », ScienceDaily, 18 mars 2013, sur C. R. Brown et M. B. Brown, Current Biology 23(6), 2013, R233-R234",
-   "domaine": "biologie",
-   "statut": "verifie",
-   "url": "https://sciencedaily.com/releases/2013/03/130318132627.htm",
-   "controle": "2026-12-28, CLAUDE, communiqué lu, article non ouvert : trente ans de relevés, moins d'oiseaux tués, ailes plus longues chez les victimes, autres causes possibles (T-10, V-27)"
-  },
-  {
-   "cle": "hume-sep",
-   "reference": "P. Russell, « Hume on Religion », Stanford Encyclopedia of Philosophy",
-   "domaine": "philosophie",
-   "statut": "verifie",
-   "url": "https://plato.stanford.edu/entries/hume-religion/",
-   "controle": "2026-12-28, CLAUDE, partie sur l'argument cosmologique lue : critique de toute démonstration a priori de l'existence d'un être (T-10, V-27)"
-  },
-  {
-   "cle": "hume-dialogues",
-   "reference": "D. Hume, Dialogues sur la religion naturelle, partie 9 (Hume Texts Online)",
-   "domaine": "philosophie",
-   "statut": "verifie",
-   "url": "https://davidhume.org/texts/d/9",
-   "controle": "2026-12-28, CLAUDE, texte lu : aucun être n'a une existence démontrable, selon Cléanthe (T-10, V-27)"
-  },
-  {
-   "cle": "spurgeon-1856",
-   "reference": "C. H. Spurgeon, « The Resurrection of the Dead », sermon n° 66-67, 17 février 1856 (Spurgeon Center)",
-   "domaine": "theologie",
-   "statut": "verifie",
-   "url": "https://www.spurgeon.org/resource-library/sermons/the-resurrection-of-the-dead/",
-   "controle": "2026-12-28, CLAUDE, sermon ouvert, passages sur le feu lus : comparaison avec un coup métaphorique, feu réel (T-10, V-27)"
-  },
-  {
-   "cle": "yamaka-sutta",
-   "reference": "Samyutta Nikaya 22.85, « Avec Yamaka », trad. anglaise de Bhikkhu Sujato (SuttaCentral)",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://suttacentral.net/sn22.85/en/sujato",
-   "controle": "2026-12-28, CLAUDE, discours lu par l'API du site, en grande partie : l'idée d'anéantissement est refusée au nom du Bouddha, Yamaka y renonce (T-10, V-27)"
-  },
-  {
-   "cle": "catholic-traductions",
-   "reference": "« Translations of Translations? », Catholic Answers",
-   "domaine": "histoire du texte",
-   "statut": "verifie",
-   "url": "https://www.catholic.com/audio/ddp/translations-of-translations",
-   "controle": "2026-12-28, CLAUDE, page lue : les grandes traductions modernes partent des langues d'origine ; site d'apologétique catholique, point non disputé (T-10, V-27)"
-  },
-  {
-   "cle": "tarzan-2013",
-   "reference": "K. Banerjee, P. Bloom, « Would Tarzan believe in God? Conditions for the emergence of religious belief », Trends in Cognitive Sciences 17(1), 2013, p. 7-8",
-   "domaine": "psychologie",
-   "statut": "verifie",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23238119/",
-   "controle": "2026-12-28, CLAUDE, résumé PubMed lu : réponse négative des auteurs, position contraire de beaucoup de chercheurs signalée (T-10, V-27)"
-  },
-  {
-   "cle": "descartes-epitre",
-   "reference": "R. Descartes, Méditations métaphysiques, épître aux doyen et docteurs de la faculté de théologie, éd. Cousin, Wikisource",
-   "domaine": "philosophie",
-   "statut": "verifie",
-   "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques/%C3%89p%C3%AEtre",
-   "controle": "2026-12-28, CLAUDE, passage lu : croire Dieu par l'Écriture et l'Écriture par Dieu paraîtrait un cercle aux incroyants (T-10, V-27)"
-  },
-  {
-   "cle": "cec-2008",
-   "reference": "Catéchisme de l'Église catholique, § 2006 à 2011, texte français du Vatican",
-   "domaine": "theologie",
-   "statut": "verifie",
-   "url": "https://www.vatican.va/archive/FRA0013/__P6U.HTM",
-   "controle": "2026-12-28, CLAUDE, § 2008 lu : libre collaboration de l'homme, mérite attribué à la grâce d'abord, au fidèle ensuite (T-10, V-27)"
-  }
- ]
+ "limites": "Les sous-titres ne disent pas qui parle, et les deux voix se suivent parfois dans une même ligne. L'attribution est déduite du sens ; elle paraît sûre pour les arguments retenus. La vidéo du chrétien et la première vidéo de Joe Bart ne sont connues que par les extraits montrés : une forme plus complète de leurs arguments a pu être coupée. Le chrétien n'est pas nommé ici, et une recherche rapide ne l'a pas identifié. Malgré les deux voix, la vidéo n'est pas classée « débat » : l'auteur garde le dernier mot et choisit les coupures. Ne sont pas comptés, faute de raison donnée : l'idée que Dieu serait l'univers (8:16), le refus de croire à une âme (30:44), le reproche fait à l'Église catholique d'être une fausse Église (2:27) et l'affirmation que Jésus est la vérité (6:32 et 7:34). Les gros mots et les moqueries des deux côtés sont laissés de côté."
 }

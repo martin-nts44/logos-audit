@@ -43,8 +43,8 @@
     "note": "Hésitation entre présent et nouveau. O-159 demande aussi aux deux camps de baisser leur assurance, et la réplique d’O-036 vise l’athée qui n’a jamais examiné la question. Mais leur raison est le désaccord ou la naissance ; ici, c’est l’effet de la certitude sur celui qui cherche. Point faible : le remède consiste à dire à chacun le contraire de ce qu’il croit, donc au moins une chose fausse. Une parole choisie pour son effet ne renseigne plus sur ce qui est vrai."
    },
    "sources": [
-    "fake-buddha-dieu",
-    "sn-44-10"
+    "S-2041",
+    "S-2043"
    ]
   },
   {
@@ -77,8 +77,8 @@
    "constat": "faux",
    "explication": "Comme parole du Bouddha, le récit n’a pas de source ancienne. Bodhipaksa, enseignant bouddhiste qui recense les fausses citations, reproduit en anglais ce même texte, presque phrase pour phrase, et écrit qu’il ne vient pas des écritures bouddhistes. Il suppose que l’auteur est Osho, qui le raconte en effet dans ses causeries ; cette origine reste une supposition.",
    "sources": [
-    "fake-buddha-dieu",
-    "osho-dieu"
+    "S-2041",
+    "S-2042"
    ]
   },
   {
@@ -88,8 +88,8 @@
    "constat": "imprecis",
    "explication": "Il adaptait bien son langage à son public. Mais le texte ancien le plus proche montre l’inverse. Quand Vacchagotta demande s’il y a un soi, puis s’il n’y en a pas, le Bouddha se tait les deux fois. Il explique ensuite à Ananda que l’une ou l’autre réponse aurait soutenu une erreur ou troublé davantage cet homme (Samyutta Nikaya 44, 10). La question porte sur le soi, pas sur Dieu.",
    "sources": [
-    "sn-44-10",
-    "fake-buddha-dieu"
+    "S-2043",
+    "S-2041"
    ]
   },
   {
@@ -99,8 +99,8 @@
    "constat": "imprecis",
    "explication": "Dans les textes palis, il parle de dieux, dont Brahma, mais les décrit comme des êtres passagers. Le Digha Nikaya (1) explique par une erreur la croyance de Brahma d’avoir créé les autres, et l’Anguttara Nikaya (3, 61) critique ceux qui rapportent tout à l’acte d’un être suprême. Un « oui » simple à un Dieu créateur va contre ces textes.",
    "sources": [
-    "dn-1",
-    "an-3-61"
+    "S-2044",
+    "S-2033"
    ]
   },
   {
@@ -110,8 +110,8 @@
    "constat": "imprecis",
    "explication": "Le Bouddha a vécu vers le Ve siècle avant notre ère. Les premiers temples de Rama connus par des inscriptions datent du début du Ve siècle de notre ère, et le plus ancien conservé du VIIe, selon l’encyclopédie consultée. Rien trouvé pour une époque plus ancienne : ce détail trahit un récit récent.",
    "sources": [
-    "rama-wikipedia",
-    "sep-bouddha"
+    "S-2045",
+    "S-2046"
    ]
   }
  ],
@@ -165,63 +165,5 @@
    "effet": "sans effet"
   }
  ],
- "limites": "Sous-titres automatiques sans ponctuation. Vidéo très courte, faite d’un seul récit : aucun texte, auteur ou lieu n’est cité. Le narrateur n’est pas nommé, et la description ne parle pas de voix de synthèse. Classement « neutre » : la conclusion dit que la question de Dieu n’importe pas, sans nier Dieu. La description ajoute que l’absence de preuve scientifique ne veut pas dire que Dieu n’existe pas. La peur du vieil athée d’avoir gâché sa vie (2:06) rappelle le pari de Pascal, mais c’est un sentiment du personnage, pas un argument défendu. Cette vidéo ne peut pas servir de source sur l’enseignement du Bouddha.",
- "sources": [
-  {
-   "cle": "fake-buddha-dieu",
-   "reference": "Bodhipaksa, « Does God exist? », rubrique Fake Buddha Stories, 10 octobre 2017, copie sur archive.org",
-   "domaine": "histoire du bouddhisme",
-   "statut": "verifie",
-   "url": "https://archive.org/download/plus-blog-2/PLUS%20BLOG%202.rar/PLUS%20BLOG%202%2FOKE%2FPLUS%2FDoes%20God%20exist.pdf",
-   "controle": "2026-12-28, CLAUDE, article lu : même récit en anglais, « pas dans les écritures », origine chez Osho supposée ; le site d’origine refusait la connexion (T-10, V-15)"
-  },
-  {
-   "cle": "osho-dieu",
-   "reference": "Osho, extrait de Tao: The Pathless Path, vol. 2, chapitre 7, reproduit par Osho News, 22 août 2017",
-   "domaine": "texte contemporain",
-   "statut": "verifie",
-   "url": "https://www.oshonews.com/2017/08/22/buddha-is-asked-is-there-a-god/",
-   "controle": "2026-12-28, CLAUDE, extrait lu : oui à l’athée, non au croyant, silence pour un troisième, explication à Ananda (T-10, V-15)"
-  },
-  {
-   "cle": "sn-44-10",
-   "reference": "Samyutta Nikaya 44.10 (Ananda Sutta), trad. anglaise Thanissaro Bhikkhu, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/sn/sn44/sn44.010.than.html",
-   "controle": "2026-12-28, CLAUDE, texte entier lu : silence devant Vacchagotta et explication à Ananda (T-10, V-15)"
-  },
-  {
-   "cle": "dn-1",
-   "reference": "Digha Nikaya 1 (Brahmajala Sutta), trad. anglaise Bhikkhu Bodhi, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.01.0.bodh.html",
-   "controle": "2026-12-28, CLAUDE, § 40 à 44 lus : l’être arrivé le premier croit avoir créé les suivants (T-10, V-15)"
-  },
-  {
-   "cle": "an-3-61",
-   "reference": "Anguttara Nikaya 3.61 (Titthayatana Sutta), trad. anglaise Thanissaro Bhikkhu, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/an/an03/an03.061.than.html",
-   "controle": "2026-12-28, CLAUDE, passage lu : critique de la thèse qui rapporte tout à un être suprême (T-10, V-15)"
-  },
-  {
-   "cle": "rama-wikipedia",
-   "reference": "« Rama », Wikipédia en anglais, section sur les temples",
-   "domaine": "histoire des religions",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Rama",
-   "controle": "2026-12-28, CLAUDE, passage lu : temples attestés par plaques de cuivre au début du Ve siècle, plus ancien conservé du VIIe ; source secondaire (T-10, V-15)"
-  },
-  {
-   "cle": "sep-bouddha",
-   "reference": "« Buddha », Stanford Encyclopedia of Philosophy, rév. 6 mars 2023",
-   "domaine": "philosophie",
-   "statut": "verifie",
-   "url": "https://plato.stanford.edu/entries/buddha/",
-   "controle": "2026-12-28, CLAUDE, début lu : actif vers 450 avant notre ère, mort placée vers 405 par beaucoup de spécialistes (T-10, V-15)"
-  }
- ]
+ "limites": "Sous-titres automatiques sans ponctuation. Vidéo très courte, faite d’un seul récit : aucun texte, auteur ou lieu n’est cité. Le narrateur n’est pas nommé, et la description ne parle pas de voix de synthèse. Classement « neutre » : la conclusion dit que la question de Dieu n’importe pas, sans nier Dieu. La description ajoute que l’absence de preuve scientifique ne veut pas dire que Dieu n’existe pas. La peur du vieil athée d’avoir gâché sa vie (2:06) rappelle le pari de Pascal, mais c’est un sentiment du personnage, pas un argument défendu. Cette vidéo ne peut pas servir de source sur l’enseignement du Bouddha."
 }

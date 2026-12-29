@@ -84,8 +84,8 @@
     "note": "Même argument que V-15-a02, ici sous sa forme forte. O-155 et O-076 jugent Dieu inutile pour expliquer ; ici la question entière est jugée inutile pour se libérer, même si elle avait une réponse. Leur réponse, « la science ne dit pas pourquoi il y a un monde », ne touche donc pas l’argument, qui accorde ce point. P-021 affirme l’enjeu contraire sans discuter cette idée. Point faible : cela suppose que le salut ne dépend pas d’un Dieu. Pour un chrétien ou un musulman, connaître Dieu fait partie du remède. L’argument écarte la question, il ne la tranche pas."
    },
    "sources": [
-    "sn-56-31",
-    "mn-63"
+    "S-2050",
+    "S-2051"
    ]
   },
   {
@@ -107,7 +107,7 @@
     "note": "C’est la raison d’O-061 sous forme de récit : un être peut croire tout savoir parce que ce qui lui échappe lui est caché. Même réponse : l’erreur frappe celui qui croit à tort tout savoir, pas un être qui saurait vraiment tout. Et O-034 rappelle que le Dieu des philosophes n’est pas un être puissant de plus à l’intérieur du monde, ce qu’est Baka."
    },
    "sources": [
-    "mn-49"
+    "S-2047"
    ]
   },
   {
@@ -129,7 +129,7 @@
     "note": "Même cible qu’O-061. Le récit ajoute que des titres ne prouvent pas un savoir et que le prestige pousse à le cacher. C’est une satire d’un dieu précis, pas une raison contre un être omniscient par définition."
    },
    "sources": [
-    "dn-11"
+    "S-2048"
    ]
   },
   {
@@ -152,7 +152,7 @@
     "note": "Aucune entrée n’envisage un être supérieur sincère qui se trompe sur son propre rôle. O-061 demande si Dieu peut savoir qu’il sait tout ; sa réponse dit qu’un être vraiment omniscient le sait. Elle ne nous aide pas, nous, à distinguer un vrai créateur d’un être qui se croit tel. O-008 porte sur un Dieu qui mentirait, et sa réponse, « mentir est contraire à sa nature », ne vaut pas contre une erreur sincère. Portée : l’argument affaiblit une révélation prise comme preuve de la création. Points faibles : c’est un récit religieux, aussi invérifiable que ce qu’il critique ; et il ne touche pas les raisonnements qui partent du monde, sans témoignage."
    },
    "sources": [
-    "dn-1"
+    "S-2044"
    ]
   },
   {
@@ -215,7 +215,7 @@
     "note": "Même conclusion qu’O-079 : sans premier instant, pas de mise en route par un créateur. La source change, ce qui ne suffit pas à rendre l’argument nouveau. La réponse d’O-079 s’applique : créer peut vouloir dire faire exister à chaque moment, même un monde sans début. Le texte ancien dit d’ailleurs qu’un début n’est pas visible, pas qu’il n’existe pas."
    },
    "sources": [
-    "sn-15-3"
+    "S-2052"
    ]
   },
   {
@@ -238,8 +238,8 @@
     "note": "La réponse de P-004 dit déjà qu’une chaîne sans premier maillon n’est pas contradictoire. L’argument ajoute deux choses : la dépendance peut former un réseau et non une ligne, et « être sans condition » serait une idée vide, qui ne vaut pour rien. Un défenseur de P-010 répondra que l’on explique ainsi chaque chose, jamais pourquoi il y a un réseau plutôt que rien ; et que si tous reçoivent, personne ne donne. La règle générale est posée, non démontrée. De plus, un texte ancien admet une réalité « non conditionnée », le nibbana (voir les faits)."
    },
    "sources": [
-    "sn-12-61",
-    "ud-8-3"
+    "S-2053",
+    "S-2054"
    ]
   },
   {
@@ -261,7 +261,7 @@
     "note": "C’est l’image et l’argument d’O-079. L’orateur est prudent, ce qui est rare : il dit que la physique ne prouve pas sa tradition. À noter : un temps qui commence avec l’univers s’accorde mal avec V-16-a09, où d’autres mondes viennent avant le nôtre."
    },
    "sources": [
-    "hawking-origine"
+    "S-2055"
    ]
   },
   {
@@ -314,9 +314,9 @@
    "constat": "exact",
    "explication": "Les trois récits sont dans les textes cités par la description et sont bien résumés. Majjhima 49 : Baka appelle éternel ce qui ne l’est pas. Digha 11 : le Grand Brahma répète ses titres, puis avoue à l’écart qu’il ne sait pas ; la question portait sur la fin des quatre éléments, pas sur l’origine du monde. Digha 1 : l’être arrivé le premier se dit père des suivants.",
    "sources": [
-    "mn-49",
-    "dn-11",
-    "dn-1"
+    "S-2047",
+    "S-2048",
+    "S-2044"
    ]
   },
   {
@@ -326,8 +326,8 @@
    "constat": "exact",
    "explication": "C’est le sujet de Majjhima 63, et la poignée de feuilles est dans Samyutta 56.31. Une précision : la liste du texte porte sur un monde éternel ou non, fini ou infini, sur l’âme et le corps, et sur le sort du Bouddha après la mort. La question d’un créateur n’y est pas : c’est l’orateur qui l’ajoute.",
    "sources": [
-    "mn-63",
-    "sn-56-31"
+    "S-2051",
+    "S-2050"
    ]
   },
   {
@@ -337,7 +337,7 @@
    "constat": "exact",
    "explication": "Le Samyutta Nikaya (15, 3) dit que l’errance vient d’un commencement impossible à saisir et qu’aucun premier point n’est visible. Le texte parle des êtres qui renaissent ; l’étendre à l’univers entier vient de la cosmologie plus tardive, ce que l’orateur signale.",
    "sources": [
-    "sn-15-3"
+    "S-2052"
    ]
   },
   {
@@ -347,7 +347,7 @@
    "constat": "imprecis",
    "explication": "C’est vrai du monde selon le bouddhisme ancien. Mais l’Udana (8, 3) affirme qu’il existe un non-né, non fabriqué, sans lequel on ne pourrait pas échapper à ce qui est né et fabriqué. Ce non-conditionné est le but du chemin, pas un créateur. Dire que tout, sans exception, est conditionné simplifie donc la doctrine.",
    "sources": [
-    "ud-8-3"
+    "S-2054"
    ]
   },
   {
@@ -357,8 +357,8 @@
    "constat": "imprecis",
    "explication": "Le Digha Nikaya (2) prête bien le fatalisme à Makkhali Gosala et la fin totale à la mort à Ajita. Mais l’origine par hasard est une thèse à part, attribuée dans le Digha Nikaya (1) à d’autres maîtres, qui la tirent de leurs méditations. L’orateur réunit deux écoles.",
    "sources": [
-    "dn-2",
-    "dn-1"
+    "S-2049",
+    "S-2044"
    ]
   },
   {
@@ -368,8 +368,8 @@
    "constat": "imprecis",
    "explication": "Dans Majjhima 63, il ne se tait pas : il dit clairement ce qu’il laisse sans réponse, et pourquoi. Le silence est attesté dans Samyutta 44.10, mais devant une question sur l’existence du soi. L’idée d’un silence habituel est une simplification courante.",
    "sources": [
-    "mn-63",
-    "sn-44-10"
+    "S-2051",
+    "S-2043"
    ]
   }
  ],
@@ -387,95 +387,5 @@
    "effet": "sans effet"
   }
  ],
- "limites": "Sous-titres mis en ligne par la chaîne : ils suivent presque mot pour mot la piste automatique, sans ponctuation, mais corrigent les mots palis. Une seule voix, sans contradicteur : les réponses des croyants ne sont pas présentées. La description est honnête : elle dit que la toile, la vague et la place du conducteur sont des images de la chaîne, que « qui a fait le créateur ? » n’est pas une parole du Bouddha, et que la physique ne prouve pas le bouddhisme. Classée « critique », car elle nie un dieu créateur ; le bouddhisme ancien admet pourtant des dieux, mortels et ignorants. Un argument du canon contre un créateur n’est pas repris par la vidéo : si tout vient de l’acte d’un être suprême, nos fautes aussi, et l’effort perd son sens (Anguttara 3.61). La vidéo annonce un million de vues pour une vidéo précédente, chiffre non contrôlé. Les textes ont été lus en anglais sur Access to Insight, pas en pali.",
- "sources": [
-  {
-   "cle": "mn-49",
-   "reference": "Majjhima Nikaya 49 (Brahma-nimantanika Sutta), trad. anglaise Thanissaro Bhikkhu, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/mn/mn.049.than.html",
-   "controle": "2026-12-28, CLAUDE, passages lus : Baka se croit permanent, réponse du Bouddha, épreuve de la disparition (T-10, V-16)"
-  },
-  {
-   "cle": "dn-11",
-   "reference": "Digha Nikaya 11 (Kevatta Sutta), trad. anglaise Thanissaro Bhikkhu, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.11.0.than.html",
-   "controle": "2026-12-28, CLAUDE, passage lu : titres du Grand Brahma, aveu à l’écart, question sur les quatre éléments (T-10, V-16)"
-  },
-  {
-   "cle": "dn-1",
-   "reference": "Digha Nikaya 1 (Brahmajala Sutta), trad. anglaise Bhikkhu Bodhi, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.01.0.bodh.html",
-   "controle": "2026-12-28, CLAUDE, § 40 à 44 et 67 à 69 lus : premier être qui se croit créateur, thèse d’une origine fortuite (T-10, V-16)"
-  },
-  {
-   "cle": "dn-2",
-   "reference": "Digha Nikaya 2 (Samannaphala Sutta), trad. anglaise Thanissaro Bhikkhu, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.02.0.than.html",
-   "controle": "2026-12-28, CLAUDE, passages lus : Makkhali Gosala sur le destin, Ajita Kesakambalin sur l’anéantissement (T-10, V-16)"
-  },
-  {
-   "cle": "sn-56-31",
-   "reference": "Samyutta Nikaya 56.31 (Simsapa Sutta), trad. anglaise Thanissaro Bhikkhu, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.031.than.html",
-   "controle": "2026-12-28, CLAUDE, texte lu : poignée de feuilles, ce qui est enseigné et pourquoi (T-10, V-16)"
-  },
-  {
-   "cle": "mn-63",
-   "reference": "Majjhima Nikaya 63 (Cula-Malunkyovada Sutta), trad. anglaise Thanissaro Bhikkhu, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/mn/mn.063.than.html",
-   "controle": "2026-12-28, CLAUDE, passages lus : homme blessé par la flèche, questions laissées sans réponse et raison donnée (T-10, V-16)"
-  },
-  {
-   "cle": "sn-15-3",
-   "reference": "Samyutta Nikaya 15.3 (Assu Sutta), trad. anglaise Thanissaro Bhikkhu, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/sn/sn15/sn15.003.than.html",
-   "controle": "2026-12-28, CLAUDE, début lu : aucun premier point visible (T-10, V-16)"
-  },
-  {
-   "cle": "sn-12-61",
-   "reference": "Samyutta Nikaya 12.61, trad. anglaise Thanissaro Bhikkhu, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.061.than.html",
-   "controle": "2026-12-28, CLAUDE, formule lue : quand ceci est, cela est (T-10, V-16)"
-  },
-  {
-   "cle": "ud-8-3",
-   "reference": "Udana 8.3, trad. anglaise Thanissaro Bhikkhu, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/kn/ud/ud.8.03.than.html",
-   "controle": "2026-12-28, CLAUDE, texte lu : un non-né, non fabriqué, condition de la délivrance (T-10, V-16)"
-  },
-  {
-   "cle": "sn-44-10",
-   "reference": "Samyutta Nikaya 44.10 (Ananda Sutta), trad. anglaise Thanissaro Bhikkhu, Access to Insight",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://www.accesstoinsight.org/tipitaka/sn/sn44/sn44.010.than.html",
-   "controle": "2026-12-28, CLAUDE, texte entier lu : silence devant une question sur le soi (T-10, V-16)"
-  },
-  {
-   "cle": "hawking-origine",
-   "reference": "S. Hawking, conférence « The Origin of the Universe », site Stephen Hawking Estate",
-   "domaine": "cosmologie",
-   "statut": "verifie",
-   "url": "https://www.hawking.org.uk/in-words/lectures/the-origin-of-the-universe",
-   "controle": "2026-12-28, CLAUDE, passage lu : un temps d’avant l’univers comparé à un point au sud du pôle Sud (T-10, V-16)"
-  }
- ]
+ "limites": "Sous-titres mis en ligne par la chaîne : ils suivent presque mot pour mot la piste automatique, sans ponctuation, mais corrigent les mots palis. Une seule voix, sans contradicteur : les réponses des croyants ne sont pas présentées. La description est honnête : elle dit que la toile, la vague et la place du conducteur sont des images de la chaîne, que « qui a fait le créateur ? » n’est pas une parole du Bouddha, et que la physique ne prouve pas le bouddhisme. Classée « critique », car elle nie un dieu créateur ; le bouddhisme ancien admet pourtant des dieux, mortels et ignorants. Un argument du canon contre un créateur n’est pas repris par la vidéo : si tout vient de l’acte d’un être suprême, nos fautes aussi, et l’effort perd son sens (Anguttara 3.61). La vidéo annonce un million de vues pour une vidéo précédente, chiffre non contrôlé. Les textes ont été lus en anglais sur Access to Insight, pas en pali."
 }

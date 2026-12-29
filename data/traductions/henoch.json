@@ -29,7 +29,7 @@
      "lecture": "ἦλθεν ὁ κύριος ἐν μυριάσιν ἁγίων ἀγγέλων … ἐλέγξαι πᾶσαν ψυχήν",
      "effet": "« avec des myriades de saints anges » : les saints sont des anges. « Toute âme » est plus proche de « toute chair » d’Hénoch que « tous les impies ».",
      "sources": [
-      "sinaiticus"
+      "S-2272"
      ]
     },
     {
@@ -37,8 +37,8 @@
      "lecture": "pas de phrase sur les « paroles dures »",
      "effet": "L’araméen de Qumrân a « grandes et dures » : sur ce point, le grec et Jude gardent un texte plus ancien que le guèze.",
      "sources": [
-      "dss-abegg",
-      "gez-dillmann"
+      "S-2239",
+      "S-2268"
      ]
     },
     {
@@ -46,8 +46,8 @@
      "lecture": "« voici, il est venu » (ናሁ መጽአ, ἰδοὺ ἦλθεν) ; grec : « car il vient » (ὅτι ἔρχεται)",
      "effet": "Jude ne suit donc pas mot pour mot le grec que nous avons. L’araméen est perdu à cet endroit.",
      "sources": [
-      "gez-dillmann",
-      "swete-henoch"
+      "S-2268",
+      "S-2267"
      ]
     }
    ],
@@ -267,15 +267,15 @@
    ],
    "effet": "Aucun argument du dossier ne porte sur Jude citant Hénoch. Ce qui est établi : Jude cite ce passage, et cette partie d’Hénoch est placée au IIIe siècle av. J.-C. (S-443) ; Jude n’est donc pas un second témoin de la prophétie. O-143 (la divinité de Jésus aurait grandi avec le temps) est touché de loin : Jude emploie « Seigneur » dans une phrase qui, chez Hénoch, parle de Dieu. Si « Seigneur » désigne Jésus, c’est un signe de foi haute et ancienne ; mais le verset ne le dit pas. Citer Hénoch comme prophète ne prouve pas que le livre vienne d’Hénoch.",
    "sources": [
-    "dss-abegg",
-    "leon-levy-4q204",
-    "swete-henoch",
-    "gez-dillmann",
-    "charles-1906",
-    "vaticanus",
-    "sblgnt",
-    "dclp-59976",
-    "dillmann-lexique",
+    "S-2239",
+    "S-2266",
+    "S-2267",
+    "S-2268",
+    "S-2269",
+    "S-2221",
+    "S-2230",
+    "S-2273",
+    "S-2271",
     "S-443"
    ]
   },
@@ -306,7 +306,7 @@
      "lecture": "እግዚአ መንፈሳት au lieu de እግዚአ መናፍስት",
      "effet": "Deux pluriels du même mot : « Seigneur des esprits » dans les deux cas.",
      "sources": [
-      "charles-1906"
+      "S-2269"
      ]
     },
     {
@@ -314,7 +314,7 @@
      "lecture": "ajout de ኲሎ, « tout », au verset 3",
      "effet": "« dont la part a tout vaincu » ; les plus anciens ont seulement « dont la part a vaincu ». Sens renforcé, pas changé.",
      "sources": [
-      "charles-1906"
+      "S-2269"
      ]
     }
    ],
@@ -529,10 +529,10 @@
    ],
    "effet": "O-143 : si les Paraboles datent d’avant les Évangiles ou de leur temps, l’idée d’un « fils d’homme » céleste choisi par Dieu existait déjà dans le judaïsme. La foi en un Jésus céleste n’aurait donc pas eu besoin d’une longue croissance ni d’une source païenne. Dans l’autre sens : ce livre manque à Qumrân, sa date est discutée, et il n’a été transmis que par des copistes chrétiens. Le poids de l’argument reste limité. O-141 emploie « Fils de l’homme » : le mot, à lui seul, veut d’abord dire « être humain ».",
    "sources": [
-    "gez-dillmann",
-    "charles-1906",
-    "charles-1917",
-    "dillmann-lexique",
+    "S-2268",
+    "S-2269",
+    "S-2270",
+    "S-2271",
     "S-443",
     "S-444"
    ]
@@ -564,7 +564,7 @@
      "lecture": "Verset 6 : ዘእንበለ ይትፈጠር ዓለም ወእስከ ለዓለም",
      "effet": "« avant que soit créé le monde et pour toujours », sans répéter « devant lui ». « Avant la création » est donc dans les manuscrits les plus anciens, pas seulement dans les récents.",
      "sources": [
-      "charles-1906"
+      "S-2269"
      ]
     },
     {
@@ -572,7 +572,7 @@
      "lecture": "Verset 2 : ወልደ ሰብእ ዝኩ, « le fils d’homme, celui-là »",
      "effet": "Même sens ; l’expression reste précédée ou suivie de « celui-là ».",
      "sources": [
-      "charles-1906"
+      "S-2269"
      ]
     },
     {
@@ -580,7 +580,7 @@
      "lecture": "Verset 4 : sans « et les saints »",
      "effet": "« un bâton pour les justes ». Ne change pas l’argument.",
      "sources": [
-      "charles-1906"
+      "S-2269"
      ]
     }
    ],
@@ -806,12 +806,12 @@
    ],
    "effet": "O-143 : ce texte, tenu ici pour juif (J. T. Milik y voyait une œuvre chrétienne tardive, S-444), donne à un « fils d’homme » un nom prononcé avant la création, et fait tomber toute la terre devant lui. L’idée d’un envoyé présent auprès de Dieu avant le monde n’était donc pas étrangère au judaïsme : cela affaiblit la thèse d’une lente croissance, si le livre est bien du Ier siècle. Dans l’autre sens : il est « choisi » par Dieu, distinct de lui, et jamais appelé Dieu ; et la date comme la transmission sont incertaines. Le texte ne prouve pas la divinité de Jésus, il montre un vocabulaire disponible.",
    "sources": [
-    "gez-dillmann",
-    "charles-1906",
-    "charles-1917",
-    "dillmann-lexique",
-    "martin-2023",
-    "cowan-2025",
+    "S-2268",
+    "S-2269",
+    "S-2270",
+    "S-2271",
+    "S-2274",
+    "S-2275",
     "S-443",
     "S-444"
    ]
@@ -843,7 +843,7 @@
      "lecture": "ἡμᾶς, « nous », corrigé en ὑμᾶς, « vous »",
      "effet": "Faute fréquente : les deux mots se prononçaient presque de la même façon. Le copte a « vous ».",
      "sources": [
-      "dclp-654"
+      "S-2276"
      ]
     },
     {
@@ -851,7 +851,7 @@
      "lecture": "« royaume de Dieu » (DCLP, Fitzmyer) ; « du Père » (Bernhard, Kasser) ; « des cieux » (Grenfell et Hunt)",
      "effet": "Le mot après « royaume » est perdu. Personne ne peut dire ce que le papyrus avait.",
      "sources": [
-      "dclp-654"
+      "S-2276"
      ]
     }
    ],
@@ -1095,11 +1095,11 @@
    ],
    "effet": "O-144 (l’Église aurait caché les autres évangiles) : c’est le livre lui-même qui se présente comme fait de « paroles cachées » ; ce mot ne prouve pas que l’Église l’ait caché. Le papyrus grec montre aussi que Thomas circulait en Égypte au IIIe siècle et que son texte bougeait : entre les deux témoins, des phrases sont ajoutées, ôtées ou changées. On ne peut donc pas dater toute la version copte par le papyrus. Dans l’autre sens : un évangile de paroles, sans croix, était bien lu à cette époque.",
    "sources": [
-    "dclp-654",
-    "thomas-scriptorium",
-    "lexique-copte",
-    "lsj",
-    "mattison-thomas",
+    "S-2276",
+    "S-2278",
+    "S-2279",
+    "S-2280",
+    "S-2281",
     "S-451",
     "S-452"
    ]
@@ -1131,8 +1131,8 @@
      "lecture": "ἔγειρον τὸν λίθον … σχίσον τὸ ξύλον : la pierre d’abord, puis le bois",
      "effet": "Dans le copte, le bois vient d’abord. Les paroles ont été déplacées et regroupées d’une version à l’autre. Le verbe « fendre » (ⲡⲱϩ), qui sonne comme « parvenir » en copte, a pu attirer la phrase sur le bois à cet endroit.",
      "sources": [
-      "dclp-1",
-      "lexique-copte"
+      "S-2277",
+      "S-2279"
      ]
     }
    ],
@@ -1311,10 +1311,10 @@
    ],
    "effet": "O-143 et O-144 : la phrase où Jésus dit « je suis le Tout » n’est attestée que dans la copie copte du IVe siècle. Le papyrus grec, plus ancien, a la seconde moitié ailleurs et sans elle ; comme il est incomplet, on ne peut pas dire que la première moitié n’existait pas. On ne peut donc pas s’en servir pour affirmer que « l’autre Jésus » de Thomas est plus simple et plus ancien : ici, c’est la version copte qui parle le plus haut. Cela ne dit pas non plus que Thomas soit entièrement tardif.",
    "sources": [
-    "dclp-1",
-    "thomas-scriptorium",
-    "lexique-copte",
-    "mattison-thomas",
+    "S-2277",
+    "S-2278",
+    "S-2279",
+    "S-2281",
     "S-451"
    ]
   },
@@ -1503,10 +1503,10 @@
    ],
    "effet": "O-172 (un Dieu masculin au service des hommes) : ce texte chrétien ancien fait dire à Pierre que les femmes ne méritent pas la vie. Jésus refuse de la renvoyer et lui ouvre le royaume, mais à condition qu’elle devienne « mâle » : le masculin y reste la norme. C’est un appui réel à l’objection pour une partie du christianisme ancien ; ce n’est pas un texte du Nouveau Testament. O-144 : l’idée que les évangiles écartés étaient plus favorables aux femmes ne tient pas pour Thomas 114.",
    "sources": [
-    "thomas-scriptorium",
-    "lexique-copte",
-    "cwikla-2019",
-    "mattison-thomas",
+    "S-2278",
+    "S-2279",
+    "S-2282",
+    "S-2281",
     "S-451",
     "S-452"
    ]
@@ -1538,7 +1538,7 @@
      "lecture": "κοινωμενοις",
      "effet": "Mot sans sens ici, corrigé par tous en κοιμωμένοις, « ceux qui dorment ». La prédication aux morts repose sur cette correction, qui est très probable.",
      "sources": [
-      "swete-pierre"
+      "S-2284"
      ]
     },
     {
@@ -1546,7 +1546,7 @@
      "lecture": "τιναι",
      "effet": "Lu « [ὅ]τι Ναί » ou « τὸ ναί » : dans les deux cas, la croix répond « oui ».",
      "sources": [
-      "swete-pierre"
+      "S-2284"
      ]
     },
     {
@@ -1554,7 +1554,7 @@
      "lecture": "εξελθοντες, ανδρες, ορασιν, χειρατωτουμενου",
      "effet": "Fautes d’écriture ; « trois hommes » et « conduit par la main » restent sûrs.",
      "sources": [
-      "swete-pierre"
+      "S-2284"
      ]
     }
    ],
@@ -1763,11 +1763,11 @@
    ],
    "effet": "O-145 (la résurrection vue comme récit qui grandit) : ici, des gardes et des anciens voient Jésus sortir du tombeau, avec des géants et une croix qui parle. Aucun évangile du Nouveau Testament ne raconte la sortie elle-même. Le texte montre donc que des récits ont grandi : c’est un appui à l’objection. Dans l’autre sens, il fait voir par contraste la sobriété des quatre autres. O-144 : ce livre n’offre pas un Jésus plus simple ni plus historique ; son merveilleux est plus fort. La copie est du VIe-VIIe siècle : elle ne prouve rien sur la date de chaque détail.",
    "sources": [
-    "lods-pierre",
-    "swete-pierre",
-    "dclp-59976",
-    "robinson-pierre",
-    "lsj",
+    "S-2283",
+    "S-2284",
+    "S-2273",
+    "S-2285",
+    "S-2280",
     "S-450",
     "S-451"
    ]
@@ -1799,7 +1799,7 @@
      "lecture": "cite Matthieu 28,19 et la formule Père, Fils, Saint-Esprit",
      "effet": "La formule à trois noms est donc confirmée par une réécriture ancienne, indépendante de la copie de 1056.",
      "sources": [
-      "const-apost"
+      "S-2288"
      ]
     },
     {
@@ -1807,8 +1807,8 @@
      "lecture": "οἱ βαπτισθέντες εἰς ὄνομα κυρίου",
      "effet": "« ceux qui ont été baptisés au nom du Seigneur » : une formule plus courte se trouve dans le même livre. Cela ne prouve pas que 7,1 ait été changé, mais le doute existe.",
      "sources": [
-      "harris-1887",
-      "didache-grec"
+      "S-2286",
+      "S-2287"
      ]
     }
    ],
@@ -1926,10 +1926,10 @@
    ],
    "effet": "O-149 (la Trinité n’est pas dans la Bible) : la formule à trois noms est donc employée pour baptiser dans un écrit chrétien ancien hors du Nouveau Testament (50-120 selon S-450). Cela confirme l’usage, pas la doctrine : le verset ne dit pas que les trois sont égaux ni qu’ils sont un seul Dieu. Et la preuve matérielle est tardive : ce chapitre n’est lu que dans une copie de 1056, et le même livre emploie aussi « au nom du Seigneur » (9,5).",
    "sources": [
-    "harris-1887",
-    "didache-grec",
-    "const-apost",
-    "bonet-maury",
+    "S-2286",
+    "S-2287",
+    "S-2288",
+    "S-2289",
     "S-450",
     "S-451"
    ]
@@ -1961,7 +1961,7 @@
      "lecture": "même texte ; seule différence notée au verset 28 : οὕτως",
      "effet": "Le second grand manuscrit cité par Swete confirme « pas à partir de choses qui étaient ».",
      "sources": [
-      "swete-septante"
+      "S-2291"
      ]
     },
     {
@@ -1969,7 +1969,7 @@
      "lecture": "ἐξ οὐκ ὄντων",
      "effet": "« à partir de choses qui n’étaient pas » : l’ordre des mots rapproche de « à partir de rien ». G. Schmuttermayr juge cette lecture moins bien attestée.",
      "sources": [
-      "schmitz-2mac"
+      "S-2292"
      ]
     },
     {
@@ -1977,8 +1977,8 @@
      "lecture": "ex nihilo fecit illa Deus",
      "effet": "« Dieu les a faits de rien » : le singulier « rien » vient du latin. Le grec a un pluriel, « des choses qui sont ».",
      "sources": [
-      "vulgate-2m",
-      "schmitz-2mac"
+      "S-2296",
+      "S-2292"
      ]
     }
    ],
@@ -2109,16 +2109,16 @@
    ],
    "effet": "On cite souvent ce verset comme preuve biblique de la création à partir de rien. Le plus ancien manuscrit dit moins : « pas à partir de choses qui existaient ». « De rien » vient de la traduction latine. D’après Schmitz, les études de Schmuttermayr et de May concluent que le verset ne peut pas servir de texte de base à cette doctrine. Pour P-008 (kalam) et O-078 (le mot « rien ») : le croyant peut encore dire que le verset s’accorde avec une création sans matière préalable, car aucune matière n’est nommée ; il ne peut pas dire que le texte l’enseigne clairement. L’argument philosophique ne dépend pas de ce verset.",
    "sources": [
-    "alexandrinus",
-    "swete-septante",
-    "brenton",
-    "schmitz-2mac",
-    "nets",
-    "neo-crampon",
-    "giguet",
-    "vulgate-2m",
-    "vaticanus",
-    "sinaiticus"
+    "S-2290",
+    "S-2291",
+    "S-2242",
+    "S-2292",
+    "S-2293",
+    "S-2294",
+    "S-2295",
+    "S-2296",
+    "S-2221",
+    "S-2272"
    ]
   },
   {
@@ -2148,7 +2148,7 @@
      "lecture": "ου γαρ ηπορι η παντοδυναμοϲ ϲου χειρ και κτιϲαϲα τον κοϲμον εξ αμορφου υληϲ",
      "effet": "Mêmes mots, avec des fautes d’orthographe corrigées plus tard. Les deux plus anciens manuscrits complets s’accordent sur « matière sans forme ».",
      "sources": [
-      "sinaiticus"
+      "S-2272"
      ]
     }
    ],
@@ -2280,297 +2280,16 @@
    ],
    "effet": "Dans la Bible catholique et orthodoxe, ce verset parle d’une création à partir d’une matière sans forme. La création à partir de rien n’est donc pas dite partout dans le texte biblique, et l’idée inverse y est même possible. Pour O-054 (un Dieu créateur de tout sans exception) : le verset ne tranche pas, car il ne dit pas qui a fait cette matière. P-008 et O-078 reposent sur la philosophie et la physique, pas sur ce verset ; il empêche seulement de dire « la Bible enseigne clairement la création à partir de rien ». À lire avec L-089 et L-001.",
    "sources": [
-    "vaticanus",
-    "sinaiticus",
-    "swete-septante",
-    "brenton",
-    "neo-crampon",
-    "nets",
-    "giguet",
-    "lsj"
+    "S-2221",
+    "S-2272",
+    "S-2291",
+    "S-2242",
+    "S-2294",
+    "S-2293",
+    "S-2295",
+    "S-2280"
    ]
   }
  ],
- "sources": [
-  {
-   "cle": "dss-abegg",
-   "reference": "M. G. Abegg, J. E. Bowley, E. M. Cook, transcriptions des manuscrits de la mer Morte, jeu de données ETCBC/dss, version 2.0.10",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://github.com/ETCBC/dss/tree/10eef762bdad862305947e17e8c34b29c0a86604",
-   "controle": "2026-12-28, CLAUDE, copie locale C-09 : 4Q204, fragment 1, colonne 1, lignes 15 à 17, lettres lues, douteuses et restituées comptées par script. Licence CC BY-NC 4.0 : court passage seulement"
-  },
-  {
-   "cle": "leon-levy-4q204",
-   "reference": "Autorité des antiquités d’Israël, Leon Levy Dead Sea Scrolls Digital Library, notice 4Q204",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q204-1",
-   "controle": "2026-12-28, CLAUDE, notice lue : Hénoch, araméen, parchemin, période hérodienne, édition de Milik 1976 ; les Paraboles manquent à Qumrân"
-  },
-  {
-   "cle": "swete-henoch",
-   "reference": "H. B. Swete, The Old Testament in Greek, III, 1905, Hénoch, version First1KGreek",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1463/tlg001/tlg1463.tlg001.1st1K-grc1.xml",
-   "controle": "2026-12-28, CLAUDE, copie locale C-11 : 1 Hénoch 1,9 d’après le codex d’Akhmim (P), avec Jude 14-15 du Vaticanus en note"
-  },
-  {
-   "cle": "gez-dillmann",
-   "reference": "A. Dillmann, Liber Henoch, aethiopice, 1851, saisi par M. Jerabek (1995), et texte courant éthiopien, Beta maṣāḥǝft, LIT1340EnochE",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://raw.githubusercontent.com/BetaMasaheft/Works/e99e697ce7f56b34a2ba740c078c257fd0e175d9/1001-2000/LIT1340EnochE.xml",
-   "controle": "2026-12-28, CLAUDE, copie locale C-11 : chapitres 1, 46 et 48 dans les deux éditions, texte repris par script. Usage non commercial, notice de copyright à garder"
-  },
-  {
-   "cle": "charles-1906",
-   "reference": "R. H. Charles, The Ethiopic Version of the Book of Enoch, Oxford, 1906",
-   "domaine": "critique textuelle",
-   "statut": "verifie",
-   "url": "https://archive.org/details/ethiopicversiono00charuoft",
-   "controle": "2026-12-28, CLAUDE, pages 4, 85 à 87, 90 et 91 lues sur l’image, avec l’apparat ; liste des manuscrits et leurs dates lue dans le texte numérisé"
-  },
-  {
-   "cle": "charles-1917",
-   "reference": "R. H. Charles, The Book of Enoch, SPCK, 1917, Projet Gutenberg n° 77935",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://www.gutenberg.org/cache/epub/77935/pg77935.txt",
-   "controle": "2026-12-28, CLAUDE, copie locale C-11 : versets 1,9, 46,1-3 et 48,2-6 lus"
-  },
-  {
-   "cle": "dillmann-lexique",
-   "reference": "A. Dillmann, Lexicon linguae aethiopicae, 1865, données numériques de l’université de Hambourg (BetaMasaheft/DillmannData)",
-   "domaine": "dictionnaire",
-   "statut": "verifie",
-   "url": "https://github.com/BetaMasaheft/DillmannData",
-   "controle": "2026-12-28, CLAUDE, données téléchargées et lues par script : une soixantaine de mots consultés ; sous መቅደም, « coram Hen. 48,2 »"
-  },
-  {
-   "cle": "vaticanus",
-   "reference": "Bibliothèque apostolique vaticane, Vat. gr. 1209 (codex Vaticanus), images et table",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://digi.vatlib.it/view/MSS_Vat.gr.1209",
-   "controle": "2026-12-28, CLAUDE, page 820 (Sagesse 11,17) et page 1444 (Jude 14-15) lues sur l’image ; table des livres lue : aucun livre des Maccabées ; notice : sec. IV"
-  },
-  {
-   "cle": "sinaiticus",
-   "reference": "The Codex Sinaiticus Project, transcription XML complète, version 1.95, ITSEE, université de Birmingham",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://github.com/itsee-birmingham/codex-sinaiticus",
-   "controle": "2026-12-28, CLAUDE, fichier XML lu par script : Sagesse 11,17, Jude 14-15, liste des livres présents (1 et 4 Maccabées, pas 2 Maccabées). Licence CC BY-NC-SA 3.0"
-  },
-  {
-   "cle": "sblgnt",
-   "reference": "M. W. Holmes (éd.), The Greek New Testament: SBL Edition, 2010, Jude 14-15",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://github.com/Faithlife/SBLGNT/tree/489e9591fcb25c7d13c953247376aec4e3b5f431",
-   "controle": "2026-12-28, CLAUDE, copie locale C-02 : versets lus et comparés au Vaticanus"
-  },
-  {
-   "cle": "dclp-59976",
-   "reference": "Digital Corpus of Literary Papyri, n° 59976, codex d’Akhmim, Le Caire CG 10759",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://raw.githubusercontent.com/papyri/idp.data/master/DCLP/59/59976.xml",
-   "controle": "2026-12-28, CLAUDE, notice XML lue : 500-699, feuillets 1-33, bibliographie ; aucune transcription"
-  },
-  {
-   "cle": "martin-2023",
-   "reference": "M. W. Martin, « Whether and whence preexistence in 1 Enoch? Isa 49:1-2 and the preexistent servant as the background for 1 En. 48:3, 6; 62:7 », Journal for the Study of the Pseudepigrapha, 2023",
-   "domaine": "exégèse",
-   "statut": "verifie",
-   "url": "https://api.openalex.org/works/doi:10.1177/09518207221116199",
-   "controle": "2026-12-28, CLAUDE, résumé seul lu : question débattue, l’auteur défend une existence avant la création, d’après Isaïe 49 ; article entier non ouvert"
-  },
-  {
-   "cle": "cowan-2025",
-   "reference": "J. A. Cowan, « The hidden figure of Isaiah 51:16 and the preexistence of the son of man in the Parables of Enoch », Journal for the Study of the Pseudepigrapha, 2025",
-   "domaine": "exégèse",
-   "statut": "verifie",
-   "url": "https://api.openalex.org/works/doi:10.1177/09518207251340011",
-   "controle": "2026-12-28, CLAUDE, résumé seul lu : le fils d’homme existe avant la création, source proposée Isaïe 51,16 ; article entier non ouvert"
-  },
-  {
-   "cle": "dclp-654",
-   "reference": "Digital Corpus of Literary Papyri, n° 62840, P. Oxy. IV 654, transcription avec lacunes et variantes d’éditeurs",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://raw.githubusercontent.com/papyri/idp.data/master/DCLP/62/62840.xml",
-   "controle": "2026-12-28, CLAUDE, fichier XML lu en entier : lignes 1 à 21, parties perdues et lectures concurrentes ; 250-299 ; British Library Pap 1531 verso. Licence CC BY 3.0"
-  },
-  {
-   "cle": "dclp-1",
-   "reference": "Digital Corpus of Literary Papyri, n° 62838, P. Oxy. I 1, transcription",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://raw.githubusercontent.com/papyri/idp.data/master/DCLP/62/62838.xml",
-   "controle": "2026-12-28, CLAUDE, fichier XML lu : page r, lignes 1 à 9, parole 30 puis la pierre et le bois ; seconde moitié du IIe ou IIIe siècle ; Oxford, Bodleian. Licence CC BY 3.0"
-  },
-  {
-   "cle": "thomas-scriptorium",
-   "reference": "P. Dilley et al., Gospel of Thomas, Coptic SCRIPTORIUM, version 6.2.0, codex II de Nag Hammadi",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/thomas-gospel/thomas.gospel_TEI/thomas_gospel.xml",
-   "controle": "2026-12-28, CLAUDE, copie locale C-12 : prologue et paroles 1, 2, 3, 77 et 114 avec lemmes et catégories, texte repris par script. Licence CC BY 4.0"
-  },
-  {
-   "cle": "lexique-copte",
-   "reference": "Comprehensive Coptic Lexicon, version 1.2, 2020 (KELLIA, Coptic Dictionary Online)",
-   "domaine": "dictionnaire",
-   "statut": "verifie",
-   "url": "https://github.com/KELLIA/dictionary/blob/master/xml/Comprehensive_Coptic_Lexicon-v1.2-2020.xml",
-   "controle": "2026-12-28, CLAUDE, fichier XML lu par script : une quarantaine de mots, dont ⲡⲱϩ (C2973 « fendre » et C2979 « atteindre »), ϩⲟⲟⲩⲧ (C6994), ⲥⲱⲕ (C3408), ⲃⲁⲗ (C400) et ⲃⲟⲗ (C415). Licence CC BY-SA 4.0"
-  },
-  {
-   "cle": "lsj",
-   "reference": "H. G. Liddell, R. Scott, H. S. Jones, A Greek-English Lexicon, sur lsj.gr",
-   "domaine": "dictionnaire",
-   "statut": "verifie",
-   "url": "https://lsj.gr/wiki/%E1%BD%95%CE%BB%CE%B7",
-   "controle": "2026-12-28, CLAUDE, articles ouverts : ὕλη, ἄμορφος, ὑπακοή, ὑπορθόω, ἐπιφώσκω, ἐπιχωρέω, χειραγωγέω, φέγγος, ἀπόκρυφος, ἐντός, κτίζω"
-  },
-  {
-   "cle": "mattison-thomas",
-   "reference": "M. M. Mattison, The Gospel of Thomas, traduction anglaise, Luminescence",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://www.luminescence-llc.net/gospels/thomas",
-   "controle": "2026-12-28, CLAUDE, page lue : prologue, paroles 1 à 3, 77 et 114 ; traduction placée dans le domaine public"
-  },
-  {
-   "cle": "cwikla-2019",
-   "reference": "A. Cwikla, « There’s Nothing about Mary: The Insignificance of Mary in the Gospel of Thomas 114 », Journal for Interdisciplinary Biblical Studies, 2019",
-   "domaine": "exégèse",
-   "statut": "verifie",
-   "url": "https://jibs.hcommons.org/?p=584",
-   "controle": "2026-12-28, CLAUDE, article en accès libre lu par passages : résumé, traduction de la parole 114, remarques sur l’absence d’information sur Marie"
-  },
-  {
-   "cle": "lods-pierre",
-   "reference": "A. Lods, L’évangile et l’apocalypse de Pierre, 1893, texte grec, Wikisource",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://fr.wikisource.org/w/index.php?title=L%E2%80%99%C3%A9vangile%20et%20l%E2%80%99apocalypse%20de%20Pierre%2FTexte%20de%20l%E2%80%99%C3%A9vangile%20de%20Pierre&action=render",
-   "controle": "2026-12-28, CLAUDE, copie locale C-12 : versets 35 à 42"
-  },
-  {
-   "cle": "swete-pierre",
-   "reference": "H. B. Swete, The Akhmîm Fragment of the Apocryphal Gospel of St Peter, Macmillan, 1893",
-   "domaine": "critique textuelle",
-   "statut": "verifie",
-   "url": "https://archive.org/details/akhmmfragmento00swet",
-   "controle": "2026-12-28, CLAUDE, pages 17 à 20 lues sur l’image : texte, fautes du manuscrit en note, commentaire"
-  },
-  {
-   "cle": "robinson-pierre",
-   "reference": "J. A. Robinson, traduction de l’Évangile de Pierre, sur Early Christian Writings",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://www.earlychristianwritings.com/text/gospelpeter.html",
-   "controle": "2026-12-28, CLAUDE, copie locale C-12 : chapitres 9 et 10 lus"
-  },
-  {
-   "cle": "harris-1887",
-   "reference": "J. R. Harris, The Teaching of the Apostles, avec fac-similé, Baltimore et Londres, 1887",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://archive.org/details/teachingofapostl00harruoft",
-   "controle": "2026-12-28, CLAUDE, planche V, folio 78a du codex de Jérusalem, lue sur l’image, et transcription pages 5 et 6"
-  },
-  {
-   "cle": "didache-grec",
-   "reference": "Didachè, texte grec de K. Lake revu par J. Tauber et S. Macdonald, 2019",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://raw.githubusercontent.com/jtauber/apostolic-fathers/a07f9207902d2a7a88aa3e7c8fb3671d7ef6f0ff/texts/011-didache.txt",
-   "controle": "2026-12-28, CLAUDE, copie locale C-12 : 7,1-4 et 9,5 lus"
-  },
-  {
-   "cle": "const-apost",
-   "reference": "Constitutions apostoliques, livre VII, chapitre 22, trad. anglaise, New Advent",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://www.newadvent.org/fathers/07157.htm",
-   "controle": "2026-12-28, CLAUDE, chapitre 22 lu : baptême au nom du Père, du Fils et du Saint-Esprit, avec Matthieu 28,19"
-  },
-  {
-   "cle": "bonet-maury",
-   "reference": "G. Bonet-Maury, La doctrine des douze apôtres, 1884",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://archive.org/download/gdidahtnddekapo01didagoog/gdidahtnddekapo01didagoog_djvu.txt",
-   "controle": "2026-12-28, CLAUDE, copie locale C-12, texte numérisé non relu : passage sur le baptême lu dans l’introduction"
-  },
-  {
-   "cle": "alexandrinus",
-   "reference": "British Museum, Codex Alexandrinus, fac-similé photographique, 1879-1883",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://archive.org/details/codex-alexandrinus",
-   "controle": "2026-12-28, CLAUDE, vues 1002, 1003, 1005 et 1014 ouvertes ; 2 Maccabées 7,28 lu lettre par lettre sur la vue 1002 ; notice : Ve siècle"
-  },
-  {
-   "cle": "swete-septante",
-   "reference": "H. B. Swete, The Old Testament in Greek, III, 1905, 2 Maccabées et Sagesse, version First1KGreek",
-   "domaine": "critique textuelle",
-   "statut": "verifie",
-   "url": "https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg0527",
-   "controle": "2026-12-28, CLAUDE, fichiers tlg024 et tlg033 lus : 2 Maccabées 7,28 et Sagesse 11,17, avec l’apparat. Licence CC BY-SA 4.0"
-  },
-  {
-   "cle": "brenton",
-   "reference": "L. C. L. Brenton, The Septuagint, 1851, texte grec, eBible.org",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://ebible.org/Scriptures/grcbrent_usfm.zip",
-   "controle": "2026-12-28, CLAUDE, copie locale C-04 : 2 Maccabées 7,28 et Sagesse 11,17 lus. Domaine public"
-  },
-  {
-   "cle": "schmitz-2mac",
-   "reference": "B. Schmitz, « Geschaffen aus dem Nichts? Die Funktion der Rede von der Schöpfung im Zweiten Makkabäerbuch », dans T. Nicklas, K. Zamfir (éd.), Theologies of Creation in Early Judaism and Ancient Christianity, De Gruyter, 2010, p. 61-80 (dépôt OPUS, Wurtzbourg)",
-   "domaine": "exégèse",
-   "statut": "verifie",
-   "url": "https://opus.bibliothek.uni-wuerzburg.de/opus4-wuerzburg/files/5574/Schmitz_Geschaffen_aus_dem_Nichts.pdf",
-   "controle": "2026-12-28, CLAUDE, PDF lu par passages : partie 1 sur les variantes, avec les avis de G. Schmuttermayr et de G. May et le renvoi à Xénophon"
-  },
-  {
-   "cle": "nets",
-   "reference": "A New English Translation of the Septuagint, Oxford University Press, 2007, 2 Maccabées et Sagesse",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/21-2makk-nets.pdf",
-   "controle": "2026-12-28, CLAUDE, PDF ouverts : 2 Maccabées 7,28 et Sagesse 11,17 lus ; traduction protégée, citée en moins de 15 mots"
-  },
-  {
-   "cle": "neo-crampon",
-   "reference": "Sainte Bible néo-Crampon Libre, Fraternité de Tibériade, 2022, eBible.org",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://ebible.org/Scriptures/francl_usfm.zip",
-   "controle": "2026-12-28, CLAUDE, copie locale C-04 : 2 Maccabées 7,28 et Sagesse 11,17 lus. Licence CC BY-SA 4.0"
-  },
-  {
-   "cle": "giguet",
-   "reference": "P. Giguet, La Sainte Bible d’après les Septante, 1872, Wikisource, II Machabées et Sagesse",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://fr.wikisource.org/wiki/Traduction_de_la_Septante_et_du_Nouveau_Testament/II_Machab%C3%A9es",
-   "controle": "2026-12-28, CLAUDE, copie locale C-04 : « Dieu les a créés de rien » et « d’une matière informe » lus. Texte de 1872"
-  },
-  {
-   "cle": "vulgate-2m",
-   "reference": "Vulgate clémentine, 2 Maccabées 7, eBible.org",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://ebible.org/latVUC/2MA07.htm",
-   "controle": "2026-12-28, CLAUDE, chapitre 7 ouvert : « ex nihilo fecit illa Deus »"
-  }
- ]
+ "sources": []
 }

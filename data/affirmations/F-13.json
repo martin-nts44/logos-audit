@@ -8,8 +8,15 @@
   "O-125",
   "P-038"
  ],
- "videos": [],
- "resume": "Zéro origine indépendante ne montre un savoir impossible à l'époque. Tous les auteurs favorables lisent le même texte, et les plus connus (Keith Moore, le cheikh Zindani) ont travaillé ensemble, dans un programme payé surtout par des fonds saoudiens. Règle de lecture : une source qui contredit la phrase est notée « partiel » et ne compte pas. Pour l'embryon, le point le plus fort, trois traditions plus anciennes donnent déjà l'essentiel : le traité grec attribué à Hippocrate, Galien (quatre périodes : semence, puis masse remplie de sang et de la forme de la chair, puis ébauche, puis membres formés ; la chair pousse autour des os), et des textes juifs sur la goutte, la chair et les os. Cela ne prouve pas que le Coran a copié : aucun chemin précis n'est attesté, et une étude récente ne trouve pas le mot syriaque équivalent dans ce sens avant l'islam. Le texte du Coran sur ces points est ancien et n'a pas été retouché. Des savants musulmans rejettent eux-mêmes l'argument.",
+ "videos": [
+  "V-23-a15",
+  "V-23-a16",
+  "V-23-a17",
+  "V-23-a18",
+  "V-24-a01",
+  "V-24-a09"
+ ],
+ "resume": "Zéro origine indépendante ne montre un savoir impossible à l'époque. Tous les auteurs favorables lisent le même texte, et les plus connus (Keith Moore, le cheikh Zindani) ont travaillé ensemble, dans un programme payé surtout par des fonds saoudiens. Règle de lecture : une source qui contredit la phrase est notée « partiel » et ne compte pas. Pour l'embryon, le point le plus fort, des textes plus anciens, grecs et juifs, donnent déjà l'essentiel : le traité attribué à Hippocrate, Galien (quatre périodes : semence, puis masse remplie de sang et de la forme de la chair, puis ébauche, puis membres formés ; la chair pousse autour des os), et des textes juifs sur la goutte, la chair et les os. Cela ne prouve pas que le Coran a copié : aucun chemin précis n'est attesté, et une étude récente ne trouve pas le mot syriaque équivalent dans ce sens avant l'islam. Le texte du Coran sur ces points est ancien et n'a pas été retouché. Des savants musulmans rejettent eux-mêmes l'argument.",
  "chaine": [
   {
    "source": "Coran 23,12-14 ; 51,47 ; 57,25 ; 78,7, dans les plus anciens manuscrits connus",
@@ -20,8 +27,8 @@
    "camp": "neutre",
    "dit": "Une goutte, une ʿalaqa (morceau de sang, ou chose qui s'accroche), une bouchée de chair, des os, puis la chair autour des os. Dieu a fait le ciel « vaste » ou « puissant ». Il a fait descendre le fer, comme il fait descendre le bétail (39,6) et le vêtement (7,26). Les montagnes sont des piquets. Le texte atteste ces mots au VIIe siècle ; il ne dit pas que ce savoir était impossible.",
    "sources": [
-    "coran-57",
-    "corpus-coranicum",
+    "S-2486",
+    "S-2176",
     "S-383"
    ]
   },
@@ -34,7 +41,7 @@
    "camp": "favorable",
    "dit": "L'embryon de 23 ou 24 jours ressemble à une sangsue, celui de quatre semaines à une bouchée mâchée. Sans microscope, un médecin du VIIe siècle ne pouvait pas le savoir. Moore compare ici des formes choisies avec un sens moderne des mots ; il ne cherche pas ce que disaient les textes grecs ou juifs sur ces étapes.",
    "sources": [
-    "moore-1986"
+    "S-2487"
    ]
   },
   {
@@ -46,9 +53,9 @@
    "camp": "favorable",
    "dit": "Le Coran ne contiendrait aucune erreur scientifique et annoncerait des découvertes récentes, à la différence de la Bible. Ce livre a lancé le mouvement. On répète qu'il était le médecin du roi Faysal ; la page donnée en preuve par Wikipédia ne le dit pas, ce point reste donc sans source ici.",
    "sources": [
-    "bigliardi-2012",
-    "bucaille-wikipedia",
-    "wsj-2002"
+    "S-2488",
+    "S-2489",
+    "S-2490"
    ]
   },
   {
@@ -60,7 +67,7 @@
    "camp": "critique",
    "dit": "La Ligue islamique mondiale, financée surtout par l'État saoudien, a aidé à créer la Commission. Billets en première classe pour les savants et leurs épouses, 1 000 dollars d'honoraires. Le géologue William Hay dit être « tombé dans ce piège » ; son confrère Palmer dit que son étonnement a été exagéré. L'embryologiste Goeringer a demandé qu'on vérifie si ces idées venaient d'Aristote : refus.",
    "sources": [
-    "wsj-2002"
+    "S-2490"
    ]
   },
   {
@@ -84,7 +91,7 @@
    "camp": "critique",
    "dit": "Quatre périodes : la forme de la semence ; une masse remplie de sang qui a la forme de la chair ; les trois organes principaux et une silhouette ; enfin tous les membres formés. Plus loin : la nature fait pousser la chair sur les os et autour d'eux. L'ordre « os, puis chair » du Coran se trouve donc chez Galien, plus de quatre siècles avant.",
    "sources": [
-    "galien-semence"
+    "S-2491"
    ]
   },
   {
@@ -96,7 +103,7 @@
    "camp": "critique",
    "dit": "Job : versé comme du lait, caillé comme un fromage, vêtu de chair, tissé d'os. Les rabbins disputent de l'ordre : la peau et la chair d'abord, ou les os d'abord comme dans la vision d'Ézéchiel. Avot rappelle à l'homme qu'il vient d'une « goutte fétide ». Ces images circulaient dans des communautés du Proche-Orient bien avant l'islam.",
    "sources": [
-    "textes-juifs"
+    "S-2492"
    ]
   },
   {
@@ -108,7 +115,7 @@
    "camp": "neutre",
    "dit": "Le mot syriaque voisin ne semble pas employé pour la goutte de semence avant l'islam, et aucun intermédiaire syriaque direct n'est connu pour les textes grecs étudiés. Chez les auteurs chrétiens du IXe siècle, en revanche, les mêmes images que dans l'islam apparaissent. L'idée simple « Mahomet a repris Galien en syriaque » n'est donc pas démontrée.",
    "sources": [
-    "jackel-2023"
+    "S-2493"
    ]
   },
   {
@@ -120,8 +127,8 @@
    "camp": "critique",
    "dit": "Bien avant que l'on sache fondre le minerai, des peuples travaillaient le fer tombé du ciel ; le nom égyptien veut dire « métal du ciel ». L'idée d'un fer venu d'en haut n'était donc pas impossible à concevoir au VIIe siècle. Aucun lien direct avec le Coran n'est montré.",
    "sources": [
-    "fer-meteorite",
-    "perles-gerzeh"
+    "S-2494",
+    "S-2495"
    ]
   },
   {
@@ -133,7 +140,7 @@
    "camp": "neutre",
    "dit": "51,47 : « nous avons l'ampleur, la puissance » ; un avis plus ancien : « il l'a fait vaste ». 57,25 : le fer fort et utile ; un avis attribué à Ibn Abbas fait descendre l'enclume, les pinces et le marteau avec Adam. Personne n'y lit une expansion qui continue ni des étoiles qui fabriquent le fer.",
    "sources": [
-    "tabari-13"
+    "S-2496"
    ]
   },
   {
@@ -145,8 +152,8 @@
    "camp": "critique",
    "dit": "Il examine la théorie du contenu scientifique miraculeux et la rejette. Lire le fer de 57,25 comme venu de météorites est possible, dit-il, mais n'a rien de miraculeux : tous les éléments lourds viennent des étoiles, et les anciens voyaient tomber des météorites. Le calcul de la vitesse de la lumière à partir de 32,5 repose sur des ajustements.",
    "sources": [
-    "guessoum-2008",
-    "akademika-2025"
+    "S-2497",
+    "S-2498"
    ]
   },
   {
@@ -158,7 +165,7 @@
    "camp": "neutre",
    "dit": "Les montagnes sont en général une conséquence du mouvement des plaques, pas la cause de la stabilité de la Terre. Certaines chaînes peuvent ralentir une plaque. L'étude avertit du risque de rapprochement fait après coup.",
    "sources": [
-    "montagnes-2026"
+    "S-2499"
    ]
   }
  ],
@@ -169,11 +176,11 @@
   {
    "explication": "Une révélation",
    "appui": "Le texte est stable et ancien. Les étapes de l'embryon y sont dites dans un ordre net. « S'accrocher » est un sens réel de la racine de ʿalaqa. Des croyants y voient une invitation à admirer la création.",
-   "limite": "Pour prouver un savoir impossible, il faudrait que l'idée soit précise, vraie et absente ailleurs. Elle existe ailleurs, et les mots gardent plusieurs sens. Aucune découverte n'a été annoncée à partir du Coran avant d'être faite par la science. Que l'argument échoue ne montre pas que le Coran n'est pas révélé.",
+   "limite": "Pour prouver un savoir impossible, il faudrait que l'idée soit précise, vraie et absente ailleurs. Elle existe ailleurs, et les mots gardent plusieurs sens. Nous n'avons trouvé aucune découverte annoncée à partir du Coran avant d'être faite par la science. Que l'argument échoue ne montre pas que le Coran n'est pas révélé.",
    "sources": [
-    "moore-1986",
-    "galien-semence",
-    "corpus-coranicum"
+    "S-2487",
+    "S-2491",
+    "S-2176"
    ]
   },
   {
@@ -182,9 +189,9 @@
    "limite": "Aucun intermédiaire n'est attesté, le vocabulaire est propre à l'arabe, et le Coran ne parle ni des trois organes principaux ni des deux semences comme Galien. Ressembler n'est pas copier.",
    "sources": [
     "S-383",
-    "galien-semence",
-    "textes-juifs",
-    "jackel-2023"
+    "S-2491",
+    "S-2492",
+    "S-2493"
    ]
   },
   {
@@ -192,7 +199,7 @@
    "appui": "Fausses couches et animaux abattus montrent du sang, puis une masse molle, puis des os. Galien dit s'appuyer sur des avortements et des dissections.",
    "limite": "C'est une déduction : aucun texte d'Arabie ne raconte une telle observation. Elle ne vaut pas pour le ciel ou le fer.",
    "sources": [
-    "galien-semence"
+    "S-2491"
    ]
   },
   {
@@ -200,133 +207,11 @@
    "appui": "On part d'un fait connu, puis on cherche le verset. « Constamment » a été ajouté à 51,47 dans une traduction ; l'expansion n'y a été lue qu'après les travaux du XXe siècle. Moore a jugé des images avec les traductions de Zindani.",
    "limite": "L'idée d'« étendre » le ciel n'est pas une invention moderne : un avis ancien cité par Tabari dit « il l'a fait vaste ». Critiquer la méthode ne règle donc pas chaque verset : il faut les prendre un par un.",
    "sources": [
-    "tabari-13",
-    "moore-1986",
-    "wsj-2002",
-    "akademika-2025"
+    "S-2496",
+    "S-2487",
+    "S-2490",
+    "S-2498"
    ]
-  }
- ],
- "sources": [
-  {
-   "cle": "coran-57",
-   "reference": "Coran 7,26, 16,15, 21,31, 23,14, 39,6, 51,47, 57,25 et 78,7, texte arabe et traduction Saheeh International, interface de quran.com",
-   "domaine": "texte primaire",
-   "statut": "verifie",
-   "url": "https://quran.com/57/25",
-   "controle": "2026-12-28, CLAUDE, versets lus par l’interface api.quran.com : même verbe « faire descendre » pour le fer, le bétail et le vêtement ; montagnes comme piquets (T-10, F-13)"
-  },
-  {
-   "cle": "corpus-coranicum",
-   "reference": "Corpus Coranicum, base des manuscrits du Coran, Académie de Berlin-Brandebourg",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://corpuscoranicum.de/en/manuscripts",
-   "controle": "2026-12-28, CLAUDE, lecture faite pour les passages L-043 et L-045 de data/traductions/arabe.json, relus pour cette fiche : BnF Arabe 328c et 331, aucun mot discuté ne varie (T-10, F-13)"
-  },
-  {
-   "cle": "moore-1986",
-   "reference": "K. L. Moore, « A Scientist's Interpretation of References to Embryology in the Qur'an », Journal of the Islamic Medical Association 18, 1986, p. 15-16",
-   "domaine": "embryologie",
-   "statut": "verifie",
-   "url": "https://www.oocities.org/true_02_light/embryology.htm",
-   "controle": "2026-12-28, CLAUDE, copie du texte ouverte et lue : sangsue, bouchée mâchée, microscope, traductions fournies par Zindani. Original sur jima.imana.org en erreur (T-10, F-13)"
-  },
-  {
-   "cle": "bigliardi-2012",
-   "reference": "S. Bigliardi, « The Strange Case of Dr. Bucaille: Notes for a Re-examination », The Muslim World 102(2), 2012, p. 248-263",
-   "domaine": "histoire des idées",
-   "statut": "verifie",
-   "url": "https://lup.lub.lu.se/search/publication/2571133",
-   "controle": "2026-12-28, CLAUDE, notice et résumé lus sur le site de l’université de Lund : influence de Bucaille ; article non ouvert (T-10, F-13)"
-  },
-  {
-   "cle": "bucaille-wikipedia",
-   "reference": "Wikipédia en anglais, « Maurice Bucaille »",
-   "domaine": "biographie",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Maurice_Bucaille",
-   "controle": "2026-12-28, CLAUDE, texte de la page lu : médecin de la famille du roi Faysal en 1973, d’après Arab News. Page d’Arab News ouverte à part : elle n’en parle pas (T-10, F-13)"
-  },
-  {
-   "cle": "wsj-2002",
-   "reference": "D. Golden, « Western Scholars Play Key Role in Touting “Science” of the Quran », The Wall Street Journal, 23 janvier 2002",
-   "domaine": "presse",
-   "statut": "verifie",
-   "url": "https://www.mail-archive.com/proletar@yahoogroups.com/msg80615.html",
-   "controle": "2026-12-28, CLAUDE, copie de l’article postée sur une liste, lue en entier ; original payant non ouvert : Commission, Ligue islamique mondiale, honoraires, témoignages de Hay, Palmer, Goeringer et Simpson (T-10, F-13)"
-  },
-  {
-   "cle": "galien-semence",
-   "reference": "Galien, De semine, I, 8-10, édition et traduction anglaise de P. De Lacy, Corpus Medicorum Graecorum V 3,1, Berlin, 1992, p. 92-101",
-   "domaine": "histoire des sciences",
-   "statut": "verifie",
-   "url": "https://cmg.bbaw.de/epubl/online/cmg_05_03_01.php?p=93",
-   "controle": "2026-12-28, CLAUDE, images des pages 93, 95 et 101 ouvertes et lues : quatre périodes, avortements et dissections, chair qui pousse sur les os et autour (T-10, F-13)"
-  },
-  {
-   "cle": "textes-juifs",
-   "reference": "Job 10,8-11, Vayikra Rabba 14,9, Bereshit Rabba 14,5 et Pirké Avot 3,1, traductions anglaises de Sefaria",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://www.sefaria.org/Bereshit_Rabbah.14.5",
-   "controle": "2026-12-28, CLAUDE, textes lus par l’interface ouverte de Sefaria : dispute sur l’ordre chair et os, Ézéchiel 37 cité, goutte fétide (T-10, F-13)"
-  },
-  {
-   "cle": "jackel-2023",
-   "reference": "F. U. Jäckel, « Arabic nuṭfah and Syriac nuṭptā in Avicenna's and Barhebraeus's Works », Hugoye: Journal of Syriac Studies 26(2), 2023, p. 377 et suivantes",
-   "domaine": "histoire des sciences",
-   "statut": "verifie",
-   "url": "https://hugoye.bethmardutho.org/pdf/vol26/HV26N2Jackel.pdf",
-   "controle": "2026-12-28, CLAUDE, PDF ouvert, p. 377, 396-399 et 402 lues : pas d’emploi connu avant l’islam dans ce sens, pas d’intermédiaire syriaque direct, images communes au IXe siècle (T-10, F-13)"
-  },
-  {
-   "cle": "fer-meteorite",
-   "reference": "Wikipédia en anglais, « Meteoric iron »",
-   "domaine": "archéologie",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Meteoric_iron",
-   "controle": "2026-12-28, CLAUDE, texte de la page lu : nom égyptien « métal du ciel », perles de Gerzeh avec 7,5 % de nickel, poignard de Toutankhamon (T-10, F-13)"
-  },
-  {
-   "cle": "perles-gerzeh",
-   "reference": "T. Rehren et al., « 5,000 years old Egyptian iron beads made from hammered meteoritic iron », Journal of Archaeological Science 40(12), 2013, p. 4785-4792",
-   "domaine": "archéologie",
-   "statut": "a_verifier",
-   "url": "https://doi.org/10.1016/j.jas.2013.06.002",
-   "controle": "2026-12-28, CLAUDE, notice Crossref seulement ; article et résumé non ouverts (T-10, F-13)"
-  },
-  {
-   "cle": "tabari-13",
-   "reference": "al-Ṭabarī (mort en 923), Ǧāmiʿ al-bayān, sur 23,14, 51,47 et 57,25, texte de l'interface de quran.com",
-   "domaine": "commentaire ancien",
-   "statut": "verifie",
-   "url": "https://quran.com/57:25/tafsirs/ar-tafsir-al-tabari",
-   "controle": "2026-12-28, CLAUDE, texte arabe lu par l’interface api.quran.com (commentaire 15) : ampleur et puissance, avis d’Ibn Zayd, outils descendus avec Adam (T-10, F-13)"
-  },
-  {
-   "cle": "guessoum-2008",
-   "reference": "N. Guessoum, « The Qur'an, Science, and the (Related) Contemporary Muslim Discourse », Zygon 43(2), 2008",
-   "domaine": "science et religion",
-   "statut": "verifie",
-   "url": "https://doi.org/10.1111/j.1467-9744.2008.00925.x",
-   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface de Crossref : théorie examinée et rejetée. Le site de la revue bloque la lecture automatique (T-10, F-13)"
-  },
-  {
-   "cle": "akademika-2025",
-   "reference": "Étude de la méthode de N. Guessoum, Akademika: Jurnal Pemikiran Islam 30(2), 2025, p. 185 et suivantes",
-   "domaine": "science et religion",
-   "statut": "verifie",
-   "url": "https://e-journal.metrouniv.ac.id/akademika/article/download/11299/4734/42914",
-   "controle": "2026-12-28, CLAUDE, PDF ouvert, p. 191-193 lues : fer, vitesse de la lumière, refus de l’approche miraculeuse, d’après le livre de 2011 non ouvert (T-10, F-13)"
-  },
-  {
-   "cle": "montagnes-2026",
-   "reference": "Zarinfar, « Stability without Stasis: Re-reading Qur'anic Mountains in Light of Modern Geodynamics », Journal of Interdisciplinary Qur'anic Studies 5(1), 2026, p. 45-63",
-   "domaine": "science et religion",
-   "statut": "verifie",
-   "url": "https://iqs.sbu.ac.ir/article_107214.html",
-   "controle": "2026-12-28, CLAUDE, page ouverte, introduction et partie géologique lues : conséquence plus que cause, risque de rapprochement après coup (T-10, F-13)"
   }
  ]
 }

@@ -29,9 +29,9 @@
      "lecture": "בראש[ית ברא] אלהים את השמים ואת הארץ … ורוח אלהים מרחפת על פני המים : 48 lettres lues sur 103",
      "effet": "Témoin plus ancien, même texte. Il n’a pas été pris comme base, car il a perdu le verbe « créa » et tout le verset 3.",
      "sources": [
-      "dss-abegg",
-      "iaa-fiches",
-      "dates-dseb"
+      "S-2239",
+      "S-2246",
+      "S-2248"
      ]
     },
     {
@@ -39,7 +39,7 @@
      "lecture": "Ἐν ἀρχῇ ἐποίησεν ὁ Θεὸς τὸν οὐρανὸν καὶ τὴν γῆν. Ἡ δὲ γῆ ἦν ἀόρατος καὶ ἀκατασκεύαστος",
      "effet": "Le traducteur grec lit une phrase complète : « Au commencement, Dieu fit le ciel et la terre. » Au verset 2, « invisible et non aménagée » interprète tohu et bohu.",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     },
     {
@@ -47,7 +47,7 @@
      "lecture": "בראשית ברא אלהים את השמים ואת הארץ",
      "effet": "Aucun : même texte.",
      "sources": [
-      "samaritain"
+      "S-2241"
      ]
     }
    ],
@@ -245,14 +245,14 @@
    ],
    "effet": "P-026 : le verset ne prouve pas à lui seul un commencement absolu, car la lecture « quand Dieu commença à créer » est possible. Dans l’autre sens, cette lecture n’oblige pas à dire que la matière existait depuis toujours : le texte n’en parle pas. O-078 : le mot « rien » n’est pas dans ces versets ; l’idée de création à partir de rien doit être défendue par d’autres textes. O-096 : la traduction ne change rien au désaccord sur l’ordre et la durée.",
    "sources": [
-    "dss-abegg",
-    "oshb",
-    "iaa-fiches",
-    "dates-dseb",
-    "bdb-sefaria",
-    "gesenius-130",
-    "nrsvue",
-    "net-notes"
+    "S-2239",
+    "S-2240",
+    "S-2246",
+    "S-2248",
+    "S-2257",
+    "S-2259",
+    "S-2261",
+    "S-2262"
    ]
   },
   {
@@ -282,7 +282,7 @@
      "lecture": "γενηθήτω στερέωμα ἐν μέσῳ τοῦ ὕδατος",
      "effet": "Le grec rend raqia par stereoma, « chose solide » : ces traducteurs juifs comprenaient une voûte ferme. Le grec met aussi « et ce fut ainsi » au verset 6 et ajoute « Dieu vit que cela était bon » au verset 8.",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     },
     {
@@ -290,7 +290,7 @@
      "lecture": "אשר מעל לרקיע ויהי כן ויקרא אלהים לרקיע שמ[ים] : 75 lettres lues sur 148",
      "effet": "Aucun : même texte.",
      "sources": [
-      "dss-abegg"
+      "S-2239"
      ]
     },
     {
@@ -298,7 +298,7 @@
      "lecture": "יהי רקיע בתוך המים",
      "effet": "Aucun : même texte.",
      "sources": [
-      "samaritain"
+      "S-2241"
      ]
     }
    ],
@@ -537,13 +537,13 @@
    ],
    "effet": "O-125 : l’objection garde sa force, sans être démontrée par ce mot seul, puisque le second traducteur choisit « étendue ». Le mot, le contexte et la Septante vont vers une voûte ferme qui retient de l’eau ; « atmosphère » n’est pas une traduction naturelle. La réponse de Paul Seely (la voûte était bien crue solide, mais le texte enseigne autre chose) n’est pas touchée. O-096 : rien de nouveau.",
    "sources": [
-    "dss-abegg",
-    "oshb",
-    "iaa-fiches",
-    "dates-dseb",
-    "bdb-sefaria",
-    "nrsvue",
-    "net-notes"
+    "S-2239",
+    "S-2240",
+    "S-2246",
+    "S-2248",
+    "S-2257",
+    "S-2261",
+    "S-2262"
    ]
   },
   {
@@ -573,8 +573,8 @@
      "lecture": "וייצר י[הוה, le deuxième yod ajouté au-dessus de la ligne",
      "effet": "Aucun sur le sens. Un copiste a ajouté le second yod vers 50 av. J.-C. : l’orthographe du codex de Leningrad existait donc déjà.",
      "sources": [
-      "dss-abegg",
-      "iaa-fiches"
+      "S-2239",
+      "S-2246"
      ]
     },
     {
@@ -582,7 +582,7 @@
      "lecture": "καὶ ἐγένετο ὁ ἄνθρωπος εἰς ψυχὴν ζῶσαν",
      "effet": "Le grec traduit nefesh par psyché, d’où « âme vivante » dans d’anciennes Bibles.",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     },
     {
@@ -590,7 +590,7 @@
      "lecture": "ויהי אדם לנפש חיה",
      "effet": "« et devint un homme un être vivant », sans article devant « homme ». Pas d’effet sur l’argument.",
      "sources": [
-      "samaritain"
+      "S-2241"
      ]
     }
    ],
@@ -728,12 +728,12 @@
    ],
    "effet": "O-090 et O-098 : ce verset ne dit pas que l’homme reçoit une âme séparable du corps. Il devient un être vivant, comme les animaux. L’objection contre une âme immatérielle ne touche donc pas ce texte, et la réponse « l’espérance chrétienne porte sur la résurrection du corps » s’en trouve appuyée. Dans l’autre sens, on ne peut pas citer ce verset pour prouver une âme immortelle. Argument proposé M-08 (« Adam est le premier homme à avoir reçu une âme », lié à O-097) : le mot nefesh ne porte pas cette idée ici ; le don propre à l’homme dans ce récit est le souffle venu de Dieu.",
    "sources": [
-    "oshb",
+    "S-2240",
     "S-406",
     "S-407",
-    "bdb-sefaria",
-    "mam",
-    "nrsvue",
+    "S-2257",
+    "S-2260",
+    "S-2261",
     "S-269"
    ]
   },
@@ -764,8 +764,8 @@
      "lecture": "ויצר יהוה אלהים מן האד[מה",
      "effet": "Même verbe et même ordre que le codex de Leningrad ; le mot « encore » n’y est pas.",
      "sources": [
-      "dss-abegg",
-      "iaa-fiches"
+      "S-2239",
+      "S-2246"
      ]
     },
     {
@@ -773,7 +773,7 @@
      "lecture": "ויצר יהוה אלהים עוד מן האדמה",
      "effet": "« YHWH Dieu façonna encore, à partir du sol » : les animaux viennent clairement après l’homme.",
      "sources": [
-      "samaritain"
+      "S-2241"
      ]
     },
     {
@@ -781,7 +781,7 @@
      "lecture": "Καὶ ἔπλασεν ὁ Θεὸς ἔτι ἐκ τῆς γῆς πάντα τὰ θηρία",
      "effet": "« Et Dieu façonna encore de la terre » : même idée que le Samaritain. Les plus anciens lecteurs connus comprenaient donc une suite, pas un retour en arrière.",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     }
    ],
@@ -977,12 +977,12 @@
    ],
    "effet": "O-108 : l’objection sort renforcée. Traduire « avait formé » pour effacer le désaccord avec Genèse 1 va contre l’usage du récit et contre les deux plus anciennes lectures connues, qui disent « encore ». La réponse « l’auteur voyait la différence et l’a gardée » n’est pas touchée : elle devient même la meilleure.",
    "sources": [
-    "oshb",
+    "S-2240",
     "S-406",
     "S-407",
-    "bdb-sefaria",
-    "mam",
-    "nrsvue",
+    "S-2257",
+    "S-2260",
+    "S-2261",
     "S-269"
    ]
   },
@@ -1013,8 +1013,8 @@
      "lecture": "תואמר אל בני ישראל אהיה שלחני אליכם",
      "effet": "Aucun sur le sens ; orthographe différente. Le troisième « ehyeh » y est très net.",
      "sources": [
-      "dss-abegg",
-      "dates-dseb"
+      "S-2239",
+      "S-2248"
      ]
     },
     {
@@ -1022,7 +1022,7 @@
      "lecture": "ἐγώ εἰμι ὁ Ὤν … ὁ Ὢν ἀπέσταλκέ με πρὸς ὑμᾶς",
      "effet": "« Je suis Celui qui est. » Le grec change la phrase en affirmation sur l’être. Pourtant, deux versets plus haut (3,12), le même traducteur rend le même mot hébreu par un futur : ἔσομαι, « je serai avec toi ».",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     },
     {
@@ -1030,7 +1030,7 @@
      "lecture": "ἔσομαι (ὃς) ἔσομαι",
      "effet": "« Je serai (qui) je serai » : deux autres traducteurs anciens ont compris un futur. Un manuscrit cité par Field n’a pas le petit mot « qui ».",
      "sources": [
-      "field-1"
+      "S-2243"
      ]
     },
     {
@@ -1038,7 +1038,7 @@
      "lecture": "אהיה אשר אהיה",
      "effet": "Aucun : même forme.",
      "sources": [
-      "samaritain"
+      "S-2241"
      ]
     }
    ],
@@ -1157,12 +1157,12 @@
    ],
    "effet": "Argument proposé N-04 (« Je suis celui qui suis » serait déjà l’être nécessaire, lié à P-010 et O-034) : il s’appuie sur la Septante et la tradition latine, pas sur l’hébreu, qui parle au plus naturel d’une présence à venir. L’hébreu ne contient aucune définition de l’être. Dans l’autre sens, « je suis » n’est pas une faute, et une lecture juive aussi ancienne que la Septante comprenait déjà « Celui qui est » : l’argument reste possible comme interprétation, pas comme sens certain des mots.",
    "sources": [
-    "dss-abegg",
-    "oshb",
-    "iaa-fiches",
-    "dates-dseb",
+    "S-2239",
+    "S-2240",
+    "S-2246",
+    "S-2248",
     "S-496",
-    "nrsvue"
+    "S-2261"
    ]
   },
   {
@@ -1192,7 +1192,7 @@
      "lecture": "seulement des restes des versets 2, 5, 6 et 7",
      "effet": "Aucun rouleau de l’Exode ne garde « tu ne tueras pas ». Le mot n’est lu que dans des copies du Deutéronome et des étuis de prière.",
      "sources": [
-      "dss-abegg"
+      "S-2239"
      ]
     },
     {
@@ -1200,8 +1200,8 @@
      "lecture": "לוא תרצח לוא תנאף לוא תגנוב לוא תענה ברעיך עד שוא",
      "effet": "Texte lu en entier, sans trou : même verbe pour « tuer », dans l’ordre meurtre, adultère, vol.",
      "sources": [
-      "dss-abegg",
-      "iaa-vedettes"
+      "S-2239",
+      "S-2247"
      ]
     },
     {
@@ -1209,7 +1209,7 @@
      "lecture": "לֹא תִּרְצָח … עֵד שָׁקֶר … לֹא תַחְמֹד בֵּית רֵעֶךָ לֹא תַחְמֹד אֵשֶׁת רֵעֶךָ וְעַבְדּוֹ וַאֲמָתוֹ",
      "effet": "« Témoin de mensonge » ; la maison vient avant la femme, puis l’esclave et la servante. Les personnes esclaves sont dans la liste des biens d’autrui, comme dans le papyrus.",
      "sources": [
-      "oshb"
+      "S-2240"
      ]
     },
     {
@@ -1217,7 +1217,7 @@
      "lecture": "והקמת לך אבנים גדלות … בהרגריזים",
      "effet": "Il ajoute un long commandement : bâtir un autel sur le mont Garizim. C’est un texte propre aux Samaritains.",
      "sources": [
-      "samaritain"
+      "S-2241"
      ]
     },
     {
@@ -1225,7 +1225,7 @@
      "lecture": "Οὐ μοιχεύσεις. Οὐ κλέψεις. Οὐ φονεύσεις.",
      "effet": "Ordre différent : adultère, vol, meurtre. Le verbe grec est « commettre un meurtre ».",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     }
    ],
@@ -1599,14 +1599,14 @@
    ],
    "effet": "O-120 : on ne peut pas opposer simplement « tu ne tueras pas » aux ordres de guerre : le verbe ne vise pas la guerre. Cela enlève la contradiction de mots, pas la question morale. O-121, O-170 et argument proposé M-11 : le Décalogue ne condamne pas l’esclavage, et il nomme l’esclave et la servante parmi les biens du prochain ; l’objection en sort renforcée. Dans l’autre sens, le commandement du sabbat, entre les deux parties étudiées, donne le repos à l’esclave. O-022 : le texte dit bien que la faute des pères retombe sur les fils ; Ézéchiel 18, cité par l’objection, dit le contraire. O-113 : « pas d’autres dieux en face de moi » interdit un culte, sans nier que d’autres dieux existent.",
    "sources": [
-    "cook-1903",
-    "burkitt-1903",
-    "nash-hewiki",
-    "nash-jvl",
-    "oshb",
-    "bdb-sefaria",
-    "nrsvue",
-    "net-notes"
+    "S-2253",
+    "S-2254",
+    "S-2255",
+    "S-2256",
+    "S-2240",
+    "S-2257",
+    "S-2261",
+    "S-2262"
    ]
   },
   {
@@ -1636,7 +1636,7 @@
      "lecture": "ומת תחת ידו מות יומת … לא יומת כי כספו הוא",
      "effet": "Change la peine : « il sera mis à mort » au lieu de « il sera vengé », et « il ne sera pas mis à mort » au lieu de « il ne sera pas vengé ». Les mots « avec un bâton » n’y sont pas. La règle « son argent » est la même.",
      "sources": [
-      "samaritain"
+      "S-2241"
      ]
     },
     {
@@ -1644,7 +1644,7 @@
      "lecture": "δίκῃ ἐκδικηθήσεται … τὸ γὰρ ἀργύριον αὐτοῦ ἐστιν",
      "effet": "« Il sera vengé en justice » ; « car c’est son argent ». Le grec suit l’hébreu de Leningrad.",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     }
    ],
@@ -1822,13 +1822,13 @@
    ],
    "effet": "O-121 : la phrase citée par l’objection, « car il est son argent », est bien dans l’hébreu, mot pour mot. Mais l’objection ne donne que la moitié de la loi : si l’esclave meurt sous les coups, sa mort est vengée, et le texte samaritain va jusqu’à la mort du maître. La réponse peut donc dire que la loi punit ce meurtre ; elle ne peut pas dire que le texte traite l’esclave comme un homme libre.",
    "sources": [
-    "oshb",
+    "S-2240",
     "S-406",
     "S-407",
-    "dss-abegg",
-    "bdb-sefaria",
-    "mam",
-    "nrsvue",
+    "S-2239",
+    "S-2257",
+    "S-2260",
+    "S-2261",
     "S-269"
    ]
   },
@@ -1859,9 +1859,9 @@
      "lecture": "לאחז]ה והנחלתם א[תם",
      "effet": "« et vous les donnerez en héritage » : autre forme du même verbe, même sens. « Propriété » est lu en partie ; « pour toujours » n’est pas lu, il est restitué.",
      "sources": [
-      "dss-abegg",
-      "iaa-fiches",
-      "dates-dseb"
+      "S-2239",
+      "S-2246",
+      "S-2248"
      ]
     },
     {
@@ -1869,7 +1869,7 @@
      "lecture": "לעולם בהם תעבידו",
      "effet": "« pour toujours vous les ferez travailler » : le verbe dit plus nettement qu’on fait servir ces personnes.",
      "sources": [
-      "samaritain"
+      "S-2241"
      ]
     },
     {
@@ -1877,7 +1877,7 @@
      "lecture": "καὶ ἔσονται ὑμῖν κατόχιμοι εἰς τὸν αἰῶνα",
      "effet": "« et ils seront pour vous une possession à toujours » : même idée.",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     }
    ],
@@ -2170,12 +2170,12 @@
    ],
    "effet": "O-121 et O-170 : l’objection cite bien le texte. « Propriété », « héritage » et « pour toujours » sont dans l’hébreu, et la différence entre Israélites et étrangers est écrite noir sur blanc. Aucune traduction plus douce n’est défendable. En faveur de la réponse, la forme du verbe est une permission et non un ordre. Un détail joue dans les deux sens : « avec dureté » (perek) est le mot de l’oppression d’Israël en Égypte (Exode 1,14) ; la loi l’interdit envers un frère israélite et ne dit rien pour l’étranger.",
    "sources": [
-    "oshb",
+    "S-2240",
     "S-406",
     "S-407",
-    "bdb-sefaria",
-    "mam",
-    "nrsvue",
+    "S-2257",
+    "S-2260",
+    "S-2261",
     "S-269"
    ]
   },
@@ -2206,8 +2206,8 @@
      "lecture": "לְמִסְפַּר בְּנֵי יִשְׂרָאֵל",
      "effet": "« selon le nombre des fils d’Israël » : les êtres divins disparaissent.",
      "sources": [
-      "oshb",
-      "mam"
+      "S-2240",
+      "S-2260"
      ]
     },
     {
@@ -2215,7 +2215,7 @@
      "lecture": "למספר בני ישראל … יעקב חבל נחלתו ישראל",
      "effet": "Même lecture que le texte massorétique au verset 8 ; « Israël » ajouté au verset 9.",
      "sources": [
-      "samaritain"
+      "S-2241"
      ]
     },
     {
@@ -2223,8 +2223,8 @@
      "lecture": "κατὰ ἀριθμὸν ἀγγέλων Θεοῦ",
      "effet": "« selon le nombre des anges de Dieu » : suppose un hébreu proche du rouleau, pas « fils d’Israël ».",
      "sources": [
-      "lxx-brenton",
-      "tov-dt32"
+      "S-2242",
+      "S-2251"
      ]
     },
     {
@@ -2232,8 +2232,8 @@
      "lecture": "υἱῶν θεοῦ, d’après le tableau d’E. Tov ; papyrus non ouvert ici",
      "effet": "« fils de Dieu » : un témoin grec plus ancien que les grands codex dit comme le rouleau, et non « anges ».",
      "sources": [
-      "tov-dt32",
-      "fouad-wiki"
+      "S-2251",
+      "S-2252"
      ]
     }
    ],
@@ -2387,14 +2387,14 @@
    ],
    "effet": "O-113 : le fait de texte est solide. « Fils de Dieu » est lu, et non restitué, sur 4Q37. Les savants ouverts ici, de bords différents (E. Tov, M. Heiser, la NET Bible), y voient la lecture la plus ancienne ; pour Tov, « fils d’Israël » est la retouche volontaire d’un scribe gêné. Cela ne tranche pas la suite : Tov y lit un partage des peuples entre des dieux, Heiser un Dieu entouré d’êtres célestes créés. Le verset ne parle d’aucune épouse.",
    "sources": [
-    "dss-abegg",
-    "oshb",
-    "iaa-fiches",
-    "dates-dseb",
+    "S-2239",
+    "S-2240",
+    "S-2246",
+    "S-2248",
     "S-275",
     "S-269",
-    "nrsvue",
-    "bdb-sefaria"
+    "S-2261",
+    "S-2257"
    ]
   },
   {
@@ -2424,7 +2424,7 @@
      "lecture": "στήτω ὁ ἥλιος κατὰ Γαβαὼν … καὶ ἔστη ὁ ἥλιος κατὰ μέσον τοῦ οὐρανοῦ· οὐ προεπορεύετο εἰς δυσμὰς",
      "effet": "« Que le soleil s’arrête », « le soleil s’arrêta au milieu du ciel, il n’avançait pas vers le couchant ». Le grec comprend un arrêt, pas une lumière éteinte. Il n’a pas la phrase sur le livre du Juste, et c’est Dieu qui se venge des ennemis.",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     }
    ],
@@ -2722,14 +2722,14 @@
    ],
    "effet": "O-124 : la lecture « cesser de briller », qui sert à proposer une éclipse, n’est pas appuyée par l’hébreu. Le second verbe et « ne se hâta pas de se coucher » parlent d’un arrêt ou d’un retard, et le grec comprend de même. En faveur de la réponse, le texte lui-même dit qu’il cite un recueil de poèmes : l’image poétique reste possible pour les paroles de Josué. Mais la phrase en prose qui suit reprend l’arrêt à son compte.",
    "sources": [
-    "oshb",
+    "S-2240",
     "S-406",
     "S-407",
-    "dss-abegg",
-    "iaa-fiches",
-    "bdb-sefaria",
-    "mam",
-    "nrsvue",
+    "S-2239",
+    "S-2246",
+    "S-2257",
+    "S-2260",
+    "S-2261",
     "S-269"
    ]
   },
@@ -2760,7 +2760,7 @@
      "lecture": "καὶ ἔσται ὁ ἐκπορευόμενος ὃς ἂν ἐξέλθῃ … καὶ ἔσται τῷ Κυρίῳ, ἀνοίσω αὐτὸν ὁλοκαύτωμα",
      "effet": "« celui qui sortira… sera au Seigneur, je l’offrirai en holocauste ». Le grec emploie le masculin, « celui », et ne met aucun « ou » entre les deux moitiés.",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     }
    ],
@@ -2956,13 +2956,13 @@
    ],
    "effet": "O-123 : l’objection écrit « ce qui sortira ». L’hébreu permet aussi « celui qui sortira », ce qui rend le vœu plus grave : Jephté pouvait penser à une personne. La lecture « consacrée au Temple et non brûlée » n’est pas appuyée par les mots du vœu. En faveur de la réponse, l’hébreu confirme que Dieu ne demande rien : seul Jephté parle.",
    "sources": [
-    "oshb",
+    "S-2240",
     "S-406",
     "S-407",
-    "dss-abegg",
-    "bdb-sefaria",
-    "mam",
-    "nrsvue",
+    "S-2239",
+    "S-2257",
+    "S-2260",
+    "S-2261",
     "S-269"
    ]
   },
@@ -2993,7 +2993,7 @@
      "lecture": "καὶ πατάξεις τὸν Ἀμαλὴκ καὶ Ἱερὶμ … καὶ ἀπὸ νηπίου ἕως θηλάζοντος",
      "effet": "Le grec a pris le mot ḥérem (« voué à la destruction ») pour un nom, « Iérim », puis il répète l’ordre. L’ordre de tuer enfants et nourrissons est le même.",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     }
    ],
@@ -3165,13 +3165,13 @@
    ],
    "effet": "O-120 : l’objection cite bien le texte. Aucune autre traduction ne retire les nourrissons de l’ordre. La réponse « les récits de guerre exagéraient » peut s’appuyer sur la formule de totalité, mais elle parle de ce qui s’est passé, pas de ce que le verset ordonne. Argument proposé M-10 (Dieu peut reprendre la vie) : le verset est un ordre donné à des soldats, pas une mort permise.",
    "sources": [
-    "oshb",
+    "S-2240",
     "S-406",
     "S-407",
-    "dss-abegg",
-    "bdb-sefaria",
-    "mam",
-    "nrsvue",
+    "S-2239",
+    "S-2257",
+    "S-2260",
+    "S-2261",
     "S-269"
    ]
   },
@@ -3202,7 +3202,7 @@
      "lecture": "ἰδοὺ ἡ παρθένος ἐν γαστρὶ λήψεται, καὶ τέξεται υἱὸν",
      "effet": "« la vierge concevra » : le grec choisit parthenos et met les verbes au futur. C’est cette version que cite Matthieu 1,23. Ailleurs, la Genèse grecque rend aussi almah par parthenos (24,43), et l’Exode grec par neanis, « jeune fille » (2,8).",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     },
     {
@@ -3210,8 +3210,8 @@
      "lecture": "ה]נה, trois lettres",
      "effet": "Aucun : le mot « jeune femme » est perdu dans ce rouleau.",
      "sources": [
-      "dss-abegg",
-      "iaa-fiches"
+      "S-2239",
+      "S-2246"
      ]
     },
     {
@@ -3219,7 +3219,7 @@
      "lecture": "וְקָרָאת שְׁמוֹ",
      "effet": "La mère, ou une femme à qui l’on parle, donne le nom. Dans le rouleau, le sujet n’est pas précisé.",
      "sources": [
-      "oshb"
+      "S-2240"
      ]
     }
    ],
@@ -3345,15 +3345,15 @@
    ],
    "effet": "O-117 et O-130 : l’objection est confirmée par un manuscrit écrit avant Jésus : l’hébreu dit « la jeune femme », pas « la vierge », et la phrase décrit une grossesse présente ou proche. La réponse est confirmée aussi : « vierge » vient bien de la traduction grecque et non de Matthieu, et aucun copiste n’a changé l’hébreu. L’expression « erreur de traduction » est trop forte : parthenos est un choix possible pour une jeune femme non mariée. Ce qui tombe, c’est l’idée que l’hébreu annonce clairement une vierge mère.",
    "sources": [
-    "dss-abegg",
-    "oshb",
+    "S-2239",
+    "S-2240",
     "S-439",
     "S-050",
-    "isaie-moeller",
-    "isaie7-image",
-    "bdb-biblehub",
+    "S-2263",
+    "S-2265",
+    "S-2258",
     "S-269",
-    "nrsvue"
+    "S-2261"
    ]
   },
   {
@@ -3383,7 +3383,7 @@
      "lecture": "עֹשֶׂה שָׁלוֹם וּבוֹרֵא רָע",
      "effet": "« faisant la paix et créant le malheur » : face à « paix », le second mot tire vers le malheur, la catastrophe, plus que vers le mal moral.",
      "sources": [
-      "oshb"
+      "S-2240"
      ]
     },
     {
@@ -3391,7 +3391,7 @@
      "lecture": "ὁ ποιῶν εἰρήνην, καὶ κτίζων κακά",
      "effet": "« faisant la paix et créant des maux » : le traducteur grec lisait « paix ». La lecture « bien » du rouleau n’est donc pas forcément la première.",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     },
     {
@@ -3399,8 +3399,8 @@
      "lecture": "mot perdu dans les deux rouleaux",
      "effet": "Ils ne départagent pas « bien » et « paix » : les éditeurs restituent « paix », mais aucune lettre n’est lue.",
      "sources": [
-      "dss-abegg",
-      "iaa-fiches"
+      "S-2239",
+      "S-2246"
      ]
     }
    ],
@@ -3586,13 +3586,13 @@
    ],
    "effet": "O-020 : le texte dit que Dieu « crée » (bara) le ra. Une lecture directe s’accorde mal avec l’idée que le mal n’est qu’un manque que Dieu n’a pas créé. Mais si ra veut dire malheur, le verset parle des catastrophes, pas du péché. O-011 : ce verset attribue le malheur à Dieu sans détour ; il ne le disculpe pas et ne donne pas d’excuse. O-025 : il ne dit pas que Dieu est mauvais, il refuse qu’un autre pouvoir soit la source du malheur.",
    "sources": [
-    "dss-abegg",
-    "oshb",
+    "S-2239",
+    "S-2240",
     "S-439",
     "S-050",
-    "isaie-moeller",
-    "bdb-sefaria",
-    "nrsvue",
+    "S-2263",
+    "S-2257",
+    "S-2261",
     "S-269"
    ]
   },
@@ -3623,8 +3623,8 @@
      "lecture": "מעמל נפשו יראה אור יש[בע",
      "effet": "« Lumière » lu là aussi, sans lettre douteuse dans le mot. Il a « mon serviteur » (עבדי).",
      "sources": [
-      "dss-abegg",
-      "iaa-fiches"
+      "S-2239",
+      "S-2246"
      ]
     },
     {
@@ -3632,8 +3632,8 @@
      "lecture": "יראה או[ר] ושבע … החלי",
      "effet": "« Lumière » : les deux premières lettres sont lues, la dernière est restituée. Il a « il l’a rendu malade », comme le codex.",
      "sources": [
-      "dss-abegg",
-      "iaa-fiches"
+      "S-2239",
+      "S-2246"
      ]
     },
     {
@@ -3641,7 +3641,7 @@
      "lecture": "δεῖξαι αὐτῷ φῶς … Κύριος βούλεται καθαρίσαι αὐτὸν τῆς πληγῆς",
      "effet": "« lui montrer la lumière » : le traducteur grec avait le mot. Mais il lit « le Seigneur veut le purifier de sa plaie », et non « l’écraser ».",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     },
     {
@@ -3649,7 +3649,7 @@
      "lecture": "מֵעֲמַל נַפְשׁוֹ יִרְאֶה יִשְׂבָּע",
      "effet": "« il verra, il sera rassasié » : le mot « lumière » manque. Quatre témoins plus anciens l’ont : il est sans doute tombé en copiant.",
      "sources": [
-      "oshb"
+      "S-2240"
      ]
     }
    ],
@@ -3870,15 +3870,15 @@
    ],
    "effet": "P-037 : le rouleau, écrit avant Jésus, ajoute « il verra la lumière », lecture confirmée par deux autres rouleaux et par le grec. Cela peut appuyer l’idée d’une vie après la souffrance, mais l’expression veut aussi dire simplement « vivre ». Le mot « percé » ne peut pas servir de preuve : il est isolé et peut vouloir dire « profané ». Dans l’autre sens, la réponse garde sa force : le serviteur doit voir une descendance et vivre longtemps, et le texte ne le nomme pas. O-150 : l’idée qu’un homme porte les fautes d’autres est bien dans l’hébreu, et le texte dit que YHWH l’a voulu.",
    "sources": [
-    "dss-abegg",
-    "oshb",
+    "S-2239",
+    "S-2240",
     "S-439",
     "S-050",
-    "isaie-moeller",
-    "isaie53-image",
-    "bdb-sefaria",
-    "nrsvue",
-    "net-notes"
+    "S-2263",
+    "S-2264",
+    "S-2257",
+    "S-2261",
+    "S-2262"
    ]
   },
   {
@@ -3908,7 +3908,7 @@
      "lecture": "שָׁבֻעִים שִׁבְעָ֑ה : grand signe de pause (etnahta) sous « sept »",
      "effet": "Coupe la phrase après les sept semaines : un oint vient au bout de 49 unités, puis la ville est rebâtie pendant 62. Ce signe est du Moyen Âge ; les consonnes seules n’obligent à rien.",
      "sources": [
-      "oshb"
+      "S-2240"
      ]
     },
     {
@@ -3916,7 +3916,7 @@
      "lecture": "ἕως Χριστοῦ ἡγουμένου ἑβδομάδες ἑπτὰ, καὶ ἑβδομάδες ἑξηκονταδύο· καὶ ἐπιστρέψει",
      "effet": "Additionne : 7 et 62 semaines jusqu’à l’oint. C’est la lecture qu’exige le calcul des 69 semaines.",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     },
     {
@@ -3924,7 +3924,7 @@
      "lecture": "« après sept et soixante-dix et soixante-deux semaines, une onction sera ôtée »",
      "effet": "Texte différent : pas d’oint au verset 25, et un autre compte au verset 26. Le plus ancien grec ne connaît pas la phrase dont l’argument a besoin.",
      "sources": [
-      "nets-daniel"
+      "S-2245"
      ]
     },
     {
@@ -3932,7 +3932,7 @@
      "lecture": "ἐξολοθρενθήσεται χρίσμα (sic dans l’édition numérique, pour ἐξολοθρευθήσεται)",
      "effet": "« une onction sera supprimée », et non « un oint ».",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     }
    ],
@@ -4490,15 +4490,15 @@
    ],
    "effet": "P-038 : le calcul des 483 ans demande d’additionner 7 et 62 septaines avant l’oint. L’hébreu ne l’impose pas, l’accent du codex dit le contraire, et le grec ancien n’a pas cette phrase. Il demande aussi « le Messie », alors que le texte dit « un oint ». L’argument repose donc sur une lecture possible, pas sur le sens certain. Dans l’autre sens, cette lecture n’est pas une invention moderne : Théodotion l’a déjà. O-114 : le texte parle d’un oint supprimé, de sacrifices arrêtés pendant une demi-période et d’abominations, ce qui convient à la crise de 167 av. J.-C. sans la nommer. Argument proposé M-05 (une attente du Messie) : 11Q13 montre qu’on reliait Daniel à un « oint » avant notre ère ou vers son début, mais il ne garde pas la citation.",
    "sources": [
-    "oshb",
+    "S-2240",
     "S-406",
     "S-407",
-    "dss-abegg",
-    "iaa-fiches",
-    "bdb-sefaria",
-    "mam",
-    "nrsvue",
-    "net-notes"
+    "S-2239",
+    "S-2246",
+    "S-2257",
+    "S-2260",
+    "S-2261",
+    "S-2262"
    ]
   },
   {
@@ -4528,9 +4528,9 @@
      "lecture": "הקיפוני כר[ו] ידי ורגלי",
      "effet": "Plus ancien, mais la dernière lettre, celle qui décide entre « lion » et verbe, est perdue. Les deux lettres lues sont douteuses, et le mot y semble écrit sans alef. Il ne peut donc pas servir de preuve.",
      "sources": [
-      "dss-abegg",
-      "iaa-fiches",
-      "dates-dseb"
+      "S-2239",
+      "S-2246",
+      "S-2248"
      ]
     },
     {
@@ -4538,8 +4538,8 @@
      "lecture": "ὤρυξαν χεῖράς μου, καὶ πόδας",
      "effet": "« ils ont creusé mes mains et mes pieds » : le grec lisait un verbe. Ce verbe grec se dit d’abord du sol que l’on creuse.",
      "sources": [
-      "lxx-brenton",
-      "net-notes"
+      "S-2242",
+      "S-2262"
      ]
     },
     {
@@ -4547,7 +4547,7 @@
      "lecture": "Aquila : ἐπέδησαν, ou ἤσχυναν ; Symmaque : ὡς ζητοῦντες δῆσαι",
      "effet": "« ils ont lié », « ils ont déshonoré », « comme cherchant à lier ». Le sens était déjà discuté dans l’Antiquité, et aucun des deux ne dit « percer ».",
      "sources": [
-      "field-2"
+      "S-2244"
      ]
     }
    ],
@@ -4629,12 +4629,12 @@
    ],
    "effet": "P-039 : Stoner compte « ils ont percé mes mains et mes pieds » parmi ses huit prophéties. Le rouleau montre qu’un texte juif ancien avait un verbe et non « comme un lion » : les chrétiens n’ont donc pas inventé cette lecture. Mais « percer » n’est qu’un sens possible parmi plusieurs, et une prophétie dont le mot central est inconnu ne peut pas recevoir une probabilité. Dans l’autre sens, dire que les chrétiens ont falsifié le verset est faux aussi : le grec, fait par des Juifs avant Jésus, dit déjà « ils ont creusé ».",
    "sources": [
-    "dss-abegg",
-    "oshb",
-    "dates-textcanon",
-    "bdb-sefaria",
-    "net-notes",
-    "nrsvue",
+    "S-2239",
+    "S-2240",
+    "S-2249",
+    "S-2257",
+    "S-2262",
+    "S-2261",
     "S-372"
    ]
   },
@@ -4665,9 +4665,9 @@
      "lecture": "מע]לת גרה הוא ופ[רסה",
      "effet": "Même texte que le codex de Leningrad, neuf siècles plus tôt : l’expression sur la rumination n’est pas un ajout tardif.",
      "sources": [
-      "dss-abegg",
-      "iaa-fiches",
-      "massada-byu"
+      "S-2239",
+      "S-2246",
+      "S-2250"
      ]
     },
     {
@@ -4675,7 +4675,7 @@
      "lecture": "τὸν δασύποδα, ὅτι ἀνάγει μηρυκισμὸν … τὸν χοιρογρύλλιον, ὅτι οὐκ ἀνάγει μηρυκισμὸν",
      "effet": "Le grec dit que le lièvre rumine, comme l’hébreu. Pour l’autre animal, cette édition écrit « ne rumine pas ». L’ordre des deux animaux paraît inversé.",
      "sources": [
-      "lxx-brenton"
+      "S-2242"
      ]
     },
     {
@@ -4683,7 +4683,7 @@
      "lecture": "ואת הארנבת כי מעלת גרה היא ופרסה לא הפריסה",
      "effet": "Aucun : même sens.",
      "sources": [
-      "samaritain"
+      "S-2241"
      ]
     }
    ],
@@ -4867,233 +4867,16 @@
    ],
    "effet": "O-125 : l’objection est confirmée. L’hébreu met le lièvre dans la même case que le chameau, avec la même expression, et ce texte existait déjà avant 73. L’explication par les crottes avalées une seconde fois n’est pas une traduction : le verbe dit « faire monter ». En faveur de la réponse, le mot gera n’est connu que par ces listes, et la loi classe des animaux d’après ce qu’on voit ; elle ne décrit pas un estomac.",
    "sources": [
-    "oshb",
+    "S-2240",
     "S-406",
     "S-407",
-    "bdb-sefaria",
-    "bdb-biblehub",
-    "mam",
-    "nrsvue",
+    "S-2257",
+    "S-2258",
+    "S-2260",
+    "S-2261",
     "S-269"
    ]
   }
  ],
- "sources": [
-  {
-   "cle": "dss-abegg",
-   "reference": "M. G. Abegg, J. E. Bowley, E. M. Cook, transcriptions des manuscrits de la mer Morte, jeu de données ETCBC/dss (CACCHT), version 2.0.10",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://github.com/ETCBC/dss/tree/10eef762bdad862305947e17e8c34b29c0a86604",
-   "controle": "2026-12-28, CLAUDE, copie locale C-09 lue par script : mots, versets, marques de restitution et de doute des passages L-001 à L-018 ; absences vérifiées pour Josué 10,12-13, Juges 11, 1 Samuel 15,3 et Daniel 9,24-27. Licence CC BY-NC 4.0 : courts passages seulement"
-  },
-  {
-   "cle": "oshb",
-   "reference": "Open Scriptures Hebrew Bible, texte du Westminster Leningrad Codex avec lemmes et analyse",
-   "domaine": "texte biblique",
-   "statut": "verifie",
-   "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901",
-   "controle": "2026-12-28, CLAUDE, copie locale C-01 lue par script : texte, lemmes et analyse des 18 passages ; emplois comptés pour raqia, raqa, almah, betula, ratsah, ehyeh, bereshit, gera, damam, bara. Original work of the Open Scriptures Hebrew Bible, analyse CC BY 4.0"
-  },
-  {
-   "cle": "samaritain",
-   "reference": "C. Canu Højgaard, M. Naaijer, S. Schorch, Text-Fabric Dataset of the Samaritan Pentateuch, version 7.5.1, d’après le manuscrit Dublin Chester Beatty 751",
-   "domaine": "texte biblique",
-   "statut": "verifie",
-   "url": "https://github.com/DT-UCPH/sp/tree/eec6ab2249bea5a7e96a2e51c42de64fd0579f2a",
-   "controle": "2026-12-28, CLAUDE, fichiers de la version 7.5.1 téléchargés et lus par script : versets de la Genèse, de l’Exode, du Lévitique et du Deutéronome étudiés ici. Licence CC BY-NC 4.0 : courts passages seulement"
-  },
-  {
-   "cle": "lxx-brenton",
-   "reference": "Septante grecque, édition de L. C. L. Brenton (1851), eBible.org",
-   "domaine": "texte biblique",
-   "statut": "verifie",
-   "url": "https://ebible.org/Scriptures/grcbrent_usfm.zip",
-   "controle": "2026-12-28, CLAUDE, archive locale C-04 ouverte : versets étudiés lus en grec, plus Genèse 24,43 et Exode 2,8 et 3,12 ; Daniel y suit la version de Théodotion. Domaine public"
-  },
-  {
-   "cle": "field-1",
-   "reference": "F. Field, Origenis Hexaplorum quae supersunt, tome 1, Oxford, 1875 (Internet Archive)",
-   "domaine": "histoire du texte",
-   "statut": "verifie",
-   "url": "https://archive.org/details/origenishexaplor01origuoft",
-   "controle": "2026-12-28, CLAUDE, texte numérisé ouvert, note sur Exode 3,14 lue : Aquila et Théodotion ; numérisation automatique avec des fautes de lettres"
-  },
-  {
-   "cle": "field-2",
-   "reference": "F. Field, Origenis Hexaplorum quae supersunt, tome 2, Oxford, 1875 (Internet Archive)",
-   "domaine": "histoire du texte",
-   "statut": "verifie",
-   "url": "https://archive.org/details/origenishexaplor02origuoft",
-   "controle": "2026-12-28, CLAUDE, texte numérisé ouvert, note sur Psaume 21(22),17 lue : Aquila et Symmaque ; numérisation automatique avec des fautes de lettres, accents grecs rétablis ici"
-  },
-  {
-   "cle": "nets-daniel",
-   "reference": "R. T. McLay, Daniel, dans A New English Translation of the Septuagint (NETS), Oxford University Press",
-   "domaine": "texte biblique",
-   "statut": "verifie",
-   "url": "https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/40-daniel-nets.pdf",
-   "controle": "2026-12-28, CLAUDE, PDF ouvert, Daniel 9,24-27 lu dans les deux colonnes, grec ancien et Théodotion"
-  },
-  {
-   "cle": "iaa-fiches",
-   "reference": "Autorité des antiquités d’Israël, Leon Levy Dead Sea Scrolls Digital Library, fiches de manuscrits",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q37-1",
-   "controle": "2026-12-28, CLAUDE, fiches ouvertes, période et écriture lues : 4Q1, 4Q2, 4Q7, 4Q11, 4Q13, 4Q24, 4Q37, 4Q41, 4Q44, 4Q47, 4Q51, 4Q52, 4Q57, 4Q58, 4Q65, 4Q88, 4Q116, 11Q13, 1Q8, Mas 1b. Aucune image prise"
-  },
-  {
-   "cle": "iaa-vedettes",
-   "reference": "Autorité des antiquités d’Israël, Leon Levy Dead Sea Scrolls Digital Library, « Featured Scrolls »",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://www.deadseascrolls.org.il/featured-scrolls",
-   "controle": "2026-12-28, CLAUDE, page lue : 4Q Deutéronome n, 30 à 1 av. J.-C., période hérodienne, dix commandements"
-  },
-  {
-   "cle": "dates-dseb",
-   "reference": "Dead Sea Scrolls Bible Translations (dssenglishbible.com), pages par rouleau",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://dssenglishbible.com/scroll4Q2.htm",
-   "controle": "2026-12-28, CLAUDE, pages 4Q1, 4Q2, 4Q7, 4Q13, 4Q24, 4Q37 et 4Q88 ouvertes, ligne « Date » lue. Site d’un traducteur, sans méthode de datation indiquée ; dates cohérentes avec les périodes des fiches officielles"
-  },
-  {
-   "cle": "dates-textcanon",
-   "reference": "Text and Canon Institute, « Four Ways Scholars Date Early Hebrew Bible Manuscripts »",
-   "domaine": "datation",
-   "statut": "verifie",
-   "url": "https://textandcanon.org/four-ways-scholars-date-early-hebrew-bible-manuscripts/",
-   "controle": "2026-12-28, CLAUDE, passage sur 5/6HevPs lu : écriture proche d’un contrat de 134, dépôt pendant la révolte de Bar Kokhba, date de 50 à 135 environ"
-  },
-  {
-   "cle": "massada-byu",
-   "reference": "Article « The Masada Fragments, the Qumran Scrolls, and the New Testament », BYU Studies",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://byustudies.byu.edu/article/the-masada-fragments-the-qumran-scrolls-and-the-new-testament",
-   "controle": "2026-12-28, CLAUDE, page lue par passages : textes de Massada forcément écrits avant la chute de la forteresse, copies du Lévitique parmi eux"
-  },
-  {
-   "cle": "tov-dt32",
-   "reference": "E. Tov, « The Sons of Israel or God? – Deuteronomy 32:8 », TheTorah.com, 2023",
-   "domaine": "critique textuelle",
-   "statut": "verifie",
-   "url": "https://www.thetorah.com/article/the-sons-of-israel-or-god-deuteronomy-32-8",
-   "controle": "2026-12-28, CLAUDE, article et notes lus : tableau des quatre lectures, papyrus 848 avec « fils de Dieu », « fils d’Israël » jugé retouche volontaire d’un scribe"
-  },
-  {
-   "cle": "fouad-wiki",
-   "reference": "« Papyrus Fouad 266 », Wikipedia en anglais",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://en.wikipedia.org/wiki/Papyrus_Fouad_266",
-   "controle": "2026-12-28, CLAUDE, article lu : Ier siècle av. J.-C. d’après l’écriture, numéros 847, 848 et 942 de Rahlfs"
-  },
-  {
-   "cle": "cook-1903",
-   "reference": "S. A. Cook, « A Pre-Massoretic Biblical Papyrus », Proceedings of the Society of Biblical Archaeology 25, 1903, p. 34-56 (Wikimedia Commons)",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://commons.wikimedia.org/wiki/File:Cook,_Stanley_A._%22A_Pre-Massoretic_Biblical_Papyrus%22.pdf",
-   "controle": "2026-12-28, CLAUDE, pages 34 à 37 et planche II lues en image : texte hébreu avec les lettres perdues entre parenthèses, et traduction. Domaine public"
-  },
-  {
-   "cle": "burkitt-1903",
-   "reference": "F. C. Burkitt, « The Hebrew Papyrus of the Ten Commandments », Jewish Quarterly Review 15, 1903, p. 392-408",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://web.archive.org/web/20110717170446/http://faculty.gordon.edu/hu/bi/Ted_Hildebrandt/OTeSources/02-Exodus/Text/Articles/Burkitt-10Commands-JQR.pdf",
-   "controle": "2026-12-28, CLAUDE, PDF ouvert, traduction, note sur la ligne 20 et conclusion lues : « désirer » plutôt que « convoiter », mélange de l’Exode et du Deutéronome, Ier siècle de notre ère au plus tard"
-  },
-  {
-   "cle": "nash-hewiki",
-   "reference": "« Papyrus Nash », Wikipedia en hébreu, transcription et photographie",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%A4%D7%99%D7%A8%D7%95%D7%A1_%D7%A0%D7%90%D7%A9",
-   "controle": "2026-12-28, CLAUDE, transcription des 24 lignes lue, comparée à la planche II de Cook et à la photographie 2nd_century_Hebrew_decalogue.jpg de Wikimedia Commons"
-  },
-  {
-   "cle": "nash-jvl",
-   "reference": "« Nash Papyrus », Encyclopaedia Judaica, repris par Jewish Virtual Library",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://www.jewishvirtuallibrary.org/nash-papyrus",
-   "controle": "2026-12-28, CLAUDE, notice lue : IIe siècle av. J.-C., vers 150 ; feuille isolée, pas un rouleau ; origine inconnue"
-  },
-  {
-   "cle": "bdb-sefaria",
-   "reference": "F. Brown, S. R. Driver, C. A. Briggs, A Hebrew and English Lexicon of the Old Testament, 1906 (BDB), par l’API de Sefaria",
-   "domaine": "dictionnaire",
-   "statut": "verifie",
-   "url": "https://www.sefaria.org/api/words/%D7%A8%D7%A6%D7%97",
-   "controle": "2026-12-28, CLAUDE, notices lues par l’API /api/words : reshit, raqia, bara, ratsah, nefesh, naqam, damam, ola, asham, ra, mashiah, nagid, herem, olel, ahuzza, olam, paqad, gera, kara, kur, halal. Domaine public. Formes de base : dictionnaire Strong du dépôt openscriptures/HebrewLexicon"
-  },
-  {
-   "cle": "bdb-biblehub",
-   "reference": "BDB et Strong, n° 5959 (almah) et 768 (arnevet), Bible Hub",
-   "domaine": "dictionnaire",
-   "statut": "verifie",
-   "url": "https://biblehub.com/hebrew/5959.htm",
-   "controle": "2026-12-28, CLAUDE, deux notices lues : almah, « young woman (ripe sexually; maid or newly married) » ; arnevet, « hare »"
-  },
-  {
-   "cle": "gesenius-130",
-   "reference": "W. Gesenius, E. Kautzsch, A. E. Cowley, Gesenius’ Hebrew Grammar, 1910, § 130 (Wikisource)",
-   "domaine": "grammaire",
-   "statut": "verifie",
-   "url": "https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/130",
-   "controle": "2026-12-28, CLAUDE, § 130 d lu : un nom à l’état construit peut dépendre d’une phrase entière, souvent pour une indication de temps. Domaine public"
-  },
-  {
-   "cle": "mam",
-   "reference": "Miqra according to the Masorah (MAM), Sefaria et Wikisource en hébreu",
-   "domaine": "texte biblique",
-   "statut": "verifie",
-   "url": "https://he.wikisource.org/wiki/%D7%9E%D7%A7%D7%A8%D7%90_%D7%A2%D7%9C_%D7%A4%D7%99_%D7%94%D7%9E%D7%A1%D7%95%D7%A8%D7%94",
-   "controle": "2026-12-28, CLAUDE, versets pris par l’API de Sefaria et comparés par script au codex de Leningrad : consonnes identiques, sauf deux graphies en Juges 11,31. Licence CC BY-SA"
-  },
-  {
-   "cle": "nrsvue",
-   "reference": "New Revised Standard Version Updated Edition (NRSVue), 2021, Bible Gateway",
-   "domaine": "texte biblique",
-   "statut": "verifie",
-   "url": "https://www.biblegateway.com/passage/?search=Genesis+1%3A1-3&version=NRSVUE",
-   "controle": "2026-12-28, CLAUDE, les 18 passages et leurs notes lus après la traduction. Traduction protégée : 15 mots au plus par citation"
-  },
-  {
-   "cle": "net-notes",
-   "reference": "NET Bible, notes sur Genèse 1, Exode 20, Isaïe 53, Daniel 9 et Psaume 22 (Bible Gateway)",
-   "domaine": "texte biblique",
-   "statut": "verifie",
-   "url": "https://www.biblegateway.com/passage/?search=Daniel+9%3A24-27&version=NET",
-   "controle": "2026-12-28, CLAUDE, notes lues : reshit absolu ou construit, raqia, ratsah, accent et coupure de Daniel 9,25, « mais pas pour lui-même » écarté, lectures de Psaume 22,17 (numéroté 22,16)"
-  },
-  {
-   "cle": "isaie-moeller",
-   "reference": "F. P. Miller, The Great Isaiah Scroll, notes sur les colonnes 6, 38 et 44",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://ao.net/~fmoeller/qum-44.htm",
-   "controle": "2026-12-28, CLAUDE, trois pages lues : YHWH en 7,14, « bien » au lieu de « paix » en 45,7, mot « lumière » en plus en 53,11. Site personnel, seconde lecture indépendante du rouleau"
-  },
-  {
-   "cle": "isaie53-image",
-   "reference": "Photographie du grand rouleau d’Isaïe, chapitre 53, Wikimedia Commons",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg",
-   "controle": "2026-12-28, CLAUDE, image ouverte et agrandie : « il verra la lumière et sera rassasié » lu à la ligne 19, deux lamed à la fin de la ligne 17. Domaine public"
-  },
-  {
-   "cle": "isaie7-image",
-   "reference": "Photographie du grand rouleau d’Isaïe, Isaïe 7,14, Wikimedia Commons",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch7_Ver14.png",
-   "controle": "2026-12-28, CLAUDE, image ouverte et agrandie : début de la ligne 29, « la jeune femme enceinte et enfantant un fils ». CC BY-SA 4.0"
-  }
- ]
+ "sources": []
 }

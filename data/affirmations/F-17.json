@@ -34,9 +34,9 @@
    "tire_de": "Observation propre sur une cohorte existante, 5 681 à 7 458 jeunes",
    "niveau": "independant",
    "camp": "favorable",
-   "dit": "Les adolescents qui vont chaque semaine au culte font ensuite plus de bénévolat que ceux qui n'y vont jamais : écart de 0,28, marge de 0,21 à 0,35, un effet petit. L'étude suit les gens dans le temps et tient compte de leur milieu. Mais le bénévolat est déclaré, et ce ne sont que des enfants d'infirmières américaines.",
+   "dit": "Les adolescents qui vont chaque semaine au culte font ensuite plus de bénévolat que ceux qui n'y vont jamais : écart de 0,28 écart-type, marge de 0,21 à 0,35, soit un petit effet. L'étude suit les gens dans le temps et tient compte de leur milieu. Mais le bénévolat est déclaré, et ce ne sont que des enfants d'infirmières américaines.",
    "sources": [
-    "chen-2018"
+    "S-2544"
    ]
   },
   {
@@ -48,7 +48,7 @@
    "camp": "favorable",
    "dit": "Les personnes religieuses donnent et accueillent plus souvent que les autres. Mais elles donnent plus facilement à un quêteur d'allure religieuse, alors que tous partagent la même religion.",
    "sources": [
-    "jerusalem-2025"
+    "S-2545"
    ]
   },
   {
@@ -60,7 +60,7 @@
    "camp": "favorable",
    "dit": "Pendant l'appel à la prière, 17 commerçants sur 17 choisissent le don le plus élevé ; le reste du temps, 27 sur 46. L'effet dure peu et le groupe est petit : c'est un rappel religieux qui agit, pas la foi en général.",
    "sources": [
-    "marrakech-2015"
+    "S-2546"
    ]
   },
   {
@@ -72,7 +72,7 @@
    "camp": "favorable",
    "dit": "Plus on croit à un dieu qui surveille et punit, moins on favorise ses proches et plus on partage avec des croyants lointains de la même religion. Pour les gens d'une autre religion, le résultat change d'un lieu à l'autre.",
    "sources": [
-    "lang-2019"
+    "S-2547"
    ]
   },
   {
@@ -84,7 +84,7 @@
    "camp": "favorable",
    "dit": "Des mots religieux glissés dans un exercice rendraient plus généreux. La religiosité des gens, elle, ne changeait rien. Résultat repris partout, mais non retrouvé : voir la ligne suivante.",
    "sources": [
-    "amorce-2007"
+    "S-2548"
    ]
   },
   {
@@ -96,8 +96,8 @@
    "camp": "critique",
    "dit": "650 personnes : 4,28 dollars donnés avec les mots religieux, 4,49 sans. En 2018, effet proche de zéro. Mais dans cette seconde étude, les personnes religieuses donnaient plus que les autres, avec ou sans rappel (écart de 0,30, marge de 0,15 à 0,46).",
    "sources": [
-    "gomes-2015",
-    "billingsley-2018"
+    "S-2549",
+    "S-2550"
    ]
   },
   {
@@ -109,7 +109,7 @@
    "camp": "critique",
    "dit": "Aucune différence sûre entre religieux et non-religieux, ni dans le montant ni dans la manière de donner.",
    "sources": [
-    "eckel-2004"
+    "S-2551"
    ]
   },
   {
@@ -121,7 +121,7 @@
    "camp": "neutre",
    "dit": "Les croyants ne donnent plus que si la religion de chacun est affichée. Les trois groupes, athées compris, donnent plus aux leurs. Le favoritisme de groupe n'est donc pas propre à la religion.",
    "sources": [
-    "hallin-2024"
+    "S-2552"
    ]
   },
   {
@@ -133,9 +133,9 @@
    "camp": "critique",
    "dit": "L'article disait que les enfants de familles religieuses partagent moins, dans six pays. Le pays avait été compté comme un nombre et non comme une catégorie. Une fois l'erreur corrigée, le pays explique plusieurs des résultats. Les auteurs maintiennent un écart sur le partage, mais ont retiré l'article : il ne compte plus.",
    "sources": [
-    "decety-2015",
-    "shariff-2016",
-    "retractation-2019"
+    "S-2553",
+    "S-2554",
+    "S-2555"
    ]
   },
   {
@@ -171,7 +171,7 @@
    "camp": "critique",
    "dit": "Le risque de conflit armé monte quand l'identité religieuse et une autre identité se superposent, quand un groupe religieux a des griefs, et quand des chefs religieux appellent à la violence. Ce sont des situations précises, pas la religion en soi.",
    "sources": [
-    "basedau-2014"
+    "S-2556"
    ]
   },
   {
@@ -183,7 +183,7 @@
    "camp": "critique",
    "dit": "Quand la religion imprègne la vie du groupe, les préjugés sont plus forts envers ceux qui ont d'autres valeurs. Un groupe pauvre et très religieux attaque davantage un groupe puissant, même à ses dépens.",
    "sources": [
-    "neuberg-2014"
+    "S-2557"
    ]
   }
  ],
@@ -196,9 +196,9 @@
    "appui": "Quinze sociétés montrent plus de partage avec des croyants lointains quand le dieu surveille et punit. À Marrakech, l'appel à la prière suffit.",
    "limite": "L'effet par simples mots n'a pas été retrouvé. Il profite surtout aux gens de la même religion. Et une croyance utile n'est pas vraie pour autant.",
    "sources": [
-    "lang-2019",
-    "marrakech-2015",
-    "gomes-2015"
+    "S-2547",
+    "S-2546",
+    "S-2549"
    ]
   },
   {
@@ -206,9 +206,9 @@
    "appui": "Réseau, habitude de donner, demandes régulières, regard des autres. Dans quatre études sur le soutien aux attentats-suicides, la présence aux offices compte, la prière non. Les athées favorisent aussi les leurs.",
    "limite": "On sépare mal croyance et communauté : elles vont presque toujours ensemble. L'étude sur les jeunes trouve des effets proches pour la prière et pour le culte.",
    "sources": [
-    "ginges-2009",
-    "hallin-2024",
-    "chen-2018"
+    "S-2558",
+    "S-2552",
+    "S-2544"
    ]
   },
   {
@@ -217,7 +217,7 @@
    "limite": "Ils en donnent deux autres, dont celle-ci : les petits jeux de laboratoire voient mal la vraie vie. À Jérusalem, avec de vrais dons, les religieux donnent plus.",
    "sources": [
     "S-321",
-    "jerusalem-2025"
+    "S-2545"
    ]
   },
   {
@@ -226,148 +226,10 @@
    "limite": "La religion n'est pas un simple décor. À situation égale, les groupes très religieux attaquent davantage, et un texte violent présenté comme voulu par Dieu augmente l'agressivité dans deux expériences.",
    "sources": [
     "S-323",
-    "wright-2019",
-    "neuberg-2014",
-    "bushman-2007"
+    "S-2560",
+    "S-2557",
+    "S-2559"
    ]
-  }
- ],
- "sources": [
-  {
-   "cle": "chen-2018",
-   "reference": "Y. Chen, T. J. VanderWeele, « Associations of Religious Upbringing With Subsequent Health and Well-Being From Adolescence to Young Adulthood », American Journal of Epidemiology 187, 2018, p. 2355-2364",
-   "domaine": "santé publique",
-   "statut": "verifie",
-   "url": "https://europepmc.org/article/MED/30215663",
-   "controle": "2026-12-29, CLAUDE, texte intégral ouvert par Europe PMC (PMC6211237), méthode et tableau 2 lus : enfants d’infirmières, suivi de 8 à 14 ans, bénévolat 0,28 (0,21 à 0,35) ; financement en partie par la fondation Templeton (T-10, F-17)"
-  },
-  {
-   "cle": "jerusalem-2025",
-   "reference": "I. Goldner, S. Zamir, E. Yitzhakian, T. Rosen, P. Ben-Nun Bloom, « The Intergroup and Contextual Determinants of Real-World Religious Donations: An Experimental Test in Jerusalem », Journal for the Scientific Study of Religion 64(2), 2025, p. 211-226",
-   "domaine": "sciences humaines",
-   "statut": "verifie",
-   "url": "https://doi.org/10.1111/jssr.12961",
-   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface de Crossref : plus de dons et d’accueil chez les religieux, préférence pour les quêteurs religieux ; nombre de foyers non donné (T-10, F-17)"
-  },
-  {
-   "cle": "marrakech-2015",
-   "reference": "E. P. Duhaime, « Is the call to prayer a call to cooperate? », Judgment and Decision Making 10(6), 2015, p. 593-596",
-   "domaine": "sciences humaines",
-   "statut": "verifie",
-   "url": "https://www.cambridge.org/core/product/EC9D8045A357B1E7950A7574BE9867A2/core-reader",
-   "controle": "2026-12-28, CLAUDE, texte ouvert, méthode et résultats lus : 17 sur 17 pendant l’appel, 27 sur 46 sinon (T-10, F-17)"
-  },
-  {
-   "cle": "lang-2019",
-   "reference": "M. Lang et al., « Moralizing gods, impartiality and religious parochialism across 15 societies », Proceedings of the Royal Society B 286, 2019, 20190202",
-   "domaine": "anthropologie",
-   "statut": "verifie",
-   "url": "https://europepmc.org/article/MED/30836871",
-   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : 2 228 personnes, partage avec des croyants lointains, résultats variables envers les autres religions (T-10, F-17)"
-  },
-  {
-   "cle": "amorce-2007",
-   "reference": "A. F. Shariff, A. Norenzayan, « God is watching you », Psychological Science 18, 2007, p. 803-809",
-   "domaine": "psychologie",
-   "statut": "verifie",
-   "url": "https://europepmc.org/article/MED/17760777",
-   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : deux études, mots religieux et partage, pas d’effet de la religiosité (T-10, F-17)"
-  },
-  {
-   "cle": "gomes-2015",
-   "reference": "C. M. Gomes, M. E. McCullough, « The effects of implicit religious primes on dictator game allocations: A preregistered replication experiment », Journal of Experimental Psychology: General 144(6), 2015, e94-e104",
-   "domaine": "psychologie",
-   "statut": "verifie",
-   "url": "https://pages.ucsd.edu/~memccullough/Papers/Religious%20Priming_GomesMcCullough_FinalProof.pdf",
-   "controle": "2026-12-28, CLAUDE, PDF ouvert, résultats lus : 650 personnes, 4,28 et 4,49 dollars (T-10, F-17)"
-  },
-  {
-   "cle": "billingsley-2018",
-   "reference": "J. Billingsley, C. M. Gomes, M. E. McCullough, « Implicit and explicit influences of religious cognition on Dictator Game transfers », Royal Society Open Science, 2018",
-   "domaine": "psychologie",
-   "statut": "verifie",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6124061/",
-   "controle": "2026-12-28, CLAUDE, texte intégral ouvert par Europe PMC, introduction et résultats 4.4 à 4.6 lus : 0,07, marge de -0,07 à 0,22 ; religieux plus généreux, 0,30 (T-10, F-17)"
-  },
-  {
-   "cle": "eckel-2004",
-   "reference": "C. C. Eckel, P. J. Grossman, « Giving to Secular Causes by the Religious and Nonreligious », Nonprofit and Voluntary Sector Quarterly 33(2), 2004, p. 271-289",
-   "domaine": "économie",
-   "statut": "verifie",
-   "url": "https://ideas.repec.org/p/mos/moswps/archive-07.html",
-   "controle": "2026-12-28, CLAUDE, résumé seulement : pas de différence sûre de montant ni de manière (T-10, F-17)"
-  },
-  {
-   "cle": "hallin-2024",
-   "reference": "N. Hallin, H. Moche, G. Andersson, D. Västfjäll, « Who is generous and to whom? », Judgment and Decision Making 19, 2024",
-   "domaine": "sciences humaines",
-   "statut": "verifie",
-   "url": "https://doi.org/10.1017/jdm.2024.14",
-   "controle": "2026-12-28, CLAUDE, page de l’article ouverte, résumé lu : trois études, 1 719 personnes, effet seulement quand la religion est visible (T-10, F-17)"
-  },
-  {
-   "cle": "decety-2015",
-   "reference": "J. Decety et al., « The Negative Association between Religiousness and Children's Altruism across the World », Current Biology 25, 2015, p. 2951-2955, article rétracté",
-   "domaine": "psychologie",
-   "statut": "verifie",
-   "url": "https://europepmc.org/article/MED/26549259",
-   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : 1 170 enfants, six pays ; article retiré en 2019 (T-10, F-17)"
-  },
-  {
-   "cle": "shariff-2016",
-   "reference": "A. F. Shariff et al., « What is the association between religious affiliation and children's altruism? », Current Biology 26, 2016, R699-R700",
-   "domaine": "psychologie",
-   "statut": "verifie",
-   "url": "https://europepmc.org/article/MED/27505237",
-   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : les mêmes données permettent une autre lecture ; détail du calcul non ouvert (T-10, F-17)"
-  },
-  {
-   "cle": "retractation-2019",
-   "reference": "« Authors retract paper claiming religious upbringing is linked to less generosity », Retraction Watch, 4 octobre 2019",
-   "domaine": "intégrité scientifique",
-   "statut": "verifie",
-   "url": "https://retractionwatch.com/2019/10/04/authors-retract-paper-claiming-religious-upbringing-is-linked-to-less-generosity/",
-   "controle": "2026-12-28, CLAUDE, page ouverte, texte de la notice de rétractation lu en citation : erreur sur le pays, écart sur le partage maintenu par les auteurs (T-10, F-17)"
-  },
-  {
-   "cle": "basedau-2014",
-   "reference": "M. Basedau, B. Pfeiffer, J. Vüllers, « Bad Religion? Religion, Collective Action, and the Onset of Armed Conflict in Developing Countries », Journal of Conflict Resolution 60(2), en ligne en 2014, p. 226-255",
-   "domaine": "science politique",
-   "statut": "verifie",
-   "url": "https://www.prio.org/publications/7477",
-   "controle": "2026-12-28, CLAUDE, page ouverte, résumé lu : 130 pays, 1990-2010, trois facteurs religieux (T-10, F-17)"
-  },
-  {
-   "cle": "neuberg-2014",
-   "reference": "S. L. Neuberg et al., « Religion and intergroup conflict: findings from the Global Group Relations Project », Psychological Science 25, 2014, p. 198-206",
-   "domaine": "psychologie",
-   "statut": "verifie",
-   "url": "https://europepmc.org/article/MED/24264940",
-   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : 194 groupes, 97 lieux, préjugés et attaques malgré le coût (T-10, F-17)"
-  },
-  {
-   "cle": "ginges-2009",
-   "reference": "J. Ginges, I. Hansen, A. Norenzayan, « Religion and support for suicide attacks », Psychological Science 20, 2009, p. 224-230",
-   "domaine": "psychologie",
-   "statut": "verifie",
-   "url": "https://europepmc.org/article/MED/19170938",
-   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : quatre études, présence aux offices liée au soutien, prière non liée (T-10, F-17)"
-  },
-  {
-   "cle": "bushman-2007",
-   "reference": "B. J. Bushman et al., « When God sanctions killing: effect of scriptural violence on aggression », Psychological Science 18, 2007, p. 204-207",
-   "domaine": "psychologie",
-   "statut": "verifie",
-   "url": "https://europepmc.org/article/MED/17444911",
-   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : deux expériences aux États-Unis et aux Pays-Bas, effet plus fort chez les croyants (T-10, F-17)"
-  },
-  {
-   "cle": "wright-2019",
-   "reference": "J. D. Wright, « Empirical Perspectives on Religion and Violence », prépublication PsyArXiv, 2019",
-   "domaine": "psychologie",
-   "statut": "verifie",
-   "url": "https://doi.org/10.31234/osf.io/gzspe",
-   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC ; texte non relu par des pairs (T-10, F-17)"
   }
  ]
 }

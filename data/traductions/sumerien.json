@@ -29,8 +29,8 @@
      "lecture": "Une deuxième copie du récit existe. Ses lignes conservées parlent des débuts et de la royauté donnée aux villes ; l’arrivée du déluge n’y est pas.",
      "effet": "Le récit n’est donc plus connu par une seule tablette, contrairement à ce qui est souvent dit. Mais le passage du déluge, lui, repose toujours sur la seule tablette de Nippur.",
      "sources": [
-      "epsd2-p346146",
-      "peterson-2018"
+      "S-2350",
+      "S-2351"
      ]
     },
     {
@@ -38,7 +38,7 @@
      "lecture": "Non publiée en détail. La fiche de la collection dit qu’elle partage des lignes du début du récit et donne des leçons nouvelles.",
      "effet": "Ne peut pas servir de contrôle ici : texte non accessible, et provenance non établie.",
      "sources": [
-      "schoyen-3026"
+      "S-2352"
      ]
     }
    ],
@@ -211,9 +211,9 @@
    ],
    "effet": "O-107 : le texte confirme qu’un déluge avec un grand bateau et un homme sauvé était raconté en sumérien, sur une tablette bien plus ancienne que tout manuscrit de la Genèse. Trois limites. 1) La date de copie est large (1900-1600) : on ne peut pas dire cette tablette plus ancienne que la copie d’Atrahasis citée dans l’argument (vers 1635). 2) Le bitume et les oiseaux de l’argument ne sont dans aucune ligne conservée du récit sumérien ; ils viennent d’autres récits. La tablette étant cassée, leur absence ne prouve rien. 3) Le déluge dure ici sept jours, pas quarante. La ressemblance ne dit pas à elle seule qui dépend de qui. O-106 : le mot « Pays » ne suffit pas à prouver un déluge mondial ni une crue locale.",
    "sources": [
-    "etcsl",
-    "cdli-p265876",
-    "lisman-2013",
+    "S-441",
+    "S-2353",
+    "S-2360",
     "S-442",
     "S-268"
    ]
@@ -245,7 +245,7 @@
      "lecture": "Ligne 32 : ša₃-tur₃, « matrice », à la place de SIG₇-EN SIG₇-ḪI",
      "effet": "Mille ans plus tard, les scribes comprennent « la matrice » ou « la déesse de la naissance ». Cela aide à traduire, sans prouver le sens d’origine. Lignes 30 à 32 très abîmées.",
      "sources": [
-      "lisman-2013"
+      "S-2360"
      ]
     },
     {
@@ -253,7 +253,7 @@
      "lecture": "Ligne 30 : mud compris comme « sang »",
      "effet": "« il y a le sang que tu as mis de côté » : l’homme serait fait d’argile et de sang divin, comme dans Atrahasis. Lisman refuse cette lecture, car le texte ne dit pas d’où viendrait ce sang.",
      "sources": [
-      "lisman-2013"
+      "S-2360"
      ]
     }
    ],
@@ -435,10 +435,10 @@
    "entrees": [],
    "effet": "Aucun argument du dossier. À noter pour la Genèse (L-003) : l’homme fait d’argile se trouve déjà en sumérien, vers 1900-1600 av. J.-C. Le but est différent : ici, l’homme est fait pour travailler à la place des dieux, et aucun souffle divin n’est donné. Le passage ne parle pas de sang de façon sûre. O-107 porte sur le déluge et n’est pas touché.",
    "sources": [
-    "etcsl",
-    "cdli-p259234",
-    "lisman-2013",
-    "epsd2-glossaire"
+    "S-441",
+    "S-2354",
+    "S-2360",
+    "S-2350"
    ]
   },
   {
@@ -468,7 +468,7 @@
      "lecture": "« Enlil, qui a séparé le ciel de la terre, qui a séparé la terre du ciel »",
      "effet": "Le motif est écrit six siècles au moins avant les copies de ce poème. Là, un dieu fait l’action ; ici, personne n’est nommé aux lignes 8 et 9.",
      "sources": [
-      "lisman-2013"
+      "S-2360"
      ]
     },
     {
@@ -476,7 +476,7 @@
      "lecture": "Ligne 10 : numun, « semence », au lieu de mu, « nom »",
      "effet": "« quand la semence de l’humanité fut établie ». Lisman note que les tablettes ont bien mu, « nom ».",
      "sources": [
-      "lisman-2013"
+      "S-2360"
      ]
     }
    ],
@@ -691,9 +691,9 @@
    ],
    "effet": "O-107 vise l’originalité de la Genèse. Ce prologue montre que l’idée du ciel séparé de la terre au commencement est mésopotamienne et ancienne : poème vers 1900-1600, formule plus courte vers 2500 av. J.-C. Mais le texte ne parle pas de création à partir de rien, ni d’un dieu unique, ni d’un ordre en jours. O-125 dit que l’univers biblique ressemble à celui des voisins : ici on trouve bien trois étages (ciel, terre, monde d’en bas), mais rien sur une voûte solide. Même motif en Coran 21,30 (L-042) : il était écrit plus de deux mille ans avant.",
    "sources": [
-    "etcsl",
-    "lisman-2013",
-    "cdli-gilgamesh",
+    "S-441",
+    "S-2360",
+    "S-2355",
     "S-442"
    ]
   },
@@ -960,9 +960,9 @@
    ],
    "effet": "O-022 (faute héritée d’Adam) : l’idée que tout être humain est en faute existait hors de la Bible, vers 1900-1600 av. J.-C., sans Adam. Cela affaiblit l’idée qu’elle serait propre à la Bible. Mais la ligne ne dit pas que la faute est héritée : elle n’aide donc ni ne réfute la doctrine visée. O-030 (silence de Dieu) : le reproche « jusqu’à quand ? » est très ancien. Dans la suite du poème, le dieu entend l’homme ; le texte n’est pas écrit contre les dieux.",
    "sources": [
-    "etcsl",
-    "cdli-homme-dieu",
-    "epsd2-glossaire",
+    "S-441",
+    "S-2356",
+    "S-2350",
     "S-442"
    ]
   },
@@ -993,7 +993,7 @@
      "lecture": "šuruppak[{ki}] UR₂-AŠ dumu-ni-ra na mu-na-de₅-de₅ (colonne 2)",
      "effet": "« Shuruppak donne des conseils à son fils » : le fils n’est pas nommé non plus dans ce qui reste. Le début est cassé.",
      "sources": [
-      "cdli-shuruppak"
+      "S-2357"
      ]
     },
     {
@@ -1001,8 +1001,8 @@
      "lecture": "zi-ud-su₃-ra₂ dumu-ni-ra, « à Ziusudra, son fils »",
      "effet": "Le héros du déluge entre dans ces conseils. Les deux copies du IIIe millénaire ne l’ont pas dans leurs lignes conservées.",
      "sources": [
-      "etcsl",
-      "cdli-shuruppak"
+      "S-441",
+      "S-2357"
      ]
     }
    ],
@@ -1198,9 +1198,9 @@
    ],
    "effet": "O-107 s’appuie sur des récits plus anciens que la Genèse. Comme ce texte existe déjà vers 2600-2500 av. J.-C. et que sa version courante nomme Ziusudra, on pourrait croire que le héros du déluge est attesté dès cette époque. Les deux copies anciennes ne le permettent pas : le fils y est sans nom, et le mot « crue » (uru₅) n’y sert que d’image dans un conseil. Ziusudra n’apparaît que dans les copies d’environ 1900-1600. Cela ne sauve pas l’originalité de la Genèse, toujours plus récente ; cela retire une preuve d’ancienneté trop haute.",
    "sources": [
-    "epsd2-earlylit",
-    "cdli-shuruppak",
-    "etcsl",
+    "S-2358",
+    "S-2357",
+    "S-441",
     "S-442"
    ]
   },
@@ -1231,7 +1231,7 @@
      "lecture": "[keš₃-gin₇ rib-ba lu₂ an]-ga-tum₂ / ur-saĝ {d}aš₈-gi₄-gin₇ rib-ba ama an-ga-du₂",
      "effet": "Le refrain « Quelqu’un fera-t-il jamais naître aussi grand que Kesh, aussi grand que son héros Ashgi ? » existait déjà vers 2600-2500. L’hymne a donc gardé son refrain, presque mot pour mot, pendant plus de six siècles de copies.",
      "sources": [
-      "cdli-kesh"
+      "S-2359"
      ]
     },
     {
@@ -1239,7 +1239,7 @@
      "lecture": "ege-nun-e au lieu de nam₂ nun-e",
      "effet": "Même signe lu autrement : « le seigneur princier ». Le sens ne change pas.",
      "sources": [
-      "cdli-kesh"
+      "S-2359"
      ]
     }
    ],
@@ -1400,117 +1400,12 @@
    ],
    "effet": "Avec les Instructions de Shuruppak, c’est une des œuvres sumériennes attestées le plus tôt (S-442). Cet hymne honore plusieurs dieux, avec un chef, Enlil. P-020 (presque toute l’humanité a cru au divin) : le texte va dans ce sens pour Sumer vers 2600-2500 av. J.-C. O-031 (les premiers humains n’avaient pas l’idée d’un Dieu unique) : le plus ancien écrit accessible ici montre des dieux multiples, pas un dieu unique. Mais il est vieux de moins de cinq mille ans et ne dit rien des croyances d’avant l’écriture.",
    "sources": [
-    "cdli-kesh",
-    "etcsl",
-    "epsd2-glossaire",
+    "S-2359",
+    "S-441",
+    "S-2350",
     "S-442"
    ]
   }
  ],
- "sources": [
-  {
-   "cle": "etcsl",
-   "reference": "J. A. Black, G. Cunningham, J. Ebeling, E. Flückiger-Hawker, E. Robson, J. Taylor, G. Zólyomi, The Electronic Text Corpus of Sumerian Literature, édition révisée, Oxford, 1998-2006, textes 1.7.4, 1.1.2, 1.8.1.4, 5.2.4, 5.6.1 et 4.80.2",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://web.archive.org/web/20190115024629/http://ota.ox.ac.uk/desc/2518",
-   "controle": "2026-12-28, CLAUDE, copie locale C-10 lue par script : translittérations avec lemmes, listes de tablettes et traductions anglaises des six textes. Licence CC BY-NC-SA 3.0"
-  },
-  {
-   "cle": "epsd2-glossaire",
-   "reference": "Electronic Pennsylvania Sumerian Dictionary 2, corpus littéraire et glossaire (epsd2/literary), University of Pennsylvania, ORACC",
-   "domaine": "dictionnaire",
-   "statut": "verifie",
-   "url": "https://oracc.museum.upenn.edu/json/epsd2-literary.zip",
-   "controle": "2026-12-28, CLAUDE, archive de 2022 ouverte par script : glossaire consulté pour mud, ur, til, kal, galam, namtaga, namnun, dupsik, murum, rig, pel"
-  },
-  {
-   "cle": "epsd2-p346146",
-   "reference": "ePSD2, tablette P346146, « Ur Sumerian Flood », UET 6, 61 + 503 + 691 + 701",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://oracc.museum.upenn.edu/json/epsd2-literary.zip",
-   "controle": "2026-12-28, CLAUDE, translittération lue en entier : 32 débuts de lignes, animaux absents, royauté, Eridu, Enlil ; aucun passage sur l’arrivée du déluge"
-  },
-  {
-   "cle": "peterson-2018",
-   "reference": "J. Peterson, « The Divine Appointment of the First Antediluvian King: Newly Recovered Content from the Ur Version of the Sumerian Flood Story », Journal of Cuneiform Studies 70, 2018, p. 37-51",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://api.openalex.org/works/doi:10.5615/jcunestud.70.2018.0037",
-   "controle": "2026-12-28, CLAUDE, résumé seul lu dans OpenAlex : manuscrit d’Ur nouvellement reconstitué, avec la nomination du premier roi, Alulim d’Eridu ; article entier non ouvert"
-  },
-  {
-   "cle": "schoyen-3026",
-   "reference": "The Schøyen Collection, notice MS 3026, « The Sumerian Flood Story »",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://www.schoyencollection.com/literature-collection/sumerian-literature-collection/sumerian-flood-story-ms-3026",
-   "controle": "2026-12-28, CLAUDE, notice lue : quart de tablette, 19e-18e siècle av. J.-C. selon la collection, « probablement Larsa », lignes communes au début du récit, Ziusudra prêtre d’Enki. Fiche CDLI P252032 ouverte aussi : provenance incertaine, édition de K. Volk annoncée"
-  },
-  {
-   "cle": "cdli-p265876",
-   "reference": "CDLI, fiche P265876, CDLI Literary 000357, ex. 1, avec photo",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://cdli.earth/P265876",
-   "controle": "2026-12-28, CLAUDE, fiche et photo ouvertes : CBS 10673 + CBS 10867, Nippur, paléo-babylonien (vers 1900-1600 av. J.-C.), tablette cassée ; page du composite Q000357 ouverte : trois témoins"
-  },
-  {
-   "cle": "cdli-p259234",
-   "reference": "CDLI, fiche P259234, CDLI Literary 000333, ex. 1",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://cdli.earth/P259234",
-   "controle": "2026-12-28, CLAUDE, fiche ouverte : CBS 2168 + 2202 + 11327 + 12738 + 13386 + N 1889, Nippur, paléo-babylonien ; liste des six témoins du composite Q000333, dont deux de Ninive et un néo-babylonien"
-  },
-  {
-   "cle": "cdli-gilgamesh",
-   "reference": "CDLI, composite Q000364, Gilgamesh, Enkidu et les Enfers, liste des témoins et partition",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://cdli.earth/artifacts/composites-score/Q000364",
-   "controle": "2026-12-28, CLAUDE, page ouverte : 75 témoins, tous paléo-babyloniens dans la recherche CDLI ; texte et traduction des lignes 1 à 13"
-  },
-  {
-   "cle": "cdli-homme-dieu",
-   "reference": "CDLI, composite Q000788, « Man and his God », et fiches P263162 et P268474",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://cdli.earth/artifacts/composites-score/Q000788",
-   "controle": "2026-12-28, CLAUDE, pages ouvertes : six tablettes paléo-babyloniennes, cinq de Nippur ; partition non alignée sur les tablettes"
-  },
-  {
-   "cle": "cdli-shuruppak",
-   "reference": "CDLI, composite Q000782, Instructions de Shuruppak, et fiches P010233 (Abu Salabikh) et P222243 (Adab)",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://cdli.earth/P010233",
-   "controle": "2026-12-28, CLAUDE, fiche P010233 et copie dessinée ouvertes, translittération de P222243 lue en entier, partition du composite ouverte : deux témoins du Dynastique archaïque IIIa, les autres plus récents"
-  },
-  {
-   "cle": "epsd2-earlylit",
-   "reference": "ePSD2, corpus littéraire du Dynastique archaïque (epsd2/earlylit), texte P010233 = R. D. Biggs, OIP 99, 256 + 323",
-   "domaine": "textes primaires",
-   "statut": "verifie",
-   "url": "https://oracc.museum.upenn.edu/json/epsd2-earlylit.zip",
-   "controle": "2026-12-28, CLAUDE, translittération et lemmes lus par script ; « šuruppag » dans 7 lignes (une fois restitué), Ziusudra et Ubar-Tutu jamais dans les lignes conservées. Données CC0"
-  },
-  {
-   "cle": "cdli-kesh",
-   "reference": "CDLI, composite Q000751, Hymne au temple de Kesh, et fiches P010248, P226038, P226039 et P226041 (Abu Salabikh)",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://cdli.earth/P010248",
-   "controle": "2026-12-28, CLAUDE, fiche et copie dessinée de P010248 ouvertes, translittérations des quatre fragments lues, partition du composite ouverte"
-  },
-  {
-   "cle": "lisman-2013",
-   "reference": "J. J. W. Lisman, At the beginning… Cosmogony, theogony and anthropogeny in Sumerian texts of the third and second millennium BCE, thèse, université de Leyde, 2013",
-   "domaine": "histoire des textes",
-   "statut": "verifie",
-   "url": "https://web.archive.org/web/20190218000952/https://openaccess.leidenuniv.nl/bitstream/handle/1887/20756/Lisman-Thesis-Core.pdf;jsessionid=E0049C0DC69C2A21ECC890F3870BD427?sequence=7",
-   "controle": "2026-12-28, CLAUDE, PDF lu par passages : § 2.1.1b (Abu Salabikh, IAS 136, 113, 203), 2.1.7, 2.1.8, et annexes 7, 8a et 8e avec partitions, commentaires et discussion de « mud »"
-  }
- ]
+ "sources": []
 }

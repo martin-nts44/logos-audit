@@ -29,8 +29,8 @@
      "lecture": "Il ne reste que les premières lettres de « se traduit » (με[θερμηνευόμενον]).",
      "effet": "Le mot « vierge » y est perdu : ce papyrus ne prouve rien sur lui.",
      "sources": [
-      "cntr",
-      "ntvmr"
+      "S-2219",
+      "S-2220"
      ]
     },
     {
@@ -38,8 +38,8 @@
      "lecture": "καλεσεις, « tu appelleras »",
      "effet": "C’est la forme de la Septante en Isaïe 7,14. Le sens d’ensemble ne bouge pas.",
      "sources": [
-      "cntr",
-      "lxx"
+      "S-2219",
+      "S-2234"
      ]
     },
     {
@@ -47,7 +47,7 @@
      "lecture": "τεξετε pour τεξεται, et « son » (nom) oublié ; corrigé",
      "effet": "Fautes de copie, sans effet.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     }
    ],
@@ -220,16 +220,16 @@
    ],
    "effet": "Dans un sens : le reproche « Matthieu a mal traduit » ne tient pas tel quel. Son mot grec est déjà celui de la Septante, et rien n’indique une retouche dans les copies. Dans l’autre : le mot grec ne prouve pas la virginité à lui seul, car il désigne d’abord une jeune fille ; la Septante l’emploie encore pour Dina après son viol. Matthieu change aussi « tu appelleras » en « on appellera ». Le débat se joue donc sur l’hébreu d’Isaïe (L-013) et sur le contexte, pas sur le grec de Matthieu.",
    "sources": [
-    "vaticanus",
-    "cntr",
-    "ntvmr",
-    "sblgnt",
+    "S-2221",
+    "S-2219",
+    "S-2220",
+    "S-2230",
     "S-066",
-    "lsj",
-    "abbott",
-    "lxx",
+    "S-2232",
+    "S-2231",
+    "S-2234",
     "S-296",
-    "net-nt"
+    "S-2233"
    ]
   },
   {
@@ -259,7 +259,7 @@
      "lecture": "Il manque « et les tombeaux furent ouverts », puis « ils entrèrent » et « et » : « après son réveil, dans la sainte ville, se montrèrent à beaucoup ».",
      "effet": "Les morts se réveillent quand même. Le premier oubli s’explique bien par une ligne sautée : deux verbes voisins finissent de la même façon (-θησαν).",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     },
     {
@@ -267,7 +267,7 @@
      "lecture": "εφανησαν, « ils apparurent », et ηλθον, « ils vinrent »",
      "effet": "Presque le même sens. Le verbe d’apparition est plus courant.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     },
     {
@@ -275,7 +275,7 @@
      "lecture": "« beaucoup de corps des saints endormis se réveilla » et « entrèrent dans la sainte ville » (copies abîmées)",
      "effet": "Le passage était déjà lu au IIIe siècle, avant nos grands manuscrits.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     }
    ],
@@ -489,13 +489,13 @@
    ],
    "effet": "Dans un sens : ce n’est pas un ajout tardif, le récit est dans les deux plus anciens grands manuscrits, et déjà chez Origène. Le grec raconte des faits à la suite (« et… et… »), sans mot qui annonce une image ou une vision. Dans l’autre : la grammaire ne peut pas dire si l’auteur voulait un reportage ou un symbole. Le dossier dit que ces morts apparaissent « dans Jérusalem » : le grec dit « la sainte ville ».",
    "sources": [
-    "vaticanus",
-    "cntr",
-    "sblgnt",
+    "S-2221",
+    "S-2219",
+    "S-2230",
     "S-066",
-    "abbott",
-    "lsj",
-    "net-nt"
+    "S-2231",
+    "S-2232",
+    "S-2233"
    ]
   },
   {
@@ -525,7 +525,7 @@
      "lecture": "« les anges » au pluriel ; « de ce jour et de l’heure » au lieu de « ou de l’heure »",
      "effet": "Sans effet sur le sens.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     },
     {
@@ -533,7 +533,7 @@
      "lecture": "Tous ont « ni le fils ».",
      "effet": "Dans Marc, l’aveu d’ignorance est très bien attesté : ce n’est pas une variante.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     }
    ],
@@ -766,13 +766,13 @@
    ],
    "effet": "O-141 : le grec appuie l’objection sur un point, car « cette génération » veut dire chez Marc les gens alors en vie. Il laisse une issue à la défense, car « tout cela » peut viser d’abord la ruine du Temple en 70. O-071 : « ni le Fils » est présent partout ; on ne peut pas répondre que c’est une faute de copiste.",
    "sources": [
-    "vaticanus",
-    "cntr",
-    "sblgnt",
+    "S-2221",
+    "S-2219",
+    "S-2230",
     "S-066",
-    "abbott",
-    "lsj",
-    "net-nt"
+    "S-2231",
+    "S-2232",
+    "S-2233"
    ]
   },
   {
@@ -802,7 +802,7 @@
      "lecture": "ελωι ελωι λεμα σαβακτανει, puis deux fois « mon Dieu »",
      "effet": "C’est la forme retenue par les éditions. Les paroles araméennes ont de toute façon deux fois « mon Dieu », même dans le Vaticanus.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     },
     {
@@ -810,7 +810,7 @@
      "lecture": "ηλει ηλει λαμα ζαφθανει… εις τι ωνιδισας με : « pourquoi m’as-tu insulté ? »",
      "effet": "Le sens change : un reproche d’outrage remplace l’abandon. Parmi les manuscrits comparés, Bezae est seul.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     },
     {
@@ -818,7 +818,7 @@
      "lecture": "ελωι ελωι λιμα σιβακθανει",
      "effet": "Les copistes grecs ne comprenaient plus bien ces mots : presque chacun les écrit autrement.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     }
    ],
@@ -996,13 +996,13 @@
    ],
    "effet": "Aucun argument du dossier ne cite ce verset. Il donne un exemple utile pour O-139 : même les dernières paroles de Jésus varient d’un manuscrit à l’autre, mais, parmi les manuscrits comparés, une seule variante, isolée, change le sens. Il montre aussi que le plus ancien témoin n’est pas toujours le meilleur.",
    "sources": [
-    "vaticanus",
-    "cntr",
-    "sblgnt",
+    "S-2221",
+    "S-2219",
+    "S-2230",
     "S-066",
-    "abbott",
-    "lsj",
-    "net-nt"
+    "S-2231",
+    "S-2232",
+    "S-2233"
    ]
   },
   {
@@ -1032,7 +1032,7 @@
      "lecture": "Même texte ; les versets 9 à 20 manquent aussi.",
      "effet": "Les deux plus anciennes copies complètes de Marc finissent sur la peur des femmes, sans apparition de Jésus.",
      "sources": [
-      "cntr",
+      "S-2219",
       "S-078"
      ]
     },
@@ -1041,7 +1041,7 @@
      "lecture": "Ils ajoutent les versets 9 à 20.",
      "effet": "La fin longue, avec apparitions, existait donc au plus tard au Ve siècle, et elle est devenue la plus répandue.",
      "sources": [
-      "cntr",
+      "S-2219",
       "S-078"
      ]
     },
@@ -1050,7 +1050,7 @@
      "lecture": "φοβος, « peur », au lieu de τρομος, « tremblement »",
      "effet": "Le sens reste le même.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     }
    ],
@@ -1200,14 +1200,14 @@
    ],
    "effet": "O-138 : confirmé de façon directe ; sur la page du Vaticanus, le livre s’arrête à « car elles avaient peur ». O-132 : le grec dit sans détour « rien à personne », alors que Matthieu et Luc font parler les femmes ; l’accord demande d’ajouter « d’abord » ou « en chemin ». P-034 : les femmes sont bien là dans le texte le plus sûr de Marc, mais Marc n’explique pas comment on a su ce qu’elles avaient vu. Rien de cela ne dit si le tombeau était vide.",
    "sources": [
-    "vaticanus",
-    "cntr",
-    "sblgnt",
+    "S-2221",
+    "S-2219",
+    "S-2230",
     "S-066",
     "S-078",
     "S-411",
-    "abbott",
-    "net-nt"
+    "S-2231",
+    "S-2233"
    ]
   },
   {
@@ -1237,7 +1237,7 @@
      "lecture": "Du verset 1, il reste des bouts de mots. Le verset 2 est entièrement perdu ; le CNTR l’a complété.",
      "effet": "Le plus vieux papyrus de ce passage ne peut donc rien dire sur « premier » ou « avant ».",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     },
     {
@@ -1245,7 +1245,7 @@
      "lecture": "αυτην απογραφην εγενετο πρωτη, phrase bancale, corrigée en « ce recensement fut premier »",
      "effet": "Le copiste a trébuché ici. Le sens corrigé est le même.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     },
     {
@@ -1253,7 +1253,7 @@
      "lecture": "Un article en plus : αυτη η απογραφη",
      "effet": "Très léger. Aucun manuscrit comparé n’a un mot qui veuille dire clairement « avant ».",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     }
    ],
@@ -1432,14 +1432,14 @@
    ],
    "effet": "O-135 : le grec va plutôt dans le sens de l’objection. « Premier » pendant que Quirinius gouverne est la lecture simple, et aucune variante ancienne n’appuie « avant ». La réponse « avant » reste possible en grammaire, mais elle repose sur une tournure peu naturelle. Le texte ne dit pas la date : c’est Josèphe qui la donne. P-047 : même effet pour l’écart signalé sur ce recensement.",
    "sources": [
-    "vaticanus",
-    "cntr",
-    "sblgnt",
+    "S-2221",
+    "S-2219",
+    "S-2230",
     "S-066",
     "S-104",
-    "abbott",
-    "lsj",
-    "net-nt"
+    "S-2231",
+    "S-2232",
+    "S-2233"
    ]
   },
   {
@@ -1469,7 +1469,7 @@
      "lecture": "αυτους, « eux », corrigé en και αυτος, « et lui-même »",
      "effet": "Faute de copie, sans effet.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     },
     {
@@ -1477,7 +1477,7 @@
      "lecture": "« leurs yeux étaient tenus de ne pas le reconnaître »",
      "effet": "Le verset 16 ne varie pas.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     }
    ],
@@ -1651,15 +1651,15 @@
    ],
    "effet": "Touche aussi l’argument proposé M-03 (« les Douze connaissaient Jésus, donc pas de confusion »). Dans un sens : des disciples marchent avec lui sans le reconnaître, ce qui affaiblit cet argument. Dans l’autre : pour Luc, ce n’est pas une simple erreur de personne, car leurs yeux sont retenus puis ouverts. Ces deux marcheurs ne font d’ailleurs pas partie des Onze (Luc 24,33).",
    "sources": [
-    "p75",
-    "cntr",
-    "nongbri-p75",
-    "orsini",
-    "sblgnt",
+    "S-2222",
+    "S-2219",
+    "S-2228",
+    "S-2227",
+    "S-2230",
     "S-066",
-    "abbott",
-    "lsj",
-    "net-nt"
+    "S-2231",
+    "S-2232",
+    "S-2233"
    ]
   },
   {
@@ -1689,9 +1689,9 @@
      "lecture": "Même texte, sans article devant le second « Dieu »",
      "effet": "Aucun : la lecture sans article est très solide.",
      "sources": [
-      "cntr",
-      "p75",
-      "vaticanus"
+      "S-2219",
+      "S-2222",
+      "S-2221"
      ]
     },
     {
@@ -1699,7 +1699,7 @@
      "lecture": "και ο θς ην ο λογος, avec l’article",
      "effet": "La phrase dirait alors que la Parole et « le Dieu » dont on vient de parler sont une seule et même personne. Lecture isolée parmi les témoins de l’Évangile comparés.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     }
    ],
@@ -1843,17 +1843,17 @@
    ],
    "effet": "O-143 et O-142 : la formule la plus haute est bien là dès les plus anciens papyrus de Jean, sans variante qui l’adoucisse. O-149 : elle ne dit pas la Trinité. Elle dit deux choses à la fois, « auprès de Dieu » et « Dieu », que la doctrine a voulu tenir ensemble plus tard. Un lecteur qui y voit un être divin distinct du Dieu unique ne viole pas la grammaire. Prudence pour O-142 : P66 et P75 sont peut-être du IVe siècle ; ils ne prouvent pas à eux seuls un texte d’avant Nicée (325).",
    "sources": [
-    "bodmer-p66",
-    "p75",
-    "vaticanus",
-    "cntr",
-    "orsini",
-    "nongbri-p75",
-    "sblgnt",
+    "S-2223",
+    "S-2222",
+    "S-2221",
+    "S-2219",
+    "S-2227",
+    "S-2228",
+    "S-2230",
     "S-066",
-    "abbott",
-    "lsj",
-    "net-nt"
+    "S-2231",
+    "S-2232",
+    "S-2233"
    ]
   },
   {
@@ -1883,9 +1883,9 @@
      "lecture": "ο μονογενης θς, avec l’article",
      "effet": "« le Dieu unique ». Plus facile à lire, donc peut-être une retouche.",
      "sources": [
-      "cntr",
-      "p75",
-      "net-nt"
+      "S-2219",
+      "S-2222",
+      "S-2233"
      ]
     },
     {
@@ -1893,8 +1893,8 @@
      "lecture": "μονογενης θς, comme P66",
      "effet": "Aucun. (Le Sinaiticus avait d’abord oublié « celui qui est ».)",
      "sources": [
-      "cntr",
-      "vaticanus"
+      "S-2219",
+      "S-2221"
      ]
     },
     {
@@ -1902,8 +1902,8 @@
      "lecture": "ο μονογενης υιος, « le Fils unique »",
      "effet": "Le sens change : le Fils n’est plus appelé « Dieu » dans ce verset. En abrégé, une seule lettre sépare les deux mots.",
      "sources": [
-      "cntr",
-      "net-nt"
+      "S-2219",
+      "S-2233"
      ]
     },
     {
@@ -1911,7 +1911,7 @@
      "lecture": "ει μη ο μονογενης υς, « sinon le Fils unique »",
      "effet": "La phrase dit alors que le Fils a vu Dieu.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     }
    ],
@@ -2044,18 +2044,18 @@
    ],
    "effet": "O-143 et O-149 : dans les plus anciennes copies, ce verset appelle « Dieu » celui qui révèle le Père. La Bible Segond, que le dossier cite, a « Fils unique » : elle cache ce point. Mais le même verset dit que personne n’a vu Dieu, et distingue donc cet « Unique » du Père. O-139 : bon exemple d’une variante qui touche la doctrine et qui tient à une seule lettre. Ici, le texte courant du Moyen Âge est moins fort que le texte ancien : les copistes n’ont pas toujours « divinisé » davantage.",
    "sources": [
-    "bodmer-p66",
-    "p75",
-    "vaticanus",
-    "cntr",
-    "orsini",
-    "nongbri-p75",
-    "sblgnt",
+    "S-2223",
+    "S-2222",
+    "S-2221",
+    "S-2219",
+    "S-2227",
+    "S-2228",
+    "S-2230",
     "S-066",
     "S-287",
-    "abbott",
-    "lsj",
-    "net-nt"
+    "S-2231",
+    "S-2232",
+    "S-2233"
    ]
   },
   {
@@ -2085,8 +2085,8 @@
      "lecture": "Même texte ; ἐγώ perdu, ειμι lu",
      "effet": "Le verbe au présent est donc attesté par les deux papyrus.",
      "sources": [
-      "cntr",
-      "bodmer-p66"
+      "S-2219",
+      "S-2223"
      ]
     },
     {
@@ -2094,7 +2094,7 @@
      "lecture": "πριν αβρααμ εγω ειμι, sans le verbe « devenir »",
      "effet": "« Avant Abraham, moi, je suis. » Le contraste est moins net, le sens reste.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     }
    ],
@@ -2201,16 +2201,16 @@
    ],
    "effet": "O-143 : chez Jean, Jésus dit clairement exister avant Abraham ; aucune variante ancienne ne met un passé (« j’étais »). La phrase ne dit pourtant pas « je suis Dieu ». Dans le récit, ses auditeurs prennent des pierres : l’auteur montre qu’ils ont entendu un blasphème. Cela renseigne sur l’Évangile de Jean, pas sur ce que Jésus a vraiment dit. Touche aussi l’argument proposé N-06 (« il dit vrai ou il est fou »).",
    "sources": [
-    "p75",
-    "bodmer-p66",
-    "cntr",
-    "nongbri-p75",
-    "orsini",
-    "sblgnt",
+    "S-2222",
+    "S-2223",
+    "S-2219",
+    "S-2228",
+    "S-2227",
+    "S-2230",
     "S-066",
-    "lxx",
-    "abbott",
-    "net-nt"
+    "S-2234",
+    "S-2231",
+    "S-2233"
    ]
   },
   {
@@ -2240,7 +2240,7 @@
      "lecture": "Même texte, à l’orthographe et à un article près",
      "effet": "Aucune variante connue du CNTR ne change le sens.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     }
    ],
@@ -2412,13 +2412,13 @@
    ],
    "effet": "O-028 : la phrase est exclusive, « personne… sauf » ; on ne peut pas l’adoucir par la traduction. Mais elle ne dit pas qu’il faut connaître Jésus par son nom avant de mourir : « par moi » laisse la question ouverte. L’objection et la réponse de Vatican II restent donc toutes deux compatibles avec le grec. Touche aussi l’argument proposé N-06 : « je suis la vérité » est bien le texte.",
    "sources": [
-    "bodmer-p66",
-    "cntr",
-    "orsini",
-    "sblgnt",
+    "S-2223",
+    "S-2219",
+    "S-2227",
+    "S-2230",
     "S-066",
-    "abbott",
-    "net-nt"
+    "S-2231",
+    "S-2233"
    ]
   },
   {
@@ -2448,7 +2448,7 @@
      "lecture": "τα λ αργυρια : « les trente pièces d’argent »",
      "effet": "Précision ajoutée, sans effet.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     },
     {
@@ -2456,7 +2456,7 @@
      "lecture": "εν τω ναω, « dans le sanctuaire » (sur place), au lieu de « dans » avec mouvement",
      "effet": "Presque rien : Judas jette l’argent dans le Temple.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     },
     {
@@ -2464,7 +2464,7 @@
      "lecture": "Tous ont « devenu tête en avant » et « creva par le milieu ».",
      "effet": "Aucun manuscrit grec comparé ne rapproche les deux morts.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     }
    ],
@@ -2666,13 +2666,13 @@
    ],
    "effet": "O-133 : les mots grecs disent bien deux choses différentes. Matthieu raconte une pendaison volontaire ; les Actes, une chute et un ventre ouvert, sans corde. Ils ne sont pas contraires au sens strict, car aucun ne nie l’autre, mais aucun mot ne fait le pont. Le sens « enflé » rendrait l’accord un peu plus facile ; il reste une supposition. L’écart sur l’acheteur du champ est plus net : le verbe des Actes désigne Judas lui-même.",
    "sources": [
-    "vaticanus",
-    "cntr",
-    "sblgnt",
+    "S-2221",
+    "S-2219",
+    "S-2230",
     "S-066",
-    "abbott",
-    "lsj",
-    "net-nt"
+    "S-2231",
+    "S-2232",
+    "S-2233"
    ]
   },
   {
@@ -2702,8 +2702,8 @@
      "lecture": "Mêmes mots, dont ορισθεντος",
      "effet": "Aucun manuscrit grec comparé n’a « déclaré » ou « montré » avec un autre verbe.",
      "sources": [
-      "cntr",
-      "vaticanus"
+      "S-2219",
+      "S-2221"
      ]
     },
     {
@@ -2711,7 +2711,7 @@
      "lecture": "qui praedestinatus est Filius Dei, « qui a été prédestiné Fils de Dieu »",
      "effet": "Le latin glisse vers « prévu d’avance » : cela évite l’idée que Jésus devienne Fils à la résurrection.",
      "sources": [
-      "vulgate"
+      "S-2235"
      ]
     }
    ],
@@ -2897,17 +2897,17 @@
    ],
    "effet": "O-143 : le dossier cite « déclaré Fils de Dieu ». Le grec dit plus fort : « établi ». Cela aide l’objection, car la résurrection y change le rang de Jésus. Mais la phrase commence par « son Fils », avant de parler de sa naissance et de la résurrection : pour Paul, il semble donc déjà Fils. O-126 : « né de la descendance de David selon la chair » décrit un homme, ce qui va mal avec un Jésus seulement céleste. O-142 : une copie trouvée attachée à un papier de 316 est probablement d’avant Nicée (325), ou de la même époque.",
    "sources": [
-    "cntr",
-    "p10-photo",
-    "p10-date",
-    "vaticanus",
-    "vulgate",
-    "sblgnt",
+    "S-2219",
+    "S-2225",
+    "S-2226",
+    "S-2221",
+    "S-2235",
+    "S-2230",
     "S-066",
     "S-287",
-    "abbott",
-    "lsj",
-    "net-nt"
+    "S-2231",
+    "S-2232",
+    "S-2233"
    ]
   },
   {
@@ -2937,7 +2937,7 @@
      "lecture": "δια τουτο ωσπερ δι εν[ος…] … ο θαν[ατος διηλθεν εφ ω παντες ημαρτο]ν",
      "effet": "Le début est lisible et identique. Mais « parce que tous ont péché » est perdu, sauf la dernière lettre : ce fragment ne peut pas trancher.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     },
     {
@@ -2945,8 +2945,8 @@
      "lecture": "in quo omnes peccaverunt, « en qui tous ont péché »",
      "effet": "Le sens change : tous auraient péché en Adam. Augustin s’appuie sur cette lecture.",
      "sources": [
-      "vulgate",
-      "augustin"
+      "S-2235",
+      "S-2236"
      ]
     }
    ],
@@ -3113,14 +3113,14 @@
    ],
    "effet": "O-022 : le grec ne dit pas « en qui tous ont péché ». La phrase latine lue par Augustin va plus loin que l’original, et l’idée d’une culpabilité reçue d’Adam perd là un appui. Elle n’est pas réfutée pour autant : Paul dit bien que le péché et la mort sont entrés « par un seul homme ». O-009 : ici, la mort passe « à tous les hommes » ; le verset ne parle pas des animaux. Touche aussi l’argument proposé N-08 (« sans Adam réel, le salut n’a plus d’objet ») : le grec met le péché de chacun à côté de celui du premier homme.",
    "sources": [
-    "vaticanus",
-    "cntr",
-    "vulgate",
-    "augustin",
-    "sblgnt",
+    "S-2221",
+    "S-2219",
+    "S-2235",
+    "S-2236",
+    "S-2230",
     "S-066",
-    "abbott",
-    "net-nt"
+    "S-2231",
+    "S-2233"
    ]
   },
   {
@@ -3150,7 +3150,7 @@
      "lecture": "ωφθη επαν[ω] πε[ντακοσιοις…]",
      "effet": "Le début de « plus de cinq cents » y est lisible : la phrase ne dépend pas du seul Vaticanus.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     },
     {
@@ -3158,8 +3158,8 @@
      "lecture": "Mêmes témoins, même ordre ; « puis » et « ensuite » varient",
      "effet": "Aucun : la liste de Céphas à Paul est la même partout.",
      "sources": [
-      "cntr",
-      "vaticanus"
+      "S-2219",
+      "S-2221"
      ]
     }
    ],
@@ -3444,15 +3444,15 @@
    ],
    "effet": "P-033 : « transmis » et « reçu » montrent que Paul cite une liste plus ancienne que sa lettre. Mais le verbe d’apparition ne dit pas comment on a vu, ce qui laisse place aux visions (O-145). O-145 : « plus de cinq cents » est bien dans le texte ancien, même si ces mots sont perdus dans P46. P-034 et O-138 : la liste dit « enseveli », puis « relevé » ; elle ne parle ni d’un tombeau vide ni de femmes. O-126 : mourir et être enseveli décrivent un homme. Une liste ancienne n’est pas une preuve que les faits ont eu lieu.",
    "sources": [
-    "csntm-p46",
-    "griffin",
-    "vaticanus",
-    "cntr",
-    "sblgnt",
+    "S-2224",
+    "S-2229",
+    "S-2221",
+    "S-2219",
+    "S-2230",
     "S-066",
-    "abbott",
-    "lsj",
-    "net-nt"
+    "S-2231",
+    "S-2232",
+    "S-2233"
    ]
   },
   {
@@ -3482,10 +3482,10 @@
      "lecture": "το ειναι ισα θεω, « le fait d’être à égalité avec Dieu »",
      "effet": "Avec l’article, « être à égalité » ressemble plus à une chose déjà connue. Différence légère. Le copiste de P46 a pu sauter ce « to », car le mot d’avant finit par ces deux lettres.",
      "sources": [
-      "cntr",
-      "vaticanus",
-      "csntm-p46",
-      "ntvmr"
+      "S-2219",
+      "S-2221",
+      "S-2224",
+      "S-2220"
      ]
     },
     {
@@ -3493,8 +3493,8 @@
      "lecture": "ανθρωπων, « d’hommes », au pluriel",
      "effet": "Très léger.",
      "sources": [
-      "cntr",
-      "vaticanus"
+      "S-2219",
+      "S-2221"
      ]
     }
    ],
@@ -3693,19 +3693,19 @@
    ],
    "effet": "O-142 : une copie que l’on place avant 250, bien avant Nicée (325), a déjà « en forme de Dieu » ; la date vient de l’écriture seule. O-143 : dans les deux lectures, celui qui était « en forme de Dieu » devient homme ; c’est un appui pour la réponse (Paul parle d’un Christ qui existait avant de naître). Mais on ne peut pas prouver par ce mot que Jésus avait déjà l’égalité avec Dieu, ni qu’il ne l’avait pas. O-071 : « il s’est vidé » est bien là, mais le verset ne dit pas qu’il a perdu un savoir ou un pouvoir. O-149 : le texte parle de Dieu et du Christ, pas de trois personnes.",
    "sources": [
-    "csntm-p46",
-    "griffin",
-    "cntr",
-    "ntvmr",
-    "vaticanus",
-    "sblgnt",
+    "S-2224",
+    "S-2229",
+    "S-2219",
+    "S-2220",
+    "S-2221",
+    "S-2230",
     "S-066",
     "S-287",
-    "abbott",
-    "lsj",
-    "hoover",
-    "focant",
-    "net-nt"
+    "S-2231",
+    "S-2232",
+    "S-2237",
+    "S-2238",
+    "S-2233"
    ]
   },
   {
@@ -3735,7 +3735,7 @@
      "lecture": "Même texte (le Sinaiticus a un article de plus : « les trois »)",
      "effet": "Les trois plus anciens manuscrits grecs du passage n’ont aucun mot sur le Père, la Parole et l’Esprit.",
      "sources": [
-      "cntr"
+      "S-2219"
      ]
     },
     {
@@ -3743,7 +3743,7 @@
      "lecture": "Ajout : ἐν τῷ οὐρανῷ, ὁ πατήρ, ὁ λόγος, καὶ τὸ ἅγιον πνεῦμα· καὶ οὗτοι οἱ τρεῖς ἕν εἰσι, « dans le ciel, le Père, la Parole et le Saint Esprit, et ces trois sont un »",
      "effet": "Cette phrase aurait été l’appui le plus net pour la Trinité. Les anciens manuscrits grecs ne l’ont pas.",
      "sources": [
-      "cntr",
+      "S-2219",
       "S-078"
      ]
     }
@@ -3900,176 +3900,15 @@
    ],
    "effet": "O-149 : confirmé sur la page même. Le verset ne parle pas du Père, de la Parole et de l’Esprit ; on ne peut pas s’en servir pour la Trinité. La réponse du dossier tient aussi, car la doctrine ne dépend pas de cette phrase. O-139 et O-138 : exemple d’un ajout qui touche la doctrine, mais que l’on repère facilement parce que les anciens manuscrits ne l’ont pas.",
    "sources": [
-    "vaticanus",
-    "cntr",
-    "sblgnt",
+    "S-2221",
+    "S-2219",
+    "S-2230",
     "S-066",
     "S-078",
-    "abbott",
-    "net-nt"
+    "S-2231",
+    "S-2233"
    ]
   }
  ],
- "sources": [
-  {
-   "cle": "cntr",
-   "reference": "A. Bunning (éd.), Center for New Testament Restoration, transcriptions des plus anciens témoins grecs du Nouveau Testament, dépôt transcriptions, commit 4e743a41 du 1er octobre 2026, licence CC BY-SA 4.0 ; pages de collation et notices des manuscrits",
-   "domaine": "critique textuelle",
-   "statut": "verifie",
-   "url": "https://github.com/Center-for-New-Testament-Restoration/transcriptions ; https://greekcntr.org/collation/index.html?v=43001018 ; https://greekcntr.org/witnesses/index.html?w=P66",
-   "controle": "2026-12-28, CLAUDE, fichiers téléchargés, 32 versets lus dans tous les témoins ; texte comparé lettre à lettre par script ; 32 pages de collation et 14 notices lues. Le tableau de collation n’indique pas les mots restitués dans le texte nu : il faut lire les fichiers"
-  },
-  {
-   "cle": "ntvmr",
-   "reference": "Institut für neutestamentliche Textforschung, Münster, New Testament Virtual Manuscript Room, transcriptions de P46 (Philippiens 2,6) et de P1 (Matthieu 1,23), licence CC BY 4.0",
-   "domaine": "critique textuelle",
-   "statut": "verifie",
-   "url": "https://ntvmr.uni-muenster.de/community/vmr/api/transcript/get/?docID=10046&indexContent=Phil.2.6&format=teiraw ; https://ntvmr.uni-muenster.de/community/vmr/api/transcript/get/?docID=10001&indexContent=Matt.1.23&format=teiraw",
-   "controle": "2026-12-28, CLAUDE, deux transcriptions lues ; le site n’a plus répondu ensuite, les autres passages n’ont pas pu y être contrôlés"
-  },
-  {
-   "cle": "vaticanus",
-   "reference": "Codex Vaticanus, Vat. gr. 1209, images en ligne, Biblioteca Apostolica Vaticana (DigiVatLib), IVe siècle",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://digi.vatlib.it/view/MSS_Vat.gr.1209",
-   "controle": "2026-12-28, CLAUDE, photos des pages 1236, 1274-1276, 1298, 1302, 1303, 1306, 1349, 1350, 1383, 1441, 1445, 1449, 1474 et 1500 ouvertes et lues aux lignes étudiées ; date « sec. IV » dans la notice"
-  },
-  {
-   "cle": "p75",
-   "reference": "P75, Pap. Hanna 1 (Mater Verbi), autrefois P. Bodmer XIV-XV, images en ligne, Biblioteca Apostolica Vaticana (DigiVatLib)",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://digi.vatlib.it/view/MSS_Pap.Hanna.1(Mater.Verbi)",
-   "controle": "2026-12-28, CLAUDE, photos des feuillets 2A.7 recto (Luc 24,15-16), 2A.8 recto (Jean 1,1), 2A.8 verso (Jean 1,18) et 2B.8 recto (Jean 8,58) lues"
-  },
-  {
-   "cle": "bodmer-p66",
-   "reference": "Bodmer Lab, Université de Genève, notice et images de PB 2 (P. Bodmer II, P66)",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://bodmerlab.unige.ch/fr/constellations/papyri/barcode/1072205287",
-   "controle": "2026-12-28, CLAUDE, notice lue : cinq dates proposées, du début du IIe au IVe siècle ; planches de Jean 1,1, 1,18, 8,58 et 14,6 lues"
-  },
-  {
-   "cle": "csntm-p46",
-   "reference": "Center for the Study of New Testament Manuscripts, images de P46 (Chester Beatty BP II)",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://manuscripts.csntm.org/Manuscript/Group/GA_P46",
-   "controle": "2026-12-28, CLAUDE, photos du feuillet 57, deux faces (1 Corinthiens 14,34 à 15,15), et du feuillet 87 (Philippiens 1,30 à 2,12) lues"
-  },
-  {
-   "cle": "p10-photo",
-   "reference": "Photo de P10 (P. Oxy. II 209), Harvard, Houghton Library, MS Gr SM2218, Romains 1,1-7, Wikimedia Commons",
-   "domaine": "manuscrits",
-   "statut": "verifie",
-   "url": "https://commons.wikimedia.org/wiki/File:Cambridge_MA,_Harvard_Houghton_Library_Ms_Gr_SM2218_(Papyrus_10)_recto_Romans_1,_1-7_Greek.jpg",
-   "controle": "2026-12-28, CLAUDE, photo ouverte, Romains 1,3-4 lu ligne à ligne"
-  },
-  {
-   "cle": "p10-date",
-   "reference": "« Luijendijk Identifies the Ancient Owner of P10 », Evangelical Textual Criticism, janvier 2011, sur A. Luijendijk, Journal of Biblical Literature 129, 2010, p. 575-596",
-   "domaine": "paléographie",
-   "statut": "verifie",
-   "url": "https://evangelicaltextualcriticism.blogspot.com/2011/01/luijendijk-identifies-owner-of-p10.html",
-   "controle": "2026-12-28, CLAUDE, billet lu : papyrus trouvé attaché à un contrat de 316, contrat retrouvé, propriétaire Leonides. Article de Luijendijk non ouvert"
-  },
-  {
-   "cle": "orsini",
-   "reference": "P. Orsini, billet invité sur la méthode paléographique et les dates de P66 et P75, Evangelical Textual Criticism, 6 février 2018",
-   "domaine": "paléographie",
-   "statut": "verifie",
-   "url": "https://evangelicaltextualcriticism.blogspot.com/2018/02/palaeographic-method-comparison-and.html",
-   "controle": "2026-12-28, CLAUDE, billet lu : P66 entre IIIe et IVe siècle, P75 du IIIe jusqu’au début du IVe ; résume les arguments de B. Nongbri (2014 et 2016)"
-  },
-  {
-   "cle": "nongbri-p75",
-   "reference": "B. Nongbri, « A New Article: the Production and Date of P.Bodmer 14-15 (P75) », Variant Readings, 16 septembre 2026, sur son article de Novum Testamentum 68, 2026, p. 518-538",
-   "domaine": "paléographie",
-   "statut": "verifie",
-   "url": "https://brentnongbri.com/2026/09/16/a-new-article-the-production-and-date-of-p-bodmer-14-15-p75/",
-   "controle": "2026-12-28, CLAUDE, billet et résumé lus : P75 produit au plus tôt au IVe siècle, d’après la longueur des feuilles collées. Article non ouvert"
-  },
-  {
-   "cle": "griffin",
-   "reference": "B. W. Griffin, « The Paleographical Dating of P-46 », communication à la Society of Biblical Literature, 1996, version revue",
-   "domaine": "paléographie",
-   "statut": "verifie",
-   "url": "https://zeltmacher.eu/wp-content/uploads/2015/05/P-46-Oct-1997.pdf",
-   "controle": "2026-12-28, CLAUDE, conclusion et lettre de 2005 lues : 175-225 préféré, 150-250 pour une quasi-certitude"
-  },
-  {
-   "cle": "sblgnt",
-   "reference": "M. W. Holmes (éd.), The Greek New Testament: SBL Edition, 2010, texte et apparat, dépôt Faithlife/SBLGNT, commit 489e9591, licence CC BY 4.0",
-   "domaine": "critique textuelle",
-   "statut": "verifie",
-   "url": "https://github.com/Faithlife/SBLGNT/tree/489e9591fcb25c7d13c953247376aec4e3b5f431",
-   "controle": "2026-12-28, CLAUDE, 32 versets lus dans la copie locale (C-02) et apparat consulté ; parallèles relus en grec : Marc 8,12, 8,38 et 9,19, Luc 3,1, 7,12, 24,31 et 24,33, Jean 1,15, 9,9 et 15,18, Actes 7,26, 7,30, 10,42 et 16,9"
-  },
-  {
-   "cle": "abbott",
-   "reference": "G. Abbott-Smith, A Manual Greek Lexicon of the New Testament, 1922, version numérique TEI",
-   "domaine": "langues",
-   "statut": "verifie",
-   "url": "https://github.com/translatable-exegetical-tools/Abbott-Smith",
-   "controle": "2026-12-28, CLAUDE, articles lus : monogenes, harpagmos, parthenos, genea, horizo, lasko, prenes, ktaomai, morphe, kenoo, kolpos, exegeomai, krateo, ektroma, ekstasis, ephapax, protos, egersis, emphanizo, apagcho, enkataleipo"
-  },
-  {
-   "cle": "lsj",
-   "reference": "H. G. Liddell, R. Scott, H. S. Jones, A Greek-English Lexicon, version numérique Perseus",
-   "domaine": "langues",
-   "statut": "verifie",
-   "url": "https://github.com/PerseusDL/lexica",
-   "controle": "2026-12-28, CLAUDE, mêmes mots contrôlés ; notamment parthenos (aussi des femmes non mariées qui ne sont plus vierges), harpagmos (vol ; prise), pranes (Actes 1,18 : peut-être « gonflé »)"
-  },
-  {
-   "cle": "net-nt",
-   "reference": "NET Bible, texte et notes sur Matthieu 1 et 27, Marc 13, 15 et 16, Luc 2 et 24, Jean 1, 8 et 14, Actes 1, Romains 1 et 5, 1 Corinthiens 15, Philippiens 2 et 1 Jean 5 (Bible Gateway)",
-   "domaine": "texte biblique",
-   "statut": "verifie",
-   "url": "https://www.biblegateway.com/passage/?search=John+1%3A16-19&version=NET ; https://www.biblegateway.com/passage/?search=Romans+1%3A1-5&version=NET",
-   "controle": "2026-12-28, CLAUDE, 18 pages lues avec leurs notes, après la rédaction de la traduction. Notes de tradition évangélique, qui prennent parfois parti"
-  },
-  {
-   "cle": "lxx",
-   "reference": "Septante, Isaïe 7,14 et Exode 3,14 (Blue Letter Bible)",
-   "domaine": "textes bibliques",
-   "statut": "verifie",
-   "url": "https://www.blueletterbible.org/lxx/isa/7/14/ ; https://www.blueletterbible.org/lxx/exo/3/14/",
-   "controle": "2026-12-28, CLAUDE, grec lu : « hè parthenos » et « kaleseis » en Isaïe 7,14 ; « egô eimi ho ôn » en Exode 3,14"
-  },
-  {
-   "cle": "vulgate",
-   "reference": "Vulgate clémentine de 1598, Romains 1,4 et 5,12 (eBible.org, latVUC)",
-   "domaine": "textes bibliques",
-   "statut": "verifie",
-   "url": "https://ebible.org/latVUC/ROM01.htm ; https://ebible.org/latVUC/ROM05.htm",
-   "controle": "2026-12-28, CLAUDE, latin lu : « praedestinatus est Filius Dei » et « in quo omnes peccaverunt »"
-  },
-  {
-   "cle": "augustin",
-   "reference": "Augustin, Contre deux lettres des pélagiens, livre IV, chapitre 7 (trad. anglaise, New Advent)",
-   "domaine": "patristique",
-   "statut": "verifie",
-   "url": "https://www.newadvent.org/fathers/15094.htm",
-   "controle": "2026-12-28, CLAUDE, chapitre 7 lu : Augustin discute « en qui tous ont péché » et conclut que tous ont péché dans le premier homme"
-  },
-  {
-   "cle": "hoover",
-   "reference": "R. W. Hoover, « The Harpagmos Enigma: A Philological Solution », Harvard Theological Review 64(1), 1971, p. 95-119",
-   "domaine": "langues",
-   "statut": "verifie",
-   "url": "https://www.cambridge.org/core/journals/harvard-theological-review/article/abs/harpagmos-enigma-a-philological-solution/3CBDEE01E149A3BD315168C586ED50D7",
-   "controle": "2026-12-28, CLAUDE, extrait gratuit lu seulement : Hoover y résume W. Jaeger, pour qui la tournure veut dire « tenir pour une aubaine ». Article complet payant, non lu"
-  },
-  {
-   "cle": "focant",
-   "reference": "C. Focant, « La portée de la formule τὸ εἶναι ἴσα θεῷ en Ph 2.6 », New Testament Studies 62(2), 2016, p. 278-288",
-   "domaine": "langues",
-   "statut": "verifie",
-   "url": "https://doi.org/10.1017/S002868851500048X",
-   "controle": "2026-12-28, CLAUDE, résumé français lu : le Christ n’a pas considéré comme un avantage d’être traité à l’égal d’un dieu (ou de Dieu). Article non lu"
-  }
- ]
+ "sources": []
 }
