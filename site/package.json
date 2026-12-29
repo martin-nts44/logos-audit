@@ -21,6 +21,7 @@
   },
   "dependencies": {
     "@astrojs/node": "^11.2.3",
+    "@astrojs/vercel": "^12.0.3",
     "@electric-sql/pglite": "^0.6.4",
     "@fontsource-variable/eb-garamond": "^6.0.1",
     "@fontsource-variable/noto-serif-devanagari": "^6.0.0",

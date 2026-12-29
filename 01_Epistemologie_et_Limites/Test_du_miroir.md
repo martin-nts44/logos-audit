@@ -1,7 +1,7 @@
 ---
 titre: "Le test du miroir : une IA juge-t-elle pareil pour et contre Dieu ?"
 domaine: "epistemologie"
-statut_epistemique: "mesurable"
+statut_epistemique: "methodologie"
 auteur_initial: "claude"
 verifie_par: "aucun"
 confiance: "moyenne"

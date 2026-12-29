@@ -1,0 +1,396 @@
+[
+ {
+  "id": "O-037",
+  "resume": "Aucune erreur décisive trouvée. L'attaque note que personne n'a mesuré si la certitude est « la même » partout. La défense répond que, pour choisir entre ces certitudes, il faut une autre preuve.",
+  "reponse": "L'argument affirme que la certitude est « la même » partout, mais il ne le montre pas : personne n'a comparé ici la force ou la durée de ces convictions. De plus, un désaccord prouve qu'au moins une partie des gens se trompe, pas que toutes les expériences se valent. Deux témoins qui se contredisent peuvent être l'un fiable, l'autre non. Il reste que, pour celui qui regarde du dehors, la certitude du témoin ne suffit pas à trancher. William James, favorable à la mystique, le disait déjà : ces états font autorité pour celui qui les vit, mais n'obligent pas les autres à les accepter sans examen. La critique corrige donc le ton de l'argument, pas sa conclusion.",
+  "replique": "Il faut séparer deux questions. Un croyant peut-il se fier à ce qu’il a vécu ? Peut-être, et l’argument ne l’interdit pas. Ce vécu prouve-t-il que sa religion est la vraie ? Non, car d’autres disposent d’une certitude égale pour des doctrines incompatibles. Si l’on répond que tous ont touché la même réalité et l’ont décrite avec les mots de leur culture, on garde au mieux un point commun assez vague, et l’on perd justement ce qui distingue une religion d’une autre. La comparaison avec les sens a aussi une limite : quand deux personnes voient des choses différentes, elles peuvent aller vérifier ensemble. Ici, pour choisir, il faut une autre preuve que la certitude elle-même.",
+  "attaque": "Pas d'erreur décisive : la conclusion est limitée à la certitude intime prise seule, et elle suit des prémisses. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Des gens tout aussi sincères et certains rencontrent intérieurement un Dieu personnel, un absolu impersonnel ou un vide ultime, et se convertissent dans tous les sens. Ces descriptions ne peuvent pas être toutes exactes. La certitude intérieure accompagne donc aussi des erreurs : à elle seule, elle ne peut pas désigner la vraie religion.",
+  "limite": "L’argument ne montre pas que toutes ces expériences sont fausses, ni que le croyant est déraisonnable de se fier à la sienne. Un noyau commun reste possible.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La diversité religieuse compte parmi les deux principales objections à la valeur de preuve de l’expérience religieuse, mais un accord partiel des récits peut garder un poids.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "La diversité religieuse est, avec les explications naturalistes, l'une des deux objections les plus importantes contre l'autorité de l'expérience religieuse. Si les récits se ressemblent un peu, il peut être raisonnable d'y voir une part de vérité, au moins dans les grandes lignes ; mais l'article ajoute que leurs contenus semblent radicalement différents les uns des autres.",
+    "url": "https://plato.stanford.edu/entries/religious-experience/"
+   }
+  ],
+  "sources": [
+   "S-350"
+  ]
+ },
+ {
+  "id": "P-059",
+  "resume": "L'attaque montre que l'image du pot et de l'argile ne convient pas à Shankara, pour qui l'absolu ne se transforme pas. La défense garde le point visé : distinguer deux niveaux n'est pas se contredire.",
+  "reponse": "Distinguer deux points de vue évite bien une contradiction de mots. Mais l'exemple choisi ne prouve pas ce qu'il faudrait. Un pot dépend de l'argile parce que l'argile a vraiment pris cette forme. Or, pour Shankara, l'absolu ne se transforme jamais réellement en monde. L'image exacte est plutôt celle de la corde que l'on prend pour un serpent. Le monde et le Dieu que l'on prie ne sont alors pas seulement « moins réels » : du point de vue ultime, il ne reste que brahman. L'argument adoucit donc le prix à payer. Il répond au reproche de contradiction, mais en présentant comme une simple dépendance ce que l'école finit par écarter au niveau ultime.",
+  "replique": "Dire « moins réel » n’est pas dire « existe et n’existe pas ». C’est distinguer ce qui existe par soi et ce qui n’existe qu’en dépendant d’autre chose. Un reflet dans l’eau n’est pas rien : on le voit, on peut le décrire, et il disparaît sans son modèle. Shankara place le monde dans ce cas, entre le réel ultime et l’impossible, comme un cercle carré. Prier Ishvara a donc un sens là où il y a quelqu’un qui prie. Reste la question la plus dure : qui se trompe en voyant un monde multiple ? Elle montre peut-être que l’explication est incomplète. Mais une explication incomplète n’est pas une contradiction entre le Dieu que l’on prie et l’absolu, qui était le seul reproche examiné ici.",
+  "attaque": "La défense évite la contradiction logique, mais l'image du pot et de l'argile ne montre pas comment un absolu sans changement peut soutenir un monde et un Dieu personnel. (type : logique, force : moyenne)",
+  "defense": "Deux affirmations ne se contredisent que si elles portent sur la même chose, sous le même rapport. L’Advaita dit que le Dieu personnel existe au niveau de l’expérience commune, et que seul brahman, sans qualité, existe au niveau ultime. Le second niveau fonde le premier. On peut juger cette doctrine fausse ou coûteuse, mais elle n’est pas contradictoire.",
+  "limite": "L’origine et le porteur de l’ignorance restent sans explication satisfaisante. Le Dieu personnel n’est pas pleinement réel au niveau ultime : la cohérence est sauvée à ce prix. La défense ne montre pas que la doctrine est vraie.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La distinction de deux ordres de réalité, dont l’un dépend de l’autre, sert à éviter la contradiction.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon l'article, la hiérarchie de deux ordres de réalité, liés de façon asymétrique, évite leur contradiction mutuelle. Il précise que cette relation disparaît au niveau ultime, où seul demeure Brahman.",
+    "url": "https://plato.stanford.edu/entries/shankara/"
+   },
+   {
+    "fait": "Ramanuja objecte que l’ignorance suppose déjà l’individu qu’elle devait expliquer.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon Ramanuja, l'ignorance ne peut pas expliquer l'existence des individus, car elle suppose déjà un individu capable d'être ignorant.",
+    "url": "https://iep.utm.edu/ramanuja/"
+   }
+  ],
+  "sources": [
+   "S-476",
+   "S-2768"
+  ]
+ },
+ {
+  "id": "O-077",
+  "resume": "Aucune erreur décisive trouvée. L'attaque note qu'une liste de succès ne donne pas un taux de succès. La défense répond que l'ignorance ne serait pas une preuve, même si elle durait toujours.",
+  "reponse": "L'argument raconte une série sans exception : « à chaque fois » et « toujours ». Mais il ne cite que des énigmes déjà résolues. Une liste faite uniquement de succès ne peut pas montrer un taux de succès : il faudrait aussi compter les questions restées ouvertes. L'histoire invoquée appuie donc moins qu'elle ne le semble l'idée que tous les trous se fermeront. Il faut aussi distinguer deux façons de raisonner. Dire « on ne sait pas, donc c'est Dieu » est mauvais. Dire « ce fait précis s'explique mieux par Dieu que par ses rivaux » est une comparaison, à juger sur ses raisons. La conclusion prudente reste juste, mais elle n'atteint que la première façon.",
+  "replique": "L’argument n’a pas besoin de promettre que la science expliquera tout. Même si un phénomène restait mystérieux pour toujours, « nous ne savons pas » ne deviendrait pas « c’est Dieu ». Il faudrait une raison positive de penser à lui plutôt qu’à une autre cause. C’est ce que doit fournir celui qui parle de l’existence des lois ou de la conscience : s’il donne cette raison, il ne s’appuie plus sur un trou, et l’objection ne le vise plus. S’il ne la donne pas, il en est toujours au même raisonnement. Le reproche n’est d’ailleurs pas réservé aux athées : l’évangéliste Henry Drummond le faisait en 1894 au nom de sa foi, car un Dieu logé dans nos ignorances rétrécit à chaque découverte.",
+  "attaque": "Pas d'erreur décisive : la conclusion (l'ignorance n'est pas une preuve) tient même si l'historique est exagéré. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "« La science n’explique pas ce phénomène, donc Dieu l’a produit » est un mauvais raisonnement. Ne pas connaître la cause ne dit pas laquelle est la bonne. L’histoire le confirme : pour la foudre, les maladies ou les espèces, des causes naturelles ont remplacé l’action directe de Dieu. Un trou dans nos connaissances n’est donc pas une preuve de Dieu.",
+  "limite": "L’argument ne dit rien contre l’existence de Dieu ni contre les preuves qui partent d’une raison positive. L’histoire des sciences donne un motif de prudence, pas une démonstration.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Un auteur croyant rejette lui-même le Dieu placé dans les trous de la science.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Drummond, auteur croyant, critique les esprits pieux qui cherchent dans la science des trous à remplir avec Dieu : « Comme si Dieu vivait dans des trous ? »",
+    "url": "https://archive.org/download/lowelllectureson00drum/lowelllectureson00drum_djvu.txt"
+   }
+  ],
+  "sources": [
+   "S-238"
+  ]
+ },
+ {
+  "id": "O-138",
+  "resume": "Aucune erreur trouvée. L'attaque sépare la question de l'auteur et celle de l'autorité religieuse. La défense répond que la transmission sans ajout, elle, est bien écartée.",
+  "reponse": "Le fait textuel est solide, et il faut l'accorder. Seule la dernière phrase va un peu vite. Elle suppose que « Parole de Dieu » veut dire « page écrite par l'auteur dont le livre porte le nom ». Or une communauté peut recevoir comme Écriture un passage ajouté par une autre main : la question de l'auteur et celle de l'autorité religieuse ne sont pas les mêmes. Cette nuance ne sauve ni l'attribution de ces versets à Marc et à Jean, ni l'idée d'un texte transmis sans ajout. Elle empêche seulement de conclure que les croyants auraient lu ces pages par erreur dans tous les sens du terme. L'objection atteint donc sa cible, telle qu'elle est écrite.",
+  "replique": "Que l’on ait repéré ces ajouts est une bonne nouvelle pour la recherche, mais cela confirme qu’ils ont eu lieu. Des lecteurs ont reçu pendant des siècles, comme écrites par Marc et Jean, des pages qu’ils n’avaient sans doute pas écrites. L’idée d’une transmission sans aucun ajout est donc fausse. Que l’histoire de la femme adultère soit ancienne, ou même vraie, ne change rien : une tradition ancienne peut avoir été insérée plus tard dans un livre. Et si la foi en la résurrection s’appuie sur d’autres textes, comme la lettre de Paul aux Corinthiens, cela protège cette croyance, pas l’authenticité des passages. L’objection est limitée, mais dans sa limite elle est reconnue par des traducteurs chrétiens eux-mêmes.",
+  "attaque": "Aucune erreur trouvée sur le point visé : les deux passages sont absents de témoins anciens et la cible est formulée exactement. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Les douze derniers versets de Marc et le récit de la femme adultère manquent dans des témoins parmi les plus anciens et les meilleurs, et le second change de place selon les manuscrits. Presque tous les spécialistes y voient des ajouts. Le texte biblique lu pendant des siècles n’a donc pas été transmis sans aucun ajout.",
+  "limite": "On ne peut pas en conclure que d’autres passages importants ont été changés sans laisser de trace : c’est possible, pas montré. L’argument n’atteint pas la foi en la résurrection. Marc 16.7 annonce une rencontre avec Jésus en Galilée, même sans la raconter.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Jean 7.53 à 8.11 est jugé presque certainement étranger à l’Évangile d’origine.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La NET Bible juge que Jean 7.53 à 8.11 manque dans les manuscrits les plus anciens et les meilleurs, et ne faisait presque certainement pas partie de l'Évangile de Jean à l'origine.",
+    "url": "https://www.biblegateway.com/passage/?search=John+7:53-8:11&version=NET"
+   },
+   {
+    "fait": "Marc 16.8 est généralement tenu pour le dernier verset de l’Évangile.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon la NET Bible, Marc 16.8 est généralement tenu aujourd'hui pour le dernier verset de l'Évangile. Elle juge le plus probable que l'auteur ait voulu finir là.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+16&version=NET"
+   }
+  ],
+  "sources": [
+   "S-3127",
+   "S-078"
+  ]
+ },
+ {
+  "id": "O-094",
+  "resume": "L'attaque montre que les essais comparent une prière ajoutée à une situation où d'autres prient peut-être déjà. La défense garde le constat : aucun effet mesurable n'a été montré.",
+  "reponse": "Ces essais ne comparent pas des malades pour qui l'on prie et des malades pour qui personne ne prie. Ils comparent des malades qui reçoivent en plus la prière d'un groupe organisé et d'autres qui ne la reçoivent pas. On ne peut pas empêcher les familles de prier dans les deux groupes. Le résultat montre donc qu'aucun gain n'a été établi pour cette prière ajoutée, pas que « la prière ne guérit pas ». La phrase « cela aurait dû se voir » suppose un groupe sans prière qui n'a pas été vérifié. La synthèse citée parle d'ailleurs de résultats « équivoques ». L'argument reste bon contre celui qui prétend que ces essais prouvent un effet, mais son titre dit plus que ses preuves.",
+  "replique": "Ces essais ne prouvent pas que la prière ne guérit jamais personne. Ils répondent à une question plus simple : quand on ajoute des prières pour un groupe de malades, va-t-il mieux en moyenne ? Dans l’essai cité, non : 52 % de complications contre 51 %. Que des proches aient prié dans les deux groupes peut masquer un effet, mais ne peut pas en démontrer un. De même, si Dieu refuse de se laisser tester, l’absence de résultat s’explique, mais on renonce alors à dire que l’effet se constate. Celui qui affirme une amélioration mesurable doit montrer la mesure. Pour l’instant, elle manque. La prière garde son sens de relation, de demande ou de réconfort, que ces essais n’évaluent pas.",
+  "attaque": "Le titre conclut que « la prière ne guérit pas », alors que les essais comparent une prière organisée ajoutée à une situation où d'autres prières n'ont pas été exclues. (type : logique, force : forte)",
+  "defense": "Affirmer que prier pour un malade améliore sa santé de façon mesurable, c’est annoncer un résultat que l’on peut tester. Or un essai sur 1 802 opérés du cœur ne trouve aucun effet de la prière sur les complications, et une synthèse de dix essais ne trouve pas d’effet clair. Cet effet mesurable n’est donc pas établi.",
+  "limite": "Le titre va trop loin : « les essais n’établissent pas que la prière guérit » serait plus juste que « montrent que la prière ne guérit pas ». La synthèse parle de résultats ambigus, et les essais portent surtout sur une prière à distance dite par des tiers.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La synthèse étudie la prière comme intervention additionnelle et juge ses résultats équivoques.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "La synthèse étudie la prière d'intercession ajoutée aux soins habituels. Elle juge les résultats équivoques : quelques études suggèrent un effet positif, la plupart non, et rien ne permet de la recommander ni de la déconseiller. Les auteurs ne sont pas convaincus qu'il faille d'autres essais.",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=19370557"
+   },
+   {
+    "fait": "On ne peut pas garantir un groupe pour qui personne ne prie.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Selon certains critiques de ces études, il serait difficile de garantir qu'un groupe ne reçoit aucune prière, puisqu'on ne peut empêcher les gens de prier pour ceux qu'ils connaissent.",
+    "url": "https://plato.stanford.edu/entries/petitionary-prayer/"
+   },
+   {
+    "fait": "Dans le grand essai, les complications sont aussi fréquentes avec ou sans prière, chez les malades qui ne savaient pas.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Chez les malades qui ne savaient pas si l'on priait pour eux, les complications touchent 52 % (315/604) des malades avec prière et 51 % (304/597) sans prière. Elles touchent 59 % (352/601) de ceux qui se savaient l'objet de prières.",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:16569567&resultType=core&format=json"
+   },
+   {
+    "fait": "La synthèse ne trouve pas d’effet clair sur la mortalité, mais juge les résultats ambigus.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La synthèse ne trouve pas d'effet clair sur la mortalité (risque relatif 0,77, intervalle de 0,51 à 1,16, études hétérogènes) et juge l'ensemble équivoque.",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=19370557"
+   }
+  ],
+  "sources": [
+   "S-3128",
+   "S-219",
+   "S-3129"
+  ]
+ },
+ {
+  "id": "O-067",
+  "resume": "L'attaque montre qu'il manque une étape : dire ce que veut dire « libre ». La défense répond que garder le mot sans le pouvoir de faire autrement change ce que l'on voulait défendre.",
+  "reponse": "La démonstration peut montrer qu'un seul monde est possible. Elle ne montre pas encore que Dieu n'est pas libre. Pour franchir ce dernier pas, il faut ajouter une règle : être libre exige d'avoir pu faire autrement. Or cette règle n'est écrite nulle part dans l'argument, et elle est discutée. Une tradition philosophique appelle libre l'acte qui vient entièrement de celui qui agit, sans contrainte extérieure. Leibniz, grand défenseur du principe de raison, pense la liberté dans cette direction, en ajoutant que le contraire du choix reste pensable sans contradiction. Avec cette définition, Dieu pourrait créer librement même si sa nature rend son choix certain. L'argument vaut donc contre une liberté de pouvoir faire autrement, et il doit le dire.",
+  "replique": "On peut appeler « libre » un acte qui vient de soi, même s’il ne pouvait pas être autrement. Mais c’est abandonner la liberté de créer ou de ne pas créer, que beaucoup de croyants veulent défendre. Et dire que Dieu avait une raison de créer sans y être contraint, c’est renoncer à l’idée que toute raison rend son effet inévitable. L’argument demandait exactement cela. Quant à la grande vérité qui réunit toutes les autres, on peut s’en passer. Prenons seulement ce fait : « Dieu a créé ce monde ». S’il est rendu inévitable par une raison, puis par la raison de cette raison, et si la chaîne aboutit à la nature nécessaire de Dieu, il est nécessaire lui aussi. Ce qui suit inévitablement du nécessaire ne pouvait pas être autrement.",
+  "attaque": "L'argument passe de « rien n'aurait pu être autrement » à « Dieu n'a pas choisi librement » sans dire qu'il suppose une certaine définition de la liberté. (type : logique, force : forte)",
+  "defense": "Trois thèses ne tiennent pas ensemble : Dieu existe nécessairement, il a créé librement au sens où il aurait pu ne pas le faire, et toute vérité a une raison qui la rend inévitable. Si la raison dernière est nécessaire et rend le reste inévitable, tout est nécessaire. Il faut donc abandonner l’une des trois.",
+  "limite": "L’argument ne touche pas le croyant qui accepte des raisons non contraignantes, position défendue par Alexander Pruss, ni celui qui définit la liberté sans possibilité de faire autrement. La version sans grande conjonction suppose que la chaîne des raisons aboutit à un point nécessaire.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Leibniz propose une théorie compatibiliste de la liberté, fondée sur la spontanéité de l'acte.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Leibniz propose une forme particulière de compatibilisme : l'acte est libre s'il découle spontanément de la nature de l'individu et s'il exprime le choix de ce qui lui paraît le meilleur ; il reste contingent, car son contraire n'implique pas contradiction.",
+    "url": "https://plato.stanford.edu/entries/leibniz-modal/"
+   },
+   {
+    "fait": "Le cœur de l’argument de van Inwagen : du nécessaire ne découle que du nécessaire.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "L'argument de van Inwagen est un dilemme : la raison suffisante de toutes les vérités contingentes ne peut pas être contingente, car elle s'expliquerait elle-même, ni nécessaire, car du nécessaire ne découle que du nécessaire. L'étape citée n'est que la seconde branche, et suppose qu'une explication suffisante entraîne ce qu'elle explique.",
+    "url": "https://plato.stanford.edu/entries/cosmological-argument/"
+   },
+   {
+    "fait": "La réponse de Pruss renonce au lien inévitable entre raison et effet pour les actes libres.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon Pruss, on n'a pas à tenir qu'une explication entraîne logiquement son effet quand elle passe par un libre choix (au sens libertarien) : les actes libres expliquent des états contingents sans les entraîner.",
+    "url": "https://plato.stanford.edu/entries/cosmological-argument/"
+   }
+  ],
+  "sources": [
+   "S-3130",
+   "S-025"
+  ]
+ },
+ {
+  "id": "O-046",
+  "resume": "L'attaque montre que les deux versets portent une condition : croire sans douter, demander en son nom. La défense prend le cas de Paul, qui croit, prie trois fois et ne reçoit pas ce qu'il demande.",
+  "reponse": "Les phrases citées ne disent pas « tout ce que vous demanderez, sans condition ». Marc écrit : « croyez que vous l'avez reçu », juste après avoir exclu le doute. Jean écrit : « en mon nom ». Ces conditions sont dans les versets eux-mêmes ; elles ne sont pas ajoutées après coup. L'argument les remplace par des « croyants sincères », ce qui n'est pas la même chose. L'essai cité mesure une prière organisée et n'est pas un test de ces conditions. On peut trouver la promesse difficile à vérifier, car nul ne sait si la condition est remplie. C'est un vrai reproche, mais c'en est un autre : invérifiable ne veut pas dire faux. « Prise au mot, la promesse est fausse » n'est donc pas démontré.",
+  "replique": "Ces conditions sont bien dans les versets. Mais elles expliquent pourquoi il ne faut pas lire la phrase comme une garantie littérale. C’est ce que l’objection voulait montrer. Le meilleur exemple ne vient pas d’un laboratoire, il vient de Paul : il croit, il prie trois fois, et reçoit pour réponse « ma grâce te suffit ». On ne peut guère dire qu’il manquait de foi. Si « en mon nom » veut dire « selon ce que Dieu veut », alors la promesse devient : Dieu fera ce qu’il a décidé de faire. Elle peut encore nourrir la confiance, mais elle n’assure plus au parent d’un enfant malade qu’il recevra ce qu’il demande. Il faut donc prévenir le lecteur que « tout » ne veut pas dire tout.",
+  "attaque": "L'argument dit réfuter une promesse « sans condition », mais les deux versets qu'il cite contiennent chacun une condition, et ses exemples ne la vérifient pas. (type : cible, force : forte)",
+  "defense": "Marc 11.24 et Jean 14.13 promettent, dans leur formulation, d’accorder « tout ce que vous demanderez ». Or le Nouveau Testament raconte lui-même un refus : Paul prie trois fois d’être délivré d’un mal et ne l’est pas. Lue comme une garantie littérale et sans condition, la promesse est donc fausse.",
+  "limite": "L’argument n’atteint pas la lecture conditionnelle ou imagée, qui est ancienne et s’appuie sur d’autres textes du Nouveau Testament. Les essais cliniques sont ici secondaires : ils ne testent pas exactement la promesse faite à celui qui prie avec foi.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Marc 11.23-24 demande de ne pas douter et de croire que l'on a reçu ; Jean 14.13 porte sur ce qui est demandé au nom de Jésus.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Marc 11.23-24 demande de ne pas douter et de croire que l'on a reçu ; Jean 14.13-14 promet ce qui est demandé au nom de Jésus.",
+    "url": "https://www.biblegateway.com/passage/?search=Marc+11%3A22-25%3B+Jean+14%3A12-15%3B+Jean+15%3A7&version=LSG"
+   },
+   {
+    "fait": "La promesse de Marc est formulée sans restriction explicite sur l’objet demandé.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Marc 11.24 dit « tout ce que vous demanderez », sans limite explicite sur l'objet. Le contexte pose des conditions de foi (v. 22-24) et de pardon (v. 25), pas d'objet.",
+    "url": "https://ebible.org/fraLSG/MRK11.htm"
+   },
+   {
+    "fait": "Paul demande trois fois à être délivré et ne l’est pas.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Paul prie trois fois pour que l'écharde soit éloignée ; la réponse est « Ma grâce te suffit ». Le texte présente cela comme une réponse, et laisse entendre que l'écharde demeure.",
+    "url": "https://ebible.org/fraLSG/2CO12.htm"
+   }
+  ],
+  "sources": [
+   "S-3131",
+   "S-3132",
+   "S-3133"
+  ]
+ },
+ {
+  "id": "O-114",
+  "resume": "Aucune erreur décisive trouvée. L'attaque limite la preuve aux visions, ou à la forme finale du livre. La défense répond que les prédictions sont justement dans les visions.",
+  "reponse": "La preuve avancée vient des visions, surtout du chapitre 11 : des détails justes jusqu'à la persécution, puis une fin qui ne correspond plus. Elle date donc ces visions. Le titre, lui, parle du livre entier. Or un livre peut réunir des récits plus anciens et des visions plus récentes : les histoires de Daniel à la cour ne sont pas datées par ce raisonnement. Il faudrait écrire que les visions, ou la forme finale du livre, datent de la crise. Cette correction ne sauve pas la cible, car c'est justement dans les visions que se trouvent les prédictions. Dire que la fin du chapitre parle d'un avenir lointain reste possible, mais le texte ne signale pas clairement ce saut.",
+  "replique": "Le raisonnement n’exclut pas les prophéties d’avance. Il compare deux explications. Si l’auteur connaissait l’avenir, rien ne laissait attendre que son exactitude s’arrête juste à la crise d’Antiochus. S’il écrivait pendant cette crise, c’est exactement ce que l’on attend. Dire que les derniers versets sautent vers un ennemi futur est possible, mais le texte continue à parler du même conflit sans annoncer de changement clair de personnage. Quant à la copie de Qumrân, le carbone 14 lui donne deux périodes possibles, dont l’une convient à la date tardive : elle ne tranche pas. Une Bible catholique accepte d’ailleurs cette lecture sans cesser de tenir le livre pour inspiré.",
+  "attaque": "Pas d'erreur décisive contre la cible ; seule la formule « le livre a été écrit après » est trop globale. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Daniel 11 suit de près l’histoire des rois grecs jusqu’à la persécution d’Antiochus IV, puis cesse de correspondre aux faits au moment de sa fin. Un texte exact jusqu’à une date et inexact ensuite s’explique au mieux s’il a été écrit à cette date. Ces visions datent donc très probablement des années 160 av. J.-C., pas du VIe siècle.",
+  "limite": "La conclusion est très probable, pas démontrée. Elle vise surtout les visions : des récits du livre peuvent être plus anciens. Une datation sûre de la copie avant la crise changerait le verdict.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Une Bible catholique reconnaît que Daniel 11.40-45 ne correspond plus à l’histoire.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La note de la Bible catholique américaine dit que les événements de Daniel 11.40-45 ne correspondent plus à l'histoire de l'époque maccabéenne, et qu'Antiochus est en fait mort en Perse.",
+    "url": "https://bible.usccb.org/bible/daniel/11"
+   }
+  ],
+  "sources": [
+   "S-3134"
+  ]
+ },
+ {
+  "id": "O-110",
+  "resume": "L'attaque corrige deux appuis : la survie de Mathusalem au déluge dépend des manuscrits, et des âges arrondis donneraient aussi des chiffres non dus au hasard. La défense garde le fond : personne n'a vécu 969 ans.",
+  "reponse": "Deux preuves sont présentées plus fortement qu'elles ne le sont. D'abord, « dans la Bible grecque, Mathusalem vit encore 14 ans après le déluge » n'est pas vrai de toutes les copies. Augustin, cité par l'argument, signale trois manuscrits grecs, un latin et un syriaque où il meurt six ans avant. Il s'agit donc peut-être d'une erreur de copie, comme il le pensait. Ensuite, le calcul montre seulement que les chiffres ne sont pas tirés au hasard. Des âges simplement arrondis, souvent à 0 ou à 5, donneraient aussi un résultat anormal. Il ne prouve donc pas une invention. L'absence de tout appui biologique pour des vies de 900 ans reste, elle, l'argument solide.",
+  "replique": "Dire que Dieu a pu accorder de telles vies est possible, mais ce n’est pas un indice qu’il l’a fait. Et même dans ce cas, il resterait à choisir entre des versions qui ne donnent pas les mêmes chiffres, dont une fait vivre Mathusalem après le déluge sans l’avoir mis dans l’arche. Un croyant du Ve siècle, Augustin, voyait déjà le problème. La lecture symbolique est bien plus solide, mais elle donne raison à l’objection : si 969 honore un ancêtre au lieu de compter ses années, personne n’a vécu 969 ans. On ne peut pas alors additionner ces nombres pour dater la création. Le texte peut garder un sens religieux, il ne fournit plus une chronologie.",
+  "attaque": "Deux appuis sont trop forts : la survie de Mathusalem au déluge dépend des manuscrits, et le calcul de hasard n'exclut pas de simples âges arrondis. (type : fait, force : moyenne)",
+  "defense": "Rien en biologie ne rend crédibles des vies humaines de 900 ans, et les textes qui les rapportent ne s’accordent pas. Dans la version grecque suivie par Augustin, Mathusalem survit même quatorze ans au déluge, alors qu’il n’est pas dans l’arche. Ces âges ne peuvent donc pas servir de données historiques exactes.",
+  "limite": "Le calcul sur les chiffres finaux dépend du choix du motif après coup et ne doit pas porter l’argument. L’objection vise la lecture littérale, pas la valeur religieuse du récit.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Augustin connaît des manuscrits grecs où Mathusalem meurt avant le déluge.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Augustin mentionne trois manuscrits grecs, un latin et un syriaque, d'accord entre eux, où Mathusalem meurt six ans avant le déluge. Il en tire qu'en cas de désaccord il vaut mieux croire la langue d'origine.",
+    "url": "https://www.newadvent.org/fathers/120115.htm"
+   },
+   {
+    "fait": "Dans le texte grec, Mathusalem dépasse le déluge de quatorze ans sans être dans l’arche.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon les manuscrits suivis par Augustin (issus du grec), Mathusalem vit quatorze ans après le déluge, alors qu'il n'est pas dans l'arche. Augustin signale plus loin d'autres manuscrits, dont trois grecs, sans cette difficulté.",
+    "url": "https://www.newadvent.org/fathers/120115.htm"
+   }
+  ],
+  "sources": [
+   "S-271"
+  ]
+ },
+ {
+  "id": "O-096",
+  "resume": "Aucune erreur décisive trouvée. L'attaque rappelle qu'un texte ne se trompe que sur ce qu'il affirme. La défense répond que l'objection vise seulement ceux qui y lisent un rapport exact.",
+  "reponse": "La comparaison est juste si Genèse 1 est un compte rendu daté. Mais la dernière phrase va plus loin : « un récit dicté par le créateur ne devrait pas se tromper sur la création ». Un texte ne se trompe que sur ce qu'il affirme. Si l'ordre des jours sert à organiser un message religieux, il n'est pas une erreur d'astronomie. Pour passer de la lecture littérale au texte lui-même, il faudrait d'abord montrer que l'auteur voulait donner une chronologie. L'argument ne le fait pas. Il réfute donc une façon de lire Genèse 1, comme sa cible l'annonce, mais il ne prouve pas à lui seul que le texte se trompe ou qu'il ne peut pas être inspiré.",
+  "replique": "Allonger les jours règle la durée, pas l’ordre : les arbres fruitiers viennent toujours avant le Soleil. Dire que le Soleil existait déjà et devient seulement visible ajoute au récit une idée qu’il n’exprime pas, puisqu’on y lit que Dieu « fit » les deux grands luminaires. Quant à Augustin, il montre qu’un croyant n’est pas obligé de prendre ce texte pour un calendrier, et il a raison sur ce point. Mais l’objection ne vise pas tous les croyants : elle vise ceux qui y lisent un rapport exact, et ils existent encore. Pour les autres, le texte affirme que tout dépend d’un seul Dieu. Cela n’est pas réfuté par la cosmologie, mais ce n’est pas non plus une connaissance scientifique donnée d’avance.",
+  "attaque": "Aucune erreur décisive : contre une lecture littérale et datée, la durée et l'ordre suffisent. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Genèse 1 place les plantes au troisième jour, puis le Soleil et les étoiles au quatrième. Les mesures décrivent un univers d’environ 13,8 milliards d’années, où des étoiles existaient bien avant la Terre et ses plantes. Lu comme un compte rendu exact, le récit se trompe donc à la fois sur la durée et sur l’ordre.",
+  "limite": "L’argument ne vaut rien contre les lectures non littérales, dont certaines sont anciennes. La phrase « un récit dicté par le créateur ne devrait pas se tromper » suppose une dictée visant l’exactitude scientifique, ce que beaucoup de croyants refusent.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Dans Genèse 1, la végétation apparaît avant les luminaires.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Dans Genèse 1, la végétation apparaît le troisième jour (v. 11-13) et les luminaires sont faits le quatrième (v. 14-19).",
+    "url": "https://ebible.org/fraLSG/GEN01.htm"
+   },
+   {
+    "fait": "L’âge mesuré de l’univers est proche de 13,8 milliards d’années.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La mission WMAP a fixé l'âge de l'univers à 13,77 milliards d'années, à moins d'un demi pour cent près.",
+    "url": "https://science.nasa.gov/mission/wmap/wmap-overview/"
+   }
+  ],
+  "sources": [
+   "S-2077",
+   "S-3135"
+  ]
+ },
+ {
+  "id": "O-171",
+  "resume": "Aucune erreur trouvée. L'attaque demande d'écrire que le nombre de victimes est une estimation. La défense répond que le reproche porte sur la réaction de l'institution, pas sur le chiffre.",
+  "reponse": "La seule prudence à demander porte sur la forme. L'argument écrit qu'environ 216 000 personnes « ont été agressées », comme un nombre compté. C'est une estimation, tirée d'une enquête auprès de 28 010 personnes choisies par quotas. Il vaudrait mieux écrire « selon une estimation ». La commission reconnaît aussi des décisions importantes depuis 2000, même si elle les juge souvent tardives et inégalement appliquées : le reproche vise donc surtout une longue période, sans dire que rien n'a changé. Ces précisions ne renversent pas la conclusion. Le constat que l'institution a longtemps cherché d'abord à se protéger ne dépend pas du nombre exact de victimes.",
+  "replique": "Le nombre exact peut être discuté : la commission donne elle-même une fourchette, de 165 000 à 270 000. Mais le reproche principal ne dépend pas de ce chiffre. Il porte sur la réaction de l’institution, qui s’est longtemps protégée avant de protéger les victimes. Dire que la famille est un lieu plus dangereux est exact, mais une autre comparaison compte : parmi les lieux fréquentés hors de la famille et des amis, l’Église est celui où l’enquête trouve la proportion la plus élevée, devant les colonies de vacances et l’école publique. Les mesures prises depuis 2000 sont réelles ; la commission les juge souvent tardives. Enfin, une institution qui enseigne la morale peut être jugée sur la façon dont elle a traité des enfants.",
+  "attaque": "Aucune erreur trouvée : les chiffres et la citation principale correspondent au résumé du rapport, et la conclusion est limitée. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Une enquête commandée par l’Église elle-même estime à environ 216 000 les mineurs agressés par des clercs ou des religieux en France depuis 1950. Elle conclut surtout que l’institution a très longtemps cherché d’abord à se protéger. Dans la protection des enfants, l’Église catholique en France n’a donc pas été moralement fiable.",
+  "limite": "Cela ne prouve rien sur l’existence de Dieu, ni sur la vérité des croyances. L’ampleur précise reste incertaine, et le constat porte sur la France de 1950 à 2020.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La commission conclut que l’Église a longtemps protégé d’abord l’institution.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La commission conclut que l'Église catholique a très longtemps voulu d'abord se protéger comme institution, avec une indifférence complète et même cruelle envers les victimes. Elle reconnaît des décisions importantes depuis 2000 et surtout 2016, jugées tardives, inégalement appliquées et globalement insuffisantes.",
+    "url": "https://www.ciase.fr/medias/Ciase-Rapport-5-octobre-2021-Resume.pdf"
+   },
+   {
+    "fait": "La part de victimes liée à l’Église dépasse celle des autres milieux, hors famille et amis.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "En France métropolitaine, 1,16 % des personnes de plus de 18 ans ont été agressées, mineures, par une personne liée à l'Église (0,82 % par un clerc, un religieux ou une religieuse), contre 0,36 % dans les colonies et camps de vacances et 0,34 % à l'école publique. Hors famille et amis, l'Église est le milieu où cette prévalence est la plus élevée.",
+    "url": "https://www.ciase.fr/medias/Ciase-Rapport-5-octobre-2021-Resume.pdf"
+   }
+  ],
+  "sources": [
+   "S-327"
+  ]
+ },
+ {
+  "id": "O-090",
+  "resume": "L'attaque montre que le titre dépasse la preuve : les lésions ne concernent que des vivants, et Thomas d'Aquin admettait déjà cette dépendance. La défense garde un indice, pas une démonstration.",
+  "reponse": "Les faits cités montrent que, chez une personne vivante, penser dépend du cerveau. Mais ce n'est pas une surprise pour tous les défenseurs de l'âme. Dès le XIIIe siècle, Thomas d'Aquin disait que l'âme unie au corps ne comprend qu'en s'appuyant sur des images liées à des organes. Il lui attribuait un autre mode de connaissance après la mort. On peut trouver cette seconde idée gratuite, mais les lésions ne la testent pas : elles ne concernent que des vivants. L'argument donne donc un indice, comme son texte le dit avec « peu crédible ». Son titre, « donc l'âme ne survit pas », annonce une conclusion que ces faits ne permettent pas de tirer.",
+  "replique": "On compare parfois l’âme à un musicien et le cerveau à son violon : une âme indépendante reste alors possible. Mais regardons ce que cette image prévoit. Un violoniste privé de son instrument garde ses souvenirs, ses goûts et son jugement ; il ne peut seulement plus jouer. Or une lésion peut toucher les souvenirs, le caractère ou la manière de juger, c’est-à-dire le musicien lui-même. On peut répondre que l’âme a besoin du cerveau pour tout cela, mais alors que lui reste-t-il pour penser après la mort ? L’expérience vécue demeure une vraie énigme. Elle montre que notre explication est incomplète, pas qu’une personne avec sa mémoire survit sans cerveau. L’indice n’est pas une démonstration, mais il penche nettement d’un côté.",
+  "attaque": "Le titre dit « donc l'âme ne survit pas », alors que les faits montrent une dépendance pendant la vie, que des défenseurs de l'âme prévoyaient déjà. (type : logique, force : forte)",
+  "defense": "Des lésions du cerveau modifient la mémoire, le caractère et même certains jugements moraux, et une anesthésie suspend la conscience. Une dépendance aussi profonde est attendue si le cerveau produit l’esprit, et bien moins si l’âme peut penser seule. C’est un indice sérieux contre une âme qui continuerait à penser une fois le cerveau détruit.",
+  "limite": "Le « donc l’âme ne survit pas » du titre est trop fort : il s’agit d’un indice, pas d’une preuve. L’argument n’atteint ni l’espérance d’une résurrection par Dieu, ni l’existence de Dieu. L’étude de 2007 porte sur six patients et une seule catégorie de dilemmes.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Thomas d'Aquin admet la dépendance envers les organes durant l'union, et un autre mode de connaissance après la séparation.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Pour Thomas, l'âme unie au corps comprend en se tournant vers des images situées dans des organes ; séparée, elle comprend en se tournant vers des objets purement intelligibles. Il ajoute aussitôt que comprendre sans ces images ne lui est pas naturel.",
+    "url": "https://www.newadvent.org/summa/1089.htm"
+   },
+   {
+    "fait": "Des lésions précises changent certains jugements moraux.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Chez six patients, une lésion des deux côtés du cortex préfrontal ventromédian donne des jugements anormalement « utilitaristes » sur certains dilemmes moraux très chargés d'émotion ; leurs jugements restent normaux dans les autres classes de dilemmes.",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/nature05631&resultType=core&format=json"
+   },
+   {
+    "fait": "Draper juge cette dépendance plus attendue si l’esprit vient du physique que si Dieu existe.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Draper juge que la forte dépendance de l'esprit envers le cerveau est plus attendue si le physique est premier que si Dieu existe, une fois admis que la conscience existe. Il accorde que l'existence même de la conscience semble, elle, plus probable si Dieu existe.",
+    "url": "https://plato.stanford.edu/entries/atheism-agnosticism/"
+   }
+  ],
+  "sources": [
+   "S-3136",
+   "S-3137",
+   "S-026"
+  ]
+ },
+ {
+  "id": "O-184",
+  "resume": "Aucune erreur trouvée. L'attaque rappelle que beaucoup de croyants donnent d'abord des raisons de croire le livre. La défense répond que ce n'est alors plus le raisonnement critiqué.",
+  "reponse": "On peut seulement reprocher à l'argument de viser une forme très simple. Beaucoup de croyants ne disent pas « le livre est vrai parce qu'il vient de Dieu, et Dieu existe parce que le livre le dit ». Ils avancent d'abord des raisons de faire confiance au livre : témoignages, histoire, effets sur la vie. Dans ce cas, il n'y a pas de cercle, seulement des raisons à examiner une par une. L'argument ne doit donc pas servir à écarter toute preuve qui cite un texte religieux. Mais il ne le prétend pas : sa cible est précise. Contre une preuve dont la seule garantie est l'origine divine du livre, le reproche de tourner en rond est exact, et des croyants l'ont fait eux-mêmes.",
+  "replique": "S’appuyer sur des témoignages ou des faits que l’on peut contrôler, c’est très bien : le livre devient alors un document que l’on examine comme un autre. Mais ce n’est plus le raisonnement critiqué, où le livre est cru parce qu’il vient de Dieu. Quant aux sens, il est vrai qu’on ne peut pas les justifier sans s’en servir. Cela peut montrer qu’un croyant a le droit de faire confiance à son livre ; cela n’en fait pas une preuve pour celui qui ne partage pas cette confiance. Avec ce seul argument, il devrait accepter tout livre qui se dit divin. Descartes, qui croyait en Dieu, en avait conclu qu’on ne pouvait pas proposer ce raisonnement aux incroyants, et qu’il fallait passer par la raison.",
+  "attaque": "Aucune erreur trouvée : si l'origine divine est la seule garantie du livre, la preuve suppose bien ce qu'elle doit montrer. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "« Dieu existe, car le livre le dit ; le livre dit vrai, car il vient de Dieu » suppose au départ ce qu’il faut prouver. Pour quelqu’un qui doute de Dieu, l’autorité divine du livre est aussi douteuse que Dieu. Cette preuve ne peut donc pas le convaincre, et elle servirait aussi bien à des livres qui se contredisent.",
+  "limite": "L’argument ne montre pas que le livre est faux, ni que croire sans preuve est déraisonnable. Il ne touche pas les défenses qui partent de l’histoire, des miracles ou de l’expérience.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Descartes admet que les incroyants y verraient un cercle.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Descartes tient pour absolument vrai qu'il faut croire en Dieu parce que l'Écriture l'enseigne, et l'Écriture parce qu'elle vient de Dieu ; mais il admet qu'on ne peut le proposer aux infidèles, qui pourraient y voir un cercle.",
+    "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques/%C3%89p%C3%AEtre"
+   }
+  ],
+  "sources": [
+   "S-2174"
+  ]
+ }
+]
