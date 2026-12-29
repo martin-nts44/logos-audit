@@ -1,0 +1,323 @@
+[
+ {
+  "id": "O-002",
+  "resume": "L'attaque sépare « ce monde est possible » et « Dieu pouvait l'obtenir ». La défense répond par les bienheureux au ciel et par Dieu lui-même, libres sans pouvoir mal agir.",
+  "reponse": "« Ce monde est possible » ne veut pas dire « Dieu peut l'obtenir ». Imaginons deux joueurs qui doivent choisir la même carte : la partie gagnée est possible, mais aucun des deux ne peut la garantir seul. Si un choix est vraiment libre, Dieu non plus ne peut pas en fixer le résultat sans le supprimer. Il se peut donc que, dans chaque monde sans faute, quelqu'un aurait mal choisi. L'argument ne marche que si l'on peut être libre tout en recevant d'avance un caractère toujours bon. Or c'est justement ce que refusent ceux qu'il vise. Reste sa meilleure pointe : si Dieu est libre sans pouvoir mal agir, pourquoi pas nous ? On peut répondre que nul n'a donné à Dieu son caractère, mais ce point reste discuté.",
+  "replique": "Dire que ce monde était hors de portée de Dieu est une hypothèse, pas un résultat. Richard Otte, qui défend cette voie, écrit qu'il n'a pas montré qu'elle est logiquement possible, seulement que nous ne pouvons pas l'exclure. Le croyant rencontre surtout une difficulté chez lui : selon la doctrine classique, les bienheureux au ciel ne pèchent plus, et Dieu ne peut pas mal agir. Ou bien ils sont libres au sens qui compte, et une liberté sans faute est possible ; ou bien ils ne le sont pas, et cette liberté n'est pas un bien si précieux qu'il faille accepter tant de mal pour elle. On peut répondre que le ciel suppose une vie de choix risqués. Il reste alors à dire pourquoi Dieu, bon sans être passé par là, ne pouvait pas donner cette bonté.",
+  "attaque": "L'argument passe de « ce monde est possible » à « un tout-puissant pouvait le créer ». Ce pas ne tient que si Dieu peut fixer un choix libre, ce que la défense visée refuse. (type : logique, force : forte)",
+  "defense": "Un monde où chacun choisit toujours librement le bien est possible : Plantinga lui-même l'accorde à Mackie. Pour excuser Dieu de ne pas l'avoir créé, il faut soutenir en plus que ce monde lui était inaccessible. Or cela n'est pas démontré. Et la foi classique décrit déjà des êtres libres qui ne font jamais le mal : Dieu et les bienheureux au ciel. Le libre arbitre seul n'explique donc pas le mal moral.",
+  "limite": "L'argument ne prouve pas de contradiction. Si la liberté exige que rien ne fixe le choix, Dieu ne peut pas garantir ce monde, et une simple possibilité suffit à une défense. Ce qui tient : le libre arbitre seul n'est pas une explication complète.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Dans la conception libertarienne de la liberté, même un tout-puissant ne peut pas faire que quelqu'un choisisse librement le bien.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Dans la conception libertarienne, où un choix libre n'est fixé par rien d'avance, même un tout-puissant ne peut pas faire que quelqu'un choisisse librement le bien. Tooley ajoute que cela n'excuse Dieu que si cette liberté-là vaut mieux qu'une liberté compatible avec le déterminisme, ce qui reste à rendre plausible.",
+    "url": "https://plato.stanford.edu/entries/evil/"
+   },
+   {
+    "fait": "Otte reconnaît ne pas avoir montré qu'il est logiquement possible que tous les mondes moralement parfaits soient inaccessibles ; il ajoute que nous ne pouvons pas l'exclure.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Otte n'a pas montré qu'il est logiquement possible que tous les mondes moralement parfaits soient inaccessibles ; il dit que nous ne pouvons pas l'exclure. Il en conclut pourtant que la défense par le libre arbitre réussit, faute de base pour affirmer que Dieu ne pourrait avoir aucune raison de permettre le mal.",
+    "url": "https://people.ucsc.edu/~otte/articles/otte.twd.pdf"
+   }
+  ],
+  "sources": [
+   "S-160",
+   "S-166"
+  ]
+ },
+ {
+  "id": "O-031",
+  "resume": "L'attaque rappelle que l'étude porte sur 33 sociétés modernes et que l'auteur ne tranche pas pour un dieu créateur ancien. La défense vise un Dieu qui cherche une relation, pas un créateur lointain.",
+  "reponse": "Les 39 % et 15 % décrivent 33 sociétés connues à l'époque moderne. Ils ne disent pas quelle part des humains ignorait Dieu il y a 50 000 ans. Pour remonter si loin, les auteurs font un calcul sur un arbre de parenté entre peuples ; aucune croyance n'est lue directement. Ils concluent à l'absence de dieux actifs chez les premiers humains, mais ne tranchent pas pour un dieu créateur. L'argument va donc trop vite quand il parle d'humains sans aucune idée de Dieu. Sa dernière étape est aussi discutable : un Dieu patient peut se faire connaître par étapes et juger chacun selon ce qu'il pouvait savoir. La difficulté demeure pour ceux qui attendent une relation claire avec Dieu dès le début.",
+  "replique": "L'étude laisse ouverte la présence d'un dieu créateur très ancien, mais d'un créateur qui n'agit pas dans la vie des hommes. Or l'objection vise un Dieu qui cherche une relation. Il est vrai que la reconstitution est indirecte ; mais elle va dans le sens de ce que l'on observe : dans les sociétés étudiées, un créateur actif n'apparaît que dans 15 % des cas. Dire que Dieu jugera avec indulgence ceux qui ne pouvaient pas le connaître répond à une question de justice. Cela ne répond pas à la question posée : pourquoi un Dieu qui désire être connu aurait-il laissé des générations sans même l'idée de lui ? Le croyant peut l'expliquer par un but caché, mais ce n'est pas ce qu'on attendait au départ.",
+  "attaque": "Les pourcentages décrivent 33 sociétés étudiées à l'époque moderne ; ils ne mesurent pas ce que tous les humains ont cru pendant des dizaines de milliers d'années. (type : fait, force : moyenne)",
+  "defense": "Une étude de 33 sociétés de chasseurs-cueilleurs conclut que des dieux ou des ancêtres actifs dans la vie des hommes étaient absents chez les premiers humains. Si c'est exact, beaucoup d'humains n'ont pas connu un Dieu proche, faute de l'idée et sans rien refuser. Cela s'accorde mal avec un Dieu qui voudrait dès le début une relation consciente avec chacun. C'est un indice, pas une preuve.",
+  "limite": "Les pourcentages décrivent des sociétés récentes, pas la préhistoire. On ne peut ni dater ni mesurer cette absence. Elle ne touche pas un Dieu pour qui une relation peut exister sans idée claire de lui.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "L'étude conclut que les esprits des ancêtres et les dieux suprêmes actifs étaient absents chez les premiers humains : c'est une reconstruction, et elle va dans le sens de l'argument.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "D'après la reconstruction des auteurs, les ancêtres actifs et les grands dieux actifs dans les affaires humaines étaient absents chez l'ancêtre commun des chasseurs-cueilleurs actuels. « Actifs » vaut pour les deux : le culte des ancêtres en général et l'idée d'un dieu créateur restent indécis. Pour les ancêtres actifs, l'absence n'est statistiquement nette que sur l'un des deux arbres utilisés.",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4958132/"
+   },
+   {
+    "fait": "L'étude conclut à l'absence, chez les premiers humains, d'ancêtres ou de grands dieux actifs dans les affaires humaines.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "L'étude conclut, d'après ses reconstructions, à l'absence d'ancêtres ou de grands dieux actifs dans les affaires humaines chez les premiers humains, c'est-à-dire chez l'ancêtre commun des chasseurs-cueilleurs actuels. C'est un calcul fait à partir de 33 sociétés, pas une observation.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4958132/"
+   },
+   {
+    "fait": "Elle laisse possible la croyance en un créateur unique, mais inactif ; 39 % des sociétés ont un grand dieu et 15 % un grand dieu actif.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Sur la croyance en un créateur unique et inactif, les résultats sont indécis : une méthode (maximum de vraisemblance) ne tranche pas, l'autre (parcimonie) conclut à l'absence. Les auteurs parlent d'une présence « possible ». Dans leur échantillon de 33 sociétés, 39 % ont un grand dieu et 15 % un grand dieu actif.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4958132/"
+   }
+  ],
+  "sources": [
+   "S-190",
+   "S-3086"
+  ]
+ },
+ {
+  "id": "O-149",
+  "resume": "L'attaque accorde trois faits mais refuse le passage de « pas écrit en toutes lettres » à « pas enseigné ». La défense limite sa conclusion : c'est une déduction, pas une phrase de la Bible.",
+  "reponse": "L'argument a raison sur trois faits : le mot n'y est pas, 1 Jean 5.7 est un ajout, et aucun passage n'expose la doctrine en entier. Mais un mot tardif peut résumer une idée ancienne. Le Nouveau Testament affirme un seul Dieu, appelle le Fils « mon Dieu » par la bouche de Thomas (Jean 20.28) et le plus ancien texte de Jean 1.18 semble dire « Dieu, l'unique ». Il baptise au nom du Père, du Fils et du Saint Esprit (Matthieu 28.19). La doctrine cherche à tenir ces phrases ensemble, sans s'appuyer sur le verset ajouté. Pour conclure qu'elle n'est pas dans la Bible, il faudrait montrer que cette déduction est mauvaise, pas seulement qu'elle est une déduction. En revanche, l'argument touche bien celui qui dit que la Trinité y est écrite clairement.",
+  "replique": "Le Nouveau Testament donne bien une place unique au Fils et nomme ensemble le Père, le Fils et l'Esprit. Mais nommer trois n'est pas dire qu'ils sont un seul Dieu en trois personnes égales. Les premiers lecteurs le montrent : selon l'historien des doctrines Dale Tuggy, aucun théologien des trois premiers siècles ne croyait à un Dieu unique contenant trois personnes également divines. Origène, au IIIe siècle, écrit que le Fils est moindre que le Père. Si la doctrine se lisait clairement dans le texte, ce long silence serait surprenant. On peut soutenir qu'elle est la meilleure façon d'assembler les passages. C'est alors une conclusion tirée de la Bible, pas une phrase de la Bible.",
+  "attaque": "« Pas énoncé en toutes lettres » ne donne pas « pas enseigné » : une doctrine peut être déduite de plusieurs passages. (type : logique, force : moyenne)",
+  "defense": "Aucun passage de la Bible n'énonce un seul Dieu en trois personnes égales. Le verset le plus proche, dans 1 Jean 5.7, est un ajout tardif. Les théologiens chrétiens des trois premiers siècles, qui lisaient ces textes, n'en tiraient pas cette doctrine : beaucoup plaçaient le Fils au-dessous du Père. La Trinité est donc une interprétation postérieure, pas un enseignement explicite de la Bible.",
+  "limite": "L'argument ne montre pas que la Trinité est fausse, ni qu'elle contredit la Bible. « Pas énoncée » tient ; « pas du tout présente », non. Tuggy défend lui-même une lecture unitarienne, et d'autres historiens insistent davantage sur la continuité.",
+  "propositions": [
+   "R-02"
+  ],
+  "controles": [
+   {
+    "fait": "Le Nouveau Testament ne contient pas de doctrine trinitaire explicite, mais beaucoup de théologiens pensent qu'on peut la déduire.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Le Nouveau Testament ne contient pas de doctrine trinitaire explicite. Beaucoup de théologiens pensent qu'on peut l'en déduire ; d'autres chrétiens admettent que non et s'appuient sur l'autorité de l'Église. À part : en Jean 20.28 le grec porte bien « ὁ κύριός μου καὶ ὁ θεός μου », dit « à lui » (Jésus) ; trois versets plus loin, le but annoncé est de croire que Jésus est « le Christ, le Fils de Dieu ».",
+    "url": "https://plato.stanford.edu/entries/trinity/trinity-history.html"
+   },
+   {
+    "fait": "Selon Tuggy, aucun théologien des trois premiers siècles n'était trinitaire au sens d'un Dieu unique contenant trois personnes également divines.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon Tuggy, aucun théologien des trois premiers siècles n'était trinitaire au sens d'un Dieu unique en trois personnes également divines. Il note aussi que Jésus était alors couramment appelé « Dieu », mais pas au sens du seul vrai Dieu, et que son culte n'était pas nouveau.",
+    "url": "https://plato.stanford.edu/entries/trinity/trinity-history.html"
+   }
+  ],
+  "sources": [
+   "S-1018"
+  ]
+ },
+ {
+  "id": "O-099",
+  "resume": "L'attaque rappelle que le rasoir ne sert qu'à explications égales. La défense garde un désavantage de départ pour une hypothèse très précise, selon Paul Draper.",
+  "reponse": "Le rasoir ne sert qu'entre deux hypothèses qui expliquent aussi bien. Ici, on compare un Dieu très précis à une phrase très large : « le monde physique est premier ». Une phrase large risque moins d'être fausse, mais elle dit aussi très peu : ni pourquoi il y a un monde, ni pourquoi il a ces lois. Si on la complète pour qu'elle l'explique, elle perd son avantage. L'égalité supposée est donc justement ce que le croyant conteste. Richard Swinburne juge même qu'un seul être sans limites est une idée simple. Enfin, le rasoir aide à choisir, il ne prouve pas une absence. L'argument garde une force réelle contre celui qui admet que les indices se valent : partir d'un Dieu très défini a un coût.",
+  "replique": "« Sans limites » tient en deux mots, mais l'hypothèse contient beaucoup : un esprit sans corps, qui sait tout, peut tout, et dont les choix sont parfaitement bons. Chaque point est une façon de plus de se tromper. L'idée que le monde physique vient avant les esprits prend, elle, peu de risques. Le philosophe Paul Draper en tire une conclusion mesurée : si l'ensemble des indices ne favorise pas Dieu, son existence n'est pas à égalité avec son absence, elle est nettement moins probable. Le croyant a donc raison de dire que tout se joue aussi sur les indices. Mais c'est à lui de montrer qu'ils penchent assez en faveur de Dieu pour compenser ce départ moins favorable.",
+  "attaque": "L'argument compare une hypothèse très précise (un Dieu parfait) à une idée très générale (« le monde physique est premier »), sans compter le prix de cette généralité : elle prédit très peu. (type : logique, force : moyenne)",
+  "defense": "À indices égaux, l'hypothèse qui affirme le moins est la plus probable. Dire que le monde physique existait avant tout esprit laisse presque tout ouvert. Dire qu'il existe un esprit tout-puissant, omniscient et parfaitement bon est bien plus précis. Si les indices ne favorisent pas ce Dieu, il est donc improbable, et pas à une chance sur deux. L'argument vise ce Dieu précis, pas toute divinité.",
+  "limite": "Aucune mesure de la simplicité ne fait l'accord, et l'égalité des indices est une prémisse contestée. Le rasoir seul ne prouve pas l'absence de Dieu.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "L'argument de Draper part du cas où les indices sont ambigus ou absents ; il conclut alors que le théisme est très probablement faux.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Draper soutient que, même si les indices sont ambigus ou absents, le théisme est très probablement faux, parce que sa probabilité de départ serait très basse. Tout repose sur cette probabilité de départ. La version détaillée vise le Dieu tout-puissant, omniscient et parfaitement bon, et non toute forme de théisme.",
+    "url": "https://plato.stanford.edu/entries/atheism-agnosticism/"
+   },
+   {
+    "fait": "L'argument de Draper a deux prémisses contestées : les indices ne favorisent pas le Dieu parfait, et l'hypothèse d'une source physique est bien plus probable au départ.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Les deux seules prémisses discutées, selon Draper, sont : l'ensemble des indices ne favorise pas le Dieu parfait par rapport à une source physique de l'esprit ; et cette seconde hypothèse est bien plus probable au départ. Cela ne montre pas que l'hypothèse physique soit probable en elle-même.",
+    "url": "https://plato.stanford.edu/entries/atheism-agnosticism/"
+   }
+  ],
+  "sources": [
+   "S-026"
+  ]
+ },
+ {
+  "id": "O-006",
+  "resume": "L'attaque demande si nous verrions la raison au cas où elle existerait, et signale que Rowe a changé d'argument en 1996. La défense montre le prix : ne plus savoir quand il faut empêcher un mal.",
+  "reponse": "De « je ne vois pas de raison », on ne peut passer à « il n'y en a pas » que si l'on verrait la raison au cas où elle existerait. Ne voir aucun microbe à l'œil nu ne prouve pas qu'une aiguille est stérile. Or l'écart entre notre savoir et celui d'un être omniscient rend cette condition douteuse. William Rowe a d'ailleurs abandonné en 1996 cette version de son argument, pour une autre fondée sur un calcul de probabilité. Ce changement ne prouve pas que l'argument est faux, mais il montre où se trouve son point faible. Il reste un prix à payer pour le croyant : si nous jugeons si mal des raisons de permettre un mal, il devient difficile de dire quand il faut l'empêcher.",
+  "replique": "Il est vrai qu'un enfant ne comprend pas toujours les raisons de ses parents. Mais appliquer cette règle jusqu'au bout coûte cher. Si toute horreur peut cacher un bien que nous ne pouvons pas soupçonner, comment savoir qu'il faut l'empêcher ? Les philosophes appellent cela le risque de paralysie morale. Le croyant peut répondre que Dieu commande de secourir ; il reste à dire pourquoi Dieu commande d'empêcher ce qu'il avait une bonne raison de permettre. Et un parent aimant dont l'enfant souffre sans comprendre reste près de lui et le rassure ; or beaucoup de victimes ne sentent rien de tel. L'argument ne parle pas de certitude. Il dit que ces souffrances sont ce qu'on attend d'un monde sans gardien, et moins ce qu'on attend d'un monde gardé par un amour parfait.",
+  "attaque": "Le passage de « nous ne connaissons aucun bien qui justifie ce mal » à « il n'y en a pas » demande une prémisse absente : que nous verrions ce bien s'il existait. (type : logique, force : forte)",
+  "defense": "Certaines souffrances, comme celle d'un enfant torturé ou d'un animal brûlé qui agonise sans témoin, ne semblent servir à aucun bien. Nous avons cherché des raisons, et celles qu'on propose ne conviennent pas à ces cas. Il est donc raisonnable de penser qu'au moins une de ces souffrances était inutile. Un Dieu tout-puissant et parfaitement bon n'en permettrait aucune. Son existence en devient moins probable.",
+  "limite": "Personne ne peut fixer la probabilité d'une raison inconnue. L'argument rend Dieu moins probable ; il ne donne pas de chiffre et ne pèse pas les indices en sens contraire.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Rowe a abandonné en 1996 cette version de l'argument au profit d'un argument très différent.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon Trakakis, la version de l'argument présentée en 1978-1979, puis retouchée jusqu'en 1995, a été abandonnée par Rowe en 1996 au profit d'un argument très différent. Il s'agit toujours d'un argument tiré du mal : Rowe ne renonce pas à l'objection.",
+    "url": "https://iep.utm.edu/evil-evi/"
+   },
+   {
+    "fait": "Le théisme sceptique est accusé de mener à une paralysie morale ; ses défenseurs répondent notamment par les commandements de Dieu.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le théisme sceptique, joint à la foi en des commandements divins, est accusé de mener à une paralysie morale. Certains défenseurs répondent que Dieu a commandé d'empêcher le mal ; des critiques répliquent qu'ils ne peuvent pas savoir ce que Dieu commande. D'autres défenseurs disent que l'objection déforme leur position.",
+    "url": "https://plato.stanford.edu/entries/skeptical-theism/"
+   }
+  ],
+  "sources": [
+   "S-3083",
+   "S-162"
+  ]
+ },
+ {
+  "id": "O-092",
+  "resume": "L'attaque sépare « sans cause suffisante » et « sans cause ». La défense retire seulement au principe de causalité son caractère d'évidence.",
+  "reponse": "L'argument glisse de « sans cause suffisante » à « sans cause ». L'atome et les lois physiques existent avant la désintégration et fixent sa probabilité. On peut donc parler d'une cause qui rend l'effet possible sans choisir l'instant. L'exemple ne montre pas quelque chose qui surgit sans rien avant. Pour l'univers, c'est pourtant ce qu'il faudrait. La phrase de Vilenkin porte d'ailleurs sur une théorie qu'il appelle lui-même « une hypothèse spéculative », et il ajoute que les lois semblent avoir une existence à part. Enfin, il existe des lectures déterministes de la physique quantique. L'argument garde un mérite : il oblige à dire ce qu'on entend par « cause » avant d'en faire une évidence.",
+  "replique": "Une désintégration ne sort pas de rien, c'est vrai : l'atome est là avant. Mais il ne suffit pas à dire pourquoi elle a lieu maintenant. Le philosophe Wes Morriston demande ce qui fait une « cause » d'un ensemble de conditions seulement nécessaires. Si on élargit le mot pour y mettre ces cas, le principe devient plus faible : il dit que rien n'arrive sans conditions préalables, pas que tout a une raison suffisante. Quant aux lectures déterministes, elles existent, mais elles ne sont pas démontrées ; on ne peut donc pas présenter le principe fort comme un fait établi. L'exemple ne montre pas que l'univers est sans cause. Il retire à la preuve de Dieu une prémisse présentée comme évidente.",
+  "attaque": "L'exemple montre au plus un événement sans cause suffisante ; le principe visé dit « a une cause », pas « a une cause qui fixe tout ». (type : cible, force : forte)",
+  "defense": "Selon la lecture courante de la physique quantique, rien ne fixe l'instant où un atome radioactif se désintègre. Les conditions présentes donnent une probabilité, pas une raison suffisante. Le principe « tout ce qui commence a une cause qui suffit à le produire » n'est donc pas une évidence que la science confirmerait. Celui qui l'applique à l'univers entier doit le défendre, pas le tenir pour acquis.",
+  "limite": "Le titre va trop loin : la physique ne montre pas des événements sans aucune cause, seulement des événements sans cause suffisante, dans certaines lectures. Le passage à la naissance de l'univers est spéculatif, de l'aveu même de Vilenkin.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Vilenkin présente la création quantique de l'univers comme une hypothèse spéculative, dont on ne sait pas si elle est testable.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Vilenkin écrit que la création quantique n'est qu'une hypothèse spéculative et qu'on ne voit pas bien comment, ni si, elle peut être testée par l'observation. Il ajoute que c'est la première tentative de traiter l'origine du cosmos de façon chiffrée.",
+    "url": "https://inference-review.com/article/the-beginning-of-the-universe"
+   },
+   {
+    "fait": "Morriston conteste qu'un ensemble de conditions seulement nécessaires suffise à faire une cause ; Pruss et Craig répondent, l'un par une causalité indéterministe, l'autre par les lectures déterministes.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Craig dit que les événements quantiques ont au moins des conditions nécessaires. Morriston (2000) lui demande ce qui fait une cause d'un groupe de conditions seulement nécessaires. Craig a ensuite avancé que la plupart des interprétations disponibles sont déterministes. Pruss (2006) défend une causalité indéterministe, mais l'article ne présente pas cela comme une réponse à Morriston. La question citée en extrait est de Reichenbach.",
+    "url": "https://plato.stanford.edu/entries/cosmological-argument/"
+   }
+  ],
+  "sources": [
+   "S-239",
+   "S-025"
+  ]
+ },
+ {
+  "id": "O-052",
+  "resume": "L'attaque montre qu'aucun être ne pourrait remplir la règle « pouvoir tout ce que quelqu'un peut ». La défense accorde une issue : un Dieu le plus parfait, pas celui qui a tous les pouvoirs.",
+  "reponse": "L'argument compte les actes : nous pouvons mentir, pas Dieu, donc il lui manque un pouvoir. Mais cette règle est impossible à remplir. Moi, je peux faire une action dont Dieu n'est pas l'auteur ; lui ne le peut pas, même s'il était méchant. Il faut donc une autre mesure que « tout ce que quelqu'un peut faire ». Thomas d'Aquin en propose une : pécher, c'est mal réussir une action, et pouvoir échouer n'est pas un pouvoir de plus. Une autre voie, celle de Nelson Pike, dit que Dieu pourrait mal agir mais ne le fait jamais. La contradiction n'est donc pas prouvée. Une vraie difficulté reste : mentir semble demander une capacité réelle, et définir la toute-puissance sans la vider de son sens est délicat.",
+  "replique": "Mal agir peut être un défaut de la volonté. Mais prononcer une phrase fausse pour tromper est aussi un acte, qui demande des moyens. Comparons deux êtres identiques en force et en savoir : l'un peut dire le vrai ou le faux, l'autre seulement le vrai. Le second est meilleur ; il est difficile de dire qu'il peut autant de choses. Répondre que Dieu peut tout ce qui est possible pour lui affaiblit le mot, car on pourrait dire la même chose de n'importe quel être limité par sa nature. Il reste une issue honnête : dire que Dieu est l'être le plus parfait, et non celui qui a tous les pouvoirs. Mais c'est accorder l'essentiel : « tout-puissant » n'a plus alors son sens courant.",
+  "attaque": "L'argument suppose qu'un tout-puissant doit pouvoir faire tout ce que n'importe qui peut faire. Cette règle est impossible à remplir, même pour un être sans aucune bonté. (type : logique, force : forte)",
+  "defense": "Mentir est une action possible, que des humains accomplissent. Un Dieu bon par nature ne peut pas l'accomplir. Si « tout-puissant » veut dire « capable de tout ce qu'un être peut faire », ou « impossible à dépasser en pouvoir », ce Dieu ne l'est pas. Pour garder le mot, il faut le redéfinir. L'argument montre que la toute-puissance au sens courant et la bonté par nature ne vont pas ensemble.",
+  "limite": "L'argument vise un sens fort du mot. Il ne montre pas de contradiction chez celui qui définit la toute-puissance comme le plus grand pouvoir compatible avec la perfection, ni chez celui qui dit, comme Pike, que Dieu pourrait mal agir mais ne le fait jamais.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Thomas d'Aquin : pouvoir pécher, c'est pouvoir échouer dans l'action, ce qui est contraire à la toute-puissance.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Thomas d'Aquin : pécher, c'est manquer une action parfaite ; pouvoir pécher, c'est donc pouvoir échouer en agissant, ce qui est contraire à la toute-puissance. Il en conclut que Dieu ne peut pas pécher parce qu'il est tout-puissant.",
+    "url": "https://isidore.co/aquinas/summa/FP/FP025.html"
+   }
+  ],
+  "sources": [
+   "S-3087"
+  ]
+ },
+ {
+  "id": "O-152",
+  "resume": "L'attaque montre que tout dépend du signe que l'on attendait. La défense s'appuie sur des religions qui annoncent un Dieu désireux d'être connu. Le titre reste trop fort.",
+  "reponse": "Le principe est bon, mais l'exemple de l'éléphant triche un peu : nous savons exactement ce qu'un éléphant ferait voir. Pour Dieu, c'est la question. Partons d'une chance sur deux. S'il devait laisser une preuve claire dans 90 % des cas, ne rien trouver le fait tomber à 9 %. S'il n'avait aucune raison d'en laisser, on reste à 50 %. Le résultat dépend donc du chiffre choisi. De plus, « on n'en trouve pas » est contesté : les croyants citent des indices, discutables mais pas inexistants. Dire qu'ils sont mauvais demande de les examiner un par un. L'argument pèse surtout contre un Dieu qui voudrait une preuve évidente pour tous ; il ne dit presque rien d'un créateur discret.",
+  "replique": "L'attente ne vient pas de l'incroyant : ce sont les grandes religions qui présentent un Dieu désireux d'être connu. Il est donc juste de demander des signes à la mesure de ce désir. Des indices existent peut-être, mais ils sont si discutés que des gens de bonne foi n'y voient rien. Or la croyance varie énormément selon le pays de naissance. Le philosophe Stephen Maitzen remarque que des explications par le cœur ou l'attitude de chacun s'accordent mal avec cette carte : les dispositions intérieures ne se regroupent pas par pays. L'argument dit seulement ceci : le Dieu qui veut être connu de tous devient moins probable tant que beaucoup le cherchent sans le trouver.",
+  "attaque": "Tout repose sur une prémisse non prouvée : qu'un Dieu qui veut être connu laisserait des traces claires, et que rien de ce qu'on cite n'en est une. (type : logique, force : moyenne)",
+  "defense": "L'absence d'un indice compte quand on devrait le trouver. Un Dieu qui agit dans le monde et veut être connu de tous devrait laisser des signes que chacun puisse reconnaître. Or des personnes sincères cherchent et n'en trouvent pas. Cette absence rend un tel Dieu moins probable. Elle ne dit rien d'un créateur lointain, et ne vaut pas preuve d'inexistence.",
+  "limite": "Le titre conclut trop : « donc Dieu n'existe pas » ne suit pas. La force de l'argument dépend des signes attendus, que personne n'a fixés à l'avance, et elle dépend aussi de la valeur des indices avancés par les croyants.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Maitzen soutient que les explications par les attitudes individuelles ne rendent pas compte de la répartition géographique de la croyance.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Maitzen soutient que les explications par les motifs et attitudes des individus, même si on les accorde, n'expliquent pas la répartition géographique de la croyance : ces attitudes ne sont pas vingt fois plus fréquentes en Thaïlande qu'en Arabie saoudite. Il compare au moins 95 % de théistes en Arabie saoudite à au plus 5 % en Thaïlande, « si ces chiffres sont à peu près exacts ».",
+    "url": "https://plato.stanford.edu/entries/divine-hiddenness/"
+   }
+  ],
+  "sources": [
+   "S-185"
+  ]
+ },
+ {
+  "id": "O-062",
+  "resume": "L'attaque sépare avoir vécu et savoir. La défense garde la seconde partie : découvrir « c'est moi » change la conduite.",
+  "reponse": "Être omniscient, c'est d'ordinaire connaître toutes les vérités, pas avoir vécu toutes les expériences. Dieu peut savoir que j'ai peur, de quoi et à quel point, sans avoir peur. La première moitié de l'argument manque donc sa cible. La seconde est plus forte : « c'est moi » change ma conduite. Mais une découverte peut être une nouvelle façon de voir un fait déjà connu. Sur un plan, le point « vous êtes ici » vous aide beaucoup ; quelqu'un qui connaît toute la ville et votre place n'ignore pourtant aucun fait. L'argument doit prouver que « je » ajoute une vérité, et il le suppose. Linda Zagzebski soutient même que Dieu saisit parfaitement le point de vue intérieur de chacun.",
+  "replique": "Suivons l'exemple de John Perry : je piste dans un supermarché celui qui laisse couler du sucre, puis je découvre que c'est moi. Avant, je connaissais déjà le lieu, le sac percé et le coupable vu dans un miroir. Pourtant il me manquait une information, puisque ma conduite change d'un coup. Dire que je n'ai gagné qu'un angle de vue doit encore expliquer ce changement. L'empathie parfaite ne suffit pas non plus : Dieu saurait tout de ce que je ressens, mais il ne pourrait pas penser avec vérité « c'est moi qui renverse le sucre ». L'argument ne rend pas Dieu ignorant du monde. Il montre que « savoir absolument tout » demande une définition plus prudente.",
+  "attaque": "L'argument confond « avoir vécu » et « savoir que c'est vrai » : ne pas avoir eu peur n'est pas ignorer une vérité. (type : logique, force : forte)",
+  "defense": "Je peux savoir qu'un client du magasin renverse du sucre sans savoir que ce client, c'est moi. Quand je le comprends, j'apprends quelque chose, et je m'arrête. Ce que je sais alors, sous la forme « c'est moi », nul autre ne peut le savoir sous cette forme. Si c'est une vérité de plus, un Dieu distinct de moi ne connaît pas toutes les vérités.",
+  "limite": "La partie sur la peur et le remords est faible : connaître une vérité sur la peur n'exige pas d'avoir eu peur. Tout repose sur un point disputé : « c'est moi » exprime-t-il une vérité distincte ?",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "L'omniscience est d'ordinaire définie comme la connaissance de toutes les propositions vraies.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "L'omniscience est d'ordinaire définie comme la connaissance de toutes les propositions vraies. L'article examine ensuite des variantes et des difficultés, dont la connaissance à la première personne (section 4.2).",
+    "url": "https://plato.stanford.edu/entries/omniscience/"
+   },
+   {
+    "fait": "Grim, à partir de Perry, soutient que ce que je sais en pensant « il renverse le sucre » est moins que ce que je sais en pensant « je renverse le sucre ».",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Grim, à partir d'un cas de Perry, soutient que savoir « il renverse le sucre » ou « Patrick Grim renverse le sucre » est moins que savoir « je renverse le sucre ». Perry lui-même propose une autre lecture : ce qui change est l'état de croyance, pas ce qui est su. Grim la rejette.",
+    "url": "http://www.pgrim.org/articles/omniscience9.pdf"
+   }
+  ],
+  "sources": [
+   "S-211",
+   "S-225"
+  ]
+ },
+ {
+  "id": "O-023",
+  "resume": "L'attaque dit que la peine dure parce que le refus dure. La défense demande alors que la porte reste ouverte et que le choix soit éclairé.",
+  "reponse": "L'argument suppose que la faute s'arrête avec la vie. La réponse classique dit l'inverse : pour Thomas d'Aquin, la peine dure aussi longtemps que le désordre qui la cause. Si le damné garde sans fin son refus, il ne paie pas à l'infini une faute finie. Beaucoup de croyants parlent d'ailleurs d'une séparation choisie, plutôt que d'un tarif. Le calcul lui-même va trop vite : une peine sans fin qui diminuerait toujours aurait un total limité, donc « quel que soit le barème » est faux. L'argument reste puissant contre un enfer vu comme une souffrance intense et sans fin, infligée pour les seuls actes d'une vie. Il faut alors expliquer pourquoi le coupable ne pourrait plus jamais changer.",
+  "replique": "Si toute offense contre un être infini est infinie, la plus petite faute mérite autant que la plus cruelle : il n'y a plus de proportion, donc plus de justice reconnaissable. La culpabilité dépend aussi de ce que l'on savait. Marilyn McCord Adams demande comment un être fini, plongé dans l'ignorance et l'illusion, pourrait mériter une peine infinie. L'idée d'un refus sans fin est plus sérieuse, mais elle change la question : la peine ne punit plus cette vie, elle suit un choix toujours renouvelé. Il faut alors que la porte reste ouverte et que la personne voie clairement ce qu'elle refuse. Talbott répond qu'un tel choix, fait en pleine lumière, serait trop irrationnel pour être libre ; et s'il est fait dans l'erreur, Dieu peut encore l'éclairer.",
+  "attaque": "L'argument mesure la faute à la durée d'une vie et suppose qu'elle s'arrête à la mort. La réponse classique est que la peine dure parce que le désordre dure. (type : logique, force : forte)",
+  "defense": "Un être humain agit dans l'ignorance et pendant un temps limité. Une peine consciente sans fin dépasse toute proportion avec ce qu'il a pu faire et comprendre, et elle ne peut pas le corriger puisqu'elle ne s'arrête jamais. Un juge parfaitement juste, et plus encore un Dieu d'amour, ne l'infligerait pas comme châtiment de cette vie.",
+  "limite": "L'argument n'atteint pas l'enfer compris comme un refus libre et durable, si un tel refus est possible ; Jerry Walls le défend. Il ne touche ni la disparition des damnés ni le salut de tous.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Thomas d'Aquin : la peine dure tant que dure le désordre.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Thomas d'Aquin : tant que dure le désordre, la dette de peine demeure. Il précise que le péché qui détruit la charité est irréparable de lui-même, mais que Dieu peut le réparer.",
+    "url": "https://isidore.co/aquinas/summa/FS/FS087.html"
+   },
+   {
+    "fait": "Adams conteste qu'une faute commise par un être fini dans l'ignorance puisse mériter une peine infinie.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Talbott rapporte, en renvoyant à Adams (1993, p. 313), la question qu'elle et beaucoup d'autres jugent la plus décisive : comment une faute commise par un être fini, dans l'ambiguïté, l'ignorance et l'illusion, pourrait-elle mériter une peine infinie ? La formule est de Talbott, sous forme de question.",
+    "url": "https://plato.stanford.edu/entries/heaven-hell/"
+   }
+  ],
+  "sources": [
+   "S-3088",
+   "S-163"
+  ]
+ },
+ {
+  "id": "P-012",
+  "resume": "L'attaque montre qu'une calculatrice juste est faite de pièces qui ne calculent pas. La défense garde la question du sens : comment une preuve agit-elle dans un monde physique ?",
+  "reponse": "Aucune pièce d'une calculatrice ne connaît l'addition, et pourtant elle calcule juste. Des processus aveugles peuvent donc former un système fiable. On dira qu'elle a été conçue ; l'exemple montre au moins que l'ignorance des pièces ne suffit pas à conclure. Anscombe ajoutait qu'une pensée peut avoir à la fois une cause dans le cerveau et de bonnes raisons. Quant à l'évolution, croire vrai aide souvent à agir bien, et elle ne trie que des variantes qui existent, pas toutes les erreurs utiles qu'on peut imaginer. Enfin, ne pas savoir chiffrer la fiabilité de l'esprit n'oblige pas à s'en méfier. L'énigme qui reste est réelle : expliquer comment le sens d'une idée agit dans un monde physique.",
+  "replique": "Il est très plausible que l'évolution nous ait donné des yeux et une mémoire assez fiables : une erreur sur un prédateur coûte la vie. Mais se tromper sur l'origine de l'univers ne coûtait rien à nos ancêtres. C'est là que l'argument garde sa force. Le naturaliste répond que la science corrige nos erreurs, et c'est un bon point ; mais elle utilise encore nos facultés de raisonner, dont on demande d'où vient la portée. Il reste aussi une question de fond : dans un monde fait seulement de causes physiques, comment le sens d'une preuve, et non le seul mouvement des neurones, nous conduit-il à une conclusion ? Dire que les deux vont ensemble décrit ce qu'il faut expliquer. L'argument ne prouve pas Dieu ; il demande au naturalisme de rendre compte de la raison qu'il utilise.",
+  "attaque": "L'argument passe des éléments au tout : des processus qui ignorent le vrai peuvent former un système qui suit les règles du vrai. Et « utile, pas vrai » oppose deux choses souvent liées. (type : logique, force : forte)",
+  "defense": "Si seule la nature existe, l'évolution a façonné notre esprit en triant des comportements utiles, pas en visant le vrai. Pour les questions éloignées de la survie, comme la nature ultime du réel, le naturaliste n'a donc pas de garantie que ses facultés soient fiables. Or le naturalisme est justement une réponse à une telle question. Il doit expliquer pourquoi se fier à l'esprit qui le conçoit.",
+  "limite": "La version forte, qui ferait douter le naturaliste de toutes ses croyances, ne peut pas être sauvée telle quelle : la probabilité en jeu n'est pas connue, et une difficulté à expliquer n'est pas une réfutation.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "L'évolution d'un trait dépend aussi de sa disponibilité, pas seulement de son utilité.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Fitelson et Sober : la probabilité qu'un trait évolue dépend de son utilité et aussi de sa disponibilité parmi les variations. Ils en tirent que l'argument de Plantinga est insuffisant sur ce point, non qu'il est réfuté en entier.",
+    "url": "http://fitelson.org/plant.pdf"
+   },
+   {
+    "fait": "L'argument de Plantinga vise la fiabilité générale de nos facultés, y compris en métaphysique et en science ; sa probabilité est dite faible ou, dans certaines versions, impossible à évaluer.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "L'argument de Plantinga vise la fiabilité générale de nos facultés, y compris en métaphysique et en science. C'est la probabilité de cette fiabilité, dans un monde évolutif sans dessein, qui est dite faible ou, dans certaines versions, impossible à évaluer. Marsh ajoute que cette stratégie est controversée.",
+    "url": "https://plato.stanford.edu/entries/religion-evolutionary/"
+   }
+  ],
+  "sources": [
+   "S-3089",
+   "S-196"
+  ]
+ }
+]

@@ -5,8 +5,8 @@ etat: prouve
 portee: projet
 etiquettes: scripts, fiches, donnees, technique
 date: 2026-12-28
-servi: 0
-servi_le: jamais
+servi: 1
+servi_le: 2026-12-29
 ---
 
 **Ce qui s'est passé.** Les fiches de `Dossier_Dieu/`, `Tous_les_arguments.md` et les tableaux du README sont réécrits par `dossier.mjs fiches`.

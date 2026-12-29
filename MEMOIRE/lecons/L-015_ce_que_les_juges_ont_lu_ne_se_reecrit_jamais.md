@@ -5,8 +5,8 @@ etat: prouve
 portee: projet
 etiquettes: jugement, donnees, versions
 date: 2026-12-28
-servi: 0
-servi_le: jamais
+servi: 1
+servi_le: 2026-12-29
 ---
 
 **Ce qui s'est passé.** Après les jugements, 12 textes ont été corrigés. Sans copie du texte jugé, on ne saurait plus ce que valent les verdicts.

@@ -5,8 +5,8 @@ etat: prouve
 portee: general
 etiquettes: jugement, juges, accord, codex, claude
 date: 2026-12-29
-servi: 0
-servi_le: jamais
+servi: 1
+servi_le: 2026-12-29
 ---
 
 **Ce qui s'est passé.** Deux Claude s’accordaient à 96 % sur 75 entrées. Rejugées par Codex, les mêmes entrées donnent 84 %.

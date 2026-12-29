@@ -5,8 +5,8 @@ etat: prouve
 portee: general
 etiquettes: langues, traduction, hebreu, arabe, grec
 date: 2026-12-28
-servi: 0
-servi_le: jamais
+servi: 1
+servi_le: 2026-12-29
 ---
 
 **Ce qui s'est passé.** Dans le débat entre religions, 39 % des points de langue contrôlés avaient un défaut, contre 21 % des faits.

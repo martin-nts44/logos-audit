@@ -5,8 +5,8 @@ etat: prouve
 portee: general
 etiquettes: git, equipe, numeros, fusion
 date: 2026-12-29
-servi: 0
-servi_le: jamais
+servi: 1
+servi_le: 2026-12-29
 ---
 
 **Ce qui s'est passé.** T-10 et T-12 avançaient en même temps. Les sources de T-12 vont de 1001 à 1384, celles de T-10 et T-11 commencent à 2001 : la fusion n’a eu aucun doublon.

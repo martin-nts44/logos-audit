@@ -5,8 +5,8 @@ etat: prouve
 portee: general
 etiquettes: jugement, juges, erreurs
 date: 2026-12-28
-servi: 0
-servi_le: jamais
+servi: 1
+servi_le: 2026-12-29
 ---
 
 **Ce qui s'est passé.** Les juges ont signalé une dizaine de faits faux que les auteurs avaient manqués.

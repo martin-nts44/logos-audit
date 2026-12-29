@@ -5,8 +5,8 @@ etat: prouve
 portee: general
 etiquettes: sources, verification, articles
 date: 2026-12-28
-servi: 0
-servi_le: jamais
+servi: 1
+servi_le: 2026-12-29
 ---
 
 **Ce qui s'est passé.** Des articles marqués vérifiés n’avaient été lus que sur leur résumé ; la relecture en texte intégral a changé 41 entrées du registre et en a ajouté 11.
