@@ -119,8 +119,9 @@ function dossierLot(nom, ids) {
 
 /** Réunit les faits avancés par les deux camps, numérotés, pour le vérificateur. */
 function faits(nom) {
+  const rang = new Map(); // MAX_FAITS=1 : le premier fait décisif de chaque camp, pour économiser
   const l = ['attaque', 'defense'].flatMap(c => lireSi(resolve(racine, '_tmp/lots', `${nom}_${c}.json`), []).flatMap(e => (e.faits ?? []).map(f => ({ id: e.id, avance_par: c, ...f }))));
-  const tri = l.filter(f => f.decisif !== false).sort((a, b) => a.id.localeCompare(b.id)).map((f, i) => ({ n: i + 1, ...f }));
+  const tri = l.filter(f => f.decisif !== false && (!process.env.MAX_FAITS || (rang.set(f.id + f.avance_par, (rang.get(f.id + f.avance_par) ?? 0) + 1), rang.get(f.id + f.avance_par) <= Number(process.env.MAX_FAITS)))).sort((a, b) => a.id.localeCompare(b.id)).map((f, i) => ({ n: i + 1, ...f }));
   ecrire(resolve(racine, '_tmp/lots', nom + '_faits.json'), tri);
   console.log(nom, tri.length, 'faits,', tri.filter(f => f.decisif).length, 'décisifs');
 }
