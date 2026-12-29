@@ -18,7 +18,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-051 | La pierre que Dieu ne peut pas soulever | Affaibli |
 | O-052 | Un Dieu incapable de faire le mal n’est pas tout-puissant | Ouvert |
 | O-053 | Un Dieu au-dessus de la logique ne veut plus rien dire | Tient |
-| O-054 | Les nombres et la logique existeraient sans Dieu | Ouvert |
+| O-054 | Les nombres et la logique existeraient sans Dieu | Affaibli (version 2) |
 | O-055 | Si Dieu sait d’avance ce que je ferai, je ne suis pas libre | Ouvert (version 2) |
 | O-056 | Dieu connaît ses propres décisions, donc il ne choisit pas | Affaibli |
 | O-057 | Il n’existe pas d’ensemble de toutes les vérités (Cantor) | Affaibli |
@@ -27,17 +27,17 @@ tags: [recherche, dieu, dossier, contre]
 | O-060 | « Dieu ne croit pas que cette phrase est vraie » | Affaibli |
 | O-061 | Dieu ne pourrait pas savoir qu’il sait tout | Réfuté |
 | O-062 | Avoir peur, pécher, être moi : un savoir que Dieu n’aurait pas | Ouvert |
-| O-063 | Dieu sait-il quelle heure il est ? | Ouvert |
+| O-063 | Dieu sait-il quelle heure il est ? | Ouvert (version 2) |
 | O-064 | Un Dieu hors du temps ne pourrait rien créer | Ouvert (version 2) |
 | O-065 | Prier un Dieu qui ne change pas est inutile | Affaibli |
-| O-066 | Un Dieu parfaitement simple rendrait le monde obligatoire | Ouvert |
+| O-066 | Un Dieu parfaitement simple rendrait le monde obligatoire | Affaibli (version 2) |
 | O-067 | Si tout a une raison qui l’impose, Dieu n’a pas pu créer librement | Tient |
 | O-068 | Un être parfait n’aurait aucune raison de créer | Affaibli |
-| O-069 | Dieu aurait toujours pu créer un monde meilleur | Ouvert |
+| O-069 | Dieu aurait toujours pu créer un monde meilleur | Ouvert (version 2) |
 | O-070 | Trois personnes et un seul Dieu : une erreur de calcul ? | Affaibli |
 | O-071 | Jésus omniscient et ignorant à la fois | Ouvert (version 2) |
 | O-072 | Une personne sans corps et sans lieu serait une idée absurde | Affaibli |
-| O-073 | « Le plus grand être possible », comme « le plus grand nombre » | Ouvert |
+| O-073 | « Le plus grand être possible », comme « le plus grand nombre » | Affaibli (version 2) |
 | O-074 | Parfaitement juste ou parfaitement miséricordieux, pas les deux | Affaibli |
 | O-075 | Dieu serait encore plus complexe que ce qu’il explique | Affaibli |
 
@@ -86,7 +86,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-054 Les nombres et la logique existeraient sans Dieu
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu créateur de tout sans exception et ne dépendant de rien (aséité)
 - **L'objection** (Problème discuté surtout entre philosophes croyants : Alvin Plantinga (1980), Peter van Inwagen (2009), William Lane Craig (2016)) : 2 + 2 = 4 reste vrai quoi qu’il arrive, et personne ne peut le changer. Si les nombres et les lois logiques existent réellement et nécessairement, rien ne les a créés, pas même Dieu. Dieu n’est donc pas l’origine de tout. Il dépendrait même d’eux, puisque ses qualités, comme « être tout-puissant », seraient des propriétés qui existent sans lui.
@@ -97,6 +97,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** La nécessité des vérités arithmétiques ne tranche pas la question de savoir si elles exigent des objets indépendants. Si ces objets existent ainsi, limiter la création aux choses contingentes concède le point visé.
 - **Textes traduits depuis un témoin ancien :** L-090 (Sagesse 11,17). Voir [[Traductions_Passages]]
 - **Sources :** S-221
+
+### O-054, version 2 (lot R-04)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque sépare « nécessaire » et « sans source ». La défense répond sur les qualités de Dieu, qu'il devrait déjà avoir pour les produire.
+- **Réponse, version 2 :** L'argument glisse de « les nombres ne pouvaient pas ne pas exister » à « rien n'est à leur origine ». Ce sont deux idées différentes. Un théorème est vrai nécessairement, et pourtant il dépend des axiomes d'où il découle : être nécessaire n'empêche pas de dépendre d'autre chose. Si Dieu existe nécessairement, ses pensées peuvent exister nécessairement aussi, et les nombres pourraient en faire partie, sans avoir jamais commencé. Thomas d'Aquin répondait déjà cela au XIIIe siècle à la même objection. Pour tenir, l'argument doit prouver autre chose : que les nombres sont des objets réels qui ne peuvent dépendre de rien. Il l'affirme sans le montrer, et beaucoup de philosophes nient que les nombres soient des objets.
+- **Réplique, version 2 :** Faire des nombres des pensées de Dieu marche peut-être pour le nombre 2. Cela marche mal pour les qualités de Dieu lui-même : il devrait déjà être tout-puissant pour produire la toute-puissance. Répondre que le cercle est seulement logique ne suffit pas, car l'objection porte sur ce qui fait exister quoi. Nier que les nombres existent évite le cercle, mais il faut alors expliquer pourquoi nos meilleures sciences semblent ne pas pouvoir s'en passer. Enfin, Peter van Inwagen, philosophe chrétien, juge que ces objets ne dépendent de rien et restreint le sens de « créateur de tout ». C'est reconnaître que, pris au pied de la lettre, le mot « tout » est de trop.
+- **Attaque tentée :** L'argument confond « ne pouvait pas ne pas exister » et « n'a aucune source » : une chose nécessaire peut dépendre d'une autre chose nécessaire. (type : logique, force : forte)
+- **Défense tentée :** Si les nombres et les propriétés existent vraiment, sans pouvoir ne pas exister, Dieu ne peut pas être la source de tout. Dire qu'il les produit tourne en rond : pour produire la toute-puissance, il faudrait déjà être tout-puissant. Conclusion nette : on ne peut pas tenir ensemble des objets abstraits réels et indépendants et un Dieu créateur de tout sans exception. L'un des deux doit céder.
+- **Faits contrôlés :** Thomas d'Aquin rapporte que cette objection a conduit certains à dire que le nécessaire n'a pas de cause ; il juge cela manifestement faux dans les sciences démonstratives et cite Aristote : certaines choses nécessaires ont une cause de leur nécessité. [exact] ; L'objection dite du « bootstrapping » vise une thèse précise, l'émanationnisme théiste (Dieu cause les propriétés abstraites, dont la toute-puissance). Davidson écrit que cette thèse doit y répondre et qu'on ne voit pas clairement comment. Il ne le dit pas de toutes les façons de fonder les choses nécessaires en Dieu : il présente ensuite d'autres thèses, dont une conçue pour éviter ce cercle. [imprécis]
+- **Motif de Claude :** Le passage de « nécessaire » à « sans origine » n'est pas valable : une chose nécessaire peut dépendre d'une autre chose nécessaire. Il reste une difficulté plus étroite, le cercle qui apparaît si Dieu doit produire ses propres qualités.
+- **Motif de Codex :** Qu’une vérité soit nécessaire laisse ouverte la possibilité qu’elle dépende d’un esprit lui-même nécessaire. La difficulté de faire produire à Dieu ses propres qualités concerne une explication particulière de cette dépendance.
+- **Sources ajoutées :** S-3067, S-221
 
 ## O-055 Si Dieu sait d’avance ce que je ferai, je ne suis pas libre
 
@@ -224,7 +238,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-063 Dieu sait-il quelle heure il est ?
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu omniscient et immuable, ou hors du temps ; pas un Dieu qui vit dans le temps
 - **L'objection** (Avicenne, Franz Brentano, Norman Kretzmann (1966)) : Ce qui est vrai maintenant change sans cesse : il est midi, puis il ne l’est plus. Un être omniscient doit savoir quelle heure il est en ce moment. Son savoir change donc à chaque instant. Il ne peut pas être à la fois omniscient et immuable.
@@ -235,6 +249,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** L’objection suppose que le présent ajoute un fait aux événements datés. L’utilité pratique de savoir que le moment est venu ne tranche pas cette question pour un être hors du temps.
 - **Entendu dans :** [V-21 à 15:05](https://www.youtube.com/watch?v=q0HrSuRozPg&t=905s)
 - **Sources :** S-216, S-215, S-211
+
+### O-063, version 2 (lot R-04)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque dit qu'un être hors du temps n'a pas de « maintenant ». La défense force un choix : un temps qui ne passe pas vraiment, ou un Dieu qui change. Norman Kretzmann, cité comme défenseur, a retiré son accord en 1981.
+- **Réponse, version 2 :** L'argument demande à Dieu de savoir quelle heure il est « en ce moment ». Mais un être hors du temps n'a pas de « en ce moment ». Lui reprocher de ne pas savoir qu'il est midi maintenant, c'est comme reprocher à quelqu'un, à minuit, de ne pas savoir qu'il est midi : ce n'est pas un savoir qui lui manque, ce n'est pas vrai là où il est. L'argument suppose donc ce qu'il devait montrer, à savoir que Dieu vit au rythme de nos horloges. Le philosophe qui l'a relancé en 1966, Norman Kretzmann, l'a d'ailleurs abandonné quinze ans plus tard. Il garde sa force contre un Dieu qui serait à la fois dans le temps et totalement immobile.
+- **Réplique, version 2 :** Deux sorties existent, et chacune coûte cher. La première dit que le temps ne passe pas : passé, présent et futur existent au même titre. Elle sauve ce Dieu, mais elle oblige à dire que le passage du temps, que nous croyons tous vivre, n'est pas un trait profond du réel. La seconde dit que le temps passe pour nous, mais pas pour Dieu. Il y aurait alors un fait réel, « il est midi », que Dieu ne saisit pas comme nous. Or c'est bien ce fait qui décide si je dois partir maintenant. L'argument ne réfute donc pas Dieu. Il force un choix : un temps qui ne passe pas vraiment, ou un Dieu qui change au moins dans ce qu'il sait.
+- **Attaque tentée :** L'argument annonce viser aussi un Dieu hors du temps, mais sa première étape (« savoir quelle heure il est en ce moment ») suppose déjà un Dieu placé à un moment du temps ; ce n'est pas une erreur décisive pour tous, car elle ne touche pas un Dieu immuable qui vivrait dans le temps. (type : cible, force : forte)
+- **Défense tentée :** Si le temps passe réellement, il y a à chaque instant un fait de plus : l'heure qu'il est. Un être qui sait tout connaît ce fait, et ce fait change. Son savoir change donc aussi. Conclusion nette : celui qui croit au passage réel du temps ne peut pas tenir ensemble un Dieu qui sait tout et un Dieu qui ne change jamais.
+- **Faits contrôlés :** Selon Leftow, Kretzmann a réinventé en 1966 un argument déjà formulé par Avicenne ; dans l'article de 1981 avec Stump, il retire son accord avec cet argument. [exact] ; Si la théorie A du temps est vraie, l'argument conclut que Dieu est dans le temps. Les défenseurs de l'intemporalité répondent en contestant une prémisse, ou en abandonnant la théorie A pour la théorie B, où cet argument ne marche plus tel quel. [exact]
+- **Motif de Claude :** Si « il est midi maintenant » est un fait objectif et changeant, un Dieu immuable semble le manquer ; si le passage du temps n'est pas réel, rien ne lui manque. Le résultat dépend d'une théorie du temps encore disputée.
+- **Motif de Codex :** Si le présent est un fait qui change pour tout le réel, connaître toutes les dates ne suffit pas à savoir laquelle est actuelle. Si « maintenant » dépend du point de vue de celui qui parle, un être hors du temps peut tout savoir sans changer.
+- **Sources ajoutées :** S-216, S-215
 
 ## O-064 Un Dieu hors du temps ne pourrait rien créer
 
@@ -280,7 +308,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-066 Un Dieu parfaitement simple rendrait le monde obligatoire
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu absolument simple, doctrine classique notamment chez Thomas d’Aquin ; pas Dieu en général
 - **L'objection** (Alvin Plantinga (1980), J. P. Moreland et William Lane Craig (2003), Ryan Mullins (2016), tous croyants) : Selon la théologie classique, Dieu est « simple » : il n’a aucune partie, il est identique à sa bonté, à son savoir et à son acte de créer. Or une bonté ou un savoir est une propriété, et une propriété ne pense pas. Surtout, si Dieu existe nécessairement et s’il est identique à son acte de créer ce monde, cet acte est nécessaire lui aussi. Ce monde ne pouvait alors pas ne pas exister : plus rien n’aurait pu être autrement (on parle d’effondrement modal), et Dieu n’a rien choisi.
@@ -290,6 +318,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Il manque une prémisse à l'argument : que le même acte divin ne puisse avoir qu'un seul effet. Les défenseurs de la simplicité la refusent, mais on voit alors mal en quoi Dieu a choisi.
 - **Motif du juge 2 :** La nécessité de l’acte ne se transmet au monde que si cet acte détermine son effet. Reste à comprendre comment un choix intentionnel identique pourrait viser des mondes différents.
 - **Sources :** S-214
+
+### O-066, version 2 (lot R-04)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque montre la prémisse qui manque entre « l'acte est nécessaire » et « ce monde est nécessaire ». La défense l'accorde et déplace la question : rien en Dieu ne viserait alors ce monde plutôt qu'un autre.
+- **Réponse, version 2 :** Le raisonnement saute une marche. Il montre que l'acte de Dieu ne pouvait pas ne pas exister, puis conclut que le monde ne le pouvait pas non plus. Or « l'acte de créer ce monde » nomme l'acte par son résultat, comme « le père de Paul » nomme un homme par son fils : cet homme aurait pu exister sans avoir Paul. De même, le même acte divin aurait pu ne pas produire ce monde, si son effet n'est pas fixé d'avance. Il faut donc ajouter que cet acte entraîne forcément ce monde, et c'est justement ce que les partisans d'un Dieu simple refusent. L'argument les met en difficulté sur le choix de Dieu, il ne les enferme pas dans une contradiction.
+- **Réplique, version 2 :** Il faut concéder un point : sous sa forme courte, l'argument laisse une porte ouverte. On peut dire que le même acte divin aurait pu avoir un autre effet. Mais cette porte mène au vrai problème, celui que met en avant le philosophe Joseph Schmid. Si tout en Dieu est pareil, qu'il crée des hommes ou qu'il ne crée rien, alors rien en lui ne vise ce monde plutôt qu'un autre. Un choix sans aucune différence chez celui qui choisit ressemble à un tirage au sort. Des disciples de Thomas d'Aquin répondent que les buts de Dieu limitent les mondes possibles. Cela réduit le hasard sans le supprimer : à l'intérieur de ces limites, la question du choix reste entière.
+- **Attaque tentée :** Tel qu'il est écrit, l'argument passe de « l'acte divin est nécessaire » à « ce monde est nécessaire » sans la prémisse qui relie les deux ; mais cette lacune se répare, donc l'erreur n'est pas décisive. (type : logique, force : moyenne)
+- **Défense tentée :** Si Dieu est absolument simple, rien en lui ne diffère, qu'il crée ce monde, un autre ou aucun. De deux choses l'une. Ou son acte suffit à fixer le monde, et ce monde est aussi nécessaire que Dieu. Ou il n'y suffit pas, et rien en Dieu n'explique pourquoi c'est ce monde qui existe. Conclusion nette : la simplicité absolue coûte soit un monde qui aurait pu ne pas être, soit un vrai choix de Dieu.
+- **Faits contrôlés :** Waldrop soutient que l'accusation d'invalidité faite par Tomaszewski ne vaut pas en général, et que les arguments qui y prêtent le flanc peuvent être réparés. Il conclut que le vrai débat porte sur la métaphysique de l'action divine : il ne dit pas que l'effondrement modal est prouvé. [exact] ; Vallicella écrit qu'aucune des réponses qu'il vient d'examiner n'est sans problème (« none of the above responses »), et non aucune des réponses connues. Il finit sur une question ouverte, sans dire que l'objection l'emporte. [imprécis]
+- **Motif de Claude :** De la nécessité de l'acte divin on ne tire pas celle du monde, car « acte de créer ce monde » peut désigner l'acte par un effet qui aurait pu manquer. L'effondrement n'est donc pas démontré, mais il reste à expliquer comment un Dieu sans aucune différence interne choisit.
+- **Motif de Codex :** La nécessité de l’acte ne se transmet à ce monde que si le même acte ne peut avoir d’autre effet. La réplique demande alors comment Dieu choisit entre les effets possibles, sans démontrer que ce choix est impossible.
+- **Sources ajoutées :** S-3064, S-214
 
 ## O-067 Si tout a une raison qui l’impose, Dieu n’a pas pu créer librement
 
@@ -321,7 +363,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-069 Dieu aurait toujours pu créer un monde meilleur
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un créateur insurpassable en bonté, dans l’hypothèse où aucun monde possible n’est le meilleur
 - **L'objection** (William Rowe (1993, 2004) ; discuté par Klaas Kraay) : Pour chaque monde que Dieu pourrait créer, on peut en imaginer un meilleur, par exemple avec une créature heureuse de plus. Quel que soit son choix, Dieu aurait donc pu faire mieux. Or celui qui aurait pu mieux agir aurait pu être meilleur. Aucun créateur ne peut donc être insurpassable, et le Dieu parfait n’existe pas.
@@ -332,6 +374,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** L’absence de meilleur monde écarte le reproche d’avoir manqué un maximum. Reste à savoir si, à puissance égale, procurer davantage de bonheur rend nécessairement un créateur meilleur qu’un autre.
 - **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. Tout repose sur la règle « il aurait pu faire mieux, donc il est moins parfait ». Un camp la trouve évidente, l'autre la rejette raisonnablement quand aucun maximum n'existe ; aucune des deux positions n'est démontrée.
 - **Sources :** S-213
+
+### O-069, version 2 (lot R-05)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque dit qu'un meilleur résultat ne prouve pas une plus grande bonté. La défense répond qu'un choix toujours dépassable n'est pas « insurpassable ».
+- **Réponse, version 2 :** L'argument juge le créateur sur son résultat. Imaginons deux personnes aussi généreuses l'une que l'autre, qui tirent au sort une somme à donner, sans limite haute. L'une donne plus que l'autre : est-elle meilleure pour autant ? Un résultat plus grand ne prouve donc pas une bonté plus grande. De plus, dans une suite sans fin, la règle « tu aurais pu faire mieux » condamne tous les choix d'avance, même le plus généreux. Elle ne sépare plus le bon du moins bon. Un choix « assez bon » peut alors être raisonnable. Enfin, l'argument tient pour acquis qu'aucun monde n'est le meilleur, ce que des philosophes contestent. Il reste une vraie question : un être parfait devrait-il pouvoir être dépassé dans ses œuvres ?
+- **Réplique, version 2 :** Se contenter d'un résultat « assez bon » est sage quand chercher mieux coûte du temps ou des efforts. Un être tout-puissant n'a aucun de ces coûts. S'il s'arrête à un monde alors qu'un monde bien plus heureux était offert au même prix, il n'est pas coupable, mais il n'est pas non plus insurpassable, et c'est ce mot qui définit le Dieu parfait. L'exemple du plus grand nombre le montre d'ailleurs : personne n'est fautif d'en choisir un petit, mais personne ne peut dire non plus que son choix est indépassable. Si l'on préfère dire qu'il existe un meilleur monde, il faut alors soutenir que c'est le nôtre, avec toutes ses souffrances. Le croyant doit donc choisir : renoncer à « insurpassable », ou expliquer pourquoi un meilleur choix ne dit rien de la bonté de celui qui choisit.
+- **Attaque tentée :** Pas d'erreur décisive : le raisonnement est valide et l'hypothèse « aucun monde n'est le meilleur » est annoncée dans la cible. Le point faible est le passage du résultat à l'agent : un monde meilleur ne prouve pas un créateur meilleur. (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** Supposons que, pour tout monde que Dieu peut créer, il en existe un meilleur qu'il peut créer aussi, sans que cela lui coûte rien. Quel que soit son choix, un choix meilleur était donc possible. Or, par définition, un Dieu parfait est insurpassable. Si un meilleur choix signale une bonté plus grande, aucun créateur n'est insurpassable, et ce Dieu-là ne peut pas exister. L'argument ne parle pas de faute : il parle d'un sommet qui n'existe pas.
+- **Faits contrôlés :** Kraay écrit que l'idée d'une suite infinie de mondes toujours meilleurs « semble » être la vue dominante en philosophie analytique de la religion, et cite Plantinga et Swinburne. Il ajoute que beaucoup jugent le choix de Dieu libre dans ce cas, et que d'autres en tirent un argument athée. « Pas inventée par les athées » est une déduction. [exact]
+- **Motif de Claude :** Tout repose sur le passage d'une œuvre dépassable à un auteur dépassable. L'exemple des deux donateurs le rend douteux, mais l'absence de tout coût pour un tout-puissant permet encore de le défendre.
+- **Motif de Codex :** En l’absence de meilleur monde, chaque résultat peut être dépassé. Le désaccord porte sur la bonté de l’auteur, selon qu’on la mesure au bonheur supplémentaire qu’il pouvait offrir sans effort ou à la générosité de sa décision.
+- **Sources ajoutées :** S-213
 
 ## O-070 Trois personnes et un seul Dieu : une erreur de calcul ?
 
@@ -393,7 +449,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-073 « Le plus grand être possible », comme « le plus grand nombre »
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Dieu défini comme l’être le plus grand possible, celui qui réunit toutes les perfections au plus haut degré (Anselme)
 - **L'objection** (C. D. Broad (1953) ; question déjà posée par Leibniz) : On définit souvent Dieu comme le plus grand être possible. Mais « le plus grand nombre entier » a l’air clair et ne désigne rien : il y en a toujours un plus grand. L’amour, la joie ou le bien accompli semblent eux aussi sans maximum. Et même si chaque qualité avait un maximum, rien ne garantit qu’elles aillent toutes ensemble. Avec trois qualités dont on ne peut réunir que deux, on obtient trois êtres indépassables et aucun « plus grand » (exemple vérifié dans le logiciel Lean).
@@ -404,6 +460,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Certains attributs admettent un maximum intelligible, mais leur compatibilité avec une bonté maximale reste à établir. Pouvoir accomplir davantage de bien ne signifie pas forcément devenir meilleur.
 - **Entendu dans :** [V-20 à 7:49](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=469s)
 - **Sources :** S-220, S-024
+
+### O-073, version 2 (lot R-05)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque montre qu'Anselme ne dit pas « le plus grand de tous » mais « rien de plus grand ». La défense répond que la possibilité d'un tel être n'est pas gratuite.
+- **Réponse, version 2 :** L'argument confond deux expressions. « Le plus grand de tous » veut dire : plus grand que chacun des autres. « Indépassable » veut dire : rien de plus grand n'est possible. Anselme emploie la seconde : « quelque chose tel que rien de plus grand ne peut être pensé ». Il a même reproché à son critique Gaunilon de l'avoir remplacée par la première. Or, dans l'exemple des trois qualités, trois êtres sont indépassables : la formule d'Anselme est satisfaite, et non vide. L'exemple montre seulement qu'il pourrait y en avoir plusieurs, ce qui gêne la croyance en un Dieu unique. On peut aussi parler de la meilleure combinaison de qualités, dont certaines, comme le savoir, semblent avoir un maximum. Quant aux qualités sans maximum, comme l'amour, la difficulté reste ouverte. L'argument oblige à prouver que l'être parfait est possible, il ne montre pas qu'il est impossible.
+- **Réplique, version 2 :** Même le plafond du savoir est discuté. Patrick Grim s'appuie sur un théorème de Cantor pour soutenir qu'il n'existe pas d'ensemble de toutes les vérités : on en trouve toujours de nouvelles. Plantinga répond qu'on peut savoir chaque vérité sans qu'elles forment un ensemble. La question reste donc ouverte, elle n'est pas réglée. La « meilleure combinaison » ne suffit pas non plus : Broad montre qu'avec trois qualités dont deux seulement vont ensemble, on obtient trois êtres indépassables et aucun « plus grand ». Enfin, la bonté sans défaut a bien un sommet, mais l'amour qui se donne n'en a pas d'évident. Celui qui ne garde que ce qui a un sommet doit dire ce qu'il a retiré. L'argument ne dit pas que Dieu est impossible : il dit que sa possibilité n'est pas gratuite.
+- **Attaque tentée :** La seconde moitié ne touche pas la formule d'Anselme. Il ne dit pas « le plus grand de tous », il dit « tel que rien de plus grand ne peut être pensé ». Or l'exemple donné (trois êtres indépassables) contient trois êtres qui répondent à cette formule. (type : cible, force : forte)
+- **Défense tentée :** « Le plus grand être possible » ne désigne quelque chose que si deux conditions sont remplies : chaque perfection a un sommet, et tous ces sommets vont ensemble. Aucune des deux n'est démontrée. Si l'une manque, l'expression est aussi vide que « le plus grand nombre entier ». On ne peut donc pas partir de cette définition et supposer que cet être est possible : il faut d'abord le prouver, et c'est à celui qui s'en sert de le faire.
+- **Faits contrôlés :** Anselme écrit : « nous croyons que tu es quelque chose dont rien de plus grand ne peut être pensé » (chapitre 2). C'est présenté comme un article de foi, qui sert ensuite de définition dans l'argument. [exact] ; Broad conclut que, si toutes les qualités positives ne sont pas compatibles entre elles, l'expression « un être tel que rien de plus grand ne peut être imaginé » est vide, comme « le plus grand entier possible ». C'est une condition : la citation ne montre pas que les qualités de Dieu sont incompatibles. [exact]
+- **Motif de Claude :** Anselme parle d'un être indépassable, et non plus grand que tous les autres ; l'exemple des trois qualités contient justement des êtres indépassables. L'argument montre que la possibilité et l'unicité de l'être parfait doivent être prouvées, pas que la définition est vide.
+- **Motif de Codex :** Dans l’exemple proposé, chacun des trois êtres satisfait la formule « rien de plus grand » d’Anselme. L’exemple montre bien qu’il faut justifier la réunion de toutes les perfections, mais il ne fait pas de cette formule l’équivalent du plus grand entier.
+- **Sources ajoutées :** S-3082, S-220
 
 ## O-074 Parfaitement juste ou parfaitement miséricordieux, pas les deux
 

@@ -16,7 +16,7 @@ tags: [recherche, dieu, dossier, pour]
 | Réf. | Argument | Verdict |
 | :--- | :--- | :--- |
 | P-026 | Le Big Bang prouve que l’univers a été créé | Affaibli |
-| P-027 | L’univers est réglé avec précision pour permettre la vie | Ouvert |
+| P-027 | L’univers est réglé avec précision pour permettre la vie | Ouvert (version 2) |
 | P-028 | L’ordre du début de l’univers : une chance sur 10^(10^123) | Affaibli |
 | P-029 | La vie et l’information de l’ADN sont trop improbables sans intelligence | Affaibli |
 | P-030 | Certains organes du vivant ne peuvent pas s’être formés par étapes | Réfuté |
@@ -59,7 +59,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-027 L’univers est réglé avec précision pour permettre la vie
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Dieu créateur qui voudrait la vie
 - **L'argument** (Richard Swinburne, Robin Collins ; pour les données physiques, Luke Barnes) : Si certaines constantes de la physique étaient un peu différentes, il n’y aurait ni galaxies, ni étoiles durables, ni chimie complexe. Le physicien Luke Barnes, après avoir passé en revue les travaux, conclut que la zone favorable à la vie est très petite. Un tel réglage serait très surprenant par hasard, mais bien moins si un créateur voulait la vie. Il compte donc comme un indice en faveur de Dieu.
@@ -71,6 +71,20 @@ tags: [recherche, dieu, dossier, pour]
 - **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. L'argument suppose qu'on peut parler de probabilité pour les constantes et deviner ce que Dieu voudrait ; la critique suppose qu'on ne le peut pas, ou qu'il existe d'autres univers. Aucune de ces prémisses n'est établie.
 - **Entendu dans :** [V-02 à 19:15](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=1155s), [V-03 à 1:21](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=81s), [V-04 à 22:52](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1372s), [V-04 à 37:04](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=2224s), [V-07 à 0:37](https://www.youtube.com/watch?v=kV319mkU8W8&t=37s), [V-08 à 3:56](https://www.youtube.com/watch?v=pbNWOS67Go8&t=236s), [V-09 à 15:02](https://www.youtube.com/watch?v=TSyYf_Kokos&t=902s), [V-11 à 14:15](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=855s), [V-17 à 2:24](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=144s), [V-20 à 2:02](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=122s), [V-20 à 3:04](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=184s), [V-22 à 14:23](https://www.youtube.com/watch?v=lB54ddOWvIA&t=863s)
 - **Sources :** S-028, S-049, S-144
+
+### P-027, version 2 (lot R-04)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. Le désaccord porte sur la mesure : peut-on donner des chances à des constantes que l'on n'a vues qu'une fois ?
+- **Critique, version 2 :** « Petite zone » ne veut pas dire « peu probable ». Pour parler de probabilité, il faut savoir entre quelles limites les constantes pouvaient varier, et avec quelles chances. Personne ne l'a observé, car nous ne connaissons qu'un univers. Et si l'on admet que toute valeur était possible à égalité, le calcul se dérègle : n'importe quelle zone limitée, même énorme, reçoit une probabilité nulle. La finesse du réglage ne joue alors plus aucun rôle, alors que tout l'argument repose sur elle. Il faut donc choisir des limites, et ce choix décide en partie du résultat. Le réglage reste un fait curieux ; le chiffre qui en ferait une preuve manque.
+- **Réplique, version 2 :** Une petite plage ne donne pas à elle seule une probabilité : c'est exact. Mais les physiciens affrontent ce problème chaque fois qu'ils testent une théorie dont les constantes ne sont pas fixées. Luke Barnes propose la même méthode ici : des bornes tirées de la théorie, et une répartition des valeurs choisie sans regarder si la vie est possible. Il estime alors qu'un univers favorable à la vie, sans but, a une chance sur 10 puissance 136. Ce chiffre dépend de ses choix, et on peut le discuter. Mais refuser toute probabilité de ce genre gênerait aussi des tests ordinaires en physique. Et il n'est pas nécessaire de connaître les plans de Dieu : si la vie a une valeur, un créateur bon a une raison de la vouloir.
+- **Attaque tentée :** Pas d'erreur décisive : passer de « petite zone » à « très improbable » demande une mesure de probabilité que le texte ne donne pas, mais des défenseurs sérieux en proposent une. (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** Parmi les valeurs que les théories physiques permettent d'explorer, la part qui laisse naître une vie paraît très petite. Comparons deux hypothèses comme on le fait pour toute théorie à paramètres libres. Sans but, tomber dans cette part est très peu attendu. Avec un créateur qui a une raison de vouloir la vie, c'est bien moins surprenant. C'est donc un indice en faveur d'un créateur, dont le poids dépend du calcul choisi.
+- **Faits contrôlés :** Des critiques (McGrew et al., Colyvan et al.) soutiennent que seule une mesure uniforme sur tous les réels ne serait pas arbitraire ; elle donne une probabilité nulle à tout intervalle fini, réglage fin ou non. Friederich juge ce résultat contraire à l'intuition, signale que Koperski le trouve moins gênant, et note que les auteurs actuels utilisent souvent une probabilité épistémique, qui n'est pas cette mesure. [imprécis] ; Barnes soutient que le problème de normalisation touche tout test d'une théorie à paramètres libres, et pas seulement le réglage fin. Il ajoute que la physique l'évite en bornant les paramètres par l'échelle de Planck ou en ne supposant pas une répartition uniforme. [exact] ; Donahue rapporte que Barnes (2019) estime à 1 sur 10 puissance 136 la probabilité d'un univers finement réglé si le naturalisme est vrai. Il l'admet pour les besoins de la discussion (« perhaps Barnes is wrong about this »), et soutient que la valeur de la vie rend non absurdement improbable qu'un créateur la veuille. Il dit aussi que ce petit nombre, seul, ne suffit pas à conclure. L'article de Barnes n'a pas pu être ouvert (Ergo et PhilArchive : refus) : le chiffre reste de seconde main. [exact]
+- **Motif de Claude :** Tout dépend du droit de donner une probabilité aux constantes sans avoir observé d'autres univers. Barnes propose des bornes et une répartition défendables, mais un critique peut raisonnablement refuser ce choix.
+- **Motif de Codex :** Les bornes proposées par Barnes ont une justification physique, mais leur choix et la répartition des valeurs pèsent sur le résultat. Le désaccord porte sur la valeur de ce modèle pour estimer ce que donnerait un univers sans intention.
+- **Sources ajoutées :** S-028, S-3074, S-3075
 
 ## P-028 L’ordre du début de l’univers : une chance sur 10^(10^123)
 

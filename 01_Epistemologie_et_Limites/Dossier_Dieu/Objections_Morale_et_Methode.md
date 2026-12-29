@@ -17,7 +17,7 @@ tags: [recherche, dieu, dossier, contre]
 | :--- | :--- | :--- |
 | O-151 | C'est au croyant de prouver : la théière de Russell | Affaibli |
 | O-152 | Aucune preuve de Dieu, donc Dieu n'existe pas | Ouvert |
-| O-153 | Une affirmation extraordinaire demande des preuves extraordinaires | Ouvert |
+| O-153 | Une affirmation extraordinaire demande des preuves extraordinaires | Affaibli (version 2) |
 | O-154 | Dieu est irréfutable, donc vide : le jardinier invisible et ses parodies | Affaibli |
 | O-155 | Dieu est une hypothèse inutile : le rasoir d'Ockham | Ouvert |
 | O-156 | Le mot « Dieu » n'a aucun sens : le positivisme logique | Réfuté |
@@ -37,7 +37,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-170 | Les Églises ont justifié l'esclavage | Tient |
 | O-171 | Les abus sexuels et leur couverture par l'Église | Tient |
 | O-172 | Un Dieu masculin au service des hommes | Juges en désaccord (version 2) |
-| O-173 | Un Dieu d'amour ne condamnerait pas l'homosexualité | Ouvert |
+| O-173 | Un Dieu d'amour ne condamnerait pas l'homosexualité | Ouvert (version 2) |
 | O-174 | « Dieu est mort » | Affaibli (version 2) |
 | O-175 | Mieux vaut que Dieu n'existe pas | Affaibli |
 
@@ -72,7 +72,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-153 Une affirmation extraordinaire demande des preuves extraordinaires
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Les récits de miracles et l'existence d'un Dieu qui intervient dans le monde
 - **L'objection** (Carl Sagan (1979), après David Hume (1748) et Laplace) : Plus une affirmation va contre ce qu'on sait, plus il faut d'indices solides. « J'ai vu un chien » demande peu ; « un mort est revenu à la vie » demande énormément. Or on n'offre que des témoignages anciens, des expériences intimes et des raisonnements disputés. C'est trop peu pour ce qu'on affirme.
@@ -84,6 +84,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-19 à 1:45](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=105s)
 - **Affirmations remontées à leur origine :** F-05 (Une foule a vu une forme lumineuse à Zeitoun en 1968) ; F-06 (Une foule a vu le soleil bouger à Fatima en 1917) ; F-09 (Des personnes ont porté des stigmates d'origine inexpliquée) ; F-10 (Des corps de saints ou de maîtres ne se décomposent pas) ; F-14 (La Lune a été fendue du temps de Mahomet). Voir [[Corpus_Affirmations]]
 - **Sources :** S-311, S-012
+
+### O-153, version 2 (lot R-05)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque accepte la règle mais pas la conclusion « c'est trop peu », jamais chiffrée. La défense répond sur l'indépendance des témoins.
+- **Réponse, version 2 :** La règle est juste, mais elle ne donne pas le résultat à elle seule. Pour dire « c'est trop peu », il faut deux choses : à quel point le fait est improbable au départ, et combien pèsent les indices réunis. L'argument affirme la conclusion sans donner ni l'une ni l'autre. Dès 1837, Charles Babbage a montré par le calcul qu'assez de témoins indépendants et plutôt fiables peuvent dépasser toute improbabilité fixée d'avance. La vraie question est donc : les témoins sont-ils indépendants ? Elle se règle dossier par dossier. Enfin, l'argument mélange deux cibles : un miracle daté, qui demande des témoins, et l'existence de Dieu, qui se discute surtout par des raisonnements.
+- **Réplique, version 2 :** Le calcul de Babbage est exact, mais il exige des témoins vraiment indépendants. Or des récits transmis dans une même communauté partagent leurs sources, leurs espoirs et leurs erreurs. Dès qu'une cause commune peut tout expliquer, ajouter des témoins n'ajoute presque plus rien. Cette règle n'est pas une invention contre la foi : un chrétien l'applique aux prodiges de l'islam, un musulman à ceux du christianisme. Celui qui croit déjà en Dieu part d'une probabilité plus haute, c'est vrai. Mais alors le miracle ne prouve plus Dieu, puisqu'il s'appuie sur lui. Pour quelqu'un qui n'a pas encore tranché, il faut des témoignages dont on a montré l'indépendance, et c'est ce qui manque le plus souvent.
+- **Attaque tentée :** La règle est bonne, mais la conclusion « c'est trop peu » n'en découle pas : il faudrait dire combien la chose est improbable au départ et combien pèsent les indices. L'argument ne donne ni l'un ni l'autre. Ce n'est pas décisif, car un critique peut tenter de compléter. (type : logique, force : moyenne)
+- **Défense tentée :** La force d'un témoignage a un plafond : le risque que toute la tradition repose sur une même erreur, une même copie ou une même invention. Si ce risque est d'un sur mille, aucun nombre de témoins liés entre eux ne peut multiplier la probabilité du fait par plus de mille. Pour un événement tenu au départ pour un sur un million, cela ne suffit pas. Un miracle connu seulement par des récits anciens liés entre eux n'est donc pas établi pour qui n'y croit pas déjà.
+- **Faits contrôlés :** Babbage pose une condition que le fait oublie : si l'on trouve des témoins indépendants « qui disent plus souvent vrai que faux », on peut toujours fixer un nombre de témoins dont l'erreur commune serait plus improbable que le miracle. La page signale juste après l'objection d'Ahmed (2015) : cette indépendance manque sans doute toujours. [imprécis] ; McGrew et Larmer écrivent que l'indépendance des témoignages, nécessaire à ce calcul simplifié, ne doit pas être supposée à la légère. Ahmed va plus loin et la dit sans doute toujours violée, mais la page ajoute qu'il reconnaît lui-même qu'une version de l'argument survit sans elle, si le rapport des probabilités ne tend pas trop vite vers 1. [exact]
+- **Motif de Claude :** La règle est juste, mais « c'est trop peu » demande de peser la probabilité de départ et l'indépendance des témoins, ce que l'argument ne fait pas. Il reste une exigence solide envers les récits de miracles, moins adaptée à l'existence de Dieu en général.
+- **Motif de Codex :** Une source commune peut enlever beaucoup de poids à des récits concordants. Ce risque justifie de vérifier leur indépendance dans chaque cas, sans suffire à écarter tous les miracles et tous les raisonnements sur Dieu.
+- **Sources ajoutées :** S-012
 
 ## O-154 Dieu est irréfutable, donc vide : le jardinier invisible et ses parodies
 
@@ -425,7 +439,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-173 Un Dieu d'amour ne condamnerait pas l'homosexualité
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** La morale sexuelle enseignée au nom de Dieu par l'Église catholique et d'autres, pas l'existence de Dieu
 - **L'objection** (Critique courante depuis les années 1970, portée aussi par des chrétiens) : Le Catéchisme catholique dit les actes homosexuels « intrinsèquement désordonnés ». Or une relation aimante entre adultes consentants ne fait de tort à personne. Ce rejet blesse : dans une enquête américaine auprès de jeunes LGBT, avoir des parents dont la religion condamne l'homosexualité allait avec environ deux fois plus de tentatives de suicide dans l'année. Un Dieu d'amour ne peut pas vouloir cela.
@@ -436,6 +450,21 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Les souffrances rapportées comptent contre la condamnation, sans en établir seules les effets. Le désaccord porte sur la valeur morale d’une union aimante et sur la nécessité de son orientation vers la procréation.
 - **Entendu dans :** [V-27 à 4:09](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=249s)
 - **Sources :** S-331, S-319
+
+### O-173, version 2 (lot R-05)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque montre que l'enquête citée mesure une difficulté à parler en famille, pas l'effet d'une doctrine. La défense s'en passe : absence de tort, et règle inégale avec les couples stériles.
+- **Argument corrigé :** Le Catéchisme catholique dit les actes homosexuels « intrinsèquement désordonnés ». Or une relation aimante entre adultes consentants ne fait de tort à personne. Ce rejet blesse : dans une enquête américaine auprès de jeunes LGBT, ceux pour qui les croyances des parents rendaient plus difficile de leur parler de sexualité avaient fait environ deux fois plus de tentatives de suicide dans l'année. Un Dieu d'amour ne peut pas vouloir cela.
+- **Réponse, version 2 :** Le chiffre mesure une difficulté à parler en famille, pas l'effet d'un enseignement. Les auteurs précisent qu'on ne peut pas en tirer une cause. Une autre étude, menée à New York, a comparé les milieux religieux eux-mêmes : elle trouve davantage de rejet de soi, mais pas d'effet principal sur la santé mentale. L'Église catholique dit par ailleurs juger des actes, qui doivent rester du genre qui donne la vie, et non des personnes. Reste la question morale : une relation aimante et consentie peut-elle être mauvaise ? L'argument répond non sans discuter la thèse adverse. C'est là que se joue le débat, pas dans ce chiffre.
+- **Réplique, version 2 :** Dire que l'acte du couple stérile est « du genre » qui donne la vie décrit une forme biologique. Il reste à expliquer pourquoi cette forme compterait moralement quand on sait qu'aucune vie n'en viendra. L'encyclopédie de Stanford juge que les défenseurs hésitent : tantôt ils mettent l'amour au centre, ce qui ouvre la porte aux couples de même sexe, tantôt la procréation, et la règle paraît réduite à un geste. Quant à la séparation entre actes et personnes, le même Catéchisme appelle aussi « objectivement désordonnée » la tendance elle-même, pas seulement les actes. Une personne peut donc raisonnablement se sentir visée, même accueillie avec respect. L'enquête ne prouve pas une cause, mais l'argument tient sans elle : il repose sur l'absence de tort et sur la règle inégale.
+- **Attaque tentée :** L'enquête ne mesure pas ce que l'argument lui fait dire. La question posée était : les croyances de vos parents ont-elles rendu plus difficile de leur parler de votre sexualité ? Elle mesure une difficulté familiale, pas l'effet d'une doctrine. Le cœur moral de l'argument n'est pas réfuté pour autant. (type : source, force : forte)
+- **Défense tentée :** L'Église catholique dit les actes homosexuels « intrinsèquement désordonnés » parce qu'ils ferment l'acte sexuel au don de la vie. Mais elle marie des couples dont elle sait qu'ils sont stériles, et leur mariage est pleinement valable. Ce qui fait la valeur de ces unions est alors l'amour fidèle et l'entraide, et des couples de même sexe peuvent y répondre. Condamner une relation aimante qui ne fait de tort à personne n'est donc pas ce qu'on attend d'un Dieu d'amour.
+- **Faits contrôlés :** Dans l'étude, la variable « croyances religieuses parentales contre l'homosexualité » vient d'une seule question : les croyances de vos parents ont-elles rendu plus difficile de leur parler de votre sexualité ? 1 146 personnes sur 2 399 (47,8 %) ont répondu oui. Elle ne mesure donc pas directement ce que croient les parents. [exact] ; Le canon 1084 dit que l'impuissance antérieure et perpétuelle annule le mariage (§ 1) et que la stérilité ne l'interdit ni ne l'annule (§ 3), sauf tromperie visée par le canon 1098. « Seule » vaut pour la comparaison avec la stérilité : d'autres empêchements existent (canons 1083, 1085, etc.). [exact]
+- **Motif de Claude :** L'enquête ne prouve pas de lien de cause, et le cœur du débat est ailleurs : un acte sans tort pour personne peut-il être mauvais ? L'argument le nie, la morale catholique l'affirme au nom du sens de l'acte, et chacun rejette la prémisse de l'autre.
+- **Motif de Codex :** L’enquête ne permet pas d’attribuer les tentatives de suicide à l’enseignement religieux. Le cas du couple stérile fait ressortir le désaccord moral sur la valeur de la forme procréative d’un acte quand aucune conception n’est possible et qu’aucun tort n’est établi.
+- **Sources ajoutées :** S-3084, S-3085
 
 ## O-174 « Dieu est mort »
 

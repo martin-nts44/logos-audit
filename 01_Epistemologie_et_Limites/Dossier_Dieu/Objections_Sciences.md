@@ -22,7 +22,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-080 | La science n'a pas prouvé que l'univers a commencé | Tient |
 | O-081 | L'énergie totale de l'univers est nulle, il n'a rien coûté | Affaibli |
 | O-082 | Le multivers explique le réglage fin sans régleur | Affaibli (version 2) |
-| O-083 | Un univers immense et presque partout mortel n'est pas fait pour nous | Ouvert |
+| O-083 | Un univers immense et presque partout mortel n'est pas fait pour nous | Ouvert (version 2) |
 | O-084 | L'évolution explique le vivant sans concepteur | Affaibli |
 | O-085 | Des organes mal conçus contredisent un concepteur direct | Tient |
 | O-086 | Des milliards d'années et des extinctions massives : un étrange chemin vers nous | Affaibli |
@@ -166,7 +166,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-083 Un univers immense et presque partout mortel n'est pas fait pour nous
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu dont les humains seraient le souci principal
 - **L'objection** (Nicholas Everitt, 2004 ; Michael Martin) : L'univers observable mesure environ 93 milliards d'années-lumière et a 13,8 milliards d'années. Notre espèce n'en occupe qu'un point, depuis moins de 0,003 % de sa durée. Presque partout ailleurs, nous mourrions aussitôt. Un Dieu qui s'intéresse d'abord aux humains aurait plutôt fait un monde à leur échelle : la découverte de cette immensité rend donc ce Dieu moins probable.
@@ -177,6 +177,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** La faible place occupée par les humains contredit une attente de monde à leur échelle. La priorité que leur donnerait un créateur n’impose toutefois aucune proportion entre importance et étendue.
 - **Entendu dans :** [V-09 à 14:19](https://www.youtube.com/watch?v=TSyYf_Kokos&t=859s), [V-18 à 1:04:44](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3884s), [V-20 à 6:06](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=366s), [V-27 à 19:45](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1185s)
 - **Sources :** S-242, S-253, S-028
+
+### O-083, version 2 (lot R-05)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque montre que des chrétiens admettaient déjà un ciel immense, bien avant les télescopes. La défense garde l'attente déçue, surtout pour la durée.
+- **Réponse, version 2 :** L'argument dit que l'immensité du ciel contredit ce que la foi faisait attendre. Pour l'espace, l'histoire dit autre chose. Au VIe siècle, le chrétien Boèce écrivait déjà que la Terre n'est qu'un point comparée au ciel, et il en tirait une leçon de modestie. En 1440, Nicolas de Cues, futur cardinal, soutenait, à partir de sa réflexion sur Dieu, que l'univers n'a ni centre fixe ni bord. Un monde « à notre échelle » n'était donc pas une attente évidente de la foi. Il faut d'ailleurs de vieilles étoiles pour fabriquer le carbone de nos corps, et rien n'interdit que Dieu aime les galaxies pour elles-mêmes. L'argument suppose aussi, sans le montrer, que l'importance d'un être se mesure à la place qu'il occupe. Il garde une force sur la durée : ces auteurs n'annonçaient pas des milliards d'années sans humains.
+- **Réplique, version 2 :** Le problème n'est pas le gaspillage, c'est l'attente. Dire qu'il faut de vieilles étoiles pour fabriquer le carbone est vrai avec nos lois, mais un tout-puissant choisit les lois. Cette contrainte pèse donc sur un univers sans Dieu, pas sur lui, et l'explication par les étoiles renforce l'argument au lieu de l'affaiblir. On peut imaginer que Dieu aimait aussi les galaxies pour elles-mêmes. C'est possible, mais on ajoute alors un but après avoir vu le résultat. Et si les humains ne sont plus le souci principal de Dieu, l'argument a touché sa cible : il vise seulement le Dieu dont nous serions le centre. Il compare deux attentes, comme un médecin pèse un symptôme, et ne prétend pas conclure à lui seul.
+- **Attaque tentée :** L'argument présente l'immensité du ciel comme une découverte contraire à ce que la foi faisait attendre. Or des penseurs chrétiens l'avaient déjà admise, et l'un d'eux l'avait déduite de Dieu, bien avant les télescopes. Cela atteint la partie « espace », pas la partie « durée ». (type : fait, force : forte)
+- **Défense tentée :** Sans Dieu, si la vie naît par des causes naturelles, il faut un univers vieux et vaste : c'est la seule sorte d'univers où nous pouvions apparaître. Avec un Dieu tout-puissant occupé d'abord des humains, bien d'autres mondes étaient possibles, dont des mondes à notre échelle. Un univers de 13,8 milliards d'années où notre espèce occupe moins de 0,003 % de la durée était donc plus attendu sans ce Dieu qu'avec lui. C'est un indice contre lui, pas une preuve.
+- **Faits contrôlés :** Boèce fait dire à la Philosophie que, selon les démonstrations de l'astronomie, le globe terrestre n'est qu'un point comparé au ciel, et n'occupe pour ainsi dire aucune place. Il s'en sert pour rabaisser la gloire humaine, pas pour parler de l'existence de Dieu. La date « vers 524 » n'a pas été retrouvée dans la page. [exact] ; Everitt, cité par Thomas, dit que la science moderne « réduit nettement la probabilité » que le théisme soit vrai : c'est une baisse de probabilité, pas une réfutation. Citation de seconde main. [exact]
+- **Motif de Claude :** Le poids de l'indice dépend de ce qu'on attendait d'un Dieu soucieux des humains. Boèce et Nicolas de Cues montrent qu'un ciel immense ne choquait pas la foi, mais un tout-puissant n'avait pas besoin de milliards d'années pour nous former.
+- **Motif de Codex :** Le choix des lois rend légitime la question du long délai avant notre apparition. Encore faut-il juger qu’un créateur soucieux avant tout des humains préférerait les faire apparaître tôt et dans un espace à leur échelle.
+- **Sources ajoutées :** S-3076, S-242
 
 ## O-084 L'évolution explique le vivant sans concepteur
 

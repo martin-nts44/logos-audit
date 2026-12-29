@@ -34,7 +34,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-042 | Les dieux qui punissent auraient été inventés pour tenir les foules | Affaibli |
 | O-043 | Les prophètes étaient peut-être épileptiques | Affaibli |
 | O-044 | Un casque magnétique ferait rencontrer Dieu en laboratoire | Réfuté |
-| O-045 | Une drogue peut donner la même rencontre avec Dieu | Ouvert |
+| O-045 | Une drogue peut donner la même rencontre avec Dieu | Affaibli (version 2) |
 | O-046 | « Tout ce que vous demanderez, je le ferai » : les prières restent sans effet | Tient |
 | O-047 | Pourquoi Dieu ne guérit-il jamais les amputés ? | Tient |
 | O-048 | On compte les prières exaucées et on oublie les autres | Tient |
@@ -362,7 +362,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-045 Une drogue peut donner la même rencontre avec Dieu
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** La valeur de preuve des expériences mystiques
 - **L'objection** (Argument courant depuis les années 1960 ; données de Roland Griffiths et son équipe, 2019) : Des milliers de personnes disent avoir rencontré Dieu ou une « réalité ultime » sous psilocybine, LSD, ayahuasca ou DMT. Une enquête de 2019 a comparé leurs récits à ceux de gens qui n’avaient rien pris : ils se ressemblent de façon frappante. Environ deux tiers de ceux qui se disaient athées avant ne le faisaient plus après. Si une molécule suffit à produire l’expérience et la conviction, l’expérience ne prouve rien sur Dieu.
@@ -374,6 +374,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Qu'une molécule déclenche l'expérience ne montre pas que l'expérience est toujours trompeuse, donc « ne prouve rien » est trop fort. Mais sans contrôle extérieur, elle reste un indice faible, surtout pour ceux qui ne l'ont pas vécue.
 - **Affirmations remontées à leur origine :** F-08 (Les expériences de mort imminente sont les mêmes partout). Voir [[Corpus_Affirmations]]
 - **Sources :** S-206, S-207
+
+### O-045, version 2 (lot R-04)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque montre que l'enquête n'a interrogé que des gens ayant vécu une « rencontre », et que les athées y changent d'avis autant sans drogue. La défense garde : rien ne permet de séparer les bonnes rencontres des mauvaises.
+- **Réponse, version 2 :** L'argument tire trop de l'enquête. Elle n'a interrogé que des gens qui disaient avoir rencontré Dieu : elle ne peut donc pas montrer qu'une molécule « suffit ». Parmi eux, les athées ont changé d'avis autant sans drogue (74 %, sur 24 personnes environ) qu'avec (67 %). Et quand une équipe où figurait le même chercheur a suivi 657 personnes avant et après la psilocybine, le nombre d'athées et de croyants n'a pas bougé. Surtout, qu'une cause artificielle produise une expérience ne dit pas que cette expérience est toujours fausse : un rêve fait voir un arbre, et voir un arbre prouve encore quelque chose. On peut dire que ces récits sont un indice fragile, pas qu'ils ne prouvent rien.
+- **Réplique, version 2 :** Il est vrai qu'une cause dans le cerveau ne prouve pas l'erreur : voir un arbre en a une aussi. Mais pour l'arbre, on peut vérifier autrement. Ici ce contrôle manque, et il y a une raison précise de se méfier. Dans une enquête auprès de 2 561 personnes ayant pris de la DMT, la plupart disent que l'être rencontré était conscient et réel, dans une autre dimension, et elles l'appellent guide, esprit ou extraterrestre. Peu de gens, croyants compris, prendront tous ces récits au mot. Or ils ont le même genre de cause et la même force de conviction. Le croyant peut garder son expérience pour lui. Il ne peut pas demander aux autres d'y voir une preuve solide, tant que rien ne sépare les bonnes rencontres des mauvaises.
+- **Attaque tentée :** La conclusion « l'expérience ne prouve rien » ne suit pas du fait qu'une molécule peut la produire, et le chiffre des deux tiers ne montre pas qu'une molécule « suffit à produire la conviction ». (type : logique, force : decisive)
+- **Défense tentée :** Sous psilocybine, LSD, ayahuasca ou DMT, des gens racontent des rencontres avec Dieu très proches de celles vécues sans drogue. D'autres, sous DMT, rencontrent des guides, des esprits ou des extraterrestres, et les jugent tout aussi réels. La force de la conviction ne permet donc pas de trier le vrai du faux. Conclusion nette : sans contrôle extérieur, une telle expérience est un indice faible pour ceux qui ne l'ont pas vécue.
+- **Faits contrôlés :** Étude de 657 personnes qui prévoyaient de prendre de la psilocybine hors laboratoire, cosignée par Griffiths : 24 % d'athées avant, 25 % deux à trois mois après ; 46 % puis 47 % de croyants. Limites données par les auteurs : pas de groupe sans drogue, surtout des usagers expérimentés, et de forts changements restent possibles dans d'autres contextes. [exact] ; Dans l'enquête de 2019, parmi les athées d'avant la rencontre, 74 % (sans drogue) et 67 % (avec drogue) ne se disent plus athées ; l'écart n'est pas statistiquement significatif. Ces réponses sont données de mémoire, par des volontaires qui disent tous avoir vécu une rencontre de Dieu. [exact] ; Les chiffres sont justes (74 % et 67 %, écart non significatif ; 809 et 3 476 personnes ; 3 % et 21 % d'athées avant). La conclusion « donc pas d'effet propre à la molécule » n'est pas dans l'article : 3 % de 809 ne font qu'environ 24 athées sans drogue, contre environ 730 avec drogue, et tous ont été choisis parce qu'ils avaient vécu une rencontre. On peut seulement dire que l'enquête ne montre pas de différence entre les deux groupes. [imprécis] ; Le nombre (2 561) et les cinq noms sont exacts. La plupart des répondants jugent l'entité consciente, intelligente et bienveillante, et existant dans une dimension de la réalité réelle « mais différente ». Le même résumé ajoute que plus de la moitié des athées d'avant ne se disaient plus athées après : à ne pas taire. [imprécis]
+- **Motif de Claude :** Une cause chimique ne rend pas une expérience fausse, et l'enquête, limitée à ceux qui disent avoir rencontré Dieu, ne montre pas qu'une molécule suffit. « Ne prouve rien » est donc excessif, mais l'absence de contrôle extérieur en fait un indice fragile.
+- **Motif de Codex :** En sélectionnant des personnes qui rapportent déjà une rencontre, on ne mesure pas ce que la molécule suffit à produire. La diversité des êtres rencontrés invite à chercher une vérification indépendante sans enlever toute valeur aux récits.
+- **Sources ajoutées :** S-3069, S-3070, S-3071
 
 ## O-046 « Tout ce que vous demanderez, je le ferai » : les prières restent sans effet
 
