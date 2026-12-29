@@ -46,6 +46,13 @@ export const commun = {
 };
 
 export const proposer = {
+  ferme: {
+    chapeau: "Le formulaire du site n'est pas encore ouvert. En attendant, écrivez-nous sur GitHub.",
+    raison: "Un avis sur Dieu peut révéler une croyance. Avant de garder de tels textes, nous voulons finir la protection des données et la faire relire.",
+    bouton: 'Proposer sur GitHub',
+    public: "Il faut un compte gratuit, et le message est public : n'y mettez rien de privé.",
+    numero: "Numéro à rappeler dans votre message :",
+  },
   titre: 'Proposer un argument',
   description: 'Proposez un argument, une réponse, une source ou une correction. Pas de compte, e-mail facultatif.',
   chapeau: 'Un argument oublié, une erreur, un verdict à contester : écrivez-le. Une personne le lit, puis des IA de deux fournisseurs l’examinent.',

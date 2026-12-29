@@ -95,3 +95,7 @@ export interface Statistiques {
 }
 export interface Changement { date: string; texte: string; id?: string }
 export interface Filtres { camp?: Camp; verdict?: Verdict; tradition?: string; nature?: string; domaine?: string; avancement?: Avancement; tri?: 'pertinence' | 'numero' | 'titre' }
+
+/** Test de neutralité des juges (data/miroir/resultats.json). */
+export interface MesureMiroir { ecart: number; ic95: [number, number]; p: number }
+export interface Miroir { date: string; reponses: number; principal: { A: MesureMiroir; B: MesureMiroir }; juges_du_dossier: { A: MesureMiroir; B: MesureMiroir } }

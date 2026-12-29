@@ -14,9 +14,9 @@ Prenez ce qui vous plaît. Annoncez-le dans une [issue](https://github.com/marti
 
 ## Pour les développeurs et chercheurs
 
-### 1. Le test du miroir (D-006), priorité du projet
+### 1. Refaire le test du miroir (D-006)
 
-**Une IA juge-t-elle pareil le même raisonnement selon qu'il conclut pour ou contre Dieu ?** Si la réponse est non, toute « preuve » de Dieu par une IA est suspecte, y compris ce dépôt. La méthode, les conditions d'arrêt et les précautions sont dans le [plan d'action](../01_Epistemologie_et_Limites/Plan_d_action.md). Rien n'est commencé. À écrire avant toute mesure : nombre de cas, test statistique, seuil.
+**Une IA juge-t-elle pareil le même raisonnement selon qu'il conclut pour ou contre Dieu ?** Fait le 2026-12-29 sur quatre modèles : [aucun biais détecté](../01_Epistemologie_et_Limites/Test_du_miroir.md), écart plus petit que 5 points sur 100. À refaire par quelqu'un d'autre, avec un troisième fournisseur, un effort de réflexion élevé et des raisonnements au vocabulaire religieux. Tout est prêt : `node _agents/scripts/miroir.mjs`.
 
 ### 2. La carte des désaccords (D-007)
 
@@ -40,7 +40,7 @@ Le test publié retire des images, pas des manuscrits entiers. Le code et les do
 
 ### 7. Réunir un croyant et un athée
 
-Deux philosophes, une seule prémisse, un texte commun disant ce qui les sépare et ce qui ferait changer d'avis chacun. Un [modèle en cinq étapes](https://arxiv.org/abs/2607.16374) existe. À faire après le test du miroir.
+Deux philosophes, une seule prémisse, un texte commun disant ce qui les sépare et ce qui ferait changer d'avis chacun. Un [modèle en cinq étapes](https://arxiv.org/abs/2607.16374) existe.
 
 ## Les questions qui restent vraiment ouvertes
 

@@ -118,6 +118,8 @@ export const commun = soigner({
         { href: '/proposer', nom: 'Proposer un argument' },
         { href: '/charte', nom: 'Charte' },
         { href: '/confidentialite', nom: 'Confidentialité' },
+        { href: '/mentions', nom: 'Mentions légales' },
+        { href: '/images', nom: 'Galerie' },
         { href: '/contact', nom: 'Contact' },
         { href: '/plan', nom: 'Plan du site' },
       ],
@@ -220,6 +222,11 @@ export const accueil = soigner({
     note: "Les deux camps n'ont pas le même nombre d'arguments, et ne visent pas la même chose. Ce n'est pas un match.",
     noteLien: 'Pourquoi on ne compte pas les points',
   },
+  galerie: {
+    titre: 'Des peintures pour réfléchir',
+    texte: "Une œuvre du monde catholique, une œuvre du monde sunnite, toujours côte à côte. Elles ne prouvent rien : elles accompagnent.",
+    lien: 'Voir toute la galerie',
+  },
   aujourdhui: {
     titre: 'Où en est le projet',
     changements: 'Derniers changements',
@@ -228,6 +235,7 @@ export const accueil = soigner({
   proposer: {
     titre: 'Un argument manque ? Une erreur ?',
     texte: "Écrivez-le avec vos mots. Pas besoin de compte, ni d'e-mail, ni de savoir coder. Nous cherchons s'il existe déjà, puis il passe par les mêmes étapes que les autres.",
+    ferme: "Écrivez-le avec vos mots. Le formulaire du site n'est pas encore ouvert : en attendant, les propositions passent par GitHub.",
     bouton: 'Proposer un argument',
   },
 });
@@ -547,6 +555,13 @@ export const methode = soigner({
       ],
     },
   ],
+  neutralite: {
+    titre: 'Les juges IA penchent-ils d’un côté ?',
+    question: "Nous leur avons donné 80 raisonnements en double. Une fois, la conclusion est « Dieu existe ». L'autre fois, « Dieu n'existe pas ». Pas un autre mot ne change. Un juge neutre doit donner la même note.",
+    resultat: "Aucun parti pris détecté : l'écart est plus petit que 5 points sur 100. Les règles du test étaient écrites et publiées avant la mesure.",
+    limites: "Ce test ne dit rien sur Dieu. Il a ses limites : quatre modèles, deux sociétés, une seule langue, et des IA qui répondaient vite. Un parti pris plus fin, ou caché dans la façon d'écrire les réponses, lui échapperait.",
+    lien: 'Lire le protocole et tous les résultats',
+  },
   memoire: {
     titre: "Est-ce que l'IA apprend de ses erreurs ?",
     texte: "Une IA oublie tout entre deux séances. Le projet garde donc des notes écrites, et fait passer un examen pour mesurer si ces notes aident vraiment.",
@@ -661,14 +676,20 @@ export const contact = soigner({
     { titre: 'Relire des textes en tant que spécialiste', texte: "Philosophie, histoire, exégèse, hébreu, arabe, grec, sanskrit, physique : une relecture humaine est ce qui manque le plus au projet.", href: 'https://github.com/martin-nts44/logos-audit/issues/new/choose', lien: 'Écrire sur GitHub' },
     { titre: 'Poser une question ou signaler un problème sur le site', texte: "Le suivi du projet se fait sur GitHub. Il faut y avoir un compte gratuit, et les messages y sont publics : n'y mettez rien de privé.", href: 'https://github.com/martin-nts44/logos-audit/issues', lien: 'Voir les questions déjà posées' },
   ],
+  ferme: { titre: 'Proposer un argument, une réponse ou une source', texte: "Le formulaire du site n'est pas encore ouvert. En attendant, écrivez sur GitHub, avec un compte gratuit : le message est public.", href: '/proposer', lien: 'Comment faire' },
+  contesterFerme: "Notez le numéro de l'argument, par exemple O-012, et écrivez-nous sur GitHub ce qui ne va pas.",
+  donneesFerme: 'Ce site ne garde rien de vous pour le moment. Le détail est dans',
   donnees: "Pour effacer une proposition envoyée ici, utilisez le lien de suivi reçu à l'envoi : il contient un bouton « Effacer ». Le détail est dans",
   donneesLien: 'Confidentialité',
 });
 
 export const images = soigner({
-  titre: 'Pourquoi ces images ?',
-  description: "Pourquoi une fresque de Michel-Ange et six œuvres catholiques et sunnites sur un site qui veut rester neutre.",
-  chapeau: "Le projet tient en trois verbes : croire, douter, vérifier. L'accueil les illustre avec des œuvres catholiques et du monde musulman sunnite, toujours par deux, à la même taille.",
+  titre: 'La galerie',
+  description: 'La galerie du site : une fresque de Michel-Ange et douze paires de peintures, du monde catholique et du monde musulman sunnite.',
+  chapeau: "Des peintures accompagnent chaque grande page. Toujours par deux : une œuvre du monde catholique, une œuvre du monde musulman sunnite, avec un écart entre elles.",
+  voirPage: 'Voir la page',
+  source: 'Source',
+  verbes: 'Croire, douter, vérifier',
   sections: [
     {
       titre: 'La grande image',
@@ -687,13 +708,13 @@ export const images = soigner({
     {
       titre: 'Ma religion interdit de représenter Dieu ou les prophètes',
       blocs: [
-        "Nous le savons, et nous ne voulons blesser personne. Dieu et Jésus n'apparaissent ici que dans des œuvres catholiques, montrées comme des œuvres d'art. Muhammad n'est représenté nulle part. Les œuvres du monde musulman ne montrent que des savants et un fidèle.",
+        "Nous le savons, et nous ne voulons blesser personne. Dieu et Jésus n'apparaissent ici que dans des œuvres catholiques, montrées comme des œuvres d'art. Muhammad n'est représenté nulle part. Les œuvres du monde musulman montrent des savants, des lecteurs, des musiciennes, une ville, une forêt et une machine, jamais un prophète.",
       ],
     },
     {
       titre: "Pourquoi seulement le catholicisme et l'islam sunnite ?",
       blocs: [
-        "C'est un choix du responsable du projet, pas un classement. Le judaïsme, les autres chrétiens, les chiites, les religions d'Asie et les athées ont la même place dans la discussion. Une œuvre à proposer ? [Dites-le-nous](/contact).",
+        "C'est un choix du responsable du projet, pas un classement. Quelques peintres ne se laissent pas ranger si vite : Vermeer s'est sans doute converti au catholicisme pour se marier, et l'empereur Akbar aimait faire débattre toutes les religions. Le judaïsme, les autres chrétiens, les chiites, les religions d'Asie et les athées ont la même place dans la discussion. Une œuvre à proposer ? [Dites-le-nous](/contact).",
       ],
     },
     {
@@ -710,7 +731,8 @@ export const images = soigner({
           "**La Création d'Adam :** Michel-Ange, 1511, domaine public ; photographie de Jörg Bittner Unna, 2011, domaine public. Le site en montre une partie. Rien n'a été repeint.",
           "**Millet, Le Caravage, Matejko, observatoire d'Istanbul :** domaine public, fichiers de Wikimedia Commons.",
           '**Osman Hamdi Bey (2025.264) et Ebussuud (25.83.9) :** Metropolitan Museum of Art, New York, domaine public.',
-          'Les six œuvres sont recadrées au même format, sans autre retouche.',
+          '**Toutes les autres peintures :** domaine public, fichiers de Wikimedia Commons. Le lien « Source » est sous chaque œuvre.',
+          'Les œuvres sont recadrées sur les pages, et montrées entières dans cette galerie. Aucune n’est retouchée, et aucune image n’est faite par une IA.',
           "**Logo :** les deux mains redessinées d'après la photographie de la fresque, avec les couleurs mesurées dessus. Le fond bleu et le disque doré sont ajoutés.",
           '**Lettres :** EB Garamond, Ysabeau Office, Amiri et la famille Noto, toutes libres et servies par le site lui-même.',
         ],

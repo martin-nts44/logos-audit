@@ -15,9 +15,9 @@ tags: [recherche, dieu, dossier, contre]
 
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
-| O-026 | Des gens sincères ne croient pas, sans faute de leur part | Tient |
+| O-026 | Des gens sincères ne croient pas, sans faute de leur part | Ouvert (version 2) |
 | O-027 | La croyance en Dieu suit la carte du monde | Ouvert (version 2) |
-| O-028 | Que deviennent ceux qui n’ont jamais entendu parler de Jésus ? | Tient |
+| O-028 | Que deviennent ceux qui n’ont jamais entendu parler de Jésus ? | Tient (version 2) |
 | O-029 | S’il existait, Dieu pourrait se montrer clairement | Ouvert (version 2) |
 | O-030 | Dieu se tait même pour ceux qui le cherchent de tout leur cœur | Affaibli (version 2) |
 | O-031 | Les premiers humains n’avaient pas l’idée d’un Dieu unique | Affaibli (version 2) |
@@ -26,7 +26,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-034 | « Vous êtes déjà athée de tous les autres dieux, j’en retire un de plus » | Affaibli |
 | O-035 | Tous les anciens dieux sont morts, le vôtre suivra | Affaibli |
 | O-036 | Né ailleurs, vous auriez une autre religion | Affaibli |
-| O-037 | Des expériences et des conversions dans tous les sens | Tient |
+| O-037 | Des expériences et des conversions dans tous les sens | Tient (version 2) |
 | O-038 | Notre cerveau voit des êtres partout, et Dieu en serait un effet | Affaibli |
 | O-039 | L’homme a fait Dieu à son image | Affaibli |
 | O-040 | On croit par besoin : le désir d’un père et la peur de la mort | Affaibli |
@@ -35,15 +35,15 @@ tags: [recherche, dieu, dossier, contre]
 | O-043 | Les prophètes étaient peut-être épileptiques | Affaibli |
 | O-044 | Un casque magnétique ferait rencontrer Dieu en laboratoire | Réfuté |
 | O-045 | Une drogue peut donner la même rencontre avec Dieu | Affaibli (version 2) |
-| O-046 | « Tout ce que vous demanderez, je le ferai » : les prières restent sans effet | Tient |
-| O-047 | Pourquoi Dieu ne guérit-il jamais les amputés ? | Tient |
-| O-048 | On compte les prières exaucées et on oublie les autres | Tient |
+| O-046 | « Tout ce que vous demanderez, je le ferai » : les prières restent sans effet | Tient (version 2) |
+| O-047 | Pourquoi Dieu ne guérit-il jamais les amputés ? | Juges en désaccord (version 2) |
+| O-048 | On compte les prières exaucées et on oublie les autres | Tient (version 2) |
 | O-049 | Les plus intelligents et les grands savants ne croient pas | Affaibli |
 | O-050 | Les pays les moins croyants vont très bien | Affaibli |
 
 ## O-026 Des gens sincères ne croient pas, sans faute de leur part
 
-**Verdict :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
 
 - **Vise :** Un Dieu personnel parfaitement aimant, toujours ouvert à une relation consciente avec chacun
 - **L'objection** (John L. Schellenberg, depuis 1993) : Un Dieu parfaitement aimant voudrait que chacun puisse entrer en relation avec lui à tout moment, sauf celui qui lui ferme la porte. Or on ne peut pas commencer une relation avec quelqu’un dont on ignore l’existence. Pourtant, des gens cherchent honnêtement, ne refusent rien, et ne croient pas. Donc ce Dieu-là n’existe pas.
@@ -54,6 +54,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Pour la cible qui promet une relation consciente toujours accessible, un chercheur sincère incapable de croire pose directement problème. Espérer que quelqu’un existe ne suffit pas à reconnaître sa présence, et un délai abandonne la disponibilité permanente.
 - **Entendu dans :** [V-02 à 16:57](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=1017s), [V-03 à 12:28](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=748s), [V-04 à 1:13:08](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=4388s), [V-09 à 25:44](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1544s), [V-11 à 13:54](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=834s), [V-26 à 0:44](https://www.youtube.com/watch?v=7hBpZ-ystOg&t=44s), [V-26 à 2:09](https://www.youtube.com/watch?v=7hBpZ-ystOg&t=129s), [V-26 à 3:34](https://www.youtube.com/watch?v=7hBpZ-ystOg&t=214s), [V-26 à 5:18](https://www.youtube.com/watch?v=7hBpZ-ystOg&t=318s), [V-27 à 37:39](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2259s)
 - **Sources :** S-185, S-154
+
+### O-026, version 2 (lot R-09)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il change.
+
+- **Résumé de la tentative :** L'attaque vise la prémisse qui porte tout : on pourrait commencer une relation avec quelqu'un dont on espère seulement l'existence. La défense répond qu'un amour compatible avec n'importe quel silence ne veut plus rien dire.
+- **Réponse, version 2 :** L'argument est bien construit, mais une étape porte presque tout : sans croire que Dieu existe, on ne pourrait pas entrer en relation avec lui. Or on peut s'adresser à quelqu'un dont on espère seulement l'existence, comme un naufragé qui répond à une voix incertaine. Des philosophes soutiennent qu'un tel espoir, ou une foi sans certitude, peut suffire pour commencer. Un chercheur sincère qui dit « si tu es là, aide-moi » ne serait donc pas forcément exclu. L'argument doit aussi montrer qu'un amour parfait n'accepte jamais aucun délai. Ces prémisses sont discutables, pas absurdes. La conclusion « ce Dieu n'existe pas » est donc plus ferme que ce qui est établi.
+- **Réplique, version 2 :** Savoir que quelqu'un existe n'oblige pas à l'aimer : un enfant qui connaît ses parents peut encore s'éloigner, grandir et choisir. La liberté et la maturité n'exigent donc pas, en général, que Dieu reste inconnu. Un délai pourrait aider certaines personnes ; il faudrait qu'il soit utile à toutes celles qui cherchent sans trouver, y compris celles qui meurent sans avoir cru. Invoquer une raison inconnue est permis, car notre savoir est limité. Mais cela affaiblit aussi la promesse : si l'amour parfait est compatible avec n'importe quel silence, on ne sait plus ce que ce mot annonce. Enfin, on ne peut pas lire dans les cœurs, mais soupçonner tous les incroyants d'une fermeture cachée est une accusation sans preuve.
+- **Attaque tentée :** La prémisse « on ne peut pas commencer une relation avec quelqu'un dont on ignore l'existence » est contestée : l'espoir ou une confiance sans certitude peuvent suffire. (type : logique, force : forte)
+- **Défense tentée :** Un Dieu parfaitement aimant et toujours ouvert à une relation consciente avec chacun ne laisserait pas une personne capable et non fermée ignorer qu'il existe. Or il semble exister de telles personnes. Si ces deux points sont vrais, ce Dieu-là n'existe pas. L'argument vise cette idée précise de l'amour divin, non toute idée de Dieu.
+- **Faits contrôlés :** La notice rapporte que l'on peut contester la nécessité de croire que Dieu existe : une foi sans croyance, ou l'idée que son existence est assez probable pour agir, suffirait peut-être à commencer une relation. Elle cite plusieurs auteurs en ce sens, et une critique. [exact] ; Schellenberg soutient qu'on ne peut même pas commencer une relation personnelle, consciente et réciproque, sans croire que l'autre existe. [exact] ; La notice présente cette réponse comme une possibilité : si la non-résistance d'une personne vient de motifs impropres, Dieu pourrait lui laisser l'occasion de les changer avant qu'elle ne croie. [exact]
+- **Motif de Claude :** Tout repose sur deux prémisses : il faut croire pour commencer une relation, et un amour parfait n'admet aucun délai. Le croyant peut les rejeter par l'espoir sans certitude, l'incroyant peut les défendre par le cas de ceux qui meurent sans avoir trouvé.
+- **Motif de Codex :** Le désaccord porte sur ce qui suffit pour commencer une relation consciente. Une prière adressée à un interlocuteur dont on espère seulement l’existence peut compter comme un premier contact ou comme une recherche encore sans réponse.
+- **Sources ajoutées :** S-185
 
 ## O-027 La croyance en Dieu suit la carte du monde
 
@@ -86,7 +100,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-028 Que deviennent ceux qui n’ont jamais entendu parler de Jésus ?
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La doctrine stricte « pas de salut sans foi explicite en Jésus avant la mort », tenue avec un Dieu juste qui aime tout le monde et veut le salut de tous
 - **L'objection** (Objection très ancienne ; discutée aujourd’hui par John Hick et William L. Craig) : Selon une estimation démographique, environ 55 milliards d’humains sur 117 sont nés avant l’an 1, soit 47 %. S’y ajoutent les peuples d’Amérique, d’Océanie et d’ailleurs, restés sans contact avec le christianisme pendant des siècles. S’il faut croire en Jésus avant de mourir pour être sauvé, une grande part de l’humanité est exclue sans y être pour rien. Un Dieu juste qui veut le salut de tous ne ferait pas cela.
@@ -99,6 +113,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-05 à 4:22](https://www.youtube.com/watch?v=tygtsVbfgwM&t=262s), [V-12 à 28:08](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=1688s), [V-27 à 32:48](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1968s)
 - **Textes traduits depuis un témoin ancien :** L-038 (Coran 3,85) ; L-029 (Jean 14,6) ; L-059 (Bhagavad-Gita 9, 23 et 9, 29). Voir [[Traductions_Passages]]
 - **Sources :** S-186, S-187, S-188
+
+### O-028, version 2 (lot R-11)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque montre que Thomas d'Aquin n'exigeait pas une foi explicite avant la venue de Jésus : le chiffre de 55 milliards vise à côté. La défense garde les peuples nés plus tard et jamais atteints.
+- **Réponse, version 2 :** Le grand chiffre de l'argument ne touche pas la version classique de la doctrine. Thomas d'Aquin demande une foi explicite au Christ, mais après sa venue. Pour ceux qui vivaient avant, il admet une foi implicite. Il la juge possible même pour des païens sans révélation, s'ils croyaient que Dieu délivrerait les hommes à sa manière. Compter 55 milliards de personnes nées avant l'an 1 comme exclues par cette doctrine est donc une erreur de cible. Il faut retirer ce chiffre, ou nommer une version qui exige vraiment de connaître Jésus avant sa naissance. L'objection reste forte pour les peuples nés plus tard et jamais atteints par le message : c'est là qu'elle doit se placer.
+- **Réplique, version 2 :** Dire que l’on peut être sauvé en suivant la lumière reçue est juste envers ces personnes, mais change la règle : la foi explicite en Jésus n’est plus exigée de tous. On peut aussi garder la règle, à un prix élevé. Il faut supposer que, dans des peuples entiers et pendant des millénaires, aucun de ceux qui se sont perdus n’aurait cru s’il avait entendu le message. Son défenseur, William Craig, la juge possible, et même plausible, sans la démontrer. Elle montre qu’on peut éviter une contradiction logique. Elle ne donne aucune raison de penser que naître au bon endroit coïncide si bien avec la disposition à croire. L’objection garde donc sa force contre la doctrine stricte.
+- **Attaque tentée :** Le chiffre principal, 55 milliards de personnes nées avant l'an 1, vise des gens auxquels un grand représentant de la doctrine stricte n'applique pas cette exigence. (type : cible, force : forte)
+- **Défense tentée :** Une grande part des humains est née avant Jésus ou loin de toute annonce chrétienne. Exiger d’eux une foi explicite en Jésus avant la mort, c’est exiger ce qu’ils ne pouvaient pas faire. Cette doctrine stricte ne s’accorde donc pas avec un Dieu juste qui veut réellement le salut de tous.
+- **Faits contrôlés :** Thomas dit que si certains ont été sauvés sans révélation, ils ne l'ont pas été sans la foi en un Médiateur : ils avaient une foi implicite, par leur foi en la providence divine. [imprécis] ; Après la révélation de la grâce, savants et simples sont tenus à une foi explicite aux mystères du Christ, surtout ceux que l'Église célèbre et proclame partout. Avant, seuls les savants les connaissaient explicitement, les simples sous un voile. [exact] ; Craig présente d'abord ses réponses comme seulement possibles, dans une défense et non une théodicée ; mais il ajoute aussitôt qu'il les trouve tout à fait plausibles, « not only as a defense, but also as a soteriological theodicy ». [imprécis] ; Vatican II dit que ceux qui ignorent l'Évangile sans faute, cherchent Dieu d'un cœur sincère et s'efforcent, sous l'influence de la grâce, de suivre leur conscience peuvent arriver au salut éternel. [exact]
+- **Motif de Claude :** Contre une règle stricte jointe à la volonté de sauver tous les hommes, les peuples jamais atteints par le message suffisent. La foi implicite change la règle, et l'hypothèse de Craig évite la contradiction sans rendre cette répartition crédible.
+- **Motif de Codex :** Même après la venue de Jésus, des peuples entiers ont vécu sans pouvoir entendre son message. Admettre pour eux une foi implicite abandonne la règle visée, et rien ici ne montre qu’ils auraient tous refusé de croire.
+- **Sources ajoutées :** S-3146, S-187, S-188
 
 ## O-029 S’il existait, Dieu pourrait se montrer clairement
 
@@ -276,7 +304,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-037 Des expériences et des conversions dans tous les sens
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L’expérience intérieure ou la conversion présentée comme preuve d’une religion précise
 - **L'objection** (Discuté par William James, 1902, et par la philosophie de la religion actuelle) : Certains font l’expérience d’un Dieu créateur et parfait, d’autres d’une conscience immense et impersonnelle, d’autres encore d’un vide ultime. Des gens se convertissent dans chaque direction, y compris vers l’incroyance, avec la même certitude intime. Ces expériences décrivent des réalités incompatibles. Le sentiment intérieur de vérité ne permet donc pas de savoir quelle religion est vraie.
@@ -288,6 +316,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-03 à 22:50](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=1370s), [V-11 à 26:41](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=1601s), [V-12 à 47:19](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=2839s), [V-13 à 8:29](https://www.youtube.com/watch?v=ylxJCh8aNxs&t=509s), [V-13 à 13:47](https://www.youtube.com/watch?v=ylxJCh8aNxs&t=827s), [V-18 à 33:27](https://www.youtube.com/watch?v=eiurNQntyqQ&t=2007s), [V-18 à 53:41](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3221s), [V-23 à 12:41](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=761s)
 - **Textes traduits depuis un témoin ancien :** L-055 (Chandogya-Upanishad 6, 8, 7 (« tat tvam asi »)). Voir [[Traductions_Passages]]
 - **Sources :** S-207, S-194
+
+### O-037, version 2 (lot R-10)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque note que personne n'a mesuré si la certitude est « la même » partout. La défense répond que, pour choisir entre ces certitudes, il faut une autre preuve.
+- **Réponse, version 2 :** L'argument affirme que la certitude est « la même » partout, mais il ne le montre pas : personne n'a comparé ici la force ou la durée de ces convictions. De plus, un désaccord prouve qu'au moins une partie des gens se trompe, pas que toutes les expériences se valent. Deux témoins qui se contredisent peuvent être l'un fiable, l'autre non. Il reste que, pour celui qui regarde du dehors, la certitude du témoin ne suffit pas à trancher. William James, favorable à la mystique, le disait déjà : ces états font autorité pour celui qui les vit, mais n'obligent pas les autres à les accepter sans examen. La critique corrige donc le ton de l'argument, pas sa conclusion.
+- **Réplique, version 2 :** Il faut séparer deux questions. Un croyant peut-il se fier à ce qu’il a vécu ? Peut-être, et l’argument ne l’interdit pas. Ce vécu prouve-t-il que sa religion est la vraie ? Non, car d’autres disposent d’une certitude égale pour des doctrines incompatibles. Si l’on répond que tous ont touché la même réalité et l’ont décrite avec les mots de leur culture, on garde au mieux un point commun assez vague, et l’on perd justement ce qui distingue une religion d’une autre. La comparaison avec les sens a aussi une limite : quand deux personnes voient des choses différentes, elles peuvent aller vérifier ensemble. Ici, pour choisir, il faut une autre preuve que la certitude elle-même.
+- **Attaque tentée :** Pas d'erreur décisive : la conclusion est limitée à la certitude intime prise seule, et elle suit des prémisses. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Des gens tout aussi sincères et certains rencontrent intérieurement un Dieu personnel, un absolu impersonnel ou un vide ultime, et se convertissent dans tous les sens. Ces descriptions ne peuvent pas être toutes exactes. La certitude intérieure accompagne donc aussi des erreurs : à elle seule, elle ne peut pas désigner la vraie religion.
+- **Faits contrôlés :** La diversité religieuse est, avec les explications naturalistes, l'une des deux objections les plus importantes contre l'autorité de l'expérience religieuse. Si les récits se ressemblent un peu, il peut être raisonnable d'y voir une part de vérité, au moins dans les grandes lignes ; mais l'article ajoute que leurs contenus semblent radicalement différents les uns des autres. [imprécis]
+- **Motif de Claude :** Des certitudes intimes attachées à des doctrines incompatibles ne peuvent pas, à elles seules, désigner la vraie religion. La réponse admet cette conclusion et ne corrige que l'expression « la même certitude ».
+- **Motif de Codex :** Des témoins convaincus soutiennent des doctrines incompatibles. Même sans mesurer leur degré de certitude, il faudrait un critère indépendant pour savoir lequel croire.
+- **Sources ajoutées :** S-350
 
 ## O-038 Notre cerveau voit des êtres partout, et Dieu en serait un effet
 
@@ -419,7 +461,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-046 « Tout ce que vous demanderez, je le ferai » : les prières restent sans effet
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La promesse biblique d’exaucement, comprise au sens littéral et sans condition
 - **L'objection** (Critique courante ; essais cliniques menés de 1988 à 2006) : Jésus promet : « Tout ce que vous demanderez en priant, croyez que vous l’avez reçu, et vous le verrez s’accomplir » (Marc 11.24), et « tout ce que vous demanderez en mon nom, je le ferai » (Jean 14.13). Or des croyants sincères prient pour un enfant malade, et l’enfant meurt. Le plus grand essai sur des malades priés pendant leurs soins trouve 52 % de complications avec prière, contre 51 % sans, parmi ceux qui ne savaient pas si l’on priait pour eux. Prise au mot, la promesse est fausse.
@@ -431,9 +473,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** tient. Prise à la lettre et sans condition, la promesse est démentie par l'expérience la plus courante. La réponse ajoute des conditions tirées d'autres textes, donc elle abandonne la lecture visée.
 - **Sources :** S-125, S-126, S-207
 
+### O-046, version 2 (lot R-10)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque montre que les deux versets portent une condition : croire sans douter, demander en son nom. La défense prend le cas de Paul, qui croit, prie trois fois et ne reçoit pas ce qu'il demande.
+- **Réponse, version 2 :** Les phrases citées ne disent pas « tout ce que vous demanderez, sans condition ». Marc écrit : « croyez que vous l'avez reçu », juste après avoir exclu le doute. Jean écrit : « en mon nom ». Ces conditions sont dans les versets eux-mêmes ; elles ne sont pas ajoutées après coup. L'argument les remplace par des « croyants sincères », ce qui n'est pas la même chose. L'essai cité mesure une prière organisée et n'est pas un test de ces conditions. On peut trouver la promesse difficile à vérifier, car nul ne sait si la condition est remplie. C'est un vrai reproche, mais c'en est un autre : invérifiable ne veut pas dire faux. « Prise au mot, la promesse est fausse » n'est donc pas démontré.
+- **Réplique, version 2 :** Ces conditions sont bien dans les versets. Mais elles expliquent pourquoi il ne faut pas lire la phrase comme une garantie littérale. C’est ce que l’objection voulait montrer. Le meilleur exemple ne vient pas d’un laboratoire, il vient de Paul : il croit, il prie trois fois, et reçoit pour réponse « ma grâce te suffit ». On ne peut guère dire qu’il manquait de foi. Si « en mon nom » veut dire « selon ce que Dieu veut », alors la promesse devient : Dieu fera ce qu’il a décidé de faire. Elle peut encore nourrir la confiance, mais elle n’assure plus au parent d’un enfant malade qu’il recevra ce qu’il demande. Il faut donc prévenir le lecteur que « tout » ne veut pas dire tout.
+- **Attaque tentée :** L'argument dit réfuter une promesse « sans condition », mais les deux versets qu'il cite contiennent chacun une condition, et ses exemples ne la vérifient pas. (type : cible, force : forte)
+- **Défense tentée :** Marc 11.24 et Jean 14.13 promettent, dans leur formulation, d’accorder « tout ce que vous demanderez ». Or le Nouveau Testament raconte lui-même un refus : Paul prie trois fois d’être délivré d’un mal et ne l’est pas. Lue comme une garantie littérale et sans condition, la promesse est donc fausse.
+- **Faits contrôlés :** Marc 11.23-24 demande de ne pas douter et de croire que l'on a reçu ; Jean 14.13-14 promet ce qui est demandé au nom de Jésus. [exact] ; Marc 11.24 dit « tout ce que vous demanderez », sans limite explicite sur l'objet. Le contexte pose des conditions de foi (v. 22-24) et de pardon (v. 25), pas d'objet. [exact] ; Paul prie trois fois pour que l'écharde soit éloignée ; la réponse est « Ma grâce te suffit ». Le texte présente cela comme une réponse, et laisse entendre que l'écharde demeure. [exact]
+- **Motif de Claude :** La cible est la promesse lue sans condition, et des demandes sincères non exaucées suffisent à la démentir. Rappeler les conditions des versets revient à abandonner cette lecture, pas à la défendre.
+- **Motif de Codex :** La demande répétée de Paul reste insatisfaite, ce qui suffit contre une garantie sans exception. Invoquer les conditions présentes dans les versets revient précisément à écarter la lecture visée.
+- **Sources ajoutées :** S-3131, S-3132, S-3133
+
 ## O-047 Pourquoi Dieu ne guérit-il jamais les amputés ?
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Un Dieu qui accorderait régulièrement, à la prière, des guérisons physiques visibles
 - **L'objection** (Marshall Brain, site du même nom, années 2000 ; la remarque est plus ancienne à propos de Lourdes) : On attribue à la prière des guérisons de cancers, de douleurs ou de paralysies, des maux qui peuvent aussi reculer seuls ou avoir été mal diagnostiqués. Une jambe amputée, elle, ne repousse jamais chez l’humain, et ce miracle-là serait indiscutable. Or c’est justement là que les guérisons s’arrêtent. Si Dieu guérissait sur demande, rien n’expliquerait que ses miracles évitent les seuls cas sans ambiguïté.
@@ -445,9 +501,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Affirmations remontées à leur origine :** F-07 (Des guérisons restent inexpliquées à Lourdes). Voir [[Corpus_Affirmations]]
 - **Sources :** S-208, S-137
 
+### O-047, version 2 (lot R-11)
+
+**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque montre que « rien n'expliquerait » et « les seuls cas » vont trop loin. La défense garde le constat : les guérisons rapportées ressemblent à celles qui sont possibles sans miracle.
+- **Réponse, version 2 :** L'argument choisit un exemple frappant, puis en fait une règle. Une jambe qui repousse serait très claire, mais ce ne serait pas la seule guérison sans ambiguïté : un œil détruit ou un os disparu qui revient d'un coup le serait aussi. Avant d'écrire que les miracles évitent « les seuls cas sans ambiguïté », il faudrait examiner ces autres cas un par un. L'argument ne le fait pas. De même, « rien n'expliquerait » ce fait est trop fort : celui qui voit les miracles comme des signes rares n'attend pas une guérison dans chaque catégorie. Il reste que l'absence de repousse bien documentée pèse contre un Dieu qui guérirait régulièrement et visiblement sur demande.
+- **Réplique, version 2 :** Le meilleur cas avancé est celui de Calanda, en Espagne, où une jambe coupée aurait été rendue. Il mérite d’être examiné. Mais un cas ancien et discuté ne montre pas des guérisons régulières. Même le chanoine qui le défend reconnaît que Lourdes n’a jamais connu la restitution d’un membre amputé. Dire que Dieu donne des signes comme il veut est cohérent, mais ne dit pas pourquoi ces signes s’arrêteraient là où le corps humain ne se répare pas seul. L’autre explication est simple : une partie des guérisons sont naturelles, rares ou mal comprises, et l’on n’en voit donc pas là où la nature n’en produit pas. Il ne s’agit pas d’exiger un spectacle, seulement de remarquer que la liste des guérisons ressemble à celle des guérisons possibles sans miracle.
+- **Attaque tentée :** « Rien n'expliquerait » est trop fort, et l'argument généralise à partir d'un seul type de cas. (type : logique, force : moyenne)
+- **Défense tentée :** Les guérisons attribuées à la prière concernent surtout des maux qui peuvent reculer seuls ou être mal diagnostiqués. La repousse d’un membre amputé, qui serait bien plus difficile à contester, n’est pas solidement établie. Si Dieu accordait régulièrement des guérisons visibles, cette limite serait étonnante. Elle s’explique mieux sans intervention régulière.
+- **Faits contrôlés :** Domingo Pérez, défenseur de Calanda, rapporte l'argument des détracteurs de Lourdes, appuyé sur « le fait » qu'aucun membre amputé depuis longtemps n'y a été rendu ; il parle lui-même ensuite de l'absence d'un tel miracle à Lourdes. [exact]
+- **Motif de Claude :** Un Dieu qui accorderait régulièrement des guérisons visibles devrait aussi en donner là où le corps ne se répare pas seul, et aucune série documentée n'est proposée. L'idée de signes rares abandonne la régularité visée.
+- **Motif de Codex :** L’absence de repousse bien attestée pèse contre des guérisons régulières sur demande. Pour conclure que toutes les guérisons sans ambiguïté manquent, il faudrait aussi examiner les autres lésions irréversibles.
+- **Sources ajoutées :** S-208
+
 ## O-048 On compte les prières exaucées et on oublie les autres
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L’idée que Dieu répond aux prières, appuyée sur des témoignages personnels
 - **L'objection** (Anecdote antique reprise par Francis Bacon, 1620) : On montrait à un sceptique les tableaux offerts par des rescapés de naufrages qui avaient prié ; il demanda où étaient les portraits des noyés qui avaient prié aussi. Nous retenons ce qui confirme nos idées et oublions le reste : c’est le biais de confirmation. Le calcul est simple : trois prières par semaine pour des choses qui ont une chance sur dix d’arriver donnent en moyenne une quinzaine d’« exaucements » par an, par pur hasard. Les témoignages ne prouvent donc pas que Dieu répond.
@@ -458,6 +528,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Compter les seules réussites ne permet pas de savoir si elles dépassent ce que produirait le hasard. Un récit soigneusement vérifié peut lui aussi avoir été sélectionné pour son succès.
 - **Entendu dans :** [V-18 à 13:48](https://www.youtube.com/watch?v=eiurNQntyqQ&t=828s), [V-18 à 23:02](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1382s), [V-23 à 10:58](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=658s), [V-24 à 19:25](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=1165s)
 - **Sources :** S-192, S-195, S-126
+
+### O-048, version 2 (lot R-08)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque rappelle qu'un cas très improbable, annoncé d'avance, demanderait un examen à part. La défense l'accepte et demande comment le cas a été choisi.
+- **Réponse, version 2 :** L'argument est juste sur les récits triés après coup, mais il a une limite. Son calcul suppose des demandes qui avaient déjà une chance sur dix de se réaliser. Il ne dit rien d'un événement très improbable, annoncé d'avance et bien documenté : là, il faut examiner le cas, pas seulement réclamer le nombre total de prières. L'anecdote antique ne prouve pas non plus que les noyés avaient tous prié ; elle pose une question de méthode. L'objection retire donc au témoignage ordinaire sa valeur de preuve, sans montrer que Dieu ne répond jamais. C'est d'ailleurs tout ce qu'elle affirme, et sur ce point elle résiste.
+- **Réplique, version 2 :** L'argument n'accuse personne de mentir et n'exclut aucun cas. Il dit qu'une réussite, seule, ne se laisse pas interpréter : parmi des millions de prières, des coïncidences étonnantes sont attendues, et ce sont elles que l'on raconte. Un dossier exceptionnel mérite un examen, mais il faut encore savoir comment il a été choisi. Dire que Dieu répond librement, parfois oui, parfois non, est cohérent ; mais alors les exaucements et les refus ressemblent à ce que donnerait le hasard, et ils ne peuvent plus servir de preuve. Les essais qui comptent aussi les échecs n'ont pas trouvé d'effet clair. Ils ne prouvent pas que Dieu se tait : ils laissent les témoignages sans l'appui qu'on leur prête.
+- **Attaque tentée :** Pas d'erreur décisive : des succès choisis sans le compte des échecs ne mesurent aucun effet. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Un récit de prière exaucée ne devient un indice que si l'on sait combien de prières semblables sont restées sans effet, et ce que le hasard aurait donné. Or les échecs sont rarement racontés. Une collection de réussites, même sincères, ne montre donc pas à elle seule que Dieu répond.
+- **Faits contrôlés :** La synthèse retient dix essais (7 646 patients). Sur les décès, elle ne trouve pas d'effet clair (six essais, 6 784 patients, risque relatif 0,77, intervalle de 0,51 à 1,16, résultats hétérogènes). Les auteurs jugent l'ensemble équivoque et ne recommandent ni pour ni contre la prière d'intercession. [exact]
+- **Motif de Claude :** Sans le compte des échecs, des réussites racontées après coup ne se distinguent pas du hasard. L'argument ne conclut que sur la valeur de preuve des témoignages, et la réponse lui accorde ce point.
+- **Motif de Codex :** Sans connaître les demandes restées sans suite, on ne sait pas si les réussites racontées dépassent ce que produirait le hasard. Même pour un cas rare, il importe de savoir parmi combien de récits il a été choisi.
+- **Sources ajoutées :** S-3096
 
 ## O-049 Les plus intelligents et les grands savants ne croient pas
 

@@ -1,6 +1,7 @@
 ---
 import '../../styles/arguments.css';
 import Base from '../../layouts/Base.astro';
+import Diptyque from '../../components/Diptyque.astro';
 import LigneArgument from '../../components/LigneArgument.astro';
 import { avancements, camps, liste as t, pluriel, traditions, typo, verdicts } from '../../lib/textes/fr.pages';
 import { proches, rechercher, statistiques } from '../../lib/contenu';
@@ -50,9 +51,12 @@ const parCamp = (c: Camp) => s.domaines.filter((d) => d.camp === c);
 
 <Base titre={t.titre} description={t.description} actif="/arguments">
   <div class="page">
-    <header class="page-tete">
-      <h1>{t.titre}</h1>
-      <p class="chapeau">{t.chapeau}</p>
+    <header class="page-tete tete-oeuvres">
+      <div class="tete-texte">
+        <h1>{t.titre}</h1>
+        <p class="chapeau">{t.chapeau}</p>
+      </div>
+      <Diptyque paire="arguments" />
     </header>
 
     <div class="cadre">

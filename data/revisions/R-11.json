@@ -1,0 +1,377 @@
+[
+ {
+  "id": "O-004",
+  "resume": "L'attaque limite la conclusion : l'épreuve n'est pas nécessaire à chacun, et l'on pourrait choisir après la mort. La défense répond que l'on accorde alors qu'on peut mûrir sans cette épreuve.",
+  "reponse": "L'exemple des nouveau-nés réfute une thèse précise : chacun devrait passer par l'épreuve terrestre. Il ne montre pas que cette épreuve est inutile à ceux qui la vivent. Un chemin peut être un vrai bien sans être le seul. Ensuite, le choix entre deux branches est incomplet. L'argument dit que ces enfants sont soit sauvés sans épreuve, soit perdus sans avoir choisi. Il oublie une troisième possibilité : grandir et choisir après la mort. Cette idée est difficile à vérifier, mais elle suffit à ouvrir le dilemme. Le titre devrait donc préciser « pas nécessaire à chacun ». Avec cette limite, l'argument reste solide, mais il touche une thèse étroite.",
+  "replique": "Dire que ces enfants grandissent après la mort est une réponse généreuse, et elle peut suffire à défendre la bonté de Dieu envers eux. Mais elle accorde qu’on peut mûrir et rejoindre Dieu sans connaître ici la maladie, la guerre ou le deuil. On peut alors répondre que la vie terrestre donne un bien en plus : un caractère formé par l’effort. Il faut choisir. Si ce bien est indispensable, des enfants en sont privés pour toujours sans l’avoir décidé. S’il ne l’est pas, ou s’ils peuvent l’obtenir autrement, il ne peut plus servir à dire que l’épreuve terrestre était nécessaire. La souffrance a peut-être une autre justification, mais pas celle-là. Un seul enfant suffit à poser le problème ; ils sont des milliards.",
+  "attaque": "Le contre-exemple vaut contre une nécessité pour chaque personne, mais le titre conclut que l'épreuve terrestre n'est pas nécessaire, sans cette limite, et la seconde branche oublie un choix possible après la mort. (type : logique, force : moyenne)",
+  "defense": "Dans les sociétés du passé étudiées, environ un nouveau-né sur quatre mourait avant un an, sans avoir fait un seul choix moral. Si ces enfants peuvent atteindre le bien ultime, l’épreuve terrestre n’est pas nécessaire à chacun. S’ils ne le peuvent pas, ils sont perdus sans l’avoir choisi. L’idée d’une épreuve indispensable à tous ne tient donc pas.",
+  "limite": "L’argument ne montre pas que Dieu est injuste ni que la souffrance n’a aucune raison. Il ne réfute pas l’idée que l’épreuve est utile à certains. Le total de 25 à 30 milliards est un ordre de grandeur fragile, dont la conclusion ne dépend pas.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Dans l’échantillon historique, environ un quart des nouveau-nés mouraient avant un an.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Dans l'échantillon historique réuni par Volk et Atkinson, 27 % des nouveau-nés en moyenne mouraient avant un an.",
+    "url": "https://ourworldindata.org/child-mortality-in-the-past"
+   },
+   {
+    "fait": "Grégoire de Nysse décrit une croissance progressive de l’âme vers le bonheur, selon ses capacités.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Grégoire décrit une progression régulière de l'âme, qui reçoit le bonheur selon sa capacité : celle du nourrisson en reçoit d'abord peu, puis davantage à mesure qu'elle grandit. Il précise que son état n'est pas égal à celui de l'homme vertueux.",
+    "url": "https://www.newadvent.org/fathers/2912.htm"
+   }
+  ],
+  "sources": [
+   "S-2722",
+   "S-3138"
+  ]
+ },
+ {
+  "id": "O-007",
+  "resume": "L'attaque demande pourquoi un Dieu bon devrait rendre visible le lien entre douleur et mérite. La défense répond que, si l'on ne peut rien prévoir de lui, la beauté du monde ne compte pas non plus.",
+  "reponse": "Tout repose sur une phrase affirmée sans preuve : avec un Dieu bon, « on attendrait un lien visible » entre souffrance et bien moral. Pour que l'indice compte, il faut savoir ce qu'un tel Dieu ferait probablement. Or un monde où chaque douleur suivrait visiblement le mérite aurait aussi un défaut : on ferait le bien pour éviter la douleur. Un Dieu bon pourrait donc avoir une raison de ne pas établir ce lien. Cela ne rend pas l'indice nul, et la charge de proposer cette raison revient au croyant. Mais l'argument ne donne ni probabilité ni méthode pour l'estimer. Il montre une piste sérieuse, pas une différence mesurée entre les deux hypothèses.",
+  "replique": "L’argument ne dit pas que la souffrance prouve l’absence de Dieu. Il compare deux idées et demande laquelle rend le mieux compte de ce que l’on voit. Répondre que Dieu a peut-être des raisons cachées est possible. Mais si l’on ne peut rien prévoir de ce que ferait un être bon, on ne peut pas non plus présenter la beauté du monde ou son ordre comme ce que l’on attendait de lui. La règle doit être la même dans les deux sens. D’autres indices peuvent compenser celui-ci, et il faut alors les peser. Encore faut-il qu’ils parlent de bonté : une cause puissante mais indifférente expliquerait aussi des lois stables. L’indice reste donc sur la balance, même pour celui qui juge que l’ensemble penche vers Dieu.",
+  "attaque": "Pas d'erreur décisive : l'argument se présente comme un indice comparatif, pas comme une preuve. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Le plaisir et la douleur suivent surtout les besoins de la survie, touchent des êtres sans vie morale et dépassent souvent toute utilité connue. On s’y attend si la réalité est indifférente à notre bien, beaucoup moins si un être tout-puissant et parfaitement bon la dirige. C’est donc un indice réel contre lui, à peser avec les autres.",
+  "limite": "L’argument ne donne pas de conclusion finale : elle dépend du point de départ et des autres indices. Son poids exact est discuté, car il suppose que nous puissions prévoir un peu ce que ferait un Dieu bon.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Draper compare le théisme à l’hypothèse d’indifférence, selon les observations de plaisir et de douleur.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Draper soutient que les faits de plaisir et de douleur sont plus probables selon l'hypothèse d'indifférence que selon le théisme.",
+    "url": "https://plato.stanford.edu/entries/evil/"
+   },
+   {
+    "fait": "La conclusion dépend de la probabilité de départ.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La conclusion de Draper suppose que la probabilité de départ du théisme ne dépasse pas celle de l'hypothèse d'indifférence ; elle suppose aussi que les deux sont incompatibles.",
+    "url": "https://plato.stanford.edu/entries/evil/"
+   }
+  ],
+  "sources": [
+   "S-160"
+  ]
+ },
+ {
+  "id": "O-047",
+  "resume": "L'attaque montre que « rien n'expliquerait » et « les seuls cas » vont trop loin. La défense garde le constat : les guérisons rapportées ressemblent à celles qui sont possibles sans miracle.",
+  "reponse": "L'argument choisit un exemple frappant, puis en fait une règle. Une jambe qui repousse serait très claire, mais ce ne serait pas la seule guérison sans ambiguïté : un œil détruit ou un os disparu qui revient d'un coup le serait aussi. Avant d'écrire que les miracles évitent « les seuls cas sans ambiguïté », il faudrait examiner ces autres cas un par un. L'argument ne le fait pas. De même, « rien n'expliquerait » ce fait est trop fort : celui qui voit les miracles comme des signes rares n'attend pas une guérison dans chaque catégorie. Il reste que l'absence de repousse bien documentée pèse contre un Dieu qui guérirait régulièrement et visiblement sur demande.",
+  "replique": "Le meilleur cas avancé est celui de Calanda, en Espagne, où une jambe coupée aurait été rendue. Il mérite d’être examiné. Mais un cas ancien et discuté ne montre pas des guérisons régulières. Même le chanoine qui le défend reconnaît que Lourdes n’a jamais connu la restitution d’un membre amputé. Dire que Dieu donne des signes comme il veut est cohérent, mais ne dit pas pourquoi ces signes s’arrêteraient là où le corps humain ne se répare pas seul. L’autre explication est simple : une partie des guérisons sont naturelles, rares ou mal comprises, et l’on n’en voit donc pas là où la nature n’en produit pas. Il ne s’agit pas d’exiger un spectacle, seulement de remarquer que la liste des guérisons ressemble à celle des guérisons possibles sans miracle.",
+  "attaque": "« Rien n'expliquerait » est trop fort, et l'argument généralise à partir d'un seul type de cas. (type : logique, force : moyenne)",
+  "defense": "Les guérisons attribuées à la prière concernent surtout des maux qui peuvent reculer seuls ou être mal diagnostiqués. La repousse d’un membre amputé, qui serait bien plus difficile à contester, n’est pas solidement établie. Si Dieu accordait régulièrement des guérisons visibles, cette limite serait étonnante. Elle s’explique mieux sans intervention régulière.",
+  "limite": "« Jamais » est plus fort que ce qu’on peut prouver : il faut dire « aucun cas solidement établi ». L’argument n’atteint ni un Dieu qui intervient rarement ou discrètement, ni l’existence de Dieu.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Un défenseur de Calanda rapporte qu’aucun membre amputé n’a été rendu à Lourdes.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Domingo Pérez, défenseur de Calanda, rapporte l'argument des détracteurs de Lourdes, appuyé sur « le fait » qu'aucun membre amputé depuis longtemps n'y a été rendu ; il parle lui-même ensuite de l'absence d'un tel miracle à Lourdes.",
+    "url": "https://riviste.upra.org/index.php/ecclesia/article/download/2335/1689"
+   }
+  ],
+  "sources": [
+   "S-208"
+  ]
+ },
+ {
+  "id": "O-170",
+  "resume": "L'attaque montre que la déclaration du Vatican de 2023 porte sur les terres des peuples autochtones, pas sur l'esclavage. La défense garde les baptistes du Sud et la lettre papale de 1839.",
+  "reponse": "Un des deux exemples ne prouve pas ce qu'on lui fait dire. La déclaration du Vatican de 2023 traite de la « doctrine de la découverte », c'est-à-dire du droit que des colons s'attribuaient sur les terres des peuples autochtones. Elle reconnaît que des bulles n'ont pas assez respecté l'égale dignité de ces peuples, et demande pardon. Ce n'est pas un aveu d'avoir justifié l'esclavage ; le texte rappelle même que des papes l'ont condamné. Pour ce point, il faudrait citer directement les bulles du XVe siècle et ce qu'elles autorisaient. L'exemple des baptistes du Sud suffit à montrer qu'une Église a failli. Il ne suffit pas, seul, à juger toutes « les Églises » du titre.",
+  "replique": "Le rôle de chrétiens dans l’abolition est réel et il faut le dire. Mais l’objection ne prétend pas que tous ont défendu l’esclavage. Elle demande si les Églises ont donné une direction claire. Or les défenseurs de l’esclavage n’étaient pas seulement des croyants qui désobéissaient : ils avaient des arguments religieux et des institutions avec eux. Les baptistes du Sud ont eux-mêmes reconnu que beaucoup de leurs prédécesseurs avaient défendu le droit de posséder des esclaves. En 1839 encore, le pape condamnait la traite en rappelant que les apôtres avaient exhorté les esclaves à obéir. Si l’enseignement était évident, il a manqué de clarté là où des millions de vies en dépendaient. La foi a pu inspirer le combat ; elle n’a pas suffi à le trancher.",
+  "attaque": "La preuve vaticane est décalée : la déclaration de 2023 porte sur la « doctrine de la découverte » et les terres des peuples autochtones, pas sur une justification de l'esclavage. (type : source, force : moyenne)",
+  "defense": "Pendant des siècles, des Églises et des croyants ont justifié la possession d’êtres humains, pendant que d’autres croyants la combattaient avec la même Bible. Sur un mal aussi grave, un guide moral clair et sûr n’aurait pas laissé durer un tel désaccord. Sur l’esclavage, les Églises n’ont donc pas été ce guide.",
+  "limite": "L’argument ne vaut pas contre l’existence de Dieu, ni contre toutes les Églises de la même façon. Il ne permet pas de dire que le christianisme a été, au total, un obstacle à l’abolition.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La demande de pardon de 2023 porte sur les politiques d'assimilation et la souffrance des peuples autochtones.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "La déclaration de 2023 juge qu'il faut reconnaître « ces erreurs », reconnaître les effets terribles des politiques d'assimilation et la souffrance des peuples autochtones, et demander pardon. « Ces erreurs » renvoie à ce qui précède : des bulles qui ne reflétaient pas assez l'égale dignité de ces peuples, et des actes immoraux parfois commis sans opposition des autorités de l'Église.",
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/03/30/230330b.html"
+   },
+   {
+    "fait": "La Convention baptiste du Sud reconnaît que beaucoup de ses anciens ont défendu l’esclavage.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La Convention baptiste du Sud reconnaît que beaucoup de ses anciens ont défendu le droit de posséder des esclaves, et ont participé à l'esclavage américain, l'ont soutenu ou l'ont accepté.",
+    "url": "https://www.sbc.net/resource-library/resolutions/resolution-on-racial-reconciliation-on-the-150th-anniversary-of-the-southern-baptist-convention/"
+   }
+  ],
+  "sources": [
+   "S-3139",
+   "S-3140"
+  ]
+ },
+ {
+  "id": "O-189",
+  "resume": "L'attaque montre que le criminel de l'argument se repent, et que la foi visée est une confiance, pas une opinion. La défense garde la question : pourquoi refuser le remède à qui, de bonne foi, n'y a pas cru ?",
+  "reponse": "L'argument commence par « un meurtrier se repent et croit », puis conclut que seule son opinion le distingue. Le repentir a disparu en route. Or se repentir, c'est condamner ce qu'on a fait et changer de volonté. De plus, la doctrine visée ne définit pas la foi comme une opinion. La Confession d'Augsbourg précise que ce n'est pas la simple connaissance de l'histoire, que même les démons possèdent, mais une confiance dans le pardon reçu. Dire que le salut dépend de « ce qu'ils tiennent pour vrai » est donc inexact. Il reste une question sérieuse : peut-on reprocher à une personne sincère de ne pas avoir cette confiance ? Mais c'est cette question qu'il faut poser.",
+  "replique": "Un don n’est pas dû, c’est vrai. Mais la façon de le distribuer peut quand même être injuste. Si un médecin offre un remède gratuit à des malades, personne ne l’avait mérité ; on lui demanderait pourtant pourquoi il le refuse à ceux qui, de bonne foi, n’ont pas cru à son existence. Dire que tout incroyant refuse Dieu dans son cœur évite le problème, mais affirme sans le montrer que l’incroyance sincère n’existe pas. Or on ne choisit pas simplement d’être convaincu. Si l’on répond que Dieu tient compte de la sincérité et de la vie droite, l’injustice disparaît, mais la doctrine stricte aussi. C’est donc bien elle que l’objection atteint, et pas l’idée d’un pardon offert même au pire criminel.",
+  "attaque": "L'argument réduit la foi à « tenir quelque chose pour vrai » et oublie que son propre criminel se repent. (type : contresens, force : forte)",
+  "defense": "Selon la doctrine stricte, une personne bonne et sincère est perdue parce qu’elle n’a pas été convaincue, alors qu’un criminel qui croit à la fin est sauvé. Le problème n’est pas que le second soit pardonné. C’est que la première soit exclue pour une conviction qu’on ne peut pas se donner par simple décision. Ce critère n’est pas équitable.",
+  "limite": "L’argument n’atteint pas les Églises qui admettent le salut d’incroyants de bonne foi, ni l’existence de Dieu. Si l’on admet qu’un don gratuit peut être réservé sans raison, la doctrine stricte reste cohérente, au prix d’une justice très différente de la nôtre.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La Confession d'Augsbourg distingue la foi de la simple connaissance des faits.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "La Confession d'Augsbourg dit que la foi n'est pas la simple connaissance de l'histoire, que même le diable possède, mais la foi en son effet : le pardon des péchés par le Christ.",
+    "url": "https://bookofconcord.org/augsburg-confession/of-good-works/"
+   },
+   {
+    "fait": "Le concile de Trente affirme que nul n’a été justifié sans la foi.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le concile de Trente appelle le baptême « sacrement de la foi, sans laquelle nul n'a jamais été justifié ».",
+    "url": "https://www.papalencyclicals.net/councils/trent/sixth-session.htm"
+   },
+   {
+    "fait": "Jean lie le jugement au fait de ne pas croire, puis l’explique par une préférence pour les ténèbres.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Jean 3.18 dit déjà jugé celui qui ne croit pas ; le v. 19 explique ce jugement par la préférence pour les ténèbres, « parce que leurs œuvres étaient mauvaises ».",
+    "url": "https://ebible.org/fraLSG/JHN03.htm"
+   }
+  ],
+  "sources": [
+   "S-3141",
+   "S-3702",
+   "S-3142"
+  ]
+ },
+ {
+  "id": "O-101",
+  "resume": "Aucune erreur décisive trouvée. L'attaque demande des phrases plus prudentes sur les traces et sur les fils aînés. La défense montre, par le compte de l'argent, que le texte veut bien dire 603 550 hommes.",
+  "reponse": "Le rapport de 27 pour un compare deux listes différentes. Les fils aînés sont comptés dès l'âge d'un mois, alors que les 603 550 sont des hommes en âge de combattre. On ne peut donc pas en tirer directement le nombre d'enfants par famille. Certains défenseurs ajoutent que seuls les aînés nés après la sortie d'Égypte auraient été comptés, ce que le texte ne dit pas clairement. Enfin, « des traces partout » est trop affirmatif : un campement nomade laisse moins de restes qu'une ville. Ces remarques demandent des phrases plus prudentes. Elles ne rendent pas plausible une marche de deux millions de personnes, et le rejet des chiffres pris à la lettre reste bien fondé.",
+  "replique": "Traduire « mille » par « troupe » est une idée intelligente, mais le texte la contredit. Chaque homme verse un demi-sicle d’argent, et le total donné est de 301 775 sicles : exactement la moitié de 603 550. Ce compte n’a de sens que si l’auteur pensait à 603 550 hommes. On peut supposer qu’un scribe a mal compris une liste plus ancienne, mais on reconnaît alors que le nombre écrit est faux. Quant aux traces, un petit groupe de nomades peut en effet passer inaperçu. Deux millions de personnes pendant quarante ans, c’est tout autre chose. Plus on réduit le groupe pour expliquer le silence du désert, plus on s’éloigne du chiffre de la Bible. L’objection ne demande rien de plus.",
+  "attaque": "Pas d'erreur décisive : le total de deux millions et l'écart avec les fils aînés suffisent contre la lecture littérale. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Prises à la lettre, les listes de l’Exode donnent plus de 600 000 hommes, donc environ deux millions de personnes. Ce nombre s’accorde mal avec les 22 273 fils aînés du même récit et avec l’absence de traces connues. Et le compte de l’argent en Exode 38 confirme que l’auteur parle bien de milliers. Le chiffre littéral n’est donc pas crédible.",
+  "limite": "L’argument ne montre pas qu’il n’y a eu aucun départ d’Égypte : un groupe plus petit reste possible. Le rapport entre hommes et fils aînés dépend de la façon de compter les aînés, et ne doit pas porter seul la conclusion.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le total d’argent correspond à un demi-sicle pour chacun des 603 550 hommes.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le total de 100 talents et 1 775 sicles, soit 301 775 sicles, correspond à un demi-sicle pour chacun des 603 550 hommes.",
+    "url": "https://www.biblegateway.com/passage/?search=Exodus+38:25-26&version=NET"
+   }
+  ],
+  "sources": [
+   "S-3143"
+  ]
+ },
+ {
+  "id": "O-121",
+  "resume": "L'attaque corrige deux détails : la loi punit le maître si l'esclave meurt sous les coups, et le sabbat a une exception pour le culte. L'argument a été corrigé. La défense garde l'achat et l'héritage des étrangers.",
+  "argument": "Lévitique 25.44-46 permet d'acheter des esclaves étrangers, de les garder à vie et de les laisser en héritage comme un bien. Exode 21.20-21 punit le maître si l'esclave meurt sous les coups, mais pas s'il survit un jour ou deux, car il est « son argent ». La même loi interdit le porc, et le travail du sabbat sauf pour le culte. Dieu pouvait donc interdire l'esclavage, et il ne l'a pas fait.",
+  "reponse": "L'argument cite des textes réels, mais il faut les lire en entier. La loi ne laisse pas le maître libre de tout faire : elle le punit si l'esclave meurt sous ses coups, prévoit sa libération en cas de blessure grave et son repos le jour du sabbat. On peut y voir une étape : Dieu limite une pratique que tout le monde connaissait alors, sans l'approuver. Comparer avec le porc ou le sabbat ne prouve pas non plus que Dieu aurait dû tout interdire d'un coup. Mais cette réponse ne renverse pas la conclusion : le Lévitique permet clairement d'acheter des étrangers, de les garder et de les léguer.",
+  "replique": "La loi contient de vraies protections : repos, libération en cas de blessure grave, punition du maître qui tue. Il faut les compter. Mais le service pour dette concerne surtout les Hébreux. Pour les étrangers, le texte parle d’achat, de propriété et d’héritage, et le même chapitre interdit de traiter les Israélites de cette façon. L’auteur voyait donc bien la différence entre servir et être possédé. L’idée d’une éducation par étapes est la meilleure réponse, mais elle dit que cette loi était provisoire et imparfaite. C’est ce que soutient l’objection. Elle doit aussi expliquer pourquoi d’autres habitudes ont été interdites d’un coup, et pas celle-ci. On peut garder ce texte comme une étape de l’histoire ; on ne peut plus le présenter comme un modèle moral parfait.",
+  "attaque": "Deux détails sont inexacts ou incomplets : l'interdit du travail le jour du sabbat a une exception, et Exode 21.20, qui punit la mort de l'esclave battu, est omis. (type : fait, force : moyenne)",
+  "defense": "Lévitique 25 autorise à acheter des étrangers, à les posséder et à les laisser en héritage. Exode 21 punit le maître dont l’esclave meurt sous les coups, mais pas si l’esclave survit un jour ou deux, « car c’est son argent ». Une loi qui permet de posséder des personnes n’est pas une norme morale parfaite, même si elle limite certains abus.",
+  "limite": "L’argument n’atteint pas ceux qui tiennent cette loi pour provisoire, ni l’existence de Dieu. L’entrée doit dire que la mort immédiate de l’esclave est punie (Exode 21.20).",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La loi permet d’acheter des étrangers, de les posséder et de les léguer.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Lévitique 25.44-46 permet d'acheter des esclaves étrangers, de les posséder et de les léguer ; il interdit de dominer durement les frères israélites.",
+    "url": "https://ebible.org/fraLSG/LEV25.htm"
+   },
+   {
+    "fait": "Le maître est puni si l’esclave meurt sous sa main, pas s’il survit un jour ou deux.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le maître est puni si l'esclave meurt sous sa main, mais pas s'il survit un jour ou deux, « car c'est son argent ».",
+    "url": "https://ebible.org/fraLSG/EXO21.htm"
+   }
+  ],
+  "sources": [
+   "S-3144",
+   "S-3145"
+  ]
+ },
+ {
+  "id": "O-028",
+  "resume": "L'attaque montre que Thomas d'Aquin n'exigeait pas une foi explicite avant la venue de Jésus : le chiffre de 55 milliards vise à côté. La défense garde les peuples nés plus tard et jamais atteints.",
+  "reponse": "Le grand chiffre de l'argument ne touche pas la version classique de la doctrine. Thomas d'Aquin demande une foi explicite au Christ, mais après sa venue. Pour ceux qui vivaient avant, il admet une foi implicite. Il la juge possible même pour des païens sans révélation, s'ils croyaient que Dieu délivrerait les hommes à sa manière. Compter 55 milliards de personnes nées avant l'an 1 comme exclues par cette doctrine est donc une erreur de cible. Il faut retirer ce chiffre, ou nommer une version qui exige vraiment de connaître Jésus avant sa naissance. L'objection reste forte pour les peuples nés plus tard et jamais atteints par le message : c'est là qu'elle doit se placer.",
+  "replique": "Dire que l’on peut être sauvé en suivant la lumière reçue est juste envers ces personnes, mais change la règle : la foi explicite en Jésus n’est plus exigée de tous. On peut aussi garder la règle, à un prix élevé. Il faut supposer que, dans des peuples entiers et pendant des millénaires, aucun de ceux qui se sont perdus n’aurait cru s’il avait entendu le message. Son défenseur, William Craig, la juge possible, et même plausible, sans la démontrer. Elle montre qu’on peut éviter une contradiction logique. Elle ne donne aucune raison de penser que naître au bon endroit coïncide si bien avec la disposition à croire. L’objection garde donc sa force contre la doctrine stricte.",
+  "attaque": "Le chiffre principal, 55 milliards de personnes nées avant l'an 1, vise des gens auxquels un grand représentant de la doctrine stricte n'applique pas cette exigence. (type : cible, force : forte)",
+  "defense": "Une grande part des humains est née avant Jésus ou loin de toute annonce chrétienne. Exiger d’eux une foi explicite en Jésus avant la mort, c’est exiger ce qu’ils ne pouvaient pas faire. Cette doctrine stricte ne s’accorde donc pas avec un Dieu juste qui veut réellement le salut de tous.",
+  "limite": "Il reste une échappatoire logique, celle de Craig : l’argument montre une forte invraisemblance, pas une contradiction absolue. Il ne vise pas les Églises qui admettent un salut sans foi explicite. Le chiffre de 55 milliards est très approximatif.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Thomas d'Aquin admet une foi implicite chez ceux qui furent sauvés sans révélation.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Thomas dit que si certains ont été sauvés sans révélation, ils ne l'ont pas été sans la foi en un Médiateur : ils avaient une foi implicite, par leur foi en la providence divine.",
+    "url": "https://www.newadvent.org/summa/3002.htm"
+   },
+   {
+    "fait": "Il ne demande la foi explicite à tous qu'après la révélation de la grâce.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Après la révélation de la grâce, savants et simples sont tenus à une foi explicite aux mystères du Christ, surtout ceux que l'Église célèbre et proclame partout. Avant, seuls les savants les connaissaient explicitement, les simples sous un voile.",
+    "url": "https://www.newadvent.org/summa/3002.htm"
+   },
+   {
+    "fait": "Craig présente sa réponse comme seulement possible, dans une défense et non une explication complète.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Craig présente d'abord ses réponses comme seulement possibles, dans une défense et non une théodicée ; mais il ajoute aussitôt qu'il les trouve tout à fait plausibles, « not only as a defense, but also as a soteriological theodicy ».",
+    "url": "https://www.reasonablefaith.org/writings/scholarly-writings/christian-particularism/no-other-name-a-middle-knowledge-perspective-on-the-exclusivity-of-salvatio/"
+   },
+   {
+    "fait": "Vatican II n’exclut pas du salut ceux qui ignorent l’Évangile sans faute.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Vatican II dit que ceux qui ignorent l'Évangile sans faute, cherchent Dieu d'un cœur sincère et s'efforcent, sous l'influence de la grâce, de suivre leur conscience peuvent arriver au salut éternel.",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html"
+   }
+  ],
+  "sources": [
+   "S-3146",
+   "S-187",
+   "S-188"
+  ]
+ },
+ {
+  "id": "O-182",
+  "resume": "L'attaque montre que le récit gnostique n'est pas parallèle : son chef crée réellement, il se trompe en se croyant seul. La défense garde le récit bouddhique, et la question du témoin que personne ne peut contrôler.",
+  "reponse": "L'argument s'appuie sur deux récits, mais le second ne raconte pas la même chose. Dans le Livre des secrets de Jean, le chef ignorant n'est pas un « faux créateur » : il crée et organise réellement son monde, et des anges sortent de lui. Son erreur est de se dire le seul Dieu, alors qu'il existe plus haut que lui. Ce texte montre donc qu'un vrai créateur peut ignorer sa propre origine. Il ne montre pas qu'un être peut se croire créateur à tort. Seul le récit bouddhique illustre ce point. La conclusion reste défendable, car une seule possibilité d'erreur suffit à rendre la parole insuffisante. Mais l'exemple gnostique doit être corrigé ou retiré.",
+  "replique": "On croit un témoin ordinaire parce qu’on sait à peu près comment les gens voient, se souviennent et se trompent, et parce qu’on peut recouper. Rien de tel ici : nous n’avons aucune expérience de créateurs fiables ou non, et personne d’autre n’a assisté à l’événement. La possibilité d’erreur n’est donc pas un doute exagéré, c’est une question que l’on n’a aucun moyen de régler par la parole seule. Dieu pourrait-il donner une certitude directe ? Peut-être, mais ce serait alors ce don, et non la déclaration, qui ferait la différence. Et celui qui n’a pas reçu cette certitude resterait devant une simple affirmation. Le récit n’a pas besoin d’être vrai : il sert d’exemple, comme une expérience de pensée.",
+  "attaque": "Le texte gnostique n'est pas un cas parallèle : son chef ignorant crée réellement son monde ; il se trompe en se croyant le seul Dieu, pas en se croyant créateur. (type : contresens, force : moyenne)",
+  "defense": "Un être puissant pourrait se croire créateur de bonne foi et se tromper, comme le Brahma d’un ancien récit bouddhique, qui prend une coïncidence pour l’effet de son souhait. Pour celui qui l’écoute, sa déclaration serait la même que celle d’un vrai créateur. La parole seule ne suffit donc pas à prouver qu’un être a créé le monde.",
+  "limite": "L’argument ne montre pas qu’un créateur se trompe, ni qu’il n’y en a pas. Il ne touche pas les preuves tirées du monde, ni une parole appuyée par d’autres signes. Il vise une position étroite, que peu de théologiens défendent telle quelle.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Dans ce texte, le chef ignorant crée et organise réellement son monde.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Dans ce texte, le chef ignorant crée et organise son monde, avec une puissance prise à sa mère et sans avoir vu le modèle qu'il imite ; il se dit ensuite seul Dieu, à tort.",
+    "url": "http://gnosis.org/naghamm/apocjn.html"
+   },
+   {
+    "fait": "Dans le récit, le premier être déduit à tort son rôle de créateur de l’ordre des événements.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Dans le récit, le premier être arrivé conclut qu'il a créé les autres, parce qu'il avait d'abord souhaité leur venue ; ils étaient venus par l'épuisement de leur durée de vie ou de leur mérite.",
+    "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.01.0.bodh.html"
+   }
+  ],
+  "sources": [
+   "S-2712",
+   "S-2044"
+  ]
+ },
+ {
+  "id": "O-115",
+  "resume": "Aucune erreur décisive trouvée. L'attaque rappelle que des menaces bibliques peuvent être levées, comme à Ninive. La défense répond qu'aucun repentir de Tyr n'est signalé.",
+  "reponse": "La meilleure réserve porte sur la dernière étape. L'argument applique la règle du Deutéronome comme si toute annonce de malheur était une prédiction sans condition. Or la Bible connaît des menaces qui ne s'accomplissent pas, comme celle contre Ninive, sans traiter le prophète de menteur. On peut donc contester que l'échec suffise à dire que la parole ne vient pas de Dieu. Mais cette défense a un coût. Rien dans l'annonce contre Tyr ne signale une condition, et le livre reconnaît lui-même que l'armée n'a pas eu son salaire. Si une prédiction peut changer sans avertir, elle ne peut plus servir de preuve par son exactitude. La cible reste donc atteinte.",
+  "replique": "Le texte parle bien de plusieurs nations, mais il nomme un seul roi et décrit son siège, son entrée et ses destructions. Faire intervenir Alexandre, deux siècles et demi plus tard, sauve une partie de l’annonce sans expliquer ce qui est dit de Nabuchodonosor. De plus, Tyr existait encore des siècles plus tard : Paul y débarque et y reste sept jours (Actes 21). Quant à la condition cachée, le récit de Jonas raconte que Ninive change de conduite ; ici, aucun repentir de Tyr n’est signalé. On peut admettre que Dieu modifie ses projets. Mais si une annonce sans condition visible peut ne pas se réaliser et rester vraie, son succès ne prouve plus rien non plus. Le livre garde honnêtement la trace de l’écart.",
+  "attaque": "Aucune erreur décisive trouvée : le roi est nommé, et Ézéchiel 29.18 reconnaît l'absence de salaire tiré de Tyr. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Ézéchiel 26 nomme Nabuchodonosor, annonce la ruine de Tyr et dit qu’elle ne sera plus rebâtie. Quelques chapitres plus loin, Ézéchiel 29 reconnaît que ce roi et son armée n’ont retiré « aucun salaire » de Tyr, et leur promet l’Égypte à la place. La prédiction ne s’est donc pas réalisée comme annoncée, et ne peut pas servir de preuve.",
+  "limite": "L’argument n’atteint pas ceux qui voient dans la prophétie un avertissement plutôt qu’une prédiction. Ézéchiel 29.18 ne dit pas en toutes lettres que la ville a résisté : il parle d’un effort sans profit. Un seul échec ne réfute pas toutes les prophéties.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "L’annonce nomme Nabuchodonosor et dit que Tyr ne sera plus rebâtie.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "L'annonce nomme Nabuchodonosor (v. 7) et dit que Tyr ne sera plus rebâtie (v. 14). Elle parle aussi de « nations nombreuses » (v. 3).",
+    "url": "https://ebible.org/fraLSG/EZK26.htm"
+   },
+   {
+    "fait": "Le même livre reconnaît que l’armée n’a rien retiré de Tyr.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Ézéchiel 29.18 dit que ni Nabuchodonosor ni son armée n'ont retiré de salaire de Tyr ; Dieu lui donne l'Égypte en échange (v. 19-20).",
+    "url": "https://www.biblegateway.com/passage/?search=Ezekiel+26:7-14;Ezekiel+29:17-20&version=LSG"
+   }
+  ],
+  "sources": [
+   "S-3147",
+   "S-3148"
+  ]
+ },
+ {
+  "id": "O-053",
+  "resume": "L'attaque montre un glissement : pouvoir rendre vraie une contradiction n'est pas dire qu'une contradiction est vraie. La défense garde le reproche contre ceux qui passent de « incompréhensible » à « bon » selon les besoins.",
+  "reponse": "L'argument change de phrase en route. Il part de « Dieu peut rendre vraie une contradiction », puis raisonne comme si une contradiction était vraie. Ce n'est pas la même chose. Avoir le pouvoir de faire une chose ne veut pas dire l'avoir faite. Selon une lecture connue de Descartes, Dieu aurait pu rendre vraies des contradictions, mais il a établi les vérités que nous connaissons. Dans ce cas, aucune contradiction n'est vraie ici, on ne peut pas en tirer n'importe quoi, et « Dieu est bon » exclut toujours « Dieu n'est pas bon ». L'argument touche donc celui qui affirme une contradiction réelle sur Dieu. Contre la thèse du simple pouvoir, il lui manque une étape.",
+  "replique": "Certaines logiques permettent d’accepter une contradiction sans tout accepter. Mais elles y parviennent grâce à des règles qui empêchent le désordre de se répandre. Un Dieu décrit ainsi suit donc encore une logique, simplement différente de la logique habituelle. Dire que Dieu dépasse notre langage est une autre idée, plus modeste et très ancienne : nos mots sont trop étroits pour lui. Elle ne dit pas que des contradictions sont vraies, elle invite à la prudence. Mais on ne peut pas passer de l’une à l’autre selon les besoins, en déclarant Dieu incompréhensible devant une difficulté, puis en affirmant avec assurance qu’il est bon. Dès que cette affirmation compte, on accepte qu’elle en exclue une autre.",
+  "attaque": "L'argument glisse de « Dieu peut rendre vraie une contradiction » à « une contradiction est vraie ». (type : logique, force : forte)",
+  "defense": "Une phrase sur Dieu ne dit quelque chose que si elle en exclut une autre : « Dieu est bon » doit écarter « Dieu n’est pas bon ». Si Dieu échappe à toute logique, plus rien n’est écarté, et ce qu’on dit de lui perd son sens. Un Dieu affranchi de toute règle logique ne peut donc être ni décrit, ni défendu.",
+  "limite": "L’argument ne vise ni le Dieu de Thomas d’Aquin, qui exclut les contradictions, ni la théologie qui reconnaît les limites du langage. L’idée que tout découle d’une contradiction ne vaut que dans certaines logiques, dont la logique classique.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Selon la lecture de Frankfurt, Descartes dit que Dieu aurait pu rendre vraies les contradictoires des vérités éternelles, et non qu'elles le sont.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon la lecture de Frankfurt, les vérités éternelles sont contingentes chez Descartes : elles auraient pu être fausses, car Dieu aurait pu rendre vraies leurs contradictoires. L'article présente cela comme une interprétation, alors que Descartes les dit aussi nécessaires.",
+    "url": "https://plato.stanford.edu/entries/descartes-modal/"
+   },
+   {
+    "fait": "Pour Thomas d’Aquin, ce qui implique contradiction ne relève pas de la toute-puissance.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Pour Thomas, ce qui implique contradiction ne relève pas de la toute-puissance, car cela ne peut pas être possible ; mieux vaut dire que cela ne peut être fait que dire que Dieu ne peut le faire.",
+    "url": "https://www.newadvent.org/summa/1025.htm"
+   }
+  ],
+  "sources": [
+   "S-3149",
+   "S-229"
+  ]
+ },
+ {
+  "id": "O-130",
+  "resume": "L'attaque montre que le titre accuse Matthieu plus que la preuve ne le permet. La défense l'accorde et garde ceci : ces versets ne sont pas des prédictions contrôlables.",
+  "reponse": "Le titre et la preuve ne disent pas la même chose. Montrer qu'Osée parle d'Israël au passé prouve que ce verset n'était pas une prédiction de Jésus. Cela ne prouve pas que Matthieu en « détourne » le sens. Il peut dire « accompli » pour présenter Jésus comme celui qui revit l'histoire d'Israël, sans prétendre que le prophète annonçait cet événement. L'argument suppose qu'« accomplir » veut toujours dire « réaliser une prédiction », sans le démontrer. La réplique reconnaît d'ailleurs que cette lecture sauve l'honnêteté de Matthieu. Il faut donc changer le titre. La conclusion utile demeure : ces versets ne peuvent pas servir de prédictions qui prouveraient l'origine divine de la Bible.",
+  "replique": "Ces réponses défendent bien l’honnêteté de Matthieu, et le mot « détourne » est peut-être trop dur. Mais elles ne rétablissent pas la preuve. Lire Jésus comme un nouvel Israël a un sens pour celui qui croit déjà en lui. Pour prouver une prédiction, il faudrait que le texte annonce l’événement à un lecteur qui ne connaît pas la suite. Or Osée parle d’Israël et de son passé. Le mot grec traduit par « vierge » est réellement ancien, mais la même Bible grecque l’emploie pour Dina après son viol : il ne suffit pas à annoncer une naissance miraculeuse. Et le verset sur le Nazaréen reste introuvable tel quel. Matthieu donne une interprétation de foi, pas une annonce que chacun pourrait contrôler.",
+  "attaque": "Le titre accuse Matthieu de « détourner » les textes, alors que l'argument montre seulement qu'ils ne prédisaient pas Jésus dans leur contexte. (type : cible, force : moyenne)",
+  "defense": "Dans leur contexte, les textes cités par Matthieu parlent d’autre chose : Ésaïe 7 d’un signe pour le roi Achaz, Osée 11 de la sortie d’Israël hors d’Égypte, et « il sera appelé Nazaréen » ne correspond à aucun verset connu. Matthieu les relit à partir de Jésus. Ce ne sont donc pas des prédictions vérifiables, et ils ne prouvent pas une origine divine.",
+  "limite": "Il faut renoncer à accuser Matthieu de tromperie : « relit » serait plus juste que « détourne ». L’argument ne vise que ces passages, pas toutes les prophéties invoquées, et il n’exclut pas qu’un texte ait un second sens pour un croyant.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Osée 11.1 parle d’Israël et de sa sortie d’Égypte.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Osée 11.1 parle d'Israël, appelé « mon fils », et de sa sortie d'Égypte. Les mots « like a son » de la traduction ne sont pas dans l'hébreu.",
+    "url": "https://www.biblegateway.com/passage/?search=Hosea+11:1&version=NET"
+   },
+   {
+    "fait": "Le mot hébreu d’Ésaïe 7.14 ne signifie pas en lui-même « vierge ».",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon la NET Bible, le mot hébreu ʿalmah peut désigner une vierge, mais ce sens n'est pas contenu dans le mot, qui indique plutôt l'âge. La note ajoute que le grec parthenos, choisi par la Septante, veut dire « vierge » au sens technique.",
+    "url": "https://www.biblegateway.com/passage/?search=Isaiah+7:14&version=NET"
+   },
+   {
+    "fait": "La version grecque emploie le même mot pour Dina en Genèse 34.3, après son viol.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "En Genèse 34.3, après le viol de Dina (v. 2), la Septante l'appelle deux fois parthenos, le mot employé en Ésaïe 7.14. L'hébreu a ici naʿarah, « jeune fille », et non ʿalmah.",
+    "url": "https://www.blueletterbible.org/lxx/gen/34/3/"
+   }
+  ],
+  "sources": [
+   "S-3150",
+   "S-296",
+   "S-3151"
+  ]
+ }
+]

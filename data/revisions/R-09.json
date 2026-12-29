@@ -1,0 +1,404 @@
+[
+ {
+  "id": "O-085",
+  "resume": "Aucune erreur décisive trouvée. L'attaque demande de mesurer ce que coûte le détour du nerf. La défense répond que le même détour chez tous s'explique par la parenté, pas par le meilleur plan.",
+  "reponse": "L'exemple prouve moins que le titre ne le dit. Un nerf long n'est pas forcément un organe « mal conçu » : il faut montrer que le détour coûte vraiment quelque chose à l'animal et qu'un autre plan ferait mieux dans tout son développement. L'argument compare le trajet à celui que tracerait un ingénieur, sans mesurer ce coût. Il ne montre pas non plus que plusieurs « organes » sont mal faits, car il n'en examine qu'un. Mais la meilleure lecture résiste : un même détour chez tous ces animaux, expliqué par leur développement et leur parenté, s'accorde mal avec des espèces dessinées une à une selon le meilleur plan.",
+  "replique": "Que ce nerf serve aussi à d'autres organes sur son trajet ne règle pas la question : des branches séparées pourraient les desservir sans que la commande du larynx fasse l'aller et retour. Et une utilité quelconque ne suffit pas ; il faudrait montrer que ce détour est la meilleure solution, chez la grenouille comme chez la girafe. Si l'on répond que les buts du concepteur sont inconnus, l'objection s'arrête, mais l'idée du « meilleur plan » aussi : on ne peut plus admirer les organes bien faits comme une signature. L'explication par la parenté, elle, dit pourquoi le même trajet se retrouve partout et pourquoi il s'allonge avec le cou. L'argument vise cette création espèce par espèce, non un Dieu qui créerait par l'évolution.",
+  "attaque": "Pas d'erreur décisive contre un concepteur direct qui viserait toujours le meilleur plan. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Chez tous les vertébrés à quatre membres, le nerf du larynx descend dans la poitrine, contourne un gros vaisseau et remonte dans le cou, même chez la girafe. Le développement de l'embryon et la parenté des espèces expliquent ce détour commun. Un concepteur créant chaque espèce à part, et visant le meilleur plan, n'avait aucune raison connue de le répéter.",
+  "limite": "L'argument ne touche ni un concepteur aux buts inconnus, ni un Dieu agissant par l'évolution. Un seul organe ne prouve pas à lui seul la parenté des espèces, et l'absence totale d'avantage du détour n'est pas démontrée.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le trajet récurrent du nerf est commun à tous les vertébrés à quatre membres actuels et se met en place tôt chez l'embryon, avant le développement du cou.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le trajet récurrent du nerf est commun à tous les tétrapodes actuels ; le nerf apparaît tôt chez l'embryon, avant que le développement du cou ne sépare les arcs pharyngiens et aortiques.",
+    "url": "https://www.app.pan.pl/archive/published/app57/app20110019.pdf"
+   }
+  ],
+  "sources": [
+   "S-244"
+  ]
+ },
+ {
+  "id": "O-134",
+  "resume": "Aucune erreur décisive trouvée. L'attaque rappelle qu'une liste peut sauter des noms ou suivre un droit de succession. La défense répond que la liste n'est alors plus complète.",
+  "reponse": "Deux listes différentes ne sont pas toujours contradictoires : une généalogie peut suivre le sang, l'autre un droit de succession, et « engendrer » peut sauter des générations. La différence entre Jacob et Héli ne prouve donc pas seule une erreur. L'absence de noms communs montre un problème, mais n'indique pas laquelle des listes serait fausse. L'argument est toutefois prudent sur sa cible : il vise des listes lues comme complètes. Là, il résiste, car Matthieu passe de Joram à Ozias en sautant trois rois, puis annonce des séries de quatorze. On peut défendre un schéma volontaire, mais ce n'est plus défendre une liste complète.",
+  "replique": "Il est vrai qu'une généalogie antique pouvait sauter des noms, et Matthieu cherche surtout à présenter Jésus comme fils de David. Mais c'est justement dire que la liste n'est pas complète, et qu'un compte rond a guidé sa forme. Quant aux deux pères, la solution du mariage avec la veuve d'un frère est possible en droit. Elle demande pourtant que Jacob et Héli aient été demi-frères, ce qu'aucun des deux Évangiles ne dit. Jules Africain, qui la transmet, invoque un récit des parents de Jésus, mais reconnaît ne pouvoir citer aucun témoignage à l'appui. Une explication possible évite de crier à la contradiction absolue ; elle ne rend pas les listes exactes et complètes. L'argument s'arrête là : il ne dit pas que Jésus n'était pas de la famille de David.",
+  "attaque": "Pas d'erreur décisive contre des listes lues comme complètes et exactes. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Lues comme deux listes complètes et exactes des ancêtres de Joseph, les généalogies de Matthieu et de Luc ne tiennent pas. Matthieu saute des rois que la Bible place elle-même dans la lignée, tout en annonçant quatorze générations « en tout ». Et les deux textes donnent à Joseph deux pères et deux lignées différentes, sans l'expliquer.",
+  "limite": "La différence entre les deux lignées n'est pas une contradiction démontrée. L'argument ne touche pas ceux qui lisent ces listes comme des présentations théologiques.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Jules Africain reconnaît ne pouvoir apporter aucun témoignage pour son explication.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Jules Africain conclut qu'il ne peut invoquer aucun témoignage à l'appui, mais n'a rien de meilleur ni de plus vrai à offrir. Plus haut dans la même lettre, il dit pourtant que son interprétation n'est ni impossible à prouver ni une vaine conjecture, et invoque un récit transmis par les parents de Jésus.",
+    "url": "https://www.newadvent.org/fathers/250101.htm"
+   },
+   {
+    "fait": "Matthieu passe directement de Joram à Ozias et annonce « en tout » quatorze générations par série.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Matthieu 1, 8 passe de Joram à Ozias, là où 1 Chroniques 3, 11-12 place Achazia, Joas et Amatsia entre Joram et Azaria (Ozias). Matthieu 1, 17 compte trois séries de quatorze générations.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthieu+1%3A8-17%3B1+Chroniques+3%3A11-16&version=LSG"
+   }
+  ],
+  "sources": [
+   "S-295",
+   "S-3113"
+  ]
+ },
+ {
+  "id": "O-009",
+  "resume": "L'attaque trouve une réponse oubliée, celle de Dembski : Dieu aurait appliqué d'avance les effets d'une faute qu'il connaissait. La défense répond que rien ne l'indique et que des animaux auraient payé pour rien.",
+  "reponse": "L'argument oublie une réponse qui garde pourtant la thèse visée. William Dembski accepte l'ancienneté de la Terre et soutient que Dieu, connaissant d'avance la faute humaine, en a appliqué les effets au monde avant même l'arrivée des humains. Dans ce cas, aucun effet ne remonte le temps : Dieu agit d'abord, en vue d'un acte futur qu'il connaît. La règle « la cause vient avant l'effet » ne suffit donc pas à conclure. Cette réponse coûte cher : elle fait souffrir des animaux pendant des millions d'années pour une faute pas encore commise. Mais cela relève de la justice de Dieu, pas d'une impossibilité de dates. L'argument doit ajouter cette étape.",
+  "replique": "La maladie et la mort suffisent, même si l'on discute de ce que ressentait un animal fossile : la thèse visée les attribue elles aussi au péché. Reste l'idée d'un effet donné d'avance. Un Dieu hors du temps pourrait agir en vue d'un acte futur, donc ce n'est pas absurde. Mais rien dans les fossiles ni dans le récit de la Genèse ne l'indique : dans le texte, le malheur suit la faute. Et cette solution aggrave la question morale, puisque d'innombrables animaux auraient payé pour une faute que personne n'avait encore commise. Limiter la mort due au péché à la mort humaine est plus raisonnable, et des croyants le font depuis longtemps ; c'est alors abandonner l'explication de toute souffrance par le péché humain.",
+  "attaque": "L'argument suppose que Dieu ne peut pas agir d'avance à cause d'une faute future qu'il connaît. (type : logique, force : moyenne)",
+  "defense": "Une tumeur osseuse a été trouvée sur un animal vieux de 240 millions d'années, bien avant les premiers humains. La maladie et la mort animales n'ont donc pas commencé après une faute humaine. La thèse selon laquelle toute maladie, toute souffrance et toute mort viennent dans le temps du péché humain est exclue par les fossiles.",
+  "limite": "Un effet voulu d'avance par Dieu ne peut pas être exclu par les fossiles, seulement jugé sans appui et moralement coûteux. L'argument ne touche pas une mort spirituelle ou seulement humaine.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Dembski soutient que Dieu peut agir d'avance en tenant compte des actions humaines futures.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Dembski soutient que Dieu, omniscient et tout-puissant, peut agir d'avance en anticipant les événements, en particulier les actions humaines, et l'applique à la Chute.",
+    "url": "https://billdembski.com/wp-content/uploads/2019/07/2006.05.christian_theodicy.pdf"
+   },
+   {
+    "fait": "Une tumeur osseuse maligne (ostéosarcome) a été décrite chez un parent ancien des tortues vieux de 240 millions d'années.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Un ostéosarcome, tumeur osseuse très maligne, a été décrit sur le fémur de Pappochelys rosinae, parent ancien des tortues vieux de 240 millions d'années.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6439844/"
+   }
+  ],
+  "sources": [
+   "S-3114",
+   "S-174"
+  ]
+ },
+ {
+  "id": "O-112",
+  "resume": "L'attaque rappelle que le Talmud attribue déjà à Josué, selon un avis, les huit derniers versets. La défense répond que l'on accorde alors l'essentiel : tout n'est pas de Moïse.",
+  "reponse": "L'exemple le plus frappant ne surprend pas la tradition. Le Talmud rapporte déjà que Josué a écrit les huit derniers versets de la Torah, ceux qui racontent la mort de Moïse ; un autre avis les attribue à Moïse. Deutéronome 34 réfute donc une attribution sans aucune exception, mais pas la position ancienne qui admet ces huit versets. De même, quelques remarques tardives peuvent être des ajouts : elles ne donnent pas, à elles seules, la date de tout le texte. La conclusion « le texte a donc été écrit bien après lui » est trop large. Ce qui est établi est plus limité : Moïse n'a pas écrit chaque ligne du Pentateuque tel que nous l'avons.",
+  "replique": "Écrire d'avance sa mort serait concevable pour un prophète, mais le texte ne prend pas ce ton : il regarde en arrière, avec les mots « jusqu'à ce jour ». Parler de quelques ajouts de scribes est une réponse plus sérieuse. Elle accorde pourtant l'essentiel : tout n'est pas de Moïse, et il faut alors distinguer ce qui vient de lui par des indices, non par la seule tradition. L'argument ne prouve pas que Moïse n'a rien écrit ni qu'il n'a pas existé. Il montre qu'on ne peut plus citer les cinq livres entiers comme son témoignage direct. Beaucoup de croyants l'acceptent sans renoncer à leur foi, parce qu'un texte peut être tenu pour inspiré sans avoir un auteur unique.",
+  "attaque": "La tradition juive ancienne n'attribue pas unanimement à Moïse les versets qui racontent sa mort. (type : cible, force : moyenne)",
+  "defense": "Le Pentateuque raconte la mort de Moïse et dit que personne n'a connu son tombeau « jusqu'à ce jour ». Il parle aussi d'un temps « avant qu'un roi règne » sur Israël. Ces phrases viennent d'un narrateur placé après Moïse. L'attribution à Moïse de tout le Pentateuque, mot pour mot, est donc fausse, même s'il a pu écrire certains textes.",
+  "limite": "Ces versets seuls prouvent des passages postérieurs, pas une rédaction tardive de l'ensemble : la phrase « le texte a donc été écrit bien après lui » va trop loin sans autres preuves. Genèse 12, 6 est l'indice le plus discutable.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le Talmud attribue huit versets de la Torah à Josué.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Une baraïta du Talmud attribue à Josué les huit derniers versets de la Torah. Mais la page suivante (15a) dit que ce point est disputé : pour Rabbi Shimon, Moïse les écrivit lui-même, avec des larmes, sous la dictée de Dieu.",
+    "url": "https://www.sefaria.org/api/v3/texts/Bava_Batra.15a?version=english"
+   },
+   {
+    "fait": "Deutéronome 34, 6 parle du tombeau de Moïse, inconnu « jusqu'à ce jour ».",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Deutéronome 34, 6 dit que personne n'a connu le sépulcre de Moïse « jusqu'à ce jour ».",
+    "url": "https://www.biblegateway.com/passage/?search=Deut%C3%A9ronome+34%3A5-6%3B+Gen%C3%A8se+36%3A31&version=LSG"
+   }
+  ],
+  "sources": [
+   "S-3115",
+   "S-3116"
+  ]
+ },
+ {
+  "id": "O-097",
+  "resume": "L'attaque montre que le calcul des 190 000 lettres suppose un couple sans diversité de départ. La défense déplace la preuve : le seul modèle publié s'accorde avec un couple d'environ 500 000 ans, pas de quelques milliers.",
+  "reponse": "Le calcul mis en avant ne vise pas toute la cible. Il suppose un couple « sans diversité de départ ». Or un croyant qui admet un couple créé peut admettre qu'il portait déjà un ADN varié. Une partie des différences actuelles viendrait alors de lui, et non de mutations accumulées. Le chiffre de 190 000 ne réfute donc pas ce cas. Il faut un autre test : la fréquence des variantes et la façon dont elles restent liées. Hössjer et Gauger l'ont utilisé et annoncent un accord avec les données vers 500 000 ans ; une date plus récente est seulement suggérée. Cela ne sauve pas un couple de 6 000 ans, mais le calcul simple ne suffit pas à l'exclure.",
+  "replique": "On propose parfois un couple dont les descendants se seraient mêlés à une population déjà là : ce serait un ancêtre de tous, non le seul point de départ. Quant à un couple qui portait déjà un ADN varié, il ne se réfute pas par un simple comptage des mutations. Mais deux personnes ne portent à elles deux que quatre copies de chaque partie de l'ADN, et il faut encore retrouver la façon dont les variantes sont réparties aujourd'hui dans l'humanité. Les chercheurs qui défendent ce modèle l'ont montré compatible avec les données pour un couple d'environ 500 000 ans ; ils jugent une date plus récente possible en changeant des hypothèses, sans le démontrer pour quelques milliers d'années. L'ADN ne dit rien contre un Adam symbolique ou ancêtre parmi d'autres.",
+  "attaque": "Le calcul des 190 000 lettres n'exclut qu'un couple sans diversité de départ, alors que la cible ne pose pas cette condition. (type : logique, force : moyenne)",
+  "defense": "Si toute l'humanité descendait uniquement d'un couple vivant il y a quelques milliers d'années, notre ADN serait beaucoup plus uniforme, sauf à supposer une diversité placée d'avance dans ce couple. Les études de l'ADN indiquent une population ancestrale qui n'est pas tombée à deux personnes dans cette période. Un couple à la fois unique et récent n'est donc pas soutenu par les données.",
+  "limite": "Le calcul des 190 000 lettres ne vaut que pour un couple sans diversité de départ. Une création miraculeuse d'une diversité sur mesure échappe à la génétique ; « exclut » signifie donc « exclut selon les mécanismes connus ».",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le modèle publié teste d'autres données que la seule différence moyenne et annonce un accord vers 500 000 ans.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Le modèle est comparé aux spectres de fréquences des allèles et au déséquilibre de liaison. Les auteurs jugent un couple unique compatible avec les données à une date aussi récente que 500 000 ans, et suggèrent qu'avec de légères modifications des hypothèses, 100 000 ans ou moins est possible. 500 000 ans n'est donc pas la seule date annoncée.",
+    "url": "https://bio-complexity.org/ojs/index.php/main/article/view/BIO-C.2019.1"
+   },
+   {
+    "fait": "Swamidass résume les données : la taille de la population ancestrale ne semble jamais être tombée à un seul couple dans les dernières centaines de milliers d'années.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Swamidass écrit que la population ancestrale ne semble jamais être tombée à un seul couple dans les dernières centaines de milliers d'années. Il précise que cela n'exclut pas un couple dont nous descendrions tous par généalogie.",
+    "url": "https://asa3.org/ASA/PSCF/2018/PSCF3-18Swamidass.pdf"
+   },
+   {
+    "fait": "Hössjer et Gauger annoncent un accord avec les données pour un couple d'environ 500 000 ans, et suggèrent qu'une date de 100 000 ans ou moins est possible en modifiant leurs hypothèses.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Hössjer et Gauger jugent un couple unique aussi récent que 500 000 ans compatible avec les données, et suggèrent que 100 000 ans ou moins est possible avec de légères modifications de leurs hypothèses.",
+    "url": "https://bio-complexity.org/ojs/index.php/main/article/view/BIO-C.2019.1"
+   }
+  ],
+  "sources": [
+   "S-3117",
+   "S-255"
+  ]
+ },
+ {
+  "id": "P-064",
+  "resume": "L'attaque montre que l'argument écarte seulement un Dieu avec un corps ou des humeurs, pas toutes les objections. La défense l'accorde et laisse entière la question du mal.",
+  "reponse": "Le titre dit que « les objections » viseraient une image. C'est trop large. Écarter un Dieu avec un corps ou des humeurs répond seulement à ceux qui l'imaginent ainsi. Maïmonide lui-même garde des noms tirés des actions de Dieu, comme miséricordieux ou patient. On peut donc demander si ces actions, dans un monde plein d'horreurs, méritent ces noms, sans rien supposer de l'essence de Dieu. L'argument ne répond pas à cette question. Il ne répond pas non plus à celui qui demande une raison de croire. Réduit à sa vraie cible, il est juste : une critique d'un vieillard dans le ciel ne touche pas ces traditions. Mais ce n'est pas un bouclier général.",
+  "replique": "Dire ce qu'une chose n'est pas donne déjà une information : savoir qu'un objet n'est ni une plante ni un minéral réduit les possibilités. Maïmonide ne dit pas que tout est inconnu : il tient l'existence de Dieu pour établie et accepte de le décrire par ses actes ; il refuse seulement de prétendre connaître ce qu'il est en lui-même. Cette règle n'a pas été inventée pour échapper aux athées : elle vise d'abord les croyants qui imaginent un Dieu à leur ressemblance. Elle a aussi un prix, qu'il faut payer honnêtement : celui qui parle des actes de Dieu doit répondre des actes difficiles. L'argument écarte donc les objections contre un Dieu corporel ou capricieux, mais il laisse entière la question du mal.",
+  "attaque": "Le titre protège Dieu de toutes les objections, mais l'argument n'écarte que celles qui lui prêtent un corps ou des traits humains. (type : cible, force : moyenne)",
+  "defense": "Les mots humains décrivent des choses limitées. Appliqués à Dieu sans précaution, ils en font un grand personnage avec un corps, des humeurs et des qualités agrandies. Une objection qui dépend de ces traits atteint cette image, et non le Dieu dont parlent Maïmonide ou Denys. C'est une mise au point sur la cible, pas une preuve que Dieu existe.",
+  "limite": "L'argument ne protège pas la bonté ni les actes de Dieu contre le problème du mal. Une version où l'on ne pourrait vraiment rien affirmer viderait aussi la foi de son contenu.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Maïmonide admet que Dieu soit décrit par ses actions.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Maïmonide écrit que Dieu promit à Moïse de lui faire connaître tous ses attributs, et que ceux-ci ne sont rien d'autre que ses actions ; son essence, elle, ne peut être perçue.",
+    "url": "https://www.sefaria.org/api/v3/texts/Guide_for_the_Perplexed,_Part_1.54?version=english"
+   },
+   {
+    "fait": "Maïmonide affirme que nous comprenons seulement que Dieu existe, non son essence.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Maïmonide affirme que nous comprenons seulement le fait que Dieu existe, non son essence, et en conclut qu'il n'a aucun attribut positif.",
+    "url": "https://www.sefaria.org/api/texts/Guide_for_the_Perplexed%2C_Part_1.58?context=0"
+   },
+   {
+    "fait": "Maïmonide admet que l'on décrive le Créateur par ses actions.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Maïmonide admet que l'on décrive le Créateur par ses actions, car ce type d'attribut est distinct de l'essence et n'y suppose aucune pluralité.",
+    "url": "https://www.sefaria.org/api/texts/Guide_for_the_Perplexed%2C_Part_1.52?context=0"
+   }
+  ],
+  "sources": [
+   "S-3118",
+   "S-3750",
+   "S-3119"
+  ]
+ },
+ {
+  "id": "O-148",
+  "resume": "Aucune erreur décisive trouvée. L'attaque ajoute les cas de Thomas et d'André, et rappelle que l'argument sérieux porte sur des hommes prêts à souffrir. La défense répond que ce n'est plus « presque tous sont morts martyrs ».",
+  "reponse": "L'argument résume McDowell de façon incomplète. Outre les quatre cas les plus sûrs, celui-ci juge le martyre de Thomas plus probable que non, et trouve un léger indice pour André. Surtout, son raisonnement ne dépend pas du nombre de morts : il porte sur des hommes prêts à souffrir pour ce qu'ils annonçaient. Montrer que beaucoup de récits sont légendaires ne réfute donc pas cette version. Mais l'argument annonce une cible plus précise, la phrase « presque tous sont morts martyrs », et là il résiste. McDowell écrit lui-même que, pour les autres apôtres, les récits sont tardifs, légendaires et contradictoires.",
+  "replique": "La version prudente de cet argument chrétien mérite d'être prise au sérieux : des premiers disciples ont accepté de grands risques, et cela rend peu crédible un mensonge organisé. Mais elle n'est plus la version courante, qui parle des Douze et de leur mort. Elle prouve aussi moins : on peut être sincère et se tromper. Pour dire que quelqu'un est mort plutôt que de se rétracter, il faudrait savoir qu'on lui a offert la vie en échange d'une rétractation ; les sources le disent rarement. McDowell, qui défend la résurrection, écrit lui-même que ces faits ne prouvent pas qu'elle est vraie, seulement que les apôtres y croyaient ; il y voit tout de même un appui à leur témoignage. L'objection demande donc de remplacer une belle formule par ce que l'on sait vraiment.",
+  "attaque": "Pas d'erreur décisive contre l'affirmation que presque tous les Douze sont connus comme martyrs. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "On ne peut pas affirmer que les Douze sont presque tous morts pour avoir dit que Jésus était ressuscité. Même un historien favorable à la résurrection ne donne la plus haute probabilité qu'à quatre martyres, dont deux seulement concernent les Douze. La preuve populaire repose donc sur des récits trop incertains, même si quelques morts et beaucoup de risques sont bien attestés.",
+  "limite": "L'objection ne montre pas que les apôtres mentaient, ni que les autres martyres n'ont pas eu lieu. La sincérité des premiers disciples reste un indice réel, que cette entrée ne détruit pas.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "McDowell réserve la plus haute probabilité aux martyres de Pierre, Paul, Jacques frère de Jésus et Jacques fils de Zébédée.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "McDowell réserve la plus haute probabilité (9 à 10 sur 10) aux martyres de Pierre, Paul, Jacques frère de Jésus et Jacques fils de Zébédée.",
+    "url": "https://www.equip.org/articles/apostles-really-die-martyrs-faith/"
+   },
+   {
+    "fait": "Le même article dit que ces faits ne prouvent pas la résurrection, mais la sincérité des apôtres.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "McDowell écrit que ces faits, à eux seuls, ne prouvent ni la résurrection ni le christianisme, mais montrent la sincérité des apôtres ; il ajoute aussitôt que cela donne du crédit à leur témoignage sur la résurrection.",
+    "url": "https://www.equip.org/articles/apostles-really-die-martyrs-faith/"
+   }
+  ],
+  "sources": [
+   "S-309"
+  ]
+ },
+ {
+  "id": "O-020",
+  "resume": "L'attaque rappelle qu'une privation est le manque d'un bien dû, pas une simple absence. La défense répond que c'est justement de ce manque qu'il faut rendre compte.",
+  "reponse": "La théorie ne dit pas que tout mal est une simple absence. Elle parle d'une privation : le manque d'un bien qu'un être devrait avoir. Une pierre qui ne voit pas ne souffre d'aucun mal ; un humain privé de la vue, si. L'enfant privé de nourriture confirme donc cette définition au lieu de la contredire. Le sadique n'est pas non plus un contre-exemple évident : sa volonté existe, mais elle est privée de l'ordre qu'elle devrait avoir. L'exemple de la douleur reste plus difficile. Et la conclusion principale tient : appeler le mal une privation ne dit pas pourquoi Dieu la permet. L'argument réfute l'excuse, pas la théorie d'Augustin.",
+  "replique": "Il est vrai que nul n'est tenu de donner tous les biens possibles. Ne pas avoir d'ailes n'est pas une injustice. Mais la théorie du mal comme manque parle elle-même d'un bien qui devrait être là : la vue pour un œil, la nourriture pour un enfant. C'est de ce manque qu'il faut rendre compte. La douleur utile ne règle pas non plus la question : certaines douleurs n'avertissent de rien que l'on puisse éviter, et elles font souffrir quand même. L'argument tient d'ailleurs sans trancher ce que la douleur est au fond. Augustin l'a vu : après avoir défini le mal comme absence, il ajoute que Dieu ne le permettrait pas s'il ne pouvait en tirer un bien. C'est cette seconde réponse qui doit être défendue.",
+  "attaque": "L'argument confond parfois une simple absence avec une privation, c'est-à-dire le manque d'un bien qui devrait être là. (type : contresens, force : moyenne)",
+  "defense": "Même si tout mal était un manque, cela dirait ce qu'est le mal, non pourquoi un Dieu tout-puissant le laisse exister. Laisser un enfant manquer de nourriture quand on peut le nourrir est une faute, bien que la faim soit un manque. L'idée du mal comme absence ne suffit donc pas à disculper Dieu.",
+  "limite": "L'argument ne réfute pas la théorie d'Augustin sur la nature du mal, ni l'idée que Dieu tire un bien du mal. Il montre seulement que la première ne remplace pas la seconde.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La théorie classique distingue l'absence simple et la privation.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Thomas distingue l'absence de bien au sens négatif, qui n'est pas un mal, et au sens privatif, qui en est un, comme la cécité, privation de la vue.",
+    "url": "https://www.newadvent.org/summa/1048.htm"
+   },
+   {
+    "fait": "Même si Dieu ne crée aucun mal, il reste à expliquer pourquoi il laisse exister ces manques.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Calder écrit que la théorie de la privation n'est qu'une solution partielle : même si Dieu ne crée aucun mal, il reste à expliquer pourquoi il permet ces privations.",
+    "url": "https://plato.stanford.edu/entries/concept-evil/"
+   },
+   {
+    "fait": "Augustin ajoute que Dieu ne permettrait aucun mal s'il ne pouvait en tirer un bien.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Augustin écrit que Dieu ne permettrait aucun mal dans ses œuvres s'il n'était assez tout-puissant et bon pour tirer un bien même du mal.",
+    "url": "https://www.newadvent.org/fathers/1302.htm"
+   }
+  ],
+  "sources": [
+   "S-3120",
+   "S-165",
+   "S-3121"
+  ]
+ },
+ {
+  "id": "O-120",
+  "resume": "Aucune erreur décisive trouvée. L'attaque note que la prémisse morale est posée, et que Nombres 31 rapporte les mots de Moïse. La défense répond qu'avoir le droit de reprendre une vie n'explique pas l'ordre donné à des soldats.",
+  "reponse": "La phrase « un Dieu parfaitement bon ne peut pas ordonner cela » est posée, pas démontrée. Un croyant peut répondre que l'auteur de la vie a des droits que nous n'avons pas, ou que nous ignorons ses raisons. L'argument mêle aussi des textes différents : un ordre de Dieu en Deutéronome et en Samuel, mais, en Nombres 31, des consignes que le récit met dans la bouche de Moïse. Il faut les distinguer. Ces remarques ne suffisent pourtant pas. Avoir le droit de reprendre une vie n'explique pas pourquoi charger des soldats de tuer des nourrissons. Si l'ordre a été réellement donné, la difficulté reste entière. C'est surtout la réalité de cet ordre que l'on peut contester.",
+  "replique": "On peut soutenir que Dieu, maître de la vie, a le droit de la reprendre. Mais ici il ne laisse pas seulement mourir : il commande à des hommes de tuer des nourrissons de leurs mains. Et avoir un droit ne montre pas qu'il est bon d'en user ainsi. L'exagération est plausible pour les bilans de victoire ; elle convient moins à un ordre qui nomme les nourrissons. Reste la réponse la plus forte : l'ordre n'a pas eu lieu, et des auteurs anciens ont prêté à Dieu les usages de leur temps. L'Église catholique elle-même note que ces textes ne se présentent pas comme des récits historiques. Cette réponse sauve la bonté de Dieu, mais elle donne raison à l'argument : un Dieu parfaitement bon n'a pas donné cet ordre.",
+  "attaque": "Pas d'erreur décisive contre un Dieu parfaitement bon qui aurait réellement donné ces ordres. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "En 1 Samuel 15, Dieu ordonne de tuer hommes, femmes, enfants et nourrissons, et Saül est rejeté pour ne pas avoir obéi jusqu'au bout. Un nourrisson n'est coupable de rien. Si cet ordre a réellement été donné, il est incompatible avec une bonté parfaite au sens où nous comprenons ce mot. Il faut donc renoncer à l'ordre réel ou changer le sens du mot « bon ».",
+  "limite": "L'argument ne touche pas ceux qui tiennent ces ordres pour des paroles humaines attribuées à Dieu. Il suppose que la bonté de Dieu ressemble assez à la nôtre pour être jugée. En 1 Samuel 15, Saül est surtout blâmé pour le roi et le bétail épargnés, non pour des nourrissons.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "1 Samuel 15, 3 nomme les enfants et les nourrissons dans l'ordre donné à Saül.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "1 Samuel 15, 3 nomme les enfants et les nourrissons dans l'ordre transmis à Saül par Samuel au nom de l'Éternel.",
+    "url": "https://www.biblegateway.com/passage/?search=1+Samuel+15&version=LSG"
+   },
+   {
+    "fait": "La Commission biblique pontificale note que la loi sur l'extermination des Cananéens a été écrite quand ces populations n'existaient plus en Israël.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La Commission note que la législation du Deutéronome prescrivant l'extermination des Cananéens a pris une forme écrite quand ces populations n'existaient plus sur la terre d'Israël. Elle en tire qu'il faut redéfinir le genre littéraire de ces textes et ne pas lire cette loi au sens littéral.",
+    "url": "https://press.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20140222_ispirazione-verita-sacra-scrittura_fr.pdf"
+   }
+  ],
+  "sources": [
+   "S-3122",
+   "S-279"
+  ]
+ },
+ {
+  "id": "O-135",
+  "resume": "Aucune erreur décisive trouvée. L'attaque apporte le cas des Clites, recensés « à la manière romaine » chez un roi allié. La défense répond que rien ne place Quirinius en Syrie du vivant d'Hérode.",
+  "reponse": "Un appui secondaire est à nuancer. L'argument dit qu'on ne connaît aucun cas clair de recensement romain chez un roi allié. Tacite raconte pourtant que les Clites, sujets du roi Archélaos de Cappadoce, furent forcés de déclarer leurs revenus « à la manière romaine ». Le cas est discutable, car la mesure peut venir du roi et non de Rome, mais il montre qu'une telle pratique n'était pas impensable. Il ne faut donc pas tirer trop de cette absence. Le cœur de l'argument résiste malgré tout : ce cas est plus tardif, il ne concerne pas la Judée, et rien ne montre Quirinius à la tête de la Syrie du vivant d'Hérode.",
+  "replique": "On peut douter de Josèphe sur un détail. Mais il relie ce recensement à un événement bien situé, l'annexion de la Judée par Rome, qui donne une raison de compter les habitants. Et les Actes, attribués au même auteur que l'Évangile de Luc, connaissent eux aussi la révolte liée au recensement. Traduire par « avant » est possible pour certains spécialistes, mais ce n'est pas la lecture la plus simple de la phrase. Supposer un premier gouvernement de Quirinius demande une place dans une liste où d'autres noms figurent déjà à la fin du règne d'Hérode. Chaque solution est imaginable ; aucune n'a de document pour elle. L'argument vise cette date précise : il ne montre ni que Jésus n'est pas né à cette époque, ni que tout Luc est faux.",
+  "attaque": "Pas d'erreur décisive : l'écart entre Hérode et l'an 6 demeure. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Luc relie la naissance de Jésus au premier recensement, sous Quirinius, que Josèphe place en 6 après J.-C. Matthieu la place sous Hérode, mort en 4 avant J.-C. selon la date courante. Aucun document ne montre un recensement antérieur sous Quirinius. Dans l'état des sources, l'indication de date de Luc 2, 2 est donc très probablement inexacte.",
+  "limite": "Une erreur est très probable, non démontrée : la lecture « avant » garde des défenseurs, et l'absence de document n'exclut pas un recensement local inconnu. L'argument suppose aussi que le récit de Matthieu sur Hérode soit exact, ou que Luc 1, 5 vise le même Hérode.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Carrier place Varus, et non Quirinius, au gouvernement de la Syrie de 7 av. J.-C. jusqu'après la mort d'Hérode, et Saturninus avant lui.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Carrier place Varus au gouvernement de la Syrie de 7 av. J.-C. jusque peu après la mort d'Hérode en 4 av. J.-C., et Saturninus avant lui, de 10 à 7 av. J.-C.",
+    "url": "https://infidels.org/library/modern/richard-carrier-quirinius/"
+   },
+   {
+    "fait": "Josèphe date le recensement de 6 après J.-C. et la mort d’Hérode de 4 avant J.-C. (selon Carrier ; le texte de Josèphe lui-même n’a pas pu être ouvert).",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Carrier écrit que Josèphe date le recensement de 6 apr. J.-C. et la mort d'Hérode de 4 av. J.-C. Josèphe ne donne pas ces dates : il place le recensement dans la trente-septième année après Actium, et la mort d'Hérode trente-sept ans après que Rome l'eut déclaré roi. Les dates de notre ère en sont une conversion. Son texte peut être ouvert.",
+    "url": "https://www.gutenberg.org/files/2848/2848-h/2848-h.htm"
+   }
+  ],
+  "sources": [
+   "S-297",
+   "S-3123"
+  ]
+ },
+ {
+  "id": "O-019",
+  "resume": "Aucune erreur décisive trouvée. L'attaque rappelle que le refus d'Ivan est un cri, pas une démonstration. La défense garde la différence entre réparer et avoir eu raison de permettre.",
+  "reponse": "Il faut séparer Ivan du raisonnement. Dans le roman, Ivan dit qu'il garderait son indignation « même s'il avait tort ». Son refus est un cri moral, pas une démonstration que l'harmonie finale est injuste. L'exemple de la fortune est aussi imparfait : l'argent ne guérit pas une vie, alors que le paradis est censé la rendre pleinement bonne aux yeux de la victime. L'argument ne prouve donc pas qu'aucune raison ne pourrait justifier la permission du mal. Mais il ne le prétend pas. Sa thèse est plus étroite : le bonheur futur, à lui seul, ne donne pas cette raison. Réparer après coup n'explique pas pourquoi on n'a rien empêché. Là, il résiste.",
+  "replique": "Imaginons qu'on laisse torturer un enfant que l'on pouvait sauver, puis qu'on lui offre une vie merveilleuse. Il peut être heureux, pardonner, et même aimer sa vie. Personne n'en conclut qu'on avait raison de ne rien faire. L'accord de la victime compte pour dire si sa vie est bonne ; il ne dit pas si l'acte était permis. L'idée d'un bien infini rend la question encore plus nette : si ce bonheur peut être donné sans la torture, la torture n'a rien apporté. Il faut donc une autre raison, par exemple un bien impossible sans ce risque. Des croyants en proposent, et elles doivent être jugées pour elles-mêmes. L'argument ne nie pas le paradis et ne méprise pas l'espoir : il refuse qu'on lui fasse dire plus qu'il ne dit.",
+  "attaque": "Pas d'erreur décisive : dédommager une victime ne suffit pas à justifier qu'on l'ait laissée souffrir. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Un bonheur futur peut consoler la victime et réparer sa vie, mais il ne montre pas que Dieu avait raison de permettre la torture. Une compensation, même immense, n'est pas une justification. Pour justifier, il faudrait un bien qui ne pouvait pas être obtenu autrement. Le paradis seul ne donne pas cette raison.",
+  "limite": "L'argument ne touche pas une réponse qui ajoute au paradis une vraie raison de permettre le mal. Le refus d'Ivan est aussi une protestation de roman, non une démonstration.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Ivan refuse que la mère pardonne au bourreau à la place de l'enfant, même si l'enfant pardonnait.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Ivan admet que la mère pardonne pour sa propre souffrance, mais lui refuse le droit de pardonner celle de son enfant, même si l'enfant pardonnait.",
+    "url": "https://www.gutenberg.org/files/28054/28054-h/28054-h.htm"
+   }
+  ],
+  "sources": [
+   "S-3124"
+  ]
+ },
+ {
+  "id": "O-164",
+  "resume": "L'attaque montre que l'étude compare des degrés de religiosité, pas des croyants et des non-croyants. La défense garde la version simple : des non-croyants agissent bien, donc croire n'est pas nécessaire pour cela.",
+  "reponse": "L'étude ne mesure pas exactement ce que le titre annonce. Elle relie un degré de religiosité à la conduite ; elle ne compare pas simplement des croyants à des non-croyants. Une personne peu pratiquante peut croire en Dieu, et les auteurs signalent de fortes différences entre les résultats. Le 0,06 ne donne donc pas directement l'écart moral entre les deux groupes, encore moins l'effet de la foi. Le titre est aussi trop absolu, car le lien trouvé est petit mais positif. En revanche, la conclusion modeste ne dépend pas de ce chiffre : s'il existe des non-croyants qui agissent bien, croire n'est pas nécessaire pour bien agir. C'est ce point simple qui résiste.",
+  "replique": "L'idée visée est simple : sans croire en Dieu, une personne ne pourrait pas bien se conduire. Pour l'écarter, il suffit que des non-croyants se conduisent bien, et les mesures vont dans ce sens. L'héritage religieux d'une culture est une question intéressante, mais elle est différente : même s'il a compté, il montre qu'une personne peut agir bien sans croire elle-même. Les limites des tests sont réelles, et la vie quotidienne peut cacher un écart un peu plus grand ; le lien monte quand les gens décrivent leur propre conduite, ce qui peut venir d'une mesure plus large ou d'une image flatteuse de soi. Rien de cela ne rend la foi nécessaire. Ces chiffres ne disent pas non plus que la religion rend mauvais, ni que Dieu n'existe pas.",
+  "attaque": "L'étude compare des degrés de religiosité, pas directement des croyants et des non-croyants, et une corrélation ne suffit pas à établir la conclusion sur la croyance. (type : logique, force : moyenne)",
+  "defense": "Beaucoup de gens pensent qu'il faut croire en Dieu pour être moral. Or, dans une grande synthèse d'études, le lien entre religion et bonnes actions observées est positif mais très faible (0,06). Les plus religieux et les moins religieux se conduisent donc de façon très proche. La foi n'est pas une condition nécessaire pour bien agir.",
+  "limite": "Le titre va un peu trop loin : le lien moyen est faible, mais positif. L'étude compare des degrés de religiosité, pas directement croyants et athées, et ne dit rien du fondement ultime de la morale.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La synthèse porte sur la religiosité individuelle et trouve un lien positif, avec de grandes différences entre études.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "La synthèse porte sur l'individu (701 effets, 811 663 participants) et trouve un lien positif de 0,13 entre religiosité et conduite prosociale, avec une forte hétérogénéité, surtout selon le type de mesure.",
+    "url": "https://ifp.nyu.edu/2024/meta-analyses-systematic-reviews/bul0000413/"
+   },
+   {
+    "fait": "Le lien est de 0,15 pour la conduite déclarée et de 0,06 pour la conduite mesurée directement.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le lien est de 0,15 pour la conduite prosociale déclarée et de 0,06 pour la conduite mesurée directement ; les auteurs proposent trois interprétations possibles de cet écart.",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1037/bul0000413&resultType=core&format=json"
+   }
+  ],
+  "sources": [
+   "S-3125",
+   "S-3126"
+  ]
+ },
+ {
+  "id": "O-026",
+  "resume": "L'attaque vise la prémisse qui porte tout : on pourrait commencer une relation avec quelqu'un dont on espère seulement l'existence. La défense répond qu'un amour compatible avec n'importe quel silence ne veut plus rien dire.",
+  "reponse": "L'argument est bien construit, mais une étape porte presque tout : sans croire que Dieu existe, on ne pourrait pas entrer en relation avec lui. Or on peut s'adresser à quelqu'un dont on espère seulement l'existence, comme un naufragé qui répond à une voix incertaine. Des philosophes soutiennent qu'un tel espoir, ou une foi sans certitude, peut suffire pour commencer. Un chercheur sincère qui dit « si tu es là, aide-moi » ne serait donc pas forcément exclu. L'argument doit aussi montrer qu'un amour parfait n'accepte jamais aucun délai. Ces prémisses sont discutables, pas absurdes. La conclusion « ce Dieu n'existe pas » est donc plus ferme que ce qui est établi.",
+  "replique": "Savoir que quelqu'un existe n'oblige pas à l'aimer : un enfant qui connaît ses parents peut encore s'éloigner, grandir et choisir. La liberté et la maturité n'exigent donc pas, en général, que Dieu reste inconnu. Un délai pourrait aider certaines personnes ; il faudrait qu'il soit utile à toutes celles qui cherchent sans trouver, y compris celles qui meurent sans avoir cru. Invoquer une raison inconnue est permis, car notre savoir est limité. Mais cela affaiblit aussi la promesse : si l'amour parfait est compatible avec n'importe quel silence, on ne sait plus ce que ce mot annonce. Enfin, on ne peut pas lire dans les cœurs, mais soupçonner tous les incroyants d'une fermeture cachée est une accusation sans preuve.",
+  "attaque": "La prémisse « on ne peut pas commencer une relation avec quelqu'un dont on ignore l'existence » est contestée : l'espoir ou une confiance sans certitude peuvent suffire. (type : logique, force : forte)",
+  "defense": "Un Dieu parfaitement aimant et toujours ouvert à une relation consciente avec chacun ne laisserait pas une personne capable et non fermée ignorer qu'il existe. Or il semble exister de telles personnes. Si ces deux points sont vrais, ce Dieu-là n'existe pas. L'argument vise cette idée précise de l'amour divin, non toute idée de Dieu.",
+  "limite": "Le point décisif reste discutable : que l'amour parfait exige une relation consciente possible à tout moment. Celui qui admet un délai pour un bien plus grand, ou une rencontre après la mort, échappe à la conclusion. « Donc ce Dieu-là n'existe pas » vaut seulement si l'on accepte cette prémisse.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Des philosophes contestent que la croyance soit nécessaire à une relation avec Dieu.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "La notice rapporte que l'on peut contester la nécessité de croire que Dieu existe : une foi sans croyance, ou l'idée que son existence est assez probable pour agir, suffirait peut-être à commencer une relation. Elle cite plusieurs auteurs en ce sens, et une critique.",
+    "url": "https://plato.stanford.edu/entries/divine-hiddenness/"
+   },
+   {
+    "fait": "Schellenberg soutient qu'on ne peut même pas commencer une relation personnelle consciente sans croire que l'autre existe.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Schellenberg soutient qu'on ne peut même pas commencer une relation personnelle, consciente et réciproque, sans croire que l'autre existe.",
+    "url": "https://plato.stanford.edu/entries/divine-hiddenness/"
+   },
+   {
+    "fait": "La même notice présente la réponse du délai : Dieu pourrait laisser à quelqu'un l'occasion de corriger ses motifs avant de croire.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La notice présente cette réponse comme une possibilité : si la non-résistance d'une personne vient de motifs impropres, Dieu pourrait lui laisser l'occasion de les changer avant qu'elle ne croie.",
+    "url": "https://plato.stanford.edu/entries/divine-hiddenness/"
+   }
+  ],
+  "sources": [
+   "S-185"
+  ]
+ }
+]

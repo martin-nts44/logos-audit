@@ -1,6 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 import { contact as t } from '../lib/textes/fr.pages';
+import { vitrine } from '../lib/vitrine';
+
+const ferme = vitrine();
+const chemins = t.chemins.map((c, i) => (ferme && i === 0 ? t.ferme : ferme && i === 1 ? { ...c, texte: t.contesterFerme } : c));
 ---
 
 <Base titre={t.titre} description={t.description}>
@@ -11,7 +15,7 @@ import { contact as t } from '../lib/textes/fr.pages';
     </header>
     <ul class="chemins liste-nue">
       {
-        t.chemins.map((c) => (
+        chemins.map((c) => (
           <li>
             <h2>{c.titre}</h2>
             <p>{c.texte}</p>
@@ -20,7 +24,7 @@ import { contact as t } from '../lib/textes/fr.pages';
         ))
       }
     </ul>
-    <p class="section prose">{t.donnees} <a href="/confidentialite">{t.donneesLien}</a>.</p>
+    <p class="section prose">{ferme ? t.donneesFerme : t.donnees} <a href="/confidentialite">{t.donneesLien}</a>.</p>
   </div>
 </Base>
 

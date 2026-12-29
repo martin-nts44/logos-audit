@@ -11,6 +11,12 @@ tags: [methode, corpus, traduction, manuscrits]
 
 # Traduire depuis les plus anciens témoins
 
+<p align="center">
+<img src="../assets/oeuvres/babel.jpg" width="49%" alt="Une tour immense et inachevée, couverte de minuscules ouvriers">
+<img src="../assets/oeuvres/istanbul_nasuh.jpg" width="49%" alt="Istanbul vue du ciel, maison par maison, avec des bateaux entre les deux rives">
+<br><sub><b>Remonter à l'origine.</b> À gauche, La Tour de Babel (Pieter Bruegel l'Ancien, 1563). À droite, Istanbul (Matrakçı Nasuh, 1537).</sub>
+</p>
+
 **But (T-11), demandé par l'humain :** partir des versions les plus anciennes des livres, au plus près de ce qui a été écrit, et les traduire directement, langues mortes comprises.
 
 Les sections 1 à 5 ont été écrites et enregistrées dans Git **avant toute traduction**. Suite de [[Corpus_Ecritures_et_Arguments]].

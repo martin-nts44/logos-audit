@@ -1,6 +1,16 @@
-# Mettre le site en ligne, plus tard
+# Mettre le site en ligne
 
-Rien n'est en ligne aujourd'hui, et aucun e-mail ne part. Ce document dit ce qu'il faudra, combien cela coûte et dans quel ordre le faire. Prix lus le 2026-12-29 sur les pages officielles ; un prix que je n'ai pas pu lire est marqué « non vérifié ».
+## Aujourd'hui : en ligne chez Vercel, en lecture seule
+
+Décision du responsable, le 2026-12-29 : le site est chez Vercel, offre gratuite, à l'adresse https://logos-audit.vercel.app. Chaque envoi sur `main` le met à jour.
+
+- **Tout se lit, rien ne s'envoie.** Sans `DATABASE_URL`, le site passe seul en lecture seule (`src/lib/vitrine.ts`) : pas de formulaire, pas d'administration, pas de suivi, aucun e-mail, aucune donnée gardée. « Proposer un argument » renvoie vers GitHub.
+- **Pourquoi :** un avis sur Dieu peut révéler une croyance. La partie « La loi, en France », plus bas, doit être faite et relue avant d'ouvrir le formulaire.
+- **Moteurs de recherche :** pas encore invités. Le jour voulu, mettre `SITE_PUBLIC=1` dans les réglages du projet Vercel, puis relancer une mise en ligne.
+- **Réglages du projet :** dossier `site`, Node 24, région Paris, `SITE_URL` = l'adresse publique. L'offre gratuite de Vercel est réservée à un usage non commercial.
+- **Pour ouvrir le formulaire chez Vercel :** une base PostgreSQL (`DATABASE_URL`), `SITE_SECRET`, `ADMIN_EMPREINTE`, un service d'e-mail, et la partie juridique terminée. Jamais essayé.
+
+Le reste de ce document concerne un hébergement complet, avec le formulaire. Il dit ce qu'il faudra, combien cela coûte et dans quel ordre le faire. Prix lus le 2026-12-29 sur les pages officielles ; un prix que je n'ai pas pu lire est marqué « non vérifié ».
 
 ## Ce qu'il faut
 

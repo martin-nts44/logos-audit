@@ -17,7 +17,7 @@ tags: [recherche, dieu, dossier, contre]
 | :--- | :--- | :--- |
 | O-051 | La pierre que Dieu ne peut pas soulever | Affaibli |
 | O-052 | Un Dieu incapable de faire le mal n’est pas tout-puissant | Ouvert (version 2) |
-| O-053 | Un Dieu au-dessus de la logique ne veut plus rien dire | Tient |
+| O-053 | Un Dieu au-dessus de la logique ne veut plus rien dire | Affaibli (version 2) |
 | O-054 | Les nombres et la logique existeraient sans Dieu | Affaibli (version 2) |
 | O-055 | Si Dieu sait d’avance ce que je ferai, je ne suis pas libre | Ouvert (version 2) |
 | O-056 | Dieu connaît ses propres décisions, donc il ne choisit pas | Affaibli |
@@ -31,7 +31,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-064 | Un Dieu hors du temps ne pourrait rien créer | Ouvert (version 2) |
 | O-065 | Prier un Dieu qui ne change pas est inutile | Affaibli |
 | O-066 | Un Dieu parfaitement simple rendrait le monde obligatoire | Affaibli (version 2) |
-| O-067 | Si tout a une raison qui l’impose, Dieu n’a pas pu créer librement | Tient |
+| O-067 | Si tout a une raison qui l’impose, Dieu n’a pas pu créer librement | Ouvert (version 2) |
 | O-068 | Un être parfait n’aurait aucune raison de créer | Affaibli |
 | O-069 | Dieu aurait toujours pu créer un monde meilleur | Ouvert (version 2) |
 | O-070 | Trois personnes et un seul Dieu : une erreur de calcul ? | Affaibli |
@@ -85,7 +85,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-053 Un Dieu au-dessus de la logique ne veut plus rien dire
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L’affirmation précise que Dieu n’est soumis à aucune logique et peut rendre vraies les contradictions ; pas le Dieu de la théologie classique
 - **L'objection** (Argument classique contre la thèse attribuée à Descartes ; accepté par Thomas d’Aquin comme par des sceptiques) : Face aux paradoxes, on répond souvent que Dieu est au-dessus de la logique et peut rendre vraie une contradiction. Mais si une seule contradiction est vraie, les règles ordinaires du raisonnement permettent d’en tirer n’importe quoi, par exemple que Dieu ment ou qu’il n’existe pas. Dire « Dieu est bon » n’exclut alors plus « Dieu n’est pas bon ». Placer Dieu hors de toute logique ne le protège donc pas : cela vide de sens ce qu’on affirme de lui.
@@ -97,6 +97,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-09 à 22:57](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1377s)
 - **Textes traduits depuis un témoin ancien :** L-070 (Samyutta-Nikaya 12.15 (à Kaccayana), paragraphes 4 à 8, vol. II p. 17). Voir [[Traductions_Passages]]
 - **Sources :** S-222, S-217, S-229
+
+### O-053, version 2 (lot R-11)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque montre un glissement : pouvoir rendre vraie une contradiction n'est pas dire qu'une contradiction est vraie. La défense garde le reproche contre ceux qui passent de « incompréhensible » à « bon » selon les besoins.
+- **Réponse, version 2 :** L'argument change de phrase en route. Il part de « Dieu peut rendre vraie une contradiction », puis raisonne comme si une contradiction était vraie. Ce n'est pas la même chose. Avoir le pouvoir de faire une chose ne veut pas dire l'avoir faite. Selon une lecture connue de Descartes, Dieu aurait pu rendre vraies des contradictions, mais il a établi les vérités que nous connaissons. Dans ce cas, aucune contradiction n'est vraie ici, on ne peut pas en tirer n'importe quoi, et « Dieu est bon » exclut toujours « Dieu n'est pas bon ». L'argument touche donc celui qui affirme une contradiction réelle sur Dieu. Contre la thèse du simple pouvoir, il lui manque une étape.
+- **Réplique, version 2 :** Certaines logiques permettent d’accepter une contradiction sans tout accepter. Mais elles y parviennent grâce à des règles qui empêchent le désordre de se répandre. Un Dieu décrit ainsi suit donc encore une logique, simplement différente de la logique habituelle. Dire que Dieu dépasse notre langage est une autre idée, plus modeste et très ancienne : nos mots sont trop étroits pour lui. Elle ne dit pas que des contradictions sont vraies, elle invite à la prudence. Mais on ne peut pas passer de l’une à l’autre selon les besoins, en déclarant Dieu incompréhensible devant une difficulté, puis en affirmant avec assurance qu’il est bon. Dès que cette affirmation compte, on accepte qu’elle en exclue une autre.
+- **Attaque tentée :** L'argument glisse de « Dieu peut rendre vraie une contradiction » à « une contradiction est vraie ». (type : logique, force : forte)
+- **Défense tentée :** Une phrase sur Dieu ne dit quelque chose que si elle en exclut une autre : « Dieu est bon » doit écarter « Dieu n’est pas bon ». Si Dieu échappe à toute logique, plus rien n’est écarté, et ce qu’on dit de lui perd son sens. Un Dieu affranchi de toute règle logique ne peut donc être ni décrit, ni défendu.
+- **Faits contrôlés :** Selon la lecture de Frankfurt, les vérités éternelles sont contingentes chez Descartes : elles auraient pu être fausses, car Dieu aurait pu rendre vraies leurs contradictoires. L'article présente cela comme une interprétation, alors que Descartes les dit aussi nécessaires. [exact] ; Pour Thomas, ce qui implique contradiction ne relève pas de la toute-puissance, car cela ne peut pas être possible ; mieux vaut dire que cela ne peut être fait que dire que Dieu ne peut le faire. [exact]
+- **Motif de Claude :** L'argument passe de « Dieu peut rendre vraie une contradiction » à « une contradiction est vraie », alors qu'un pouvoir peut rester non exercé. Il atteint seulement celui qui affirme une contradiction réelle à propos de Dieu.
+- **Motif de Codex :** Le pouvoir de rendre vraie une contradiction ne fournit aucune contradiction actuelle dont on pourrait tout déduire. Le raisonnement vaut encore si l’on affirme effectivement deux propositions contraires et qu’on conserve les règles classiques.
+- **Sources ajoutées :** S-3149, S-229
 
 ## O-054 Les nombres et la logique existeraient sans Dieu
 
@@ -363,7 +377,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-067 Si tout a une raison qui l’impose, Dieu n’a pas pu créer librement
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La combinaison de trois thèses : Dieu existe nécessairement, il a créé librement, et toute vérité a une raison qui la rend inévitable ; pas Dieu seul
 - **L'objection** (Peter van Inwagen (1983)) : Supposons que toute vérité qui aurait pu être fausse ait une raison suffisante, au sens fort : une raison qui la rend inévitable. Prenons l’ensemble de ces vérités. Sa raison ne peut pas en faire partie, sinon elle s’expliquerait elle-même ; c’est donc une vérité nécessaire, par exemple la nature de Dieu. Mais ce qui découle inévitablement du nécessaire est nécessaire. Rien n’aurait donc pu être autrement, et Dieu n’a pas choisi librement de créer.
@@ -374,6 +388,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Si la raison nécessaire de la création rend celle-ci inévitable, Dieu ne pouvait s’en abstenir. L’exemple du geste de bonté ne préserve le choix qu’en abandonnant précisément cette exigence.
 - **Ancien avis d'un second Claude, remplacé par Codex :** tient. Si toute vérité a une raison qui la rend inévitable et si le point de départ est nécessaire, tout devient nécessaire : la déduction est valide. La réponse de Pruss abandonne l'une des trois thèses, donc elle confirme l'argument contre sa cible.
 - **Sources :** S-025
+
+### O-067, version 2 (lot R-10)
+
+**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il change.
+
+- **Résumé de la tentative :** L'attaque montre qu'il manque une étape : dire ce que veut dire « libre ». La défense répond que garder le mot sans le pouvoir de faire autrement change ce que l'on voulait défendre.
+- **Réponse, version 2 :** La démonstration peut montrer qu'un seul monde est possible. Elle ne montre pas encore que Dieu n'est pas libre. Pour franchir ce dernier pas, il faut ajouter une règle : être libre exige d'avoir pu faire autrement. Or cette règle n'est écrite nulle part dans l'argument, et elle est discutée. Une tradition philosophique appelle libre l'acte qui vient entièrement de celui qui agit, sans contrainte extérieure. Leibniz, grand défenseur du principe de raison, pense la liberté dans cette direction, en ajoutant que le contraire du choix reste pensable sans contradiction. Avec cette définition, Dieu pourrait créer librement même si sa nature rend son choix certain. L'argument vaut donc contre une liberté de pouvoir faire autrement, et il doit le dire.
+- **Réplique, version 2 :** On peut appeler « libre » un acte qui vient de soi, même s’il ne pouvait pas être autrement. Mais c’est abandonner la liberté de créer ou de ne pas créer, que beaucoup de croyants veulent défendre. Et dire que Dieu avait une raison de créer sans y être contraint, c’est renoncer à l’idée que toute raison rend son effet inévitable. L’argument demandait exactement cela. Quant à la grande vérité qui réunit toutes les autres, on peut s’en passer. Prenons seulement ce fait : « Dieu a créé ce monde ». S’il est rendu inévitable par une raison, puis par la raison de cette raison, et si la chaîne aboutit à la nature nécessaire de Dieu, il est nécessaire lui aussi. Ce qui suit inévitablement du nécessaire ne pouvait pas être autrement.
+- **Attaque tentée :** L'argument passe de « rien n'aurait pu être autrement » à « Dieu n'a pas choisi librement » sans dire qu'il suppose une certaine définition de la liberté. (type : logique, force : forte)
+- **Défense tentée :** Trois thèses ne tiennent pas ensemble : Dieu existe nécessairement, il a créé librement au sens où il aurait pu ne pas le faire, et toute vérité a une raison qui la rend inévitable. Si la raison dernière est nécessaire et rend le reste inévitable, tout est nécessaire. Il faut donc abandonner l’une des trois.
+- **Faits contrôlés :** Leibniz propose une forme particulière de compatibilisme : l'acte est libre s'il découle spontanément de la nature de l'individu et s'il exprime le choix de ce qui lui paraît le meilleur ; il reste contingent, car son contraire n'implique pas contradiction. [imprécis] ; L'argument de van Inwagen est un dilemme : la raison suffisante de toutes les vérités contingentes ne peut pas être contingente, car elle s'expliquerait elle-même, ni nécessaire, car du nécessaire ne découle que du nécessaire. L'étape citée n'est que la seconde branche, et suppose qu'une explication suffisante entraîne ce qu'elle explique. [imprécis] ; Selon Pruss, on n'a pas à tenir qu'une explication entraîne logiquement son effet quand elle passe par un libre choix (au sens libertarien) : les actes libres expliquent des états contingents sans les entraîner. [exact]
+- **Motif de Claude :** Le passage du nécessaire au nécessaire est valide, mais la perte de liberté suppose en plus qu'être libre exige de pouvoir faire autrement, règle non énoncée et discutée. L'argument vaut donc contre cette liberté-là, pas contre toute création libre.
+- **Motif de Codex :** Si une raison nécessaire rend la création inévitable, Dieu ne pouvait s’en abstenir. Le désaccord porte sur la liberté elle-même, selon qu’elle exige cette possibilité ou qu’un acte issu de la seule nature de son auteur suffit.
+- **Sources ajoutées :** S-3130, S-025
 
 ## O-068 Un être parfait n’aurait aucune raison de créer
 

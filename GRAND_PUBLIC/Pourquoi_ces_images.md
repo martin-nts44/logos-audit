@@ -20,6 +20,28 @@ C'est un détail de [*La Création d'Adam*](https://commons.wikimedia.org/wiki/F
 
 **Ces images ne disent pas que les religions ont toujours aimé vérifier.** Rome a mis le livre de Copernic [à l'Index en 1616](https://en.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium), et l'observatoire d'Istanbul, achevé en 1577, a été [détruit en 1580](https://en.wikipedia.org/wiki/Constantinople_observatory_of_Taqi_ad-Din).
 
+## Les autres peintures
+
+Depuis le 2026-12-29, chaque grande page porte aussi deux peintures, toujours une du monde catholique et une du monde sunnite. Elles sont réunies, entières, dans [la galerie du site](https://logos-audit.vercel.app/images).
+
+<p align="center">
+<img src="../assets/oeuvres/jerome.jpg" width="49%" alt="Un vieil homme drapé de rouge travaille sur de grands livres, une plume à la main">
+<img src="../assets/oeuvres/theologien.jpg" width="49%" alt="Un homme en jaune réfléchit devant un Coran ouvert sur un pupitre">
+<br><sub><b>Lire.</b> À gauche, saint Jérôme écrivant (Le Caravage, vers 1605-1606). À droite, un théologien musulman avec le Coran (Osman Hamdi Bey, 1902).</sub>
+</p>
+
+<p align="center">
+<img src="../assets/oeuvres/disputa.jpg" width="49%" alt="Autour d'un autel, des théologiens discutent avec des livres">
+<img src="../assets/oeuvres/ibadat.jpg" width="49%" alt="Dans une cour, un empereur écoute des savants assis en cercle, dont deux prêtres en noir">
+<br><sub><b>Débattre.</b> À gauche, La Dispute du saint sacrement (Raphaël, 1509-1510). À droite, des jésuites à la cour de l'empereur Akbar (peinture moghole).</sub>
+</p>
+
+<p align="center">
+<img src="../assets/oeuvres/babel.jpg" width="49%" alt="Une tour immense et inachevée, couverte de minuscules ouvriers">
+<img src="../assets/oeuvres/istanbul_nasuh.jpg" width="49%" alt="Istanbul vue du ciel, maison par maison, avec des bateaux entre les deux rives">
+<br><sub><b>Remonter à l'origine.</b> À gauche, La Tour de Babel (Pieter Bruegel l'Ancien, 1563). À droite, Istanbul (Matrakçı Nasuh, 1537).</sub>
+</p>
+
 ## Vos questions
 
 **Pensez-vous que Dieu ressemble à l'homme de la bannière ?** Non, nous n'en disons rien. L'Église catholique elle-même enseigne que Dieu [n'est ni homme ni femme, et qu'il est pur esprit](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_6_man.html).
@@ -28,7 +50,7 @@ C'est un détail de [*La Création d'Adam*](https://commons.wikimedia.org/wiki/F
 
 **Pourquoi ne pas avoir changé sa couleur de peau ?** Parce que nous montrons l'œuvre telle qu'elle est. La modifier reviendrait à donner notre avis sur l'apparence de Dieu, et ce n'est pas notre sujet. D'autres ont fait ce choix : en 2017, Harmonia Rosales a peint Dieu et Adam en femmes noires. [Certains l'ont accusée de blasphème](https://theweek.com/speedreads/704224/chicago-artist-portrays-god-adam-black-women-called-disgrace), [d'autres d'appropriation culturelle](https://www.americamagazine.org/arts-culture/2017/06/06/afro-latina-artist-reimagines-michelangelos-creation-adam/). Elle avait le droit de peindre Dieu ainsi, comme Michel-Ange à sa façon.
 
-**Ma religion interdit de représenter Dieu ou les prophètes.** Nous le savons, et nous ne voulons blesser personne. La Bible hébraïque [interdit les images sculptées](https://www.sefaria.org/Exodus.20.4), Maïmonide écrit que Dieu [n'a ni corps ni forme](https://www.sefaria.org/Mishneh_Torah%2C_Foundations_of_the_Torah.1.8), et le Coran dit que [rien ne Lui ressemble](https://quran.com/42/11). Dieu et Jésus n'apparaissent ici que dans des œuvres catholiques, montrées comme des œuvres d'art. Muhammad n'est représenté nulle part, et les œuvres du monde musulman ne montrent que des savants et un fidèle.
+**Ma religion interdit de représenter Dieu ou les prophètes.** Nous le savons, et nous ne voulons blesser personne. La Bible hébraïque [interdit les images sculptées](https://www.sefaria.org/Exodus.20.4), Maïmonide écrit que Dieu [n'a ni corps ni forme](https://www.sefaria.org/Mishneh_Torah%2C_Foundations_of_the_Torah.1.8), et le Coran dit que [rien ne Lui ressemble](https://quran.com/42/11). Dieu et Jésus n'apparaissent ici que dans des œuvres catholiques, montrées comme des œuvres d'art. Muhammad n'est représenté nulle part, et les œuvres du monde musulman montrent des savants, des lecteurs, des musiciennes, une ville, une forêt et une machine, jamais un prophète.
 
 **Pourquoi seulement le catholicisme et l'islam sunnite ?** C'est un choix du responsable du projet, pas un classement. Le judaïsme, les autres chrétiens, les chiites, les religions d'Asie et les athées ont la même place dans la discussion. Une œuvre à proposer ? [Dites-le-nous](https://github.com/martin-nts44/logos-audit/issues/new/choose).
 
@@ -41,7 +63,8 @@ C'est un détail de [*La Création d'Adam*](https://commons.wikimedia.org/wiki/F
 - **Bannière :** Michel-Ange, 1511, domaine public ; photographie de Jörg Bittner Unna, 2011, domaine public. Recadrée, avec le titre ajouté. Rien n'a été repeint.
 - **Millet, Le Caravage, Matejko, observatoire d'Istanbul :** domaine public, fichiers de Wikimedia Commons.
 - **Osman Hamdi Bey (2025.264) et Ebussuud (25.83.9) :** Metropolitan Museum of Art, New York, domaine public.
-- Les six œuvres sont recadrées au même format, sans autre retouche.
+- **Les dix-huit peintures ajoutées le 2026-12-29 :** domaine public, fichiers de Wikimedia Commons (`S-601` à `S-618`). Quelques peintres ne se laissent pas ranger si vite : Vermeer s'est sans doute converti au catholicisme pour se marier (`S-619`), et l'empereur Akbar faisait débattre toutes les religions.
+- Toutes les œuvres sont recadrées au même format, sans autre retouche.
 - **Logo :** les deux mains redessinées d'après la photographie de la fresque, avec les couleurs mesurées dessus. Le fond bleu et le disque doré sont ajoutés.
 - **Lettres :** [EB Garamond](https://github.com/google/fonts/tree/main/ofl/ebgaramond), police libre.
 

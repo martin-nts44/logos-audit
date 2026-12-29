@@ -1,6 +1,7 @@
 ---
 import '../../styles/arguments.css';
 import Base from '../../layouts/Base.astro';
+import Diptyque from '../../components/Diptyque.astro';
 import Verdict from '../../components/Verdict.astro';
 import Riche from '../../components/Riche.astro';
 import { debatTextes as t, typo } from '../../lib/textes/fr.pages';
@@ -20,9 +21,12 @@ const questions = [...d.questions].sort((a, b) => rang(a.par) - rang(b.par) || r
 
 <Base titre={t.titre} description={t.description} actif="/debat">
   <div class="page">
-    <header class="page-tete">
-      <h1>{t.titre}</h1>
-      <p class="chapeau">{t.chapeau}</p>
+    <header class="page-tete tete-oeuvres">
+      <div class="tete-texte">
+        <h1>{t.titre}</h1>
+        <p class="chapeau">{t.chapeau}</p>
+      </div>
+      <Diptyque paire="debat" />
     </header>
 
     <div class="regles">

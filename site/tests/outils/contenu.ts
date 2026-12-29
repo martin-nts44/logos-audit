@@ -30,7 +30,7 @@ export const FACE = `/face-a-face?a=${ARGUMENTS.find(a => a.camp === 'contre')!.
 /** Pages fixes de lecture. `/hasard` est à part : elle renvoie vers un argument. */
 export const PAGES_FIXES = [
   '/', '/arguments', '/avancement', '/textes', '/origines', '/debat', '/statistiques', '/methode', '/lexique', '/charte',
-  '/confidentialite', '/contact', '/face-a-face', FACE, '/parcours', '/favoris', '/plan', '/images',
+  '/confidentialite', '/contact', '/face-a-face', FACE, '/parcours', '/favoris', '/plan', '/images', '/mentions',
 ];
 /** Un passage par langue, plus un passage dont le texte d'origine n'est pas publiable. */
 export const EXEMPLES_PASSAGES = [...new Map(PASSAGES.map(p => [p.langue.split(/[ ,(]/)[0], p.id])).values(), PASSAGES.find(p => p.texte === null)!.id].filter((x, i, l) => l.indexOf(x) === i);

@@ -8,6 +8,10 @@ import { jetonDepart } from '../../lib/limites';
 import { deposer, lireSaisie, saisieVide, TEXTE_MAX, type Champ, type Depot, type Saisie } from '../../lib/propositions';
 import { commun, erreurs as E, proposer as t, types, typo } from '../../lib/textes/fr.formulaires';
 import { catalogue, formulaire, qui } from '../../lib/visiteur';
+import Diptyque from '../../components/Diptyque.astro';
+import { GITHUB_PROPOSER, vitrine } from '../../lib/vitrine';
+
+const ferme = vitrine();
 
 let saisie: Saisie = { ...saisieVide };
 let erreurs: Partial<Record<Champ, string>> = {};
@@ -45,8 +49,22 @@ const faux = (c: Champ) => erreurs[c] ? 'true' : undefined;
 ---
 
 <Base titre={recu ? t.recu.titre : t.titre} description={t.description} actif="/proposer" indexer={!recu && !liste.length}>
-  <div class="page page--etroite">
-    {recu ? (
+  <div class={ferme ? 'page' : 'page page--etroite'}>
+    {ferme ? (
+      <Fragment>
+        <header class="page-tete tete-oeuvres">
+          <div class="tete-texte">
+            <h1>{typo(t.titre)}</h1>
+            <p class="chapeau">{typo(t.ferme.chapeau)}</p>
+            <p>{typo(t.ferme.raison)}</p>
+            <p class="boutons"><a class="bouton" href={GITHUB_PROPOSER}>{t.ferme.bouton}</a></p>
+            <p class="petit">{typo(t.ferme.public)} <a href="/charte">Charte</a></p>
+            {vise && <p class="petit">{typo(t.ferme.numero)} <strong>{vise.id}</strong>, {typo(vise.titre)}</p>}
+          </div>
+          <Diptyque paire="proposer" />
+        </header>
+      </Fragment>
+    ) : recu ? (
       <Fragment>
         <header class="page-tete"><h1>{typo(t.recu.titre)}</h1></header>
         <div class="pile">

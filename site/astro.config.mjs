@@ -1,6 +1,10 @@
 import { defineConfig } from 'astro/config';
 import node from '@astrojs/node';
+import vercel from '@astrojs/vercel';
 
+// Chez Vercel, l'adresse publique est connue sans réglage. SITE_URL passe toujours avant.
+const chezVercel = Boolean(process.env.VERCEL);
+if (chezVercel && !process.env.SITE_URL && process.env.VERCEL_PROJECT_PRODUCTION_URL) process.env.SITE_URL = `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`;
 const adresse = new URL(process.env.SITE_URL ?? 'http://localhost:4321');
 
 // Rien d'incorporé dans le HTML : la politique de sécurité interdit les scripts et styles en ligne.
@@ -8,7 +12,7 @@ export default defineConfig({
   site: adresse.href,
   output: 'server',
   // 512 Ko au plus par envoi : le plus long formulaire fait moins de 20 Ko.
-  adapter: node({ mode: 'standalone', bodySizeLimit: 512 * 1024 }),
+  adapter: chezVercel ? vercel({ maxDuration: 15 }) : node({ mode: 'standalone', bodySizeLimit: 512 * 1024 }),
   build: { inlineStylesheets: 'never' },
   devToolbar: { enabled: false },
   security: {

@@ -1,4 +1,5 @@
 import { defineMiddleware } from 'astro:middleware';
+import { FERME, vitrine } from './lib/vitrine.ts';
 
 /**
  * En-têtes de sécurité de toutes les pages, et refus des envois venus d'un autre site.
@@ -20,11 +21,20 @@ const PERMISSIONS = ['accelerometer', 'autoplay', 'browsing-topics', 'camera', '
 /** Pages qui dépendent d'une personne : jamais gardées en mémoire, jamais indexées. */
 const PRIVE = /^\/(admin|suivi|confirmer|desinscription|proposer|api\/(proposer|suivre))(\/|$)/;
 
-export const onRequest = defineMiddleware(async ({ request, url }, next) => {
+export const onRequest = defineMiddleware(async ({ request, url, rewrite }, next) => {
   if (!['GET', 'HEAD', 'OPTIONS'].includes(request.method)) {
     // Complète security.checkOrigin, qui ne regarde que les envois de formulaire : ici, tout envoi doit venir du site.
     const origine = request.headers.get('origin');
     if (origine !== url.origin) return poser(new Response('Envoi refusé : il ne vient pas de ce site.', { status: 403, headers: { 'Content-Type': 'text/plain; charset=utf-8' } }), url);
+  }
+  if (vitrine()) {
+    // Lecture seule : aucune page ne reçoit d'envoi, et ce qui dépend d'une base n'existe pas.
+    if (!['GET', 'HEAD', 'OPTIONS'].includes(request.method)) return poser(new Response('Ce site ne reçoit rien pour le moment.', { status: 405, headers: { 'Content-Type': 'text/plain; charset=utf-8', Allow: 'GET, HEAD' } }), url);
+    if (FERME.test(url.pathname)) return poser(await rewrite('/404'), url);
+    const r = poser(await next(), url);
+    // Les pages sont les mêmes pour tous : l'hébergeur en garde une copie une heure, vidée à chaque mise en ligne.
+    if (r.status === 200 && !r.headers.has('Cache-Control')) r.headers.set('Cache-Control', 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400');
+    return r;
   }
   return poser(await next(), url);
 });
@@ -40,7 +50,7 @@ function poser(reponse: Response, url: URL): Response {
   h.set('Cross-Origin-Opener-Policy', 'same-origin');
   h.set('Cross-Origin-Resource-Policy', 'same-origin');
   if (url.protocol === 'https:') h.set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
-  if (PRIVE.test(url.pathname)) h.set('Cache-Control', 'no-store');
+  if (PRIVE.test(url.pathname) && !(vitrine() && url.pathname === '/proposer')) h.set('Cache-Control', 'no-store');
   if (!sitePublic() || (PRIVE.test(url.pathname) && url.pathname !== '/proposer')) h.set('X-Robots-Tag', 'noindex, nofollow');
   return reponse;
 }

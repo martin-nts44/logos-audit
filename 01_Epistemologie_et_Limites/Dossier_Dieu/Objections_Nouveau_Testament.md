@@ -19,15 +19,15 @@ tags: [recherche, dieu, dossier, contre]
 | O-127 | Jésus serait une copie d’Horus, de Mithra ou d’Osiris | Réfuté |
 | O-128 | Aucun historien de son temps ne parle de Jésus | Affaibli |
 | O-129 | Le passage de Josèphe sur Jésus serait un faux | Affaibli |
-| O-130 | Matthieu détourne les prophéties de leur sens | Tient |
-| O-131 | Les Évangiles sont anonymes et tardifs | Tient |
+| O-130 | Matthieu détourne les prophéties de leur sens | Tient (version 2) |
+| O-131 | Les Évangiles sont anonymes et tardifs | Tient (version 2) |
 | O-132 | Les récits de la résurrection se contredisent | Juges en désaccord (version 2) |
 | O-133 | Judas meurt de deux façons différentes | Affaibli |
-| O-134 | Les deux généalogies de Jésus ne concordent pas | Tient |
-| O-135 | Le recensement de Quirinius est mal daté | Tient |
+| O-134 | Les deux généalogies de Jésus ne concordent pas | Tient (version 2) |
+| O-135 | Le recensement de Quirinius est mal daté | Tient (version 2) |
 | O-136 | Le massacre des innocents aurait été inventé | Affaibli |
-| O-137 | Morts revenus et ténèbres : des prodiges que personne d’autre ne signale | Tient |
-| O-138 | La fin de Marc et la femme adultère ont été ajoutées | Tient |
+| O-137 | Morts revenus et ténèbres : des prodiges que personne d’autre ne signale | Affaibli (version 2) |
+| O-138 | La fin de Marc et la femme adultère ont été ajoutées | Tient (version 2) |
 | O-139 | 400 000 variantes : le texte d’origine serait perdu | Affaibli |
 | O-140 | Des lettres du Nouveau Testament portent de faux noms | Tient (version 2) |
 | O-141 | Jésus avait annoncé la fin pour sa génération | Ouvert (version 2) |
@@ -37,7 +37,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-145 | Tombeau vide et apparitions : vol, erreur ou visions de deuil | Ouvert (version 2) |
 | O-146 | Aucun témoignage ne suffit pour croire un miracle | Affaibli |
 | O-147 | D’autres faiseurs de miracles antiques : Apollonios, Vespasien | Affaibli |
-| O-148 | Le martyre des apôtres est mal attesté | Tient |
+| O-148 | Le martyre des apôtres est mal attesté | Tient (version 2) |
 | O-149 | La Trinité n’est pas dans la Bible | Affaibli (version 2) |
 | O-150 | Punir un innocent à la place des coupables est injuste | Tient (version 2) |
 
@@ -104,7 +104,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-130 Matthieu détourne les prophéties de leur sens
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Argument selon lequel ces textes prédisaient Jésus et prouvent l’origine divine de la Bible
 - **L'objection** (Critique juive ancienne, comme celle prêtée à Tryphon face à Justin (IIe siècle) ; exégèse historique moderne) : Matthieu présente la naissance de Jésus comme l’accomplissement de textes qui parlent d’autre chose. En Ésaïe 7.14, le mot hébreu désigne une jeune femme, pas forcément vierge, et l’enfant est un signe pour le roi Achaz, menacé par deux rois de son temps. En Osée 11.1, « j’appelai mon fils hors d’Égypte » parle d’Israël, au passé. Quant à « il sera appelé Nazaréen », cette phrase ne se trouve nulle part dans l’Ancien Testament.
@@ -117,9 +117,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Affirmations remontées à leur origine :** F-02 (Un peuple attendait un sauveur au Ier siècle, selon des auteurs non chrétiens). Voir [[Corpus_Affirmations]]
 - **Sources :** S-287, S-296
 
+### O-130, version 2 (lot R-11)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque montre que le titre accuse Matthieu plus que la preuve ne le permet. La défense l'accorde et garde ceci : ces versets ne sont pas des prédictions contrôlables.
+- **Réponse, version 2 :** Le titre et la preuve ne disent pas la même chose. Montrer qu'Osée parle d'Israël au passé prouve que ce verset n'était pas une prédiction de Jésus. Cela ne prouve pas que Matthieu en « détourne » le sens. Il peut dire « accompli » pour présenter Jésus comme celui qui revit l'histoire d'Israël, sans prétendre que le prophète annonçait cet événement. L'argument suppose qu'« accomplir » veut toujours dire « réaliser une prédiction », sans le démontrer. La réplique reconnaît d'ailleurs que cette lecture sauve l'honnêteté de Matthieu. Il faut donc changer le titre. La conclusion utile demeure : ces versets ne peuvent pas servir de prédictions qui prouveraient l'origine divine de la Bible.
+- **Réplique, version 2 :** Ces réponses défendent bien l’honnêteté de Matthieu, et le mot « détourne » est peut-être trop dur. Mais elles ne rétablissent pas la preuve. Lire Jésus comme un nouvel Israël a un sens pour celui qui croit déjà en lui. Pour prouver une prédiction, il faudrait que le texte annonce l’événement à un lecteur qui ne connaît pas la suite. Or Osée parle d’Israël et de son passé. Le mot grec traduit par « vierge » est réellement ancien, mais la même Bible grecque l’emploie pour Dina après son viol : il ne suffit pas à annoncer une naissance miraculeuse. Et le verset sur le Nazaréen reste introuvable tel quel. Matthieu donne une interprétation de foi, pas une annonce que chacun pourrait contrôler.
+- **Attaque tentée :** Le titre accuse Matthieu de « détourner » les textes, alors que l'argument montre seulement qu'ils ne prédisaient pas Jésus dans leur contexte. (type : cible, force : moyenne)
+- **Défense tentée :** Dans leur contexte, les textes cités par Matthieu parlent d’autre chose : Ésaïe 7 d’un signe pour le roi Achaz, Osée 11 de la sortie d’Israël hors d’Égypte, et « il sera appelé Nazaréen » ne correspond à aucun verset connu. Matthieu les relit à partir de Jésus. Ce ne sont donc pas des prédictions vérifiables, et ils ne prouvent pas une origine divine.
+- **Faits contrôlés :** Osée 11.1 parle d'Israël, appelé « mon fils », et de sa sortie d'Égypte. Les mots « like a son » de la traduction ne sont pas dans l'hébreu. [exact] ; Selon la NET Bible, le mot hébreu ʿalmah peut désigner une vierge, mais ce sens n'est pas contenu dans le mot, qui indique plutôt l'âge. La note ajoute que le grec parthenos, choisi par la Septante, veut dire « vierge » au sens technique. [exact] ; En Genèse 34.3, après le viol de Dina (v. 2), la Septante l'appelle deux fois parthenos, le mot employé en Ésaïe 7.14. L'hébreu a ici naʿarah, « jeune fille », et non ʿalmah. [exact]
+- **Motif de Claude :** Osée parle d'Israël au passé, le signe d'Ésaïe s'adresse à Achaz et la phrase sur le Nazaréen est introuvable telle quelle. Une relecture symbolique peut défendre Matthieu, mais elle ne fournit pas de prédictions qui prouveraient une origine divine.
+- **Motif de Codex :** Osée rappelle la sortie d’Égypte d’Israël et le signe d’Ésaïe répond à la situation d’Achaz. Lire ensuite ces passages à la lumière de Jésus ne fournit pas une prédiction reconnaissable à l’avance.
+- **Sources ajoutées :** S-3150, S-296, S-3151
+
 ## O-131 Les Évangiles sont anonymes et tardifs
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Idée que les Évangiles sont les récits de témoins directs, sûrement identifiés
 - **L'objection** (Critique historique depuis le XIXe siècle ; Bart Ehrman et Richard Carrier aujourd’hui) : Aucun des quatre Évangiles ne nomme son auteur dans son texte. La plupart des historiens les datent entre 70 et 100 environ, soit quarante à soixante-dix ans après les faits. Luc reconnaît travailler sur ce que d’autres ont transmis. Les noms de Matthieu, Marc, Luc et Jean auraient été ajoutés au IIe siècle pour donner de l’autorité à ces livres.
@@ -131,6 +145,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-09 à 55:11](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3311s), [V-09 à 55:51](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3351s), [V-25 à 3:40](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=220s), [V-25 à 30:26](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=1826s), [V-27 à 39:21](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2361s)
 - **Affirmations remontées à leur origine :** F-03 (Jésus a existé et a été crucifié sous Ponce Pilate). Voir [[Corpus_Affirmations]]
 - **Sources :** S-294, S-295, S-287, S-291, S-037
+
+### O-131, version 2 (lot R-08)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque montre que le silence du récit ne prouve pas un livre sans nom, et que l'ajout des noms « pour l'autorité » est une hypothèse. La défense garde la version modeste : ni Marc ni Luc ne sont présentés comme témoins.
+- **Réponse, version 2 :** Le titre va trop loin. Qu'un auteur ne se nomme pas dans son récit ne prouve pas que son livre ait circulé sans nom : le nom pouvait figurer dans le titre. L'idée que les noms auraient été ajoutés pour donner de l'autorité est une hypothèse, sans document qui la montre. Elle explique mal le choix de Marc et de Luc, qui n'étaient pas des apôtres. De plus, une date entre 70 et 100 n'exclut pas des souvenirs de témoins. L'argument garde une version plus modeste, qui tient : nous n'avons pas d'identification certaine, et la tradition elle-même ne présente ni Marc ni Luc comme des témoins directs de la vie de Jésus.
+- **Réplique, version 2 :** L'unanimité des titres est un indice sérieux, et il est possible que certains noms soient exacts. Mais l'argument porte sur la certitude et sur le témoignage direct. Même si toutes les attributions sont vraies, deux des quatre auteurs, Marc et Luc, ne sont pas présentés comme des témoins : Papias dit que Marc n'avait pas entendu Jésus, et Luc dit s'appuyer sur ce qui a été transmis. Pour Matthieu, Papias parle d'un écrit en langue hébraïque, alors que nous avons un livre grec, très proche de Marc. Que des témoins aient encore vécu rend une bonne transmission possible ; cela ne dit pas qui a écrit. La formule courante « quatre témoins oculaires » dépasse donc ce que les sources permettent d'affirmer.
+- **Attaque tentée :** Le silence du récit sur son auteur ne prouve pas que le livre circulait sans nom, et l'ajout des noms « pour donner de l'autorité » reste une conjecture. (type : logique, force : moyenne)
+- **Défense tentée :** Aucun des quatre Évangiles ne nomme son auteur dans son récit. Les attributions nous viennent de titres et d'auteurs postérieurs, et la plus ancienne explication connue présente Marc comme quelqu'un qui n'a ni entendu ni suivi Jésus. On ne peut donc pas les présenter comme quatre récits de témoins directs sûrement identifiés.
+- **Faits contrôlés :** Gathercole soutient que l'anonymat ne peut pas se déduire de l'absence de mention de l'auteur dans le corps de l'œuvre ; il juge en outre que les attributions sont très probablement d'origine. [exact] ; Papias, cité par Eusèbe et rapportant la parole du presbytre, dit que Marc n'avait ni entendu ni suivi le Seigneur, mais qu'il suivit plus tard Pierre et écrivit avec exactitude, quoique sans ordre, ce dont il se souvenait. [exact]
+- **Motif de Claude :** L'ajout des noms « pour donner de l'autorité » n'est qu'une hypothèse, mais la cible exige des témoins directs sûrement identifiés. Or Marc et Luc ne sont pas présentés comme témoins, même par la tradition, et l'identification reste incertaine.
+- **Motif de Codex :** Même en acceptant tous les noms transmis, Marc et Luc restent tributaires de témoins. Il suffit de ce constat pour écarter la certitude de disposer de quatre récits directs, sans spéculer sur les motifs des attributions.
+- **Sources ajoutées :** S-3099, S-3100
 
 ## O-132 Les récits de la résurrection se contredisent
 
@@ -178,7 +206,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-134 Les deux généalogies de Jésus ne concordent pas
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Exactitude historique des deux généalogies, lues comme des listes complètes
 - **L'objection** (Difficulté déjà discutée dans l’Antiquité ; critique moderne depuis David Strauss (XIXe siècle)) : Matthieu et Luc donnent chacun les ancêtres de Joseph. Après David et jusqu’à Joseph, Matthieu compte 26 noms et Luc 41 ; entre Zorobabel et Joseph, ils n’ont aucun nom identique, et le père de Joseph s’appelle Jacob chez l’un, Héli chez l’autre. Matthieu annonce trois séries de quatorze générations. Mais il saute quatre rois cités en 1 Chroniques 3 (Achazia, Joas, Amatsia, Jojakim), et sa dernière série n’apporte que treize noms nouveaux.
@@ -189,9 +217,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Les omissions vérifiables chez Matthieu excluent déjà deux listes complètes. Une différence entre filiation légale et biologique pourrait expliquer deux pères sans rétablir les générations manquantes.
 - **Sources :** S-287, S-295
 
+### O-134, version 2 (lot R-09)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque rappelle qu'une liste peut sauter des noms ou suivre un droit de succession. La défense répond que la liste n'est alors plus complète.
+- **Réponse, version 2 :** Deux listes différentes ne sont pas toujours contradictoires : une généalogie peut suivre le sang, l'autre un droit de succession, et « engendrer » peut sauter des générations. La différence entre Jacob et Héli ne prouve donc pas seule une erreur. L'absence de noms communs montre un problème, mais n'indique pas laquelle des listes serait fausse. L'argument est toutefois prudent sur sa cible : il vise des listes lues comme complètes. Là, il résiste, car Matthieu passe de Joram à Ozias en sautant trois rois, puis annonce des séries de quatorze. On peut défendre un schéma volontaire, mais ce n'est plus défendre une liste complète.
+- **Réplique, version 2 :** Il est vrai qu'une généalogie antique pouvait sauter des noms, et Matthieu cherche surtout à présenter Jésus comme fils de David. Mais c'est justement dire que la liste n'est pas complète, et qu'un compte rond a guidé sa forme. Quant aux deux pères, la solution du mariage avec la veuve d'un frère est possible en droit. Elle demande pourtant que Jacob et Héli aient été demi-frères, ce qu'aucun des deux Évangiles ne dit. Jules Africain, qui la transmet, invoque un récit des parents de Jésus, mais reconnaît ne pouvoir citer aucun témoignage à l'appui. Une explication possible évite de crier à la contradiction absolue ; elle ne rend pas les listes exactes et complètes. L'argument s'arrête là : il ne dit pas que Jésus n'était pas de la famille de David.
+- **Attaque tentée :** Pas d'erreur décisive contre des listes lues comme complètes et exactes. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Lues comme deux listes complètes et exactes des ancêtres de Joseph, les généalogies de Matthieu et de Luc ne tiennent pas. Matthieu saute des rois que la Bible place elle-même dans la lignée, tout en annonçant quatorze générations « en tout ». Et les deux textes donnent à Joseph deux pères et deux lignées différentes, sans l'expliquer.
+- **Faits contrôlés :** Jules Africain conclut qu'il ne peut invoquer aucun témoignage à l'appui, mais n'a rien de meilleur ni de plus vrai à offrir. Plus haut dans la même lettre, il dit pourtant que son interprétation n'est ni impossible à prouver ni une vaine conjecture, et invoque un récit transmis par les parents de Jésus. [imprécis] ; Matthieu 1, 8 passe de Joram à Ozias, là où 1 Chroniques 3, 11-12 place Achazia, Joas et Amatsia entre Joram et Azaria (Ozias). Matthieu 1, 17 compte trois séries de quatorze générations. [exact]
+- **Motif de Claude :** Loi du lévirat ou succession légale peuvent expliquer deux pères, mais Matthieu saute des rois connus par les Chroniques pour obtenir ses séries de quatorze. Des listes lues comme complètes ne résistent pas à cette omission.
+- **Motif de Codex :** Le saut de Joram à Ozias omet trois générations citées ailleurs. Même si le choix est délibéré et si Jacob et Héli jouent des rôles différents, la liste de Matthieu reste incomplète.
+- **Sources ajoutées :** S-295, S-3113
+
 ## O-135 Le recensement de Quirinius est mal daté
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Exactitude historique de Luc 2.1-2
 - **L'objection** (David Strauss et Emil Schürer (XIXe siècle), Richard Carrier (XXIe siècle)) : Luc 2 place la naissance de Jésus pendant un recensement fait quand Quirinius gouvernait la Syrie. Josèphe date ce recensement de l’an 6 après J.-C., quand Rome annexe la Judée. Or Matthieu fait naître Jésus sous le roi Hérode, mort en 4 avant J.-C. selon la date la plus courante. L’écart est d’environ neuf ans, et l’on ne connaît aucun cas clair de recensement romain dans le royaume d’un roi allié.
@@ -202,6 +244,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Le recensement attesté sous Quirinius reste postérieur à la mort d’Hérode même avec la date tardive proposée. Aucune preuve indépendante ne vient établir le recensement antérieur requis.
 - **Textes traduits depuis un témoin ancien :** L-024 (Luc 2,1-2). Voir [[Traductions_Passages]]
 - **Sources :** S-286, S-287, S-297, S-104, S-110
+
+### O-135, version 2 (lot R-09)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque apporte le cas des Clites, recensés « à la manière romaine » chez un roi allié. La défense répond que rien ne place Quirinius en Syrie du vivant d'Hérode.
+- **Réponse, version 2 :** Un appui secondaire est à nuancer. L'argument dit qu'on ne connaît aucun cas clair de recensement romain chez un roi allié. Tacite raconte pourtant que les Clites, sujets du roi Archélaos de Cappadoce, furent forcés de déclarer leurs revenus « à la manière romaine ». Le cas est discutable, car la mesure peut venir du roi et non de Rome, mais il montre qu'une telle pratique n'était pas impensable. Il ne faut donc pas tirer trop de cette absence. Le cœur de l'argument résiste malgré tout : ce cas est plus tardif, il ne concerne pas la Judée, et rien ne montre Quirinius à la tête de la Syrie du vivant d'Hérode.
+- **Réplique, version 2 :** On peut douter de Josèphe sur un détail. Mais il relie ce recensement à un événement bien situé, l'annexion de la Judée par Rome, qui donne une raison de compter les habitants. Et les Actes, attribués au même auteur que l'Évangile de Luc, connaissent eux aussi la révolte liée au recensement. Traduire par « avant » est possible pour certains spécialistes, mais ce n'est pas la lecture la plus simple de la phrase. Supposer un premier gouvernement de Quirinius demande une place dans une liste où d'autres noms figurent déjà à la fin du règne d'Hérode. Chaque solution est imaginable ; aucune n'a de document pour elle. L'argument vise cette date précise : il ne montre ni que Jésus n'est pas né à cette époque, ni que tout Luc est faux.
+- **Attaque tentée :** Pas d'erreur décisive : l'écart entre Hérode et l'an 6 demeure. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Luc relie la naissance de Jésus au premier recensement, sous Quirinius, que Josèphe place en 6 après J.-C. Matthieu la place sous Hérode, mort en 4 avant J.-C. selon la date courante. Aucun document ne montre un recensement antérieur sous Quirinius. Dans l'état des sources, l'indication de date de Luc 2, 2 est donc très probablement inexacte.
+- **Faits contrôlés :** Carrier place Varus au gouvernement de la Syrie de 7 av. J.-C. jusque peu après la mort d'Hérode en 4 av. J.-C., et Saturninus avant lui, de 10 à 7 av. J.-C. [exact] ; Carrier écrit que Josèphe date le recensement de 6 apr. J.-C. et la mort d'Hérode de 4 av. J.-C. Josèphe ne donne pas ces dates : il place le recensement dans la trente-septième année après Actium, et la mort d'Hérode trente-sept ans après que Rome l'eut déclaré roi. Les dates de notre ère en sont une conversion. Son texte peut être ouvert. [imprécis]
+- **Motif de Claude :** Le cas des Clites nuance un appui secondaire, mais le recensement de Quirinius reste lié à l'annexion de l'an 6, après la mort d'Hérode. Un gouvernement antérieur de Quirinius ou la traduction par « avant » ne reposent sur aucun document.
+- **Motif de Codex :** L’annexion de la Judée situe le recensement connu après la mort d’Hérode. Le précédent de Cappadoce ne fournit aucune trace du gouvernement plus ancien de Quirinius qu’exigerait la conciliation des dates.
+- **Sources ajoutées :** S-297, S-3123
 
 ## O-136 Le massacre des innocents aurait été inventé
 
@@ -218,7 +274,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-137 Morts revenus et ténèbres : des prodiges que personne d’autre ne signale
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Lecture littérale de Matthieu 27.45-53
 - **L'objection** (Edward Gibbon pour les ténèbres (XVIIIe siècle) ; Bart Ehrman et beaucoup d’exégètes pour les saints ressuscités) : À la mort de Jésus, Matthieu décrit trois heures de ténèbres, un séisme, et des saints morts qui sortent de leurs tombeaux et apparaissent à beaucoup de gens dans Jérusalem. Aucun autre auteur du Nouveau Testament ne parle de ces morts revenus, et Josèphe non plus. Les ténèbres ne peuvent pas être une éclipse de Soleil : la Pâque tombe à la pleine lune, et une éclipse totale dure moins de huit minutes. Des événements aussi publics auraient dû laisser des traces.
@@ -230,9 +286,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Textes traduits depuis un témoin ancien :** L-020 (Matthieu 27,51-53). Voir [[Traductions_Passages]]
 - **Sources :** S-287, S-299, S-293, S-106, S-107
 
+### O-137, version 2 (lot R-08)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque corrige le titre : Marc et Luc rapportent aussi les ténèbres. La défense garde les morts revenus, que seul Matthieu raconte.
+- **Réponse, version 2 :** Le titre est faux pour les ténèbres : Marc et Luc les racontent aussi, avec les mêmes heures. Ce ne sont pas des témoins indépendants assurés, car les trois Évangiles sont liés, mais on ne peut pas écrire que « personne d'autre » n'en parle. Seuls les morts revenus sont propres à Matthieu. Il faut donc séparer les deux prodiges. De plus, exclure une éclipse n'exclut pas un ciel obscurci d'une autre façon, ni un miracle, que le croyant affirme justement. Il reste un vrai point fort : des morts vus par beaucoup de gens à Jérusalem, sans aucun autre écho, même chez les premiers auteurs chrétiens, sont très mal attestés.
+- **Réplique, version 2 :** Pour les ténèbres, le titre va trop loin, c'est vrai. L'argument tient surtout aux morts revenus. Un silence ne prouve rien en général. Il compte quand un auteur connaissait sans doute le fait, avait de fortes raisons de le dire et ne le dit pas. C'est le cas ici : Marc, Luc et Jean racontent la mort de Jésus et veulent convaincre que Dieu ressuscite les morts ; Paul défend longuement la résurrection. Des morts vus par beaucoup de gens en ville auraient été leur meilleur exemple. Thallus ne comble pas ce vide : son livre est perdu, nous n'avons qu'une allusion d'un auteur chrétien postérieur, et elle porte sur les ténèbres, non sur les morts. Lire la scène comme une image de la fin des temps est défendable, mais c'est renoncer au sens littéral. Cela ne règle pas la question de la résurrection de Jésus, qui s'appuie sur d'autres textes.
+- **Attaque tentée :** Le titre dit que personne d'autre ne signale ces prodiges, mais Marc et Luc rapportent aussi les ténèbres. (type : fait, force : forte)
+- **Défense tentée :** Matthieu raconte que des morts sont sortis de leurs tombeaux et sont apparus à beaucoup de gens dans Jérusalem. Un fait aussi public aurait dû frapper au moins les autres auteurs chrétiens, qui avaient toutes les raisons d'en parler. Or aucun ne le mentionne. Ce silence rend peu crédible la lecture littérale de ce passage.
+- **Faits contrôlés :** Marc 15, 33 rapporte des ténèbres sur tout le pays, de la sixième à la neuvième heure. [exact] ; Luc 23, 44-45 rapporte des ténèbres sur tout le pays jusqu'à la neuvième heure et ajoute que le soleil s'obscurcit. [exact] ; Matthieu 27, 53 dit que ces saints, sortis des sépulcres après la résurrection de Jésus, entrèrent dans la ville sainte et apparurent à un grand nombre de personnes. [exact] ; Quarles, qui lit le passage comme un récit historique, écrit que de nombreux spécialistes, probablement la majorité, ne le tiennent pas pour historique mais y voient un symbole poétique ou une image apocalyptique. [exact]
+- **Motif de Claude :** Le titre est faux pour les ténèbres, que Marc et Luc rapportent aussi, et écarter une éclipse n'écarte pas un miracle. Reste le silence très lourd de tous les autres auteurs sur les morts vus dans Jérusalem.
+- **Motif de Codex :** Écarter une éclipse ne suffit pas à écarter les ténèbres. Le silence des autres récits de la Passion pèse surtout contre les apparitions publiques des morts, qui auraient servi leur propos.
+- **Sources ajoutées :** S-3110, S-3111, S-3112, S-299
+
 ## O-138 La fin de Marc et la femme adultère ont été ajoutées
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Authenticité de ces deux passages, et idée d’un texte biblique transmis sans aucun ajout
 - **L'objection** (Consensus large de la critique textuelle ; popularisé par Bart Ehrman (2005)) : Dans deux des plus anciens manuscrits complets, l’Évangile de Marc s’arrête à 16.8 : les femmes fuient le tombeau et ne disent rien. Les douze versets suivants, avec les apparitions, les serpents et l’ascension, sont un ajout. Le récit de la femme adultère (Jean 7.53 à 8.11) manque aussi dans les plus anciens témoins et change de place selon les manuscrits. Des générations de croyants ont donc lu comme Parole de Dieu des pages que les auteurs n’ont pas écrites.
@@ -244,6 +314,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** tient. Les manuscrits montrent clairement que ces deux passages sont des ajouts, et la réponse l'admet. Elle limite seulement les conséquences pour la foi, ce qui n'est pas la cible.
 - **Textes traduits depuis un témoin ancien :** L-023 (Marc 16,8) ; L-033 (1 Corinthiens 15,3-8) ; L-035 (1 Jean 5,7-8). Voir [[Traductions_Passages]]
 - **Sources :** S-078, S-085, S-287, S-295
+
+### O-138, version 2 (lot R-10)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur trouvée. L'attaque sépare la question de l'auteur et celle de l'autorité religieuse. La défense répond que la transmission sans ajout, elle, est bien écartée.
+- **Réponse, version 2 :** Le fait textuel est solide, et il faut l'accorder. Seule la dernière phrase va un peu vite. Elle suppose que « Parole de Dieu » veut dire « page écrite par l'auteur dont le livre porte le nom ». Or une communauté peut recevoir comme Écriture un passage ajouté par une autre main : la question de l'auteur et celle de l'autorité religieuse ne sont pas les mêmes. Cette nuance ne sauve ni l'attribution de ces versets à Marc et à Jean, ni l'idée d'un texte transmis sans ajout. Elle empêche seulement de conclure que les croyants auraient lu ces pages par erreur dans tous les sens du terme. L'objection atteint donc sa cible, telle qu'elle est écrite.
+- **Réplique, version 2 :** Que l’on ait repéré ces ajouts est une bonne nouvelle pour la recherche, mais cela confirme qu’ils ont eu lieu. Des lecteurs ont reçu pendant des siècles, comme écrites par Marc et Jean, des pages qu’ils n’avaient sans doute pas écrites. L’idée d’une transmission sans aucun ajout est donc fausse. Que l’histoire de la femme adultère soit ancienne, ou même vraie, ne change rien : une tradition ancienne peut avoir été insérée plus tard dans un livre. Et si la foi en la résurrection s’appuie sur d’autres textes, comme la lettre de Paul aux Corinthiens, cela protège cette croyance, pas l’authenticité des passages. L’objection est limitée, mais dans sa limite elle est reconnue par des traducteurs chrétiens eux-mêmes.
+- **Attaque tentée :** Aucune erreur trouvée sur le point visé : les deux passages sont absents de témoins anciens et la cible est formulée exactement. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Les douze derniers versets de Marc et le récit de la femme adultère manquent dans des témoins parmi les plus anciens et les meilleurs, et le second change de place selon les manuscrits. Presque tous les spécialistes y voient des ajouts. Le texte biblique lu pendant des siècles n’a donc pas été transmis sans aucun ajout.
+- **Faits contrôlés :** La NET Bible juge que Jean 7.53 à 8.11 manque dans les manuscrits les plus anciens et les meilleurs, et ne faisait presque certainement pas partie de l'Évangile de Jean à l'origine. [exact] ; Selon la NET Bible, Marc 16.8 est généralement tenu aujourd'hui pour le dernier verset de l'Évangile. Elle juge le plus probable que l'auteur ait voulu finir là. [exact]
+- **Motif de Claude :** L'absence des deux passages dans les plus anciens témoins est accordée par la réponse elle-même, ce qui ruine l'idée d'un texte sans ajout. La distinction entre auteur et autorité religieuse laisse ce résultat intact.
+- **Motif de Codex :** La fin courte de Marc et les emplacements variables du récit de Jean appuient l’hypothèse d’ajouts. Une communauté peut leur reconnaître une autorité sans rétablir leur attribution aux auteurs d’origine.
+- **Sources ajoutées :** S-3127, S-078
 
 ## O-139 400 000 variantes : le texte d’origine serait perdu
 
@@ -424,7 +508,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-148 Le martyre des apôtres est mal attesté
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Affirmation courante que les Douze sont morts martyrs pour ce qu’ils avaient vu, utilisée comme preuve de la résurrection
 - **L'objection** (Candida Moss (2013), Bart Ehrman) : On répète que les apôtres sont presque tous morts pour avoir dit que Jésus était vivant, et que personne ne meurt pour ce qu’il sait faux. Mais pour la plupart d’entre eux, les sources sont tardives, légendaires et contradictoires. Sean McDowell, pourtant défenseur de la résurrection, ne donne la plus haute probabilité qu’à quatre martyres : Pierre, Paul, Jacques fils de Zébédée et Jacques frère de Jésus. Et selon Josèphe, ce dernier fut lapidé pour violation de la loi, sans mention de la résurrection.
@@ -435,6 +519,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Les sources documentent seulement quelques morts et précisent rarement ce qu’une rétractation aurait changé. Paul et Jacques frère de Jésus ne font d’ailleurs pas partie des Douze.
 - **Entendu dans :** [V-03 à 20:03](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=1203s)
 - **Sources :** S-309, S-286, S-287
+
+### O-148, version 2 (lot R-09)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque ajoute les cas de Thomas et d'André, et rappelle que l'argument sérieux porte sur des hommes prêts à souffrir. La défense répond que ce n'est plus « presque tous sont morts martyrs ».
+- **Réponse, version 2 :** L'argument résume McDowell de façon incomplète. Outre les quatre cas les plus sûrs, celui-ci juge le martyre de Thomas plus probable que non, et trouve un léger indice pour André. Surtout, son raisonnement ne dépend pas du nombre de morts : il porte sur des hommes prêts à souffrir pour ce qu'ils annonçaient. Montrer que beaucoup de récits sont légendaires ne réfute donc pas cette version. Mais l'argument annonce une cible plus précise, la phrase « presque tous sont morts martyrs », et là il résiste. McDowell écrit lui-même que, pour les autres apôtres, les récits sont tardifs, légendaires et contradictoires.
+- **Réplique, version 2 :** La version prudente de cet argument chrétien mérite d'être prise au sérieux : des premiers disciples ont accepté de grands risques, et cela rend peu crédible un mensonge organisé. Mais elle n'est plus la version courante, qui parle des Douze et de leur mort. Elle prouve aussi moins : on peut être sincère et se tromper. Pour dire que quelqu'un est mort plutôt que de se rétracter, il faudrait savoir qu'on lui a offert la vie en échange d'une rétractation ; les sources le disent rarement. McDowell, qui défend la résurrection, écrit lui-même que ces faits ne prouvent pas qu'elle est vraie, seulement que les apôtres y croyaient ; il y voit tout de même un appui à leur témoignage. L'objection demande donc de remplacer une belle formule par ce que l'on sait vraiment.
+- **Attaque tentée :** Pas d'erreur décisive contre l'affirmation que presque tous les Douze sont connus comme martyrs. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** On ne peut pas affirmer que les Douze sont presque tous morts pour avoir dit que Jésus était ressuscité. Même un historien favorable à la résurrection ne donne la plus haute probabilité qu'à quatre martyres, dont deux seulement concernent les Douze. La preuve populaire repose donc sur des récits trop incertains, même si quelques morts et beaucoup de risques sont bien attestés.
+- **Faits contrôlés :** McDowell réserve la plus haute probabilité (9 à 10 sur 10) aux martyres de Pierre, Paul, Jacques frère de Jésus et Jacques fils de Zébédée. [exact] ; McDowell écrit que ces faits, à eux seuls, ne prouvent ni la résurrection ni le christianisme, mais montrent la sincérité des apôtres ; il ajoute aussitôt que cela donne du crédit à leur témoignage sur la résurrection. [imprécis]
+- **Motif de Claude :** La cible est la formule courante sur les Douze morts martyrs, et McDowell lui-même juge la plupart des récits tardifs et légendaires. L'argument plus prudent sur la disposition à souffrir est une autre thèse.
+- **Motif de Codex :** Même en ajoutant Thomas et André, les cas cités restent loin de couvrir les Douze. Accepter un risque ne prouve pas davantage que chacun ait été exécuté pour avoir refusé de renier ce qu’il disait avoir vu.
+- **Sources ajoutées :** S-309
 
 ## O-149 La Trinité n’est pas dans la Bible
 

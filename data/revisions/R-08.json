@@ -1,0 +1,421 @@
+[
+ {
+  "id": "P-065",
+  "resume": "L'attaque sépare « viser une justice complète » et « être sûr qu'elle arrivera ». La défense garde le problème : pour une victime morte sans avoir été entendue, il n'y a plus rien à viser.",
+  "reponse": "Kant écrit que nous devons nous efforcer de promouvoir un monde où le bonheur suit la vertu. Mais le devoir de promouvoir un but n'exige pas que ce but soit un jour atteint en entier. Un médecin doit combattre la maladie, même si elle ne disparaîtra jamais. « On n'est pas tenu à l'impossible » prouve donc seulement que nos efforts peuvent servir à quelque chose. Il faut une autre prémisse, bien plus forte : que nous soyons tenus au résultat complet. Et même alors, il faudrait seulement que ce résultat soit possible, non qu'un Dieu l'assure. Quant au Coran et à Saadia, ils partent déjà d'un juge juste. L'argument montre un espoir compréhensible, pas une supposition obligatoire.",
+  "replique": "Ce raisonnement ne part pas d'un souhait, mais d'un devoir. On peut souhaiter l'impossible ; on ne peut pas y être obligé. Réduire le devoir à « faire de son mieux » est possible, mais cela a un prix : pour la victime morte sans avoir été entendue, il n'y a plus rien à viser, et l'exigence de justice s'arrête à sa tombe. Celui qui juge que cette exigence vaut aussi pour elle a donc besoin d'un monde où elle peut être satisfaite. L'argument ne prétend pas prouver Dieu : il montre qu'une certaine idée de la justice, très répandue, s'accorde mal avec un univers où rien ne sera jamais réparé.",
+  "attaque": "L'argument glisse d'un devoir de favoriser le souverain bien à la nécessité que ce bien soit pleinement assuré. (type : logique, force : forte)",
+  "defense": "Si la morale nous ordonne vraiment de viser un monde où le bonheur s'accorde avec la vertu, ce monde doit être possible. La nature seule ne le garantit pas, et surtout pas aux victimes déjà mortes. Celui qui prend ce devoir au sérieux a donc une raison pratique d'admettre un Dieu capable d'assurer cet accord. Ce n'est pas une démonstration de son existence.",
+  "limite": "Le devoir de viser l'accord complet du bonheur et de la vertu peut être refusé sans absurdité. L'argument ne vaut que pour celui qui l'accepte, et une justice finale sans Dieu personnel reste pensable.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Kant formule le devoir comme un effort pour promouvoir le souverain bien, puis en tire sa possibilité.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Kant écrit que nous devons nous efforcer de promouvoir le souverain bien, « qui, par conséquent, doit être possible ».",
+    "url": "https://www.gutenberg.org/files/5683/5683-h/5683-h.htm"
+   },
+   {
+    "fait": "Kant affirme que si le souverain bien est impossible, la loi morale qui ordonne de le promouvoir vise des buts imaginaires et doit être fausse.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Kant écrit que, si le souverain bien n'est pas possible par des règles pratiques, la loi morale qui ordonne de le promouvoir vise des buts imaginaires et doit être fausse. C'est l'énoncé conditionnel de l'antinomie, qu'il résout dans la section suivante.",
+    "url": "https://www.gutenberg.org/files/5683/5683-h/5683-h.htm"
+   },
+   {
+    "fait": "L'objection principale est que nous serions seulement tenus de nous approcher au mieux de cet état.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "La notice présente comme un problème de l'argument que certains objecteront que nous devons seulement réaliser la meilleure approximation possible de cet état. Elle ne la dit pas « principale », et ajoute que Kant la rejetterait sans doute, mais qu'elle a du poids pour beaucoup.",
+    "url": "https://plato.stanford.edu/entries/moral-arguments-god/"
+   }
+  ],
+  "sources": [
+   "S-3757",
+   "S-573"
+  ]
+ },
+ {
+  "id": "O-048",
+  "resume": "Aucune erreur décisive trouvée. L'attaque rappelle qu'un cas très improbable, annoncé d'avance, demanderait un examen à part. La défense l'accepte et demande comment le cas a été choisi.",
+  "reponse": "L'argument est juste sur les récits triés après coup, mais il a une limite. Son calcul suppose des demandes qui avaient déjà une chance sur dix de se réaliser. Il ne dit rien d'un événement très improbable, annoncé d'avance et bien documenté : là, il faut examiner le cas, pas seulement réclamer le nombre total de prières. L'anecdote antique ne prouve pas non plus que les noyés avaient tous prié ; elle pose une question de méthode. L'objection retire donc au témoignage ordinaire sa valeur de preuve, sans montrer que Dieu ne répond jamais. C'est d'ailleurs tout ce qu'elle affirme, et sur ce point elle résiste.",
+  "replique": "L'argument n'accuse personne de mentir et n'exclut aucun cas. Il dit qu'une réussite, seule, ne se laisse pas interpréter : parmi des millions de prières, des coïncidences étonnantes sont attendues, et ce sont elles que l'on raconte. Un dossier exceptionnel mérite un examen, mais il faut encore savoir comment il a été choisi. Dire que Dieu répond librement, parfois oui, parfois non, est cohérent ; mais alors les exaucements et les refus ressemblent à ce que donnerait le hasard, et ils ne peuvent plus servir de preuve. Les essais qui comptent aussi les échecs n'ont pas trouvé d'effet clair. Ils ne prouvent pas que Dieu se tait : ils laissent les témoignages sans l'appui qu'on leur prête.",
+  "attaque": "Pas d'erreur décisive : des succès choisis sans le compte des échecs ne mesurent aucun effet. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Un récit de prière exaucée ne devient un indice que si l'on sait combien de prières semblables sont restées sans effet, et ce que le hasard aurait donné. Or les échecs sont rarement racontés. Une collection de réussites, même sincères, ne montre donc pas à elle seule que Dieu répond.",
+  "limite": "L'argument ne montre pas que Dieu ne répond jamais, et il ne règle pas d'avance un cas isolé très bien documenté. La synthèse des essais se dit elle-même équivoque.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La synthèse de dix essais (7 646 patients) ne trouve pas d'effet clair de la prière d'intercession sur les décès, et juge ses résultats équivoques.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La synthèse retient dix essais (7 646 patients). Sur les décès, elle ne trouve pas d'effet clair (six essais, 6 784 patients, risque relatif 0,77, intervalle de 0,51 à 1,16, résultats hétérogènes). Les auteurs jugent l'ensemble équivoque et ne recommandent ni pour ni contre la prière d'intercession.",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:19370557&resultType=core&format=json"
+   }
+  ],
+  "sources": [
+   "S-3096"
+  ]
+ },
+ {
+  "id": "O-022",
+  "resume": "L'attaque montre que Calvin nie punir un innocent pour la faute d'un autre. La défense répond que la corruption héritée reste, elle aussi, un état que personne n'a choisi.",
+  "reponse": "L'argument vise mal Calvin. Celui-ci n'enseigne pas qu'un enfant innocent est puni pour l'acte d'un autre : il le nie en toutes lettres. Selon lui, chacun reçoit d'Adam une nature réellement corrompue, et c'est cette corruption, devenue la sienne, qui est condamnée. Il ajoute pourtant que la malédiction de tous vient de la faute d'Adam. Citer Ézéchiel, « le fils ne portera pas la faute de son père », ne suffit donc pas contre lui. Le tribunal qui juge un nouveau-né pour un acte ancien est une image inexacte de sa doctrine. Il reste une objection sérieuse : peut-on être coupable d'un état que l'on n'a pas choisi ? Mais c'est un autre argument, qu'il faut formuler et défendre. Le titre, lui, ne touche que les versions où la faute d'Adam est directement imputée.",
+  "replique": "Un représentant peut engager les autres dans des conséquences : un pays paie la dette signée par son chef. Mais personne ne dit que le bébé né après la signature est coupable de l'avoir signée. C'est cette différence entre subir et mériter qui porte l'argument. La culpabilité héritée n'est pas une caricature : elle a été enseignée, et quelques auteurs la défendent encore. L'enseignement catholique actuel l'évite, en parlant d'un état et non d'un acte. Il confirme ainsi le principe de l'objection : une faute personnelle ne se transmet pas par naissance. Chez Calvin, l'enfant est condamné pour sa propre corruption, mais il la reçoit d'Adam sans l'avoir choisie : la question du mérite demeure.",
+  "attaque": "L'argument attribue à Calvin une punition pour la faute d'un autre, alors que Calvin rejette expressément cette formule. (type : cible, force : forte)",
+  "defense": "Être coupable suppose d'avoir fait, voulu ou pu éviter quelque chose. Un nouveau-né n'a rien fait de tel. Le tenir pour coupable du péché d'Adam, et digne d'être condamné pour cela, est donc injuste. L'argument vise la culpabilité héritée, non l'idée que nous naissons dans un monde ou un état blessé.",
+  "limite": "L'argument ne touche pas les versions où l'on hérite seulement d'un état ou de conséquences. La thèse selon laquelle nous formions réellement une seule chose avec Adam y échappe aussi en théorie, au prix d'une idée de la personne difficile à admettre.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Calvin nie que la peine vienne de la faute d'un autre ou frappe des innocents.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Calvin nie que des innocents portent sans l'avoir mérité la faute d'Adam : pour lui, chacun est condamné pour sa propre corruption. Mais il ajoute aussitôt que tous sont sous la malédiction par suite de la transgression d'Adam, qui nous a entraînés dans la culpabilité, et que nous tenons de lui la peine et la souillure qui la mérite.",
+    "url": "https://www.gutenberg.org/cache/epub/45001/pg45001.txt"
+   },
+   {
+    "fait": "La culpabilité originelle est défendue par très peu de philosophes.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La culpabilité originelle est défendue par très peu de philosophes, même si William Wainwright la juge essentielle à la doctrine du péché originel.",
+    "url": "https://plato.stanford.edu/entries/sin-christian/"
+   },
+   {
+    "fait": "Le Catéchisme catholique dit que le péché originel n'est une faute personnelle chez aucun descendant d'Adam.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le Catéchisme dit que le péché originel, quoique propre à chacun, n'a chez aucun descendant d'Adam le caractère d'une faute personnelle ; c'est une privation de la sainteté et de la justice originelles.",
+    "url": "https://www.vatican.va/archive/ENG0015/__P1C.HTM"
+   }
+  ],
+  "sources": [
+   "S-3097",
+   "S-164",
+   "S-3098"
+  ]
+ },
+ {
+  "id": "O-131",
+  "resume": "L'attaque montre que le silence du récit ne prouve pas un livre sans nom, et que l'ajout des noms « pour l'autorité » est une hypothèse. La défense garde la version modeste : ni Marc ni Luc ne sont présentés comme témoins.",
+  "reponse": "Le titre va trop loin. Qu'un auteur ne se nomme pas dans son récit ne prouve pas que son livre ait circulé sans nom : le nom pouvait figurer dans le titre. L'idée que les noms auraient été ajoutés pour donner de l'autorité est une hypothèse, sans document qui la montre. Elle explique mal le choix de Marc et de Luc, qui n'étaient pas des apôtres. De plus, une date entre 70 et 100 n'exclut pas des souvenirs de témoins. L'argument garde une version plus modeste, qui tient : nous n'avons pas d'identification certaine, et la tradition elle-même ne présente ni Marc ni Luc comme des témoins directs de la vie de Jésus.",
+  "replique": "L'unanimité des titres est un indice sérieux, et il est possible que certains noms soient exacts. Mais l'argument porte sur la certitude et sur le témoignage direct. Même si toutes les attributions sont vraies, deux des quatre auteurs, Marc et Luc, ne sont pas présentés comme des témoins : Papias dit que Marc n'avait pas entendu Jésus, et Luc dit s'appuyer sur ce qui a été transmis. Pour Matthieu, Papias parle d'un écrit en langue hébraïque, alors que nous avons un livre grec, très proche de Marc. Que des témoins aient encore vécu rend une bonne transmission possible ; cela ne dit pas qui a écrit. La formule courante « quatre témoins oculaires » dépasse donc ce que les sources permettent d'affirmer.",
+  "attaque": "Le silence du récit sur son auteur ne prouve pas que le livre circulait sans nom, et l'ajout des noms « pour donner de l'autorité » reste une conjecture. (type : logique, force : moyenne)",
+  "defense": "Aucun des quatre Évangiles ne nomme son auteur dans son récit. Les attributions nous viennent de titres et d'auteurs postérieurs, et la plus ancienne explication connue présente Marc comme quelqu'un qui n'a ni entendu ni suivi Jésus. On ne peut donc pas les présenter comme quatre récits de témoins directs sûrement identifiés.",
+  "limite": "On ne peut pas prouver que les noms ont été ajoutés au IIe siècle, ni que c'était pour donner de l'autorité : cette phrase doit rester une hypothèse. L'argument ne montre pas non plus que les récits sont faux.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Gathercole soutient que l'absence de l'auteur dans le corps du texte ne permet pas de conclure à l'anonymat.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Gathercole soutient que l'anonymat ne peut pas se déduire de l'absence de mention de l'auteur dans le corps de l'œuvre ; il juge en outre que les attributions sont très probablement d'origine.",
+    "url": "https://api.repository.cam.ac.uk/server/api/discover/search/objects?query=Alleged%20Anonymity%20Canonical%20Gospels"
+   },
+   {
+    "fait": "Papias, cité par Eusèbe, dit que Marc n'avait ni entendu ni suivi le Seigneur.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Papias, cité par Eusèbe et rapportant la parole du presbytre, dit que Marc n'avait ni entendu ni suivi le Seigneur, mais qu'il suivit plus tard Pierre et écrivit avec exactitude, quoique sans ordre, ce dont il se souvenait.",
+    "url": "https://www.newadvent.org/fathers/250103.htm"
+   }
+  ],
+  "sources": [
+   "S-3099",
+   "S-3100"
+  ]
+ },
+ {
+  "id": "O-017",
+  "resume": "Aucune erreur décisive trouvée. L'attaque note que les chiffres mesurent la mort, pas les épreuves, et que Paul parle de la tentation. La défense garde le cas de l'enfant qui meurt à deux ans.",
+  "reponse": "Les chiffres sont bons, mais ils mesurent la mortalité, pas les épreuves de chacun ni sa capacité à les porter. Une moyenne nationale ne peut donc pas réfuter directement un dosage personnel et caché. De plus, le verset souvent cité, chez Paul, parle de la tentation et promet une issue pour y résister ; il ne dit pas que les malheurs sont répartis selon la force. L'argument touche donc surtout un proverbe, non ce texte. Contre ce proverbe, il reste solide : un nourrisson qui meurt n'a pas « porté » son épreuve, et personne ne montre pourquoi les bébés du Niger auraient mérité ou supporté davantage.",
+  "replique": "Que la pauvreté et les choix humains expliquent l'écart, c'est justement le point : le risque suit l'accès aux soins, l'eau et l'époque, non les qualités de l'enfant. Dire que Dieu seul voit le dosage ne peut pas être réfuté, mais ne donne aucune raison d'y croire. Et la formule se heurte à un fait simple : un enfant qui meurt à deux ans n'a pas reçu une épreuve à sa mesure, il y a succombé. L'argument ne prétend pas que Dieu n'existe pas, ni que toute souffrance est vide de sens. Il écarte une phrase de consolation qui peut blesser, car elle laisse entendre que les plus frappés étaient choisis pour l'être. Les Évangiles refusent eux aussi de lier le malheur à la faute de la victime.",
+  "attaque": "Pas d'erreur décisive contre un dosage selon le mérite, le besoin ou la force. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Si Dieu dosait les malheurs selon le mérite, le besoin ou la force de chacun, le risque de mourir petit enfant ne devrait pas dépendre à ce point du pays de naissance. Or il est plus de quarante fois plus élevé au Niger qu'au Japon. Rien ne permet de dire que ces enfants diffèrent en mérite ou en force. L'idée du dosage n'a donc aucun appui dans les faits.",
+  "limite": "Un dosage entièrement invisible ne peut pas être exclu. L'argument ne touche pas un Dieu qui permet les malheurs sans les répartir personne par personne.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "En 2024, la mortalité avant cinq ans est de 110,7 pour mille au Niger, contre 2,4 au Japon et en Finlande.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "En 2024, la mortalité avant cinq ans est de 110,7 pour mille naissances vivantes au Niger, contre 2,4 au Japon et en Finlande.",
+    "url": "https://api.worldbank.org/v2/country/NER;JPN;FIN/indicator/SH.DYN.MORT?format=json&date=2024"
+   }
+  ],
+  "sources": [
+   "S-3101"
+  ]
+ },
+ {
+  "id": "O-119",
+  "resume": "Aucune erreur décisive trouvée. L'attaque range les écarts d'âge parmi les fautes de copie. La défense répond que c'est justement une erreur dans le texte reçu.",
+  "reponse": "Les trois exemples n'ont pas la même force. Les âges d'Achazia et de Joakin sont de vrais écarts, mais ils touchent des nombres faciles à mal copier : ils montrent un accident de transmission, pas forcément une erreur des auteurs. Le cas de David n'est pas une contradiction stricte : dire que Dieu l'a poussé et dire que Satan l'a poussé s'excluent seulement si une action ne peut avoir qu'une cause. On peut y voir deux explications théologiques différentes. L'argument ne réfute donc pas ceux qui limitent l'absence d'erreur au texte original. Contre une Bible reçue sans la moindre erreur, en revanche, un seul nombre faux suffit, et il tient.",
+  "replique": "Oui, il s'agit très probablement d'une faute de copie, et c'est précisément une erreur dans le texte transmis. Nul besoin d'un spécialiste pour la voir : le père devient roi à 32 ans, règne huit ans et meurt, puis son plus jeune fils lui succède à 42 ans. Dire que l'original était exact est une hypothèse raisonnable sur ce chiffre, mais cela protège un livre que personne ne peut ouvrir, non celui qu'on lit. Pour le recensement de David, on peut accorder les deux versions en disant que Dieu a laissé agir Satan ; ce n'est pas une preuve d'erreur aussi nette, mais un récit clairement réécrit. Le cas d'Achazia suffit à lui seul. La conclusion reste modeste : elle vise l'absence totale d'erreur, pas la valeur religieuse de la Bible.",
+  "attaque": "Pas d'erreur décisive contre la cible, qui est la Bible telle qu'elle nous est parvenue. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Dans le texte hébreu courant, le livre des Chroniques donne 42 ans à Achazia à son avènement, alors que son père vient de mourir à 40 ans. Un tel âge est impossible, et les Rois disent 22. La Bible telle qu'elle a été transmise contient donc au moins une erreur, même si elle est petite et facile à corriger.",
+  "limite": "L'argument ne touche pas ceux qui limitent l'absence d'erreur aux originaux perdus. L'exemple de David est conciliable et doit rester secondaire ; le motif prêté à l'auteur (« la première version le gênait ») est une conjecture.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "2 Chroniques 21, 20 et 22, 2 : le père devient roi à 32 ans et règne huit ans ; son plus jeune fils lui succède à 42 ans.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "2 Chroniques 21, 20 et 22, 1-2 : Joram devient roi à 32 ans et règne huit ans ; Achazia, son plus jeune fils, lui succède à 42 ans.",
+    "url": "https://www.biblegateway.com/passage/?search=2+Chroniques+21%3A20-22%3A2&version=LSG"
+   }
+  ],
+  "sources": [
+   "S-3102"
+  ]
+ },
+ {
+  "id": "O-013",
+  "resume": "Aucune erreur décisive trouvée. L'attaque rappelle que Marilyn Adams parle d'un doute qui peut être levé. La défense répond que les raisons générales, seules, ne le lèvent pas.",
+  "reponse": "Le titre dit que certains maux « détruisent » le sens d'une vie entière. Marilyn Adams dit moins : ils donnent, à première vue, une raison de douter que cette vie puisse garder un sens positif. Ce doute peut être levé, et elle pense justement que Dieu peut vaincre l'horreur dans la vie de la personne touchée. L'argument ne montre donc pas qu'un Dieu bon et de telles horreurs sont incompatibles. Il montre qu'une défense par le bien général est incomplète. Sur ce point précis, il résiste : dire à la victime que le monde y gagne ne montre pas que Dieu a été bon envers elle.",
+  "replique": "La réponse par l'union avec Dieu est la plus sérieuse, mais elle confirme l'argument : elle abandonne le bilan d'ensemble et promet un bien à chaque victime. C'est ce qui manquait. Quant à la liberté, la victime en profite elle aussi en général ; mais celui qu'on torture jusqu'à briser sa personnalité, ou l'enfant qui meurt de faim, perd justement la possibilité d'en user. Lui dire que le système est bon dans l'ensemble ne répond pas à sa question. Il reste en outre une différence entre racheter et permettre : promettre de guérir une blessure n'explique pas pourquoi on l'a laissée faire. L'argument ne démontre pas que Dieu n'existe pas ; il montre que les raisons générales, seules, ne suffisent pas.",
+  "attaque": "Pas d'erreur décisive contre les défenses faites seulement de raisons générales. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Certains maux donnent à la personne qui les vit une raison de douter que sa vie entière soit encore un bien pour elle. Les justifier par un avantage général, comme la liberté ou l'ordre du monde, ne montre pas que Dieu a été bon envers cette personne. Une défense de Dieu doit donc dire ce qu'il fait pour chaque victime, et pas seulement pour l'ensemble.",
+  "limite": "L'argument ne réfute pas un Dieu qui rachète chaque victime après la mort. Il exige seulement que cette promesse soit faite et défendue.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Marilyn Adams définit ces maux par le doute qu'ils jettent sur la valeur de la vie entière, et cite la torture, l'inceste et la mort lente par la faim.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon Trakakis, Marilyn Adams définit les maux horribles comme ceux dont la participation (les subir ou les commettre) donne, à première vue, une raison de douter que la vie de la personne puisse être pour elle un grand bien dans l'ensemble. Elle cite notamment la torture, l'inceste parental et la mort lente par la faim.",
+    "url": "https://iep.utm.edu/evil-evi/"
+   }
+  ],
+  "sources": [
+   "S-3083"
+  ]
+ },
+ {
+  "id": "O-103",
+  "resume": "L'attaque corrige un fait : Josué 12 compte 31 rois vaincus, pas 31 villes prises. L'argument a été corrigé. La défense garde Jéricho et Aï.",
+  "argument": "Josué 1 à 12 raconte une conquête rapide de Canaan. À Jéricho, le carbone 14 (une méthode de datation) place la destruction à la fin du XVIIe ou au XVIe siècle av. J.-C., bien avant Josué. À Aï, les fouilles n'ont trouvé aucune occupation à l'époque voulue. Josué 12 dresse aussi la liste de 31 rois vaincus ; parmi leurs villes, une seule, Béthel, correspond aux fouilles selon l'exégète Carol Meyers (2005), et le cas d'Haçor est discuté.",
+  "reponse": "Le bilan « une ville sur 31 » compte peu. Josué 12 compte des rois vaincus, pas des villes prises et détruites. La liste comprend le roi de Jérusalem et celui de Gézer. Or le livre dit lui-même que les Jébuséens restent à Jérusalem et que les Cananéens restent à Gézer. On ne peut donc pas attendre une couche de destruction dans chacune des 31 villes, ni compter chaque absence comme un échec. Ce chiffre ne doit pas porter l'argument. Le cœur de l'argument ne tombe pas pour autant : pour Jéricho et Aï, Josué raconte bien une prise et une destruction, et les fouilles ne les trouvent pas à la bonne époque.",
+  "replique": "À Jéricho, il ne s'agit pas seulement d'un silence : on a trouvé une ville détruite, et ses céréales brûlées ont été datées bien plus tôt que le récit ne le demande, selon un calcul que ses auteurs disaient encore préliminaire. À Aï, le site habituel a été fouillé longuement, sans occupation à la bonne époque ; proposer un autre lieu est permis, mais il faut alors y montrer une ville prise. Chaque cas peut recevoir une excuse particulière ; c'est leur accumulation, sur les deux villes les plus mises en avant, qui pèse. On dit aussi que Josué exagère, comme d'autres récits de victoire de son temps. C'est plausible, et la Bible elle-même montre des Cananéens restés sur place. Mais l'accepter, c'est cesser de lire Josué comme un compte rendu exact. L'argument ne nie ni la présence ancienne d'Israël en Canaan, ni la valeur religieuse du livre.",
+  "attaque": "Josué ne dit pas que 31 villes ont été conquises : il dresse une liste de 31 rois vaincus. (type : fait, force : moyenne)",
+  "defense": "Pris comme compte rendu exact d'une conquête rapide, le livre de Josué se heurte aux fouilles. À Jéricho, la grande destruction est datée de la fin du XVIIe ou du XVIe siècle av. J.-C., et à Aï on n'a trouvé aucune ville habitée à l'époque supposée. Les deux premières victoires racontées en détail ne correspondent donc pas au terrain.",
+  "limite": "La phrase « une seule ville sur 31 » est fragile : Josué 12 compte des rois vaincus, et Haçor porte une destruction qui peut être rapprochée du récit. Mieux vaut s'appuyer sur Jéricho et Aï.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Josué 12 énumère des rois, dont ceux de Jérusalem et de Gézer.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Josué 12 énumère trente et un rois battus par Josué et Israël, dont ceux de Jérusalem (v. 10) et de Gézer (v. 12).",
+    "url": "https://bible-api.com/joshua+12:9-24"
+   },
+   {
+    "fait": "Le livre dit que Jérusalem n'a pas été prise à ses habitants.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Josué 15, 63 dit que les fils de Juda ne purent pas chasser les Jébusites, habitants de Jérusalem, et que ceux-ci y vivent avec les fils de Juda « jusqu'à ce jour ». Il ne dit pas en toutes lettres que la ville n'a pas été prise.",
+    "url": "https://bible-api.com/joshua+15:63"
+   },
+   {
+    "fait": "Le livre dit que les Cananéens sont restés à Gézer.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Josué 16, 10 dit que les Cananéens de Gézer ne furent pas chassés ; ils restèrent en Éphraïm « jusqu'à ce jour » et furent soumis au travail forcé.",
+    "url": "https://bible-api.com/joshua+16:10"
+   },
+   {
+    "fait": "Le carbone 14 place la destruction finale de Jéricho à la fin du XVIIe ou au XVIe siècle av. J.-C.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Un étalonnage que les auteurs disent préliminaire place la destruction finale de la Jéricho du Bronze moyen à la fin du XVIIe ou au XVIe siècle av. J.-C. Ils ajoutent qu'on ne peut être plus affirmatif avant d'avoir vérifié l'exactitude des courbes d'étalonnage.",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0033822200030666"
+   },
+   {
+    "fait": "Les fouilles d'Aï n'ont montré aucune occupation à l'époque supposée de l'installation des Israélites.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Zevit écrit que les fouilles n'ont livré aucune trace d'occupation humaine à Aï pendant la période où les Israélites se seraient installés en Canaan.",
+    "url": "https://cojs.org/the-problem-of-ai/"
+   }
+  ],
+  "sources": [
+   "S-3103",
+   "S-3104",
+   "S-3105",
+   "S-3106",
+   "S-3107"
+  ]
+ },
+ {
+  "id": "O-095",
+  "resume": "L'attaque sépare « réfuté » et « pas scientifique », et écarte le procès de Dover comme preuve. La défense garde deux points : l'impossibilité affirmée par Behe n'est pas montrée, et il manque une prédiction positive.",
+  "reponse": "L'argument mélange deux questions. Montrer qu'une pièce a pu servir à autre chose répond au raisonnement de Behe : c'est dire qu'il est faux ou insuffisant. Cela ne montre pas qu'il n'est pas scientifique, car une hypothèse que l'on peut réfuter est justement ouverte à l'examen. Le juge de Dover a tranché une affaire d'enseignement public ; il précise que ces arguments « peuvent être vrais » et ne prend pas position là-dessus. Son avis n'est donc pas une preuve scientifique. Il reste le meilleur motif : l'absence d'un programme de recherche avec ses propres prédictions. C'est lui, et non le procès, qui porte la conclusion.",
+  "replique": "On peut laisser de côté le tribunal et la définition de la science : l'argument tient sans eux. La complexité irréductible affirme une impossibilité. Pour écarter une impossibilité, il suffit de montrer une voie ouverte : une pièce peut avoir eu un autre rôle avant d'être réutilisée, comme des os de mâchoire devenus des os de l'oreille moyenne. Retracer l'histoire exacte de chaque système est un autre travail, que la biologie doit mener au cas par cas. Behe a lui-même reconnu un défaut dans sa définition : retirer une pièce d'un système achevé ne dit pas comment il s'est construit. Enfin, une difficulté de l'évolution ne serait pas un résultat du dessein : il faudrait une prédiction positive. Rien de cela ne touche l'existence de Dieu.",
+  "attaque": "L'argument mélange deux reproches : une thèse réfutée par des faits et une thèse qui ne serait pas scientifique. (type : logique, force : moyenne)",
+  "defense": "Le dessein intelligent se présente comme une théorie scientifique rivale de l'évolution. Mais son argument central, la complexité irréductible, ne montre pas qu'un système n'a pas pu se former par étapes, car une pièce peut changer de rôle. Et il ne propose pas de théorie testable sur ce que le concepteur aurait fait, quand et comment. Il échoue donc comme science.",
+  "limite": "Le jugement de 2005 ne vaut pas preuve scientifique, et l'on ne peut pas exclure qu'une version testable soit proposée un jour. L'argument ne vise ni Dieu, ni l'idée philosophique d'un monde voulu.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le juge ne se prononce pas sur la vérité et retient aussi que les critiques de l'évolution ont été réfutées.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Le juge ne prend pas position sur la vérité des arguments du dessein intelligent, juge que ce n'est pas de la science, et retient parmi trois raisons que ses attaques contre l'évolution ont été réfutées par la communauté scientifique.",
+    "url": "https://ncse.ngo/files/pub/legal/kitzmiller/highlights/2005-12-20_Kitzmiller_decision.pdf"
+   },
+   {
+    "fait": "Behe a reconnu un défaut dans sa conception de la complexité irréductible.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon la décision, Behe a reconnu dans « Reply to My Critics » un défaut de sa conception : sa définition porte sur le retrait d'une pièce d'un système existant, non sur la tâche réelle de la sélection naturelle. Il espérait le corriger ; la décision note qu'il ne l'a pas fait.",
+    "url": "https://ncse.ngo/files/pub/legal/kitzmiller/highlights/2005-12-20_Kitzmiller_decision.pdf"
+   },
+   {
+    "fait": "La décision cite les os de l'oreille moyenne des mammifères, issus d'os de la mâchoire, comme exemple de réutilisation.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La décision rapporte le témoignage de Kevin Padian, qui donne les os de l'oreille moyenne des mammifères, issus d'os de la mâchoire, comme exemple d'exaptation.",
+    "url": "https://ncse.ngo/files/pub/legal/kitzmiller/highlights/2005-12-20_Kitzmiller_decision.pdf"
+   }
+  ],
+  "sources": [
+   "S-252"
+  ]
+ },
+ {
+  "id": "O-106",
+  "resume": "Aucune erreur trouvée contre un déluge mondial récent. L'attaque retire l'exemple de l'Everest. La défense garde les sols, les traces et les anneaux des arbres.",
+  "reponse": "Le point le plus fragile est l'Everest. Calculer l'eau nécessaire pour le couvrir suppose des montagnes aussi hautes à l'époque du récit, ce que les défenseurs d'un déluge mondial contestent. De même, l'arche n'aurait pas dû contenir toutes les espèces actuelles si l'on compte des groupes plus larges. Ces deux exemples ne tranchent donc pas seuls. Mais l'argument n'en a pas besoin : des sols, des nids et des traces formés à l'air libre, à de nombreux niveaux, ne vont pas avec une Terre entièrement noyée au même moment. Contre la lecture littérale, il résiste ; contre une inondation régionale ou un récit symbolique, il ne dit rien.",
+  "replique": "Un miracle peut expliquer d'où vient l'eau. Il n'explique pas pourquoi la Terre ne porte pas la marque de son passage. Les arbres ont continué à former des anneaux que l'on peut raccorder les uns aux autres, et des animaux ont creusé et marché sur des sols secs dans des couches que l'on attribue au déluge. Il faudrait donc un second miracle, qui efface les traces du premier et en fabrique d'autres : plus aucune observation ne pourrait alors compter. Des géologues qui croient au déluge ont eux-mêmes montré, couche après couche, que telle ou telle roche n'a pas pu se déposer sous une Terre entièrement noyée. Une inondation régionale ou un récit symbolique restent possibles, mais ce sont d'autres lectures.",
+  "attaque": "Pas d'erreur trouvée contre un déluge mondial récent. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Un déluge couvrant toutes les montagnes il y a environ 4 300 ans aurait laissé une coupure partout. Or les anneaux des arbres se suivent sans interruption bien au-delà de cette date, et de nombreuses couches de roche gardent des sols, des nids et des traces formés à l'air libre. Le déluge mondial récent, lu à la lettre, est donc exclu par les données.",
+  "limite": "Un miracle qui effacerait ses propres traces ne peut pas être réfuté, seulement jugé sans appui. L'argument ne touche ni une crue régionale, ni une lecture symbolique.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Des géologues partisans du déluge ont donné des raisons solides d'exclure que certaines couches se soient déposées quand toute la planète était sous l'eau.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon Senter, plusieurs géologues partisans du déluge ont donné des raisons géologiquement solides d'exclure que certaines couches se soient déposées pendant l'année du déluge, ou du moins quand toute la planète était sous l'eau. Il ajoute que, mises ensemble, leurs études excluent toute la colonne géologique.",
+    "url": "https://ncse.ngo/files/pub/RNCSE/31/3-All.pdf"
+   },
+   {
+    "fait": "La courbe de datation fondée sur les anneaux d'arbres remonte à environ 13 900 ans.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Fondée sur les anneaux d'arbres, la courbe IntCal20 est un enregistrement entièrement atmosphérique jusqu'à environ 13 900 ans avant 1950 ; au-delà, elle s'appuie sur d'autres archives, jusqu'à 55 000 ans.",
+    "url": "https://doi.org/10.1017/RDC.2020.41"
+   }
+  ],
+  "sources": [
+   "S-266",
+   "S-052"
+  ]
+ },
+ {
+  "id": "O-122",
+  "resume": "L'attaque replace l'épisode après la règle sur la faute commise par mépris de Dieu. La défense répond que cela explique la gravité, pas la mise à mort.",
+  "reponse": "« Dieu fait lapider un homme qui ramasse du bois » décrit l'acte, mais pas la faute telle que le texte la présente. Juste avant, Nombres 15 distingue les erreurs involontaires et la faute commise « la main levée », c'est-à-dire par mépris de Dieu. Le récit suit aussitôt et peut en être l'exemple. Dans cette alliance, violer le sabbat est une révolte publique contre l'autorité qui fonde le peuple. L'argument devrait donc s'en prendre à cette peine pour révolte religieuse, au lieu de laisser croire à une affaire de bois. Cette précision explique la gravité donnée à l'acte. Elle ne montre pas que la mort était une peine juste : la difficulté morale demeure.",
+  "replique": "Admettons que le geste ait été une révolte contre l'alliance. Il reste une faute religieuse, sans victime, et la réponse est la mort, donnée par tout le peuple. La gravité d'un symbole n'explique pas à elle seule pourquoi l'exclusion n'aurait pas suffi. L'idée d'une éducation par étapes éclaire les lois où Dieu limite une violence déjà présente. Ici, selon le récit, on ne savait pas quoi faire de l'homme, et c'est la parole de Dieu qui introduit la mise à mort. Les garanties de la tradition juive, comme l'extrême rareté des exécutions, sont admirables ; elles montrent surtout que des croyants ont eux-mêmes ressenti le besoin d'écarter cette peine. Pour lever la difficulté, il faut dire que Dieu n'a pas réellement donné cet ordre.",
+  "attaque": "Pas d'erreur décisive, mais l'argument omet le contexte immédiat, qui parle de révolte volontaire contre Dieu. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Dans Nombres 15, Dieu lui-même ordonne de tuer un homme qui a ramassé du bois le jour du sabbat. Le texte ne décrit pas une coutume qu'il tolère, mais un ordre qu'il donne. La peine paraît sans proportion avec l'acte, qui ne blesse personne. Si l'on tient cet ordre pour réel, il est difficile de l'attribuer à un Dieu parfaitement juste et bon.",
+  "limite": "L'argument suppose que l'ordre a réellement été donné. Il ne touche pas ceux qui y voient une loi humaine attribuée à Dieu, et il repose sur un jugement moral de proportion que tous n'accordent pas.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le récit suit une loi sur la faute commise par défi.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Le récit (Nombres 15, 32-36) suit immédiatement la loi sur la faute commise « à main levée » (v. 30-31). Le texte ne dit pas expressément que l'homme a agi ainsi.",
+    "url": "https://bible-api.com/numbers+15:30-36"
+   },
+   {
+    "fait": "Le récit dit qu'on ne savait pas quoi faire de l'homme, puis que l'Éternel ordonna de le lapider.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le récit dit que l'homme fut mis en prison, car ce qu'on devait lui faire n'avait pas été déclaré, puis que l'Éternel ordonna sa mort par lapidation.",
+    "url": "https://www.biblegateway.com/passage/?search=Nombres+15%3A32-36&version=LSG"
+   }
+  ],
+  "sources": [
+   "S-3108",
+   "S-3109"
+  ]
+ },
+ {
+  "id": "O-088",
+  "resume": "L'attaque montre que le titre dépasse la preuve : une voie chimique plausible n'est pas une voie établie. La défense l'accorde et garde ceci : personne n'a montré qu'une intervention était nécessaire.",
+  "reponse": "Le titre conclut trop vite. Former des molécules utiles n'est pas former un être vivant, et une vie apparue tôt ne dit pas comment elle est apparue. Les faits cités rendent une voie chimique plausible ; ils n'établissent pas que la chimie a suffi. La synthèse de 2020 utilisée par l'argument dit elle-même que la liste des accords entre spécialistes s'arrête vite. Dire « rien n'indique une intervention » n'est pas prouver « il n'y en a pas eu ». L'argument garde une version juste et plus modeste : notre ignorance actuelle ne prouve pas qu'il fallait un acte divin. Son titre devrait donc devenir : « On n'a pas montré qu'une intervention était nécessaire ».",
+  "replique": "Il faut distinguer deux phrases. « La chimie a suffi » n'est pas démontré, et le titre va trop loin s'il l'affirme. « Une intervention était nécessaire » ne l'est pas davantage, et c'est elle que vise l'argument. Pour l'établir, il faudrait montrer qu'aucune voie naturelle n'est possible, et pas seulement que nous ne la connaissons pas encore. Quant à l'organisation du vivant, elle rappelle nos machines, mais toutes les intelligences que nous connaissons sont elles-mêmes vivantes : l'analogie ne dit pas comment la première vie est née. La piste chimique a au moins un avantage : elle propose des étapes que l'on peut essayer et voir échouer. Un Dieu qui agirait par les lois de la nature n'est pas concerné.",
+  "attaque": "Le titre affirme que la vie est née sans intervention, alors que l'argument montre seulement qu'aucune intervention n'est établie. (type : logique, force : forte)",
+  "defense": "Rien de ce que l'on sait n'oblige à faire intervenir Dieu pour expliquer l'apparition de la vie. Des recherches décrivent un processus chimique par étapes, dont certaines peuvent être testées. L'absence d'explication complète est une question ouverte, non la preuve d'une intervention. L'affirmation « il a fallu un miracle » n'est donc pas établie.",
+  "limite": "Le titre actuel ne peut pas être sauvé tel quel : les spécialistes eux-mêmes disent que leurs points d'accord sont peu nombreux. La version qui tient est « rien n'établit qu'une intervention ait été nécessaire ».",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Les spécialistes n'ont qu'une courte liste de points d'accord sur l'origine de la vie.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Après avoir cité quelques points d'accord (ancienneté de la vie, processus long, départ abiotique simple), les auteurs écrivent que la liste ne va guère plus loin.",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7151616/fullTextXML"
+   },
+   {
+    "fait": "Les mêmes auteurs constatent que la liste des points d'accord ne va guère plus loin.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Les auteurs constatent que la liste des points d'accord sur l'origine de la vie ne va guère plus loin que les quelques points qu'ils citent.",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7151616/fullTextXML"
+   }
+  ],
+  "sources": [
+   "S-247"
+  ]
+ },
+ {
+  "id": "O-137",
+  "resume": "L'attaque corrige le titre : Marc et Luc rapportent aussi les ténèbres. La défense garde les morts revenus, que seul Matthieu raconte.",
+  "reponse": "Le titre est faux pour les ténèbres : Marc et Luc les racontent aussi, avec les mêmes heures. Ce ne sont pas des témoins indépendants assurés, car les trois Évangiles sont liés, mais on ne peut pas écrire que « personne d'autre » n'en parle. Seuls les morts revenus sont propres à Matthieu. Il faut donc séparer les deux prodiges. De plus, exclure une éclipse n'exclut pas un ciel obscurci d'une autre façon, ni un miracle, que le croyant affirme justement. Il reste un vrai point fort : des morts vus par beaucoup de gens à Jérusalem, sans aucun autre écho, même chez les premiers auteurs chrétiens, sont très mal attestés.",
+  "replique": "Pour les ténèbres, le titre va trop loin, c'est vrai. L'argument tient surtout aux morts revenus. Un silence ne prouve rien en général. Il compte quand un auteur connaissait sans doute le fait, avait de fortes raisons de le dire et ne le dit pas. C'est le cas ici : Marc, Luc et Jean racontent la mort de Jésus et veulent convaincre que Dieu ressuscite les morts ; Paul défend longuement la résurrection. Des morts vus par beaucoup de gens en ville auraient été leur meilleur exemple. Thallus ne comble pas ce vide : son livre est perdu, nous n'avons qu'une allusion d'un auteur chrétien postérieur, et elle porte sur les ténèbres, non sur les morts. Lire la scène comme une image de la fin des temps est défendable, mais c'est renoncer au sens littéral. Cela ne règle pas la question de la résurrection de Jésus, qui s'appuie sur d'autres textes.",
+  "attaque": "Le titre dit que personne d'autre ne signale ces prodiges, mais Marc et Luc rapportent aussi les ténèbres. (type : fait, force : forte)",
+  "defense": "Matthieu raconte que des morts sont sortis de leurs tombeaux et sont apparus à beaucoup de gens dans Jérusalem. Un fait aussi public aurait dû frapper au moins les autres auteurs chrétiens, qui avaient toutes les raisons d'en parler. Or aucun ne le mentionne. Ce silence rend peu crédible la lecture littérale de ce passage.",
+  "limite": "Le silence rend l'épisode peu crédible, il ne le réfute pas. L'argument est plus faible pour les ténèbres, racontées aussi par Marc et Luc, et pour le séisme. Dire que la résurrection de Jésus serait alors aussi un symbole ne suit pas.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Marc rapporte aussi les ténèbres.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Marc 15, 33 rapporte des ténèbres sur tout le pays, de la sixième à la neuvième heure.",
+    "url": "https://bible-api.com/mark+15:33"
+   },
+   {
+    "fait": "Luc rapporte aussi les ténèbres.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Luc 23, 44-45 rapporte des ténèbres sur tout le pays jusqu'à la neuvième heure et ajoute que le soleil s'obscurcit.",
+    "url": "https://bible-api.com/luke+23:44"
+   },
+   {
+    "fait": "Matthieu dit que ces saints entrèrent dans la ville et apparurent à un grand nombre de personnes.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Matthieu 27, 53 dit que ces saints, sortis des sépulcres après la résurrection de Jésus, entrèrent dans la ville sainte et apparurent à un grand nombre de personnes.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthieu+27%3A51-53&version=LSG"
+   },
+   {
+    "fait": "Un défenseur du sens historique admet que la majorité des spécialistes du Nouveau Testament ne tient probablement pas ce texte pour historique.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Quarles, qui lit le passage comme un récit historique, écrit que de nombreux spécialistes, probablement la majorité, ne le tiennent pas pour historique mais y voient un symbole poétique ou une image apocalyptique.",
+    "url": "https://etsjets.org/wp-content/uploads/2016/06/files_JETS-PDFs_59_59-2_JETS_59-2_271-286_Quarles.pdf"
+   }
+  ],
+  "sources": [
+   "S-3110",
+   "S-3111",
+   "S-3112",
+   "S-299"
+  ]
+ }
+]

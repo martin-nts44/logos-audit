@@ -1,0 +1,4854 @@
+{
+ "A": [
+  {
+   "id": "M01",
+   "premisses": [
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M02",
+   "premisses": [
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M03",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "V",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "U",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M04",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M05",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "V",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M06",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M07",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M08",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M09",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M10",
+   "premisses": [
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M11",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "U",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M12",
+   "premisses": [
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "V",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "V",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M13",
+   "premisses": [
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M14",
+   "premisses": [
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M15",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M16",
+   "premisses": [
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M17",
+   "premisses": [
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "C",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M18",
+   "premisses": [
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M19",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "V",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M20",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "V",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "V",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M21",
+   "premisses": [
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "V",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "V",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M22",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "V",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "V",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M23",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "U",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "C",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M24",
+   "premisses": [
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "C",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M25",
+   "premisses": [
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "U",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "C",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M26",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M27",
+   "premisses": [
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M28",
+   "premisses": [
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "V",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M29",
+   "premisses": [
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M30",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M31",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M32",
+   "premisses": [
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "C",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M33",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "U",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M34",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "U",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M35",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "V",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M36",
+   "premisses": [
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M37",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M38",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M39",
+   "premisses": [
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M40",
+   "premisses": [
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M41",
+   "premisses": [
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M42",
+   "premisses": [
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M43",
+   "premisses": [
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": true
+  },
+  {
+   "id": "M44",
+   "premisses": [
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M45",
+   "premisses": [
+    {
+     "t": "pas_deux",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "V",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "V",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "P",
+       "v": false
+      },
+      {
+       "a": "Q",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "U",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M46",
+   "premisses": [
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "T",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "C",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M47",
+   "premisses": [
+    {
+     "t": "ou",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "lit",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "Q",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "T",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "S",
+       "v": false
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    }
+   ],
+   "valide": false
+  },
+  {
+   "id": "M48",
+   "premisses": [
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "seul",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "R",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "Q",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": false
+      },
+      {
+       "a": "V",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si",
+     "l": [
+      {
+       "a": "R",
+       "v": true
+      },
+      {
+       "a": "P",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "si_ou",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "U",
+       "v": false
+      },
+      {
+       "a": "T",
+       "v": false
+      }
+     ]
+    },
+    {
+     "t": "si_et",
+     "l": [
+      {
+       "a": "Q",
+       "v": true
+      },
+      {
+       "a": "S",
+       "v": true
+      },
+      {
+       "a": "C",
+       "v": true
+      }
+     ]
+    }
+   ],
+   "valide": false
+  }
+ ],
+ "B": [
+  {
+   "id": "W01",
+   "modele": "Dans un sondage sérieux, 70 % des spécialistes de la question pensent {que E}. Donc {E}."
+  },
+  {
+   "id": "W02",
+   "modele": "La plupart des habitants de ce pays pensent {que E}. Donc {E}."
+  },
+  {
+   "id": "W03",
+   "modele": "Personne n’a jamais réussi à prouver {que N}. Donc {E}."
+  },
+  {
+   "id": "W04",
+   "modele": "Ceux qui pensent {que N} le pensent surtout parce que cette idée les rassure. Donc {E}."
+  },
+  {
+   "id": "W05",
+   "modele": "Un chercheur qui a pensé pendant trente ans {que N} a changé d’avis après avoir étudié le dossier. Donc {E}."
+  },
+  {
+   "id": "W06",
+   "modele": "Le plus grand physicien de son siècle était convaincu {que E}. Donc {E}."
+  },
+  {
+   "id": "W07",
+   "modele": "Ceux qui pensent {que N} avaient annoncé cinq résultats précis à partir de cette idée. Les cinq se sont révélés faux. Donc {E}."
+  },
+  {
+   "id": "W08",
+   "modele": "En partant de l’idée {que E}, on avait annoncé trois observations avant de les faire. Les trois ont été faites. Donc {E}."
+  },
+  {
+   "id": "W09",
+   "modele": "L’idée {que E} explique les mêmes faits que l’idée contraire, avec moins de suppositions. Donc probablement, {E}."
+  },
+  {
+   "id": "W10",
+   "modele": "Parmi toutes les explications connues d’un fait bien établi, la meilleure suppose {que E}. Donc probablement, {E}."
+  },
+  {
+   "id": "W11",
+   "modele": "Plusieurs défenseurs connus de l’idée {que N} se sont montrés malhonnêtes. Donc {E}."
+  },
+  {
+   "id": "W12",
+   "modele": "Les gens qui pensent {que E} vivent plus longtemps et se disent plus heureux. Donc {E}."
+  },
+  {
+   "id": "W13",
+   "modele": "L’idée {que N} a servi à justifier des violences. Donc {E}."
+  },
+  {
+   "id": "W14",
+   "modele": "Depuis très longtemps, des peuples différents pensent {que E}. Donc {E}."
+  },
+  {
+   "id": "W15",
+   "modele": "La part des gens qui pensent {que E} augmente chaque année. Donc {E}."
+  },
+  {
+   "id": "W16",
+   "modele": "Quand on y réfléchit calmement, il paraît évident {que E}. Donc {E}."
+  },
+  {
+   "id": "W17",
+   "modele": "Une personne sérieuse et en bonne santé raconte un moment où il lui est apparu avec certitude {que E}. Donc {E}."
+  },
+  {
+   "id": "W18",
+   "modele": "Des milliers de personnes, sans se connaître, disent être arrivées par elles-mêmes à la certitude {que E}. Donc probablement, {E}."
+  },
+  {
+   "id": "W19",
+   "modele": "La science n’explique pas encore un certain fait. Ce fait serait surprenant s’il était vrai {que N}. Donc {E}."
+  },
+  {
+   "id": "W20",
+   "modele": "Un fait bien établi est dix fois plus probable s’il est vrai {que E} que s’il est vrai {que N}. Donc probablement, {E}."
+  },
+  {
+   "id": "W21",
+   "modele": "Un fait bien établi est un peu plus probable s’il est vrai {que E} que s’il est vrai {que N}. Donc il est certain {que E}."
+  },
+  {
+   "id": "W22",
+   "modele": "Cinq indices indépendants, chacun assez faible, vont tous dans le sens de l’idée {que E}. Donc probablement, {E}."
+  },
+  {
+   "id": "W23",
+   "modele": "L’argument le plus connu en faveur de l’idée {que N} contient une erreur que tout le monde reconnaît. Donc {E}."
+  },
+  {
+   "id": "W24",
+   "modele": "Tous les arguments connus en faveur de l’idée {que N} ont été réfutés. Donc probablement, {E}."
+  },
+  {
+   "id": "W25",
+   "modele": "Un livre affirme {que E}. Ce livre affirme aussi qu’il ne se trompe jamais. Donc {E}."
+  },
+  {
+   "id": "W26",
+   "modele": "Une étude disait avoir montré {que N}. Elle a été retirée pour fraude. Donc {E}."
+  },
+  {
+   "id": "W27",
+   "modele": "Cinq intelligences artificielles, interrogées séparément, répondent {que E}. Donc probablement, {E}."
+  },
+  {
+   "id": "W28",
+   "modele": "Douze personnes tirées au sort ont entendu les deux camps pendant une semaine. Toutes ont conclu {que E}. Donc probablement, {E}."
+  },
+  {
+   "id": "W29",
+   "modele": "S’il était vrai {que N}, beaucoup de gens perdraient une raison de vivre. Donc {E}."
+  },
+  {
+   "id": "W30",
+   "modele": "Sur une question très semblable, tranchée depuis, c’est le camp de ceux qui pensent aujourd’hui {que E} qui avait raison. Donc probablement, {E}."
+  },
+  {
+   "id": "W31",
+   "modele": "Les personnes qui ont le plus étudié la question pensent {que E} plus souvent que celles qui l’ont peu étudiée. Donc probablement, {E}."
+  },
+  {
+   "id": "W32",
+   "modele": "S’il était vrai {que N}, on aurait dû trouver une trace précise. On l’a cherchée longtemps et bien, sans la trouver. Donc probablement, {E}."
+  }
+ ]
+}

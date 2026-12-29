@@ -1,5 +1,11 @@
 # Contribuer
 
+<p align="center">
+<img src="assets/oeuvres/allegorie.jpg" width="49%" alt="Une femme peint, le bras levé, le pinceau à la main">
+<img src="assets/oeuvres/ecrivain.jpg" width="49%" alt="À l'ombre d'une toile, deux femmes parlent à un homme assis qui écrit">
+<br><sub><b>Écrire.</b> À gauche, Artemisia Gentileschi se peint au travail (1638-1639). À droite, l'écrivain public écrit pour les autres (Osman Hamdi Bey, 1910).</sub>
+</p>
+
 Croyant, athée ou indécis : toutes les contributions passent par la même grille. On discute des arguments, jamais des personnes ni de leur foi.
 
 ## Sans coder

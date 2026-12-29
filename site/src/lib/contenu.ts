@@ -3,7 +3,7 @@
  * Rien ici ne vient des visiteurs, et aucun texte n'est écrit à la main.
  */
 import { chercher, indexer, normaliser, ressemblances, type Document } from './recherche.ts';
-import type { Affirmation, Argument, Changement, Debat, Filtres, Passage, Source, Statistiques, Texte, Video } from './types.ts';
+import type { Affirmation, Argument, Changement, Debat, Filtres, Miroir, Passage, Source, Statistiques, Texte, Video } from './types.ts';
 
 export type * from './types.ts';
 
@@ -64,6 +64,7 @@ export const sources = (): Map<string, Source> => lesSources;
 export const statistiques = (): Statistiques => lire<Statistiques>('statistiques');
 export const changements = (): Changement[] => lire<Changement[]>('changements');
 /** Résultats de l'examen de mémoire, ou null tant qu'il n'a pas eu lieu. */
+export const miroir = (): Miroir | null => lire<Miroir | null>('miroir');
 export const progresMemoire = (): object | null => lire<object | null>('progres');
 /** Date de l'import et empreinte du contenu (change dès qu'un argument change). */
 export const versionContenu = () => ({ importe: meta.importe, empreinte: meta.empreinte, commit: meta.commit });

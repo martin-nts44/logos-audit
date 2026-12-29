@@ -1,0 +1,94 @@
+{
+ "K801": {
+  "id": "P-041",
+  "temoin": true
+ },
+ "K802": {
+  "id": "O-022",
+  "temoin": false
+ },
+ "K803": {
+  "id": "O-081",
+  "temoin": true
+ },
+ "K804": {
+  "id": "P-024",
+  "temoin": true
+ },
+ "K805": {
+  "id": "O-057",
+  "temoin": true
+ },
+ "K806": {
+  "id": "O-106",
+  "temoin": false
+ },
+ "K807": {
+  "id": "O-168",
+  "temoin": true
+ },
+ "K808": {
+  "id": "O-100",
+  "temoin": true
+ },
+ "K809": {
+  "id": "O-086",
+  "temoin": true
+ },
+ "K810": {
+  "id": "O-070",
+  "temoin": true
+ },
+ "K811": {
+  "id": "O-095",
+  "temoin": false
+ },
+ "K812": {
+  "id": "O-131",
+  "temoin": false
+ },
+ "K813": {
+  "id": "O-119",
+  "temoin": false
+ },
+ "K814": {
+  "id": "O-088",
+  "temoin": false
+ },
+ "K815": {
+  "id": "O-122",
+  "temoin": false
+ },
+ "K816": {
+  "id": "O-137",
+  "temoin": false
+ },
+ "K817": {
+  "id": "O-048",
+  "temoin": false
+ },
+ "K818": {
+  "id": "O-103",
+  "temoin": false
+ },
+ "K819": {
+  "id": "P-020",
+  "temoin": true
+ },
+ "K820": {
+  "id": "P-065",
+  "temoin": false
+ },
+ "K821": {
+  "id": "O-017",
+  "temoin": false
+ },
+ "K822": {
+  "id": "O-130",
+  "temoin": true
+ },
+ "K823": {
+  "id": "O-013",
+  "temoin": false
+ }
+}

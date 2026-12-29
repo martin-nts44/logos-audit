@@ -855,3 +855,66 @@
     grid-column: 1 / -1;
   }
 }
+
+/* ---------- Peintures en tête de page ---------- */
+
+/* Le texte à gauche, deux peintures à droite. La seconde est plus basse que la première, comme les deux mains de la fresque. */
+.tete-oeuvres {
+  max-width: none;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 36rem);
+  gap: var(--e6) var(--e8);
+  align-items: center;
+}
+
+.page-tete.tete-oeuvres > * + * {
+  margin-block-start: 0;
+}
+
+.tete-oeuvres > .tete-texte > * + * {
+  margin-block-start: var(--e4);
+}
+
+.diptyque {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.875rem;
+  align-items: start;
+}
+
+.diptyque figure:nth-child(2) {
+  margin-block-start: var(--e7);
+}
+
+.diptyque img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  background: var(--fond-creux);
+}
+
+.diptyque figcaption {
+  margin-block-start: var(--e2);
+  font-family: var(--sans);
+  font-size: var(--t-petit);
+  font-weight: 450;
+  line-height: 1.35;
+  color: var(--encre-douce);
+}
+
+.diptyque cite {
+  display: block;
+  font-weight: 600;
+  color: var(--encre);
+}
+
+@media (max-width: 60rem) {
+  .tete-oeuvres {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .diptyque figure:nth-child(2) {
+    margin-block-start: var(--e5);
+  }
+}
