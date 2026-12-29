@@ -3,7 +3,7 @@ titre: "Jésus, Nouveau Testament, miracles, Église"
 domaine: "epistemologie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-29"
 tags: [recherche, dieu, dossier, contre]
@@ -59,7 +59,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-127 Jésus serait une copie d’Horus, de Mithra ou d’Osiris
 
-**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, autre Claude : réfuté)
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
 
 - **Vise :** Originalité et historicité du récit de Jésus
 - **L'objection** (Film Zeitgeist (2007), Dorothy Murdock dite Acharya S ; forme plus ancienne chez des comparatistes du XIXe siècle) : Des dieux plus anciens auraient eu la même biographie : né d’une vierge un 25 décembre, entouré de douze disciples, crucifié, ressuscité le troisième jour. Jésus ne serait que la version juive de ce mythe. Au IIe siècle, le chrétien Justin disait lui-même aux païens que ses affirmations ne différaient pas de ce qu’ils croyaient sur les fils de Jupiter.
@@ -67,7 +67,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Des parallèles généraux restent réels : fils de dieu, héros élevés au ciel, repas sacrés. Des croyants ont pu raconter Jésus avec les mots de leur époque. Mais une influence sur la manière de raconter n’est pas une copie. Justin lui-même écrit qu’aucun de ces fils de Jupiter n’a été crucifié.
 - **Ce qui changerait le verdict :** Un texte ou une image d’avant le Ier siècle montrant l’un de ces dieux né d’une vierge, crucifié, puis ressuscité.
 - **Motif du juge 1 :** Les ressemblances précises (vierge, 25 décembre, douze disciples, croix, troisième jour) ne se trouvent pas dans les sources anciennes sur Horus, Mithra ou Osiris. Des parallèles généraux existent, mais ils ne font pas une copie.
-- **Motif du juge 2 :** Les ressemblances précises (vierge, douze disciples, croix, troisième jour) ne se trouvent pas dans les textes anciens sur Horus, Mithra ou Osiris. Des thèmes généraux communs existent, mais cela n'en fait pas une copie.
+- **Motif du juge 2 :** La naissance de Mithra hors d’un rocher et la conception d’Horus décrite par Plutarque contredisent la biographie commune invoquée. Les analogies générales de Justin ne rétablissent pas ces emprunts précis.
+- **Ancien avis d'un second Claude, remplacé par Codex :** réfuté. Les ressemblances précises (vierge, douze disciples, croix, troisième jour) ne se trouvent pas dans les textes anciens sur Horus, Mithra ou Osiris. Des thèmes généraux communs existent, mais cela n'en fait pas une copie.
 - **Textes traduits depuis un témoin ancien :** L-063 (Yasht 19, 89-90 (le sauveur à venir et les morts qui se relèvent)) ; L-058 (Bhagavad-Gita 4, 7-8). Voir [[Traductions_Passages]]
 - **Sources :** S-290, S-291, S-292
 
@@ -88,7 +89,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-129 Le passage de Josèphe sur Jésus serait un faux
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Usage de Josèphe comme preuve historique indépendante de Jésus et de sa résurrection
 - **L'objection** (Critiques depuis le XVIIe siècle ; Ken Olson pour un faux complet, Daniel Schwartz pour une rédaction chrétienne (aujourd’hui)) : Un paragraphe des Antiquités juives (livre 18), appelé Testimonium Flavianum, dit que Jésus « était le Christ » et qu’il est apparu vivant le troisième jour. Un Juif resté juif n’a pas pu écrire cela. Au IIIe siècle, Origène, qui lit Josèphe, affirme que celui-ci ne croyait pas que Jésus était le Christ. Le passage aurait donc été fabriqué par un chrétien, et la meilleure preuve extérieure disparaît.
@@ -96,7 +97,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Les tests de style sur quatre-vingt-dix mots ne tranchent pas. Un calcul récent penche même vers Eusèbe, l’évêque chez qui le passage apparaît en premier, mais son résultat change selon les traits choisis. On ne peut donc pas bâtir une preuve de la résurrection sur ce paragraphe. Même authentique, il rapporterait seulement, vers l’an 93, ce que disaient les chrétiens.
 - **Ce qui changerait le verdict :** Un manuscrit ou une citation du passage antérieurs à Eusèbe, ou un test de style au taux d’erreur connu sur des textes aussi courts.
 - **Motif du juge 1 :** Le faux complet n'est pas démontré : la notice retouchée est l'avis le plus courant, et la mention du livre 20 suffit comme indice de l'existence de Jésus. L'argument reste bon contre l'usage de ce texte comme preuve de la résurrection.
-- **Motif du juge 2 :** Conclure que tout le paragraphe est un faux dépasse les indices : la thèse la plus courante est un texte authentique retouché, et le livre 20 mentionne encore Jésus. Il reste vrai que ce passage ne peut pas servir de preuve indépendante de la résurrection.
+- **Motif du juge 2 :** Le témoignage d’Origène rend suspecte la profession de foi attribuée à Josèphe, sans exclure une notice retouchée. La mention de Jacques garde un intérêt pour l’existence de Jésus, alors que le récit de l’apparition reste sans garantie indépendante.
+- **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Conclure que tout le paragraphe est un faux dépasse les indices : la thèse la plus courante est un texte authentique retouché, et le livre 20 mentionne encore Jésus. Il reste vrai que ce passage ne peut pas servir de preuve indépendante de la résurrection.
 - **Affirmations remontées à leur origine :** F-03 (Jésus a existé et a été crucifié sous Ponce Pilate) ; F-04 (Des disciples ont dit avoir vu Jésus vivant après sa mort). Voir [[Corpus_Affirmations]]
 - **Sources :** S-286, S-040, S-041, S-046, S-114, S-115, S-116
 
@@ -147,7 +149,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-133 Judas meurt de deux façons différentes
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Inerrance biblique : l’idée que chaque détail du Nouveau Testament est exact
 - **L'objection** (Exemple classique de la critique biblique depuis les Lumières ; très repris en ligne) : Selon Matthieu 27, Judas rend l’argent et se pend, puis les prêtres achètent un champ, appelé « champ du sang » à cause du prix payé. Selon Actes 1, Judas acquiert lui-même le champ avec cet argent, il tombe, et ses entrailles se répandent, d’où le nom. La mort, l’acheteur et l’origine du nom diffèrent. Matthieu attribue en plus à Jérémie une citation dont les trente pièces et le potier viennent de Zacharie 11.
@@ -155,7 +157,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** L’accord s’obtient en ajoutant une corde rompue ou un corps décomposé, dont aucun texte ne parle. Un lecteur des Actes comprend que Judas a profité de l’argent ; un lecteur de Matthieu comprend qu’il l’a rendu par remords. La contradiction n’est pas démontrée au sens strict, mais la lecture naturelle est celle de deux traditions différentes.
 - **Ce qui changerait le verdict :** Une source du Ier siècle, indépendante des deux récits, sur l’achat du champ ou la mort de Judas.
 - **Motif du juge 1 :** Une contradiction stricte n'est pas prouvée, car on peut accorder les deux récits en ajoutant des détails. Ces ajouts sont forcés, et la réponse oublie la citation attribuée à Jérémie : la lecture naturelle reste celle de deux traditions différentes.
-- **Motif du juge 2 :** Les deux récits peuvent être accordés sans contradiction stricte, donc l'erreur n'est pas démontrée. Mais l'accord demande des détails absents des textes, et la lecture naturelle reste celle de deux traditions différentes, à quoi s'ajoute la citation attribuée à Jérémie.
+- **Motif du juge 2 :** Une chute peut suivre une pendaison, et l’achat peut être attribué à celui dont provenait l’argent. Ces lectures laissent une tension sur le rôle de Judas et sur le nom du champ, sans établir qu’un détail doit être faux.
+- **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Les deux récits peuvent être accordés sans contradiction stricte, donc l'erreur n'est pas démontrée. Mais l'accord demande des détails absents des textes, et la lecture naturelle reste celle de deux traditions différentes, à quoi s'ajoute la citation attribuée à Jérémie.
 - **Textes traduits depuis un témoin ancien :** L-030 (Matthieu 27,5 et Actes 1,18). Voir [[Traductions_Passages]]
 - **Sources :** S-287
 
@@ -215,7 +218,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-138 La fin de Marc et la femme adultère ont été ajoutées
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Authenticité de ces deux passages, et idée d’un texte biblique transmis sans aucun ajout
 - **L'objection** (Consensus large de la critique textuelle ; popularisé par Bart Ehrman (2005)) : Dans deux des plus anciens manuscrits complets, l’Évangile de Marc s’arrête à 16.8 : les femmes fuient le tombeau et ne disent rien. Les douze versets suivants, avec les apparitions, les serpents et l’ascension, sont un ajout. Le récit de la femme adultère (Jean 7.53 à 8.11) manque aussi dans les plus anciens témoins et change de place selon les manuscrits. Des générations de croyants ont donc lu comme Parole de Dieu des pages que les auteurs n’ont pas écrites.
@@ -223,7 +226,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Ces réponses limitent les dégâts sans contester l’objection. Si deux passages de douze versets ont pu s’ajouter et se répandre dans la plupart des copies, des retouches plus anciennes que nos manuscrits restent possibles sans être visibles. Et le plus ancien des Évangiles, dans son texte sûr, ne raconte aucune apparition de Jésus ressuscité.
 - **Ce qui changerait le verdict :** Des manuscrits grecs du IIe ou du IIIe siècle contenant ces passages à leur place actuelle.
 - **Motif du juge 1 :** L'ajout de ces deux passages est admis par presque tous les spécialistes, croyants compris, et la réponse le reconnaît. Cela suffit contre l'idée d'un texte transmis sans aucun ajout, mais pas contre la foi en la résurrection.
-- **Motif du juge 2 :** Les manuscrits montrent clairement que ces deux passages sont des ajouts, et la réponse l'admet. Elle limite seulement les conséquences pour la foi, ce qui n'est pas la cible.
+- **Motif du juge 2 :** L’absence de ces passages dans des témoins anciens et les déplacements du récit de la femme adultère appuient l’hypothèse d’ajouts. Retrouver ailleurs une tradition semblable ne montre pas que Marc ou Jean l’avait incluse dans son texte.
+- **Ancien avis d'un second Claude, remplacé par Codex :** tient. Les manuscrits montrent clairement que ces deux passages sont des ajouts, et la réponse l'admet. Elle limite seulement les conséquences pour la foi, ce qui n'est pas la cible.
 - **Textes traduits depuis un témoin ancien :** L-023 (Marc 16,8) ; L-033 (1 Corinthiens 15,3-8) ; L-035 (1 Jean 5,7-8). Voir [[Traductions_Passages]]
 - **Sources :** S-078, S-085, S-287, S-295
 
@@ -243,7 +247,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-140 Des lettres du Nouveau Testament portent de faux noms
 
-**Verdict :** Juges en désaccord (juge 1, Claude : tient ; juge 2, autre Claude : affaibli)
+**Verdict :** Juges en désaccord (juge 1, Claude : tient ; juge 2, Codex : affaibli)
 
 - **Vise :** Idée que chaque lettre du Nouveau Testament a été écrite par l’auteur qu’elle nomme
 - **L'objection** (Ferdinand Christian Baur (XIXe siècle), Bart Ehrman (Forgery and Counterforgery, 2013)) : Treize lettres portent le nom de Paul, mais beaucoup de spécialistes n’en jugent que sept sûrement de lui. Les lettres à Timothée et à Tite s’écartent des autres par leur langue. La seconde lettre de Pierre était déjà discutée dans l’Antiquité, comme le note Eusèbe. Écrire sous le nom d’un apôtre pour se faire obéir est une tromperie, indigne d’un livre inspiré.
@@ -251,7 +255,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** L’explication par le secrétaire peut tout excuser si elle ne prédit rien de vérifiable. Les anciens prenaient la question au sérieux : 2 Thessaloniciens 2.2 met en garde contre une lettre attribuée à tort à Paul, et Eusèbe rejette les livres qu’il juge fabriqués par des hérétiques sous le nom des apôtres. Pour 2 Pierre, le doute ancien et le doute moderne se rejoignent.
 - **Ce qui changerait le verdict :** Une méthode au taux d’erreur mesuré sur des lettres grecques du Ier siècle, ou une citation très ancienne attribuant ces lettres à un autre.
 - **Motif du juge 1 :** Il suffit d'une seule lettre mal attribuée, et pour 2 Pierre comme pour les Pastorales le doute repose sur bien plus que le style. La réponse montre surtout que ce n'était pas toujours une tromperie, ce qui ne sauve pas l'idée que chaque lettre est de l'auteur nommé.
-- **Motif du juge 2 :** Le style seul ne tranche pas pour les lettres de Paul, et parler de tromperie dans tous les cas est discuté. Mais le dossier contre 2 Pierre reste fort, avec des doutes anciens et modernes, et un seul cas suffirait contre l'idée que chaque lettre est bien de l'auteur nommé.
+- **Motif du juge 2 :** Le doute ancien sur la seconde lettre de Pierre et les écarts de style des lettres pastorales justifient de discuter les attributions. Aucun de ces indices ne suffit ici à établir qu’une lettre précise porte un faux nom.
+- **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Le style seul ne tranche pas pour les lettres de Paul, et parler de tromperie dans tous les cas est discuté. Mais le dossier contre 2 Pierre reste fort, avec des doutes anciens et modernes, et un seul cas suffirait contre l'idée que chaque lettre est bien de l'auteur nommé.
 - **Entendu dans :** [V-25 à 23:41](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=1421s), [V-25 à 30:26](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=1826s)
 - **Sources :** S-301, S-295, S-287, S-047, S-048, S-068, S-069, S-070
 
@@ -286,7 +291,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-143 La divinité de Jésus aurait grandi avec le temps
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Divinité de Jésus au sens de la foi chrétienne classique
 - **L'objection** (Wilhelm Bousset (1913), Bart Ehrman (How Jesus Became God, 2014)) : Dans les trois premiers Évangiles, Jésus ne dit jamais « je suis Dieu ». Romains 1.4 le dit « déclaré Fils de Dieu avec puissance » par sa résurrection, et la formule la plus haute, « la Parole était Dieu », vient de Jean, vers la fin du Ier siècle. Pour Bart Ehrman, un prophète humain a été élevé au rang divin par ses disciples, après des visions. Sa divinité serait une croyance qui a grandi, pas un enseignement de Jésus.
@@ -294,7 +299,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Une croyance précoce reste celle des disciples, pas forcément celle de Jésus. Paula Fredriksen admet ces titres élevés chez Paul, mais rappelle qu’au Ier siècle le divin avait des degrés : être divin n’était pas être le Dieu unique. Elle ajoute que si l’identité de Jésus avec Dieu avait été claire dès l’an 50, on ne comprendrait plus les disputes des trois siècles suivants.
 - **Ce qui changerait le verdict :** Une source des années 30 ou 40 disant comment Jésus parlait de lui-même, ou comment ses premiers disciples le priaient.
 - **Motif du juge 1 :** L'idée d'une divinité ajoutée peu à peu se heurte à Paul, qui parle déjà très tôt d'un Christ existant avant sa naissance. Reste debout le point modeste : une croyance ancienne des disciples n'est pas forcément l'enseignement de Jésus.
-- **Motif du juge 2 :** Une montée lente vers la divinité ne va pas avec les dates : Paul parle déjà d'un Christ préexistant avant les Évangiles. Reste un point sérieux : une croyance précoce des disciples n'est pas forcément l'enseignement de Jésus lui-même.
+- **Motif du juge 2 :** Les lettres de Paul attribuent déjà au Christ un rôle dans la création, ce qui gêne le récit d’une élévation progressive fondé sur la date de Jean. La distance entre ces titres et la foi classique reste à établir, tout comme ce que Jésus enseignait lui-même.
+- **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Une montée lente vers la divinité ne va pas avec les dates : Paul parle déjà d'un Christ préexistant avant les Évangiles. Reste un point sérieux : une croyance précoce des disciples n'est pas forcément l'enseignement de Jésus lui-même.
 - **Entendu dans :** [V-25 à 12:59](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=779s), [V-27 à 39:21](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2361s)
 - **Textes traduits depuis un témoin ancien :** L-026 (Jean 1,1) ; L-027 (Jean 1,18) ; L-028 (Jean 8,58) ; L-031 (Romains 1,3-4) ; L-034 (Philippiens 2,6-7) ; L-081 (1 Hénoch 1,9 et Jude 14-15) ; L-082 (1 Hénoch 46,1-3 (Livre des Paraboles)) ; L-083 (1 Hénoch 48,2-6 (Livre des Paraboles)) ; L-085 (Évangile selon Thomas, parole 77). Voir [[Traductions_Passages]]
 - **Sources :** S-302, S-303, S-304, S-287
@@ -346,7 +352,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-147 D’autres faiseurs de miracles antiques : Apollonios, Vespasien
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Caractère unique des miracles de Jésus et leur valeur de preuve
 - **L'objection** (Hiéroclès (vers 300), David Hume (1748), Bart Ehrman) : Jésus n’est pas un cas unique. Apollonios de Tyane, philosophe du Ier siècle, aurait réveillé une jeune fille morte à Rome. Selon Suétone, l’empereur Vespasien rendit la vue à un aveugle avec sa salive et guérit un boiteux devant une grande foule. Si l’on refuse ces miracles, il faut refuser ceux de Jésus ; si on les accepte, les siens ne prouvent plus qu’il vient de Dieu.
@@ -354,7 +360,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Ces différences comptent, mais ce sont des différences de degré. Suétone écrit environ cinquante ans après la scène, à peu près l’écart entre Jésus et les Évangiles. L’Antiquité recevait donc facilement ce genre de récit. Un miracle raconté, à lui seul, ne suffit pas à désigner le vrai Dieu.
 - **Ce qui changerait le verdict :** Un récit de miracle rival, contemporain des faits et porté par plusieurs sources indépendantes, ou à l’inverse un critère accepté par tous qui ne retienne que ceux de Jésus.
 - **Motif du juge 1 :** Le choix « tout accepter ou tout refuser » est trop simple, car les témoignages n'ont ni la même date ni la même qualité. L'argument garde un point : un récit de miracle ne suffit pas seul, d'autant que Tacite rapporte aussi les guérisons de Vespasien en invoquant des témoins.
-- **Motif du juge 2 :** Le « tout ou rien » ne tient pas, car les dossiers n'ont ni la même date ni le même contexte ; celui de Vespasien est pourtant meilleur que présenté, puisque Tacite en parle aussi. Il reste qu'un récit de miracle, à lui seul, ne suffit pas à désigner le vrai Dieu.
+- **Motif du juge 2 :** Les guérisons attribuées à Vespasien montrent qu’un récit de miracle n’était pas réservé à Jésus. Les réserves de Philostrate sur la mort de la jeune fille illustrent pourtant pourquoi appliquer les mêmes critères à chaque récit peut donner des verdicts différents.
+- **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Le « tout ou rien » ne tient pas, car les dossiers n'ont ni la même date ni le même contexte ; celui de Vespasien est pourtant meilleur que présenté, puisque Tacite en parle aussi. Il reste qu'un récit de miracle, à lui seul, ne suffit pas à désigner le vrai Dieu.
 - **Affirmations remontées à leur origine :** F-02 (Un peuple attendait un sauveur au Ier siècle, selon des auteurs non chrétiens) ; F-10 (Des corps de saints ou de maîtres ne se décomposent pas) ; F-12 (Des statues hindoues ont bu du lait en septembre 1995) ; F-14 (La Lune a été fendue du temps de Mahomet). Voir [[Corpus_Affirmations]]
 - **Sources :** S-291, S-012
 
@@ -388,7 +395,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-150 Punir un innocent à la place des coupables est injuste
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Substitution pénale : l’idée que Dieu punit Jésus à la place des coupables
 - **L'objection** (Fausto Socin (XVIe siècle), Adolf von Harnack (1899), théologiennes féministes (depuis 1989)) : Selon une explication très répandue, Dieu a puni Jésus à notre place. Or punir un innocent ne rend pas le coupable moins coupable, et un tribunal qui accepterait cet échange serait injuste. Et si Dieu veut pardonner, il peut le faire sans faire mourir quelqu’un. L’historien Adolf von Harnack reprochait déjà à ce genre de théorie de décrire un puissant irrité qui exige réparation.
@@ -396,7 +403,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Le consentement ne suffit pas : on peut payer l’amende d’un ami, pas purger sa peine de prison pour meurtre. Les autres modèles évitent l’injustice, mais doivent alors expliquer pourquoi une mort violente était nécessaire. Et la version pénale reste, dans beaucoup d’églises, présentée comme le cœur du message.
 - **Ce qui changerait le verdict :** Un principe de justice largement accepté qui permette de transférer une faute grave, ou l’abandon de la version pénale par ceux qui la défendent.
 - **Motif du juge 1 :** L'idée qu'une peine ne se transfère pas est très forte, mais les défenseurs répondent par le consentement et par le fait que le juge prend la peine sur lui. Le désaccord porte sur ce qu'est une peine juste ; les autres modèles, eux, sortent de la cible.
-- **Motif du juge 2 :** L'argument suppose qu'une peine grave ne peut jamais passer à un innocent, même volontaire ; les défenseurs répondent que ce volontaire est le juge lui-même. Les autres modèles de salut ne défendent pas la cible, ils la quittent.
+- **Motif du juge 2 :** Que le juge assume lui-même la peine répond au problème du tiers contraint. Reste le désaccord sur la justice de la peine elle-même, selon qu’elle exige une faute personnelle ou que le juge peut en porter volontairement le coût.
+- **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. L'argument suppose qu'une peine grave ne peut jamais passer à un innocent, même volontaire ; les défenseurs répondent que ce volontaire est le juge lui-même. Les autres modèles de salut ne défendent pas la cible, ils la quittent.
 - **Textes traduits depuis un témoin ancien :** L-015 (Isaïe 53,10-11). Voir [[Traductions_Passages]]
 - **Sources :** S-302, S-387
 

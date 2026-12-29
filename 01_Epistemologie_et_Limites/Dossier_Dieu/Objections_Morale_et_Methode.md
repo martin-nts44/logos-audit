@@ -3,7 +3,7 @@ titre: "Morale, méthode et critique de la religion"
 domaine: "epistemologie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-29"
 tags: [recherche, dieu, dossier, contre]
@@ -31,19 +31,19 @@ tags: [recherche, dieu, dossier, contre]
 | O-164 | Les croyants ne sont pas meilleurs que les autres | Tient |
 | O-165 | Adorer un Dieu, c'est renoncer à juger par soi-même | Affaibli |
 | O-166 | La religion est la cause de la plupart des guerres | Réfuté |
-| O-167 | Croisades, Inquisition, bûchers : on a tué au nom de Dieu | Ouvert |
+| O-167 | Croisades, Inquisition, bûchers : on a tué au nom de Dieu | Tient |
 | O-168 | L'Église contre la science : l'affaire Galilée | Affaibli |
 | O-169 | L'Église enseignait la Terre plate et a tué Hypatie pour sa science | Réfuté |
 | O-170 | Les Églises ont justifié l'esclavage | Tient |
 | O-171 | Les abus sexuels et leur couverture par l'Église | Tient |
 | O-172 | Un Dieu masculin au service des hommes | Juges en désaccord |
 | O-173 | Un Dieu d'amour ne condamnerait pas l'homosexualité | Ouvert |
-| O-174 | « Dieu est mort » | Affaibli |
+| O-174 | « Dieu est mort » | Juges en désaccord |
 | O-175 | Mieux vaut que Dieu n'existe pas | Affaibli |
 
 ## O-151 C'est au croyant de prouver : la théière de Russell
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** La position de départ du débat : l'athée n'aurait rien à prouver, le croyant tout
 - **L'objection** (Bertrand Russell (1952), Antony Flew (« présomption d'athéisme », 1972)) : Celui qui affirme doit prouver, pas celui qui doute. Russell imagine une théière en orbite entre la Terre et Mars, trop petite pour être vue : personne ne peut montrer qu'elle n'existe pas, et personne n'y croit pour autant. Demander aux sceptiques de réfuter Dieu serait la même erreur. Flew en tire une règle : comme un accusé est présumé innocent, on part de l'absence de croyance.
@@ -51,7 +51,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Un athée peut se passer de certitude. S'il montre que Dieu est très peu probable au départ, des indices qui ne tranchent pas laissent l'inexistence bien plus probable. Le philosophe Paul Draper juge cette version nettement plus sérieuse que la théière. Mais elle demande un vrai argument sur la probabilité de départ, pas une simple règle de débat.
 - **Ce qui changerait le verdict :** Une raison acceptable par les deux camps de juger Dieu très improbable avant tout examen des indices. L'objection serait alors solide contre un Dieu tout-puissant et parfaitement bon.
 - **Motif du juge 1 :** La théière répond bien à « prouvez que Dieu n'existe pas », mais elle ne dispense pas de raisons celui qui affirme qu'il n'existe pas. La comparaison suppose aussi que Dieu est aussi peu probable au départ, ce qui demande un argument.
-- **Motif du juge 2 :** La théière montre bien qu'on n'a pas à croire faute de réfutation. Mais celui qui affirme « Dieu n'existe pas » doit aussi donner ses raisons, donc l'athée n'est pas dispensé de tout.
+- **Motif du juge 2 :** Le sceptique peut suspendre son jugement sans avoir à écarter chaque théière imaginable. Dès qu’il soutient que Dieu est improbable, il doit justifier cette estimation, que l’analogie ne fournit pas.
+- **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. La théière montre bien qu'on n'a pas à croire faute de réfutation. Mais celui qui affirme « Dieu n'existe pas » doit aussi donner ses raisons, donc l'athée n'est pas dispensé de tout.
 - **Entendu dans :** [V-02 à 18:40](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=1120s), [V-03 à 4:06](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=246s), [V-04 à 19:27](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1167s), [V-05 à 2:32](https://www.youtube.com/watch?v=tygtsVbfgwM&t=152s), [V-05 à 5:47](https://www.youtube.com/watch?v=tygtsVbfgwM&t=347s), [V-09 à 2:43](https://www.youtube.com/watch?v=TSyYf_Kokos&t=163s), [V-10 à 3:00](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=180s), [V-18 à 1:08:11](https://www.youtube.com/watch?v=eiurNQntyqQ&t=4091s), [V-19 à 1:25](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=85s), [V-24 à 6:21](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=381s), [V-27 à 12:48](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=768s)
 - **Sources :** S-310, S-026
 
@@ -101,7 +102,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-155 Dieu est une hypothèse inutile : le rasoir d'Ockham
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Dieu présenté comme explication du monde
 - **L'objection** (Très courant chez les athées modernes ; déjà formulé comme objection par Thomas d'Aquin (XIIIe siècle)) : Entre deux explications qui marchent aussi bien, on garde celle qui suppose le moins de choses. C'est le « rasoir d'Ockham ». La nature suffit à expliquer ce qu'on observe. Dieu ajoute un être immense et invisible sans rien expliquer de plus : il est de trop.
@@ -109,7 +110,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Il faut bien s'arrêter quelque part, et s'arrêter à l'univers économise un être. Un esprit qui sait tout n'est peut-être simple que dans sa définition. Draper propose une version plus prudente : à indices égaux, l'idée que la matière existait avant tout esprit est bien plus probable que celle d'un Dieu parfait.
 - **Ce qui changerait le verdict :** Une explication complète de l'existence de l'univers sans aucun fait laissé sans raison rendrait l'objection très forte. Un fait que seul un créateur expliquerait la ferait tomber.
 - **Motif du juge 1 :** Le rasoir ne joue que si la nature explique aussi bien, or c'est justement le point disputé pour l'existence du monde et de ses lois. S'arrêter à l'univers ou à Dieu dépend de prémisses que chaque camp refuse à l'autre.
-- **Motif du juge 2 :** Le rasoir est une bonne règle, mais « la nature suffit » est justement ce que le croyant conteste, pour l'existence du monde et de ses lois. Savoir s'il vaut mieux s'arrêter à l'univers ou à Dieu reste disputé.
+- **Motif du juge 2 :** S’arrêter à la nature économise une hypothèse si les lois peuvent rester sans explication. Pour qui demande aussi pourquoi ces lois existent, le choix dépend du pouvoir explicatif qu’il accorde à une cause première.
+- **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. Le rasoir est une bonne règle, mais « la nature suffit » est justement ce que le croyant conteste, pour l'existence du monde et de ses lois. Savoir s'il vaut mieux s'arrêter à l'univers ou à Dieu reste disputé.
 - **Entendu dans :** [V-19 à 8:19](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=499s), [V-27 à 26:36](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1596s)
 - **Sources :** S-313, S-326, S-026, S-025
 
@@ -159,7 +161,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-159 Des gens aussi compétents pensent le contraire
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** La certitude religieuse et, au même titre, la certitude athée
 - **L'objection** (David Christensen et Richard Feldman (années 2000), Philip Kitcher (2014)) : Des personnes aussi intelligentes, honnêtes et informées que moi étudient les mêmes arguments et concluent l'inverse. Rien d'indépendant de ma conclusion ne montre que c'est moi qui raisonne le mieux. Je devrais donc baisser fortement ma confiance, voire suspendre mon jugement sur Dieu.
@@ -167,7 +169,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** « J'ai mieux pesé les raisons » : chaque camp peut le dire, donc cela ne départage personne. Qu'une règle conseille parfois de douter d'elle-même ne la rend pas fausse. Et si l'on prend les philosophes comme pairs, l'équilibre n'est pas parfait : 67 % penchent vers l'athéisme et 19 % vers le théisme dans l'enquête PhilPapers 2020, ce qui compte comme indice sans rien trancher.
 - **Ce qui changerait le verdict :** Une règle admise sur ce qu'il faut faire quand des pairs sont en désaccord, ou un moyen indépendant de savoir quel camp juge le mieux en matière religieuse.
 - **Motif du juge 1 :** La règle « baisse ta confiance devant un désaccord entre pairs » est défendue et refusée par des philosophes sérieux, et l'on discute aussi de qui compte comme pair. L'argument vise d'ailleurs autant l'athée sûr de lui que le croyant.
-- **Motif du juge 2 :** Faut-il baisser sa confiance quand des gens aussi compétents pensent l'inverse ? Les philosophes sont eux-mêmes partagés sur cette règle, et chaque camp a des raisons sérieuses.
+- **Motif du juge 2 :** Faute de critère indépendant pour départager deux pairs, chacun a une raison de se méfier de son propre jugement. L’ampleur de la révision dépend du poids qu’il est légitime d’accorder à sa propre lecture des preuves face à celle de l’autre.
+- **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. Faut-il baisser sa confiance quand des gens aussi compétents pensent l'inverse ? Les philosophes sont eux-mêmes partagés sur cette règle, et chaque camp a des raisons sérieuses.
 - **Entendu dans :** [V-03 à 33:27](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=2007s)
 - **Sources :** S-316, S-023
 
@@ -232,7 +235,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-164 Les croyants ne sont pas meilleurs que les autres
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'idée qu'il faut croire en Dieu pour bien se conduire, pas l'existence de Dieu
 - **L'objection** (Argument courant ; données réunies par John Michael Kelly, Stephanie Kramer et Azim Shariff (2024)) : Dans 34 pays sondés, 45 % des gens (médiane) disent qu'il faut croire en Dieu pour être moral. Les mesures ne suivent pas. Une synthèse de 237 échantillons (811 663 personnes) trouve un lien de 0,06, sur une échelle qui va jusqu'à 1, entre la religion et les bonnes actions réellement observées. Traduit grossièrement : entre une personne plus religieuse et une moins religieuse prises au hasard, la première fait mieux 52 à 53 fois sur 100, selon la méthode de calcul. On peut donc être bon sans croire.
@@ -240,7 +243,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Rien de cela ne sauve l'idée visée : les non-croyants se conduisent à très peu près aussi bien. L'écart entre ce que les plus religieux disent d'eux et ce qu'ils font peut aussi venir d'une image flatteuse de soi, piste que les auteurs retiennent. Si la foi transforme les gens, l'effet moyen est trop petit pour servir de signe de Dieu.
 - **Ce qui changerait le verdict :** Des études solides, fondées sur des actes et non sur des déclarations, montrant un écart net et causé par la foi.
 - **Motif du juge 1 :** Un lien aussi faible montre que des non-croyants se conduisent bien, ce qui suffit contre l'idée que la foi est nécessaire pour être moral. La réponse déplace le sujet sans défendre cette idée.
-- **Motif du juge 2 :** L'idée visée, qu'il faudrait croire en Dieu pour bien se conduire, est contredite par un écart aussi petit entre croyants et non-croyants. La réponse défend la religion sur d'autres points, sans sauver cette idée.
+- **Motif du juge 2 :** Un léger avantage moyen des plus religieux laisse toute sa place à la bonne conduite de personnes sans foi. Les réserves sur les mesures limitent la comparaison des groupes sans rétablir la nécessité de croire pour agir bien.
+- **Ancien avis d'un second Claude, remplacé par Codex :** tient. L'idée visée, qu'il faudrait croire en Dieu pour bien se conduire, est contredite par un écart aussi petit entre croyants et non-croyants. La réponse défend la religion sur d'autres points, sans sauver cette idée.
 - **Entendu dans :** [V-04 à 16:04](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=964s), [V-09 à 47:57](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2877s), [V-09 à 51:43](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3103s), [V-20 à 17:51](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1071s), [V-27 à 4:09](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=249s), [V-27 à 53:30](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=3210s)
 - **Affirmations remontées à leur origine :** F-17 (La religion rend plus généreux, ou plus violent). Voir [[Corpus_Affirmations]]
 - **Sources :** S-321, S-320
@@ -277,7 +281,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-167 Croisades, Inquisition, bûchers : on a tué au nom de Dieu
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
+**Verdict :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
 
 - **Vise :** La prétention des Églises à être guidées par Dieu, pas l'existence de Dieu
 - **L'objection** (Voltaire (XVIIIe siècle) et la critique moderne des Églises) : Pendant des siècles, des chrétiens ont tué et torturé en disant obéir à Dieu, avec l'accord de papes et de théologiens. Ce n'étaient pas des dérapages isolés, mais des institutions avec leurs juges et leurs règles. Une Église guidée par un Dieu d'amour ne devrait pas produire cela.
@@ -285,13 +289,14 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Quelques milliers de gens tués pour leurs idées par une institution qui se dit sainte suffisent à poser le problème. Montrer que d'autres ont fait pire n'excuse rien. Dire « ce n'étaient pas de vrais chrétiens » est trop facile quand les juges suivaient les règles de l'Église de leur temps. Le reproche fait à l'institution reste donc entier.
 - **Ce qui changerait le verdict :** Des archives montrant que ces violences ont été imposées aux Églises contre leur volonté affaibliraient encore l'objection. Une doctrine officielle qui les présenterait toujours comme voulues par Dieu la renforcerait.
 - **Motif du juge 1 :** Les faits sont établis, et ils pèsent lourd contre une Église qui serait un guide moral sûr. Mais beaucoup de croyants pensent que Dieu guide son Église sans empêcher les fautes graves de ses chefs : tout dépend de ce que « guidée par Dieu » veut dire.
-- **Motif du juge 2 :** Les faits sont établis, et comparer avec d'autres crimes ne répond pas au reproche. Mais tout dépend de ce que « guidée par Dieu » promet : beaucoup de croyants y voient une aide sur l'essentiel, pas une garantie contre les fautes graves, ce que le critique juge trop commode.
+- **Motif du juge 2 :** Le reproche porte sur des supplices autorisés et organisés par les autorités qui se disent guidées par un Dieu d’amour. Ni le taux d’exécution ni les crimes d’autres régimes n’expliquent comment cette direction a pu s’accorder avec ces règles.
+- **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. Les faits sont établis, et comparer avec d'autres crimes ne répond pas au reproche. Mais tout dépend de ce que « guidée par Dieu » promet : beaucoup de croyants y voient une aide sur l'essentiel, pas une garantie contre les fautes graves, ce que le critique juge trop commode.
 - **Entendu dans :** [V-09 à 4:24](https://www.youtube.com/watch?v=TSyYf_Kokos&t=264s), [V-09 à 44:12](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2652s), [V-09 à 52:26](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3146s), [V-09 à 1:09:15](https://www.youtube.com/watch?v=TSyYf_Kokos&t=4155s), [V-18 à 31:04](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1864s), [V-19 à 7:18](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=438s)
 - **Sources :** S-334, S-323
 
 ## O-168 L'Église contre la science : l'affaire Galilée
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** L'autorité des Églises sur le savoir et l'accord entre foi et science
 - **L'objection** (J. W. Draper et A. D. White (XIXe siècle) dans sa version populaire ; Gregory Dawes (2016) dans sa version savante) : Galilée disait vrai : la Terre tourne. En 1633, l'Inquisition l'oblige à renier cette idée et l'assigne à résidence jusqu'à sa mort ; le livre de Copernic reste à l'Index, la liste des livres interdits, jusqu'en 1835. Ce serait le cas typique d'une guerre permanente entre la foi et la science, où la foi finit toujours par reculer.
@@ -299,7 +304,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Même devant une preuve incomplète, on n'a pas répondu à Galilée par des arguments, mais par un procès. Le tribunal l'a condamné comme « véhémentement suspect d'hérésie » pour une idée vraie, au nom de la Bible : il s'est donc trompé dans le domaine où il disait avoir autorité. Dawes, qui a réexaminé les documents du procès, soutient qu'il s'agissait bien d'un conflit entre religion et science.
 - **Ce qui changerait le verdict :** Une étude large montrant que les Églises ont freiné la science la plupart du temps renforcerait l'objection. Montrer que la Bible n'a joué aucun rôle dans la condamnation l'affaiblirait.
 - **Motif du juge 1 :** L'erreur et la contrainte exercée sur Galilée sont réelles et touchent l'autorité de l'Église sur la nature. La « guerre permanente » entre foi et science, elle, est rejetée par la plupart des historiens.
-- **Motif du juge 2 :** La « guerre permanente » entre foi et science est rejetée par la plupart des historiens. Mais l'erreur d'un tribunal d'Église, qui a condamné une idée vraie au nom de la Bible, reste un coup réel contre son autorité sur le savoir.
+- **Motif du juge 2 :** La condamnation d’une idée vraie pour hérésie met en cause l’autorité du tribunal, même si Galilée se trompait sur les marées. Ce procès ne permet pas de généraliser ce conflit à toute rencontre entre foi et science.
+- **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. La « guerre permanente » entre foi et science est rejetée par la plupart des historiens. Mais l'erreur d'un tribunal d'Église, qui a condamné une idée vraie au nom de la Bible, reste un coup réel contre son autorité sur le savoir.
 - **Entendu dans :** [V-09 à 6:28](https://www.youtube.com/watch?v=TSyYf_Kokos&t=388s), [V-09 à 6:48](https://www.youtube.com/watch?v=TSyYf_Kokos&t=408s), [V-18 à 43:40](https://www.youtube.com/watch?v=eiurNQntyqQ&t=2620s)
 - **Sources :** S-324
 
@@ -334,7 +340,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-171 Les abus sexuels et leur couverture par l'Église
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'Église catholique en France comme institution moralement fiable dans la protection des mineurs, pas l'existence de Dieu
 - **L'objection** (Associations de victimes ; commission indépendante présidée par Jean-Marc Sauvé (CIASE, 2021)) : L'Église catholique se présente comme un guide moral. Or, en France, de 1950 à 2020, environ 216 000 personnes, adultes aujourd'hui, ont été agressées pendant leur minorité par des prêtres ou des religieux (entre 165 000 et 270 000), et 330 000 en comptant les laïcs liés à l'Église. La commission conclut que l'institution a longtemps voulu d'abord se protéger, avec une indifférence « complète et même cruelle » envers les victimes. Sur ce point, elle n'a pas été digne de la confiance qu'elle réclamait.
@@ -342,7 +348,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Des statisticiens publics ont réexaminé l'enquête : la marge est incertaine, mais l'ordre de grandeur leur paraît acceptable. Hors famille et amis, l'Église est le milieu le plus touché : 1,16 % des adultes ont été agressés enfants par une personne liée à elle, contre 0,34 % à l'école publique. La commission parle d'un phénomène systémique, pas de quelques cas isolés. Rappeler que Dieu n'est pas en cause est juste, mais ne répond pas au reproche.
 - **Ce qui changerait le verdict :** Une nouvelle enquête, mieux échantillonnée, donnant un ordre de grandeur bien plus faible, ou des archives montrant que l'institution signalait et sanctionnait normalement ces actes.
 - **Motif du juge 1 :** L'ampleur et la protection de l'institution sont établies par une enquête que l'Église avait elle-même demandée, et la dispute porte sur la marge du chiffre. Dire que Dieu n'est pas en cause est juste, mais ce n'est pas la cible.
-- **Motif du juge 2 :** Contre la cible précise, la fiabilité de l'institution pour protéger les mineurs, les conclusions de la commission sont solides. La discussion porte sur la marge du chiffre, pas sur le caractère systémique ni sur la couverture des faits.
+- **Motif du juge 2 :** Le constat que l’institution a longtemps fait passer sa protection avant celle des enfants suffit à justifier le reproche. L’incertitude sur le nombre de victimes et les mesures prises ensuite ne changent pas ces choix passés.
+- **Ancien avis d'un second Claude, remplacé par Codex :** tient. Contre la cible précise, la fiabilité de l'institution pour protéger les mineurs, les conclusions de la commission sont solides. La discussion porte sur la marge du chiffre, pas sur le caractère systémique ni sur la couverture des faits.
 - **Sources :** S-327
 
 ## O-172 Un Dieu masculin au service des hommes
@@ -376,7 +383,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-174 « Dieu est mort »
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
+**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** La foi chrétienne comme base commune de la culture et de la morale en Europe
 - **L'objection** (Friedrich Nietzsche, *Le Gai Savoir*, § 125 (1882) et § 343 (1887)) : Nietzsche ne parle pas d'un décès : il dit que la foi au Dieu chrétien n'est plus croyable en Europe. L'événement est immense, car toute une morale reposait dessus. Il serait malhonnête de garder cette morale en faisant comme si le sol tenait encore. Il faut avoir le courage de créer ses propres valeurs.
@@ -384,7 +391,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Nietzsche visait l'Europe, et il y a vu juste en bonne partie : en 2020, les chrétiens étaient passés sous la moitié de la population en France (46 %) et au Royaume-Uni (49 %). Les personnes sans religion augmentent malgré une natalité plus faible, parce que beaucoup quittent la foi de leur enfance. Mais cela mesure ce que les gens croient, pas ce qui est vrai.
 - **Ce qui changerait le verdict :** Un retour durable de la foi en Europe démentirait le diagnostic. Pour devenir un argument contre Dieu, il faudrait montrer que la foi recule parce que ses raisons ont été réfutées.
 - **Motif du juge 1 :** Le recul de la foi comme base commune est réel dans plusieurs pays d'Europe. Mais ce constat ne montre ni que cette foi n'est plus croyable, ni que la morale tombe avec elle, ni qu'il faut créer ses propres valeurs.
-- **Motif du juge 2 :** Le recul de la foi comme base commune est réel dans une partie de l'Europe. Mais « plus croyable » décrit une société et non la vérité, et l'idée que toute la morale tombe avec la foi, ou qu'il faut créer ses valeurs, est contestée par des croyants comme par des athées.
+- **Motif du juge 2 :** Le recul de l’appartenance chrétienne en France et au Royaume-Uni appuie le constat qu’on ne peut plus y présupposer une foi commune. Les chiffres mondiaux toutes religions confondues ne répondent pas à ce diagnostic sur la culture européenne.
+- **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Le recul de la foi comme base commune est réel dans une partie de l'Europe. Mais « plus croyable » décrit une société et non la vérité, et l'idée que toute la morale tombe avec la foi, ou qu'il faut créer ses valeurs, est contestée par des croyants comme par des athées.
 - **Entendu dans :** [V-04 à 1:05:08](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=3908s), [V-06 à 16:29](https://www.youtube.com/watch?v=dykLwHWB7qk&t=989s), [V-09 à 1:02:41](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3761s)
 - **Sources :** S-332, S-320
 

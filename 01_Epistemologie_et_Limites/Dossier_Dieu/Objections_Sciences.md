@@ -3,7 +3,7 @@ titre: "Sciences de la nature"
 domaine: "epistemologie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-29"
 tags: [recherche, dieu, dossier, contre]
@@ -57,7 +57,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-077 Le Dieu bouche-trou recule à chaque découverte
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Dieu invoqué pour expliquer un phénomène naturel que la science n'explique pas encore
 - **L'objection** (Argument courant depuis le XIXe siècle ; aussi défendu par des croyants comme Henry Drummond, 1894) : On a longtemps vu l'action directe de Dieu dans la foudre, les maladies, la marche des planètes ou la forme des espèces. À chaque fois, on a trouvé des causes naturelles, et le mouvement est toujours allé dans le même sens. Il est donc imprudent de dire : « la science n'explique pas ceci, donc c'est Dieu ». L'ignorance d'aujourd'hui n'est pas une preuve.
@@ -65,13 +65,14 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Cette réponse met Dieu à l'abri, elle ne sauve pas la preuve par l'ignorance, que Drummond lui-même abandonne. Quant aux « limites de principe », il faut les démontrer, sinon ce sont des trous comme les autres.
 - **Ce qui changerait le verdict :** Un cas bien documenté où une explication surnaturelle aurait remplacé durablement une explication naturelle, grâce à une prédiction vérifiée.
 - **Motif du juge 1 :** Contre l'usage de Dieu pour combler un trou de la science, l'argument est solide, et des croyants comme Drummond le font eux-mêmes. Il ne dit rien contre un Dieu défendu par d'autres raisons, ce qui n'est pas la cible.
-- **Motif du juge 2 :** La cible est étroite : Dieu utilisé pour combler une ignorance actuelle. Contre cela l'argument est solide, et des croyants comme Drummond le reprennent ; la réponse défend un autre Dieu que celui visé.
+- **Motif du juge 2 :** Même si certains phénomènes devaient rester inexpliqués, cette ignorance ne désignerait aucune cause particulière. La prudence recommandée ne suppose donc pas que la science finira par tout expliquer.
+- **Ancien avis d'un second Claude, remplacé par Codex :** tient. La cible est étroite : Dieu utilisé pour combler une ignorance actuelle. Contre cela l'argument est solide, et des croyants comme Drummond le reprennent ; la réponse défend un autre Dieu que celui visé.
 - **Entendu dans :** [V-08 à 6:20](https://www.youtube.com/watch?v=pbNWOS67Go8&t=380s), [V-09 à 11:35](https://www.youtube.com/watch?v=TSyYf_Kokos&t=695s), [V-09 à 15:44](https://www.youtube.com/watch?v=TSyYf_Kokos&t=944s), [V-09 à 25:02](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1502s), [V-20 à 5:45](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=345s), [V-20 à 9:52](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=592s), [V-20 à 15:29](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=929s), [V-20 à 23:51](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1431s)
 - **Sources :** S-238, S-236, S-014
 
 ## O-078 La physique fait naître l'univers de rien, sans créateur
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** L'idée qu'il faut un créateur pour qu'il existe quelque chose plutôt que rien
 - **L'objection** (Alexander Vilenkin, 1982, pour le modèle ; Lawrence Krauss, 2012, pour la conclusion contre Dieu) : En cosmologie quantique, qui applique à l'univers entier la physique de l'infiniment petit, un univers minuscule peut apparaître sans espace, sans temps et sans matière avant lui. Alexander Vilenkin a proposé un tel modèle en 1982 : l'événement a une certaine probabilité et ne demande aucune cause. Lawrence Krauss en tire que la physique répond à la vieille question « pourquoi y a-t-il quelque chose plutôt que rien ? ». Le créateur devient inutile.
@@ -79,7 +80,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Le croyant ne part pas non plus du néant absolu : il part de Dieu, et ne dit pas pourquoi Dieu existe plutôt que rien. Le modèle garde aussi un intérêt : il montre qu'un début de l'univers n'exige pas forcément une matière préalable, ni un créateur.
 - **Ce qui changerait le verdict :** Une théorie confirmée qui montrerait que les lois elles-mêmes ne pouvaient pas ne pas exister ferait tenir l'objection.
 - **Motif du juge 1 :** Le « rien » de ces modèles contient déjà des lois physiques, donc la question « pourquoi quelque chose plutôt que rien ? » n'est pas résolue. Reste un point modeste : un début de l'univers n'exige pas forcément une matière préalable ni une cause extérieure.
-- **Motif du juge 2 :** Le « rien » de départ obéit déjà à des lois quantiques, donc la question « pourquoi quelque chose plutôt que rien ? » n'a pas reçu de réponse. Il reste qu'un début de l'univers n'exige pas forcément une matière préalable, dans un modèle encore spéculatif.
+- **Motif du juge 2 :** Le modèle décrit comment un univers pourrait apparaître sans matière préalable, mais il se donne déjà des lois quantiques. L’existence de Dieu soulèverait une question semblable sans que cela explique pourquoi ces lois existent.
+- **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Le « rien » de départ obéit déjà à des lois quantiques, donc la question « pourquoi quelque chose plutôt que rien ? » n'a pas reçu de réponse. Il reste qu'un début de l'univers n'exige pas forcément une matière préalable, dans un modèle encore spéculatif.
 - **Entendu dans :** [V-02 à 13:25](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=805s), [V-04 à 23:33](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1413s), [V-08 à 1:52](https://www.youtube.com/watch?v=pbNWOS67Go8&t=112s), [V-18 à 5:09](https://www.youtube.com/watch?v=eiurNQntyqQ&t=309s), [V-18 à 9:13](https://www.youtube.com/watch?v=eiurNQntyqQ&t=553s), [V-18 à 11:39](https://www.youtube.com/watch?v=eiurNQntyqQ&t=699s), [V-22 à 8:50](https://www.youtube.com/watch?v=lB54ddOWvIA&t=530s)
 - **Textes traduits depuis un témoin ancien :** L-046 (Coran 52,35-36) ; L-001 (Genèse 1,1-3) ; L-089 (2 Maccabées 7,28) ; L-090 (Sagesse 11,17) ; L-049 (Rig-Véda 10, 129, 1-7 (hymne de l’origine)) ; L-054 (Chandogya-Upanishad 6, 2, 1-3 (l’être au commencement)). Voir [[Traductions_Passages]]
 - **Affirmations remontées à leur origine :** F-01 (L'univers a eu un commencement). Voir [[Corpus_Affirmations]]
@@ -87,7 +89,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-079 Un univers sans premier instant ne laisse aucune place à un créateur
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** Dieu créateur en général
 - **L'objection** (Stephen Hawking, 1988) : Dans le modèle « sans bord » de James Hartle et Stephen Hawking (1983), le temps cesse de se comporter comme un temps ordinaire tout près du Big Bang. L'univers n'a alors pas de premier instant, comme la surface de la Terre n'a pas de bord au pôle Sud. Sans premier instant, il n'y a aucun moment où Dieu aurait mis le monde en route. D'où la question de Hawking : « Quelle place, alors, pour un créateur ? »
@@ -95,7 +97,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Un Dieu qui soutient tout de la même façon à chaque instant ne laisse aucune trace que la cosmologie pourrait repérer. Et si un tel modèle était confirmé, l'argument populaire « le Big Bang prouve le Créateur » perdrait son appui.
 - **Ce qui changerait le verdict :** Une preuve que « créer » ne peut avoir d'autre sens que « déclencher un premier instant », jointe à une confirmation du modèle sans bord.
 - **Motif du juge 1 :** L'argument suppose que créer veut dire agir au premier instant, alors que la création comme soutien permanent du monde n'est pas touchée. Il garde sa force contre la preuve populaire tirée du Big Bang.
-- **Motif du juge 2 :** L'argument suppose que créer veut dire lancer le monde à un premier instant, alors que la tradition classique parle d'un monde soutenu à chaque moment ; le modèle est en plus une proposition non confirmée. Il garde sa force seulement contre l'idée que le Big Bang prouverait à lui seul un créateur.
+- **Motif du juge 2 :** Même en accordant le modèle sans bord, on exclut seulement un geste initial. Conclure qu’aucun créateur n’est possible confond le commencement du monde avec sa dépendance à l’égard de ce qui le fait exister.
+- **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. L'argument suppose que créer veut dire lancer le monde à un premier instant, alors que la tradition classique parle d'un monde soutenu à chaque moment ; le modèle est en plus une proposition non confirmée. Il garde sa force seulement contre l'idée que le Big Bang prouverait à lui seul un créateur.
 - **Entendu dans :** [V-16 à 15:36](https://www.youtube.com/watch?v=Q6m28472q6Q&t=936s), [V-16 à 18:04](https://www.youtube.com/watch?v=Q6m28472q6Q&t=1084s), [V-18 à 34:48](https://www.youtube.com/watch?v=eiurNQntyqQ&t=2088s), [V-21 à 15:05](https://www.youtube.com/watch?v=q0HrSuRozPg&t=905s), [V-22 à 2:28](https://www.youtube.com/watch?v=lB54ddOWvIA&t=148s)
 - **Textes traduits depuis un témoin ancien :** L-071 (Majjhima-Nikaya 63 (petit discours à Malunkyaputta), la flèche, vol. I p. 429-430) ; L-072 (Samyutta-Nikaya 15.1 (l’herbe et le bois), paragraphes 3 à 7, vol. II p. 178). Voir [[Traductions_Passages]]
 - **Affirmations remontées à leur origine :** F-01 (L'univers a eu un commencement). Voir [[Corpus_Affirmations]]
@@ -119,7 +122,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-081 L'énergie totale de l'univers est nulle, il n'a rien coûté
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Dieu créateur, comme source indispensable de l'énergie et de la matière
 - **L'objection** (Lawrence Krauss, Victor Stenger ; idée physique reprise par Alexander Vilenkin) : L'énergie de la gravitation est négative et peut compenser exactement l'énergie positive de la matière. Pour un univers fermé, c'est-à-dire refermé sur lui-même comme la surface d'une sphère, la relativité donne un total égal à zéro. Un tel univers peut donc apparaître sans violer la conservation de l'énergie. Personne n'a eu à fournir quoi que ce soit, donc aucun créateur n'est nécessaire.
@@ -127,13 +130,14 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** L'argument garde une valeur défensive : on ne peut pas dire que la conservation de l'énergie interdit à l'univers d'apparaître naturellement. Mais il répond ainsi à une objection contre l'athéisme, il ne fournit pas une raison de rejeter Dieu.
 - **Ce qui changerait le verdict :** Une démonstration que toute chose dont le bilan d'énergie est nul n'a besoin d'aucune explication.
 - **Motif du juge 1 :** Un total d'énergie nul n'est pas l'absence de tout, et ce total n'est même pas bien défini pour tout univers. L'argument montre seulement que la conservation de l'énergie n'interdit pas une apparition naturelle.
-- **Motif du juge 2 :** Un total nul n'explique pas pourquoi il y a un monde et des lois, et ce zéro ne vaut clairement que pour un univers fermé. L'argument montre seulement que la conservation de l'énergie n'interdit pas une apparition naturelle.
+- **Motif du juge 2 :** Dans le modèle envisagé, la conservation de l’énergie n’impose aucun apport net. Ce bilan ne décrit pas comment la matière apparaît et rien ici n’établit qu’il s’applique à notre univers.
+- **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Un total nul n'explique pas pourquoi il y a un monde et des lois, et ce zéro ne vaut clairement que pour un univers fermé. L'argument montre seulement que la conservation de l'énergie n'interdit pas une apparition naturelle.
 - **Entendu dans :** [V-22 à 11:36](https://www.youtube.com/watch?v=lB54ddOWvIA&t=696s)
 - **Sources :** S-239, S-241, S-253
 
 ## O-082 Le multivers explique le réglage fin sans régleur
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** L'argument du réglage fin en faveur d'un créateur
 - **L'objection** (Steven Weinberg, Leonard Susskind, Martin Rees) : Plusieurs constantes de la physique semblent tomber dans une plage étroite qui permet la vie : c'est le « réglage fin ». S'il existe un très grand nombre d'univers aux constantes différentes, il est normal que certains permettent la vie. Et nous ne pouvons nous trouver que dans l'un de ceux-là. Le physicien Steven Weinberg compare cela à Darwin : une apparence de réglage, sans régleur bienveillant.
@@ -141,7 +145,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** La faute de raisonnement est contestée, car nous n'aurions jamais pu observer un univers sans vie. L'idée de multivers est aussi suggérée par des théories proposées pour d'autres raisons, comme l'inflation (une expansion très rapide au début de l'univers). L'hypothèse d'un Dieu régleur n'est pas plus facile à tester.
 - **Ce qui changerait le verdict :** Une trace observable d'autres univers renforcerait l'objection. Une théorie fondamentale qui fixerait les constantes sans multivers la rendrait inutile.
 - **Motif du juge 1 :** Le multivers expliquerait bien le réglage s'il existait, mais il n'est pas observé et l'on ne sait pas y calculer les probabilités. Le reproche de faute de raisonnement est lui aussi disputé, donc aucun camp ne l'emporte.
-- **Motif du juge 2 :** Le multivers n'est pas observé et sa valeur comme explication est contestée, mais l'objection de la faute de raisonnement l'est tout autant. Chaque camp s'appuie sur une hypothèse que l'autre peut raisonnablement refuser.
+- **Motif du juge 2 :** La présence d’observateurs explique pourquoi l’univers où ils se trouvent permet la vie. La force de cette explication dépend du crédit accordé aux modèles qui produiraient assez d’univers avec des constantes suffisamment variées, ce que les éléments cités ne tranchent pas.
+- **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. Le multivers n'est pas observé et sa valeur comme explication est contestée, mais l'objection de la faute de raisonnement l'est tout autant. Chaque camp s'appuie sur une hypothèse que l'autre peut raisonnablement refuser.
 - **Entendu dans :** [V-04 à 23:33](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1413s), [V-08 à 5:27](https://www.youtube.com/watch?v=pbNWOS67Go8&t=327s), [V-08 à 5:45](https://www.youtube.com/watch?v=pbNWOS67Go8&t=345s), [V-08 à 6:01](https://www.youtube.com/watch?v=pbNWOS67Go8&t=361s), [V-18 à 14:50](https://www.youtube.com/watch?v=eiurNQntyqQ&t=890s), [V-20 à 2:02](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=122s), [V-22 à 3:53](https://www.youtube.com/watch?v=lB54ddOWvIA&t=233s), [V-22 à 15:04](https://www.youtube.com/watch?v=lB54ddOWvIA&t=904s)
 - **Sources :** S-028, S-235
 
@@ -375,7 +380,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-099 Le rasoir d'Ockham : un univers sans Dieu est plus simple
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, autre Claude : ouvert)
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu unique, tout-puissant, omniscient et parfaitement bon
 - **L'objection** (Paul Draper ; Graham Oppy ; Bertrand Russell) : À pouvoir explicatif égal, mieux vaut l'hypothèse la plus simple : c'est le rasoir d'Ockham. Croyants et athées admettent l'univers et ses lois ; le croyant ajoute un esprit sans corps, tout-puissant, omniscient et parfaitement bon. Cette hypothèse très précise affirme beaucoup plus que « le monde physique est premier ». Elle part donc avec une probabilité faible et, si les indices sont partagés, elle reste improbable.
@@ -383,7 +388,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Un esprit infini n'est simple qu'en apparence : il faut préciser sa bonté, son savoir et ses intentions. Et dire « Dieu l'a voulu » n'explique un détail du monde que si l'on sait pourquoi il l'aurait voulu. Le désaccord porte donc sur la façon de mesurer la simplicité, et aucune ne fait l'unanimité.
 - **Ce qui changerait le verdict :** Une mesure de la simplicité acceptée par les deux camps et applicable à des hypothèses aussi générales.
 - **Motif du juge 1 :** Les deux camps ne mesurent pas la simplicité de la même façon : un seul être sans limites pour Swinburne, une hypothèse très chargée pour l'autre camp. Ils ne s'accordent pas non plus sur l'égalité de pouvoir explicatif.
-- **Motif du juge 2 :** Tout dépend de la façon de mesurer la simplicité : pour Swinburne un être sans limites est simple, pour Draper il affirme beaucoup. Les deux camps contestent aussi que le pouvoir explicatif soit égal.
+- **Motif du juge 2 :** Compter un esprit en plus favorise le monde physique seul. Si un principe unique explique aussi les lois, le bilan peut changer, et les deux camps ne s’accordent ni sur ce gain ni sur la simplicité de cet esprit.
+- **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. Tout dépend de la façon de mesurer la simplicité : pour Swinburne un être sans limites est simple, pour Draper il affirme beaucoup. Les deux camps contestent aussi que le pouvoir explicatif soit égal.
 - **Entendu dans :** [V-22 à 16:06](https://www.youtube.com/watch?v=lB54ddOWvIA&t=966s)
 - **Sources :** S-026, S-235
 

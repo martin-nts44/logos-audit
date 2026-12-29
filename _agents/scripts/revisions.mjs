@@ -3,6 +3,7 @@
  * Révisions des arguments (T-13). Règles : 01_Epistemologie_et_Limites/Dossier_Dieu/Revisions_des_Arguments.md
  *
  *   node revisions.mjs attente                      prépare les 26 + 75 entrées à juger (ordre tiré au sort)
+ *   node revisions.mjs integrer                     range ces avis dans juge_1.json et juge_2.json, archive ceux du second Claude
  *   node revisions.mjs file                         affiche l'ordre des tentatives
  *   node revisions.mjs dossier R-01 O-109 P-052 …   écrit dans _tmp/lots/ ce que lisent l'attaquant et le défenseur
  *   node revisions.mjs faits R-01                   réunit les faits à contrôler
@@ -63,6 +64,23 @@ function attente() {
   const moitie = Math.ceil(tout.length / 2);
   feuille('J-01_codex1', tout.slice(0, moitie), 'B');
   feuille('J-01_codex2', tout.slice(moitie), 'C');
+}
+
+/** Range les avis de J-01 à leur place. Les avis du second Claude, remplacés par ceux de Codex, sont archivés. */
+function integrer() {
+  const archive = resolve(dossier, 'archive_juge_2_claude.json');
+  if (existsSync(archive)) throw new Error('déjà intégré');
+  const recus = n => { const c = lire(resolve(revisions, n + '_codes.json')); return lire(resolve(revisions, n + '_avis.json')).map(({ code, verdict, motif, alerte }) => ({ id: c[code], verdict, motif, alerte: alerte ?? '' })); };
+  const trier = l => l.sort((a, b) => a.id.localeCompare(b.id));
+  const j2 = lire(resolve(dossier, 'juge_2.json'));
+  const anciens = j2.filter(j => j.juge === 'claude');
+  const codex = [...recus('J-01_codex1'), ...recus('J-01_codex2')];
+  const faits = new Set(codex.map(j => j.id));
+  if (anciens.some(j => !faits.has(j.id))) throw new Error('il manque des avis de Codex');
+  ecrire(archive, anciens);
+  ecrire(resolve(dossier, 'juge_2.json'), trier([...j2.filter(j => j.juge !== 'claude'), ...codex]));
+  ecrire(resolve(dossier, 'juge_1.json'), trier([...lire(resolve(dossier, 'juge_1.json')), ...recus('J-01_claude')]));
+  console.log(anciens.length, 'avis archivés,', codex.length, 'avis de Codex rangés');
 }
 
 /** Verdicts de la version 1 : { id, verdict, j1, j2 }. */
@@ -186,6 +204,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const [cmd, x, y, ...reste] = process.argv.slice(2);
   const rendre = e => { e.forEach(m => console.log(m)); console.log(e.length ? e.length + ' erreur(s)' : 'OK'); process.exitCode = e.length ? 1 : 0; };
   if (cmd === 'attente') attente();
+  else if (cmd === 'integrer') integrer();
   else if (cmd === 'file') console.log(file().join(' '));
   else if (cmd === 'dossier') dossierLot(x, [y, ...reste]);
   else if (cmd === 'faits') faits(x);
