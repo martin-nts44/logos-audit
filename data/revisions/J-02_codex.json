@@ -1,0 +1,6 @@
+[
+ {"code":"N0201","verdict":"ouvert","motif":"Le sort de la victime morte distingue les deux conceptions du devoir. Si la justice exige encore réparation pour elle, l’espoir d’un jugement final a un rôle pratique que le seul devoir de faire tout le bien possible ne lui donne pas.","alerte":""},
+ {"code":"N0202","verdict":"affaibli","motif":"Un choix unique peut porter sur une suite d’événements dont chacun a sa date. Demander pourquoi tel ordre a été choisi reste légitime, mais son caractère changeant ne suffit pas à exclure une volonté immuable.","alerte":""},
+ {"code":"N0203","verdict":"tient","motif":"La gratuité du pardon explique qu’on puisse sauver le meurtrier. Elle ne justifie pas que l’incroyance sincère, que la femme ne peut lever sur commande, suffise à l’exclure du salut malgré sa conduite.","alerte":""},
+ {"code":"N0204","verdict":"tient","motif":"Une objection qui suppose un corps ou des humeurs perd son point d’appui dès que ces traits sont expressément écartés. La difficulté de parler ensuite de l’amour de Dieu ne rétablit aucun de ces traits.","alerte":""}
+]

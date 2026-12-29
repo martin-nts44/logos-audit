@@ -1128,6 +1128,18 @@
   "alerte": "Le résumé du concile d’Orange semble incomplet : de mémoire, le canon 9 dit que Dieu agit « en nous et avec nous », ce qui laisse une part à l’homme."
  },
  {
+  "id": "O-189",
+  "verdict": "ouvert",
+  "motif": "L'argument juge le salut comme un verdict sur la conduite ; la doctrine stricte y voit un don que personne ne mérite. Cette prémisse sauve le pardon du criminel, mais laisse contestée l'équité d'un don refusé à l'incroyante sincère.",
+  "alerte": ""
+ },
+ {
+  "id": "O-190",
+  "verdict": "affaibli",
+  "motif": "Que tout ce qu'on observe change n'exclut pas une réalité immuable, et une volonté éternelle peut viser des effets successifs. Reste la question de Vasubandhu : « Dieu l'a voulu » n'explique pas seul pourquoi tel événement arrive maintenant.",
+  "alerte": ""
+ },
+ {
   "id": "P-001",
   "verdict": "affaibli",
   "motif": "La parodie de l'île montre que le même raisonnement prouverait trop, et comparer une chose pensée à une chose réelle est une prémisse non justifiée. Il reste une version plus modeste, fondée sur l'existence nécessaire, qui est un autre argument.",
@@ -1503,6 +1515,18 @@
   "id": "P-063",
   "verdict": "refute",
   "motif": "Le passage de « ne sait pas lire » à « n’a pas pu composer » est faux : Međedović, illettré, a composé oralement des poèmes de plus de 12 000 vers. La réplique l’accorde presque, puisque c’est alors le style jugé inimitable qui porte la preuve, donc un autre argument.",
+  "alerte": ""
+ },
+ {
+  "id": "P-064",
+  "verdict": "tient",
+  "motif": "Contre la cible limitée d'un Dieu à corps, à humeurs ou à qualités humaines agrandies, la mise au point est juste. Hume et le problème du mal en montrent le coût et les limites, mais visent un Dieu bon et agissant, au-delà de cette cible.",
+  "alerte": ""
+ },
+ {
+  "id": "P-065",
+  "verdict": "ouvert",
+  "motif": "Tout repose sur le devoir de viser l'accord complet du bonheur et de la vertu : Kant l'affirme, Adams n'admet qu'un devoir de s'en approcher. Chacun peut raisonnablement refuser ce départ, même pour une simple raison pratique de croire.",
   "alerte": ""
  }
 ]

@@ -15,7 +15,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { bilan as bilanRevisions } from './revisions.mjs';
+import { bilan as bilanRevisions, page as pageRevisions } from './revisions.mjs';
 
 const racine = fileURLToPath(new URL('../../', import.meta.url));
 const donnees = resolve(racine, '_agents/scripts/dossier');
@@ -267,6 +267,7 @@ function fiches() {
     writeFileSync(resolve(sortie, c.fiche + '.md'), texte.join('\n'));
   }
   pagesPubliques(lignes);
+  pageRevisions();
   console.log('Fiches et pages publiques écrites.');
 }
 

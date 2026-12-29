@@ -17,7 +17,7 @@ tags: [recherche, dieu, dossier, pour]
 | :--- | :--- | :--- |
 | P-001 | L'être tel que rien de plus grand ne peut être pensé | Affaibli |
 | P-002 | Si Dieu est possible, alors il existe | Affaibli (version 2) |
-| P-003 | La preuve ontologique de Gödel | Ouvert |
+| P-003 | La preuve ontologique de Gödel | Ouvert (version 2) |
 | P-004 | Premier moteur et cause première | Affaibli (version 2) |
 | P-005 | Si tout pouvait disparaître, il n'y aurait plus rien (troisième voie) | Réfuté |
 | P-006 | Le plus et le moins supposent un maximum (quatrième voie) | Réfuté |
@@ -26,17 +26,17 @@ tags: [recherche, dieu, dossier, pour]
 | P-009 | Un passé infini serait impossible (hôtel de Hilbert, Faucheurs) | Affaibli |
 | P-010 | Pourquoi y a-t-il quelque chose plutôt que rien ? | Ouvert (version 2) |
 | P-011 | Sans Dieu, pas de devoirs moraux objectifs | Ouvert (version 2) |
-| P-012 | Le naturalisme scie la branche de la raison | Ouvert |
+| P-012 | Le naturalisme scie la branche de la raison | Affaibli (version 2) |
 | P-013 | La conscience et son accord avec le corps | Ouvert (version 2) |
 | P-014 | L'efficacité étonnante des mathématiques | Affaibli (version 2) |
 | P-015 | Les vérités éternelles demandent un esprit éternel | Ouvert (version 2) |
 | P-016 | La beauté du monde et de la musique | Affaibli |
 | P-017 | Le désir d'infini et le besoin de sens | Affaibli |
-| P-018 | Des millions de personnes ont fait l'expérience de Dieu | Ouvert |
+| P-018 | Des millions de personnes ont fait l'expérience de Dieu | Affaibli (version 2) |
 | P-019 | On peut croire en Dieu sans preuve et sans être irrationnel | Affaibli (version 2) |
 | P-020 | Presque toute l'humanité a cru au divin | Affaibli |
 | P-021 | Le pari de Pascal | Affaibli |
-| P-022 | Un faisceau d'indices qui rend Dieu probable | Ouvert |
+| P-022 | Un faisceau d'indices qui rend Dieu probable | Affaibli (version 2) |
 | P-023 | Celui qui nie Dieu s'appuie déjà sur lui | Affaibli |
 | P-024 | Le monde n'existe que perçu par un esprit (Berkeley, simulation) | Affaibli |
 | P-025 | Le théorème d'incomplétude prouverait Dieu | Réfuté |
@@ -86,7 +86,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-003 La preuve ontologique de Gödel
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Existence nécessaire d'un être ayant toutes les propriétés positives
 - **L'argument** (Kurt Gödel, vers 1941 puis 1970 ; version corrigée par Dana Scott) : Certaines propriétés sont « positives », comme des perfections. Une propriété ou sa négation est positive, jamais les deux, et ce qui découle d'une propriété positive l'est aussi. Être divin, c'est avoir toutes les propriétés positives, et cela est positif, tout comme exister nécessairement. De ces axiomes on déduit qu'un être divin est possible, puis qu'il existe nécessairement.
@@ -97,6 +97,20 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** La version de Scott donne la conclusion si ses axiomes sont admis. Les variantes corrigent certaines conséquences gênantes sans établir que réunir toutes les perfections est en soi une propriété positive.
 - **Entendu dans :** [V-02 à 19:24](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=1164s), [V-04 à 11:40](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=700s), [V-05 à 5:58](https://www.youtube.com/watch?v=tygtsVbfgwM&t=358s), [V-05 à 7:13](https://www.youtube.com/watch?v=tygtsVbfgwM&t=433s), [V-05 à 8:21](https://www.youtube.com/watch?v=tygtsVbfgwM&t=501s)
 - **Sources :** S-005, S-024, S-030, S-032, S-033, S-003
+
+### P-003, version 2 (lot R-07)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque montre que les axiomes accordent déjà que Dieu est possible. La défense garde une valeur modeste : l'endroit exact du désaccord. La déduction et l'effondrement sont vérifiés en Lean dans ce dépôt.
+- **Critique, version 2 :** La déduction corrigée par Dana Scott est juste ; le problème est dans les points de départ. Selon ces règles, une propriété impossible ne peut pas être « positive ». Dire qu'être divin est positif, c'est donc déjà admettre qu'un être divin est possible. Or c'est la seule chose que l'incroyant conteste, et aucun test indépendant ne dit quelles propriétés sont positives. Deuxième souci : avec ces axiomes, tout ce qui est vrai devient nécessaire, y compris votre petit déjeuner de ce matin. Des variantes évitent cet effet, mais pas le premier problème. Enfin, le manuscrit de 1970, pris à la lettre, se contredisait, ce qu'un programme a découvert. L'argument reste un bel objet logique, pas une raison de changer d'avis.
+- **Réplique, version 2 :** Le second reproche a une réponse : les variantes d'Anderson et de Fitting, analysées par ordinateur, évitent que toute vérité devienne nécessaire. Le premier est plus sérieux. L'argument donne des règles de cohérence pour le mot « positif », pas une liste. Mais ces règles ne sont pas vides : elles disent par exemple qu'une propriété positive n'en entraîne jamais une négative, et de là on déduit que Dieu est possible au lieu de le supposer. Le croyant qui tient déjà l'existence, le savoir ou la bonté pour de vraies perfections trouve donc ici une raison de penser sa foi cohérente. L'incroyant peut refuser un axiome, et il en a le droit. L'argument a alors une valeur modeste mais réelle : il indique l'endroit exact du désaccord.
+- **Attaque tentée :** Les axiomes contiennent déjà le point à prouver : dire que l'ensemble des perfections est « positif » revient à accorder qu'un tel être est possible. (type : logique, force : forte)
+- **Défense tentée :** Si l'on admet quelques principes sur les propriétés « positives », dont l'existence nécessaire, il suit logiquement qu'un être ayant toutes ces propriétés existe nécessairement. La déduction a été vérifiée par ordinateur, et des variantes évitent le défaut le plus connu. L'argument ne force pas l'incroyant à croire. Il montre que refuser Dieu oblige à refuser au moins un principe précis.
+- **Faits contrôlés :** Selon les auteurs, sans moyen indépendant de reconnaître les propriétés positives, l'argument de Gödel « semble » perdu. Ils signalent ensuite des travaux récents qui cherchent ce moyen (cinq définitions discutées par Pruss) et jugent qu'elles ne tranchent pas les cas disputés. [imprécis] ; À la différence de la version de Scott, celles d'Anderson et de Fitting évitent l'effondrement modal, c'est-à-dire que tout ce qui est vrai devienne nécessaire. L'étude vérifie la logique de ces versions ; ce résumé ne dit rien de la vérité de leurs axiomes. [exact]
+- **Motif de Claude :** La déduction est valide, mais admettre qu'être divin est « positif » engage déjà la possibilité de Dieu, que l'incroyant refuse. Les variantes règlent l'effondrement des modalités, pas ce désaccord sur les axiomes.
+- **Motif de Codex :** La déduction corrigée établit ce qui suit des axiomes. Les variantes qui évitent de rendre chaque fait nécessaire ne donnent toujours pas de raison indépendante de tenir la réunion de toutes les perfections pour une propriété positive.
+- **Sources ajoutées :** S-024, S-030
 
 ## P-004 Premier moteur et cause première
 
@@ -294,7 +308,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-012 Le naturalisme scie la branche de la raison
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Le naturalisme, l'idée que seule la nature existe. L'argument ne vise pas à prouver directement Dieu
 - **L'argument** (C. S. Lewis, 1947 ; Victor Reppert, 1998 ; Alvin Plantinga, depuis 1993) : Si la nature seule existe, nos pensées sont produites par des processus qui ignorent le vrai et le faux. Pour Lewis et Reppert, on ne peut plus dire alors que nous acceptons une conclusion parce qu'elle est bien démontrée. Plantinga ajoute que l'évolution retient les comportements utiles, pas les croyances vraies. Le naturaliste aurait donc une raison de se méfier de toutes ses croyances, y compris du naturalisme.
@@ -305,6 +319,20 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** Une cause cérébrale peut réaliser un raisonnement valide. La difficulté à expliquer ce lien ne montre pas que la sélection rend nos facultés globalement suspectes.
 - **Entendu dans :** [V-01 à 19:45](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=1185s), [V-27 à 14:11](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=851s), [V-27 à 40:02](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2402s)
 - **Sources :** S-339, S-340, S-341, S-348
+
+### P-012, version 2 (lot R-06)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque montre qu'une calculatrice juste est faite de pièces qui ne calculent pas. La défense garde la question du sens : comment une preuve agit-elle dans un monde physique ?
+- **Critique, version 2 :** Aucune pièce d'une calculatrice ne connaît l'addition, et pourtant elle calcule juste. Des processus aveugles peuvent donc former un système fiable. On dira qu'elle a été conçue ; l'exemple montre au moins que l'ignorance des pièces ne suffit pas à conclure. Anscombe ajoutait qu'une pensée peut avoir à la fois une cause dans le cerveau et de bonnes raisons. Quant à l'évolution, croire vrai aide souvent à agir bien, et elle ne trie que des variantes qui existent, pas toutes les erreurs utiles qu'on peut imaginer. Enfin, ne pas savoir chiffrer la fiabilité de l'esprit n'oblige pas à s'en méfier. L'énigme qui reste est réelle : expliquer comment le sens d'une idée agit dans un monde physique.
+- **Réplique, version 2 :** Il est très plausible que l'évolution nous ait donné des yeux et une mémoire assez fiables : une erreur sur un prédateur coûte la vie. Mais se tromper sur l'origine de l'univers ne coûtait rien à nos ancêtres. C'est là que l'argument garde sa force. Le naturaliste répond que la science corrige nos erreurs, et c'est un bon point ; mais elle utilise encore nos facultés de raisonner, dont on demande d'où vient la portée. Il reste aussi une question de fond : dans un monde fait seulement de causes physiques, comment le sens d'une preuve, et non le seul mouvement des neurones, nous conduit-il à une conclusion ? Dire que les deux vont ensemble décrit ce qu'il faut expliquer. L'argument ne prouve pas Dieu ; il demande au naturalisme de rendre compte de la raison qu'il utilise.
+- **Attaque tentée :** L'argument passe des éléments au tout : des processus qui ignorent le vrai peuvent former un système qui suit les règles du vrai. Et « utile, pas vrai » oppose deux choses souvent liées. (type : logique, force : forte)
+- **Défense tentée :** Si seule la nature existe, l'évolution a façonné notre esprit en triant des comportements utiles, pas en visant le vrai. Pour les questions éloignées de la survie, comme la nature ultime du réel, le naturaliste n'a donc pas de garantie que ses facultés soient fiables. Or le naturalisme est justement une réponse à une telle question. Il doit expliquer pourquoi se fier à l'esprit qui le conçoit.
+- **Faits contrôlés :** Fitelson et Sober : la probabilité qu'un trait évolue dépend de son utilité et aussi de sa disponibilité parmi les variations. Ils en tirent que l'argument de Plantinga est insuffisant sur ce point, non qu'il est réfuté en entier. [exact] ; L'argument de Plantinga vise la fiabilité générale de nos facultés, y compris en métaphysique et en science. C'est la probabilité de cette fiabilité, dans un monde évolutif sans dessein, qui est dite faible ou, dans certaines versions, impossible à évaluer. Marsh ajoute que cette stratégie est controversée. [imprécis]
+- **Motif de Claude :** Des pièces aveugles peuvent former un système fiable, et croire vrai aide souvent à survivre : le doute sur toutes nos croyances ne suit pas. Demeurent les croyances éloignées de la survie et le rôle du sens dans un monde physique.
+- **Motif de Codex :** La sélection peut favoriser des perceptions justes quand la survie en dépend. La difficulté à expliquer comment cette fiabilité s’étend au raisonnement abstrait ne donne pas de raison de se défier de toutes ses croyances.
+- **Sources ajoutées :** S-3089, S-196
 
 ## P-013 La conscience et son accord avec le corps
 
@@ -421,7 +449,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-018 Des millions de personnes ont fait l'expérience de Dieu
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Une réalité divine perçue par des croyants
 - **L'argument** (Richard Swinburne (principe de crédulité), William Alston, Jerome Gellman) : En l'absence de raison contraire, il est raisonnable de croire que les choses sont comme elles nous apparaissent : c'est ainsi que nous nous fions à nos yeux et à notre mémoire. Or, à toutes les époques, un très grand nombre de personnes disent avoir senti la présence de Dieu. À moins de prouver que Dieu n'existe pas, ou que ces expériences sont trompeuses, il faut leur accorder du poids.
@@ -434,6 +462,20 @@ tags: [recherche, dieu, dossier, pour]
 - **Textes traduits depuis un témoin ancien :** L-069 (Samyutta-Nikaya 22.59 (discours sur le non-soi), début). Voir [[Traductions_Passages]]
 - **Affirmations remontées à leur origine :** F-08 (Les expériences de mort imminente sont les mêmes partout). Voir [[Corpus_Affirmations]]
 - **Sources :** S-342, S-350
+
+### P-018, version 2 (lot R-07)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque montre que la règle change en route : pour douter d'un témoin, un bon indice suffit. La défense réduit la conclusion : le monde visible n'est peut-être pas tout.
+- **Critique, version 2 :** Le principe de départ dit : croyons ce qui nous apparaît, sauf raison contraire. L'argument change ensuite la règle et réclame une preuve que Dieu n'existe pas. C'est trop demander : pour douter d'un témoin, il suffit d'un bon indice. Or il y en a un. Les expériences se contredisent sur l'essentiel : un Dieu personnel, une conscience impersonnelle, le vide, l'absence de tout moi. Des témoins qui décrivent des choses incompatibles ne peuvent pas être tous fiables, et leur nombre n'y change rien. On ne peut pas non plus départager les récits comme on vérifie une vue douteuse. Ces expériences gardent un certain poids, surtout pour qui les vit, mais elles n'indiquent pas à elles seules quel Dieu existe, ni s'il existe.
+- **Réplique, version 2 :** Des témoins en désaccord sur les détails peuvent s'accorder sur le fait qu'il s'est passé quelque chose. Il est vrai qu'ici le désaccord va loin, du Dieu personnel au vide. Il affaiblit donc toute conclusion précise, mais moins une conclusion large : le monde visible n'est peut-être pas tout. L'explication par le cerveau ne règle pas la question. Toute expérience, même celle de voir un arbre, s'accompagne d'un état du cerveau ; trouver cet état ne dit pas s'il y a un arbre. Pour l'arbre, on peut demander à un voisin de regarder, et ici on ne le peut guère : c'est une vraie faiblesse, qui réduit le poids du témoignage sans le mettre à zéro. L'argument demande une confiance prudente, à joindre à d'autres indices.
+- **Attaque tentée :** « À moins de prouver que Dieu n'existe pas » place la barre trop haut : le principe invoqué cède devant tout indice contraire, pas seulement devant une preuve. (type : logique, force : forte)
+- **Défense tentée :** Nous faisons confiance à ce qui nous apparaît, sauf raison précise d'en douter. À de nombreuses époques, des personnes équilibrées ont eu le sentiment d'une présence divine. Ces expériences méritent donc un certain poids. Elles ne prouvent pas une religion particulière ; elles rendent un peu plus probable qu'il existe une réalité plus grande que nous.
+- **Faits contrôlés :** Le résumé dit qu'en l'absence d'indice contraire, nous devons croire que les choses sont comme elles semblent être. Il ajoute aussitôt que le seul indice contraire pertinent serait un indice tendant à montrer que Dieu n'existe pas. L'opposition entre « indice » et « preuve » est une lecture de l'attaque : la source parle bien d'indice, mais elle ne compte pas n'importe quel indice. [imprécis] ; Conclure à l'illusion du seul fait qu'un état du cerveau correspond à l'expérience est une erreur de raisonnement : toute expérience en a un, y compris la perception ordinaire. L'argument vise cette explication-là ; il ne montre pas que l'expérience est vraie. [exact]
+- **Motif de Claude :** L'argument réclame de prouver l'inexistence de Dieu, alors que des récits incompatibles suffisent à réduire la confiance. Ces expériences gardent un poids limité, plutôt pour une réalité au-delà du visible que pour un Dieu précis.
+- **Motif de Codex :** Le désaccord entre ceux qui perçoivent une personne et ceux qui décrivent le vide donne déjà une raison de douter de leur interprétation. Il reste possible de donner du poids à ces récits sans exiger une preuve de leur fausseté pour les discuter.
+- **Sources ajoutées :** S-3093, S-350
 
 ## P-019 On peut croire en Dieu sans preuve et sans être irrationnel
 
@@ -496,7 +538,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-022 Un faisceau d'indices qui rend Dieu probable
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Le Dieu du théisme classique, présenté comme probable et non comme prouvé
 - **L'argument** (Richard Swinburne, 1979 et 2004) : Aucun argument isolé ne prouve Dieu, mais une enquête ne repose pas sur une seule trace. L'existence de l'univers, ses lois, la conscience, le sens moral, les récits de miracles et l'expérience religieuse sont chacun plus attendus si Dieu existe. Dieu est aussi une hypothèse simple. En combinant ces indices avec la règle de Bayes, qui corrige une probabilité à chaque information, on trouve que Dieu existe plus probablement que non.
@@ -507,6 +549,20 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** Plusieurs indices peuvent renforcer une hypothèse sans porter sa probabilité au-dessus de la moitié. Les poids retenus, leurs dépendances et le point de départ restent à justifier.
 - **Entendu dans :** [V-03 à 4:06](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=246s), [V-04 à 11:00](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=660s), [V-08 à 8:08](https://www.youtube.com/watch?v=pbNWOS67Go8&t=488s), [V-10 à 3:15](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=195s), [V-17 à 0:20](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=20s), [V-18 à 0:20](https://www.youtube.com/watch?v=eiurNQntyqQ&t=20s), [V-18 à 1:21](https://www.youtube.com/watch?v=eiurNQntyqQ&t=81s), [V-23 à 15:44](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=944s)
 - **Sources :** S-342, S-025, S-142, S-143, S-154
+
+### P-022, version 2 (lot R-07)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque refait le calcul : sept indices qui doublent les chances mènent à 56 % ou à 11 % selon le départ, et le mal est oublié. La défense garde la pesée d'ensemble, sans le résultat.
+- **Critique, version 2 :** Augmenter n'est pas dépasser la moitié. Sept indices qui doublent chacun les chances font passer de 1 % à 56 %. Mais si l'on part de 0,1 %, ils mènent à 11 % seulement. Tout dépend donc du point de départ, que personne ne sait mesurer. Ensuite, la liste ne retient que ce qui va dans le bon sens. Une enquête honnête compte aussi le mal ou le silence de Dieu : un seul indice contraire qui divise les chances par dix ramène 56 % à 11 %. Enfin, ces indices peuvent dépendre les uns des autres, et on ne doit pas les compter deux fois. Dire « on trouve que Dieu est plus probable que non » présente comme un résultat ce qui a été mis au départ. L'idée d'un faisceau reste bonne ; c'est la conclusion chiffrée qui ne suit pas.
+- **Réplique, version 2 :** Ne pas avoir de chiffre exact n'interdit pas de peser. Un historien ou un juge le fait souvent : il se demande si chaque indice est plus attendu dans une hypothèse que dans l'autre, puis il regarde l'ensemble. Réfuter un indice à la fois, en disant qu'il ne prouve rien seul, passe donc à côté de l'argument. Il faut bien sûr mettre aussi le mal et le silence de Dieu dans la balance, et ne pas compter deux fois des indices liés. Même un critique comme Paul Draper note que son argument n'a pas besoin de nier toute force aux faits cités par les croyants : il suffit que d'autres faits la compensent. Le débat porte alors sur le poids de chaque côté. L'argument justifie cette pesée d'ensemble ; il ne la gagne pas d'avance.
+- **Attaque tentée :** Que chaque indice augmente les chances de Dieu ne dit pas qu'elles dépassent une sur deux ; et la liste oublie les indices contraires, dont le mal. (type : logique, force : decisive)
+- **Défense tentée :** Des indices faibles peuvent devenir forts ensemble. L'existence d'un monde, ses lois régulières, des êtres conscients et capables de morale sont, selon Swinburne, plus attendus si Dieu existe que s'il n'existe pas. Chacun élève alors sa probabilité. On ne peut pas donner un chiffre exact, mais l'ensemble compte plus que chaque argument pris seul, et il faut le peser contre les indices contraires.
+- **Faits contrôlés :** Draper écrit que, pour défendre sa première prémisse, on n'est pas obligé de dénier toute force aux faits cités par les théologiens : on pourrait soutenir que des faits plus précis la compensent, au moins dans une mesure importante. Il présente cela comme une défense possible, sans examen complet, et ajoute que les théologiens ignorent d'ordinaire ces faits. [imprécis]
+- **Motif de Claude :** Additionner des indices est légitime, mais dépasser une chance sur deux dépend du point de départ et des indices contraires, laissés hors de la liste. La pesée d'ensemble reste valable, pas son résultat annoncé.
+- **Motif de Codex :** Même des indices tous favorables peuvent laisser la probabilité sous la moitié si elle part de très bas. La réplique défend leur examen commun sans établir le résultat une fois le mal et le silence de Dieu pris en compte.
+- **Sources ajoutées :** S-026
 
 ## P-023 Celui qui nie Dieu s'appuie déjà sur lui
 

@@ -18,9 +18,9 @@ tags: [recherche, dieu, dossier, contre]
 | O-026 | Des gens sincères ne croient pas, sans faute de leur part | Tient |
 | O-027 | La croyance en Dieu suit la carte du monde | Ouvert (version 2) |
 | O-028 | Que deviennent ceux qui n’ont jamais entendu parler de Jésus ? | Tient |
-| O-029 | S’il existait, Dieu pourrait se montrer clairement | Ouvert |
+| O-029 | S’il existait, Dieu pourrait se montrer clairement | Ouvert (version 2) |
 | O-030 | Dieu se tait même pour ceux qui le cherchent de tout leur cœur | Affaibli (version 2) |
-| O-031 | Les premiers humains n’avaient pas l’idée d’un Dieu unique | Ouvert |
+| O-031 | Les premiers humains n’avaient pas l’idée d’un Dieu unique | Affaibli (version 2) |
 | O-032 | Les religions se contredisent, donc elles sont sans doute toutes fausses | Affaibli |
 | O-033 | Des gens aussi intelligents et honnêtes que vous pensent le contraire | Affaibli (version 2) |
 | O-034 | « Vous êtes déjà athée de tous les autres dieux, j’en retire un de plus » | Affaibli |
@@ -102,7 +102,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-029 S’il existait, Dieu pourrait se montrer clairement
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu tout-puissant qui veut que les humains sachent qu’il existe
 - **L'objection** (Argument courant ; formes proches chez Theodore Drange et J. L. Schellenberg) : Un Dieu tout-puissant pourrait se faire connaître sans ambiguïté : une voix entendue par tous, un message inscrit dans le ciel, des signes publics et répétés. S’il veut être connu, cela ne lui coûterait rien. Or nous avons des textes anciens, des témoignages et des expériences privées. L’une des rares recherches directes, celle d’un message caché dans la plus vieille lumière de l’univers, n’a rien trouvé d’évident. Cette discrétion s’explique plus simplement s’il n’y a personne.
@@ -113,6 +113,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Des signes plus clairs pourraient informer sans forcer l’amour. Leur absence pèse selon la priorité qu’un tel Dieu donnerait à une reconnaissance publique par rapport à ses autres buts.
 - **Entendu dans :** [V-03 à 27:11](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=1631s), [V-09 à 7:51](https://www.youtube.com/watch?v=TSyYf_Kokos&t=471s), [V-09 à 12:16](https://www.youtube.com/watch?v=TSyYf_Kokos&t=736s), [V-09 à 12:36](https://www.youtube.com/watch?v=TSyYf_Kokos&t=756s), [V-09 à 17:06](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1026s)
 - **Sources :** S-185, S-134, S-136
+
+### O-029, version 2 (lot R-07)
+
+**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque dit qu'un signe absent ne compte que si on l'attendait. La défense répond par l'Exode : voir n'a pas empêché le veau d'or, donc la clarté ne force personne.
+- **Réponse, version 2 :** L'absence d'un signe ne compte que si ce signe était attendu. Or aucune religion n'annonçait un message codé dans la plus vieille lumière de l'univers : ne rien y trouver n'apprend presque rien. Ensuite, « cela ne lui coûterait rien » suppose que Dieu veut surtout être reconnu comme un fait. Les religions parlent plutôt d'une personne à transformer, et l'on peut savoir que quelqu'un existe sans que cela change rien. Dieu peut aussi vouloir passer par des humains, pour les associer à son œuvre. Un prodige prouverait d'ailleurs une puissance, pas forcément Dieu. Il faut pourtant l'admettre : dire qu'un signe clair supprimerait la liberté est faible, car dans la Bible des témoins de prodiges se révoltent. Un peu plus de clarté semble donc possible, et c'est la vraie force de l'objection.
+- **Réplique, version 2 :** On n'aime pas quelqu'un parce qu'on sait qu'il existe ; mais il est difficile de l'aimer sans le savoir. La clarté est donc une aide, pas une contrainte. Le récit de l'Exode va dans ce sens : le peuple voit la mer s'ouvrir, il craint Dieu et croit en lui ; un peu plus loin, il se fabrique un veau d'or. Voir n'a pas empêché de se détourner. Il est vrai qu'un prodige pourrait toujours s'expliquer autrement. Mais l'argument ne demande pas une certitude totale, ni un ciel qui parle : il existe beaucoup de degrés entre cela et le doute de ceux qui cherchent honnêtement. Si la relation est le but, un peu plus de lumière pour ceux qui la demandent la servirait.
+- **Attaque tentée :** « S'il veut être connu, cela ne lui coûterait rien » suppose que Dieu n'a pas d'autre but que d'être reconnu. Et l'exemple du ciel n'a pas de poids : personne n'avait annoncé un message là. (type : logique, force : moyenne)
+- **Défense tentée :** Un Dieu tout-puissant qui veut être connu pourrait donner des signes plus clairs que ceux que nous avons, sans forcer personne à l'aimer. La Bible elle-même raconte des signes éclatants suivis de révoltes : la clarté n'y supprime pas la liberté. Que des chercheurs sincères restent dans le doute est donc surprenant si ce Dieu existe, et banal s'il n'existe pas.
+- **Faits contrôlés :** Hippke teste l'idée proposée par Hsu et Zee en 2006 : chercher un message dans le fond diffus cosmologique. Il n'y trouve pas de message ayant un sens, et publie la suite de bits pour que chacun puisse l'examiner. [exact] ; Après la traversée de la mer, le peuple craint l'Éternel et croit en lui et en Moïse (Exode 14.31). [exact]
+- **Motif de Claude :** Un message caché dans la lumière fossile n'était pas attendu, et un prodige public ne crée pas forcément la relation cherchée. Reste une version plus modeste : un peu plus de clarté aiderait ceux qui cherchent sans forcer personne.
+- **Motif de Codex :** Le silence du fond cosmique pèse peu, mais un signe plus clair aiderait celui qui cherche sans l’obliger à aimer. Les deux lectures divergent sur la valeur que Dieu pourrait accorder à une découverte par l’intermédiaire d’autres humains.
+- **Sources ajoutées :** S-136, S-3092
 
 ## O-030 Dieu se tait même pour ceux qui le cherchent de tout leur cœur
 
@@ -146,7 +160,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-031 Les premiers humains n’avaient pas l’idée d’un Dieu unique
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu unique et aimant qui aurait voulu une relation consciente avec les humains dès le début
 - **L'objection** (Jason Marsh, 2013) : Une reconstitution fondée sur 33 sociétés de chasseurs-cueilleurs place l’animisme, l’idée que la nature est animée par des esprits, à la racine des religions. Un dieu créateur suprême n’apparaît que dans 39 % de ces sociétés, et un créateur actif dans la vie des hommes dans 15 %. Pendant des dizaines de milliers d’années, des humains n’auraient donc pas cru en Dieu, faute d’en avoir l’idée, et sans rien refuser. Un Dieu qui veut être connu de tous n’aurait pas fait des esprits aussi mal orientés.
@@ -158,6 +172,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-27 à 46:37](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2797s)
 - **Textes traduits depuis un témoin ancien :** L-080 (Hymne au temple de Kesh (ETCSL 4.80.2), lignes 1 à 9). Voir [[Traductions_Passages]]
 - **Sources :** S-185, S-190, S-196
+
+### O-031, version 2 (lot R-06)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque rappelle que l'étude porte sur 33 sociétés modernes et que l'auteur ne tranche pas pour un dieu créateur ancien. La défense vise un Dieu qui cherche une relation, pas un créateur lointain.
+- **Réponse, version 2 :** Les 39 % et 15 % décrivent 33 sociétés connues à l'époque moderne. Ils ne disent pas quelle part des humains ignorait Dieu il y a 50 000 ans. Pour remonter si loin, les auteurs font un calcul sur un arbre de parenté entre peuples ; aucune croyance n'est lue directement. Ils concluent à l'absence de dieux actifs chez les premiers humains, mais ne tranchent pas pour un dieu créateur. L'argument va donc trop vite quand il parle d'humains sans aucune idée de Dieu. Sa dernière étape est aussi discutable : un Dieu patient peut se faire connaître par étapes et juger chacun selon ce qu'il pouvait savoir. La difficulté demeure pour ceux qui attendent une relation claire avec Dieu dès le début.
+- **Réplique, version 2 :** L'étude laisse ouverte la présence d'un dieu créateur très ancien, mais d'un créateur qui n'agit pas dans la vie des hommes. Or l'objection vise un Dieu qui cherche une relation. Il est vrai que la reconstitution est indirecte ; mais elle va dans le sens de ce que l'on observe : dans les sociétés étudiées, un créateur actif n'apparaît que dans 15 % des cas. Dire que Dieu jugera avec indulgence ceux qui ne pouvaient pas le connaître répond à une question de justice. Cela ne répond pas à la question posée : pourquoi un Dieu qui désire être connu aurait-il laissé des générations sans même l'idée de lui ? Le croyant peut l'expliquer par un but caché, mais ce n'est pas ce qu'on attendait au départ.
+- **Attaque tentée :** Les pourcentages décrivent 33 sociétés étudiées à l'époque moderne ; ils ne mesurent pas ce que tous les humains ont cru pendant des dizaines de milliers d'années. (type : fait, force : moyenne)
+- **Défense tentée :** Une étude de 33 sociétés de chasseurs-cueilleurs conclut que des dieux ou des ancêtres actifs dans la vie des hommes étaient absents chez les premiers humains. Si c'est exact, beaucoup d'humains n'ont pas connu un Dieu proche, faute de l'idée et sans rien refuser. Cela s'accorde mal avec un Dieu qui voudrait dès le début une relation consciente avec chacun. C'est un indice, pas une preuve.
+- **Faits contrôlés :** D'après la reconstruction des auteurs, les ancêtres actifs et les grands dieux actifs dans les affaires humaines étaient absents chez l'ancêtre commun des chasseurs-cueilleurs actuels. « Actifs » vaut pour les deux : le culte des ancêtres en général et l'idée d'un dieu créateur restent indécis. Pour les ancêtres actifs, l'absence n'est statistiquement nette que sur l'un des deux arbres utilisés. [imprécis] ; L'étude conclut, d'après ses reconstructions, à l'absence d'ancêtres ou de grands dieux actifs dans les affaires humaines chez les premiers humains, c'est-à-dire chez l'ancêtre commun des chasseurs-cueilleurs actuels. C'est un calcul fait à partir de 33 sociétés, pas une observation. [exact] ; Sur la croyance en un créateur unique et inactif, les résultats sont indécis : une méthode (maximum de vraisemblance) ne tranche pas, l'autre (parcimonie) conclut à l'absence. Les auteurs parlent d'une présence « possible ». Dans leur échantillon de 33 sociétés, 39 % ont un grand dieu et 15 % un grand dieu actif. [imprécis]
+- **Motif de Claude :** Les pourcentages portent sur 33 sociétés modernes et la reconstitution ne tranche pas pour un dieu créateur : « faute d'en avoir l'idée » va trop loin. Reste la question d'une relation claire apparemment absente au début.
+- **Motif de Codex :** La reconstitution concerne surtout l’absence d’un créateur actif et laisse ouverte l’idée ancienne d’un créateur. Elle pose donc une difficulté pour la relation attendue dès le début, sans établir des millénaires d’ignorance de toute idée de Dieu.
+- **Sources ajoutées :** S-190, S-3086
 
 ## O-032 Les religions se contredisent, donc elles sont sans doute toutes fausses
 

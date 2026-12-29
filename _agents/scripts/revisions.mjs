@@ -13,6 +13,7 @@
  *   node revisions.mjs verifier [R-01]              contrôle la forme des lots de révision
  *   node revisions.mjs a_juger R-01                 mêle les versions 2 à 10 témoins, sous des codes
  *   node revisions.mjs juge <a_juger.json> <avis.json>   contrôle un fichier d'avis
+ *   node revisions.mjs page                         réécrit les tableaux de Revisions_des_Arguments.md (aussi lancé par dossier.mjs fiches)
  *   node revisions.mjs bilan                        verdicts des versions 2, stabilité des juges sur les témoins
  *
  * Données : data/revisions/. Un lot R-NN.json contient les tentatives et les versions 2 ;
@@ -273,6 +274,29 @@ export function bilan() {
   return { entrees, temoins, stabilite, fragile };
 }
 
+const NOM = { refute: 'Réfuté', affaibli: 'Affaibli', ouvert: 'Ouvert', tient: 'Tient', litige: 'Désaccord' };
+const DEBUT = '<!-- revisions : écrit par revisions.mjs, ne pas modifier -->', FIN = '<!-- fin des revisions -->';
+export function page() {
+  const f = resolve(racine, '01_Epistemologie_et_Limites/Dossier_Dieu/Revisions_des_Arguments.md');
+  const b = bilan(), titre = new Map(args().map(e => [e.id, e.titre])), v = version1();
+  const faits = b.entrees.flatMap(e => e.controles ?? []), n = k => faits.filter(x => x.constat === k).length, pct = x => Math.round(100 * x) + ' %';
+  const changes = b.entrees.filter(e => e.change), restent = b.entrees.filter(e => e.verdict && !e.change);
+  const compte = (camp, get) => ['refute', 'affaibli', 'ouvert', 'tient', 'litige'].map(k => v.filter(e => e.sens === camp && get(e) === k).length).join(' | ');
+  const r2 = new Map(b.entrees.map(e => [e.id, e.verdict])), vigueur = e => r2.get(e.id) ?? e.verdict;
+  const ligne = e => `| ${e.id} | ${titre.get(e.id)} | ${NOM[e.avant]} | ${e.verdict ? NOM[e.verdict] : 'à juger'} | ${e.resume} |`;
+  const texte = [DEBUT, '', `**${b.entrees.length} tentatives : ${changes.length} verdicts changent, ${restent.length} résistent.** ${changes.filter(e => e.verdict === 'refute').length} argument nouvellement réfuté par les deux juges.`, '',
+    '| | Réfuté | Affaibli | Ouvert | Tient | Désaccord |', '| :--- | ---: | ---: | ---: | ---: | ---: |',
+    `| Contre Dieu, version 1 | ${compte('contre', e => e.verdict)} |`, `| Contre Dieu, en vigueur | ${compte('contre', vigueur)} |`,
+    `| Pour Dieu, version 1 | ${compte('pour', e => e.verdict)} |`, `| Pour Dieu, en vigueur | ${compte('pour', vigueur)} |`, '',
+    `Faits contrôlés à la source : ${faits.length}, dont ${n('exact')} exacts, ${n('imprecis')} imprécis (réécrits plus justement ou laissés de côté), ${n('faux')} faux, ${n('non_verifiable')} non vérifiables.`, '',
+    `Témoins : Claude redonne son propre verdict dans ${pct(b.stabilite.claude)} des cas (${b.temoins.claude.length} témoins), Codex dans ${pct(b.stabilite.codex)}. ${b.fragile ? 'Sous 80 % : les changements sont fragiles.' : 'Au-dessus du seuil de 80 % fixé d’avance.'}`, '',
+    '### Ce qui a changé', '', '| Réf. | Argument | Avant | Après | Ce qui a été tenté |', '| :--- | :--- | :--- | :--- | :--- |', ...changes.map(ligne), '',
+    '### Ce qui a résisté', '', '| Réf. | Argument | Avant | Après | Ce qui a été tenté |', '| :--- | :--- | :--- | :--- | :--- |', ...restent.map(ligne), '', FIN].join('\n');
+  const s = readFileSync(f, 'utf8').replace(/\r\n/g, '\n'), i = s.indexOf(DEBUT), j = s.indexOf(FIN);
+  if (i < 0 || j < i) throw new Error('repères absents de Revisions_des_Arguments.md');
+  writeFileSync(f, s.slice(0, i) + texte + s.slice(j + FIN.length));
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const [cmd, x, y, ...reste] = process.argv.slice(2);
   const rendre = e => { e.forEach(m => console.log(m)); console.log(e.length ? e.length + ' erreur(s)' : 'OK'); process.exitCode = e.length ? 1 : 0; };
@@ -280,6 +304,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   else if (cmd === 'integrer') integrer();
   else if (cmd === 'nouvelles') nouvelles(x);
   else if (cmd === 'integrer_nouvelles') integrerNouvelles(x);
+  else if (cmd === 'page') page();
   else if (cmd === 'file') console.log(file().join(' '));
   else if (cmd === 'dossier') dossierLot(x, [y, ...reste]);
   else if (cmd === 'faits') faits(x);

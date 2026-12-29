@@ -16,22 +16,22 @@ tags: [recherche, dieu, dossier, contre]
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
 | O-151 | C'est au croyant de prouver : la théière de Russell | Affaibli |
-| O-152 | Aucune preuve de Dieu, donc Dieu n'existe pas | Ouvert |
+| O-152 | Aucune preuve de Dieu, donc Dieu n'existe pas | Ouvert (version 2) |
 | O-153 | Une affirmation extraordinaire demande des preuves extraordinaires | Affaibli (version 2) |
 | O-154 | Dieu est irréfutable, donc vide : le jardinier invisible et ses parodies | Affaibli |
-| O-155 | Dieu est une hypothèse inutile : le rasoir d'Ockham | Ouvert |
+| O-155 | Dieu est une hypothèse inutile : le rasoir d'Ockham | Ouvert (version 2) |
 | O-156 | Le mot « Dieu » n'a aucun sens : le positivisme logique | Réfuté |
 | O-157 | Et qui a créé Dieu ? | Affaibli |
 | O-158 | La foi, c'est croire sans preuve | Affaibli |
 | O-159 | Des gens aussi compétents pensent le contraire | Affaibli (version 2) |
-| O-160 | Le pari de Pascal marche pour n'importe quel dieu | Tient |
+| O-160 | Le pari de Pascal marche pour n'importe quel dieu | Tient (version 2) |
 | O-161 | Le dilemme d'Euthyphron | Affaibli |
 | O-162 | Le bien et le mal existent très bien sans Dieu | Tient (version 2) |
 | O-163 | Une morale de carotte et de bâton | Affaibli (version 2) |
 | O-164 | Les croyants ne sont pas meilleurs que les autres | Tient |
 | O-165 | Adorer un Dieu, c'est renoncer à juger par soi-même | Affaibli |
 | O-166 | La religion est la cause de la plupart des guerres | Réfuté |
-| O-167 | Croisades, Inquisition, bûchers : on a tué au nom de Dieu | Tient |
+| O-167 | Croisades, Inquisition, bûchers : on a tué au nom de Dieu | Ouvert (version 2) |
 | O-168 | L'Église contre la science : l'affaire Galilée | Affaibli |
 | O-169 | L'Église enseignait la Terre plate et a tué Hypatie pour sa science | Réfuté |
 | O-170 | Les Églises ont justifié l'esclavage | Tient |
@@ -58,7 +58,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-152 Aucune preuve de Dieu, donc Dieu n'existe pas
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu qui agit dans le monde et veut être connu
 - **L'objection** (Robert McLaughlin (1984) ; argument nommé « l'argument de l'absence d'arguments » par Gary Gutting (2013)) : L'absence de preuve compte quand on devrait en trouver une. Si l'on annonce un éléphant dans la pièce et qu'on ne voit rien, on conclut qu'il n'y est pas. Un Dieu qui agit et veut être connu devrait laisser des traces claires. On n'en trouve pas, donc il n'existe probablement pas.
@@ -69,6 +69,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Le désir divin d’être connu rend plausible l’attente de signes accessibles. Leur degré de clarté attendu et la valeur des indices disponibles restent disputés.
 - **Entendu dans :** [V-03 à 16:06](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=966s), [V-07 à 3:20](https://www.youtube.com/watch?v=kV319mkU8W8&t=200s), [V-09 à 2:43](https://www.youtube.com/watch?v=TSyYf_Kokos&t=163s), [V-09 à 12:36](https://www.youtube.com/watch?v=TSyYf_Kokos&t=756s), [V-10 à 2:26](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=146s), [V-10 à 3:00](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=180s), [V-18 à 26:32](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1592s), [V-18 à 1:08:11](https://www.youtube.com/watch?v=eiurNQntyqQ&t=4091s), [V-23 à 3:48](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=228s), [V-23 à 7:52](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=472s), [V-23 à 15:44](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=944s)
 - **Sources :** S-026, S-154
+
+### O-152, version 2 (lot R-06)
+
+**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque montre que tout dépend du signe que l'on attendait. La défense s'appuie sur des religions qui annoncent un Dieu désireux d'être connu. Le titre reste trop fort.
+- **Réponse, version 2 :** Le principe est bon, mais l'exemple de l'éléphant triche un peu : nous savons exactement ce qu'un éléphant ferait voir. Pour Dieu, c'est la question. Partons d'une chance sur deux. S'il devait laisser une preuve claire dans 90 % des cas, ne rien trouver le fait tomber à 9 %. S'il n'avait aucune raison d'en laisser, on reste à 50 %. Le résultat dépend donc du chiffre choisi. De plus, « on n'en trouve pas » est contesté : les croyants citent des indices, discutables mais pas inexistants. Dire qu'ils sont mauvais demande de les examiner un par un. L'argument pèse surtout contre un Dieu qui voudrait une preuve évidente pour tous ; il ne dit presque rien d'un créateur discret.
+- **Réplique, version 2 :** L'attente ne vient pas de l'incroyant : ce sont les grandes religions qui présentent un Dieu désireux d'être connu. Il est donc juste de demander des signes à la mesure de ce désir. Des indices existent peut-être, mais ils sont si discutés que des gens de bonne foi n'y voient rien. Or la croyance varie énormément selon le pays de naissance. Le philosophe Stephen Maitzen remarque que des explications par le cœur ou l'attitude de chacun s'accordent mal avec cette carte : les dispositions intérieures ne se regroupent pas par pays. L'argument dit seulement ceci : le Dieu qui veut être connu de tous devient moins probable tant que beaucoup le cherchent sans le trouver.
+- **Attaque tentée :** Tout repose sur une prémisse non prouvée : qu'un Dieu qui veut être connu laisserait des traces claires, et que rien de ce qu'on cite n'en est une. (type : logique, force : moyenne)
+- **Défense tentée :** L'absence d'un indice compte quand on devrait le trouver. Un Dieu qui agit dans le monde et veut être connu de tous devrait laisser des signes que chacun puisse reconnaître. Or des personnes sincères cherchent et n'en trouvent pas. Cette absence rend un tel Dieu moins probable. Elle ne dit rien d'un créateur lointain, et ne vaut pas preuve d'inexistence.
+- **Faits contrôlés :** Maitzen soutient que les explications par les motifs et attitudes des individus, même si on les accorde, n'expliquent pas la répartition géographique de la croyance : ces attitudes ne sont pas vingt fois plus fréquentes en Thaïlande qu'en Arabie saoudite. Il compare au moins 95 % de théistes en Arabie saoudite à au plus 5 % en Thaïlande, « si ces chiffres sont à peu près exacts ». [exact]
+- **Motif de Claude :** L'absence de trace ne pèse qu'à la mesure de ce qu'on attendait, et cette attente n'est pas chiffrable comme pour un éléphant. L'argument abaisse la probabilité d'un Dieu voulant être évident pour tous, sans établir son inexistence.
+- **Motif de Codex :** Les écarts entre pays et les recherches sincères restées vaines surprennent si Dieu veut rendre sa présence reconnaissable à chacun. Le poids de ces absences dépend de la clarté des signes que ce désir devrait entraîner.
+- **Sources ajoutées :** S-185
 
 ## O-153 Une affirmation extraordinaire demande des preuves extraordinaires
 
@@ -116,7 +130,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-155 Dieu est une hypothèse inutile : le rasoir d'Ockham
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Dieu présenté comme explication du monde
 - **L'objection** (Très courant chez les athées modernes ; déjà formulé comme objection par Thomas d'Aquin (XIIIe siècle)) : Entre deux explications qui marchent aussi bien, on garde celle qui suppose le moins de choses. C'est le « rasoir d'Ockham ». La nature suffit à expliquer ce qu'on observe. Dieu ajoute un être immense et invisible sans rien expliquer de plus : il est de trop.
@@ -128,6 +142,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. Le rasoir est une bonne règle, mais « la nature suffit » est justement ce que le croyant conteste, pour l'existence du monde et de ses lois. Savoir s'il vaut mieux s'arrêter à l'univers ou à Dieu reste disputé.
 - **Entendu dans :** [V-19 à 8:19](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=499s), [V-27 à 26:36](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1596s)
 - **Sources :** S-313, S-326, S-026, S-025
+
+### O-155, version 2 (lot R-07)
+
+**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque dit que « la nature suffit » est affirmé, pas montré. La défense limite le rasoir à la charge de la preuve.
+- **Réponse, version 2 :** Le rasoir se sort après avoir montré que deux explications marchent aussi bien. Ici, cette égalité est affirmée dès le départ : « la nature suffit ». Or c'est justement la question. La nature explique ce qui se passe dans l'univers ; le croyant demande pourquoi il existe un univers avec ces lois. On peut répondre que cette question n'a pas de réponse, mais il faut le défendre, et le rasoir ne le fait pas. Ensuite, « de trop » ne veut pas dire « inexistant ». Le philosophe Elliott Sober distingue ne pas affirmer une chose, ce que le rasoir conseille, et la nier, ce qui demande plus. L'argument touche bien celui qui se sert de Dieu pour expliquer un orage ; il n'atteint pas encore une cause de l'ensemble.
+- **Réplique, version 2 :** Le rasoir ne prouve pas l'absence de Dieu, c'est exact. Il fixe qui doit apporter une raison : celui qui ajoute un être. Sur l'existence du monde, le croyant propose bien une raison. Mais une bonne explication doit dire pourquoi ce fait plutôt qu'un autre. Or, si Dieu est libre et que ses raisons nous échappent, « Dieu l'a voulu » irait aussi bien avec un autre monde, ou avec aucun. On arrive alors, des deux côtés, à un point qu'on n'explique plus : l'univers pour l'un, Dieu et son choix pour l'autre. Le croyant dit que Dieu existe nécessairement ; c'est justement ce qu'il faudrait montrer. En attendant, s'arrêter au monde que nous connaissons déjà suppose moins.
+- **Attaque tentée :** « La nature suffit » et « sans rien expliquer de plus » sont affirmés sans preuve, alors que c'est tout le désaccord. (type : logique, force : forte)
+- **Défense tentée :** On n'ajoute pas un être à sa liste sans raison. Les explications naturelles rendent compte d'une grande part de ce qu'on attribuait à Dieu. Pour ce qui reste, comme l'existence du monde, dire « Dieu » déplace la question : pourquoi ce Dieu, et pourquoi ce monde ? Tant qu'il n'apporte pas une explication meilleure, on n'a pas de raison de l'affirmer.
+- **Faits contrôlés :** Selon Baker, Sober distingue un rasoir agnostique et un rasoir athée. Le second demande de nier l'existence d'une chose en l'absence de tout indice sérieux en sa faveur, et non dans tous les cas. [imprécis] ; Sober distingue un rasoir agnostique et un rasoir athée. Baker cite cette distinction pour montrer que le calcul des probabilités ne justifie pas à lui seul la négation : l'article ne dit pas lequel des deux rasoirs est le bon. « Ne pas affirmer n'est pas nier » est une conséquence tirée par la défense, pas une phrase de la source. [imprécis]
+- **Motif de Claude :** « La nature suffit » suppose réglée la question de savoir pourquoi il y a une nature, et « de trop » ne signifie pas « inexistant ». Le rasoir laisse seulement la charge de la preuve à celui qui ajoute Dieu.
+- **Motif de Codex :** Le désaccord porte sur ce que le choix d’un créateur explique. Il peut rendre compte de l’existence d’un monde aux yeux du croyant, tandis que son absence de raison connue de choisir ce monde laisse au critique un fait inexpliqué de plus.
+- **Sources ajoutées :** S-313
 
 ## O-156 Le mot « Dieu » n'a aucun sens : le positivisme logique
 
@@ -204,7 +232,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-160 Le pari de Pascal marche pour n'importe quel dieu
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Le pari de Pascal présenté comme raison suffisante de devenir chrétien, pas l'existence de Dieu
 - **L'objection** (Denis Diderot (1746), J. L. Mackie (1982)) : Pascal dit : pariez sur Dieu, la mise est limitée et le gain infini. Mais le même calcul vaut pour tout dieu qui promettrait un bonheur infini : un imam raisonnerait tout aussi bien ainsi, notait Diderot. Ces dieux se contredisent, et certains pourraient punir le mauvais pari. Le pari ne dit donc pas en quoi croire.
@@ -216,6 +244,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-20 à 18:31](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1111s), [V-20 à 21:54](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1314s)
 - **Textes traduits depuis un témoin ancien :** L-059 (Bhagavad-Gita 9, 23 et 9, 29). Voir [[Traductions_Passages]]
 - **Sources :** S-317
+
+### O-160, version 2 (lot R-07)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Tentative sans succès contre le pari pris seul. La défense ajoute un défaut interne : à gain infini, tirer à pile ou face vaut autant que parier.
+- **Réponse, version 2 :** L'objection vise le pari tout seul, et là elle porte. Mais Pascal ne le présentait pas ainsi. Dans le même texte, on lui demande s'il existe un moyen de voir « le dessous du jeu » ; il répond : « Oui, l'Écriture et le reste ». Le pari doit donc pousser à chercher, et d'autres raisons doivent dire où. On peut aussi trier les dieux : à gain infini égal, on choisit le plus probable, ce qui écarte les dieux inventés pour l'occasion. Cette réponse a un coût clair : ce sont alors les preuves qui départagent les religions, et non le pari. L'argument de Diderot et Mackie garde donc raison sur son point précis. Il ne montre pas que le pari est inutile à celui qui hésite déjà entre une seule foi et aucune.
+- **Réplique, version 2 :** Choisir la religion la plus probable est raisonnable. Mais c'est alors l'examen des preuves qui désigne la religion, et non le pari, alors que Pascal écrit qu'ici la raison ne peut rien décider. Le calcul a aussi un défaut interne. Si le gain est infini, jouer sa décision à pile ou face donne la même moyenne que parier tout de suite : la moitié de l'infini est encore l'infini. La règle qui devait nous obliger met donc presque toutes les conduites à égalité. Ajouter « choisis ce qui rend le gain le plus probable » est sensé, mais c'est une règle de plus. Le pari garde une valeur : il rappelle que l'enjeu mérite qu'on cherche. Il ne dit pas ce qu'on trouvera.
+- **Attaque tentée :** Pas d'erreur décisive : contre un pari présenté comme suffisant, l'objection tient. Une date est à corriger : la phrase de Diderot vient de l'Addition aux Pensées philosophiques, publiée en 1770, pas des Pensées de 1746. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Le pari de Pascal promet un gain infini à qui mise sur Dieu. Mais tout dieu qui promet un bonheur infini donne le même calcul, et ces dieux demandent des choses incompatibles. Pour en choisir un, il faut d'autres raisons que le pari. Seul, il ne peut donc pas conduire au christianisme, ni à aucune religion précise.
+- **Faits contrôlés :** La phrase « Un iman en peut dire tout autant que Pascal » est au numéro LIX de l'Addition aux Pensées philosophiques dans l'édition Assézat (1875). L'Addition a paru en 1770, mais Naigeon dit cette première version incomplète et modifiée, et donne ensuite le texte du manuscrit. La page ne dit pas si cette phrase figurait déjà en 1770. [imprécis] ; Diderot notait qu'un imam pourrait raisonner tout aussi bien de cette façon. Hájek date la phrase de 1746 ; elle se trouve en fait dans l'Addition aux Pensées philosophiques, publiée à partir de 1770. Ne pas reprendre la date de 1746. [exact]
+- **Motif de Claude :** La cible est le pari comme raison suffisante de devenir chrétien : un gain infini promis par plusieurs dieux ne départage rien. Trier par probabilité ou renvoyer à l'Écriture revient à chercher d'autres raisons que le pari.
+- **Motif de Codex :** Plusieurs religions peuvent promettre le même gain infini pour des choix incompatibles. Les départager par les Écritures ou par d’autres preuves exige déjà une raison de choisir que le pari seul ne fournit pas.
+- **Sources ajoutées :** S-3095, S-353
 
 ## O-161 Le dilemme d'Euthyphron
 
@@ -337,7 +379,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-167 Croisades, Inquisition, bûchers : on a tué au nom de Dieu
 
-**Verdict :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
 
 - **Vise :** La prétention des Églises à être guidées par Dieu, pas l'existence de Dieu
 - **L'objection** (Voltaire (XVIIIe siècle) et la critique moderne des Églises) : Pendant des siècles, des chrétiens ont tué et torturé en disant obéir à Dieu, avec l'accord de papes et de théologiens. Ce n'étaient pas des dérapages isolés, mais des institutions avec leurs juges et leurs règles. Une Église guidée par un Dieu d'amour ne devrait pas produire cela.
@@ -349,6 +391,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. Les faits sont établis, et comparer avec d'autres crimes ne répond pas au reproche. Mais tout dépend de ce que « guidée par Dieu » promet : beaucoup de croyants y voient une aide sur l'essentiel, pas une garantie contre les fautes graves, ce que le critique juge trop commode.
 - **Entendu dans :** [V-09 à 4:24](https://www.youtube.com/watch?v=TSyYf_Kokos&t=264s), [V-09 à 44:12](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2652s), [V-09 à 52:26](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3146s), [V-09 à 1:09:15](https://www.youtube.com/watch?v=TSyYf_Kokos&t=4155s), [V-18 à 31:04](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1864s), [V-19 à 7:18](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=438s)
 - **Sources :** S-334, S-323
+
+### O-167, version 2 (lot R-07)
+
+**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il change.
+
+- **Résumé de la tentative :** Tentative sans succès : l'argument sort renforcé par la bulle de 1520, où Léon X rejette l'idée que brûler les hérétiques soit contraire à l'Esprit.
+- **Réponse, version 2 :** Les faits sont réels, même s'ils sont souvent grossis : pour l'Inquisition espagnole, les archives de 1540 à 1700 donnent 826 exécutions pour 44 674 procès, pas des millions. La meilleure critique porte sur le mot « guidée ». Les Églises ne disent pas que leurs chefs sont sans faute : le Catéchisme catholique affirme que tous, ministres compris, sont pécheurs. Un guide peut être bon et mal suivi. Mais cette défense a une limite sérieuse. En 1520, le pape Léon X a condamné la phrase de Luther selon laquelle brûler les hérétiques est contraire à la volonté de l'Esprit. Il ne s'agissait donc pas seulement de fautes privées. L'objection garde sa force contre une Église qui se dit bien guidée ; elle ne prouve rien contre Dieu.
+- **Réplique, version 2 :** Réduire les chiffres est nécessaire, mais le nombre n'est pas le cœur du reproche. On ne parle pas seulement de chefs qui ont mal vécu : c'est une règle qui a été défendue. En 1520, dans la bulle Exsurge Domine, le pape Léon X rejette, parmi des thèses tirées de Luther, celle-ci : « Que des hérétiques soient brûlés est contre la volonté de l'Esprit. » Des chrétiens de l'époque voyaient donc le problème, et l'autorité leur a donné tort. Dire que Dieu guide l'Église sans empêcher ses fautes est possible. Mais si cette aide n'évite pas une erreur aussi grave, enseignée si haut, il devient difficile de s'en servir comme garantie morale. L'objection vise cette garantie. Elle ne dit pas que Dieu n'existe pas.
+- **Attaque tentée :** Pas d'erreur décisive contre la cible : ces violences étaient des institutions, et un pape a même condamné l'idée que brûler les hérétiques soit contraire à l'Esprit. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Des papes, des conciles et des tribunaux d'Église ont approuvé que l'on punisse, et parfois brûle, des gens pour leurs croyances. En 1520, Léon X condamne même la phrase qui disait que brûler les hérétiques est contraire à la volonté de l'Esprit. Ce n'est pas la faute de quelques individus. Cela pèse contre une Église qui se présente comme un guide moral sûr, conduit par Dieu.
+- **Faits contrôlés :** En 1520, Léon X condamne la proposition 33, tirée de Luther : « Haereticos comburi est contra voluntatem Spiritus » (brûler les hérétiques est contre la volonté de l'Esprit). La condamnation est globale : les 41 propositions sont rejetées « respectivement » comme hérétiques, ou scandaleuses, ou fausses, ou choquantes, ou trompeuses. La bulle ne dit pas quel reproche vise la 33e. [exact] ; La bulle range parmi les « articles ou erreurs » condamnés la thèse 33, selon laquelle brûler les hérétiques est contre la volonté de l'Esprit. Elle condamne les thèses en bloc, sans dire laquelle est hérétique, fausse ou seulement scandaleuse. [exact]
+- **Motif de Claude :** Un guide peut être mal suivi, donc les violences ne suffisent pas à exclure toute conduite divine. Mais la condamnation de 1520 montre une faute enseignée au sommet, ce qui atteint l'Église prise comme garantie morale.
+- **Motif de Codex :** La condamnation d’une protestation contre les bûchers met en cause le jugement de l’autorité elle-même. La portée de l’objection dépend de ce qu’une Église guidée par Dieu devrait pouvoir éviter d’enseigner malgré les fautes de ses chefs.
+- **Sources ajoutées :** S-3094
 
 ## O-168 L'Église contre la science : l'affaire Galilée
 

@@ -19,7 +19,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-077 | Le Dieu bouche-trou recule à chaque découverte | Tient |
 | O-078 | La physique fait naître l'univers de rien, sans créateur | Affaibli |
 | O-079 | Un univers sans premier instant ne laisse aucune place à un créateur | Affaibli |
-| O-080 | La science n'a pas prouvé que l'univers a commencé | Tient |
+| O-080 | La science n'a pas prouvé que l'univers a commencé | Tient (version 2) |
 | O-081 | L'énergie totale de l'univers est nulle, il n'a rien coûté | Affaibli |
 | O-082 | Le multivers explique le réglage fin sans régleur | Affaibli (version 2) |
 | O-083 | Un univers immense et presque partout mortel n'est pas fait pour nous | Ouvert (version 2) |
@@ -31,14 +31,14 @@ tags: [recherche, dieu, dossier, contre]
 | O-089 | Le monde physique est fermé et l'énergie se conserve : Dieu ne peut pas agir | Affaibli |
 | O-090 | La conscience dépend du cerveau, donc l'âme ne survit pas | Tient |
 | O-091 | Le cerveau décide avant nous : ni libre arbitre, ni péché | Affaibli |
-| O-092 | La physique quantique montre des événements sans cause | Ouvert |
+| O-092 | La physique quantique montre des événements sans cause | Affaibli (version 2) |
 | O-093 | Les lois de la nature rendent les miracles impossibles | Affaibli |
 | O-094 | Les essais cliniques montrent que la prière ne guérit pas | Tient |
 | O-095 | Le dessein intelligent n'est pas une science | Tient |
 | O-096 | Genèse 1 contredit la cosmologie | Tient |
 | O-097 | La génétique exclut un couple unique et récent | Tient |
 | O-098 | L'intelligence artificielle montre que l'esprit n'a pas besoin d'âme | Affaibli |
-| O-099 | Le rasoir d'Ockham : un univers sans Dieu est plus simple | Ouvert |
+| O-099 | Le rasoir d'Ockham : un univers sans Dieu est plus simple | Ouvert (version 2) |
 | O-100 | La mort de l'univers contredit l'idée d'un but | Affaibli |
 
 ## O-076 La science se passe très bien de l'hypothèse Dieu
@@ -106,7 +106,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-080 La science n'a pas prouvé que l'univers a commencé
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'affirmation que la cosmologie a prouvé un commencement absolu de l'univers (argument du kalam)
 - **L'objection** (Sean Carroll, Graham Oppy ; nombreux cosmologistes) : L'argument du kalam dit : tout ce qui commence a une cause, l'univers a commencé, donc il a une cause. Or le Big Bang décrit un état très chaud et très dense il y a 13,8 milliards d'années, pas forcément le début de tout. Pour aller plus loin, il faudrait une théorie qui unisse gravitation et physique quantique, et aucune n'est encore confirmée. Plusieurs modèles étudiés prévoient un « avant », des cycles ou un passé sans début.
@@ -119,6 +119,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Textes traduits depuis un témoin ancien :** L-071 (Majjhima-Nikaya 63 (petit discours à Malunkyaputta), la flèche, vol. I p. 429-430) ; L-072 (Samyutta-Nikaya 15.1 (l’herbe et le bois), paragraphes 3 à 7, vol. II p. 178). Voir [[Traductions_Passages]]
 - **Affirmations remontées à leur origine :** F-01 (L'univers a eu un commencement). Voir [[Corpus_Affirmations]]
 - **Sources :** S-239, S-240, S-235
+
+### O-080, version 2 (lot R-07)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Tentative sans succès contre le mot « prouvé ». Vilenkin, cité en entier, dit « probablement », et la question reste ouverte en 2022.
+- **Réponse, version 2 :** L'argument a raison sur le mot « prouvé », mais il ne faut pas lui en faire dire plus. Citer des modèles sans début n'est pas montrer qu'ils fonctionnent. Le théorème de Borde, Guth et Vilenkin indique qu'un univers en expansion assez rapide ne peut pas être prolongé sans fin vers le passé, sans dépendre d'une condition sur l'énergie. Vilenkin en tire que l'univers a « probablement » commencé et juge qu'aucun modèle éternel viable n'est connu. D'autres physiciens contestent la portée du théorème. La science penche peut-être, elle ne tranche pas. Enfin, le kalam a aussi des arguments philosophiques contre un passé infini : cette objection ne les réfute pas. Elle retire au croyant une preuve scientifique, pas toute raison de penser à un début.
+- **Réplique, version 2 :** Il faut citer Vilenkin en entier. À la question d'un commencement, il répond : « probablement », et il ajoute qu'on n'a pas de modèle viable d'un univers éternel. C'est un avis sérieux en faveur d'un début. Ce n'est pas une preuve, et d'autres spécialistes le contestent : en 2022, Lesnefsky, Easson et Davies présentent des solutions sans limite dans le passé malgré une expansion moyenne positive, et jugent la question ouverte. Ces solutions sont mathématiques ; rien ne dit qu'elles décrivent notre univers. Le partisan du kalam peut donc dire qu'un commencement lui paraît plus probable. Il ne peut pas dire que la science l'a prouvé, et c'est cette affirmation que l'argument vise.
+- **Attaque tentée :** Pas d'erreur décisive : la cible est « la cosmologie a prouvé », et le principal auteur du théorème dit seulement « probablement ». (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** La cosmologie établit que l'univers observable était très chaud et très dense il y a environ 13,8 milliards d'années. Elle n'établit pas que toute réalité physique a commencé là. Le théorème le plus cité dépend de conditions, et sa portée est discutée. Celui qui dit « la science a prouvé que l'univers a commencé » affirme donc plus que ce que la science a montré.
+- **Faits contrôlés :** À la question d'un début de l'univers, Vilenkin répond : « probablement oui », et dit que nous n'avons aucun modèle viable d'univers éternel. Il ajoute que son théorème donne des raisons de croire qu'un tel modèle est impossible, mais ne dit rien de l'existence de Dieu. [exact] ; Vilenkin répond « probablement » et ajoute que nous n'avons pas de modèle viable d'un univers éternel : c'est l'état des connaissances. Que de tels modèles soient impossibles, il dit seulement que le théorème donne des raisons de le croire. Il précise que ce théorème ne dit rien de l'existence de Dieu. [imprécis]
+- **Motif de Claude :** L'argument vise seulement le mot « prouvé », et la réponse le lui accorde. Le théorème cité et le « probablement » de Vilenkin soutiennent un début sans l'établir, faute de théorie confirmée de la gravitation quantique.
+- **Motif de Codex :** Le théorème cité limite la prolongation vers le passé sous certaines conditions. Pour en tirer un début absolu, il faudrait encore exclure toute phase antérieure où ces conditions cesseraient de valoir.
+- **Sources ajoutées :** S-239
 
 ## O-081 L'énergie totale de l'univers est nulle, il n'a rien coûté
 
@@ -308,7 +322,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-092 La physique quantique montre des événements sans cause
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Le principe « tout ce qui commence a une cause », utilisé pour prouver Dieu
 - **L'objection** (Quentin Smith, 1993 ; Alexander Vilenkin) : Un atome radioactif se désintègre à un moment que rien ne fixe d'avance, selon la lecture courante de la mécanique quantique. On connaît la probabilité, mais il n'y a pas de raison pour cet instant plutôt qu'un autre. S'il existe des événements sans cause suffisante, l'univers peut en être un. Vilenkin l'écrit : la naissance quantique de l'univers n'a besoin d'aucune cause.
@@ -319,6 +333,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** La désintégration met en difficulté l’exigence d’une cause qui fixe chaque instant. Elle reste compatible avec une cause probabiliste et ne décrit pas le commencement de l’univers.
 - **Entendu dans :** [V-09 à 20:54](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1254s), [V-18 à 6:09](https://www.youtube.com/watch?v=eiurNQntyqQ&t=369s), [V-20 à 12:01](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=721s)
 - **Sources :** S-025, S-239
+
+### O-092, version 2 (lot R-06)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque sépare « sans cause suffisante » et « sans cause ». La défense retire seulement au principe de causalité son caractère d'évidence.
+- **Réponse, version 2 :** L'argument glisse de « sans cause suffisante » à « sans cause ». L'atome et les lois physiques existent avant la désintégration et fixent sa probabilité. On peut donc parler d'une cause qui rend l'effet possible sans choisir l'instant. L'exemple ne montre pas quelque chose qui surgit sans rien avant. Pour l'univers, c'est pourtant ce qu'il faudrait. La phrase de Vilenkin porte d'ailleurs sur une théorie qu'il appelle lui-même « une hypothèse spéculative », et il ajoute que les lois semblent avoir une existence à part. Enfin, il existe des lectures déterministes de la physique quantique. L'argument garde un mérite : il oblige à dire ce qu'on entend par « cause » avant d'en faire une évidence.
+- **Réplique, version 2 :** Une désintégration ne sort pas de rien, c'est vrai : l'atome est là avant. Mais il ne suffit pas à dire pourquoi elle a lieu maintenant. Le philosophe Wes Morriston demande ce qui fait une « cause » d'un ensemble de conditions seulement nécessaires. Si on élargit le mot pour y mettre ces cas, le principe devient plus faible : il dit que rien n'arrive sans conditions préalables, pas que tout a une raison suffisante. Quant aux lectures déterministes, elles existent, mais elles ne sont pas démontrées ; on ne peut donc pas présenter le principe fort comme un fait établi. L'exemple ne montre pas que l'univers est sans cause. Il retire à la preuve de Dieu une prémisse présentée comme évidente.
+- **Attaque tentée :** L'exemple montre au plus un événement sans cause suffisante ; le principe visé dit « a une cause », pas « a une cause qui fixe tout ». (type : cible, force : forte)
+- **Défense tentée :** Selon la lecture courante de la physique quantique, rien ne fixe l'instant où un atome radioactif se désintègre. Les conditions présentes donnent une probabilité, pas une raison suffisante. Le principe « tout ce qui commence a une cause qui suffit à le produire » n'est donc pas une évidence que la science confirmerait. Celui qui l'applique à l'univers entier doit le défendre, pas le tenir pour acquis.
+- **Faits contrôlés :** Vilenkin écrit que la création quantique n'est qu'une hypothèse spéculative et qu'on ne voit pas bien comment, ni si, elle peut être testée par l'observation. Il ajoute que c'est la première tentative de traiter l'origine du cosmos de façon chiffrée. [exact] ; Craig dit que les événements quantiques ont au moins des conditions nécessaires. Morriston (2000) lui demande ce qui fait une cause d'un groupe de conditions seulement nécessaires. Craig a ensuite avancé que la plupart des interprétations disponibles sont déterministes. Pruss (2006) défend une causalité indéterministe, mais l'article ne présente pas cela comme une réponse à Morriston. La question citée en extrait est de Reichenbach. [imprécis]
+- **Motif de Claude :** L'argument passe de « sans cause suffisante » à « sans cause », alors que l'atome et les lois précèdent la désintégration. Il retire seulement son évidence au principe causal fort, sans montrer un commencement sorti de rien.
+- **Motif de Codex :** L’incertitude sur l’instant de la désintégration met en cause l’exigence d’une cause qui fixe chaque détail. Elle laisse entière la possibilité que l’atome instable cause l’événement sans en fixer la date.
+- **Sources ajoutées :** S-239, S-025
 
 ## O-093 Les lois de la nature rendent les miracles impossibles
 
@@ -408,7 +436,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-099 Le rasoir d'Ockham : un univers sans Dieu est plus simple
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu unique, tout-puissant, omniscient et parfaitement bon
 - **L'objection** (Paul Draper ; Graham Oppy ; Bertrand Russell) : À pouvoir explicatif égal, mieux vaut l'hypothèse la plus simple : c'est le rasoir d'Ockham. Croyants et athées admettent l'univers et ses lois ; le croyant ajoute un esprit sans corps, tout-puissant, omniscient et parfaitement bon. Cette hypothèse très précise affirme beaucoup plus que « le monde physique est premier ». Elle part donc avec une probabilité faible et, si les indices sont partagés, elle reste improbable.
@@ -420,6 +448,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** ouvert. Tout dépend de la façon de mesurer la simplicité : pour Swinburne un être sans limites est simple, pour Draper il affirme beaucoup. Les deux camps contestent aussi que le pouvoir explicatif soit égal.
 - **Entendu dans :** [V-22 à 16:06](https://www.youtube.com/watch?v=lB54ddOWvIA&t=966s)
 - **Sources :** S-026, S-235
+
+### O-099, version 2 (lot R-06)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque rappelle que le rasoir ne sert qu'à explications égales. La défense garde un désavantage de départ pour une hypothèse très précise, selon Paul Draper.
+- **Réponse, version 2 :** Le rasoir ne sert qu'entre deux hypothèses qui expliquent aussi bien. Ici, on compare un Dieu très précis à une phrase très large : « le monde physique est premier ». Une phrase large risque moins d'être fausse, mais elle dit aussi très peu : ni pourquoi il y a un monde, ni pourquoi il a ces lois. Si on la complète pour qu'elle l'explique, elle perd son avantage. L'égalité supposée est donc justement ce que le croyant conteste. Richard Swinburne juge même qu'un seul être sans limites est une idée simple. Enfin, le rasoir aide à choisir, il ne prouve pas une absence. L'argument garde une force réelle contre celui qui admet que les indices se valent : partir d'un Dieu très défini a un coût.
+- **Réplique, version 2 :** « Sans limites » tient en deux mots, mais l'hypothèse contient beaucoup : un esprit sans corps, qui sait tout, peut tout, et dont les choix sont parfaitement bons. Chaque point est une façon de plus de se tromper. L'idée que le monde physique vient avant les esprits prend, elle, peu de risques. Le philosophe Paul Draper en tire une conclusion mesurée : si l'ensemble des indices ne favorise pas Dieu, son existence n'est pas à égalité avec son absence, elle est nettement moins probable. Le croyant a donc raison de dire que tout se joue aussi sur les indices. Mais c'est à lui de montrer qu'ils penchent assez en faveur de Dieu pour compenser ce départ moins favorable.
+- **Attaque tentée :** L'argument compare une hypothèse très précise (un Dieu parfait) à une idée très générale (« le monde physique est premier »), sans compter le prix de cette généralité : elle prédit très peu. (type : logique, force : moyenne)
+- **Défense tentée :** À indices égaux, l'hypothèse qui affirme le moins est la plus probable. Dire que le monde physique existait avant tout esprit laisse presque tout ouvert. Dire qu'il existe un esprit tout-puissant, omniscient et parfaitement bon est bien plus précis. Si les indices ne favorisent pas ce Dieu, il est donc improbable, et pas à une chance sur deux. L'argument vise ce Dieu précis, pas toute divinité.
+- **Faits contrôlés :** Draper soutient que, même si les indices sont ambigus ou absents, le théisme est très probablement faux, parce que sa probabilité de départ serait très basse. Tout repose sur cette probabilité de départ. La version détaillée vise le Dieu tout-puissant, omniscient et parfaitement bon, et non toute forme de théisme. [imprécis] ; Les deux seules prémisses discutées, selon Draper, sont : l'ensemble des indices ne favorise pas le Dieu parfait par rapport à une source physique de l'esprit ; et cette seconde hypothèse est bien plus probable au départ. Cela ne montre pas que l'hypothèse physique soit probable en elle-même. [exact]
+- **Motif de Claude :** Le désaccord porte sur la mesure de la simplicité : Swinburne juge simple un être sans limites, Draper compte chaque attribut comme un risque. L'égalité des indices, condition posée par l'argument, est elle aussi contestée.
+- **Motif de Codex :** Même à indices égaux, le résultat dépend de la façon de mesurer la simplicité. La liste des attributs divins peut compter comme plusieurs exigences supplémentaires ou découler d’une seule idée de perfection sans limites.
+- **Sources ajoutées :** S-026
 
 ## O-100 La mort de l'univers contredit l'idée d'un but
 

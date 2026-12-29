@@ -16,7 +16,7 @@ tags: [recherche, dieu, dossier, contre]
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
 | O-051 | La pierre que Dieu ne peut pas soulever | Affaibli |
-| O-052 | Un Dieu incapable de faire le mal n’est pas tout-puissant | Ouvert |
+| O-052 | Un Dieu incapable de faire le mal n’est pas tout-puissant | Ouvert (version 2) |
 | O-053 | Un Dieu au-dessus de la logique ne veut plus rien dire | Tient |
 | O-054 | Les nombres et la logique existeraient sans Dieu | Affaibli (version 2) |
 | O-055 | Si Dieu sait d’avance ce que je ferai, je ne suis pas libre | Ouvert (version 2) |
@@ -26,7 +26,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-059 | Le problème de l’arrêt : même Dieu ne pourrait pas tout prévoir | Réfuté |
 | O-060 | « Dieu ne croit pas que cette phrase est vraie » | Affaibli |
 | O-061 | Dieu ne pourrait pas savoir qu’il sait tout | Réfuté |
-| O-062 | Avoir peur, pécher, être moi : un savoir que Dieu n’aurait pas | Ouvert |
+| O-062 | Avoir peur, pécher, être moi : un savoir que Dieu n’aurait pas | Affaibli (version 2) |
 | O-063 | Dieu sait-il quelle heure il est ? | Ouvert (version 2) |
 | O-064 | Un Dieu hors du temps ne pourrait rien créer | Ouvert (version 2) |
 | O-065 | Prier un Dieu qui ne change pas est inutile | Affaibli |
@@ -58,7 +58,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-052 Un Dieu incapable de faire le mal n’est pas tout-puissant
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu à la fois tout-puissant et bon par nature, c’est-à-dire incapable de mal agir
 - **L'objection** (Nelson Pike (1969), Wes Morriston (2001)) : Mentir ou être cruel sont des actions possibles : n’importe quel humain peut les faire. Un Dieu parfaitement bon par nature ne peut pas les faire. Il y a donc des choses que nous pouvons faire et que Dieu ne peut pas faire. Soit il n’est pas tout-puissant, soit sa bonté n’est pas garantie.
@@ -68,6 +68,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Tout dépend du sens de « tout-puissant » : pouvoir faire tout ce qui est possible pour lui, ou avoir le plus grand pouvoir imaginable. La première définition évite la contradiction, mais l'exemple de McEar montre qu'elle peut devenir trop facile.
 - **Motif du juge 2 :** Limiter la puissance aux actes compatibles avec la nature de chacun rendrait la définition trop faible. Reste à savoir si mal agir ajoute réellement un pouvoir ou traduit un défaut de maîtrise.
 - **Sources :** S-210, S-222, S-229
+
+### O-052, version 2 (lot R-06)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque montre qu'aucun être ne pourrait remplir la règle « pouvoir tout ce que quelqu'un peut ». La défense accorde une issue : un Dieu le plus parfait, pas celui qui a tous les pouvoirs.
+- **Réponse, version 2 :** L'argument compte les actes : nous pouvons mentir, pas Dieu, donc il lui manque un pouvoir. Mais cette règle est impossible à remplir. Moi, je peux faire une action dont Dieu n'est pas l'auteur ; lui ne le peut pas, même s'il était méchant. Il faut donc une autre mesure que « tout ce que quelqu'un peut faire ». Thomas d'Aquin en propose une : pécher, c'est mal réussir une action, et pouvoir échouer n'est pas un pouvoir de plus. Une autre voie, celle de Nelson Pike, dit que Dieu pourrait mal agir mais ne le fait jamais. La contradiction n'est donc pas prouvée. Une vraie difficulté reste : mentir semble demander une capacité réelle, et définir la toute-puissance sans la vider de son sens est délicat.
+- **Réplique, version 2 :** Mal agir peut être un défaut de la volonté. Mais prononcer une phrase fausse pour tromper est aussi un acte, qui demande des moyens. Comparons deux êtres identiques en force et en savoir : l'un peut dire le vrai ou le faux, l'autre seulement le vrai. Le second est meilleur ; il est difficile de dire qu'il peut autant de choses. Répondre que Dieu peut tout ce qui est possible pour lui affaiblit le mot, car on pourrait dire la même chose de n'importe quel être limité par sa nature. Il reste une issue honnête : dire que Dieu est l'être le plus parfait, et non celui qui a tous les pouvoirs. Mais c'est accorder l'essentiel : « tout-puissant » n'a plus alors son sens courant.
+- **Attaque tentée :** L'argument suppose qu'un tout-puissant doit pouvoir faire tout ce que n'importe qui peut faire. Cette règle est impossible à remplir, même pour un être sans aucune bonté. (type : logique, force : forte)
+- **Défense tentée :** Mentir est une action possible, que des humains accomplissent. Un Dieu bon par nature ne peut pas l'accomplir. Si « tout-puissant » veut dire « capable de tout ce qu'un être peut faire », ou « impossible à dépasser en pouvoir », ce Dieu ne l'est pas. Pour garder le mot, il faut le redéfinir. L'argument montre que la toute-puissance au sens courant et la bonté par nature ne vont pas ensemble.
+- **Faits contrôlés :** Thomas d'Aquin : pécher, c'est manquer une action parfaite ; pouvoir pécher, c'est donc pouvoir échouer en agissant, ce qui est contraire à la toute-puissance. Il en conclut que Dieu ne peut pas pécher parce qu'il est tout-puissant. [exact]
+- **Motif de Claude :** Tout dépend de la définition de la toute-puissance : pour les uns, pouvoir pécher est un défaut, pour les autres, mentir est un vrai pouvoir. Aucune des deux définitions n'est imposée à l'autre camp.
+- **Motif de Codex :** Le désaccord porte sur ce que pouvoir mentir ajoute à la capacité de parler. Si choisir de tromper est un pouvoir à part entière, la difficulté demeure, tandis qu’une volonté incapable de mal employer ses moyens peut aussi passer pour une volonté sans défaut.
+- **Sources ajoutées :** S-3087
 
 ## O-053 Un Dieu au-dessus de la logique ne veut plus rien dire
 
@@ -225,7 +239,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-062 Avoir peur, pécher, être moi : un savoir que Dieu n’aurait pas
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu omniscient, distinct de ses créatures et sans défaut
 - **L'objection** (Patrick Grim (1985), à partir de Norman Kretzmann (1966) et John Perry (1979)) : Certaines choses ne se savent qu’en les vivant : la peur, l’ignorance, le remords d’une faute. Un Dieu parfait ne les a jamais vécues de l’intérieur. De plus, quand je comprends « c’est moi qui renverse le sucre », je sais quelque chose que les autres ne savent que sous la forme « c’est lui ». Personne d’autre que moi ne peut avoir ce savoir, donc Dieu ne sait pas tout.
@@ -235,6 +249,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Si être omniscient veut dire connaître toutes les vérités, Dieu peut savoir que j'ai peur sans avoir peur. Mais on dispute encore pour savoir si « c'est moi » est une vérité de plus ou seulement un autre point de vue.
 - **Motif du juge 2 :** La découverte que le maladroit est soi-même change la conduite. La question est de savoir si elle révèle une vérité inaccessible à autrui ou donne un nouvel accès au même fait.
 - **Sources :** S-211, S-225
+
+### O-062, version 2 (lot R-06)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque sépare avoir vécu et savoir. La défense garde la seconde partie : découvrir « c'est moi » change la conduite.
+- **Réponse, version 2 :** Être omniscient, c'est d'ordinaire connaître toutes les vérités, pas avoir vécu toutes les expériences. Dieu peut savoir que j'ai peur, de quoi et à quel point, sans avoir peur. La première moitié de l'argument manque donc sa cible. La seconde est plus forte : « c'est moi » change ma conduite. Mais une découverte peut être une nouvelle façon de voir un fait déjà connu. Sur un plan, le point « vous êtes ici » vous aide beaucoup ; quelqu'un qui connaît toute la ville et votre place n'ignore pourtant aucun fait. L'argument doit prouver que « je » ajoute une vérité, et il le suppose. Linda Zagzebski soutient même que Dieu saisit parfaitement le point de vue intérieur de chacun.
+- **Réplique, version 2 :** Suivons l'exemple de John Perry : je piste dans un supermarché celui qui laisse couler du sucre, puis je découvre que c'est moi. Avant, je connaissais déjà le lieu, le sac percé et le coupable vu dans un miroir. Pourtant il me manquait une information, puisque ma conduite change d'un coup. Dire que je n'ai gagné qu'un angle de vue doit encore expliquer ce changement. L'empathie parfaite ne suffit pas non plus : Dieu saurait tout de ce que je ressens, mais il ne pourrait pas penser avec vérité « c'est moi qui renverse le sucre ». L'argument ne rend pas Dieu ignorant du monde. Il montre que « savoir absolument tout » demande une définition plus prudente.
+- **Attaque tentée :** L'argument confond « avoir vécu » et « savoir que c'est vrai » : ne pas avoir eu peur n'est pas ignorer une vérité. (type : logique, force : forte)
+- **Défense tentée :** Je peux savoir qu'un client du magasin renverse du sucre sans savoir que ce client, c'est moi. Quand je le comprends, j'apprends quelque chose, et je m'arrête. Ce que je sais alors, sous la forme « c'est moi », nul autre ne peut le savoir sous cette forme. Si c'est une vérité de plus, un Dieu distinct de moi ne connaît pas toutes les vérités.
+- **Faits contrôlés :** L'omniscience est d'ordinaire définie comme la connaissance de toutes les propositions vraies. L'article examine ensuite des variantes et des difficultés, dont la connaissance à la première personne (section 4.2). [exact] ; Grim, à partir d'un cas de Perry, soutient que savoir « il renverse le sucre » ou « Patrick Grim renverse le sucre » est moins que savoir « je renverse le sucre ». Perry lui-même propose une autre lecture : ce qui change est l'état de croyance, pas ce qui est su. Grim la rejette. [exact]
+- **Motif de Claude :** Ne pas avoir vécu la peur n'est pas ignorer une vérité, donc la première moitié manque l'omniscience au sens courant. Le savoir en « je » reste une vraie énigme, qui oblige surtout à préciser la définition.
+- **Motif de Codex :** Comprendre que je renverse le sucre change ma conduite, mais cela ne suffit pas à isoler une vérité que Dieu ignorerait. Dieu peut savoir exactement qui renverse le sucre sans pouvoir se désigner lui-même comme le coupable.
+- **Sources ajoutées :** S-211, S-225
 
 ## O-063 Dieu sait-il quelle heure il est ?
 

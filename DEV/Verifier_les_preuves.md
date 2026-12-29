@@ -45,7 +45,7 @@ Attendu : `theorem N3_faux: ¬ N3`, `Hopt3_faux`, `triune_un_seul`, chacun avec 
 
 Si Isabelle ne trouve pas la version 2026-10-26, le défaut a peut-être été corrigé depuis : comparez les définitions de `N3` et `TriSupport_Joint`, et ouvrez une issue.
 
-## Le dossier des 225 arguments
+## Le dossier des 255 arguments
 
 ```sh
 node _agents/scripts/dossier.mjs bilan    # verdicts, accord entre juges, kappa
@@ -57,6 +57,8 @@ node _agents/scripts/dossier.mjs fiches   # réécrit les fiches et les tableaux
 | `_agents/scripts/dossier/arguments.json` | Les arguments, à jour |
 | `_agents/scripts/dossier/aveugle.json` | Le texte exact soumis aux juges |
 | `_agents/scripts/dossier/juge_1.json`, `juge_2.json` | Verdicts et motifs |
+| `_agents/scripts/dossier/archive_juge_2_claude.json` | 75 anciens avis d'un second Claude, remplacés par Codex |
+| `data/revisions/` | Tentatives de réfutation, versions 2, feuilles et avis des juges |
 
 ## Le 79 % d'Enoch
 

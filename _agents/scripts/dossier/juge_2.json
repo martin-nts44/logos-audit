@@ -1251,6 +1251,18 @@
   "alerte": ""
  },
  {
+  "id": "O-189",
+  "verdict": "tient",
+  "motif": "La gratuité du pardon explique qu’on puisse sauver le meurtrier. Elle ne justifie pas que l’incroyance sincère, que la femme ne peut lever sur commande, suffise à l’exclure du salut malgré sa conduite.",
+  "alerte": ""
+ },
+ {
+  "id": "O-190",
+  "verdict": "affaibli",
+  "motif": "Un choix unique peut porter sur une suite d’événements dont chacun a sa date. Demander pourquoi tel ordre a été choisi reste légitime, mais son caractère changeant ne suffit pas à exclure une volonté immuable.",
+  "alerte": ""
+ },
+ {
   "id": "P-001",
   "verdict": "affaibli",
   "motif": "Même si la perfection admet un maximum, il reste à montrer que penser ce maximum exige qu’il soit réalisé. La réponse sur les îles laisse ce passage sans justification.",
@@ -1653,6 +1665,18 @@
   "id": "P-063",
   "verdict": "refute",
   "motif": "L’exemple de Međedović suffit à montrer qu’on peut composer oralement une œuvre longue sans savoir écrire. La différence de genre laisse ouverte la question du style du Coran, mais ne rend pas la lecture indispensable à sa composition.",
+  "alerte": ""
+ },
+ {
+  "id": "P-064",
+  "verdict": "tient",
+  "motif": "Une objection qui suppose un corps ou des humeurs perd son point d’appui dès que ces traits sont expressément écartés. La difficulté de parler ensuite de l’amour de Dieu ne rétablit aucun de ces traits.",
+  "alerte": ""
+ },
+ {
+  "id": "P-065",
+  "verdict": "ouvert",
+  "motif": "Le sort de la victime morte distingue les deux conceptions du devoir. Si la justice exige encore réparation pour elle, l’espoir d’un jugement final a un rôle pratique que le seul devoir de faire tout le bien possible ne lui donne pas.",
   "alerte": ""
  }
 ]

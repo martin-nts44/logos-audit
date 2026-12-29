@@ -38,7 +38,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-146 | Aucun témoignage ne suffit pour croire un miracle | Affaibli |
 | O-147 | D’autres faiseurs de miracles antiques : Apollonios, Vespasien | Affaibli |
 | O-148 | Le martyre des apôtres est mal attesté | Tient |
-| O-149 | La Trinité n’est pas dans la Bible | Ouvert |
+| O-149 | La Trinité n’est pas dans la Bible | Affaibli (version 2) |
 | O-150 | Punir un innocent à la place des coupables est injuste | Tient (version 2) |
 
 ## O-126 Jésus n’a jamais existé
@@ -438,7 +438,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-149 La Trinité n’est pas dans la Bible
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Doctrine de la Trinité présentée comme enseignement de la Bible
 - **L'objection** (Michel Servet et Fausto Socin (XVIe siècle), Isaac Newton, unitariens, Témoins de Jéhovah, théologiens musulmans) : Le mot « Trinité » n’est pas dans la Bible, et le Nouveau Testament n’expose nulle part un Dieu en trois personnes égales. Le verset qui s’en approchait le plus, 1 Jean 5.7 dans les anciennes Bibles, est un ajout : il ne figure que dans une dizaine de manuscrits grecs, tous du Xe siècle ou plus récents. La doctrine n’est fixée qu’au IVe siècle. Un point aussi central aurait dû être dit clairement.
@@ -449,6 +449,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** L’absence de formule explicite fragilise la prétention à un enseignement évident. Elle laisse possible une déduction à partir de plusieurs passages, dont le sens reste débattu.
 - **Textes traduits depuis un témoin ancien :** L-047 (Coran 112,1-4) ; L-026 (Jean 1,1) ; L-027 (Jean 1,18) ; L-028 (Jean 8,58) ; L-034 (Philippiens 2,6-7) ; L-035 (1 Jean 5,7-8) ; L-088 (Didachè 7,1). Voir [[Traductions_Passages]]
 - **Sources :** S-302, S-078, S-287
+
+### O-149, version 2 (lot R-06)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque accorde trois faits mais refuse le passage de « pas écrit en toutes lettres » à « pas enseigné ». La défense limite sa conclusion : c'est une déduction, pas une phrase de la Bible.
+- **Réponse, version 2 :** L'argument a raison sur trois faits : le mot n'y est pas, 1 Jean 5.7 est un ajout, et aucun passage n'expose la doctrine en entier. Mais un mot tardif peut résumer une idée ancienne. Le Nouveau Testament affirme un seul Dieu, appelle le Fils « mon Dieu » par la bouche de Thomas (Jean 20.28) et le plus ancien texte de Jean 1.18 semble dire « Dieu, l'unique ». Il baptise au nom du Père, du Fils et du Saint Esprit (Matthieu 28.19). La doctrine cherche à tenir ces phrases ensemble, sans s'appuyer sur le verset ajouté. Pour conclure qu'elle n'est pas dans la Bible, il faudrait montrer que cette déduction est mauvaise, pas seulement qu'elle est une déduction. En revanche, l'argument touche bien celui qui dit que la Trinité y est écrite clairement.
+- **Réplique, version 2 :** Le Nouveau Testament donne bien une place unique au Fils et nomme ensemble le Père, le Fils et l'Esprit. Mais nommer trois n'est pas dire qu'ils sont un seul Dieu en trois personnes égales. Les premiers lecteurs le montrent : selon l'historien des doctrines Dale Tuggy, aucun théologien des trois premiers siècles ne croyait à un Dieu unique contenant trois personnes également divines. Origène, au IIIe siècle, écrit que le Fils est moindre que le Père. Si la doctrine se lisait clairement dans le texte, ce long silence serait surprenant. On peut soutenir qu'elle est la meilleure façon d'assembler les passages. C'est alors une conclusion tirée de la Bible, pas une phrase de la Bible.
+- **Attaque tentée :** « Pas énoncé en toutes lettres » ne donne pas « pas enseigné » : une doctrine peut être déduite de plusieurs passages. (type : logique, force : moyenne)
+- **Défense tentée :** Aucun passage de la Bible n'énonce un seul Dieu en trois personnes égales. Le verset le plus proche, dans 1 Jean 5.7, est un ajout tardif. Les théologiens chrétiens des trois premiers siècles, qui lisaient ces textes, n'en tiraient pas cette doctrine : beaucoup plaçaient le Fils au-dessous du Père. La Trinité est donc une interprétation postérieure, pas un enseignement explicite de la Bible.
+- **Faits contrôlés :** Le Nouveau Testament ne contient pas de doctrine trinitaire explicite. Beaucoup de théologiens pensent qu'on peut l'en déduire ; d'autres chrétiens admettent que non et s'appuient sur l'autorité de l'Église. À part : en Jean 20.28 le grec porte bien « ὁ κύριός μου καὶ ὁ θεός μου », dit « à lui » (Jésus) ; trois versets plus loin, le but annoncé est de croire que Jésus est « le Christ, le Fils de Dieu ». [exact] ; Selon Tuggy, aucun théologien des trois premiers siècles n'était trinitaire au sens d'un Dieu unique en trois personnes également divines. Il note aussi que Jésus était alors couramment appelé « Dieu », mais pas au sens du seul vrai Dieu, et que son culte n'était pas nouveau. [exact]
+- **Motif de Claude :** Les faits sur le mot et sur 1 Jean 5.7 sont justes, mais l'absence d'un exposé explicite n'exclut pas une doctrine déduite de plusieurs passages. Reste debout la version modeste : la Trinité n'est pas énoncée clairement dans le texte.
+- **Motif de Codex :** L’ajout dans la lettre de Jean et les désaccords anciens fragilisent la prétention à un enseignement explicite. Ils ne tranchent pas la question de savoir si les autres passages, lus ensemble, impliquent l’égalité des trois personnes.
+- **Sources ajoutées :** S-1018
 
 ## O-150 Punir un innocent à la place des coupables est injuste
 
