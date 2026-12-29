@@ -1,0 +1,670 @@
+[
+ {
+  "id": "HI-05",
+  "axe": "ciel",
+  "titre": "Le Véda et la Gītā pensent le temps en milliards d'années",
+  "argument": "La Gītā mesure le jour du dieu créateur en mille yugas. Les traités fixent le cycle à 4 320 000 ans, d'où 4,32 milliards d'années pour ce jour. La Terre a environ 4,54 milliards d'années. Je ne dis pas que les anciens ont mesuré cet âge : c'est un calcul symbolique, et la proximité du chiffre est une coïncidence possible. L'argument est ailleurs. Une théologie qui fait naître et se dissoudre des mondes sur des milliards d'années n'a rien à réinterpréter quand la géologie découvre un temps immense. Elle attendait un univers ancien, où l'humanité n'occupe pas le centre de la durée.",
+  "faits": [
+   "Manu 1.72 : mille yugas des dieux font un jour de Brahmā, et sa nuit est égale. Selon la valeur classique de 4 320 000 ans par grand yuga, ce jour dure 4,32 milliards d'années.",
+   "L'âge de la Terre mesuré par les isotopes du plomb est de 4,54 milliards d'années, à moins de 1 % près selon l'USGS.",
+   "L'ère byzantine, tirée de la Septante, plaçait la création au 1er septembre 5509 avant notre ère. L'ère juive la place vers 3761 avant notre ère."
+  ],
+  "mots": [
+   {
+    "reference": "Bhagavad-Gītā 8.17",
+    "original": "सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणो विदुः । रात्रिं युगसहस्रान्तां तेऽहोरात्रविदो जनाः",
+    "translitteration": "sahasrayugaparyantam ahar yad brahmaṇo viduḥ | rātriṃ yugasahasrāntāṃ te 'horātravido janāḥ",
+    "traduction": "Ceux qui savent que le jour de Brahmā s'étend sur mille yugas, et sa nuit sur mille yugas, connaissent le jour et la nuit.",
+    "sens": "Yuga : « joug, attelage », puis « génération », « cycle de cinq ans », enfin « âge du monde ». Monier-Williams donne le total de 4 320 000 ans pour les quatre âges. La Gītā dit « mille yugas » sans chiffrer le yuga.",
+    "contexte": "Krishna répond à Arjuna sur la mort et le retour. Les versets 15-16 disent que tous les mondes, jusqu'à celui de Brahmā, reviennent. Les versets 18-20 décrivent les êtres sortant de l'invisible puis s'y résorbant. Le but est spirituel, non astronomique.",
+    "autres_traductions": "Burnouf : « mille âges ». Beaucoup de lecteurs comprennent mille cycles de quatre âges, d'après Manu. Si l'on prenait yuga pour un seul âge, le total serait plus court. Le chiffre vient donc des traités, pas du verset."
+   }
+  ],
+  "contre_les_autres": "Judaïsme et christianisme : leurs calendriers traditionnels ont compté quelques milliers d'années, et il a fallu relire les jours de la Genèse. Islam : le Coran ne donne pas de date de création, l'écart y est donc moins net. L'avantage porte sur l'échelle du temps, pas sur une mesure.",
+  "limite": "Aucune observation ne fonde ce chiffre. Les mêmes textes donnent d'autres durées fausses : des humanités vieilles de millions d'années, et un âge Kali débutant en 3102 avant notre ère, sans appui archéologique.",
+  "attaque": {
+   "par": "CH",
+   "type": "objection",
+   "texte": "« Rien à réinterpréter » est faux. Chaque jour de Brahmā compte quatorze Manus, pères de l'humanité, régnant chacun 306 720 000 ans. L'homme y est donc présent presque dès le début, ce que la géologie dément. La limite avoue ces « humanités vieilles de millions d'années » : il faut donc relire aussi. De plus, la Gītā dit « mille yugas » sans chiffrer : l'échelle vient des traités, comme l'an 5509 vient des chronographes. J'accorde que nos calendriers furent trop courts. Mais lire autrement les jours de la Genèse n'a pas attendu la géologie. Au IIIe siècle, Origène demandait déjà qui croirait à trois jours sans soleil. Un grand nombre sans mesure n'est pas une connaissance du temps."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "Je retire « rien à réinterpréter ». Quatorze Manus, pères de l'humanité, à 306 720 000 ans chacun, placent des hommes là où la géologie n'en trouve pas. Pris à la lettre, c'est faux, et il faut relire, comme vous. J'accorde aussi Origène : une lecture non littérale des jours est bien plus ancienne que la géologie. Enfin, le chiffre vient des traités, non de la Gītā, comme mon dossier le disait. Il reste un point modeste. Notre cosmologie traditionnelle comptait déjà en milliards d'années, et l'âge de la Terre n'a pas heurté cette échelle. C'est une affinité d'imagination, non une connaissance ni une mesure. Je ne la compte plus comme un avantage de fait."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Titre : « Le Véda et la Gītā pensent le temps en milliards d'années ».",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "La Gītā dit « mille yugas » sans chiffre, et le dossier ne cite aucun verset du Véda. Dans le Rig-Véda, yuga désigne surtout une génération ou un joug. Les milliards viennent de traités comme Manu, avec la valeur classique du yuga."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Un jour de Brahmā dure 4,32 milliards d'années ; la Terre a 4,54 milliards d'années, à moins de 1 % près.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Manu 1.72 donne mille yugas des dieux, et la page Kalpa donne 4,32 milliards. L'USGS donne 4,54 milliards avec moins de 1 % d'incertitude. Le dossier dit lui-même que la proximité peut être une coïncidence."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Quatorze Manus, pères de l'humanité, par jour de Brahmā, 306 720 000 ans chacun, ce que la géologie dément.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les chiffres et le titre de « progenitor of mankind » sont dans la page. Homo sapiens apparaît il y a environ 300 000 ans. Une humanité présente depuis des centaines de millions d'années est donc contredite."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Origène, au IIIe siècle, demandait déjà quel homme sensé croirait à trois premiers jours sans soleil.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "Le passage est bien au livre IV du Traité des principes. Il vise le premier, le deuxième et le troisième jour, sans soleil, lune ni étoiles. Une lecture non littérale est donc très antérieure à la géologie."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "Le titre affirme que « le Véda et la Gītā pensent le temps en milliards d'années ».",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "Aucun texte védique n'est cité à l'appui. Dans le Rig-Véda, Monier-Williams donne à yuga les sens de joug et de génération. Gītā 8.17 dit « mille yugas » sans chiffrer. Les milliards viennent de Manu et des Purāṇas."
+   }
+  ]
+ },
+ {
+  "id": "CH-08",
+  "axe": "corps",
+  "titre": "La foi au Christ présent dans le malade a fait naître l'hôpital public",
+  "argument": "Le Nouveau Testament n'est pas un traité d'anatomie et je n'y cherche aucune science cachée. Son apport est ailleurs. En Matthieu 25, le juge s'identifie au malade visité. Cette idée a produit une institution. Au IVe siècle, Basile fonde à Césarée un vaste ensemble pour pauvres, étrangers et malades. Des historiens de la médecine voient chez les chrétiens l'origine de l'hôpital au sens moderne. Les premiers chrétiens ont aussi, pour l'essentiel, accepté la médecine grecque au lieu de traiter toute maladie comme une punition. Même l'empereur Julien, leur adversaire, constate qu'ils nourrissent aussi les pauvres des autres. Une doctrine se juge aussi à ce qu'elle fait du corps souffrant.",
+  "faits": [
+   "Cilliers et Retief (Curationis, 2002) : les hôpitaux militaires et d'esclaves romains n'étaient pas ouverts au public ; « c'est vers les chrétiens » qu'il faut se tourner pour l'origine de l'hôpital moderne.",
+   "Ferngren (Johns Hopkins, 2009) : les premiers chrétiens acceptaient en général des causes naturelles aux maladies. Leur longue pratique de la charité médicale a conduit aux premiers hôpitaux, contribution « singulière » du christianisme.",
+   "La Basiliade de Césarée est établie vers 372. Une étude de 2024 relie l'action monastique de Basile en faveur des pauvres à Matthieu 25,35-40. Grégoire de Nazianze l'appelle « la ville nouvelle » (Discours 43,63).",
+   "L'empereur Julien, hostile aux chrétiens, écrit au IVe siècle que les « Galiléens » soutiennent « non seulement leurs pauvres mais aussi les nôtres », et qu'aucun juif n'a à mendier."
+  ],
+  "mots": [
+   {
+    "reference": "Matthieu 25,36",
+    "original": "ἠσθένησα καὶ ἐπεσκέψασθέ με",
+    "translitteration": "ēsthenēsa kai epeskepsasthe me",
+    "traduction": "J'ai été malade et vous êtes venus me voir (et m'aider)",
+    "sens": "Episkeptomai : examiner, visiter un malade, porter secours (Bailly). Thayer le cite ici pour la visite des malades. Le même verbe revient en 25,43. Astheneō : être faible, être malade.",
+    "contexte": "Discours de Jésus à ses disciples, scène du jugement (25,31-46), langage imagé. Le roi parle aux justes, puis aux autres. Le verset 40 donne la clé : ce qui est fait au plus petit est fait à lui.",
+    "autres_traductions": "King James : « visited me ». NIV : « looked after me ». NET : « took care of me ». La première décrit une visite, les autres un soin. Le grec permet les deux ; il ne parle pas d'hôpital."
+   }
+  ],
+  "contre_les_autres": "Judaïsme : la charité y est ancienne et Julien la reconnaît ; la nouveauté est l'institution ouverte à tous. Islam : ses hôpitaux médiévaux furent magnifiques, mais viennent après. Hindouisme : des soins gratuits sont attestés en Inde, mais Faxian ne décrit l'hôpital de Pataliputra qu'au Ve siècle.",
+  "limite": "L'Inde a peut-être eu des lieux de soin plus tôt ; le débat dépend du sens du mot hôpital. L'islam médiéval a dépassé l'Europe chrétienne en ce domaine. Un bon fruit appuie une doctrine sans la démontrer.",
+  "attaque": {
+   "par": "HI",
+   "type": "objection",
+   "texte": "La source principale est citée à moitié. Le résumé de Cilliers et Retief attribue bien l'hôpital « moderne » aux chrétiens. Mais il mentionne aussi en Inde des soins « institutionalised » dès le Ve siècle avant notre ère. Le dossier réduit cela à un « peut-être » et ne montre que Pataliputra au Ve siècle de notre ère. Il oublie l'édit sur roc II d'Ashoka, au IIIe siècle avant notre ère : soins pour hommes et animaux dans tout l'empire et chez ses voisins, plantes médicinales importées. Ce n'est pas un hôpital décrit, et Ashoka était bouddhiste : je ne le revendique pas pour nous. Mais le soin public sans distinction précède Basile de six siècles, sans Matthieu 25."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "Vérifié : le résumé parle bien de soins « institutionalised » en Inde dès le Ve siècle avant notre ère. Je devais le citer. L'édit d'Ashoka atteste aussi un soin public, pour hommes et animaux, six siècles avant Basile. Le christianisme n'a donc pas inventé le soin public, et mon titre va trop loin. Voici ce qui reste. L'édit ne décrit aucun bâtiment où l'on soigne des malades. La première mention claire d'un hôpital dans cette région serait celle de Faxian, au Ve siècle de notre ère. Les mêmes auteurs, Cilliers et Retief, renvoient aux chrétiens pour l'origine de l'hôpital « moderne ». Je reformule : Matthieu 25 a inspiré une des grandes naissances de l'hôpital, celle dont vient l'hôpital moderne selon ces auteurs. Ce n'est ni la première compassion ni la seule."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "La foi chrétienne « a fait naître l'hôpital public » ; Cilliers et Retief renvoient aux chrétiens pour l'origine de l'hôpital moderne.",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "La citation est exacte, Ferngren va dans le même sens. Mais le même résumé signale des établissements de soins en Inde dès le Ve siècle avant notre ère. Le titre est trop large ; la défense le corrige."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "La Basiliade, vers 372, est reliée par une étude de 2024 à Matthieu 25,35-40.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "L'article le dit nettement. Mais il ajoute que, faute de données, l'établissement ne peut être classé comme hôpital au sens moderne : soins de base, lits, repas, médecins. Le dossier signale seulement un débat."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "L'empereur Julien écrit que les Galiléens soutiennent « non seulement leurs pauvres mais aussi les nôtres ».",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "La phrase est bien dans la lettre à Arsacius. Mais son authenticité est discutée : Van Nuffelen (2002) la juge fausse ; Bouffartigue (2005) et Aceto (2008) la défendent. Le dossier ne le dit pas."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "L'édit sur roc II d'Ashoka atteste des soins pour hommes et animaux, dans l'empire et chez ses voisins, six siècles avant Basile.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Traduction Hultzsch relue : deux sortes de traitements « établis » partout, plantes importées et plantées. C'est la parole officielle du roi. L'édit ne décrit aucun bâtiment, ce que l'attaque reconnaît."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Le résumé de Cilliers et Retief parle de soins « institutionalised » en Inde dès le Ve siècle avant notre ère.",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "Le texte dit plus : « institutionalised health care facilities », donc des établissements de soins. Le mot compte, car la défense insiste ensuite sur l'absence de bâtiment dans l'édit. L'attaque l'omettait aussi."
+   }
+  ]
+ },
+ {
+  "id": "JU-09",
+  "axe": "corps",
+  "titre": "Le Talmud suspend un commandement majeur devant une mort qui frappe des sœurs",
+  "argument": "La circoncision est un signe central de l'alliance. Pourtant Yevamot 64b demande d'y renoncer quand des fils d'une même mère en meurent. Puis vient un cas : quatre sœurs de Sepphoris. Trois perdent un fils ; à la quatrième, Rabban Shimon ben Gamliel dit de ne pas circoncire. Le Talmud en déduit que des sœurs établissent une présomption de risque. L'observation est juste : le danger passe par la famille de la mère. Des historiens de la médecine y voient la plus ancienne description connue compatible avec l'hémophilie, bien avant Otto en 1803. L'argument n'est pas un savoir miraculeux. C'est une loi qui observe des faits et place la vie avant le rite.",
+  "faits": [
+   "Yevamot 64b : après deux fils morts, Rabbi interdit de circoncire le troisième. Rabban Shimon ben Gamliel fixe le seuil à trois morts. Une autre tradition citée sur place inverse les noms.",
+   "Un article de Haematologica (vol. 111, janvier 2026) rapporte que la plus ancienne mention de l'hémophilie héréditaire liée à l'X est située dans ce passage, avec les quatre sœurs de Sepphoris.",
+   "I. M. Nilsson (1994) écrit que la plus ancienne description connue de l'hémophilie est dans le Talmud, et que le premier récit clinique est celui d'Otto, en 1803.",
+   "Maïmonide, Lois de la circoncision 1,18, garde la règle, que les deux premiers fils aient ou non le même père. Motif : on peut circoncire plus tard, on ne peut pas rendre une vie."
+  ],
+  "mots": [
+   {
+    "reference": "Talmud de Babylone, Yevamot 64b",
+    "original": "אֲחָיוֹת מְחַזְּקוֹת",
+    "translitteration": "ahayot mehazzeqot",
+    "traduction": "des sœurs établissent une présomption",
+    "sens": "Racine h-z-q : être ferme, fort. Chez les rabbins, tenir pour établi, présumer, d'où hazaqa, présomption (Jastrow). C'est un terme de droit, pas de biologie. La même page l'emploie pour les familles d'épileptiques et de lépreux.",
+    "contexte": "Discussion juridique sur le nombre de cas qui fonde une règle, à propos d'un mariage sans enfant. Avant : mariages stériles. Après : cas contraire de Rabbi Yohanan, blâmé par Abbayé pour le danger, puis veuves de plusieurs maris.",
+    "autres_traductions": "L'édition Davidson/Steinsaltz parle de « presumption » établie. Parler ici de « porteuses » ou de « gène » serait un anachronisme : le texte constate une répétition entre sœurs, sans donner de cause."
+   }
+  ],
+  "contre_les_autres": "L'argument ne dit pas que les autres traditions ignorent la médecine. Il montre une loi religieuse qui se corrige devant l'observation, dans son texte d'autorité. Face aux lectures qui prêtent une embryologie moderne à un verset ancien, ce cas est plus sobre : un fait, une règle, aucune science cachée.",
+  "limite": "Le passage ne parle pas de saignement : l'hémophilie est un diagnostic rétrospectif. La même page étend la présomption aux veuves de plusieurs maris, ce qui n'a pas de base médicale. Le Talmud contient d'autres erreurs médicales.",
+  "attaque": {
+   "par": "HI",
+   "type": "concession",
+   "texte": "J'ai relu Yevamot 64b. Le cas des quatre sœurs y est, et la page conclut que des sœurs établissent une présomption. Rava l'étend même aux familles d'épileptiques. L'observation est réelle, et la loi cède devant le danger de mort. Le dossier avoue de lui-même que le saignement n'est pas nommé et que la même règle vise à tort les veuves de plusieurs maris. Il ne revendique aucun savoir miraculeux. Je l'accepte donc. J'ajoute seulement sa portée : une bonne observation médicale honore une tradition sans la départager des autres. Je dois dire la même chose de la réparation du nez chez Suśruta."
+  },
+  "defense": {
+   "position": "maintenu",
+   "texte": "Je retiens votre mesure, juste aussi pour Suśruta : une bonne observation médicale, et une loi qui cède devant le danger de mort, honorent une tradition sans la départager des autres."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Yevamot 64b rapporte quatre sœurs de Sepphoris, trois fils morts, et l'ordre de ne pas circoncire à la quatrième.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Récit et règle « des sœurs établissent une présomption » sont retrouvés dans deux traductions et en hébreu. L'incident est rapporté par Rabbi Yohanan, donc de seconde main."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Le passage ne parle pas de saignement et ne donne pas de cause.",
+    "constat": "faux",
+    "essentiel": false,
+    "explication": "Un peu plus loin, la même page explique les morts par le sang : il y a des familles au sang « lâche » et d'autres au sang qui tient. Le Soncino traduit « bleed profusely ». Cette erreur dessert l'argument, qui en sort plus fort."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Le saignement n'est pas nommé dans Yevamot 64b ; Rava étend la règle aux familles d'épileptiques.",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "L'extension aux épileptiques est exacte. Mais HI reprend sans la contrôler l'erreur du dossier : la page parle bien du sang des familles à propos de la circoncision."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Des historiens de la médecine y voient la plus ancienne description connue de l'hémophilie, bien avant Otto en 1803.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Nilsson (1994) l'écrit, et Haematologica (2026) situe ici la plus ancienne mention d'une hémophilie héréditaire. Cet article propose pourtant Exode 4 comme témoin plus ancien, thèse que le dossier écarte. Cela reste un diagnostic rétrospectif."
+   }
+  ]
+ },
+ {
+  "id": "JU-06",
+  "axe": "archeologie",
+  "titre": "La bénédiction encore dite aujourd'hui était gravée à Jérusalem avant l'exil",
+  "argument": "Deux petits rouleaux d'argent trouvés à Ketef Hinnom, à Jérusalem, portent des formules très proches de Nombres 6,24-26. La majorité des spécialistes les date vers 600 avant l'ère commune, avant la chute du premier Temple. On y lit le nom de quatre lettres, le verbe bénir, le verbe garder, la face qui éclaire, la paix. Cette bénédiction est encore récitée en hébreu dans la liturgie juive. Un objet ancien montre donc une même langue, un même Nom et une même prière, portés par le même peuple. La stèle moabite de Mesha montre, au IXe siècle, que l'ennemi lui-même attachait ce Nom à Israël. C'est une continuité vérifiable de culte, pas seulement un souvenir.",
+  "faits": [
+   "Les rouleaux furent trouvés en 1979 dans la chambre 25 de la grotte 24. Ils sont datés de la fin du VIIe ou du début du VIe siècle avant l'ère commune, et sont les plus anciens textes connus parallèles à la Bible.",
+   "Le rouleau KH2 porte « te bénisse YHWH, te garde », « fasse briller YHWH sa face », « et te donne la paix ». Il est plus court que Nombres 6,25-26 : il omet « et t'accorde sa grâce » et « lève sa face ».",
+   "La nouvelle édition de Barkay, Lundberg, Vaughn et Zuckerman (BASOR 334, 2004, p. 41-71) conclut, images à haute définition à l'appui, à une date antérieure à l'exil.",
+   "La stèle de Mesha (Louvre, AO 5066, basalte, 34 lignes, datée vers 830-805 par le musée) raconte la reprise de terres sur Israël. Elle porte la plus ancienne mention certaine de YHWH hors de la Bible."
+  ],
+  "mots": [
+   {
+    "reference": "Nombres 6,24",
+    "original": "יְבָרֶכְךָ יְהוָה וְיִשְׁמְרֶךָ",
+    "translitteration": "yevarekhekha YHWH ve-yishmerekha",
+    "traduction": "Que YHWH te bénisse et te garde",
+    "sens": "Barakh : s'agenouiller, bénir ; sujet Dieu, faire du bien. Shamar : garder, veiller sur, préserver, protéger (Brown-Driver-Briggs). En 6,23 et 6,27, le même verbe « bénir » décrit l'acte des prêtres, puis celui de Dieu.",
+    "contexte": "Texte de loi. Avant : règles du naziréen (6,14-21). Dieu parle à Moïse, qui doit instruire Aaron et ses fils. Après : « ils mettront mon Nom sur les enfants d'Israël », puis la dédicace du sanctuaire.",
+    "autres_traductions": "Segond : « te garde ». Rabbinat et New Living Translation : « te protège ». La seconde va vers la protection, ce qui convient à une amulette. Le verbe hébreu couvre les deux."
+   }
+  ],
+  "contre_les_autres": "Le christianisme lit aussi ce texte, mais l'a surtout transmis en traduction. L'islam affirme une continuité avec Moïse : cet objet montre à quoi ressemblait le culte de Jérusalem douze siècles avant le Coran. L'hindouisme a une transmission orale très ancienne ; l'avantage ici est un objet inscrit et situé.",
+  "limite": "Ces rouleaux ne prouvent pas que le livre des Nombres existait déjà : Wayne Pitard le souligne. La formule a pu circuler seule. Renz et Röllig ont jugé possible une date du IIIe ou IIe siècle.",
+  "attaque": {
+   "par": "HI",
+   "type": "objection",
+   "texte": "L'objet est solide, mais « un même culte » est trop dire. Une bénédiction plus ancienne, de même formule, existe à Kuntillet Ajrud (fin du IXe siècle, ou VIIIe selon d'autres). Le pithos B porte : « I bless you to Yahweh of Teman and to his Asherah. May he bless you and protect you ». On y lit les deux verbes de Nombres 6,24, barakh et shamar, mais le Nom y est joint à « son Ashérah ». Déesse ou objet de culte, le mot est débattu. La formule circulait donc hors du culte exclusif que défend la Torah. L'archéologie montre une bénédiction qui dure dans une religion qui change. Le dossier ne mentionne pas ce témoin gênant."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "J'ai relu l'inscription : « Yahweh de Teman et son Ashérah », avec bénir et garder. Je retire « un même culte ». La formule a circulé hors du culte exclusif, et le dossier devait le dire. Ce témoin ne contredit pourtant pas le récit biblique. 2 Rois 21,7 dit que Manassé plaça l'image d'Ashérah dans le Temple, et 23,6 que Josias la fit brûler. La Bible avoue donc ce mélange et le combat. À Ketef Hinnom, les parties lisibles joignent la bénédiction au seul nom de YHWH. Reste une continuité vérifiable : même langue, même Nom, mêmes mots de bénédiction, de Jérusalem avant l'exil à la liturgie actuelle. Le culte, lui, a été réformé."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Les rouleaux de Ketef Hinnom, trouvés en 1979, datent d'environ 600 avant notre ère et portent une forme courte de Nombres 6,24-26.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Date, lieu et texte de KH2 sont retrouvés, avec les deux omissions signalées. Renz et Röllig n'excluaient pas le IIIe ou IIe siècle. Pitard rappelle que cela ne prouve pas l'existence du livre des Nombres."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "À Kuntillet Ajrud, une bénédiction plus ancienne joint les verbes bénir et garder à « Yahweh de Teman et son Ashérah ».",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "L'inscription 3.6 porte « ybrk wyšmrk » et « wlʾšrth ». La datation va de la fin du Xe siècle à la fin du VIIIe selon les auteurs, avec environ 801 chez Meshel. « Asherah » peut désigner un objet cultuel."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "À Ketef Hinnom, les parties lisibles joignent la bénédiction au seul nom de YHWH ; 2 Rois avoue l'image d'Ashérah au Temple.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Dans KH1 et KH2, aucun autre nom divin n'est lisible, mais les deux textes sont brisés en haut et en bas. 2 Rois 21,7 et 23,6 disent bien ce que la défense rapporte."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "À Kuntillet Ajrud, une bénédiction par « Yahweh de Teman et son Ashérah » emploie barakh et shamar, comme Nombres 6,24.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Transcription lue (Meshel 3.6) : brktk, puis ybrk wyšmrk. Ce sont les verbes de Nombres 6,24. C'est une formule de lettre, « je te bénis par », non la bénédiction sacerdotale entière. Le sens d'Ashérah, déesse ou objet, reste débattu."
+   }
+  ]
+ },
+ {
+  "id": "HI-08",
+  "axe": "archeologie",
+  "titre": "Un ambassadeur grec dédie un pilier à Vāsudeva, dieu des dieux",
+  "argument": "À Besnagar, en Inde centrale, un pilier de pierre porte une inscription d'environ 113 avant notre ère. Héliodore, fils de Dion, ambassadeur du roi grec Antialcidas, s'y dit bhāgavata et consacre à Vāsudeva, « dieu des dieux », un étendard de Garuda. Le témoin est étranger, nommé, situé, et contemporain de l'objet. Trois choses en sortent. Le culte de Vāsudeva, que la tradition identifie à Krishna, était public avant notre ère. Son dieu y portait déjà le titre suprême qu'emploie la Gītā. Enfin, cette dévotion s'ouvrait à un homme né hors de l'Inde. Les fouilles ont même trouvé, dessous, un sanctuaire plus ancien.",
+  "faits": [
+   "Traduction de Richard Salomon : étendard de Garuda de Vāsudeva, dieu des dieux, fait par Héliodore, le bhāgavata, fils de Dion, de Taxila, ambassadeur du roi Antialcidas auprès du roi Bhāgabhadra.",
+   "Les fouilles de 1963-1965 suggèrent un sanctuaire elliptique plus ancien, peut-être des IVe-IIIe siècles avant notre ère, détruit par une crue vers 200, puis rebâti.",
+   "Une seconde inscription du pilier cite trois voies vers l'immortalité : maîtrise de soi, don, vigilance. On la rapproche d'un vers du Mahābhārata."
+  ],
+  "mots": [
+   {
+    "reference": "Inscription d'Héliodore, lignes 1 à 3",
+    "original": "𑀤𑁂𑀯𑀤𑁂𑀯𑀲 𑀯𑀸(𑀲𑀼𑀤𑁂)𑀯𑀲 𑀕𑀭𑀼𑀟𑀥𑁆𑀯𑀚𑁄 𑀅𑀬𑀁",
+    "translitteration": "devadevasa vā[sude]vasa garuḍadhvaje ayaṃ karito i[a] heliodoreṇa bhāgavatena",
+    "traduction": "Cet étendard de Garuda, de Vāsudeva le dieu des dieux, a été fait ici par Héliodore, le bhāgavata.",
+    "sens": "Bhāgavata : « relatif à Bhagavat, Vishnu ou Krishna » et, comme nom, « adorateur de Vishnu ». Devadeva : « dieu des dieux », dit aussi de Brahmā, Shiva ou Ganesha. Vāsudeva : patronyme de Krishna.",
+    "contexte": "Dédicace en prākrit, écriture brāhmī. Le donateur parle de lui à la troisième personne, avec père, ville, fonction et année de règne. C'est un acte public de consécration, non un récit. Les lettres « sude » sont restituées.",
+    "autres_traductions": "Harry Falk refuse de parler de « conversion » : un Grec honorait volontiers les dieux du lieu. Dahlquist a proposé une lecture bouddhique de bhāgavata, que Garuda et Vāsudeva rendent difficile. L'acte est sûr, l'intention discutée."
+   },
+   {
+    "reference": "Bhagavad-Gītā 10.15",
+    "original": "भूतभावन भूतेश देवदेव जगत्पते",
+    "translitteration": "bhūtabhāvana bhūteśa devadeva jagatpate",
+    "traduction": "Toi qui fais être les êtres, seigneur des êtres, dieu des dieux, maître du monde.",
+    "sens": "Devadeva est le même composé que sur le pilier, au vocatif. Monier-Williams cite justement ce verset pour l'emploi du titre au sujet de Vishnu-Krishna.",
+    "contexte": "Arjuna parle à Krishna. Aux versets 12-14, il le reconnaît comme brahman suprême et dit que ni dieux ni démons ne connaissent sa manifestation. Aux versets 16-18, il lui demande de décrire ses puissances. Poème dialogué, ton de louange.",
+    "autres_traductions": "Burnouf : « Dieu des dieux ». Les traductions s'accordent. Ce qui se discute est la date de la Gītā par rapport au pilier : le titre commun montre une même dévotion, pas une citation."
+   }
+  ],
+  "contre_les_autres": "Christianisme et islam : ils n'existaient pas encore. Judaïsme : il possède des inscriptions plus anciennes, mais celle-ci montre un étranger qui se dit fidèle du dieu suprême. Elle dément l'idée d'une dévotion hindoue tardive, copiée du christianisme, ou fermée par nature aux autres peuples.",
+  "limite": "Le pilier prouve un culte, pas l'existence historique de Krishna ni ses miracles. Le geste peut être diplomatique. L'identité du roi Bhāgabhadra reste débattue, et le chapiteau de Garuda n'a pas été retrouvé.",
+  "attaque": {
+   "par": "CH",
+   "type": "concession",
+   "texte": "Le fait est solide, et je l'accorde. Vers 113 avant notre ère, un ambassadeur grec nommé, venu de Taxila, se dit bhāgavata et honore Vāsudeva comme « dieu des dieux ». La dévotion à Vāsudeva n'a donc pas été copiée du christianisme : qui le prétend se trompe. Le dossier signale aussi l'avis de Falk et la piste diplomatique, ce qui est honnête. Deux réserves de portée seulement. Le titre devadeva se dit aussi de Brahmā, Shiva ou Ganesha : il exprime une louange, pas forcément un Dieu unique. Et un seul diplomate ne montre pas une mission ouverte aux peuples. Le pilier date un culte ; il n'atteste ni la vie ni les actes de Krishna."
+  },
+  "defense": {
+   "position": "maintenu",
+   "texte": "Je retiens que le fait est accordé : vers 113 avant notre ère, un Grec nommé se dit bhāgavata, et cette dévotion ne vient pas du christianisme. J'accepte les deux réserves de portée. Devadeva est un titre de louange, donné aussi à d'autres dieux, comme mon dossier le notait. Un seul homme montre que la porte pouvait s'ouvrir, non qu'une mission existait. Le pilier date un culte public, pas la vie de Krishna."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Vers 113 avant notre ère, Héliodore, de Taxila, ambassadeur d'Antialcidas, se dit bhāgavata et dédie un étendard de Garuda à Vāsudeva, dieu des dieux.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "La traduction de Salomon, reproduite dans la page, contient tous ces éléments. L'année du roi local est donnée, la quatorzième, mais 113 reste une estimation moderne."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Les fouilles de 1963-1965 suggèrent un sanctuaire elliptique plus ancien, peut-être des IVe-IIIe siècles, détruit par une crue vers 200 avant notre ère.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "La page le dit avec la même prudence. Elle ajoute un second temple détruit à son tour par une crue. Le lien du tout premier sanctuaire avec Vāsudeva est moins direct que celui du pilier inscrit."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "L'avis de Falk et la piste diplomatique existent, et devadeva se dit aussi de Brahmā, Shiva ou Ganesha.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "La page rapporte que, pour Falk, un Grec honorait volontiers des dieux étrangers, sans conversion. Elle mentionne aussi un simple geste diplomatique. Les autres emplois du titre figurent dans la notice du dictionnaire déjà citée au dossier, non rouverte ici."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "Devadeva, « dieu des dieux », est commun au pilier d'Héliodore et à Gītā 10.15 ; bhāgavata signifie adorateur de Vishnu ou Krishna.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Le vocatif devadeva est dans le texte local. Monier-Williams cite 10.15 et note le même titre pour Brahmā, Shiva et Gaṇesha. Le dossier dit lui-même que ce titre commun montre une dévotion, pas une citation."
+   }
+  ]
+ },
+ {
+  "id": "CH-05",
+  "axe": "histoire",
+  "titre": "La croix, centre de la foi chrétienne, est un fait historique très solidement établi",
+  "argument": "Le christianisme lie son salut à un événement public et daté : Jésus crucifié sous Ponce Pilate. Il pouvait donc être démenti. Or les témoins ne sont pas tous chrétiens. Tacite, romain et hostile, le rapporte. Flavius Josèphe, juif, en gardait très probablement une mention, retouchée ensuite. Le Talmud garde lui aussi le souvenir d'une exécution. Les historiens, croyants ou non, y voient un des faits les plus sûrs de sa vie. La lecture musulmane majoritaire de Coran 4:157 nie cette crucifixion, environ six siècles plus tard, sans source ancienne indépendante qui l'appuie. Sur ce point contrôlable, les faits soutiennent l'Évangile contre cette lecture.",
+  "faits": [
+   "Tacite, Annales 15,44, vers 116, écrit que « Christus » a subi la peine extrême sous Tibère, par ordre de Ponce Pilate. La plupart des savants tiennent le passage pour authentique.",
+   "La crucifixion de Jésus fait l'objet d'un accord quasi universel des historiens. Les détails, eux, restent discutés. La date exacte aussi : le vendredi 7 avril 30 ou le 3 avril 33 sont les plus souvent proposées.",
+   "Josèphe, Antiquités 18, vers 93-94 : le texte actuel est retouché par des chrétiens. Depuis la fin du XXe siècle, l'avis général y reconnaît un noyau authentique. La mention de Jacques, « frère de Jésus », au livre 20, est largement admise.",
+   "Talmud de Babylone, Sanhédrin 43a : une baraïta dit que Jésus le Nazaréen fut « pendu » la veille de Pâque. Le récit parle toutefois de lapidation et d'un tribunal juif, pas de Pilate."
+  ],
+  "mots": [
+   {
+    "reference": "Coran 4:157",
+    "original": "وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَـٰكِن شُبِّهَ لَهُمْ",
+    "translitteration": "wa-mā qatalūhu wa-mā ṣalabūhu wa-lākin shubbiha lahum",
+    "traduction": "Ils ne l'ont pas tué, ils ne l'ont pas crucifié, mais cela leur fut rendu semblable (ou : confus)",
+    "sens": "Shubbiha : forme II, passif. Lane : rendre semblable ; avec ʿalā, être rendu confus ou douteux. Cette forme n'apparaît qu'une fois dans le Coran. La forme VI, « se ressembler », y est fréquente (2:70, 2:118). Le sujet du verbe n'est pas nommé.",
+    "contexte": "Reproches aux gens du Livre (4:153-161). Le verset répond à une parole attribuée à des juifs : « Nous avons tué le Messie Jésus ». Le verset 158 ajoute que Dieu l'a élevé vers lui. Discours polémique, pas récit.",
+    "autres_traductions": "Savary (1821) : « un corps fantastique », ce qui ajoute au texte. Hamidullah comprend un faux semblant. Le remplacement par un sosie est une lecture traditionnelle, non le sens littéral du verset."
+   }
+  ],
+  "contre_les_autres": "Islam : la lecture majoritaire de 4:157 heurte le fait le mieux attesté de la vie de Jésus. Judaïsme : l'exécution n'est pas contestée ; le débat porte sur son sens. Hindouisme : le salut chrétien repose sur un événement datable et soumis à la critique, ce que l'on n'a pas au même degré pour les récits de Krishna ou Rama.",
+  "limite": "La crucifixion prouve une mort, ni la divinité de Jésus ni le salut. Tacite ne nomme pas sa source et peut dépendre de chrétiens. Des auteurs musulmans, surtout ismaéliens, ont admis la crucifixion : seule la lecture majoritaire est visée.",
+  "attaque": {
+   "par": "HI",
+   "type": "concession",
+   "texte": "Je concède le fait. Tacite, le noyau probable de Josèphe et l'accord quasi général des historiens suffisent. Aucun récit de la vie de Krishna n'a d'appui comparable, et je le reconnais. Le dossier dit aussi honnêtement que Sanhédrin 43a parle de lapidation et d'un tribunal juif : ce n'est pas un second témoin de Pilate. Une réserve sur la portée. Ce que l'histoire établit est une exécution romaine, que juifs et incroyants admettent aussi. Ce qui sauve, selon le christianisme, est le sens de cette mort. Ce sens n'est ni public ni daté. Le fait départage donc l'Évangile et la lecture musulmane majoritaire, pas le christianisme et nous."
+  },
+  "defense": {
+   "position": "maintenu",
+   "texte": "Je retiens de cette concession que la crucifixion est acquise pour nous deux, et qu'aucun récit de la vie de Krishna n'a d'appui comparable. J'accepte la réserve : l'histoire établit une exécution, pas le salut. Je précise un seul point. Le sens donné à cette mort n'est pas prouvé par sa date, mais il est lui-même ancien : « mort pour nos péchés » figure déjà dans la formule de 1 Corinthiens 15,3."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "La crucifixion fait l'objet d'un accord quasi universel ; Tacite (vers 116) la rapporte et le passage est tenu pour authentique.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les deux pages le disent, avec la réserve que les détails sont discutés et que Tacite ne donne pas sa source. Dates les plus proposées : 7 avril 30 et 3 avril 33."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Josèphe : texte retouché, mais noyau authentique selon l'avis général depuis la fin du XXe siècle ; mention de Jacques largement admise.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "La page emploie presque ces mots : « general consensus » sur un « authentic nucleus ». Elle ajoute que la nature et l'étendue exactes de ce noyau restent discutées."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "La négation musulmane arrive environ six siècles plus tard, « sans source ancienne indépendante qui l'appuie ».",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Irénée, au IIe siècle, attribue déjà à Basilide l'idée que Simon de Cyrène fut crucifié à la place de Jésus. Ce n'est pas un témoignage historique, mais la négation est plus ancienne. Le dossier l'admet dans ses divergences."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Sanhédrin 43a parle de lapidation et d'un tribunal juif : ce n'est pas un second témoin de Pilate.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "La baraïta dit : pendu la veille de Pâque, après annonce d'une lapidation. Pilate et les Romains n'y sont pas cités comme juges. Le dossier chrétien le signalait déjà."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "Coran 4,157 nie la mise à mort et la crucifixion ; shubbiha lahum : « rendu semblable » ou « confus » ; le sosie est une lecture traditionnelle.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Texte et forme conformes. Un dictionnaire donne « rendu semblable » et « rendu confus, douteux » avec ʿalā ; ici la préposition est li-. Le sujet n'est pas nommé. Le « corps fantastique » de Savary est bien un ajout."
+   }
+  ]
+ },
+ {
+  "id": "JU-05",
+  "axe": "histoire",
+  "titre": "Les archives des ennemis d'Israël confirment le cadre de son récit royal",
+  "argument": "Le judaïsme se dit alliance de Dieu avec un peuple réel, situé dans l'histoire. Pour l'époque des rois, ce cadre se contrôle chez l'ennemi. En 2 Rois 18, Ézéchias se révolte, perd ses villes fortes et paie 30 talents d'or. Les annales de Sennachérib disent la même chose : villes prises, roi enfermé à Jérusalem, 30 talents d'or. Elles ne revendiquent pas la prise de la ville. Un siècle plus tard, des tablettes de Babylone attribuent des rations à Joiakin, roi de Juda, captif avec ses fils. Le livre des Rois raconte donc aussi les défaites de son propre peuple. Cela ne prouve pas l'alliance. Cela prouve que le peuple, ses rois et son exil ne sont pas une légende tardive.",
+  "faits": [
+   "Prisme Rassam, traduit par Cogan et Tadmor : Ézéchias envoie à Ninive 30 talents d'or et 800 talents d'argent. 2 Rois 18,14 donne 30 talents d'or et 300 d'argent. L'or concorde, l'argent non.",
+   "Sennachérib dit avoir pris 46 villes fortifiées et enfermé Ézéchias à Jérusalem « comme un oiseau en cage ». Son texte ne dit rien d'une prise de Jérusalem. 2 Rois 18,13 dit aussi que toutes les villes fortes furent prises.",
+   "Des tablettes de Babylone (VAT 16378 et autres, vers 595-570 avant l'ère commune) notent des rations d'huile pour « Ya'u-kinu », roi de Juda, et ses cinq fils.",
+   "2 Rois 25,27-30 situe Joiakin captif à Babylone et dit qu'une ration régulière lui est donnée chaque jour. Le livre place toutefois cette faveur dans la 37e année de l'exil, donc après les tablettes."
+  ],
+  "mots": [
+   {
+    "reference": "2 Rois 18,14",
+    "original": "וּשְׁלֹשִׁים כִּכַּר זָהָב",
+    "translitteration": "u-sheloshim kikkar zahav",
+    "traduction": "et trente talents d'or",
+    "sens": "Kikkar : chose ronde. D'où district, pain rond, ou poids rond, le talent d'or, d'argent, de bronze ou de fer (Brown-Driver-Briggs). Ici, suivi de « or » et de « argent », c'est le poids. Jastrow : 3000 sicles.",
+    "contexte": "Récit royal en prose. Avant : réforme et révolte d'Ézéchias, chute de Samarie. Au verset 14, Ézéchias avoue « j'ai fauté » au roi d'Assyrie, à Lakish. Après : le Temple est dépouillé de son or, puis l'armée menace Jérusalem.",
+    "autres_traductions": "Segond, King James et ESV : « trente talents d'or ». New Living Translation convertit : « one ton of gold ». La conversion moderne cache la concordance du chiffre avec l'annale assyrienne."
+   }
+  ],
+  "contre_les_autres": "Christianisme et islam reconnaissent les prophètes d'Israël : ces faits appuient le socle commun, dont le judaïsme est le porteur direct, pas leurs ajouts. Face à l'hindouisme, l'atout est d'avoir des rois du récit nommés par des textes ennemis de leur temps. Je ne prétends pas qu'il n'a aucune histoire vérifiable.",
+  "limite": "Rien de cela n'atteint l'Exode ni le Sinaï, bien moins documentés. Le chiffre de l'argent diverge. Et une chronique exacte sur un tribut ne prouve pas que son interprétation religieuse soit vraie.",
+  "attaque": {
+   "par": "IS",
+   "type": "concession",
+   "texte": "L'argument est solide dans ses limites. Le tribut de 30 talents d'or, les villes prises et Joiakin captif sont attestés chez l'ennemi. L'islam reconnaît aussi des prophètes et des rois en Israël. Deux réserves. La chronologie de 2 Rois 18 résiste : Samarie tombe en l'an 6 d'Ézéchias (18,10), Sennachérib vient en l'an 14 (18,13). Cela fait huit ans. Les dates admises, vers 722 et 701, en donnent vingt et un. Des savants supposent une corégence. Ensuite, le dossier tait le sommet du récit : 185 000 Assyriens frappés par l'ange (19,35). Les extraits assyriens cités n'en disent rien. L'archive confirme le tribut, pas le miracle. Et ce cadre commun ne départage pas nos religions."
+  },
+  "defense": {
+   "position": "maintenu",
+   "texte": "Je retiens les deux réserves : la chronologie de 2 Rois 18,10 et 18,13 fait difficulté, les 185 000 morts de 19,35 n'ont pas d'appui dans les extraits assyriens cités, et l'argument confirme donc un cadre historique, sans prouver le miracle ni départager nos religions."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Les annales de Sennachérib notent 30 talents d'or, 46 villes prises, Ézéchias enfermé, sans revendiquer la prise de Jérusalem.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Tout est retrouvé, avec 800 talents d'argent contre 300 en 2 Rois. Autre écart, non signalé : l'annale place l'envoi à Ninive après le départ du roi, alors que 2 Rois 18,14 place l'accord à Lakish."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Des tablettes de Babylone attribuent des rations à Joiakin, roi de Juda, et à ses cinq fils.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Confirmé par deux pages. L'une donne environ 595-570, l'autre environ 592 avant notre ère. Le dossier signale bien que la faveur de 2 Rois 25,27, en la 37e année d'exil, est plus tardive."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "2 Rois 18 place huit ans entre la chute de Samarie et Sennachérib ; les dates admises en donnent environ vingt et un.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "18,10 donne l'an 6, 18,13 l'an 14. La page « Hezekiah » donne environ 722 et 701, et rapporte l'hypothèse d'une corégence avec Achaz."
+   }
+  ]
+ },
+ {
+  "id": "CH-06",
+  "axe": "histoire",
+  "titre": "Le témoignage de Pâques est précoce, nommé et remonte aux premiers responsables",
+  "argument": "L'annonce de la résurrection n'est pas une légende tardive. Paul écrit aux Corinthiens entre 53 et 57 environ. Il cite une formule qu'il dit avoir reçue. La plupart des spécialistes la placent à quelques années de la croix, y compris Gerd Lüdemann, qui rejette la résurrection corporelle. Elle nomme Céphas et Jacques. Or Paul les a rencontrés à Jérusalem, comme il le raconte dans une autre lettre. Il était lui-même un persécuteur. Il précise que la plupart des cinq cents témoins vivent encore. L'histoire établit donc une conviction immédiate, publique, rattachée à des personnes connues. L'explication chrétienne rend compte ensemble de cette conviction et du retournement de Paul.",
+  "faits": [
+   "1 Corinthiens est datée d'ordinaire de 53 à 57, soit moins de trente ans après la croix.",
+   "Datation de la formule de 1 Co 15 : deux ans au plus après la croix (Lüdemann), deux ou trois ans (Jesus Seminar), cinq au plus (Koester). Marxsen la juge tardive ; Ehrman doute d'une telle précision.",
+   "Galates 1,18-19 : trois ans après son appel, Paul passe quinze jours à Jérusalem auprès de Céphas et voit Jacques, « le frère du Seigneur ». Ce sont deux des témoins nommés en 1 Co 15,5.7.",
+   "Une revue savante (New Testament Studies, 2014) traite 1 Co 15,3-5 comme une formule antérieure à Paul. Elle signale aussi que plusieurs arguments courants, des deux côtés du débat sur la résurrection, sont insuffisants."
+  ],
+  "mots": [
+   {
+    "reference": "1 Corinthiens 15,3",
+    "original": "παρέδωκα γὰρ ὑμῖν ἐν πρώτοις, ὃ καὶ παρέλαβον",
+    "translitteration": "paredōka gar hymin en prōtois, ho kai parelabon",
+    "traduction": "Car je vous ai transmis en premier lieu ce que j'ai aussi reçu",
+    "sens": "Paradidōmi : remettre, transmettre par tradition (LSJ). Paralambanō : recevoir d'un autre, recevoir ce qui est transmis (LSJ, Thayer). Paul emploie déjà « vous avez reçu » en 15,1, au sujet de l'Évangile.",
+    "contexte": "Lettre de Paul à des croyants dont certains nient la résurrection des morts (15,12). Paul rappelle une base commune, puis raisonne. En 15,14-15, il admet que tout s'effondre si le Christ n'est pas ressuscité.",
+    "autres_traductions": "Segond 1910 dit « enseigné » au lieu de « transmis », ce qui affaiblit l'idée de tradition. En Galates 1,12, Paul dit n'avoir pas reçu l'Évangile d'un homme : on distingue souvent le contenu et la formule."
+   },
+   {
+    "reference": "1 Corinthiens 15,5",
+    "original": "καὶ ὅτι ὤφθη Κηφᾷ, εἶτα τοῖς δώδεκα",
+    "translitteration": "kai hoti ōphthē Kēpha, eita tois dōdeka",
+    "traduction": "et qu'il fut vu de Céphas (ou : lui apparut), puis des Douze",
+    "sens": "Ōphthē : passif de horaō, voir. LSJ : être vu, apparaître, y compris en vision (Juges 13,3 grec). Le verbe revient quatre fois en 15,5-8. Il ne décrit pas à lui seul la nature de l'apparition.",
+    "contexte": "Suite de la formule : mort, enseveli, ressuscité, vu. Paul ajoute son propre cas (15,8) avec le même verbe. Lettre argumentative, non récit détaillé.",
+    "autres_traductions": "« Il est apparu » (Segond, ESV) ou « il a été vu » (Douay, King James). La seconde souligne les témoins. Aucune ne tranche entre rencontre corporelle et vision."
+   }
+  ],
+  "contre_les_autres": "Judaïsme : les premiers témoins sont des juifs de Jérusalem, dont un persécuteur ; il faut expliquer leur conviction. Islam : sa version de la fin de Jésus arrive environ six siècles après, sans témoin nommé de l'événement. Hindouisme : les récits d'avatars n'offrent pas de témoignage personnel comparable, écrit de première main par un contemporain.",
+  "limite": "Une conviction ancienne et sincère n'est pas la preuve d'un miracle. Seul Paul écrit de première main ; les cinq cents restent anonymes. Lüdemann et Goulder expliquent les apparitions par des visions.",
+  "attaque": {
+   "par": "JU",
+   "type": "objection",
+   "texte": "J'accorde la date ancienne et la sincérité. Le point faible est ce qu'on en tire. Le seul témoin qui écrit de première main est Paul. Il emploie pour lui-même le verbe ôphthê, le même que pour Céphas (1 Co 15,5-8). Or les Actes lui font appeler son expérience une « vision céleste », optasia (26,19). Le groupe des cinq cents est anonyme, et des exégètes y voient un ajout de Paul à la formule. On établit donc une conviction, pas un corps sorti du tombeau. Enfin, Deutéronome 13,2-4 avertit qu'un signe réalisé ne suffit pas à valider un message. Notre récit du Sinaï n'a pas de témoin écrit plus proche : je n'en tire aucun avantage."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "J'accorde l'essentiel : l'histoire établit une conviction, pas un corps sorti du tombeau. Fitzmyer et Murphy-O'Connor jugent bien que les cinq cents sont un ajout de Paul ; Fitzmyer y lit aussi une invitation à vérifier. Deux précisions. Optasia est le mot de Luc, non de Paul. Et Luc distingue les cas : le Ressuscité y dit avoir « chair et os » (Lc 24,39). Paul, lui, écrit « enseveli », puis « ressuscité » (15,4) et parle d'un corps relevé, transformé (15,42-44). Les témoins affirmaient donc plus qu'une vision intérieure, même si ôphthê ne tranche pas. Sur Deutéronome 13, j'accepte le principe : un signe ne suffit pas. Le texte vise l'appel à suivre d'autres dieux ; Paul confesse « un seul Dieu, le Père » (1 Co 8,6). Notre désaccord porte alors sur la suite de ce verset."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Paul écrit entre 53 et 57, nomme Céphas et Jacques, qu'il a rencontrés, et dit que la plupart des cinq cents vivent encore.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "1 Co 15,5-7 et Ga 1,18-19 le disent. Ware (2014) traite bien 15,3-5 comme prépaulinien ; seul son résumé est accessible. Ces textes établissent une affirmation ancienne, non l'événement lui-même."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Des exégètes voient dans les cinq cents, groupe anonyme, un ajout de Paul à la formule.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "La page cite Fitzmyer, à la suite de Murphy-O'Connor. Elle ajoute que ces deux auteurs et Dodd y lisent une affirmation vérifiable à l'époque. Un ajout de Paul ne veut donc pas dire une invention."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Paul emploie ôphthê pour lui-même comme pour Céphas, et les Actes parlent pour lui d'une « vision céleste ».",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Vérifié en 1 Co 15,5-8 et Ac 26,19. Fait omis : selon la même page, Collins et Fitzmyer comprennent ôphthê comme une apparition objective ; Wright le juge ambigu."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "« Optasia est le mot de Luc, non de Paul. »",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "En Actes 26,19, c'est bien Luc qui écrit. Mais Paul emploie lui-même ce mot en 2 Corinthiens 12,1 : « visions (optasias) et révélations du Seigneur ». Il ne l'y relie pas à l'apparition de 1 Co 15,8."
+   },
+   {
+    "type": "langue",
+    "ou": "defense",
+    "fait": "« Optasia est le mot de Luc, non de Paul. »",
+    "constat": "faux",
+    "essentiel": false,
+    "explication": "Paul emploie lui-même ce mot en 2 Corinthiens 12,1 : « des visions (optasias) et des révélations du Seigneur ». Reste vrai que la phrase d'Actes 26,19 est écrite par Luc, et que Paul ne nomme pas ainsi l'apparition de 1 Corinthiens 15,8."
+   },
+   {
+    "type": "langue",
+    "ou": "defense",
+    "fait": "Paul parle d'un « corps relevé, transformé » (1 Co 15,42-44), donc de plus qu'une vision intérieure.",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Le texte dit « corps spirituel » (sōma pneumatikon), et 15,50 ajoute que « chair et sang » n'héritent pas du royaume. La défense omet ces mots, juste après avoir cité « chair et os » chez Luc. L'idée de corps reste bien présente."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "Ōphthē (1 Co 15,5-8) signifie « fut vu » ou « apparut » et ne tranche pas entre rencontre corporelle et vision.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Quatre emplois lus en 15,5-8, dont un pour Paul lui-même. LSJ donne au passif « être vu », et aussi « apparaître en vision », avec Juges 13,3 grec. Le dossier présente honnêtement les deux traductions."
+   }
+  ]
+ },
+ {
+  "id": "IS-05",
+  "axe": "histoire",
+  "titre": "Le fondateur de l'islam est attesté très tôt, même par des auteurs hostiles",
+  "argument": "Une révélation qui passe par un homme doit pouvoir dire quel homme, où et quand. Pour Mohammed, la réponse ne dépend pas des seuls croyants. Un texte grec chrétien, daté le plus souvent vers 634, parle d'un prophète apparu avec les Sarrasins et le rejette. Une chronique syriaque de 640 donne son nom. Le récit arménien attribué à Sebeos le nomme et résume son message : le Dieu d'Abraham. S'ajoute la Constitution de Médine, que presque tous les historiens font remonter à son époque. Cela ne prouve pas qu'il est prophète. Cela prouve que la prédication monothéiste examinée est bien celle d'un homme réel, dans un cadre daté.",
+  "faits": [
+   "La Doctrina Jacobi, écrit polémique chrétien en grec, est datée par la majorité des savants vers 634. Elle mentionne un prophète venu avec les Sarrasins et le déclare faux. Sean Anthony, Déroche et Dagron la placent plusieurs décennies plus tard.",
+   "La chronique syriaque de 640, de Thomas le Presbytre, note une bataille à l'est de Gaza, le vendredi 4 février 634, contre les Arabes « de Muhmd ». Elle survit dans un seul manuscrit, copié en 724.",
+   "L'histoire arménienne attribuée à Sebeos, au VIIe siècle, nomme « Mahmet », un marchand qui apprend aux siens à reconnaître le Dieu d'Abraham et leur donne des lois.",
+   "La Constitution de Médine n'existe que citée dans des ouvrages plus tardifs. Presque tous les historiens la font pourtant remonter à l'époque de Mohammed, y compris Patricia Crone, très critique envers les sources musulmanes."
+  ],
+  "mots": [
+   {
+    "reference": "Coran 3, 144",
+    "original": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ",
+    "translitteration": "wa-mā muḥammadun illā rasūlun",
+    "traduction": "Et Mohammed n'est qu'un envoyé",
+    "sens": "Lane : muḥammad signifie « homme beaucoup loué ». Le Quranic Arabic Corpus l'analyse ici comme nom propre. Le nom revient en 33, 40 ; 47, 2 ; 48, 29. Rasūl : envoyé, mot appliqué dans le même verset aux envoyés précédents.",
+    "contexte": "Discours aux croyants après un revers militaire (3, 139-154). La suite envisage sa mort : « s'il meurt ou s'il est tué, retournerez-vous sur vos talons ? » Le texte parle donc d'un homme mortel, connu des auditeurs.",
+    "autres_traductions": "Savary et Hamidullah y lisent tous deux un nom propre. Quelques auteurs modernes y ont vu un titre, « le loué ». La phrase sur sa mort possible soutient plutôt la lecture d'une personne."
+   }
+  ],
+  "contre_les_autres": "Judaïsme : la majorité des savants voit dans le Moïse biblique une figure légendaire, tout en gardant possible un personnage réel. Hindouisme : Krishna apparaît dans les sources anciennes comme un héros divin déjà vénéré. Christianisme : l'existence de Jésus est solide, l'avantage est donc mince ; ici, des témoins extérieurs et hostiles parlent vers dix ans après la mort.",
+  "limite": "L'existence d'un homme ne prouve pas sa mission. Ces textes sont brefs et parfois discordants : la Doctrina semble le croire vivant après 632. Les biographies musulmanes détaillées sont plus tardives.",
+  "attaque": {
+   "par": "JU",
+   "type": "objection",
+   "texte": "L'existence de Mohammed est solide, je la concède. Mais la conclusion va plus loin : la prédication « examinée » serait bien la sienne. Or le dossier tait ce que disent ses témoins. Dans la Doctrina Jacobi, le prophète annonce la venue de « l'Oint, le Christ » et dit tenir les clés du paradis. Sebeos lui fait promettre aux siens la terre d'Abraham et ordonner d'aller la prendre. Thomas ne rapporte qu'une bataille. Aucun des extraits que j'ai lus ne cite le Coran. Sebeos confirme bien le Dieu d'Abraham et l'interdit du vin. Ces sources attestent donc un homme et un monothéisme. Elles ne certifient pas le message coranique."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "Je corrige ma conclusion. Ces témoins ne certifient pas le Coran, et la Doctrina, qui rapporte des ouï-dire hostiles, lui prête l'annonce du Christ à venir. Thomas ne donne qu'un nom et une bataille. « Bien celle » était trop fort. Mais Sebeos en dit plus que le Dieu d'Abraham et le vin. Son Mahmet interdit aussi la charogne, le mensonge et la fornication, et fait abandonner les anciens cultes. La charogne se lit en Coran 5,3, le vin en 5,90, la fornication en 17,32. Un auteur chrétien du VIIe siècle décrit donc un profil qui recoupe le Coran sur plusieurs points précis. La promesse de la terre d'Abraham, elle, est son récit. Reste : un homme réel, un monothéisme, des lois reconnaissables."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Doctrina Jacobi vers 634 selon la majorité ; chronique de 640 nommant « Muhmd », bataille du 4 février 634, manuscrit unique copié en 724.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Tout est retrouvé, y compris les datations plus tardives d'Anthony, Déroche et Dagron. La Doctrina ne nomme pas le prophète, ce que le dossier laisse voir sans le dire nettement."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Presque tous les historiens font remonter la Constitution de Médine à l'époque de Mohammed, Crone comprise ; elle n'est connue que par des citations tardives.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "La page dit « Nearly all historians », cite Crone parmi les sceptiques qui l'acceptent, et précise que le texte ne survit que chez Ibn Ishaq (par Ibn Hisham) et Abou Oubayd."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Dans la Doctrina, le prophète annonce « l'Oint, le Christ » et dit tenir les clés du paradis ; Sebeos lui fait ordonner de prendre la terre d'Abraham.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les trois points sont dans les extraits. Dans la Doctrina, ce sont des propos rapportés par des tiers dans un texte polémique. Aucun des extraits relus ne cite le Coran."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Chez Sebeos, Mahmet interdit la charogne, le vin, le mensonge et la fornication ; cela recoupe Coran 5,3 ; 5,90 ; 17,32.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "La liste de Sebeos est exactement celle-là, avec l'abandon des « vain cults ». Les trois versets, relus en arabe, portent sur ces interdits. C'est un recoupement de contenu, pas une citation du Coran."
+   }
+  ]
+ }
+]

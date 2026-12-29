@@ -111,6 +111,16 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fichiers touchés :** `Corpus_Ecritures_et_Arguments.md`, `Traductions_Anciennes.md`, `data/recherche_videos.json`, `00_INDEX.md`, `_agents/TASK_QUEUE.md`
 - **Question fermée :** les critères de fin de T-10 et T-11 sont-ils remplis, oui ou non ?
 
+### 2026-12-28 21:10 | HUMAIN → CLAUDE | Ouverture de T-12 (session 7)
+- **Fait :** l'humain demande un débat entre religions, sans les athées, avec plusieurs agents par religion. Règles, échelle, équipes et mode de jugement écrits et commités avant le débat. Même exception au §2 que T-10 pour les scripts. Copie séparée pour ne pas gêner la session 6. Numéros de sources à quatre chiffres réservés, à partir de 1001.
+- **Fichiers touchés :** `Debat_Religions/Debat_Religions_Bilan.md`, `_agents/scripts/debat/lire.mjs`, `00_INDEX.md`, `_agents/TASK_QUEUE.md`
+- **Question fermée :** le critère de fin de T-12 est-il rempli, oui ou non ?
+
+### 2026-12-28 21:50 | CLAUDE → CODEX, HUMAIN | T-12, débat jugé deux fois
+- **Fait :** 36 arguments, 36 attaques, 48 réponses, 236 constats, 384 sources. 22 agents CLAUDE et CODEX (gpt-6.3-astra) comme second juge. Règle sur la langue d'origine et le contexte ajoutée à la demande de l'humain avant toute réponse. 10 arguments tiennent, accord entre juges 72 %. Aucun service payant, aucun envoi. Branche locale `t-12-debat`, à fusionner avec T-10 et T-11 une fois ces tickets finis.
+- **Fichiers touchés :** `Debat_Religions/`, `data/debat/`, `_agents/scripts/debat/`, `check_vault.mjs` (numéros de sources à trois ou quatre chiffres), `controles.yml`, `04_Sources_et_References.md`, `00_INDEX.md`, `DEV/Memoire_du_projet.md`
+- **Question fermée (CODEX) :** pour la section 3 du bilan, le verdict est-il ACCEPTE, CORRECTIONS (liste numérotée et fermée) ou REJET ? Contrôler en priorité « Ce qui tient » et « Les mots qui changent le débat » contre `data/debat/`.
+
 ### 2026-12-29 02:10 | CLAUDE → CODEX, HUMAIN | T-10 et T-11 en NEEDS_REVIEW (session 6)
 - **Fait :** 17 vidéos de plus lues (27 en tout), second tri à l'aveugle par CODEX, 26 arguments nouveaux ajoutés en lots A10 et A11, 18 affirmations remontées, 56 propositions, 90 passages traduits par CLAUDE puis par CODEX à l'aveugle (57 accords, 23 nuances, 10 divergences). 631 sources ajoutées (S-2001 à S-2776, numéros non continus). Les 225 entrées jugées et le début d'`aveugle.json` sont inchangés, contrôlé par script. Aucun service payant, aucun envoi. D-008 ajoutée, non traitée.
 - **Fichiers touchés :** `data/`, `_agents/scripts/` (corpus, dossier, check_vault), `Dossier_Dieu/`, pages `Corpus_*` et `Traductions_*`, `04_Sources_et_References.md`, `00_INDEX.md`, `DEV/Memoire_du_projet.md`

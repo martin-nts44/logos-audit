@@ -1,0 +1,11 @@
+[
+ {
+  "id": "JU-09",
+  "ou": "argument",
+  "debut": "Le passage ne parle pas de saignement",
+  "champ": "essentiel",
+  "avant": true,
+  "apres": false,
+  "raison": "« Essentiel » veut dire que l'argument s'écroule sans ce fait. Le vérificateur écrit le contraire : l'erreur dessert l'argument, qui en sort plus fort. Corrigé par l'orchestrateur avant le jugement ; le constat « faux » reste affiché."
+ }
+]

@@ -18,8 +18,9 @@ Ce fichier est la mémoire de travail de l'IA qui a mené le projet (Claude Opus
 | T-09 | 225 arguments pour et contre | jugés deux fois ; les textes n'ont pas été relus par un humain |
 | T-10 | Textes sacrés et arguments en ligne | fait : 17 textes, 27 vidéos, 18 affirmations remontées, 26 arguments nouveaux **pas encore jugés** |
 | T-11 | 90 passages traduits depuis les plus anciens témoins | fait deux fois, par Claude puis Codex ; aucun spécialiste humain n'a relu |
+| T-12 | Débat entre judaïsme, christianisme, islam et hindouisme | jugé deux fois (Claude et Codex) ; la synthèse n'a pas été relue |
 
-**Prochaine étape, après accord du responsable :** faire juger à l'aveugle les 26 entrées nouvelles (O-176 à O-188, P-051 à P-063) par deux modèles de fournisseurs différents, puis décider des 56 [propositions](../01_Epistemologie_et_Limites/Corpus_Propositions.md) de correction. Règles, état et écarts : [Corpus](../01_Epistemologie_et_Limites/Corpus_Ecritures_et_Arguments.md) et [Traductions](../01_Epistemologie_et_Limites/Traductions_Anciennes.md). Ce travail est dans la branche locale `t-10-corpus`, pas encore envoyée. La branche `t-12-debat` (débat entre religions, copie `D:\logos-audit-debat`) est à fusionner ensuite : ses sources portent les numéros 1001 à 1384, celles de T-10 et T-11 commencent à 2001.
+**En cours, demandé par le responsable le 2026-12-29 :** dans la branche locale `nuit-arguments-site`, qui réunit `t-10-corpus` et `t-12-debat` : juger les 26 entrées nouvelles et tenter de réfuter les entrées ouvertes (T-13), construire le site (T-14), ranger la mémoire (T-15). Rien n'est encore envoyé. Numéros de sources : T-12 de 1001 à 1384, T-10 et T-11 à partir de 2001, T-13 à partir de 3001.
 
 **Autre étape conseillée :** le test du miroir, voir [Pistes ouvertes](Pistes_ouvertes.md).
 
@@ -31,6 +32,7 @@ Ce fichier est la mémoire de travail de l'IA qui a mené le projet (Claude Opus
 - **225 arguments et pas des milliers.** Au-delà, ce sont surtout des reformulations.
 - **Pas de nouvel essai sur la prière.** Dix existent, sans effet clair, et cela impliquerait des patients.
 - **La fresque de Michel-Ange n'est pas retouchée.** Changer la peau de Dieu serait prendre position sur son apparence, ce que le projet refuse. Les réponses aux critiques prévisibles sont dans [Pourquoi ces images ?](../GRAND_PUBLIC/Pourquoi_ces_images.md).
+- **Débat entre religions (T-12) : même quota d'arguments pour tous**, quel que soit le nombre d'avocats, et pas de classement général. Les attentes de l'humain sur le résultat n'ont pas été données aux agents.
 - **Pas de catalogue de preuves formelles.** Le projet public [formal-logos](https://github.com/moritzbrantner/formal-logos) le fait déjà à grande échelle.
 
 ## Pièges rencontrés
@@ -49,6 +51,8 @@ Ce fichier est la mémoire de travail de l'IA qui a mené le projet (Claude Opus
 - **« Nouveau » dépend du lecteur.** Codex classe « nouveau » deux fois plus souvent que Claude. Garder les deux avis et l'arbitrage, jamais un seul chiffre.
 - **Un mot ancien porte souvent l'argument à lui seul.** Dans les dix passages où les deux traducteurs divergent, l'argument s'appuie presque toujours sur un mot à plusieurs sens (raqia, alaqa, ratqan). Montrer les deux lectures au lieu de choisir.
 - **Les auteurs cités ensemble ne sont pas toujours des témoins séparés.** Josèphe, Tacite et Suétone sur l'attente d'un maître venu de Judée ne font très probablement qu'une source.
+- **Les mots trompent plus que les dates.** Dans T-12, 39 % des points de langue contrôlés avaient un défaut, contre 21 % des faits. Faire contrôler la langue d'origine et le contexte par un agent à part.
+- **Le nom de la case n'est pas la thèse.** L'avocat du « polythéisme » a défendu un seul Être sous plusieurs formes : le polythéisme strict n'a pas été testé.
 - **La Bible du Rabbinat de Sefaria n'est pas mot pour mot l'imprimé de 1899.** Contrôler sur les images avant de citer.
 
 ## Faiblesses connues
@@ -75,6 +79,7 @@ Les règles complètes sont dans le [protocole](../_agents/PROTOCOL.md). Dans le
 
 ## Détails techniques utiles
 
+- **Débat (T-12).** `data/debat/` contient tout ; `debat.mjs verifier` contrôle, `debat.mjs fiches` réécrit les pages. `lire.mjs <adresse> [motif]` ouvre une page, un PDF ou une API en texte brut. Ne pas réécrire `a_juger_*.json` : c'est ce que les juges ont lu.
 - **Corpus (T-10).** `data/raw/` (340 Mo) n'est pas dans Git. Pour le refaire : `node _agents/scripts/corpus/bible.mjs telecharger`, puis `coran_qumran.mjs`, `anciens.mjs`, `inde.mjs`, et `sous_titres.mjs` pour les vidéos (il faut `uv`, qui lance l'outil libre yt-dlp). `corpus.mjs empreintes` dit si un fichier a changé, `corpus.mjs verifier` contrôle les fiches, `corpus.mjs fiches` réécrit les pages.
 - `data/videos/` garde l'avis du premier lecteur, `data/tri.json` l'avis du second, la décision et le regroupement des doublons. C'est `tri.json` qui fait foi.
 - `data/traductions/` contient la traduction A avec l'analyse de chaque mot, `data/traductions_controle.json` la traduction B et la comparaison, `data/affirmations/` les 18 chaînes de sources, `data/propositions.json` les corrections **non appliquées**.

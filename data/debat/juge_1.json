@@ -1,0 +1,377 @@
+{
+ "verdicts": [
+  {
+   "id": "JU-01",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "Contre une altération postérieure au Coran, le contrôle par En-Gedi et les rouleaux hors de Qumrân tient. Mais « déjà fixé » est trop fort avant 70 : plusieurs formes coexistaient et Deutéronome 32,8 a probablement été retouché. La défense corrige son titre.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-02",
+   "verdict": "affaibli",
+   "miroir": "partage",
+   "motif": "Deutéronome 4 et 6 exigent nettement un culte exclusif et sans image. Mais 32,8 et 4,19 font retirer « sans avoir à corriger sa source », et la négation de tout autre être divin est moins nette. L'islam en profite autant.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-03",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "La survie en exil est annoncée et observée. Mais le même oracle promet un repos sans trouble et la fin des nations, ce qui n'est pas vérifié. De plus, la phrase décisive est restituée dans 2Q13. Reste une annonce plus étroite.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-04",
+   "verdict": "ouvert",
+   "miroir": "partiel",
+   "motif": "L'adversaire accorde que la paix universelle manque. Le reste dépend d'une prémisse disputée : une seule venue, jugée sur ses effets visibles. Le critère d'échec est formulé par Maïmonide, non par Isaïe, et le chrétien lit un accomplissement en deux temps.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-05",
+   "verdict": "tient",
+   "miroir": "partage",
+   "motif": "Le tribut de 30 talents d'or, les villes prises et Joiakin captif sont confirmés par des textes ennemis. L'attaque concède ce cadre et ne touche que le miracle, que l'argument ne revendique pas. Chrétiens et musulmans reconnaissent aussi ces rois.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-06",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "L'objet, sa date et la formule sont solides. Mais Kuntillet Ajrud montre les mêmes verbes de bénédiction joints à « son Ashérah » : la « continuité de culte » se réduit à une continuité de langue, de Nom et de mots, comme la défense l'admet.",
+   "alerte": "L'attaque met entre guillemets « un même culte », expression absente de l'argument, qui dit « une même prière » et « continuité vérifiable de culte »."
+  },
+  {
+   "id": "JU-07",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "Pessahim 94b garde bien une préférence pour l'avis étranger sur le soleil. Mais le texte dit « paraissent », non « avaient raison » ; le Guide II, 8 parle de la sphère, où Rabbi réfute les nations ; rien n'en découle sur la révélation.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-08",
+   "verdict": "affaibli",
+   "miroir": "partage",
+   "motif": "Maïmonide déclare l'astrologie fausse, et les tests l'appuient en partie. Mais Jérémie interdit la peur, Rabbi Yohanan énonce une exemption et le Choulhan Aroukh garde des jours. Le titre prête au judaïsme l'avis d'un auteur. Islam et christianisme partagent ce refus.",
+   "alerte": ""
+  },
+  {
+   "id": "JU-09",
+   "verdict": "tient",
+   "miroir": "partage",
+   "motif": "Le texte rapporte bien le cas des quatre sœurs et place la vie avant le rite. L'attaque le concède, et l'erreur relevée sur le sang ne dessert que le dossier. Mais une bonne observation médicale honore autant Suśruta : elle ne départage pas.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-01",
+   "verdict": "tient",
+   "miroir": "partiel",
+   "motif": "L'ancienneté de la formule est accordée par l'attaque, et la conclusion s'arrête là : pas de légende tardive. Galates 1,12 montre que le verbe ne prouve pas une chaîne humaine, mais le dossier disait déjà ce lien déduit, non attesté.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-02",
+   "verdict": "ouvert",
+   "miroir": "partiel",
+   "motif": "Tout dépend d'une prémisse disputée : un amour parfait exige-t-il un autre éternellement aimé, ou une disposition suffit-elle ? Jean 17,24 ne suffit pas seul, 17,5 favorise la lecture chrétienne, et ces textes montrent deux personnes, non trois.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-03",
+   "verdict": "ouvert",
+   "miroir": "partiel",
+   "motif": "Le texte est antérieur à Jésus et parle de souffrance pour autrui. L'identité du serviteur reste disputée : Israël est nommé serviteur plusieurs fois avant, mais « mon peuple » l'en distingue, dans un verset au texte incertain. « Mieux » reste un jugement de foi.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-04",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "La diffusion mondiale est réelle, mais Isaïe 49,6 demande aussi le retour des tribus, non accompli, et Actes 13,47 suit le verset comme un ordre. « Promesse risquée » est retirée. L'islam peut réclamer une part de la même diffusion.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-05",
+   "verdict": "tient",
+   "miroir": "partiel",
+   "motif": "La cible est précise : la lecture majoritaire de Coran 4,157. Tacite et l'accord quasi général des historiens suffisent contre elle, et l'attaque le concède. L'argument ne prétend prouver ni le salut ni la divinité. Il n'atteint ni judaïsme ni hindouisme.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-06",
+   "verdict": "ouvert",
+   "miroir": "partiel",
+   "motif": "Une conviction ancienne, publique et rattachée à des personnes connues est établie. Que l'explication chrétienne soit la bonne reste disputé : ôphthê ne tranche pas entre rencontre et vision, et Paul est seul à écrire de première main.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-07",
+   "verdict": "tient",
+   "miroir": "partage",
+   "motif": "La Didachè et Augustin refusent bien l'horoscope, et l'essai de Pune appuie ce point précis. Les esprits invoqués par Augustin n'y changent rien, puisqu'il nie l'art lui-même. Mais l'islam et Maïmonide partagent ce refus : aucun avantage propre.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-08",
+   "verdict": "affaibli",
+   "miroir": "partage",
+   "motif": "Matthieu 25 et Basile ont inspiré une naissance importante de l'hôpital. Mais la source principale signale des établissements de soins en Inde dès le Ve siècle avant notre ère, et Ashoka un soin public. La défense reconnaît un titre trop large.",
+   "alerte": ""
+  },
+  {
+   "id": "CH-09",
+   "verdict": "affaibli",
+   "miroir": "partage",
+   "motif": "Béthesda, Pilate et Yehohanan confirment des lieux, un nom et un usage. Mais la liste taisait Quirinius, daté de l'an 6, après Hérode. La défense retire « le cadre précis des Évangiles ». Les archives royales d'Israël donnent un appui comparable.",
+   "alerte": "« Seul document de son vivant » qui nomme Pilate est à nuancer : un anneau de l'Hérodion, publié en 2018, porte peut-être aussi ce nom."
+  },
+  {
+   "id": "IS-01",
+   "verdict": "tient",
+   "miroir": "partiel",
+   "motif": "L'archétype écrit unique vient des manuscrits et l'attaque le juge solide. Il faut seulement dire « squelette consonantique » au lieu de « lettre ». La fidélité avant Uthman n'est pas prouvée, mais la conclusion écarte seulement une composition étalée sur des siècles.",
+   "alerte": "Les feuillets de Birmingham portent des parties des sourates 18 à 20, et non seulement « 19 à 20 »."
+  },
+  {
+   "id": "IS-02",
+   "verdict": "affaibli",
+   "miroir": "partage",
+   "motif": "L'énoncé coranique est simple, mais la théologie sunnite a aussi sa formule de conciliation, « ni Lui, ni autre que Lui ». La défense reconnaît son titre faux sur ce point. Deutéronome 4,35 et 6,4 disent déjà la même unité.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-03",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "Coran 32,3, 28,46 et 34,44 parlent d'un peuple sans avertisseur avant Muhammad. La justice ne repose plus que sur 17,15, dont la portée est discutée. L'explication par l'oubli reste cohérente, mais sans trace historique et peu testable.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-04",
+   "verdict": "ouvert",
+   "miroir": "partiel",
+   "motif": "Tout dépend de la date de la sourate : avant 622 selon la tradition et Nöldeke, après coup selon Tesei. Le calcul de 614 à 622 est retiré, et aucun manuscrit ne tranche. L'annonce reste possible, non établie.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-05",
+   "verdict": "affaibli",
+   "miroir": "partage",
+   "motif": "Un homme réel, monothéiste et législateur est attesté très tôt par des auteurs extérieurs. Mais ces témoins ne citent pas le Coran, et la Doctrina lui prête l'annonce du Christ : « bien celle » est retiré. Jésus est attesté de façon comparable.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-06",
+   "verdict": "tient",
+   "miroir": "partage",
+   "motif": "Le hadith refuse nettement de lier l'éclipse à la mort d'un homme, et Bukhari 1059, cité contre lui, répète cette règle. L'éclipse reste un avertissement religieux, non un présage de destin. Jérémie et la Didachè le précèdent : rien de distinctif.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-07",
+   "verdict": "tient",
+   "miroir": "partage",
+   "motif": "L'argument se dit modeste : une loi cohérente et contrôlable à l'œil. L'attaque n'atteint pas cela, seulement la comparaison avec les autres calendriers, retirée. Le calendrier juif ancien reposait aussi sur l'observation du croissant : l'avantage n'est pas propre.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-08",
+   "verdict": "refute",
+   "miroir": "partiel",
+   "motif": "Ithm est un péché, non un dommage du corps : lire 2,219 comme un bilan de santé est un contresens moderne. L'étude de 2022 place aussi le moindre risque au-dessus de zéro après 40 ans. L'auteur retire l'argument.",
+   "alerte": ""
+  },
+  {
+   "id": "IS-09",
+   "verdict": "tient",
+   "miroir": "partiel",
+   "motif": "Une drachme de l'an 66, une stèle de 71 et le Dôme de 72 portent bien le noyau de la foi au premier siècle de l'hégire. Zuhayr ne prouve que la date. L'absence de 4,157 au Dôme ne montre aucune doctrine différente.",
+   "alerte": "L'attaque présente « le jour où Jésus meurt » comme un écart avec l'islam actuel ; or la formule vient du Coran lui-même (19,33)."
+  },
+  {
+   "id": "HI-01",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "La transmission orale est remarquable, accents compris. Mais le texte récité applique des règles sonores plus tardives, et aucun manuscrit ne le contrôle avant 1040 environ. La voix a gardé une édition très ancienne, non l'état d'origine : la défense corrige son titre.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-02",
+   "verdict": "tient",
+   "miroir": "partiel",
+   "motif": "Le traité est authentique, et l'argument disait déjà que le culte a beaucoup changé. Le fonds commun avec l'Iran et le toponyme yhwȝ retirent l'avance sur les autres, non l'attestation elle-même. Les noms sont anciens, ce qui ne prouve pas leur vérité.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-03",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "L'unité derrière les noms est une lecture ancienne, appuyée par les Upanishads et Yāska. Mais la Gītā vise les cultes de son milieu et juge sévèrement leurs fidèles. L'étendre à la diversité de tous les peuples est moderne : la défense l'accorde.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-04",
+   "verdict": "affaibli",
+   "miroir": "partiel",
+   "motif": "« Aucune peine n'est sans fin » n'est pas vrai de tout l'hindouisme : Madhva s'y oppose, avec l'appui de Gītā 16,19-20. Le karma recule l'inégalité sans expliquer pourquoi la série existe. Reste une réponse cohérente, qui fait payer une faute ignorée.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-05",
+   "verdict": "refute",
+   "miroir": "partiel",
+   "motif": "Les deux thèses tombent. Aucun texte du Véda n'est cité et la Gītā ne chiffre pas le yuga : les milliards viennent de Manu. « Rien à réinterpréter » est faux, car quatorze Manus placent des hommes où la géologie n'en trouve aucun.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-06",
+   "verdict": "affaibli",
+   "miroir": "partage",
+   "motif": "Le calcul d'Āryabhaṭa et l'échec du test de Pune sont exacts. Mais Héraclide proposait déjà la rotation, et Manu 2,30 règle un rite sur les astres : l'avantage est retiré, et « notre foi ne repose pas sur elle » est reconnu trop large.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-07",
+   "verdict": "tient",
+   "miroir": "partage",
+   "motif": "Le geste décrit est réel et reconnu par des chirurgiens. C'est le lambeau du front, non de la joue, qui passa en Europe : l'argument le disait déjà, seul le titre restait ambigu. Mérite médical comparable à Yevamot 64b, sans portée doctrinale.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-08",
+   "verdict": "tient",
+   "miroir": "partiel",
+   "motif": "L'attaque concède le fait : vers 113 avant notre ère, un Grec nommé honore Vāsudeva comme « dieu des dieux ». L'argument n'en tire ni la vie de Krishna ni un miracle. Le judaïsme a des inscriptions plus anciennes de son propre culte.",
+   "alerte": ""
+  },
+  {
+   "id": "HI-09",
+   "verdict": "refute",
+   "miroir": "partage",
+   "motif": "Gītā 4,5 dit qu'Arjuna ignore ses naissances : le texte n'annonce aucun souvenir à vérifier. Seuls 33 dossiers sur environ 2 500 ont un écrit préalable, et ces cas aideraient autant d'autres religions. L'auteur retire l'argument.",
+   "alerte": ""
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q-JU-IS",
+   "issue": "partielle",
+   "motif": "Aucun verset du Pentateuque n'est produit, et un texte réécrit n'est pas plaidé. Isaïe 42 est proposé, mais la ressemblance n'identifie personne. Coran 7,157 reste ici une affirmation de foi."
+  },
+  {
+   "id": "Q-JU-HI",
+   "issue": "partielle",
+   "motif": "Le verset est reconnu et décrit des renaissances, non une règle. Mais Satyakāma est accepté comme brahmane présumé, et 4.3.22 parle du sommeil profond : ces correctifs ne corrigent pas la caste."
+  },
+  {
+   "id": "Q-CH-HI",
+   "issue": "partielle",
+   "motif": "Kavaṣa offre un vrai récit de śruti contre une exclusion, mais c'est une exception pour un homme. Le coût du karma est admis : l'idée d'une naissance méritée n'est pas écartée."
+  },
+  {
+   "id": "Q-IS-JU",
+   "issue": "partielle",
+   "motif": "Sources exactes : le Talmud avoue des oublis, et Houlda montre des porteurs restants. La contradiction se dissipe, mais au prix de la chaîne sans perte : l'essentiel est concédé."
+  },
+  {
+   "id": "Q-CH-JU",
+   "issue": "partielle",
+   "motif": "Lévitique 26 et Osée 14 appuient réellement la repentance en exil. Mais « suffisent » n'est pas dans le texte, et Maïmonide admet bien un moyen de substitution en attendant."
+  },
+  {
+   "id": "Q-HI-IS",
+   "issue": "partielle",
+   "motif": "Aucun groupe dominant niant la croix n'est nommé. La lecture rapportée par Tabari, qui renvoie la victoire à Muhammad, évite la contradiction, mais l'auteur la reconnaît tardive et moins naturelle."
+  },
+  {
+   "id": "Q-IS-CH",
+   "issue": "partielle",
+   "motif": "Aucun verset n'énonce les deux natures, ce qui est admis. Philippiens 2 et Luc 2,52 en donnent les éléments, mais Hébreux 5,8 parle d'obéissance apprise, non d'ignorance."
+  },
+  {
+   "id": "Q-CH-IS",
+   "issue": "partielle",
+   "motif": "Aucun témoin du Ier siècle n'est connu, l'auteur le dit. L'erreur de bonne foi des disciples rend la lecture cohérente, au prix d'un Dieu qui laisse durer cette erreur."
+  },
+  {
+   "id": "Q-IS-HI",
+   "issue": "partielle",
+   "motif": "Sur la prière, la réponse est claire et bien appuyée : on parle à plus grand que soi. Sur le critère entre Shankara et Madhva, aucun arbitre commun n'existe, ce qui est avoué."
+  },
+  {
+   "id": "Q-HI-CH",
+   "issue": "partielle",
+   "motif": "Séparer la ruine du Temple du jour inconnu est possible, mais construit par l'exégète : 13,24 relie les deux. L'attente proche et non réalisée des premiers chrétiens est concédée."
+  },
+  {
+   "id": "Q-JU-CH",
+   "issue": "partielle",
+   "motif": "Le sens de genea est gardé et des exégètes soutiennent cette lecture. Mais « tout cela » suit de près la venue du Fils de l'homme : réponse possible, non contraignante, comme elle l'avoue."
+  },
+  {
+   "id": "Q-HI-JU",
+   "issue": "partielle",
+   "motif": "Rashbam et Rashi admettent la gêne, avec franchise. Mais l'interdit pour les nations ne repose plus que sur la loi de Noé, tradition rabbinique, et non sur ce verset."
+  }
+ ],
+ "axes": [
+  {
+   "axe": "livres",
+   "mieux_etaye": "IS",
+   "motif": "L'archétype écrit unique, proche d'Uthman, est tiré des manuscrits et résiste à l'attaque. Les titres juif et hindou ont dû être réduits. Le christianisme montre un message très ancien plus qu'un livre fixé. Cela atteste une édition, pas une révélation."
+  },
+  {
+   "axe": "histoire",
+   "mieux_etaye": "CH",
+   "motif": "La crucifixion est le seul fait du domaine qui départage nettement deux traditions, contre la lecture majoritaire de Coran 4,157. Les autres dossiers sont solides aussi, mais confirment un cadre, un homme ou des noms divins que personne ne conteste ici."
+  },
+  {
+   "axe": "theologie",
+   "mieux_etaye": "aucune",
+   "motif": "Les thèses musulmanes, juive et hindoues reculent après l'attaque, et l'argument chrétien dépend d'une prémisse disputée. Chaque tradition garde une cohérence et une difficulté propres. L'unité sans image est commune au judaïsme et à l'islam."
+  },
+  {
+   "axe": "ciel",
+   "mieux_etaye": "aucune",
+   "motif": "Le refus de l'astrologie se trouve dans les trois traditions abrahamiques, le calendrier lunaire est une loi et non un savoir, et l'avantage tiré d'Āryabhaṭa est retiré. Les milliards d'années tombent. Rien ne départage."
+  },
+  {
+   "axe": "corps",
+   "mieux_etaye": "aucune",
+   "motif": "Yevamot 64b et Suśruta sont les deux dossiers les plus solides, mais leurs défenseurs admettent qu'une bonne observation médicale ne départage pas. L'hôpital chrétien est réduit par des précédents indiens, et l'argument musulman sur l'alcool est retiré."
+  },
+  {
+   "axe": "archeologie",
+   "mieux_etaye": "egalite",
+   "motif": "Judaïsme et hindouisme ont chacun une inscription datée de leur propre culte : Ketef Hinnom vers 600 et Héliodore vers 113 avant notre ère. L'islam affiche sa foi dès son premier siècle. Les fouilles chrétiennes confirment surtout un décor."
+  },
+  {
+   "axe": "propheties",
+   "mieux_etaye": "aucune",
+   "motif": "Isaïe 53, le critère messianique et la sourate 30 restent ouverts, chacun sur une prémisse disputée. Jérémie 46 et Isaïe 49 ne sont vérifiés qu'en partie, et l'argument hindou est retiré. Aucune annonce ne s'impose aux autres traditions."
+  }
+ ],
+ "equipes": [
+  {
+   "equipe": "JU",
+   "point_fort": "Un cadre royal confirmé par les archives de ses ennemis, une inscription d'environ 600 avant notre ère et des témoins écrits datés, avec des limites clairement avouées.",
+   "point_faible": "Des titres trop larges : texte « déjà fixé », refus de l'astrologie prêté à tous. L'oracle de Jérémie n'est vérifié qu'en partie, et rien d'indépendant n'atteint le Sinaï."
+  },
+  {
+   "equipe": "CH",
+   "point_fort": "La crucifixion, attestée aussi par des non-chrétiens, et une formule de foi très précoce : le fait le mieux établi du débat, décisif contre la lecture majoritaire de Coran 4,157.",
+   "point_faible": "Le passage d'une conviction ancienne à la résurrection reste ouvert. Marc 13,30 ne reçoit qu'une réponse possible, et Quirinius oblige à réduire l'exactitude prêtée aux Évangiles."
+  },
+  {
+   "equipe": "IS",
+   "point_fort": "Un modèle écrit du Coran fixé en une génération, établi par les manuscrits, et un fondateur attesté très tôt par des auteurs extérieurs et parfois hostiles.",
+   "point_faible": "La lecture majoritaire de 4,157 heurte un fait solide, sans témoin du Ier siècle. Aucun verset du Pentateuque n'appuie 7,157, et l'argument sur l'alcool est retiré."
+  },
+  {
+   "equipe": "HI",
+   "point_fort": "Deux témoins étrangers et datés, le traité du Mitanni et le pilier d'Héliodore, une transmission orale remarquable, et une grande franchise sur la portée de ses preuves.",
+   "point_faible": "Deux arguments tombent, les milliards d'années et la renaissance. Le lien entre faute passée et naissance hors caste reste écrit, et plusieurs correctifs cités ne visent pas la caste."
+  }
+ ]
+}

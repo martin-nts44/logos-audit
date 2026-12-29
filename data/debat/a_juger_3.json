@@ -1,0 +1,796 @@
+[
+ {
+  "id": "JU-07",
+  "axe": "ciel",
+  "titre": "Le Talmud consigne que les savants étrangers avaient raison sur le soleil",
+  "argument": "Une tradition se juge aussi à sa façon de traiter l'erreur. En Pessahim 94b, les sages d'Israël disent que le soleil passe la nuit au-dessus du firmament. Les sages des nations disent qu'il passe sous la terre. Rabbi, chef de sa génération, déclare la seconde opinion plus vraisemblable. Le Talmud garde la défaite des siens. Maïmonide en tire une règle : quand une preuve est solide, peu importe que l'auteur soit prophète ou païen. Il l'applique au calendrier, fondé sur la science grecque. La révélation n'est donc pas engagée dans une vieille image du ciel. Je n'invoque aucun miracle scientifique : j'invoque une honnêteté écrite, ancienne et contrôlable.",
+  "faits": [
+   "Pessahim 94b oppose « sages d'Israël » et « sages des nations » sur la course nocturne du soleil. Rabbi juge plus vraisemblable l'avis des nations. Sa preuve, les sources tièdes la nuit, est fausse, mais sa conclusion va dans le bon sens.",
+   "Maïmonide, Sanctification du mois 17,24 : les calculs viennent de livres grecs ; devant une preuve sans défaut, on ne regarde pas si l'auteur est prophète ou des nations.",
+   "Guide des égarés II, 8 : Maïmonide dit que les sages ont, sur ce point d'astronomie, abandonné leur théorie pour celle d'autrui, et que chacun accepte ce qui lui paraît prouvé.",
+   "Le mois moyen du calendrier juif vaut 29 jours, 12 heures et 793 parts sur 1080, soit 29,530594 jours. L'écart avec la valeur actuelle est de moins d'une seconde. Cette valeur est babylonienne, vers 300 avant l'ère commune."
+  ],
+  "mots": [
+   {
+    "reference": "Talmud de Babylone, Pessahim 94b",
+    "original": "וְנִרְאִין דִּבְרֵיהֶן מִדְּבָרֵינוּ",
+    "translitteration": "ve-nir'in divrehen mi-devarenu",
+    "traduction": "et leurs paroles paraissent [justes] plus que les nôtres",
+    "sens": "Nir'eh, forme passive de « voir » : être vu, apparaître, sembler ; en hébreu postbiblique aussi « être approuvé ». La phrase exprime une préférence raisonnée, pas une certitude. Le comparatif vient du « mi- », « plus que ».",
+    "contexte": "Débat talmudique né d'une question de distance pour la Pâque. Juste avant : la taille du monde, puis la rotation des astres, où Rabbi critique au contraire les nations. Juste après : la hauteur du soleil selon les saisons.",
+    "autres_traductions": "L'édition Davidson/Steinsaltz rend « appears to be more accurate than our statement ». « Exact » est une glose : l'hébreu dit seulement que ces paroles « paraissent » préférables. L'argument tient avec le sens faible."
+   }
+  ],
+  "contre_les_autres": "Face à tous, l'argument est limité : une tradition gagne en crédit quand ses textes d'autorité gardent la trace de leurs erreurs. Il vise ceux qui, au nom de l'islam, de l'hindouisme ou du christianisme, cherchent la science moderne dans leurs versets. Les savants de ces traditions qui refusent cette méthode ne sont pas visés.",
+  "limite": "Le Talmud avait bien une cosmologie fausse, firmament compris. Le calendrier dérive d'environ un jour tous les 216 ans par rapport au soleil. Sa valeur du mois est empruntée, non révélée.",
+  "attaque": {
+   "par": "CH",
+   "type": "objection",
+   "texte": "L'appel à Maïmonide se retourne. Dans le Guide II, 8, il parle de la sphère fixe et du mouvement des astres. Il cite : les sages des nations « ont vaincu » les sages d'Israël. Cette phrase ne figure pas dans l'hébreu de Pessahim 94b que j'ai ouvert. Et sur ce point précis, la page dit l'inverse : Rabbi oppose « une réfutation » aux nations. Il ne leur donne l'avantage que sur la course nocturne du soleil, par une preuve fausse, celle des sources tièdes. Le Talmud garde donc un débat, non une règle de soumission aux faits. Cette règle est de Maïmonide, dix siècles après Rabbi. La franchise du passage reste belle, mais elle ne dit rien de la révélation."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "Exact : « ont vaincu » manque dans notre Pessahim 94b, et sur la sphère, Rabbi réfute les nations. Deux précisions. Rav Aha bar Yaakov conteste aussitôt cette réfutation. Et Rabbénou Tam, cité par la Chita Mekoubetset, emploie lui aussi « ont vaincu ». L'expression circulait donc au-delà de Maïmonide, mais Rabbénou Tam en conclut que la vérité reste aux sages d'Israël. Je retire donc toute « règle » talmudique. Le titre vise le soleil, et ce point tient : Rabbi préfère l'avis étranger, avec une mauvaise preuve. Un midrash dit aussi : si l'on t'affirme qu'il y a de la sagesse chez les nations, crois-le. C'est une franchise ancienne. Elle ne prouve pas la révélation, je l'ai écrit."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "En Pessahim 94b, Rabbi juge l'avis des nations sur le soleil nocturne plus vraisemblable que celui des sages d'Israël.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Le texte le dit, avec l'argument des sources tièdes la nuit. Le titre du dossier va plus loin (« avaient raison ») : Rabbi dit seulement que leurs paroles « paraissent » préférables."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Dans le Guide II, 8, Maïmonide dit que les sages ont abandonné leur théorie astronomique pour celle d'autrui.",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "La citation est juste, mais elle vise la sphère fixe et le mouvement des étoiles, non la course du soleil. Or, sur la sphère, Rabbi oppose en Pessahim 94b une réfutation aux nations. Le dossier ne le précise pas."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "La phrase « ont vaincu les sages d'Israël » ne figure pas dans l'hébreu actuel de Pessahim 94b.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Recherche refaite dans le texte hébreu de Sefaria : aucune forme de ce verbe. Seule cette édition a été contrôlée, non les manuscrits. Des médiévaux comme Rabbénou Tam parlent aussi d'une victoire des nations."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Rabbénou Tam, cité par la Chita Mekoubetset, dit que les nations ont vaincu, mais que la vérité est avec les sages d'Israël.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "L'hébreu le dit : victoire « en arguments », mais « la vérité est comme les sages d'Israël ». Ce témoin affaiblit l'idée d'une soumission aux faits. L'objection de Rav Aha bar Yaakov est aussi retrouvée."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "En Pessahim 94b, « nir'in divrehen mi-devarenu » : l'avis des nations « paraît » préférable au nôtre sur le soleil.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Le texte hébreu est bien cité. Le verbe signifie paraître, d'où une préférence et non une certitude. Le dossier signale que « plus exact » est une glose du traducteur. Le titre, « avaient raison », est donc un peu plus fort que le mot étudié."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "« Ont vaincu », cité par Maïmonide, manque dans Pessahim 94b ; sur la sphère, Rabbi réfute les nations.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Aucune forme de « natsaḥ » dans le texte hébreu ouvert. Rabbi dit « teshuvah le-divrehem », réponse à leurs paroles. Rav Aha conteste ensuite cette preuve. Rabbénou Tam connaît aussi la formule « ont vaincu », comme la défense le montre."
+   }
+  ]
+ },
+ {
+  "id": "JU-08",
+  "axe": "ciel",
+  "titre": "« Ne craignez pas les signes du ciel » : un refus que les tests appuient",
+  "argument": "Dans un monde où l'on lisait le destin dans les astres, Jérémie 10,2 interdit de craindre les signes du ciel. Rabbi Yohanan en tire : « pas d'astre pour Israël ». Maïmonide va au bout : prédire les jours favorables par l'astrologie est interdit, et de plus faux. Il ne dit pas que ces arts marchent mais sont défendus ; il dit qu'ils sont mensonge et vide. Cette thèse est testable. Dans l'essai en double aveugle publié par Carlson en 1985, les astrologues n'ont pas fait mieux que le hasard. Le judaïsme n'a pas toujours tenu cette ligne. Mais son prophète en donne le principe et son grand codificateur en donne la formulation nette, huit siècles avant l'expérience.",
+  "faits": [
+   "Chabbat 156a oppose deux avis. Rabbi Hanina : l'astre rend sage, rend riche, et il y a un astre pour Israël. Rabbi Yohanan : il n'y en a pas, avec Jérémie 10,2 pour preuve.",
+   "Maïmonide, Lois sur l'idolâtrie, chapitre 11 : agir selon un calcul astrologique est passible de coups. La fin du chapitre appelle toutes ces pratiques mensonge, vide et vanité.",
+   "Carlson, Nature 318, 1985, p. 419-425 : 28 astrologues devaient associer plus de 100 thèmes de naissance à des profils psychologiques, en double aveugle. Résultat : pas mieux que le hasard.",
+   "Dans la culture hindoue, l'astrologie (jyotisha) intervient couramment dans le choix du nom, du mariage ou d'un emménagement. Les tests n'ont trouvé aucune preuve de son pouvoir de prédiction."
+  ],
+  "mots": [
+   {
+    "reference": "Jérémie 10,2",
+    "original": "וּמֵאֹתוֹת הַשָּׁמַיִם אַל תֵּחָתּוּ",
+    "translitteration": "u-me-otot ha-shamayim al tehattu",
+    "traduction": "et devant les signes des cieux, ne soyez pas brisés d'effroi",
+    "sens": "Ot : signe, marque, étendard, miracle, avertissement, présage. Hatat : être brisé, être terrifié (Brown-Driver-Briggs). Jérémie 17,18 emploie le même verbe pour l'effroi. Le verset interdit la peur ; il ne dit pas en toutes lettres que les signes sont faux.",
+    "contexte": "Oracle en vers adressé à la maison d'Israël. Avant, au chapitre 9 : annonce de jugement. Après, en 10,3-16 : satire des idoles, bois et métal, appelées « souffle vain », face au Créateur du ciel.",
+    "autres_traductions": "Segond : « ne craignez pas ». King James et ESV : « dismayed ». BSB : « terrified ». La fin est « car » (Segond, KJV) ou « bien que » (BSB, NASB) les nations s'en effraient. L'interdit reste le même."
+   },
+   {
+    "reference": "Talmud de Babylone, Chabbat 156a",
+    "original": "אֵין מַזָּל לְיִשְׂרָאֵל",
+    "translitteration": "ein mazzal le-Yisra'el",
+    "traduction": "il n'y a pas d'astre pour Israël",
+    "sens": "Mazzal : station des étoiles, constellation du zodiaque, planète ; de là, astre de naissance, destin. Jastrow rend la phrase : Israël ne dépend pas de l'astre de naissance. Même page : l'astre « rend sage », « rend riche ».",
+    "contexte": "Débat rabbinique. Avant : liste des caractères selon le jour ou l'heure de naissance, prise au sérieux. Après : Rav cite Abraham, à qui Dieu dit de sortir de son astrologie.",
+    "autres_traductions": "On peut lire « aucun astre n'agit sur Israël » ou « Israël échappe à son astre ». La seconde lecture laisse un pouvoir aux astres sur les autres peuples. Seul Maïmonide supprime cette ambiguïté."
+   }
+  ],
+  "contre_les_autres": "L'argument pèse surtout face à l'hindouisme, où l'astrologie touche des choix religieux et familiaux courants. Face au christianisme et à l'islam, qui ont aussi des condamnations de l'astrologie, il marque une antériorité : Jérémie parle bien avant eux. Il ne les réfute pas.",
+  "limite": "Le Talmud ne rejette pas l'astrologie d'une seule voix : Chabbat 156a la prend largement au sérieux. L'essai de Carlson a aussi des critiques. Refuser une erreur ne prouve pas une révélation.",
+  "attaque": {
+   "par": "IS",
+   "type": "objection",
+   "texte": "La preuve dit autre chose que le titre. Rabbi Yohanan conclut de Jérémie 10,2 : les nations s'en effraieront, mais pas Israël. C'est une exemption, non une réfutation. Maïmonide, dans le même code, déclare les astres vivants, doués d'âme et d'intelligence. Surtout, le grand code postérieur garde l'usage : ne rien commencer le lundi ni le mercredi, se marier à la lune croissante (Yoré Déa 179,2). La glose de Rema ajoute : ce qu'on sait contraire au mazzal, on ne le fait pas. Enfin, Carlson a testé des thèmes de naissance, pas les « jours favorables » que vise Maïmonide. Les tests appuient donc Maïmonide en partie, non « le judaïsme »."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "J'accepte trois corrections. Rabbi Yohanan énonce une exemption. Maïmonide croit les astres vivants. Le Choulhan Aroukh garde un usage sur les jours, et Rema tient compte du mazzal. Le titre devait dire « Maïmonide », non « le judaïsme ». Mais l'attaque omet la ligne précédente. Yoré Déa 179,1 interdit de consulter ceux qui lisent les étoiles. Rema en 179,2 ajoute qu'il ne faut pas rechercher ces choses, car « tu seras entier » avec Dieu. L'interdit de consulter est donc commun, et Pessahim 113b l'enseigne déjà. L'idée que l'astrologie est fausse, elle, est minoritaire. Carlson n'a pas testé les jours favorables. Il a testé les thèmes de naissance, proches de l'astre natal que Rabbi Hanina défend en Chabbat 156a."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Dans l'essai de Carlson (Nature, 1985), 28 astrologues n'ont pas fait mieux que le hasard en double aveugle.",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "C'est la conclusion publiée. Ertel a refait le calcul en 2009 : p = 0,054 et p = 0,04, soit un écart marginal. Il juge cela insuffisant pour valider l'astrologie. D'autres essais, plus larges, sont négatifs."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Maïmonide interdit les jours favorables fondés sur l'astrologie et déclare ces pratiques fausses et vaines.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Le chapitre 11 prévoit des coups pour qui agit selon un calcul astrologique. Sa fin parle de « falsehood and lies », puis de « emptiness and vanity »."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Le Choulhan Aroukh garde l'usage de ne rien commencer le lundi ni le mercredi, et de se marier à la lune croissante ; Rema tient compte du mazzal.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Yoré Déa 179,2 et sa glose le disent. L'attaque omet pourtant 179,1, qui interdit de consulter ceux qui lisent les étoiles, et la fin de la glose, qui déconseille d'enquêter. La défense corrige cela exactement."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Rabbi Yohanan énonce une exemption d'Israël, non une réfutation des astres.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Chabbat 156a conclut de Jérémie 10,2 : les nations s'en effraieront, mais pas Israël. Mazzal est l'astre de naissance selon Jastrow. Jérémie interdit la peur des signes, sans les dire faux. Le dossier admettait cette seconde lecture."
+   }
+  ]
+ },
+ {
+  "id": "JU-02",
+  "axe": "theologie",
+  "titre": "Un seul Dieu, sans figure : l'énoncé le plus net est dans la Torah",
+  "argument": "Tous admettent ici le divin. Reste à savoir qui le dit sans avoir à corriger sa source. En Deutéronome 4, Israël est rassemblé au Horeb. Il entend une voix et ne voit aucune forme. Le texte en tire deux règles : ne représenter Dieu sous aucune figure, ni homme ni femme, et savoir qu'« il n'y en a pas d'autre ». L'unité et l'absence de figure vont ensemble dans le même discours. Maïmonide en fait une doctrine : un Dieu sans corps, dont l'unité ne se divise pas en parties. L'islam redira cette unité, le Jésus de Marc la récite. Aucun n'a eu à l'introduire. Ce que le christianisme ajoute, trois personnes et une incarnation, demande une démonstration que ce texte ne fournit pas.",
+  "faits": [
+   "Interrogé sur le premier commandement, Jésus répond par le Shema : « Écoute, Israël, le Seigneur notre Dieu, le Seigneur est un » (Marc 12,29). Le scribe approuve : « il n'y en a pas d'autre que lui » (12,32).",
+   "La Stanford Encyclopedia of Philosophy écrit que le Nouveau Testament ne contient aucune doctrine trinitaire explicite. La doctrine n'est clairement et pleinement affirmée que vers la fin de la controverse arienne (325-381). Beaucoup de théologiens la jugent déductible du texte.",
+   "Maïmonide, Fondements de la Torah 1,7-8 (XIIe siècle) : Dieu n'est un ni comme un genre ni comme un corps divisible. Il cite Deutéronome 6,4 pour l'unité et 4,15 pour l'absence de corps.",
+   "Ce Dieu unique n'est pas réservé à Israël pour le salut. La Tossefta, Sanhédrin 13, rapporte rabbi Yehoshua : il y a des justes parmi les nations qui ont part au monde à venir. Le même passage cite un avis contraire."
+  ],
+  "mots": [
+   {
+    "reference": "Deutéronome 4,15 (et 4,12.16)",
+    "original": "כִּי לֹא רְאִיתֶם כָּל־תְּמוּנָה",
+    "translitteration": "ki lo re'item kol temunah",
+    "traduction": "car vous n'avez vu aucune forme",
+    "sens": "Temunah : forme, ressemblance, représentation (Brown-Driver-Briggs). Dix emplois bibliques. En 4,16.23.25, le mot désigne l'image interdite. En Nombres 12,8, Moïse contemple pourtant la « temunah » du Seigneur.",
+    "contexte": "Moïse rappelle le Horeb au peuple. Avant : une voix sort du feu (4,12). Après : interdiction de toute figure, « mâle ou femelle », d'animal ou d'astre (4,16-19). Discours d'exhortation et de loi.",
+    "autres_traductions": "NIV et ESV : « no form ». KJV : « no manner of similitude ». L'accord est large. Le texte dit qu'on n'a rien vu. Que Dieu soit incorporel par nature est la lecture de Maïmonide."
+   },
+   {
+    "reference": "Deutéronome 6,4",
+    "original": "יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד",
+    "translitteration": "YHWH elohenu YHWH ehad",
+    "traduction": "YHWH notre Dieu, YHWH est un (ou : YHWH est notre Dieu, YHWH seul)",
+    "sens": "Ehad : le nombre un, puis unique, seul, premier, un certain (Brown-Driver-Briggs augmenté). C'est le numéral ordinaire. Il ne signifie par lui-même ni « unité composée » ni « simplicité absolue ».",
+    "contexte": "Moïse parle à Israël. Avant : promesse de longs jours au pays. Après : aimer Dieu de tout son cœur, puis ne pas suivre les dieux des peuples voisins (6,14). Appel à une fidélité exclusive.",
+    "autres_traductions": "NIV et ESV : « the LORD is one ». NLT : « the LORD alone ». La première dit ce que Dieu est, la seconde qui Israël doit servir. L'hébreu permet les deux."
+   },
+   {
+    "reference": "Deutéronome 4,35",
+    "original": "יְהוָה הוּא הָאֱלֹהִים אֵין עוֹד מִלְבַדּוֹ",
+    "translitteration": "YHWH hu ha-elohim, en od milvaddo",
+    "traduction": "YHWH, lui, est le Dieu ; il n'y en a pas d'autre en dehors de lui",
+    "sens": "Bad, avec préposition : à part, seul, en dehors de. Od avec « en » : ne plus, pas d'autre. La formule revient sans « milvaddo » en 4,39, « dans les cieux en haut et sur la terre en bas ».",
+    "contexte": "Conclusion du même discours. Avant : quel peuple a entendu la voix de Dieu et survécu (4,33) ? Après : garder ses lois (4,40). Le ton est celui d'une confession tirée d'une expérience collective.",
+    "autres_traductions": "Berean : « there is no other besides Him ». Young : « none else besides Him ». L'accord est net. Des historiens discutent si la phrase nie l'existence ou seulement la valeur des autres dieux."
+   }
+  ],
+  "contre_les_autres": "Christianisme : Trinité et incarnation sont des développements à justifier, non le sens simple de Deutéronome 4 et 6. Islam : l'accord sur l'unité est réel, mais ce texte la dit bien avant le Coran. Hindouisme : là où l'image sert de support au culte, la Torah l'exclut par principe. Des écoles hindoues affirment aussi un absolu sans forme.",
+  "limite": "La Bible donne aussi à Dieu des mains, un visage, et une « forme » vue par Moïse (Nombres 12,8). Le verset 4,19, sur les astres « attribués » aux peuples, embarrasse. L'incorporalité stricte est une lecture, forte, mais une lecture.",
+  "attaque": {
+   "par": "IS",
+   "type": "objection",
+   "texte": "L'islam approuve l'unité affichée ici. L'objection vise la phrase « sans avoir à corriger sa source ». Le même livre la dément. En Deutéronome 32,8, le Très-Haut fixe les frontières des peuples selon le nombre des « fils d'Israël ». Le manuscrit de Qumrân 4QDeut-j (4Q37) lit « fils de Dieu », bené elohim. La Septante suppose une leçon voisine. Emanuel Tov parle, pour le texte massorétique, d'une « correction ». La formule reçue a donc probablement été retouchée là où elle gênait. J'admets qu'on peut y lire des anges, et que 32,39 nie tout autre dieu. Mais 4,19, sur les astres « attribués » aux peuples, va dans le même sens. L'énoncé « le plus net » a une histoire moins nette."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "L'objection est juste sur un point : je retire « sans avoir à corriger sa source ». En 32,8, la forme reçue est probablement une correction, et 4,19 embarrasse aussi. Mais l'argument s'appuyait sur Deutéronome 4,15, 4,35 et 6,4, non sur 32,8. Même avec « fils de Dieu », le poème garde ses deux affirmations. En 32,12, le Seigneur conduit seul son peuple, « et point de dieu étranger avec lui ». En 32,39 : « pas de dieu à côté de moi ». Les êtres de 32,8 n'y reçoivent aucun culte. Reste donc ceci : l'exigence d'un culte exclusif et sans figure est nette. La négation de tout autre être divin est moins nette, et des historiens la discutent."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Selon la Stanford Encyclopedia, le Nouveau Testament ne contient aucune doctrine trinitaire explicite ; elle n'est pleinement affirmée que vers la fin de la controverse arienne.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les deux phrases sont dans l'article. Il ajoute que beaucoup de théologiens jugent la doctrine déductible du Nouveau Testament, ce que le dossier signale aussi."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Maïmonide fonde l'unité sans corps sur la Torah ; le Raavad objecte que des hommes « plus grands et meilleurs » ont cru le contraire.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "Les deux textes sont retrouvés. Le Raavad refuse le mot hérétique et cite des hommes « plus grands et meilleurs que lui », trompés par des versets et surtout par des récits rabbiniques. L'incorporalité n'était donc pas unanime."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "La formule reçue de Deutéronome 32,8 a probablement été retouchée ; la phrase « sans avoir à corriger sa source » est donc démentie.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Tov soutient cette retouche. Elle porte sur 32,8, non sur les versets cités par l'argument (4,15 ; 4,35 ; 6,4). La défense a retiré la phrase."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "En Deutéronome 6,4, eḥad est le numéral « un » ; on peut lire « YHWH est un » ou « YHWH seul ».",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Le verset et les dictionnaires confirment le numéral ordinaire. La phrase sans verbe permet les deux lectures. Le contexte (6,5 et 6,14) demande une fidélité exclusive. Le dossier évite à raison d'y lire une « unité composée » ou une simplicité philosophique."
+   },
+   {
+    "type": "langue",
+    "ou": "defense",
+    "fait": "Même avec « fils de Dieu » en 32,8, le poème garde 32,12 et 32,39, et ces êtres ne reçoivent aucun culte.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Citations justes. Un témoin manque : en 32,43, 4Q44 lit « prosternez-vous devant lui, tous les dieux », absent du texte massorétique. Cela confirme qu'ils ne sont pas adorés, mais aussi que la négation de tout autre être divin y est moins nette."
+   }
+  ]
+ },
+ {
+  "id": "IS-06",
+  "axe": "ciel",
+  "titre": "L'islam refuse de lire la mort des hommes dans les éclipses et les astres",
+  "argument": "Des recueils sunnites et chiites attribuent au Prophète une règle nette : le soleil et la lune ne s'éclipsent ni pour la mort ni pour la vie de personne. Une éclipse visible à Médine a bien eu lieu le 27 janvier 632. L'occasion d'y montrer un signe en sa faveur existait. La réponse transmise est la prière, pas le présage. Le Coran donne aux étoiles un usage pratique : se guider de nuit. Un hadith rattache la science tirée des étoiles à la magie. Or les tests contrôlés n'ont trouvé aucun pouvoir à l'astrologie de naissance. Sur ce point vérifiable, la norme religieuse a placé la frontière au bon endroit.",
+  "faits": [
+   "Bukhari 1042, d'après Ibn Omar : le soleil et la lune ne s'éclipsent « ni pour la mort ni pour la vie de quelqu'un ». Le numéro 1043 place la parole le jour où mourut Ibrahim, fils du Prophète.",
+   "Le canon de la NASA calcule une éclipse annulaire le 27 janvier 632. Amina Inloes (2026) admet ce fait, mais soutient qu'Ibrahim n'est pas mort ce jour-là. Elle note que la parole circule aussi sans mention d'Ibrahim.",
+   "Test en double aveugle de Shawn Carlson, Nature, 1985 : 28 astrologues devaient associer plus de 100 thèmes de naissance à des profils psychologiques. Ils n'ont pas fait mieux que le hasard.",
+   "Ibn Qayyim al-Jawziyya (1292-1350) attaque l'astrologie par des arguments d'observation : pourquoi donner une grande influence à Mercure, le plus petit astre, ou à de simples points imaginaires du ciel ?"
+  ],
+  "mots": [
+   {
+    "reference": "Hadith, Bukhari 1042",
+    "original": "لاَ يَخْسِفَانِ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ",
+    "translitteration": "lā yakhsifāni li-mawti aḥadin wa-lā li-ḥayātihi",
+    "traduction": "ils ne s'éclipsent ni pour la mort de quelqu'un ni pour sa vie",
+    "sens": "Un dictionnaire arabe ancien explique que khasafa et kasafa sont employés l'un pour l'autre dans ce hadith. L'usage courant réserve kusūf au soleil et khusūf à la lune.",
+    "contexte": "Parole rapportée, non coranique. La suite dit : « ce sont deux signes parmi les signes de Dieu ; quand vous les voyez, priez ». Bukhari 1040 à 1043 et 1060 donnent des versions voisines.",
+    "autres_traductions": "La traduction anglaise usuelle ajoute « naissance » entre parenthèses après « vie ». L'arabe dit seulement « vie ». Le refus du présage reste le même. Le texte n'explique pas le mécanisme de l'éclipse."
+   },
+   {
+    "reference": "Coran 6, 97",
+    "original": "جَعَلَ لَكُمُ ٱلنُّجُومَ لِتَهْتَدُوا۟ بِهَا",
+    "translitteration": "jaʿala lakumu n-nujūma li-tahtadū bihā",
+    "traduction": "il a fait pour vous les étoiles afin que vous vous guidiez par elles",
+    "sens": "Najm : étoile, 13 emplois dans le Coran selon le Quranic Arabic Corpus. En 16, 16, même idée : on se dirige par l'étoile. En 7, 54 et 16, 12, les étoiles sont soumises à l'ordre de Dieu.",
+    "contexte": "Énumération des bienfaits du Créateur (6, 95-99) : graine, aube, soleil et lune, étoiles, pluie. Le verset précise « dans les ténèbres de la terre et de la mer ». Il s'agit de voyage, pas de destin.",
+    "autres_traductions": "Le sens d'orientation est clair dans l'arabe. Mais le verset n'interdit pas l'astrologie : cette conclusion vient des hadiths et des juristes."
+   },
+   {
+    "reference": "Hadith, Abou Dawoud 3905",
+    "original": "مَنِ اقْتَبَسَ عِلْمًا مِنَ النُّجُومِ اقْتَبَسَ شُعْبَةً مِنَ السِّحْرِ",
+    "translitteration": "mani qtabasa ʿilman mina n-nujūmi qtabasa shuʿbatan mina s-siḥri",
+    "traduction": "qui puise une science des étoiles puise une branche de la magie",
+    "sens": "Le texte dit « science tirée des étoiles ». Un dictionnaire arabe moderne distingue ʿilm an-nujūm, astronomie, et ʿilm at-tanjīm, astrologie. Cette distinction n'est pas dans le hadith lui-même.",
+    "contexte": "Parole attribuée au Prophète par Ibn Abbas, dans le chapitre d'Abou Dawoud sur la divination et les présages. Plusieurs spécialistes modernes la jugent « bonne » (hasan), un degré sous « authentique ».",
+    "autres_traductions": "La traduction anglaise écrit « astrology ». C'est une interprétation, appuyée par le titre du chapitre. Lue sans contexte, la phrase semblerait viser toute science des étoiles."
+   }
+  ],
+  "contre_les_autres": "Judaïsme : le Talmud (Shabbat 156a) garde un débat ouvert, Rabbi Hanina affirmant l'influence des astres ; Maïmonide, lui, la rejette. Hindouisme : le jyotisha, qui inclut aujourd'hui l'astrologie, compte parmi les six disciplines auxiliaires du Véda. Christianisme : avantage faible, car la condamnation de l'astrologie y est aussi ancienne ; je n'en tire rien.",
+  "limite": "Des souverains et savants musulmans ont pratiqué l'astrologie. Avicenne niait surtout qu'on puisse en connaître les effets. Et refuser l'astrologie ne suffit pas à prouver une révélation : Maïmonide le fait aussi.",
+  "attaque": {
+   "par": "CH",
+   "type": "objection",
+   "texte": "Le tri des textes est trop favorable. Bukhari 1059, dans le même livre des éclipses, montre le Prophète se levant effrayé, « craignant que ce ne soit l'Heure ». Il ajoute que par ces signes Dieu « effraie ses serviteurs ». L'éclipse n'annonce plus la mort d'un homme, mais elle reste un avertissement. Quant aux étoiles, le Coran ne leur donne pas qu'un usage pratique : 67,5 parle de lampes, dont Dieu a fait des projectiles contre les démons. Le dossier omet ces deux textes. J'accorde que le refus du présage de mort est réel et honorable. Mais Jérémie 10,2 et la Didachè, plus anciens, refusaient déjà ces craintes ou l'astrologie : rien ici ne distingue l'islam."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "Les deux textes existent et mon dossier devait les citer. Bukhari 1059 montre bien la crainte de l'Heure. Mais il répète la règle : ces signes n'arrivent « ni pour la vie ni pour la mort » de quelqu'un. La réponse prescrite est l'invocation et le pardon demandé. Craindre Dieu devant le ciel n'est pas y lire un destin humain. L'éclipse reste donc un avertissement religieux, non un phénomène neutre. Quant à 67,5, je reconnais que les étoiles n'y ont pas un usage seulement pratique. Le verset relève du monde invisible ; il ne donne aucun horoscope, mais aucun savoir astronomique non plus. Enfin, Jérémie 10,2 et la Didachè sont plus anciens. L'argument montre une norme saine, partagée. Il ne distingue pas l'islam."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Éclipse du 27 janvier 632 visible à Médine ; parole « ni pour la mort ni pour la vie », placée par Bukhari 1043 le jour où mourut Ibrahim.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "L'éclipse figure au catalogue de la NASA ; Inloes la dit visible à Médine. Les hadiths sont exacts. Mais Inloes juge le lien avec la mort d'Ibrahim « historically untrue ». L'« occasion » invoquée est donc contestée, comme le dossier le signale."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "« Les tests contrôlés n'ont trouvé aucun pouvoir à l'astrologie de naissance. »",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Le dossier n'en cite qu'un, celui de Carlson (Nature, 1985), au résultat bien rapporté : 28 astrologues, plus de 100 thèmes, niveau du hasard. L'article lui-même n'a pas été ouvert. Le pluriel dépasse la preuve fournie."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Bukhari 1059 : le Prophète se lève effrayé, craignant l'Heure ; Dieu effraie par là ses serviteurs. Coran 67,5 : lampes faites projectiles contre les démons.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les deux textes sont relus en arabe et disent cela. L'attaque ne cite pas que le même hadith répète : ces signes n'arrivent ni pour la mort ni pour la vie de personne. La défense le rappelle à juste titre."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Bukhari 1059 montre le Prophète effrayé, craignant l'Heure ; Coran 67,5 fait des lampes du ciel des projectiles contre les démons.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Faziʿan yakhshā an takūna s-sāʿa, puis « Dieu effraie par là ses serviteurs » : conforme. La crainte de l'Heure est l'explication du narrateur, non une parole du Prophète. 67,5 dit rujūman li-sh-shayāṭīn."
+   }
+  ]
+ },
+ {
+  "id": "IS-08",
+  "axe": "corps",
+  "titre": "Sur l'alcool, le Coran pèse avantages et torts, et conclut juste",
+  "argument": "Je laisse de côté les « miracles » embryologiques, trop dépendants du sens prêté aux mots. Prenons une règle claire. Le Coran reconnaît que le vin a des avantages pour les gens. Il affirme que le mal l'emporte, puis ordonne de l'éviter et nomme un dommage social : l'hostilité. La grande étude mondiale publiée en 2018 arrive à un bilan de même forme : des effets utiles existent parfois, mais le niveau de consommation qui réduit le plus les pertes de santé est zéro. Le verset parle d'abord de péché, non de médecine. Mais une loi censée venir du Créateur doit protéger le corps, et celle-ci le fait pour tous, sans exception de rite.",
+  "faits": [
+   "Étude GBD 2016, Lancet 2018 : l'alcool est le septième facteur de risque mondial de décès, et le premier chez les 15-49 ans, avec 12,2 % des décès masculins et 3,8 % des décès féminins.",
+   "La même étude place à zéro verre par semaine la consommation qui réduit le plus les dommages, avec un intervalle d'incertitude de 0 à 0,8 verre.",
+   "L'étude GBD 2020, Lancet 2022, nuance : chez les 40 ans et plus, la courbe de risque est en J, avec un minimum entre 0,114 et 1,87 verre par jour selon la région et l'âge.",
+   "Coran 5, 90-91 qualifie le vin et le jeu de souillure venant de Satan et ordonne : « évitez-le ». Le motif donné est l'hostilité, la haine et l'oubli de la prière."
+  ],
+  "mots": [
+   {
+    "reference": "Coran 2, 219",
+    "original": "وَإِثْمُهُمَآ أَكْبَرُ مِن نَّفْعِهِمَا",
+    "translitteration": "wa-ithmuhumā akbaru min nafʿihimā",
+    "traduction": "et le péché des deux est plus grand que leur utilité",
+    "sens": "Ithm : péché, faute, acte illicite qui mérite punition (Lane) ; 35 emplois comme nom dans le Coran, dont 2, 173 et 2, 182. Nafʿ : utilité ; la même racine donne manāfiʿ, « avantages », dans ce verset.",
+    "contexte": "Suite de réponses à des questions (2, 215-222) : aumône, combat au mois sacré, vin et jeu, orphelins, règles. Genre : loi. « Les deux » désigne le vin et le jeu de hasard, pas le vin seul.",
+    "autres_traductions": "Hamidullah : « péché ». Savary : « plus funestes qu'utiles », ce qui tire vers le dommage. L'arabe oppose une faute à une utilité. Le lire comme bilan médical serait un anachronisme."
+   },
+   {
+    "reference": "Coran 5, 90",
+    "original": "إِنَّمَا ٱلْخَمْرُ وَٱلْمَيْسِرُ",
+    "translitteration": "innama l-khamru wa-l-maysiru",
+    "traduction": "le vin et le jeu de hasard ne sont que...",
+    "sens": "Khamr : jus de raisin fermenté qui enivre, ou, plus largement, tout jus enivrant (Lane, qui rapporte les deux avis). Lane rattache le nom à l'idée de voiler l'esprit.",
+    "contexte": "Loi adressée aux croyants, après les règles sur les serments (5, 89) et avant l'appel à obéir (5, 92). Le vin est cité avec les pierres dressées et les flèches divinatoires.",
+    "autres_traductions": "« Vin » ou « boissons enivrantes » : l'écart est réel et a des effets en droit. Bukhari 5585 élargit : toute boisson qui enivre est interdite."
+   }
+  ],
+  "contre_les_autres": "Christianisme : 1 Timothée 5, 23 conseille un peu de vin pour l'estomac ; le droit catholique exige du vin de raisin à la messe. Judaïsme : le Psaume 104, 15 loue le vin qui réjouit le cœur. Hindouisme : ses textes découragent souvent l'alcool, mais les règles varient selon la caste. L'islam pose une règle unique.",
+  "limite": "Le verset vise le péché, pas la santé. L'étude de 2022 est moins tranchée pour les plus de 40 ans. D'autres groupes, comme les adventistes, interdisent aussi l'alcool.",
+  "attaque": {
+   "par": "JU",
+   "type": "objection",
+   "texte": "Le dossier dit que le Coran « conclut juste » et protège le corps « pour tous ». Son propre mot l'arrête : ithm est un péché, et il reconnaît qu'un bilan médical serait anachronique. Son étude de 2022 l'arrête aussi. Chez les 40 ans et plus, le niveau de moindre risque dépasse zéro. Elle conclut que les recommandations doivent varier selon l'âge et le lieu, l'inverse d'une « règle unique ». Enfin, le dossier omet Coran 16,67. La boisson enivrante (sakar) tirée des dattes et du raisin y figure, avec une « bonne nourriture », dans un signe pour ceux qui raisonnent. L'interdit est une loi religieuse respectable. Ce n'est pas un savoir du corps confirmé."
+  },
+  "defense": {
+   "position": "retire",
+   "texte": "Je retire l'argument comme preuve d'un savoir du corps. Ithm est un péché, et l'étude de 2022 conclut à des conseils variant selon l'âge et le lieu. Mon titre, « conclut juste », ne tient pas. J'aurais aussi dû citer 16,67. Tabari rapporte plusieurs avis anciens : verset antérieur à l'interdiction, ou abrogé par elle. Selon Ibn Abbas, la « bonne nourriture » est le licite et sakar l'illicite. Mais Tabari lui-même refuse l'abrogation et comprend sakar comme une boisson permise. Le mot est donc discuté chez nous. Ce qui demeure est modeste : une loi religieuse, motivée en 5,91 par la haine et l'oubli de la prière. Sa prudence convient surtout aux jeunes adultes, chez qui l'étude place le moindre risque près de zéro."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "GBD 2016 : alcool septième facteur de risque, premier chez les 15-49 ans (12,2 % et 3,8 % des décès), moindre dommage à zéro verre (0 à 0,8).",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Tous les chiffres sont dans le résumé. Le chiffre de zéro est une moyenne pour l'ensemble des effets sur la santé."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "L'étude de 2022 place le moindre risque au-dessus de zéro chez les 40 ans et plus et recommande des conseils variant selon l'âge et le lieu.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Le résumé donne de 0,114 à 1,87 verre par jour et conclut à des recommandations « varying by age and location ». L'intervalle de la valeur la plus basse inclut toutefois zéro (0 à 0,403)."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Sur 16,67, Tabari refuse l'abrogation et comprend sakar comme une boisson permise ; chez les jeunes adultes, le moindre risque est près de zéro.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "Tabari préfère « tout ce qu'il est permis d'en boire » et exclut le vin et l'enivrant, contre plusieurs anciens qui lisaient « vin ». Pour les 15-39 ans, l'étude donne de 0 à 0,603 verre par jour."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "Coran 2,219 pèserait avantages et torts du vin, et « le mal l'emporte », comme un bilan de santé.",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "Ithm signifie péché, faute punissable, non dommage du corps. Le verset oppose une faute à une utilité et vise aussi le jeu. Le dossier l'écrit dans sa ligne « Mot », mais le titre et le raisonnement glissent vers la santé."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Coran 16,67 cite une « boisson enivrante » (sakar) avec une bonne nourriture, dans un signe pour ceux qui raisonnent.",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Sens bien attesté : Lane donne d'abord « vin », avant l'interdiction. Mais il est présenté comme sûr. Lane rapporte aussi « ce qui est interdit », vinaigre ou nourriture. Tabari exclut ici la boisson enivrante."
+   },
+   {
+    "type": "langue",
+    "ou": "defense",
+    "fait": "Tabari refuse l'abrogation de 16,67 et comprend sakar comme une boisson permise ; Ibn Abbas y voit l'illicite.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "Vérifié dans l'arabe. Tabari conclut : tout ce qu'il est licite de boire, tiré du dattier et de la vigne. Il écarte le vin et toute boisson enivrante. C'est son choix, fondé en partie sur la loi, non l'avis unique."
+   }
+  ]
+ },
+ {
+  "id": "HI-02",
+  "axe": "histoire",
+  "titre": "Des dieux du Véda sont pris à témoin dans un traité du XIVe siècle",
+  "argument": "Notre plus ancien témoin extérieur n'est pas indien. Un traité entre le roi hittite Suppiluliuma et Shattiwaza de Mitanni, conservé sur tablettes à Hattusa, prend à témoin Mitra, Varuna, Indra et les Nāsatya. Ces mêmes noms se retrouvent réunis dans un vers du Rig-Véda. Un document diplomatique étranger, sans souci d'apologie, montre donc que ces dieux étaient invoqués comme garants de la parole donnée au XIVe siècle avant notre ère. Les hymnes qui les nomment sont toujours récités. Parmi les quatre traditions, l'hindouisme peut ainsi montrer une attestation externe très ancienne de ses noms divins, avec un culte qui n'a pas été abandonné, même s'il a beaucoup changé.",
+  "faits": [
+   "La liste des témoins du traité KBo I 1 nomme les dieux Mitra, les dieux Varuna, Indra et les dieux Nasatya, au milieu de nombreux dieux hourrites et mésopotamiens.",
+   "Les traités de Shattiwaza (CTH 51 et 52) sont datés de la seconde moitié du XIVe siècle avant notre ère ; Jamison et Witzel retiennent environ 1380.",
+   "La stèle de Merneptah, vers 1208 avant notre ère, est la plus ancienne mention écrite d'un groupe nommé Israël. Elle nomme un peuple, pas son Dieu."
+  ],
+  "mots": [
+   {
+    "reference": "Rig-Véda 10.125.1",
+    "original": "अहं मित्रावरुणोभा बिभर्म्यहमिन्द्राग्नी अहमश्विनोभा",
+    "translitteration": "aham mitrāvaruṇobhā bibharmy aham indrāgnī aham aśvinobhā",
+    "traduction": "Moi, je porte Mitra et Varuna tous deux, moi Indra et Agni, moi les deux Aśvin.",
+    "sens": "Les Aśvin sont les Nāsatya du traité. Monier-Williams rend nāsatya par « secourable, bienveillant », surtout au duel, comme nom des Aśvin dans le Rig-Véda. Il juge très improbable l'étymologie « non-mensonger ».",
+    "contexte": "Hymne de huit strophes à la première personne. La voix qui parle est, selon la tradition, Vāc, la Parole divine. Elle dit porter les dieux et traverser tous les êtres. L'hymne précédent parle d'Agni, de Varuna et d'Indra ; le suivant invoque Varuna, Mitra et Aryaman.",
+    "autres_traductions": "Le traité met Mitra et Varuna au pluriel (« les dieux Mitra »), là où le Véda a un duel. Certains y voient une façon hourrite de noter une paire, d'autres un groupe. Le rapprochement reste solide, sans être une citation."
+   }
+  ],
+  "contre_les_autres": "Judaïsme : le premier texte extérieur qui nomme Israël est environ un siècle plus récent, et il nomme un peuple. Christianisme et islam : leurs événements fondateurs sont postérieurs de plus d'un millénaire. Cela favorise notre ancienneté attestée, pas à elle seule notre vérité.",
+  "limite": "Ancienneté n'est pas vérité. Le traité atteste des noms divins indo-aryens, pas le Rig-Véda lui-même ni l'hindouisme actuel. Jamison et Witzel appellent la religion védique un prédécesseur de l'hindouisme, très différent de lui.",
+  "attaque": {
+   "par": "CH",
+   "type": "objection",
+   "texte": "Le traité est authentique, mais il prouve moins. Indra et Nāsatya figurent aussi dans l'Avesta, comme démons : ces noms viennent d'un fonds indo-iranien commun, pas du seul hindouisme. « Un culte qui n'a pas été abandonné » est trop fort : Varuna, jadis souverain, est devenu gardien de l'ouest et dieu des eaux. Le dossier omet surtout un rival. Un texte égyptien d'Amenhotep III, au XIVe siècle aussi, nomme « le pays des Shasou de yhwȝ ». C'est un nom de lieu, et son lien avec YHWH est une hypothèse, mais des savants la défendent. L'avance sur le Dieu d'Israël n'est donc pas acquise. Et l'ancienneté d'un nom, le dossier l'admet, ne dit rien de sa vérité."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "J'accepte trois corrections. Indra et Nāsatya viennent d'un fonds commun avec l'Iran. Varuna a perdu son rang souverain. Le toponyme yhwȝ, sous Amenhotep III, est du même siècle : je ne revendique plus d'avance certaine sur le nom du Dieu d'Israël. Voici ce qui reste. L'Avesta range Indra et Nāsatya parmi des démons. Le traité les invoque comme garants, avec Mitra et Varuna, groupe que réunit aussi Rig-Véda 10.125.1. D'après Mayrhofer, ce vocabulaire a des traits proprement indo-aryens. Le culte de Varuna, diminué, garde des fêtes, comme Narali Poornima. Je dis donc : culte transformé, non intact. Un dieu nommé comme garant est plus explicite qu'un nom de lieu. Cela ne prouve pas sa vérité."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Le traité KBo I 1 prend à témoin les dieux Mitra, les dieux Varuna, Indra et les dieux Nasatya, au XIVe siècle avant notre ère.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "La liste d'après Beckman donne ces quatre noms parmi de nombreux autres dieux. Une spécialiste citée date l'accord de la seconde moitié du XIVe siècle. Jamison et Witzel écrivent environ 1380. Une seconde page confirme les noms."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "« Ces mêmes noms se retrouvent réunis dans un vers du Rig-Véda » (10.125.1).",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Le vers nomme Mitra et Varuna, Indra et Agni, puis les deux Aśvin. Le mot Nāsatya n'y figure pas. L'identité des Aśvin et des Nāsatya est admise. Ce sont donc les mêmes dieux, pas exactement les mêmes noms."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Un texte d'Amenhotep III, au XIVe siècle, nomme « le pays des Shasou de yhwȝ » : un toponyme, dont le lien avec YHWH est une hypothèse défendue par des savants.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "La page donne ce texte, dit que yhwȝ est un toponyme et cite Astour et Van der Toorn. Une autre page y voit l'occurrence plausible la plus ancienne du nom, avec un lien encore incertain."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Indra et Nāsatya figurent dans l'Avesta comme démons ; Varuna, jadis souverain, est devenu gardien de l'ouest et dieu des eaux.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "Vendidad 10.9 et 19.43 listent Indra, Sarva et Nanghaithya parmi les démons. La page sur Varuna dit que sa suprématie ancienne a diminué et le montre gardien de l'ouest. Elle lui garde une autorité morale dans les Purāṇas."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Mayrhofer relève des traits proprement indo-aryens au Mitanni ; Varuna garde des fêtes, comme Narali Poornima.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "La page Mitanni oppose Mayrhofer à Kammenhuber sur ce point. La page Varuna décrit les offrandes de riz, fleurs et noix de coco faites à Varuna par des pêcheurs du Maharashtra."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "Les « mêmes noms » que le traité (Mitra, Varuna, Indra, Nāsatya) se retrouvent réunis dans un vers du Rig-Véda.",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Rig-Véda 10.125.1 porte aśvinā, pas nāsatyā, et joint Agni à Indra. Le rapprochement passe par une équivalence sûre : Nāsatya nomme les Aśvin dans le Rig-Véda. Ce sont les mêmes dieux, pas exactement les mêmes noms."
+   }
+  ]
+ },
+ {
+  "id": "CH-07",
+  "axe": "ciel",
+  "titre": "L'Église ancienne a refusé l'horoscope ; les tests lui donnent raison",
+  "argument": "L'astrologie est un point que l'on peut tester. La Didachè interdit déjà l'astrologue. Augustin ajoute un argument de raison : des jumeaux nés presque ensemble ont des vies très différentes. Des essais modernes confirment ce doute. En Inde, vingt-sept astrologues n'ont pas fait mieux que le hasard. Or le jyotisha est une discipline auxiliaire du Véda dans l'hindouisme, et le Talmud rapporte des sages qui admettent l'influence des astres. L'argument est modeste : le christianisme n'a pas découvert l'astronomie. Mais son enseignement ancien a rejeté une croyance fausse, pour une raison claire. Les astres sont des créatures ; ils ne gouvernent ni la volonté ni le destin.",
+  "faits": [
+   "Didachè 3, l'un des plus anciens textes chrétiens hors du Nouveau Testament : « ne sois ni enchanteur, ni astrologue », car cela mène à l'idolâtrie (ma traduction d'après l'anglais).",
+   "Augustin, Cité de Dieu V, 1-2 : les jumeaux, conçus ensemble et nés à bref intervalle, diffèrent souvent en actes, métiers, honneurs et mort. Les astrologues n'ont jamais pu dire pourquoi.",
+   "Test de Pune, lancé en 2008 : 27 astrologues, 40 horoscopes chacun, moyenne de 17,25 bonnes réponses contre 20 attendues au hasard. Une institution a obtenu 102 bonnes réponses sur 200.",
+   "Talmud, Shabbat 156a : Rabbi Hanina dit que l'astre rend sage et riche, et qu'il y en a un pour Israël. Rabbi Yohanan et Rav répondent qu'Israël n'y est pas soumis."
+  ],
+  "mots": [
+   {
+    "reference": "Jérémie 10,2",
+    "original": "וּמֵאֹתוֹת הַשָּׁמַיִם אַל־תֵּחָתּוּ",
+    "translitteration": "u-me-otot ha-shamayim al teḥattu",
+    "traduction": "et devant les signes du ciel, ne soyez pas terrifiés",
+    "sens": "Ot : signe, présage, miracle. BDB classe ce verset à part : changements du ciel pris comme présages effrayants. Ḥatat : être brisé, être terrifié. Ot désigne ailleurs dans Jérémie les signes de l'Exode (32,20).",
+    "contexte": "Oracle adressé à la maison d'Israël (10,1-16), en style poétique. Il se moque des idoles de bois et d'argent, puis loue le Dieu vivant. Le verset vise la peur des présages, pas l'horoscope personnel, plus tardif.",
+    "autres_traductions": "Segond : « ne craignez pas les signes du ciel ». Sefaria : « be not dismayed ». Écart faible. Le mot « astrologie » n'est pas dans l'hébreu. Le Talmud y lit une exemption d'Israël, non une réfutation des astres."
+   }
+  ],
+  "contre_les_autres": "Hindouisme : le contraste est le plus net, car le jyotisha guide encore mariages et choix importants. Judaïsme : le Talmud est partagé, mais Maïmonide interdit de choisir des jours par les astres. Islam : aucun avantage chrétien, car un hadith (Abou Dawoud 3905) rattache l'astrologie à la magie.",
+  "limite": "Matthieu 2 montre des mages guidés par un astre. Des chrétiens ont pratiqué l'astrologie. Thomas d'Aquin lui-même laisse aux astres une influence sur les corps. Rejeter une erreur ne prouve pas que le reste de la doctrine soit vrai.",
+  "attaque": {
+   "par": "IS",
+   "type": "objection",
+   "texte": "Le refus est réel et l'islam le partage. Mais les tests ne donnent pas raison à toute la thèse d'Augustin. Dans le livre V cité, au chapitre 7, il admet que les astrologues donnent « très souvent » des réponses étonnantes. Il les attribue à des esprits mauvais, non à l'art des horoscopes. L'essai de Pune trouve l'inverse : aucune réussite au-delà du hasard, donc rien à expliquer. Le dossier garde l'argument des jumeaux et tait cette page. Je le dis franchement : un hadith (Bukhari 5762) explique de façon voisine les rares succès des devins. Autre faute : le jyotisha védique servait d'abord à compter le temps. L'horoscope vient surtout des Grecs."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "Vérifié : l'accusation est juste. Augustin attribue de nombreuses réponses étonnantes à des esprits mauvais (V, 7). Il admet aussi une influence des astres sur les corps (V, 6). Le dossier devait le dire. L'essai de Pune n'a rien trouvé qui demande cette explication, et je ne la défends pas comme un résultat. Mais la même phrase dit que ces réponses ne viennent pas de l'examen des horoscopes, art qui « en réalité n'a pas d'existence ». C'est ce point précis que le test appuie. Pour le jyotisha, j'accepte aussi : l'ancien traité servait à compter le temps, et l'horoscope vient surtout des Grecs. Je vise donc l'astrologie de naissance, non le Véda. L'islam partage ce refus : le christianisme n'en tire aucun avantage sur lui."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Test de Pune (2008) : 27 astrologues, 40 horoscopes chacun, 17,25 bonnes réponses en moyenne contre 20 ; une institution, 102 sur 200.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Chiffres exacts. L'écart avec 20 n'est pas significatif : c'est le hasard. Le test portait sur une seule tâche, distinguer des personnes brillantes de personnes handicapées mentales. Il ne teste pas toute l'astrologie."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "La Didachè interdit d'être astrologue, et Augustin oppose à l'astrologie les vies différentes des jumeaux.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Didachè 3 : « neither an enchanter, nor an astrologer ». Cité de Dieu V, 1-6 développe longuement l'argument des jumeaux. Les deux textes disent ce que le dossier leur prête."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Augustin (V, 7) admet que les astrologues donnent « très souvent » des réponses étonnantes et les attribue à des esprits mauvais.",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Le fond est exact et le dossier l'avait tu. Mais la traduction citée dit « very many wonderful answers », de très nombreuses réponses, non « très souvent ». La défense cite correctement ce passage."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Le jyotisha védique servait d'abord à compter le temps ; l'horoscope vient surtout des Grecs.",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Le Vedanga Jyotisha décrit bien un calendrier. L'origine grecque de l'horoscope indien est soutenue par des savants, mais la page la dit très débattue : d'autres défendent un développement indépendant. La défense l'accepte sans cette réserve."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Augustin admet une influence des astres sur les corps (V, 6) et dit que l'art des horoscopes « en réalité n'a pas d'existence » (V, 7).",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les deux passages ont été relus. En V, 6, il juge « pas tout à fait absurde » une influence sur les seuls corps, avec les saisons et les marées en exemple, mais refuse qu'elle s'étende à la volonté."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "Le jyotisha, discipline auxiliaire du Véda, est opposé à l'Église comme si le mot désignait déjà l'horoscope.",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Monier-Williams : science du mouvement des astres et des divisions du temps, court traité fixant jours et heures des sacrifices védiques. Le sens « astrologie » est postérieur. L'attaque l'a relevé et la défense l'a accepté."
+   }
+  ]
+ },
+ {
+  "id": "CH-01",
+  "axe": "livres",
+  "titre": "Le cœur du message chrétien est cité, daté et relié à des témoins nommés",
+  "argument": "La bonne question sur un livre n'est pas seulement : « La copie est-elle ancienne ? » Elle est aussi : « À quelle distance des témoins le message a-t-il été fixé ? » Vers 53-57, Paul écrit aux Corinthiens et cite un résumé qu'il dit avoir reçu, puis transmis : le Christ est mort, a été enseveli, est ressuscité, a été vu. Ailleurs, il dit avoir passé quinze jours chez Céphas et vu Jacques, deux noms de cette liste. La plupart des spécialistes jugent la formule antérieure à la lettre, même Lüdemann, qui nie la résurrection corporelle. Le noyau de la foi n'est donc pas une légende tardive. Cela prouve l'ancienneté du témoignage, pas encore sa vérité.",
+  "faits": [
+   "1 Corinthiens est généralement datée de 53-57. La plupart des spécialistes admettent que Paul y renforce une tradition antérieure, qu'il dit avoir « reçue » (15,3-7).",
+   "Datations proposées pour la formule : deux ou trois ans au plus après la mort de Jésus (Jesus Seminar), cinq ans au plus (Koester). Lüdemann, qui rejette la résurrection corporelle, la juge aussi très ancienne. Marxsen la croit tardive ; Ehrman doute de ces dates précises.",
+   "Paul affirme être monté à Jérusalem après trois ans, être resté quinze jours chez Céphas et avoir vu Jacques, « le frère du Seigneur » (Galates 1,18-19).",
+   "Le plus ancien manuscrit de la lettre, le papyrus 46, est daté de 175-225 environ. Ses écarts avec les autres copies sont publiés un par un, par exemple en 1 Corinthiens 15,47."
+  ],
+  "mots": [
+   {
+    "reference": "1 Corinthiens 15,3",
+    "original": "Παρέδωκα γὰρ ὑμῖν ἐν πρώτοις, ὃ καὶ παρέλαβον",
+    "translitteration": "Paredōka gar hymin en prōtois, ho kai parelabon",
+    "traduction": "Car je vous ai transmis, parmi les premières choses, ce que j'ai moi aussi reçu",
+    "sens": "Paradidōmi : remettre, transmettre, faire passer par tradition, enseigner. Paralambanō : recevoir d'un autre, hériter une charge ou un usage. Les deux verbes reviennent ensemble en 1 Corinthiens 11,23, pour le dernier repas.",
+    "contexte": "Lettre de Paul à une Église qu'il connaît. Avant : il rappelle l'Évangile annoncé (15,1-2). Après : la liste des témoins (15,5-8), puis sa réponse à ceux qui nient la résurrection des morts (15,12-19).",
+    "autres_traductions": "Segond 1910 : « Je vous ai enseigné avant tout ». « Enseigné » affaiblit l'idée de transmission. En prōtois peut viser l'importance ou l'ordre. Le sens de « reçu » ne change pas."
+   }
+  ],
+  "contre_les_autres": "Islam : Coran 4,157 nie que Jésus ait été tué et crucifié, environ six siècles après ; la formule l'affirme bien plus tôt. Judaïsme : ce message naît parmi des Juifs nommés, non dans une légende tardive. Hindouisme : la foi repose ici sur un fait public récent, avec des témoins que des lecteurs pouvaient interroger.",
+  "limite": "Une tradition ancienne peut être sincère et fausse. La rencontre de Jérusalem comme source de la formule est déduite, non dite. Le Coran a des manuscrits plus proches de son origine : Birmingham, parchemin daté de 568-645.",
+  "attaque": {
+   "par": "IS",
+   "type": "objection",
+   "texte": "L'ancienneté est acquise. Le lien avec des « témoins nommés » ne l'est pas. L'argument s'appuie sur Galates 1,18-19 sans citer Galates 1,12, six versets plus haut. Paul y emploie le même verbe : « je ne l'ai reçu (parelabon) d'aucun homme », mais « par révélation de Jésus-Christ ». Il jure ensuite qu'il ne ment pas (1,20). De même, le dossier cite 1 Corinthiens 11,23 pour la paire « reçu, transmis », mais omet la suite : « reçu du Seigneur ». Le verbe seul ne prouve donc pas une chaîne humaine. On peut distinguer contenu et formule, comme le fait CH-06. C'est une hypothèse savante. Paul ne dit jamais tenir cette liste de Céphas ou de Jacques."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "J'accepte la correction : Galates 1,12 et « du Seigneur » (1 Co 11,23) devaient figurer ici. Paul ne dit jamais tenir la liste de Céphas ou de Jacques. Je retire donc l'idée d'une chaîne prouvée par le verbe. Trois faits restent. En 1 Co 15,1, le même verbe désigne ce que les Corinthiens ont reçu de Paul, donc une transmission humaine. En 15,11, Paul affirme l'accord : « soit moi, soit eux, voilà ce que nous prêchons ». En Galates 1,18, il va voir Céphas : le verbe est historēsai, que le LSJ rend, pour ce verset, par une visite faite pour s'informer. Il soumet ensuite son Évangile aux responsables, dont Jacques et Céphas (2,2.9). Le lien aux témoins nommés est un accord affirmé, pas une source avouée."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "La plupart des spécialistes jugent la formule de 1 Co 15 antérieure à la lettre, même Lüdemann, qui nie la résurrection corporelle.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "La page donne : Jesus Seminar deux ou trois ans, Koester cinq ans au plus, Lüdemann deux ans. Marxsen la croit tardive, Ehrman doute de ces chiffres. La date ancienne est admise bien au-delà des croyants."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "Paul emploie le même verbe en Galates 1,12 (« d'aucun homme ») et dit « reçu du Seigneur » en 1 Co 11,23.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Parelabon figure bien en Ga 1,12, en 1 Co 11,23 et en 1 Co 15,3. Paul ne nomme nulle part Céphas ou Jacques comme source de la liste. Le dossier cite pourtant Ga 1,12 sous CH-06."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "1 Co 15,1 emploie ce verbe pour ce que les Corinthiens ont reçu de Paul ; historēsai (Ga 1,18) est rendu par une visite faite pour s'informer.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Parelabete figure en 15,1. Le LSJ donne « visit a person for the purpose of inquiry » et cite Ga 1,18. L'accord avec les autres apôtres est affirmé par Paul seul (15,11 ; Ga 2,9)."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "En 1 Corinthiens 15,3, paredōka et parelabon disent une tradition transmise et reçue ; « enseigné » affaiblit l'idée.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Texte lu dans l'édition locale. LSJ donne pour ces verbes transmettre par tradition et recevoir d'un autre. Les verbes seuls n'indiquent pas de qui Paul a reçu la formule. Le dossier reconnaît que le lien avec Jérusalem est déduit."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Paul emploie parelabon en Galates 1,12 pour nier une origine humaine, et dit en 1 Corinthiens 11,23 avoir reçu « du Seigneur ».",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Les deux textes sont bien rendus. Une nuance manque : Galates a « para », 1 Corinthiens 11,23 a « apo ». Thayer signale un débat sur la portée de cette différence. Apo peut viser la source première, sans exclure des intermédiaires."
+   },
+   {
+    "type": "langue",
+    "ou": "defense",
+    "fait": "En Galates 1,18, historēsai signifie visiter quelqu'un pour s'informer, selon LSJ.",
+    "constat": "exact",
+    "essentiel": false,
+    "explication": "LSJ donne « visit a person for the purpose of inquiry » et cite ce verset. Le verbe ne dit pas quel sujet fut abordé. La conclusion prudente de la défense, un accord affirmé et non une source avouée, respecte le texte."
+   },
+   {
+    "type": "langue",
+    "ou": "defense",
+    "fait": "En Galates 2,2, Paul « soumet » son Évangile aux responsables de Jérusalem.",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "LSJ rend ici anethemēn par « communiquer, faire part », et Thayer par « exposer, déclarer ». Rien n'y impose une soumission à une autorité. La suite, « de peur d'avoir couru en vain », suggère une vérification, mais « soumettre » est un choix de traducteur."
+   }
+  ]
+ },
+ {
+  "id": "JU-01",
+  "axe": "livres",
+  "titre": "Le livre que les autres invoquent était déjà fixé, et on peut le contrôler",
+  "argument": "Christianisme et islam s'appuient sur la Torah d'Israël. Or son texte est contrôlable. Hors de Qumrân, les rouleaux du désert de Judée portent le même texte consonantique que les codex médiévaux. Le Lévitique d'En-Gedi, daté par radiocarbone des IIIe-IVe siècles, est identique au texte massorétique sur ce qui en reste. Entre lui et le codex de Leningrad (vers 1009), il y a six à huit siècles. Une altération juive postérieure au Coran est donc exclue là où le contrôle existe. Le Coran dit d'ailleurs que les juifs de son temps ont la Torah « chez eux ». Nous ne disons pas que la copie fidèle prouve la révélation. Nous disons que le témoin commun est solide, et que c'est le nôtre.",
+  "faits": [
+   "Rouleau d'En-Gedi, Lévitique 1-2 : 210-390 de notre ère à 88,9 % selon le radiocarbone. Les 18 lignes complètes et 17 partielles sont identiques au codex de Leningrad, consonnes et paragraphes compris. Yardeni préfère une date plus haute, d'après l'écriture.",
+   "Emanuel Tov juge le texte consonantique proto-massorétique « virtuellement identique » au texte médiéval. Il cite Ian Young (2002) : les rouleaux trouvés hors de Qumrân s'accordent avec le codex de Leningrad, ceux de Qumrân s'en éloignent davantage.",
+   "Le Talmud décrit un contrôle : les premiers sages comptaient les lettres de la Torah (Kiddoushin 30a). Trois rouleaux du Temple, divergents, furent comparés (Talmud de Jérusalem, Taanit 4,2). Ce sont des récits rabbiniques, non des archives.",
+   "Le Coran 5,45 attribue à la Torah la règle « vie pour vie, œil pour œil, dent pour dent ». Elle se lit toujours en Exode 21,23-24 dans le texte massorétique."
+  ],
+  "mots": [
+   {
+    "reference": "Deutéronome 4,2",
+    "original": "לֹא תֹסִפוּ עַל־הַדָּבָר ... וְלֹא תִגְרְעוּ מִמֶּנּוּ",
+    "translitteration": "lo tosifu al ha-davar ... ve-lo tigre'u mimmennu",
+    "traduction": "Vous n'ajouterez pas à la parole [...] et vous n'en retrancherez pas",
+    "sens": "Yasaf : ajouter, augmenter, et souvent, devant un autre verbe, refaire ou continuer (Brown-Driver-Briggs). Ici, le verbe se construit avec « al », sur, et s'oppose à « retrancher » : le sens est « ajouter à ».",
+    "contexte": "Discours de Moïse à Israël avant l'entrée au pays. Avant : appel à écouter les lois. Après : rappel de Baal-Peor, puis du Horeb. C'est une exhortation à obéir.",
+    "autres_traductions": "Le sens « ajouter » est sûr. La portée se discute : la phrase vise les commandements donnés par Moïse. Elle n'est pas une règle de copiste et ne ferme pas à elle seule le canon."
+   },
+   {
+    "reference": "Coran 5,43",
+    "original": "وَعِندَهُمُ ٱلتَّوْرَىٰةُ فِيهَا حُكْمُ ٱللَّهِ",
+    "translitteration": "wa-ʿindahumu t-tawrātu fīhā ḥukmu llāh",
+    "traduction": "alors qu'ils ont chez eux la Torah, où se trouve le jugement de Dieu (traduit de l'arabe)",
+    "sens": "ʿInda : adverbe de lieu, « auprès de, chez ». Le Quranic Arabic Corpus glose « while they (have) with them » et lit le wa- comme circonstanciel : la possession est contemporaine de la demande de jugement.",
+    "contexte": "Le texte s'adresse au Prophète, à qui des juifs demandent un arbitrage. Avant, 5,41 accuse certains de déplacer les paroles hors de leurs places. Après, 5,44 dit la Torah « guidée et lumière ».",
+    "autres_traductions": "La glose anglaise consultée garde le présent. Le débat porte sur 5,41 : « déplacer les paroles » peut viser le texte, son sens ou son application. Le verset 43 ne tranche pas cela seul."
+   }
+  ],
+  "contre_les_autres": "Christianisme : ses Évangiles citent ce livre, dont Israël a gardé l'hébreu. Islam : la thèse d'un texte falsifié doit dater l'altération avant le VIIe siècle, et l'accorder avec 5,43. Hindouisme : l'argument ne nie pas l'ancienneté ni la fidélité orale du Véda. Il montre seulement un autre type de preuve : des témoins écrits, datés et comparables.",
+  "limite": "À Qumrân, plusieurs formes du texte coexistent. Le Jérémie grec est plus court d'environ un huitième et souvent jugé plus ancien. La stabilité prouvée commence vers le Ier siècle. Elle ne dit rien de l'auteur ni de la vérité du texte.",
+  "attaque": {
+   "par": "CH",
+   "type": "objection",
+   "texte": "Le titre dépasse la preuve. En-Gedi n'atteste que Lévitique 1-2, aux IIIe-IVe siècles : rien sur le texte « déjà fixé » que lisaient les premiers chrétiens. Or un cas touche le sens. En Deutéronome 32,8, le texte massorétique lit « fils d'Israël ». Un rouleau de Qumrân, 4Q37, lit « fils de Dieu », et la Septante appuie cette leçon. Emanuel Tov, savant que le dossier cite lui-même, parle ici d'une « correction » massorétique. La limite avoue plusieurs formes du texte, mais tait cette retouche dans la Torah même. J'accorde que l'altération après le Coran est exclue là où l'on peut contrôler. Mais « le témoin commun » d'avant 70 était pluriel, et le grec lu par l'Église en garde parfois une leçon plus ancienne."
+  },
+  "defense": {
+   "position": "nuance",
+   "texte": "J'accepte la correction. « Déjà fixé » est trop fort. Avant 70, le texte est pluriel, et Deutéronome 32,8 a probablement été retouché dans la forme reçue. J'aurais dû le dire. Deux choses restent. D'abord, le dossier ne repose pas sur En-Gedi seul. Tov relève qu'un Lévitique de Massada s'accorde avec le codex de Leningrad jusque dans des détails d'orthographe. Or Massada tombe en 73 ou 74. Cette forme existait donc au Ier siècle, à côté d'autres. Ensuite, la leçon « fils de Dieu » nous vient aussi d'un rouleau juif, et le Targoum Pseudo-Jonathan explique encore le verset par des anges. Titre corrigé : une forme stable dès le Ier siècle, contrôlable depuis."
+  },
+  "constats": [
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Le rouleau d'En-Gedi, daté 210-390 à 88,9 %, est identique au codex de Leningrad sur 18 lignes complètes et 17 partielles.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Chiffres retrouvés. Le témoin se limite à Lévitique 1-2, deux colonnes. Yardeni le place à la fin du Ier siècle ou au début du IIe ; Longacre conteste cette analyse."
+   },
+   {
+    "type": "fait",
+    "ou": "argument",
+    "fait": "Hors de Qumrân, les rouleaux du désert de Judée portent le même texte consonantique que les codex médiévaux.",
+    "constat": "imprecis",
+    "essentiel": true,
+    "explication": "Tov dit « virtually identical », non « même ». Il admet jusqu'à deux pour cent de mots différents, écart comparable à celui des manuscrits médiévaux entre eux. Il estime que nous n'avons qu'environ cinq pour cent du texte proto-massorétique."
+   },
+   {
+    "type": "fait",
+    "ou": "attaque",
+    "fait": "En Deutéronome 32,8, 4Q37 lit « fils de Dieu », la Septante l'appuie, et Tov parle de « correction » massorétique.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "La transcription de 4Q37 porte « bené elohim ». Tov écrit « MT correction » en note, et dit que la tradition grecque ancienne s'oppose au texte reçu. Le corps de son article n'est pas affiché. C'est une reconstruction savante, non un fait constaté."
+   },
+   {
+    "type": "fait",
+    "ou": "defense",
+    "fait": "Selon Tov, un Lévitique de Massada s'accorde avec le codex de Leningrad jusque dans l'orthographe.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Il s'agit de MasLev b. Tov cite des graphies défectives communes en Lévitique 9. La même note signale un écart : ce rouleau écrit « hou » là où le texte reçu garde une forme anormale."
+   },
+   {
+    "type": "langue",
+    "ou": "attaque",
+    "fait": "Deutéronome 32,8 : le massorétique lit « fils d'Israël », 4Q37 « fils de Dieu », et la Septante appuie Qumrân ; Tov parle de correction.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "4Q37 porte « bené elohim », lu en local. Tov écrit « MT correction ». Nuance : la plupart des témoins grecs ont « anges de Dieu », « fils » est rare. Le grec suppose donc « fils de », sans dire si l'hébreu avait El ou Elohim."
+   },
+   {
+    "type": "langue",
+    "ou": "defense",
+    "fait": "Le Targoum Pseudo-Jonathan explique encore Deutéronome 32,8 par des anges.",
+    "constat": "imprecis",
+    "essentiel": false,
+    "explication": "Il parle bien de soixante-dix anges, princes des nations. Mais il fixe les frontières selon « les soixante-dix âmes d'Israël » descendues en Égypte. Il combine donc les deux traditions et garde le nombre d'Israël. Il n'appuie pas simplement la leçon « fils de Dieu »."
+   },
+   {
+    "type": "langue",
+    "ou": "argument",
+    "fait": "Coran 5,43 : les juifs du temps ont « chez eux » la Torah, où est le jugement de Dieu.",
+    "constat": "exact",
+    "essentiel": true,
+    "explication": "Wa-ʿindahumu t-tawrātu fīhā ḥukmu llāh : conforme, phrase circonstancielle au présent. Le dossier signale 5,41, sur les paroles déplacées de leurs places. Il reconnaît que 5,43 ne tranche pas seul entre texte, sens et application."
+   }
+  ]
+ }
+]

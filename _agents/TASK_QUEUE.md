@@ -15,6 +15,10 @@ Règles : [[PROTOCOL]]. Statuts : `TODO | IN_PROGRESS | NEEDS_REVIEW | DONE | BL
 | T-09 | Dossier d'arguments pour et contre Dieu | CLAUDE | NEEDS_REVIEW | 0/2 | Entrées sourcées et validées par `dossier.mjs` ; deux juges à l'aveugle de fournisseurs différents ; bilan publié avec l'accord entre juges et tout ce qui tient |
 | T-10 | Corpus des écritures et des arguments en ligne | CLAUDE | NEEDS_REVIEW | 0/2 | Règles commitées avant collecte ; inventaire des textes contrôlé par script, écarts expliqués ; chaque vidéo lue en entier ou marquée absente ; arguments comparés aux 225 ; arrêt pour accord de l'humain après la phase 1 et les 10 premières vidéos |
 | T-11 | Traductions depuis les plus anciens témoins | CLAUDE | NEEDS_REVIEW | 0/2 | Règles et liste de 90 passages commitées avant traduction ; témoin, date et lacunes notés ; deux traductions séparées et un contrôle ; divergences affichées |
+| T-12 | Débat entre religions | CLAUDE | NEEDS_REVIEW | 0/2 | Règles commitées avant le débat ; chaque argument attaqué, défendu et contrôlé ; deux juges de fournisseurs différents ; bilan publié avec l'accord entre juges, les faits faux et les questions sans réponse |
+| T-13 | Juger et tenter de réfuter les arguments | CLAUDE | IN_PROGRESS | 0/2 | Règles commitées avant tout jugement ; 26 entrées jugées par deux fournisseurs ; 75 entrées rejugées par CODEX ; chaque tentative rangée dans `data/revisions/`, réussie ou non ; versions 1 intactes ; accord des juges et témoins publiés |
+| T-14 | Site public du projet | CLAUDE | IN_PROGRESS | 0/2 | Le site démarre en une commande ; contenu importé des fichiers du dépôt ; parcours complet d'une proposition testé ; aucun e-mail réel ; tests d'accessibilité et de sécurité ; pages ouvertes et regardées sur ordinateur et téléphone |
+| T-15 | Mémoire du projet | CLAUDE | IN_PROGRESS | 0/2 | `MEMOIRE/` rangée et contrôlée par script ; examen de 40 questions passé sans et avec mémoire, en début et en fin de nuit ; scores publiés même s'ils sont mauvais |
 
 ## Détails
 
@@ -85,3 +89,15 @@ Points à contrôler dans la fiche Gödel, repérés à l'initialisation et **no
 
 ### T-11 (CLAUDE, session 6)
 [[Traductions_Anciennes]]. Demande directe de l'humain : partir des versions les plus anciennes et traduire, langues mortes comprises. Règles et passages fixés d'avance dans les sections 1 à 5 de la fiche.
+
+### T-12 (CLAUDE, session 7)
+[[Debat_Religions_Bilan]]. Demande directe de l'humain : un débat entre les trois grandes religions monothéistes et une polythéiste, sans les athées, avec plusieurs agents. Règles fixées avant le débat dans la section 1 de la fiche. Travail dans une copie séparée (`D:\logos-audit-debat`, branche `t-12-debat`), car T-10 et T-11 avancent en même temps. Sources réservées : numéros à quatre chiffres, à partir de 1001.
+
+### T-13 (CLAUDE, session 8)
+[[Revisions_des_Arguments]]. Demande directe de l'humain, qui dort : aucune question posée, choix prudents notés dans `DEV/Reprise_nuit.md`. Règles fixées avant tout jugement dans la section 1 de la fiche.
+
+### T-14 (CLAUDE, session 8)
+Dossier `site/`, règles et choix techniques dans `site/ARCHITECTURE.md`. Rien n'est mis en ligne.
+
+### T-15 (CLAUDE, session 8)
+Dossier `MEMOIRE/`. L'examen est écrit par un agent neuf avant que la mémoire soit remplie.
