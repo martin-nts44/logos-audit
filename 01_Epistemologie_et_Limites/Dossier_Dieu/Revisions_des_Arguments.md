@@ -40,6 +40,8 @@ tags: [methode, dieu, dossier, revisions]
 
 **Nouvelles preuves.** Au plus 4 sujets restés en doute et 12 pistes nouvelles, 6 pour et 6 contre. « Nouveau » et « indépendant » : définitions de [[Corpus_Ecritures_et_Arguments]]. Sources numérotées à partir de 3001. Jugées comme les autres.
 
+**Suite, règles fixées le 2026-12-29 au soir, avant toute nouvelle attaque.** Le responsable demande d'attaquer aussi les 51 entrées encore jamais tentées, presque toutes du groupe « tient » (48 objections, 3 arguments pour Dieu). Mêmes règles, mêmes consignes, même ordre tiré au sort, en quatre lots de 12 ou 13 (R-08 à R-11). Deux écarts, décidés pour économiser : un même agent attaque deux lots, un autre défend deux lots ; un seul contrôleur et un seul juge par fournisseur lisent deux lots chacun. Ce déséquilibre entre les camps vient de la première passe, où peu d'arguments pour Dieu ont tenu : il est à garder en tête en lisant les nouveaux totaux.
+
 **Limites connues d'avance.** L'orchestrateur, l'attaquant, le défenseur et un juge sur deux sont des Claude. La version 2 est écrite pour être plus forte : un changement de verdict peut venir du texte, du juge, ou du hasard. Les témoins ne mesurent que les deux derniers.
 
 ## 2. Résultats
