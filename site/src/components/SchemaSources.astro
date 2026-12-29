@@ -1,0 +1,110 @@
+---
+/* Schéma des sources d'une affirmation, dessiné à la main en SVG.
+   Un point par source, dans l'ordre de l'enquête. La ligne dit si la source apporte quelque chose de neuf,
+   la forme du point le redit : plein, moitié, vide, barré, point d'interrogation. Aucune couleur n'est nécessaire. */
+import type { Maillon } from '../lib/types';
+import { origines as t } from '../lib/textes/fr.pages';
+
+interface Props {
+  chaine: Maillon[];
+  /** Petit dessin sans texte, pour la liste. */
+  mini?: boolean;
+  id?: string;
+}
+const { chaine, mini = false, id = 'schema' } = Astro.props;
+const rangs = ['independant', 'partiel', 'meme_origine', 'repetition', 'origine_inconnue'];
+const presents = rangs.filter((r) => chaine.some((m) => m.niveau === r));
+const pas = 25;
+const haut = 50;
+const largeur = chaine.length * pas + 6;
+const x = (i: number) => 3 + pas / 2 + i * pas;
+const y = (niveau: string) => 34 + presents.indexOf(niveau) * haut;
+const r = 9.5;
+const resume = presents.map((n) => `${t.niveaux[n]} : ${chaine.map((m, i) => (m.niveau === n ? i + 1 : 0)).filter(Boolean).join(', ')}`).join('. ');
+---
+
+{
+  mini ? (
+    <svg class="mini" viewBox={`0 0 ${chaine.length * 12} 12`} width={chaine.length * 12} height="12" aria-hidden="true" focusable="false">
+      {chaine.map((m, i) => (
+        <g transform={`translate(${i * 12 + 6} 6)`} class={`p-${m.niveau}`}>
+          <circle r="4" />
+          {m.niveau === 'partiel' && <path d="M0 -4A4 4 0 0 0 0 4Z" class="plein" />}
+        </g>
+      ))}
+    </svg>
+  ) : (
+    <svg class="schema" viewBox={`0 0 ${largeur} ${presents.length * haut + 8}`} role="img" aria-labelledby={`${id}-t ${id}-d`}>
+      <title id={`${id}-t`}>{t.schema}</title>
+      <desc id={`${id}-d`}>{`${chaine.length} sources. ${resume}.`}</desc>
+      {presents.map((n) => (
+        <g>
+          <text x="3" y={y(n) - 16} class="nom">{t.niveaux[n].charAt(0).toUpperCase() + t.niveaux[n].slice(1)}</text>
+          <path d={`M3 ${y(n)}H${largeur - 3}`} class="fil-schema" />
+        </g>
+      ))}
+      {chaine.map((m, i) => (
+        <g transform={`translate(${x(i)} ${y(m.niveau)})`} class={`p-${m.niveau}`}>
+          <circle r={r} />
+          {m.niveau === 'partiel' && <path d={`M0 ${-r}A${r} ${r} 0 0 0 0 ${r}Z`} class="plein" />}
+          <text text-anchor="middle" y="3.9" class="num">{i + 1}</text>
+        </g>
+      ))}
+    </svg>
+  )
+}
+
+<style>
+  .schema {
+    width: 100%;
+    max-width: 34rem;
+    overflow: visible;
+  }
+  .fil-schema {
+    stroke: var(--trait);
+    stroke-width: 1;
+  }
+  .nom {
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 500;
+    fill: var(--encre);
+  }
+  circle {
+    fill: var(--fond);
+    stroke: var(--lien);
+    stroke-width: 1.6;
+  }
+  .p-independant circle {
+    fill: var(--lien);
+  }
+  .plein {
+    fill: var(--lien);
+    fill-opacity: 0.28;
+  }
+  .p-repetition circle {
+    stroke-width: 1;
+  }
+  .p-origine_inconnue circle {
+    stroke-dasharray: 2.4 2;
+  }
+  .num {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 650;
+    fill: var(--encre);
+    font-variant-numeric: lining-nums;
+  }
+  .p-independant .num {
+    fill: var(--fond);
+  }
+  .mini circle {
+    stroke-width: 1.3;
+  }
+  .mini .plein {
+    fill-opacity: 1;
+  }
+  .mini .p-repetition circle {
+    stroke-width: 0.8;
+  }
+</style>

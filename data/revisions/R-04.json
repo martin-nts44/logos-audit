@@ -1,0 +1,358 @@
+[
+ {
+  "id": "O-063",
+  "resume": "L'attaque dit qu'un être hors du temps n'a pas de « maintenant ». La défense force un choix : un temps qui ne passe pas vraiment, ou un Dieu qui change. Norman Kretzmann, cité comme défenseur, a retiré son accord en 1981.",
+  "reponse": "L'argument demande à Dieu de savoir quelle heure il est « en ce moment ». Mais un être hors du temps n'a pas de « en ce moment ». Lui reprocher de ne pas savoir qu'il est midi maintenant, c'est comme reprocher à quelqu'un, à minuit, de ne pas savoir qu'il est midi : ce n'est pas un savoir qui lui manque, ce n'est pas vrai là où il est. L'argument suppose donc ce qu'il devait montrer, à savoir que Dieu vit au rythme de nos horloges. Le philosophe qui l'a relancé en 1966, Norman Kretzmann, l'a d'ailleurs abandonné quinze ans plus tard. Il garde sa force contre un Dieu qui serait à la fois dans le temps et totalement immobile.",
+  "replique": "Deux sorties existent, et chacune coûte cher. La première dit que le temps ne passe pas : passé, présent et futur existent au même titre. Elle sauve ce Dieu, mais elle oblige à dire que le passage du temps, que nous croyons tous vivre, n'est pas un trait profond du réel. La seconde dit que le temps passe pour nous, mais pas pour Dieu. Il y aurait alors un fait réel, « il est midi », que Dieu ne saisit pas comme nous. Or c'est bien ce fait qui décide si je dois partir maintenant. L'argument ne réfute donc pas Dieu. Il force un choix : un temps qui ne passe pas vraiment, ou un Dieu qui change au moins dans ce qu'il sait.",
+  "attaque": "L'argument annonce viser aussi un Dieu hors du temps, mais sa première étape (« savoir quelle heure il est en ce moment ») suppose déjà un Dieu placé à un moment du temps ; ce n'est pas une erreur décisive pour tous, car elle ne touche pas un Dieu immuable qui vivrait dans le temps. (type : cible, force : forte)",
+  "defense": "Si le temps passe réellement, il y a à chaque instant un fait de plus : l'heure qu'il est. Un être qui sait tout connaît ce fait, et ce fait change. Son savoir change donc aussi. Conclusion nette : celui qui croit au passage réel du temps ne peut pas tenir ensemble un Dieu qui sait tout et un Dieu qui ne change jamais.",
+  "limite": "L'argument ne dit pas laquelle des deux théories du temps est vraie, et il ne touche pas un Dieu qui vit dans le temps. Norman Kretzmann, cité comme défenseur, a retiré son accord en 1981 : la fiche devrait le dire.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Kretzmann a retiré en 1981 son accord avec l'argument qu'il avait relancé en 1966.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon Leftow, Kretzmann a réinventé en 1966 un argument déjà formulé par Avicenne ; dans l'article de 1981 avec Stump, il retire son accord avec cet argument.",
+    "url": "https://plato.stanford.edu/entries/immutability/"
+   },
+   {
+    "fait": "Si le temps passe réellement (théorie A), l'argument conclut que Dieu est dans le temps ; ses adversaires doivent refuser une prémisse.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Si la théorie A du temps est vraie, l'argument conclut que Dieu est dans le temps. Les défenseurs de l'intemporalité répondent en contestant une prémisse, ou en abandonnant la théorie A pour la théorie B, où cet argument ne marche plus tel quel.",
+    "url": "https://plato.stanford.edu/entries/eternity/"
+   }
+  ],
+  "sources": [
+   "S-216",
+   "S-215"
+  ]
+ },
+ {
+  "id": "O-066",
+  "resume": "L'attaque montre la prémisse qui manque entre « l'acte est nécessaire » et « ce monde est nécessaire ». La défense l'accorde et déplace la question : rien en Dieu ne viserait alors ce monde plutôt qu'un autre.",
+  "reponse": "Le raisonnement saute une marche. Il montre que l'acte de Dieu ne pouvait pas ne pas exister, puis conclut que le monde ne le pouvait pas non plus. Or « l'acte de créer ce monde » nomme l'acte par son résultat, comme « le père de Paul » nomme un homme par son fils : cet homme aurait pu exister sans avoir Paul. De même, le même acte divin aurait pu ne pas produire ce monde, si son effet n'est pas fixé d'avance. Il faut donc ajouter que cet acte entraîne forcément ce monde, et c'est justement ce que les partisans d'un Dieu simple refusent. L'argument les met en difficulté sur le choix de Dieu, il ne les enferme pas dans une contradiction.",
+  "replique": "Il faut concéder un point : sous sa forme courte, l'argument laisse une porte ouverte. On peut dire que le même acte divin aurait pu avoir un autre effet. Mais cette porte mène au vrai problème, celui que met en avant le philosophe Joseph Schmid. Si tout en Dieu est pareil, qu'il crée des hommes ou qu'il ne crée rien, alors rien en lui ne vise ce monde plutôt qu'un autre. Un choix sans aucune différence chez celui qui choisit ressemble à un tirage au sort. Des disciples de Thomas d'Aquin répondent que les buts de Dieu limitent les mondes possibles. Cela réduit le hasard sans le supprimer : à l'intérieur de ces limites, la question du choix reste entière.",
+  "attaque": "Tel qu'il est écrit, l'argument passe de « l'acte divin est nécessaire » à « ce monde est nécessaire » sans la prémisse qui relie les deux ; mais cette lacune se répare, donc l'erreur n'est pas décisive. (type : logique, force : moyenne)",
+  "defense": "Si Dieu est absolument simple, rien en lui ne diffère, qu'il crée ce monde, un autre ou aucun. De deux choses l'une. Ou son acte suffit à fixer le monde, et ce monde est aussi nécessaire que Dieu. Ou il n'y suffit pas, et rien en Dieu n'explique pourquoi c'est ce monde qui existe. Conclusion nette : la simplicité absolue coûte soit un monde qui aurait pu ne pas être, soit un vrai choix de Dieu.",
+  "limite": "La version courte (« donc ce monde est nécessaire ») ne tient pas sans une prémisse de plus ; seule la version à deux branches tient. Elle ne vise que la simplicité absolue : beaucoup de croyants y renoncent et gardent Dieu.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "L'accusation de faute logique portée par Tomaszewski ne vaut pas contre toutes les versions, et les versions fautives se réparent.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Waldrop soutient que l'accusation d'invalidité faite par Tomaszewski ne vaut pas en général, et que les arguments qui y prêtent le flanc peuvent être réparés. Il conclut que le vrai débat porte sur la métaphysique de l'action divine : il ne dit pas que l'effondrement modal est prouvé.",
+    "url": "https://api.crossref.org/works/10.5406/21521123.59.2.05"
+   },
+   {
+    "fait": "Aucune des réponses connues à l'effondrement modal n'est sans problème.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Vallicella écrit qu'aucune des réponses qu'il vient d'examiner n'est sans problème (« none of the above responses »), et non aucune des réponses connues. Il finit sur une question ouverte, sans dire que l'objection l'emporte.",
+    "url": "https://plato.stanford.edu/entries/divine-simplicity/"
+   }
+  ],
+  "sources": [
+   "S-3064",
+   "S-214"
+  ]
+ },
+ {
+  "id": "P-013",
+  "resume": "L'attaque ajoute le fait oublié : toute conscience connue dépend d'un cerveau. La défense répond que l'accord entre douleur et danger aurait pu manquer.",
+  "reponse": "L'argument ne montre que la moitié du dossier. Si un esprit sans corps est à l'origine de tout, la conscience pourrait exister sans matière : c'est même le cas de Dieu. Or ce que nous observons est plus précis : chaque conscience connue dépend d'un cerveau, et une lésion, un choc ou une anesthésie la modifie ou l'éteint. Ce fait est naturel si la conscience vient de la matière, bien moins si elle vient d'un pur esprit. Il faut donc peser les deux faits ensemble, et le résultat n'est plus clair. On peut aussi soutenir que la douleur est un état du cerveau, et que l'évolution a favorisé un vécu qui fait fuir le danger. De plus, que la science n'explique pas encore le vécu montre au mieux que tout n'est pas physique. Des athées l'admettent aussi, sans aucun créateur.",
+  "replique": "Dire que la douleur est un état du cerveau ne clôt pas la question. La forme la plus répandue de cette thèse admet qu'une telle identité se découvre et ne se déduit pas. Rien, dans la description du cerveau, n'annonçait que cet état serait vécu comme une douleur plutôt que comme un plaisir. La surprise demeure. L'évolution ne l'efface pas : elle garde les corps qui fuient le danger, quel que soit le vécu attaché à cette fuite. Et si l'on répond que le vécu pousse lui-même à agir, il faut encore dire pourquoi c'est la douleur, et non une sensation neutre, qui tient ce rôle. L'argument ne repose donc pas sur un détail que la science n'aurait pas encore trouvé, mais sur un accord qui aurait pu manquer.",
+  "attaque": "L'argument retient un fait général (il y a de la conscience, bien accordée au corps) et laisse de côté un fait plus précis qui pèse dans l'autre sens : toute conscience connue dépend étroitement d'un cerveau. C'est un oubli sérieux, pas une erreur décisive. (type : logique, force : forte)",
+  "defense": "Le vécu tombe juste : la douleur, qui est mauvaise, accompagne ce qu'on fuit, et nos paroles sur nos sensations correspondent à nos sensations. On peut concevoir beaucoup d'autres liens entre cerveau et vécu, sans cet accord. L'évolution règle les comportements, pas ces liens. Un esprit qui veut des êtres conscients rend cet accord moins surprenant qu'une nature indifférente. C'est un indice pour Dieu, pas une preuve.",
+  "limite": "L'argument tombe pour qui pense que « douleur » veut dire, par définition, « ce qui fait fuir ». Il suppose que l'on sache un peu ce que Dieu voudrait. Et l'ignorance actuelle de la science, à elle seule, ne prouve rien.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Citer l'existence de la conscience sans sa dépendance envers le cerveau, c'est présenter un dossier incomplet.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Draper reconnaît que l'existence de la conscience paraît plus probable si Dieu existe, mais dit que sa forte dépendance envers le cerveau va dans l'autre sens. Il nomme ce type d'oubli « sophisme des preuves sous-déclarées ». Sa conclusion est mesurée : une fois tout compté, il est « loin d'être clair » que la conscience favorise nettement le théisme.",
+    "url": "https://plato.stanford.edu/entries/atheism-agnosticism/"
+   },
+   {
+    "fait": "Les auteurs soutiennent que l'évolution ne peut pas expliquer l'accord, car elle n'agit pas sur les lois qui relient cerveau et vécu.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Cutter soutient que l'évolution n'agit pas sur les lois qui relient cerveau et vécu, et qu'il est donc difficile de voir comment elle expliquerait leur accord. L'argument s'appuie aussi sur une hypothèse des auteurs : la clôture causale du monde physique.",
+    "url": "https://newworkinphilosophy.substack.com/p/brian-cutter-and-dustin-crummett"
+   }
+  ],
+  "sources": [
+   "S-026",
+   "S-3065"
+  ]
+ },
+ {
+  "id": "O-003",
+  "resume": "Aucune erreur décisive trouvée. La défense prend un cas admis par les catholiques : Marie, libre de tout péché par la grâce.",
+  "reponse": "L'argument passe trop vite de « cela existe à la fin » à « cela pouvait exister au début ». On ne peut pas offrir à quelqu'un, dès sa naissance, une amitié de trente ans : certains biens contiennent leur propre histoire. Si le bon caractère des élus est de cette sorte, le ciel est un aboutissement et ne pouvait pas être la première étape. La seconde branche ne marche pas mieux : même si l'on ne pouvait plus mal choisir au ciel, la liberté aurait pu être précieuse comme chemin, le temps de devenir soi-même. L'argument doit donc prouver que la bonté du ciel aurait la même valeur sans aucun passé. C'est défendable, mais ce n'est pas prouvé.",
+  "replique": "La meilleure réponse dit que la bonté du ciel doit avoir été formée par des choix réels. Mais les croyances elles-mêmes fournissent le contre-exemple. Le Catéchisme catholique enseigne que Marie est restée libre de tout péché personnel par la grâce de Dieu, et que cette grâce, loin d'étouffer son « oui », l'a rendu possible. Il permet aussi d'espérer le salut d'enfants morts avant tout choix. Si leur bonheur est complet, l'épreuve n'était pas indispensable. S'il est moindre, il faut dire en quoi. On peut répondre que Marie est une exception. Mais une exception montre que la chose est possible, et il faut alors une raison de ne pas l'étendre à tous.",
+  "attaque": "Pas d'erreur décisive : le passage de « possible à l'arrivée » à « possible dès le départ » n'est pas automatique, mais l'argument peut le défendre avec de bonnes raisons. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Pour beaucoup de chrétiens, une bonté reçue sans épreuve existe déjà : on espère sauvés de petits enfants morts avant tout choix, et l'Église catholique enseigne que Marie est restée sans péché toute sa vie, par une grâce reçue dès sa conception. Une personne libre, bonne et heureuse sans épreuve préalable est donc possible selon ces croyances mêmes. Il faut alors dire pourquoi Dieu n'a pas commencé ainsi pour tous.",
+  "limite": "L'argument montre qu'un tel départ est possible selon ces croyances, pas que Dieu n'a aucune raison d'en préférer un autre : un bien propre aux choix vécus reste défendable. L'exemple de Marie ne pèse que pour ceux qui acceptent cet enseignement, surtout les catholiques.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Sennett soutient que seul un caractère librement choisi peut fonder les choix libres des élus : le ciel suppose alors un passé.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon Talbott, Sennett (1999, p. 74) soutient que les saints du ciel ont librement choisi leur caractère, et que seul un caractère ainsi choisi peut déterminer des choix libres au sens compatibiliste. Il faut donc une histoire de choix avant le ciel : cette suite est une déduction. Talbott ajoute aussitôt une difficulté : des choix passés, aux effets imprévus, rendent-ils vraiment responsable de son caractère ?",
+    "url": "https://plato.stanford.edu/entries/heaven-hell/"
+   },
+   {
+    "fait": "Selon le Catéchisme, Marie est restée sans péché personnel par la grâce, et cette grâce était nécessaire à son accord libre (§ 490 et 493).",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le Catéchisme dit que Marie est restée, par la grâce de Dieu, sans péché personnel toute sa vie (§ 493), et qu'il fallait qu'elle soit toute portée par la grâce pour pouvoir donner le libre assentiment de sa foi (§ 490).",
+    "url": "https://www.vatican.va/archive/ENG0015/__P1K.HTM"
+   }
+  ],
+  "sources": [
+   "S-163",
+   "S-3066"
+  ]
+ },
+ {
+  "id": "O-054",
+  "resume": "L'attaque sépare « nécessaire » et « sans source ». La défense répond sur les qualités de Dieu, qu'il devrait déjà avoir pour les produire.",
+  "reponse": "L'argument glisse de « les nombres ne pouvaient pas ne pas exister » à « rien n'est à leur origine ». Ce sont deux idées différentes. Un théorème est vrai nécessairement, et pourtant il dépend des axiomes d'où il découle : être nécessaire n'empêche pas de dépendre d'autre chose. Si Dieu existe nécessairement, ses pensées peuvent exister nécessairement aussi, et les nombres pourraient en faire partie, sans avoir jamais commencé. Thomas d'Aquin répondait déjà cela au XIIIe siècle à la même objection. Pour tenir, l'argument doit prouver autre chose : que les nombres sont des objets réels qui ne peuvent dépendre de rien. Il l'affirme sans le montrer, et beaucoup de philosophes nient que les nombres soient des objets.",
+  "replique": "Faire des nombres des pensées de Dieu marche peut-être pour le nombre 2. Cela marche mal pour les qualités de Dieu lui-même : il devrait déjà être tout-puissant pour produire la toute-puissance. Répondre que le cercle est seulement logique ne suffit pas, car l'objection porte sur ce qui fait exister quoi. Nier que les nombres existent évite le cercle, mais il faut alors expliquer pourquoi nos meilleures sciences semblent ne pas pouvoir s'en passer. Enfin, Peter van Inwagen, philosophe chrétien, juge que ces objets ne dépendent de rien et restreint le sens de « créateur de tout ». C'est reconnaître que, pris au pied de la lettre, le mot « tout » est de trop.",
+  "attaque": "L'argument confond « ne pouvait pas ne pas exister » et « n'a aucune source » : une chose nécessaire peut dépendre d'une autre chose nécessaire. (type : logique, force : forte)",
+  "defense": "Si les nombres et les propriétés existent vraiment, sans pouvoir ne pas exister, Dieu ne peut pas être la source de tout. Dire qu'il les produit tourne en rond : pour produire la toute-puissance, il faudrait déjà être tout-puissant. Conclusion nette : on ne peut pas tenir ensemble des objets abstraits réels et indépendants et un Dieu créateur de tout sans exception. L'un des deux doit céder.",
+  "limite": "L'argument ne dit rien contre Dieu en général : il vise « créateur de tout sans exception ». Il suppose que les nombres sont des objets réels, ce que des philosophes croyants et non croyants refusent. Que 2 + 2 = 4 soit vrai ne suffit pas à le prouver.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Thomas d'Aquin examine l'objection « ce qui est nécessaire n'a pas de cause » et la juge fausse : il y a des choses nécessaires dont la nécessité a une cause.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Thomas d'Aquin rapporte que cette objection a conduit certains à dire que le nécessaire n'a pas de cause ; il juge cela manifestement faux dans les sciences démonstratives et cite Aristote : certaines choses nécessaires ont une cause de leur nécessité.",
+    "url": "https://isidore.co/aquinas/summa/FP/FP044.html"
+   },
+   {
+    "fait": "L'objection du cercle : Dieu ne peut pas se rendre lui-même tout-puissant ; il n'est pas clair que la thèse adverse puisse y répondre.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "L'objection dite du « bootstrapping » vise une thèse précise, l'émanationnisme théiste (Dieu cause les propriétés abstraites, dont la toute-puissance). Davidson écrit que cette thèse doit y répondre et qu'on ne voit pas clairement comment. Il ne le dit pas de toutes les façons de fonder les choses nécessaires en Dieu : il présente ensuite d'autres thèses, dont une conçue pour éviter ce cercle.",
+    "url": "https://plato.stanford.edu/entries/god-necessary-being/"
+   }
+  ],
+  "sources": [
+   "S-3067",
+   "S-221"
+  ]
+ },
+ {
+  "id": "P-011",
+  "resume": "L'attaque demande pourquoi obéir à Dieu, et relève que Kant ne défend pas cet argument. La défense passe au problème de la connaissance du bien.",
+  "reponse": "L'argument dit qu'un devoir est une exigence venant d'une personne qui a autorité sur nous. Mais pourquoi devons-nous obéir à cette personne ? Si c'est parce qu'elle l'ordonne, on tourne en rond. Si c'est un devoir qui vaut par lui-même, alors au moins un devoir n'a pas besoin d'un ordre divin, et d'autres peuvent être dans le même cas. Il y a aussi un écart entre le titre, « sans Dieu, pas de devoirs », et la conclusion, bien plus modeste, « Dieu est la meilleure explication ». Enfin, Kant ne soutient pas cet argument : pour lui, l'obligation repose sur la raison seule, et Dieu n'intervient que pour espérer l'accord de la vertu et du bonheur.",
+  "replique": "L'athée qui croit à de vrais devoirs peut les poser comme des vérités de base. C'est permis : toute théorie s'arrête quelque part. Mais il lui reste un second problème. Comment une évolution aveugle nous aurait-elle conduits à ces vérités-là ? Erik Wielenberg, l'un des principaux défenseurs de cette voie, propose que les lois qui y mènent soient elles-mêmes nécessaires. Le prix est élevé. Si Dieu a voulu des êtres capables de bien, l'accord n'est plus un coup de chance. Quant à la vieille question du bien et de l'ordre divin, Robert Adams répond que les ordres de Dieu découlent de sa bonté : ils ne sont pas arbitraires. Richard Swinburne, peu convaincu par les devoirs eux-mêmes, défend justement cet argument tiré de notre connaissance morale, sans y voir une preuve très forte.",
+  "attaque": "Kant est cité comme premier défenseur d'un Dieu « source des obligations morales », alors qu'il écrit le contraire ; c'est une erreur certaine d'attribution, mais elle ne renverse pas l'argument lui-même. (type : source, force : moyenne)",
+  "defense": "Torturer un enfant pour s'amuser est interdit, quoi qu'en pensent les gens. Une telle obligation s'adresse à nous, et la violer nous rend coupables. De plus, une évolution sans but aurait gardé les croyances morales utiles, pas forcément les vraies. Un Dieu bon explique à la fois que ces devoirs existent et que nous puissions les connaître. C'est un indice en sa faveur, plus fort quand on l'ajoute à d'autres.",
+  "limite": "L'argument ne touche pas celui qui nie les devoirs objectifs. Fonder le devoir sur les ordres de Dieu reste une position minoritaire chez les philosophes, et Swinburne ne donne à son argument qu'une force modeste. Il ne faut pas s'appuyer sur l'étude des bébés, qui n'a pas été retrouvée.",
+  "propositions": [
+   "R-22"
+  ],
+  "controles": [
+   {
+    "fait": "Kant nie que Dieu soit la base de l'obligation morale.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Kant écrit qu'il ne faut pas supposer Dieu comme base de toute obligation, car celle-ci repose sur l'autonomie de la raison. Juste avant, il affirme pourtant qu'il est « moralement nécessaire » d'admettre l'existence de Dieu, pour que le souverain bien soit possible.",
+    "url": "https://www.gutenberg.org/files/5683/5683-h/5683-h.htm"
+   },
+   {
+    "fait": "Swinburne juge faible l'argument tiré des faits moraux, mais défend celui tiré de notre connaissance de ces faits : la fiche ne cite que la première moitié.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Swinburne juge que les faits moraux n'augmentent que peu la probabilité du théisme, et que notre conscience de ces faits demande une explication. Mais, dit la suite, il ne pense pas que ce second argument donne à lui seul une preuve très forte : seulement un certain appui, à ajouter à d'autres. La fiche tait la position de Swinburne sur ce point, mais sa réplique contient déjà un argument tiré de la connaissance morale.",
+    "url": "https://plato.stanford.edu/entries/moral-arguments-god/"
+   }
+  ],
+  "sources": [
+   "S-3068",
+   "S-573"
+  ]
+ },
+ {
+  "id": "O-045",
+  "resume": "L'attaque montre que l'enquête n'a interrogé que des gens ayant vécu une « rencontre », et que les athées y changent d'avis autant sans drogue. La défense garde : rien ne permet de séparer les bonnes rencontres des mauvaises.",
+  "reponse": "L'argument tire trop de l'enquête. Elle n'a interrogé que des gens qui disaient avoir rencontré Dieu : elle ne peut donc pas montrer qu'une molécule « suffit ». Parmi eux, les athées ont changé d'avis autant sans drogue (74 %, sur 24 personnes environ) qu'avec (67 %). Et quand une équipe où figurait le même chercheur a suivi 657 personnes avant et après la psilocybine, le nombre d'athées et de croyants n'a pas bougé. Surtout, qu'une cause artificielle produise une expérience ne dit pas que cette expérience est toujours fausse : un rêve fait voir un arbre, et voir un arbre prouve encore quelque chose. On peut dire que ces récits sont un indice fragile, pas qu'ils ne prouvent rien.",
+  "replique": "Il est vrai qu'une cause dans le cerveau ne prouve pas l'erreur : voir un arbre en a une aussi. Mais pour l'arbre, on peut vérifier autrement. Ici ce contrôle manque, et il y a une raison précise de se méfier. Dans une enquête auprès de 2 561 personnes ayant pris de la DMT, la plupart disent que l'être rencontré était conscient et réel, dans une autre dimension, et elles l'appellent guide, esprit ou extraterrestre. Peu de gens, croyants compris, prendront tous ces récits au mot. Or ils ont le même genre de cause et la même force de conviction. Le croyant peut garder son expérience pour lui. Il ne peut pas demander aux autres d'y voir une preuve solide, tant que rien ne sépare les bonnes rencontres des mauvaises.",
+  "attaque": "La conclusion « l'expérience ne prouve rien » ne suit pas du fait qu'une molécule peut la produire, et le chiffre des deux tiers ne montre pas qu'une molécule « suffit à produire la conviction ». (type : logique, force : decisive)",
+  "defense": "Sous psilocybine, LSD, ayahuasca ou DMT, des gens racontent des rencontres avec Dieu très proches de celles vécues sans drogue. D'autres, sous DMT, rencontrent des guides, des esprits ou des extraterrestres, et les jugent tout aussi réels. La force de la conviction ne permet donc pas de trier le vrai du faux. Conclusion nette : sans contrôle extérieur, une telle expérience est un indice faible pour ceux qui ne l'ont pas vécue.",
+  "limite": "« Ne prouve rien » est trop fort : l'indice est affaibli, pas annulé, et surtout pour les expériences avec drogue. Le chiffre des deux tiers d'athées est à retirer : souvenirs vieux de plus de dix ans en moyenne, personnes choisies parce qu'elles avaient vécu une « rencontre », et part semblable sans drogue (74 % contre 67 %, soit environ 24 et 730 athées au départ, selon mon calcul). Un suivi avant et après de 657 personnes trouve peu ou pas de changement.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Une étude suivie dans le temps, cosignée par Griffiths, ne trouve pas de changement du statut athée ou croyant après la psilocybine.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Étude de 657 personnes qui prévoyaient de prendre de la psilocybine hors laboratoire, cosignée par Griffiths : 24 % d'athées avant, 25 % deux à trois mois après ; 46 % puis 47 % de croyants. Limites données par les auteurs : pas de groupe sans drogue, surtout des usagers expérimentés, et de forts changements restent possibles dans d'autres contextes.",
+    "url": "https://unlimitedsciences.org/wp-content/uploads/2024/10/Psychedelic-Experiences-Increase-Mind-Perception-but-do-not-Change-Atheist-Believer-Status-A-Prospective-Longitudinal-Study.pdf"
+   },
+   {
+    "fait": "Dans l'enquête de 2019, la part des athées qui ne se disent plus athées est semblable sans drogue et avec drogue.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Dans l'enquête de 2019, parmi les athées d'avant la rencontre, 74 % (sans drogue) et 67 % (avec drogue) ne se disent plus athées ; l'écart n'est pas statistiquement significatif. Ces réponses sont données de mémoire, par des volontaires qui disent tous avoir vécu une rencontre de Dieu.",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0214377"
+   },
+   {
+    "fait": "La part d'athées qui ne se disent plus athées est semblable sans drogue et avec drogue : le chiffre ne montre donc pas un effet propre à la molécule. Groupes : 809 et 3 476 personnes, dont 3 % et 21 % d'athées au départ.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Les chiffres sont justes (74 % et 67 %, écart non significatif ; 809 et 3 476 personnes ; 3 % et 21 % d'athées avant). La conclusion « donc pas d'effet propre à la molécule » n'est pas dans l'article : 3 % de 809 ne font qu'environ 24 athées sans drogue, contre environ 730 avec drogue, et tous ont été choisis parce qu'ils avaient vécu une rencontre. On peut seulement dire que l'enquête ne montre pas de différence entre les deux groupes.",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0214377"
+   },
+   {
+    "fait": "Sur 2 561 personnes ayant rencontré un « être » sous DMT, les noms les plus courants sont être, guide, esprit, extraterrestre et aide ; la plupart le jugent conscient et réel. (Résumé lu, article non ouvert.)",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Le nombre (2 561) et les cinq noms sont exacts. La plupart des répondants jugent l'entité consciente, intelligente et bienveillante, et existant dans une dimension de la réalité réelle « mais différente ». Le même résumé ajoute que plus de la moitié des athées d'avant ne se disaient plus athées après : à ne pas taire.",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1177/0269881120916143&format=json&resultType=core"
+   }
+  ],
+  "sources": [
+   "S-3069",
+   "S-3070",
+   "S-3071"
+  ]
+ },
+ {
+  "id": "P-010",
+  "resume": "Aucune erreur décisive trouvée. L'attaque retourne le principe de raison contre l'argument. Le passage « chaque chose aurait pu ne pas exister, donc le tout aussi » a été vérifié en Lean : il ne suit pas.",
+  "reponse": "Le principe de départ se retourne contre l'argument. Prenons ensemble tous les faits qui auraient pu être autrement. S'ils ont une explication complète, elle ne peut pas faire partie du lot, sinon elle s'expliquerait elle-même : elle est donc nécessaire. Mais si une chose nécessaire rend compte de tout sans rien laisser de côté, tout devient nécessaire, et plus rien n'aurait pu être autrement. Il faut alors choisir : garder le principe et perdre le hasard et le choix, ou admettre que quelque chose reste sans explication complète. De plus, que chaque chose ait pu ne pas exister ne prouve pas qu'il aurait pu ne rien y avoir : ce pas n'est pas valable, et nous l'avons vérifié par ordinateur. Enfin, même réussi, l'argument mène à « au moins une réalité nécessaire ». Il ne dit ni qu'elle est unique, ni que c'est quelqu'un.",
+  "replique": "L'univers pourrait être un fait sans raison. Mais si des faits peuvent surgir sans aucune raison, demande Alexander Pruss, comment exclure que mes propres perceptions soient du nombre ? On ne peut même pas dire que c'est improbable, car une probabilité suppose déjà des lois. Russell a raison : passer des parties au tout est parfois une faute, et un mur de petites briques n'est pas petit. Mais un mur de briques est bien en briques. Si toutes les choses qui auraient pu ne pas être disparaissaient, l'univers disparaîtrait avec elles. Enfin, expliquer n'est pas forcer : un choix libre se comprend par ses raisons, même si un autre choix restait possible.",
+  "attaque": "Pas d'erreur décisive : l'argument est valide si l'on accepte son principe, et sa cible, un être nécessaire et non Dieu tout entier, est modeste. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Chaque chose qui aurait pu ne pas exister appelle une explication. L'ensemble de ces choses, en série finie ou infinie, aurait pu ne pas exister non plus : il en appelle donc une aussi, et elle ne peut pas être l'une d'elles. Conclusion : s'il n'y a pas de fait sans aucune raison, il existe au moins un être qui ne pouvait pas ne pas exister. Ce n'est pas encore prouver que cet être est le Dieu des religions.",
+  "limite": "Le principe de raison n'est pas prouvé. William Rowe note qu'il se pourrait que quelque chose doive exister sans qu'aucune chose précise ne le doive. L'argument mène à un être nécessaire, pas à Dieu. Que cette raison ultime nous échappe peut-être ne le réfute pas, mais limite ce qu'on peut en dire.",
+  "propositions": [
+   "R-42"
+  ],
+  "controles": [
+   {
+    "fait": "Van Inwagen soutient que le principe de raison suffisante doit être rejeté, car l'explication de tous les faits contingents ne peut être ni contingente ni nécessaire sans tout rendre nécessaire.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Reichenbach rapporte l'argument de van Inwagen : l'explication de tous les faits contingents ne peut être ni contingente (elle s'expliquerait elle-même) ni nécessaire (tout deviendrait nécessaire), donc le principe est faux. Le texte donne aussitôt la réponse de Pruss : une raison « suffisante » n'a pas à impliquer logiquement ce qu'elle explique.",
+    "url": "https://plato.stanford.edu/entries/cosmological-argument/"
+   },
+   {
+    "fait": "Pruss : si des faits peuvent n'avoir aucune explication, on ne peut plus écarter l'idée que nos perceptions arrivent sans raison.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Pruss, qui simplifie un argument de Koons, soutient que si des faits contingents peuvent être sans explication, nos perceptions pourraient arriver sans aucune raison, et qu'on ne peut même plus dire que c'est objectivement improbable. C'est son argument en faveur du principe, pas un résultat admis.",
+    "url": "http://alexanderpruss.com/papers/LCA.html"
+   }
+  ],
+  "sources": [
+   "S-025",
+   "S-3072"
+  ]
+ },
+ {
+  "id": "O-005",
+  "resume": "L'attaque trouve une phrase trop forte : certains biens, comme pardonner, n'existent que si le mal a eu lieu. La défense répond que ces biens ne valent pas le prix d'un crime atroce.",
+  "reponse": "L'argument repose sur une phrase trop forte : un tout-puissant pourrait « toujours » donner les mêmes biens autrement. C'est faux pour certains biens. Pardonner à son agresseur suppose une agression ; secourir vraiment quelqu'un suppose un danger réel. Aucune puissance ne peut donner le pardon d'un mal qui n'a pas eu lieu. James Sterba le sait : il range ces biens à part et doit ajouter une autre règle, selon laquelle ils ne valent jamais le prix d'un crime atroce. Cette règle paraît juste entre humains. On répond aussi qu'un monde où tout crime serait bloqué ne serait qu'un jardin d'enfants, et que Dieu peut avoir des raisons que nous ignorons. Surtout, que cette règle lie aussi un créateur capable de réparer la vie de la victime au-delà de la mort, c'est précisément ce qu'il faudrait démontrer.",
+  "replique": "Dire que Dieu n'a pas nos devoirs est la réponse la plus forte, mais elle change la question. Beaucoup de croyants disent Dieu bon comme un père est bon, et un bon père ne laisse pas faire cela s'il peut l'empêcher. L'amitié offerte à la victime après sa mort est un grand bien, mais Dieu pourrait l'offrir sans le crime : elle console, elle ne justifie pas. Quant au « jardin d'enfants », James Sterba répond que Dieu pourrait bloquer les seules conséquences atroces et laisser les autres : nos choix compteraient encore. Reste l'idée de raisons inconnues. Elle est possible. Mais prise au sérieux, elle nous ferait douter aussi de notre propre devoir d'intervenir.",
+  "attaque": "La phrase « Un tout-puissant peut toujours les donner autrement » est fausse telle quelle : certains biens n'existent, par définition, que si le mal n'a pas été empêché, et Sterba lui-même leur fait une place à part. (type : logique, force : forte)",
+  "defense": "Celui qui peut arrêter sans risque le meurtre d'un enfant et ne fait rien est coupable. La liberté du tueur n'y change rien : nous arrêtons les assassins sans croire abolir la liberté. Et l'on peut être libre sans avoir le pouvoir de torturer. Conclusion nette : un Dieu tout-puissant, et bon au sens ordinaire du mot, empêcherait au moins les conséquences des pires crimes. Or elles ont lieu.",
+  "limite": "L'argument suppose qu'un créateur a les devoirs d'un témoin humain. S'il ne les a vraiment pas, l'argument ne vise plus ce Dieu-là, et il ne réfute pas toute puissance créatrice. L'idée « Dieu donne la vie, il peut la reprendre » traite de la mort permise, pas de la souffrance atroce qui la précède.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Sterba reconnaît des biens qui dépendent logiquement de la permission des conséquences atroces, et les traite par une règle distincte.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Sterba range à part les biens auxquels nous n'avons pas droit et qui dépendent logiquement de la permission de conséquences atroces (4e classe), et leur applique sa 3e exigence. Cette règle interdit à Dieu de fournir ces biens en permettant ces conséquences : ce n'est pas une concession. Il ajoute que l'offre d'amitié de Dieu n'en fait pas partie.",
+    "url": "https://www.mdpi.com/2077-1444/12/7/536"
+   },
+   {
+    "fait": "La valeur de la liberté n'implique pas qu'il ne faille jamais intervenir, ni qu'il soit bon de pouvoir infliger de grands maux.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Tooley écrit que la valeur de la liberté n'implique pas qu'il ne faille jamais intervenir dans son exercice : presque personne ne pense qu'il ne faut pas empêcher un viol ou un meurtre. Il ajoute que pouvoir infliger de grands maux n'est pas pour autant un bien.",
+    "url": "https://plato.stanford.edu/entries/evil/"
+   }
+  ],
+  "sources": [
+   "S-167",
+   "S-160"
+  ]
+ },
+ {
+  "id": "P-014",
+  "resume": "L'attaque répond qu'une carte n'agit pas sur les montagnes et leur ressemble pourtant. La défense abandonne l'accord de deux mondes et garde l'élégance des lois.",
+  "reponse": "L'argument s'étonne que des objets abstraits, qui n'agissent sur rien, correspondent au monde. Mais une description n'a pas besoin d'agir sur ce qu'elle décrit : une carte ne pousse pas les montagnes et leur ressemble pourtant. Les mathématiques étudient toutes sortes de structures possibles. Dès que le monde a une structure, l'une d'elles lui convient, et les physiciens gardent celle qui marche. Dieu lui-même n'aurait pas pu faire un monde où deux et deux font cinq : cet accord n'est donc pas la trace d'un choix. Reste une vraie question, pourquoi des lois aussi simples et élégantes ? Mais c'est un autre argument, tiré de l'ordre du monde, et non de l'accord des mathématiques avec lui.",
+  "replique": "James Franklin a raison sur un point : si les mathématiques étudient les structures du réel, il n'est pas étonnant qu'elles s'y appliquent. Mais pourquoi le réel a-t-il une structure si riche et si élégante ? Franklin reconnaît lui-même que cela aurait pu être autrement, et qu'un argument pourrait partir de là. On dit aussi que l'on retient seulement les réussites. Cela explique mal le cas de l'hélium, cité par Eugene Wigner : des règles tirées de problèmes plus simples, employées là où elles n'avaient plus de sens garanti, tombent juste à un dix-millionième près. Le tri des succès explique que nos théories marchent ; il explique moins bien qu'elles marchent si loin de leur point de départ.",
+  "attaque": "L'étape « des objets abstraits n'agissent sur rien, donc cet accord devrait surprendre » ne suit pas : décrire une chose ne demande pas d'agir sur elle. (type : logique, force : forte)",
+  "defense": "Le monde aurait pu être un chaos, ou n'avoir qu'une structure très pauvre. Or ses lois ont une grande richesse mathématique et restent exactes bien au-delà des cas qui ont servi à les écrire : Newton pouvait vérifier sa loi de la gravité à 4 % près, elle s'est révélée juste à mieux qu'un dix-millième de pour cent. Rien n'obligeait le monde à être ainsi. Un esprit créateur rend ce trait moins surprenant.",
+  "limite": "La version « miracle », avec deux mondes séparés qui s'accordent, ne tient pas si les mathématiques décrivent les structures du réel. Il faut la remplacer par un argument tiré de l'élégance des lois, qui a la même difficulté que le réglage de l'univers : on ne sait pas mesurer la probabilité d'un monde élégant. Wigner ne concluait pas à Dieu.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Franklin soutient que l'argument de Craig échoue, car les mathématiques étudient certains aspects du réel.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Franklin soutient que l'argument de Craig tiré de Wigner échoue, si l'on adopte une philosophie aristotélicienne où les mathématiques étudient certains aspects du réel. Il ajoute que cela n'exclut pas d'autres arguments pour Dieu, comme ceux tirés de l'élégance de l'univers.",
+    "url": "https://www.zfn.edu.pl/index.php/zfn/article/download/721/625"
+   },
+   {
+    "fait": "Le principal critique admet que l'élégance du monde aurait pu manquer et qu'un argument du dessein peut en partir ; il précise que ce n'est plus l'argument de Wigner.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Franklin admet qu'il est contingent que l'univers ait une structure élégante plutôt que simple, et qu'un argument du dessein « pourrait » en partir ; il précise que ce n'est plus l'argument de Wigner tel que Craig le reconstruit. Il ne dit pas que cet argument réussit. « Le principal critique » n'est pas dans la source : écrire « Franklin, un critique de l'argument ».",
+    "url": "https://www.zfn.edu.pl/index.php/zfn/article/download/721/625"
+   }
+  ],
+  "sources": [
+   "S-3073"
+  ]
+ },
+ {
+  "id": "P-027",
+  "resume": "Aucune erreur décisive trouvée. Le désaccord porte sur la mesure : peut-on donner des chances à des constantes que l'on n'a vues qu'une fois ?",
+  "reponse": "« Petite zone » ne veut pas dire « peu probable ». Pour parler de probabilité, il faut savoir entre quelles limites les constantes pouvaient varier, et avec quelles chances. Personne ne l'a observé, car nous ne connaissons qu'un univers. Et si l'on admet que toute valeur était possible à égalité, le calcul se dérègle : n'importe quelle zone limitée, même énorme, reçoit une probabilité nulle. La finesse du réglage ne joue alors plus aucun rôle, alors que tout l'argument repose sur elle. Il faut donc choisir des limites, et ce choix décide en partie du résultat. Le réglage reste un fait curieux ; le chiffre qui en ferait une preuve manque.",
+  "replique": "Une petite plage ne donne pas à elle seule une probabilité : c'est exact. Mais les physiciens affrontent ce problème chaque fois qu'ils testent une théorie dont les constantes ne sont pas fixées. Luke Barnes propose la même méthode ici : des bornes tirées de la théorie, et une répartition des valeurs choisie sans regarder si la vie est possible. Il estime alors qu'un univers favorable à la vie, sans but, a une chance sur 10 puissance 136. Ce chiffre dépend de ses choix, et on peut le discuter. Mais refuser toute probabilité de ce genre gênerait aussi des tests ordinaires en physique. Et il n'est pas nécessaire de connaître les plans de Dieu : si la vie a une valeur, un créateur bon a une raison de la vouloir.",
+  "attaque": "Pas d'erreur décisive : passer de « petite zone » à « très improbable » demande une mesure de probabilité que le texte ne donne pas, mais des défenseurs sérieux en proposent une. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Parmi les valeurs que les théories physiques permettent d'explorer, la part qui laisse naître une vie paraît très petite. Comparons deux hypothèses comme on le fait pour toute théorie à paramètres libres. Sans but, tomber dans cette part est très peu attendu. Avec un créateur qui a une raison de vouloir la vie, c'est bien moins surprenant. C'est donc un indice en faveur d'un créateur, dont le poids dépend du calcul choisi.",
+  "limite": "Le chiffre de Barnes est une estimation, pas une mesure : il change avec la répartition choisie. Fred Adams trouve la zone habitable assez large. Un grand nombre d'univers reste une solution rivale, non observée. L'argument ne dit pas quel créateur. Le « une chance sur un milliard » de la fiche doit être présenté comme un exemple, pas comme un calcul.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Avec une mesure uniforme sur tous les nombres réels, toute zone finie a une probabilité nulle, que le réglage soit fin ou non.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Des critiques (McGrew et al., Colyvan et al.) soutiennent que seule une mesure uniforme sur tous les réels ne serait pas arbitraire ; elle donne une probabilité nulle à tout intervalle fini, réglage fin ou non. Friederich juge ce résultat contraire à l'intuition, signale que Koperski le trouve moins gênant, et note que les auteurs actuels utilisent souvent une probabilité épistémique, qui n'est pas cette mesure.",
+    "url": "https://plato.stanford.edu/entries/fine-tuning/"
+   },
+   {
+    "fait": "Le problème de la probabilité des constantes touche toute théorie à paramètres libres, pas seulement cet argument.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Barnes soutient que le problème de normalisation touche tout test d'une théorie à paramètres libres, et pas seulement le réglage fin. Il ajoute que la physique l'évite en bornant les paramètres par l'échelle de Planck ou en ne supposant pas une répartition uniforme.",
+    "url": "https://arxiv.org/pdf/1707.03965"
+   },
+   {
+    "fait": "Estimation de Barnes (2019) : une chance sur 10 puissance 136 sans but. Lue chez Donahue, qui l'admet sans la vérifier et défend l'idée qu'un créateur a une raison de vouloir la vie ; l'article de Barnes a refusé l'ouverture. Dans le texte brut, l'exposant est collé (« 10136 »).",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Donahue rapporte que Barnes (2019) estime à 1 sur 10 puissance 136 la probabilité d'un univers finement réglé si le naturalisme est vrai. Il l'admet pour les besoins de la discussion (« perhaps Barnes is wrong about this »), et soutient que la valeur de la vie rend non absurdement improbable qu'un créateur la veuille. Il dit aussi que ce petit nombre, seul, ne suffit pas à conclure. L'article de Barnes n'a pas pu être ouvert (Ergo et PhilArchive : refus) : le chiffre reste de seconde main.",
+    "url": "https://ora.ox.ac.uk/objects/uuid:1ecf6d27-9be8-44ff-92bd-186a94708861/files/r1831cn04b"
+   }
+  ],
+  "sources": [
+   "S-028",
+   "S-3074",
+   "S-3075"
+  ]
+ }
+]

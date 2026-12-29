@@ -1,0 +1,1078 @@
+{
+ "id": "V-04",
+ "url": "https://www.youtube.com/watch?v=ZiQiRMZ2XQU",
+ "titre_reel": "DIEU EXISTE !? LES PREUVES SCIENTIFIQUES QU’ILS ONT TROUVÉES POUR PROUVER SON EXISTENCE",
+ "chaine": "LEGEND",
+ "date_publication": "2026-02-15",
+ "duree_s": 4652,
+ "vues": 2446813,
+ "langue": "fr",
+ "categorie": "croyante",
+ "tradition": "catholicisme",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-04.txt",
+  "sha256": "e659ac5be64d9b31748994fcf84cedbc03fbcf99701517c33ae051a5b477df7c",
+  "lecture": "entière, de 0:00 à la fin (1:17:14), publicité comprise"
+ },
+ "intervenants": [
+  {
+   "nom": "Guillaume Pley",
+   "role": "animateur, d'après la description"
+  },
+  {
+   "nom": "Michel-Yves Bolloré",
+   "role": "coauteur du livre « Dieu, la science, les preuves », entrepreneur, formation d'ingénieur"
+  },
+  {
+   "nom": "Olivier Bonnassies",
+   "role": "coauteur du même livre, entrepreneur, converti au catholicisme vers 20 ans"
+  }
+ ],
+ "resume": "Deux auteurs catholiques présentent leur livre à un animateur qui pose surtout des questions ouvertes. Ils défendent un Dieu créateur par des indices réunis comme dans une enquête : début de l'univers, usure des étoiles, réglage fin, origine de la vie et information de l'ADN. Ils ajoutent la morale, la cause première, les prophéties, les expériences de mort imminente et le miracle de Fatima. Ils acceptent l'évolution et l'âge de l'univers, et séparent leur conclusion du choix d'une religion. L'animateur fait deux objections courtes, sur la morale sans religion et sur le soleil de Fatima. La fin porte sur le recul de la foi, l'au-delà et l'humilité dans la recherche.",
+ "arguments": [
+  {
+   "id": "V-04-a01",
+   "minute": "4:48",
+   "qui": "Michel-Yves Bolloré, puis Olivier Bonnassies",
+   "titre": "Une croyance se juge à ses raisons, pas à la naissance ni au bien qu'elle fait",
+   "resume": "Être né dans une famille catholique ne suffit pas pour rester catholique : il faut que cela corresponde à la réalité. À la fin (1:12:05), l'autre auteur ajoute que l'espérance chrétienne ressemble à un conte de fées auquel on a envie de croire, mais que l'envie ne compte pas : la seule question est de savoir si c'est vrai.",
+   "sens": "methode",
+   "vise": "L'idée que la foi viendrait seulement de la famille ou du besoin d'être consolé",
+   "source_citee": "aucune",
+   "citation": "C'est pas un médicament",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-036",
+     "O-040"
+    ],
+    "note": "Même idée que les réponses d'O-036 (ce qui compte, ce sont les raisons d'aujourd'hui) et d'O-040 (désirer une chose ne la rend ni vraie ni fausse). Les auteurs refusent donc eux-mêmes l'argument P-050."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-04-a02",
+   "minute": "11:00",
+   "qui": "Olivier Bonnassies",
+   "titre": "Des preuves relatives qui convergent, comme dans une enquête",
+   "resume": "En mathématiques une preuve est absolue. Dans le monde réel, un enquêteur réunit des éléments différents qui vont dans le même sens et finit par être convaincu. Le livre additionne ainsi la science, la philosophie, la morale, l'histoire et la religion. L'autre auteur précise (53:52) que, si Dieu existe, tous ces domaines doivent pointer dans la même direction. Conclusion annoncée à 1:09:01 : le matérialisme serait devenu irrationnel.",
+   "sens": "pour",
+   "vise": "Un Dieu créateur, tenu pour établi par l'accord de plusieurs indices",
+   "source_citee": "aucune ; image de Sherlock Holmes et de Colombo",
+   "citation": "c'est des preuves relatives mais comme une enquête",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-022"
+    ],
+    "note": "C'est le faisceau d'indices de P-022, sans le calcul. La réponse de P-022 s'applique : la force de chaque indice n'est pas mesurée, leurs liens non plus, et les indices contraires (le mal, le Dieu caché) ne sont pas cités dans l'émission."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-04-a03",
+   "minute": "11:40",
+   "qui": "Olivier Bonnassies",
+   "titre": "Gödel aurait une démonstration logique et mathématique de Dieu",
+   "resume": "Une seule preuve du livre se présente comme absolue : celle du logicien Gödel. L'orateur la mentionne sans l'expliquer et dit que seuls de très bons mathématiciens la comprennent.",
+   "sens": "pour",
+   "vise": "L'existence de Dieu, par la seule logique",
+   "source_citee": "Kurt Gödel, sans titre ni date",
+   "citation": "il prétend qu'il a une démonstration absolue logique et mathématique de Dieu",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-003"
+    ],
+    "note": "C'est la preuve ontologique de Gödel, seulement nommée. P-003 traite déjà la contradiction du manuscrit, la version corrigée et le choix des axiomes. Une déduction juste n'établit pas que ses axiomes sont vrais."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-04-a04",
+   "minute": "12:21",
+   "qui": "Michel-Yves Bolloré et Olivier Bonnassies",
+   "titre": "Sans Dieu, rien ne compte ; avec lui, tout compte",
+   "resume": "Si Dieu n'existe pas, nous sommes des particules assemblées par le hasard et les lois physiques, tout sera oublié et rien n'a d'importance. S'il existe, une vie éternelle est possible et chaque chose compte. La question est donc inévitable, et chacun doit se la poser au moins une fois. L'image du voyageur réveillé dans un train dont personne ne connaît la destination (6:53) sert la même idée. À 1:06:11, le vide spirituel d'aujourd'hui est donné comme signe de ce besoin.",
+   "sens": "pour",
+   "vise": "L'obligation de chercher si Dieu existe et, derrière elle, l'idée que seul Dieu donne un sens à la vie",
+   "source_citee": "Vittorio Messori pour l'image du train ; aucune pour le reste",
+   "citation": "nous ne sommes que des particules",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-017",
+     "P-021"
+    ],
+    "note": "P-017 contient déjà « sans Dieu, la vie n'aurait aucun sens », avec la réponse : que ce soit triste ne montre pas que Dieu existe. P-021 contient l'invitation à chercher à cause de l'enjeu. Les orateurs ne prétendent pas que l'enjeu prouve Dieu."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-04-a05",
+   "minute": "15:03",
+   "qui": "Olivier Bonnassies, puis Michel-Yves Bolloré",
+   "titre": "Sans Dieu, il n'y a ni bien, ni mal, ni dignité",
+   "resume": "S'il n'y a que la matière, rien d'extérieur ne donne une valeur à nos actes ou à la personne humaine : nous sommes un arrangement d'atomes parmi d'autres. Or chacun sait au fond de sa conscience qu'écraser un enfant est mal, et personne ne vit comme si c'était faux. Les athées cohérents l'admettraient. L'autre auteur résume avec Dostoïevski : si Dieu n'existe pas, tout est permis.",
+   "sens": "pour",
+   "vise": "Un Dieu source du bien, du mal et de la dignité humaine",
+   "source_citee": "Dostoïevski, Les Frères Karamazov ; Camus, Sartre et Dawkins nommés sans titre",
+   "citation": "si Dieu n'existe pas alors tout est permis",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-011",
+     "O-162"
+    ],
+    "note": "Même conclusion et mêmes deux prémisses que P-011. L'idée que personne ne peut vivre en athée se trouve aussi dans P-017. La dignité est un exemple de plus, pas une autre raison. Réponse connue : des athées admettent des vérités morales premières (O-162)."
+   },
+   "sources": [
+    "S-182",
+    "S-538",
+    "S-023"
+   ]
+  },
+  {
+   "id": "V-04-a06",
+   "minute": "16:04",
+   "qui": "Guillaume Pley (animateur)",
+   "titre": "On peut trouver un acte mal sans avoir de religion",
+   "resume": "L'animateur demande pourquoi le bien et le mal n'existeraient pas sans Dieu, alors qu'une personne sans religion peut très bien juger que ce qu'elle fait est mal.",
+   "sens": "contre",
+   "vise": "L'affirmation qu'il n'y a ni bien ni mal sans Dieu",
+   "source_citee": "aucune",
+   "citation": "On peut ne pas avoir de religion",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-162",
+     "O-164"
+    ],
+    "note": "C'est le point de départ d'O-162. L'orateur répond en séparant deux choses : sentir le bien et le mal, et pouvoir les fonder. Cette distinction est juste, et O-162 l'examine déjà."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-04-a07",
+   "minute": "18:05",
+   "qui": "Olivier Bonnassies",
+   "titre": "Des traces de pas prouvent une cause sans dire qui elle est",
+   "resume": "Devant des traces de pas sur le sable, on peut affirmer que quelque chose les a faites sans savoir qui. De même, la science et la philosophie permettraient d'affirmer une cause du monde, hors du temps, de l'espace et de la matière, sans presque rien dire d'elle. Pour savoir qui est Dieu, il faudrait une autre enquête, sur les révélations.",
+   "sens": "methode",
+   "vise": "Le droit de conclure à un créateur sans connaître sa nature ; limite volontaire de la conclusion",
+   "source_citee": "aucune",
+   "citation": "tu peux rien dire de son essence, de sa nature",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-075",
+     "P-008"
+    ],
+    "note": "La réponse d'O-075 utilise la même idée avec des machines trouvées sur une autre planète : une cause peut être établie sans être elle-même expliquée. Limite déjà notée dans P-008 : nous connaissons d'avance ce qui fait des traces de pas, pas ce qui ferait un univers."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-04-a08",
+   "minute": "19:27",
+   "qui": "Michel-Yves Bolloré",
+   "titre": "Le matérialisme fait lui aussi des prédictions, donc on peut le réfuter",
+   "resume": "Il y a deux théories : Dieu existe, ou il n'y a que la matière, l'espace et le temps. La seconde n'est pas une position neutre : elle a des conséquences que l'on peut contrôler, par exemple que l'univers n'ait pas de début absolu. Si une seule de ces conséquences est fausse, la théorie tombe et l'autre reste.",
+   "sens": "methode",
+   "vise": "L'idée que seul le croyant aurait quelque chose à prouver ; le matérialisme comme position par défaut",
+   "source_citee": "aucune ; le livre des auteurs (chapitre sur les implications)",
+   "citation": "elle a des conséquences qui sont vérifiables",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-151",
+     "P-008",
+     "P-022"
+    ],
+    "note": "Hésitation entre « present » et « nouveau ». O-151 dit déjà que celui qui nie Dieu doit donner ses raisons, et l'exemple choisi (pas de début absolu) est le kalam de P-008, dont la réponse s'applique. Mais l'idée d'une réfutation du matérialisme par une seule conséquence fausse n'est écrite nulle part. Point faible à noter : un matérialiste peut admettre un premier instant sans cause, donc la conséquence annoncée ne découle pas du matérialisme seul."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-04-a09",
+   "minute": "20:07",
+   "qui": "Michel-Yves Bolloré",
+   "titre": "De rien, rien ne sort : il y a donc quelque chose d'éternel",
+   "resume": "Du néant rien ne peut sortir. Puisque nous sommes là, quelque chose existe depuis toujours : soit l'univers, soit un être éternel qui l'a créé. Si l'univers a commencé, il ne reste que le second.",
+   "sens": "pour",
+   "vise": "Un être éternel, créateur de l'univers",
+   "source_citee": "Parménide, et la formule latine ex nihilo nihil",
+   "citation": "De rien, rien ne peut sortir",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-008",
+     "P-010"
+    ],
+    "note": "C'est le kalam sous forme de choix entre deux possibilités, et sa réplique dans P-008 dit déjà que rien ne sort du néant. Le passage de « quelque chose d'éternel » à « quelqu'un » n'est pas justifié dans la vidéo."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-04-a10",
+   "minute": "20:49",
+   "qui": "Michel-Yves Bolloré et Olivier Bonnassies",
+   "titre": "La science aurait établi un début absolu de l'univers",
+   "resume": "Cinq ou six preuves scientifiques montreraient que l'univers n'est pas éternel dans le passé. La relativité lie le temps, l'espace et la matière : si l'un commence, tout commence. La cause d'un tel début ne peut donc être ni dans le temps, ni dans l'espace, ni matérielle.",
+   "sens": "pour",
+   "vise": "Un créateur hors du temps, par un commencement absolu tiré de la cosmologie",
+   "source_citee": "Einstein et les vérifications de la relativité depuis 1919 ; le Big Bang",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-026",
+     "P-008",
+     "O-080"
+    ],
+    "note": "Même conclusion et même raison centrale que P-026, et l'analyse de la cause est celle de P-008. La réponse s'applique : la physique décrit une expansion depuis un état très dense, elle ne prouve pas un commencement absolu."
+   },
+   "sources": [
+    "S-235",
+    "S-240"
+   ]
+  },
+  {
+   "id": "V-04-a11",
+   "minute": "22:52",
+   "qui": "Olivier Bonnassies",
+   "titre": "Le réglage fin : gagner au loto partout et tout le temps",
+   "resume": "Les conditions de départ de l'univers, les forces et une trentaine de paramètres auraient des valeurs très précises, sans lesquelles nous ne serions pas là. Gagner une fois au loto est possible ; gagner chaque semaine contre toute l'humanité fait chercher une autre explication que la chance. Un début et un réglage demandent donc une intelligence et une puissance. Exemples : la constante cosmologique, le rapport entre les forces, la vitesse d'expansion.",
+   "sens": "pour",
+   "vise": "Une intelligence qui a voulu un univers où la vie est possible",
+   "source_citee": "Robert Dicke ; Einstein (lettre de 1936, sans référence)",
+   "citation": "on a gagné au loto partout tout le temps",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-027"
+    ],
+    "note": "C'est P-027 avec des exemples de plus. L'image du loto suppose que l'on connaisse les chances de chaque tirage ; la réponse de P-027 rappelle qu'aucune probabilité de ce genre n'est fournie par la physique."
+   },
+   "sources": [
+    "S-028",
+    "S-541"
+   ]
+  },
+  {
+   "id": "V-04-a12",
+   "minute": "23:33",
+   "qui": "Olivier Bonnassies",
+   "titre": "Toutes les explications sans Dieu échoueraient",
+   "resume": "Le multivers, la théorie du tout, les univers cycliques et un univers sorti de rien ont été imaginés pour répondre au début et au réglage. Aucun ne marcherait. Le multivers demanderait un nombre immense d'univers stériles et une machine naturelle pour les produire. Dieu serait alors la réponse la plus cohérente.",
+   "sens": "pour",
+   "vise": "Un créateur, par élimination des autres explications",
+   "source_citee": "aucune ; un chapitre du livre des auteurs",
+   "citation": "en fait il y a rien qui marche",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-082",
+     "O-078",
+     "O-080"
+    ],
+    "note": "Les entrées O-082, O-078 et O-080 examinent ces mêmes théories des deux côtés : elles ne sont pas confirmées, mais elles ne sont pas réfutées non plus. L'orateur affirme l'échec sans l'expliquer, et une élimination ne vaut que si la liste est complète."
+   },
+   "sources": [
+    "S-028",
+    "S-235"
+   ]
+  },
+  {
+   "id": "V-04-a13",
+   "minute": "23:54",
+   "qui": "Olivier Bonnassies",
+   "titre": "La science a d'abord éloigné Dieu, puis l'aurait ramené",
+   "resume": "De Copernic à Freud, la science a semblé expliquer le monde sans Dieu : Laplace se passait de cette hypothèse, Marx et Freud jugeaient la religion nuisible. Au XXe siècle, le mouvement se serait renversé : thermodynamique, relativité, mécanique quantique, expansion, complexité du vivant et réglage fin remettraient Dieu au centre. Plus la connaissance avance, plus le brouillard se lèverait (exposé complet à 26:40).",
+   "sens": "pour",
+   "vise": "L'idée que Dieu recule à chaque progrès de la science",
+   "source_citee": "schéma du livre des auteurs ; Laplace, Marx et Freud nommés",
+   "citation": "ça remet au centre du jeu l'hypothèse de Dieu",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-077",
+     "O-076",
+     "P-022"
+    ],
+    "note": "Hésitation entre « present » et « meilleure_version ». La force du renversement vient d'arguments déjà jugés (P-026, P-027, P-029) : c'est un résumé de P-022. Mais il conteste directement une prémisse d'O-077, « le mouvement est toujours allé dans le même sens », ce que la réponse d'O-077 ne fait pas. À peser : les questions citées sont encore ouvertes, donc le risque du Dieu bouche-trou reste entier."
+   },
+   "sources": [
+    "S-237"
+   ]
+  },
+  {
+   "id": "V-04-a14",
+   "minute": "25:16",
+   "qui": "Michel-Yves Bolloré",
+   "titre": "La moitié des savants américains croient, et les jeunes davantage",
+   "resume": "Aux États-Unis, les scientifiques se partageraient à peu près à égalité entre croyants et incroyants. Les moins de 40 ans seraient plus croyants que leurs aînés. Les découvertes récentes y sont peut-être pour quelque chose, mais l'orateur prévient lui-même qu'il faut se méfier des corrélations.",
+   "sens": "pour",
+   "vise": "L'idée que la science et la croyance en Dieu sont incompatibles",
+   "source_citee": "enquêtes sur les scientifiques américains, sans titre ni date",
+   "citation": "les jeunes savants américains sont un peu plus croyants en Dieu",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-049"
+    ],
+    "note": "C'est l'autre face d'O-049, qui donne déjà des chiffres dans les deux sens. L'écart d'âge est une donnée de plus, mais il ne dit rien de sa cause, comme l'orateur le reconnaît."
+   },
+   "sources": [
+    "S-537"
+   ]
+  },
+  {
+   "id": "V-04-a15",
+   "minute": "28:20",
+   "qui": "Olivier Bonnassies",
+   "titre": "Même des savants incroyants parlent de Dieu et de miracles",
+   "resume": "Le livre réunit cent citations de grands scientifiques. Même des athées et des agnostiques y parleraient de Dieu, de miracles ou de coïncidences extraordinaires, poussés par leurs propres recherches et non par leur foi.",
+   "sens": "pour",
+   "vise": "L'idée que les découvertes mènent vers Dieu, d'après des témoins qui n'y ont pas intérêt",
+   "source_citee": "cent citations rassemblées dans le livre, aucune donnée ici",
+   "citation": "ils parlent de Dieu, ils parlent de miracles",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-049",
+     "P-022"
+    ],
+    "note": "C'est un argument d'autorité. La réponse d'O-049 s'applique dans ce sens aussi : être brillant en physique ne rend pas expert sur Dieu. Un savant peut employer « Dieu » ou « miracle » comme une image ; il faudrait lire chaque citation dans son contexte."
+   },
+   "sources": [
+    "S-543"
+   ]
+  },
+  {
+   "id": "V-04-a16",
+   "minute": "29:24",
+   "qui": "Michel-Yves Bolloré",
+   "titre": "L'univers s'use, donc il a été allumé",
+   "resume": "La thermodynamique montre que l'univers consomme ses réserves : les étoiles s'éteindront et tout finira froid et sombre. Un feu qui se consume et n'est pas encore éteint a été allumé il y a un temps limité. De même, un univers qui va vers sa fin et ne l'a pas atteinte n'existe pas depuis toujours. Quelqu'un l'a donc allumé.",
+   "sens": "pour",
+   "vise": "Un commencement de l'univers, puis un créateur, par la loi de l'usure et non par l'expansion",
+   "source_citee": "la thermodynamique ; Arrhenius comme savant gêné par cette conséquence",
+   "citation": "tout ce qui va vers sa fin a nécessairement un début",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "P-026",
+     "P-008",
+     "P-028",
+     "O-080"
+    ],
+    "note": "La conclusion est proche de P-026, mais la raison est autre : elle vient du deuxième principe de la thermodynamique, date du XIXe siècle et tiendrait sans le Big Bang. La réponse de P-026 porte sur le théorème de Borde, Guth et Vilenkin et sur la contraction avant l'expansion ; elle ne dit rien de l'objection « avec un passé infini, tout serait déjà éteint ». P-028 parle du faible désordre du début, pas de la durée du passé. Une réponse complète devrait traiter trois points : la loi s'applique-t-elle à l'univers entier et à un passé sans limite ; une fin n'exige pas en soi un début ; « a commencé » ne donne pas « quelqu'un l'a allumé »."
+   },
+   "sources": [
+    "S-540",
+    "S-235"
+   ]
+  },
+  {
+   "id": "V-04-a17",
+   "minute": "31:13",
+   "qui": "Michel-Yves Bolloré",
+   "titre": "Des savants ont résisté parce que cela ressemblait à la création",
+   "resume": "Arrhenius refusait la mort thermique, car elle suppose une création d'énergie. Einstein aurait été gêné par l'expansion. Le Big Bang, proposé par un prêtre, ressemblait beaucoup au début de la Genèse, et un savant aurait avoué que cela le rendait difficile à croire. L'idée sous-entendue : des adversaires ont vu eux-mêmes que ces découvertes menaient à un créateur, et la Bible avait raison sur le début du monde.",
+   "sens": "pour",
+   "vise": "La portée religieuse du Big Bang et, au passage, l'accord de la Genèse avec la science",
+   "source_citee": "Arrhenius ; Einstein ; une citation de savant sans nom ; Georges Lemaître",
+   "citation": "cette théorie du Big Bang, elle ressemble furieusement à la Genèse",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-026",
+     "O-096"
+    ],
+    "note": "Hésitation entre « present » et « meilleure_version ». Le rapprochement entre Big Bang et création est dans P-026, qui rappelle que Lemaître en était lui-même gêné, et O-096 montre que l'ordre et les durées de Genèse 1 ne correspondent pas. En revanche, le témoignage d'adversaires qui reconnaissent la conséquence n'est dans aucune entrée. Il montre ce que des savants ont pensé, pas que l'univers a été créé."
+   },
+   "sources": [
+    "S-540",
+    "S-361"
+   ]
+  },
+  {
+   "id": "V-04-a18",
+   "minute": "37:04",
+   "qui": "Olivier Bonnassies (rapporte sans trancher), puis Guillaume Pley (animateur)",
+   "titre": "La Terre réunirait trop de conditions pour être ordinaire",
+   "resume": "Un documentaire soutient qu'il faut à la vie tant de conditions réunies (la Lune, les volcans, la bonne distance au Soleil) que la Terre serait unique. L'orateur donne aussi la réponse : il y a tant d'étoiles et de planètes que cette configuration a pu se répéter. Il laisse la question ouverte et ajoute que des lois créées par Dieu pourraient faire naître la vie ailleurs.",
+   "sens": "pour",
+   "vise": "Une Terre spécialement préparée pour la vie",
+   "source_citee": "documentaire The Privileged Planet ; les frères Bogdanov, cités par l'animateur",
+   "citation": "c'est tellement incroyable que c'est unique dans l'univers",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-027",
+     "O-083"
+    ],
+    "note": "Même raisonnement que P-027, avec une planète au lieu d'un univers. Il est plus faible ici, car les autres planètes existent vraiment : avec beaucoup d'essais, une réussite n'étonne plus, et nous ne pouvons nous trouver que là où la vie est possible. L'orateur le dit lui-même."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-04-a19",
+   "minute": "38:48",
+   "qui": "Michel-Yves Bolloré",
+   "titre": "Entre la matière et la première cellule, un gouffre inexpliqué",
+   "resume": "On a longtemps cru que la vie était sortie d'une mare chaude, et des laboratoires ont tenté de la reproduire. La découverte de l'ADN a montré que la moindre cellule contient l'équivalent d'ordinateurs et de langages. Le fossé entre la matière et le vivant serait devenu un gouffre, et il n'existerait plus de théorie valable pour le franchir. Cela suppose au moins des réglages extraordinaires.",
+   "sens": "pour",
+   "vise": "Une intelligence nécessaire à l'apparition de la vie",
+   "source_citee": "Darwin (mare chaude) ; Crick et l'ADN en 1953",
+   "citation": "on a un gouffre entre la matière inerte et la plus petite cellule",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-029",
+     "O-088"
+    ],
+    "note": "Même raison centrale que P-029, et O-088 reconnaît déjà que le passage de la chimie à la cellule n'a pas été reproduit. Une question ouverte ne devient pas une preuve. L'histoire racontée contient des erreurs de fait (voir les faits contrôlés)."
+   },
+   "sources": [
+    "S-247",
+    "S-546",
+    "S-547"
+   ]
+  },
+  {
+   "id": "V-04-a20",
+   "minute": "42:12",
+   "qui": "Olivier Bonnassies",
+   "titre": "L'ADN est un langage né avant toute sélection naturelle",
+   "resume": "L'ADN porte un message ordonné comme une phrase : trop de lettres changées et il ne veut plus rien dire. Ce langage, le même chez tous les vivants et bien plus dense que nos machines, est apparu il y a 3,8 milliards d'années. Or avant la vie, il n'y avait pas de sélection naturelle pour le construire. Il vient donc des lois de l'univers, ce qui étonne et demande une explication.",
+   "sens": "pour",
+   "vise": "Une intelligence à l'origine de l'information du vivant",
+   "source_citee": "aucune",
+   "citation": "une merveille de technologie",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-029"
+    ],
+    "note": "P-029 contient l'information codée de l'ADN, et sa réplique dit déjà que le tri naturel ne commence qu'avec un système qui se copie. La réponse reste valable : beaucoup de suites différentes peuvent faire le même travail."
+   },
+   "sources": [
+    "S-550"
+   ]
+  },
+  {
+   "id": "V-04-a21",
+   "minute": "46:18",
+   "qui": "Olivier Bonnassies et Michel-Yves Bolloré",
+   "titre": "L'évolution est un fait, mais ses lois demanderaient un horloger",
+   "resume": "L'évolution ne gêne pas la foi : Dieu a pu composer lui-même, comme Vivaldi, ou créer des règles qui composent, comme un programme informatique qui produit du Vivaldi. Les contraintes physiques et la convergence des espèces montreraient que les lois orientent la vie. Une telle complexité ne pourrait pas naître sans réglage, et ce réglage serait encore plus étonnant en biologie qu'en physique.",
+   "sens": "pour",
+   "vise": "Un créateur qui agit par les lois de la nature, compatible avec l'évolution",
+   "source_citee": "David Cope et son programme de composition ; Simon Conway Morris",
+   "citation": "les réglages en biologie sont encore plus dingues que les réglages en physique",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-084",
+     "O-087",
+     "P-007"
+    ],
+    "note": "La réponse d'O-084 dit déjà que l'évolution ne parle pas de l'origine des lois, O-087 cite Conway Morris, et P-007 porte sur l'ordre des lois. La réplique d'O-084 s'applique : « Dieu a fait les lois » s'accorde avec tout ce qu'on pourrait observer. Aucun chiffre n'est donné pour le réglage biologique."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-04-a22",
+   "minute": "48:23",
+   "qui": "Olivier Bonnassies",
+   "titre": "La génétique montrerait que nous descendons d'un seul père et d'une seule mère",
+   "resume": "Le chromosome Y passe du père au fils et les mitochondries viennent de la mère. En remontant ces deux lignées, la science trouve un père unique et une mère unique de tous les humains. Ce ne serait pas exactement Adam et Ève, mais cela confirmerait ce que la foi chrétienne a toujours dit : tous les humains sont frères, contre ceux qui ont séparé les peuples.",
+   "sens": "pour",
+   "vise": "L'enseignement chrétien d'une origine commune de l'humanité, et par là son autorité",
+   "source_citee": "Wikipédia (Adam Y chromosomique) ; programme Genographic d'IBM et National Geographic",
+   "citation": "on est tous frères sur la terre",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-097"
+    ],
+    "note": "Hésitation entre « present » et « nouveau ». O-097 défend la thèse inverse et répond à la conclusion : l'ADN indique une population nombreuse, pas un couple isolé. Mais il ne parle ni du chromosome Y ni des mitochondries, qui sont la raison donnée ici. La donnée ne changerait pas le verdict, car elle est mal comprise : ces deux ancêtres n'étaient ni un couple, ni seuls. L'origine commune des humains, elle, est bien établie."
+   },
+   "sources": [
+    "S-551",
+    "S-256"
+   ]
+  },
+  {
+   "id": "V-04-a23",
+   "minute": "51:48",
+   "qui": "Michel-Yves Bolloré",
+   "titre": "Tous ceux qui frôlent la mort vivraient la même expérience, même les incroyants",
+   "resume": "Un très grand nombre de personnes racontent une expérience de mort imminente. Leurs récits seraient identiques, qu'elles aient été croyantes ou non. Le neurochirurgien Eben Alexander, incroyant avant son coma, est devenu croyant après. L'animateur ajoute des cas de personnes qui se sont vues d'en haut. Il y aurait donc une réalité spirituelle et une âme qui survit.",
+   "sens": "pour",
+   "vise": "Une âme qui survit au corps et une réalité au-delà de la matière",
+   "source_citee": "Eben Alexander ; un militaire cité par l'animateur",
+   "citation": "Les gens ont tous vécu exactement la même expérience",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-046",
+     "P-018",
+     "O-045"
+    ],
+    "note": "Hésitation entre « present » et « meilleure_version ». P-046 repose sur des détails vus hors du corps puis confirmés ; ici, la raison principale est l'accord des récits, même chez des incroyants, ce que la réponse de P-046 ne traite pas. P-018 et O-045 s'en approchent : un noyau commun peut aussi venir d'un cerveau commun. La prémisse est exagérée (voir les faits contrôlés), ce qui affaiblit cette version."
+   },
+   "sources": [
+    "S-552"
+   ]
+  },
+  {
+   "id": "V-04-a24",
+   "minute": "54:33",
+   "qui": "Michel-Yves Bolloré et Olivier Bonnassies",
+   "titre": "Fatima : un signe annoncé trois mois avant et vu par une foule",
+   "resume": "Trois enfants annoncent en juillet un signe pour le 13 octobre 1917. Des dizaines de milliers de personnes viennent, dont des sceptiques, et voient le soleil bouger et sembler tomber. Des témoins isolés, jusqu'à 34 km, voient aussi quelque chose, ce qui écarte la suggestion de foule. Cinq explications sont examinées : rien, hallucination collective, fait astronomique, fait météorologique, escroquerie. La météo ne se prévoit pas trois mois d'avance, et personne n'aurait proposé de solution aux auteurs (1:09:42). Resterait le miracle.",
+   "sens": "pour",
+   "vise": "Un miracle réel, donc un Dieu qui agit, en contexte catholique",
+   "source_citee": "témoignages et photos ; le poète Afonso Lopes Vieira",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-043",
+     "O-146"
+    ],
+    "note": "P-043 contient déjà la date annoncée, la foule, les sceptiques et les témoins lointains, et sa réplique retient la coïncidence avec la date. L'impossibilité de prévoir la météo précise ce point sans changer la raison centrale. L'élimination laisse de côté l'explication la plus défendue, un effet du regard fixé sur le soleil, que l'orateur n'examine pas."
+   },
+   "sources": [
+    "S-378",
+    "S-554"
+   ]
+  },
+  {
+   "id": "V-04-a25",
+   "minute": "57:57",
+   "qui": "Guillaume Pley (animateur), et un prêtre cité par Olivier Bonnassies",
+   "titre": "À Fatima, le soleil n'a pas bougé pour le reste du monde",
+   "resume": "L'animateur demande si les gens ne l'ont vu que là-bas, et l'orateur confirme : aucun observatoire n'a rien noté. Un prêtre lui a aussi dit avoir vu dans les Alpes le soleil changer de couleur à travers le brouillard, un effet naturel du même genre. L'orateur répond que le phénomène était bien plus fort et que des enfants ne pouvaient pas en prévoir la date.",
+   "sens": "contre",
+   "vise": "L'origine surnaturelle du phénomène de Fatima",
+   "source_citee": "un prêtre, non nommé",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-043"
+    ],
+    "note": "Ce sont les deux premiers points de la réponse de P-043 : le Soleil n'a pas bougé, et fixer un soleil voilé peut donner des impressions de couleur et de mouvement."
+   },
+   "sources": [
+    "S-554"
+   ]
+  },
+  {
+   "id": "V-04-a26",
+   "minute": "1:01:25",
+   "qui": "Olivier Bonnassies",
+   "titre": "Il faut une locomotive au bout des wagons",
+   "resume": "Les choses autour de nous pourraient ne pas exister. Chacune tient son existence d'une cause, qui en a une autre. Mais une file de wagons, même sans fin, n'avance pas sans locomotive : il faut une cause première qui donne l'existence sans la recevoir, et qui la donne à chaque instant. C'est aussi la réponse à la question de Leibniz : pourquoi quelque chose plutôt que rien ?",
+   "sens": "pour",
+   "vise": "Une cause première qui fait exister le monde maintenant, et pas seulement au début",
+   "source_citee": "Platon, Aristote, Thomas d'Aquin, Leibniz ; un livre de Jean Daujat (nom mal transcrit)",
+   "citation": "pourquoi y a-t-il quelque chose plutôt que rien",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-004",
+     "P-010"
+    ],
+    "note": "C'est P-004 avec des wagons au lieu de la pierre et du bâton, uni à la question de P-010. La réponse s'applique : une chaîne sans premier maillon n'est pas contradictoire, et l'argument ne donne ni un être unique, ni un être bon."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-04-a27",
+   "minute": "1:02:47",
+   "qui": "Olivier Bonnassies",
+   "titre": "Un peuple entier attendait le Messie à ce moment-là",
+   "resume": "Des dizaines d'auteurs, sur une très longue durée, auraient annoncé la naissance, la vie et la mort d'un homme qui changerait l'histoire, et six prophéties en donneraient la période. La preuve que ces textes étaient compris ainsi avant Jésus : une attente réelle et documentée, visible dans la question « es-tu celui qui doit venir ? », chez les mages, chez Flavius Josèphe et chez Gamaliel. Ce serait un cas unique dans l'histoire.",
+   "sens": "pour",
+   "vise": "L'origine divine des prophéties bibliques et Jésus comme Messie annoncé",
+   "source_citee": "un livre de Jean Daujat (nom mal transcrit) ; Évangiles ; Flavius Josèphe ; Gamaliel (Actes 5)",
+   "citation": "C'est unique dans l'histoire de l'humanité",
+   "rapprochement": {
+    "statut": "meilleure_version",
+    "entrees": [
+     "P-039",
+     "P-038",
+     "O-130"
+    ],
+    "note": "Même raison centrale que P-038 et P-039 : des prédictions accomplies. Mais une prémisse s'ajoute et peut se contrôler : l'attente existait avant les récits chrétiens, et un auteur non chrétien, Josèphe, l'atteste. Elle répond en partie à la réplique d'O-130 (une ressemblance reconnue après coup) et à ce que demande la réplique de P-039 (des textes déjà lus comme messianiques avant Jésus). Limites : Josèphe applique l'oracle à Vespasien, l'attente prouve une lecture et non une prédiction juste, et d'autres religions attendent aussi un sauveur."
+   },
+   "sources": [
+    "S-555",
+    "S-556"
+   ]
+  },
+  {
+   "id": "V-04-a28",
+   "minute": "1:05:08",
+   "qui": "Michel-Yves Bolloré, puis Olivier Bonnassies",
+   "titre": "On croit moins par confort et par retard d'information, pas parce que Dieu est réfuté",
+   "resume": "L'animateur demande pourquoi la foi recule en France. Réponse : quatre siècles de science ont semblé rendre Dieu inutile, et la vie est devenue plus sûre ; on ne prie plus pour la récolte ou la guérison. L'autre auteur ajoute un paradoxe : la croyance chute alors que les preuves n'auraient jamais été aussi nombreuses. Le recul viendrait donc des conditions de vie et d'un manque d'information.",
+   "sens": "methode",
+   "vise": "L'idée que le recul de la foi montrerait que Dieu n'existe pas",
+   "source_citee": "chiffres sur les catholiques en France, sans source",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-050",
+     "O-174",
+     "O-040"
+    ],
+    "note": "O-050 dit déjà que la foi recule quand on n'en a plus besoin, et O-174 qu'une idée peut cesser d'être crue sans être fausse. L'explication se retourne aussi : si l'on croyait par peur de la faim et de la maladie, cela rejoint O-040."
+   },
+   "sources": [
+    "S-536"
+   ]
+  },
+  {
+   "id": "V-04-a29",
+   "minute": "1:13:08",
+   "qui": "Olivier Bonnassies",
+   "titre": "Qui cherche avec humilité trouve ; l'orgueil fait rater la vérité",
+   "resume": "Jésus dit que celui qui cherche trouve. La qualité décisive serait l'humilité : l'humble accepte de s'être trompé, se corrige et reconnaît la vérité, alors que l'orgueilleux risque de la manquer. Chacun est donc invité à refaire l'enquête.",
+   "sens": "methode",
+   "vise": "L'explication de l'incroyance et la confiance dans la promesse de l'Évangile",
+   "source_citee": "parole de Jésus (Matthieu 7), sans référence donnée",
+   "citation": "C'est l'humilité qui conduit au paradis",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-030",
+     "O-026"
+    ],
+    "note": "O-030 examine cette promesse et rappelle que des gens cherchent longtemps sans trouver. O-026 juge que nier les incroyants sincères est la réponse la plus faible. L'orateur parle d'un risque, il n'accuse pas les incroyants, et il dit en être un ancien."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "13:42",
+   "qui": "Michel-Yves Bolloré",
+   "affirmation": "En France, un peu plus de la moitié des gens ne croient pas en Dieu.",
+   "constat": "exact",
+   "explication": "Une étude Ifop de 2021 trouve 51 % de Français qui ne croient pas en Dieu, contre 66 % de croyants en 1947.",
+   "sources": [
+    "S-536"
+   ]
+  },
+  {
+   "minute": "15:24",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Camus, Sartre, Dawkins et tous les athées cohérents disent que, sans Dieu, il n'y a ni bien ni mal.",
+   "constat": "imprecis",
+   "explication": "Pour Sartre, c'est exact : il cite la phrase attribuée à Dostoïevski et en fait le point de départ de l'existentialisme. Pour Camus, non : dans L'Homme révolté, il part de l'absence de Dieu, mais soutient que la révolte crée des valeurs, de la dignité et de la solidarité. Et « tous les athées cohérents » est trop fort : dans l'enquête PhilPapers 2020 (page rouverte), 62 % des philosophes penchent pour le réalisme moral et 67 % pour l'athéisme, donc une partie accepte les deux. Dawkins n'a pas été contrôlé.",
+   "sources": [
+    "S-538",
+    "S-539",
+    "S-023"
+   ]
+  },
+  {
+   "minute": "17:05",
+   "qui": "Michel-Yves Bolloré",
+   "affirmation": "Les Frères Karamazov contiennent l'idée que, si Dieu n'existe pas, tout est permis.",
+   "constat": "exact",
+   "explication": "L'idée y revient plusieurs fois. Dans la traduction anglaise ouverte, Dmitri demande si, sans Dieu ni vie immortelle, tout devient permis. La phrase courte est un résumé, et ce sont des personnages qui parlent, pas l'auteur en son nom.",
+   "sources": [
+    "S-182"
+   ]
+  },
+  {
+   "minute": "20:49",
+   "qui": "Michel-Yves Bolloré",
+   "affirmation": "Cinq ou six preuves scientifiques établissent que l'univers a eu un début absolu.",
+   "constat": "imprecis",
+   "explication": "L'expansion depuis un état très dense est bien établie. Le début absolu ne l'est pas : la Stanford Encyclopedia (page rouverte) donne plusieurs raisons de rester prudent, et des physiciens jugent en 2022 que la portée du théorème le plus cité reste une question ouverte. Les cinq ou six preuves ne sont pas énumérées dans l'émission.",
+   "sources": [
+    "S-235",
+    "S-240"
+   ]
+  },
+  {
+   "minute": "22:52",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Le réglage fin est incontesté ; personne ne le conteste sur le fond.",
+   "constat": "imprecis",
+   "explication": "Beaucoup de physiciens admettent que certaines valeurs comptent pour la vie. Mais l'ampleur est discutée : Fred Adams conclut que les plages favorables sont assez larges, et la Stanford Encyclopedia présente aussi les objections sur les probabilités.",
+   "sources": [
+    "S-028",
+    "S-541"
+   ]
+  },
+  {
+   "minute": "25:38",
+   "qui": "Michel-Yves Bolloré",
+   "affirmation": "Les savants américains, titulaires d'un doctorat, se partagent à 50/50 ; 60 % de croyants avant 40 ans, 40 % après.",
+   "constat": "imprecis",
+   "explication": "La tendance est juste, les détails non. L'enquête Pew de 2009 porte sur les membres d'une association scientifique (AAAS), pas sur les docteurs. On arrive à 51 % en ajoutant 33 % qui croient en Dieu et 18 % qui croient en un esprit universel ou une puissance supérieure ; 41 % ne croient ni à l'un ni à l'autre. Le même total donne 66 % à 18-34 ans, 51 % à 35-49 ans, 50 % à 50-64 ans et 46 % à partir de 65 ans. Pour Dieu seul : 42, 37, 32 et 28 %.",
+   "sources": [
+    "S-537"
+   ]
+  },
+  {
+   "minute": "26:40",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Laplace a dit à Napoléon qu'il n'avait pas eu besoin de l'hypothèse de Dieu.",
+   "constat": "imprecis",
+   "explication": "L'anecdote est célèbre, mais ses mots exacts sont incertains. L'astronome Hervé Faye affirme que Laplace n'a pas traité Dieu d'hypothèse et qu'il refusait seulement les retouches divines de Newton ; ce témoignage est lui-même tardif.",
+   "sources": [
+    "S-237"
+   ]
+  },
+  {
+   "minute": "31:13",
+   "qui": "Michel-Yves Bolloré",
+   "affirmation": "Arrhenius, prix Nobel, refusait la mort thermique parce qu'elle supposait une création de l'énergie.",
+   "constat": "exact",
+   "explication": "Dans un livre de 1908, Arrhenius écrit que, si l'univers avait commencé, toute son énergie serait née au moment de la création, ce qu'il juge inconcevable. Il en tire qu'il faut chercher des cas où la loi de Clausius ne vaut pas, et propose les nébuleuses. Rien dans ce passage ne montre qu'il était furieux.",
+   "sources": [
+    "S-540"
+   ]
+  },
+  {
+   "minute": "31:56",
+   "qui": "Michel-Yves Bolloré",
+   "affirmation": "Le Big Bang a été proposé par un prêtre catholique, Georges Lemaître, et sa ressemblance avec la Genèse gênait.",
+   "constat": "exact",
+   "explication": "Lemaître était prêtre et père de la théorie. Il manque un point important : en 1951, il a lui-même été troublé de voir Pie XII rapprocher ce commencement physique et la création.",
+   "sources": [
+    "S-361"
+   ]
+  },
+  {
+   "minute": "32:59",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "La constante cosmologique est 120 ordres de grandeur sous la valeur attendue ; dix ou cent fois plus grande, nous ne serions pas là.",
+   "constat": "imprecis",
+   "explication": "L'écart est réel : la Stanford Encyclopedia donne de 10^50 à 10^123 selon les hypothèses. Mais la limite est moins serrée : des valeurs supérieures de quelques ordres de grandeur laissent encore se former des galaxies, et la marge grandit si d'autres paramètres changent aussi (facteur 10^10 ou plus selon Adams).",
+   "sources": [
+    "S-028",
+    "S-541"
+   ]
+  },
+  {
+   "minute": "35:22",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Si le rapport entre les deux forces était 10^38 ou 10^40 au lieu de 10^39, le Soleil brûlerait en trois ans et nous ne serions pas là.",
+   "constat": "faux",
+   "explication": "L'idée générale est juste : la durée des étoiles dépend beaucoup de ce rapport. Les chiffres sont faux. Selon Fred Adams, des étoiles fonctionnent encore avec une gravité jusqu'à un million de fois plus forte, et aussi avec une gravité aussi faible qu'on veut. D'après sa formule 139, une gravité dix fois plus forte ferait durer une étoile de la masse du Soleil environ un million d'années (calcul fait ici), pas trois ans ; une gravité plus faible l'allongerait.",
+   "sources": [
+    "S-541"
+   ]
+  },
+  {
+   "minute": "35:22",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Dans les années 1960, Robert Dicke calcule que la vitesse d'expansion après le Big Bang est réglée à la 15e décimale.",
+   "constat": "imprecis",
+   "explication": "Dicke a bien posé ce problème, dans un texte publié en 1970. Mais il y parle d'un écart de 0,1 %. Une précision d'environ une part sur 10^14 vient d'un texte de Dicke et Peebles en 1979. De plus, ce problème est souvent expliqué par l'inflation, et des auteurs soutiennent qu'il repose sur un malentendu.",
+   "sources": [
+    "S-542"
+   ]
+  },
+  {
+   "minute": "36:23",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Einstein défend la position croyante : un esprit supérieur se manifeste dans les lois de l'univers.",
+   "constat": "imprecis",
+   "explication": "La phrase vient bien d'une lettre du 24 janvier 1936 à une écolière. Mais la même lettre dit qu'un savant n'est pas porté à croire qu'une prière change les événements, et que ce sentiment diffère de la religiosité des gens plus naïfs. Dans un texte de 1941, Einstein voit dans l'idée d'un Dieu personnel la source principale des conflits entre science et religion. Il ne décrit pas un créateur qui aurait réglé l'univers pour nous.",
+   "sources": [
+    "S-543",
+    "S-544"
+   ]
+  },
+  {
+   "minute": "38:48",
+   "qui": "Michel-Yves Bolloré",
+   "affirmation": "En 1870, Darwin explique que la vie est apparue dans une petite flaque chaude au pied d'un volcan.",
+   "constat": "imprecis",
+   "explication": "C'est une lettre privée à Hooker du 1er février 1871, et une simple supposition, que Darwin accompagne d'un grand « si ». Il parle d'une petite mare chaude avec des sels, de la lumière, de la chaleur et de l'électricité ; il n'y a ni volcan ni cellule toute faite.",
+   "sources": [
+    "S-545"
+   ]
+  },
+  {
+   "minute": "40:29",
+   "qui": "Michel-Yves Bolloré",
+   "affirmation": "Des laboratoires tentaient la soupe primitive vers 1950 ; après la découverte de l'ADN en 1953, ils ont disparu.",
+   "constat": "faux",
+   "explication": "C'est l'inverse. Quelques essais existaient avant, comme celui du groupe de Calvin, mais deux spécialistes font commencer la chimie prébiotique avec l'article de Stanley Miller du 15 mai 1953. Ce domaine existe toujours : une synthèse de 2020 en décrit les écoles rivales.",
+   "sources": [
+    "S-546",
+    "S-247"
+   ]
+  },
+  {
+   "minute": "40:09",
+   "qui": "Michel-Yves Bolloré",
+   "affirmation": "Crick, un scientifique américain, a découvert en 1953 l'ADN, l'ARN et le ribosome.",
+   "constat": "faux",
+   "explication": "Crick est né en Angleterre. L'ADN a été isolé dès 1869 par le Suisse Friedrich Miescher. En 1953, Watson et Crick ont décrit la structure de l'ADN. L'erreur ne ruine pas l'idée principale : la cellule s'est bien révélée très complexe.",
+   "sources": [
+    "S-548",
+    "S-549"
+   ]
+  },
+  {
+   "minute": "40:09",
+   "qui": "Michel-Yves Bolloré",
+   "affirmation": "Plus personne ne croit à la soupe primitive ; il n'y a plus de théorie valable sur l'origine de la vie.",
+   "constat": "imprecis",
+   "explication": "Vrai si l'on parle d'une cellule sortie toute faite d'une mare, et aucune explication ne fait l'accord des spécialistes. Faux si l'on parle de la piste elle-même : une étude publiée en 2017 dans PNAS modélise la formation de l'ARN dans de petites mares chaudes, et plusieurs théories rivales sont étudiées.",
+   "sources": [
+    "S-547",
+    "S-247"
+   ]
+  },
+  {
+   "minute": "43:12",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "L'ADN humain compte 3,5 milliards de lettres, et changer une lettre détruit le sens.",
+   "constat": "imprecis",
+   "explication": "La première séquence complète compte 3,055 milliards de paires de bases. L'orateur corrige lui-même la seconde partie juste après : il parle alors de « trop de choses » modifiées. Deux personnes diffèrent d'ailleurs par environ une lettre sur 1 300 (O-097), sans que l'ADN perde son sens.",
+   "sources": [
+    "S-550"
+   ]
+  },
+  {
+   "minute": "43:55",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "L'ADN est 44 000 milliards de fois plus dense que nos machines.",
+   "constat": "non_verifiable",
+   "explication": "Aucune source ni unité n'est donnée, et l'autre auteur parle de plusieurs milliards de fois à 41:10. Le nombre peut aussi venir d'une erreur de transcription. L'ADN est réellement un support très dense, mais ce chiffre ne peut pas être contrôlé ici.",
+   "sources": []
+  },
+  {
+   "minute": "49:24",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "La science conclut que tous les humains descendent d'un père unique et d'une mère unique, donc d'un couple.",
+   "constat": "faux",
+   "explication": "Il existe bien un dernier ancêtre commun pour le chromosome Y et un autre pour les mitochondries. Mais l'équipe de Stanford qui les a datés précise qu'ils n'étaient probablement pas exactement contemporains, qu'ils n'étaient ni le seul homme ni la seule femme de leur temps, et que d'autres ont aussi des descendants aujourd'hui. L'orateur nuance un peu (pas exactement Adam et Ève), puis parle quand même d'un couple unique. L'origine commune des humains reste vraie.",
+   "sources": [
+    "S-551"
+   ]
+  },
+  {
+   "minute": "51:48",
+   "qui": "Michel-Yves Bolloré",
+   "affirmation": "Eben Alexander était totalement incroyant avant son coma.",
+   "constat": "imprecis",
+   "explication": "Alexander écrit qu'il se disait chrétien, mais plus de nom que par conviction. Il ne croyait pas à une vie après la mort et allait peu à l'église. « Totalement incroyant » simplifie donc, sans inverser le sens.",
+   "sources": [
+    "S-553"
+   ]
+  },
+  {
+   "minute": "52:30",
+   "qui": "Michel-Yves Bolloré",
+   "affirmation": "Les gens ont tous vécu exactement la même expérience de mort imminente.",
+   "constat": "faux",
+   "explication": "Une étude de 154 récits conclut qu'aucun élément n'est présent dans tous : la paix dans 80 %, la lumière vive dans 69 %. L'ordre change aussi, et la suite la plus fréquente ne se retrouve que dans six récits. Les auteurs notent quand même assez de traits communs pour parler d'un même phénomène.",
+   "sources": [
+    "S-552"
+   ]
+  },
+  {
+   "minute": "54:33",
+   "qui": "Michel-Yves Bolloré et Olivier Bonnassies",
+   "affirmation": "À Fatima, la date a été annoncée trois mois avant et 30 000 à 100 000 personnes étaient là, dont des incroyants.",
+   "constat": "exact",
+   "explication": "L'étude de Dalleur donne la même fourchette, l'annonce du 13 juillet 1917 et la présence de sceptiques. Elle précise que la nature du signe n'avait pas été annoncée : seuls la date, le lieu et l'heure l'étaient.",
+   "sources": [
+    "S-378"
+   ]
+  },
+  {
+   "minute": "57:57",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "À 34 km, le poète Lopes Vieira a vu le soleil tourner et venir vers la terre, sans être au courant de rien.",
+   "constat": "faux",
+   "explication": "La distance est exacte et ce témoignage est bien connu. Mais, selon Dalleur, qui défend pourtant l'événement, il a vu une lumière du côté des montagnes, à environ 66 degrés du Soleil, et il a fait le lien avec une annonce qu'il avait oubliée. Il la connaissait donc déjà. Dalleur s'appuie sur un livre de 2006, pas sur un écrit de 1917.",
+   "sources": [
+    "S-378"
+   ]
+  },
+  {
+   "minute": "58:39",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Fatima est un phénomène unique dans l'histoire de l'humanité.",
+   "constat": "imprecis",
+   "explication": "La foule et l'annonce sont rares. Mais le physicien Auguste Meessen recense une douzaine de lieux où des miracles du soleil semblables ont été décrits, dont Tilly-sur-Seulles en 1901 et Heroldsbach en 1949.",
+   "sources": [
+    "S-554"
+   ]
+  },
+  {
+   "minute": "1:09:42",
+   "qui": "Michel-Yves Bolloré",
+   "affirmation": "Personne n'a jamais proposé aux auteurs de solution pour Fatima.",
+   "constat": "non_verifiable",
+   "explication": "Leur courrier ne peut pas être contrôlé. Des explications naturelles sont toutefois publiées : Meessen défend un effet de la rétine et du cerveau après un long regard vers le soleil, et Dalleur en discute six, dont la sienne, avant de les rejeter toutes. Elles sont contestées, mais elles existent.",
+   "sources": [
+    "S-554",
+    "S-378"
+   ]
+  },
+  {
+   "minute": "1:03:47",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "Au temps de Jésus, une attente datée existait chez les Juifs, attestée par les Évangiles et par Flavius Josèphe.",
+   "constat": "exact",
+   "explication": "Matthieu 11.2-3 contient la question de Jean-Baptiste, posée depuis sa prison par ses disciples. Josèphe rapporte qu'un oracle des livres sacrés annonçait pour cette époque un maître du monde venu de Judée, et que cela a poussé à la guerre. Il l'applique lui-même à l'empereur Vespasien.",
+   "sources": [
+    "S-555"
+   ]
+  },
+  {
+   "minute": "1:03:47",
+   "qui": "Olivier Bonnassies",
+   "affirmation": "C'est le seul cas de prophéties qui ont créé une attente documentée dans le monde réel.",
+   "constat": "faux",
+   "explication": "D'autres traditions attendent un sauveur annoncé par leurs textes : le Saoshyant des zoroastriens, idée présente dès les Gathas, ou le bouddha futur Maitreya, que des textes bouddhistes décrivent en détail. Ce qui reste particulier est l'ampleur historique prise par le cas de Jésus.",
+   "sources": [
+    "S-556",
+    "S-557"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "0:00",
+   "lu": "Dieu, la science, l'épreuve ; Légende",
+   "probable": "Dieu, la science, les preuves ; LEGEND (titre et description)",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "1:01",
+   "lu": "Michel Boloré et Olivier Bonacier",
+   "probable": "Michel-Yves Bolloré et Olivier Bonnassies (description)",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "3:25",
+   "lu": "éditions guit et Daniel",
+   "probable": "Guy Trédaniel, éditeur du livre",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "6:33",
+   "lu": "Jean Doja, puis « Jean d'Ojal » à 1:03:27",
+   "probable": "Jean Daujat, auteur de « Y a-t-il une vérité ? » ; lecture probable, non contrôlée",
+   "effet": "source citée de V-04-a26 et V-04-a27"
+  },
+  {
+   "minute": "20:07",
+   "lu": "Parmini ; exnilo niil",
+   "probable": "Parménide ; ex nihilo nihil. Le texte peut aussi laisser croire que Parménide écrivait en latin, alors que la formule est plus tardive",
+   "effet": "source citée de V-04-a09"
+  },
+  {
+   "minute": "31:13",
+   "lu": "Arenus",
+   "probable": "Svante Arrhenius",
+   "effet": "V-04-a16 et V-04-a17 ; nom confirmé par le contenu"
+  },
+  {
+   "minute": "33:19",
+   "lu": "120 avant le 1, 3 et 8 ; 1190 à la place de 120",
+   "probable": "environ 120 zéros avant les chiffres 1, 3 et 8 ; « 119 à la place de 120 »",
+   "effet": "V-04-a11 : exemple de la constante cosmologique ; le facteur 10 ou 100 est clair"
+  },
+  {
+   "minute": "34:42",
+   "lu": "une chance sur 100000, un chiffre qui n'a aucun sens",
+   "probable": "une puissance de dix perdue à la transcription ; valeur impossible à retrouver",
+   "effet": "V-04-a11 : ce nombre n'est pas repris"
+  },
+  {
+   "minute": "35:42",
+   "lu": "Robert Dick",
+   "probable": "Robert Dicke",
+   "effet": "V-04-a11"
+  },
+  {
+   "minute": "36:43",
+   "lu": "10 puissan 340000 univers",
+   "probable": "soit 10 puissance 340 000, soit deux nombres collés ; impossible à trancher",
+   "effet": "V-04-a12 : ce nombre n'est pas repris"
+  },
+  {
+   "minute": "37:24",
+   "lu": "The Privil Planet ; la mayonnaise volcan ; 10^iss 23",
+   "probable": "The Privileged Planet ; passage sur les volcans, un mot reste incompris ; 10 puissance 23 étoiles",
+   "effet": "V-04-a18 : une des conditions citées est inconnue"
+  },
+  {
+   "minute": "40:09",
+   "lu": "Creek ; en touillant une soupre",
+   "probable": "Francis Crick ; une soupe",
+   "effet": "V-04-a19 ; le mot « américain » est net dans le texte"
+  },
+  {
+   "minute": "41:52",
+   "lu": "apparaître avec des des cones",
+   "probable": "peut-être « des comètes »",
+   "effet": "V-04-a19, sans changer l'argument"
+  },
+  {
+   "minute": "42:32",
+   "lu": "Lucal, Lucas",
+   "probable": "LUCA, dernier ancêtre commun à tous les vivants",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "43:55",
+   "lu": "44000 milliards de fois plus dense",
+   "probable": "chiffre incertain, en désaccord avec « plusieurs milliards » à 41:10",
+   "effet": "V-04-a20 : ce nombre n'est pas repris"
+  },
+  {
+   "minute": "46:38",
+   "lu": "David Cop, EMI ; Simon Conv Maurice",
+   "probable": "David Cope et son programme de composition EMI ; Simon Conway Morris",
+   "effet": "sources citées de V-04-a21"
+  },
+  {
+   "minute": "55:34",
+   "lu": "quelque chose que les 700",
+   "probable": "probablement les 70 000 personnes présentes, chiffre donné juste avant",
+   "effet": "V-04-a24"
+  },
+  {
+   "minute": "57:57",
+   "lu": "Alfonseo Lopez ; complètement hâté",
+   "probable": "Afonso Lopes Vieira ; complètement athée",
+   "effet": "V-04-a24 ; nom confirmé par l'étude de Dalleur"
+  },
+  {
+   "minute": "1:11:45",
+   "lu": "un compte de fait ; la science éteig",
+   "probable": "un conte de fées ; la science étaye",
+   "effet": "V-04-a01"
+  },
+  {
+   "minute": "1:12:46",
+   "lu": "on a même le lince seul, ça fait 120 ans",
+   "probable": "le linceul de Turin, sans doute depuis sa première photographie en 1898",
+   "effet": "simple allusion, non comptée comme argument ; l'entrée proche serait P-041"
+  }
+ ],
+ "limites": "V-03 a l'un des mêmes orateurs et porte sur le même livre : pour le corpus, V-03 et V-04 ne sont pas deux sources indépendantes. Les sous-titres automatiques ne disent pas qui parle. Les deux auteurs ont été distingués par le contenu et par l'usage du « tu » ou du « vous » ; l'attribution est probable, pas certaine. La vidéo elle-même n'a pas été vue ni écoutée. Le livre n'a pas été ouvert : un argument résumé trop vite à l'écran peut y être mieux défendu. Deux preuves sont seulement nommées, celle de Gödel (comptée) et le linceul de Turin (non compté). Les croyances des orateurs sur l'âme et la résurrection, données sans raison, ne sont pas comptées. Le nombre de ventes, les conférences et les prix Nobel des documentaires n'ont pas été contrôlés, car aucun argument n'en dépend."
+}

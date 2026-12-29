@@ -1,0 +1,71 @@
+@media print {
+  /* Les trois écritures du thème : sinon le mode sombre du système gagne et le texte sort en gris pâle. */
+  :root,
+  :root[data-theme],
+  :root:not([data-theme]) {
+    color-scheme: light;
+    --fond: #fff;
+    --fond-creux: #fff;
+    --surface: #fff;
+    --marque-fond: #fff;
+    --encre: #000;
+    --encre-douce: #333;
+    --trait: #999;
+    --trait-fort: #555;
+    --lien: #000;
+    --alerte: #000;
+    --marque-encre: #000;
+    --v-refute: #aaa;
+    --v-affaibli: #888;
+    --v-ouvert: #555;
+    --v-tient: #000;
+    font-size: 11pt;
+  }
+
+  @page {
+    margin: 18mm 16mm;
+  }
+
+  .entete,
+  .pied,
+  .fil,
+  .boutons,
+  .lien-evitement,
+  .pas-imprimer,
+  .si-js,
+  form {
+    display: none !important;
+  }
+
+  .page {
+    max-width: none;
+    padding: 0;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  figure,
+  li,
+  blockquote {
+    break-inside: avoid;
+  }
+
+  .depli > summary::after {
+    content: none;
+  }
+
+  .encart {
+    border: 1px solid #999;
+  }
+
+  /* Une adresse cliquable se lit aussi sur le papier. */
+  .adresse-imprimee a[href^='http']::after {
+    content: ' (' attr(href) ')';
+    font-size: 0.85em;
+    word-break: break-all;
+  }
+}

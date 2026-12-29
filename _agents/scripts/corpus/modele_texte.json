@@ -1,0 +1,19 @@
+{
+ "id": "C-06",
+ "titre": "Coran",
+ "tradition": "islam",
+ "role": "original | traduction | mixte",
+ "langue": "arabe",
+ "edition": "édition, éditeur ou traducteur, année ; commit Git si dépôt",
+ "adresse": "https://…",
+ "licence": { "nom": "…", "url": "page où la licence est écrite", "publiable": "oui | non_commercial | non", "controle": "date et ce que dit la page" },
+ "statut": "complet | partiel | absent",
+ "fichiers": 0,
+ "comptes": [{ "unite": "sourates", "attendu": 114, "trouve": 114, "explication": "obligatoire si écart, sinon null" }],
+ "date_composition": { "historiens": "fourchette, désaccords compris", "tradition": "date selon la tradition, ou « aucune date traditionnelle trouvée »", "sources": ["cle-source"] },
+ "plus_ancien_manuscrit": { "texte": "nom, contenu, date, méthode de datation", "sources": ["cle-source"] },
+ "dependances": "liens connus avec d'autres textes, et ce que cela change pour l'indépendance",
+ "manques": "ce qui manque ou reste douteux ; « rien de connu » si complet",
+ "autres_sources": [],
+ "sources": [{ "cle": "cle-source", "reference": "Auteur, « Titre », éditeur, année", "domaine": "…", "statut": "verifie | a_verifier", "url": "https://…", "controle": "2026-12-28, CLAUDE, ce qui a été lu" }]
+}

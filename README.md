@@ -9,7 +9,7 @@ Ce projet passe au crible les arguments pour et contre Dieu avec la même grille
 **Femmes et hommes, de toutes origines, croyants ou non : égaux et en paix.** Ici, on discute des idées, jamais de la valeur des personnes. [Pourquoi ces images ?](GRAND_PUBLIC/Pourquoi_ces_images.md)
 
 > [!IMPORTANT]
-> Ce dépôt ne prétend ni prouver ni réfuter Dieu. **Aucune des 225 entrées examinées ne prouve que Dieu existe, et aucune ne prouve qu'il n'existe pas.** Les textes sont écrits par des IA et aucun spécialiste humain ne les a encore relus.
+> Ce dépôt ne prétend ni prouver ni réfuter Dieu. **Aucune des 255 entrées examinées ne prouve que Dieu existe, et aucune ne prouve qu'il n'existe pas.** Les textes sont écrits par des IA et aucun spécialiste humain ne les a encore relus.
 
 <p align="center">
 <img src="assets/oeuvres/croire_millet.jpg" width="49%" alt="Une femme et un homme prient dans un champ, la tête baissée">
@@ -26,11 +26,11 @@ Ce projet passe au crible les arguments pour et contre Dieu avec la même grille
 | **Vérifier vous-même les preuves** | [Vérifier les preuves](DEV/Verifier_les_preuves.md) |
 | Prendre une piste ouverte | [Pistes ouvertes](DEV/Pistes_ouvertes.md) |
 | **Contribuer**, avec ou sans IA | [CONTRIBUTING.md](CONTRIBUTING.md) |
-| Reprendre le travail là où l'IA s'est arrêtée | [Mémoire du projet](DEV/Memoire_du_projet.md) |
+| Reprendre le travail là où l'IA s'est arrêtée | [Mémoire du projet](MEMOIRE/INDEX.md) |
 
 ## Résultats
 
-### 225 arguments jugés
+### 255 arguments jugés
 
 <p align="center">
 <img src="assets/oeuvres/douter_caravage.jpg" width="49%" alt="Saint Thomas pose le doigt dans la plaie du Christ, sous le regard de deux apôtres">
@@ -42,12 +42,12 @@ Ce projet passe au crible les arguments pour et contre Dieu avec la même grille
 
 | | Réfuté | Affaibli | Ouvert | Tient | Juges en désaccord | Total |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Objections **contre** Dieu | 10 | 66 | 47 | 47 | 5 | 175 |
-| Arguments **pour** Dieu | 10 | 24 | 16 | 0 | 0 | 50 |
+| Objections **contre** Dieu | 10 | 94 | 28 | 55 | 3 | 190 |
+| Arguments **pour** Dieu | 10 | 45 | 8 | 2 | 0 | 65 |
 
 <!-- fin du bilan -->
 
-« Tient » vaut contre la **cible précise** de l'argument, souvent étroite pour les objections (une lecture littérale du Déluge, par exemple). Ce n'est donc pas un score. Règles, accord entre juges et limites : [bilan complet](01_Epistemologie_et_Limites/Dossier_Dieu/Dossier_Dieu_Bilan.md).
+« Tient » vaut contre la **cible précise** de l'argument, souvent étroite pour les objections (une lecture littérale du Déluge, par exemple). Ce n'est donc pas un score. 77 arguments ont subi une vraie tentative de réfutation : [ce qui a changé et ce qui a résisté](01_Epistemologie_et_Limites/Dossier_Dieu/Revisions_des_Arguments.md). Règles, accord entre juges et limites : [bilan complet](01_Epistemologie_et_Limites/Dossier_Dieu/Dossier_Dieu_Bilan.md).
 
 ### Ce que vous pouvez vérifier vous-même
 
@@ -75,6 +75,8 @@ Ce projet passe au crible les arguments pour et contre Dieu avec la même grille
 | [`02_Domaines_Prouvables_IA/`](02_Domaines_Prouvables_IA/) | Datation, archéologie, style, manuscrits, astronomie |
 | [`03_Logique_Formelle_et_Preuves/`](03_Logique_Formelle_et_Preuves/) | Preuves vérifiées en Lean 4 et Isabelle |
 | [`04_Sources_et_References.md`](04_Sources_et_References.md) | Toutes les sources, avec ce qui a été réellement lu |
+| [`site/`](site/) | Le site du projet, pas encore en ligne : `cd site`, puis `npm start` |
+| [`MEMOIRE/`](MEMOIRE/INDEX.md) | Leçons, méthodes et échecs, pour que chaque session parte plus forte |
 | [`_agents/`](_agents/) | Règles de travail, journal, revues, scripts et données |
 
 ## Une erreur ? Un meilleur argument ?

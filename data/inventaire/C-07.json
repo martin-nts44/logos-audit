@@ -1,0 +1,61 @@
+{
+ "id": "C-07",
+ "titre": "Le Coran, traduction de Savary",
+ "tradition": "islam",
+ "role": "traduction",
+ "langue": "français",
+ "edition": "Claude-Étienne Savary, première édition 1782-1783 ; texte de la réédition G. Dufour, 1821, deux volumes, orthographe modernisée. Transcription relue de Wikisource (« Coran Savary »), code des 870 pages avec leur numéro de version",
+ "adresse": "https://fr.wikisource.org/wiki/Coran_Savary",
+ "licence": {
+  "nom": "CC BY-SA 4.0 pour la transcription ; traducteur mort en 1788",
+  "url": "https://fr.wikisource.org/wiki/Coran_Savary",
+  "publiable": "oui",
+  "controle": "2026-12-28, CLAUDE, bas de page lu (« licence Creative Commons Attribution-partage dans les mêmes conditions ») et réponse de l'API : CC BY-SA 4.0. Citer Wikisource et garder la même licence"
+ },
+ "statut": "complet",
+ "fichiers": 26,
+ "comptes": [
+  {
+   "unite": "sourates",
+   "attendu": 114,
+   "trouve": 114,
+   "explication": "Aucune vide. Longueur comparée à C-08, sourate par sourate : toutes entre la moitié et le double de la valeur médiane, donc aucune coupure visible"
+  },
+  {
+   "unite": "pages du livre",
+   "attendu": 870,
+   "trouve": 870,
+   "explication": "440 et 430. 844 pages « validées », le plus haut degré de relecture de Wikisource, et 26 sans texte. Les 663 pages du Coran lui-même sont toutes validées et se suivent sans trou"
+  },
+  {
+   "unite": "versets annoncés par Savary dans ses titres",
+   "attendu": 6236,
+   "trouve": 6250,
+   "explication": "Savary ne numérote pas les versets. Il donne seulement un total en tête de chaque sourate. 23 sourates diffèrent de C-06, presque toujours d'un ou deux versets, parce que le découpage suivi n'est pas celui de Koufa. Deux écarts plus grands : sourate 62 (21 annoncés contre 11, mais 11 paragraphes imprimés : coquille probable, du livre ou de la transcription) et sourate 101 (8 contre 11)"
+  },
+  {
+   "unite": "paragraphes du texte",
+   "attendu": null,
+   "trouve": 6213,
+   "explication": "Un paragraphe correspond en général à un verset : le nombre est égal au total annoncé dans 92 sourates sur 114. Pour citer un verset de Savary, il faut le retrouver par le sens, pas par le numéro"
+  }
+ ],
+ "date_composition": {
+  "historiens": "Traduction parue en 1782-1783. Elle s'appuie largement sur la version latine de Marracci (1698), selon Larzul. Pour l'original arabe, voir C-06",
+  "tradition": "Aucune date traditionnelle pour une traduction. Pour l'original : révélation d'environ 610 à 632, texte fixé sous Uthman vers 650 (voir C-06)",
+  "sources": [
+   "S-434",
+   "S-435",
+   "S-423"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Sans objet pour une traduction imprimée : première édition 1782-1783, édition utilisée 1821. Aucun manuscrit de Savary n'a été cherché. Pour l'arabe, voir C-06",
+  "sources": [
+   "S-434"
+  ]
+ },
+ "dependances": "Traduction du même texte que C-06, faite en partie à travers le latin de Marracci : aucun témoin de plus. Les notes sont de Savary et reflètent son époque. L'une d'elles rapproche déjà la sourate 18 de l'histoire des sept dormants d'Éphèse",
+ "manques": "Traduction ancienne, dont la recherche relève de nombreuses erreurs : ne pas fonder un argument sur un mot précis sans vérifier l'arabe. L'édition de 1783 elle-même n'a pas été comparée à celle de 1821. Le fichier savary_texte.tsv est tiré des pages par notre script, sans les 387 notes, qui restent dans les fichiers bruts",
+ "autres_sources": []
+}

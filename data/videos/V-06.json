@@ -1,0 +1,389 @@
+{
+ "id": "V-06",
+ "url": "https://www.youtube.com/watch?v=dykLwHWB7qk",
+ "titre_reel": "DESCARTES - Peut-on prouver l'existence de Dieu ?",
+ "chaine": "Le Précepteur",
+ "date_publication": "2020-10-29",
+ "duree_s": 1123,
+ "vues": 261484,
+ "langue": "fr",
+ "categorie": "neutre",
+ "tradition": "aucune annoncée ; point de vue philosophique",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-06.txt",
+  "sha256": "3bda6a188f0660ddf64b4e4332b49fdea563a2609e3372187355fc3a9196e47c",
+  "lecture": "entière, de 0:07 à la fin (18:43). La piste est déposée comme écrite par un humain, mais ses 3 229 mots sont exactement ceux de la transcription automatique (V-06.auto.txt), fautes comprises"
+ },
+ "intervenants": [
+  {
+   "nom": "Charles Robin, nommé dans la description",
+   "role": "auteur de la chaîne, titulaire d'un master de philosophie selon la description, seul à parler"
+  }
+ ],
+ "resume": "L'orateur examine deux arguments de Descartes pour l'existence de Dieu : l'idée d'infini présente en l'homme, et l'argument ontologique. Il oppose trois objections au premier et la critique de Kant au second. Sa conclusion porte sur la raison, pas sur Dieu : vouloir démontrer Dieu montre surtout les limites de la raison, et finit par séparer la foi et la raison. Il rejoint Pascal, pour qui Dieu ne se démontre pas. Il termine en disant que Dieu existe peut-être pour ceux qui y croient, et que la croyance vient avant les raisons de croire.",
+ "arguments": [
+  {
+   "id": "V-06-a01",
+   "minute": "1:54",
+   "qui": "Charles Robin (Le Précepteur)",
+   "titre": "Dieu ne se démontre pas : la foi et la raison ont deux domaines",
+   "resume": "Pour Pascal, croire en Dieu relève du cœur. Vouloir le démontrer par la raison serait se tromper sur Dieu et sur la foi. L'orateur juge cette position plus cohérente que celle de Descartes, car elle la met à l'abri des objections (9:38). Il ajoute plus loin que, pour Kant, certaines réalités sont hors de portée de notre raison (12:41).",
+   "sens": "methode",
+   "vise": "L'idée que la raison peut prouver Dieu, et non son existence",
+   "source_citee": "Pascal ; Kant",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-019",
+     "O-158",
+     "P-021"
+    ],
+    "note": "Même conclusion que P-019 (on peut croire sans preuve), mais pour une autre raison : ici Dieu serait hors de portée de toute preuve, par nature. P-021 dit seulement que la raison ne tranche pas. L'objection écrite dans P-019 (la même défense servirait à n'importe quel groupe) répond en partie. Thème voisin de V-10-a07."
+   },
+   "sources": [
+    "S-317"
+   ]
+  },
+  {
+   "id": "V-06-a02",
+   "minute": "2:37",
+   "qui": "Charles Robin (Le Précepteur)",
+   "titre": "L'idée d'infini ne peut venir que d'un être infini",
+   "resume": "L'homme est limité : il naît, il meurt, il désire ce qui lui manque. Pourtant il a l'idée d'un être infini et parfait. Un être fini ne peut pas être l'auteur d'une idée qui dépasse sa nature. Cette idée a donc été mise en lui par un être réellement infini, c'est-à-dire Dieu. Chez Descartes, l'étape clé est une règle que la vidéo ne dit pas clairement : une cause doit contenir au moins autant de réalité que son effet, y compris ce que l'idée représente.",
+   "sens": "pour",
+   "vise": "Existence d'un être infini, cause de l'idée que nous en avons",
+   "source_citee": "Descartes, Méditations métaphysiques",
+   "citation": "c'est donc un être infinie qui en est à l'origine",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "P-017",
+     "P-001",
+     "P-015",
+     "P-006"
+    ],
+    "note": "Cet argument est absent des 225 entrées : aucun texte (argument, réponse, réplique) ne cite Descartes ni l'origine de l'idée d'infini. Il part d'un fait (nous avons cette idée) et remonte à sa cause. P-017 parle d'un désir qui doit avoir un objet, pas d'une idée qui doit avoir une cause : ses réponses (règle tirée des désirs ordinaires, insatisfaction utile pour survivre) ne touchent pas l'origine d'une idée. P-001 tire l'existence de la définition ; l'île parfaite de Gaunilon n'y répond pas, car Descartes demande d'où vient l'idée, pas ce qu'elle contient. P-006 part de degrés observés dans les choses. La bonne réponse serait autre : contester la règle de la cause, ou montrer que nous formons l'idée nous-mêmes (V-06-a03 et a04). La Méditation troisième donne la source exacte."
+   },
+   "sources": [
+    "S-568",
+    "S-570"
+   ]
+  },
+  {
+   "id": "V-06-a03",
+   "minute": "5:40",
+   "qui": "Charles Robin (Le Précepteur)",
+   "titre": "L'infini n'est que la négation du fini",
+   "resume": "Le mot infini veut dire « qui n'est pas fini ». Nous ne pensons donc pas l'infini lui-même, seulement une limite que l'on retire. L'idée est fabriquée par notre esprit et n'a pas besoin d'un auteur infini.",
+   "sens": "contre",
+   "vise": "L'argument de Descartes par l'idée d'infini",
+   "source_citee": "aucune",
+   "citation": "on définit l'infini à partir du fini par référence au fini",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-073",
+     "P-017"
+    ],
+    "note": "Objection à un argument absent du dossier, donc absente elle aussi. À ranger comme réponse à V-06-a02, pas comme une entrée de plus. O-073 est la plus proche (une expression claire peut ne rien désigner), mais elle vise la définition d'Anselme. La vidéo ne dit pas que Descartes a répondu d'avance : dans la même Méditation, il soutient que l'on connaît le fini par comparaison avec l'infini, et non l'inverse. Gassendi lui a fait une objection voisine, et Descartes l'a rejetée de nouveau. Le débat reste donc ouvert."
+   },
+   "sources": [
+    "S-568",
+    "S-569"
+   ]
+  },
+  {
+   "id": "V-06-a04",
+   "minute": "6:22",
+   "qui": "Charles Robin (Le Précepteur)",
+   "titre": "L'idée d'infini peut venir de l'expérience",
+   "resume": "En pleine mer ou au milieu du désert, le regard ne rencontre aucune limite. Pour la perception, c'est déjà de l'infini. L'idée peut donc venir des sens, sans intervention de Dieu.",
+   "sens": "contre",
+   "vise": "L'argument de Descartes par l'idée d'infini",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-038",
+     "P-017"
+    ],
+    "note": "Même remarque que pour a03 : réponse à V-06-a02, à ne pas compter comme une entrée séparée. O-038 explique la croyance en Dieu par un mécanisme du cerveau, pas l'origine de l'idée d'infini. Limite de l'objection : une étendue sans bord visible donne l'idée d'une chose très grande ou indéfinie. Il faut encore expliquer le passage à un être parfait. Gassendi propose mieux : nous agrandissons par la pensée des qualités humaines comme le savoir ou la bonté."
+   },
+   "sources": [
+    "S-569"
+   ]
+  },
+  {
+   "id": "V-06-a05",
+   "minute": "7:21",
+   "qui": "Charles Robin (Le Précepteur)",
+   "titre": "Le même raisonnement prouverait un dieu du néant",
+   "resume": "Nous avons aussi l'idée du néant, alors que personne n'en a jamais fait l'expérience. En suivant Descartes, il faudrait dire que le néant lui-même a mis cette idée en nous. C'est absurde, donc le raisonnement est mauvais.",
+   "sens": "contre",
+   "vise": "L'argument de Descartes par l'idée d'infini",
+   "source_citee": "aucune",
+   "citation": "l'argument des cartes se retourne contre lui",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-001",
+     "O-025"
+    ],
+    "note": "La méthode est connue : P-001 (l'île de Gaunilon) et O-025 (le dieu mauvais) montrent aussi qu'un raisonnement prouve trop. Mais la cible est un argument absent du dossier. L'exemple est fragile : dans la même Méditation, Descartes dit que les idées de choses qui ne sont pas peuvent venir de moi seul, de ce qui me manque. L'idée du néant ne demanderait donc aucune cause extérieure."
+   },
+   "sources": [
+    "S-568"
+   ]
+  },
+  {
+   "id": "V-06-a06",
+   "minute": "9:55",
+   "qui": "Charles Robin (Le Précepteur)",
+   "titre": "L'argument ontologique de Descartes",
+   "resume": "Dieu est par définition parfait et infini : il a toutes les qualités. Ne pas exister serait un défaut. Il doit donc exister, sinon il ne serait pas Dieu.",
+   "sens": "pour",
+   "vise": "Existence d'un être parfait, tirée de sa seule définition",
+   "source_citee": "Descartes, Méditations métaphysiques",
+   "citation": "l'inexistence serait un défaut",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-001"
+    ],
+    "note": "Même passage de la définition à l'existence que P-001, avec l'existence comptée parmi les perfections."
+   },
+   "sources": [
+    "S-558"
+   ]
+  },
+  {
+   "id": "V-06-a07",
+   "minute": "13:29",
+   "qui": "Charles Robin (Le Précepteur)",
+   "titre": "Kant : la conclusion est déjà dans la définition",
+   "resume": "Si l'on définit Dieu comme parfait et si l'on compte l'existence parmi les perfections, on a déjà posé que Dieu existe. La démonstration répète ce qu'elle suppose : c'est une pétition de principe.",
+   "sens": "contre",
+   "vise": "L'argument ontologique",
+   "source_citee": "Kant (œuvre non nommée)",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-001",
+     "P-002"
+    ],
+    "note": "P-001 conclut déjà que l'argument échoue parce que comprendre une idée ne donne pas la chose, et P-002 dit qu'il ne convainc que ceux qui acceptent la conclusion. À signaler : P-001 et P-002 ne citent pas Kant, et sa formule la plus connue (exister n'ajoute rien au contenu d'une idée) manque aussi dans la vidéo."
+   },
+   "sources": [
+    "S-571"
+   ]
+  },
+  {
+   "id": "V-06-a08",
+   "minute": "15:06",
+   "qui": "Charles Robin (Le Précepteur)",
+   "titre": "Avoir l'idée de l'argent n'en met pas dans la poche",
+   "resume": "Même sans le reproche de circularité, il reste un saut : on passe d'une idée à une chose réelle. Se représenter de l'argent ne fait pas que l'on en ait.",
+   "sens": "contre",
+   "vise": "L'argument ontologique",
+   "source_citee": "Kant",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-001"
+    ],
+    "note": "C'est la raison que P-001 prête à Thomas d'Aquin : comprendre le mot ne montre pas que la chose existe hors de la pensée. L'exemple de Kant (cent thalers) est une autre image de la même idée."
+   },
+   "sources": [
+    "S-571"
+   ]
+  },
+  {
+   "id": "V-06-a09",
+   "minute": "16:09",
+   "qui": "Charles Robin (Le Précepteur)",
+   "titre": "Vouloir prouver Dieu affaiblit la foi",
+   "resume": "Descartes voulait réconcilier la foi et la raison. En faisant dépendre l'une de l'autre, il les aurait séparées : si la foi a besoin du secours de la raison, c'est qu'elle ne se justifie plus par elle-même.",
+   "sens": "methode",
+   "vise": "Le projet de fonder la foi sur des preuves",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-158",
+     "O-174"
+    ],
+    "note": "Aucune entrée ne dit que chercher des preuves nuit à la foi. Mais la réponse de O-158 s'y oppose déjà : pour le Catéchisme, la foi s'appuie sur des preuves extérieures sans s'y réduire. Demander une aide n'est pas avouer qu'on ne vaut rien seul."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-06-a10",
+   "minute": "16:29",
+   "qui": "Charles Robin (Le Précepteur)",
+   "titre": "Dieu est mort, la raison a pris sa place",
+   "resume": "La croyance en Dieu a été remplacée par la raison, surtout technique. L'homme a besoin d'idoles, faites à l'image de ses intérêts, et il en change quand elles ne lui servent plus. La raison peut devenir l'une d'elles.",
+   "sens": "contre",
+   "vise": "La croyance en Dieu, comprise comme réponse à un besoin",
+   "source_citee": "« Dieu est mort », sans nom d'auteur dans les sous-titres",
+   "citation": "l'être humain a besoin d'idoles",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-174",
+     "O-040"
+    ],
+    "note": "O-174 traite cette phrase comme un constat sur une société, et O-040 l'idée d'une croyance née d'un besoin. L'orateur retourne aussi la critique contre la raison, ce qui en réduit la portée contre Dieu."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-06-a11",
+   "minute": "18:01",
+   "qui": "Charles Robin (Le Précepteur)",
+   "titre": "On croit d'abord, on trouve des raisons ensuite",
+   "resume": "Nos raisons de croire ne viendraient pas avant la foi mais après elle. La foi ne se démontre pas et ne se discute pas, car chacun place son espoir où il veut.",
+   "sens": "methode",
+   "vise": "La valeur des arguments en faveur de Dieu",
+   "source_citee": "aucune",
+   "citation": "c'est parce que nous croyons que nous trouvons des raisons de croire",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-040",
+     "O-036",
+     "O-038"
+    ],
+    "note": "Proche des entrées qui expliquent la croyance par sa source. Mais ici ce sont les arguments qui sont visés, pas la croyance. La réponse de O-036 vaut en bonne partie : l'origine d'une idée ne dit pas si elle est vraie, et une raison trouvée après coup peut être bonne. La remarque vaut aussi pour l'incroyant."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "2:37",
+   "qui": "Charles Robin (Le Précepteur)",
+   "affirmation": "Descartes soutient que l'idée d'infini a été mise en l'homme par un être infini",
+   "constat": "exact",
+   "explication": "La Méditation troisième le dit presque dans ces termes : moi qui suis fini, je n'aurais pas l'idée d'une substance infinie si une substance vraiment infinie ne l'avait mise en moi.",
+   "sources": [
+    "S-568"
+   ]
+  },
+  {
+   "minute": "15:21",
+   "qui": "Charles Robin (Le Précepteur)",
+   "affirmation": "Les Méditations contiennent plusieurs preuves, dont deux sont présentées ici",
+   "constat": "exact",
+   "explication": "La Méditation troisième en donne une autre encore, que la vidéo ne traite pas : pourquoi j'existe, moi qui ai cette idée, si ni moi ni mes parents ne suffisent à l'expliquer. À 15:21, l'expression « les deux arguments énoncés par Descartes » peut donc tromper.",
+   "sources": [
+    "S-568",
+    "S-570"
+   ]
+  },
+  {
+   "minute": "13:29",
+   "qui": "Charles Robin (Le Précepteur)",
+   "affirmation": "Kant juge l'argument tautologique et prend l'exemple de l'argent",
+   "constat": "exact",
+   "explication": "La Critique de la raison pure parle d'une misérable tautologie et compare cent thalers réels et cent thalers possibles (« dollars » dans la traduction lue). La vidéo laisse de côté la raison principale : être n'est pas un vrai prédicat, donc exister n'ajoute rien à l'idée d'une chose.",
+   "sources": [
+    "S-571"
+   ]
+  },
+  {
+   "minute": "12:23",
+   "qui": "Charles Robin (Le Précepteur)",
+   "affirmation": "Kant était croyant et n'avait pas intérêt à réfuter la preuve",
+   "constat": "exact",
+   "explication": "Kant a été élevé dans le piétisme et écrit qu'il a dû limiter le savoir pour faire place à la croyance. Il propose ailleurs une raison morale de croire en Dieu. Mais ce que l'on sait des motifs d'un auteur ne rend pas son argument plus juste.",
+   "sources": [
+    "S-572",
+    "S-571",
+    "S-573"
+   ]
+  },
+  {
+   "minute": "0:48",
+   "qui": "Charles Robin (Le Précepteur)",
+   "affirmation": "Damasio suit Spinoza, pour qui le corps et l'esprit agiraient sans cesse l'un sur l'autre",
+   "constat": "imprecis",
+   "explication": "Pour Spinoza, le corps et l'esprit sont une même chose vue de deux façons, et aucun n'agit sur l'autre. L'interaction est plutôt la thèse de Descartes, avec ses difficultés. Aucun argument sur Dieu n'en dépend. Le livre de Damasio n'a pas été ouvert.",
+   "sources": [
+    "S-574"
+   ]
+  },
+  {
+   "minute": "7:51",
+   "qui": "Charles Robin (Le Précepteur)",
+   "affirmation": "Le mot néant est formé sur la négation de ce qui est",
+   "constat": "imprecis",
+   "explication": "Le mot est bien négatif, mais l'origine jugée probable est un latin populaire « ne gentem », où la négation porte sur gens (les gens, un peuple) et non sur l'être.",
+   "sources": [
+    "S-575"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "0:07",
+   "lu": "on va pas des cartes",
+   "probable": "on va parler de Descartes",
+   "effet": "Sans effet ; « des cartes » veut dire Descartes dans toute la transcription"
+  },
+  {
+   "minute": "2:37",
+   "lu": "l'idée d'un fini ; un être fille ; est un parfait",
+   "probable": "l'idée d'infini ; un être fini ; est imparfait",
+   "effet": "Touche l'argument V-06-a02 : lu au pied de la lettre, le texte dit le contraire. Le sens est sûr grâce au contexte et au texte de Descartes"
+  },
+  {
+   "minute": "8:05",
+   "lu": "que ce soit le nez en lui même qui est placé cette idée",
+   "probable": "que ce soit le néant lui-même qui ait placé cette idée",
+   "effet": "Concerne V-06-a05, sens sûr"
+  },
+  {
+   "minute": "12:00",
+   "lu": "ce que 10 d'écart qui n'est pas absurde",
+   "probable": "ce que dit Descartes n'est pas absurde",
+   "effet": "Sans effet"
+  },
+  {
+   "minute": "12:23",
+   "lu": "quand ; quelqu'un qui disent haussiers radicalement",
+   "probable": "Kant ; quelqu'un qui dissociait radicalement",
+   "effet": "Concerne V-06-a01 : la lecture « dissociait » est probable, pas certaine"
+  },
+  {
+   "minute": "13:03",
+   "lu": "le nous mène",
+   "probable": "le noumène",
+   "effet": "Terme de Kant pour la chose en soi, sens sûr"
+  },
+  {
+   "minute": "13:25",
+   "lu": "une hessel nous le démontre",
+   "probable": "sans doute « et ça, il nous le démontre »",
+   "effet": "Ne pas y lire le nom de Hegel : la suite parle de Kant"
+  },
+  {
+   "minute": "16:20",
+   "lu": "l'inconscient habilité entre la foi et la raison",
+   "probable": "l'incompatibilité entre la foi et la raison",
+   "effet": "Concerne V-06-a09 ; lecture probable"
+  },
+  {
+   "minute": "16:29",
+   "lu": "quand il écrivait que dieu est mort",
+   "probable": "quand Nietzsche écrivait que Dieu est mort",
+   "effet": "Le nom manque dans les sous-titres : l'attribution de V-06-a10 est probable, pas lue"
+  }
+ ],
+ "limites": "La piste dite humaine est mot pour mot la transcription automatique : 3 229 mots identiques sur 3 229. Elle a donc été classée « automatique », et comparer les deux fichiers ne corrige aucune faute. Les noms propres sont souvent déformés. Classement « neutre » : l'orateur critique des preuves, il ne soutient ni que Dieu existe, ni qu'il n'existe pas. L'image finale (Dieu existe comme le soleil pour ceux qui le voient) n'a pas été comptée comme argument : c'est une comparaison sans raison donnée. Les trois objections a03 à a05 dépendent de l'argument a02 et forment avec lui un seul dossier possible."
+}

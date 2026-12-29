@@ -1,0 +1,98 @@
+{
+ "id": "C-09",
+ "titre": "Manuscrits de Qumrân et du désert de Juda",
+ "tradition": "judaïsme ancien",
+ "role": "original",
+ "langue": "hébreu et araméen",
+ "edition": "Transcriptions de M. G. Abegg, J. E. Bowley et E. M. Cook, jeu CACCHT « ETCBC/dss », version 2.0.10, commit 10eef762bdad862305947e17e8c34b29c0a86604 (79 fichiers de données, notices et licence)",
+ "adresse": "https://github.com/ETCBC/dss/tree/10eef762bdad862305947e17e8c34b29c0a86604",
+ "licence": {
+  "nom": "CC BY-NC 4.0",
+  "url": "https://github.com/ETCBC/dss/blob/10eef762bdad862305947e17e8c34b29c0a86604/LICENSE",
+  "publiable": "non_commercial",
+  "controle": "2026-12-28, CLAUDE, fichier LICENSE, README et docs/about.md lus : données CC BY-NC 4.0, avec l'accord d'Abegg. Site deadseascrolls.org.il, page « Terms & Conditions » lue : tous droits réservés, une seule copie pour usage privé, rien d'autre sans accord écrit ; aucune image prise"
+ },
+ "statut": "partiel",
+ "fichiers": 92,
+ "comptes": [
+  {
+   "unite": "manuscrits dans le jeu",
+   "attendu": null,
+   "trouve": 1001,
+   "explication": "997 sigles différents, car 4Q88, 4Q483, 11Q5 et 11Q6 sont coupés en deux entrées. Un « manuscrit » est ici un sigle de catalogue : 42 sont des planches photographiques de fragments non identifiés (PAM) et 1 est le Document de Damas du Caire (CD), copie médiévale"
+  },
+  {
+   "unite": "manuscrits de Qumrân",
+   "attendu": null,
+   "trouve": 933,
+   "explication": "Grottes 1 à 6 et 8 à 11, ruines, et grotte inconnue. Le site Leon Levy compte 913 entrées pour Qumrân et parle d'environ 930 manuscrits pour toute la collection. Les façons de compter diffèrent : un nombre proche ne prouve pas que les listes sont les mêmes"
+  },
+  {
+   "unite": "manuscrits bibliques",
+   "attendu": null,
+   "trouve": 262,
+   "explication": "Tous lieux réunis, étuis de prière (tefillin) et mezouzot compris. S'y ajoutent 4 entrées mixtes. Pour Qumrân seul : 235 bibliques, 4 mixtes, 694 non bibliques"
+  },
+  {
+   "unite": "manuscrits non bibliques",
+   "attendu": null,
+   "trouve": 735,
+   "explication": "Planches PAM non identifiées comprises (40)"
+  },
+  {
+   "unite": "colonnes ou groupes de fragments",
+   "attendu": null,
+   "trouve": 11182,
+   "explication": "Une colonne d'un grand rouleau et un petit fragment comptent chacun pour un. 2298 bibliques, 8877 non bibliques, 7 mixtes"
+  },
+  {
+   "unite": "lignes",
+   "attendu": null,
+   "trouve": 52895,
+   "explication": "16 264 bibliques, 36 617 non bibliques, 14 présentes dans les deux fichiers d'origine"
+  },
+  {
+   "unite": "mots, restitutions comprises",
+   "attendu": null,
+   "trouve": 470605,
+   "explication": "Dont 421 431 en hébreu, 49 167 en araméen et 7 en grec"
+  },
+  {
+   "unite": "mots dont au moins une lettre se lit sur le manuscrit",
+   "attendu": null,
+   "trouve": 246092,
+   "explication": "93 909 bibliques, 152 158 non bibliques, 25 mixtes. Environ la moitié des mots du jeu n'ont donc aucune lettre lue : ils sont restitués par des éditeurs modernes, ou trop abîmés"
+  },
+  {
+   "unite": "livres de la Bible hébraïque représentés (découpage en 39)",
+   "attendu": 39,
+   "trouve": 36,
+   "explication": "Manquent Esther, 1 Chroniques et Néhémie. Le site Leon Levy dit « tous sauf Esther », sans doute parce qu'il compte Chroniques comme un seul livre, et Esdras-Néhémie aussi"
+  }
+ ],
+ "date_composition": {
+  "historiens": "Copies faites du IIIe siècle avant notre ère au Ier siècle, avant 70, d'après l'écriture et le carbone 14. Popović et al. (2025) proposent des dates souvent un peu plus anciennes que la paléographie habituelle ; ce résultat est discuté. La date de la copie n'est pas celle de la composition : les livres copiés sont plus anciens ou de la même époque, selon les cas. Le Document de Damas du Caire (CD) est une copie médiévale",
+  "tradition": "Aucune date traditionnelle trouvée pour cette collection, retrouvée à partir de 1947. Pour les livres bibliques copiés, voir C-01. Plusieurs textes se présentent comme l'œuvre de personnages bien plus anciens, par exemple Hénoch",
+  "sources": [
+   "S-437",
+   "S-439",
+   "S-440",
+   "S-050",
+   "S-117"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Ces rouleaux sont eux-mêmes les manuscrits. Exemple bien daté, le grand rouleau d'Isaïe (1QIsaa) : 150 à 125 avant notre ère d'après l'écriture ; carbone 14 à 95 % : 356-291 (24 %) ou 250-103 avant notre ère (76 %). Un fragment de Daniel (4Q114) est daté de 230 à 160 avant notre ère (Popović et al. 2025). Le carbone 14 date la peau, pas l'encre. Le plus ancien rouleau de tous n'est pas établi ici",
+  "sources": [
+   "S-439",
+   "S-050"
+  ]
+ },
+ "dependances": "Les rouleaux bibliques sont des copies des livres de C-01 : ils prouvent l'âge et l'état du texte, pas les événements racontés, et ne sont pas des témoins de plus. Piège : dans ce jeu, 56 % des lettres des rouleaux bibliques et 44 % de l'ensemble sont restituées entre crochets par des éditeurs modernes, le plus souvent d'après le texte massorétique. Comparer ces passages à C-01 reviendrait à comparer C-01 avec lui-même : il faut retirer les crochets. Des fragments d'Hénoch (par exemple 4Q201 et 4Q204) sont des copies de C-11, et ceux de Tobie (par exemple 4Q196) des copies d'un livre de C-04. Un texte bien conservé n'est pas vrai pour autant",
+ "manques": "Écart à la règle : deadseascrolls.org.il donne des images et un catalogue, mais pas de transcriptions, et interdit la copie ; source de remplacement utilisée. Ce jeu ne contient pas : les manuscrits grecs (27 à Qumrân selon le site Leon Levy, dont toute la grotte 7 ; rouleau grec des Douze Prophètes de Nahal Hever), les documents et lettres des autres sites, le rouleau d'En-Gedi, une douzaine de petits manuscrits que la notice dit non transcrits (1Q59 à 1Q61, 4Q362, 4Q363, 11Q24…), les images, une traduction. Transcriptions en consonnes seules. Le partage biblique ou non vient des deux fichiers d'Abegg. Aucune traduction française libre n'a été cherchée",
+ "autres_sources": [
+  "S-438",
+  "S-057",
+  "S-007"
+ ]
+}

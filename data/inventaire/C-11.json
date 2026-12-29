@@ -1,0 +1,84 @@
+{
+ "id": "C-11",
+ "titre": "Livre d’Hénoch (1 Hénoch)",
+ "tradition": "judaïsme du Second Temple ; canonique dans l’Église éthiopienne",
+ "role": "mixte",
+ "langue": "guèze ; grec (fragments) ; traductions française et anglaise",
+ "edition": "Guèze : A. Dillmann, 1851, saisi par M. Jerabek en 1995, et texte courant éthiopien, dans Beta maṣāḥǝft LIT1340EnochE, commit e99e697. Grec : H. B. Swete, 1905, et L. Radermacher, 1901, dans First1KGreek, commit 7d1ceb0. Français : F. Martin, L. Delaporte, J. Françon, R. Legris, J. Pressoir, Letouzey et Ané, 1906 ; Migne, Dictionnaire des apocryphes, t. 1, 1856. Anglais : R. H. Charles, SPCK, 1917",
+ "adresse": "https://betamasaheft.eu/works/LIT1340EnochE",
+ "licence": {
+  "nom": "Mixte : CC BY-SA 4.0 (guèze, grec), avec usage non commercial seulement pour le guèze de 1995 ; domaine public (Migne 1856, Charles 1917) ; Martin 1906 en lecture seulement",
+  "url": "https://raw.githubusercontent.com/BetaMasaheft/Works/master/1001-2000/LIT1340EnochE.xml",
+  "publiable": "non_commercial",
+  "controle": "2026-12-28, CLAUDE, en-tête du fichier guèze lu : « licensed under the Creative Commons Attribution-ShareAlike 4.0 », et pour l’édition 1 « for any NONCOMMERCIAL purpose » avec la notice de copyright à garder. First1KGreek : license.md, CC BY-SA 4.0. Charles : en-tête du Projet Gutenberg n° 77935, libre aux États-Unis. Migne : Wikisource, texte de 1856. Martin 1906 : Jean Pressoir, un des traducteurs, est mort en 1960 (BnF), donc le texte n’est sans doute pas libre en France avant 2031 ; il est rangé dans le dossier « lecture_seulement » et ne doit pas être publié."
+ },
+ "statut": "complet",
+ "fichiers": 7,
+ "comptes": [
+  {
+   "unite": "chapitres, guèze, édition 1 (Dillmann 1851)",
+   "attendu": 108,
+   "trouve": 108,
+   "explication": null
+  },
+  {
+   "unite": "chapitres, guèze, édition 2 (texte courant éthiopien)",
+   "attendu": 108,
+   "trouve": 108,
+   "explication": null
+  },
+  {
+   "unite": "chapitres, anglais (Charles 1917)",
+   "attendu": 108,
+   "trouve": 108,
+   "explication": null
+  },
+  {
+   "unite": "chapitres, français (Martin 1906, OCR)",
+   "attendu": 108,
+   "trouve": 107,
+   "explication": "Le chapitre 106 est bien dans le fichier (repères CVI, 2-19), mais son titre est illisible dans l’OCR ; il n’est donc pas compté."
+  },
+  {
+   "unite": "chapitres, français (Migne 1856)",
+   "attendu": 105,
+   "trouve": 105,
+   "explication": "Cette traduction suit l’ancien découpage de R. Laurence en 105 chapitres. Les numéros ne correspondent pas toujours aux 108 chapitres d’aujourd’hui."
+  },
+  {
+   "unite": "chapitres conservés en grec (Swete 1905)",
+   "attendu": null,
+   "trouve": 32,
+   "explication": "Chapitres 1 à 32 et un fragment du 89. Le chapitre 4 n’a pas de balise à lui."
+  },
+  {
+   "unite": "chapitres conservés en grec (Radermacher 1901)",
+   "attendu": null,
+   "trouve": 31,
+   "explication": "Chapitres 1 à 32. Le chapitre 4 n’a pas de balise à lui."
+  }
+ ],
+ "date_composition": {
+  "historiens": "Recueil de cinq textes d’âges différents. Livius donne : Veilleurs (1-36) et Astronomie (72-82), IIIe siècle av. J.-C. ; Songes (83-90), vers 165-160 av. J.-C. ; Épître (91-108), début du IIe siècle av. J.-C. ; Paraboles (37-71), Ier siècle apr. J.-C. Désaccord : Milik, qui a publié les fragments de Qumrân, tenait les Paraboles pour une œuvre chrétienne tardive ; Greenfield et Stone ont discuté cette conclusion (seul le début de leur article a pu être lu). Les Paraboles manquent à Qumrân.",
+  "tradition": "Le livre se présente comme l’œuvre d’Hénoch, septième homme depuis Adam, donc d’avant le déluge. Vers 200, Tertullien défend cette origine : Noé, arrière-petit-fils d’Hénoch, aurait gardé le texte.",
+  "sources": [
+   "S-443",
+   "S-444",
+   "S-445"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Fragments araméens de Qumrân : le rouleau d’Hénoch exposé par la Bibliothèque du Congrès a été copié vers 200-150 av. J.-C. ; la New Catholic Encyclopedia donne environ 200 av. J.-C. pour le plus ancien fragment de la partie astronomique. Ces dates viennent de la forme des lettres et ne couvrent que des morceaux. Le livre complet n’existe qu’en guèze, dans des manuscrits bien plus tardifs : celui du lac Tana (Kebran 9) est du début du XVe siècle. Il y a donc environ seize siècles entre les premiers fragments et le premier exemplaire à peu près complet cité ici.",
+  "sources": [
+   "S-446",
+   "S-447",
+   "S-444"
+  ]
+ },
+ "dependances": "La lettre de Jude (versets 14-15) cite Hénoch 1, 9 : Jude n’est donc pas un second témoin de cette prophétie, elle la reprend. Hénoch développe lui-même la Genèse (5, 21-24, Hénoch « marcha avec Dieu » ; 6, 1-4, les fils de Dieu) : pour ces récits, il dépend de la Genèse. Être cité par Jude ne prouve pas que le livre soit d’Hénoch, et être absent de la plupart des canons ne prouve pas que son contenu soit faux.",
+ "manques": "Texte araméen de Qumrân absent : l’édition de référence (J. T. Milik, 1976) n’est pas libre. Grec incomplet : chapitres 1 à 32 et un fragment du 89 ; les autres fragments grecs, dont le papyrus Chester Beatty XII, manquent. Le court fragment latin du chapitre 106 est présent. Martin 1906 est un OCR non relu, avec les notes mêlées au texte. Le texte français libre et propre est celui de Migne (1856), ancien, qui suit le découpage de Laurence (1821) et non une édition critique récente.",
+ "autres_sources": [
+  "S-448",
+  "S-449"
+ ]
+}

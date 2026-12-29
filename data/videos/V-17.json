@@ -1,0 +1,366 @@
+{
+ "id": "V-17",
+ "url": "https://www.youtube.com/watch?v=RcEkl3CiqUQ",
+ "titre_reel": "Dieu existe-t-il vraiment ? La réponse en 6 minutes",
+ "chaine": "Capsules Islam",
+ "date_publication": "2026-01-03",
+ "duree_s": 375,
+ "vues": 2421,
+ "langue": "fr",
+ "categorie": "croyante",
+ "tradition": "islam",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-17.txt",
+  "sha256": "3f055f782941c1bebe6a9102207c5bb67eb8b40cb770bab7f0bbedc6fced6bff",
+  "lecture": "entière, de 0:00 à la fin"
+ },
+ "intervenants": [
+  {
+   "nom": "intervenant 1",
+   "role": "narrateur de la chaîne Capsules Islam, non nommé"
+  }
+ ],
+ "resume": "En six minutes, la vidéo enchaîne des raisons classiques de croire en un créateur. Elle part de la fitra, une disposition naturelle à reconnaître Dieu, et dit que le doute n’est pas une faute. Elle passe à l’ordre du monde et au réglage fin, avec deux nombres immenses. Elle expose le kalam et répond à « qui a créé le créateur ? ». Elle finit par un raisonnement tiré de Saïd Nursi : ni les atomes, ni l’univers lui-même, ni la nature ne suffisent, il ne reste donc qu’un créateur unique, qui veut, sait et peut.",
+ "arguments": [
+  {
+   "id": "V-17-a01",
+   "minute": "0:20",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Dieu ne se teste pas en laboratoire, mais des indices peuvent converger",
+   "resume": "La science cherche une preuve matérielle. Or l’auteur de la matière ne peut pas être un objet de laboratoire. Il faut donc chercher des signes logiques et voir s’ils mènent tous au même point.",
+   "sens": "methode",
+   "vise": "La demande d’une preuve expérimentale de Dieu",
+   "source_citee": "aucune",
+   "citation": "le créateur de l'univers matériel ne peut être mis dans une éprouvette",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-154",
+     "O-076",
+     "P-022"
+    ],
+    "note": "La réponse d’O-154 dit déjà qu’être testable n’est pas une condition pour être vrai, et P-022 est le faisceau d’indices. Le faisceau vaut ce que valent ses éléments : plusieurs indices tirés d’une même idée (l’ordre) ne s’additionnent pas comme des témoins séparés."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-17-a02",
+   "minute": "1:01",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "La fitra : nous naissons avec l’intuition de Dieu, l’éducation la recouvre",
+   "resume": "Chaque humain aurait en lui une disposition naturelle à reconnaître une cause supérieure. Personne ne naîtrait athée. C’est le milieu et l’éducation qui viendraient ensuite brouiller ce signal.",
+   "sens": "pour",
+   "vise": "Une connaissance naturelle de Dieu, présente en tout humain",
+   "source_citee": "Coran 30, 30 (cité sans référence)",
+   "citation": "personne ne naît athée",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-019",
+     "P-020",
+     "P-017"
+    ],
+    "note": "P-019 dit la même chose dans un cadre chrétien : si Dieu existe, il nous a sans doute donné de quoi le connaître ; P-020 ajoute l’accord des peuples. Même réponse : toute religion peut se dire la religion naturelle. O-036 et O-038 lisent les faits dans l’autre sens : c’est la religion précise qui vient de l’éducation, et le penchant à voir des êtres partout vient de l’évolution. Un penchant inné n’est d’ailleurs pas forcément vrai."
+   },
+   "sources": [
+    "S-2056"
+   ]
+  },
+  {
+   "id": "V-17-a03",
+   "minute": "1:22",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Douter n’est pas une faute : la raison peut soutenir le cœur",
+   "resume": "Le doute est humain et n’est pas une faiblesse. Abraham lui-même a demandé un signe, pour calmer son cœur, sans avoir cessé de croire. Chercher des raisons est donc permis au croyant.",
+   "sens": "methode",
+   "vise": "L’idée que croire interdit de demander des raisons",
+   "source_citee": "Coran 2, 260 (cité sans référence)",
+   "citation": "Il n'est ni une honte, ni une faiblesse de l'esprit",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-158"
+    ],
+    "note": "Même réponse qu’O-158, avec un texte musulman au lieu du Catéchisme : la foi n’est pas un mouvement aveugle. À noter : dans le verset, Abraham reçoit un signe visible. Celui qui doute aujourd’hui n’en reçoit pas, ce que demande O-029."
+   },
+   "sources": [
+    "S-2057"
+   ]
+  },
+  {
+   "id": "V-17-a04",
+   "minute": "2:03",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Un ordre parfait suppose un gouverneur",
+   "resume": "De l’atome aux galaxies, tout est rangé avec tant de précision qu’il faut quelqu’un pour diriger. Le théologien Fakhr al-Din al-Razi parlait à ce sujet de tartib, l’arrangement.",
+   "sens": "pour",
+   "vise": "Une intelligence qui gouverne le monde",
+   "source_citee": "Fakhr al-Din al-Razi, sans titre d’ouvrage",
+   "citation": "Un ordre si parfait qu'il implique une gouvernance et donc un gouverneur",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-007"
+    ],
+    "note": "C’est P-007. La réponse vaut aussi ici : l’ordre peut venir de la nature des choses ou être un fait de base. « Si parfait » est affirmé sans mesure."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-17-a05",
+   "minute": "2:24",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "La constante cosmologique serait réglée à une part sur 10 puissance 120",
+   "resume": "Cette constante règle l’expansion de l’univers. Si elle changeait d’une part infime, il n’y aurait pas d’univers du tout. C’est comme une seule graduation sur une règle grande comme l’univers visible, et le curseur est justement dessus.",
+   "sens": "pour",
+   "vise": "Un créateur qui a réglé l’univers pour la vie",
+   "source_citee": "aucune",
+   "citation": "l'univers n'existerait tout simplement pas",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-027",
+     "O-082"
+    ],
+    "note": "C’est P-027 avec son exemple le plus connu. La forme donnée ici est plus faible que celle du dossier, car le chiffre est mal compris (voir les faits). Les réponses de P-027 restent entières : pas de tirage connu des constantes, zone habitable plus large qu’annoncé."
+   },
+   "sources": [
+    "S-541",
+    "S-028"
+   ]
+  },
+  {
+   "id": "V-17-a06",
+   "minute": "2:45",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Le nombre de Penrose : l’ordre initial ne peut pas être un hasard",
+   "resume": "Roger Penrose a calculé la chance que l’ordre du départ soit dû au hasard : un nombre si petit que l’on ne pourrait pas l’écrire en entier, même avec un papier par proton. La raison doit donc conclure à une intention.",
+   "sens": "pour",
+   "vise": "Une intention à l’origine de l’état initial de l’univers",
+   "source_citee": "Roger Penrose",
+   "citation": "La conclusion rationnelle n'est pas le hasard mais l'intention",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-028"
+    ],
+    "note": "C’est P-028, avec le même nombre. Même réponse : le calcul compare des tailles dans un ensemble d’états possibles ; il ne devient une chance que si l’état a été tiré au sort, ce que rien n’établit. Le choix « hasard ou intention » oublie une loi encore inconnue."
+   },
+   "sources": [
+    "S-362"
+   ]
+  },
+  {
+   "id": "V-17-a07",
+   "minute": "3:28",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Le kalam : ce qui a un début a une cause, l’univers a un début",
+   "resume": "L’univers a commencé, comme le montrent le Big Bang, la fuite des galaxies et le fond de rayonnement. Tout ce qui commence a une cause, car rien ne sort du néant. L’univers a donc une cause première.",
+   "sens": "pour",
+   "vise": "Une cause première de l’univers",
+   "source_citee": "argument du kalam",
+   "citation": "Rien ne surgit du néant absolu",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-008",
+     "P-026",
+     "O-080"
+    ],
+    "note": "C’est P-008, avec l’appui scientifique de P-026. Les réponses sont dans le dossier : les observations citées montrent une expansion depuis un état très dense, pas un commencement absolu."
+   },
+   "sources": [
+    "S-235"
+   ]
+  },
+  {
+   "id": "V-17-a08",
+   "minute": "3:48",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Cette cause est hors du temps et de l’espace, donc éternelle et immatérielle",
+   "resume": "La cause du temps ne peut pas être dans le temps, elle est donc éternelle. La cause de l’espace ne peut pas être dans l’espace, elle est donc sans matière.",
+   "sens": "pour",
+   "vise": "L’éternité et l’immatérialité de la cause première",
+   "source_citee": "aucune",
+   "citation": "Cette cause doit être hors du temps pour l'avoir créée",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-008",
+     "O-064"
+    ],
+    "note": "Seconde moitié de P-008. O-064 pose la difficulté : une cause sans temps ne peut ni commencer à agir ni décider. La volonté, la science et la puissance annoncées à 5:30 ne viennent pas de ce raisonnement ; elles sont ajoutées."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-17-a09",
+   "minute": "4:09",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Demander qui a créé le Créateur est un piège : il faut une locomotive",
+   "resume": "Si chaque cause en demandait une autre sans fin, rien n’aurait jamais commencé. Des wagons n’avancent pas sans une locomotive que rien ne pousse. La première cause est cette locomotive.",
+   "sens": "pour",
+   "vise": "L’objection « et qui a créé Dieu ? »",
+   "source_citee": "aucune",
+   "citation": "une locomotive qui n'a pas besoin d'être poussée par un autre wagon",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-157",
+     "P-004"
+    ],
+    "note": "C’est la réponse d’O-157 et l’image de P-004. La réponse de P-004 s’applique : une chaîne infinie n’est pas une chaîne finie à qui l’on aurait ôté le premier maillon. La vidéo énonce correctement la règle (« ce qui a un début a une cause »), donc Dieu n’en est pas une exception arbitraire ; reste à dire pourquoi l’univers ne pourrait pas jouer ce rôle. Le passé infini (N-02) est seulement frôlé."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-17-a10",
+   "minute": "4:50",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Les quatre robinets : si ni les atomes, ni l’univers, ni la nature, alors un créateur",
+   "resume": "Devant une vie complexe qui jaillit dans un désert, il n’y aurait que quatre sources possibles. La matière est aveugle : des ingrédients ne font pas un gâteau sans cuisinier. Rien ne se crée soi-même. La nature est une œuvre, pas un artiste. Il ne reste que la quatrième : un créateur unique.",
+   "sens": "pour",
+   "vise": "Un créateur unique, voulant, savant et puissant, par élimination",
+   "source_citee": "Saïd Nursi",
+   "citation": "De la farine et du sucre ne feront jamais un gâteau",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-029",
+     "P-007",
+     "O-084"
+    ],
+    "note": "La forme par élimination est neuve en apparence, mais chaque branche est déjà jugée : la matière aveugle par P-029 et O-084 (un tri accumule de l’ordre sans cuisinier), la nature par P-007, l’auto-création par O-078. Éliminer ne prouve que si la liste est complète : elle oublie l’évolution, un univers sans début et un fait sans explication. Passer d’« un créateur » à « unique » n’est pas justifié."
+   },
+   "sources": [
+    "S-2058"
+   ]
+  },
+  {
+   "id": "V-17-a11",
+   "minute": "5:10",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "L’univers ne peut pas s’être créé lui-même",
+   "resume": "Pour se créer, il faudrait déjà exister. Une chose ne peut donc pas être sa propre cause.",
+   "sens": "pour",
+   "vise": "L’idée d’un univers qui se serait fait tout seul",
+   "source_citee": "Saïd Nursi",
+   "citation": "On ne peut pas être sa propre cause",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-078",
+     "P-008"
+    ],
+    "note": "Le principe est juste et presque personne ne le conteste. Mais il vise mal l’adversaire : O-078 parle d’un univers sans cause, pas d’un univers cause de lui-même, et P-010 d’un fait sans explication."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-17-a12",
+   "minute": "5:10",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Les lois de la nature supposent un législateur",
+   "resume": "La nature n’est qu’un ensemble de lois. Or une loi suppose quelqu’un qui la donne. La nature renvoie donc à un auteur.",
+   "sens": "pour",
+   "vise": "Un auteur des lois de la nature",
+   "source_citee": "Saïd Nursi",
+   "citation": "une loi ne s'écrit pas seule",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-007"
+    ],
+    "note": "Même argument que V-01-a13. Le mot « loi » change de sens : une loi humaine commande, une loi physique décrit une régularité. La réponse de P-007 s’applique."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "1:01",
+   "qui": "intervenant 1 (narrateur)",
+   "affirmation": "Le Coran parle d’une nature originelle que Dieu a donnée aux hommes.",
+   "constat": "exact",
+   "explication": "C’est le sens de la sourate 30, verset 30, dans la traduction de Hamidullah. Le verset identifie cette nature à la vraie religion ; la phrase « personne ne naît athée » est une conclusion de la vidéo, pas du verset.",
+   "sources": [
+    "S-2056"
+   ]
+  },
+  {
+   "minute": "1:42",
+   "qui": "intervenant 1 (narrateur)",
+   "affirmation": "Dans le Coran, Abraham demande un signe à Dieu pour apaiser son cœur, sans que la foi lui manque.",
+   "constat": "imprecis",
+   "explication": "La raison donnée est fidèle à la sourate 2, verset 260. Mais Abraham ne demande pas un signe que Dieu existe : il demande à voir comment les morts sont ramenés à la vie. Il s’adresse déjà à Dieu.",
+   "sources": [
+    "S-2057"
+   ]
+  },
+  {
+   "minute": "2:24",
+   "qui": "intervenant 1 (narrateur)",
+   "affirmation": "Si la constante cosmologique variait d’une part sur 10 puissance 120, l’univers n’existerait pas.",
+   "constat": "faux",
+   "explication": "Le nombre 10^120 compare la valeur mesurée à celle que certaines théories attendent ; il ne mesure pas la marge permise. L’astrophysicien Fred Adams conclut que cette énergie du vide peut varier de plusieurs ordres de grandeur, et que des galaxies se forment encore. L’univers existerait de toute façon ; il serait seulement différent. L’image de la règle est fausse aussi : avec des graduations de la taille d’un proton, 93 milliards d’années-lumière en contiennent environ 10^42, pas 10^120 (calcul fait ici).",
+   "sources": [
+    "S-541",
+    "S-028"
+   ]
+  },
+  {
+   "minute": "2:45",
+   "qui": "intervenant 1 (narrateur)",
+   "affirmation": "Penrose a calculé que la chance d’obtenir cet ordre initial par hasard est d’une sur 10 puissance 10 puissance 123.",
+   "constat": "imprecis",
+   "explication": "Le nombre est bien celui de Penrose, et il a en effet trop de chiffres pour les protons de l’univers. Mais il mesure la part des états possibles qui ressemblent au nôtre. Il ne devient une probabilité que si l’état de départ a été tiré au sort. Le physicien Robert Wald, qui juge lui aussi cet état très spécial, cherche plutôt une loi qui le fixerait.",
+   "sources": [
+    "S-2059",
+    "S-362"
+   ]
+  },
+  {
+   "minute": "3:28",
+   "qui": "intervenant 1 (narrateur)",
+   "affirmation": "Le commencement de l’univers est le consensus scientifique actuel, avec le Big Bang.",
+   "constat": "imprecis",
+   "explication": "Le consensus porte sur une expansion depuis un état très chaud et très dense. Le commencement absolu n’en fait pas partie : l’encyclopédie de Stanford dit que le Big Bang n’est pas forcément le début de tout, et trois physiciens jugeaient la question ouverte en 2022.",
+   "sources": [
+    "S-235",
+    "S-240"
+   ]
+  },
+  {
+   "minute": "4:50",
+   "qui": "intervenant 1 (narrateur)",
+   "affirmation": "Saïd Nursi propose l’analogie des quatre robinets.",
+   "constat": "imprecis",
+   "explication": "Le raisonnement est bien de lui : dans le Vingt-troisième Éclair, sur la nature, il pose quatre voies (les causes, la chose elle-même, la nature, la puissance divine), rejette les trois premières et garde la dernière. Mais ses images y sont une pharmacie et une machine à imprimer. Aucun robinet n’a été trouvé dans ce passage ; l’image vient d’ailleurs ou de la vidéo.",
+   "sources": [
+    "S-2058"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "2:45",
+   "lu": "Ce nombre est de 1 sur 10 puissance 1230",
+   "probable": "1 sur 10 puissance 10 puissance 123, comme dans la piste mise en ligne par la chaîne",
+   "effet": "V-17-a06 en dépend : lu tel quel, le nombre serait faux et tiendrait sur une page"
+  },
+  {
+   "minute": "4:09",
+   "lu": "mais qui a créé le ? C'est un piège logique",
+   "probable": "mais qui a créé le Créateur ?",
+   "effet": "V-17-a09 en dépend ; confirmé par la piste de la chaîne"
+  },
+  {
+   "minute": "4:50",
+   "lu": "Imaginez une vie complexe jaillissant dans le désert. D'où ?",
+   "probable": "D’où vient-elle ?",
+   "effet": "sans effet"
+  }
+ ],
+ "limites": "La transcription étudiée est la piste automatique. La chaîne a aussi mis en ligne une piste « français (Belgique) », lue en entier pour contrôle : elle corrige les trois passages douteux et ajoute deux mots arabes, sans changer un argument. Narrateur non nommé ; la description ne signale pas de voix de synthèse. Vidéo très dense : chaque raison tient en une ou deux phrases et aucune objection n’est présentée, sauf « qui a créé le Créateur ? ». Le mot tartib attribué à al-Razi n’a pas été contrôlé. La description donne une forme abîmée du premier nombre (« 10120 »). Une seule tradition est représentée, mais presque tous les arguments sont partagés avec des vidéos chrétiennes : ils ne comptent pas comme des origines séparées."
+}

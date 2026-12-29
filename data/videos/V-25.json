@@ -1,0 +1,446 @@
+{
+ "id": "V-25",
+ "url": "https://www.youtube.com/watch?v=Ho0Aiec7ihU",
+ "titre_reel": "L'histoire cachée de la Bible que nous cache le vatican  - documentaire en français",
+ "chaine": "sitatapatra 621",
+ "date_publication": "2021-09-02",
+ "duree_s": 4700,
+ "vues": 856677,
+ "langue": "fr",
+ "categorie": "neutre",
+ "tradition": "aucune : documentaire de télévision sur les débuts du christianisme",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-25.txt",
+  "sha256": "e73d4f13293ff614e340380ec0b29730e7a3c347a19e9c7707f18804ecb3b61d",
+  "lecture": "entière, de 0:00 à la fin"
+ },
+ "intervenants": [
+  {
+   "nom": "narrateur",
+   "role": "voix du documentaire, doublage français"
+  },
+  {
+   "nom": "spécialistes non nommés",
+   "role": "historiens, religieux et conservateurs interrogés ; aucun nom dans les sous-titres"
+  }
+ ],
+ "resume": "Le titre et la description annoncent un film sur la naissance du judaïsme. Le contenu est tout autre : un documentaire sur quatre évangiles écartés de la Bible chrétienne, ceux de Thomas, de Marie, de Pierre et de Judas. Le narrateur soutient que des chrétiens dits gnostiques cherchaient Dieu sans prêtres ni évêques, et que l'empereur Constantin a favorisé les quatre Évangiles pour unir l'empire. Il teste ensuite chaque texte : Marie, Pierre et Judas sont du IIe siècle et portent un nom d'emprunt ; Thomas pourrait être plus ancien, sans certitude. Il en tire que les quatre Évangiles non plus ne viennent sans doute pas des apôtres. La fin est mesurée : il faut écouter les vaincus, mais parfois les vainqueurs méritaient de gagner. L'existence de Dieu n'est jamais discutée.",
+ "arguments": [
+  {
+   "id": "V-25-a01",
+   "minute": "3:40",
+   "qui": "narrateur et spécialistes non nommés",
+   "titre": "Au départ il n'y a aucun écrit, seulement des récits qui circulent",
+   "resume": "Les premiers disciples étaient pauvres et ne savaient sans doute ni lire ni écrire. Ils se racontaient ce qu'ils avaient vu, ou ce qu'on leur avait dit. Le premier Évangile, celui de Marc, vient vers l'an 70, quarante ans après les faits.",
+   "sens": "contre",
+   "vise": "Les Évangiles comme récits de témoins directs",
+   "source_citee": "aucune",
+   "citation": "Les récits de la vie de Jésus n'ont pas été écrits avant des décennies",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-131"
+    ],
+    "note": "C'est O-131 : dates tardives et matière reçue d'autres personnes. La réponse de O-131 rappelle que quarante ans laissent des témoins en vie. Le film oublie les lettres de Paul, plus anciennes que Marc d'une vingtaine d'années."
+   },
+   "sources": [
+    "S-450"
+   ]
+  },
+  {
+   "id": "V-25-a02",
+   "minute": "5:06",
+   "qui": "narrateur et spécialistes non nommés",
+   "titre": "La Bible chrétienne a été triée par un empereur, pour des raisons politiques",
+   "resume": "La Bible n'est pas tombée du ciel. Trois cents ans après Jésus, Constantin veut unir un empire qui se défait. Il réunit les évêques à Nicée, montre quels évangiles lui conviennent et commande cinquante Bibles avec les quatre que l'on connaît.",
+   "sens": "contre",
+   "vise": "Le Nouveau Testament comme choix fait pour des raisons de foi",
+   "source_citee": "aucune",
+   "citation": "La réponse tient davantage de la politique que de la religion",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-142",
+     "O-144"
+    ],
+    "note": "C'est O-142 sans la partie sur la divinité de Jésus. Sa réponse suffit : les vingt décisions de Nicée ne parlent d'aucune liste de livres, et Irénée défendait déjà ces quatre Évangiles vers 180. Le film l'admet une fois (7:56), puis dit deux fois le contraire (32:09 et 39:55)."
+   },
+   "sources": [
+    "S-305",
+    "S-2150"
+   ]
+  },
+  {
+   "id": "V-25-a03",
+   "minute": "8:36",
+   "qui": "narrateur",
+   "titre": "Les autres évangiles ont été éliminés par la force",
+   "resume": "En 382, un concile en interdit la lecture. Sous Théodose, ils sont jugés hérétiques, on arrête ceux qui les possèdent, parfois on les tue. Des croyants sincères y étaient pourtant très attachés. Un tri obtenu ainsi ne dit pas quel texte est le bon.",
+   "sens": "contre",
+   "vise": "Le tri des Évangiles comme tri honnête",
+   "source_citee": "un concile de 382, sans autre référence",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-144",
+     "O-167"
+    ],
+    "note": "O-144 parle déjà d'évêques qui condamnent et de textes qui disparaissent. Sa réplique garde la même part vraie : les textes condamnés ont cessé d'être recopiés. L'interdiction datée de 382 ne tient pas, voir les faits."
+   },
+   "sources": [
+    "S-2151"
+   ]
+  },
+  {
+   "id": "V-25-a04",
+   "minute": "12:59",
+   "qui": "narrateur et spécialistes non nommés",
+   "titre": "L'Évangile de Thomas montre un autre Jésus : chacun peut devenir fils de Dieu",
+   "resume": "Les Évangiles de la Bible présentent Jésus comme le seul fils de Dieu. Dans celui de Thomas, celui qui se connaît découvre qu'il est lui aussi enfant du Père. Chacun peut donc avoir la même relation avec Dieu, sans intermédiaire.",
+   "sens": "contre",
+   "vise": "Jésus comme Fils unique de Dieu",
+   "source_citee": "Évangile de Thomas (parole 3, non numérotée dans le film)",
+   "citation": "nous aussi nous sommes tous fils et filles de Dieu",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-144",
+     "O-143"
+    ],
+    "note": "O-144 dit déjà que ces textes montrent un autre Jésus. L'écart est présenté trop grand : les Évangiles de la Bible appellent aussi les croyants « fils » ou « enfants » de Dieu (Matthieu 5, 9 ; Jean 1, 12). Savoir quel portrait est le plus proche de Jésus dépend de la date de Thomas."
+   },
+   "sources": [
+    "S-450"
+   ]
+  },
+  {
+   "id": "V-25-a05",
+   "minute": "14:02",
+   "qui": "narrateur et spécialistes non nommés",
+   "titre": "Ces textes ont été rejetés parce qu'ils rendaient les prêtres inutiles",
+   "resume": "Pour les gnostiques, le salut vient d'une connaissance intérieure. Ils n'avaient besoin ni de prêtres ni d'évêques. Cela menaçait la hiérarchie qui se mettait en place. Le rejet s'explique donc par le pouvoir, plus que par la vérité.",
+   "sens": "contre",
+   "vise": "Les raisons données par l'Église pour écarter ces livres",
+   "source_citee": "aucune",
+   "citation": "Tout ça passait très mal auprès des autorités de l'église",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-144"
+    ],
+    "note": "C'est la conclusion de O-144 : l'Église aurait gardé la version qui lui convenait. Le motif est supposé, pas montré : le film ne cite aucun évêque qui le dise. Le seul cas daté qu'il donne va dans un autre sens. Sérapion, évêque d'Antioche, a lu l'Évangile de Pierre, l'a trouvé en grande partie juste, et l'écarte pour ce qu'il ajoute à la doctrine."
+   },
+   "sources": [
+    "S-2149"
+   ]
+  },
+  {
+   "id": "V-25-a06",
+   "minute": "14:47",
+   "qui": "narrateur et spécialistes non nommés",
+   "titre": "Thomas pourrait être le plus ancien, et le récit des miracles un ajout",
+   "resume": "Thomas ne contient que des paroles de Jésus : ni miracle, ni récit de sa vie. Une forme aussi simple peut être plus ancienne. Les récits des autres évangiles auraient alors été écrits plus tard. Thomas serait donc peut-être plus fidèle à Jésus.",
+   "sens": "contre",
+   "vise": "Les Évangiles de la Bible comme sources les plus anciennes, et leurs récits de miracles",
+   "source_citee": "aucune",
+   "citation": "l'évangile de Thomas pourrait être plus ancien, compte tenu de sa forme plus simple",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-144"
+    ],
+    "note": "O-144 cite Thomas comme « souvent présenté comme le plus ancien », et sa réponse donne deux études parues après ce film : Thomas dépend au moins de Matthieu et de Luc. Un recueil de paroles peut aussi être tardif : la forme seule ne donne pas de date. Le film finit par dire que la question reste ouverte."
+   },
+   "sources": [
+    "S-306",
+    "S-450"
+   ]
+  },
+  {
+   "id": "V-25-a07",
+   "minute": "19:30",
+   "qui": "narrateur et spécialistes non nommés",
+   "titre": "Un évangile met une femme à la tête des apôtres",
+   "resume": "Dans l'Évangile de Marie, Jésus confie un enseignement secret à Marie-Madeleine. Pierre refuse d'écouter une femme, les autres la soutiennent. Même écrit au IIe siècle, ce texte montre un conflit : des groupes chrétiens admettaient l'autorité des femmes, d'autres la combattaient. L'autorité réservée aux hommes n'est donc pas allée de soi dès l'origine.",
+   "sens": "contre",
+   "vise": "L'idée que l'autorité réservée aux hommes dans l'Église remonte à l'origine",
+   "source_citee": "Évangile de Marie",
+   "citation": "une voix qui est étouffée dans les autres Évangiles",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-172",
+     "O-144"
+    ],
+    "note": "Hésitation entre nouveau et présent. O-172 vise bien les Églises qui réservent la prêtrise aux hommes, mais par une autre raison : l'image masculine de Dieu. Aucune entrée ne s'appuie sur un texte ancien qui donne l'autorité à une femme. D'un autre côté, la réplique de O-144 dit déjà que les premiers chrétiens étaient divers. Point faible : un texte du IIe siècle montre un débat du IIe siècle, pas ce que Jésus a voulu."
+   },
+   "sources": [
+    "S-451"
+   ]
+  },
+  {
+   "id": "V-25-a08",
+   "minute": "23:41",
+   "qui": "narrateur et spécialistes non nommés",
+   "titre": "Marie, Pierre et Judas : des textes du IIe siècle sous un nom d'emprunt",
+   "resume": "Aucun de ces trois évangiles ne peut venir de la personne qu'il nomme. Le vocabulaire, les plus vieux fragments et les emprunts aux quatre Évangiles les placent au IIe siècle. Prêter un texte à un grand nom était courant, pour lui donner du poids. Ce ne sont pas des témoignages.",
+   "sens": "methode",
+   "vise": "Les évangiles de Marie, de Pierre et de Judas comme témoignages sur Jésus",
+   "source_citee": "un évêque vers 190 (Sérapion) ; datation des manuscrits",
+   "citation": "l'évangile de Pierre n'est pas un texte authentique, mais un faux",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-144",
+     "O-140"
+    ],
+    "note": "C'est la réponse de O-144 : un livre qui utilise les Évangiles connus ne peut pas être la version d'origine. O-140 traite la même pratique dans le Nouveau Testament. Le film applique ici à ces textes la sévérité qu'il réserve d'habitude aux quatre autres."
+   },
+   "sources": [
+    "S-450",
+    "S-451",
+    "S-2149"
+   ]
+  },
+  {
+   "id": "V-25-a09",
+   "minute": "30:26",
+   "qui": "narrateur et spécialistes non nommés",
+   "titre": "Si l'Évangile de Pierre n'est pas de Pierre, les quatre autres non plus ne sont pas des apôtres",
+   "resume": "On ne sait pas qui a écrit les quatre Évangiles de la Bible. Ils portent le nom de grandes figures du passé, comme celui de Pierre. La plupart des spécialistes les attribuent à des disciples des apôtres. Il faut donc juger tous ces textes avec la même règle.",
+   "sens": "contre",
+   "vise": "Les noms de Matthieu, Marc, Luc et Jean comme garantie de témoignage direct",
+   "source_citee": "aucune",
+   "citation": "On ne sait pas qui sont leurs auteurs",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-131",
+     "O-140"
+    ],
+    "note": "La conclusion est celle de O-131. Le lien logique est faible : qu'un texte soit un faux ne rend pas les autres faux. Il y a aussi une différence : l'Évangile de Pierre se dit écrit par Pierre, alors que les quatre autres ne nomment pas leur auteur dans le texte, ce que O-131 rappelle."
+   },
+   "sources": [
+    "S-450"
+   ]
+  },
+  {
+   "id": "V-25-a10",
+   "minute": "31:28",
+   "qui": "narrateur et spécialistes non nommés",
+   "titre": "Un récit trop merveilleux se trahit lui-même",
+   "resume": "Dans l'Évangile de Pierre, des hommes sortent du tombeau avec la tête au-dessus du ciel, et la croix les suit et parle. C'est trop gros pour être un témoignage. L'Église des débuts préférait les récits sobres, ce qui expliquerait qu'elle ait écarté ce texte.",
+   "sens": "methode",
+   "vise": "L'Évangile de Pierre comme témoignage de la résurrection",
+   "source_citee": "Évangile de Pierre",
+   "citation": "L'église primitive recherchait la simplicité et la sobriété",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-144",
+     "O-137",
+     "O-153"
+    ],
+    "note": "Hésitation entre nouveau et présent. Aucune entrée n'utilise la sobriété d'un récit pour juger s'il est ancien ou honnête. C'est aussi une idée souvent reprise en faveur des quatre Évangiles. Mais O-153 donne déjà la règle générale (plus c'est extraordinaire, plus il faut de preuves). Le même critère se retourne : les morts qui sortent des tombeaux chez Matthieu (O-137) et la résurrection elle-même ne sont pas des faits sobres."
+   },
+   "sources": [
+    "S-451"
+   ]
+  },
+  {
+   "id": "V-25-a11",
+   "minute": "34:21",
+   "qui": "narrateur et spécialistes non nommés",
+   "titre": "Et si Judas avait obéi à Jésus ?",
+   "resume": "Dans l'Évangile de Judas, livrer Jésus est un service, pas une trahison. Judas est celui qui a le mieux compris. Jésus n'offre aux Romains que son enveloppe de chair et retourne au monde des esprits. Le texte retourne ainsi le récit de la Passion et vise l'Église des apôtres.",
+   "sens": "contre",
+   "vise": "Le récit de la Passion et l'autorité des Douze",
+   "source_citee": "Évangile de Judas",
+   "citation": "la trahison devient une histoire de sacrifice personnel",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-144"
+    ],
+    "note": "O-144 nomme ce texte et rappelle qu'Irénée le critiquait déjà vers 180. Le film conclut lui-même qu'il n'est pas un témoignage direct. L'image d'un Judas héros est celle de la première publication, en 2006. Elle est contestée depuis : voir les faits."
+   },
+   "sources": [
+    "S-451",
+    "S-305"
+   ]
+  }
+ ],
+ "faits": [
+  {
+   "minute": "0:02",
+   "qui": "titre et description de la vidéo",
+   "affirmation": "La vidéo raconterait la naissance du judaïsme, l'écriture de la Bible et ce que « cache le Vatican ».",
+   "constat": "faux",
+   "explication": "Le film ne parle ni du judaïsme ancien ni de l'écriture de l'Ancien Testament, et le mot « Vatican » n'y est pas prononcé. La description recopie le résumé français d'un autre film, « The Bible's Buried Secrets » (NOVA, 2008), diffusé en français sous le titre « Les secrets révélés de la Bible ». Le contenu correspond sans doute à l'épisode 3 de la série Biblical Mysteries Explained, « Les évangiles perdus » en français. Tous les textes cités sont publiés et traduits.",
+   "sources": [
+    "S-2143",
+    "S-2144",
+    "S-2145",
+    "S-2146"
+   ]
+  },
+  {
+   "minute": "8:36",
+   "qui": "narrateur",
+   "affirmation": "En 382, un concile de l'Église interdit aux chrétiens de lire les autres évangiles.",
+   "constat": "faux",
+   "explication": "La liste des livres interdits se trouve dans le « décret de Gélase ». L'étude d'Ernst von Dobschütz, résumée par F. C. Burkitt en 1913, montre que c'est l'œuvre d'un auteur anonyme du VIe siècle : elle cite un texte d'Augustin écrit vers 416. Même l'ancienne thèse d'un concile de 382 n'y rattachait pas le chapitre des livres interdits. Des lois punissant des hérétiques ont existé à cette époque ; je n'ai pas contrôlé si elles ont mené à des exécutions pour la possession de ces évangiles.",
+   "sources": [
+    "S-2151",
+    "S-2152"
+   ]
+  },
+  {
+   "minute": "10:53",
+   "qui": "narrateur",
+   "affirmation": "En 1945, près de Nag Hammadi, des paysans trouvent une jarre qui contient 52 textes, dont l'Évangile de Thomas, copte et traduit du grec.",
+   "constat": "exact",
+   "explication": "Douze livres de papyrus et une partie d'un treizième, enfouis dans une jarre, avec 52 écrits. Le texte complet de Thomas n'existe que là, en copte. Deux détails sont à corriger : les livres ont environ seize siècles, pas dix-huit, et Thomas n'était pas qu'une légende, car des fragments grecs étaient publiés depuis 1897, reconnus comme tels après la découverte.",
+   "sources": [
+    "S-2154",
+    "S-2153",
+    "S-451"
+   ]
+  },
+  {
+   "minute": "14:47",
+   "qui": "narrateur et spécialistes non nommés",
+   "affirmation": "L'Évangile de Thomas pourrait être plus ancien que les quatre Évangiles.",
+   "constat": "imprecis",
+   "explication": "L'idée a été défendue, et l'est encore par certains. Mais le film date d'avant 2012, année où deux études séparées, de Simon Gathercole et de Mark Goodacre, concluent que Thomas dépend au moins de Matthieu et de Luc. La plupart des spécialistes le placent au IIe siècle. Un papyrus publié en 2023, daté du IIe siècle, contient des paroles proches de Thomas mêlées à d'autres proches de Matthieu et de Luc.",
+   "sources": [
+    "S-306",
+    "S-2153",
+    "S-452"
+   ]
+  },
+  {
+   "minute": "17:11",
+   "qui": "narrateur",
+   "affirmation": "L'Évangile de Thomas de Nag Hammadi a été daté au carbone 14, entre 300 et 400.",
+   "constat": "faux",
+   "explication": "L'université d'Oslo présente un article de Hugo Lundhaug, paru en 2021, comme la première analyse au carbone 14 d'un codex de Nag Hammadi. Elle porte sur la couverture du codex I. Thomas est dans le codex II. La date donnée, le IVe siècle, reste raisonnable, mais elle vient de l'écriture et de papiers datés trouvés dans une autre reliure (341 à 348).",
+   "sources": [
+    "S-2147",
+    "S-2148",
+    "S-451"
+   ]
+  },
+  {
+   "minute": "17:33",
+   "qui": "narrateur",
+   "affirmation": "Les plus vieux manuscrits des quatre Évangiles datent à peu près de la même période, 300 à 400.",
+   "constat": "faux",
+   "explication": "C'est vrai des copies presque complètes, pas des plus anciennes. Plusieurs fragments sont datés du IIe siècle par l'écriture : P52 et P90 pour Jean, P104 pour Matthieu. Des spécialistes prudents étendent P52 jusqu'au IIIe siècle, mais pas jusqu'au IVe. Thomas a aussi des fragments grecs du IIe ou du IIIe siècle : il fallait comparer fragments avec fragments.",
+   "sources": [
+    "S-056",
+    "S-054",
+    "S-452"
+   ]
+  },
+  {
+   "minute": "19:08",
+   "qui": "narrateur et spécialistes non nommés",
+   "affirmation": "La Bible présente Marie-Madeleine comme une prostituée repentie.",
+   "constat": "faux",
+   "explication": "Aucun Évangile ne le dit. L'image vient surtout d'un sermon du pape Grégoire en 591, qui la confond avec deux autres femmes. L'Église catholique a cessé de les confondre dans son calendrier en 1969.",
+   "sources": [
+    "S-2155"
+   ]
+  },
+  {
+   "minute": "29:02",
+   "qui": "narrateur",
+   "affirmation": "Un évêque de l'actuelle Turquie cite nommément l'Évangile de Pierre vers 190.",
+   "constat": "exact",
+   "explication": "C'est Sérapion, évêque d'Antioche. Eusèbe cite sa lettre : il l'a d'abord laissé lire, puis l'a examiné et écarté pour des ajouts à la doctrine. Ce rejet précède Constantin de plus d'un siècle, ce que le film ne relève pas. Le manuscrit trouvé dans la tombe est, lui, daté aujourd'hui de la fin du VIe siècle ou du VIIe, un peu plus tôt que le VIIIe annoncé.",
+   "sources": [
+    "S-2149",
+    "S-451",
+    "S-452"
+   ]
+  },
+  {
+   "minute": "33:54",
+   "qui": "narrateur",
+   "affirmation": "Le manuscrit de Judas, acheté en 2000, viendrait des environs de Nag Hammadi et date de 280 à 330. Judas y est un héros.",
+   "constat": "imprecis",
+   "explication": "Il aurait été trouvé près d'El Minya dans les années 1970, loin de Nag Hammadi. Le carbone 14 donne de 220 à 340. Surtout, la lecture d'un Judas héros est contestée depuis 2007, d'abord par April DeConick ; l'équipe de traduction lui a répondu. Une notice de 2025 note que Jésus le met à part comme « treizième démon » et lui dit qu'il n'entrera pas dans le royaume.",
+   "sources": [
+    "S-2156",
+    "S-2158",
+    "S-2157",
+    "S-451"
+   ]
+  },
+  {
+   "minute": "39:55",
+   "qui": "narrateur",
+   "affirmation": "Au concile de Nicée, en 325, les quatre Évangiles sont retenus et les autres rejetés ; Constantin commande cinquante Bibles avec eux seuls.",
+   "constat": "faux",
+   "explication": "Les vingt décisions de Nicée ne contiennent aucune liste de livres, et le film le dit lui-même à 7:56. Irénée défendait déjà quatre Évangiles, pas un de plus, vers 180. Pour les cinquante Bibles, la lettre de Constantin existe bien, mais elle demande des copies des Écritures sans dire quels livres y mettre.",
+   "sources": [
+    "S-305",
+    "S-2150"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "0:02",
+   "lu": "pourquoi ont-elles été interdites pendant des ?",
+   "probable": "pourquoi ont-elles été interdites pendant des siècles ?",
+   "effet": "Sans effet. Dans toute la vidéo, le dernier mot des questions manque."
+  },
+  {
+   "minute": "11:15",
+   "lu": "mis à l'index C'est Constantin a décidé de réglementer",
+   "probable": "mis à l'index quand Constantin a décidé de réglementer",
+   "effet": "V-25-a02. Lecture sûre : la même phrase revient, bien transcrite, à 1:08:41."
+  },
+  {
+   "minute": "16:07",
+   "lu": "cela veut-il dire que la Bible chrétienne est ?",
+   "probable": "cela veut-il dire que la Bible chrétienne est fausse (ou incomplète) ?",
+   "effet": "V-25-a06 : la conclusion proposée n'est pas connue exactement. Le film ne répond pas à la question."
+  },
+  {
+   "minute": "21:19",
+   "lu": "Si le Sauveur l'a rendue digne, qui es-tu pour la ?",
+   "probable": "…qui es-tu pour la rejeter ?",
+   "effet": "V-25-a07, lecture sûre d'après le texte connu de l'Évangile de Marie."
+  },
+  {
+   "minute": "28:01",
+   "lu": "As-tu prêché à ceux qui sont ?",
+   "probable": "As-tu prêché à ceux qui se sont endormis ?",
+   "effet": "V-25-a10 : question posée à la croix, sur les morts. Lecture sûre d'après la notice NASSCAL."
+  },
+  {
+   "minute": "31:07",
+   "lu": "peuvent être considérés comme tout aussi ?",
+   "probable": "peuvent être considérés comme tout aussi authentiques ?",
+   "effet": "V-25-a09 : mot manquant, lecture probable."
+  },
+  {
+   "minute": "33:33",
+   "lu": "En 2000 un manuscrit en papyrus est",
+   "probable": "En 2000, un manuscrit en papyrus est",
+   "effet": "Date du rachat du manuscrit de Judas, confirmée par la reprise à 56:10."
+  },
+  {
+   "minute": "36:24",
+   "lu": "Est-ce que ce texte pourrait être un ?",
+   "probable": "Est-ce que ce texte pourrait être un faux ?",
+   "effet": "Sans effet sur un argument : le film répond que le papyrus est ancien."
+  }
+ ],
+ "limites": "Origine : la vidéo est une copie, mise en ligne sous un titre et avec une description qui ne sont pas les siens. Identification probable : « Les évangiles perdus », épisode 3 de Biblical Mysteries Explained, série documentaire américaine de 2006 à 2009 selon les fiches, elles-mêmes en désaccord. Titre et sujet concordent (évangiles interdits de Marie, Pierre et Judas), mais aucun générique n'a pu être vu : ce n'est pas certain. Le film est de toute façon postérieur à 2006. Il dure en fait environ 43 minutes : à partir de 43:34, il recommence, avec des morceaux coupés et remis dans le désordre, et s'arrête au milieu d'une phrase. Les arguments sont notés à leur première minute. Aucun spécialiste n'est nommé, leurs titres ne peuvent donc pas être contrôlés. Le montage peut avoir retiré des nuances de leurs propos. Ne sont pas comptés : l'annonce que des techniques nouvelles confirmeraient les miracles (0:44), jamais suivie d'un seul exemple, et l'idée que les moines de Nag Hammadi auraient caché leurs livres le cœur lourd (41:21), donnée comme une supposition. Depuis ce film : dépendance de Thomas mieux étayée (2012), portrait de Judas corrigé (depuis 2007), premier carbone 14 sur un codex de Nag Hammadi (2021), nouveau papyrus proche de Thomas (2023)."
+}

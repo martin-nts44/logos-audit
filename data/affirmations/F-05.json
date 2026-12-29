@@ -1,0 +1,247 @@
+{
+ "id": "F-05",
+ "affirmation": "Une foule a vu une forme lumineuse à Zeitoun en 1968",
+ "traditions": "Christianisme copte orthodoxe (Égypte), avec de nombreux témoins musulmans ; repris par des catholiques",
+ "entrees": [
+  "P-043",
+  "O-146",
+  "O-032",
+  "O-153"
+ ],
+ "videos": [
+  "V-03-a35",
+  "V-03-a22",
+  "V-03-a11",
+  "V-18-a43"
+ ],
+ "resume": "Le 2 avril 1968, des employés d'un garage du Caire crient à une femme sur le toit de l'église d'en face : ils croient à un suicide, pas à une apparition. La foule vient ensuite chaque nuit, pendant des mois. Il reste une seule origine séparée : ces premiers témoins, qui n'attendaient rien. Tous les autres viennent après, prévenus, sur le même lieu. Des documents de 1968 favorables aux faits disent eux-mêmes que certains voyaient une forme, d'autres une simple lumière, d'autres rien. Deux savants musulmans venus exprès n'ont rien vu, un troisième visiteur a vu une lumière à l'intérieur de l'église. Aucune explication naturelle publiée ne rend compte de tout, et aucun document ne prouve que c'était Marie.",
+ "chaine": [
+  {
+   "source": "Farouk Mohammed Atwa, Maamoun Afifi, Abdel-Aziz Ali, Hussein Awwad, Yacout Ali, employés du garage des transports, récits recueillis par la commission du patriarcat",
+   "date": "faits du 2 et 3 avril 1968, recueillis entre le 23 et le 30 avril 1968",
+   "genre": "temoignage_direct",
+   "tire_de": "observation propre",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Ils ont vu sur le dôme une femme en blanc, prise d'abord pour une personne qui allait se jeter. Certains étaient musulmans. Leur récit n'est écrit que trois semaines plus tard, par des hommes d'Église, dans un résumé.",
+   "sources": [
+    "S-2397",
+    "S-2399",
+    "S-530"
+   ]
+  },
+  {
+   "source": "Commission nommée par le pape copte Cyrille VI (Girgis Matta, Youhanna Abdel Masih, Benjamin Kamel), rapport",
+   "date": "30 avril 1968",
+   "genre": "enquete",
+   "tire_de": "récits des employés du garage, plus ses propres veilles",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Trois membres du patriarcat disent avoir veillé plusieurs nuits, puis vu la Vierge dans un cercle lumineux, et une autre nuit des colombes brillantes. Le rapport ne donne ni mesure, ni croquis, ni témoin qui n'a rien vu.",
+   "sources": [
+    "S-2397"
+   ]
+  },
+  {
+   "source": "Déclaration du patriarcat copte, lue par l'évêque Athanase",
+   "date": "4 mai 1968",
+   "genre": "synthese",
+   "tire_de": "rapports des commissions du patriarcat",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "Elle affirme que la Vierge est apparue de nombreuses nuits, jusqu'à 2 h 15 de suite, et que tous ont décrit la même chose. Ce dernier point est contredit par le rapport du ministère du Tourisme.",
+   "sources": [
+    "S-2398",
+    "S-2399"
+   ]
+  },
+  {
+   "source": "Évêque Athanase de Beni Souef, propos à la conférence de presse, Al-Gomhuria",
+   "date": "5 mai 1968, pour la nuit du 29 au 30 avril",
+   "genre": "temoignage_direct",
+   "tire_de": "observation propre",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Il dit avoir vu de 2 h 45 à 5 h une forme complète, lumineuse, semblable à un nuage, qui bougeait la tête et bénissait. C'est un témoin précis, mais il est venu enquêter pour l'Église sur un fait déjà annoncé.",
+   "sources": [
+    "S-2400"
+   ]
+  },
+  {
+   "source": "William Farid Basili, ministère égyptien du Tourisme, rapport",
+   "date": "30 avril 1968",
+   "genre": "enquete",
+   "tire_de": "récits des témoins et du clergé",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "Il compte 27 apparitions et plus de 40 000 personnes par nuit. Il rapporte aussi que certains voyaient l'image, d'autres seulement une lumière, d'autres rien, et cite deux jumeaux qui n'ont pas vu la même chose.",
+   "sources": [
+    "S-2399"
+   ]
+  },
+  {
+   "source": "Ezzat El-Saadani, reportage d'Al-Ahram",
+   "date": "7 mai 1968",
+   "genre": "presse",
+   "tire_de": "observation propre de la foule",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Une nuit entière sur place, le lendemain de la déclaration : 92 trains, des familles sur les trottoirs, des vendeurs de photos de la Vierge. Rien n'est apparu cette nuit-là.",
+   "sources": [
+    "S-2402"
+   ]
+  },
+  {
+   "source": "Cynthia Nelson, anthropologue à l'université américaine du Caire, « The Virgin of Zeitoun »",
+   "date": "visites d'avril à juin 1968, article de 1973",
+   "genre": "enquete",
+   "tire_de": "observation propre et entretiens avec la foule",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Elle a vu des lueurs brèves, qu'elle a prises pour des reflets, mais juge leur source mystérieuse car les lampadaires autour de l'église étaient coupés. Elle n'a pas reconnu la Vierge. Article payant : lu par son extrait public et par des citations.",
+   "sources": [
+    "S-529",
+    "S-532"
+   ]
+  },
+  {
+   "source": "Tariq al-Bishri, juge et historien égyptien, souvenirs dans « Al-Jama'a al-wataniyya »",
+   "date": "deux nuits au printemps 1968 ou 1969, écrit après 2000",
+   "genre": "temoignage_direct",
+   "tire_de": "observation propre",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Il avoue n'avoir vu qu'une lumière à l'intérieur de l'église, à travers les fenêtres. Il décrit une foule dense, des malades et des chants. Un ami, puis sa femme, l'accompagnaient.",
+   "sources": [
+    "S-2406"
+   ]
+  },
+  {
+   "source": "Mohammed al-Ghazali, savant musulman, « Qadha'if al-haqq »",
+   "date": "une nuit du printemps 1968, racontée dans un livre plus tardif",
+   "genre": "temoignage_direct",
+   "tire_de": "observation propre, avec Mohammed Abou Zahra et une équipe de revue",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Une longue nuit à scruter le ciel, sans rien voir, pendant que la foule criait. Il dit que la censure a interdit de publier ce constat. Il était sûr d'avance que tout était faux, et son livre est polémique.",
+   "sources": [
+    "S-2407"
+   ]
+  },
+  {
+   "source": "Photographies de Wagih Rizk Matta et de Fawzi Mansour",
+   "date": "à partir du 13 avril 1968",
+   "genre": "archive",
+   "tire_de": "photographes sur place",
+   "niveau": "origine_inconnue",
+   "camp": "favorable",
+   "dit": "Un cliché est montré aux journalistes le 4 mai. En 1981, Raymond Bayless, qui croit aux faits, reconnaît n'avoir pu établir ni l'histoire ni l'authenticité des photos. L'expertise attribuée au journal Al-Ahram n'est connue que par le site de l'église.",
+   "sources": [
+    "S-2408",
+    "S-2401",
+    "S-2403"
+   ]
+  },
+  {
+   "source": "Pearl Zaki, « Our Lord's Mother Visits Egypt »",
+   "date": "1977 ou 1978",
+   "genre": "synthese",
+   "tire_de": "récits de croyants ; aucune pièce de police citée",
+   "niveau": "origine_inconnue",
+   "camp": "favorable",
+   "dit": "C'est la plus ancienne trace trouvée des « 15 miles » : une recherche d'appareils dans ce rayon, pas une coupure de courant sur 15 miles. Deux chercheurs disent n'avoir jamais retrouvé le rapport officiel.",
+   "sources": [
+    "S-2404",
+    "S-2411"
+   ]
+  },
+  {
+   "source": "J. S. Derr et M. A. Persinger, étude sur les lumières et les séismes",
+   "date": "1989",
+   "genre": "etude",
+   "tire_de": "livres de croyants (Zaki, Palmer, Johnston) et relevés de séismes",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Ils trouvent un lien moyen (0,56) entre séismes et lumières, mois par mois, pour des séismes à environ 400 km. Leur étude suppose les lumières réelles : elle ne les constate pas elle-même.",
+   "sources": [
+    "S-2409"
+   ]
+  },
+  {
+   "source": "Sadiq Jalal al-Azm, « Critique de la pensée religieuse », chapitre 4",
+   "date": "1969",
+   "genre": "etude",
+   "tire_de": "presse arabe de mai 1968",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Ce philosophe syrien étudie l'usage politique de l'événement, dix mois après la défaite de 1967. Seul le début du chapitre a pu être lu.",
+   "sources": [
+    "S-2410"
+   ]
+  },
+  {
+   "source": "Articles et sites récents : 250 000 à plus d'un million de témoins, courant coupé sur 15 miles",
+   "date": "2017 à 2024",
+   "genre": "synthese",
+   "tire_de": "livres de croyants des années 1970 et 1980",
+   "niveau": "repetition",
+   "camp": "favorable",
+   "dit": "Ils répètent les mêmes chiffres sans pièce d'origine. Une « recherche dans un rayon de 15 miles » y devient une « coupure de courant sur 15 miles ».",
+   "sources": [
+    "S-530",
+    "S-531"
+   ]
+  }
+ ],
+ "origines_independantes": 1,
+ "etabli": "Des employés d'un garage ont dit avoir vu, le 2 avril 1968, une silhouette blanche sur l'église, avant toute annonce. Des foules sont venues ensuite pendant des mois, chrétiennes et musulmanes. Une partie des présents a dit voir une forme lumineuse, une partie une simple lumière, une partie rien. Une observatrice non croyante a vu des lueurs dont elle n'a pas trouvé la source. L'Église copte a déclaré les faits vrais le 4 mai 1968, sur l'avis de ses propres membres.",
+ "non_etabli": "Que la forme ait été la même pour tous. Le nombre de témoins : 250 000 ou un million sont des estimations sans méthode connue, et le ministère parlait de 40 000 par nuit. La coupure de courant sur 15 miles et l'enquête de police : aucun document retrouvé. L'authenticité des photos. L'existence d'un film. L'identité de la forme : elle vient de la foule, l'église portait déjà le nom de Marie. La nature de la lumière reste inconnue.",
+ "explications": [
+  {
+   "explication": "Une ou plusieurs lumières réelles, mais banales ou inconnues, lues comme la Vierge par une foule en attente",
+   "appui": "Des témoins sur le même lieu voyaient l'un une forme, l'autre une lueur, l'autre rien. Nelson a vu des reflets. L'église était dédiée à Marie et le pays sortait d'une défaite.",
+   "limite": "Les premiers témoins n'attendaient rien. Dire que la lumière « pouvait être n'importe quoi » ne dit pas laquelle : ce n'est pas encore une explication. Nelson jugeait la source mystérieuse.",
+   "sources": [
+    "S-532",
+    "S-2399",
+    "S-2406"
+   ]
+  },
+  {
+   "explication": "Des lumières produites par des contraintes dans le sol, liées aux séismes",
+   "appui": "Lien statistique moyen avec des séismes régionaux, publié en 1989.",
+   "limite": "Les séismes étaient à environ 400 km. La théorie ne dit pas pourquoi la lumière se serait posée sur une seule église, des heures, pendant des mois. L'existence même de telles lumières est discutée. C'est une explication faible.",
+   "sources": [
+    "S-2409",
+    "S-532"
+   ]
+  },
+  {
+   "explication": "Une décharge électrique de l'air sur un point élevé, dite feu de Saint-Elme (Mohammed Gamal al-Din al-Fandi, université du Caire)",
+   "appui": "Le physicien note des lueurs jaunes et bleu clair au-dessus des dômes et de la croix, et une masse d'air très froid en altitude.",
+   "limite": "Aucune mesure électrique sur place n'est citée. Il faudrait que ces conditions reviennent très souvent, pendant des mois, au même endroit, et l'auteur ne dit rien de mesuré sur la forme et les mouvements, qu'il laisse à l'imagination des témoins.",
+   "sources": [
+    "S-2407"
+   ]
+  },
+  {
+   "explication": "Une mise en scène, par projecteur ou par une personne sur le toit",
+   "appui": "Aucun constat fait sur le toit même n'a été trouvé : l'évêque Athanase raconte avoir renoncé à y monter, sur le conseil du gardien. Les photos étaient vendues sur place.",
+   "limite": "Aucun appareil, aucun auteur et aucun aveu ne sont connus. Tromper des dizaines de nuits de suite sans être pris serait difficile. Rien ne la prouve.",
+   "sources": [
+    "S-2405",
+    "S-2404",
+    "S-2402"
+   ]
+  },
+  {
+   "explication": "Une apparition de Marie",
+   "appui": "Début inattendu, durée, témoins de deux religions, absence d'explication naturelle complète.",
+   "limite": "Rien dans les récits ne permet d'identifier la forme, qui n'a rien dit. L'Église a jugé sa propre cause, et ses évêques y ont aussi vu une annonce de victoire contre Israël. « Inexpliqué » ne veut pas dire « Marie ».",
+   "sources": [
+    "S-2400",
+    "S-2397"
+   ]
+  }
+ ]
+}

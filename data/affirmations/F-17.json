@@ -1,0 +1,235 @@
+{
+ "id": "F-17",
+ "affirmation": "La religion rend plus généreux, ou plus violent",
+ "traditions": "Affirmation à deux faces : la première est défendue par des croyants de toutes les religions, la seconde par des critiques. Données surtout chrétiennes, avec des séries juives, musulmanes, hindoues, bouddhistes et animistes",
+ "entrees": [
+  "O-164",
+  "O-166",
+  "O-042",
+  "P-050"
+ ],
+ "videos": [
+  "V-03-a19",
+  "V-09-a23",
+  "V-19-a09"
+ ],
+ "resume": "Les deux moitiés sont vraies à petite dose, et fausses en grand. Six origines séparées appuient la phrase : quatre pour la générosité, deux pour le conflit. Règle de lecture : une source qui nuance, qui contredit ou qui n'a pas été retrouvée est notée « partiel » et ne compte pas ; « favorable » veut dire ici favorable à la religion. Générosité : le lien moyen existe, mais il est très faible quand on observe les actes (0,06) et plus fort quand les gens parlent d'eux-mêmes (0,15). Il est surtout net envers les gens de sa propre religion. Violence : la religion n'est pas la cause de la plupart des guerres connues, mais elle durcit certains conflits, et sa part dans les conflits récents a beaucoup monté. L'étude très citée selon laquelle les enfants religieux seraient moins généreux a été rétractée en 2019. L'expérience très citée où penser à Dieu rend généreux n'a pas été retrouvée non plus.",
+ "chaine": [
+  {
+   "source": "J. Kelly, S. Kramer et A. Shariff, réunion de presque soixante ans d'études",
+   "date": "2024",
+   "genre": "synthese",
+   "tire_de": "237 échantillons déjà étudiés, 811 663 personnes",
+   "niveau": "repetition",
+   "camp": "favorable",
+   "dit": "Lien de 0,13 entre religion et bonnes actions, sur une échelle qui va jusqu'à 1. Il est de 0,15 quand les gens se décrivent et de 0,06 quand on mesure leurs actes. À 0,06, la religion rend compte de moins de 1 % des différences entre les gens.",
+   "sources": [
+    "S-321"
+   ]
+  },
+  {
+   "source": "Y. Chen et T. VanderWeele, jeunes Américains suivis de 8 à 14 ans",
+   "date": "2018",
+   "genre": "etude",
+   "tire_de": "Observation propre sur une cohorte existante, 5 681 à 7 458 jeunes",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Les adolescents qui vont chaque semaine au culte font ensuite plus de bénévolat que ceux qui n'y vont jamais : écart de 0,28 écart-type, marge de 0,21 à 0,35, soit un petit effet. L'étude suit les gens dans le temps et tient compte de leur milieu. Mais le bénévolat est déclaré, et ce ne sont que des enfants d'infirmières américaines.",
+   "sources": [
+    "S-2544"
+   ]
+  },
+  {
+   "source": "I. Goldner et ses collègues, collecte au porte-à-porte à Jérusalem",
+   "date": "2025",
+   "genre": "etude",
+   "tire_de": "Observation propre : vrais dons sur le pas de la porte",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Les personnes religieuses donnent et accueillent plus souvent que les autres. Mais elles donnent plus facilement à un quêteur d'allure religieuse, alors que tous partagent la même religion.",
+   "sources": [
+    "S-2545"
+   ]
+  },
+  {
+   "source": "E. Duhaime, commerçants de Marrakech",
+   "date": "2015",
+   "genre": "etude",
+   "tire_de": "Observation propre : choix entre garder de l'argent et le donner",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Pendant l'appel à la prière, 17 commerçants sur 17 choisissent le don le plus élevé ; le reste du temps, 27 sur 46. L'effet dure peu et le groupe est petit : c'est un rappel religieux qui agit, pas la foi en général.",
+   "sources": [
+    "S-2546"
+   ]
+  },
+  {
+   "source": "M. Lang et ses collègues, quinze sociétés",
+   "date": "2019",
+   "genre": "etude",
+   "tire_de": "Observation propre : 2 228 personnes, dont chrétiens, hindous, bouddhistes et animistes",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Plus on croit à un dieu qui surveille et punit, moins on favorise ses proches et plus on partage avec des croyants lointains de la même religion. Pour les gens d'une autre religion, le résultat change d'un lieu à l'autre.",
+   "sources": [
+    "S-2547"
+   ]
+  },
+  {
+   "source": "A. Shariff et A. Norenzayan, « Dieu te regarde »",
+   "date": "2007",
+   "genre": "etude",
+   "tire_de": "Observation propre : jeu de partage au laboratoire",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Des mots religieux glissés dans un exercice rendraient plus généreux. La religiosité des gens, elle, ne changeait rien. Résultat repris partout, mais non retrouvé : voir la ligne suivante.",
+   "sources": [
+    "S-2548"
+   ]
+  },
+  {
+   "source": "C. Gomes et M. McCullough, puis J. Billingsley et ses collègues, même expérience refaite",
+   "date": "2015 et 2018",
+   "genre": "etude",
+   "tire_de": "Observations propres, méthode annoncée d'avance",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "650 personnes : 4,28 dollars donnés avec les mots religieux, 4,49 sans. En 2018, effet proche de zéro. Mais dans cette seconde étude, les personnes religieuses donnaient plus que les autres, avec ou sans rappel (écart de 0,30, marge de 0,15 à 0,46).",
+   "sources": [
+    "S-2549",
+    "S-2550"
+   ]
+  },
+  {
+   "source": "C. Eckel et P. Grossman, dons à des associations non religieuses",
+   "date": "2004",
+   "genre": "etude",
+   "tire_de": "Observation propre au laboratoire",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Aucune différence sûre entre religieux et non-religieux, ni dans le montant ni dans la manière de donner.",
+   "sources": [
+    "S-2551"
+   ]
+  },
+  {
+   "source": "N. Hallin et ses collègues, Suède, États-Unis, Égypte et Liban",
+   "date": "2024",
+   "genre": "etude",
+   "tire_de": "Observation propre : 1 719 personnes, chrétiennes, musulmanes et athées",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Les croyants ne donnent plus que si la religion de chacun est affichée. Les trois groupes, athées compris, donnent plus aux leurs. Le favoritisme de groupe n'est donc pas propre à la religion.",
+   "sources": [
+    "S-2552"
+   ]
+  },
+  {
+   "source": "J. Decety et ses collègues sur 1 170 enfants : nouvelle analyse par A. Shariff, puis rétractation par les auteurs",
+   "date": "2015, 2016 et 2019",
+   "genre": "etude",
+   "tire_de": "Mêmes données que l'article de 2015",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "L'article disait que les enfants de familles religieuses partagent moins, dans six pays. Le pays avait été compté comme un nombre et non comme une catégorie. Une fois l'erreur corrigée, le pays explique plusieurs des résultats. Les auteurs maintiennent un écart sur le partage, mais ont retiré l'article : il ne compte plus.",
+   "sources": [
+    "S-2553",
+    "S-2554",
+    "S-2555"
+   ]
+  },
+  {
+   "source": "C. Phillips et A. Axelrod, « Encyclopedia of Wars », comptée par A. Holt",
+   "date": "2004 et 2018",
+   "genre": "synthese",
+   "tire_de": "Index d'un ouvrage de référence ; critères de classement non donnés ; ouvrage non ouvert",
+   "niveau": "origine_inconnue",
+   "camp": "favorable",
+   "dit": "122 guerres sur 1 763 rangées comme religieuses, soit 6,9 %. Le chiffre contredit l'idée que la religion cause la plupart des guerres. Mais on ne sait pas pourquoi une guerre est rangée là ou non.",
+   "sources": [
+    "S-323"
+   ]
+  },
+  {
+   "source": "I. Svensson et D. Nilsson, base RELAC sur les conflits armés",
+   "date": "2018",
+   "genre": "enquete",
+   "tire_de": "Codage propre de 420 oppositions entre un État et un groupe armé, à partir de la base d'Uppsala",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "108 oppositions sur 420 avaient un enjeu religieux de 1975 à 2015. Leur part est passée de 3 % à 55 %, avec la montée de mouvements islamistes. Un enjeu religieux affiché n'est pas forcément la cause.",
+   "sources": [
+    "S-323"
+   ]
+  },
+  {
+   "source": "M. Basedau et ses collègues, 130 pays en développement",
+   "date": "2014",
+   "genre": "etude",
+   "tire_de": "Base propre sur la religion, de 1990 à 2010",
+   "niveau": "independant",
+   "camp": "critique",
+   "dit": "Le risque de conflit armé monte quand l'identité religieuse et une autre identité se superposent, quand un groupe religieux a des griefs, et quand des chefs religieux appellent à la violence. Ce sont des situations précises, pas la religion en soi.",
+   "sources": [
+    "S-2556"
+   ]
+  },
+  {
+   "source": "S. Neuberg et ses collègues, 194 groupes dans 97 lieux",
+   "date": "2014",
+   "genre": "enquete",
+   "tire_de": "Observation propre dans 97 lieux du monde",
+   "niveau": "independant",
+   "camp": "critique",
+   "dit": "Quand la religion imprègne la vie du groupe, les préjugés sont plus forts envers ceux qui ont d'autres valeurs. Un groupe pauvre et très religieux attaque davantage un groupe puissant, même à ses dépens.",
+   "sources": [
+    "S-2557"
+   ]
+  }
+ ],
+ "origines_independantes": 6,
+ "etabli": "Un lien positif, très faible, entre religion et entraide observée ; plus fort dans ce que les gens disent d'eux-mêmes. Une générosité plus nette envers sa communauté et quand la religion est rappelée ou visible. Des dons réels plus fréquents chez les religieux dans au moins une étude de terrain. La religion n'est pas la cause de la plupart des guerres recensées. Dans certaines conditions, elle rend un conflit plus probable ou plus dur, et c'est l'appartenance au groupe qui pèse, plus que la prière.",
+ "non_etabli": "Que la foi elle-même cause la générosité : presque toutes les études sont des corrélations. Que les croyants donnent plus aux causes non religieuses : les résultats se contredisent. Que les gens sans religion soient moins généreux au sens moral, ou plus : l'écart moyen est trop petit pour juger une personne. Le nombre exact de guerres religieuses dans l'histoire : personne n'a de liste avec des critères publiés et contrôlés. Que la religion soit plus dangereuse que d'autres causes de groupe, comme la nation ou une idéologie.",
+ "explications": [
+  {
+   "explication": "Un dieu qui voit tout pousse à bien agir",
+   "appui": "Quinze sociétés montrent plus de partage avec des croyants lointains quand le dieu surveille et punit. À Marrakech, l'appel à la prière suffit.",
+   "limite": "L'effet par simples mots n'a pas été retrouvé. Il profite surtout aux gens de la même religion. Et une croyance utile n'est pas vraie pour autant.",
+   "sources": [
+    "S-2547",
+    "S-2546",
+    "S-2549"
+   ]
+  },
+  {
+   "explication": "C'est la communauté qui agit, pas la croyance",
+   "appui": "Réseau, habitude de donner, demandes régulières, regard des autres. Dans quatre études sur le soutien aux attentats-suicides, la présence aux offices compte, la prière non. Les athées favorisent aussi les leurs.",
+   "limite": "On sépare mal croyance et communauté : elles vont presque toujours ensemble. L'étude sur les jeunes trouve des effets proches pour la prière et pour le culte.",
+   "sources": [
+    "S-2558",
+    "S-2552",
+    "S-2544"
+   ]
+  },
+  {
+   "explication": "Les croyants se montrent sous un meilleur jour",
+   "appui": "L'écart entre 0,15 déclaré et 0,06 observé va dans ce sens, et les auteurs retiennent cette piste.",
+   "limite": "Ils en donnent deux autres, dont celle-ci : les petits jeux de laboratoire voient mal la vraie vie. À Jérusalem, avec de vrais dons, les religieux donnent plus.",
+   "sources": [
+    "S-321",
+    "S-2545"
+   ]
+  },
+  {
+   "explication": "Une violence qui a d'autres causes et prend une forme religieuse",
+   "appui": "Dans la base d'Uppsala, tout conflit porte d'abord sur un territoire ou sur le pouvoir, enjeu religieux ou non. Une revue des travaux conclut que les traits liés à la violence ne sont pas propres à la religion.",
+   "limite": "La religion n'est pas un simple décor. À situation égale, les groupes très religieux attaquent davantage, et un texte violent présenté comme voulu par Dieu augmente l'agressivité dans deux expériences.",
+   "sources": [
+    "S-323",
+    "S-2560",
+    "S-2557",
+    "S-2559"
+   ]
+  }
+ ]
+}

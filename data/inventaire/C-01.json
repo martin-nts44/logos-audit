@@ -1,0 +1,82 @@
+{
+ "id": "C-01",
+ "titre": "Bible hébraïque (Tanakh), Torah comprise",
+ "tradition": "judaïsme ; christianisme (Ancien Testament)",
+ "role": "original",
+ "langue": "hébreu ; araméen pour une partie de Daniel et d’Esdras",
+ "edition": "Open Scriptures Hebrew Bible, texte du Westminster Leningrad Codex (codex de Leningrad), dépôt openscriptures/morphhb, commit db6c5c9b46b8f39346f10915ddb1a70dcd429901 du 2026-11-14",
+ "adresse": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+ "licence": {
+  "nom": "Texte : domaine public. Lemmes et analyse des mots : Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "url": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/LICENSE.md",
+  "publiable": "oui",
+  "controle": "2026-12-28, LICENSE.md lu : texte du WLC dans le domaine public ; le reste demande de citer « Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb »"
+ },
+ "statut": "complet",
+ "fichiers": 42,
+ "comptes": [
+  {
+   "unite": "livres",
+   "attendu": 39,
+   "trouve": 39,
+   "explication": null
+  },
+  {
+   "unite": "chapitres",
+   "attendu": 929,
+   "trouve": 929,
+   "explication": null
+  },
+  {
+   "unite": "versets",
+   "attendu": null,
+   "trouve": 23213,
+   "explication": "Aucun compte fixé d’avance. Aucun verset vide, aucun numéro sauté ou répété."
+  },
+  {
+   "unite": "Torah : livres",
+   "attendu": 5,
+   "trouve": 5,
+   "explication": null
+  },
+  {
+   "unite": "Torah : chapitres",
+   "attendu": 187,
+   "trouve": 187,
+   "explication": null
+  },
+  {
+   "unite": "Torah : versets",
+   "attendu": null,
+   "trouve": 5853,
+   "explication": "Genèse 1533, Exode 1213, Lévitique 859, Nombres 1289, Deutéronome 959. C-03 en compte 5 852 et C-05 5 846 : voir ces fiches. Tout l’écart vient du découpage : Exode 20, Nombres 25 et Deutéronome 5."
+  }
+ ],
+ "date_composition": {
+  "historiens": "Textes écrits et remaniés pendant plusieurs siècles. Première grande période d’écriture en Juda aux VIIIe-VIe siècles av. J.-C., avec des morceaux peut-être du IXe siècle. Une grande part, surtout la Torah, doit sa forme à l’époque perse (VIe-IIIe siècles av. J.-C.). Daniel est placé vers 167-164 av. J.-C. Désaccord actif : certains jugent impossible une grande rédaction en Judée entre 600 et 200 av. J.-C., d’autres rejettent leurs arguments.",
+  "tradition": "La Torah est écrite par Moïse, après le don du Sinaï en l’an 2448 du calendrier juif (1312 av. J.-C. dans cette chronologie). Selon le Talmud, Josué écrit son livre, Samuel le sien, Juges et Ruth, David les Psaumes avec dix anciens, Jérémie son livre et les Rois, les hommes de la Grande Assemblée Ézéchiel, les Douze, Daniel et Esther, Esdras son livre et une partie des Chroniques. Cela va du XIIIe ou XIVe siècle au Ve siècle av. J.-C. environ.",
+  "sources": [
+   "S-399",
+   "S-400",
+   "S-276",
+   "S-401",
+   "S-402"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Trois réponses selon la question. Plus ancien passage : deux amulettes d’argent de Ketef Hinnom (Jérusalem), avec une bénédiction proche de Nombres 6.24-26, datées du VIe siècle av. J.-C. (Israel Museum) ou des VIIIe-VIe siècles (Biblical Archaeology Society) ; ce ne sont pas des copies d’un livre. Plus anciennes copies de livres : manuscrits de Qumrân, IIIe siècle av. J.-C. au Ier siècle, environ 230, tous les livres sauf Esther, le plus souvent en fragments. Plus ancien manuscrit complet : codex de Leningrad, base de C-01, daté de 1008 (1010 selon l’université de Californie du Sud). Datation : contexte de fouille et écriture pour les amulettes ; écriture et carbone 14 pour Qumrân.",
+  "sources": [
+   "S-403",
+   "S-404",
+   "S-405",
+   "S-406",
+   "S-407",
+   "S-050"
+  ]
+ },
+ "dependances": "La Torah est comptée ici, une seule fois. C-03 (Segond) et C-05 (Rabbinat) en sont des traductions : elles n’ajoutent aucun témoin. La Septante (C-04) traduit un texte hébreu parfois différent : elle aide à connaître le texte, pas les faits racontés. Le Nouveau Testament (C-02) cite ces livres, souvent d’après la Septante. Les livres se citent et se complètent entre eux (Chroniques reprend Samuel et Rois). Une concordance entre ces textes n’est donc pas une confirmation indépendante.",
+ "manques": "Texte d’un seul manuscrit médiéval, pas une édition critique : les variantes de Qumrân et de la Septante n’y sont pas. Néhémie 7.68 (chevaux et mulets), présent dans C-03, n’y est pas. Quand la tradition écrit un mot et en lit un autre (ketiv et qeré), le mot écrit est dans le texte et le mot lu dans une note, non comptée. Le dépôt dit que l’analyse des mots est encore en cours. Écart d’un ou deux ans entre les sources sur la date du codex de Leningrad, non tranché ici.",
+ "autres_sources": [
+  "S-408"
+ ]
+}

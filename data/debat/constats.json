@@ -1,0 +1,3042 @@
+[
+ {
+  "id": "JU-01",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Le rouleau d'En-Gedi, daté 210-390 à 88,9 %, est identique au codex de Leningrad sur 18 lignes complètes et 17 partielles.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Chiffres retrouvés. Le témoin se limite à Lévitique 1-2, deux colonnes. Yardeni le place à la fin du Ier siècle ou au début du IIe ; Longacre conteste cette analyse.",
+  "sources": [
+   "S-1005"
+  ]
+ },
+ {
+  "id": "JU-01",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Hors de Qumrân, les rouleaux du désert de Judée portent le même texte consonantique que les codex médiévaux.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Tov dit « virtually identical », non « même ». Il admet jusqu'à deux pour cent de mots différents, écart comparable à celui des manuscrits médiévaux entre eux. Il estime que nous n'avons qu'environ cinq pour cent du texte proto-massorétique.",
+  "sources": [
+   "S-1006",
+   "S-1315"
+  ]
+ },
+ {
+  "id": "JU-01",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "En Deutéronome 32,8, 4Q37 lit « fils de Dieu », la Septante l'appuie, et Tov parle de « correction » massorétique.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "La transcription de 4Q37 porte « bené elohim ». Tov écrit « MT correction » en note, et dit que la tradition grecque ancienne s'oppose au texte reçu. Le corps de son article n'est pas affiché. C'est une reconstruction savante, non un fait constaté.",
+  "sources": [
+   "S-1002",
+   "S-1271",
+   "S-1272"
+  ]
+ },
+ {
+  "id": "JU-01",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Selon Tov, un Lévitique de Massada s'accorde avec le codex de Leningrad jusque dans l'orthographe.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Il s'agit de MasLev b. Tov cite des graphies défectives communes en Lévitique 9. La même note signale un écart : ce rouleau écrit « hou » là où le texte reçu garde une forme anormale.",
+  "sources": [
+   "S-1006"
+  ]
+ },
+ {
+  "id": "JU-02",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Selon la Stanford Encyclopedia, le Nouveau Testament ne contient aucune doctrine trinitaire explicite ; elle n'est pleinement affirmée que vers la fin de la controverse arienne.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les deux phrases sont dans l'article. Il ajoute que beaucoup de théologiens jugent la doctrine déductible du Nouveau Testament, ce que le dossier signale aussi.",
+  "sources": [
+   "S-1018"
+  ]
+ },
+ {
+  "id": "JU-02",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Maïmonide fonde l'unité sans corps sur la Torah ; le Raavad objecte que des hommes « plus grands et meilleurs » ont cru le contraire.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "Les deux textes sont retrouvés. Le Raavad refuse le mot hérétique et cite des hommes « plus grands et meilleurs que lui », trompés par des versets et surtout par des récits rabbiniques. L'incorporalité n'était donc pas unanime.",
+  "sources": [
+   "S-1019",
+   "S-1316",
+   "S-1317"
+  ]
+ },
+ {
+  "id": "JU-02",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "La formule reçue de Deutéronome 32,8 a probablement été retouchée ; la phrase « sans avoir à corriger sa source » est donc démentie.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Tov soutient cette retouche. Elle porte sur 32,8, non sur les versets cités par l'argument (4,15 ; 4,35 ; 6,4). La défense a retiré la phrase.",
+  "sources": [
+   "S-1271",
+   "S-1002"
+  ]
+ },
+ {
+  "id": "JU-03",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Des copies antérieures à 70 existent de la promesse de Jérémie et du Lévitique.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Dans 2Q13, « de toi je ne ferai pas extermination » est entièrement restitué. Lévitique 26,44 n'est retrouvé que cité, avec lacunes, en 4Q463. Jérémie 31,36 n'a pas été retrouvé dans ce jeu de rouleaux. L'antériorité reste probable, mais moins directement attestée.",
+  "sources": [
+   "S-1002",
+   "S-1022"
+  ]
+ },
+ {
+  "id": "JU-03",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Pew estime les juifs à près de 15 millions en 2020, contre 16,6 millions en 1939, dont 46 % au Moyen-Orient et en Afrique du Nord.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les trois chiffres figurent dans l'étude du 9 juin 2025. La hausse mondiale est de 6 % entre 2010 et 2020.",
+  "sources": [
+   "S-1026"
+  ]
+ },
+ {
+  "id": "JU-03",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "L'oracle promet aussi que nul ne troublera Jacob et annonce la fin de toutes les nations de sa dispersion.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "L'hébreu de 46,27-28 porte bien les deux annonces, avec le même mot « kalah » pour les nations et pour Israël. 46,26 annonce que l'Égypte sera de nouveau habitée. La défense l'accorde.",
+  "sources": [
+   "S-1001"
+  ]
+ },
+ {
+  "id": "JU-04",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Selon Maïmonide, s'il meurt sans avoir réussi, ce n'était pas le Messie.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "La phrase manque dans l'édition citée (S-1032). Elle figure dans la version non censurée de Rois 11,4 : s'il échoue ou s'il est tué, il n'est pas le promis. Le passage fut supprimé de la plupart des éditions après 1574.",
+  "sources": [
+   "S-1032",
+   "S-1033",
+   "S-1318"
+  ]
+ },
+ {
+  "id": "JU-04",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Rabbi Akiva et les sages tinrent Bar Kokhba pour le Messie jusqu'à sa mort, puis l'échec a tranché.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Maïmonide le dit bien. Mais les sources antérieures divergent : dans le Talmud de Jérusalem, Yohanan ben Torta contredit aussitôt Akiva. En Sanhédrin 93b, les sages l'éprouvent et le rejettent avant sa mort.",
+  "sources": [
+   "S-1033",
+   "S-1319",
+   "S-1300"
+  ]
+ },
+ {
+  "id": "JU-04",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Soukka 52a parle d'un Messie fils de Joseph tué ; Sanhédrin 98a oppose une venue avec les nuées et une venue humble sur un âne.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les deux passages sont lus. En Soukka 52a, c'est un avis sur deux : l'autre y voit la mort du mauvais penchant. La suite de la page parle toutefois encore du fils de Joseph « qui fut tué ».",
+  "sources": [
+   "S-1273",
+   "S-1274"
+  ]
+ },
+ {
+  "id": "JU-04",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "En Sanhédrin 93b, les sages éprouvent Bar Koziva par Isaïe 11,3-4 ; il échoue. Sanhédrin 98b applique Isaïe 53,4 à un Messie malade.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les deux textes disent cela. L'épreuve de 93b porte sur le don de juger « à l'odeur », non sur la paix universelle ni sur le Temple. Elle ne montre donc pas l'ancienneté du critère de Maïmonide lui-même.",
+  "sources": [
+   "S-1300",
+   "S-1094"
+  ]
+ },
+ {
+  "id": "JU-05",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Les annales de Sennachérib notent 30 talents d'or, 46 villes prises, Ézéchias enfermé, sans revendiquer la prise de Jérusalem.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Tout est retrouvé, avec 800 talents d'argent contre 300 en 2 Rois. Autre écart, non signalé : l'annale place l'envoi à Ninive après le départ du roi, alors que 2 Rois 18,14 place l'accord à Lakish.",
+  "sources": [
+   "S-1040",
+   "S-1041",
+   "S-1001"
+  ]
+ },
+ {
+  "id": "JU-05",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Des tablettes de Babylone attribuent des rations à Joiakin, roi de Juda, et à ses cinq fils.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Confirmé par deux pages. L'une donne environ 595-570, l'autre environ 592 avant notre ère. Le dossier signale bien que la faveur de 2 Rois 25,27, en la 37e année d'exil, est plus tardive.",
+  "sources": [
+   "S-1042",
+   "S-1320"
+  ]
+ },
+ {
+  "id": "JU-05",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "2 Rois 18 place huit ans entre la chute de Samarie et Sennachérib ; les dates admises en donnent environ vingt et un.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "18,10 donne l'an 6, 18,13 l'an 14. La page « Hezekiah » donne environ 722 et 701, et rapporte l'hypothèse d'une corégence avec Achaz.",
+  "sources": [
+   "S-1001",
+   "S-1283"
+  ]
+ },
+ {
+  "id": "JU-06",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Les rouleaux de Ketef Hinnom, trouvés en 1979, datent d'environ 600 avant notre ère et portent une forme courte de Nombres 6,24-26.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Date, lieu et texte de KH2 sont retrouvés, avec les deux omissions signalées. Renz et Röllig n'excluaient pas le IIIe ou IIe siècle. Pitard rappelle que cela ne prouve pas l'existence du livre des Nombres.",
+  "sources": [
+   "S-1045"
+  ]
+ },
+ {
+  "id": "JU-06",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "À Kuntillet Ajrud, une bénédiction plus ancienne joint les verbes bénir et garder à « Yahweh de Teman et son Ashérah ».",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "L'inscription 3.6 porte « ybrk wyšmrk » et « wlʾšrth ». La datation va de la fin du Xe siècle à la fin du VIIIe selon les auteurs, avec environ 801 chez Meshel. « Asherah » peut désigner un objet cultuel.",
+  "sources": [
+   "S-1291"
+  ]
+ },
+ {
+  "id": "JU-06",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "À Ketef Hinnom, les parties lisibles joignent la bénédiction au seul nom de YHWH ; 2 Rois avoue l'image d'Ashérah au Temple.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Dans KH1 et KH2, aucun autre nom divin n'est lisible, mais les deux textes sont brisés en haut et en bas. 2 Rois 21,7 et 23,6 disent bien ce que la défense rapporte.",
+  "sources": [
+   "S-1045",
+   "S-1001"
+  ]
+ },
+ {
+  "id": "JU-07",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "En Pessahim 94b, Rabbi juge l'avis des nations sur le soleil nocturne plus vraisemblable que celui des sages d'Israël.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le texte le dit, avec l'argument des sources tièdes la nuit. Le titre du dossier va plus loin (« avaient raison ») : Rabbi dit seulement que leurs paroles « paraissent » préférables.",
+  "sources": [
+   "S-1053"
+  ]
+ },
+ {
+  "id": "JU-07",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Dans le Guide II, 8, Maïmonide dit que les sages ont abandonné leur théorie astronomique pour celle d'autrui.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "La citation est juste, mais elle vise la sphère fixe et le mouvement des étoiles, non la course du soleil. Or, sur la sphère, Rabbi oppose en Pessahim 94b une réfutation aux nations. Le dossier ne le précise pas.",
+  "sources": [
+   "S-1057",
+   "S-1053"
+  ]
+ },
+ {
+  "id": "JU-07",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "La phrase « ont vaincu les sages d'Israël » ne figure pas dans l'hébreu actuel de Pessahim 94b.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Recherche refaite dans le texte hébreu de Sefaria : aucune forme de ce verbe. Seule cette édition a été contrôlée, non les manuscrits. Des médiévaux comme Rabbénou Tam parlent aussi d'une victoire des nations.",
+  "sources": [
+   "S-1275",
+   "S-1301"
+  ]
+ },
+ {
+  "id": "JU-07",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Rabbénou Tam, cité par la Chita Mekoubetset, dit que les nations ont vaincu, mais que la vérité est avec les sages d'Israël.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "L'hébreu le dit : victoire « en arguments », mais « la vérité est comme les sages d'Israël ». Ce témoin affaiblit l'idée d'une soumission aux faits. L'objection de Rav Aha bar Yaakov est aussi retrouvée.",
+  "sources": [
+   "S-1301",
+   "S-1053"
+  ]
+ },
+ {
+  "id": "JU-08",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Dans l'essai de Carlson (Nature, 1985), 28 astrologues n'ont pas fait mieux que le hasard en double aveugle.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "C'est la conclusion publiée. Ertel a refait le calcul en 2009 : p = 0,054 et p = 0,04, soit un écart marginal. Il juge cela insuffisant pour valider l'astrologie. D'autres essais, plus larges, sont négatifs.",
+  "sources": [
+   "S-1062",
+   "S-1321",
+   "S-1322"
+  ]
+ },
+ {
+  "id": "JU-08",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Maïmonide interdit les jours favorables fondés sur l'astrologie et déclare ces pratiques fausses et vaines.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le chapitre 11 prévoit des coups pour qui agit selon un calcul astrologique. Sa fin parle de « falsehood and lies », puis de « emptiness and vanity ».",
+  "sources": [
+   "S-1061"
+  ]
+ },
+ {
+  "id": "JU-08",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Le Choulhan Aroukh garde l'usage de ne rien commencer le lundi ni le mercredi, et de se marier à la lune croissante ; Rema tient compte du mazzal.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Yoré Déa 179,2 et sa glose le disent. L'attaque omet pourtant 179,1, qui interdit de consulter ceux qui lisent les étoiles, et la fin de la glose, qui déconseille d'enquêter. La défense corrige cela exactement.",
+  "sources": [
+   "S-1285",
+   "S-1303"
+  ]
+ },
+ {
+  "id": "JU-09",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Yevamot 64b rapporte quatre sœurs de Sepphoris, trois fils morts, et l'ordre de ne pas circoncire à la quatrième.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Récit et règle « des sœurs établissent une présomption » sont retrouvés dans deux traductions et en hébreu. L'incident est rapporté par Rabbi Yohanan, donc de seconde main.",
+  "sources": [
+   "S-1069",
+   "S-1323"
+  ]
+ },
+ {
+  "id": "JU-09",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Le passage ne parle pas de saignement et ne donne pas de cause.",
+  "constat": "faux",
+  "essentiel": false,
+  "explication": "Un peu plus loin, la même page explique les morts par le sang : il y a des familles au sang « lâche » et d'autres au sang qui tient. Le Soncino traduit « bleed profusely ». Cette erreur dessert l'argument, qui en sort plus fort.",
+  "sources": [
+   "S-1069",
+   "S-1323"
+  ]
+ },
+ {
+  "id": "JU-09",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Le saignement n'est pas nommé dans Yevamot 64b ; Rava étend la règle aux familles d'épileptiques.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "L'extension aux épileptiques est exacte. Mais HI reprend sans la contrôler l'erreur du dossier : la page parle bien du sang des familles à propos de la circoncision.",
+  "sources": [
+   "S-1069",
+   "S-1323"
+  ]
+ },
+ {
+  "id": "JU-09",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Des historiens de la médecine y voient la plus ancienne description connue de l'hémophilie, bien avant Otto en 1803.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Nilsson (1994) l'écrit, et Haematologica (2026) situe ici la plus ancienne mention d'une hémophilie héréditaire. Cet article propose pourtant Exode 4 comme témoin plus ancien, thèse que le dossier écarte. Cela reste un diagnostic rétrospectif.",
+  "sources": [
+   "S-1071",
+   "S-1072"
+  ]
+ },
+ {
+  "id": "Q-CH-JU",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Lévitique 16,34 appelle « loi perpétuelle » l'expiation annuelle ; Yohanan ben Zakkaï déclare la bonté aussi efficace, par Osée 6,6.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "L'hébreu porte « ḥuqqat olam ». Avot de-Rabbi Natan 4,5 dit « another means of atonement which is as effective ». C'est un récit rabbinique, non une archive du Ier siècle.",
+  "sources": [
+   "S-1001",
+   "S-1282"
+  ]
+ },
+ {
+  "id": "Q-CH-JU",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Rien n'a été remplacé : le sacrifice est suspendu, et Maïmonide attend son retour (Rois 11,1).",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Rois 11,1 attend bien les sacrifices. Mais Repentir 1,3, source de la défense, dit que sans autel il ne reste que la repentance, qui expie toutes les fautes. Un moyen de substitution est donc admis en attendant.",
+  "sources": [
+   "S-1305",
+   "S-1306",
+   "S-1282"
+  ]
+ },
+ {
+  "id": "Q-IS-JU",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Le Talmud avoue des oublis : trois mille règles au deuil de Moïse (Temoura 16a), la Torah rétablie par Ezra puis Hillel (Soukka 20a).",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les deux passages sont lus. Radak attribue aussi l'oubli aux cinquante-cinq ans de Manassé. Temoura 16a ajoute qu'Othniel restaura des règles par son raisonnement.",
+  "sources": [
+   "S-1307",
+   "S-1308",
+   "S-1309"
+  ]
+ },
+ {
+  "id": "Q-HI-JU",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Megillah 9b rapporte l'ajout de « pour éclairer », de peur qu'on lise un culte permis aux nations.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "L'ajout est dans le Talmud. Le motif ne l'est pas : il vient de la glose explicative de l'édition moderne, hors du texte traduit. Cette lecture reste plausible et rejoint la seconde explication de Rashi.",
+  "sources": [
+   "S-1296",
+   "S-1324",
+   "S-1312"
+  ]
+ },
+ {
+  "id": "Q-HI-JU",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Rashbam écrit que, selon le sens simple, Dieu a laissé les astres aux peuples pour les servir ; le Sifré 148 répond par Deutéronome 29,25.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les deux textes hébreux disent cela. 29,25 vise bien des Israélites qui servent d'autres dieux : la défense signale elle-même que cette réponse est fragile.",
+  "sources": [
+   "S-1311",
+   "S-1313",
+   "S-1001"
+  ]
+ },
+ {
+  "id": "CH-01",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "La plupart des spécialistes jugent la formule de 1 Co 15 antérieure à la lettre, même Lüdemann, qui nie la résurrection corporelle.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "La page donne : Jesus Seminar deux ou trois ans, Koester cinq ans au plus, Lüdemann deux ans. Marxsen la croit tardive, Ehrman doute de ces chiffres. La date ancienne est admise bien au-delà des croyants.",
+  "sources": [
+   "S-1077",
+   "S-1078"
+  ]
+ },
+ {
+  "id": "CH-01",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Paul emploie le même verbe en Galates 1,12 (« d'aucun homme ») et dit « reçu du Seigneur » en 1 Co 11,23.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Parelabon figure bien en Ga 1,12, en 1 Co 11,23 et en 1 Co 15,3. Paul ne nomme nulle part Céphas ou Jacques comme source de la liste. Le dossier cite pourtant Ga 1,12 sous CH-06.",
+  "sources": [
+   "S-1074"
+  ]
+ },
+ {
+  "id": "CH-01",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "1 Co 15,1 emploie ce verbe pour ce que les Corinthiens ont reçu de Paul ; historēsai (Ga 1,18) est rendu par une visite faite pour s'informer.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Parelabete figure en 15,1. Le LSJ donne « visit a person for the purpose of inquiry » et cite Ga 1,18. L'accord avec les autres apôtres est affirmé par Paul seul (15,11 ; Ga 2,9).",
+  "sources": [
+   "S-1074",
+   "S-1325"
+  ]
+ },
+ {
+  "id": "CH-02",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Layman juge qu'une personne éternellement solitaire ne serait pas parfaitement aimante ; Lebens et Tuggy répondent par le trait de caractère.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "L'article de Stanford rapporte les deux positions. Layman parle d'une « plausibilité considérable », non d'une preuve. L'objection de Lebens et Tuggy vise nommément Swinburne et « de tels arguments ».",
+  "sources": [
+   "S-1091"
+  ]
+ },
+ {
+  "id": "CH-02",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Éphésiens 1,4 emploie pro katabolēs kosmou pour des croyants choisis par Dieu, comme Jean 17,24 pour l'amour du Fils.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "L'expression grecque est identique dans les deux versets. On la trouve aussi en 1 Pierre 1,20, au sujet du Christ « connu d'avance ». L'expression seule ne prouve donc pas une existence éternelle.",
+  "sources": [
+   "S-1003"
+  ]
+ },
+ {
+  "id": "CH-02",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Le dossier tait 2 Thessaloniciens 1,7-9 (« ruine éternelle ») et Gītā 9,30-31, où même le grand pécheur dévot ne périt pas.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "Les deux passages disent bien cela : olethron aiōnion en 2 Th 1,9 ; « na me bhaktaḥ praṇaśyati » en Gītā 9,31. Aucun des deux n'est cité sous CH-02. La défense retire la comparaison.",
+  "sources": [
+   "S-1003",
+   "S-1218"
+  ]
+ },
+ {
+  "id": "CH-02",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Jean 17,5 parle d'une gloire que Jésus « avait » auprès du Père avant que le monde fût.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le grec porte eichon, « j'avais », avec « avant que le monde fût, auprès de toi ». Le texte met en scène deux personnes, non trois, ce que la défense dit elle-même.",
+  "sources": [
+   "S-1003"
+  ]
+ },
+ {
+  "id": "CH-03",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Le grand rouleau d'Isaïe, antérieur à notre ère, contient tout le chapitre 53, colonne 44 ; trois rouleaux y lisent « lumière » en 53,11.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Colonne 44 relue en entier dans la transcription. Dates : 150-100 par l'écriture, 356-103 par le carbone 14. Meade cite 1QIsa-a, 1QIsa-b, 4QIsa-d et la Septante pour « lumière ».",
+  "sources": [
+   "S-1002",
+   "S-1023",
+   "S-1093"
+  ]
+ },
+ {
+  "id": "CH-03",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Origène rapporte une lecture juive collective ; Rachi lit Israël souffrant pour les nations ; Sanhédrin 98b relie 53,4 au nom du Messie.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les trois textes disent cela. Dans le Talmud, ce nom vient après d'autres. Rachi écrit que les nations sont expiées par la souffrance d'Israël. L'idée de souffrance pour autrui est donc commune.",
+  "sources": [
+   "S-1094",
+   "S-1095",
+   "S-1096"
+  ]
+ },
+ {
+  "id": "CH-03",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Isaïe nomme Israël ou Jacob « mon serviteur » avant le poème : 41,8 ; 44,1-2 ; 44,21 ; 45,4 ; 48,20.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les cinq références ont été relues : toutes portent sur Jacob ou Israël. En 48,20, le texte dit « son serviteur Jacob ». Le dossier d'ouverture ne citait que 49,3.",
+  "sources": [
+   "S-1075",
+   "S-1076"
+  ]
+ },
+ {
+  "id": "CH-03",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Origène presse ses interlocuteurs juifs avec « conduit à la mort », mots absents de l'hébreu massorétique.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Contre Celse 1,55 dit que cette phrase les embarrassait le plus. L'hébreu a nega lamo, « le coup est pour lui » ou « pour eux ». Le rouleau 1QIsa-a n'a pas « à la mort » non plus.",
+  "sources": [
+   "S-1095",
+   "S-1075",
+   "S-1002"
+  ]
+ },
+ {
+  "id": "CH-03",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Dans tous les autres emplois des chapitres 40 à 66, ʿammi désigne Israël, dont trois fois en 52,4.5.6.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Recherche faite dans l'hébreu : quatorze autres versets, tous sur Israël. Nuance : presque partout, Dieu parle, directement ou par son prophète. En 53,8, le locuteur reste discuté ; le compte ne le tranche pas seul.",
+  "sources": [
+   "S-1075"
+  ]
+ },
+ {
+  "id": "CH-04",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "En 2020 : 2,3 milliards de chrétiens, 28,8 % de l'humanité, majoritaires dans 120 pays et territoires, contre 53 pour les musulmans.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Tous ces chiffres figurent chez Pew, avec la baisse de 1,8 point. La même page donne une hausse de 1,8 point pour les musulmans, à 25,6 %, que le dossier ne mentionne pas.",
+  "sources": [
+   "S-1103"
+  ]
+ },
+ {
+  "id": "CH-04",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Isaïe 49,6 donne deux tâches au serviteur, et Actes 13,47 présente le verset comme un ordre reçu par Paul et Barnabé.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le verset parle d'abord de relever les tribus de Jacob. Actes 13,47 dit : « ainsi nous l'a ordonné le Seigneur ». Une application voulue par les missionnaires affaiblit l'idée de « promesse risquée », que la défense retire.",
+  "sources": [
+   "S-1001",
+   "S-1074"
+  ]
+ },
+ {
+  "id": "CH-04",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Maïmonide n'atteste pas un accomplissement : il écrit que ces peuples reconnaîtront avoir reçu un « faux héritage ».",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Rois 11 dit les deux choses : la Torah et l'idée du Messie ont atteint les îles lointaines, et les nations reconnaîtront un « false heritage ». Jésus et « l'Ismaélite » préparent seulement la voie.",
+  "sources": [
+   "S-1104"
+  ]
+ },
+ {
+  "id": "CH-05",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "La crucifixion fait l'objet d'un accord quasi universel ; Tacite (vers 116) la rapporte et le passage est tenu pour authentique.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les deux pages le disent, avec la réserve que les détails sont discutés et que Tacite ne donne pas sa source. Dates les plus proposées : 7 avril 30 et 3 avril 33.",
+  "sources": [
+   "S-1105",
+   "S-1106"
+  ]
+ },
+ {
+  "id": "CH-05",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Josèphe : texte retouché, mais noyau authentique selon l'avis général depuis la fin du XXe siècle ; mention de Jacques largement admise.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "La page emploie presque ces mots : « general consensus » sur un « authentic nucleus ». Elle ajoute que la nature et l'étendue exactes de ce noyau restent discutées.",
+  "sources": [
+   "S-1107"
+  ]
+ },
+ {
+  "id": "CH-05",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "La négation musulmane arrive environ six siècles plus tard, « sans source ancienne indépendante qui l'appuie ».",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Irénée, au IIe siècle, attribue déjà à Basilide l'idée que Simon de Cyrène fut crucifié à la place de Jésus. Ce n'est pas un témoignage historique, mais la négation est plus ancienne. Le dossier l'admet dans ses divergences.",
+  "sources": [
+   "S-1329",
+   "S-1330"
+  ]
+ },
+ {
+  "id": "CH-05",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Sanhédrin 43a parle de lapidation et d'un tribunal juif : ce n'est pas un second témoin de Pilate.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "La baraïta dit : pendu la veille de Pâque, après annonce d'une lapidation. Pilate et les Romains n'y sont pas cités comme juges. Le dossier chrétien le signalait déjà.",
+  "sources": [
+   "S-1108"
+  ]
+ },
+ {
+  "id": "CH-06",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Paul écrit entre 53 et 57, nomme Céphas et Jacques, qu'il a rencontrés, et dit que la plupart des cinq cents vivent encore.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "1 Co 15,5-7 et Ga 1,18-19 le disent. Ware (2014) traite bien 15,3-5 comme prépaulinien ; seul son résumé est accessible. Ces textes établissent une affirmation ancienne, non l'événement lui-même.",
+  "sources": [
+   "S-1003",
+   "S-1077",
+   "S-1113"
+  ]
+ },
+ {
+  "id": "CH-06",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Des exégètes voient dans les cinq cents, groupe anonyme, un ajout de Paul à la formule.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "La page cite Fitzmyer, à la suite de Murphy-O'Connor. Elle ajoute que ces deux auteurs et Dodd y lisent une affirmation vérifiable à l'époque. Un ajout de Paul ne veut donc pas dire une invention.",
+  "sources": [
+   "S-1078"
+  ]
+ },
+ {
+  "id": "CH-06",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Paul emploie ôphthê pour lui-même comme pour Céphas, et les Actes parlent pour lui d'une « vision céleste ».",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Vérifié en 1 Co 15,5-8 et Ac 26,19. Fait omis : selon la même page, Collins et Fitzmyer comprennent ôphthê comme une apparition objective ; Wright le juge ambigu.",
+  "sources": [
+   "S-1003",
+   "S-1078"
+  ]
+ },
+ {
+  "id": "CH-06",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "« Optasia est le mot de Luc, non de Paul. »",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "En Actes 26,19, c'est bien Luc qui écrit. Mais Paul emploie lui-même ce mot en 2 Corinthiens 12,1 : « visions (optasias) et révélations du Seigneur ». Il ne l'y relie pas à l'apparition de 1 Co 15,8.",
+  "sources": [
+   "S-1003"
+  ]
+ },
+ {
+  "id": "CH-07",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Test de Pune (2008) : 27 astrologues, 40 horoscopes chacun, 17,25 bonnes réponses en moyenne contre 20 ; une institution, 102 sur 200.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Chiffres exacts. L'écart avec 20 n'est pas significatif : c'est le hasard. Le test portait sur une seule tâche, distinguer des personnes brillantes de personnes handicapées mentales. Il ne teste pas toute l'astrologie.",
+  "sources": [
+   "S-1119"
+  ]
+ },
+ {
+  "id": "CH-07",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "La Didachè interdit d'être astrologue, et Augustin oppose à l'astrologie les vies différentes des jumeaux.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Didachè 3 : « neither an enchanter, nor an astrologer ». Cité de Dieu V, 1-6 développe longuement l'argument des jumeaux. Les deux textes disent ce que le dossier leur prête.",
+  "sources": [
+   "S-1117",
+   "S-1118"
+  ]
+ },
+ {
+  "id": "CH-07",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Augustin (V, 7) admet que les astrologues donnent « très souvent » des réponses étonnantes et les attribue à des esprits mauvais.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Le fond est exact et le dossier l'avait tu. Mais la traduction citée dit « very many wonderful answers », de très nombreuses réponses, non « très souvent ». La défense cite correctement ce passage.",
+  "sources": [
+   "S-1118"
+  ]
+ },
+ {
+  "id": "CH-07",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Le jyotisha védique servait d'abord à compter le temps ; l'horoscope vient surtout des Grecs.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Le Vedanga Jyotisha décrit bien un calendrier. L'origine grecque de l'horoscope indien est soutenue par des savants, mais la page la dit très débattue : d'autres défendent un développement indépendant. La défense l'accepte sans cette réserve.",
+  "sources": [
+   "S-1332",
+   "S-1333"
+  ]
+ },
+ {
+  "id": "CH-07",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Augustin admet une influence des astres sur les corps (V, 6) et dit que l'art des horoscopes « en réalité n'a pas d'existence » (V, 7).",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les deux passages ont été relus. En V, 6, il juge « pas tout à fait absurde » une influence sur les seuls corps, avec les saisons et les marées en exemple, mais refuse qu'elle s'étende à la volonté.",
+  "sources": [
+   "S-1118"
+  ]
+ },
+ {
+  "id": "CH-08",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "La foi chrétienne « a fait naître l'hôpital public » ; Cilliers et Retief renvoient aux chrétiens pour l'origine de l'hôpital moderne.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "La citation est exacte, Ferngren va dans le même sens. Mais le même résumé signale des établissements de soins en Inde dès le Ve siècle avant notre ère. Le titre est trop large ; la défense le corrige.",
+  "sources": [
+   "S-1127",
+   "S-1128"
+  ]
+ },
+ {
+  "id": "CH-08",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "La Basiliade, vers 372, est reliée par une étude de 2024 à Matthieu 25,35-40.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "L'article le dit nettement. Mais il ajoute que, faute de données, l'établissement ne peut être classé comme hôpital au sens moderne : soins de base, lits, repas, médecins. Le dossier signale seulement un débat.",
+  "sources": [
+   "S-1129"
+  ]
+ },
+ {
+  "id": "CH-08",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "L'empereur Julien écrit que les Galiléens soutiennent « non seulement leurs pauvres mais aussi les nôtres ».",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "La phrase est bien dans la lettre à Arsacius. Mais son authenticité est discutée : Van Nuffelen (2002) la juge fausse ; Bouffartigue (2005) et Aceto (2008) la défendent. Le dossier ne le dit pas.",
+  "sources": [
+   "S-1131",
+   "S-1331"
+  ]
+ },
+ {
+  "id": "CH-08",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "L'édit sur roc II d'Ashoka atteste des soins pour hommes et animaux, dans l'empire et chez ses voisins, six siècles avant Basile.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Traduction Hultzsch relue : deux sortes de traitements « établis » partout, plantes importées et plantées. C'est la parole officielle du roi. L'édit ne décrit aucun bâtiment, ce que l'attaque reconnaît.",
+  "sources": [
+   "S-1292"
+  ]
+ },
+ {
+  "id": "CH-08",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Le résumé de Cilliers et Retief parle de soins « institutionalised » en Inde dès le Ve siècle avant notre ère.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Le texte dit plus : « institutionalised health care facilities », donc des établissements de soins. Le mot compte, car la défense insiste ensuite sur l'absence de bâtiment dans l'édit. L'attaque l'omettait aussi.",
+  "sources": [
+   "S-1127"
+  ]
+ },
+ {
+  "id": "CH-09",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "À Béthesda, les fouilles ont montré deux bassins séparés par un mur, d'où cinq portiques, jadis tenus pour une création littéraire.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Biblical Archaeology Society le dit. Un article de 2025 (New Testament Studies) décrit aussi quatre portiques autour et un cinquième sur le barrage. Il attribue l'ensemble à Hérode, avant 70.",
+  "sources": [
+   "S-1136",
+   "S-1334"
+  ]
+ },
+ {
+  "id": "CH-09",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "La pierre de Pilate (juin 1961) porte son nom et son titre ; le talon de Yehohanan est percé d'un clou de 11,5 cm.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les deux notices le confirment, avec la restitution partielle de l'inscription. Zias et Sekeles pensent que les bras étaient liés. Ces objets confirment un cadre, non un épisode des Évangiles.",
+  "sources": [
+   "S-1139",
+   "S-1140"
+  ]
+ },
+ {
+  "id": "CH-09",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Luc place son récit sous Hérode mais date la naissance par le recensement de Quirinius, de l'an 6, après la mort d'Hérode.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Luc 1,5 et 2,2 relus. La page dit que la plupart des spécialistes critiques y voient une erreur et que les défenses invoquent des affirmations non prouvées. Sanders la juge assez légère pour un auteur ancien.",
+  "sources": [
+   "S-1003",
+   "S-1260"
+  ]
+ },
+ {
+  "id": "CH-09",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Même la conférence des évêques catholiques des États-Unis juge infructueux les essais de conciliation sur Quirinius.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "La page l'écrit : ces essais « have proved unsuccessful », et Luc a pu joindre naissance et recensement pour des raisons théologiques. Le document des évêques lui-même n'a pas été ouvert.",
+  "sources": [
+   "S-1260"
+  ]
+ },
+ {
+  "id": "Q-JU-CH",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Blomberg, Carson, France et Hagner limitent « tout cela » à la ruine du Temple, dans le parallèle de Matthieu.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "La page le dit pour Matthieu 24,34. Elle cite aussi Davies et Allison, Hare et Maddox, qui incluent la venue dans « tout cela », et Luz, pour qui Jésus s'est trompé. Aucun accord général n'est indiqué.",
+  "sources": [
+   "S-1326"
+  ]
+ },
+ {
+  "id": "Q-IS-CH",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Augustin expliquait Marc 13,32 comme un refus de révéler l'heure, non comme une vraie ignorance.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "La Trinité I, 12 dit que le Fils « ignore » au sens où il ne fait pas savoir l'heure à ses disciples. Cette lecture diffère de l'explication par la nature humaine : la tradition n'est pas unanime.",
+  "sources": [
+   "S-1328"
+  ]
+ },
+ {
+  "id": "Q-HI-CH",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Hays et Keener proposent une venue liée à la repentance, sur le modèle prophétique.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "La page le dit : venue conditionnée à la repentance d'Israël. Elle ajoute que Keener voit aussi en Marc 9,1 et 13,33 l'annonce d'une venue imminente. Leur solution suppose donc une attente proche non réalisée.",
+  "sources": [
+   "S-1327"
+  ]
+ },
+ {
+  "id": "IS-01",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Van Putten (2019) : dans 14 manuscrits anciens, niʿmat garde la même orthographe aux mêmes endroits, d'où un archétype écrit unique, difficilement bien postérieur à Uthman.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "L'article dit bien « 14 early Quranic manuscripts », « single written archetype » et « highly unlikely » que l'archétype soit bien plus tardif qu'Uthman. Il ajoute que tous les manuscrits connus, sauf le palimpseste de Sanaa, sont de type uthmanien.",
+  "sources": [
+   "S-1145"
+  ]
+ },
+ {
+  "id": "IS-01",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "« Des savants comme Sinai ont défendu une clôture vers 700 » (limite reconnue du dossier).",
+  "constat": "faux",
+  "essentiel": false,
+  "explication": "Sinai décrit ce modèle pour le discuter. Il conclut que la date traditionnelle, 650 ou avant, doit rester l'hypothèse par défaut, sauf certains traits d'orthographe. Van Putten parle de sa « defence of the traditional date », avec une réserve sur certaines parties. L'erreur dessert le dossier lui-même.",
+  "sources": [
+   "S-1346",
+   "S-1347",
+   "S-1145"
+  ]
+ },
+ {
+  "id": "IS-01",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Birmingham : parchemin daté de 568 à 645 à 95,4 % ; le test date la peau, pas l'encre ; des spécialistes placent l'écriture plus tard.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "Chiffres retrouvés. La page cite des avis pour l'époque d'Uthman ou des Omeyyades, et un rapprochement d'écriture avec des corans de la fin du VIIe ou du début du VIIIe siècle.",
+  "sources": [
+   "S-1080"
+  ]
+ },
+ {
+  "id": "IS-01",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Bukhari 4987 : Uthman craint les désaccords, envoie des copies, fait brûler les autres. Les sept lectures sont choisies par Ibn Mujahid, mort en 936.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le hadith dit cela, mais la crainte est d'abord celle de Hudhaifa. Les sept lectures et la date de 936 sont confirmées. La même page dit que certaines lectures diffèrent par le sens, sans changer le message d'ensemble.",
+  "sources": [
+   "S-1293",
+   "S-1294"
+  ]
+ },
+ {
+  "id": "IS-01",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Sanaa a un autre ordre des sourates, mais dans les sourates les versets suivent l'ordre actuel, à deux exceptions près.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Vrai pour le texte inférieur conservé seulement. Une exception est une inversion (20, 31-32), l'autre une omission (9, 85). Le texte inférieur est non uthmanien ; sa date est discutée, Déroche le plaçant dans la seconde moitié du VIIe siècle.",
+  "sources": [
+   "S-1146"
+  ]
+ },
+ {
+  "id": "IS-01",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "« Ce qui est fixé est le rasm, le squelette consonantique, non chaque voyelle. »",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Vrai en gros. Mais van Putten signale des variantes mineures de rasm entre les codex régionaux, et la page sur les lectures compte aussi des différences de rasm. Sinai excepte certains traits d'orthographe. Le squelette est donc presque fixé.",
+  "sources": [
+   "S-1145",
+   "S-1294",
+   "S-1346"
+  ]
+ },
+ {
+  "id": "IS-02",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Stanford : le Nouveau Testament ne contient pas de doctrine trinitaire explicite ; la forme reçue se fixe vers 381.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Phrase retrouvée. L'article ajoute que beaucoup de théologiens l'en déduisent. Il place la pleine affirmation vers la fin de la controverse arienne (325-381). Le dossier rapporte bien cette nuance.",
+  "sources": [
+   "S-1018"
+  ]
+ },
+ {
+  "id": "IS-02",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Van Inwagen, qui défend la cohérence de la Trinité, la dit incohérente si la logique ordinaire de l'identité est correcte.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "La source cite « if the standard logic of identity is correct ». Elle précise qu'il croit à la Trinité sans s'engager sur une version à identité relative. Il présente une cohérence possible, il ne l'adopte pas.",
+  "sources": [
+   "S-1091"
+  ]
+ },
+ {
+  "id": "IS-02",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "L'unicité musulmane « ne demande aucune logique spéciale » (titre : « sans formule à réconcilier »).",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Vrai de l'énoncé coranique, pas de la théologie sunnite classique. Elle emploie la formule « ni Lui, ni autre que Lui », et al-Saffar soustrait Dieu au tiers exclu. La plupart des commentateurs sunnites nient toutefois une violation logique. L'auteur a retiré ce titre.",
+  "sources": [
+   "S-1261"
+  ]
+ },
+ {
+  "id": "IS-02",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Des mutazilites voyaient dans la formule une violation du tiers exclu ; al-Saffar répondit que cette loi ne s'applique pas à Dieu.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Retrouvé presque mot pour mot. L'attaque omet la phrase suivante : pour la plupart des commentateurs sunnites, il n'y a pas violation, car ghayr signifie ici « indépendant de ». Source encyclopédique unique.",
+  "sources": [
+   "S-1261"
+  ]
+ },
+ {
+  "id": "IS-02",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "La plupart des commentateurs sunnites nient la violation logique ; la formule naît d'un débat du IXe siècle.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "La page dit « Most Sunni commentators claimed that there was no violation ». Elle fait commencer cette position avec Ibn Kullab, mort en 855.",
+  "sources": [
+   "S-1261"
+  ]
+ },
+ {
+  "id": "IS-03",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Coran 16,36 ; 10,47 ; 35,24 : un messager ou avertisseur par communauté ; 4,164 : certains non racontés ; 17,15 : pas de châtiment avant un messager.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les cinq versets ont été relus en arabe et disent cela. Ils prouvent ce que le Coran affirme, non que ces envois ont eu lieu, ce que le dossier admet.",
+  "sources": [
+   "S-1004"
+  ]
+ },
+ {
+  "id": "IS-03",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Coran 32,3 et 28,46 parlent d'un peuple sans avertisseur avant Muhammad ; 34,44 le répète.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Relu en arabe. 32,3 et 28,46 emploient la même formule. 34,44 dit que Dieu ne leur a envoyé aucun avertisseur avant lui. Le dossier d'ouverture ne citait pas ces versets.",
+  "sources": [
+   "S-1004"
+  ]
+ },
+ {
+  "id": "IS-03",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Tabari comprend 32,3 des Qurayshites, à qui aucun avertisseur n'était venu avant Muhammad.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Tabari écrit : son peuple, de Quraysh. Il cite Qatada : une communauté à qui aucun avertisseur n'était venu avant Muhammad.",
+  "sources": [
+   "S-1335"
+  ]
+ },
+ {
+  "id": "IS-04",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Damas 613, Jérusalem 614, victoire d'Héraclius à l'automne 622, Ninive 627, fin de la guerre en 628.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Toutes les dates sont retrouvées : départ autour du 4 avril 622, victoire écrasante sur Shahrbaraz à l'automne, Ninive le 12 décembre 627.",
+  "sources": [
+   "S-1160"
+  ]
+ },
+ {
+  "id": "IS-04",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Tesei : avec la datation d'avant 622, l'auteur a deviné juste « par inspiration divine ou par hasard » ; la lecture « ont été vaincus » est l'originale.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Citation fidèle : « by either divine inspiration or chance ». Il place la sourate, selon Nöldeke, dans les dernières années mecquoises. Il juge cependant ces chronologies peu fiables et conclut à une prophétie composée après coup.",
+  "sources": [
+   "S-1161"
+  ]
+ },
+ {
+  "id": "IS-04",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "« Pour esquiver la prédiction, il doit déplacer la date de la sourate. »",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Tesei date bien la sourate après les faits. L'intention d'« esquiver » lui est prêtée : il s'appuie sur des parallèles du VIIe siècle et sur la précision de la description. L'auteur a retiré l'expression.",
+  "sources": [
+   "S-1161"
+  ]
+ },
+ {
+  "id": "IS-04",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Tesei juge « very unlikely » que le verset vise une bataille isolée ; il date par des parallèles avec d'autres prophéties.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "« Very unlikely » est exact. Mais Tesei donne aussi un second motif : la description très exacte de l'issue de la guerre doit la faire prendre pour une prophétie après coup. Les parallèles ne sont pas son seul argument.",
+  "sources": [
+   "S-1161"
+  ]
+ },
+ {
+  "id": "IS-04",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Albani juge faible le récit du pari (3194) et authentique le 3192, où le verset descend après la victoire.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Degrés vérifiés : 3194 « Daif », 3192 « Sahih ». Le 3192 place la révélation après une victoire romaine le jour de Badr. Le dossier signalait la faiblesse du 3193, pas celle du 3194.",
+  "sources": [
+   "S-1165",
+   "S-1163",
+   "S-1164"
+  ]
+ },
+ {
+  "id": "IS-04",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "« La tradition la mieux notée par lui n'est donc pas une prédiction. »",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "L'arabe du 3192 porte ghalabat, « ont vaincu ». Selon Tesei, cette lecture fait aussi du passage une prédiction, celle d'une défaite future des Romains. Ce n'est donc plus la même prédiction, plutôt qu'une absence de prédiction.",
+  "sources": [
+   "S-1336",
+   "S-1161"
+  ]
+ },
+ {
+  "id": "IS-04",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Trois autres critiques jugent bon le 3194 ; l'arabe du 3192 porte ghalabat, variante que Tesei juge secondaire.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Shakir : hasan ; Maarouf : hasan sahih ; Zubair Ali Zai : chaîne hasan. Tirmidhi note que Nasr ibn Ali lisait ghalabat. Tesei dit que cette lecture est restée secondaire et que l'autre doit être tenue pour originale.",
+  "sources": [
+   "S-1163",
+   "S-1336",
+   "S-1161"
+  ]
+ },
+ {
+  "id": "IS-05",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Doctrina Jacobi vers 634 selon la majorité ; chronique de 640 nommant « Muhmd », bataille du 4 février 634, manuscrit unique copié en 724.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Tout est retrouvé, y compris les datations plus tardives d'Anthony, Déroche et Dagron. La Doctrina ne nomme pas le prophète, ce que le dossier laisse voir sans le dire nettement.",
+  "sources": [
+   "S-1171",
+   "S-1172",
+   "S-1173"
+  ]
+ },
+ {
+  "id": "IS-05",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Presque tous les historiens font remonter la Constitution de Médine à l'époque de Mohammed, Crone comprise ; elle n'est connue que par des citations tardives.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "La page dit « Nearly all historians », cite Crone parmi les sceptiques qui l'acceptent, et précise que le texte ne survit que chez Ibn Ishaq (par Ibn Hisham) et Abou Oubayd.",
+  "sources": [
+   "S-1174"
+  ]
+ },
+ {
+  "id": "IS-05",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Dans la Doctrina, le prophète annonce « l'Oint, le Christ » et dit tenir les clés du paradis ; Sebeos lui fait ordonner de prendre la terre d'Abraham.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les trois points sont dans les extraits. Dans la Doctrina, ce sont des propos rapportés par des tiers dans un texte polémique. Aucun des extraits relus ne cite le Coran.",
+  "sources": [
+   "S-1171",
+   "S-1173",
+   "S-1172"
+  ]
+ },
+ {
+  "id": "IS-05",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Chez Sebeos, Mahmet interdit la charogne, le vin, le mensonge et la fornication ; cela recoupe Coran 5,3 ; 5,90 ; 17,32.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "La liste de Sebeos est exactement celle-là, avec l'abandon des « vain cults ». Les trois versets, relus en arabe, portent sur ces interdits. C'est un recoupement de contenu, pas une citation du Coran.",
+  "sources": [
+   "S-1173",
+   "S-1004"
+  ]
+ },
+ {
+  "id": "IS-06",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Éclipse du 27 janvier 632 visible à Médine ; parole « ni pour la mort ni pour la vie », placée par Bukhari 1043 le jour où mourut Ibrahim.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "L'éclipse figure au catalogue de la NASA ; Inloes la dit visible à Médine. Les hadiths sont exacts. Mais Inloes juge le lien avec la mort d'Ibrahim « historically untrue ». L'« occasion » invoquée est donc contestée, comme le dossier le signale.",
+  "sources": [
+   "S-1177",
+   "S-1178",
+   "S-1179",
+   "S-1349"
+  ]
+ },
+ {
+  "id": "IS-06",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "« Les tests contrôlés n'ont trouvé aucun pouvoir à l'astrologie de naissance. »",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Le dossier n'en cite qu'un, celui de Carlson (Nature, 1985), au résultat bien rapporté : 28 astrologues, plus de 100 thèmes, niveau du hasard. L'article lui-même n'a pas été ouvert. Le pluriel dépasse la preuve fournie.",
+  "sources": [
+   "S-1062",
+   "S-1063"
+  ]
+ },
+ {
+  "id": "IS-06",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Bukhari 1059 : le Prophète se lève effrayé, craignant l'Heure ; Dieu effraie par là ses serviteurs. Coran 67,5 : lampes faites projectiles contre les démons.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les deux textes sont relus en arabe et disent cela. L'attaque ne cite pas que le même hadith répète : ces signes n'arrivent ni pour la mort ni pour la vie de personne. La défense le rappelle à juste titre.",
+  "sources": [
+   "S-1276",
+   "S-1004"
+  ]
+ },
+ {
+  "id": "IS-07",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Mois moyen de 29,53059 jours ; le calendrier hébraïque dérive d'environ un jour en 216 ans ; Makar Sankranti s'éloigne du solstice.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les trois chiffres ou faits sont retrouvés. La même page sur le calendrier hébraïque note que cette erreur est plus petite que celle du calendrier julien.",
+  "sources": [
+   "S-1187",
+   "S-1058",
+   "S-1189"
+  ]
+ },
+ {
+  "id": "IS-07",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "L'année lunaire recule d'environ 10,9 jours par an ; Bukhari 1913 motive la règle par « nous n'écrivons ni ne comptons ».",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "La source calcule 10,87513 jours. L'arabe du hadith dit bien « communauté illettrée, nous n'écrivons ni ne comptons ». Le dossier d'ouverture citait ce hadith sans cette phrase.",
+  "sources": [
+   "S-1192",
+   "S-1188"
+  ]
+ },
+ {
+  "id": "IS-08",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "GBD 2016 : alcool septième facteur de risque, premier chez les 15-49 ans (12,2 % et 3,8 % des décès), moindre dommage à zéro verre (0 à 0,8).",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Tous les chiffres sont dans le résumé. Le chiffre de zéro est une moyenne pour l'ensemble des effets sur la santé.",
+  "sources": [
+   "S-1193"
+  ]
+ },
+ {
+  "id": "IS-08",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "L'étude de 2022 place le moindre risque au-dessus de zéro chez les 40 ans et plus et recommande des conseils variant selon l'âge et le lieu.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le résumé donne de 0,114 à 1,87 verre par jour et conclut à des recommandations « varying by age and location ». L'intervalle de la valeur la plus basse inclut toutefois zéro (0 à 0,403).",
+  "sources": [
+   "S-1194"
+  ]
+ },
+ {
+  "id": "IS-08",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Sur 16,67, Tabari refuse l'abrogation et comprend sakar comme une boisson permise ; chez les jeunes adultes, le moindre risque est près de zéro.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "Tabari préfère « tout ce qu'il est permis d'en boire » et exclut le vin et l'enivrant, contre plusieurs anciens qui lisaient « vin ». Pour les 15-39 ans, l'étude donne de 0 à 0,603 verre par jour.",
+  "sources": [
+   "S-1337",
+   "S-1194"
+  ]
+ },
+ {
+  "id": "IS-09",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Zuhayr : an 24 et mort d'Omar. Dôme du Rocher : an 72, « ne dites pas Trois », Jésus serviteur, nom d'Abd al-Malik remplacé.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Traductions et dates retrouvées. La source sur Zuhayr est un site apologétique, qui renvoie à Ghabban et Hoyland. Certains comprennent l'an 72 comme le début du chantier, non sa fin.",
+  "sources": [
+   "S-1202",
+   "S-1203",
+   "S-1204"
+  ]
+ },
+ {
+  "id": "IS-09",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Sur la pierre, la foi musulmane n'apparaît avec ses propres mots que soixante ans après le Prophète, sur un monument de calife.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Wikipedia dit bien du Dôme « the earliest inscriptions ». Mais la stèle funéraire d'Abbasa, datée de 71 (691), porte déjà « gens de l'islam » et la profession de foi complète. L'écart d'environ soixante ans reste juste ; « monument de calife » ne l'est pas.",
+  "sources": [
+   "S-1348",
+   "S-1203"
+  ]
+ },
+ {
+  "id": "IS-09",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Le Dôme ne cite pas 4,157 et parle du jour où Jésus « meurt ».",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "La traduction complète porte « the day he dies ». Aucune mention de crucifixion n'y a été trouvée.",
+  "sources": [
+   "S-1204"
+  ]
+ },
+ {
+  "id": "IS-09",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Une drachme de Bishapur, an 66 (685-686), sous un gouverneur zubayride, porte déjà « Muhammad est l'envoyé de Dieu ».",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Texte, date et gouverneur retrouvés. La page la dit plus ancienne mention datée du nom dans un texte musulman. C'est un site apologétique, qui renvoie à Walker, Gaube et Johns (2003).",
+  "sources": [
+   "S-1338"
+  ]
+ },
+ {
+  "id": "Q-JU-IS",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Le récit d'Abdallah ibn Amr ressemble surtout à Isaïe 42 : serviteur, voix non entendue dans la rue, yeux aveugles ouverts.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Bukhari 2125 attribue ce portrait à « la Torah ». Serviteur (42,1), voix (42,2) et yeux (42,7) sont en Isaïe, non dans le Pentateuque. Le nom al-Mutawakkil et la formule de foi ne se trouvent pas dans les versets d'Isaïe relus.",
+  "sources": [
+   "S-1339",
+   "S-1350"
+  ]
+ },
+ {
+  "id": "Q-CH-IS",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Selon Tabari, les disciples ont cru de bonne foi à la mort de Jésus et n'ont pas menti ; Irénée prête à Basilide la substitution de Simon.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les deux textes disent cela. Tabari donne deux scénarios, tirés de Wahb, avec la réserve « si Dieu le veut ». Sur 61,14, il rapporte aussi d'Ibn Abbas un récit où les disciples présents savaient la substitution.",
+  "sources": [
+   "S-1342",
+   "S-1329",
+   "S-1344"
+  ]
+ },
+ {
+  "id": "Q-HI-IS",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Tabari sur 61,14 : le groupe fidèle fut tué et l'islam effacé jusqu'à Muhammad ; sur 3,55, les avis divergent.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Récit d'Ibn Abbas retrouvé : deux groupes tuent le troisième, l'islam reste effacé jusqu'à Muhammad. Sur 3,55 : croyants ou Romains (Suddi), musulmans (Hasan), chrétiens au-dessus des juifs (Ibn Zayd). Tabari lui-même retient ceux qui suivent Jésus selon l'islam.",
+  "sources": [
+   "S-1344",
+   "S-1345"
+  ]
+ },
+ {
+  "id": "HI-01",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Jamison et Witzel : la tradition orale a conservé « presque sans écart » le texte exact et les accents, disparus de l'usage vers le début de notre ère.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le texte dit « to this day with hardly a deviation », et juge la tradition écrite nettement inférieure. La phrase porte sur les textes védiques en général. C'est l'avis de deux spécialistes, sans mesure chiffrée des écarts.",
+  "sources": [
+   "S-1209"
+  ]
+ },
+ {
+  "id": "HI-01",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Titre : le Rig-Véda a traversé trois millénaires par la voix, accents compris.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "La forme transmise applique des règles sonores plus tardives, qui ont « systématiquement détruit » la forme métrique. Les plus anciens manuscrits conservés datent d'environ 1040. La fidélité vaut donc pour une édition ancienne, non pour l'état exact d'origine. La défense l'admet.",
+  "sources": [
+   "S-1263",
+   "S-1210",
+   "S-1209"
+  ]
+ },
+ {
+  "id": "HI-01",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Thomson et Slocum : le saṃhitā transmis applique des règles sonores plus tardives qui ont « systématiquement détruit » la forme métrique ; il faut rétablir des syllabes.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les mots se trouvent dans l'introduction, qui parle aussi d'un travail éditorial tardif ayant déformé l'original. La même page qualifie la méthode de restauration d'« exclusively systematic », ce que la défense rapporte aussi correctement.",
+  "sources": [
+   "S-1263"
+  ]
+ },
+ {
+  "id": "HI-01",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Jamison et Witzel placent le Padapāṭha, récité mot par mot, vers la fin de la période des Brāhmaṇas.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "Ils disent que Śākalya analysa le texte traditionnel vers la fin de cette période, sans doute dans l'est de l'Inde. Le Padapāṭha est donc une analyse savante, postérieure au texte qu'il découpe.",
+  "sources": [
+   "S-1209"
+  ]
+ },
+ {
+  "id": "HI-02",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Le traité KBo I 1 prend à témoin les dieux Mitra, les dieux Varuna, Indra et les dieux Nasatya, au XIVe siècle avant notre ère.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "La liste d'après Beckman donne ces quatre noms parmi de nombreux autres dieux. Une spécialiste citée date l'accord de la seconde moitié du XIVe siècle. Jamison et Witzel écrivent environ 1380. Une seconde page confirme les noms.",
+  "sources": [
+   "S-1212",
+   "S-1213",
+   "S-1209",
+   "S-1355"
+  ]
+ },
+ {
+  "id": "HI-02",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "« Ces mêmes noms se retrouvent réunis dans un vers du Rig-Véda » (10.125.1).",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Le vers nomme Mitra et Varuna, Indra et Agni, puis les deux Aśvin. Le mot Nāsatya n'y figure pas. L'identité des Aśvin et des Nāsatya est admise. Ce sont donc les mêmes dieux, pas exactement les mêmes noms.",
+  "sources": [
+   "S-1215",
+   "S-1236"
+  ]
+ },
+ {
+  "id": "HI-02",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Un texte d'Amenhotep III, au XIVe siècle, nomme « le pays des Shasou de yhwȝ » : un toponyme, dont le lien avec YHWH est une hypothèse défendue par des savants.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "La page donne ce texte, dit que yhwȝ est un toponyme et cite Astour et Van der Toorn. Une autre page y voit l'occurrence plausible la plus ancienne du nom, avec un lien encore incertain.",
+  "sources": [
+   "S-1279",
+   "S-1356"
+  ]
+ },
+ {
+  "id": "HI-02",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Indra et Nāsatya figurent dans l'Avesta comme démons ; Varuna, jadis souverain, est devenu gardien de l'ouest et dieu des eaux.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "Vendidad 10.9 et 19.43 listent Indra, Sarva et Nanghaithya parmi les démons. La page sur Varuna dit que sa suprématie ancienne a diminué et le montre gardien de l'ouest. Elle lui garde une autorité morale dans les Purāṇas.",
+  "sources": [
+   "S-1277",
+   "S-1278"
+  ]
+ },
+ {
+  "id": "HI-02",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Mayrhofer relève des traits proprement indo-aryens au Mitanni ; Varuna garde des fêtes, comme Narali Poornima.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "La page Mitanni oppose Mayrhofer à Kammenhuber sur ce point. La page Varuna décrit les offrandes de riz, fleurs et noix de coco faites à Varuna par des pêcheurs du Maharashtra.",
+  "sources": [
+   "S-1213",
+   "S-1278"
+  ]
+ },
+ {
+  "id": "HI-03",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Bṛhadāraṇyaka 3.9.1 et 3.9.9 : Yājñavalkya réduit 303 et 3 003 dieux à 33, puis finalement à un seul, le souffle, appelé brahman.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le sanskrit local donne 303 et 3 003, puis la réduction par étapes. En 3.9.9, le dieu unique est prāṇa, le souffle, « c'est brahman ». Le total de 3 306 est l'addition des deux nombres.",
+  "sources": [
+   "S-1216"
+  ]
+ },
+ {
+  "id": "HI-03",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "La Gītā dit des fidèles d'autres divinités : connaissance « emportée » (7.20), fruit périssable et peu d'intelligence (7.23), chute (9.24).",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les mots hṛtajñānāḥ, antavat phalam, alpamedhasām et cyavanti figurent bien aux versets indiqués. La chute y est attribuée au fait de ne pas connaître Krishna en vérité.",
+  "sources": [
+   "S-1218"
+  ]
+ },
+ {
+  "id": "HI-03",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Le Nirukta voit en Agni « le grand Soi » (7.18, sur 1.164.46) et dit en 7.4 qu'un seul Soi est loué de plusieurs façons.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "L'étude de Vielle cite ces deux passages en sanskrit, et les autres dieux y sont bien les membres du Soi unique. Elle précise que Yāska n'emploie cette idée théologique que deux fois. Le texte de 7.18 a des variantes.",
+  "sources": [
+   "S-1351"
+  ]
+ },
+ {
+  "id": "HI-04",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Brahma-Sūtra 2.1.34-35 : Shankara répond à l'accusation d'inégalité et de cruauté par le mérite, le démérite, Parjanya et un monde sans commencement.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "La traduction de Thibaut contient l'accusation, la comparaison avec Parjanya, la graine et la pousse, et l'absence de commencement. La seconde édition ouverte confirme que le sūtra lui-même ne nomme pas le mérite.",
+  "sources": [
+   "S-1226",
+   "S-1227"
+  ]
+ },
+ {
+  "id": "HI-04",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Titre : « aucune peine n'est sans fin ».",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Ce n'est pas vrai de tout l'hindouisme. Madhva enseigne une classe d'âmes vouées à un enfer éternel et une autre à la transmigration sans fin. Le dossier le signale dans ses divergences, et la défense restreint le titre à « la plupart » des écoles.",
+  "sources": [
+   "S-1357",
+   "S-1218"
+  ]
+ },
+ {
+  "id": "HI-04",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Gītā 16.19-20 : Krishna jette sans cesse les cruels dans des matrices démoniaques ; naissance après naissance, sans l'atteindre, ils vont vers la voie la plus basse.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les deux versets disent bien cela en sanskrit. L'objection ne cite pas la suite : 16.21-22 ouvre une issue à qui se libère du désir, de la colère et de l'avidité.",
+  "sources": [
+   "S-1218"
+  ]
+ },
+ {
+  "id": "HI-04",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Rosh Hashana 17a garde aussi, pour certains, une peine « de générations en générations ».",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "Le texte distingue des pécheurs jugés douze mois, puis consumés, et d'autres jugés « for generations and generations » dans la géhenne. L'aveu de l'attaquant est fidèle à la page.",
+  "sources": [
+   "S-1265"
+  ]
+ },
+ {
+  "id": "HI-04",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Rāmānuja comprend Gītā 16.19 comme un cycle de renaissances prolongé.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Le commentaire de 16.19 dit bien « prolonging the cycle of reincarnation ». Mais celui de 16.20 ajoute que ces êtres « n'atteignent jamais » Krishna et s'enfoncent toujours plus bas. La défense ne rapporte que la moitié adoucie. L'issue de 16.22 est exacte.",
+  "sources": [
+   "S-1352"
+  ]
+ },
+ {
+  "id": "HI-05",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Titre : « Le Véda et la Gītā pensent le temps en milliards d'années ».",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "La Gītā dit « mille yugas » sans chiffre, et le dossier ne cite aucun verset du Véda. Dans le Rig-Véda, yuga désigne surtout une génération ou un joug. Les milliards viennent de traités comme Manu, avec la valeur classique du yuga.",
+  "sources": [
+   "S-1218",
+   "S-1222",
+   "S-1247",
+   "S-1358"
+  ]
+ },
+ {
+  "id": "HI-05",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Un jour de Brahmā dure 4,32 milliards d'années ; la Terre a 4,54 milliards d'années, à moins de 1 % près.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Manu 1.72 donne mille yugas des dieux, et la page Kalpa donne 4,32 milliards. L'USGS donne 4,54 milliards avec moins de 1 % d'incertitude. Le dossier dit lui-même que la proximité peut être une coïncidence.",
+  "sources": [
+   "S-1222",
+   "S-1223",
+   "S-1224"
+  ]
+ },
+ {
+  "id": "HI-05",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Quatorze Manus, pères de l'humanité, par jour de Brahmā, 306 720 000 ans chacun, ce que la géologie dément.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les chiffres et le titre de « progenitor of mankind » sont dans la page. Homo sapiens apparaît il y a environ 300 000 ans. Une humanité présente depuis des centaines de millions d'années est donc contredite.",
+  "sources": [
+   "S-1280",
+   "S-1359"
+  ]
+ },
+ {
+  "id": "HI-05",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Origène, au IIIe siècle, demandait déjà quel homme sensé croirait à trois premiers jours sans soleil.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "Le passage est bien au livre IV du Traité des principes. Il vise le premier, le deuxième et le troisième jour, sans soleil, lune ni étoiles. Une lecture non littérale est donc très antérieure à la géologie.",
+  "sources": [
+   "S-1281"
+  ]
+ },
+ {
+  "id": "HI-06",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Āryabhaṭa donne 1 582 237 500 rotations de la Terre pour 4 320 000 révolutions du Soleil, soit un jour sidéral de 23 h 56 min 4,1 s.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le nombre est dans la traduction de Clark. Le calcul refait donne 23 h 56 min 4,10 s, contre 4,091 s aujourd'hui. Clark confirme que la Terre tourne chez lui, mais note que la stance suivante semble dire l'inverse.",
+  "sources": [
+   "S-1219",
+   "S-1220"
+  ]
+ },
+ {
+  "id": "HI-06",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "« En 499, Āryabhaṭa ouvre son traité » et la rotation est « enseignée dès 499 ».",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Le texte dit qu'il avait 23 ans en 499. La page Aryabhata précise que cela ne signifie pas que l'œuvre fut composée cette année-là. Clark n'accepte 499 que sous condition. Il faut dire « vers 499 ou un peu après ».",
+  "sources": [
+   "S-1220",
+   "S-1219"
+  ]
+ },
+ {
+  "id": "HI-06",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Test de Pune : 27 astrologues, 40 horoscopes chacun, moyenne 17,25 pour 20 attendus ; une institution obtient 102 sur 200.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Tous les chiffres sont dans l'article de Narlikar, annonce de 2008 comprise. Détail absent du dossier : quinze participants étaient amateurs et huit professionnels. Narlikar est l'un des auteurs du test.",
+  "sources": [
+   "S-1119"
+  ]
+ },
+ {
+  "id": "HI-06",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "L'horoscope vient en bonne part des Grecs : signes et maisons sont passés du monde hellénistique à l'Inde.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "La page citée soutient ce passage des douze signes et des maisons, avec le Yavanajātaka. Mais elle signale aussi un débat intense : d'autres savants défendent un développement indépendant, avec des échanges. Le dossier omet ce désaccord.",
+  "sources": [
+   "S-1064"
+  ]
+ },
+ {
+  "id": "HI-06",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Héraclide du Pont, au IVe siècle avant notre ère, proposait déjà la rotation quotidienne de la Terre.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Deux pages indépendantes le confirment, avec des dates proches (vers 390-310, ou 387-312). Ses écrits sont perdus : l'idée est connue par des fragments et des citations d'autres auteurs.",
+  "sources": [
+   "S-1287",
+   "S-1360"
+  ]
+ },
+ {
+  "id": "HI-06",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Manu 2.30 prescrit de nommer l'enfant à un jour lunaire, un moment et un astérisme favorables ; Medhātithi renvoie à la science de l'astrologie.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le verset et le commentaire disent bien cela. Medhātithi va plus loin : le moment dépend du signe zodiacal qui se lève et de l'influence des planètes. La défense a raison de dire qu'il s'agit du moment d'un rite.",
+  "sources": [
+   "S-1288"
+  ]
+ },
+ {
+  "id": "HI-07",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "La Suśruta-Saṃhitā décrit un patron en feuille, un lambeau de joue et deux tubes, principes encore en usage selon une revue de 2021.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "La revue de Shaye décrit la feuille, la joue, la préparation de la plaie et les tubes, et parle de principes encore utilisés. Elle date Suśruta de 600 avant notre ère, date contestée ailleurs, comme le dossier le signale.",
+  "sources": [
+   "S-1228",
+   "S-1231"
+  ]
+ },
+ {
+  "id": "HI-07",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Carpue reprit le lambeau du front, non celui de la joue ; la revue dit que la date du passage de l'un à l'autre reste obscure.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le titre de la monographie de 1816 parle des téguments du front. La revue écrit que le moment précis de la transition « remains obscure ». Le titre initial du dossier était donc trompeur, et la défense le corrige.",
+  "sources": [
+   "S-1228",
+   "S-1229"
+  ]
+ },
+ {
+  "id": "HI-07",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Carpue exécute l'opération à Londres en 1814 et publie en 1816 un livre qui relance cette chirurgie en Europe.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "Les deux articles le confirment, avec le récit de 1794. La revue de 2021 évoque aussi une transmission plus ancienne vers l'Italie, par une traduction arabe, mais comme une théorie seulement.",
+  "sources": [
+   "S-1228",
+   "S-1229"
+  ]
+ },
+ {
+  "id": "HI-08",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Vers 113 avant notre ère, Héliodore, de Taxila, ambassadeur d'Antialcidas, se dit bhāgavata et dédie un étendard de Garuda à Vāsudeva, dieu des dieux.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "La traduction de Salomon, reproduite dans la page, contient tous ces éléments. L'année du roi local est donnée, la quatorzième, mais 113 reste une estimation moderne.",
+  "sources": [
+   "S-1232"
+  ]
+ },
+ {
+  "id": "HI-08",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Les fouilles de 1963-1965 suggèrent un sanctuaire elliptique plus ancien, peut-être des IVe-IIIe siècles, détruit par une crue vers 200 avant notre ère.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "La page le dit avec la même prudence. Elle ajoute un second temple détruit à son tour par une crue. Le lien du tout premier sanctuaire avec Vāsudeva est moins direct que celui du pilier inscrit.",
+  "sources": [
+   "S-1232"
+  ]
+ },
+ {
+  "id": "HI-08",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "L'avis de Falk et la piste diplomatique existent, et devadeva se dit aussi de Brahmā, Shiva ou Ganesha.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "La page rapporte que, pour Falk, un Grec honorait volontiers des dieux étrangers, sans conversion. Elle mentionne aussi un simple geste diplomatique. Les autres emplois du titre figurent dans la notice du dictionnaire déjà citée au dossier, non rouverte ici.",
+  "sources": [
+   "S-1232",
+   "S-1253"
+  ]
+ },
+ {
+  "id": "HI-09",
+  "ou": "argument",
+  "type": "fait",
+  "fait": "Stevenson : 2 268 pages et 225 cas en 1997, 79 cas américains en 1983, refus du mot « preuve », données ignorées par la plupart des scientifiques.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "Tout est dans l'article de Tucker, collègue favorable de Stevenson. Une seconde page confirme que la plupart des scientifiques l'ont ignoré et mentionne des critiques pour biais de confirmation, erreurs et omissions.",
+  "sources": [
+   "S-1233",
+   "S-1361"
+  ]
+ },
+ {
+  "id": "HI-09",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "33 dossiers sur environ 2 500 ont un écrit préalable, soit 1,3 % ; le taux de 76,7 % porte sur des cas déjà « résolus ».",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "La page donne ces chiffres. Elle dit que les taux de 76,7 % et 78,4 % viennent de cas résolus d'Inde et du Sri Lanka. Ce taux ne mesure donc pas la réussite sur l'ensemble des dossiers.",
+  "sources": [
+   "S-1234"
+  ]
+ },
+ {
+  "id": "HI-09",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Gītā 4.5 : Krishna connaît toutes leurs naissances passées, Arjuna ne les connaît pas.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le sanskrit dit « moi, je les connais toutes, toi, tu ne les connais pas ». Le texte n'annonce pas de souvenirs d'enfants. La défense retire l'argument sur cette base.",
+  "sources": [
+   "S-1218"
+  ]
+ },
+ {
+  "id": "Q-JU-HI",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Chāndogya 5.10.7 annonce aux mauvaises conduites une matrice de chien, de porc ou de caṇḍāla.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le sanskrit local aligne bien śvayoni, sūkarayoni et caṇḍālayoni, après les naissances de brahmane, kṣatriya et vaiśya pour la bonne conduite. Le verset décrit une renaissance et n'énonce pas de règle sociale.",
+  "sources": [
+   "S-1216"
+  ]
+ },
+ {
+  "id": "Q-JU-HI",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Correctifs : Satyakāma accepté pour sa vérité (Chāndogya 4.4) ; en Bṛhadāraṇyaka 4.3.22, le caṇḍāla n'est plus caṇḍāla.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Le maître dit qu'un « non-brahmane » ne saurait parler ainsi : il l'accepte comme brahmane présumé. Et 4.3.22 décrit le sommeil sans rêve, où voleur et père cessent aussi de l'être. Ce ne sont pas des critiques directes de la caste.",
+  "sources": [
+   "S-1216"
+  ]
+ },
+ {
+  "id": "Q-CH-HI",
+  "ou": "attaque",
+  "type": "fait",
+  "fait": "Shankara, sur Brahma-Sūtra 1.3.38, approuve l'exclusion du shūdra du Véda et cite le plomb fondu dans ses oreilles.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le commentaire cite la smṛti sur le plomb et la laque, puis conclut à l'absence de qualification pour le Véda. Il admet, pour Vidura, le fruit d'un savoir venu d'actes antérieurs, ce que la défense rapporte sans cette précision.",
+  "sources": [
+   "S-1226"
+  ]
+ },
+ {
+  "id": "Q-CH-HI",
+  "ou": "defense",
+  "type": "fait",
+  "fait": "Aitareya Brāhmaṇa 2.19 : Kavaṣa, chassé comme fils d'esclave, est rappelé ; Vājasaneyi 26.2 adresse une « parole bienfaisante » au śūdra aussi.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les deux textes disent bien cela. Kavaṣa est aussi traité de joueur et de non-brahmane, puis rappelé parce que les dieux le connaissent. C'est une exception accordée à un homme, non une règle générale. La défense précise que 26.2 ne nomme pas le Véda.",
+  "sources": [
+   "S-1353",
+   "S-1354"
+  ]
+ },
+ {
+  "id": "JU-01",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Deutéronome 32,8 : le massorétique lit « fils d'Israël », 4Q37 « fils de Dieu », et la Septante appuie Qumrân ; Tov parle de correction.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "4Q37 porte « bené elohim », lu en local. Tov écrit « MT correction ». Nuance : la plupart des témoins grecs ont « anges de Dieu », « fils » est rare. Le grec suppose donc « fils de », sans dire si l'hébreu avait El ou Elohim.",
+  "sources": [
+   "S-1001",
+   "S-1002",
+   "S-1271"
+  ]
+ },
+ {
+  "id": "Q-CH-JU",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "En Lévitique 26,40-42, en exil, « l'aveu et le cœur humilié suffisent » pour que Dieu se souvienne de l'alliance.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Le verset ajoute une troisième condition : « yirtsu et avonam ». BDB rend ici ratsah par satisfaire, en acquittant une dette, avec la faute pour objet (26,41.43). Le peuple paie sa faute par l'exil. « Suffisent » n'est donc pas dans le texte.",
+  "sources": [
+   "S-1001",
+   "S-1362"
+  ]
+ },
+ {
+  "id": "Q-CH-JU",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Lévitique 16,34 fait du rite annuel d'expiation une « loi perpétuelle » (ḥuqqat ʿolam).",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Formule lue en 16,34, et aussi en 16,29 et 16,31 pour le jeûne et le repos. ʿOlam signifie d'abord « longue durée » selon BDB. Dans Avot de-Rabbi Natan, « aussi efficace » traduit « kamotah », littéralement « comme elle ».",
+  "sources": [
+   "S-1001",
+   "S-1363",
+   "S-1364"
+  ]
+ },
+ {
+  "id": "Q-JU-CH",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "En Marc 13,29-30, « cela » et « tout cela » précèdent la venue sans l'inclure ; seul le Temple est visé.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Lecture possible, non imposée. Le grec dit « il (ou cela) est proche », sans nommer la venue. « Tauta panta » (13,30) suit immédiatement les versets 24-27, astres et Fils de l'homme compris. D'autres exégètes incluent la venue. La défense avoue une partie de ce coût.",
+  "sources": [
+   "S-1003",
+   "S-1326"
+  ]
+ },
+ {
+  "id": "Q-HI-CH",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "« La distinction est dans le chapitre » : « cela » vise le Temple, « ce jour-là » reste inconnu.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Les mots y sont, mais la distinction est construite par l'exégète. En 13,4, la question porte déjà sur « tout cela » qui doit s'achever. En 13,24, « en ces jours-là » relie les deux blocs. Une interprétation est donc donnée comme un fait du texte.",
+  "sources": [
+   "S-1003",
+   "S-1326"
+  ]
+ },
+ {
+  "id": "Q-JU-CH",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "En Marc 13,30, genea désigne les hommes vivant à la même époque ; le verset 32 réserve le jour et l'heure, non la génération.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Thayer, sens 3, cite Marc 13,30 et Matthieu 24,34. Le mot peut aussi désigner une famille ou une espèce d'hommes, mais ce dictionnaire ne range pas ce verset là. Marc 13,32 parle bien de « ce jour » ou de « l'heure ».",
+  "sources": [
+   "S-1003",
+   "S-1297"
+  ]
+ },
+ {
+  "id": "CH-06",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "« Optasia est le mot de Luc, non de Paul. »",
+  "constat": "faux",
+  "essentiel": false,
+  "explication": "Paul emploie lui-même ce mot en 2 Corinthiens 12,1 : « des visions (optasias) et des révélations du Seigneur ». Reste vrai que la phrase d'Actes 26,19 est écrite par Luc, et que Paul ne nomme pas ainsi l'apparition de 1 Corinthiens 15,8.",
+  "sources": [
+   "S-1003",
+   "S-1365"
+  ]
+ },
+ {
+  "id": "CH-06",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Paul parle d'un « corps relevé, transformé » (1 Co 15,42-44), donc de plus qu'une vision intérieure.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Le texte dit « corps spirituel » (sōma pneumatikon), et 15,50 ajoute que « chair et sang » n'héritent pas du royaume. La défense omet ces mots, juste après avoir cité « chair et os » chez Luc. L'idée de corps reste bien présente.",
+  "sources": [
+   "S-1003"
+  ]
+ },
+ {
+  "id": "CH-06",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "Ōphthē (1 Co 15,5-8) signifie « fut vu » ou « apparut » et ne tranche pas entre rencontre corporelle et vision.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Quatre emplois lus en 15,5-8, dont un pour Paul lui-même. LSJ donne au passif « être vu », et aussi « apparaître en vision », avec Juges 13,3 grec. Le dossier présente honnêtement les deux traductions.",
+  "sources": [
+   "S-1003",
+   "S-1115"
+  ]
+ },
+ {
+  "id": "CH-01",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "En 1 Corinthiens 15,3, paredōka et parelabon disent une tradition transmise et reçue ; « enseigné » affaiblit l'idée.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Texte lu dans l'édition locale. LSJ donne pour ces verbes transmettre par tradition et recevoir d'un autre. Les verbes seuls n'indiquent pas de qui Paul a reçu la formule. Le dossier reconnaît que le lien avec Jérusalem est déduit.",
+  "sources": [
+   "S-1003",
+   "S-1082",
+   "S-1083"
+  ]
+ },
+ {
+  "id": "CH-01",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Paul emploie parelabon en Galates 1,12 pour nier une origine humaine, et dit en 1 Corinthiens 11,23 avoir reçu « du Seigneur ».",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les deux textes sont bien rendus. Une nuance manque : Galates a « para », 1 Corinthiens 11,23 a « apo ». Thayer signale un débat sur la portée de cette différence. Apo peut viser la source première, sans exclure des intermédiaires.",
+  "sources": [
+   "S-1003",
+   "S-1366"
+  ]
+ },
+ {
+  "id": "CH-01",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "En Galates 1,18, historēsai signifie visiter quelqu'un pour s'informer, selon LSJ.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "LSJ donne « visit a person for the purpose of inquiry » et cite ce verset. Le verbe ne dit pas quel sujet fut abordé. La conclusion prudente de la défense, un accord affirmé et non une source avouée, respecte le texte.",
+  "sources": [
+   "S-1003",
+   "S-1325"
+  ]
+ },
+ {
+  "id": "CH-01",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "En Galates 2,2, Paul « soumet » son Évangile aux responsables de Jérusalem.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "LSJ rend ici anethemēn par « communiquer, faire part », et Thayer par « exposer, déclarer ». Rien n'y impose une soumission à une autorité. La suite, « de peur d'avoir couru en vain », suggère une vérification, mais « soumettre » est un choix de traducteur.",
+  "sources": [
+   "S-1003",
+   "S-1367"
+  ]
+ },
+ {
+  "id": "CH-02",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Éphésiens 1,4 emploie pro katabolēs kosmou pour des créatures, comme Jean 17,24 pour le Fils.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les trois mots sont identiques dans les deux versets. L'expression date un acte avant le monde ; elle ne prouve pas seule que son objet existe déjà. Les verbes diffèrent toutefois : « choisir » en Éphésiens, « aimer » en Jean.",
+  "sources": [
+   "S-1003",
+   "S-1086"
+  ]
+ },
+ {
+  "id": "CH-02",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "En Jean 17,5, l'imparfait eichon montre qu'il s'agit d'avoir, « non d'être seulement prévu ».",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "La forme est bien un imparfait, et « auprès de toi » avec Jean 1,1 rend une possession réelle très naturelle. Mais le temps du verbe n'exclut pas à lui seul un sens de projet. Le dossier disait plus justement que 17,5 « favorise » cette lecture.",
+  "sources": [
+   "S-1003"
+  ]
+ },
+ {
+  "id": "CH-03",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "En Isaïe 53,8, « mon peuple » distingue le serviteur ; lamo est le plus souvent pluriel et 1QIsa-a semble lire « son peuple ».",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "1QIsa-a, colonne 44, et 1QIsa-b ont « ʿammo », avec une lettre incertaine. Lamo est d'ordinaire pluriel, mais vise un objet singulier en Isaïe 44,15. La distinction repose donc sur un verset au texte disputé, comme le dossier l'admet.",
+  "sources": [
+   "S-1001",
+   "S-1002",
+   "S-1368"
+  ]
+ },
+ {
+  "id": "CH-03",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "Isaïe 53,10 est traduit : « si sa vie est donnée en réparation ».",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "L'hébreu n'a pas de passif. « Tasim » est actif : « si tu fais » ou « si sa vie fait » un asham. Le passif efface la difficulté dans la traduction principale. Le dossier donne la variante en « tu » et cite la note « hébreu incertain ».",
+  "sources": [
+   "S-1001",
+   "S-1100"
+  ]
+ },
+ {
+  "id": "CH-03",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Le livre nomme déjà Israël « mon serviteur » en 41,8 ; 44,1-2 ; 44,21 ; 45,4 ; 48,20, avant le poème.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Toutes ces références ont été lues ; 48,20 dit « son serviteur Jacob ». L'enchaînement de 52,15 (nations et rois) avec le « nous » de 53,1 est réel. Que ce « nous » soit celui des nations reste une lecture, donnée comme telle.",
+  "sources": [
+   "S-1001"
+  ]
+ },
+ {
+  "id": "CH-03",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Dans tous les autres emplois d'Isaïe 40 à 66, ʿammi désigne Israël, dont trois juste avant (52,4.5.6).",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Recherche faite dans l'édition locale : 40,1 ; 43,20 ; 47,6 ; 51,4.16 ; 52,4.5.6 ; 57,14 ; 58,1 ; 63,8 ; 65,10.19.22. Tous visent Israël. Mais Dieu y est le locuteur, alors qu'en 53,8 le locuteur est justement discuté.",
+  "sources": [
+   "S-1001"
+  ]
+ },
+ {
+  "id": "CH-03",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Le « nous » de 53,1 parle de « ce que nous avons entendu », donc il n'est pas celui des nations.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "BDB rend shemuʿatenu par « le bruit qui nous est parvenu », mais signale des savants qui y voient un message prophétique. Rachi met ce verset dans la bouche des nations : ce qu'elles voient serait incroyable par ouï-dire. L'indice ne les exclut pas.",
+  "sources": [
+   "S-1001",
+   "S-1369",
+   "S-1370"
+  ]
+ },
+ {
+  "id": "CH-04",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Isaïe 49,6 donne deux tâches, Israël puis les nations ; en Actes 13,47, Paul et Barnabé citent le verset comme un ordre.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "L'hébreu dit : relever les tribus, ramener les rescapés, et en outre être lumière. Le grec a « entetaltai hēmin », il nous a ordonné. Isaïe énonce une mission donnée au serviteur, dont le but est « que mon salut soit » jusqu'au bout de la terre.",
+  "sources": [
+   "S-1001",
+   "S-1003"
+  ]
+ },
+ {
+  "id": "JU-02",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "En Deutéronome 6,4, eḥad est le numéral « un » ; on peut lire « YHWH est un » ou « YHWH seul ».",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le verset et les dictionnaires confirment le numéral ordinaire. La phrase sans verbe permet les deux lectures. Le contexte (6,5 et 6,14) demande une fidélité exclusive. Le dossier évite à raison d'y lire une « unité composée » ou une simplicité philosophique.",
+  "sources": [
+   "S-1001",
+   "S-1013",
+   "S-1014"
+  ]
+ },
+ {
+  "id": "JU-02",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Même avec « fils de Dieu » en 32,8, le poème garde 32,12 et 32,39, et ces êtres ne reçoivent aucun culte.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Citations justes. Un témoin manque : en 32,43, 4Q44 lit « prosternez-vous devant lui, tous les dieux », absent du texte massorétique. Cela confirme qu'ils ne sont pas adorés, mais aussi que la négation de tout autre être divin y est moins nette.",
+  "sources": [
+   "S-1001",
+   "S-1002"
+  ]
+ },
+ {
+  "id": "JU-01",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Le Targoum Pseudo-Jonathan explique encore Deutéronome 32,8 par des anges.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Il parle bien de soixante-dix anges, princes des nations. Mais il fixe les frontières selon « les soixante-dix âmes d'Israël » descendues en Égypte. Il combine donc les deux traditions et garde le nombre d'Israël. Il n'appuie pas simplement la leçon « fils de Dieu ».",
+  "sources": [
+   "S-1001",
+   "S-1371"
+  ]
+ },
+ {
+  "id": "JU-03",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Jérémie 46,27-28 annonce aussi un repos sans trouble et la fin (kalah) des nations de la dispersion ; 46,26 dit l'Égypte rehabitée.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les trois points sont dans l'hébreu. Kalah, destruction complète selon BDB, est affirmé des nations et nié d'Israël dans la même phrase. 2Q13 conserve « sans que nul ne trouble ». Le dossier ne le signalait que dans sa limite.",
+  "sources": [
+   "S-1001",
+   "S-1002",
+   "S-1028"
+  ]
+ },
+ {
+  "id": "JU-04",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Isaïe 2 ne nomme aucun Messie, et le critère « s'il meurt, ce n'était pas lui » vient de Maïmonide.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "En Isaïe 2,4, l'arbitre est Dieu. Isaïe 11 décrit un rejeton de Jessé, sans test d'échec. Maïmonide écrit bien (Rois 11) : s'il échoue ou est tué, ce n'est pas lui. Le dossier signalait lui-même qu'Isaïe 2 ne nomme personne.",
+  "sources": [
+   "S-1001",
+   "S-1104"
+  ]
+ },
+ {
+  "id": "JU-06",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "À Kuntillet Ajrud, une bénédiction par « Yahweh de Teman et son Ashérah » emploie barakh et shamar, comme Nombres 6,24.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Transcription lue (Meshel 3.6) : brktk, puis ybrk wyšmrk. Ce sont les verbes de Nombres 6,24. C'est une formule de lettre, « je te bénis par », non la bénédiction sacerdotale entière. Le sens d'Ashérah, déesse ou objet, reste débattu.",
+  "sources": [
+   "S-1001",
+   "S-1291"
+  ]
+ },
+ {
+  "id": "JU-07",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "En Pessahim 94b, « nir'in divrehen mi-devarenu » : l'avis des nations « paraît » préférable au nôtre sur le soleil.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le texte hébreu est bien cité. Le verbe signifie paraître, d'où une préférence et non une certitude. Le dossier signale que « plus exact » est une glose du traducteur. Le titre, « avaient raison », est donc un peu plus fort que le mot étudié.",
+  "sources": [
+   "S-1053",
+   "S-1054"
+  ]
+ },
+ {
+  "id": "JU-07",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "« Ont vaincu », cité par Maïmonide, manque dans Pessahim 94b ; sur la sphère, Rabbi réfute les nations.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Aucune forme de « natsaḥ » dans le texte hébreu ouvert. Rabbi dit « teshuvah le-divrehem », réponse à leurs paroles. Rav Aha conteste ensuite cette preuve. Rabbénou Tam connaît aussi la formule « ont vaincu », comme la défense le montre.",
+  "sources": [
+   "S-1053",
+   "S-1057",
+   "S-1301"
+  ]
+ },
+ {
+  "id": "JU-08",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Rabbi Yohanan énonce une exemption d'Israël, non une réfutation des astres.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Chabbat 156a conclut de Jérémie 10,2 : les nations s'en effraieront, mais pas Israël. Mazzal est l'astre de naissance selon Jastrow. Jérémie interdit la peur des signes, sans les dire faux. Le dossier admettait cette seconde lecture.",
+  "sources": [
+   "S-1001",
+   "S-1060",
+   "S-1068"
+  ]
+ },
+ {
+  "id": "Q-IS-JU",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "2 Rois 23,22 dit « comme cette Pâque », donc le verset compare et n'affirme pas l'absence de toute Pâque.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "L'hébreu a « ka-pesaḥ ha-zeh », comme cette Pâque-ci. 2 Chroniques 35,18 emploie la même comparaison, avec Samuel pour repère. L'argument grammatical tient. Il ne répond pas au livre « trouvé » de 22,8, que la défense traite à part.",
+  "sources": [
+   "S-1001"
+  ]
+ },
+ {
+  "id": "Q-HI-JU",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "En Deutéronome 4,19, Dieu « a attribué » (ḥalaq) les astres à tous les peuples ; Megillah 9b y ajoute « pour éclairer ».",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "BDB classe le verset sous « répartir », avec des dieux pour objet. L'ajout « leha'ir » figure en Megillah 9b, mais le motif, éviter l'idée d'un culte permis, est une glose de l'édition Steinsaltz. Rashbam confirme le sens simple.",
+  "sources": [
+   "S-1001",
+   "S-1295",
+   "S-1372",
+   "S-1373"
+  ]
+ },
+ {
+  "id": "Q-HI-JU",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "« L'interdit pour tous » vient d'ailleurs : Jérémie 10,11 vise les dieux qui n'ont pas fait le ciel.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Ce verset araméen annonce que ces dieux « périront ». C'est une déclaration qu'Israël doit dire aux nations, non un commandement qui leur interdit un culte. L'interdit explicite repose seulement sur la loi de Noé, donc sur une tradition rabbinique.",
+  "sources": [
+   "S-1001"
+  ]
+ },
+ {
+  "id": "Q-IS-CH",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Marc 13,32 est cité ainsi : nul ne connaît l'heure, « ni le Fils, mais le Père seul ».",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "« Seul » vient de Segond. Le grec de Marc dit « ei mē ho patēr », sinon le Père. Monos figure en Matthieu 24,36. L'idée d'exclusion demeure, car Marc nie le savoir du Fils. La question garde donc sa force.",
+  "sources": [
+   "S-1003",
+   "S-1076"
+  ]
+ },
+ {
+  "id": "Q-IS-CH",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Hébreux 5,8 « emploie votre mot : quoique Fils, il a appris », ce qui éclairerait l'ignorance du Fils.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "La citation est coupée. Le texte dit : il a appris « l'obéissance » par ce qu'il a souffert. Il s'agit d'éprouver l'obéissance, non d'ignorer une date. Le verset lie bien le titre « Fils » à une condition humaine, mais pas à un non-savoir.",
+  "sources": [
+   "S-1003",
+   "S-1374"
+  ]
+ },
+ {
+  "id": "Q-JU-IS",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Deutéronome 18,15 annonce un prophète « du milieu de toi, d'entre tes frères » ; en 17,15 le frère s'oppose à l'étranger.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "L'hébreu a bien « miqqirbekha me'aḥekha », et 17,15 oppose « ton frère » à « un homme étranger ». La réponse musulmane note à raison qu'Édom est « ton frère » en 23,8, puis admet que « du milieu de toi » favorise un Israélite.",
+  "sources": [
+   "S-1001"
+  ]
+ },
+ {
+  "id": "Q-JU-IS",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Le récit sur le Prophète ressemble à Isaïe 42 : serviteur, voix non entendue dehors, yeux ouverts, Qédar en 42,11.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Les références existent (42,1.2.7.11). Mais Qédar y est seulement invité à chanter, avec les îles et les habitants de Sela. Il n'est pas l'origine du serviteur. Le livre nomme ailleurs Israël « mon serviteur » (41,8 ; 44,1). La ressemblance n'identifie personne.",
+  "sources": [
+   "S-1001"
+  ]
+ },
+ {
+  "id": "IS-01",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "La phrase trinitaire de 1 Jean 5,7-8 est une interpolation, dont le premier témoin grec date du XIVe siècle.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "L'édition grecque locale porte seulement « l'Esprit, l'eau et le sang ». La notice consultée donne bien le XIVe siècle pour le premier manuscrit grec. Elle ajoute des témoins latins dès les Ve-VIIe siècles. Le dossier ne citait aucune source pour ce point.",
+  "sources": [
+   "S-1003",
+   "S-1169"
+  ]
+ },
+ {
+  "id": "IS-02",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "En Marc 12,29, « kyrios heis estin » affirme l'unicité de Dieu, sans exclure par la seule grammaire la lecture trinitaire.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Texte et contexte sont bien rendus. Le verset 32 glose : « il n'y en a pas d'autre que lui », et Jésus approuve en 12,34. Heis est le numéral ordinaire. Le dossier signale honnêtement la question de 12,35-37 sur le Messie appelé Seigneur.",
+  "sources": [
+   "S-1003",
+   "S-1152"
+  ]
+ },
+ {
+  "id": "Q-CH-HI",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Jean 9,3 « refuse d'expliquer une infirmité de naissance par une faute ».",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Jésus écarte la faute pour cet aveugle précis : « ni lui n'a péché, ni ses parents ». Ce n'est pas une règle générale. En Jean 5,14, il dit à un autre malade guéri : « ne pèche plus, de peur qu'il ne t'arrive pire ».",
+  "sources": [
+   "S-1003"
+  ]
+ },
+ {
+  "id": "Q-JU-HI",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Bṛhadāraṇyaka 4.3.22 offrirait un correctif à la caste : en l'état sans désir, le caṇḍāla n'est plus caṇḍāla.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Le contexte est le sommeil profond. La même liste dit que le voleur n'est plus voleur, et le tueur d'embryon plus tueur. Shankara parle d'un lien suspendu « en ce moment ». Rien n'y corrige l'ordre social.",
+  "sources": [
+   "S-1216"
+  ]
+ },
+ {
+  "id": "Q-JU-HI",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "En Chāndogya 4.4, Satyakāma ignore son lignage et le maître l'accepte pour sa vérité.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Oubli décisif en 4.4.5 : « naitad abrāhmaṇo vivaktum arhati », un non-brahmane ne pourrait parler ainsi. Le maître déduit de sa franchise qu'il est brahmane. Le texte ouvre une voie, mais garde la condition de caste.",
+  "sources": [
+   "S-1216"
+  ]
+ },
+ {
+  "id": "IS-04",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Tirmidhi 3192, jugé authentique par Albani, fait descendre le verset après la victoire : ce ne serait donc pas une prédiction.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "La traduction anglaise trompe. L'arabe porte ghalabat, « ont vaincu », et Tirmidhi signale cette lecture. Ce récit suppose un autre texte que ghulibat. D'après Tesei, cette lecture annonce d'ordinaire une défaite future des Romains : la prédiction change d'objet, elle ne disparaît pas.",
+  "sources": [
+   "S-1336",
+   "S-1161"
+  ]
+ },
+ {
+  "id": "IS-03",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Coran 17,15 fonde la justice envers les générations sans messager : pas de châtiment avant l'envoi d'un messager.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "La phrase est exacte, la portée discutée. Tabari glose d'abord : « nous ne détruisions pas un peuple » sans messager. Le verset 16 parle d'une cité détruite. L'application au Jugement dernier est ancienne aussi, attribuée à Abou Hurayra.",
+  "sources": [
+   "S-1004",
+   "S-1375"
+  ]
+ },
+ {
+  "id": "HI-05",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "Le titre affirme que « le Véda et la Gītā pensent le temps en milliards d'années ».",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Aucun texte védique n'est cité à l'appui. Dans le Rig-Véda, Monier-Williams donne à yuga les sens de joug et de génération. Gītā 8.17 dit « mille yugas » sans chiffrer. Les milliards viennent de Manu et des Purāṇas.",
+  "sources": [
+   "S-1218",
+   "S-1247",
+   "S-1222",
+   "S-1223"
+  ]
+ },
+ {
+  "id": "IS-08",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "Coran 2,219 pèserait avantages et torts du vin, et « le mal l'emporte », comme un bilan de santé.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Ithm signifie péché, faute punissable, non dommage du corps. Le verset oppose une faute à une utilité et vise aussi le jeu. Le dossier l'écrit dans sa ligne « Mot », mais le titre et le raisonnement glissent vers la santé.",
+  "sources": [
+   "S-1004",
+   "S-1195",
+   "S-1196"
+  ]
+ },
+ {
+  "id": "HI-03",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Sur 1.164.46, le Nirukta voit Agni : la preuve ancienne d'un principe unique reposerait donc sur le sens le moins assuré.",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Résumé incomplet, déjà présent dans le dossier de HI. Nirukta 7.18 parle d'Agni et du « grand Soi » (mahāntam ātmānam). Nirukta 7.4 dit qu'un seul Soi est loué de plusieurs façons. L'idée d'unité est donc une lecture ancienne.",
+  "sources": [
+   "S-1351",
+   "S-1215",
+   "S-1217"
+  ]
+ },
+ {
+  "id": "Q-IS-HI",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "« Tat tvam asi » signifie « tu es cela » ; Madhva coupe les mêmes sons en « atat tvam asi ».",
+  "constat": "imprecis",
+  "essentiel": true,
+  "explication": "Les deux lectures existent. Mais « tu es cela » est présenté comme le sens sûr. Tat est neutre et tvam désigne un homme : Brereton et Olivelle comprennent « c'est ainsi que tu es ». La source citée le signale ; Lipner fait des réserves.",
+  "sources": [
+   "S-1216",
+   "S-1290"
+  ]
+ },
+ {
+  "id": "CH-05",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "Coran 4,157 nie la mise à mort et la crucifixion ; shubbiha lahum : « rendu semblable » ou « confus » ; le sosie est une lecture traditionnelle.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Texte et forme conformes. Un dictionnaire donne « rendu semblable » et « rendu confus, douteux » avec ʿalā ; ici la préposition est li-. Le sujet n'est pas nommé. Le « corps fantastique » de Savary est bien un ajout.",
+  "sources": [
+   "S-1004",
+   "S-1109",
+   "S-1111",
+   "S-1112"
+  ]
+ },
+ {
+  "id": "Q-CH-IS",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Selon Tabari sur 4,157, les disciples crurent de bonne foi Jésus tué et ne furent pas des menteurs.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Vérifié : ils rapportèrent « ce qui était vrai pour eux en apparence ». Tabari préfère les récits de Wahb. Sur 3,55, il traite pourtant de menteurs les chrétiens de Najran et les juifs qui affirment la crucifixion.",
+  "sources": [
+   "S-1342",
+   "S-1345"
+  ]
+ },
+ {
+  "id": "Q-HI-IS",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Coran 61,14 : Dieu soutint les croyants d'Israël qui suivirent Jésus, et ils devinrent dominants (ẓāhirīn).",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Fa-ayyadnā, puis fa-aṣbaḥū ẓāhirīn : conforme. Les dictionnaires donnent ẓahara ʿalā, « vaincre, l'emporter sur », et un ancien glose ce verset par « vainqueurs ». Le verset ne dit ni quand, ni par quelle victoire.",
+  "sources": [
+   "S-1004",
+   "S-1378"
+  ]
+ },
+ {
+  "id": "Q-HI-IS",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Tabari rapporte que le groupe fidèle fut tué, l'islam effacé jusqu'à Muhammad ; Ibrahim parle d'un « argument » devenu manifeste.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les deux avis sont dans l'arabe. Mais le même passage cite aussi Mujahid : les dominants sont « ceux qui crurent avec Jésus ». Cet avis, non signalé, va vers la suite immédiate que la défense reconnaît plus naturelle.",
+  "sources": [
+   "S-1344"
+  ]
+ },
+ {
+  "id": "Q-JU-IS",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Coran 7,157 dit que des gens trouvent le Prophète « écrit chez eux dans la Torah et l'Évangile ».",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Yajidūnahu maktūban ʿindahum : verbe à l'inaccompli, bien rendu. Le verset dit « le messager, le prophète ummī » sans nommer Muhammad. L'identification vient de Tabari et de la tradition. Le verset cite les deux livres ; la question n'en vise qu'un.",
+  "sources": [
+   "S-1004",
+   "S-1268"
+  ]
+ },
+ {
+  "id": "Q-JU-IS",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Le récit d'Abdallah ibn Amr sur le Prophète « dans la Torah » ressemble surtout à Isaïe 42.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "La ressemblance est réelle : serviteur, pas de cris dans les marchés, yeux aveugles ouverts. Mais le texte commence par les mots de Coran 33,45, et le narrateur le dit. C'est un mélange, non une citation d'Isaïe. La défense ne le signale pas.",
+  "sources": [
+   "S-1339",
+   "S-1004"
+  ]
+ },
+ {
+  "id": "IS-03",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Coran 32,3, 28,46 et 34,44 disent qu'aucun avertisseur n'était venu avant Muhammad, face à 35,24 qui en donne un à chaque communauté.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Les quatre versets existent et sont bien rendus. 35,24 emploie khalā, « est passé » : un avertisseur ancien, que l'attaque envisage. Tabari applique 32,3 aux Quraysh. La tension est réelle, non une contradiction formelle.",
+  "sources": [
+   "S-1004",
+   "S-1335"
+  ]
+ },
+ {
+  "id": "IS-04",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "L'arabe de Tirmidhi 3192 porte ghalabat, « ont vaincu », lecture que Tesei juge secondaire.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Vérifié dans l'arabe : « ghalabati r-Rūm », puis la note « ainsi lisait Nasr ibn Ali ». Tesei défend ghulibat comme lecture originale. Les degrés donnés pour 3194 sont aussi exacts : faible chez Albani, bon chez trois autres.",
+  "sources": [
+   "S-1336",
+   "S-1161",
+   "S-1163"
+  ]
+ },
+ {
+  "id": "IS-04",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "Biḍʿ signifie le plus souvent de trois à neuf, avec des avis divergents ; Coran 30,2-4 annonce la victoire après la défaite.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Texte et sens conformes. Un dictionnaire arabe ouvert donne « entre trois et neuf ». Tirmidhi 3193 dit « moins de dix ». Le mot reste souple et le verset ne fixe pas le départ du délai, comme le dossier le reconnaît.",
+  "sources": [
+   "S-1004",
+   "S-1168",
+   "S-1164"
+  ]
+ },
+ {
+  "id": "IS-06",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Bukhari 1059 montre le Prophète effrayé, craignant l'Heure ; Coran 67,5 fait des lampes du ciel des projectiles contre les démons.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Faziʿan yakhshā an takūna s-sāʿa, puis « Dieu effraie par là ses serviteurs » : conforme. La crainte de l'Heure est l'explication du narrateur, non une parole du Prophète. 67,5 dit rujūman li-sh-shayāṭīn.",
+  "sources": [
+   "S-1276",
+   "S-1004"
+  ]
+ },
+ {
+  "id": "IS-08",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Coran 16,67 cite une « boisson enivrante » (sakar) avec une bonne nourriture, dans un signe pour ceux qui raisonnent.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Sens bien attesté : Lane donne d'abord « vin », avant l'interdiction. Mais il est présenté comme sûr. Lane rapporte aussi « ce qui est interdit », vinaigre ou nourriture. Tabari exclut ici la boisson enivrante.",
+  "sources": [
+   "S-1004",
+   "S-1376",
+   "S-1337"
+  ]
+ },
+ {
+  "id": "IS-08",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Tabari refuse l'abrogation de 16,67 et comprend sakar comme une boisson permise ; Ibn Abbas y voit l'illicite.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "Vérifié dans l'arabe. Tabari conclut : tout ce qu'il est licite de boire, tiré du dattier et de la vigne. Il écarte le vin et toute boisson enivrante. C'est son choix, fondé en partie sur la loi, non l'avis unique.",
+  "sources": [
+   "S-1337"
+  ]
+ },
+ {
+  "id": "IS-07",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Rabīʿ, nom de deux mois, signifie « printemps » et garde la trace d'un ancien lien aux saisons.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Le lien aux saisons est juste : Lane dit que ces mois furent nommés quand la terre portait de l'herbe. Mais « printemps » est trop étroit. En arabe ancien, rabīʿ désigne aussi l'automne et la saison des pluies.",
+  "sources": [
+   "S-1377"
+  ]
+ },
+ {
+  "id": "IS-01",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "Coran 15,9 : « Nous avons fait descendre le Rappel, et nous en sommes les gardiens », sans préciser le moyen de cette garde.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "Texte conforme. Dhikr est bien « rappel » ; « le Coran » est le choix de Hamidullah et la lecture de Tabari. Le même laḥāfiẓūn sert en 12,12 pour Joseph. Le dossier n'en tire pas une preuve sur les manuscrits.",
+  "sources": [
+   "S-1004",
+   "S-1147",
+   "S-1149",
+   "S-1150"
+  ]
+ },
+ {
+  "id": "IS-02",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "Ṣamad (Coran 112,2) : celui vers qui l'on se tourne dans le besoin ; le sens « sans creux » est aussi ancien.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "Lane confirme : seigneur à qui l'on a recours, et sens de solide. Le mot est unique dans le Coran. Le dossier dit avec raison que l'indépendance totale de Dieu vient en partie des exégètes.",
+  "sources": [
+   "S-1004",
+   "S-1154",
+   "S-1155",
+   "S-1156"
+  ]
+ },
+ {
+  "id": "JU-01",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "Coran 5,43 : les juifs du temps ont « chez eux » la Torah, où est le jugement de Dieu.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Wa-ʿindahumu t-tawrātu fīhā ḥukmu llāh : conforme, phrase circonstancielle au présent. Le dossier signale 5,41, sur les paroles déplacées de leurs places. Il reconnaît que 5,43 ne tranche pas seul entre texte, sens et application.",
+  "sources": [
+   "S-1004",
+   "S-1009"
+  ]
+ },
+ {
+  "id": "Q-JU-HI",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Chāndogya 5.10.7 promet aux conduites « puantes » une matrice puante : chien, porc ou caṇḍāla.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Texte local conforme : kapūyacaraṇāḥ, śvayoni, sūkarayoni, caṇḍālayoni. Monier-Williams rend kapūya par « malodorant » et caraṇa par « conduite », avec renvoi à ce passage. Le verset oppose cette naissance à celles des trois premières castes.",
+  "sources": [
+   "S-1216",
+   "S-1270",
+   "S-1379"
+  ]
+ },
+ {
+  "id": "Q-CH-HI",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Shankara, sur Brahma-Sūtra 1.3.38, approuve l'exclusion du śūdra du Véda et cite le plomb fondu.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Lu chez Thibaut. Les peines citées viennent de la smṛti, non d'une śruti. Shankara admet que des śūdras comme Vidura gardent le fruit d'un savoir acquis, et l'accès aux épopées et purāṇas. Il maintient l'exclusion du Véda.",
+  "sources": [
+   "S-1226"
+  ]
+ },
+ {
+  "id": "Q-CH-HI",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Aitareya Brāhmaṇa 2.19 : Kavaṣa, chassé comme fils d'une esclave, est rappelé car « les dieux le connaissent ».",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "Texte conforme. Les sages le disent aussi « joueur » et « non-brahmane » (kitavo 'brāhmaṇaḥ), mots non cités. Le récit réhabilite un homme reconnu par la déesse. Il n'énonce pas une règle générale d'accès.",
+  "sources": [
+   "S-1353"
+  ]
+ },
+ {
+  "id": "Q-CH-HI",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Vājasaneyi Saṃhitā 26.2 adresse une « parole bienfaisante » aussi au śūdra, sans dire qu'il s'agit du Véda.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "L'édition locale porte vācaṃ kalyāṇīm et śūdrāya. Kalyāṇa : beau, bienfaisant, propice. La suite demande d'être cher aux dieux et au donateur d'honoraires. La réserve de HI est juste. L'édition classe ces formules comme supplémentaires (khila).",
+  "sources": [
+   "S-1216",
+   "S-1380"
+  ]
+ },
+ {
+  "id": "HI-03",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "Rig-Véda 1.164.46 : « ce qui est un, les inspirés le disent de plusieurs façons » ; la formule moderne sur « la Vérité » dépasse le texte.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Texte conforme. Sat est un participe neutre : « étant, ce qui est ». Monier-Williams réserve le sens de « Brahma » au Vedānta. Le premier demi-vers nomme bien Indra, Mitra, Varuna, Agni et l'oiseau céleste.",
+  "sources": [
+   "S-1215",
+   "S-1237",
+   "S-1240"
+  ]
+ },
+ {
+  "id": "HI-03",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Gītā 7.20, 7.23 et 9.24 jugent sévèrement ceux qui vont vers d'autres divinités : connaissance emportée, peu d'intelligence, chute.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Hṛtajñānāḥ, alpamedhasām et cyavanti sont dans le texte et bien rendus. Le contexte de 9.20-25 est le culte des dieux, ancêtres et esprits. L'attaque omet 7.21-22, où Krishna affermit lui-même leur foi.",
+  "sources": [
+   "S-1218",
+   "S-1381",
+   "S-1382"
+  ]
+ },
+ {
+  "id": "HI-03",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Yāska voit en Agni « le grand Soi » (7.18) et écrit qu'un seul Soi est loué diversement (7.4).",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Sanskrit et traductions lus chez Vielle. Nuance : d'après lui, les principaux manuscrits de Sarup portent « ca », soit « Agni et le grand Soi ». C'est l'exégèse de Yāska, plus tardive, non le sens démontré de l'hymne.",
+  "sources": [
+   "S-1351"
+  ]
+ },
+ {
+  "id": "HI-03",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Gītā 4.11 : les hommes suivent le chemin de Krishna « de toutes parts » (sarvaśaḥ), appui pour l'accueil des cultes divers.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Sarvaśas signifie aussi « entièrement, en toute manière ». La même phrase, mot pour mot, est en 3.23, où elle veut dire « suivraient mon exemple ». La lecture par la diversité des voies est traditionnelle et possible, non certaine.",
+  "sources": [
+   "S-1218",
+   "S-1383",
+   "S-1352"
+  ]
+ },
+ {
+  "id": "HI-04",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Gītā 16.19-20 : Krishna jette « à jamais » (ajasram) les cruels dans des matrices démoniaques, vers la voie la plus basse.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Ajasra : « non entravé, perpétuel » ; ajasram : « perpétuellement, à jamais ». Il peut donc dire « sans cesse ». Āsurī yoni et adhamā gati sont bien rendus. Les versets 21-22 ouvrent ensuite une issue à qui quitte désir, colère et avidité.",
+  "sources": [
+   "S-1218",
+   "S-1264"
+  ]
+ },
+ {
+  "id": "HI-04",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Rāmānuja comprend 16.19 comme un cycle de renaissances prolongé, ce qui adoucit le verset.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Il parle bien d'un cycle prolongé en 16.19. Mais son commentaire de 16.20, non signalé, dit que ces êtres n'atteignent jamais Krishna et descendent toujours plus bas. En 16.22, l'homme libéré est l'homme en général, non expressément ces cruels.",
+  "sources": [
+   "S-1352",
+   "S-1218"
+  ]
+ },
+ {
+  "id": "HI-02",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "Les « mêmes noms » que le traité (Mitra, Varuna, Indra, Nāsatya) se retrouvent réunis dans un vers du Rig-Véda.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Rig-Véda 10.125.1 porte aśvinā, pas nāsatyā, et joint Agni à Indra. Le rapprochement passe par une équivalence sûre : Nāsatya nomme les Aśvin dans le Rig-Véda. Ce sont les mêmes dieux, pas exactement les mêmes noms.",
+  "sources": [
+   "S-1215",
+   "S-1236",
+   "S-1213"
+  ]
+ },
+ {
+  "id": "Q-IS-HI",
+  "ou": "defense",
+  "type": "langue",
+  "fait": "Brahma-Sūtra 2.1.22 distingue le Brahman créateur de l'âme ; Gītā 12.1-5 préfère la dévotion, mais les deux voies atteignent Krishna.",
+  "constat": "exact",
+  "essentiel": false,
+  "explication": "Thibaut : le Brahman « séparé » est le créateur, d'après la déclaration de différence. Gītā 12.2 dit les dévots yuktatamāḥ ; 12.4 dit que les autres « m'atteignent aussi » ; 12.5 juge leur voie plus pénible.",
+  "sources": [
+   "S-1226",
+   "S-1218"
+  ]
+ },
+ {
+  "id": "HI-06",
+  "ou": "attaque",
+  "type": "langue",
+  "fait": "Manu 2.30 fixe la nomination à un jour lunaire, un moment et un astérisme favorables ; Medhātithi renvoie à l'astrologie.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Puṇye tithau muhūrte vā nakṣatre vā : sens bien rendu. Le verset seul ne nomme pas l'astrologie. C'est Medhātithi qui explique muhūrta par le signe zodiacal levant, et le traducteur qui écrit « Astrology ». L'attaque l'attribue correctement au commentateur.",
+  "sources": [
+   "S-1288"
+  ]
+ },
+ {
+  "id": "HI-08",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "Devadeva, « dieu des dieux », est commun au pilier d'Héliodore et à Gītā 10.15 ; bhāgavata signifie adorateur de Vishnu ou Krishna.",
+  "constat": "exact",
+  "essentiel": true,
+  "explication": "Le vocatif devadeva est dans le texte local. Monier-Williams cite 10.15 et note le même titre pour Brahmā, Shiva et Gaṇesha. Le dossier dit lui-même que ce titre commun montre une dévotion, pas une citation.",
+  "sources": [
+   "S-1218",
+   "S-1253",
+   "S-1252"
+  ]
+ },
+ {
+  "id": "CH-07",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "Le jyotisha, discipline auxiliaire du Véda, est opposé à l'Église comme si le mot désignait déjà l'horoscope.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Monier-Williams : science du mouvement des astres et des divisions du temps, court traité fixant jours et heures des sacrifices védiques. Le sens « astrologie » est postérieur. L'attaque l'a relevé et la défense l'a accepté.",
+  "sources": [
+   "S-1384",
+   "S-1064"
+  ]
+ },
+ {
+  "id": "CH-02",
+  "ou": "argument",
+  "type": "langue",
+  "fait": "En Gītā 4,8, « le divin naît aussi pour ruiner les méchants », en contraste avec le Christ mort pour des pécheurs.",
+  "constat": "imprecis",
+  "essentiel": false,
+  "explication": "Vināśāya ca duṣkṛtām est bien rendu. Mais le verset commence par la protection des bons et finit par l'établissement du dharma. Le « aussi » ne suffit pas à le dire. 9.30-31 accueille même le grand pécheur dévot. CH a retiré le contraste.",
+  "sources": [
+   "S-1218"
+  ]
+ }
+]

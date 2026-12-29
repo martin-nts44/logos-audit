@@ -1,0 +1,239 @@
+{
+ "id": "F-08",
+ "affirmation": "Les expériences de mort imminente sont les mêmes partout",
+ "traditions": "Argument commun à plusieurs religions (catholique dans V-03 et V-04, juif dans V-11) ; récits étudiés en milieu chrétien, hindou, bouddhiste, musulman, chinois et dans des peuples autochtones ; critique neurologique",
+ "entrees": [
+  "P-046",
+  "P-018",
+  "O-045",
+  "O-090"
+ ],
+ "videos": [
+  "V-03-a23",
+  "V-04-a23",
+  "V-11-a21"
+ ],
+ "resume": "Des gens de pays très différents racontent bien une expérience de mort imminente, et plusieurs séries séparées retrouvent un fond commun : bien-être, sortie du corps, lumière, rencontre d'êtres ou d'un autre lieu. Mais la phrase dit « les mêmes », et « partout ». Aucune source ne le montre : zéro origine indépendante. Règle de lecture : une source qui appuie seulement le fond commun, ou qui contredit la phrase, est notée « partiel » et ne compte pas. Dans 154 récits étudiés à Liège, aucun trait ne se retrouve dans tous : le tunnel est dans 47 % et la revue de vie dans 16 %. En Thaïlande, dix récits n'ont presque ni tunnel ni lumière : des messagers du dieu de la mort font visiter l'enfer, puis renvoient la personne à cause d'une erreur. Enfin, la plupart de ceux qui survivent à un arrêt du cœur ne racontent rien de tel : 18 % aux Pays-Bas, 10 % aux États-Unis.",
+ "chaine": [
+  {
+   "source": "R. Moody, « Life After Life », livre qui a fixé le modèle connu du public",
+   "date": "1975",
+   "genre": "enquete",
+   "tire_de": "Récits recueillis par l'auteur auprès d'environ 150 personnes ; livre non ouvert, connu ici par deux articles qui le résument",
+   "niveau": "origine_inconnue",
+   "camp": "favorable",
+   "dit": "Dresse une liste de quinze traits fréquents, dont le tunnel, la lumière et la revue de vie. C'est de là que vient l'image d'une expérience toujours semblable. Le livre part de gens que l'auteur a rencontrés, pas d'un échantillon tiré dans plusieurs cultures.",
+   "sources": [
+    "S-509",
+    "S-552"
+   ]
+  },
+  {
+   "source": "P. van Lommel et ses collègues, étude dans dix hôpitaux des Pays-Bas (The Lancet)",
+   "date": "2001",
+   "genre": "etude",
+   "tire_de": "Observation propre : 344 patients ramenés après un arrêt du cœur, interrogés à la suite",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "62 patients sur 344 (18 %) racontent une expérience, dont 41 (12 %) une expérience marquée. La fréquence ne dépend pas de la durée de l'arrêt. L'étude porte sur un seul pays : elle dit combien de gens racontent, pas si le contenu est le même ailleurs.",
+   "sources": [
+    "S-2423"
+   ]
+  },
+  {
+   "source": "B. Greyson, service de cardiologie d'un hôpital américain",
+   "date": "2003",
+   "genre": "etude",
+   "tire_de": "Observation propre : 1 595 patients admis à la suite sur trente mois",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "10 % des patients en arrêt cardiaque et 1 % des autres malades du cœur racontent une expérience. Un seul pays, là encore.",
+   "sources": [
+    "S-2424"
+   ]
+  },
+  {
+   "source": "S. Parnia et ses collègues, Southampton puis étude AWARE dans plusieurs hôpitaux",
+   "date": "2001 et 2014",
+   "genre": "etude",
+   "tire_de": "Observation propre ; même échelle que Greyson, qui signe aussi l'étude de 2014",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "En 2001, 11 % de 63 survivants ont des souvenirs. En 2014, 46 % des 140 survivants interrogés ont des souvenirs, rangés en sept thèmes dont la peur, les animaux ou les plantes. Seuls 9 % ont une expérience de mort imminente au sens de l'échelle.",
+   "sources": [
+    "S-2425",
+    "S-2426"
+   ]
+  },
+  {
+   "source": "C. Martial et l'équipe de Liège, analyse de 154 récits",
+   "date": "2017",
+   "genre": "etude",
+   "tire_de": "Observation propre : récits recueillis par l'équipe",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Aucun trait n'est présent dans tous les récits : paix 80 %, lumière 69 %, tunnel 47 %, revue de vie 16 %. L'ordre change aussi. Les auteurs jugent quand même les traits communs assez nombreux pour parler d'un même phénomène.",
+   "sources": [
+    "S-552"
+   ]
+  },
+  {
+   "source": "S. Pasricha et I. Stevenson, seize cas en Inde",
+   "date": "1986",
+   "genre": "enquete",
+   "tire_de": "Entretiens propres ; équipe de Virginie, celle de Greyson",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Plusieurs traits diffèrent des cas américains et semblent liés à la culture. Les auteurs refusent pourtant d'en conclure que tout vient de la culture.",
+   "sources": [
+    "S-2427"
+   ]
+  },
+  {
+   "source": "Z. Feng, survivants du tremblement de terre de Tangshan, Chine",
+   "date": "1992",
+   "genre": "enquete",
+   "tire_de": "Observation propre : 81 survivants du séisme de 1976",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Traits les plus fréquents : corps ressenti étrangement, pensée très vive, perte des émotions, impression de rêve, paix, revue de vie. L'auteur trouve ses résultats un peu différents de ceux d'Inde et des États-Unis, et pense que la culture et le type d'accident comptent.",
+   "sources": [
+    "S-2428"
+   ]
+  },
+  {
+   "source": "T. Murphy, dix récits de Thaïlande",
+   "date": "2001",
+   "genre": "etude",
+   "tire_de": "Récits thaïs publiés ou gardés dans un temple et un centre médical",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Presque aucun tunnel, pas de lumière, peu de joie. On voit des messagers de Yama, le dieu de la mort, une visite de l'enfer, un examen des actes, puis un retour parce qu'il y a eu erreur sur la personne. L'auteur note malgré tout des étapes comparables à celles d'Occident.",
+   "sources": [
+    "S-2429"
+   ]
+  },
+  {
+   "source": "H. Khoshab et ses collègues, survivants iraniens musulmans",
+   "date": "2020",
+   "genre": "etude",
+   "tire_de": "Entretiens propres avec huit survivants d'une réanimation",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Légèreté, vol, lumière, parfois tunnel, sortie du corps, et une revue de vie vécue dans un cadre religieux musulman. C'est l'un des récits non occidentaux les plus proches du modèle connu, mais huit personnes ne représentent pas un pays.",
+   "sources": [
+    "S-2430"
+   ]
+  },
+  {
+   "source": "Y. Xue et ses collègues, enquête chinoise en ligne",
+   "date": "2026",
+   "genre": "enquete",
+   "tire_de": "Réponses recueillies sur les réseaux sociaux ; questionnaire de l'équipe de Liège, dont un membre signe l'article",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Sur 23 récits près de la mort : émotions paisibles dans 12, lumière dans 10, sortie du corps dans 10, tunnel dans 6, revue de vie dans 7. Quatre contiennent des images propres à la Chine, comme la porte des esprits. Les faits médicaux ne sont pas vérifiés.",
+   "sources": [
+    "S-2431"
+   ]
+  },
+  {
+   "source": "G. Shushan, « Near-Death Experience in Indigenous Religions »",
+   "date": "2018",
+   "genre": "archive",
+   "tire_de": "Textes d'explorateurs, de missionnaires et d'ethnologues, souvent bien plus anciens que 1975 ; livre lu par une recension",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Des récits de ce genre existent en Amérique du Nord, en Océanie et, plus rarement, en Afrique, avant que Moody ne fixe le modèle. Leur nombre et leur contenu changent beaucoup d'une région à l'autre.",
+   "sources": [
+    "S-2432"
+   ]
+  },
+  {
+   "source": "G. Athappilly, B. Greyson et I. Stevenson, récits d'avant et d'après 1975",
+   "date": "2006",
+   "genre": "etude",
+   "tire_de": "24 récits anciens et 24 récents, étudiés par l'équipe de Virginie",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Sur quinze traits, un seul a augmenté après le livre de Moody : le tunnel. Les quatorze autres n'ont pas bougé. Le livre n'a donc pas fabriqué l'expérience, mais il a pu répandre le tunnel.",
+   "sources": [
+    "S-2433"
+   ]
+  },
+  {
+   "source": "A. Kellehear, revue des cas non occidentaux",
+   "date": "1993",
+   "genre": "synthese",
+   "tire_de": "Études déjà publiées",
+   "niveau": "repetition",
+   "camp": "critique",
+   "dit": "Le tunnel et la revue de vie se trouvent surtout dans les sociétés marquées par de grandes religions historiques. Une théorie du cerveau construite sur ces deux traits serait donc partie trop vite.",
+   "sources": [
+    "S-2434"
+   ]
+  },
+  {
+   "source": "J. Belanti, M. Perera et K. Jagadheesan, comparaison entre cultures",
+   "date": "2008",
+   "genre": "synthese",
+   "tire_de": "Études déjà publiées",
+   "niveau": "repetition",
+   "camp": "neutre",
+   "dit": "Des thèmes communs et des différences rapportées. Les auteurs les expliquent surtout par la langue, la religion et l'éducation, qui filtrent le récit.",
+   "sources": [
+    "S-2435"
+   ]
+  }
+ ],
+ "origines_independantes": 0,
+ "etabli": "Des personnes proches de la mort racontent des expériences fortes dans tous les grands milieux étudiés, y compris avant 1975. Un fond commun revient souvent : paix ou légèreté, sentiment d'être hors de son corps, lumière, rencontre d'êtres, passage vers un autre lieu. Aucun trait n'est présent partout. Le tunnel et la revue de vie, les plus connus du public, sont parmi les moins universels. La majorité des survivants d'un arrêt du cœur ne racontent rien de tel. Il existe aussi des expériences effrayantes.",
+ "non_etabli": "Que les récits soient identiques d'un pays à l'autre. Quelle est la part de l'expérience elle-même et la part du récit : on ne lit que des récits, souvent faits des années après. La fréquence réelle dans la plupart des pays : hors d'Occident, on a surtout de petites séries de 8 à 81 personnes, sans suivi à l'hôpital. Le chiffre de 220 millions de cas cité dans V-11 n'a pas de source retrouvée. Que le fond commun prouve une vie après la mort, ou qu'il prouve le contraire.",
+ "explications": [
+  {
+   "explication": "Un cerveau commun produit un fond commun",
+   "appui": "Une étude a comparé 625 récits de mort imminente à environ 15 000 récits de prises de drogues : ceux de la kétamine sont les plus proches. Sous DMT, 13 volontaires en bonne santé donnent des réponses très semblables à celles de gens ayant frôlé la mort, contre placebo. On trouve aussi des récits du même type sans aucun danger de mort.",
+   "limite": "Se ressembler n'est pas être identique : chez 31 personnes ayant vécu les deux, la sortie du corps est plus forte près de la mort et les images plus fortes sous psychédélique. Aucune mesure n'a encore montré, chez un mourant, quel mécanisme produit le récit.",
+   "sources": [
+    "S-2436",
+    "S-2437",
+    "S-2438",
+    "S-2440"
+   ]
+  },
+  {
+   "explication": "Une même réalité, vue à travers des cultures différentes",
+   "appui": "Le fond commun existe hors d'Occident et avant 1975. Pour Greyson, les différences viennent de la difficulté à mettre en mots une expérience qui dépasse le langage. Pasricha et Stevenson défendent une prudence proche.",
+   "limite": "Si chaque différence est mise sur le compte du langage, plus aucun récit ne peut contredire l'idée. Un tour de l'enfer suivi d'un renvoi pour erreur n'est pas une simple traduction d'un tunnel et d'une lumière aimante. Et les images cachées au plafond n'ont encore été reconnues par personne (zéro sur 28 dans AWARE II). Il existe aussi des expériences effrayantes, que cette lecture explique mal.",
+   "sources": [
+    "S-2439",
+    "S-509",
+    "S-2427",
+    "S-2429",
+    "S-133"
+   ]
+  },
+  {
+   "explication": "Les attentes et la religion façonnent l'expérience ou son récit",
+   "appui": "Messagers de Yama en Thaïlande, revue de vie musulmane en Iran, porte des esprits en Chine. Tunnel plus fréquent après le livre de Moody.",
+   "limite": "Quatorze traits sur quinze n'ont pas changé après 1975. Des gens racontent aussi des choses contraires à leur foi, selon Greyson. La culture explique bien les différences, moins bien ce qui revient partout.",
+   "sources": [
+    "S-2429",
+    "S-2430",
+    "S-2431",
+    "S-2433",
+    "S-509"
+   ]
+  },
+  {
+   "explication": "L'outil de mesure et le tri des témoins renforcent la ressemblance",
+   "appui": "Beaucoup d'études ne gardent que les récits qui dépassent une note fixée sur l'échelle de Greyson : on choisit donc ceux qui se ressemblent. Les récits envoyés par des volontaires ont plus de traits typiques que ceux recueillis à l'hôpital.",
+   "limite": "Cela grossit la ressemblance, sans la créer : des récits proches existaient avant toute échelle. Et les prospectifs, moins triés, trouvent encore des expériences marquées chez environ un survivant sur dix.",
+   "sources": [
+    "S-2440",
+    "S-2423",
+    "S-2432"
+   ]
+  }
+ ]
+}

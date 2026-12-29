@@ -1,0 +1,4 @@
+[
+{"fichier":"bilara-data-1be3182f01317af882f6427c2b8474a0c6d6bd3b.tar.gz","url":"https://codeload.github.com/suttacentral/bilara-data/tar.gz/1be3182f01317af882f6427c2b8474a0c6d6bd3b","date":"2026-12-28T14:12:34.502Z","octets":31455290,"sha256":"4eab65c4d10e7c8290f71d354d94cf2f3526db78f0bf3c3ee4e0730ae4b32ad0"},
+{"fichier":"dhammapada_hu_1878.json","url":"https://fr.wikisource.org/w/api.php?action=parse&page=Le+Dhammapada%2FTexte+entier&prop=text%7Crevid&redirects=1&format=json&formatversion=2","date":"2026-12-28T14:34:08.700Z","octets":244365,"sha256":"3e57e5766249c857900e4db0ec6e5dba07702541bede2efebd10b75c4a896a4f"}
+]

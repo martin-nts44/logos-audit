@@ -1,0 +1,178 @@
+{
+ "id": "F-02",
+ "affirmation": "Un peuple attendait un sauveur au Ier siècle, selon des auteurs non chrétiens",
+ "traditions": "Judaïsme ancien ; argument chrétien des prophéties ; historiens romains",
+ "entrees": [
+  "P-037",
+  "P-038",
+  "P-039",
+  "O-130",
+  "O-147"
+ ],
+ "videos": [
+  "V-04-a27"
+ ],
+ "resume": "Trois origines séparées et non chrétiennes attestent une attente juive autour du Ier siècle : les Psaumes de Salomon 17, les règles et commentaires de Qumrân, et Josèphe. On cite souvent Josèphe, Tacite et Suétone comme trois témoins de la même prophétie. C'est très probablement un seul : les deux Romains emploient les mêmes mots latins, écrivent trente à quarante-cinq ans après Josèphe, et un spécialiste conclut que Josèphe est leur source la plus probable. L'attente n'était ni unanime ni identique : un roi guerrier, un prêtre, un prophète, ou deux messies à la fois. Aucun de ces textes n'attend un sauveur crucifié. Ces groupes lisent les mêmes Écritures ; ils sont comptés à part parce que chacun témoigne de sa propre attente, pas parce que leurs idées seraient nées séparément. Règle de lecture : une source chrétienne, ou qui parle d'un fait voisin, est notée « partiel » et ne compte pas.",
+ "chaine": [
+  {
+   "source": "Psaumes de Salomon 17, versets 21 à 32",
+   "date": "vers 70-40 av. J.-C. pour la composition",
+   "genre": "temoignage_direct",
+   "tire_de": "Prière propre à son auteur, nourrie des promesses faites à David",
+   "niveau": "independant",
+   "camp": "neutre",
+   "dit": "L'auteur demande à Dieu un roi, « the son of Dauid », pour briser les oppresseurs et gouverner avec justice. Le texte ne survit qu'en grec et en syriaque, copié par des chrétiens. Une retouche est probable au verset 32, mais elle ne change pas l'attente du roi.",
+   "sources": [
+    "S-2373",
+    "S-2374"
+   ]
+  },
+  {
+   "source": "Qumrân : Règle de la communauté 9.11, 4Q252, 4Q174",
+   "date": "copies du IIe siècle av. J.-C. au Ier siècle apr. J.-C.",
+   "genre": "archive",
+   "tire_de": "Textes propres au groupe, retrouvés dans des grottes, jamais recopiés par des chrétiens",
+   "niveau": "independant",
+   "camp": "neutre",
+   "dit": "La Règle attend un prophète et « les messies d'Aaron et d'Israël », donc deux. 4Q252 attend « le messie de justice, le rejeton de David ». 4Q174 parle du même rejeton de David, qui se lèvera pour sauver Israël.",
+   "sources": [
+    "S-2239",
+    "S-437"
+   ]
+  },
+  {
+   "source": "Qumrân : 4Q521 et 4Q246",
+   "date": "Ier siècle av. J.-C. environ",
+   "genre": "archive",
+   "tire_de": "Mêmes grottes et même collection que la ligne précédente",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "4Q521 dit que le ciel et la terre écouteront « son messie ». 4Q246 parle d'un personnage appelé « fils de Dieu », sans dire clairement s'il est bon ou mauvais. Les manuscrits sont abîmés.",
+   "sources": [
+    "S-2239"
+   ]
+  },
+  {
+   "source": "Flavius Josèphe, Guerre des Juifs 6.312-313",
+   "date": "vers 75-79",
+   "genre": "temoignage_direct",
+   "tire_de": "Ce qu'il a vu et entendu : il a commandé en Galilée pendant la révolte ; il cite aussi les livres sacrés",
+   "niveau": "independant",
+   "camp": "neutre",
+   "dit": "Un oracle ambigu annonçait qu'à cette époque quelqu'un du pays gouvernerait le monde. Selon lui, c'est ce qui a le plus poussé à la guerre. Il ajoute que beaucoup de sages s'y sont trompés et que l'oracle désignait Vespasien. Il ne dit pas de quel texte il s'agit.",
+   "sources": [
+    "S-555"
+   ]
+  },
+  {
+   "source": "Flavius Josèphe, Guerre des Juifs 3.399-402",
+   "date": "vers 75-79, scène placée en 67",
+   "genre": "temoignage_direct",
+   "tire_de": "Même auteur",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "Prisonnier, Josèphe annonce à Vespasien qu'il sera empereur. Il a donc un intérêt personnel à lire l'oracle ainsi : cette prédiction l'a aidé à survivre, puis à être libéré.",
+   "sources": [
+    "S-2375"
+   ]
+  },
+  {
+   "source": "Tacite, Histoires 5.13",
+   "date": "vers 105-109",
+   "genre": "recit_rapporte",
+   "tire_de": "Source non nommée ; très probablement Josèphe, ou une source commune aux deux",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "D'anciens écrits des prêtres annonçaient que l'Orient deviendrait fort et que des hommes partis de Judée seraient les maîtres. Il l'applique à Vespasien et à Titus, comme Josèphe.",
+   "sources": [
+    "S-2376",
+    "S-2378"
+   ]
+  },
+  {
+   "source": "Suétone, Vespasien 4.5",
+   "date": "vers 120",
+   "genre": "recit_rapporte",
+   "tire_de": "Source non nommée ; mêmes mots latins que Tacite (« Iudaea profecti rerum potirentur »)",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Une vieille croyance, répandue dans tout l'Orient, promettait le pouvoir à des hommes venus de Judée. L'étendue « dans tout l'Orient » n'est dite que par lui et n'est pas confirmée ailleurs.",
+   "sources": [
+    "S-2377",
+    "S-2378"
+   ]
+  },
+  {
+   "source": "J. W. van Henten, étude des trois textes",
+   "date": "2015",
+   "genre": "etude",
+   "tire_de": "Josèphe, Tacite et Suétone",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "Les ressemblances sont trop fortes pour trois récits séparés. L'explication la plus probable est que Josèphe est la source des deux Romains ; une source commune reste possible. L'oracle est trop vague pour désigner un verset précis.",
+   "sources": [
+    "S-2378"
+   ]
+  },
+  {
+   "source": "Évangiles : Luc 3.15 et Matthieu 11.3",
+   "date": "fin du Ier siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Tradition chrétienne, qui raconte l'attente après coup",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Le peuple « était dans l'attente » et se demandait si Jean était le Christ. Le texte va dans le même sens, mais il est chrétien : il ne compte pas pour cette affirmation.",
+   "sources": [
+    "S-2379",
+    "S-555"
+   ]
+  },
+  {
+   "source": "Colloque de Princeton sur le messie, dirigé par J. Charlesworth",
+   "date": "1987, publié en 1992",
+   "genre": "synthese",
+   "tire_de": "Les mêmes textes juifs anciens",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Thèse centrale : tous les Juifs n'attendaient pas un messie, et ceux qui en attendaient un ne pensaient pas au même. Il n'y avait donc pas un modèle unique que Jésus aurait rempli ou non.",
+   "sources": [
+    "S-2380"
+   ]
+  }
+ ],
+ "origines_independantes": 3,
+ "etabli": "Avant et pendant le Ier siècle, plusieurs groupes juifs attendaient une ou plusieurs figures envoyées par Dieu. Des textes antérieurs à Jésus le montrent sans passer par les chrétiens. Josèphe dit qu'une telle attente a nourri la révolte de 66.",
+ "non_etabli": "Il n'est pas établi que le peuple entier attendait un sauveur, ni qu'on l'attendait à une date calculée, ni qu'on attendait quelqu'un comme Jésus. Tacite et Suétone ne sont pas des confirmations séparées. Une attente montre comment un texte était lu ; elle ne montre pas qu'il prédisait juste.",
+ "explications": [
+  {
+   "explication": "L'attente vient de promesses anciennes relues dans une époque dure",
+   "appui": "Psaumes de Salomon 17 répond à la prise de Jérusalem par Pompée, et le texte de Josèphe à l'occupation romaine.",
+   "limite": "Cela explique la force de l'attente, sans dire si les promesses étaient vraies.",
+   "sources": [
+    "S-2374",
+    "S-555"
+   ]
+  },
+  {
+   "explication": "L'attente prouve que les prophéties annonçaient un homme à cette époque",
+   "appui": "Des lecteurs juifs d'avant Jésus lisaient bien certains textes comme des annonces.",
+   "limite": "Les figures attendues diffèrent, Josèphe désigne un empereur romain, et d'autres peuples attendaient aussi un sauveur futur.",
+   "sources": [
+    "S-2239",
+    "S-555",
+    "S-556",
+    "S-557"
+   ]
+  },
+  {
+   "explication": "L'oracle a servi la propagande de Vespasien",
+   "appui": "Les trois auteurs l'appliquent à la nouvelle dynastie, et Josèphe lui devait sa liberté.",
+   "limite": "Cela n'explique pas les textes plus anciens, où l'attente existe déjà sans Vespasien.",
+   "sources": [
+    "S-2375",
+    "S-2378",
+    "S-2373"
+   ]
+  }
+ ]
+}

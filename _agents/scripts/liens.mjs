@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { ancre } from './dossier.mjs';
 
 const racine = fileURLToPath(new URL('../../', import.meta.url));
-const ignores = new Set(['.git', '.lake', '.obsidian', 'node_modules', '_tmp', '.trash']);
+const ignores = new Set(['.git', '.lake', '.obsidian', 'node_modules', '_tmp', '.trash', 'raw', '.tmp', 'test-results']);
 
 function* notes(dossier) {
   for (const e of readdirSync(dossier, { withFileTypes: true })) {

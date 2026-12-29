@@ -1,0 +1,7 @@
+---
+import { listerArguments } from '../lib/contenu';
+
+const tous = listerArguments();
+const choisi = tous[Math.floor(Math.random() * tous.length)];
+return new Response(null, { status: 302, headers: { Location: `/arguments/${choisi.id}`, 'Cache-Control': 'no-store' } });
+---

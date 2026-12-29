@@ -1,0 +1,243 @@
+{
+ "id": "V-07",
+ "url": "https://www.youtube.com/watch?v=kV319mkU8W8",
+ "titre_reel": "Voici comment prouver que Dieu existe",
+ "chaine": "Abdelmonaim BOUSSENNA",
+ "date_publication": "2023-03-30",
+ "duree_s": 390,
+ "vues": 174368,
+ "langue": "fr",
+ "categorie": "croyante",
+ "tradition": "islam",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-07.txt",
+  "sha256": "7cb9494a8ca7e2f0a7de558cc3d5cf510154bca5b7467891679e54319bbb3393",
+  "lecture": "entière, de 0:00 à la fin (6:30), annonce de la plateforme comprise"
+ },
+ "intervenants": [
+  {
+   "nom": "Abdelmonaim Boussenna",
+   "role": "imam selon ses comptes nommés dans la description, seul à parler"
+  }
+ ],
+ "resume": "L'orateur s'adresse à des musulmans qui ne savent pas répondre quand on leur demande de prouver Dieu. Il propose quelques arguments simples, sans prétendre être complet. Le monde est préparé pour nous comme une chambre d'hôtel aménagée à notre goût. Toute trace suppose un passage, donc la création suppose un créateur. La nature est trop bien réglée pour venir du hasard. Ne pas voir Dieu ne montre pas qu'il n'existe pas. Enfin, il serait illogique que les grands criminels échappent à tout jugement.",
+ "arguments": [
+  {
+   "id": "V-07-a01",
+   "minute": "0:37",
+   "qui": "Abdelmonaim Boussenna",
+   "titre": "La chambre d'hôtel préparée d'avance",
+   "resume": "Un voyageur trouve dans sa chambre ses meubles, ses vêtements et son plat préféré disposés comme chez lui. Il comprend que quelqu'un a tout préparé. De même, l'homme trouve sur la Terre l'oxygène, l'eau et la nourriture qu'il lui faut. Dire que c'est un hasard n'est pas raisonnable.",
+   "sens": "pour",
+   "vise": "Un créateur qui a préparé la Terre pour l'homme",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-027",
+     "P-007",
+     "O-084"
+    ],
+    "note": "Même raison centrale que P-027 : des conditions trop favorables à la vie pour être un hasard. La vidéo prend l'exemple de la Terre au lieu des constantes de la physique. Cette version est plus fragile, car la réponse de O-084 s'applique directement : le vivant s'est adapté à son milieu, ce n'est pas le milieu qui a été mis à sa taille."
+   },
+   "sources": [
+    "S-576",
+    "S-577"
+   ]
+  },
+  {
+   "id": "V-07-a02",
+   "minute": "2:02",
+   "qui": "Abdelmonaim Boussenna",
+   "titre": "Les pas dans le désert supposent un passant",
+   "resume": "Un livre a un auteur, une maison a un constructeur, et des traces de pas montrent que quelqu'un est passé. De la même façon, l'existence de la création montre qu'il y a un créateur.",
+   "sens": "pour",
+   "vise": "Un créateur, cause du monde",
+   "source_citee": "aucune",
+   "citation": "les pas dans le désert indique le nécessaire passage d'un homme",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-008",
+     "P-004",
+     "P-029"
+    ],
+    "note": "Remontée de l'effet à sa cause, comme P-008 et P-004, avec l'idée de P-029 qu'une œuvre renvoie à un esprit. Nous reconnaissons des pas parce que nous avons déjà vu des gens marcher, alors que personne n'a vu naître des univers. Le mot « création » suppose aussi déjà ce qu'il faut prouver."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-07-a03",
+   "minute": "2:29",
+   "qui": "Abdelmonaim Boussenna",
+   "titre": "La complexité et l'harmonie de la nature",
+   "resume": "Les vents, les animaux, le système solaire, le cerveau, la digestion ou le cœur montrent une complexité et une harmonie que le hasard n'explique pas. L'orateur précise que ce n'est qu'une indication, à méditer sincèrement.",
+   "sens": "pour",
+   "vise": "Un créateur à l'origine de l'ordre de la nature et des corps",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-007",
+     "P-030",
+     "P-016"
+    ],
+    "note": "Argument du dessein sous sa forme générale, déjà couvert pour l'ordre de la nature (P-007), les organes (P-030) et la beauté (P-016). L'autre explication n'est pas le hasard seul : la sélection naturelle trie les variations (O-084). La vidéo n'en parle pas."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-07-a04",
+   "minute": "3:20",
+   "qui": "Abdelmonaim Boussenna",
+   "titre": "On croit déjà à des choses que l'on ne voit pas",
+   "resume": "Personne ne voit l'intelligence, la douleur ou le bonheur, et pourtant nous savons qu'ils existent, par leurs effets. Ne pas voir Dieu ne prouve donc pas qu'il n'existe pas.",
+   "sens": "pour",
+   "vise": "La formule « je ne crois que ce que je vois », opposée à l'existence de Dieu",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-152",
+     "O-154"
+    ],
+    "note": "Aucune entrée ne part de l'invisibilité de Dieu, et l'idée de connaître une chose par ses effets n'y est pas écrite. Mais O-152 pose déjà la bonne question : non pas « le voit-on ? », mais « quelles traces devrait-on trouver ? ». O-154 ajoute que l'invisible doit se distinguer de l'inexistant. L'argument est juste contre la formule visée, et il s'arrête là : la douleur est connue directement par celui qui la sent, et ses effets se contrôlent."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-07-a05",
+   "minute": "4:12",
+   "qui": "des incroyants, cités par Abdelmonaim Boussenna",
+   "titre": "Après la mort, il n'y a rien, comme avant la naissance",
+   "resume": "Nous n'avons aucun souvenir d'avant notre naissance, car nous n'étions rien. Après la mort, ce serait la même chose. L'orateur répond que la situation est différente : avant de naître, on n'a encore rien fait dont on puisse rendre compte.",
+   "sens": "contre",
+   "vise": "La vie après la mort",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-090"
+    ],
+    "note": "Même conclusion que O-090, mais pour une autre raison : O-090 s'appuie sur la dépendance de l'esprit envers le cerveau, ici c'est une comparaison entre l'avant et l'après. La réponse de O-090 (l'espérance porte sur une résurrection, pas seulement sur une âme) vaut en partie. L'argument est seulement rapporté, en deux phrases."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-07-a06",
+   "minute": "4:35",
+   "qui": "Abdelmonaim Boussenna",
+   "titre": "Les grands criminels ne peuvent pas échapper à toute justice",
+   "resume": "Si tout s'arrête à la mort, un homme responsable de massacres n'a qu'à mourir, ou se tuer, pour ne jamais répondre de rien. Celui qui a tué un proche et vit heureux ensuite s'en sort aussi. Il paraît plus logique qu'un jour des comptes existe.",
+   "sens": "pour",
+   "vise": "Un jugement après la mort, et donc un Dieu juge",
+   "source_citee": "le Jour des comptes, sans verset cité",
+   "citation": "il y aura des comptes un beau jour",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-011",
+     "P-017",
+     "O-040"
+    ],
+    "note": "Candidat le plus sérieux de cette vidéo. La raison centrale (sans jugement final, les pires injustices resteraient sans réponse) n'est défendue dans aucune entrée. P-011 parle de l'origine des devoirs, pas de leur sanction, et sa réponse ne touche pas ce point. Le doute vient de P-017 et de O-040 : qu'une chose soit souhaitable ne montre pas qu'elle existe, et la « justice finale » est chez Freud un exemple de désir. Cette réponse vise bien la forme donnée ici. Elle répond moins bien à la version de Kant, qui part d'un devoir et non d'un souhait. P-011 nomme Kant parmi ses défenseurs, mais son texte ne développe pas cette version. L'idée est aussi dans le Coran (45.21-22), que l'orateur ne cite pas."
+   },
+   "sources": [
+    "S-573",
+    "S-580"
+   ]
+  }
+ ],
+ "faits": [
+  {
+   "minute": "1:41",
+   "qui": "Abdelmonaim Boussenna",
+   "affirmation": "L'homme trouve sur la Terre l'oxygène qu'il lui faut, comme préparé d'avance",
+   "constat": "imprecis",
+   "explication": "L'air n'a pas toujours contenu d'oxygène : il en a manqué pendant près de la moitié de l'histoire de la Terre. Des microbes, les cyanobactéries, l'ont produit, et il s'est accumulé il y a 2,4 à 2,1 milliards d'années. Pour beaucoup d'êtres vivants de l'époque, c'était un poison. La vie qui respire est venue ensuite. Un croyant peut y voir une longue préparation, mais l'image d'une chambre prête à l'arrivée ne décrit pas ce qui s'est passé.",
+   "sources": [
+    "S-576"
+   ]
+  },
+  {
+   "minute": "1:41",
+   "qui": "Abdelmonaim Boussenna",
+   "affirmation": "L'homme trouve sur la Terre l'eau qu'il lui faut",
+   "constat": "imprecis",
+   "explication": "Plus de 96 % de l'eau de la Terre est salée. Plus des deux tiers de l'eau douce sont pris dans la glace. L'eau disponible suffit à nous faire vivre, mais elle est une petite part du total.",
+   "sources": [
+    "S-577"
+   ]
+  },
+  {
+   "minute": "3:07",
+   "qui": "Abdelmonaim Boussenna",
+   "affirmation": "Dans notre corps, tout marche en harmonie parfaite",
+   "constat": "imprecis",
+   "explication": "Le corps marche remarquablement bien, mais « parfaite » est de trop. L'OMS compte environ 410 000 enfants de moins de cinq ans morts chaque année de troubles présents à la naissance. Certains trajets sont aussi de simples héritages, comme le détour du nerf du larynx, commun à tous les vertébrés à quatre membres.",
+   "sources": [
+    "S-177",
+    "S-244"
+   ]
+  },
+  {
+   "minute": "4:54",
+   "qui": "Abdelmonaim Boussenna",
+   "affirmation": "Hitler s'est suicidé",
+   "constat": "exact",
+   "explication": "Oui, le 30 avril 1945. La phrase cite aussi Staline comme auteur de massacres, sans dire clairement qu'il se serait suicidé.",
+   "sources": [
+    "S-578"
+   ]
+  },
+  {
+   "minute": "5:41",
+   "qui": "Abdelmonaim Boussenna",
+   "affirmation": "Les musulmans appellent ce jour le Jour des comptes, ou Jour de la Résurrection",
+   "constat": "exact",
+   "explication": "Le Coran emploie l'expression, par exemple en 38.26 (yawm al-hisab). Les versets 45.21-22 relient ce jugement à la justice : le méchant et le juste ne peuvent pas être traités de la même façon.",
+   "sources": [
+    "S-579",
+    "S-580"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "0:00",
+   "lu": "mais celui-là salam aleykoum",
+   "probable": "formule d'ouverture en arabe, mal transcrite",
+   "effet": "Sans effet"
+  },
+  {
+   "minute": "4:48",
+   "lu": "qui a massacré Staline etc […] ils se sont Hitler notamment",
+   "probable": "ceux qui ont massacré, Staline et d'autres ; Hitler notamment s'est suicidé",
+   "effet": "Concerne V-07-a06 : la phrase est hachée, et on ne peut pas dire si l'orateur range Staline parmi les suicidés"
+  },
+  {
+   "minute": "5:08",
+   "lu": "tu n'écoutable de rien tu n'as pas comme une massacre",
+   "probable": "tu n'es comptable de rien, tu n'as pas commis de massacre",
+   "effet": "Concerne la réponse à V-07-a05, sens sûr"
+  },
+  {
+   "minute": "5:41",
+   "lu": "le jour des contes",
+   "probable": "le Jour des comptes",
+   "effet": "Sens sûr"
+  },
+  {
+   "minute": "6:12",
+   "lu": "que la puce soit",
+   "probable": "formule de salut en arabe, mal transcrite",
+   "effet": "Sans effet"
+  }
+ ],
+ "limites": "Sous-titres automatiques. Vidéo courte, extraite d'une série pour débutants : l'orateur dit lui-même que sa liste n'est pas complète. Il ne cite aucun verset, aucun auteur et aucune étude. Les versets du Coran ont été ajoutés par nous pour situer l'argument, ils ne viennent pas de la vidéo. L'origine de l'image des pas dans le désert n'a pas été recherchée."
+}

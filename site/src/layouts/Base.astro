@@ -1,0 +1,70 @@
+---
+import '../styles/polices.css';
+import '../styles/jetons.css';
+import '../styles/base.css';
+import '../styles/composants.css';
+import '../styles/impression.css';
+import garamond from '@fontsource-variable/eb-garamond/files/eb-garamond-latin-wght-normal.woff2?url';
+import ysabeau from '@fontsource-variable/ysabeau-office/files/ysabeau-office-latin-wght-normal.woff2?url';
+import Entete from '../components/Entete.astro';
+import Pied from '../components/Pied.astro';
+
+interface Props {
+  /** Titre de l'onglet, sans le nom du site. */
+  titre: string;
+  description: string;
+  /** Adresse de la rubrique à souligner dans le menu, par exemple '/arguments'. */
+  actif?: string;
+  /** false pour une page privée ou vide : elle ne doit pas être indexée. */
+  indexer?: boolean;
+}
+
+const { titre, description, actif, indexer = true } = Astro.props;
+const titreComplet = titre.includes('logos-audit') ? titre : `${titre} | logos-audit`;
+const canonique = new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
+const image = new URL('/apercu_partage.jpg', Astro.site ?? Astro.url).href;
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titreComplet}</title>
+    <meta name="description" content={description} />
+    {!indexer && <meta name="robots" content="noindex" />}
+    {indexer && <link rel="canonical" href={canonique} />}
+    <meta name="theme-color" content="#f6f5f4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0e182b" media="(prefers-color-scheme: dark)" />
+    <script is:inline src="/theme.js"></script>
+    <link rel="preload" href={garamond} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={ysabeau} as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="/icon-96.png" type="image/png" sizes="96x96" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="alternate" type="application/rss+xml" title="Derniers changements" href="/flux.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="logos-audit" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content={titreComplet} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonique} />
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="640" />
+    <meta
+      property="og:image:alt"
+      content="La main d'Adam et la main de Dieu se tendent sans se toucher, d'après la fresque de Michel-Ange."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <slot name="tete" />
+  </head>
+  <body>
+    <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+    <Entete actif={actif} />
+    <main id="contenu" tabindex="-1">
+      <slot />
+    </main>
+    <Pied />
+    <script src="../scripts/interface.ts"></script>
+  </body>
+</html>

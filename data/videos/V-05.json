@@ -1,0 +1,571 @@
+{
+ "id": "V-05",
+ "url": "https://www.youtube.com/watch?v=tygtsVbfgwM",
+ "titre_reel": "Prouver que Dieu existe grâce aux maths",
+ "chaine": "ChadSciences",
+ "date_publication": "2024-11-29",
+ "duree_s": 797,
+ "vues": 314524,
+ "langue": "fr",
+ "categorie": "neutre",
+ "tradition": "aucune ; l'orateur se range parmi les athées (mot coupé dans les sous-titres, à 0:00)",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-05.txt",
+  "sha256": "c396f817f4470a2fe4711b244a2f4d8326426ea31b2644346b5c10499128b15d",
+  "lecture": "entière, de 0:00 à la fin (13:17), passages publicitaires compris"
+ },
+ "intervenants": [
+  {
+   "nom": "ChadSciences",
+   "role": "vidéaste de vulgarisation, seul à parler"
+  }
+ ],
+ "resume": "Le vidéaste passe en revue des arguments de mathématiciens et de philosophes sur Dieu : la théière de Russell, le pari de Pascal, la preuve de Descartes, celle de Gödel contrôlée par ordinateur. Il critique presque chacun d'eux. Il imagine ensuite un Dieu qui manipulerait notre réalité comme dans Matrix. Il finit par l'idée qu'il préfère : Dieu et les mathématiques seraient une seule et même chose. Il dit lui-même que cette idée n'est pas validée. Le titre et l'introduction promettent une preuve, mais la vidéo n'en défend aucune jusqu'au bout.",
+ "arguments": [
+  {
+   "id": "V-05-a01",
+   "minute": "0:00",
+   "qui": "ChadSciences",
+   "titre": "La science explique tout, donc rien n'oblige à croire",
+   "resume": "Beaucoup d'athées pensent que Dieu n'existe pas parce que la science suffit à rendre compte de ce qui se passe dans le monde. Une personne rationnelle n'aurait donc aucune raison de croire. L'orateur rapporte cette idée, puis la reprend à 10:12.",
+   "sens": "contre",
+   "vise": "Dieu comme explication utile du monde",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-076"
+    ],
+    "note": "Même raison centrale : la science fait son travail sans avoir besoin de Dieu."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-05-a02",
+   "minute": "2:32",
+   "qui": "ChadSciences",
+   "titre": "La théière de Russell",
+   "resume": "Personne ne peut réfuter l'existence d'une théière trop petite pour être vue, qui tournerait autour du Soleil. Demander d'y croire pour cette raison serait absurde. Il en irait de même pour Dieu : ne pas pouvoir le réfuter ne le rend pas croyable. L'orateur va plus loin et conclut que Dieu n'existe presque sûrement pas.",
+   "sens": "contre",
+   "vise": "L'idée qu'on pourrait croire en Dieu parce que personne ne peut le réfuter",
+   "source_citee": "Bertrand Russell, la théière (texte non précisé)",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-151"
+    ],
+    "note": "C'est l'argument de O-151, avec la même image. La conclusion plus forte de la vidéo (Dieu n'existe certainement pas) ne vient pas de Russell et tombe sous la réponse de O-151."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-05-a03",
+   "minute": "3:10",
+   "qui": "ChadSciences",
+   "titre": "Le pari de Pascal",
+   "resume": "On ne sait pas si Dieu existe, mais on peut comparer les quatre cas. Croire donne le paradis si Dieu existe et ne coûte rien sinon. Ne pas croire mène à l'enfer si Dieu existe et ne rapporte rien sinon. On a donc intérêt à croire. L'orateur précise que cela ne montre pas que Dieu existe.",
+   "sens": "pour",
+   "vise": "La décision de croire en Dieu, pas son existence",
+   "source_citee": "Blaise Pascal, le pari, daté de 1669 dans la vidéo",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-021"
+    ],
+    "note": "Même tableau et même conclusion que P-021. La vidéo présente une version sans calcul des chances."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-05-a04",
+   "minute": "4:00",
+   "qui": "ChadSciences",
+   "titre": "Dieu verrait qu'on croit par calcul",
+   "resume": "Dieu est censé tout savoir. Il saurait donc que celui qui parie fait semblant, et le pari ne rapporterait rien.",
+   "sens": "contre",
+   "vise": "Le pari de Pascal",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-021",
+     "O-160"
+    ],
+    "note": "La réponse de P-021 dit déjà qu'un Dieu juste pourrait peu goûter une foi intéressée."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-05-a05",
+   "minute": "4:07",
+   "qui": "ChadSciences",
+   "titre": "On ne choisit pas ce que l'on croit",
+   "resume": "Même pour mille euros, personne ne peut se mettre à croire qu'il sait voler. La croyance ne se commande pas. Le pari demande donc une chose impossible.",
+   "sens": "contre",
+   "vise": "Le pari de Pascal, compris comme un ordre de croire",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-021",
+     "O-160"
+    ],
+    "note": "La raison (croire ne dépend pas de la volonté) n'est écrite nulle part dans le dossier. Mais P-021 y répond presque : il conclut qu'il faut vivre comme si Dieu existait et chercher la foi, pas croire sur commande. C'est aussi la réponse de Pascal lui-même, qui avait prévu l'objection (S-317). Donc ni vraiment présent, ni nouveau."
+   },
+   "sources": [
+    "S-317"
+   ]
+  },
+  {
+   "id": "V-05-a06",
+   "minute": "4:22",
+   "qui": "ChadSciences",
+   "titre": "Celui qui n'a jamais entendu parler de Dieu ne serait pas puni",
+   "resume": "Quelqu'un qui vit à l'écart et ignore tout de Dieu ne refuse pas de croire. Dieu ne le punirait pas pour cela. La case du tableau qui envoie tout incroyant en enfer est donc fausse.",
+   "sens": "contre",
+   "vise": "Le tableau du pari de Pascal",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-028",
+     "P-021"
+    ],
+    "note": "La raison (on ne punit pas une ignorance sans faute) est celle de O-028, et la conclusion (le tableau du pari est mal rempli) celle de P-021. À noter : Pascal parle à quelqu'un qui se pose déjà la question, donc l'exemple ne touche pas son cas."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-05-a07",
+   "minute": "4:48",
+   "qui": "ChadSciences",
+   "titre": "L'argument de Descartes : un être parfait doit exister",
+   "resume": "Tout le monde s'accorde à définir Dieu comme parfait. Une chose qui n'existe pas n'est pas parfaite. Donc Dieu existe.",
+   "sens": "pour",
+   "vise": "Existence d'un être parfait, tirée de sa seule définition",
+   "source_citee": "Descartes (texte non précisé)",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-001"
+    ],
+    "note": "Même passage de l'idée à l'existence que P-001. La version de Descartes fait de l'existence une perfection, là où Anselme parle d'un être tel que rien de plus grand ne peut être pensé."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-05-a08",
+   "minute": "5:05",
+   "qui": "ChadSciences",
+   "titre": "L'argument de Descartes tourne en rond",
+   "resume": "Si l'on met l'existence dans la définition de la perfection, on a déjà admis que Dieu existe. La conclusion répète le point de départ, comme si l'on prouvait une addition en la récitant.",
+   "sens": "contre",
+   "vise": "L'argument ontologique de Descartes",
+   "source_citee": "aucune",
+   "citation": "en gros on dit Dieu existe donc il existe",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-001",
+     "P-002"
+    ],
+    "note": "P-001 rejette déjà le passage de la définition à l'existence. La critique de circularité est proche de la réponse de P-002 (l'argument ne convainc que ceux qui acceptent la conclusion). Voir aussi V-06, où elle est attribuée à Kant."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-05-a09",
+   "minute": "5:24",
+   "qui": "ChadSciences",
+   "titre": "On peut imaginer une licorne, elle n'existe pas pour autant",
+   "resume": "Des auteurs auraient soutenu que Dieu existe du seul fait que nous pouvons l'imaginer. Or nous imaginons très bien des licornes. L'imagination ne prouve donc rien.",
+   "sens": "contre",
+   "vise": "Le passage de l'idée de Dieu à son existence",
+   "source_citee": "« pas mal de mathématiciens » avant Descartes, sans nom",
+   "citation": "on peut imaginer une licorne pourtant les licornes ça existe pas",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-001"
+    ],
+    "note": "Même procédé que l'île parfaite de Gaunilon dans P-001. Descartes avait prévu l'objection avec l'exemple d'un cheval ailé (Méditation cinquième) : selon lui, l'existence est inséparable de l'idée de Dieu seulement."
+   },
+   "sources": [
+    "S-558"
+   ]
+  },
+  {
+   "id": "V-05-a10",
+   "minute": "5:47",
+   "qui": "ChadSciences",
+   "titre": "L'idée de Dieu ne se contredit pas, donc on ne peut pas dire qu'il n'existe pas",
+   "resume": "Dieu, compris comme cause première présente avant toute chose, ne contredit rien de ce que l'on sait du monde. On ne peut donc pas affirmer qu'il n'existe pas. L'orateur ajoute aussitôt que cela ne prouve pas qu'il existe.",
+   "sens": "methode",
+   "vise": "L'affirmation que Dieu n'existe pas",
+   "source_citee": "Descartes, selon l'orateur",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-151",
+     "P-002"
+    ],
+    "note": "C'est le même constat que dans O-151 : ne pas pouvoir réfuter une chose ne la rend pas vraie. La licorne, que la vidéo oppose à Dieu, n'est pas non plus contradictoire : la différence annoncée n'est donc pas montrée."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-05-a11",
+   "minute": "5:58",
+   "qui": "ChadSciences",
+   "titre": "La preuve de Gödel, contrôlée par ordinateur",
+   "resume": "Gödel a défini Dieu comme un être qui a toutes les propriétés positives, puis a déduit qu'il existe. Un ordinateur a contrôlé une version corrigée. Dire que Dieu existe serait donc une proposition vraie en logique, et le nier serait irrationnel, même si cela ne prouve pas que Dieu existe réellement.",
+   "sens": "pour",
+   "vise": "Existence nécessaire d'un être ayant toutes les propriétés positives",
+   "source_citee": "Gödel ; Leibniz ; Christoph Benzmüller",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-003"
+    ],
+    "note": "Argument de P-003, avec la même correction par ordinateur. La vidéo donne trop de poids au contrôle : la machine vérifie que la conclusion suit des axiomes, pas que les axiomes sont vrais."
+   },
+   "sources": [
+    "S-004",
+    "S-005"
+   ]
+  },
+  {
+   "id": "V-05-a12",
+   "minute": "7:13",
+   "qui": "ChadSciences",
+   "titre": "La preuve de Gödel supprime le libre arbitre",
+   "resume": "Dans le système de Gödel, tout ce qui est vrai devient nécessaire : un vélo rouge n'aurait jamais pu être bleu. Il n'y aurait donc plus de libre arbitre. Une preuve qui repose sur une idée aussi discutée que le destin est douteuse.",
+   "sens": "contre",
+   "vise": "La preuve ontologique de Gödel",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-003"
+    ],
+    "note": "C'est l'effondrement modal, déjà cité dans la réponse de P-003 (tout ce qui est vrai devient nécessairement vrai). La vidéo le confond avec un axiome sur les propriétés positives : c'est un résultat déduit de l'ensemble des axiomes, pas un point de départ."
+   },
+   "sources": [
+    "S-005"
+   ]
+  },
+  {
+   "id": "V-05-a13",
+   "minute": "8:21",
+   "qui": "ChadSciences",
+   "titre": "Des variantes gardent la preuve sans supprimer la liberté",
+   "resume": "Deux versions modifiées, de 1990 et de 2002, évitent que tout devienne nécessaire. Elles ont elles aussi été contrôlées par ordinateur.",
+   "sens": "pour",
+   "vise": "La preuve de Gödel, défendue contre l'objection précédente",
+   "source_citee": "variantes de 1990 et de 2002, auteurs non nommés",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-003"
+    ],
+    "note": "La réplique de P-003 cite déjà la variante d'Anderson (1990). Celle de Fitting (2002) joue le même rôle."
+   },
+   "sources": [
+    "S-003",
+    "S-030"
+   ]
+  },
+  {
+   "id": "V-05-a14",
+   "minute": "8:33",
+   "qui": "ChadSciences",
+   "titre": "Et si Dieu manipulait notre réalité, comme dans Matrix ?",
+   "resume": "Nous pourrions vivre dans une simulation sans le savoir. De même, Dieu pourrait être un être dont nous ne savons rien, qui règle notre réalité et notre esprit à sa guise. Les mathématiques seraient alors l'outil qu'il a laissé voir. L'orateur présente cela comme une possibilité, pas comme un fait.",
+   "sens": "pour",
+   "vise": "Un Dieu inconnu, source de toute notre réalité",
+   "source_citee": "le film Matrix",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-024"
+    ],
+    "note": "P-024 traite la version « simulation » : un monde simulé aurait un auteur, mais cet auteur ne serait pas forcément le Dieu des religions. La vidéo n'apporte aucune raison en plus, seulement un « peut-être »."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-05-a15",
+   "minute": "10:23",
+   "qui": "ChadSciences",
+   "titre": "La science ne peut rien dire du surnaturel",
+   "resume": "La science étudie la nature. Par définition, elle ne peut donc ni montrer ni exclure quelque chose en dehors de la nature. L'athée ne peut pas s'appuyer sur elle pour nier Dieu.",
+   "sens": "methode",
+   "vise": "L'argument « la science suffit, donc Dieu n'existe pas »",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-076"
+    ],
+    "note": "C'est la réponse écrite de O-076 : chercher des causes naturelles est une règle de travail, qui ne dit rien de ce qui existe hors d'elles."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-05-a16",
+   "minute": "10:58",
+   "qui": "ChadSciences",
+   "titre": "Les mathématiques étaient là avant nous et n'existent que dans les esprits",
+   "resume": "On ne peut ni voir ni toucher les mathématiques : elles se trouvent dans la pensée. Pourtant elles valaient avant les humains, puisqu'elles règlent le monde, du simple comptage aux planètes. Leur origine serait donc surnaturelle, et elles existeraient dans l'esprit de Dieu.",
+   "sens": "pour",
+   "vise": "Un esprit surnaturel qui porte les vérités mathématiques",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-015",
+     "P-014"
+    ],
+    "note": "P-015 tient le même raisonnement : des vérités éternelles, seules des pensées, donc un esprit éternel. L'accord des mathématiques avec la nature est dans P-014."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-05-a17",
+   "minute": "11:57",
+   "qui": "ChadSciences",
+   "titre": "Les mathématiques ont les attributs de Dieu, donc elles sont Dieu",
+   "resume": "Les mathématiques dépassent la nature : elles sont surnaturelles. Elles contiennent une infinité d'informations, par exemple dans les décimales de pi : elles savent tout. Elles sont la cause de toute chose : elles sont partout. Elles règlent l'univers : elles peuvent tout. Or c'est ainsi que l'on décrit Dieu. Dieu et les mathématiques seraient donc une seule et même réalité.",
+   "sens": "pour",
+   "vise": "L'identité entre Dieu et les mathématiques",
+   "source_citee": "Galilée, pour la formule finale",
+   "citation": "les maths ne prouvent pas que Dieu existe c'est simplement que les maths sont Dieu",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-015",
+     "P-014",
+     "O-054"
+    ],
+    "note": "La conclusion (Dieu est les mathématiques, sans esprit distinct) et la méthode (comparer deux listes d'attributs) ne sont dans aucune entrée. Mais la réponse de P-015 touche déjà le premier pas : une phrase peut être vraie partout sans qu'il existe une chose appelée « vérité ». Elle ne répond pas au reste, où chaque mot change de sens : contenir une suite de chiffres n'est pas savoir, décrire une loi n'est pas commander, être valable partout n'est pas être présent. D'où le doute, entre « nouveau » et variante de P-015."
+   },
+   "sources": [
+    "S-563"
+   ]
+  }
+ ],
+ "faits": [
+  {
+   "minute": "0:00",
+   "qui": "ChadSciences",
+   "affirmation": "7 milliards de personnes, plus de 85 % de la population, croient en Dieu",
+   "constat": "imprecis",
+   "explication": "Les deux chiffres vont ensemble (7 milliards sur 8,2), mais la donnée est trop haute. Pew compte 75,8 % d'humains qui se rattachent à une religion en 2020, et 24,2 % sans religion. De plus, cette mesure porte sur l'appartenance à une religion, bouddhisme compris, et pas sur la foi en Dieu.",
+   "sources": [
+    "S-320"
+   ]
+  },
+  {
+   "minute": "2:32",
+   "qui": "ChadSciences",
+   "affirmation": "Russell imagine une théière en orbite entre la Terre et Mars, trop petite pour être observée",
+   "constat": "exact",
+   "explication": "Le texte de 1952 dit cela presque mot pour mot : une théière de porcelaine autour du Soleil, trop petite pour les plus puissants télescopes.",
+   "sources": [
+    "S-310"
+   ]
+  },
+  {
+   "minute": "2:44",
+   "qui": "ChadSciences",
+   "affirmation": "Le but de la théière est de montrer que Dieu n'existe certainement pas",
+   "constat": "imprecis",
+   "explication": "Russell s'en sert pour dire que la preuve revient à celui qui affirme. Sa conclusion écrite est que rien n'oblige à croire les dogmes traditionnels, pas que l'inexistence est certaine. Le texte était commandé par un magazine, qui ne l'a pas publié, pour une raison restée inconnue. Russell est né au 19e siècle, mais ce texte date de 1952.",
+   "sources": [
+    "S-310"
+   ]
+  },
+  {
+   "minute": "3:10",
+   "qui": "ChadSciences",
+   "affirmation": "En 1669, Pascal démontre qu'on a intérêt à croire",
+   "constat": "faux",
+   "explication": "Pascal est mort le 19 août 1662. Le pari vient de ses notes, publiées après sa mort sous le titre de Pensées, en 1670.",
+   "sources": [
+    "S-559"
+   ]
+  },
+  {
+   "minute": "3:35",
+   "qui": "ChadSciences",
+   "affirmation": "D'après le tableau, on est plus souvent gagnant en croyant",
+   "constat": "imprecis",
+   "explication": "Recalculé : la fréquence des gains est la chance que Dieu existe, et elle peut être très petite. Ce que Pascal compare est la taille des gains, pas leur nombre : une chance même faible d'un gain infini dépasse toute perte finie. Le tableau à quatre cases correspond à la première version du pari, où parier sur Dieu ne fait jamais moins bien. Pascal parle d'abord de misère, et d'enfer seulement plus loin.",
+   "sources": [
+    "S-317"
+   ]
+  },
+  {
+   "minute": "5:58",
+   "qui": "ChadSciences",
+   "affirmation": "Gödel, mathématicien du 19e siècle, réussit sa preuve en 1941 et la publie en 1987",
+   "constat": "imprecis",
+   "explication": "La date de 1941 est bonne : une première version est datée d'environ 1941. Mais Gödel est né en 1906 et mort en 1978 : c'est un mathématicien du 20e siècle, et il n'a rien publié en 1987. D'autres ont publié ses notes après sa mort.",
+   "sources": [
+    "S-560",
+    "S-034",
+    "S-003"
+   ]
+  },
+  {
+   "minute": "6:41",
+   "qui": "ChadSciences",
+   "affirmation": "Gödel annonce sur une carte postale à sa mère que Dieu existe",
+   "constat": "non_verifiable",
+   "explication": "Aucune trace trouvée de cette carte. On connaît quatre longues lettres de 1961 à sa mère, mais elles portent sur la vie après la mort. L'essai ouvert dit aussi qu'il n'avait rien publié de ses idées religieuses et ne montrait sa preuve qu'à des proches, à la fin de sa vie.",
+   "sources": [
+    "S-561"
+   ]
+  },
+  {
+   "minute": "6:56",
+   "qui": "ChadSciences",
+   "affirmation": "Les problèmes de la preuve ont été corrigés par Benzmüller en 2018, avec contrôle par ordinateur",
+   "constat": "faux",
+   "explication": "La correction utile vient du logicien Dana Scott, au début des années 1970. Benzmüller et Woltzenlogel Paleo ont annoncé le premier contrôle par ordinateur en août 2013. En 2016, ils ont montré que le manuscrit de départ se contredit et que la version de Scott est cohérente.",
+   "sources": [
+    "S-562",
+    "S-005"
+   ]
+  },
+  {
+   "minute": "7:07",
+   "qui": "ChadSciences",
+   "affirmation": "Selon l'ordinateur, aucun système logique ne peut se passer de Dieu",
+   "constat": "faux",
+   "explication": "L'ordinateur a contrôlé une seule chose : si l'on accepte les axiomes de Scott, l'existence nécessaire d'un être divin en découle. Un système logique sans ces axiomes ne dit rien de Dieu. La vidéo le reconnaît d'ailleurs à 7:29, en disant que le théorème n'affirme pas une existence réelle.",
+   "sources": [
+    "S-562",
+    "S-005"
+   ]
+  },
+  {
+   "minute": "8:21",
+   "qui": "ChadSciences",
+   "affirmation": "Deux variantes, de 1990 et de 2002, évitent que tout devienne nécessaire",
+   "constat": "exact",
+   "explication": "Ce sont celles d'Anderson (1990) et de Fitting (2002). Une analyse par ordinateur confirme que les deux évitent cet effet.",
+   "sources": [
+    "S-003",
+    "S-030"
+   ]
+  },
+  {
+   "minute": "11:34",
+   "qui": "ChadSciences",
+   "affirmation": "Les décimales de pi contiennent toutes les informations possibles : numéro de carte, chansons, loto futur",
+   "constat": "imprecis",
+   "explication": "C'est une conjecture présentée comme un fait : on ne sait pas si pi est un nombre normal, propriété qui le garantirait. Notre calcul sur le premier million de décimales trouve 99,99 % des suites de 5 chiffres, 63,2 % de celles de 6 et 9,5 % de celles de 7, comme si les chiffres étaient tirés au hasard. Même si la conjecture est vraie, pi contiendrait aussi tous les faux numéros du loto, sans rien qui signale le bon. Et il faudrait en moyenne un repère aussi long que le message pour le retrouver : cela ne fait donc aucune connaissance.",
+   "sources": [
+    "S-563",
+    "S-564"
+   ]
+  },
+  {
+   "minute": "11:52",
+   "qui": "ChadSciences",
+   "affirmation": "Notre univers est fini",
+   "constat": "imprecis",
+   "explication": "La NASA dit seulement que nous n'en voyons qu'une partie finie. Les mesures sont compatibles avec un espace plat, ce qui laisse possible un univers infini. La comparaison « pi infini, univers fini » repose donc sur un point non établi.",
+   "sources": [
+    "S-565"
+   ]
+  },
+  {
+   "minute": "12:47",
+   "qui": "ChadSciences",
+   "affirmation": "Galilée aurait dit que Dieu a créé le monde dans la langue des mathématiques",
+   "constat": "imprecis",
+   "explication": "Dans L'Essayeur (1623), Galilée écrit que le grand livre de l'univers est écrit en langue mathématique, avec des triangles et des cercles. Dieu n'est pas nommé dans cette phrase. La formule de la vidéo circule beaucoup, mais ce n'est pas ce texte.",
+   "sources": [
+    "S-566"
+   ]
+  },
+  {
+   "minute": "10:21",
+   "qui": "ChadSciences",
+   "affirmation": "Science veut dire littéralement discours sur le réel",
+   "constat": "faux",
+   "explication": "Le mot vient du latin scientia, qui veut dire connaissance ou savoir. L'argument de 10:23 tient sans cette étymologie.",
+   "sources": [
+    "S-567"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "0:00",
+   "lu": "si comme moi tu es aé",
+   "probable": "si comme moi tu es athée",
+   "effet": "Sert à classer l'orateur : lecture probable, renforcée par la suite de la phrase, mais mot coupé"
+  },
+  {
+   "minute": "2:23",
+   "lu": "les hommes ont rejeté ce qu'ils ne comprenaient pas sur les dieux",
+   "probable": "ont rejeté sur les dieux ce qu'ils ne comprenaient pas (sens d'attribuer)",
+   "effet": "Sans effet : simple phrase d'introduction, pas comptée comme argument"
+  },
+  {
+   "minute": "5:06",
+   "lu": "des mathématiciens avant des cartes",
+   "probable": "avant Descartes",
+   "effet": "Aucun doute sur le nom ; mais ces mathématiciens ne sont pas nommés, donc l'attribution ne peut pas être contrôlée"
+  },
+  {
+   "minute": "6:07",
+   "lu": "leenits ; light KS ; lepnitz",
+   "probable": "Leibniz, chaque fois",
+   "effet": "Sans effet sur l'argument de Gödel"
+  },
+  {
+   "minute": "6:48",
+   "lu": "Christophe bzmuller en 2000 18 ; benmuller",
+   "probable": "Christoph Benzmüller, en 2018",
+   "effet": "La date est redite à 8:29 (2018), donc l'erreur vient de la vidéo et pas des sous-titres"
+  },
+  {
+   "minute": "7:09",
+   "lu": "principe de fatalité",
+   "probable": "fatalité, au sens de : tout ce qui est vrai est nécessaire",
+   "effet": "Concerne l'argument sur le libre arbitre : le terme employé en logique est effondrement modal"
+  },
+  {
+   "minute": "7:49",
+   "lu": "elle vient d' ni car",
+   "probable": "passage coupé, peut-être « elle vient d'une idée de Descartes »",
+   "effet": "Sans effet : la phrase suivante parle des critiques de Leibniz et de Descartes"
+  },
+  {
+   "minute": "9:31",
+   "lu": "ne seraient plus que desésist règ des outils",
+   "probable": "ne seraient plus que des règles, des outils",
+   "effet": "Sans effet"
+  }
+ ],
+ "limites": "Sous-titres automatiques seuls : noms propres souvent déformés. Les minutes sont calées sur les sous-titres, à quelques secondes près. Classement « neutre » : l'introduction promet que Dieu existe bel et bien, mais l'orateur se dit athée, critique les preuves et finit sur une idée qu'il juge non validée. Un second lecteur pourrait hésiter avec « croyante ». La phrase prêtée à Benzmüller à 7:29 (cohérence de la foi, pas sa pertinence) n'a pas été retrouvée. Quatorze faits ont été contrôlés, plus que la règle habituelle, parce que cette vidéo repose sur des dates et des énoncés de mathématiques."
+}

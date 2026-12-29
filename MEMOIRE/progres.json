@@ -1,0 +1,143 @@
+[
+ {
+  "date": "2026-12-29 03:03",
+  "nom": "début de nuit, sans mémoire",
+  "memoire": false,
+  "visibles": 22,
+  "cachees": 15,
+  "total": 37,
+  "sur": 40,
+  "domaines": {
+   "sources": [
+    8,
+    8
+   ],
+   "langues": [
+    7,
+    7
+   ],
+   "jugement": [
+    5,
+    7
+   ],
+   "technique": [
+    6,
+    7
+   ],
+   "logique": [
+    6,
+    6
+   ],
+   "equipe": [
+    5,
+    5
+   ]
+  }
+ },
+ {
+  "date": "2026-12-29 03:03",
+  "nom": "début de nuit, avec mémoire",
+  "memoire": true,
+  "visibles": 25,
+  "cachees": 15,
+  "total": 40,
+  "sur": 40,
+  "domaines": {
+   "sources": [
+    8,
+    8
+   ],
+   "langues": [
+    7,
+    7
+   ],
+   "jugement": [
+    7,
+    7
+   ],
+   "technique": [
+    7,
+    7
+   ],
+   "logique": [
+    6,
+    6
+   ],
+   "equipe": [
+    5,
+    5
+   ]
+  }
+ },
+ {
+  "date": "2026-12-29 03:45",
+  "nom": "fin de nuit, avec mémoire",
+  "memoire": true,
+  "visibles": 25,
+  "cachees": 15,
+  "total": 40,
+  "sur": 40,
+  "domaines": {
+   "sources": [
+    8,
+    8
+   ],
+   "langues": [
+    7,
+    7
+   ],
+   "jugement": [
+    7,
+    7
+   ],
+   "technique": [
+    7,
+    7
+   ],
+   "logique": [
+    6,
+    6
+   ],
+   "equipe": [
+    5,
+    5
+   ]
+  }
+ },
+ {
+  "date": "2026-12-29 03:45",
+  "nom": "fin de nuit, sans mémoire",
+  "memoire": false,
+  "visibles": 21,
+  "cachees": 14,
+  "total": 35,
+  "sur": 40,
+  "domaines": {
+   "sources": [
+    8,
+    8
+   ],
+   "langues": [
+    7,
+    7
+   ],
+   "jugement": [
+    4,
+    7
+   ],
+   "technique": [
+    6,
+    7
+   ],
+   "logique": [
+    6,
+    6
+   ],
+   "equipe": [
+    4,
+    5
+   ]
+  },
+  "note": "Passé dans un dossier hors du projet : dans le projet, CLAUDE.md et le déclencheur chargent maintenant la mémoire d’office."
+ }
+]

@@ -1,0 +1,91 @@
+---
+import Cadre from '../../../lib/pages/AdminCadre.astro';
+import { csrfValide, lireSession } from '../../../lib/admin';
+import { base } from '../../../lib/base';
+import { prochesAvecScore, trouverArgument } from '../../../lib/contenu';
+import type { Courriel } from '../../../lib/courriels/modeles';
+import { apercu, decider, lireProposition, listerPropositions, possibles, type Decision } from '../../../lib/propositions';
+import { indexer, ressemblances } from '../../../lib/recherche';
+import { debut, masquerCourriel, nettoyer } from '../../../lib/texte';
+import { admin as t, erreurs as E, statuts, types, typo } from '../../../lib/textes/fr.formulaires';
+import { verdicts } from '../../../lib/textes/fr.pages';
+import { catalogue, dateHeure, formulaire } from '../../../lib/visiteur';
+
+const session = lireSession(Astro.cookies);
+if (!session) return Astro.redirect('/admin/connexion', 303);
+const id = Astro.params.id ?? '';
+const b = await base();
+let p = /^[0-9a-f-]{36}$/.test(id) ? await lireProposition(b, id) : null;
+if (!p) return new Response(null, { status: 404 });
+
+let erreur = '', succes = '', message: Courriel | null = null;
+const saisi: Record<string, string> = {};
+if (Astro.request.method === 'POST') {
+  const f = await formulaire(Astro.request);
+  const lire = (n: string) => { const v = f?.get(n); return typeof v === 'string' ? nettoyer(v) : ''; };
+  const action = lire('action'), texte = lire('message').slice(0, 2000), argument = lire('argument').toUpperCase();
+  saisi[action] = action === 'relier' ? argument : texte;
+  if (action === 'relier') saisi.relierMessage = texte;
+  let d: Decision | null = null;
+  if (!f || !csrfValide(session, f.get('csrf'))) erreur = t.jeton;
+  else if (action === 'accepter') d = { action };
+  else if (action === 'preciser' || action === 'refuser') { if (texte.length < 10) erreur = t.raisonVide; else d = { action, message: texte }; }
+  else if (action === 'relier') { const a = catalogue(argument); if (!a) erreur = E.argumentInconnu; else d = { action, argument: a, message: texte }; }
+  if (d && lire('etape') === 'apercu') message = apercu(p, d);
+  else if (d) {
+    if (await decider(b, p.id, d)) { succes = t.fait[d.action]!; delete saisi[action]; delete saisi.relierMessage; } else erreur = t.impossible;
+    p = (await lireProposition(b, p.id))!;
+  }
+  if (erreur) Astro.response.status = 422;
+}
+
+const vise = p.argument_id ? trouverArgument(p.argument_id) : undefined, lie = p.lie_a ? trouverArgument(p.lie_a) : undefined;
+const voisins = prochesAvecScore(p.texte, 6);
+const autres = (await listerPropositions(b, null, 500)).filter(x => x.id !== p!.id);
+const recues = ressemblances(indexer(autres.map(x => ({ id: x.id, champs: [{ texte: x.texte, poids: 1 }] }))), p.texte, 4).filter(r => r.score > 0.2).map(r => ({ ...r, p: autres.find(x => x.id === r.id)! }));
+const actions = possibles(p.statut);
+---
+
+<Cadre titre={`Proposition ${p.numero}`} session={session} actif="file">
+  {succes && <div class="encart encart--succes" role="status"><p>{succes}</p></div>}
+  {erreur && <div class="encart encart--erreur" role="alert"><p>{typo(erreur)}</p></div>}
+  {message && <section class="encart encart--note" aria-label="Aperçu"><h2>{message.sujet}</h2>{message.texte.split('\n\n').map(l => <p>{l}</p>)}</section>}
+
+  <p><strong>{statuts[p.statut].nom}</strong>. {types[p.type].nom}{p.camp && `, ${p.camp} Dieu`}. {dateHeure(p.cree_le)}. {p.courriel ? `E-mail : ${masquerCourriel(p.courriel)}` : 'Sans e-mail'}{p.garder_courriel && ', veut être prévenu des changements'}.</p>
+  <section class="encart">
+    <h2>Texte</h2>
+    <p class="petit">{typo(t.donnee)}</p>
+    <blockquote data-texte-visiteur>{p.texte.split(/\n+/).map(l => <p>{l}</p>)}</blockquote>
+    {p.source && <p>{typo('Source : ')}{p.source}</p>}
+    {p.pseudo && <p>{typo('Pseudo : ')}{p.pseudo}</p>}
+    {vise && <p>{typo('Vise : ')}<a href={`/arguments/${vise.id}`}>{vise.id} {typo(vise.titre)}</a></p>}
+    {p.message && <p>{typo('Notre message : ')}{p.message}</p>}
+    {p.precision && <p>{typo('Précision reçue : ')}{p.precision}</p>}
+    {lie && <p>{typo('Reliée à : ')}<a href={`/arguments/${lie.id}`}>{lie.id} {typo(lie.titre)}</a></p>}
+    {p.verdict && <p>{typo(`Verdict : ${p.verdict}. `)}{p.verdict_raison}</p>}
+  </section>
+
+  <section class="section prose">
+    <h2>{t.doublons}</h2>
+    {voisins.length === 0 ? <p>{t.aucunDoublon}</p> : <ul>{voisins.map(({ argument: a, score }) => <li><a href={`/arguments/${a.id}`}>{a.id} {typo(a.titre)}</a> ({verdicts[a.verdict].nom.toLowerCase()}, {Math.round(score * 100)}{'\u00a0'}%)</li>)}</ul>}
+    {recues.length > 0 && <Fragment><h3>{t.doublonsRecus}</h3><ul>{recues.map(r => <li><a href={`/admin/propositions/${r.id}`}>N° {r.p.numero}</a> ({Math.round(r.score * 100)}{'\u00a0'}%) : {debut(r.p.texte, 90)}</li>)}</ul></Fragment>}
+  </section>
+
+  {actions.includes('accepter') && (
+    <section class="section"><h2>{t.accepter}</h2><form class="formulaire" method="post"><input type="hidden" name="csrf" value={session.csrf} /><input type="hidden" name="action" value="accepter" /><p class="aide">{typo(t.accepterAide)}</p><p class="boutons"><button class="bouton" type="submit" name="etape" value="envoyer">{t.accepter}</button></p>
+    </form></section>
+  )}
+  {(['preciser', 'refuser'] as const).filter(a => actions.includes(a)).map(a => (
+    <section class="section"><h2>{t[a]}</h2><form class="formulaire" method="post"><input type="hidden" name="csrf" value={session.csrf} /><input type="hidden" name="action" value={a} />
+      <div class="champ"><label for={`message-${a}`}>Message</label><p class="aide" id={`aide-${a}`}>{typo(t[`${a}Aide`])}</p><textarea id={`message-${a}`} name="message" rows="4" maxlength="2000" required aria-describedby={`aide-${a}`}>{saisi[a] ?? ''}</textarea></div>
+      <p class="boutons"><button class="bouton bouton--second" type="submit" name="etape" value="apercu">{t.apercu}</button><button class:list={['bouton', a === 'refuser' && 'bouton--danger']} type="submit" name="etape" value="envoyer">{t[a]}</button></p>
+    </form></section>
+  ))}
+  {actions.includes('relier') && (
+    <section class="section"><h2>{t.relier}</h2><form class="formulaire" method="post"><input type="hidden" name="csrf" value={session.csrf} /><input type="hidden" name="action" value="relier" />
+      <div class="champ"><label for="argument-relier">Argument</label><p class="aide" id="aide-relier">{typo(t.relierAide)}</p><input id="argument-relier" name="argument" type="text" maxlength="10" required value={saisi.relier ?? voisins[0]?.argument.id ?? ''} aria-describedby="aide-relier" /></div>
+      <div class="champ"><label for="message-relier">Message <span class="facultatif">(facultatif)</span></label><textarea id="message-relier" name="message" rows="3" maxlength="2000">{saisi.relierMessage ?? ''}</textarea></div>
+      <p class="boutons"><button class="bouton bouton--second" type="submit" name="etape" value="apercu">{t.apercu}</button><button class="bouton" type="submit" name="etape" value="envoyer">{t.relier}</button></p>
+    </form></section>
+  )}
+</Cadre>

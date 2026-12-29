@@ -1,0 +1,10 @@
+/* Toutes les lettres sont servies par le site. Le navigateur ne charge que celles dont la page a besoin. */
+@import '@fontsource-variable/eb-garamond/wght.css';
+@import '@fontsource-variable/eb-garamond/wght-italic.css';
+@import '@fontsource-variable/ysabeau-office/wght.css';
+@import '@fontsource/amiri/arabic-400.css';
+@import '@fontsource-variable/noto-serif-hebrew/wght.css';
+@import '@fontsource-variable/noto-serif-devanagari/wght.css';
+@import '@fontsource/noto-sans-coptic/coptic-400.css';
+@import '@fontsource-variable/noto-serif-ethiopic/wght.css';
+@import '@fontsource/noto-sans-brahmi/brahmi-400.css';

@@ -1,0 +1,60 @@
+---
+/* Barre empilée d'une répartition de verdicts. Les nombres sont toujours écrits à côté : la couleur ne porte rien seule. */
+import type { Compte } from '../lib/types';
+import { nombre, verdicts } from '../lib/textes/fr.pages';
+
+interface Props {
+  compte: Compte;
+  nom: string;
+}
+const { compte, nom } = Astro.props;
+const ordre = ['refute', 'affaibli', 'ouvert', 'tient', 'litige', 'attente'] as const;
+const total = ordre.reduce((s, k) => s + compte[k], 0) || 1;
+let x = 0;
+const parts = ordre
+  .filter((k) => compte[k] > 0)
+  .map((k) => {
+    const l = (compte[k] / total) * 1000;
+    const p = { k, x, l, n: compte[k] };
+    x += l;
+    return p;
+  });
+---
+
+<svg class="barre" viewBox="0 0 1000 14" preserveAspectRatio="none" role="img" aria-label={`${nom} : ${parts.map((p) => `${verdicts[p.k].nom.toLowerCase()} ${p.n}`).join(', ')}`}>
+  {
+    parts.map((p, i) => (
+      <rect x={p.x + (i ? 2 : 0)} y="0" width={Math.max(p.l - (i ? 2 : 0), 1)} height="14" class={`v-${p.k}`}>
+        <title>{`${verdicts[p.k].nom} : ${nombre(p.n)} sur ${nombre(total)}`}</title>
+      </rect>
+    ))
+  }
+</svg>
+
+<style>
+  .barre {
+    width: 100%;
+    height: 0.875rem;
+  }
+  .v-refute {
+    fill: var(--v-refute);
+  }
+  .v-affaibli {
+    fill: var(--v-affaibli);
+  }
+  .v-ouvert {
+    fill: var(--v-ouvert);
+  }
+  .v-tient {
+    fill: var(--v-tient);
+  }
+  .v-litige {
+    fill: var(--v-litige);
+  }
+  .v-attente {
+    fill: var(--v-attente);
+  }
+  rect:hover {
+    opacity: 0.8;
+  }
+</style>

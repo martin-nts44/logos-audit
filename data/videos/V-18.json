@@ -1,0 +1,1462 @@
+{
+ "id": "V-18",
+ "url": "https://www.youtube.com/watch?v=eiurNQntyqQ",
+ "titre_reel": "Débat intense entre Médusa et le père Menas, prêtre Apologétique... EST-CE QUE DIEU EXISTE ?",
+ "chaine": "Le kamit",
+ "date_publication": "2026-07-07",
+ "duree_s": 7314,
+ "vues": 38744,
+ "langue": "fr",
+ "categorie": "debat",
+ "tradition": "christianisme orthodoxe et athéisme",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-18.txt",
+  "sha256": "cdedc418038a2efb48b98792eafcf1256ad6399f286d40393fbe6faa9d2254a8",
+  "lecture": "entière, de 0:00 à la fin"
+ },
+ "intervenants": [
+  {
+   "nom": "Médusa",
+   "role": "anime le direct où a lieu l'échange, se présente comme médecin et soutient que Dieu n'existe pas ; camp critique"
+  },
+  {
+   "nom": "père Menas",
+   "role": "prêtre orthodoxe, se présente comme docteur en théologie ; camp croyant"
+  }
+ ],
+ "resume": "Un prêtre orthodoxe rejoint le direct d'un critique des religions pour préparer un futur débat. Pendant une heure et quart, les deux échangent déjà leurs arguments. Le prêtre soutient que Dieu n'est pas un objet de science, que la question du « pourquoi » reste entière après la physique, et que l'on cherche d'abord une cause première avant de parler de la Bible. Médusa répond que la morale vient du cerveau, que le néant est une idée vide, que demander « pourquoi » suppose déjà un but, et qu'un Dieu qui agit devrait laisser des preuves. Il attaque aussi la Bible : ordre de la création, lièvre, récits repris, prodiges attribués aux ennemis de Dieu. La dernière partie (à partir de 1:17) porte sur les diplômes de chacun, le ton de l'échange et la date du débat à venir : elle ne contient pas d'argument nouveau sur Dieu.",
+ "arguments": [
+  {
+   "id": "V-18-a01",
+   "minute": "0:20",
+   "qui": "père Menas",
+   "titre": "On cherche la meilleure explication de ce que l'on voit",
+   "resume": "Demander « montre-moi la preuve » pose mal la question. Un médecin déduit la maladie de ses symptômes, un astrophysicien déduit un trou noir de ses effets, et l'on a admis l'électron sans le voir. Le philosophe fait de même : il part du monde et compare les explications.",
+   "sens": "methode",
+   "vise": "L'exigence d'une preuve directe de Dieu",
+   "source_citee": "Platon, Aristote, Thomas d'Aquin, sans référence",
+   "citation": "quelle hypothèse explique le mieux ce que nous observons",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-022",
+     "O-076"
+    ],
+    "note": "C'est la méthode de P-022 : une enquête sur des indices, pas une démonstration. Différence à garder en tête : l'électron et le trou noir donnent des prédictions chiffrées que l'on contrôle, ce que l'hypothèse Dieu ne fait pas (réplique de O-076)."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a02",
+   "minute": "1:21",
+   "qui": "père Menas",
+   "titre": "L'univers, ses lois, la conscience et la morale appellent un être supérieur",
+   "resume": "Pourquoi y a-t-il un univers, et pourquoi peut-on le comprendre ? Pourquoi a-t-il des lois que les mathématiques expriment ? Pourquoi une conscience, une morale, un monde au lieu du néant ? C'est à partir de ces questions que l'on arrive à l'hypothèse d'un être supérieur à nous.",
+   "sens": "pour",
+   "vise": "Un être supérieur, comme meilleure explication de l'ensemble",
+   "source_citee": "aucune",
+   "citation": "Pourquoi existe-t-il quelque chose plutôt que rien",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-022",
+     "P-010",
+     "P-007",
+     "P-014",
+     "P-013",
+     "P-011"
+    ],
+    "note": "Faisceau d'indices de P-022. Chaque question a déjà son entrée : existence du monde (P-010), lois (P-007), mathématiques (P-014), conscience (P-013), morale (P-011). Ici les questions sont posées, mais aucune n'est développée jusqu'à la conclusion."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a03",
+   "minute": "2:02",
+   "qui": "père Menas",
+   "titre": "« Dieu est, mais Dieu n'existe pas »",
+   "resume": "Au sens strict, exister, c'est sortir de quelque chose, donc avoir un commencement. Dieu n'a ni commencement ni fin. On ne peut donc pas parler de l'existence de Dieu comme de celle d'une chose : il est, il n'existe pas. Demander de prouver son existence, c'est déjà le ranger parmi les choses qui commencent.",
+   "sens": "methode",
+   "vise": "Le sens de la question « Dieu existe-t-il ? », et l'exigence d'une preuve",
+   "source_citee": "aucune ; l'origine du mot « exister »",
+   "citation": "Dieu est, mais Dieu n'existe pas",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-157",
+     "O-076",
+     "P-010"
+    ],
+    "note": "Aucune entrée ne soutient que le mot « exister » ne convient pas à Dieu. O-157 dit seulement qu'un être sans commencement n'a pas besoin de cause, et O-076 que la science cherche des causes naturelles : ni l'une ni l'autre ne dit si la question elle-même est mal posée. L'idée est ancienne et connue des orthodoxes : Jean Damascène place Dieu au-dessus de l'existence. Difficultés à examiner : le latin d'où vient « exister » veut dire « sortir de, se montrer », pas « commencer » ; Jean Damascène précise que Dieu n'est pas pour autant sans existence ; Médusa répond à 29:41 qu'être, c'est aussi avoir une réalité ; et l'orateur annonce lui-même à 1:55:32 qu'il prouvera que Dieu existe."
+   },
+   "sources": [
+    "S-2062",
+    "S-2060"
+   ]
+  },
+  {
+   "id": "V-18-a04",
+   "minute": "2:23",
+   "qui": "père Menas",
+   "titre": "Dieu n'est pas un sujet de laboratoire",
+   "resume": "Dieu n'est pas observable comme un objet d'expérience. Les arguments scientifiques, même justes, ne peuvent donc ni le prouver ni l'écarter. L'erreur du débat est de confondre ces deux genres de question. Repris à 20:58.",
+   "sens": "methode",
+   "vise": "L'exigence d'une preuve scientifique de Dieu",
+   "source_citee": "aucune",
+   "citation": "Dieu n'est pas un sujet de laboratoire",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-076",
+     "O-154",
+     "O-156"
+    ],
+    "note": "Réponse déjà écrite dans O-076 (la science cherche des causes naturelles) et O-154 (être testable définit une hypothèse scientifique, pas une vérité). Voir aussi V-09-a27. La limite est donnée par Médusa en a25 : le Dieu de la Bible agit dans le monde."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a05",
+   "minute": "3:26",
+   "qui": "Médusa",
+   "titre": "La morale vient du cerveau et de l'empathie, sans Dieu",
+   "resume": "Notre cerveau ressent des émotions, ce qui nous permet de nous mettre à la place de l'autre. Je sais que le vol me fait mal, je suppose qu'il fait mal à autrui, nous nous accordons pour l'interdire. La morale naît ainsi en nous et n'a pas besoin de venir du dehors.",
+   "sens": "contre",
+   "vise": "Dieu comme source nécessaire de la morale",
+   "source_citee": "aucune étude nommée ; le système limbique, l'amygdale, l'hippocampe",
+   "citation": "Il y a une morale qui est déjà dans l'être humain",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-162",
+     "P-011"
+    ],
+    "note": "Même argument que N-07 : une origine naturelle et sociale de la morale, qui rend Dieu inutile. La voie change un peu (émotions et empathie, puis règle de réciprocité, au lieu de l'évolution), pas la raison centrale. O-162 défend des vérités morales premières, et sa réponse demande d'où nous viendrait la connaissance de ces vérités : elle ne touche pas une morale née de l'empathie et de l'accord. Difficulté : dire d'où vient une règle ne dit pas pourquoi je dois la suivre, surtout envers quelqu'un pour qui je ne ressens rien. Le père Menas se dit d'accord sur l'origine naturelle (a22)."
+   },
+   "sources": [
+    "S-2064"
+   ]
+  },
+  {
+   "id": "V-18-a06",
+   "minute": "5:09",
+   "qui": "Médusa",
+   "titre": "La physique quantique montre que le rien n'existe pas",
+   "resume": "On demande pourquoi il y a quelque chose plutôt que rien. Or, même quand on retire toute la matière, le vide le plus poussé garde une énergie et des fluctuations. L'absence de toute chose n'est donc pas un état réel, et la question se trompe d'objet.",
+   "sens": "contre",
+   "vise": "La question « pourquoi quelque chose plutôt que rien ? » comme chemin vers Dieu",
+   "source_citee": "expériences de physique quantique, sans référence",
+   "citation": "la science a démontré avec des expériences en physique quantique que le rien n'existe pas",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-078",
+     "P-010"
+    ],
+    "note": "Même usage du vide quantique que O-078, et la réponse de O-078 s'applique mot pour mot : ce vide a des lois et de l'énergie, ce n'est pas l'absence de toute chose. Que le vide de laboratoire ne soit pas vide ne dit pas si le néant était possible. L'argument philosophique sur le néant est relevé à part (a17)."
+   },
+   "sources": [
+    "S-2065"
+   ]
+  },
+  {
+   "id": "V-18-a07",
+   "minute": "6:09",
+   "qui": "Médusa",
+   "titre": "La règle « toute chose a une cause » ne vaut que dans notre univers",
+   "resume": "Nous n'avons observé la causalité que dans notre univers, et même pas dans tout notre univers. Des théories à onze dimensions laissent penser qu'il pourrait y avoir d'autres univers, avec d'autres lois. Rien ne permet donc d'étendre la règle à l'origine du tout.",
+   "sens": "contre",
+   "vise": "La première prémisse de l'argument de la cause première",
+   "source_citee": "la théorie des cordes et ses onze dimensions, sans référence",
+   "citation": "Peut-être que là-bas le principe de causalité ne s'applique pas",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-008",
+     "O-092",
+     "O-082"
+    ],
+    "note": "La réponse de P-008 dit déjà que nos exemples de causes sont pris dans le temps et dans le monde. Le multivers est dans O-082. À noter : la théorie M a bien onze dimensions, mais ce sont des dimensions en plus dans notre espace. L'idée d'autres univers vient d'ailleurs, du grand nombre de solutions de la théorie, et aucune n'est confirmée."
+   },
+   "sources": [
+    "S-2066"
+   ]
+  },
+  {
+   "id": "V-18-a08",
+   "minute": "7:31",
+   "qui": "Médusa",
+   "titre": "Ce qui est vrai des parties ne l'est pas forcément du tout",
+   "resume": "Un atome n'est pas vivant, mais un corps fait d'atomes peut l'être. De même, si chaque chose de l'univers a une cause, on ne peut pas en conclure que l'univers entier en a une.",
+   "sens": "contre",
+   "vise": "Le passage de « chaque chose a une cause » à « l'univers a une cause »",
+   "source_citee": "aucune ; « un sophisme », non nommé",
+   "citation": "Un atome n'est pas vivant mais l'ensemble des atomes peut produire un élément vivant",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-008",
+     "P-010",
+     "P-005"
+    ],
+    "note": "Hésitation entre nouveau et meilleure version. Le nom courant est « sophisme de composition », et Bertrand Russell s'en servait contre l'argument de la contingence. Aucune entrée ne donne cette raison : P-005 relève une faute voisine (chacun est absent un jour, donc tous le même jour), et P-008 dit seulement que le mot « cause » change de sens. Mais la réplique de P-008 y répond en partie : le défenseur ne part pas des parties, il dit que rien ne sort du néant. Contre P-010, qui affirme que l'univers aurait pu ne pas exister, l'objection garde sa force. Limite : le tout a parfois la qualité des parties (un mur fait de briques est en brique), il faut donc juger chaque cas."
+   },
+   "sources": [
+    "S-025"
+   ]
+  },
+  {
+   "id": "V-18-a09",
+   "minute": "9:13",
+   "qui": "père Menas",
+   "titre": "Le vide quantique n'est pas le néant",
+   "resume": "Le vide des physiciens contient encore des champs, des lois, une énergie minimale et un espace-temps. C'est donc quelque chose. Le rien des philosophes désigne l'absence de tout cela. La physique suppose déjà qu'il existe quelque chose et ne parle jamais du néant.",
+   "sens": "pour",
+   "vise": "L'usage de la physique quantique pour écarter la question du néant",
+   "source_citee": "aucune",
+   "citation": "la physique n'étudie jamais le néant",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-078"
+    ],
+    "note": "C'est la réponse de O-078, bien formulée. L'encyclopédie de Stanford range elle aussi le vide quantique du côté des choses concrètes. Voir V-02-a09."
+   },
+   "sources": [
+    "S-2065"
+   ]
+  },
+  {
+   "id": "V-18-a10",
+   "minute": "10:36",
+   "qui": "père Menas",
+   "titre": "La science dit comment, la théologie dit pourquoi",
+   "resume": "Le scientifique montre comment les choses se sont faites. Le théologien demande pourquoi elles existent et par qui. Partir du « comment » pour conclure que Dieu n'existe pas, c'est donc changer de question.",
+   "sens": "methode",
+   "vise": "L'idée que les explications scientifiques écartent Dieu",
+   "source_citee": "aucune",
+   "citation": "Le problème est le pourquoi",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-076"
+    ],
+    "note": "La réponse de O-076 fait la même distinction, et sa réplique ajoute la limite : dire que Dieu répond à une autre question ne donne pas encore une raison d'y croire. L'orateur sépare plus loin deux sens de « pourquoi » (a18)."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a11",
+   "minute": "11:39",
+   "qui": "père Menas",
+   "titre": "Le compte en banque n'explique pas qui l'a rempli",
+   "resume": "Si des particules naissent du vide quantique, il reste à dire pourquoi il y a ce vide, ces champs et ces lois. C'est comme répondre « l'argent vient de ce compte » : il faut encore dire qui l'a alimenté.",
+   "sens": "pour",
+   "vise": "L'idée que la physique suffit à expliquer l'existence du monde",
+   "source_citee": "Leibniz (à 9:55)",
+   "citation": "Le compte n'explique pas son propre solde",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-010",
+     "O-078",
+     "O-081"
+    ],
+    "note": "Question de P-010, posée au vide quantique. La réponse de O-078 le dit déjà : personne ne sait pourquoi ce sont ces lois. L'image du compte rappelle celle de O-081. La réponse de P-010 reste la même : le vide et ses lois sont peut-être un fait brut, et la question « qui a rempli le compte ? » peut se poser aussi pour Dieu."
+   },
+   "sources": [
+    "S-2070"
+   ]
+  },
+  {
+   "id": "V-18-a12",
+   "minute": "13:05",
+   "qui": "Médusa",
+   "titre": "Demander « pourquoi l'univers », c'est supposer un but",
+   "resume": "« Dans quel but ? » n'a de sens que si quelqu'un a voulu quelque chose. Celui qui demande pourquoi une montagne existe, au sens du but, suppose déjà que des gens l'ont construite, alors que deux plaques se sont heurtées. La question contient donc sa réponse. Il faudrait d'abord montrer que l'univers a un but. Repris à 38:33 et 42:17.",
+   "sens": "contre",
+   "vise": "La question du sens ou du but de l'univers comme chemin vers Dieu",
+   "source_citee": "aucune",
+   "citation": "se poser la question de pourquoi, c'est déjà supposé un but à quelque chose",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-010",
+     "O-076",
+     "P-007"
+    ],
+    "note": "Hésitation entre nouveau et présent. Aucune entrée ne dit que la question « pourquoi » contient déjà Dieu, et la réponse de O-076 s'appuie justement sur cette question. Mais P-010 la pose sans parler de but : elle demande une raison d'être, pas une intention. Le père Menas fait la même distinction (a18). L'objection est donc juste contre « dans quel but ? », et manque « pour quelle raison ? ». L'idée que l'univers n'a pas de but est chez Spinoza, que l'orateur cite ailleurs."
+   },
+   "sources": [
+    "S-574"
+   ]
+  },
+  {
+   "id": "V-18-a13",
+   "minute": "13:48",
+   "qui": "Médusa",
+   "titre": "Les croyants ont choisi la conclusion avant de chercher",
+   "resume": "La science part de ce qu'elle observe. Le croyant, lui, a déjà sa conclusion, Dieu, écrite dans la Bible. Il retient ensuite les éléments qui vont dans son sens. C'est un biais de confirmation.",
+   "sens": "contre",
+   "vise": "La valeur des arguments avancés par des croyants",
+   "source_citee": "aucune",
+   "citation": "Les religieux ont déjà formulé une conclusion",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-048",
+     "O-040",
+     "O-036"
+    ],
+    "note": "Le biais de confirmation est dans O-048, dont la réponse rappelle qu'il touche tout le monde, et le soupçon sur l'origine d'une croyance est dans O-040 et O-036. Un argument ne devient pas faux parce que son auteur y tenait d'avance. Même idée que V-06-a11."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a14",
+   "minute": "14:50",
+   "qui": "Médusa",
+   "titre": "Humains, arbres et planètes viennent de combinaisons, sans volonté",
+   "resume": "Pendant plus de treize milliards d'années, la matière a formé un nombre immense de combinaisons. Certaines ont donné des planètes, des arbres, des humains. C'est une nécessité statistique. L'argument du réglage fin a été réfuté plusieurs fois.",
+   "sens": "contre",
+   "vise": "L'idée d'un plan ou d'une intention derrière l'univers",
+   "source_citee": "aucune ; « le fine tuning »",
+   "citation": "c'est par nécessité statistique",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-084",
+     "O-082",
+     "P-027",
+     "P-029"
+    ],
+    "note": "Le résultat sans plan est dans O-084, et la réponse aux calculs d'improbabilité dans P-029. La réfutation du réglage fin est affirmée, pas donnée. Or cet argument porte sur les constantes de départ : des combinaisons à l'intérieur d'un seul univers n'y répondent pas, il faut pour cela le multivers de O-082 ou la réponse de P-027."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a15",
+   "minute": "15:30",
+   "qui": "père Menas",
+   "titre": "Sans volonté, il ne reste que le hasard ; et s'il n'y a pas de hasard, il y a une cause première",
+   "resume": "Si l'univers ne vient pas d'une volonté, il existe par lui-même, donc par hasard. Quand Médusa refuse ce mot, l'orateur en tire à 25:08 qu'il admet publiquement une cause première, peut-être une intelligence, sans que ce soit encore le Dieu de la Bible.",
+   "sens": "pour",
+   "vise": "Une cause première, par élimination du hasard",
+   "source_citee": "aucune",
+   "citation": "Tu tombes dans un piège là",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-007",
+     "P-004",
+     "P-029"
+    ],
+    "note": "Choix entre hasard et volonté, comme dans P-007 et P-029, avec la conclusion de P-004. La réponse de P-007 donne la troisième possibilité, que Médusa défend (a16) : des lois qui tiennent à la nature des choses. L'orateur retire lui-même cette conclusion à 55:05 : l'absence de hasard n'implique pas une cause première."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a16",
+   "minute": "16:10",
+   "qui": "Médusa",
+   "titre": "Ni hasard ni volonté : la matière suit ses propres lois",
+   "resume": "Les choses arrivent par des combinaisons réglées par des lois et par l'état précédent de la matière. C'est un déterminisme, au sens de Spinoza et non d'un plan divin. Du désordre peut sortir un ordre, et l'ordre peut redevenir désordre.",
+   "sens": "contre",
+   "vise": "Le choix forcé entre le hasard et un créateur",
+   "source_citee": "Spinoza, sans référence",
+   "citation": "le chaos finit par produire un ordre",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-007",
+     "P-010"
+    ],
+    "note": "La réponse de P-007 propose déjà des lois qui viennent de la nature des choses, ou qui sont des faits de base. Le croyant demandera d'où viennent ces lois, et l'on retrouve P-010."
+   },
+   "sources": [
+    "S-574"
+   ]
+  },
+  {
+   "id": "V-18-a17",
+   "minute": "18:14",
+   "qui": "Médusa",
+   "titre": "On ne peut pas penser le néant : dès qu'on le pense, on en fait quelque chose",
+   "resume": "Si le néant est l'absence de toute chose, il ne peut pas non plus être un objet de pensée. Penser, c'est toujours penser à quelque chose. Dès que je me représente le néant, je lui donne une forme et ce n'est plus le néant. Ce n'est donc qu'un mot, et la question « pourquoi quelque chose plutôt que rien ? » compare le monde à une idée vide. À 1:15:41, il demande si « rien » est seulement un état possible.",
+   "sens": "contre",
+   "vise": "L'idée que le néant était une possibilité réelle, dont l'univers aurait dû être tiré",
+   "source_citee": "le cogito de Descartes et « l'objet de pensée » en philosophie, sans référence",
+   "citation": "l'être humain ne peut pas penser à rien",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "P-010",
+     "O-078"
+    ],
+    "note": "O-078 parle du vide des physiciens, et sa réponse l'accuse de changer le sens du mot « rien ». Ici c'est le sens absolu qui est visé : cette réponse ne s'applique pas. P-010 demande pourquoi l'univers existe sans examiner si « rien » était possible. Aucune entrée ne pose la question. L'argument est proche de celui de Bergson (L'Évolution créatrice, chapitre 4) : supprimer une chose en pensée, c'est la remplacer par une autre, donc tout supprimer n'a pas de sens. Difficultés à examiner : ne pas pouvoir imaginer une chose ne montre pas qu'elle est impossible ; et P-010 peut se passer du néant en demandant pourquoi cet univers plutôt qu'un autre."
+   },
+   "sources": [
+    "S-2071",
+    "S-2065"
+   ]
+  },
+  {
+   "id": "V-18-a18",
+   "minute": "19:57",
+   "qui": "père Menas",
+   "titre": "« Pourquoi » a deux sens : la cause et le but",
+   "resume": "« Pourquoi cette vitre est-elle cassée ? » demande une cause, sans supposer d'intention. « Pourquoi construisez-vous cette maison ? » demande un but. La question de Leibniz est du premier genre : elle cherche la raison suffisante du monde, pas un projet.",
+   "sens": "methode",
+   "vise": "L'objection selon laquelle la question « pourquoi » suppose déjà Dieu",
+   "source_citee": "Leibniz, sans référence",
+   "citation": "Il demande quelle est la raison suffisante de l'existence du monde",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-010"
+    ],
+    "note": "P-010 formule déjà la question comme une demande de raison. La précision est exacte : Leibniz part du principe que rien ne se fait sans raison suffisante. Elle répond à a12. Médusa reprend ensuite cette même distinction à 36:51 en la croyant à son avantage. Tous deux s'accordent donc sur les deux sens, et il reste la vraie question de P-010 : faut-il une raison à tout ?"
+   },
+   "sources": [
+    "S-2070"
+   ]
+  },
+  {
+   "id": "V-18-a19",
+   "minute": "21:39",
+   "qui": "père Menas",
+   "titre": "Une question hors de la science n'est pas absurde pour autant",
+   "resume": "La science ne peut pas démontrer que tous les humains ont une dignité égale, et cette idée n'est pas absurde pour cela : elle relève de la morale. De même, « pourquoi y a-t-il un univers ? » relève de la métaphysique. Ne pas avoir de preuve scientifique de Dieu ne montre donc pas qu'il n'existe pas.",
+   "sens": "methode",
+   "vise": "Le passage de « la science ne le montre pas » à « cela n'existe pas »",
+   "source_citee": "aucune",
+   "citation": "La science ne peut pas démontrer que tous les êtres humains possèdent une dignité égale",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-154",
+     "O-156",
+     "O-076",
+     "O-152"
+    ],
+    "note": "O-156 et O-154 répondent déjà à l'idée que seul le testable compte. L'exemple de la dignité est bon, mais la dignité est une valeur, alors que l'existence de Dieu est présentée comme un fait. O-152 précise quand une absence de preuve compte : seulement si l'on devait en trouver une."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a20",
+   "minute": "22:42",
+   "qui": "père Menas",
+   "titre": "De grands philosophes sont arrivés à Dieu par la raison",
+   "resume": "Aristote, Thomas d'Aquin, Plantinga et Swinburne ne disent pas que Dieu existe parce que la Bible le dit. Ils proposent des arguments, que l'on peut juger bons ou mauvais. Il est donc injuste de dire que tous les croyants partent de la conclusion. Aristote parlait déjà d'une cause non causée avant le christianisme (47:07).",
+   "sens": "pour",
+   "vise": "L'idée que les croyants ne font que défendre une conclusion reçue",
+   "source_citee": "Aristote, Thomas d'Aquin, Alvin Plantinga, Richard Swinburne",
+   "citation": "de nombreux philosophes sont arrivés au théisme à partir d'une enquête philosophique",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-049",
+     "P-004"
+    ],
+    "note": "Envers de O-049. Il est exact que ces auteurs proposent des arguments, déjà jugés un par un (P-004 pour Aristote et Thomas d'Aquin, P-019 et P-022 pour les deux autres). Dire qu'ils sont arrivés à Dieu par la seule raison est une autre affaire : l'exemple d'Aristote est le plus net, celui de Thomas d'Aquin, religieux depuis sa jeunesse, l'est moins."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a21",
+   "minute": "23:02",
+   "qui": "père Menas",
+   "titre": "Le biais de confirmation existe des deux côtés",
+   "resume": "Un naturaliste peut lui aussi partir de sa conclusion, « Dieu n'existe pas », et tout lire dans ce sens. Écrire cette phrase comme titre du débat, c'est faire ce que l'on reproche aux croyants. Il faut comparer les hypothèses.",
+   "sens": "methode",
+   "vise": "Le reproche de partialité adressé aux seuls croyants",
+   "source_citee": "aucune",
+   "citation": "le billet de confirmation existe de deux côté",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-048",
+     "O-151"
+    ],
+    "note": "La réponse de O-048 dit déjà que ce biais touche tout le monde, et celle de O-151 que « Dieu n'existe pas » est aussi une affirmation à défendre."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a22",
+   "minute": "24:06",
+   "qui": "père Menas",
+   "titre": "La conscience morale est en chaque homme : la théologie le dit aussi",
+   "resume": "Médusa dit que l'homme naît avec une conscience morale et n'a pas besoin de Dieu. Mais la théologie enseigne la même chose : tout homme, sauf maladie, connaît le bien et le mal. Une morale naturelle ne contredit donc pas la foi.",
+   "sens": "pour",
+   "vise": "L'idée qu'une morale naturelle rend Dieu inutile",
+   "source_citee": "la syndérèse, notion de théologie (mot déformé par les sous-titres)",
+   "citation": "Tout homme connaît le bien et le mal à moins qu'on soit malade",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-011",
+     "O-162"
+    ],
+    "note": "Même terrain que V-09-a59, rangé sous P-011 et O-162. La notion existe bien : Thomas d'Aquin appelle syndérèse la saisie naturelle des premiers principes de l'action. L'argument est défensif : il montre que les deux idées vont ensemble, pas que cette conscience vient de Dieu."
+   },
+   "sources": [
+    "S-2079"
+   ]
+  },
+  {
+   "id": "V-18-a23",
+   "minute": "24:27",
+   "qui": "père Menas",
+   "titre": "Prouver Dieu par la Bible, c'est tourner en rond",
+   "resume": "Celui qui dit « Dieu existe parce que la Bible le dit », puis « la Bible est vraie parce qu'elle vient de Dieu » raisonne en cercle dès qu'il parle à quelqu'un qui ne partage pas sa foi. Il faut donc des arguments indépendants de la Bible.",
+   "sens": "methode",
+   "vise": "L'usage de la Bible comme preuve de l'existence de Dieu",
+   "source_citee": "aucune",
+   "citation": "il tombe dans un raisonnement simplement circulaire",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-158",
+     "P-047",
+     "P-023"
+    ],
+    "note": "Aucune des 225 entrées ne traite ce cercle, pourtant très courant dans les débats. O-158 parle de croire sans preuve, et P-047 défend la Bible par des appuis extérieurs, ce qui est une façon d'éviter le cercle sans le nommer. C'est un croyant qui fait la remarque ici, contre une mauvaise défense de son propre camp. Limite : elle ne touche ni l'existence de Dieu ni ceux qui donnent d'autres raisons de se fier au texte. Le même cercle menace tout livre qui se dit révélé."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a24",
+   "minute": "26:11",
+   "qui": "Médusa",
+   "titre": "Les arguments avancés mènent au mieux à un Dieu lointain, pas à celui de la Bible",
+   "resume": "Quand le Dieu des religions est trop difficile à défendre, les croyants se replient sur un Dieu de philosophe : une cause, un être nécessaire. Mais ce n'est pas le Dieu qu'ils prient. Le débat a changé d'objet.",
+   "sens": "contre",
+   "vise": "Le passage d'une cause première au Dieu de la Bible",
+   "source_citee": "aucune",
+   "citation": "Tu as donné plus d'arguments de déistes alors que tu n'es pas déiste",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-010",
+     "P-004"
+    ],
+    "note": "Les réponses de P-010 (un être nécessaire n'est pas encore Dieu) et de P-004 (ni unique, ni intelligent, ni bon) le disent déjà. Le père Menas l'accorde à 56:07 et répond qu'il faut plusieurs étapes (a36)."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a25",
+   "minute": "26:32",
+   "qui": "Médusa",
+   "titre": "Un Dieu qui agit dans le monde devrait pouvoir être prouvé, et rien ne le prouve",
+   "resume": "Le Dieu de la Bible parle, exauce des prières, ouvre la mer, arrête le soleil et ressuscite des morts. Tout cela se passe dans l'espace et le temps, donc la science pourrait le constater. On ne peut pas mettre ce Dieu hors de portée de la preuve. Or, à ce jour, il n'y a aucune preuve (repris à 29:41 et 59:51).",
+   "sens": "contre",
+   "vise": "Un Dieu qui intervient dans l'histoire",
+   "source_citee": "la Bible, sans verset",
+   "citation": "On ne peut pas séparer ce Dieu de la science",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-152",
+     "O-154",
+     "O-094",
+     "O-089"
+    ],
+    "note": "C'est O-152 : un Dieu qui agit devrait laisser des traces, et on n'en trouve pas. O-094 donne l'exemple d'un test, celui de la prière. L'argument répond bien à a04, car un Dieu qui agit n'est pas seulement une question de métaphysique. La réponse de O-152 reste : tout dépend des traces que l'on devait attendre."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a26",
+   "minute": "27:14",
+   "qui": "Médusa",
+   "titre": "La Genèse place le Soleil après la Terre",
+   "resume": "La Bible dit que le Soleil a été créé le quatrième jour, après la Terre. Les mesures disent le contraire : le Soleil est plus vieux. C'est une erreur scientifique.",
+   "sens": "contre",
+   "vise": "L'inspiration de la Bible, au nom de l'ordre de la création",
+   "source_citee": "Genèse 1",
+   "citation": "Le soleil est beaucoup plus vieux",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-096"
+    ],
+    "note": "C'est O-096. L'ordre du texte est bien rapporté. Les âges donnés sont à corriger, l'ordre entre les deux reste juste."
+   },
+   "sources": [
+    "S-2077",
+    "S-2072"
+   ]
+  },
+  {
+   "id": "V-18-a27",
+   "minute": "27:36",
+   "qui": "Médusa",
+   "titre": "La Bible dit que le lièvre rumine",
+   "resume": "Le livre du Lévitique classe le lièvre parmi les animaux qui ruminent, ce qui est faux. La Bible contient plusieurs erreurs de ce genre.",
+   "sens": "contre",
+   "vise": "L'inspiration de la Bible, au nom de ses erreurs scientifiques",
+   "source_citee": "la Bible, sans référence",
+   "citation": "les les lièvres ruminent, on sait que c'est faux",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-125"
+    ],
+    "note": "Même exemple que O-125."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a28",
+   "minute": "27:57",
+   "qui": "Médusa",
+   "titre": "Devant une erreur, les croyants ont toujours une excuse",
+   "resume": "C'est une parabole, la traduction est mauvaise, il faut le Saint-Esprit pour comprendre, le contexte est différent, les voies du Seigneur sont impénétrables. Avec de telles réponses, aucune erreur ne peut être reconnue. Le but de la théologie serait de trouver ces excuses. Repris à 1:06:48.",
+   "sens": "contre",
+   "vise": "La façon dont les croyants défendent la Bible",
+   "source_citee": "le mot grec « apologia », traduit par « excuse »",
+   "citation": "justifier ou d'excuser les erreurs de Dieu dans la Bible",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-154",
+     "O-125",
+     "O-108"
+    ],
+    "note": "C'est la mort « de mille réserves » de O-154, appliquée au texte. Les répliques de O-125 et O-108 demandent déjà une règle fixée d'avance pour savoir quand lire au sens propre. L'appui tiré du mot « apologia » est faux : le mot grec veut dire défense. Et la lecture non littérale de Genèse 1 est bien plus ancienne que la science moderne (réponse de O-096)."
+   },
+   "sources": [
+    "S-2061"
+   ]
+  },
+  {
+   "id": "V-18-a29",
+   "minute": "29:21",
+   "qui": "Médusa",
+   "titre": "Seule la science prouve ; la théologie ne fait que raisonner",
+   "resume": "La science décrit les choses telles qu'elles sont. La théologie, comme une sorte de philosophie, enchaîne des raisonnements sans jamais montrer que son objet existe. Une preuve est un élément de réalité, pas un raisonnement. Repris à 1:00:13 et 1:58:35.",
+   "sens": "methode",
+   "vise": "La valeur des arguments philosophiques et théologiques sur Dieu",
+   "source_citee": "aucune",
+   "citation": "la théologie ne prouve jamais rien",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-156",
+     "O-154",
+     "O-076"
+    ],
+    "note": "Proche de O-156, sur la preuve plutôt que sur le sens des mots. La même réponse vaut : la règle « seule la science prouve » n'est pas elle-même un résultat scientifique. L'orateur utilise d'ailleurs des raisonnements purs quand il parle du néant ou de la régression à l'infini."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a30",
+   "minute": "30:01",
+   "qui": "Médusa",
+   "titre": "La science explique l'histoire du monde sans avoir besoin de Dieu",
+   "resume": "La science décrit avec des calculs précis comment les choses ont évolué depuis treize milliards d'années, et Dieu n'y a aucune place. Étoiles, espèces, montagnes, Big Bang : à chaque « pourquoi », elle a une réponse (43:19).",
+   "sens": "contre",
+   "vise": "Dieu comme explication du monde",
+   "source_citee": "aucune",
+   "citation": "il n'y a aucune place pour le dieu des thées",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-076",
+     "O-077"
+    ],
+    "note": "C'est O-076, avec la liste des succès de O-077. La réponse de O-076 vaut : ces calculs partent d'un univers et de lois déjà là."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a31",
+   "minute": "30:22",
+   "qui": "Médusa",
+   "titre": "S'il faut un fondement, le Dieu de Spinoza suffit : une substance sans intention",
+   "resume": "Un Dieu qui serait la substance même du monde, sans volonté ni projet, est bien plus cohérent que le Dieu personnel des religions. Des traditions africaines avaient déjà cette idée. Et si le fondement du monde ne veut rien, il n'y a plus de créateur (36:30).",
+   "sens": "contre",
+   "vise": "Le Dieu personnel, qui veut et qui choisit",
+   "source_citee": "Spinoza ; des traditions africaines, sans précision",
+   "citation": "un dieu de Spinoza est beaucoup plus cohérent",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-010",
+     "O-039"
+    ],
+    "note": "La réponse de P-010 dit déjà qu'un être nécessaire n'est pas encore Dieu et peut être la nature elle-même. L'argument affaiblit le Dieu personnel, mais il accorde au croyant qu'il existe un fondement nécessaire : il ne va pas avec le « fait brut » défendu en a54."
+   },
+   "sources": [
+    "S-574"
+   ]
+  },
+  {
+   "id": "V-18-a32",
+   "minute": "31:04",
+   "qui": "Médusa",
+   "titre": "Les philosophes croyants du passé n'avaient pas le choix",
+   "resume": "Thomas d'Aquin ou Pascal vivaient dans une Europe où l'Église avait le pouvoir et punissait la critique. On ne pouvait pas être autre chose que catholique, ni publier un livre agnostique sans risquer le bûcher. Certains étaient peut-être athées en secret. Leur foi ne prouve donc rien.",
+   "sens": "contre",
+   "vise": "Le poids des grands philosophes croyants comme indice pour Dieu",
+   "source_citee": "l'histoire de l'Église catholique, sans référence",
+   "citation": "Vous ne pouviez pas être autre chose que religieux",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-020",
+     "O-049",
+     "O-167"
+    ],
+    "note": "La réponse de P-020 dit déjà que des avis reçus de la société ne sont pas indépendants, et O-167 traite la répression. L'idée d'athées cachés n'est appuyée sur aucun nom. La remarque retire du poids au nombre des croyants, pas à leurs arguments. Elle ne vaut pas pour Aristote, que l'interlocuteur venait de citer."
+   },
+   "sources": [
+    "S-324",
+    "S-2068"
+   ]
+  },
+  {
+   "id": "V-18-a33",
+   "minute": "33:27",
+   "qui": "Médusa",
+   "titre": "Presque tous les philosophes athées ont d'abord été croyants",
+   "resume": "Spinoza est né juif, Nietzsche et les autres ont grandi dans la religion. C'est la religion elle-même qui les a poussés à partir. Le mouvement va donc de la foi vers l'incroyance.",
+   "sens": "contre",
+   "vise": "L'idée que la réflexion conduit à la foi",
+   "source_citee": "Spinoza, Nietzsche",
+   "citation": "c'est la religion qui les a poussé à quitter",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-037",
+     "O-049"
+    ],
+    "note": "Conversions prises comme indice : O-037 note qu'il y en a dans toutes les directions. Dans une société où presque tout le monde naît croyant, tout athée est forcément un ancien croyant : le fait est attendu et ne départage rien. Le père Menas répond par des exemples inverses (a41)."
+   },
+   "sources": [
+    "S-574"
+   ]
+  },
+  {
+   "id": "V-18-a34",
+   "minute": "34:48",
+   "qui": "Médusa",
+   "titre": "Des théories décrivent un univers sans début ni cause première",
+   "resume": "Selon la gravitation quantique à boucles, le Big Bang pourrait être un passage entre un univers d'avant et le nôtre, peut-être dans une suite infinie de cycles. Selon la théorie des cordes, tout part d'un état quantique dont rien ne montre qu'il est un début. Il n'y a donc pas besoin d'une cause première.",
+   "sens": "contre",
+   "vise": "Un commencement absolu de l'univers, et la cause première que l'on en tire",
+   "source_citee": "la gravitation quantique à boucles et la théorie des cordes, sans référence",
+   "citation": "le Big Bang pourrait être un état transitoire",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-080",
+     "O-079"
+    ],
+    "note": "C'est O-080, avec deux modèles nommés. La réponse et la réplique y sont : aucun n'est confirmé, et la question reste ouverte. Un modèle sans début affaiblit P-008, pas P-010, qui demande pourquoi il y a quelque chose même si cela dure depuis toujours. Dire que « la science prouve le contraire » va trop loin, l'orateur dit d'ailleurs aussi « pourrait »."
+   },
+   "sources": [
+    "S-235"
+   ]
+  },
+  {
+   "id": "V-18-a35",
+   "minute": "43:40",
+   "qui": "père Menas",
+   "titre": "Un prêtre catholique a développé la théorie du Big Bang",
+   "resume": "La théorie du Big Bang a été portée par un prêtre catholique. Un théologien peut donc appuyer une thèse scientifique : la foi ne s'oppose pas à la science.",
+   "sens": "pour",
+   "vise": "L'idée d'une opposition entre foi et science",
+   "source_citee": "Georges Lemaître, nommé par Médusa",
+   "citation": "ça a été soutenu par un prêtre catholique",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-168",
+     "P-026"
+    ],
+    "note": "Même idée que V-09-a06. Cela montre que foi et science vont ensemble chez une personne, pas que Dieu existe. P-026 rappelle que Lemaître refusait lui-même de confondre commencement physique et création. L'orateur ne prétend pas que la théorie vient de l'Église."
+   },
+   "sources": [
+    "S-2073",
+    "S-361"
+   ]
+  },
+  {
+   "id": "V-18-a36",
+   "minute": "46:47",
+   "qui": "père Menas",
+   "titre": "D'abord une cause première, ensuite seulement le Dieu de la Bible",
+   "resume": "Devant une maison cambriolée, le détective conclut d'abord que quelqu'un est entré, puis cherche qui. De même, la philosophie demande s'il existe une cause première, puis l'histoire demande si elle s'est révélée. Ce sont deux enquêtes sur le même être, pas deux dieux. À 56:07, l'orateur accorde qu'un fondement du réel n'est pas encore une personne : chaque étape demande ses propres arguments.",
+   "sens": "methode",
+   "vise": "Le reproche de passer en douce d'un Dieu de philosophe à celui de la Bible",
+   "source_citee": "Aristote, Thomas d'Aquin",
+   "citation": "Ce ne sont pas deux dieux, ce sont deux niveaux d'investigation",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-004",
+     "P-010",
+     "P-022"
+    ],
+    "note": "La réplique de P-004 dit déjà que Thomas d'Aquin ajoute d'autres démonstrations après la cause première. L'image du détective est claire et la méthode est honnête. Mais les empreintes et les vidéos désignent déjà un être humain, alors qu'une cause première peut être impersonnelle : c'est justement l'étape qui manque."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a37",
+   "minute": "50:14",
+   "qui": "père Menas",
+   "titre": "Un miracle ne se répète pas : c'est à l'histoire de l'examiner",
+   "resume": "La science étudie des faits réguliers, que l'on peut reproduire. Un miracle est par définition une exception. La science peut examiner ses traces. Pour savoir si les Hébreux sont sortis d'Égypte ou si la mer s'est ouverte, c'est une enquête historique qu'il faut.",
+   "sens": "methode",
+   "vise": "L'idée que la science peut à elle seule écarter les miracles",
+   "source_citee": "aucune",
+   "citation": "Un miracle par déf par définition c'est un événement exceptionnel",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-093",
+     "O-146",
+     "O-102"
+    ],
+    "note": "La réponse de O-093 dit que les lois décrivent le monde laissé à lui-même. Renvoyer à l'histoire est légitime, mais l'histoire a sa propre règle, celle de O-146 : un témoignage pèse peu contre toute l'expérience. Pour l'Exode, l'enquête existe et reste sans trace directe (O-102)."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a38",
+   "minute": "50:56",
+   "qui": "père Menas",
+   "titre": "La Bible n'est pas un livre de science",
+   "resume": "Dire que la Genèse se trompe sur le Soleil, c'est la lire au pied de la lettre. Un texte biblique a plusieurs sens, dont un sens spirituel. Il ne cherche pas à décrire la formation des astres.",
+   "sens": "pour",
+   "vise": "L'accusation d'erreur scientifique dans la Genèse",
+   "source_citee": "les sens de l'Écriture en théologie",
+   "citation": "la Bible n'est pas un livre de science",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-096",
+     "O-125"
+    ],
+    "note": "C'est la réponse de O-096 et de O-125. La réplique de O-125 garde sa force : il faut une règle claire pour séparer ce que la Bible enseigne de ce qu'elle suppose à tort."
+   },
+   "sources": [
+    "S-254"
+   ]
+  },
+  {
+   "id": "V-18-a39",
+   "minute": "51:17",
+   "qui": "père Menas",
+   "titre": "Avant le Soleil, Dieu lui-même éclairait le monde",
+   "resume": "Dieu est lumière incréée. Il a pu éclairer lui-même le monde pendant les premiers jours, avant de créer le Soleil. L'orateur précise que c'est une explication de théologien, pas de savant.",
+   "sens": "pour",
+   "vise": "La difficulté des jours et de la lumière avant le Soleil dans Genèse 1",
+   "source_citee": "« les théologiens », sans nom",
+   "citation": "c'est Dieu lui-même qui créait qui qui illuminer le monde",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-096"
+    ],
+    "note": "Autre exemple des explications discutées dans O-096. Elle répond à une partie de la difficulté, la lumière et les plantes sans Soleil, mais par un miracle que rien ne permet de contrôler. Elle laisse entier l'autre point : la Terre placée avant le Soleil. Le verdict ne change donc pas. Elle ne vient pas non plus de tous les Pères : pour Basile de Césarée, la première lumière est créée."
+   },
+   "sources": [
+    "S-2063",
+    "S-2077"
+   ]
+  },
+  {
+   "id": "V-18-a40",
+   "minute": "52:40",
+   "qui": "père Menas",
+   "titre": "Dire que les philosophes croyaient par peur, c'est deviner leurs pensées",
+   "resume": "La censure a existé, et l'affaire Galilée aussi. Mais rien ne montre que la plupart des philosophes croyants l'étaient par contrainte. Pascal écrit après une expérience personnelle, Leibniz et Descartes construisent des démonstrations. Leur prêter une peur sans preuve ne réfute pas leurs arguments.",
+   "sens": "methode",
+   "vise": "L'argument selon lequel les philosophes du passé étaient croyants par contrainte",
+   "source_citee": "Thomas d'Aquin, Pascal, Leibniz, Descartes",
+   "citation": "attribuer une intention psychologique sans preuve",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-040",
+     "O-036",
+     "O-049"
+    ],
+    "note": "Même règle que dans les réponses de O-040 et O-036 : le motif d'une croyance ne dit pas si elle est vraie. L'orateur accorde honnêtement la part vraie de l'objection."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a41",
+   "minute": "53:41",
+   "qui": "père Menas",
+   "titre": "Changer de camp ne prouve rien, dans aucun sens",
+   "resume": "Des athées ont été croyants, mais l'inverse existe : Antony Flew est devenu déiste, Edith Stein chrétienne. Si Pierre quitte la foi et que Jacques la trouve, leur parcours ne dit pas lequel a raison. Juger une idée d'après son origine est le sophisme génétique : il faut examiner les raisons.",
+   "sens": "methode",
+   "vise": "L'usage des conversions comme indice pour ou contre Dieu",
+   "source_citee": "Antony Flew, Edith Stein, un troisième nom déformé (Alister McGrath, probable)",
+   "citation": "le parcours biographique d'un philosophe ne démontre pas la vérité de sa conclusion",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-036",
+     "O-037"
+    ],
+    "note": "Le sophisme génétique est nommé dans la réponse de O-036, et les conversions dans tous les sens sont dans O-037. L'argument est juste et vaut pour les deux camps."
+   },
+   "sources": [
+    "S-2074",
+    "S-2075"
+   ]
+  },
+  {
+   "id": "V-18-a42",
+   "minute": "55:26",
+   "qui": "père Menas",
+   "titre": "Ce qui aurait pu ne pas exister demande un être nécessaire",
+   "resume": "L'argument classique ne dit pas « pas de hasard, donc Dieu ». Il part de choses qui dépendent d'autres choses et auraient pu ne pas exister. Elles demandent une explication suffisante, qui mène à un être nécessaire. On peut répondre que les lois de la nature sont un fait brut, mais aucun camp ne peut l'affirmer sans argument (57:07).",
+   "sens": "pour",
+   "vise": "Un être nécessaire",
+   "source_citee": "aucune ; « les arguments cosmologiques classiques »",
+   "citation": "la distinction entre un être nécessaire et des êtres contigents",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-010"
+    ],
+    "note": "C'est P-010, nommé plus que développé."
+   },
+   "sources": [
+    "S-025"
+   ]
+  },
+  {
+   "id": "V-18-a43",
+   "minute": "1:00:55",
+   "qui": "Médusa",
+   "titre": "À l'heure des téléphones qui filment, on n'a jamais filmé un miracle",
+   "resume": "Un miracle briserait les lois connues. Il faudrait donc une preuve scientifique, et il n'y en a pas. Aujourd'hui, chacun a une caméra dans la poche, et aucun de ces miracles n'a été filmé.",
+   "sens": "contre",
+   "vise": "Les miracles, et le Dieu qui les ferait",
+   "source_citee": "aucune",
+   "citation": "on n jamais filmé vos fameux miracles",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-152",
+     "O-146",
+     "O-029",
+     "O-047"
+    ],
+    "note": "Hésitation entre présent et meilleure version. La raison centrale est celle de O-152 : une preuve attendue manque. La prémisse ajoutée est nouvelle dans le dossier : l'excuse du manque d'appareils ne vaut plus, donc le silence devrait peser davantage. Elle pourrait renforcer O-152, dont la réponse dépend des traces que l'on devait attendre. Mais elle est seulement affirmée : des croyants présentent des films, et il faudrait en discuter la valeur (voir M-04 pour Zeitoun)."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a44",
+   "minute": "1:01:15",
+   "qui": "Médusa",
+   "titre": "La Bible elle-même dit que d'autres font des miracles",
+   "resume": "Jésus annonce de faux prophètes qui feront des prodiges. Les magiciens de Pharaon changent eux aussi leurs bâtons en serpents. Paul et l'Apocalypse parlent de prodiges faits par la puissance de Satan. D'après la Bible, un miracle ne prouve donc pas que le Dieu de celui qui l'accomplit est le vrai.",
+   "sens": "contre",
+   "vise": "Le miracle comme preuve du Dieu chrétien",
+   "source_citee": "Matthieu 24, 24 ; Exode 7, 10-12 ; 2 Thessaloniciens 2, 9 ; Apocalypse 13, 13",
+   "citation": "le miracle n'est pas une preuve de l'existence de ton Dieu",
+   "rapprochement": {
+    "statut": "meilleure_version",
+    "entrees": [
+     "O-147",
+     "O-037",
+     "O-146"
+    ],
+    "note": "Même raison centrale que O-147 : si d'autres font des miracles, ceux de Jésus ne suffisent plus à le désigner. La prémisse est plus forte, car elle vient de la Bible. La réponse de O-147 compare la qualité des récits sur Apollonios et Vespasien : elle ne sert plus à rien ici, puisque les deux sortes de prodiges sont dans le même livre. Le croyant peut répondre que le texte distingue lui-même le vrai signe du faux (le bâton d'Aaron avale les autres, les prodiges de l'impie sont dits mensongers) et qu'il faut juger aussi l'enseignement. Mais il accorde alors que le miracle seul ne prouve pas."
+   },
+   "sources": [
+    "S-2077"
+   ]
+  },
+  {
+   "id": "V-18-a45",
+   "minute": "1:03:44",
+   "qui": "Médusa",
+   "titre": "Laisser la Bible de côté, c'est avouer qu'elle ne raisonne pas",
+   "resume": "Le prêtre dit qu'il ne veut pas utiliser la Bible mais le raisonnement. Il reconnaît donc sans le vouloir que la Bible ne contient pas de raisonnement, ni de science.",
+   "sens": "contre",
+   "vise": "L'autorité de la Bible",
+   "source_citee": "aucune",
+   "citation": "tu avoues implicitement que la Bible ne contient pas de raisonnement",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-125",
+     "O-158"
+    ],
+    "note": "Hésitation entre nouveau et simple procédé de débat. Aucune entrée ne contient cette idée. Mais la raison donnée par le père Menas est autre (24:27) : partir de la Bible devant quelqu'un qui n'y croit pas serait tourner en rond. Mettre un livre de côté pour discuter sur un terrain commun ne dit rien de son contenu."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a46",
+   "minute": "1:04:04",
+   "qui": "Médusa",
+   "titre": "La Bible est un ensemble de plagiats",
+   "resume": "L'épopée de Gilgamesh, l'histoire de Moïse, celle d'Adam et Ève : ces récits seraient copiés sur des textes plus anciens et n'auraient aucune valeur propre.",
+   "sens": "contre",
+   "vise": "L'origine divine de la Bible",
+   "source_citee": "l'épopée de Gilgamesh",
+   "citation": "la Bible est un ensemble de plagiat",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-107"
+    ],
+    "note": "C'est O-107, étendu à d'autres récits sans preuve donnée. La dépendance est très probable pour le déluge. Elle n'est pas montrée ici pour Moïse ni pour Adam et Ève. « Plagiat » est un mot trop fort : reprendre un récit connu pour lui faire dire autre chose était courant."
+   },
+   "sources": [
+    "S-267",
+    "S-268"
+   ]
+  },
+  {
+   "id": "V-18-a47",
+   "minute": "1:04:24",
+   "qui": "Médusa",
+   "titre": "Les eaux sont déjà là dans la Genèse : qui les a créées ?",
+   "resume": "Au début de la Genèse, l'esprit de Dieu plane au-dessus des eaux, avant toute parole de création. Le texte ne dit pas d'où viennent ces eaux. Dieu ne serait donc pas présenté comme le créateur de tout.",
+   "sens": "contre",
+   "vise": "La création de toutes choses à partir de rien, telle qu'on la lit dans Genèse 1",
+   "source_citee": "Genèse 1, 2",
+   "citation": "qui a créé les eaux sur lequel son esprit est en train de planer",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-096",
+     "O-108",
+     "O-107"
+    ],
+    "note": "Aucune entrée ne porte sur ce point. O-096 et O-108 traitent de l'ordre et des contradictions, et leur réponse (le texte n'est pas un compte rendu daté) ne dit pas si Dieu a tout créé, ce qui est une question de doctrine. La question est ancienne et sérieuse : Rachi, commentateur juif du Moyen Âge, la pose presque dans les mêmes termes, et Basile de Césarée combat longuement l'idée d'une matière qui n'aurait pas été créée. Réponses à examiner : le verset 1 peut résumer toute la création, eaux comprises ; Rachi garde sa foi et conclut seulement que le texte ne donne pas l'ordre. L'argument vise donc une lecture de la Genèse, pas l'existence de Dieu."
+   },
+   "sources": [
+    "S-2077",
+    "S-2078",
+    "S-2063"
+   ]
+  },
+  {
+   "id": "V-18-a48",
+   "minute": "1:04:44",
+   "qui": "Médusa",
+   "titre": "La Terre est insignifiante dans l'univers",
+   "resume": "La Bible commence par la Terre. Or c'est une petite planète sans importance, parmi des milliards de galaxies. C'est nous qui lui donnons ce rang.",
+   "sens": "contre",
+   "vise": "L'idée que la Terre et l'homme sont au centre du projet de Dieu",
+   "source_citee": "Genèse 1",
+   "citation": "notre planète est insignifiante",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-083"
+    ],
+    "note": "C'est O-083. La taille ne mesure pas la valeur, et le Psaume 8 fait déjà cette comparaison."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a49",
+   "minute": "1:05:27",
+   "qui": "Médusa",
+   "titre": "Dieu ne sait pas que le Soleil est une étoile",
+   "resume": "La Genèse parle d'un grand luminaire, d'un petit, puis des étoiles à part. Si l'auteur avait su que le Soleil est une étoile, il n'aurait pas compté les étoiles en plus.",
+   "sens": "contre",
+   "vise": "L'inspiration de la Bible",
+   "source_citee": "Genèse 1, 16",
+   "citation": "Dieu ne sait pas que le soleil est une étoile",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-125",
+     "O-096"
+    ],
+    "note": "Autre exemple de O-125 : le texte voit le ciel comme les gens de son temps. Le verset est bien rapporté. Nous disons encore « le Soleil et les étoiles », ce qui affaiblit l'exemple : nommer à part ne montre pas que l'on ignore."
+   },
+   "sources": [
+    "S-2077"
+   ]
+  },
+  {
+   "id": "V-18-a50",
+   "minute": "1:08:11",
+   "qui": "Médusa",
+   "titre": "A raison celui qui peut prouver, et le croyant n'y arrive pas",
+   "resume": "Entre celui qui quitte la foi et celui qui la trouve, c'est la preuve qui décide. L'athée demande : « prouve-moi l'existence de ton Dieu ». L'autre n'y arrive pas, donc le premier a raison.",
+   "sens": "methode",
+   "vise": "La position du croyant dans le débat",
+   "source_citee": "aucune",
+   "citation": "prouve-moi l'existence de ton Dieu",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-151",
+     "O-152"
+    ],
+    "note": "C'est la règle de O-151. Sa réponse vaut : l'échec d'une preuve ne montre pas que Dieu n'existe pas, et celui qui affiche « Dieu n'existe pas » doit aussi donner ses raisons."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a51",
+   "minute": "1:09:33",
+   "qui": "Médusa",
+   "titre": "Une cause suppose un avant ; or il n'y a pas d'avant le Big Bang",
+   "resume": "Nos idées de cause viennent de choses situées dans l'espace et le temps : il y a un avant et un après. Si le temps commence avec l'univers, demander ce qui l'a causé avant n'a pas plus de sens que chercher le nord du pôle Nord.",
+   "sens": "contre",
+   "vise": "Une cause de l'univers antérieure à lui",
+   "source_citee": "Stephen Hawking, de mémoire",
+   "citation": "Il n'y a peut-être pas d'avant parce que l'espace et le temps commence",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-008",
+     "P-026",
+     "O-064"
+    ],
+    "note": "Déjà dans la réponse de P-008 (une cause du temps lui-même est tout autre chose) et de P-026. O-064 donne la réplique : une cause n'a pas toujours besoin de précéder son effet. À noter : si le temps commence avec l'univers, il ne peut pas aussi y avoir une suite infinie d'univers avant lui (a34) ; les deux réponses sont des possibilités séparées."
+   },
+   "sources": [
+    "S-2055"
+   ]
+  },
+  {
+   "id": "V-18-a52",
+   "minute": "1:11:56",
+   "qui": "Médusa",
+   "titre": "Si tout a une cause, Dieu en a une aussi",
+   "resume": "Tout ce qui existe a une cause, dit le croyant. Dieu existe, il devrait donc avoir une cause. Et si une chose peut exister sans cause, la règle est déjà abandonnée.",
+   "sens": "contre",
+   "vise": "Dieu comme cause première sans cause",
+   "source_citee": "aucune",
+   "citation": "Pourquoi est-ce que Dieu n'aurait pas une cause",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-157"
+    ],
+    "note": "C'est O-157. La réponse y est : l'argument dit « tout ce qui commence », pas « tout ce qui existe ». L'orateur cite d'ailleurs lui-même la bonne formule quelques minutes plus tôt, à 1:09:33."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a53",
+   "minute": "1:12:17",
+   "qui": "Médusa",
+   "titre": "Une suite infinie de causes est possible",
+   "resume": "Rien n'oblige à s'arrêter à une cause première. Une suite infinie s'explique en mathématiques. Que notre esprit ait du mal à saisir l'infini n'est pas une raison pour y mettre une barrière et l'appeler Dieu.",
+   "sens": "contre",
+   "vise": "La nécessité d'une cause première",
+   "source_citee": "aucune",
+   "citation": "Une régression à l'infini est mathématiquement explicable",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-004",
+     "P-009"
+    ],
+    "note": "C'est la réponse de P-004 et de P-009, qui va plus loin : la cohérence d'une chaîne sans premier maillon y est vérifiée par ordinateur. La réplique de P-004 reste : être sans contradiction n'est pas encore expliquer."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-18-a54",
+   "minute": "1:13:58",
+   "qui": "Médusa",
+   "titre": "Le monde peut être un fait brut, sans explication",
+   "resume": "L'argument de la contingence suppose que tout a une explication. Ce principe n'est pas prouvé. La réalité pourrait simplement être là, sans raison, comme la substance de Spinoza.",
+   "sens": "contre",
+   "vise": "Le principe de raison suffisante, prémisse de l'argument de la contingence",
+   "source_citee": "Spinoza, Leibniz",
+   "citation": "La réalité pourrait être un fait qui est brut",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-010"
+    ],
+    "note": "C'est la réponse de P-010. L'appui sur Spinoza est à retirer : il soutient au contraire que toute chose a une raison d'exister ou de ne pas exister. L'orateur dit aussi que cette prémisse est fausse « sur le plan scientifique » : aucune expérience ne la teste."
+   },
+   "sources": [
+    "S-2067"
+   ]
+  },
+  {
+   "id": "V-18-a55",
+   "minute": "1:15:00",
+   "qui": "Médusa",
+   "titre": "Pourquoi Dieu a-t-il cette nature plutôt qu'une autre ?",
+   "resume": "Dire que Dieu a choisi les lois de la physique déplace la question. Pourquoi existe-t-il un Dieu avec cette nature-là, et pas un autre ? Le mystère reste le même.",
+   "sens": "contre",
+   "vise": "Dieu comme explication des lois de la nature",
+   "source_citee": "aucune",
+   "citation": "Pourquoi Dieu existe-t-il avec cette nature plutôt qu'une autre",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-007",
+     "O-078",
+     "O-157"
+    ],
+    "note": "P-007 le dit pour l'ordre (l'esprit organisateur aurait lui-même un ordre à expliquer) et la réplique de O-078 pour l'existence. Le croyant répond que la nature d'un être nécessaire ne pouvait pas être autre ; la réplique de O-157 demande alors pourquoi l'univers n'aurait pas droit au même privilège."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "2:02",
+   "qui": "père Menas",
+   "affirmation": "Exister veut dire avoir un commencement, sortir du néant ; on ne peut donc pas dire que Dieu existe.",
+   "constat": "imprecis",
+   "explication": "Le mot vient bien du latin ex(s)istere, « sortir de, se manifester, se montrer ». Ni le néant ni le commencement ne sont dans ce sens. L'idée théologique, elle, est ancienne : Jean Damascène place Dieu au-dessus de l'existence. Mais il ajoute que Dieu n'est pas sans existence pour autant, et il écrit dans le même livre qu'il est clair qu'il y a un Dieu.",
+   "sources": [
+    "S-2060",
+    "S-2062"
+   ]
+  },
+  {
+   "minute": "3:46",
+   "qui": "Médusa",
+   "affirmation": "L'amygdale et l'hippocampe sont responsables du fait de ressentir les émotions, d'où vient l'empathie, puis la morale.",
+   "constat": "imprecis",
+   "explication": "L'amygdale joue bien un rôle central dans les réactions émotionnelles. L'hippocampe est d'abord le centre de la mémoire et de l'orientation. L'hypothalamus est lié au système limbique. La page ouverte ne dit rien d'un passage de ces zones à l'empathie ou à la morale : cette étape est un raisonnement de l'orateur, pas un résultat cité.",
+   "sources": [
+    "S-2064"
+   ]
+  },
+  {
+   "minute": "9:55",
+   "qui": "père Menas",
+   "affirmation": "La question « pourquoi y a-t-il quelque chose plutôt que rien ? » est de Leibniz, qui cherche une raison suffisante, pas un but.",
+   "constat": "exact",
+   "explication": "Dans les Principes de la nature et de la grâce, Leibniz pose le principe que rien ne se fait sans raison suffisante, puis en tire cette question, la première que l'on a le droit de poser. Il cherche ensuite cette raison hors de la suite des choses contingentes.",
+   "sources": [
+    "S-2070"
+   ]
+  },
+  {
+   "minute": "27:14",
+   "qui": "Médusa",
+   "affirmation": "La Terre a 4,5 milliards d'années et le Soleil 4,8 ou 4,9, presque 5 ; le Soleil est beaucoup plus vieux.",
+   "constat": "imprecis",
+   "explication": "La Terre a bien environ 4,5 milliards d'années. Le Soleil en a environ 4,6, pas près de 5. Il est donc un peu plus vieux, pas beaucoup. L'ordre entre les deux, dont dépend l'argument, reste juste.",
+   "sources": [
+    "S-2072"
+   ]
+  },
+  {
+   "minute": "28:58",
+   "qui": "Médusa",
+   "affirmation": "« Apologète » vient d'apologia, qui veut dire excuse : l'apologie consiste à trouver des excuses.",
+   "constat": "faux",
+   "explication": "Le grec apologia veut dire « défense parlée ou écrite ». Le français vient de là par le latin chrétien. L'idée d'excuse n'est pas dans l'origine du mot. L'argument sur les excuses des croyants doit donc se passer de cet appui.",
+   "sources": [
+    "S-2061"
+   ]
+  },
+  {
+   "minute": "33:06",
+   "qui": "Médusa",
+   "affirmation": "L'Église catholique a brûlé plusieurs scientifiques et plusieurs philosophes qui contredisaient le dogme.",
+   "constat": "imprecis",
+   "explication": "Pour les philosophes, le fait existe : Giordano Bruno a été brûlé vif à Rome le 17 février 1600, condamné par l'Inquisition pour huit propositions dont la liste est perdue. Pour les savants, aucun cas n'est nommé, et je n'en ai pas trouvé dans les pages ouvertes. Galilée a été condamné et assigné à résidence, pas tué. Un recueil d'historiens dirigé par Ronald Numbers range Bruno « martyr de la science » parmi les idées fausses ; seul le compte rendu de ce livre a été lu.",
+   "sources": [
+    "S-2068",
+    "S-324",
+    "S-2069"
+   ]
+  },
+  {
+   "minute": "34:48",
+   "qui": "Médusa",
+   "affirmation": "Dans la théorie quantique à boucles, le Big Bang pourrait être un passage entre un univers d'avant et le nôtre.",
+   "constat": "exact",
+   "explication": "C'est ce que disent les équations de cette théorie : l'univers existait avant le Big Bang. L'encyclopédie de Stanford précise qu'il serait prématuré d'y voir un modèle établi, et que l'idée cyclique venue des cordes n'est pas largement acceptée. L'orateur dit « pourrait », mais il ajoute que « la science prouve le contraire » d'une cause première : cela, aucune de ces théories ne le montre.",
+   "sources": [
+    "S-235"
+   ]
+  },
+  {
+   "minute": "43:40",
+   "qui": "Médusa",
+   "affirmation": "Friedmann a développé la théorie du Big Bang avant Lemaître, qui n'a fait que reprendre une explication déjà connue.",
+   "constat": "imprecis",
+   "explication": "Friedmann a bien publié le premier, en 1922, des solutions où l'univers n'est pas fixe, mais son travail est resté une curiosité mathématique. Lemaître a publié lui aussi un modèle d'univers en expansion en 1927, puis a proposé en 1931 un début explosif, que l'on voit comme la première forme de la théorie. Dire qu'il a seulement repris est donc inexact. Le père Menas a raison sur un point : Lemaître était prêtre catholique.",
+   "sources": [
+    "S-2073",
+    "S-361"
+   ]
+  },
+  {
+   "minute": "51:17",
+   "qui": "père Menas",
+   "affirmation": "Pour les théologiens, c'est Dieu lui-même, lumière incréée, qui éclairait le monde avant la création du Soleil.",
+   "constat": "imprecis",
+   "explication": "Cette explication existe peut-être chez certains auteurs, mais aucun n'est nommé. Basile de Césarée, un des grands auteurs de la tradition orthodoxe, dit autre chose : la lumière du premier jour est une nature que Dieu produit et répand dans l'air, et le Soleil est fait ensuite pour la porter. Le texte dit aussi « Que la lumière soit ! », ce qui convient mal à une lumière incréée.",
+   "sources": [
+    "S-2063",
+    "S-2077"
+   ]
+  },
+  {
+   "minute": "54:01",
+   "qui": "père Menas",
+   "affirmation": "Des penseurs sont passés de l'athéisme à Dieu : Antony Flew est devenu déiste à la fin de sa vie, Edith Stein est passée de l'agnosticisme au christianisme.",
+   "constat": "exact",
+   "explication": "Flew a annoncé vers 2004 qu'il quittait l'athéisme pour une forme de déisme. Son livre de 2007 est discuté, car il a reconnu ne pas l'avoir écrit lui-même. Aucune des deux pages ouvertes n'en fait le plus grand philosophe athée du siècle, comme le dit l'orateur. Edith Stein, née dans une famille juive, a perdu la foi, cessé de prier, puis a été baptisée le 1er janvier 1922. Un troisième nom est déformé : c'est probablement Alister McGrath, dont la biographie dit bien qu'il est un ancien athée.",
+   "sources": [
+    "S-2074",
+    "S-2075",
+    "S-2076"
+   ]
+  },
+  {
+   "minute": "1:01:15",
+   "qui": "Médusa",
+   "affirmation": "Matthieu 24, 24, Exode 7, 11, 2 Thessaloniciens 2, 9 et Apocalypse 13, 13 disent que des ennemis de Dieu font aussi des miracles.",
+   "constat": "imprecis",
+   "explication": "Les quatre passages existent et disent bien cela. Trois détails sont faux. Dans l'Exode, c'est Aaron qui jette le bâton, et le verset 12 ajoute que son bâton avale ceux des magiciens. Matthieu 24, 24 ne parle pas du diable. Dans l'Apocalypse, ce n'est pas une femme mais la seconde bête, sortie de la terre. Le passage des Thessaloniciens parle de prodiges « mensongers ».",
+   "sources": [
+    "S-2077"
+   ]
+  },
+  {
+   "minute": "1:08:52",
+   "qui": "Médusa",
+   "affirmation": "L'argument de la contingence et l'argument cosmologique du kalam sont la même chose.",
+   "constat": "faux",
+   "explication": "L'encyclopédie de Stanford distingue trois sortes d'arguments cosmologiques. Le kalam part d'un commencement dans le temps. L'argument de la contingence, chez Leibniz, demande une raison suffisante, même si le monde dure depuis toujours. Elle prévient qu'une objection contre une version peut ne pas toucher les autres. L'orateur donne d'ailleurs la bonne formule de la contingence à 1:13:37.",
+   "sources": [
+    "S-025"
+   ]
+  },
+  {
+   "minute": "1:11:36",
+   "qui": "Médusa",
+   "affirmation": "Stephen Hawking disait que demander ce qu'il y avait avant le Big Bang, c'est demander ce qui est au nord du pôle Nord.",
+   "constat": "exact",
+   "explication": "Dans sa conférence sur l'origine de l'univers, Hawking emploie cette image, avec le pôle Sud : parler d'un temps avant le début de l'univers serait comme chercher un point au sud du pôle Sud. La version avec le pôle Nord n'a pas été retrouvée dans les pages ouvertes, l'idée est la même.",
+   "sources": [
+    "S-2055"
+   ]
+  },
+  {
+   "minute": "1:14:38",
+   "qui": "Médusa",
+   "affirmation": "Spinoza explique que la substance est un fait brut, qui existe sans explication.",
+   "constat": "faux",
+   "explication": "Spinoza écrit le contraire dans l'Éthique (partie 1, proposition 11) : pour toute chose, il faut une cause ou une raison, de son existence comme de sa non-existence. La substance n'a rien avant elle, mais sa raison d'exister est dans sa propre nature. Spinoza est même un grand défenseur du principe de raison que l'orateur rejette ici. Il a raison par contre de dire que, pour Spinoza, la nature n'a pas de but.",
+   "sources": [
+    "S-2067",
+    "S-574"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "0:00",
+   "lu": "le croyant fume Dieu existe. La thé va",
+   "probable": "le croyant affirme : « Dieu existe » ; l'athée va répondre",
+   "effet": "V-18-a01, lecture sûre"
+  },
+  {
+   "minute": "1:21",
+   "lu": "Pourquoi ces lois sont-elles mathématiquement inexprimables",
+   "probable": "« mathématiquement exprimables », comme dans la reprise de la même phrase à 2:44",
+   "effet": "V-18-a02 : le mot affiché dit le contraire de l'argument"
+  },
+  {
+   "minute": "8:51",
+   "lu": "du vide quantique et du néon métaphysique",
+   "probable": "du néant métaphysique",
+   "effet": "V-18-a09, lecture sûre"
+  },
+  {
+   "minute": "9:55",
+   "lu": "c'est l'abnise qui pose la la célèbre question",
+   "probable": "Leibniz (aussi « Laise » à 20:37, « l'bnisme » à 1:14:18)",
+   "effet": "V-18-a11, a18 et a54, lecture sûre"
+  },
+  {
+   "minute": "19:17",
+   "lu": "Le kojum lejatum",
+   "probable": "peut-être « le cogito, le cogitatum » (ce qui pense, ce qui est pensé)",
+   "effet": "V-18-a17 : source philosophique de l'argument, non assurée"
+  },
+  {
+   "minute": "23:02",
+   "lu": "Prenons Aristote, Thomas Dakin, Alving Plantiga, Richoire",
+   "probable": "Aristote, Thomas d'Aquin, Alvin Plantinga et probablement Richard Swinburne",
+   "effet": "V-18-a20 ; le dernier nom n'est pas sûr"
+  },
+  {
+   "minute": "24:27",
+   "lu": "On appelle ça la sainte. la Sainte-Ése",
+   "probable": "la syndérèse, nom donné à la connaissance naturelle du bien",
+   "effet": "V-18-a22, lecture très probable d'après la définition qui suit"
+  },
+  {
+   "minute": "26:32",
+   "lu": "alors il déplace le débat vers la question du dieu théiste",
+   "probable": "vers la question du dieu déiste",
+   "effet": "V-18-a24 : le sens de l'argument l'impose"
+  },
+  {
+   "minute": "34:48",
+   "lu": "la théorie quantique ABoucle",
+   "probable": "la gravitation quantique à boucles",
+   "effet": "V-18-a34, lecture sûre"
+  },
+  {
+   "minute": "46:47",
+   "lu": "je suis parti du déisme à l'athéisme",
+   "probable": "du déisme au théisme",
+   "effet": "V-18-a36 : l'orateur résume le reproche fait à 26:11"
+  },
+  {
+   "minute": "47:07",
+   "lu": "il te dit qu'il a la cause causée non causante",
+   "probable": "la cause causante non causée, formule donnée correctement juste après",
+   "effet": "V-18-a36 ; juste avant, « Aristote n'est pas philosophe » est sans doute « n'est pas théologien » ou « n'est pas chrétien »"
+  },
+  {
+   "minute": "51:17",
+   "lu": "que Dieu qui ait lui-même lumière créée ait illuminer le monde",
+   "probable": "Dieu, qui est lui-même lumière incréée, a illuminé le monde",
+   "effet": "V-18-a39 : « créée » ruinerait l'argument"
+  },
+  {
+   "minute": "54:01",
+   "lu": "à l'hyster était atâté avant de devenir chrétien",
+   "probable": "probablement Alister McGrath, athée avant de devenir chrétien",
+   "effet": "V-18-a41 ; ce nom n'est pas sûr, les deux autres le sont"
+  },
+  {
+   "minute": "1:04:04",
+   "lu": "On sait que Moïse a été plagié",
+   "probable": "sans doute que l'histoire de Moïse copie un récit plus ancien, non nommé",
+   "effet": "V-18-a46 : la source visée reste inconnue"
+  },
+  {
+   "minute": "1:31:47",
+   "lu": "Diop disait, tu as évoqué chop",
+   "probable": "sans doute Cheikh Anta Diop",
+   "effet": "sans effet"
+  }
+ ],
+ "limites": "Les sous-titres automatiques ne disent pas qui parle. L'attribution est déduite du contenu : chacun répond à l'autre en le nommant ou en reprenant ses phrases, et elle paraît sûre pour tous les arguments retenus. Les sous-titres écrivent le nom de Médusa de plusieurs façons (Musa, Miza, « me disant ») et celui du père Menas « menace » ou « ménage ». Les deux orateurs disent faire une simple introduction : plusieurs arguments sont nommés sans être développés, et une forme plus solide a pu être gardée pour le débat du 20 juillet, qui n'a pas été vu. N'ont pas été comptés comme arguments : les remarques sur les diplômes, la peur ou l'humilité, le titre de « père » présenté comme un moyen de manipuler (1:45:54), l'affirmation que la religion enseigne la misogynie (1:49:03) et le droit de citer la Bible à un chrétien sans y croire (1:41:06), car aucune raison n'est donnée ou parce que le sujet n'est pas Dieu. Non contrôlés : les diplômes des deux orateurs, le lien entre Spinoza et des traditions africaines, la part de croyants cachés parmi les philosophes anciens."
+}

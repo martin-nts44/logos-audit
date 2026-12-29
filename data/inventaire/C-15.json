@@ -1,0 +1,143 @@
+{
+ "id": "C-15",
+ "titre": "Upanishads principales (13 écrits)",
+ "tradition": "hindouisme",
+ "role": "mixte",
+ "langue": "sanskrit (original), français (une seule), anglais (toutes)",
+ "edition": "Neuf textes de GRETIL (Göttingen), versions 2019-2020 : Brihadaranyaka (Kanva), Chandogya, Taittiriya, Aitareya, Isha, Prashna, avec le commentaire attribué à Shankara ; Katha d’après Olivelle 1998 ; Shvetashvatara ; Mandukya. Quatre textes de Wikisource sanskrit : Kena (révision 407400), Mundaka (415828), Kaushitaki (155878), Maitri (398073). Français : A.-F. Hérold, « L’Upanishad du grand Aranyaka », 1894. Anglais : R. E. Hume, « The Thirteen Principal Upanishads », 1921 ; F. Max Müller, « The Upanishads », deux parties, 1879 et 1884. Traductions en lecture automatique, tirées d’archive.org.",
+ "adresse": "https://gretil.sub.uni-goettingen.de/gretil.html#Upan",
+ "licence": {
+  "nom": "CC BY-NC-SA 4.0 (GRETIL), CC BY-SA 4.0 (Wikisource), domaine public (traductions)",
+  "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kathopaniSad.txt",
+  "publiable": "non_commercial",
+  "controle": "2026-12-28, CLAUDE, les neuf en-têtes GRETIL disent CC BY-NC-SA 4.0. Pied de page de Wikisource sanskrit : CC BY-SA 4.0 ; ses quatre textes renvoient à sanskritdocuments.org. Hérold (1865-1940) et Müller (1823-1900) : fiches archive.org « NOT_IN_COPYRIGHT ». Hume (1877-1948) : la fiche de cette copie ne dit rien sur les droits ; une autre copie de la même édition de 1921 sur archive.org (in.ernet.dli.2015.96634) porte « In Public Domain »."
+ },
+ "statut": "complet",
+ "fichiers": 17,
+ "comptes": [
+  {
+   "unite": "Upanishads en sanskrit",
+   "attendu": 13,
+   "trouve": 13,
+   "explication": null
+  },
+  {
+   "unite": "Brihadaranyaka, sections numérotées",
+   "attendu": null,
+   "trouve": 435,
+   "explication": "6 lectures, 47 parties"
+  },
+  {
+   "unite": "Chandogya, sections numérotées",
+   "attendu": null,
+   "trouve": 628,
+   "explication": "8 lectures, 154 parties ; cinq sections portent un repère d’une autre forme"
+  },
+  {
+   "unite": "Taittiriya, sections numérotées",
+   "attendu": null,
+   "trouve": 51,
+   "explication": "3 chapitres, 31 parties"
+  },
+  {
+   "unite": "Aitareya, sections numérotées",
+   "attendu": null,
+   "trouve": 33,
+   "explication": "3 chapitres, 5 parties"
+  },
+  {
+   "unite": "Kaushitaki, sections numérotées",
+   "attendu": null,
+   "trouve": 50,
+   "explication": "4 chapitres : 6, 15, 9 et 20"
+  },
+  {
+   "unite": "Kena, sections numérotées",
+   "attendu": null,
+   "trouve": 35,
+   "explication": "4 parties : 9, 5, 12 et 9"
+  },
+  {
+   "unite": "Katha, sections numérotées",
+   "attendu": null,
+   "trouve": 119,
+   "explication": "6 parties"
+  },
+  {
+   "unite": "Isha, sections numérotées",
+   "attendu": null,
+   "trouve": 18,
+   "explication": "version Kanva ; la version Madhyandina de C-14 en a 17"
+  },
+  {
+   "unite": "Shvetashvatara, sections numérotées",
+   "attendu": null,
+   "trouve": 113,
+   "explication": "6 chapitres"
+  },
+  {
+   "unite": "Mundaka, sections numérotées",
+   "attendu": null,
+   "trouve": 64,
+   "explication": "3 chapitres de 2 parties"
+  },
+  {
+   "unite": "Prashna, sections numérotées",
+   "attendu": null,
+   "trouve": 67,
+   "explication": "6 questions"
+  },
+  {
+   "unite": "Mandukya, sections numérotées",
+   "attendu": null,
+   "trouve": 12,
+   "explication": "le fichier contient aussi 29 vers du commentaire de Gaudapada, non comptés"
+  },
+  {
+   "unite": "Maitri, sections numérotées",
+   "attendu": null,
+   "trouve": 85,
+   "explication": "7 lectures. La page donne trois fois le texte ; le découpage diffère de celui de Hume"
+  },
+  {
+   "unite": "Traduction Hume (anglais), Upanishads",
+   "attendu": 13,
+   "trouve": 13,
+   "explication": null
+  },
+  {
+   "unite": "Traduction Müller (anglais), Upanishads",
+   "attendu": 13,
+   "trouve": 12,
+   "explication": "Müller n’a pas traduit la Mandukya dans ces deux volumes ; elle est chez Hume"
+  },
+  {
+   "unite": "Traduction Hérold (français), lectures de la Brihadaranyaka",
+   "attendu": 6,
+   "trouve": 6,
+   "explication": null
+  }
+ ],
+ "date_composition": {
+  "historiens": "Olivelle (Encyclopaedia Britannica) : du milieu du Ve siècle au IIe siècle avant notre ère pour les treize. Encyclopédie IEP : 700 à 500 pour Brihadaranyaka, Chandogya, Taittiriya, Aitareya et Kaushitaki ; 300 à 100 pour les huit autres. Olivelle avertit qu’une précision plus fine que quelques siècles est aussi stable qu’un château de cartes. Plusieurs textes ont été composés par couches.",
+  "tradition": "Fin du Véda (Vedanta), donc révélées, sans auteur humain et sans date, comme le reste du Véda.",
+  "sources": [
+   "S-474",
+   "S-461",
+   "S-475",
+   "S-468",
+   "S-464"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Transmission orale longue, manuscrits très tardifs. Wikipédia place les plus anciens manuscrits connus entre le XIe et le XIIIe siècle de notre ère, en citant un manuscrit népalais sur feuilles de palmier du Shatapatha-Brahmana (école Kanva), qui contient la Brihadaranyaka (XIIe-XIIIe siècle) : point non contrôlé, le catalogue de Hambourg ne répondait pas. Le projet népalo-allemand confirme seulement un manuscrit védique du XIe siècle, sans dire lequel. Aucun manuscrit daté n’a été trouvé pour chacune des treize. Témoin indirect plus ancien : les commentaires de Shankara, VIIIe siècle, plus anciens commentaires complets conservés sur dix d’entre elles.",
+  "sources": [
+   "S-475",
+   "S-471",
+   "S-476"
+  ]
+ },
+ "dependances": "Chaque Upanishad est rattachée à un des quatre Védas (C-14) : ce sont des textes d’une même tradition, pas des témoins séparés. L’Isha est le chapitre 40 du Yajur-Véda blanc, déjà présent dans C-14. Les Upanishads se citent et reprennent des récits communs. La Gita (C-16) partage des vers avec la Katha et la Shvetashvatara (cinq demi-vers identiques comptés par script). Les trois traductions ne sont pas des témoins de plus. Des ressemblances avec d’autres traditions ne prouvent pas une origine séparée.",
+ "manques": "Traduction française libre : la Brihadaranyaka seulement. Neuf Upanishads existent en français sur Wikisource (J.-É. Marcault, 1905, d’après l’anglais de Mead), mais le traducteur est mort en 1968 : la page prévient que le texte n’est pas libre en Europe, il n’a donc pas été gardé. GRETIL ne donne pas la Kena, la Mundaka, la Kaushitaki ni la Maitri (« restricted download » chez TITUS). Dans six fichiers GRETIL, le texte est mêlé au commentaire de Shankara ; un repère (par exemple « brhup_1,1.1 ») signale le texte. Les traductions viennent d’une lecture automatique non relue : fautes nombreuses, surtout dans Müller. La version de la Kaushitaki varie selon les éditions.",
+ "autres_sources": []
+}

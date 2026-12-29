@@ -1,0 +1,150 @@
+{
+ "id": "C-17",
+ "titre": "Canon pali (Tipitaka)",
+ "tradition": "bouddhisme theravada",
+ "role": "mixte",
+ "langue": "pali (original), anglais et français (traductions partielles)",
+ "edition": "Édition Mahasangiti (Dhamma Society Fund, 2005), fondée sur celle du sixième concile (Birmanie), mise en forme par SuttaCentral : dépôt GitHub suttacentral/bilara-data, branche published, commit 1be3182f01317af882f6427c2b8474a0c6d6bd3b du 28 décembre 2026. Traductions du même dépôt : B. Sujato (Suttas) et B. Brahmali (Vinaya) en anglais, plusieurs traductrices et traducteurs en français. Français complet du Dhammapada : Fernand Hû, 1878, Wikisource, révision 3133652.",
+ "adresse": "https://github.com/suttacentral/bilara-data/tree/1be3182f01317af882f6427c2b8474a0c6d6bd3b",
+ "licence": {
+  "nom": "domaine public (pali), CC0 (traductions faites pour SuttaCentral)",
+  "url": "https://github.com/suttacentral/bilara-data/blob/1be3182f01317af882f6427c2b8474a0c6d6bd3b/LICENSE.md",
+  "publiable": "oui",
+  "controle": "2026-12-28, CLAUDE, LICENSE.md, _publication-v2.json et la page de licence du site (fichier licensing_root-en-site.json du dépôt) lus : textes anciens dans le domaine public, traductions en CC0. Exception repérée : la traduction d’Anandajoti (Dhammapada de Patna, hors canon) est en CC BY-SA 3.0. SuttaCentral demande aussi, poliment et hors licence, que son contenu ne serve pas à créer des jeux de données pour l’IA générative. Hû 1878 : date de mort du traducteur inconnue de Wikisource, qui publie le texte ; page sous CC BY-SA 4.0."
+ },
+ "statut": "complet",
+ "fichiers": 2,
+ "comptes": [
+  {
+   "unite": "Corbeilles",
+   "attendu": 3,
+   "trouve": 3,
+   "explication": null
+  },
+  {
+   "unite": "Fichiers pali",
+   "attendu": null,
+   "trouve": 7288,
+   "explication": "Vinaya 422, Sutta 5 764, Abhidhamma 1 102 ; aucun fichier vide"
+  },
+  {
+   "unite": "Digha-Nikaya, discours",
+   "attendu": 34,
+   "trouve": 34,
+   "explication": null
+  },
+  {
+   "unite": "Majjhima-Nikaya, discours",
+   "attendu": 152,
+   "trouve": 152,
+   "explication": null
+  },
+  {
+   "unite": "Samyutta-Nikaya, groupes",
+   "attendu": 56,
+   "trouve": 56,
+   "explication": null
+  },
+  {
+   "unite": "Samyutta-Nikaya, discours numérotés",
+   "attendu": 2889,
+   "trouve": 3024,
+   "explication": "les discours répétés avec un mot changé sont numérotés un par un ou en bloc selon les éditions ; SuttaCentral compte par exemple « 12, 93 à 213 » comme 121"
+  },
+  {
+   "unite": "Anguttara-Nikaya, livres",
+   "attendu": 11,
+   "trouve": 11,
+   "explication": null
+  },
+  {
+   "unite": "Anguttara-Nikaya, discours numérotés",
+   "attendu": null,
+   "trouve": 8122,
+   "explication": "pas de total fixe : une même tradition donne 9 557 ou 8 777 selon la façon de compter les répétitions"
+  },
+  {
+   "unite": "Khuddaka-Nikaya, recueils",
+   "attendu": 18,
+   "trouve": 20,
+   "explication": "15 livres dans la liste habituelle, 18 dans la liste birmane suivie ici (avec Netti, Petakopadesa et Milindapanha). Le dépôt coupe en deux le Niddesa et l’Apadana, d’où 20"
+  },
+  {
+   "unite": "Dhammapada, vers",
+   "attendu": 423,
+   "trouve": 423,
+   "explication": null
+  },
+  {
+   "unite": "Vinaya, règles des moines",
+   "attendu": 227,
+   "trouve": 227,
+   "explication": null
+  },
+  {
+   "unite": "Vinaya, chapitres des Khandhaka",
+   "attendu": null,
+   "trouve": 22,
+   "explication": null
+  },
+  {
+   "unite": "Vinaya, fichiers du Parivara",
+   "attendu": null,
+   "trouve": 51,
+   "explication": null
+  },
+  {
+   "unite": "Abhidhamma, livres",
+   "attendu": 7,
+   "trouve": 7,
+   "explication": null
+  },
+  {
+   "unite": "Fichiers pali traduits en anglais",
+   "attendu": null,
+   "trouve": 4712,
+   "explication": "Vinaya entier, quatre premiers Nikayas entiers ; rien pour l’Abhidhamma"
+  },
+  {
+   "unite": "Fichiers pali traduits en français",
+   "attendu": null,
+   "trouve": 351,
+   "explication": "surtout Anguttara et Samyutta, moins de 5 % du canon"
+  },
+  {
+   "unite": "Dhammapada de Hû (français), chapitres",
+   "attendu": 26,
+   "trouve": 26,
+   "explication": null
+  },
+  {
+   "unite": "Dhammapada de Hû (français), vers",
+   "attendu": 423,
+   "trouve": 423,
+   "explication": null
+  }
+ ],
+ "date_composition": {
+  "historiens": "Désaccord net. Pour une partie des spécialistes, l’essentiel des Suttas et du Vinaya (sans le Parivara) est composé avant le milieu du IIIe siècle avant notre ère. Pour G. Schopen, on ne peut pas remonter plus haut que la mise par écrit, dernier quart du Ier siècle avant notre ère, et le contenu exact n’est assuré qu’aux Ve et VIe siècles de notre ère. Le recueil contient des couches d’âges différents.",
+  "tradition": "Paroles du Bouddha récitées par 500 moines au premier concile, à Rajagaha, l’année de sa mort (544 ou 480 avant notre ère selon la chronologie suivie) : le Vinaya par Upali, les Suttas par Ananda. L’Abhidhamma aurait été prêché par le Bouddha dans un monde divin. Le tout est mis par écrit au Sri Lanka sous le roi Vattagamani, vers 100 avant notre ère ou en 29-17 selon les sources.",
+  "sources": [
+   "S-482",
+   "S-483",
+   "S-484"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Aucun manuscrit complet ancien. Plus anciens textes canoniques en pali conservés : extraits gravés sur 20 feuilles d’or trouvées à Khin Ba (Sri Ksetra, Birmanie), datés par l’écriture du milieu ou de la fin du Ve siècle de notre ère, et plaques d’or de Maunggan, Ve-VIe siècle. Plus ancien manuscrit sur feuilles de palmier : un fragment isolé conservé à Katmandou, vers 850. Entre la mise par écrit traditionnelle et ces témoins, il y a environ cinq siècles. Les rouleaux du Gandhara sont plus anciens (Ier siècle avant à IIIe siècle après notre ère), mais ils sont en gandhari, pas en pali.",
+  "sources": [
+   "S-485",
+   "S-486",
+   "S-487",
+   "S-471"
+  ]
+ },
+ "dependances": "Les recueils palis se répètent beaucoup entre eux : une même phrase dans dix discours reste une seule tradition. La plupart des discours des quatre premiers Nikayas ont un ou plusieurs parallèles dans les Agamas chinois, souvent proches : cela montre un fonds commun à plusieurs écoles bouddhistes, pas un témoin séparé des faits racontés. Wynne ne compte ni l’Abhidhamma ni le Parivara dans la partie ancienne du canon. Les traductions ne sont pas des témoins de plus. L’ancienneté du texte ne prouve pas ce qu’il affirme.",
+ "manques": "Dans ce dépôt : pas d’Abhidhamma traduit ; en anglais, rien ou presque pour Vimanavatthu, Petavatthu, Apadana, Buddhavamsa, Niddesa, Patisambhidamagga, Netti, Petakopadesa, 83 Jatakas sur 547 et la moitié du Milindapanha ; pas de commentaires anciens dans la partie comptée ; une seule édition du pali dans la partie comptée (sixième concile), sans les éditions de la Pali Text Society, de Ceylan ou du Siam. Les anciennes traductions du site SuttaCentral sont dans un autre dépôt (sc-data), non pris. Français libre : seulement le Dhammapada en entier. L’archive contient aussi des textes chinois, sanskrits et d’autres langues, non comptés ici.",
+ "autres_sources": [
+  "S-488"
+ ]
+}

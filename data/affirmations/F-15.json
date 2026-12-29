@@ -1,0 +1,231 @@
+{
+ "id": "F-15",
+ "affirmation": "La morale a des racines dans l'évolution",
+ "traditions": "Argument surtout avancé par des critiques de la religion ; accepté par beaucoup de croyants, qui y voient un moyen et non un rival ; contesté par des philosophes sur ce qu'il prouve",
+ "entrees": [
+  "O-162",
+  "P-011",
+  "O-084",
+  "O-042"
+ ],
+ "videos": [
+  "V-09-a45",
+  "V-09-a47",
+  "V-18-a05",
+  "V-18-a22",
+  "V-20-a18",
+  "V-20-a19",
+  "V-21-a15",
+  "V-27-a02",
+  "V-27-a29"
+ ],
+ "resume": "Le mot « racines » compte. Personne n'a vu la morale apparaître : on observe des ingrédients. Quatre origines séparées appuient la phrase : des rongeurs qui aident un compagnon, des chauves-souris qui nourrissent celles qui les ont nourries, des jumeaux dont la confiance a une part héritée, et soixante sociétés où aider sa famille ou son groupe est jugé bien. Règle de lecture : un résultat qui contredit la phrase, qui la nuance ou qui n'a pas été retrouvé est noté « partiel » et ne compte pas. C'est le cas des deux preuves les plus citées. Les bébés qui préfèrent le gentil : refait avec 1 018 bébés dans 37 laboratoires, l'effet disparaît (49 %). Les singes qui refusent l'injustice : sur 60 430 essais et 18 espèces, aucune trace. Les jeux d'argent dans quinze petites sociétés montrent à la fois un fond commun et une forte part de culture. Enfin, savoir d'où vient une règle ne dit pas si elle est juste, ni si Dieu existe.",
+ "chaine": [
+  {
+   "source": "Rats et souris qui aident un congénère : I. Ben-Ami Bartal et ses collègues, puis W. Sun et ses collègues",
+   "date": "2011 et 2025",
+   "genre": "etude",
+   "tire_de": "Observations propres, deux équipes différentes",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Des rats ouvrent la cage d'un compagnon enfermé. Des souris agissent sur un congénère inconscient, surtout s'il leur est familier, et il se réveille plus vite. Les auteurs parlent d'aide ; le mot « morale » serait une interprétation.",
+   "sources": [
+    "S-587",
+    "S-586"
+   ]
+  },
+  {
+   "source": "G. Carter et G. Wilkinson, chauves-souris vampires",
+   "date": "2013",
+   "genre": "etude",
+   "tire_de": "Observation propre : 20 animaux privés de repas à tour de rôle pendant 48 jours",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Elles rendent la nourriture. Avoir été nourrie prédit le don 8,5 fois mieux que la parenté, et 64 % des paires ne sont pas parentes. La coopération entre non-parents existe donc sans religion ni langage.",
+   "sources": [
+    "S-2515"
+   ]
+  },
+  {
+   "source": "D. Cesarini et ses collègues, jumeaux de Suède et des États-Unis",
+   "date": "2008",
+   "genre": "etude",
+   "tire_de": "Observation propre : jeu de confiance joué par de vrais et de faux jumeaux, deux études menées à part",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Une part des différences entre les gens, quand il faut faire confiance ou rendre, est héritée. C'est la condition pour que l'évolution puisse agir. Un jeu d'argent ne mesure qu'un petit morceau de la morale.",
+   "sources": [
+    "S-2516"
+   ]
+  },
+  {
+   "source": "O. Curry, D. Mullins et H. Whitehouse, soixante sociétés",
+   "date": "2019",
+   "genre": "archive",
+   "tire_de": "Récits d'ethnologues réunis à Yale ; repris en 2024 par ordinateur sur 256 sociétés des mêmes archives",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Aider sa famille, son groupe, rendre, être courageux, obéir aux aînés, partager, respecter ce qui est à autrui : jugé bien dans 961 cas sur 962. L'exception vient des îles Chuuk. Ces règles ne sont pas toutes relevées partout, et les textes parlent surtout de l'intérieur du groupe.",
+   "sources": [
+    "S-2517",
+    "S-2518"
+   ]
+  },
+  {
+   "source": "F. Warneken et ses collègues, chimpanzés et petits enfants",
+   "date": "2007",
+   "genre": "etude",
+   "tire_de": "Observation propre, institut Max-Planck de Leipzig",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Des chimpanzés aident un humain inconnu autant que de petits enfants, sans récompense, et aident un congénère à atteindre de la nourriture. Résultat important, mais discuté : voir la ligne suivante.",
+   "sources": [
+    "S-2519"
+   ]
+  },
+  {
+   "source": "C. Tennie, K. Jensen et J. Call, chimpanzés",
+   "date": "2016",
+   "genre": "etude",
+   "tire_de": "Observation propre, même milieu de recherche",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Avec un montage qui sépare l'aide voulue de l'aide par accident, les chimpanzés agissent pareil, que cela aide ou empêche l'autre. L'aide observée ailleurs pourrait venir du montage lui-même.",
+   "sources": [
+    "S-2520"
+   ]
+  },
+  {
+   "source": "S. Brosnan et F. de Waal, « Des singes refusent un salaire inégal »",
+   "date": "2003",
+   "genre": "etude",
+   "tire_de": "Observation propre : singes capucins",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Un singe refuse de continuer quand son voisin reçoit une meilleure récompense pour le même effort. C'est le résultat le plus connu du public. Le résultat n'a pas tenu quand on a réuni toutes les études.",
+   "sources": [
+    "S-2521"
+   ]
+  },
+  {
+   "source": "O. Ritov et ses collègues, réunion de 23 études sur l'injustice chez l'animal",
+   "date": "2024",
+   "genre": "synthese",
+   "tire_de": "Données d'origine des études déjà faites, dont celles sur les capucins",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "60 430 observations, 18 espèces : aucune preuve d'un refus de l'inégalité, ni en général, ni chez les chimpanzés ou les capucins. L'étude porte sur les tests où l'animal accepte ou refuse.",
+   "sources": [
+    "S-2522"
+   ]
+  },
+  {
+   "source": "K. Hamlin, K. Wynn et P. Bloom, bébés de 6 et 10 mois",
+   "date": "2007",
+   "genre": "etude",
+   "tire_de": "Observation propre, petits groupes, université Yale",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Les bébés choisiraient la marionnette qui aide plutôt que celle qui gêne. L'étude a servi à dire que le sens du bien est inné. Une réunion des études, en 2018, trouvait encore deux bébés sur trois, mais avec des signes de résultats négatifs restés non publiés.",
+   "sources": [
+    "S-2523",
+    "S-2524"
+   ]
+  },
+  {
+   "source": "K. Lucca et le projet ManyBabies, même expérience refaite",
+   "date": "2025",
+   "genre": "etude",
+   "tire_de": "Observation propre : 1 018 bébés, 567 gardés, 37 laboratoires, cinq continents ; méthode annoncée d'avance, avec l'autrice de 2007",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "49,34 % des bébés préfèrent celui qui aide : c'est le hasard. L'effet est plus faible, plus tardif ou absent.",
+   "sources": [
+    "S-2525",
+    "S-2526"
+   ]
+  },
+  {
+   "source": "P. Blake et ses collègues, enfants de sept sociétés",
+   "date": "2015",
+   "genre": "etude",
+   "tire_de": "Observation propre : 866 paires d'enfants de 4 à 15 ans",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Refuser d'avoir moins que l'autre apparaît partout. Refuser d'avoir plus que l'autre n'apparaît que dans trois sociétés, et plus tard. Le souci de soi est commun ; le souci d'équité envers autrui dépend beaucoup de la culture.",
+   "sources": [
+    "S-2527"
+   ]
+  },
+  {
+   "source": "J. Henrich et ses collègues, jeux d'argent dans quinze petites sociétés",
+   "date": "2001 à 2010",
+   "genre": "etude",
+   "tire_de": "Observation propre sur le terrain, puis nouvelle série de quinze populations",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "L'être purement égoïste des économistes n'existe dans aucune société étudiée. Mais les écarts sont grands et suivent la vie économique. En 2010, le partage équitable augmente avec le marché et, en partie, avec une religion mondiale : la morale envers des inconnus ne vient pas seulement d'une nature innée.",
+   "sources": [
+    "S-2528",
+    "S-2529"
+   ]
+  },
+  {
+   "source": "W. FitzPatrick, article « Morality and Evolutionary Biology », encyclopédie de Stanford",
+   "date": "version lue en 2026",
+   "genre": "synthese",
+   "tire_de": "Travaux de biologie et de philosophie",
+   "niveau": "repetition",
+   "camp": "neutre",
+   "dit": "Que nos capacités morales aient une explication évolutive est peu contesté. Qu'elles soient des adaptations, et non un effet secondaire de l'intelligence, reste ouvert. Le contenu de nos jugements dépend aussi de la réflexion et de la culture.",
+   "sources": [
+    "S-2089"
+   ]
+  }
+ ],
+ "origines_independantes": 4,
+ "etabli": "L'aide et la réciprocité existent chez des animaux éloignés de nous, y compris entre non-parents. La tendance à faire confiance a une part héritée. Dans toutes les sociétés étudiées, des règles de coopération sont tenues pour bonnes, et aucune société ne se conduit au jeu en pure égoïste. Les capacités qui servent à la morale ont donc une histoire naturelle : même des philosophes prudents l'admettent.",
+ "non_etabli": "Que la morale soit innée chez le bébé : l'expérience la plus citée n'a pas été retrouvée. Que les singes aient le sens de la justice. Que l'évolution explique le souci des étrangers, l'égalité de tous ou le pardon : les données montrent là un grand rôle des normes et des institutions. Qu'une morale née de l'évolution soit vraie, ou fausse, ou sans Dieu : aucune de ces études ne porte là-dessus.",
+ "explications": [
+  {
+   "explication": "Une adaptation : coopérer aidait à survivre en petit groupe",
+   "appui": "Réciprocité mesurée chez les chauves-souris, part héritée chez les jumeaux, mêmes sept règles louées dans des sociétés très diverses.",
+   "limite": "Elle explique bien la famille et le groupe, mal la justice envers des inconnus. Une histoire plausible n'est pas une preuve : on ne peut pas remonter observer nos ancêtres.",
+   "sources": [
+    "S-2515",
+    "S-2516",
+    "S-2517",
+    "S-2529"
+   ]
+  },
+  {
+   "explication": "Surtout la culture : des normes apprises",
+   "appui": "Les offres au jeu changent fortement d'une société à l'autre et suivent le marché et la taille des communautés. Chez les enfants, le partage coûteux se rapproche peu à peu de celui des adultes de leur société.",
+   "limite": "Il faut encore expliquer pourquoi tous les humains apprennent des normes, et pourquoi certaines reviennent partout. La culture s'ajoute à la nature, elle ne la remplace pas.",
+   "sources": [
+    "S-2528",
+    "S-2529",
+    "S-2530",
+    "S-2527"
+   ]
+  },
+  {
+   "explication": "Un effet secondaire de l'intelligence",
+   "appui": "Un être capable de réfléchir à ses actes et de se mettre à la place d'autrui pourrait en tirer des règles, comme il a fait des mathématiques, sans que l'évolution ait visé la morale.",
+   "limite": "Très difficile à tester. L'aide chez des animaux peu doués pour le raisonnement montre qu'une partie au moins n'en a pas besoin.",
+   "sources": [
+    "S-2089",
+    "S-2515"
+   ]
+  },
+  {
+   "explication": "Dieu se servirait de l'évolution, ou la morale serait vraie en elle-même",
+   "appui": "L'origine d'une idée ne dit pas si elle est vraie : nos capacités en calcul viennent aussi de l'évolution. Un croyant peut accepter tous ces résultats, et un incroyant peut croire à des vérités morales.",
+   "limite": "Ces données n'appuient pas non plus cette lecture : elles sont seulement compatibles avec elle. Il reste à expliquer comment l'évolution, qui favorise la survie, nous aurait conduits à des vérités morales. Cette difficulté pèse sur tous ceux qui croient à une morale objective.",
+   "sources": [
+    "S-2089",
+    "S-318"
+   ]
+  }
+ ]
+}

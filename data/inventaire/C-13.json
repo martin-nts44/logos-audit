@@ -1,0 +1,121 @@
+{
+ "id": "C-13",
+ "titre": "Avesta",
+ "tradition": "zoroastrisme",
+ "role": "mixte",
+ "langue": "avestique (translittération) ; traduction française",
+ "edition": "Avestique : K. F. Geldner, 1896, saisi par J. H. Peterson (avesta.org). Français : J. Darmesteter, Le Zend-Avesta, Annales du Musée Guimet 21, 22 et 24, 1892-1893, Wikisource (Yasna, Visperad) et OCR d’archive.org (trois volumes). Anglais, pour contrôle : J. Darmesteter, Sacred Books of the East 23, 1883",
+ "adresse": "https://www.avesta.org/",
+ "licence": {
+  "nom": "Texte avestique : copie permise par avesta.org, domaine public sauf mention contraire ; Darmesteter : domaine public, transcription Wikisource sous CC BY-SA",
+  "url": "https://www.avesta.org/copyright.htm",
+  "publiable": "non_commercial",
+  "controle": "2026-12-28, CLAUDE, page lue : textes fournis « for the personal use of students, scholars, and the public » ; « Unless otherwise specified, all materials are in the public domain. Copying of materials [...] is permitted ». Les deux phrases ne vont pas tout à fait ensemble : par prudence, usage non commercial. Les pages des Gahs, des Niyayesh et des Yashts anglais portent un copyright de J. H. Peterson : elles sont dans « lecture_seulement » et ne doivent pas être publiées. Darmesteter est mort en 1894 (BnF) : sa traduction française est libre."
+ },
+ "statut": "complet",
+ "fichiers": 184,
+ "comptes": [
+  {
+   "unite": "Yasna : chapitres, avestique",
+   "attendu": 72,
+   "trouve": 72,
+   "explication": null
+  },
+  {
+   "unite": "Yasna : chapitres, français (Wikisource)",
+   "attendu": 72,
+   "trouve": 71,
+   "explication": "La page Wikisource du chapitre 62 affiche par erreur le chapitre 63. Le vrai chapitre 62 est dans l’OCR du volume 1."
+  },
+  {
+   "unite": "Visperad : chapitres, avestique",
+   "attendu": 24,
+   "trouve": 24,
+   "explication": null
+  },
+  {
+   "unite": "Visperad : chapitres, français (Wikisource)",
+   "attendu": 24,
+   "trouve": 24,
+   "explication": null
+  },
+  {
+   "unite": "Vendidad : fargards, avestique",
+   "attendu": 22,
+   "trouve": 22,
+   "explication": null
+  },
+  {
+   "unite": "Vendidad : fargards repérés, français (OCR)",
+   "attendu": 22,
+   "trouve": 22,
+   "explication": "Repérés par les titres imprimés en haut des pages. Wikisource n’a pas été gardé pour le Vendidad : beaucoup de pages y manquent."
+  },
+  {
+   "unite": "Yashts, avestique",
+   "attendu": 21,
+   "trouve": 21,
+   "explication": null
+  },
+  {
+   "unite": "Yashts, français (OCR)",
+   "attendu": 21,
+   "trouve": 21,
+   "explication": null
+  },
+  {
+   "unite": "Yashts, anglais (Darmesteter 1883)",
+   "attendu": 21,
+   "trouve": 20,
+   "explication": "Le Yasht 20 (Hom Yasht) n’a pas de page anglaise sur avesta.org ; c’est un extrait du Yasna (chapitres 9 à 11), selon Darmesteter."
+  },
+  {
+   "unite": "Khorda Avesta : Gahs, avestique",
+   "attendu": 5,
+   "trouve": 5,
+   "explication": null
+  },
+  {
+   "unite": "Khorda Avesta : Niyayesh, avestique",
+   "attendu": 5,
+   "trouve": 5,
+   "explication": null
+  },
+  {
+   "unite": "Khorda Avesta : Afrinagan, avestique",
+   "attendu": 4,
+   "trouve": 4,
+   "explication": null
+  },
+  {
+   "unite": "Khorda Avesta : Siroza, avestique",
+   "attendu": 2,
+   "trouve": 2,
+   "explication": null
+  },
+  {
+   "unite": "fragments avestiques, fichiers",
+   "attendu": null,
+   "trouve": 13,
+   "explication": null
+  }
+ ],
+ "date_composition": {
+  "historiens": "Textes d’âges différents. Avestique ancien (Gathas : Yasna 28-34, 43-51 et 53 ; Yasna 35-41) : autour de 1000 av. J.-C. selon l’accord le plus courant, sans date sûre. Avestique récent : à peu près l’époque des inscriptions perses achéménides ; le Vendidad semble plus tardif. Pour Zarathushtra, des savants vont d’environ 1750 av. J.-C. à « 258 ans avant Alexandre ». Le canon a été mis par écrit sous les Sassanides, sans doute au IVe siècle apr. J.-C. ; avant, la transmission était surtout orale.",
+  "tradition": "Les vingt et un livres ont été créés par Ahura Mazda et apportés par Zarathushtra au roi Vishtaspa. Les livres en pehlevi placent Zarathushtra « 258 ans avant Alexandre », donc vers le VIe siècle av. J.-C. Alexandre aurait fait détruire ou disperser l’Avesta, rassemblé ensuite sous les Arsacides et les Sassanides.",
+  "sources": [
+   "S-457",
+   "S-458"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Manuscrits de l’Avesta : Visperad K7a, 1278 ; Yasna J2 et K5, 1323 ; Vendidad L4, 1323 (incomplet) ; Khorda Avesta Jm4, 1352 ; Yashts F1, 1591. Ces dates sont celles que donne l’Encyclopaedia Iranica. Tous descendraient d’un même manuscrit perdu, des IXe-Xe siècles. Plus ancien, mais très court : la prière Ashem Vohu, notée en écriture sogdienne et trouvée à Dunhuang, probablement du IXe siècle selon la British Library. Entre les Gathas et ces copies, il y a plus de deux mille ans, en grande partie de récitation orale.",
+  "sources": [
+   "S-457",
+   "S-459"
+  ]
+ },
+ "dependances": "Les livres de l’Avesta ne sont pas des témoins séparés les uns des autres. Le Visperad se récite avec le Yasna, dont il élargit les formules, et le Vendidad s’y ajoute dans la même liturgie. Le Khorda Avesta reprend des passages du Yasna : le Yasna 62 est aussi l’Atash Nyayish. Tous les manuscrits viennent sans doute d’un seul ancêtre. Des liens avec le judaïsme, le christianisme et l’islam (anges, jugement, résurrection) sont souvent proposés et discutés ; ils n’ont pas été contrôlés ici. Un texte récité longtemps avec soin n’est pas vrai pour autant.",
+ "manques": "Ce qui reste n’est qu’une partie de l’ancien recueil : la tradition compte 21 livres, et le Vendidad est le seul conservé en entier selon avesta.org. Pas de caractères avestiques, seulement une translittération simplifiée. Le Vendidad, les Yashts et le Khorda Avesta en français viennent d’un OCR non relu, avec notes et texte mêlés. Darmesteter numérote autrement les derniers Yashts : son « Yasht 20 » est le Yasht 21 (Vanand) de Geldner, et il ajoute des textes 21 à 24. Sa traduction a plus de 130 ans et suit de près le commentaire pehlevi : elle est dépassée sur plusieurs points, surtout pour les Gathas.",
+ "autres_sources": []
+}

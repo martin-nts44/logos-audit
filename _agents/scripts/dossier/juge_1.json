@@ -1050,6 +1050,96 @@
   "alerte": ""
  },
  {
+  "id": "O-176",
+  "verdict": "ouvert",
+  "motif": "Tout dépend d’une prémisse disputée : nos jugements moraux sont-ils surtout façonnés par la sélection, ou découvrons-nous des raisons en réfléchissant ? L’origine d’une idée ne tranche pas sa vérité, mais supposer des vérités morales découvertes est justement ce que Street conteste.",
+  "alerte": ""
+ },
+ {
+  "id": "O-177",
+  "verdict": "affaibli",
+  "motif": "« Le remède n’a plus de maladie » ne suit pas : le mal que chacun commet suffit pour parler de salut, et une chute de groupe reste compatible avec la génétique. L’argument touche pourtant bien la forme classique, celle d’un seul homme au départ, que les théologiens doivent réécrire.",
+  "alerte": ""
+ },
+ {
+  "id": "O-178",
+  "verdict": "affaibli",
+  "motif": "La définition de départ est trop étroite : une torture et une mort coûtent réellement, même si la perte n’est pas définitive, donc « il n’a rien perdu » va trop loin. Il reste une critique plus modeste : on ne peut pas présenter cette mort comme la plus grande des pertes, à côté de ceux qui meurent sans retour assuré.",
+  "alerte": ""
+ },
+ {
+  "id": "O-179",
+  "verdict": "affaibli",
+  "motif": "« Les meilleurs juges l’ont refusé, donc ce n’était pas lui » ne suit pas : les contemporains juifs se sont partagés, et une majorité bien informée peut se tromper. L’argument montre seulement que les prophéties ne désignaient pas Jésus de façon évidente, ce que la réplique retient.",
+  "alerte": ""
+ },
+ {
+  "id": "O-180",
+  "verdict": "affaibli",
+  "motif": "Du fait que l’infini ne tient pas dans une langue, il ne suit pas qu’un auteur infini ne puisse pas dicter un message volontairement limité et exact. Reste debout l’idée qu’un tel texte n’est pas la pensée complète de Dieu, et que sa lecture passe par les mots d’une époque.",
+  "alerte": ""
+ },
+ {
+  "id": "O-181",
+  "verdict": "affaibli",
+  "motif": "L’image suppose que retirer la flèche ne dépend pas de Dieu, ce qui est la question même ; la réplique reconnaît qu’elle ne montre pas que la réponse est sans importance. Il en reste un bon conseil pratique : ne pas attendre d’avoir tranché pour agir et soigner.",
+  "alerte": ""
+ },
+ {
+  "id": "O-182",
+  "verdict": "tient",
+  "motif": "La cible est étroite : la parole seule comme preuve suffisante. Vu de notre place, un vrai créateur et un être sincère qui se trompe diraient la même chose ; la réponse ajoute une certitude donnée directement ou des arguments tirés du monde, donc autre chose que la parole.",
+  "alerte": ""
+ },
+ {
+  "id": "O-183",
+  "verdict": "affaibli",
+  "motif": "La question se reformule sans parler du néant ni d’un but : pourquoi existe-t-il des choses qui auraient pu ne pas exister ? La réplique admet qu’elle a alors un sens. Ce qui survit est plus modeste : elle dépend de deux thèses à établir, la contingence du monde et le besoin d’une explication.",
+  "alerte": ""
+ },
+ {
+  "id": "O-184",
+  "verdict": "tient",
+  "motif": "Face à quelqu’un qui doute de Dieu, l’autorité divine du livre ne peut pas servir de prémisse : le cercle est réel, et des croyants comme Descartes le reconnaissent. Les sorties proposées changent de preuve (faits, miracles) ou décrivent une foi sans raisonnement ; aucune ne défend « le livre le dit ».",
+  "alerte": ""
+ },
+ {
+  "id": "O-185",
+  "verdict": "ouvert",
+  "motif": "Tout se joue sur la grammaire du verset 1 : lu « quand Dieu commença », les eaux sont déjà là ; lu comme une phrase complète, elles peuvent faire partie du premier acte. Les deux lectures ont des appuis anciens et savants, et le silence du texte sur l’origine des eaux ne tranche pas.",
+  "alerte": ""
+ },
+ {
+  "id": "O-186",
+  "verdict": "affaibli",
+  "motif": "Identifier Dieu à la nature supprime celui à qui l’on demandait des comptes, mais ne montre pas que le Dieu personnel est faux ; la réplique admet que cela n’apprend rien sur lui. Il reste une position cohérente, celle de Spinoza, où la question du mal ne se pose plus de la même façon.",
+  "alerte": ""
+ },
+ {
+  "id": "O-187",
+  "verdict": "ouvert",
+  "motif": "Le silence sur l’eau bouillie est réel, et les règles de pureté citées n’y répondent pas vraiment. Mais conclure demande de savoir ce qu’un Dieu bon mettrait dans un livre : l’un juge qu’il devait sauver ces enfants, l’autre que le livre a un autre objet et que la découverte humaine a sa valeur.",
+  "alerte": ""
+ },
+ {
+  "id": "O-188",
+  "verdict": "ouvert",
+  "motif": "Le reproche suppose que louange et blâme suivent la même règle, ce que Thomas d’Aquin (le mal comme défaut) et Susan Wolf refusent. Mais leur réponse demande d’admettre que Dieu ne doit pas l’aide qui aurait évité la faute, ce que l’autre camp rejette avec de bonnes raisons.",
+  "alerte": "Le résumé du concile d’Orange semble incomplet : de mémoire, le canon 9 dit que Dieu agit « en nous et avec nous », ce qui laisse une part à l’homme."
+ },
+ {
+  "id": "O-189",
+  "verdict": "ouvert",
+  "motif": "L'argument juge le salut comme un verdict sur la conduite ; la doctrine stricte y voit un don que personne ne mérite. Cette prémisse sauve le pardon du criminel, mais laisse contestée l'équité d'un don refusé à l'incroyante sincère.",
+  "alerte": ""
+ },
+ {
+  "id": "O-190",
+  "verdict": "affaibli",
+  "motif": "Que tout ce qu'on observe change n'exclut pas une réalité immuable, et une volonté éternelle peut viser des effets successifs. Reste la question de Vasubandhu : « Dieu l'a voulu » n'explique pas seul pourquoi tel événement arrive maintenant.",
+  "alerte": ""
+ },
+ {
   "id": "P-001",
   "verdict": "affaibli",
   "motif": "La parodie de l'île montre que le même raisonnement prouverait trop, et comparer une chose pensée à une chose réelle est une prémisse non justifiée. Il reste une version plus modeste, fondée sur l'existence nécessaire, qui est un autre argument.",
@@ -1347,6 +1437,96 @@
   "id": "P-050",
   "verdict": "refute",
   "motif": "Passer de « cela fait du bien » à « c'est vrai » est une faute de raisonnement, et l'étude mesure la présence au culte, pas la vérité d'une foi. Les données sont sérieuses, mais elles répondent à une autre question, celle de la santé.",
+  "alerte": ""
+ },
+ {
+  "id": "P-051",
+  "verdict": "affaibli",
+  "motif": "La conclusion demande un plafond de désordre qui devrait déjà être atteint, et ce plafond n’est pas garanti si l’univers grandit sans fin. La réplique se replie sur une version plus modeste : l’ordre restant demande une explication, et un passé fini en est une simple.",
+  "alerte": ""
+ },
+ {
+  "id": "P-052",
+  "verdict": "affaibli",
+  "motif": "« On peut toujours ajouter un pas » montre qu’une suite commencée ne devient jamais infinie ; cela ne dit rien d’une suite sans premier terme, où chaque jour passé reste à distance finie. L’énigme du compte à rebours survit, mais elle s’appuie sur un autre principe, « tout a une explication ».",
+  "alerte": ""
+ },
+ {
+  "id": "P-053",
+  "verdict": "affaibli",
+  "motif": "Rien n’impose que la cause d’une idée égale ce qu’elle représente : une règle finie suffit à désigner une suite sans fin. La réplique défend au mieux que l’idée d’infini précède celle du fini ; même innée, elle n’aurait pas forcément un être infini pour cause.",
+  "alerte": ""
+ },
+ {
+  "id": "P-054",
+  "verdict": "affaibli",
+  "motif": "Le verset ne peut pas porter l’identité à lui seul : « ehyeh » se lit aussi « je serai », et un nom qui ressemble à une idée ne prouve pas que les deux désignent le même être. La réplique garde un point de rencontre, fondé en fait sur l’unicité du créateur et non sur le nom.",
+  "alerte": ""
+ },
+ {
+  "id": "P-055",
+  "verdict": "affaibli",
+  "motif": "La direction unique n’est pas établie : on rapporte des visions de Mahomet et de bouddhas, et l’enquête n’a interrogé que des convertis au christianisme, donc elle ne peut pas comparer les sens de passage. Restent quelques cas d’adversaires retournés, à étudier un par un.",
+  "alerte": ""
+ },
+ {
+  "id": "P-056",
+  "verdict": "affaibli",
+  "motif": "La liste menteur, fou ou Dieu oublie l’erreur sincère, le sens figuré et les paroles prêtées à Jésus, et l’argument suppose acquis ce que Jésus a dit. Une version modeste reste défendable : si ces paroles sont de lui, le tenir pour un simple sage est difficile, et croire peut être raisonnable sans être démontré.",
+  "alerte": "La réplique dit qu’en Marc 2 des témoins « crient » au blasphème ; il me semble que, dans le texte, des scribes le pensent en eux-mêmes (Marc 2, 6-8)."
+ },
+ {
+  "id": "P-057",
+  "verdict": "affaibli",
+  "motif": "L’argument n’oppose que l’invention d’un seul coup et la vérité ; il oublie un récit qui grandit sur des siècles autour d’un événement plus petit, et nous n’avons qu’un texte qui parle de témoins. Il reste au mieux un appui plausible pour qui croit déjà en un Dieu personnel, comme le dit Lebens.",
+  "alerte": "Le nombre de 600 000 hommes est présenté comme venant de « la tradition » ; il me semble qu’il figure dans le texte biblique lui-même (Exode 12, 37)."
+ },
+ {
+  "id": "P-058",
+  "verdict": "affaibli",
+  "motif": "Révisable ne veut pas dire incapable de trancher : des corrections de plus en plus fines suffisent à écarter un univers vieux de 6 000 ans. L’argument ne garde sa force que pour les croyances qui ne disent rien de mesurable, et comme conseil de prudence envers la dernière théorie.",
+  "alerte": ""
+ },
+ {
+  "id": "P-059",
+  "verdict": "tient",
+  "motif": "Contre le seul reproche de contradiction, la distinction des points de vue suffit, et la réponse le reconnaît en disant que la contradiction est évitée. Le rang diminué du Dieu personnel et l’origine de l’erreur, soulevée par Ramanuja, sont de vraies difficultés, mais elles visent autre chose.",
+  "alerte": ""
+ },
+ {
+  "id": "P-060",
+  "verdict": "ouvert",
+  "motif": "Si les vies passées et cette loi sont admises, le sort inégal n’est plus un choix arbitraire de Dieu ; mais rien ici ne les établit, et le critique peut les refuser. Ses propres objections reposent aussi sur des thèses discutées, par exemple qu’une peine dont on a oublié la cause serait injuste.",
+  "alerte": ""
+ },
+ {
+  "id": "P-061",
+  "verdict": "affaibli",
+  "motif": "Sans fait nouveau dans le monde, on peut quand même acquérir une raison nouvelle : mieux mesurer un mal corrige un jugement, et celui qui croyait que Dieu protège ses fidèles apprend bien quelque chose. Reste vrai qu’un cas de plus, pris parmi tous, ne change guère le dossier général.",
+  "alerte": ""
+ },
+ {
+  "id": "P-062",
+  "verdict": "affaibli",
+  "motif": "L’argument réserve « exister » aux choses qui ont reçu l’existence ; au sens courant d’« être réel », la question revient entière : y a-t-il une source de tout ? Il garde une mise en garde utile : Dieu ne se cherche pas comme un objet de l’univers, donc le genre de preuve change.",
+  "alerte": ""
+ },
+ {
+  "id": "P-063",
+  "verdict": "refute",
+  "motif": "Le passage de « ne sait pas lire » à « n’a pas pu composer » est faux : Međedović, illettré, a composé oralement des poèmes de plus de 12 000 vers. La réplique l’accorde presque, puisque c’est alors le style jugé inimitable qui porte la preuve, donc un autre argument.",
+  "alerte": ""
+ },
+ {
+  "id": "P-064",
+  "verdict": "tient",
+  "motif": "Contre la cible limitée d'un Dieu à corps, à humeurs ou à qualités humaines agrandies, la mise au point est juste. Hume et le problème du mal en montrent le coût et les limites, mais visent un Dieu bon et agissant, au-delà de cette cible.",
+  "alerte": ""
+ },
+ {
+  "id": "P-065",
+  "verdict": "ouvert",
+  "motif": "Tout repose sur le devoir de viser l'accord complet du bonheur et de la vertu : Kant l'affirme, Adams n'admet qu'un devoir de s'en approcher. Chacun peut raisonnablement refuser ce départ, même pour une simple raison pratique de croire.",
   "alerte": ""
  }
 ]

@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/_agents/scripts/memoire.mjs\" debut",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

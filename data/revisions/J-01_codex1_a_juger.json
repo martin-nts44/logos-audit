@@ -1,0 +1,410 @@
+[
+ {
+  "code": "B001",
+  "titre": "Le rasoir d'Ockham : un univers sans Dieu est plus simple",
+  "argument": "À pouvoir explicatif égal, mieux vaut l'hypothèse la plus simple : c'est le rasoir d'Ockham. Croyants et athées admettent l'univers et ses lois ; le croyant ajoute un esprit sans corps, tout-puissant, omniscient et parfaitement bon. Cette hypothèse très précise affirme beaucoup plus que « le monde physique est premier ». Elle part donc avec une probabilité faible et, si les indices sont partagés, elle reste improbable.",
+  "cible": "Un Dieu unique, tout-puissant, omniscient et parfaitement bon",
+  "reponse": "Richard Swinburne soutient l'inverse : un seul être sans limites est une hypothèse simple, qui expliquerait d'un coup tout le reste. Le rasoir ne s'applique d'ailleurs qu'à pouvoir explicatif égal, or c'est ce que le croyant conteste : pour lui, Dieu explique qu'il y ait un monde et qu'il soit ordonné. Enfin, le rasoir aide à choisir entre des hypothèses ; il ne prouve pas qu'une chose n'existe pas.",
+  "replique": "Un esprit infini n'est simple qu'en apparence : il faut préciser sa bonté, son savoir et ses intentions. Et dire « Dieu l'a voulu » n'explique un détail du monde que si l'on sait pourquoi il l'aurait voulu. Le désaccord porte donc sur la façon de mesurer la simplicité, et aucune ne fait l'unanimité."
+ },
+ {
+  "code": "B002",
+  "titre": "L’univers est réglé avec précision pour permettre la vie",
+  "argument": "Si certaines constantes de la physique étaient un peu différentes, il n’y aurait ni galaxies, ni étoiles durables, ni chimie complexe. Le physicien Luke Barnes, après avoir passé en revue les travaux, conclut que la zone favorable à la vie est très petite. Un tel réglage serait très surprenant par hasard, mais bien moins si un créateur voulait la vie. Il compte donc comme un indice en faveur de Dieu.",
+  "cible": "Dieu créateur qui voudrait la vie",
+  "reponse": "Personne ne connaît de tirage au sort des constantes : dire qu’elles sont « improbables » demande une probabilité que la physique ne fournit pas. L’argument suppose aussi que l’on sache ce que Dieu voudrait créer, ce que le philosophe Elliott Sober conteste. L’astrophysicien Fred Adams estime que la zone habitable est plus large qu’on ne le dit. Enfin, s’il existe un très grand nombre d’univers différents, il est normal que nous soyons dans l’un de ceux qui permettent la vie.",
+  "replique": "Même si l’on ne donne à Dieu qu’une chance sur un milliard de vouloir la vie, le rapport peut rester en sa faveur si le hasard fait beaucoup moins bien. La difficulté à définir une probabilité touche toutes les théories physiques à paramètres libres, pas seulement cet argument. Quant aux univers multiples, ils ne sont pas observés, et les invoquer pour expliquer le nôtre est lui-même accusé d’une erreur de raisonnement."
+ },
+ {
+  "code": "B003",
+  "titre": "Celui qui nie Dieu s'appuie déjà sur lui",
+  "argument": "Pour argumenter, il faut admettre les lois de la logique, la régularité de la nature et des valeurs comme l'honnêteté. Seul le Dieu chrétien donnerait un fondement à tout cela. L'athée emprunte donc à la vision chrétienne les outils avec lesquels il la combat. Dieu serait la condition même de toute pensée, et sa négation se détruirait elle-même.",
+  "cible": "Le Dieu de la Bible comme seule condition possible de la raison",
+  "reponse": "Montrer que nous avons besoin de croire une chose pour penser ne montre pas qu'elle est vraie : c'est l'objection de Barry Stroud, et l'écart est réel (contre-exemple écrit dans Lean). Il faudrait aussi prouver que toutes les autres visions du monde échouent, y compris celles que personne n'a encore formulées ; critiquer l'athéisme matérialiste n'y suffit pas. Bálint Békefi, qui a examiné les réponses des partisans de cet argument, les juge insuffisantes.",
+  "replique": "Le défenseur répond que cet argument n'est pas un raisonnement ordinaire mais une mise en demeure : que l'incroyant dise sur quoi reposent la logique et la confiance dans la nature. La question est sérieuse, et aucune réponse ne fait l'unanimité. Mais « tu n'as pas de fondement » ne prouve pas « le mien est le seul ». Un Dieu autre que celui de la Bible conviendrait peut-être aussi bien."
+ },
+ {
+  "code": "B004",
+  "titre": "L’univers s’use, il ne peut donc pas exister depuis toujours",
+  "argument": "Dans un système fermé, le désordre (l’entropie) finit toujours par augmenter : c’est la deuxième loi de la thermodynamique. Un feu devient cendres, une étoile s’éteint, et tout va vers un état uniforme où plus rien ne se passe. Si l’univers existait depuis un temps infini, il y serait arrivé depuis longtemps. Or des étoiles brillent encore. L’univers a donc eu un début, avec une réserve d’ordre que rien dans la nature ne sait refaire. Ce raisonnement ne dépend pas du Big Bang, et il est plus ancien que lui.",
+  "cible": "Un commencement de l’univers tiré de l’usure de l’énergie, puis un créateur à l’origine de la réserve de départ",
+  "reponse": "Le raisonnement suppose un désordre maximum, qui devrait déjà être atteint. Or ce plafond n’est pas garanti. Vilenkin l’explique lui-même : si le volume de l’univers grandit sans fin, le désordre peut grandir avec lui sans jamais arriver au maximum. Sean Carroll et Jennifer Chen ont proposé en 2004 un univers de ce genre, étendu sans fin vers le passé comme vers l’avenir. La loi est bien vérifiée pour des systèmes fermés ; l’appliquer à l’univers entier et à un passé sans limite est un pas de plus. Enfin, un départ très ordonné n’est pas forcément un commencement absolu, et « a commencé » ne dit pas « quelqu’un l’a allumé ».",
+  "replique": "Cette sortie a un prix. Un univers dont le volume grandit à chaque cycle est en expansion moyenne, et Vilenkin répond qu’un tel univers ne peut pas être prolongé sans fin vers le passé ; Kinney et Stein le montrent en 2021 pour les univers à rebonds qui grandissent justement pour diluer leur désordre. Le modèle de Carroll et Chen reste une hypothèse, sans observation qui la confirme. Le défenseur garde donc une version plus modeste : l’univers est encore loin de l’usure complète, cela demande une explication, et un passé fini en est une très simple."
+ },
+ {
+  "code": "B005",
+  "titre": "Mourir trois jours n’est pas un vrai sacrifice",
+  "argument": "Se sacrifier, c’est perdre pour de bon une chose à laquelle on tient. Le soldat qui meurt pour ses camarades ne revient pas. Jésus, lui, reprend sa vie le troisième jour, et il le sait d’avance : « je donne ma vie, afin de la reprendre » (Jean 10.17). S’il est Dieu, il ne risquait rien et n’a rien perdu. Au IIe siècle, Celse allait déjà plus loin : ce qu’un dieu subit parce qu’il l’a lui-même décidé ne peut être ni douloureux ni pénible.",
+  "cible": "La mort de Jésus présentée comme le plus grand des sacrifices, au sens d’une perte",
+  "reponse": "Un sacrifice se mesure à ce qu’il coûte, pas seulement à ce qui reste perdu : une torture est réelle même si elle finit. Origène répondait à Celse qu’en prenant un corps, Jésus en avait pris aussi les douleurs. Surtout, dans la Bible, un sacrifice n’est pas d’abord une perte, c’est une vie offerte à Dieu. Selon l’exégète David Moffitt, dans la lettre aux Hébreux, c’est le Christ ressuscité qui présente cette offrande au ciel. La résurrection achève alors le sacrifice au lieu de l’annuler. Paul écrit même que, sans elle, la foi est vaine (1 Corinthiens 15.17).",
+  "replique": "Au sens religieux, le mot « sacrifice » est donc sauvé. Au sens courant, celui d’une perte, la comparaison avec ceux qui meurent sans savoir s’ils reviendront reste gênante. Or c’est souvent ce second sens que l’on utilise pour émouvoir, en parlant du plus grand don possible. La lecture de Moffitt est d’ailleurs contestée : pour d’autres exégètes, le Nouveau Testament place le salut dans la mort elle-même. L’objection ne montre pas que cette mort n’a servi à rien ; elle demande de ne pas la présenter comme une perte totale."
+ },
+ {
+  "code": "B006",
+  "titre": "La pierre que Dieu ne peut pas soulever",
+  "argument": "Un être tout-puissant peut-il créer une pierre si lourde qu’il ne peut pas la soulever ? S’il ne peut pas la créer, il y a une chose qu’il ne peut pas faire. S’il peut la créer, il y aurait une chose qu’il ne pourrait pas soulever. Dans les deux cas il n’est pas tout-puissant, donc l’idée de toute-puissance se contredit.",
+  "cible": "La toute-puissance en général, dans toutes les religions qui l’affirment",
+  "reponse": "Tout dépend de la définition. Prenons « tout-puissant » au sens de « capable de produire toute situation qui ne se contredit pas ». Pour un être tout-puissant par nature, « une pierre qu’il ne peut pas soulever » n’est pas une situation possible, pas plus qu’un cercle carré ; ne pas la produire n’est donc pas un manque. « Il ne peut pas créer une pierre qu’il ne pourrait pas soulever » revient d’ailleurs à dire « il soulève tout ce qu’il peut créer ». Nous avons contrôlé cette équivalence, et un modèle sans contradiction, avec Lean, un logiciel qui vérifie les démonstrations.",
+  "replique": "Fabriquer un objet que son propre fabricant ne peut pas soulever est une action possible : un maçon le fait. Si « tout-puissant » veut dire « capable de toute action possible pour quelqu’un », le paradoxe reste entier. Il oblige donc à abandonner la définition la plus spontanée, et la définition corrigée peut sembler faite sur mesure pour y échapper."
+ },
+ {
+  "code": "B007",
+  "titre": "Daniel 9 donne au jour près l’entrée de Jésus à Jérusalem",
+  "argument": "Daniel 9 compte soixante-neuf « semaines » d’années entre l’ordre de rebâtir Jérusalem et la venue d’un chef oint, soit 483 ans. Avec des années de 360 jours, cela fait 173 880 jours. En partant du 14 mars 445 avant J.-C., Robert Anderson arrive au 6 avril 32, qu’il donne comme le jour de l’entrée de Jésus à Jérusalem. Une telle précision ne peut pas être humaine.",
+  "cible": "Dieu chrétien, par une prédiction exacte au jour près",
+  "reponse": "Nous avons refait le compte : il y a 173 882 jours entre ces deux dates, et 173 884 dans la variante de Hoehner. Rodger Young, auteur évangélique qui croit à cette prophétie, relève surtout une erreur d’un mois sur la date de départ. L’année 32 ne permet pas non plus une crucifixion un vendredi de Pâque. L’année de 360 jours n’était pas celle du calendrier de Judée, et le choix est large : avec quatre décrets, 483 ou 490 ans et deux longueurs d’année, on obtient seize dates, dont trois ou quatre à l’époque de Pilate. Enfin, des spécialistes lisent dans Daniel 7 à 12 la crise de 167 avant J.-C. au Temple.",
+  "replique": "Young propose une version plus simple : 490 années solaires à partir du départ d’Esdras, en 458 avant J.-C., mènent à l’an 33. Elle utilise des années ordinaires et un décret mentionné dans la Bible. Un rapprochement général entre Daniel 9 et l’époque de Jésus reste donc défendable, même sans la précision au jour près."
+ },
+ {
+  "code": "B008",
+  "titre": "Le pari de Pascal",
+  "argument": "La raison ne permet pas de trancher si Dieu existe, mais il faut bien vivre d'une façon ou d'une autre. Si je parie sur Dieu et qu'il existe, je gagne un bien infini ; s'il n'existe pas, je perds peu. Un gain infini, même peu probable, vaut plus que tout gain fini. Il est donc raisonnable de vivre comme si Dieu existait et de chercher la foi.",
+  "cible": "La décision de croire ou de chercher Dieu. Ce n'est pas une preuve de son existence",
+  "reponse": "Le tableau oublie des cases : d'autres religions promettent aussi un gain infini, et le même calcul les recommande toutes, alors qu'elles s'excluent. Avec un gain infini, le calcul ne distingue plus rien : jouer sa foi à pile ou face donne aussi une valeur infinie, et même la décision de ne pas croire garde une petite chance d'y mener. Prise à la lettre, la conclusion « il faut parier pour Dieu » ne suit donc pas. Un Dieu juste pourrait aussi peu goûter une foi intéressée.",
+  "replique": "On peut réparer le calcul : entre plusieurs gains infinis, choisir le plus probable, ce qui écarte les dieux inventés pour l'objection. D'autres auteurs comparent des rapports de gains au lieu d'infinis bruts et obtiennent des versions valides. Pour une personne qui hésite vraiment entre une foi précise et l'incroyance, le pari garde ainsi une force : il invite à chercher, plutôt qu'à croire sur commande."
+ },
+ {
+  "code": "B009",
+  "titre": "La flèche empoisonnée : la question de Dieu ne guérit personne",
+  "argument": "Un homme est touché par une flèche empoisonnée. S’il refuse qu’on la retire avant de savoir qui a tiré, il mourra sans la réponse. Le Bouddha emploie cette image pour écarter des questions comme « le monde est-il éternel ? » : quelle que soit la réponse, il reste la vieillesse, la mort et le chagrin. De même, savoir si un Dieu a créé l’univers ne retire pas la flèche. On peut chercher toute sa vie, ou se mettre au travail maintenant.",
+  "cible": "L’importance de savoir si Dieu a créé le monde, pour qui cherche à se libérer de la souffrance",
+  "reponse": "L’image suppose que la guérison ne dépend pas d’un Dieu. Or c’est justement ce qui est discuté. S’il existe et veut sauver, le connaître fait partie du remède : « la vie éternelle, c’est qu’ils te connaissent » (Jean 17.3). Dire que la question ne compte pas, c’est donc déjà y répondre. De plus, Dieu n’est pas dans la liste des dix questions mises de côté par ce texte. Ailleurs, le Bouddha discute l’idée que tout vient d’un être suprême et la juge nuisible, car elle enlève l’envie de bien agir. La question avait donc des conséquences, même pour lui.",
+  "replique": "Le bouddhiste répond que sa méthode se pratique dès maintenant, sans attendre la fin d’un débat vieux de plusieurs siècles. Un simple créateur, même prouvé, ne dirait pas encore comment vivre : il faudrait aussi qu’il parle et qu’il sauve. Et ce que le Bouddha critique ailleurs, c’est l’effet d’une croyance sur nos efforts, ce qui reste une question pratique. L’image garde ainsi une leçon pour tous : ne pas attendre d’avoir tranché pour soigner et faire le bien. Elle ne montre pas que la réponse est sans importance."
+ },
+ {
+  "code": "B010",
+  "titre": "La divinité de Jésus aurait grandi avec le temps",
+  "argument": "Dans les trois premiers Évangiles, Jésus ne dit jamais « je suis Dieu ». Romains 1.4 le dit « déclaré Fils de Dieu avec puissance » par sa résurrection, et la formule la plus haute, « la Parole était Dieu », vient de Jean, vers la fin du Ier siècle. Pour Bart Ehrman, un prophète humain a été élevé au rang divin par ses disciples, après des visions. Sa divinité serait une croyance qui a grandi, pas un enseignement de Jésus.",
+  "cible": "Divinité de Jésus au sens de la foi chrétienne classique",
+  "reponse": "L’ordre des textes ne va pas simplement du plus humble au plus haut. Paul, avant les Évangiles, parle déjà d’un Christ qui existait avant de naître (Philippiens 2.6) et par qui sont toutes choses (1 Corinthiens 8.6). Selon Larry Hurtado, Jésus était honoré à côté de Dieu dans les plus anciennes communautés connues, et non après une lente influence païenne. Une croissance étalée sur plusieurs générations ne correspond donc pas aux dates.",
+  "replique": "Une croyance précoce reste celle des disciples, pas forcément celle de Jésus. Paula Fredriksen admet ces titres élevés chez Paul, mais rappelle qu’au Ier siècle le divin avait des degrés : être divin n’était pas être le Dieu unique. Elle ajoute que si l’identité de Jésus avec Dieu avait été claire dès l’an 50, on ne comprendrait plus les disputes des trois siècles suivants."
+ },
+ {
+  "code": "B011",
+  "titre": "Dieu aurait toujours pu créer un monde meilleur",
+  "argument": "Pour chaque monde que Dieu pourrait créer, on peut en imaginer un meilleur, par exemple avec une créature heureuse de plus. Quel que soit son choix, Dieu aurait donc pu faire mieux. Or celui qui aurait pu mieux agir aurait pu être meilleur. Aucun créateur ne peut donc être insurpassable, et le Dieu parfait n’existe pas.",
+  "cible": "Un créateur insurpassable en bonté, dans l’hypothèse où aucun monde possible n’est le meilleur",
+  "reponse": "Le raisonnement est valide, nous l’avons contrôlé dans le logiciel Lean, mais sa règle « il aurait pu faire mieux, donc il est moins bon » pose problème dans une suite sans fin. Demandez à quelqu’un de choisir le plus grand nombre entier possible : tout choix pourra être dépassé, sans qu’il ait commis de faute. On ne peut pas reprocher à quelqu’un de manquer un maximum qui n’existe pas. Selon Bruce Langtry, la bonté demande alors de choisir un monde assez bon, et non le meilleur.",
+  "replique": "Ne pas être fautif n’est pas être insurpassable. À puissance égale, un créateur qui choisirait un monde bien meilleur semblerait mieux agir. Et si l’on suppose au contraire qu’il existe un meilleur monde, le problème change de forme : un Dieu parfait ne pouvait créer que celui-là, donc il n’était pas libre, et le nôtre devrait être ce meilleur monde."
+ },
+ {
+  "code": "B012",
+  "titre": "La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée",
+  "argument": "Ézéchiel 26 annonce, au nom de Dieu, que le roi Nabuchodonosor entrera dans Tyr, la rasera, et qu'elle ne sera plus jamais rebâtie. Le siège dura treize ans, mais l'île ne fut pas détruite : elle garda des rois et un commerce. Ézéchiel 29.18 l'admet : l'armée n'a reçu « aucun salaire » de Tyr. Or Deutéronome 18.22 dit qu'une parole qui ne se réalise pas ne vient pas de Dieu.",
+  "cible": "La prophétie biblique comme prédiction toujours exacte, utilisée comme preuve de Dieu",
+  "reponse": "Trois réponses existent. Alexandre le Grand a pris Tyr en 332 av. J.-C., grâce à une digue. Les menaces des prophètes pouvaient être conditionnelles, comme celle contre Ninive dans Jonas. Enfin, garder côte à côte l'annonce et sa correction montre un texte honnête, qui n'a pas été arrangé après coup.",
+  "replique": "Udd écarte lui-même les deux premières : le texte désigne Nabuchodonosor, Alexandre a laissé la plus grande partie de la ville debout, et rien n'indique que Tyr se soit repentie. Il conclut que Dieu peut modifier ses plans. Mais une annonce qui peut changer sans avertir ne peut plus servir de preuve."
+ },
+ {
+  "code": "B013",
+  "titre": "L'Église contre la science : l'affaire Galilée",
+  "argument": "Galilée disait vrai : la Terre tourne. En 1633, l'Inquisition l'oblige à renier cette idée et l'assigne à résidence jusqu'à sa mort ; le livre de Copernic reste à l'Index, la liste des livres interdits, jusqu'en 1835. Ce serait le cas typique d'une guerre permanente entre la foi et la science, où la foi finit toujours par reculer.",
+  "cible": "L'autorité des Églises sur le savoir et l'accord entre foi et science",
+  "reponse": "L'affaire est réelle, la « guerre permanente » ne l'est pas : la grande majorité des spécialistes juge cette thèse superficielle et partisane. Le procès a mêlé science, politique et brouille avec un pape qui avait été son ami. Sa preuve préférée, tirée des marées, était fausse, et ses juges pouvaient trouver sa démonstration incomplète. Des historiens soutiennent même que des idées chrétiennes ont aidé la science moderne à naître. Enfin, l'erreur d'un tribunal d'Église en astronomie ne dit rien sur l'existence de Dieu.",
+  "replique": "Même devant une preuve incomplète, on n'a pas répondu à Galilée par des arguments, mais par un procès. Le tribunal a déclaré hérétique une idée vraie, au nom de la Bible : il s'est donc trompé dans le domaine où il disait avoir autorité. Dawes, qui a réexaminé les documents du procès, soutient qu'il s'agissait bien d'un conflit entre religion et science."
+ },
+ {
+  "code": "B014",
+  "titre": "L’essor du christianisme et la survie d’Israël sont inexplicables sans Dieu",
+  "argument": "Un petit groupe sans armée ni argent, dont le chef avait été exécuté, a gagné l’Empire romain en trois siècles malgré les persécutions. De son côté, le peuple juif a survécu à la perte de son pays, à la dispersion et aux massacres, alors que de grands empires ont disparu. La Bible avait annoncé cette survie. Deux histoires aussi improbables montrent une main divine.",
+  "cible": "Le Dieu de la Bible, guidant l’histoire",
+  "reponse": "Une étude de 2018, qui prolonge les travaux du sociologue Rodney Stark, estime les chrétiens à moins de 10 000 en l’an 100 et à environ 3 millions en 300. Nous avons refait le calcul : cela demande 34 % de croissance par décennie, soit 3 % par an. La même étude explique la carte de cette expansion par la taille des villes et les voies de transport. C’est remarquable, mais rien n’y dépasse une croissance humaine régulière. Pour Israël, l’exemple est choisi après coup, parce qu’il a survécu, et une promesse de durer toujours peut elle-même aider un peuple à durer.",
+  "replique": "Un modèle de croissance décrit une courbe, il ne dit pas pourquoi des gens se sont convertis malgré le danger. Les chiffres de départ sont eux-mêmes très incertains, comme le reconnaissent les auteurs de 2018. Pour Israël, la promesse est écrite avant les faits, donc l’exemple n’est pas entièrement choisi après coup. L’argument garde une valeur de signe pour celui qui croit déjà, plus que de preuve."
+ },
+ {
+  "code": "B015",
+  "titre": "Les pays les moins croyants vont très bien",
+  "argument": "Les pays les plus religieux sont en général les plus pauvres, alors que le Japon ou les Pays-Bas, où les gens sans religion sont majoritaires, comptent parmi les plus riches et les plus sûrs. La part des sans-religion a encore augmenté dans le monde entre 2010 et 2020. On vit donc bien sans Dieu, et la foi recule quand on n’en a plus besoin. Cela ressemble au destin d’une béquille, pas à celui d’une vérité.",
+  "cible": "L’idée que la foi est nécessaire à une société bonne ; la vérité de la religion par extension",
+  "reponse": "Vivre bien sans croire une chose ne montre pas qu’elle est fausse. De plus, corrélation n’est pas cause : une étude portant sur un siècle trouve que le recul de la religion a plutôt précédé la croissance, et que la tolérance envers les individus la prédit encore mieux. Le mouvement n’est pas non plus à sens unique : en dix ans, les sans-religion sont passés de 23,3 % à 24,2 % de l’humanité, tandis que la part des musulmans montait de 1,8 point.",
+  "replique": "Ces faits suffisent contre une affirmation très répandue : sans Dieu, une société s’effondrerait. Et si la foi rendait les peuples meilleurs ou mieux protégés, on s’attendrait à le voir dans les comparaisons entre pays, ce qui n’est pas le cas. L’argument ne touche donc pas l’existence de Dieu, mais il touche ceux qui la défendent par ses bienfaits."
+ },
+ {
+  "code": "B016",
+  "titre": "La Bible décrit un ciel solide et un lièvre qui rumine",
+  "argument": "Genèse 1 parle d'un « firmament », une voûte solide qui retient des eaux au-dessus du ciel. L'univers biblique ressemble à celui des peuples voisins, avec une terre posée sous cette voûte. Lévitique 11 dit que le lièvre rumine, ce qui est faux, et range la chauve-souris parmi les oiseaux. Le créateur de l'univers n'aurait pas inspiré un livre qui se trompe ainsi sur sa création.",
+  "cible": "L'inspiration divine de la Bible, au nom de ses erreurs scientifiques",
+  "reponse": "La Bible parle avec les images de son temps, car la science n'est pas son sujet. Paul Seely, croyant, admet que la voûte était crue solide, mais dit que le verset veut révéler le créateur du ciel, pas la matière du ciel. Le classement des animaux est pratique : il met ensemble ce qui vole. Quant au lièvre, il avale une seconde fois certaines crottes molles, ce qu'un observateur pouvait rapprocher de la rumination.",
+  "replique": "Le lièvre n'est pas un ruminant, et « remâcher » n'est pas « avaler ses crottes ». Seely montre surtout que la voûte solide n'était pas une façon de parler : on y croyait. Il faut donc une règle claire pour séparer ce que la Bible enseigne de ce qu'elle suppose à tort. Sans elle, on risque de dire « ce n'était pas le sujet » chaque fois qu'elle se trompe. L'idée d'une Bible exacte en science, elle, ne tient plus."
+ },
+ {
+  "code": "B017",
+  "titre": "Un calcul de probabilité rend la résurrection presque certaine",
+  "argument": "La règle de Bayes dit comment un indice doit modifier une probabilité. Timothy et Lydia McGrew comparent les témoignages attendus si Jésus est ressuscité et s’il ne l’est pas. Ils donnent un facteur 100 au récit des femmes, 1 000 à la conversion de Paul et 1 000 à chacun des treize témoins prêts à mourir. Le produit atteint 10^44. Cela suffirait même en partant d’une chance sur 10^40.",
+  "cible": "Dieu chrétien, par un calcul chiffré sur la résurrection",
+  "reponse": "Presque tout vient des treize facteurs multipliés entre eux (10^39), comme si chacun avait cru tout seul. Or un tel facteur ne peut jamais dépasser l’inverse de la probabilité des mêmes témoignages sans résurrection. S’il y a une chance sur un million qu’une conviction sincère ait gagné tout le groupe, les treize ensemble pèsent un million au plus, et le total tombe à 10^11. En partant d’une chance sur 10^40, il reste alors une chance sur 10^29 au mieux. Les auteurs précisent aussi que leur calcul suppose des Évangiles globalement fiables.",
+  "replique": "Les McGrew ont vu le problème de la dépendance : selon eux, la mort d’un témoin devrait effrayer les autres, donc leur fermeté commune plaide encore pour la résurrection. Leurs chiffres sont présentés comme des estimations destinées à déplacer la charge de la preuve. Et un facteur de 10^11 resterait décisif pour celui qui donne au départ une chance sur un million à la résurrection."
+ },
+ {
+  "code": "B018",
+  "titre": "Des lettres du Nouveau Testament portent de faux noms",
+  "argument": "Treize lettres portent le nom de Paul, mais beaucoup de spécialistes n’en jugent que sept sûrement de lui. Les lettres à Timothée et à Tite s’écartent des autres par leur langue. La seconde lettre de Pierre était déjà discutée dans l’Antiquité, comme le note Eusèbe. Écrire sous le nom d’un apôtre pour se faire obéir est une tromperie, indigne d’un livre inspiré.",
+  "cible": "Idée que chaque lettre du Nouveau Testament a été écrite par l’auteur qu’elle nomme",
+  "reponse": "Les mesures de style par ordinateur ne tranchent pas : selon la méthode, on garde de quatre à douze lettres de Paul. L’une de ces études range même avec lui des lettres de l’empereur Julien, du IVe siècle. Le sujet, l’âge ou un secrétaire peuvent changer un style, et Paul en utilisait un (Romains 16.22). Enfin, écrire au nom d’un maître n’était pas toujours un mensonge : cela pouvait servir à prolonger ou à interpréter sa pensée.",
+  "replique": "L’explication par le secrétaire peut tout excuser si elle ne prédit rien de vérifiable. Les anciens prenaient la question au sérieux : 2 Thessaloniciens 2.2 met en garde contre une lettre attribuée à tort à Paul, et Eusèbe rejette les livres qu’il juge fabriqués par des hérétiques sous le nom des apôtres. Pour 2 Pierre, le doute ancien et le doute moderne se rejoignent."
+ },
+ {
+  "code": "B019",
+  "titre": "Un Dieu infini ne peut pas dicter un texte à un homme fini",
+  "argument": "Toute parole humaine est limitée : elle appartient à une langue, à une époque, à un esprit. Ce qui est sans limite ne peut pas y entrer tel quel. Un texte reçu par un homme n’est donc jamais la pensée de Dieu à l’état pur, seulement ce que cet homme a pu en saisir. Des croyants le disent. Pour le rabbin Abraham Heschel, la Bible, qui raconte la révélation, en est déjà une interprétation. Pour le théologien protestant Karl Barth, elle n’est pas la révélation elle-même, mais le chemin par lequel Dieu peut se faire entendre.",
+  "cible": "Un livre saint reçu mot à mot comme la pensée même de Dieu, sans rien d’humain",
+  "reponse": "Un auteur sans limite peut vouloir un message limité. Un mathématicien parle à un enfant sans tout lui dire, et sans rien lui dire de faux. « Tu ne tueras pas » tient en quatre mots et n’a pas besoin d’en contenir plus. Maïmonide rappelait l’adage du Talmud : la Torah parle la langue des hommes. Le Coran décrit lui-même des voies adaptées : une inspiration, une parole derrière un voile, un messager (42.51). Et dire qu’un tout-puissant est incapable de se faire comprendre, c’est lui donner une limite de plus.",
+  "replique": "Un message adapté passe par les mots d’une époque, avec ses images et parfois ses idées fausses. Richard Swinburne, défenseur de la révélation, juge lui-même qu’il faut s’y attendre. Le lecteur doit alors séparer ce que Dieu dit et la façon dont c’est dit, et il ne peut jamais comparer le texte à la pensée de Dieu. L’argument n’interdit donc pas une révélation. Il interdit de tenir le texte, ou sa propre lecture du texte, pour la pensée complète de Dieu."
+ },
+ {
+  "code": "B020",
+  "titre": "Jésus serait une copie d’Horus, de Mithra ou d’Osiris",
+  "argument": "Des dieux plus anciens auraient eu la même biographie : né d’une vierge un 25 décembre, entouré de douze disciples, crucifié, ressuscité le troisième jour. Jésus ne serait que la version juive de ce mythe. Au IIe siècle, le chrétien Justin disait lui-même aux païens que ses affirmations ne différaient pas de ce qu’ils croyaient sur les fils de Jupiter.",
+  "cible": "Originalité et historicité du récit de Jésus",
+  "reponse": "Les ressemblances précises ne sont pas dans les textes anciens. Chez Plutarque, Isis conçoit Harpocrate, la forme enfant d’Horus, en s’unissant à Osiris mort : ce n’est pas une naissance virginale. Le Mithra romain surgit d’un rocher, déjà jeune homme, et son grand acte est de tuer un taureau. La Bible ne donne aucune date de naissance pour Jésus, et le 25 décembre n’apparaît chez les chrétiens qu’au IVe siècle.",
+  "replique": "Des parallèles généraux restent réels : fils de dieu, héros élevés au ciel, repas sacrés. Des croyants ont pu raconter Jésus avec les mots de leur époque. Mais une influence sur la manière de raconter n’est pas une copie. Justin lui-même écrit qu’aucun de ces fils de Jupiter n’a été crucifié."
+ },
+ {
+  "code": "B021",
+  "titre": "On croit par besoin : le désir d’un père et la peur de la mort",
+  "argument": "Selon Freud, la religion exauce nos vœux les plus anciens : un père protecteur, une justice finale, une vie qui ne s’arrête pas. Une croyance qui tombe aussi exactement sur nos désirs est suspecte. Et puisqu’on connaît sa source psychologique, on n’a plus besoin de supposer qu’elle est vraie.",
+  "cible": "La croyance en un Dieu protecteur et en une vie après la mort",
+  "reponse": "Freud l’écrit lui-même : une illusion, au sens de croyance née d’un désir, n’est pas forcément fausse, et juger la vérité des doctrines sort de son enquête. Les faits soutiennent mal la version simple : une synthèse de 100 études ne trouve qu’un lien faible entre peur de la mort et religiosité. Désirer une chose ne la rend pas fausse, et la faim n’est pas un argument contre le pain. On peut d’ailleurs aussi désirer qu’aucun Dieu ne nous juge.",
+  "replique": "Freud ajoute que cette découverte change beaucoup notre attitude, et il a raison sur un point : quand on souhaite fort une chose, il faut exiger de meilleures preuves. La même synthèse laisse aussi penser que la peur est la plus forte chez les indécis, ce qui va avec l’idée d’une foi qui rassure. L’argument ne réfute pas Dieu, mais il retire sa valeur de preuve à « j’en ai besoin, je le sens »."
+ },
+ {
+  "code": "B022",
+  "titre": "Un Dieu hors du temps ne pourrait rien créer",
+  "argument": "Créer, c’est faire venir à l’existence : il faut un avant et un après. Un Dieu hors du temps, ou qui ne change jamais, ne peut donc ni décider, ni commencer, ni répondre à quelqu’un. Il ne peut pas non plus créer le temps, puisqu’il n’y a aucun moment pour le faire. Et si sa volonté éternelle suffisait à produire le monde, le monde devrait être éternel comme elle.",
+  "cible": "Un Dieu hors du temps ou immuable, créateur d’un univers qui a commencé",
+  "reponse": "Une cause n’a pas toujours besoin de précéder son effet : un pied posé dans la poussière depuis toujours y laisse une empreinte sans être venu avant elle. Pour Augustin, demander ce que Dieu faisait avant la création n’a pas de sens, car il n’y avait pas d’avant. Thomas d’Aquin ajoute qu’on peut vouloir de toute éternité un effet qui, lui, a un début. L’idée d’une création sans temps préalable n’est donc pas contradictoire par simple définition.",
+  "replique": "Un acte sans durée et une volonté sans avant ni après étirent ces mots au-delà de ce que nous comprenons. Si la volonté de Dieu est complète et éternelle, rien n’explique que son effet ne le soit pas. Même Craig, qui place Dieu hors du temps sans la création et dans le temps avec elle, reconnaît la difficulté : la phase sans temps semble venir avant l’autre, ce qui serait déjà du temps."
+ },
+ {
+  "code": "B023",
+  "titre": "Un être divin peut se croire créateur et se tromper",
+  "argument": "Un ancien texte bouddhique raconte ceci. Un être renaît le premier dans un ciel vide et souhaite de la compagnie. D’autres y renaissent ensuite, pour des raisons qui leur sont propres. Il croit les avoir créés, puisqu’il l’avait souhaité. Eux le croient aussi, puisqu’il était là avant eux. Personne ne ment. Un texte chrétien gnostique montre de même un faux créateur qui se dit seul Dieu, par ignorance. Un être très puissant et sincère peut donc se tromper sur son propre rôle. Sa parole seule, ou celle de ses fidèles, ne suffit pas.",
+  "cible": "La parole d’un être supérieur, ou de ses fidèles, prise comme preuve suffisante qu’il a créé le monde",
+  "reponse": "Ces récits sont aussi invérifiables que ce qu’ils critiquent. Et montrer qu’une erreur est possible ne montre pas qu’elle a eu lieu : on se fie à un témoin sans avoir écarté toutes les erreurs imaginables. Dans le récit, Brahma se trompe parce qu’il déduit son rôle de l’ordre d’arrivée ; un vrai créateur connaîtrait directement son acte. Il pourrait aussi donner cette certitude à celui à qui il parle. Enfin, les arguments qui partent de l’existence du monde ne reposent sur aucun témoignage.",
+  "replique": "L’argument n’a pas besoin que l’histoire soit vraie, seulement que l’erreur soit possible et que nous ne sachions pas la voir. De notre côté, un vrai créateur et un être puissant qui se croit tel diraient la même chose. Nous savons reconnaître un bon témoin d’accident, pas un bon témoin de la création du monde. Un miracle montrerait un grand pouvoir, pas qu’il a tout créé. Et celui qui passe aux arguments tirés du monde accorde l’essentiel : la parole seule ne suffisait pas."
+ },
+ {
+  "code": "B024",
+  "titre": "Des mourants ont vu des scènes réelles, hors de leur corps",
+  "argument": "Des personnes en arrêt cardiaque racontent avoir vu leur corps d’en haut. Certaines décrivent des détails que des soignants ont ensuite confirmés. Janice Holden a recensé plus de cent récits de ce type. Si la conscience fonctionne quand le cerveau est arrêté, l’homme n’est pas que matière, et l’idée d’une âme et de Dieu devient crédible.",
+  "cible": "L’existence d’une âme, puis indirectement Dieu",
+  "reponse": "Le test direct consiste à cacher une image que seul un regard venu du plafond verrait. Dans l’étude AWARE II, sur 28 survivants interrogés, aucun n’a reconnu l’image ; un seul a reconnu le son, ce qui ne demande pas de quitter son corps. Les récits « vérifiés » souffrent souvent d’un moment mal établi et de confirmations tardives. Dans une étude de 2025, 17 cas publiés ont été notés par des évaluateurs qui sont aussi les auteurs de l’étude, dont plusieurs partisans connus de cette thèse. Et même un succès parlerait de la conscience, pas de Dieu.",
+  "replique": "Vingt-huit personnes, c’est trop peu : zéro réussite reste compatible avec un taux réel allant jusqu’à 10 %. Les patients qui se souviennent d’une sortie du corps sont encore plus rares, et l’image n’est pas toujours là au bon moment. Dans l’étude de 2025, plusieurs évaluateurs ont aussi classé des cas comme faibles, ce qui montre un certain esprit critique. Quelques cas, comme celui du premier essai AWARE, restent difficiles à expliquer."
+ },
+ {
+  "code": "B025",
+  "titre": "Les plus intelligents et les grands savants ne croient pas",
+  "argument": "Une synthèse de 89 études trouve un lien négatif entre intelligence et religiosité. À l’Académie des sciences américaine, 7 % seulement des membres interrogés en 1998 disaient croire en un Dieu personnel, contre près de 28 % des grands savants de 1914. Une vaste enquête de 2020 compte environ 67 % d’athées parmi les philosophes, contre 19 % de croyants. Quand ceux qui réfléchissent le mieux ne croient pas, c’est un indice sérieux.",
+  "cible": "L’idée que la raison ou la science conduisent à Dieu ; Dieu par extension",
+  "reponse": "Le lien avec l’intelligence existe, mais il est petit : une corrélation de -0,14 (0 veut dire aucun lien, -1 un lien parfait) rend compte d’environ 2 % des différences entre les gens. Prenez deux personnes au hasard : la moins religieuse n’a le meilleur score que dans 54 ou 55 % des cas. Le pays compte beaucoup : à Hong Kong et à Taïwan, les scientifiques sont plus religieux que la population. La question de 1998 visait un Dieu qui répond aux prières, si bien qu’un croyant d’un autre genre pouvait dire non. Enfin, être brillant en biologie ne rend pas expert sur Dieu.",
+  "replique": "Les philosophes, eux, étudient ces arguments, et la majorité n’est pas convaincue. On peut soupçonner que les croyants évitent ces métiers, mais ce soupçon vaut dans l’autre sens pour les facultés de théologie. L’argument ne prouve pas que Dieu n’existe pas, mais il suffit contre ceux qui disent que la raison y mène tout droit."
+ },
+ {
+  "code": "B026",
+  "titre": "La physique fait naître l'univers de rien, sans créateur",
+  "argument": "En cosmologie quantique, qui applique à l'univers entier la physique de l'infiniment petit, un univers minuscule peut apparaître sans espace, sans temps et sans matière avant lui. Alexander Vilenkin a proposé un tel modèle en 1982 : l'événement a une certaine probabilité et ne demande aucune cause. Lawrence Krauss en tire que la physique répond à la vieille question « pourquoi y a-t-il quelque chose plutôt que rien ? ». Le créateur devient inutile.",
+  "cible": "L'idée qu'il faut un créateur pour qu'il existe quelque chose plutôt que rien",
+  "reponse": "Le mot « rien » change de sens en cours de route. Le « rien » de Vilenkin n'a ni espace ni matière, mais il obéit déjà à des lois quantiques précises : ce n'est pas l'absence de toute chose. D'autres versions partent même d'un vide quantique, qui possède de l'énergie. Vilenkin reconnaît que ces lois semblent exister indépendamment de l'univers, que personne ne sait pourquoi ce sont celles-là, et que sa théorie reste spéculative, peut-être impossible à tester.",
+  "replique": "Le croyant ne part pas non plus du néant absolu : il part de Dieu, et ne dit pas pourquoi Dieu existe plutôt que rien. Le modèle garde aussi un intérêt : il montre qu'un début de l'univers n'exige pas forcément une matière préalable, ni un créateur."
+ },
+ {
+  "code": "B027",
+  "titre": "Que deviennent ceux qui n’ont jamais entendu parler de Jésus ?",
+  "argument": "Selon une estimation démographique, environ 55 milliards d’humains sur 117 sont nés avant l’an 1, soit 47 %. S’y ajoutent les peuples d’Amérique, d’Océanie et d’ailleurs, restés sans contact avec le christianisme pendant des siècles. S’il faut croire en Jésus avant de mourir pour être sauvé, une grande part de l’humanité est exclue sans y être pour rien. Un Dieu juste qui veut le salut de tous ne ferait pas cela.",
+  "cible": "La doctrine stricte « pas de salut sans foi explicite en Jésus avant la mort », tenue avec un Dieu juste qui aime tout le monde et veut le salut de tous",
+  "reponse": "La réponse la plus solide consiste à abandonner la doctrine stricte. Le concile Vatican II enseigne que ceux qui ignorent l’Évangile sans faute de leur part, mais cherchent Dieu et suivent leur conscience, peuvent être sauvés. William Craig garde une position plus dure : chacun est jugé sur la lumière qu’il a reçue, et il est possible que ceux qui se perdent sans avoir entendu l’Évangile l’auraient refusé de toute façon. D’autres disent que Dieu n’a pas voulu sauver tout le monde, mais cela sort de la cible.",
+  "replique": "La première réponse ne réfute pas l’objection : elle lui donne raison contre la doctrine stricte. L’hypothèse de Craig est logiquement possible, mais rien ne permet de la vérifier. Elle suppose que des peuples entiers, nés au mauvais endroit, auraient tous dit non, ce qui ressemble à une défense construite pour la circonstance."
+ },
+ {
+  "code": "B028",
+  "titre": "Punir un innocent à la place des coupables est injuste",
+  "argument": "Selon une explication très répandue, Dieu a puni Jésus à notre place. Or punir un innocent ne rend pas le coupable moins coupable, et un tribunal qui accepterait cet échange serait injuste. Et si Dieu veut pardonner, il peut le faire sans faire mourir quelqu’un. L’historien Adolf von Harnack reprochait déjà à ce genre de théorie de décrire un puissant irrité qui exige réparation.",
+  "cible": "Substitution pénale : l’idée que Dieu punit Jésus à la place des coupables",
+  "reponse": "L’Église ancienne n’a jamais fixé une seule explication de la manière dont la mort de Jésus sauve. D’autres modèles ne parlent pas de punition : libération du mal, union de Dieu avec les humains, exemple qui transforme. Même dans la version pénale, Jésus est volontaire et, pour les chrétiens, il est Dieu lui-même : le juge prend la peine sur lui au lieu de la rejeter sur un tiers. Le philosophe Mark Murphy ajoute que voir un être aimé souffrir à sa place est déjà une peine pour le coupable.",
+  "replique": "Le consentement ne suffit pas : on peut payer l’amende d’un ami, pas purger sa peine de prison pour meurtre. Les autres modèles évitent l’injustice, mais doivent alors expliquer pourquoi une mort violente était nécessaire. Et la version pénale reste, dans beaucoup d’églises, présentée comme le cœur du message."
+ },
+ {
+  "code": "B029",
+  "titre": "« Vous êtes déjà athée de tous les autres dieux, j’en retire un de plus »",
+  "argument": "Vous ne croyez ni à Zeus, ni à Thor, ni à des milliers d’autres dieux. Vous les écartez parce que les preuves manquent et que leurs récits ressemblent à des inventions humaines. Appliquez le même examen à votre propre Dieu, comme si vous n’aviez pas grandi avec lui. Vous comprendrez alors pourquoi d’autres l’écartent aussi.",
+  "cible": "Le Dieu unique des monothéismes, présenté comme un dieu parmi d’autres",
+  "reponse": "Comme raisonnement, le slogan échoue : rejeter tous les suspects sauf un n’oblige pas à innocenter le dernier. Le croyant écarte Zeus en partie parce qu’il croit en un Dieu unique, et cette raison ne peut pas se retourner contre ce Dieu. Edward Feser ajoute que le Dieu des philosophes n’est pas un être puissant de plus dans le monde, mais ce qui fait exister le monde. Les arguments pour une telle cause, bons ou mauvais, ne concernent pas Thor.",
+  "replique": "La version modeste survit : il faut juger sa propre religion avec la même sévérité que celle des autres. Et le Dieu que les fidèles prient n’est pas seulement une cause première : il parle, choisit un peuple, répond aux demandes. Sur ces points, la comparaison avec les anciens dieux redevient légitime."
+ },
+ {
+  "code": "B030",
+  "titre": "« Tout ce que vous demanderez, je le ferai » : les prières restent sans effet",
+  "argument": "Jésus promet : « Tout ce que vous demanderez en priant, croyez que vous l’avez reçu, et vous le verrez s’accomplir » (Marc 11.24), et « tout ce que vous demanderez en mon nom, je le ferai » (Jean 14.13). Or des croyants sincères prient pour un enfant malade, et l’enfant meurt. Le plus grand essai recensé sur la prière à distance trouve 52 % de complications chez les malades pour qui l’on priait, contre 51 % chez les autres. Prise au mot, la promesse est fausse.",
+  "cible": "La promesse biblique d’exaucement, comprise au sens littéral et sans condition",
+  "reponse": "Le Nouveau Testament pose lui-même des conditions : demander selon la volonté de Dieu (1 Jean 5.14) et non pour satisfaire ses passions (Jacques 4.3). Jésus demande que la coupe s’éloigne de lui, et elle ne s’éloigne pas (Luc 22.42) ; Paul aussi reçoit un refus (2 Corinthiens 12.8-9). Quant aux essais, ils mesurent un effet moyen et régulier, alors que Dieu est pensé comme une personne libre. Ils n’excluent donc pas des réponses ponctuelles.",
+  "replique": "Ces conditions donnent raison à l’objection : telle qu’elle est écrite chez Marc et chez Jean, la promesse ne tient pas sans ajout. Et avec la clause « si Dieu le veut », tous les résultats deviennent compatibles avec elle : elle ne prédit plus rien qu’on puisse constater."
+ },
+ {
+  "code": "B031",
+  "titre": "L'efficacité étonnante des mathématiques",
+  "argument": "Des mathématiciens inventent des théories abstraites pour leur beauté, et les physiciens découvrent plus tard qu'elles décrivent le monde avec une grande précision. Le physicien Eugene Wigner parlait d'un « miracle » et d'un cadeau que nous ne comprenons pas. Des objets abstraits n'agissent sur rien, donc cet accord devrait surprendre. Si Dieu a construit le monde selon un plan mathématique, il s'explique.",
+  "cible": "Un esprit créateur ayant conçu le monde selon des mathématiques",
+  "reponse": "James Franklin répond que l'étonnement vient d'une image fausse, où les mathématiques forment un monde séparé. Elles étudient des structures, comme la quantité, l'ordre ou la symétrie, que toute réalité matérielle doit respecter : aucun pont n'est à construire entre deux mondes. Une vérité mathématique n'aurait pas pu être autrement, elle ne peut donc pas être le signe d'un choix. L'argument se réduit alors à une question différente : pourquoi notre monde a-t-il des lois aussi élégantes ?",
+  "replique": "Craig répond justement sur ce point : le monde aurait pu être un chaos, ou n'avoir qu'une structure très pauvre. Son élégance n'était pas obligée, et elle appelle une explication. Franklin admet qu'un tel argument mérite l'examen, mais il dit que c'est un argument du dessein, tiré d'un fait qui aurait pu être autre, et non une preuve tirée de l'accord des mathématiques et du réel."
+ },
+ {
+  "code": "B032",
+  "titre": "La morale vient de l’évolution et de la vie en groupe",
+  "argument": "Des animaux s’entraident, et dans soixante sociétés étudiées on loue à peu près les mêmes règles : aider les siens, rendre, partager. L’évolution et la vie en groupe suffisent à expliquer ce sens moral. Or la sélection garde ce qui aide à survivre, pas ce qui serait vrai en soi : tomber juste sur un bien absolu serait un pur hasard, note la philosophe Sharon Street. La morale dépend donc de ce à quoi nous tenons. Elle n’est pas arbitraire, car nos besoins sont réels, mais il n’y a pas de bien absolu à fonder, ni par Dieu ni autrement.",
+  "cible": "L’idée d’un bien valable partout et toujours, dont part la preuve de Dieu par la morale",
+  "reponse": "L’origine d’une idée ne dit pas si elle est vraie : notre capacité à calculer vient aussi de l’évolution. L’argument suppose que presque tous nos jugements moraux sont façonnés par la sélection. Or on peut en découvrir les raisons en réfléchissant, comme en mathématiques, répond William FitzPatrick. Il y a aussi un prix : si la morale dépend de ce à quoi l’on tient, un tyran parfaitement cohérent, qui n’aime que faire souffrir, ne se trompe pas. Enfin, si chaque société est sa propre mesure, la fin de l’esclavage est un changement, pas un progrès, et un peuple entier ne peut jamais avoir tort.",
+  "replique": "Street accepte le cas du tyran : une conséquence gênante n’est pas une preuve du contraire. Le progrès peut aussi se juger de l’intérieur : l’esclavage était déjà critiqué au nom de valeurs que la société disait partager. Enfin, répondre que nos raisons morales sont des vérités découvertes, c’est supposer ce qui est en question. Il reste une vraie faiblesse : cette morale n’a rien à dire à celui qui ne partage aucune de nos valeurs, sauf que nous l’arrêterons."
+ },
+ {
+  "code": "B033",
+  "titre": "« Pourquoi quelque chose plutôt que rien ? » est une question mal posée",
+  "argument": "Trois raisons de la refuser. 1. Le néant n’est pas une vraie possibilité. Pour Bergson, supprimer une chose en pensée, c’est la remplacer par une autre : « plus rien du tout » est une idée vide. Et pourquoi le néant serait-il l’état normal, dont il faudrait expliquer l’absence ? demande Adolf Grünbaum. 2. « Pourquoi ? » suppose un but, donc quelqu’un qui l’a voulu : la réponse est cachée dans la question. 3. Nous sommes dans le monde. Ce qu’on peut demander d’une chose, on ne peut pas toujours le demander du tout, et personne ne le voit du dehors.",
+  "cible": "La question d’où part la preuve de Dieu par l’existence du monde",
+  "reponse": "1. Ne pas pouvoir imaginer une chose ne la rend pas impossible. Thomas Baldwin propose de retirer les objets un à un : on ne voit pas ce qui obligerait à garder le dernier. 2. « Pourquoi ? » demande aussi une cause ou une raison, sans parler de but : on le demande pour une éruption. 3. Les cosmologues raisonnent sur l’univers entier sans en sortir. Et surtout, la question peut se passer du néant : pourquoi ces choses-là plutôt que d’autres, et pourquoi existe-t-il des choses qui auraient pu ne pas exister ? Alexander Pruss et William Rowe la posent ainsi.",
+  "replique": "Sous cette forme, la question a un sens, mais elle n’a plus rien d’évident. Il faut d’abord établir que l’univers aurait pu être autre, puis que tout ce qui aurait pu être autre a une explication. Ce sont deux thèses discutées, pas un simple étonnement. L’expérience de Baldwin ne suffit pas : que chaque objet puisse manquer ne prouve pas que tous puissent manquer ensemble. Et pour le physicien Sean Carroll, toute explication s’arrête à un fait sans raison ; l’univers peut être ce fait."
+ },
+ {
+  "code": "B034",
+  "titre": "Prouver Dieu par un livre qui tire son autorité de Dieu, c’est tourner en rond",
+  "argument": "« Dieu existe, car le livre le dit ; le livre dit vrai, car il vient de Dieu. » Pour accepter la seconde phrase, il faut déjà admettre la première. Descartes, croyant, l’écrit aux théologiens de Paris : les incroyants y verraient un cercle. Thomas d’Aquin disait déjà que, face à ceux qui ne reconnaissent pas les mêmes Écritures, il faut recourir à la raison naturelle. De plus, le même raisonnement prouverait aussi bien tous les livres qui se disent révélés, alors qu’ils se contredisent.",
+  "cible": "Un livre saint employé comme preuve de l’existence de Dieu devant quelqu’un qui en doute",
+  "reponse": "Il y a trois façons d’éviter le cercle. Lire le livre comme un document ancien ordinaire, et discuter les faits qu’il rapporte. S’appuyer sur des signes extérieurs : pour Thomas, des miracles confirment l’autorité de l’Écriture. Ou croire sans raisonnement, parce que la parole convainc par elle-même, comme l’ont pensé plusieurs Pères de l’Église. D’ailleurs, note William Alston, nous ne pouvons pas non plus prouver que nos sens sont fiables sans nous servir d’eux.",
+  "replique": "Les deux premières voies abandonnent l’argument visé : ce n’est plus « le livre le dit » qui prouve, mais des faits à contrôler. Et si les miracles ne sont connus que par le livre, le cercle revient. La troisième voie explique comment on peut croire ; elle ne donne aucune raison à celui qui doute. Quant aux sens, tout le monde s’y fie et leurs résultats se recoupent d’une personne à l’autre. Les livres saints, eux, ne s’accordent pas entre eux."
+ },
+ {
+  "code": "B035",
+  "titre": "Sans Dieu, pas de devoirs moraux objectifs",
+  "argument": "Certains actes sont mal quoi qu'en pensent les gens, comme torturer un enfant pour s'amuser. Une obligation de ce type nous est adressée, elle s'impose à tous et la violer nous rend coupables. Cela ressemble à une exigence venant d'une personne qui a autorité sur tous, pas à un fait de physique. Un Dieu bon est donc la meilleure explication de l'existence de vrais devoirs.",
+  "cible": "Un Dieu bon, source des obligations morales",
+  "reponse": "La forme est valide, mais chaque prémisse est contestée. Des athées admettent des vérités morales de base, qui n'auraient pas plus besoin de cause que « 2 et 2 font 4 ». Fonder le devoir sur un ordre divin ramène une vieille question : l'acte est-il bon parce que Dieu le veut, ou Dieu le veut-il parce qu'il est bon ? Swinburne, grand défenseur du théisme, juge lui-même que des vérités morales nécessaires ne donnent pas de bon argument pour Dieu.",
+  "replique": "Robert Adams répond que Dieu est bon par nature et que ses ordres visent ce bien : ils ne sont donc ni arbitraires ni inutiles. Des faits moraux sans rien derrière eux paraissent plus étranges encore qu'une source personnelle. Reste une version plus modeste : une évolution sans but n'aurait sélectionné que des croyances utiles, si bien que notre connaissance du bien serait un heureux hasard, sauf si elle a été voulue."
+ },
+ {
+  "code": "B036",
+  "titre": "Dieu est une hypothèse inutile : le rasoir d'Ockham",
+  "argument": "Entre deux explications qui marchent aussi bien, on garde celle qui suppose le moins de choses. C'est le « rasoir d'Ockham ». La nature suffit à expliquer ce qu'on observe. Dieu ajoute un être immense et invisible sans rien expliquer de plus : il est de trop.",
+  "cible": "Dieu présenté comme explication du monde",
+  "reponse": "Le rasoir dit de ne pas ajouter une chose sans raison. Il ne dit pas qu'elle n'existe pas : le philosophe Elliott Sober sépare le rasoir « agnostique » (ne pas affirmer) du rasoir « athée » (nier), bien plus difficile à justifier. Ensuite, « la nature suffit » est justement le point discuté. Elle explique ce qui se passe dans l'univers, pas pourquoi il existe un univers avec ces lois. Thomas d'Aquin répondait déjà que les choses qui changent renvoient à une cause première.",
+  "replique": "Il faut bien s'arrêter quelque part, et s'arrêter à l'univers économise un être. Un esprit qui sait tout n'est peut-être simple que dans sa définition. Draper propose une version plus prudente : à indices égaux, l'idée que la matière existait avant tout esprit est bien plus probable que celle d'un Dieu parfait."
+ },
+ {
+  "code": "B037",
+  "titre": "Ses contemporains juifs, les mieux placés pour juger, ne l’ont pas cru",
+  "argument": "Les Juifs du Ier siècle connaissaient les Écritures, le pays et ses usages. Personne n’était mieux placé pour reconnaître le Messie annoncé. Or la plupart n’ont pas reconnu Jésus. Paul, juif lui-même, en souffre dans trois chapitres (Romains 9 à 11). Même ses frères « ne croyaient pas en lui » (Jean 7.5). Au IIe siècle, Celse fait parler un Juif : comment aurions-nous méprisé celui que nous annoncions à tous ? Les prophètes promettaient un souverain puissant, et rien de tel n’est venu. Si les meilleurs juges l’ont refusé, c’est qu’il n’était pas celui qu’on attendait.",
+  "cible": "La crédibilité de Jésus comme Messie annoncé par les Écritures juives",
+  "reponse": "Les premiers à croire en Jésus étaient juifs : ses disciples, son propre frère Jacques, Paul, et des milliers d’autres selon les Actes (21.20). Il n’y a donc pas eu un verdict des Juifs, mais un partage. Ensuite, un refus majoritaire ne dit pas sa raison : l’autorité des chefs, la peur, une autre idée du Messie, ou de bons arguments. Une majorité bien informée peut se tromper, et la Bible hébraïque raconte souvent des prophètes rejetés par les leurs. Origène, lui, accusait le caractère de tout un peuple : cette réponse-là est injuste et ne prouve rien.",
+  "replique": "Une minorité convaincue ne montre pas que les signes étaient clairs : tout mouvement naissant en a une. Et la raison du refus est en partie connue : un messie crucifié ne ressemblait pas au roi attendu. Les Actes disent aussi que Jésus ressuscité s’est montré « non à tout le peuple, mais aux témoins choisis d’avance » (10.41), ce que Celse relevait déjà. Il faut donc renoncer à dire que les prophéties le désignaient de façon évidente. Cela ne prouve pas qu’il n’était pas le Messie."
+ },
+ {
+  "code": "B038",
+  "titre": "La vie et l’information de l’ADN sont trop improbables sans intelligence",
+  "argument": "Obtenir au hasard une protéine précise de 80 éléments a une chance sur 10^104, et une cellule en demande des centaines. L’ADN contient en outre des instructions codées. Partout où nous voyons naître une information de ce genre, elle vient d’un esprit. La meilleure explication de la première cellule est donc une intelligence.",
+  "cible": "Un concepteur de la vie, identifié ensuite à Dieu",
+  "reponse": "Le calcul vise une seule suite exacte, obtenue d’un coup. Or beaucoup de suites différentes peuvent faire le même travail. Une expérience de 2001 a trié 6 000 milliards de protéines faites au hasard et en a trouvé quatre nouvelles capables de se lier à une molécule de la cellule, l’ATP ; la fréquence estimée est d’environ une sur 10^11, soit 93 zéros d’écart avec le calcul de départ. Selon notre calcul, 10^11 chaînes de ce type pèsent environ 1,5 milliardième de gramme. Enfin, dès que quelque chose se copie avec des erreurs et un tri, de l’information utile peut s’accumuler sans auteur.",
+  "replique": "Se lier à l’ATP est très loin de faire vivre une cellule : il faut beaucoup de fonctions réunies au même endroit. Le tri naturel ne commence qu’une fois qu’un système se copie déjà, et l’apparition de ce premier système n’a pas été reproduite. L’origine de la vie reste donc une vraie question ouverte."
+ },
+ {
+  "code": "B039",
+  "titre": "L’image de Guadalupe n’a pas été faite de main d’homme",
+  "argument": "En 1531, la Vierge serait apparue à l’Indien Juan Diego, et son image se serait imprimée sur son manteau. Le tissu s’est bien conservé malgré les siècles. Ses défenseurs citent une étude infrarouge de 1979 sans dessin préparatoire sous la peinture, et de petites silhouettes dans les yeux. Aucun peintre n’aurait pu produire cela.",
+  "cible": "Dieu catholique, par une image miraculeuse",
+  "reponse": "Un débat très ancien sur l’image va dans l’autre sens. Le 8 septembre 1556, le provincial des franciscains, Francisco de Bustamante, déclare en chaire qu’elle a été peinte peu avant par un Indien. Plusieurs témoins de l’enquête ouverte par l’archevêque le rapportent, et l’un d’eux donne le nom de Marcos. L’historien Edmundo O’Gorman conclut à une peinture indigène d’après un modèle européen. Dans les sources ouvertes pour ce dossier, nous n’avons pas trouvé d’analyse indépendante récente, avec données publiées, qui confirme les affirmations techniques.",
+  "replique": "Bustamante combattait ce culte : il avait intérêt à rabaisser l’image, et il n’avait pas examiné le tissu. Un seul témoin cite le nom du peintre. O’Gorman admet lui-même qu’un croyant peut garder une lecture surnaturelle de l’installation de l’image. Et Dieu pourrait agir par la main d’un peintre, mais ce n’est plus l’argument de départ."
+ },
+ {
+  "code": "B040",
+  "titre": "Les visions désigneraient un seul camp : Jésus et Marie, jamais Mahomet ni Bouddha",
+  "argument": "La version courante dit que tous ceux qui ont une vision voient Jésus, Marie ou un saint, jamais Mahomet ni Bouddha. Ce « jamais » est faux : des visions de Mahomet et de bouddhas sont rapportées. Voici la forme la plus forte qui reste. Des gens qui n’étaient pas chrétiens, et parfois hostiles, disent avoir vu Jésus ou Marie, puis changent de vie. Alphonse Ratisbonne, d’origine juive et moqueur de toute religion, devient catholique à Rome en 1842 après une vision de Marie. Dans une enquête auprès d’environ 750 musulmans devenus chrétiens, 27 % signalent des rêves ou des visions avant leur décision. On n’attend pas une vision d’une foi que l’on rejette. Le plus simple serait que Jésus et Marie soient vivants.",
+  "cible": "Le christianisme, par la direction dans laquelle iraient les visions",
+  "reponse": "Les visions ne vont pas dans un seul sens. Ahmad al-Tijani dit avoir vu Mahomet en 1781, qui lui ordonne de fonder sa confrérie. Des bouddhistes chinois méditaient pour voir le bouddha Amitabha. Les frontières se passent aussi autrement : l’hindou Ramakrishna, après trois jours de pratique musulmane, voit une figure lumineuse, « peut-être Mahomet » selon le livre de ses disciples, puis plus tard le Christ. L’enquête, elle, n’a interrogé que des gens devenus chrétiens : elle ne peut pas dire ce qui arrive dans les autres sens. L’islam honore d’ailleurs déjà Jésus et Marie. Enfin, la version courante compte aussi les saints, qui, pour l’Église, attendent encore la résurrection : être vu ne montre donc pas qu’on est ressuscité.",
+  "replique": "Beaucoup de ces visions viennent de gens qui les cherchaient, par la prière ou la méditation, dans la religion qu’ils pratiquaient déjà. L’adversaire retourné sans l’avoir voulu s’explique moins bien par l’attente. Ces cas méritent donc d’être étudiés un par un. Mais le défenseur doit alors renoncer au « toujours » et au « jamais », et reconnaître que personne n’a compté les visions de la même façon dans toutes les religions."
+ },
+ {
+  "code": "B041",
+  "titre": "Le théorème d'incomplétude prouverait Dieu",
+  "argument": "Gödel a démontré en 1931 que tout système mathématique assez riche contient des vérités qu'il ne peut pas prouver. L'univers et la raison humaine seraient donc incomplets : il existerait des vérités hors de portée de toute démonstration. Il faudrait alors quelque chose, ou quelqu'un, au-delà du système pour les fonder. Ce serait Dieu.",
+  "cible": "L'affirmation que les théorèmes d'incomplétude prouvent Dieu ou l'appuient",
+  "reponse": "Le théorème parle de systèmes d'axiomes capables de faire de l'arithmétique, cohérents et dont un programme peut dresser la liste des théorèmes. L'univers n'est pas un tel système. Une phrase non démontrable dans un système peut l'être dans un autre, plus fort, qui n'a rien de divin : il suffit d'ajouter un axiome. Le théorème ne dit donc ni qu'il existe des vérités hors de toute preuve, ni qu'un esprit doit les fonder.",
+  "replique": "On peut dire plus modestement que le théorème ruine l'espoir d'un système unique qui prouverait toutes les vérités mathématiques. Cela invite à l'humilité, et certains y voient un appui à l'idée que la vérité dépasse nos règles. Mais cette idée est compatible avec Dieu comme avec l'athéisme : elle ne plaide pour aucun des deux."
+ },
+ {
+  "code": "B042",
+  "titre": "Jéricho et Aï n'étaient plus des villes quand Josué les aurait prises",
+  "argument": "Josué 1 à 12 raconte une conquête rapide de Canaan. À Jéricho, le carbone 14 (une méthode de datation) place la destruction à la fin du XVIIe ou au XVIe siècle av. J.-C., bien avant Josué. À Aï, les fouilles n'ont trouvé aucune occupation à l'époque voulue. Sur 31 villes que Josué dit conquises, une seule, Béthel, correspond aux fouilles.",
+  "cible": "Le récit de Josué comme compte rendu exact d'une conquête militaire rapide",
+  "reponse": "La Bible nuance elle-même ce tableau : Josué 10 dit qu'Hébron et Debir n'ont laissé aucun survivant, or Josué 15 et Juges 1 racontent qu'il faut encore les prendre. On peut donc y voir un style de victoire volontairement exagéré, courant dans l'Antiquité. Une minorité de chercheurs date la chute de Jéricho vers 1400 av. J.-C., et d'autres cherchent Aï ailleurs. La stèle de Mérenptah confirme au moins un « Israël » en Canaan à la fin du XIIIe siècle.",
+  "replique": "L'exagération explique les mots, pas l'absence de villes à prendre. Le carbone 14 exclut une destruction vers 1400, et le défenseur de cette date admet que la mesure ne tranche pas pour lui. La Commission biblique pontificale, organe catholique, écrit elle-même que ces pages ne se présentent pas comme des récits historiques."
+ },
+ {
+  "code": "B043",
+  "titre": "Les prophètes étaient peut-être épileptiques",
+  "argument": "Certaines crises d’épilepsie du lobe temporal, une zone située sur le côté du cerveau, s’accompagnent d’extase, de voix et du sentiment d’une présence divine. Des récits fondateurs y ressemblent : Paul tombe, voit une lumière, entend une voix et reste aveugle trois jours. Si un trouble du cerveau suffit à produire cela, Dieu n’est plus nécessaire pour expliquer les révélations.",
+  "cible": "L’origine divine des visions fondatrices",
+  "reponse": "Ces expériences sont rares : une revue de la littérature les trouve pendant la crise chez 0,4 % à 3,1 % des patients atteints d’épilepsie partielle, celle qui part d’une seule zone du cerveau. Un diagnostic posé à vingt siècles de distance, sur un court récit, ne peut pas être vérifié. Et toute expérience, vraie ou fausse, passe par un état du cerveau : voir une pomme aussi. Trouver la zone active ne dit donc pas s’il y a quelque chose en face.",
+  "replique": "La comparaison avec la pomme a une limite : les autres peuvent toucher la pomme. Quand une vision n’a pas de contrôle extérieur, et que l’on connaît des causes naturelles capables de produire la même chose, l’explication naturelle garde un avantage. On ne peut pas la prouver pour Paul, mais on ne peut pas non plus l’écarter."
+ },
+ {
+  "code": "B044",
+  "titre": "L’explosion cambrienne est trop brusque pour l’évolution",
+  "argument": "Il y a environ 530 millions d’années, la plupart des grands plans d’organisation des animaux apparaissent presque en même temps dans les fossiles. On ne trouve pas avant eux la longue suite de formes intermédiaires attendue. De nouveaux corps demandent beaucoup d’information génétique nouvelle, en peu de temps. Une intelligence l’explique mieux que des mutations au hasard.",
+  "cible": "Un concepteur intervenant dans l’histoire de la vie",
+  "reponse": "La rapidité a été mesurée chez les arthropodes, le groupe animal le plus varié. Leurs formes ont évolué environ 4 fois plus vite, et leurs gènes environ 5,5 fois plus vite, que pendant la suite de l’histoire animale. Les auteurs jugent ces vitesses compatibles avec la sélection naturelle, même si l’on resserre tout dans le Cambrien. « Brusque » se compte ici en millions d’années. Une cause encore discutée n’est pas une cause surnaturelle.",
+  "replique": "Les mêmes auteurs reconnaissent que l’événement est inhabituel, car de nombreuses lignées ont accéléré ensemble. Mesurer une vitesse ne dit pas d’où viennent les nouveaux plans du corps. La question de la cause de l’explosion reste ouverte entre spécialistes."
+ },
+ {
+  "code": "B045",
+  "titre": "Un malheur personnel n’ajoute pas de raison nouvelle contre Dieu",
+  "argument": "Des gens cessent de croire quand un proche meurt. Or ils savaient déjà que des enfants meurent chaque jour et que des innocents sont torturés. Si la souffrance compte contre Dieu, elle comptait avant ; si elle ne suffisait pas, un cas de plus ne change pas le dossier. C. S. Lewis se pose la question après la mort de sa femme : quel fait nouveau cette mort apporte-t-elle ? Aucun, répond-il, car il savait que ces choses arrivent et il croyait en avoir tenu compte. Ce qui a changé, c’est sa douleur, pas ses raisons.",
+  "cible": "Le passage de « ce malheur m’est arrivé » à « j’ai une raison nouvelle de ne plus croire », chez quelqu’un qui connaissait déjà les maux du monde",
+  "reponse": "L’argument ne protège pas Dieu : il dit que l’objection valait déjà avant. Ensuite, vivre une chose apprend parfois ce que l’on savait seulement de loin. Des philosophes parlent d’expérience transformatrice : même attendue, la mort d’un être très proche ne se laisse pas imaginer d’avance. Celui qui découvre le poids réel du mal peut donc corriger un jugement fait trop vite. Lewis l’admet presque : s’il s’effondre, dit-il, c’est qu’il n’avait pas vraiment pris au sérieux la peine des autres. Enfin, pour celui qui croyait que Dieu protège du malheur ceux qui le prient, c’est bien un fait nouveau.",
+  "replique": "Mieux sentir le poids d’un mal n’ajoute pas un mal au monde : cela montre qu’on avait mal jugé, pas que le dossier a changé. La douleur peut aussi tromper : Lewis se demande pourquoi les pensées d’un homme assommé par le chagrin seraient les plus fiables. Et la règle vaut dans les deux sens : une guérison dans ma famille ne pèse pas plus que les autres en faveur de Dieu. L’argument invite à juger avec tous les cas, pas seulement avec le sien. Il ne dit pas quelle est la réponse, et il ne devrait jamais servir à faire taire quelqu’un qui souffre."
+ },
+ {
+  "code": "B046",
+  "titre": "Les croyants ne sont pas meilleurs que les autres",
+  "argument": "Dans 34 pays sondés, 45 % des gens (médiane) disent qu'il faut croire en Dieu pour être moral. Les mesures ne suivent pas. Une synthèse de 237 échantillons (811 663 personnes) trouve un lien de 0,06, sur une échelle qui va jusqu'à 1, entre la religion et les bonnes actions réellement observées. Traduit grossièrement : entre une personne plus religieuse et une moins religieuse prises au hasard, la première fait mieux environ 53 fois sur 100. On peut donc être bon sans croire.",
+  "cible": "L'idée qu'il faut croire en Dieu pour bien se conduire, pas l'existence de Dieu",
+  "reponse": "Le lien est faible, mais il est positif : ces données ne disent pas non plus que la religion rend pire. Il monte à 0,15 quand les gens décrivent eux-mêmes leur conduite, et les petits jeux de laboratoire captent peut-être mal la vie réelle. Le christianisme n'a d'ailleurs jamais dit que ses fidèles étaient meilleurs que les autres. Il se présente plutôt comme un remède pour des gens qui vont mal.",
+  "replique": "Rien de cela ne sauve l'idée visée : les non-croyants se conduisent à très peu près aussi bien. L'écart entre ce que les plus religieux disent d'eux et ce qu'ils font peut aussi venir d'une image flatteuse de soi, piste que les auteurs retiennent. Si la foi transforme les gens, l'effet moyen est trop petit pour servir de signe de Dieu."
+ },
+ {
+  "code": "B047",
+  "titre": "Un Dieu bienveillant aurait donné des conseils qui sauvent des vies",
+  "argument": "Pendant presque toute l’histoire, environ un enfant sur deux est mort avant l’âge adulte. Un Dieu qui sait tout connaissait les microbes. Quelques phrases auraient suffi, sans aucune théorie : faites bouillir l’eau, lavez-vous les mains avant de toucher une plaie ou une femme qui accouche. Les livres saints règlent en détail les sacrifices, ou la cuisson d’un chevreau, mais ne disent pas cela. C’est ce qu’on attend d’auteurs qui savaient seulement ce que l’on savait à leur époque.",
+  "cible": "Un Dieu bon qui sait tout, présenté comme l’auteur d’un livre saint",
+  "reponse": "Ces livres ne sont pas muets. La Bible demande d’enterrer ses excréments hors du camp (Deutéronome 23), de se laver après certains écoulements du corps (Lévitique 15) et d’isoler des malades de la peau (Lévitique 13). Une parole de Mahomet interdit d’entrer dans un pays touché par la peste, ou d’en sortir. Ils ne se présentent pas non plus comme des traités de médecine : ils parlent de Dieu, du bien et du pardon. Et un monde où les humains cherchent, découvrent et se soignent les uns les autres a aussi sa valeur.",
+  "replique": "Ces règles visent d’abord la pureté : le Deutéronome donne pour raison que l’Éternel marche au milieu du camp. Elles aident parfois, sans dire pourquoi ni aller à l’essentiel. Quand on reproche à ses disciples de manger sans se laver les mains, Jésus répond sur le cœur, sans un mot sur la santé (Marc 7). « Ce n’est pas le sujet » explique un silence sur les étoiles, moins bien un silence qui coûte des enfants. Et laisser découvrir, c’est laisser mourir ceux d’avant : le médecin Semmelweis n’impose le lavage des mains à Vienne qu’en 1847."
+ },
+ {
+  "code": "B048",
+  "titre": "Le bien viendrait de Dieu, et le mal seulement de moi",
+  "argument": "En 529, le concile d’Orange déclare que l’homme n’a en propre que le mensonge et le péché, et que Dieu est à l’œuvre chaque fois que nous faisons le bien. On lit aussi dans le Coran que le bien vient de Dieu, et le mal de soi-même (4.79). C’est tenir deux comptes différents. Si c’est Dieu qui agit quand j’agis bien, je n’y suis pour rien ; mais alors, quand j’agis mal, c’est qu’il n’a pas agi. Je suis l’auteur des deux, ou d’aucun. Être un instrument pour le bien et un coupable pour le mal n’est pas juste.",
+  "cible": "La doctrine qui attribue à Dieu seul le bien que je fais, et à moi seul le mal",
+  "reponse": "Beaucoup de croyants ne disent pas que l’homme n’a aucune part au bien. Pour le Catéchisme catholique (§ 2008), il collabore librement, et le mérite revient à la grâce d’abord, au fidèle ensuite. Dans le Coran, le verset précédent dit que tout vient de Dieu (4.78). La différence de traitement se défend aussi. Pour Thomas d’Aquin, Dieu donne tout ce qu’il y a de réel dans un acte, et le défaut vient de nous : une jambe tordue fait boiter, ce n’est pas la faute de la force qui fait marcher. Et Susan Wolf conteste que la louange et le blâme demandent les mêmes capacités.",
+  "replique": "La collaboration répond en changeant la doctrine visée. Avec l’image de la jambe, il reste à dire pourquoi elle est tordue, et pourquoi Dieu ne la redresse pas. Thomas l’admet : Dieu ne donne pas à certains une aide qui leur aurait évité le péché. Si cette aide suffit à rendre bon et qu’elle manque à quelqu’un, sa faute dépend aussi de ce manque. Le croyant répondra que Dieu ne doit cette aide à personne. L’incroyant demandera pourquoi la refuser quand on aime."
+ },
+ {
+  "code": "B049",
+  "titre": "Dans la Genèse, les eaux sont déjà là avant la première parole",
+  "argument": "Au verset 2, avant que Dieu dise un mot, il y a déjà une terre informe, un abîme et des eaux. Le texte ne dit jamais « que les eaux soient ». Le verset 1 peut se lire « Quand Dieu commença à créer… » : c’est le choix d’une grande traduction savante, la NRSVue, et Rachi, commentateur juif du Moyen Âge, l’expliquait déjà ainsi. Dieu mettrait alors en ordre une matière déjà là. Des croyants anciens l’ont compris de cette façon : la Sagesse (11.17) parle d’une matière sans forme, et Justin, chrétien du IIe siècle, dit que Dieu en a tiré le monde.",
+  "cible": "L’idée que Genèse 1 enseigne une création de toutes choses à partir de rien",
+  "reponse": "« Au commencement, Dieu créa le ciel et la terre » peut aussi être la première action, eaux comprises : la vieille traduction grecque lit une phrase complète, et la NET Bible fait ce choix. Rabban Gamliel répondait au philosophe que d’autres versets disent créés l’obscurité, les eaux et l’abîme (Isaïe 45, Psaume 148, Proverbes 8). Enfin, ne pas dire d’où vient une chose n’est pas dire qu’elle existait depuis toujours. Rachi lui-même en conclut seulement que le texte ne donne pas l’ordre de la création.",
+  "replique": "Aller chercher la réponse dans d’autres livres montre que la Genèse ne la donne pas clairement. La lecture par « quand » a de solides appuis dans la grammaire de l’hébreu, et les traductions savantes se partagent. Que Dieu ait tout créé de rien peut être vrai. C’est alors une doctrine tirée de l’ensemble de la Bible et de la réflexion, pas le sens évident de sa première page. Cela ne dit rien contre l’existence de Dieu."
+ },
+ {
+  "code": "B050",
+  "titre": "Le karma : la souffrance est la suite de nos actes, pas une décision de Dieu",
+  "argument": "Pourquoi l’un naît-il dans la misère et l’autre dans l’abondance ? Si Dieu en décide sans raison, il est injuste. Les Brahma-sutras, texte de base d’une grande tradition hindoue, répondent qu’il tient compte de ce que chacun a fait, dans cette vie et dans les précédentes. Il est comme la pluie, qui aide chaque graine à pousser selon sa nature. Et il n’y a pas eu de première vie où Dieu aurait distribué des chances inégales, car la série des vies n’a pas de commencement. Nos malheurs sont donc la suite de nos actes. Dieu n’est ni partial ni cruel.",
+  "cible": "L’injustice et la cruauté reprochées à Dieu devant des souffrances inégales",
+  "reponse": "Le philosophe Whitley Kaufman a réuni les difficultés. Personne ne se souvient de la faute, et une peine dont on ignore la raison n’apprend rien. Certaines souffrances semblent sans proportion avec une faute imaginable. Chaque vie renvoie à la précédente, et l’explication recule sans fin. Rien ne permet de vérifier l’idée. On risque aussi de juger les victimes coupables. Dieu n’est pas non plus mis hors de cause : dans ce texte, c’est lui qui donne à chacun son sort, et l’on peut demander pourquoi il a voulu une telle loi. Un discours attribué au Bouddha critique d’ailleurs ceux qui expliquent tout ce que l’on ressent par les actes passés ; il cite aussi la maladie, les saisons et les mauvais traitements.",
+  "replique": "Des philosophes ont répondu. Un criminel qui perd la mémoire reste coupable : l’oubli gêne la leçon, pas la justice, dit Ricardo Silvestre. Il ajoute que la règle « telle faute, telle peine identique » n’est pas celle des traditions indiennes. Celles-ci, notent Chadha et Trakakis, offrent aussi des moyens d’alléger le poids des actes passés. Une loi appliquée à tous de la même façon n’est pas de la cruauté. Le traducteur du discours bouddhique précise que le karma peut agir à travers ces causes ordinaires. Et croire au karma n’interdit pas d’aider : refuser son aide serait un acte de plus, avec ses suites. Reste que tout dépend de vies passées que l’on n’a pas établies."
+ },
+ {
+  "code": "B051",
+  "titre": "Si Dieu est possible, alors il existe",
+  "argument": "Dieu est défini comme un être de grandeur maximale : s'il existe, il existe dans tous les mondes possibles, c'est-à-dire dans toutes les façons dont la réalité aurait pu être. Or il semble possible qu'un tel être existe, car l'idée ne contient pas de contradiction visible. En logique S5, une logique courante du possible et du nécessaire, ce qui est peut-être nécessaire est nécessaire. Donc Dieu existe, et il ne pouvait pas ne pas exister.",
+  "cible": "Existence nécessaire d'un être parfait",
+  "reponse": "La déduction est valide, et elle a été contrôlée par ordinateur dans ce coffre. Mais l'argument inverse est tout aussi valide : « il est possible que Dieu n'existe pas », avec la même définition, donne « Dieu est impossible ». Les deux prémisses de possibilité ne peuvent pas être vraies ensemble, et la logique ne dit pas laquelle choisir. Sans raison indépendante de préférer la première, l'argument ne convainc que ceux qui acceptent déjà la conclusion.",
+  "replique": "Des défenseurs cherchent cette raison indépendante, appelée brise-symétrie. Ils soutiennent par exemple que des perfections pures ne peuvent pas se contredire, ou qu'un être nécessaire est possible parce qu'il pourrait expliquer le monde. D'autres sont plus modestes : l'argument montrerait qu'il est raisonnable de croire en Dieu, pas que tout le monde y est obligé."
+ }
+]

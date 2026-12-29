@@ -8,18 +8,20 @@
  *   node _agents/scripts/dossier.mjs bilan                     calcule les verdicts finaux et les statistiques
  *   node _agents/scripts/dossier.mjs fiches                    écrit les fiches, la liste publique et les tableaux du README
  *
- * Données : _agents/scripts/dossier/{arguments,juge_1,juge_2}.json. Juge 1 : Claude. Juge 2 : champ « juge »,
- * « codex » par défaut, « claude » pour les entrées notées par un second Claude.
+ * Données : _agents/scripts/dossier/{arguments,juge_1,juge_2}.json. Juge 1 : Claude. Juge 2 : Codex.
+ * archive_juge_2_claude.json : 75 anciens avis d'un second Claude, remplacés par ceux de Codex le 2026-12-29.
+ * Versions 2 et tentatives de réfutation (T-13) : data/revisions/, lues par revisions.mjs.
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { bilan as bilanRevisions, page as pageRevisions } from './revisions.mjs';
 
 const racine = fileURLToPath(new URL('../../', import.meta.url));
 const donnees = resolve(racine, '_agents/scripts/dossier');
 const sortie = resolve(racine, '01_Epistemologie_et_Limites/Dossier_Dieu');
 // Date de la dernière modification des données, à changer à la main : les fiches restent identiques d'un jour à l'autre.
-const JOUR = '2026-12-28';
+const JOUR = '2026-12-29';
 const lire = f => JSON.parse(readFileSync(f, 'utf8').replace(/^\uFEFF/, ''));
 const ecrire = (f, o) => writeFileSync(f, JSON.stringify(o, null, 1) + '\n');
 
@@ -38,11 +40,40 @@ export const LOTS = {
   A7: { sens: 'contre', titre: 'Morale, méthode et critique de la religion', fiche: 'Objections_Morale_et_Methode', ids: ['O', 151, 175], src: [310, 334] },
   A8: { sens: 'pour', titre: 'Arguments philosophiques pour Dieu', fiche: 'Preuves_Philosophiques', ids: ['P', 1, 25], src: [335, 359] },
   A9: { sens: 'pour', titre: 'Arguments scientifiques et historiques pour Dieu', fiche: 'Preuves_Scientifiques_et_Historiques', ids: ['P', 26, 50], src: [360, 384] },
+  // T-10 : arguments relevés dans des vidéos et absents des 225 premières entrées.
+  A10: { sens: 'contre', titre: 'Objections entendues en ligne', fiche: 'Objections_Entendues_en_Ligne', ids: ['O', 176, 188], src: [2700, 2749] },
+  A11: { sens: 'pour', titre: 'Arguments pour Dieu entendus en ligne', fiche: 'Preuves_Entendues_en_Ligne', ids: ['P', 51, 63], src: [2750, 2799] },
+  // T-13 : quatre sujets restés en « doute » au tri de T-10, et des pistes nouvelles. Les versions 2 utilisent S-3001 à S-3699.
+  A12: { sens: 'contre', titre: 'Objections nouvelles', fiche: 'Objections_Nouvelles', ids: ['O', 189, 196], src: [3700, 3749] },
+  A13: { sens: 'pour', titre: 'Arguments nouveaux pour Dieu', fiche: 'Preuves_Nouvelles', ids: ['P', 64, 71], src: [3750, 3799] },
 };
 
 const numero = id => Number(id.slice(2));
 const registreIds = () => new Set([...readFileSync(resolve(racine, '04_Sources_et_References.md'), 'utf8')
-  .matchAll(/^\| (S-\d{3}) \|/gm)].map(m => m[1]));
+  .matchAll(/^\| (S-\d{3,4}) \|/gm)].map(m => m[1]));
+
+/** T-10 : où un argument a été entendu, et les passages traduits qui le concernent. Le texte jugé n'est pas modifié. */
+function renvois() {
+  const lireSi = f => existsSync(resolve(racine, f)) ? lire(resolve(racine, f)) : null;
+  const tri = lireSi('data/tri.json');
+  const carte = new Map();
+  if (!tri) return carte;
+  const mettre = (id, cle, texte) => { const c = carte.get(id) ?? { videos: [], passages: [], affirmations: [] }; if (!c[cle].includes(texte)) c[cle].push(texte); carte.set(id, c); };
+  const videos = new Map();
+  const minute = id => {
+    const v = id.slice(0, 4);
+    if (!videos.has(v)) videos.set(v, lire(resolve(racine, 'data/videos', v + '.json')));
+    const { url, arguments: l } = videos.get(v);
+    const m = l.find(a => a.id === id).minute;
+    return `[${v} à ${m}](${url}&t=${m.split(':').reduce((s, n) => s * 60 + Number(n), 0)}s)`;
+  };
+  for (const a of tri.arguments) for (const e of a.renvoi ?? []) mettre(e, 'videos', minute(a.id));
+  for (const g of tri.groupes) if (g.entree) for (const m of g.membres) mettre(g.entree, 'videos', minute(m));
+  const dossier = d => existsSync(resolve(racine, d)) ? readdirSync(resolve(racine, d)).filter(f => f.endsWith('.json')).sort().map(f => lire(resolve(racine, d, f))) : [];
+  for (const g of dossier('data/traductions')) for (const p of g.passages) for (const e of p.entrees ?? []) mettre(e, 'passages', `${p.id} (${p.reference})`);
+  for (const f of dossier('data/affirmations')) for (const e of f.entrees ?? []) mettre(e, 'affirmations', `${f.id} (${f.affirmation})`);
+  return carte;
+}
 
 function verifier(fichier) {
   const lot = lire(fichier);
@@ -53,7 +84,7 @@ function verifier(fichier) {
   const nouvelles = new Set();
   for (const s of lot.sources ?? []) {
     const n = numero(s.id ?? 'S-0');
-    if (!/^S-\d{3}$/.test(s.id ?? '') || n < cadre.src[0] || n > cadre.src[1]) erreurs.push(s.id + ' hors de la plage du lot');
+    if (!/^S-\d{3,4}$/.test(s.id ?? '') || n < cadre.src[0] || n > cadre.src[1]) erreurs.push(s.id + ' hors de la plage du lot');
     if (nouvelles.has(s.id)) erreurs.push(s.id + ' en double');
     nouvelles.add(s.id);
     if (!['verifie', 'a_verifier'].includes(s.statut)) erreurs.push(s.id + ' statut invalide');
@@ -78,7 +109,7 @@ function verifier(fichier) {
       citees.add(s);
       if (!connues.has(s) && !nouvelles.has(s)) erreurs.push(e.id + ' cite ' + s + ', absente du registre et du lot');
     }
-    for (const k of TEXTES) if (/\bS-\d{3}\b/.test(e[k] ?? '')) erreurs.push(e.id + ' : mettre les identifiants dans « sources », pas dans ' + k);
+    for (const k of TEXTES) if (/\bS-\d{3,4}\b/.test(e[k] ?? '')) erreurs.push(e.id + ' : mettre les identifiants dans « sources », pas dans ' + k);
   }
   for (const s of nouvelles) if (!citees.has(s)) erreurs.push(s + ' jamais citée');
   return erreurs;
@@ -141,11 +172,14 @@ function kappa(paires) {
 function bilan() {
   const args = lire(resolve(donnees, 'arguments.json'));
   const [j1, j2] = ['juge_1.json', 'juge_2.json'].map(f => new Map(lire(resolve(donnees, f)).map(j => [j.id, j])));
+  const revisions = new Map(bilanRevisions().entrees.map(e => [e.id, e]));
   const lignes = args.map(e => {
     const a = j1.get(e.id), b = j2.get(e.id);
     // Sans second juge, le verdict du premier est provisoire et compté à part.
     const verdict = a && b ? trancher(a.verdict, b.verdict) : (a ?? b)?.verdict ?? 'attente';
-    return { ...e, juge_1: a ?? b, juge_2: a ? b : undefined, provisoire: !(a && b), verdict };
+    // Le verdict en vigueur est celui de la dernière version jugée par Claude et par Codex.
+    const revision = revisions.get(e.id);
+    return { ...e, juge_1: a ?? b, juge_2: a ? b : undefined, provisoire: !(a && b), verdict, revision, en_vigueur: revision?.verdict ?? verdict };
   });
   const compter = (l, f) => Object.fromEntries([...VERDICTS, 'litige'].map(v => [v, l.filter(e => f(e) === v).length]));
   const stats = {};
@@ -170,6 +204,7 @@ function bilan() {
     const l = parJuge(nom);
     if (l.length) stats['second_juge_' + nom] = { total: l.length, ...kappa(l.map(e => [e.juge_1.verdict, e.juge_2.verdict])) };
   }
+  stats.en_vigueur = Object.fromEntries(['contre', 'pour'].map(s => [s, compter(lignes.filter(e => e.sens === s), e => e.en_vigueur)]));
   stats.par_lot = Object.fromEntries(Object.keys(LOTS).map(k => [k, compter(lignes.filter(e => e.lot === k), e => e.verdict)]));
   return { lignes, stats };
 }
@@ -181,8 +216,28 @@ const ETIQUETTE = {
 
 const suffixe = e => e.provisoire && e.juge_1 ? ' (provisoire)' : '';
 
+const CONSTAT = { exact: 'exact', imprecis: 'imprécis', faux: 'faux', non_verifiable: 'non vérifiable' };
+
+/** Ce qui a été tenté sur une entrée (T-13), et la version 2 si elle a été jugée. */
+function version2(e, c) {
+  const r = e.revision;
+  if (!r) return [];
+  const nom = c.sens === 'contre' ? 'Réponse' : 'Critique';
+  return [`### ${e.id}, version 2 (lot ${r.lot})`, '',
+    r.verdict ? `**Verdict en vigueur :** ${ETIQUETTE[r.verdict]} (Claude : ${ETIQUETTE[r.claude.verdict].toLowerCase()} ; Codex : ${ETIQUETTE[r.codex.verdict].toLowerCase()}). ${r.change ? 'Il change' : 'Il ne change pas'}.` : '**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.', '',
+    `- **Résumé de la tentative :** ${r.resume}`,
+    ...(r.argument ? [`- **Argument corrigé :** ${r.argument}`] : []),
+    `- **${nom}, version 2 :** ${r.reponse}`, `- **Réplique, version 2 :** ${r.replique}`,
+    `- **Attaque tentée :** ${r.attaque}`, `- **Défense tentée :** ${r.defense}`,
+    ...((r.controles ?? []).length ? [`- **Faits contrôlés :** ${r.controles.map(k => `${k.phrase_juste ?? k.fait} [${CONSTAT[k.constat]}]`).join(' ; ')}`] : []),
+    ...(r.claude ? [`- **Motif de Claude :** ${r.claude.motif}`] : []), ...(r.codex ? [`- **Motif de Codex :** ${r.codex.motif}`] : []),
+    ...((r.sources ?? []).length ? [`- **Sources ajoutées :** ${r.sources.join(', ')}`] : []), ''];
+}
+
 function fiches() {
   const { lignes } = bilan();
+  const carte = renvois();
+  const archive = new Map((existsSync(resolve(donnees, 'archive_juge_2_claude.json')) ? lire(resolve(donnees, 'archive_juge_2_claude.json')) : []).map(j => [j.id, j]));
   mkdirSync(sortie, { recursive: true });
   for (const [k, c] of Object.entries(LOTS)) {
     const l = lignes.filter(e => e.lot === k);
@@ -193,21 +248,26 @@ function fiches() {
       `tags: [recherche, dieu, dossier, ${c.sens}]`, '---', '', `# ${c.titre}`, '',
       `${l.length} ${nom}s **${c.sens} Dieu**. Règles et bilan : [[Dossier_Dieu_Bilan]]. Fiche écrite par \`dossier.mjs\` : corriger les données, pas ce fichier.`, '',
       `| Réf. | ${c.sens === 'contre' ? 'Objection' : 'Argument'} | Verdict |`, '| :--- | :--- | :--- |',
-      ...l.map(e => `| ${e.id} | ${e.titre} | ${ETIQUETTE[e.verdict]}${suffixe(e)} |`), ''];
+      ...l.map(e => `| ${e.id} | ${e.titre} | ${ETIQUETTE[e.en_vigueur]}${suffixe(e)}${e.revision?.verdict ? ' (version 2)' : ''} |`), ''];
     for (const e of l) {
       texte.push(`## ${e.id} ${e.titre}`, '',
         !e.juge_1 ? '**Pas encore jugé**' : e.provisoire ? `**Verdict provisoire :** ${ETIQUETTE[e.verdict]} (un seul juge)`
-          : `**Verdict :** ${ETIQUETTE[e.verdict]} (juge 1, Claude : ${ETIQUETTE[e.juge_1.verdict].toLowerCase()} ; juge 2, ${(e.juge_2.juge ?? 'codex') === 'codex' ? 'Codex' : 'autre Claude'} : ${ETIQUETTE[e.juge_2.verdict].toLowerCase()})`, '',
+          : `**Verdict${e.revision?.verdict ? ' de la version 1' : ''} :** ${ETIQUETTE[e.verdict]} (juge 1, Claude : ${ETIQUETTE[e.juge_1.verdict].toLowerCase()} ; juge 2, ${(e.juge_2.juge ?? 'codex') === 'codex' ? 'Codex' : 'autre Claude'} : ${ETIQUETTE[e.juge_2.verdict].toLowerCase()})`, '',
         `- **Vise :** ${e.cible}`, `- **L'${nom}** (${e.defenseur}) : ${e.argument}`,
         `- **${c.sens === 'contre' ? 'Réponse' : 'Critique'}** (${e.natures.join(', ').replaceAll('_', ' ')}) : ${e.reponse}`,
         `- **Réplique :** ${e.replique}`, `- **Ce qui changerait le verdict :** ${e.changerait}`,
         ...(e.juge_1 ? [`- **Motif du juge 1 :** ${e.juge_1.motif}`] : []), ...(e.provisoire ? [] : [`- **Motif du juge 2 :** ${e.juge_2.motif}`]),
-        `- **Sources :** ${e.sources.join(', ')}`, '');
+        ...(archive.has(e.id) ? [`- **Ancien avis d'un second Claude, remplacé par Codex :** ${ETIQUETTE[archive.get(e.id).verdict].toLowerCase()}. ${archive.get(e.id).motif}`] : []),
+        ...(carte.get(e.id)?.videos.length ? [`- **Entendu dans :** ${carte.get(e.id).videos.join(', ')}`] : []),
+        ...(carte.get(e.id)?.passages.length ? [`- **Textes traduits depuis un témoin ancien :** ${carte.get(e.id).passages.join(' ; ')}. Voir [[Traductions_Passages]]`] : []),
+        ...(carte.get(e.id)?.affirmations.length ? [`- **Affirmations remontées à leur origine :** ${carte.get(e.id).affirmations.join(' ; ')}. Voir [[Corpus_Affirmations]]`] : []),
+        `- **Sources :** ${e.sources.join(', ')}`, '', ...version2(e, c));
     }
     texte.push('## Liens du coffre', '- [[00_INDEX]]', '- [[Dossier_Dieu_Bilan]]', '- [[04_Sources_et_References]]', '');
     writeFileSync(resolve(sortie, c.fiche + '.md'), texte.join('\n'));
   }
   pagesPubliques(lignes);
+  pageRevisions();
   console.log('Fiches et pages publiques écrites.');
 }
 
@@ -218,7 +278,7 @@ const DEBUT = '<!-- bilan : tableau écrit par dossier.mjs, ne pas modifier -->'
 
 function pagesPubliques(lignes) {
   const colonnes = ['refute', 'affaibli', 'ouvert', 'tient', 'litige'];
-  const rang = (titre, l) => `| ${titre} | ${colonnes.map(v => l.filter(e => e.verdict === v).length).join(' | ')} | ${l.filter(e => e.juge_1).length} |`;
+  const rang = (titre, l) => `| ${titre} | ${colonnes.map(v => l.filter(e => e.en_vigueur === v).length).join(' | ')} | ${l.filter(e => e.juge_1).length} |`;
   const tableau = [DEBUT, '', '| | Réfuté | Affaibli | Ouvert | Tient | Juges en désaccord | Total |',
     '| :--- | ---: | ---: | ---: | ---: | ---: | ---: |',
     rang('Objections **contre** Dieu', lignes.filter(e => e.sens === 'contre')),
@@ -231,7 +291,7 @@ function pagesPubliques(lignes) {
     writeFileSync(chemin, texte.slice(0, a) + tableau + texte.slice(b + FIN.length));
   }
   const page = ['# Tous les arguments, sur une page', '',
-    `${lignes.length} arguments, une ligne chacun. Cliquez sur un titre pour lire l'argument, la réponse, la réplique, l'avis des deux juges et les sources.`, '',
+    `${lignes.length} arguments, une ligne chacun${lignes.some(e => !e.juge_1) ? `, dont ${lignes.filter(e => !e.juge_1).length} pas encore jugés` : ''}. Cliquez sur un titre pour lire l'argument, la réponse, la réplique, l'avis des deux juges et les sources.`, '',
     '**Réfuté** : une erreur démontrable. **Affaibli** : ne prouve pas tout ce qu\'il annonce. **Ouvert** : chaque camp peut raisonnablement garder sa position. **Tient** : pas de bonne réponse connue, contre la cible précise de l\'argument.', '',
     'Page écrite automatiquement. Pour comprendre la méthode : [Comprendre le projet](Comprendre.md).', ''];
   for (const [k, c] of Object.entries(LOTS)) {
@@ -239,7 +299,7 @@ function pagesPubliques(lignes) {
     if (!l.length) continue;
     page.push(`## ${c.sens === 'contre' ? 'Contre Dieu' : 'Pour Dieu'} : ${c.titre}`, '', '| Réf. | Argument | Ce qu\'il vise | Verdict |', '| :--- | :--- | :--- | :--- |');
     for (const e of l) {
-      page.push(`| ${e.id} | [${e.titre}](../01_Epistemologie_et_Limites/Dossier_Dieu/${c.fiche}.md#${ancre(e.id + ' ' + e.titre)}) | ${e.cible} | ${ETIQUETTE[e.verdict]}${suffixe(e)} |`);
+      page.push(`| ${e.id} | [${e.titre}](../01_Epistemologie_et_Limites/Dossier_Dieu/${c.fiche}.md#${ancre(e.id + ' ' + e.titre)}) | ${e.cible} | ${ETIQUETTE[e.en_vigueur]}${suffixe(e)} |`);
     }
     page.push('');
   }

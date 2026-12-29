@@ -1,0 +1,226 @@
+{
+ "id": "F-14",
+ "affirmation": "La Lune a été fendue du temps de Mahomet",
+ "traditions": "Islam ; légende du Kerala ; critique musulmane et critique scientifique",
+ "entrees": [
+  "O-032",
+  "O-146",
+  "O-147",
+  "O-153",
+  "P-049"
+ ],
+ "videos": [],
+ "resume": "Le Coran dit en une phrase que « la Lune s'est fendue ». Tout le reste vient du même milieu, la première communauté musulmane : une origine indépendante, pas davantage. Parmi les hadiths, un seul homme, Ibn Mas'ud, dit clairement avoir vu, dans une chaîne jugée solide. Anas et Ibn Abbas, souvent comptés comme témoins, avaient environ cinq ans ou n'étaient pas nés : des savants musulmans le disent eux-mêmes. Le verset a aussi été lu au futur, comme un signe de la fin des temps. Aucun récit extérieur daté n'a été trouvé pendant ce travail : la « chronique indienne » est un récit musulman du Kerala, bien plus tardif, qu'un savant musulman de la région mettait déjà en doute au XVIe siècle. La page de la NASA sur ce sujet dit qu'aucune donnée ne l'appuie, à l'inverse de ce qui circule. Règle de lecture : une source qui conteste ou qui interprète est notée « partiel », « meme_origine » ou « repetition » et ne compte pas.",
+ "chaine": [
+  {
+   "source": "Coran 54.1-2",
+   "date": "entre 610 et 632",
+   "genre": "recit_rapporte",
+   "tire_de": "Texte de l'époque de Mahomet ; parole de Dieu pour les musulmans",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "« L'Heure approche et la Lune s'est fendue », puis les opposants parlent de magie. Ni lieu, ni date, ni témoin, ni demande de miracle. Le verbe est au passé, mais le contexte est la fin du monde, d'où deux lectures anciennes.",
+   "sources": [
+    "S-2500"
+   ]
+  },
+  {
+   "source": "Hadith d'Ibn Mas'ud : Bukhari 3636 et 3869, Muslim 2800",
+   "date": "mis par écrit vers 846-875, attribué à un fait antérieur à 622",
+   "genre": "temoignage_direct",
+   "tire_de": "Lui-même, selon la chaîne : Ibn Mas'ud, Abu Ma'mar, puis Mujahid ou Ibrahim",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "« La Lune fut fendue alors que nous étions avec le Prophète à Mina » ; une moitié va vers la montagne. Seul témoin oculaire net des deux recueils les plus sûrs. Même milieu que le Coran. Une autre version dit « à La Mecque ».",
+   "sources": [
+    "S-2501",
+    "S-2511"
+   ]
+  },
+  {
+   "source": "Hadith de Jubayr ibn Mut'im : Tirmidhi 3289",
+   "date": "mis par écrit au IXe siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Son fils le tient de lui ; Tirmidhi signale une autre chaîne",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Deux moitiés, chacune sur une montagne ; des opposants parlent de magie. Rachid Rida juge la chaîne faible et note que Jubayr n'était pas encore musulman et ne dit pas avoir vu.",
+   "sources": [
+    "S-2504",
+    "S-2511"
+   ]
+  },
+  {
+   "source": "Hadith d'Ibn Umar : Muslim 2801",
+   "date": "mis par écrit au IXe siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Passe par Mujahid et al-A'mash, comme des versions d'Ibn Mas'ud",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "Même récit. Rachid Rida rapporte que le grand commentateur Ibn Hajar se demandait s'il s'agit bien d'une transmission à part.",
+   "sources": [
+    "S-2504",
+    "S-2511"
+   ]
+  },
+  {
+   "source": "Hadith d’Anas : Bukhari 3637 et 3868, Muslim 2802",
+   "date": "mis par écrit vers 846-875",
+   "genre": "recit_rapporte",
+   "tire_de": "Non dit ; il n'a pas pu voir : il avait dix ans à l'arrivée du Prophète à Médine, et vivait à Médine",
+   "niveau": "origine_inconnue",
+   "camp": "favorable",
+   "dit": "Les Mecquois demandent un signe et le Prophète leur montre la Lune fendue. L'idée d'un miracle fait sur demande vient seulement de ce récit, selon Ibn Hajar cité par Mawdudi. Dans ces deux recueils, toutes les versions passent par Qatada.",
+   "sources": [
+    "S-2502",
+    "S-2505",
+    "S-2510"
+   ]
+  },
+  {
+   "source": "Hadith d'Ibn Abbas : Bukhari 3638, Muslim 2803",
+   "date": "mis par écrit vers 846-875",
+   "genre": "recit_rapporte",
+   "tire_de": "Non dit ; il n'était pas né si le fait date de cinq ans avant l'hégire",
+   "niveau": "origine_inconnue",
+   "camp": "favorable",
+   "dit": "Une phrase : la Lune fut fendue du temps du Prophète. Il avait environ dix ans à la mort de celui-ci. Sa chaîne passe par un petit-neveu d'Ibn Mas'ud.",
+   "sources": [
+    "S-2503",
+    "S-2505",
+    "S-2511"
+   ]
+  },
+  {
+   "source": "Autre version d'Ibn Abbas, chez Tabarani, citée par Ibn Kathir",
+   "date": "Tabarani écrit au Xe siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Non dit ; chaîne différente, par Ikrima",
+   "niveau": "origine_inconnue",
+   "camp": "neutre",
+   "dit": "« La Lune fut éclipsée du temps du Prophète », les gens dirent qu'elle était ensorcelée, puis vint le verset 54.1. Dans cette version, il n'y a pas de Lune fendue, mais une éclipse.",
+   "sources": [
+    "S-2507"
+   ]
+  },
+  {
+   "source": "Sermon de Hudhayfa, dans le commentaire de Tabari",
+   "date": "Tabari écrit vers 900",
+   "genre": "recit_rapporte",
+   "tire_de": "Le verset du Coran, qu’il cite en chaire",
+   "niveau": "repetition",
+   "camp": "favorable",
+   "dit": "Il récite le verset puis dit : « la Lune s'est fendue ». On le présente parfois comme témoin oculaire ; dans ce texte, il ne dit pas avoir vu.",
+   "sources": [
+    "S-2506"
+   ]
+  },
+  {
+   "source": "Ibn Kathir, commentaire du Coran",
+   "date": "XIVe siècle",
+   "genre": "synthese",
+   "tire_de": "Les hadiths ci-dessus",
+   "niveau": "repetition",
+   "camp": "favorable",
+   "dit": "Il affirme que ces hadiths sont transmis en masse et que les savants sont d'accord. Son avis est souvent repris comme une preuve sans discussion possible.",
+   "sources": [
+    "S-2507"
+   ]
+  },
+  {
+   "source": "Lecture au futur : al-Hasan, al-Mawardi, al-Qushayri, cités par Qurtubi",
+   "date": "du VIIIe au XIIIe siècle",
+   "genre": "synthese",
+   "tire_de": "Le même verset",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "La Lune se fendra au Jour dernier. Argument attribué à al-Mawardi : si elle s'était fendue, tout le monde l'aurait vue. Selon Qurtubi, al-Mawardi donnait même cette lecture comme celle de la majorité. L'accord des savants n'était donc pas complet.",
+   "sources": [
+    "S-2509"
+   ]
+  },
+  {
+   "source": "Mawdudi, commentaire du Coran",
+   "date": "XXe siècle",
+   "genre": "synthese",
+   "tire_de": "Le Coran et les hadiths",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "Il tient le fait pour réel, mais comme un signe de la fin des temps, pas comme un miracle fait sur demande. Il dit qu'Anas et Ibn Abbas n'ont pas pu voir. Il s'appuie sur les « histoires du Malabar ».",
+   "sources": [
+    "S-2510"
+   ]
+  },
+  {
+   "source": "Rachid Rida, article de la revue al-Manar",
+   "date": "début du XXe siècle",
+   "genre": "etude",
+   "tire_de": "Les mêmes hadiths, examinés un par un",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Auteur musulman. La transmission en masse est selon lui une affirmation fausse : un seul témoin direct, et des versions qui se contredisent entre Mina et La Mecque. Un fait aussi étrange, un soir de pleine Lune, aurait dû être raconté partout. Il juge non fiable la version où des voyageurs disent l'avoir vue aussi.",
+   "sources": [
+    "S-2511"
+   ]
+  },
+  {
+   "source": "Récit du roi du Kerala (Qissat Shakarwati Farmad) et doute de Zainuddin Makhdum",
+   "date": "tradition datée des XIIe-XIIIe siècles par S. Prange ; doute au XVIe",
+   "genre": "recit_rapporte",
+   "tire_de": "Tradition anonyme de marchands musulmans du Malabar, en arabe",
+   "niveau": "origine_inconnue",
+   "camp": "favorable",
+   "dit": "Le roi Cheraman Perumal se serait converti du temps du Prophète. Ce n'est pas une chronique hindoue ni un registre d'astronomes. Au XVIe siècle, Makhdum, savant musulman de la région, conteste la date et place cette conversion au IXe siècle. D'autres communautés du Kerala, dont des chrétiens, ont aussi réclamé la conversion du même roi.",
+   "sources": [
+    "S-2512"
+   ]
+  },
+  {
+   "source": "NASA, réponse à une question du public et légende de la photo",
+   "date": "2010 et suivantes",
+   "genre": "enquete",
+   "tire_de": "Connaissance géologique de la Lune",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Aucune donnée ne montre que la Lune a été fendue puis recollée. La photo qui circule montre Rima Ariadaeus, une faille d'environ 300 km, comme il en existe d'autres. Elle ne fait pas le tour de la Lune.",
+   "sources": [
+    "S-2513",
+    "S-2514"
+   ]
+  }
+ ],
+ "origines_independantes": 1,
+ "etabli": "La première communauté musulmane a parlé d'une Lune fendue, et le Coran en porte la trace. Un compagnon, Ibn Mas'ud, a très probablement raconté l'avoir vu. Les auteurs musulmans ont débattu du sens du verset et du nombre de témoins.",
+ "non_etabli": "Il n'est pas établi que la Lune se soit fendue. Aucun texte daté d'un autre peuple, aucune trace géologique et aucune publication scientifique ne l'appuie. Une trace était attendue : une Lune pleine en deux morceaux serait visible sur une grande partie de la Terre. Ce manque pèse donc, sans être une démonstration, car le récit parle d'un instant très court. La légende du Kerala et les photos ne sont pas des confirmations. L'explication par une éclipse n'est pas établie non plus.",
+ "explications": [
+  {
+   "explication": "Un miracle réel et bref",
+   "appui": "Le Coran le dit au passé et Ibn Mas'ud dit avoir vu. Dieu, s'il existe, peut agir ainsi, et beaucoup de gens dormaient.",
+   "limite": "Tout repose sur un seul milieu, les versions se contredisent sur le lieu, et rien ne le confirme ailleurs.",
+   "sources": [
+    "S-2500",
+    "S-2501",
+    "S-2511"
+   ]
+  },
+  {
+   "explication": "Une annonce de la fin des temps, lue ensuite comme un fait passé",
+   "appui": "Le verset parle de l'Heure ; des commentateurs anciens le lisaient au futur.",
+   "limite": "Le verset suivant parle de gens qui voient un signe et crient à la magie, ce qui s'accorde mieux avec un événement, selon Mawdudi.",
+   "sources": [
+    "S-2509",
+    "S-2510",
+    "S-2500"
+   ]
+  },
+  {
+   "explication": "Une éclipse de Lune, comprise ou racontée plus tard comme une Lune fendue",
+   "appui": "Une version attribuée à Ibn Abbas parle d'éclipse et cite ce verset. D'après le catalogue de la NASA, une douzaine d'éclipses partielles ou totales ont pu se voir à La Mecque entre 610 et 622 (notre calcul).",
+   "limite": "Les autres versions parlent bien de deux morceaux, et rien ne relie le verset à une éclipse précise. C'est une piste, pas une démonstration.",
+   "sources": [
+    "S-2507",
+    "S-2508"
+   ]
+  }
+ ]
+}

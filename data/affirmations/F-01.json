@@ -1,0 +1,240 @@
+{
+ "id": "F-01",
+ "affirmation": "L'univers a eu un commencement",
+ "traditions": "Judaïsme, christianisme, islam (argument du kalam) ; critique athée ; physique",
+ "entrees": [
+  "O-078",
+  "O-079",
+  "O-080",
+  "O-100",
+  "P-008",
+  "P-009",
+  "P-026",
+  "P-028"
+ ],
+ "videos": [
+  "V-02-a03",
+  "V-02-a04",
+  "V-03-a02",
+  "V-04-a10",
+  "V-04-a16",
+  "V-11-a11",
+  "V-18-a34",
+  "V-18-a51",
+  "V-20-a14"
+ ],
+ "resume": "La phrase a deux sens. Premier sens : notre univers sort d'un état très chaud et très dense, il y a environ 13,8 milliards d'années. Trois séries de mesures séparées le montrent (éloignement des galaxies, lumière fossile, deutérium), et l'âge des plus vieilles étoiles s'accorde avec cela. Second sens : il y a eu un commencement absolu, sans rien avant. Aucune mesure ne l'observe, et tous les raisonnements qui y mènent prolongent une théorie au-delà de ce qui est testé. Le compte porte sur ce second sens : zéro origine indépendante. Règle de lecture : une source qui parle d'un fait voisin, ou qui contredit la phrase, est notée « partiel » et ne compte pas. Les auteurs du théorème de 2003 ne sont pas d'accord entre eux sur la suite : Vilenkin penche pour un commencement, Guth pour un univers éternel.",
+ "chaine": [
+  {
+   "source": "E. Hubble, article sur la distance et la vitesse des galaxies",
+   "date": "1929",
+   "genre": "etude",
+   "tire_de": "Observation propre pour les distances ; vitesses déjà publiées par d'autres",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Plus une galaxie est loin, plus elle semble s'éloigner vite. L'article ne parle pas de commencement. De 1948 aux années 1960, la théorie de l'état stationnaire acceptait l'expansion avec un univers d'âge infini : l'expansion seule ne prouve donc pas un début.",
+   "sources": [
+    "S-2361",
+    "S-501"
+   ]
+  },
+  {
+   "source": "A. Penzias, R. Wilson, lumière fossile",
+   "date": "1965",
+   "genre": "etude",
+   "tire_de": "Observation propre, avec une antenne radio",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Un rayonnement d'environ 3,5 K arrive de toutes les directions. Il a fait abandonner l'état stationnaire et montre une phase chaude et dense. Il ne montre pas un premier instant.",
+   "sources": [
+    "S-2362",
+    "S-501"
+   ]
+  },
+  {
+   "source": "R. Cooke et ses collègues, deutérium d'un gaz très ancien",
+   "date": "2018",
+   "genre": "etude",
+   "tire_de": "Observation propre, avec le télescope Keck",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "La quantité de deutérium s'accorde, à deux écarts-types près, avec celle que prévoit la lumière fossile. Deux méthodes différentes décrivent les mêmes premières minutes. Rien n'est dit de ce qui précède.",
+   "sources": [
+    "S-2363"
+   ]
+  },
+  {
+   "source": "D. Valcin et ses collègues, âge des plus vieux amas d’étoiles",
+   "date": "2020",
+   "genre": "etude",
+   "tire_de": "Observation propre, presque sans passer par le modèle de l'expansion",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Les plus vieux amas ont environ 13,3 milliards d'années, d'où un univers d'environ 13,5 milliards d'années. L'accord avec le satellite Planck (13,8) est bon. C'est l'âge des étoiles et de la phase actuelle, pas la preuve qu'il n'y avait rien avant.",
+   "sources": [
+    "S-2364",
+    "S-253"
+   ]
+  },
+  {
+   "source": "Genèse 1.1",
+   "date": "texte mis en forme aux VIe-IVe siècles av. J.-C. environ",
+   "genre": "recit_rapporte",
+   "tire_de": "Source non connue ; affirmation de foi, sans mesure",
+   "niveau": "origine_inconnue",
+   "camp": "favorable",
+   "dit": "Dieu crée le ciel et la terre « au commencement ». La note de la NET Bible signale deux lectures : la création de tout, ou un simple titre du récit, qui ne dirait alors rien de l'origine de la matière.",
+   "sources": [
+    "S-2365"
+   ]
+  },
+  {
+   "source": "Argument de l'entropie, étudié par l'historien H. Kragh",
+   "date": "débat vers 1865-1915",
+   "genre": "synthese",
+   "tire_de": "Deuxième loi de la thermodynamique, vérifiée en laboratoire puis étendue à l'univers entier",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Si l'univers durait depuis toujours, le désordre serait déjà au maximum ; il a donc commencé. Kragh note que ce raisonnement a convaincu peu d'astronomes. Arthur Holmes le refusait en 1913.",
+   "sources": [
+    "S-501"
+   ]
+  },
+  {
+   "source": "A. Borde, A. Guth, A. Vilenkin, théorème",
+   "date": "2003",
+   "genre": "etude",
+   "tire_de": "Calcul propre",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Si l'expansion moyenne est positive, la description ne peut pas être prolongée sans fin vers le passé : il faut une autre physique à la frontière. Un commencement est cité comme une possibilité parmi plusieurs. Le mot « prouvé » n'y est pas appliqué au commencement de tout.",
+   "sources": [
+    "S-360"
+   ]
+  },
+  {
+   "source": "A. Vilenkin, articles et lettres",
+   "date": "2012-2015",
+   "genre": "etude",
+   "tire_de": "Le théorème de 2003, dont il est coauteur, et des calculs sur trois sortes de modèles",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "À la question du commencement, il répond « It probably did ». Dans une lettre de 2013, il parle d'un cas plausible, avec toujours des réserves. Il ajoute que le théorème ne dit rien sur Dieu.",
+   "sources": [
+    "S-239",
+    "S-2102",
+    "S-2366"
+   ]
+  },
+  {
+   "source": "A. Guth, message montré par S. Carroll pendant un débat",
+   "date": "2014",
+   "genre": "recit_rapporte",
+   "tire_de": "Le théorème de 2003, dont il est aussi coauteur",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Il écrit ne pas savoir si l'univers a commencé et soupçonne que non : « very likely eternal but nobody knows ». C'est un avis, pas un résultat.",
+   "sources": [
+    "S-2367"
+   ]
+  },
+  {
+   "source": "Livres et vidéos qui citent le théorème comme une preuve",
+   "date": "depuis 2006",
+   "genre": "synthese",
+   "tire_de": "Le théorème de 2003 et des phrases de Vilenkin",
+   "niveau": "repetition",
+   "camp": "favorable",
+   "dit": "La phrase sur les cosmologistes qui ne peuvent plus se cacher derrière un passé éternel est reprise de son livre de 2006. Ces reprises n'ajoutent aucune donnée.",
+   "sources": [
+    "S-502",
+    "S-507"
+   ]
+  },
+  {
+   "source": "J. Lesnefsky, D. Easson, P. Davies",
+   "date": "2022",
+   "genre": "etude",
+   "tire_de": "Les mêmes équations que le théorème de 2003, refaites",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Ils décrivent des solutions sans limite dans le passé malgré une expansion moyenne positive. Ils jugent la portée du théorème encore ouverte.",
+   "sources": [
+    "S-240"
+   ]
+  },
+  {
+   "source": "G. Geshnizjani, E. Ling, J. Quintin",
+   "date": "2023",
+   "genre": "etude",
+   "tire_de": "Même famille de calculs",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "Un passé éternel avec inflation finit très probablement sur une singularité, sauf conditions de départ très spéciales. Ce résultat est moins favorable aux modèles éternels que le précédent.",
+   "sources": [
+    "S-2372"
+   ]
+  },
+  {
+   "source": "Modèles sans début : Aguirre et Gratton, Carroll et Chen, Ijjas et Steinhardt",
+   "date": "2001, 2004, 2019",
+   "genre": "etude",
+   "tire_de": "Calculs propres, différents entre eux",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Ils décrivent un univers sans premier instant, avec un temps symétrique ou des cycles. Ils montrent que l'idée tient sur le papier. Aucune observation ne les a confirmés.",
+   "sources": [
+    "S-2368",
+    "S-2369",
+    "S-2370"
+   ]
+  },
+  {
+   "source": "W. Kinney, N. Stein, réponse aux modèles cycliques",
+   "date": "2021",
+   "genre": "etude",
+   "tire_de": "Mêmes équations que les modèles cycliques",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "Un univers à rebonds qui grandit à chaque cycle pour évacuer le désordre ne peut pas remonter sans fin dans le passé. Cela touche une famille de modèles, pas toutes.",
+   "sources": [
+    "S-2371"
+   ]
+  }
+ ],
+ "origines_independantes": 0,
+ "etabli": "L'univers visible est en expansion et vient d'un état très chaud et très dense, il y a environ 13,8 milliards d'années. Ce point repose sur plusieurs mesures séparées qui s'accordent. Le théorème de 2003 est valide sous sa condition, une expansion moyenne positive.",
+ "non_etabli": "Un commencement absolu n'est ni observé ni démontré, et un passé éternel non plus. Avant les tout premiers instants, il faudrait une théorie qui unisse gravitation et physique quantique, et aucune n'est confirmée. Même un commencement établi ne dirait pas qu'il a eu une cause, ni que cette cause est un dieu.",
+ "explications": [
+  {
+   "explication": "Un commencement absolu du temps",
+   "appui": "C'est la lecture la plus simple d'un passé qui ne peut pas être prolongé ; Vilenkin la juge probable, et plusieurs modèles éternels ont des défauts sérieux.",
+   "limite": "Elle prolonge une théorie là où elle cesse d'être fiable. Le même auteur y voit un événement quantique sans cause, pas une création.",
+   "sources": [
+    "S-239",
+    "S-2102",
+    "S-2371"
+   ]
+  },
+  {
+   "explication": "Le Big Bang est un passage, pas un début",
+   "appui": "Des modèles précis avec un avant, des rebonds ou un temps symétrique existent, et Guth penche de ce côté.",
+   "limite": "Aucun n'est confirmé, et chacun demande des conditions spéciales ou une physique encore inconnue.",
+   "sources": [
+    "S-2368",
+    "S-2369",
+    "S-2367",
+    "S-235"
+   ]
+  },
+  {
+   "explication": "La question n'a pas encore de réponse possible",
+   "appui": "Le Big Bang n'est pas une chose située dans l'espace et le temps, et la description classique cesse avant lui.",
+   "limite": "Dire « on ne sait pas » décrit l'état des connaissances, pas l'univers lui-même.",
+   "sources": [
+    "S-582",
+    "S-235"
+   ]
+  }
+ ]
+}

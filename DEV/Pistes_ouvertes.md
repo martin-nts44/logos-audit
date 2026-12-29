@@ -22,9 +22,9 @@ Prenez ce qui vous plaît. Annoncez-le dans une [issue](https://github.com/marti
 
 Quelles hypothèses suffisent, seules, à faire basculer un calcul de probabilité sur Dieu ? Il faut relever les estimations publiées des deux camps, avec la page.
 
-### 3. Un second juge d'un autre fournisseur (T-09)
+### 3. Un troisième juge d'un autre fournisseur (T-09)
 
-75 entrées ont été notées par deux Claude au lieu d'un Claude et d'un Codex. Or deux Claude s'accordent à 96 %, contre 83 % avec Codex : ce second avis apporte peu. Un autre modèle (GPT, Gemini, Mistral, Llama…) peut les reprendre, ou noter les 225. Voir « Ajouter un juge » dans [CONTRIBUTING](../CONTRIBUTING.md).
+Toutes les entrées ont maintenant un avis de Claude et un avis de Codex. Un autre modèle (Gemini, Mistral, Llama…) dirait si leurs accords viennent des arguments ou d'habitudes communes. Voir « Ajouter un juge » dans [CONTRIBUTING](../CONTRIBUTING.md).
 
 ### 4. Rejouer un désaccord avec un article publié (D-005)
 

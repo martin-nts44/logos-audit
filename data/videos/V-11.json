@@ -1,0 +1,735 @@
+{
+ "id": "V-11",
+ "url": "https://www.youtube.com/watch?v=0Gkxo2WHHlE",
+ "titre_reel": "Est ce que D.ieu existe?!",
+ "chaine": "Rav David Touitou",
+ "date_publication": "2024-05-28",
+ "duree_s": 2381,
+ "vues": 3916,
+ "langue": "fr",
+ "categorie": "croyante",
+ "tradition": "judaïsme",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-11.txt",
+  "sha256": "4d0148b05c9d8ebda5142bdcb75bb75d8eb59298c057087df63e56352d4c67e3",
+  "lecture": "entière, de 0:03 à la fin"
+ },
+ "intervenants": [
+  {
+   "nom": "David Touitou",
+   "role": "rabbin, donne le cours ; quelques mots du public, sans argument"
+  }
+ ],
+ "resume": "L'orateur répond à une peur : et si l'on suivait toutes ces règles pour rien ? Il commence par séparer le judaïsme des autres religions : les hommes ont inventé des dieux, dit-il, mais la Torah a été donnée devant tout un peuple. Il ajoute des règles de la Torah et du Talmud sur les animaux, qui n'auraient jamais été prises en défaut. Il passe ensuite au créateur : précision de l'univers, objet qui suppose un artisan, instinct des animaux, corps humain, ADN. Il finit par l'accord de l'humanité, la prière qui sort toute seule dans la douleur, les récits de mort clinique et le sens de la vie. Au problème du mal, il répond par l'histoire du coiffeur et par une question : et toi, où étais-tu ?",
+ "arguments": [
+  {
+   "id": "V-11-a01",
+   "minute": "4:03",
+   "qui": "David Touitou",
+   "titre": "On invente des dieux pour se donner bonne conscience",
+   "resume": "Oui, l'homme a créé des dieux. Une idole sert à autoriser ce que l'on a envie de faire, sans que la conscience proteste. Le judaïsme n'entre pas dans ce cas : ses règles sont lourdes, même pour un juif qui ne pratique pas, et il ne cherche pas à convertir.",
+   "sens": "contre",
+   "vise": "Les dieux des autres religions, présentés comme des inventions humaines",
+   "source_citee": "la Torah, interdiction de suivre d'autres dieux, sans référence",
+   "citation": "créer un Dieu qui me permettra de faire mes débauches",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-039",
+     "O-040"
+    ],
+    "note": "Même raison que O-039 et O-040 : on fabrique un dieu qui répond à nos envies. L'orateur l'applique aux autres religions et en sort la sienne parce qu'elle est exigeante. Cette exception ne suffit pas : beaucoup de religions exigeantes se contredisent entre elles. L'idée sur l'idolâtrie vient du Talmud (Sanhédrin 63b), qu'il ne nomme pas."
+   },
+   "sources": [
+    "S-2002"
+   ]
+  },
+  {
+   "id": "V-11-a02",
+   "minute": "4:44",
+   "qui": "David Touitou",
+   "titre": "Au Sinaï, tout un peuple a vu ; ailleurs, un homme seul raconte",
+   "resume": "Dans les autres religions, un homme dit avoir reçu un message, souvent seul dans une grotte, et personne d'autre n'a vu. La Torah pose une condition plus dure : Moïse agit devant le peuple, qui devient lui-même témoin. Trois millions de personnes auraient ainsi assisté au don de la Torah. C'est ce qui sépare une révélation d'une invention.",
+   "sens": "pour",
+   "vise": "L'origine divine de la Torah, et par elle l'existence d'un Dieu qui parle",
+   "source_citee": "Exode, fin de la section Yitro ; fin d'une autre section, Choftim selon les sous-titres ; plus loin, le Kouzari, mais pour un autre argument",
+   "citation": "3 millions de témoins oculaires ont vu les voix d'Hachem",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-146",
+     "O-101",
+     "O-102"
+    ],
+    "note": "C'est l'argument de la révélation publique, connu comme argument du Kouzari. Sa forme complète, absente de la vidéo, ajoute une étape : on ne peut pas faire croire à tout un peuple que ses propres ancêtres ont vu cela si personne ne l'a jamais raconté. Aucune des 225 entrées ne contient cette raison. O-146 parle du nombre de témoins indépendants d'un miracle, pas d'une mémoire nationale impossible à inventer. O-101 et O-102 attaquent les chiffres et les traces de l'Exode, sans expliquer comment le récit aurait été accepté. À examiner : le nombre de témoins vient du récit lui-même, donc d'une seule source ; et la Bible raconte des oublis de la Loi (2 Rois 22 et 23), ce qui fragilise l'idée d'une transmission sans coupure. À noter aussi que l'islam emploie la même règle des transmissions multiples."
+   },
+   "sources": [
+    "S-2001",
+    "S-2003",
+    "S-2004",
+    "S-2005",
+    "S-261"
+   ]
+  },
+  {
+   "id": "V-11-a03",
+   "minute": "4:44",
+   "qui": "David Touitou",
+   "titre": "Le christianisme serait devenu une religion grâce à Constantin",
+   "resume": "Un homme se dit fils de Dieu, et pendant deux siècles et demi il ne se passe rien : son groupe reste une secte. C'est un empereur, Constantin, qui en aurait fait une religion. Ce serait donc une création des hommes.",
+   "sens": "contre",
+   "vise": "L'origine divine du christianisme",
+   "source_citee": "aucune",
+   "citation": "une secte qui est devenue une religion plus tard par l'empereur",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-142"
+    ],
+    "note": "Même raison que O-142 : une religion fabriquée par le pouvoir au IVe siècle. La réponse de O-142 vaut ici. Les faits sont aussi à corriger. Pline décrit déjà des chrétiens vers 112, et une étude estime leur nombre à environ 3 millions vers 300, avant Constantin. Celui-ci autorise le christianisme en 313 ; c'est Théodose qui impose la foi de Nicée en 380."
+   },
+   "sources": [
+    "S-285",
+    "S-382",
+    "S-2017"
+   ]
+  },
+  {
+   "id": "V-11-a04",
+   "minute": "7:26",
+   "qui": "David Touitou",
+   "titre": "La Torah aurait mis en garde d'avance contre les prophètes à venir",
+   "resume": "La Torah prévient : si un rêveur ou un prophète arrive avec un nouveau message, il ne faut pas le suivre. La prière Alénou ferait même allusion, par le nombre que vaut chaque lettre, aux cinq prières, aux deux fêtes et aux trente jours de jeûne de l'islam. Les religions nées ensuite seraient donc écartées avant même d'exister.",
+   "sens": "contre",
+   "vise": "L'autorité des prophètes et des religions venus après la Torah",
+   "source_citee": "Deutéronome, section Réé (chapitre 13) ; prière Alénou",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-032",
+     "P-040"
+    ],
+    "note": "Hésitation entre « présent » et « nouveau ». Aucune entrée ne dit qu'une révélation ancienne interdit d'avance les suivantes. Mais la réplique de O-032 y répond en partie : employer son propre texte pour écarter les autres ne convainc que celui qui l'accepte déjà. L'allusion par les nombres relève de P-040, car le sens est trouvé après coup. Le texte est aussi moins net que dit : Deutéronome 13 rejette celui qui appelle à d'autres dieux, même si son signe se réalise, et Deutéronome 18 juge un prophète sur ses prédictions. Aucun des deux ne demande des témoins."
+   },
+   "sources": [
+    "S-2001"
+   ]
+  },
+  {
+   "id": "V-11-a05",
+   "minute": "8:46",
+   "qui": "David Touitou",
+   "titre": "Une copie tardive ne peut pas corriger l'original",
+   "resume": "Le christianisme et l'islam s'appuient tous deux sur la Bible hébraïque. Le Coran en reprend les personnages en changeant des noms et des rôles, par exemple Ismaël à la place d'Isaac. Venir des siècles plus tard dire que le premier texte est faussé n'aurait pas de sens : c'est le nouveau venu qui a modifié.",
+   "sens": "contre",
+   "vise": "La prétention du Nouveau Testament à compléter la Torah, et celle du Coran à la corriger",
+   "source_citee": "Coran et Nouveau Testament, sans référence ; une formule attribuée à un grand rabbin de France",
+   "citation": "C'est toi qui n'est pas l'origine",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-107",
+     "O-127"
+    ],
+    "note": "C'est la raison de O-107 et O-127 : le récit le plus récent dépend du plus ancien, donc il n'est pas une révélation. Une autre religion ne rend pas l'argument nouveau. La réponse de O-107 vaut ici : reprendre une histoire connue n'empêche pas de dire autre chose, et l'âge d'un texte ne prouve pas sa vérité. Avec la même règle, la Genèse perdrait face aux récits de déluge de Mésopotamie, plus anciens qu'elle."
+   },
+   "sources": [
+    "S-267"
+   ]
+  },
+  {
+   "id": "V-11-a06",
+   "minute": "10:30",
+   "qui": "David Touitou",
+   "titre": "Des règles sur les animaux que personne n'aurait jamais prises en défaut",
+   "resume": "La Torah nomme quatre animaux qui n'ont qu'un seul des deux signes demandés : le porc, le chameau, le lièvre et un petit animal que l'orateur appelle gerboise. Le Talmud ajoute que tout poisson à écailles a aussi des nageoires. Depuis environ 3 000 ans, on n'aurait trouvé ni cinquième animal ni poisson contraire. Un homme de l'époque ne pouvait pas prendre un tel risque sans aide.",
+   "sens": "pour",
+   "vise": "L'origine divine de la Torah et de sa tradition orale",
+   "source_citee": "Lévitique 11, section Chemini ; Talmud, sans référence",
+   "citation": "jusqu'à aujourd'hui on en a jamais trouvé un 5e",
+   "rapprochement": {
+    "statut": "meilleure_version",
+    "entrees": [
+     "P-049",
+     "O-125"
+    ],
+    "note": "Même raison centrale que P-049 : un texte ancien saurait ce que personne ne pouvait savoir. La donnée en plus est une affirmation risquée et contrôlable, sur tous les animaux du monde. La réponse de P-049 (un auteur grec le savait déjà) ne la traite pas. Mais la prémisse ne tient pas bien : voir les faits contrôlés. Le verset ne dit pas qu'il n'existe que quatre cas, c'est le Talmud qui le déduit. O-125 rappelle en outre que le lièvre ne rumine pas."
+   },
+   "sources": [
+    "S-2001",
+    "S-2002",
+    "S-2006"
+   ]
+  },
+  {
+   "id": "V-11-a07",
+   "minute": "12:12",
+   "qui": "David Touitou",
+   "titre": "L'histoire du coiffeur : le mal ne prouve pas l'absence de Dieu",
+   "resume": "Un coiffeur ne croit pas en Dieu à cause des malades, des guerres et de la pauvreté. Son client lui montre un passant hirsute et conclut que les coiffeurs n'existent pas. Le coiffeur proteste : cet homme n'est jamais venu chez lui. De même, le désordre du monde montrerait que les gens ne vont pas vers Dieu, pas que Dieu est absent.",
+   "sens": "pour",
+   "vise": "L'objection du mal : la souffrance montrerait qu'il n'y a pas de Dieu",
+   "source_citee": "aucune, histoire populaire",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-020",
+     "O-030",
+     "O-026"
+    ],
+    "note": "Hésitation entre « présent » et « nouveau ». O-020 traite une image proche : le mal serait une simple absence. Ici l'absence vient de l'homme, qui n'est pas entré dans la boutique, et cette raison précise n'est dans aucune entrée. Des réponses existent pourtant déjà : O-030 parle de ceux qui cherchent Dieu et souffrent quand même, et la réplique de O-020 demande pourquoi un tout-puissant laisse le manque durer. L'image ne dit rien non plus des bébés malades, qui n'ont refusé aucune boutique."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-11-a08",
+   "minute": "13:54",
+   "qui": "David Touitou, qui rapporte aussi des propos de Hubert Reeves",
+   "titre": "On ignore Dieu pour ne pas avoir à suivre ses règles",
+   "resume": "Dire « Dieu » engage : il faudrait ensuite vivre selon ce qu'il demande. L'incroyant préférerait donc ne pas voir. Un astrophysicien aurait reconnu que prononcer ce mot l'obligerait à quitter son habit de savant pour celui d'une religion.",
+   "sens": "methode",
+   "vise": "La sincérité de l'incroyance",
+   "source_citee": "Hubert Reeves, à la télévision sur Antenne 2, sans date",
+   "citation": "tu préfères ignorer l'existence de Dieu que de l'affronter",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-175",
+     "O-040",
+     "O-026"
+    ],
+    "note": "La réponse de O-040 le dit déjà : on peut aussi désirer qu'aucun Dieu ne nous juge, et O-175 cite Nagel qui l'avoue. Désirer une chose ne la rend ni vraie ni fausse, dans les deux camps. La réponse de O-026 ajoute que nier l'existence d'incroyants sincères se heurte à trop de témoignages."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-11-a09",
+   "minute": "14:15",
+   "qui": "David Touitou, qui cite Hubert Reeves",
+   "titre": "Un univers réglé si finement ne s'est pas fait tout seul",
+   "resume": "Au début de l'univers, le moindre écart sur une fraction de seconde aurait tout détruit. Un savant non croyant l'aurait admis à l'antenne et aurait parlé d'un grand chef d'orchestre, ou d'un grand hasard. D'autres scientifiques diraient la même chose.",
+   "sens": "pour",
+   "vise": "Une intelligence à l'origine de l'univers",
+   "source_citee": "Hubert Reeves, Antenne 2, sans date",
+   "citation": "le grand chef d'orchestre ou le grand hasard",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-027",
+     "O-082"
+    ],
+    "note": "C'est P-027, le réglage fin, avec l'autorité d'un savant en plus. La phrase exacte n'a pas été retrouvée. Un article de 2020 résume une position voisine : Reeves disait ne pas croire au hasard et voir une forme d'intelligence dans l'univers, dont la nature reste à chercher. Ce n'est pas la conclusion de l'orateur. La formule citée garde d'ailleurs le hasard comme possibilité."
+   },
+   "sources": [
+    "S-2016"
+   ]
+  },
+  {
+   "id": "V-11-a10",
+   "minute": "15:37",
+   "qui": "David Touitou",
+   "titre": "La science ne repose que sur des hypothèses qui changent",
+   "resume": "Les savants fixent eux-mêmes leurs règles, et ce sont des hypothèses qu'ils corrigent sans cesse. Hier l'univers était infini, aujourd'hui on le dit fini. On ne peut donc pas opposer la science à la Torah comme une vérité arrêtée.",
+   "sens": "methode",
+   "vise": "L'autorité de la science quand on l'oppose à la foi",
+   "source_citee": "aucune",
+   "citation": "les scientifiques sont basés sur des hypothèses",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-076",
+     "O-077"
+    ],
+    "note": "Hésitation. O-076 et O-077 discutent la portée de la science, pas son instabilité ; aucune entrée ne dit « la science change, donc elle ne peut pas juger la foi ». L'argument est connu et a une réponse simple : se corriger est une force, et des mesures solides restent. L'orateur s'appuie d'ailleurs sur la science dans les minutes qui suivent. L'exemple de l'univers fini est faux, voir les faits."
+   },
+   "sources": [
+    "S-253"
+   ]
+  },
+  {
+   "id": "V-11-a11",
+   "minute": "15:57",
+   "qui": "David Touitou",
+   "titre": "Au-delà de l'univers, une autre dimension : il ne s'est pas créé seul",
+   "resume": "L'univers aurait une limite, prouvée par les instruments les plus récents. Au-delà commence un autre monde que les savants ne peuvent qu'imaginer. Cela rendrait impossible que l'univers se soit fait tout seul, et des scientifiques reviendraient vers Dieu.",
+   "sens": "pour",
+   "vise": "Un créateur situé hors de l'univers",
+   "source_citee": "une découverte de 2017 ou 2018, sans nom ; « regarder sur Internet »",
+   "citation": "il serait impossible que l'univers se soit créé tout seul",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-026",
+     "O-080",
+     "O-077"
+    ],
+    "note": "Même raison que P-026 : la cosmologie trouverait une limite, et derrière elle un créateur. La réponse de O-077 s'applique aussi : ce que l'on ne connaît pas n'est pas une preuve. Ici la limite est dans l'espace et non dans le temps, et elle n'est pas établie."
+   },
+   "sources": [
+    "S-253",
+    "S-2010"
+   ]
+  },
+  {
+   "id": "V-11-a12",
+   "minute": "17:22",
+   "qui": "David Touitou",
+   "titre": "Un chapeau ou un tableau suppose un artisan, le monde aussi",
+   "resume": "Personne ne croit que ce chapeau s'est cousu dans une explosion, ni qu'un paysage peint vient de pots renversés. Accepter que les vraies montagnes et les vrais océans soient venus seuls est encore moins raisonnable. L'œuvre témoigne toujours de celui qui l'a faite.",
+   "sens": "pour",
+   "vise": "Un créateur intelligent du monde",
+   "source_citee": "Rabbi Akiva face à un Romain ; Onkelos ; un midrash au nom mal transcrit",
+   "citation": "toujours l'œuvre vient témoigner de l'artisan",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-007",
+     "O-084"
+    ],
+    "note": "C'est P-007, avec d'autres images. La réponse est la même : on sait d'où viennent les chapeaux et les tableaux, on ne l'a jamais observé pour un monde. O-084 ajoute que des processus sans auteur produisent de l'ordre par étapes, pas par une explosion d'un coup."
+   },
+   "sources": [
+    "S-2011",
+    "S-2012"
+   ]
+  },
+  {
+   "id": "V-11-a13",
+   "minute": "19:24",
+   "qui": "David Touitou",
+   "titre": "Qui a mis l'instinct dans l'animal ?",
+   "resume": "Des animaux élevés en laboratoire, sans parents, réagissent tout de même au danger. Un singe qui n'a jamais vu de serpent saurait aussitôt s'en méfier. Personne ne lui a rien transmis. Quelqu'un a donc placé ce savoir en lui.",
+   "sens": "pour",
+   "vise": "Un créateur qui a mis un savoir dans les êtres vivants",
+   "source_citee": "une émission sur les animaux au nom mal transcrit ; Talmud, les trois associés de la création",
+   "citation": "qui a créé l'instinct chez l'animal",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-029",
+     "O-084"
+    ],
+    "note": "Même raison que P-029 : une information présente dans le vivant demande un auteur. O-084 répond : la sélection naturelle conserve les réactions qui sauvent, sans que personne les enseigne. L'exemple du singe est mal choisi, voir les faits."
+   },
+   "sources": [
+    "S-2013"
+   ]
+  },
+  {
+   "id": "V-11-a14",
+   "minute": "20:44",
+   "qui": "David Touitou",
+   "titre": "Le corps humain et ses défenses, une armée trop bien organisée",
+   "resume": "Devant une infection, les globules et les anticorps s'alertent et se répartissent comme des soldats. Les médecins, qui voient cela de près, seraient les mieux placés pour parler de Dieu après les rabbins.",
+   "sens": "pour",
+   "vise": "Un concepteur du corps humain",
+   "source_citee": "conférences du rav Zamir Cohen",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-030",
+     "O-084",
+     "P-007"
+    ],
+    "note": "Même raison que P-030 et P-007 : un ensemble aussi bien coordonné suppose un plan. Les réponses de P-030 (changement de fonction par étapes) et de O-084 (sélection) s'appliquent. O-085 rappelle aussi les défauts du corps."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-11-a15",
+   "minute": "22:54",
+   "qui": "David Touitou",
+   "titre": "Le nom de Dieu serait inscrit dans l'ADN",
+   "resume": "Les lettres du nom hébreu de Dieu valent 10, 5, 6 et 5. En comptant les barreaux de l'échelle d'ADN, on retrouverait cette suite sans fin, dans tout corps humain. Même le mot « ADN » rappellerait un mot hébreu qui désigne la seigneurie. Le créateur aurait signé son œuvre.",
+   "sens": "pour",
+   "vise": "Dieu, sous son nom hébreu, auteur du corps humain",
+   "source_citee": "un scientifique et un médecin non nommés ; « vérifier sur l'ordinateur »",
+   "citation": "Il y en a 10 5 6 5 10 5 6 5",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-040",
+     "P-029"
+    ],
+    "note": "Hésitation entre « présent » et « nouveau ». La raison ressemble à P-040 : un message caché que seul Dieu a pu écrire. La réponse de P-040 vaut en partie, car on choisit après coup où commencer à compter. Mais la conclusion est autre (auteur du corps, pas du texte biblique), et la vraie réponse est un fait : cette suite n'existe pas. P-029 parle de l'information de l'ADN, pas d'une signature."
+   },
+   "sources": [
+    "S-2014",
+    "S-2015"
+   ]
+  },
+  {
+   "id": "V-11-a16",
+   "minute": "24:18",
+   "qui": "David Touitou",
+   "titre": "Parler au ciel guérirait la dépression",
+   "resume": "Un grand psychiatre américain aurait découvert vers 2006 ou 2007 que parler vers le ciel soigne des malades de son hôpital. Il ne saurait pas ce qu'il y a là-haut, mais il constaterait une énergie qui apaise. La science se rapprocherait ainsi de l'existence de Dieu.",
+   "sens": "pour",
+   "vise": "Une réalité spirituelle qui répond à celui qui prie",
+   "source_citee": "un psychiatre américain non nommé, vers 2006 ou 2007",
+   "citation": "scientifiquement le ciel a une énergie qui peut calmer",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-050",
+     "O-094"
+    ],
+    "note": "C'est la raison de P-050 : la foi fait du bien, donc elle est vraie. Sa réponse suffit : une pratique peut apaiser sans que son objet existe, et se confier soulage déjà. Le psychiatre n'est pas nommé, donc l'affirmation ne peut pas être contrôlée. L'orateur dit lui-même que ce médecin n'en tirait pas Dieu."
+   },
+   "sources": [
+    "S-384"
+   ]
+  },
+  {
+   "id": "V-11-a17",
+   "minute": "25:19",
+   "qui": "David Touitou",
+   "titre": "Le monde entier ne peut pas être fou",
+   "resume": "Depuis toujours, les hommes se disputent pour savoir qui est Dieu. Cette dispute est elle-même un signe : ils lui donnent des noms différents, mais presque tous croient qu'il existe. Une erreur aussi générale est peu croyable.",
+   "sens": "pour",
+   "vise": "L'existence de Dieu en général",
+   "source_citee": "le Kouzari de Juda Halévi, paroles prêtées au roi des Khazars",
+   "citation": "On peut pas être tous fous quand même",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-020",
+     "O-032"
+    ],
+    "note": "C'est P-020, et la réplique de P-020 dit déjà que le désaccord sur la nature du divin n'efface pas l'accord sur son existence. L'attribution est douteuse : cette idée n'a pas été retrouvée dans le Kouzari. Le roi y demande au contraire que Dieu se soit montré devant une foule qui l'a vu de ses yeux (1, 8), ce qui est l'argument a02."
+   },
+   "sources": [
+    "S-2003"
+   ]
+  },
+  {
+   "id": "V-11-a18",
+   "minute": "26:41",
+   "qui": "David Touitou",
+   "titre": "Des médecins et des savants ont tout quitté pour la Torah",
+   "resume": "Des scientifiques et des médecins reviennent à la foi. L'orateur a connu un grand cardiologue qui a abandonné sa carrière pour étudier et enseigner le Talmud. Des gens qui avaient tout ne feraient pas cela sans une bonne raison.",
+   "sens": "pour",
+   "vise": "La vérité de la foi, par le choix de personnes instruites qui avaient beaucoup à perdre",
+   "source_citee": "expérience personnelle ; un rabbin ancien cardiologue nommé dans la vidéo",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-037",
+     "P-035",
+     "O-049"
+    ],
+    "note": "O-037 répond : des gens instruits se convertissent dans toutes les directions, y compris vers l'incroyance. Comme dans P-035, un sacrifice montre la sincérité, pas la vérité. O-049 donne les chiffres sur les croyances des savants, qui ne vont pas dans ce sens."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-11-a19",
+   "minute": "28:03",
+   "qui": "David Touitou",
+   "titre": "Dans la douleur, même l'incroyant se met à parler à Dieu",
+   "resume": "Un oncle de l'orateur disait qu'il n'y a personne là-haut. Le jour où il se brûle la main sur un moteur, il interpelle Dieu en arabe. À bout de forces, quelque chose de naturel se réveille en nous et s'adresse à lui. Nous le sentirions donc tous au fond de nous.",
+   "sens": "pour",
+   "vise": "Un sens naturel de Dieu présent en chacun",
+   "source_citee": "récit personnel ; Talmud, sans référence claire",
+   "citation": "il y a une nature en nous qui se réveille",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-020",
+     "O-040",
+     "P-018"
+    ],
+    "note": "Hésitation entre « présent » et « nouveau ». La conclusion est celle de P-020 et P-018, mais la raison est particulière : un réflexe de détresse chez quelqu'un qui dit ne pas croire. O-040 explique le même fait dans l'autre sens, par le besoin d'un protecteur, et O-038 par une pente de l'esprit. Une expression apprise dans l'enfance suffit aussi : le mot sort sans que la personne y croie. L'orateur raconte juste après que sa mère parlait à sa voiture."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-11-a20",
+   "minute": "31:48",
+   "qui": "David Touitou",
+   "titre": "Le plus grand sage et l'athée ont un point commun : ils ne savent pas qui est Dieu",
+   "resume": "Plus un maître étudie, plus il reconnaît qu'il ne sait pas qui est Dieu. Un être limité ne peut pas définir celui qui a fait l'infini. Même les noms hébreux de Dieu ne désignent que des attributs. Ne pas savoir le définir n'est donc pas une raison de le nier.",
+   "sens": "methode",
+   "vise": "La demande de définir Dieu avant d'y croire",
+   "source_citee": "un maître de l'orateur, au nom mal transcrit",
+   "citation": "le défini ne peut pas définir celui qui a créé l'infini",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-156",
+     "O-008",
+     "O-154"
+    ],
+    "note": "Hésitation. L'idée que le fini ne peut pas définir l'infini n'est l'argument d'aucune entrée. O-156 défend le sens du mot « Dieu » par une autre voie. O-008 en montre le prix : si Dieu nous dépasse à ce point, il devient difficile d'affirmer ce qu'il veut ou ce qu'il a dit. La même prémisse sert à Henri Atlan pour une conclusion opposée (V-12-a11 et V-12-a13)."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-11-a21",
+   "minute": "34:30",
+   "qui": "David Touitou",
+   "titre": "Des millions de morts cliniques raconteraient tous la même chose",
+   "resume": "Plus de 220 millions de personnes seraient revenues d'une mort clinique, de tous les pays et de toutes les religions. Toutes parleraient du tunnel, du bonheur, de la famille retrouvée et du corps vu d'en haut. Un cerveau en panne pourrait tromper une personne, pas toutes.",
+   "sens": "pour",
+   "vise": "Une âme qui survit au corps, et par elle Dieu",
+   "source_citee": "environ 180 vidéos vues par l'orateur ; une médecin canadienne non nommée",
+   "citation": "220 millions de morts cliniques qui témoignent tous de la même chose",
+   "rapprochement": {
+    "statut": "meilleure_version",
+    "entrees": [
+     "P-046",
+     "P-018"
+    ],
+    "note": "Même argument que M-14 : l'accord des récits s'ajoute à P-046, dont la réponse ne traite que l'image cachée et les détails vérifiés. La prémisse est exagérée, voir les faits. Un noyau commun peut aussi venir d'un cerveau commun."
+   },
+   "sources": [
+    "S-552",
+    "S-509"
+   ]
+  },
+  {
+   "id": "V-11-a22",
+   "minute": "34:50",
+   "qui": "David Touitou",
+   "titre": "Une morte aurait lu les pensées du chirurgien",
+   "resume": "Une parente de l'orateur, réanimée après près d'une heure, reproche à son chirurgien d'avoir pensé à des chaussures pour l'anniversaire de son fils. Une autre personne, aux États-Unis, indique où se trouve un instrument perdu sous la table d'opération. Elles auraient tout vu depuis le dessus du corps.",
+   "sens": "pour",
+   "vise": "Une conscience qui agit hors du corps",
+   "source_citee": "récit d'une parente ; récit américain, sans référence",
+   "citation": "J'étais pas mort, j'étais juste au-dessus du corps",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-046"
+    ],
+    "note": "C'est P-046 : des détails exacts perçus hors du corps. Sa réponse vaut ici : moment mal établi, confirmations tardives. Ces deux récits sont de seconde main, sans nom, sans date et sans dossier médical. Rien ne permet de les contrôler."
+   },
+   "sources": [
+    "S-381"
+   ]
+  },
+  {
+   "id": "V-11-a23",
+   "minute": "37:35",
+   "qui": "David Touitou",
+   "titre": "Sans Dieu, la vie serait une tour que l'on fait sauter une fois finie",
+   "resume": "Sans Dieu ni suite après la mort, ni le bien, ni le mal, ni la droiture n'auraient de logique. On construirait toute sa vie pour tout perdre au dernier jour, comme une tour magnifique que l'on détruit en posant l'antenne. Cette absurdité montrerait qu'il y a autre chose.",
+   "sens": "pour",
+   "vise": "Un Dieu qui donne un sens et une suite à la vie",
+   "source_citee": "aucune",
+   "citation": "la vie n'a aucune logique d'être vécue",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-017",
+     "P-011",
+     "O-100"
+    ],
+    "note": "La partie sur le sens est P-017, celle sur le bien et le mal est P-011. La réponse de P-017 suffit : il serait triste que Dieu n'existe pas ne montre pas qu'il existe. O-100 ajoute qu'une chose peut valoir sans durer toujours."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-11-a24",
+   "minute": "39:18",
+   "qui": "David Touitou",
+   "titre": "Où était Dieu ? Et toi, où étais-tu ?",
+   "resume": "Devant un malheur, on demande où était Dieu. L'orateur retourne la question : qu'a fait celui qui la pose ? Le mal renvoie d'abord à la responsabilité des hommes.",
+   "sens": "pour",
+   "vise": "Le reproche fait à Dieu de laisser arriver le mal",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-014",
+     "O-017"
+    ],
+    "note": "La réponse de O-014 le dit déjà avec Berkovits : Dieu laisse la place pour que l'homme soit vraiment responsable. La réplique reste entière : elle ne dit rien des maux sans coupable, ni des délivrances que la Bible raconte."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "10:30",
+   "qui": "David Touitou",
+   "affirmation": "Quatre animaux seulement ont un seul des deux signes, et on n'en a jamais trouvé un cinquième",
+   "constat": "faux",
+   "explication": "Le verset nomme bien quatre animaux (Lévitique 11, 4 à 7), mais il ne dit pas qu'il n'y en a pas d'autre : c'est le Talmud qui le déduit pour le chameau et le porc (Houlin 59a). Le rabbin Natan Slifkin cite les pécaris et les lamas d'Amérique du Sud, qui n'ont eux aussi qu'un signe. Les ranger dans l'espèce du porc et du chameau est possible, mais discuté. Une étude de 2011 a aussi filmé 23 singes nasiques qui remâchent leur nourriture, sans sabots. Et le lièvre et le daman ne ruminent pas au sens actuel. La « gerboise » de l'orateur traduit le mot hébreu chafan, rendu par « daman » dans la traduction lue.",
+   "sources": [
+    "S-2001",
+    "S-2002",
+    "S-2006",
+    "S-2007"
+   ]
+  },
+  {
+   "minute": "11:10",
+   "qui": "David Touitou",
+   "affirmation": "Selon le Talmud, tout poisson à écailles a des nageoires, et aucun contre-exemple n'a été trouvé",
+   "constat": "imprecis",
+   "explication": "La règle est bien dans la Michna Nidda 6, 9 et dans le Talmud, et elle est presque toujours juste. Mais il existe un cas limite : l'anguille cuchia a des écailles jusqu'à la tête, alors que les poissons de sa famille n'ont ni nageoires pectorales ni nageoires pelviennes à l'âge adulte. Il lui reste une nageoire dorsale très réduite, donc on peut discuter si la règle est violée.",
+   "sources": [
+    "S-2002",
+    "S-2008",
+    "S-2009"
+   ]
+  },
+  {
+   "minute": "15:57",
+   "qui": "David Touitou",
+   "affirmation": "Vers 2017 ou 2018, on a découvert et prouvé que l'univers est fini ; au-delà commence ce que les savants appellent le monde de l'imagination",
+   "constat": "faux",
+   "explication": "Aucune preuve de ce genre n'existe. Les résultats de Planck publiés en 2018 s'accordent avec un espace plat, sans dire s'il est fini ou infini. Un article de 2024 dans Physical Review Letters conclut que les observations laissent encore beaucoup de formes possibles pour l'univers. L'expression citée n'a été trouvée dans aucune des deux publications.",
+   "sources": [
+    "S-253",
+    "S-2010"
+   ]
+  },
+  {
+   "minute": "17:00",
+   "qui": "David Touitou",
+   "affirmation": "La fin de la section Yitro dit que trois millions de témoins ont vu les voix de Dieu au Sinaï",
+   "constat": "imprecis",
+   "explication": "Le texte dit que tout le peuple a perçu le tonnerre, les éclairs et la montagne qui fume, puis qu'il a reculé et demandé à Moïse de parler à sa place (Exode 20, 15 à 18). Il ne donne aucun nombre à cet endroit. Exode 12, 37 compte environ 600 000 hommes ; trois millions est un calcul fait à partir de là. Ce nombre vient donc du même livre que l'événement, et il est lui-même très contesté.",
+   "sources": [
+    "S-2001",
+    "S-261"
+   ]
+  },
+  {
+   "minute": "18:23",
+   "qui": "David Touitou",
+   "affirmation": "Rabbi Akiva a répondu à un centurion romain avec un tableau que des pots de peinture renversés auraient peint tout seuls",
+   "constat": "imprecis",
+   "explication": "Le midrash Temoura raconte une scène proche : un hérétique demande qui a créé le monde, et Rabbi Akiva l'interroge sur son vêtement et le tisserand. Il n'y a ni Romain ni tableau dans ce passage. L'image du liquide renversé vient plutôt de Bahya ibn Paqouda, qui parle d'encre versée sur une feuille et d'une écriture bien formée. L'idée est bien ancienne et juive, mais les deux récits sont mêlés.",
+   "sources": [
+    "S-2011",
+    "S-2012"
+   ]
+  },
+  {
+   "minute": "19:44",
+   "qui": "David Touitou",
+   "affirmation": "Un singe élevé en laboratoire sans ses parents reconnaît aussitôt le danger devant un serpent",
+   "constat": "faux",
+   "explication": "Des macaques élevés en laboratoire ont été testés par Cook et Mineka. Avant tout apprentissage, ils ne montraient pas plus de trouble devant un serpent en plastique que devant un bloc de bois. Ils prenaient peur après avoir vu un autre singe avoir peur. L'orateur a raison sur un point : cette peur s'apprend bien pour un serpent et pas pour des fleurs, ce qui suppose une disposition de naissance. D'autres réflexes animaux sont vraiment innés.",
+   "sources": [
+    "S-2013"
+   ]
+  },
+  {
+   "minute": "20:04",
+   "qui": "David Touitou",
+   "affirmation": "Le Talmud parle de trois associés dans la création d'un être humain : le père, la mère et Dieu",
+   "constat": "exact",
+   "explication": "Le Talmud le dit presque ainsi (Kiddouchin 30b) : le Saint béni soit-il, qui donne l'âme, le père et la mère. Le passage lu parle de l'être humain ; l'étendre aux animaux est un ajout de l'orateur.",
+   "sources": [
+    "S-2002"
+   ]
+  },
+  {
+   "minute": "23:15",
+   "qui": "David Touitou",
+   "affirmation": "Les barreaux de l'ADN vont par groupes de 10, 5, 6 et 5, comme les lettres du nom de Dieu, et chacun peut le vérifier",
+   "constat": "faux",
+   "explication": "Les paires de bases se suivent sans être groupées ainsi. La mesure de Wang en 1979 donne environ 10,4 paires par tour d'hélice, un nombre qui n'est même pas entier. La version courante parle de ponts de soufre disposés en 10, 5, 6 et 5 : ces ponts n'existent pas. Même un site créationniste, favorable à l'idée d'un créateur, écrit que tout l'argument s'effondre.",
+   "sources": [
+    "S-2014",
+    "S-2015"
+   ]
+  },
+  {
+   "minute": "34:30",
+   "qui": "David Touitou",
+   "affirmation": "On a répertorié plus de 220 millions de morts cliniques, qui racontent tous la même chose",
+   "constat": "faux",
+   "explication": "Une étude de 154 récits ne trouve aucun élément présent partout : la paix apparaît dans 80 % des cas, la lumière dans 69 %. Une synthèse de Bruce Greyson note que le tunnel est rare dans plusieurs cultures. Pour le nombre, aucun registre de 220 millions de cas n'a été trouvé ; il peut s'agir d'une extrapolation à partir de sondages, ce qui n'est pas la même chose que des cas répertoriés.",
+   "sources": [
+    "S-552",
+    "S-509"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "8:06",
+   "lu": "Var qu'on dit dans, c'est les cinq prières. Bête, c'est les deux fêtes",
+   "probable": "Les trois lettres du mot hével (vanité) valent 5, 2 et 30 : cinq prières, deux fêtes, trente jours de jeûne",
+   "effet": "Argument a04 : le calcul sur l'islam se reconstruit, celui sur la seconde religion est illisible et n'est pas résumé"
+  },
+  {
+   "minute": "9:26",
+   "lu": "des témoins au minimum de témoignage. Comment il faut edimum",
+   "probable": "des témoins, au minimum deux (édim, « témoins » en hébreu)",
+   "effet": "Arguments a02 et a04 : le sens général reste clair"
+  },
+  {
+   "minute": "9:48",
+   "lu": "fin de parachat de Chauftim marqué noir sur blanc les aîné col Israël",
+   "probable": "lé-ené kol Israël, « aux yeux de tout Israël », derniers mots du Deutéronome ; la section nommée ne correspond pas",
+   "effet": "Argument a02 : la référence biblique est incertaine, la citation est reconnaissable"
+  },
+  {
+   "minute": "10:50",
+   "lu": "n'est pas ruminant mais qui saau fendu",
+   "probable": "le porc (« port » dans les sous-titres) ne rumine pas, mais il a le sabot fendu",
+   "effet": "Argument a06 : sans doute sur le sens"
+  },
+  {
+   "minute": "11:30",
+   "lu": "comme l'avait dit une fois le grand urban de France Rose Frahim Cruc",
+   "probable": "le grand rabbin de France, sans doute Joseph Haïm Sitruk",
+   "effet": "Argument a05 : l'attribution de la formule sur l'original et les copies reste incertaine"
+  },
+  {
+   "minute": "13:54",
+   "lu": "un scientifique qui est décédé d'ailleurs, s'appelait Uber Riv",
+   "probable": "Hubert Reeves, astrophysicien mort en octobre 2023",
+   "effet": "Arguments a08 et a09 : nom très probable, propos exacts non retrouvés"
+  },
+  {
+   "minute": "17:22",
+   "lu": "Midrache Toranim et Nmara",
+   "probable": "un nom de midrash, peut-être Temoura, qui contient bien l'histoire de Rabbi Akiva ; lecture non sûre",
+   "effet": "Argument a12 : la source citée ne peut pas être fixée par les sous-titres"
+  },
+  {
+   "minute": "19:04",
+   "lu": "J'ai vu une émission qui s'appelle Masset",
+   "probable": "nom d'émission non reconnu",
+   "effet": "Argument a13 : la source sur les singes et les oiseaux ne peut pas être retrouvée"
+  },
+  {
+   "minute": "22:54",
+   "lu": "c'est un langage l'is du mot adnout tout simplement ADN",
+   "probable": "les initiales, ou les lettres, du mot hébreu adnout, « seigneurie »",
+   "effet": "Argument a15 : le jeu de mots est clair, sa formulation exacte ne l'est pas"
+  },
+  {
+   "minute": "24:38",
+   "lu": "je le dire en hébreu, de la ID des doutes",
+   "probable": "hitbodedout, prière personnelle à voix haute, seul face à Dieu",
+   "effet": "Argument a16 : précise la pratique dont il parle"
+  },
+  {
+   "minute": "32:08",
+   "lu": "il te répondra automatiquement à le Yoda",
+   "probable": "à la question « Mi Hachem ? » (qui est Dieu ?), il répondra « ani lo yodéa » (je ne sais pas)",
+   "effet": "Argument a20 : lecture appuyée par la phrase suivante"
+  },
+  {
+   "minute": "34:30",
+   "lu": "On a aujourd'hui répertorié plus de 220 millions de morts cliniques",
+   "probable": "220 millions ; le même nombre revient à 37:14",
+   "effet": "Argument a21 : nombre surprenant, mais répété, donc sans doute bien transcrit"
+  }
+ ],
+ "limites": "Sous-titres automatiques seuls. Les mots hébreux et les noms propres sont souvent déformés, et une partie du passage sur la prière Alénou est illisible. Minutes calées sur des blocs de vingt secondes. Deux passages n'ont pas été comptés : la phrase sur les missiles et la protection divine (7:06), que l'orateur nuance aussitôt, et le rapprochement entre un nom de Dieu et le mot nature (33:10), donné sans conclusion. L'argument du Sinaï est court dans la vidéo ; sa forme complète est signalée dans la note et n'est pas prêtée à l'orateur. Les textes juifs ont été lus dans l'export public de Sefaria, en traduction anglaise."
+}

@@ -1,0 +1,33 @@
+---
+import Cadre from '../../lib/pages/AdminCadre.astro';
+import { lireSession } from '../../lib/admin';
+import { base } from '../../lib/base';
+import { compterStatuts, listerPropositions } from '../../lib/propositions';
+import { debut } from '../../lib/texte';
+import { admin as t, statuts, types, type StatutProposition } from '../../lib/textes/fr.formulaires';
+import { dateHeure } from '../../lib/visiteur';
+
+const session = lireSession(Astro.cookies);
+if (!session) return Astro.redirect('/admin/connexion', 303);
+const b = await base();
+const demande = Astro.url.searchParams.get('statut') ?? 'en_attente';
+const filtre = Object.hasOwn(statuts, demande) ? demande as StatutProposition : null;
+const [liste, comptes] = await Promise.all([listerPropositions(b, filtre), compterStatuts(b)]);
+---
+
+<Cadre titre={t.menu.file} session={session} actif="file">
+  <nav aria-label="États"><ul class="liste-nue boutons">
+    {(Object.keys(statuts) as StatutProposition[]).map(s => <li><a class="bouton bouton--discret" href={`/admin?statut=${s}`} aria-current={s === filtre ? 'page' : undefined}>{statuts[s].nom} ({comptes[s] ?? 0})</a></li>)}
+    <li><a class="bouton bouton--discret" href="/admin?statut=toutes" aria-current={filtre ? undefined : 'page'}>{t.tous}</a></li>
+  </ul></nav>
+  {liste.length === 0 ? <p>{t.vide}</p> : (
+    <div class="tableau-cadre" tabindex="0" role="region" aria-label={t.menu.file}>
+      <table class="tableau">
+        <thead><tr><th scope="col">N°</th><th scope="col">Texte</th><th scope="col">Type</th><th scope="col">État</th><th scope="col">Reçue</th></tr></thead>
+        <tbody>
+          {liste.map(p => <tr><td class="nombre">{p.numero}</td><td><a href={`/admin/propositions/${p.id}`}>{debut(p.texte, 110)}</a></td><td>{types[p.type].nom}</td><td>{statuts[p.statut].nom}</td><td>{dateHeure(p.cree_le)}</td></tr>)}
+        </tbody>
+      </table>
+    </div>
+  )}
+</Cadre>

@@ -1,0 +1,2295 @@
+{
+ "groupe": "henoch",
+ "traducteur": "claude-opus-5-6 (Claude Opus 5.6, Anthropic), traducteur A",
+ "passages": [
+  {
+   "id": "L-081",
+   "reference": "1 Hénoch 1,9 et Jude 14-15",
+   "tradition": "judaïsme du Second Temple, christianisme",
+   "langue": "araméen, grec, guèze",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "4Q204 (4QHénoch c araméen), fragment 1, colonne 1, lignes 15 à 17, pour ce qui reste de l’original ; codex d’Akhmim (Le Caire, CG 10759) pour le grec entier ; Vaticanus (Vat. gr. 1209, p. 1444) pour Jude",
+    "type": "manuscrit",
+    "date": "4Q204 : époque hérodienne ; codex d’Akhmim : VIe-VIIe siècle ; Vaticanus : IVe siècle",
+    "methode_date": "notices des bibliothèques (Leon Levy, DCLP, Vaticane), qui ne disent pas par quel moyen. Pas de carbone 14 signalé.",
+    "acces": "https://github.com/ETCBC/dss/tree/10eef762bdad862305947e17e8c34b29c0a86604/tf/2.0.10",
+    "lu": "Araméen : 26 lettres seulement sur ces trois lignes, dont trois douteuses : la fin d’un mot et « ses saints », « chair », « œuvres », « grandes » et « dures ». Grec et Jude : versets entiers. Pour Jude, page du Vaticanus lue sur l’image.",
+    "restitue": "Araméen : 120 lettres sur 146, d’après le grec et le guèze. Le mot « Seigneur », le verbe « venir » et « détruire » sont dans les trous."
+   },
+   "texte": "Araméen, 4Q204 : [כדי יאתה עם רבו]את קדישו[הי למעבד דין על כולה ויובד כול רשיעין] / [ויוכח לכול ב]שרא על עובד[י רשעהון כולהון די עבדו ומללו לארשעה] / [ועל כול מלין] רברבן וקשין [די מללו עלוהי חטין רשיעין] — Grec, codex d’Akhmim : ὅτι ἔρχεται σὺν ταῖς μυριάσιν αὐτοῦ καὶ τοῖς ἁγίοις αὐτοῦ, ποιῆσαι κρίσιν κατὰ πάντων, καὶ ἀπολέσει πάντας τοὺς ἀσεβεῖς, καὶ ἐλέγξει πᾶσαν σάρκα περὶ πάντων ἔργων τῆς ἀσεβείας αὐτῶν ὧν ἠσέβησαν καὶ σκληρῶν ὧν ἐλάλησαν λόγων, καὶ περὶ πάντων ὧν κατελάλησαν κατ’ αὐτοῦ ἁμαρτωλοὶ ἀσεβεῖς. — Guèze, édition Dillmann : ወናሁ፡ መጽአ፡ በትእልፈት፡ ቅዱሳን፡ ከመ፡ ይግበር፡ ፍትሐ፡ ላዕሌሆሙ፡ ወያሐጒሎሙ፡ ለረሲዓን፡ ወይትዋቀስ፡ ኲሎ፡ ዘሥጋ፡ በእንተ፡ ኲሉ፡ ዘገብሩ፡ ወረሰዩ፡ ላዕሌሁ፡ ኃጥአን፡ ወረሲዓን። — Jude 14b-15, Vaticanus : ἰδοὺ ἦλθεν κύριος ἐν ἁγίαις μυριάσιν αὐτοῦ, ποιῆσαι κρίσιν κατὰ πάντων καὶ ἐλέγξαι πάντας τοὺς ἀσεβεῖς περὶ πάντων τῶν ἔργων ἀσεβείας αὐτῶν ὧν ἠσέβησαν καὶ περὶ πάντων τῶν σκληρῶν ὧν ἐλάλησαν κατ’ αὐτοῦ ἁμαρτωλοὶ ἀσεβεῖς.",
+   "translitteration": "Araméen (consonnes) : [… rbw]ʾt qdyšw[hy …] / [… b]śrʾ ʿl ʿwbd[y …] / […] rbrbn wqšyn […] — Grec : hoti erchetai syn tais myriasin autou kai tois hagiois autou, poiēsai krisin kata pantōn, kai apolesei pantas tous asebeis, kai elenxei pasan sarka peri pantōn ergōn tēs asebeias autōn hōn ēsebēsan kai sklērōn hōn elalēsan logōn, kai peri pantōn hōn katelalēsan kat’ autou hamartōloi asebeis — Guèze : wa-nāhu maṣʾa ba-tǝʾǝlfat qǝddusān kama yǝgbar fǝtḥa lāʿlehomu wa-yāḥagʷǝlomu la-rasiʿān wa-yǝtwāqas kʷǝllo za-śǝgā ba-ʾǝnta kʷǝllu za-gabru wa-rassayu lāʿlehu ḫāṭǝʾān wa-rasiʿān — Jude : idou ēlthen kyrios en hagiais myriasin autou, poiēsai krisin kata pantōn kai elenxai pantas tous asebeis peri pantōn tōn ergōn asebeias autōn hōn ēsebēsan kai peri pantōn tōn sklērōn hōn elalēsan kat’ autou hamartōloi asebeis",
+   "edition": {
+    "nom": "Jude 14-15, édition SBLGNT",
+    "difference": "Le Vaticanus a le même texte que l’édition, aux abréviations près. Entre Hénoch et Jude : Jude ajoute « Seigneur », dit « est venu » là où le grec d’Hénoch dit « vient », laisse de côté « détruire les impies » et remplace « toute chair » par « tous les impies »."
+   },
+   "variantes": [
+    {
+     "temoin": "Codex Sinaiticus, Jude, IVe siècle",
+     "lecture": "ἦλθεν ὁ κύριος ἐν μυριάσιν ἁγίων ἀγγέλων … ἐλέγξαι πᾶσαν ψυχήν",
+     "effet": "« avec des myriades de saints anges » : les saints sont des anges. « Toute âme » est plus proche de « toute chair » d’Hénoch que « tous les impies ».",
+     "sources": [
+      "S-2272"
+     ]
+    },
+    {
+     "temoin": "Guèze, Hénoch 1,9",
+     "lecture": "pas de phrase sur les « paroles dures »",
+     "effet": "L’araméen de Qumrân a « grandes et dures » : sur ce point, le grec et Jude gardent un texte plus ancien que le guèze.",
+     "sources": [
+      "S-2239",
+      "S-2268"
+     ]
+    },
+    {
+     "temoin": "Guèze et Jude contre le grec d’Akhmim",
+     "lecture": "« voici, il est venu » (ናሁ መጽአ, ἰδοὺ ἦλθεν) ; grec : « car il vient » (ὅτι ἔρχεται)",
+     "effet": "Jude ne suit donc pas mot pour mot le grec que nous avons. L’araméen est perdu à cet endroit.",
+     "sources": [
+      "S-2268",
+      "S-2267"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "קדישו[הי]",
+     "base": "קדיש",
+     "analyse": "adjectif pluriel + suffixe (araméen)",
+     "sens": "ses saints"
+    },
+    {
+     "forme": "[ב]שרא",
+     "base": "בשר",
+     "analyse": "nom déterminé (araméen)",
+     "sens": "la chair"
+    },
+    {
+     "forme": "עובד[י]",
+     "base": "עובד",
+     "analyse": "nom pluriel construit (araméen)",
+     "sens": "les œuvres de"
+    },
+    {
+     "forme": "רברבן",
+     "base": "רב",
+     "analyse": "adjectif féminin pluriel (araméen)",
+     "sens": "grandes, orgueilleuses"
+    },
+    {
+     "forme": "וקשין",
+     "base": "קשי",
+     "analyse": "adjectif pluriel (araméen)",
+     "sens": "et dures"
+    },
+    {
+     "forme": "ἔρχεται",
+     "base": "ἔρχομαι",
+     "analyse": "présent, 3e singulier",
+     "sens": "il vient"
+    },
+    {
+     "forme": "μυριάσιν",
+     "base": "μυριάς",
+     "analyse": "nom féminin pluriel, datif",
+     "sens": "dizaines de milliers, foules"
+    },
+    {
+     "forme": "ἁγίοις",
+     "base": "ἅγιος",
+     "analyse": "adjectif pluriel, datif",
+     "sens": "saints"
+    },
+    {
+     "forme": "κρίσιν",
+     "base": "κρίσις",
+     "analyse": "nom féminin, accusatif",
+     "sens": "jugement"
+    },
+    {
+     "forme": "κατὰ πάντων",
+     "base": "κατά, πᾶς",
+     "analyse": "préposition + génitif",
+     "sens": "contre tous"
+    },
+    {
+     "forme": "ἀπολέσει",
+     "base": "ἀπόλλυμι",
+     "analyse": "futur, 3e singulier",
+     "sens": "il détruira"
+    },
+    {
+     "forme": "ἀσεβεῖς",
+     "base": "ἀσεβής",
+     "analyse": "adjectif pluriel",
+     "sens": "impies"
+    },
+    {
+     "forme": "ἐλέγξει",
+     "base": "ἐλέγχω",
+     "analyse": "futur, 3e singulier",
+     "sens": "il convaincra, il prouvera la faute"
+    },
+    {
+     "forme": "πᾶσαν σάρκα",
+     "base": "σάρξ",
+     "analyse": "nom féminin, accusatif",
+     "sens": "toute chair, tout être vivant"
+    },
+    {
+     "forme": "ἔργων",
+     "base": "ἔργον",
+     "analyse": "nom neutre pluriel, génitif",
+     "sens": "œuvres, actes"
+    },
+    {
+     "forme": "ἠσέβησαν",
+     "base": "ἀσεβέω",
+     "analyse": "aoriste, 3e pluriel",
+     "sens": "ils ont commis (l’impiété)"
+    },
+    {
+     "forme": "σκληρῶν … λόγων",
+     "base": "σκληρός, λόγος",
+     "analyse": "adjectif + nom, génitif pluriel",
+     "sens": "paroles dures"
+    },
+    {
+     "forme": "κατελάλησαν",
+     "base": "καταλαλέω",
+     "analyse": "aoriste, 3e pluriel",
+     "sens": "ils ont dit contre, médit"
+    },
+    {
+     "forme": "ἁμαρτωλοί",
+     "base": "ἁμαρτωλός",
+     "analyse": "adjectif pluriel",
+     "sens": "pécheurs"
+    },
+    {
+     "forme": "ἰδού",
+     "base": "ἰδού",
+     "analyse": "particule (Jude)",
+     "sens": "voici"
+    },
+    {
+     "forme": "ἦλθεν",
+     "base": "ἔρχομαι",
+     "analyse": "aoriste, 3e singulier (Jude)",
+     "sens": "est venu, vint"
+    },
+    {
+     "forme": "κύριος",
+     "base": "κύριος",
+     "analyse": "nom masculin (Jude)",
+     "sens": "le Seigneur"
+    },
+    {
+     "forme": "ἐν ἁγίαις μυριάσιν",
+     "base": "ἅγιος, μυριάς",
+     "analyse": "datif pluriel (Jude)",
+     "sens": "au milieu de saintes myriades"
+    },
+    {
+     "forme": "መጽአ",
+     "base": "መጽአ",
+     "analyse": "accompli, 3e masculin",
+     "sens": "il est venu"
+    },
+    {
+     "forme": "በትእልፈት",
+     "base": "ትእልፊት",
+     "analyse": "nom + préposition",
+     "sens": "avec des dizaines de milliers"
+    },
+    {
+     "forme": "ቅዱሳን",
+     "base": "ቅዱስ",
+     "analyse": "adjectif pluriel",
+     "sens": "de saints"
+    },
+    {
+     "forme": "ያሐጒሎሙ",
+     "base": "አህጐለ",
+     "analyse": "inaccompli + suffixe",
+     "sens": "il les détruira"
+    },
+    {
+     "forme": "ይትዋቀስ",
+     "base": "ተዋቀሠ",
+     "analyse": "inaccompli",
+     "sens": "il plaidera, il disputera"
+    },
+    {
+     "forme": "ዘሥጋ",
+     "base": "ሥጋ",
+     "analyse": "relatif + nom",
+     "sens": "ce qui est de chair"
+    },
+    {
+     "forme": "ወረሰዩ",
+     "base": "ረሰየ",
+     "analyse": "accompli, 3e pluriel",
+     "sens": "et (qu’)ils ont commis"
+    }
+   ],
+   "litterale": "Araméen : [… les myriad]es de [ses] saints [… la ch]air, au sujet des œuvre[s …] grandes et dures […]. — Grec : Car il vient avec ses myriades et ses saints, faire jugement contre tous, et il détruira tous les impies, et il convaincra toute chair au sujet de toutes les œuvres de leur impiété qu’ils ont commises, et des paroles dures qu’ils ont dites, et au sujet de tout ce qu’ont dit contre lui des pécheurs impies. — Guèze : Et voici, il est venu avec des myriades de saints, pour faire jugement sur eux, et il détruira les impies, et il plaidera contre tout ce qui est chair, au sujet de tout ce qu’ont fait et commis contre lui les pécheurs et les impies. — Jude : Voici, le Seigneur est venu au milieu de ses saintes myriades, faire jugement contre tous et convaincre tous les impies au sujet de toutes leurs œuvres d’impiété qu’ils ont commises, et au sujet de toutes les choses dures qu’ont dites contre lui des pécheurs impies.",
+   "lisible": "Hénoch : « Il vient avec des foules immenses et avec ses saints, pour juger tout le monde. Il détruira les impies et montrera à tout être vivant le mal qu’il a fait et les paroles dures qu’il a dites contre lui. » Jude : « Voici, le Seigneur est venu avec ses foules saintes, pour juger tout le monde et montrer aux impies tout le mal qu’ils ont fait, et toutes les paroles dures que ces pécheurs ont dites contre lui. »",
+   "choix": [
+    {
+     "mot": "« saints » (קדישוהי, ἅγιοι, ቅዱሳን)",
+     "sens_possibles": "anges ; hommes saints",
+     "retenu": "saints, sans préciser",
+     "raison": "Le Sinaiticus de Jude écrit « saints anges ». Le mot seul ne dit pas « anges »."
+    },
+    {
+     "mot": "ἦλθεν",
+     "sens_possibles": "passé : « est venu » ; futur annoncé au passé, façon de parler des prophètes",
+     "retenu": "est venu",
+     "raison": "Le verbe est au passé, mais il s’agit d’une annonce ; le grec d’Hénoch a un présent."
+    },
+    {
+     "mot": "κύριος dans Jude",
+     "sens_possibles": "Dieu ; Jésus",
+     "retenu": "le Seigneur",
+     "raison": "Dans Hénoch, celui qui vient est Dieu (1,3-4). Jude ajoute « Seigneur » sans dire lequel ; ce verset seul ne tranche pas."
+    }
+   ],
+   "comparaison": {
+    "traduction": "R. H. Charles, 1917, pour Hénoch (« He cometh with ten thousands of His holy ones »)",
+    "constat": "nuance",
+    "note": "Même sens. Charles mêle le guèze et le grec ; ici les textes sont traduits séparément, ce qui fait voir les écarts."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Grec, guèze et Jude sont clairs. L’araméen, seul témoin de la langue d’origine, n’a que 26 lettres : il confirme cinq mots, pas la phrase.",
+   "entrees": [
+    "O-143"
+   ],
+   "effet": "Aucun argument du dossier ne porte sur Jude citant Hénoch. Ce qui est établi : Jude cite ce passage, et cette partie d’Hénoch est placée au IIIe siècle av. J.-C. (S-443) ; Jude n’est donc pas un second témoin de la prophétie. O-143 (la divinité de Jésus aurait grandi avec le temps) est touché de loin : Jude emploie « Seigneur » dans une phrase qui, chez Hénoch, parle de Dieu. Si « Seigneur » désigne Jésus, c’est un signe de foi haute et ancienne ; mais le verset ne le dit pas. Citer Hénoch comme prophète ne prouve pas que le livre vienne d’Hénoch.",
+   "sources": [
+    "S-2239",
+    "S-2266",
+    "S-2267",
+    "S-2268",
+    "S-2269",
+    "S-2221",
+    "S-2230",
+    "S-2273",
+    "S-2271",
+    "S-443"
+   ]
+  },
+  {
+   "id": "L-082",
+   "reference": "1 Hénoch 46,1-3 (Livre des Paraboles)",
+   "tradition": "judaïsme du Second Temple ; Église éthiopienne",
+   "langue": "guèze",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition d’A. Dillmann, 1851 (guèze), contrôlée sur l’édition de R. H. Charles, 1906, qui donne les leçons de 23 manuscrits",
+    "type": "edition",
+    "date": "édition imprimée en 1851 ; manuscrits guèzes : le plus ancien cité ici, Kebran 9, est du début du XVe siècle (S-444) ; parmi ceux de Charles, British Library Or. 485 est de la première moitié du XVIe, et Abbadie 55 peut-être du XVe",
+    "methode_date": "dates données par les catalogues d’après la forme de l’écriture (Or. 485) ; aucun témoin grec, araméen ou hébreu de ce chapitre",
+    "acces": "https://raw.githubusercontent.com/BetaMasaheft/Works/e99e697ce7f56b34a2ba740c078c257fd0e175d9/1001-2000/LIT1340EnochE.xml",
+    "lu": "Les trois versets entiers.",
+    "restitue": "Rien. Aucun manuscrit guèze n’a pu être lu directement : les images du manuscrit de Berlin (Petermann II Nachtrag 29, XVIe siècle) ont été refusées par le serveur."
+   },
+   "texte": "ወበህየ፡ ርኢኩ፡ ዘሎቱ፡ ርእሰ፡ መዋዕል፡ ወርእሱ፡ ከመ፡ ፀምር፡ ጸዐዳ፡ ወምስሌሁ፡ ካልእ፡ ዘገጹ፡ ከመ፡ ርእየተ፡ ሰብእ፡ ወምሉእ፡ ጸጋ፡ ገጹ፡ ከመ፡ ፩እመላእክት፡ ቅዱሳን። ወተስእልክዎ፡ ለ፩እመላእክት፡ ዘየሐውር፡ ምስሌየ፡ ወኲሎ፡ ኅቡኣተ፡ ዘአርአየኒ፡ በእንተ፡ ዝኩ፡ ወልደ፡ ሰብእ፡ መኑ፡ ውእቱ፡ ወእምአይቴ፡ ይከውን፡ ውእቱ፡ በእንተ፡ ምንት፡ ምስለ፡ ርእሰ፡ መዋዕል፡ የሐውር። ወአውሥአኒ፡ ወይቤለኒ፡ ዝንቱ፡ ውእቱ፡ ወልደ፡ ሰብእ፡ ዘሎቱ፡ ኮነ፡ ጽድቅ፡ ወጽድቅ፡ ምስሌሁ፡ ኃደረ፡ ወኲሎ፡ መዛግብተ፡ ዘኅቡእ፡ ውእቱ፡ ይከሥት፡ እስመ፡ እግዚአ፡ መናፍስት፡ ኪያሁ፡ ኀረየ፡ ወዘክፍሉ፡ ኲሎ፡ ሞአ፡ በቅድመ፡ እግዚአ፡ መናፍስት፡ በርትዕ፡ ለዓለም።",
+   "translitteration": "wa-bahǝya rǝʾiku za-lottu rǝʾsa mawāʿǝl wa-rǝʾsu kama ḍamr ṣaʿadā wa-mǝslehu kālǝʾ za-gaṣṣu kama rǝʾyata sabʾ wa-mǝluʾ ṣaggā gaṣṣu kama ʾaḥadu ʾǝm-malāʾǝkt qǝddusān. wa-tasǝʾǝlkǝwwo la-ʾaḥadu ʾǝm-malāʾǝkt za-yaḥawwǝr mǝsleya wa-kʷǝllo ḫǝbuʾāta za-ʾarʾayani ba-ʾǝnta zǝkku walda sabʾ mannu wǝʾǝtu wa-ʾǝm-ʾaytē yǝkawwǝn wǝʾǝtu ba-ʾǝnta mǝnt mǝsla rǝʾsa mawāʿǝl yaḥawwǝr. wa-ʾawśǝʾani wa-yǝbēlani zǝntu wǝʾǝtu walda sabʾ za-lottu kona ṣǝdq wa-ṣǝdq mǝslehu ḫadara wa-kʷǝllo mazāgǝbta za-ḫǝbuʾ wǝʾǝtu yǝkaśśǝt ʾǝsma ʾǝgziʾa manāfǝst kiyāhu ḫaraya wa-za-kǝflu kʷǝllo moʾa ba-qǝdma ʾǝgziʾa manāfǝst ba-rǝtʿ la-ʿālam.",
+   "edition": {
+    "nom": "Édition de Charles, 1906 ; texte courant éthiopien",
+    "difference": "Aucune qui change le sens. Le texte courant dit « l’un des anges saints » au verset 2."
+   },
+   "variantes": [
+    {
+     "temoin": "Manuscrits g et m, d’après Charles, 1906",
+     "lecture": "እግዚአ መንፈሳት au lieu de እግዚአ መናፍስት",
+     "effet": "Deux pluriels du même mot : « Seigneur des esprits » dans les deux cas.",
+     "sources": [
+      "S-2269"
+     ]
+    },
+    {
+     "temoin": "Plusieurs manuscrits récents, d’après Charles, 1906",
+     "lecture": "ajout de ኲሎ, « tout », au verset 3",
+     "effet": "« dont la part a tout vaincu » ; les plus anciens ont seulement « dont la part a vaincu ». Sens renforcé, pas changé.",
+     "sources": [
+      "S-2269"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ወበህየ",
+     "base": "በህየ",
+     "analyse": "adverbe",
+     "sens": "et là"
+    },
+    {
+     "forme": "ርኢኩ",
+     "base": "ርእየ",
+     "analyse": "accompli, 1re personne",
+     "sens": "j’ai vu"
+    },
+    {
+     "forme": "ዘሎቱ",
+     "base": "ዘ + ለ",
+     "analyse": "relatif + pronom",
+     "sens": "celui à qui (est)"
+    },
+    {
+     "forme": "ርእሰ መዋዕል",
+     "base": "ርእስ, ዕለት (pluriel መዋዕል)",
+     "analyse": "nom + nom pluriel, état construit",
+     "sens": "tête des jours"
+    },
+    {
+     "forme": "ከመ ፀምር ጸዐዳ",
+     "base": "ፀምር, ጸዐዳ",
+     "analyse": "« comme » + nom + adjectif",
+     "sens": "comme de la laine blanche"
+    },
+    {
+     "forme": "ካልእ",
+     "base": "ካልእ",
+     "analyse": "adjectif",
+     "sens": "un autre"
+    },
+    {
+     "forme": "ገጹ",
+     "base": "ገጽ",
+     "analyse": "nom + suffixe",
+     "sens": "son visage"
+    },
+    {
+     "forme": "ርእየተ ሰብእ",
+     "base": "ርእየት, ሰብእ",
+     "analyse": "état construit",
+     "sens": "l’apparence d’un homme"
+    },
+    {
+     "forme": "ምሉእ ጸጋ",
+     "base": "ምሉእ, ጸጋ",
+     "analyse": "participe + nom",
+     "sens": "plein de grâce, de charme"
+    },
+    {
+     "forme": "፩እመላእክት ቅዱሳን",
+     "base": "አሐዱ, መልአክ, ቅዱስ",
+     "analyse": "nombre + « de » + noms pluriels",
+     "sens": "un des anges saints"
+    },
+    {
+     "forme": "ተስእልክዎ",
+     "base": "ተስእለ",
+     "analyse": "accompli, 1re personne + suffixe",
+     "sens": "je l’interrogeai"
+    },
+    {
+     "forme": "ኅቡኣተ",
+     "base": "ኅቡእ",
+     "analyse": "participe féminin pluriel",
+     "sens": "choses cachées"
+    },
+    {
+     "forme": "ዘአርአየኒ",
+     "base": "አርአየ",
+     "analyse": "relatif + accompli + suffixe",
+     "sens": "qui me montra"
+    },
+    {
+     "forme": "ዝኩ",
+     "base": "ዝኩ",
+     "analyse": "démonstratif",
+     "sens": "ce … -là"
+    },
+    {
+     "forme": "ወልደ ሰብእ",
+     "base": "ወልድ, ሰብእ",
+     "analyse": "état construit",
+     "sens": "fils d’homme, être humain"
+    },
+    {
+     "forme": "መኑ",
+     "base": "መኑ",
+     "analyse": "interrogatif",
+     "sens": "qui"
+    },
+    {
+     "forme": "እምአይቴ",
+     "base": "አይቴ",
+     "analyse": "« de » + interrogatif",
+     "sens": "d’où"
+    },
+    {
+     "forme": "አውሥአኒ",
+     "base": "አውሥአ",
+     "analyse": "accompli + suffixe",
+     "sens": "il me répondit"
+    },
+    {
+     "forme": "ኮነ",
+     "base": "ኮነ",
+     "analyse": "accompli",
+     "sens": "fut, est advenu"
+    },
+    {
+     "forme": "ጽድቅ",
+     "base": "ጽድቅ",
+     "analyse": "nom",
+     "sens": "justice"
+    },
+    {
+     "forme": "ኃደረ",
+     "base": "ኀደረ",
+     "analyse": "accompli",
+     "sens": "a demeuré"
+    },
+    {
+     "forme": "መዛግብተ",
+     "base": "መዝገብ",
+     "analyse": "nom pluriel",
+     "sens": "trésors"
+    },
+    {
+     "forme": "ይከሥት",
+     "base": "ከሠተ",
+     "analyse": "inaccompli",
+     "sens": "il découvre, il ouvre"
+    },
+    {
+     "forme": "እግዚአ መናፍስት",
+     "base": "እግዚእ, መንፈስ",
+     "analyse": "état construit",
+     "sens": "le Seigneur des esprits"
+    },
+    {
+     "forme": "ኀረየ",
+     "base": "ኀርየ",
+     "analyse": "accompli",
+     "sens": "il a choisi"
+    },
+    {
+     "forme": "ክፍሉ",
+     "base": "ክፍል",
+     "analyse": "nom + suffixe",
+     "sens": "sa part"
+    },
+    {
+     "forme": "ሞአ",
+     "base": "ሞአ",
+     "analyse": "accompli",
+     "sens": "a vaincu, l’a emporté"
+    },
+    {
+     "forme": "በርትዕ",
+     "base": "ርትዕ",
+     "analyse": "« par » + nom",
+     "sens": "par la droiture"
+    },
+    {
+     "forme": "ለዓለም",
+     "base": "ዓለም",
+     "analyse": "« à » + nom",
+     "sens": "pour toujours"
+    }
+   ],
+   "litterale": "1. Et là je vis (quelqu’un) à qui (est) une tête de jours, et sa tête (était) comme de la laine blanche, et avec lui un autre, dont le visage (était) comme l’apparence d’un homme, et plein de grâce son visage, comme l’un des anges saints. 2. Et j’interrogeai l’un des anges, qui allait avec moi et qui me montra toutes les choses cachées, au sujet de ce fils d’homme : qui est-il, et d’où est-il, pour quoi va-t-il avec la Tête des jours ? 3. Et il me répondit et me dit : Celui-ci est le fils d’homme à qui la justice est advenue, et la justice a demeuré avec lui, et tous les trésors de ce qui est caché, c’est lui qui les découvre ; car le Seigneur des esprits l’a choisi, lui dont la part a tout vaincu devant le Seigneur des esprits, par la droiture, pour toujours.",
+   "lisible": "Là, je vis quelqu’un de très grand âge, à la tête blanche comme de la laine. Avec lui se tenait un autre, au visage d’homme, plein de grâce comme celui d’un ange saint. Je demandai à l’ange qui m’accompagnait et me montrait les choses cachées qui était ce fils d’homme, d’où il venait et pourquoi il allait avec celui qui a la Tête des jours. Il me répondit : « C’est le fils d’homme à qui appartient la justice. La justice habite avec lui, et il découvre tous les trésors cachés. Le Seigneur des esprits l’a choisi, et sa part l’emporte devant lui, par la droiture, pour toujours. »",
+   "choix": [
+    {
+     "mot": "ወልደ ሰብእ",
+     "sens_possibles": "« un être humain » ; titre, « le Fils de l’homme »",
+     "retenu": "fils d’homme",
+     "raison": "Au verset 2 le mot suit « un visage d’homme » et porte « ce » : c’est d’abord une description. Au fil du livre, l’expression désigne toujours la même personne et devient presque un titre. Ici, le titre n’est pas encore posé."
+    },
+    {
+     "mot": "ርእሰ መዋዕል",
+     "sens_possibles": "« tête des jours », très vieux ; « commencement, chef des jours »",
+     "retenu": "tête des jours",
+     "raison": "L’image de la tête blanche comme de la laine explique le mot. L’expression rappelle Daniel 7,9."
+    },
+    {
+     "mot": "ሎቱ ኮነ ጽድቅ",
+     "sens_possibles": "« à qui est la justice » ; « à qui la justice est advenue »",
+     "retenu": "les deux sont dites",
+     "raison": "Le verbe est à l’accompli ; le texte ne dit pas depuis quand."
+    }
+   ],
+   "comparaison": {
+    "traduction": "R. H. Charles, 1917 (« This is the Son of Man who hath righteousness »)",
+    "constat": "nuance",
+    "note": "Même sens. Charles met des majuscules à « Son of Man » : il en fait un titre dès ce verset. Le guèze n’a pas de majuscules et écrit « ce fils d’homme »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte guèze clair et stable dans les manuscrits. Mais c’est une traduction éthiopienne, sans aucun témoin plus ancien que le XVe siècle ; l’original (grec, araméen ou hébreu) est perdu.",
+   "entrees": [
+    "O-143",
+    "O-141"
+   ],
+   "effet": "O-143 : si les Paraboles datent d’avant les Évangiles ou de leur temps, l’idée d’un « fils d’homme » céleste choisi par Dieu existait déjà dans le judaïsme. La foi en un Jésus céleste n’aurait donc pas eu besoin d’une longue croissance ni d’une source païenne. Dans l’autre sens : ce livre manque à Qumrân, sa date est discutée, et il n’a été transmis que par des copistes chrétiens. Le poids de l’argument reste limité. O-141 emploie « Fils de l’homme » : le mot, à lui seul, veut d’abord dire « être humain ».",
+   "sources": [
+    "S-2268",
+    "S-2269",
+    "S-2270",
+    "S-2271",
+    "S-443",
+    "S-444"
+   ]
+  },
+  {
+   "id": "L-083",
+   "reference": "1 Hénoch 48,2-6 (Livre des Paraboles)",
+   "tradition": "judaïsme du Second Temple ; Église éthiopienne",
+   "langue": "guèze",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition d’A. Dillmann, 1851 (guèze), contrôlée sur l’édition de R. H. Charles, 1906, qui donne les leçons de 23 manuscrits",
+    "type": "edition",
+    "date": "édition imprimée en 1851 ; manuscrits guèzes : le plus ancien cité ici, Kebran 9, est du début du XVe siècle (S-444) ; parmi ceux de Charles, British Library Or. 485 est de la première moitié du XVIe, et Abbadie 55 peut-être du XVe",
+    "methode_date": "dates données par les catalogues d’après la forme de l’écriture (Or. 485) ; aucun témoin grec, araméen ou hébreu de ce chapitre",
+    "acces": "https://raw.githubusercontent.com/BetaMasaheft/Works/e99e697ce7f56b34a2ba740c078c257fd0e175d9/1001-2000/LIT1340EnochE.xml",
+    "lu": "Les cinq versets entiers. Pages 90 et 91 de Charles lues sur l’image, avec les variantes.",
+    "restitue": "Rien. Aucun manuscrit guèze n’a pu être lu directement : les images du manuscrit de Berlin (XVIe siècle) ont été refusées par le serveur."
+   },
+   "texte": "ወበይእቲ፡ ሰዓት፡ ተጸውዐ፡ ዝኩ፡ ወልደ፡ ሰብእ፡ በኀበ፡ እግዚአ፡ መናፍስት፡ ወስሙ፡ መቅድመ፡ ርእሰ፡ መዋዕል። ወዘእንበለ፡ ይትፈጠር፡ ፀሐይ፡ ወተአምር፡ ዘእንበለ፡ ይትገበሩ፡ ከዋክብተ፡ ሰማይ፡ ወስሙ፡ ተጸውዐ፡ በቅድመ፡ እግዚአ፡ መናፍስት። ውእቱ፡ ይከውን፡ በትረ፡ ለጻድቃን፡ ወቅዱሳን፡ ከመ፡ ቦቱ፡ ይትመርጐዙ፡ ወኢይደቁ፡ ወውእቱ፡ ብርሃነ፡ አሕዛብ፡ ወውእቱ፡ ይከውን፡ ተስፋ፡ ለእለ፡ የሐሙ፡ በልቦሙ። ይወድቁ፡ ወይሰግዱ፡ ቅድሜሁ፡ ኲሎሙ፡ እለ፡ የኀድሩ፡ ዲበ፡ የብስ፡ ወይባርክዎ፡ ወይሴብሕዎ፡ ወይዜምሩ፡ ሎቱ፡ ለስመ፡ እግዚአ፡ መናፍስት። ወበእንተዝ፡ ኮነ፡ ኅሩየ፡ ወኅቡአ፡ በቅድሜሁ፡ እምቅድመ፡ ይትፈጠር፡ ዓለም፡ ወእስከ፡ ለዓለም፡ በቅድሜሁ።",
+   "translitteration": "2. wa-ba-yǝʾǝti saʿāt taṣawwǝʿa zǝkku walda sabʾ ba-ḫaba ʾǝgziʾa manāfǝst wa-sǝmu maqdǝma rǝʾsa mawāʿǝl. 3. wa-za-ʾǝnbala yǝtfaṭar ḍaḥay wa-taʾāmǝr za-ʾǝnbala yǝtgabaru kawākǝbta samāy wa-sǝmu taṣawwǝʿa ba-qǝdma ʾǝgziʾa manāfǝst. 4. wǝʾǝtu yǝkawwǝn batra la-ṣādǝqān wa-qǝddusān kama bottu yǝtmargʷazu wa-ʾi-yǝdaqu wa-wǝʾǝtu bǝrhāna ʾaḥzāb wa-wǝʾǝtu yǝkawwǝn tasfā la-ʾǝlla yaḥammu ba-lǝbbomu. 5. yǝwaddǝqu wa-yǝsaggǝdu qǝdmēhu kʷǝllomu ʾǝlla yaḫaddǝru diba yabs wa-yǝbārrǝkǝwwo wa-yǝsēbbǝḥǝwwo wa-yǝzēmmǝru lottu la-sǝma ʾǝgziʾa manāfǝst. 6. wa-ba-ʾǝntazǝ kona ḫǝruya wa-ḫǝbuʾa ba-qǝdmēhu ʾǝm-qǝdma yǝtfaṭar ʿālam wa-ʾǝska la-ʿālam ba-qǝdmēhu.",
+   "edition": {
+    "nom": "Édition de Charles, 1906 ; texte courant éthiopien",
+    "difference": "Verset 6 : le texte courant s’arrête à « avant que soit créé le monde » et n’a pas « et pour toujours ». Tous ont « avant que soit créé le monde »."
+   },
+   "variantes": [
+    {
+     "temoin": "Manuscrits g, t et u, dont g = British Library Or. 485, première moitié du XVIe siècle, et u = Abbadie 55, peut-être du XVe, d’après Charles",
+     "lecture": "Verset 6 : ዘእንበለ ይትፈጠር ዓለም ወእስከ ለዓለም",
+     "effet": "« avant que soit créé le monde et pour toujours », sans répéter « devant lui ». « Avant la création » est donc dans les manuscrits les plus anciens, pas seulement dans les récents.",
+     "sources": [
+      "S-2269"
+     ]
+    },
+    {
+     "temoin": "Manuscrits g, m, q et t, d’après Charles",
+     "lecture": "Verset 2 : ወልደ ሰብእ ዝኩ, « le fils d’homme, celui-là »",
+     "effet": "Même sens ; l’expression reste précédée ou suivie de « celui-là ».",
+     "sources": [
+      "S-2269"
+     ]
+    },
+    {
+     "temoin": "Manuscrits du groupe ancien, d’après Charles",
+     "lecture": "Verset 4 : sans « et les saints »",
+     "effet": "« un bâton pour les justes ». Ne change pas l’argument.",
+     "sources": [
+      "S-2269"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "በይእቲ ሰዓት",
+     "base": "ሰዐት",
+     "analyse": "« à » + démonstratif + nom",
+     "sens": "à cette heure-là"
+    },
+    {
+     "forme": "ተጸውዐ",
+     "base": "ጸውዐ",
+     "analyse": "accompli passif, 3e masculin",
+     "sens": "fut appelé, nommé"
+    },
+    {
+     "forme": "ዝኩ ወልደ ሰብእ",
+     "base": "ወልድ, ሰብእ",
+     "analyse": "démonstratif + état construit",
+     "sens": "ce fils d’homme"
+    },
+    {
+     "forme": "በኀበ",
+     "base": "ኀበ",
+     "analyse": "préposition de lieu",
+     "sens": "auprès de"
+    },
+    {
+     "forme": "እግዚአ መናፍስት",
+     "base": "እግዚእ, መንፈስ",
+     "analyse": "état construit",
+     "sens": "le Seigneur des esprits"
+    },
+    {
+     "forme": "ስሙ",
+     "base": "ስም",
+     "analyse": "nom + suffixe",
+     "sens": "son nom"
+    },
+    {
+     "forme": "መቅድመ",
+     "base": "መቅደም",
+     "analyse": "préposition",
+     "sens": "devant, en présence de (ou : avant)"
+    },
+    {
+     "forme": "ርእሰ መዋዕል",
+     "base": "ርእስ, ዕለት",
+     "analyse": "état construit",
+     "sens": "la Tête des jours"
+    },
+    {
+     "forme": "ዘእንበለ",
+     "base": "እንበለ",
+     "analyse": "conjonction + subjonctif",
+     "sens": "avant que"
+    },
+    {
+     "forme": "ይትፈጠር",
+     "base": "ፈጠረ",
+     "analyse": "subjonctif passif",
+     "sens": "soit créé"
+    },
+    {
+     "forme": "ፀሐይ",
+     "base": "ፀሓይ",
+     "analyse": "nom",
+     "sens": "soleil"
+    },
+    {
+     "forme": "ተአምር",
+     "base": "ትእምርት",
+     "analyse": "nom pluriel",
+     "sens": "les signes (du ciel)"
+    },
+    {
+     "forme": "ይትገበሩ",
+     "base": "ገብረ",
+     "analyse": "subjonctif passif pluriel",
+     "sens": "soient faites"
+    },
+    {
+     "forme": "ከዋክብተ ሰማይ",
+     "base": "ኮከብ, ሰማይ",
+     "analyse": "état construit",
+     "sens": "les étoiles du ciel"
+    },
+    {
+     "forme": "በቅድመ",
+     "base": "ቅድመ",
+     "analyse": "préposition",
+     "sens": "devant"
+    },
+    {
+     "forme": "በትረ",
+     "base": "በትር",
+     "analyse": "nom",
+     "sens": "bâton"
+    },
+    {
+     "forme": "ይትመርጐዙ",
+     "base": "ተመርጐዘ",
+     "analyse": "subjonctif pluriel",
+     "sens": "qu’ils s’appuient"
+    },
+    {
+     "forme": "ኢይደቁ",
+     "base": "ወድቀ",
+     "analyse": "négation + subjonctif",
+     "sens": "qu’ils ne tombent pas"
+    },
+    {
+     "forme": "ብርሃነ አሕዛብ",
+     "base": "ብርሃን, ሕዝብ",
+     "analyse": "état construit",
+     "sens": "la lumière des peuples, des nations"
+    },
+    {
+     "forme": "ተስፋ",
+     "base": "ተስፋ",
+     "analyse": "nom",
+     "sens": "espoir"
+    },
+    {
+     "forme": "የሐሙ",
+     "base": "ሐመ",
+     "analyse": "inaccompli pluriel",
+     "sens": "souffrent"
+    },
+    {
+     "forme": "ይሰግዱ",
+     "base": "ሰገደ",
+     "analyse": "inaccompli pluriel",
+     "sens": "ils se prosterneront"
+    },
+    {
+     "forme": "የብስ",
+     "base": "የብስ",
+     "analyse": "nom",
+     "sens": "la terre sèche"
+    },
+    {
+     "forme": "ኮነ",
+     "base": "ኮነ",
+     "analyse": "accompli",
+     "sens": "il fut, il a été"
+    },
+    {
+     "forme": "ኅሩየ",
+     "base": "ኅሩይ",
+     "analyse": "participe passif",
+     "sens": "choisi, élu"
+    },
+    {
+     "forme": "ኅቡአ",
+     "base": "ኅቡእ",
+     "analyse": "participe passif",
+     "sens": "caché"
+    },
+    {
+     "forme": "በቅድሜሁ",
+     "base": "ቅድመ",
+     "analyse": "préposition + suffixe",
+     "sens": "devant lui"
+    },
+    {
+     "forme": "እምቅድመ",
+     "base": "ቅድመ",
+     "analyse": "conjonction + subjonctif",
+     "sens": "avant que"
+    },
+    {
+     "forme": "ዓለም",
+     "base": "ዓለም",
+     "analyse": "nom",
+     "sens": "monde ; durée sans fin"
+    },
+    {
+     "forme": "ወእስከ ለዓለም",
+     "base": "ዓለም",
+     "analyse": "« jusqu’à » + nom",
+     "sens": "et pour toujours"
+    }
+   ],
+   "litterale": "2. Et à cette heure-là, ce fils d’homme fut appelé auprès du Seigneur des esprits, et son nom devant la Tête des jours. 3. Et avant que soient créés le soleil et les signes, avant que soient faites les étoiles du ciel, et son nom fut appelé devant le Seigneur des esprits. 4. Lui sera un bâton pour les justes et les saints, pour qu’ils s’appuient sur lui et ne tombent pas, et lui (est) la lumière des nations, et lui sera l’espoir de ceux qui souffrent dans leur cœur. 5. Ils tomberont et se prosterneront devant lui, tous ceux qui demeurent sur la terre sèche, et ils le béniront, et ils le loueront, et ils chanteront pour lui, pour le nom du Seigneur des esprits. 6. Et à cause de cela, il a été choisi et caché devant lui, avant que soit créé le monde, et pour toujours, devant lui.",
+   "lisible": "À cette heure-là, ce fils d’homme fut nommé auprès du Seigneur des esprits, et son nom fut dit devant la Tête des jours. Avant que le soleil et les signes du ciel soient créés, avant que les étoiles soient faites, son nom fut prononcé devant le Seigneur des esprits. Il sera un bâton pour les justes et les saints : ils s’appuieront sur lui et ne tomberont pas. Il est la lumière des nations et l’espoir de ceux qui ont le cœur malade. Tous les habitants de la terre tomberont à genoux devant lui, et ils béniront, loueront et chanteront le nom du Seigneur des esprits. C’est pour cela qu’il a été choisi et caché devant Dieu, avant la création du monde et pour toujours.",
+   "choix": [
+    {
+     "mot": "መቅድመ (verset 2)",
+     "sens_possibles": "« devant », en présence de ; « avant », dans le temps",
+     "retenu": "devant",
+     "raison": "Dillmann, dans son dictionnaire, classe ce verset sous « en présence de ». Ce mot-là ne prouve donc pas une existence avant le temps ; les versets 3 et 6 le disent avec d’autres mots."
+    },
+    {
+     "mot": "« son nom fut appelé … avant que » (3) et « choisi et caché … avant que » (6)",
+     "sens_possibles": "il existait réellement avant le monde ; Dieu l’avait seulement prévu et nommé",
+     "retenu": "non tranché",
+     "raison": "Le texte dit nommé, choisi et caché avant la création. Il ne dit pas « il existait ». « Caché devant lui » va mieux avec quelqu’un qui est là ; « nommé » peut aller avec un projet. Les spécialistes sont partagés."
+    },
+    {
+     "mot": "ኅሩየ",
+     "sens_possibles": "« élu », titre ; « choisi », participe",
+     "retenu": "choisi",
+     "raison": "C’est ici un participe avec « a été », pas le titre « l’Élu » employé ailleurs dans le livre."
+    },
+    {
+     "mot": "ይሴብሕዎ ወይዜምሩ ሎቱ",
+     "sens_possibles": "« ils le loueront », lui, le fils d’homme ; « ils loueront » le nom du Seigneur",
+     "retenu": "les deux restent possibles",
+     "raison": "Le guèze a un pronom « lui », puis « pour le nom du Seigneur des esprits ». On ne peut pas en tirer sûrement un culte rendu au fils d’homme. La prosternation, elle, se fait bien « devant lui »."
+    }
+   ],
+   "comparaison": {
+    "traduction": "R. H. Charles, 1917 (« hath he been chosen and hidden before Him, Before the creation of the world »)",
+    "constat": "accord",
+    "note": "Même sens au verset 6. Au verset 5, Charles rapporte la louange au seul Seigneur des esprits ; le guèze de Dillmann garde un « lui » qui peut être le fils d’homme."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte guèze clair, « avant la création » présent dans tous les manuscrits cités. Mais une seule langue de traduction, des copies au plus tôt du XVe siècle, faites par des chrétiens, et un sens discuté (existence réelle ou projet).",
+   "entrees": [
+    "O-143"
+   ],
+   "effet": "O-143 : ce texte, tenu ici pour juif (J. T. Milik y voyait une œuvre chrétienne tardive, S-444), donne à un « fils d’homme » un nom prononcé avant la création, et fait tomber toute la terre devant lui. L’idée d’un envoyé présent auprès de Dieu avant le monde n’était donc pas étrangère au judaïsme : cela affaiblit la thèse d’une lente croissance, si le livre est bien du Ier siècle. Dans l’autre sens : il est « choisi » par Dieu, distinct de lui, et jamais appelé Dieu ; et la date comme la transmission sont incertaines. Le texte ne prouve pas la divinité de Jésus, il montre un vocabulaire disponible.",
+   "sources": [
+    "S-2268",
+    "S-2269",
+    "S-2270",
+    "S-2271",
+    "S-2274",
+    "S-2275",
+    "S-443",
+    "S-444"
+   ]
+  },
+  {
+   "id": "L-084",
+   "reference": "Évangile selon Thomas, prologue et paroles 1 à 3",
+   "tradition": "christianisme ancien, livre non retenu dans le Nouveau Testament",
+   "langue": "grec, copte",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Papyrus d’Oxyrhynque 654 (Londres, British Library, Pap. 1531 verso), lignes 1 à 21 ; codex II de Nag Hammadi (Le Caire, 10544), p. 32-33, pour le texte complet",
+    "type": "manuscrit",
+    "date": "papyrus : 250-299 selon le DCLP, IIe-IIIe siècle selon d’autres (S-451) ; codex copte : IVe siècle (S-451)",
+    "methode_date": "non dite sur les pages lues ; le papyrus est écrit au dos d’un autre document",
+    "acces": "https://raw.githubusercontent.com/papyri/idp.data/master/DCLP/62/62840.xml",
+    "lu": "Le début de chaque ligne du papyrus, soit la moitié des lettres (303 sur 604) ; tout le texte copte.",
+    "restitue": "La fin de chaque ligne du papyrus est perdue et refaite d’après le copte. Sont restitués, et non lus : « cachées », « Judas », « interprétation », « mort », « de Dieu », « au-dehors », « fils », « pauvreté » (première fois)."
+   },
+   "texte": "Grec, P. Oxy. 654 : 1 οὗτοι οἱ {οἱ} λόγοι οἱ [ἀπόκρυφοι οὓς ἐλά-] / 2 λησεν Ἰη(σοῦ)ς ὁ ζῶν κ[αὶ ἔγραψεν Ἰούδας ὁ] / 3 καὶ Θωμᾶ‹ς›. καὶ εἶπεν· [ὅστις ἂν τὴν ἑρμηνεί-] / 4 αν τῶν λόγων τούτ[ων εὑρίσκῃ, θανάτου] / 5 οὐ μὴ γεύσηται. [λέγει Ἰη(σοῦ)ς·] / 6 μὴ παυσάσθω ὁ ζη[τῶν τοῦ ζητεῖν ἕως ἂν] / 7 εὕρῃ, καὶ ὅταν εὕρῃ [θαμβηθήσεται καὶ θαμ-] / 8 βηθεὶς βασιλεύσῃ κα[ὶ βασιλεύσας ἀναπα-] / 9 ήσεται. λέγει Ἰ[η(σοῦ)ς· ἐὰν] / 10 οἱ ἕλκοντες ἡμᾶς [εἴπωσιν ὑμῖν· ἰδοὺ] / 11 ἡ βασιλεία ἐν οὐρα[νῷ, ὑμᾶς φθήσεται] / 12 τὰ πετεινὰ τοῦ οὐρ[ανοῦ. ἐὰν δ’ εἴπωσιν ὅ-] / 13 τι ὑπὸ τὴν γήν ἐστ[ιν, εἰσελεύσονται] / 14 οἱ ἰχθύες τῆς θαλά[σσης προφθάσαν-] / 15 τες ὑμᾶς· καὶ ἡ βασ[ιλεία τοῦ θ(εο)ῦ] / 16 ἐντὸς ὑμῶν [ἐστι κἀκτός· ὃς ἂν ἑαυτὸν] / 17 γνῷ, ταύτην εὑρή[σει, καὶ ὅτε ὑμεῖς] / 18 ἑαυτοὺς γνώσεσθαι, [εἴσεσθε ὅτι υἱοί] / 19 ἐστε ὑμεῖς τοῦ πατρὸς τοῦ ζ[ῶντος· εἰ δὲ μὴ] / 20 γνώσ‹εσ›θε ἑαυτοὺς, ἐν [τῇ πτωχείᾳ ἐστὲ,] / 21 καὶ ὑμεῖς ἐστε ἡ πτω[χεία.] — Copte, codex II de Nag Hammadi : [Prologue] ⲛⲁⲉⲓ ⲛⲉ ⲛ̄ϣⲁϫⲉ ⲉⲑⲏⲡ⳿ ⲉⲛⲧⲁⲓ︤ⲥ︥ ⲉⲧⲟⲛϩ ϫⲟⲟⲩ ⲁⲩⲱ ⲁϥⲥϩⲁⲓ̈ⲥⲟⲩ ⲛ̄ϭⲓⲇⲓⲇⲩⲙⲟⲥ ⲓ̈ⲟⲩⲇⲁⲥ ⲑⲱⲙⲁⲥ [1] ⲁⲩⲱ ⲡⲉϫⲁϥ ϫⲉⲡⲉⲧⲁϩⲉ ⲉⲑⲉⲣⲙⲏⲛⲉⲓⲁ ⲛ̄ⲛⲉⲉⲓϣⲁϫⲉ ϥⲛⲁϫⲓϯⲡⲉ ⲁⲛ ⲙ̄ⲡⲙⲟⲩ · [2] ⲡⲉϫⲉⲓ︤ⲥ︥ ⲙⲛ̄ⲧⲣⲉϥ⳿ⲗⲟ ⲛ̄ϭⲓⲡⲉⲧ⳿ϣⲓⲛⲉ ⲉϥ⳿ϣⲓⲛⲉ ϣⲁⲛⲧⲉϥ⳿ϭⲓⲛⲉ ⲁⲩⲱ ϩⲟⲧⲁⲛ⳿ ⲉϥϣⲁⲛϭⲓⲛⲉ ϥⲛⲁϣⲧⲣ̄ⲧⲣ̄ ⲁⲩⲱ ⲉϥϣⲁⲛϣⲧⲟⲣⲧⲣ̄ ϥⲛⲁⲣ̄ϣⲡⲏⲣⲉ ⲁⲩⲱ ϥⲛⲁⲣ̄ⲣ̄ⲣ̄ⲟ ⲉϫⲙ̄ⲡⲧⲏⲣϥ [3] ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲉⲩϣⲁϫⲟⲟⲥ ⲛⲏⲧⲛ̄ ⲛ̄ϭⲓⲛⲉⲧ⳿ⲥⲱⲕ ϩⲏⲧ⳿ⲧⲏⲩⲧⲛ̄ ϫⲉⲉⲓⲥϩⲏⲏⲧⲉ ⲉⲧ⳿ⲙⲛⲧⲉⲣⲟ ϩⲛ̄ⲧⲡⲉ ⲉⲉⲓⲉ ⲛ̄ϩⲁⲗⲏⲧ⳿ ⲛⲁ ⲣϣⲟⲣⲡ⳿ ⲉⲣⲱⲧⲛ̄ ⲛ̄ⲧⲉⲧⲡⲉ ⲉⲩϣⲁⲛϫⲟⲟⲥ ⲛⲏⲧⲛ ϫⲉⲥϩⲛ̄ⲑⲁⲗⲁⲥⲥⲁ ⲉⲉⲓⲉ ⲛ̄ⲧⲃⲧ⳿ ⲛⲁ ⲣ̄ϣⲟⲣⲡ⳿ ⲉⲣⲱⲧⲛ̄ ⲁⲗⲗⲁ ⲧⲙⲛ̄ⲧⲉⲣⲟ ⲥⲙ̄ⲡⲉⲧⲛ̄ϩⲟⲩⲛ⳿ ⲁⲩⲱ ⲥⲙ̄ⲡⲉⲧⲛ̄ⲃⲁⲗ ϩⲟⲧⲁⲛ ⲉⲧⲉⲧⲛ̄ϣⲁⲛⲥⲟⲩⲱⲛⲧⲏⲩⲧⲛ̄ ⲧⲟⲧⲉ ⲥⲉⲛⲁⲥⲟⲩⲱ⳯ⲧⲏⲛⲉ ⲁⲩⲱ ⲧⲉⲧⲛⲁⲉⲓⲙⲉ ϫⲉⲛ̄ⲧⲱⲧⲛ̄ ⲡⲉ ⲛ̄ϣⲏⲣⲉ ⲙ̄ⲡⲉⲓⲱⲧ ⲉⲧⲟⲛϩ ⲉϣⲱⲡⲉ ⲇⲉ ⲧⲉⲧⲛⲁⲥⲟⲩⲱⲛⲧⲏⲩⲧⲛ̄ ⲁⲛ ⲉⲉⲓⲉ ⲧⲉⲧⲛ̄ϣⲟⲟⲡ⳿ ϩⲛ̄ⲟⲩⲙⲛ̄ⲧϩⲏⲕⲉ ⲁⲩⲱ ⲛ̄ⲧⲱⲧⲛ̄ ⲡⲉ ⲧⲙⲛ̄ⲧϩⲏⲕⲉ",
+   "translitteration": "Grec : houtoi hoi {hoi} logoi hoi [apokryphoi hous ela]lēsen Iēsous ho zōn k[ai egrapsen Ioudas ho] kai Thōma‹s›. kai eipen: [hostis an tēn hermēnei]an tōn logōn tout[ōn heuriskē, thanatou] ou mē geusētai. [legei Iēsous:] mē pausasthō ho zē[tōn tou zētein heōs an] heurē, kai hotan heurē [thambēthēsetai kai tham]bētheis basileusē ka[i basileusas anapa]ēsetai. legei I[ēsous: ean] hoi helkontes hēmas [eipōsin hymin: idou] hē basileia en oura[nō, hymas phthēsetai] ta peteina tou our[anou. ean d’ eipōsin ho]ti hypo tēn gēn est[in, eiseleusontai] hoi ichthyes tēs thala[ssēs prophthasan]tes hymas; kai hē bas[ileia tou theou] entos hymōn [esti kaktos; hos an heauton] gnō, tautēn heurē[sei, kai hote hymeis] heautous gnōsesthai, [eisesthe hoti hyioi] este hymeis tou patros tou z[ōntos; ei de mē] gnōs‹es›the heautous, en [tē ptōcheia este,] kai hymeis este hē ptō[cheia] — Copte : naei ne n̄šače ethēp entais etonh jooou auō afshaïsou n̄ci-didymos ïoudas thōmas. auō pečaf če-petahe etermēneia n̄neeišače fnačitipe an m̄pmou. pečeis mn̄tref’lo n̄ci-pet’šine ef’šine šantef’cine auō hotan’ efšancine fnaštr̄tr̄ auō efšanštortr̄ fnar̄špēre auō fnar̄r̄r̄o ečm̄ptērf. pečeis če-eušačoos nētn̄ n̄ci-net’sōk hēt’tēutn̄ če-eishēēte et’mntero hn̄tpe eeie n̄halēt’ na ršorp’ erōtn̄ n̄tetpe eušančoos nētn če-shn̄thalassa eeie n̄tbt’ na r̄šorp’ erōtn̄ alla tmn̄tero sm̄petn̄houn’ auō sm̄petn̄bal hotan etetn̄šansouōntēutn̄ tote senasouōntēne auō tetnaeime če-n̄tōtn̄ pe n̄šēre m̄peiōt etonh ešōpe de tetnasouōntēutn̄ an eeie tetn̄šoop’ hn̄oumn̄thēke auō n̄tōtn̄ pe tmn̄thēke",
+   "edition": {
+    "nom": "Texte copte du codex II de Nag Hammadi",
+    "difference": "Le grec et le copte racontent la même chose avec de vrais écarts. Parole 2 : le grec finit par « il se reposera », absent du copte ; le copte a une étape de plus (« troublé », puis « il s’émerveillera ») et ajoute « sur le Tout ». Parole 3 : « sous la terre » en grec, « dans la mer » en copte ; le grec a en plus « [celui qui se] connaît le trouvera »."
+   },
+   "variantes": [
+    {
+     "temoin": "Papyrus d’Oxyrhynque 654, ligne 10",
+     "lecture": "ἡμᾶς, « nous », corrigé en ὑμᾶς, « vous »",
+     "effet": "Faute fréquente : les deux mots se prononçaient presque de la même façon. Le copte a « vous ».",
+     "sources": [
+      "S-2276"
+     ]
+    },
+    {
+     "temoin": "Lignes 15-16 du papyrus, restitutions différentes",
+     "lecture": "« royaume de Dieu » (DCLP, Fitzmyer) ; « du Père » (Bernhard, Kasser) ; « des cieux » (Grenfell et Hunt)",
+     "effet": "Le mot après « royaume » est perdu. Personne ne peut dire ce que le papyrus avait.",
+     "sources": [
+      "S-2276"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "λόγοι",
+     "base": "λόγος",
+     "analyse": "nom masculin pluriel",
+     "sens": "paroles"
+    },
+    {
+     "forme": "[ἀπόκρυφοι]",
+     "base": "ἀπόκρυφος",
+     "analyse": "adjectif pluriel, restitué",
+     "sens": "cachées, secrètes"
+    },
+    {
+     "forme": "ὁ ζῶν",
+     "base": "ζάω",
+     "analyse": "participe présent",
+     "sens": "le vivant"
+    },
+    {
+     "forme": "ἑρμηνεί]αν",
+     "base": "ἑρμηνεία",
+     "analyse": "nom féminin, accusatif",
+     "sens": "interprétation, sens"
+    },
+    {
+     "forme": "οὐ μὴ γεύσηται",
+     "base": "γεύομαι",
+     "analyse": "subjonctif aoriste, négation forte",
+     "sens": "il ne goûtera sûrement pas"
+    },
+    {
+     "forme": "μὴ παυσάσθω",
+     "base": "παύω",
+     "analyse": "impératif aoriste moyen, négation",
+     "sens": "qu’il ne cesse pas"
+    },
+    {
+     "forme": "ὁ ζη[τῶν]",
+     "base": "ζητέω",
+     "analyse": "participe présent",
+     "sens": "celui qui cherche"
+    },
+    {
+     "forme": "εὕρῃ",
+     "base": "εὑρίσκω",
+     "analyse": "subjonctif aoriste",
+     "sens": "il trouve"
+    },
+    {
+     "forme": "[θαμ]βηθείς",
+     "base": "θαμβέω",
+     "analyse": "participe aoriste passif",
+     "sens": "frappé d’étonnement"
+    },
+    {
+     "forme": "βασιλεύσῃ",
+     "base": "βασιλεύω",
+     "analyse": "verbe (futur attendu)",
+     "sens": "il régnera"
+    },
+    {
+     "forme": "[ἀναπα]ήσεται",
+     "base": "ἀναπαύω",
+     "analyse": "futur passif",
+     "sens": "il se reposera"
+    },
+    {
+     "forme": "οἱ ἕλκοντες",
+     "base": "ἕλκω",
+     "analyse": "participe présent",
+     "sens": "ceux qui tirent, entraînent"
+    },
+    {
+     "forme": "βασιλεία",
+     "base": "βασιλεία",
+     "analyse": "nom féminin",
+     "sens": "royaume, règne"
+    },
+    {
+     "forme": "πετεινά",
+     "base": "πετεινόν",
+     "analyse": "nom neutre pluriel",
+     "sens": "oiseaux"
+    },
+    {
+     "forme": "ὑπὸ τὴν γῆν",
+     "base": "γῆ",
+     "analyse": "préposition + nom",
+     "sens": "sous la terre"
+    },
+    {
+     "forme": "ἰχθύες",
+     "base": "ἰχθύς",
+     "analyse": "nom masculin pluriel",
+     "sens": "poissons"
+    },
+    {
+     "forme": "ἐντὸς ὑμῶν",
+     "base": "ἐντός",
+     "analyse": "adverbe + génitif",
+     "sens": "au-dedans de vous"
+    },
+    {
+     "forme": "γνῷ",
+     "base": "γινώσκω",
+     "analyse": "subjonctif aoriste",
+     "sens": "il connaît"
+    },
+    {
+     "forme": "γνώσεσθαι",
+     "base": "γινώσκω",
+     "analyse": "mis pour le futur γνώσεσθε",
+     "sens": "vous connaîtrez"
+    },
+    {
+     "forme": "τοῦ πατρός",
+     "base": "πατήρ",
+     "analyse": "nom masculin, génitif",
+     "sens": "du Père"
+    },
+    {
+     "forme": "πτω[χεία]",
+     "base": "πτωχεία",
+     "analyse": "nom féminin",
+     "sens": "pauvreté"
+    },
+    {
+     "forme": "ⲉⲑⲏⲡ⳿",
+     "base": "ϩⲱⲡ",
+     "analyse": "relatif + état",
+     "sens": "qui sont cachées"
+    },
+    {
+     "forme": "ⲉⲧⲟⲛϩ",
+     "base": "ⲱⲛϩ",
+     "analyse": "relatif + état",
+     "sens": "qui est vivant"
+    },
+    {
+     "forme": "ⲇⲓⲇⲩⲙⲟⲥ ⲓ̈ⲟⲩⲇⲁⲥ ⲑⲱⲙⲁⲥ",
+     "base": "noms propres",
+     "analyse": "grec, hébreu, araméen",
+     "sens": "Didyme (« jumeau ») Judas Thomas (« jumeau »)"
+    },
+    {
+     "forme": "ϥⲛⲁϫⲓϯⲡⲉ ⲁⲛ",
+     "base": "ϫⲓϯⲡⲉ",
+     "analyse": "futur, négation",
+     "sens": "il ne goûtera pas"
+    },
+    {
+     "forme": "ϥⲛⲁϣⲧⲣ̄ⲧⲣ̄",
+     "base": "ϣⲧⲟⲣⲧⲣ",
+     "analyse": "futur",
+     "sens": "il sera troublé"
+    },
+    {
+     "forme": "ϥⲛⲁⲣ̄ϣⲡⲏⲣⲉ",
+     "base": "ⲣ̄ϣⲡⲏⲣⲉ",
+     "analyse": "futur",
+     "sens": "il s’émerveillera"
+    },
+    {
+     "forme": "ϥⲛⲁⲣ̄ⲣ̄ⲣ̄ⲟ",
+     "base": "ⲣ̄ⲣⲣⲟ",
+     "analyse": "futur",
+     "sens": "il régnera"
+    },
+    {
+     "forme": "ⲡⲧⲏⲣϥ",
+     "base": "ⲧⲏⲣϥ",
+     "analyse": "nom",
+     "sens": "le Tout"
+    },
+    {
+     "forme": "ⲛⲉⲧ⳿ⲥⲱⲕ",
+     "base": "ⲥⲱⲕ",
+     "analyse": "participe substantivé pluriel",
+     "sens": "ceux qui tirent, conduisent"
+    },
+    {
+     "forme": "ⲑⲁⲗⲁⲥⲥⲁ",
+     "base": "ⲑⲁⲗⲁⲥⲥⲁ",
+     "analyse": "nom, mot grec",
+     "sens": "la mer"
+    },
+    {
+     "forme": "ⲥⲙ̄ⲡⲉⲧⲛ̄ϩⲟⲩⲛ⳿",
+     "base": "ϩⲟⲩⲛ",
+     "analyse": "« il est dans » + nom",
+     "sens": "il est au-dedans de vous"
+    },
+    {
+     "forme": "ⲥⲙ̄ⲡⲉⲧⲛ̄ⲃⲁⲗ",
+     "base": "ⲃⲟⲗ",
+     "analyse": "« il est dans » + nom",
+     "sens": "il est au-dehors de vous"
+    }
+   ],
+   "litterale": "Grec : Ces paroles [cachées, celles qu’a di]tes Jésus le vivant e[t qu’a écrites Judas dit] aussi Thomas. Et il a dit : [Celui qui trouvera l’interprétat]ion de ce[s] paroles ne goûtera pas [la mort]. [Jésus dit :] Que celui qui cher[che] ne cesse pas [de chercher jusqu’à ce qu’]il trouve ; et quand il aura trouvé, [il sera stupéfait, et stu]péfait il régnera, e[t, ayant régné, il se repo]sera. J[ésus] dit : [Si] ceux qui nous tirent [vous disent : Voici] le royaume dans le ci[el, ils vous devanceront,] les oiseaux du ci[el. S’ils disent qu]’il est sous la terre, [ils entreront,] les poissons de la me[r, en] vous [devançant]. Et le roy[aume de Dieu est] au-dedans de vous [et au-dehors. Celui qui se] connaît le trouve[ra, et quand vous] vous connaîtrez vous-mêmes, [vous saurez que] vous êtes [les fils] du Père, le v[ivant. Mais si] vous ne vous connaissez pas, [vous êtes] dans [la pauvreté], et vous êtes la pau[vreté]. — Copte : Voici les paroles cachées que Jésus le vivant a dites, et il les a écrites, Didyme Judas Thomas. Et il a dit : Celui qui trouvera l’interprétation de ces paroles ne goûtera pas la mort. Jésus a dit : Que celui qui cherche ne cesse pas de chercher jusqu’à ce qu’il trouve ; et quand il trouvera, il sera troublé, et s’il est troublé, il s’émerveillera, et il régnera sur le Tout. Jésus a dit : Si ceux qui vous tirent vous disent : Voici, le royaume est dans le ciel, alors les oiseaux du ciel seront avant vous ; s’ils vous disent : Il est dans la mer, alors les poissons seront avant vous. Mais le royaume est au-dedans de vous, et il est au-dehors de vous. Quand vous vous connaîtrez, alors on vous connaîtra, et vous saurez que c’est vous les fils du Père qui est vivant. Mais si vous ne vous connaissez pas, alors vous êtes dans une pauvreté, et c’est vous la pauvreté.",
+   "lisible": "Voici les paroles cachées que Jésus le vivant a dites et que Judas Thomas a écrites. Il a dit : « Celui qui trouvera le sens de ces paroles ne mourra pas. » Jésus dit : « Que celui qui cherche continue jusqu’à ce qu’il trouve. Quand il trouvera, il sera bouleversé ; bouleversé, il régnera, et ayant régné, il se reposera. » (Copte : « il sera troublé, il s’émerveillera et il régnera sur le Tout. ») Jésus dit : « Si ceux qui vous entraînent vous disent que le royaume est dans le ciel, les oiseaux y seront avant vous. S’ils disent qu’il est sous la terre (copte : dans la mer), les poissons y seront avant vous. Le royaume est au-dedans de vous et au-dehors. Quand vous vous connaîtrez vous-mêmes, vous saurez que vous êtes les fils du Père vivant. Si vous ne vous connaissez pas, vous vivez dans la pauvreté, et vous êtes la pauvreté. »",
+   "choix": [
+    {
+     "mot": "ⲉⲑⲏⲡ / ἀπόκρυφοι",
+     "sens_possibles": "cachées, secrètes ; difficiles à comprendre",
+     "retenu": "cachées",
+     "raison": "Le mot grec est restitué, le copte est lu. La suite parle d’un sens à trouver : « caché » peut viser le sens autant que l’accès au livre."
+    },
+    {
+     "mot": "οἱ ἕλκοντες / ⲛⲉⲧ⳿ⲥⲱⲕ",
+     "sens_possibles": "« ceux qui vous conduisent », vos chefs ; « ceux qui vous tirent, vous traînent »",
+     "retenu": "ceux qui tirent",
+     "raison": "Les deux langues ont le verbe « tirer ». « Chefs » est une interprétation."
+    },
+    {
+     "mot": "ⲃⲁⲗ",
+     "sens_possibles": "dehors ; œil",
+     "retenu": "dehors",
+     "raison": "ⲃⲁⲗ veut dire « œil » en copte courant, mais l’opposition à « dedans » et le dialecte du codex donnent « dehors »."
+    },
+    {
+     "mot": "ζῶν / ⲉⲧⲟⲛϩ",
+     "sens_possibles": "« le vivant » : ressuscité ; toujours vivant",
+     "retenu": "le vivant",
+     "raison": "Le texte ne parle ni de mort ni de résurrection ici ; le mot ne tranche pas."
+    }
+   ],
+   "comparaison": {
+    "traduction": "M. M. Mattison, traduction du copte, domaine public (« These are the hidden sayings that the living Jesus spoke »)",
+    "constat": "nuance",
+    "note": "Même sens. Mattison traduit « your leaders », « vos chefs », là où le copte et le grec ont « ceux qui vous tirent »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Copte complet et clair. Le grec, plus ancien, est perdu à moitié ; sa partie lue suffit à montrer que le copte n’en est pas une copie exacte.",
+   "entrees": [
+    "O-144"
+   ],
+   "effet": "O-144 (l’Église aurait caché les autres évangiles) : c’est le livre lui-même qui se présente comme fait de « paroles cachées » ; ce mot ne prouve pas que l’Église l’ait caché. Le papyrus grec montre aussi que Thomas circulait en Égypte au IIIe siècle et que son texte bougeait : entre les deux témoins, des phrases sont ajoutées, ôtées ou changées. On ne peut donc pas dater toute la version copte par le papyrus. Dans l’autre sens : un évangile de paroles, sans croix, était bien lu à cette époque.",
+   "sources": [
+    "S-2276",
+    "S-2278",
+    "S-2279",
+    "S-2280",
+    "S-2281",
+    "S-451",
+    "S-452"
+   ]
+  },
+  {
+   "id": "L-085",
+   "reference": "Évangile selon Thomas, parole 77",
+   "tradition": "christianisme ancien, livre non retenu dans le Nouveau Testament",
+   "langue": "copte, grec",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Papyrus d’Oxyrhynque 1 (Oxford, Bodleian Library, MS. Gr. th. e. 7), page « r », lignes 6 à 9, pour la seconde moitié ; codex II de Nag Hammadi (Le Caire, 10544), p. 46, pour toute la parole",
+    "type": "manuscrit",
+    "date": "papyrus : seconde moitié du IIe ou IIIe siècle selon le DCLP ; codex copte : IVe siècle (S-451)",
+    "methode_date": "non dite sur les pages lues",
+    "acces": "https://raw.githubusercontent.com/papyri/idp.data/master/DCLP/62/62838.xml",
+    "lu": "Grec : les deux phrases sur la pierre et le bois. Copte : toute la parole.",
+    "restitue": "Grec : une lettre (le rho de « lève ») ; le n final de « pierre » est noté par un trait. Copte : rien."
+   },
+   "texte": "Grec, P. Oxy. 1, à la suite de la parole 30 : ἔγει[ρ]ον τὸν λίθο(ν) κἀκεῖ εὑρήσεις με· σχίσον τὸ ξύλον κἀγὼ ἐκεῖ εἰμι. — Copte, codex II de Nag Hammadi : ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲁⲛⲟⲕ ⲡⲉ ⲡⲟⲩⲟⲉⲓⲛ ⲡⲁⲉⲓ ⲉⲧϩⲓϫⲱⲟⲩ ⲧⲏⲣⲟⲩ ⲁⲛⲟⲕ⳿ ⲡⲉ ⲡⲧⲏⲣϥ⳿ ⲛ̄ⲧⲁⲡⲧⲏⲣϥ ⲉⲓ ⲉⲃⲟⲗ ⲛ̄ϩⲏⲧ⳿ ⲁⲩⲱ ⲛ̄ⲧⲁⲡⲧⲏⲣϥ⳿ ⲡⲱϩ ϣⲁⲣⲟⲉⲓ ⲡⲱϩ ⲛ̄ⲛⲟⲩϣⲉ ⲁⲛⲟⲕ⳿ ϯⲙ̄ⲙⲁⲩ ϥⲓ ⲙ̄ⲡⲱⲛⲉ ⲉϩⲣⲁⲓ̈ ⲁⲩⲱ ⲧⲉⲧⲛⲁϩⲉ ⲉⲣⲟⲉⲓ ⲙ̄ⲙⲁⲩ",
+   "translitteration": "Grec : egei[r]on ton lithon kakei heurēseis me; schison to xylon kagō ekei eimi — Copte : pečeis če-anok pe pouoein paei ethičōou tērou anok’ pe ptērf’ n̄taptērf ei ebol n̄hēt’ auō n̄taptērf’ pōh šaroei pōh n̄nouše anok’ tim̄mau fi m̄pōne ehraï auō tetnahe eroei m̄mau",
+   "edition": {
+    "nom": "Texte copte du codex II de Nag Hammadi",
+    "difference": "Le papyrus n’a pas « Je suis la lumière … je suis le Tout » à cet endroit. Il a seulement la pierre et le bois, dans l’ordre inverse, et les rattache à la parole 30."
+   },
+   "variantes": [
+    {
+     "temoin": "Papyrus d’Oxyrhynque 1",
+     "lecture": "ἔγειρον τὸν λίθον … σχίσον τὸ ξύλον : la pierre d’abord, puis le bois",
+     "effet": "Dans le copte, le bois vient d’abord. Les paroles ont été déplacées et regroupées d’une version à l’autre. Le verbe « fendre » (ⲡⲱϩ), qui sonne comme « parvenir » en copte, a pu attirer la phrase sur le bois à cet endroit.",
+     "sources": [
+      "S-2277",
+      "S-2279"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ἔγει[ρ]ον",
+     "base": "ἐγείρω",
+     "analyse": "impératif aoriste, 2e singulier",
+     "sens": "lève, dresse"
+    },
+    {
+     "forme": "λίθο(ν)",
+     "base": "λίθος",
+     "analyse": "nom masculin, accusatif",
+     "sens": "pierre"
+    },
+    {
+     "forme": "κἀκεῖ",
+     "base": "καί + ἐκεῖ",
+     "analyse": "conjonction + adverbe",
+     "sens": "et là"
+    },
+    {
+     "forme": "εὑρήσεις",
+     "base": "εὑρίσκω",
+     "analyse": "futur, 2e singulier",
+     "sens": "tu trouveras"
+    },
+    {
+     "forme": "σχίσον",
+     "base": "σχίζω",
+     "analyse": "impératif aoriste, 2e singulier",
+     "sens": "fends"
+    },
+    {
+     "forme": "ξύλον",
+     "base": "ξύλον",
+     "analyse": "nom neutre, accusatif",
+     "sens": "bois, morceau de bois"
+    },
+    {
+     "forme": "κἀγώ … εἰμι",
+     "base": "ἐγώ, εἰμί",
+     "analyse": "pronom + présent",
+     "sens": "et moi, je suis"
+    },
+    {
+     "forme": "ⲡⲉϫⲉⲓ︤ⲥ︥",
+     "base": "ⲡⲉϫⲉ",
+     "analyse": "verbe + nom abrégé",
+     "sens": "Jésus a dit"
+    },
+    {
+     "forme": "ⲁⲛⲟⲕ ⲡⲉ",
+     "base": "ⲁⲛⲟⲕ",
+     "analyse": "pronom + copule",
+     "sens": "c’est moi, je suis"
+    },
+    {
+     "forme": "ⲡⲟⲩⲟⲉⲓⲛ",
+     "base": "ⲟⲩⲟⲉⲓⲛ",
+     "analyse": "article + nom",
+     "sens": "la lumière"
+    },
+    {
+     "forme": "ⲉⲧϩⲓϫⲱⲟⲩ",
+     "base": "ϩⲓϫⲛ",
+     "analyse": "relatif + préposition + suffixe",
+     "sens": "qui est au-dessus d’eux"
+    },
+    {
+     "forme": "ⲧⲏⲣⲟⲩ",
+     "base": "ⲧⲏⲣ⸗",
+     "analyse": "quantificateur + suffixe",
+     "sens": "eux tous"
+    },
+    {
+     "forme": "ⲡⲧⲏⲣϥ⳿",
+     "base": "ⲧⲏⲣϥ",
+     "analyse": "article + nom",
+     "sens": "le Tout"
+    },
+    {
+     "forme": "ⲉⲓ ⲉⲃⲟⲗ",
+     "base": "ⲉⲓ, ⲉⲃⲟⲗ",
+     "analyse": "verbe + adverbe",
+     "sens": "est sorti"
+    },
+    {
+     "forme": "ⲛ̄ϩⲏⲧ⳿",
+     "base": "ϩⲛ",
+     "analyse": "préposition + suffixe 1re personne",
+     "sens": "de moi, du dedans de moi"
+    },
+    {
+     "forme": "ⲡⲱϩ (1)",
+     "base": "ⲡⲱϩ",
+     "analyse": "verbe",
+     "sens": "parvenir, atteindre"
+    },
+    {
+     "forme": "ϣⲁⲣⲟⲉⲓ",
+     "base": "ϣⲁ",
+     "analyse": "préposition + suffixe",
+     "sens": "jusqu’à moi"
+    },
+    {
+     "forme": "ⲡⲱϩ (2)",
+     "base": "ⲡⲱϩ",
+     "analyse": "verbe, autre mot de même son, impératif",
+     "sens": "fendez"
+    },
+    {
+     "forme": "ⲛ̄ⲛⲟⲩϣⲉ",
+     "base": "ϣⲉ",
+     "analyse": "article indéfini + nom",
+     "sens": "un morceau de bois"
+    },
+    {
+     "forme": "ϯⲙ̄ⲙⲁⲩ",
+     "base": "ⲙ̄ⲙⲁⲩ",
+     "analyse": "pronom + adverbe",
+     "sens": "je suis là"
+    },
+    {
+     "forme": "ϥⲓ … ⲉϩⲣⲁⲓ̈",
+     "base": "ϥⲓ",
+     "analyse": "verbe + adverbe, impératif",
+     "sens": "levez"
+    },
+    {
+     "forme": "ⲱⲛⲉ",
+     "base": "ⲱⲛⲉ",
+     "analyse": "nom",
+     "sens": "pierre"
+    },
+    {
+     "forme": "ⲧⲉⲧⲛⲁϩⲉ ⲉⲣⲟⲉⲓ",
+     "base": "ϩⲉ",
+     "analyse": "futur, 2e pluriel",
+     "sens": "vous me trouverez"
+    }
+   ],
+   "litterale": "Grec : Lève la pierre, et là tu me trouveras ; fends le bois, et moi, là, je suis. — Copte : Jésus a dit : C’est moi, la lumière, celle qui est au-dessus d’eux tous. C’est moi, le Tout. C’est de moi que le Tout est sorti, et c’est jusqu’à moi que le Tout est parvenu. Fendez un bois : moi, je suis là. Levez la pierre, et vous me trouverez là.",
+   "lisible": "Papyrus grec : « Soulève la pierre, et tu m’y trouveras ; fends le bois, et je suis là. » Copte : « Jésus a dit : Je suis la lumière qui est au-dessus de tous. Je suis le Tout : le Tout est sorti de moi, et le Tout est parvenu jusqu’à moi. Fendez un morceau de bois : je suis là. Soulevez la pierre, et vous m’y trouverez. »",
+   "choix": [
+    {
+     "mot": "ⲡⲱϩ ϣⲁⲣⲟⲉⲓ",
+     "sens_possibles": "« est parvenu jusqu’à moi » ; « s’est fendu, s’est étendu jusqu’à moi »",
+     "retenu": "est parvenu",
+     "raison": "Le lexique copte a deux verbes de même forme. La préposition « jusqu’à » va avec « parvenir ». Le jeu avec « fendez » juste après semble voulu."
+    },
+    {
+     "mot": "ⲡⲧⲏⲣϥ",
+     "sens_possibles": "la création, le monde ; « le Tout », presque un nom propre",
+     "retenu": "le Tout",
+     "raison": "Le lexique copte donne « le tout, la création, le monde ». Le mot a un article et il est répété trois fois."
+    },
+    {
+     "mot": "ξύλον / ϣⲉ",
+     "sens_possibles": "bois coupé ; arbre ; croix en grec chrétien",
+     "retenu": "bois",
+     "raison": "Rien ici ne parle de croix."
+    }
+   ],
+   "comparaison": {
+    "traduction": "M. M. Mattison, traduction du copte, domaine public (« The All has come from me and unfolds toward me »)",
+    "constat": "nuance",
+    "note": "Même sens général. Mattison comprend « se déploie vers moi » ; le verbe copte et sa préposition donnent plutôt « est parvenu jusqu’à moi »."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "Les deux textes sont lisibles et simples. Le seul doute porte sur un verbe à deux sens, qui ne change pas l’essentiel.",
+   "entrees": [
+    "O-143",
+    "O-144"
+   ],
+   "effet": "O-143 et O-144 : la phrase où Jésus dit « je suis le Tout » n’est attestée que dans la copie copte du IVe siècle. Le papyrus grec, plus ancien, a la seconde moitié ailleurs et sans elle ; comme il est incomplet, on ne peut pas dire que la première moitié n’existait pas. On ne peut donc pas s’en servir pour affirmer que « l’autre Jésus » de Thomas est plus simple et plus ancien : ici, c’est la version copte qui parle le plus haut. Cela ne dit pas non plus que Thomas soit entièrement tardif.",
+   "sources": [
+    "S-2277",
+    "S-2278",
+    "S-2279",
+    "S-2281",
+    "S-451"
+   ]
+  },
+  {
+   "id": "L-086",
+   "reference": "Évangile selon Thomas, parole 114",
+   "tradition": "christianisme ancien, livre non retenu dans le Nouveau Testament",
+   "langue": "copte",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex II de Nag Hammadi (Le Caire, 10544), p. 51, lignes 18 à 26",
+    "type": "manuscrit",
+    "date": "IVe siècle (S-451)",
+    "methode_date": "non dite sur les pages lues",
+    "acces": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/thomas-gospel/thomas.gospel_TEI/thomas_gospel.xml",
+    "lu": "Toute la parole, sans lacune signalée.",
+    "restitue": "Rien. C’est le seul témoin : aucun des trois papyrus grecs ne contient cette parole."
+   },
+   "texte": "ⲡⲉϫⲉⲥⲓ̈ⲙⲱⲛ ⲡⲉⲧⲣⲟⲥ ⲛⲁⲩ ϫⲉⲙⲁⲣⲉⲙⲁⲣⲓϩⲁⲙ ⲉⲓ ⲉⲃⲟⲗ ⲛϩⲏⲧⲛ ϫⲉⲛ̄ⲥϩⲓⲟⲙⲉ ⲙ̄ⲡϣⲁ ⲁⲛ⳿ ⲙ̄ⲡⲱⲛϩ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲉⲓⲥϩⲏⲏⲧⲉ ⲁⲛⲟⲕ⳿ ϯⲛⲁⲥⲱⲕ⳿ ⲙ̄ⲙⲟⲥ ϫⲉⲕⲁⲁⲥ ⲉⲉⲓⲛⲁⲁⲥ ⲛ̄ϩⲟⲟⲩⲧ ϣⲓⲛⲁ ⲉⲥⲛⲁϣⲱⲡⲉ ϩⲱⲱⲥ ⲛ̄ⲟⲩⲡⲛ︤ⲁ︥ ⲉϥⲟⲛϩ ⲉϥⲉⲓⲛⲉ ⲙ̄ⲙⲱⲧⲛ ⲛ̄ϩⲟⲟⲩⲧ ϫⲉⲥϩⲓⲙⲉ ⲛⲓⲙ⳿ ⲉⲥⲛⲁⲁⲥ ⲛ̄ϩⲟⲟⲩⲧ̂ ⲥⲛⲁⲃⲱⲕ⳿ ⲉϩⲟⲩⲛ ⲉⲧⲙⲛ̄ⲧⲉⲣⲟ ⲛⲙ̄ⲡⲏⲩⲉ",
+   "translitteration": "pečesïmōn petros nau če-maremariham ei ebol nhētn če-n̄shiome m̄pša an’ m̄pōnh pečeis če-eishēēte anok’ tinasōk’ m̄mos čekaas eeinaas n̄hoout šina esnašōpe hōōs n̄oupn(eum)a efonh efeine m̄mōtn n̄hoout če-shime nim’ esnaas n̄hoout snabōk’ ehoun etmn̄tero nm̄pēue",
+   "edition": {
+    "nom": "Transcription de Coptic SCRIPTORIUM, version 6.2.0",
+    "difference": "Aucune : un seul manuscrit."
+   },
+   "variantes": [],
+   "mots": [
+    {
+     "forme": "ⲡⲉϫⲉⲥⲓ̈ⲙⲱⲛ ⲡⲉⲧⲣⲟⲥ",
+     "base": "ⲡⲉϫⲉ",
+     "analyse": "verbe + noms propres",
+     "sens": "Simon Pierre a dit"
+    },
+    {
+     "forme": "ⲛⲁⲩ",
+     "base": "ⲛⲁ⸗",
+     "analyse": "préposition + suffixe",
+     "sens": "à eux"
+    },
+    {
+     "forme": "ⲙⲁⲣⲉⲙⲁⲣⲓϩⲁⲙ ⲉⲓ ⲉⲃⲟⲗ",
+     "base": "ⲙⲁⲣⲉ, ⲉⲓ",
+     "analyse": "souhait + nom propre + verbe",
+     "sens": "que Mariham (Marie) sorte"
+    },
+    {
+     "forme": "ⲛϩⲏⲧⲛ",
+     "base": "ϩⲛ",
+     "analyse": "préposition + suffixe 1re pluriel",
+     "sens": "du milieu de nous"
+    },
+    {
+     "forme": "ⲛ̄ⲥϩⲓⲟⲙⲉ",
+     "base": "ⲥϩⲓⲙⲉ",
+     "analyse": "article + nom pluriel",
+     "sens": "les femmes"
+    },
+    {
+     "forme": "ⲙ̄ⲡϣⲁ ⲁⲛ⳿",
+     "base": "ⲙⲡϣⲁ",
+     "analyse": "verbe + négation",
+     "sens": "ne sont pas dignes"
+    },
+    {
+     "forme": "ⲱⲛϩ",
+     "base": "ⲱⲛϩ",
+     "analyse": "nom",
+     "sens": "la vie"
+    },
+    {
+     "forme": "ⲉⲓⲥϩⲏⲏⲧⲉ",
+     "base": "ⲉⲓⲥ ϩⲏⲏⲧⲉ",
+     "analyse": "particule",
+     "sens": "voici"
+    },
+    {
+     "forme": "ϯⲛⲁⲥⲱⲕ⳿ ⲙ̄ⲙⲟⲥ",
+     "base": "ⲥⲱⲕ",
+     "analyse": "futur, 1re personne + objet féminin",
+     "sens": "je la tirerai, je l’attirerai, je la conduirai"
+    },
+    {
+     "forme": "ϫⲉⲕⲁⲁⲥ ⲉⲉⲓⲛⲁⲁⲥ",
+     "base": "ⲉⲓⲣⲉ",
+     "analyse": "conjonction de but + futur",
+     "sens": "afin que je la fasse"
+    },
+    {
+     "forme": "ⲛ̄ϩⲟⲟⲩⲧ",
+     "base": "ϩⲟⲟⲩⲧ",
+     "analyse": "nom employé comme attribut",
+     "sens": "mâle"
+    },
+    {
+     "forme": "ϣⲓⲛⲁ ⲉⲥⲛⲁϣⲱⲡⲉ",
+     "base": "ϣⲱⲡⲉ",
+     "analyse": "conjonction de but (mot grec) + futur",
+     "sens": "pour qu’elle devienne"
+    },
+    {
+     "forme": "ϩⲱⲱⲥ",
+     "base": "ϩⲱⲱ⸗",
+     "analyse": "mot d’insistance + suffixe féminin",
+     "sens": "elle aussi"
+    },
+    {
+     "forme": "ⲟⲩⲡⲛ︤ⲁ︥ ⲉϥⲟⲛϩ",
+     "base": "ⲡⲛⲉⲩⲙⲁ, ⲱⲛϩ",
+     "analyse": "nom grec abrégé + état",
+     "sens": "un esprit vivant"
+    },
+    {
+     "forme": "ⲉϥⲉⲓⲛⲉ ⲙ̄ⲙⲱⲧⲛ",
+     "base": "ⲉⲓⲛⲉ",
+     "analyse": "verbe d’état + objet 2e pluriel",
+     "sens": "ressemblant à vous"
+    },
+    {
+     "forme": "ⲛ̄ϩⲟⲟⲩⲧ (2)",
+     "base": "ϩⲟⲟⲩⲧ",
+     "analyse": "nom en apposition",
+     "sens": "(vous,) mâles"
+    },
+    {
+     "forme": "ⲥϩⲓⲙⲉ ⲛⲓⲙ⳿",
+     "base": "ⲥϩⲓⲙⲉ, ⲛⲓⲙ",
+     "analyse": "nom + « chaque »",
+     "sens": "toute femme"
+    },
+    {
+     "forme": "ⲉⲥⲛⲁⲁⲥ",
+     "base": "ⲉⲓⲣⲉ",
+     "analyse": "circonstanciel + futur + objet féminin",
+     "sens": "qui se fera"
+    },
+    {
+     "forme": "ⲥⲛⲁⲃⲱⲕ⳿ ⲉϩⲟⲩⲛ",
+     "base": "ⲃⲱⲕ",
+     "analyse": "futur + adverbe",
+     "sens": "elle entrera"
+    },
+    {
+     "forme": "ⲧⲙⲛ̄ⲧⲉⲣⲟ ⲛⲙ̄ⲡⲏⲩⲉ",
+     "base": "ⲙⲛⲧⲣⲣⲟ, ⲡⲉ",
+     "analyse": "nom + génitif pluriel",
+     "sens": "le royaume des cieux"
+    }
+   ],
+   "litterale": "Simon Pierre leur a dit : Que Mariham sorte du milieu de nous, car les femmes ne sont pas dignes de la vie. Jésus a dit : Voici, moi, je la tirerai (vers moi) afin que je la fasse mâle, pour qu’elle devienne, elle aussi, un esprit vivant ressemblant à vous, (les) mâles. Car toute femme qui se fera mâle entrera dans le royaume des cieux.",
+   "lisible": "Simon Pierre leur dit : « Que Marie sorte de notre groupe, car les femmes ne méritent pas la vie. » Jésus dit : « Moi, je vais la guider pour la rendre mâle, afin qu’elle aussi devienne un esprit vivant semblable à vous, les hommes. Car toute femme qui se fera mâle entrera dans le royaume des cieux. »",
+   "choix": [
+    {
+     "mot": "ϩⲟⲟⲩⲧ",
+     "sens_possibles": "mâle ; homme, mari ; « viril », au sens figuré",
+     "retenu": "mâle",
+     "raison": "Le lexique copte donne d’abord « mâle ». L’adoucir en « forte » ou « virile » cacherait ce que dit le texte. Le texte n’explique pas s’il parle du corps ou d’un changement spirituel ; « esprit vivant » va plutôt dans le second sens."
+    },
+    {
+     "mot": "ⲥⲱⲕ",
+     "sens_possibles": "tirer, attirer ; conduire, guider",
+     "retenu": "tirer, conduire",
+     "raison": "Même verbe qu’à la parole 3, « ceux qui vous tirent »."
+    },
+    {
+     "mot": "phrase de Jésus",
+     "sens_possibles": "affirmation, « je vais la faire mâle » ; question, « vais-je la faire mâle ? »",
+     "retenu": "affirmation",
+     "raison": "M. M. Mattison en fait une question. Le copte n’a aucun mot de question, « voici » introduit une déclaration, et la dernière phrase confirme la condition."
+    },
+    {
+     "mot": "Mariham",
+     "sens_possibles": "Marie de Magdala ; une autre Marie",
+     "retenu": "Marie, sans préciser",
+     "raison": "Le texte ne donne que le prénom."
+    }
+   ],
+   "comparaison": {
+    "traduction": "A. Cwikla, Journal for Interdisciplinary Biblical Studies, 2019 (« I myself will guide her to make her male »)",
+    "constat": "accord",
+    "note": "Accord complet. En revanche, M. M. Mattison traduit par une question (« am I to make her a man? ») et par « égale à vous » : le sens est alors l’inverse, et rien dans le copte ne l’impose."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "Texte complet, mots courants, grammaire claire. Le sens profond de « mâle » reste discuté, pas la traduction.",
+   "entrees": [
+    "O-172",
+    "O-144"
+   ],
+   "effet": "O-172 (un Dieu masculin au service des hommes) : ce texte chrétien ancien fait dire à Pierre que les femmes ne méritent pas la vie. Jésus refuse de la renvoyer et lui ouvre le royaume, mais à condition qu’elle devienne « mâle » : le masculin y reste la norme. C’est un appui réel à l’objection pour une partie du christianisme ancien ; ce n’est pas un texte du Nouveau Testament. O-144 : l’idée que les évangiles écartés étaient plus favorables aux femmes ne tient pas pour Thomas 114.",
+   "sources": [
+    "S-2278",
+    "S-2279",
+    "S-2282",
+    "S-2281",
+    "S-451",
+    "S-452"
+   ]
+  },
+  {
+   "id": "L-087",
+   "reference": "Évangile de Pierre 35-42",
+   "tradition": "christianisme ancien, livre non retenu dans le Nouveau Testament",
+   "langue": "grec",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex d’Akhmim (Le Caire, Musée égyptien, CG 10759), seul témoin de ce passage, lu dans les éditions d’A. Lods (1893) et de H. B. Swete (1893)",
+    "type": "temoin_complet",
+    "date": "VIe-VIIe siècle selon le DCLP (500-699)",
+    "methode_date": "non dite sur la page lue ; pas de carbone 14 signalé",
+    "acces": "https://fr.wikisource.org/w/index.php?title=L%E2%80%99%C3%A9vangile%20et%20l%E2%80%99apocalypse%20de%20Pierre%2FTexte%20de%20l%E2%80%99%C3%A9vangile%20de%20Pierre&action=render",
+    "lu": "Tout le passage. Swete donne en note les fautes du copiste, relevées sur une reproduction du manuscrit ; ses pages 17 à 19 ont été lues sur l’image.",
+    "restitue": "Quelques lettres abîmées aux versets 37 et 38 (« celui-là », « ayant roulé », « voyant », « centurion »), d’après Swete. Le manuscrit lui-même n’a pas été vu."
+   },
+   "texte": "35 τῇ δὲ νυκτὶ ᾗ ἐπέφωσκεν ἡ κυριακὴ, φυλασσόντων τῶν στρατιωτῶν ἀνὰ δύο δύο κατὰ φρουράν, μεγάλη φωνὴ ἐγένετο ἐν τῷ οὐρανῷ, 36 καὶ εἶδον ἀνοιχθέντας τοὺς οὐρανοὺς καὶ δύο ἄνδρας κατελθόντας ἐκεῖθε πολὺ φέγγος ἔχοντας καὶ ἐγγίσαντας τῷ τάφῳ. 37 ὁ δὲ λίθος ἐκεῖνος ὁ βεβλημένος ἐπὶ τῇ θύρᾳ ἀφ’ ἑαυτοῦ κυλισθεὶς ἐπεχώρησε παρὰ μέρος, καὶ ὁ τάφος ἠνοίγη καὶ ἀμφότεροι οἱ νεανίσκοι εἰσῆλθον. 38 ἰδόντες οὖν οἱ στρατιῶται ἐκεῖνοι ἐξύπνισαν τὸν κεντυρίωνα καὶ τοὺς πρεσβυτέρους, παρῆσαν γὰρ καὶ αὐτοὶ φυλάσσοντες, 39 καὶ ἐξηγουμένων αὐτῶν ἃ εἶδον πάλιν ὁρῶσιν ἐξελθόντας ἀπὸ τοῦ τάφου τρεῖς ἄνδρας, καὶ τοὺς δύο τὸν ἕνα ὑπορθοῦντας καὶ σταυρὸν ἀκολουθοῦντα αὐτοῖς, 40 καὶ τῶν μὲν δύο τὴν κεφαλὴν χωροῦσαν μέχρι τοῦ οὐρανοῦ, τοῦ δὲ χειραγωγουμένου ὑπ’ αὐτῶν ὑπερβαίνουσαν τοὺς οὐρανούς. 41 καὶ φωνῆς ἤκουον ἐκ τῶν οὐρανῶν λεγούσης, ἐκήρυξας τοῖς κοιμωμένοις ; 42 καὶ ὑπακοὴ ἠκούετο ἀπὸ τοῦ σταυροῦ τὸ ναί.",
+   "translitteration": "35 tē de nykti hē epephōsken hē kyriakē, phylassontōn tōn stratiōtōn ana dyo dyo kata phrouran, megalē phōnē egeneto en tō ouranō, 36 kai eidon anoichthentas tous ouranous kai dyo andras katelthontas ekeithe poly phengos echontas kai engisantas tō taphō. 37 ho de lithos ekeinos ho beblēmenos epi tē thyra aph’ heautou kylistheis epechōrēse para meros, kai ho taphos ēnoigē kai amphoteroi hoi neaniskoi eisēlthon. 38 idontes oun hoi stratiōtai ekeinoi exypnisan ton kentyriōna kai tous presbyterous, parēsan gar kai autoi phylassontes, 39 kai exēgoumenōn autōn ha eidon palin horōsin exelthontas apo tou taphou treis andras, kai tous dyo ton hena hyporthountas kai stauron akolouthounta autois, 40 kai tōn men dyo tēn kephalēn chōrousan mechri tou ouranou, tou de cheiragōgoumenou hyp’ autōn hyperbainousan tous ouranous. 41 kai phōnēs ēkouon ek tōn ouranōn legousēs, ekēryxas tois koimōmenois ; 42 kai hypakoē ēkoueto apo tou staurou to nai.",
+   "edition": {
+    "nom": "Édition de Swete, 1893",
+    "difference": "Swete termine par [ὅ]τι Ναί et ne met pas de point d’interrogation au verset 41. Lods écrit τὸ ναί et met une question."
+   },
+   "variantes": [
+    {
+     "temoin": "Codex d’Akhmim, verset 41, d’après Swete",
+     "lecture": "κοινωμενοις",
+     "effet": "Mot sans sens ici, corrigé par tous en κοιμωμένοις, « ceux qui dorment ». La prédication aux morts repose sur cette correction, qui est très probable.",
+     "sources": [
+      "S-2284"
+     ]
+    },
+    {
+     "temoin": "Codex d’Akhmim, verset 42, d’après Swete",
+     "lecture": "τιναι",
+     "effet": "Lu « [ὅ]τι Ναί » ou « τὸ ναί » : dans les deux cas, la croix répond « oui ».",
+     "sources": [
+      "S-2284"
+     ]
+    },
+    {
+     "temoin": "Codex d’Akhmim, versets 39 et 40, d’après Swete",
+     "lecture": "εξελθοντες, ανδρες, ορασιν, χειρατωτουμενου",
+     "effet": "Fautes d’écriture ; « trois hommes » et « conduit par la main » restent sûrs.",
+     "sources": [
+      "S-2284"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ἐπέφωσκεν",
+     "base": "ἐπιφώσκω",
+     "analyse": "imparfait",
+     "sens": "commençait à luire"
+    },
+    {
+     "forme": "ἡ κυριακή",
+     "base": "κυριακός",
+     "analyse": "adjectif employé comme nom",
+     "sens": "le (jour) du Seigneur, le dimanche"
+    },
+    {
+     "forme": "φυλασσόντων",
+     "base": "φυλάσσω",
+     "analyse": "participe présent, génitif",
+     "sens": "gardant, montant la garde"
+    },
+    {
+     "forme": "κατὰ φρουράν",
+     "base": "φρουρά",
+     "analyse": "préposition + nom",
+     "sens": "par tour de garde"
+    },
+    {
+     "forme": "φωνή",
+     "base": "φωνή",
+     "analyse": "nom féminin",
+     "sens": "voix"
+    },
+    {
+     "forme": "ἀνοιχθέντας",
+     "base": "ἀνοίγω",
+     "analyse": "participe aoriste passif",
+     "sens": "ouverts"
+    },
+    {
+     "forme": "δύο ἄνδρας",
+     "base": "ἀνήρ",
+     "analyse": "nombre + nom, accusatif",
+     "sens": "deux hommes"
+    },
+    {
+     "forme": "κατελθόντας",
+     "base": "κατέρχομαι",
+     "analyse": "participe aoriste",
+     "sens": "descendus"
+    },
+    {
+     "forme": "φέγγος",
+     "base": "φέγγος",
+     "analyse": "nom neutre",
+     "sens": "éclat, lumière"
+    },
+    {
+     "forme": "βεβλημένος",
+     "base": "βάλλω",
+     "analyse": "participe parfait passif",
+     "sens": "jetée, posée"
+    },
+    {
+     "forme": "κυλισθείς",
+     "base": "κυλίω",
+     "analyse": "participe aoriste passif",
+     "sens": "ayant roulé"
+    },
+    {
+     "forme": "ἐπεχώρησε",
+     "base": "ἐπιχωρέω",
+     "analyse": "aoriste",
+     "sens": "céda, s’écarta"
+    },
+    {
+     "forme": "παρὰ μέρος",
+     "base": "μέρος",
+     "analyse": "locution",
+     "sens": "de côté, en partie"
+    },
+    {
+     "forme": "νεανίσκοι",
+     "base": "νεανίσκος",
+     "analyse": "nom pluriel",
+     "sens": "jeunes gens"
+    },
+    {
+     "forme": "ἐξύπνισαν",
+     "base": "ἐξυπνίζω",
+     "analyse": "aoriste",
+     "sens": "réveillèrent"
+    },
+    {
+     "forme": "κεντυρίωνα",
+     "base": "κεντυρίων",
+     "analyse": "nom, mot latin",
+     "sens": "centurion"
+    },
+    {
+     "forme": "ὁρῶσιν",
+     "base": "ὁράω",
+     "analyse": "présent",
+     "sens": "ils voient"
+    },
+    {
+     "forme": "ἐξελθόντας",
+     "base": "ἐξέρχομαι",
+     "analyse": "participe aoriste",
+     "sens": "sortis"
+    },
+    {
+     "forme": "τρεῖς ἄνδρας",
+     "base": "τρεῖς, ἀνήρ",
+     "analyse": "nombre + nom",
+     "sens": "trois hommes"
+    },
+    {
+     "forme": "ὑπορθοῦντας",
+     "base": "ὑπορθόω",
+     "analyse": "participe présent",
+     "sens": "soutenant"
+    },
+    {
+     "forme": "σταυρὸν ἀκολουθοῦντα",
+     "base": "σταυρός, ἀκολουθέω",
+     "analyse": "nom + participe présent",
+     "sens": "une croix qui suit"
+    },
+    {
+     "forme": "χωροῦσαν μέχρι",
+     "base": "χωρέω",
+     "analyse": "participe présent",
+     "sens": "allant jusqu’à"
+    },
+    {
+     "forme": "χειραγωγουμένου",
+     "base": "χειραγωγέω",
+     "analyse": "participe présent passif",
+     "sens": "conduit par la main"
+    },
+    {
+     "forme": "ὑπερβαίνουσαν",
+     "base": "ὑπερβαίνω",
+     "analyse": "participe présent",
+     "sens": "dépassant"
+    },
+    {
+     "forme": "ἐκήρυξας",
+     "base": "κηρύσσω",
+     "analyse": "aoriste, 2e singulier",
+     "sens": "tu as proclamé, prêché"
+    },
+    {
+     "forme": "τοῖς κοιμωμένοις",
+     "base": "κοιμάω",
+     "analyse": "participe présent, datif",
+     "sens": "à ceux qui dorment (les morts)"
+    },
+    {
+     "forme": "ὑπακοή",
+     "base": "ὑπακοή",
+     "analyse": "nom féminin",
+     "sens": "réponse (ailleurs : obéissance)"
+    },
+    {
+     "forme": "ναί",
+     "base": "ναί",
+     "analyse": "particule",
+     "sens": "oui"
+    }
+   ],
+   "litterale": "35. Or, la nuit où commençait à luire le (jour) du Seigneur, les soldats gardant deux par deux, par tour de garde, une grande voix se fit dans le ciel, 36. et ils virent les cieux ouverts et deux hommes descendus de là, ayant beaucoup d’éclat, et s’étant approchés du tombeau. 37. Et cette pierre-là, qui avait été jetée sur la porte, ayant roulé d’elle-même, s’écarta de côté, et le tombeau s’ouvrit, et les deux jeunes gens entrèrent. 38. L’ayant donc vu, ces soldats réveillèrent le centurion et les anciens, car ils étaient là, eux aussi, à garder. 39. Et comme ils racontaient ce qu’ils avaient vu, de nouveau ils voient sortis du tombeau trois hommes, et les deux soutenant l’un, et une croix les suivant, 40. et la tête des deux allant jusqu’au ciel, mais (celle) de celui qui était conduit par la main par eux dépassant les cieux. 41. Et ils entendaient une voix, des cieux, disant : As-tu proclamé à ceux qui dorment ? 42. Et une réponse s’entendait depuis la croix : Oui.",
+   "lisible": "La nuit où le dimanche commençait, pendant que les soldats montaient la garde deux par deux, une voix forte retentit dans le ciel. Ils virent les cieux s’ouvrir et deux hommes en descendre, tout brillants, et s’approcher du tombeau. La pierre placée devant l’entrée roula toute seule sur le côté, le tombeau s’ouvrit et les deux jeunes gens entrèrent. À cette vue, les soldats réveillèrent le centurion et les anciens, qui montaient aussi la garde. Pendant qu’ils racontaient ce qu’ils avaient vu, ils virent trois hommes sortir du tombeau : deux soutenaient le troisième, et une croix les suivait. La tête des deux premiers touchait le ciel, et celle de l’homme qu’ils conduisaient par la main dépassait les cieux. Une voix venue du ciel demanda : « As-tu prêché à ceux qui dorment ? » Et de la croix vint une réponse : « Oui. »",
+   "choix": [
+    {
+     "mot": "ἐκήρυξας τοῖς κοιμωμένοις",
+     "sens_possibles": "question, « as-tu prêché… ? » ; affirmation, « tu as prêché… »",
+     "retenu": "question",
+     "raison": "Le grec ancien n’a pas de signe de question. Le « oui » qui suit va mieux avec une question ; Swete préférait l’affirmation."
+    },
+    {
+     "mot": "ὑπακοή",
+     "sens_possibles": "obéissance ; réponse",
+     "retenu": "réponse",
+     "raison": "On « entend » cette ὑπακοή et elle dit « oui » ; le dictionnaire LSJ connaît le sens de réponse."
+    },
+    {
+     "mot": "σταυρὸν ἀκολουθοῦντα",
+     "sens_possibles": "une croix qui marche ; une croix portée derrière eux",
+     "retenu": "une croix qui suit",
+     "raison": "Le texte dit qu’elle suit et qu’elle parle. Le grec ne dit pas que quelqu’un la porte."
+    }
+   ],
+   "comparaison": {
+    "traduction": "J. A. Robinson, 1892, sur Early Christian Writings (« two of them supporting one, and a cross following them »)",
+    "constat": "nuance",
+    "note": "Même récit. Robinson écrit une affirmation au verset 41, « Thou hast preached to them that sleep » ; ici, une question, comme Lods."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Grec clair et éditions d’accord, mais un seul manuscrit, tardif, avec des fautes corrigées par les éditeurs, et que je n’ai pas vu.",
+   "entrees": [
+    "O-144",
+    "O-145"
+   ],
+   "effet": "O-145 (la résurrection vue comme récit qui grandit) : ici, des gardes et des anciens voient Jésus sortir du tombeau, avec des géants et une croix qui parle. Aucun évangile du Nouveau Testament ne raconte la sortie elle-même. Le texte montre donc que des récits ont grandi : c’est un appui à l’objection. Dans l’autre sens, il fait voir par contraste la sobriété des quatre autres. O-144 : ce livre n’offre pas un Jésus plus simple ni plus historique ; son merveilleux est plus fort. La copie est du VIe-VIIe siècle : elle ne prouve rien sur la date de chaque détail.",
+   "sources": [
+    "S-2283",
+    "S-2284",
+    "S-2273",
+    "S-2285",
+    "S-2280",
+    "S-450",
+    "S-451"
+   ]
+  },
+  {
+   "id": "L-088",
+   "reference": "Didachè 7,1",
+   "tradition": "christianisme ancien",
+   "langue": "grec",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex de Jérusalem 54 (Hierosolymitanus), copié par Léon en 1056, folio 78a",
+    "type": "manuscrit",
+    "date": "1056",
+    "methode_date": "date écrite par le copiste, Léon, à la fin du livre (S-450)",
+    "acces": "https://archive.org/details/teachingofapostl00harruoft",
+    "lu": "Tout le verset, sur le fac-similé photographique de J. R. Harris (1887, planche V), lignes 17 à 19 de la page.",
+    "restitue": "Rien. Quelques mots sont abrégés par le copiste : πρς (Père), πνς (Esprit)."
+   },
+   "texte": "περὶ δὲ τοῦ βαπτίσματος, οὕτω βαπτίσατε· ταῦτα πάντα προειπόντες, βαπτίσατε εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος ἐν ὕδατι ζῶντι.",
+   "translitteration": "peri de tou baptismatos, houtō baptisate; tauta panta proeipontes, baptisate eis to onoma tou patros kai tou hyiou kai tou hagiou pneumatos en hydati zōnti",
+   "edition": {
+    "nom": "Texte de K. Lake revu par J. Tauber et S. Macdonald",
+    "difference": "Aucune."
+   },
+   "variantes": [
+    {
+     "temoin": "Constitutions apostoliques VII, 22, qui récrivent la Didachè",
+     "lecture": "cite Matthieu 28,19 et la formule Père, Fils, Saint-Esprit",
+     "effet": "La formule à trois noms est donc confirmée par une réécriture ancienne, indépendante de la copie de 1056.",
+     "sources": [
+      "S-2288"
+     ]
+    },
+    {
+     "temoin": "Même manuscrit, Didachè 9,5",
+     "lecture": "οἱ βαπτισθέντες εἰς ὄνομα κυρίου",
+     "effet": "« ceux qui ont été baptisés au nom du Seigneur » : une formule plus courte se trouve dans le même livre. Cela ne prouve pas que 7,1 ait été changé, mais le doute existe.",
+     "sources": [
+      "S-2286",
+      "S-2287"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "περί",
+     "base": "περί",
+     "analyse": "préposition + génitif",
+     "sens": "au sujet de"
+    },
+    {
+     "forme": "δέ",
+     "base": "δέ",
+     "analyse": "particule",
+     "sens": "or"
+    },
+    {
+     "forme": "τοῦ βαπτίσματος",
+     "base": "βάπτισμα",
+     "analyse": "nom neutre, génitif",
+     "sens": "du baptême"
+    },
+    {
+     "forme": "οὕτω",
+     "base": "οὕτω",
+     "analyse": "adverbe",
+     "sens": "ainsi"
+    },
+    {
+     "forme": "βαπτίσατε",
+     "base": "βαπτίζω",
+     "analyse": "impératif aoriste, 2e pluriel",
+     "sens": "plongez, baptisez"
+    },
+    {
+     "forme": "ταῦτα πάντα",
+     "base": "οὗτος, πᾶς",
+     "analyse": "pronom + adjectif neutre pluriel",
+     "sens": "toutes ces choses"
+    },
+    {
+     "forme": "προειπόντες",
+     "base": "προλέγω",
+     "analyse": "participe aoriste",
+     "sens": "ayant dit auparavant"
+    },
+    {
+     "forme": "εἰς τὸ ὄνομα",
+     "base": "ὄνομα",
+     "analyse": "préposition + nom",
+     "sens": "au nom de, pour le nom de"
+    },
+    {
+     "forme": "τοῦ πατρός",
+     "base": "πατήρ",
+     "analyse": "nom, génitif",
+     "sens": "du Père"
+    },
+    {
+     "forme": "καί",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "τοῦ υἱοῦ",
+     "base": "υἱός",
+     "analyse": "nom, génitif",
+     "sens": "du Fils"
+    },
+    {
+     "forme": "τοῦ ἁγίου πνεύματος",
+     "base": "ἅγιος, πνεῦμα",
+     "analyse": "adjectif + nom neutre, génitif",
+     "sens": "du Saint Esprit"
+    },
+    {
+     "forme": "ἐν ὕδατι",
+     "base": "ὕδωρ",
+     "analyse": "préposition + nom neutre, datif",
+     "sens": "dans de l’eau"
+    },
+    {
+     "forme": "ζῶντι",
+     "base": "ζάω",
+     "analyse": "participe présent, datif",
+     "sens": "vivante, courante"
+    }
+   ],
+   "litterale": "Au sujet du baptême, baptisez ainsi : ayant dit auparavant toutes ces choses, baptisez au nom du Père et du Fils et du Saint Esprit, dans de l’eau vive.",
+   "lisible": "Pour le baptême, faites ainsi : après avoir d’abord enseigné tout cela, baptisez au nom du Père, du Fils et du Saint Esprit, dans de l’eau courante.",
+   "choix": [
+    {
+     "mot": "ὕδωρ ζῶν",
+     "sens_possibles": "eau vivante, image spirituelle ; eau courante",
+     "retenu": "eau vive, courante",
+     "raison": "La suite oppose cette eau à « une autre eau », froide ou chaude, puis à l’eau versée sur la tête : il s’agit d’eau réelle."
+    },
+    {
+     "mot": "βαπτίζω",
+     "sens_possibles": "plonger ; baptiser",
+     "retenu": "baptiser",
+     "raison": "Rite chrétien ; le verset 3 permet de verser l’eau quand on en manque."
+    }
+   ],
+   "comparaison": {
+    "traduction": "G. Bonet-Maury, 1884 (« Vous baptiserez dans de l’eau vive, au nom du Père »)",
+    "constat": "accord",
+    "note": "Même sens. Bonet-Maury comprend aussi une eau courante."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "Verset entier, lu sur le fac-similé, grec simple. Réserve : la copie est de 1056, bien après l’écriture du livre ; aucun papyrus connu ici ne contient ce chapitre.",
+   "entrees": [
+    "O-149"
+   ],
+   "effet": "O-149 (la Trinité n’est pas dans la Bible) : la formule à trois noms est donc employée pour baptiser dans un écrit chrétien ancien hors du Nouveau Testament (50-120 selon S-450). Cela confirme l’usage, pas la doctrine : le verset ne dit pas que les trois sont égaux ni qu’ils sont un seul Dieu. Et la preuve matérielle est tardive : ce chapitre n’est lu que dans une copie de 1056, et le même livre emploie aussi « au nom du Seigneur » (9,5).",
+   "sources": [
+    "S-2286",
+    "S-2287",
+    "S-2288",
+    "S-2289",
+    "S-450",
+    "S-451"
+   ]
+  },
+  {
+   "id": "L-089",
+   "reference": "2 Maccabées 7,28",
+   "tradition": "judaïsme de langue grecque ; christianisme (catholique et orthodoxe)",
+   "langue": "grec",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex Alexandrinus (British Library, Royal 1 D V-VIII, volume II), fac-similé du British Museum, vue 1002 du fichier d’archive.org",
+    "type": "manuscrit",
+    "date": "Ve siècle",
+    "methode_date": "notice du fac-similé, sans dire le moyen",
+    "acces": "https://archive.org/details/codex-alexandrinus",
+    "lu": "Tout le verset, lu sur l’image, colonne de gauche. Le livre manque dans le Vaticanus et dans ce qui reste du Sinaiticus.",
+    "restitue": "Rien. Deux mots sont abrégés par le copiste : ΘϹ (Dieu) et ΑΝΩΝ (humains)."
+   },
+   "texte": "ἀξιῶ σε, τέκνον, ἀναβλέψαντα εἰς τὸν οὐρανὸν καὶ τὴν γῆν καὶ τὰ ἐν αὐτοῖς πάντα ἰδόντα γνῶναι ὅτι οὐκ ἐξ ὄντων ἐποίησεν αὐτὰ ὁ θεός, καὶ τὸ τῶν ἀνθρώπων γένος οὕτω γίνεται.",
+   "translitteration": "axiō se, teknon, anablepsanta eis ton ouranon kai tēn gēn kai ta en autois panta idonta gnōnai hoti ouk ex ontōn epoiēsen auta ho theos, kai to tōn anthrōpōn genos houtō ginetai",
+   "edition": {
+    "nom": "Septante de Brenton, 1851",
+    "difference": "Deux différences qui changent le sens. Brenton imprime ἐξ οὐκ ὄντων, « à partir de choses qui n’étaient pas » ; l’Alexandrinus a οὐκ ἐξ ὄντων, « pas à partir de choses qui étaient ». Brenton a aussi οὕτως γεγένηται, « est devenue ainsi » ; l’Alexandrinus a οὕτω γίνεται, « devient ainsi »."
+   },
+   "variantes": [
+    {
+     "temoin": "Codex Venetus (V), d’après l’apparat de Swete",
+     "lecture": "même texte ; seule différence notée au verset 28 : οὕτως",
+     "effet": "Le second grand manuscrit cité par Swete confirme « pas à partir de choses qui étaient ».",
+     "sources": [
+      "S-2291"
+     ]
+    },
+    {
+     "temoin": "Manuscrits du groupe lucianique et d’autres, d’après B. Schmitz",
+     "lecture": "ἐξ οὐκ ὄντων",
+     "effet": "« à partir de choses qui n’étaient pas » : l’ordre des mots rapproche de « à partir de rien ». G. Schmuttermayr juge cette lecture moins bien attestée.",
+     "sources": [
+      "S-2292"
+     ]
+    },
+    {
+     "temoin": "Vulgate latine",
+     "lecture": "ex nihilo fecit illa Deus",
+     "effet": "« Dieu les a faits de rien » : le singulier « rien » vient du latin. Le grec a un pluriel, « des choses qui sont ».",
+     "sources": [
+      "S-2296",
+      "S-2292"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ἀξιῶ",
+     "base": "ἀξιόω",
+     "analyse": "présent, 1re personne",
+     "sens": "je demande, je prie"
+    },
+    {
+     "forme": "σε",
+     "base": "σύ",
+     "analyse": "pronom, accusatif",
+     "sens": "toi"
+    },
+    {
+     "forme": "τέκνον",
+     "base": "τέκνον",
+     "analyse": "nom neutre, vocatif",
+     "sens": "(mon) enfant"
+    },
+    {
+     "forme": "ἀναβλέψαντα",
+     "base": "ἀναβλέπω",
+     "analyse": "participe aoriste, accusatif",
+     "sens": "ayant levé les yeux"
+    },
+    {
+     "forme": "οὐρανόν",
+     "base": "οὐρανός",
+     "analyse": "nom masculin, accusatif",
+     "sens": "le ciel"
+    },
+    {
+     "forme": "γῆν",
+     "base": "γῆ",
+     "analyse": "nom féminin, accusatif",
+     "sens": "la terre"
+    },
+    {
+     "forme": "τὰ ἐν αὐτοῖς πάντα",
+     "base": "πᾶς",
+     "analyse": "article + complément + adjectif",
+     "sens": "tout ce qui est en eux"
+    },
+    {
+     "forme": "ἰδόντα",
+     "base": "ὁράω",
+     "analyse": "participe aoriste, accusatif",
+     "sens": "ayant vu"
+    },
+    {
+     "forme": "γνῶναι",
+     "base": "γινώσκω",
+     "analyse": "infinitif aoriste",
+     "sens": "savoir, reconnaître"
+    },
+    {
+     "forme": "οὐκ ἐξ ὄντων",
+     "base": "εἰμί",
+     "analyse": "négation + préposition + participe présent, génitif pluriel",
+     "sens": "pas à partir de choses qui étaient"
+    },
+    {
+     "forme": "ἐποίησεν",
+     "base": "ποιέω",
+     "analyse": "aoriste, 3e singulier",
+     "sens": "il a fait"
+    },
+    {
+     "forme": "αὐτά",
+     "base": "αὐτός",
+     "analyse": "pronom neutre pluriel",
+     "sens": "ces choses, elles"
+    },
+    {
+     "forme": "ὁ θεός",
+     "base": "θεός",
+     "analyse": "article + nom",
+     "sens": "Dieu"
+    },
+    {
+     "forme": "τὸ τῶν ἀνθρώπων γένος",
+     "base": "ἄνθρωπος, γένος",
+     "analyse": "article + génitif + nom neutre",
+     "sens": "la race des humains"
+    },
+    {
+     "forme": "οὕτω",
+     "base": "οὕτω",
+     "analyse": "adverbe",
+     "sens": "ainsi, de la même façon"
+    },
+    {
+     "forme": "γίνεται",
+     "base": "γίνομαι",
+     "analyse": "présent, 3e singulier",
+     "sens": "devient, vient à l’existence, naît"
+    }
+   ],
+   "litterale": "Je te prie, enfant, ayant levé les yeux vers le ciel et la terre et ayant vu tout ce qui est en eux, de savoir que ce n’est pas à partir de choses qui étaient que Dieu les a faits, et la race des humains vient ainsi à l’existence.",
+   "lisible": "Je t’en prie, mon enfant : regarde le ciel et la terre, vois tout ce qu’ils contiennent, et comprends que Dieu ne les a pas faits à partir de choses qui existaient déjà. C’est de la même façon que la race humaine vient à l’existence.",
+   "choix": [
+    {
+     "mot": "οὐκ ἐξ ὄντων",
+     "sens_possibles": "« à partir de rien du tout » ; « pas à partir de choses déjà là »",
+     "retenu": "pas à partir de choses qui étaient",
+     "raison": "Le grec nie une origine dans des choses existantes ; il ne pose pas « le néant ». Selon G. May, cité par Schmitz, Xénophon parle de même des parents qui font naître leurs enfants « du non-être », façon courante de dire que du nouveau arrive."
+    },
+    {
+     "mot": "οὕτω γίνεται",
+     "sens_possibles": "« a été faite ainsi », à l’origine ; « naît ainsi », à chaque naissance",
+     "retenu": "naît ainsi",
+     "raison": "Le verbe est au présent dans l’Alexandrinus. La mère parle de la venue au monde de ses fils (7,22-23). Cela rapproche la phrase de la naissance, où la matière ne manque pas."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Néo-Crampon Libre, 2022, CC BY-SA 4.0 (« sache que Dieu les a créés de rien »)",
+    "constat": "divergence",
+    "note": "Les deux traductions françaises du corpus (néo-Crampon et Giguet, 1872) disent « de rien ». La NETS, 2007, faite sur le grec critique, dit comme ici : « not make them out of things that existed »."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "Verset entier lu sur le fac-similé du plus ancien manuscrit grec trouvé, confirmé par Swete. Ce qui reste discuté est la portée de la phrase, pas les mots.",
+   "entrees": [
+    "P-008",
+    "O-078"
+   ],
+   "effet": "On cite souvent ce verset comme preuve biblique de la création à partir de rien. Le plus ancien manuscrit dit moins : « pas à partir de choses qui existaient ». « De rien » vient de la traduction latine. D’après Schmitz, les études de Schmuttermayr et de May concluent que le verset ne peut pas servir de texte de base à cette doctrine. Pour P-008 (kalam) et O-078 (le mot « rien ») : le croyant peut encore dire que le verset s’accorde avec une création sans matière préalable, car aucune matière n’est nommée ; il ne peut pas dire que le texte l’enseigne clairement. L’argument philosophique ne dépend pas de ce verset.",
+   "sources": [
+    "S-2290",
+    "S-2291",
+    "S-2242",
+    "S-2292",
+    "S-2293",
+    "S-2294",
+    "S-2295",
+    "S-2296",
+    "S-2221",
+    "S-2272"
+   ]
+  },
+  {
+   "id": "L-090",
+   "reference": "Sagesse 11,17",
+   "tradition": "judaïsme de langue grecque ; christianisme (catholique et orthodoxe)",
+   "langue": "grec",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex Vaticanus (Vat. gr. 1209), page 820, colonne de droite",
+    "type": "manuscrit",
+    "date": "IVe siècle",
+    "methode_date": "notice de la Bibliothèque vaticane, sans dire le moyen",
+    "acces": "https://digi.vatlib.it/view/MSS_Vat.gr.1209",
+    "lu": "Tout le verset, lu sur l’image en haute définition.",
+    "restitue": "Rien."
+   },
+   "texte": "οὐ γὰρ ἠπόρει ἡ παντοδύναμός σου χεὶρ καὶ κτίσασα τὸν κόσμον ἐξ ἀμόρφου ὕλης ἐπιπέμψαι αὐτοῖς πλῆθος ἄρκων ἢ θρασεῖς λέοντας",
+   "translitteration": "ou gar ēporei hē pantodynamos sou cheir kai ktisasa ton kosmon ex amorphou hylēs epipempsai autois plēthos arkōn ē thraseis leontas",
+   "edition": {
+    "nom": "Septante de Brenton, 1851 ; édition de Swete",
+    "difference": "Brenton n’a pas le καί, « aussi, même », avant « ayant créé » ; le Vaticanus et le Sinaiticus l’ont. Aucune différence sur « matière sans forme »."
+   },
+   "variantes": [
+    {
+     "temoin": "Codex Sinaiticus, IVe siècle",
+     "lecture": "ου γαρ ηπορι η παντοδυναμοϲ ϲου χειρ και κτιϲαϲα τον κοϲμον εξ αμορφου υληϲ",
+     "effet": "Mêmes mots, avec des fautes d’orthographe corrigées plus tard. Les deux plus anciens manuscrits complets s’accordent sur « matière sans forme ».",
+     "sources": [
+      "S-2272"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "οὐ γάρ",
+     "base": "οὐ, γάρ",
+     "analyse": "négation + conjonction",
+     "sens": "car … ne … pas"
+    },
+    {
+     "forme": "ἠπόρει",
+     "base": "ἀπορέω",
+     "analyse": "imparfait, 3e singulier",
+     "sens": "était sans moyen, était embarrassée"
+    },
+    {
+     "forme": "ἡ παντοδύναμος … χείρ",
+     "base": "παντοδύναμος, χείρ",
+     "analyse": "adjectif + nom féminin",
+     "sens": "la main toute-puissante"
+    },
+    {
+     "forme": "σου",
+     "base": "σύ",
+     "analyse": "pronom, génitif",
+     "sens": "ta"
+    },
+    {
+     "forme": "καί",
+     "base": "καί",
+     "analyse": "adverbe",
+     "sens": "même, aussi"
+    },
+    {
+     "forme": "κτίσασα",
+     "base": "κτίζω",
+     "analyse": "participe aoriste, féminin",
+     "sens": "ayant fondé, créé"
+    },
+    {
+     "forme": "τὸν κόσμον",
+     "base": "κόσμος",
+     "analyse": "nom masculin, accusatif",
+     "sens": "le monde, l’ordre du monde"
+    },
+    {
+     "forme": "ἐξ",
+     "base": "ἐκ",
+     "analyse": "préposition + génitif",
+     "sens": "à partir de"
+    },
+    {
+     "forme": "ἀμόρφου",
+     "base": "ἄμορφος",
+     "analyse": "adjectif, génitif",
+     "sens": "sans forme"
+    },
+    {
+     "forme": "ὕλης",
+     "base": "ὕλη",
+     "analyse": "nom féminin, génitif",
+     "sens": "matière (d’abord : bois)"
+    },
+    {
+     "forme": "ἐπιπέμψαι",
+     "base": "ἐπιπέμπω",
+     "analyse": "infinitif aoriste",
+     "sens": "envoyer contre"
+    },
+    {
+     "forme": "αὐτοῖς",
+     "base": "αὐτός",
+     "analyse": "pronom pluriel, datif",
+     "sens": "eux"
+    },
+    {
+     "forme": "πλῆθος ἄρκων",
+     "base": "πλῆθος, ἄρκος",
+     "analyse": "nom neutre + génitif pluriel",
+     "sens": "une foule d’ours"
+    },
+    {
+     "forme": "ἤ",
+     "base": "ἤ",
+     "analyse": "conjonction",
+     "sens": "ou"
+    },
+    {
+     "forme": "θρασεῖς λέοντας",
+     "base": "θρασύς, λέων",
+     "analyse": "adjectif + nom, accusatif pluriel",
+     "sens": "des lions hardis"
+    }
+   ],
+   "litterale": "Car elle n’était pas sans moyen, ta main toute-puissante, elle qui a même créé le monde à partir d’une matière sans forme, d’envoyer contre eux une foule d’ours ou des lions hardis.",
+   "lisible": "Ta main toute-puissante, qui a créé le monde à partir d’une matière sans forme, aurait bien pu envoyer contre eux une foule d’ours ou des lions féroces.",
+   "choix": [
+    {
+     "mot": "ἐξ ἀμόρφου ὕλης",
+     "sens_possibles": "matière déjà là, éternelle ; matière que Dieu aurait faite d’abord",
+     "retenu": "non tranché",
+     "raison": "Le texte dit seulement que le monde est tiré d’une matière sans forme. Il ne dit pas d’où vient cette matière."
+    },
+    {
+     "mot": "ὕλη",
+     "sens_possibles": "bois, forêt ; matière, terme de philosophe",
+     "retenu": "matière",
+     "raison": "Le dictionnaire LSJ donne le sens de « matière » dans la langue des philosophes. Avec « sans forme » et « monde », c’est le seul qui convienne."
+    },
+    {
+     "mot": "κτίσασα",
+     "sens_possibles": "fonder, bâtir ; créer",
+     "retenu": "créer",
+     "raison": "Le LSJ donne « fonder, bâtir » et « créer ». L’objet est le monde. Le mot ne dit pas « à partir de rien »."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Néo-Crampon Libre, 2022, CC BY-SA 4.0 (« qui a fait le monde d’une matière informe ») ; NETS, 2007",
+    "constat": "accord",
+    "note": "Même sens dans les deux, et chez Giguet (1872)."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "Verset entier, lu sur l’image du Vaticanus, confirmé par le Sinaiticus ; mots clairs. Seule l’origine de la matière n’est pas dite.",
+   "entrees": [
+    "P-008",
+    "O-078",
+    "O-054"
+   ],
+   "effet": "Dans la Bible catholique et orthodoxe, ce verset parle d’une création à partir d’une matière sans forme. La création à partir de rien n’est donc pas dite partout dans le texte biblique, et l’idée inverse y est même possible. Pour O-054 (un Dieu créateur de tout sans exception) : le verset ne tranche pas, car il ne dit pas qui a fait cette matière. P-008 et O-078 reposent sur la philosophie et la physique, pas sur ce verset ; il empêche seulement de dire « la Bible enseigne clairement la création à partir de rien ». À lire avec L-089 et L-001.",
+   "sources": [
+    "S-2221",
+    "S-2272",
+    "S-2291",
+    "S-2242",
+    "S-2294",
+    "S-2293",
+    "S-2295",
+    "S-2280"
+   ]
+  }
+ ],
+ "sources": []
+}

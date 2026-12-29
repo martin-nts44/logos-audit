@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import Introuvable from '../../lib/pages/Introuvable.astro';
+import { base } from '../../lib/base';
+import { effacer, voirEffacement } from '../../lib/propositions';
+import { commun, desinscription as t, typo } from '../../lib/textes/fr.formulaires';
+import { catalogue } from '../../lib/visiteur';
+
+const b = await base();
+const objet = await voirEffacement(b, Astro.params.jeton);
+const fait = Astro.request.method === 'POST' ? await effacer(b, Astro.params.jeton) : null;
+const perdu = Astro.request.method === 'POST' ? !fait : !objet;
+if (perdu) Astro.response.status = 404;
+const titreArgument = objet?.suivi ? catalogue(objet.suivi.argument_id)?.titre ?? objet.suivi.argument_id : '';
+---
+
+<Base titre={fait ? t.fait.titre : t.titre} description={t.titre} indexer={false}>
+  <div class="page page--etroite">
+    {perdu ? <Introuvable /> : fait ? (
+      <Fragment>
+        <header class="page-tete"><h1>{typo(t.fait.titre)}</h1></header>
+        <div class="pile">
+        <div class="encart encart--succes" role="status"><p>{typo(t.fait.texte)}</p></div>
+        <p><a href="/">{commun.retour}</a></p>
+        </div>
+      </Fragment>
+    ) : (
+      <Fragment>
+        <header class="page-tete"><h1>{typo(objet!.suivi ? t.boutonSuivi : t.titre)}</h1></header>
+        <div class="pile">
+        <p>{typo(objet!.suivi ? t.suivi(titreArgument) : t.proposition)}</p>
+        <form method="post"><p class="boutons"><button class="bouton bouton--danger" type="submit">{objet!.suivi ? t.boutonSuivi : t.boutonProposition}</button></p></form>
+        </div>
+      </Fragment>
+    )}
+  </div>
+</Base>

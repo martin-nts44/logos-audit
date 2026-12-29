@@ -1,0 +1,44 @@
+{
+  "name": "logos-audit-site",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "importer": "node scripts/importer.mjs",
+    "dev": "node scripts/importer.mjs && astro dev",
+    "build": "node scripts/importer.mjs && astro build",
+    "start": "node scripts/demarrer.mjs",
+    "verifier": "astro check",
+    "test": "node --test tests/unitaires/*.test.mjs",
+    "test:e2e": "playwright test",
+    "admin:motdepasse": "node scripts/motdepasse.mjs",
+    "propositions:exporter": "node scripts/exporter-propositions.mjs",
+    "propositions:verdicts": "node scripts/importer-verdicts.mjs",
+    "prevenir": "node scripts/prevenir.mjs",
+    "purger": "node scripts/purger.mjs"
+  },
+  "dependencies": {
+    "@astrojs/node": "^11.2.3",
+    "@electric-sql/pglite": "^0.6.4",
+    "@fontsource-variable/eb-garamond": "^6.0.1",
+    "@fontsource-variable/noto-serif-devanagari": "^6.0.0",
+    "@fontsource-variable/noto-serif-ethiopic": "^6.0.0",
+    "@fontsource-variable/noto-serif-hebrew": "^6.0.0",
+    "@fontsource-variable/ysabeau-office": "^6.0.1",
+    "@fontsource/amiri": "^6.0.0",
+    "@fontsource/noto-sans-brahmi": "^6.0.0",
+    "@fontsource/noto-sans-coptic": "^6.0.0",
+    "astro": "^7.5.4",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "typescript": "^6.0.3"
+  }
+}

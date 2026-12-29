@@ -1,0 +1,322 @@
+[
+ {
+  "id": "O-012",
+  "resume": "Aucune erreur décisive trouvée. L'attaque sépare « aucune raison visible » et « aucune raison possible ». La défense répond que compenser n'est pas justifier.",
+  "reponse": "Le chiffre est exact, et l'argument écarte à raison les explications qui utilisent l'enfant pour instruire les autres. Mais il passe de « nous ne voyons aucune raison » à « aucune raison n'est possible », ce qui n'est pas démontré. Le croyant peut penser à un bien donné à l'enfant lui-même, dans une vie qui ne s'arrête pas à la mort. Il peut aussi rappeler que les mutations ont permis l'apparition des humains, et que certaines de ces maladies sont évitables : l'OMS cite les vaccins, l'acide folique et de meilleurs soins. Tout cela allège la difficulté sans la supprimer. Consoler ensuite n'explique pas pourquoi permettre d'abord. L'objection reste l'une des plus fortes, et l'aveu d'ignorance est sans doute la réponse la plus honnête.",
+  "replique": "Un bonheur éternel peut dépasser toute souffrance, mais dépasser n'est pas justifier. Celui qui blesse un enfant puis le comble de cadeaux n'avait pas pour autant le droit de le blesser. Pour justifier la maladie, il faudrait que ce bonheur en dépende, ce que presque aucun croyant ne soutient. Quant à la raison inconnue, elle reste possible, mais notre conduite montre que nous n'y comptons pas : nous vaccinons, nous opérons des cœurs malformés, et nous pensons faire un bien sans réserve. Invoquer les lois de la nature ne suffit pas non plus pour un être qui les a choisies. Rien de cela ne prouve que Dieu n'existe pas. Mais, devant un bébé qui agonise, « il y a peut-être une raison » est un aveu d'ignorance, pas une explication.",
+  "attaque": "Pas d'erreur décisive : le chiffre est exact et l'argument vise juste. Il suppose toutefois qu'aucune raison inconnue de nous ne peut exister. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Des troubles présents dès la naissance tuent chaque année environ 410 000 enfants de moins de cinq ans. Aucun agresseur n'est en cause, l'enfant n'a commis aucune faute et ne peut rien en apprendre. Si un bien justifie cela, il devrait au moins être un bien pour lui, qui exigeait sa maladie. Personne n'en a montré un. Cela rend improbable un Dieu tout-puissant et bon envers chaque enfant.",
+  "limite": "Une raison inconnue ne peut pas être exclue. L'argument rend ce Dieu improbable, il ne le rend pas impossible. Une partie de ces troubles a aussi des causes humaines ou évitables, comme l'alcool, certaines infections ou la pauvreté.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "410 000 décès : 240 000 nouveau-nés et 170 000 enfants d'un mois à cinq ans.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "L'OMS estime que les troubles congénitaux tuent chaque année 240 000 nouveau-nés dans les 28 premiers jours et 170 000 enfants d'un mois à cinq ans. Le total de 410 000 est une addition, juste, qui n'est pas écrite par l'OMS.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/birth-defects"
+   },
+   {
+    "fait": "Environ 240 000 nouveau-nés, puis 170 000 enfants d'un mois à cinq ans, meurent chaque année de troubles présents à la naissance.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon l'estimation de l'OMS, environ 240 000 nouveau-nés (28 premiers jours), puis 170 000 enfants d'un mois à cinq ans, meurent chaque année de troubles congénitaux.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/birth-defects"
+   }
+  ],
+  "sources": [
+   "S-177"
+  ]
+ },
+ {
+  "id": "O-014",
+  "resume": "Aucune erreur décisive trouvée. L'attaque montre que la plainte sans réponse est déjà dans le psaume 44. La défense garde la question : pourquoi l'Égypte et pas Auschwitz ?",
+  "reponse": "L'argument laisse croire que la Bible promet un secours toujours visible. Elle dit aussi le contraire. Dans le psaume 44, un peuple fidèle à l'alliance est tué « tout le jour » et demande à Dieu : pourquoi caches-tu ta face ? Le psaume finit par un appel au secours, sans explication. L'échec du secours est donc déjà pensé dans cette foi. Jonas ne prouve d'ailleurs pas que Dieu n'existe pas : il dit que puissance, bonté et compréhension ne vont pas ensemble. Eliezer Berkovits garde les deux premières et pense que Dieu se cache pour laisser l'humain libre. D'autres renoncent à comprendre. Mais aucun ne dit pourquoi le peuple fut délivré d'Égypte et pas d'Auschwitz. Cette question reste entière.",
+  "replique": "Les coupables sont des hommes, et l'argument ne l'oublie pas. Il demande pourquoi celui qui dit, dans l'Exode, avoir vu la souffrance de son peuple et être descendu pour le délivrer n'a pas été vu à Auschwitz. Si toute intervention détruisait la liberté, la sortie d'Égypte l'aurait détruite aussi. Dire que Dieu n'intervient que rarement est possible, mais il faut alors expliquer pourquoi pas là. Renoncer à comprendre est une réponse digne, et des croyants l'ont faite sans perdre la foi. Mais elle ne réfute pas Jonas : il disait justement que l'on ne peut garder la puissance et la bonté qu'en perdant la compréhension. Son argument n'oblige pas à l'athéisme ; il oblige à dire ce que l'on abandonne.",
+  "attaque": "L'argument oppose Auschwitz à un Dieu dont l'action serait compréhensible ; or la Bible de l'alliance contient déjà la plainte d'un peuple fidèle, massacré et sans réponse. (type : cible, force : moyenne)",
+  "defense": "La Bible montre un Dieu qui voit la souffrance de son peuple en Égypte et descend le délivrer. Pendant la Shoah, six millions de Juifs sont assassinés sans délivrance de ce genre. Hans Jonas en conclut qu'on ne peut plus tenir ensemble trois idées : Dieu est tout-puissant, il est bon, et nous pouvons un peu le comprendre. Il faut renoncer à l'une d'elles.",
+  "limite": "L'argument ne réfute pas un Dieu dont les raisons nous échappent, ni un Dieu qui se limite. Il ne parle pas non plus au nom de tous les survivants, dont certains ont gardé la foi.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le psaume 44 parle d'un peuple frappé alors qu'il est resté fidèle à l'alliance, puis demande pourquoi Dieu cache sa face.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Dans le psaume 44, le peuple se dit frappé sans avoir oublié Dieu ni trahi l'alliance (v. 18-19), se dit tué « à cause de toi » (v. 23), demande pourquoi Dieu cache sa face (v. 25), puis l'appelle au secours au nom de sa fidélité (v. 27). C'est le peuple qui affirme sa fidélité. Les Bibles anglaises comptent un verset de moins.",
+    "url": "https://www.sefaria.org/api/texts/Psalms.44.18-27?context=0"
+   },
+   {
+    "fait": "Pour Jonas, si Dieu doit rester un peu compréhensible, sa bonté n'est compatible avec le mal que s'il n'est pas tout-puissant.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Pour Jonas, si Dieu doit rester un peu compréhensible, sa bonté n'est compatible avec le mal que s'il n'est pas tout-puissant. Henrix précise que cette exigence de compréhension est disputée dans le judaïsme : Wyschogrod la refuse.",
+    "url": "https://www.jcrelations.net/article/powerlessness-of-god-a-critical-appraisal-of-hans-jonass-idea-of-god-after-auschwitz.html"
+   }
+  ],
+  "sources": [
+   "S-3090",
+   "S-3091"
+  ]
+ },
+ {
+  "id": "P-003",
+  "resume": "L'attaque montre que les axiomes accordent déjà que Dieu est possible. La défense garde une valeur modeste : l'endroit exact du désaccord. La déduction et l'effondrement sont vérifiés en Lean dans ce dépôt.",
+  "reponse": "La déduction corrigée par Dana Scott est juste ; le problème est dans les points de départ. Selon ces règles, une propriété impossible ne peut pas être « positive ». Dire qu'être divin est positif, c'est donc déjà admettre qu'un être divin est possible. Or c'est la seule chose que l'incroyant conteste, et aucun test indépendant ne dit quelles propriétés sont positives. Deuxième souci : avec ces axiomes, tout ce qui est vrai devient nécessaire, y compris votre petit déjeuner de ce matin. Des variantes évitent cet effet, mais pas le premier problème. Enfin, le manuscrit de 1970, pris à la lettre, se contredisait, ce qu'un programme a découvert. L'argument reste un bel objet logique, pas une raison de changer d'avis.",
+  "replique": "Le second reproche a une réponse : les variantes d'Anderson et de Fitting, analysées par ordinateur, évitent que toute vérité devienne nécessaire. Le premier est plus sérieux. L'argument donne des règles de cohérence pour le mot « positif », pas une liste. Mais ces règles ne sont pas vides : elles disent par exemple qu'une propriété positive n'en entraîne jamais une négative, et de là on déduit que Dieu est possible au lieu de le supposer. Le croyant qui tient déjà l'existence, le savoir ou la bonté pour de vraies perfections trouve donc ici une raison de penser sa foi cohérente. L'incroyant peut refuser un axiome, et il en a le droit. L'argument a alors une valeur modeste mais réelle : il indique l'endroit exact du désaccord.",
+  "attaque": "Les axiomes contiennent déjà le point à prouver : dire que l'ensemble des perfections est « positif » revient à accorder qu'un tel être est possible. (type : logique, force : forte)",
+  "defense": "Si l'on admet quelques principes sur les propriétés « positives », dont l'existence nécessaire, il suit logiquement qu'un être ayant toutes ces propriétés existe nécessairement. La déduction a été vérifiée par ordinateur, et des variantes évitent le défaut le plus connu. L'argument ne force pas l'incroyant à croire. Il montre que refuser Dieu oblige à refuser au moins un principe précis.",
+  "limite": "L'argument ne peut pas servir de preuve pour qui ne partage pas les axiomes. Sans moyen indépendant de reconnaître les propriétés positives, l'athée peut en rejeter un sans se contredire. Le manuscrit de 1970, pris à la lettre, est incohérent.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Sans moyen indépendant de reconnaître les propriétés positives, l'argument de Gödel échoue.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Selon les auteurs, sans moyen indépendant de reconnaître les propriétés positives, l'argument de Gödel « semble » perdu. Ils signalent ensuite des travaux récents qui cherchent ce moyen (cinq définitions discutées par Pruss) et jugent qu'elles ne tranchent pas les cas disputés.",
+    "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+   },
+   {
+    "fait": "Contrairement à la version de Scott, celles d'Anderson et de Fitting évitent que tout devienne nécessaire.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "À la différence de la version de Scott, celles d'Anderson et de Fitting évitent l'effondrement modal, c'est-à-dire que tout ce qui est vrai devienne nécessaire. L'étude vérifie la logique de ces versions ; ce résumé ne dit rien de la vérité de leurs axiomes.",
+    "url": "https://arxiv.org/abs/1910.08955"
+   }
+  ],
+  "sources": [
+   "S-024",
+   "S-030"
+  ]
+ },
+ {
+  "id": "O-024",
+  "resume": "L'attaque sépare voir l'avenir et savoir ce que chacun ferait. La défense répond que créer à l'aveugle en risquant une perte infinie demande aussi une raison.",
+  "reponse": "L'argument mélange deux savoirs. Voir l'avenir, c'est voir ce qui arrivera réellement. Si Dieu voit qu'une personne se perdra, c'est qu'elle existera : il ne peut pas utiliser cette vue pour ne pas la créer, sinon il n'y aurait rien eu à voir. Pour choisir avant de créer, il lui faudrait savoir ce que chacun ferait s'il existait. Tous les croyants n'admettent pas ce savoir. L'argument frappe donc William Lane Craig, qui l'admet et doit supposer des personnes perdues dans tous les mondes où Dieu pouvait les créer. Il ne frappe pas de la même façon tout Dieu qui connaît l'avenir. Il reste une question plus modeste, mais sérieuse : pourquoi créer, si l'on sait que certains risquent un malheur sans fin ?",
+  "replique": "La réponse la plus fine dit que Dieu ne peut pas se servir de ce qu'il voit arriver pour l'empêcher d'arriver. Mais elle lui laisse une création à l'aveugle : il savait au moins que créer des êtres libres risquait d'en perdre pour toujours. Accepter ce risque pour quelqu'un d'autre, avec un malheur infini comme enjeu, demande une justification. Si Dieu sait plutôt ce que chacun ferait dans chaque situation, comme le pense William Lane Craig, l'objection revient entière. Craig répond qu'un ciel rempli a peut-être pour prix un enfer rempli. C'est possible, mais cela explique le bien des autres, pas l'amour envers celui qui est perdu. Le croyant peut sortir de la difficulté en espérant le salut de tous ; il modifie alors l'une des trois idées.",
+  "attaque": "Connaître l'avenir n'est pas savoir ce qui arriverait si l'on créait : si Dieu voit que cette personne sera damnée, c'est qu'elle existera ; il ne peut pas se servir de ce savoir pour ne pas la créer. (type : logique, force : forte)",
+  "defense": "Un Dieu qui sait, avant de créer une personne, qu'elle finira dans un malheur sans fin, et qui la crée quand même, ne fait pas ce qui est bon pour elle. La liberté du damné explique sa faute, pas la décision de le faire exister. Trois idées s'accordent donc mal : Dieu aime chacun, il connaît d'avance le sort de chacun, et certains seront perdus pour toujours.",
+  "limite": "L'argument suppose qu'on peut faire du tort à quelqu'un en le créant, ce qui est discuté. Il ne touche ni un Dieu qui ignore l'avenir libre, ni l'espoir d'un salut universel.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Selon un argument influent, la connaissance de l'avenir sans connaissance des choix hypothétiques ne sert pas à gouverner le monde ; Hunt le conteste.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon un argument influent, employé par les partisans du théisme ouvert, connaître l'avenir sans connaître ce que chacun ferait dans d'autres situations ne sert pas à gouverner le monde. Hunt le conteste ; plusieurs auteurs lui ont répondu.",
+    "url": "https://plato.stanford.edu/entries/free-will-foreknowledge/"
+   },
+   {
+    "fait": "Craig avance, comme une possibilité, que remplir le ciel ait pour prix de remplir aussi l'enfer.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Craig avance comme une possibilité, non comme un fait, que remplir le ciel ait pour prix de remplir aussi l'enfer, et que tout autre monde réalisable ait eu un bilan pire. Talbott présente l'idée comme très controversée.",
+    "url": "https://plato.stanford.edu/entries/heaven-hell/"
+   }
+  ],
+  "sources": [
+   "S-212",
+   "S-163"
+  ]
+ },
+ {
+  "id": "O-029",
+  "resume": "L'attaque dit qu'un signe absent ne compte que si on l'attendait. La défense répond par l'Exode : voir n'a pas empêché le veau d'or, donc la clarté ne force personne.",
+  "reponse": "L'absence d'un signe ne compte que si ce signe était attendu. Or aucune religion n'annonçait un message codé dans la plus vieille lumière de l'univers : ne rien y trouver n'apprend presque rien. Ensuite, « cela ne lui coûterait rien » suppose que Dieu veut surtout être reconnu comme un fait. Les religions parlent plutôt d'une personne à transformer, et l'on peut savoir que quelqu'un existe sans que cela change rien. Dieu peut aussi vouloir passer par des humains, pour les associer à son œuvre. Un prodige prouverait d'ailleurs une puissance, pas forcément Dieu. Il faut pourtant l'admettre : dire qu'un signe clair supprimerait la liberté est faible, car dans la Bible des témoins de prodiges se révoltent. Un peu plus de clarté semble donc possible, et c'est la vraie force de l'objection.",
+  "replique": "On n'aime pas quelqu'un parce qu'on sait qu'il existe ; mais il est difficile de l'aimer sans le savoir. La clarté est donc une aide, pas une contrainte. Le récit de l'Exode va dans ce sens : le peuple voit la mer s'ouvrir, il craint Dieu et croit en lui ; un peu plus loin, il se fabrique un veau d'or. Voir n'a pas empêché de se détourner. Il est vrai qu'un prodige pourrait toujours s'expliquer autrement. Mais l'argument ne demande pas une certitude totale, ni un ciel qui parle : il existe beaucoup de degrés entre cela et le doute de ceux qui cherchent honnêtement. Si la relation est le but, un peu plus de lumière pour ceux qui la demandent la servirait.",
+  "attaque": "« S'il veut être connu, cela ne lui coûterait rien » suppose que Dieu n'a pas d'autre but que d'être reconnu. Et l'exemple du ciel n'a pas de poids : personne n'avait annoncé un message là. (type : logique, force : moyenne)",
+  "defense": "Un Dieu tout-puissant qui veut être connu pourrait donner des signes plus clairs que ceux que nous avons, sans forcer personne à l'aimer. La Bible elle-même raconte des signes éclatants suivis de révoltes : la clarté n'y supprime pas la liberté. Que des chercheurs sincères restent dans le doute est donc surprenant si ce Dieu existe, et banal s'il n'existe pas.",
+  "limite": "L'argument suppose que la clarté compte beaucoup pour Dieu. S'il a d'autres buts, comme former les personnes ou les faire dépendre les unes des autres, le silence surprend moins. L'absence de message dans le rayonnement fossile est un détail sans poids.",
+  "propositions": [
+   "R-32"
+  ],
+  "controles": [
+   {
+    "fait": "La recherche de Hippke teste une idée proposée par Hsu et Zee en 2006 et ne trouve pas de message ayant un sens.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Hippke teste l'idée proposée par Hsu et Zee en 2006 : chercher un message dans le fond diffus cosmologique. Il n'y trouve pas de message ayant un sens, et publie la suite de bits pour que chacun puisse l'examiner.",
+    "url": "https://arxiv.org/abs/2011.14435"
+   },
+   {
+    "fait": "Après la traversée de la mer, le peuple craint Dieu et croit en lui.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Après la traversée de la mer, le peuple craint l'Éternel et croit en lui et en Moïse (Exode 14.31).",
+    "url": "https://www.biblegateway.com/passage/?search=Exode+14%3A30-31%3B+Exode+32%3A1-4&version=LSG"
+   }
+  ],
+  "sources": [
+   "S-136",
+   "S-3092"
+  ]
+ },
+ {
+  "id": "P-018",
+  "resume": "L'attaque montre que la règle change en route : pour douter d'un témoin, un bon indice suffit. La défense réduit la conclusion : le monde visible n'est peut-être pas tout.",
+  "reponse": "Le principe de départ dit : croyons ce qui nous apparaît, sauf raison contraire. L'argument change ensuite la règle et réclame une preuve que Dieu n'existe pas. C'est trop demander : pour douter d'un témoin, il suffit d'un bon indice. Or il y en a un. Les expériences se contredisent sur l'essentiel : un Dieu personnel, une conscience impersonnelle, le vide, l'absence de tout moi. Des témoins qui décrivent des choses incompatibles ne peuvent pas être tous fiables, et leur nombre n'y change rien. On ne peut pas non plus départager les récits comme on vérifie une vue douteuse. Ces expériences gardent un certain poids, surtout pour qui les vit, mais elles n'indiquent pas à elles seules quel Dieu existe, ni s'il existe.",
+  "replique": "Des témoins en désaccord sur les détails peuvent s'accorder sur le fait qu'il s'est passé quelque chose. Il est vrai qu'ici le désaccord va loin, du Dieu personnel au vide. Il affaiblit donc toute conclusion précise, mais moins une conclusion large : le monde visible n'est peut-être pas tout. L'explication par le cerveau ne règle pas la question. Toute expérience, même celle de voir un arbre, s'accompagne d'un état du cerveau ; trouver cet état ne dit pas s'il y a un arbre. Pour l'arbre, on peut demander à un voisin de regarder, et ici on ne le peut guère : c'est une vraie faiblesse, qui réduit le poids du témoignage sans le mettre à zéro. L'argument demande une confiance prudente, à joindre à d'autres indices.",
+  "attaque": "« À moins de prouver que Dieu n'existe pas » place la barre trop haut : le principe invoqué cède devant tout indice contraire, pas seulement devant une preuve. (type : logique, force : forte)",
+  "defense": "Nous faisons confiance à ce qui nous apparaît, sauf raison précise d'en douter. À de nombreuses époques, des personnes équilibrées ont eu le sentiment d'une présence divine. Ces expériences méritent donc un certain poids. Elles ne prouvent pas une religion particulière ; elles rendent un peu plus probable qu'il existe une réalité plus grande que nous.",
+  "limite": "L'argument ne permet pas de choisir entre les religions, et ne suffit pas à conclure à un Dieu personnel. Même le « noyau commun » est contesté : certaines traditions décrivent une expérience sans aucun être divin.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le principe de crédulité de Swinburne vaut en l'absence d'indice contraire, pas en l'absence de preuve contraire.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Le résumé dit qu'en l'absence d'indice contraire, nous devons croire que les choses sont comme elles semblent être. Il ajoute aussitôt que le seul indice contraire pertinent serait un indice tendant à montrer que Dieu n'existe pas. L'opposition entre « indice » et « preuve » est une lecture de l'attaque : la source parle bien d'indice, mais elle ne compte pas n'importe quel indice.",
+    "url": "https://api.crossref.org/works/10.1093/acprof:oso/9780199271672.003.0014"
+   },
+   {
+    "fait": "Conclure à l'illusion parce qu'il existe un état du cerveau correspondant est une erreur de raisonnement, car toute expérience en a un.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Conclure à l'illusion du seul fait qu'un état du cerveau correspond à l'expérience est une erreur de raisonnement : toute expérience en a un, y compris la perception ordinaire. L'argument vise cette explication-là ; il ne montre pas que l'expérience est vraie.",
+    "url": "https://plato.stanford.edu/entries/religious-experience/"
+   }
+  ],
+  "sources": [
+   "S-3093",
+   "S-350"
+  ]
+ },
+ {
+  "id": "O-155",
+  "resume": "L'attaque dit que « la nature suffit » est affirmé, pas montré. La défense limite le rasoir à la charge de la preuve.",
+  "reponse": "Le rasoir se sort après avoir montré que deux explications marchent aussi bien. Ici, cette égalité est affirmée dès le départ : « la nature suffit ». Or c'est justement la question. La nature explique ce qui se passe dans l'univers ; le croyant demande pourquoi il existe un univers avec ces lois. On peut répondre que cette question n'a pas de réponse, mais il faut le défendre, et le rasoir ne le fait pas. Ensuite, « de trop » ne veut pas dire « inexistant ». Le philosophe Elliott Sober distingue ne pas affirmer une chose, ce que le rasoir conseille, et la nier, ce qui demande plus. L'argument touche bien celui qui se sert de Dieu pour expliquer un orage ; il n'atteint pas encore une cause de l'ensemble.",
+  "replique": "Le rasoir ne prouve pas l'absence de Dieu, c'est exact. Il fixe qui doit apporter une raison : celui qui ajoute un être. Sur l'existence du monde, le croyant propose bien une raison. Mais une bonne explication doit dire pourquoi ce fait plutôt qu'un autre. Or, si Dieu est libre et que ses raisons nous échappent, « Dieu l'a voulu » irait aussi bien avec un autre monde, ou avec aucun. On arrive alors, des deux côtés, à un point qu'on n'explique plus : l'univers pour l'un, Dieu et son choix pour l'autre. Le croyant dit que Dieu existe nécessairement ; c'est justement ce qu'il faudrait montrer. En attendant, s'arrêter au monde que nous connaissons déjà suppose moins.",
+  "attaque": "« La nature suffit » et « sans rien expliquer de plus » sont affirmés sans preuve, alors que c'est tout le désaccord. (type : logique, force : forte)",
+  "defense": "On n'ajoute pas un être à sa liste sans raison. Les explications naturelles rendent compte d'une grande part de ce qu'on attribuait à Dieu. Pour ce qui reste, comme l'existence du monde, dire « Dieu » déplace la question : pourquoi ce Dieu, et pourquoi ce monde ? Tant qu'il n'apporte pas une explication meilleure, on n'a pas de raison de l'affirmer.",
+  "limite": "« Inutile » ne veut pas dire « inexistant » : le rasoir conduit à ne pas affirmer Dieu, pas à le nier. Si un être nécessaire est vraiment une meilleure explication du monde, l'objection tombe. « La nature suffit » reste une prémisse, pas un fait établi.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Sober distingue le rasoir agnostique du rasoir athée ; le second demande de nier la chose.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Selon Baker, Sober distingue un rasoir agnostique et un rasoir athée. Le second demande de nier l'existence d'une chose en l'absence de tout indice sérieux en sa faveur, et non dans tous les cas.",
+    "url": "https://plato.stanford.edu/entries/simplicity/"
+   },
+   {
+    "fait": "La distinction de Sober entre un rasoir agnostique et un rasoir athée limite la conclusion : ne pas affirmer n'est pas nier.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Sober distingue un rasoir agnostique et un rasoir athée. Baker cite cette distinction pour montrer que le calcul des probabilités ne justifie pas à lui seul la négation : l'article ne dit pas lequel des deux rasoirs est le bon. « Ne pas affirmer n'est pas nier » est une conséquence tirée par la défense, pas une phrase de la source.",
+    "url": "https://plato.stanford.edu/entries/simplicity/"
+   }
+  ],
+  "sources": [
+   "S-313"
+  ]
+ },
+ {
+  "id": "P-022",
+  "resume": "L'attaque refait le calcul : sept indices qui doublent les chances mènent à 56 % ou à 11 % selon le départ, et le mal est oublié. La défense garde la pesée d'ensemble, sans le résultat.",
+  "reponse": "Augmenter n'est pas dépasser la moitié. Sept indices qui doublent chacun les chances font passer de 1 % à 56 %. Mais si l'on part de 0,1 %, ils mènent à 11 % seulement. Tout dépend donc du point de départ, que personne ne sait mesurer. Ensuite, la liste ne retient que ce qui va dans le bon sens. Une enquête honnête compte aussi le mal ou le silence de Dieu : un seul indice contraire qui divise les chances par dix ramène 56 % à 11 %. Enfin, ces indices peuvent dépendre les uns des autres, et on ne doit pas les compter deux fois. Dire « on trouve que Dieu est plus probable que non » présente comme un résultat ce qui a été mis au départ. L'idée d'un faisceau reste bonne ; c'est la conclusion chiffrée qui ne suit pas.",
+  "replique": "Ne pas avoir de chiffre exact n'interdit pas de peser. Un historien ou un juge le fait souvent : il se demande si chaque indice est plus attendu dans une hypothèse que dans l'autre, puis il regarde l'ensemble. Réfuter un indice à la fois, en disant qu'il ne prouve rien seul, passe donc à côté de l'argument. Il faut bien sûr mettre aussi le mal et le silence de Dieu dans la balance, et ne pas compter deux fois des indices liés. Même un critique comme Paul Draper note que son argument n'a pas besoin de nier toute force aux faits cités par les croyants : il suffit que d'autres faits la compensent. Le débat porte alors sur le poids de chaque côté. L'argument justifie cette pesée d'ensemble ; il ne la gagne pas d'avance.",
+  "attaque": "Que chaque indice augmente les chances de Dieu ne dit pas qu'elles dépassent une sur deux ; et la liste oublie les indices contraires, dont le mal. (type : logique, force : decisive)",
+  "defense": "Des indices faibles peuvent devenir forts ensemble. L'existence d'un monde, ses lois régulières, des êtres conscients et capables de morale sont, selon Swinburne, plus attendus si Dieu existe que s'il n'existe pas. Chacun élève alors sa probabilité. On ne peut pas donner un chiffre exact, mais l'ensemble compte plus que chaque argument pris seul, et il faut le peser contre les indices contraires.",
+  "limite": "« Dieu est plus probable que non » ne peut pas être établi pour tous : cela dépend de la probabilité de départ et du poids du mal. Ce qui tient est plus modeste : les indices favorables se cumulent et méritent d'être pesés ensemble.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Draper admet que son argument n'a pas besoin de dénier toute force aux faits cités par les théologiens ; il soutient que des faits plus précis la compensent au moins en partie.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Draper écrit que, pour défendre sa première prémisse, on n'est pas obligé de dénier toute force aux faits cités par les théologiens : on pourrait soutenir que des faits plus précis la compensent, au moins dans une mesure importante. Il présente cela comme une défense possible, sans examen complet, et ajoute que les théologiens ignorent d'ordinaire ces faits.",
+    "url": "https://plato.stanford.edu/entries/atheism-agnosticism/"
+   }
+  ],
+  "sources": [
+   "S-026"
+  ]
+ },
+ {
+  "id": "O-167",
+  "resume": "Tentative sans succès : l'argument sort renforcé par la bulle de 1520, où Léon X rejette l'idée que brûler les hérétiques soit contraire à l'Esprit.",
+  "reponse": "Les faits sont réels, même s'ils sont souvent grossis : pour l'Inquisition espagnole, les archives de 1540 à 1700 donnent 826 exécutions pour 44 674 procès, pas des millions. La meilleure critique porte sur le mot « guidée ». Les Églises ne disent pas que leurs chefs sont sans faute : le Catéchisme catholique affirme que tous, ministres compris, sont pécheurs. Un guide peut être bon et mal suivi. Mais cette défense a une limite sérieuse. En 1520, le pape Léon X a condamné la phrase de Luther selon laquelle brûler les hérétiques est contraire à la volonté de l'Esprit. Il ne s'agissait donc pas seulement de fautes privées. L'objection garde sa force contre une Église qui se dit bien guidée ; elle ne prouve rien contre Dieu.",
+  "replique": "Réduire les chiffres est nécessaire, mais le nombre n'est pas le cœur du reproche. On ne parle pas seulement de chefs qui ont mal vécu : c'est une règle qui a été défendue. En 1520, dans la bulle Exsurge Domine, le pape Léon X rejette, parmi des thèses tirées de Luther, celle-ci : « Que des hérétiques soient brûlés est contre la volonté de l'Esprit. » Des chrétiens de l'époque voyaient donc le problème, et l'autorité leur a donné tort. Dire que Dieu guide l'Église sans empêcher ses fautes est possible. Mais si cette aide n'évite pas une erreur aussi grave, enseignée si haut, il devient difficile de s'en servir comme garantie morale. L'objection vise cette garantie. Elle ne dit pas que Dieu n'existe pas.",
+  "attaque": "Pas d'erreur décisive contre la cible : ces violences étaient des institutions, et un pape a même condamné l'idée que brûler les hérétiques soit contraire à l'Esprit. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Des papes, des conciles et des tribunaux d'Église ont approuvé que l'on punisse, et parfois brûle, des gens pour leurs croyances. En 1520, Léon X condamne même la phrase qui disait que brûler les hérétiques est contraire à la volonté de l'Esprit. Ce n'est pas la faute de quelques individus. Cela pèse contre une Église qui se présente comme un guide moral sûr, conduit par Dieu.",
+  "limite": "L'argument ne touche ni l'existence de Dieu, ni une Église qui ne se dit pas à l'abri de l'erreur morale. La bulle rejette 41 thèses en bloc, comme hérétiques, scandaleuses, fausses ou choquantes, sans dire laquelle de ces notes vaut pour chacune : ce n'est pas forcément un dogme.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "En 1520, Léon X condamne la proposition selon laquelle brûler les hérétiques est contre la volonté de l'Esprit (fait favorable à l'argument).",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "En 1520, Léon X condamne la proposition 33, tirée de Luther : « Haereticos comburi est contra voluntatem Spiritus » (brûler les hérétiques est contre la volonté de l'Esprit). La condamnation est globale : les 41 propositions sont rejetées « respectivement » comme hérétiques, ou scandaleuses, ou fausses, ou choquantes, ou trompeuses. La bulle ne dit pas quel reproche vise la 33e.",
+    "url": "https://la.wikisource.org/wiki/Exsurge_Domine"
+   },
+   {
+    "fait": "La bulle de Léon X range parmi les erreurs condamnées la thèse selon laquelle brûler les hérétiques est contre la volonté de l'Esprit.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La bulle range parmi les « articles ou erreurs » condamnés la thèse 33, selon laquelle brûler les hérétiques est contre la volonté de l'Esprit. Elle condamne les thèses en bloc, sans dire laquelle est hérétique, fausse ou seulement scandaleuse.",
+    "url": "https://la.wikisource.org/wiki/Exsurge_Domine"
+   }
+  ],
+  "sources": [
+   "S-3094"
+  ]
+ },
+ {
+  "id": "O-160",
+  "resume": "Tentative sans succès contre le pari pris seul. La défense ajoute un défaut interne : à gain infini, tirer à pile ou face vaut autant que parier.",
+  "reponse": "L'objection vise le pari tout seul, et là elle porte. Mais Pascal ne le présentait pas ainsi. Dans le même texte, on lui demande s'il existe un moyen de voir « le dessous du jeu » ; il répond : « Oui, l'Écriture et le reste ». Le pari doit donc pousser à chercher, et d'autres raisons doivent dire où. On peut aussi trier les dieux : à gain infini égal, on choisit le plus probable, ce qui écarte les dieux inventés pour l'occasion. Cette réponse a un coût clair : ce sont alors les preuves qui départagent les religions, et non le pari. L'argument de Diderot et Mackie garde donc raison sur son point précis. Il ne montre pas que le pari est inutile à celui qui hésite déjà entre une seule foi et aucune.",
+  "replique": "Choisir la religion la plus probable est raisonnable. Mais c'est alors l'examen des preuves qui désigne la religion, et non le pari, alors que Pascal écrit qu'ici la raison ne peut rien décider. Le calcul a aussi un défaut interne. Si le gain est infini, jouer sa décision à pile ou face donne la même moyenne que parier tout de suite : la moitié de l'infini est encore l'infini. La règle qui devait nous obliger met donc presque toutes les conduites à égalité. Ajouter « choisis ce qui rend le gain le plus probable » est sensé, mais c'est une règle de plus. Le pari garde une valeur : il rappelle que l'enjeu mérite qu'on cherche. Il ne dit pas ce qu'on trouvera.",
+  "attaque": "Pas d'erreur décisive : contre un pari présenté comme suffisant, l'objection tient. Une date est à corriger : la phrase de Diderot vient de l'Addition aux Pensées philosophiques, publiée en 1770, pas des Pensées de 1746. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Le pari de Pascal promet un gain infini à qui mise sur Dieu. Mais tout dieu qui promet un bonheur infini donne le même calcul, et ces dieux demandent des choses incompatibles. Pour en choisir un, il faut d'autres raisons que le pari. Seul, il ne peut donc pas conduire au christianisme, ni à aucune religion précise.",
+  "limite": "L'argument ne touche pas un pari réservé à celui qui hésite déjà entre une seule religion et l'incroyance, ni un pari ajouté à des preuves. Il ne dit rien contre l'existence de Dieu.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La phrase sur l'iman est au numéro LIX de l'Addition aux Pensées philosophiques, publiée en 1770.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "La phrase « Un iman en peut dire tout autant que Pascal » est au numéro LIX de l'Addition aux Pensées philosophiques dans l'édition Assézat (1875). L'Addition a paru en 1770, mais Naigeon dit cette première version incomplète et modifiée, et donne ensuite le texte du manuscrit. La page ne dit pas si cette phrase figurait déjà en 1770.",
+    "url": "https://fr.wikisource.org/wiki/Addition_aux_Pens%C3%A9es_philosophiques"
+   },
+   {
+    "fait": "Diderot notait qu'un imam pourrait raisonner de la même façon.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Diderot notait qu'un imam pourrait raisonner tout aussi bien de cette façon. Hájek date la phrase de 1746 ; elle se trouve en fait dans l'Addition aux Pensées philosophiques, publiée à partir de 1770. Ne pas reprendre la date de 1746.",
+    "url": "https://plato.stanford.edu/entries/pascal-wager/"
+   }
+  ],
+  "sources": [
+   "S-3095",
+   "S-353"
+  ]
+ },
+ {
+  "id": "O-080",
+  "resume": "Tentative sans succès contre le mot « prouvé ». Vilenkin, cité en entier, dit « probablement », et la question reste ouverte en 2022.",
+  "reponse": "L'argument a raison sur le mot « prouvé », mais il ne faut pas lui en faire dire plus. Citer des modèles sans début n'est pas montrer qu'ils fonctionnent. Le théorème de Borde, Guth et Vilenkin indique qu'un univers en expansion assez rapide ne peut pas être prolongé sans fin vers le passé, sans dépendre d'une condition sur l'énergie. Vilenkin en tire que l'univers a « probablement » commencé et juge qu'aucun modèle éternel viable n'est connu. D'autres physiciens contestent la portée du théorème. La science penche peut-être, elle ne tranche pas. Enfin, le kalam a aussi des arguments philosophiques contre un passé infini : cette objection ne les réfute pas. Elle retire au croyant une preuve scientifique, pas toute raison de penser à un début.",
+  "replique": "Il faut citer Vilenkin en entier. À la question d'un commencement, il répond : « probablement », et il ajoute qu'on n'a pas de modèle viable d'un univers éternel. C'est un avis sérieux en faveur d'un début. Ce n'est pas une preuve, et d'autres spécialistes le contestent : en 2022, Lesnefsky, Easson et Davies présentent des solutions sans limite dans le passé malgré une expansion moyenne positive, et jugent la question ouverte. Ces solutions sont mathématiques ; rien ne dit qu'elles décrivent notre univers. Le partisan du kalam peut donc dire qu'un commencement lui paraît plus probable. Il ne peut pas dire que la science l'a prouvé, et c'est cette affirmation que l'argument vise.",
+  "attaque": "Pas d'erreur décisive : la cible est « la cosmologie a prouvé », et le principal auteur du théorème dit seulement « probablement ». (aucune erreur décisive trouvée, force : faible)",
+  "defense": "La cosmologie établit que l'univers observable était très chaud et très dense il y a environ 13,8 milliards d'années. Elle n'établit pas que toute réalité physique a commencé là. Le théorème le plus cité dépend de conditions, et sa portée est discutée. Celui qui dit « la science a prouvé que l'univers a commencé » affirme donc plus que ce que la science a montré.",
+  "limite": "L'argument ne montre pas que l'univers est éternel, et il n'atteint pas une version du kalam qui parle seulement de probabilité ou qui s'appuie sur des raisons philosophiques contre un passé infini.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Vilenkin répond « probablement » et juge qu'aucun modèle viable d'univers éternel n'est connu.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "À la question d'un début de l'univers, Vilenkin répond : « probablement oui », et dit que nous n'avons aucun modèle viable d'univers éternel. Il ajoute que son théorème donne des raisons de croire qu'un tel modèle est impossible, mais ne dit rien de l'existence de Dieu.",
+    "url": "https://inference-review.com/article/the-beginning-of-the-universe"
+   },
+   {
+    "fait": "Vilenkin répond « probablement » et ajoute qu'il n'existe pas de modèle viable d'un univers éternel.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Vilenkin répond « probablement » et ajoute que nous n'avons pas de modèle viable d'un univers éternel : c'est l'état des connaissances. Que de tels modèles soient impossibles, il dit seulement que le théorème donne des raisons de le croire. Il précise que ce théorème ne dit rien de l'existence de Dieu.",
+    "url": "https://inference-review.com/article/the-beginning-of-the-universe"
+   }
+  ],
+  "sources": [
+   "S-239"
+  ]
+ }
+]

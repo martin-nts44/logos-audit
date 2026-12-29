@@ -1,0 +1,225 @@
+---
+import Base from '../../layouts/Base.astro';
+import Riche from '../../components/Riche.astro';
+import { nombre, textesAnciens as t, typo } from '../../lib/textes/fr.pages';
+import { passages, textes } from '../../lib/contenu';
+import { langueDe, lienSur, melange } from '../../components/outils';
+
+const tous = passages();
+const groupes = Object.entries(t.groupes)
+  .map(([k, nom]) => ({ k, nom, liste: tous.filter((p) => p.groupe === k) }))
+  .filter((g) => g.liste.length);
+const court = (x: string, n: number) => (x.length > n ? `${x.slice(0, n).replace(/\s\S*$/, '')} …` : x);
+/** Les premiers mots, sans numéro de verset ni crochets. */
+const debut = (x: string) => court(x.replace(/\([\d,.: -]+\)|[[\]]/g, '').trim(), 42);
+---
+
+<Base titre={t.titre} description={t.description} actif="/textes">
+  <div class="page">
+    <header class="page-tete">
+      <h1>{t.titre}</h1>
+      <p class="chapeau">{t.chapeau}</p>
+      <p class="petit">{t.avis}</p>
+    </header>
+
+    <nav class="sommaire" aria-label="Aller à un livre">
+      <ul class="liste-nue">
+        {
+          groupes.map((g) => (
+            <li>
+              <a href={`#${g.k}`}>{g.nom}</a> <span class="chiffres">{nombre(g.liste.length)}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    {
+      groupes.map((g) => (
+        <section class="section" id={g.k}>
+          <h2>{g.nom}</h2>
+          <ul class="passages liste-nue">
+            {g.liste.map((p) => {
+              const l = p.texte ? langueDe(p.texte, p.langue) : undefined;
+              return (
+                <li>
+                  <h3>
+                    <a href={`/textes/${p.id}`}>{typo(p.reference)}</a>
+                  </h3>
+                  <p class="lisible">{typo(court(p.lisible, 150))}</p>
+                  {p.texte &&
+                    l &&
+                    (melange(debut(p.texte)) ? (
+                      <p class="debut">
+                        <Riche texte={debut(p.texte)} />
+                      </p>
+                    ) : (
+                      <p class="debut" lang={l.lang} dir={l.dir}>
+                        {debut(p.texte)}
+                      </p>
+                    ))}
+                  {p.controle && <p class="petit constat">{t.constats[p.controle.constat] ?? p.controle.constat}</p>}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))
+    }
+
+    <section class="section" id="livres">
+      <h2>{t.corpus}</h2>
+      <p class="prose livres-intro">{t.corpusTexte}</p>
+      {
+        textes().map((x) => (
+          <details class="depli" id={x.id}>
+            <summary>
+              <span>
+                {typo(x.titre)} <span class="petit">{typo(x.tradition)}</span>
+              </span>
+            </summary>
+            <div class="depli-corps">
+              <div class="dates">
+                <div>
+                  <h3>{t.historiens}</h3>
+                  <p><Riche texte={x.date_composition.historiens} /></p>
+                </div>
+                <div>
+                  <h3>{t.tradition}</h3>
+                  <p><Riche texte={x.date_composition.tradition} /></p>
+                </div>
+              </div>
+              <div class="prose">
+                <h3>{t.manuscrit}</h3>
+                <p><Riche texte={x.plus_ancien_manuscrit.texte} /></p>
+                {x.manques && (
+                  <>
+                    <h3>{t.manques}</h3>
+                    <p><Riche texte={x.manques} /></p>
+                  </>
+                )}
+                <p class="petit">
+                  Langue : {typo(x.langue)}. Texte lu :{' '}
+                  {lienSur(x.adresse) ? (
+                    <a href={lienSur(x.adresse)} rel="noopener noreferrer external">
+                      {typo(x.edition)}
+                    </a>
+                  ) : (
+                    typo(x.edition)
+                  )}
+                  . Licence : {typo(x.licence.nom)}.
+                </p>
+              </div>
+            </div>
+          </details>
+        ))
+      }
+    </section>
+  </div>
+</Base>
+
+<style>
+  .page-tete {
+    margin-block-end: var(--e6);
+  }
+  .sommaire ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e1) var(--e6);
+    font-family: var(--sans);
+    font-size: var(--t-ui);
+    font-weight: 500;
+    padding-block: var(--e3);
+    border-block: 1px solid var(--trait-fort);
+  }
+  .sommaire a {
+    display: inline-block;
+    padding-block: 0.35rem;
+  }
+  .sommaire span {
+    color: var(--encre-douce);
+    font-weight: 450;
+  }
+  .passages > li {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: var(--e1) var(--e7);
+    padding-block: var(--e4);
+  }
+  .passages > li + li {
+    border-block-start: 1px solid var(--trait);
+  }
+  .passages h3 {
+    font-size: 1.3125rem;
+    font-weight: 500;
+  }
+  .passages h3 a {
+    color: var(--encre);
+    text-decoration-color: transparent;
+  }
+  .passages h3 a::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+  .passages > li:hover h3 a {
+    color: var(--lien-survol);
+    text-decoration-color: currentColor;
+  }
+  .passages h3 a:focus-visible {
+    outline: none;
+  }
+  .passages > li:has(a:focus-visible) {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+  }
+  .lisible {
+    grid-column: 1;
+    line-height: 1.4;
+    color: var(--encre-douce);
+  }
+  .debut {
+    grid-area: 1 / 2 / 3 / 3;
+    font-size: 1.5rem;
+    line-height: 1.6;
+    text-wrap: balance;
+  }
+  .debut[lang$='Latn'] {
+    font-style: italic;
+    font-size: 1.25rem;
+  }
+  .constat {
+    grid-column: 1 / -1;
+  }
+  .livres-intro {
+    margin-block-end: var(--e5);
+  }
+  .depli-corps h3 {
+    font-size: var(--t-texte);
+    font-weight: 600;
+    margin-block-end: var(--e1);
+  }
+  .dates {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--e5) var(--e7);
+  }
+  summary .petit {
+    margin-inline-start: var(--e2);
+  }
+  @media (max-width: 48rem) {
+    .passages > li,
+    .dates {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .debut {
+      grid-area: auto;
+      font-size: 1.3125rem;
+    }
+    .sommaire ul {
+      display: grid;
+      gap: 0;
+    }
+  }
+</style>

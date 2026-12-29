@@ -1,0 +1,3280 @@
+{
+ "groupe": "arabe",
+ "traducteur": "claude-opus-5-6",
+ "passages": [
+  {
+   "id": "L-036",
+   "reference": "Coran 1,1-7",
+   "tradition": "islam",
+   "langue": "arabe",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Grand codex du Caire (Bibliothèque centrale des manuscrits islamiques), feuillet 1 verso",
+    "type": "manuscrit",
+    "date": "VIIIe siècle (700-800 selon Corpus Coranicum)",
+    "methode_date": "écriture et ornements seulement ; aucune mesure au carbone 14 et aucun colophon",
+    "acces": "https://corpuscoranicum.de/en/manuscripts/170/page/1v",
+    "lu": "Presque toute la sourate, sur la transcription et sur la photo. Le bord droit de la page est perdu : du mot clé de 1,4 il ne reste que la dernière lettre, k.",
+    "restitue": "Les lettres entre crochets, d’après le texte imprimé : surtout « ml » de 1,4, le début de 1,6 et la fin de 1,7. La transcription imprime « wbā » en 1,7 ; la photo montre « wlā », lecture suivie ici."
+   },
+   "texte": "(1,1) [ٮس]م الله الرحمں الر[ح]ٮم (1,2) الحمد لله رٮ العلمٮں (1,3) الرحمن الرحٮم (1,4) [مل]ک ٮوم الدٮں (1,5) اٮاک ٮعٮد واٮاک ٮسٮعٮں (1,6) [ا]هدٮا الصراط [ا]لمسٮٯٮم (1,7) صراط [ا]لدٮں اٮعمٮ علٮهم عٮر [الم]عصوٮ علٮهم ولا [الص]الٮں",
+   "translitteration": "(1,1) bi-smi llāhi r-raḥmāni r-raḥīmi (1,2) l-ḥamdu li-llāhi rabbi l-ʿālamīna (1,3) r-raḥmāni r-raḥīmi (1,4) māliki yaumi d-dīni (1,5) ʾiyyāka naʿbudu wa-ʾiyyāka nastaʿīnu (1,6) hdina ṣ-ṣirāṭa l-mustaqīma (1,7) ṣirāṭa llaḏīna ʾanʿamta ʿalaihim ġairi l-maġḍūbi ʿalaihim wa-la ḍ-ḍāllīna",
+   "edition": {
+    "nom": "Tanzil 1.1 (texte de Médine, lecture de Hafs), fichier XML du corpus C-06",
+    "difference": "Le mot « chemin » est écrit avec un alif (ṣrāṭ), que le texte imprimé note par un petit signe. Aucune différence qui change le sens. En 1,4 le témoin ne permet pas de trancher entre mālik et malik.",
+    "texte": "(1,1) بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ (1,2) ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ (1,3) ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ (1,4) مَـٰلِكِ يَوْمِ ٱلدِّينِ (1,5) إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ (1,6) ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ (1,7) صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ"
+   },
+   "variantes": [
+    {
+     "temoin": "Lectures canoniques de 1,4",
+     "lecture": "māliki (celui qui possède, le maître) chez ʿĀṣim et al-Kisāʾī ; maliki (le roi) chez Nāfiʿ, Ibn Kaṯīr, Abū ʿAmr, Ibn ʿĀmir et Ḥamza",
+     "effet": "Deux lectures également reçues. « Maître du jour » ou « roi du jour » : nuance, pas de contradiction. Tabari (mort en 923) préfère « roi ».",
+     "sources": [
+      "S-2177",
+      "S-2184"
+     ]
+    },
+    {
+     "temoin": "BnF Arabe 5122, f. 1v (VIIIe siècle, d’après l’écriture)",
+     "lecture": "mālk, avec un alif visible sur la photo, mais dans une zone du feuillet réparée et réencrée",
+     "effet": "Montre la lecture « maître » écrite en toutes lettres, sans prouver qu’elle est de la première main.",
+     "sources": [
+      "S-2176"
+     ]
+    },
+    {
+     "temoin": "Codex de Rampur, f. 1v (700-850, d’après l’écriture)",
+     "lecture": "mālk, alif présent dans le manuscrit",
+     "effet": "Même remarque : les copies anciennes connaissent aussi la forme avec alif.",
+     "sources": [
+      "S-2176"
+     ]
+    },
+    {
+     "temoin": "Sanaa DAM 01-25.1, f. 1v (avant 700, d’après l’écriture)",
+     "lecture": "Il ne reste que la fin de « dīn », « ṣrṭ » sans alif et « wlā ʾlḍālyn »",
+     "effet": "Le plus ancien reste matériel de la sourate trouvé ici, mais trop abîmé pour servir de témoin.",
+     "sources": [
+      "S-2176"
+     ]
+    },
+    {
+     "temoin": "Ibn Masʿūd, compagnon de Mahomet, d’après des auteurs du VIIIe au Xe siècle",
+     "lecture": "1,6 : « aršidnā » au lieu de « ihdinā »",
+     "effet": "Même sens : guide-nous.",
+     "sources": [
+      "S-2177"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "بِسْمِ",
+     "base": "racine سمو, forme de base اسْم",
+     "analyse": "préposition bi- + nom, masculin, génitif",
+     "sens": "au nom de"
+    },
+    {
+     "forme": "ٱللَّهِ",
+     "base": "racine أله, forme de base اللَّه",
+     "analyse": "nom propre, génitif",
+     "sens": "Dieu (Allah)"
+    },
+    {
+     "forme": "ٱلرَّحْمَـٰنِ",
+     "base": "racine رحم, forme de base رَحْمٰن",
+     "analyse": "article al- + adjectif, masculin singulier, génitif",
+     "sens": "le tout-miséricordieux"
+    },
+    {
+     "forme": "ٱلرَّحِيمِ",
+     "base": "racine رحم, forme de base رَحِيم",
+     "analyse": "article al- + adjectif, masculin singulier, génitif",
+     "sens": "le très-miséricordieux, celui qui fait miséricorde"
+    },
+    {
+     "forme": "ٱلْحَمْدُ",
+     "base": "racine حمد, forme de base حَمْد",
+     "analyse": "article al- + nom, masculin, nominatif",
+     "sens": "la louange"
+    },
+    {
+     "forme": "لِلَّهِ",
+     "base": "racine أله, forme de base اللَّه",
+     "analyse": "préposition li- + nom propre, génitif",
+     "sens": "est à Dieu"
+    },
+    {
+     "forme": "رَبِّ",
+     "base": "racine ربب, forme de base رَبّ",
+     "analyse": "nom, masculin, génitif",
+     "sens": "seigneur, maître"
+    },
+    {
+     "forme": "ٱلْعَـٰلَمِينَ",
+     "base": "racine علم, forme de base عالَم",
+     "analyse": "article al- + nom, masculin pluriel, génitif",
+     "sens": "des mondes ; selon Tabari, toutes les sortes d’êtres, chacune étant un « monde »"
+    },
+    {
+     "forme": "ٱلرَّحْمَـٰنِ",
+     "base": "racine رحم, forme de base رَحْمٰن",
+     "analyse": "article al- + adjectif, masculin singulier, génitif",
+     "sens": "le tout-miséricordieux"
+    },
+    {
+     "forme": "ٱلرَّحِيمِ",
+     "base": "racine رحم, forme de base رَحِيم",
+     "analyse": "article al- + adjectif, masculin singulier, génitif",
+     "sens": "le très-miséricordieux"
+    },
+    {
+     "forme": "مَـٰلِكِ",
+     "base": "racine ملك, forme de base مالِك",
+     "analyse": "participe actif, masculin, génitif",
+     "sens": "maître, propriétaire (lecture mālik) ; roi (lecture malik)"
+    },
+    {
+     "forme": "يَوْمِ",
+     "base": "racine يوم, forme de base يَوْم",
+     "analyse": "nom, masculin, génitif",
+     "sens": "du jour"
+    },
+    {
+     "forme": "ٱلدِّينِ",
+     "base": "racine دين, forme de base دِين",
+     "analyse": "article al- + nom, masculin, génitif",
+     "sens": "du jugement, de la rétribution"
+    },
+    {
+     "forme": "إِيَّاكَ",
+     "base": "forme de base إِيّا",
+     "analyse": "pronom, 2e personne masculin singulier",
+     "sens": "toi (placé en tête : toi seul)"
+    },
+    {
+     "forme": "نَعْبُدُ",
+     "base": "racine عبد, forme de base عَبَدَ",
+     "analyse": "verbe à l’inaccompli, forme I, 1re personne pluriel",
+     "sens": "nous servons, nous adorons"
+    },
+    {
+     "forme": "وَإِيَّاكَ",
+     "base": "forme de base إِيّا",
+     "analyse": "conjonction wa- + pronom, 2e personne masculin singulier",
+     "sens": "et toi"
+    },
+    {
+     "forme": "نَسْتَعِينُ",
+     "base": "racine عون, forme de base اسْتَعانَ",
+     "analyse": "verbe à l’inaccompli, forme X, 1re personne pluriel",
+     "sens": "nous demandons l’aide"
+    },
+    {
+     "forme": "ٱهْدِنَا",
+     "base": "racine هدي, forme de base هَدَى",
+     "analyse": "verbe à l’impératif, forme I, 2e personne masculin singulier + pronom suffixe, 1re personne pluriel",
+     "sens": "guide-nous"
+    },
+    {
+     "forme": "ٱلصِّرَٰطَ",
+     "base": "racine صرط, forme de base صِراط",
+     "analyse": "article al- + nom, masculin, accusatif",
+     "sens": "le chemin"
+    },
+    {
+     "forme": "ٱلْمُسْتَقِيمَ",
+     "base": "racine قوم, forme de base مُسْتَقِيم",
+     "analyse": "article al- + participe actif, forme X, masculin, accusatif",
+     "sens": "droit"
+    },
+    {
+     "forme": "صِرَٰطَ",
+     "base": "racine صرط, forme de base صِراط",
+     "analyse": "nom, masculin, accusatif",
+     "sens": "le chemin de"
+    },
+    {
+     "forme": "ٱلَّذِينَ",
+     "base": "forme de base الَّذِي",
+     "analyse": "pronom relatif, masculin pluriel",
+     "sens": "ceux que"
+    },
+    {
+     "forme": "أَنْعَمْتَ",
+     "base": "racine نعم, forme de base أَنْعَمَ",
+     "analyse": "verbe à l’accompli, forme IV, 2e personne masculin singulier",
+     "sens": "tu as comblés de bienfaits"
+    },
+    {
+     "forme": "عَلَيْهِمْ",
+     "base": "forme de base عَلَى",
+     "analyse": "préposition + pronom suffixe, 3e personne masculin pluriel",
+     "sens": "sur eux"
+    },
+    {
+     "forme": "غَيْرِ",
+     "base": "racine غير, forme de base غَيْر",
+     "analyse": "nom, masculin, génitif",
+     "sens": "autres que, non pas"
+    },
+    {
+     "forme": "ٱلْمَغْضُوبِ",
+     "base": "racine غضب, forme de base مَغْضُوب",
+     "analyse": "article al- + participe passif, masculin, génitif",
+     "sens": "ceux contre qui il y a colère (au passif, sans dire qui est en colère)"
+    },
+    {
+     "forme": "عَلَيْهِمْ",
+     "base": "forme de base عَلَى",
+     "analyse": "préposition + pronom suffixe, 3e personne masculin pluriel",
+     "sens": "contre eux"
+    },
+    {
+     "forme": "وَلَا",
+     "base": "forme de base لا",
+     "analyse": "conjonction wa- + particule de négation",
+     "sens": "ni"
+    },
+    {
+     "forme": "ٱلضَّآلِّينَ",
+     "base": "racine ضلل, forme de base ضالّ",
+     "analyse": "article al- + participe actif, masculin pluriel, génitif",
+     "sens": "ceux qui s’égarent"
+    }
+   ],
+   "litterale": "Au nom de Dieu, le tout-miséricordieux, le très-miséricordieux. La louange est à Dieu, seigneur des mondes, le tout-miséricordieux, le très-miséricordieux, [maître / roi] du jour du jugement. Toi, nous t’adorons, et toi, nous t’appelons à l’aide. Guide-nous sur le chemin droit, le chemin de ceux que tu as comblés de bienfaits, non pas de ceux contre qui il y a colère, ni des égarés.",
+   "lisible": "Au nom de Dieu, le Tout-Miséricordieux, le Très-Miséricordieux. Louange à Dieu, Seigneur des mondes, le Tout-Miséricordieux, le Très-Miséricordieux, maître [ou : roi] du jour du jugement. C’est toi que nous adorons, c’est toi dont nous demandons l’aide. Guide-nous sur le droit chemin, le chemin de ceux à qui tu as fait du bien, pas celui des hommes sur qui pèse la colère, ni celui des égarés.",
+   "choix": [
+    {
+     "mot": "mālik / malik (1,4)",
+     "sens_possibles": "maître, propriétaire ; roi",
+     "retenu": "maître, avec « roi » signalé",
+     "raison": "Les deux lectures sont canoniques et le témoin a perdu les lettres qui auraient pu aider. « Maître » suit la lecture du texte comparé, pas une preuve."
+    },
+    {
+     "mot": "dīn (1,4)",
+     "sens_possibles": "jugement, rétribution ; religion",
+     "retenu": "jugement",
+     "raison": "« Jour du dīn » désigne le jour des comptes ; Tabari l’explique par le compte et la rétribution des actes."
+    },
+    {
+     "mot": "al-maġḍūb ʿalayhim, al-ḍāllīn (1,7)",
+     "sens_possibles": "des hommes non précisés ; les juifs et les chrétiens, selon des paroles attribuées à Mahomet",
+     "retenu": "des hommes non précisés",
+     "raison": "Le texte ne nomme personne. L’identification vient des commentaires, que Tabari rapporte, pas du verset."
+    }
+   ],
+   "comparaison": {
+    "traduction": "A. J. Arberry, The Koran Interpreted, 1955 ; Savary, 1783",
+    "constat": "accord",
+    "note": "Arberry traduit 1,4 « the Master of the Day of Doom », Savary « le roi du jour du jugement » : les deux lectures canoniques, une chez chacun. Pour 1,7, Arberry écrit « against whom Thou art wrathful » : il fait de Dieu le sujet, alors que l’arabe reste au passif."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Le sens est sûr et la sourate se lit presque en entier. Mais le témoin est daté par l’écriture seule, et le mot discuté de 1,4 y est perdu.",
+   "entrees": [
+    "O-074"
+   ],
+   "effet": "Effet faible. La sourate joint un Dieu deux fois dit miséricordieux et un jour du jugement : c’est l’image visée par O-074. Elle affirme les deux, sans expliquer comment ils vont ensemble. Aucune des deux lectures de 1,4 ne change cela.",
+   "sources": [
+    "S-2176",
+    "S-2177",
+    "S-2132",
+    "S-2181",
+    "S-2184",
+    "S-2192",
+    "S-2194"
+   ]
+  },
+  {
+   "id": "L-037",
+   "reference": "Coran 2,255 (verset du Trône)",
+   "tradition": "islam",
+   "langue": "arabe",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Paris, BnF, Arabe 331, feuillets 11 recto et 11 verso",
+    "type": "manuscrit",
+    "date": "VIIe ou VIIIe siècle ; parchemin de deux feuillets du même livre (Leyde Or. 14.545b et c) : 652-763",
+    "methode_date": "écriture, et carbone 14 (95,4 %) mesuré sur les feuillets de Leyde, pas sur ceux de Paris. C’est la date du parchemin, pas celle de l’encre",
+    "acces": "https://corpuscoranicum.de/en/manuscripts/32/page/11r",
+    "lu": "Tout le verset sauf un mot, à cheval sur deux pages, d’après la transcription.",
+    "restitue": "« huwa » (lui), 5e mot."
+   },
+   "texte": "(2,255) الله لا اله الا [هو] الحے الٯٮوم لا ٮاحده سنه ولا ٮوم له ما ڡے السموت وما ڡے الارض مں ذا الدے ٮشڡع عنده الا بادنه ٮعلم ما بٮن اٮدٮهم وما حلڡهم ولا ٮحٮطوں ٮشے من علمه الا بما شا وسع کرسٮه السموت والارض ولا ٮوده حڡطهما وهو العلے العطٮم",
+   "translitteration": "llāhu lā ʾilāha ʾillā huwa l-ḥayyu l-qayyūmu lā taʾḫuḏuhū sinatun wa-lā naumun lahū mā fi s-samāwāti wa-mā fi l-ʾarḍi man ḏa llaḏī yašfaʿu ʿindahū ʾillā bi-ʾiḏnihī yaʿlamu mā baina ʾaidīhim wa-mā ḫalfahum wa-lā yuḥīṭūna bi-šaiʾin min ʿilmihī ʾillā bi-mā šāʾa wasiʿa kursiyyuhu s-samāwāti wa-l-ʾarḍa wa-lā yaʾūduhū ḥifẓuhumā wa-huwa l-ʿaliyyu l-ʿaẓīmu",
+   "edition": {
+    "nom": "Tanzil 1.1 (texte de Médine, lecture de Hafs), fichier XML du corpus C-06",
+    "difference": "Aucune qui change le sens. Le manuscrit n’a presque pas de points : la lecture vocalisée vient de la tradition de récitation.",
+    "texte": "(2,255) ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ"
+   },
+   "variantes": [
+    {
+     "temoin": "Ibn Masʿūd, d’après Hūd b. Muḥakkam (vers 900)",
+     "lecture": "al-qayyām au lieu de al-qayyūm",
+     "effet": "Même racine, même sens.",
+     "sources": [
+      "S-2177"
+     ]
+    },
+    {
+     "temoin": "Yaʿqūb, d’après Ibn Ḫālawaih (mort en 981)",
+     "lecture": "« wasʿu » (un nom, l’étendue) au lieu du verbe, puis « s-samāwātu wa-l-ʾarḍu »",
+     "effet": "Lecture rare. Elle semble dire que l’étendue de son siège, ce sont les cieux et la terre : sens voisin.",
+     "sources": [
+      "S-2177"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ٱللَّهُ",
+     "base": "racine أله, forme de base اللَّه",
+     "analyse": "nom propre, nominatif",
+     "sens": "Dieu"
+    },
+    {
+     "forme": "إِلَـٰهَ",
+     "base": "racine أله, forme de base إِلٰه",
+     "analyse": "nom, masculin singulier, accusatif",
+     "sens": "dieu, être digne d’adoration"
+    },
+    {
+     "forme": "إِلَّا",
+     "base": "forme de base إِلّا",
+     "analyse": "particule d’exception",
+     "sens": "sinon"
+    },
+    {
+     "forme": "هُوَ",
+     "base": "forme de base هُوَ",
+     "analyse": "pronom, 3e personne masculin singulier",
+     "sens": "lui"
+    },
+    {
+     "forme": "ٱلْحَىُّ",
+     "base": "racine حيي, forme de base حَيّ",
+     "analyse": "article al- + nom, masculin singulier, nominatif",
+     "sens": "le vivant"
+    },
+    {
+     "forme": "ٱلْقَيُّومُ",
+     "base": "racine قوم, forme de base قَيُّوم",
+     "analyse": "article al- + adjectif, masculin singulier, nominatif",
+     "sens": "celui qui se tient debout par lui-même et fait tenir le reste"
+    },
+    {
+     "forme": "تَأْخُذُهُۥ",
+     "base": "racine أخذ, forme de base أَخَذَ",
+     "analyse": "verbe à l’inaccompli, forme I, 3e personne féminin singulier + pronom suffixe, 3e personne masculin singulier",
+     "sens": "le prend, le saisit"
+    },
+    {
+     "forme": "سِنَةٌ",
+     "base": "racine وسن, forme de base سِنَة",
+     "analyse": "nom, féminin, indéterminé, nominatif",
+     "sens": "assoupissement"
+    },
+    {
+     "forme": "نَوْمٌ",
+     "base": "racine نوم, forme de base نَوْم",
+     "analyse": "nom, masculin, indéterminé, nominatif",
+     "sens": "sommeil"
+    },
+    {
+     "forme": "لَّهُۥ",
+     "base": "forme de base لَّهُۥ",
+     "analyse": "préposition li- + pronom, 3e personne masculin singulier",
+     "sens": "à lui"
+    },
+    {
+     "forme": "مَا",
+     "base": "forme de base ما",
+     "analyse": "pronom relatif",
+     "sens": "ce qui"
+    },
+    {
+     "forme": "ٱلسَّمَـٰوَٰتِ",
+     "base": "racine سمو, forme de base سَماء",
+     "analyse": "article al- + nom, féminin pluriel, génitif",
+     "sens": "les cieux"
+    },
+    {
+     "forme": "ٱلْأَرْضِ",
+     "base": "racine أرض, forme de base أَرْض",
+     "analyse": "article al- + nom, féminin, génitif",
+     "sens": "la terre"
+    },
+    {
+     "forme": "مَن",
+     "base": "forme de base مَن",
+     "analyse": "interrogatif",
+     "sens": "qui ?"
+    },
+    {
+     "forme": "ذَا",
+     "base": "forme de base ذا",
+     "analyse": "démonstratif, masculin singulier",
+     "sens": "celui"
+    },
+    {
+     "forme": "ٱلَّذِى",
+     "base": "forme de base الَّذِي",
+     "analyse": "pronom relatif, masculin singulier",
+     "sens": "qui"
+    },
+    {
+     "forme": "يَشْفَعُ",
+     "base": "racine شفع, forme de base شَفَعَ",
+     "analyse": "verbe à l’inaccompli, forme I, 3e personne masculin singulier",
+     "sens": "intercède, plaide pour un autre"
+    },
+    {
+     "forme": "عِندَهُۥٓ",
+     "base": "racine عند, forme de base عِند",
+     "analyse": "adverbe de lieu, accusatif + pronom suffixe, 3e personne masculin singulier",
+     "sens": "auprès de lui"
+    },
+    {
+     "forme": "إِلَّا",
+     "base": "forme de base إِلّا",
+     "analyse": "particule d’exception",
+     "sens": "sinon"
+    },
+    {
+     "forme": "بِإِذْنِهِۦ",
+     "base": "racine أذن, forme de base إِذْن",
+     "analyse": "préposition bi- + nom, masculin, génitif + pronom suffixe, 3e personne masculin singulier",
+     "sens": "avec sa permission"
+    },
+    {
+     "forme": "يَعْلَمُ",
+     "base": "racine علم, forme de base عَلِمَ",
+     "analyse": "verbe à l’inaccompli, forme I, 3e personne masculin singulier",
+     "sens": "il sait"
+    },
+    {
+     "forme": "مَا",
+     "base": "forme de base ما",
+     "analyse": "pronom relatif",
+     "sens": "ce qui"
+    },
+    {
+     "forme": "بَيْنَ",
+     "base": "racine بين, forme de base بَيْن",
+     "analyse": "adverbe de lieu, accusatif",
+     "sens": "entre"
+    },
+    {
+     "forme": "أَيْدِيهِمْ",
+     "base": "racine يدي, forme de base يَد",
+     "analyse": "nom, féminin pluriel, génitif + pronom suffixe, 3e personne masculin pluriel",
+     "sens": "leurs mains : devant eux"
+    },
+    {
+     "forme": "خَلْفَهُمْ",
+     "base": "racine خلف, forme de base خَلْف",
+     "analyse": "adverbe de lieu, masculin, accusatif + pronom suffixe, 3e personne masculin pluriel",
+     "sens": "derrière eux"
+    },
+    {
+     "forme": "يُحِيطُونَ",
+     "base": "racine حوط, forme de base أَحاطَ",
+     "analyse": "verbe à l’inaccompli, forme IV, 3e personne masculin pluriel",
+     "sens": "ils embrassent, ils cernent"
+    },
+    {
+     "forme": "بِشَىْءٍ",
+     "base": "racine شيأ, forme de base شَىْء",
+     "analyse": "préposition bi- + nom, masculin, indéterminé, génitif",
+     "sens": "rien"
+    },
+    {
+     "forme": "عِلْمِهِۦٓ",
+     "base": "racine علم, forme de base عِلْم",
+     "analyse": "nom, masculin, génitif + pronom suffixe, 3e personne masculin singulier",
+     "sens": "de sa science"
+    },
+    {
+     "forme": "إِلَّا",
+     "base": "forme de base إِلّا",
+     "analyse": "particule de restriction « sinon »",
+     "sens": "sinon"
+    },
+    {
+     "forme": "بِمَا",
+     "base": "forme de base ما",
+     "analyse": "préposition bi- + pronom relatif",
+     "sens": "ce que"
+    },
+    {
+     "forme": "شَآءَ",
+     "base": "racine شيأ, forme de base شاءَ",
+     "analyse": "verbe à l’accompli, forme I, 3e personne masculin singulier",
+     "sens": "il a voulu"
+    },
+    {
+     "forme": "وَسِعَ",
+     "base": "racine وسع, forme de base وَسِعَ",
+     "analyse": "verbe à l’accompli, forme I, 3e personne masculin singulier",
+     "sens": "a contenu, a embrassé"
+    },
+    {
+     "forme": "كُرْسِيُّهُ",
+     "base": "racine كرس, forme de base كُرْسِيّ",
+     "analyse": "nom, masculin, nominatif + pronom suffixe, 3e personne masculin singulier",
+     "sens": "son siège, son trône"
+    },
+    {
+     "forme": "ٱلسَّمَـٰوَٰتِ",
+     "base": "racine سمو, forme de base سَماء",
+     "analyse": "article al- + nom, féminin pluriel, accusatif",
+     "sens": "les cieux"
+    },
+    {
+     "forme": "وَٱلْأَرْضَ",
+     "base": "racine أرض, forme de base أَرْض",
+     "analyse": "conjonction wa- + article al- + nom, féminin, accusatif",
+     "sens": "et la terre"
+    },
+    {
+     "forme": "يَـُٔودُهُۥ",
+     "base": "racine أود, forme de base آدَ",
+     "analyse": "verbe à l’inaccompli, forme I, 3e personne masculin singulier",
+     "sens": "lui pèse"
+    },
+    {
+     "forme": "حِفْظُهُمَا",
+     "base": "racine حفظ, forme de base حِفْظ",
+     "analyse": "nom, masculin, nominatif + pronom suffixe, 3e personne duel",
+     "sens": "leur garde"
+    },
+    {
+     "forme": "وَهُوَ",
+     "base": "forme de base وَهُوَ",
+     "analyse": "conjonction wa- + pronom, 3e personne masculin singulier",
+     "sens": "et il est"
+    },
+    {
+     "forme": "ٱلْعَلِىُّ",
+     "base": "racine علو, forme de base عَلِيّ",
+     "analyse": "article al- + nom, masculin singulier, nominatif",
+     "sens": "l’élevé"
+    },
+    {
+     "forme": "ٱلْعَظِيمُ",
+     "base": "racine عظم, forme de base عَظِيم",
+     "analyse": "article al- + adjectif, masculin singulier, nominatif",
+     "sens": "l’immense"
+    }
+   ],
+   "litterale": "Dieu : pas de dieu sinon lui, le vivant, celui qui subsiste et fait subsister. Ne le prend ni assoupissement ni sommeil. À lui ce qui est dans les cieux et ce qui est dans la terre. Qui est celui qui intercède auprès de lui, sinon avec sa permission ? Il sait ce qui est entre leurs mains et ce qui est derrière eux, et ils n’embrassent rien de sa science, sinon ce qu’il a voulu. Son siège a embrassé les cieux et la terre, et leur garde ne lui pèse pas. Et il est l’élevé, l’immense.",
+   "lisible": "Dieu ! Il n’y a pas d’autre dieu que lui, le Vivant, celui par qui tout tient. Ni somnolence ni sommeil ne le prennent. Tout ce qui est dans les cieux et sur la terre est à lui. Qui peut intercéder auprès de lui sans sa permission ? Il sait ce qu’ils ont devant eux et derrière eux, et ils ne saisissent de sa science que ce qu’il veut. Son trône contient les cieux et la terre, et les garder ne lui coûte rien. Il est le Très-Haut, l’Immense.",
+   "choix": [
+    {
+     "mot": "kursī",
+     "sens_possibles": "siège, trône ; repose-pieds placé devant le trône ; image de la science ou du pouvoir de Dieu",
+     "retenu": "siège, trône",
+     "raison": "C’est le sens ordinaire du mot, et celui de son seul autre emploi dans le Coran (38,34, le trône de Salomon). Tabari rapporte ces sens. Il cite une parole attribuée à Mahomet pour un siège réel, puis dit que la suite du verset appuie « sa science », avis donné à Ibn ʿAbbās. Le texte ne tranche pas entre le siège réel et l’image."
+    },
+    {
+     "mot": "qayyūm",
+     "sens_possibles": "qui se tient debout, qui dure ; qui veille sur tout et le fait tenir ; qui existe par soi-même",
+     "retenu": "celui qui subsiste et fait subsister",
+     "raison": "Tabari l’explique d’abord par « celui qui veille sur sa création, la nourrit et la garde ». « Qui existe par soi-même », au sens des philosophes, est une lecture plus précise que le mot."
+    },
+    {
+     "mot": "ce qui est entre leurs mains et derrière eux",
+     "sens_possibles": "l’avenir et le passé ; le présent et l’avenir ; tout ce qui les entoure",
+     "retenu": "l’image est gardée telle quelle",
+     "raison": "L’expression veut dire « tout » ; choisir passé ou avenir ajoute au texte."
+    }
+   ],
+   "comparaison": {
+    "traduction": "A. J. Arberry, The Koran Interpreted, 1955 ; Hamidullah révisé à Médine",
+    "constat": "nuance",
+    "note": "Arberry : « the Living, the Everlasting » ; Hamidullah révisé : « Celui qui subsiste par lui-même ». Deux choix pour qayyūm. Pour kursī, les deux mettent « Throne » et « Trône ». Hamidullah remplace aussi « entre leurs mains et derrière eux » par « leur passé et leur futur »."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "Texte ancien lisible en entier sauf un mot sans enjeu, accord des témoins et des traductions. Deux mots gardent plusieurs sens, signalés.",
+   "entrees": [
+    "O-072",
+    "O-055",
+    "P-010"
+   ],
+   "effet": "O-072 : le verset donne à Dieu un siège. Dès les premiers siècles, des commentateurs musulmans y ont vu soit un objet, soit une image de sa science. On ne peut donc s’en servir ni pour prouver que le Coran décrit un Dieu avec un corps, ni pour prouver qu’il l’exclut. P-010 : « qayyūm » ressemble à l’« être nécessaire », mais le mot dit surtout que Dieu soutient tout ; il ne contient pas le raisonnement. O-055 : le verset affirme une science que rien ne limite, sans dire si elle rend les actes obligés.",
+   "sources": [
+    "S-2176",
+    "S-2177",
+    "S-2178",
+    "S-2132",
+    "S-2181",
+    "S-2182",
+    "S-2184",
+    "S-2192",
+    "S-2193"
+   ]
+  },
+  {
+   "id": "L-038",
+   "reference": "Coran 3,85",
+   "tradition": "islam",
+   "langue": "arabe",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex Parisino-petropolitanus : Paris, BnF, Arabe 328a, feuillet 4 recto",
+    "type": "manuscrit",
+    "date": "fin du VIIe siècle selon F. Déroche ; avant 750 selon Corpus Coranicum",
+    "methode_date": "écriture seulement ; aucune mesure au carbone 14. La date de Déroche est connue ici de seconde main",
+    "acces": "https://corpuscoranicum.de/en/manuscripts/13/page/4r",
+    "lu": "Tout le verset, sauf deux lettres de « dīnan ».",
+    "restitue": "Deux lettres de « dīnan ». Le mot est lisible en entier dans Marcel 17, f. 5v (avant 700, d’après l’écriture), qui a le même texte."
+   },
+   "texte": "(3,85) ومں ٮٮٮع عٮر الاسلم [د]ٮ[ٮ]ا ڡلں ٮٯٮل مٮه وهو ڡے الاحره مں الحسرٮں",
+   "translitteration": "wa-man yabtaġi ġaira l-ʾislāmi dīnan fa-lan yuqbala minhu wa-huwa fi l-ʾāḫirati mina l-ḫāsirīna",
+   "edition": {
+    "nom": "Tanzil 1.1 (texte de Médine, lecture de Hafs), fichier XML du corpus C-06",
+    "difference": "Aucune différence de lettres.",
+    "texte": "(3,85) وَمَن يَبْتَغِ غَيْرَ ٱلْإِسْلَـٰمِ دِينًا فَلَن يُقْبَلَ مِنْهُ وَهُوَ فِى ٱلْـَٔاخِرَةِ مِنَ ٱلْخَـٰسِرِينَ"
+   },
+   "variantes": [
+    {
+     "temoin": "Marcel 17, f. 5v (avant 700, d’après l’écriture)",
+     "lecture": "Même texte, sans perte",
+     "effet": "Confirme « dīnan ». La base de Corpus Coranicum ne signale aucune lecture différente pour ce verset.",
+     "sources": [
+      "S-2176",
+      "S-2177"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "وَمَن",
+     "base": "forme de base مَن",
+     "analyse": "conjonction wa- + pronom conditionnel",
+     "sens": "et quiconque"
+    },
+    {
+     "forme": "يَبْتَغِ",
+     "base": "racine بغي, forme de base ابْتَغَى",
+     "analyse": "verbe à l’inaccompli, forme VIII, 3e personne masculin singulier, apocopé",
+     "sens": "recherche, désire"
+    },
+    {
+     "forme": "غَيْرَ",
+     "base": "racine غير, forme de base غَيْر",
+     "analyse": "nom, masculin, accusatif",
+     "sens": "autre que"
+    },
+    {
+     "forme": "ٱلْإِسْلَـٰمِ",
+     "base": "racine سلم, forme de base إِسْلام",
+     "analyse": "article al- + nom verbal, forme IV, masculin, génitif",
+     "sens": "l’islâm : le fait de se remettre à Dieu ; le nom de la religion"
+    },
+    {
+     "forme": "دِينًا",
+     "base": "racine دين, forme de base دِين",
+     "analyse": "nom, masculin, indéterminé, accusatif",
+     "sens": "comme religion, comme façon de servir Dieu"
+    },
+    {
+     "forme": "فَلَن",
+     "base": "forme de base لَن",
+     "analyse": "particule fa- + particule de négation",
+     "sens": "alors jamais"
+    },
+    {
+     "forme": "يُقْبَلَ",
+     "base": "racine قبل, forme de base قَبِلَ",
+     "analyse": "verbe à l’inaccompli, forme I, passif, 3e personne masculin singulier, subjonctif",
+     "sens": "ne sera accepté"
+    },
+    {
+     "forme": "مِنْهُ",
+     "base": "forme de base مِن",
+     "analyse": "préposition + pronom suffixe, 3e personne masculin singulier",
+     "sens": "de lui"
+    },
+    {
+     "forme": "وَهُوَ",
+     "base": "forme de base وَهُوَ",
+     "analyse": "conjonction wa- + pronom, 3e personne masculin singulier",
+     "sens": "et il sera"
+    },
+    {
+     "forme": "فِى",
+     "base": "forme de base فِي",
+     "analyse": "préposition",
+     "sens": "dans"
+    },
+    {
+     "forme": "ٱلْـَٔاخِرَةِ",
+     "base": "racine أخر, forme de base آخِر",
+     "analyse": "article al- + nom, féminin singulier, génitif",
+     "sens": "la vie dernière"
+    },
+    {
+     "forme": "مِنَ",
+     "base": "forme de base مِن",
+     "analyse": "préposition",
+     "sens": "parmi"
+    },
+    {
+     "forme": "ٱلْخَـٰسِرِينَ",
+     "base": "racine خسر, forme de base خاسِر",
+     "analyse": "article al- + participe actif, masculin pluriel, génitif",
+     "sens": "les perdants"
+    }
+   ],
+   "litterale": "Et quiconque recherche autre chose que l’islâm [la remise de soi] comme religion, cela ne sera pas accepté de lui, et il sera, dans la vie dernière, parmi les perdants.",
+   "lisible": "Celui qui cherche une autre religion que l’islâm, la remise de soi à Dieu, cela ne sera pas accepté de lui, et dans l’au-delà il sera parmi les perdants.",
+   "choix": [
+    {
+     "mot": "islām",
+     "sens_possibles": "le fait de se remettre, de se soumettre à Dieu ; le nom de la religion de Mahomet ; la tradition des prophètes qui n’adorent qu’un Dieu (hypothèse de J. Cole, 2019)",
+     "retenu": "le mot arabe, avec son sens premier à côté ; ambiguïté gardée",
+     "raison": "Pour le sens général : deux versets plus haut (3,83), la même racine dit que tout, dans les cieux et sur la terre, « s’est soumis » à Dieu. Pour le nom d’une religion : le mot « dīn » qui suit, et la même formule en 5,3. Tabari comprend « la religion de l’islam », tout en rapportant que des juifs auraient répondu : « nous sommes musulmans », ce qui montre que le mot était disputé."
+    },
+    {
+     "mot": "dīn",
+     "sens_possibles": "religion ; obéissance ; jugement",
+     "retenu": "religion",
+     "raison": "Emploi comme attribut : rechercher quelque chose « comme dīn »."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Hamidullah : édition de 1959 et révision de Médine ; Arberry, 1955",
+    "constat": "divergence",
+    "note": "Selon J. Pink (S-436), Hamidullah avait d’abord écrit « la Soumission » ; la révision de Médine a mis « l’Islam ». Arberry écrit « another religion than Islam ». Le même verset est donc publié avec les deux sens, et la différence est doctrinale."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Le texte est sûr et le même dans deux manuscrits anciens. Le mot décisif garde deux sens que le verset ne départage pas.",
+   "entrees": [
+    "O-028",
+    "O-032"
+   ],
+   "effet": "Si islâm est le nom d’une religion, le verset exclut ceux qui en suivent une autre : O-028, dirigée contre une doctrine chrétienne, vaut alors aussi contre cette lecture de l’islam, et O-032 y trouve un exemple net de religions qui s’excluent. S’il veut dire « se remettre à Dieu », ces deux usages perdent beaucoup de force. Aucun des deux camps ne peut citer ce verset sans dire quel sens il choisit.",
+   "sources": [
+    "S-2176",
+    "S-2177",
+    "S-431",
+    "S-436",
+    "S-2132",
+    "S-2181",
+    "S-2182",
+    "S-2184",
+    "S-2186",
+    "S-2192",
+    "S-2193"
+   ]
+  },
+  {
+   "id": "L-039",
+   "reference": "Coran 4,157",
+   "tradition": "islam",
+   "langue": "arabe",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex Parisino-petropolitanus : Paris, BnF, Arabe 328a, feuillet 19 verso",
+    "type": "manuscrit",
+    "date": "fin du VIIe siècle selon F. Déroche ; avant 750 selon Corpus Coranicum",
+    "methode_date": "écriture seulement ; aucune mesure au carbone 14. La date de Déroche est connue ici de seconde main",
+    "acces": "https://corpuscoranicum.de/en/manuscripts/13/page/19v",
+    "lu": "Tout le verset, sur la transcription et sur la photo, sauf quelques lettres au bord droit.",
+    "restitue": "Une lettre de « lahum » et le mot « bihi »."
+   },
+   "texte": "(4,157) وٯولهم انا ٯٮلںا المسىح (عىس)ے اٮں مرىم رسول الله وما ٯٮلوه وما صلٮوه ولکں سٮه [ل]هم واں الدىں احٮلڡوا ڡىه لڡى سک مںه ما لهم [ٮه] مں علم الا اٮٮع الطں وما ٯٮلوه ىٯىںا",
+   "translitteration": "wa-qaulihim ʾinnā qatalna l-masīḥa ʿīsa bna maryama rasūla llāhi wa-mā qatalūhu wa-mā ṣalabūhu wa-lākin šubbiha lahum wa-ʾinna llaḏīna ḫtalafū fīhi la-fī šakkin minhu mā lahum bihī min ʿilmin ʾilla ttibāʿa ẓ-ẓanni wa-mā qatalūhu yaqīnan",
+   "edition": {
+    "nom": "Tanzil 1.1 (texte de Médine, lecture de Hafs), fichier XML du corpus C-06",
+    "difference": "Aucune qui change le sens (orthographe de « ittibāʿ » sans alif).",
+    "texte": "(4,157) وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَـٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا"
+   },
+   "variantes": [
+    {
+     "temoin": "Birmingham Islamic Arabic 1572b, f. 2r (660-750, d’après l’écriture) ; Marcel 3, f. 5v ; BnF Arabe 330g, f. 55r",
+     "lecture": "Même texte, avec « šbh lhm »",
+     "effet": "Avec le témoin, quatre copies anciennes ont la phrase clé. Elle n’est pas un ajout tardif.",
+     "sources": [
+      "S-2176"
+     ]
+    },
+    {
+     "temoin": "Lectures recensées par Corpus Coranicum",
+     "lecture": "Aucune variante pour « šubbiha lahum »",
+     "effet": "La difficulté vient du sens, pas du texte.",
+     "sources": [
+      "S-2177"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "وَقَوْلِهِمْ",
+     "base": "racine قول, forme de base قَوْل",
+     "analyse": "conjonction wa- + nom verbal, masculin, génitif + pronom suffixe, 3e personne masculin pluriel",
+     "sens": "et leur parole : et à cause de ce qu’ils disent"
+    },
+    {
+     "forme": "إِنَّا",
+     "base": "forme de base إِنّ",
+     "analyse": "particule assertive (accusatif) + pronom suffixe, 1re personne pluriel",
+     "sens": "certes nous"
+    },
+    {
+     "forme": "قَتَلْنَا",
+     "base": "racine قتل, forme de base قَتَلَ",
+     "analyse": "verbe à l’accompli, forme I, 1re personne pluriel",
+     "sens": "nous avons tué"
+    },
+    {
+     "forme": "ٱلْمَسِيحَ",
+     "base": "racine مسح, forme de base مَسِيح",
+     "analyse": "article al- + nom propre, accusatif",
+     "sens": "le Messie"
+    },
+    {
+     "forme": "عِيسَى",
+     "base": "forme de base عِيسَى",
+     "analyse": "nom propre, accusatif",
+     "sens": "Jésus"
+    },
+    {
+     "forme": "ٱبْنَ",
+     "base": "racine بني, forme de base ابْن",
+     "analyse": "nom, masculin, accusatif",
+     "sens": "fils de"
+    },
+    {
+     "forme": "مَرْيَمَ",
+     "base": "forme de base مَرْيَم",
+     "analyse": "nom propre, féminin, génitif",
+     "sens": "Marie"
+    },
+    {
+     "forme": "رَسُولَ",
+     "base": "racine رسل, forme de base رَسُول",
+     "analyse": "nom, masculin, accusatif",
+     "sens": "l’envoyé de"
+    },
+    {
+     "forme": "ٱللَّهِ",
+     "base": "racine أله, forme de base اللَّه",
+     "analyse": "nom propre, génitif",
+     "sens": "Dieu"
+    },
+    {
+     "forme": "وَمَا",
+     "base": "forme de base ما",
+     "analyse": "conjonction wa- + particule de négation",
+     "sens": "or ne pas"
+    },
+    {
+     "forme": "قَتَلُوهُ",
+     "base": "racine قتل, forme de base قَتَلَ",
+     "analyse": "verbe à l’accompli, forme I, 3e personne masculin pluriel + pronom suffixe, 3e personne masculin singulier",
+     "sens": "ils l’ont tué"
+    },
+    {
+     "forme": "وَمَا",
+     "base": "forme de base ما",
+     "analyse": "conjonction wa- + particule de négation",
+     "sens": "et ne pas"
+    },
+    {
+     "forme": "صَلَبُوهُ",
+     "base": "racine صلب, forme de base صَلَبَ",
+     "analyse": "verbe à l’accompli, forme I, 3e personne masculin pluriel + pronom suffixe, 3e personne masculin singulier",
+     "sens": "ils l’ont crucifié"
+    },
+    {
+     "forme": "وَلَـٰكِن",
+     "base": "forme de base لٰكِن",
+     "analyse": "conjonction wa- + particule d’opposition « mais »",
+     "sens": "mais"
+    },
+    {
+     "forme": "شُبِّهَ",
+     "base": "racine شبه, forme de base شَبَّهَ",
+     "analyse": "verbe à l’accompli, forme II, passif, 3e personne masculin singulier",
+     "sens": "fut rendu semblable ; fut rendu confus, douteux"
+    },
+    {
+     "forme": "لَهُمْ",
+     "base": "forme de base لَهُمْ",
+     "analyse": "préposition li- + pronom, 3e personne masculin pluriel",
+     "sens": "pour eux, à leurs yeux"
+    },
+    {
+     "forme": "وَإِنَّ",
+     "base": "forme de base إِنّ",
+     "analyse": "conjonction wa- + particule assertive (accusatif)",
+     "sens": "et certes"
+    },
+    {
+     "forme": "ٱلَّذِينَ",
+     "base": "forme de base الَّذِي",
+     "analyse": "pronom relatif, masculin pluriel",
+     "sens": "ceux qui"
+    },
+    {
+     "forme": "ٱخْتَلَفُوا۟",
+     "base": "racine خلف, forme de base اخْتَلَفَ",
+     "analyse": "verbe à l’accompli, forme VIII, 3e personne masculin pluriel",
+     "sens": "ont divergé, ne sont pas d’accord"
+    },
+    {
+     "forme": "فِيهِ",
+     "base": "forme de base فِي",
+     "analyse": "préposition + pronom suffixe, 3e personne masculin singulier",
+     "sens": "à son sujet"
+    },
+    {
+     "forme": "لَفِى",
+     "base": "forme de base فِي",
+     "analyse": "la- d’insistance + préposition",
+     "sens": "sont bien dans"
+    },
+    {
+     "forme": "شَكٍّ",
+     "base": "racine شكك, forme de base شَكّ",
+     "analyse": "nom, masculin, indéterminé, génitif",
+     "sens": "un doute"
+    },
+    {
+     "forme": "مِّنْهُ",
+     "base": "forme de base مِن",
+     "analyse": "préposition + pronom suffixe, 3e personne masculin singulier",
+     "sens": "à cause de cela, à son sujet"
+    },
+    {
+     "forme": "مَا",
+     "base": "forme de base ما",
+     "analyse": "particule de négation",
+     "sens": "ne pas"
+    },
+    {
+     "forme": "لَهُم",
+     "base": "forme de base لَهُم",
+     "analyse": "préposition li- + pronom, 3e personne masculin pluriel",
+     "sens": "à eux"
+    },
+    {
+     "forme": "بِهِۦ",
+     "base": "forme de base بِهِۦ",
+     "analyse": "préposition bi- + pronom, 3e personne masculin singulier",
+     "sens": "là-dessus"
+    },
+    {
+     "forme": "عِلْمٍ",
+     "base": "racine علم, forme de base عِلْم",
+     "analyse": "nom, masculin, indéterminé, génitif",
+     "sens": "de savoir"
+    },
+    {
+     "forme": "إِلَّا",
+     "base": "forme de base إِلّا",
+     "analyse": "particule d’exception",
+     "sens": "sinon"
+    },
+    {
+     "forme": "ٱتِّبَاعَ",
+     "base": "racine تبع, forme de base اتِّباع",
+     "analyse": "nom verbal, forme VIII, masculin, accusatif",
+     "sens": "suivre"
+    },
+    {
+     "forme": "ٱلظَّنِّ",
+     "base": "racine ظنن, forme de base ظَنّ",
+     "analyse": "article al- + nom, masculin, génitif",
+     "sens": "la supposition"
+    },
+    {
+     "forme": "وَمَا",
+     "base": "forme de base ما",
+     "analyse": "conjonction wa- + particule de négation",
+     "sens": "et ne pas"
+    },
+    {
+     "forme": "قَتَلُوهُ",
+     "base": "racine قتل, forme de base قَتَلَ",
+     "analyse": "verbe à l’accompli, forme I, 3e personne masculin pluriel + pronom suffixe, 3e personne masculin singulier",
+     "sens": "ils l’ont tué"
+    },
+    {
+     "forme": "يَقِينًۢا",
+     "base": "racine يقن, forme de base يَقِين",
+     "analyse": "nom, masculin singulier, indéterminé, accusatif",
+     "sens": "avec certitude"
+    }
+   ],
+   "litterale": "Et pour leur parole : « Nous avons tué le Messie, Jésus, fils de Marie, l’envoyé de Dieu. » Or ils ne l’ont pas tué et ils ne l’ont pas crucifié, mais il fut fait ressemblance pour eux [ou : cela leur fut rendu confus]. Et ceux qui ont divergé à son sujet sont dans un doute là-dessus ; ils n’en ont aucun savoir, sinon suivre la supposition. Et ils ne l’ont pas tué avec certitude.",
+   "lisible": "Et parce qu’ils disent : « Nous avons tué le Messie, Jésus, fils de Marie, l’envoyé de Dieu. » Or ils ne l’ont pas tué, ils ne l’ont pas crucifié, mais cela leur parut ainsi. Ceux qui ne sont pas d’accord à son sujet sont dans le doute : ils n’en savent rien, ils ne font que supposer. Ils ne l’ont certainement pas tué.",
+   "choix": [
+    {
+     "mot": "šubbiha lahum",
+     "sens_possibles": "1. « il fut fait ressemblant pour eux » : un autre reçut son apparence et mourut à sa place ; 2. « cela leur fut rendu confus » : ils ont cru voir ce qui n’a pas eu lieu, ou se sont trompés sur ce qui s’est passé",
+     "retenu": "une tournure neutre : « cela leur parut ainsi »",
+     "raison": "Le verbe est au passif et n’a pas de sujet écrit. Le remplacement par un autre homme n’est pas dans le verset : il vient des récits que Tabari rapporte. Zamakhshari (mort en 1144) notait déjà que, si le sujet était Jésus, c’est lui qui ressemblerait à un autre, ce qui ruinerait ces récits."
+    },
+    {
+     "mot": "mā qatalūhu",
+     "sens_possibles": "Jésus n’est pas mort ce jour-là ; Jésus est mort, mais ce n’est pas leur œuvre",
+     "retenu": "« ils ne l’ont pas tué », sans plus",
+     "raison": "La phrase nie l’acte de ceux qui parlent. G. S. Reynolds (2009) soutient que le Coran admet la mort de Jésus ; il dit lui-même que la plupart des spécialistes et des commentateurs pensent le contraire."
+    },
+    {
+     "mot": "mā qatalūhu yaqīnan",
+     "sens_possibles": "« ils ne l’ont certainement pas tué » ; « ils n’ont pas tué cela avec certitude », c’est-à-dire : ils n’ont pas vérifié leur supposition",
+     "retenu": "le premier sens dans la traduction lisible",
+     "raison": "Plus direct. Tabari préfère pourtant le second et fait porter le pronom sur la supposition."
+    }
+   ],
+   "comparaison": {
+    "traduction": "A. J. Arberry, The Koran Interpreted, 1955 ; Hamidullah révisé ; Savary, 1783",
+    "constat": "nuance",
+    "note": "Arberry : « only a likeness of that was shown to them » ; Hamidullah révisé : « ce n’était qu’un faux semblant » ; Savary : « Un corps fantastique a trompé leur barbarie ». Chacun donne un sujet différent au verbe : c’est la preuve que l’arabe ne le dit pas."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte sûr dans quatre copies anciennes. Le sens de « šubbiha lahum » reste ouvert depuis les premiers commentaires.",
+   "entrees": [
+    "P-033",
+    "O-032",
+    "O-145"
+   ],
+   "effet": "P-033 et O-145 : le verset nie que les adversaires de Jésus l’aient tué et crucifié. Il contredit donc, dans son sens le plus courant, le premier « fait minimal ». Mais il est écrit environ six siècles après, il ne donne ni témoin ni récit, et le mot clé est ambigu : ce n’est pas une source historique sur l’an 30, c’est l’affirmation d’une foi. À l’inverse, on ne peut pas dire sans nuance « le Coran enseigne qu’un sosie est mort à sa place » : cela vient des commentaires. O-032 garde ici un vrai exemple de désaccord entre religions sur un fait.",
+   "sources": [
+    "S-2176",
+    "S-2177",
+    "S-431",
+    "S-2132",
+    "S-2181",
+    "S-2182",
+    "S-2184",
+    "S-2185",
+    "S-2192",
+    "S-2193",
+    "S-2194"
+   ]
+  },
+  {
+   "id": "L-040",
+   "reference": "Coran 9,5-6",
+   "tradition": "islam",
+   "langue": "arabe",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Palimpseste de Sanaa (Ṣanʿāʾ 1, DAM 01-27.1), texte du dessous, feuillet 5 A, lignes 20 à 27",
+    "type": "manuscrit",
+    "date": "première moitié du VIIe siècle pour le parchemin : 606-649 (trois autres feuillets, mesures réunies)",
+    "methode_date": "carbone 14 du parchemin (95,4 %), pas de l’encre ; d’autres laboratoires donnent, selon les feuillets, de 388-535 à 578-669. Aucune mesure du feuillet 5 n’a été trouvée ici",
+    "acces": "https://archive.org/details/110978941Sanaa1AndTheOriginsOfTheQurAn",
+    "lu": "Presque tout, sous le texte effacé puis réécrit. Lecture de B. Sadeghi et M. Goudarzi (2012, p. 53-54), pas la mienne : je n’ai pas vu d’image de cette page.",
+    "restitue": "Entre crochets : ce qui est perdu ou illisible, complété d’après le texte imprimé. Entre parenthèses : lettres que les éditeurs disent incertaines."
+   },
+   "texte": "(9,5) ٯادا اٮسلح ا[لا]سهر الحر(م) ٯا(ٯ)[ٮ]لوا المسرکٮں حٮ(ٮ) [وحدٮمو]هم وحدوهم واح(ص)روهم واٯعدوا لهم کل مرصد ٯاں ٮاٮوا واٯموا الصلوه واٮوا الرکوه ٯحل(و)ا سٮٮلهم ا[ں] الله عٯ[ور] رحٮم (9,6) واں احد [م]ں ال[م]سرک[ٮں اسٮحر]ک ٯاحره حٮا [ٮ](سمع) کلم الل(ه) ٮ(م) ا[ٮلعه] م(ا)مٮه دلک ٮا[ٮهم] (ٯو)م لا ٮ(ع)ٯلو(ں)",
+   "translitteration": "(9,5) fa-ʾiḏa nsalaḫa l-ʾašhuru l-ḥurumu fa-qtulu l-mušrikīna ḥaiṯu waǧadtumūhum wa-ḫuḏūhum wa-ḥṣurūhum wa-qʿudū lahum kulla marṣadin fa-ʾin tābū wa-ʾaqāmu ṣ-ṣalāta wa-ʾātawu z-zakāta fa-ḫallū sabīlahum ʾinna llāha ġafūrun raḥīmun (9,6) wa-ʾin ʾaḥadun mina l-mušrikīna staǧāraka fa-ʾaǧirhu ḥattā yasmaʿa kalāma llāhi ṯumma ʾabliġhu maʾmanahū ḏālika bi-ʾannahum qaumun lā yaʿqilūna [texte imprimé : lā yaʿlamūna]",
+   "edition": {
+    "nom": "Tanzil 1.1 (texte de Médine, lecture de Hafs), fichier XML du corpus C-06",
+    "difference": "Une vraie différence : à la fin de 9,6, le palimpseste lit « des gens qui ne comprennent pas » (yʿqlwn), le texte imprimé « des gens qui ne savent pas » (yʿlmwn). En 9,5, la place manque pour « waǧadtumūhum » ; les éditeurs proposent « ṯaqiftumūhum », de même sens (vous les trouvez).",
+    "texte": "(9,5) فَإِذَا ٱنسَلَخَ ٱلْأَشْهُرُ ٱلْحُرُمُ فَٱقْتُلُوا۟ ٱلْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَٱحْصُرُوهُمْ وَٱقْعُدُوا۟ لَهُمْ كُلَّ مَرْصَدٍ ۚ فَإِن تَابُوا۟ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ فَخَلُّوا۟ سَبِيلَهُمْ ۚ إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ (9,6) وَإِنْ أَحَدٌ مِّنَ ٱلْمُشْرِكِينَ ٱسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَـٰمَ ٱللَّهِ ثُمَّ أَبْلِغْهُ مَأْمَنَهُۥ ۚ ذَٰلِكَ بِأَنَّهُمْ قَوْمٌ لَّا يَعْلَمُونَ"
+   },
+   "variantes": [
+    {
+     "temoin": "Marcel 18/1, f. 3v-4r (Codex Parisino-petropolitanus) ; Marcel 9, f. 6v-7r (avant 700, d’après l’écriture) ; Londres Or. 2165, f. 10v",
+     "lecture": "« lā yʿlmwn », ils ne savent pas, comme le texte imprimé",
+     "effet": "Le texte resté en usage est attesté dès les plus anciennes copies. La variante du palimpseste vient d’une autre version du texte.",
+     "sources": [
+      "S-2176"
+     ]
+    },
+    {
+     "temoin": "Coran 5,58 et 59,14",
+     "lecture": "la même formule avec « lā yaʿqilūn »",
+     "effet": "La phrase du palimpseste existe ailleurs dans le Coran. Un passage a pu influencer l’autre, dans un sens ou dans l’autre.",
+     "sources": [
+      "S-2132"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "فَإِذَا",
+     "base": "forme de base إِذا",
+     "analyse": "particule fa- + adverbe de temps",
+     "sens": "alors quand"
+    },
+    {
+     "forme": "ٱنسَلَخَ",
+     "base": "racine سلخ, forme de base انسَلَخَ",
+     "analyse": "verbe à l’accompli, forme VII, 3e personne masculin singulier",
+     "sens": "se sera dépouillé, sera passé (image d’une peau qu’on retire)"
+    },
+    {
+     "forme": "ٱلْأَشْهُرُ",
+     "base": "racine شهر, forme de base شَهْر",
+     "analyse": "article al- + nom, masculin pluriel, nominatif",
+     "sens": "les mois"
+    },
+    {
+     "forme": "ٱلْحُرُمُ",
+     "base": "racine حرم, forme de base حَرام",
+     "analyse": "article al- + adjectif, masculin pluriel, nominatif",
+     "sens": "sacrés, interdits"
+    },
+    {
+     "forme": "فَٱقْتُلُوا۟",
+     "base": "racine قتل, forme de base قَتَلَ",
+     "analyse": "particule fa- + verbe à l’impératif, forme I, 2e personne masculin pluriel",
+     "sens": "alors tuez"
+    },
+    {
+     "forme": "ٱلْمُشْرِكِينَ",
+     "base": "racine شرك, forme de base مُشْرِك",
+     "analyse": "article al- + participe actif, forme IV, masculin pluriel, accusatif",
+     "sens": "les associateurs : ceux qui donnent à Dieu des associés, polythéistes"
+    },
+    {
+     "forme": "حَيْثُ",
+     "base": "racine حيث, forme de base حَيْث",
+     "analyse": "adverbe de lieu",
+     "sens": "là où"
+    },
+    {
+     "forme": "وَجَدتُّمُوهُمْ",
+     "base": "racine وجد, forme de base وَجَدَ",
+     "analyse": "verbe à l’accompli, forme I, 2e personne masculin pluriel + pronom suffixe, 3e personne masculin pluriel",
+     "sens": "vous les trouvez"
+    },
+    {
+     "forme": "وَخُذُوهُمْ",
+     "base": "racine أخذ, forme de base أَخَذَ",
+     "analyse": "conjonction wa- + verbe à l’impératif, forme I, 2e personne masculin pluriel + pronom suffixe, 3e personne masculin pluriel",
+     "sens": "et prenez-les"
+    },
+    {
+     "forme": "وَٱحْصُرُوهُمْ",
+     "base": "racine حصر, forme de base حَصَرَ",
+     "analyse": "conjonction wa- + verbe à l’impératif, forme I, 2e personne masculin pluriel + pronom suffixe, 3e personne masculin pluriel",
+     "sens": "et assiégez-les, bloquez-les"
+    },
+    {
+     "forme": "وَٱقْعُدُوا۟",
+     "base": "racine قعد, forme de base قَعَدَ",
+     "analyse": "conjonction wa- + verbe à l’impératif, forme I, 2e personne masculin pluriel",
+     "sens": "et asseyez-vous, postez-vous"
+    },
+    {
+     "forme": "لَهُمْ",
+     "base": "forme de base لَهُمْ",
+     "analyse": "préposition li- + pronom, 3e personne masculin pluriel",
+     "sens": "contre eux"
+    },
+    {
+     "forme": "كُلَّ",
+     "base": "racine كلل, forme de base كُلّ",
+     "analyse": "nom, masculin, accusatif",
+     "sens": "à tout"
+    },
+    {
+     "forme": "مَرْصَدٍ",
+     "base": "racine رصد, forme de base مَرْصَد",
+     "analyse": "nom, masculin, indéterminé, génitif",
+     "sens": "poste de guet"
+    },
+    {
+     "forme": "فَإِن",
+     "base": "forme de base إِن",
+     "analyse": "particule fa- + particule conditionnelle",
+     "sens": "alors si"
+    },
+    {
+     "forme": "تَابُوا۟",
+     "base": "racine توب, forme de base تابَ",
+     "analyse": "verbe à l’accompli, forme I, 3e personne masculin pluriel",
+     "sens": "ils reviennent, se repentent"
+    },
+    {
+     "forme": "وَأَقَامُوا۟",
+     "base": "racine قوم, forme de base أَقامَ",
+     "analyse": "conjonction wa- + verbe à l’accompli, forme IV, 3e personne masculin pluriel",
+     "sens": "et accomplissent"
+    },
+    {
+     "forme": "ٱلصَّلَوٰةَ",
+     "base": "racine صلو, forme de base صَلاة",
+     "analyse": "article al- + nom, féminin, accusatif",
+     "sens": "la prière"
+    },
+    {
+     "forme": "وَءَاتَوُا۟",
+     "base": "racine أتي, forme de base آتَى",
+     "analyse": "conjonction wa- + verbe à l’accompli, forme IV, 3e personne masculin pluriel",
+     "sens": "et donnent"
+    },
+    {
+     "forme": "ٱلزَّكَوٰةَ",
+     "base": "racine زكو, forme de base زَكاة",
+     "analyse": "article al- + nom, féminin, accusatif",
+     "sens": "l’aumône prescrite"
+    },
+    {
+     "forme": "فَخَلُّوا۟",
+     "base": "racine خلو, forme de base خَلَّى",
+     "analyse": "particule fa- + verbe à l’impératif, forme II, 2e personne masculin pluriel",
+     "sens": "alors laissez libre"
+    },
+    {
+     "forme": "سَبِيلَهُمْ",
+     "base": "racine سبل, forme de base سَبِيل",
+     "analyse": "nom, masculin, accusatif + pronom suffixe, 3e personne masculin pluriel",
+     "sens": "leur chemin"
+    },
+    {
+     "forme": "إِنَّ",
+     "base": "forme de base إِنّ",
+     "analyse": "particule assertive (accusatif)",
+     "sens": "certes"
+    },
+    {
+     "forme": "ٱللَّهَ",
+     "base": "racine أله, forme de base اللَّه",
+     "analyse": "nom propre, accusatif",
+     "sens": "Dieu"
+    },
+    {
+     "forme": "غَفُورٌ",
+     "base": "racine غفر, forme de base غَفُور",
+     "analyse": "adjectif, masculin singulier, indéterminé, nominatif",
+     "sens": "est pardonneur"
+    },
+    {
+     "forme": "رَّحِيمٌ",
+     "base": "racine رحم, forme de base رَحِيم",
+     "analyse": "adjectif, masculin singulier, indéterminé, nominatif",
+     "sens": "miséricordieux"
+    },
+    {
+     "forme": "وَإِنْ",
+     "base": "forme de base إِن",
+     "analyse": "conjonction wa- + particule conditionnelle",
+     "sens": "et si"
+    },
+    {
+     "forme": "أَحَدٌ",
+     "base": "racine أحد, forme de base أَحَد",
+     "analyse": "nom, masculin, indéterminé, nominatif",
+     "sens": "quelqu’un"
+    },
+    {
+     "forme": "ٱلْمُشْرِكِينَ",
+     "base": "racine شرك, forme de base مُشْرِك",
+     "analyse": "article al- + participe actif, forme IV, masculin pluriel, génitif",
+     "sens": "associateurs : ceux qui donnent à Dieu des associés, polythéistes"
+    },
+    {
+     "forme": "ٱسْتَجَارَكَ",
+     "base": "racine جور, forme de base اسْتَجارَ",
+     "analyse": "verbe à l’accompli, forme X, 3e personne masculin singulier + pronom suffixe, 2e personne masculin singulier",
+     "sens": "te demande protection, asile"
+    },
+    {
+     "forme": "فَأَجِرْهُ",
+     "base": "racine جور, forme de base أَجارَ",
+     "analyse": "particule fa- + verbe à l’impératif, forme IV, 2e personne masculin singulier + pronom suffixe, 3e personne masculin singulier",
+     "sens": "protège-le, donne-lui asile"
+    },
+    {
+     "forme": "حَتَّىٰ",
+     "base": "forme de base حَتَّى",
+     "analyse": "préposition",
+     "sens": "jusqu’à ce que"
+    },
+    {
+     "forme": "يَسْمَعَ",
+     "base": "racine سمع, forme de base سَمِعَ",
+     "analyse": "verbe à l’inaccompli, forme I, 3e personne masculin singulier, subjonctif",
+     "sens": "il entende"
+    },
+    {
+     "forme": "كَلَـٰمَ",
+     "base": "racine كلم, forme de base كَلام",
+     "analyse": "nom, masculin, accusatif",
+     "sens": "la parole"
+    },
+    {
+     "forme": "ٱللَّهِ",
+     "base": "racine أله, forme de base اللَّه",
+     "analyse": "nom propre, génitif",
+     "sens": "de Dieu"
+    },
+    {
+     "forme": "ثُمَّ",
+     "base": "forme de base ثُمّ",
+     "analyse": "conjonction",
+     "sens": "puis"
+    },
+    {
+     "forme": "أَبْلِغْهُ",
+     "base": "racine بلغ, forme de base أَبْلَغَ",
+     "analyse": "verbe à l’impératif, forme IV, 2e personne masculin singulier + pronom suffixe, 3e personne masculin singulier",
+     "sens": "fais-le parvenir"
+    },
+    {
+     "forme": "مَأْمَنَهُۥ",
+     "base": "racine أمن, forme de base مَأْمَن",
+     "analyse": "nom, masculin, accusatif + pronom suffixe, 3e personne masculin singulier",
+     "sens": "son lieu de sûreté"
+    },
+    {
+     "forme": "ذَٰلِكَ",
+     "base": "forme de base ذا",
+     "analyse": "démonstratif, masculin singulier",
+     "sens": "cela"
+    },
+    {
+     "forme": "بِأَنَّهُمْ",
+     "base": "forme de base أَنّ",
+     "analyse": "préposition bi- + particule assertive (accusatif) + pronom suffixe, 3e personne masculin pluriel",
+     "sens": "parce qu’ils sont"
+    },
+    {
+     "forme": "قَوْمٌ",
+     "base": "racine قوم, forme de base قَوْم",
+     "analyse": "nom, masculin, indéterminé, nominatif",
+     "sens": "des gens"
+    },
+    {
+     "forme": "لَّا",
+     "base": "forme de base لا",
+     "analyse": "particule de négation",
+     "sens": "qui ne pas"
+    },
+    {
+     "forme": "يَعْلَمُونَ",
+     "base": "racine علم, forme de base عَلِمَ",
+     "analyse": "verbe à l’inaccompli, forme I, 3e personne masculin pluriel",
+     "sens": "savent (texte imprimé)"
+    },
+    {
+     "forme": "يَعْقِلُونَ",
+     "base": "racine عقل, forme de base عَقَلَ",
+     "analyse": "verbe à l’inaccompli, forme I, 3e personne masculin pluriel ; lecture du palimpseste, en squelette yʿqlwn, à la place de yaʿlamūn",
+     "sens": "comprennent, raisonnent"
+    }
+   ],
+   "litterale": "Et quand les mois sacrés se seront dépouillés, tuez les associateurs là où vous les trouvez, et prenez-les, et assiégez-les, et postez-vous contre eux à tout poste de guet. S’ils reviennent, accomplissent la prière et donnent l’aumône, laissez libre leur chemin : Dieu est pardonneur, miséricordieux. Et si quelqu’un des associateurs te demande protection, protège-le jusqu’à ce qu’il entende la parole de Dieu, puis fais-le parvenir à son lieu de sûreté. Cela parce qu’ils sont des gens qui ne comprennent pas [texte imprimé : qui ne savent pas].",
+   "lisible": "Quand les mois sacrés seront passés, tuez les polythéistes là où vous les trouvez, capturez-les, assiégez-les et guettez-les partout. S’ils se repentent, font la prière et donnent l’aumône, laissez-les aller : Dieu pardonne, il est miséricordieux. Et si un polythéiste te demande asile, donne-le-lui pour qu’il entende la parole de Dieu, puis conduis-le là où il sera en sûreté, car ce sont des gens qui ne comprennent pas [texte imprimé : qui ne savent pas].",
+   "choix": [
+    {
+     "mot": "al-mušrikīn",
+     "sens_possibles": "tous les polythéistes ; les polythéistes arabes dont parle le début de la sourate",
+     "retenu": "les associateurs, les polythéistes",
+     "raison": "Le mot ne désigne pas les « infidèles » en général. Les versets 1, 4 et 7 parlent de polythéistes liés par un pacte, et 4 et 7 exceptent ceux qui l’ont respecté. Mais Tabari ne limite pas le lieu : « où que vous les rencontriez sur la terre »."
+    },
+    {
+     "mot": "al-ʾašhur al-ḥurum",
+     "sens_possibles": "les mois sacrés habituels ; les quatre mois de délai accordés en 9,2",
+     "retenu": "les mois sacrés",
+     "raison": "Tabari rapporte les deux explications."
+    },
+    {
+     "mot": "fin de 9,6",
+     "sens_possibles": "ne savent pas ; ne comprennent pas",
+     "retenu": "celui du témoin, l’autre entre crochets",
+     "raison": "Lettres « qlw » en partie visibles, le ʿayn est incertain selon les éditeurs."
+    }
+   ],
+   "comparaison": {
+    "traduction": "A. J. Arberry, The Koran Interpreted, 1955 ; Hamidullah révisé",
+    "constat": "nuance",
+    "note": "Même sens partout, sauf la fin de 9,6 : Arberry « a people who do not know », Hamidullah « des gens qui ne savent pas ». Les deux suivent le texte imprimé."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte effacé, lu par des éditeurs sur des photos, avec des lettres incertaines. La traduction du reste est sûre et la même dans toutes les copies.",
+   "entrees": [
+    "O-166"
+   ],
+   "effet": "Le verset 5 seul est un ordre de tuer. Lu avec 4, 6 et 7, il vise des polythéistes avec qui le pacte est rompu ou absent, excepte ceux qui ont tenu parole, et ordonne de protéger celui qui le demande. Mais l’arrêt des combats en 9,5 dépend de la prière et de l’aumône, donc de l’entrée dans l’islam, pas seulement de la fin des violences. Citer 9,5 sans 9,6 est trompeur, dire qu’il est « seulement défensif » l’est aussi. La variante « ne comprennent pas » ne change pas la règle. Rien ici ne modifie le comptage des guerres de O-166.",
+   "sources": [
+    "S-2180",
+    "S-2176",
+    "S-2177",
+    "S-2178",
+    "S-430",
+    "S-425",
+    "S-2132",
+    "S-2181",
+    "S-2184",
+    "S-2192",
+    "S-2193"
+   ]
+  },
+  {
+   "id": "L-041",
+   "reference": "Coran 20,12-14",
+   "tradition": "islam",
+   "langue": "arabe",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Feuillets de Birmingham, Mingana Islamic Arabic 1572a, feuillet 1 recto (lignes 22-23) et 1 verso (lignes 1-2)",
+    "type": "manuscrit",
+    "date": "VIIe siècle ; parchemin de 568 à 645",
+    "methode_date": "carbone 14 du parchemin (95,4 %, Oxford) : date de la mort de l’animal, pas de l’écriture",
+    "acces": "https://corpuscoranicum.de/en/manuscripts/2278/page/1r",
+    "lu": "Les trois versets en entier, lus sur les photos. Le mot « faʿbudnī » est pâli mais encore visible. En 20,12, un trou entame le d de « al-muqaddas ».",
+    "restitue": "Rien. Le dernier mot de 20,12 a été corrigé : la première main avait écrit ṭāwī, avec un alif gratté ensuite. La trace du grattage se voit sur la photo ; l’identification est d’A. Fedeli (2015)."
+   },
+   "texte": "(20,12) انى انا ربك فاخلع نعليك انك بالواد المقدس ط⟦ا⟧وى (20,13) وانا اخترتك فاستمع لما يوحى (20,14) اننى انا الله لا اله الا انا فاعبدنى واقم الصلوه لذكرى [écrit ici avec les points modernes ; ⟦ ⟧ : lettre grattée]",
+   "translitteration": "(20,12) ʾinnī ʾana rabbuka fa-ḫlaʿ naʿlaika ʾinnaka bi-l-wādi l-muqaddasi ṭuwan [première écriture : ṭāwī] (20,13) wa-ʾana ḫtartuka fa-stamiʿ li-mā yūḥā (20,14) ʾinnanī ʾana llāhu lā ʾilāha ʾillā ʾana fa-ʿbudnī wa-ʾaqimi ṣ-ṣalāta li-ḏikrī",
+   "edition": {
+    "nom": "Tanzil 1.1 (texte de Médine, lecture de Hafs), fichier XML du corpus C-06",
+    "difference": "Une vraie différence : « ṭāwī » écrit d’abord, puis corrigé en « ṭuwā », forme du texte imprimé. Le reste est identique.",
+    "texte": "(20,12) إِنِّىٓ أَنَا۠ رَبُّكَ فَٱخْلَعْ نَعْلَيْكَ ۖ إِنَّكَ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى (20,13) وَأَنَا ٱخْتَرْتُكَ فَٱسْتَمِعْ لِمَا يُوحَىٰٓ (20,14) إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَـٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ"
+   },
+   "variantes": [
+    {
+     "temoin": "Tübingen Ma VI 165, f. 15r (parchemin de 649-675)",
+     "lecture": "ṭāwī, avec un alif bien visible",
+     "effet": "La lecture « ṭāwī » n’est pas une faute isolée de Birmingham.",
+     "sources": [
+      "S-2176",
+      "S-2178"
+     ]
+    },
+    {
+     "temoin": "Palimpseste de Sanaa, texte du dessus, f. 10r ; Berlin Wetzstein II 1913, f. 119v",
+     "lecture": "un alif écrit puis effacé dans ce même mot",
+     "effet": "Avec Birmingham et Tübingen, quatre copies anciennes ont eu « ṭāwī ». Dans trois, on l’a gratté pour suivre la forme devenue courante.",
+     "sources": [
+      "S-2176"
+     ]
+    },
+    {
+     "temoin": "Sanaa DAM 01-29.1, f. 16r (parchemin de 633-665) ; Londres Or. 2165, f. 50v",
+     "lecture": "ṭuwā, sans alif",
+     "effet": "Les deux formes existent donc dès les premières copies.",
+     "sources": [
+      "S-2176",
+      "S-2178"
+     ]
+    },
+    {
+     "temoin": "ʿĪsā b. ʿUmar et al-Ḍaḥḥāk, d’après Ibn Ḫālawaih (mort en 981)",
+     "lecture": "ṭāwī, expliqué par « va ! »",
+     "effet": "Le mot ne serait pas le nom de la vallée. Tabari rapporte aussi, sous Ibn ʿAbbās et ʿIkrima, l’explication « foule la vallée ».",
+     "sources": [
+      "S-2179",
+      "S-2177",
+      "S-2184"
+     ]
+    },
+    {
+     "temoin": "Lecture canonique de Ḥamza en 20,13",
+     "lecture": "« wa-ʾannā ḫtarnāka », nous t’avons choisi",
+     "effet": "Pluriel de majesté au lieu du singulier. Même sens.",
+     "sources": [
+      "S-2177"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "إِنِّىٓ",
+     "base": "forme de base إِنّ",
+     "analyse": "particule assertive (accusatif) + pronom suffixe, 1re personne singulier",
+     "sens": "certes moi"
+    },
+    {
+     "forme": "أَنَا۠",
+     "base": "forme de base أَنَا۠",
+     "analyse": "pronom, 1re personne singulier",
+     "sens": "je suis"
+    },
+    {
+     "forme": "رَبُّكَ",
+     "base": "racine ربب, forme de base رَبّ",
+     "analyse": "nom, masculin, nominatif + pronom suffixe, 2e personne masculin singulier",
+     "sens": "ton seigneur"
+    },
+    {
+     "forme": "فَٱخْلَعْ",
+     "base": "racine خلع, forme de base خَلَعَ",
+     "analyse": "particule fa- + verbe à l’impératif, forme I, 2e personne masculin singulier",
+     "sens": "alors ôte"
+    },
+    {
+     "forme": "نَعْلَيْكَ",
+     "base": "racine نعل, forme de base نَعْل",
+     "analyse": "nom, masculin duel, accusatif + pronom suffixe, 2e personne masculin singulier",
+     "sens": "tes deux sandales"
+    },
+    {
+     "forme": "إِنَّكَ",
+     "base": "forme de base إِنّ",
+     "analyse": "particule assertive (accusatif) + pronom suffixe, 2e personne masculin singulier",
+     "sens": "certes tu es"
+    },
+    {
+     "forme": "بِٱلْوَادِ",
+     "base": "racine ودي, forme de base واد",
+     "analyse": "préposition bi- + article al- + nom, masculin, génitif",
+     "sens": "dans la vallée"
+    },
+    {
+     "forme": "ٱلْمُقَدَّسِ",
+     "base": "racine قدس, forme de base مُقَدَّس",
+     "analyse": "article al- + participe passif, forme II, masculin, génitif",
+     "sens": "sanctifiée, sainte"
+    },
+    {
+     "forme": "طُوًى",
+     "base": "racine طوي, forme de base طُوًى",
+     "analyse": "nom, masculin, indéterminé, accusatif",
+     "sens": "Tuwa, nom de la vallée ; ou « deux fois » ; dans la première écriture du manuscrit, ṭāwī : participe de « plier, parcourir »"
+    },
+    {
+     "forme": "وَأَنَا",
+     "base": "forme de base وَأَنَا",
+     "analyse": "conjonction wa- + pronom, 1re personne singulier",
+     "sens": "et moi"
+    },
+    {
+     "forme": "ٱخْتَرْتُكَ",
+     "base": "racine خير, forme de base اخْتارَ",
+     "analyse": "verbe à l’accompli, forme VIII, 1re personne singulier + pronom suffixe, 2e personne masculin singulier",
+     "sens": "je t’ai choisi"
+    },
+    {
+     "forme": "فَٱسْتَمِعْ",
+     "base": "racine سمع, forme de base اسْتَمَعَ",
+     "analyse": "particule fa- + verbe à l’impératif, forme VIII, 2e personne masculin singulier",
+     "sens": "alors écoute"
+    },
+    {
+     "forme": "لِمَا",
+     "base": "forme de base ما",
+     "analyse": "préposition li- + pronom relatif",
+     "sens": "ce qui"
+    },
+    {
+     "forme": "يُوحَىٰٓ",
+     "base": "racine وحي, forme de base أَوْحَى",
+     "analyse": "verbe à l’inaccompli, forme IV, passif, 3e personne masculin singulier",
+     "sens": "est révélé, inspiré"
+    },
+    {
+     "forme": "إِنَّنِىٓ",
+     "base": "forme de base إِنّ",
+     "analyse": "particule assertive (accusatif) + pronom suffixe, 1re personne singulier",
+     "sens": "certes moi"
+    },
+    {
+     "forme": "أَنَا",
+     "base": "forme de base أَنَا",
+     "analyse": "pronom, 1re personne singulier",
+     "sens": "moi"
+    },
+    {
+     "forme": "ٱللَّهُ",
+     "base": "racine أله, forme de base اللَّه",
+     "analyse": "nom propre, nominatif",
+     "sens": "Dieu"
+    },
+    {
+     "forme": "لَآ",
+     "base": "forme de base لا",
+     "analyse": "particule de négation",
+     "sens": "pas de"
+    },
+    {
+     "forme": "إِلَـٰهَ",
+     "base": "racine أله, forme de base إِلٰه",
+     "analyse": "nom, masculin singulier, accusatif",
+     "sens": "dieu"
+    },
+    {
+     "forme": "إِلَّآ",
+     "base": "forme de base إِلّا",
+     "analyse": "particule de restriction « sinon »",
+     "sens": "sinon"
+    },
+    {
+     "forme": "أَنَا۠",
+     "base": "forme de base أَنَا۠",
+     "analyse": "pronom, 1re personne singulier",
+     "sens": "moi"
+    },
+    {
+     "forme": "فَٱعْبُدْنِى",
+     "base": "racine عبد, forme de base عَبَدَ",
+     "analyse": "particule fa- + verbe à l’impératif, forme I, 2e personne masculin singulier + pronom suffixe, 1re personne singulier",
+     "sens": "alors adore-moi, sers-moi"
+    },
+    {
+     "forme": "وَأَقِمِ",
+     "base": "racine قوم, forme de base أَقامَ",
+     "analyse": "conjonction wa- + verbe à l’impératif, forme IV, 2e personne masculin singulier",
+     "sens": "et accomplis"
+    },
+    {
+     "forme": "ٱلصَّلَوٰةَ",
+     "base": "racine صلو, forme de base صَلاة",
+     "analyse": "article al- + nom, féminin, accusatif",
+     "sens": "la prière"
+    },
+    {
+     "forme": "لِذِكْرِىٓ",
+     "base": "racine ذكر, forme de base ذِكْر",
+     "analyse": "préposition li- + nom verbal, masculin, génitif + pronom suffixe, 1re personne singulier",
+     "sens": "pour mon rappel, pour te souvenir de moi"
+    }
+   ],
+   "litterale": "Certes moi, je suis ton seigneur. Ôte donc tes deux sandales : tu es dans la vallée sanctifiée, Tuwa [première écriture : ṭāwī]. Et moi, je t’ai choisi ; écoute donc ce qui est révélé. Certes moi, moi je suis Dieu, pas de dieu sinon moi. Adore-moi donc, et accomplis la prière pour mon rappel.",
+   "lisible": "Je suis ton Seigneur. Enlève tes sandales : tu es dans la vallée sainte, Tuwa. Je t’ai choisi. Écoute donc ce qui t’est révélé. Je suis Dieu, il n’y a pas d’autre dieu que moi. Adore-moi, et fais la prière pour te souvenir de moi.",
+   "choix": [
+    {
+     "mot": "ṭuwā / ṭāwī",
+     "sens_possibles": "nom propre de la vallée ; « deux fois » (deux fois sanctifiée, ou appelé deux fois) ; « en la parcourant » ; « va, foule-la »",
+     "retenu": "le nom Tuwa, avec l’autre lecture signalée",
+     "raison": "C’est la forme corrigée du manuscrit, celle du texte transmis et de 79,16. Mais Tabari montre que les premiers commentateurs ne s’accordaient déjà plus sur ce mot : son sens d’origine est perdu ou douteux."
+    },
+    {
+     "mot": "li-ḏikrī",
+     "sens_possibles": "pour te souvenir de moi ; quand tu te souviens de moi ou de la prière",
+     "retenu": "pour te souvenir de moi",
+     "raison": "Choix de Tabari, qui s’appuie sur la grammaire."
+    }
+   ],
+   "comparaison": {
+    "traduction": "A. J. Arberry, The Koran Interpreted, 1955 ; Hamidullah révisé ; Savary, 1783",
+    "constat": "accord",
+    "note": "Arberry : « in the holy valley, Towa » ; Hamidullah : « la vallée sacrée, Tuwâ ». Tous suivent la forme corrigée et aucun ne signale l’autre."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte très ancien et lisible, traduction sûre, sauf le mot Tuwa, dont la forme et le sens sont incertains.",
+   "entrees": [
+    "P-010"
+   ],
+   "effet": "La scène est celle d’Exode 3 (les sandales ôtées, l’appel de Moïse), mais Dieu n’y dit pas « je suis celui qui suis ». Il dit seulement qu’il est Dieu et qu’il est seul. L’argument proposé N-04, qui tire de ce nom l’« être nécessaire » (P-010), ne peut pas s’appuyer sur ce passage. Pour l’histoire du texte : au VIIe siècle, un mot du Coran pouvait encore s’écrire de deux façons, et des copistes l’ont corrigé. Le sens du récit n’en est pas changé, mais on ne peut pas dire que pas une lettre n’a varié.",
+   "sources": [
+    "S-2176",
+    "S-2177",
+    "S-2179",
+    "S-423",
+    "S-424",
+    "S-2178",
+    "S-2132",
+    "S-2181",
+    "S-2184",
+    "S-2192",
+    "S-2193",
+    "S-2194"
+   ]
+  },
+  {
+   "id": "L-042",
+   "reference": "Coran 21,30",
+   "tradition": "islam",
+   "langue": "arabe",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Paris, BnF, Arabe 328c, feuillet 80 recto (codex dit « Parisino-Birminghamiensis »)",
+    "type": "manuscrit",
+    "date": "VIIe siècle ; parchemin des feuillets frères de Birmingham : 568-645",
+    "methode_date": "carbone 14 (95,4 %) mesuré sur Birmingham 1572a, pas sur ces feuillets de Paris. Selon A. Fedeli et la base Corpus Coranicum, c’est le même livre que les feuillets de Birmingham (Islamic Arabic 1572a), dont le parchemin est daté de 568-645. Date du parchemin, pas de l’encre",
+    "acces": "https://corpuscoranicum.de/en/manuscripts/158/page/80r",
+    "lu": "Tout le verset, sur la transcription et sur la photo.",
+    "restitue": "Rien."
+   },
+   "texte": "(21,30) اولم ٮر الدٮں کڡروا اں السموت والارص کانتا رتٯا ڡڡتٯنهما وحعلنا مں الما کل ساے حے اڡلا ٮومٮوں",
+   "translitteration": "ʾa-wa-lam yara llaḏīna kafarū ʾanna s-samāwāti wa-l-ʾarḍa kānatā ratqan fa-fataqnāhumā wa-ǧaʿalnā mina l-māʾi kulla šaiʾin ḥayyin ʾa-fa-lā yuʾminūna",
+   "edition": {
+    "nom": "Tanzil 1.1 (texte de Médine, lecture de Hafs), fichier XML du corpus C-06",
+    "difference": "« šayʾ » est écrit avec un alif en plus (šāy), simple habitude d’orthographe.",
+    "texte": "(21,30) أَوَلَمْ يَرَ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ كَانَتَا رَتْقًا فَفَتَقْنَـٰهُمَا ۖ وَجَعَلْنَا مِنَ ٱلْمَآءِ كُلَّ شَىْءٍ حَىٍّ ۖ أَفَلَا يُؤْمِنُونَ"
+   },
+   "variantes": [
+    {
+     "temoin": "Ibn Kaṯīr, lecture canonique",
+     "lecture": "« ʾa-lam yara » sans « wa »",
+     "effet": "Aucun effet sur le sens.",
+     "sources": [
+      "S-2177"
+     ]
+    },
+    {
+     "temoin": "al-Ḥasan al-Baṣrī, ʿĪsā b. ʿUmar, Abū Ḥaiwa",
+     "lecture": "rataqan au lieu de ratqan",
+     "effet": "Même racine, même image : une chose fermée.",
+     "sources": [
+      "S-2177"
+     ]
+    },
+    {
+     "temoin": "Tübingen Ma VI 165, f. 21r (parchemin de 649-675) ; Londres Or. 2165, f. 55v",
+     "lecture": "Même texte. Tübingen : « tuʾminūn » (ne croirez-vous pas ?) au lieu de « yuʾminūn »",
+     "effet": "Les mots discutés (rtq, ftq) sont les mêmes partout.",
+     "sources": [
+      "S-2176",
+      "S-2178"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "أَوَلَمْ",
+     "base": "forme de base لَم",
+     "analyse": "ʾa- interrogatif + conjonction wa- + particule de négation",
+     "sens": "est-ce que ne pas (et n’ont-ils pas)"
+    },
+    {
+     "forme": "يَرَ",
+     "base": "racine رأي, forme de base رَأَى",
+     "analyse": "verbe à l’inaccompli, forme I, 3e personne masculin singulier, apocopé",
+     "sens": "ont vu"
+    },
+    {
+     "forme": "ٱلَّذِينَ",
+     "base": "forme de base الَّذِي",
+     "analyse": "pronom relatif, masculin pluriel",
+     "sens": "ceux qui"
+    },
+    {
+     "forme": "كَفَرُوٓا۟",
+     "base": "racine كفر, forme de base كَفَرَ",
+     "analyse": "verbe à l’accompli, forme I, 3e personne masculin pluriel",
+     "sens": "ont mécru, ont refusé de croire"
+    },
+    {
+     "forme": "أَنَّ",
+     "base": "forme de base أَنّ",
+     "analyse": "particule assertive (accusatif)",
+     "sens": "que"
+    },
+    {
+     "forme": "ٱلسَّمَـٰوَٰتِ",
+     "base": "racine سمو, forme de base سَماء",
+     "analyse": "article al- + nom, féminin pluriel, accusatif",
+     "sens": "les cieux"
+    },
+    {
+     "forme": "وَٱلْأَرْضَ",
+     "base": "racine أرض, forme de base أَرْض",
+     "analyse": "conjonction wa- + article al- + nom, féminin, accusatif",
+     "sens": "et la terre"
+    },
+    {
+     "forme": "كَانَتَا",
+     "base": "racine كون, forme de base كانَ",
+     "analyse": "verbe à l’accompli, forme I, 3e personne féminin duel",
+     "sens": "étaient tous deux"
+    },
+    {
+     "forme": "رَتْقًا",
+     "base": "racine رتق, forme de base رَتْق",
+     "analyse": "nom, masculin, indéterminé, accusatif",
+     "sens": "chose fermée, cousue, sans fente"
+    },
+    {
+     "forme": "فَفَتَقْنَـٰهُمَا",
+     "base": "racine فتق, forme de base فَتَقَ",
+     "analyse": "particule fa- + verbe à l’accompli, forme I, 1re personne pluriel + pronom suffixe, 3e personne duel",
+     "sens": "alors nous les avons décousus, fendus, séparés"
+    },
+    {
+     "forme": "وَجَعَلْنَا",
+     "base": "racine جعل, forme de base جَعَلَ",
+     "analyse": "conjonction wa- + verbe à l’accompli, forme I, 1re personne pluriel",
+     "sens": "et nous avons fait"
+    },
+    {
+     "forme": "مِنَ",
+     "base": "forme de base مِن",
+     "analyse": "préposition",
+     "sens": "de"
+    },
+    {
+     "forme": "ٱلْمَآءِ",
+     "base": "racine موه, forme de base ماء",
+     "analyse": "article al- + nom, masculin, génitif",
+     "sens": "l’eau"
+    },
+    {
+     "forme": "كُلَّ",
+     "base": "racine كلل, forme de base كُلّ",
+     "analyse": "nom, masculin, accusatif",
+     "sens": "toute"
+    },
+    {
+     "forme": "شَىْءٍ",
+     "base": "racine شيأ, forme de base شَىْء",
+     "analyse": "nom, masculin, indéterminé, génitif",
+     "sens": "chose"
+    },
+    {
+     "forme": "حَىٍّ",
+     "base": "racine حيي, forme de base حَيّ",
+     "analyse": "adjectif, masculin singulier, indéterminé, génitif",
+     "sens": "vivante"
+    },
+    {
+     "forme": "أَفَلَا",
+     "base": "forme de base لا",
+     "analyse": "ʾa- interrogatif + particule fa- + particule de négation",
+     "sens": "alors ne pas"
+    },
+    {
+     "forme": "يُؤْمِنُونَ",
+     "base": "racine أمن, forme de base آمَنَ",
+     "analyse": "verbe à l’inaccompli, forme IV, 3e personne masculin pluriel",
+     "sens": "croient-ils"
+    }
+   ],
+   "litterale": "Ceux qui ont mécru n’ont-ils pas vu que les cieux et la terre étaient une chose cousue, puis nous les avons décousus ? Et nous avons fait de l’eau toute chose vivante. Ne croient-ils donc pas ?",
+   "lisible": "Ceux qui refusent de croire n’ont-ils pas vu que les cieux et la terre étaient fermés, comme une étoffe cousue, et que nous les avons ouverts ? Et de l’eau, nous avons fait tout ce qui vit. Ne croiront-ils donc pas ?",
+   "choix": [
+    {
+     "mot": "ratqan / fataqnāhumā",
+     "sens_possibles": "1. le ciel et la terre étaient collés l’un à l’autre, Dieu les a séparés ; 2. le ciel était fermé et la terre aussi, Dieu a ouvert l’un par la pluie et l’autre par les plantes ; 3. chacun était un seul bloc, Dieu en a fait sept cieux et sept terres ; 4. la nuit précédait le jour",
+     "retenu": "l’image seule : cousu, puis décousu",
+     "raison": "« Ratq » est ce qui est fermé ou recousu, « fatq » la fente ou la couture défaite (Lane). Chacun de ces mots n’apparaît qu’ici dans le Coran. Tabari rapporte les quatre explications et choisit la deuxième, parce que la phrase continue avec l’eau."
+    },
+    {
+     "mot": "a-wa-lam yara",
+     "sens_possibles": "voir avec les yeux ; savoir, comprendre",
+     "retenu": "voir",
+     "raison": "Sens premier. Tabari explique : voir avec les yeux du cœur. Le verset s’adresse à des contemporains, comme à des gens qui peuvent déjà constater la chose."
+    }
+   ],
+   "comparaison": {
+    "traduction": "A. J. Arberry, The Koran Interpreted, 1955 ; Hamidullah révisé ; Savary, 1783",
+    "constat": "nuance",
+    "note": "Arberry garde l’image : « a mass all sewn up, and then We unstitched them ». Hamidullah révisé : « une masse compacte ». Savary comprend la pluie : « nous avons fait descendre la pluie qui donne la vie à toutes les plantes »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte très ancien, lisible en entier, sans variante sur les mots discutés. Les mots sont sûrs ; ce qu’ils décrivent ne l’est pas, et c’est dit. Abaissée de « élevée » à « moyenne » après le contrôle : le second traducteur lit autrement le mot dont dépend l’argument.",
+   "entrees": [
+    "P-026",
+    "P-049"
+   ],
+   "effet": "Le verset est souvent cité comme une annonce du Big Bang, pour renforcer P-026, avec la méthode de P-049. Les mots n’y obligent pas. Ils parlent des cieux et de la terre, tous deux déjà là et fermés, puis ouverts ; la cosmologie ne place aucune Terre au début. Et Tabari (mort en 923), qui avait réuni les explications plus anciennes, préfère la pluie et les plantes. Dans l’autre sens : l’image d’une séparation est bien dans le texte, sans avoir été ajoutée par les modernes, et rien n’oblige à y voir une erreur. Le verset ne peut donc servir de preuve scientifique ni pour ni contre.",
+   "sources": [
+    "S-2176",
+    "S-2177",
+    "S-2179",
+    "S-423",
+    "S-2178",
+    "S-2132",
+    "S-2181",
+    "S-2182",
+    "S-2184",
+    "S-2192",
+    "S-2193",
+    "S-2194"
+   ]
+  },
+  {
+   "id": "L-043",
+   "reference": "Coran 23,12-14",
+   "tradition": "islam",
+   "langue": "arabe",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Paris, BnF, Arabe 328c, feuillet 86 verso (codex dit « Parisino-Birminghamiensis »)",
+    "type": "manuscrit",
+    "date": "VIIe siècle ; parchemin des feuillets frères de Birmingham : 568-645",
+    "methode_date": "carbone 14 (95,4 %) mesuré sur Birmingham 1572a, pas sur ces feuillets de Paris. Selon A. Fedeli et la base Corpus Coranicum, c’est le même livre que les feuillets de Birmingham (Islamic Arabic 1572a), dont le parchemin est daté de 568-645. Date du parchemin, pas de l’encre",
+    "acces": "https://corpuscoranicum.de/en/manuscripts/158/page/86v",
+    "lu": "Les trois versets, sur la transcription et sur la photo, sauf trois mots au bord gauche abîmé.",
+    "restitue": "« ṯumma » au début de 23,13 : la transcription ne le signale pas, mais le bord de la page est perdu à cet endroit. Puis la fin de « al-nuṭfa » et de « al-muḍġa ». Ces mots se lisent dans Tübingen Ma VI 165 et Londres Or. 2165."
+   },
+   "texte": "(23,12) ولٯد حلٯنا الاٮسں مں سلله مں طٮں (23,13) [ٮم] حعلنه نطڡه ڡے ٯرر مکٮں (23,14) ٮم حلٯنا ال[ٮطڡه] علٯه ڡحلٯنا العلٯه مضعه ڡحلٯنا المص[عه] عطما ڡکسونا العطم لحما ٮم انشانه حلٯا احر ڡتبرک الله احسں الحلٯٮں",
+   "translitteration": "(23,12) wa-la-qad ḫalaqna l-ʾinsāna min sulālatin min ṭīnin (23,13) ṯumma ǧaʿalnāhu nuṭfatan fī qarārin makīnin (23,14) ṯumma ḫalaqna n-nuṭfata ʿalaqatan fa-ḫalaqna l-ʿalaqata muḍġatan fa-ḫalaqna l-muḍġata ʿiẓāman fa-kasauna l-ʿiẓāma laḥman ṯumma ʾanšaʾnāhu ḫalqan ʾāḫara fa-tabāraka llāhu ʾaḥsanu l-ḫāliqīna",
+   "edition": {
+    "nom": "Tanzil 1.1 (texte de Médine, lecture de Hafs), fichier XML du corpus C-06",
+    "difference": "« Os » est écrit ʿṭmā, sans alif : on peut lire « les os » (ʿiẓāman) ou « l’os » (ʿaẓman). Aucune autre différence qui change le sens.",
+    "texte": "(23,12) وَلَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ مِن سُلَـٰلَةٍ مِّن طِينٍ (23,13) ثُمَّ جَعَلْنَـٰهُ نُطْفَةً فِى قَرَارٍ مَّكِينٍ (23,14) ثُمَّ خَلَقْنَا ٱلنُّطْفَةَ عَلَقَةً فَخَلَقْنَا ٱلْعَلَقَةَ مُضْغَةً فَخَلَقْنَا ٱلْمُضْغَةَ عِظَـٰمًا فَكَسَوْنَا ٱلْعِظَـٰمَ لَحْمًا ثُمَّ أَنشَأْنَـٰهُ خَلْقًا ءَاخَرَ ۚ فَتَبَارَكَ ٱللَّهُ أَحْسَنُ ٱلْخَـٰلِقِينَ"
+   },
+   "variantes": [
+    {
+     "temoin": "Ibn ʿĀmir et Šuʿba (d’après ʿĀṣim), lectures canoniques",
+     "lecture": "ʿaẓman… al-ʿaẓma : « l’os »",
+     "effet": "Singulier au lieu du pluriel, lecture que permet l’écriture sans alif. Même étape.",
+     "sources": [
+      "S-2177"
+     ]
+    },
+    {
+     "temoin": "Ibn Masʿūd, compagnon de Mahomet, d’après Ibn Ḫālawaih (mort en 981)",
+     "lecture": "« puis nous avons fait de la goutte un os et des tendons, et nous l’avons revêtu de chair »",
+     "effet": "Dans cette version, les étapes ʿalaqa et muḍġa manquent. Tabari cite la même version autrement, avec la muḍġa. Témoignage tardif, aucun manuscrit vu.",
+     "sources": [
+      "S-2177",
+      "S-2184"
+     ]
+    },
+    {
+     "temoin": "Tübingen Ma VI 165, f. 29r-29v (parchemin de 649-675) ; Londres Or. 2165, f. 62v",
+     "lecture": "Même suite : nuṭfa, ʿalaqa, muḍġa, os, chair",
+     "effet": "La suite des étapes est la même dans toutes les copies anciennes vues.",
+     "sources": [
+      "S-2176",
+      "S-2178"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "وَلَقَدْ",
+     "base": "forme de base قَد",
+     "analyse": "conjonction wa- + la- d’insistance + particule de certitude",
+     "sens": "et certes"
+    },
+    {
+     "forme": "خَلَقْنَا",
+     "base": "racine خلق, forme de base خَلَقَ",
+     "analyse": "verbe à l’accompli, forme I, 1re personne pluriel",
+     "sens": "nous avons créé"
+    },
+    {
+     "forme": "ٱلْإِنسَـٰنَ",
+     "base": "racine أنس, forme de base إِنسان",
+     "analyse": "article al- + nom, masculin, accusatif",
+     "sens": "l’être humain"
+    },
+    {
+     "forme": "مِن",
+     "base": "forme de base مِن",
+     "analyse": "préposition",
+     "sens": "de"
+    },
+    {
+     "forme": "سُلَـٰلَةٍ",
+     "base": "racine سلل, forme de base سُلالَة",
+     "analyse": "nom, féminin, indéterminé, génitif",
+     "sens": "un extrait, ce qu’on a tiré doucement d’une chose"
+    },
+    {
+     "forme": "مِّن",
+     "base": "forme de base مِن",
+     "analyse": "préposition",
+     "sens": "de"
+    },
+    {
+     "forme": "طِينٍ",
+     "base": "racine طين, forme de base طِين",
+     "analyse": "nom, masculin, indéterminé, génitif",
+     "sens": "argile, terre mouillée"
+    },
+    {
+     "forme": "ثُمَّ",
+     "base": "forme de base ثُمّ",
+     "analyse": "conjonction",
+     "sens": "puis"
+    },
+    {
+     "forme": "جَعَلْنَـٰهُ",
+     "base": "racine جعل, forme de base جَعَلَ",
+     "analyse": "verbe à l’accompli, forme I, 1re personne pluriel + pronom suffixe, 3e personne masculin singulier",
+     "sens": "nous l’avons fait, nous l’avons mis"
+    },
+    {
+     "forme": "نُطْفَةً",
+     "base": "racine نطف, forme de base نُطْفَة",
+     "analyse": "nom, féminin, indéterminé, accusatif",
+     "sens": "une goutte, un peu de liquide ; le sperme"
+    },
+    {
+     "forme": "فِى",
+     "base": "forme de base فِي",
+     "analyse": "préposition",
+     "sens": "dans"
+    },
+    {
+     "forme": "قَرَارٍ",
+     "base": "racine قرر, forme de base قَرار",
+     "analyse": "nom, masculin, indéterminé, génitif",
+     "sens": "un lieu de repos, un séjour fixe"
+    },
+    {
+     "forme": "مَّكِينٍ",
+     "base": "racine مكن, forme de base مَكِين",
+     "analyse": "adjectif, masculin singulier, indéterminé, génitif",
+     "sens": "solide, bien établi"
+    },
+    {
+     "forme": "ثُمَّ",
+     "base": "forme de base ثُمّ",
+     "analyse": "conjonction",
+     "sens": "puis"
+    },
+    {
+     "forme": "خَلَقْنَا",
+     "base": "racine خلق, forme de base خَلَقَ",
+     "analyse": "verbe à l’accompli, forme I, 1re personne pluriel",
+     "sens": "nous avons créé, fait"
+    },
+    {
+     "forme": "ٱلنُّطْفَةَ",
+     "base": "racine نطف, forme de base نُطْفَة",
+     "analyse": "article al- + nom, féminin, accusatif",
+     "sens": "la goutte"
+    },
+    {
+     "forme": "عَلَقَةً",
+     "base": "racine علق, forme de base عَلَقَة",
+     "analyse": "nom, féminin, indéterminé, accusatif",
+     "sens": "une ʿalaqa : morceau de sang épais ou caillé ; ce qui s’accroche ; sangsue"
+    },
+    {
+     "forme": "فَخَلَقْنَا",
+     "base": "racine خلق, forme de base خَلَقَ",
+     "analyse": "particule fa- + verbe à l’accompli, forme I, 1re personne pluriel",
+     "sens": "alors nous avons fait"
+    },
+    {
+     "forme": "ٱلْعَلَقَةَ",
+     "base": "racine علق, forme de base عَلَقَة",
+     "analyse": "article al- + nom, féminin, accusatif",
+     "sens": "la ʿalaqa"
+    },
+    {
+     "forme": "مُضْغَةً",
+     "base": "racine مضغ, forme de base مُضْغَة",
+     "analyse": "nom, féminin, indéterminé, accusatif",
+     "sens": "une bouchée de chair, un petit morceau de viande qu’on peut mâcher"
+    },
+    {
+     "forme": "فَخَلَقْنَا",
+     "base": "racine خلق, forme de base خَلَقَ",
+     "analyse": "particule fa- + verbe à l’accompli, forme I, 1re personne pluriel",
+     "sens": "alors nous avons fait"
+    },
+    {
+     "forme": "ٱلْمُضْغَةَ",
+     "base": "racine مضغ, forme de base مُضْغَة",
+     "analyse": "article al- + nom, féminin, accusatif",
+     "sens": "la bouchée"
+    },
+    {
+     "forme": "عِظَـٰمًا",
+     "base": "racine عظم, forme de base عَظْم",
+     "analyse": "nom, masculin pluriel, indéterminé, accusatif",
+     "sens": "des os"
+    },
+    {
+     "forme": "فَكَسَوْنَا",
+     "base": "racine كسو, forme de base كَسا",
+     "analyse": "particule fa- + verbe à l’accompli, forme I, 1re personne pluriel",
+     "sens": "alors nous avons vêtu"
+    },
+    {
+     "forme": "ٱلْعِظَـٰمَ",
+     "base": "racine عظم, forme de base عَظْم",
+     "analyse": "article al- + nom, masculin pluriel, accusatif",
+     "sens": "les os"
+    },
+    {
+     "forme": "لَحْمًا",
+     "base": "racine لحم, forme de base لَحْم",
+     "analyse": "nom, masculin, indéterminé, accusatif",
+     "sens": "de chair"
+    },
+    {
+     "forme": "ثُمَّ",
+     "base": "forme de base ثُمّ",
+     "analyse": "conjonction",
+     "sens": "puis"
+    },
+    {
+     "forme": "أَنشَأْنَـٰهُ",
+     "base": "racine نشأ, forme de base أَنشَأَ",
+     "analyse": "verbe à l’accompli, forme IV, 1re personne pluriel + pronom suffixe, 3e personne masculin singulier",
+     "sens": "nous l’avons fait naître, fait surgir"
+    },
+    {
+     "forme": "خَلْقًا",
+     "base": "racine خلق, forme de base خَلْق",
+     "analyse": "nom, masculin, indéterminé, accusatif",
+     "sens": "une création"
+    },
+    {
+     "forme": "ءَاخَرَ",
+     "base": "racine أخر, forme de base آخَر",
+     "analyse": "adjectif, masculin singulier, accusatif",
+     "sens": "autre"
+    },
+    {
+     "forme": "فَتَبَارَكَ",
+     "base": "racine برك, forme de base تَبارَكَ",
+     "analyse": "particule fa- + verbe à l’accompli, forme VI, 3e personne masculin singulier",
+     "sens": "béni soit"
+    },
+    {
+     "forme": "ٱللَّهُ",
+     "base": "racine أله, forme de base اللَّه",
+     "analyse": "nom propre, nominatif",
+     "sens": "Dieu"
+    },
+    {
+     "forme": "أَحْسَنُ",
+     "base": "racine حسن, forme de base أَحْسَن",
+     "analyse": "adjectif, masculin singulier, nominatif",
+     "sens": "le meilleur"
+    },
+    {
+     "forme": "ٱلْخَـٰلِقِينَ",
+     "base": "racine خلق, forme de base خالِق",
+     "analyse": "article al- + participe actif, masculin pluriel, génitif",
+     "sens": "de ceux qui créent, qui façonnent"
+    }
+   ],
+   "litterale": "Et certes nous avons créé l’être humain d’un extrait d’argile. Puis nous l’avons fait goutte dans un séjour solide. Puis nous avons créé la goutte en ʿalaqa [morceau de sang, chose qui s’accroche], alors nous avons créé la ʿalaqa en bouchée de chair, alors nous avons créé la bouchée en os, alors nous avons vêtu les os de chair, puis nous l’avons fait surgir, création autre. Béni soit Dieu, le meilleur de ceux qui créent.",
+   "lisible": "Nous avons créé l’être humain à partir d’un extrait d’argile. Puis nous en avons fait une goutte, déposée dans un lieu sûr. De la goutte, nous avons fait un caillot qui s’accroche ; du caillot, une bouchée de chair ; de cette bouchée, des os ; et nous avons habillé les os de chair. Puis nous en avons fait une créature nouvelle. Béni soit Dieu, le meilleur des créateurs !",
+   "choix": [
+    {
+     "mot": "ʿalaqa",
+     "sens_possibles": "morceau de sang épais ou caillé ; chose qui s’accroche ; sangsue",
+     "retenu": "« un caillot qui s’accroche », avec le mot arabe dans la version littérale",
+     "raison": "La racine veut bien dire « s’accrocher ». Mais pour l’embryon, les dictionnaires classiques cités par Lane et Tabari comprennent « un morceau de sang ». « Adhérence », chez Hamidullah révisé, garde la racine et fait disparaître le sang."
+    },
+    {
+     "mot": "muḍġa",
+     "sens_possibles": "bouchée, morceau de viande de la taille de ce qu’on mâche",
+     "retenu": "bouchée de chair",
+     "raison": "Sens constant chez Tabari et al-Rāġib (mort vers 1109). « Embryon », chez Hamidullah révisé, est une interprétation."
+    },
+    {
+     "mot": "fa-… fa-… (alors, puis)",
+     "sens_possibles": "des étapes qui se suivent ; un simple enchaînement du récit",
+     "retenu": "une suite : os, puis chair",
+     "raison": "« Vêtir les os de chair » suppose que les os sont déjà là. L’ordre est dans le texte."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Hamidullah révisé à Médine ; A. J. Arberry, 1955 ; Savary, 1783",
+    "constat": "divergence",
+    "note": "Pour ʿalaqa : Hamidullah révisé « une adhérence », Arberry « a clot », Savary « sang coagulé ». Pour muḍġa : « un embryon », « a tissue », « fœtus ». L’argument P-049 dépend de ce choix."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte très ancien et presque entier, confirmé par deux autres copies. Le mot ʿalaqa garde deux sens.",
+   "entrees": [
+    "P-049"
+   ],
+   "effet": "P-049 : l’arabe confirme la réponse du dossier et la précise. « Chose qui s’accroche » est un sens réel de la racine, pas une invention. Mais les premiers commentateurs ont compris « un morceau de sang », ce qui n’est pas la description que donne la science moderne. L’ordre « os, puis chair » est bien dans le texte. Le verset ne montre donc pas un savoir impossible au VIIe siècle ; il ne prouve pas non plus une copie d’un texte grec. Une précision en faveur de l’argument : la suite goutte, ʿalaqa, muḍġa, os, chair est la même dans les copies les plus anciennes : elle n’a pas été retouchée après coup.",
+   "sources": [
+    "S-2176",
+    "S-2177",
+    "S-2179",
+    "S-423",
+    "S-383",
+    "S-2178",
+    "S-2132",
+    "S-2181",
+    "S-2182",
+    "S-2183",
+    "S-2184",
+    "S-2192",
+    "S-2193",
+    "S-2194"
+   ]
+  },
+  {
+   "id": "L-044",
+   "reference": "Coran 45,21-22",
+   "tradition": "islam",
+   "langue": "arabe",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex Parisino-petropolitanus : Paris, BnF, Arabe 328b, feuillet 64 recto",
+    "type": "manuscrit",
+    "date": "fin du VIIe siècle selon F. Déroche ; avant 750 selon Corpus Coranicum",
+    "methode_date": "écriture seulement ; aucune mesure au carbone 14. La date de Déroche est connue ici de seconde main",
+    "acces": "https://corpuscoranicum.de/en/manuscripts/157/page/64r",
+    "lu": "Les deux versets en entier, sur la transcription et sur la photo.",
+    "restitue": "Rien."
+   },
+   "texte": "(45,21) ام حسٮ الدٮں احٮرحوا السٮٮ اں ٮحعلهم کالدٮں امٮوا وعملوا الصلحٮ سوا محٮهم وممٮهم سا ما ٮحکموں (45,22) وحلٯ الله السموٮ والارص ٮالحٯ ولٮحرى کل ٮڡس ٮما کسٮٮ وهم لا ٮطلموں",
+   "translitteration": "(45,21) ʾam ḥasiba llaḏīna ǧtaraḥu s-sayyiʾāti ʾan naǧʿalahum ka-llaḏīna ʾāmanū wa-ʿamilu ṣ-ṣāliḥāti sawāʾan maḥyāhum wa-mamātuhum sāʾa mā yaḥkumūna (45,22) wa-ḫalaqa llāhu s-samāwāti wa-l-ʾarḍa bi-l-ḥaqqi wa-li-tuǧzā kullu nafsin bi-mā kasabat wa-hum lā yuẓlamūna",
+   "edition": {
+    "nom": "Tanzil 1.1 (texte de Médine, lecture de Hafs), fichier XML du corpus C-06",
+    "difference": "Aucune qui change le sens. L’écriture ne note pas la voyelle finale de « sawāʾ », qui sépare les deux lectures canoniques.",
+    "texte": "(45,21) أَمْ حَسِبَ ٱلَّذِينَ ٱجْتَرَحُوا۟ ٱلسَّيِّـَٔاتِ أَن نَّجْعَلَهُمْ كَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ سَوَآءً مَّحْيَاهُمْ وَمَمَاتُهُمْ ۚ سَآءَ مَا يَحْكُمُونَ (45,22) وَخَلَقَ ٱللَّهُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ بِٱلْحَقِّ وَلِتُجْزَىٰ كُلُّ نَفْسٍۭ بِمَا كَسَبَتْ وَهُمْ لَا يُظْلَمُونَ"
+   },
+   "variantes": [
+    {
+     "temoin": "Nāfiʿ, Ibn Kaṯīr, Abū ʿAmr, Ibn ʿĀmir et Šuʿba, lectures canoniques",
+     "lecture": "sawāʾun (nominatif) au lieu de sawāʾan (Ḥafṣ)",
+     "effet": "Avec « sawāʾan » : pensent-ils que nous les traiterons de même, leur vie et leur mort étant pareilles ? Avec « sawāʾun », Tabari cite aussi un autre sens : chacun meurt comme il a vécu, croyant ou non. Il juge les deux lectures justes.",
+     "sources": [
+      "S-2177",
+      "S-2184"
+     ]
+    },
+    {
+     "temoin": "BnF Arabe 331, f. 35v ; Sanaa DAM 01-25.1, f. 28v ; Saint-Pétersbourg E-20, f. 64v",
+     "lecture": "Même texte",
+     "effet": "Aucun.",
+     "sources": [
+      "S-2176"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "أَمْ",
+     "base": "forme de base أَم",
+     "analyse": "conjonction",
+     "sens": "ou bien"
+    },
+    {
+     "forme": "حَسِبَ",
+     "base": "racine حسب, forme de base حَسِبَ",
+     "analyse": "verbe à l’accompli, forme I, 3e personne masculin singulier",
+     "sens": "ont-ils pensé, comptent-ils"
+    },
+    {
+     "forme": "ٱلَّذِينَ",
+     "base": "forme de base الَّذِي",
+     "analyse": "pronom relatif, masculin pluriel",
+     "sens": "ceux qui"
+    },
+    {
+     "forme": "ٱجْتَرَحُوا۟",
+     "base": "racine جرح, forme de base اجْتَرَحَ",
+     "analyse": "verbe à l’accompli, forme VIII, 3e personne masculin pluriel",
+     "sens": "ont commis, se sont acquis (la racine dit aussi « blesser »)"
+    },
+    {
+     "forme": "ٱلسَّيِّـَٔاتِ",
+     "base": "racine سوأ, forme de base سَيِّئَة",
+     "analyse": "article al- + nom, féminin pluriel, accusatif",
+     "sens": "les mauvaises actions"
+    },
+    {
+     "forme": "أَن",
+     "base": "forme de base أَن",
+     "analyse": "particule de subordination",
+     "sens": "que"
+    },
+    {
+     "forme": "نَّجْعَلَهُمْ",
+     "base": "racine جعل, forme de base جَعَلَ",
+     "analyse": "verbe à l’inaccompli, forme I, 1re personne pluriel, subjonctif + pronom suffixe, 3e personne masculin pluriel",
+     "sens": "nous les ferons, nous les traiterons"
+    },
+    {
+     "forme": "كَٱلَّذِينَ",
+     "base": "forme de base الَّذِي",
+     "analyse": "préposition ka- + pronom relatif, masculin pluriel",
+     "sens": "comme ceux qui"
+    },
+    {
+     "forme": "ءَامَنُوا۟",
+     "base": "racine أمن, forme de base آمَنَ",
+     "analyse": "verbe à l’accompli, forme IV, 3e personne masculin pluriel",
+     "sens": "ont cru"
+    },
+    {
+     "forme": "وَعَمِلُوا۟",
+     "base": "racine عمل, forme de base عَمِلَ",
+     "analyse": "conjonction wa- + verbe à l’accompli, forme I, 3e personne masculin pluriel",
+     "sens": "et ont accompli"
+    },
+    {
+     "forme": "ٱلصَّـٰلِحَـٰتِ",
+     "base": "racine صلح, forme de base صالِحَة",
+     "analyse": "article al- + participe actif, féminin pluriel, génitif",
+     "sens": "les actions bonnes"
+    },
+    {
+     "forme": "سَوَآءً",
+     "base": "racine سوي, forme de base سَواء",
+     "analyse": "nom, masculin, indéterminé, accusatif",
+     "sens": "de même, à égalité"
+    },
+    {
+     "forme": "مَّحْيَاهُمْ",
+     "base": "racine حيي, forme de base مَحْيا",
+     "analyse": "nom, masculin, nominatif + pronom suffixe, 3e personne masculin pluriel",
+     "sens": "leur vie"
+    },
+    {
+     "forme": "وَمَمَاتُهُمْ",
+     "base": "racine موت, forme de base مَمات",
+     "analyse": "conjonction wa- + nom, masculin, nominatif + pronom suffixe, 3e personne masculin pluriel",
+     "sens": "et leur mort"
+    },
+    {
+     "forme": "سَآءَ",
+     "base": "racine سوأ, forme de base ساءَ",
+     "analyse": "verbe à l’accompli, forme I, 3e personne masculin singulier",
+     "sens": "mauvais est"
+    },
+    {
+     "forme": "مَا",
+     "base": "forme de base ما",
+     "analyse": "pronom relatif",
+     "sens": "ce que"
+    },
+    {
+     "forme": "يَحْكُمُونَ",
+     "base": "racine حكم, forme de base حَكَمَ",
+     "analyse": "verbe à l’inaccompli, forme I, 3e personne masculin pluriel",
+     "sens": "ils jugent"
+    },
+    {
+     "forme": "وَخَلَقَ",
+     "base": "racine خلق, forme de base خَلَقَ",
+     "analyse": "conjonction wa- + verbe à l’accompli, forme I, 3e personne masculin singulier",
+     "sens": "et a créé"
+    },
+    {
+     "forme": "ٱللَّهُ",
+     "base": "racine أله, forme de base اللَّه",
+     "analyse": "nom propre, nominatif",
+     "sens": "Dieu"
+    },
+    {
+     "forme": "ٱلسَّمَـٰوَٰتِ",
+     "base": "racine سمو, forme de base سَماء",
+     "analyse": "article al- + nom, féminin pluriel, accusatif",
+     "sens": "les cieux"
+    },
+    {
+     "forme": "وَٱلْأَرْضَ",
+     "base": "racine أرض, forme de base أَرْض",
+     "analyse": "conjonction wa- + article al- + nom, féminin, accusatif",
+     "sens": "et la terre"
+    },
+    {
+     "forme": "بِٱلْحَقِّ",
+     "base": "racine حقق, forme de base حَقّ",
+     "analyse": "préposition bi- + article al- + nom, masculin, génitif",
+     "sens": "avec la vérité, avec le droit"
+    },
+    {
+     "forme": "وَلِتُجْزَىٰ",
+     "base": "racine جزي, forme de base جَزَى",
+     "analyse": "conjonction wa- + li- de but + verbe à l’inaccompli, forme I, passif, 3e personne féminin singulier, subjonctif",
+     "sens": "et pour que soit payée, rétribuée"
+    },
+    {
+     "forme": "كُلُّ",
+     "base": "racine كلل, forme de base كُلّ",
+     "analyse": "nom, masculin, nominatif",
+     "sens": "chaque"
+    },
+    {
+     "forme": "نَفْسٍۭ",
+     "base": "racine نفس, forme de base نَفْس",
+     "analyse": "nom, féminin singulier, indéterminé, génitif",
+     "sens": "âme, personne"
+    },
+    {
+     "forme": "بِمَا",
+     "base": "forme de base ما",
+     "analyse": "préposition bi- + pronom relatif",
+     "sens": "de ce que"
+    },
+    {
+     "forme": "كَسَبَتْ",
+     "base": "racine كسب, forme de base كَسَبَ",
+     "analyse": "verbe à l’accompli, forme I, 3e personne féminin singulier",
+     "sens": "elle a acquis"
+    },
+    {
+     "forme": "وَهُمْ",
+     "base": "forme de base وَهُمْ",
+     "analyse": "conjonction wa- + pronom, 3e personne masculin pluriel",
+     "sens": "et eux"
+    },
+    {
+     "forme": "لَا",
+     "base": "forme de base لا",
+     "analyse": "particule de négation",
+     "sens": "ne pas"
+    },
+    {
+     "forme": "يُظْلَمُونَ",
+     "base": "racine ظلم, forme de base ظَلَمَ",
+     "analyse": "verbe à l’inaccompli, forme I, passif, 3e personne masculin pluriel",
+     "sens": "sont lésés, traités injustement"
+    }
+   ],
+   "litterale": "Ou bien ceux qui ont commis les mauvaises actions pensent-ils que nous les ferons comme ceux qui ont cru et accompli les actions bonnes, leur vie et leur mort étant de même ? Mauvais est ce qu’ils jugent. Et Dieu a créé les cieux et la terre avec la vérité, et pour que chaque âme soit payée de ce qu’elle a acquis ; et ils ne seront pas lésés.",
+   "lisible": "Ceux qui font le mal pensent-ils que nous les traiterons comme ceux qui ont cru et fait le bien, dans leur vie et dans leur mort ? Quel mauvais jugement ! Dieu a créé les cieux et la terre selon la vérité, et pour que chacun soit payé de ce qu’il a fait. Personne ne sera traité injustement.",
+   "choix": [
+    {
+     "mot": "bi-l-ḥaqq",
+     "sens_possibles": "avec la vérité ; avec le droit, la justice ; pour de bon, pas pour jouer",
+     "retenu": "avec la vérité",
+     "raison": "Sens premier du mot. La suite, qui parle de rétribution, tire vers « la justice » : les deux idées sont dans le mot arabe."
+    },
+    {
+     "mot": "sawāʾan / sawāʾun",
+     "sens_possibles": "voir les variantes",
+     "retenu": "sawāʾan",
+     "raison": "C’est la lecture du texte comparé ; le manuscrit ne permet pas de choisir."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Hamidullah révisé à Médine ; A. J. Arberry, 1955",
+    "constat": "accord",
+    "note": "Arberry : « equal their living and their dying » ; Hamidullah : « dans leur vie et dans leur mort ». Même sens."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "Texte ancien entier, lu sur la photo, mots courants, accord des traductions.",
+   "entrees": [
+    "O-023",
+    "O-074",
+    "O-022"
+   ],
+   "effet": "Le verset pose trois idées : le mal et le bien ne sont pas traités de même, chacun répond de ce que lui-même a fait, et personne n’est lésé. Une faute héritée, visée par O-022, ne trouve donc pas d’appui ici. Mais le verset rend O-023 plus pressante pour lui aussi : si chacun reçoit seulement ce qu’il a acquis, sans injustice, il faut expliquer une peine sans fin pour une faute finie. Le verset ne parle pas de la durée de la peine. Pour O-074, il affirme la justice sans parler du pardon.",
+   "sources": [
+    "S-2176",
+    "S-2177",
+    "S-431",
+    "S-580",
+    "S-2132",
+    "S-2181",
+    "S-2184",
+    "S-2192",
+    "S-2193"
+   ]
+  },
+  {
+   "id": "L-045",
+   "reference": "Coran 51,47",
+   "tradition": "islam",
+   "langue": "arabe",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Paris, BnF, Arabe 331, feuillet 45 recto, lignes 4 et 5",
+    "type": "manuscrit",
+    "date": "VIIe ou VIIIe siècle ; parchemin de deux feuillets du même livre (Leyde Or. 14.545b et c) : 652-763",
+    "methode_date": "écriture, et carbone 14 (95,4 %) mesuré sur les feuillets de Leyde, pas sur ceux de Paris. Date du parchemin, pas de l’encre",
+    "acces": "https://corpuscoranicum.de/en/manuscripts/32/page/45r",
+    "lu": "Les cinq mots, sur la transcription et sur la photo.",
+    "restitue": "Rien. Un manuscrit au parchemin plus ancien, Sanaa DAM 01-29.1 (633-665), porte aussi ce verset, mais les deux mots décisifs y sont illisibles."
+   },
+   "texte": "(51,47) والسما بنٮنها ٮاٮٮد وانا لموسعوں",
+   "translitteration": "wa-s-samāʾa banaināhā bi-ʾaidin wa-ʾinnā la-mūsiʿūna",
+   "edition": {
+    "nom": "Tanzil 1.1 (texte de Médine, lecture de Hafs), fichier XML du corpus C-06",
+    "difference": "Aucune différence de lettres : même orthographe avec deux y dans « bi-ʾaydin ».",
+    "texte": "(51,47) وَٱلسَّمَآءَ بَنَيْنَـٰهَا بِأَيْي۟دٍ وَإِنَّا لَمُوسِعُونَ"
+   },
+   "variantes": [
+    {
+     "temoin": "Saint-Pétersbourg E-20, f. 72r (660-800 selon Corpus Coranicum)",
+     "lecture": "« bʾyd » avec un seul y, puis « lmwsʿwn »",
+     "effet": "Orthographe seulement.",
+     "sources": [
+      "S-2176"
+     ]
+    },
+    {
+     "temoin": "Lectures recensées par Corpus Coranicum",
+     "lecture": "Aucune variante pour ce verset",
+     "effet": "La difficulté vient du sens, pas du texte.",
+     "sources": [
+      "S-2177"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "وَٱلسَّمَآءَ",
+     "base": "racine سمو, forme de base سَماء",
+     "analyse": "conjonction wa- + article al- + nom, féminin, accusatif",
+     "sens": "et le ciel"
+    },
+    {
+     "forme": "بَنَيْنَـٰهَا",
+     "base": "racine بني, forme de base بَنَى",
+     "analyse": "verbe à l’accompli, forme I, 1re personne pluriel + pronom suffixe, 3e personne féminin singulier",
+     "sens": "nous l’avons bâti"
+    },
+    {
+     "forme": "بِأَيْي۟دٍ",
+     "base": "racine أيد, forme de base أَيْد",
+     "analyse": "préposition bi- + nom, masculin singulier, indéterminé, génitif",
+     "sens": "avec force (ʾayd) ; moins probable : avec des mains"
+    },
+    {
+     "forme": "وَإِنَّا",
+     "base": "forme de base إِنّ",
+     "analyse": "conjonction wa- + particule assertive (accusatif) + pronom suffixe, 1re personne pluriel",
+     "sens": "et certes nous"
+    },
+    {
+     "forme": "لَمُوسِعُونَ",
+     "base": "racine وسع, forme de base مُوسِع",
+     "analyse": "la- d’insistance + participe actif, forme IV, masculin pluriel, nominatif",
+     "sens": "sommes larges, riches, puissants ; ou : ceux qui rendent vaste"
+    }
+   ],
+   "litterale": "Et le ciel, nous l’avons bâti avec force, et certes nous sommes mūsiʿūn [ceux qui ont l’ampleur, la puissance ; ou : ceux qui rendent vaste].",
+   "lisible": "Le ciel, nous l’avons bâti avec force, et c’est nous qui en avons l’ample puissance [ou : c’est nous qui l’avons fait vaste].",
+   "choix": [
+    {
+     "mot": "mūsiʿūn",
+     "sens_possibles": "1. « riches, larges, puissants » : ceux qui ont de l’ampleur ; 2. « ceux qui rendent vaste » : nous l’avons fait vaste ; 3. « nous étendons sans cesse » : lecture moderne",
+     "retenu": "1 et 2 gardés tous les deux",
+     "raison": "Pour 1 : le mot n’a qu’un autre emploi dans le Coran, en 2,236, où il veut dire « l’homme aisé » ; Tabari et al-Ǧawharī (mort en 1003) l’expliquent ainsi. Pour 2 : Ibn Zayd, cité par Tabari, « il l’a faite vaste », et le Lisān al-ʿArab. Rien dans ces sources ne va jusqu’à 3 : le participe peut se traduire au présent, mais « sans cesse » n’est écrit nulle part."
+    },
+    {
+     "mot": "ʾayd",
+     "sens_possibles": "force ; mains",
+     "retenu": "force",
+     "raison": "Tabari ne rapporte que ce sens, sous six autorités, et la racine ʾ-y-d veut dire « être fort » (Lane ; Coran 38,17)."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Hamidullah révisé à Médine ; A. J. Arberry, 1955 ; Savary, 1783",
+    "constat": "divergence",
+    "note": "Hamidullah révisé : « Nous l’étendons [constamment] dans l’immensité ». Le mot « constamment » est un ajout, mis entre crochets par l’édition. Arberry : « We extend it wide ». Savary, bien avant l’astronomie moderne : « nous avons étendu leur voûte immense ». L’idée d’étendre est donc ancienne, celle d’une extension qui continue ne l’est pas."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte sûr, lu sur la photo. Le mot décisif a deux sens attestés, et le verset ne permet pas de trancher.",
+   "entrees": [
+    "P-026",
+    "P-049"
+   ],
+   "effet": "Le verset est cité comme une annonce de l’expansion de l’univers. Il faut pour cela choisir le sens 2, puis ajouter « sans cesse ». Tabari explique le mot par la richesse et la puissance, et donne « il l’a faite vaste » comme un autre avis. Dans l’autre sens, dire que « étendre » a été inventé après la découverte de l’expansion est faux : Savary l’écrit en 1783 et le Lisān le connaît. Résultat : mot ambigu, donc pas de preuve. P-026 ne gagne ni ne perd rien, et la méthode critiquée en P-049 (choisir après coup le sens moderne) se retrouve ici.",
+   "sources": [
+    "S-2176",
+    "S-2177",
+    "S-2178",
+    "S-2132",
+    "S-2181",
+    "S-2182",
+    "S-2183",
+    "S-2184",
+    "S-2192",
+    "S-2193",
+    "S-2194"
+   ]
+  },
+  {
+   "id": "L-046",
+   "reference": "Coran 52,35-36",
+   "tradition": "islam",
+   "langue": "arabe",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Paris, BnF, Arabe 331, feuillet 46 recto",
+    "type": "manuscrit",
+    "date": "VIIe ou VIIIe siècle ; parchemin de deux feuillets du même livre (Leyde Or. 14.545b et c) : 652-763",
+    "methode_date": "écriture, et carbone 14 (95,4 %) mesuré sur les feuillets de Leyde, pas sur ceux de Paris. Date du parchemin, pas de l’encre",
+    "acces": "https://corpuscoranicum.de/en/manuscripts/32/page/46r",
+    "lu": "Les deux versets en entier, sur la transcription et sur la photo.",
+    "restitue": "Rien."
+   },
+   "texte": "(52,35) ام خلڥوا من غٮر شے ام هم الحلڥوں (52,36) ام حلٯوا السموت والارض بل لا ٮوٯنوں",
+   "translitteration": "(52,35) ʾam ḫuliqū min ġairi šaiʾin ʾam humu l-ḫāliqūna (52,36) ʾam ḫalaqu s-samāwāti wa-l-ʾarḍa bal lā yūqinūna",
+   "edition": {
+    "nom": "Tanzil 1.1 (texte de Médine, lecture de Hafs), fichier XML du corpus C-06",
+    "difference": "Aucune différence qui change le sens.",
+    "texte": "(52,35) أَمْ خُلِقُوا۟ مِنْ غَيْرِ شَىْءٍ أَمْ هُمُ ٱلْخَـٰلِقُونَ (52,36) أَمْ خَلَقُوا۟ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ ۚ بَل لَّا يُوقِنُونَ"
+   },
+   "variantes": [
+    {
+     "temoin": "Lectures recensées par Corpus Coranicum",
+     "lecture": "Aucune variante pour ces deux versets",
+     "effet": "La difficulté vient du sens, pas du texte.",
+     "sources": [
+      "S-2177"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "أَمْ",
+     "base": "forme de base أَم",
+     "analyse": "conjonction",
+     "sens": "ou bien"
+    },
+    {
+     "forme": "خُلِقُوا۟",
+     "base": "racine خلق, forme de base خَلَقَ",
+     "analyse": "verbe à l’accompli, forme I, passif, 3e personne masculin pluriel",
+     "sens": "ont-ils été créés"
+    },
+    {
+     "forme": "مِنْ",
+     "base": "forme de base مِن",
+     "analyse": "préposition",
+     "sens": "de, à partir de ; par ; à cause de"
+    },
+    {
+     "forme": "غَيْرِ",
+     "base": "racine غير, forme de base غَيْر",
+     "analyse": "nom, masculin, génitif",
+     "sens": "autre que, sans"
+    },
+    {
+     "forme": "شَىْءٍ",
+     "base": "racine شيأ, forme de base شَىْء",
+     "analyse": "nom, masculin, indéterminé, génitif",
+     "sens": "chose"
+    },
+    {
+     "forme": "أَمْ",
+     "base": "forme de base أَم",
+     "analyse": "conjonction",
+     "sens": "ou bien"
+    },
+    {
+     "forme": "هُمُ",
+     "base": "forme de base هُمُ",
+     "analyse": "pronom, 3e personne masculin pluriel",
+     "sens": "sont-ils, eux"
+    },
+    {
+     "forme": "ٱلْخَـٰلِقُونَ",
+     "base": "racine خلق, forme de base خالِق",
+     "analyse": "article al- + participe actif, masculin pluriel, nominatif",
+     "sens": "ceux qui créent, les créateurs"
+    },
+    {
+     "forme": "أَمْ",
+     "base": "forme de base أَم",
+     "analyse": "conjonction",
+     "sens": "ou bien"
+    },
+    {
+     "forme": "خَلَقُوا۟",
+     "base": "racine خلق, forme de base خَلَقَ",
+     "analyse": "verbe à l’accompli, forme I, 3e personne masculin pluriel",
+     "sens": "ont-ils créé"
+    },
+    {
+     "forme": "ٱلسَّمَـٰوَٰتِ",
+     "base": "racine سمو, forme de base سَماء",
+     "analyse": "article al- + nom, féminin pluriel, accusatif",
+     "sens": "les cieux"
+    },
+    {
+     "forme": "وَٱلْأَرْضَ",
+     "base": "racine أرض, forme de base أَرْض",
+     "analyse": "conjonction wa- + article al- + nom, féminin, accusatif",
+     "sens": "et la terre"
+    },
+    {
+     "forme": "بَل",
+     "base": "forme de base بَل",
+     "analyse": "particule de rectification « bien plutôt »",
+     "sens": "non, mais plutôt"
+    },
+    {
+     "forme": "لَّا",
+     "base": "forme de base لا",
+     "analyse": "particule de négation",
+     "sens": "ne pas"
+    },
+    {
+     "forme": "يُوقِنُونَ",
+     "base": "racine يقن, forme de base أَيْقَنَ",
+     "analyse": "verbe à l’inaccompli, forme IV, 3e personne masculin pluriel",
+     "sens": "ils ont de certitude"
+    }
+   ],
+   "litterale": "Ou bien ont-ils été créés de sans-chose [de rien ; sans rien], ou bien sont-ils, eux, les créateurs ? Ou bien ont-ils créé les cieux et la terre ? Non : ils n’ont pas de certitude.",
+   "lisible": "Ont-ils été créés à partir de rien ? Ou bien sont-ils eux-mêmes les créateurs ? Ont-ils créé les cieux et la terre ? Non, mais ils n’ont pas de certitude.",
+   "choix": [
+    {
+     "mot": "min ġayri šayʾ",
+     "sens_possibles": "1. à partir de rien ; 2. sans rien, c’est-à-dire sans auteur, sans origine ; 3. pour rien, sans but",
+     "retenu": "à partir de rien",
+     "raison": "Sens le plus direct de « min ». Tabari comprend autrement : « sans père ni mère », comme des choses inertes, et cite aussi « pour rien ». Le deuxième sens est celui qu’il faut à l’argument du créateur ; il est possible, pas écrit."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Hamidullah révisé à Médine ; A. J. Arberry, 1955 ; Savary, 1783",
+    "constat": "accord",
+    "note": "Arberry : « created out of nothing » ; Hamidullah : « à partir de rien » ; Savary : « tirés du néant », puis « Se sont-ils créés eux-mêmes ? », où il ajoute « eux-mêmes »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte sûr et entier. L’expression clé a trois sens attestés.",
+   "entrees": [
+    "P-008",
+    "O-078"
+   ],
+   "effet": "Ces versets ont la forme d’un argument : ni venus de rien, ni créés par eux-mêmes, donc un créateur, que le texte laisse deviner. C’est proche de P-008. Trois limites : le verset 35 parle des hommes, pas de l’univers entier ; il pose des questions, il ne prouve pas que « rien ne vient de rien » ; et la réponse « l’univers a toujours existé » n’y est pas examinée. Pour O-078, le texte ne dit rien d’un vide quantique. Il montre que la question est ancienne, pas que la réponse est juste.",
+   "sources": [
+    "S-2176",
+    "S-2177",
+    "S-2178",
+    "S-2132",
+    "S-2181",
+    "S-2184",
+    "S-2192",
+    "S-2193",
+    "S-2194"
+   ]
+  },
+  {
+   "id": "L-047",
+   "reference": "Coran 112,1-4",
+   "tradition": "islam",
+   "langue": "arabe",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Grand codex du Caire (Bibliothèque centrale des manuscrits islamiques), feuillet 1103 recto",
+    "type": "manuscrit",
+    "date": "VIIIe siècle (700-800 selon Corpus Coranicum)",
+    "methode_date": "écriture et ornements seulement ; la notice dit que ce feuillet a été repassé à l’encre. Mais la même sourate est citée à Jérusalem en 72 de l’hégire (691-692), date écrite dans l’inscription",
+    "acces": "https://corpuscoranicum.de/en/manuscripts/170/page/1103r",
+    "lu": "Toute la sourate, lue sur la photo : aucune transcription n’est en ligne pour cette page.",
+    "restitue": "Rien."
+   },
+   "texte": "(112,1) قل هو الله احد (112,2) الله الصمد (112,3) لم يلد ولم يولد (112,4) ولم يكن له كفوا احد [écrit ici avec les points modernes]",
+   "translitteration": "(112,1) qul huwa llāhu ʾaḥadun-i (112,2) llāhu ṣ-ṣamadu (112,3) lam yalid wa-lam yūlad (112,4) wa-lam yakun lahū kufuwan ʾaḥadun",
+   "edition": {
+    "nom": "Tanzil 1.1 (texte de Médine, lecture de Hafs), fichier XML du corpus C-06",
+    "difference": "Aucune différence de lettres.",
+    "texte": "(112,1) قُلْ هُوَ ٱللَّهُ أَحَدٌ (112,2) ٱللَّهُ ٱلصَّمَدُ (112,3) لَمْ يَلِدْ وَلَمْ يُولَدْ (112,4) وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ"
+   },
+   "variantes": [
+    {
+     "temoin": "Dôme du Rocher, Jérusalem, mosaïque extérieure, côté sud, 72 de l’hégire (691-692)",
+     "lecture": "La sourate 112 entière, entre deux professions de foi ; vue ici en traduction et en description, pas sur une photo",
+     "effet": "Le plus ancien témoin daté par son propre texte. Il montre l’usage public de la sourate, à Jérusalem, dans un décor qui parle aussi de Jésus.",
+     "sources": [
+      "S-2189",
+      "S-2190"
+     ]
+    },
+    {
+     "temoin": "Dinar d’or d’Abd al-Malik, 77 de l’hégire (696-697)",
+     "lecture": "« Allāhu ʾaḥad Allāhu al-ṣamad lam yalid wa-lam yūlad »",
+     "effet": "Même texte, sans « Dis : il est » ni le dernier verset.",
+     "sources": [
+      "S-2191"
+     ]
+    },
+    {
+     "temoin": "Ibn Masʿūd et d’autres, d’après des auteurs du Xe au XIIe siècle",
+     "lecture": "sans « qul » (Dis), ou « al-wāḥid » au lieu de « ʾaḥad »",
+     "effet": "Même sens : Dieu est un. Aucun manuscrit de cette forme n’a été vu ici.",
+     "sources": [
+      "S-2177"
+     ]
+    },
+    {
+     "temoin": "BnF Arabe 5122, f. 299v-300r (VIIIe siècle, d’après l’écriture)",
+     "lecture": "Même texte, lu sur la photo",
+     "effet": "Confirme le témoin.",
+     "sources": [
+      "S-2176"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "قُلْ",
+     "base": "racine قول, forme de base قالَ",
+     "analyse": "verbe à l’impératif, forme I, 2e personne masculin singulier",
+     "sens": "dis"
+    },
+    {
+     "forme": "هُوَ",
+     "base": "forme de base هُوَ",
+     "analyse": "pronom, 3e personne masculin singulier",
+     "sens": "lui, il est ; ou : voici ce qui est"
+    },
+    {
+     "forme": "ٱللَّهُ",
+     "base": "racine أله, forme de base اللَّه",
+     "analyse": "nom propre, nominatif",
+     "sens": "Dieu"
+    },
+    {
+     "forme": "أَحَدٌ",
+     "base": "racine أحد, forme de base أَحَد",
+     "analyse": "nom, masculin, indéterminé, nominatif",
+     "sens": "un, unique"
+    },
+    {
+     "forme": "ٱللَّهُ",
+     "base": "racine أله, forme de base اللَّه",
+     "analyse": "nom propre, nominatif",
+     "sens": "Dieu"
+    },
+    {
+     "forme": "ٱلصَّمَدُ",
+     "base": "racine صمد, forme de base صَمَد",
+     "analyse": "article al- + nom, masculin singulier, nominatif",
+     "sens": "celui vers qui on se tourne, le maître au-dessus de tous ; ou : le plein, sans creux ; ou : celui qui demeure"
+    },
+    {
+     "forme": "لَمْ",
+     "base": "forme de base لَم",
+     "analyse": "particule de négation",
+     "sens": "ne pas"
+    },
+    {
+     "forme": "يَلِدْ",
+     "base": "racine ولد, forme de base وَلَدَ",
+     "analyse": "verbe à l’inaccompli, forme I, 3e personne masculin singulier, apocopé",
+     "sens": "il a engendré"
+    },
+    {
+     "forme": "وَلَمْ",
+     "base": "forme de base لَم",
+     "analyse": "conjonction wa- + particule de négation",
+     "sens": "et ne pas"
+    },
+    {
+     "forme": "يُولَدْ",
+     "base": "racine ولد, forme de base وَلَدَ",
+     "analyse": "verbe à l’inaccompli, forme I, passif, 3e personne masculin singulier, apocopé",
+     "sens": "il a été engendré"
+    },
+    {
+     "forme": "وَلَمْ",
+     "base": "forme de base لَم",
+     "analyse": "conjonction wa- + particule de négation",
+     "sens": "et ne pas"
+    },
+    {
+     "forme": "يَكُن",
+     "base": "racine كون, forme de base كانَ",
+     "analyse": "verbe à l’inaccompli, forme I, 3e personne masculin singulier, apocopé",
+     "sens": "est, a été"
+    },
+    {
+     "forme": "لَّهُۥ",
+     "base": "forme de base لَّهُۥ",
+     "analyse": "préposition li- + pronom, 3e personne masculin singulier",
+     "sens": "à lui"
+    },
+    {
+     "forme": "كُفُوًا",
+     "base": "racine كفأ, forme de base كُفُو",
+     "analyse": "nom, masculin, indéterminé, accusatif",
+     "sens": "égal, pareil"
+    },
+    {
+     "forme": "أَحَدٌۢ",
+     "base": "racine أحد, forme de base أَحَد",
+     "analyse": "nom, masculin, indéterminé, nominatif",
+     "sens": "un seul, personne"
+    }
+   ],
+   "litterale": "Dis : Il est Dieu, un. Dieu, le ṣamad [celui vers qui on se tourne ; le plein]. Il n’a pas engendré et il n’a pas été engendré. Et pas un n’a été son égal.",
+   "lisible": "Dis : Il est Dieu, il est un. Dieu, le maître vers qui tous se tournent. Il n’a pas engendré et n’a pas été engendré. Et personne n’est son égal.",
+   "choix": [
+    {
+     "mot": "al-ṣamad",
+     "sens_possibles": "le maître vers qui on se tourne et au-dessus de qui il n’y a personne ; le plein, celui qui n’a pas de creux, qui ne mange ni ne boit ; celui qui demeure toujours ; celui qui n’engendre pas et n’est pas engendré",
+     "retenu": "le maître vers qui on se tourne",
+     "raison": "Mot unique dans le Coran. Tabari rapporte tous ces sens et préfère celui-ci, parce que les Arabes appelaient ainsi leurs chefs. Mais « sans creux » est l’explication la plus répétée sous le nom des premiers commentateurs. Le sens d’origine n’est pas sûr."
+    },
+    {
+     "mot": "ʾaḥad",
+     "sens_possibles": "un ; unique, sans second ni parties",
+     "retenu": "un",
+     "raison": "C’est le mot ordinaire pour « un ». « Sans parties » précise plus que lui."
+    },
+    {
+     "mot": "lam yalid",
+     "sens_possibles": "engendrer au sens de la naissance ; toute idée d’un fils de Dieu",
+     "retenu": "engendrer",
+     "raison": "C’est le verbe ordinaire de la naissance. Le texte ne dit pas qui il vise : selon Tabari, des polythéistes avaient demandé la parenté de Dieu."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Hamidullah révisé à Médine ; A. J. Arberry, 1955 ; Savary, 1783",
+    "constat": "nuance",
+    "note": "Accord partout, sauf ṣamad : Arberry « the Everlasting Refuge », Hamidullah révisé « Le Seul à être imploré pour ce que nous désirons », Savary « Il est éternel ». Trois sens différents pour un mot."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte sûr, court, attesté dès 691-692. Un mot sur quinze, ṣamad, garde un sens incertain.",
+   "entrees": [
+    "O-070",
+    "O-149",
+    "O-032"
+   ],
+   "effet": "La sourate affirme un Dieu un, sans fils, sans égal. Elle contredit la foi chrétienne si « engendrer » couvre aussi la naissance éternelle du Fils (O-032). Mais elle ne réfute pas O-070 ni la Trinité par un raisonnement : elle affirme. Des chrétiens peuvent répondre qu’ils nient eux aussi un engendrement charnel. Le texte ne nomme ni les chrétiens ni la Trinité. Pour O-149, il est sans effet : ce que dit la Bible se juge dans la Bible.",
+   "sources": [
+    "S-2176",
+    "S-2177",
+    "S-2189",
+    "S-2190",
+    "S-2191",
+    "S-2132",
+    "S-2181",
+    "S-2182",
+    "S-2184",
+    "S-2192",
+    "S-2193",
+    "S-2194"
+   ]
+  },
+  {
+   "id": "L-048",
+   "reference": "Coran 4,34",
+   "tradition": "islam",
+   "langue": "arabe",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Sanaa, Maison des manuscrits, DAM 01-29.1, feuillet 5 recto",
+    "type": "manuscrit",
+    "date": "VIIe siècle ; parchemin de 633 à 665",
+    "methode_date": "carbone 14 (95,4 %) sur d’autres feuillets du même livre (7/8 et 13) : date du parchemin, pas de l’encre. Corpus Coranicum écrit seulement : avant 750",
+    "acces": "https://corpuscoranicum.de/en/manuscripts/173/page/5r",
+    "lu": "Tout le verset, d’après la transcription ; aucune image n’est en ligne. Quelques lettres sont dites peu lisibles, dont une dans « wa-ḍribūhunna ».",
+    "restitue": "Rien. Les lettres entre parenthèses sont peu lisibles, et données d’après le texte imprimé."
+   },
+   "texte": "(4,34) الرحٮل ٯومو(ں) على النسا بما فضل الله بعضهم على ٮعص وبما انڡٯوا مں امول(هم) ڡالصلحت ٯنتت حڡطت للغٮٮ بما حڡط الله والٮى تحفوں (ٮ)شوز(ه)ں فعظوهں وا(ه)حروهں ڡے المضحع واصرٮ(و)هں ڡاں اطعنكم ڡلا تبغوا علٮهں سبٮلا اں الله كاں علٮا كبٮرا",
+   "translitteration": "r-riǧālu qawwāmūna ʿala n-nisāʾi bi-mā faḍḍala llāhu baʿḍahum ʿalā baʿḍin wa-bi-mā ʾanfaqū min ʾamwālihim fa-ṣ-ṣāliḥātu qānitātun ḥāfiẓātun li-l-ġaibi bi-mā ḥafiẓa llāhu wa-llātī taḫāfūna nušūzahunna fa-ʿiẓūhunna wa-hǧurūhunna fi l-maḍāǧiʿi wa-ḍribūhunna fa-ʾin ʾaṭaʿnakum fa-lā tabġū ʿalaihinna sabīlan ʾinna llāha kāna ʿaliyyan kabīran",
+   "edition": {
+    "nom": "Tanzil 1.1 (texte de Médine, lecture de Hafs), fichier XML du corpus C-06",
+    "difference": "Orthographe seulement : « al-riǧāl » y est écrit avec un y à la place de l’alif, et plusieurs ā ne sont pas notés.",
+    "texte": "(4,34) ٱلرِّجَالُ قَوَّٰمُونَ عَلَى ٱلنِّسَآءِ بِمَا فَضَّلَ ٱللَّهُ بَعْضَهُمْ عَلَىٰ بَعْضٍ وَبِمَآ أَنفَقُوا۟ مِنْ أَمْوَٰلِهِمْ ۚ فَٱلصَّـٰلِحَـٰتُ قَـٰنِتَـٰتٌ حَـٰفِظَـٰتٌ لِّلْغَيْبِ بِمَا حَفِظَ ٱللَّهُ ۚ وَٱلَّـٰتِى تَخَافُونَ نُشُوزَهُنَّ فَعِظُوهُنَّ وَٱهْجُرُوهُنَّ فِى ٱلْمَضَاجِعِ وَٱضْرِبُوهُنَّ ۖ فَإِنْ أَطَعْنَكُمْ فَلَا تَبْغُوا۟ عَلَيْهِنَّ سَبِيلًا ۗ إِنَّ ٱللَّهَ كَانَ عَلِيًّا كَبِيرًا"
+   },
+   "variantes": [
+    {
+     "temoin": "BnF Arabe 328a, f. 12v (Codex Parisino-petropolitanus) ; Marcel 17, f. 13r (avant 700, d’après l’écriture)",
+     "lecture": "Même texte, avec « wʾḍrbwhn » bien lisible",
+     "effet": "Trois copies anciennes ont la phrase clé.",
+     "sources": [
+      "S-2176"
+     ]
+    },
+    {
+     "temoin": "Abū Ǧaʿfar, lecteur de Médine",
+     "lecture": "« bi-mā ḥafiẓa llāha », Dieu à l’accusatif",
+     "effet": "« Parce qu’elles ont gardé Dieu », c’est-à-dire sa règle, au lieu de « par ce que Dieu a gardé ».",
+     "sources": [
+      "S-2177"
+     ]
+    },
+    {
+     "temoin": "Ibn Masʿūd, d’après Tabari",
+     "lecture": "ajout : « … alors faites-leur du bien »",
+     "effet": "Adoucit la phrase sur les femmes vertueuses. Ne touche pas « wa-ḍribūhunna ».",
+     "sources": [
+      "S-2177"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ٱلرِّجَالُ",
+     "base": "racine رجل, forme de base رَجُل",
+     "analyse": "article al- + nom, masculin pluriel, nominatif",
+     "sens": "les hommes"
+    },
+    {
+     "forme": "قَوَّٰمُونَ",
+     "base": "racine قوم, forme de base قَوّام",
+     "analyse": "nom, masculin pluriel, nominatif",
+     "sens": "ceux qui se tiennent sur, qui ont la charge et l’autorité"
+    },
+    {
+     "forme": "عَلَى",
+     "base": "forme de base عَلَى",
+     "analyse": "préposition",
+     "sens": "sur"
+    },
+    {
+     "forme": "ٱلنِّسَآءِ",
+     "base": "racine نسو, forme de base نِساء",
+     "analyse": "article al- + nom, féminin pluriel, génitif",
+     "sens": "les femmes"
+    },
+    {
+     "forme": "بِمَا",
+     "base": "forme de base ما",
+     "analyse": "préposition bi- + particule de subordination",
+     "sens": "par ce que"
+    },
+    {
+     "forme": "فَضَّلَ",
+     "base": "racine فضل, forme de base فَضَّلَ",
+     "analyse": "verbe à l’accompli, forme II, 3e personne masculin singulier",
+     "sens": "a favorisé"
+    },
+    {
+     "forme": "ٱللَّهُ",
+     "base": "racine أله, forme de base اللَّه",
+     "analyse": "nom propre, nominatif",
+     "sens": "Dieu"
+    },
+    {
+     "forme": "بَعْضَهُمْ",
+     "base": "racine بعض, forme de base بَعْض",
+     "analyse": "nom, masculin, accusatif + pronom suffixe, 3e personne masculin pluriel",
+     "sens": "certains d’entre eux"
+    },
+    {
+     "forme": "عَلَىٰ",
+     "base": "forme de base عَلَى",
+     "analyse": "préposition",
+     "sens": "sur"
+    },
+    {
+     "forme": "بَعْضٍ",
+     "base": "racine بعض, forme de base بَعْض",
+     "analyse": "nom, masculin, indéterminé, génitif",
+     "sens": "d’autres"
+    },
+    {
+     "forme": "وَبِمَآ",
+     "base": "forme de base ما",
+     "analyse": "conjonction wa- + préposition bi- + particule de subordination",
+     "sens": "et par ce que"
+    },
+    {
+     "forme": "أَنفَقُوا۟",
+     "base": "racine نفق, forme de base أَنفَقَ",
+     "analyse": "verbe à l’accompli, forme IV, 3e personne masculin pluriel",
+     "sens": "ils ont dépensé"
+    },
+    {
+     "forme": "مِنْ",
+     "base": "forme de base مِن",
+     "analyse": "préposition",
+     "sens": "de"
+    },
+    {
+     "forme": "أَمْوَٰلِهِمْ",
+     "base": "racine مول, forme de base مال",
+     "analyse": "nom, masculin pluriel, génitif + pronom suffixe, 3e personne masculin pluriel",
+     "sens": "leurs biens"
+    },
+    {
+     "forme": "فَٱلصَّـٰلِحَـٰتُ",
+     "base": "racine صلح, forme de base صالِحَة",
+     "analyse": "particule fa- + article al- + participe actif, féminin pluriel, nominatif",
+     "sens": "alors les vertueuses"
+    },
+    {
+     "forme": "قَـٰنِتَـٰتٌ",
+     "base": "racine قنت, forme de base قانِتَة",
+     "analyse": "participe actif, féminin pluriel, indéterminé, nominatif",
+     "sens": "pieuses, obéissantes"
+    },
+    {
+     "forme": "حَـٰفِظَـٰتٌ",
+     "base": "racine حفظ, forme de base حافِظَة",
+     "analyse": "participe actif, féminin pluriel, indéterminé, nominatif",
+     "sens": "gardiennes"
+    },
+    {
+     "forme": "لِّلْغَيْبِ",
+     "base": "racine غيب, forme de base غَيْب",
+     "analyse": "préposition li- + article al- + nom, masculin, génitif",
+     "sens": "de ce qui est caché, de l’absence"
+    },
+    {
+     "forme": "بِمَا",
+     "base": "forme de base ما",
+     "analyse": "préposition bi- + pronom relatif",
+     "sens": "par ce que"
+    },
+    {
+     "forme": "حَفِظَ",
+     "base": "racine حفظ, forme de base حَفِظَ",
+     "analyse": "verbe à l’accompli, forme I, 3e personne masculin singulier",
+     "sens": "a gardé"
+    },
+    {
+     "forme": "ٱللَّهُ",
+     "base": "racine أله, forme de base اللَّه",
+     "analyse": "nom propre, nominatif",
+     "sens": "Dieu"
+    },
+    {
+     "forme": "وَٱلَّـٰتِى",
+     "base": "forme de base الَّذِي",
+     "analyse": "conjonction wa- + pronom relatif, féminin pluriel",
+     "sens": "et celles dont"
+    },
+    {
+     "forme": "تَخَافُونَ",
+     "base": "racine خوف, forme de base خافَ",
+     "analyse": "verbe à l’inaccompli, forme I, 2e personne masculin pluriel",
+     "sens": "vous craignez"
+    },
+    {
+     "forme": "نُشُوزَهُنَّ",
+     "base": "racine نشز, forme de base نُشُوز",
+     "analyse": "nom, masculin, accusatif + pronom suffixe, 3e personne féminin pluriel",
+     "sens": "leur nušūz : se dresser contre, être hostile, infidèle au lien"
+    },
+    {
+     "forme": "فَعِظُوهُنَّ",
+     "base": "racine وعظ, forme de base وَعَظَ",
+     "analyse": "particule fa- + verbe à l’impératif, forme I, 2e personne masculin pluriel + pronom suffixe, 3e personne féminin pluriel",
+     "sens": "alors exhortez-les"
+    },
+    {
+     "forme": "وَٱهْجُرُوهُنَّ",
+     "base": "racine هجر, forme de base هَجَرَ",
+     "analyse": "conjonction wa- + verbe à l’impératif, forme I, 2e personne masculin pluriel + pronom suffixe, 3e personne féminin pluriel",
+     "sens": "et laissez-les, séparez-vous d’elles"
+    },
+    {
+     "forme": "فِى",
+     "base": "forme de base فِي",
+     "analyse": "préposition",
+     "sens": "dans"
+    },
+    {
+     "forme": "ٱلْمَضَاجِعِ",
+     "base": "racine ضجع, forme de base مَضْجَع",
+     "analyse": "article al- + nom, masculin pluriel, génitif",
+     "sens": "les lits"
+    },
+    {
+     "forme": "وَٱضْرِبُوهُنَّ",
+     "base": "racine ضرب, forme de base ضَرَبَ",
+     "analyse": "conjonction wa- + verbe à l’impératif, forme I, 2e personne masculin pluriel + pronom suffixe, 3e personne féminin pluriel",
+     "sens": "et frappez-les"
+    },
+    {
+     "forme": "فَإِنْ",
+     "base": "forme de base إِن",
+     "analyse": "particule fa- + particule conditionnelle",
+     "sens": "alors si"
+    },
+    {
+     "forme": "أَطَعْنَكُمْ",
+     "base": "racine طوع, forme de base أَطاعَ",
+     "analyse": "verbe à l’accompli, forme IV, 3e personne féminin pluriel + pronom suffixe, 2e personne masculin pluriel",
+     "sens": "elles vous obéissent"
+    },
+    {
+     "forme": "فَلَا",
+     "base": "forme de base لا",
+     "analyse": "particule fa- + particule",
+     "sens": "alors ne pas"
+    },
+    {
+     "forme": "تَبْغُوا۟",
+     "base": "racine بغي, forme de base بَغَى",
+     "analyse": "verbe à l’inaccompli, forme I, 2e personne masculin pluriel, apocopé",
+     "sens": "cherchez"
+    },
+    {
+     "forme": "عَلَيْهِنَّ",
+     "base": "forme de base عَلَى",
+     "analyse": "préposition + pronom suffixe, 3e personne féminin pluriel",
+     "sens": "contre elles"
+    },
+    {
+     "forme": "سَبِيلًا",
+     "base": "racine سبل, forme de base سَبِيل",
+     "analyse": "nom, masculin, indéterminé, accusatif",
+     "sens": "un chemin, un moyen d’agir"
+    },
+    {
+     "forme": "إِنَّ",
+     "base": "forme de base إِنّ",
+     "analyse": "particule assertive (accusatif)",
+     "sens": "certes"
+    },
+    {
+     "forme": "ٱللَّهَ",
+     "base": "racine أله, forme de base اللَّه",
+     "analyse": "nom propre, accusatif",
+     "sens": "Dieu"
+    },
+    {
+     "forme": "كَانَ",
+     "base": "racine كون, forme de base كانَ",
+     "analyse": "verbe à l’accompli, forme I, 3e personne masculin singulier",
+     "sens": "est"
+    },
+    {
+     "forme": "عَلِيًّا",
+     "base": "racine علو, forme de base عَلِيّ",
+     "analyse": "nom, masculin singulier, indéterminé, accusatif",
+     "sens": "élevé"
+    },
+    {
+     "forme": "كَبِيرًا",
+     "base": "racine كبر, forme de base كَبِير",
+     "analyse": "adjectif, masculin singulier, indéterminé, accusatif",
+     "sens": "grand"
+    }
+   ],
+   "litterale": "Les hommes se tiennent sur [ont la charge et l’autorité sur] les femmes, par ce dont Dieu a favorisé certains d’entre eux sur d’autres et par ce qu’ils ont dépensé de leurs biens. Les vertueuses sont pieuses et obéissantes, gardiennes du caché par ce que Dieu a gardé. Et celles dont vous craignez le nušūz [qu’elles se dressent contre vous], exhortez-les, et laissez-les dans les lits, et frappez-les. Et si elles vous obéissent, ne cherchez pas contre elles de chemin. Dieu est élevé, grand.",
+   "lisible": "Les hommes ont autorité sur les femmes et charge d’elles, parce que Dieu a favorisé les uns plus que les autres et parce qu’ils dépensent de leurs biens. Les femmes vertueuses sont pieuses et obéissantes ; elles gardent ce qui est caché, comme Dieu l’a gardé. Celles dont vous craignez l’hostilité, raisonnez-les, laissez-les seules au lit et frappez-les. Si elles vous obéissent, ne cherchez plus à leur nuire. Dieu est élevé, il est grand.",
+   "choix": [
+    {
+     "mot": "wa-ḍribūhunna",
+     "sens_possibles": "1. frappez-les ; 2. éloignez-vous d’elles, éloignez-les (lecture moderne)",
+     "retenu": "frappez-les",
+     "raison": "Le verbe a beaucoup de sens, mais chacun a sa construction. Avec une personne pour objet direct, il veut dire « frapper » (Lane) ; les exemples coraniques où l’on frappe des êtres vont dans ce sens (8,50 ; 47,27). « Se détourner de » demande « ʿan » (43,5) ou la forme IV. Tabari ne connaît que « frapper », et limite : sans marque ni violence, avec un bâtonnet pour les dents ou un objet semblable. La lecture 2 est défendue par des auteurs musulmans actuels. M. Tahir-ul-Qadri (2023) répond à l’objection de grammaire : l’idée d’éloignement serait dans la racine, avec ou sans préposition. Mais ses exemples coraniques d’éloignement ont une préposition ou une autre forme ; aucun n’a une personne pour objet direct."
+    },
+    {
+     "mot": "wa-hǧurūhunna fī l-maḍāǧiʿ",
+     "sens_possibles": "quittez-les, cessez les relations avec elles au lit ; ne leur parlez plus ; attachez-les",
+     "retenu": "laissez-les dans les lits",
+     "raison": "Sens courant du verbe, rapporté par Tabari sous plusieurs autorités. Tabari lui-même défend pourtant « attachez-les », par une corde appelée « hiǧār » : son commentaire limite les coups, mais il est plus dur sur ce point."
+    },
+    {
+     "mot": "les trois ordres reliés par « wa- » (et)",
+     "sens_possibles": "trois étapes, la suivante seulement si la précédente échoue ; trois mesures côte à côte",
+     "retenu": "« et », sans plus",
+     "raison": "L’arabe dit seulement « et ». L’idée d’étapes vient des commentateurs, dont Tabari."
+    },
+    {
+     "mot": "qawwāmūn ʿalā",
+     "sens_possibles": "chefs de ; soutiens, qui pourvoient aux besoins de",
+     "retenu": "autorité et charge",
+     "raison": "Le verset donne deux raisons, une préférence et une dépense : il mêle les deux idées."
+    },
+    {
+     "mot": "qānitāt",
+     "sens_possibles": "pieuses envers Dieu ; obéissantes à leur mari",
+     "retenu": "pieuses et obéissantes",
+     "raison": "Le mot dit l’obéissance. L’arabe ne précise pas à qui ; « (à leurs maris) », chez Hamidullah, est un ajout signalé."
+    },
+    {
+     "mot": "nušūz",
+     "sens_possibles": "désobéissance ; hostilité, froideur ; infidélité",
+     "retenu": "hostilité",
+     "raison": "La racine dit « se dresser ». Le même mot sert pour un mari en 4,128, où « désobéissance » n’irait pas. Le remède proposé est alors un accord entre les époux."
+    }
+   ],
+   "comparaison": {
+    "traduction": "Hamidullah révisé à Médine ; A. J. Arberry, 1955 ; Savary, 1783",
+    "constat": "accord",
+    "note": "Arberry : « and beat them » ; Hamidullah : « et frappez-les » ; Savary : « et même les frapper ». K. Ali, chercheuse musulmane, traduit aussi « strike them » et juge que toute différence de rang ne peut pas être retirée du verset sans forcer le texte."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Le texte est très ancien et le même dans trois copies. « Frappez-les » est solide. Trois autres mots (qawwāmūn, qānitāt, nušūz) ont un sens discuté.",
+   "entrees": [
+    "O-172",
+    "O-161"
+   ],
+   "effet": "O-172 : le verset donne une autorité aux maris et leur permet de frapper. Il nourrit donc l’objection contre les institutions qui en font une règle, comme elle vise des textes d’autres religions. Il ne dit rien du sexe de Dieu. O-161 : le croyant qui juge ce geste mauvais doit dire d’où il tire ce jugement, puisque le texte le prescrit ou au moins le permet ; s’il change la traduction parce que l’ordre lui paraît injuste, il admet une règle du bien qu’il connaît sans ce verset. Dans l’autre sens, l’idée de limiter le geste (pas de coups violents, seulement si le reste échoue) est déjà chez Tabari : ce n’est pas une invention moderne. Mais elle n’est pas dans le verset.",
+   "sources": [
+    "S-2176",
+    "S-2177",
+    "S-2178",
+    "S-431",
+    "S-2132",
+    "S-2181",
+    "S-2182",
+    "S-2184",
+    "S-2187",
+    "S-2188",
+    "S-2192",
+    "S-2193",
+    "S-2194"
+   ]
+  }
+ ],
+ "sources": []
+}

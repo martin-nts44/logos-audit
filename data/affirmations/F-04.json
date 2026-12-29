@@ -1,0 +1,226 @@
+{
+ "id": "F-04",
+ "affirmation": "Des disciples ont dit avoir vu Jésus vivant après sa mort",
+ "traditions": "Christianisme ; critique antique (Celse) ; historiens croyants et non croyants",
+ "entrees": [
+  "O-129",
+  "O-132",
+  "O-145",
+  "O-146",
+  "P-033",
+  "P-034",
+  "P-035",
+  "P-036"
+ ],
+ "videos": [
+  "V-03-a12",
+  "V-03-a14",
+  "V-03-a15",
+  "V-03-a31",
+  "V-09-a69"
+ ],
+ "resume": "Un seul texte est écrit par quelqu'un qui dit lui-même avoir vu : la lettre de Paul, vers 54-55. Paul n'avait pas suivi Jésus de son vivant. Pour les autres (Pierre, les Douze, Jacques, plus de cinq cents personnes), nous avons une liste que Paul a reçue et transmise ; il avait rencontré Pierre et Jacques, ce qui la rend sérieuse. Les récits des Évangiles sont plus tardifs, viennent du même milieu et diffèrent sur le lieu et les personnes. Compte : une origine indépendante, et plusieurs traditions notées « partiel ». L'idée courante de « cinq cents témoins » ou de « quatre témoignages séparés » n'est donc pas exacte : les cinq cents tiennent dans une phrase de Paul. Règle de lecture : une source qui explique ou conteste le récit est notée « partiel », « meme_origine » ou « repetition » et ne compte pas.",
+ "chaine": [
+  {
+   "source": "Paul, sur sa propre expérience : 1 Corinthiens 15.8 et Galates 1.15-16",
+   "date": "vers 50-55, pour un fait des années 30",
+   "genre": "temoignage_direct",
+   "tire_de": "Lui-même",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Il dit que Jésus lui est « aussi apparu ». En Galates, il parle de Dieu qui a voulu « révéler en moi son Fils ». Il ne décrit ni corps ni conversation. Il était alors un adversaire du groupe, pas un disciple en deuil.",
+   "sources": [
+    "S-2381",
+    "S-2382"
+   ]
+  },
+  {
+   "source": "Liste transmise par Paul : 1 Corinthiens 15.3-7",
+   "date": "écrite vers 54-55, reçue plus tôt",
+   "genre": "recit_rapporte",
+   "tire_de": "Tradition « reçue » des premiers croyants ; Paul avait passé quinze jours chez Céphas et vu Jacques (Galates 1.18-19)",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Apparitions à Céphas, aux Douze, à plus de cinq cents frères, à Jacques, à tous les apôtres. C'est l'attestation la plus ancienne pour les disciples. Ni lieu, ni date, ni nom pour les cinq cents. Le même verbe grec sert pour Paul et pour les autres.",
+   "sources": [
+    "S-2381",
+    "S-2395",
+    "S-287"
+   ]
+  },
+  {
+   "source": "Évangile de Marc 16.1-8",
+   "date": "vers 65-80",
+   "genre": "recit_rapporte",
+   "tire_de": "Tradition chrétienne antérieure",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Le tombeau est vide et un jeune homme annonce que les disciples verront Jésus en Galilée. Aucune apparition n'est racontée. Les femmes s'enfuient et ne disent rien.",
+   "sources": [
+    "S-2393",
+    "S-2383",
+    "S-078"
+   ]
+  },
+  {
+   "source": "Marc 16.9-20",
+   "date": "ajouté plus tard",
+   "genre": "recit_rapporte",
+   "tire_de": "Finale absente des plus anciens manuscrits complets ; elle ressemble à un résumé des autres Évangiles",
+   "niveau": "repetition",
+   "camp": "favorable",
+   "dit": "Apparitions à Marie de Magdala, à deux marcheurs, aux onze. Ce passage ne peut pas compter comme témoignage de Marc.",
+   "sources": [
+    "S-2393",
+    "S-078"
+   ]
+  },
+  {
+   "source": "Évangile de Matthieu 28",
+   "date": "fin du Ier siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Marc pour le tombeau ; tradition propre pour les apparitions",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Jésus apparaît aux femmes, puis aux onze sur une montagne de Galilée. Le texte ajoute que « quelques-uns eurent des doutes ».",
+   "sources": [
+    "S-2393"
+   ]
+  },
+  {
+   "source": "Évangile de Luc 24 et Actes 1",
+   "date": "fin du Ier siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Marc pour le tombeau ; tradition propre pour les apparitions",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Les apparitions ont lieu à Jérusalem et tout près, pas en Galilée. Jésus se fait toucher et mange. L'auteur dit au début de son livre qu'il rapporte ce que d'autres ont transmis.",
+   "sources": [
+    "S-2393",
+    "S-287"
+   ]
+  },
+  {
+   "source": "Évangile de Jean 20 et 21",
+   "date": "fin du Ier siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Discuté : tradition propre, ou connaissance des autres Évangiles ; le chapitre 21 invoque un disciple témoin sans le nommer",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Marie de Magdala, les disciples, Thomas, puis sept disciples au bord du lac. C'est le texte qui prétend le plus à un témoin direct, mais il est écrit à la troisième personne.",
+   "sources": [
+    "S-2393",
+    "S-2384"
+   ]
+  },
+  {
+   "source": "Actes 9, 22 : la vision de Paul racontée par un autre",
+   "date": "fin du Ier siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Tradition sur Paul, mise en récit par l'auteur de Luc",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Lumière, voix, cécité. En 9.7 les compagnons entendent la voix sans voir personne ; en 22.9 ils voient la lumière sans entendre la voix. Paul, lui, ne raconte pas ces détails.",
+   "sources": [
+    "S-2394"
+   ]
+  },
+  {
+   "source": "Flavius Josèphe, Antiquités juives 18.64",
+   "date": "vers 93-94, texte retouché ensuite",
+   "genre": "recit_rapporte",
+   "tire_de": "Au mieux, ce que les chrétiens disaient ; au pire, une main chrétienne",
+   "niveau": "repetition",
+   "camp": "neutre",
+   "dit": "Le texte actuel dit qu'il « leur apparut vivant de nouveau, le troisième jour ». Même authentique, il rapporterait une croyance, pas une observation.",
+   "sources": [
+    "S-286",
+    "S-041",
+    "S-115"
+   ]
+  },
+  {
+   "source": "Celse, cité par Origène, Contre Celse 2.55",
+   "date": "vers 178",
+   "genre": "recit_rapporte",
+   "tire_de": "Les récits chrétiens, qu’il critique",
+   "niveau": "repetition",
+   "camp": "critique",
+   "dit": "Qui a vu cela ? « A half-frantic woman », répond-il, et peut-être un autre du même groupe, par rêve ou par désir. Le plus ancien critique connu ne nie pas que des gens l'aient dit ; il l'explique autrement.",
+   "sources": [
+    "S-2396"
+   ]
+  },
+  {
+   "source": "Études sur les personnes en deuil",
+   "date": "1971 et 2020",
+   "genre": "etude",
+   "tire_de": "Enquêtes auprès de veufs, de veuves et d'autres endeuillés",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "De 30 à 60 % perçoivent le défunt, 14 à 26 % disent le voir. Cela rend des visions sincères plausibles. Cela concerne surtout des personnes seules, et Paul n'était pas en deuil.",
+   "sources": [
+    "S-308"
+   ]
+  },
+  {
+   "source": "G. Habermas, relevé des publications",
+   "date": "2012",
+   "genre": "synthese",
+   "tire_de": "Environ 3 400 publications sur les mêmes textes",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "Presque tous les spécialistes admettent que les disciples ont vécu des expériences qu'ils ont prises pour des apparitions. C'est un accord d'experts, pas de nouvelles sources.",
+   "sources": [
+    "S-367"
+   ]
+  },
+  {
+   "source": "D. Allison, spécialiste chrétien, et B. Ehrman, historien non croyant",
+   "date": "2021 ; billets de blog",
+   "genre": "synthese",
+   "tire_de": "Les mêmes textes",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "Allison penche pour des rencontres réelles et reconnaît que rien n'est démontrable. Ehrman explique la foi en Jésus par des visions. Les deux partent du même constat : des gens ont cru le voir.",
+   "sources": [
+    "S-307",
+    "S-303"
+   ]
+  }
+ ],
+ "origines_independantes": 1,
+ "etabli": "Très tôt, des proches de Jésus et un ancien adversaire ont affirmé l'avoir vu vivant après sa mort. Paul l'écrit pour lui-même et le rapporte pour les autres, une vingtaine d'années après les faits, alors que Pierre et Jacques étaient connus de lui. Des historiens de toutes convictions l'admettent.",
+ "non_etabli": "Ce qui a causé ces expériences n'est pas établi : rencontre réelle, vision, erreur, ou mélange. L'apparition à cinq cents personnes n'a aucune autre trace que la phrase de Paul. Le contenu précis des récits (toucher, repas, lieu) ne repose que sur des textes plus tardifs qui divergent. Que des témoins l'aient dit ne prouve pas que le fait a eu lieu, ni qu'il vient de Dieu.",
+ "explications": [
+  {
+   "explication": "Jésus est réellement revenu à la vie",
+   "appui": "Cela explique d'un coup la conviction du groupe, celle de Paul l'adversaire et la rapidité de l'annonce.",
+   "limite": "Il faut accepter un fait sans équivalent connu, et la seule source directe est brève et ne décrit pas ce qui a été vu.",
+   "sources": [
+    "S-367",
+    "S-2381"
+   ]
+  },
+  {
+   "explication": "Des visions sincères",
+   "appui": "Voir ou sentir un proche mort est fréquent ; Paul décrit une révélation « en » lui.",
+   "limite": "Cela explique moins bien les apparitions à des groupes et le cas de Paul, qui n'était pas en deuil.",
+   "sources": [
+    "S-308",
+    "S-2381",
+    "S-307"
+   ]
+  },
+  {
+   "explication": "Des récits qui ont grandi avec le temps",
+   "appui": "Marc ne raconte aucune apparition, les textes suivants en racontent de plus en plus détaillées, et les lieux changent.",
+   "limite": "La liste de Paul est plus ancienne que Marc et contient déjà les apparitions : le noyau n'est pas une invention tardive.",
+   "sources": [
+    "S-2393",
+    "S-078",
+    "S-2381"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3771 @@
+{
+ "groupe": "sanskrit",
+ "traducteur": "claude-opus-5-6 (traducteur A)",
+ "passages": [
+  {
+   "id": "L-049",
+   "reference": "Rig-Véda 10, 129, 1-7 (hymne de l’origine)",
+   "tradition": "hindouisme",
+   "langue": "sanskrit védique",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition imprimée de T. Aufrecht (Bonn, 1877), saisie GRETIL et VedaWeb",
+    "type": "edition",
+    "date": "1877 pour l’édition ; hymnes composés vers la fin du IIe millénaire av. J.-C.",
+    "methode_date": "Édition : page de titre. Composition : estimation des historiens d’après la langue, sans date écrite. Le plus ancien manuscrit daté de Pune est de 1464 (S-463) ; un manuscrit partiel daté de 1361 est signalé (S-470).",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_Rgveda-edAufrecht.txt",
+    "lu": "Les sept strophes, complètes dans l’édition. Aucun manuscrit n’a été ouvert. Transmission surtout orale pendant des siècles ; manuscrits conservés très tardifs.",
+    "restitue": "rien"
+   },
+   "texte": "नास॑दासी॒न्नो सदा॑सीत्त॒दानीं॒ नासी॒द्रजो॒ नो व्यो॑मा प॒रो यत् । किमाव॑रीवः॒ कुह॒ कस्य॒ शर्म॒न्नम्भः॒ किमा॑सी॒द्गह॑नं गभी॒रम् ॥ (1) न मृ॒त्युरा॑सीद॒मृतं॒ न तर्हि॒ न रात्र्या॒ अह्न॑ आसीत्प्रके॒तः । आनी॑दवा॒तं स्व॒धया॒ तदेकं॒ तस्मा॑द्धा॒न्यन्न प॒रः किं च॒नास॑ ॥ (2) तम॑ आसी॒त्तम॑सा गू॒ळ्हमग्रे॑ऽप्रके॒तं स॑लि॒लं सर्व॑मा इ॒दम् । तु॒च्छ्येना॒भ्वपि॑हितं॒ यदासी॒त्तप॑स॒स्तन्म॑हि॒नाजा॑य॒तैक॑म् ॥ (3) काम॒स्तदग्रे॒ सम॑वर्त॒ताधि॒ मन॑सो॒ रेतः॑ प्रथ॒मं यदासी॑त् । स॒तो बन्धु॒मस॑ति॒ निर॑विन्दन्हृ॒दि प्र॒तीष्या॑ क॒वयो॑ मनी॒षा ॥ (4) ति॒र॒श्चीनो॒ वित॑तो र॒श्मिरे॑षाम॒धः स्वि॑दा॒सी३दु॒परि॑ स्विदासी३त् । रे॒तो॒धा आ॑सन्महि॒मान॑ आसन्त्स्व॒धा अ॒वस्ता॒त्प्रय॑तिः प॒रस्ता॑त् ॥ (5) को अ॒द्धा वे॑द॒ क इ॒ह प्र वो॑च॒त्कुत॒ आजा॑ता॒ कुत॑ इ॒यं विसृ॑ष्टिः । अ॒र्वाग्दे॒वा अ॒स्य वि॒सर्ज॑ने॒नाथा॒ को वे॑द॒ यत॑ आब॒भूव॑ ॥ (6) इ॒यं विसृ॑ष्टि॒र्यत॑ आब॒भूव॒ यदि॑ वा द॒धे यदि॑ वा॒ न । यो अ॒स्याध्य॑क्षः पर॒मे व्यो॑म॒न्त्सो अ॒ङ्ग वे॑द॒ यदि॑ वा॒ न वेद॑ ॥ (7)",
+   "translitteration": "nā́sad āsīn nó sád āsīt tadā́nīṁ nā́sīd rájo nó vyòmā paró yát / kím ā́varīvaḥ kúha kásya śármann ámbhaḥ kím āsīd gáhanaṁ gabhīrám (1) // ná mr̥tyúr āsīd amŕ̥taṁ ná tárhi ná rā́tryā áhna āsīt praketáḥ / ā́nīd avātáṁ svadháyā tád ékaṁ tásmād dhānyán ná paráḥ kíṁ canā́sa (2) // táma āsīt támasā gūḷhám ágre 'praketáṁ saliláṁ sárvam ā idám / tuchyénābhv ápihitaṁ yád ā́sīt tápasas tán mahinā́jāyataíkam (3) // kā́mas tád ágre sám avartatā́dhi mánaso rétaḥ prathamáṁ yád ā́sīt / sató bándhum ásati nír avindan hr̥dí pratī́ṣyā kaváyo manīṣā́ (4) // tiraścī́no vítato raśmír eṣām adháḥ svid āsī́3d upári svid āsī3t / retodhā́ āsan mahimā́na āsan svadhā́ avástāt práyatiḥ parástāt (5) // kó addhā́ veda ká ihá prá vocat kúta ā́jātā kúta iyáṁ vísr̥ṣṭiḥ / arvā́g devā́ asyá visárjanenā́thā kó veda yáta ābabhū́va (6) // iyáṁ vísr̥ṣṭir yáta ābabhū́va yádi vā dadhé yádi vā ná / yó asyā́dhyakṣaḥ paramé vyòman só aṅgá veda yádi vā ná véda (7)",
+   "edition": {
+    "nom": "Texte VedaWeb (devanagari de D. Eichler, padapatha) et strophes 6-7 dans la Maitrayani-Samhita",
+    "difference": "Aucune qui change le sens. Le devanagari et l’édition d’Aufrecht ont été comparés par script : seules différences, des nasales de liaison et un t de liaison (strophes 5 et 7)."
+   },
+   "variantes": [
+    {
+     "temoin": "Maitrayani-Samhita 4 (Yajur-Véda noir)",
+     "lecture": "Les strophes 6 et 7 y sont citées avec les mêmes mots, « ou s’il ne le sait pas » compris.",
+     "effet": "Le doute final n’est pas une fantaisie de copiste tardif : une autre branche du Véda l’a gardé.",
+     "sources": [
+      "S-2336"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ná",
+     "base": "ná",
+     "analyse": "invariable",
+     "sens": "ne… pas"
+    },
+    {
+     "forme": "ásat",
+     "base": "ásant-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "le non-être, ce qui n’est pas"
+    },
+    {
+     "forme": "āsīt",
+     "base": "√as-",
+     "analyse": "3e personne, singulier, imparfait, indicatif, actif",
+     "sens": "être"
+    },
+    {
+     "forme": "u",
+     "base": "u",
+     "analyse": "invariable",
+     "sens": "et, or"
+    },
+    {
+     "forme": "sát",
+     "base": "√as-",
+     "analyse": "nominatif ou accusatif, neutre, singulier, présent, actif",
+     "sens": "ce qui est, l’être"
+    },
+    {
+     "forme": "tadā́nīm",
+     "base": "tadā́nīm",
+     "analyse": "invariable",
+     "sens": "alors"
+    },
+    {
+     "forme": "rájaḥ",
+     "base": "rájas-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "l’espace, l’air"
+    },
+    {
+     "forme": "vyòma",
+     "base": "vyòman-",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "le ciel"
+    },
+    {
+     "forme": "parás",
+     "base": "parás",
+     "analyse": "invariable",
+     "sens": "au-delà"
+    },
+    {
+     "forme": "yát",
+     "base": "yá-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "qui, ce qui ; quand"
+    },
+    {
+     "forme": "kím",
+     "base": "ká-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "qui ? quoi ? ou simple marque de question"
+    },
+    {
+     "forme": "ā́",
+     "base": "ā́",
+     "analyse": "invariable",
+     "sens": "préverbe : vers"
+    },
+    {
+     "forme": "avarīvar",
+     "base": "√vr̥t-",
+     "analyse": "3e personne, singulier, imparfait, indicatif, actif",
+     "sens": "tourner, venir ; au redoublé (avarīvar) : aller et venir"
+    },
+    {
+     "forme": "kúha",
+     "base": "kúha",
+     "analyse": "invariable",
+     "sens": "où ?"
+    },
+    {
+     "forme": "kásya",
+     "base": "ká-",
+     "analyse": "génitif, masculin ou neutre, singulier",
+     "sens": "qui ? quoi ? ou simple marque de question"
+    },
+    {
+     "forme": "śárman",
+     "base": "śárman-",
+     "analyse": "locatif, neutre, singulier",
+     "sens": "abri, protection"
+    },
+    {
+     "forme": "ámbhaḥ",
+     "base": "ámbhas-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "l’eau"
+    },
+    {
+     "forme": "gáhanam",
+     "base": "gáhana-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "profond, impénétrable"
+    },
+    {
+     "forme": "gabhīrám",
+     "base": "gabhīrá-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "sans fond"
+    },
+    {
+     "forme": "mr̥tyúḥ",
+     "base": "mr̥tyú-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "la mort"
+    },
+    {
+     "forme": "amŕ̥tam",
+     "base": "amŕ̥ta-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "non-mort, immortel"
+    },
+    {
+     "forme": "tárhi",
+     "base": "tárhi",
+     "analyse": "invariable",
+     "sens": "alors"
+    },
+    {
+     "forme": "rā́tryāḥ",
+     "base": "rā́trī-",
+     "analyse": "génitif, féminin, singulier",
+     "sens": "la nuit"
+    },
+    {
+     "forme": "áhnaḥ",
+     "base": "áhar ~ áhan-",
+     "analyse": "génitif, neutre, singulier",
+     "sens": "le jour"
+    },
+    {
+     "forme": "praketáḥ",
+     "base": "praketá-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "signe visible, apparition"
+    },
+    {
+     "forme": "ā́nīt",
+     "base": "√anⁱ-",
+     "analyse": "3e personne, singulier, imparfait, indicatif, actif",
+     "sens": "respirer"
+    },
+    {
+     "forme": "avātám",
+     "base": "avātá-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "sans vent, sans souffle d’air"
+    },
+    {
+     "forme": "svadháyā",
+     "base": "svadhā́-",
+     "analyse": "instrumental, féminin, singulier",
+     "sens": "force propre, élan propre"
+    },
+    {
+     "forme": "tát",
+     "base": "sá- ~ tá-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "ékam",
+     "base": "éka-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "un, l’Un"
+    },
+    {
+     "forme": "tásmāt",
+     "base": "sá- ~ tá-",
+     "analyse": "ablatif, masculin ou neutre, singulier",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "ha",
+     "base": "ha",
+     "analyse": "invariable",
+     "sens": "certes"
+    },
+    {
+     "forme": "anyát",
+     "base": "anyá-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "autre"
+    },
+    {
+     "forme": "caná",
+     "base": "caná",
+     "analyse": "invariable",
+     "sens": "pas même"
+    },
+    {
+     "forme": "āsa",
+     "base": "√as-",
+     "analyse": "3e personne, singulier, parfait, indicatif, actif",
+     "sens": "être"
+    },
+    {
+     "forme": "támaḥ",
+     "base": "támas-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "l’obscurité"
+    },
+    {
+     "forme": "támasā",
+     "base": "támas-",
+     "analyse": "instrumental, neutre, singulier",
+     "sens": "l’obscurité"
+    },
+    {
+     "forme": "gūḷhám",
+     "base": "√guh-",
+     "analyse": "nominatif ou accusatif, masculin ou neutre, singulier, participe passé passif",
+     "sens": "cacher"
+    },
+    {
+     "forme": "ágre",
+     "base": "ágra-",
+     "analyse": "locatif, neutre, singulier",
+     "sens": "le début"
+    },
+    {
+     "forme": "apraketám",
+     "base": "apraketá-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "sans signe distinctif"
+    },
+    {
+     "forme": "salilám",
+     "base": "salilá-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "onde, flot"
+    },
+    {
+     "forme": "sárvam",
+     "base": "sárva-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "tout"
+    },
+    {
+     "forme": "āḥ",
+     "base": "√as-",
+     "analyse": "3e personne, singulier, imparfait, indicatif, actif",
+     "sens": "être"
+    },
+    {
+     "forme": "idám",
+     "base": "ayám",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "ceci, ce monde-ci ; lui"
+    },
+    {
+     "forme": "tuchyéna",
+     "base": "tuchyá-",
+     "analyse": "instrumental, neutre, singulier",
+     "sens": "vide"
+    },
+    {
+     "forme": "ābhú",
+     "base": "ābhú-",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "« vide » (Grassmann, Monier-Williams) ou « en devenir » (Macdonell)"
+    },
+    {
+     "forme": "ápihitam",
+     "base": "√dhā-",
+     "analyse": "nominatif ou accusatif, masculin ou neutre, singulier, participe passé passif",
+     "sens": "poser, établir ; avec ápi : couvrir ; avec ví : diviser"
+    },
+    {
+     "forme": "ā́sīt",
+     "base": "√as-",
+     "analyse": "3e personne, singulier, imparfait, indicatif, actif",
+     "sens": "être"
+    },
+    {
+     "forme": "tápasaḥ",
+     "base": "tápas-",
+     "analyse": "ablatif, neutre, singulier",
+     "sens": "chaleur, ardeur ; plus tard : ascèse"
+    },
+    {
+     "forme": "mahinā́",
+     "base": "mahimán-",
+     "analyse": "instrumental, masculin, singulier",
+     "sens": "grandeur, puissance"
+    },
+    {
+     "forme": "ajāyata",
+     "base": "√janⁱ-",
+     "analyse": "3e personne, singulier, imparfait, indicatif, moyen",
+     "sens": "naître, engendrer"
+    },
+    {
+     "forme": "kā́maḥ",
+     "base": "kā́ma-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "désir"
+    },
+    {
+     "forme": "sám",
+     "base": "sám",
+     "analyse": "invariable",
+     "sens": "préverbe : ensemble"
+    },
+    {
+     "forme": "avartata",
+     "base": "√vr̥t-",
+     "analyse": "3e personne, singulier, imparfait, indicatif, moyen",
+     "sens": "tourner, venir ; au redoublé (avarīvar) : aller et venir"
+    },
+    {
+     "forme": "ádhi",
+     "base": "ádhi",
+     "analyse": "invariable",
+     "sens": "sur"
+    },
+    {
+     "forme": "mánasaḥ",
+     "base": "mánas-",
+     "analyse": "génitif, neutre, singulier",
+     "sens": "la pensée, l’esprit"
+    },
+    {
+     "forme": "rétaḥ",
+     "base": "rétas-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "semence"
+    },
+    {
+     "forme": "prathamám",
+     "base": "prathamá-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "premier"
+    },
+    {
+     "forme": "satáḥ",
+     "base": "√as-",
+     "analyse": "accusatif ou génitif, masculin ou neutre, singulier ou pluriel, présent, actif",
+     "sens": "ce qui est, l’être"
+    },
+    {
+     "forme": "bándhum",
+     "base": "bándhu-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "lien, parenté"
+    },
+    {
+     "forme": "ásati",
+     "base": "ásant-",
+     "analyse": "locatif, neutre, singulier",
+     "sens": "le non-être, ce qui n’est pas"
+    },
+    {
+     "forme": "nís",
+     "base": "nís",
+     "analyse": "invariable",
+     "sens": "préverbe : hors de"
+    },
+    {
+     "forme": "avindan",
+     "base": "√vid-",
+     "analyse": "3e personne, pluriel, imparfait, indicatif, actif",
+     "sens": "trouver"
+    },
+    {
+     "forme": "hr̥dí",
+     "base": "hā́rdi ~ hr̥d-",
+     "analyse": "locatif, neutre, singulier",
+     "sens": "le cœur"
+    },
+    {
+     "forme": "pratī́ṣyā",
+     "base": "√iṣ-",
+     "analyse": "absolutif",
+     "sens": "chercher ; avec práti : rechercher"
+    },
+    {
+     "forme": "kaváyaḥ",
+     "base": "kaví-",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "sage, poète"
+    },
+    {
+     "forme": "manīṣā́",
+     "base": "manīṣā́-",
+     "analyse": "instrumental, féminin, singulier",
+     "sens": "réflexion, pensée inspirée"
+    },
+    {
+     "forme": "tiraścī́naḥ",
+     "base": "tiraścī́na-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "en travers"
+    },
+    {
+     "forme": "vítataḥ",
+     "base": "√tan-",
+     "analyse": "nominatif, masculin, singulier, participe passé passif",
+     "sens": "tendre"
+    },
+    {
+     "forme": "raśmíḥ",
+     "base": "raśmí-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "corde, rêne ; rayon"
+    },
+    {
+     "forme": "eṣām",
+     "base": "ayám",
+     "analyse": "génitif, masculin ou neutre, pluriel",
+     "sens": "ceci, ce monde-ci ; lui"
+    },
+    {
+     "forme": "adhás",
+     "base": "adhás",
+     "analyse": "invariable",
+     "sens": "en bas"
+    },
+    {
+     "forme": "svit",
+     "base": "svit",
+     "analyse": "invariable",
+     "sens": "marque de question"
+    },
+    {
+     "forme": "upári",
+     "base": "upári",
+     "analyse": "invariable",
+     "sens": "en haut"
+    },
+    {
+     "forme": "retodhā́ḥ",
+     "base": "retodhā́-",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "qui dépose la semence"
+    },
+    {
+     "forme": "āsan",
+     "base": "√as-",
+     "analyse": "3e personne, pluriel, imparfait, indicatif, actif",
+     "sens": "être"
+    },
+    {
+     "forme": "mahimā́naḥ",
+     "base": "mahimán-",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "grandeur, puissance"
+    },
+    {
+     "forme": "svadhā́",
+     "base": "svadhā́-",
+     "analyse": "nominatif, féminin, singulier",
+     "sens": "force propre, élan propre"
+    },
+    {
+     "forme": "avástāt",
+     "base": "avástāt",
+     "analyse": "invariable",
+     "sens": "en dessous"
+    },
+    {
+     "forme": "práyatiḥ",
+     "base": "práyati-",
+     "analyse": "nominatif, féminin, singulier",
+     "sens": "don, élan qui offre"
+    },
+    {
+     "forme": "parástāt",
+     "base": "parástāt",
+     "analyse": "invariable",
+     "sens": "au-dessus, au-delà"
+    },
+    {
+     "forme": "káḥ",
+     "base": "ká-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "qui ? quoi ? ou simple marque de question"
+    },
+    {
+     "forme": "addhā́",
+     "base": "addhā́",
+     "analyse": "invariable",
+     "sens": "avec certitude"
+    },
+    {
+     "forme": "veda",
+     "base": "√vid-",
+     "analyse": "3e personne, singulier, parfait, indicatif, actif",
+     "sens": "savoir"
+    },
+    {
+     "forme": "ihá",
+     "base": "ihá",
+     "analyse": "invariable",
+     "sens": "ici"
+    },
+    {
+     "forme": "prá",
+     "base": "prá",
+     "analyse": "invariable",
+     "sens": "préverbe : en avant"
+    },
+    {
+     "forme": "vocat",
+     "base": "√vac-",
+     "analyse": "3e personne, singulier, aoriste, injonctif, actif",
+     "sens": "dire"
+    },
+    {
+     "forme": "kútas",
+     "base": "kútas",
+     "analyse": "invariable",
+     "sens": "d’où ?"
+    },
+    {
+     "forme": "ā́jātā",
+     "base": "√janⁱ-",
+     "analyse": "nominatif, féminin, singulier, participe passé passif",
+     "sens": "naître, engendrer"
+    },
+    {
+     "forme": "iyám",
+     "base": "ayám",
+     "analyse": "nominatif, féminin, singulier",
+     "sens": "ceci, ce monde-ci ; lui"
+    },
+    {
+     "forme": "vísr̥ṣṭiḥ",
+     "base": "vísr̥ṣṭi-",
+     "analyse": "nominatif, féminin, singulier",
+     "sens": "émission, jaillissement ; création"
+    },
+    {
+     "forme": "arvā́k",
+     "base": "arvā́ñc-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "de ce côté-ci, après"
+    },
+    {
+     "forme": "devā́ḥ",
+     "base": "devá-",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "dieu"
+    },
+    {
+     "forme": "asyá",
+     "base": "ayám",
+     "analyse": "génitif, masculin ou neutre, singulier",
+     "sens": "ceci, ce monde-ci ; lui"
+    },
+    {
+     "forme": "visárjanena",
+     "base": "visárjana-",
+     "analyse": "instrumental, neutre, singulier",
+     "sens": "émission, mise au jour"
+    },
+    {
+     "forme": "átha",
+     "base": "átha",
+     "analyse": "invariable",
+     "sens": "alors ; et aussi"
+    },
+    {
+     "forme": "yátas",
+     "base": "yátas",
+     "analyse": "invariable",
+     "sens": "d’où"
+    },
+    {
+     "forme": "ābabhū́va",
+     "base": "√bhū-",
+     "analyse": "3e personne, singulier, parfait, indicatif, actif",
+     "sens": "devenir, être ; avec ā́ : venir à l’être"
+    },
+    {
+     "forme": "yádi",
+     "base": "yádi",
+     "analyse": "invariable",
+     "sens": "si"
+    },
+    {
+     "forme": "vā",
+     "base": "vā",
+     "analyse": "invariable",
+     "sens": "ou"
+    },
+    {
+     "forme": "dadhé",
+     "base": "√dhā-",
+     "analyse": "3e personne, singulier, présent ou parfait, indicatif, moyen",
+     "sens": "poser, établir ; avec ápi : couvrir ; avec ví : diviser"
+    },
+    {
+     "forme": "yáḥ",
+     "base": "yá-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "qui, ce qui ; quand"
+    },
+    {
+     "forme": "asya",
+     "base": "ayám",
+     "analyse": "génitif, masculin ou neutre, singulier",
+     "sens": "ceci, ce monde-ci ; lui"
+    },
+    {
+     "forme": "ádhyakṣaḥ",
+     "base": "ádhyakṣa-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "surveillant, témoin oculaire"
+    },
+    {
+     "forme": "paramé",
+     "base": "paramá-",
+     "analyse": "locatif, neutre, singulier",
+     "sens": "suprême, le plus haut"
+    },
+    {
+     "forme": "vyòman",
+     "base": "vyòman-",
+     "analyse": "locatif, neutre, singulier",
+     "sens": "le ciel"
+    },
+    {
+     "forme": "sáḥ",
+     "base": "sá- ~ tá-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "aṅgá",
+     "base": "aṅgá",
+     "analyse": "invariable",
+     "sens": "certes, justement lui"
+    },
+    {
+     "forme": "véda",
+     "base": "√vid-",
+     "analyse": "3e personne, singulier, parfait, indicatif, actif",
+     "sens": "savoir"
+    }
+   ],
+   "litterale": "(1) Le non-être n’était pas, l’être n’était pas non plus, alors ; l’espace n’était pas, ni le ciel qui est au-delà. Qu’est-ce qui allait et venait ? où ? sous l’abri de qui ? L’eau était-elle, profonde, sans fond ? (2) La mort n’était pas, ni la non-mort, alors ; de la nuit, du jour, il n’y avait pas de signe. Cela, l’Un, respirait sans souffle de vent, par sa force propre ; au-delà de cela il n’y avait rien d’autre. (3) L’obscurité était cachée par l’obscurité, au début ; tout ceci était un flot sans signe distinctif. Ce qui, vide (ou : en devenir), était couvert par le vide, cela, l’Un, naquit par la puissance de la chaleur. (4) Le désir, au début, vint sur cela, lui qui fut la première semence de la pensée. Le lien de l’être, dans le non-être, les sages le trouvèrent, en cherchant dans le cœur par la réflexion. (5) En travers était tendue leur corde : y avait-il un dessous ? y avait-il un dessus ? Il y avait des porteurs de semence, il y avait des puissances ; force propre en dessous, élan au-delà. (6) Qui sait avec certitude ? qui pourrait ici le dire, d’où est née, d’où vient cette émission ? Les dieux sont de ce côté-ci, par l’émission de ce monde ; alors qui sait d’où elle est venue ? (7) Cette émission, d’où elle est venue, s’il l’a établie ou sinon — celui qui en est le surveillant dans le ciel suprême, lui certes le sait, ou s’il ne le sait pas…",
+   "lisible": "Alors il n’y avait ni non-être ni être, ni espace, ni ciel au-delà. Qu’est-ce qui bougeait ? Où ? Sous la garde de qui ? Y avait-il de l’eau, profonde et sans fond ? Il n’y avait ni mort ni immortalité, aucun signe de la nuit ni du jour. L’Un respirait sans air, par sa propre force ; rien d’autre n’existait. Au début, l’obscurité cachait l’obscurité, tout était un flot indistinct. L’Un, enveloppé de vide, naquit par la force de la chaleur. Le désir vint sur lui au début : ce fut la première semence de la pensée. Des sages, en cherchant dans leur cœur, trouvèrent dans le non-être le lien de l’être. Leur corde était tendue en travers : y avait-il un bas ? un haut ? Il y avait des semeurs et des puissances, une force en bas, un élan en haut. Mais qui sait vraiment ? Qui peut dire d’où vient cette création ? Les dieux sont venus après. Alors qui sait d’où elle est sortie ? D’où vient cette création, si quelqu’un l’a faite ou non, celui qui la surveille du plus haut du ciel le sait. Ou peut-être ne le sait-il pas.",
+   "choix": [
+    {
+     "mot": "yadi vā na veda (7)",
+     "sens_possibles": "« ou bien s’il ne le sait pas » ; « à moins que lui aussi ne le sache pas »",
+     "retenu": "« ou peut-être ne le sait-il pas »",
+     "raison": "Yadi vā veut dire « ou si ». La phrase reste ouverte et l’hymne s’arrête là. Geldner, Macdonell et Griffith gardent tous ce doute."
+    },
+    {
+     "mot": "dadhe (7)",
+     "sens_possibles": "« il l’a établie (pour lui-même) » ; « elle a été établie, elle s’est établie »",
+     "retenu": "« si quelqu’un l’a faite ou non »",
+     "raison": "La forme est un moyen, dont le sujet n’est pas dit. Les traducteurs comprennent « il ». Le sens « elle s’est posée » reste possible."
+    },
+    {
+     "mot": "asat, sat (1, 4)",
+     "sens_possibles": "non-être et être ; irréel et réel ; ce qui n’est pas ordonné et ce qui l’est",
+     "retenu": "non-être et être",
+     "raison": "C’est le sens premier : participe du verbe « être », avec ou sans négation. Le texte nie les deux à la fois : ce n’est donc pas un « néant » simple."
+    },
+    {
+     "mot": "visṛṣṭi (6, 7)",
+     "sens_possibles": "émission, jaillissement ; création, monde créé",
+     "retenu": "« émission » dans le mot à mot, « création » dans la version lisible",
+     "raison": "Le mot vient d’un verbe « lâcher, laisser couler ». Il ne dit pas « fait à partir de rien », et n’oblige pas à penser un fabricant."
+    },
+    {
+     "mot": "ābhu (3)",
+     "sens_possibles": "« vide » (Grassmann, Monier-Williams) ; « en devenir » (Macdonell) ; « force de vie » (Geldner)",
+     "retenu": "laissé ouvert : « vide (ou : en devenir) »",
+     "raison": "Le mot est très rare. Les dictionnaires et les traducteurs se contredisent."
+    },
+    {
+     "mot": "āvarīvaḥ (1)",
+     "sens_possibles": "« allait et venait », du verbe tourner ; « couvrait », du verbe couvrir",
+     "retenu": "« allait et venait »",
+     "raison": "C’est l’analyse de Zurich et la traduction de Geldner. Griffith et Macdonell suivent l’autre sens."
+    },
+    {
+     "mot": "tapas (3)",
+     "sens_possibles": "chaleur ; ardeur ; ascèse",
+     "retenu": "chaleur",
+     "raison": "Grassmann hésite ici entre chaleur et ascèse. Chaleur est le sens ancien et ne suppose personne."
+    }
+   ],
+   "comparaison": {
+    "traduction": "K. F. Geldner, Der Rig-Veda (Harvard Oriental Series, réédition de 2003) ; A. A. Macdonell, Hymns from the Rigveda",
+    "constat": "nuance",
+    "note": "Même sens pour l’ensemble, et même doute final. Geldner : « der allein weiß es, es sei denn, daß auch er es nicht weiß ». Différences sur ābhu (strophe 3), āvarīvaḥ (strophe 1) et la fin de la strophe 5."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte bien transmis, grammaire claire, strophes 6-7 confirmées par un autre Véda. Mais aucun manuscrit ancien lu, et les strophes 3 et 5 restent obscures.",
+   "entrees": [
+    "P-010",
+    "P-008",
+    "O-078"
+   ],
+   "effet": "L’hymne ne tranche pas entre créateur et absence de créateur : il pose la question et finit sur un doute. Il ne soutient pas une création à partir de rien (l’Un est déjà là, et le mot employé est « émission ») ni un univers sans cause. Il est surtout proche de M-06 : l’explication ultime nous échappe peut-être. On ne peut donc le citer ni comme preuve d’un Dieu créateur, ni comme annonce de la physique moderne. La phrase « les dieux sont venus après » montre que ce texte place les dieux dans le monde, pas à son origine.",
+   "sources": [
+    "S-2331",
+    "S-2332",
+    "S-2333",
+    "S-2334",
+    "S-2336",
+    "S-463",
+    "S-470",
+    "S-460"
+   ]
+  },
+  {
+   "id": "L-050",
+   "reference": "Rig-Véda 1, 164, 46",
+   "tradition": "hindouisme",
+   "langue": "sanskrit védique",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition imprimée de T. Aufrecht (Bonn, 1877), saisie GRETIL et VedaWeb",
+    "type": "edition",
+    "date": "1877 pour l’édition ; hymnes composés vers la fin du IIe millénaire av. J.-C.",
+    "methode_date": "Édition : page de titre. Composition : estimation des historiens d’après la langue, sans date écrite. Le plus ancien manuscrit daté de Pune est de 1464 (S-463) ; un manuscrit partiel daté de 1361 est signalé (S-470).",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_Rgveda-edAufrecht.txt",
+    "lu": "La strophe entière dans l’édition. Aucun manuscrit ouvert. Transmission surtout orale pendant des siècles ; manuscrits conservés très tardifs.",
+    "restitue": "rien"
+   },
+   "texte": "इन्द्रं॑ मि॒त्रं वरु॑णम॒ग्निमा॑हु॒रथो॑ दि॒व्यः स सु॑प॒र्णो ग॒रुत्मा॑न् । एकं॒ सद्विप्रा॑ बहु॒धा व॑दन्त्य॒ग्निं य॒मं मा॑त॒रिश्वा॑नमाहुः ॥",
+   "translitteration": "índram mitráṁ váruṇam agním āhur átho divyáḥ sá suparṇó garútmān / ékaṁ sád víprā bahudhā́ vadanty agníṁ yamám mātaríśvānam āhuḥ",
+   "edition": {
+    "nom": "Texte VedaWeb (devanagari de D. Eichler)",
+    "difference": "aucune qui change le sens ; comparaison faite par script"
+   },
+   "variantes": [
+    {
+     "temoin": "Atharva-Véda 9, 10, 28 (école Shaunaka)",
+     "lecture": "mêmes mots",
+     "effet": "Confirme le texte. Ce n’est pas un second auteur : l’Atharva-Véda reprend la strophe.",
+     "sources": [
+      "S-2335"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "índram",
+     "base": "índra-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "Indra"
+    },
+    {
+     "forme": "mitrám",
+     "base": "mitrá-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "Mitra"
+    },
+    {
+     "forme": "váruṇam",
+     "base": "váruṇa-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "Varuna"
+    },
+    {
+     "forme": "agním",
+     "base": "agní-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "Agni, le feu"
+    },
+    {
+     "forme": "āhuḥ",
+     "base": "√ah-",
+     "analyse": "3e personne, pluriel, parfait, indicatif, actif",
+     "sens": "dire, appeler"
+    },
+    {
+     "forme": "átha",
+     "base": "átha",
+     "analyse": "invariable",
+     "sens": "alors ; et aussi"
+    },
+    {
+     "forme": "u",
+     "base": "u",
+     "analyse": "invariable",
+     "sens": "et, or"
+    },
+    {
+     "forme": "divyáḥ",
+     "base": "divyá-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "céleste"
+    },
+    {
+     "forme": "sá",
+     "base": "sá- ~ tá-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "suparṇáḥ",
+     "base": "suparṇá-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "aux belles ailes, l’oiseau"
+    },
+    {
+     "forme": "garútmān",
+     "base": "garútmant-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "Garutmant, oiseau céleste lié au soleil"
+    },
+    {
+     "forme": "ékam",
+     "base": "éka-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "un, l’Un"
+    },
+    {
+     "forme": "sát",
+     "base": "√as-",
+     "analyse": "nominatif ou accusatif, neutre, singulier, présent, actif",
+     "sens": "ce qui est, l’être"
+    },
+    {
+     "forme": "víprāḥ",
+     "base": "vípra-",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "inspiré, poète"
+    },
+    {
+     "forme": "bahudhā́",
+     "base": "bahudhā́",
+     "analyse": "invariable",
+     "sens": "de plusieurs façons"
+    },
+    {
+     "forme": "vadanti",
+     "base": "√vadⁱ-",
+     "analyse": "3e personne, pluriel, présent, indicatif, actif",
+     "sens": "parler, nommer"
+    },
+    {
+     "forme": "yamám",
+     "base": "yamá-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "Yama"
+    },
+    {
+     "forme": "mātaríśvānam",
+     "base": "mātaríśvan-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "Matarishvan"
+    }
+   ],
+   "litterale": "Indra, Mitra, Varuna, Agni, disent-ils, et aussi c’est lui, le céleste, l’oiseau aux belles ailes, Garutmant. Ce qui est un, les inspirés le disent de plusieurs façons : Agni, Yama, Matarishvan, disent-ils.",
+   "lisible": "On l’appelle Indra, Mitra, Varuna, Agni ; c’est aussi Garutmant, l’oiseau céleste aux belles ailes. Ce qui est un, les poètes inspirés lui donnent plusieurs noms : ils l’appellent Agni, Yama, Matarishvan.",
+   "choix": [
+    {
+     "mot": "ekaṃ sat",
+     "sens_possibles": "« ce qui est un » ; « l’Un qui existe » ; « l’être unique »",
+     "retenu": "« ce qui est un »",
+     "raison": "Les deux mots sont au neutre : une chose, pas une personne. Le texte ne dit pas « un seul Dieu »."
+    },
+    {
+     "mot": "āhuḥ (complément non exprimé)",
+     "sens_possibles": "« on l’appelle », lui ou cela : l’Un, le Soleil ou Agni",
+     "retenu": "« on l’appelle »",
+     "raison": "La strophe ne nomme pas ce dont elle parle. Garutmant est lié au soleil, d’après Grassmann. L’hymne est une suite d’énigmes."
+    },
+    {
+     "mot": "bahudhā vadanti",
+     "sens_possibles": "« disent de plusieurs façons » ; « nomment diversement »",
+     "retenu": "« lui donnent plusieurs noms »",
+     "raison": "La suite de la phrase est une liste de noms."
+    }
+   ],
+   "comparaison": {
+    "traduction": "K. F. Geldner, Der Rig-Veda (Harvard Oriental Series, réédition de 2003)",
+    "constat": "accord",
+    "note": "Geldner : « Was nur das Eine ist, benennen die Redekundigen vielfach. » Il met lui aussi l’Un au neutre et ne dit pas « Dieu »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Phrase courte, grammaire claire, texte repris à l’identique par l’Atharva-Véda. Mais édition moderne, et la chose désignée par « l’Un » n’est pas dite.",
+   "entrees": [
+    "O-032",
+    "O-034",
+    "P-020"
+   ],
+   "effet": "Le verset est un vrai appui ancien pour l’idée que plusieurs noms divins peuvent viser une même réalité ; il affaiblit donc un peu « les religions se contredisent, donc elles sont fausses » (O-032). Mais il ne parle que des dieux védiques entre eux, il dit « ce qui est un » au neutre et pas « un seul Dieu personnel ». L’étendre à toutes les religions du monde, c’est ajouter au texte.",
+   "sources": [
+    "S-2331",
+    "S-2332",
+    "S-2333",
+    "S-2335",
+    "S-463"
+   ]
+  },
+  {
+   "id": "L-051",
+   "reference": "Rig-Véda 10, 90, 1-3 et 11-12 (hymne à l’Homme premier)",
+   "tradition": "hindouisme",
+   "langue": "sanskrit védique",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition imprimée de T. Aufrecht (Bonn, 1877), saisie GRETIL et VedaWeb",
+    "type": "edition",
+    "date": "1877 pour l’édition ; hymnes composés vers la fin du IIe millénaire av. J.-C.",
+    "methode_date": "Édition : page de titre. Composition : estimation des historiens d’après la langue, sans date écrite. Le plus ancien manuscrit daté de Pune est de 1464 (S-463) ; un manuscrit partiel daté de 1361 est signalé (S-470).",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_Rgveda-edAufrecht.txt",
+    "lu": "Les cinq strophes dans l’édition. Aucun manuscrit ouvert. Transmission surtout orale pendant des siècles ; manuscrits conservés très tardifs.",
+    "restitue": "rien"
+   },
+   "texte": "स॒हस्र॑शीर्षा॒ पुरु॑षः सहस्रा॒क्षः स॒हस्र॑पात् । स भूमिं॑ वि॒श्वतो॑ वृ॒त्वात्य॑तिष्ठद्दशाङ्गु॒लम् ॥ (1) पुरु॑ष ए॒वेदं सर्वं॒ यद्भू॒तं यच्च॒ भव्य॑म् । उ॒तामृ॑त॒त्वस्येशा॑नो॒ यदन्ने॑नाति॒रोह॑ति ॥ (2) ए॒तावा॑नस्य महि॒मातो॒ ज्यायाँ॑श्च॒ पूरु॑षः । पादो॑ऽस्य॒ विश्वा॑ भू॒तानि॑ त्रि॒पाद॑स्या॒मृतं॑ दि॒वि ॥ (3) यत्पुरु॑षं॒ व्यद॑धुः कति॒धा व्य॑कल्पयन् । मुखं॒ किम॑स्य॒ कौ बा॒हू का ऊ॒रू पादा॑ उच्येते ॥ (11) ब्रा॒ह्म॒णो॑ऽस्य॒ मुख॑मासीद्बा॒हू रा॑ज॒न्यः॑ कृ॒तः । ऊ॒रू तद॑स्य॒ यद्वैश्यः॑ प॒द्भ्यां शू॒द्रो अ॑जायत ॥ (12)",
+   "translitteration": "sahásraśīrṣā púruṣaḥ sahasrākṣáḥ sahásrapāt / sá bhū́miṁ viśváto vr̥tvā́ty atiṣṭhad daśāṅgulám (1) // púruṣa evédáṁ sárvaṁ yád bhūtáṁ yác ca bhávyam / utā́mr̥tatvásyéśāno yád ánnenātiróhati (2) // etā́vān asya mahimā́to jyā́yāṁś ca pū́ruṣaḥ / pā́do 'sya víśvā bhūtā́ni tripā́d asyāmŕ̥taṁ diví (3) // yát púruṣaṁ vy ádadhuḥ katidhā́ vy àkalpayan / múkhaṁ kím asya kaú bāhū́ kā́ ūrū́ pā́dā ucyete (11) // brāhmaṇò 'sya múkham āsīd bāhū́ rājanyàḥ kr̥táḥ / ūrū́ tád asya yád vaíśyaḥ padbhyā́ṁ śūdró ajāyata (12)",
+   "edition": {
+    "nom": "Texte VedaWeb ; Atharva-Véda 19, 6 ; Yajur-Véda blanc 31",
+    "difference": "Même texte dans VedaWeb. Les deux autres Védas ont quelques mots différents, voir les variantes."
+   },
+   "variantes": [
+    {
+     "temoin": "Atharva-Véda 19, 6, 6",
+     "lecture": "« le guerrier devint les deux bras » (rājanyò ’bhavat) au lieu de « fut fait » ; « son milieu » (mádhyaṃ) au lieu de « ses cuisses »",
+     "effet": "Les groupes et leur ordre ne changent pas. Les parties du corps, elles, ont bougé.",
+     "sources": [
+      "S-2335"
+     ]
+    },
+    {
+     "temoin": "Atharva-Véda 19, 6, 4",
+     "lecture": "« maître de l’immortalité, qui fut avec un autre » (yád anyénā́bhavat sahá) au lieu de « qui croît au-delà par la nourriture »",
+     "effet": "Montre que la fin de la strophe 2 n’était déjà plus bien comprise.",
+     "sources": [
+      "S-2335"
+     ]
+    },
+    {
+     "temoin": "Yajur-Véda blanc 31, 1",
+     "lecture": "sarvata spṛtvā, « ayant gagné de toutes parts », au lieu de viśvato vṛtvā, « ayant couvert de tous côtés »",
+     "effet": "aucun sur l’argument",
+     "sources": [
+      "S-2337"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "sahásraśīrṣā",
+     "base": "sahásraśīrṣan-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "aux mille têtes"
+    },
+    {
+     "forme": "púruṣaḥ",
+     "base": "púruṣa-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "homme, personne ; ici l’Homme premier"
+    },
+    {
+     "forme": "sahasrākṣáḥ",
+     "base": "sahasrākṣá-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "aux mille yeux"
+    },
+    {
+     "forme": "sahásrapāt",
+     "base": "sahásrapad-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "aux mille pieds"
+    },
+    {
+     "forme": "sá",
+     "base": "sá- ~ tá-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "bhū́mim",
+     "base": "bhū́mi-",
+     "analyse": "accusatif, féminin, singulier",
+     "sens": "la terre"
+    },
+    {
+     "forme": "viśvátas",
+     "base": "viśvátas",
+     "analyse": "invariable",
+     "sens": "de tous côtés"
+    },
+    {
+     "forme": "vr̥tvā́",
+     "base": "√vr̥-",
+     "analyse": "absolutif",
+     "sens": "couvrir"
+    },
+    {
+     "forme": "áti",
+     "base": "áti",
+     "analyse": "invariable",
+     "sens": "préverbe : au-delà"
+    },
+    {
+     "forme": "atiṣṭhat",
+     "base": "√sthā-",
+     "analyse": "3e personne, singulier, imparfait, indicatif, actif",
+     "sens": "se tenir ; avec áti : dépasser"
+    },
+    {
+     "forme": "daśāṅgulám",
+     "base": "daśāṅgulá-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "la largeur de dix doigts"
+    },
+    {
+     "forme": "evá",
+     "base": "evá",
+     "analyse": "invariable",
+     "sens": "justement, seulement"
+    },
+    {
+     "forme": "idám",
+     "base": "ayám",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "ceci, ce monde-ci ; lui"
+    },
+    {
+     "forme": "sárvam",
+     "base": "sárva-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "tout"
+    },
+    {
+     "forme": "yát",
+     "base": "yá-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "qui, ce qui ; quand"
+    },
+    {
+     "forme": "bhūtám",
+     "base": "√bhū-",
+     "analyse": "nominatif ou accusatif, masculin ou neutre, singulier, participe passé passif",
+     "sens": "devenir, être ; avec ā́ : venir à l’être"
+    },
+    {
+     "forme": "ca",
+     "base": "ca",
+     "analyse": "invariable",
+     "sens": "et"
+    },
+    {
+     "forme": "bhávyam",
+     "base": "bhávya-",
+     "analyse": "nominatif ou accusatif, masculin ou neutre, singulier",
+     "sens": "qui sera"
+    },
+    {
+     "forme": "utá",
+     "base": "utá",
+     "analyse": "invariable",
+     "sens": "et aussi"
+    },
+    {
+     "forme": "amr̥tatvásya",
+     "base": "amr̥tatvá-",
+     "analyse": "génitif, neutre, singulier",
+     "sens": "immortalité"
+    },
+    {
+     "forme": "ī́śānaḥ",
+     "base": "√īś-",
+     "analyse": "nominatif, masculin, singulier, moyen",
+     "sens": "être maître de"
+    },
+    {
+     "forme": "ánnena",
+     "base": "ánna-",
+     "analyse": "instrumental, neutre, singulier",
+     "sens": "nourriture"
+    },
+    {
+     "forme": "atiróhati",
+     "base": "√ruh-",
+     "analyse": "3e personne, singulier, présent, indicatif, actif",
+     "sens": "croître ; avec áti : croître au-delà"
+    },
+    {
+     "forme": "etā́vān",
+     "base": "etā́vant-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "si grand"
+    },
+    {
+     "forme": "asya",
+     "base": "ayám",
+     "analyse": "génitif, masculin ou neutre, singulier",
+     "sens": "ceci, ce monde-ci ; lui"
+    },
+    {
+     "forme": "mahimā́",
+     "base": "mahimán-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "grandeur, puissance"
+    },
+    {
+     "forme": "átas",
+     "base": "átas",
+     "analyse": "invariable",
+     "sens": "que cela, de là"
+    },
+    {
+     "forme": "jyā́yān",
+     "base": "jyā́yaṁs-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "plus grand"
+    },
+    {
+     "forme": "pū́ruṣaḥ",
+     "base": "pū́ruṣa-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "homme, personne ; ici l’Homme premier"
+    },
+    {
+     "forme": "pā́daḥ",
+     "base": "pā́da-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "pied, quart"
+    },
+    {
+     "forme": "víśvā",
+     "base": "víśva-",
+     "analyse": "nominatif, neutre, pluriel",
+     "sens": "tout"
+    },
+    {
+     "forme": "bhūtā́ni",
+     "base": "√bhū-",
+     "analyse": "nominatif, neutre, pluriel, participe passé passif",
+     "sens": "devenir, être ; avec ā́ : venir à l’être"
+    },
+    {
+     "forme": "tripā́t",
+     "base": "tripád-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "trois quarts"
+    },
+    {
+     "forme": "amŕ̥tam",
+     "base": "amŕ̥ta-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "non-mort, immortel"
+    },
+    {
+     "forme": "diví",
+     "base": "dyú- ~ div-",
+     "analyse": "locatif, masculin, singulier",
+     "sens": "le ciel"
+    },
+    {
+     "forme": "púruṣam",
+     "base": "púruṣa-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "homme, personne ; ici l’Homme premier"
+    },
+    {
+     "forme": "ví",
+     "base": "ví",
+     "analyse": "invariable",
+     "sens": "préverbe : à part"
+    },
+    {
+     "forme": "ádadhuḥ",
+     "base": "√dhā-",
+     "analyse": "3e personne, pluriel, imparfait, indicatif, actif",
+     "sens": "poser, établir ; avec ápi : couvrir ; avec ví : diviser"
+    },
+    {
+     "forme": "katidhā́",
+     "base": "katidhā́",
+     "analyse": "invariable",
+     "sens": "en combien de parts"
+    },
+    {
+     "forme": "akalpayan",
+     "base": "√kl̥p-",
+     "analyse": "3e personne, pluriel, imparfait, indicatif, actif",
+     "sens": "disposer, partager"
+    },
+    {
+     "forme": "múkham",
+     "base": "múkha-",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "bouche, visage"
+    },
+    {
+     "forme": "kím",
+     "base": "ká-",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "qui ? quoi ? ou simple marque de question"
+    },
+    {
+     "forme": "asya",
+     "base": "ayám",
+     "analyse": "génitif, masculin, singulier",
+     "sens": "ceci, ce monde-ci ; lui"
+    },
+    {
+     "forme": "kaú",
+     "base": "ká-",
+     "analyse": "nominatif, masculin, duel",
+     "sens": "qui ? quoi ? ou simple marque de question"
+    },
+    {
+     "forme": "bāhū́",
+     "base": "bāhú-",
+     "analyse": "nominatif, masculin, duel",
+     "sens": "bras"
+    },
+    {
+     "forme": "ūrū́",
+     "base": "ūrú-",
+     "analyse": "nominatif, masculin, duel",
+     "sens": "cuisse"
+    },
+    {
+     "forme": "pā́dau",
+     "base": "pád-",
+     "analyse": "nominatif, masculin, duel",
+     "sens": "pied"
+    },
+    {
+     "forme": "ucyete",
+     "base": "√vac-",
+     "analyse": "3e personne, duel, présent, indicatif, passif",
+     "sens": "dire"
+    },
+    {
+     "forme": "brāhmaṇáḥ",
+     "base": "brāhmaṇá-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "brahmane, prêtre"
+    },
+    {
+     "forme": "āsīt",
+     "base": "√as-",
+     "analyse": "3e personne, singulier, imparfait, indicatif, actif",
+     "sens": "être"
+    },
+    {
+     "forme": "rājanyàḥ",
+     "base": "rājanyà-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "homme de rang princier, guerrier"
+    },
+    {
+     "forme": "kr̥táḥ",
+     "base": "√kr̥-",
+     "analyse": "nominatif, masculin, singulier, participe passé passif",
+     "sens": "faire"
+    },
+    {
+     "forme": "tát",
+     "base": "sá- ~ tá-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "vaíśyaḥ",
+     "base": "vaíśya-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "homme du peuple, producteur"
+    },
+    {
+     "forme": "padbhyā́m",
+     "base": "pád-",
+     "analyse": "ablatif, masculin, duel",
+     "sens": "pied"
+    },
+    {
+     "forme": "śūdráḥ",
+     "base": "śūdrá-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "serviteur, quatrième groupe"
+    },
+    {
+     "forme": "ajāyata",
+     "base": "√janⁱ-",
+     "analyse": "3e personne, singulier, imparfait, indicatif, moyen",
+     "sens": "naître, engendrer"
+    }
+   ],
+   "litterale": "(1) Aux mille têtes est l’Homme, aux mille yeux, aux mille pieds. Ayant couvert la terre de tous côtés, il dépassait de dix doigts. (2) L’Homme est tout ceci, ce qui fut et ce qui sera ; et il est maître de l’immortalité, quand il croît au-delà par la nourriture. (3) Telle est sa grandeur, et plus grand que cela est l’Homme. Un quart de lui, ce sont tous les êtres ; trois quarts de lui, c’est l’immortel au ciel. (11) Quand ils divisèrent l’Homme, en combien de parts le disposèrent-ils ? Sa bouche, qu’est-ce ? ses deux bras ? ses deux cuisses, ses deux pieds, comment les nomme-t-on ? (12) Le brahmane fut sa bouche ; ses deux bras furent faits le guerrier ; ses deux cuisses, ce fut le vaishya ; de ses deux pieds naquit le shudra.",
+   "lisible": "L’Homme premier a mille têtes, mille yeux, mille pieds. Il couvrait toute la terre et la dépassait encore de dix doigts. Il est tout ce qui a été et tout ce qui sera. Il est maître de l’immortalité, et il grandit encore par la nourriture. Si grande que soit sa grandeur, il est plus grand qu’elle : tous les êtres sont un quart de lui, les trois autres quarts sont ce qui ne meurt pas, au ciel. Quand on partagea l’Homme, en combien de parts l’a-t-on fait ? Que devinrent sa bouche, ses bras, ses cuisses, ses pieds ? Le prêtre fut sa bouche, le guerrier fut fait de ses bras, le producteur fut ses cuisses, et de ses pieds naquit le serviteur.",
+   "choix": [
+    {
+     "mot": "āsīt, kṛtaḥ, ajāyata (12)",
+     "sens_possibles": "« fut », « fut fait », « naquit »",
+     "retenu": "un mot différent pour chacun",
+     "raison": "Trois groupes « sont » une partie du corps. Seul le shudra « naît de » (ablatif) une partie du corps. Traduire « sortit de » partout ajoute donc au texte."
+    },
+    {
+     "mot": "brāhmaṇa, rājanya, vaiśya, śūdra",
+     "sens_possibles": "quatre fonctions sociales ; quatre castes de naissance",
+     "retenu": "quatre groupes nommés par leur fonction",
+     "raison": "Le verset donne des noms et un ordre du corps, de haut en bas. Il ne parle ni de naissance dans un groupe, ni de mariage, ni d’impureté, ni d’interdits."
+    },
+    {
+     "mot": "puruṣa",
+     "sens_possibles": "homme ; personne ; esprit ; Homme premier",
+     "retenu": "« l’Homme », Homme premier",
+     "raison": "Il a un corps que l’on partage. Grassmann donne ce sens pour cet hymne."
+    },
+    {
+     "mot": "yad annenātirohati (2)",
+     "sens_possibles": "« quand il croît par la nourriture » ; « et de ce qui croît par la nourriture »",
+     "retenu": "le premier, sans certitude",
+     "raison": "La phrase est obscure : l’Atharva-Véda la remplace par autre chose, et Geldner choisit le second sens."
+    }
+   ],
+   "comparaison": {
+    "traduction": "K. F. Geldner, Der Rig-Veda (Harvard Oriental Series, réédition de 2003)",
+    "constat": "nuance",
+    "note": "Geldner écrit que la bouche « ward zum Brahmanen », devint le brahmane : même rapport, vu dans l’autre sens. Il comprend autrement la fin de la strophe 2."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Strophes 1, 3, 11 et 12 claires et confirmées par deux autres Védas. Fin de la strophe 2 incertaine. Pas de manuscrit ancien lu.",
+   "entrees": [],
+   "effet": "Aucun argument du dossier ne porte sur les castes. Si l’on en écrit un, il faut dire deux choses à la fois. D’un côté, le texte sacré place bien quatre groupes dans le corps de l’Homme premier, avec les serviteurs aux pieds : c’est un ordre social présenté comme aussi vieux que le monde. De l’autre, il ne pose aucune règle de naissance ni aucun interdit. Contrôle par script : vaiśya, śūdra et rājanya n’apparaissent qu’ici dans les 10 552 versets du Rig-Véda, dans un hymne que Grassmann dit « très tardif ». Le système des castes complet ne peut donc pas être lu dans ce seul verset.",
+   "sources": [
+    "S-2331",
+    "S-2332",
+    "S-2333",
+    "S-2335",
+    "S-2337",
+    "S-463"
+   ]
+  },
+  {
+   "id": "L-052",
+   "reference": "Brihadaranyaka-Upanishad 3, 9, 1 (combien de dieux ?)",
+   "tradition": "hindouisme",
+   "langue": "sanskrit (prose védique)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition numérique GRETIL, version Kanva, contrôlée sur l’édition Limaye et Vadekar (Poona, 1958)",
+    "type": "edition",
+    "date": "Édition numérique de 2020, d’après des éditions imprimées",
+    "methode_date": "Édition : en-tête du fichier. Composition : estimation des historiens (S-474), sans date écrite. Aucun manuscrit ancien de ce passage n’a pu être ouvert. Le commentaire attribué à Shankara, VIIIe siècle (S-476), est le plus ancien témoin indirect connu ici.",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bRhadAraNyakopaniSadkANva-recension-comm.txt",
+    "lu": "Le passage entier, en translittération savante (la source ne donne pas de devanagari). Transmission surtout orale pendant des siècles ; manuscrits conservés très tardifs.",
+    "restitue": "rien"
+   },
+   "texte": "atha hainaṃ vidagdhaḥ śākalyaḥ papraccha -- kati devā yājñavalkyeti | sa haitayaiva nividā pratipede yāvanto vaiśvadevasya nividy ucyante | trayaś ca trī ca śatā trayaś ca trī ca sahasreti | om iti hovāca | katy eva devā yājñavalkyeti | trayastriṃśad iti | om iti hovāca | katy eva devā yājñavalkyeti | ṣaḍ iti | om iti hovāca | katy eva devā yājñavalkyeti | traya iti | om iti hovāca | katy eva devā yājñavalkyeti | dvāv iti | om iti hovāca | katy eva devā yājñavalkyeti | adhyardha iti | om iti hovāca | katy eva devā yājñavalkyeti | eka iti | om iti hovāca | katame te trayaś ca trī ca śatā trayaś ca trī ca sahasreti",
+   "translitteration": "Mots séparés, liaisons défaites : atha ha enam vidagdhaḥ śākalyaḥ papraccha kati devāḥ yājñavalkya iti | saḥ ha etayā eva nividā pratipede yāvantaḥ vaiśvadevasya nividi ucyante | trayaḥ ca trī ca śatā trayaḥ ca trī ca sahasrā iti | om iti ha uvāca | kati eva devāḥ yājñavalkya iti | trayastriṃśat iti | om iti ha uvāca | kati eva devāḥ yājñavalkya iti | ṣaṭ iti | om iti ha uvāca | kati eva devāḥ yājñavalkya iti | trayaḥ iti | om iti ha uvāca | kati eva devāḥ yājñavalkya iti | dvau iti | om iti ha uvāca | kati eva devāḥ yājñavalkya iti | adhyardhaḥ iti | om iti ha uvāca | kati eva devāḥ yājñavalkya iti | ekaḥ iti | om iti ha uvāca | katame te trayaḥ ca trī ca śatā trayaḥ ca trī ca sahasrā iti",
+   "edition": {
+    "nom": "Digital Corpus of Sanskrit (O. Hellwig)",
+    "difference": "aucune qui change le sens"
+   },
+   "variantes": [],
+   "mots": [
+    {
+     "forme": "atha",
+     "base": "atha",
+     "analyse": "adverbe",
+     "sens": "alors, ensuite"
+    },
+    {
+     "forme": "ha",
+     "base": "ha",
+     "analyse": "particule",
+     "sens": "certes, dit-on"
+    },
+    {
+     "forme": "enam",
+     "base": "enad",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "lui, le"
+    },
+    {
+     "forme": "vidagdhaḥ",
+     "base": "vidagdha",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "Vidagdha (nom ; le mot veut dire « brûlé » ou « habile »)"
+    },
+    {
+     "forme": "śākalyaḥ",
+     "base": "śākalya",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "Shakalya, fils ou descendant de Shakala"
+    },
+    {
+     "forme": "papraccha",
+     "base": "pracch",
+     "analyse": "3e personne, singulier, passé, indicatif",
+     "sens": "interroger"
+    },
+    {
+     "forme": "kati",
+     "base": "kati",
+     "analyse": "interrogatif de nombre, invariable",
+     "sens": "combien"
+    },
+    {
+     "forme": "devāḥ",
+     "base": "deva",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "dieu"
+    },
+    {
+     "forme": "yājñavalkya",
+     "base": "yājñavalkya",
+     "analyse": "vocatif, masculin, singulier",
+     "sens": "Yajnavalkya"
+    },
+    {
+     "forme": "iti",
+     "base": "iti",
+     "analyse": "particule",
+     "sens": "marque de citation"
+    },
+    {
+     "forme": "saḥ",
+     "base": "tad",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "etayā",
+     "base": "etad",
+     "analyse": "instrumental, féminin, singulier",
+     "sens": "celui-ci, ceci"
+    },
+    {
+     "forme": "eva",
+     "base": "eva",
+     "analyse": "particule",
+     "sens": "justement, seulement"
+    },
+    {
+     "forme": "nividā",
+     "base": "nivid",
+     "analyse": "instrumental, féminin, singulier",
+     "sens": "formule d’appel aux dieux dans le rite"
+    },
+    {
+     "forme": "pratipede",
+     "base": "pratipad",
+     "analyse": "3e personne, singulier, passé, indicatif",
+     "sens": "répondre, s’avancer"
+    },
+    {
+     "forme": "yāvantaḥ",
+     "base": "yāvat",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "autant que"
+    },
+    {
+     "forme": "vaiśvadevasya",
+     "base": "vaiśvadeva",
+     "analyse": "génitif, neutre, singulier",
+     "sens": "(chant) pour Tous-les-dieux"
+    },
+    {
+     "forme": "nividi",
+     "base": "nivid",
+     "analyse": "locatif, féminin, singulier",
+     "sens": "formule d’appel aux dieux dans le rite"
+    },
+    {
+     "forme": "ucyante",
+     "base": "vac",
+     "analyse": "3e personne, pluriel, présent, indicatif, passif",
+     "sens": "dire"
+    },
+    {
+     "forme": "trayaḥ",
+     "base": "tri",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "trois"
+    },
+    {
+     "forme": "ca",
+     "base": "ca",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "trī",
+     "base": "tri",
+     "analyse": "nominatif, neutre, pluriel",
+     "sens": "trois"
+    },
+    {
+     "forme": "śatā",
+     "base": "śata",
+     "analyse": "nominatif, neutre, pluriel",
+     "sens": "cent"
+    },
+    {
+     "forme": "sahasrā",
+     "base": "sahasra",
+     "analyse": "nominatif, neutre, pluriel",
+     "sens": "mille"
+    },
+    {
+     "forme": "om",
+     "base": "oṃ",
+     "analyse": "interjection",
+     "sens": "oui, soit"
+    },
+    {
+     "forme": "uvāca",
+     "base": "vac",
+     "analyse": "3e personne, singulier, passé, indicatif",
+     "sens": "dire"
+    },
+    {
+     "forme": "trayastriṃśat",
+     "base": "trayastriṃśat",
+     "analyse": "nominatif, féminin, singulier",
+     "sens": "trente-trois"
+    },
+    {
+     "forme": "ṣaṭ",
+     "base": "ṣaṣ",
+     "analyse": "nominatif, pluriel",
+     "sens": "six"
+    },
+    {
+     "forme": "dvau",
+     "base": "dvi",
+     "analyse": "nominatif, masculin, duel",
+     "sens": "deux"
+    },
+    {
+     "forme": "adhyardhaḥ",
+     "base": "adhyardha",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "un et demi, littéralement « avec une moitié en plus »"
+    },
+    {
+     "forme": "ekaḥ",
+     "base": "eka",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "un, seul"
+    },
+    {
+     "forme": "katame",
+     "base": "katama",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "lequel ? lesquels ?"
+    },
+    {
+     "forme": "te",
+     "base": "tad",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "celui-là, cela"
+    }
+   ],
+   "litterale": "Alors Vidagdha Shakalya l’interrogea : « Combien de dieux, Yajnavalkya ? » Il répondit par cette formule d’appel même : « Autant qu’il en est nommé dans l’appel du chant à Tous-les-dieux : trois et trois cents, et trois et trois mille. » « Oui », dit-il, « combien de dieux au juste, Yajnavalkya ? » « Trente-trois. » « Oui », dit-il, « combien de dieux au juste, Yajnavalkya ? » « Six. » « Oui », dit-il, « combien de dieux au juste, Yajnavalkya ? » « Trois. » « Oui », dit-il, « combien de dieux au juste, Yajnavalkya ? » « Deux. » « Oui », dit-il, « combien de dieux au juste, Yajnavalkya ? » « Un et demi. » « Oui », dit-il, « combien de dieux au juste, Yajnavalkya ? » « Un. » « Oui », dit-il, « quels sont ces trois et trois cents, et trois et trois mille ? »",
+   "lisible": "Vidagdha Shakalya lui demanda : « Combien y a-t-il de dieux, Yajnavalkya ? » Il répondit avec les mots de l’appel rituel : « Autant qu’on en nomme dans l’appel à Tous-les-dieux : trois cent trois et trois mille trois. — D’accord. Mais combien au juste ? — Trente-trois. — D’accord. Mais combien au juste ? — Six. — D’accord. Mais combien au juste ? — Trois. — D’accord. Mais combien au juste ? — Deux. — D’accord. Mais combien au juste ? — Un et demi. — D’accord. Mais combien au juste ? — Un. — D’accord. Et qui sont ces trois cent trois et ces trois mille trois ? »",
+   "choix": [
+    {
+     "mot": "katy eva",
+     "sens_possibles": "« combien exactement » ; « combien seulement »",
+     "retenu": "« combien au juste »",
+     "raison": "Eva resserre la question. Chaque réponse est acceptée (« oui »), puis la question revient : les nombres ne s’annulent pas, ils se resserrent."
+    },
+    {
+     "mot": "trī ca śatā … trī ca sahasrā",
+     "sens_possibles": "303 et 3 003, soit 3 306 en tout ; ou des nombres pris un à un",
+     "retenu": "trois cent trois et trois mille trois",
+     "raison": "Lecture simple de la formule. Hérold traduit de même."
+    },
+    {
+     "mot": "eka (un)",
+     "sens_possibles": "un dieu ; un seul principe",
+     "retenu": "« un »",
+     "raison": "Le verset ne dit pas qui. Plus bas (3, 9, 9), le même texte répond : « le souffle ; c’est brahman, on l’appelle cela ». Ce n’est donc pas un dieu personnel unique."
+    }
+   ],
+   "comparaison": {
+    "traduction": "A.-F. Hérold, L’Upanishad du grand Aranyaka, 1894",
+    "constat": "accord",
+    "note": "Même suite de nombres et même formule « combien au juste de dieux »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Prose très simple, sans mot difficile. Mais le témoin est une édition moderne : aucun manuscrit ancien n’a été ouvert.",
+   "entrees": [
+    "O-034",
+    "O-032",
+    "P-020"
+   ],
+   "effet": "Le texte passe de 3 306 dieux à un seul sans dire que les autres sont faux : « d’accord » à chaque étape. Compter les dieux de l’Inde comme 3 306 rivaux (O-034) est donc trop simple, car le texte lui-même les ramène à un. Mais ce « un » est le souffle, appelé brahman et « cela » (3, 9, 9) : ce n’est pas une preuve que tous croyaient au Dieu des monothéismes (P-020). Et les historiens placent ce texte entre 700 et 400 av. J.-C. environ : il ne dit rien de la croyance des premiers humains.",
+   "sources": [
+    "S-2338",
+    "S-2342",
+    "S-2334",
+    "S-2344",
+    "S-461",
+    "S-474",
+    "S-476"
+   ]
+  },
+  {
+   "id": "L-053",
+   "reference": "Brihadaranyaka-Upanishad 2, 3, 6 (« neti neti »)",
+   "tradition": "hindouisme",
+   "langue": "sanskrit (prose védique)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition numérique GRETIL, version Kanva, contrôlée sur l’édition Limaye et Vadekar (Poona, 1958)",
+    "type": "edition",
+    "date": "Édition numérique de 2020, d’après des éditions imprimées",
+    "methode_date": "Édition : en-tête du fichier. Composition : estimation des historiens (S-474), sans date écrite. Aucun manuscrit ancien de ce passage n’a pu être ouvert. Le commentaire attribué à Shankara, VIIIe siècle (S-476), est le plus ancien témoin indirect connu ici.",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bRhadAraNyakopaniSadkANva-recension-comm.txt",
+    "lu": "Le passage entier, en translittération savante (la source ne donne pas de devanagari). Transmission surtout orale pendant des siècles ; manuscrits conservés très tardifs.",
+    "restitue": "rien"
+   },
+   "texte": "tasya haitasya puruṣasya rūpam | yathā māhārajanaṃ vāso yathā pāṇḍvāvikaṃ yathendragopo yathāgnyarcir yathā puṇḍarīkaṃ yathā sakṛdvidyuttam | sakṛdvidyutteva ha vā asya śrīr bhavati ya evaṃ veda | athāta ādeśo neti neti | na hy etasmād iti nety anyat param asti | atha nāmadheyaṃ satyasya satyam iti | prāṇā vai satyam | teṣām eṣa satyam",
+   "translitteration": "Mots séparés, liaisons défaites : tasya ha etasya puruṣasya rūpam | yathā māhārajanam vāsaḥ yathā pāṇḍu āvikam yathā indragopaḥ yathā agni arciḥ yathā puṇḍarīkam yathā sakṛt vidyuttam | sakṛt vidyuttā iva ha vai asya śrīḥ bhavati yaḥ evam veda | atha atas ādeśaḥ na iti na iti | na hi etasmāt iti na iti anyat param asti | atha nāmadheyam satyasya satyam iti | prāṇāḥ vai satyam | teṣām eṣa satyam",
+   "edition": {
+    "nom": "Digital Corpus of Sanskrit (O. Hellwig)",
+    "difference": "aucune qui change le sens"
+   },
+   "variantes": [],
+   "mots": [
+    {
+     "forme": "tasya",
+     "base": "tad",
+     "analyse": "génitif, masculin, singulier",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "ha",
+     "base": "ha",
+     "analyse": "particule",
+     "sens": "certes, dit-on"
+    },
+    {
+     "forme": "etasya",
+     "base": "etad",
+     "analyse": "génitif, masculin, singulier",
+     "sens": "celui-ci, ceci"
+    },
+    {
+     "forme": "puruṣasya",
+     "base": "puruṣa",
+     "analyse": "génitif, masculin, singulier",
+     "sens": "homme, personne"
+    },
+    {
+     "forme": "rūpam",
+     "base": "rūpa",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "forme, apparence"
+    },
+    {
+     "forme": "yathā",
+     "base": "yathā",
+     "analyse": "particule",
+     "sens": "comme"
+    },
+    {
+     "forme": "māhārajanam",
+     "base": "māhārajana",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "teint au safran ou au carthame"
+    },
+    {
+     "forme": "vāsaḥ",
+     "base": "vāsas",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "vêtement"
+    },
+    {
+     "forme": "pāṇḍu",
+     "base": "pāṇḍu",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "blanchâtre"
+    },
+    {
+     "forme": "āvikam",
+     "base": "āvika",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "en laine"
+    },
+    {
+     "forme": "indragopaḥ",
+     "base": "indragopa",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "insecte rouge, cochenille"
+    },
+    {
+     "forme": "agni",
+     "base": "agni",
+     "analyse": "premier membre de composé",
+     "sens": "feu"
+    },
+    {
+     "forme": "arciḥ",
+     "base": "arcis",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "flamme"
+    },
+    {
+     "forme": "puṇḍarīkam",
+     "base": "puṇḍarīka",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "lotus blanc"
+    },
+    {
+     "forme": "sakṛt",
+     "base": "sakṛt",
+     "analyse": "adverbe",
+     "sens": "une seule fois, d’un coup"
+    },
+    {
+     "forme": "vidyuttam",
+     "base": "vidyut",
+     "analyse": "nominatif, neutre, singulier, participe",
+     "sens": "éclair ; briller d’un coup"
+    },
+    {
+     "forme": "vidyuttā",
+     "base": "vidyut",
+     "analyse": "nominatif, féminin, singulier, participe",
+     "sens": "éclair ; briller d’un coup"
+    },
+    {
+     "forme": "iva",
+     "base": "iva",
+     "analyse": "particule",
+     "sens": "comme"
+    },
+    {
+     "forme": "vai",
+     "base": "vai",
+     "analyse": "particule",
+     "sens": "vraiment"
+    },
+    {
+     "forme": "asya",
+     "base": "idam",
+     "analyse": "génitif, masculin, singulier",
+     "sens": "ceci, ce monde ; lui"
+    },
+    {
+     "forme": "śrīḥ",
+     "base": "śrī",
+     "analyse": "nominatif, féminin, singulier",
+     "sens": "éclat, splendeur"
+    },
+    {
+     "forme": "bhavati",
+     "base": "bhū",
+     "analyse": "3e personne, singulier, présent, indicatif",
+     "sens": "être, devenir"
+    },
+    {
+     "forme": "yaḥ",
+     "base": "yad",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "qui ; celui qui"
+    },
+    {
+     "forme": "evam",
+     "base": "evam",
+     "analyse": "adverbe",
+     "sens": "ainsi"
+    },
+    {
+     "forme": "veda",
+     "base": "vid",
+     "analyse": "3e personne, singulier, passé, indicatif",
+     "sens": "savoir ; tenir pour"
+    },
+    {
+     "forme": "atha",
+     "base": "atha",
+     "analyse": "adverbe",
+     "sens": "alors, ensuite"
+    },
+    {
+     "forme": "atas",
+     "base": "atas",
+     "analyse": "adverbe",
+     "sens": "à partir de là"
+    },
+    {
+     "forme": "ādeśaḥ",
+     "base": "ādeśa",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "indication, instruction, règle de remplacement"
+    },
+    {
+     "forme": "na",
+     "base": "na",
+     "analyse": "particule",
+     "sens": "non, ne pas"
+    },
+    {
+     "forme": "iti",
+     "base": "iti",
+     "analyse": "particule",
+     "sens": "marque de citation"
+    },
+    {
+     "forme": "hi",
+     "base": "hi",
+     "analyse": "particule",
+     "sens": "car, en effet"
+    },
+    {
+     "forme": "etasmāt",
+     "base": "etad",
+     "analyse": "ablatif, neutre, singulier",
+     "sens": "celui-ci, ceci"
+    },
+    {
+     "forme": "anyat",
+     "base": "anya",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "autre"
+    },
+    {
+     "forme": "param",
+     "base": "para",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "plus haut, au-delà"
+    },
+    {
+     "forme": "asti",
+     "base": "as",
+     "analyse": "3e personne, singulier, présent, indicatif",
+     "sens": "être"
+    },
+    {
+     "forme": "nāmadheyam",
+     "base": "nāmadheya",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "nom, appellation"
+    },
+    {
+     "forme": "satyasya",
+     "base": "satya",
+     "analyse": "génitif, neutre, singulier",
+     "sens": "vrai, réel ; le réel"
+    },
+    {
+     "forme": "satyam",
+     "base": "satya",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "vrai, réel ; le réel"
+    },
+    {
+     "forme": "prāṇāḥ",
+     "base": "prāṇa",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "souffle de vie"
+    },
+    {
+     "forme": "teṣām",
+     "base": "tad",
+     "analyse": "génitif, masculin, pluriel",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "eṣa",
+     "base": "etad",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "celui-ci, ceci"
+    }
+   ],
+   "litterale": "De cette Personne, voici la forme : comme un vêtement teint au safran, comme une laine blanchâtre, comme une cochenille, comme une flamme de feu, comme un lotus blanc, comme un éclair d’un seul coup. Comme un éclair d’un seul coup est l’éclat de celui qui sait ainsi. Et maintenant l’indication : « non, non ». Car il n’y a rien d’autre au-delà de ce « non ». Et le nom : « le réel du réel ». Les souffles sont le réel ; elle est leur réel.",
+   "lisible": "Cette Personne a l’apparence d’une étoffe couleur safran, d’une laine blanche, d’une cochenille rouge, d’une flamme, d’un lotus blanc, d’un éclair soudain. Celui qui sait cela a l’éclat d’un éclair soudain. Voici donc comment en parler : « Non, non. » Car on ne peut rien dire de plus haut que ce « non ». Quant à son nom, c’est « le réel du réel » : les souffles de vie sont réels, et elle est ce qu’il y a de réel en eux.",
+   "choix": [
+    {
+     "mot": "neti neti (na iti, na iti)",
+     "sens_possibles": "« non, non » ; « pas ainsi, pas ainsi » ; « ce n’est pas ceci, ce n’est pas cela »",
+     "retenu": "« non, non »",
+     "raison": "Mot à mot : « non », puis la marque de citation, deux fois. « Ni ceci ni cela » est une explication, pas une traduction."
+    },
+    {
+     "mot": "na hy etasmād iti nety anyat param asti",
+     "sens_possibles": "« car il n’y a rien au-delà de ce non » ; « car il n’y a pas d’autre désignation plus haute que : non » ; « car il n’y a rien de plus haut que ceci, qu’il est ainsi » (Hume)",
+     "retenu": "« car on ne peut rien dire de plus haut que ce non »",
+     "raison": "La phrase est serrée et les marques de citation permettent plusieurs coupes. Les trois lectures gardent l’idée principale : la négation est la meilleure parole."
+    },
+    {
+     "mot": "satyasya satyam",
+     "sens_possibles": "« le vrai du vrai » ; « le réel du réel »",
+     "retenu": "« le réel du réel »",
+     "raison": "Satya veut dire les deux. La phrase suivante parle de choses qui existent, les souffles."
+    },
+    {
+     "mot": "ādeśa",
+     "sens_possibles": "instruction ; indication ; règle qui remplace un mot par un autre",
+     "retenu": "« indication »",
+     "raison": "Sens le plus large du mot."
+    }
+   ],
+   "comparaison": {
+    "traduction": "R. E. Hume, 1921 ; A.-F. Hérold, 1894",
+    "constat": "nuance",
+    "note": "Hume : « Not thus! not so! », puis « nothing higher than this, that he is thus ». Hérold : « Car, quand on dit non, il n’y a rien au-delà. » Ma lecture est plus proche de Hérold."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Mots connus, mais la phrase qui explique « non, non » se coupe de plusieurs façons. Édition moderne, aucun manuscrit ancien ouvert.",
+   "entrees": [
+    "O-156",
+    "O-154"
+   ],
+   "effet": "Une tradition très ancienne dit elle-même que toute description de l’absolu échoue. Cela peut servir des deux côtés. Pour O-156 et O-154, dire seulement « non » ne donne rien à vérifier. En sens inverse, le texte ne s’arrête pas à la négation : il donne aussitôt un nom positif, « le réel du réel ». Il ne s’agit donc pas d’un mot vide, mais le verset ne prouve pas que ce qu’il nomme existe.",
+   "sources": [
+    "S-2338",
+    "S-2342",
+    "S-2334",
+    "S-2343",
+    "S-2344",
+    "S-474",
+    "S-476"
+   ]
+  },
+  {
+   "id": "L-054",
+   "reference": "Chandogya-Upanishad 6, 2, 1-3 (l’être au commencement)",
+   "tradition": "hindouisme",
+   "langue": "sanskrit (prose védique)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition numérique GRETIL de la Chandogya-Upanishad, avec le commentaire attribué à Shankara",
+    "type": "edition",
+    "date": "Édition numérique de 2020, d’après des éditions imprimées",
+    "methode_date": "Édition : en-tête du fichier. Composition : estimation des historiens (S-474), sans date écrite. Aucun manuscrit ancien de ce passage n’a pu être ouvert. Le commentaire attribué à Shankara, VIIIe siècle (S-476), est le plus ancien témoin indirect connu ici.",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_chAndogyopaniSad-comm.txt",
+    "lu": "Les trois sections, en translittération savante (la source ne donne pas de devanagari). Transmission surtout orale pendant des siècles ; manuscrits conservés très tardifs.",
+    "restitue": "rien"
+   },
+   "texte": "sad eva somyedam agra āsīd ekam evādvitīyam | tad dhaika āhur asad evedam agra āsīd ekam evādvitīyam | tasmād asataḥ saj jāyata (1) kutas tu khalu somyaivaṃ syād iti hovāca | katham asataḥ saj jāyeta | sat tv eva somyedam agra āsīd ekam evādvitīyam (2) tad aikṣata | bahu syāṃ prajāyeyeti | tat tejo 'sṛjata | tat teja aikṣata | bahu syāṃ prajāyeyeti | tad apo 'sṛjata | tasmād yatra kva ca śocati svedate vā puruṣas tejasa eva tad adhy āpo jāyante (3)",
+   "translitteration": "Mots séparés, liaisons défaites : sat eva somya idam agre āsīt ekam eva advitīyam | tat ha eke āhuḥ asat eva idam agre āsīt ekam eva advitīyam tasmāt asataḥ sat jāyata | kutas tu khalu somya evam syāt iti ha uvāca | katham asataḥ sat jāyeta | sat tu eva somya idam agre āsīt ekam eva advitīyam | tat aikṣata bahu syām prajāyeya iti | tat tejaḥ asṛjata | tat tejaḥ aikṣata bahu syām prajāyeya iti | tat apaḥ asṛjata | tasmāt yatra kva ca śocati svedate vā puruṣaḥ tejasaḥ eva tat adhi apaḥ jāyante",
+   "edition": {
+    "nom": "Digital Corpus of Sanskrit (O. Hellwig)",
+    "difference": "Aucune qui change le sens. « Jāyata » sans la marque du passé : le commentaire attribué à Shankara note que c’est une forme védique et comprend « naquit »."
+   },
+   "variantes": [],
+   "mots": [
+    {
+     "forme": "sat",
+     "base": "as",
+     "analyse": "nominatif, neutre, singulier, participe, présent",
+     "sens": "ce qui est, l’être"
+    },
+    {
+     "forme": "eva",
+     "base": "eva",
+     "analyse": "particule",
+     "sens": "justement, seulement"
+    },
+    {
+     "forme": "somya",
+     "base": "somya",
+     "analyse": "vocatif, masculin, singulier",
+     "sens": "mon cher"
+    },
+    {
+     "forme": "idam",
+     "base": "idam",
+     "analyse": "nominatif (ou accusatif), neutre, singulier",
+     "sens": "ceci, ce monde ; lui"
+    },
+    {
+     "forme": "agre",
+     "base": "agra",
+     "analyse": "locatif, neutre, singulier",
+     "sens": "le commencement"
+    },
+    {
+     "forme": "āsīt",
+     "base": "as",
+     "analyse": "3e personne, singulier, passé, indicatif",
+     "sens": "être"
+    },
+    {
+     "forme": "ekam",
+     "base": "eka",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "un, seul"
+    },
+    {
+     "forme": "advitīyam",
+     "base": "advitīya",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "sans second"
+    },
+    {
+     "forme": "tat",
+     "base": "tad",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "ha",
+     "base": "ha",
+     "analyse": "particule",
+     "sens": "certes, dit-on"
+    },
+    {
+     "forme": "eke",
+     "base": "eka",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "un, seul"
+    },
+    {
+     "forme": "āhuḥ",
+     "base": "ah",
+     "analyse": "3e personne, pluriel, passé, indicatif",
+     "sens": "dire"
+    },
+    {
+     "forme": "asat",
+     "base": "asat",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "le non-être, ce qui n’est pas"
+    },
+    {
+     "forme": "tasmāt",
+     "base": "tad",
+     "analyse": "ablatif, neutre, singulier",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "asataḥ",
+     "base": "asat",
+     "analyse": "ablatif, neutre, singulier",
+     "sens": "le non-être, ce qui n’est pas"
+    },
+    {
+     "forme": "jāyata",
+     "base": "jan",
+     "analyse": "3e personne, singulier, imparfait sans augment, moyen",
+     "sens": "naître"
+    },
+    {
+     "forme": "kutas",
+     "base": "kutas",
+     "analyse": "adverbe",
+     "sens": "d’où ?"
+    },
+    {
+     "forme": "tu",
+     "base": "tu",
+     "analyse": "particule",
+     "sens": "mais"
+    },
+    {
+     "forme": "khalu",
+     "base": "khalu",
+     "analyse": "particule",
+     "sens": "certes"
+    },
+    {
+     "forme": "evam",
+     "base": "evam",
+     "analyse": "adverbe",
+     "sens": "ainsi"
+    },
+    {
+     "forme": "syāt",
+     "base": "as",
+     "analyse": "3e personne, singulier, présent, optatif",
+     "sens": "être"
+    },
+    {
+     "forme": "iti",
+     "base": "iti",
+     "analyse": "particule",
+     "sens": "marque de citation"
+    },
+    {
+     "forme": "uvāca",
+     "base": "vac",
+     "analyse": "3e personne, singulier, passé, indicatif",
+     "sens": "dire"
+    },
+    {
+     "forme": "katham",
+     "base": "katham",
+     "analyse": "adverbe",
+     "sens": "comment ?"
+    },
+    {
+     "forme": "jāyeta",
+     "base": "jan",
+     "analyse": "3e personne, singulier, présent, optatif",
+     "sens": "naître"
+    },
+    {
+     "forme": "aikṣata",
+     "base": "īkṣ",
+     "analyse": "3e personne, singulier, passé, indicatif",
+     "sens": "voir, regarder ; penser"
+    },
+    {
+     "forme": "bahu",
+     "base": "bahu",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "nombreux, beaucoup"
+    },
+    {
+     "forme": "syām",
+     "base": "as",
+     "analyse": "1re personne, singulier, présent, optatif",
+     "sens": "être"
+    },
+    {
+     "forme": "prajāyeya",
+     "base": "prajan",
+     "analyse": "1re personne, singulier, présent, optatif",
+     "sens": "se reproduire, se multiplier"
+    },
+    {
+     "forme": "tejaḥ",
+     "base": "tejas",
+     "analyse": "accusatif, neutre, singulier",
+     "sens": "chaleur, éclat, feu"
+    },
+    {
+     "forme": "asṛjata",
+     "base": "sṛj",
+     "analyse": "3e personne, singulier, passé, indicatif",
+     "sens": "lâcher, émettre ; faire sortir de soi"
+    },
+    {
+     "forme": "tejaḥ",
+     "base": "tejas",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "chaleur, éclat, feu"
+    },
+    {
+     "forme": "apaḥ",
+     "base": "ap",
+     "analyse": "accusatif, féminin, pluriel",
+     "sens": "les eaux"
+    },
+    {
+     "forme": "tasmāt",
+     "base": "tasmāt",
+     "analyse": "adverbe",
+     "sens": "c’est pourquoi"
+    },
+    {
+     "forme": "yatra",
+     "base": "yatra",
+     "analyse": "conjonction",
+     "sens": "là où"
+    },
+    {
+     "forme": "kva",
+     "base": "kva",
+     "analyse": "adverbe",
+     "sens": "où que ce soit"
+    },
+    {
+     "forme": "ca",
+     "base": "ca",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "śocati",
+     "base": "śuc",
+     "analyse": "3e personne, singulier, présent, indicatif",
+     "sens": "être brûlant ; être en peine"
+    },
+    {
+     "forme": "svedate",
+     "base": "svid",
+     "analyse": "3e personne, singulier, présent, indicatif",
+     "sens": "transpirer"
+    },
+    {
+     "forme": "vā",
+     "base": "vā",
+     "analyse": "conjonction",
+     "sens": "ou"
+    },
+    {
+     "forme": "puruṣaḥ",
+     "base": "puruṣa",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "homme, personne"
+    },
+    {
+     "forme": "tejasaḥ",
+     "base": "tejas",
+     "analyse": "ablatif, neutre, singulier",
+     "sens": "chaleur, éclat, feu"
+    },
+    {
+     "forme": "adhi",
+     "base": "adhi",
+     "analyse": "préverbe",
+     "sens": "à partir de, au-dessus"
+    },
+    {
+     "forme": "āpaḥ",
+     "base": "ap",
+     "analyse": "nominatif, féminin, pluriel",
+     "sens": "les eaux"
+    },
+    {
+     "forme": "jāyante",
+     "base": "jan",
+     "analyse": "3e personne, pluriel, présent, indicatif",
+     "sens": "naître"
+    }
+   ],
+   "litterale": "(1) « L’être seul, mon cher, était ceci au commencement, un seul, sans second. Là-dessus certains disent : “Le non-être seul était ceci au commencement, un seul, sans second ; de ce non-être naquit l’être.” » (2) « Mais d’où, mon cher, pourrait-il en être ainsi ? » dit-il. « Comment du non-être l’être naîtrait-il ? C’est au contraire l’être seul, mon cher, qui était ceci au commencement, un seul, sans second. » (3) « Cela regarda : “Que je sois nombreux ! que je me multiplie !” Cela émit la chaleur. Cette chaleur regarda : “Que je sois nombreuse ! que je me multiplie !” Elle émit les eaux. C’est pourquoi, où que ce soit qu’un homme soit brûlant ou transpire, c’est de la chaleur que naissent alors les eaux. »",
+   "lisible": "« Au commencement, mon cher, ce monde n’était que l’être, un seul, sans rien d’autre. Certains disent bien : “Au commencement, ce monde n’était que non-être, un seul, sans rien d’autre, et de ce non-être est né l’être.” Mais comment serait-ce possible, mon cher ? Comment l’être naîtrait-il du non-être ? Non : au commencement, ce monde n’était que l’être, un seul, sans rien d’autre. Il pensa : “Que je devienne nombreux ! Que je me multiplie !” Il fit sortir de lui la chaleur. La chaleur pensa : “Que je devienne nombreuse ! Que je me multiplie !” Elle fit sortir d’elle les eaux. Voilà pourquoi, partout où un homme a chaud et transpire, l’eau naît de la chaleur. »",
+   "choix": [
+    {
+     "mot": "sat, asat",
+     "sens_possibles": "l’être et le non-être ; l’existant et l’inexistant ; le réel et l’irréel",
+     "retenu": "l’être et le non-être",
+     "raison": "La question « comment l’être naîtrait-il du non-être ? » n’a de force qu’avec ce sens."
+    },
+    {
+     "mot": "aikṣata",
+     "sens_possibles": "« regarda » ; « pensa, eut l’idée »",
+     "retenu": "« regarda » mot à mot, « pensa » en version lisible",
+     "raison": "Le verbe veut dire voir, et une phrase au discours direct suit. Le commentaire attribué à Shankara en tire que l’origine est consciente."
+    },
+    {
+     "mot": "asṛjata",
+     "sens_possibles": "« émit, fit sortir de soi » ; « créa »",
+     "retenu": "« émit »",
+     "raison": "Même verbe que pour lâcher ou laisser couler. L’être devient nombreux : il ne fabrique pas le monde à partir de rien."
+    },
+    {
+     "mot": "śocati",
+     "sens_possibles": "« est brûlant » ; « est en peine »",
+     "retenu": "« est brûlant, a chaud »",
+     "raison": "La suite parle de sueur, et le commentaire explique « est échauffé ». Hume traduit « grieves » et pense aux larmes : possible aussi."
+    }
+   ],
+   "comparaison": {
+    "traduction": "R. E. Hume, The Thirteen Principal Upanishads, 1921",
+    "constat": "nuance",
+    "note": "Même sens pour l’essentiel : « How from Non-being could Being be produced? » Seule différence : Hume met « grieves », je mets « a chaud »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Prose claire, sens principal accepté par tous les traducteurs lus. Édition moderne, aucun manuscrit ancien ouvert.",
+   "entrees": [
+    "P-008",
+    "P-010",
+    "O-078"
+   ],
+   "effet": "Ce texte ancien pose exactement la question de P-008 et de O-078 : « comment l’être naîtrait-il du non-être ? » Il rejette clairement une naissance à partir de rien, ce qui va dans le sens de la première prémisse de P-008. Mais il n’en conclut pas à un créateur séparé du monde : l’être unique devient lui-même le monde. Il montre aussi que l’idée contraire, « l’être est né du non-être », avait déjà des défenseurs, cités ici loyalement.",
+   "sources": [
+    "S-2339",
+    "S-2342",
+    "S-2334",
+    "S-2343",
+    "S-474",
+    "S-476"
+   ]
+  },
+  {
+   "id": "L-055",
+   "reference": "Chandogya-Upanishad 6, 8, 7 (« tat tvam asi »)",
+   "tradition": "hindouisme",
+   "langue": "sanskrit (prose védique)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition numérique GRETIL de la Chandogya-Upanishad, avec le commentaire attribué à Shankara",
+    "type": "edition",
+    "date": "Édition numérique de 2020, d’après des éditions imprimées",
+    "methode_date": "Édition : en-tête du fichier. Composition : estimation des historiens (S-474), sans date écrite. Aucun manuscrit ancien de ce passage n’a pu être ouvert. Le commentaire attribué à Shankara, VIIIe siècle (S-476), est le plus ancien témoin indirect connu ici.",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_chAndogyopaniSad-comm.txt",
+    "lu": "La section entière, en translittération savante (la source ne donne pas de devanagari). Transmission surtout orale pendant des siècles ; manuscrits conservés très tardifs.",
+    "restitue": "rien"
+   },
+   "texte": "sa ya eṣo 'ṇimaitad ātmyam idaṃ sarvam | tat satyam | sa ātmā | tat tvam asi śvetaketo iti | bhūya eva mā bhagavān vijñāpayatv iti | tathā somyeti hovāca",
+   "translitteration": "Mots séparés, liaisons défaites : saḥ yaḥ eṣa aṇimā etat ātmyam idam sarvam | tat satyam | saḥ ātmā | tat tvam asi śvetaketo iti | bhūyas eva mām bhagavān vijñāpayatu iti | tathā somya iti ha uvāca",
+   "edition": {
+    "nom": "Digital Corpus of Sanskrit (O. Hellwig)",
+    "difference": "aucune sur les lettres ; tout dépend de la coupe des mots"
+   },
+   "variantes": [
+    {
+     "temoin": "Lecture de Madhva (école dualiste), dans la traduction de S. C. Vasu",
+     "lecture": "sa ātmā atat tvam asi : « il est le Soi, tu n’es pas cela »",
+     "effet": "Écrites à la suite, les syllabes sont les mêmes : coupées autrement, elles disent le contraire.",
+     "sources": [
+      "S-2349"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "saḥ",
+     "base": "tad",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "yaḥ",
+     "base": "yad",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "qui ; celui qui"
+    },
+    {
+     "forme": "eṣa",
+     "base": "etad",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "celui-ci, ceci"
+    },
+    {
+     "forme": "aṇimā",
+     "base": "aṇiman",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "finesse extrême, la part la plus fine"
+    },
+    {
+     "forme": "etat",
+     "base": "etad",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "celui-ci, ceci"
+    },
+    {
+     "forme": "ātmyam",
+     "base": "ātmya",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "(etad-ātmya) qui a cela pour soi, pour nature"
+    },
+    {
+     "forme": "idam",
+     "base": "idam",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "ceci, ce monde ; lui"
+    },
+    {
+     "forme": "sarvam",
+     "base": "sarva",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "tout"
+    },
+    {
+     "forme": "tat",
+     "base": "tad",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "satyam",
+     "base": "satya",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "vrai, réel ; le réel"
+    },
+    {
+     "forme": "ātmā",
+     "base": "ātman",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "soi, soi-même ; âme"
+    },
+    {
+     "forme": "tvam",
+     "base": "tvad",
+     "analyse": "nominatif, singulier",
+     "sens": "tu, toi"
+    },
+    {
+     "forme": "asi",
+     "base": "as",
+     "analyse": "2e personne, singulier, présent, indicatif",
+     "sens": "être"
+    },
+    {
+     "forme": "śvetaketo",
+     "base": "śvetaketu",
+     "analyse": "vocatif, masculin, singulier",
+     "sens": "Shvetaketu"
+    },
+    {
+     "forme": "iti",
+     "base": "iti",
+     "analyse": "particule",
+     "sens": "marque de citation"
+    },
+    {
+     "forme": "bhūyas",
+     "base": "bhūyas",
+     "analyse": "adverbe",
+     "sens": "davantage, de nouveau"
+    },
+    {
+     "forme": "eva",
+     "base": "eva",
+     "analyse": "particule",
+     "sens": "justement, seulement"
+    },
+    {
+     "forme": "mām",
+     "base": "mad",
+     "analyse": "accusatif, singulier",
+     "sens": "je, moi"
+    },
+    {
+     "forme": "bhagavān",
+     "base": "bhagavat",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "seigneur, vénérable"
+    },
+    {
+     "forme": "vijñāpayatu",
+     "base": "vijñāpay",
+     "analyse": "3e personne, singulier, présent, impératif",
+     "sens": "faire comprendre"
+    },
+    {
+     "forme": "tathā",
+     "base": "tathā",
+     "analyse": "adverbe",
+     "sens": "ainsi"
+    },
+    {
+     "forme": "somya",
+     "base": "somya",
+     "analyse": "vocatif, masculin, singulier",
+     "sens": "mon cher"
+    },
+    {
+     "forme": "ha",
+     "base": "ha",
+     "analyse": "particule",
+     "sens": "certes, dit-on"
+    },
+    {
+     "forme": "uvāca",
+     "base": "vac",
+     "analyse": "3e personne, singulier, passé, indicatif",
+     "sens": "dire"
+    }
+   ],
+   "litterale": "« Ce qui est cette finesse extrême, ceci tout entier l’a pour soi. C’est le réel. C’est le Soi. Cela, tu l’es (ou : ainsi tu es), Shvetaketu. » « Que le vénérable m’instruise encore davantage. » « Soit, mon cher », dit-il.",
+   "lisible": "« Cette essence si fine, tout ce monde l’a pour nature. Voilà le réel. Voilà le Soi. Et toi, Shvetaketu, tu es cela (ou : c’est ainsi que tu es). — Vénérable, explique-moi encore. — Soit, mon cher », dit-il.",
+   "choix": [
+    {
+     "mot": "tat (tvam asi)",
+     "sens_possibles": "« tu es cela », identique au Soi du monde ; « ainsi tu es », de la même manière que le reste ; « tu n’es pas cela » (atat, Madhva)",
+     "retenu": "laissé ouvert : « tu es cela (ou : c’est ainsi que tu es) »",
+     "raison": "« Tat » est neutre, « tvam » désigne un homme. Brereton (1986) montre que « tu es cela » demanderait plutôt « sa tvam asi ». La lecture la plus connue reste possible, elle n’est pas la seule."
+    },
+    {
+     "mot": "aitadātmyam",
+     "sens_possibles": "« qui a cela pour soi, pour nature » ; « qui a cela pour âme »",
+     "retenu": "« l’a pour nature »",
+     "raison": "Mot formé sur « cela » et « soi ». « Âme » ferait penser à une âme personnelle, ce que le mot ne dit pas."
+    },
+    {
+     "mot": "satyam",
+     "sens_possibles": "vrai ; réel",
+     "retenu": "le réel",
+     "raison": "Même choix que pour L-053."
+    }
+   ],
+   "comparaison": {
+    "traduction": "R. E. Hume, 1921 ; J. P. Brereton, 1986",
+    "constat": "divergence",
+    "note": "Hume : « That art thou, Śvetaketu. » Brereton : « In that way are you, Svetaketu. » Les deux lectures sont affichées : le désaccord n’est pas résolu."
+   },
+   "confiance": "faible",
+   "raison_confiance": "Les mots sont simples, mais la phrase célèbre a trois lectures, dont deux s’opposent. Édition moderne, aucun manuscrit ancien ouvert.",
+   "entrees": [
+    "O-037",
+    "O-032"
+   ],
+   "effet": "On cite souvent ce verset comme l’affirmation « ton âme est Dieu ». Le mot sanskrit ne permet pas d’en être sûr : la grammaire favorise aussi « c’est ainsi que tu es », et une grande école hindoue lit même le contraire. Il faut donc éviter d’en faire la preuve que l’hindouisme et le christianisme se contredisent sur ce point (O-032), ou la description sûre d’une expérience d’unité (O-037). Les écoles hindoues elles-mêmes sont en désaccord.",
+   "sources": [
+    "S-2339",
+    "S-2342",
+    "S-2334",
+    "S-2343",
+    "S-2348",
+    "S-2349",
+    "S-474",
+    "S-476"
+   ]
+  },
+  {
+   "id": "L-056",
+   "reference": "Shvetashvatara-Upanishad 1, 2-3 (les causes possibles du monde)",
+   "tradition": "hindouisme",
+   "langue": "sanskrit (vers)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition numérique GRETIL, contrôlée sur l’édition Limaye et Vadekar (Poona, 1958)",
+    "type": "edition",
+    "date": "Édition numérique de 2020, d’après des éditions imprimées",
+    "methode_date": "Édition : en-tête du fichier. Composition : estimation des historiens, parmi les Upanishads plus récentes (S-461, S-474). Aucun manuscrit ancien de ce passage n’a pu être ouvert.",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zvetAzvataropaniSad.txt",
+    "lu": "Les deux strophes, en translittération savante (la source ne donne pas de devanagari). Transmission surtout orale pendant des siècles ; manuscrits conservés très tardifs.",
+    "restitue": "rien"
+   },
+   "texte": "kālaḥ svabhāvo niyatir yadṛcchā bhūtāni yoniḥ puruṣeti cintyam / saṃyoga eṣāṃ na tv ātmabhāvād ātmā hy anīśaḥ sukhaduḥkhahetoḥ (2) te dhyānayogānugatā apaśyan devātmaśaktiṃ svaguṇair nigūḍhām / yaḥ kāraṇāni nikhilāni tāni kālātmayuktāny adhitiṣṭhaty ekaḥ (3)",
+   "translitteration": "Mots séparés, liaisons défaites : kālaḥ svabhāvaḥ niyatiḥ yadṛcchā bhūtāni yoniḥ puruṣa iti cintyam | saṃyogaḥ eṣām | na tu ātma bhāvāt | ātmā hi anīśaḥ sukha duḥkha hetoḥ | te dhyāna yoga anugatāḥ apaśyan deva ātma śaktim sva guṇaiḥ nigūḍhām | yaḥ kāraṇāni nikhilāni tāni kāla ātma yuktāni adhitiṣṭhati ekaḥ",
+   "edition": {
+    "nom": "Digital Corpus of Sanskrit (O. Hellwig)",
+    "difference": "aucune qui change le sens"
+   },
+   "variantes": [],
+   "mots": [
+    {
+     "forme": "kālaḥ",
+     "base": "kāla",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "temps ; moment fixé ; mort"
+    },
+    {
+     "forme": "svabhāvaḥ",
+     "base": "svabhāva",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "nature propre"
+    },
+    {
+     "forme": "niyatiḥ",
+     "base": "niyati",
+     "analyse": "nominatif, féminin, singulier",
+     "sens": "nécessité, destin"
+    },
+    {
+     "forme": "yadṛcchā",
+     "base": "yadṛcchā",
+     "analyse": "nominatif, féminin, singulier",
+     "sens": "hasard, ce qui arrive sans cause voulue"
+    },
+    {
+     "forme": "bhūtāni",
+     "base": "bhūta",
+     "analyse": "nominatif, neutre, pluriel",
+     "sens": "les éléments ; ou : les êtres"
+    },
+    {
+     "forme": "yoniḥ",
+     "base": "yoni",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "matrice, source"
+    },
+    {
+     "forme": "puruṣa(ḥ)",
+     "base": "puruṣa",
+     "analyse": "nominatif, masculin, singulier (liaison puruṣeti)",
+     "sens": "homme, personne"
+    },
+    {
+     "forme": "iti",
+     "base": "iti",
+     "analyse": "particule",
+     "sens": "marque de citation"
+    },
+    {
+     "forme": "cintyam",
+     "base": "cintay",
+     "analyse": "nominatif, neutre, singulier, adjectif d’obligation",
+     "sens": "penser, examiner"
+    },
+    {
+     "forme": "saṃyogaḥ",
+     "base": "saṃyoga",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "réunion, combinaison"
+    },
+    {
+     "forme": "eṣām",
+     "base": "idam",
+     "analyse": "génitif, masculin, pluriel",
+     "sens": "ceci, ce monde ; lui"
+    },
+    {
+     "forme": "na",
+     "base": "na",
+     "analyse": "particule",
+     "sens": "non, ne pas"
+    },
+    {
+     "forme": "tu",
+     "base": "tu",
+     "analyse": "particule",
+     "sens": "mais"
+    },
+    {
+     "forme": "ātma",
+     "base": "ātman",
+     "analyse": "premier membre de composé, masculin",
+     "sens": "soi, soi-même ; âme"
+    },
+    {
+     "forme": "bhāvāt",
+     "base": "bhāva",
+     "analyse": "ablatif, masculin, singulier",
+     "sens": "existence, état"
+    },
+    {
+     "forme": "ātmā",
+     "base": "ātman",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "soi, soi-même ; âme"
+    },
+    {
+     "forme": "hi",
+     "base": "hi",
+     "analyse": "particule",
+     "sens": "car, en effet"
+    },
+    {
+     "forme": "anīśaḥ",
+     "base": "anīśa",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "sans pouvoir, qui n’est pas maître"
+    },
+    {
+     "forme": "sukha",
+     "base": "sukha",
+     "analyse": "premier membre de composé, neutre",
+     "sens": "bonheur, plaisir"
+    },
+    {
+     "forme": "duḥkha",
+     "base": "duḥkha",
+     "analyse": "premier membre de composé, neutre",
+     "sens": "malheur, douleur"
+    },
+    {
+     "forme": "hetoḥ",
+     "base": "hetu",
+     "analyse": "ablatif ou génitif, masculin, singulier",
+     "sens": "cause"
+    },
+    {
+     "forme": "te",
+     "base": "tad",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "dhyāna",
+     "base": "dhyāna",
+     "analyse": "premier membre de composé, neutre",
+     "sens": "méditation"
+    },
+    {
+     "forme": "yoga",
+     "base": "yoga",
+     "analyse": "premier membre de composé, masculin",
+     "sens": "effort, exercice qui relie"
+    },
+    {
+     "forme": "anugatāḥ",
+     "base": "anugam",
+     "analyse": "nominatif, masculin, pluriel, participe, passé",
+     "sens": "suivre"
+    },
+    {
+     "forme": "apaśyan",
+     "base": "paś",
+     "analyse": "3e personne, pluriel, passé, indicatif",
+     "sens": "voir"
+    },
+    {
+     "forme": "deva",
+     "base": "deva",
+     "analyse": "premier membre de composé, masculin",
+     "sens": "dieu"
+    },
+    {
+     "forme": "śaktim",
+     "base": "śakti",
+     "analyse": "accusatif, féminin, singulier",
+     "sens": "pouvoir"
+    },
+    {
+     "forme": "sva",
+     "base": "sva",
+     "analyse": "premier membre de composé",
+     "sens": "son propre"
+    },
+    {
+     "forme": "guṇaiḥ",
+     "base": "guṇa",
+     "analyse": "instrumental, masculin, pluriel",
+     "sens": "qualité, fil"
+    },
+    {
+     "forme": "nigūḍhām",
+     "base": "niguh",
+     "analyse": "accusatif, féminin, singulier, participe, passé",
+     "sens": "cacher"
+    },
+    {
+     "forme": "yaḥ",
+     "base": "yad",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "qui ; celui qui"
+    },
+    {
+     "forme": "kāraṇāni",
+     "base": "kāraṇa",
+     "analyse": "accusatif, neutre, pluriel",
+     "sens": "cause"
+    },
+    {
+     "forme": "nikhilāni",
+     "base": "nikhila",
+     "analyse": "accusatif, neutre, pluriel",
+     "sens": "tout entier"
+    },
+    {
+     "forme": "tāni",
+     "base": "tad",
+     "analyse": "accusatif, neutre, pluriel",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "kāla",
+     "base": "kāla",
+     "analyse": "premier membre de composé, masculin",
+     "sens": "temps ; moment fixé ; mort"
+    },
+    {
+     "forme": "yuktāni",
+     "base": "yuj",
+     "analyse": "accusatif, neutre, pluriel, participe, passé",
+     "sens": "relier, atteler"
+    },
+    {
+     "forme": "adhitiṣṭhati",
+     "base": "adhiṣṭhā",
+     "analyse": "3e personne, singulier, présent, indicatif",
+     "sens": "présider à, dominer"
+    },
+    {
+     "forme": "ekaḥ",
+     "base": "eka",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "un, seul"
+    }
+   ],
+   "litterale": "(2) Le temps, la nature propre, la nécessité, le hasard, les éléments, la matrice, la Personne : c’est à examiner. La réunion de ceux-là, mais non, à cause de l’existence du soi ; le soi aussi n’est pas maître, puisqu’il y a cause de plaisir et de douleur. (3) Eux, ayant suivi l’exercice de la méditation, virent le pouvoir propre du dieu, caché par ses propres qualités, lui qui seul préside à toutes ces causes, reliées au temps et au soi.",
+   "lisible": "Faut-il dire que la cause est le temps, la nature des choses, la nécessité, le hasard, les éléments, une matrice, ou une Personne ? Il faut l’examiner. Ce n’est pas non plus leur réunion, puisqu’il existe un soi. Et le soi non plus n’est pas maître, puisqu’il subit plaisir et douleur. Ceux qui s’étaient exercés à la méditation virent alors le pouvoir du dieu, caché sous ses propres qualités : lui seul gouverne toutes ces causes, du temps jusqu’au soi.",
+   "choix": [
+    {
+     "mot": "yadṛcchā",
+     "sens_possibles": "hasard ; ce qui arrive de soi-même, sans raison ; bon plaisir",
+     "retenu": "le hasard",
+     "raison": "Premier sens de Monier-Williams pour ce passage même."
+    },
+    {
+     "mot": "svabhāva",
+     "sens_possibles": "nature propre ; état naturel ; spontanéité",
+     "retenu": "la nature propre des choses",
+     "raison": "Le mot veut dire « l’être de soi-même » : les choses seraient ainsi par elles-mêmes."
+    },
+    {
+     "mot": "bhūtāni, yoniḥ, puruṣa",
+     "sens_possibles": "les éléments ou les êtres ; la matrice ou la source ; l’homme, la Personne ou l’esprit",
+     "retenu": "les éléments, une matrice, une Personne",
+     "raison": "La liste oppose des sortes de causes. On peut aussi joindre « les éléments sont la matrice »."
+    },
+    {
+     "mot": "na tv ātmabhāvāt",
+     "sens_possibles": "« non, puisqu’il existe un soi » ; « non, du fait de la nature du soi »",
+     "retenu": "le premier",
+     "raison": "Hume comprend de même. La phrase est très courte et suppose un raisonnement non écrit : une réunion de choses ne se réunit pas toute seule."
+    },
+    {
+     "mot": "devātmaśakti",
+     "sens_possibles": "« le pouvoir propre du dieu » ; « le pouvoir du dieu qui est le Soi » ; « le pouvoir du dieu, du Soi »",
+     "retenu": "« le pouvoir du dieu »",
+     "raison": "Trois noms collés, sans marque de lien : le sanskrit ne dit pas lequel dépend de l’autre."
+    }
+   ],
+   "comparaison": {
+    "traduction": "R. E. Hume, The Thirteen Principal Upanishads, 1921",
+    "constat": "nuance",
+    "note": "Même liste et même réponse. Hume : « Time, or inherent nature, or necessity, or chance ». Il met « self-power of God », là où je laisse le lien plus ouvert."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "La liste des causes est claire. Le raisonnement de la strophe 2 et le composé devātmaśakti admettent plusieurs lectures. Édition moderne.",
+   "entrees": [
+    "P-010",
+    "P-008",
+    "O-157"
+   ],
+   "effet": "Texte utile : il dresse la liste des explications rivales du monde, dont la nécessité, le hasard et la nature des choses, bien avant nos débats. Il répond par un dieu qui gouverne ces causes. Mais la raison donnée pour les écarter est très courte (elles ne se réunissent pas seules, et le soi n’est pas maître), et la réponse finale vient d’une vision obtenue en méditant, pas d’une démonstration. Il montre que la question de P-010 est ancienne et partagée ; il n’apporte pas de preuve nouvelle.",
+   "sources": [
+    "S-2340",
+    "S-2342",
+    "S-2334",
+    "S-2343",
+    "S-461",
+    "S-474"
+   ]
+  },
+  {
+   "id": "L-057",
+   "reference": "Bhagavad-Gita 2, 19-20",
+   "tradition": "hindouisme",
+   "langue": "sanskrit (épique)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition critique du Mahabharata (BORI, Pune), extrait saisi sur GRETIL",
+    "type": "edition",
+    "date": "Édition du XXe siècle ; poème placé le plus souvent entre 200 av. et 200 apr. J.-C.",
+    "methode_date": "Édition : en-tête du fichier. Composition : estimation des historiens (S-477). Plus ancien manuscrit : non trouvé. Témoin indirect : Shankara, VIIIe siècle (S-476), qui cite et explique ces vers (S-479).",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm",
+    "lu": "Les deux versets, en translittération savante (la source ne donne pas de devanagari).",
+    "restitue": "rien dans ces vers ; l’édition choisit entre des manuscrits qui ne sont pas donnés dans le fichier"
+   },
+   "texte": "ya enaṃ vetti hantāraṃ yaś cainaṃ manyate hatam / ubhau tau na vijānīto nāyaṃ hanti na hanyate (19) na jāyate mriyate vā kadā cin / nāyaṃ bhūtvā bhavitā vā na bhūyaḥ / ajo nityaḥ śāśvato 'yaṃ purāṇo / na hanyate hanyamāne śarīre (20)",
+   "translitteration": "Mots séparés, liaisons défaites : yaḥ enam vetti hantāram yaḥ ca enam manyate hatam | ubhau tau na vijānītaḥ na ayam hanti na hanyate | na jāyate mriyate vā kadācid na ayam bhūtvā bhavitā vā na bhūyas | ajaḥ nityaḥ śāśvataḥ ayam purāṇaḥ na hanyate hanyamāne śarīre",
+   "edition": {
+    "nom": "Texte courant GRETIL ; texte cité par Shankara",
+    "difference": "Aucune qui change le sens. Le commentaire de Shankara (VIIIe siècle) cite ces vers avec les mêmes mots, contrôle fait par script."
+   },
+   "variantes": [
+    {
+     "temoin": "Katha-Upanishad 2, 18-19",
+     "lecture": "« le sage ne naît ni ne meurt ; il ne vient de nulle part, il n’est devenu personne » (vipaścin nāyaṃ kutaścin na babhūva kaścit) ; et « si le tueur pense tuer, si le tué se pense tué »",
+     "effet": "La Gita reprend des vers plus anciens. Dans la Katha, il ne s’agit pas d’un guerrier à qui l’on demande de combattre.",
+     "sources": [
+      "S-2341"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "yaḥ",
+     "base": "yad",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "qui ; celui qui"
+    },
+    {
+     "forme": "enam",
+     "base": "enad",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "lui, le"
+    },
+    {
+     "forme": "vetti",
+     "base": "vid",
+     "analyse": "3e personne, singulier, présent, indicatif",
+     "sens": "savoir ; tenir pour"
+    },
+    {
+     "forme": "hantāram",
+     "base": "hantṛ",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "tueur"
+    },
+    {
+     "forme": "ca",
+     "base": "ca",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "manyate",
+     "base": "man",
+     "analyse": "3e personne, singulier, présent, indicatif",
+     "sens": "penser, croire"
+    },
+    {
+     "forme": "hatam",
+     "base": "han",
+     "analyse": "accusatif, masculin, singulier, participe",
+     "sens": "tuer, frapper"
+    },
+    {
+     "forme": "ubhau",
+     "base": "ubh",
+     "analyse": "nominatif, masculin, duel",
+     "sens": "les deux"
+    },
+    {
+     "forme": "tau",
+     "base": "tad",
+     "analyse": "nominatif, masculin, duel",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "na",
+     "base": "na",
+     "analyse": "particule",
+     "sens": "non, ne pas"
+    },
+    {
+     "forme": "vijānītaḥ",
+     "base": "vijñā",
+     "analyse": "3e personne, duel, présent, indicatif",
+     "sens": "discerner, comprendre"
+    },
+    {
+     "forme": "ayam",
+     "base": "idam",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "ceci, ce monde ; lui"
+    },
+    {
+     "forme": "hanti",
+     "base": "han",
+     "analyse": "3e personne, singulier, présent, indicatif",
+     "sens": "tuer, frapper"
+    },
+    {
+     "forme": "hanyate",
+     "base": "han",
+     "analyse": "3e personne, singulier, présent, indicatif, passif",
+     "sens": "tuer, frapper"
+    },
+    {
+     "forme": "jāyate",
+     "base": "jan",
+     "analyse": "3e personne, singulier, présent, indicatif",
+     "sens": "naître"
+    },
+    {
+     "forme": "mriyate",
+     "base": "mṛ",
+     "analyse": "3e personne, singulier, présent, indicatif, moyen",
+     "sens": "mourir"
+    },
+    {
+     "forme": "vā",
+     "base": "vā",
+     "analyse": "conjonction",
+     "sens": "ou"
+    },
+    {
+     "forme": "kadācid",
+     "base": "kadācid",
+     "analyse": "adverbe",
+     "sens": "jamais, à un moment"
+    },
+    {
+     "forme": "bhūtvā",
+     "base": "bhū",
+     "analyse": "absolutif",
+     "sens": "être, devenir"
+    },
+    {
+     "forme": "bhavitā",
+     "base": "bhū",
+     "analyse": "3e personne, singulier, futur (forme en -tā)",
+     "sens": "être, devenir"
+    },
+    {
+     "forme": "bhūyas",
+     "base": "bhūyas",
+     "analyse": "adverbe",
+     "sens": "davantage, de nouveau"
+    },
+    {
+     "forme": "ajaḥ",
+     "base": "aja",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "non né"
+    },
+    {
+     "forme": "nityaḥ",
+     "base": "nitya",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "permanent"
+    },
+    {
+     "forme": "śāśvataḥ",
+     "base": "śāśvata",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "éternel, qui dure"
+    },
+    {
+     "forme": "purāṇaḥ",
+     "base": "purāṇa",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "ancien, premier"
+    },
+    {
+     "forme": "hanyamāne",
+     "base": "han",
+     "analyse": "locatif, neutre, singulier, participe, présent, passif",
+     "sens": "tuer, frapper"
+    },
+    {
+     "forme": "śarīre",
+     "base": "śarīra",
+     "analyse": "locatif, neutre, singulier",
+     "sens": "corps"
+    }
+   ],
+   "litterale": "(19) Celui qui le tient pour tueur et celui qui le croit tué, tous deux ne discernent pas : il ne tue pas, il n’est pas tué. (20) Il ne naît ni ne meurt jamais ; il n’est pas de ceux qui, ayant été, ne seront plus. Non né, permanent, éternel, lui, l’ancien, il n’est pas tué quand le corps est tué.",
+   "lisible": "Celui qui croit qu’il tue et celui qui croit qu’il est tué se trompent tous les deux : il ne tue pas et n’est pas tué. Jamais il ne naît, jamais il ne meurt ; il n’est pas quelqu’un qui a existé et qui cessera d’être. Sans naissance, permanent, éternel, très ancien, il n’est pas tué quand on tue le corps.",
+   "choix": [
+    {
+     "mot": "enam, ayam (« le », « il »)",
+     "sens_possibles": "le soi, l’être qui habite le corps ; la personne",
+     "retenu": "« il », sans nom",
+     "raison": "Le verset n’écrit pas « âme ». C’est la suite (le corps est tué, lui ne l’est pas) et le verset 18 (« ces corps ont une fin », leur habitant est « permanent ») qui montrent qu’il s’agit de l’habitant du corps. « Âme » est une explication."
+    },
+    {
+     "mot": "nāyaṃ bhūtvā bhavitā vā na bhūyaḥ",
+     "sens_possibles": "« il n’est pas de ceux qui, ayant été, ne seront plus » ; « n’ayant pas commencé, il ne sera pas de nouveau »",
+     "retenu": "le premier",
+     "raison": "La phrase a deux négations. Le commentaire attribué à Shankara donne les deux lectures, et commence par celle-ci."
+    },
+    {
+     "mot": "hanti / hanyate",
+     "sens_possibles": "tuer ; frapper",
+     "retenu": "tuer",
+     "raison": "Le vers suivant oppose clairement la mort du corps."
+    }
+   ],
+   "comparaison": {
+    "traduction": "É.-L. Burnouf, 1861",
+    "constat": "nuance",
+    "note": "Burnouf met « elle », l’âme, et comprend « elle n’est pas née jadis, elle ne doit pas renaître ». La fin de son verset 20 porte « née » pour « tuée » sur Wikisource, sans doute une faute."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Vocabulaire simple, texte identique dans l’édition critique, le texte courant et Shankara. Une phrase à deux lectures, sans effet sur l’idée. Aucun manuscrit ancien ouvert.",
+   "entrees": [
+    "O-090",
+    "O-120"
+   ],
+   "effet": "Sur O-090, le verset affirme que l’habitant du corps survit au corps : il l’affirme, il ne le prouve pas, et il ne répond pas au lien entre cerveau et conscience. Sur O-120 et M-10 (« Dieu donne la vie, il peut la reprendre »), le contexte compte : Krishna parle à un guerrier qui refuse de tuer les siens (1, 31 et 1, 37), et le verset 18 conclut « donc combats ». L’argument « on ne tue que le corps » peut donc justifier n’importe quelle mise à mort, et il faut lui appliquer la même exigence qu’aux textes bibliques.",
+   "sources": [
+    "S-2345",
+    "S-2346",
+    "S-2342",
+    "S-2341",
+    "S-2347",
+    "S-476",
+    "S-477",
+    "S-479"
+   ]
+  },
+  {
+   "id": "L-058",
+   "reference": "Bhagavad-Gita 4, 7-8",
+   "tradition": "hindouisme",
+   "langue": "sanskrit (épique)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition critique du Mahabharata (BORI, Pune), extrait saisi sur GRETIL",
+    "type": "edition",
+    "date": "Édition du XXe siècle ; poème placé le plus souvent entre 200 av. et 200 apr. J.-C.",
+    "methode_date": "Édition : en-tête du fichier. Composition : estimation des historiens (S-477). Plus ancien manuscrit : non trouvé. Témoin indirect : Shankara, VIIIe siècle (S-476), qui cite et explique ces vers (S-479).",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm",
+    "lu": "Les deux versets, en translittération savante (la source ne donne pas de devanagari).",
+    "restitue": "rien dans ces vers ; l’édition choisit entre des manuscrits qui ne sont pas donnés dans le fichier"
+   },
+   "texte": "yadā yadā hi dharmasya glānir bhavati bhārata / abhyutthānam adharmasya tadātmānaṃ sṛjāmy aham (7) paritrāṇāya sādhūnāṃ vināśāya ca duṣkṛtām / dharmasaṃsthāpanārthāya saṃbhavāmi yuge yuge (8)",
+   "translitteration": "Mots séparés, liaisons défaites : yadā yadā hi dharmasya glāniḥ bhavati bhārata | abhyutthānam adharmasya tadā ātmānam sṛjāmi aham | paritrāṇāya sādhūnām vināśāya ca duṣkṛtām | dharma saṃsthāpana arthāya sambhavāmi yuge yuge",
+   "edition": {
+    "nom": "Texte courant GRETIL ; texte cité par Shankara",
+    "difference": "Aucune qui change le sens. Le commentaire de Shankara (VIIIe siècle) cite ces vers avec les mêmes mots, contrôle fait par script."
+   },
+   "variantes": [],
+   "mots": [
+    {
+     "forme": "yadā",
+     "base": "yadā",
+     "analyse": "conjonction",
+     "sens": "chaque fois que, quand"
+    },
+    {
+     "forme": "hi",
+     "base": "hi",
+     "analyse": "particule",
+     "sens": "car, en effet"
+    },
+    {
+     "forme": "dharmasya",
+     "base": "dharma",
+     "analyse": "génitif, masculin, singulier",
+     "sens": "ordre juste, loi, devoir"
+    },
+    {
+     "forme": "glāniḥ",
+     "base": "glāni",
+     "analyse": "nominatif, féminin, singulier",
+     "sens": "affaiblissement, déclin"
+    },
+    {
+     "forme": "bhavati",
+     "base": "bhū",
+     "analyse": "3e personne, singulier, présent, indicatif",
+     "sens": "être, devenir"
+    },
+    {
+     "forme": "bhārata",
+     "base": "bhārata",
+     "analyse": "vocatif, masculin, singulier",
+     "sens": "descendant de Bharata (Arjuna)"
+    },
+    {
+     "forme": "abhyutthānam",
+     "base": "abhyutthāna",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "montée, essor"
+    },
+    {
+     "forme": "adharmasya",
+     "base": "adharma",
+     "analyse": "génitif, masculin, singulier",
+     "sens": "le contraire du dharma, désordre injuste"
+    },
+    {
+     "forme": "tadā",
+     "base": "tadā",
+     "analyse": "adverbe",
+     "sens": "alors"
+    },
+    {
+     "forme": "ātmānam",
+     "base": "ātman",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "soi, soi-même ; âme"
+    },
+    {
+     "forme": "sṛjāmi",
+     "base": "sṛj",
+     "analyse": "1re personne, singulier, présent, indicatif",
+     "sens": "lâcher, émettre ; faire sortir de soi"
+    },
+    {
+     "forme": "aham",
+     "base": "mad",
+     "analyse": "nominatif, singulier",
+     "sens": "je, moi"
+    },
+    {
+     "forme": "paritrāṇāya",
+     "base": "paritrāṇa",
+     "analyse": "datif, neutre, singulier",
+     "sens": "protection"
+    },
+    {
+     "forme": "sādhūnām",
+     "base": "sādhu",
+     "analyse": "génitif, masculin, pluriel",
+     "sens": "droit, bon"
+    },
+    {
+     "forme": "vināśāya",
+     "base": "vināśa",
+     "analyse": "datif, masculin, singulier",
+     "sens": "destruction"
+    },
+    {
+     "forme": "ca",
+     "base": "ca",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "duṣkṛtām",
+     "base": "duṣkṛt",
+     "analyse": "génitif, masculin, pluriel",
+     "sens": "qui agit mal"
+    },
+    {
+     "forme": "dharma",
+     "base": "dharma",
+     "analyse": "premier membre de composé",
+     "sens": "ordre juste, loi, devoir"
+    },
+    {
+     "forme": "saṃsthāpana",
+     "base": "saṃsthāpana",
+     "analyse": "premier membre de composé",
+     "sens": "établissement solide"
+    },
+    {
+     "forme": "arthāya",
+     "base": "artha",
+     "analyse": "datif, masculin, singulier",
+     "sens": "but"
+    },
+    {
+     "forme": "sambhavāmi",
+     "base": "sambhū",
+     "analyse": "1re personne, singulier, présent, indicatif",
+     "sens": "venir à l’être, naître"
+    },
+    {
+     "forme": "yuge",
+     "base": "yuga",
+     "analyse": "locatif, neutre, singulier",
+     "sens": "âge du monde"
+    }
+   ],
+   "litterale": "(7) Chaque fois, en effet, qu’il y a affaiblissement du dharma, descendant de Bharata, montée du non-dharma, alors je me produis moi-même. (8) Pour la protection des bons et pour la destruction de ceux qui agissent mal, dans le but d’établir solidement le dharma, je viens à l’être d’âge en âge.",
+   "lisible": "Chaque fois que l’ordre juste s’affaiblit et que le désordre monte, Arjuna, je me fais naître moi-même. Pour protéger les bons, pour détruire ceux qui font le mal et pour rétablir l’ordre juste, je viens au monde d’âge en âge.",
+   "choix": [
+    {
+     "mot": "dharma",
+     "sens_possibles": "ordre du monde ; justice ; loi ; devoir ; religion",
+     "retenu": "« ordre juste »",
+     "raison": "Aucun mot français ne couvre tout. « Religion » serait trop étroit. Shankara précise qu’il s’agit aussi de l’ordre des groupes sociaux et des âges de la vie : c’est son explication, pas le texte."
+    },
+    {
+     "mot": "ātmānaṃ sṛjāmi",
+     "sens_possibles": "« je me produis moi-même » ; « je me crée » ; « je m’émets »",
+     "retenu": "« je me fais naître moi-même »",
+     "raison": "Même verbe que pour l’émission du monde (L-049, L-054). Le verset suivant dit « je viens à l’être »."
+    },
+    {
+     "mot": "saṃbhavāmi",
+     "sens_possibles": "« je nais » ; « je viens à l’être » ; « j’apparais »",
+     "retenu": "« je viens au monde »",
+     "raison": "Le verbe est courant pour naître. Il ne dit pas comment, ni s’il s’agit d’un vrai corps."
+    },
+    {
+     "mot": "yuge yuge",
+     "sens_possibles": "« d’âge en âge » ; « à chaque âge du monde »",
+     "retenu": "« d’âge en âge »",
+     "raison": "Répétition de sens distributif : cela arrive plusieurs fois."
+    }
+   ],
+   "comparaison": {
+    "traduction": "É.-L. Burnouf, 1861",
+    "constat": "nuance",
+    "note": "Burnouf : « alors je me fais moi-même créature, et je nais d’âge en âge ». Le mot « créature » n’est pas dans le sanskrit."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Phrase simple, texte identique dans l’édition critique, le texte courant et Shankara. Le mot dharma n’a pas d’équivalent français. Aucun manuscrit ancien ouvert.",
+   "entrees": [
+    "O-127",
+    "O-032"
+   ],
+   "effet": "Le passage dit clairement qu’un dieu se fait naître pour sauver l’ordre. Il ne parle ni de naissance d’une vierge, ni de mort pour les péchés, ni de résurrection : il ne soutient pas l’idée que Jésus serait une copie (O-127). Le but aussi est différent : protéger les bons et détruire les méchants, plusieurs fois, « d’âge en âge ». Contrôle par script : le mot avatāra n’apparaît nulle part dans la Gita, ni dans l’édition critique ni dans le texte courant. Le comparer au mot « incarnation » demande donc de la prudence.",
+   "sources": [
+    "S-2345",
+    "S-2346",
+    "S-2342",
+    "S-2334",
+    "S-2347",
+    "S-476",
+    "S-477",
+    "S-479"
+   ]
+  },
+  {
+   "id": "L-059",
+   "reference": "Bhagavad-Gita 9, 23 et 9, 29",
+   "tradition": "hindouisme",
+   "langue": "sanskrit (épique)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition critique du Mahabharata (BORI, Pune), extrait saisi sur GRETIL",
+    "type": "edition",
+    "date": "Édition du XXe siècle ; poème placé le plus souvent entre 200 av. et 200 apr. J.-C.",
+    "methode_date": "Édition : en-tête du fichier. Composition : estimation des historiens (S-477). Plus ancien manuscrit : non trouvé. Témoin indirect : Shankara, VIIIe siècle (S-476), qui cite et explique ces vers (S-479).",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm",
+    "lu": "Les deux versets, en translittération savante (la source ne donne pas de devanagari).",
+    "restitue": "rien dans ces vers ; l’édition choisit entre des manuscrits qui ne sont pas donnés dans le fichier"
+   },
+   "texte": "ye 'py anyadevatā bhaktā yajante śraddhayānvitāḥ / te 'pi mām eva kaunteya yajanty avidhipūrvakam (23) … samo 'haṃ sarvabhūteṣu na me dveṣyo 'sti na priyaḥ / ye bhajanti tu māṃ bhaktyā mayi te teṣu cāpy aham (29)",
+   "translitteration": "Mots séparés, liaisons défaites : ye api anya devatāḥ bhaktāḥ yajante śraddhayā anvitāḥ | te api mām eva kaunteya yajanti avidhi pūrvakam | samaḥ aham sarva bhūteṣu na me dveṣyaḥ asti na priyaḥ | ye bhajanti tu mām bhaktyā mayi te teṣu ca api aham",
+   "edition": {
+    "nom": "Texte courant GRETIL ; texte cité par Shankara",
+    "difference": "Au verset 23, l’édition critique sépare « anyadevatā bhaktā », le texte courant et Shankara lisent un seul mot, « dévoués à d’autres divinités ». Le sens est presque le même."
+   },
+   "variantes": [
+    {
+     "temoin": "Texte courant et Shankara, verset 23",
+     "lecture": "anyadevatābhaktā, un seul mot : « fidèles d’autres divinités »",
+     "effet": "Séparé, on peut lire « ceux qui, fidèles, sacrifient à d’autres divinités ». L’idée ne change pas.",
+     "sources": [
+      "S-2346",
+      "S-479"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ye",
+     "base": "yad",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "qui ; celui qui"
+    },
+    {
+     "forme": "api",
+     "base": "api",
+     "analyse": "particule",
+     "sens": "même, aussi"
+    },
+    {
+     "forme": "anya",
+     "base": "anya",
+     "analyse": "premier membre de composé",
+     "sens": "autre"
+    },
+    {
+     "forme": "devatā",
+     "base": "devatā",
+     "analyse": "premier membre de composé (anyadevatābhaktāḥ) ou accusatif, féminin, pluriel",
+     "sens": "divinité"
+    },
+    {
+     "forme": "bhaktāḥ",
+     "base": "bhakta",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "dévoué, fidèle"
+    },
+    {
+     "forme": "yajante",
+     "base": "yaj",
+     "analyse": "3e personne, pluriel, présent, indicatif",
+     "sens": "sacrifier, honorer par un rite"
+    },
+    {
+     "forme": "śraddhayā",
+     "base": "śraddhā",
+     "analyse": "instrumental, féminin, singulier",
+     "sens": "foi, confiance"
+    },
+    {
+     "forme": "anvitāḥ",
+     "base": "anvita",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "rempli de, accompagné de"
+    },
+    {
+     "forme": "te",
+     "base": "tad",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "mām",
+     "base": "mad",
+     "analyse": "accusatif, singulier",
+     "sens": "je, moi"
+    },
+    {
+     "forme": "eva",
+     "base": "eva",
+     "analyse": "particule",
+     "sens": "justement, seulement"
+    },
+    {
+     "forme": "kaunteya",
+     "base": "kaunteya",
+     "analyse": "vocatif, masculin, singulier",
+     "sens": "fils de Kunti (Arjuna)"
+    },
+    {
+     "forme": "yajanti",
+     "base": "yaj",
+     "analyse": "3e personne, pluriel, présent, indicatif",
+     "sens": "sacrifier, honorer par un rite"
+    },
+    {
+     "forme": "avidhi",
+     "base": "avidhi",
+     "analyse": "premier membre de composé",
+     "sens": "absence de règle"
+    },
+    {
+     "forme": "pūrvakam",
+     "base": "pūrvaka",
+     "analyse": "accusatif, neutre, singulier",
+     "sens": "précédé de, avec"
+    },
+    {
+     "forme": "samaḥ",
+     "base": "sama",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "égal"
+    },
+    {
+     "forme": "aham",
+     "base": "mad",
+     "analyse": "nominatif, singulier",
+     "sens": "je, moi"
+    },
+    {
+     "forme": "sarva",
+     "base": "sarva",
+     "analyse": "premier membre de composé",
+     "sens": "tout"
+    },
+    {
+     "forme": "bhūteṣu",
+     "base": "bhūta",
+     "analyse": "locatif, neutre, pluriel",
+     "sens": "être ; élément"
+    },
+    {
+     "forme": "na",
+     "base": "na",
+     "analyse": "particule",
+     "sens": "non, ne pas"
+    },
+    {
+     "forme": "me",
+     "base": "mad",
+     "analyse": "génitif, singulier",
+     "sens": "je, moi"
+    },
+    {
+     "forme": "dveṣyaḥ",
+     "base": "dviṣ",
+     "analyse": "nominatif, masculin, singulier, adjectif d’obligation",
+     "sens": "haïr"
+    },
+    {
+     "forme": "asti",
+     "base": "as",
+     "analyse": "3e personne, singulier, présent, indicatif",
+     "sens": "être"
+    },
+    {
+     "forme": "priyaḥ",
+     "base": "priya",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "cher, aimé"
+    },
+    {
+     "forme": "bhajanti",
+     "base": "bhaj",
+     "analyse": "3e personne, pluriel, présent, indicatif",
+     "sens": "vénérer, prendre part à, aimer"
+    },
+    {
+     "forme": "tu",
+     "base": "tu",
+     "analyse": "particule",
+     "sens": "mais"
+    },
+    {
+     "forme": "bhaktyā",
+     "base": "bhakti",
+     "analyse": "instrumental, féminin, singulier",
+     "sens": "dévotion, amour fidèle"
+    },
+    {
+     "forme": "mayi",
+     "base": "mad",
+     "analyse": "locatif, singulier",
+     "sens": "je, moi"
+    },
+    {
+     "forme": "teṣu",
+     "base": "tad",
+     "analyse": "locatif, masculin, pluriel",
+     "sens": "celui-là, cela"
+    },
+    {
+     "forme": "ca",
+     "base": "ca",
+     "analyse": "conjonction",
+     "sens": "et"
+    }
+   ],
+   "litterale": "(23) Même ceux qui, dévoués à d’autres divinités, sacrifient, remplis de foi, eux aussi, c’est à moi seul, fils de Kunti, qu’ils sacrifient, sans suivre la règle. (29) Je suis égal envers tous les êtres ; il n’est pour moi ni haï ni cher. Mais ceux qui me vénèrent avec dévotion, ils sont en moi, et moi aussi je suis en eux.",
+   "lisible": "Même ceux qui honorent avec foi d’autres divinités, fils de Kunti, c’est moi seul qu’ils honorent, mais pas selon la règle. Je suis le même envers tous les êtres : je ne hais personne et je n’ai pas de préféré. Mais ceux qui me vénèrent avec amour sont en moi, et je suis en eux.",
+   "choix": [
+    {
+     "mot": "avidhipūrvakam",
+     "sens_possibles": "« sans la règle (rituelle) » ; « de façon incorrecte » ; « par ignorance » (Shankara)",
+     "retenu": "« pas selon la règle »",
+     "raison": "Mot à mot : « précédé de non-règle ». Le mot corrige l’accueil qui précède : ce culte atteint Krishna, mais mal. Il ne faut pas l’oublier quand on cite ce verset."
+    },
+    {
+     "mot": "mām eva",
+     "sens_possibles": "« moi seul » ; « moi aussi » ; « moi, en vérité »",
+     "retenu": "« moi seul »",
+     "raison": "Eva resserre. Il n’est pas dit que les autres dieux valent autant."
+    },
+    {
+     "mot": "bhaktyā",
+     "sens_possibles": "dévotion ; amour fidèle ; participation",
+     "retenu": "« avec dévotion », « avec amour »",
+     "raison": "Le nom vient du verbe « prendre part à » employé dans la même phrase (bhajanti)."
+    },
+    {
+     "mot": "na dveṣyo ’sti na priyaḥ",
+     "sens_possibles": "« personne ne m’est odieux ni cher »",
+     "retenu": "« je ne hais personne et je n’ai pas de préféré »",
+     "raison": "Sens littéral. Attention : plus loin, la même Gita dit que certains fidèles lui sont « chers » (chapitre 12)."
+    }
+   ],
+   "comparaison": {
+    "traduction": "É.-L. Burnouf, 1861",
+    "constat": "accord",
+    "note": "Burnouf garde la réserve : « m’honorent aussi, bien qu’en dehors de la règle antique »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Phrases simples, texte presque identique dans les trois versions comparées. Aucun manuscrit ancien ouvert.",
+   "entrees": [
+    "O-028",
+    "O-032",
+    "O-160"
+   ],
+   "effet": "Le texte donne une réponse à O-028 dans une autre religion : le culte sincère rendu à d’autres dieux atteint quand même le vrai. Il compte aussi pour O-160 : ici, se tromper de dieu n’empêche pas le culte d’arriver. Mais il ne dit pas que toutes les religions se valent (O-032) : la phrase finit par « pas selon la règle », tout est ramené à Krishna « seul », et le verset suivant (9, 24) ajoute que ceux qui ne le connaissent pas vraiment « tombent ». C’est une inclusion, pas une égalité. Citer la première moitié sans la fin trompe le lecteur.",
+   "sources": [
+    "S-2345",
+    "S-2346",
+    "S-2342",
+    "S-2347",
+    "S-476",
+    "S-477",
+    "S-479"
+   ]
+  },
+  {
+   "id": "L-060",
+   "reference": "Bhagavad-Gita 11, 32",
+   "tradition": "hindouisme",
+   "langue": "sanskrit (épique)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition critique du Mahabharata (BORI, Pune), extrait saisi sur GRETIL",
+    "type": "edition",
+    "date": "Édition du XXe siècle ; poème placé le plus souvent entre 200 av. et 200 apr. J.-C.",
+    "methode_date": "Édition : en-tête du fichier. Composition : estimation des historiens (S-477). Plus ancien manuscrit : non trouvé. Témoin indirect : Shankara, VIIIe siècle (S-476), qui cite et explique ces vers (S-479).",
+    "acces": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm",
+    "lu": "Le verset entier, en translittération savante (la source ne donne pas de devanagari).",
+    "restitue": "rien dans ce vers ; l’édition choisit entre des manuscrits qui ne sont pas donnés dans le fichier"
+   },
+   "texte": "śrībhagavān uvāca / kālo 'smi lokakṣayakṛt pravṛddho / lokān samāhartum iha pravṛttaḥ / ṛte 'pi tvā na bhaviṣyanti sarve / ye 'vasthitāḥ pratyanīkeṣu yodhāḥ (32)",
+   "translitteration": "Mots séparés, liaisons défaites : śrībhagavān uvāca | kālaḥ asmi loka kṣaya kṛt pravṛddhaḥ lokān samāhartum iha pravṛttaḥ | ṛte api tvā na bhaviṣyanti sarve ye avasthitāḥ pratyanīkeṣu yodhāḥ",
+   "edition": {
+    "nom": "Texte courant GRETIL ; texte cité par Shankara",
+    "difference": "Shankara lit exactement le même vers. Le texte courant écrit tvāṃ au lieu de tvā : même mot, même sens."
+   },
+   "variantes": [],
+   "mots": [
+    {
+     "forme": "śrībhagavān",
+     "base": "śrībhagavat",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "le Seigneur, le Bienheureux"
+    },
+    {
+     "forme": "uvāca",
+     "base": "vac",
+     "analyse": "3e personne, singulier, parfait, indicatif, actif",
+     "sens": "dire"
+    },
+    {
+     "forme": "kālaḥ",
+     "base": "kāla",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "temps ; moment fixé ; mort"
+    },
+    {
+     "forme": "asmi",
+     "base": "as",
+     "analyse": "1re personne, singulier, présent, indicatif",
+     "sens": "être"
+    },
+    {
+     "forme": "loka",
+     "base": "loka",
+     "analyse": "premier membre de composé",
+     "sens": "monde ; les gens"
+    },
+    {
+     "forme": "kṣaya",
+     "base": "kṣaya",
+     "analyse": "premier membre de composé",
+     "sens": "destruction"
+    },
+    {
+     "forme": "kṛt",
+     "base": "kṛt",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "qui fait"
+    },
+    {
+     "forme": "pravṛddhaḥ",
+     "base": "pravṛdh",
+     "analyse": "nominatif, masculin, singulier, participe",
+     "sens": "grandir, devenir fort"
+    },
+    {
+     "forme": "lokān",
+     "base": "loka",
+     "analyse": "accusatif, masculin, pluriel",
+     "sens": "monde ; les gens"
+    },
+    {
+     "forme": "samāhartum",
+     "base": "samāhṛ",
+     "analyse": "infinitif",
+     "sens": "rassembler, retirer"
+    },
+    {
+     "forme": "iha",
+     "base": "iha",
+     "analyse": "adverbe",
+     "sens": "ici"
+    },
+    {
+     "forme": "pravṛttaḥ",
+     "base": "pravṛt",
+     "analyse": "nominatif, masculin, singulier, participe",
+     "sens": "se mettre en marche"
+    },
+    {
+     "forme": "ṛte",
+     "base": "ṛte",
+     "analyse": "adverbe",
+     "sens": "sans, sauf"
+    },
+    {
+     "forme": "api",
+     "base": "api",
+     "analyse": "particule",
+     "sens": "même, aussi"
+    },
+    {
+     "forme": "tvā",
+     "base": "tvad",
+     "analyse": "accusatif, singulier",
+     "sens": "tu, toi"
+    },
+    {
+     "forme": "na",
+     "base": "na",
+     "analyse": "particule",
+     "sens": "non, ne pas"
+    },
+    {
+     "forme": "bhaviṣyanti",
+     "base": "bhū",
+     "analyse": "3e personne, pluriel, futur, indicatif",
+     "sens": "être, devenir"
+    },
+    {
+     "forme": "sarve",
+     "base": "sarva",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "tout"
+    },
+    {
+     "forme": "ye",
+     "base": "yad",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "qui ; celui qui"
+    },
+    {
+     "forme": "avasthitāḥ",
+     "base": "avasthā",
+     "analyse": "nominatif, masculin, pluriel, participe",
+     "sens": "se tenir en place"
+    },
+    {
+     "forme": "pratyanīkeṣu",
+     "base": "pratyanīka",
+     "analyse": "locatif, neutre, pluriel",
+     "sens": "armée opposée"
+    },
+    {
+     "forme": "yodhāḥ",
+     "base": "yodha",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "combattant"
+    }
+   ],
+   "litterale": "Le Seigneur dit : Je suis le Temps, qui fait la destruction des mondes, parvenu à sa force, en marche ici pour ramasser les mondes. Même sans toi, ils ne seront plus, tous, les combattants rangés dans les armées opposées.",
+   "lisible": "Le Seigneur dit : « Je suis le Temps, celui qui détruit les mondes, arrivé à toute sa force et venu ici pour emporter les hommes. Même sans toi, aucun des combattants alignés dans les armées face à face ne restera en vie. »",
+   "choix": [
+    {
+     "mot": "kāla",
+     "sens_possibles": "le temps ; le moment fixé, le destin ; la mort",
+     "retenu": "« le Temps »",
+     "raison": "C’est le sens premier. Mais le temps qui détruit tout est aussi un nom de la mort en sanskrit, d’après Monier-Williams. « Je suis la Mort » n’est donc pas faux, mais fait perdre l’idée du temps."
+    },
+    {
+     "mot": "ṛte ’pi tvā",
+     "sens_possibles": "« même sans toi », sans ton action ; « à part toi », toi seul survivras",
+     "retenu": "« même sans toi »",
+     "raison": "Shankara explique « vināpi tvā », même sans toi. Burnouf comprend « excepté toi ». La grammaire permet les deux."
+    },
+    {
+     "mot": "loka",
+     "sens_possibles": "les mondes ; les gens",
+     "retenu": "« mondes » mot à mot, « les hommes » en version lisible pour le second",
+     "raison": "Le mot a les deux sens, et la suite parle des combattants."
+    },
+    {
+     "mot": "pravṛddha",
+     "sens_possibles": "grandi, devenu puissant ; vieux",
+     "retenu": "« arrivé à toute sa force »",
+     "raison": "Shankara explique « qui a pris de la croissance ». Burnouf met « vieux »."
+    }
+   ],
+   "comparaison": {
+    "traduction": "É.-L. Burnouf, 1861",
+    "constat": "divergence",
+    "note": "Burnouf : « le Temps destructeur du monde ; vieux », et « Excepté toi, il ne restera pas un seul des soldats ». Selon la lecture, Arjuna est inutile à la destruction, ou bien il en est le seul survivant."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Le début est clair et le texte est le même partout. La phrase « même sans toi / excepté toi » reste double. Aucun manuscrit ancien ouvert.",
+   "entrees": [
+    "O-120",
+    "O-055"
+   ],
+   "effet": "Le dieu dit lui-même qu’il détruit les hommes. Ce n’est pas un ordre donné pour punir un peuple, comme en O-120, c’est une description du temps qui emporte tout ; mais dans le récit, elle sert à convaincre Arjuna de combattre. Si l’on lit « même sans toi », la mort des guerriers est déjà fixée, quoi que fasse Arjuna : c’est exactement la question de O-055 sur la liberté. Avec « excepté toi », cet argument disparaît. Il ne faut donc pas bâtir une thèse sur cette seule phrase.",
+   "sources": [
+    "S-2345",
+    "S-2346",
+    "S-2342",
+    "S-2334",
+    "S-2347",
+    "S-476",
+    "S-477",
+    "S-479"
+   ]
+  }
+ ],
+ "sources": []
+}

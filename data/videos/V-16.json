@@ -1,0 +1,391 @@
+{
+ "id": "V-16",
+ "url": "https://www.youtube.com/watch?v=Q6m28472q6Q",
+ "titre_reel": "The universe has no creator: here's what Buddhism says instead",
+ "chaine": "Buddha's Wisdom",
+ "date_publication": "2026-06-10",
+ "duree_s": 1484,
+ "vues": 51068,
+ "langue": "en",
+ "categorie": "critique",
+ "tradition": "bouddhisme",
+ "sous_titres": {
+  "type": "humain",
+  "fichier": "data/raw/videos/V-16.txt",
+  "sha256": "d1acaeb4093bd09d7dfadc4fe631b6f4044e03ad1e1ebf77edddfbbdfedd5f3a",
+  "lecture": "entière, de 0:08 à la fin"
+ },
+ "intervenants": [
+  {
+   "nom": "Matt",
+   "role": "narrateur, se présente par ce prénom au début et à la fin"
+  }
+ ],
+ "resume": "L’orateur explique ce que le bouddhisme met à la place d’un dieu créateur. Il commence par le besoin humain : une place de conducteur vide fait plus peur qu’un mauvais conducteur. Il rappelle que le Bouddha refusait de perdre une vie courte sur la question de l’origine. Il raconte ensuite trois récits anciens où Brahma se croit créateur et se trompe. Puis il avance la réponse : les choses ne sont pas fabriquées, elles apparaissent quand leurs conditions sont là, sans premier commencement connu. Il conclut qu’une vie sans auteur n’est pas vide, car chacun fait partie des conditions du monde.",
+ "arguments": [
+  {
+   "id": "V-16-a01",
+   "minute": "3:03",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "titre": "Nous voulons un conducteur parce qu’une place vide nous fait peur",
+   "resume": "Nous préférons croire que quelqu’un dirige, même mal, plutôt que personne. Un créateur apporte d’un coup le contrôle, le sens, la justice et une identité. Derrière la question sur l’univers se cache une question plus intime : ma présence était-elle voulue ? La croyance répond à cette peur.",
+   "sens": "contre",
+   "vise": "La croyance en un créateur, comprise comme réponse à un besoin",
+   "source_citee": "aucune",
+   "citation": "an empty driver's seat scares us more than a bad driver",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-040",
+     "O-038"
+    ],
+    "note": "C’est O-040 : une croyance qui tombe juste sur nos désirs est suspecte. La réponse d’O-040 s’applique : désirer une chose ne la rend pas fausse. L’orateur ne prétend d’ailleurs pas réfuter Dieu par là : il annonce un argument logique pour plus tard (V-16-a08)."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-16-a02",
+   "minute": "4:52",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "titre": "Même sans religion, on garde un créateur : le programmeur de la simulation",
+   "resume": "Quand le mot « dieu » disparaît, la forme de la croyance reste. Le créateur devient un programmeur, la volonté divine un code, le trône une salle de contrôle. On garde le même confort sous un autre costume : c’est donc un réflexe de l’esprit, pas une découverte.",
+   "sens": "contre",
+   "vise": "L’hypothèse de la simulation, et l’idée de créateur en général",
+   "source_citee": "aucune",
+   "citation": "the creator instinct doesn't die when religion fades it changes outfits",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-040",
+     "P-024",
+     "O-038"
+    ],
+    "note": "Même raison qu’O-040 et O-038, avec un exemple moderne. P-024 parle déjà de la simulation. L’exemple appuie l’idée d’une habitude de pensée ; il ne montre pas que toute hypothèse de créateur est fausse."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-16-a03",
+   "minute": "6:28",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "titre": "La flèche empoisonnée : la question de l’origine ne guérit pas la souffrance",
+   "resume": "Le Bouddha montre une poignée de feuilles : il en sait bien plus qu’il n’en dit, mais il n’enseigne que ce qui libère. Un homme blessé par une flèche empoisonnée mourrait avant de savoir qui l’a tirée. Il faut d’abord retirer la flèche. Savoir si le monde a commencé ne change rien au travail à faire maintenant.",
+   "sens": "methode",
+   "vise": "La place centrale donnée à la question d’un créateur et d’un commencement",
+   "source_citee": "Samyutta Nikaya 56.31 ; Majjhima Nikaya 63 (références dans la description)",
+   "citation": "he refused to spend your one short life on knowledge that can't help you",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "P-021",
+     "O-155",
+     "O-076"
+    ],
+    "note": "Même argument que V-15-a02, ici sous sa forme forte. O-155 et O-076 jugent Dieu inutile pour expliquer ; ici la question entière est jugée inutile pour se libérer, même si elle avait une réponse. Leur réponse, « la science ne dit pas pourquoi il y a un monde », ne touche donc pas l’argument, qui accorde ce point. P-021 affirme l’enjeu contraire sans discuter cette idée. Point faible : cela suppose que le salut ne dépend pas d’un Dieu. Pour un chrétien ou un musulman, connaître Dieu fait partie du remède. L’argument écarte la question, il ne la tranche pas."
+   },
+   "sources": [
+    "S-2050",
+    "S-2051"
+   ]
+  },
+  {
+   "id": "V-16-a04",
+   "minute": "9:37",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "titre": "Baka : un dieu très vieux se croit éternel parce qu’il n’a vu ni début ni fin",
+   "resume": "Baka Brahma vit depuis si longtemps qu’il se croit permanent et complet. Le Bouddha lui montre un domaine qu’il ne peut pas atteindre. Un être qui a une limite est à l’intérieur du monde, porté par des causes qu’il ignore ; il n’en est pas l’auteur.",
+   "sens": "contre",
+   "vise": "La prétention d’un être divin à être éternel et sans cause",
+   "source_citee": "Majjhima Nikaya 49",
+   "citation": "a creator who can't see past his own walls was never standing outside",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-061",
+     "O-034"
+    ],
+    "note": "C’est la raison d’O-061 sous forme de récit : un être peut croire tout savoir parce que ce qui lui échappe lui est caché. Même réponse : l’erreur frappe celui qui croit à tort tout savoir, pas un être qui saurait vraiment tout. Et O-034 rappelle que le Dieu des philosophes n’est pas un être puissant de plus à l’intérieur du monde, ce qu’est Baka."
+   },
+   "sources": [
+    "S-2047"
+   ]
+  },
+  {
+   "id": "V-16-a05",
+   "minute": "10:19",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "titre": "Le Grand Brahma avoue en secret qu’il ne sait pas",
+   "resume": "Un moine pose une question que personne ne sait résoudre. Devant sa cour, le Grand Brahma répond par ses titres de créateur tout-puissant. Puis il prend le moine à part et reconnaît son ignorance, qu’il ne pouvait pas montrer à ceux qui le croient omniscient.",
+   "sens": "contre",
+   "vise": "L’omniscience et l’autorité de celui qu’on appelle créateur",
+   "source_citee": "Digha Nikaya 11",
+   "citation": "they think I know everything so I had to perform",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-061",
+     "O-034"
+    ],
+    "note": "Même cible qu’O-061. Le récit ajoute que des titres ne prouvent pas un savoir et que le prestige pousse à le cacher. C’est une satire d’un dieu précis, pas une raison contre un être omniscient par définition."
+   },
+   "sources": [
+    "S-2048"
+   ]
+  },
+  {
+   "id": "V-16-a06",
+   "minute": "11:23",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "titre": "Être arrivé le premier n’est pas avoir créé les autres",
+   "resume": "Un monde renaît. Un être y apparaît d’abord, seul, et finit par souhaiter de la compagnie. D’autres apparaissent alors, par leurs propres causes. Il croit les avoir créés, puisqu’il l’a souhaité avant ; eux le croient aussi, puisqu’il était déjà là. Personne ne ment : tous confondent l’ordre d’arrivée avec une création.",
+   "sens": "contre",
+   "vise": "Le témoignage d’un être divin, ou de ses fidèles, qui dit « je vous ai créés »",
+   "source_citee": "Digha Nikaya 1",
+   "citation": "arriving first gets mistaken for creating everything",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-061",
+     "O-008",
+     "O-039"
+    ],
+    "note": "Aucune entrée n’envisage un être supérieur sincère qui se trompe sur son propre rôle. O-061 demande si Dieu peut savoir qu’il sait tout ; sa réponse dit qu’un être vraiment omniscient le sait. Elle ne nous aide pas, nous, à distinguer un vrai créateur d’un être qui se croit tel. O-008 porte sur un Dieu qui mentirait, et sa réponse, « mentir est contraire à sa nature », ne vaut pas contre une erreur sincère. Portée : l’argument affaiblit une révélation prise comme preuve de la création. Points faibles : c’est un récit religieux, aussi invérifiable que ce qu’il critique ; et il ne touche pas les raisonnements qui partent du monde, sans témoignage."
+   },
+   "sources": [
+    "S-2044"
+   ]
+  },
+  {
+   "id": "V-16-a07",
+   "minute": "14:34",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "titre": "Ni auteur ni hasard : la toile sans araignée",
+   "resume": "On croit devoir choisir entre un créateur et le pur hasard. Une toile dont les fils se tiennent les uns les autres garde sa forme sans personne au centre. À 17:24, l’orateur précise : ni un auteur, ni un destin écrit, ni du bruit sans ordre, mais des conditions qui se soutiennent.",
+   "sens": "contre",
+   "vise": "L’alternative « un créateur ou le hasard »",
+   "source_citee": "image de l’orateur, signalée comme telle",
+   "citation": "no maker no accident something deeper than either one",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-007",
+     "O-084",
+     "P-029"
+    ],
+    "note": "Le dossier refuse déjà cette alternative : la réponse de P-007 (lois tirées de la nature des choses), celle de P-029 (un tri accumule de l’ordre) et O-084. L’image a un défaut : une toile a justement été tissée par une araignée, et ses fils sont attachés à autre chose qu’eux-mêmes."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-16-a08",
+   "minute": "14:55",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "titre": "Si un dieu a fait l’univers, qui a fait ce dieu ?",
+   "resume": "On peut toujours demander qui a fait l’auteur, puis l’auteur de l’auteur. Une première cause n’arrête pas la chaîne : elle cache un maillon de plus et demande qu’on cesse d’interroger. Mieux vaut renoncer à chercher un premier maillon.",
+   "sens": "contre",
+   "vise": "La preuve de Dieu par une première cause",
+   "source_citee": "argument général, que la description distingue des paroles du Bouddha",
+   "citation": "A first cause doesn't end the chain it hides it one link further back",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-157"
+    ],
+    "note": "C’est O-157 mot pour mot dans l’idée. La réponse d’O-157 vise surtout cette forme : les défenseurs disent que ce qui commence, ou ce qui pourrait ne pas être, a une cause. Sa réplique garde la partie forte : pourquoi ne pas s’arrêter à l’univers ? L’orateur, lui, refuse de s’arrêter."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-16-a09",
+   "minute": "15:36",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "titre": "Aucun premier commencement : des mondes se succèdent sans début connu",
+   "resume": "Selon les textes anciens, aucun point de départ du cycle des existences ne se laisse découvrir. Avant ce monde il y en a eu un autre, et avant encore un autre. La question « qui a lancé le tout ? » suppose un lancement qui n’apparaît nulle part.",
+   "sens": "contre",
+   "vise": "L’idée d’une création première",
+   "source_citee": "Samyutta Nikaya 15 ; cosmologie bouddhiste postérieure",
+   "citation": "No first morning only turning",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-079",
+     "O-080",
+     "P-009"
+    ],
+    "note": "Même conclusion qu’O-079 : sans premier instant, pas de mise en route par un créateur. La source change, ce qui ne suffit pas à rendre l’argument nouveau. La réponse d’O-079 s’applique : créer peut vouloir dire faire exister à chaque moment, même un monde sans début. Le texte ancien dit d’ailleurs qu’un début n’est pas visible, pas qu’il n’existe pas."
+   },
+   "sources": [
+    "S-2052"
+   ]
+  },
+  {
+   "id": "V-16-a10",
+   "minute": "16:17",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "titre": "La production conditionnée : tout apparaît par des conditions, rien n’est à part",
+   "resume": "Quand ceci est là, cela apparaît ; quand ceci cesse, cela cesse. Les choses se soutiennent les unes les autres, comme une vague immobile dans une rivière faite seulement d’eau qui passe. Rien n’existe par soi, pas même un dieu. Une chose n’a donc pas besoin d’une cause première pour être réelle : ses conditions suffisent.",
+   "sens": "contre",
+   "vise": "La nécessité d’un être premier et sans condition",
+   "source_citee": "formule de la production conditionnée ; Nagarjuna pour la vacuité",
+   "citation": "things don't get made they arise leaning on whatever came before them",
+   "rapprochement": {
+    "statut": "meilleure_version",
+    "entrees": [
+     "P-004",
+     "P-010",
+     "O-157"
+    ],
+    "note": "La réponse de P-004 dit déjà qu’une chaîne sans premier maillon n’est pas contradictoire. L’argument ajoute deux choses : la dépendance peut former un réseau et non une ligne, et « être sans condition » serait une idée vide, qui ne vaut pour rien. Un défenseur de P-010 répondra que l’on explique ainsi chaque chose, jamais pourquoi il y a un réseau plutôt que rien ; et que si tous reçoivent, personne ne donne. La règle générale est posée, non démontrée. De plus, un texte ancien admet une réalité « non conditionnée », le nibbana (voir les faits)."
+   },
+   "sources": [
+    "S-2053",
+    "S-2054"
+   ]
+  },
+  {
+   "id": "V-16-a11",
+   "minute": "18:04",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "titre": "Même en physique, « avant le Big Bang » n’a peut-être pas de sens",
+   "resume": "Si le temps commence avec l’univers, demander ce qui le précède ressemble à demander ce qui se trouve au nord du pôle Nord. Cela ne prouve pas le bouddhisme, précise l’orateur, mais montre que le mot « avant » cesse de marcher à cet endroit.",
+   "sens": "contre",
+   "vise": "La question de ce qui a précédé l’univers, donc d’un créateur antérieur",
+   "source_citee": "aucune ; l’image rappelle Stephen Hawking",
+   "citation": "what came before time is a little like asking what's north of the North Pole",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-079",
+     "O-064"
+    ],
+    "note": "C’est l’image et l’argument d’O-079. L’orateur est prudent, ce qui est rare : il dit que la physique ne prouve pas sa tradition. À noter : un temps qui commence avec l’univers s’accorde mal avec V-16-a09, où d’autres mondes viennent avant le nôtre."
+   },
+   "sources": [
+    "S-2055"
+   ]
+  },
+  {
+   "id": "V-16-a12",
+   "minute": "20:07",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "titre": "Personne n’a de balcon hors du monde pour juger l’ensemble",
+   "resume": "Celui qui demande pourquoi l’univers existe est lui aussi un fil de la toile. Il n’y a pas d’endroit extérieur d’où regarder le tout et lui demander des comptes. La question suppose un point de vue que personne n’a. Il faut la retourner : que vais-je faire de ce qui est devant moi ?",
+   "sens": "methode",
+   "vise": "La possibilité de poser la question de l’origine du tout",
+   "source_citee": "aucune",
+   "citation": "The view from nowhere doesn't exist",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-010",
+     "O-156",
+     "O-006"
+    ],
+    "note": "Hésitation entre présent et nouveau. Le groupe M-06 parle d’une explication que notre raison ne peut pas atteindre ; ici, c’est la question elle-même qui serait mal placée. P-010 suppose que la question a un sens et ne discute pas ce point. O-006 invoque aussi nos limites, mais pour défendre Dieu. Point faible : ne pas pouvoir sortir du monde n’interdit pas de raisonner sur lui, et l’orateur affirme lui-même des choses sur le tout (aucun auteur, aucun début)."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-16-a13",
+   "minute": "23:39",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "titre": "Sans créateur, la vie n’est pas vide : ce que chacun fait compte davantage",
+   "resume": "Personne n’a donné d’avance une raison à ma vie. Cela ne la rend pas creuse : mes choix entrent dans les conditions de ce qui suit. On passe de « qui possède le monde ? » à « qu’est-ce que je lui apporte ? ».",
+   "sens": "contre",
+   "vise": "L’idée que, sans Dieu, la vie n’a pas de sens",
+   "source_citee": "aucune",
+   "citation": "that doesn't make your life empty it makes everything you do count for more",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-017",
+     "O-175"
+    ],
+    "note": "La réponse de P-017 le dit déjà : des vies ont du sens quelle que soit la réponse sur Dieu. La réplique de P-017 s’applique aussi : des croyants parlent d’un sens ultime, pas de toute espèce de sens."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "9:37",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "affirmation": "Trois récits anciens montrent Brahma qui se croit éternel, qui cache son ignorance, et qui croit avoir créé les autres.",
+   "constat": "exact",
+   "explication": "Les trois récits sont dans les textes cités par la description et sont bien résumés. Majjhima 49 : Baka appelle éternel ce qui ne l’est pas. Digha 11 : le Grand Brahma répète ses titres, puis avoue à l’écart qu’il ne sait pas ; la question portait sur la fin des quatre éléments, pas sur l’origine du monde. Digha 1 : l’être arrivé le premier se dit père des suivants.",
+   "sources": [
+    "S-2047",
+    "S-2048",
+    "S-2044"
+   ]
+  },
+  {
+   "minute": "7:31",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "affirmation": "Le Bouddha compare celui qui veut d’abord savoir si l’univers est éternel à un blessé qui refuse qu’on retire la flèche.",
+   "constat": "exact",
+   "explication": "C’est le sujet de Majjhima 63, et la poignée de feuilles est dans Samyutta 56.31. Une précision : la liste du texte porte sur un monde éternel ou non, fini ou infini, sur l’âme et le corps, et sur le sort du Bouddha après la mort. La question d’un créateur n’y est pas : c’est l’orateur qui l’ajoute.",
+   "sources": [
+    "S-2051",
+    "S-2050"
+   ]
+  },
+  {
+   "minute": "15:36",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "affirmation": "Dans les premiers textes, le cycle des existences n’a pas de commencement que l’on puisse découvrir.",
+   "constat": "exact",
+   "explication": "Le Samyutta Nikaya (15, 3) dit que l’errance vient d’un commencement impossible à saisir et qu’aucun premier point n’est visible. Le texte parle des êtres qui renaissent ; l’étendre à l’univers entier vient de la cosmologie plus tardive, ce que l’orateur signale.",
+   "sources": [
+    "S-2052"
+   ]
+  },
+  {
+   "minute": "17:24",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "affirmation": "Il n’y a aucun océan éternel sous les vagues : tout est mouvement et conditions.",
+   "constat": "imprecis",
+   "explication": "C’est vrai du monde selon le bouddhisme ancien. Mais l’Udana (8, 3) affirme qu’il existe un non-né, non fabriqué, sans lequel on ne pourrait pas échapper à ce qui est né et fabriqué. Ce non-conditionné est le but du chemin, pas un créateur. Dire que tout, sans exception, est conditionné simplifie donc la doctrine.",
+   "sources": [
+    "S-2054"
+   ]
+  },
+  {
+   "minute": "2:13",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "affirmation": "Face au Bouddha, les fatalistes disaient tout écrit d’avance, et les matérialistes disaient que tout arrive par hasard et finit à la mort.",
+   "constat": "imprecis",
+   "explication": "Le Digha Nikaya (2) prête bien le fatalisme à Makkhali Gosala et la fin totale à la mort à Ajita. Mais l’origine par hasard est une thèse à part, attribuée dans le Digha Nikaya (1) à d’autres maîtres, qui la tirent de leurs méditations. L’orateur réunit deux écoles.",
+   "sources": [
+    "S-2049",
+    "S-2044"
+   ]
+  },
+  {
+   "minute": "22:16",
+   "qui": "Matt (chaîne Buddha’s Wisdom)",
+   "affirmation": "À ces questions sur le monde, le Bouddha répondait souvent par le silence.",
+   "constat": "imprecis",
+   "explication": "Dans Majjhima 63, il ne se tait pas : il dit clairement ce qu’il laisse sans réponse, et pourquoi. Le silence est attesté dans Samyutta 44.10, mais devant une question sur l’existence du soi. L’idée d’un silence habituel est une simplification courante.",
+   "sources": [
+    "S-2051",
+    "S-2043"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "15:57",
+   "lu": "worlds swelling collapsing forming again across cycles",
+   "probable": "mondes qui s’étendent, s’effondrent et se reforment",
+   "effet": "sans effet, V-16-a09 clair"
+  },
+  {
+   "minute": "23:19",
+   "lu": "whatever is in front of you Arising",
+   "probable": "majuscule : « ce qui apparaît devant toi »",
+   "effet": "sans effet"
+  }
+ ],
+ "limites": "Sous-titres mis en ligne par la chaîne : ils suivent presque mot pour mot la piste automatique, sans ponctuation, mais corrigent les mots palis. Une seule voix, sans contradicteur : les réponses des croyants ne sont pas présentées. La description est honnête : elle dit que la toile, la vague et la place du conducteur sont des images de la chaîne, que « qui a fait le créateur ? » n’est pas une parole du Bouddha, et que la physique ne prouve pas le bouddhisme. Classée « critique », car elle nie un dieu créateur ; le bouddhisme ancien admet pourtant des dieux, mortels et ignorants. Un argument du canon contre un créateur n’est pas repris par la vidéo : si tout vient de l’acte d’un être suprême, nos fautes aussi, et l’effort perd son sens (Anguttara 3.61). La vidéo annonce un million de vues pour une vidéo précédente, chiffre non contrôlé. Les textes ont été lus en anglais sur Access to Insight, pas en pali."
+}

@@ -1,0 +1,572 @@
+{
+ "id": "V-01",
+ "url": "https://www.youtube.com/watch?v=h6rmg7L-3FI",
+ "titre_reel": "Peut-on prouver l’existence de Dieu ? | par l'Abbé Raffray",
+ "chaine": "Abbe Matthieu Raffray",
+ "date_publication": "2026-01-25",
+ "duree_s": 1282,
+ "vues": 38231,
+ "langue": "fr",
+ "categorie": "croyante",
+ "tradition": "catholicisme",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-01.txt",
+  "sha256": "dd23df34f3e8c2392982ae5fe5b4a17061335adaf399446d4228c51b8d036230",
+  "lecture": "entière, de 0:00 à la fin"
+ },
+ "intervenants": [
+  {
+   "nom": "Matthieu Raffray",
+   "role": "prêtre catholique, seul orateur"
+  }
+ ],
+ "resume": "L'orateur soutient que la raison humaine peut prouver l'existence de Dieu sans la foi. Il part du principe de causalité, puis expose quatre des cinq voies de Thomas d'Aquin : le mouvement, la cause, l'être nécessaire et l'ordre du monde. Il écarte la quatrième comme trop technique. Il insiste sur un point souvent mal compris : la cause première agit maintenant, elle n'est pas un coup d'envoi dans le passé. Il ajoute plus brièvement la beauté, la conscience morale, la vie des saints et l'appel intérieur. Il admet que ces preuves mènent à un être premier, et que seule la foi fait connaître le Dieu chrétien.",
+ "arguments": [
+  {
+   "id": "V-01-a01",
+   "minute": "0:23",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Croire, c'est aller au bout de la raison, pas y renoncer",
+   "resume": "La foi n'est pas un saut aveugle. Foi et raison sont deux façons de monter vers la même vérité, et la raison seule peut déjà connaître Dieu avec certitude à partir du monde. L'Église l'enseigne au concile Vatican I, en s'appuyant sur Paul.",
+   "sens": "methode",
+   "vise": "L'idée que Dieu « ne se prouve pas » et que la foi se passe de raisons",
+   "source_citee": "Jean-Paul II, Fides et ratio ; concile Vatican I ; épître aux Romains",
+   "citation": "croire en Dieu ne veut pas dire éteindre ou supprimer la raison",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-158"
+    ],
+    "note": "La réponse de O-158 dit la même chose : la foi catholique s'appuie sur des raisons et n'est pas un mouvement aveugle. S'appuyer sur un concile vaut pour des catholiques, pas pour quelqu'un qui doute de l'Église."
+   },
+   "sources": [
+    "S-489",
+    "S-490"
+   ]
+  },
+  {
+   "id": "V-01-a02",
+   "minute": "1:46",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Des preuves philosophiques, pas scientifiques",
+   "resume": "On ne mesure pas Dieu. La science dit comment les choses se passent, la philosophie cherche pourquoi elles existent. Une raison qui refuse cette seconde question s'enferme dans le monde matériel.",
+   "sens": "methode",
+   "vise": "La demande d'une preuve expérimentale de Dieu",
+   "source_citee": "Benoît XVI, sans référence",
+   "citation": "On ne mesure pas Dieu.",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-076",
+     "O-154"
+    ],
+    "note": "C'est la réponse écrite dans O-076 (la science ne traite pas la question du pourquoi) et dans O-154 (être testable n'est pas la condition pour être vrai)."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-01-a03",
+   "minute": "3:31",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Une maison a un architecte, un monde ordonné a un créateur",
+   "resume": "Devant une maison, on conclut à un architecte. Devant un monde ordonné, il faut conclure de même à un créateur. L'orateur ajoute plus loin le tableau et son peintre, la symphonie et son compositeur.",
+   "sens": "pour",
+   "vise": "Un créateur intelligent du monde",
+   "source_citee": "Cicéron ; Aristote pour le premier moteur",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-007"
+    ],
+    "note": "Même raison centrale que P-007 : l'ordre renvoie à une intelligence. Seule l'image change. La réponse de P-007 vaut aussi ici : on sait d'où viennent les maisons, pas d'où viennent les lois du monde."
+   },
+   "sources": [
+    "S-491"
+   ]
+  },
+  {
+   "id": "V-01-a04",
+   "minute": "4:13",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Rien ne vient de rien",
+   "resume": "Tout ce qui existe a une cause ou une raison d'être. Personne ne dirait qu'un violon est apparu tout seul. Dire que l'univers est sorti du néant sans cause est donc absurde.",
+   "sens": "pour",
+   "vise": "Une cause de l'univers",
+   "source_citee": "aucune",
+   "citation": "Rien ne vient de rien. Chaque chose qui existe a une cause",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-008",
+     "P-010",
+     "O-157"
+    ],
+    "note": "Principe déjà jugé dans P-008 et P-010. La formule « chaque chose qui existe a une cause » est plus large que celle des défenseurs prudents : prise telle quelle, elle s'appliquerait aussi à Dieu (O-157). L'orateur la corrige ensuite en parlant de ce qui est contingent."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-01-a05",
+   "minute": "5:55",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "L'univers est compréhensible, donc une intelligence l'a ordonné",
+   "resume": "Le plus étonnant est que l'univers se laisse comprendre. De grands savants honnêtes le reconnaissent, comme Einstein. Cet ordre ne vient donc pas du chaos mais d'une intelligence.",
+   "sens": "pour",
+   "vise": "Une intelligence à l'origine de l'ordre du monde",
+   "source_citee": "Einstein",
+   "citation": "l'ordre du monde n'est pas le fruit du chaos, mais de l'intelligence",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-014",
+     "P-007"
+    ],
+    "note": "Même raison que P-014 (accord entre notre esprit et le monde) et P-007 (ordre). La phrase d'Einstein ne va pas jusqu'à la conclusion : c'est l'orateur qui la tire."
+   },
+   "sources": [
+    "S-492",
+    "S-493"
+   ]
+  },
+  {
+   "id": "V-01-a06",
+   "minute": "6:15",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Refuser une cause première rend tout absurde",
+   "resume": "Sans cause première, rien n'aurait de sens : ni le monde, ni le bien, ni le mal, ni les idées. Si on admet que quelque chose existe, il faut admettre quelque chose qui fait exister sans dépendre d'autre chose.",
+   "sens": "pour",
+   "vise": "Un être premier dont tout dépend",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-010",
+     "P-012",
+     "P-011"
+    ],
+    "note": "La première partie est le dilemme de P-010 : une raison ultime, ou un fait brut. L'extension aux idées et au bien reprend P-012 et P-011. L'argument passe vite de « sans raison ultime » à « sans aucun sens » : ce sont deux choses différentes."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-01-a07",
+   "minute": "7:18",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Première voie : tout ce qui bouge est mis en mouvement par un autre",
+   "resume": "Rien ne se meut seul. L'eau bouge parce que le verre bouge, le verre parce que la main bouge, la main parce que la volonté agit, tout cela en même temps. Une telle chaîne ne peut pas être infinie : il faut un premier moteur qui agit maintenant, et non un coup d'envoi lointain dans le passé.",
+   "sens": "pour",
+   "vise": "Un premier moteur non mû, actuel et permanent",
+   "source_citee": "Thomas d'Aquin, première voie",
+   "citation": "Il ne s'agit pas d'un argument temporel mais plutôt d'un argument ontologique",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-004"
+    ],
+    "note": "C'est P-004 presque mot pour mot : chaîne simultanée, dépendance actuelle. La forme donnée ici est la bonne, elle évite la caricature du Dieu qui lance la machine. Elle n'ajoute rien contre la réponse de P-004 : une chaîne sans premier n'est pas contradictoire, et le premier peut ne pas être unique."
+   },
+   "sources": [
+    "S-336"
+   ]
+  },
+  {
+   "id": "V-01-a08",
+   "minute": "9:45",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Deuxième voie : la lampe, le courant et la centrale",
+   "resume": "Toute chose produite dépend de causes qui agissent en ce moment. La lampe éclaire parce que le courant arrive, le courant arrive parce que la centrale fonctionne. Le monde reçoit de même son existence d'une cause première, à chaque instant. Il n'a pas besoin d'un démarrage lointain mais d'un fondement présent.",
+   "sens": "pour",
+   "vise": "Une cause première qui maintient le monde dans l'être",
+   "source_citee": "Thomas d'Aquin, deuxième voie",
+   "citation": "l'univers n'a pas besoin d'un démarrage il y a très longtemps",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-004",
+     "P-010"
+    ],
+    "note": "P-004 couvre aussi la cause première qui soutient le monde maintenant. L'exemple de la lampe suppose ce qu'il faut montrer : que les choses ont besoin d'être maintenues dans l'existence comme une ampoule a besoin de courant."
+   },
+   "sources": [
+    "S-336"
+   ]
+  },
+  {
+   "id": "V-01-a09",
+   "minute": "11:30",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Troisième voie : si tout peut ne pas exister, il faut un être nécessaire",
+   "resume": "Vous, la Terre, les galaxies : rien de cela n'est nécessaire, car tout cela n'existait pas à un moment. Ce qui peut ne pas être dépend d'autre chose. Il faut donc à la base un être qui ne dépend de rien, comme le fil qui tient les perles d'un collier.",
+   "sens": "pour",
+   "vise": "Un être nécessaire par lui-même",
+   "source_citee": "Thomas d'Aquin, troisième voie",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-005",
+     "P-010"
+    ],
+    "note": "L'orateur mêle les deux lectures déjà jugées : celle du temps (P-005) et celle de la dépendance (P-010). La seconde est la plus solide. Que chaque chose de l'univers soit passagère ne montre pas que l'ensemble, ou son état de base, le soit aussi."
+   },
+   "sources": [
+    "S-336"
+   ]
+  },
+  {
+   "id": "V-01-a10",
+   "minute": "12:53",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Le nom révélé à Moïse est déjà celui de l'être nécessaire",
+   "resume": "Au buisson ardent, Dieu se nomme « Je suis celui qui suis » (Exode 3). Ce nom dit exactement ce que la philosophie trouve de son côté : un être qui existe par lui-même. Le Dieu de la raison et celui de la Bible seraient donc le même.",
+   "sens": "pour",
+   "vise": "L'identité entre l'être nécessaire des philosophes et le Dieu de la Bible",
+   "source_citee": "Exode 3, 14",
+   "citation": "Ce n'est pas de la poésie, c'est de la métaphysique pure.",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-034",
+     "O-113"
+    ],
+    "note": "Aucune entrée n'utilise Exode 3, 14 ni l'accord entre un nom biblique et une idée de philosophe. O-034 dit que le Dieu des fidèles est plus qu'une cause première : l'argument est justement une tentative de combler cet écart, et la réponse ne l'examine pas. O-113 parle de l'histoire du culte de Yahvé, pas du sens de son nom. Point faible à contrôler : le verbe hébreu se traduit aussi par « je serai », et beaucoup y lisent une promesse de présence plutôt qu'une définition de l'être."
+   },
+   "sources": [
+    "S-496",
+    "S-497"
+   ]
+  },
+  {
+   "id": "V-01-a11",
+   "minute": "13:35",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Le hasard n'explique pas pourquoi il y a quelque chose",
+   "resume": "On peut décrire comment les choses marchent sans dire pourquoi elles existent. Répondre « par hasard » ne donne aucune explication : le hasard suppose déjà que quelque chose existe. Aucun athée n'échappe à cette question.",
+   "sens": "pour",
+   "vise": "Une explication ultime de l'existence du monde",
+   "source_citee": "aucune",
+   "citation": "Dire que le monde existe par hasard, c'est simplement une formule.",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-010"
+    ],
+    "note": "C'est la question de P-010. La remarque sur le hasard est juste, mais elle vise mal l'athée du dossier : celui-ci parle d'un fait brut ou d'un univers nécessaire, pas d'un tirage au sort."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-01-a12",
+   "minute": "14:57",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Cinquième voie : les choses sans intelligence visent un but",
+   "resume": "Une graine devient un arbre, jamais un poisson. Les plantes, les étoiles et les électrons suivent toujours les mêmes directions sans rien savoir. Ce qui agit de façon ordonnée sans intelligence est dirigé par une intelligence, comme la flèche par l'archer.",
+   "sens": "pour",
+   "vise": "Une intelligence qui ordonne la nature",
+   "source_citee": "Thomas d'Aquin, cinquième voie",
+   "citation": "le hasard ne construit pas un cosmos, mais il ne produit que du chaos",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-007",
+     "O-084"
+    ],
+    "note": "Même argument et même image de l'archer que P-007. L'exemple de l'électron est mal choisi : dans la lecture courante de la physique quantique, il n'a pas de trajectoire autour du noyau et une part de hasard intervient. L'exemple de la graine relève de l'hérédité, que l'évolution explique sans plan direct (O-084)."
+   },
+   "sources": [
+    "S-336",
+    "S-498"
+   ]
+  },
+  {
+   "id": "V-01-a13",
+   "minute": "16:19",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Une loi suppose un législateur",
+   "resume": "Parler de lois de la nature comme si la nature se les était données à elle-même n'explique rien. Une loi demande un législateur, une logique demande un esprit.",
+   "sens": "pour",
+   "vise": "Un esprit auteur des lois de la nature",
+   "source_citee": "aucune",
+   "citation": "une loi suppose toujours un législateur",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-007"
+    ],
+    "note": "Cas particulier de P-007. Le mot « loi » change de sens en route : une loi humaine commande, une loi physique décrit une régularité. La réponse de P-007 (les lois viennent de la nature des choses, ou sont des faits de base) s'applique."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-01-a14",
+   "minute": "16:40",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "La vie par hasard : un ouragan qui assemble un Boeing",
+   "resume": "Un astrophysicien non croyant compare la naissance de la vie par hasard à un ouragan qui monterait un avion dans un dépôt de ferraille. Le hasard seul ne suffit donc pas, et l'ordre est le signe d'une intelligence.",
+   "sens": "pour",
+   "vise": "Un créateur intelligent, par l'improbabilité de la vie",
+   "source_citee": "Fred Hoyle (nom mal transcrit)",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-029"
+    ],
+    "note": "Même raison que P-029. Même réponse : personne ne propose un assemblage d'un seul coup, et un tri peut accumuler de l'ordre dès qu'un système se copie."
+   },
+   "sources": [
+    "S-494",
+    "S-495",
+    "S-363"
+   ]
+  },
+  {
+   "id": "V-01-a15",
+   "minute": "17:20",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Cette intelligence veut le bien, et nous a voulus",
+   "resume": "Mettre en ordre, c'est diriger vers un bien. L'intelligence qui ordonne le monde n'est donc pas froide : elle veut et elle aime. Nous ne sommes pas des accidents.",
+   "sens": "pour",
+   "vise": "La bonté et l'amour de l'intelligence ordonnatrice",
+   "source_citee": "aucune",
+   "citation": "il montre qu'il pense, qu'il veut, qu'il aime",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-007",
+     "P-016",
+     "O-025"
+    ],
+    "note": "Hésitation entre présent et nouveau. P-007 s'arrête à une intelligence « pas forcément le Dieu des religions » ; aucune entrée ne passe de l'ordre à l'amour par l'idée que tout ordre vise un bien. Mais la réplique de O-025 répond déjà en partie : la cause première et l'ordre ne disent presque rien de la bonté. L'orateur se corrige d'ailleurs à 18:43, où il dit que la raison seule ne peut pas découvrir que Dieu est amour."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-01-a16",
+   "minute": "17:41",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Si les choses sont belles, leur source l'est encore plus",
+   "resume": "La beauté du monde renvoie à une source plus belle encore. L'orateur y revient à la fin : l'expérience du beau saisit le cœur et fait pressentir une splendeur infinie.",
+   "sens": "pour",
+   "vise": "Un créateur beau et bon",
+   "source_citee": "Augustin, sans référence",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-016",
+     "P-006"
+    ],
+    "note": "Même raison que P-016. L'idée d'une source qui possède au plus haut degré ce que les choses ont en partie est celle de P-006, la quatrième voie, que l'orateur avait choisi de laisser de côté."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-01-a17",
+   "minute": "19:25",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Chaque jugement moral témoigne de Dieu",
+   "resume": "Quand un homme dit « cela est juste », ou choisit le bien alors que cela lui coûte, il témoigne sans le savoir d'un Dieu qui éclaire sa conscience. Le désir du bien, du vrai et du beau est universel.",
+   "sens": "pour",
+   "vise": "Un Dieu source de la conscience morale",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-011",
+     "P-017"
+    ],
+    "note": "P-011 pour la conscience morale, P-017 pour le désir universel. La forme donnée ici est plus faible que P-011 : elle affirme le lien entre conscience et Dieu sans écarter les autres origines possibles."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-01-a18",
+   "minute": "19:45",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "Nier Dieu, c'est nier notre capacité à connaître le vrai",
+   "resume": "Le psaume dit que l'insensé nie Dieu dans son cœur. Ce n'est pas une insulte au douteur : nier Dieu reviendrait à nier ce qu'il y a de meilleur en nous, la capacité de reconnaître la vérité et d'aimer le bien.",
+   "sens": "pour",
+   "vise": "Dieu comme condition de la raison et du bien",
+   "source_citee": "Psaumes (14 ou 53)",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-023",
+     "P-012"
+    ],
+    "note": "Même idée que P-023 : l'athée s'appuie sur ce qu'il nie. L'argument est affirmé, pas démontré, et la réponse de P-023 s'applique : avoir besoin d'une croyance ne la rend pas vraie."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-01-a19",
+   "minute": "20:05",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "La vie transformée des saints rend Dieu visible",
+   "resume": "Des vies changées en profondeur montrent la puissance de la grâce. Le témoignage des saints est une voie vers Dieu à côté des raisonnements.",
+   "sens": "pour",
+   "vise": "Un Dieu qui agit dans des vies humaines",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-018",
+     "O-164",
+     "P-050"
+    ],
+    "note": "Hésitation entre présent et nouveau. P-018 parle de personnes qui sentent Dieu, pas de vies exemplaires vues de l'extérieur. La réplique de O-164 répond en partie : si la foi transforme les gens, l'effet moyen mesuré est très faible. Elle ne parle pas des cas exceptionnels, qui sont justement ceux que l'orateur invoque."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-01-a20",
+   "minute": "20:05",
+   "qui": "Matthieu Raffray (abbé)",
+   "titre": "L'appel intérieur entendu dans le silence",
+   "resume": "Chacun peut entendre au fond de lui un murmure qui lui dit qu'il n'est pas seul. Cet appel est un signe d'un Dieu vivant.",
+   "sens": "pour",
+   "vise": "Un Dieu personnel présent en chacun",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-018",
+     "P-017",
+     "O-030"
+    ],
+    "note": "Expérience intérieure (P-018) et désir (P-017). O-030 rappelle que des gens cherchent longtemps sans rien entendre : « chacun peut entendre » est donc trop fort."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "1:04",
+   "qui": "Matthieu Raffray (abbé)",
+   "affirmation": "Jean-Paul II écrit dans Fides et ratio que foi et raison sont comme les deux ailes qui élèvent l'esprit vers la vérité.",
+   "constat": "exact",
+   "explication": "C'est la première phrase de l'encyclique de 1998, dans le texte français du Vatican.",
+   "sources": [
+    "S-490"
+   ]
+  },
+  {
+   "minute": "1:24",
+   "qui": "Matthieu Raffray (abbé)",
+   "affirmation": "Le concile Vatican I affirme, à partir de l'épître aux Romains, que Dieu peut être connu avec certitude par la lumière naturelle de la raison.",
+   "constat": "exact",
+   "explication": "Constitution Dei Filius, chapitre 2 : Dieu peut être connu avec certitude par la raison humaine à partir des choses créées, avec renvoi à Romains 1. Le texte ne dit pas quel raisonnement y mène et ne canonise pas les cinq voies.",
+   "sources": [
+    "S-489"
+   ]
+  },
+  {
+   "minute": "3:31",
+   "qui": "Matthieu Raffray (abbé)",
+   "affirmation": "Cicéron disait : devant une maison on conclut à un architecte, devant un monde ordonné on doit conclure à un créateur.",
+   "constat": "imprecis",
+   "explication": "L'idée est bien dans La Nature des dieux, II, 15-17 et 90, mais Cicéron la met dans la bouche du stoïcien Balbus, au cours d'un dialogue. Balbus parle d'un esprit qui gouverne le monde et de dieux qui l'habitent, pas d'un créateur unique. La phrase citée est un résumé, pas une citation.",
+   "sources": [
+    "S-491"
+   ]
+  },
+  {
+   "minute": "5:55",
+   "qui": "Matthieu Raffray (abbé)",
+   "affirmation": "Einstein disait que le plus incompréhensible est que l'univers soit compréhensible ; autrement dit, l'ordre du monde vient d'une intelligence.",
+   "constat": "imprecis",
+   "explication": "La première moitié est fidèle au sens : en 1936, Einstein parle du « mystère éternel » de la compréhensibilité du monde et la dit miraculeuse. La seconde moitié n'est pas de lui : dans ce texte il parle de l'ordre que nos concepts mettent dans nos sensations. Il a par ailleurs dit croire au Dieu de Spinoza et non à un Dieu personnel.",
+   "sources": [
+    "S-492",
+    "S-493"
+   ]
+  },
+  {
+   "minute": "13:14",
+   "qui": "Matthieu Raffray (abbé)",
+   "affirmation": "« Je suis celui qui suis » (Exode 3) est de la métaphysique pure : Dieu est l'être même.",
+   "constat": "imprecis",
+   "explication": "Le verset et le lien avec le verbe être sont exacts. Mais la note de la NET Bible signale qu'une partie des spécialistes traduit « je serai qui je serai » et y lit une promesse de présence, ce que suggère le verset 12 (« Je suis avec toi »). La lecture métaphysique est une interprétation possible, pas le sens évident du texte.",
+   "sources": [
+    "S-496",
+    "S-497"
+   ]
+  },
+  {
+   "minute": "16:40",
+   "qui": "Matthieu Raffray (abbé)",
+   "affirmation": "Un astrophysicien non croyant dit que la vie née par hasard équivaut à un ouragan qui assemblerait un Boeing 747 dans un dépôt de ferraille.",
+   "constat": "imprecis",
+   "explication": "La comparaison est bien de Fred Hoyle (Nature, 1981, puis un livre de 1983). Elle vise l'apparition de formes de vie par le seul hasard, pas l'ordre de l'univers en général, alors que l'orateur en tire une conclusion sur tout l'ordre du monde. Les textes originaux n'ont pas été ouverts, seulement des pages qui les citent avec leur référence. L'incroyance de Hoyle n'a pas été contrôlée.",
+   "sources": [
+    "S-494",
+    "S-495"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "1:04",
+   "lu": "encyclique Fidesse et ratio",
+   "probable": "Fides et ratio (1998)",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "2:06",
+   "lu": "Benoî X le disait",
+   "probable": "Benoît XVI",
+   "effet": "source de V-01-a02 ; la phrase attribuée au pape n'a pas été contrôlée"
+  },
+  {
+   "minute": "4:13",
+   "lu": "les cinq voix (et partout « voix »)",
+   "probable": "les cinq voies de Thomas d'Aquin",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "7:59",
+   "lu": "si tout ce qui est mu ému par autre chose",
+   "probable": "tout ce qui est mû est mû par autre chose",
+   "effet": "prémisse de V-01-a07, sens clair"
+  },
+  {
+   "minute": "8:21",
+   "lu": "Sintomatquin nous dit",
+   "probable": "Saint Thomas d'Aquin",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "13:14",
+   "lu": "Je suis celui qui suit",
+   "probable": "Je suis celui qui suis (Exode 3, 14)",
+   "effet": "V-01-a10 en dépend ; la référence donnée par l'orateur confirme la lecture"
+  },
+  {
+   "minute": "16:40",
+   "lu": "Fredy astrophysicien",
+   "probable": "Fred Hoyle, astrophysicien",
+   "effet": "source de V-01-a14 ; le contenu de la phrase confirme le nom"
+  },
+  {
+   "minute": "17:20",
+   "lu": "qui ordonne le bien, qui ordonne les choses en vue d'un bien",
+   "probable": "qui ordonne au bien",
+   "effet": "V-01-a15, sens inchangé"
+  },
+  {
+   "minute": "20:05",
+   "lu": "Ces vides transformés",
+   "probable": "ces vies transformées",
+   "effet": "V-01-a19 en dépend"
+  }
+ ],
+ "limites": "Même orateur que dans V-09, face à un contradicteur : ce ne sont pas deux sources indépendantes, et leurs arguments communs (cause première, ordre du monde, morale, désir de Dieu) comptent pour une seule origine. Le fond vient presque entièrement de Thomas d'Aquin, déjà dans le dossier. Sous-titres automatiques, noms propres parfois méconnaissables. Les phrases attribuées à Benoît XVI et à Augustin n'ont pas été contrôlées. Aucun contradicteur : les objections ne sont pas présentées, sauf l'erreur de lecture sur le temps."
+}

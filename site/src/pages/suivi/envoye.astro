@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import { transport } from '../../lib/courriels/transport';
+import { commun, erreurs as E, suivi as t, typo } from '../../lib/textes/fr.formulaires';
+
+/** Retour de /api/suivre pour un formulaire envoyé sans JavaScript. Seuls nos propres messages peuvent s'afficher. */
+const code = Astro.url.searchParams.get('erreur');
+const erreur = code && Object.hasOwn(E, code) ? E[code as keyof typeof E] : null;
+const m = erreur ? t.message_erreur : t.message_envoye;
+---
+
+<Base titre={m.titre} description={m.titre} indexer={false}>
+  <div class="page page--etroite">
+    <header class="page-tete"><h1>{typo(m.titre)}</h1></header>
+    <div class="pile">
+    <div class:list={['encart', erreur ? 'encart--erreur' : 'encart--succes']} role="status"><p>{typo(erreur ?? t.message_envoye.texte)}</p></div>
+    {!erreur && transport().local && <p class="petit">{typo(commun.essai)}</p>}
+    <p><a href="/arguments">Retour aux arguments</a></p>
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,180 @@
+{
+ "id": "V-26",
+ "url": "https://www.youtube.com/watch?v=7hBpZ-ystOg",
+ "titre_reel": "John Schellenberg: The Hiddenness Argument and the Contribution of Philosophy (1/5)",
+ "chaine": "Philosophy at the University of Edinburgh",
+ "date_publication": "2017-08-28",
+ "duree_s": 380,
+ "vues": 15082,
+ "langue": "en",
+ "categorie": "critique",
+ "tradition": "athéisme (contre un Dieu personnel seulement)",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-26.txt",
+  "sha256": "b8f424b920da2ff35e4280f668df30def8bee2fbe8dec11fa8b2c4eb51686944",
+  "lecture": "entière, de 0:00 à la fin"
+ },
+ "intervenants": [
+  {
+   "nom": "John Schellenberg",
+   "role": "philosophe, université Mount Saint Vincent, seul orateur"
+  }
+ ],
+ "resume": "Schellenberg présente son argument du Dieu caché sous sa forme la plus simple. Il compare trois mondes : tout le monde croit ; certains ne croient pas parce qu'ils se ferment à Dieu ; certains ne croient pas alors qu'ils ne se ferment à rien. Les deux premiers iraient avec un Dieu, pas le troisième. Or ce troisième monde est le nôtre, donc Dieu n'existe pas. Il défend ensuite la première étape par une chaîne : Dieu serait parfaitement aimant, donc toujours ouvert à une relation avec chacun, donc il rendrait la croyance possible à tous. La description de la vidéo précise que l'argument vise seulement un Dieu personnel.",
+ "arguments": [
+  {
+   "id": "V-26-a01",
+   "minute": "0:44",
+   "qui": "John Schellenberg",
+   "titre": "Ne pas croire parce qu'on se ferme à Dieu ne prouve rien contre lui",
+   "resume": "Si tous ceux qui ne croient pas s'étaient trompés eux-mêmes parce qu'ils refusent Dieu, on ne pourrait rien en tirer. Ce seraient eux qui se cachent de Dieu, pas l'inverse. L'argument ne s'appuie donc que sur les incroyants qui ont regardé honnêtement les indices.",
+   "sens": "methode",
+   "vise": "L'idée que toute incroyance compterait contre Dieu, et la réponse « ils ne veulent pas croire »",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-026"
+    ],
+    "note": "O-026 fait la même exception : « sauf celui qui lui ferme la porte », et parle de gens qui « ne refusent rien ». C'est une limite que l'auteur se donne, et elle rend l'argument plus solide."
+   },
+   "sources": [
+    "S-185"
+   ]
+  },
+  {
+   "id": "V-26-a02",
+   "minute": "2:09",
+   "qui": "John Schellenberg",
+   "titre": "Si Dieu existait, personne ne resterait incroyant sans s'être fermé à lui",
+   "resume": "Première étape : si Dieu existe, il n'y a aucun incroyant qui ne lui oppose aucune résistance. Deuxième étape : il y en a. Conclusion : Dieu n'existe pas. Un seul cas suffirait.",
+   "sens": "contre",
+   "vise": "Un Dieu personnel, le plus grand possible, et parfaitement aimant",
+   "source_citee": "son propre argument, conçu à Oxford",
+   "citation": "the first two scenarios are possible if God exists and the third is impossible",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-026",
+     "O-028"
+    ],
+    "note": "C'est O-026, qui résume justement cet auteur. La forme est valide : vérifiée ici sur tous les cas possibles. Tout se joue donc sur les deux étapes, comme le dit la réponse de O-026. La vidéo ne répond à aucune objection : elle présente l'argument, elle ne le défend pas encore."
+   },
+   "sources": [
+    "S-185"
+   ]
+  },
+  {
+   "id": "V-26-a03",
+   "minute": "3:34",
+   "qui": "John Schellenberg",
+   "titre": "Un amour parfait ne ferme jamais la porte",
+   "resume": "Le plus grand être personnel possible serait parfaitement aimant. Aimer ainsi, c'est être toujours ouvert à une relation consciente et réciproque. « Ouvert » a un sens minimal : Dieu ne fait rien qui empêche quelqu'un d'entrer dans cette relation. Elle peut être difficile, ou déplaisante, mais elle doit être à portée de celui qui essaie.",
+   "sens": "contre",
+   "vise": "La thèse qu'un Dieu aimant aurait des raisons de laisser certains sans le savoir",
+   "source_citee": "aucune",
+   "citation": "it might not be pleasant, it might not be easy",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-026",
+     "O-030"
+    ],
+    "note": "Même raison que O-026. Le sens minimal d'« ouvert » écarte une mauvaise réponse (« Dieu n'a pas à rendre la foi facile »), mais pas les deux bonnes, déjà écrites dans O-026 : un délai peut avoir une raison, et ne pas voir cette raison ne prouve pas qu'il n'y en a pas."
+   },
+   "sources": [
+    "S-185"
+   ]
+  },
+  {
+   "id": "V-26-a04",
+   "minute": "5:18",
+   "qui": "John Schellenberg",
+   "titre": "On ne peut pas être en relation avec quelqu'un dont on ignore l'existence",
+   "resume": "Pour entrer dans une relation consciente et réciproque, avec qui que ce soit, il faut croire que l'autre existe. Un Dieu toujours ouvert donnerait donc à chacun de quoi croire en lui.",
+   "sens": "contre",
+   "vise": "L'idée qu'une relation avec Dieu peut exister sans croire qu'il existe",
+   "source_citee": "aucune",
+   "citation": "you have to believe that they exist",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-026"
+    ],
+    "note": "Phrase présente dans O-026, presque mot pour mot. Sa réponse la conteste : une relation peut commencer par la confiance ou l'espoir. L'encyclopédie de Stanford rapporte plusieurs philosophes qui discutent ce point."
+   },
+   "sources": [
+    "S-185"
+   ]
+  }
+ ],
+ "faits": [
+  {
+   "minute": "0:02",
+   "qui": "John Schellenberg",
+   "affirmation": "Il a construit la première forme de l'argument à Oxford, il y a sans doute plus de 25 ans.",
+   "constat": "exact",
+   "explication": "Il a une maîtrise de Calgary en 1987, un doctorat d'Oxford, et son livre fondateur paraît en 1993. L'argument date donc de la période 1987-1993, soit 24 à 30 ans avant cette vidéo de 2017. L'encyclopédie de Stanford fait bien partir le débat actuel de ce livre. Le thème du Dieu caché est, lui, bien plus ancien.",
+   "sources": [
+    "S-2159",
+    "S-185"
+   ]
+  },
+  {
+   "minute": "2:52",
+   "qui": "John Schellenberg",
+   "affirmation": "La deuxième étape va de soi : il existe évidemment des incroyants sans résistance.",
+   "constat": "imprecis",
+   "explication": "La plupart des spécialistes l'accordent, mais ce n'est pas évident pour tous. Stephen Napier (2022) soutient que ces cas sont en fait des résistances, ou des cas qu'un Dieu aimant pourrait permettre. Andrew Blanton (2025) défend au contraire que cette incroyance est fréquente. Le sous-titre est abîmé à cet endroit : l'orateur a peut-être dit « perhaps obviously », ce qui serait plus prudent.",
+   "sources": [
+    "S-2160",
+    "S-2161"
+   ]
+  },
+  {
+   "minute": "3:12",
+   "qui": "John Schellenberg",
+   "affirmation": "Des deux étapes, il suit qu'il n'y a pas de Dieu, et les prémisses ajoutées entraînent la première.",
+   "constat": "exact",
+   "explication": "Contrôle fait ici : sur les seize combinaisons de vrai et de faux (Dieu existe, il aime, il est ouvert, il y a des incroyants sans résistance), aucune ne rend les prémisses vraies et la conclusion fausse. Une forme valide ne dit rien de la vérité des prémisses, que l'encyclopédie de Stanford discute une par une.",
+   "sources": [
+    "S-185"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "1:49",
+   "lu": "they are both resistant believers and non resistant non-believers",
+   "probable": "there are both resistant and non-resistant non-believers",
+   "effet": "V-26-a02 : tel qu'il est écrit, le passage parle de « croyants résistants », ce qui n'a pas de sens ici. La suite confirme la lecture probable."
+  },
+  {
+   "minute": "2:52",
+   "lu": "the second premise craps obviously is going to be",
+   "probable": "the second premise, perhaps obviously, is going to be",
+   "effet": "V-26-a02 et le deuxième fait contrôlé : avec « perhaps », l'orateur est plus prudent. Lecture probable, pas sûre."
+  },
+  {
+   "minute": "3:54",
+   "lu": "if God is less open is open to personal relationship",
+   "probable": "if God is thus open, is open to personal relationship",
+   "effet": "V-26-a03 : « less » dirait le contraire. Lecture sûre d'après la suite."
+  },
+  {
+   "minute": "4:16",
+   "lu": "it's not going to be non resistant Leland",
+   "probable": "it's not going to be non-resistantly",
+   "effet": "Sans effet : il ne s'agit pas d'un nom de personne."
+  },
+  {
+   "minute": "4:16",
+   "lu": "the absence of non-resistant on belief",
+   "probable": "the absence of non-resistant non-belief",
+   "effet": "V-26-a03, lecture sûre."
+  }
+ ],
+ "limites": "Première partie sur cinq d'un cours de l'université d'Édimbourg : les quatre autres, où l'auteur répond sans doute aux objections, n'ont pas été vues. L'absence de réponse aux critiques ne doit donc pas lui être reprochée. L'argument est donné en six minutes, sans exemple de personne réelle. La conclusion « pas de Dieu » est dite sans réserve dans la vidéo ; c'est la description qui la limite à un Dieu personnel."
+}

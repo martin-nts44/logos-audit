@@ -1,0 +1,23 @@
+---
+import Cadre from '../../lib/pages/AdminCadre.astro';
+import { lireSession } from '../../lib/admin';
+import { base } from '../../lib/base';
+import { admin as t } from '../../lib/textes/fr.formulaires';
+import { dateHeure } from '../../lib/visiteur';
+
+const session = lireSession(Astro.cookies);
+if (!session) return Astro.redirect('/admin/connexion', 303);
+const lignes = await (await base()).requete('select le, acteur, action, objet, detail from journal order by id desc limit 300');
+---
+
+<Cadre titre={t.menu.journal} session={session} actif="journal">
+  <p>Ni texte, ni pseudo, ni e-mail, ni adresse IP. Effacé après 90 jours.</p>
+  {lignes.length === 0 ? <p>{t.vide}</p> : (
+    <div class="tableau-cadre" tabindex="0" role="region" aria-label={t.menu.journal}>
+      <table class="tableau">
+        <thead><tr><th scope="col">Quand</th><th scope="col">Qui</th><th scope="col">Action</th><th scope="col">Objet</th><th scope="col">Détail</th></tr></thead>
+        <tbody>{lignes.map(l => <tr><td>{dateHeure(l.le)}</td><td>{l.acteur}</td><td>{l.action}</td><td>{l.objet?.length === 36 ? <a href={`/admin/propositions/${l.objet}`}>{l.objet.slice(0, 8)}</a> : l.objet}</td><td>{l.detail}</td></tr>)}</tbody>
+      </table>
+    </div>
+  )}
+</Cadre>

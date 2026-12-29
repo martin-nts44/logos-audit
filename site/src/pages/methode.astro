@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import Blocs from '../components/Blocs.astro';
+import Echelle from '../components/Echelle.astro';
+import ProgresMemoire from '../components/ProgresMemoire.astro';
+import { methode as t, verdicts } from '../lib/textes/fr.pages';
+import { progresMemoire } from '../lib/contenu';
+
+const progres = progresMemoire();
+---
+
+<Base titre={t.titre} description={t.description} actif="/methode">
+  <div class="page">
+    <header class="page-tete">
+      <h1>{t.titre}</h1>
+      <p class="chapeau">{t.chapeau}</p>
+      <p class="petit"><a href="#limites">Aller directement aux limites</a></p>
+    </header>
+
+    <Blocs sections={t.etapes.slice(0, 3)} />
+
+    <section class="section" id="verdicts">
+      <h2>Les quatre verdicts</h2>
+      <Echelle />
+      <div class="prose detail">
+        {(['refute', 'affaibli', 'ouvert', 'tient', 'litige'] as const).map((v) => <p><strong>{verdicts[v].nom}.</strong> {verdicts[v].long}</p>)}
+      </div>
+    </section>
+
+    <div class="section"><Blocs sections={t.etapes.slice(3)} /></div>
+
+    <div class="section limites"><Blocs sections={t.limites} /></div>
+
+    {
+      progres && (
+        <section class="section" id="memoire">
+          <h2>{t.memoire.titre}</h2>
+          <p class="prose intro">{t.memoire.texte}</p>
+          <ProgresMemoire donnees={progres} />
+        </section>
+      )
+    }
+  </div>
+</Base>
+
+<style>
+  .detail {
+    margin-block-start: var(--e6);
+  }
+  .intro {
+    margin-block-end: var(--e5);
+  }
+  .limites {
+    padding: clamp(1.5rem, 4vw, 3.5rem);
+    background: var(--fond-creux);
+    border-radius: var(--rayon);
+  }
+</style>

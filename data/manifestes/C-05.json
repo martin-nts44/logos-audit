@@ -1,0 +1,7 @@
+[
+{"fichier":"Deuteronomy.json","url":"https://www.sefaria.org/api/v3/texts/Deuteronomy?version=french%7CBible%20du%20Rabbinat%201899%20%5Bfr%5D","date":"2026-12-28T13:57:32.340Z","octets":208653,"sha256":"462fc2a0a771a180c7940c7e91864a2e29943bc8d1ee6de6f4014e0e47adc3bd"},
+{"fichier":"Exodus.json","url":"https://www.sefaria.org/api/v3/texts/Exodus?version=french%7CBible%20du%20Rabbinat%201899%20%5Bfr%5D","date":"2026-12-28T13:57:26.451Z","octets":232547,"sha256":"2ac1905bada9c1468209edc4eb94723c194e1e561feaef209b7d409bbcfbe126"},
+{"fichier":"Genesis.json","url":"https://www.sefaria.org/api/v3/texts/Genesis?version=french%7CBible%20du%20Rabbinat%201899%20%5Bfr%5D","date":"2026-12-28T13:57:24.541Z","octets":280246,"sha256":"eaf346218adc5c8cb25b0e164e355de4ba641a2ba487021c64c1cde76c0c88ae"},
+{"fichier":"Leviticus.json","url":"https://www.sefaria.org/api/v3/texts/Leviticus?version=french%7CBible%20du%20Rabbinat%201899%20%5Bfr%5D","date":"2026-12-28T13:57:28.042Z","octets":178499,"sha256":"63f1363e8f5aa8e0f539c8b0e7fefd3b703ba30f088975257fc7b8e14d3f744b"},
+{"fichier":"Numbers.json","url":"https://www.sefaria.org/api/v3/texts/Numbers?version=french%7CBible%20du%20Rabbinat%201899%20%5Bfr%5D","date":"2026-12-28T13:57:29.717Z","octets":230420,"sha256":"374678d57d897f34c601b314c146c2be72d12080f49eb30e8d6241e2aa705fbe"}
+]

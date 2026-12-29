@@ -22,7 +22,7 @@ Si vous avez utilisé une IA, dites laquelle et ce que vous avez vérifié vous-
 
 ## Avec du code ou une IA
 
-1. Lisez la [mémoire du projet](DEV/Memoire_du_projet.md), puis choisissez une [piste ouverte](DEV/Pistes_ouvertes.md).
+1. Lisez la [mémoire du projet](MEMOIRE/INDEX.md), puis choisissez une [piste ouverte](DEV/Pistes_ouvertes.md).
 2. Travaillez dans une branche, puis proposez une pull request.
 3. Avant d'envoyer :
 
@@ -37,15 +37,15 @@ Les scripts n'ont aucune dépendance. Node.js 24 suffit.
 
 ### Ajouter des arguments
 
-1. Dans `_agents/scripts/dossier.mjs`, ajoutez une ligne à `LOTS` avec les numéros suivants : `A10`, objections à partir de `O-176`, arguments pour à partir de `P-051`, sources à la suite du dernier numéro du [registre](04_Sources_et_References.md).
+1. Dans `_agents/scripts/dossier.mjs`, ajoutez une ligne à `LOTS` avec les numéros suivants : `A14`, objections à partir de `O-197`, arguments pour à partir de `P-072`, sources à la suite du dernier numéro du [registre](04_Sources_et_References.md).
 2. Écrivez votre lot en JSON sur ce modèle :
 
 ```json
 {
-  "lot": "A10",
+  "lot": "A14",
   "sources": [{ "id": "S-xxx", "reference": "Auteur, « Titre », éditeur, année", "domaine": "philosophie",
     "statut": "verifie", "url": "https://…", "controle": "date, votre nom, ce qui a été lu" }],
-  "entrees": [{ "id": "O-176", "titre": "…", "argument": "forme la plus forte", "defenseur": "qui, quand",
+  "entrees": [{ "id": "O-197", "titre": "…", "argument": "forme la plus forte", "defenseur": "qui, quand",
     "cible": "ce que l'argument vise exactement", "natures": ["philosophie"], "reponse": "…", "replique": "…",
     "changerait": "ce qui ferait changer le verdict", "verdict_auteur": "ouvert", "sources": ["S-xxx"] }]
 }

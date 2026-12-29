@@ -1,0 +1,54 @@
+{
+ "id": "C-08",
+ "titre": "Le Coran, traduction de Hamidullah",
+ "tradition": "islam",
+ "role": "traduction",
+ "langue": "français",
+ "edition": "Muhammad Hamidullah, fichier « fr.hamidullah » de Tanzil, mis à jour le 18 juillet 2011. Le texte est celui de la révision faite à Médine (1990 et 2000), pas celui de 1959",
+ "adresse": "https://tanzil.net/trans/",
+ "licence": {
+  "nom": "Usage non commercial, sans licence libre ; droits du traducteur ou de l’éditeur",
+  "url": "https://tanzil.net/trans/",
+  "publiable": "non",
+  "controle": "2026-12-28, CLAUDE, conditions lues : usage non commercial seulement, sinon permission du traducteur ou de l'éditeur ; lien obligatoire à partir de quatre traductions ; remise en ligne de la liste interdite sans accord de Tanzil. Traducteur mort en 2002 : texte encore protégé. Lecture seulement"
+ },
+ "statut": "complet",
+ "fichiers": 3,
+ "comptes": [
+  {
+   "unite": "sourates",
+   "attendu": 114,
+   "trouve": 114,
+   "explication": null
+  },
+  {
+   "unite": "versets",
+   "attendu": 6236,
+   "trouve": 6236,
+   "explication": "Même nombre que C-06 dans chacune des 114 sourates. Aucun verset vide ni anormalement court ou long par rapport à l'arabe"
+  },
+  {
+   "unite": "tournures propres à la révision de Médine (4 passages témoins)",
+   "attendu": 4,
+   "trouve": 4,
+   "explication": "1.1 « Au nom d'Allah », 3.85 « autre que l'Islam », 12.23 « [Zulikha] », 95.1 « Par le figuier et l'olivier ». « Allah » figure dans 1 959 versets, « Dieu » dans 18"
+  }
+ ],
+ "date_composition": {
+  "historiens": "Première édition en 1959, avec une préface de Louis Massignon. Révision par le Complexe du roi Fahd, à Médine, en 1990 puis 2000. Pour l'original arabe, voir C-06",
+  "tradition": "Aucune date traditionnelle pour une traduction. Pour l'original : révélation d'environ 610 à 632, texte fixé sous Uthman vers 650 (voir C-06)",
+  "sources": [
+   "S-436",
+   "S-423"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Sans objet pour une traduction du XXe siècle. Pour l'arabe, voir C-06",
+  "sources": [
+   "S-436"
+  ]
+ },
+ "dependances": "Traduction du même texte que C-06 : aucun témoin de plus. La révision de Médine n'est pas neutre : elle a changé des mots de Hamidullah dans un sens doctrinal (3.85 : « la Soumission » devient « l'Islam ») et ajouté au texte des détails venus des commentaires (12.23 : « Zulikha », nom absent de l'arabe). Un argument tiré d'un mot de cette traduction doit être vérifié sur C-06",
+ "manques": "Le texte d'origine de 1959, ses notes et ses introductions manquent. Tanzil ne dit pas quelle édition il distribue : l'identification avec la révision de Médine repose sur 4 passages concordants, pas sur une déclaration du site. 1706 versets contiennent des mots entre crochets ou parenthèses, le plus souvent des ajouts du traducteur ou des réviseurs",
+ "autres_sources": []
+}

@@ -1,0 +1,28 @@
+---
+/* Le verdict se lit de deux façons : le mot, et un trait.
+   Tient : le trait va d'un bord à l'autre. Ouvert : les deux moitiés ne se touchent pas.
+   Affaibli : le trait s'effrite. Réfuté : il est cassé, les deux moitiés sont décalées.
+   Désaccord : deux traits qui ne disent pas la même chose. En attente : pas encore de trait. */
+import { verdicts } from '../lib/textes/fr.pages';
+import type { Verdict } from '../lib/types';
+
+interface Props {
+  verdict: Verdict;
+  grand?: boolean;
+  /** Le dessin seul, quand le mot est écrit juste à côté. */
+  seul?: boolean;
+}
+const { verdict, grand = false, seul = false } = Astro.props;
+---
+
+<span class:list={['verdict', grand && 'verdict--grand']} data-verdict={verdict}>
+  <svg viewBox="0 0 36 14" aria-hidden="true" focusable="false">
+    {verdict === 'tient' && <path d="M1 7H35" />}
+    {verdict === 'ouvert' && <path d="M1 7H14.5M21.5 7H35" />}
+    {verdict === 'affaibli' && <path d="M1 7H13M17 7H22.5M26 7H29M32.5 7H34" />}
+    {verdict === 'refute' && <path d="M1 3H17M19 11H35M21 1L15 13" stroke-width="2.6" />}
+    {verdict === 'litige' && <path d="M1 3.5H20M16 10.5H35" />}
+    {verdict === 'attente' && <path d="M2 7H5M16.5 7H19.5M31 7H34" />}
+  </svg>
+  {!seul && <span>{verdicts[verdict].nom}</span>}
+</span>

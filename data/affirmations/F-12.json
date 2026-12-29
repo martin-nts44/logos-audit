@@ -1,0 +1,218 @@
+{
+ "id": "F-12",
+ "affirmation": "Des statues hindoues ont bu du lait en septembre 1995",
+ "traditions": "Hindouisme (Inde et diaspora)",
+ "entrees": [
+  "O-146",
+  "O-147",
+  "O-032",
+  "P-043"
+ ],
+ "videos": [
+  "V-03-a11",
+  "V-18-a43"
+ ],
+ "resume": "Le 21 septembre 1995, des fidèles présentent une cuillère de lait à des statues de Ganesh et la voient se vider, en Inde puis dans le monde entier. Le fait visible est établi : croyants, journalistes et sceptiques l'ont tous vu. Mais « bu » n'est pas établi. Le lait coloré coulait sur la statue, des seaux se remplissaient derrière des temples, et une carafe en plastique faisait la même chose. Les fidèles avaient été prévenus, souvent par téléphone : ils comptent ensemble pour une origine, comme la foule de Fatima. Le premier récit, lui, reste introuvable. Ici, l'explication naturelle a été testée le jour même, ce qui est rare.",
+ "chaine": [
+  {
+   "source": "Fidèles de Bombay, Madras, Calcutta et Delhi cités par The Times of India",
+   "date": "21 septembre 1995, publié le 22",
+   "genre": "temoignage_direct",
+   "tire_de": "observation propre, après avoir entendu la nouvelle",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Des personnes nommées disent avoir vu le lait disparaître de leur cuillère, au temple ou chez elles. Toutes les statues n'ont pas « accepté ». Une jeune fille échoue avec une cuillère en acier et réussit avec une en argent.",
+   "sources": [
+    "S-2479"
+   ]
+  },
+  {
+   "source": "Radha Krishna Bharadwaj, prêtre d'un petit temple de Delhi",
+   "date": "nuit du 20 au 21 septembre 1995",
+   "genre": "temoignage_direct",
+   "tire_de": "un fidèle l'a réveillé en disant que Ganesh buvait",
+   "niveau": "origine_inconnue",
+   "camp": "favorable",
+   "dit": "C'est l'un des premiers récits connus. Mais il n'est pas le premier : quelqu'un est déjà venu lui annoncer la nouvelle. La trace s'arrête à ce fidèle sans nom.",
+   "sources": [
+    "S-2483"
+   ]
+  },
+  {
+   "source": "Origine de la rumeur : ascètes de Haridwar, appels anonymes, Chandraswami, partis politiques",
+   "date": "20 et 21 septembre 1995",
+   "genre": "recit_rapporte",
+   "tire_de": "accusations de rationalistes et de ministres, revendication d'un gourou",
+   "niveau": "origine_inconnue",
+   "camp": "critique",
+   "dit": "Sanal Edamaruku parle d'une annonce la veille à Haridwar et d'appels aux temples. Le gourou Chandraswami s'attribue le prodige. D'autres accusent des groupes nationalistes. Aucune enquête officielle n'a tranché.",
+   "sources": [
+    "S-2480",
+    "S-2483",
+    "S-2479"
+   ]
+  },
+  {
+   "source": "Los Angeles Times, reportage au temple de Chatsworth",
+   "date": "22 septembre 1995",
+   "genre": "presse",
+   "tire_de": "observation du journaliste et des fidèles",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Le lait disparaît lentement devant une cinquantaine de personnes. Le président du temple, ingénieur, a essayé après l'appel d'un parent en Inde. Il connaît l'explication par l'écoulement et la refuse.",
+   "sources": [
+    "S-2481"
+   ]
+  },
+  {
+   "source": "Hinduism Today, témoignages de Nairobi",
+   "date": "décembre 1995",
+   "genre": "temoignage_direct",
+   "tire_de": "observation propre, après des appels venus d'Inde",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Des familles voient le lait partir pendant quatre jours. Un colonel ingénieur objecte que des statues pleines ne peuvent pas absorber des centaines de litres, et qu'aucun écoulement n'a été vu.",
+   "sources": [
+    "S-2482"
+   ]
+  },
+  {
+   "source": "A. M. Gangadharan Nair, professeur de sciences à Delhi",
+   "date": "21 septembre 1995",
+   "genre": "temoignage_direct",
+   "tire_de": "essai propre",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Il a cherché un appareil et n'en a pas trouvé. L'offrande a disparu, et il ne voit pas d'explication. L'article ne dit pas s'il a cherché un écoulement sur la statue.",
+   "sources": [
+    "S-2479"
+   ]
+  },
+  {
+   "source": "Journalistes du Times of India, essai au bureau",
+   "date": "21 septembre 1995",
+   "genre": "enquete",
+   "tire_de": "essai propre",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Une statue d'argile vide la cuillère en une minute environ. Une carafe en plastique fait de même avec de l'eau. Leurs photographes ont vu des seaux se remplir derrière des temples.",
+   "sources": [
+    "S-2479"
+   ]
+  },
+  {
+   "source": "Conseil national pour la communication scientifique (Jagdesh Chandra, Manoj Patariya)",
+   "date": "21 septembre 1995",
+   "genre": "enquete",
+   "tire_de": "essai propre avec du lait coloré",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Le lait coloré coule le long de la statue. Le film est très mince et se voit mal sur du marbre blanc. C'est le service du gouvernement chargé de faire connaître la science.",
+   "sources": [
+    "S-2479"
+   ]
+  },
+  {
+   "source": "Biman Basu et une équipe du Conseil de la recherche scientifique et industrielle",
+   "date": "21 septembre 1995",
+   "genre": "enquete",
+   "tire_de": "observation dans trois temples de Delhi",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Cuillère tenue à plat : rien ne se passe. Cuillère penchée : elle se vide. Il parle de canular, ce qui va plus loin que ce que son essai montre.",
+   "sources": [
+    "S-2479"
+   ]
+  },
+  {
+   "source": "Police de Bombay, bourses de Bombay et Delhi, temple de Pune",
+   "date": "21 septembre 1995",
+   "genre": "enquete",
+   "tire_de": "essais propres",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "La statue d'argent essayée par la police n'a rien pris. À la bourse, Ganesh a refusé. Le grand temple de Pune a affiché que son Ganesh ne buvait pas de lait.",
+   "sources": [
+    "S-2479",
+    "S-2480",
+    "S-2483"
+   ]
+  },
+  {
+   "source": "Gauhar Raza, le cordonnier Dulichand Arya, et des militants rationalistes",
+   "date": "21 septembre 1995",
+   "genre": "enquete",
+   "tire_de": "démonstrations propres",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Un cordonnier montre que son enclume « boit » de l'eau. À Panvel, on ajoute du curcuma au lait : le jaune coule sur le ventre de la statue. Récit écrit vingt-cinq ans après.",
+   "sources": [
+    "S-2483"
+   ]
+  },
+  {
+   "source": "Articles récents sur l'explication par la capillarité",
+   "date": "2016 à 2026",
+   "genre": "synthese",
+   "tire_de": "presse de 1995",
+   "niveau": "repetition",
+   "camp": "critique",
+   "dit": "Ils répètent l'essai au lait coloré, parfois avec une mauvaise année. Le nom de scientifique donné par Wikipédia, Ross McDowall, n'a été retrouvé dans aucune source de 1995 ouverte ici.",
+   "sources": [
+    "S-2484",
+    "S-2485"
+   ]
+  }
+ ],
+ "origines_independantes": 1,
+ "etabli": "Le 21 septembre 1995, des foules ont vu le lait quitter la cuillère au contact de statues, sur plusieurs continents. Le même effet a été obtenu le jour même avec une carafe et une enclume. Du lait coloré a été vu coulant sur la statue, et du lait a été recueilli derrière des temples. Certaines statues n'ont rien pris. La nouvelle a circulé par téléphone, télévision et bouche-à-oreille.",
+ "non_etabli": "Que le lait soit entré dans une statue pleine et y ait disparu. Que tout ait été organisé : plusieurs coupables sont cités, sans preuve. Que chaque cas ait été contrôlé : personne n'a mesuré le lait donné et le lait écoulé pendant des heures. Que le phénomène ait cessé d'un coup : l'essai marche toujours, c'est surtout l'élan qui est retombé.",
+ "explications": [
+  {
+   "explication": "Le lait est tiré par le contact, puis coule en film mince le long de la statue",
+   "appui": "Testée le jour même avec du lait coloré, une carafe, une enclume. Elle prévoit que cela marche pour toute forme pointue, quelle que soit la religion. Des seaux ont été trouvés pleins.",
+   "limite": "Le même journal écrit que des statues de pierre « ne buvaient pas » dans les essais. Des témoins disent n'avoir vu aucun écoulement. Ce sont des points à vérifier, pas des réfutations.",
+   "sources": [
+    "S-2479",
+    "S-2483",
+    "S-2482"
+   ]
+  },
+  {
+   "explication": "Des statues poreuses absorbent un peu de lait",
+   "appui": "Vrai pour l'argile et la terre, selon les scientifiques cités.",
+   "limite": "Ne marche pas pour le marbre, le métal ou le verre, ni pour de grandes quantités.",
+   "sources": [
+    "S-2479",
+    "S-2483"
+   ]
+  },
+  {
+   "explication": "Hallucination, hypnose ou hystérie de foule",
+   "appui": "Un psychiatre parle de crédulité, et des scientifiques proposés par le gouvernement ont parlé d'hypnose de masse.",
+   "limite": "Explication faible : le lait quittait vraiment la cuillère, devant des journalistes et des sceptiques. La foule explique la vitesse de la rumeur et la lecture religieuse, pas le fait visible.",
+   "sources": [
+    "S-2480",
+    "S-2481"
+   ]
+  },
+  {
+   "explication": "Une rumeur lancée exprès",
+   "appui": "Une annonce la veille, des appels de nuit, des élections proches, un gourou qui revendique.",
+   "limite": "Aucune enquête officielle. Même vraie, elle expliquerait qui a dit d'essayer, pas pourquoi la cuillère se vidait.",
+   "sources": [
+    "S-2480",
+    "S-2483"
+   ]
+  },
+  {
+   "explication": "Les dieux ont accepté l'offrande",
+   "appui": "Foules immenses, statues de matières et de pays différents, témoins sans intérêt.",
+   "limite": "L'effet se produit aussi avec une carafe. Ce cas montre qu'une foule sincère, avec des ingénieurs et des professeurs, peut lire un fait ordinaire comme un miracle. La même prudence vaut pour les foules chrétiennes ou musulmanes.",
+   "sources": [
+    "S-2482",
+    "S-2479"
+   ]
+  }
+ ]
+}

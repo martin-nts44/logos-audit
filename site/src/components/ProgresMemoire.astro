@@ -1,0 +1,140 @@
+---
+/* Examen de mémoire : pour chaque passage, le résultat sans les notes (rond vide) et avec (rond plein). */
+import { dateLongue } from '../lib/textes/fr.pages';
+
+interface Examen {
+  date: string;
+  nom: string;
+  memoire: boolean;
+  total: number;
+  sur: number;
+}
+interface Props {
+  donnees: object;
+}
+const lignes = (Array.isArray(Astro.props.donnees) ? Astro.props.donnees : []) as Examen[];
+const bons = lignes.filter((e) => typeof e?.total === 'number' && typeof e?.sur === 'number' && e.sur > 0);
+const seances = [...Map.groupBy(bons, (e) => e.nom.replace(/,?\s*(sans|avec) mémoire/i, '').trim())].map(([nom, l]) => ({
+  nom: nom.charAt(0).toUpperCase() + nom.slice(1),
+  date: l[0].date,
+  sans: l.find((e) => !e.memoire),
+  avec: l.find((e) => e.memoire),
+}));
+const sur = Math.max(...bons.map((e) => e.sur), 1);
+const G = 8;
+const L = 344;
+const x = (n: number) => G + (n / sur) * (L - 2 * G);
+const h = 66;
+const H = seances.length * h + 26;
+const graduations = [0, 0.25, 0.5, 0.75, 1].map((f) => Math.round(f * sur));
+---
+
+{
+  seances.length > 0 && (
+    <figure>
+      <p class="legende petit">
+        <svg viewBox="0 0 12 12" width="14" height="14" aria-hidden="true">
+          <circle cx="6" cy="6" r="4.4" />
+        </svg>{' '}
+        sans les notes
+        <svg viewBox="0 0 12 12" width="14" height="14" aria-hidden="true">
+          <circle cx="6" cy="6" r="4.4" class="plein" />
+        </svg>{' '}
+        avec les notes
+      </p>
+      <svg class="graphe" viewBox={`0 0 ${L} ${H}`} role="img" aria-label={`Bonnes réponses sur ${sur} questions. ${seances.map((s) => `${s.nom} : ${s.sans ? `${s.sans.total} sans les notes` : ''}${s.sans && s.avec ? ', ' : ''}${s.avec ? `${s.avec.total} avec` : ''}`).join('. ')}.`}>
+        {graduations.map((g) => (
+          <g>
+            <path d={`M${x(g)} 6V${H - 20}`} class="grille" />
+            <text x={x(g)} y={H - 5} text-anchor={g === 0 ? 'start' : g === sur ? 'end' : 'middle'} class="axe">{g}</text>
+          </g>
+        ))}
+        {seances.map((s, i) => (
+          <g transform={`translate(0 ${i * h})`}>
+            <text x={G} y="20" class="nom">{s.nom}</text>
+            {s.sans && s.avec && <path d={`M${x(s.sans.total)} 42H${x(s.avec.total)}`} class="lien" />}
+            {s.sans && (
+              <g>
+                <circle cx={x(s.sans.total)} cy="42" r="6" />
+                <text x={x(s.sans.total) - 11} y="46.5" text-anchor="end" class="valeur">{s.sans.total}</text>
+              </g>
+            )}
+            {s.avec && (
+              <g>
+                <circle cx={x(s.avec.total)} cy="42" r="6" class="plein" />
+                <text x={x(s.avec.total)} y="30" text-anchor="end" class="valeur">{s.avec.total}</text>
+              </g>
+            )}
+          </g>
+        ))}
+      </svg>
+      <div class="tableau-cadre" tabindex="0" role="region" aria-label="Résultats de l'examen de mémoire">
+        <table class="tableau">
+          <thead>
+            <tr><th scope="col">Séance</th><th scope="col">Date</th><th scope="col" class="nombre">Sans les notes</th><th scope="col" class="nombre">Avec les notes</th></tr>
+          </thead>
+          <tbody>
+            {seances.map((s) => (
+              <tr>
+                <th scope="row">{s.nom}</th>
+                <td>{dateLongue(s.date)}</td>
+                <td class="nombre">{s.sans ? `${s.sans.total} sur ${s.sans.sur}` : 'non mesuré'}</td>
+                <td class="nombre">{s.avec ? `${s.avec.total} sur ${s.avec.sur}` : 'non mesuré'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </figure>
+  )
+}
+
+<style>
+  figure {
+    max-width: var(--lecture);
+  }
+  .legende {
+    display: flex;
+    align-items: center;
+    gap: var(--e2);
+  }
+  .legende svg:not(:first-child) {
+    margin-inline-start: var(--e4);
+  }
+  .graphe {
+    width: 100%;
+    max-width: 34rem;
+    margin-block: var(--e2) var(--e4);
+  }
+  circle {
+    fill: var(--fond);
+    stroke: var(--lien);
+    stroke-width: 2;
+  }
+  .plein {
+    fill: var(--lien);
+  }
+  .grille {
+    stroke: var(--trait);
+    stroke-width: 1;
+  }
+  .lien {
+    stroke: var(--lien);
+    stroke-width: 2;
+  }
+  text {
+    font-family: var(--sans);
+    font-size: 12px;
+    fill: var(--encre-douce);
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+  .nom,
+  .valeur {
+    font-size: 13px;
+    font-weight: 600;
+    fill: var(--encre);
+    paint-order: stroke;
+    stroke: var(--fond);
+    stroke-width: 4;
+  }
+</style>

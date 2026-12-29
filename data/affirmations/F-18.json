@@ -1,0 +1,238 @@
+{
+ "id": "F-18",
+ "affirmation": "Plus on est savant, moins on croit",
+ "traditions": "Argument surtout avancé par des critiques de la religion ; les données viennent en grande majorité des États-Unis et de pays de culture chrétienne",
+ "entrees": [
+  "O-049"
+ ],
+ "videos": [
+  "V-04-a14",
+  "V-04-a15",
+  "V-09-a05",
+  "V-09-a08",
+  "V-11-a18",
+  "V-21-a02"
+ ],
+ "resume": "En moyenne, oui, surtout aux États-Unis et en Europe. Huit origines séparées vont dans ce sens. Mais la phrase mélange trois choses : être intelligent, avoir fait des études, être scientifique de haut niveau. Le lien avec l'intelligence est petit (environ -0,14 à -0,24 selon les bilans). Chez les scientifiques, tout dépend de qui l'on interroge : 7 % de croyants à l'Académie américaine en 1998, avec une question étroite, mais 33 % chez les membres d'une grande association en 2009, et la moitié des professeurs d'université disent croire en Dieu. Le pays change tout : à Hong Kong et à Taïwan, les scientifiques sont plus religieux que la population, et un diplôme va avec plus de religion dans 9 pays sur 39. Pour l'école, il existe de vraies preuves d'un effet de cause. Rien de tout cela ne dit si Dieu existe. Règle de lecture : une source qui nuance ou contredit la phrase est notée « partiel » et ne compte pas.",
+ "chaine": [
+  {
+   "source": "J. Leuba, enquête auprès de mille scientifiques américains",
+   "date": "1914, publiée en 1916",
+   "genre": "enquete",
+   "tire_de": "Observation propre : questionnaire envoyé à deux groupes de 500 noms d'un annuaire",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "41,8 % croient en un Dieu qui répond aux prières. Les savants jugés plus grands croient moins (31,6 %) que les autres (48,8 %). On cite souvent 27,7 % pour les plus grands : c'est seulement la seconde moitié de l'enquête. La question exclut les croyants dont le Dieu n'intervient pas.",
+   "sources": [
+    "S-2561"
+   ]
+  },
+  {
+   "source": "J. Leuba, même enquête refaite",
+   "date": "1933, publiée en 1934",
+   "genre": "enquete",
+   "tire_de": "Nouvel échantillon, même auteur, mêmes questions",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Les croyants passent de 42 % à 30 %. L'écart entre grands et moins grands se retrouve dans chaque science. Leuba y voit l'effet du savoir ; il attendait ce résultat.",
+   "sources": [
+    "S-2562"
+   ]
+  },
+  {
+   "source": "E. Larson et L. Witham, questions de Leuba reposées, puis Académie américaine des sciences",
+   "date": "1996 et 1998",
+   "genre": "enquete",
+   "tire_de": "Observation propre, mêmes questions que Leuba ; articles de Nature non ouverts, chiffres lus chez Pew et chez E. Scott",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Scientifiques ordinaires : 40 % de croyants en 1996, presque comme en 1914. Académie : 7 % en 1998. Les deux résultats sont vrais ensemble : la baisse ne touche pas tous les scientifiques, elle est concentrée au sommet. La seule question posée porte sur un Dieu qui répond aux prières.",
+   "sources": [
+    "S-537",
+    "S-209",
+    "S-2563"
+   ]
+  },
+  {
+   "source": "N. Gross et S. Simmons, professeurs d'université américains",
+   "date": "2006, publiée en 2009",
+   "genre": "enquete",
+   "tire_de": "Observation propre : 1 471 réponses, 51 % des personnes contactées",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "51,5 % affirment croire en Dieu, avec ou sans doutes ; 23 % se disent athées ou agnostiques. « Dieu existe sans aucun doute » : 44,5 % dans les petites universités de deux ans, 20,4 % dans les plus réputées. Le métier compte : les biologistes et les psychologues croient le moins, les spécialistes de gestion et les infirmières le plus.",
+   "sources": [
+    "S-2564"
+   ]
+  },
+  {
+   "source": "Pew Research Center, membres d'une grande association scientifique américaine",
+   "date": "2009",
+   "genre": "enquete",
+   "tire_de": "Observation propre",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "33 % croient en Dieu, 18 % en une puissance supérieure, 41 % ni l'un ni l'autre. C'est environ moitié moins que dans la population. Les chimistes croient plus que les autres, et les jeunes plus que les anciens.",
+   "sources": [
+    "S-537"
+   ]
+  },
+  {
+   "source": "M. Stirrat et R. Cornwell, membres de la Royal Society",
+   "date": "2013",
+   "genre": "enquete",
+   "tire_de": "Observation propre : courriel envoyé à 1 074 membres, 248 réponses",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "86,6 % rejettent nettement un Dieu personnel, 5,3 % l'affirment. Les biologistes rejettent plus que les physiciens. Avec si peu de réponses, on ignore si les croyants ont répondu autant que les autres.",
+   "sources": [
+    "S-2565"
+   ]
+  },
+  {
+   "source": "E. Ecklund et ses collègues, biologistes et physiciens de huit régions du monde",
+   "date": "2016",
+   "genre": "enquete",
+   "tire_de": "Observation propre : 9 422 réponses ; étude payée par la fondation Templeton, qui soutient le dialogue entre science et religion",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Dans la plupart des pays, les scientifiques sont moins religieux que la population. C'est l'inverse à Hong Kong (39 % contre 20 %) et à Taïwan (54 % contre 44 %). Dans quatre régions, plus de la moitié se disent religieux.",
+   "sources": [
+    "S-209",
+    "S-2566"
+   ]
+  },
+  {
+   "source": "D. Bourget et D. Chalmers, enquête PhilPapers sur les philosophes",
+   "date": "2009 et 2020",
+   "genre": "enquete",
+   "tire_de": "Réponses de philosophes, surtout de langue anglaise",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "En 2020 : 67 % pour l'athéisme, 19 % pour le théisme. Mais en 2009, chez les spécialistes de philosophie de la religion, 72 % sont pour le théisme. L'enquête d'H. De Cruz suggère qu'ils croyaient déjà avant : c'est surtout un tri à l'entrée. Le même soupçon vaut alors pour les autres métiers.",
+   "sources": [
+    "S-023",
+    "S-2567"
+   ]
+  },
+  {
+   "source": "M. Zuckerman et ses collègues, bilans sur l'intelligence et la religion",
+   "date": "2013 et 2020",
+   "genre": "synthese",
+   "tire_de": "63, puis 83 études déjà faites",
+   "niveau": "repetition",
+   "camp": "favorable",
+   "dit": "Lien de -0,24 puis de -0,20 à -0,23 avec les croyances, hors enfants. Le second bilan reprend le premier et lui ajoute des études : ce n'est pas un second témoin.",
+   "sources": [
+    "S-2568",
+    "S-2569"
+   ]
+  },
+  {
+   "source": "F. Dürlinger et J. Pietschnig, autre bilan",
+   "date": "2022",
+   "genre": "synthese",
+   "tire_de": "89 études, en grande partie les mêmes",
+   "niveau": "repetition",
+   "camp": "favorable",
+   "dit": "Lien de -0,14, soit environ 2 % des différences entre les gens. Plus net pour les croyances que pour la pratique.",
+   "sources": [
+    "S-209"
+   ]
+  },
+  {
+   "source": "F. Dürlinger, T. Goetz et J. Pietschnig, grande enquête sociale américaine",
+   "date": "2024",
+   "genre": "etude",
+   "tire_de": "Données de 35 093 Américains interrogés de 1988 à 2022",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Lien de -0,13 entre un test de vocabulaire et la religiosité. Presque rien avec la spiritualité. Un seul pays et une seule mesure de l'intelligence.",
+   "sources": [
+    "S-2570"
+   ]
+  },
+  {
+   "source": "D. Hungerman, lois canadiennes sur l'école obligatoire",
+   "date": "2011",
+   "genre": "etude",
+   "tire_de": "Données canadiennes et dates des lois",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Quand la loi force à rester un an de plus à l'école, la part de gens se disant d'une religion baisse d'environ 4 points. La loi ne choisit pas les incroyants : c'est un effet de l'école, pas un simple lien.",
+   "sources": [
+    "S-2571"
+   ]
+  },
+  {
+   "source": "N. Mocan et L. Pogorelova, réformes scolaires de onze pays d'Europe",
+   "date": "2014",
+   "genre": "etude",
+   "tire_de": "Enquête sociale européenne, 2002 à 2013, et dates des réformes",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Même méthode, autres pays, même sens : plus d'école obligatoire entraîne moins de pratique et moins de prière. Elle réduit aussi la croyance aux porte-bonheur et à l'horoscope.",
+   "sources": [
+    "S-2572"
+   ]
+  },
+  {
+   "source": "P. Schwadel, diplôme et religion dans trente-neuf pays",
+   "date": "2015",
+   "genre": "etude",
+   "tire_de": "Enquête internationale de 2008, plus de 46 000 personnes",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Le diplôme va avec moins de religion dans 18 pays, avec plus de religion dans 9 (dont la Suède, la Russie et la Corée du Sud), et sans lien net dans 12. L'effet négatif est fort surtout là où la population est très religieuse.",
+   "sources": [
+    "S-2573",
+    "S-2574"
+   ]
+  }
+ ],
+ "origines_independantes": 8,
+ "etabli": "Les scientifiques américains et britanniques croient moins que la population, et les plus réputés moins encore. Il existe un lien négatif, petit et retrouvé souvent, entre tests d'intelligence et religiosité. L'école obligatoire a fait baisser l'attachement religieux au Canada et dans onze pays d'Europe. Le lien change selon le pays, le métier et la question posée. Entre 1914 et 1996, la part de croyants chez les scientifiques américains ordinaires a très peu bougé : 42 % puis 40 %.",
+ "non_etabli": "Que ce soit vrai partout : l'Afrique et la plus grande partie de l'Asie et du monde musulman sont peu étudiées. Que le savoir lui-même fasse perdre la foi : l'école transmet aussi un milieu et des fréquentations. Pourquoi les académies croient si peu : tri, milieu, caractère ou connaissances, personne ne l'a démêlé. Qu'une croyance soit fausse parce que des savants la rejettent, ou vraie parce que d'autres l'acceptent : la compétence en biologie ne porte pas sur Dieu.",
+ "explications": [
+  {
+   "explication": "Le savoir et l'habitude de raisonner affaiblissent la foi",
+   "appui": "Effet de cause mesuré pour l'école obligatoire, dans deux ensembles de pays. Le style de pensée analytique va avec moins de croyance, et l'école réduit aussi des superstitions.",
+   "limite": "L'expérience qui prétendait faire baisser la foi en stimulant l'analyse n'a pas été retrouvée avec 941 personnes. Aux États-Unis, les diplômés vont au culte aussi souvent que les autres (36 % et 37 %).",
+   "sources": [
+    "S-2571",
+    "S-2572",
+    "S-2569",
+    "S-2575",
+    "S-2576"
+   ]
+  },
+  {
+   "explication": "Le tri à l'entrée du métier",
+   "appui": "Les spécialistes de philosophie de la religion croyaient souvent déjà avant de commencer. Des incroyants peuvent de même être plus attirés par la recherche, ou des croyants s'en éloigner.",
+   "limite": "Le tri n'explique pas l'effet des lois scolaires, qui touchent tout le monde. Et l'idée que l'université écarte les croyants, avancée dans V-09, reste sans chiffre.",
+   "sources": [
+    "S-2567",
+    "S-2571"
+   ]
+  },
+  {
+   "explication": "Le milieu et le pays",
+   "appui": "Le lien s'inverse à Hong Kong et à Taïwan, et dans 9 pays sur 39 pour le diplôme. Là où la religion est la norme, les diplômés s'en écartent d'abord ; là où elle est rare, non.",
+   "limite": "Cela n'efface pas la moyenne : le lien négatif reste le plus fréquent, et l'écart au sommet des académies est très grand.",
+   "sources": [
+    "S-209",
+    "S-2573"
+   ]
+  },
+  {
+   "explication": "La question posée et ceux qui répondent",
+   "appui": "Leuba demandait un Dieu qui répond aux prières. En 2009, ajouter une puissance supérieure fait passer de 33 % à 51 %. À la Royal Society, trois membres sur quatre n'ont pas répondu.",
+   "limite": "Même avec une question large, les scientifiques américains restent loin de la population générale. La formulation change la taille de l'écart, pas son sens.",
+   "sources": [
+    "S-2561",
+    "S-537",
+    "S-2565"
+   ]
+  }
+ ]
+}

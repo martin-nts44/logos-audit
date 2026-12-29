@@ -25,8 +25,18 @@ tags: [index, tableau-de-bord]
 - [[Tests_empiriques_de_Dieu]] : ce qui a déjà été tenté
 - [[Plan_d_action]] : ce que nous pouvons faire
 - [[Dossier_Dieu_Bilan]] : arguments pour et contre Dieu, règles et bilan
-  - Contre : [[Objections_Mal_et_Souffrance]], [[Objections_Dieu_Cache_et_Psychologie]], [[Objections_Coherence_et_Logique]], [[Objections_Sciences]], [[Objections_Ancien_Testament]], [[Objections_Nouveau_Testament]], [[Objections_Morale_et_Methode]]
-  - Pour : [[Preuves_Philosophiques]], [[Preuves_Scientifiques_et_Historiques]]
+  - [[Revisions_des_Arguments]] : jugements en attente et tentatives de réfutation, règles et résultats (T-13)
+  - Contre : [[Objections_Mal_et_Souffrance]], [[Objections_Dieu_Cache_et_Psychologie]], [[Objections_Coherence_et_Logique]], [[Objections_Sciences]], [[Objections_Ancien_Testament]], [[Objections_Nouveau_Testament]], [[Objections_Morale_et_Methode]], [[Objections_Entendues_en_Ligne]], [[Objections_Nouvelles]]
+  - Pour : [[Preuves_Philosophiques]], [[Preuves_Scientifiques_et_Historiques]], [[Preuves_Entendues_en_Ligne]], [[Preuves_Nouvelles]]
+- [[Debat_Religions_Bilan]] : débat entre judaïsme, christianisme, islam et hindouisme, règles et bilan (T-12)
+  - [[Debat_Religions_Actes]] : le texte complet, avec contrôles et verdicts
+- [[Corpus_Ecritures_et_Arguments]] : textes sacrés et vidéos, règles et état (T-10)
+  - [[Corpus_Textes]] : inventaire des 17 textes
+  - [[Traductions_Anciennes]] : traduire depuis les plus anciens témoins, règles et état (T-11)
+  - [[Traductions_Passages]] : les 90 passages, deux traductions et leur contrôle
+  - [[Corpus_Videos]] : arguments et faits relevés dans 27 vidéos
+  - [[Corpus_Affirmations]] : 18 affirmations remontées à leur origine
+  - [[Corpus_Propositions]] : corrections proposées aux entrées jugées, non appliquées
 
 ## 02 Domaines où l'IA peut mesurer
 - [[Datation_et_Paleographie_IA]]

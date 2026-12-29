@@ -1,0 +1,195 @@
+---
+import Base from '../layouts/Base.astro';
+import Verdict from '../components/Verdict.astro';
+import Echelle from '../components/Echelle.astro';
+import Riche from '../components/Riche.astro';
+import { camps, parcours as t, typo, verdicts } from '../lib/textes/fr.pages';
+import { listerArguments, passages, trouverArgument } from '../lib/contenu';
+import type { Argument } from '../lib/types';
+
+const tous = listerArguments();
+/** Le premier de la liste qui a encore le verdict attendu : un verdict peut changer, l'explication doit rester juste. */
+const choisir = (ids: string[], v: string, camp: string) =>
+  ids.map((id) => trouverArgument(id)).find((a) => a?.verdict === v) ?? tous.find((a) => a.verdict === v && a.camp === camp);
+const ouverts = [choisir(['O-012', 'O-015', 'O-027'], 'ouvert', 'contre'), choisir(['P-010', 'P-018', 'P-007'], 'ouvert', 'pour')].filter((a): a is Argument => !!a);
+const refutes = [choisir(['O-127', 'O-142', 'O-166'], 'refute', 'contre'), choisir(['P-025', 'P-040', 'P-032'], 'refute', 'pour')].filter((a): a is Argument => !!a);
+const litteral = choisir(['O-106', 'O-101', 'O-096'], 'tient', 'contre');
+const genese = passages().find((p) => p.id === 'L-001');
+---
+
+<Base titre={t.titre} description={t.description}>
+  <div class="page">
+    <header class="page-tete">
+      <h1>{t.titre}</h1>
+      <p class="chapeau">{t.chapeau}</p>
+    </header>
+
+    <ol class="etapes liste-nue">
+      <li>
+        <h2>{t.question.titre}</h2>
+        <div class="prose">{t.question.textes.map((p) => <p>{p}</p>)}</div>
+      </li>
+
+      <li>
+        <h2>{t.solides.titre}</h2>
+        <div class="paire">
+          {
+            ouverts.map((a) => (
+              <article>
+                <p class="ui camp">{camps[a.camp].phrase}</p>
+                <h3>{typo(a.titre)}</h3>
+                <p><Riche texte={a.courante.argument} /></p>
+                <details>
+                  <summary>{t.avis}</summary>
+                  <p><Verdict verdict={a.verdict} /></p>
+                  <p>{verdicts[a.verdict].long}</p>
+                  <p><a href={`/arguments/${a.id}`}>{t.lire}</a></p>
+                </details>
+              </article>
+            ))
+          }
+        </div>
+      </li>
+
+      <li>
+        <h2>{t.tombent.titre}</h2>
+        <p class="prose">{t.tombent.texte}</p>
+        <div class="paire">
+          {
+            refutes.map((a) => (
+              <article>
+                <p class="ui camp">{camps[a.camp].phrase}</p>
+                <h3>{typo(a.titre)}</h3>
+                <p><Riche texte={a.courante.reponse} /></p>
+                <p><a href={`/arguments/${a.id}`}>{t.lire}</a></p>
+              </article>
+            ))
+          }
+        </div>
+      </li>
+
+      {
+        litteral && (
+          <li>
+            <h2>{t.cible.titre}</h2>
+            <div class="prose">
+              <p>{t.cible.texte}</p>
+              <p class="exemple">
+                <a href={`/arguments/${litteral.id}`}>{typo(litteral.titre)}</a>
+                <span>{typo(`Il vise : ${litteral.cible}.`)}</span>
+              </p>
+            </div>
+            <div class="echelle-cadre"><Echelle /></div>
+          </li>
+        )
+      }
+
+      {
+        genese && (
+          <li>
+            <h2>{t.texte.titre}</h2>
+            <p class="prose">{t.texte.texte}</p>
+            {genese.texte && <p class="hebreu" lang="he" dir="rtl">{genese.texte.replace(/[[\]]/g, '').split(' ').slice(0, 7).join(' ')}</p>}
+            <div class="paire lectures">
+              <p>« Au commencement, Dieu créa le ciel et la terre. »</p>
+              <p>« Quand Dieu commença à créer le ciel et la terre… »</p>
+            </div>
+            <p><a href="/textes/L-001">{t.texte.lien}</a></p>
+          </li>
+        )
+      }
+
+      <li>
+        <h2>{t.vous.titre}</h2>
+        <p class="prose">{t.vous.texte}</p>
+        <div class="boutons">
+          <a class="bouton" href="/arguments">Choisir un sujet</a>
+          <a class="bouton bouton--second" href="/hasard">Un argument au hasard</a>
+          <a class="bouton bouton--second" href="/proposer">Proposer un argument</a>
+        </div>
+      </li>
+    </ol>
+  </div>
+</Base>
+
+<style>
+  .etapes > li + li {
+    margin-block-start: var(--e8);
+    padding-block-start: var(--e6);
+    border-block-start: 1px solid var(--trait);
+  }
+  .etapes h2 {
+    margin-block-end: var(--e4);
+  }
+  .paire {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--e6) var(--e8);
+    margin-block-start: var(--e5);
+  }
+  article h3 {
+    margin-block: 0.1rem var(--e3);
+  }
+  article > * + p,
+  details > * + * {
+    margin-block-start: var(--e3);
+  }
+  .camp {
+    color: var(--encre-douce);
+  }
+  article details {
+    margin-block-start: var(--e4);
+  }
+  article summary {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.875rem;
+    padding-inline: var(--e4);
+    border: 1.5px solid var(--trait-fort);
+    border-radius: var(--rayon);
+    font-family: var(--sans);
+    font-size: var(--t-ui);
+    font-weight: 600;
+    color: var(--lien);
+    list-style: none;
+  }
+  article summary::-webkit-details-marker {
+    display: none;
+  }
+  article summary:hover,
+  article details[open] summary {
+    background: var(--fond-creux);
+  }
+  .exemple a {
+    display: block;
+    font-weight: 500;
+  }
+  .exemple span {
+    color: var(--encre-douce);
+  }
+  .echelle-cadre {
+    margin-block-start: var(--e6);
+  }
+  .hebreu {
+    margin-block: var(--e5) var(--e3);
+    text-align: center;
+    font-size: clamp(1.625rem, 1.2rem + 2vw, 2.75rem);
+  }
+  .lectures {
+    margin-block: 0 var(--e4);
+    font-size: 1.375rem;
+    line-height: 1.4;
+    text-align: center;
+  }
+  .boutons {
+    margin-block-start: var(--e5);
+  }
+  @media (max-width: 52rem) {
+    .paire {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .lectures {
+      gap: var(--e3);
+    }
+  }
+</style>

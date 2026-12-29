@@ -1,0 +1,27 @@
+{
+ "id": "V-01",
+ "url": "https://www.youtube.com/watch?v=…",
+ "titre_reel": "…",
+ "chaine": "…",
+ "date_publication": "AAAA-MM-JJ",
+ "duree_s": 0,
+ "vues": 0,
+ "langue": "fr",
+ "categorie": "croyante | critique | neutre | debat",
+ "tradition": "catholicisme, islam, athéisme, aucune…",
+ "sous_titres": { "type": "humain | automatique | absent", "fichier": "data/raw/videos/V-01.txt", "sha256": "…", "lecture": "entière, de 0:00 à la fin" },
+ "intervenants": [{ "nom": "nom donné par la vidéo, son titre ou sa description, sinon « intervenant 1 »", "role": "…" }],
+ "resume": "3 à 6 phrases, avec nos mots",
+ "arguments": [{
+  "id": "V-01-a01", "minute": "3:20", "qui": "…", "titre": "…", "resume": "l'argument tel qu'il est défendu, avec nos mots",
+  "sens": "pour | contre | methode", "vise": "ce que l'argument cherche à établir ou à ruiner, précisément",
+  "source_citee": "livre, auteur, étude ou verset cité par l'orateur ; « aucune » sinon",
+  "citation": "15 mots au plus, ou null",
+  "rapprochement": { "statut": "present | meilleure_version | nouveau | doute", "entrees": ["P-008"], "note": "pourquoi ; pour « nouveau », pourquoi la réponse de l'entrée la plus proche ne suffit pas" },
+  "sources": []
+ }],
+ "faits": [{ "minute": "4:10", "qui": "…", "affirmation": "…", "constat": "exact | imprecis | faux | non_verifiable", "explication": "ce que dit la source ouverte", "sources": ["cle-source"] }],
+ "passages_douteux": [{ "minute": "5:00", "lu": "…", "probable": "…", "effet": "sans effet, ou argument concerné" }],
+ "limites": "…",
+ "sources": [{ "cle": "cle-source", "reference": "…", "domaine": "…", "statut": "verifie | a_verifier", "url": "https://…", "controle": "2026-12-28, CLAUDE, ce qui a été lu" }]
+}

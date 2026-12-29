@@ -1,0 +1,364 @@
+---
+import '../../styles/arguments.css';
+import Base from '../../layouts/Base.astro';
+import LigneArgument from '../../components/LigneArgument.astro';
+import { avancements, camps, liste as t, pluriel, traditions, typo, verdicts } from '../../lib/textes/fr.pages';
+import { proches, rechercher, statistiques } from '../../lib/contenu';
+import type { Argument, Avancement, Camp, Filtres, Verdict } from '../../lib/types';
+
+const s = statistiques();
+const params = Astro.url.searchParams;
+/** Une valeur inconnue dans l'adresse est ignorée. */
+const lire = <T extends string>(nom: string, permis: readonly string[]): T | undefined => {
+  const v = params.get(nom) ?? '';
+  return permis.includes(v) ? (v as T) : undefined;
+};
+const q = (params.get('q') ?? '').trim().slice(0, 200);
+const f = {
+  camp: lire<Camp>('camp', Object.keys(camps)),
+  verdict: lire<Verdict>('verdict', Object.keys(verdicts)),
+  domaine: lire('domaine', s.domaines.map((d) => d.code)),
+  tradition: lire('tradition', Object.keys(traditions)),
+  avancement: lire<Avancement>('avancement', Object.keys(avancements)),
+} satisfies Filtres;
+const tri = lire<'pertinence' | 'numero' | 'titre'>('tri', Object.keys(t.tris)) ?? (q ? 'pertinence' : 'numero');
+
+const trouves = rechercher(q, { ...f, tri });
+const actifs = Object.values(f).filter(Boolean).length;
+
+// Classé par sujet : un titre pour chaque sujet. Sinon, une seule liste.
+const groupes: { titre: string | null; camp?: Camp; liste: Argument[] }[] =
+  tri === 'numero' && !q
+    ? s.domaines
+        .map((d) => ({ titre: typo(d.titre), camp: d.camp, liste: trouves.filter((a) => a.domaineCode === d.code) }))
+        .filter((g) => g.liste.length)
+    : [{ titre: null, liste: trouves }];
+const suggestions = trouves.length === 0 && q ? proches(q, 4) : [];
+/** Même recherche, autre camp : trois liens de même taille au-dessus de la liste. */
+const versCamp = (c?: Camp) => {
+  const p = new URLSearchParams(params);
+  p.delete('camp');
+  if (c) p.set('camp', c);
+  const s = p.toString();
+  return s ? `/arguments?${s}` : '/arguments';
+};
+const choixCamp = [{ nom: 'Tous', c: undefined }, { nom: camps.contre.nom, c: 'contre' as const }, { nom: camps.pour.nom, c: 'pour' as const }];
+// Sans filtre, chaque sujet est replié avec son nombre : les deux camps se voient d'un coup d'œil.
+const ouverts = actifs > 0 || Boolean(q);
+const parCamp = (c: Camp) => s.domaines.filter((d) => d.camp === c);
+---
+
+<Base titre={t.titre} description={t.description} actif="/arguments">
+  <div class="page">
+    <header class="page-tete">
+      <h1>{t.titre}</h1>
+      <p class="chapeau">{t.chapeau}</p>
+    </header>
+
+    <div class="cadre">
+      <form class="outils" action="/arguments" method="get" role="search" data-recherche>
+        <div class="champ">
+          <label for="q">{t.recherche}</label>
+          <input
+            id="q"
+            name="q"
+            type="search"
+            value={q}
+            maxlength="200"
+            autocomplete="off"
+            enterkeyhint="search"
+            placeholder=" "
+            aria-describedby="q-aide"
+          />
+          <p class="aide" id="q-aide">{t.rechercheAide}</p>
+        </div>
+
+        <details class="filtres" data-filtres>
+          <summary>
+            {t.filtres} <span data-actifs>{actifs ? `(${actifs})` : ''}</span>
+          </summary>
+          <div class="filtres-corps">
+            <div class="champ">
+              <label for="camp">{t.camp}</label>
+              <select id="camp" name="camp">
+                <option value="">{t.tous}</option>
+                {Object.entries(camps).map(([k, v]) => <option value={k} selected={f.camp === k}>{v.nom}</option>)}
+              </select>
+            </div>
+            <div class="champ">
+              <label for="verdict">{t.verdict}</label>
+              <select id="verdict" name="verdict">
+                <option value="">{t.tous}</option>
+                {Object.entries(verdicts).map(([k, v]) => <option value={k} selected={f.verdict === k}>{v.nom}</option>)}
+              </select>
+            </div>
+            <div class="champ">
+              <label for="domaine">{t.domaine}</label>
+              <select id="domaine" name="domaine">
+                <option value="">{t.tous}</option>
+                {
+                  (['contre', 'pour'] as const).map((c) => (
+                    <optgroup label={camps[c].nom}>
+                      {parCamp(c).map((d) => (
+                        <option value={d.code} selected={f.domaine === d.code}>{typo(d.titre)}</option>
+                      ))}
+                    </optgroup>
+                  ))
+                }
+              </select>
+            </div>
+            <div class="champ">
+              <label for="tradition">{t.tradition}</label>
+              <select id="tradition" name="tradition">
+                <option value="">{t.toutes}</option>
+                {Object.entries(traditions).map(([k, v]) => <option value={k} selected={f.tradition === k}>{v}</option>)}
+              </select>
+            </div>
+            <div class="champ">
+              <label for="avancement">{t.avancement}</label>
+              <select id="avancement" name="avancement">
+                <option value="">{t.tous}</option>
+                {Object.entries(avancements).map(([k, v]) => <option value={k} selected={f.avancement === k}>{v.nom}</option>)}
+              </select>
+            </div>
+            <div class="champ">
+              <label for="tri">{t.tri}</label>
+              <select id="tri" name="tri">
+                <option value="">{q ? t.tris.pertinence : t.tris.numero}</option>
+                {
+                  Object.entries(t.tris)
+                    .filter(([k]) => k !== (q ? 'pertinence' : 'numero') && (q || k !== 'pertinence'))
+                    .map(([k, v]) => <option value={k} selected={params.get('tri') === k}>{v}</option>)
+                }
+              </select>
+            </div>
+          </div>
+        </details>
+        <div class="boutons">
+          <button class="bouton sans-js" type="submit">{t.appliquer}</button>
+          <a class="bouton bouton--discret" href="/arguments" hidden={!actifs && !q} data-effacer>{t.effacer}</a>
+        </div>
+      </form>
+
+      <section class="resultats" id="resultats" aria-label="Résultats">
+        <p class="compte" role="status" id="compte">
+          {trouves.length ? pluriel(trouves.length, 'argument') : t.vide.titre}{q && <> pour «&nbsp;{q}&nbsp;»</>}
+        </p>
+        <div id="liste">
+          <nav class="choix-camp" aria-label="Choisir un camp">
+            {choixCamp.map((x) => <a href={versCamp(x.c)} aria-current={f.camp === x.c ? 'true' : undefined}>{x.nom}</a>)}
+          </nav>
+          {
+            trouves.length === 0 && (
+              <div class="vide pile">
+                <p>{t.vide.texte}</p>
+                {suggestions.length > 0 && (
+                  <>
+                    <h2>{t.vide.proches}</h2>
+                    <ul class="lignes">{suggestions.map((a) => <LigneArgument a={a} />)}</ul>
+                  </>
+                )}
+                <p>
+                  <a class="bouton bouton--second" href="/proposer">{t.vide.proposer}</a>
+                </p>
+              </div>
+            )
+          }
+          {
+            trouves.length > 0 &&
+              groupes.map((g) => {
+                const lignes = (
+                  <ul class="lignes">
+                    {g.liste.map((a) => (
+                      <LigneArgument a={a} niveau={g.titre ? 'h3' : 'h2'} />
+                    ))}
+                  </ul>
+                );
+                return g.titre ? (
+                  <details class="groupe" open={ouverts}>
+                    <summary>
+                      <h2>{g.titre}</h2>
+                      <span>
+                        {g.camp && camps[g.camp].court}, {pluriel(g.liste.length, 'argument')}
+                      </span>
+                    </summary>
+                    {lignes}
+                  </details>
+                ) : (
+                  <section class="groupe">{lignes}</section>
+                );
+              })
+          }
+        </div>
+      </section>
+    </div>
+  </div>
+  <script src="../../scripts/arguments.ts"></script>
+</Base>
+
+<style>
+  .page-tete {
+    margin-block-end: var(--e6);
+  }
+  .cadre {
+    display: grid;
+    grid-template-columns: 17.5rem minmax(0, 1fr);
+    gap: var(--e6) var(--e7);
+    align-items: start;
+  }
+  .outils {
+    position: sticky;
+    top: 0;
+    max-height: 100dvh;
+    overflow-y: auto;
+    padding: var(--e4) 4px;
+    margin: calc(-1 * var(--e4)) -4px 0;
+  }
+  .filtres {
+    margin-block: var(--e5) var(--e4);
+  }
+  .filtres > summary {
+    font-family: var(--sans);
+    font-size: var(--t-ui);
+    font-weight: 650;
+    display: flex;
+    align-items: center;
+    gap: var(--e2);
+    min-height: 2.875rem;
+  }
+  .filtres > summary::after {
+    content: '+' / '';
+    margin-inline-start: auto;
+    font-size: 1.35rem;
+    font-weight: 400;
+    line-height: 1;
+  }
+  .filtres[open] > summary::after {
+    content: '−' / '';
+  }
+  .choix-camp {
+    display: flex;
+    gap: var(--e2);
+    padding-block: var(--e4) var(--e2);
+  }
+  .choix-camp a {
+    flex: 1 1 0;
+    display: grid;
+    place-items: center;
+    min-height: 2.75rem;
+    padding: 0.25rem 0.5rem;
+    border: 1px solid var(--trait-fort);
+    font-family: var(--sans);
+    font-size: var(--t-ui);
+    text-align: center;
+    text-decoration: none;
+  }
+  .choix-camp a[aria-current] {
+    border-width: 2px;
+    font-weight: 700;
+  }
+  .filtres-corps {
+    display: grid;
+    gap: var(--e4);
+  }
+  /* Sur grand écran, les filtres restent ouverts, si le navigateur le permet. */
+  @media (min-width: 60.01rem) {
+    @supports selector(::details-content) {
+      .filtres > summary {
+        display: none;
+      }
+      .filtres::details-content {
+        content-visibility: visible;
+        display: block;
+      }
+    }
+  }
+  .compte {
+    font-family: var(--sans);
+    font-size: var(--t-ui);
+    font-weight: 650;
+    padding-block-end: var(--e3);
+    border-block-end: 1px solid var(--trait-fort);
+  }
+  details.groupe {
+    border-block-end: 1px solid var(--trait);
+  }
+  details.groupe[open] {
+    padding-block-end: var(--e5);
+  }
+  .groupe summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 var(--e3);
+    padding-block: var(--e4);
+    padding-inline-end: 2rem;
+    position: relative;
+    cursor: pointer;
+    list-style: none;
+  }
+  .groupe summary::-webkit-details-marker {
+    display: none;
+  }
+  .groupe summary::after {
+    content: '+' / '';
+    position: absolute;
+    inset-inline-end: 0.25rem;
+    top: var(--e4);
+    font-family: var(--sans);
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+  .groupe[open] > summary::after {
+    content: '−' / '';
+  }
+  .groupe h2 {
+    font-size: 1.5rem;
+    margin: 0;
+  }
+  .groupe summary span {
+    font-family: var(--sans);
+    font-size: var(--t-ui);
+    color: var(--encre-douce);
+  }
+  .vide {
+    padding-block-start: var(--e5);
+  }
+  .vide h2 {
+    font-size: var(--t-h3);
+    margin-block-start: var(--e6);
+  }
+  #resultats[aria-busy='true'] #liste {
+    opacity: 0.55;
+    transition: opacity var(--duree) 120ms;
+  }
+
+  @media (max-width: 60rem) {
+    /* Pendant une recherche, les résultats remontent : le clavier du téléphone cache le bas de l'écran. */
+    .page:has(#q:not(:placeholder-shown)) :is(.chapeau, #q-aide) {
+      display: none;
+    }
+    .cadre {
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--e5);
+    }
+    .outils {
+      position: static;
+      max-height: none;
+      overflow: visible;
+    }
+    .filtres {
+      margin-block: var(--e4) var(--e2);
+      border-block: 1px solid var(--trait);
+    }
+    .filtres-corps {
+      grid-template-columns: 1fr 1fr;
+      padding-block: var(--e2) var(--e5);
+    }
+  }
+  @media (max-width: 21rem) {
+    .filtres-corps {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

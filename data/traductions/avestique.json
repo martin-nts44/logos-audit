@@ -1,0 +1,1378 @@
+{
+ "groupe": "avestique",
+ "traducteur": "claude-opus-5-6 (traducteur A)",
+ "passages": [
+  {
+   "id": "L-061",
+   "reference": "Yasna 30, 3-5 (Gathas, les deux esprits)",
+   "tradition": "zoroastrisme",
+   "langue": "avestique ancien",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Manuscrit J2 (Bodleian Library, Oxford), folios 184 verso à 186 recto ; complété par K5 (Bibliothèque royale, Copenhague)",
+    "type": "manuscrit",
+    "date": "J2 : 26 janvier 1323 ; K5 : 17 novembre 1323",
+    "methode_date": "Colophons : le copiste Mihraban Kaikhusro a daté lui-même ses deux copies (lus dans l’introduction de Geldner).",
+    "acces": "https://transcriptions.soas.ac.uk/edition/Y28-Y30/AV_500_Y28-Y30.xml",
+    "lu": "Le texte entier, sauf quelques lettres, d’après la transcription en ligne de la SOAS. Je n’ai pas vu l’image du manuscrit. Entre la composition et ces copies, il y a plus de deux mille ans, en grande partie de récitation orale.",
+    "restitue": "« asruu » dans [asruu]ātəm : le copiste de J2 l’a oublié en changeant de page, K5 l’a. Une lettre dans m[a]iniiuš."
+   },
+   "texte": "at̰ tā mainiiū paouruiiē ẏā ẏə̄mā xᵛafənā [asruu]ātəm / manahicā vacahicā š́iiaoϑanōi hə̄ vahiiō akəmcā / ā̊scā hudā̊ŋhō ərəš vīṣ̌iiātā nōit̰ duždā̊ŋhō (3) // at̰cā hiiat̰ tā hə̄m mainiiū jasaitī paouruuīm dazdē / gaēmcā ajiiāitīmcā ẏaϑācā aŋhat̰ apə̄məm aŋhuš / acištō drəguuatąm at̰ aṣ̌āunē vahištəm manō (4) // aiiā̊ maniuuā̊ varatā ẏə̄ drəguuā̊ acāštā vərəziiō / aṣ̌əm m[a]iniiuš spə̄ništō ẏə̄ xraoždištə̄ṇg asə̄nō vastē / ẏaēcā xṣ̌naoṣ̌ən ahurəm haiϑiiāiš š́iiaoϑanāiš fraorət̰ mazdąm (5)",
+   "translitteration": "Texte de Geldner, notation simplifiée d’avesta.org : at tâ mainyû pouruyê ýâ ýêmâ hvafenâ asrvâtem manahicâ vacahicâ shyaothanôi hî vahyô akemcâ åscâ hudånghô eresh vîshyâtâ nôit duzhdånghô. (3) // atcâ hyat tâ hêm mainyû jasaêtem paourvîm dazdê gaêmcâ ajyâitîmcâ ýathâcâ anghat apêmem anghush acishtô dregvatãm at ashâunê vahishtem manô. (4) // ayå manivå varatâ ýê dregvå acishtâ verezyô ashem mainyush spênishtô ýê xraozhdishtêñg asênô vastê ýaêcâ xshnaoshen ahurem haithyâish shyaothanâish fraoret mazdãm. (5)",
+   "edition": {
+    "nom": "Texte de base de B. Peschl (SOAS) et édition de Geldner",
+    "difference": "J2 écrit hə̄ (édition : hī), jasaitī au singulier (édition : jasaētəm, duel) et acāštā (édition : acištā). J’ai traduit avec les formes de l’édition, que d’autres manuscrits portent. Le reste ne diffère que par l’orthographe."
+   },
+   "variantes": [
+    {
+     "temoin": "K5 (1323)",
+     "lecture": "xᵛafnā asruuātəm, jasaitəm, acištā, et hī au lieu de hə̄",
+     "effet": "Confirme le mot « sommeil » et le verbe « ont été entendus ». Même copiste que J2 : ce n’est pas un témoin séparé.",
+     "sources": [
+      "S-2196",
+      "S-2197"
+     ]
+    },
+    {
+     "temoin": "Version pehlevie (Moyen Âge), d’après Darmesteter",
+     "lecture": "traduit xᵛafnā par « eux-mêmes » : les deux esprits « ont fait entendre eux-mêmes » leurs lois",
+     "effet": "La tradition zoroastrienne n’y lisait ni sommeil ni rêve. Le mot faisait déjà difficulté.",
+     "sources": [
+      "S-2211"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "at̰",
+     "base": "at̰",
+     "analyse": "particule",
+     "sens": "et, or"
+    },
+    {
+     "forme": "tā",
+     "base": "ta-",
+     "analyse": "nominatif, masculin, duel",
+     "sens": "ces deux"
+    },
+    {
+     "forme": "mainiiū",
+     "base": "mainiiu-",
+     "analyse": "nominatif, masculin, duel",
+     "sens": "les deux esprits ; « avis, disposition active » pour Kellens"
+    },
+    {
+     "forme": "paouruiiē",
+     "base": "paouruiia-",
+     "analyse": "nominatif, masculin, duel ; ou locatif (Kellens)",
+     "sens": "premiers ; ou « au début »"
+    },
+    {
+     "forme": "ẏā",
+     "base": "ya-",
+     "analyse": "nominatif, masculin, duel",
+     "sens": "qui, tous deux"
+    },
+    {
+     "forme": "ẏə̄mā",
+     "base": "yə̄ma-",
+     "analyse": "nominatif, masculin, duel",
+     "sens": "jumeaux"
+    },
+    {
+     "forme": "xᵛafənā",
+     "base": "xᵛafna-",
+     "analyse": "instrumental, masculin, singulier",
+     "sens": "par le sommeil, dans le sommeil ; en rêve"
+    },
+    {
+     "forme": "[asruu]ātəm",
+     "base": "sru-",
+     "analyse": "3e personne, duel, aoriste, passif",
+     "sens": "ont été entendus, sont connus"
+    },
+    {
+     "forme": "manahicā",
+     "base": "manah- + ca",
+     "analyse": "locatif, neutre, singulier",
+     "sens": "et en pensée"
+    },
+    {
+     "forme": "vacahicā",
+     "base": "vacah- + ca",
+     "analyse": "locatif, neutre, singulier",
+     "sens": "et en parole"
+    },
+    {
+     "forme": "š́iiaoϑanōi",
+     "base": "š́iiaoϑana-",
+     "analyse": "locatif, neutre, singulier",
+     "sens": "en acte"
+    },
+    {
+     "forme": "hə̄",
+     "base": "hī (écrit hə̄ dans J2, hī dans K5)",
+     "analyse": "pronom enclitique, duel (Kellens) ; ou particule « certes » (Texas)",
+     "sens": "tous deux"
+    },
+    {
+     "forme": "vahiiō",
+     "base": "vahiiah-",
+     "analyse": "neutre, singulier, comparatif",
+     "sens": "le meilleur, le mieux"
+    },
+    {
+     "forme": "akəmcā",
+     "base": "aka- + ca",
+     "analyse": "neutre, singulier",
+     "sens": "et le mauvais, le mal"
+    },
+    {
+     "forme": "ā̊scā",
+     "base": "a- + ca",
+     "analyse": "génitif, duel",
+     "sens": "et entre ces deux"
+    },
+    {
+     "forme": "hudā̊ŋhō",
+     "base": "hudāh-",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "les généreux, ceux qui donnent bien"
+    },
+    {
+     "forme": "ərəš",
+     "base": "ərəš",
+     "analyse": "adverbe",
+     "sens": "droit, justement"
+    },
+    {
+     "forme": "vīṣ̌iiātā",
+     "base": "vi-ci-",
+     "analyse": "3e personne, pluriel, aoriste, indicatif",
+     "sens": "ont distingué, ont choisi"
+    },
+    {
+     "forme": "nōit̰",
+     "base": "nōit̰",
+     "analyse": "négation",
+     "sens": "non"
+    },
+    {
+     "forme": "duždā̊ŋhō",
+     "base": "duždāh-",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "les avares, ceux qui donnent mal"
+    },
+    {
+     "forme": "at̰cā",
+     "base": "at̰ + ca",
+     "analyse": "particule",
+     "sens": "et or"
+    },
+    {
+     "forme": "hiiat̰",
+     "base": "hiiat̰",
+     "analyse": "conjonction",
+     "sens": "quand ; que"
+    },
+    {
+     "forme": "hə̄m",
+     "base": "hə̄m",
+     "analyse": "préverbe",
+     "sens": "ensemble"
+    },
+    {
+     "forme": "jasaitī",
+     "base": "gam-",
+     "analyse": "3e personne, singulier dans J2 ; l’édition lit jasaētəm, duel",
+     "sens": "se rencontrent (avec hə̄m)"
+    },
+    {
+     "forme": "paouruuīm",
+     "base": "paouruiia-",
+     "analyse": "adverbe",
+     "sens": "au début, d’abord"
+    },
+    {
+     "forme": "dazdē",
+     "base": "dā-",
+     "analyse": "3e personne, duel, moyen",
+     "sens": "établissent, posent"
+    },
+    {
+     "forme": "gaēmcā",
+     "base": "gaiia- + ca",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "et la vie"
+    },
+    {
+     "forme": "ajiiāitīmcā",
+     "base": "ajiiāiti- + ca",
+     "analyse": "accusatif, singulier",
+     "sens": "et la non-vie"
+    },
+    {
+     "forme": "ẏaϑācā",
+     "base": "yaϑā + ca",
+     "analyse": "conjonction",
+     "sens": "et comment"
+    },
+    {
+     "forme": "aŋhat̰",
+     "base": "ah-",
+     "analyse": "3e personne, singulier, présent, subjonctif",
+     "sens": "sera"
+    },
+    {
+     "forme": "apə̄məm",
+     "base": "apə̄ma-",
+     "analyse": "adverbe",
+     "sens": "à la fin"
+    },
+    {
+     "forme": "aŋhuš",
+     "base": "aŋhu-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "l’existence"
+    },
+    {
+     "forme": "acištō",
+     "base": "acišta-",
+     "analyse": "nominatif, masculin, singulier, superlatif",
+     "sens": "la pire"
+    },
+    {
+     "forme": "drəguuatąm",
+     "base": "drəguuaṇt-",
+     "analyse": "génitif, masculin, pluriel",
+     "sens": "des partisans du Mensonge"
+    },
+    {
+     "forme": "aṣ̌āunē",
+     "base": "aṣ̌auuan-",
+     "analyse": "datif, masculin, singulier",
+     "sens": "pour le juste, partisan de l’Ordre"
+    },
+    {
+     "forme": "vahištəm",
+     "base": "vahišta-",
+     "analyse": "neutre, singulier, superlatif",
+     "sens": "la meilleure"
+    },
+    {
+     "forme": "manō",
+     "base": "manah-",
+     "analyse": "neutre, singulier",
+     "sens": "pensée"
+    },
+    {
+     "forme": "aiiā̊",
+     "base": "aēm",
+     "analyse": "génitif, duel",
+     "sens": "de ces deux"
+    },
+    {
+     "forme": "maniuuā̊",
+     "base": "mainiiu-",
+     "analyse": "génitif, masculin, duel",
+     "sens": "esprits"
+    },
+    {
+     "forme": "varatā",
+     "base": "var-",
+     "analyse": "3e personne, singulier, aoriste, moyen",
+     "sens": "choisit"
+    },
+    {
+     "forme": "ẏə̄",
+     "base": "ya-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "celui qui"
+    },
+    {
+     "forme": "drəguuā̊",
+     "base": "drəguuaṇt-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "partisan du Mensonge"
+    },
+    {
+     "forme": "acāštā",
+     "base": "acišta- (faute de J2 pour acištā)",
+     "analyse": "accusatif, pluriel, superlatif",
+     "sens": "les pires choses"
+    },
+    {
+     "forme": "vərəziiō",
+     "base": "varəz-",
+     "analyse": "infinitif",
+     "sens": "faire"
+    },
+    {
+     "forme": "aṣ̌əm",
+     "base": "aṣ̌a-",
+     "analyse": "accusatif, neutre, singulier",
+     "sens": "l’Ordre, la vérité"
+    },
+    {
+     "forme": "m[a]iniiuš",
+     "base": "mainiiu-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "l’esprit"
+    },
+    {
+     "forme": "spə̄ništō",
+     "base": "spəṇta-",
+     "analyse": "nominatif, masculin, singulier, superlatif",
+     "sens": "le plus bienfaisant"
+    },
+    {
+     "forme": "xraoždištə̄ṇg",
+     "base": "xrūždra-",
+     "analyse": "accusatif, masculin, pluriel, superlatif",
+     "sens": "les plus dures"
+    },
+    {
+     "forme": "asə̄nō",
+     "base": "asan-",
+     "analyse": "accusatif, masculin, pluriel",
+     "sens": "les pierres ; le ciel de pierre"
+    },
+    {
+     "forme": "vastē",
+     "base": "vah-",
+     "analyse": "3e personne, singulier, présent, moyen",
+     "sens": "se vêt"
+    },
+    {
+     "forme": "ẏaēcā",
+     "base": "ya- + ca",
+     "analyse": "nominatif, masculin, pluriel",
+     "sens": "et ceux qui"
+    },
+    {
+     "forme": "xṣ̌naoṣ̌ən",
+     "base": "xšnu-",
+     "analyse": "3e personne, pluriel, aoriste",
+     "sens": "satisfont"
+    },
+    {
+     "forme": "ahurəm",
+     "base": "ahura-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "le Seigneur"
+    },
+    {
+     "forme": "haiϑiiāiš",
+     "base": "haiϑiia-",
+     "analyse": "instrumental, neutre, pluriel",
+     "sens": "vrais"
+    },
+    {
+     "forme": "š́iiaoϑanāiš",
+     "base": "š́iiaoϑana-",
+     "analyse": "instrumental, neutre, pluriel",
+     "sens": "par des actes"
+    },
+    {
+     "forme": "fraorət̰",
+     "base": "fraorət̰",
+     "analyse": "adverbe",
+     "sens": "volontiers, par choix"
+    },
+    {
+     "forme": "mazdąm",
+     "base": "mazdā-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "Mazda, le Sage"
+    }
+   ],
+   "litterale": "(3) Or ces deux esprits, les premiers, qui, jumeaux, par le sommeil ont été entendus : et en pensée et en parole, en acte, ils sont deux, le meilleur et le mauvais. Et entre ces deux, les généreux ont distingué droit, non les avares. (4) Et quand ces deux esprits se rencontrent, ils établissent au début et la vie et la non-vie, et comment sera à la fin l’existence : la pire pour les partisans du Mensonge, mais pour le juste la meilleure pensée. (5) De ces deux esprits, celui du Mensonge choisit de faire les pires choses ; l’Ordre, l’esprit le plus bienfaisant, qui se vêt des pierres les plus dures, (le choisit), et ceux qui satisfont le Seigneur par des actes vrais, volontiers, Mazda.",
+   "lisible": "Voici les deux esprits du début, ceux qu’on a connus comme jumeaux pendant le sommeil (ou : en rêve). En pensée, en parole et en acte, il y a deux voies : la meilleure et la mauvaise. Entre les deux, les généreux ont bien choisi, pas les avares. Quand ces deux esprits se rencontrent, ils établissent la vie et l’absence de vie, et ce que sera la fin : la pire existence pour les partisans du Mensonge, la meilleure pensée pour le juste. De ces deux esprits, celui du Mensonge a choisi de faire le pire. L’esprit le plus bienfaisant, vêtu des pierres les plus dures, a choisi l’Ordre vrai, comme tous ceux qui veulent plaire au Seigneur Mazda par des actes vrais.",
+   "choix": [
+    {
+     "mot": "yə̄mā",
+     "sens_possibles": "« jumeaux » ; « couple » de deux choses",
+     "retenu": "« jumeaux »",
+     "raison": "Même mot que le sanskrit yama. L’image peut être seulement un couple : le texte ne dit pas de qui ils seraient nés."
+    },
+    {
+     "mot": "xᵛafnā",
+     "sens_possibles": "« par le sommeil, pendant le sommeil » ; « en rêve, dans une vision » (Bartholomae, Texas) ; « eux-mêmes » (version pehlevie)",
+     "retenu": "« pendant le sommeil (ou : en rêve) »",
+     "raison": "Sens non tranché. Le sens premier du mot est sommeil. Kellens garde « pendant le sommeil », et rappelle que ce mot a toujours gêné les traducteurs."
+    },
+    {
+     "mot": "hī vahiiō akəmcā",
+     "sens_possibles": "« ces deux esprits sont le meilleur et le mauvais » ; « il y a deux façons d’agir, la meilleure et la mauvaise »",
+     "retenu": "le second, avec réserve",
+     "raison": "« Meilleur » et « mauvais » sont au neutre, alors que « esprit » est masculin (argument de Kellens). C’est ici que se joue le dualisme."
+    },
+    {
+     "mot": "mainiiu",
+     "sens_possibles": "esprit ; disposition, avis ; pensée active",
+     "retenu": "« esprit »",
+     "raison": "Mot traditionnel. Le mot vient de la racine « penser » : ce ne sont pas forcément deux personnes."
+    },
+    {
+     "mot": "dazdē (4)",
+     "sens_possibles": "« tous deux établissent » ; « on soumet la vie et l’absence de vie » à la fin (Kellens)",
+     "retenu": "« ils établissent »",
+     "raison": "Analyse de l’université du Texas. Kellens construit la phrase autrement."
+    }
+   ],
+   "comparaison": {
+    "traduction": "J. Kellens, 2013 ; université du Texas ; C. Bartholomae, 1904",
+    "constat": "divergence",
+    "note": "Kellens : « les deux mainiius qui, pendant le sommeil, ont été considérés comme jumeaux ». Texas : « twins who are revealed [to us] through dream ». Bartholomae parle d’une vision en rêve. Le désaccord porte aussi sur ce qui est « meilleur » ou « mauvais »."
+   },
+   "confiance": "faible",
+   "raison_confiance": "Texte presque entièrement lisible dans deux manuscrits datés, mais du même copiste et très tardifs. Surtout, la strophe 3 est une des plus discutées de l’Avesta, et une transmission orale de deux mille ans la précède.",
+   "entrees": [
+    "O-001",
+    "O-020"
+   ],
+   "effet": "Une lecture répandue (voir le résumé d’Ahmadi) y voit une réponse au mal : deux esprits opposés dès l’origine, donc un Dieu bon qui n’est pas l’auteur du mal. Le mot d’origine oblige à la prudence. Le texte dit « jumeaux » et « entendus », pas « deux dieux », et la ligne décisive peut parler de deux façons d’agir. Si le dualisme est vrai, il échappe à O-001, mais au prix d’un Dieu qui n’est plus seul maître. Si c’est un choix moral, le passage ressemble à la défense par la liberté. Il ne peut servir de preuve sûre ni dans un sens ni dans l’autre.",
+   "sources": [
+    "S-2195",
+    "S-2196",
+    "S-2197",
+    "S-2198",
+    "S-2199",
+    "S-2201",
+    "S-2204",
+    "S-2205",
+    "S-2206",
+    "S-2207",
+    "S-2209",
+    "S-2211",
+    "S-457"
+   ]
+  },
+  {
+   "id": "L-062",
+   "reference": "Yasna 44, 3-5 (Gathas, questions au Seigneur)",
+   "tradition": "zoroastrisme",
+   "langue": "avestique ancien",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition critique de K. F. Geldner (Yasna, p. 148), dont l’apparat donne les leçons des manuscrits J2 et K5 ; contrôle sur les images d’un manuscrit, S1 (université Columbia)",
+    "type": "edition",
+    "date": "Édition : 1886-1896. J2 et K5 : 1323. S1 : « entre 1700 et 1896 ? » selon la bibliothèque ; Geldner le disait ancien",
+    "methode_date": "J2 et K5 : colophons. S1 : estimation du catalogue, sans date écrite.",
+    "acces": "https://archive.org/download/dli.ministry.10011/page/n221_w1600.jpg",
+    "lu": "Les trois strophes dans l’édition. Sur les images de S1 (folios 140 verso à 141 verso), j’ai retrouvé chaque mot, un par un ; l’orthographe exacte des voyelles n’est pas garantie. Je n’ai pas pu ouvrir J2 ni K5 pour ce chapitre. Entre la composition et ces copies, il y a plus de deux mille ans, en grande partie de récitation orale.",
+    "restitue": "rien"
+   },
+   "texte": "tat̰ ϑβā pərəsā ərəš.mōi vaocā ahurā / kasnā ząϑā patā aṣ̌ahiiā pouruiiō / kasnā xᵛə̄ṇg starə̄mcā dāt̰ aduuānəm / kə̄ yā mā̊ uxṣ̌iieitī nərəfsaitī ϑβat̰ / tācīt̰ mazdā vasəmī aniiācā vīduiiē (3) // tat̰ ϑβā pərəsā ərəš.mōi vaocā ahurā / kasnā dərətā ząmcā adə̄ nabā̊scā / auuapastōiš kə̄ apō uruuarā̊scā / kə̄ vātāi duuąnmaibiiascā yaogət̰ āsū / kasnā vaŋhə̄uš mazdā dąmiš manaŋhō (4) // tat̰ ϑβā pərəsā ərəš.mōi vaocā ahurā / kə̄ huuāpā̊ raocā̊scā dāt̰ təmā̊scā / kə̄ huuāpā̊ xᵛafnəmcā dāt̰ zaēmācā / kə̄ yā uṣ̌ā̊ arə̄m.piϑβā xṣ̌apācā / yā̊ manaoϑrīš cazdōṇghuuaṇtəm arəϑahiiā (5)",
+   "translitteration": "Texte de Geldner, notation simplifiée d’avesta.org : tat thwâ peresâ eresh-môi vaocâ ahurâ, kasnâ zãthâ patâ ashahyâ pouruyô kasnâ hvêñg starêmcâ dât advânem kê ýâ må uxshyeitî nerefsaitî thwat tâcît mazdâ vasemî anyâcâ vîduyê. (3) // tat thwâ peresâ eresh-môi vaocâ ahurâ, kasnâ deretâ zãmcâ adê nabåscâ avapastôish kê apô urvaråscâ kê vâtâi dvãnmaibyascâ ýaoget âsû kasnâ vanghêush mazdâ dãmish mananghô. (4) // tat thwâ peresâ eresh-môi vaocâ ahurâ, kê hvâpå raocåscâ dât temåscâ kê hvâpå hvafnemcâ dât zaêmâcâ kê ýâ ushå arêm-pithwâ xshapâcâ ýå manaothrîsh cazdôñghvañtem arethahyâ. (5)",
+   "edition": {
+    "nom": "TITUS (texte affiché) et Geldner",
+    "difference": "Aucune qui change le sens. L’apparat de Geldner ne donne, pour J2, K5 et S1, que des différences d’orthographe ou de coupe des mots."
+   },
+   "variantes": [],
+   "mots": [
+    {
+     "forme": "tat̰",
+     "base": "ta-",
+     "analyse": "accusatif, neutre, singulier",
+     "sens": "cela"
+    },
+    {
+     "forme": "ϑβā",
+     "base": "tuuə̄m",
+     "analyse": "accusatif, singulier, forme brève",
+     "sens": "te"
+    },
+    {
+     "forme": "pərəsā",
+     "base": "fras-",
+     "analyse": "1re personne, singulier, présent, indicatif",
+     "sens": "je demande"
+    },
+    {
+     "forme": "ərəš.mōi",
+     "base": "ərəš + mōi",
+     "analyse": "adverbe et pronom au datif",
+     "sens": "droit, à moi"
+    },
+    {
+     "forme": "vaocā",
+     "base": "vac-",
+     "analyse": "2e personne, singulier, impératif",
+     "sens": "dis"
+    },
+    {
+     "forme": "ahurā",
+     "base": "ahura-",
+     "analyse": "vocatif, masculin, singulier",
+     "sens": "Seigneur"
+    },
+    {
+     "forme": "kasnā",
+     "base": "ka- + nā",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "qui donc"
+    },
+    {
+     "forme": "ząϑā",
+     "base": "ząϑa-",
+     "analyse": "instrumental, singulier",
+     "sens": "par engendrement"
+    },
+    {
+     "forme": "patā",
+     "base": "patar-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "père"
+    },
+    {
+     "forme": "aṣ̌ahiiā",
+     "base": "aṣ̌a-",
+     "analyse": "génitif, neutre, singulier",
+     "sens": "de l’Ordre, de la vérité"
+    },
+    {
+     "forme": "pouruiiō",
+     "base": "paouruiia-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "premier"
+    },
+    {
+     "forme": "xᵛə̄ṇg",
+     "base": "huuar-",
+     "analyse": "génitif, neutre, singulier",
+     "sens": "du soleil"
+    },
+    {
+     "forme": "starə̄mcā",
+     "base": "star- + ca",
+     "analyse": "génitif, masculin, pluriel",
+     "sens": "et des étoiles"
+    },
+    {
+     "forme": "dāt̰",
+     "base": "dā-",
+     "analyse": "3e personne, singulier, aoriste",
+     "sens": "a établi, a posé ; a séparé (Kellens, strophe 5)"
+    },
+    {
+     "forme": "aduuānəm",
+     "base": "aduuan-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "le chemin"
+    },
+    {
+     "forme": "kə̄",
+     "base": "ka-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "qui ?"
+    },
+    {
+     "forme": "yā",
+     "base": "ya-",
+     "analyse": "instrumental, singulier",
+     "sens": "par qui"
+    },
+    {
+     "forme": "mā̊",
+     "base": "māh-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "la lune"
+    },
+    {
+     "forme": "uxṣ̌iieitī",
+     "base": "vaxš-",
+     "analyse": "3e personne, singulier, présent, indicatif",
+     "sens": "croît"
+    },
+    {
+     "forme": "nərəfsaitī",
+     "base": "nərəfs-",
+     "analyse": "3e personne, singulier, présent, indicatif",
+     "sens": "décroît"
+    },
+    {
+     "forme": "ϑβat̰",
+     "base": "ϑβa-",
+     "analyse": "adverbe (Bartholomae) ; ou ablatif de « toi »",
+     "sens": "tantôt ; ou « autre que toi »"
+    },
+    {
+     "forme": "tācīt̰",
+     "base": "ta- + cit̰",
+     "analyse": "accusatif, neutre, pluriel",
+     "sens": "ces choses-là mêmes"
+    },
+    {
+     "forme": "mazdā",
+     "base": "mazdā-",
+     "analyse": "vocatif, masculin, singulier",
+     "sens": "Mazda, Sage"
+    },
+    {
+     "forme": "vasəmī",
+     "base": "vas-",
+     "analyse": "1re personne, singulier, présent, indicatif",
+     "sens": "je veux"
+    },
+    {
+     "forme": "aniiācā",
+     "base": "ainiia- + ca",
+     "analyse": "accusatif, neutre, pluriel",
+     "sens": "et d’autres"
+    },
+    {
+     "forme": "vīduiiē",
+     "base": "vid-",
+     "analyse": "infinitif",
+     "sens": "savoir"
+    },
+    {
+     "forme": "dərətā",
+     "base": "dar-",
+     "analyse": "3e personne, singulier, aoriste, moyen",
+     "sens": "a tenu, a soutenu"
+    },
+    {
+     "forme": "ząmcā",
+     "base": "zam- + ca",
+     "analyse": "accusatif, féminin, singulier",
+     "sens": "et la terre"
+    },
+    {
+     "forme": "adə̄",
+     "base": "adə̄",
+     "analyse": "adverbe",
+     "sens": "en bas"
+    },
+    {
+     "forme": "nabā̊scā",
+     "base": "nabah- + ca",
+     "analyse": "accusatif, neutre, pluriel",
+     "sens": "et l’espace du ciel ; les nues"
+    },
+    {
+     "forme": "auuapastōiš",
+     "base": "auuapasti-",
+     "analyse": "ablatif, féminin, singulier",
+     "sens": "loin de la chute, de tomber"
+    },
+    {
+     "forme": "apō",
+     "base": "ap-",
+     "analyse": "accusatif, féminin, pluriel",
+     "sens": "les eaux"
+    },
+    {
+     "forme": "uruuarā̊scā",
+     "base": "uruuarā- + ca",
+     "analyse": "accusatif, féminin, pluriel",
+     "sens": "et les plantes"
+    },
+    {
+     "forme": "vātāi",
+     "base": "vāta-",
+     "analyse": "datif, masculin, singulier",
+     "sens": "au vent"
+    },
+    {
+     "forme": "duuąnmaibiiascā",
+     "base": "duuąnman- + ca",
+     "analyse": "datif, neutre, pluriel",
+     "sens": "et aux nuages"
+    },
+    {
+     "forme": "yaogət̰",
+     "base": "yuj-",
+     "analyse": "3e personne, singulier, aoriste",
+     "sens": "a attelé"
+    },
+    {
+     "forme": "āsū",
+     "base": "āsu-",
+     "analyse": "accusatif",
+     "sens": "les rapides"
+    },
+    {
+     "forme": "vaŋhə̄uš",
+     "base": "vohu-",
+     "analyse": "génitif, neutre, singulier",
+     "sens": "de la bonne"
+    },
+    {
+     "forme": "dąmiš",
+     "base": "dąmi-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "créateur, fondateur"
+    },
+    {
+     "forme": "manaŋhō",
+     "base": "manah-",
+     "analyse": "génitif, neutre, singulier",
+     "sens": "pensée"
+    },
+    {
+     "forme": "huuāpā̊",
+     "base": "huuāpah-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "bon ouvrier"
+    },
+    {
+     "forme": "raocā̊scā",
+     "base": "raocah- + ca",
+     "analyse": "accusatif, neutre, pluriel",
+     "sens": "et les lumières"
+    },
+    {
+     "forme": "təmā̊scā",
+     "base": "təmah- + ca",
+     "analyse": "accusatif, neutre, pluriel",
+     "sens": "et les ténèbres"
+    },
+    {
+     "forme": "xᵛafnəmcā",
+     "base": "xᵛafna- + ca",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "et le sommeil"
+    },
+    {
+     "forme": "zaēmācā",
+     "base": "zaēman- + ca",
+     "analyse": "accusatif, neutre, singulier",
+     "sens": "et la veille, l’état éveillé"
+    },
+    {
+     "forme": "uṣ̌ā̊",
+     "base": "ušah-",
+     "analyse": "nominatif, féminin, singulier",
+     "sens": "l’aurore"
+    },
+    {
+     "forme": "arə̄m.piϑβā",
+     "base": "arə̄m.piϑβā-",
+     "analyse": "nominatif, féminin, singulier",
+     "sens": "midi"
+    },
+    {
+     "forme": "xṣ̌apācā",
+     "base": "xšapā- + ca",
+     "analyse": "nominatif, féminin, singulier",
+     "sens": "et la nuit"
+    },
+    {
+     "forme": "yā̊",
+     "base": "ya-",
+     "analyse": "nominatif, féminin, pluriel",
+     "sens": "qui"
+    },
+    {
+     "forme": "manaoϑrīš",
+     "base": "manaoϑrī-",
+     "analyse": "nominatif, féminin, pluriel",
+     "sens": "qui font penser, qui rappellent"
+    },
+    {
+     "forme": "cazdōṇghuuaṇtəm",
+     "base": "cazdōŋhuuaṇt-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "l’homme avisé (Bartholomae) ; celui qui désire (Kellens)"
+    },
+    {
+     "forme": "arəϑahiiā",
+     "base": "arəϑa-",
+     "analyse": "génitif, neutre, singulier",
+     "sens": "de sa tâche, de son but"
+    }
+   ],
+   "litterale": "(3) Cela je te le demande, dis-le-moi droit, Seigneur : qui donc est par engendrement le père premier de l’Ordre ? Qui donc a établi le chemin du soleil et des étoiles ? Qui est celui par qui la lune croît, décroît, tantôt ? Ces choses-là, Mazda, je veux les savoir, et d’autres. (4) Cela je te le demande, dis-le-moi droit, Seigneur : qui donc a tenu et la terre en bas et les nues, loin de tomber ? Qui les eaux et les plantes ? Qui au vent et aux nuages a attelé les rapides ? Qui donc est de la bonne pensée, Mazda, le créateur ? (5) Cela je te le demande, dis-le-moi droit, Seigneur : quel bon ouvrier a établi et les lumières et les ténèbres ? Quel bon ouvrier a établi et le sommeil et la veille ? Qui est celui par qui sont l’aurore, midi et la nuit, qui rappellent à l’homme avisé sa tâche ?",
+   "lisible": "Je te le demande, réponds-moi franchement, Seigneur : qui est, à l’origine, le premier père de l’Ordre ? Qui a tracé le chemin du soleil et des étoiles ? Qui fait que la lune grandit puis diminue ? Voilà ce que je veux savoir, Mazda, et d’autres choses encore. Je te le demande, réponds-moi franchement, Seigneur : qui retient la terre en bas et empêche le ciel de tomber ? Qui a fait les eaux et les plantes ? Qui a attelé au vent et aux nuages leurs chevaux rapides ? Qui est le créateur de la bonne pensée, Mazda ? Je te le demande, réponds-moi franchement, Seigneur : quel bon artisan a fait la lumière et les ténèbres ? Quel bon artisan a fait le sommeil et la veille ? Par qui existent l’aurore, midi et la nuit, qui rappellent à l’homme avisé ce qu’il doit faire ?",
+   "choix": [
+    {
+     "mot": "dāt̰",
+     "sens_possibles": "« a établi, a posé » ; « a fait » ; « a séparé » (Kellens, strophe 5)",
+     "retenu": "« a établi »",
+     "raison": "Sens le plus large du verbe. Kellens comprend que l’ouvrier sépare la lumière des ténèbres. Rien ne dit « à partir de rien »."
+    },
+    {
+     "mot": "ϑβat̰",
+     "sens_possibles": "« tantôt » (Bartholomae, Kellens) ; « (autre) que toi » (D. J. Irani)",
+     "retenu": "« tantôt »",
+     "raison": "Bartholomae et Kellens s’accordent. Avec l’autre lecture, la question contiendrait déjà sa réponse : « qui, sinon toi ? » Le sens religieux change, il faut le dire."
+    },
+    {
+     "mot": "aṣ̌a",
+     "sens_possibles": "ordre ; vérité ; justice ; « Agencement » (Kellens)",
+     "retenu": "« l’Ordre »",
+     "raison": "Le contexte parle du ciel et de ses mouvements réguliers."
+    },
+    {
+     "mot": "cazdōŋhuuaṇtəm arəϑahiiā",
+     "sens_possibles": "« l’homme avisé à sa tâche » (Bartholomae) ; « celui qui désire à l’objet de son désir » (Kellens)",
+     "retenu": "« à l’homme avisé sa tâche »",
+     "raison": "Mot rare. Les deux sens sont défendus."
+    },
+    {
+     "mot": "āsū",
+     "sens_possibles": "« les deux rapides » ; « de rapides (chevaux) » ; « la rapidité »",
+     "retenu": "« les rapides », des chevaux",
+     "raison": "Le verbe est « atteler ». Le mot « chevaux » est ajouté dans la version lisible."
+    }
+   ],
+   "comparaison": {
+    "traduction": "J. Kellens, 2008 (cours de 2013) ; J. Darmesteter, 1892",
+    "constat": "nuance",
+    "note": "Même suite de questions. Kellens : « Quel bon ouvrier a séparé la lumière-diurne des ténèbres ? » Darmesteter : « Quel bon artiste a fait la lumière et les ténèbres ? »"
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Mots bien connus pour la plupart, texte stable dans les manuscrits et traducteurs proches. Mais témoin tardif, et quelques mots à deux sens (ϑβat̰, cazdōŋhuuaṇt).",
+   "entrees": [
+    "P-007",
+    "P-010"
+   ],
+   "effet": "Ce texte part du même étonnement que P-007 et P-010 : le chemin régulier des astres, la terre qui ne tombe pas, le retour du jour. Mais il pose des questions, il ne démontre pas. En demandant « qui ? » et non « quoi ? », il suppose déjà quelqu’un. Point à garder : le même « bon ouvrier » établit la lumière et les ténèbres, ce qui s’accorde mal avec un dualisme simple tiré de L-061, et se compare à Isaïe 45, 7 (L-014). Rien n’y annonce la science moderne.",
+   "sources": [
+    "S-2199",
+    "S-2200",
+    "S-2201",
+    "S-2202",
+    "S-2203",
+    "S-2198",
+    "S-2205",
+    "S-2208",
+    "S-2210",
+    "S-2211",
+    "S-457"
+   ]
+  },
+  {
+   "id": "L-063",
+   "reference": "Yasht 19, 89-90 (le sauveur à venir et les morts qui se relèvent)",
+   "tradition": "zoroastrisme",
+   "langue": "avestique récent",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Édition critique de K. F. Geldner (Yasht, p. 256-257), qui s’appuie en particulier sur le manuscrit F1 de Navsari",
+    "type": "edition",
+    "date": "Édition : 1886-1896. F1 : 21 janvier 1591",
+    "methode_date": "F1 : colophon du copiste, lu dans l’introduction de Geldner. Le manuscrit lui-même n’a pas été ouvert.",
+    "acces": "https://archive.org/download/dli.ministry.10011/page/n575_w1600.jpg",
+    "lu": "Les deux strophes, sur les images de l’édition en écriture avestique et dans TITUS. Aucun manuscrit ouvert. Le plus ancien manuscrit de ce Yasht a donc un peu plus de quatre siècles.",
+    "restitue": "Rien n’est mis entre crochets, mais la strophe 90 est abrégée dans plusieurs manuscrits et complétée d’après la strophe 12, qui a le même texte."
+   },
+   "texte": "yat̰ upaŋhacat̰ saoš́iiaṇtąm vərəϑrājanəm / uta aniiā̊scit̰ haxaiiō / yat̰ kərənauuāt̰ fraṣ̌əm ahūm / azarṣ̌əṇtəm amarəṣ̌əṇtəm / afriϑiiaṇtəm apuiiaṇtəm / yauuaējim yauuaēsum / vasō.xṣ̌aϑrəm / yat̰ irista paiti usəhištāt̰ / jasāt̰ juuaiiō amərəxtiš / daϑaite fraṣ̌əm vasna aŋhuš (89) // bun gaēϑā̊ amarṣ̌aṇtīš / yā̊ aṣ̌ahe saŋuhaitīš / ništat̰ paiti druxš nāṣ̌āite / yaδāt̰ aiβicit̰ jaγmat̰ / aṣ̌auuanəm mahrkaϑāi / aom ciϑrəmca stīmca / āϑat̰ca mare nāṣ̌ātaēca / mairiiō aϑa ratuš (90)",
+   "translitteration": "Texte de Geldner, notation simplifiée d’avesta.org : ýat upanghacat saoshyañtãm verethrâjanem uta anyåscit haxayô, ýat kerenavât frashem ahûm azarsheñtem amaresheñtem afrithyañtem apuyañtem ýavaêjim ýavaêsum vasô-xshathrem ýat irista paiti usehishtât jasât jvayô amerextish dathaite frashem vasna anghush, (89) // bun gaêthå amarshañtîsh ýå ashahe sanguhaitîsh, nishtat paiti druxsh nâshâite ýadhât aiwicit jakhmat ashavanem mahrkathâi aom cithremca stîmca âthatca mare nâshâtaêca mairyô atha ratush. (90)",
+   "edition": {
+    "nom": "A. Hintze, Der Zamyād-Yašt, 1994",
+    "difference": "Hintze corrige usəhištāt̰ (« se relèvera ») en usəhištən (« se relèveront »), d’après la strophe 11 où les manuscrits ont le pluriel. Elle coupe aussi ništat̰ en deux mots et lit aratuš à la fin."
+   },
+   "variantes": [
+    {
+     "temoin": "Tous les manuscrits de la strophe 89, contre la strophe 11",
+     "lecture": "verbe au singulier, usəhištāt̰, au lieu du pluriel usəhištən",
+     "effet": "Faute de copie probable. Le sujet « les morts » est au pluriel : le sens ne change pas.",
+     "sources": [
+      "S-2213",
+      "S-2199"
+     ]
+    },
+    {
+     "temoin": "Manuscrits de la strophe 90 (F1, E1 et autres)",
+     "lecture": "mare et marenasataeca, écrits de plusieurs façons",
+     "effet": "La fin de la strophe 90 est abîmée. Kellens la juge « corrompu et incompréhensible », d’après Hintze. Aucun argument ne doit s’appuyer dessus.",
+     "sources": [
+      "S-2213"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "yat̰",
+     "base": "ya- / yat̰",
+     "analyse": "relatif ; conjonction",
+     "sens": "qui ; quand ; pour que"
+    },
+    {
+     "forme": "upaŋhacat̰",
+     "base": "upa-hac-",
+     "analyse": "3e personne, singulier, prétérit employé pour un futur",
+     "sens": "accompagnera, suivra"
+    },
+    {
+     "forme": "saoš́iiaṇtąm",
+     "base": "saošiiaṇt-",
+     "analyse": "génitif, masculin, pluriel, participe futur",
+     "sens": "des Saoshyants, « ceux qui feront prospérer »"
+    },
+    {
+     "forme": "vərəϑrājanəm",
+     "base": "vərəϑrajan-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "le victorieux, qui brise la résistance"
+    },
+    {
+     "forme": "uta",
+     "base": "uta",
+     "analyse": "conjonction",
+     "sens": "et aussi"
+    },
+    {
+     "forme": "aniiā̊scit̰",
+     "base": "ainiia- + cit̰",
+     "analyse": "nominatif, masculin, pluriel, employé pour un accusatif",
+     "sens": "les autres aussi"
+    },
+    {
+     "forme": "haxaiiō",
+     "base": "haxi-",
+     "analyse": "nominatif, masculin, pluriel, employé pour un accusatif",
+     "sens": "compagnons"
+    },
+    {
+     "forme": "kərənauuāt̰",
+     "base": "kar-",
+     "analyse": "3e personne, singulier, présent, subjonctif",
+     "sens": "fasse"
+    },
+    {
+     "forme": "fraṣ̌əm",
+     "base": "fraša-",
+     "analyse": "accusatif, singulier",
+     "sens": "merveilleux, splendide ; « nouveau » chez Darmesteter"
+    },
+    {
+     "forme": "ahūm",
+     "base": "ahu-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "l’existence, la vie, le monde"
+    },
+    {
+     "forme": "azarṣ̌əṇtəm",
+     "base": "a-zarəšaṇt-",
+     "analyse": "accusatif, masculin, singulier, participe",
+     "sens": "qui ne vieillit pas"
+    },
+    {
+     "forme": "amarəṣ̌əṇtəm",
+     "base": "a-marəšaṇt-",
+     "analyse": "accusatif, masculin, singulier, participe",
+     "sens": "qui ne périt pas"
+    },
+    {
+     "forme": "afriϑiiaṇtəm",
+     "base": "a-friϑiiaṇt-",
+     "analyse": "accusatif, masculin, singulier, participe",
+     "sens": "qui ne se décompose pas"
+    },
+    {
+     "forme": "apuiiaṇtəm",
+     "base": "a-puiiaṇt-",
+     "analyse": "accusatif, masculin, singulier, participe",
+     "sens": "qui ne pourrit pas"
+    },
+    {
+     "forme": "yauuaējim",
+     "base": "yauuaē-jī-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "toujours vivant"
+    },
+    {
+     "forme": "yauuaēsum",
+     "base": "yauuaē-sū-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "toujours prospère"
+    },
+    {
+     "forme": "vasō.xṣ̌aϑrəm",
+     "base": "vasō.xšaϑra-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "maître à son gré"
+    },
+    {
+     "forme": "irista",
+     "base": "irista-",
+     "analyse": "nominatif, masculin, pluriel, participe",
+     "sens": "les morts, les trépassés"
+    },
+    {
+     "forme": "paiti",
+     "base": "paiti",
+     "analyse": "préverbe",
+     "sens": "de nouveau, en retour"
+    },
+    {
+     "forme": "usəhištāt̰",
+     "base": "us-stā-",
+     "analyse": "3e personne, singulier dans tous les manuscrits ; pluriel attendu (usəhištən)",
+     "sens": "se relèveront"
+    },
+    {
+     "forme": "jasāt̰",
+     "base": "gam-",
+     "analyse": "3e personne, singulier, présent, subjonctif",
+     "sens": "viendra"
+    },
+    {
+     "forme": "juuaiiō",
+     "base": "juuaiia-",
+     "analyse": "nominatif, masculin, singulier, participe (Hintze) ; ou « vivant » (Bartholomae)",
+     "sens": "celui qui rend vivant"
+    },
+    {
+     "forme": "amərəxtiš",
+     "base": "amərəxti-",
+     "analyse": "nominatif, singulier",
+     "sens": "sans destruction, impérissable ; ou l’absence de destruction"
+    },
+    {
+     "forme": "daϑaite",
+     "base": "dā-",
+     "analyse": "3e personne, singulier, moyen",
+     "sens": "se fera, fera pour soi"
+    },
+    {
+     "forme": "vasna",
+     "base": "vasna-",
+     "analyse": "instrumental, singulier",
+     "sens": "à souhait, selon la volonté"
+    },
+    {
+     "forme": "aŋhuš",
+     "base": "ahu-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "l’existence"
+    },
+    {
+     "forme": "bun",
+     "base": "bū-",
+     "analyse": "3e personne, pluriel, subjonctif",
+     "sens": "seront"
+    },
+    {
+     "forme": "gaēϑā̊",
+     "base": "gaēϑā-",
+     "analyse": "nominatif, féminin, pluriel",
+     "sens": "les êtres vivants, le monde vivant"
+    },
+    {
+     "forme": "amarṣ̌aṇtīš",
+     "base": "a-marəšaṇt-",
+     "analyse": "nominatif, féminin, pluriel",
+     "sens": "impérissables"
+    },
+    {
+     "forme": "yā̊",
+     "base": "ya-",
+     "analyse": "nominatif, féminin, pluriel",
+     "sens": "qui"
+    },
+    {
+     "forme": "aṣ̌ahe",
+     "base": "aṣ̌a-",
+     "analyse": "génitif, neutre, singulier",
+     "sens": "de l’Ordre, de la vérité"
+    },
+    {
+     "forme": "saŋuhaitīš",
+     "base": "saŋvhaṇt-",
+     "analyse": "nominatif, féminin, pluriel",
+     "sens": "qui se suivent en lignée continue"
+    },
+    {
+     "forme": "ništat̰",
+     "base": "niš + tat̰",
+     "analyse": "préverbe et adverbe, écrits en un seul mot",
+     "sens": "dehors, là-bas"
+    },
+    {
+     "forme": "druxš",
+     "base": "druj-",
+     "analyse": "nominatif, féminin, singulier",
+     "sens": "le Mensonge"
+    },
+    {
+     "forme": "nāṣ̌āite",
+     "base": "nas-",
+     "analyse": "3e personne, singulier, subjonctif, moyen",
+     "sens": "sera emporté"
+    },
+    {
+     "forme": "yaδāt̰",
+     "base": "yaδāt̰",
+     "analyse": "adverbe",
+     "sens": "d’où"
+    },
+    {
+     "forme": "jaγmat̰",
+     "base": "gam-",
+     "analyse": "3e personne, singulier, parfait passé",
+     "sens": "était venu"
+    },
+    {
+     "forme": "aṣ̌auuanəm",
+     "base": "aṣ̌auuan-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "le juste"
+    },
+    {
+     "forme": "mahrkaϑāi",
+     "base": "mahrkaϑa-",
+     "analyse": "datif, singulier",
+     "sens": "pour la destruction"
+    },
+    {
+     "forme": "aom",
+     "base": "auua-",
+     "analyse": "accusatif, masculin, singulier",
+     "sens": "lui"
+    },
+    {
+     "forme": "ciϑrəmca",
+     "base": "ciϑra- + ca",
+     "analyse": "accusatif, neutre, singulier",
+     "sens": "et sa descendance"
+    },
+    {
+     "forme": "stīmca",
+     "base": "sti- + ca",
+     "analyse": "accusatif, singulier",
+     "sens": "et son existence"
+    },
+    {
+     "forme": "āϑat̰ca … mare",
+     "base": "mots incertains",
+     "analyse": "texte abîmé",
+     "sens": "« et la Scélérate prendra peur » (Hintze)"
+    },
+    {
+     "forme": "nāṣ̌ātaēca",
+     "base": "nas-",
+     "analyse": "3e personne, singulier, subjonctif, moyen",
+     "sens": "et périra"
+    },
+    {
+     "forme": "mairiiō",
+     "base": "mairiia-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "le Scélérat"
+    },
+    {
+     "forme": "aϑa",
+     "base": "aϑa",
+     "analyse": "adverbe",
+     "sens": "ainsi"
+    },
+    {
+     "forme": "ratuš",
+     "base": "ratu-",
+     "analyse": "nominatif, masculin, singulier",
+     "sens": "le juge, la règle ; Hintze lit aratuš, « sans règle »"
+    }
+   ],
+   "litterale": "(89) … (la Gloire) qui accompagnera le victorieux parmi les Saoshyants, et aussi ses autres compagnons, pour qu’il fasse l’existence merveilleuse, qui ne vieillit pas, qui ne périt pas, qui ne se décompose pas, qui ne pourrit pas, toujours vivante, toujours prospère, maîtresse à son gré. Quand les morts se relèveront, viendra celui qui rend vivant, l’impérissable ; elle se fera merveilleuse, à souhait, l’existence. (90) Impérissables seront les êtres vivants, ceux de l’Ordre, qui se suivent en lignée. Dehors, là-bas, le Mensonge sera emporté, d’où il était venu pour la destruction du juste, de lui, de sa descendance et de son existence. Et [la Scélérate prendra peur ?] et périra le Scélérat, [telle est la règle ?].",
+   "lisible": "Cette Gloire accompagnera le plus victorieux des sauveurs et ses compagnons, pour qu’il rende le monde merveilleux : un monde qui ne vieillit pas, ne périt pas, ne se décompose pas, ne pourrit pas, toujours vivant, toujours prospère, libre. Alors les morts se relèveront, celui qui rend la vie viendra, impérissable, et l’existence deviendra merveilleuse, comme on le souhaite. Les êtres qui appartiennent à l’Ordre, de génération en génération, ne périront plus. Le Mensonge sera renvoyé là d’où il était venu pour détruire le juste, sa descendance et sa vie. Le Scélérat périra. (La fin de la strophe est abîmée.)",
+   "choix": [
+    {
+     "mot": "irista paiti usəhištāt̰",
+     "sens_possibles": "« les morts se relèveront »",
+     "retenu": "« les morts se relèveront »",
+     "raison": "Irista veut dire « trépassés », us-stā « se lever debout », paiti « de nouveau ». Tous les traducteurs lus sont d’accord. Le corps n’est pas nommé, mais « se lever » et « ne pas pourrir » y font penser."
+    },
+    {
+     "mot": "juuaiiō amərəxtiš",
+     "sens_possibles": "« viendra l’Impérissable qui rend vivant » (Hintze) ; « viendra le vivant, intact » (Bartholomae) ; « l’immortalité viendra aux vivants » (Darmesteter)",
+     "retenu": "le premier",
+     "raison": "Presque tous les manuscrits écrivent juuaiiō, trois syllabes, ce qui convient au vers et au sens « faire vivre »."
+    },
+    {
+     "mot": "saošiiaṇt",
+     "sens_possibles": "« celui qui fera prospérer » ; « sauveur » ; « vainqueur » (Hintze)",
+     "retenu": "« sauveur » en version lisible, « Saoshyant » mot à mot",
+     "raison": "Participe futur d’un verbe « rendre fort, faire prospérer ». « Sauveur » est l’usage, avec un sens discuté (S-556). Le mot est ici au pluriel : ils sont plusieurs."
+    },
+    {
+     "mot": "frašəm",
+     "sens_possibles": "« merveilleux, splendide » ; « neuf, renouvelé »",
+     "retenu": "« merveilleux »",
+     "raison": "Hintze établit le sens « splendide ». « Renouvelé » vient de Darmesteter et suppose une autre origine du mot."
+    }
+   ],
+   "comparaison": {
+    "traduction": "A. Hintze, 1994 ; J. Darmesteter, 1892",
+    "constat": "nuance",
+    "note": "Hintze : « Wenn die Toten auferstehen werden, wird lebendig machend der Unvergängliche kommen ». Darmesteter : « les morts se relèveront », mais « un monde nouveau » et « l’immortalité viendra aux vivants »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "La strophe 89 est claire et confirmée par les strophes 11, 19 et 23 du même Yasht. La strophe 90 est abîmée à la fin : pour elle seule, la confiance est faible. Manuscrit de base de 1591.",
+   "entrees": [
+    "O-127"
+   ],
+   "effet": "Le texte annonce bien un sauveur futur et des morts qui se relèvent. Mais, dans ce passage, ce sauveur ne meurt pas, ne ressuscite pas et ne porte pas les fautes des autres : il ne soutient pas l’idée que le récit de Jésus serait une copie (O-127). Pour savoir si l’Iran a influencé l’idée juive de résurrection, ce passage ne suffit pas : le plus ancien manuscrit est de 1591, la date de composition est une estimation, et une ressemblance ne dit pas qui a emprunté à qui.",
+   "sources": [
+    "S-2199",
+    "S-2200",
+    "S-2201",
+    "S-2213",
+    "S-2212",
+    "S-457",
+    "S-556"
+   ]
+  },
+  {
+   "id": "L-064",
+   "reference": "Ashem Vohu (Yasna 27, 14)",
+   "tradition": "zoroastrisme",
+   "langue": "avestique ancien, noté en écriture sogdienne",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "British Library, Or. 8212/84 (Ch. 00289), feuille de papier trouvée à Dunhuang, lignes 1-2",
+    "type": "manuscrit",
+    "date": "vers le IXe siècle (British Library) ou le Xe siècle (Cantera)",
+    "methode_date": "Estimation des spécialistes, sans date écrite ; la base Invisible East note « date inconnue ». C’est le plus ancien témoin écrit d’un texte avestique : au moins 300 ans avant les autres copies, selon Sims-Williams.",
+    "acces": "https://commons.wikimedia.org/wiki/File:0-Or-8212-84-R-1-Recto-0-0.jpg",
+    "lu": "Deux lignes. Sur l’image, je vois quatre groupes de lettres à la ligne 1 et trois à la ligne 2, dans l’ordre de la translittération publiée. Je n’ai pas refait la lecture des lettres : le texte donné est celui de N. Sims-Williams, repris par B. Ashurov.",
+    "restitue": "Le début de la ligne 1 est déchiré : le premier mot, sauf son m final, est restitué par Sims-Williams. Quelques lettres du milieu, sautées par le copiste, le sont aussi. Le découpage des mots de la copie, dans le mot à mot, est approximatif."
+   },
+   "texte": "(1) […]mwxšt myšt’y wšt’y wšt’y / (2) ’štwxm’y twrt’y ’xwšt’yrtm",
+   "translitteration": "Forme avestique reçue, à laquelle ces deux lignes correspondent (Yasna 27, 14, TITUS) : aṣ̌əm vohū vahištəm astī / uštā astī uštā ahmāi / hiiat̰ aṣ̌āi vahištāi aṣ̌əm",
+   "edition": {
+    "nom": "Yasna 27, 14, édition Geldner, p. 98",
+    "difference": "Mêmes mots dans le même ordre. Le copiste sogdien coupe mal les mots, ce qui montre qu’il ne comprenait plus la langue, et il écrit « rt » là où l’Avesta écrit « ṣ̌ » (rtm pour aṣ̌əm). Aucune différence de sens connue."
+   },
+   "variantes": [
+    {
+     "temoin": "J2 (janvier 1323) et K5 (novembre 1323)",
+     "lecture": "la prière complète, à Yasna 27, 14, selon l’apparat de Geldner ; ailleurs ces copies n’écrivent que « aṣ̌əm vohū vahištəm astī » et abrègent le reste (J2, folios 110 verso et 112 recto)",
+     "effet": "Plus anciens témoins en écriture avestique. Même texte.",
+     "sources": [
+      "S-2199",
+      "S-2195"
+     ]
+    },
+    {
+     "temoin": "Translittération de A. Cantera, 2022",
+     "lecture": "[wrt]m au lieu de [’rt]m au début, et les groupes coupés autrement",
+     "effet": "Le début est perdu dans les deux cas : aucun effet sur le sens.",
+     "sources": [
+      "S-2217"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "aṣ̌əm (copie : […]m)",
+     "base": "aṣ̌a- (sogdien rtm)",
+     "analyse": "nominatif, neutre, singulier",
+     "sens": "l’Ordre, la vérité, la justice"
+    },
+    {
+     "forme": "vohū (copie : wx)",
+     "base": "vohu-",
+     "analyse": "nominatif, neutre, singulier : adjectif « bon » ou nom « bien »",
+     "sens": "bon ; le bien"
+    },
+    {
+     "forme": "vahištəm (copie : …št m…)",
+     "base": "vahišta-",
+     "analyse": "nominatif, neutre, singulier, superlatif",
+     "sens": "le meilleur"
+    },
+    {
+     "forme": "astī (copie : …yšt’y)",
+     "base": "ah-",
+     "analyse": "3e personne, singulier, présent, indicatif",
+     "sens": "est"
+    },
+    {
+     "forme": "uštā (copie : wšt’…)",
+     "base": "uštā ; de ušti- « souhait » ou ušta- « souhaité »",
+     "analyse": "forme discutée : locatif, instrumental ou pluriel neutre",
+     "sens": "à souhait ; bonheur, choses souhaitées"
+    },
+    {
+     "forme": "ahmāi (copie : …xm’…)",
+     "base": "a-",
+     "analyse": "datif, masculin ou neutre, singulier",
+     "sens": "à lui, pour celui-ci"
+    },
+    {
+     "forme": "hiiat̰ (copie : …y t…, à cheval sur deux groupes)",
+     "base": "hiiat̰",
+     "analyse": "relatif ou conjonction",
+     "sens": "que, quand ; qui"
+    },
+    {
+     "forme": "aṣ̌āi (copie : …wrt’y)",
+     "base": "aṣ̌a-",
+     "analyse": "datif, neutre, singulier",
+     "sens": "pour l’Ordre"
+    },
+    {
+     "forme": "vahištāi (copie : ’xwšt’y)",
+     "base": "vahišta-",
+     "analyse": "datif, neutre, singulier, superlatif",
+     "sens": "le meilleur, au datif"
+    },
+    {
+     "forme": "aṣ̌əm (à la fin ; copie : …rtm)",
+     "base": "aṣ̌a-",
+     "analyse": "nominatif ou accusatif, neutre, singulier",
+     "sens": "l’Ordre"
+    }
+   ],
+   "litterale": "L’Ordre est bon, il est le meilleur (ou : l’Ordre est le meilleur bien). À souhait il est, à souhait pour celui-ci, que l’Ordre (soit) pour l’Ordre le meilleur.",
+   "lisible": "L’Ordre vrai est le plus grand des biens. Il est un bonheur, un bonheur pour celui dont la vérité sert la vérité la meilleure. (La fin peut se comprendre autrement.)",
+   "choix": [
+    {
+     "mot": "aṣ̌a",
+     "sens_possibles": "ordre ; vérité ; justice ; « sainteté » (Darmesteter)",
+     "retenu": "« l’Ordre vrai »",
+     "raison": "Aucun mot français ne suffit. La copie de Dunhuang écrit rtm, avec le r et le t que l’on retrouve dans le védique ṛta, « ordre, vérité ». « Sainteté » est trop chrétien."
+    },
+    {
+     "mot": "vohū",
+     "sens_possibles": "« bon », adjectif ; « bien, possession », nom",
+     "retenu": "laissé ouvert",
+     "raison": "La grammaire permet les deux : « l’Ordre est bon, il est le meilleur » ou « l’Ordre est le meilleur bien »."
+    },
+    {
+     "mot": "uštā",
+     "sens_possibles": "« à souhait, selon le désir » ; « choses souhaitées » ; « bonheur »",
+     "retenu": "« à souhait », puis « bonheur »",
+     "raison": "Mot de la famille de « vouloir ». Sa forme grammaticale est discutée."
+    },
+    {
+     "mot": "hiiat̰ aṣ̌āi vahištāi aṣ̌əm",
+     "sens_possibles": "« que l’Ordre soit pour l’Ordre le meilleur » ; « celui qui est saint de la sainteté suprême » (Darmesteter) ; « la vérité est pour celui qui représente la meilleure vérité » (Humbach et Ichaporia, cités par Wikipédia)",
+     "retenu": "le premier, sans certitude",
+     "raison": "La phrase n’a pas de verbe. Aucune traduction ne fait l’accord des spécialistes."
+    }
+   ],
+   "comparaison": {
+    "traduction": "J. Darmesteter, 1892 (Hâ 20)",
+    "constat": "nuance",
+    "note": "Darmesteter : « La sainteté est le bien suprême, et c’est aussi le bonheur. » Première phrase de même sens, avec « sainteté » pour aṣ̌a. La fin diffère : « Bonheur à celui qui est saint de la sainteté suprême »."
+   },
+   "confiance": "faible",
+   "raison_confiance": "Le témoin est ancien et son texte bien identifié, mais lu ici d’après une translittération publiée. La première phrase est sûre pour l’essentiel ; la seconde moitié n’a pas de traduction acceptée par tous.",
+   "entrees": [
+    "O-161",
+    "O-163"
+   ],
+   "effet": "Effet faible. La prière dit que l’ordre vrai est lui-même le bien, sans parler de récompense ni de punition : c’est un petit contre-exemple à « la religion ramène la morale à la carotte et au bâton » (O-163). Pour O-161, elle place le bien dans aṣ̌a et ne nomme aucun dieu qui le déciderait. Mais la seconde phrase est trop incertaine pour bâtir dessus. L’intérêt principal est ailleurs : cette copie montre que les mêmes mots ont voyagé jusqu’en Chine avec une autre prononciation, donc que la récitation gardait bien les mots et moins bien les sons.",
+   "sources": [
+    "S-2214",
+    "S-2215",
+    "S-2216",
+    "S-2217",
+    "S-2200",
+    "S-2199",
+    "S-2195",
+    "S-2211",
+    "S-2218",
+    "S-459",
+    "S-457"
+   ]
+  }
+ ],
+ "sources": []
+}

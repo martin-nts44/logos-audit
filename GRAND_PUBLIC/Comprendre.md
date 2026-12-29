@@ -16,9 +16,10 @@ On peut par contre tester des affirmations plus précises. « Prier à distance 
 
 ## Ce que nous avons fait
 
-1. Des IA ont écrit 225 arguments sous leur forme **la plus forte** : 175 contre Dieu, 50 pour.
+1. Des IA ont écrit 255 arguments sous leur forme **la plus forte** : 190 contre Dieu, 65 pour.
 2. Pour chacun, elles ont cherché la meilleure réponse, puis la meilleure réplique à cette réponse.
-3. Deux juges IA ont noté chaque argument, sans connaître l'avis de l'auteur ni celui de l'autre juge.
+3. Deux juges IA, Claude et Codex, ont noté chaque argument, sans connaître l'avis de l'auteur ni celui de l'autre juge.
+4. Pour 77 arguments encore ouverts, une IA a cherché l'erreur décisive et une autre a défendu l'argument, puis les juges ont noté de nouveau. [Résultat](../01_Epistemologie_et_Limites/Dossier_Dieu/Revisions_des_Arguments.md) : 38 verdicts ont changé, 39 ont résisté.
 
 | Verdict | Ce que ça veut dire |
 | :--- | :--- |
@@ -31,8 +32,8 @@ On peut par contre tester des affirmations plus précises. « Prier à distance 
 
 | | Réfuté | Affaibli | Ouvert | Tient | Juges en désaccord | Total |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Objections **contre** Dieu | 10 | 66 | 47 | 47 | 5 | 175 |
-| Arguments **pour** Dieu | 10 | 24 | 16 | 0 | 0 | 50 |
+| Objections **contre** Dieu | 10 | 94 | 28 | 55 | 3 | 190 |
+| Arguments **pour** Dieu | 10 | 45 | 8 | 2 | 0 | 65 |
 
 <!-- fin du bilan -->
 
@@ -41,7 +42,7 @@ On peut par contre tester des affirmations plus précises. « Prier à distance 
 - « Jésus est une copie d'Horus ou de Mithra » : [faux](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Nouveau_Testament.md#o-127-jésus-serait-une-copie-dhorus-de-mithra-ou-dosiris), les ressemblances annoncées ne sont pas dans les textes anciens.
 - « Le concile de Nicée a inventé la divinité de Jésus et choisi la Bible » : [faux](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Nouveau_Testament.md#o-142-constantin-et-nicée-auraient-inventé-la-divinité-de-jésus-et-choisi-la-bible).
 - « La religion cause la plupart des guerres » : [faux](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Morale_et_Methode.md#o-166-la-religion-est-la-cause-de-la-plupart-des-guerres) pour l'histoire prise en entier.
-- « Un code secret dans la Bible annonce l'avenir » : [faux](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Scientifiques_et_Historiques.md#p-040-un-code-caché-dans-la-genèse-annonce-lavenir).
+- « Un code secret dans la Bible annonce l'avenir » : [non démontré](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Scientifiques_et_Historiques.md#p-040-un-code-caché-dans-la-genèse-annonce-lavenir).
 - « Huit prophéties accomplies, une chance sur 10^17 » : [le calcul](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Scientifiques_et_Historiques.md#p-039-huit-prophéties-accomplies--une-chance-sur-1017) multiplie des avis d'étudiants.
 - « La physique quantique prouve qu'un esprit crée le monde » : [contresens](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Scientifiques_et_Historiques.md#p-032-la-mécanique-quantique-prouve-quun-esprit-crée-la-réalité).
 - Gödel sert souvent d'arme aux deux camps. Il ne prouve [ni Dieu](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Philosophiques.md#p-025-le-théorème-dincomplétude-prouverait-dieu), [ni l'impossibilité d'un Dieu qui sait tout](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Coherence_et_Logique.md#o-058-gödel-aurait-prouvé-quon-ne-peut-pas-tout-savoir).
@@ -66,7 +67,7 @@ Cela ne dit **rien contre la Trinité**. Seule cette démonstration est en cause
 
 **Êtes-vous croyants ou athées ?** Peu importe pour la méthode : la même échelle sert dans les deux sens, et ce qui résiste reste écrit, même si cela déplaît. Le projet est né du souhait de vérifier les preuves de Dieu et de répondre aux objections.
 
-**Il y a beaucoup d'objections qui tiennent et aucun argument pour. Dieu a perdu ?** Non. Les objections visent souvent une petite cible, facile à toucher. Les arguments pour visent la plus grosse : « Dieu existe ». Comparer les deux nombres n'a pas de sens.
+**Il y a beaucoup d'objections qui tiennent et presque aucun argument pour. Dieu a perdu ?** Non. Les objections visent souvent une petite cible, facile à toucher. Les arguments pour visent la plus grosse : « Dieu existe ». Comparer les deux nombres n'a pas de sens.
 
 **Une IA peut-elle se tromper ou inventer ?** Oui. C'est pourquoi chaque source indique ce qui a été réellement lu, et pourquoi les preuves logiques passent par un logiciel de vérification. Les juges ont d'ailleurs signalé des erreurs de fait dans une dizaine d'entrées ; elles ont été corrigées et [la liste est publiée](../01_Epistemologie_et_Limites/Dossier_Dieu/Dossier_Dieu_Bilan.md).
 

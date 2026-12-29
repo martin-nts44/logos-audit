@@ -1,0 +1,80 @@
+---
+/* Les quatre verdicts, dessinés comme un seul trait : cassé, effrité, interrompu, entier. */
+import { verdicts } from '../lib/textes/fr.pages';
+const ordre = ['refute', 'affaibli', 'ouvert', 'tient'] as const;
+const traits = {
+  refute: 'M0 6H46L54 20H100',
+  affaibli: 'M0 13H40M46 13H62M68 13H79M85 13H91M96 13H100',
+  ouvert: 'M0 13H42M58 13H100',
+  tient: 'M0 13H100',
+};
+---
+
+<dl class="echelle">
+  {
+    ordre.map((v) => (
+      <div>
+        <dt>
+          <svg viewBox="0 0 100 26" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            {v === 'refute' ? (
+              <path d="M0 6H47M53 20H100" vector-effect="non-scaling-stroke" />
+            ) : (
+              <path d={traits[v]} vector-effect="non-scaling-stroke" />
+            )}
+          </svg>
+          {verdicts[v].nom}
+        </dt>
+        <dd>{verdicts[v].court}</dd>
+      </div>
+    ))
+  }
+</dl>
+
+<style>
+  .echelle {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--e5);
+  }
+  svg {
+    width: 100%;
+    height: 1.625rem;
+    stroke: var(--lien);
+    stroke-width: 4;
+    fill: none;
+    margin-block-end: var(--e3);
+  }
+  dt {
+    font-size: var(--t-h3);
+    line-height: 1.2;
+  }
+  dd {
+    margin: var(--e1) 0 0;
+    font-family: var(--sans);
+    font-size: var(--t-ui);
+    font-weight: 450;
+    line-height: 1.4;
+    color: var(--encre-douce);
+  }
+  @media (max-width: 52rem) {
+    .echelle {
+      grid-template-columns: 1fr;
+      gap: var(--e4);
+    }
+    .echelle > div {
+      display: grid;
+      grid-template-columns: 4.5rem 1fr;
+      column-gap: var(--e4);
+    }
+    dt {
+      display: contents;
+    }
+    svg {
+      margin-block: 0.15rem 0;
+      grid-row: 1 / 3;
+    }
+    dd {
+      grid-column: 2;
+    }
+  }
+</style>

@@ -1,0 +1,3914 @@
+{
+ "groupe": "grec",
+ "traducteur": "claude-opus-5-6 (Claude Opus 5.6, Anthropic), traducteur A",
+ "passages": [
+  {
+   "id": "L-019",
+   "reference": "Matthieu 1,23",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex Vaticanus (B, 03), Vat. gr. 1209, page 1236, colonne 1",
+    "type": "manuscrit",
+    "date": "IVe siècle (325-349 selon le CNTR)",
+    "methode_date": "Forme de l’écriture et du livre seulement. Aucune date écrite n’est signalée dans les notices ouvertes. Le Codex Sinaiticus est du même siècle : on ne peut pas dire lequel des deux est le plus ancien. Le Vaticanus est pris ici parce que ses images sont accessibles ; le site du Sinaiticus ne répondait pas.",
+    "acces": "https://digi.vatlib.it/view/MSS_Vat.gr.1209/1240",
+    "lu": "Tout le verset, sur la photo et sur la transcription du CNTR. Des petits signes dans la marge marquent une citation. Une main bien plus tardive (IXe-Xe siècle selon le CNTR) a repassé l’encre et ajouté les accents.",
+    "restitue": "rien"
+   },
+   "texte": "ιδου η παρθενος εν γαστρι εξει και τεξεται υιον και καλεσουσιν το ονομα αυτου εμμανουηλ ο εστιν μεθερμηνευομενον μεθ ημων ο θ̅ς̅",
+   "translitteration": "idou hē parthenos en gastri hexei kai texetai huion kai kalesousin to onoma autou Emmanouēl ho estin methermēneuomenon meth hēmōn ho theos",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "aucune qui change le sens"
+   },
+   "variantes": [
+    {
+     "temoin": "P1 (P. Oxy. 2), IIIe siècle par l’écriture, plus vieux morceau de ce verset",
+     "lecture": "Il ne reste que les premières lettres de « se traduit » (με[θερμηνευόμενον]).",
+     "effet": "Le mot « vierge » y est perdu : ce papyrus ne prouve rien sur lui.",
+     "sources": [
+      "S-2219",
+      "S-2220"
+     ]
+    },
+    {
+     "temoin": "Codex Bezae (D, 05), vers 400",
+     "lecture": "καλεσεις, « tu appelleras »",
+     "effet": "C’est la forme de la Septante en Isaïe 7,14. Le sens d’ensemble ne bouge pas.",
+     "sources": [
+      "S-2219",
+      "S-2234"
+     ]
+    },
+    {
+     "temoin": "Codex Sinaiticus (01), première main",
+     "lecture": "τεξετε pour τεξεται, et « son » (nom) oublié ; corrigé",
+     "effet": "Fautes de copie, sans effet.",
+     "sources": [
+      "S-2219"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ἰδοὺ",
+     "base": "ἰδού",
+     "analyse": "particule",
+     "sens": "voici"
+    },
+    {
+     "forme": "ἡ",
+     "base": "ὁ",
+     "analyse": "article, nominatif singulier féminin",
+     "sens": "la (article)"
+    },
+    {
+     "forme": "παρθένος",
+     "base": "παρθένος",
+     "analyse": "nom, nominatif singulier féminin",
+     "sens": "jeune fille non mariée ; vierge, selon le contexte"
+    },
+    {
+     "forme": "ἐν",
+     "base": "ἐν",
+     "analyse": "préposition",
+     "sens": "dans"
+    },
+    {
+     "forme": "γαστρὶ",
+     "base": "γαστήρ",
+     "analyse": "nom, datif singulier féminin",
+     "sens": "ventre"
+    },
+    {
+     "forme": "ἕξει",
+     "base": "ἔχω",
+     "analyse": "verbe, 3e personne du singulier, futur actif indicatif",
+     "sens": "aura (« avoir dans le ventre » : être enceinte)"
+    },
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "τέξεται",
+     "base": "τίκτω",
+     "analyse": "verbe, 3e personne du singulier, futur moyen indicatif",
+     "sens": "enfantera"
+    },
+    {
+     "forme": "υἱὸν",
+     "base": "υἱός",
+     "analyse": "nom, accusatif singulier masculin",
+     "sens": "un fils"
+    },
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "καλέσουσιν",
+     "base": "καλέω",
+     "analyse": "verbe, 3e personne du pluriel, futur actif indicatif",
+     "sens": "ils appelleront, on appellera"
+    },
+    {
+     "forme": "τὸ",
+     "base": "ὁ",
+     "analyse": "article, accusatif singulier neutre",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "ὄνομα",
+     "base": "ὄνομα",
+     "analyse": "nom, accusatif singulier neutre",
+     "sens": "nom"
+    },
+    {
+     "forme": "αὐτοῦ",
+     "base": "αὐτός",
+     "analyse": "pronom personnel, génitif singulier masculin",
+     "sens": "de lui"
+    },
+    {
+     "forme": "Ἐμμανουὴλ",
+     "base": "Ἐμμανουήλ",
+     "analyse": "nom, accusatif singulier masculin",
+     "sens": "Emmanuel, nom hébreu écrit en grec"
+    },
+    {
+     "forme": "ὅ",
+     "base": "ὅς",
+     "analyse": "pronom relatif, nominatif singulier neutre",
+     "sens": "ce qui"
+    },
+    {
+     "forme": "ἐστιν",
+     "base": "εἰμί",
+     "analyse": "verbe, 3e personne du singulier, présent actif indicatif",
+     "sens": "est"
+    },
+    {
+     "forme": "μεθερμηνευόμενον",
+     "base": "μεθερμηνεύω",
+     "analyse": "verbe, participe présent passif, nominatif singulier neutre",
+     "sens": "traduit"
+    },
+    {
+     "forme": "μεθ",
+     "base": "μετά",
+     "analyse": "préposition",
+     "sens": "avec"
+    },
+    {
+     "forme": "ἡμῶν",
+     "base": "ἐγώ",
+     "analyse": "pronom personnel, génitif pluriel",
+     "sens": "nous"
+    },
+    {
+     "forme": "ὁ",
+     "base": "ὁ",
+     "analyse": "article, nominatif singulier masculin",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "θεός",
+     "base": "θεός",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "Dieu"
+    }
+   ],
+   "litterale": "Voici, la vierge aura dans [le] ventre et enfantera un fils, et ils appelleront son nom Emmanouèl, ce qui est, traduit : avec nous le Dieu.",
+   "lisible": "Voici : la vierge sera enceinte et mettra au monde un fils, et on l’appellera Emmanuel, ce qui se traduit : Dieu avec nous.",
+   "choix": [
+    {
+     "mot": "παρθένος",
+     "sens_possibles": "jeune fille à marier ; vierge ; plus rarement, femme non mariée qui n’est plus vierge (dictionnaire LSJ)",
+     "retenu": "vierge",
+     "raison": "Le mot seul ne suffit pas à le prouver. Le contexte de Matthieu le dit : Marie est enceinte « avant qu’ils aient habité ensemble » (1,18), et Joseph « ne la connaissait pas » (1,25). Ce choix vaut pour Matthieu, pas pour l’hébreu d’Isaïe."
+    },
+    {
+     "mot": "καλέσουσιν",
+     "sens_possibles": "ils appelleront ; on appellera",
+     "retenu": "on l’appellera",
+     "raison": "Aucun sujet précis n’est nommé. La Septante a « tu appelleras » : Matthieu, ou le texte qu’il suit, a changé la personne."
+    },
+    {
+     "mot": "μεθ’ ἡμῶν ὁ θεός",
+     "sens_possibles": "Dieu avec nous ; Dieu est avec nous",
+     "retenu": "Dieu avec nous",
+     "raison": "Il n’y a pas de verbe. Le nom peut dire que Dieu aide son peuple, sans dire que l’enfant est Dieu : la phrase reste ouverte."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "accord",
+    "note": "La NET a « The virgin will conceive ». Même sens. Sa note dit qu’on ignore si Matthieu suit l’hébreu ou la Septante."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "Texte lu en entier sur une photo du IVe siècle. Tous les témoins comparés ont le mot « parthenos » là où le verset est conservé. Le contexte fixe le sens.",
+   "entrees": [
+    "O-117",
+    "O-130"
+   ],
+   "effet": "Dans un sens : le reproche « Matthieu a mal traduit » ne tient pas tel quel. Son mot grec est déjà celui de la Septante, et rien n’indique une retouche dans les copies. Dans l’autre : le mot grec ne prouve pas la virginité à lui seul, car il désigne d’abord une jeune fille ; la Septante l’emploie encore pour Dina après son viol. Matthieu change aussi « tu appelleras » en « on appellera ». Le débat se joue donc sur l’hébreu d’Isaïe (L-013) et sur le contexte, pas sur le grec de Matthieu.",
+   "sources": [
+    "S-2221",
+    "S-2219",
+    "S-2220",
+    "S-2230",
+    "S-066",
+    "S-2232",
+    "S-2231",
+    "S-2234",
+    "S-296",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-020",
+   "reference": "Matthieu 27,51-53",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex Vaticanus (B, 03), Vat. gr. 1209, pages 1275 (colonne 3) et 1276 (colonne 1)",
+    "type": "manuscrit",
+    "date": "IVe siècle (325-349 selon le CNTR)",
+    "methode_date": "Forme de l’écriture et du livre seulement. Aucune date écrite n’est signalée dans les notices ouvertes. Le Codex Sinaiticus est du même siècle : on ne peut pas dire lequel des deux est le plus ancien. Le Vaticanus est pris ici parce que ses images sont accessibles ; le site du Sinaiticus ne répondait pas.",
+    "acces": "https://digi.vatlib.it/view/MSS_Vat.gr.1209/1279 ; https://digi.vatlib.it/view/MSS_Vat.gr.1209/1280",
+    "lu": "Tout le passage, sur les photos et sur la transcription du CNTR. La barre oblique sépare les versets. Une main bien plus tardive (IXe-Xe siècle selon le CNTR) a repassé l’encre et ajouté les accents.",
+    "restitue": "rien"
+   },
+   "texte": "και ιδου το καταπετασμα του ναου εσχισθη απ ανωθεν εως κατω εις δυο και η γη εσεισθη και αι πετραι εσχισθησαν / και τα μνημεια ανεωχθησαν και πολλα σωματα των κεκοιμημενων αγιων ηγερθησαν / και εξελθοντες εκ των μνημειων μετα την εγερσιν αυτου εισηλθον εις την αγιαν πολιν και ενεφανισθησαν πολλοις",
+   "translitteration": "kai idou to katapetasma tou naou eschisthē ap anōthen heōs katō eis dyo kai hē gē eseisthē kai hai petrai eschisthēsan / kai ta mnēmeia aneōichthēsan kai polla sōmata tōn kekoimēmenōn hagiōn ēgerthēsan / kai exelthontes ek tōn mnēmeiōn meta tēn egersin autou eisēlthon eis tēn hagian polin kai enephanisthēsan pollois",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "aucune : mêmes mots, dans le même ordre"
+   },
+   "variantes": [
+    {
+     "temoin": "Codex Sinaiticus (01), IVe siècle",
+     "lecture": "Il manque « et les tombeaux furent ouverts », puis « ils entrèrent » et « et » : « après son réveil, dans la sainte ville, se montrèrent à beaucoup ».",
+     "effet": "Les morts se réveillent quand même. Le premier oubli s’explique bien par une ligne sautée : deux verbes voisins finissent de la même façon (-θησαν).",
+     "sources": [
+      "S-2219"
+     ]
+    },
+    {
+     "temoin": "Codex Bezae (D, 05), vers 400",
+     "lecture": "εφανησαν, « ils apparurent », et ηλθον, « ils vinrent »",
+     "effet": "Presque le même sens. Le verbe d’apparition est plus courant.",
+     "sources": [
+      "S-2219"
+     ]
+    },
+    {
+     "temoin": "Origène, IIIe siècle, d’après le CNTR",
+     "lecture": "« beaucoup de corps des saints endormis se réveilla » et « entrèrent dans la sainte ville » (copies abîmées)",
+     "effet": "Le passage était déjà lu au IIIe siècle, avant nos grands manuscrits.",
+     "sources": [
+      "S-2219"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ἰδοὺ",
+     "base": "ἰδού",
+     "analyse": "particule",
+     "sens": "voici"
+    },
+    {
+     "forme": "καταπέτασμα",
+     "base": "καταπέτασμα",
+     "analyse": "nom, nominatif singulier neutre",
+     "sens": "voile, rideau"
+    },
+    {
+     "forme": "ναοῦ",
+     "base": "ναός",
+     "analyse": "nom, génitif singulier masculin",
+     "sens": "du sanctuaire"
+    },
+    {
+     "forme": "ἐσχίσθη",
+     "base": "σχίζω",
+     "analyse": "verbe, 3e personne du singulier, aoriste passif indicatif",
+     "sens": "fut déchiré"
+    },
+    {
+     "forme": "ἄνωθεν",
+     "base": "ἄνωθεν",
+     "analyse": "adverbe",
+     "sens": "d’en haut"
+    },
+    {
+     "forme": "ἕως",
+     "base": "ἕως",
+     "analyse": "préposition",
+     "sens": "jusqu’à"
+    },
+    {
+     "forme": "κάτω",
+     "base": "κάτω",
+     "analyse": "adverbe",
+     "sens": "en bas"
+    },
+    {
+     "forme": "δύο",
+     "base": "δύο",
+     "analyse": "adjectif, accusatif pluriel neutre",
+     "sens": "deux"
+    },
+    {
+     "forme": "γῆ",
+     "base": "γῆ",
+     "analyse": "nom, nominatif singulier féminin",
+     "sens": "la terre, le sol"
+    },
+    {
+     "forme": "ἐσείσθη",
+     "base": "σείω",
+     "analyse": "verbe, 3e personne du singulier, aoriste passif indicatif",
+     "sens": "fut secouée, trembla"
+    },
+    {
+     "forme": "πέτραι",
+     "base": "πέτρα",
+     "analyse": "nom, nominatif pluriel féminin",
+     "sens": "les rochers"
+    },
+    {
+     "forme": "ἐσχίσθησαν",
+     "base": "σχίζω",
+     "analyse": "verbe, 3e personne du pluriel, aoriste passif indicatif",
+     "sens": "furent fendus"
+    },
+    {
+     "forme": "μνημεῖα",
+     "base": "μνημεῖον",
+     "analyse": "nom, nominatif pluriel neutre",
+     "sens": "les tombeaux"
+    },
+    {
+     "forme": "ἀνεῴχθησαν",
+     "base": "ἀνοίγω",
+     "analyse": "verbe, 3e personne du pluriel, aoriste passif indicatif",
+     "sens": "furent ouverts"
+    },
+    {
+     "forme": "πολλὰ",
+     "base": "πολύς",
+     "analyse": "adjectif, nominatif pluriel neutre",
+     "sens": "beaucoup de"
+    },
+    {
+     "forme": "σώματα",
+     "base": "σῶμα",
+     "analyse": "nom, nominatif pluriel neutre",
+     "sens": "corps"
+    },
+    {
+     "forme": "κεκοιμημένων",
+     "base": "κοιμάομαι",
+     "analyse": "verbe, participe parfait moyen, génitif pluriel masculin",
+     "sens": "qui se sont endormis, c’est-à-dire morts"
+    },
+    {
+     "forme": "ἁγίων",
+     "base": "ἅγιος",
+     "analyse": "adjectif, génitif pluriel masculin",
+     "sens": "des saints"
+    },
+    {
+     "forme": "ἠγέρθησαν",
+     "base": "ἐγείρω",
+     "analyse": "verbe, 3e personne du pluriel, aoriste passif indicatif",
+     "sens": "furent réveillés, relevés"
+    },
+    {
+     "forme": "ἐξελθόντες",
+     "base": "ἐξέρχομαι",
+     "analyse": "verbe, participe aoriste actif, nominatif pluriel masculin",
+     "sens": "étant sortis (des personnes, au masculin, et non les corps, qui sont au neutre)"
+    },
+    {
+     "forme": "μνημείων",
+     "base": "μνημεῖον",
+     "analyse": "nom, génitif pluriel neutre",
+     "sens": "des tombeaux"
+    },
+    {
+     "forme": "μετὰ",
+     "base": "μετά",
+     "analyse": "préposition",
+     "sens": "après"
+    },
+    {
+     "forme": "ἔγερσιν",
+     "base": "ἔγερσις",
+     "analyse": "nom, accusatif singulier féminin",
+     "sens": "réveil, relèvement"
+    },
+    {
+     "forme": "αὐτοῦ",
+     "base": "αὐτός",
+     "analyse": "pronom personnel, génitif singulier masculin",
+     "sens": "de lui"
+    },
+    {
+     "forme": "εἰσῆλθον",
+     "base": "εἰσέρχομαι",
+     "analyse": "verbe, 3e personne du pluriel, aoriste actif indicatif",
+     "sens": "ils entrèrent"
+    },
+    {
+     "forme": "ἁγίαν",
+     "base": "ἅγιος",
+     "analyse": "adjectif, accusatif singulier féminin",
+     "sens": "sainte"
+    },
+    {
+     "forme": "πόλιν",
+     "base": "πόλις",
+     "analyse": "nom, accusatif singulier féminin",
+     "sens": "ville"
+    },
+    {
+     "forme": "ἐνεφανίσθησαν",
+     "base": "ἐμφανίζω",
+     "analyse": "verbe, 3e personne du pluriel, aoriste passif indicatif",
+     "sens": "se montrèrent, furent rendus visibles"
+    },
+    {
+     "forme": "πολλοῖς",
+     "base": "πολύς",
+     "analyse": "adjectif, datif pluriel masculin",
+     "sens": "à beaucoup de gens"
+    }
+   ],
+   "litterale": "Et voici, le voile du sanctuaire fut déchiré d’en haut jusqu’en bas en deux, et la terre fut secouée, et les rochers furent déchirés, et les tombeaux furent ouverts, et beaucoup de corps des saints qui s’étaient endormis furent réveillés, et, étant sortis des tombeaux après son réveil, ils entrèrent dans la sainte ville et furent rendus visibles à beaucoup.",
+   "lisible": "Et voici que le voile du sanctuaire se déchira en deux, du haut jusqu’en bas. La terre trembla, les rochers se fendirent, les tombeaux s’ouvrirent, et les corps de beaucoup de saints qui étaient morts se réveillèrent. Sortis des tombeaux après sa résurrection, ils entrèrent dans la ville sainte et se montrèrent à beaucoup de gens.",
+   "choix": [
+    {
+     "mot": "μετὰ τὴν ἔγερσιν αὐτοῦ",
+     "sens_possibles": "après sa résurrection (Jésus se relève) ; après qu’il les eut réveillés",
+     "retenu": "après sa résurrection",
+     "raison": "C’est la lecture la plus simple, et αὐτοῦ est au singulier. Mais on ne sait pas si ces mots vont avec « sortis » ou avec « entrèrent ». Les morts se réveillent donc à la mort de Jésus et se montrent plus tard : le texte ne dit pas où ils sont entre les deux."
+    },
+    {
+     "mot": "κεκοιμημένων",
+     "sens_possibles": "endormis ; morts",
+     "retenu": "morts",
+     "raison": "Le mot « dormir » sert souvent à dire « mourir ». Les tombeaux ne laissent pas de doute."
+    },
+    {
+     "mot": "ἐνεφανίσθησαν",
+     "sens_possibles": "se montrèrent ; furent rendus visibles ; apparurent",
+     "retenu": "se montrèrent",
+     "raison": "Le verbe dit que des gens les ont vus. Il ne dit pas s’il s’agit de corps ou de visions ; mais la phrase d’avant parle de « corps »."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "accord",
+    "note": "La NET a « They came out of the tombs after his resurrection ». Même sens, même rattachement à « sortis »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Les mots sont sûrs. L’ordre des faits au verset 53 reste obscur en grec, et le Sinaiticus a un texte plus court.",
+   "entrees": [
+    "O-137"
+   ],
+   "effet": "Dans un sens : ce n’est pas un ajout tardif, le récit est dans les deux plus anciens grands manuscrits, et déjà chez Origène. Le grec raconte des faits à la suite (« et… et… »), sans mot qui annonce une image ou une vision. Dans l’autre : la grammaire ne peut pas dire si l’auteur voulait un reportage ou un symbole. Le dossier dit que ces morts apparaissent « dans Jérusalem » : le grec dit « la sainte ville ».",
+   "sources": [
+    "S-2221",
+    "S-2219",
+    "S-2230",
+    "S-066",
+    "S-2231",
+    "S-2232",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-021",
+   "reference": "Marc 13,30-32",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex Vaticanus (B, 03), Vat. gr. 1209, page 1298, colonne 2",
+    "type": "manuscrit",
+    "date": "IVe siècle (325-349 selon le CNTR)",
+    "methode_date": "Forme de l’écriture et du livre seulement. Aucune date écrite n’est signalée dans les notices ouvertes. Le Codex Sinaiticus est du même siècle : on ne peut pas dire lequel des deux est le plus ancien. Le Vaticanus est pris ici parce que ses images sont accessibles ; le site du Sinaiticus ne répondait pas.",
+    "acces": "https://digi.vatlib.it/view/MSS_Vat.gr.1209/1302",
+    "lu": "Tout le passage, sur la photo et sur la transcription du CNTR. La barre oblique sépare les versets. Une main bien plus tardive (IXe-Xe siècle selon le CNTR) a repassé l’encre et ajouté les accents.",
+    "restitue": "Rien d’important : un seul n final, remplacé par un trait dans le manuscrit, est écrit entre parenthèses."
+   },
+   "texte": "αμην λεγω υμιν οτι ου μη παρελθη η γενεα αυτη μεχρις οτου ταυτα παντα γενηται / ο ουρανος και η γη παρελευσονται οι δε λογοι μου ου παρελευσονται / περι δε της ημερας εκεινης η της ωρας ουδεις οιδεν ουδε αγγελος ε(ν) ουρανω ουδε ο υιος ει μη ο πατηρ",
+   "translitteration": "amēn legō hymin hoti ou mē parelthēi hē genea hautē mechris hotou tauta panta genētai / ho ouranos kai hē gē pareleusontai hoi de logoi mou ou pareleusontai / peri de tēs hēmeras ekeinēs ē tēs hōras oudeis oiden oude angelos en ouranōi oude ho huios ei mē ho patēr",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "aucune qui change le sens : « un ange » au lieu de « les anges », μεχρις οτου au lieu de μέχρις οὗ, et οὐ seul au lieu de οὐ μή au verset 31"
+   },
+   "variantes": [
+    {
+     "temoin": "Codex Sinaiticus (01), IVe siècle",
+     "lecture": "« les anges » au pluriel ; « de ce jour et de l’heure » au lieu de « ou de l’heure »",
+     "effet": "Sans effet sur le sens.",
+     "sources": [
+      "S-2219"
+     ]
+    },
+    {
+     "temoin": "Les six grands manuscrits comparés au CNTR (01, 02, 03, 04, 05, 032)",
+     "lecture": "Tous ont « ni le fils ».",
+     "effet": "Dans Marc, l’aveu d’ignorance est très bien attesté : ce n’est pas une variante.",
+     "sources": [
+      "S-2219"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ἀμὴν",
+     "base": "ἀμήν",
+     "analyse": "particule",
+     "sens": "amen, vraiment (mot hébreu gardé en grec)"
+    },
+    {
+     "forme": "λέγω",
+     "base": "λέγω",
+     "analyse": "verbe, 1re personne du singulier, présent actif indicatif",
+     "sens": "je dis"
+    },
+    {
+     "forme": "ὑμῖν",
+     "base": "σύ",
+     "analyse": "pronom personnel, datif pluriel",
+     "sens": "à vous"
+    },
+    {
+     "forme": "οὐ",
+     "base": "οὐ",
+     "analyse": "adverbe",
+     "sens": "ne pas"
+    },
+    {
+     "forme": "μὴ",
+     "base": "μή",
+     "analyse": "adverbe",
+     "sens": "ne pas (avec οὐ : négation la plus forte)"
+    },
+    {
+     "forme": "παρέλθῃ",
+     "base": "παρέρχομαι",
+     "analyse": "verbe, 3e personne du singulier, aoriste actif subjonctif",
+     "sens": "passe, disparaisse"
+    },
+    {
+     "forme": "γενεὰ",
+     "base": "γενεά",
+     "analyse": "nom, nominatif singulier féminin",
+     "sens": "génération : les gens d’une même époque"
+    },
+    {
+     "forme": "αὕτη",
+     "base": "οὗτος",
+     "analyse": "pronom démonstratif, nominatif singulier féminin",
+     "sens": "celle-ci, cette"
+    },
+    {
+     "forme": "μέχρις",
+     "base": "μέχρι(ς)",
+     "analyse": "préposition",
+     "sens": "jusqu’à"
+    },
+    {
+     "forme": "ὅτου",
+     "base": "ὅστις",
+     "analyse": "pronom relatif, génitif singulier neutre (après μέχρις : « jusqu’à ce que »)",
+     "sens": "ce que"
+    },
+    {
+     "forme": "ταῦτα",
+     "base": "οὗτος",
+     "analyse": "pronom démonstratif, nominatif pluriel neutre",
+     "sens": "ces choses"
+    },
+    {
+     "forme": "πάντα",
+     "base": "πᾶς",
+     "analyse": "adjectif, nominatif pluriel neutre",
+     "sens": "toutes"
+    },
+    {
+     "forme": "γένηται",
+     "base": "γίνομαι",
+     "analyse": "verbe, 3e personne du singulier, aoriste moyen subjonctif",
+     "sens": "arrivent, aient lieu"
+    },
+    {
+     "forme": "οὐρανὸς",
+     "base": "οὐρανός",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "le ciel"
+    },
+    {
+     "forme": "γῆ",
+     "base": "γῆ",
+     "analyse": "nom, nominatif singulier féminin",
+     "sens": "la terre"
+    },
+    {
+     "forme": "παρελεύσονται",
+     "base": "παρέρχομαι",
+     "analyse": "verbe, 3e personne du pluriel, futur moyen indicatif",
+     "sens": "passeront"
+    },
+    {
+     "forme": "λόγοι",
+     "base": "λόγος",
+     "analyse": "nom, nominatif pluriel masculin",
+     "sens": "paroles"
+    },
+    {
+     "forme": "μου",
+     "base": "ἐγώ",
+     "analyse": "pronom personnel, génitif singulier",
+     "sens": "de moi"
+    },
+    {
+     "forme": "περὶ",
+     "base": "περί",
+     "analyse": "préposition",
+     "sens": "au sujet de"
+    },
+    {
+     "forme": "ἡμέρας",
+     "base": "ἡμέρα",
+     "analyse": "nom, génitif singulier féminin",
+     "sens": "jour"
+    },
+    {
+     "forme": "ἐκείνης",
+     "base": "ἐκεῖνος",
+     "analyse": "pronom démonstratif, génitif singulier féminin",
+     "sens": "ce… là"
+    },
+    {
+     "forme": "ἢ",
+     "base": "ὁ",
+     "analyse": "article, nominatif singulier féminin",
+     "sens": "ou"
+    },
+    {
+     "forme": "ὥρας",
+     "base": "ὥρα",
+     "analyse": "nom, génitif singulier féminin",
+     "sens": "heure"
+    },
+    {
+     "forme": "οὐδεὶς",
+     "base": "οὐδείς",
+     "analyse": "adjectif, nominatif singulier masculin",
+     "sens": "personne"
+    },
+    {
+     "forme": "οἶδεν",
+     "base": "οἶδα",
+     "analyse": "verbe, 3e personne du singulier, parfait actif indicatif",
+     "sens": "sait"
+    },
+    {
+     "forme": "οὐδὲ",
+     "base": "οὐδέ",
+     "analyse": "adverbe",
+     "sens": "ni, pas même"
+    },
+    {
+     "forme": "ἄγγελος",
+     "base": "ἄγγελος",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "un ange, un messager (au singulier dans ce manuscrit)"
+    },
+    {
+     "forme": "οὐρανῷ",
+     "base": "οὐρανός",
+     "analyse": "nom, datif singulier masculin",
+     "sens": "ciel"
+    },
+    {
+     "forme": "υἱὸς",
+     "base": "υἱός",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "le fils"
+    },
+    {
+     "forme": "εἰ",
+     "base": "εἰ",
+     "analyse": "conjonction",
+     "sens": "si"
+    },
+    {
+     "forme": "μὴ",
+     "base": "μή",
+     "analyse": "adverbe",
+     "sens": "pas (εἰ μὴ : sinon, sauf)"
+    },
+    {
+     "forme": "πατήρ",
+     "base": "πατήρ",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "le père"
+    }
+   ],
+   "litterale": "Amen, je vous dis que non, elle ne passera pas, cette génération, jusqu’à ce que toutes ces choses soient arrivées. Le ciel et la terre passeront, mais mes paroles ne passeront pas. Mais au sujet de ce jour-là ou de l’heure, personne ne sait, ni un ange dans [le] ciel ni le fils, sinon le père.",
+   "lisible": "Vraiment, je vous le dis : cette génération ne passera pas avant que tout cela arrive. Le ciel et la terre passeront, mais mes paroles ne passeront pas. Quant à ce jour ou à cette heure, personne ne les connaît, ni un ange au ciel, ni le Fils, mais seulement le Père.",
+   "choix": [
+    {
+     "mot": "γενεὰ",
+     "sens_possibles": "les gens d’une même époque ; la famille, la race ; une sorte de gens",
+     "retenu": "génération",
+     "raison": "Marc emploie ce mot quatre autres fois (8,12 deux fois ; 8,38 ; 9,19), toujours pour les gens vivants à ce moment. Le sens « race » existe en grec, mais la NET elle-même doute qu’il soit possible ici."
+    },
+    {
+     "mot": "ταῦτα πάντα",
+     "sens_possibles": "la ruine du Temple et la crise ; ou aussi la venue du Fils de l’homme et la fin",
+     "retenu": "tout cela",
+     "raison": "La traduction garde l’ambiguïté. Le mot « cela » renvoie à ce qui précède, et le chapitre a parlé des deux. Le grec ne tranche pas."
+    },
+    {
+     "mot": "εἰ μὴ ὁ πατήρ",
+     "sens_possibles": "sauf le Père ; mais seulement le Père",
+     "retenu": "mais seulement le Père",
+     "raison": "Les deux disent la même chose : le Fils est rangé parmi ceux qui ne savent pas."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "accord",
+    "note": "La NET a « this generation will not pass away until all these things take place ». Même sens ; elle a « angels » au pluriel, comme les autres manuscrits."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "Texte lu en entier, très stable dans les six manuscrits comparés. Seule l’étendue de « tout cela » reste discutée, et la traduction ne la tranche pas.",
+   "entrees": [
+    "O-141",
+    "O-071"
+   ],
+   "effet": "O-141 : le grec appuie l’objection sur un point, car « cette génération » veut dire chez Marc les gens alors en vie. Il laisse une issue à la défense, car « tout cela » peut viser d’abord la ruine du Temple en 70. O-071 : « ni le Fils » est présent partout ; on ne peut pas répondre que c’est une faute de copiste.",
+   "sources": [
+    "S-2221",
+    "S-2219",
+    "S-2230",
+    "S-066",
+    "S-2231",
+    "S-2232",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-022",
+   "reference": "Marc 15,34",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex Vaticanus (B, 03), Vat. gr. 1209, page 1302, colonnes 2 et 3",
+    "type": "manuscrit",
+    "date": "IVe siècle (325-349 selon le CNTR)",
+    "methode_date": "Forme de l’écriture et du livre seulement. Aucune date écrite n’est signalée dans les notices ouvertes. Le Codex Sinaiticus est du même siècle : on ne peut pas dire lequel des deux est le plus ancien. Le Vaticanus est pris ici parce que ses images sont accessibles ; le site du Sinaiticus ne répondait pas.",
+    "acces": "https://digi.vatlib.it/view/MSS_Vat.gr.1209/1306",
+    "lu": "Tout le verset, sur la photo et sur la transcription du CNTR. Une main bien plus tardive (IXe-Xe siècle selon le CNTR) a repassé l’encre et ajouté les accents.",
+    "restitue": "rien"
+   },
+   "texte": "και τη ενατη ωρα εβοησεν ο ι̅ς̅ φωνη μεγαλη ελωι ελωι λαμα ζαβαφθανει ο εστιν μεθερμηνευομενον ο θ̅ς̅ μου εις τι εγκατελιπες με",
+   "translitteration": "kai tēi enatēi hōrai eboēsen ho Iēsous phōnēi megalēi elōi elōi lama zabaphthanei ho estin methermēneuomenon ho theos mou eis ti enkatelipes me",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "Le manuscrit écrit λαμα ζαβαφθανει au lieu de λεμὰ σαβαχθάνι. Il n’a qu’une fois « mon Dieu » dans la traduction grecque, au lieu de deux."
+   },
+   "variantes": [
+    {
+     "temoin": "Codex Sinaiticus (01), IVe siècle",
+     "lecture": "ελωι ελωι λεμα σαβακτανει, puis deux fois « mon Dieu »",
+     "effet": "C’est la forme retenue par les éditions. Les paroles araméennes ont de toute façon deux fois « mon Dieu », même dans le Vaticanus.",
+     "sources": [
+      "S-2219"
+     ]
+    },
+    {
+     "temoin": "Codex Bezae (D, 05), vers 400",
+     "lecture": "ηλει ηλει λαμα ζαφθανει… εις τι ωνιδισας με : « pourquoi m’as-tu insulté ? »",
+     "effet": "Le sens change : un reproche d’outrage remplace l’abandon. Parmi les manuscrits comparés, Bezae est seul.",
+     "sources": [
+      "S-2219"
+     ]
+    },
+    {
+     "temoin": "Codex Alexandrinus (A, 02), 375-499 selon le CNTR",
+     "lecture": "ελωι ελωι λιμα σιβακθανει",
+     "effet": "Les copistes grecs ne comprenaient plus bien ces mots : presque chacun les écrit autrement.",
+     "sources": [
+      "S-2219"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "τῇ",
+     "base": "ὁ",
+     "analyse": "article, datif singulier féminin",
+     "sens": "la (article)"
+    },
+    {
+     "forme": "ἐνάτῃ",
+     "base": "ἔνατος",
+     "analyse": "adjectif, datif singulier féminin",
+     "sens": "neuvième"
+    },
+    {
+     "forme": "ὥρᾳ",
+     "base": "ὥρα",
+     "analyse": "nom, datif singulier féminin",
+     "sens": "heure (la neuvième : vers trois heures de l’après-midi)"
+    },
+    {
+     "forme": "ἐβόησεν",
+     "base": "βοάω",
+     "analyse": "verbe, 3e personne du singulier, aoriste actif indicatif",
+     "sens": "cria"
+    },
+    {
+     "forme": "ὁ",
+     "base": "ὁ",
+     "analyse": "article, nominatif singulier masculin",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "Ἰησοῦς",
+     "base": "Ἰησοῦς",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "Jésus"
+    },
+    {
+     "forme": "φωνῇ",
+     "base": "φωνή",
+     "analyse": "nom, datif singulier féminin",
+     "sens": "d’une voix"
+    },
+    {
+     "forme": "μεγάλῃ",
+     "base": "μέγας",
+     "analyse": "adjectif, datif singulier féminin",
+     "sens": "grande, forte"
+    },
+    {
+     "forme": "ελωι",
+     "base": "ἐλωΐ",
+     "analyse": "mot araméen écrit en lettres grecques",
+     "sens": "mon Dieu"
+    },
+    {
+     "forme": "ελωι",
+     "base": "ἐλωΐ",
+     "analyse": "mot araméen écrit en lettres grecques",
+     "sens": "mon Dieu"
+    },
+    {
+     "forme": "λαμα",
+     "base": "λεμά",
+     "analyse": "mot hébreu ou araméen écrit en lettres grecques",
+     "sens": "pourquoi"
+    },
+    {
+     "forme": "ζαβαφθανει",
+     "base": "σαβαχθάνι",
+     "analyse": "verbe araméen écrit en lettres grecques, forme très déformée dans ce manuscrit",
+     "sens": "tu m’as laissé (d’après la traduction grecque qui suit)"
+    },
+    {
+     "forme": "ὅ",
+     "base": "ὅς",
+     "analyse": "pronom relatif, nominatif singulier neutre",
+     "sens": "ce qui"
+    },
+    {
+     "forme": "ἐστιν",
+     "base": "εἰμί",
+     "analyse": "verbe, 3e personne du singulier, présent actif indicatif",
+     "sens": "est"
+    },
+    {
+     "forme": "μεθερμηνευόμενον",
+     "base": "μεθερμηνεύω",
+     "analyse": "verbe, participe présent passif, nominatif singulier neutre",
+     "sens": "traduit"
+    },
+    {
+     "forme": "ὁ",
+     "base": "ὁ",
+     "analyse": "article, nominatif singulier masculin",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "θεός",
+     "base": "θεός",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "Dieu"
+    },
+    {
+     "forme": "μου",
+     "base": "ἐγώ",
+     "analyse": "pronom personnel, génitif singulier",
+     "sens": "de moi, mon"
+    },
+    {
+     "forme": "εἰς",
+     "base": "εἰς",
+     "analyse": "préposition",
+     "sens": "vers, pour"
+    },
+    {
+     "forme": "τί",
+     "base": "τίς",
+     "analyse": "pronom interrogatif ou indéfini, accusatif singulier neutre",
+     "sens": "quoi"
+    },
+    {
+     "forme": "ἐγκατέλιπές",
+     "base": "ἐγκαταλείπω",
+     "analyse": "verbe, 2e personne du singulier, aoriste actif indicatif",
+     "sens": "tu as abandonné, laissé"
+    },
+    {
+     "forme": "με",
+     "base": "ἐγώ",
+     "analyse": "pronom personnel, accusatif singulier",
+     "sens": "moi"
+    }
+   ],
+   "litterale": "Et, à la neuvième heure, le Jésus cria d’une grande voix : Elôï, elôï, lama zabaphthanei ? ce qui est, traduit : Mon Dieu, pour quoi m’as-tu abandonné ?",
+   "lisible": "Et vers trois heures de l’après-midi, Jésus cria d’une voix forte : « Elôï, elôï, lama zabaphthanei ? », ce qui se traduit : « Mon Dieu, pourquoi m’as-tu abandonné ? »",
+   "choix": [
+    {
+     "mot": "εἰς τί",
+     "sens_possibles": "pourquoi (cause) ; pour quoi, dans quel but",
+     "retenu": "pourquoi",
+     "raison": "Le français garde les deux sens. Le grec dit mot à mot « vers quoi »."
+    },
+    {
+     "mot": "ἐγκατέλιπες",
+     "sens_possibles": "abandonner ; laisser derrière soi ; laisser aux mains de quelqu’un",
+     "retenu": "abandonner",
+     "raison": "C’est le sens courant quand le complément est une personne, et le verbe choisi par la Septante pour rendre l’hébreu « abandonner »."
+    },
+    {
+     "mot": "ελωι ελωι λαμα ζαβαφθανει",
+     "sens_possibles": "phrase araméenne, déformée en passant dans l’alphabet grec",
+     "retenu": "laissée telle quelle",
+     "raison": "Le texte donne lui-même sa traduction. La phrase reprend le début du Psaume 22 : dire si Jésus pense à tout le psaume dépasse la traduction."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "nuance",
+    "note": "La NET a « My God, my God, why have you forsaken me? ». Même sens ; elle suit les manuscrits qui répètent « mon Dieu »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Le sens de la question est sûr. La forme exacte des mots araméens ne l’est pas : le Vaticanus est ici fautif.",
+   "entrees": [
+    "O-139"
+   ],
+   "effet": "Aucun argument du dossier ne cite ce verset. Il donne un exemple utile pour O-139 : même les dernières paroles de Jésus varient d’un manuscrit à l’autre, mais, parmi les manuscrits comparés, une seule variante, isolée, change le sens. Il montre aussi que le plus ancien témoin n’est pas toujours le meilleur.",
+   "sources": [
+    "S-2221",
+    "S-2219",
+    "S-2230",
+    "S-066",
+    "S-2231",
+    "S-2232",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-023",
+   "reference": "Marc 16,8",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex Vaticanus (B, 03), Vat. gr. 1209, page 1303, colonne 2",
+    "type": "manuscrit",
+    "date": "IVe siècle (325-349 selon le CNTR)",
+    "methode_date": "Forme de l’écriture et du livre seulement. Aucune date écrite n’est signalée dans les notices ouvertes. Le Codex Sinaiticus est du même siècle : on ne peut pas dire lequel des deux est le plus ancien. Le Vaticanus est pris ici parce que ses images sont accessibles ; le site du Sinaiticus ne répondait pas.",
+    "acces": "https://digi.vatlib.it/view/MSS_Vat.gr.1209/1307",
+    "lu": "Tout le verset, sur la photo et sur la transcription du CNTR. Après « car », la photo montre le titre de fin « selon Marc ». Le bas de la colonne 2 et toute la colonne 3 sont vides. Une main bien plus tardive (IXe-Xe siècle selon le CNTR) a repassé l’encre et ajouté les accents.",
+    "restitue": "rien"
+   },
+   "texte": "και εξελθουσαι εφυγον απο του μνημειου ειχεν γαρ αυτας τρομος και εκστασις και ουδενι ουδεν ειπον εφοβουντο γαρ",
+   "translitteration": "kai exelthousai ephygon apo tou mnēmeiou eichen gar autas tromos kai ekstasis kai oudeni ouden eipon ephobounto gar",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "aucune qui change le sens (ειπον pour εἶπαν, deux formes du même verbe). L’édition imprime ensuite deux autres fins entre doubles crochets, pour dire qu’elles ne sont pas d’origine."
+   },
+   "variantes": [
+    {
+     "temoin": "Codex Sinaiticus (01), IVe siècle",
+     "lecture": "Même texte ; les versets 9 à 20 manquent aussi.",
+     "effet": "Les deux plus anciennes copies complètes de Marc finissent sur la peur des femmes, sans apparition de Jésus.",
+     "sources": [
+      "S-2219",
+      "S-078"
+     ]
+    },
+    {
+     "temoin": "Codex Alexandrinus (02), Ephraemi (04), Bezae (05) et Washington (032), vers 375-499",
+     "lecture": "Ils ajoutent les versets 9 à 20.",
+     "effet": "La fin longue, avec apparitions, existait donc au plus tard au Ve siècle, et elle est devenue la plus répandue.",
+     "sources": [
+      "S-2219",
+      "S-078"
+     ]
+    },
+    {
+     "temoin": "Codex Bezae (05) et Washington (032)",
+     "lecture": "φοβος, « peur », au lieu de τρομος, « tremblement »",
+     "effet": "Le sens reste le même.",
+     "sources": [
+      "S-2219"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "ἐξελθοῦσαι",
+     "base": "ἐξέρχομαι",
+     "analyse": "verbe, participe aoriste actif, nominatif pluriel féminin",
+     "sens": "étant sorties (au féminin)"
+    },
+    {
+     "forme": "ἔφυγον",
+     "base": "φεύγω",
+     "analyse": "verbe, 3e personne du pluriel, aoriste actif indicatif",
+     "sens": "elles s’enfuirent"
+    },
+    {
+     "forme": "ἀπὸ",
+     "base": "ἀπό",
+     "analyse": "préposition",
+     "sens": "loin de"
+    },
+    {
+     "forme": "τοῦ",
+     "base": "ὁ",
+     "analyse": "article, génitif singulier neutre",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "μνημείου",
+     "base": "μνημεῖον",
+     "analyse": "nom, génitif singulier neutre",
+     "sens": "tombeau"
+    },
+    {
+     "forme": "εἶχεν",
+     "base": "ἔχω",
+     "analyse": "verbe, 3e personne du singulier, imparfait actif indicatif",
+     "sens": "tenait, avait"
+    },
+    {
+     "forme": "γὰρ",
+     "base": "γάρ",
+     "analyse": "conjonction",
+     "sens": "car"
+    },
+    {
+     "forme": "αὐτὰς",
+     "base": "αὐτός",
+     "analyse": "pronom personnel, accusatif pluriel féminin",
+     "sens": "elles"
+    },
+    {
+     "forme": "τρόμος",
+     "base": "τρόμος",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "tremblement"
+    },
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "ἔκστασις",
+     "base": "ἔκστασις",
+     "analyse": "nom, nominatif singulier féminin",
+     "sens": "trouble qui met hors de soi, stupeur"
+    },
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "οὐδενὶ",
+     "base": "οὐδείς",
+     "analyse": "adjectif, datif singulier masculin",
+     "sens": "à personne"
+    },
+    {
+     "forme": "οὐδὲν",
+     "base": "οὐδείς",
+     "analyse": "adjectif, accusatif singulier neutre",
+     "sens": "rien"
+    },
+    {
+     "forme": "εἶπον",
+     "base": "λέγω",
+     "analyse": "verbe, 3e personne du pluriel, aoriste actif indicatif (autre forme de εἶπαν)",
+     "sens": "elles dirent"
+    },
+    {
+     "forme": "ἐφοβοῦντο",
+     "base": "φοβέομαι",
+     "analyse": "verbe, 3e personne du pluriel, imparfait moyen indicatif",
+     "sens": "elles avaient peur"
+    },
+    {
+     "forme": "γάρ",
+     "base": "γάρ",
+     "analyse": "conjonction",
+     "sens": "car (dernier mot du texte)"
+    }
+   ],
+   "litterale": "Et, étant sorties, elles s’enfuirent loin du tombeau, car un tremblement et une stupeur les tenaient ; et à personne elles ne dirent rien, car elles avaient peur.",
+   "lisible": "Elles sortirent et s’enfuirent loin du tombeau, car elles étaient toutes tremblantes et bouleversées. Et elles ne dirent rien à personne, car elles avaient peur.",
+   "choix": [
+    {
+     "mot": "οὐδενὶ οὐδὲν εἶπον",
+     "sens_possibles": "elles ne dirent rien à personne, jamais ; ou rien à personne en chemin",
+     "retenu": "elles ne dirent rien à personne",
+     "raison": "Le grec pose deux négations fortes et aucune limite de temps ou de lieu. La seconde lecture ajoute une idée qui n’est pas écrite."
+    },
+    {
+     "mot": "ἔκστασις",
+     "sens_possibles": "stupeur ; trouble de l’esprit ; extase",
+     "retenu": "bouleversées",
+     "raison": "À côté de « tremblement » et de « peur », c’est le choc qui est visé, pas une vision."
+    },
+    {
+     "mot": "ἐφοβοῦντο γάρ",
+     "sens_possibles": "car elles avaient peur ; car elles étaient saisies de crainte religieuse",
+     "retenu": "car elles avaient peur",
+     "raison": "Le verbe permet les deux. Finir un livre sur « car » surprend : fin voulue, fin perdue ou livre inachevé, le manuscrit ne le dit pas."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "accord",
+    "note": "La NET a « they said nothing to anyone, because they were afraid ». Même sens."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "Texte lu en entier sur la photo, et fin du livre visible sur la page. Le Sinaiticus confirme.",
+   "entrees": [
+    "O-138",
+    "O-132",
+    "P-034"
+   ],
+   "effet": "O-138 : confirmé de façon directe ; sur la page du Vaticanus, le livre s’arrête à « car elles avaient peur ». O-132 : le grec dit sans détour « rien à personne », alors que Matthieu et Luc font parler les femmes ; l’accord demande d’ajouter « d’abord » ou « en chemin ». P-034 : les femmes sont bien là dans le texte le plus sûr de Marc, mais Marc n’explique pas comment on a su ce qu’elles avaient vu. Rien de cela ne dit si le tombeau était vide.",
+   "sources": [
+    "S-2221",
+    "S-2219",
+    "S-2230",
+    "S-066",
+    "S-078",
+    "S-411",
+    "S-2231",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-024",
+   "reference": "Luc 2,1-2",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex Vaticanus (B, 03), Vat. gr. 1209, page 1306, colonne 3",
+    "type": "manuscrit",
+    "date": "IVe siècle (325-349 selon le CNTR)",
+    "methode_date": "Forme de l’écriture et du livre seulement. Aucune date écrite n’est signalée dans les notices ouvertes. Le Codex Sinaiticus est du même siècle : on ne peut pas dire lequel des deux est le plus ancien. Le Vaticanus est pris ici parce que ses images sont accessibles ; le site du Sinaiticus ne répondait pas.",
+    "acces": "https://digi.vatlib.it/view/MSS_Vat.gr.1209/1310",
+    "lu": "Les deux versets, sur la photo et sur la transcription du CNTR. La barre oblique sépare les versets. Une main bien plus tardive (IXe-Xe siècle selon le CNTR) a repassé l’encre et ajouté les accents.",
+    "restitue": "Rien d’important : un seul n, remplacé par un trait dans le manuscrit, est écrit entre parenthèses."
+   },
+   "texte": "εγενετο δε εν ταις ημεραις εκειναις εξηλθεν δογμα παρα καισαρος αυγουστου απογραφεσθαι πασαν την οικουμενην / αυτη απογραφη πρωτη εγενετο ηγεμονευο(ν)τος της συριας κυρεινου",
+   "translitteration": "egeneto de en tais hēmerais ekeinais exēlthen dogma para Kaisaros Augoustou apographesthai pasan tēn oikoumenēn / hautē apographē prōtē egeneto hēgemoneuontos tēs Syrias Kyreinou",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "aucune qui change le sens ; seul le nom de Quirinius est écrit autrement (κυρεινου)"
+   },
+   "variantes": [
+    {
+     "temoin": "P4, papyrus plus ancien (150-199 selon le CNTR, par l’écriture)",
+     "lecture": "Du verset 1, il reste des bouts de mots. Le verset 2 est entièrement perdu ; le CNTR l’a complété.",
+     "effet": "Le plus vieux papyrus de ce passage ne peut donc rien dire sur « premier » ou « avant ».",
+     "sources": [
+      "S-2219"
+     ]
+    },
+    {
+     "temoin": "Codex Sinaiticus (01), première main",
+     "lecture": "αυτην απογραφην εγενετο πρωτη, phrase bancale, corrigée en « ce recensement fut premier »",
+     "effet": "Le copiste a trébuché ici. Le sens corrigé est le même.",
+     "sources": [
+      "S-2219"
+     ]
+    },
+    {
+     "temoin": "Codex Alexandrinus (02), Ephraemi (04), Washington (032)",
+     "lecture": "Un article en plus : αυτη η απογραφη",
+     "effet": "Très léger. Aucun manuscrit comparé n’a un mot qui veuille dire clairement « avant ».",
+     "sources": [
+      "S-2219"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ἐγένετο",
+     "base": "γίνομαι",
+     "analyse": "verbe, 3e personne du singulier, aoriste moyen indicatif",
+     "sens": "il arriva"
+    },
+    {
+     "forme": "δὲ",
+     "base": "δέ",
+     "analyse": "conjonction",
+     "sens": "or, et"
+    },
+    {
+     "forme": "ἐν",
+     "base": "ἐν",
+     "analyse": "préposition",
+     "sens": "en"
+    },
+    {
+     "forme": "ταῖς",
+     "base": "ὁ",
+     "analyse": "article, datif pluriel féminin",
+     "sens": "les (article)"
+    },
+    {
+     "forme": "ἡμέραις",
+     "base": "ἡμέρα",
+     "analyse": "nom, datif pluriel féminin",
+     "sens": "jours"
+    },
+    {
+     "forme": "ἐκείναις",
+     "base": "ἐκεῖνος",
+     "analyse": "pronom démonstratif, datif pluriel féminin",
+     "sens": "ces… là"
+    },
+    {
+     "forme": "ἐξῆλθεν",
+     "base": "ἐξέρχομαι",
+     "analyse": "verbe, 3e personne du singulier, aoriste actif indicatif",
+     "sens": "sortit"
+    },
+    {
+     "forme": "δόγμα",
+     "base": "δόγμα",
+     "analyse": "nom, nominatif singulier neutre",
+     "sens": "décret"
+    },
+    {
+     "forme": "παρὰ",
+     "base": "παρά",
+     "analyse": "préposition",
+     "sens": "de la part de"
+    },
+    {
+     "forme": "Καίσαρος",
+     "base": "Καῖσαρ",
+     "analyse": "nom, génitif singulier masculin",
+     "sens": "César"
+    },
+    {
+     "forme": "Αὐγούστου",
+     "base": "Αὐγοῦστος",
+     "analyse": "nom, génitif singulier masculin",
+     "sens": "Auguste"
+    },
+    {
+     "forme": "ἀπογράφεσθαι",
+     "base": "ἀπογράφω",
+     "analyse": "verbe, infinitif présent moyen",
+     "sens": "être inscrit, se faire inscrire"
+    },
+    {
+     "forme": "πᾶσαν",
+     "base": "πᾶς",
+     "analyse": "adjectif, accusatif singulier féminin",
+     "sens": "toute"
+    },
+    {
+     "forme": "τὴν",
+     "base": "ὁ",
+     "analyse": "article, accusatif singulier féminin",
+     "sens": "la (article)"
+    },
+    {
+     "forme": "οἰκουμένην",
+     "base": "οἰκουμένη",
+     "analyse": "nom, accusatif singulier féminin",
+     "sens": "terre habitée, monde connu"
+    },
+    {
+     "forme": "αὕτη",
+     "base": "οὗτος",
+     "analyse": "pronom démonstratif, nominatif singulier féminin",
+     "sens": "celle-ci, cette"
+    },
+    {
+     "forme": "ἀπογραφὴ",
+     "base": "ἀπογραφή",
+     "analyse": "nom, nominatif singulier féminin",
+     "sens": "inscription, recensement"
+    },
+    {
+     "forme": "πρώτη",
+     "base": "πρῶτος",
+     "analyse": "adjectif, nominatif singulier féminin",
+     "sens": "première"
+    },
+    {
+     "forme": "ἐγένετο",
+     "base": "γίνομαι",
+     "analyse": "verbe, 3e personne du singulier, aoriste moyen indicatif",
+     "sens": "fut, eut lieu"
+    },
+    {
+     "forme": "ἡγεμονεύοντος",
+     "base": "ἡγεμονεύω",
+     "analyse": "verbe, participe présent actif, génitif singulier masculin",
+     "sens": "gouvernant (Quirinius)"
+    },
+    {
+     "forme": "τῆς",
+     "base": "ὁ",
+     "analyse": "article, génitif singulier féminin",
+     "sens": "la (article)"
+    },
+    {
+     "forme": "Συρίας",
+     "base": "Συρία",
+     "analyse": "nom, génitif singulier féminin",
+     "sens": "Syrie"
+    },
+    {
+     "forme": "Κυρείνου",
+     "base": "Κυρήνιος",
+     "analyse": "nom propre, génitif singulier masculin (orthographe du manuscrit, proche du latin Quirinus)",
+     "sens": "Quirinius"
+    }
+   ],
+   "litterale": "Or il arriva, en ces jours-là, qu’un décret sortit de la part de César Auguste, que toute la [terre] habitée soit inscrite. Ce recensement arriva premier, Quirinius gouvernant la Syrie.",
+   "lisible": "En ces jours-là, l’empereur Auguste publia un décret pour faire recenser le monde entier. Ce recensement fut le premier ; Quirinius était alors gouverneur de Syrie.",
+   "choix": [
+    {
+     "mot": "πρώτη",
+     "sens_possibles": "premier : « ce fut le premier recensement » ; ou « avant » : « ce recensement eut lieu avant que Quirinius gouverne »",
+     "retenu": "premier",
+     "raison": "C’est le sens courant du mot. « Avant » existe chez Jean devant une personne (Jean 1,15 et 15,18). Mais ici suit un participe, « Quirinius gouvernant », qui sert à dire « pendant que ». Luc emploie exactement la même tournure en 3,1 : « Ponce Pilate gouvernant la Judée ». « Avant » est défendu (Brindle), mais force la phrase."
+    },
+    {
+     "mot": "ἡγεμονεύοντος",
+     "sens_possibles": "être gouverneur ; diriger, commander",
+     "retenu": "gouverneur",
+     "raison": "Luc emploie le même verbe pour Pilate (3,1). Le mot est un peu large : il pourrait désigner une autre charge, mais Luc ne le précise pas."
+    },
+    {
+     "mot": "πᾶσαν τὴν οἰκουμένην",
+     "sens_possibles": "toute la terre habitée ; tout l’Empire romain",
+     "retenu": "le monde entier",
+     "raison": "Le mot veut dire « terre habitée ». L’auteur pense sans doute à l’Empire."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "accord",
+    "note": "La NET a « This was the first registration, taken when Quirinius was governor of Syria ». Même choix pour « premier »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte sûr, mais la phrase du verset 2 est maladroite en grec et une autre lecture est possible.",
+   "entrees": [
+    "O-135",
+    "P-047"
+   ],
+   "effet": "O-135 : le grec va plutôt dans le sens de l’objection. « Premier » pendant que Quirinius gouverne est la lecture simple, et aucune variante ancienne n’appuie « avant ». La réponse « avant » reste possible en grammaire, mais elle repose sur une tournure peu naturelle. Le texte ne dit pas la date : c’est Josèphe qui la donne. P-047 : même effet pour l’écart signalé sur ce recensement.",
+   "sources": [
+    "S-2221",
+    "S-2219",
+    "S-2230",
+    "S-066",
+    "S-104",
+    "S-2231",
+    "S-2232",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-025",
+   "reference": "Luc 24,15-16",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "P75 (P. Bodmer XIV-XV, aujourd’hui Pap. Hanna 1, Vatican), feuillets 2A.6 verso et 2A.7 recto",
+    "type": "manuscrit",
+    "date": "Discutée : 175-199 pour le CNTR, IIIe siècle jusqu’au début du IVe pour Orsini, pas avant le IVe siècle pour Nongbri (2026)",
+    "methode_date": "Forme de l’écriture ; Nongbri ajoute la longueur des feuilles collées pour faire le rouleau de papyrus. Pas de carbone 14 cité dans les pages ouvertes.",
+    "acces": "https://digi.vatlib.it/view/MSS_Pap.Hanna.1(Mater.Verbi)/0060 ; https://digi.vatlib.it/view/MSS_Pap.Hanna.1(Mater.Verbi)/0061",
+    "lu": "Tout le passage sur la transcription du CNTR. Vérifié sur la photo du second feuillet, à partir de « pendant qu’ils parlaient ». La barre oblique sépare les versets.",
+    "restitue": "Rien d’important : un seul n, remplacé par un trait dans le papyrus, est écrit entre parenthèses."
+   },
+   "texte": "και εγενετο εν τω ομειλειν αυτους και συνζητειν και αυτος ι̅ς̅ εγγισας συνεπορευετο αυτοις / οι δε οφθαλμοι αυτων εκρατου(ν)το του μη επιγνωναι αυτον",
+   "translitteration": "kai egeneto en tōi homeilein autous kai synzētein kai autos Iēsous engisas syneporeueto autois / hoi de ophthalmoi autōn ekratounto tou mē epignōnai auton",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "aucune qui change le sens (seule l’orthographe diffère)"
+   },
+   "variantes": [
+    {
+     "temoin": "Codex Vaticanus (03), première main",
+     "lecture": "αυτους, « eux », corrigé en και αυτος, « et lui-même »",
+     "effet": "Faute de copie, sans effet.",
+     "sources": [
+      "S-2219"
+     ]
+    },
+    {
+     "temoin": "Tous les témoins comparés au CNTR",
+     "lecture": "« leurs yeux étaient tenus de ne pas le reconnaître »",
+     "effet": "Le verset 16 ne varie pas.",
+     "sources": [
+      "S-2219"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "ἐγένετο",
+     "base": "γίνομαι",
+     "analyse": "verbe, 3e personne du singulier, aoriste moyen indicatif",
+     "sens": "il arriva"
+    },
+    {
+     "forme": "ἐν",
+     "base": "ἐν",
+     "analyse": "préposition",
+     "sens": "dans, pendant"
+    },
+    {
+     "forme": "τῷ",
+     "base": "ὁ",
+     "analyse": "article, datif singulier neutre",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "ὁμειλεῖν",
+     "base": "ὁμιλέω",
+     "analyse": "verbe, infinitif présent actif (orthographe du papyrus)",
+     "sens": "parler ensemble"
+    },
+    {
+     "forme": "αὐτοὺς",
+     "base": "αὐτός",
+     "analyse": "pronom personnel, accusatif pluriel masculin",
+     "sens": "eux"
+    },
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "συνζητεῖν",
+     "base": "συζητέω",
+     "analyse": "verbe, infinitif présent actif (orthographe du papyrus)",
+     "sens": "discuter"
+    },
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "αὐτὸς",
+     "base": "αὐτός",
+     "analyse": "pronom personnel, nominatif singulier masculin",
+     "sens": "lui-même"
+    },
+    {
+     "forme": "Ἰησοῦς",
+     "base": "Ἰησοῦς",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "Jésus"
+    },
+    {
+     "forme": "ἐγγίσας",
+     "base": "ἐγγίζω",
+     "analyse": "verbe, participe aoriste actif, nominatif singulier masculin",
+     "sens": "s’étant approché"
+    },
+    {
+     "forme": "συνεπορεύετο",
+     "base": "συμπορεύομαι",
+     "analyse": "verbe, 3e personne du singulier, imparfait moyen indicatif",
+     "sens": "il marchait avec"
+    },
+    {
+     "forme": "αὐτοῖς",
+     "base": "αὐτός",
+     "analyse": "pronom personnel, datif pluriel masculin",
+     "sens": "eux"
+    },
+    {
+     "forme": "οἱ",
+     "base": "ὁ",
+     "analyse": "article, nominatif pluriel masculin",
+     "sens": "les (article)"
+    },
+    {
+     "forme": "δὲ",
+     "base": "δέ",
+     "analyse": "conjonction",
+     "sens": "mais"
+    },
+    {
+     "forme": "ὀφθαλμοὶ",
+     "base": "ὀφθαλμός",
+     "analyse": "nom, nominatif pluriel masculin",
+     "sens": "yeux"
+    },
+    {
+     "forme": "αὐτῶν",
+     "base": "αὐτός",
+     "analyse": "pronom personnel, génitif pluriel masculin",
+     "sens": "d’eux"
+    },
+    {
+     "forme": "ἐκρατοῦντο",
+     "base": "κρατέω",
+     "analyse": "verbe, 3e personne du pluriel, imparfait passif indicatif",
+     "sens": "étaient tenus, retenus"
+    },
+    {
+     "forme": "τοῦ",
+     "base": "ὁ",
+     "analyse": "article, génitif singulier neutre",
+     "sens": "de (devant un infinitif)"
+    },
+    {
+     "forme": "μὴ",
+     "base": "μή",
+     "analyse": "adverbe",
+     "sens": "ne pas"
+    },
+    {
+     "forme": "ἐπιγνῶναι",
+     "base": "ἐπιγινώσκω",
+     "analyse": "verbe, infinitif aoriste actif",
+     "sens": "reconnaître"
+    },
+    {
+     "forme": "αὐτόν",
+     "base": "αὐτός",
+     "analyse": "pronom personnel, accusatif singulier masculin",
+     "sens": "lui"
+    }
+   ],
+   "litterale": "Et il arriva, pendant qu’ils parlaient et discutaient, que Jésus lui-même, s’étant approché, marchait avec eux. Mais leurs yeux étaient tenus de ne pas le reconnaître.",
+   "lisible": "Pendant qu’ils parlaient et discutaient, Jésus lui-même s’approcha et se mit à marcher avec eux. Mais leurs yeux étaient empêchés de le reconnaître.",
+   "choix": [
+    {
+     "mot": "ἐκρατοῦντο",
+     "sens_possibles": "étaient tenus, retenus, empêchés",
+     "retenu": "étaient empêchés",
+     "raison": "Le verbe veut dire « tenir avec force ». Il est au passif : quelque chose ou quelqu’un retient leurs yeux. Le texte ne dit pas qui, ni comment."
+    },
+    {
+     "mot": "ἐπιγνῶναι",
+     "sens_possibles": "reconnaître ; connaître vraiment",
+     "retenu": "reconnaître",
+     "raison": "Ils voient un homme et ne savent pas que c’est lui. Le même verbe revient en 24,31, quand leurs yeux « furent ouverts »."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "accord",
+    "note": "La NET a « but their eyes were kept from recognizing him ». Même sens, même passif."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "Texte clair sur le papyrus et stable partout. Seul l’auteur de l’empêchement reste non dit.",
+   "entrees": [
+    "P-033",
+    "O-145",
+    "O-132"
+   ],
+   "effet": "Touche aussi l’argument proposé M-03 (« les Douze connaissaient Jésus, donc pas de confusion »). Dans un sens : des disciples marchent avec lui sans le reconnaître, ce qui affaiblit cet argument. Dans l’autre : pour Luc, ce n’est pas une simple erreur de personne, car leurs yeux sont retenus puis ouverts. Ces deux marcheurs ne font d’ailleurs pas partie des Onze (Luc 24,33).",
+   "sources": [
+    "S-2222",
+    "S-2219",
+    "S-2228",
+    "S-2227",
+    "S-2230",
+    "S-066",
+    "S-2231",
+    "S-2232",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-026",
+   "reference": "Jean 1,1",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "P66 (P. Bodmer II, Cologny), page 1, lignes 1 et 2",
+    "type": "manuscrit",
+    "date": "Discutée : vers 200 pour son premier éditeur, IIIe-IVe siècle pour Orsini, IVe siècle pour Nongbri",
+    "methode_date": "Forme de l’écriture surtout ; pas de carbone 14 cité dans les notices ouvertes. Le Bodmer Lab donne cinq avis, du début du IIe au IVe siècle. Le CNTR retient la date la plus haute (125-174).",
+    "acces": "https://iiif.hedera.unige.ch/iiif/2/bodmerlab/1072205287/1072205287_009.jpg/full/1200,/0/default.jpg",
+    "lu": "Les deux lignes, sur la photo. « et Dieu était la Parole » se lit sans trou, et il n’y a pas d’article devant ce second « Dieu ».",
+    "restitue": "Trois lettres au bout de la première ligne : la fin de « le » et le premier mot « Dieu ». P75, lui, garde tout le verset, vérifié sur la photo : ces mots y sont."
+   },
+   "texte": "εν αρχη ην ο λογος και ο λογος ην προς το[ν θ̅ν̅] και θ̅ς̅ ην ο λογος",
+   "translitteration": "en archēi ēn ho logos kai ho logos ēn pros to[n theon] kai theos ēn ho logos",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "aucune"
+   },
+   "variantes": [
+    {
+     "temoin": "P75, Sinaiticus (01), Vaticanus (03), Alexandrinus (02), Bezae (05)",
+     "lecture": "Même texte, sans article devant le second « Dieu »",
+     "effet": "Aucun : la lecture sans article est très solide.",
+     "sources": [
+      "S-2219",
+      "S-2222",
+      "S-2221"
+     ]
+    },
+    {
+     "temoin": "Codex Washington (W, 032)",
+     "lecture": "και ο θς ην ο λογος, avec l’article",
+     "effet": "La phrase dirait alors que la Parole et « le Dieu » dont on vient de parler sont une seule et même personne. Lecture isolée parmi les témoins de l’Évangile comparés.",
+     "sources": [
+      "S-2219"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ἐν",
+     "base": "ἐν",
+     "analyse": "préposition",
+     "sens": "dans, au"
+    },
+    {
+     "forme": "ἀρχῇ",
+     "base": "ἀρχή",
+     "analyse": "nom, datif singulier féminin",
+     "sens": "commencement"
+    },
+    {
+     "forme": "ἦν",
+     "base": "εἰμί",
+     "analyse": "verbe, 3e personne du singulier, imparfait actif indicatif",
+     "sens": "était"
+    },
+    {
+     "forme": "ὁ",
+     "base": "ὁ",
+     "analyse": "article, nominatif singulier masculin",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "λόγος",
+     "base": "λόγος",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "parole, discours, raison"
+    },
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "ὁ",
+     "base": "ὁ",
+     "analyse": "article, nominatif singulier masculin",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "λόγος",
+     "base": "λόγος",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "parole"
+    },
+    {
+     "forme": "ἦν",
+     "base": "εἰμί",
+     "analyse": "verbe, 3e personne du singulier, imparfait actif indicatif",
+     "sens": "était"
+    },
+    {
+     "forme": "πρὸς",
+     "base": "πρός",
+     "analyse": "préposition",
+     "sens": "vers, auprès de"
+    },
+    {
+     "forme": "τὸν",
+     "base": "ὁ",
+     "analyse": "article, accusatif singulier masculin",
+     "sens": "le (article devant « Dieu »)"
+    },
+    {
+     "forme": "θεὸν",
+     "base": "θεός",
+     "analyse": "nom, accusatif singulier masculin",
+     "sens": "Dieu"
+    },
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "θεὸς",
+     "base": "θεός",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "Dieu, dieu (ici sans article)"
+    },
+    {
+     "forme": "ἦν",
+     "base": "εἰμί",
+     "analyse": "verbe, 3e personne du singulier, imparfait actif indicatif",
+     "sens": "était"
+    },
+    {
+     "forme": "ὁ",
+     "base": "ὁ",
+     "analyse": "article, nominatif singulier masculin",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "λόγος",
+     "base": "λόγος",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "parole (sujet de la phrase)"
+    }
+   ],
+   "litterale": "En [un] commencement était la parole, et la parole était auprès de le Dieu, et dieu était la parole.",
+   "lisible": "Au commencement était la Parole. La Parole était auprès de Dieu, et la Parole était Dieu.",
+   "choix": [
+    {
+     "mot": "θεὸς (sans article)",
+     "sens_possibles": "« la Parole était Dieu » ; « la Parole était divine, de la nature de Dieu » ; « la Parole était un dieu »",
+     "retenu": "la Parole était Dieu",
+     "raison": "En grec, un attribut placé avant le verbe perd souvent son article : l’absence d’article n’oblige donc pas à dire « un dieu ». Mais l’auteur vient d’écrire « auprès du Dieu », avec l’article. Il distingue donc la Parole de ce Dieu-là tout en la disant Dieu. La NET défend la nuance « de même nature que Dieu » ; « un dieu » est possible en grammaire, mais peu probable ici. Le français ne rend pas bien cette différence."
+    },
+    {
+     "mot": "λόγος",
+     "sens_possibles": "parole ; discours ; raison",
+     "retenu": "Parole",
+     "raison": "Le début rappelle Genèse 1, où Dieu crée en parlant. « Raison » reste en arrière-plan pour un lecteur grec."
+    },
+    {
+     "mot": "πρὸς τὸν θεόν",
+     "sens_possibles": "auprès de Dieu ; tourné vers Dieu",
+     "retenu": "auprès de Dieu",
+     "raison": "Avec le verbe « être », l’idée est d’être avec quelqu’un. Le mot garde l’image d’être tourné vers lui."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "nuance",
+    "note": "La NET a « the Word was fully God ». Elle ajoute « fully », absent du grec, et l’explique : le nom sans article décrit la nature, pas la personne."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Le texte est presque certain. Le sens exact de « Dieu » sans article est discuté depuis longtemps et ne se règle pas par la seule grammaire.",
+   "entrees": [
+    "O-143",
+    "O-149",
+    "O-142"
+   ],
+   "effet": "O-143 et O-142 : la formule la plus haute est bien là dès les plus anciens papyrus de Jean, sans variante qui l’adoucisse. O-149 : elle ne dit pas la Trinité. Elle dit deux choses à la fois, « auprès de Dieu » et « Dieu », que la doctrine a voulu tenir ensemble plus tard. Un lecteur qui y voit un être divin distinct du Dieu unique ne viole pas la grammaire. Prudence pour O-142 : P66 et P75 sont peut-être du IVe siècle ; ils ne prouvent pas à eux seuls un texte d’avant Nicée (325).",
+   "sources": [
+    "S-2223",
+    "S-2222",
+    "S-2221",
+    "S-2219",
+    "S-2227",
+    "S-2228",
+    "S-2230",
+    "S-066",
+    "S-2231",
+    "S-2232",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-027",
+   "reference": "Jean 1,18",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "P66 (P. Bodmer II, Cologny), page 2",
+    "type": "manuscrit",
+    "date": "Discutée : vers 200 pour son premier éditeur, IIIe-IVe siècle pour Orsini, IVe siècle pour Nongbri",
+    "methode_date": "Forme de l’écriture surtout ; pas de carbone 14 cité dans les notices ouvertes. Le Bodmer Lab donne cinq avis, du début du IIe au IVe siècle. Le CNTR retient la date la plus haute (125-174).",
+    "acces": "https://iiif.hedera.unige.ch/iiif/2/bodmerlab/1072205287/1072205287_010.jpg/full/1200,/0/default.jpg",
+    "lu": "Tout le verset, sur la photo et sur la transcription du CNTR. Le mot décisif, θς (« Dieu » en abrégé), se lit sans doute possible.",
+    "restitue": "Deux lettres : la fin de « du » (père), au bord droit."
+   },
+   "texte": "θ̅ν̅ ουδεις εωρακεν πωποται μονογενης θ̅ς̅ ο ων εις τον κολπον τ[ου] π̅ρ̅ς̅ εκινος εξηγησατο",
+   "translitteration": "theon oudeis heōraken pōpotai monogenēs theos ho ōn eis ton kolpon t[ou] patros ekinos exēgēsato",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "aucune : le SBLGNT a aussi « Dieu », sans article (deux mots sont écrits autrement)"
+   },
+   "variantes": [
+    {
+     "temoin": "P75, vérifié sur la photo",
+     "lecture": "ο μονογενης θς, avec l’article",
+     "effet": "« le Dieu unique ». Plus facile à lire, donc peut-être une retouche.",
+     "sources": [
+      "S-2219",
+      "S-2222",
+      "S-2233"
+     ]
+    },
+    {
+     "temoin": "Sinaiticus (01), Vaticanus (03), Ephraemi (04)",
+     "lecture": "μονογενης θς, comme P66",
+     "effet": "Aucun. (Le Sinaiticus avait d’abord oublié « celui qui est ».)",
+     "sources": [
+      "S-2219",
+      "S-2221"
+     ]
+    },
+    {
+     "temoin": "Codex Alexandrinus (02), 375-499 selon le CNTR, et la plupart des copies plus tardives",
+     "lecture": "ο μονογενης υιος, « le Fils unique »",
+     "effet": "Le sens change : le Fils n’est plus appelé « Dieu » dans ce verset. En abrégé, une seule lettre sépare les deux mots.",
+     "sources": [
+      "S-2219",
+      "S-2233"
+     ]
+    },
+    {
+     "temoin": "Codex Washington (032)",
+     "lecture": "ει μη ο μονογενης υς, « sinon le Fils unique »",
+     "effet": "La phrase dit alors que le Fils a vu Dieu.",
+     "sources": [
+      "S-2219"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "θεὸν",
+     "base": "θεός",
+     "analyse": "nom, accusatif singulier masculin",
+     "sens": "Dieu (complément)"
+    },
+    {
+     "forme": "οὐδεὶς",
+     "base": "οὐδείς",
+     "analyse": "adjectif, nominatif singulier masculin",
+     "sens": "personne"
+    },
+    {
+     "forme": "ἑώρακεν",
+     "base": "ὁράω",
+     "analyse": "verbe, 3e personne du singulier, parfait actif indicatif",
+     "sens": "a vu"
+    },
+    {
+     "forme": "πώποται",
+     "base": "πώποτε",
+     "analyse": "adverbe (orthographe du papyrus)",
+     "sens": "jamais"
+    },
+    {
+     "forme": "μονογενὴς",
+     "base": "μονογενής",
+     "analyse": "adjectif, nominatif singulier masculin",
+     "sens": "unique, seul de son genre ; enfant unique"
+    },
+    {
+     "forme": "θεὸς",
+     "base": "θεός",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "Dieu, dieu"
+    },
+    {
+     "forme": "ὁ",
+     "base": "ὁ",
+     "analyse": "article, nominatif singulier masculin",
+     "sens": "le, celui (article)"
+    },
+    {
+     "forme": "ὢν",
+     "base": "εἰμί",
+     "analyse": "verbe, participe présent actif, nominatif singulier masculin",
+     "sens": "étant, qui est"
+    },
+    {
+     "forme": "εἰς",
+     "base": "εἰς",
+     "analyse": "préposition",
+     "sens": "vers, dans"
+    },
+    {
+     "forme": "τὸν",
+     "base": "ὁ",
+     "analyse": "article, accusatif singulier masculin",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "κόλπον",
+     "base": "κόλπος",
+     "analyse": "nom, accusatif singulier masculin",
+     "sens": "sein, poitrine ; image d’une grande intimité"
+    },
+    {
+     "forme": "τοῦ",
+     "base": "ὁ",
+     "analyse": "article, génitif singulier masculin",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "πατρὸς",
+     "base": "πατήρ",
+     "analyse": "nom, génitif singulier masculin",
+     "sens": "père"
+    },
+    {
+     "forme": "ἐκῖνος",
+     "base": "ἐκεῖνος",
+     "analyse": "pronom démonstratif, nominatif singulier masculin (orthographe du papyrus)",
+     "sens": "celui-là, c’est lui qui"
+    },
+    {
+     "forme": "ἐξηγήσατο",
+     "base": "ἐξηγέομαι",
+     "analyse": "verbe, 3e personne du singulier, aoriste moyen indicatif",
+     "sens": "a raconté, expliqué, fait connaître"
+    }
+   ],
+   "litterale": "Dieu, personne n’[l’]a vu jamais ; [un] unique dieu, celui étant vers le sein du père, celui-là a expliqué.",
+   "lisible": "Personne n’a jamais vu Dieu. Un Dieu, l’Unique, celui qui est tout contre le Père, c’est lui qui l’a fait connaître.",
+   "choix": [
+    {
+     "mot": "μονογενὴς θεός",
+     "sens_possibles": "« un Dieu unique » ; « l’Unique, qui est Dieu » ; « Dieu, le fils unique »",
+     "retenu": "un Dieu, l’Unique",
+     "raison": "μονογενής dit « seul de son genre » et sert pour un enfant unique (Luc 7,12). Le grec colle deux mots sans article : on peut les lire ensemble ou l’un après l’autre. La traduction garde les deux idées et n’écrit pas « Fils », qui n’est pas dans ce manuscrit."
+    },
+    {
+     "mot": "εἰς τὸν κόλπον",
+     "sens_possibles": "dans le sein ; tout contre la poitrine",
+     "retenu": "tout contre le Père",
+     "raison": "Image d’intimité, comme celui qui est couché près d’un ami à table."
+    },
+    {
+     "mot": "ἐξηγήσατο",
+     "sens_possibles": "raconter ; expliquer ; faire connaître",
+     "retenu": "l’a fait connaître",
+     "raison": "Le verbe n’a pas de complément en grec. On comprend « Dieu »."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "nuance",
+    "note": "La NET a « The only one, himself God ». Même lecture du texte, plus tranchée dans la phrase. Segond (1910) a « le Fils unique », qui suit les copies plus tardives."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "La lecture « Dieu » est bien attestée et très lisible, mais les manuscrits se partagent et la construction reste discutée.",
+   "entrees": [
+    "O-143",
+    "O-149",
+    "O-142",
+    "O-139"
+   ],
+   "effet": "O-143 et O-149 : dans les plus anciennes copies, ce verset appelle « Dieu » celui qui révèle le Père. La Bible Segond, que le dossier cite, a « Fils unique » : elle cache ce point. Mais le même verset dit que personne n’a vu Dieu, et distingue donc cet « Unique » du Père. O-139 : bon exemple d’une variante qui touche la doctrine et qui tient à une seule lettre. Ici, le texte courant du Moyen Âge est moins fort que le texte ancien : les copistes n’ont pas toujours « divinisé » davantage.",
+   "sources": [
+    "S-2223",
+    "S-2222",
+    "S-2221",
+    "S-2219",
+    "S-2227",
+    "S-2228",
+    "S-2230",
+    "S-066",
+    "S-287",
+    "S-2231",
+    "S-2232",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-028",
+   "reference": "Jean 8,58",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "P75 (P. Bodmer XIV-XV, aujourd’hui Pap. Hanna 1, Vatican), feuillet 2B.8 recto",
+    "type": "manuscrit",
+    "date": "Discutée : 175-199 pour le CNTR, IIIe siècle jusqu’au début du IVe pour Orsini, pas avant le IVe siècle pour Nongbri (2026)",
+    "methode_date": "Forme de l’écriture ; Nongbri ajoute la longueur des feuilles collées pour faire le rouleau de papyrus. Pas de carbone 14 cité dans les pages ouvertes.",
+    "acces": "https://digi.vatlib.it/view/MSS_Pap.Hanna.1(Mater.Verbi)/0087",
+    "lu": "Tout le verset, sur la photo et sur la transcription du CNTR.",
+    "restitue": "Rien. P66 a aussi ce verset, mais le mot « moi » (ἐγώ) y est perdu au bord de la page : c’est pourquoi P75 est pris ici."
+   },
+   "texte": "ειπεν αυτοις ι̅ς̅ αμην αμην λεγω υμιν πριν αβρααμ γενεσθαι εγω ειμι",
+   "translitteration": "eipen autois Iēsous amēn amēn legō hymin prin Abraam genesthai egō eimi",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "aucune"
+   },
+   "variantes": [
+    {
+     "temoin": "P66, vérifié sur la photo",
+     "lecture": "Même texte ; ἐγώ perdu, ειμι lu",
+     "effet": "Le verbe au présent est donc attesté par les deux papyrus.",
+     "sources": [
+      "S-2219",
+      "S-2223"
+     ]
+    },
+    {
+     "temoin": "Codex Bezae (D, 05), vers 400",
+     "lecture": "πριν αβρααμ εγω ειμι, sans le verbe « devenir »",
+     "effet": "« Avant Abraham, moi, je suis. » Le contraste est moins net, le sens reste.",
+     "sources": [
+      "S-2219"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "εἶπεν",
+     "base": "λέγω",
+     "analyse": "verbe, 3e personne du singulier, aoriste actif indicatif",
+     "sens": "dit"
+    },
+    {
+     "forme": "αὐτοῖς",
+     "base": "αὐτός",
+     "analyse": "pronom personnel, datif pluriel masculin",
+     "sens": "à eux"
+    },
+    {
+     "forme": "Ἰησοῦς",
+     "base": "Ἰησοῦς",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "Jésus"
+    },
+    {
+     "forme": "ἀμὴν",
+     "base": "ἀμήν",
+     "analyse": "particule",
+     "sens": "amen, vraiment"
+    },
+    {
+     "forme": "ἀμὴν",
+     "base": "ἀμήν",
+     "analyse": "particule",
+     "sens": "amen, vraiment"
+    },
+    {
+     "forme": "λέγω",
+     "base": "λέγω",
+     "analyse": "verbe, 1re personne du singulier, présent actif indicatif",
+     "sens": "je dis"
+    },
+    {
+     "forme": "ὑμῖν",
+     "base": "σύ",
+     "analyse": "pronom personnel, datif pluriel",
+     "sens": "à vous"
+    },
+    {
+     "forme": "πρὶν",
+     "base": "πρίν",
+     "analyse": "conjonction",
+     "sens": "avant que"
+    },
+    {
+     "forme": "Ἀβραὰμ",
+     "base": "Ἀβραάμ",
+     "analyse": "nom, accusatif singulier masculin",
+     "sens": "Abraham"
+    },
+    {
+     "forme": "γενέσθαι",
+     "base": "γίνομαι",
+     "analyse": "verbe, infinitif aoriste moyen",
+     "sens": "devenir, venir à l’existence, naître"
+    },
+    {
+     "forme": "ἐγὼ",
+     "base": "ἐγώ",
+     "analyse": "pronom personnel, nominatif singulier",
+     "sens": "moi, je"
+    },
+    {
+     "forme": "εἰμί",
+     "base": "εἰμί",
+     "analyse": "verbe, 1re personne du singulier, présent actif indicatif",
+     "sens": "je suis (présent)"
+    }
+   ],
+   "litterale": "Jésus leur dit : Amen, amen, je vous dis : avant qu’Abraham soit venu à l’existence, moi, je suis.",
+   "lisible": "Jésus leur dit : « Oui, vraiment, je vous le dis : avant qu’Abraham existe, moi, je suis. »",
+   "choix": [
+    {
+     "mot": "ἐγὼ εἰμί",
+     "sens_possibles": "« moi, je suis », absolu, en écho au nom donné à Moïse ; ou « j’existe déjà », sans allusion",
+     "retenu": "moi, je suis",
+     "raison": "Le grec a un présent là où l’on attend un passé, et n’ajoute aucun attribut. La Septante fait dire à Dieu ἐγώ εἰμι ὁ ὤν, « je suis celui qui est » (Exode 3,14) : le lien est plausible, mais les mots ne sont pas les mêmes. En Jean 9,9, un aveugle guéri dit aussi ἐγώ εἰμι, et cela veut dire « c’est moi ». La formule seule n’est donc pas un nom divin ; ici, c’est la phrase entière qui surprend."
+    },
+    {
+     "mot": "γενέσθαι",
+     "sens_possibles": "devenir ; naître ; venir à l’existence",
+     "retenu": "existe",
+     "raison": "Le grec oppose deux verbes : Abraham « devient », Jésus « est ». Le français simple perd un peu ce contraste."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "accord",
+    "note": "La NET a « before Abraham came into existence, I am! ». Même sens. Sa note y voit une affirmation claire de divinité : c’est une interprétation, pas une traduction."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Les mots sont sûrs et très lisibles. Leur portée (nom divin ou non) est discutée.",
+   "entrees": [
+    "O-143",
+    "O-149"
+   ],
+   "effet": "O-143 : chez Jean, Jésus dit clairement exister avant Abraham ; aucune variante ancienne ne met un passé (« j’étais »). La phrase ne dit pourtant pas « je suis Dieu ». Dans le récit, ses auditeurs prennent des pierres : l’auteur montre qu’ils ont entendu un blasphème. Cela renseigne sur l’Évangile de Jean, pas sur ce que Jésus a vraiment dit. Touche aussi l’argument proposé N-06 (« il dit vrai ou il est fou »).",
+   "sources": [
+    "S-2222",
+    "S-2223",
+    "S-2219",
+    "S-2228",
+    "S-2227",
+    "S-2230",
+    "S-066",
+    "S-2234",
+    "S-2231",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-029",
+   "reference": "Jean 14,6",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "P66 (P. Bodmer II, Cologny), page 104 d’après le numéro écrit en haut",
+    "type": "manuscrit",
+    "date": "Discutée : vers 200 pour son premier éditeur, IIIe-IVe siècle pour Orsini, IVe siècle pour Nongbri",
+    "methode_date": "Forme de l’écriture surtout ; pas de carbone 14 cité dans les notices ouvertes. Le Bodmer Lab donne cinq avis, du début du IIe au IVe siècle. Le CNTR retient la date la plus haute (125-174).",
+    "acces": "https://iiif.hedera.unige.ch/iiif/2/bodmerlab/1072205287/1072205287_108.jpg/full/1200,/0/default.jpg",
+    "lu": "Tout le verset, sur la photo et sur la transcription du CNTR.",
+    "restitue": "Rien d’important : un seul n, remplacé par un trait dans le papyrus, est écrit entre parenthèses."
+   },
+   "texte": "λεγει αυτω ι̅ς̅ εγω ειμι η οδος και η αληθια και η ζωη ουδεις ερχεται προς το(ν) π̅ρ̅α̅ ει μη δι εμου",
+   "translitteration": "legei autōi Iēsous egō eimi hē hodos kai hē alēthia kai hē zōē oudeis erchetai pros ton patera ei mē di emou",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "aucune qui change le sens : le papyrus n’a pas d’article devant « Jésus » et écrit αληθια"
+   },
+   "variantes": [
+    {
+     "temoin": "Sinaiticus (01), Vaticanus (03), Alexandrinus (02), Ephraemi (04), Bezae (05), Washington (032)",
+     "lecture": "Même texte, à l’orthographe et à un article près",
+     "effet": "Aucune variante connue du CNTR ne change le sens.",
+     "sources": [
+      "S-2219"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "λέγει",
+     "base": "λέγω",
+     "analyse": "verbe, 3e personne du singulier, présent actif indicatif",
+     "sens": "dit (présent)"
+    },
+    {
+     "forme": "αὐτῷ",
+     "base": "αὐτός",
+     "analyse": "pronom personnel, datif singulier masculin",
+     "sens": "à lui (Thomas)"
+    },
+    {
+     "forme": "Ἰησοῦς",
+     "base": "Ἰησοῦς",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "Jésus"
+    },
+    {
+     "forme": "ἐγώ",
+     "base": "ἐγώ",
+     "analyse": "pronom personnel, nominatif singulier",
+     "sens": "moi, je"
+    },
+    {
+     "forme": "εἰμι",
+     "base": "εἰμί",
+     "analyse": "verbe, 1re personne du singulier, présent actif indicatif",
+     "sens": "je suis"
+    },
+    {
+     "forme": "ἡ",
+     "base": "ὁ",
+     "analyse": "article, nominatif singulier féminin",
+     "sens": "la (article)"
+    },
+    {
+     "forme": "ὁδὸς",
+     "base": "ὁδός",
+     "analyse": "nom, nominatif singulier féminin",
+     "sens": "chemin, route"
+    },
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "ἡ",
+     "base": "ὁ",
+     "analyse": "article, nominatif singulier féminin",
+     "sens": "la (article)"
+    },
+    {
+     "forme": "ἀληθία",
+     "base": "ἀλήθεια",
+     "analyse": "nom, nominatif singulier féminin (orthographe du papyrus)",
+     "sens": "vérité"
+    },
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "ἡ",
+     "base": "ὁ",
+     "analyse": "article, nominatif singulier féminin",
+     "sens": "la (article)"
+    },
+    {
+     "forme": "ζωὴ",
+     "base": "ζωή",
+     "analyse": "nom, nominatif singulier féminin",
+     "sens": "vie"
+    },
+    {
+     "forme": "οὐδεὶς",
+     "base": "οὐδείς",
+     "analyse": "adjectif, nominatif singulier masculin",
+     "sens": "personne"
+    },
+    {
+     "forme": "ἔρχεται",
+     "base": "ἔρχομαι",
+     "analyse": "verbe, 3e personne du singulier, présent moyen indicatif",
+     "sens": "vient"
+    },
+    {
+     "forme": "πρὸς",
+     "base": "πρός",
+     "analyse": "préposition",
+     "sens": "vers"
+    },
+    {
+     "forme": "τὸν",
+     "base": "ὁ",
+     "analyse": "article, accusatif singulier masculin",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "πατέρα",
+     "base": "πατήρ",
+     "analyse": "nom, accusatif singulier masculin",
+     "sens": "père"
+    },
+    {
+     "forme": "εἰ",
+     "base": "εἰ",
+     "analyse": "conjonction",
+     "sens": "si"
+    },
+    {
+     "forme": "μὴ",
+     "base": "μή",
+     "analyse": "adverbe",
+     "sens": "pas (εἰ μὴ : sauf)"
+    },
+    {
+     "forme": "δι",
+     "base": "διά",
+     "analyse": "préposition",
+     "sens": "à travers, par"
+    },
+    {
+     "forme": "ἐμοῦ",
+     "base": "ἐγώ",
+     "analyse": "pronom personnel, génitif singulier",
+     "sens": "moi"
+    }
+   ],
+   "litterale": "Jésus lui dit : Moi, je suis le chemin et la vérité et la vie ; personne ne vient vers le père, si ce n’est à travers moi.",
+   "lisible": "Jésus lui dit : « Moi, je suis le chemin, la vérité et la vie. Personne ne va vers le Père sans passer par moi. »",
+   "choix": [
+    {
+     "mot": "δι’ ἐμοῦ",
+     "sens_possibles": "par moi ; à travers moi ; grâce à moi",
+     "retenu": "sans passer par moi",
+     "raison": "L’image du chemin est dans la phrase : on passe « à travers ». Le mot ne dit pas comment : foi déclarée, vie droite ou action de Jésus que l’on ignore. Le texte ne tranche pas."
+    },
+    {
+     "mot": "ἔρχεται",
+     "sens_possibles": "vient ; viendra",
+     "retenu": "va",
+     "raison": "Présent de vérité générale. Le grec dit « vient », car Jésus se place du côté du Père."
+    },
+    {
+     "mot": "ἡ ὁδὸς καὶ ἡ ἀλήθεια καὶ ἡ ζωή",
+     "sens_possibles": "trois titres égaux ; ou « le chemin, parce que vérité et vie »",
+     "retenu": "le chemin, la vérité et la vie",
+     "raison": "Le grec met trois fois l’article et relie par « et ». La seconde lecture est possible, car la suite ne parle que du chemin."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "accord",
+    "note": "La NET a « No one comes to the Father except through me ». Même sens."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "Texte complet et net sur la photo, stable dans tous les témoins comparés, mots courants.",
+   "entrees": [
+    "O-028"
+   ],
+   "effet": "O-028 : la phrase est exclusive, « personne… sauf » ; on ne peut pas l’adoucir par la traduction. Mais elle ne dit pas qu’il faut connaître Jésus par son nom avant de mourir : « par moi » laisse la question ouverte. L’objection et la réponse de Vatican II restent donc toutes deux compatibles avec le grec. Touche aussi l’argument proposé N-06 : « je suis la vérité » est bien le texte.",
+   "sources": [
+    "S-2223",
+    "S-2219",
+    "S-2227",
+    "S-2230",
+    "S-066",
+    "S-2231",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-030",
+   "reference": "Matthieu 27,5 et Actes 1,18",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex Vaticanus (B, 03), Vat. gr. 1209, pages 1274 (colonne 2) et 1383 (colonne 1)",
+    "type": "manuscrit",
+    "date": "IVe siècle (325-349 selon le CNTR)",
+    "methode_date": "Forme de l’écriture et du livre seulement. Aucune date écrite n’est signalée dans les notices ouvertes. Le Codex Sinaiticus est du même siècle : on ne peut pas dire lequel des deux est le plus ancien. Le Vaticanus est pris ici parce que ses images sont accessibles ; le site du Sinaiticus ne répondait pas.",
+    "acces": "https://digi.vatlib.it/view/MSS_Vat.gr.1209/1278 ; https://digi.vatlib.it/view/MSS_Vat.gr.1209/1387",
+    "lu": "Les deux versets, sur les photos et sur la transcription du CNTR. La barre oblique sépare Matthieu et Actes. Une main bien plus tardive (IXe-Xe siècle selon le CNTR) a repassé l’encre et ajouté les accents.",
+    "restitue": "Rien d’important : trois n remplacés par un trait dans le manuscrit sont écrits entre parenthèses."
+   },
+   "texte": "και ριψας τα αργυρια εις τον ναον ανεχωρησεν και απελθω(ν) απηγξατο / ουτος με(ν) ουν εκτησατο χωριο(ν) εκ μισθου της αδικιας και πρηνης γενομενος ελακησεν μεσος και εξεχυθη παντα τα σπλαγχνα αυτου",
+   "translitteration": "kai rhipsas ta argyria eis ton naon anechōrēsen kai apelthōn apēnxato / houtos men oun ektēsato chōrion ek misthou tēs adikias kai prēnēs genomenos elakēsen mesos kai exechythē panta ta splanchna autou",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "aucune"
+   },
+   "variantes": [
+    {
+     "temoin": "Codex Sinaiticus (01), IVe siècle, Matthieu",
+     "lecture": "τα λ αργυρια : « les trente pièces d’argent »",
+     "effet": "Précision ajoutée, sans effet.",
+     "sources": [
+      "S-2219"
+     ]
+    },
+    {
+     "temoin": "Alexandrinus (02), Ephraemi (04), Washington (032), Matthieu",
+     "lecture": "εν τω ναω, « dans le sanctuaire » (sur place), au lieu de « dans » avec mouvement",
+     "effet": "Presque rien : Judas jette l’argent dans le Temple.",
+     "sources": [
+      "S-2219"
+     ]
+    },
+    {
+     "temoin": "Les cinq manuscrits comparés, Actes",
+     "lecture": "Tous ont « devenu tête en avant » et « creva par le milieu ».",
+     "effet": "Aucun manuscrit grec comparé ne rapproche les deux morts.",
+     "sources": [
+      "S-2219"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "ῥίψας",
+     "base": "ῥίπτω",
+     "analyse": "verbe, participe aoriste actif, nominatif singulier masculin",
+     "sens": "ayant jeté"
+    },
+    {
+     "forme": "τὰ",
+     "base": "ὁ",
+     "analyse": "article, accusatif pluriel neutre",
+     "sens": "les (article)"
+    },
+    {
+     "forme": "ἀργύρια",
+     "base": "ἀργύριον",
+     "analyse": "nom, accusatif pluriel neutre",
+     "sens": "pièces d’argent"
+    },
+    {
+     "forme": "εἰς",
+     "base": "εἰς",
+     "analyse": "préposition",
+     "sens": "dans"
+    },
+    {
+     "forme": "τὸν",
+     "base": "ὁ",
+     "analyse": "article, accusatif singulier masculin",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "ναὸν",
+     "base": "ναός",
+     "analyse": "nom, accusatif singulier masculin",
+     "sens": "sanctuaire"
+    },
+    {
+     "forme": "ἀνεχώρησεν",
+     "base": "ἀναχωρέω",
+     "analyse": "verbe, 3e personne du singulier, aoriste actif indicatif",
+     "sens": "il se retira"
+    },
+    {
+     "forme": "ἀπελθὼν",
+     "base": "ἀπέρχομαι",
+     "analyse": "verbe, participe aoriste actif, nominatif singulier masculin",
+     "sens": "s’en étant allé"
+    },
+    {
+     "forme": "ἀπήγξατο",
+     "base": "ἀπάγχομαι",
+     "analyse": "verbe, 3e personne du singulier, aoriste moyen indicatif",
+     "sens": "il se pendit (ou s’étrangla)"
+    },
+    {
+     "forme": "οὗτος",
+     "base": "οὗτος",
+     "analyse": "pronom démonstratif, nominatif singulier masculin",
+     "sens": "celui-ci"
+    },
+    {
+     "forme": "μὲν",
+     "base": "μέν",
+     "analyse": "conjonction",
+     "sens": "(marque une étape du récit)"
+    },
+    {
+     "forme": "οὖν",
+     "base": "οὖν",
+     "analyse": "conjonction",
+     "sens": "donc"
+    },
+    {
+     "forme": "ἐκτήσατο",
+     "base": "κτάομαι",
+     "analyse": "verbe, 3e personne du singulier, aoriste moyen indicatif",
+     "sens": "il acquit, se procura"
+    },
+    {
+     "forme": "χωρίον",
+     "base": "χωρίον",
+     "analyse": "nom, accusatif singulier neutre",
+     "sens": "terrain, domaine"
+    },
+    {
+     "forme": "ἐκ",
+     "base": "ἐκ",
+     "analyse": "préposition",
+     "sens": "à partir de, avec"
+    },
+    {
+     "forme": "μισθοῦ",
+     "base": "μισθός",
+     "analyse": "nom, génitif singulier masculin",
+     "sens": "salaire"
+    },
+    {
+     "forme": "τῆς",
+     "base": "ὁ",
+     "analyse": "article, génitif singulier féminin",
+     "sens": "la (article)"
+    },
+    {
+     "forme": "ἀδικίας",
+     "base": "ἀδικία",
+     "analyse": "nom, génitif singulier féminin",
+     "sens": "injustice"
+    },
+    {
+     "forme": "πρηνὴς",
+     "base": "πρηνής",
+     "analyse": "adjectif, nominatif singulier masculin",
+     "sens": "la tête ou la face en avant"
+    },
+    {
+     "forme": "γενόμενος",
+     "base": "γίνομαι",
+     "analyse": "verbe, participe aoriste moyen, nominatif singulier masculin",
+     "sens": "étant devenu, s’étant trouvé"
+    },
+    {
+     "forme": "ἐλάκησεν",
+     "base": "λακάω",
+     "analyse": "verbe, 3e personne du singulier, aoriste actif indicatif",
+     "sens": "il creva, éclata avec bruit"
+    },
+    {
+     "forme": "μέσος",
+     "base": "μέσος",
+     "analyse": "adjectif, nominatif singulier masculin",
+     "sens": "par le milieu"
+    },
+    {
+     "forme": "ἐξεχύθη",
+     "base": "ἐκχέω",
+     "analyse": "verbe, 3e personne du singulier, aoriste passif indicatif",
+     "sens": "furent répandues"
+    },
+    {
+     "forme": "πάντα",
+     "base": "πᾶς",
+     "analyse": "adjectif, nominatif pluriel neutre",
+     "sens": "toutes"
+    },
+    {
+     "forme": "σπλάγχνα",
+     "base": "σπλάγχνον",
+     "analyse": "nom, nominatif pluriel neutre",
+     "sens": "entrailles"
+    },
+    {
+     "forme": "αὐτοῦ",
+     "base": "αὐτός",
+     "analyse": "pronom personnel, génitif singulier masculin",
+     "sens": "de lui"
+    }
+   ],
+   "litterale": "[Mt 27,5] Et, ayant jeté les [pièces] d’argent dans le sanctuaire, il se retira, et, s’en étant allé, il se pendit. [Ac 1,18] Celui-ci donc acquit un terrain avec [le] salaire de l’injustice, et, devenu tête en avant, il creva [par le] milieu, et toutes ses entrailles furent répandues.",
+   "lisible": "[Matthieu] Judas jeta les pièces d’argent dans le sanctuaire et se retira ; puis il s’en alla et se pendit. [Actes] Cet homme acheta donc un terrain avec l’argent de son injustice. Il tomba la tête en avant, son corps éclata par le milieu, et toutes ses entrailles se répandirent.",
+   "choix": [
+    {
+     "mot": "ἀπήγξατο",
+     "sens_possibles": "se pendre ; s’étrangler",
+     "retenu": "se pendit",
+     "raison": "À cette forme du verbe, les dictionnaires donnent « se pendre »."
+    },
+    {
+     "mot": "πρηνὴς γενόμενος",
+     "sens_possibles": "tombé la tête ou la face en avant ; peut-être « devenu enflé »",
+     "retenu": "tomba la tête en avant",
+     "raison": "C’est le sens connu du mot. Le dictionnaire LSJ note « peut-être » un autre sens, « gonflé », pour ce seul verset : une hypothèse, sans autre exemple. Le grec ne dit pas d’où il tombe."
+    },
+    {
+     "mot": "ἐκτήσατο",
+     "sens_possibles": "acheter, acquérir pour soi ; peut-être « faire acquérir »",
+     "retenu": "acheta",
+     "raison": "Le verbe dit qu’on obtient quelque chose pour soi. Dans Matthieu 27,7, ce sont les prêtres qui achètent."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "accord",
+    "note": "La NET a « hanged himself » et « falling headfirst he burst open in the middle ». Même sens dans les deux versets."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte sûr dans les deux livres. Le mot πρηνής dans cette tournure laisse un petit doute.",
+   "entrees": [
+    "O-133"
+   ],
+   "effet": "O-133 : les mots grecs disent bien deux choses différentes. Matthieu raconte une pendaison volontaire ; les Actes, une chute et un ventre ouvert, sans corde. Ils ne sont pas contraires au sens strict, car aucun ne nie l’autre, mais aucun mot ne fait le pont. Le sens « enflé » rendrait l’accord un peu plus facile ; il reste une supposition. L’écart sur l’acheteur du champ est plus net : le verbe des Actes désigne Judas lui-même.",
+   "sources": [
+    "S-2221",
+    "S-2219",
+    "S-2230",
+    "S-066",
+    "S-2231",
+    "S-2232",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-031",
+   "reference": "Romains 1,3-4",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "P10 (P. Oxy. II 209, Harvard, Houghton Library), exercice d’écriture trouvé à Oxyrhynque",
+    "type": "manuscrit",
+    "date": "Début du IVe siècle, vers 316",
+    "methode_date": "La feuille était attachée à un contrat daté de 316, d’après les fouilleurs. A. Luijendijk a retrouvé ce contrat et l’a relié à un certain Leonides. C’est une date par le contexte, plus solide que l’écriture seule, mais elle date le paquet, pas la feuille.",
+    "acces": "https://commons.wikimedia.org/wiki/File:Cambridge_MA,_Harvard_Houghton_Library_Ms_Gr_SM2218_(Papyrus_10)_recto_Romans_1,_1-7_Greek.jpg ; https://greekcntr.org/witnesses/index.html?w=61868&v=45001003",
+    "lu": "Les deux versets, sur la photo et sur la transcription du CNTR. Le mot décisif, ορισθεντος, est entier (coupé entre deux lignes). La barre oblique sépare les versets.",
+    "restitue": "Une lettre de « semence », dans un trou."
+   },
+   "texte": "περι του υ̅υ̅ αυτου του γενομενου εκ σπ[ε]ρματος δαυδ κατα σαρκα / του ορισθεντος υ̅υ̅ θ̅υ̅ εν δυναμει κατα π̅ν̅α̅ αγιωσσυνης εξ αναστασεως νεκρων ι̅η̅υ̅ χ̅ρ̅υ̅ του κ̅υ̅ ημων",
+   "translitteration": "peri tou huiou autou tou genomenou ek sp[e]rmatos Daud kata sarka / tou horisthentos huiou theou en dynamei kata pneuma hagiōssynēs ex anastaseōs nekrōn Iēsou Christou tou kyriou hēmōn",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "aucune qui change le sens (δαυδ et αγιωσσυνης sont des orthographes du copiste)"
+   },
+   "variantes": [
+    {
+     "temoin": "Vaticanus (03, vérifié sur la photo), Sinaiticus (01), Alexandrinus (02), Ephraemi (04)",
+     "lecture": "Mêmes mots, dont ορισθεντος",
+     "effet": "Aucun manuscrit grec comparé n’a « déclaré » ou « montré » avec un autre verbe.",
+     "sources": [
+      "S-2219",
+      "S-2221"
+     ]
+    },
+    {
+     "temoin": "Vulgate latine (texte clémentin de 1598)",
+     "lecture": "qui praedestinatus est Filius Dei, « qui a été prédestiné Fils de Dieu »",
+     "effet": "Le latin glisse vers « prévu d’avance » : cela évite l’idée que Jésus devienne Fils à la résurrection.",
+     "sources": [
+      "S-2235"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "περὶ",
+     "base": "περί",
+     "analyse": "préposition",
+     "sens": "au sujet de"
+    },
+    {
+     "forme": "υἱοῦ",
+     "base": "υἱός",
+     "analyse": "nom, génitif singulier masculin",
+     "sens": "fils"
+    },
+    {
+     "forme": "αὐτοῦ",
+     "base": "αὐτός",
+     "analyse": "pronom personnel, génitif singulier masculin",
+     "sens": "de lui (de Dieu)"
+    },
+    {
+     "forme": "γενομένου",
+     "base": "γίνομαι",
+     "analyse": "verbe, participe aoriste moyen, génitif singulier masculin",
+     "sens": "devenu, venu, né"
+    },
+    {
+     "forme": "ἐκ",
+     "base": "ἐκ",
+     "analyse": "préposition",
+     "sens": "à partir de"
+    },
+    {
+     "forme": "σπέρματος",
+     "base": "σπέρμα",
+     "analyse": "nom, génitif singulier neutre",
+     "sens": "semence, descendance"
+    },
+    {
+     "forme": "Δαυδ",
+     "base": "Δαυίδ",
+     "analyse": "nom propre, ici au génitif (orthographe ou abréviation du papyrus)",
+     "sens": "David"
+    },
+    {
+     "forme": "κατὰ",
+     "base": "κατά",
+     "analyse": "préposition",
+     "sens": "selon"
+    },
+    {
+     "forme": "σάρκα",
+     "base": "σάρξ",
+     "analyse": "nom, accusatif singulier féminin",
+     "sens": "chair"
+    },
+    {
+     "forme": "ὁρισθέντος",
+     "base": "ὁρίζω",
+     "analyse": "verbe, participe aoriste passif, génitif singulier masculin",
+     "sens": "fixé, établi, désigné"
+    },
+    {
+     "forme": "υἱοῦ",
+     "base": "υἱός",
+     "analyse": "nom, génitif singulier masculin",
+     "sens": "fils"
+    },
+    {
+     "forme": "θεοῦ",
+     "base": "θεός",
+     "analyse": "nom, génitif singulier masculin",
+     "sens": "de Dieu"
+    },
+    {
+     "forme": "ἐν",
+     "base": "ἐν",
+     "analyse": "préposition",
+     "sens": "en, avec"
+    },
+    {
+     "forme": "δυνάμει",
+     "base": "δύναμις",
+     "analyse": "nom, datif singulier féminin",
+     "sens": "puissance"
+    },
+    {
+     "forme": "κατὰ",
+     "base": "κατά",
+     "analyse": "préposition",
+     "sens": "selon"
+    },
+    {
+     "forme": "πνεῦμα",
+     "base": "πνεῦμα",
+     "analyse": "nom, accusatif singulier neutre",
+     "sens": "esprit, souffle"
+    },
+    {
+     "forme": "ἁγιωσσύνης",
+     "base": "ἁγιωσύνη",
+     "analyse": "nom, génitif singulier féminin (orthographe du papyrus)",
+     "sens": "de sainteté"
+    },
+    {
+     "forme": "ἐξ",
+     "base": "ἐκ",
+     "analyse": "préposition",
+     "sens": "à partir de, par, depuis"
+    },
+    {
+     "forme": "ἀναστάσεως",
+     "base": "ἀνάστασις",
+     "analyse": "nom, génitif singulier féminin",
+     "sens": "relèvement, résurrection"
+    },
+    {
+     "forme": "νεκρῶν",
+     "base": "νεκρός",
+     "analyse": "adjectif, génitif pluriel masculin",
+     "sens": "de morts (au pluriel)"
+    },
+    {
+     "forme": "Ἰησοῦ",
+     "base": "Ἰησοῦς",
+     "analyse": "nom, génitif singulier masculin",
+     "sens": "Jésus"
+    },
+    {
+     "forme": "Χριστοῦ",
+     "base": "Χριστός",
+     "analyse": "nom, génitif singulier masculin",
+     "sens": "Christ, c’est-à-dire oint"
+    },
+    {
+     "forme": "κυρίου",
+     "base": "κύριος",
+     "analyse": "nom, génitif singulier masculin",
+     "sens": "seigneur"
+    },
+    {
+     "forme": "ἡμῶν",
+     "base": "ἐγώ",
+     "analyse": "pronom personnel, génitif pluriel",
+     "sens": "de nous"
+    }
+   ],
+   "litterale": "au sujet de son fils, celui venu d’une semence de David selon [la] chair, celui établi fils de Dieu en puissance selon [un] esprit de sainteté à partir d’une résurrection de morts, Jésus Christ notre Seigneur",
+   "lisible": "… au sujet de son Fils : par la chair, il est né de la descendance de David ; selon l’Esprit de sainteté, il a été établi Fils de Dieu avec puissance, par la résurrection des morts, lui, Jésus Christ notre Seigneur.",
+   "choix": [
+    {
+     "mot": "ὁρισθέντος",
+     "sens_possibles": "établi, fixé, désigné ; « déclaré » ou « montré » dans beaucoup de Bibles",
+     "retenu": "établi",
+     "raison": "Le verbe veut dire tracer une limite, donc fixer, décider. Il revient huit fois dans le Nouveau Testament, toujours avec ce sens ; en Actes 10,42, Jésus est « établi » juge par Dieu. « Déclaré » adoucit le mot : la NET le dit elle-même."
+    },
+    {
+     "mot": "ἐν δυνάμει",
+     "sens_possibles": "« Fils de Dieu en puissance » (un titre) ; ou « établi avec puissance » (la manière)",
+     "retenu": "Fils de Dieu avec puissance",
+     "raison": "Les mots suivent « Fils de Dieu », donc plutôt le titre. Si c’est le titre, le verset dit un changement de rang, pas forcément le début de la filiation."
+    },
+    {
+     "mot": "ἐξ ἀναστάσεως νεκρῶν",
+     "sens_possibles": "par sa résurrection ; à partir de la résurrection ; par la résurrection des morts en général",
+     "retenu": "par la résurrection des morts",
+     "raison": "Le grec a « de morts », au pluriel, sans « sa ». La cause et le moment se mêlent."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "accord",
+    "note": "La NET a « appointed the Son-of-God-in-power ». Même choix : « établi », et non « déclaré ». Segond (1910) a « déclaré »."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte clair sur la photo et stable partout. « Établi » est bien fondé ; le lien de « avec puissance » reste discuté.",
+   "entrees": [
+    "O-143",
+    "O-126",
+    "O-142"
+   ],
+   "effet": "O-143 : le dossier cite « déclaré Fils de Dieu ». Le grec dit plus fort : « établi ». Cela aide l’objection, car la résurrection y change le rang de Jésus. Mais la phrase commence par « son Fils », avant de parler de sa naissance et de la résurrection : pour Paul, il semble donc déjà Fils. O-126 : « né de la descendance de David selon la chair » décrit un homme, ce qui va mal avec un Jésus seulement céleste. O-142 : une copie trouvée attachée à un papier de 316 est probablement d’avant Nicée (325), ou de la même époque.",
+   "sources": [
+    "S-2219",
+    "S-2225",
+    "S-2226",
+    "S-2221",
+    "S-2235",
+    "S-2230",
+    "S-066",
+    "S-287",
+    "S-2231",
+    "S-2232",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-032",
+   "reference": "Romains 5,12",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex Vaticanus (B, 03), Vat. gr. 1209, page 1449, colonne 3",
+    "type": "manuscrit",
+    "date": "IVe siècle (325-349 selon le CNTR)",
+    "methode_date": "Forme de l’écriture et du livre seulement. Aucune date écrite n’est signalée dans les notices ouvertes. Le Codex Sinaiticus est du même siècle : on ne peut pas dire lequel des deux est le plus ancien. Le Vaticanus est pris ici parce que ses images sont accessibles ; le site du Sinaiticus ne répondait pas.",
+    "acces": "https://digi.vatlib.it/view/MSS_Vat.gr.1209/1453",
+    "lu": "Tout le verset, sur la photo et sur la transcription du CNTR. Une main bien plus tardive (IXe-Xe siècle selon le CNTR) a repassé l’encre et ajouté les accents.",
+    "restitue": "Rien d’important : un seul n, remplacé par un trait dans le manuscrit, est écrit entre parenthèses."
+   },
+   "texte": "δια τουτο ωσπερ δι ενος ανθρωπου η αμαρτια εις το(ν) κοσμον εισηλθεν και δια της αμαρτιας ο θανατος και ουτως εις παντας ανθρωπους ο θανατος διηλθεν εφ ω παντες ημαρτον",
+   "translitteration": "dia touto hōsper di henos anthrōpou hē hamartia eis ton kosmon eisēlthen kai dia tēs hamartias ho thanatos kai houtōs eis pantas anthrōpous ho thanatos diēlthen eph hōi pantes hēmarton",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "aucune"
+   },
+   "variantes": [
+    {
+     "temoin": "0220, parchemin plus ancien (275-324 selon le CNTR, par l’écriture)",
+     "lecture": "δια τουτο ωσπερ δι εν[ος…] … ο θαν[ατος διηλθεν εφ ω παντες ημαρτο]ν",
+     "effet": "Le début est lisible et identique. Mais « parce que tous ont péché » est perdu, sauf la dernière lettre : ce fragment ne peut pas trancher.",
+     "sources": [
+      "S-2219"
+     ]
+    },
+    {
+     "temoin": "Vulgate latine (texte clémentin de 1598)",
+     "lecture": "in quo omnes peccaverunt, « en qui tous ont péché »",
+     "effet": "Le sens change : tous auraient péché en Adam. Augustin s’appuie sur cette lecture.",
+     "sources": [
+      "S-2235",
+      "S-2236"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "διὰ",
+     "base": "διά",
+     "analyse": "préposition",
+     "sens": "à cause de"
+    },
+    {
+     "forme": "τοῦτο",
+     "base": "οὗτος",
+     "analyse": "pronom démonstratif, accusatif singulier neutre",
+     "sens": "cela"
+    },
+    {
+     "forme": "ὥσπερ",
+     "base": "ὥσπερ",
+     "analyse": "conjonction",
+     "sens": "de même que"
+    },
+    {
+     "forme": "δι",
+     "base": "διά",
+     "analyse": "préposition",
+     "sens": "par, à travers"
+    },
+    {
+     "forme": "ἑνὸς",
+     "base": "εἷς",
+     "analyse": "adjectif, génitif singulier masculin",
+     "sens": "un seul"
+    },
+    {
+     "forme": "ἀνθρώπου",
+     "base": "ἄνθρωπος",
+     "analyse": "nom, génitif singulier masculin",
+     "sens": "homme, être humain"
+    },
+    {
+     "forme": "ἁμαρτία",
+     "base": "ἁμαρτία",
+     "analyse": "nom, nominatif singulier féminin",
+     "sens": "péché, faute (nom féminin)"
+    },
+    {
+     "forme": "εἰς",
+     "base": "εἰς",
+     "analyse": "préposition",
+     "sens": "vers, dans"
+    },
+    {
+     "forme": "κόσμον",
+     "base": "κόσμος",
+     "analyse": "nom, accusatif singulier masculin",
+     "sens": "monde"
+    },
+    {
+     "forme": "εἰσῆλθεν",
+     "base": "εἰσέρχομαι",
+     "analyse": "verbe, 3e personne du singulier, aoriste actif indicatif",
+     "sens": "entra"
+    },
+    {
+     "forme": "διὰ",
+     "base": "διά",
+     "analyse": "préposition",
+     "sens": "par, à travers"
+    },
+    {
+     "forme": "ἁμαρτίας",
+     "base": "ἁμαρτία",
+     "analyse": "nom, génitif singulier féminin",
+     "sens": "péché"
+    },
+    {
+     "forme": "θάνατος",
+     "base": "θάνατος",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "mort (nom masculin)"
+    },
+    {
+     "forme": "οὕτως",
+     "base": "οὕτω(ς)",
+     "analyse": "adverbe",
+     "sens": "ainsi"
+    },
+    {
+     "forme": "πάντας",
+     "base": "πᾶς",
+     "analyse": "adjectif, accusatif pluriel masculin",
+     "sens": "tous"
+    },
+    {
+     "forme": "ἀνθρώπους",
+     "base": "ἄνθρωπος",
+     "analyse": "nom, accusatif pluriel masculin",
+     "sens": "les hommes, les humains"
+    },
+    {
+     "forme": "διῆλθεν",
+     "base": "διέρχομαι",
+     "analyse": "verbe, 3e personne du singulier, aoriste actif indicatif",
+     "sens": "passa, se répandit"
+    },
+    {
+     "forme": "ἐφ",
+     "base": "ἐπί",
+     "analyse": "préposition",
+     "sens": "sur (avec ᾧ : voir « choix »)"
+    },
+    {
+     "forme": "ᾧ",
+     "base": "ὅς",
+     "analyse": "pronom relatif, datif singulier neutre",
+     "sens": "lequel, quoi (masculin ou neutre, pas féminin)"
+    },
+    {
+     "forme": "πάντες",
+     "base": "πᾶς",
+     "analyse": "adjectif, nominatif pluriel masculin",
+     "sens": "tous"
+    },
+    {
+     "forme": "ἥμαρτον",
+     "base": "ἁμαρτάνω",
+     "analyse": "verbe, 3e personne du pluriel, aoriste actif indicatif",
+     "sens": "péchèrent, ont péché"
+    }
+   ],
+   "litterale": "À cause de cela, comme par un seul homme le péché entra dans le monde, et par le péché la mort, et [comme] ainsi vers tous les hommes la mort passa, sur quoi tous péchèrent…",
+   "lisible": "C’est pourquoi, de même que le péché est entré dans le monde par un seul homme, et par le péché la mort, et qu’ainsi la mort a atteint tous les hommes, parce que tous ont péché…",
+   "choix": [
+    {
+     "mot": "ἐφ’ ᾧ",
+     "sens_possibles": "« parce que » ; « en qui » (en Adam) ; « sur la base de quoi » ; « avec ce résultat que »",
+     "retenu": "parce que",
+     "raison": "C’est le choix de la NET et de Segond, et le plus simple dans la phrase. Mot à mot, c’est « sur quoi ». « En qui » demande de remonter très loin, jusqu’à « un seul homme », et le grec aurait plutôt un autre petit mot pour « en ». Le pronom ne peut pas viser « péché », qui est féminin ; il pourrait viser « mort », qui est masculin. La NET signale que le débat reste ouvert."
+    },
+    {
+     "mot": "ἥμαρτον",
+     "sens_possibles": "ont péché (chacun) ; péchèrent (d’un coup, en Adam)",
+     "retenu": "ont péché",
+     "raison": "La forme verbale convient aux deux. Le sens dépend donc de ἐφ’ ᾧ et de la suite."
+    },
+    {
+     "mot": "fin du verset",
+     "sens_possibles": "phrase finie ou phrase coupée",
+     "retenu": "phrase laissée en suspens (…)",
+     "raison": "Paul commence « de même que… » et ne donne pas tout de suite le second terme."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "accord",
+    "note": "La NET a « so death spread to all people because all sinned ». Même choix, avec une note sur les autres lectures."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Texte sûr. La petite expression décisive a plusieurs sens possibles.",
+   "entrees": [
+    "O-022",
+    "O-009"
+   ],
+   "effet": "O-022 : le grec ne dit pas « en qui tous ont péché ». La phrase latine lue par Augustin va plus loin que l’original, et l’idée d’une culpabilité reçue d’Adam perd là un appui. Elle n’est pas réfutée pour autant : Paul dit bien que le péché et la mort sont entrés « par un seul homme ». O-009 : ici, la mort passe « à tous les hommes » ; le verset ne parle pas des animaux. Touche aussi l’argument proposé N-08 (« sans Adam réel, le salut n’a plus d’objet ») : le grec met le péché de chacun à côté de celui du premier homme.",
+   "sources": [
+    "S-2221",
+    "S-2219",
+    "S-2235",
+    "S-2236",
+    "S-2230",
+    "S-066",
+    "S-2231",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-033",
+   "reference": "1 Corinthiens 15,3-8",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "P46 (P. Chester Beatty II, Dublin), feuillet 57, deux faces ; trou comblé d’après le Codex Vaticanus, page 1474",
+    "type": "manuscrit",
+    "date": "Vers 175-225 ; 150-250 si l’on veut être presque sûr (Griffin)",
+    "methode_date": "Forme de l’écriture seulement. Griffin souligne que son estimation est provisoire. Pas de carbone 14 cité dans les pages ouvertes.",
+    "acces": "https://images.csntm.org/IIIFServer.ashx/GA_P46/P46_057a_k.jpg/full/1500,/0/native.jpg ; https://images.csntm.org/IIIFServer.ashx/GA_P46/P46_057b_k.jpg/full/1500,/0/native.jpg ; https://digi.vatlib.it/view/MSS_Vat.gr.1209/1478",
+    "lu": "Les versets 3 et 4 presque en entier, le début du verset 5 (« apparu à Céphas, puis… »), puis tout depuis « restent jusqu’à maintenant ». Vérifié sur les photos des deux faces. La barre oblique sépare les versets.",
+    "restitue": "Le bas de la page est cassé. Manquent dans P46 : « aux Douze » et « ensuite il est apparu à plus de cinq cents frères en une seule fois, dont la plupart ». Ces mots sont dans le Vaticanus, lu sur la photo."
+   },
+   "texte": "παρεδωκα γαρ υμειν εν πρωτοις ο και παρελαβον οτι χ̅ρ̅ς̅ απεθανεν υπερ των αμαρτιων ημων κατα τας γραφας / κα[ι οτι] εταφη και οτι εγηγερται τ[η ημε]ρα τη τριτη κατα τας γρ[αφας / και οτι] ωφθη κηφα ειτα τ[οις δωδεκα / επειτα ωφθη επανω πεντακοσιοις αδελφοις εφαπαξ εξ ων οι πλειονες] μενουσιν εως αρτι τινες δε εκοιμηθησαν / επειτα ωφθη ιακωβω επειτα τοις αποστολοις πασιν / εσχατον δε παντων ωσπερει τω εκτρωματι ωφθη καμοι",
+   "translitteration": "paredōka gar hymein en prōtois ho kai parelabon hoti Christos apethanen hyper tōn hamartiōn hēmōn kata tas graphas / ka[i hoti] etaphē kai hoti egēgertai t[ēi hēme]rai tēi tritēi kata tas gr[aphas / kai hoti] ōphthē Kēphai eita t[ois dōdeka / epeita ōphthē epanō pentakosiois adelphois ephapax ex hōn hoi pleiones] menousin heōs arti tines de ekoimēthēsan / epeita ōphthē Iakōbōi epeita tois apostolois pasin / eschaton de pantōn hōsperei tōi ektrōmati ōphthē kamoi",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "aucune qui change le sens : P46 a επειτα (« ensuite ») au lieu de εἶτα (« puis ») au verset 7"
+   },
+   "variantes": [
+    {
+     "temoin": "P123 (P. Oxy. 4844), IVe siècle par l’écriture",
+     "lecture": "ωφθη επαν[ω] πε[ντακοσιοις…]",
+     "effet": "Le début de « plus de cinq cents » y est lisible : la phrase ne dépend pas du seul Vaticanus.",
+     "sources": [
+      "S-2219"
+     ]
+    },
+    {
+     "temoin": "Vaticanus (03), Sinaiticus (01), Alexandrinus (02)",
+     "lecture": "Mêmes témoins, même ordre ; « puis » et « ensuite » varient",
+     "effet": "Aucun : la liste de Céphas à Paul est la même partout.",
+     "sources": [
+      "S-2219",
+      "S-2221"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "παρέδωκα",
+     "base": "παραδίδωμι",
+     "analyse": "verbe, 1re personne du singulier, aoriste actif indicatif",
+     "sens": "j’ai transmis"
+    },
+    {
+     "forme": "γὰρ",
+     "base": "γάρ",
+     "analyse": "conjonction",
+     "sens": "car"
+    },
+    {
+     "forme": "ὑμεῖν",
+     "base": "σύ",
+     "analyse": "pronom personnel, datif pluriel (orthographe du papyrus)",
+     "sens": "à vous"
+    },
+    {
+     "forme": "πρώτοις",
+     "base": "πρῶτος",
+     "analyse": "adjectif, datif pluriel neutre",
+     "sens": "premières choses (« parmi les premières » : avant tout)"
+    },
+    {
+     "forme": "παρέλαβον",
+     "base": "παραλαμβάνω",
+     "analyse": "verbe, 1re personne du singulier, aoriste actif indicatif",
+     "sens": "j’ai reçu"
+    },
+    {
+     "forme": "Χριστὸς",
+     "base": "Χριστός",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "Christ"
+    },
+    {
+     "forme": "ἀπέθανεν",
+     "base": "ἀποθνῄσκω",
+     "analyse": "verbe, 3e personne du singulier, aoriste actif indicatif",
+     "sens": "mourut"
+    },
+    {
+     "forme": "ὑπὲρ",
+     "base": "ὑπέρ",
+     "analyse": "préposition",
+     "sens": "pour, au sujet de"
+    },
+    {
+     "forme": "ἁμαρτιῶν",
+     "base": "ἁμαρτία",
+     "analyse": "nom, génitif pluriel féminin",
+     "sens": "péchés"
+    },
+    {
+     "forme": "ἡμῶν",
+     "base": "ἐγώ",
+     "analyse": "pronom personnel, génitif pluriel",
+     "sens": "de nous"
+    },
+    {
+     "forme": "κατὰ",
+     "base": "κατά",
+     "analyse": "préposition",
+     "sens": "selon"
+    },
+    {
+     "forme": "γραφάς",
+     "base": "γραφή",
+     "analyse": "nom, accusatif pluriel féminin",
+     "sens": "écrits, Écritures"
+    },
+    {
+     "forme": "ἐτάφη",
+     "base": "θάπτω",
+     "analyse": "verbe, 3e personne du singulier, aoriste passif indicatif",
+     "sens": "fut enseveli"
+    },
+    {
+     "forme": "ἐγήγερται",
+     "base": "ἐγείρω",
+     "analyse": "verbe, 3e personne du singulier, parfait passif indicatif",
+     "sens": "a été relevé et le reste (parfait)"
+    },
+    {
+     "forme": "ἡμέρᾳ",
+     "base": "ἡμέρα",
+     "analyse": "nom, datif singulier féminin",
+     "sens": "jour"
+    },
+    {
+     "forme": "τρίτῃ",
+     "base": "τρίτος",
+     "analyse": "adjectif, datif singulier féminin",
+     "sens": "troisième"
+    },
+    {
+     "forme": "ὤφθη",
+     "base": "ὁράω",
+     "analyse": "verbe, 3e personne du singulier, aoriste passif indicatif",
+     "sens": "fut vu de, se montra à, apparut à"
+    },
+    {
+     "forme": "Κηφᾷ",
+     "base": "Κηφᾶς",
+     "analyse": "nom, datif singulier masculin",
+     "sens": "Céphas, nom araméen de Pierre"
+    },
+    {
+     "forme": "εἶτα",
+     "base": "εἶτα",
+     "analyse": "adverbe",
+     "sens": "puis"
+    },
+    {
+     "forme": "δώδεκα",
+     "base": "δώδεκα",
+     "analyse": "adjectif, datif pluriel masculin",
+     "sens": "douze"
+    },
+    {
+     "forme": "ἔπειτα",
+     "base": "ἔπειτα",
+     "analyse": "adverbe",
+     "sens": "ensuite"
+    },
+    {
+     "forme": "ἐπάνω",
+     "base": "ἐπάνω",
+     "analyse": "adverbe",
+     "sens": "plus de"
+    },
+    {
+     "forme": "πεντακοσίοις",
+     "base": "πεντακόσιοι",
+     "analyse": "adjectif, datif pluriel masculin",
+     "sens": "cinq cents"
+    },
+    {
+     "forme": "ἀδελφοῖς",
+     "base": "ἀδελφός",
+     "analyse": "nom, datif pluriel masculin",
+     "sens": "frères"
+    },
+    {
+     "forme": "ἐφάπαξ",
+     "base": "ἐφάπαξ",
+     "analyse": "adverbe",
+     "sens": "en une seule fois"
+    },
+    {
+     "forme": "πλείονες",
+     "base": "πολύς",
+     "analyse": "adjectif, nominatif pluriel masculin, comparatif",
+     "sens": "la plupart"
+    },
+    {
+     "forme": "μένουσιν",
+     "base": "μένω",
+     "analyse": "verbe, 3e personne du pluriel, présent actif indicatif",
+     "sens": "restent"
+    },
+    {
+     "forme": "ἕως",
+     "base": "ἕως",
+     "analyse": "préposition",
+     "sens": "jusqu’à"
+    },
+    {
+     "forme": "ἄρτι",
+     "base": "ἄρτι",
+     "analyse": "adverbe",
+     "sens": "maintenant"
+    },
+    {
+     "forme": "τινὲς",
+     "base": "τις",
+     "analyse": "pronom interrogatif ou indéfini, nominatif pluriel masculin",
+     "sens": "quelques-uns"
+    },
+    {
+     "forme": "ἐκοιμήθησαν",
+     "base": "κοιμάομαι",
+     "analyse": "verbe, 3e personne du pluriel, aoriste passif indicatif",
+     "sens": "se sont endormis, sont morts"
+    },
+    {
+     "forme": "Ἰακώβῳ",
+     "base": "Ἰάκωβος",
+     "analyse": "nom, datif singulier masculin",
+     "sens": "Jacques"
+    },
+    {
+     "forme": "ἀποστόλοις",
+     "base": "ἀπόστολος",
+     "analyse": "nom, datif pluriel masculin",
+     "sens": "envoyés, apôtres"
+    },
+    {
+     "forme": "πᾶσιν",
+     "base": "πᾶς",
+     "analyse": "adjectif, datif pluriel masculin",
+     "sens": "tous"
+    },
+    {
+     "forme": "ἔσχατον",
+     "base": "ἔσχατος",
+     "analyse": "adjectif, accusatif singulier neutre",
+     "sens": "en dernier"
+    },
+    {
+     "forme": "πάντων",
+     "base": "πᾶς",
+     "analyse": "adjectif, génitif pluriel neutre",
+     "sens": "de tous"
+    },
+    {
+     "forme": "ὡσπερεὶ",
+     "base": "ὡσπερεί",
+     "analyse": "conjonction",
+     "sens": "comme si c’était"
+    },
+    {
+     "forme": "ἐκτρώματι",
+     "base": "ἔκτρωμα",
+     "analyse": "nom, datif singulier neutre",
+     "sens": "avorton, enfant né avant terme"
+    },
+    {
+     "forme": "κἀμοί",
+     "base": "κἀγώ",
+     "analyse": "pronom personnel, datif singulier",
+     "sens": "à moi aussi"
+    }
+   ],
+   "litterale": "Car je vous ai transmis, parmi les premières [choses], ce que j’ai aussi reçu : que Christ mourut pour nos péchés selon les écritures, et qu’il fut enseveli, et qu’il a été relevé le jour, le troisième, selon les écritures, et qu’il fut vu de Céphas, puis des douze ; ensuite il fut vu de plus de cinq cents frères en une fois, dont la plupart restent jusqu’à maintenant, mais quelques-uns s’endormirent ; ensuite il fut vu de Jacques, ensuite de tous les apôtres ; et, en dernier de tous, comme de l’avorton, il fut vu aussi de moi.",
+   "lisible": "Je vous ai transmis avant tout ce que j’avais moi-même reçu : le Christ est mort pour nos péchés, selon les Écritures ; il a été enseveli ; il a été relevé le troisième jour, selon les Écritures ; il est apparu à Céphas, puis aux Douze. Ensuite, il est apparu à plus de cinq cents frères en une seule fois ; la plupart vivent encore, quelques-uns sont morts. Ensuite, il est apparu à Jacques, ensuite à tous les apôtres. Et en tout dernier, il m’est apparu à moi aussi, comme à l’avorton.",
+   "choix": [
+    {
+     "mot": "ὤφθη",
+     "sens_possibles": "fut vu par ; se montra à ; apparut à",
+     "retenu": "est apparu à",
+     "raison": "Le verbe « voir » est au passif, avec la personne au datif. Il sert dans les Actes pour une vision de nuit (16,9), pour un ange (7,30) et pour une rencontre ordinaire (7,26). Il ne dit donc pas si Jésus a été vu avec un corps ou dans une vision. Paul emploie le même mot pour lui-même et pour les autres."
+    },
+    {
+     "mot": "ἐγήγερται",
+     "sens_possibles": "a été relevé (par Dieu) ; s’est réveillé ; est ressuscité",
+     "retenu": "a été relevé",
+     "raison": "Forme passive, au parfait : l’état dure. Le verbe « réveiller » est courant pour les morts dans ces textes."
+    },
+    {
+     "mot": "ἐν πρώτοις",
+     "sens_possibles": "en premier (temps) ; avant tout (importance)",
+     "retenu": "avant tout",
+     "raison": "Les deux sont possibles. La liste qui suit ressemble à un résumé de l’essentiel."
+    },
+    {
+     "mot": "ἔκτρωμα",
+     "sens_possibles": "avorton ; enfant né avant terme ; mot de mépris",
+     "retenu": "avorton",
+     "raison": "Paul se rabaisse : il ajoute qu’il est le moindre des apôtres."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "accord",
+    "note": "La NET a « he appeared to more than 500 of the brothers and sisters at one time ». Même sens ; « and sisters » est un ajout, signalé dans sa note."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "La plus grande partie est lue dans P46, le reste dans le Vaticanus, et les autres témoins s’accordent. La traduction laisse ouverte la nature des apparitions.",
+   "entrees": [
+    "P-033",
+    "O-145",
+    "O-132",
+    "O-138",
+    "P-034",
+    "O-126"
+   ],
+   "effet": "P-033 : « transmis » et « reçu » montrent que Paul cite une liste plus ancienne que sa lettre. Mais le verbe d’apparition ne dit pas comment on a vu, ce qui laisse place aux visions (O-145). O-145 : « plus de cinq cents » est bien dans le texte ancien, même si ces mots sont perdus dans P46. P-034 et O-138 : la liste dit « enseveli », puis « relevé » ; elle ne parle ni d’un tombeau vide ni de femmes. O-126 : mourir et être enseveli décrivent un homme. Une liste ancienne n’est pas une preuve que les faits ont eu lieu.",
+   "sources": [
+    "S-2224",
+    "S-2229",
+    "S-2221",
+    "S-2219",
+    "S-2230",
+    "S-066",
+    "S-2231",
+    "S-2232",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-034",
+   "reference": "Philippiens 2,6-7",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "P46 (P. Chester Beatty II, Dublin), feuillet 87, face Philippiens 1,30 à 2,12",
+    "type": "manuscrit",
+    "date": "Vers 175-225 ; 150-250 si l’on veut être presque sûr (Griffin)",
+    "methode_date": "Forme de l’écriture seulement. Griffin souligne que son estimation est provisoire. Pas de carbone 14 cité dans les pages ouvertes.",
+    "acces": "https://images.csntm.org/IIIFServer.ashx/GA_P46/P46_087b_k.jpg/full/1500,/0/native.jpg",
+    "lu": "Les deux versets, sur la photo et sur les transcriptions du CNTR et de Münster. Une seule lettre (l’alpha de « estima ») est abîmée.",
+    "restitue": "rien"
+   },
+   "texte": "ος εν μορφη θ̅υ̅ υπαρχων ουχ αρπαγμον ηγησατο ειναι ισα θ̅ω̅ / αλλα εαυτον εκενωσεν μορφην δουλου λαβων εν ομοιωματι ανθρωπου γενομενος και σχηματι ευρεθεις ως ανθρωπος",
+   "translitteration": "hos en morphēi theou hyparchōn ouch harpagmon hēgēsato einai isa theōi / alla heauton ekenōsen morphēn doulou labōn en homoiōmati anthrōpou genomenos kai schēmati heuretheis hōs anthrōpos",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "P46 n’a pas le petit mot τό devant « être », et il a « d’homme » au singulier au lieu de « d’hommes ». Le sens reste le même."
+   },
+   "variantes": [
+    {
+     "temoin": "Vaticanus (03), Sinaiticus (01), Alexandrinus (02), Ephraemi (04)",
+     "lecture": "το ειναι ισα θεω, « le fait d’être à égalité avec Dieu »",
+     "effet": "Avec l’article, « être à égalité » ressemble plus à une chose déjà connue. Différence légère. Le copiste de P46 a pu sauter ce « to », car le mot d’avant finit par ces deux lettres.",
+     "sources": [
+      "S-2219",
+      "S-2221",
+      "S-2224",
+      "S-2220"
+     ]
+    },
+    {
+     "temoin": "Les mêmes",
+     "lecture": "ανθρωπων, « d’hommes », au pluriel",
+     "effet": "Très léger.",
+     "sources": [
+      "S-2219",
+      "S-2221"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ὃς",
+     "base": "ὅς",
+     "analyse": "pronom relatif, nominatif singulier masculin",
+     "sens": "lui qui"
+    },
+    {
+     "forme": "ἐν",
+     "base": "ἐν",
+     "analyse": "préposition",
+     "sens": "dans, en"
+    },
+    {
+     "forme": "μορφῇ",
+     "base": "μορφή",
+     "analyse": "nom, datif singulier féminin",
+     "sens": "forme, aspect, condition"
+    },
+    {
+     "forme": "θεοῦ",
+     "base": "θεός",
+     "analyse": "nom, génitif singulier masculin",
+     "sens": "de Dieu"
+    },
+    {
+     "forme": "ὑπάρχων",
+     "base": "ὑπάρχω",
+     "analyse": "verbe, participe présent actif, nominatif singulier masculin",
+     "sens": "étant, se trouvant"
+    },
+    {
+     "forme": "οὐχ",
+     "base": "οὐ",
+     "analyse": "adverbe",
+     "sens": "ne pas"
+    },
+    {
+     "forme": "ἁρπαγμὸν",
+     "base": "ἁρπαγμός",
+     "analyse": "nom, accusatif singulier masculin",
+     "sens": "prise, chose à prendre ou à garder pour soi ; mot rare (voir « choix »)"
+    },
+    {
+     "forme": "ἡγήσατο",
+     "base": "ἡγέομαι",
+     "analyse": "verbe, 3e personne du singulier, aoriste moyen indicatif",
+     "sens": "il estima"
+    },
+    {
+     "forme": "εἶναι",
+     "base": "εἰμί",
+     "analyse": "verbe, infinitif présent actif",
+     "sens": "être"
+    },
+    {
+     "forme": "ἴσα",
+     "base": "ἴσος",
+     "analyse": "adjectif, accusatif pluriel neutre",
+     "sens": "à égalité (adverbe)"
+    },
+    {
+     "forme": "θεῷ",
+     "base": "θεός",
+     "analyse": "nom, datif singulier masculin",
+     "sens": "avec Dieu"
+    },
+    {
+     "forme": "ἀλλὰ",
+     "base": "ἀλλά",
+     "analyse": "conjonction",
+     "sens": "mais"
+    },
+    {
+     "forme": "ἑαυτὸν",
+     "base": "ἑαυτοῦ",
+     "analyse": "pronom personnel, accusatif singulier masculin",
+     "sens": "lui-même"
+    },
+    {
+     "forme": "ἐκένωσεν",
+     "base": "κενόω",
+     "analyse": "verbe, 3e personne du singulier, aoriste actif indicatif",
+     "sens": "il vida"
+    },
+    {
+     "forme": "μορφὴν",
+     "base": "μορφή",
+     "analyse": "nom, accusatif singulier féminin",
+     "sens": "forme, condition"
+    },
+    {
+     "forme": "δούλου",
+     "base": "δοῦλος",
+     "analyse": "nom, génitif singulier masculin",
+     "sens": "d’esclave"
+    },
+    {
+     "forme": "λαβὼν",
+     "base": "λαμβάνω",
+     "analyse": "verbe, participe aoriste actif, nominatif singulier masculin",
+     "sens": "ayant pris"
+    },
+    {
+     "forme": "ἐν",
+     "base": "ἐν",
+     "analyse": "préposition",
+     "sens": "dans, en"
+    },
+    {
+     "forme": "ὁμοιώματι",
+     "base": "ὁμοίωμα",
+     "analyse": "nom, datif singulier neutre",
+     "sens": "ressemblance"
+    },
+    {
+     "forme": "ἀνθρώπου",
+     "base": "ἄνθρωπος",
+     "analyse": "nom, génitif singulier masculin (pluriel dans les autres témoins)",
+     "sens": "d’un homme"
+    },
+    {
+     "forme": "γενόμενος",
+     "base": "γίνομαι",
+     "analyse": "verbe, participe aoriste moyen, nominatif singulier masculin",
+     "sens": "étant devenu"
+    },
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "σχήματι",
+     "base": "σχῆμα",
+     "analyse": "nom, datif singulier neutre",
+     "sens": "par l’aspect extérieur"
+    },
+    {
+     "forme": "εὑρεθεὶς",
+     "base": "εὑρίσκω",
+     "analyse": "verbe, participe aoriste passif, nominatif singulier masculin",
+     "sens": "trouvé, reconnu"
+    },
+    {
+     "forme": "ὡς",
+     "base": "ὡς",
+     "analyse": "conjonction",
+     "sens": "comme"
+    },
+    {
+     "forme": "ἄνθρωπος",
+     "base": "ἄνθρωπος",
+     "analyse": "nom, nominatif singulier masculin",
+     "sens": "un homme"
+    }
+   ],
+   "litterale": "lui qui, existant en forme de Dieu, n’estima pas [comme] une prise [d’]être à égalité avec Dieu, mais il se vida lui-même, ayant pris [une] forme d’esclave, étant devenu en ressemblance d’homme ; et, par l’aspect, trouvé comme un homme…",
+   "lisible": "Lui qui avait la condition de Dieu, il n’a pas regardé l’égalité avec Dieu comme une prise. Au contraire, il s’est vidé de lui-même : il a pris la condition d’un esclave et il est devenu semblable à un homme. Reconnu à son aspect comme un homme…",
+   "choix": [
+    {
+     "mot": "ἁρπαγμὸν",
+     "sens_possibles": "le fait de voler ; une chose à prendre qu’on n’a pas encore ; une chose que l’on tient déjà et qu’on garde pour soi ; une aubaine dont on profite",
+     "retenu": "une prise",
+     "raison": "Le mot n’est nulle part ailleurs dans le Nouveau Testament et il est très rare en grec. Le sens « vol » est attesté, mais va mal dans la phrase. Jaeger, cité par Hoover, y voit une tournure toute faite, « tenir pour une aubaine » ; Focant comprend « un avantage ». « Prise » reste neutre : le français ne dit pas si Jésus avait déjà cette égalité ou non."
+    },
+    {
+     "mot": "μορφῇ",
+     "sens_possibles": "forme visible ; condition ; nature profonde",
+     "retenu": "condition",
+     "raison": "Le même mot sert pour « esclave », où il s’agit d’une condition réelle et pas d’un déguisement. « Forme » serait plus littéral."
+    },
+    {
+     "mot": "ἐκένωσεν",
+     "sens_possibles": "vider ; réduire à rien",
+     "retenu": "s’est vidé de lui-même",
+     "raison": "Le texte ne dit pas de quoi. Il explique aussitôt : en prenant la condition d’esclave. L’idée qu’il aurait laissé des pouvoirs divins est une interprétation."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "nuance",
+    "note": "La NET a « something to be grasped », une chose à saisir. Segond (1910) a « une proie à arracher ». Focant (2016) comprend « avantage ». Le mot choisi ici évite de trancher."
+   },
+   "confiance": "moyenne",
+   "raison_confiance": "Le texte est net et ancien. Le mot central, harpagmos, reste sans sens certain ; toute preuve qui repose sur lui est fragile.",
+   "entrees": [
+    "O-143",
+    "O-142",
+    "O-071",
+    "O-149"
+   ],
+   "effet": "O-142 : une copie que l’on place avant 250, bien avant Nicée (325), a déjà « en forme de Dieu » ; la date vient de l’écriture seule. O-143 : dans les deux lectures, celui qui était « en forme de Dieu » devient homme ; c’est un appui pour la réponse (Paul parle d’un Christ qui existait avant de naître). Mais on ne peut pas prouver par ce mot que Jésus avait déjà l’égalité avec Dieu, ni qu’il ne l’avait pas. O-071 : « il s’est vidé » est bien là, mais le verset ne dit pas qu’il a perdu un savoir ou un pouvoir. O-149 : le texte parle de Dieu et du Christ, pas de trois personnes.",
+   "sources": [
+    "S-2224",
+    "S-2229",
+    "S-2219",
+    "S-2220",
+    "S-2221",
+    "S-2230",
+    "S-066",
+    "S-287",
+    "S-2231",
+    "S-2232",
+    "S-2237",
+    "S-2238",
+    "S-2233"
+   ]
+  },
+  {
+   "id": "L-035",
+   "reference": "1 Jean 5,7-8",
+   "tradition": "christianisme",
+   "langue": "grec (koinè)",
+   "statut": "traduit",
+   "temoin": {
+    "nom": "Codex Vaticanus (B, 03), Vat. gr. 1209, page 1441, colonne 2",
+    "type": "manuscrit",
+    "date": "IVe siècle (325-349 selon le CNTR)",
+    "methode_date": "Forme de l’écriture et du livre seulement. Aucune date écrite n’est signalée dans les notices ouvertes. Le Codex Sinaiticus est du même siècle : on ne peut pas dire lequel des deux est le plus ancien. Le Vaticanus est pris ici parce que ses images sont accessibles ; le site du Sinaiticus ne répondait pas.",
+    "acces": "https://digi.vatlib.it/view/MSS_Vat.gr.1209/1445",
+    "lu": "Tout le passage, sur la photo et sur la transcription du CNTR. La page est tachée, quelques lettres sont pâles. La barre oblique sépare les versets. Une main bien plus tardive (IXe-Xe siècle selon le CNTR) a repassé l’encre et ajouté les accents.",
+    "restitue": "Rien d’important : deux n remplacés par un trait dans le manuscrit sont écrits entre parenthèses."
+   },
+   "texte": "οτι τρεις εισιν οι μαρτυρου(ν)τες / το πνευμα και το υδωρ και το αιμα και οι τρεις εις το εν εισι(ν)",
+   "translitteration": "hoti treis eisin hoi martyrountes / to pneuma kai to hydōr kai to haima kai hoi treis eis to hen eisin",
+   "edition": {
+    "nom": "SBLGNT, édité par M. W. Holmes, 2010",
+    "difference": "aucune"
+   },
+   "variantes": [
+    {
+     "temoin": "Codex Sinaiticus (01) et Alexandrinus (02)",
+     "lecture": "Même texte (le Sinaiticus a un article de plus : « les trois »)",
+     "effet": "Les trois plus anciens manuscrits grecs du passage n’ont aucun mot sur le Père, la Parole et l’Esprit.",
+     "sources": [
+      "S-2219"
+     ]
+    },
+    {
+     "temoin": "Édition imprimée d’Estienne, 1550 ; en grec, une dizaine de manuscrits tardifs, selon la NET",
+     "lecture": "Ajout : ἐν τῷ οὐρανῷ, ὁ πατήρ, ὁ λόγος, καὶ τὸ ἅγιον πνεῦμα· καὶ οὗτοι οἱ τρεῖς ἕν εἰσι, « dans le ciel, le Père, la Parole et le Saint Esprit, et ces trois sont un »",
+     "effet": "Cette phrase aurait été l’appui le plus net pour la Trinité. Les anciens manuscrits grecs ne l’ont pas.",
+     "sources": [
+      "S-2219",
+      "S-078"
+     ]
+    }
+   ],
+   "mots": [
+    {
+     "forme": "ὅτι",
+     "base": "ὅτι",
+     "analyse": "conjonction",
+     "sens": "car, parce que"
+    },
+    {
+     "forme": "τρεῖς",
+     "base": "τρεῖς",
+     "analyse": "adjectif, nominatif pluriel masculin",
+     "sens": "trois"
+    },
+    {
+     "forme": "εἰσιν",
+     "base": "εἰμί",
+     "analyse": "verbe, 3e personne du pluriel, présent actif indicatif",
+     "sens": "sont"
+    },
+    {
+     "forme": "οἱ",
+     "base": "ὁ",
+     "analyse": "article, nominatif pluriel masculin",
+     "sens": "ceux qui (article)"
+    },
+    {
+     "forme": "μαρτυροῦντες",
+     "base": "μαρτυρέω",
+     "analyse": "verbe, participe présent actif, nominatif pluriel masculin",
+     "sens": "témoignant"
+    },
+    {
+     "forme": "τὸ",
+     "base": "ὁ",
+     "analyse": "article, nominatif singulier neutre",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "πνεῦμα",
+     "base": "πνεῦμα",
+     "analyse": "nom, nominatif singulier neutre",
+     "sens": "esprit, souffle"
+    },
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "τὸ",
+     "base": "ὁ",
+     "analyse": "article, nominatif singulier neutre",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "ὕδωρ",
+     "base": "ὕδωρ",
+     "analyse": "nom, nominatif singulier neutre",
+     "sens": "eau"
+    },
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "τὸ",
+     "base": "ὁ",
+     "analyse": "article, nominatif singulier neutre",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "αἷμα",
+     "base": "αἷμα",
+     "analyse": "nom, nominatif singulier neutre",
+     "sens": "sang"
+    },
+    {
+     "forme": "καὶ",
+     "base": "καί",
+     "analyse": "conjonction",
+     "sens": "et"
+    },
+    {
+     "forme": "οἱ",
+     "base": "ὁ",
+     "analyse": "article, nominatif pluriel masculin",
+     "sens": "les (article)"
+    },
+    {
+     "forme": "τρεῖς",
+     "base": "τρεῖς",
+     "analyse": "adjectif, nominatif pluriel masculin",
+     "sens": "trois"
+    },
+    {
+     "forme": "εἰς",
+     "base": "εἰς",
+     "analyse": "préposition",
+     "sens": "vers, pour"
+    },
+    {
+     "forme": "τὸ",
+     "base": "ὁ",
+     "analyse": "article, accusatif singulier neutre",
+     "sens": "le (article)"
+    },
+    {
+     "forme": "ἕν",
+     "base": "εἷς",
+     "analyse": "adjectif, accusatif singulier neutre",
+     "sens": "un, une seule chose (neutre)"
+    },
+    {
+     "forme": "εἰσιν",
+     "base": "εἰμί",
+     "analyse": "verbe, 3e personne du pluriel, présent actif indicatif",
+     "sens": "sont"
+    }
+   ],
+   "litterale": "Car trois sont les témoignant : l’esprit et l’eau et le sang, et les trois sont vers l’un.",
+   "lisible": "Car ils sont trois à témoigner : l’Esprit, l’eau et le sang ; et les trois vont dans le même sens.",
+   "choix": [
+    {
+     "mot": "εἰς τὸ ἕν",
+     "sens_possibles": "vont vers une seule chose ; sont d’accord ; sont pour l’unité",
+     "retenu": "vont dans le même sens",
+     "raison": "Mot à mot : « sont vers l’un ». Dans une phrase sur des témoins, il s’agit d’un accord de leurs témoignages. Ce n’est pas « ils sont un », formule de l’ajout tardif."
+    },
+    {
+     "mot": "πνεῦμα",
+     "sens_possibles": "esprit ; souffle ; l’Esprit de Dieu",
+     "retenu": "l’Esprit",
+     "raison": "Le verset d’avant dit que l’Esprit rend témoignage."
+    }
+   ],
+   "comparaison": {
+    "traduction": "NET Bible, Biblical Studies Press (édition en ligne, copyright 1996-2017)",
+    "constat": "accord",
+    "note": "La NET a « the Spirit and the water and the blood, and these three are in agreement ». Même texte court, même sens."
+   },
+   "confiance": "elevee",
+   "raison_confiance": "Texte lu sur la photo, identique dans les trois plus anciens manuscrits grecs du passage. Mots simples.",
+   "entrees": [
+    "O-149",
+    "O-139",
+    "O-138"
+   ],
+   "effet": "O-149 : confirmé sur la page même. Le verset ne parle pas du Père, de la Parole et de l’Esprit ; on ne peut pas s’en servir pour la Trinité. La réponse du dossier tient aussi, car la doctrine ne dépend pas de cette phrase. O-139 et O-138 : exemple d’un ajout qui touche la doctrine, mais que l’on repère facilement parce que les anciens manuscrits ne l’ont pas.",
+   "sources": [
+    "S-2221",
+    "S-2219",
+    "S-2230",
+    "S-066",
+    "S-078",
+    "S-2231",
+    "S-2233"
+   ]
+  }
+ ],
+ "sources": []
+}

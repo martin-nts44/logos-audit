@@ -1,0 +1,242 @@
+{
+ "id": "F-11",
+ "affirmation": "Des enfants se souviennent d'une vie passée",
+ "traditions": "Hindouisme, bouddhisme, druzes, alévis de Turquie, peuples de la côte nord-ouest de l'Amérique ; cas aussi rapportés chez des familles chrétiennes ou sans religion ; critique philosophique et psychologique",
+ "entrees": [
+  "O-090",
+  "P-046",
+  "O-032"
+ ],
+ "videos": [],
+ "resume": "Il est établi que des enfants, le plus souvent entre deux et six ans, disent avoir vécu une autre vie. Il n'est pas établi que ce soit un souvenir. Deux origines séparées portent la phrase : un avocat indien qui publie en 1927 ce que dit son fils avant de le vérifier, et le grand dossier commencé par le psychiatre Ian Stevenson vers 1960, plus de 2 500 cas. Presque tout le reste vient de ce dossier, y compris ses critiques. Les trois chercheurs souvent dits « indépendants » (Mills, Haraldsson, Keil) ont été sollicités par Stevenson. Le point décisif est l'ordre des faits : dans plus de 98 % des cas, les paroles de l'enfant ont été notées après que les familles ont fait le lien avec un mort. 33 cas sur environ 2 500 ont été notés avant. Aucune équipe sans lien avec ce réseau n'a publié de série de cas notés avant toute vérification.",
+ "chaine": [
+  {
+   "source": "K. K. N. Sahay, avocat, livret sur son fils Jagdish Chandra, Inde",
+   "date": "1927",
+   "genre": "temoignage_direct",
+   "tire_de": "Paroles de son propre fils, publiées avant la vérification ; livret non ouvert, connu par l'encyclopédie de la Society for Psychical Research, favorable à ces recherches",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Liste des déclarations de l'enfant rendue publique, puis recherche de la famille correspondante. C'est trente ans avant Stevenson. Le témoin est le père, dans une société où la renaissance est une croyance courante. Un critique a parlé de fraude, sans élément précis.",
+   "sources": [
+    "S-2467",
+    "S-2468"
+   ]
+  },
+  {
+   "source": "I. Stevenson, université de Virginie, dossiers sur plus de 2 500 enfants",
+   "date": "depuis 1960 environ",
+   "genre": "enquete",
+   "tire_de": "Entretiens propres avec les deux familles, souvent par interprète, le plus souvent après leur rencontre",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Enfants qui parlent tôt d'une autre vie, souvent finie par une mort violente ; un mort correspondant est retrouvé dans beaucoup de cas. Stevenson refuse le mot « preuve » et écrit qu'aucun cas n'oblige à croire à la réincarnation. Il la juge la meilleure explication des cas les plus forts.",
+   "sources": [
+    "S-2463",
+    "S-2464"
+   ]
+  },
+  {
+   "source": "S. Pasricha, enquêtes en Inde, dont sa thèse des années 1970",
+   "date": "1973 à 2011",
+   "genre": "enquete",
+   "tire_de": "Entretiens propres ; formée avec Stevenson, qui organise sa sécurité sur le terrain ; travail payé en partie par l'université de Virginie",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Mêmes traits que chez Stevenson. Sur 292 mères, 21 % encouragent l'enfant, 51 % laissent faire, 28 % cherchent à le faire taire. L'image d'une famille qui pousse l'enfant n'est donc vraie que dans une minorité de cas.",
+   "sources": [
+    "S-2472",
+    "S-2465"
+   ]
+  },
+  {
+   "source": "A. Mills, E. Haraldsson et J. Keil, « trois enquêteurs indépendants »",
+   "date": "1987 à 1994",
+   "genre": "enquete",
+   "tire_de": "Entretiens propres en Inde, au Sri Lanka et en Turquie, à la demande de Stevenson et avec sa méthode",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "123 cas aux traits semblables. Mills raconte que Stevenson lui a proposé l'étude, puis un poste dans son service. Les observations sont nouvelles ; le milieu, la méthode et l'invitation sont les mêmes.",
+   "sources": [
+    "S-2465",
+    "S-2466"
+   ]
+  },
+  {
+   "source": "D. Barker et S. Pasricha, relevé systématique à Fatehabad, Uttar Pradesh",
+   "date": "1979",
+   "genre": "enquete",
+   "tire_de": "Observation propre ; même équipe ; article non ouvert, cité par une étude de 2024",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Au moins une personne sur 450 dirait avoir eu de tels souvenirs. Seul chiffre de fréquence publié. Si l'ordre de grandeur est juste, il existe énormément de récits, donc aussi des ressemblances frappantes dues au hasard.",
+   "sources": [
+    "S-2473"
+   ]
+  },
+  {
+   "source": "E. Haraldsson et M. Abu-Izzeddin, vingt-huit adultes du Liban retrouvés longtemps après",
+   "date": "2012",
+   "genre": "etude",
+   "tire_de": "Mêmes personnes que dans des dossiers d'enfance ; auteur lié au réseau de Stevenson",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "24 sur 28 disent encore se souvenir, mais ils passent de 30 déclarations en moyenne à 4, et la moitié des déclarations d'adulte ne figurent pas dans celles de l'enfance. Une mémoire sincère se transforme.",
+   "sources": [
+    "S-2474"
+   ]
+  },
+  {
+   "source": "M. Chandradasa et L. Champika, psychiatres au Sri Lanka",
+   "date": "2018",
+   "genre": "etude",
+   "tire_de": "Observation propre de trois enfants suivis en clinique",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Trois enfants qui disent se souvenir d'une vie passée reçoivent plus tard un diagnostic d'autisme sans retard. L'un, catholique, se dit ancienne grand-mère bouddhiste. L'étude ne vérifie aucun récit : elle confirme que le discours existe hors de l'équipe de Virginie, pas que ce soit un souvenir.",
+   "sources": [
+    "S-2477"
+   ]
+  },
+  {
+   "source": "J. Keil et J. Tucker, cas notés avant que le mort soit identifié",
+   "date": "2005",
+   "genre": "etude",
+   "tire_de": "Dossiers de l'université de Virginie",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "33 cas sur environ 2 500, soit 1,3 %. Beaucoup ont été notés par la famille ou un journaliste, pas par un chercheur.",
+   "sources": [
+    "S-2467"
+   ]
+  },
+  {
+   "source": "S. Schouten et I. Stevenson, comparaison des cas notés avant et après",
+   "date": "1998",
+   "genre": "etude",
+   "tire_de": "Dossiers d'Inde et du Sri Lanka de la même équipe",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "76,7 % de déclarations justes dans les cas notés avant, 78,4 % dans les autres. Si la mémoire des témoins embellissait tout, les cas notés après devraient être bien meilleurs. C'est l'argument le plus solide du côté favorable, mais il vient de l'auteur des dossiers.",
+   "sources": [
+    "S-2467"
+   ]
+  },
+  {
+   "source": "D. Barker contre S. Pasricha, un même cas étudié ensemble (Rakesh Gaur)",
+   "date": "1981",
+   "genre": "enquete",
+   "tire_de": "Mêmes entretiens, à Tonk et Kankroli, 225 km de distance",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Barker conclut que la foule a trouvé un mort qui convenait, puis que chacun a ajusté ses souvenirs : trois témoins disent que l'enfant avait donné le nom, trois disent que non. Pasricha répond que tous s'accordent sur la ville, le métier et l'électrocution. Deux enquêteurs, mêmes données, deux conclusions.",
+   "sources": [
+    "S-2469"
+   ]
+  },
+  {
+   "source": "C. Ransom, assistant de Stevenson de 1970 à 1973, rapport repris par P. Edwards",
+   "date": "1996 et 2015",
+   "genre": "etude",
+   "tire_de": "Dossiers et livre de Stevenson ; rapport non ouvert, connu par des résumés",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Entretiens courts, risque de questions qui suggèrent la réponse, conclusions des témoins données comme des faits. Selon Edwards, dans 11 cas seulement sur 1 111 les familles ne s'étaient pas rencontrées avant l'enquête ; le philosophe Almeder en compte 23. Dans les deux cas, c'est 1 à 2 %.",
+   "sources": [
+    "S-2471",
+    "S-2468"
+   ]
+  },
+  {
+   "source": "L. Angel, examen du cas Imad Elawar, Liban, 1964",
+   "date": "1994",
+   "genre": "etude",
+   "tire_de": "Le livre de Stevenson ; article non ouvert",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Cas noté avant vérification, donc important. Stevenson compte 44 déclarations justes sur 47 faites avant le voyage. Mais les parents pensaient à un certain Mahmoud, tué par un camion ; Stevenson conclut à un autre homme, Ibrahim, mort de tuberculose. Pour Angel, on a choisi après coup le mort qui convenait. Le cas a bien été recadré en cours d'enquête ; Stevenson l'écrit lui-même.",
+   "sources": [
+    "S-2470",
+    "S-2468"
+   ]
+  },
+  {
+   "source": "C. T. K. Chari, philosophe de Madras",
+   "date": "1962 à 1978",
+   "genre": "synthese",
+   "tire_de": "Cas de Stevenson et connaissance de la culture indienne ; articles non ouverts",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Ces cas sont surtout des constructions sociales, aidées par des erreurs de mémoire. Chari n'exclut pourtant pas une part de télépathie : ce n'est pas un critique matérialiste.",
+   "sources": [
+    "S-2468"
+   ]
+  },
+  {
+   "source": "L. Moraes et ses collègues, dont J. Tucker, inventaire des études publiées",
+   "date": "2022",
+   "genre": "synthese",
+   "tire_de": "Articles déjà parus",
+   "niveau": "repetition",
+   "camp": "neutre",
+   "dit": "78 études, dont 58 en Asie, 84 % sur des enfants, 60 % de simples récits de cas.",
+   "sources": [
+    "S-2478"
+   ]
+  }
+ ],
+ "origines_independantes": 2,
+ "etabli": "Des enfants tiennent ce discours, dans des pays et des religions différents, le plus souvent entre deux et six ans. Les petits groupes retrouvés à l'âge adulte (23 Américains, 28 Libanais) vont bien. Beaucoup de familles n'y poussent pas : dans une série indienne, plus d'une mère sur quatre essaie d'arrêter l'enfant. Dans quelques dizaines de cas, des paroles ont été notées avant que le mort soit identifié, avec environ trois déclarations justes sur quatre d'après les enquêteurs.",
+ "non_etabli": "Que ces enfants se souviennent. Que les ressemblances dépassent ce que donneraient le hasard et le tri : personne n'a mesuré combien de morts correspondraient à une même liste de déclarations. Que les faits justes étaient hors de portée de l'enfant : la distance médiane entre les deux lieux est de 25 km. Que les interprètes ont faussé les récits, ou non : la question n'a presque pas été testée ; une encyclopédie favorable note que 2 seulement de 32 cas notés avant en ont eu besoin. Aucune étude n'a été faite à l'aveugle par une équipe sans lien avec celle de Virginie.",
+ "explications": [
+  {
+   "explication": "Une vraie mémoire d'une vie antérieure",
+   "appui": "33 cas notés avant l'identification ; même taux de déclarations justes avec ou sans notes préalables ; comportements et peurs qui vont avec le récit ; cas aussi en Occident.",
+   "limite": "Ces 33 cas représentent 1,3 % du dossier et viennent presque tous du même réseau. Une déclaration sur quatre environ est fausse. Aucun mécanisme vérifiable n'est proposé pour passer d'un cerveau mort à un autre. Les traits des cas changent selon les croyances locales.",
+   "sources": [
+    "S-2467",
+    "S-2463",
+    "S-2468"
+   ]
+  },
+  {
+   "explication": "Une construction involontaire par la famille et le voisinage",
+   "appui": "L'enfant dit quelques mots, les adultes cherchent un mort qui convient, puis chacun ajuste ses souvenirs. Le cas Rakesh Gaur le montre presque en direct, et Stevenson a lui-même trouvé des parents persuadés que leur enfant était Gandhi ou Kennedy.",
+   "limite": "Cette explication prédit de moins bons résultats quand les paroles sont notées avant : la comparaison de 1998 ne les trouve pas. Elle ne vaut pas non plus pour les familles qui essaient de faire taire l'enfant. Elle explique très bien la masse des cas, moins bien les quelques cas notés avant.",
+   "sources": [
+    "S-2469",
+    "S-2467",
+    "S-2468",
+    "S-2472"
+   ]
+  },
+  {
+   "explication": "Le hasard et le tri",
+   "appui": "Avec au moins un récit pour 450 habitants dans la région étudiée, des ressemblances frappantes sont attendues, surtout pour un métier, une ville et une mort violente courants. Les livres publient les meilleurs cas.",
+   "limite": "C'est un raisonnement, pas une mesure. Personne n'a fait le calcul avec des listes tirées au sort, alors que ce serait possible. Le hasard explique mal un nom propre exact, quand il a vraiment été noté avant.",
+   "sources": [
+    "S-2473",
+    "S-2469"
+   ]
+  },
+  {
+   "explication": "L'imagination et le développement de l'enfant",
+   "appui": "Trente enfants du Liban rêvassent davantage, cherchent plus l'attention et ont plus de moments de détachement que trente enfants comparables. Au Sri Lanka, trois cas ont reçu un diagnostic d'autisme.",
+   "limite": "Ces enfants ne sont pas plus influençables que les autres dans deux études, et ils réussissent mieux à l'école. L'imagination explique le discours, pas une correspondance exacte.",
+   "sources": [
+    "S-2476",
+    "S-2475",
+    "S-2477"
+   ]
+  },
+  {
+   "explication": "La fraude ou l'intérêt",
+   "appui": "Certaines familles pourraient gagner à être liées à une famille plus riche. Des familles du mort craignent d'ailleurs d'être exploitées.",
+   "limite": "Peu de cas sont démontrés, et la visite coûte souvent plus d'ennuis qu'elle ne rapporte. Accuser sans élément n'est pas une explication.",
+   "sources": [
+    "S-2472",
+    "S-2468"
+   ]
+  }
+ ]
+}

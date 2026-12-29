@@ -1,0 +1,534 @@
+[
+ {
+  "id": "O-145",
+  "resume": "L'attaque montre que deux des causes s'excluent et que « souvent » est trop fort pour les crucifiés sans sépulture. La défense additionne les causes et répond sur Paul et sur les groupes.",
+  "argument": "Un tombeau vide a des causes ordinaires : corps déplacé ou volé, erreur de tombe, histoire née plus tard. Les Romains laissaient parfois les crucifiés sans sépulture. Les apparitions peuvent être des visions de deuil : 30 à 60 % des endeuillés disent percevoir le défunt, et 14 à 26 % le voir. Chacune de ces causes est plus banale qu’un mort revenu à la vie.",
+  "reponse": "Dire que chaque cause est plus banale qu'un mort revenu à la vie est vrai, mais ne suffit pas. Il faut encore qu'elles expliquent ensemble ce que l'on sait. Or deux d'entre elles s'excluent : si le corps est resté sans sépulture, il n'y a ni tombe vide, ni erreur de tombe, ni vol. L'étude de Cook montre que les gouverneurs avaient le choix, et Josèphe écrit que les Juifs enterraient les crucifiés avant le coucher du soleil. Enfin, les chiffres sur le deuil concernent des proches endeuillés, donc pas Paul, qui était un adversaire. Reste une version plus solide : plusieurs causes ordinaires qui s'additionnent. Elle n'est pas réfutée, mais elle doit être défendue comme un ensemble.",
+  "replique": "Additionner des causes n'est pas une faiblesse quand chacune est courante : la plupart des grands événements ont plusieurs causes. Paul n'était pas en deuil, c'est vrai, mais il écrit des années après les faits et parle d'une révélation, sans décrire de corps. Pour les groupes, nous n'avons aucun récit signé d'un membre : surtout une liste transmise par Paul. Or des perceptions partagées existent : des familles en deuil disent sentir ensemble la présence d'un enfant mort, sans le voir, et au Caire, à partir de 1968, des foules ont dit voir la Vierge alors que des voisins ne voyaient qu'une lumière. Quant à l'idée de résurrection, ces disciples l'attendaient déjà pour la fin des temps : elle donnait un sens tout prêt à ce qu'ils vivaient.",
+  "attaque": "L'argument compare chaque cause prise seule à une résurrection, alors qu'il faut comparer ce que l'ensemble des causes explique ; et deux de ses causes s'annulent, car un crucifié laissé sans sépulture n'a pas de tombeau à trouver vide. Pas d'erreur décisive : la version cumulée évite ce défaut. (type : logique, force : moyenne)",
+  "defense": "Aucune cause ordinaire n'a besoin de tout expliquer seule. Un corps dont on perd la trace, une ou deux visions marquantes (Pierre en deuil, Paul en crise), puis des récits qui grandissent en passant de bouche en bouche : chaque étape est connue ailleurs. Conclusion : à celui qui n'admet pas déjà un Dieu qui agit, les textes ne donnent pas de quoi préférer un retour à la vie à cette suite de causes connues.",
+  "limite": "Le mot « souvent » pour les crucifiés laissés sans sépulture est trop fort : Cook montre que les gouverneurs avaient le choix. Les chiffres du deuil ne valent pas pour Paul. Aucune de ces causes n'est attestée par un texte du Ier siècle : c'est une suite plausible, pas une reconstitution prouvée.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Les textes antiques montrent les deux cas : corps laissés sur place et corps enterrés, au choix des autorités.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon le résumé de Cook, les autorités provinciales avaient le choix, et les textes grecs et romains montrent les deux cas : corps laissés à se décomposer sur place, corps enterrés.",
+    "url": "https://api.crossref.org/works/10.1017/S0028688510000214"
+   },
+   {
+    "fait": "Josèphe dit que les Juifs descendaient et enterraient les crucifiés avant le coucher du soleil.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Josèphe dit que les Juifs prenaient tant soin des sépultures qu'ils descendaient et enterraient avant le coucher du soleil même les condamnés mis en croix (τοὺς ἐκ καταδίκης ἀνεσταυρωμένους πρὸ δύντος ἡλίου καθελεῖν τε καὶ θάπτειν). Il décrit une coutume juive, en racontant des corps jetés sans sépulture par les Iduméens ; il ne parle pas de l'accord des Romains.",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0147%3Abook%3D4%3Awhiston+chapter%3D5%3Awhiston+section%3D2"
+   },
+   {
+    "fait": "Des perceptions du défunt partagées par toute une famille sont décrites dans la littérature sur le deuil, et pas seulement des cas individuels.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Une étude citée décrit, chez des familles mexicaines-américaines ayant perdu un enfant, une « présence ressentie » partagée en famille, recherchée et entretenue par des rites. Il s'agit d'une présence ressentie, pas d'une vision de groupe, et la même revue cite aussi une famille en désaccord sur ces perceptions.",
+    "url": "https://eprints.whiterose.ac.uk/166741/7/1363461520962887.pdf"
+   },
+   {
+    "fait": "À Zeitoun (Le Caire, 1968-1971), des foules ont dit voir la Vierge, alors que d'autres personnes présentes ne voyaient rien ou seulement une lumière ; l'origine du phénomène reste discutée.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "À Zeitoun (Le Caire, du 2 avril 1968 au 29 mai 1971), des foules ont dit voir la Vierge ; souvent, d'autres personnes présentes ne voyaient rien, ou seulement une lumière. L'origine du phénomène reste discutée.",
+    "url": "https://en.wikipedia.org/wiki/Our_Lady_of_Zeitoun"
+   }
+  ],
+  "sources": [
+   "S-3042",
+   "S-3043",
+   "S-308",
+   "S-2411"
+  ]
+ },
+ {
+  "id": "O-113",
+  "resume": "L'attaque sépare l'histoire d'une croyance et sa vérité : « pas d'une révélation » ne suit pas. La défense ajoute la collecte d'Éléphantine et limite la conclusion à un Dieu unique connu dès l'origine.",
+  "argument": "Des inscriptions hébraïques des IXe et VIIIe siècles av. J.-C., à Kuntillet Ajrud, bénissent par Yahvé et par « son Ashéra », une déesse ou l'objet sacré qui porte son nom. Dans Deutéronome 32.8, un manuscrit de Qumrân dit que le Très-Haut partagea les nations selon le nombre des « fils de Dieu » ; le texte hébreu courant porte « fils d'Israël ». Le Psaume 82 montre Dieu jugeant au milieu des dieux. Le Dieu unique serait donc le produit d'une lente évolution humaine, pas d'une révélation.",
+  "reponse": "Les faits cités sont sérieux : les inscriptions de Kuntillet Ajrud existent, et « fils de Dieu » se lit bien dans un manuscrit de Qumrân. L'erreur est dans le dernier pas. Une histoire lente montre comment une idée est venue, pas si elle est vraie, ni si Dieu y a eu part. Mark Smith, cité ici comme appui, décrit cette même évolution ; selon un recenseur, il se range pourtant du côté des croyants critiques. De plus, les inscriptions disent ce que des gens pratiquaient. La Bible le dit aussi, puisqu'elle dénonce le culte d'Ashéra. Elles ne disent pas ce que tous croyaient. L'argument touche donc une thèse précise, celle d'un monothéisme clair et complet dès le début d'Israël. Il ne touche pas une révélation progressive, et il ne peut pas conclure « pas d'une révélation ».",
+  "replique": "L'explication par l'infidélité suppose qu'une règle claire existait déjà et qu'on la violait. Or à Éléphantine, on ne voit pas des coupables qui se cachent : une liste tenue avec soin nomme plus de cent donateurs de la garnison juive, puis partage l'argent entre YHW, Eshembéthel et Anatbéthel, trois dieux, ou trois aspects d'un seul selon certains. Le Temple de Jérusalem lui-même a abrité une idole d'Ashéra, selon la Bible. Et le vieux poème de Deutéronome 32 a été changé : là où un rouleau de Qumrân lit « fils de Dieu », le texte courant lit « fils d'Israël ». On retouche rarement un texte qui ne gêne personne. L'argument ne prouve pas que Dieu n'existe pas ; il touche l'idée d'un Dieu unique connu dès l'origine d'Israël.",
+  "attaque": "La conclusion « pas d'une révélation » ne suit pas : montrer qu'une croyance s'est formée lentement ne dit pas si Dieu y est pour quelque chose. Seule la version « reçue en une fois dès l'origine » est touchée. (type : logique, force : forte)",
+  "defense": "Les traces les plus anciennes montrent Yahvé au milieu d'autres êtres divins : bénédictions par Yahvé et « son Ashéra », nations partagées selon les « fils de Dieu », idole d'Ashéra dans le Temple. Vers 400 av. J.-C. encore, la garnison juive d'Éléphantine partage une collecte entre YHW et deux autres divinités. Le monothéisme strict est donc l'aboutissement d'une histoire, pas un point de départ connu de tout Israël.",
+  "limite": "Éléphantine est tardive et loin de Jérusalem, et la nature de ce mélange reste incertaine : certains y voient des aspects de Yahvé, pas des dieux séparés, et le texte ne parle pas d'épouse. « Pas d'une révélation » ne se démontre pas : une révélation progressive laisserait des traces semblables. La version qui tient porte sur l'histoire de la croyance, pas sur l'existence de Dieu.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Smith accompagne son histoire du monothéisme d'une postface sur sa foi et l'inspiration.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Smith termine The Memoirs of God par une postface où il parle un peu de sa foi et de l'inspiration ; le recenseur y voit un « critique croyant ». Source de seconde main : une recension.",
+    "url": "https://denverjournal.denverseminary.edu/the-denver-journal-article/the-memoirs-of-god/"
+   },
+   {
+    "fait": "Vers 400 av. J.-C., une liste de la garnison juive d'Éléphantine partage l'argent récolté entre YHW, Eshembéthel et Anatbéthel.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Vers 400 av. J.-C., une liste de la garnison judéenne d'Éléphantine répartit 31 karsh et 8 sicles : 12 karsh et 6 sicles pour YHW, 7 karsh pour Eshembéthel, 12 karsh pour Anatbéthel (il manque 2 sicles au compte). L'en-tête, lui, dit que l'argent est donné « à YHW le dieu » (ליהו אלהא) seulement ; l'éditeur juge le sens de ce mélange incertain.",
+    "url": "https://www.posenlibrary.com/entry/donors-yhw-and-other-deities-elephantine"
+   },
+   {
+    "fait": "La portée d'Éléphantine est discutée : épouse de Yahvé ou aspect de Yahvé, selon les savants.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "La portée d'Éléphantine est discutée. Pour Anatbéthel et Eshembéthel, les dieux de la liste : autres dieux adorés à côté de Yahvé, ou simples aspects de Yahvé. Le choix « épouse ou aspect de Yahvé » porte sur Anat-Yahu, nommée dans un autre papyrus (AP 44).",
+    "url": "https://en.wikipedia.org/wiki/Elephantine_papyri_and_ostraca"
+   }
+  ],
+  "sources": [
+   "S-3044",
+   "S-3045",
+   "S-3046"
+  ]
+ },
+ {
+  "id": "O-033",
+  "resume": "Aucune erreur décisive trouvée. La défense resserre la conclusion : baisser sa confiance, pas devenir agnostique.",
+  "reponse": "L'argument repose sur une règle : face à un égal qui pense le contraire, il faut suspendre son jugement. Mais des philosophes également compétents sont en désaccord sur cette règle. Si on l'applique à elle-même, il faut donc la suspendre aussi. Ses défenseurs répondent qu'elle fait exception pour elle-même, ce qui demande une raison de plus. L'exemple de l'addition aide moins qu'il ne semble : on s'y arrête parce qu'on peut refaire le calcul ensemble. Sur Dieu, le texte dit justement que cette vérification n'existe pas. Enfin, un désaccord peut demander de baisser sa certitude sans obliger à ne plus rien croire. L'argument reste une bonne leçon de modestie pour les deux camps, sans prouver que l'agnosticisme est obligatoire.",
+  "replique": "Qu'une règle soit discutée ne la rend pas fausse : au pire, on doit la tenir elle aussi avec prudence, ce qui va dans le même sens. Quant à l'expérience intérieure, elle existe dans des religions qui se contredisent. Plantinga reconnaît lui-même que sa défense vaudrait aussi pour les fidèles d'autres religions. Si chacun peut dire « moi, j'ai vu », cette phrase ne permet pas de savoir qui a vu juste. Il faudrait une raison que l'autre puisse contrôler. Enfin, en politique et en morale, nous gardons nos convictions parce qu'il faut agir ; cela justifie d'agir, pas d'être certain. L'argument ne demande pas d'abandonner sa foi, mais de cesser de tenir pour évident que les autres se trompent.",
+  "attaque": "Pas d'erreur décisive : le raisonnement se tient si l'on accepte la règle de l'égal poids. Cette règle est très contestée, et elle vise aussi celui qui l'énonce, mais ses défenseurs ont des réponses. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Si des personnes aussi informées, intelligentes et sincères que moi concluent le contraire, et si je n'ai aucune raison indépendante de croire qu'elles se trompent plus que moi, je dois baisser ma confiance. Sur Dieu, ce désaccord dure depuis des siècles et suit souvent le lieu de naissance. La certitude d'avoir raison, religieuse ou athée, n'est donc pas justifiée ; une croyance prudente peut l'être.",
+  "limite": "« Il faut suspendre son jugement » et « le croyant devrait devenir agnostique » sont trop forts : la règle est contestée et l'égalité parfaite entre deux personnes est difficile à établir. La version qui tient demande une baisse de confiance, égale pour l'athée et le croyant. L'exemple de l'addition est trompeur, car une addition se vérifie.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "L'auto-réfutation est une objection importante contre cette règle, et elle a reçu des réponses.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "L'auto-réfutation est présentée comme une objection importante contre la règle du poids égal et les règles proches ; l'article cite huit auteurs ou groupes de travaux qui la portent et neuf qui y répondent.",
+    "url": "https://plato.stanford.edu/entries/disagreement/"
+   },
+   {
+    "fait": "Plantinga admet que sa défense pourrait valoir aussi pour les fidèles d'autres religions.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Plantinga admet que la même défense pourrait bien valoir pour les fidèles d'autres religions qui tiennent leur foi pour la seule vraie.",
+    "url": "https://plato.stanford.edu/entries/religious-pluralism/"
+   },
+   {
+    "fait": "Le reproche d'autodestruction ne montre pas que la règle est fausse.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Des défenseurs de la règle répondent que se retourner contre elle-même ne la rend pas fausse ; mais l'article concède que, dans certaines circonstances, on ne pourrait alors plus y croire raisonnablement.",
+    "url": "https://plato.stanford.edu/entries/disagreement/"
+   }
+  ],
+  "sources": [
+   "S-3041",
+   "S-191"
+  ]
+ },
+ {
+  "id": "O-018",
+  "resume": "L'attaque montre que Hick ne dit pas que chaque épreuve fait grandir ici-bas. La défense répond que tout le poids passe alors sur l'après-mort.",
+  "reponse": "Le titre vise une idée que Hick ne défend pas. Il ne dit pas que chaque épreuve fait grandir celui qui la subit : il admet la tragédie et compte sur une formation qui continue après la mort. La démence ou la maladie d'un bébé ne le contredisent donc pas directement. L'étude américaine ne tranche pas non plus : elle montre que les gens évaluent mal leurs propres progrès. Elle ne montre pas que l'épreuve ne forme jamais, et elle trouve même qu'une tendance durable à se voir grandir va avec de vrais progrès. Reste le point fort de l'argument : pourquoi un moyen aussi inégal, et pourquoi des souffrances aussi extrêmes ? Ce point ne dépend pas de l'étude, et l'appel à l'au-delà n'y répond pas complètement.",
+  "replique": "Si tout s'achève après la mort, c'est ce second temps qui fait le travail. Il faut alors dire pourquoi la démence ou le cancer d'un enfant étaient nécessaires avant, et cette raison manque. La réponse par la compassion fait du malade un moyen de rendre les autres meilleurs, ce qu'un bon éducateur refuserait. Elle n'explique pas non plus la quantité : un monde avec moins de maladies d'enfants garderait assez d'épreuves pour apprendre le courage. Enfin, l'impression d'avoir grandi trompe souvent : dans une étude américaine suivie dans le temps, elle correspondait peu aux progrès mesurés. L'argument ne dit pas qu'aucune épreuve ne fait grandir ; il dit que cette explication ne couvre pas les pires cas.",
+  "attaque": "L'argument réfute « la souffrance fait toujours grandir ici-bas », ce que Hick ne dit pas : sa théorie prévoit l'échec sur terre et une suite après la mort. Il reste la vraie question du moyen aveugle, donc l'erreur n'est pas décisive. (type : cible, force : moyenne)",
+  "defense": "Si la souffrance servait à former les personnes, elle devrait tomber à peu près là où elle forme. Or elle frappe des bébés, efface la mémoire et le caractère des malades atteints de démence, et l'accumulation de malheurs dans l'enfance va avec plus de drogue et de violence à l'âge adulte. Ici-bas, le lien entre souffrance et progrès est trop faible et trop aveugle pour que former les âmes explique la quantité et la répartition du mal.",
+  "limite": "L'argument vise une théodicée précise, pas l'existence de Dieu. Il ne réfute pas une suite après la mort, il montre seulement qu'elle porte tout le poids. L'étude sur l'enfance mesure des liens de santé, pas des causes prouvées ni la valeur morale des personnes ; celle sur la croissance porte sur la pandémie, pas sur les pires malheurs.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Hick dit lui-même que son explication a besoin d'un au-delà pour être complète.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Un texte de cours signé du nom de Hick dit que cette explication a besoin de l'au-delà pour être « pleinement satisfaisante », et ajoute aussitôt que, même sans lui, elle donne déjà une raison. Ce texte a été remanié (il parle d'internet) : on ne peut pas le citer comme les mots exacts de Hick. Sur le fond, l'IEP confirme que sa théodicée est tournée vers une perfection future.",
+    "url": "https://people.uncw.edu/schmidt/201Stuff/Fall%202015/Ch%205%20Medieval%20Philosophy/2.4%20A%20text%20Hick%20Soul-Making%20Theodicy.pdf"
+   },
+   {
+    "fait": "L'étude trouve aussi un lien entre une tendance durable à se voir grandir et des progrès réels.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "L'étude trouve aussi qu'une tendance durable à croire que l'on grandit dans l'épreuve va plus nettement avec un gain réel de ressources ; les auteurs concluent quand même que les gens rapportent mal leurs propres progrès.",
+    "url": "https://spiritualitymeaningandhealth.media.uconn.edu/wp-content/uploads/sites/2598/2023/07/Does-perceived-post-traumatic-growth-during-the-COVID-19-pandemic-reflect-actual-positive-changes.pdf"
+   },
+   {
+    "fait": "Sur 37 études et 253 719 personnes, quatre malheurs ou plus dans l'enfance vont avec un risque accru pour tous les problèmes étudiés, le plus fortement pour la drogue et les violences contre soi ou autrui.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Sur 37 études et 253 719 personnes, les adultes ayant connu au moins quatre malheurs dans l'enfance ont un risque accru pour les 23 problèmes de santé étudiés, le plus fortement pour l'usage problématique de drogue et la violence contre soi ou autrui. C'est un lien statistique, et les résultats varient beaucoup d'une étude à l'autre pour près de la moitié des problèmes.",
+    "url": "https://researchonline.ljmu.ac.uk/id/eprint/7161/"
+   },
+   {
+    "fait": "La croissance ressentie après l'épreuve correspond peu aux changements mesurés.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Dans cette étude menée aux États-Unis pendant la pandémie, la croissance ressentie est « en grande partie sans rapport » avec les changements mesurés et paraît donc « en grande partie illusoire ». L'échantillon, recruté en ligne, ne représente pas tout le pays.",
+    "url": "https://spiritualitymeaningandhealth.media.uconn.edu/wp-content/uploads/sites/2598/2023/07/Does-perceived-post-traumatic-growth-during-the-COVID-19-pandemic-reflect-actual-positive-changes.pdf"
+   }
+  ],
+  "sources": [
+   "S-3047",
+   "S-3048",
+   "S-3049"
+  ]
+ },
+ {
+  "id": "O-030",
+  "resume": "L'attaque retire l'exemple de Mère Teresa, qui disait avoir entendu Jésus en 1946 et a gardé la foi. La défense s'appuie sur ceux qui ont cherché et ne croient plus.",
+  "reponse": "L'exemple de Mère Teresa est mal choisi. Elle disait avoir vécu en 1946 des expériences très fortes et entendu la voix de Jésus. Le vide est venu après, avec un court répit, et elle a gardé sa vie religieuse jusqu'à sa mort. Son cas montre une présence qui n'est plus ressentie, pas un Dieu resté muet devant quelqu'un qui le cherche. Le texte de Matthieu ne promet pas non plus une sensation : la suite dit que le Père donnera « de bonnes choses » à ceux qui demandent. L'argument confond donc ne rien sentir et ne rien trouver. Mais il garde sa force pour un autre cas, qu'il cite trop vite : ceux qui ont cherché sincèrement et ont fini par ne plus croire. C'est ce cas qu'il faudrait documenter.",
+  "replique": "Le texte guide la lecture : juste après la promesse, Jésus parle d'un père à qui son enfant demande du pain. On comprend un secours que l'enfant peut reconnaître, pas une réponse qu'il ne remarquera jamais. Dire « ce sera après la mort » reste possible, mais la promesse n'aide alors plus celui qui cherche aujourd'hui. Quant à la sincérité, la mettre en doute chaque fois que la recherche échoue, c'est décider la réponse d'avance. Le cas le plus fort n'est pas celui de Mère Teresa, qui a gardé la foi : c'est celui des anciens croyants qui aimeraient croire encore et n'y arrivent plus. La « nuit obscure » explique l'épreuve de ceux qui restent ; elle n'explique pas ceux que cette nuit a fait partir.",
+  "attaque": "L'exemple principal ne montre pas ce qu'on lui fait dire : Mère Teresa disait avoir entendu la voix de Jésus en 1946, avant ses années de vide. Le cas de ceux qui cherchent et perdent la foi reste entier, donc l'erreur n'est pas décisive. (type : fait, force : moyenne)",
+  "defense": "Jésus promet sans réserve que « celui qui cherche trouve », et compare Dieu à un père qui ne donne pas une pierre à l'enfant qui demande du pain. Or des gens cherchent longtemps, sans mauvaise volonté visible, et perdent une foi qu'ils voudraient retrouver. Soit la promesse, prise au sens ordinaire, est démentie, soit on la redéfinit au point qu'aucune vie humaine ne pourrait la démentir.",
+  "limite": "L'argument ne montre pas que Dieu n'existe pas : il vise une promesse lue comme une réponse reconnaissable en cette vie. Le texte ne fixe ni délai ni signe, et la sincérité d'une personne ne se mesure pas. Je n'ai pas trouvé d'étude suivant sur la durée des personnes qui cherchent.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Mère Teresa disait avoir eu en 1946 des expériences mystiques, dont la voix de Jésus.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "En 1946, dans un train vers Darjeeling, Mère Teresa a vécu ce qu'elle appelait « un appel dans l'appel » : des expériences mystiques intenses, dont la voix de Jésus. L'article ajoute que ce souvenir a rendu les années de vide encore plus déroutantes.",
+    "url": "https://www.americamagazine.org/faith/2007/09/24/my-soul-long-dark-night-mother-teresa"
+   },
+   {
+    "fait": "La promesse de Matthieu 7 se termine par « de bonnes choses ».",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Le passage de Matthieu 7, 7-11 se termine par la promesse que le Père donnera « de bonnes choses à ceux qui les lui demandent ».",
+    "url": "https://www.biblegateway.com/passage/?search=Matthieu+7%3A7-11&version=LSG"
+   },
+   {
+    "fait": "La promesse est générale et suivie de l'image du père qui ne donne pas une pierre à son fils.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La promesse est générale (« quiconque demande reçoit, celui qui cherche trouve ») et suivie de l'image du père qui ne donne pas une pierre à son fils qui demande du pain.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthieu+7%3A7-11&version=LSG"
+   },
+   {
+    "fait": "Schellenberg compte parmi les non-croyants sans mauvaise volonté ceux qui ont perdu la foi et voudraient la retrouver.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Parmi les cas sur lesquels Schellenberg s'appuie pour dire qu'il existe des non-croyants sans mauvaise volonté figurent ceux qui ont perdu la foi et ne demanderaient qu'à la retrouver.",
+    "url": "https://plato.stanford.edu/entries/divine-hiddenness/"
+   }
+  ],
+  "sources": [
+   "S-3050",
+   "S-3051",
+   "S-185"
+  ]
+ },
+ {
+  "id": "O-055",
+  "resume": "Aucune erreur trouvée : dans cette version le raisonnement est valide. On ne peut que refuser une prémisse, surtout « hier, Dieu savait ».",
+  "reponse": "Il n'y a pas de faute de logique dans cette version : si toutes les étapes sont vraies, la conclusion suit. La meilleure critique vise la première phrase, « hier, Dieu savait ». Pour Boèce et Thomas d'Aquin, Dieu ne croit rien « hier », car il n'est pas dans le temps. L'argument ne touche donc que les croyants qui placent Dieu dans le temps, à moins d'une étape de plus. On peut aussi demander si « je ne peux plus rien au passé » vaut pour une croyance qui n'existe que parce que je vais agir : si j'agissais autrement, Dieu aurait cru autre chose. Ces réponses sont sérieuses mais discutées. Elles déplacent le débat, elles ne montrent pas une erreur que le défenseur devrait reconnaître.",
+  "replique": "Que la croyance de Dieu vienne de mon choix dit d'où elle vient, pas qu'elle reste modifiable. Une fois qu'un fait a eu lieu, il a eu lieu, quelle qu'en soit la cause. Si Dieu a annoncé mon acte à un prophète la veille, l'annonce est faite : pour agir autrement, il faudrait qu'elle n'ait jamais été dite. Dire que les croyances de Dieu sont une exception au passé fixé, sans autre raison que sauver la doctrine, ressemble à une règle sur mesure. Placer Dieu hors du temps déplace le problème sans le régler : un Dieu éternel pourrait faire graver aujourd'hui dans la pierre ce que je ferai demain. Les théistes ouverts ont tiré la leçon : ils limitent la prescience pour garder la liberté.",
+  "attaque": "Aucune erreur trouvée : dans cette version, la conclusion suit des prémisses. On peut seulement refuser une prémisse, surtout celle qui place le savoir de Dieu « hier ». (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Hier, Dieu croyait sans erreur possible que je ferais A demain. Je ne peux plus rien au passé, donc rien à cette croyance ; et si elle a existé, A arrive forcément. Je ne peux donc pas éviter A. Le raisonnement est valide. Conclusion : on ne peut pas tenir à la fois un Dieu dans le temps qui connaît l'avenir sans erreur et une liberté qui exige de pouvoir faire autrement, sauf à renoncer à la fixité du passé.",
+  "limite": "L'argument ne touche pas ceux qui pensent qu'on peut être libre sans pouvoir faire autrement. Il ne prouve pas que Dieu n'existe pas, ni que nous ne sommes pas libres : il oblige à choisir. La version courte, « Dieu le sait, donc c'est obligé », est une faute et doit être abandonnée. La prémisse du passé fixé reste discutée.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Les philosophes s'accordent sur la validité de cette forme de l'argument.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Il y a un accord pour dire que l'argument de base, « ou quelque chose de proche », est valide : si toutes les prémisses sont vraies, la conclusion suit.",
+    "url": "https://plato.stanford.edu/entries/free-will-foreknowledge/"
+   },
+   {
+    "fait": "Boèce et Thomas d'Aquin refusent la première prémisse, car Dieu n'est pas dans le temps.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Boèce et Thomas d'Aquin refusent la première prémisse (« hier, Dieu croyait que... »), car Dieu et ses croyances ne sont pas dans le temps. L'article signale une réplique : le même argument peut être refait avec un savoir hors du temps.",
+    "url": "https://plato.stanford.edu/entries/free-will-foreknowledge/"
+   },
+   {
+    "fait": "Les spécialistes s'accordent sur la validité de l'argument de base ; il faut donc rejeter une prémisse.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Il y a un accord sur la validité de l'argument de base ; celui qui veut garder à la fois la prescience infaillible et la liberté doit donc trouver une prémisse fausse. On peut aussi accepter la conclusion.",
+    "url": "https://plato.stanford.edu/entries/free-will-foreknowledge/"
+   },
+   {
+    "fait": "Les définitions proposées pour dire que les croyances de Dieu ne sont pas des faits passés fixés sont jugées taillées sur mesure.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Selon les auteurs de l'article, les conceptions du savoir divin proposées pour que les croyances passées de Dieu ne soient pas des faits fixés n'ont pas de motif indépendant : il est « difficile d'éviter la conclusion » que la solution d'Ockham est taillée sur mesure. Ce jugement porte sur ces conceptions-là ; la définition de Plantinga est traitée à part (§ 2.5).",
+    "url": "https://plato.stanford.edu/entries/free-will-foreknowledge/"
+   }
+  ],
+  "sources": [
+   "S-212"
+  ]
+ },
+ {
+  "id": "O-064",
+  "resume": "L'attaque relève que « éternel » change de sens et que la conclusion est déjà dans la définition de « créer ». La défense garde une tension : créer sans temps, c'est soutenir, pas faire commencer.",
+  "reponse": "L'argument gagne par sa définition. Il pose que créer demande un avant et un après, donc qu'un Dieu hors du temps ne crée pas. Mais c'est justement ce qui est en discussion : pour Thomas d'Aquin, créer n'est pas un changement qui se déroule, c'est faire dépendre une chose de soi, sans mouvement ni temps. Demander à quel moment Dieu a créé le temps suppose un temps avant le temps, ce qui est impossible pour tout le monde. La dernière phrase joue sur le mot « éternel ». Pour Dieu, il veut dire hors du temps ; pour le monde, sans début. Une volonté hors du temps n'a pas attendu une durée infinie avant d'agir. L'argument garde du poids contre un Dieu qui dure dans le temps sans changer, et il reste à expliquer ce qu'est un choix sans durée.",
+  "replique": "L'exemple de la volonté datée marche pour nous parce que nous attendons : je décide lundi d'agir mardi, et le temps fait le reste. Hors du temps, rien n'attend. Pour garder l'idée, on peut dire que le monde entier, avec son premier instant, dépend de Dieu sans être « venu » à l'existence. C'est cohérent, mais on a changé de sens : créer veut alors dire « soutenir », plus « faire commencer ». La cause simultanée ne suffit pas non plus : être simultané, c'est déjà être dans le temps. Craig, qui défend un vrai commencement, en tire la conséquence : pour lui, Dieu entre dans le temps en créant. C'est donner raison à l'argument contre un Dieu toujours hors du temps.",
+  "attaque": "Le mot « éternel » change de sens : hors du temps pour Dieu, sans début pour le monde. Et la première phrase met la conclusion dans la définition de « créer ». (type : logique, force : forte)",
+  "defense": "Soit la volonté éternelle de Dieu suffit à produire le monde, et l'on ne voit pas pourquoi le monde aurait un début ; soit elle ne suffit pas, et il se passe en Dieu quelque chose de plus, donc un changement. Un Dieu totalement hors du temps et un monde qui commence vraiment vont donc mal ensemble : le croyant doit lâcher l'un des deux ou renoncer à expliquer le lien.",
+  "limite": "« Ne pourrait rien créer » est trop fort. La définition de Drange, selon laquelle créer exige d'exister avant, est contestable et ne doit pas porter l'argument. Rien n'atteint un Dieu dans le temps, ni un Dieu dont le monde dépend sans commencement. Il reste une tension sérieuse, pas une contradiction démontrée.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Drange tire l'exigence d'un « avant » de la définition du mot « créer ».",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Drange tire l'exigence d'un « avant » de la définition même de « créer » : « faire venir à l'existence ». Il l'affirme, sans autre démonstration dans ce passage.",
+    "url": "https://infidels.org/library/modern/theodore-drange-incompatible/"
+   },
+   {
+    "fait": "Thomas d'Aquin décrit l'action qui donne l'existence comme sans mouvement ni temps.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Thomas d'Aquin écrit que Dieu conserve les choses par la continuation de l'action qui leur donne l'existence, action « sans mouvement ni temps ».",
+    "url": "https://plato.stanford.edu/entries/creation-conservation/"
+   },
+   {
+    "fait": "Boèce distingue l'éternité hors du temps, propre à Dieu, et la durée sans fin du monde.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Boèce distingue l'éternité hors du temps, que Dieu seul possède, et la durée sans fin, qu'il attribue au monde en suivant Platon.",
+    "url": "https://plato.stanford.edu/entries/eternity/"
+   },
+   {
+    "fait": "Craig soutient que Dieu est hors du temps sans la création et dans le temps avec elle.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Craig soutient que Dieu est hors du temps sans la création et dans le temps avec elle.",
+    "url": "https://plato.stanford.edu/entries/eternity/"
+   },
+   {
+    "fait": "Craig reconnaît la difficulté de deux « phases » dont l'une semble venir avant l'autre.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Craig reconnaît la difficulté : la phase sans temps semble venir avant l'autre, ce qui serait incohérent. Il propose une réponse : « avant » la création, il n'y a ni intervalle, ni plus tôt, ni plus tard.",
+    "url": "https://plato.stanford.edu/entries/eternity/"
+   }
+  ],
+  "sources": [
+   "S-228",
+   "S-3052",
+   "S-215"
+  ]
+ },
+ {
+  "id": "P-033",
+  "resume": "L'attaque montre que l'accord des spécialistes tient à une phrase vague. La défense s'appuie sur Paul, adversaire devenu témoin, et sur ses rencontres avec Pierre et Jacques.",
+  "reponse": "L'argument tire sa force d'un accord entre spécialistes croyants et incroyants. Mais cet accord porte sur une phrase vague : des disciples ont vécu des expériences qu'ils ont prises pour des apparitions. Le savant athée Gerd Lüdemann l'accepte, et il y voit de simples visions. Dès qu'on précise, avec un corps touché et des repas partagés, l'accord disparaît. Lydia McGrew, philosophe chrétienne qui croit à la résurrection, juge elle-même que des expériences aussi floues ne suffisent pas à le montrer avec une grande confiance. La comparaison finale est aussi inégale : elle oppose un miracle qui explique tout à des causes naturelles prises une par une, alors qu'elles peuvent s'additionner. Le seul témoin direct qui écrit est Paul ; les « plus de cinq cents » tiennent dans une phrase, et le verbe grec « apparaître » convient aussi à une vision. Il reste une croyance très ancienne et sincère, qu'il faut expliquer, mais pas une preuve que la résurrection l'explique le mieux.",
+  "replique": "Oui, un seul homme écrit ce qu'il a vécu lui-même. Mais c'est le témoin le plus gênant pour une explication par le deuil : Paul combattait ce groupe et n'avait rien à y gagner. Et il n'est pas isolé : il a passé quinze jours chez Pierre et a rencontré Jacques, frère de Jésus, tous deux cités dans sa liste des apparitions. Il pouvait donc vérifier auprès d'eux. Les disciples connaissaient Jésus de près, ce qui rend peu crédible une simple confusion de personne. Chaque cas peut recevoir une cause naturelle, mais une cause différente à chaque fois. Le point de départ compte, c'est vrai ; il compte aussi pour celui qui fixe d'avance le miracle à zéro.",
+  "attaque": "L'accord des spécialistes n'est obtenu qu'en laissant vague le mot « expériences » ; ainsi vidés, ces faits ne permettent plus de préférer la résurrection à des visions. (type : logique, force : forte)",
+  "defense": "Trois faits sont admis bien au-delà des croyants : Jésus est mort crucifié, des disciples ont cru le voir vivant, et Paul, qui persécutait leur groupe, a changé de camp après une expérience semblable. Une seule cause rend compte des trois ; les explications naturelles doivent en réunir plusieurs. Conclusion : pour qui tient l'existence de Dieu pour une vraie possibilité, la résurrection est une explication sérieuse, et ces faits la rendent plus probable qu'avant.",
+  "limite": "Pris seuls, ces faits ne prouvent pas la résurrection : il faut déjà juger possible un Dieu qui agit. Les « plus de cinq cents » tiennent dans une phrase, le verbe grec « apparaître » convient aussi à une vision, et des récits disent que des disciples ne l'ont pas reconnu tout de suite. Jacques n'est pas dans le socle de Licona. Avoir connu Jésus n'écarte pas les visions de deuil.",
+  "propositions": [
+   "R-18",
+   "R-28"
+  ],
+  "controles": [
+   {
+    "fait": "Une philosophe chrétienne juge ces expériences trop vagues pour soutenir la conclusion.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Lydia McGrew, qui défend la résurrection par la fiabilité des Évangiles, juge que les expériences laissées vagues par la méthode des faits minimaux ne suffisent pas à montrer « avec un haut degré de confiance » que les disciples avaient raison d'y croire. Elle refuse à cette méthode le titre d'argument fort, pas toute valeur.",
+    "url": "https://lydiaswebpage.blogspot.com/2021/11/on-minimal-facts-case-for-resurrection.html"
+   },
+   {
+    "fait": "Plus les apparitions sont décrites vaguement, moins elles soutiennent la conclusion.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Plus les apparitions sont décrites avec richesse, moins il y a d'accord entre spécialistes sceptiques ; plus on les réduit, moins elles soutiennent la conclusion.",
+    "url": "https://plato.stanford.edu/entries/miracles/"
+   },
+   {
+    "fait": "Le fait retenu par Habermas parle de ce que les disciples ont cru.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Le fait retenu par Habermas est que les disciples ont vécu des expériences « qu'ils ont prises pour des apparitions » de Jésus ressuscité ; de même pour Paul, ce qu'il « pensait » être une apparition.",
+    "url": "https://www.garyhabermas.com/articles/southeastern_theological_review/minimal-facts-methodology_08-02-2012.htm"
+   },
+   {
+    "fait": "Paul dit lui-même avoir persécuté l'Église, puis avoir passé quinze jours chez Céphas et vu Jacques, frère du Seigneur.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Paul dit avoir persécuté l'Église à outrance, puis, trois ans après, être monté à Jérusalem, y être resté quinze jours chez Céphas et n'avoir vu d'autre apôtre que Jacques, le frère du Seigneur.",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthiens+15%3A3-8%3B+Galates+1%3A13-19&version=LSG"
+   },
+   {
+    "fait": "Paul transmet une liste reçue d'apparitions, qui cite Céphas et Jacques, puis lui-même.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Paul transmet un enseignement qu'il dit avoir reçu (παρέδωκα... ὃ καὶ παρέλαβον) : mort, mise au tombeau, résurrection, apparition à Céphas puis aux Douze. Il cite ensuite plus de cinq cents frères, Jacques, tous les apôtres, et lui-même. Le « que » (ὅτι) de la formule s'arrête au verset 5 : rien ne dit que Jacques en faisait partie, et la dernière apparition est son propre témoignage. Le verbe ὤφθη (« il apparut, fut vu ») sert aussi pour des visions : il ne tranche pas.",
+    "url": "https://biblehub.com/interlinear/1_corinthians/15.htm"
+   }
+  ],
+  "sources": [
+   "S-3053",
+   "S-012",
+   "S-367",
+   "S-3054",
+   "S-3055"
+  ]
+ },
+ {
+  "id": "P-002",
+  "resume": "L'attaque montre que « pas de contradiction visible, donc possible » prouverait aussi bien que Dieu n'existe pas. La défense cherche des raisons positives de croire que Dieu est possible.",
+  "reponse": "La faute est dans le petit mot « car ». Le texte dit : c'est possible, car on ne voit pas de contradiction. Or on ne voit pas non plus de contradiction dans « un tel être n'existe pas ». Avec la même règle, cette phrase serait donc possible elle aussi. Mais dans la logique choisie, les deux ne peuvent pas être vraies ensemble : si l'une est possible, l'autre est impossible. La règle mène donc à deux réponses contraires et ne prouve rien. Ne pas voir de contradiction dit ce que nous ignorons, pas ce qui est réellement possible. Alvin Plantinga écrit lui-même qu'on ne peut « peut-être » pas parler de preuve : son argument montre au mieux qu'il est raisonnable d'accepter la conclusion. Cette version modeste reste debout. La version « donc Dieu existe » ne tient pas sans une autre raison.",
+  "replique": "La symétrie est réelle dans la logique, mais pas forcément dans les raisons. Pour soutenir que Dieu est possible, on a des appuis positifs : l'expérience d'êtres qui possèdent à des degrés divers savoir, puissance et bonté, et l'idée qu'un être nécessaire pourrait expliquer pourquoi quelque chose existe. Pour « il est possible que Dieu n'existe pas », on s'appuie surtout sur le fait qu'on peut l'imaginer sans contradiction, ce que presque tous jugent insuffisant. Un spécialiste note qu'on voit mal comment certaines de ces raisons pourraient servir aussi à l'argument inverse. Même sans trancher, l'argument oblige l'athée à une thèse forte : non pas « il n'y a pas de Dieu », mais « il ne pouvait pas y en avoir ».",
+  "attaque": "Le passage « pas de contradiction visible, donc possible » n'est pas valable : la même règle rend aussi possible que Dieu n'existe pas, et en S5 les deux ne peuvent pas être vrais ensemble. (type : logique, force : decisive)",
+  "defense": "Un être parfait ne peut pas exister par hasard : il est nécessaire ou impossible. L'argument supprime donc la position confortable « Dieu aurait pu exister, mais il n'existe pas ». Qui juge l'idée de Dieu cohérente et réellement possible doit conclure qu'il existe ; qui le nie doit soutenir que Dieu est impossible. Conclusion : croire en Dieu est raisonnable si juger Dieu possible l'est.",
+  "limite": "Aucune raison de départager les deux prémisses n'est admise par les deux camps, et ces raisons sont souvent des arguments à part entière. L'argument ne prouve donc pas que Dieu existe et ne convaincra pas un lecteur neutre à lui seul. Plantinga le reconnaît : il parle de ce qu'il est raisonnable d'accepter, pas de preuve.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Plantinga écrit que ces arguments ne prouvent pas leur conclusion.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Plantinga écrit qu'on ne peut « peut-être » pas dire que ces arguments prouvent leur conclusion, mais que, leur prémisse centrale étant raisonnable à accepter, ils montrent qu'il est raisonnable d'accepter la conclusion.",
+    "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+   },
+   {
+    "fait": "L'argument inverse est tout aussi valide en S5, et les deux prémisses semblent à égalité.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "L'argument inverse est lui aussi valide en S5, et les deux prémisses de possibilité semblent à égalité : préférer l'une paraît arbitraire « en l'absence d'autres considérations ».",
+    "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+   },
+   {
+    "fait": "Ce que la réflexion seule n'exclut pas peut être réellement impossible.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Pour les philosophes dits dualistes sur le possible, certaines choses que la réflexion seule n'exclut pas sont réellement impossibles (de l'or de numéro atomique 78). D'autres, les monistes, comme Chalmers et Jackson, refusent de distinguer ces deux sortes de possible.",
+    "url": "https://plato.stanford.edu/entries/modality-varieties/"
+   },
+   {
+    "fait": "Selon une synthèse récente, certaines raisons de juger Dieu possible ne se transposent pas clairement à l'argument inverse.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon une synthèse de 2023, on peut soutenir que certaines raisons de juger Dieu possible (le principe de continuité de Rasmussen, la théorie de Lowe) ne valent pas clairement pour l'argument inverse. L'auteur signale aussi une réponse critique à un argument voisin.",
+    "url": "https://eprints.whiterose.ac.uk/id/eprint/203142/3/Modal_Ontological_Arguments_REVISED_SUBMISSION_SENT.pdf"
+   },
+   {
+    "fait": "Plantinga ne présente pas l'argument comme une preuve, mais comme la preuve qu'il est raisonnable d'accepter la conclusion.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Plantinga ne dit pas que l'argument prouve Dieu, mais qu'il montre qu'il est raisonnable d'accepter la conclusion, puisque la prémisse centrale l'est. Les auteurs de l'article répondent que cela ne convaincra pas celui qui juge la prémisse déraisonnable.",
+    "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+   },
+   {
+    "fait": "Sans raison de départager les deux prémisses, l'argument n'avance pas dans le débat.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Sans raison de départager les deux prémisses, l'argument n'avance pas dans le débat entre croyants et non-croyants.",
+    "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+   }
+  ],
+  "sources": [
+   "S-024",
+   "S-3056",
+   "S-3057"
+  ]
+ },
+ {
+  "id": "O-071",
+  "resume": "L'attaque complète la règle logique : la contradiction n'existe que « sous le même rapport ». La défense répond que savoir appartient à quelqu'un, pas à une partie de lui.",
+  "reponse": "La règle logique est citée sans sa fin. Une contradiction demande qu'une chose ait et n'ait pas la même propriété en même temps et sous le même rapport. Or la définition visée parle déjà ainsi : le Christ est de même nature que le Père « selon la divinité », et que nous « selon l'humanité ». Elle ne le dit pas du savoir, mais les théologiens l'y étendent. On ne peut donc pas passer directement de « il sait tout » et « il ignore le jour » à « c'est contradictoire ». Il faudrait d'abord prouver que l'ignorance concerne la personne entière, sans précision possible. C'est là que l'argument garde sa force : dire qu'une même personne sait et ignore au même moment reste très difficile à comprendre. Il montre une obscurité, pas encore une contradiction.",
+  "replique": "Le couteau est tranchant par sa lame et pas par son manche parce qu'il a des parties. Mais savoir n'est pas une propriété de partie : c'est quelqu'un qui sait. Si le Fils sait par son esprit divin, alors le Fils sait, et « le Fils ne sait pas » est faux. Pour l'éviter, il faut deux sujets, et l'on tombe sur deux personnes, ce que la doctrine refuse. La kénose sauve la logique à un prix élevé : si l'on peut cesser de tout savoir en restant Dieu, tout savoir ne fait plus partie de ce qu'est Dieu. L'embarras se voit jusque dans le Catéchisme catholique, qui explique que ce que Jésus dit ignorer, il a déclaré ailleurs ne pas avoir mission de le révéler. Le texte de Marc, lui, dit plus simplement qu'il ne sait pas.",
+  "attaque": "La règle citée est incomplète : avoir et ne pas avoir une propriété n'est contradictoire que sous le même rapport, et la définition de Chalcédoine précise justement le rapport. La contradiction n'est donc pas démontrée, mais l'unité de la personne reste à expliquer. (type : logique, force : forte)",
+  "defense": "La doctrine dit qu'il y a un seul sujet, le Fils, vrai Dieu et vrai homme. En Marc 13, 32, c'est « le Fils » qui ignore le jour, pas une partie de lui. S'il est Dieu, il le sait. Le même sujet sait donc et ne sait pas la même chose au même moment. Parler de deux natures dit d'où viennent les deux propriétés, mais ne dit pas comment une seule personne peut les avoir toutes les deux.",
+  "limite": "« Contradictoire » n'est pas démontré : Pawl et d'autres redéfinissent « savoir » et « ignorer » pour que les deux soient vrais d'une même personne, et cette voie n'est pas incohérente sur le plan formel. La version qui tient : les solutions connues paient chacune un prix, deux sujets, un Dieu qui peut ne pas tout savoir, ou un sens inhabituel des mots.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La définition de Chalcédoine précise le rapport et garde les propriétés de chaque nature.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Chalcédoine dit le Christ consubstantiel au Père « selon la divinité » et à nous « selon l'humanité » (κατὰ τὴν θεότητα, κατὰ τὴν ἀνθρωπότητα), et « le caractère propre de chaque nature » sauvegardé (τῆς ἰδιότητος ἑκατέρας φύσεως, au singulier), dans une seule personne. Le texte applique ce « selon » à la substance et à la naissance, pas au savoir : l'étendre à l'ignorance de Jésus est une interprétation.",
+    "url": "https://earlychurchtexts.com/main/chalcedon/chalcedonian_definition.shtml"
+   },
+   {
+    "fait": "La règle de non-contradiction comprend « sous le même rapport ».",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "La règle de non-contradiction, telle qu'Aristote la formule, dit que rien ne peut à la fois être et ne pas être « en même temps et sous le même rapport ».",
+    "url": "https://iep.utm.edu/incarnat/"
+   },
+   {
+    "fait": "Le Catéchisme dit que la connaissance humaine de Jésus ne pouvait pas être illimitée, mais lit son ignorance avouée comme ce qu'il n'avait pas mission de révéler.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le Catéchisme dit que la connaissance humaine de Jésus « ne pouvait pas en soi être illimitée » (§ 472), mais qu'il avait la pleine intelligence des desseins qu'il venait révéler, et que ce qu'il reconnaît ignorer, il déclare ailleurs ne pas être envoyé pour le révéler (§ 474).",
+    "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/artcile_3/paragraph_1.index.html"
+   },
+   {
+    "fait": "Thomas Senor soutient que la distinction « en tant qu'homme, en tant que Dieu » ne supprime pas la contradiction.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Thomas Senor soutient que dire « ignorant en tant qu'homme, omniscient en tant que Dieu » ne supprime pas la contradiction, puisque le même Christ est réellement les deux. L'article présente ensuite d'autres solutions.",
+    "url": "https://plato.stanford.edu/entries/christiantheology-philosophy/"
+   }
+  ],
+  "sources": [
+   "S-3058",
+   "S-218",
+   "S-3059",
+   "S-3060"
+  ]
+ },
+ {
+  "id": "O-150",
+  "resume": "L'attaque montre que Harnack visait la théorie d'Anselme, pas la punition d'un remplaçant, et cite David Lewis sur les amendes. La défense garde le cœur : une faute grave ne se transfère pas.",
+  "argument": "Selon une explication très répandue, Dieu a puni Jésus à notre place. Or punir un innocent ne rend pas le coupable moins coupable, et un tribunal qui accepterait cet échange serait injuste. Et si Dieu veut pardonner, il peut le faire sans faire mourir quelqu’un.",
+  "reponse": "L'argument vise une théorie, la peine subie à notre place, et pas les autres façons de comprendre la croix. Chez Anselme par exemple, Jésus n'est pas puni : il offre à Dieu un bien qui rend la peine inutile. Contre la théorie visée, l'argument est sérieux, mais moins net qu'il n'y paraît. Le philosophe David Lewis, qui n'était pas croyant, remarque que nous refusons qu'un ami fasse la prison d'un meurtrier, mais que nous acceptons qu'il paie une lourde amende, qui est pourtant une vraie peine. Selon lui, croyants et athées sont partagés sur ce point. L'argument montre donc une forte tension avec notre idée de la justice, surtout pour les fautes graves. Il ne montre pas que tout échange de peine est injuste par principe.",
+  "replique": "Le consentement enlève la contrainte, pas l'injustice : aucun tribunal n'exécuterait une mère volontaire à la place de son fils meurtrier. Que le juge soit lui-même la victime change le portrait de Dieu, plus généreux que cruel, mais pas la question : la peine tombe toujours sur celui qui n'a rien fait. Les exemples du droit ne vont pas assez loin. Une amende est une somme d'argent, que n'importe qui peut verser. Un employeur répond des dégâts parce qu'il dirigeait le travail, et on ne le met pas à mort pour le crime de son employé. Si l'on répond que Dieu fixe librement les règles, il pouvait aussi pardonner sans cette mort. Il faut alors une autre explication de la croix que la punition d'un innocent.",
+  "attaque": "Harnack est appelé contre la mauvaise théorie : il critiquait Anselme, chez qui, selon Harnack lui-même, le Christ ne subit aucune peine. Le cœur de l'argument (une faute grave ne se transfère pas) ne dépend pas de lui et reste sérieux. (type : cible, force : moyenne)",
+  "defense": "Une peine grave exprime un blâme contre celui qui a commis la faute. Infligée à un innocent, même volontaire, elle ne blâme plus personne à juste titre et laisse le coupable aussi coupable. La Bible pose elle-même ce principe : « on fera mourir chacun pour son péché ». Prise au sens strict, l'idée que Dieu punit Jésus à la place des coupables est donc injuste selon nos principes et selon ce texte.",
+  "limite": "L'argument ne vise que la version pénale stricte. Il n'atteint pas les autres modèles (libération du mal, union à Dieu, exemple), ni la version large de Craig, où le Christ subit la souffrance sans être puni. Mark Murphy rejette lui aussi la substitution pénale : il ne faut pas le citer comme un défenseur. D'autres textes bibliques, comme Isaïe 53, sont invoqués en sens contraire.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Pour Harnack, la théorie d'Anselme n'est pas une théorie de la peine.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Pour Harnack, la théorie d'Anselme n'est pas une théorie de la souffrance pénale, « car le Christ ne subit pas de peine » : il offre un bien dont la valeur compense la perte.",
+    "url": "https://firstthings.com/what-anselm-didnt-do/"
+   },
+   {
+    "fait": "La phrase de Harnack sur le puissant irrité vise Anselme.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "La phrase de Harnack sur le puissant irrité vise Anselme, donc la théorie de la satisfaction. L'encyclopédie la donne toutefois comme exemple des critiques adressées à la satisfaction et à la substitution pénale ensemble.",
+    "url": "https://plato.stanford.edu/entries/christiantheology-philosophy/"
+   },
+   {
+    "fait": "Lewis dit que les athées aussi sont partagés sur la substitution pénale.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Lewis dit que tout le monde, athées compris, a deux avis à la fois sur la substitution pénale : chacun refuse qu'un ami purge la peine de prison, mais accepte qu'il paie l'amende. Il y voit un léger indice que les deux camps ont peut-être raison, pas une défense de la substitution.",
+    "url": "https://andrewmbailey.com/dkl/Penal_Substitution.pdf"
+   },
+   {
+    "fait": "La loi biblique interdit de faire mourir une personne pour la faute d'une autre.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Deutéronome 24, 16 interdit de mettre à mort les pères pour les fils ou les fils pour les pères : « chacun pour son péché » (אִישׁ בְּחֶטְאוֹ יוּמָתוּ). C'est une règle pour les tribunaux, qui ne parle pas d'un volontaire. Ézéchiel 18, 20 n'est pas une loi mais une parole de Dieu sur la responsabilité de chacun.",
+    "url": "https://www.biblegateway.com/passage/?search=%C3%89z%C3%A9chiel+18%3A20%3B+Deut%C3%A9ronome+24%3A16%3B+Romains+3%3A25-26&version=LSG"
+   },
+   {
+    "fait": "L'encyclopédie de Stanford présente l'objection d'immoralité comme peut-être la plus influente, même quand l'innocent est volontaire.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "L'encyclopédie de Stanford présente l'objection d'immoralité comme « peut-être la plus influente » et l'étend au tiers volontaire. Elle donne aussitôt deux réponses : l'autorité de Dieu (Craig) et des conditions rares où ce serait justifié (Strabbing).",
+    "url": "https://plato.stanford.edu/entries/atonement/"
+   },
+   {
+    "fait": "Murphy juge la substitution pénale incohérente, car la peine subie par un tiers n'exprime aucune condamnation de ce tiers.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "En supposant que punir, c'est exprimer une condamnation, Murphy juge la substitution pénale incohérente. Mais il défend une version proche, la peine vicariante, qu'il croit possible et juste ; et l'encyclopédie cite trois objections à son argument (Hill et Jedwab, Thurow, Craig).",
+    "url": "https://plato.stanford.edu/entries/atonement/"
+   }
+  ],
+  "sources": [
+   "S-3061",
+   "S-3060",
+   "S-3062",
+   "S-3063",
+   "S-387"
+  ]
+ }
+]

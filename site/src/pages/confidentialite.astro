@@ -1,0 +1,93 @@
+---
+import Base from '../layouts/Base.astro';
+import Blocs from '../components/Blocs.astro';
+import { typo } from '../lib/textes/fr.pages';
+import { CONSERVATION } from '../lib/purge';
+
+// Les durées viennent du programme qui efface : la page ne peut pas dire autre chose que ce qu'il fait.
+const duree = (ms: number) => {
+  const h = Math.round(ms / 3_600_000);
+  return h <= 48 ? `${h} heures` : `${Math.round(h / 24)} jours`;
+};
+const lignes = (
+  [
+    ['nonConfirmee', 'Proposition ou suivi jamais confirmé par e-mail', 'depuis l’envoi'],
+    ['enAttente', 'Proposition jamais traitée', 'depuis l’envoi'],
+    ['sansReponse', 'Proposition à laquelle nous avons posé une question restée sans réponse', 'depuis la question'],
+    ['refusee', 'Proposition refusée', 'depuis la réponse'],
+    ['repondue', 'Proposition traitée : le texte seul, sans e-mail ni pseudo', 'depuis la réponse'],
+    ['courriel', "Copie d'un e-mail que nous vous avons écrit", 'depuis le message'],
+    ['journal', 'Journal des actions, sans donnée personnelle', "depuis l'action"],
+    ['sel', "Empreinte de l'adresse internet, contre les envois en masse", 'au plus'],
+  ] as const
+).map(([k, quoi, depuis]) => ({ quoi: typo(quoi), duree: duree(CONSERVATION[k]), depuis }));
+
+const avant = [
+  {
+    titre: 'Pour lire le site',
+    blocs: [
+      typo("Rien. Pas de compte, pas de publicité, pas de mesure d'audience, aucun fichier chargé depuis un autre site. Le site n'écrit pas de cookie quand vous le lisez."),
+      typo("Vos favoris, la couleur et la taille du texte restent dans votre navigateur. La liste de vos favoris ne nous est jamais envoyée, même quand vous ouvrez leur page."),
+    ],
+  },
+  {
+    titre: 'Pour proposer un argument',
+    blocs: [
+      [
+        typo('**Votre texte.** Nous le lisons, puis des IA l’examinent. Elles ne reçoivent ni votre e-mail, ni votre pseudo.'),
+        typo('**Un pseudo et un e-mail, si vous voulez.** Ils ne sont jamais affichés sur le site. Ils sont effacés dès que nous vous avons répondu, sauf si vous demandez à être prévenu des changements.'),
+        typo("**Jamais votre religion.** Nous ne la demandons pas. Mais un avis sur Dieu peut révéler une croyance : n'écrivez que ce que vous acceptez de partager."),
+      ],
+    ],
+  },
+];
+const apres = [
+  {
+    titre: 'Effacer ou corriger',
+    blocs: [
+      typo("Le lien de suivi donné à l'envoi permet de tout effacer, tout de suite, sans nous écrire. Chaque e-mail contient aussi un lien pour ne plus rien recevoir."),
+      typo("Vous avez perdu ce lien ? Nous ne pouvons pas retrouver votre texte à partir de votre nom, puisque nous ne le gardons pas. Il s'effacera à la date prévue ci-dessus."),
+    ],
+  },
+  {
+    titre: "Vers d'autres sites",
+    blocs: [
+      typo("Les liens vers les sources, YouTube ou GitHub ouvrent d'autres sites, avec leurs propres règles. Rien ne leur est envoyé avant que vous ne cliquiez."),
+    ],
+  },
+];
+---
+
+<Base titre="Confidentialité" description="Ce que le site garde, pourquoi, et combien de temps. Aucun pisteur, aucun compte, e-mail facultatif.">
+  <div class="page">
+    <header class="page-tete">
+      <h1>Confidentialité</h1>
+      <p class="chapeau">Nous gardons le moins possible, le moins longtemps possible.</p>
+    </header>
+    <Blocs sections={avant} />
+    <section class="section durees">
+      <h2>Combien de temps</h2>
+      <div class="tableau-cadre" tabindex="0" role="region" aria-label="Durées de conservation">
+        <table class="tableau">
+          <thead><tr><th scope="col">Quoi</th><th scope="col">Effacé après</th></tr></thead>
+          <tbody>
+            {lignes.map((l) => <tr><th scope="row">{l.quoi}</th><td><strong>{l.duree}</strong> <span class="petit">{l.depuis}</span></td></tr>)}
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <div class="section"><Blocs sections={apres} /></div>
+  </div>
+</Base>
+
+<style>
+  .durees {
+    max-width: 48rem;
+  }
+  .tableau tbody th {
+    font-weight: 450;
+  }
+  .tableau td {
+    min-width: 9rem;
+  }
+</style>

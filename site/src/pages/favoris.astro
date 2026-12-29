@@ -1,0 +1,40 @@
+---
+import '../styles/arguments.css';
+import Base from '../layouts/Base.astro';
+import { favoris as t } from '../lib/textes/fr.pages';
+
+// La liste reste dans le navigateur : c'est favoris-page.ts qui la montre.
+---
+
+<Base titre={t.titre} description={t.description} indexer={false}>
+  <div class="page">
+    <header class="page-tete">
+      <h1>{t.titre}</h1>
+      <p class="chapeau">{t.chapeau}</p>
+    </header>
+    <div data-favoris-page>
+      <div class="pile">
+        <p class="sans-js">{t.sansJs}</p>
+        <p class="si-js">{t.vide}</p>
+        <p><a class="bouton" href="/arguments">{t.parcourir}</a></p>
+      </div>
+    </div>
+    <div class="boutons actions si-js" data-favoris-actions hidden>
+      <button class="bouton bouton--second" type="button" data-favoris-lien>{t.lien}</button>
+      <button class="bouton bouton--second" type="button" data-favoris-vider>{t.vider}</button>
+    </div>
+    <p class="petit" role="status" id="etat-actions"></p>
+  </div>
+  <script src="../scripts/favoris-page.ts"></script>
+</Base>
+
+<style>
+  :global(.compte) {
+    font-weight: 650;
+    padding-block-end: var(--e3);
+    border-block-end: 1px solid var(--trait-fort);
+  }
+  .actions {
+    margin-block: var(--e6) var(--e3);
+  }
+</style>

@@ -1,0 +1,331 @@
+---
+import '../../styles/arguments.css';
+import '../../styles/fiche.css';
+import Base from '../../layouts/Base.astro';
+import Verdict from '../../components/Verdict.astro';
+import Riche from '../../components/Riche.astro';
+import Sources from '../../components/Sources.astro';
+import LigneArgument from '../../components/LigneArgument.astro';
+import { camps, dateLongue, fiche as t, juges, typo, verdicts } from '../../lib/textes/fr.pages';
+import { affirmations, passages, trouverArgument } from '../../lib/contenu';
+import Suivre from '../../lib/pages/Suivre.astro';
+import { langueDe, lienSur } from '../../components/outils';
+
+const a = trouverArgument(Astro.params.id ?? '');
+if (!a) return Astro.rewrite('/404');
+// Une seule adresse par argument : /arguments/o-12 mène à la bonne écriture.
+if (Astro.params.id !== a.id) return Astro.redirect(`/arguments/${a.id}`, 301);
+
+const v = a.courante;
+const enVigueur = v.avis.filter((x) => !x.archive);
+const anciens = v.avis.filter((x) => x.archive);
+const lesPassages = passages().filter((p) => a.passages.includes(p.id));
+const lesAffirmations = affirmations().filter((f) => a.affirmations.includes(f.id));
+const voisins = a.voisins.map((id) => trouverArgument(id)).filter((x) => x !== undefined);
+const adresse = new URL(`/arguments/${a.id}`, Astro.site ?? Astro.url).href;
+const aujourdhui = dateLongue(new Date().toISOString());
+const citation = typo(
+  `« ${a.titre} », logos-audit, argument ${a.id}, version ${v.numero}, verdict : ${verdicts[a.verdict].nom.toLowerCase()}. Texte écrit par des IA. Consulté le ${aujourdhui}.`,
+);
+const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
+---
+
+<Base titre={typo(a.titre)} description={`${camps[a.camp].phrase}. Verdict : ${verdicts[a.verdict].nom.toLowerCase()}. ${a.cible}.`} actif="/arguments">
+  <article class="page fiche">
+    <nav class="fil" aria-label="Fil d'Ariane">
+      <ol>
+        <li><a href="/arguments">Arguments</a></li>
+        <li><a href={`/arguments?domaine=${a.domaineCode}`}>{typo(a.domaine)}</a></li>
+      </ol>
+    </nav>
+
+    <header class="fiche-tete">
+      <h1>{typo(a.titre)}</h1>
+      <div class="fiche-verdict">
+        <Verdict verdict={a.verdict} grand />
+        <p>{verdicts[a.verdict].court}</p>
+      </div>
+      <p class="ui fiche-meta">
+        <span>{camps[a.camp].phrase}</span>
+        <span class="chiffres">{a.id}</span>
+        {v.numero > 1 && <a href="#histoire">Texte revu, version {v.numero}</a>}
+      </p>
+      <p class="petit fiche-avis-tete">{t.avis}</p>
+    </header>
+
+    <hr class="ecart" />
+
+    <div class="fiche-corps">
+      <section class="rubrique">
+        <h2>{t.vise}</h2>
+        <div class="fiche-cible"><p><Riche texte={a.cible} sauf={a.id} /></p></div>
+      </section>
+
+      <section class="rubrique">
+        <h2>{t.argument}</h2>
+        <div class="fiche-texte">
+          {paragraphes(v.argument).map((p) => <p><Riche texte={p} sauf={a.id} /></p>)}
+          <p class="petit"><b>{t.defendu}</b> <Riche texte={a.defenseur} sauf={a.id} /></p>
+        </div>
+      </section>
+
+      <section class="rubrique">
+        <h2>{t.reponse}</h2>
+        <div class="fiche-texte">{paragraphes(v.reponse).map((p) => <p><Riche texte={p} sauf={a.id} /></p>)}</div>
+      </section>
+
+      <section class="rubrique">
+        <h2>{t.replique}</h2>
+        <div class="fiche-texte">{paragraphes(v.replique).map((p) => <p><Riche texte={p} sauf={a.id} /></p>)}</div>
+      </section>
+
+      <section class="rubrique" id="juges">
+        <h2>{t.juges}</h2>
+        <div class="pile">
+          {
+            enVigueur.length === 0 ? (
+              <p>{verdicts.attente.court}</p>
+            ) : (
+              <ul class="avis liste-nue">
+                {enVigueur.map((x) => (
+                  <li>
+                    <h3>{juges[x.juge]}</h3>
+                    <Verdict verdict={x.verdict} />
+                    <p><Riche texte={x.motif} sauf={a.id} /></p>
+                    {x.alerte && (
+                      <details class="alerte">
+                        <summary>Une remarque du juge</summary>
+                        <p class="petit">{t.jugeAlerte}</p>
+                        <p><Riche texte={x.alerte} sauf={a.id} /></p>
+                      </details>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            )
+          }
+          <p class="petit">{t.jugesNote} <a href="/methode#juges">Comment ils jugent</a></p>
+        </div>
+      </section>
+
+      <section class="rubrique">
+        <h2>{t.changerait}</h2>
+        <div class="fiche-texte">
+          <p><Riche texte={a.changerait} sauf={a.id} /></p>
+          <p class="pas-imprimer">
+            <a class="bouton bouton--second" href={`/proposer?type=contestation&argument=${a.id}`}>{t.contester}</a>
+          </p>
+        </div>
+      </section>
+
+      {
+        lesPassages.length > 0 && (
+          <section class="rubrique">
+            <h2>{t.passages}</h2>
+            <ul class="liste-nue textes-cites">
+              {lesPassages.map((p) => {
+                const l = p.texte ? langueDe(p.texte, p.langue) : undefined;
+                return (
+                  <li>
+                    <h3>
+                      <a href={`/textes/${p.id}`}>{typo(p.reference)}</a>
+                    </h3>
+                    {p.texte && l && !l.lang.endsWith('Latn') && (
+                      <p class="extrait" lang={l.lang} dir={l.dir}>
+                        {p.texte.length > 90 ? `${p.texte.slice(0, 90).replace(/\s\S*$/, '')} …` : p.texte}
+                      </p>
+                    )}
+                    <p><Riche texte={p.lisible.length > 260 ? `${p.lisible.slice(0, 260).replace(/\s\S*$/, '')} …` : p.lisible} /></p>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        )
+      }
+
+      {
+        lesAffirmations.length > 0 && (
+          <section class="rubrique">
+            <h2>{t.affirmations}</h2>
+            <ul class="liste-nue pile">
+              {lesAffirmations.map((f) => (
+                <li>
+                  <a href={`/origines/${f.id}`}>{typo(f.affirmation)}</a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+
+      <section class="rubrique" id="sources">
+        <h2>{t.sources}</h2>
+        <Sources sources={a.sources} ancres />
+      </section>
+
+      {
+        a.entendu.length > 0 && (
+          <section class="rubrique">
+            <h2>{t.entendu}</h2>
+            <div class="pile">
+              <ul class="liste-nue entendu">
+                {a.entendu.slice(0, 5).map((e) => (
+                  <li>
+                    <a href={lienSur(e.url)} rel="noopener noreferrer external">{typo(e.titre)}</a>
+                    <span class="petit chiffres">à {e.minute}</span>
+                  </li>
+                ))}
+              </ul>
+              {a.entendu.length > 5 && (
+                <details class="depli">
+                  <summary>{a.entendu.length - 5} autres moments</summary>
+                  <ul class="liste-nue entendu depli-corps">
+                    {a.entendu.slice(5).map((e) => (
+                      <li>
+                        <a href={lienSur(e.url)} rel="noopener noreferrer external">{typo(e.titre)}</a>
+                        <span class="petit chiffres">à {e.minute}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              )}
+              <p class="petit">{t.entenduNote}</p>
+            </div>
+          </section>
+        )
+      }
+
+      <section class="rubrique" id="histoire">
+        <h2>{t.histoire}</h2>
+        <div class="pile">
+          {a.versions.length < 2 && a.tentatives.length === 0 && anciens.length === 0 && <p>{t.histoireSeule}</p>}
+          {
+            a.tentatives.map((x) => (
+              <details class="depli">
+                <summary>
+                  <span>
+                    {x.change && x.apres
+                      ? typo(`Tentative réussie : de « ${verdicts[x.avant].nom.toLowerCase()} » à « ${verdicts[x.apres].nom.toLowerCase()} »`)
+                      : x.apres
+                        ? typo(`Tentative sans effet : le verdict reste « ${verdicts[x.avant].nom.toLowerCase()} »`)
+                        : 'Tentative en attente des juges'}
+                  </span>
+                </summary>
+                <div class="depli-corps">
+                  {x.resume && <p><Riche texte={x.resume} sauf={a.id} /></p>}
+                  <h3>L’attaque</h3>
+                  <p><Riche texte={x.attaque} sauf={a.id} /></p>
+                  <h3>La défense</h3>
+                  <p><Riche texte={x.defense} sauf={a.id} /></p>
+                  {x.controles.length > 0 && (
+                    <>
+                      <h3>Les faits contrôlés</h3>
+                      <ul>
+                        {x.controles.map((c) => (
+                          <li>
+                            <Riche texte={c.fait} sauf={a.id} /> <strong>{typo(c.constat)}</strong>
+                            {lienSur(c.url) && (
+                              <>
+                                {' '}
+                                <a href={lienSur(c.url)} rel="noopener noreferrer external">source</a>
+                              </>
+                            )}
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
+                  {x.fragile && <p class="petit">Résultat fragile : un juge a changé d’avis sur un texte qui n’avait pas bougé.</p>}
+                </div>
+              </details>
+            ))
+          }
+          {
+            a.versions
+              .filter((x) => x.numero !== v.numero)
+              .map((x) => (
+                <details class="depli">
+                  <summary>
+                    <span>
+                      Version {x.numero}, verdict : {verdicts[x.verdict].nom}
+                    </span>
+                  </summary>
+                  <div class="depli-corps">
+                    <h3>{t.argument}</h3>
+                    <p><Riche texte={x.argument} sauf={a.id} /></p>
+                    <h3>{t.reponse}</h3>
+                    <p><Riche texte={x.reponse} sauf={a.id} /></p>
+                    <h3>{t.replique}</h3>
+                    <p><Riche texte={x.replique} sauf={a.id} /></p>
+                    {x.avis.map((y) => (
+                      <p>
+                        <strong>
+                          {y.juge} : {verdicts[y.verdict].nom}.
+                        </strong>{' '}
+                        <Riche texte={y.motif} sauf={a.id} />
+                      </p>
+                    ))}
+                  </div>
+                </details>
+              ))
+          }
+          {
+            anciens.map((x) => (
+              <details class="depli">
+                <summary>
+                  <span>
+                    {t.jugeAncien} : {x.juge}, {verdicts[x.verdict].nom.toLowerCase()}
+                  </span>
+                </summary>
+                <div class="depli-corps">
+                  <p><Riche texte={x.motif} sauf={a.id} /></p>
+                  <p class="petit">
+                    Ce second avis venait du même modèle que le premier. Il a été remplacé par celui d’une autre société, pour plus d’indépendance.
+                  </p>
+                </div>
+              </details>
+            ))
+          }
+        </div>
+      </section>
+
+      <section class="rubrique pas-imprimer" id="outils">
+        <h2>{t.outils}</h2>
+        <div class="pile">
+          <div class="boutons">
+            <button class="bouton bouton--second si-js" type="button" data-favori={a.id} data-ajouter={t.favori} data-retirer={t.favoriRetirer} aria-pressed="false">
+              {t.favori}
+            </button>
+            <button class="bouton bouton--second si-js" type="button" data-partager>{t.partager}</button>
+            <button class="bouton bouton--second si-js" type="button" data-imprimer>{t.imprimer}</button>
+            {voisins[0] && (
+              <a class="bouton bouton--second" href={`/face-a-face?a=${a.id}&b=${(voisins.find((x) => x.camp !== a.camp) ?? voisins[0]).id}`}>
+                {t.comparer}
+              </a>
+            )}
+          </div>
+          <p class="petit" role="status" id="etat-actions"></p>
+
+          <h3>{t.citer}</h3>
+          <p class="citation" id="citation">{citation}<br />{adresse}</p>
+          <p class="si-js"><button class="bouton bouton--second" type="button" data-copier="citation">{t.copier}</button></p>
+
+          <Suivre argument={a.id} />
+        </div>
+      </section>
+    </div>
+
+    <p class="petit fiche-avis">{t.avis} <a href="/methode#limites">Limites du projet</a></p>
+
+    {
+      voisins.length > 0 && (
+        <section class="section pas-imprimer voisins">
+          <h2>{t.voisins}</h2>
+          <ul class="lignes">{voisins.map((x) => <LigneArgument a={x} />)}</ul>
+        </section>
+      )
+    }
+  </article>
+  <script src="../../scripts/favoris.ts"></script>
+</Base>

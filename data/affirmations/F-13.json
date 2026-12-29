@@ -1,0 +1,217 @@
+{
+ "id": "F-13",
+ "affirmation": "Le Coran contient un savoir impossible au VIIe siècle",
+ "traditions": "Islam ; critiques musulmanes internes ; historiens de la médecine. Le même procédé existe pour la Bible et les Védas et reçoit la même réponse",
+ "entrees": [
+  "P-049",
+  "P-026",
+  "O-125",
+  "P-038"
+ ],
+ "videos": [
+  "V-23-a15",
+  "V-23-a16",
+  "V-23-a17",
+  "V-23-a18",
+  "V-24-a01",
+  "V-24-a09"
+ ],
+ "resume": "Zéro origine indépendante ne montre un savoir impossible à l'époque. Tous les auteurs favorables lisent le même texte, et les plus connus (Keith Moore, le cheikh Zindani) ont travaillé ensemble, dans un programme payé surtout par des fonds saoudiens. Règle de lecture : une source qui contredit la phrase est notée « partiel » et ne compte pas. Pour l'embryon, le point le plus fort, des textes plus anciens, grecs et juifs, donnent déjà l'essentiel : le traité attribué à Hippocrate, Galien (quatre périodes : semence, puis masse remplie de sang et de la forme de la chair, puis ébauche, puis membres formés ; la chair pousse autour des os), et des textes juifs sur la goutte, la chair et les os. Cela ne prouve pas que le Coran a copié : aucun chemin précis n'est attesté, et une étude récente ne trouve pas le mot syriaque équivalent dans ce sens avant l'islam. Le texte du Coran sur ces points est ancien et n'a pas été retouché. Des savants musulmans rejettent eux-mêmes l'argument.",
+ "chaine": [
+  {
+   "source": "Coran 23,12-14 ; 51,47 ; 57,25 ; 78,7, dans les plus anciens manuscrits connus",
+   "date": "VIIe siècle",
+   "genre": "archive",
+   "tire_de": "Origine unique des mots discutés ; passages 23,12-14 et 51,47 traduits par le projet (L-043, L-045)",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Une goutte, une ʿalaqa (morceau de sang, ou chose qui s'accroche), une bouchée de chair, des os, puis la chair autour des os. Dieu a fait le ciel « vaste » ou « puissant ». Il a fait descendre le fer, comme il fait descendre le bétail (39,6) et le vêtement (7,26). Les montagnes sont des piquets. Le texte atteste ces mots au VIIe siècle ; il ne dit pas que ce savoir était impossible.",
+   "sources": [
+    "S-2486",
+    "S-2176",
+    "S-383"
+   ]
+  },
+  {
+   "source": "K. L. Moore et A. M. Zindani, manuel d'embryologie « avec ajouts islamiques », puis article de Moore",
+   "date": "1983 et 1986",
+   "genre": "etude",
+   "tire_de": "Le texte du Coran ; traductions des versets fournies par Zindani",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "L'embryon de 23 ou 24 jours ressemble à une sangsue, celui de quatre semaines à une bouchée mâchée. Sans microscope, un médecin du VIIe siècle ne pouvait pas le savoir. Moore compare ici des formes choisies avec un sens moderne des mots ; il ne cherche pas ce que disaient les textes grecs ou juifs sur ces étapes.",
+   "sources": [
+    "S-2487"
+   ]
+  },
+  {
+   "source": "M. Bucaille, « La Bible, le Coran et la science »",
+   "date": "1976",
+   "genre": "synthese",
+   "tire_de": "Le texte du Coran ; livre non ouvert",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "Le Coran ne contiendrait aucune erreur scientifique et annoncerait des découvertes récentes, à la différence de la Bible. Ce livre a lancé le mouvement. On répète qu'il était le médecin du roi Faysal ; la page donnée en preuve par Wikipédia ne le dit pas, ce point reste donc sans source ici.",
+   "sources": [
+    "S-2488",
+    "S-2489",
+    "S-2490"
+   ]
+  },
+  {
+   "source": "D. Golden, enquête du Wall Street Journal sur la Commission des signes scientifiques",
+   "date": "2002",
+   "genre": "presse",
+   "tire_de": "Entretiens avec d'anciens invités et un ancien employé de la Commission ; texte lu dans une copie postée sur une liste",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "La Ligue islamique mondiale, financée surtout par l'État saoudien, a aidé à créer la Commission. Billets en première classe pour les savants et leurs épouses, 1 000 dollars d'honoraires. Le géologue William Hay dit être « tombé dans ce piège » ; son confrère Palmer dit que son étonnement a été exagéré. L'embryologiste Goeringer a demandé qu'on vérifie si ces idées venaient d'Aristote : refus.",
+   "sources": [
+    "S-2490"
+   ]
+  },
+  {
+   "source": "Traité grec « De la nature de l'enfant », attribué à l'école d'Hippocrate",
+   "date": "Ve ou IVe siècle av. J.-C.",
+   "genre": "archive",
+   "tire_de": "Observations et raisonnements de médecins grecs",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Deux semences se mêlent, le liquide s'épaissit, une membrane se forme, puis viennent le sang, la chair et les os. Deux chercheurs de Palerme jugent que c'est le même cadre général que dans le Coran, avec deux différences : la place du sang, et la chair avant les os.",
+   "sources": [
+    "S-383"
+   ]
+  },
+  {
+   "source": "Galien, « De la semence », I, 9-10",
+   "date": "IIe siècle",
+   "genre": "archive",
+   "tire_de": "Avortements et dissections, dit-il ; il cite aussi Hippocrate",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Quatre périodes : la forme de la semence ; une masse remplie de sang qui a la forme de la chair ; les trois organes principaux et une silhouette ; enfin tous les membres formés. Plus loin : la nature fait pousser la chair sur les os et autour d'eux. L'ordre « os, puis chair » du Coran se trouve donc chez Galien, plus de quatre siècles avant.",
+   "sources": [
+    "S-2491"
+   ]
+  },
+  {
+   "source": "Textes juifs : Job 10,8-11 ; Ézéchiel 37 ; Genèse Rabba 14,5 ; Pirké Avot 3,1",
+   "date": "du VIe siècle av. J.-C. environ au Ve siècle",
+   "genre": "archive",
+   "tire_de": "Tradition biblique et rabbinique",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Job : versé comme du lait, caillé comme un fromage, vêtu de chair, tissé d'os. Les rabbins disputent de l'ordre : la peau et la chair d'abord, ou les os d'abord comme dans la vision d'Ézéchiel. Avot rappelle à l'homme qu'il vient d'une « goutte fétide ». Ces images circulaient dans des communautés du Proche-Orient bien avant l'islam.",
+   "sources": [
+    "S-2492"
+   ]
+  },
+  {
+   "source": "F. Jäckel, étude des mots arabe et syriaque pour « goutte »",
+   "date": "2023",
+   "genre": "etude",
+   "tire_de": "Textes syriaques et arabes",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Le mot syriaque voisin ne semble pas employé pour la goutte de semence avant l'islam, et aucun intermédiaire syriaque direct n'est connu pour les textes grecs étudiés. Chez les auteurs chrétiens du IXe siècle, en revanche, les mêmes images que dans l'islam apparaissent. L'idée simple « Mahomet a repris Galien en syriaque » n'est donc pas démontrée.",
+   "sources": [
+    "S-2493"
+   ]
+  },
+  {
+   "source": "Le fer « métal du ciel » dans l'Égypte ancienne",
+   "date": "vers 3200 av. J.-C. pour les perles de Gerzeh",
+   "genre": "archeologie",
+   "tire_de": "Objets en fer de météorite et expression égyptienne",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Bien avant que l'on sache fondre le minerai, des peuples travaillaient le fer tombé du ciel ; le nom égyptien veut dire « métal du ciel ». L'idée d'un fer venu d'en haut n'était donc pas impossible à concevoir au VIIe siècle. Aucun lien direct avec le Coran n'est montré.",
+   "sources": [
+    "S-2494",
+    "S-2495"
+   ]
+  },
+  {
+   "source": "Tabari, grand commentaire du Coran",
+   "date": "mort en 923",
+   "genre": "synthese",
+   "tire_de": "Le Coran et les avis des générations précédentes",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "51,47 : « nous avons l'ampleur, la puissance » ; un avis plus ancien : « il l'a fait vaste ». 57,25 : le fer fort et utile ; un avis attribué à Ibn Abbas fait descendre l'enclume, les pinces et le marteau avec Adam. Personne n'y lit une expansion qui continue ni des étoiles qui fabriquent le fer.",
+   "sources": [
+    "S-2496"
+   ]
+  },
+  {
+   "source": "N. Guessoum, astrophysicien musulman, article de 2008 et livre de 2011",
+   "date": "2008 et 2011",
+   "genre": "synthese",
+   "tire_de": "Le Coran et la littérature sur ses « miracles scientifiques »",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Il examine la théorie du contenu scientifique miraculeux et la rejette. Lire le fer de 57,25 comme venu de météorites est possible, dit-il, mais n'a rien de miraculeux : tous les éléments lourds viennent des étoiles, et les anciens voyaient tomber des météorites. Le calcul de la vitesse de la lumière à partir de 32,5 repose sur des ajustements.",
+   "sources": [
+    "S-2497",
+    "S-2498"
+   ]
+  },
+  {
+   "source": "Étude iranienne sur les montagnes dans une revue d'études coraniques",
+   "date": "2026",
+   "genre": "etude",
+   "tire_de": "Commentaires anciens et géologie moderne",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "Les montagnes sont en général une conséquence du mouvement des plaques, pas la cause de la stabilité de la Terre. Certaines chaînes peuvent ralentir une plaque. L'étude avertit du risque de rapprochement fait après coup.",
+   "sources": [
+    "S-2499"
+   ]
+  }
+ ],
+ "origines_independantes": 0,
+ "etabli": "Les versets sont anciens et leurs mots n'ont pas été modifiés pour coller à la science. L'essentiel de ce qu'ils disent de l'embryon existait déjà en grec et en hébreu, y compris une description en quatre périodes et la chair qui se forme autour des os. ʿAlaqa a deux sens réels, et les premiers commentateurs ont compris « morceau de sang ». La campagne qui a rendu l'argument célèbre a été financée et organisée pour obtenir des approbations. Des musulmans croyants et savants le refusent.",
+ "non_etabli": "Un seul verset qui dise clairement, sans choix moderne du sens, une chose vraie et inconnue de tous à l'époque. Une copie : personne ne montre par quel texte ou par qui des idées grecques seraient arrivées à La Mecque ou à Médine. L'origine de l'image des montagnes comme piquets : nous n'avons pas trouvé de source ancienne sûre. Le rôle exact de Bucaille auprès de la cour saoudienne.",
+ "explications": [
+  {
+   "explication": "Une révélation",
+   "appui": "Le texte est stable et ancien. Les étapes de l'embryon y sont dites dans un ordre net. « S'accrocher » est un sens réel de la racine de ʿalaqa. Des croyants y voient une invitation à admirer la création.",
+   "limite": "Pour prouver un savoir impossible, il faudrait que l'idée soit précise, vraie et absente ailleurs. Elle existe ailleurs, et les mots gardent plusieurs sens. Nous n'avons trouvé aucune découverte annoncée à partir du Coran avant d'être faite par la science. Que l'argument échoue ne montre pas que le Coran n'est pas révélé.",
+   "sources": [
+    "S-2487",
+    "S-2491",
+    "S-2176"
+   ]
+  },
+  {
+   "explication": "Des idées répandues au Proche-Orient à la fin de l'Antiquité",
+   "appui": "Grecs et juifs décrivaient déjà la goutte, la masse de chair et les os. Galien donne même l'ordre os puis chair.",
+   "limite": "Aucun intermédiaire n'est attesté, le vocabulaire est propre à l'arabe, et le Coran ne parle ni des trois organes principaux ni des deux semences comme Galien. Ressembler n'est pas copier.",
+   "sources": [
+    "S-383",
+    "S-2491",
+    "S-2492",
+    "S-2493"
+   ]
+  },
+  {
+   "explication": "Ce que chacun pouvait voir",
+   "appui": "Fausses couches et animaux abattus montrent du sang, puis une masse molle, puis des os. Galien dit s'appuyer sur des avortements et des dissections.",
+   "limite": "C'est une déduction : aucun texte d'Arabie ne raconte une telle observation. Elle ne vaut pas pour le ciel ou le fer.",
+   "sources": [
+    "S-2491"
+   ]
+  },
+  {
+   "explication": "Une lecture faite après la découverte",
+   "appui": "On part d'un fait connu, puis on cherche le verset. « Constamment » a été ajouté à 51,47 dans une traduction ; l'expansion n'y a été lue qu'après les travaux du XXe siècle. Moore a jugé des images avec les traductions de Zindani.",
+   "limite": "L'idée d'« étendre » le ciel n'est pas une invention moderne : un avis ancien cité par Tabari dit « il l'a fait vaste ». Critiquer la méthode ne règle donc pas chaque verset : il faut les prendre un par un.",
+   "sources": [
+    "S-2496",
+    "S-2487",
+    "S-2490",
+    "S-2498"
+   ]
+  }
+ ]
+}

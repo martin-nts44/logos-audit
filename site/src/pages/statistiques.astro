@@ -1,0 +1,278 @@
+---
+import Base from '../layouts/Base.astro';
+import BarreVerdicts from '../components/BarreVerdicts.astro';
+import { nombre, traditions, typo, verdicts } from '../lib/textes/fr.pages';
+import { statistiques, trouverArgument } from '../lib/contenu';
+
+const s = statistiques();
+// Exemples de même verdict (« tient ») des deux côtés, du plus large au plus étroit. Les textes viennent des fiches.
+const tiennent = (ids: string[]) => ids.map((id) => trouverArgument(id)).filter((a) => a !== undefined && a.verdict === 'tient');
+const exemples = [
+  { titre: 'Des objections qui tiennent', liste: tiennent(['O-011', 'O-140', 'O-106']) },
+  { titre: 'Des arguments pour Dieu qui tiennent', liste: tiennent(['P-059', 'P-064']) },
+];
+const colonnes = ['refute', 'affaibli', 'ouvert', 'tient', 'litige'] as const;
+const { total, accord, unCran, desaccord } = s.juges;
+const surDix = (n: number) => nombre(Math.round((n / total) * 100));
+const t = s.tentatives;
+const religions = s.traditions
+  .filter((x) => x.total > 0)
+  .map((x) => ({ ...x, nom: traditions[x.code] ?? x.code }))
+  .sort((a, b) => (a.code === 'general' ? 1 : b.code === 'general' ? -1 : a.nom.localeCompare(b.nom, 'fr')));
+---
+
+<Base titre="Les chiffres" description="Les verdicts par sujet, l'accord entre les juges, et pourquoi ces nombres ne sont pas un score." actif="/statistiques">
+  <div class="page">
+    <header class="page-tete">
+      <h1>Les chiffres, et ce qu’ils ne disent pas</h1>
+      <p class="chapeau">{nombre(s.total)} arguments, chacun lu par deux juges. Ces nombres décrivent notre collection. Ils ne mesurent pas les chances que Dieu existe.</p>
+    </header>
+
+    <section id="pas-un-score">
+      <h2>Pourquoi on ne compte pas les points</h2>
+      <div class="prose">
+        <p>{typo("Additionner les verdicts de chaque camp ne dirait pas qui a raison. Un argument peut viser l'existence de Dieu, une doctrine, ou une seule phrase d'un livre. Il « tient » contre sa cible, et contre elle seule. Regardez ce que visent ceux-ci.")}</p>
+      </div>
+      <div class="cibles">
+        {
+          exemples.map((e) => (
+            <div>
+              <h3>{e.titre}</h3>
+              <ul class="liste-nue">
+                {e.liste.map((a) => <li><a href={`/arguments/${a!.id}`}>{typo(a!.titre)}</a><span>{typo(`Vise : ${a!.cible}`)}</span></li>)}
+              </ul>
+            </div>
+          ))
+        }
+      </div>
+      <div class="prose">
+        <p>Notre choix d’arguments pèse aussi : nous avons écrit plus d’objections que d’arguments pour Dieu. Et un argument « ouvert » n’est pas un argument perdu : personne n’a trouvé de quoi le clore.</p>
+      </div>
+    </section>
+
+    <section class="section" id="sujets">
+      <h2>Les verdicts, sujet par sujet</h2>
+      <p class="petit legende">
+        {colonnes.map((k) => <span><i class={`carre v-${k}`}></i>{verdicts[k].nom}</span>)}
+      </p>
+      <div class="tableau-cadre" tabindex="0" role="region" aria-label="Verdicts par sujet">
+        <table class="tableau grande">
+          <thead>
+            <tr>
+              <th scope="col">Sujet</th>
+              <th scope="col" class="col-barre">Répartition</th>
+              {colonnes.map((k) => <th scope="col" class="nombre">{k === 'litige' ? 'Désaccord' : verdicts[k].nom}</th>)}
+            </tr>
+          </thead>
+          <tbody>
+            {
+              s.domaines.map((d) => (
+                <tr>
+                  <th scope="row">
+                    <a href={`/arguments?domaine=${d.code}`}>{typo(d.titre)}</a>
+                  </th>
+                  <td class="col-barre">
+                    <BarreVerdicts compte={d.verdicts} nom={typo(d.titre)} />
+                    <span class="en-mots" aria-hidden="true">{colonnes.filter((k) => d.verdicts[k]).map((k) => `${verdicts[k].nom} ${d.verdicts[k]}`).join(', ')}</span>
+                  </td>
+                  {colonnes.map((k) => <td class="nombre">{nombre(d.verdicts[k])}</td>)}
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="accord">
+      <h2>Les deux juges sont-ils d’accord ?</h2>
+      <div class="prose">
+        <p>{typo(`Sur 100 arguments, ils donnent le même verdict pour ${surDix(accord)}. Pour ${surDix(unCran)}, ils ont un cran d'écart, et nous gardons le plus prudent. Pour ${surDix(desaccord)}, ils sont trop loin l'un de l'autre : nous écrivons « juges en désaccord ».`)}</p>
+        <p>Cet accord ne prouve pas qu’ils ont raison. Deux IA peuvent se tromper de la même façon.</p>
+      </div>
+      <figure class="accord">
+        <svg viewBox="0 0 1000 40" preserveAspectRatio="none" role="img" aria-label={`Même verdict : ${accord}. Un cran d'écart : ${unCran}. Désaccord : ${desaccord}. Total : ${total}.`}>
+          <rect x="0" y="0" height="40" width={(accord / total) * 1000 - 2} class="v-tient"><title>{`Même verdict : ${accord} sur ${total}`}</title></rect>
+          <rect x={(accord / total) * 1000 + 1} y="0" height="40" width={(unCran / total) * 1000 - 2} class="v-affaibli"><title>{`Un cran d'écart : ${unCran} sur ${total}`}</title></rect>
+          <rect x={((accord + unCran) / total) * 1000 + 1} y="0" height="40" width={Math.max((desaccord / total) * 1000 - 1, 4)} class="v-litige"><title>{`Désaccord : ${desaccord} sur ${total}`}</title></rect>
+        </svg>
+        <figcaption class="legende petit">
+          <span><i class="carre v-tient"></i>Même verdict : {nombre(accord)}</span>
+          <span><i class="carre v-affaibli"></i>Un cran d'écart : {nombre(unCran)}</span>
+          <span><i class="carre v-litige"></i>Désaccord : {nombre(desaccord)}</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="tentatives">
+      <h2>Les verdicts résistent-ils ?</h2>
+      <div class="prose">
+        {
+          t.total === 0 ? (
+            <p>Des tentatives de renverser des verdicts sont prévues. Aucune n’est encore publiée.</p>
+          ) : (
+            <>
+              <p>{typo(`Nous avons essayé ${nombre(t.total)} fois de faire changer un verdict, avec un meilleur argument ou une meilleure réponse.${t.jugees ? ` ${nombre(t.jugees)} ${t.jugees > 1 ? 'tentatives ont été rejugées' : 'tentative a été rejugée'} : ${nombre(t.changees)} ${t.changees > 1 ? 'ont changé le verdict' : 'a changé le verdict'}, ${nombre(t.inchangees)} non.` : ' Les juges ne se sont pas encore prononcés.'}`)}</p>
+              <p>Les échecs restent publiés dans l’historique de chaque argument. Un verdict qui a résisté à plusieurs attaques est plus solide qu’un verdict jamais testé.</p>
+              {t.fragile && <p><strong>Attention :</strong> les juges ont parfois changé d’avis sur des textes qui n’avaient pas bougé. Ces résultats sont donc fragiles.</p>}
+            </>
+          )
+        }
+        <p>{typo(`Côté sources, ${nombre(s.sources.verifiees)} sur ${nombre(s.sources.total)} ont été ouvertes et contrôlées.`)}</p>
+      </div>
+    </section>
+
+    <section class="section" id="religions">
+      <h2>Quelles religions sont visées ?</h2>
+      <p class="prose intro">Un même argument peut viser plusieurs religions. Ces nombres viennent du choix des arguments et des vidéos étudiées. Ils ne disent pas qu’une religion serait plus fragile qu’une autre.</p>
+      <dl class="religions">
+        {religions.map((r) => <div><dt>{r.nom}</dt><dd class="chiffres">{nombre(r.total)}</dd></div>)}
+      </dl>
+    </section>
+
+    <p class="section ui"><a href="/methode">Lire la méthode et ses limites</a></p>
+  </div>
+</Base>
+
+<style>
+  .cibles {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--e6) var(--e8);
+    margin-block: var(--e6);
+  }
+  .cibles > div {
+    border-block-start: 3px solid var(--lien);
+    padding-block-start: var(--e3);
+  }
+  #pas-un-score h2,
+  #sujets h2,
+  #accord h2,
+  #tentatives h2 {
+    margin-block-end: var(--e4);
+  }
+  .cibles h3 {
+    font-size: var(--t-h3);
+  }
+  .cibles ul {
+    margin-block-start: var(--e4);
+  }
+  .cibles li + li {
+    margin-block-start: var(--e4);
+  }
+  .cibles li a {
+    display: block;
+    font-weight: 500;
+    line-height: 1.3;
+  }
+  .cibles li span {
+    display: block;
+    margin-block-start: 0.2rem;
+    line-height: 1.4;
+    color: var(--encre-douce);
+  }
+  .legende {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e1) var(--e5);
+    margin-block: var(--e3);
+  }
+  .carre {
+    display: inline-block;
+    width: 0.875rem;
+    height: 0.875rem;
+    margin-inline-end: 0.4rem;
+    vertical-align: -0.1rem;
+  }
+  .carre.v-refute {
+    background: var(--v-refute);
+  }
+  .carre.v-affaibli {
+    background: var(--v-affaibli);
+  }
+  .carre.v-ouvert {
+    background: var(--v-ouvert);
+  }
+  .carre.v-tient {
+    background: var(--v-tient);
+  }
+  .carre.v-litige {
+    background: var(--v-litige);
+  }
+  .grande th[scope='row'] {
+    min-width: 13rem;
+    font-weight: 500;
+  }
+  .grande .col-barre {
+    width: 34%;
+    min-width: 11rem;
+    vertical-align: middle;
+  }
+  .accord {
+    max-width: 50rem;
+    margin-block-start: var(--e5);
+  }
+  .accord svg {
+    width: 100%;
+    height: 1.5rem;
+  }
+  rect.v-tient {
+    fill: var(--v-tient);
+  }
+  rect.v-affaibli {
+    fill: var(--v-affaibli);
+  }
+  rect.v-litige {
+    fill: var(--v-litige);
+  }
+  .intro {
+    margin-block-end: var(--e4);
+  }
+  .religions {
+    max-width: 26rem;
+    font-size: var(--t-texte);
+  }
+  .religions > div {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 0.3rem;
+  }
+  .religions dd {
+    margin: 0;
+  }
+  .en-mots {
+    display: none;
+  }
+  /* Sur téléphone, les nombres passent sous la barre au lieu de sortir de l'écran. */
+  @media (max-width: 40rem) {
+    .grande .nombre,
+    .grande thead {
+      display: none;
+    }
+    .grande tr,
+    .grande th[scope='row'],
+    .grande td.col-barre {
+      display: block;
+      width: auto;
+      min-width: 0;
+      border: 0;
+      padding-inline: 0;
+    }
+    .grande tr {
+      padding-block: var(--e3);
+      border-block-end: 1px solid var(--trait);
+    }
+    .en-mots {
+      display: block;
+      font-family: var(--sans);
+      font-size: var(--t-petit, 0.9rem);
+      margin-block-start: 0.3rem;
+      color: var(--encre-douce);
+    }
+  }
+  @media (max-width: 52rem) {
+    .cibles {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

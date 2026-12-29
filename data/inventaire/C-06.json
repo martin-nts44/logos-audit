@@ -1,0 +1,73 @@
+{
+ "id": "C-06",
+ "titre": "Coran",
+ "tradition": "islam",
+ "role": "original",
+ "langue": "arabe",
+ "edition": "Tanzil Quran Text, version 1.1, d'après le mushaf de Médine (lecture de Hafs) ; écriture d'Uthman en XML et en texte, écriture courante avec et sans voyelles, métadonnées des sourates",
+ "adresse": "https://tanzil.net/download/",
+ "licence": {
+  "nom": "Creative Commons Attribution 3.0, copie exacte seulement",
+  "url": "https://tanzil.net/docs/text_license",
+  "publiable": "oui",
+  "controle": "2026-12-28, CLAUDE, page lue et notice présente dans chaque fichier : copie et diffusion permises, modification du texte interdite, source nommée, lien vers tanzil.net et notice conservés. La FAQ du site dit par ailleurs que ses « ressources » sont offertes pour un usage non commercial : en cas d'usage commercial, demander"
+ },
+ "statut": "complet",
+ "fichiers": 6,
+ "comptes": [
+  {
+   "unite": "sourates",
+   "attendu": 114,
+   "trouve": 114,
+   "explication": null
+  },
+  {
+   "unite": "versets",
+   "attendu": 6236,
+   "trouve": 6236,
+   "explication": "Même nombre dans les quatre fichiers et dans les métadonnées, sourate par sourate, sans verset vide. 6236 est le compte de Koufa. D'autres écoles anciennes coupent autrement les versets : La Mecque 6219, Bassora 6205, Damas 6220, Médine 6217. Ces écarts viennent surtout de l'endroit où finit un verset et du choix de compter à part, ou non, la basmala et les lettres isolées ; selon Öge et Ören, ils ne viennent pas de texte en plus ou en moins"
+  },
+  {
+   "unite": "versets 1 où la basmala est comptée comme verset",
+   "attendu": 1,
+   "trouve": 1,
+   "explication": "Seulement dans la sourate 1. Selon Öge et Ören, les écoles de Médine, Bassora et Damas ne la comptent pas, même là. Elle figure aussi à l'intérieur du verset 27.30"
+  },
+  {
+   "unite": "basmalas en tête de sourate, hors compte des versets",
+   "attendu": 112,
+   "trouve": 112,
+   "explication": "Toutes les sourates sauf la 1, où elle est le verset 1, et la 9, qui n'en a pas. Attention : dans les fichiers texte, elle est collée au verset 1 de ces 112 sourates ; dans les fichiers XML, elle est à part"
+  }
+ ],
+ "date_composition": {
+  "historiens": "Deux positions principales. Pour les uns, le texte consonantique était fixé vers 650 ou avant (Sinai 2014). Pour d'autres, il est resté ouvert et sa forme finale date des environs de 700, sous le calife Abd al-Malik (Shoemaker 2022 ; Wansbrough, Crone et Cook avaient déjà plaidé pour une fixation tardive). Déroche juge presque impossible d'identifier un manuscrit du règne d'Uthman. La plupart des dates proposées tiennent donc entre le début du VIIe siècle et le début du VIIIe",
+  "tradition": "Révélation reçue par Mahomet entre 610 et 632 environ, puis texte fixé sous le calife Uthman, vers 650",
+  "sources": [
+   "S-423",
+   "S-426",
+   "S-427",
+   "S-428",
+   "S-425"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Aucun manuscrit n'est reconnu par tous comme le premier. 1) Feuillets de Birmingham (Mingana 1572a), parties des sourates 18 à 20 : parchemin daté au carbone 14 de 568 à 645 (95,4 %). C'est la date de la mort de l'animal, pas celle de l'encre. 2) Palimpseste de Sanaa (DAM 01-27.1) : résultats discordants selon les feuillets et les laboratoires, 578-669, 543-643, 433-599 et 388-535 ; le feuillet daté de 388-535 à Lyon est daté de 565-660 à Zurich. Le texte du dessous a plus de variantes que les autres copies anciennes. 3) Codex Parisino-petropolitanus (BnF Arabe 328 et autres), environ 46 % du texte : troisième quart du premier siècle de l'hégire selon Déroche, d'après l'écriture ; date connue ici de seconde main. Aucun de ces manuscrits n'est complet",
+  "sources": [
+   "S-423",
+   "S-424",
+   "S-425",
+   "S-427",
+   "S-430",
+   "S-431"
+  ]
+ },
+ "dependances": "Le Coran reprend des récits bibliques (dans le fichier sans voyelles, 131 versets nomment Moïse, 63 Abraham, 50 Noé) et des récits absents de la Bible mais proches de textes plus anciens : les oiseaux d'argile de Jésus (5.110, comme l'Évangile de l'enfance selon Thomas), la règle sur une vie qui vaut toute l'humanité (5.32, comme la Mishna, Sanhédrin 4.5, et le verset la présente lui-même comme prescrite aux Enfants d'Israël), la naissance de Jésus près d'un palmier (19.22-28, que Shoemaker relie à l'église de la Kathisma). Pour ces récits, le Coran n'est donc pas un témoin séparé de C-01, C-02 ou C-12. La voie de transmission, écrite ou orale, reste discutée ; le Coran dit lui-même confirmer le Livre venu avant lui (5.48). C-07 et C-08 sont des traductions : aucun témoin de plus. Un texte bien conservé n'est pas vrai pour autant",
+ "manques": "Une seule lecture, celle de Hafs. Les autres lectures reconnues, les comptes de versets des autres écoles et les variantes du palimpseste de Sanaa ne sont pas dans les fichiers.",
+ "autres_sources": [
+  "S-432",
+  "S-433",
+  "S-429",
+  "S-383"
+ ]
+}

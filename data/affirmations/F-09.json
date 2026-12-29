@@ -1,0 +1,229 @@
+{
+ "id": "F-09",
+ "affirmation": "Des personnes ont porté des stigmates d'origine inexpliquée",
+ "traditions": "Christianisme catholique (Italie, Allemagne) ; environ 300 cas décrits depuis le XIIIe siècle",
+ "entrees": [
+  "P-045",
+  "P-042",
+  "O-146",
+  "O-153"
+ ],
+ "videos": [
+  "V-03-a21"
+ ],
+ "resume": "Des plaies ont bien été vues sur le corps de François d'Assise, de Padre Pio et de Thérèse Neumann, par des gens différents et à des époques différentes : cela fait trois origines séparées pour la présence de marques. « D'origine inexpliquée » est plus fragile. Pour François, aucun avis de médecin n'est cité et les historiens discutent encore de leur cause. Pour Padre Pio, le médecin le plus critique a proposé une cause naturelle, que l'essai fait ensuite n'a pas confirmée selon les frères du couvent ; un autre médecin y a vu du surnaturel. Pour Thérèse Neumann, ses médecins croyaient aux plaies, mais l'examen en clinique a été refusé. Les récits ne sont pas séparés sur un point : tous ont en tête le modèle de la croix, et chaque nouveau cas connaît les anciens. Enfin, des fraudes sont prouvées dans d'autres cas.",
+ "chaine": [
+  {
+   "source": "Frère Élie, vicaire des franciscains, lettre annonçant la mort de François d'Assise",
+   "date": "début octobre 1226",
+   "genre": "temoignage_direct",
+   "tire_de": "ce qui a été vu sur le corps",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Il annonce cinq plaies : mains et pieds comme percés de clous, avec des marques noires, et un côté comme percé d'une lance, qui saignait parfois. Les traductions se contredisent : les marques dateraient de peu avant la mort, ou de longtemps avant.",
+   "sources": [
+    "S-2441",
+    "S-2442"
+   ]
+  },
+  {
+   "source": "Frère Léon, compagnon de François, note écrite sur le parchemin d'Assise",
+   "date": "entre 1226 et les années 1250, date discutée",
+   "genre": "temoignage_direct",
+   "tire_de": "sa présence auprès de François sur l'Alverne",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Il relie la vision d'un ange à « l'impression des stigmates » dans le corps, deux ans avant la mort. D'autres récits venus de lui racontent la vision sans parler de plaies. Il n'était pas l'ami d'Élie, ce qui donne du poids à son accord.",
+   "sources": [
+    "S-2441",
+    "S-2442"
+   ]
+  },
+  {
+   "source": "Thomas de Celano, première vie de François",
+   "date": "avant 1230",
+   "genre": "recit_rapporte",
+   "tire_de": "compagnons de François et lettre d'Élie",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "C'est lui qui fixe le récit complet, avec la vision, la date et la forme des clous. Il ne dit pas avoir vu les plaies lui-même.",
+   "sources": [
+    "S-2442",
+    "S-2441"
+   ]
+  },
+  {
+   "source": "Grégoire IX, trois lettres du 31 mars 1237 contre ceux qui doutent",
+   "date": "1237",
+   "genre": "archive",
+   "tire_de": "récits franciscains",
+   "niveau": "repetition",
+   "camp": "favorable",
+   "dit": "Le pape demande de croire aux plaies et reprend un évêque et des dominicains qui les contestaient. Des doutes existaient donc onze ans après la mort. Sa bulle de canonisation de 1228 n'en parlait pas clairement.",
+   "sources": [
+    "S-2442",
+    "S-2441"
+   ]
+  },
+  {
+   "source": "Débat des historiens Frugoni, Miccoli, Trexler, Vauchez et Benfatti, résumé par Gábor Klaniczay",
+   "date": "1993 à 2024",
+   "genre": "synthese",
+   "tire_de": "les mêmes textes du XIIIe siècle",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "Frugoni pense qu'Élie a transformé des plaies de malade en signe divin. Trexler pense que François se les est faites. Miccoli et Benfatti jugent les plaies bien attestées ; pour Miccoli, leur cause ne peut pas être connue. Vauchez ne tranche pas.",
+   "sources": [
+    "S-2441"
+   ]
+  },
+  {
+   "source": "Luigi Romanelli, chirurgien, examens de Padre Pio",
+   "date": "mai 1919 à juillet 1920",
+   "genre": "enquete",
+   "tire_de": "observation propre",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Il décrit des plaies profondes et pense sentir un vide entre la paume et le dos de la main. Il conclut que la cause n'est pas naturelle. Il était envoyé par l'ordre de Padre Pio.",
+   "sources": [
+    "S-2443",
+    "S-2444"
+   ]
+  },
+  {
+   "source": "Amico Bignami, professeur de pathologie à Rome, incroyant, rapport",
+   "date": "26 juillet 1919",
+   "genre": "enquete",
+   "tire_de": "observation propre",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Il voit des croûtes très superficielles, sans os atteint. Il écarte la tromperie et propose une maladie nerveuse de la peau, entretenue par de la vieille teinture d'iode. Il avoue ne pas expliquer la symétrie parfaite des plaies.",
+   "sources": [
+    "S-2443"
+   ]
+  },
+  {
+   "source": "Giorgio Festa, chirurgien, examens",
+   "date": "octobre 1919 à 1925",
+   "genre": "enquete",
+   "tire_de": "observation propre",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Il note que l'iode est arrêtée depuis plus de trois mois et que les plaies restent fraîches. Il écarte une cause chimique. Lui aussi est envoyé par l'ordre capucin.",
+   "sources": [
+    "S-2443"
+   ]
+  },
+  {
+   "source": "Agostino Gemelli, médecin et franciscain, avis envoyé à Rome",
+   "date": "visite du 18 avril 1920",
+   "genre": "recit_rapporte",
+   "tire_de": "une conversation, sans examen",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Il parle de suggestion et d'esprit faible. Mais il n'a pas vu les plaies : on lui a refusé l'examen, faute d'autorisation. Son avis est donc souvent cité pour plus que ce qu'il vaut.",
+   "sources": [
+    "S-2443",
+    "S-2446",
+    "S-2444"
+   ]
+  },
+  {
+   "source": "Raffaello Carlo Rossi, enquêteur du Saint-Office, et archives ouvertes dans les années 2000 (Castelli, Luzzatto)",
+   "date": "juin 1921",
+   "genre": "enquete",
+   "tire_de": "observation propre et 142 questions sous serment",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Il voit les plaies et écarte la fraude et la suggestion. Mais il note que les pieds ne saignent pas et que la paume n'est pas percée. Le Saint-Office avait aussi le témoignage d'un pharmacien : Padre Pio avait fait demander en secret de l'acide phénique et de la vératrine. Il a répondu : pour désinfecter des seringues et pour une farce.",
+   "sources": [
+    "S-2445",
+    "S-2446",
+    "S-2444"
+   ]
+  },
+  {
+   "source": "Otto Seidl, médecin de Thérèse Neumann, et Gottfried Ewald, psychiatre d'Erlangen",
+   "date": "1927 et 1928",
+   "genre": "enquete",
+   "tire_de": "observation propre",
+   "niveau": "independant",
+   "camp": "neutre",
+   "dit": "Tous deux parlent d'hystérie et jugent les plaies sans doute vraies. Pendant 14 jours de surveillance, elle ne mange pas devant les sœurs, mais son poids et ses urines suggèrent le contraire. L'examen en clinique est refusé.",
+   "sources": [
+    "S-2447",
+    "S-2448"
+   ]
+  },
+  {
+   "source": "B. Rolf et ses collègues, institut de médecine légale de Munich",
+   "date": "2006",
+   "genre": "etude",
+   "tire_de": "deux compresses tachées gardées depuis un vendredi de stigmates",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "L'ADN du sang est celui de Thérèse Neumann. Cela écarte un sang d'animal ou d'un proche. Cela ne dit pas comment les plaies se sont ouvertes.",
+   "sources": [
+    "S-2449"
+   ]
+  },
+  {
+   "source": "Études de dermatologie et de psychiatrie (Kechichian et autres ; Bonamonte et autres)",
+   "date": "2016 et 2018",
+   "genre": "etude",
+   "tire_de": "cas publiés, plus une malade examinée",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Des maladies rares donnent des signes proches, et des plaies volontaires sont prouvées chez certains, dont une femme de Calabre. Les auteurs parlent encore d'énigme et refusent une cause unique pour tous.",
+   "sources": [
+    "S-2451",
+    "S-2453"
+   ]
+  }
+ ],
+ "origines_independantes": 3,
+ "etabli": "Des témoins et des médecins ont vu des marques sur ces trois personnes. Pour Padre Pio, tous les médecins de 1919 décrivent des lésions, mais pas les mêmes : profondes pour l'un, superficielles pour l'autre. Des radios de 1954 ne montrent aucun trou dans les os. À sa mort, en 1968, il n'en restait aucune trace. Le sang de Thérèse Neumann était le sien. Dans d'autres cas, des plaies volontaires sont prouvées.",
+ "non_etabli": "Que les plaies n'aient aucune cause naturelle : aucun de ces cas n'a été suivi en continu dans un hôpital neutre. Que Padre Pio se soit blessé avec de l'acide : la demande est attestée, pas cet usage. Que ses mains aient été percées de part en part : des frères le disent, Bignami et les radios vont contre. Que l'endroit des plaies copie celui de Jésus : la main ou le poignet, le côté droit ou gauche changent selon les cas.",
+ "explications": [
+  {
+   "explication": "Des plaies que la personne se fait, exprès ou sans s'en rendre compte",
+   "appui": "Cas prouvés ailleurs. Demande secrète d'acide phénique par Padre Pio. Pour Thérèse Neumann, un professeur de Bonn a noté qu'on le faisait sortir au moment où le sang frais apparaissait.",
+   "limite": "Bignami et Rossi, qui ont vu Padre Pio, écartent la tromperie. Des bandages scellés huit jours n'auraient rien changé, mais ce contrôle était tenu par trois frères du couvent, et une autre source dit que l'essai a été arrêté.",
+   "sources": [
+    "S-2453",
+    "S-2444",
+    "S-2450",
+    "S-2443",
+    "S-2446"
+   ]
+  },
+  {
+   "explication": "Une réaction du corps à une émotion très forte",
+   "appui": "Les cas suivent souvent une grande souffrance ou une extase. Des saignements de la peau sans blessure sont décrits en médecine. Padre Pio recopiait des lettres de Gemma Galgani, qui avait eu des stigmates.",
+   "limite": "Aucun mécanisme connu ne produit de telles plaies fixes, au même endroit, pendant cinquante ans. Le mot « hystérie » de 1920 nommait l'inconnu plus qu'il ne l'expliquait.",
+   "sources": [
+    "S-2451",
+    "S-2444",
+    "S-2443"
+   ]
+  },
+  {
+   "explication": "Des plaies de maladie, lues comme celles du Christ",
+   "appui": "Pour François, très malade, Frugoni pense qu'Élie a donné un sens religieux à des plaies ordinaires.",
+   "limite": "Les critiques de Frugoni répondent que Léon et Élie s'accordent sur les marques. Cette idée ne convient pas à Padre Pio, examiné vivant et en public.",
+   "sources": [
+    "S-2441"
+   ]
+  },
+  {
+   "explication": "Une marque donnée par Dieu",
+   "appui": "Même idée des cinq plaies d'un cas à l'autre, vie religieuse intense. Celles de Padre Pio ont disparu sans trace à sa mort.",
+   "limite": "Le modèle était connu de tous avant chaque cas. L'Église elle-même ne fait pas des stigmates une preuve de sainteté, et a mis Padre Pio sous surveillance pendant des années. « Inexpliqué » ne désigne pas l'auteur.",
+   "sources": [
+    "S-2453",
+    "S-2444",
+    "S-2452"
+   ]
+  }
+ ]
+}

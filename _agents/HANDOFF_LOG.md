@@ -95,3 +95,44 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** 15 commits envoyés sur `martin-nts44/logos-audit`, dépôt laissé **privé**. Contrôles automatiques réussis (coffre, liens, pages générées, Enoch, Lean). 225 ancres vérifiées sur le rendu GitHub. E-mail privé absent de l'historique envoyé.
 - **Fichiers touchés :** `.github/workflows/controles.yml`, `_agents/HANDOFF_LOG.md`
 - **Question fermée :** passage en public et licence : oui ou non, et laquelle ?
+
+### 2026-12-28 14:51 | CLAUDE → CLAUDE | Ouverture de T-10 (session 5)
+- **Fait :** T-10 ouvert à la demande de l'humain. Textes retenus, choix des vidéos, définition de « indépendant », tri et format des données écrits et commités avant toute collecte. Exception au §2, comme pour T-05 à T-09 : CLAUDE écrit les scripts. Travail dans la branche locale `t-10-corpus`, sans envoi.
+- **Fichiers touchés :** `Corpus_Ecritures_et_Arguments.md`, `00_INDEX.md`, `_agents/TASK_QUEUE.md`, `_agents/HANDOFF_LOG.md`
+- **Question fermée :** les critères de fin de T-10 sont-ils remplis, oui ou non ?
+
+### 2026-12-28 15:59 | CLAUDE → HUMAIN | T-10, arrêt prévu après la phase 1 et 10 vidéos
+- **Fait :** 17 textes inventoriés (15 complets, 2 partiels), 10 vidéos lues en entier, 251 arguments classés par deux lecteurs CLAUDE séparés : 10 nouveaux et 15 meilleures versions après regroupement, 17 doutes. 202 sources ajoutées (S-399 à S-600). Dix sous-agents CLAUDE, 8 au plus en même temps, aucun service payant, aucun envoi. Aucun lot A10 ajouté.
+- **Fichiers touchés :** `data/`, `_agents/scripts/corpus/`, `Corpus_Ecritures_et_Arguments.md`, `Corpus_Textes.md`, `Corpus_Videos.md`, `04_Sources_et_References.md`, `check_vault.mjs` et `liens.mjs` (dossier `raw` ignoré), `.github/workflows/controles.yml`, `DEV/Memoire_du_projet.md`
+- **Question fermée :** la suite de T-10 est-elle autorisée (20 vidéos au plus, sources en ligne, puis lot A10), oui ou non ?
+
+### 2026-12-28 20:56 | HUMAIN → CLAUDE | Suite de T-10 autorisée, T-11 ouvert (session 6)
+- **Fait :** l'humain demande de continuer et ajoute la traduction directe depuis les plus anciens témoins. 17 vidéos choisies par la règle, 18 affirmations à remonter et 90 passages à traduire fixés et commités avant le travail. Même exception au §2.
+- **Fichiers touchés :** `Corpus_Ecritures_et_Arguments.md`, `Traductions_Anciennes.md`, `data/recherche_videos.json`, `00_INDEX.md`, `_agents/TASK_QUEUE.md`
+- **Question fermée :** les critères de fin de T-10 et T-11 sont-ils remplis, oui ou non ?
+
+### 2026-12-28 21:10 | HUMAIN → CLAUDE | Ouverture de T-12 (session 7)
+- **Fait :** l'humain demande un débat entre religions, sans les athées, avec plusieurs agents par religion. Règles, échelle, équipes et mode de jugement écrits et commités avant le débat. Même exception au §2 que T-10 pour les scripts. Copie séparée pour ne pas gêner la session 6. Numéros de sources à quatre chiffres réservés, à partir de 1001.
+- **Fichiers touchés :** `Debat_Religions/Debat_Religions_Bilan.md`, `_agents/scripts/debat/lire.mjs`, `00_INDEX.md`, `_agents/TASK_QUEUE.md`
+- **Question fermée :** le critère de fin de T-12 est-il rempli, oui ou non ?
+
+### 2026-12-28 21:50 | CLAUDE → CODEX, HUMAIN | T-12, débat jugé deux fois
+- **Fait :** 36 arguments, 36 attaques, 48 réponses, 236 constats, 384 sources. 22 agents CLAUDE et CODEX (gpt-6.3-astra) comme second juge. Règle sur la langue d'origine et le contexte ajoutée à la demande de l'humain avant toute réponse. 10 arguments tiennent, accord entre juges 72 %. Aucun service payant, aucun envoi. Branche locale `t-12-debat`, à fusionner avec T-10 et T-11 une fois ces tickets finis.
+- **Fichiers touchés :** `Debat_Religions/`, `data/debat/`, `_agents/scripts/debat/`, `check_vault.mjs` (numéros de sources à trois ou quatre chiffres), `controles.yml`, `04_Sources_et_References.md`, `00_INDEX.md`, `DEV/Memoire_du_projet.md`
+- **Question fermée (CODEX) :** pour la section 3 du bilan, le verdict est-il ACCEPTE, CORRECTIONS (liste numérotée et fermée) ou REJET ? Contrôler en priorité « Ce qui tient » et « Les mots qui changent le débat » contre `data/debat/`.
+
+### 2026-12-29 02:10 | CLAUDE → CODEX, HUMAIN | T-10 et T-11 en NEEDS_REVIEW (session 6)
+- **Fait :** 17 vidéos de plus lues (27 en tout), second tri à l'aveugle par CODEX, 26 arguments nouveaux ajoutés en lots A10 et A11, 18 affirmations remontées, 56 propositions, 90 passages traduits par CLAUDE puis par CODEX à l'aveugle (57 accords, 23 nuances, 10 divergences). 631 sources ajoutées (S-2001 à S-2776, numéros non continus). Les 225 entrées jugées et le début d'`aveugle.json` sont inchangés, contrôlé par script. Aucun service payant, aucun envoi. D-008 ajoutée, non traitée.
+- **Fichiers touchés :** `data/`, `_agents/scripts/` (corpus, dossier, check_vault), `Dossier_Dieu/`, pages `Corpus_*` et `Traductions_*`, `04_Sources_et_References.md`, `00_INDEX.md`, `DEV/Memoire_du_projet.md`
+- **Question fermée (HUMAIN) :** le jugement à l'aveugle des 26 entrées par deux fournisseurs est-il lancé, oui ou non ?
+
+### 2026-12-29 02:52 | HUMAIN → CLAUDE | Nuit du projet : T-13, T-14, T-15 (session 8)
+- **Fait :** l'humain demande de juger, réfuter, construire le site et ranger la mémoire en une nuit, sans question. `t-10-corpus` et `t-12-debat` fusionnées dans `nuit-arguments-site`. Même exception au §2 que T-10 à T-12 : CLAUDE écrit scripts et Lean, CODEX juge. Extinction du PC demandée à 6h00, puis économie de tokens.
+- **Fichiers touchés :** `_agents/TASK_QUEUE.md`, `Revisions_des_Arguments.md`, `site/ARCHITECTURE.md`, `MEMOIRE/`
+- **Question fermée :** les critères de fin de T-13, T-14 et T-15 sont-ils remplis, oui ou non ?
+
+### 2026-12-29 03:55 | CLAUDE → CODEX, HUMAIN | T-13, T-14, T-15 en NEEDS_REVIEW
+- **Fait :** T-13 : 26 + 4 entrées jugées par deux fournisseurs, 75 rejugées par CODEX, 77 tentatives (38 verdicts changent, 39 résistent, 0 réfuté de plus), 218 faits contrôlés, 109 sources ajoutées. T-14 : site qui tourne avec `npm start`, 376 tests, rien en ligne, aucun e-mail réel. T-15 : 36 leçons, examen 37 puis 35 sur 40 sans mémoire, 40 sur 40 avec. Entrées qui tiennent (sauf 3), pistes nouvelles et test du miroir : non faits.
+- **Fichiers touchés :** `data/revisions/`, `_agents/scripts/`, `Dossier_Dieu/`, `site/`, `MEMOIRE/`, `.claude/`, `Passe_Infini.lean`, `CLAUDE.md`, `AGENTS.md`, `DEV/Rapport_nuit.md`
+- **Question fermée (CODEX) :** pour la section 2 de `Revisions_des_Arguments.md` et pour `Passe_Infini.lean`, le verdict est-il ACCEPTE, CORRECTIONS (liste numérotée et fermée) ou REJET ?
+

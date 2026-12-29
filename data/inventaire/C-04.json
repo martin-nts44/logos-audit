@@ -1,0 +1,101 @@
+{
+ "id": "C-04",
+ "titre": "Livres deutérocanoniques, avec les ajouts grecs à Esther et à Daniel",
+ "tradition": "christianisme (catholique et orthodoxe) ; judaïsme ancien",
+ "role": "mixte",
+ "langue": "grec ; français (deux traductions)",
+ "edition": "Grec : Septante publiée par L. C. L. Brenton (1851), eBible.org grcbrent. Français : (1) Sainte Bible néo-Crampon Libre, Fraternité de Tibériade, 2022, eBible.org francl ; (2) La Sainte Bible d’après les Septante, trad. P. Giguet, Poussielgue, 1872, transcription de fr.wikisource.org. Archives eBible du 2026-12-25",
+ "adresse": "https://ebible.org/Scriptures/grcbrent_usfm.zip",
+ "licence": {
+  "nom": "Grec : domaine public. Néo-Crampon : CC BY-SA 4.0. Giguet : livre de 1872, transcription Wikisource en CC BY-SA 4.0",
+  "url": "https://ebible.org/francl/copyright.htm",
+  "publiable": "oui",
+  "controle": "2026-12-28, trois pages lues : « Public Domain » (https://ebible.org/grcbrent/copyright.htm), « Creative Commons Attribution Share-Alike license 4.0 », © 2022 Fraternité de Tibériade, et le pied de page de Wikisource. Pour les deux textes français : citer la source, signaler les changements, garder la même licence"
+ },
+ "statut": "complet",
+ "fichiers": 39,
+ "comptes": [
+  {
+   "unite": "livres, grec",
+   "attendu": 7,
+   "trouve": 7,
+   "explication": "Tobie, Judith, Sagesse, Siracide, Baruch, 1 et 2 Maccabées. L’Épître de Jérémie est un fichier à part (73 versets)."
+  },
+  {
+   "unite": "livres, néo-Crampon",
+   "attendu": 7,
+   "trouve": 7,
+   "explication": "L’Épître de Jérémie est le chapitre 6 de Baruch (72 versets ; le titre, verset 1 du grec, n’est pas numéroté)."
+  },
+  {
+   "unite": "livres, Giguet",
+   "attendu": 7,
+   "trouve": 7,
+   "explication": "Avec l’Épître de Jérémie, Esther, Daniel, Suzanne, Bel et le dragon à part. Longueur comparée au grec sur 161 chapitres : aucun tronqué."
+  },
+  {
+   "unite": "chapitres des 7 livres, néo-Crampon",
+   "attendu": null,
+   "trouve": 137,
+   "explication": "14 + 16 + 19 + 51 + 6 + 16 + 15. Longueur comparée au grec : seuls s’écartent Tobie 5, 9 et 10 (forme longue), Judith 1 et 2 (Vulgate, plus courte) et Siracide 33 (ordre différent). Aucun chapitre tronqué trouvé."
+  },
+  {
+   "unite": "chapitres des 7 livres, grec",
+   "attendu": null,
+   "trouve": 137,
+   "explication": "Même total, avec l’Épître de Jérémie comptée pour un chapitre."
+  },
+  {
+   "unite": "versets des 7 livres, néo-Crampon",
+   "attendu": null,
+   "trouve": 4085,
+   "explication": "Détail : bible.mjs compter C-04."
+  },
+  {
+   "unite": "versets des 7 livres, grec",
+   "attendu": null,
+   "trouve": 4082,
+   "explication": "Écart avec le français : textes de base et découpages différents. Siracide 30 à 36 est dans un autre ordre (30.25 grec = 33.16 français). Rien d’autre n’est expliqué verset par verset."
+  },
+  {
+   "unite": "ajouts à Esther, versets, néo-Crampon",
+   "attendu": null,
+   "trouve": 108,
+   "explication": "Regroupés à la fin, comme dans la Vulgate : 10.4 à 16.24. Dans le grec, ils sont à leur place, notés par des lettres (88 versets, plus le début du songe en 1.1)."
+  },
+  {
+   "unite": "ajouts à Daniel, versets, néo-Crampon",
+   "attendu": null,
+   "trouve": 173,
+   "explication": "Prière et cantique 3.24-90 (67), Suzanne 13 (64), Bel et le dragon 14 (42). Grec : 65, 64 et 42 ; deux versets du cantique (3.68 et 3.69) n’y sont pas."
+  }
+ ],
+ "date_composition": {
+  "historiens": "Tobie : début du IIe siècle av. J.-C. Siracide : hébreu entre 196 av. J.-C. et l’époque des Maccabées (vers 180), traduit en grec entre 132 et 116. Judith : entre l’époque des Maccabées et le début du Ier siècle av. J.-C. 1 Maccabées : vers 100 av. J.-C. 2 Maccabées : lettres de 143 ou 124 av. J.-C., récit entre 150 av. J.-C. et 70 apr. J.-C. Sagesse : très discuté, entre la fin du IIIe siècle av. J.-C. et 38 apr. J.-C. Baruch : parties assemblées entre 165 av. J.-C. et 70 apr. J.-C. Épître de Jérémie : avant 100 av. J.-C. si le fragment 7Q2 en vient bien.",
+  "tradition": "Sagesse : Salomon, selon les titres anciens et les Pères des trois premiers siècles. Baruch : Baruch, disciple de Jérémie, à Babylone, la cinquième année après l’incendie de Jérusalem (VIe siècle av. J.-C.). Épître de Jérémie : Jérémie lui-même, avant l’exil. Siracide : Jésus ben Sira, et son petit-fils pour le grec, qui se dit arrivé en Égypte la trente-huitième année d’Évergète. Pour Tobie, Judith et les Maccabées : aucune date traditionnelle trouvée dans les sources ouvertes.",
+  "sources": [
+   "S-414",
+   "S-415",
+   "S-416",
+   "S-417",
+   "S-418",
+   "S-419"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Tobie : quatre manuscrits araméens et un hébreu de la grotte 4 de Qumrân. Siracide : fragment 2Q18, chapitre 51 dans le rouleau 11QPsa et rouleau de Massada, vers 50 av. J.-C. à 70 apr. J.-C. Épître de Jérémie : fragment grec 7Q2, vers 100 av. J.-C., identification possible seulement. Judith : ostracon du Caire 215, fin du IIIe siècle. Grands manuscrits grecs : Vaticanus et Sinaiticus, IVe siècle. Premier témoin non recherché pour Sagesse, Baruch 1-5, 1 et 2 Maccabées et les ajouts à Esther et à Daniel.",
+  "sources": [
+   "S-414",
+   "S-415",
+   "S-416",
+   "S-405",
+   "S-411"
+  ]
+ },
+ "dependances": "Les deux traductions françaises n’ajoutent aucun témoin. Elles ne suivent pas toutes le même texte : dans la néo-Crampon, Judith suit la Vulgate latine (même début, même nombre de versets dans les 16 chapitres) et Tobie la forme longue du Sinaiticus, alors que le grec de Brenton donne la forme courte ; Giguet traduit le grec de la Septante. Sagesse, Judith et l’Épître de Jérémie s’appuient sur des livres de C-01. 2 Maccabées résume l’histoire de Jason de Cyrène ; Josèphe dépend de 1 et 2 Maccabées pour cette période. Le Nouveau Testament emploie la Septante, et l’Épître aux Hébreux connaît 2 Maccabées.",
+ "manques": "Dates et premiers manuscrits des ajouts à Esther et à Daniel non établis. Le manuscrit de base de l’édition de Brenton n’a pas été contrôlé. Dans le grec, les numéros absents du Siracide (par exemple 26.19-27) sont probablement ceux de la forme longue, que Brenton ne donne pas : explication non vérifiée verset par verset. La néo-Crampon est une modernisation de 2022, pas le texte de Crampon. Transcription de Giguet : quelques numéros fautifs (Judith 11.48 pour 18), découpage propre (Siracide 1 532 versets), songe de Mardochée sans numéro. Mots mal lus possibles dans les deux textes numérisés.",
+ "autres_sources": [
+  "S-408",
+  "S-420"
+ ]
+}

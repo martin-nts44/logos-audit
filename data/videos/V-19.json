@@ -1,0 +1,353 @@
+{
+ "id": "V-19",
+ "url": "https://www.youtube.com/watch?v=Qmcvtxh2RL8",
+ "titre_reel": "Voilà pourquoi Dieu n'existe pas -21-  BILAN de la série",
+ "chaine": "La Tronche en Biais",
+ "date_publication": "2025-05-08",
+ "duree_s": 574,
+ "vues": 38689,
+ "langue": "fr",
+ "categorie": "critique",
+ "tradition": "athéisme, scepticisme",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-19.txt",
+  "sha256": "129f400af82fb9d7fd5098c92235d8c34cf7b52b6dd1854dc35c242f4e8c87a1",
+  "lecture": "entière, de 0:02 à la fin"
+ },
+ "intervenants": [
+  {
+   "nom": "Thomas C. Durand",
+   "role": "animateur de La Tronche en Biais, seul orateur ; son nom n’est pas donné dans cette vidéo ni dans sa description, il est repris de la fiche V-09"
+  }
+ ],
+ "resume": "C’est le bilan d’une série de vingt vidéos contre l’existence de Dieu. L’orateur répète sa règle : Dieu n’existe pas jusqu’à preuve du contraire, car c’est à celui qui affirme de prouver, surtout une chose extraordinaire. Il écarte le Dieu de Spinoza, qui n’est selon lui qu’un autre nom de la nature. Il reconnaît ensuite que ni les erreurs des textes sacrés, ni les crimes, ni la souffrance ne prouvent que Dieu n’existe pas. Il y voit le vrai problème : une idée que rien ne peut démentir est creuse, et dangereuse quand on tue pour elle. Il termine en disant sa confiance dans le débat honnête.",
+ "arguments": [
+  {
+   "id": "V-19-a01",
+   "minute": "0:44",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "titre": "Le Dieu de Spinoza n’est que la nature : ce n’est pas un Dieu",
+   "resume": "Devant les critiques, certains se replient sur le Dieu de Spinoza ou d’Einstein. Mais si Dieu et la nature sont une seule chose, il n’y a rien au-dessus de la nature. Le mot « Dieu » est alors vidé de son sens religieux, et cette position revient à l’athéisme.",
+   "sens": "contre",
+   "vise": "Le repli sur un Dieu des philosophes, identique à la nature",
+   "source_citee": "Spinoza ; Einstein ; entretien avec Steven Nadler",
+   "citation": "Dire que Dieu est la nature, c'est affirmer que le surnaturel n'existe pas",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-034",
+     "O-156",
+     "P-010"
+    ],
+    "note": "Aucune entrée n’examine un Dieu identique à la nature. O-034 parle du Dieu des philosophes comme de ce qui fait exister le monde, donc distinct du monde : sa réponse ne sauve pas ce Dieu-là. Point faible : l’argument vaut contre ceux qui disent encore « Dieu » par habitude, pas contre un croyant ordinaire. Et décider que seul un être surnaturel mérite ce nom est un choix de définition ; les spécialistes discutent encore pour savoir si Spinoza est athée ou panthéiste. V-21-a04 défend le Dieu que cet argument rejette."
+   },
+   "sources": [
+    "S-2080",
+    "S-574"
+   ]
+  },
+  {
+   "id": "V-19-a02",
+   "minute": "1:25",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "titre": "Dieu n’existe pas jusqu’à preuve du contraire",
+   "resume": "La charge de la preuve revient à celui qui affirme. Partir de l’inexistence n’est donc ni une provocation ni un dogme : c’est la position de départ normale, que de bonnes raisons pourraient changer.",
+   "sens": "methode",
+   "vise": "La demande faite à l’athée de prouver que Dieu n’existe pas",
+   "source_citee": "aucune",
+   "citation": "Dieu n'existe pas jusqu'à preuve du contraire",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-151",
+     "O-152"
+    ],
+    "note": "C’est O-151. Sa réponse s’applique : dire « Dieu n’existe pas » est aussi une affirmation ; la règle justifie de ne pas affirmer, pas de nier. L’orateur le reconnaît en partie plus loin, quand il dit n’avoir aucune preuve de l’inexistence."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-19-a03",
+   "minute": "1:45",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "titre": "Affirmer un esprit créateur qui se soucie de nos repas est extraordinaire, même si des milliards y croient",
+   "resume": "On prétend connaître un esprit éternel qui a fait des milliards de galaxies, qui a un plan pour nous et un avis sur notre vie privée, et qui promet une vie après la mort. Cela contredit ce que chacun peut observer. Le nombre des croyants n’y change rien : il faut d’excellentes raisons.",
+   "sens": "contre",
+   "vise": "L’idée qu’une croyance très répandue n’a pas besoin de fortes preuves",
+   "source_citee": "aucune",
+   "citation": "Le surnaturel, c'est extraordinaire",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-153",
+     "P-020",
+     "O-083"
+    ],
+    "note": "C’est O-153, avec la réponse de P-020 sur le nombre des croyants. La réponse d’O-153 s’applique : le mot « extraordinaire » n’est pas défini par une mesure, et un croyant juge plus étonnant un univers qui existe sans raison. L’argument est plus fort contre les détails (règles, récompenses) que contre un créateur en général."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-19-a04",
+   "minute": "3:48",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "titre": "Ni les erreurs des textes, ni les crimes, ni la souffrance ne prouvent que Dieu n’existe pas",
+   "resume": "L’orateur l’accorde contre son propre camp : les contradictions des écritures, l’esclavage béni, les massacres, les bébés malades et les animaux qui souffraient avant les humains révoltent, mais ne sont pas une preuve formelle. On ne peut pas prouver une telle inexistence.",
+   "sens": "methode",
+   "vise": "L’idée que ces objections réfuteraient Dieu",
+   "source_citee": "aucune",
+   "citation": "je n'ai fourni aucune preuve de l'inexistence de Dieu",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-001",
+     "O-006",
+     "O-120"
+    ],
+    "note": "La réponse d’O-001 rappelle que Mackie a renoncé à une contradiction stricte, et O-006 parle d’un Dieu improbable, pas impossible. Beaucoup d’entrées sur la Bible précisent aussi qu’elles ne visent pas l’existence de Dieu. L’orateur passe pourtant trop vite de « pas une preuve » à « rien ne peut compter » : un indice peut rendre Dieu moins probable sans le réfuter."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-19-a05",
+   "minute": "4:50",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "titre": "Dieu pourrait massacrer l’humanité et rester « infiniment bon »",
+   "resume": "Selon la théologie, aucun mal, même immense, ne compte contre la bonté de Dieu. Les récits du déluge racontent d’ailleurs une destruction presque totale. Pour l’accepter, il faut supposer un bien supérieur que personne ne comprend. Le mot « bon » ne veut alors plus rien dire.",
+   "sens": "contre",
+   "vise": "La bonté de Dieu, défendue par des raisons qui nous dépassent",
+   "source_citee": "phrase attribuée à Pierre Desproges ; récits du déluge",
+   "citation": "Dieu pourrait massacrer l'humanité tout entière et rester défini comme infiniment bon",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-005",
+     "O-154",
+     "O-008",
+     "O-120"
+    ],
+    "note": "La réplique d’O-005 dit que mettre Dieu hors de la morale change le sens de « bon », et la réplique d’O-154 dit qu’on retire les concessions une par une. O-008 vise les raisons qui nous échappent. Rien de plus ici, sauf l’image du déluge."
+   },
+   "sources": [
+    "S-2083",
+    "S-2084"
+   ]
+  },
+  {
+   "id": "V-19-a06",
+   "minute": "5:32",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "titre": "Accepter un bien supérieur incompréhensible habitue à la soumission",
+   "resume": "Si un pouvoir assez grand peut tout justifier, sans avoir à se faire comprendre, on apprend à obéir. Celui qui remercie Dieu après une catastrophe s’habitue à excuser n’importe quel puissant. L’idée de Dieu prépare donc les esprits à l’asservissement.",
+   "sens": "contre",
+   "vise": "Les effets sur l’esprit de la réponse « Dieu a ses raisons »",
+   "source_citee": "aucune",
+   "citation": "Un tel mode de pensée au fond prépare les esprits à l'asservissement",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-165",
+     "O-021",
+     "O-008"
+    ],
+    "note": "Hésitation entre présent et nouveau. O-165 dit qu’adorer, c’est renoncer à juger ; O-021 dit que la foi affaiblit le devoir d’aider. Ici la raison est un apprentissage : excuser Dieu apprend à excuser les puissants. La réponse d’O-165 (on juge d’abord que Dieu est bon) n’y répond pas tout à fait. Mais c’est une affirmation sur les gens, donc à mesurer, et l’orateur n’apporte aucune donnée. Des croyants ont aussi résisté à des pouvoirs au nom d’un Dieu placé plus haut, ce que rappelle O-041."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-19-a07",
+   "minute": "6:15",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "titre": "Une idée que rien ne peut démentir n’est pas forte, elle est protégée",
+   "resume": "Aucune horreur imaginable ne pourra jamais compter contre Dieu ni contre sa bonté. Certains y voient une force. C’est le contraire : l’idée a été construite pour échapper à toute critique, et sa définition change dès qu’on l’attaque.",
+   "sens": "contre",
+   "vise": "L’irréfutabilité de Dieu présentée comme une qualité",
+   "source_citee": "aucune",
+   "citation": "un concept qui s'est par ruse immunisé contre toute critique",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-154"
+    ],
+    "note": "C’est le jardinier invisible d’O-154. La réponse demande de distinguer : ne pas être testable ne rend pas faux, et des affirmations précises, comme l’effet de la prière, ont été testées. Le mot « ruse » prête une intention que rien n’établit."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-19-a08",
+   "minute": "6:56",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "titre": "Une idée ni vraie ni fausse, seulement creuse",
+   "resume": "Il y a des idées vraies, des idées fausses, et des idées si mal bâties qu’elles ne peuvent même pas être fausses. Dieu serait de cette troisième sorte. C’est pourquoi la série a commencé par demander une définition.",
+   "sens": "contre",
+   "vise": "Le sens même du mot « Dieu »",
+   "source_citee": "aucune",
+   "citation": "si mal construites, si mal foutu qu'elles échappent même à la possibilité d'être fausse",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-156",
+     "O-154"
+    ],
+    "note": "C’est O-156, déjà relevé chez le même orateur (V-09-a02, classé présent au final). La réponse d’O-156 s’applique. Il y a aussi une tension dans la vidéo : si l’idée n’est ni vraie ni fausse, on ne peut pas dire que « Dieu n’existe pas », ni que sa définition se contredit, ce qui est dit au début."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-19-a09",
+   "minute": "7:18",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "titre": "Une croyance impossible à corriger est dangereuse, car on tue pour elle",
+   "resume": "Celui qui croit à tort une idée irréfutable ne pourra jamais découvrir son erreur, et personne ne pourra la lui montrer. Or on tue régulièrement au nom de cette idée. La combinaison des deux en fait un danger public.",
+   "sens": "contre",
+   "vise": "L’idée que la foi est une affaire privée sans conséquence",
+   "source_citee": "aucune",
+   "citation": "c'est une idée au service de laquelle on tue régulièrement",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-154",
+     "O-166",
+     "O-167"
+    ],
+    "note": "Réunion de deux objections déjà jugées : l’idée irréfutable (O-154) et les violences commises au nom de Dieu (O-166, O-167). La réponse d’O-166 donne des ordres de grandeur, celle d’O-167 rappelle qu’un crime accuse ses auteurs. Que l’on change souvent de foi, dans les deux sens, montre aussi que cette croyance n’est pas impossible à corriger."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-19-a10",
+   "minute": "7:58",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "titre": "Dieu serait un tour de mots : une idée qui contient sa propre existence",
+   "resume": "Pas besoin de physique ni de biologie : l’idée de Dieu est construite pour ne pouvoir être que vraie, puisqu’elle contiendrait en elle ce qui rend les choses réelles. C’est un jeu de langage, pas une découverte.",
+   "sens": "contre",
+   "vise": "Les preuves qui tirent l’existence de Dieu de sa définition",
+   "source_citee": "aucune",
+   "citation": "une idée qui contiendrait en elle-même l'idée qui rend les idées réelles",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-001",
+     "P-002"
+    ],
+    "note": "C’est l’objection classique contre l’argument ontologique, écrite dans la réponse de P-001. L’orateur l’étend à toute l’idée de Dieu, ce qui est trop : beaucoup de croyants, dont Thomas d’Aquin, refusent eux aussi cette preuve."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-19-a11",
+   "minute": "8:19",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "titre": "Dieu explique tout, donc il répond surtout à des questions mal posées",
+   "resume": "Une réponse qui convient à n’importe quelle question n’éclaire rien. Dieu est une réponse toute prête, que l’on place là où la question est mal formulée.",
+   "sens": "contre",
+   "vise": "Dieu présenté comme explication du monde",
+   "source_citee": "aucune",
+   "citation": "la réponse toute trouvée aux questions mal posées",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-155",
+     "O-077",
+     "O-154"
+    ],
+    "note": "O-155 juge Dieu inutile comme explication et la réplique d’O-154 dit qu’un Dieu compatible avec tous les faits ne peut pas être confirmé par eux. La réponse d’O-155 demeure : pourquoi il existe un monde n’est pas forcément une question mal posée."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "0:23",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "affirmation": "Einstein était non croyant, il l’a répété dans des lettres, et « Dieu » était chez lui une image poétique.",
+   "constat": "imprecis",
+   "explication": "Il rejetait un Dieu personnel : la lettre à Gutkind (1954) est nette. Mais il refusait aussi l’étiquette d’athée, se disait agnostique, et se décrivait comme un incroyant profondément religieux. Il a répondu croire au Dieu de Spinoza, qui se montre dans l’harmonie des lois. « Image poétique » est donc une interprétation, défendable mais plus simple que ses textes.",
+   "sources": [
+    "S-2081",
+    "S-2082",
+    "S-493"
+   ]
+  },
+  {
+   "minute": "1:04",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "affirmation": "On peut considérer Spinoza comme un athée non déclaré ; Steven Nadler, spécialiste reconnu, va dans ce sens.",
+   "constat": "exact",
+   "explication": "Dans un essai publié par Aeon, Nadler écrit que le mot « athée » convient mieux à Spinoza que « panthéiste », parce qu’il ne fait pas de la nature un objet de culte. L’encyclopédie de Stanford, dans un article du même auteur, montre que la question reste discutée. L’entretien donné à la chaîne n’a pas été écouté.",
+   "sources": [
+    "S-2080",
+    "S-574"
+   ]
+  },
+  {
+   "minute": "4:50",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "affirmation": "Dieu a déjà massacré toute l’humanité au moins une fois, selon les récits fondateurs des trois grandes religions.",
+   "constat": "imprecis",
+   "explication": "Genèse 7 raconte la mort de tous les humains sauf ceux de l’arche ; ce texte est commun au judaïsme et au christianisme. Le Coran raconte aussi la noyade, mais du peuple qui refusait Noé, qui est sauvé avec les siens. « Presque toute » serait juste pour la Genèse ; pour le Coran, la portée mondiale n’est pas dite dans les versets lus.",
+   "sources": [
+    "S-2083",
+    "S-2084"
+   ]
+  },
+  {
+   "minute": "4:50",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "affirmation": "Pierre Desproges a demandé à partir de combien de millions d’enfants morts on peut douter de l’infinie bonté de Dieu.",
+   "constat": "non_verifiable",
+   "explication": "L’orateur dit prudemment « on attribue ». Deux recherches en ligne et trois pages de citations de Desproges n’ont donné ni la phrase, ni un titre, ni une date.",
+   "sources": []
+  },
+  {
+   "minute": "4:29",
+   "qui": "Thomas C. Durand (narrateur de La Tronche en Biais)",
+   "affirmation": "Des êtres sensibles ont souffert bien avant les premiers humains.",
+   "constat": "exact",
+   "explication": "Un cancer des os a été trouvé sur un animal vieux de 240 millions d’années, parent ancien des tortues. La maladie est donc bien antérieure à notre espèce. Ce que cet animal ressentait ne peut pas être mesuré.",
+   "sources": [
+    "S-174"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "0:23",
+   "lu": "à la manière de Spinoza ou même d'Instein",
+   "probable": "d’Einstein",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "1:04",
+   "lu": "un penseur qui a vider le mot Dieu",
+   "probable": "qui a vidé le mot Dieu",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "4:50",
+   "lu": "On attribue à Pierre Desproches",
+   "probable": "Pierre Desproges",
+   "effet": "source de V-19-a05"
+  },
+  {
+   "minute": "5:32",
+   "lu": "d'une idée terrifiante, celle d'un bien supérieur, insais",
+   "probable": "un bien supérieur, insaisissable",
+   "effet": "V-19-a06, sens clair"
+  },
+  {
+   "minute": "7:58",
+   "lu": "un tour de pass-p, un jeu de mot",
+   "probable": "un tour de passe-passe",
+   "effet": "V-19-a10, sens clair"
+  },
+  {
+   "minute": "8:40",
+   "lu": "résister sans relâche au discours qui confè du pouvoir",
+   "probable": "qui confère du pouvoir",
+   "effet": "sans effet"
+  }
+ ],
+ "limites": "Sous-titres automatiques, assez propres. Thomas Durand est aussi l’un des deux débatteurs de V-09 : V-09 et V-19 ne sont pas deux origines séparées, et leurs arguments communs (Dieu mal défini, charge de la preuve, idée intestable) comptent pour une seule. Vidéo de bilan : la première phrase résume vingt arguments (contradictions des définitions, morale, absence de preuves) sans les développer ; elle n’a pas été comptée. Les vingt autres vidéos de la série n’ont pas été lues. L’orateur est honnête sur un point important : il dit n’avoir aucune preuve de l’inexistence de Dieu, ce que le titre ne laisse pas deviner. La phrase prêtée à Voltaire dans la description (absurdités, atrocités) est une adaptation : la onzième lettre des Questions sur les miracles, de 1765, dit que celui qui peut vous rendre absurde peut vous rendre injuste (texte lu sur Wikisource)."
+}

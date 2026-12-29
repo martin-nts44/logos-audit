@@ -3,9 +3,9 @@ titre: "Ancien Testament, histoire et archéologie"
 domaine: "epistemologie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
-derniere_maj: "2026-12-28"
+derniere_maj: "2026-12-29"
 tags: [recherche, dieu, dossier, contre]
 ---
 
@@ -23,11 +23,11 @@ tags: [recherche, dieu, dossier, contre]
 | O-106 | Aucun déluge n'a recouvert la Terre, aucune arche n'a sauvé les animaux | Tient |
 | O-107 | Le déluge de la Bible est copié sur des mythes plus anciens | Affaibli |
 | O-108 | Genèse 1 et Genèse 2 se contredisent | Affaibli |
-| O-109 | Les langues ne viennent pas de la tour de Babel | Juges en désaccord |
+| O-109 | Les langues ne viennent pas de la tour de Babel | Juges en désaccord (version 2) |
 | O-110 | Personne n'a vécu 900 ans | Tient |
 | O-111 | Abraham ne pouvait pas avoir de chameaux | Affaibli |
 | O-112 | Moïse n'a pas écrit les cinq premiers livres | Tient |
-| O-113 | Yahvé était d'abord un dieu parmi d'autres, avec une épouse | Ouvert |
+| O-113 | Yahvé était d'abord un dieu parmi d'autres, avec une épouse | Ouvert (version 2) |
 | O-114 | Le livre de Daniel a été écrit après les événements qu'il « prédit » | Tient |
 | O-115 | La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée | Tient |
 | O-116 | Le livre d'Isaïe a plusieurs auteurs, et Cyrus n'était pas prédit | Affaibli |
@@ -52,11 +52,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un manuscrit ancien ou un argument de grammaire montrant que « elef » veut dire « troupe » dans ces listes précises, y compris dans le compte de l'argent.
 - **Motif du juge 1 :** Les chiffres pris à la lettre sont incompatibles avec le nombre de fils aînés et avec l'absence de traces. La lecture par « troupes » est contredite par le calcul d'Exode 38, et de toute façon elle abandonne la lecture littérale.
 - **Motif du juge 2 :** Le total des contributions confirme la lecture en milliers et rend difficile la réduction à quelques troupes. Même sans ratio familial précis, l’ampleur démographique et les traces attendues restent problématiques.
+- **Affirmations remontées à leur origine :** F-16 (L'Exode a laissé, ou non, des traces archéologiques). Voir [[Corpus_Affirmations]]
 - **Sources :** S-261, S-269, S-260
 
 ## O-102 L'Exode n'a laissé aucune trace, donc il n'a pas eu lieu
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** La réalité historique d'une sortie d'Égypte, même modeste, sur laquelle s'appuient le judaïsme et le christianisme
 - **L'objection** (Israel Finkelstein et Neil Silberman (2001) ; état des lieux chez Carol Meyers (2005)) : Après plus d'un siècle de fouilles, aucun texte égyptien ne mentionne Moïse ni le départ d'un groupe d'esclaves. Rien n'indique une grande migration dans le Sinaï. Cadès-Barnéa, étape majeure du récit, n'a pas livré d'habitat de l'époque supposée. Les premiers villages israélites ressemblent à ceux des Cananéens du pays. L'Exode serait donc une légende.
@@ -64,12 +65,14 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** « Plausible » n'est pas « prouvé », et Meyers dit que les défenses de l'Exode ne vont pas plus loin. Plus on réduit l'événement pour expliquer le silence, plus on s'éloigne du récit, avec son peuple immense et son armée noyée. La stèle de Mérenptah place Israël en Canaan, sans dire qu'il vient d'Égypte.
 - **Ce qui changerait le verdict :** Vers « tient » : la preuve que le récit a été inventé tardivement. Vers « refute » : une inscription égyptienne ou un site du Sinaï attestant ce départ.
 - **Motif du juge 1 :** Le silence des fouilles pèse contre le grand récit avec un peuple immense, mais pas contre le départ d'un petit groupe, que la cible inclut. On peut dire « non prouvé », pas « cela n'a pas eu lieu ».
-- **Motif du juge 2 :** L'absence de traces pèse lourd contre un départ massif comme dans le récit. Contre une sortie modeste, qui est la cible, elle ne suffit pas, car un petit groupe n'aurait presque rien laissé.
+- **Motif du juge 2 :** L’absence de traces au Sinaï pèse contre le passage d’un peuple immense et beaucoup moins contre celui de quelques familles. La présence d’Israël en Canaan ne permet de trancher ni l’origine de ces familles ni leur itinéraire.
+- **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. L'absence de traces pèse lourd contre un départ massif comme dans le récit. Contre une sortie modeste, qui est la cible, elle ne suffit pas, car un petit groupe n'aurait presque rien laissé.
+- **Affirmations remontées à leur origine :** F-16 (L'Exode a laissé, ou non, des traces archéologiques). Voir [[Corpus_Affirmations]]
 - **Sources :** S-260, S-279
 
 ## O-103 Jéricho et Aï n'étaient plus des villes quand Josué les aurait prises
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Le récit de Josué comme compte rendu exact d'une conquête militaire rapide
 - **L'objection** (Kathleen Kenyon pour Jéricho, Joseph Callaway pour Aï, la majorité des archéologues) : Josué 1 à 12 raconte une conquête rapide de Canaan. À Jéricho, le carbone 14 (une méthode de datation) place la destruction à la fin du XVIIe ou au XVIe siècle av. J.-C., bien avant Josué. À Aï, les fouilles n'ont trouvé aucune occupation à l'époque voulue. Sur 31 villes que Josué dit conquises, une seule, Béthel, correspond aux fouilles selon l'exégète Carol Meyers (2005) ; le cas d'Haçor est discuté.
@@ -77,7 +80,9 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** L'exagération explique les mots, pas l'absence de villes à prendre. Le carbone 14 exclut une destruction vers 1400, et le défenseur de cette date admet que la mesure ne tranche pas pour lui. La Commission biblique pontificale, organe catholique, écrit elle-même que ces pages ne se présentent pas comme des récits historiques.
 - **Ce qui changerait le verdict :** Une ville habitée et détruite à la bonne époque, datée sans s'appuyer sur la Bible, à Jéricho et sur le site d'Aï.
 - **Motif du juge 1 :** Les fouilles de Jéricho et d'Aï contredisent un compte rendu exact d'une conquête rapide, et la réponse passe elle-même à une lecture non littérale. Les autres dates ou lieux proposés restent très minoritaires.
-- **Motif du juge 2 :** Contre un compte rendu exact d'une conquête rapide, les fouilles de Jéricho et d'Aï sont très solides. Les réponses (style exagéré, autre site pour Aï) renoncent à l'exactitude ou restent minoritaires.
+- **Motif du juge 2 :** La datation de la destruction de Jéricho résiste à la chronologie proposée pour la conquête. Admettre un récit de victoire amplifié ou attester la présence d’Israël en Canaan ne confirme pas la prise des villes au moment raconté.
+- **Ancien avis d'un second Claude, remplacé par Codex :** tient. Contre un compte rendu exact d'une conquête rapide, les fouilles de Jéricho et d'Aï sont très solides. Les réponses (style exagéré, autre site pour Aï) renoncent à l'exactitude ou restent minoritaires.
+- **Affirmations remontées à leur origine :** F-16 (L'Exode a laissé, ou non, des traces archéologiques). Voir [[Corpus_Affirmations]]
 - **Sources :** S-098, S-099, S-260, S-262, S-269, S-279, S-280
 
 ## O-104 David et Salomon sont des légendes
@@ -104,11 +109,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** La preuve que ces documents assyriens et babyloniens sont faux ou mal lus, ce qu'aucun spécialiste ne soutient.
 - **Motif du juge 1 :** Dire qu'on ne peut rien en tirer pour l'histoire est faux : le prisme de Sennachérib et les tablettes de Babylone confirment des rois et des événements de la fin de la monarchie. Le doute reste justifié pour les périodes plus anciennes, mais c'est une autre thèse.
 - **Motif du juge 2 :** L’accord de sources indépendantes sur Ézéchias et son tribut suffit à réfuter le rejet de toute valeur historique. Les divergences sur d’autres détails imposent un examen au cas par cas.
+- **Affirmations remontées à leur origine :** F-16 (L'Exode a laissé, ou non, des traces archéologiques). Voir [[Corpus_Affirmations]]
 - **Sources :** S-264, S-262, S-101, S-265, S-263, S-269
 
 ## O-106 Aucun déluge n'a recouvert la Terre, aucune arche n'a sauvé les animaux
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La lecture littérale d'un déluge mondial et de l'arche de Noé
 - **L'objection** (L'ensemble de la géologie moderne ; Phil Senter (2011) contre la « géologie du déluge ») : Genèse 7 dit que l'eau a couvert toutes les hautes montagnes sous le ciel. Or les roches de presque toutes les époques gardent des sols, des nids, des dunes et des traces de pas, formés à l'air libre. Des séries de cernes d'arbres datées avec sûreté remontent à plus de 12 000 ans, sans coupure vers 2300 av. J.-C., date tirée des généalogies hébraïques. Couvrir l'Everest demanderait environ trois fois toute l'eau de la planète (calcul fait pour ce dossier), et aucun bateau ne pourrait loger toutes les espèces terrestres.
@@ -116,7 +122,10 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** La première réponse échoue sur ses propres travaux : en réunissant les études de géologues créationnistes, Phil Senter montre qu'elles excluent, étage par étage, une Terre entièrement sous l'eau. La lecture régionale force un texte qui parle de « toutes les hautes montagnes sous le ciel entier ». La lecture symbolique ne défend pas le déluge mondial : elle y renonce.
 - **Ce qui changerait le verdict :** Une même couche de dépôt marin, de même âge, présente sur tous les continents, avec une coupure nette dans les cernes d'arbres et les glaces.
 - **Motif du juge 1 :** La géologie, les cernes d'arbres et la quantité d'eau excluent un déluge mondial récent. Les lectures régionale ou symbolique abandonnent la lecture littérale visée.
-- **Motif du juge 2 :** Contre un déluge mondial pris à la lettre, la géologie, les cernes d'arbres et la quantité d'eau sont décisifs. Les lectures régionale ou symbolique abandonnent la cible au lieu de la défendre.
+- **Motif du juge 2 :** Abaisser les montagnes ne rend pas compte des traces de vie à l’air libre dans les couches attribuées au déluge ni de la continuité des cernes à la date proposée. Une inondation locale abandonne la submersion mondiale en cause.
+- **Ancien avis d'un second Claude, remplacé par Codex :** tient. Contre un déluge mondial pris à la lettre, la géologie, les cernes d'arbres et la quantité d'eau sont décisifs. Les lectures régionale ou symbolique abandonnent la cible au lieu de la défendre.
+- **Entendu dans :** [V-09 à 1:01:00](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3660s)
+- **Textes traduits depuis un témoin ancien :** L-075 (Récit du déluge sumérien (ETCSL 1.7.4), segment D, lignes 1 à 6 : arrivée du déluge). Voir [[Traductions_Passages]]
 - **Sources :** S-266, S-052, S-269, S-270, S-279
 
 ## O-107 Le déluge de la Bible est copié sur des mythes plus anciens
@@ -130,6 +139,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Vers « tient » : un argument montrant qu'un texte inspiré ne peut pas reprendre un récit existant. Vers « refute » : la preuve que la version de la Genèse est la plus ancienne.
 - **Motif du juge 1 :** La dépendance envers les récits de Mésopotamie est très probable et ruine l'originalité de l'histoire. Mais « repris d'un mythe » n'entraîne pas « non inspiré », car reprendre un récit peut servir à lui faire dire autre chose.
 - **Motif du juge 2 :** Les parallèles rendent douteuse l’originalité de la trame du déluge. L’inspiration pourrait porter sur la transformation du récit, même si on ne peut la déceler par cette comparaison.
+- **Entendu dans :** [V-18 à 1:04:04](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3844s), [V-23 à 17:06](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=1026s)
+- **Textes traduits depuis un témoin ancien :** L-075 (Récit du déluge sumérien (ETCSL 1.7.4), segment D, lignes 1 à 6 : arrivée du déluge) ; L-077 (Gilgamesh, Enkidu et les Enfers (ETCSL 1.8.1.4, version A), lignes 1 à 13) ; L-079 (Instructions de Shuruppak (ETCSL 5.6.1), lignes 1 à 13). Voir [[Traductions_Passages]]
 - **Sources :** S-267, S-268, S-269
 
 ## O-108 Genèse 1 et Genèse 2 se contredisent
@@ -143,11 +154,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Vers « tient » : la preuve que l'auteur final voulait un ordre chronologique exact dans les deux chapitres. Vers « refute » : un argument de grammaire décisif pour « avait formé ».
 - **Motif du juge 1 :** L'ordre des événements diffère vraiment, donc la lecture comme compte rendu exact est touchée. L'inspiration du livre ne l'est pas forcément, car celui qui a réuni les deux récits a gardé la différence sans chercher à la cacher.
 - **Motif du juge 2 :** L’ordre apparent des événements complique une chronologie commune. La juxtaposition de récits aux visées différentes reste compatible avec une inspiration qui ne garantirait pas cette chronologie.
+- **Textes traduits depuis un témoin ancien :** L-004 (Genèse 2,19). Voir [[Traductions_Passages]]
 - **Sources :** S-269, S-279
 
 ## O-109 Les langues ne viennent pas de la tour de Babel
 
-**Verdict :** Juges en désaccord (juge 1, Claude : tient ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : tient ; juge 2, Codex : affaibli)
 
 - **Vise :** La lecture littérale de Genèse 11 comme origine de toutes les langues
 - **L'objection** (Linguistes et historiens de l'écriture ; objection courante en ligne) : Selon Genèse 11, toute la terre parlait une seule langue jusqu'à ce que Dieu la brouille à Babel. Or l'écriture apparaît en Mésopotamie et en Égypte vers 3400 à 3200 av. J.-C., et les textes des siècles suivants notent des langues différentes, dont le sumérien, sans parenté connue. Ces débuts se placent environ mille ans avant la date que donnent les généalogies hébraïques. Les langues du monde ne sortent donc pas d'un événement unique à Babel.
@@ -157,6 +169,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Des langues sans parenté connue sont attestées bien avant la date tirée des généalogies, et la linguistique ne trouve aucun événement unique de ce genre. La lecture symbolique abandonne la cible.
 - **Motif du juge 2 :** La diversité linguistique ancienne contredit une Babel tardive. Les dates des généalogies et des premiers écrits ne suffisent pas à exclure tout événement plus ancien.
 - **Sources :** S-283, S-269, S-270
+
+### O-109, version 2 (lot R-01)
+
+**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'indice des premières tablettes est remplacé par un plus solide : les matériaux du récit et le peuplement ancien de la Terre.
+- **Réponse, version 2 :** Contre une tour de Babel datée par la Bible hébraïque, l'argument est solide : des tablettes d'Ebla, vers 2500 à 2250 avant notre ère, notent déjà deux langues très différentes. Mais il prouve moins que sa dernière phrase. Tout repose sur la date. Or les manuscrits ne sont pas d'accord : entre le Déluge et Abraham, le texte grec compte près de huit siècles de plus que l'hébreu. Et des langues « sans parenté connue » peuvent avoir une parenté trop ancienne pour être vue : cette ignorance ne prouve pas des origines séparées. L'argument écarte donc une Babel tardive, pas toute origine commune des langues. Pour la lecture littérale courante, cela suffit.
+- **Réplique, version 2 :** Reculer la date ne marche pas, car ce ne sont pas les généalogies qui datent la scène, ce sont ses matériaux. Briques cuites, bitume comme mortier et haute tour vont ensemble en Mésopotamie vers 3500 av. J.-C., pas des dizaines de milliers d'années plus tôt. Paul Seely, chercheur chrétien, publié dans une revue de théologie protestante, en conclut lui-même que l'événement arrive trop tard pour être l'origine de toutes les langues. Limiter « toute la terre » à une région, ou lire le récit comme une leçon sur l'orgueil, est possible. Mais dans les deux cas on ne soutient plus que les langues du monde viennent de Babel : c'est tout ce que l'objection affirme.
+- **Attaque tentée :** Pas d'erreur décisive contre la lecture littérale datée par les généalogies hébraïques. Mais la conclusion générale (« pas d'événement unique ») dépend de cette date, et « sans parenté connue » ne veut pas dire « sans parenté ». (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** Genèse 11 situe la scène dans une ville de Babylonie, avec briques cuites, bitume et haute tour. L'archéologie ne connaît pas cet ensemble avant 3500 av. J.-C. environ. Or, à cette date, des humains vivaient déjà depuis des millénaires en Australie, en Europe et en Amérique, et parlaient des langues différentes. Un événement à Babel arrive donc trop tard pour être l'origine de toutes les langues.
+- **Faits contrôlés :** Du Déluge à la naissance d'Abraham, en additionnant les âges des pères, on obtient 292 ans dans le texte hébreu, 942 dans le samaritain et 1 072 dans le grec. [exact] ; Si l'on prend Genèse 11 comme le compte rendu exact d'un événement, conclut Paul Seely, l'archéologie le place trop tard pour qu'il soit l'origine de toutes les langues. Il propose d'y voir une parole de Dieu adaptée aux idées de l'époque (l'« accommodation » de Calvin). [exact] ; Selon Seely, la ziggourat, la ville, la brique cuite et le bitume indiquent que la tour ne remonte pas avant 3500 av. J.-C. environ ; or, à cette date, les humains étaient dispersés sur toute la terre depuis des millénaires et parlaient déjà beaucoup de langues. [exact]
+- **Motif de Claude :** Des langues très différentes sont écrites avant la date biblique de Babel, et reculer cette date se heurte aux briques cuites et au bitume du récit, propres à la Mésopotamie tardive. Une origine commune très ancienne des langues reste possible, mais ce ne serait plus la Babel de la lecture littérale.
+- **Motif de Codex :** Les textes en plusieurs langues écartent la date tardive tirée des généalogies hébraïques. Pour écarter aussi une tour vers 3500 avant notre ère, il faudrait montrer que plusieurs langues existaient déjà à cette date, ce que les exemples fournis ne font pas.
+- **Sources ajoutées :** S-270, S-3008, S-3009
 
 ## O-110 Personne n'a vécu 900 ans
 
@@ -186,7 +212,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-112 Moïse n'a pas écrit les cinq premiers livres
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'attribution à Moïse de tout le Pentateuque
 - **L'objection** (Ibn Ezra à mots couverts (XIIe siècle), Spinoza (1670), Wellhausen (1878)) : La tradition attribue à Moïse tout le Pentateuque, les cinq premiers livres de la Bible. Or Deutéronome 34 raconte sa mort, et dit que personne ne connaît sa tombe « jusqu'à ce jour ». Genèse 36.31 parle du temps « avant qu'un roi règne sur Israël », ce qui suppose des rois déjà connus. Genèse 12.6 dit que les Cananéens étaient « alors » dans le pays, comme une chose passée. Le texte a donc été écrit bien après lui.
@@ -194,12 +220,14 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** C'est accepter l'objection : l'attribution traditionnelle est abandonnée. Un « noyau de Moïse » reste une hypothèse, sans manuscrit pour l'appuyer. Pour des chrétiens, une gêne demeure, car dans l'Évangile Jésus dit que Moïse « a écrit » à son sujet (Jean 5.46).
 - **Ce qui changerait le verdict :** Un manuscrit du Pentateuque, ou une longue citation, daté d'avant l'époque des rois.
 - **Motif du juge 1 :** Le récit de sa mort et les phrases écrites après coup montrent que Moïse n'a pas tout écrit, et la réponse l'accepte. Un noyau ancien reste possible, mais ce n'est plus la cible.
-- **Motif du juge 2 :** Le récit de sa mort et les indices d'une époque plus tardive montrent que Moïse n'a pas écrit tout le Pentateuque. La réponse d'un noyau ancien complété accorde ce point.
+- **Motif du juge 2 :** Le narrateur qui évoque la tombe de Moïse inconnue « jusqu’à ce jour » se place après sa mort. Admettre qu’un scribe a ajouté cette seule notice suffit à renoncer à l’attribution intégrale, quelle que soit la part ancienne du texte.
+- **Ancien avis d'un second Claude, remplacé par Codex :** tient. Le récit de sa mort et les indices d'une époque plus tardive montrent que Moïse n'a pas écrit tout le Pentateuque. La réponse d'un noyau ancien complété accorde ce point.
+- **Affirmations remontées à leur origine :** F-16 (L'Exode a laissé, ou non, des traces archéologiques). Voir [[Corpus_Affirmations]]
 - **Sources :** S-273, S-279
 
 ## O-113 Yahvé était d'abord un dieu parmi d'autres, avec une épouse
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Le monothéisme (un seul Dieu) comme révélation reçue dès l'origine d'Israël
 - **L'objection** (William Dever et Mark S. Smith pour le dossier historique ; version populaire très courante en ligne) : Des inscriptions hébraïques des IXe et VIIIe siècles av. J.-C., à Kuntillet Ajrud, bénissent par Yahvé et par « Ashéra », nom d'une déesse. Dans Deutéronome 32.8, un manuscrit de Qumrân dit que le Très-Haut partagea les nations selon le nombre des « fils de Dieu » ; le texte hébreu courant porte « fils d'Israël ». Le Psaume 82 montre Dieu jugeant au milieu des dieux. Le Dieu unique serait donc le produit d'une lente évolution humaine, pas d'une révélation.
@@ -208,7 +236,24 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un texte ancien, daté sans discussion, montrant soit un culte officiel de Yahvé avec une épouse, soit un monothéisme clair avant l'époque des rois.
 - **Motif du juge 1 :** Les inscriptions et Deutéronome 32 s'accordent avec une évolution à partir de plusieurs dieux. Ils s'accordent aussi avec un culte mêlé que les prophètes condamnaient, et les données ne suffisent pas à départager les deux lectures.
 - **Motif du juge 2 :** La diversité des cultes anciens rend plausible une évolution du monothéisme. Les inscriptions ne permettent pas de départager une pratique originelle et un abandon précoce d’une révélation.
+- **Entendu dans :** [V-12 à 38:56](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=2336s)
+- **Textes traduits depuis un témoin ancien :** L-006 (Exode 20,2-6 et 20,13-17) ; L-009 (Deutéronome 32,8-9). Voir [[Traductions_Passages]]
 - **Sources :** S-274, S-275, S-269
+
+### O-113, version 2 (lot R-03)
+
+**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque sépare l'histoire d'une croyance et sa vérité : « pas d'une révélation » ne suit pas. La défense ajoute la collecte d'Éléphantine et limite la conclusion à un Dieu unique connu dès l'origine.
+- **Argument corrigé :** Des inscriptions hébraïques des IXe et VIIIe siècles av. J.-C., à Kuntillet Ajrud, bénissent par Yahvé et par « son Ashéra », une déesse ou l'objet sacré qui porte son nom. Dans Deutéronome 32.8, un manuscrit de Qumrân dit que le Très-Haut partagea les nations selon le nombre des « fils de Dieu » ; le texte hébreu courant porte « fils d'Israël ». Le Psaume 82 montre Dieu jugeant au milieu des dieux. Le Dieu unique serait donc le produit d'une lente évolution humaine, pas d'une révélation.
+- **Réponse, version 2 :** Les faits cités sont sérieux : les inscriptions de Kuntillet Ajrud existent, et « fils de Dieu » se lit bien dans un manuscrit de Qumrân. L'erreur est dans le dernier pas. Une histoire lente montre comment une idée est venue, pas si elle est vraie, ni si Dieu y a eu part. Mark Smith, cité ici comme appui, décrit cette même évolution ; selon un recenseur, il se range pourtant du côté des croyants critiques. De plus, les inscriptions disent ce que des gens pratiquaient. La Bible le dit aussi, puisqu'elle dénonce le culte d'Ashéra. Elles ne disent pas ce que tous croyaient. L'argument touche donc une thèse précise, celle d'un monothéisme clair et complet dès le début d'Israël. Il ne touche pas une révélation progressive, et il ne peut pas conclure « pas d'une révélation ».
+- **Réplique, version 2 :** L'explication par l'infidélité suppose qu'une règle claire existait déjà et qu'on la violait. Or à Éléphantine, on ne voit pas des coupables qui se cachent : une liste tenue avec soin nomme plus de cent donateurs de la garnison juive, puis partage l'argent entre YHW, Eshembéthel et Anatbéthel, trois dieux, ou trois aspects d'un seul selon certains. Le Temple de Jérusalem lui-même a abrité une idole d'Ashéra, selon la Bible. Et le vieux poème de Deutéronome 32 a été changé : là où un rouleau de Qumrân lit « fils de Dieu », le texte courant lit « fils d'Israël ». On retouche rarement un texte qui ne gêne personne. L'argument ne prouve pas que Dieu n'existe pas ; il touche l'idée d'un Dieu unique connu dès l'origine d'Israël.
+- **Attaque tentée :** La conclusion « pas d'une révélation » ne suit pas : montrer qu'une croyance s'est formée lentement ne dit pas si Dieu y est pour quelque chose. Seule la version « reçue en une fois dès l'origine » est touchée. (type : logique, force : forte)
+- **Défense tentée :** Les traces les plus anciennes montrent Yahvé au milieu d'autres êtres divins : bénédictions par Yahvé et « son Ashéra », nations partagées selon les « fils de Dieu », idole d'Ashéra dans le Temple. Vers 400 av. J.-C. encore, la garnison juive d'Éléphantine partage une collecte entre YHW et deux autres divinités. Le monothéisme strict est donc l'aboutissement d'une histoire, pas un point de départ connu de tout Israël.
+- **Faits contrôlés :** Smith termine The Memoirs of God par une postface où il parle un peu de sa foi et de l'inspiration ; le recenseur y voit un « critique croyant ». Source de seconde main : une recension. [exact] ; Vers 400 av. J.-C., une liste de la garnison judéenne d'Éléphantine répartit 31 karsh et 8 sicles : 12 karsh et 6 sicles pour YHW, 7 karsh pour Eshembéthel, 12 karsh pour Anatbéthel (il manque 2 sicles au compte). L'en-tête, lui, dit que l'argent est donné « à YHW le dieu » (ליהו אלהא) seulement ; l'éditeur juge le sens de ce mélange incertain. [exact] ; La portée d'Éléphantine est discutée. Pour Anatbéthel et Eshembéthel, les dieux de la liste : autres dieux adorés à côté de Yahvé, ou simples aspects de Yahvé. Le choix « épouse ou aspect de Yahvé » porte sur Anat-Yahu, nommée dans un autre papyrus (AP 44). [imprécis]
+- **Motif de Claude :** Les inscriptions et la variante de Deutéronome 32.8 pèsent contre un monothéisme clair dès l'origine. Mais une évolution lente n'exclut pas une révélation, et une pratique attestée ne dit pas ce que tous tenaient pour la règle.
+- **Motif de Codex :** Les dons publics et la présence d’une idole au Temple rendent plausible que la règle du Dieu unique se soit imposée tardivement. Pour y voir des écarts à une révélation déjà reçue, il faut établir l’ancienneté de cette règle, que les témoignages sur les cultes ne permettent pas de dater.
+- **Sources ajoutées :** S-3044, S-3045, S-3046
 
 ## O-114 Le livre de Daniel a été écrit après les événements qu'il « prédit »
 
@@ -221,11 +266,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un manuscrit de Daniel 11 daté avec certitude d'avant 167. Une copie de Qumrân (4Q114) donne au carbone 14 deux plages, 355-285 et 230-160 av. J.-C. : si la première se confirmait, le verdict changerait.
 - **Motif du juge 1 :** L'exactitude jusqu'à Antiochus IV puis l'erreur sur sa fin s'expliquent très bien par une rédaction vers 167-164. Repousser la suite à un avenir lointain est une réponse sans appui dans le texte, et accepter la date tardive abandonne la cible.
 - **Motif du juge 2 :** La rupture de précision au moment de la mort d’Antiochus favorise une rédaction des visions pendant la crise. Le changement de personnage proposé à cet endroit manque d’indice indépendant.
+- **Textes traduits depuis un témoin ancien :** L-016 (Daniel 9,24-27). Voir [[Traductions_Passages]]
 - **Sources :** S-277, S-276, S-269, S-050
 
 ## O-115 La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, autre Claude : tient)
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La prophétie biblique comme prédiction toujours exacte, utilisée comme preuve de Dieu
 - **L'objection** (Abraham Kuenen (1875) ; Kris Udd (2005) reconnaît l'échec dans une revue évangélique) : Ézéchiel 26 annonce, au nom de Dieu, que le roi Nabuchodonosor entrera dans Tyr, la rasera, et qu'elle ne sera plus jamais rebâtie. Le siège dura treize ans, mais l'île ne fut pas détruite : elle garda des rois et un commerce. Ézéchiel 29.18 l'admet : l'armée n'a reçu « aucun salaire » de Tyr. Or Deutéronome 18.22 dit qu'une parole qui ne se réalise pas ne vient pas de Dieu.
@@ -233,12 +279,13 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Udd écarte lui-même les deux premières : le texte désigne Nabuchodonosor, Alexandre a laissé la plus grande partie de la ville debout, et rien n'indique que Tyr se soit repentie. Il conclut que Dieu peut modifier ses plans. Mais une annonce qui peut changer sans avertir ne peut plus servir de preuve.
 - **Ce qui changerait le verdict :** Un document montrant que Nabuchodonosor a pris et détruit l'île de Tyr.
 - **Motif du juge 1 :** Le texte vise Nabuchodonosor et une ruine définitive, qui n'a pas eu lieu, et Ézéchiel 29.18 le laisse voir. Les réponses par Alexandre ou par une condition cachée ne sauvent pas l'idée d'une prédiction toujours exacte.
-- **Motif du juge 2 :** Le texte annonce la ruine de Tyr par Nabuchodonosor, et Ézéchiel 29.18 reconnaît que le siège n'a pas payé. Les réponses (Alexandre, annonce conditionnelle) s'éloignent du texte ou renoncent à la prédiction toujours exacte.
+- **Motif du juge 2 :** La survie de Tyr après le siège contredit la lecture qui promet sa destruction définitive par le roi nommé. Invoquer Alexandre ou un changement de plan sans condition annoncée ne rétablit pas l’exactitude prédictive revendiquée.
+- **Ancien avis d'un second Claude, remplacé par Codex :** tient. Le texte annonce la ruine de Tyr par Nabuchodonosor, et Ézéchiel 29.18 reconnaît que le siège n'a pas payé. Les réponses (Alexandre, annonce conditionnelle) s'éloignent du texte ou renoncent à la prédiction toujours exacte.
 - **Sources :** S-278, S-269
 
 ## O-116 Le livre d'Isaïe a plusieurs auteurs, et Cyrus n'était pas prédit
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** L'inspiration du livre d'Isaïe, et l'annonce de Cyrus longtemps à l'avance
 - **L'objection** (Döderlein et Eichhorn (XVIIIe siècle), Bernhard Duhm (1892)) : Le prophète Isaïe a vécu au VIIIe siècle av. J.-C. Mais les chapitres 40 à 55 parlent à des exilés à Babylone, plus de cent cinquante ans après, et nomment le roi perse Cyrus (Isaïe 44.28 et 45.1). Les chapitres 56 à 66 supposent le retour d'exil. Le livre a donc plusieurs auteurs, et la célèbre prédiction de Cyrus a été écrite de son vivant.
@@ -246,7 +293,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Si l'auteur est contemporain de Cyrus, il n'y a plus de prédiction à montrer. L'argument ne vient d'ailleurs pas seulement du nom : ces chapitres ne disent pas que Jérusalem sera détruite, ils parlent de ses ruines comme d'un fait présent. Et le livre ne signale nulle part le changement d'auteur, ce qui a trompé ses lecteurs pendant des siècles.
 - **Ce qui changerait le verdict :** Vers « refute » : un manuscrit contenant Isaïe 45 daté d'avant 600 av. J.-C. Vers « tient » : un argument montrant qu'un recueil à plusieurs mains ne peut pas être inspiré.
 - **Motif du juge 1 :** L'argument est très fort contre l'annonce de Cyrus longtemps à l'avance, car ces chapitres supposent déjà l'exil et les ruines. Mais il n'atteint pas l'autre moitié de la cible : un livre à plusieurs mains peut être tenu pour inspiré.
-- **Motif du juge 2 :** La pluralité d'auteurs est très bien établie et retire à l'annonce de Cyrus sa valeur de prédiction. Mais elle ne touche pas l'autre moitié de la cible : un livre à plusieurs mains peut être tenu pour inspiré.
+- **Motif du juge 2 :** Les ruines de Jérusalem présentées comme actuelles donnent une raison de dater les passages sur Cyrus de l’exil et fragilisent la prédiction lointaine. La rédaction en plusieurs étapes reste compatible avec l’inspiration du recueil.
+- **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. La pluralité d'auteurs est très bien établie et retire à l'annonce de Cyrus sa valeur de prédiction. Mais elle ne touche pas l'autre moitié de la cible : un livre à plusieurs mains peut être tenu pour inspiré.
 - **Sources :** S-276, S-265, S-269
 
 ## O-117 « La vierge concevra » est une erreur de traduction
@@ -260,6 +308,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Vers « refute » : la preuve qu'« almah » voulait dire « vierge » au sens strict. Vers « tient » : la preuve que la croyance est née de ce verset grec.
 - **Motif du juge 1 :** Le contexte d'Achaz ruine bien la prédiction directe. Mais Matthieu suit la traduction grecque des Juifs, et Luc raconte la conception virginale sans citer ce verset : la croyance ne repose donc pas seulement sur un mot mal traduit.
 - **Motif du juge 2 :** Le délai indiqué à Achaz compromet la prédiction directe de Jésus. La traduction grecque antérieure et le récit de Luc empêchent toutefois de réduire la croyance entière à une erreur de Matthieu.
+- **Textes traduits depuis un témoin ancien :** L-019 (Matthieu 1,23) ; L-013 (Isaïe 7,14). Voir [[Traductions_Passages]]
 - **Sources :** S-269, S-276
 
 ## O-118 Jonas et Esther sont des romans, pas de l'histoire
@@ -299,6 +348,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un argument moral, admis au-delà des croyants, montrant qu'un être parfaitement bon peut ordonner cela. Renoncer à attribuer ces ordres à Dieu protège sa bonté, mais change la cible.
 - **Motif du juge 1 :** La cible est un Dieu parfaitement bon qui aurait vraiment donné ces ordres : dire que rien n'a eu lieu ou que c'est symbolique l'abandonne. L'idée d'un jugement n'explique pas la mise à mort de nourrissons, sauf à changer le sens du mot « bon ».
 - **Motif du juge 2 :** Si l’ordre de tuer les nourrissons a réellement été donné, les crimes des adultes ne justifient pas de les viser. L’interprétation figurée écarte cette hypothèse au lieu de la défendre.
+- **Entendu dans :** [V-09 à 44:32](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2672s), [V-09 à 1:01:00](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3660s)
+- **Textes traduits depuis un témoin ancien :** L-006 (Exode 20,2-6 et 20,13-17) ; L-012 (1 Samuel 15,3) ; L-057 (Bhagavad-Gita 2, 19-20) ; L-060 (Bhagavad-Gita 11, 32). Voir [[Traductions_Passages]]
 - **Sources :** S-269, S-279, S-280, S-260
 
 ## O-121 La loi de Moïse autorise l'esclavage
@@ -312,6 +363,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** La preuve que ces versets ne parlent pas de propriété sur des personnes. Dire que la loi était provisoire change la cible, pas le verdict.
 - **Motif du juge 1 :** Le texte permet d'acheter des étrangers, de les garder à vie et de les léguer. Dire que Dieu tolérait un mal de l'époque revient à admettre que cette loi n'est pas la norme morale parfaite.
 - **Motif du juge 2 :** Les protections accordées aux esclaves laissent intact le droit de transmettre des personnes en héritage. Justifier cette permission comme concession historique abandonne sa valeur de norme morale parfaite.
+- **Entendu dans :** [V-09 à 35:41](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2141s), [V-09 à 45:54](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2754s), [V-24 à 31:30](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=1890s), [V-24 à 35:39](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=2139s), [V-24 à 50:15](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=3015s), [V-24 à 58:06](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=3486s)
+- **Textes traduits depuis un témoin ancien :** L-006 (Exode 20,2-6 et 20,13-17) ; L-007 (Exode 21,20-21) ; L-008 (Lévitique 25,44-46). Voir [[Traductions_Passages]]
 - **Sources :** S-280, S-269
 
 ## O-122 Dieu fait lapider un homme qui ramasse du bois
@@ -325,6 +378,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Vers « affaibli » : de bons arguments montrant que le récit de Nombres 15 est une mise en garde inventée. Vers « tient » : un accord sur le fait qu'aucune pédagogie divine ne peut passer par de telles peines.
 - **Motif du juge 1 :** Le texte attribue l'ordre à Dieu lui-même, et la peine est sans proportion avec la faute. Les réponses (adoucissements tardifs, loi dépassée) reviennent à ne plus faire d'un Dieu parfaitement juste l'auteur direct de cette peine.
 - **Motif du juge 2 :** Les garanties de procédure et les restrictions ultérieures ne justifient pas la peine elle-même. Le récit du bois impose encore d’expliquer en quoi la mort serait proportionnée à cette faute.
+- **Entendu dans :** [V-24 à 31:30](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=1890s), [V-24 à 36:42](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=2202s)
 - **Sources :** S-282, S-279, S-269
 
 ## O-123 Dieu demande ou accepte des sacrifices humains (Isaac, la fille de Jephté)
@@ -338,11 +392,13 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Vers « tient » : la preuve que la religion officielle d'Israël a prescrit ces sacrifices. Vers « refute » : une condamnation claire de Jephté, et une lecture d'Abraham où Dieu ne demande rien.
 - **Motif du juge 1 :** Dans le cas de Jephté, Dieu ne demande rien, et le récit d'Abraham s'arrête avant le sacrifice, avec ailleurs des condamnations nettes. Restent l'ordre donné et loué en Genèse 22, et des textes gênants comme Exode 22.29 et Ézéchiel 20.25-26.
 - **Motif du juge 2 :** L’ordre initial à Abraham reste moralement difficile malgré le dénouement. En revanche, la victoire de Jephté et le silence du narrateur ne suffisent pas à faire de son vœu une exigence divine.
+- **Entendu dans :** [V-09 à 44:12](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2652s)
+- **Textes traduits depuis un témoin ancien :** L-011 (Juges 11,30-31). Voir [[Traductions_Passages]]
 - **Sources :** S-269, S-279
 
 ## O-124 Le soleil ne s'est pas arrêté pour Josué
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** La lecture littérale de ce miracle et, par là, la fiabilité de la Bible
 - **L'objection** (Débat célèbre depuis l'affaire Galilée (XVIIe siècle) ; objection courante en ligne) : Josué 10.13 dit que le soleil s'arrêta au milieu du ciel pendant presque un jour entier. Cela suppose que le soleil tourne autour de la Terre. En réalité, il faudrait stopper la rotation de la planète, avec des effets catastrophiques partout. Le récit est donc un mythe, et la Bible se trompe sur le ciel.
@@ -350,12 +406,14 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Le verset 14 prend le récit au sérieux : « il n'y a pas eu de jour comme celui-là ». L'éclipse est choisie après coup : un autre auteur compte 26 grandes éclipses dans la région entre 1300 et 1000 av. J.-C., et en préfère une autre. Une éclipse coupe la lumière, alors que le texte allonge le jour. Et un miracle qui aurait bouleversé la planète entière sans laisser de trace demande de très bonnes preuves.
 - **Ce qui changerait le verdict :** Vers « tient » : la preuve que l'auteur voulait décrire un arrêt réel du soleil, et rien d'autre. Vers « refute » : un texte ancien indépendant décrivant le même phénomène, au même moment.
 - **Motif du juge 1 :** Dire que le soleil s'arrête décrit ce qu'on voit et ne prouve pas une erreur d'astronomie, et le passage cite un poème. Reste debout la version modeste : un arrêt réel du soleil pendant un jour n'est appuyé par aucune trace, et l'éclipse colle mal au verset 14.
-- **Motif du juge 2 :** Décrire le soleil tel qu'on le voit n'est pas enseigner une théorie, et si Dieu existe un miracle ne peut pas être exclu d'avance : « donc c'est un mythe » va trop loin. Reste que la lecture littérale demande un bouleversement planétaire dont on n'a aucune trace, et que l'éclipse colle mal au verset 14.
+- **Motif du juge 2 :** Décrire le Soleil qui s’arrête dans le ciel n’engage pas l’auteur à soutenir qu’il tourne autour de la Terre. La difficulté physique demeure pour une lecture qui suppose l’arrêt réel de la rotation terrestre, et une éclipse explique mal un jour prolongé.
+- **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Décrire le soleil tel qu'on le voit n'est pas enseigner une théorie, et si Dieu existe un miracle ne peut pas être exclu d'avance : « donc c'est un mythe » va trop loin. Reste que la lecture littérale demande un bouleversement planétaire dont on n'a aucune trace, et que l'éclipse colle mal au verset 14.
+- **Textes traduits depuis un témoin ancien :** L-010 (Josué 10,12-13). Voir [[Traductions_Passages]]
 - **Sources :** S-269, S-123, S-112
 
 ## O-125 La Bible décrit un ciel solide et un lièvre qui rumine
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, autre Claude : affaibli)
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** L'inspiration divine de la Bible, au nom de ses erreurs scientifiques
 - **L'objection** (Critiques de la Bible depuis le XVIIIe siècle ; objection très courante en ligne (« la Bible dit que la Terre est plate »)) : Genèse 1 parle d'un « firmament », une voûte solide qui retient des eaux au-dessus du ciel. L'univers biblique ressemble à celui des peuples voisins, avec une terre posée sous cette voûte. Lévitique 11 dit que le lièvre rumine, ce qui est faux, et range la chauve-souris parmi les oiseaux. Le créateur de l'univers n'aurait pas inspiré un livre qui se trompe ainsi sur sa création.
@@ -363,7 +421,11 @@ tags: [recherche, dieu, dossier, contre]
 - **Réplique :** Le lièvre n'est pas un ruminant, et « remâcher » n'est pas « avaler ses crottes ». Seely montre surtout que la voûte solide n'était pas une façon de parler : on y croyait. Il faut donc une règle claire pour séparer ce que la Bible enseigne de ce qu'elle suppose à tort. Sans elle, on risque de dire « ce n'était pas le sujet » chaque fois qu'elle se trompe. L'idée d'une Bible exacte en science, elle, ne tient plus.
 - **Ce qui changerait le verdict :** Vers « tient » : un argument montrant que Dieu ne peut inspirer qu'un texte sans erreur dans tous les domaines. Vers « refute » : la preuve que ces mots hébreux n'avaient pas ce sens.
 - **Motif du juge 1 :** L'argument est bon contre une Bible exacte en science. Il n'atteint pas l'inspiration elle-même si Dieu parle à travers les idées d'une époque, même si les croyants doivent alors dire comment ils trient.
-- **Motif du juge 2 :** Les erreurs relevées sont réelles et ruinent l'idée d'une Bible exacte en science. Elles ne suffisent pas contre l'inspiration en général, car beaucoup de croyants admettent un message donné avec les idées fausses de l'époque.
+- **Motif du juge 2 :** Même si la voûte solide exprime une erreur réellement partagée par les auteurs, elle ne contredit l’inspiration que si celle-ci garantit aussi l’exactitude des idées sur la nature que le texte reprend.
+- **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Les erreurs relevées sont réelles et ruinent l'idée d'une Bible exacte en science. Elles ne suffisent pas contre l'inspiration en général, car beaucoup de croyants admettent un message donné avec les idées fausses de l'époque.
+- **Entendu dans :** [V-12 à 32:37](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=1957s), [V-18 à 27:36](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1656s), [V-18 à 27:57](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1677s), [V-18 à 50:56](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3056s), [V-18 à 1:05:27](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3927s), [V-23 à 15:01](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=901s)
+- **Textes traduits depuis un témoin ancien :** L-002 (Genèse 1,6-8) ; L-018 (Lévitique 11,5-6) ; L-077 (Gilgamesh, Enkidu et les Enfers (ETCSL 1.8.1.4, version A), lignes 1 à 13). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-13 (Le Coran contient un savoir impossible au VIIe siècle). Voir [[Corpus_Affirmations]]
 - **Sources :** S-281, S-284, S-269, S-279
 
 ## Liens du coffre

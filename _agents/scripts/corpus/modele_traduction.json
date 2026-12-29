@@ -1,0 +1,21 @@
+{
+ "groupe": "hebreu | grec | arabe | sanskrit | avestique | pali | sumerien | henoch",
+ "traducteur": "modèle exact",
+ "passages": [{
+  "id": "L-005", "reference": "Exode 3,14", "tradition": "judaïsme, christianisme", "langue": "hébreu",
+  "statut": "traduit | partiel | absent",
+  "temoin": { "nom": "manuscrit ou édition vraiment utilisé", "type": "manuscrit | temoin_complet | edition", "date": "…", "methode_date": "écriture, carbone 14 du support, colophon…", "acces": "https://… page de la transcription ou de l'image ouverte", "lu": "ce qui est vraiment lisible", "restitue": "ce qui est complété, ou « rien »" },
+  "texte": "texte dans son écriture, [ ] autour de ce qui est restitué",
+  "translitteration": "…",
+  "edition": { "nom": "texte de référence comparé", "difference": "différences avec le témoin, ou « aucune qui change le sens »" },
+  "variantes": [{ "temoin": "…", "lecture": "…", "effet": "ce que cela change", "sources": [] }],
+  "mots": [{ "forme": "…", "base": "…", "analyse": "…", "sens": "…" }],
+  "litterale": "traduction mot à mot lisible", "lisible": "traduction en français simple",
+  "choix": [{ "mot": "…", "sens_possibles": "…", "retenu": "…", "raison": "…" }],
+  "comparaison": { "traduction": "traduction publiée comparée, auteur, année", "constat": "accord | nuance | divergence", "note": "…" },
+  "confiance": "elevee | moyenne | faible", "raison_confiance": "…",
+  "entrees": ["O-101"], "effet": "ce que cela change pour l'argument, dans un sens comme dans l'autre ; « aucun argument du dossier » sinon",
+  "sources": ["cle-source"]
+ }],
+ "sources": [{ "cle": "cle-source", "reference": "…", "domaine": "…", "statut": "verifie | a_verifier", "url": "https://…", "controle": "2026-12-28, CLAUDE, ce qui a été lu" }]
+}

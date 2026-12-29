@@ -1,0 +1,63 @@
+{
+ "id": "C-10",
+ "titre": "Littérature sumérienne",
+ "tradition": "Mésopotamie ancienne",
+ "role": "mixte",
+ "langue": "sumérien (translittération) ; traduction anglaise",
+ "edition": "Electronic Text Corpus of Sumerian Literature (ETCSL), édition révisée, Oxford, 1998-2006 ; J. A. Black, G. Cunningham, J. Ebeling, E. Flückiger-Hawker, E. Robson, J. Taylor, G. Zólyomi. Archive déposée à l’Oxford Text Archive, n° 2518, octobre 2006",
+ "adresse": "https://etcsl.orinst.ox.ac.uk/",
+ "licence": {
+  "nom": "Creative Commons Attribution - Pas d’utilisation commerciale - Partage dans les mêmes conditions 3.0 (CC BY-NC-SA 3.0)",
+  "url": "https://web.archive.org/web/20190115024629/http://ota.ox.ac.uk/desc/2518",
+  "publiable": "non_commercial",
+  "controle": "2026-12-28, CLAUDE, notice de l’Oxford Text Archive : « Distributed by the University of Oxford under a Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License ». Même mention dans l’en-tête du fichier 2518.xml de l’archive. Le site ETCSL lui-même porte un copyright et demande une autorisation pour citer : c’est donc l’archive, et non le site, qui sert de base."
+ },
+ "statut": "complet",
+ "fichiers": 786,
+ "comptes": [
+  {
+   "unite": "compositions en translittération sumérienne",
+   "attendu": 394,
+   "trouve": 394,
+   "explication": null
+  },
+  {
+   "unite": "compositions avec traduction anglaise",
+   "attendu": 394,
+   "trouve": 381,
+   "explication": "Les 13 compositions sans traduction sont les catalogues anciens (n° 0.1.1 à 0.2.13) : des listes de titres, que le projet n’a pas traduites."
+  },
+  {
+   "unite": "compositions sans traduction",
+   "attendu": null,
+   "trouve": 13,
+   "explication": null
+  },
+  {
+   "unite": "lignes de texte sumérien",
+   "attendu": null,
+   "trouve": 36511,
+   "explication": null
+  }
+ ],
+ "date_composition": {
+  "historiens": "Tablettes du corpus : environ 2100 à 1700 av. J.-C. ; la plupart sont du XVIIIe siècle av. J.-C. et beaucoup viennent de Nippur. Quelques œuvres sont déjà connues à la fin du Dynastique archaïque, avant environ 2350 av. J.-C. (Instructions de Shuruppak, Hymne de Kesh). On ne sait pas toujours quand une œuvre a été composée la première fois, ni quelle part vient de l’oral.",
+  "tradition": "Aucune date donnée par une tradition encore vivante. Les textes eux-mêmes se placent très loin dans le temps : les Instructions de Shuruppak commencent par « en ces jours lointains » (n° 5.6.1), et les Hymnes des temples sont attribués à la prêtresse Enheduana, fille de Sargon (n° 4.80.1).",
+  "sources": [
+   "S-441",
+   "S-442",
+   "S-268"
+  ]
+ },
+ "plus_ancien_manuscrit": {
+  "texte": "Dans ce corpus : la Construction du temple de Ningirsu (n° 2.1.7), écrite sur deux cylindres d’argile, entre l’époque de Sargon et la troisième dynastie d’Ur, soit vers 2150 av. J.-C. ou peu après, d’après les périodes données par l’ETCSL. Quelques tablettes peuvent dater d’Ur III (avant environ 2000 av. J.-C.). La grande masse est du XVIIIe siècle av. J.-C. La page ne dit pas comment chaque tablette est datée. Le texte lu ici est un texte composite : les éditeurs l’ont reconstruit à partir de plusieurs tablettes.",
+  "sources": [
+   "S-442"
+  ]
+ },
+ "dependances": "Le Récit du déluge sumérien (n° 1.7.4, héros Ziusudra), Atrahasis et Gilgamesh XI, écrits en akkadien, racontent un déluge proche de celui de la Genèse. Ces récits sont liés entre eux : la Genèse n’est pas un témoin séparé du même événement, et ces textes ne la confirment pas. Dans le corpus, plusieurs œuvres sont des copies d’école d’un même programme, et une même œuvre a souvent plusieurs tablettes : cela fait des copies, pas des témoins de plus. Les tablettes sont anciennes ; cela ne prouve pas que leurs récits soient vrais.",
+ "manques": "Pas de traduction française libre trouvée : la traduction du corpus est anglaise. Pas de signes cunéiformes, seulement la translittération. Incantations, la plupart des inscriptions royales et les rituels en emesal sont hors du corpus, d’après l’ETCSL. Le catalogue complet cite des œuvres non éditées. L’archive d’Oxford ne répondait pas le 2026-12-28 : le fichier vient d’une copie du 2019-01-15 sur la Wayback Machine, sans empreinte officielle pour la comparer.",
+ "autres_sources": [
+  "S-267"
+ ]
+}

@@ -1,0 +1,21 @@
+---
+import type { Argument } from '../lib/types';
+import { camps, liste as t, typo } from '../lib/textes/fr.pages';
+import Verdict from './Verdict.astro';
+
+interface Props {
+  a: Argument;
+  /** Niveau du titre selon l'endroit de la page. */
+  niveau?: 'h2' | 'h3' | 'h4' | 'p';
+}
+const { a, niveau: Titre = 'h3' } = Astro.props;
+---
+
+<li class="ligne" data-id={a.id}>
+  <Titre class="ligne-titre"><a href={`/arguments/${a.id}`}>{typo(a.titre)}</a></Titre>
+  <p class="ligne-cible"><span>{t.vise}</span> {typo(a.cible)}</p>
+  <p class="ligne-etat">
+    <Verdict verdict={a.verdict} />
+    <span class="ligne-camp">{camps[a.camp].court}</span>
+  </p>
+</li>
