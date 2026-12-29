@@ -23,7 +23,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-106 | Aucun déluge n'a recouvert la Terre, aucune arche n'a sauvé les animaux | Tient |
 | O-107 | Le déluge de la Bible est copié sur des mythes plus anciens | Affaibli |
 | O-108 | Genèse 1 et Genèse 2 se contredisent | Affaibli |
-| O-109 | Les langues ne viennent pas de la tour de Babel | Juges en désaccord |
+| O-109 | Les langues ne viennent pas de la tour de Babel | Juges en désaccord (version 2) |
 | O-110 | Personne n'a vécu 900 ans | Tient |
 | O-111 | Abraham ne pouvait pas avoir de chameaux | Affaibli |
 | O-112 | Moïse n'a pas écrit les cinq premiers livres | Tient |
@@ -159,7 +159,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-109 Les langues ne viennent pas de la tour de Babel
 
-**Verdict :** Juges en désaccord (juge 1, Claude : tient ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : tient ; juge 2, Codex : affaibli)
 
 - **Vise :** La lecture littérale de Genèse 11 comme origine de toutes les langues
 - **L'objection** (Linguistes et historiens de l'écriture ; objection courante en ligne) : Selon Genèse 11, toute la terre parlait une seule langue jusqu'à ce que Dieu la brouille à Babel. Or l'écriture apparaît en Mésopotamie et en Égypte vers 3400 à 3200 av. J.-C., et les textes des siècles suivants notent des langues différentes, dont le sumérien, sans parenté connue. Ces débuts se placent environ mille ans avant la date que donnent les généalogies hébraïques. Les langues du monde ne sortent donc pas d'un événement unique à Babel.
@@ -169,6 +169,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Des langues sans parenté connue sont attestées bien avant la date tirée des généalogies, et la linguistique ne trouve aucun événement unique de ce genre. La lecture symbolique abandonne la cible.
 - **Motif du juge 2 :** La diversité linguistique ancienne contredit une Babel tardive. Les dates des généalogies et des premiers écrits ne suffisent pas à exclure tout événement plus ancien.
 - **Sources :** S-283, S-269, S-270
+
+### O-109, version 2 (lot R-01)
+
+**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'indice des premières tablettes est remplacé par un plus solide : les matériaux du récit et le peuplement ancien de la Terre.
+- **Réponse, version 2 :** Contre une tour de Babel datée par la Bible hébraïque, l'argument est solide : des tablettes d'Ebla, vers 2500 à 2250 avant notre ère, notent déjà deux langues très différentes. Mais il prouve moins que sa dernière phrase. Tout repose sur la date. Or les manuscrits ne sont pas d'accord : entre le Déluge et Abraham, le texte grec compte près de huit siècles de plus que l'hébreu. Et des langues « sans parenté connue » peuvent avoir une parenté trop ancienne pour être vue : cette ignorance ne prouve pas des origines séparées. L'argument écarte donc une Babel tardive, pas toute origine commune des langues. Pour la lecture littérale courante, cela suffit.
+- **Réplique, version 2 :** Reculer la date ne marche pas, car ce ne sont pas les généalogies qui datent la scène, ce sont ses matériaux. Briques cuites, bitume comme mortier et haute tour vont ensemble en Mésopotamie vers 3500 av. J.-C., pas des dizaines de milliers d'années plus tôt. Paul Seely, chercheur chrétien, publié dans une revue de théologie protestante, en conclut lui-même que l'événement arrive trop tard pour être l'origine de toutes les langues. Limiter « toute la terre » à une région, ou lire le récit comme une leçon sur l'orgueil, est possible. Mais dans les deux cas on ne soutient plus que les langues du monde viennent de Babel : c'est tout ce que l'objection affirme.
+- **Attaque tentée :** Pas d'erreur décisive contre la lecture littérale datée par les généalogies hébraïques. Mais la conclusion générale (« pas d'événement unique ») dépend de cette date, et « sans parenté connue » ne veut pas dire « sans parenté ». (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** Genèse 11 situe la scène dans une ville de Babylonie, avec briques cuites, bitume et haute tour. L'archéologie ne connaît pas cet ensemble avant 3500 av. J.-C. environ. Or, à cette date, des humains vivaient déjà depuis des millénaires en Australie, en Europe et en Amérique, et parlaient des langues différentes. Un événement à Babel arrive donc trop tard pour être l'origine de toutes les langues.
+- **Faits contrôlés :** Du Déluge à la naissance d'Abraham, en additionnant les âges des pères, on obtient 292 ans dans le texte hébreu, 942 dans le samaritain et 1 072 dans le grec. [exact] ; Si l'on prend Genèse 11 comme le compte rendu exact d'un événement, conclut Paul Seely, l'archéologie le place trop tard pour qu'il soit l'origine de toutes les langues. Il propose d'y voir une parole de Dieu adaptée aux idées de l'époque (l'« accommodation » de Calvin). [exact] ; Selon Seely, la ziggourat, la ville, la brique cuite et le bitume indiquent que la tour ne remonte pas avant 3500 av. J.-C. environ ; or, à cette date, les humains étaient dispersés sur toute la terre depuis des millénaires et parlaient déjà beaucoup de langues. [exact]
+- **Motif de Claude :** Des langues très différentes sont écrites avant la date biblique de Babel, et reculer cette date se heurte aux briques cuites et au bitume du récit, propres à la Mésopotamie tardive. Une origine commune très ancienne des langues reste possible, mais ce ne serait plus la Babel de la lecture littérale.
+- **Motif de Codex :** Les textes en plusieurs langues écartent la date tardive tirée des généalogies hébraïques. Pour écarter aussi une tour vers 3500 avant notre ère, il faudrait montrer que plusieurs langues existaient déjà à cette date, ce que les exemples fournis ne font pas.
+- **Sources ajoutées :** S-270, S-3008, S-3009
 
 ## O-110 Personne n'a vécu 900 ans
 

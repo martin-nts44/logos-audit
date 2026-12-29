@@ -26,8 +26,8 @@ tags: [recherche, dieu, dossier, contre]
 | O-159 | Des gens aussi compétents pensent le contraire | Ouvert |
 | O-160 | Le pari de Pascal marche pour n'importe quel dieu | Tient |
 | O-161 | Le dilemme d'Euthyphron | Affaibli |
-| O-162 | Le bien et le mal existent très bien sans Dieu | Ouvert |
-| O-163 | Une morale de carotte et de bâton | Juges en désaccord |
+| O-162 | Le bien et le mal existent très bien sans Dieu | Tient (version 2) |
+| O-163 | Une morale de carotte et de bâton | Affaibli (version 2) |
 | O-164 | Les croyants ne sont pas meilleurs que les autres | Tient |
 | O-165 | Adorer un Dieu, c'est renoncer à juger par soi-même | Affaibli |
 | O-166 | La religion est la cause de la plupart des guerres | Réfuté |
@@ -36,7 +36,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-169 | L'Église enseignait la Terre plate et a tué Hypatie pour sa science | Réfuté |
 | O-170 | Les Églises ont justifié l'esclavage | Tient |
 | O-171 | Les abus sexuels et leur couverture par l'Église | Tient |
-| O-172 | Un Dieu masculin au service des hommes | Juges en désaccord |
+| O-172 | Un Dieu masculin au service des hommes | Juges en désaccord (version 2) |
 | O-173 | Un Dieu d'amour ne condamnerait pas l'homosexualité | Ouvert |
 | O-174 | « Dieu est mort » | Juges en désaccord |
 | O-175 | Mieux vaut que Dieu n'existe pas | Affaibli |
@@ -205,7 +205,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-162 Le bien et le mal existent très bien sans Dieu
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** L'argument « sans Dieu, pas de morale », pas l'existence de Dieu
 - **L'objection** (Erik Wielenberg, David Enoch, Russ Shafer-Landau (XXIe siècle)) : « Torturer un enfant pour s'amuser est mal » est vrai, que Dieu existe ou non. Des philosophes soutiennent que de telles vérités sont premières, un peu comme celles des mathématiques : elles n'ont besoin d'aucun auteur. La morale n'est donc ni une preuve de Dieu ni une raison d'en avoir besoin.
@@ -218,9 +218,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Affirmations remontées à leur origine :** F-15 (La morale a des racines dans l'évolution). Voir [[Corpus_Affirmations]]
 - **Sources :** S-318, S-023
 
+### O-162, version 2 (lot R-01)
+
+**Verdict en vigueur :** Tient (Claude : ouvert ; Codex : tient). Il change.
+
+- **Résumé de la tentative :** L'attaque accorde que la morale n'a pas besoin d'auteur, mais demande comment nous la connaissons. La défense renvoie la même question au croyant.
+- **Réponse, version 2 :** Contre la phrase « sans Dieu, pas de morale », l'argument porte : il propose une autre explication sérieuse. Mais il conclut trop. Même si le mal de la torture n'a besoin d'aucun auteur, il reste à comprendre comment des êtres façonnés pour survivre en sont venus à le connaître. C'est là que Richard Swinburne, croyant, place son argument, tout en accordant que les vérités morales de base sont nécessaires. On peut donc accepter le point de départ et refuser la conclusion. Des défenseurs de la morale sans Dieu, comme David Enoch et Erik Wielenberg, reconnaissent que cette question pose un vrai problème à leur position. Enfin, dire « vrai, que Dieu existe ou non » suppose déjà ce qu'il faut montrer.
+- **Réplique, version 2 :** Placer Dieu à la source ne supprime pas le fait premier, cela le déplace. Si un devoir naît d'un ordre de Dieu, pourquoi faut-il obéir à Dieu ? Il faut déjà un devoir qui ne vienne pas de cet ordre. Et si l'on répond que Dieu est bon par nature, on s'arrête aussi à une vérité première. Swinburne, l'un des grands défenseurs de Dieu, l'accepte : l'existence de Dieu « ne change rien » au fait qu'il y a des vérités morales nécessaires. Pour la connaissance, la difficulté est partagée : le croyant doit déjà se fier à son sens du bien pour juger que Dieu est bon. Comprendre pourquoi la souffrance d'un autre compte demande de réfléchir, comme en mathématiques, pas de recevoir une révélation.
+- **Attaque tentée :** La conclusion dépasse la prémisse : même si le bien et le mal n'ont besoin d'aucun auteur, la morale peut encore servir d'indice de Dieu par une autre voie, celle de notre connaissance du bien. (type : logique, force : forte)
+- **Défense tentée :** « Torturer un enfant pour s'amuser est mal » ne dépend d'aucune décision, même divine. Si Dieu l'ordonnait, ce serait encore mal ; s'il n'existait pas, aussi. De telles vérités peuvent être premières, comme celles des mathématiques. Des croyants importants, dont le philosophe Richard Swinburne, admettent que les principes moraux de base sont nécessaires, avec ou sans Dieu. L'existence du bien et du mal ne prouve donc pas Dieu.
+- **Faits contrôlés :** Pour Swinburne, les vérités morales sont nécessaires, ou bien contingentes mais fondées sur des vérités nécessaires ; il argumente à partir du fait que nous en avons conscience. Selon la SEP, il ne juge pas cet argument très fort à lui seul : c'est un appui parmi d'autres. [exact] ; Swinburne écrit que l'existence de Dieu ne change rien au fait qu'il y a des vérités morales nécessaires. Il ajoute aussitôt qu'elle change beaucoup le contenu des devoirs contingents, le sérieux de la morale et la connaissance que nous en avons. [exact] ; Selon la SEP, Swinburne pense que l'argument qui va des faits moraux à Dieu n'augmente que peu la probabilité de Dieu, mais que la conscience que nous avons de ces faits est surprenante et demande une explication. Même ce second argument n'apporte, à ses yeux, qu'un appui partiel. [exact]
+- **Motif de Claude :** Des vérités morales premières sont une option sérieuse face à « sans Dieu, pas de morale », et même Swinburne en accorde l'essentiel. Mais dire qu'elles sont vraies « que Dieu existe ou non » pose ce que le défenseur de la cible nie, et chaque camp s'arrête à un fait premier que l'autre conteste.
+- **Motif de Codex :** Pour tirer un devoir d’un ordre divin, il faut déjà expliquer pourquoi on doit obéir à Dieu. La difficulté de savoir comment nous découvrons le bien ne montre pas que les vérités morales aient besoin d’un auteur.
+- **Sources ajoutées :** S-573, S-3017
+
 ## O-163 Une morale de carotte et de bâton
 
-**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** La morale religieuse fondée sur le ciel et l'enfer
 - **L'objection** (Argument courant, dans l'esprit de Kant (XVIIIe siècle) ; très répandu en ligne) : Faire le bien pour gagner le ciel ou éviter l'enfer, c'est être prudent, pas être bon. L'incroyant qui aide sans rien attendre agit plus moralement. La religion ramène donc la morale à un marché ou à la peur d'un gendarme.
@@ -232,6 +246,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-20 à 16:30](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=990s), [V-27 à 31:05](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1865s)
 - **Textes traduits depuis un témoin ancien :** L-064 (Ashem Vohu (Yasna 27, 14)). Voir [[Traductions_Passages]]
 - **Sources :** S-319, S-317
+
+### O-163, version 2 (lot R-01)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque voit un saut de « agir pour la récompense » à « toute la morale religieuse ». La défense répond que la doctrine admet ce motif au lieu de le rejeter.
+- **Réponse, version 2 :** Agir seulement pour une récompense, c'est bien du calcul. Mais l'argument en tire que la religion réduit la morale à ce calcul, et cela ne suit pas. La loi punit le meurtre ; cela ne prouve pas que chacun s'en abstient par peur de la prison. De même, croire au ciel ne dit pas pourquoi on aide son voisin. L'argument compare aussi le meilleur incroyant au croyant le plus intéressé. Surtout, ces religions ont fait la même critique : Antigone de Sokho, un sage cité dans la Mishna, demande de servir comme des serviteurs qui n'attendent pas de récompense, et Basile de Césarée place l'amour du bien au-dessus de la peur et de l'intérêt. Reste un reproche juste contre ceux qui font obéir par la peur de l'enfer.
+- **Réplique, version 2 :** L'idéal est beau, mais la doctrine officielle ne s'arrête pas là. Le concile de Trente condamne celui qui dirait que le juste pèche en faisant le bien en vue d'une récompense éternelle. Le Catéchisme appelle « don de Dieu » le regret né de la peur de l'enfer, et dit qu'il prépare au pardon dans la confession. Dans la Mishna aussi, un autre sage promet une grande récompense, au chapitre qui suit la phrase d'Antigone. La peur et l'intérêt sont donc des motifs reconnus, pas de simples abus de prédicateurs. Le Catéchisme juge lui-même ce regret « imparfait » : il donne raison à l'objection sur la valeur du motif. Que l'incroyant ait aussi des motifs mêlés ne change rien : chez lui non plus, ce n'est pas le calcul qui rend bon.
+- **Attaque tentée :** Les deux premières phrases parlent d'un mobile (agir pour la récompense) ; la conclusion parle de toute la morale religieuse. Le « donc » saute de l'un à l'autre. (type : logique, force : decisive)
+- **Défense tentée :** Une action faite pour gagner le ciel ou éviter l'enfer relève du calcul : si la récompense disparaissait, le motif disparaîtrait aussi. Elle peut être utile et juste, elle ne montre pas la bonté de celui qui agit. Or la doctrine chrétienne ne se contente pas de tolérer ce motif : elle l'admet, le défend et s'en sert. Dans la mesure où la religion motive ainsi, elle rend les gens prudents, pas bons.
+- **Faits contrôlés :** Dans la Mishna, un sage, Antigone de Sokho, demande de servir comme des serviteurs qui n'attendent pas de récompense, et il ajoute : « que la crainte du Ciel soit sur vous ». C'est la maxime d'un sage, pas la position de toute la Mishna : au chapitre suivant du même traité, Rabbi Tarfon promet au contraire une grande récompense (2,15-16). Le mot hébreu pras désigne, selon Maïmonide, un cadeau de faveur, distinct du salaire dû (sakhar). [imprécis] ; Le Catéchisme, citant Basile, distingue l'esclave qui craint le châtiment, le mercenaire qui cherche la récompense et l'enfant qui obéit « pour le bien lui-même et l'amour de celui qui commande ». [exact] ; Le canon 31 condamne l'idée que le juste pèche quand il fait le bien en vue d'une récompense éternelle. Le chapitre 11 de la même session précise que ce but accompagne le but principal, la gloire de Dieu ; le canon 26 dit que le juste doit espérer cette récompense. [exact] ; Le Catéchisme appelle don de Dieu la contrition « imparfaite », née de la laideur du péché ou de la peur de la damnation et des autres peines. Elle dispose à recevoir le pardon dans le sacrement, mais, seule, elle n'obtient pas le pardon des péchés graves. [exact]
+- **Motif de Claude :** Agir seulement par calcul n'est pas être bon, mais l'existence d'une récompense ne prouve pas qu'elle soit le motif, et ces traditions placent elles-mêmes l'amour du bien plus haut. Le reproche garde sa force contre la place officielle laissée à la peur et à l'intérêt, pas contre toute la morale religieuse.
+- **Motif de Codex :** Qualifier d’imparfait le regret né de la peur de l’enfer montre à la fois que la doctrine admet ce motif et qu’elle en reconnaît les limites. La critique du calcul reste juste sans épuiser les raisons religieuses de faire le bien.
+- **Sources ajoutées :** S-3001, S-3002, S-3003, S-3004
 
 ## O-164 Les croyants ne sont pas meilleurs que les autres
 
@@ -354,7 +382,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-172 Un Dieu masculin au service des hommes
 
-**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** L'image masculine de Dieu et les institutions qui réservent l'autorité aux hommes, pas l'existence d'un créateur
 - **L'objection** (Mary Daly (1973), Rosemary Radford Ruether et la philosophie féministe de la religion) : Les religions monothéistes parlent de Dieu au masculin : Père, Seigneur, Roi. Cette image a servi à placer l'homme au-dessus de la femme dans la famille, l'Église et la loi. Des philosophes féministes y voient une idole : un Dieu dessiné à l'image des hommes qui commandaient. Ce Dieu-là ressemble à une invention.
@@ -366,6 +394,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-24 à 31:30](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=1890s), [V-24 à 58:06](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=3486s)
 - **Textes traduits depuis un témoin ancien :** L-048 (Coran 4,34) ; L-086 (Évangile selon Thomas, parole 114). Voir [[Traductions_Passages]]
 - **Sources :** S-330, S-319
+
+### O-172, version 2 (lot R-01)
+
+**Verdict en vigueur :** Juges en désaccord (Claude : affaibli ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque sépare l'usage d'une image et son origine. La défense abandonne « ce Dieu-là ressemble à une invention » et garde la critique de l'image, texte de Pie XI à l'appui.
+- **Réponse, version 2 :** L'argument mélange deux questions. Une image a-t-elle servi à dominer les femmes ? Souvent, oui. Vient-elle pour autant d'une invention des hommes ? L'usage d'une idée ne dit pas son origine, ni si elle est vraie. Des spécialistes féministes préviennent d'ailleurs qu'un symbole peut aussi renverser l'ordre social au lieu de le copier. Le tableau est aussi trop simple : le Coran n'appelle pas Dieu « Père » et dit que rien ne lui ressemble. La Bible, elle, fait dire à Dieu « je suis Dieu, et non pas un homme », et le compare à une mère qui console. La critique des institutions réservées aux hommes tient toujours ; le passage à l'invention, non.
+- **Réplique, version 2 :** L'argument n'a pas besoin de prouver que Dieu est inventé : il vise l'image et ce qu'elle autorise. Sur ce point, la défense par le « mauvais usage » résiste mal. En 1930, Pie XI enseigne la « primauté du mari » et la « soumission » de la femme, et tire l'argument du parallèle entre le mari et le Christ. Il appelle cette structure une loi « établie et confirmée par Dieu ». C'est un pape qui parle, pas un prédicateur isolé. Et corriger la théorie sans changer les mots laisse agir l'image : les fidèles entendent chaque jour Père, Seigneur et Roi, rarement la note qui précise que Dieu n'a pas de sexe.
+- **Attaque tentée :** La dernière phrase (« ce Dieu-là ressemble à une invention ») déduit l'origine d'une image de l'usage qu'on en a fait. Et « Père » n'est pas commun aux religions monothéistes : le Coran refuse ce langage. (type : logique, force : forte)
+- **Défense tentée :** Dire en théorie que Dieu n'est ni homme ni femme, puis le nommer presque toujours au masculin, a servi à justifier l'autorité des hommes. Ce n'est pas un simple mauvais usage : des textes officiels ont présenté la primauté du mari comme une loi établie par Dieu, sur le modèle du Christ chef de l'Église. Cette image de Dieu porte donc la marque des sociétés d'hommes qui l'ont façonnée, et elle ne mérite pas l'autorité qu'on lui donne.
+- **Faits contrôlés :** La SEP juge risqué de poser un lien de cause à effet simple et à sens unique entre un symbole religieux et la société. Elle dit que l'image du Dieu Père a servi à la fois à refléter et renforcer l'ordre social et à lui résister ; elle ne nie donc pas ce premier effet. [exact] ; En 1930, Pie XI enseigne la primauté du mari et la soumission de la femme, en citant Éphésiens 5 (« le mari est la tête de la femme, comme le Christ est la tête de l'Église »). Il y met des limites : la femme garde sa liberté et sa dignité, n'a pas à obéir à une demande contraire à la raison, et dirige la famille si le mari manque à son devoir. [exact]
+- **Motif de Claude :** Qu'une image ait servi à dominer ne montre pas qu'elle a été inventée pour cela : l'usage ne dit pas l'origine. La critique de l'image et des institutions qui s'en réclament reste debout, appuyée par le texte de Pie XI, et la réplique renonce elle-même à prouver l'invention.
+- **Motif de Codex :** Pie XI invoque le parallèle entre le Christ et le mari pour présenter la soumission de la femme comme voulue par Dieu. Les images maternelles de la Bible n’effacent pas cet usage de l’image masculine pour justifier l’autorité du mari.
+- **Sources ajoutées :** S-330, S-3005
 
 ## O-173 Un Dieu d'amour ne condamnerait pas l'homosexualité
 

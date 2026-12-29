@@ -21,7 +21,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-129 | Le passage de Josèphe sur Jésus serait un faux | Affaibli |
 | O-130 | Matthieu détourne les prophéties de leur sens | Tient |
 | O-131 | Les Évangiles sont anonymes et tardifs | Tient |
-| O-132 | Les récits de la résurrection se contredisent | Juges en désaccord |
+| O-132 | Les récits de la résurrection se contredisent | Juges en désaccord (version 2) |
 | O-133 | Judas meurt de deux façons différentes | Affaibli |
 | O-134 | Les deux généalogies de Jésus ne concordent pas | Tient |
 | O-135 | Le recensement de Quirinius est mal daté | Tient |
@@ -29,8 +29,8 @@ tags: [recherche, dieu, dossier, contre]
 | O-137 | Morts revenus et ténèbres : des prodiges que personne d’autre ne signale | Tient |
 | O-138 | La fin de Marc et la femme adultère ont été ajoutées | Tient |
 | O-139 | 400 000 variantes : le texte d’origine serait perdu | Affaibli |
-| O-140 | Des lettres du Nouveau Testament portent de faux noms | Juges en désaccord |
-| O-141 | Jésus avait annoncé la fin pour sa génération | Ouvert |
+| O-140 | Des lettres du Nouveau Testament portent de faux noms | Tient (version 2) |
+| O-141 | Jésus avait annoncé la fin pour sa génération | Ouvert (version 2) |
 | O-142 | Constantin et Nicée auraient inventé la divinité de Jésus et choisi la Bible | Réfuté |
 | O-143 | La divinité de Jésus aurait grandi avec le temps | Affaibli |
 | O-144 | L’Église aurait caché les autres évangiles | Affaibli |
@@ -134,7 +134,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-132 Les récits de la résurrection se contredisent
 
-**Verdict :** Juges en désaccord (juge 1, Claude : tient ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : tient ; juge 2, Codex : affaibli)
 
 - **Vise :** Inerrance biblique : l’idée que chaque détail des Évangiles est exact
 - **L'objection** (Celse et Porphyre (IIe et IIIe siècles), Hermann Reimarus (XVIIIe siècle), Bart Ehrman) : Chez Marc, un jeune homme est assis dans le tombeau et les femmes « ne dirent rien à personne ». Chez Matthieu, un ange leur parle, puis Jésus vient à leur rencontre en chemin. Chez Jean, Marie de Magdala voit seulement la pierre ôtée et court dire qu’on a enlevé le corps. Matthieu place la rencontre avec les onze en Galilée, alors que chez Luc Jésus leur dit, le premier soir, de rester à Jérusalem.
@@ -146,6 +146,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Textes traduits depuis un témoin ancien :** L-023 (Marc 16,8) ; L-025 (Luc 24,15-16) ; L-033 (1 Corinthiens 15,3-8). Voir [[Traductions_Passages]]
 - **Affirmations remontées à leur origine :** F-04 (Des disciples ont dit avoir vu Jésus vivant après sa mort). Voir [[Corpus_Affirmations]]
 - **Sources :** S-287, S-037
+
+### O-132, version 2 (lot R-01)
+
+**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque montre que l'ordre de rester à Jérusalem, « le premier soir », n'est pas daté par Luc. La défense déplace le poids sur la phrase dite aux femmes, changée de Marc à Luc.
+- **Réponse, version 2 :** Deux récits se contredisent quand ils ne peuvent pas être vrais ensemble, pas quand l'un omet ce que l'autre raconte. Or le point le plus fort de la liste vacille. Lu seul, le chapitre de Luc semble placer l'ordre de rester à Jérusalem le premier soir, mais il ne donne pas de date. Le même auteur, au début des Actes, parle de quarante jours d'apparitions et place cet ordre peu avant la Pentecôte. Un voyage en Galilée entre-temps reste donc possible. Et chez Jean, Marie dit « nous ne savons où ils l'ont mis » : elle n'était sans doute pas seule. Le silence des femmes chez Marc, face à Matthieu où elles courent prévenir, reste la vraie difficulté pour qui défend l'exactitude de chaque détail.
+- **Réplique, version 2 :** Un récit peut taire un détail. Mais ici, une phrase change de sens. Chez Marc, le messager annonce que Jésus « vous précède en Galilée : c'est là que vous le verrez ». Chez Luc, la Galilée n'est plus un rendez-vous, c'est un souvenir : « il vous a parlé, lorsqu'il était encore en Galilée ». Et chez Luc, les femmes racontent tout, et les apparitions ont lieu à Jérusalem et tout près. La plupart des spécialistes pensent que Luc connaissait Marc : l'écart ressemble donc à une réécriture, pas à deux souvenirs mêlés. On peut toujours imaginer une suite de scènes qui sauve chaque verset. Mais cette méthode accorderait presque n'importe quels récits, et elle ne montre pas que ceux-ci sont exacts.
+- **Attaque tentée :** Le point le plus net, l'ordre de rester à Jérusalem donné « le premier soir », n'est pas daté par Luc, et le même auteur le place dans les Actes au cours de quarante jours. (type : fait, force : forte)
+- **Défense tentée :** Les récits ne diffèrent pas seulement par des oublis : ils donnent des consignes et des réactions difficiles à réunir. Chez Marc, les femmes ne disent rien à personne ; chez Matthieu, elles courent prévenir les disciples. Chez Marc et Matthieu, il faut aller en Galilée pour voir Jésus ; chez Luc, il apparaît à Jérusalem et dit d'y rester. L'idée que chaque détail est exact ne tient qu'en ajoutant des scènes qu'aucun Évangile ne raconte.
+- **Faits contrôlés :** Actes 1,3 parle d'apparitions pendant quarante jours ; l'ordre de ne pas quitter Jérusalem suit au verset 4, sans date propre, et le verset 5 annonce le baptême de l'Esprit « dans peu de jours » (grec : « après pas beaucoup de jours »). L'auteur place donc l'ordre vers la fin de cette période, peu avant la Pentecôte. [exact] ; Luc 24,49 ne porte pas de date et précède de peu l'Ascension (24,50-51). Mais le récit s'enchaîne sans coupure depuis le jour de la résurrection : « ce même jour » (v. 13), « à l'heure même » (v. 33), « tandis qu'ils parlaient » (v. 36). Lu seul, le chapitre place donc l'ordre le premier soir ; l'intervalle de quarante jours ne vient que d'Actes 1,3. [imprécis] ; Chez Marc, un « jeune homme » en robe blanche (grec neaniskos, et non « ange ») annonce que Jésus précède les disciples en Galilée, et les femmes ne disent rien à personne. Chez Luc, deux hommes rappellent une parole dite par Jésus « lorsqu'il était encore en Galilée », sans rendez-vous là-bas, et les femmes racontent tout (24,9). Dire que la Galilée « devient » autre chose suppose que Luc a retouché Marc : c'est une interprétation, pas le texte. [imprécis] ; Chez Matthieu, les femmes quittent le tombeau avec crainte et grande joie et courent porter la nouvelle aux disciples ; Jésus vient à leur rencontre en chemin. [exact]
+- **Motif de Claude :** La cible exige que chaque détail soit exact : le silence des femmes chez Marc face à leur course chez Matthieu, et le rendez-vous en Galilée devenu un souvenir chez Luc, suffisent contre elle. La réponse desserre la date de l'ordre de rester à Jérusalem, mais le reste ne se sauve que par des scènes ajoutées au texte.
+- **Motif de Codex :** Les quarante jours des Actes laissent place à un voyage en Galilée avant l’ordre de rester à Jérusalem. Le silence des femmes chez Marc reste difficile à concilier avec leur témoignage chez Luc, mais on ignore combien de temps ce silence a duré.
+- **Sources ajoutées :** S-3010, S-3011, S-3012, S-3013
 
 ## O-133 Judas meurt de deux façons différentes
 
@@ -247,7 +261,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-140 Des lettres du Nouveau Testament portent de faux noms
 
-**Verdict :** Juges en désaccord (juge 1, Claude : tient ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : tient ; juge 2, Codex : affaibli)
 
 - **Vise :** Idée que chaque lettre du Nouveau Testament a été écrite par l’auteur qu’elle nomme
 - **L'objection** (Ferdinand Christian Baur (XIXe siècle), Bart Ehrman (Forgery and Counterforgery, 2013)) : Treize lettres portent le nom de Paul, mais beaucoup de spécialistes n’en jugent que sept sûrement de lui. Les lettres à Timothée et à Tite s’écartent des autres par leur langue. La seconde lettre de Pierre était déjà discutée dans l’Antiquité, comme le note Eusèbe. Écrire sous le nom d’un apôtre pour se faire obéir est une tromperie, indigne d’un livre inspiré.
@@ -260,9 +274,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-25 à 23:41](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=1421s), [V-25 à 30:26](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=1826s)
 - **Sources :** S-301, S-295, S-287, S-047, S-048, S-068, S-069, S-070
 
+### O-140, version 2 (lot R-01)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée contre « chaque lettre est de l'auteur nommé ». La critique porte seulement sur le mot « tromperie ».
+- **Réponse, version 2 :** Sur la question « qui a écrit ? », l'argument est sérieux et je n'y trouve pas d'erreur décisive. Il va plus vite sur la question « était-ce mentir ? ». Que des lettres ne soient pas de Paul ou de Pierre ne dit pas encore pourquoi on y a mis leur nom. Les historiens distinguent des cas : certains auteurs voulaient tromper, d'autres prolongeaient ou interprétaient la pensée d'un maître. Il faut donc le montrer lettre par lettre. Les cas ne se valent pas non plus : le doute est fort pour 2 Pierre et pour les lettres à Timothée et à Tite, bien moins net pour d'autres, comme 2 Thessaloniciens. « Écrit par un autre » est souvent probable ; « donc tromperie indigne » reste à prouver.
+- **Réplique, version 2 :** Supposons que ce soit une convention : l'auteur nommé n'est alors pas l'auteur réel, et l'argument a déjà gagné sur sa cible. Elle n'était d'ailleurs pas toujours acceptée. Tertullien raconte, vers l'an 200, qu'un prêtre d'Asie perdit sa charge après avoir avoué qu'il avait composé les Actes de Paul, « par amour de Paul ». Et l'auteur de 2 Pierre ne prolonge pas seulement une pensée : il se dit témoin de la Transfiguration. Quant au style, 2 Pierre n'en dépend pas : son contenu, ses emprunts à Jude et les doutes des anciens suffisent. C'est pourquoi la déclaration de Chicago, qui défend une Bible sans erreur, interdit de rejeter les auteurs que les textes se donnent.
+- **Attaque tentée :** Pas d'erreur décisive : contre l'idée que chaque lettre est de l'auteur nommé, un seul cas solide suffit, et 2 Pierre en est un bon candidat. Seule la dernière phrase va trop loin. (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** Une seule lettre mal attribuée suffit contre l'idée que chaque lettre vient de l'auteur qu'elle nomme, et 2 Pierre est ce cas. Le doute ne repose pas sur le style seul : elle parle des Pères comme d'une génération déjà morte, connaît une collection des lettres de Paul, dépend de la lettre de Jude, et son attribution fut longtemps contestée dans l'Église ancienne. Même l'introduction de la Bible des évêques catholiques américains la présente comme écrite sous un nom d'emprunt.
+- **Faits contrôlés :** Selon Olivia Stewart Lester, certains auteurs anciens écrivaient sous un faux nom pour tromper, mais on ne peut pas appeler « faux » toute la pseudépigraphie : elle servait souvent à interpréter une figure ou un texte du passé. [exact] ; L'introduction à 2 Pierre, sur le site des évêques catholiques des États-Unis, constate un large accord des spécialistes modernes : la lettre est d'un auteur plus tardif qui l'a attribuée à Pierre « selon une convention littéraire répandue à l'époque ». La source parle donc de nom d'emprunt, pas de tromperie. [exact] ; Tertullien rapporte qu'un prêtre d'Asie, auteur des Actes de Paul (un récit sur Paul, avec l'histoire de Thècle), fut confondu, avoua l'avoir fait par amour pour Paul et quitta sa charge (latin loco decessisse, que les traducteurs rendent par « fut démis »). Le latin édité par Evans dit « Acta Pauli, quae perperam scripta sunt » ; « sous le nom de Paul » vient de la traduction ANF. Tertullien le cite contre ceux qui s'appuient sur Thècle pour laisser des femmes enseigner et baptiser. [imprécis]
+- **Motif de Claude :** La cible est l'attribution de chaque lettre à l'auteur nommé, et un seul cas solide suffit : 2 Pierre, avec ses emprunts à Jude et les doutes anciens, en est un. La réponse conteste surtout le mot « tromperie », ce qui laisse la question de l'auteur intacte.
+- **Motif de Codex :** Les emprunts à Jude et les doutes anciens sur la seconde lettre de Pierre mettent en cause son attribution. Même si écrire au nom d’un maître était admis, un seul cas de ce genre suffirait à démentir que chaque signataire a écrit sa lettre.
+- **Sources ajoutées :** S-301, S-3006, S-3007
+
 ## O-141 Jésus avait annoncé la fin pour sa génération
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Jésus infaillible et divin de la foi chrétienne classique
 - **L'objection** (Hermann Reimarus (XVIIIe siècle), Johannes Weiss, Albert Schweitzer (1906), Dale Allison, Bart Ehrman) : Jésus dit que certains de ses auditeurs ne mourront pas avant d’avoir vu le royaume de Dieu venir avec puissance (Marc 9.1). Après avoir décrit la venue du Fils de l’homme sur les nuées, il ajoute : « cette génération ne passera point, que tout cela n’arrive » (Marc 13.30). Paul écrit de même « nous les vivants, restés pour l’avènement du Seigneur ». Cette génération est morte et le monde continue. C. S. Lewis, pourtant chrétien, y voyait le verset le plus embarrassant de la Bible.
@@ -273,6 +301,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Le langage du jugement et le délai annoncé favorisent la lecture d’une attente imminente. Les images de Daniel et le contexte de la chute du Temple permettent aussi de discuter ce qui devait arriver dans ce délai.
 - **Textes traduits depuis un témoin ancien :** L-021 (Marc 13,30-32) ; L-082 (1 Hénoch 46,1-3 (Livre des Paraboles)). Voir [[Traductions_Passages]]
 - **Sources :** S-287, S-300, S-304
+
+### O-141, version 2 (lot R-01)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque lit « tout cela » comme les signes, pas la venue. La défense s'appuie sur Matthieu 16 et sur des théologiens chrétiens qui jugent le délai difficile à nier. Le contrôle a montré que le grec ne tranche pas.
+- **Réponse, version 2 :** Tout dépend de ce que désigne « tout cela ». Juste avant, Jésus dit : « quand vous verrez ces choses arriver, sachez qu'il est proche ». Ces choses seraient donc les signes, pas la venue elle-même. Au début du chapitre, des mots grecs très proches visent d'abord la ruine du Temple, arrivée en 70, dans cette génération. Ces mots sont courants, et la lecture reste discutée. Puis Jésus change de sujet : « ce jour », personne ne le connaît, pas même le Fils. Lewis avouait bien son embarras, mais il y voyait aussitôt une forte preuve de l'honnêteté des Évangiles. Enfin, Paul écrit « nous les vivants », puis « soit que nous veillions, soit que nous dormions » : il ne fixe pas de date. Marc 9.1, juste après l'annonce d'une venue avec les anges, reste difficile.
+- **Réplique, version 2 :** La lecture par l'année 70 explique bien la chute du Temple, mais pas le reste. Chez Matthieu, la même phrase annonce que chacun sera jugé selon ses œuvres, juste avant de promettre que certains auditeurs le verront. Ignorer « le jour et l'heure » n'annule pas un délai : on peut ne pas connaître la date et affirmer qu'elle viendra du vivant de cette génération. Reste la prophétie conditionnelle. Mais les théologiens chrétiens qui la défendent, autour de Christopher Hays, jugent eux-mêmes difficile d'éviter le point de l'objection : Jésus a annoncé la fin pour cette génération, et cela n'est pas arrivé. La condition est leur explication de l'échec ; elle n'est pas écrite dans ces versets.
+- **Attaque tentée :** « Tout cela » (Marc 13,30) est lu comme incluant la venue du Fils de l'homme, alors que le verset d'avant emploie les mêmes mots pour les signes qui la précèdent. Et la citation de Lewis est coupée de sa conclusion. (type : contresens, force : forte)
+- **Défense tentée :** Dans les Évangiles, Jésus fixe un délai : certains auditeurs ne mourront pas avant la venue du royaume, et « cette génération » verra tout cela. Matthieu précise de quoi il parle : le Fils de l'homme vient avec ses anges et « rendra à chacun selon ses œuvres », « aussitôt après » la détresse. Ce jugement de tous n'a pas eu lieu dans le délai. Telle qu'elle est écrite, l'annonce ne s'est pas réalisée.
+- **Faits contrôlés :** En Marc 13,29, « ces choses » (tauta) précèdent la venue et montrent qu'« il » ou « c'est » proche : le grec n'a pas de sujet exprimé, « le Fils de l'homme » est ajouté par Segond. En 13,4, le premier tauta renvoie à la ruine du Temple (13,2) ; la suite, « toutes ces choses » (tauta… panta), peut viser la même chose ou davantage. L'expression entière revient en 13,30 (tauta panta), pas en 13,29. Tauta est un simple démonstratif : le même mot ne prouve pas qu'il désigne la même chose. [imprécis] ; L'équipe de Hays conclut que Jésus a annoncé son retour et la fin dans le délai d'une génération, et juge difficile d'éviter la conclusion que cela ne s'est pas réalisé. Mais elle l'écrit dans un chapitre où elle dit jouer l'adversaire de l'espérance chrétienne, et elle affirme aussitôt croire qu'une explication convaincante de ce retard existe. [imprécis] ; Matthieu 16,27-28 place côte à côte la venue du Fils de l'homme pour rendre à chacun selon sa conduite et la promesse que certains auditeurs le verront venir dans son règne avant de mourir. Matthieu 24,29-30 met « aussitôt après » la détresse les signes dans le ciel, puis la venue sur les nuées. Que ces deux passages parlent de la même venue est une lecture naturelle, mais le texte ne le dit pas en toutes lettres. [exact]
+- **Motif de Claude :** Le sens naturel de Marc 9.1 et 13.30 favorise une annonce non réalisée, et ignorer le jour n'annule pas un délai. Mais ce que désigne « tout cela », les signes et la chute du Temple ou la venue finale, reste un vrai débat de lecture que le croyant peut trancher autrement.
+- **Motif de Codex :** Chez Marc, « il est proche » suggère que les auditeurs verront les signes avant la venue elle-même. La mention du jugement chez Matthieu appuie la lecture qui inclut la venue dans le délai d’une génération, même si le jour précis reste inconnu.
+- **Sources ajoutées :** S-3014, S-3015, S-3016
 
 ## O-142 Constantin et Nicée auraient inventé la divinité de Jésus et choisi la Bible
 

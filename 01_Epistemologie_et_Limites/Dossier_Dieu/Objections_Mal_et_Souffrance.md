@@ -24,12 +24,12 @@ tags: [recherche, dieu, dossier, contre]
 | O-007 | La douleur et le plaisir suivent la biologie, pas la morale | Tient |
 | O-008 | Si les raisons de Dieu nous dépassent, sa parole n'est plus fiable | Ouvert |
 | O-009 | La souffrance animale existait bien avant l'humain | Tient |
-| O-010 | Créer par l'évolution, c'est créer par la lutte, la faim et la mort | Ouvert |
+| O-010 | Créer par l'évolution, c'est créer par la lutte, la faim et la mort | Ouvert (version 2) |
 | O-011 | Séismes, tsunamis, épidémies : un mal sans coupable humain | Ouvert |
 | O-012 | Des enfants naissent pour souffrir et mourir : maladies de naissance et cancers | Ouvert |
 | O-013 | Certains maux détruisent le sens d'une vie entière | Tient |
 | O-014 | Auschwitz et le silence de Dieu | Ouvert |
-| O-015 | Dieu ferait des miracles, mais pas à Auschwitz | Ouvert |
+| O-015 | Dieu ferait des miracles, mais pas à Auschwitz | Ouvert (version 2) |
 | O-016 | Même si un peu de mal est utile, il y en a beaucoup trop | Ouvert |
 | O-017 | « Dieu n'envoie que ce qu'on peut porter » : la répartition des malheurs dit le contraire | Tient |
 | O-018 | La souffrance brise aussi : elle ne fait pas toujours grandir | Ouvert |
@@ -166,7 +166,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-010 Créer par l'évolution, c'est créer par la lutte, la faim et la mort
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu tout-puissant et bon qui aurait choisi l'évolution comme méthode de création
 - **L'objection** (Charles Darwin (1860), sous forme de doute ; version contemporaine : Michael Tooley) : La sélection naturelle avance par la surproduction, l'échec et la mort. Des guêpes font dévorer des chenilles vivantes par leurs larves, ce que Darwin n'arrivait pas à attribuer à un Dieu bon et tout-puissant. La science appuie fortement la conscience des mammifères et des oiseaux, et la juge sérieusement possible chez tous les vertébrés et beaucoup d'invertébrés. Si Dieu a voulu cette méthode alors qu'il en avait d'autres, la souffrance animale fait partie du plan, sans faute de personne.
@@ -176,6 +176,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** La « seule voie » de Southgate est une conjecture, mais l'argument suppose de son côté qu'un tout-puissant disposait d'une autre voie vers les mêmes biens. Aucun des deux points n'est démontré.
 - **Motif du juge 2 :** Les douleurs protectrices expliquent mal les souffrances prolongées de nombreuses proies. La possibilité de produire les mêmes biens avec moins de souffrance reste discutée, car une création achevée ne précise pas comment y parvenir.
 - **Sources :** S-175, S-176, S-160
+
+### O-010, version 2 (lot R-01)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée : les faits sont exacts, et tout repose sur l'existence d'une autre voie, ni prouvée ni exclue.
+- **Réponse, version 2 :** Les faits sont justes, mais l'argument tient à une petite phrase : « alors qu'il en avait d'autres ». Personne n'a montré qu'on pouvait obtenir les mêmes êtres vivants par un chemin sans perte ; personne n'a montré le contraire non plus. Le tableau est aussi un peu forcé. Darwin précise qu'il emploie « lutte pour l'existence » dans un sens large et imagé, qui comprend la dépendance entre les êtres et le fait de laisser des descendants. Et dans la lettre même où il parle des guêpes, il dit ne pas pouvoir tout attribuer à la « force brute ». Reste que l'agonie de nombreux animaux est réelle, et que « nous ne savons pas s'il y avait mieux » n'est pas encore une explication.
+- **Réplique, version 2 :** Southgate pose lui-même la question : si une autre physique permet un monde sans douleur, pourquoi Dieu ne l'a-t-il pas créé tout de suite ? Il répond que, pour autant qu'on sache, seule l'évolution permet à des êtres complexes de se former sans intervention constante de Dieu. Mais le philosophe Mats Wahlberg objecte qu'un tout-puissant pourrait créer directement la copie exacte d'un pélican : ce serait un pélican, sans des millions d'années de morts. On répond que Dieu n'en aurait pas eu le plan sans l'évolution, ce qui convient mal à un Dieu qui sait tout. Il n'est donc pas besoin de prouver qu'une autre voie existait : c'est à celui qui dit « impossible » pour un tout-puissant de le montrer. Et la douleur des mammifères et des oiseaux suffit, sans compter les insectes.
+- **Attaque tentée :** Pas d'erreur décisive : les faits cités sont exacts. Tout repose sur « alors qu'il en avait d'autres », qui est posé et non montré. (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** Si Dieu a choisi l'évolution, il a choisi une méthode où la faim, l'échec et la mort font le travail, bien avant toute faute humaine. Aucune liberté mal utilisée ne l'explique. Dire que c'était « la seule voie » limite beaucoup un tout-puissant qui choisit aussi les lois. Et les croyants qui espèrent un monde vivant sans souffrance admettent qu'un tel monde est possible. L'évolution est donc un indice sérieux contre un créateur à la fois tout-puissant et bon.
+- **Faits contrôlés :** Selon Messer, Southgate reconnaît qu'on ne peut pas savoir avec certitude si l'évolution était la seule voie, mais il y voit une conjecture bien informée, avec un solide appui scientifique. La source ne dit pas qu'« aucun des deux camps n'a de démonstration » : c'est une déduction de celui qui la cite. [imprécis] ; Southgate pose la question (pourquoi Dieu n'a-t-il pas créé dès le départ un monde sans douleur ?) et y répond aussitôt : pour autant qu'on sache, seule l'évolution permet à des créatures complexes de se former sans intervention constante de Dieu. Wahlberg lui objecte la copie directe, molécule par molécule, d'un pélican ; Sollereder, qui le cite, répond que le modèle de ce pélican vient lui-même de l'évolution. [imprécis] ; Le théologien Ted Peters écrit que la contrainte imposée par l'évolution semble supposée dans l'argument de la seule voie, et non défendue pour elle-même. Il ajoute que la théodicée de Southgate ne se limite pas à cet argument. [exact]
+- **Motif de Claude :** Tout dépend de savoir si un tout-puissant pouvait obtenir les mêmes êtres sans pertes, et s'il pouvait avoir une raison de ne pas le faire. La réplique met une vraie pression avec la création directe, mais le croyant peut raisonnablement refuser que cette voie ait la même valeur, et aucun des deux ne le démontre.
+- **Motif de Codex :** La copie du pélican rend plausible une création directe sans les souffrances de ses ancêtres. Reste à savoir si un monde où les espèces se forment par elles-mêmes a une valeur qui justifierait ce coût.
+- **Sources ajoutées :** S-175, S-3019, S-3020
 
 ## O-011 Séismes, tsunamis, épidémies : un mal sans coupable humain
 
@@ -235,7 +249,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-015 Dieu ferait des miracles, mais pas à Auschwitz
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu bon qui intervient parfois par des miracles ou en réponse à des prières
 - **L'objection** (Maurice Wiles (1986) ; Christine Overall (1985)) : Si Dieu n'intervenait jamais, on pourrait dire qu'il respecte la liberté et les lois de la nature. Mais beaucoup de croyants affirment qu'il guérit des malades, exauce des prières et fait des miracles. Il peut donc intervenir sans ruiner ni la liberté ni la nature. Maurice Wiles en conclut que s'il agit pour de petites choses et laisse faire le pire, il est coupable de ne pas avoir agi. Christine Overall ajoute qu'un tel Dieu devrait intervenir plus souvent et plus équitablement.
@@ -246,6 +260,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Les miracles admis obligent à expliquer pourquoi certains secours seraient prioritaires. Le désaccord porte sur ce que la bonté exige quand une intervention sert aussi de signe.
 - **Entendu dans :** [V-09 à 25:23](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1523s)
 - **Sources :** S-184, S-012, S-172
+
+### O-015, version 2 (lot R-01)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque conteste le passage de quelques interventions à toutes.
+- **Réponse, version 2 :** L'argument va d'un cas à tous les cas. Que guérir un malade ne ruine ni la liberté ni la nature ne prouve pas qu'on puisse en dire autant d'interventions répétées contre les choix de milliers de personnes. Il suppose aussi que les miracles servent à secourir, et qu'il faudrait donc les répartir selon l'urgence. Or, dans la doctrine catholique, ils sont des signes, donnés à quelques-uns, et non le début d'un service de secours. L'objection vise surtout ceux qui voient en Dieu un dépanneur régulier. Elle garde pourtant une vraie force : un seul petit événement au bon moment aurait parfois suffi, et personne ne sait dire pourquoi il n'a pas eu lieu.
+- **Réplique, version 2 :** Dire que le miracle est un signe explique pourquoi il y en a peu, pas pourquoi ils tombent là plutôt qu'ailleurs. Un signe donné en arrêtant un massacre aurait parlé tout aussi clairement, et bien plus de gens l'auraient vu. Dire que les autres victimes reçoivent peut-être un bien aussi grand est possible, mais rien ne le montre pour un enfant tué. Quant aux raisons cachées, elles protègent la bonté de Dieu à un prix élevé : si nous ne pouvons pas juger une absence, nous ne pouvons pas non plus lire une guérison comme une marque d'amour. Chez un homme, presque tout le monde jugerait très grave de ne pas empêcher une atrocité quand il le peut.
+- **Attaque tentée :** Pas d'erreur décisive. Le point faible est un passage de « certaines interventions ne ruinent rien » à « aucune ne ruinerait rien ». (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** Celui qui croit aux miracles admet que Dieu peut agir dans le monde sans détruire ni la liberté ni la nature. Il ne peut donc plus expliquer par ces deux raisons l'absence de Dieu dans les pires cas. Guérir une personne et laisser faire un génocide, quand on peut empêcher les deux, demande une raison particulière. Tant qu'aucune n'est donnée, les récits de miracles rendent le problème du mal plus lourd, pas plus léger.
+- **Faits contrôlés :** La SEP juge que cet argument d'Overall (un Dieu qui intervient devrait le faire plus souvent et plus équitablement) porte contre une certaine position théologique, mais que beaucoup de croyants aux miracles ne tiennent pas cette position. Elle n'explique pas laquelle et renvoie au débat entre Larmer et Overall ; Larmer est l'un des deux auteurs de l'article. [exact] ; Selon Jorysz, Wiles raisonne ainsi : Dieu n'est pas intervenu à Auschwitz, donc il a choisi de ne jamais intervenir ; s'il l'avait fait dans un cas moins grave, il serait coupable de n'avoir pas empêché le plus grand mal. La conclusion de Wiles est que Dieu n'intervient jamais, pas que Dieu est coupable. [exact]
+- **Motif de Claude :** L'argument suppose qu'un Dieu qui fait des miracles doit les répartir selon l'urgence ; le croyant y voit des signes et invoque des raisons inconnues. La réplique montre le prix de ce refuge, sans prouver qu'aucune raison ne peut exister.
+- **Motif de Codex :** Un geste discret qui sauve des victimes pourrait aussi servir de signe. Le désaccord porte sur la question de savoir si la bonté oblige Dieu à préférer ce signe à une guérison quand les effets des deux interventions nous échappent en partie.
+- **Sources ajoutées :** S-012, S-3018
 
 ## O-016 Même si un peu de mal est utile, il y en a beaucoup trop
 

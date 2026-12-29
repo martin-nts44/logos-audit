@@ -21,7 +21,7 @@ tags: [recherche, dieu, dossier, pour]
 | P-004 | Premier moteur et cause première | Ouvert |
 | P-005 | Si tout pouvait disparaître, il n'y aurait plus rien (troisième voie) | Réfuté |
 | P-006 | Le plus et le moins supposent un maximum (quatrième voie) | Réfuté |
-| P-007 | L'ordre et la stabilité des lois de la nature | Ouvert |
+| P-007 | L'ordre et la stabilité des lois de la nature | Ouvert (version 2) |
 | P-008 | Tout ce qui commence a une cause (kalam) | Ouvert |
 | P-009 | Un passé infini serait impossible (hôtel de Hilbert, Faucheurs) | Affaibli |
 | P-010 | Pourquoi y a-t-il quelque chose plutôt que rien ? | Ouvert |
@@ -29,7 +29,7 @@ tags: [recherche, dieu, dossier, pour]
 | P-012 | Le naturalisme scie la branche de la raison | Ouvert |
 | P-013 | La conscience et son accord avec le corps | Ouvert |
 | P-014 | L'efficacité étonnante des mathématiques | Ouvert |
-| P-015 | Les vérités éternelles demandent un esprit éternel | Ouvert |
+| P-015 | Les vérités éternelles demandent un esprit éternel | Ouvert (version 2) |
 | P-016 | La beauté du monde et de la musique | Affaibli |
 | P-017 | Le désir d'infini et le besoin de sens | Affaibli |
 | P-018 | Des millions de personnes ont fait l'expérience de Dieu | Ouvert |
@@ -130,7 +130,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-007 L'ordre et la stabilité des lois de la nature
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Une intelligence puissante à l'origine des régularités de la nature, pas forcément le Dieu des religions
 - **L'argument** (Thomas d'Aquin (cinquième voie) ; John Foster, 2004 ; Tyler Hildebrand et Thomas Metcalf, 2021) : Des corps sans intelligence se comportent toujours de la même façon, et cela depuis des milliards d'années. Thomas d'Aquin y voyait des flèches dirigées par un archer. Dans la version moderne, une nature sans lois régulières serait de loin le cas le plus probable si rien ne l'organisait. Une volonté qui a des buts a presque toujours besoin de régularités, donc elle explique mieux que le hasard qu'il y ait des lois.
@@ -142,6 +142,20 @@ tags: [recherche, dieu, dossier, pour]
 - **Entendu dans :** [V-01 à 3:31](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=211s), [V-01 à 5:55](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=355s), [V-01 à 14:57](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=897s), [V-01 à 16:19](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=979s), [V-03 à 1:21](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=81s), [V-04 à 46:18](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=2778s), [V-07 à 0:37](https://www.youtube.com/watch?v=kV319mkU8W8&t=37s), [V-07 à 2:29](https://www.youtube.com/watch?v=kV319mkU8W8&t=149s), [V-08 à 2:58](https://www.youtube.com/watch?v=pbNWOS67Go8&t=178s), [V-09 à 9:53](https://www.youtube.com/watch?v=TSyYf_Kokos&t=593s), [V-09 à 11:35](https://www.youtube.com/watch?v=TSyYf_Kokos&t=695s), [V-09 à 11:56](https://www.youtube.com/watch?v=TSyYf_Kokos&t=716s), [V-09 à 15:24](https://www.youtube.com/watch?v=TSyYf_Kokos&t=924s), [V-10 à 1:13](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=73s), [V-11 à 17:22](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=1042s), [V-12 à 34:22](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=2062s), [V-16 à 14:34](https://www.youtube.com/watch?v=Q6m28472q6Q&t=874s), [V-17 à 2:03](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=123s), [V-17 à 4:50](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=290s), [V-17 à 5:10](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=310s), [V-18 à 15:30](https://www.youtube.com/watch?v=eiurNQntyqQ&t=930s), [V-18 à 16:10](https://www.youtube.com/watch?v=eiurNQntyqQ&t=970s), [V-18 à 1:15:00](https://www.youtube.com/watch?v=eiurNQntyqQ&t=4500s), [V-27 à 53:50](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=3230s)
 - **Textes traduits depuis un témoin ancien :** L-062 (Yasna 44, 3-5 (Gathas, questions au Seigneur)). Voir [[Traductions_Passages]]
 - **Sources :** S-354, S-336
+
+### P-007, version 2 (lot R-01)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque conteste la mesure des « mondes possibles ». La défense renonce au chiffre et garde une simple comparaison entre deux explications.
+- **Critique, version 2 :** Dire qu'un monde sans lois serait « de loin le cas le plus probable » demande de compter les mondes possibles et de donner à chacun le même poids. Personne ne sait justifier ce poids, et les auteurs modernes de l'argument reconnaissent que ce principe a des objections bien connues. Sans lui, il reste une question légitime (pourquoi des lois ?), mais plus de comparaison chiffrée. La suite boite aussi : nous avons besoin de régularités pour atteindre nos buts parce que nos moyens sont limités. Une volonté assez puissante pour créer les lois pourrait viser ses buts directement. Enfin, Thomas d'Aquin raisonnait autrement : des corps sans pensée tendent vers un bien. Ce n'est pas un calcul de chances.
+- **Réplique, version 2 :** Pas besoin de mesurer tous les mondes possibles : il suffit de comparer. Un esprit qui a des buts donne une raison d'attendre de l'ordre ; le fait de base n'en donne aucune. Si l'on refusait toute comparaison de ce genre, on ne pourrait plus dire non plus qu'une pièce tombée mille fois sur pile est truquée. Dire que des lois « gouvernent » le monde ne fait que reculer la question : pourquoi des lois qui donnent de la régularité plutôt que du désordre ? La nature des choses explique mal des lois générales comme la conservation de l'énergie. Enfin, une explication peut être bonne sans être elle-même expliquée, sinon aucune ne le serait. Et l'ordre d'un esprit n'est pas du même genre que des régularités partout dans l'espace et le temps.
+- **Attaque tentée :** « De loin le cas le plus probable » exige une mesure des mondes possibles que personne n'a. Et l'idée qu'une volonté « a presque toujours besoin de régularités » vient d'êtres limités comme nous, pas d'une volonté qui pourrait agir directement. (type : logique, force : forte)
+- **Défense tentée :** La nature suit partout des lois simples et stables. Si rien ne l'explique, c'est une coïncidence immense, car il y a bien plus de façons d'être désordonné que d'être régulier. Une volonté qui poursuit des buts, quels qu'ils soient, a presque toujours besoin de régularités. L'ordre du monde s'accorde donc mieux avec une intelligence à son origine qu'avec l'absence de toute explication. C'est un indice, pas une preuve, et il ne dépend pas du détail de la physique.
+- **Faits contrôlés :** Selon la SEP, la réponse de Hildebrand et Metcalf à ceux qui voient dans la régularité un fait brut repose sur un principe d'indifférence entre les mondes « humiens », dont ils accordent qu'il est exposé à des objections connues. [exact] ; Selon la SEP, Hildebrand et Metcalf soutiennent que les régularités sont bien plus probables si un être divin peut les vouloir que selon les théories rivales des lois ; cet être n'a pas besoin d'être le Dieu du théisme classique. La phrase qui le dit est « regularities are far more likely under divine voluntarism than under its rivals » ; l'extrait annoncé (la plupart des buts d'un esprit demandent des régularités) sert à répondre à une autre objection. [exact] ; Selon la SEP, Hildebrand et Metcalf reprochent à la théorie de Maudlin (les lois sont premières) de reculer la question d'un pas plutôt que d'expliquer la régularité. [exact] ; Même fait que le n° 28 : leur réponse au fait brut repose sur un principe d'indifférence dont ils accordent qu'il est exposé à des objections connues. Les deux camps sont donc d'accord sur ce point. [exact]
+- **Motif de Claude :** Dire que le désordre serait de loin le plus probable demande un poids sur les mondes possibles que personne ne sait fonder. La comparaison plus simple de la réplique reste défendable, mais elle suppose qu'un fait premier explique moins bien qu'un esprit, ce que l'autre camp refuse avec de bonnes raisons.
+- **Motif de Codex :** Avec une pièce équilibrée, on sait pourquoi il serait surprenant d’obtenir mille fois pile de suite. Rien de comparable ne montre que l’ordre serait rare sans intelligence, ni qu’un créateur capable d’agir directement aurait besoin de lois stables.
+- **Sources ajoutées :** S-354
 
 ## P-008 Tout ce qui commence a une cause (kalam)
 
@@ -253,7 +267,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-015 Les vérités éternelles demandent un esprit éternel
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Un esprit personnel, immatériel et nécessaire
 - **L'argument** (Augustin, Leibniz ; James Anderson et Greg Welty, 2011) : Les lois de la logique et des mathématiques seraient vraies même sans aucun humain. Ce qui est vrai doit exister d'une certaine manière, et ce qui est nécessairement vrai existe nécessairement. Or une vérité parle de quelque chose, et seules les pensées ont ce pouvoir d'être « à propos » de quelque chose. Ces vérités sont donc les pensées d'un esprit qui existe nécessairement.
@@ -264,6 +278,20 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** La nécessité d’un contenu vrai ne suffit pas à rendre nécessaire un acte individuel de pensée. Attribuer ce contenu à un seul esprit dans tous les mondes exige donc une prémisse supplémentaire.
 - **Entendu dans :** [V-03 à 2:52](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=172s), [V-05 à 10:58](https://www.youtube.com/watch?v=tygtsVbfgwM&t=658s)
 - **Sources :** S-346, S-044
+
+### P-015, version 2 (lot R-01)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'attaque distingue l'acte de penser et ce qui est pensé. La défense cite trois philosophes du langage qui refusent aussi des contenus sans esprit, mais sans conclure à Dieu.
+- **Critique, version 2 :** Le mot « pensée » a ici deux sens. Il y a l'acte de penser, qui a lieu dans une tête, et ce qui est pensé. Si vous et moi pensons « 2 et 2 font 4 », il y a deux actes et un seul contenu. Ce qui est vrai de toute nécessité, c'est le contenu ; ce qui réclame un esprit, c'est l'acte. L'argument prend la nécessité du premier et le besoin d'esprit du second. Les auteurs modernes font cette distinction pour les pensées humaines, puis soutiennent que les contenus sont eux-mêmes des pensées de Dieu : c'est ce qu'il fallait montrer. Ils reconnaissent aussi que leur raisonnement donnerait au moins un esprit nécessaire, sans prouver qu'il n'y en a qu'un, et que ce n'est pas une preuve incontestable.
+- **Réplique, version 2 :** Le point le plus attaqué, « pas de contenu sans esprit », n'est pas une invention de croyants. Trois philosophes du langage réputés, Jeffrey King, Scott Soames et Jeff Speaks, refusent eux aussi l'idée d'objets qui parleraient du monde tout seuls, sans personne pour se le représenter. Soames le dit nettement : la source de ce pouvoir, ce sont les êtres qui pensent. Or des esprits comme les nôtres auraient pu ne pas exister, alors que la logique ne pouvait pas être fausse. Il faut donc choisir : nier que ces vérités existent toujours, admettre des objets qui représentent sans esprit, ou accepter un esprit nécessaire. Et la pensée d'un esprit lui appartient : une pensée nécessaire ne peut pas dépendre d'un esprit qui ne l'est pas.
+- **Attaque tentée :** Le mot « pensée » change de sens : ce qui est nécessairement vrai, c'est un contenu ; ce qui a besoin d'un esprit, c'est l'acte de penser. Et rien ne fait passer de « au moins un esprit » à « un esprit ». (type : logique, force : forte)
+- **Défense tentée :** Les lois de la logique sont vraies en toutes circonstances, même sans aucun humain. Être vrai, c'est représenter les choses comme elles sont, et représenter est le propre d'un esprit : une pierre ou une forme abstraite ne parle de rien. Si ces vérités sont nécessaires et si elles demandent un esprit, aucun esprit qui aurait pu ne pas exister ne peut les porter. Celui qui accepte ces points a une bonne raison d'admettre un esprit nécessaire.
+- **Faits contrôlés :** Dans une note, les auteurs distinguent les pensées humaines et leur contenu, par exemple des propositions. Mais leur thèse est que les propositions sont elles-mêmes des pensées, et les lois de la logique des pensées de Dieu. La distinction ne vaut donc, chez eux, que pour les pensées humaines. [imprécis] ; Les auteurs reconnaissent que l'argument montre au moins une personne qui existe nécessairement, et non une seule et unique. Ils y voient une conclusion compatible avec la Trinité. [exact] ; King, Soames et Speaks rejettent tous trois l'idée de propositions qui représenteraient le monde par elles-mêmes, même sans aucun sujet. Ils n'en tirent pas la même leçon : pour Speaks, les propositions sont vraies ou fausses mais ne représentent rien. Rien dans ce passage ne conclut à un esprit nécessaire. [exact] ; Pour Soames, les agents (ceux qui perçoivent et pensent) sont la source de l'intentionnalité. Les propositions sont pour lui des types d'actes de pensée, que plusieurs agents peuvent répéter, et non les pensées d'un esprit particulier. [exact] ; Les auteurs répondent à l'objection des esprits contingents (dans chaque monde possible, un esprit différent, qui aurait pu ne pas exister, produirait ces pensées) : une pensée appartient par essence à l'esprit qui la produit, donc les pensées d'esprits contingents sont contingentes. Ils n'écartent pas l'idée de plusieurs esprits nécessaires : la note 33 admet que l'argument n'établit pas l'unicité. [imprécis]
+- **Motif de Claude :** Le point décisif est « pas de contenu sans esprit » : on peut le refuser en séparant l'acte de penser et ce qui est pensé, mais des philosophes du langage non engagés dans ce débat l'acceptent. L'autre prémisse, que les vérités nécessaires existent comme des choses, est elle aussi contestée sans être fausse de façon démontrable.
+- **Motif de Codex :** Distinguer une vérité des actes de ceux qui la pensent laisse entière la question de savoir si elle peut représenter quelque chose sans aucun esprit. C’est de cette dépendance contestée que l’argument tire le besoin d’un esprit nécessaire.
+- **Sources ajoutées :** S-346, S-3021, S-3022
 
 ## P-016 La beauté du monde et de la musique
 

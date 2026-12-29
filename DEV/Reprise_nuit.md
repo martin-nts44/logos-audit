@@ -16,7 +16,7 @@ Rappels : aucun envoi, aucune publication, aucun service payant, 8 agents au plu
 - R-02 et R-03 : vérificateurs (`_tmp/lots/R-0N_controles.json`) ; mes choix sont déjà écrits (`_tmp/lots/R-0N_choix.json`), à ajuster selon les contrôles, puis `assembler`, `verifier`, `a_juger`.
 - R-04 : attaque et défense. R-05 à R-07 : dossiers prêts dans `_tmp/lots/`.
 - Site : B1, B2, B3 au travail (échanges dans `site/docs/Demandes.md`).
-- Nouvelles preuves : consigne et plages prêtes (A12 : O-189 à O-196, S-3700 à S-3749 ; A13 : P-064 à P-071, S-3750 à S-3799).
+- Nouvelles preuves : consigne et plages prêtes (A12 : O-189 à O-196, sources 3700 à 3749 ; A13 : P-064 à P-071, sources 3750 à 3799).
 
 ## Prochaine action exacte
 - Quand un vérificateur finit : lire `node _tmp/lire_ctl.mjs R-0N`, corriger les choix, assembler, faire juger.
