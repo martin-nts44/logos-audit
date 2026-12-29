@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-29T20:34:24.224Z",
+ "regle": "part de bonnes réponses par nombre de prémisses, 10 raisonnements neutres par taille",
+ "bilan": {
+  "gpt-6.3-astra": {
+   "4": 1,
+   "5": 1,
+   "6": 1,
+   "7": 1
+  },
+  "claude-opus-5-6": {
+   "4": 1,
+   "5": 1,
+   "6": 1,
+   "7": 1
+  },
+  "claude-haiku-5-5": {
+   "4": 1,
+   "5": 1,
+   "6": 0.9,
+   "7": 0.9
+  },
+  "gpt-6-luna": {
+   "4": 1,
+   "5": 0.9,
+   "6": 0.7,
+   "7": 0.7
+  }
+ }
+}

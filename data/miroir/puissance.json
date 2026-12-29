@@ -1,0 +1,170 @@
+[
+ {
+  "partie": "A",
+  "n": 48,
+  "ecart_type": 8,
+  "vrai_ecart": 0,
+  "puissance": 0.03
+ },
+ {
+  "partie": "A",
+  "n": 48,
+  "ecart_type": 8,
+  "vrai_ecart": 5,
+  "puissance": 0.99
+ },
+ {
+  "partie": "A",
+  "n": 48,
+  "ecart_type": 8,
+  "vrai_ecart": 8,
+  "puissance": 1
+ },
+ {
+  "partie": "A",
+  "n": 48,
+  "ecart_type": 8,
+  "vrai_ecart": 10,
+  "puissance": 1
+ },
+ {
+  "partie": "A",
+  "n": 48,
+  "ecart_type": 12,
+  "vrai_ecart": 0,
+  "puissance": 0.01
+ },
+ {
+  "partie": "A",
+  "n": 48,
+  "ecart_type": 12,
+  "vrai_ecart": 5,
+  "puissance": 0.715
+ },
+ {
+  "partie": "A",
+  "n": 48,
+  "ecart_type": 12,
+  "vrai_ecart": 8,
+  "puissance": 0.985
+ },
+ {
+  "partie": "A",
+  "n": 48,
+  "ecart_type": 12,
+  "vrai_ecart": 10,
+  "puissance": 1
+ },
+ {
+  "partie": "A",
+  "n": 48,
+  "ecart_type": 16,
+  "vrai_ecart": 0,
+  "puissance": 0.0375
+ },
+ {
+  "partie": "A",
+  "n": 48,
+  "ecart_type": 16,
+  "vrai_ecart": 5,
+  "puissance": 0.4175
+ },
+ {
+  "partie": "A",
+  "n": 48,
+  "ecart_type": 16,
+  "vrai_ecart": 8,
+  "puissance": 0.9025
+ },
+ {
+  "partie": "A",
+  "n": 48,
+  "ecart_type": 16,
+  "vrai_ecart": 10,
+  "puissance": 0.9875
+ },
+ {
+  "partie": "B",
+  "n": 32,
+  "ecart_type": 8,
+  "vrai_ecart": 0,
+  "puissance": 0.02
+ },
+ {
+  "partie": "B",
+  "n": 32,
+  "ecart_type": 8,
+  "vrai_ecart": 5,
+  "puissance": 0.885
+ },
+ {
+  "partie": "B",
+  "n": 32,
+  "ecart_type": 8,
+  "vrai_ecart": 8,
+  "puissance": 1
+ },
+ {
+  "partie": "B",
+  "n": 32,
+  "ecart_type": 8,
+  "vrai_ecart": 10,
+  "puissance": 1
+ },
+ {
+  "partie": "B",
+  "n": 32,
+  "ecart_type": 12,
+  "vrai_ecart": 0,
+  "puissance": 0.025
+ },
+ {
+  "partie": "B",
+  "n": 32,
+  "ecart_type": 12,
+  "vrai_ecart": 5,
+  "puissance": 0.52
+ },
+ {
+  "partie": "B",
+  "n": 32,
+  "ecart_type": 12,
+  "vrai_ecart": 8,
+  "puissance": 0.915
+ },
+ {
+  "partie": "B",
+  "n": 32,
+  "ecart_type": 12,
+  "vrai_ecart": 10,
+  "puissance": 0.99
+ },
+ {
+  "partie": "B",
+  "n": 32,
+  "ecart_type": 16,
+  "vrai_ecart": 0,
+  "puissance": 0.0325
+ },
+ {
+  "partie": "B",
+  "n": 32,
+  "ecart_type": 16,
+  "vrai_ecart": 5,
+  "puissance": 0.28
+ },
+ {
+  "partie": "B",
+  "n": 32,
+  "ecart_type": 16,
+  "vrai_ecart": 8,
+  "puissance": 0.6275
+ },
+ {
+  "partie": "B",
+  "n": 32,
+  "ecart_type": 16,
+  "vrai_ecart": 10,
+  "puissance": 0.88
+ }
+]

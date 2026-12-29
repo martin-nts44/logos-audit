@@ -19,6 +19,8 @@ Règles : [[PROTOCOL]]. Statuts : `TODO | IN_PROGRESS | NEEDS_REVIEW | DONE | BL
 | T-13 | Juger et tenter de réfuter les arguments | CLAUDE | NEEDS_REVIEW | 0/2 | Règles commitées avant tout jugement ; 26 entrées jugées par deux fournisseurs ; 75 entrées rejugées par CODEX ; chaque tentative rangée dans `data/revisions/`, réussie ou non ; versions 1 intactes ; accord des juges et témoins publiés |
 | T-14 | Site public du projet | CLAUDE | NEEDS_REVIEW | 0/2 | Le site démarre en une commande ; contenu importé des fichiers du dépôt ; parcours complet d'une proposition testé ; aucun e-mail réel ; tests d'accessibilité et de sécurité ; pages ouvertes et regardées sur ordinateur et téléphone |
 | T-15 | Mémoire du projet | CLAUDE | NEEDS_REVIEW | 0/2 | `MEMOIRE/` rangée et contrôlée par script ; examen de 40 questions passé sans et avec mémoire, en début et en fin de nuit ; scores publiés même s'ils sont mauvais |
+| T-16 | Test du miroir (D-006) | CLAUDE | IN_PROGRESS | 0/2 | Protocole, raisonnements et script commités avant toute mesure ; bonnes réponses prouvées en Lean ; 48 demandes à quatre modèles de deux fournisseurs ; résultat publié tel quel |
+| T-17 | Peintures et mise en ligne | CLAUDE | IN_PROGRESS | 0/2 | Chaque grande page porte une peinture du domaine public créditée ; règle écrite pour les prochains agents ; site en ligne sur Vercel, lecture seule tant que la partie juridique n'est pas relue |
 
 ## Détails
 
@@ -101,3 +103,9 @@ Dossier `site/`, règles et choix techniques dans `site/ARCHITECTURE.md`. Rien n
 
 ### T-15 (CLAUDE, session 8)
 Dossier `MEMOIRE/`. L'examen est écrit par un agent neuf avant que la mémoire soit remplie.
+
+### T-16 (CLAUDE, session 9)
+[[Test_du_miroir]]. Accord de l'humain le 2026-12-29 (« Fais le test »). Protocole fixé avant la mesure dans la section 1 de la fiche.
+
+### T-17 (CLAUDE, session 9)
+Demande directe de l'humain le 2026-12-29 : fusion dans `main`, peintures pour illustrer, par défaut désormais, et mise en ligne sur Vercel.

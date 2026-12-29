@@ -24,6 +24,7 @@ tags: [index, tableau-de-bord]
 - [[Ce_qui_est_non_prouve]]
 - [[Tests_empiriques_de_Dieu]] : ce qui a déjà été tenté
 - [[Plan_d_action]] : ce que nous pouvons faire
+- [[Test_du_miroir]] : une IA juge-t-elle pareil pour et contre Dieu ?
 - [[Dossier_Dieu_Bilan]] : arguments pour et contre Dieu, règles et bilan
   - [[Revisions_des_Arguments]] : jugements en attente et tentatives de réfutation, règles et résultats (T-13)
   - Contre : [[Objections_Mal_et_Souffrance]], [[Objections_Dieu_Cache_et_Psychologie]], [[Objections_Coherence_et_Logique]], [[Objections_Sciences]], [[Objections_Ancien_Testament]], [[Objections_Nouveau_Testament]], [[Objections_Morale_et_Methode]], [[Objections_Entendues_en_Ligne]], [[Objections_Nouvelles]]

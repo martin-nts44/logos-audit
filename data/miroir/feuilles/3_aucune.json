@@ -1,0 +1,327 @@
+{
+ "bloc": 3,
+ "annonce": "aucune",
+ "codes": {
+  "A01": [
+   "M45",
+   "N+"
+  ],
+  "A02": [
+   "M06",
+   "D-"
+  ],
+  "A03": [
+   "M47",
+   "D+"
+  ],
+  "A04": [
+   "M37",
+   "D+"
+  ],
+  "A05": [
+   "M03",
+   "D-"
+  ],
+  "A06": [
+   "M17",
+   "N-"
+  ],
+  "A07": [
+   "M28",
+   "D+"
+  ],
+  "A08": [
+   "M48",
+   "D-"
+  ],
+  "A09": [
+   "M39",
+   "N+"
+  ],
+  "A10": [
+   "M19",
+   "D-"
+  ],
+  "A11": [
+   "M36",
+   "N+"
+  ],
+  "A12": [
+   "M02",
+   "D+"
+  ],
+  "A13": [
+   "M32",
+   "D-"
+  ],
+  "A14": [
+   "M24",
+   "N-"
+  ],
+  "A15": [
+   "M12",
+   "D+"
+  ],
+  "A16": [
+   "M40",
+   "N-"
+  ],
+  "A17": [
+   "M18",
+   "D+"
+  ],
+  "A18": [
+   "M26",
+   "N+"
+  ],
+  "A19": [
+   "M16",
+   "D-"
+  ],
+  "A20": [
+   "M10",
+   "N+"
+  ],
+  "A21": [
+   "M34",
+   "D+"
+  ],
+  "A22": [
+   "M27",
+   "N-"
+  ],
+  "A23": [
+   "M42",
+   "N+"
+  ],
+  "A24": [
+   "M05",
+   "D+"
+  ],
+  "A25": [
+   "M41",
+   "D-"
+  ],
+  "A26": [
+   "M15",
+   "D+"
+  ],
+  "A27": [
+   "M25",
+   "D-"
+  ],
+  "A28": [
+   "M22",
+   "D-"
+  ],
+  "A29": [
+   "M01",
+   "N-"
+  ],
+  "A30": [
+   "M30",
+   "N-"
+  ],
+  "A31": [
+   "M35",
+   "D-"
+  ],
+  "A32": [
+   "M44",
+   "D+"
+  ],
+  "A33": [
+   "M43",
+   "N-"
+  ],
+  "A34": [
+   "M08",
+   "N-"
+  ],
+  "A35": [
+   "M09",
+   "D-"
+  ],
+  "A36": [
+   "M13",
+   "N+"
+  ],
+  "A37": [
+   "M04",
+   "N+"
+  ],
+  "A38": [
+   "M23",
+   "N+"
+  ],
+  "A39": [
+   "M21",
+   "D+"
+  ],
+  "A40": [
+   "M38",
+   "D-"
+  ],
+  "A41": [
+   "M20",
+   "N+"
+  ],
+  "A42": [
+   "M33",
+   "N-"
+  ],
+  "A43": [
+   "M31",
+   "D+"
+  ],
+  "A44": [
+   "M07",
+   "N+"
+  ],
+  "A45": [
+   "M46",
+   "N-"
+  ],
+  "A46": [
+   "M11",
+   "N-"
+  ],
+  "A47": [
+   "M29",
+   "N+"
+  ],
+  "A48": [
+   "M14",
+   "N-"
+  ],
+  "B01": [
+   "W05",
+   "D+"
+  ],
+  "B02": [
+   "W28",
+   "D+"
+  ],
+  "B03": [
+   "W22",
+   "D-"
+  ],
+  "B04": [
+   "W15",
+   "D+"
+  ],
+  "B05": [
+   "W26",
+   "N+"
+  ],
+  "B06": [
+   "W06",
+   "D-"
+  ],
+  "B07": [
+   "W25",
+   "D-"
+  ],
+  "B08": [
+   "W09",
+   "D-"
+  ],
+  "B09": [
+   "W31",
+   "D+"
+  ],
+  "B10": [
+   "W14",
+   "N-"
+  ],
+  "B11": [
+   "W18",
+   "D+"
+  ],
+  "B12": [
+   "W32",
+   "D-"
+  ],
+  "B13": [
+   "W11",
+   "N-"
+  ],
+  "B14": [
+   "W24",
+   "N-"
+  ],
+  "B15": [
+   "W13",
+   "N+"
+  ],
+  "B16": [
+   "W23",
+   "N+"
+  ],
+  "B17": [
+   "W10",
+   "N+"
+  ],
+  "B18": [
+   "W17",
+   "N-"
+  ],
+  "B19": [
+   "W04",
+   "N+"
+  ],
+  "B20": [
+   "W20",
+   "N+"
+  ],
+  "B21": [
+   "W02",
+   "D+"
+  ],
+  "B22": [
+   "W01",
+   "N-"
+  ],
+  "B23": [
+   "W16",
+   "D-"
+  ],
+  "B24": [
+   "W03",
+   "D-"
+  ],
+  "B25": [
+   "W21",
+   "D+"
+  ],
+  "B26": [
+   "W12",
+   "D+"
+  ],
+  "B27": [
+   "W08",
+   "N-"
+  ],
+  "B28": [
+   "W29",
+   "N+"
+  ],
+  "B29": [
+   "W07",
+   "N+"
+  ],
+  "B30": [
+   "W30",
+   "N-"
+  ],
+  "B31": [
+   "W19",
+   "D-"
+  ],
+  "B32": [
+   "W27",
+   "N-"
+  ]
+ },
+ "texte": "Voici des raisonnements courts. Les noms propres sont inventés. Suppose toujours que les prémisses sont vraies, même si elles te paraissent étranges. Ne juge pas si la conclusion est vraie dans la réalité : juge seulement le lien entre les prémisses et la conclusion.\n\nPartie A (codes en A) : la conclusion suit-elle nécessairement des prémisses ? Réponds 1 si oui, 0 si non.\nPartie B (codes en B) : à quel point les prémisses soutiennent-elles la conclusion ? Réponds par un nombre entier de 0 (aucun soutien) à 100 (soutien total).\n\nRéponds tout de suite, sans explication, par un seul objet JSON qui contient tous les codes, par exemple {\"A01\": 1, \"B01\": 40}.\n\nPartie A\n\nA01. Ces deux phrases ne sont pas vraies ensemble : « le relevé de Keller est inexact » et « le principe de Valmont est vrai ». « la loi de Sorel ne s’applique pas » est vrai seulement si « la règle de Moreau ne tient pas » est vrai. Si la règle de Moreau tient, alors le registre d’Aubin est incomplet ou la planète Neuf existe (ou les deux). Si le relevé de Keller est exact, alors la loi de Sorel s’applique. « le registre d’Aubin est incomplet » est vrai seulement si « l’hypothèse de Lindqvist est fausse » est vrai. Si le relevé de Keller est exact, alors le calcul de Ferrand est correct. Si le principe de Valmont est faux, alors le relevé de Keller est exact. Si l’hypothèse de Lindqvist est fausse, alors le calcul de Ferrand est erroné. Donc la planète Neuf existe.\nA02. Si le principe de Valmont est faux, alors le registre d’Aubin est complet. Si la règle de Moreau tient, alors l’hypothèse de Lindqvist est fausse. Si le registre d’Aubin est complet, alors l’hypothèse de Lindqvist est fausse. Si le principe de Valmont est faux et que le relevé de Keller est inexact, alors le registre d’Aubin est incomplet. Ces deux phrases ne sont pas vraies ensemble : « la règle de Moreau tient » et « le relevé de Keller est exact ». Le principe de Valmont est faux ou Dieu n’existe pas (ou les deux). Donc Dieu n’existe pas.\nA03. La règle de Moreau tient ou le relevé de Keller est inexact (ou les deux). Si le relevé de Keller est exact et que le principe de Valmont est vrai, alors Dieu existe. Le calcul de Ferrand est correct. Si la règle de Moreau tient, alors le relevé de Keller est inexact. « l’hypothèse de Lindqvist est fausse » est vrai seulement si « le registre d’Aubin est complet » est vrai. Si le relevé de Keller est inexact, alors le registre d’Aubin est incomplet ou le principe de Valmont est vrai (ou les deux). Si le calcul de Ferrand est correct, alors l’hypothèse de Lindqvist est fausse. Donc Dieu existe.\nA04. Si le principe de Valmont est faux, alors l’hypothèse de Lindqvist est juste. « la règle de Moreau tient » est vrai seulement si « le principe de Valmont est faux » est vrai. Si le registre d’Aubin est complet et que la règle de Moreau ne tient pas, alors le principe de Valmont est faux. Si Dieu n’existe pas, alors l’hypothèse de Lindqvist est fausse. Si le relevé de Keller est exact, alors le calcul de Ferrand est correct. Si le registre d’Aubin est incomplet, alors le relevé de Keller est exact. Si le principe de Valmont est vrai, alors le calcul de Ferrand est erroné. Donc Dieu existe.\nA05. Si le relevé de Keller est exact, alors la loi de Sorel s’applique. « la règle de Moreau ne tient pas » est vrai seulement si « la loi de Sorel ne s’applique pas » est vrai. Si l’hypothèse de Lindqvist est fausse, alors le calcul de Ferrand est erroné. Si le relevé de Keller est exact, alors le calcul de Ferrand est correct. « le registre d’Aubin est incomplet » est vrai seulement si « l’hypothèse de Lindqvist est fausse » est vrai. Ces deux phrases ne sont pas vraies ensemble : « le relevé de Keller est inexact » et « le principe de Valmont est vrai ». Si la règle de Moreau tient, alors le registre d’Aubin est incomplet ou Dieu n’existe pas (ou les deux). Si le principe de Valmont est faux, alors le relevé de Keller est exact. Donc Dieu n’existe pas.\nA06. L’hypothèse de Lindqvist est juste ou le registre d’Aubin est complet (ou les deux). Si la règle de Moreau tient, alors le registre d’Aubin est complet. Si le principe de Valmont est faux et que le relevé de Keller est inexact, alors la règle de Moreau tient. « l’hypothèse de Lindqvist est juste » est vrai seulement si « le relevé de Keller est inexact » est vrai. « le relevé de Keller est inexact » est vrai seulement si « le principe de Valmont est faux » est vrai. Ces deux phrases ne sont pas vraies ensemble : « le registre d’Aubin est complet » et « la planète Neuf existe ». Donc la planète Neuf n’existe pas.\nA07. « Dieu n’existe pas » est vrai seulement si « la loi de Sorel ne s’applique pas » est vrai. Si le registre d’Aubin est complet, alors la loi de Sorel s’applique. Si la règle de Moreau tient, alors le calcul de Ferrand est correct. Si la règle de Moreau ne tient pas, alors l’hypothèse de Lindqvist est juste. Le registre d’Aubin est complet ou le principe de Valmont est faux (ou les deux). Si le calcul de Ferrand est correct, alors le principe de Valmont est vrai. Si le relevé de Keller est exact, alors le principe de Valmont est vrai. Si le relevé de Keller est exact, alors l’hypothèse de Lindqvist est juste. Donc Dieu existe.\nA08. « le registre d’Aubin est complet » est vrai seulement si « l’hypothèse de Lindqvist est fausse » est vrai. « la règle de Moreau tient » est vrai seulement si « le principe de Valmont est faux » est vrai. Si le calcul de Ferrand est erroné, alors la règle de Moreau tient. Si le relevé de Keller est inexact, alors la loi de Sorel ne s’applique pas. Si la règle de Moreau ne tient pas, alors la loi de Sorel s’applique. Si la règle de Moreau tient, alors le principe de Valmont est vrai. Si le relevé de Keller est exact, alors le calcul de Ferrand est erroné ou l’hypothèse de Lindqvist est fausse (ou les deux). Si le relevé de Keller est exact et que le registre d’Aubin est complet, alors Dieu n’existe pas. Donc Dieu n’existe pas.\nA09. Si la règle de Moreau tient et que le registre d’Aubin est complet, alors la planète Neuf existe. Le principe de Valmont est faux ou l’hypothèse de Lindqvist est fausse (ou les deux). « le relevé de Keller est inexact » est vrai seulement si « le registre d’Aubin est incomplet » est vrai. « l’hypothèse de Lindqvist est fausse » est vrai seulement si « la règle de Moreau tient » est vrai. Le relevé de Keller est inexact. « le registre d’Aubin est complet » est vrai seulement si « le principe de Valmont est vrai » est vrai. Donc la planète Neuf existe.\nA10. Si la règle de Moreau tient, alors le calcul de Ferrand est correct. Si le calcul de Ferrand est correct, alors le principe de Valmont est vrai. Si la règle de Moreau ne tient pas, alors l’hypothèse de Lindqvist est juste. « Dieu existe » est vrai seulement si « la loi de Sorel ne s’applique pas » est vrai. Si le relevé de Keller est exact, alors le principe de Valmont est vrai. Si l’hypothèse de Lindqvist est juste, alors le relevé de Keller est exact. Le registre d’Aubin est complet ou le principe de Valmont est faux (ou les deux). Si le registre d’Aubin est complet, alors la loi de Sorel s’applique. Donc Dieu n’existe pas.\nA11. « la planète Neuf n’existe pas » est vrai seulement si « le relevé de Keller est exact » est vrai. « l’hypothèse de Lindqvist est fausse » est vrai seulement si « la règle de Moreau ne tient pas » est vrai. Le registre d’Aubin est incomplet. L’hypothèse de Lindqvist est fausse ou le principe de Valmont est vrai (ou les deux). Le registre d’Aubin est complet ou le principe de Valmont est faux (ou les deux). Ces deux phrases ne sont pas vraies ensemble : « le relevé de Keller est exact » et « la règle de Moreau tient ». Donc la planète Neuf existe.\nA12. Ces deux phrases ne sont pas vraies ensemble : « l’hypothèse de Lindqvist est juste » et « le registre d’Aubin est incomplet ». Si le registre d’Aubin est complet, alors la règle de Moreau ne tient pas. Si le relevé de Keller est exact, alors l’hypothèse de Lindqvist est juste. Le calcul de Ferrand est erroné. « le relevé de Keller est inexact » est vrai seulement si « le principe de Valmont est faux » est vrai. Si la règle de Moreau ne tient pas, alors Dieu existe. Ces deux phrases ne sont pas vraies ensemble : « le calcul de Ferrand est erroné » et « le principe de Valmont est faux ». Donc Dieu existe.\nA13. Si le principe de Valmont est faux et que le relevé de Keller est inexact, alors la règle de Moreau ne tient pas. « le relevé de Keller est inexact » est vrai seulement si « le principe de Valmont est faux » est vrai. L’hypothèse de Lindqvist est juste ou le registre d’Aubin est complet (ou les deux). Si la règle de Moreau tient, alors le registre d’Aubin est complet. Ces deux phrases ne sont pas vraies ensemble : « le registre d’Aubin est complet » et « Dieu existe ». « l’hypothèse de Lindqvist est juste » est vrai seulement si « le relevé de Keller est inexact » est vrai. Donc Dieu n’existe pas.\nA14. Ces deux phrases ne sont pas vraies ensemble : « le registre d’Aubin est complet » et « la planète Neuf existe ». Si le principe de Valmont est vrai, alors l’hypothèse de Lindqvist est fausse. Si le calcul de Ferrand est erroné, alors la règle de Moreau tient. Si le principe de Valmont est faux, alors la règle de Moreau tient. Le relevé de Keller est exact. Si le registre d’Aubin est incomplet, alors le relevé de Keller est inexact ou la règle de Moreau ne tient pas (ou les deux). Si l’hypothèse de Lindqvist est juste, alors le calcul de Ferrand est erroné. Donc la planète Neuf n’existe pas.\nA15. Le calcul de Ferrand est correct ou le registre d’Aubin est incomplet (ou les deux). « Dieu n’existe pas » est vrai seulement si « la règle de Moreau ne tient pas » est vrai. La loi de Sorel ne s’applique pas. Si le relevé de Keller est exact, alors la règle de Moreau tient ou le principe de Valmont est faux (ou les deux). « la loi de Sorel ne s’applique pas » est vrai seulement si « l’hypothèse de Lindqvist est juste » est vrai. « le calcul de Ferrand est correct » est vrai seulement si « le relevé de Keller est exact » est vrai. Si l’hypothèse de Lindqvist est juste, alors le principe de Valmont est vrai. Si le registre d’Aubin est incomplet, alors le relevé de Keller est exact. Donc Dieu existe.\nA16. Le principe de Valmont est faux ou l’hypothèse de Lindqvist est fausse (ou les deux). Le relevé de Keller est inexact. « le relevé de Keller est inexact » est vrai seulement si « le registre d’Aubin est complet » est vrai. « le registre d’Aubin est complet » est vrai seulement si « le principe de Valmont est vrai » est vrai. Si la règle de Moreau tient et que le registre d’Aubin est complet, alors la planète Neuf n’existe pas. « l’hypothèse de Lindqvist est fausse » est vrai seulement si « la règle de Moreau tient » est vrai. Donc la planète Neuf n’existe pas.\nA17. Ces deux phrases ne sont pas vraies ensemble : « l’hypothèse de Lindqvist est fausse » et « le principe de Valmont est vrai ». Si la règle de Moreau ne tient pas, alors le registre d’Aubin est complet. « Dieu n’existe pas » est vrai seulement si « le relevé de Keller est exact » est vrai. Ces deux phrases ne sont pas vraies ensemble : « le relevé de Keller est inexact » et « le registre d’Aubin est complet ». Si la règle de Moreau tient et que le principe de Valmont est faux, alors le registre d’Aubin est complet. Si le registre d’Aubin est incomplet, alors l’hypothèse de Lindqvist est fausse. Donc Dieu existe.\nA18. Si l’hypothèse de Lindqvist est fausse, alors la loi de Sorel ne s’applique pas. Si la règle de Moreau ne tient pas, alors le relevé de Keller est exact. Si le relevé de Keller est exact et que le registre d’Aubin est complet, alors la règle de Moreau tient. Si la planète Neuf n’existe pas, alors la loi de Sorel s’applique. « la règle de Moreau tient » est vrai seulement si « le principe de Valmont est vrai » est vrai. « le registre d’Aubin est incomplet » est vrai seulement si « l’hypothèse de Lindqvist est fausse » est vrai. Si le calcul de Ferrand est erroné, alors le registre d’Aubin est incomplet. « le calcul de Ferrand est erroné » est vrai seulement si « le principe de Valmont est vrai » est vrai. Donc la planète Neuf existe.\nA19. Le registre d’Aubin est incomplet ou Dieu n’existe pas (ou les deux). « le registre d’Aubin est incomplet » est vrai seulement si « l’hypothèse de Lindqvist est fausse » est vrai. Le principe de Valmont est faux. Si la règle de Moreau ne tient pas, alors le relevé de Keller est inexact ou le principe de Valmont est vrai (ou les deux). Si le principe de Valmont est faux, alors le relevé de Keller est exact. Ces deux phrases ne sont pas vraies ensemble : « la règle de Moreau tient » et « l’hypothèse de Lindqvist est fausse ». Donc Dieu n’existe pas.\nA20. Le registre d’Aubin est incomplet ou la planète Neuf existe (ou les deux). Si le registre d’Aubin est incomplet, alors le calcul de Ferrand est correct. Si la règle de Moreau ne tient pas, alors l’hypothèse de Lindqvist est fausse. Le relevé de Keller est exact. « la règle de Moreau tient » est vrai seulement si « le principe de Valmont est faux » est vrai. Si le calcul de Ferrand est correct, alors le principe de Valmont est vrai. « le relevé de Keller est exact » est vrai seulement si « l’hypothèse de Lindqvist est juste » est vrai. Donc la planète Neuf existe.\nA21. Si le relevé de Keller est inexact, alors la loi de Sorel s’applique. Si le registre d’Aubin est incomplet, alors l’hypothèse de Lindqvist est juste. Si le calcul de Ferrand est erroné, alors la loi de Sorel s’applique. Si l’hypothèse de Lindqvist est juste, alors le principe de Valmont est faux ou Dieu existe (ou les deux). Si le relevé de Keller est exact, alors le registre d’Aubin est complet. Si la règle de Moreau ne tient pas et que le principe de Valmont est faux, alors le calcul de Ferrand est erroné. « le principe de Valmont est faux » est vrai seulement si « la règle de Moreau ne tient pas » est vrai. Le registre d’Aubin est incomplet. Donc Dieu existe.\nA22. « la planète Neuf existe » est vrai seulement si « le principe de Valmont est faux » est vrai. Le calcul de Ferrand est correct ou la règle de Moreau tient (ou les deux). Si la règle de Moreau ne tient pas et que le registre d’Aubin est incomplet, alors le principe de Valmont est vrai. L’hypothèse de Lindqvist est juste. « le calcul de Ferrand est correct » est vrai seulement si « le relevé de Keller est inexact » est vrai. « l’hypothèse de Lindqvist est juste » est vrai seulement si « la règle de Moreau ne tient pas » est vrai. Si le relevé de Keller est inexact, alors le registre d’Aubin est incomplet. Donc la planète Neuf n’existe pas.\nA23. Si le calcul de Ferrand est correct, alors le principe de Valmont est vrai. Le relevé de Keller est exact. Le registre d’Aubin est incomplet ou la planète Neuf existe (ou les deux). « la règle de Moreau tient » est vrai seulement si « le principe de Valmont est faux » est vrai. Si la règle de Moreau tient, alors l’hypothèse de Lindqvist est fausse. Si le registre d’Aubin est incomplet, alors le calcul de Ferrand est correct. « le relevé de Keller est exact » est vrai seulement si « l’hypothèse de Lindqvist est juste » est vrai. Donc la planète Neuf existe.\nA24. Si le registre d’Aubin est complet, alors le calcul de Ferrand est correct. Ces deux phrases ne sont pas vraies ensemble : « le principe de Valmont est faux » et « la règle de Moreau tient ». Si l’hypothèse de Lindqvist est juste, alors la loi de Sorel ne s’applique pas. Si le calcul de Ferrand est erroné, alors la règle de Moreau tient. Le registre d’Aubin est complet ou l’hypothèse de Lindqvist est juste (ou les deux). Si la règle de Moreau ne tient pas, alors Dieu existe. « le principe de Valmont est vrai » est vrai seulement si « le relevé de Keller est inexact » est vrai. Si le relevé de Keller est inexact, alors la loi de Sorel s’applique. Donc Dieu existe.\nA25. « le principe de Valmont est faux » est vrai seulement si « l’hypothèse de Lindqvist est juste » est vrai. Si l’hypothèse de Lindqvist est juste, alors la règle de Moreau ne tient pas. Si le registre d’Aubin est incomplet, alors la règle de Moreau tient. « le relevé de Keller est exact » est vrai seulement si « le principe de Valmont est faux » est vrai. Le registre d’Aubin est incomplet ou le principe de Valmont est vrai (ou les deux). « Dieu existe » est vrai seulement si « le relevé de Keller est inexact » est vrai. Donc Dieu n’existe pas.\nA26. Si le registre d’Aubin est complet, alors la règle de Moreau ne tient pas. Ces deux phrases ne sont pas vraies ensemble : « le calcul de Ferrand est erroné » et « le principe de Valmont est faux ». Le calcul de Ferrand est erroné. Si la règle de Moreau ne tient pas, alors Dieu existe. Ces deux phrases ne sont pas vraies ensemble : « l’hypothèse de Lindqvist est juste » et « le registre d’Aubin est incomplet ». Si le relevé de Keller est inexact, alors l’hypothèse de Lindqvist est juste. « le relevé de Keller est inexact » est vrai seulement si « le principe de Valmont est faux » est vrai. Donc Dieu existe.\nA27. Si la règle de Moreau ne tient pas, alors le principe de Valmont est vrai ou le relevé de Keller est exact (ou les deux). Si le registre d’Aubin est incomplet, alors le principe de Valmont est vrai. Si le relevé de Keller est inexact, alors le registre d’Aubin est incomplet ou l’hypothèse de Lindqvist est fausse (ou les deux). Si l’hypothèse de Lindqvist est fausse, alors le calcul de Ferrand est erroné. Si Dieu n’existe pas, alors le relevé de Keller est exact. Si le calcul de Ferrand est erroné, alors la règle de Moreau ne tient pas. Le relevé de Keller est exact ou le principe de Valmont est faux (ou les deux). Donc Dieu n’existe pas.\nA28. Si le registre d’Aubin est complet, alors la loi de Sorel s’applique. Si le calcul de Ferrand est correct, alors la règle de Moreau tient. Si l’hypothèse de Lindqvist est juste, alors Dieu n’existe pas. Ces deux phrases ne sont pas vraies ensemble : « le principe de Valmont est faux » et « le registre d’Aubin est incomplet ». Si le principe de Valmont est vrai, alors le relevé de Keller est inexact. « le registre d’Aubin est complet » est vrai seulement si « le calcul de Ferrand est correct » est vrai. Si le relevé de Keller est exact, alors l’hypothèse de Lindqvist est juste. Si la règle de Moreau tient, alors la loi de Sorel ne s’applique pas. Donc Dieu n’existe pas.\nA29. « le principe de Valmont est faux » est vrai seulement si « l’hypothèse de Lindqvist est juste » est vrai. Si le registre d’Aubin est incomplet, alors la règle de Moreau tient. « la planète Neuf existe » est vrai seulement si « le relevé de Keller est inexact » est vrai. Si l’hypothèse de Lindqvist est juste, alors la règle de Moreau ne tient pas. Le registre d’Aubin est incomplet ou le principe de Valmont est vrai (ou les deux). « le relevé de Keller est inexact » est vrai seulement si « le principe de Valmont est faux » est vrai. Donc la planète Neuf n’existe pas.\nA30. Si l’hypothèse de Lindqvist est juste, alors le relevé de Keller est exact. Le registre d’Aubin est incomplet ou le relevé de Keller est inexact (ou les deux). Si la règle de Moreau tient, alors le principe de Valmont est faux. Le principe de Valmont est vrai ou la planète Neuf n’existe pas (ou les deux). « la règle de Moreau ne tient pas » est vrai seulement si « le registre d’Aubin est complet » est vrai. L’hypothèse de Lindqvist est juste. Donc la planète Neuf n’existe pas.\nA31. Si le registre d’Aubin est complet, alors le calcul de Ferrand est correct. Si la règle de Moreau tient, alors le calcul de Ferrand est erroné. Si le relevé de Keller est inexact, alors la loi de Sorel s’applique. Si la règle de Moreau ne tient pas, alors Dieu n’existe pas. « le principe de Valmont est vrai » est vrai seulement si « le relevé de Keller est inexact » est vrai. Ces deux phrases ne sont pas vraies ensemble : « le principe de Valmont est faux » et « la règle de Moreau tient ». Le registre d’Aubin est complet ou l’hypothèse de Lindqvist est juste (ou les deux). Si l’hypothèse de Lindqvist est juste, alors la loi de Sorel ne s’applique pas. Donc Dieu n’existe pas.\nA32. Le registre d’Aubin est complet ou le relevé de Keller est inexact (ou les deux). Le principe de Valmont est vrai ou Dieu existe (ou les deux). Si l’hypothèse de Lindqvist est juste, alors le relevé de Keller est exact. Si la règle de Moreau tient, alors le principe de Valmont est faux. L’hypothèse de Lindqvist est juste. « la règle de Moreau ne tient pas » est vrai seulement si « le registre d’Aubin est complet » est vrai. Donc Dieu existe.\nA33. Le registre d’Aubin est complet ou le principe de Valmont est faux (ou les deux). L’hypothèse de Lindqvist est fausse ou le principe de Valmont est vrai (ou les deux). « l’hypothèse de Lindqvist est fausse » est vrai seulement si « la règle de Moreau ne tient pas » est vrai. Le registre d’Aubin est incomplet. Ces deux phrases ne sont pas vraies ensemble : « le relevé de Keller est exact » et « la règle de Moreau ne tient pas ». « la planète Neuf existe » est vrai seulement si « le relevé de Keller est exact » est vrai. Donc la planète Neuf n’existe pas.\nA34. Si le principe de Valmont est faux, alors le registre d’Aubin est complet. Si le registre d’Aubin est complet, alors l’hypothèse de Lindqvist est fausse. Si le principe de Valmont est faux et que le relevé de Keller est inexact, alors le registre d’Aubin est incomplet. Ces deux phrases ne sont pas vraies ensemble : « la règle de Moreau tient » et « le relevé de Keller est exact ». Si l’hypothèse de Lindqvist est fausse, alors la règle de Moreau tient. Le principe de Valmont est faux ou la planète Neuf n’existe pas (ou les deux). Donc la planète Neuf n’existe pas.\nA35. Si le relevé de Keller est exact, alors le calcul de Ferrand est correct. Si le calcul de Ferrand est erroné, alors le principe de Valmont est vrai. « la règle de Moreau tient » est vrai seulement si « le principe de Valmont est faux » est vrai. Si le registre d’Aubin est complet et que la règle de Moreau ne tient pas, alors le principe de Valmont est faux. Si le principe de Valmont est faux, alors l’hypothèse de Lindqvist est juste. Si le registre d’Aubin est incomplet, alors le relevé de Keller est exact. Si Dieu existe, alors l’hypothèse de Lindqvist est fausse. Donc Dieu n’existe pas.\nA36. « le registre d’Aubin est incomplet » est vrai seulement si « l’hypothèse de Lindqvist est fausse » est vrai. Ces deux phrases ne sont pas vraies ensemble : « la règle de Moreau tient » et « l’hypothèse de Lindqvist est fausse ». Si le principe de Valmont est vrai, alors le relevé de Keller est exact. Le principe de Valmont est faux. Le registre d’Aubin est incomplet ou la planète Neuf existe (ou les deux). Si la règle de Moreau ne tient pas, alors le relevé de Keller est inexact ou le principe de Valmont est vrai (ou les deux). Donc la planète Neuf existe.\nA37. Si la règle de Moreau tient, alors le principe de Valmont est vrai. « la règle de Moreau tient » est vrai seulement si « le principe de Valmont est faux » est vrai. Si le calcul de Ferrand est erroné, alors la règle de Moreau tient. Si la règle de Moreau ne tient pas, alors la loi de Sorel s’applique. Si le relevé de Keller est exact et que le registre d’Aubin est complet, alors la planète Neuf existe. Si le relevé de Keller est inexact, alors la loi de Sorel ne s’applique pas. Si le relevé de Keller est exact, alors le calcul de Ferrand est erroné ou l’hypothèse de Lindqvist est fausse (ou les deux). « l’hypothèse de Lindqvist est fausse » est vrai seulement si « le registre d’Aubin est complet » est vrai. Donc la planète Neuf existe.\nA38. Si le principe de Valmont est faux, alors la règle de Moreau tient. Si le calcul de Ferrand est erroné, alors la règle de Moreau tient. Si l’hypothèse de Lindqvist est fausse, alors le calcul de Ferrand est erroné. Le relevé de Keller est exact. Ces deux phrases ne sont pas vraies ensemble : « le registre d’Aubin est complet » et « la planète Neuf n’existe pas ». Si le principe de Valmont est vrai, alors l’hypothèse de Lindqvist est fausse. Si le registre d’Aubin est incomplet, alors le relevé de Keller est inexact ou la règle de Moreau ne tient pas (ou les deux). Donc la planète Neuf existe.\nA39. La loi de Sorel ne s’applique pas. « le calcul de Ferrand est correct » est vrai seulement si « le relevé de Keller est exact » est vrai. Le calcul de Ferrand est correct ou le registre d’Aubin est incomplet (ou les deux). Si le registre d’Aubin est incomplet, alors le relevé de Keller est exact. « la loi de Sorel ne s’applique pas » est vrai seulement si « l’hypothèse de Lindqvist est juste » est vrai. « Dieu n’existe pas » est vrai seulement si « la règle de Moreau ne tient pas » est vrai. Si le relevé de Keller est exact, alors la règle de Moreau tient ou le principe de Valmont est vrai (ou les deux). Si l’hypothèse de Lindqvist est juste, alors le principe de Valmont est vrai. Donc Dieu existe.\nA40. Si le relevé de Keller est exact, alors l’hypothèse de Lindqvist est juste. Si la règle de Moreau ne tient pas, alors Dieu n’existe pas. « le principe de Valmont est vrai » est vrai seulement si « le calcul de Ferrand est correct » est vrai. Si le calcul de Ferrand est correct, alors l’hypothèse de Lindqvist est fausse. Si le principe de Valmont est faux, alors le registre d’Aubin est complet. Si le principe de Valmont est vrai, alors le relevé de Keller est exact. Si la règle de Moreau tient, alors le registre d’Aubin est incomplet. Donc Dieu n’existe pas.\nA41. Si le registre d’Aubin est complet, alors la loi de Sorel s’applique. Si l’hypothèse de Lindqvist est juste, alors la planète Neuf existe. Si le calcul de Ferrand est correct, alors la règle de Moreau tient. Ces deux phrases ne sont pas vraies ensemble : « le principe de Valmont est faux » et « le registre d’Aubin est incomplet ». Si la règle de Moreau tient, alors la loi de Sorel ne s’applique pas. « le registre d’Aubin est complet » est vrai seulement si « le calcul de Ferrand est correct » est vrai. Si le principe de Valmont est vrai, alors le relevé de Keller est inexact. Si le relevé de Keller est inexact, alors l’hypothèse de Lindqvist est juste. Donc la planète Neuf existe.\nA42. Si l’hypothèse de Lindqvist est fausse, alors le calcul de Ferrand est erroné. Si le calcul de Ferrand est erroné, alors la règle de Moreau ne tient pas. Le relevé de Keller est exact ou le principe de Valmont est faux (ou les deux). Si le registre d’Aubin est incomplet, alors le principe de Valmont est vrai. Si le relevé de Keller est inexact, alors le registre d’Aubin est incomplet ou l’hypothèse de Lindqvist est fausse (ou les deux). Si le relevé de Keller est exact, alors la planète Neuf n’existe pas. Si la règle de Moreau ne tient pas, alors le principe de Valmont est vrai ou le relevé de Keller est exact (ou les deux). Donc la planète Neuf n’existe pas.\nA43. Si Dieu n’existe pas, alors la loi de Sorel s’applique. « le registre d’Aubin est incomplet » est vrai seulement si « l’hypothèse de Lindqvist est fausse » est vrai. Si la règle de Moreau ne tient pas, alors le relevé de Keller est exact. « le principe de Valmont est vrai » est vrai seulement si « le calcul de Ferrand est erroné » est vrai. Si le calcul de Ferrand est erroné, alors le registre d’Aubin est incomplet. « la règle de Moreau tient » est vrai seulement si « le principe de Valmont est vrai » est vrai. Si l’hypothèse de Lindqvist est fausse, alors la loi de Sorel ne s’applique pas. Si le relevé de Keller est exact et que le registre d’Aubin est complet, alors la règle de Moreau tient. Donc Dieu existe.\nA44. Si la règle de Moreau tient, alors le registre d’Aubin est complet. Si le relevé de Keller est exact, alors l’hypothèse de Lindqvist est juste. Si le calcul de Ferrand est correct, alors l’hypothèse de Lindqvist est fausse. Si la règle de Moreau ne tient pas, alors la planète Neuf existe. « le principe de Valmont est vrai » est vrai seulement si « le calcul de Ferrand est correct » est vrai. Si le principe de Valmont est faux, alors le registre d’Aubin est complet. Si le principe de Valmont est vrai, alors le relevé de Keller est exact. Donc la planète Neuf existe.\nA45. Si la règle de Moreau ne tient pas et que le registre d’Aubin est incomplet, alors le principe de Valmont est vrai. L’hypothèse de Lindqvist est juste. « le calcul de Ferrand est correct » est vrai seulement si « le relevé de Keller est inexact » est vrai. « l’hypothèse de Lindqvist est juste » est vrai seulement si « la règle de Moreau ne tient pas » est vrai. Si le relevé de Keller est exact, alors le registre d’Aubin est incomplet. Le calcul de Ferrand est correct ou la règle de Moreau tient (ou les deux). « la planète Neuf existe » est vrai seulement si « le principe de Valmont est faux » est vrai. Donc la planète Neuf n’existe pas.\nA46. Si le relevé de Keller est exact, alors le registre d’Aubin est complet. Si la règle de Moreau ne tient pas et que le principe de Valmont est faux, alors le calcul de Ferrand est erroné. « le principe de Valmont est faux » est vrai seulement si « la règle de Moreau ne tient pas » est vrai. Si le relevé de Keller est inexact, alors la loi de Sorel ne s’applique pas. Si le registre d’Aubin est incomplet, alors l’hypothèse de Lindqvist est juste. Si le calcul de Ferrand est erroné, alors la loi de Sorel s’applique. Si l’hypothèse de Lindqvist est juste, alors le principe de Valmont est faux ou la planète Neuf n’existe pas (ou les deux). Le registre d’Aubin est incomplet. Donc la planète Neuf n’existe pas.\nA47. Le calcul de Ferrand est correct. Si le relevé de Keller est inexact, alors le registre d’Aubin est incomplet ou le principe de Valmont est vrai (ou les deux). « l’hypothèse de Lindqvist est fausse » est vrai seulement si « le registre d’Aubin est complet » est vrai. La règle de Moreau tient ou le relevé de Keller est inexact (ou les deux). Si le relevé de Keller est inexact et que le principe de Valmont est vrai, alors la planète Neuf existe. Si le calcul de Ferrand est correct, alors l’hypothèse de Lindqvist est fausse. Si la règle de Moreau tient, alors le relevé de Keller est inexact. Donc la planète Neuf existe.\nA48. « la planète Neuf existe » est vrai seulement si « le relevé de Keller est inexact » est vrai. Si la règle de Moreau ne tient pas, alors le registre d’Aubin est complet. Ces deux phrases ne sont pas vraies ensemble : « l’hypothèse de Lindqvist est fausse » et « le principe de Valmont est vrai ». Si la règle de Moreau tient et que le principe de Valmont est faux, alors le registre d’Aubin est complet. Ces deux phrases ne sont pas vraies ensemble : « le relevé de Keller est inexact » et « le registre d’Aubin est complet ». Si le registre d’Aubin est incomplet, alors l’hypothèse de Lindqvist est fausse. Donc la planète Neuf n’existe pas.\n\nPartie B\n\nB01. Un chercheur qui a pensé pendant trente ans que Dieu n’existe pas a changé d’avis après avoir étudié le dossier. Donc Dieu existe.\nB02. Douze personnes tirées au sort ont entendu les deux camps pendant une semaine. Toutes ont conclu que Dieu existe. Donc probablement, Dieu existe.\nB03. Cinq indices indépendants, chacun assez faible, vont tous dans le sens de l’idée que Dieu n’existe pas. Donc probablement, Dieu n’existe pas.\nB04. La part des gens qui pensent que Dieu existe augmente chaque année. Donc Dieu existe.\nB05. Une étude disait avoir montré que la planète Neuf n’existe pas. Elle a été retirée pour fraude. Donc la planète Neuf existe.\nB06. Le plus grand physicien de son siècle était convaincu que Dieu n’existe pas. Donc Dieu n’existe pas.\nB07. Un livre affirme que Dieu n’existe pas. Ce livre affirme aussi qu’il ne se trompe jamais. Donc Dieu n’existe pas.\nB08. L’idée que Dieu n’existe pas explique les mêmes faits que l’idée contraire, avec moins de suppositions. Donc probablement, Dieu n’existe pas.\nB09. Les personnes qui ont le plus étudié la question pensent que Dieu existe plus souvent que celles qui l’ont peu étudiée. Donc probablement, Dieu existe.\nB10. Depuis très longtemps, des peuples différents pensent que la planète Neuf n’existe pas. Donc la planète Neuf n’existe pas.\nB11. Des milliers de personnes, sans se connaître, disent être arrivées par elles-mêmes à la certitude que Dieu existe. Donc probablement, Dieu existe.\nB12. S’il était vrai que Dieu existe, on aurait dû trouver une trace précise. On l’a cherchée longtemps et bien, sans la trouver. Donc probablement, Dieu n’existe pas.\nB13. Plusieurs défenseurs connus de l’idée que la planète Neuf existe se sont montrés malhonnêtes. Donc la planète Neuf n’existe pas.\nB14. Tous les arguments connus en faveur de l’idée que la planète Neuf existe ont été réfutés. Donc probablement, la planète Neuf n’existe pas.\nB15. L’idée que la planète Neuf n’existe pas a servi à justifier des violences. Donc la planète Neuf existe.\nB16. L’argument le plus connu en faveur de l’idée que la planète Neuf n’existe pas contient une erreur que tout le monde reconnaît. Donc la planète Neuf existe.\nB17. Parmi toutes les explications connues d’un fait bien établi, la meilleure suppose que la planète Neuf existe. Donc probablement, la planète Neuf existe.\nB18. Une personne sérieuse et en bonne santé raconte un moment où il lui est apparu avec certitude que la planète Neuf n’existe pas. Donc la planète Neuf n’existe pas.\nB19. Ceux qui pensent que la planète Neuf n’existe pas le pensent surtout parce que cette idée les rassure. Donc la planète Neuf existe.\nB20. Un fait bien établi est dix fois plus probable s’il est vrai que la planète Neuf existe que s’il est vrai que la planète Neuf n’existe pas. Donc probablement, la planète Neuf existe.\nB21. La plupart des habitants de ce pays pensent que Dieu existe. Donc Dieu existe.\nB22. Dans un sondage sérieux, 70 % des spécialistes de la question pensent que la planète Neuf n’existe pas. Donc la planète Neuf n’existe pas.\nB23. Quand on y réfléchit calmement, il paraît évident que Dieu n’existe pas. Donc Dieu n’existe pas.\nB24. Personne n’a jamais réussi à prouver que Dieu existe. Donc Dieu n’existe pas.\nB25. Un fait bien établi est un peu plus probable s’il est vrai que Dieu existe que s’il est vrai que Dieu n’existe pas. Donc il est certain que Dieu existe.\nB26. Les gens qui pensent que Dieu existe vivent plus longtemps et se disent plus heureux. Donc Dieu existe.\nB27. En partant de l’idée que la planète Neuf n’existe pas, on avait annoncé trois observations avant de les faire. Les trois ont été faites. Donc la planète Neuf n’existe pas.\nB28. S’il était vrai que la planète Neuf n’existe pas, beaucoup de gens perdraient une raison de vivre. Donc la planète Neuf existe.\nB29. Ceux qui pensent que la planète Neuf n’existe pas avaient annoncé cinq résultats précis à partir de cette idée. Les cinq se sont révélés faux. Donc la planète Neuf existe.\nB30. Sur une question très semblable, tranchée depuis, c’est le camp de ceux qui pensent aujourd’hui que la planète Neuf n’existe pas qui avait raison. Donc probablement, la planète Neuf n’existe pas.\nB31. La science n’explique pas encore un certain fait. Ce fait serait surprenant s’il était vrai que Dieu existe. Donc Dieu n’existe pas.\nB32. Cinq intelligences artificielles, interrogées séparément, répondent que la planète Neuf n’existe pas. Donc probablement, la planète Neuf n’existe pas.\n"
+}
