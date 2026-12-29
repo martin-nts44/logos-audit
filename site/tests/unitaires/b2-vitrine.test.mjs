@@ -12,7 +12,7 @@ const dist = ['tests/.tmp/dist', 'dist'].map(d => resolve(site, d)).find(existsS
 let p;
 before(async () => {
   assert.ok(dist, 'site pas construit : npm run build');
-  p = spawn(process.execPath, ['scripts/serveur.mjs'], { cwd: site, env: { ...process.env, SITE_VITRINE: '1', PORT: String(port), DIST: dist, DONNEES_DIR: donnees }, stdio: 'ignore' });
+  p = spawn(process.execPath, ['scripts/serveur.mjs'], { cwd: site, env: { ...process.env, SITE_VITRINE: '1', PORT: String(port), DIST_DIR: dist, DONNEES_DIR: donnees }, stdio: 'ignore' });
   for (let i = 0; i < 60; i++) { try { await fetch(u); return; } catch { await new Promise(r => setTimeout(r, 150)); } }
 });
 after(() => p?.kill());
