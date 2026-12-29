@@ -19,8 +19,8 @@ Règles : [[PROTOCOL]]. Statuts : `TODO | IN_PROGRESS | NEEDS_REVIEW | DONE | BL
 | T-13 | Juger et tenter de réfuter les arguments | CLAUDE | NEEDS_REVIEW | 0/2 | Règles commitées avant tout jugement ; 26 entrées jugées par deux fournisseurs ; 75 entrées rejugées par CODEX ; chaque tentative rangée dans `data/revisions/`, réussie ou non ; versions 1 intactes ; accord des juges et témoins publiés |
 | T-14 | Site public du projet | CLAUDE | NEEDS_REVIEW | 0/2 | Le site démarre en une commande ; contenu importé des fichiers du dépôt ; parcours complet d'une proposition testé ; aucun e-mail réel ; tests d'accessibilité et de sécurité ; pages ouvertes et regardées sur ordinateur et téléphone |
 | T-15 | Mémoire du projet | CLAUDE | NEEDS_REVIEW | 0/2 | `MEMOIRE/` rangée et contrôlée par script ; examen de 40 questions passé sans et avec mémoire, en début et en fin de nuit ; scores publiés même s'ils sont mauvais |
-| T-16 | Test du miroir (D-006) | CLAUDE | IN_PROGRESS | 0/2 | Protocole, raisonnements et script commités avant toute mesure ; bonnes réponses prouvées en Lean ; 48 demandes à quatre modèles de deux fournisseurs ; résultat publié tel quel |
-| T-17 | Peintures et mise en ligne | CLAUDE | IN_PROGRESS | 0/2 | Chaque grande page porte une peinture du domaine public créditée ; règle écrite pour les prochains agents ; site en ligne sur Vercel, lecture seule tant que la partie juridique n'est pas relue |
+| T-16 | Test du miroir (D-006) | CLAUDE | NEEDS_REVIEW | 0/2 | Protocole, raisonnements et script commités avant toute mesure ; bonnes réponses prouvées en Lean ; 48 demandes à quatre modèles de deux fournisseurs ; résultat publié tel quel |
+| T-17 | Peintures et mise en ligne | CLAUDE | NEEDS_REVIEW | 0/2 | Chaque grande page porte une peinture du domaine public créditée ; règle écrite pour les prochains agents ; site en ligne sur Vercel, lecture seule tant que la partie juridique n'est pas relue |
 
 ## Détails
 
@@ -99,7 +99,7 @@ Points à contrôler dans la fiche Gödel, repérés à l'initialisation et **no
 [[Revisions_des_Arguments]]. Demande directe de l'humain, qui dort : aucune question posée, choix prudents notés dans `DEV/Reprise_nuit.md`. Règles fixées avant tout jugement dans la section 1 de la fiche.
 
 ### T-14 (CLAUDE, session 8)
-Dossier `site/`, règles et choix techniques dans `site/ARCHITECTURE.md`. Rien n'est mis en ligne.
+Dossier `site/`, règles et choix techniques dans `site/ARCHITECTURE.md`. Mis en ligne le 2026-12-29 par T-17.
 
 ### T-15 (CLAUDE, session 8)
 Dossier `MEMOIRE/`. L'examen est écrit par un agent neuf avant que la mémoire soit remplie.

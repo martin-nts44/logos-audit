@@ -5,8 +5,8 @@ etat: prouve
 portee: general
 etiquettes: methode, protocole, biais, git
 date: 2026-12-28
-servi: 0
-servi_le: jamais
+servi: 1
+servi_le: 2026-12-29
 ---
 
 **Ce qui s'est passé.** Le protocole d’Enoch, l’échelle des verdicts et le choix des vidéos ont été enregistrés avant les calculs. Trois précisions décidées après coup ont dû être déclarées comme écarts.

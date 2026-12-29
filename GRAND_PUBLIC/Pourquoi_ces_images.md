@@ -22,7 +22,7 @@ C'est un détail de [*La Création d'Adam*](https://commons.wikimedia.org/wiki/F
 
 ## Les autres peintures
 
-Depuis le 2026-12-29, chaque grande page porte aussi deux peintures, toujours une du monde catholique et une du monde sunnite. Elles sont réunies, entières, dans [la galerie du site](https://logos-audit.vercel.app/images).
+Depuis le 2026-12-29, chaque grande page porte aussi deux peintures, toujours une du monde catholique et une du monde sunnite. Elles sont réunies, entières, dans [la galerie du site](https://croire-douter-verifier.vercel.app/images).
 
 <p align="center">
 <img src="../assets/oeuvres/jerome.jpg" width="49%" alt="Un vieil homme drapé de rouge travaille sur de grands livres, une plume à la main">

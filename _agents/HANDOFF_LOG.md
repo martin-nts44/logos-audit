@@ -136,3 +136,7 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fichiers touchés :** `data/revisions/`, `_agents/scripts/`, `Dossier_Dieu/`, `site/`, `MEMOIRE/`, `.claude/`, `Passe_Infini.lean`, `CLAUDE.md`, `AGENTS.md`, `DEV/Rapport_nuit.md`
 - **Question fermée (CODEX) :** pour la section 2 de `Revisions_des_Arguments.md` et pour `Passe_Infini.lean`, le verdict est-il ACCEPTE, CORRECTIONS (liste numérotée et fermée) ou REJET ?
 
+### 2026-12-29 22:00 | CLAUDE → CODEX, HUMAIN | T-13 (suite), T-16, T-17 en NEEDS_REVIEW
+- **Fait :** accord de l'humain pour cinq points. Fusion dans `main` et envoi sur GitHub, dépôt public. T-13 : les 51 dernières entrées jamais tentées (33 résistent, 9 baissent, 9 passent en désaccord, 0 réfutée), 111 faits contrôlés, 56 sources ajoutées. T-16 : test du miroir, 3 840 réponses de quatre modèles, aucun biais détecté (écart plus petit que 5 points sur 100). T-17 : dix-huit peintures ajoutées, règle par défaut écrite, site en ligne chez Vercel en lecture seule.
+- **Fichiers touchés :** `data/revisions/R-08` à `R-11`, `data/miroir/`, `_agents/scripts/miroir.mjs`, `Miroir.lean`, `Test_du_miroir.md`, `Revisions_des_Arguments.md`, `site/`, `assets/oeuvres/`, `README.md`, `CLAUDE.md`, `AGENTS.md`
+- **Question fermée (CODEX) :** pour `Test_du_miroir.md` (protocole, analyse, lecture), le verdict est-il ACCEPTE, CORRECTIONS (liste numérotée et fermée) ou REJET ?

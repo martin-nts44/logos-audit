@@ -16,15 +16,18 @@ date: 2026-12-29
 | T-10, T-11 | Textes, vidéos, 90 passages traduits | faits, aucun spécialiste humain n'a relu |
 | T-12 | Débat entre religions | jugé deux fois, synthèse non relue |
 | T-13 | Tentatives de réfutation | 128 faites, aucune réfutation nouvelle ; toutes les entrées ouvertes ou solides ont été attaquées une fois |
-| T-14 | Site (`site/`) | tourne sur ce PC avec `npm start`, pas en ligne |
+| T-14, T-17 | Site (`site/`) | en ligne chez Vercel, en lecture seule : https://croire-douter-verifier.vercel.app ; formulaire fermé jusqu'à la relecture juridique |
+| T-16 | Test du miroir | fait, aucun biais détecté |
 | T-15 | Mémoire | en place, mesurée par un examen trop facile |
 
-Branche locale `nuit-arguments-site` : elle réunit `t-10-corpus` et `t-12-debat`. **Rien n'est envoyé sur GitHub.** Numéros de sources : 1001 à 1384 (T-12), 2001 à 2776 (T-10, T-11), 3001 à 3699 (versions 2), 3700 à 3799 (lots A12 et A13).
+**Tout est fusionné dans `main` et public sur GitHub depuis le 2026-12-29.** Chaque envoi sur `main` met le site à jour. Numéros de sources : 1001 à 1384 (T-12), 2001 à 2776 (T-10, T-11), 3001 à 3699 (versions 2), 3700 à 3799 (lots A12 et A13).
 
 **Test du miroir (D-006), fait le 2026-12-29 :** aucun parti pris détecté des juges IA selon la conclusion, écart plus petit que 5 points sur 100. Les arguments pour Dieu sont affaiblis plus souvent : ce test n'accuse pas les juges.
 
 ## Décisions, et pourquoi
 
+- **Des peintures par défaut** (demande du responsable, 2026-12-29) : toute page publique est illustrée, sans qu'on ait à le demander, par une œuvre du monde catholique et une œuvre du monde sunnite. Règle complète dans `CLAUDE.md` et `AGENTS.md`.
+- **Site en lecture seule.** Un avis sur Dieu peut révéler une croyance : on ne garde aucun texte de visiteur avant l'analyse d'impact et la relecture juridique. Les propositions passent par GitHub.
 - **On n'annonce pas « prouver Dieu ».** L'idée de départ était de marquer l'histoire de l'IA avec une preuve. Aucune donnée ne le permet, et des chatbots donnent déjà 99,9 % à qui le demande. Le résultat utile est de dire, preuve à l'appui, ce qui tient et ce qui ne tient pas.
 - **Même échelle dans les deux sens.** La demande était de réfuter les objections contre Dieu. On cherche vraiment la meilleure réponse, mais une objection qui résiste reste écrite. Sans cela, personne ne pourrait se fier au reste.
 - **Règles écrites avant de regarder.** Le protocole d'Enoch et l'échelle des verdicts ont été enregistrés dans Git avant les calculs et la collecte. L'historique le montre.
