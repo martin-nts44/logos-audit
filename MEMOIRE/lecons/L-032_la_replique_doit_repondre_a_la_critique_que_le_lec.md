@@ -5,8 +5,8 @@ etat: prouve
 portee: general
 etiquettes: equipe, jugement, redaction, revisions
 date: 2026-12-29
-servi: 0
-servi_le: jamais
+servi: 1
+servi_le: 2026-12-29
 ---
 
 **Ce qui s'est passé.** En T-13, le défenseur écrivait face à l’ancienne critique, puis une nouvelle la remplaçait. Un juge a relevé cinq répliques qui répondaient à des points absents de la page (lots R-02 et R-03).

@@ -5,8 +5,8 @@ etat: prouve
 portee: general
 etiquettes: sources, citation, verification, contexte
 date: 2026-12-29
-servi: 0
-servi_le: jamais
+servi: 1
+servi_le: 2026-12-29
 ---
 
 **Ce qui s'est passé.** Sur 176 faits contrôlés dans les lots R-01 à R-05, aucun n’était faux, mais 42 étaient imprécis (24 %). Le plus souvent, la phrase suivante de la source limitait la citation : Hays joue l’adversaire, Weinberg trouve la valeur « encore un peu basse », Babbage pose une condition.
