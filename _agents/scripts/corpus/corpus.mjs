@@ -255,7 +255,7 @@ const entete = (titre, tags) => ['---', `titre: "${titre}"`, 'domaine: "epistemo
   'verifie_par: "aucun"', 'confiance: "moyenne"', `derniere_maj: "${JOUR}"`, `tags: [${tags}]`, '---', '', '# ' + titre, ''];
 const pied = ['## Liens du coffre', '- [[00_INDEX]]', '- [[Corpus_Ecritures_et_Arguments]]', '- [[04_Sources_et_References]]', ''];
 // À changer à la main quand les données changent : les pages restent identiques d'un jour à l'autre.
-const JOUR = '2026-12-28';
+const JOUR = '2026-12-29';
 
 function fiches() {
   const sortie = nom => resolve(racine, '01_Epistemologie_et_Limites', nom);

@@ -6,7 +6,7 @@ Ce fichier est la mémoire de travail de l'IA qui a mené le projet (Claude Opus
 
 **Mise à jour :** à la fin d'un travail, corrigez ce qui n'est plus vrai et ajoutez seulement ce qu'on ne peut pas deviner en lisant le dépôt.
 
-## Où en est le projet au 2026-12-28
+## Où en est le projet au 2026-12-29
 
 | Ticket | Sujet | État |
 | :--- | :--- | :--- |
@@ -16,9 +16,10 @@ Ce fichier est la mémoire de travail de l'IA qui a mené le projet (Claude Opus
 | T-07 | Tests déjà tentés, plan d'action | écrit, jamais relu par un autre modèle |
 | T-08 | « Preuve » de la Trinité | clos, contrôlé dans Isabelle et relu par Codex |
 | T-09 | 225 arguments pour et contre | jugés deux fois ; les textes n'ont pas été relus par un humain |
-| T-10 | Textes sacrés et arguments en ligne | textes et 10 premières vidéos faits ; **arrêté, attend l'accord du responsable** |
+| T-10 | Textes sacrés et arguments en ligne | fait : 17 textes, 27 vidéos, 18 affirmations remontées, 26 arguments nouveaux **pas encore jugés** |
+| T-11 | 90 passages traduits depuis les plus anciens témoins | fait deux fois, par Claude puis Codex ; aucun spécialiste humain n'a relu |
 
-**T-10, ce qui reste après accord :** 20 vidéos au plus avec la règle déjà écrite (d'abord judaïsme, hindouisme, bouddhisme, puis des voix critiques : on en est à 8 voix croyantes contre 1), les sources en ligne, le lot A10 avec les 10 arguments nouveaux, puis le jugement à l'aveugle par deux fournisseurs. Règles, état et écarts : [Corpus](../01_Epistemologie_et_Limites/Corpus_Ecritures_et_Arguments.md). Ce travail est dans la branche locale `t-10-corpus`, pas encore envoyée.
+**Prochaine étape, après accord du responsable :** faire juger à l'aveugle les 26 entrées nouvelles (O-176 à O-188, P-051 à P-063) par deux modèles de fournisseurs différents, puis décider des 56 [propositions](../01_Epistemologie_et_Limites/Corpus_Propositions.md) de correction. Règles, état et écarts : [Corpus](../01_Epistemologie_et_Limites/Corpus_Ecritures_et_Arguments.md) et [Traductions](../01_Epistemologie_et_Limites/Traductions_Anciennes.md). Ce travail est dans la branche locale `t-10-corpus`, pas encore envoyée. La branche `t-12-debat` (débat entre religions, copie `D:\logos-audit-debat`) est à fusionner ensuite : ses sources vont de S-1001 à S-1384, celles de T-10 et T-11 commencent à S-2001.
 
 **Autre étape conseillée :** le test du miroir, voir [Pistes ouvertes](Pistes_ouvertes.md).
 
@@ -44,6 +45,10 @@ Ce fichier est la mémoire de travail de l'IA qui a mené le projet (Claude Opus
 - **Des sous-titres « humains » peuvent être automatiques.** Sur YouTube, ceux de V-06 sont la transcription automatique mot pour mot. Comparer les deux pistes. Les sous-titres ne disent pas non plus qui parle : dans un débat, l'attribution est déduite du contenu.
 - **Les rouleaux bibliques de Qumrân sont complétés par les éditeurs.** 56 % des lettres du jeu de données sont restituées, souvent d'après le texte hébreu courant. Les retirer avant toute comparaison, sinon on compare le texte à lui-même.
 - **Le Coran « Hamidullah » en ligne n'est pas celui de 1959**, mais très probablement la révision de Médine, qui change des mots. Vérifier l'arabe avant d'appuyer un argument sur un mot. Dans les fichiers `.txt` de Tanzil, la basmala est collée au verset 1 : utiliser le XML.
+- **Le titre d'une vidéo peut mentir, et YouTube traduit les titres.** V-25 annonce l'archéologie de la Bible et montre un film sur des évangiles apocryphes. Contrôler la langue et la description, mais ne pas rejeter pour le contenu si la règle l'interdit.
+- **« Nouveau » dépend du lecteur.** Codex classe « nouveau » deux fois plus souvent que Claude. Garder les deux avis et l'arbitrage, jamais un seul chiffre.
+- **Un mot ancien porte souvent l'argument à lui seul.** Dans les dix passages où les deux traducteurs divergent, l'argument s'appuie presque toujours sur un mot à plusieurs sens (raqia, alaqa, ratqan). Montrer les deux lectures au lieu de choisir.
+- **Les auteurs cités ensemble ne sont pas toujours des témoins séparés.** Josèphe, Tacite et Suétone sur l'attente d'un maître venu de Judée ne font très probablement qu'une source.
 - **La Bible du Rabbinat de Sefaria n'est pas mot pour mot l'imprimé de 1899.** Contrôler sur les images avant de citer.
 
 ## Faiblesses connues
@@ -52,8 +57,10 @@ Ce fichier est la mémoire de travail de l'IA qui a mené le projet (Claude Opus
 - Pour 75 entrées, les deux juges sont des Claude : Codex avait atteint sa limite d'utilisation. C'est un écart à la règle fixée au départ, décidé par le responsable du projet. Deux Claude s'accordent à 96 %, Claude et Codex à 83 % : ce second avis est peu indépendant.
 - Après les jugements, 12 textes ont été corrigés sans repasser devant les juges. La liste est dans le [bilan](../01_Epistemologie_et_Limites/Dossier_Dieu/Dossier_Dieu_Bilan.md).
 - Plusieurs noms et dates du champ « qui le défend » viennent de la mémoire des modèles.
-- Le christianisme occupe presque toute la place dans les arguments. Les textes de sept traditions sont réunis (T-10), mais les 10 premières vidéos sont catholiques pour la plupart, une seule est musulmane, aucune n'est juive, hindoue ou bouddhiste.
-- Le tri de T-10 a été fait par deux lecteurs Claude. Ils s'accordent à 85 % (kappa 0,61), et ce chiffre surestime sans doute l'accord entre deux modèles différents.
+- Le christianisme occupe encore la plus grande place dans les 225 entrées jugées. Les 26 nouvelles apportent des arguments juifs, hindous, bouddhistes et musulmans. Le protestantisme n'est représenté par aucune vidéo.
+- Le tri de T-10 dépend des lecteurs : 85 % d'accord entre deux Claude, 76 % entre Claude et Codex (kappa 0,46). Claude a arbitré.
+- Les traductions de T-11 n'ont été relues par aucun spécialiste. Les deux modèles ont pu réciter des versions connues : le test D-008 le mesurerait.
+- 48 arguments restent en « doute ». Quatre sujets reviennent souvent : un Dieu au-delà de toute description, la justice finale, le salut par la foi, l'impermanence.
 - L'auteur de la preuve de la Trinité n'a pas été contacté.
 
 ## Comment les agents ont travaillé
@@ -68,8 +75,10 @@ Les règles complètes sont dans le [protocole](../_agents/PROTOCOL.md). Dans le
 
 ## Détails techniques utiles
 
-- **Corpus (T-10).** `data/raw/` (340 Mo) n'est pas dans Git. Pour le refaire : `node _agents/scripts/corpus/bible.mjs telecharger`, puis `coran_qumran.mjs`, `anciens.mjs`, `inde.mjs`, et `sous_titres.mjs` pour les vidéos (il faut `uv`, qui lance l'outil libre yt-dlp). `corpus.mjs empreintes` dit si un fichier a changé, `corpus.mjs verifier` contrôle les fiches, `corpus.mjs fiches` réécrit les deux pages.
+- **Corpus (T-10).** `data/raw/` (340 Mo) n'est pas dans Git. Pour le refaire : `node _agents/scripts/corpus/bible.mjs telecharger`, puis `coran_qumran.mjs`, `anciens.mjs`, `inde.mjs`, et `sous_titres.mjs` pour les vidéos (il faut `uv`, qui lance l'outil libre yt-dlp). `corpus.mjs empreintes` dit si un fichier a changé, `corpus.mjs verifier` contrôle les fiches, `corpus.mjs fiches` réécrit les pages.
 - `data/videos/` garde l'avis du premier lecteur, `data/tri.json` l'avis du second, la décision et le regroupement des doublons. C'est `tri.json` qui fait foi.
+- `data/traductions/` contient la traduction A avec l'analyse de chaque mot, `data/traductions_controle.json` la traduction B et la comparaison, `data/affirmations/` les 18 chaînes de sources, `data/propositions.json` les corrections **non appliquées**.
+- `dossier.mjs fiches` ajoute aux entrées des lignes « Entendu dans », « Textes traduits » et « Affirmations remontées ». Elles viennent de `data/` : le texte jugé ne change pas.
 - Firecrawl et Composio sont facturés : non utilisés, à la demande du responsable.
 - Le dépôt est un coffre [Obsidian](https://obsidian.md). Les liens `[[Nom]]` y sont cliquables, pas sur GitHub ; les pages de `GRAND_PUBLIC/` et `DEV/` utilisent des liens ordinaires.
 - Les fiches de `Dossier_Dieu/`, la page des arguments et les tableaux de résultats sont **écrits par script**. Modifier les données, pas les pages.

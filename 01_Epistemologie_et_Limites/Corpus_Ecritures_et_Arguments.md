@@ -232,9 +232,40 @@ Accord de l'humain reçu le 2026-12-28 pour les 20 vidéos au plus, les sources 
 
 **Ajout au dossier (phase 4).** Un lot A10 pour les objections nouvelles, un lot A11 pour les arguments pour Dieu. Chaque entrée a une réponse et une réplique, comme les 225 premières, et reste « pas encore jugée ». Les meilleures versions vont dans une liste de propositions, sans toucher au texte jugé. Les arguments déjà présents reçoivent seulement la référence de la vidéo.
 
+## 11. État au 2026-12-29
+
+Les quatre phases sont faites. Le jugement des entrées nouvelles reste à faire.
+
+**Vidéos.** 27 lues en entier, 15 h : 11 croyantes, 9 critiques, 2 débats, 5 neutres, soit **13 voix croyantes contre 11 critiques**. Judaïsme : 2 ; hindouisme : 2 ; bouddhisme : 2 ; islam : 2, plus un débat sur le Coran. 537 arguments relevés : 228 pour, 243 contre, 66 sur la méthode.
+
+| Classement final | Arguments relevés | Après regroupement des doublons |
+| :--- | ---: | ---: |
+| Déjà présent | 421 | |
+| Meilleure version | 29 | 24 (16 pour, 8 contre) |
+| **Nouveau** | 39 | **26 (13 pour, 13 contre)** |
+| Doute | 48 | |
+
+**Accord entre lecteurs.** V-01 à V-10, deux Claude : 85 %, kappa 0,61. V-11 à V-27, Claude puis Codex : 76 %, kappa 0,46. Codex dit « nouveau » plus souvent. `[PROBABILISTE]` Un second avis d'un autre fournisseur est donc plus sévère et plus utile, et la frontière entre « présent » et « nouveau » reste une affaire de jugement. Chaque décision est écrite dans `data/tri.json`.
+
+**Faits.** 237 contrôlés : 66 exacts, 113 imprécis, 48 faux, 10 non vérifiables. Dans les vidéos croyantes, 18 faux sur 98 ; dans les critiques, 13 sur 70. La part est la même, un peu moins d'un sur cinq. Ce ne sont pas des échantillons tirés au sort : on a contrôlé d'abord les faits qui portent un argument.
+
+**Affirmations.** 18 remontées à leur origine : [[Corpus_Affirmations]]. Aucune origine indépendante n'établit telles quelles « l'univers a eu un commencement » (F-01), « les expériences de mort imminente sont les mêmes partout » (F-08), « le Coran contient un savoir impossible » (F-13) ni « l'Exode a laissé des traces » (F-16). Zeitoun, Fatima, Lourdes, la Lune fendue et le lait des statues n'ont qu'une origine chacun.
+
+**Dossier.** Lots A10 (O-176 à O-188) et A11 (P-051 à P-063) ajoutés, « pas encore jugés ». Les 225 entrées jugées n'ont pas changé d'un mot : elles reçoivent seulement des renvois. 56 propositions attendent dans [[Corpus_Propositions]].
+
+## 12. Écarts de la suite
+
+- **V-25 n'est pas la vidéo annoncée.** Son titre et sa description parlent de l'archéologie de la Bible, son contenu est un documentaire sur des évangiles apocryphes. La règle interdit de rejeter une vidéo pour son contenu : elle est gardée, et l'écart est dit.
+- **Protestantisme non représenté** (case R8 vide), ainsi que deux cases critiques (K5, K6).
+- **Compte des origines.** La section 4 ne prévoyait pas le cas d'une source qui contredit l'affirmation. Convention prise pendant le travail : elle est notée `partiel` ou `meme_origine` et ne compte pas comme appui.
+- **Statuts « doute ».** Quatre sujets reviennent sans être tranchés et mériteraient une entrée : un Dieu au-delà de toute description, l'exigence d'une justice finale, le salut par la foi plutôt que par les actes, l'impermanence.
+- **Numéros de sources** à partir de S-2001, car S-1001 à S-1384 sont pris par T-12.
+
 ## Liens du coffre
 - [[00_INDEX]]
 - [[Traductions_Anciennes]]
+- [[Corpus_Affirmations]]
+- [[Corpus_Propositions]]
 - [[Corpus_Textes]]
 - [[Corpus_Videos]]
 - [[Dossier_Dieu_Bilan]]

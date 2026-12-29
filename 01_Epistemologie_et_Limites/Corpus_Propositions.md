@@ -5,7 +5,7 @@ statut_epistemique: "methodologie"
 auteur_initial: "claude"
 verifie_par: "aucun"
 confiance: "moyenne"
-derniere_maj: "2026-12-28"
+derniere_maj: "2026-12-29"
 tags: [corpus, propositions, dossier]
 ---
 

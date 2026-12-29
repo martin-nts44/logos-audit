@@ -19,7 +19,7 @@ const racine = fileURLToPath(new URL('../../', import.meta.url));
 const donnees = resolve(racine, '_agents/scripts/dossier');
 const sortie = resolve(racine, '01_Epistemologie_et_Limites/Dossier_Dieu');
 // Date de la dernière modification des données, à changer à la main : les fiches restent identiques d'un jour à l'autre.
-const JOUR = '2026-12-28';
+const JOUR = '2026-12-29';
 const lire = f => JSON.parse(readFileSync(f, 'utf8').replace(/^\uFEFF/, ''));
 const ecrire = (f, o) => writeFileSync(f, JSON.stringify(o, null, 1) + '\n');
 

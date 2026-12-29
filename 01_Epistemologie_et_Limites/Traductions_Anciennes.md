@@ -75,7 +75,50 @@ Une divergence non résolue reste affichée avec les deux lectures. La confiance
 - Tant que l'humain n'a pas répondu sur la demande de SuttaCentral, le pali est pris ailleurs.
 - Données dans `data/traductions/`, une ligne par passage. Aucun texte déjà jugé n'est modifié : une traduction qui touche une entrée donne une **proposition**.
 
+## 6. État au 2026-12-29
+
+90 passages sur 90 traduits, deux fois. Détail : [[Traductions_Passages]].
+
+| | Nombre |
+| :--- | ---: |
+| Traduits depuis un manuscrit qui porte le passage | 55 |
+| Plus ancien témoin complet accessible | 10 |
+| Édition savante, faute de manuscrit lisible | 25 |
+| Confiance élevée, moyenne, faible | 17, 68, 5 |
+
+**Traducteur A** : Claude Opus 5.6, six agents. **Traducteur B** : Codex (gpt-6.3-astra), qui a reçu les 90 textes nus, mélangés, sans référence.
+
+| A comparé à B | Passages |
+| :--- | ---: |
+| Accord | 57 |
+| Nuance | 23 |
+| Divergence, affichée avec les deux lectures | 10 |
+
+Les dix divergences : L-002, L-015, L-042, L-043, L-045, L-049, L-061, L-063, L-078, L-083. Dans presque tous les cas, un argument s'appuie sur un mot qui a réellement plusieurs sens.
+
+### Ce que le retour aux textes change
+
+- **« Je suis celui qui suis »** (Exode 3,14) : l'hébreu dit plus naturellement « je serai qui je serai ». Les deux traducteurs l'ont lu ainsi, séparément.
+- **« Je crée le mal »** (Isaïe 45,7) : le rouleau de Qumrân dit « je fais le bien et je crée le mal », le texte courant « je fais la paix ».
+- **« De rien »** (2 Maccabées 7,28) : le grec dit « pas à partir de choses qui existaient ». « De rien » vient du latin.
+- **« En qui tous ont péché »** (Romains 5,12) : lecture latine d'Augustin. Le grec dit plutôt « parce que tous ont péché ».
+- **Coran 21,30 et 51,47** : les mots permettent plusieurs sens. Ni annonce sûre du Big Bang, ni invention moderne.
+- **Coran 4,34** : « frappez-les » est confirmé par les deux traducteurs. Les limites viennent des commentateurs.
+- **Dhammapada 1** : la plus ancienne copie, en gandhari, dit « rapides comme l'esprit », pas « faits d'esprit ».
+- **Instructions de Shuruppak** : les lignes conservées des copies du IIIe millénaire ne nomment pas le héros du déluge.
+
+## 7. Limites et écarts
+
+- Le contrôle final a été fait par Claude, du même modèle que le traducteur A. **Aucun spécialiste humain de ces langues n'a relu.** C'est la plus grande faiblesse.
+- Les deux traducteurs ont sans doute reconnu des passages célèbres. Leur accord ne prouve pas que la traduction est juste.
+- Sanskrit : aucun manuscrit ancien n'a pu être ouvert, donc aucune confiance élevée. Le traducteur A dit avoir vu des traductions publiées avant de finir L-061 à L-063.
+- L'arabe a été donné à B dans sa forme vocalisée usuelle, pas dans l'écriture sans points des premiers manuscrits.
+- Certaines dates de rouleaux viennent d'un site de traducteur, sans méthode indiquée. Le palimpseste de Sanaa a été lu dans une édition, pas en photo.
+- SuttaCentral n'a pas servi : le pali vient de la Pali Text Society (GRETIL), le gandhari de Gandhari.org.
+- **Le reste des 17 textes n'est pas traduit.** Les livres entiers demanderaient des millions de mots et une relecture humaine.
+
 ## Liens du coffre
 - [[00_INDEX]]
+- [[Traductions_Passages]]
 - [[Corpus_Ecritures_et_Arguments]]
 - [[04_Sources_et_References]]

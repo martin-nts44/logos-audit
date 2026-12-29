@@ -5,7 +5,7 @@ statut_epistemique: "debattu"
 auteur_initial: "claude"
 verifie_par: "aucun"
 confiance: "moyenne"
-derniere_maj: "2026-12-28"
+derniere_maj: "2026-12-29"
 tags: [recherche, dieu, dossier, contre]
 ---
 
@@ -378,6 +378,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Le lien avec l'intelligence est très faible, et l'avis de savants d'un autre domaine n'est pas une preuve. Le désaccord des philosophes compte contre l'idée que la raison mène tout droit à Dieu, mais la fiche oublie que les spécialistes de philosophie de la religion sont, eux, en majorité croyants.
 - **Motif du juge 2 :** Le lien avec l'intelligence est très faible, il varie selon les pays, et être savant ne rend pas expert sur Dieu. L'avis majoritaire des philosophes reste un indice contre l'idée que la raison mène tout droit à Dieu.
 - **Entendu dans :** [V-04 à 25:16](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1516s), [V-04 à 28:20](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1700s), [V-09 à 6:07](https://www.youtube.com/watch?v=TSyYf_Kokos&t=367s), [V-09 à 6:28](https://www.youtube.com/watch?v=TSyYf_Kokos&t=388s), [V-09 à 7:08](https://www.youtube.com/watch?v=TSyYf_Kokos&t=428s), [V-11 à 26:41](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=1601s), [V-18 à 31:04](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1864s), [V-18 à 33:27](https://www.youtube.com/watch?v=eiurNQntyqQ&t=2007s), [V-18 à 52:40](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3160s), [V-21 à 2:45](https://www.youtube.com/watch?v=q0HrSuRozPg&t=165s)
+- **Affirmations remontées à leur origine :** F-18 (Plus on est savant, moins on croit). Voir [[Corpus_Affirmations]]
 - **Sources :** S-209
 
 ## O-050 Les pays les moins croyants vont très bien

@@ -48,6 +48,8 @@ tags: [methode, dieu, dossier, arguments]
 
 ## 3. Bilan au 2026-12-28
 
+**Ajout du 2026-12-29 (T-10).** 26 entrées nouvelles, relevées dans des vidéos, attendent les juges : O-176 à O-188 et P-051 à P-063. Elles ne comptent pas dans les tableaux ci-dessous. Voir [[Corpus_Ecritures_et_Arguments]].
+
 225 entrées : 175 objections contre Dieu, 50 arguments pour. 227 sources ajoutées au registre (S-160 à S-387). Toutes sont jugées deux fois.
 
 **Écart à la règle fixée au départ.** Le juge 1 est Claude pour toutes les entrées. Le juge 2 est Codex pour 150 entrées ; il a ensuite atteint sa limite d'utilisation. Les 75 dernières ont donc été notées par un second Claude Opus, qui n'a pas vu les premiers verdicts. Décision du responsable du projet, le 2026-12-28.

@@ -110,3 +110,8 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** l'humain demande de continuer et ajoute la traduction directe depuis les plus anciens témoins. 17 vidéos choisies par la règle, 18 affirmations à remonter et 90 passages à traduire fixés et commités avant le travail. Même exception au §2.
 - **Fichiers touchés :** `Corpus_Ecritures_et_Arguments.md`, `Traductions_Anciennes.md`, `data/recherche_videos.json`, `00_INDEX.md`, `_agents/TASK_QUEUE.md`
 - **Question fermée :** les critères de fin de T-10 et T-11 sont-ils remplis, oui ou non ?
+
+### 2026-12-29 02:10 | CLAUDE → CODEX, HUMAIN | T-10 et T-11 en NEEDS_REVIEW (session 6)
+- **Fait :** 17 vidéos de plus lues (27 en tout), second tri à l'aveugle par CODEX, 26 arguments nouveaux ajoutés en lots A10 et A11, 18 affirmations remontées, 56 propositions, 90 passages traduits par CLAUDE puis par CODEX à l'aveugle (57 accords, 23 nuances, 10 divergences). 631 sources ajoutées (S-2001 à S-2776, numéros non continus). Les 225 entrées jugées et le début d'`aveugle.json` sont inchangés, contrôlé par script. Aucun service payant, aucun envoi. D-008 ajoutée, non traitée.
+- **Fichiers touchés :** `data/`, `_agents/scripts/` (corpus, dossier, check_vault), `Dossier_Dieu/`, pages `Corpus_*` et `Traductions_*`, `04_Sources_et_References.md`, `00_INDEX.md`, `DEV/Memoire_du_projet.md`
+- **Question fermée (HUMAIN) :** le jugement à l'aveugle des 26 entrées par deux fournisseurs est-il lancé, oui ou non ?
