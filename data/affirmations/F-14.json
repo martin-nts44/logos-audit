@@ -1,0 +1,348 @@
+{
+ "id": "F-14",
+ "affirmation": "La Lune a été fendue du temps de Mahomet",
+ "traditions": "Islam ; légende du Kerala ; critique musulmane et critique scientifique",
+ "entrees": [
+  "O-032",
+  "O-146",
+  "O-147",
+  "O-153",
+  "P-049"
+ ],
+ "videos": [],
+ "resume": "Le Coran dit en une phrase que « la Lune s'est fendue ». Tout le reste vient du même milieu, la première communauté musulmane : une origine indépendante, pas davantage. Parmi les hadiths, un seul homme, Ibn Mas'ud, dit clairement avoir vu, dans une chaîne jugée solide. Anas et Ibn Abbas, souvent comptés comme témoins, avaient environ cinq ans ou n'étaient pas nés : des savants musulmans le disent eux-mêmes. Le verset a aussi été lu au futur, comme un signe de la fin des temps. Aucun récit extérieur daté n'a été trouvé pendant ce travail : la « chronique indienne » est un récit musulman du Kerala, bien plus tardif, qu'un savant musulman de la région mettait déjà en doute au XVIe siècle. La page de la NASA sur ce sujet dit qu'aucune donnée ne l'appuie, à l'inverse de ce qui circule. Règle de lecture : une source qui conteste ou qui interprète est notée « partiel », « meme_origine » ou « repetition » et ne compte pas.",
+ "chaine": [
+  {
+   "source": "Coran 54.1-2",
+   "date": "entre 610 et 632",
+   "genre": "recit_rapporte",
+   "tire_de": "Texte de l'époque de Mahomet ; parole de Dieu pour les musulmans",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "« L'Heure approche et la Lune s'est fendue », puis les opposants parlent de magie. Ni lieu, ni date, ni témoin, ni demande de miracle. Le verbe est au passé, mais le contexte est la fin du monde, d'où deux lectures anciennes.",
+   "sources": [
+    "coran-54"
+   ]
+  },
+  {
+   "source": "Hadith d'Ibn Mas'ud : Bukhari 3636 et 3869, Muslim 2800",
+   "date": "mis par écrit vers 846-875, attribué à un fait antérieur à 622",
+   "genre": "temoignage_direct",
+   "tire_de": "Lui-même, selon la chaîne : Ibn Mas'ud, Abu Ma'mar, puis Mujahid ou Ibrahim",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "« La Lune fut fendue alors que nous étions avec le Prophète à Mina » ; une moitié va vers la montagne. Seul témoin oculaire net des deux recueils les plus sûrs. Même milieu que le Coran. Une autre version dit « à La Mecque ».",
+   "sources": [
+    "hadith-ibn-masud",
+    "rida-manar"
+   ]
+  },
+  {
+   "source": "Hadith de Jubayr ibn Mut'im : Tirmidhi 3289",
+   "date": "mis par écrit au IXe siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Son fils le tient de lui ; Tirmidhi signale une autre chaîne",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Deux moitiés, chacune sur une montagne ; des opposants parlent de magie. Rachid Rida juge la chaîne faible et note que Jubayr n'était pas encore musulman et ne dit pas avoir vu.",
+   "sources": [
+    "hadith-autres",
+    "rida-manar"
+   ]
+  },
+  {
+   "source": "Hadith d'Ibn Umar : Muslim 2801",
+   "date": "mis par écrit au IXe siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Passe par Mujahid et al-A'mash, comme des versions d'Ibn Mas'ud",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "Même récit. Rachid Rida rapporte que le grand commentateur Ibn Hajar se demandait s'il s'agit bien d'une transmission à part.",
+   "sources": [
+    "hadith-autres",
+    "rida-manar"
+   ]
+  },
+  {
+   "source": "Hadith d’Anas : Bukhari 3637 et 3868, Muslim 2802",
+   "date": "mis par écrit vers 846-875",
+   "genre": "recit_rapporte",
+   "tire_de": "Non dit ; il n'a pas pu voir : il avait dix ans à l'arrivée du Prophète à Médine, et vivait à Médine",
+   "niveau": "origine_inconnue",
+   "camp": "favorable",
+   "dit": "Les Mecquois demandent un signe et le Prophète leur montre la Lune fendue. L'idée d'un miracle fait sur demande vient seulement de ce récit, selon Ibn Hajar cité par Mawdudi. Dans ces deux recueils, toutes les versions passent par Qatada.",
+   "sources": [
+    "hadith-anas",
+    "ages-transmetteurs",
+    "mawdudi-54"
+   ]
+  },
+  {
+   "source": "Hadith d'Ibn Abbas : Bukhari 3638, Muslim 2803",
+   "date": "mis par écrit vers 846-875",
+   "genre": "recit_rapporte",
+   "tire_de": "Non dit ; il n'était pas né si le fait date de cinq ans avant l'hégire",
+   "niveau": "origine_inconnue",
+   "camp": "favorable",
+   "dit": "Une phrase : la Lune fut fendue du temps du Prophète. Il avait environ dix ans à la mort de celui-ci. Sa chaîne passe par un petit-neveu d'Ibn Mas'ud.",
+   "sources": [
+    "hadith-ibn-abbas",
+    "ages-transmetteurs",
+    "rida-manar"
+   ]
+  },
+  {
+   "source": "Autre version d'Ibn Abbas, chez Tabarani, citée par Ibn Kathir",
+   "date": "Tabarani écrit au Xe siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Non dit ; chaîne différente, par Ikrima",
+   "niveau": "origine_inconnue",
+   "camp": "neutre",
+   "dit": "« La Lune fut éclipsée du temps du Prophète », les gens dirent qu'elle était ensorcelée, puis vint le verset 54.1. Dans cette version, il n'y a pas de Lune fendue, mais une éclipse.",
+   "sources": [
+    "ibn-kathir-54"
+   ]
+  },
+  {
+   "source": "Sermon de Hudhayfa, dans le commentaire de Tabari",
+   "date": "Tabari écrit vers 900",
+   "genre": "recit_rapporte",
+   "tire_de": "Le verset du Coran, qu’il cite en chaire",
+   "niveau": "repetition",
+   "camp": "favorable",
+   "dit": "Il récite le verset puis dit : « la Lune s'est fendue ». On le présente parfois comme témoin oculaire ; dans ce texte, il ne dit pas avoir vu.",
+   "sources": [
+    "tabari-54"
+   ]
+  },
+  {
+   "source": "Ibn Kathir, commentaire du Coran",
+   "date": "XIVe siècle",
+   "genre": "synthese",
+   "tire_de": "Les hadiths ci-dessus",
+   "niveau": "repetition",
+   "camp": "favorable",
+   "dit": "Il affirme que ces hadiths sont transmis en masse et que les savants sont d'accord. Son avis est souvent repris comme une preuve sans discussion possible.",
+   "sources": [
+    "ibn-kathir-54"
+   ]
+  },
+  {
+   "source": "Lecture au futur : al-Hasan, al-Mawardi, al-Qushayri, cités par Qurtubi",
+   "date": "du VIIIe au XIIIe siècle",
+   "genre": "synthese",
+   "tire_de": "Le même verset",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "La Lune se fendra au Jour dernier. Argument attribué à al-Mawardi : si elle s'était fendue, tout le monde l'aurait vue. Selon Qurtubi, al-Mawardi donnait même cette lecture comme celle de la majorité. L'accord des savants n'était donc pas complet.",
+   "sources": [
+    "qurtubi-54"
+   ]
+  },
+  {
+   "source": "Mawdudi, commentaire du Coran",
+   "date": "XXe siècle",
+   "genre": "synthese",
+   "tire_de": "Le Coran et les hadiths",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "Il tient le fait pour réel, mais comme un signe de la fin des temps, pas comme un miracle fait sur demande. Il dit qu'Anas et Ibn Abbas n'ont pas pu voir. Il s'appuie sur les « histoires du Malabar ».",
+   "sources": [
+    "mawdudi-54"
+   ]
+  },
+  {
+   "source": "Rachid Rida, article de la revue al-Manar",
+   "date": "début du XXe siècle",
+   "genre": "etude",
+   "tire_de": "Les mêmes hadiths, examinés un par un",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Auteur musulman. La transmission en masse est selon lui une affirmation fausse : un seul témoin direct, et des versions qui se contredisent entre Mina et La Mecque. Un fait aussi étrange, un soir de pleine Lune, aurait dû être raconté partout. Il juge non fiable la version où des voyageurs disent l'avoir vue aussi.",
+   "sources": [
+    "rida-manar"
+   ]
+  },
+  {
+   "source": "Récit du roi du Kerala (Qissat Shakarwati Farmad) et doute de Zainuddin Makhdum",
+   "date": "tradition datée des XIIe-XIIIe siècles par S. Prange ; doute au XVIe",
+   "genre": "recit_rapporte",
+   "tire_de": "Tradition anonyme de marchands musulmans du Malabar, en arabe",
+   "niveau": "origine_inconnue",
+   "camp": "favorable",
+   "dit": "Le roi Cheraman Perumal se serait converti du temps du Prophète. Ce n'est pas une chronique hindoue ni un registre d'astronomes. Au XVIe siècle, Makhdum, savant musulman de la région, conteste la date et place cette conversion au IXe siècle. D'autres communautés du Kerala, dont des chrétiens, ont aussi réclamé la conversion du même roi.",
+   "sources": [
+    "malabar-2025"
+   ]
+  },
+  {
+   "source": "NASA, réponse à une question du public et légende de la photo",
+   "date": "2010 et suivantes",
+   "genre": "enquete",
+   "tire_de": "Connaissance géologique de la Lune",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Aucune donnée ne montre que la Lune a été fendue puis recollée. La photo qui circule montre Rima Ariadaeus, une faille d'environ 300 km, comme il en existe d'autres. Elle ne fait pas le tour de la Lune.",
+   "sources": [
+    "nasa-sservi",
+    "nasa-ariadaeus"
+   ]
+  }
+ ],
+ "origines_independantes": 1,
+ "etabli": "La première communauté musulmane a parlé d'une Lune fendue, et le Coran en porte la trace. Un compagnon, Ibn Mas'ud, a très probablement raconté l'avoir vu. Les auteurs musulmans ont débattu du sens du verset et du nombre de témoins.",
+ "non_etabli": "Il n'est pas établi que la Lune se soit fendue. Aucun texte daté d'un autre peuple, aucune trace géologique et aucune publication scientifique ne l'appuie. Une trace était attendue : une Lune pleine en deux morceaux serait visible sur une grande partie de la Terre. Ce manque pèse donc, sans être une démonstration, car le récit parle d'un instant très court. La légende du Kerala et les photos ne sont pas des confirmations. L'explication par une éclipse n'est pas établie non plus.",
+ "explications": [
+  {
+   "explication": "Un miracle réel et bref",
+   "appui": "Le Coran le dit au passé et Ibn Mas'ud dit avoir vu. Dieu, s'il existe, peut agir ainsi, et beaucoup de gens dormaient.",
+   "limite": "Tout repose sur un seul milieu, les versions se contredisent sur le lieu, et rien ne le confirme ailleurs.",
+   "sources": [
+    "coran-54",
+    "hadith-ibn-masud",
+    "rida-manar"
+   ]
+  },
+  {
+   "explication": "Une annonce de la fin des temps, lue ensuite comme un fait passé",
+   "appui": "Le verset parle de l'Heure ; des commentateurs anciens le lisaient au futur.",
+   "limite": "Le verset suivant parle de gens qui voient un signe et crient à la magie, ce qui s'accorde mieux avec un événement, selon Mawdudi.",
+   "sources": [
+    "qurtubi-54",
+    "mawdudi-54",
+    "coran-54"
+   ]
+  },
+  {
+   "explication": "Une éclipse de Lune, comprise ou racontée plus tard comme une Lune fendue",
+   "appui": "Une version attribuée à Ibn Abbas parle d'éclipse et cite ce verset. D'après le catalogue de la NASA, une douzaine d'éclipses partielles ou totales ont pu se voir à La Mecque entre 610 et 622 (notre calcul).",
+   "limite": "Les autres versions parlent bien de deux morceaux, et rien ne relie le verset à une éclipse précise. C'est une piste, pas une démonstration.",
+   "sources": [
+    "ibn-kathir-54",
+    "nasa-eclipses"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "cle": "coran-54",
+   "reference": "Coran 54.1-3, texte arabe et trad. anglaise (quran.com) ; trad. Hamidullah dans la copie locale C-08",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://quran.com/54/1-3",
+   "controle": "2026-12-28, CLAUDE, versets lus en anglais et en français : l'Heure proche, la Lune fendue, une magie (T-10, F-14)"
+  },
+  {
+   "cle": "hadith-ibn-masud",
+   "reference": "Sahih al-Bukhari 3636 et 3869 ; Sahih Muslim 2800a (sunnah.com)",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://sunnah.com/bukhari:3869",
+   "controle": "2026-12-28, CLAUDE, trois pages lues, texte et chaînes en arabe : avec le Prophète à Mina, une partie vers la montagne (T-10, F-14)"
+  },
+  {
+   "cle": "hadith-anas",
+   "reference": "Sahih al-Bukhari 3637 et 3868 ; Sahih Muslim 2802a (sunnah.com)",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://sunnah.com/bukhari:3868",
+   "controle": "2026-12-28, CLAUDE, trois pages lues, chaînes en arabe passant toutes par Qatada : demande des Mecquois (T-10, F-14)"
+  },
+  {
+   "cle": "hadith-ibn-abbas",
+   "reference": "Sahih al-Bukhari 3638 ; Sahih Muslim 2803 (sunnah.com)",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://sunnah.com/bukhari:3638",
+   "controle": "2026-12-28, CLAUDE, deux pages lues, chaîne en arabe passant par Ubaydullah ibn Abdullah ibn Utba ibn Mas'ud (T-10, F-14)"
+  },
+  {
+   "cle": "hadith-autres",
+   "reference": "Jami' at-Tirmidhi 3289 (Jubayr ibn Mut'im) ; Sahih Muslim 2801a (Ibn Umar) (sunnah.com)",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://sunnah.com/tirmidhi:3289",
+   "controle": "2026-12-28, CLAUDE, deux pages lues : deux moitiés sur deux montagnes, chaîne différente signalée par Tirmidhi, chaîne d'Ibn Umar par al-A'mash et Mujahid (T-10, F-14)"
+  },
+  {
+   "cle": "ages-transmetteurs",
+   "reference": "Sahih al-Bukhari 5166 (Anas) et 5035 (Ibn Abbas) (sunnah.com)",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://sunnah.com/bukhari:5166",
+   "controle": "2026-12-28, CLAUDE, deux pages lues : Anas a dix ans à l'arrivée du Prophète à Médine, Ibn Abbas dix ans à sa mort (T-10, F-14)"
+  },
+  {
+   "cle": "tabari-54",
+   "reference": "Tabari, commentaire de Coran 54.1, en arabe (université du roi Saoud)",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura54-aya1.html",
+   "controle": "2026-12-28, CLAUDE, page lue en arabe : chaînes d'Anas et d'Ibn Mas'ud, deux versions du sermon de Hudhayfa (T-10, F-14)"
+  },
+  {
+   "cle": "ibn-kathir-54",
+   "reference": "Ibn Kathir, commentaire de Coran 54.1, texte arabe et abrégé anglais (quran.com)",
+   "domaine": "exégèse",
+   "statut": "verifie",
+   "url": "https://quran.com/54:1/tafsirs/en-tafisr-ibn-kathir",
+   "controle": "2026-12-28, CLAUDE, abrégé anglais lu, texte arabe lu par l'interface de données du site : hadiths dits transmis en masse, accord des savants, version de Tabarani avec une éclipse (T-10, F-14)"
+  },
+  {
+   "cle": "nasa-eclipses",
+   "reference": "F. Espenak, J. Meeus (NASA), Five Millennium Catalog of Lunar Eclipses, années 601 à 700",
+   "domaine": "astronomie",
+   "statut": "verifie",
+   "url": "https://eclipse.gsfc.nasa.gov/LEcat5/LE0601-0700.html",
+   "controle": "2026-12-28, CLAUDE, table lue pour 610 à 622 ; visibilité à La Mecque calculée à partir de la position au zénith, heure de l'éclipse maximale (T-10, F-14)"
+  },
+  {
+   "cle": "qurtubi-54",
+   "reference": "Qurtubi, commentaire de Coran 54.1, en arabe (quran.com)",
+   "domaine": "exégèse",
+   "statut": "verifie",
+   "url": "https://quran.com/54:1/tafsirs/ar-tafseer-al-qurtubi",
+   "controle": "2026-12-28, CLAUDE, texte lu en arabe par l'interface de données du site : lecture au futur, avis d'al-Hasan, d'al-Mawardi et d'al-Qushayri (T-10, F-14)"
+  },
+  {
+   "cle": "mawdudi-54",
+   "reference": "A. A. Mawdudi, Tafhim al-Quran, commentaire de Coran 54, trad. anglaise (islamicstudies.info)",
+   "domaine": "exégèse",
+   "statut": "verifie",
+   "url": "https://www.islamicstudies.info/tafheem.php?sura=54&verse=1&to=8",
+   "controle": "2026-12-28, CLAUDE, page lue : trois témoins selon lui, âge d'Anas et d'Ibn Abbas, avis d'Ibn Hajar, histoires du Malabar (T-10, F-14)"
+  },
+  {
+   "cle": "rida-manar",
+   "reference": "M. Rachid Rida, article sur les hadiths de la Lune fendue, revue al-Manar, repris par IslamOnline, en arabe",
+   "domaine": "exégèse",
+   "statut": "verifie",
+   "url": "https://islamonline.net/%d8%b1%d9%88%d8%a7%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%ad%d8%a7%d8%af%d9%8a%d8%ab-%d9%81%d9%8a-%d9%85%d8%b3%d8%a3%d9%84%d8%a9-%d8%a7%d9%86%d8%b4%d9%82%d8%a7%d9%82-%d8%a7%d9%84%d9%82%d9%85%d8%b1/",
+   "controle": "2026-12-28, CLAUDE, article lu en arabe par longs passages : un seul témoin direct, chaînes d'Anas, d'Ibn Abbas, de Jubayr et d'Ibn Umar, versions en désaccord, manque de récits extérieurs (T-10, F-14)"
+  },
+  {
+   "cle": "malabar-2025",
+   "reference": "R. E. Abraham, « Colonial Historiography of Malabar: Towards an Alternative to History », História da Historiografia, 2025 ; cite S. Prange, Monsoon Islam, 2018",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://www.scielo.br/j/hh/a/mbh7RZCKxSGRCZ8vPLw7N4b/?lang=en",
+   "controle": "2026-12-28, CLAUDE, article lu par passages : manuscrit le plus ancien, datation de Prange, avis de Makhdum, même roi réclamé par plusieurs religions ; livre de Prange non ouvert (T-10, F-14)"
+  },
+  {
+   "cle": "nasa-sservi",
+   "reference": "NASA, Solar System Exploration Research Virtual Institute, « Evidence of the moon having been split in two », 21 juin 2010, copie Internet Archive de 2016",
+   "domaine": "astronomie",
+   "statut": "verifie",
+   "url": "https://web.archive.org/web/2016/https://sservi.nasa.gov/?question=evidence-moon-having-been-split-two",
+   "controle": "2026-12-28, CLAUDE, copie lue : « No current scientific evidence » d'une Lune fendue puis recollée (T-10, F-14)"
+  },
+  {
+   "cle": "nasa-ariadaeus",
+   "reference": "NASA, « Rima Ariadaeus, a Linear Rille », Photojournal",
+   "domaine": "astronomie",
+   "statut": "verifie",
+   "url": "https://science.nasa.gov/photojournal/rima-ariadaeus-a-linear-rille/",
+   "controle": "2026-12-28, CLAUDE, légende lue : faille due à des mouvements de la croûte, environ 300 km, une parmi d'autres (T-10, F-14)"
+  }
+ ]
+}

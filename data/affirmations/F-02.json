@@ -1,0 +1,252 @@
+{
+ "id": "F-02",
+ "affirmation": "Un peuple attendait un sauveur au Ier siècle, selon des auteurs non chrétiens",
+ "traditions": "Judaïsme ancien ; argument chrétien des prophéties ; historiens romains",
+ "entrees": [
+  "P-037",
+  "P-038",
+  "P-039",
+  "O-130",
+  "O-147"
+ ],
+ "videos": [
+  "V-04-a27"
+ ],
+ "resume": "Trois origines séparées et non chrétiennes attestent une attente juive autour du Ier siècle : les Psaumes de Salomon 17, les règles et commentaires de Qumrân, et Josèphe. On cite souvent Josèphe, Tacite et Suétone comme trois témoins de la même prophétie. C'est très probablement un seul : les deux Romains emploient les mêmes mots latins, écrivent trente à quarante-cinq ans après Josèphe, et un spécialiste conclut que Josèphe est leur source la plus probable. L'attente n'était ni unanime ni identique : un roi guerrier, un prêtre, un prophète, ou deux messies à la fois. Aucun de ces textes n'attend un sauveur crucifié. Ces groupes lisent les mêmes Écritures ; ils sont comptés à part parce que chacun témoigne de sa propre attente, pas parce que leurs idées seraient nées séparément. Règle de lecture : une source chrétienne, ou qui parle d'un fait voisin, est notée « partiel » et ne compte pas.",
+ "chaine": [
+  {
+   "source": "Psaumes de Salomon 17, versets 21 à 32",
+   "date": "vers 70-40 av. J.-C. pour la composition",
+   "genre": "temoignage_direct",
+   "tire_de": "Prière propre à son auteur, nourrie des promesses faites à David",
+   "niveau": "independant",
+   "camp": "neutre",
+   "dit": "L'auteur demande à Dieu un roi, « the son of Dauid », pour briser les oppresseurs et gouverner avec justice. Le texte ne survit qu'en grec et en syriaque, copié par des chrétiens. Une retouche est probable au verset 32, mais elle ne change pas l'attente du roi.",
+   "sources": [
+    "psaumes-salomon",
+    "je-salomon"
+   ]
+  },
+  {
+   "source": "Qumrân : Règle de la communauté 9.11, 4Q252, 4Q174",
+   "date": "copies du IIe siècle av. J.-C. au Ier siècle apr. J.-C.",
+   "genre": "archive",
+   "tire_de": "Textes propres au groupe, retrouvés dans des grottes, jamais recopiés par des chrétiens",
+   "niveau": "independant",
+   "camp": "neutre",
+   "dit": "La Règle attend un prophète et « les messies d'Aaron et d'Israël », donc deux. 4Q252 attend « le messie de justice, le rejeton de David ». 4Q174 parle du même rejeton de David, qui se lèvera pour sauver Israël.",
+   "sources": [
+    "qumran-dss",
+    "S-437"
+   ]
+  },
+  {
+   "source": "Qumrân : 4Q521 et 4Q246",
+   "date": "Ier siècle av. J.-C. environ",
+   "genre": "archive",
+   "tire_de": "Mêmes grottes et même collection que la ligne précédente",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "4Q521 dit que le ciel et la terre écouteront « son messie ». 4Q246 parle d'un personnage appelé « fils de Dieu », sans dire clairement s'il est bon ou mauvais. Les manuscrits sont abîmés.",
+   "sources": [
+    "qumran-dss"
+   ]
+  },
+  {
+   "source": "Flavius Josèphe, Guerre des Juifs 6.312-313",
+   "date": "vers 75-79",
+   "genre": "temoignage_direct",
+   "tire_de": "Ce qu'il a vu et entendu : il a commandé en Galilée pendant la révolte ; il cite aussi les livres sacrés",
+   "niveau": "independant",
+   "camp": "neutre",
+   "dit": "Un oracle ambigu annonçait qu'à cette époque quelqu'un du pays gouvernerait le monde. Selon lui, c'est ce qui a le plus poussé à la guerre. Il ajoute que beaucoup de sages s'y sont trompés et que l'oracle désignait Vespasien. Il ne dit pas de quel texte il s'agit.",
+   "sources": [
+    "S-555"
+   ]
+  },
+  {
+   "source": "Flavius Josèphe, Guerre des Juifs 3.399-402",
+   "date": "vers 75-79, scène placée en 67",
+   "genre": "temoignage_direct",
+   "tire_de": "Même auteur",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "Prisonnier, Josèphe annonce à Vespasien qu'il sera empereur. Il a donc un intérêt personnel à lire l'oracle ainsi : cette prédiction l'a aidé à survivre, puis à être libéré.",
+   "sources": [
+    "josephe-g3"
+   ]
+  },
+  {
+   "source": "Tacite, Histoires 5.13",
+   "date": "vers 105-109",
+   "genre": "recit_rapporte",
+   "tire_de": "Source non nommée ; très probablement Josèphe, ou une source commune aux deux",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "D'anciens écrits des prêtres annonçaient que l'Orient deviendrait fort et que des hommes partis de Judée seraient les maîtres. Il l'applique à Vespasien et à Titus, comme Josèphe.",
+   "sources": [
+    "tacite-h5",
+    "henten-2015"
+   ]
+  },
+  {
+   "source": "Suétone, Vespasien 4.5",
+   "date": "vers 120",
+   "genre": "recit_rapporte",
+   "tire_de": "Source non nommée ; mêmes mots latins que Tacite (« Iudaea profecti rerum potirentur »)",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Une vieille croyance, répandue dans tout l'Orient, promettait le pouvoir à des hommes venus de Judée. L'étendue « dans tout l'Orient » n'est dite que par lui et n'est pas confirmée ailleurs.",
+   "sources": [
+    "suetone-v4",
+    "henten-2015"
+   ]
+  },
+  {
+   "source": "J. W. van Henten, étude des trois textes",
+   "date": "2015",
+   "genre": "etude",
+   "tire_de": "Josèphe, Tacite et Suétone",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "Les ressemblances sont trop fortes pour trois récits séparés. L'explication la plus probable est que Josèphe est la source des deux Romains ; une source commune reste possible. L'oracle est trop vague pour désigner un verset précis.",
+   "sources": [
+    "henten-2015"
+   ]
+  },
+  {
+   "source": "Évangiles : Luc 3.15 et Matthieu 11.3",
+   "date": "fin du Ier siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Tradition chrétienne, qui raconte l'attente après coup",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Le peuple « était dans l'attente » et se demandait si Jean était le Christ. Le texte va dans le même sens, mais il est chrétien : il ne compte pas pour cette affirmation.",
+   "sources": [
+    "luc3-lsg",
+    "S-555"
+   ]
+  },
+  {
+   "source": "Colloque de Princeton sur le messie, dirigé par J. Charlesworth",
+   "date": "1987, publié en 1992",
+   "genre": "synthese",
+   "tire_de": "Les mêmes textes juifs anciens",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Thèse centrale : tous les Juifs n'attendaient pas un messie, et ceux qui en attendaient un ne pensaient pas au même. Il n'y avait donc pas un modèle unique que Jésus aurait rempli ou non.",
+   "sources": [
+    "princeton-recension"
+   ]
+  }
+ ],
+ "origines_independantes": 3,
+ "etabli": "Avant et pendant le Ier siècle, plusieurs groupes juifs attendaient une ou plusieurs figures envoyées par Dieu. Des textes antérieurs à Jésus le montrent sans passer par les chrétiens. Josèphe dit qu'une telle attente a nourri la révolte de 66.",
+ "non_etabli": "Il n'est pas établi que le peuple entier attendait un sauveur, ni qu'on l'attendait à une date calculée, ni qu'on attendait quelqu'un comme Jésus. Tacite et Suétone ne sont pas des confirmations séparées. Une attente montre comment un texte était lu ; elle ne montre pas qu'il prédisait juste.",
+ "explications": [
+  {
+   "explication": "L'attente vient de promesses anciennes relues dans une époque dure",
+   "appui": "Psaumes de Salomon 17 répond à la prise de Jérusalem par Pompée, et le texte de Josèphe à l'occupation romaine.",
+   "limite": "Cela explique la force de l'attente, sans dire si les promesses étaient vraies.",
+   "sources": [
+    "je-salomon",
+    "S-555"
+   ]
+  },
+  {
+   "explication": "L'attente prouve que les prophéties annonçaient un homme à cette époque",
+   "appui": "Des lecteurs juifs d'avant Jésus lisaient bien certains textes comme des annonces.",
+   "limite": "Les figures attendues diffèrent, Josèphe désigne un empereur romain, et d'autres peuples attendaient aussi un sauveur futur.",
+   "sources": [
+    "qumran-dss",
+    "S-555",
+    "S-556",
+    "S-557"
+   ]
+  },
+  {
+   "explication": "L'oracle a servi la propagande de Vespasien",
+   "appui": "Les trois auteurs l'appliquent à la nouvelle dynastie, et Josèphe lui devait sa liberté.",
+   "limite": "Cela n'explique pas les textes plus anciens, où l'attente existe déjà sans Vespasien.",
+   "sources": [
+    "josephe-g3",
+    "henten-2015",
+    "psaumes-salomon"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "cle": "psaumes-salomon",
+   "reference": "Psaumes de Salomon, trad. anglaise K. Atkinson, New English Translation of the Septuagint, 2007",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://ccat.sas.upenn.edu/nets/edition/31-pssal-nets.pdf",
+   "controle": "2026-12-28, CLAUDE, PDF ouvert : 17.21-32 lu, roi fils de David ; introduction : retouche chrétienne probable en 17.32 (T-10, F-02)"
+  },
+  {
+   "cle": "je-salomon",
+   "reference": "« Psalms of Solomon, The », Jewish Encyclopedia, 1901-1906",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://www.jewishencyclopedia.com/articles/12411-psalms-of-solomon-the",
+   "controle": "2026-12-28, CLAUDE, article lu : allusion à la mort de Pompée en 48 av. J.-C., composition vers 70-40 av. J.-C. (T-10, F-02)"
+  },
+  {
+   "cle": "qumran-dss",
+   "reference": "Manuscrits de Qumrân, transcriptions de M. G. Abegg, jeu ETCBC/dss : 1QS 9.11, 4Q252 5.3-4, 4Q174 1.11-13, 4Q521 2.1, 4Q246 1-2",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://github.com/ETCBC/dss/tree/10eef762bdad862305947e17e8c34b29c0a86604",
+   "controle": "2026-12-28, CLAUDE, lignes en hébreu et en araméen lues dans la copie locale (C-09) : prophète et messies d'Aaron et d'Israël, rejeton de David, son messie, fils de Dieu (T-10, F-02)"
+  },
+  {
+   "cle": "josephe-g3",
+   "reference": "Flavius Josèphe, La Guerre des Juifs, livre III, chapitre 8, §3 et 9, trad. anglaise W. Whiston",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://penelope.uchicago.edu/josephus/war-3.html",
+   "controle": "2026-12-28, CLAUDE, passages lus : songes, prédiction faite par Josèphe prisonnier à Vespasien, futur empereur (T-10, F-02)"
+  },
+  {
+   "cle": "tacite-h5",
+   "reference": "Tacite, Histoires 5.13, trad. Loeb (LacusCurtius) ; texte latin (The Latin Library)",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Histories/5A*.html",
+   "controle": "2026-12-28, CLAUDE, passage lu en anglais, puis en latin sur thelatinlibrary.com : « profectique Iudaea rerum potirentur » (T-10, F-02)"
+  },
+  {
+   "cle": "suetone-v4",
+   "reference": "Suétone, Vie de Vespasien 4.5, trad. Loeb et texte latin (LacusCurtius)",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Vespasian*.html",
+   "controle": "2026-12-28, CLAUDE, passage lu en anglais et en latin : « Iudaea profecti rerum potirentur » (T-10, F-02)"
+  },
+  {
+   "cle": "henten-2015",
+   "reference": "J. W. van Henten, « The World Leader from the Land of the Jews », dans G. H. van Kooten, P. Barthel (dir.), The Star of Bethlehem and the Magi, Brill, 2015, p. 359-386",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://dare.uva.nl/id/50bd6e18-a895-4cfb-892a-01273d5581a2",
+   "controle": "2026-12-28, CLAUDE, résumé de l'université d'Amsterdam lu : Josèphe source la plus probable des versions latines ; chapitre non ouvert (T-10, F-02)"
+  },
+  {
+   "cle": "luc3-lsg",
+   "reference": "Bible, trad. Louis Segond 1910, Luc 3.15 (Bible Gateway)",
+   "domaine": "texte biblique",
+   "statut": "verifie",
+   "url": "https://www.biblegateway.com/passage/?search=Luc+3%3A15&version=LSG",
+   "controle": "2026-12-28, CLAUDE, verset lu : peuple dans l'attente (T-10, F-02)"
+  },
+  {
+   "cle": "princeton-recension",
+   "reference": "I. H. Marshall, « The Messiah in the First Century: A Review Article », sur J. H. Charlesworth (dir.), The Messiah, Fortress, 1992, Criswell Theological Review 7.1, 1993, p. 67-83",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://biblicalelearning.org/wp-content/uploads/2022/01/Marshall-Messiah-CTR.htm",
+   "controle": "2026-12-28, CLAUDE, début de la recension lu : thèse et contre-thèse du colloque ; livre non ouvert (T-10, F-02)"
+  }
+ ]
+}

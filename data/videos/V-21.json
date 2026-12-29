@@ -1,0 +1,559 @@
+{
+ "id": "V-21",
+ "url": "https://www.youtube.com/watch?v=q0HrSuRozPg",
+ "titre_reel": "Si Dieu Est Bon, Pourquoi A-t-Il Créé Le Mal? – La Réponse d'Einstein",
+ "chaine": "Les Secrets Cachés d’Einstein",
+ "date_publication": "2025-12-31",
+ "duree_s": 1698,
+ "vues": 34518,
+ "langue": "fr",
+ "categorie": "critique",
+ "tradition": "aucune religion ; panthéisme inspiré de Spinoza et prêté à Einstein",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-21.txt",
+  "sha256": "c34809d33809f3ac7acad6b5e7b6524b4267bc8f19a5bfd1eb31fe69abd0f062",
+  "lecture": "entière, de 0:00 à la fin"
+ },
+ "intervenants": [
+  {
+   "nom": "intervenant 1",
+   "role": "narrateur de la chaîne Les Secrets Cachés d’Einstein, non nommé ; il parle au nom d’Einstein et mêle ses propres idées aux siennes"
+  }
+ ],
+ "resume": "La vidéo annonce la réponse d’Einstein au problème du mal, qui serait dans sa lettre de 1954. Elle rappelle le raisonnement d’Épicure, puis propose de changer d’idée de Dieu : si Dieu est la nature entière, il n’a rien créé de l’extérieur, et le mal fait partie du tout comme la nuit et le jour. La souffrance vient de lois aveugles, pas d’un juge. Il faut donc agir par la science au lieu de prier. L’orateur ajoute le déterminisme, l’illusion du temps et une morale faite par les humains. Plusieurs phrases sont bien d’Einstein, mais la lettre de 1954 ne parle pas du mal, et d’autres paroles sont mal datées ou mal attribuées.",
+ "arguments": [
+  {
+   "id": "V-21-a01",
+   "minute": "1:01",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Tout-puissant, omniscient et bon : le mal contredit l’un des trois",
+   "resume": "Si Dieu peut empêcher le mal, le connaît et veut l’empêcher, le mal ne devrait pas exister. Or il existe. Dieu manque donc d’une de ces qualités, ou il n’existe pas.",
+   "sens": "contre",
+   "vise": "Un Dieu à la fois tout-puissant, omniscient et bon",
+   "source_citee": "Épicure",
+   "citation": "Pourtant, le mal existe",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-001"
+    ],
+    "note": "C’est O-001. L’attribution à Épicure est traditionnelle : la source ancienne est Lactance, un auteur chrétien, et aucun texte conservé d’Épicure ne la confirme. La réponse d’O-001 n’est pas donnée dans la vidéo, qui dit seulement que les religions répondent mal."
+   },
+   "sources": [
+    "S-173"
+   ]
+  },
+  {
+   "id": "V-21-a02",
+   "minute": "2:45",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Le plus grand savant de l’histoire ne croyait pas à un Dieu personnel",
+   "resume": "La lettre vaut cher parce qu’elle dirait la vérité sur ce que pensait le plus grand esprit scientifique. Son avis devrait donc nous faire douter des réponses religieuses.",
+   "sens": "contre",
+   "vise": "L’autorité des réponses religieuses, au nom d’un grand savant",
+   "source_citee": "Einstein, lettre de 1954",
+   "citation": "le plus grand esprit scientifique de l'histoire",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-049"
+    ],
+    "note": "C’est O-049 réduit à un seul homme. Même réponse : être génial en physique ne rend pas expert sur Dieu. Le prix d’une lettre mesure la célébrité de son auteur, pas la vérité de ce qu’elle dit."
+   },
+   "sources": [
+    "einstein-christies"
+   ]
+  },
+  {
+   "id": "V-21-a03",
+   "minute": "4:08",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Le mal n’est peut-être qu’une absence, comme l’obscurité",
+   "resume": "On ne mesure pas l’obscurité, seulement la lumière. De même, le mal ne serait pas une chose que Dieu aurait créée, mais l’absence de ce que nous appelons le bien.",
+   "sens": "pour",
+   "vise": "L’idée que Dieu a créé le mal",
+   "source_citee": "aucune ; l’orateur précise que l’histoire d’Einstein élève et du professeur est fausse",
+   "citation": "Pas une création, une absence",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-020"
+    ],
+    "note": "C’est l’idée visée par O-020, avec la même image. L’argument d’O-020 lui répond : une douleur vive est une expérience bien présente, et laisser manquer le bien peut aussi être une faute. L’orateur a le mérite de signaler la fausse anecdote."
+   },
+   "sources": [
+    "snopes-einstein"
+   ]
+  },
+  {
+   "id": "V-21-a04",
+   "minute": "5:08",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Si Dieu est l’univers lui-même, il n’a pas créé le mal de l’extérieur",
+   "resume": "La question suppose un Dieu séparé du monde, qui choisit. Pour Spinoza, Dieu et la nature sont une même réalité. Le mal n’est alors l’œuvre de personne : il fait partie du tout. À 27:28, l’orateur conclut que la question disparaît dès qu’on retire cette hypothèse cachée.",
+   "sens": "contre",
+   "vise": "Le Dieu personnel et bon, distinct du monde, au profit d’un Dieu identique à la nature",
+   "source_citee": "Spinoza ; Einstein, réponse de 1929 sur le Dieu de Spinoza",
+   "citation": "le mal n'est pas quelque chose que Dieu a créé de l'extérieur",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-001",
+     "O-014",
+     "O-034"
+    ],
+    "note": "Aucune entrée ne propose de répondre au mal en identifiant Dieu à la nature. O-014 montre une démarche voisine, Hans Jonas renonce à la toute-puissance, mais il garde un Dieu qui se soucie de nous. Les réponses d’O-001 et d’O-014 défendent un Dieu personnel : elles ne disent rien contre celui-ci. Points faibles : on ne résout pas la difficulté, on abandonne le Dieu dont elle parlait, celui qui est bon et que l’on prie ; et V-19-a01 objecte qu’un Dieu qui n’est que la nature n’est plus un Dieu. Les spécialistes discutent encore pour savoir si Spinoza est panthéiste ou athée."
+   },
+   "sources": [
+    "S-574",
+    "S-493"
+   ]
+  },
+  {
+   "id": "V-21-a05",
+   "minute": "6:09",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Pas de bien sans mal : les contraires vont ensemble",
+   "resume": "Une pièce a deux côtés, une vague a des creux, un aimant a deux pôles. L’univers contiendrait de même des opposés. Supprimer le mal supprimerait aussi le bien, et le monde serait figé et sans intérêt (11:18). Ce ne serait donc pas une faute de Dieu mais une nécessité.",
+   "sens": "contre",
+   "vise": "L’idée qu’un monde sans mal était possible, et donc le reproche fait à Dieu",
+   "source_citee": "aucune",
+   "citation": "Tout comme une pièce de monnaie doit avoir deux côtés",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-016",
+     "O-003",
+     "O-011"
+    ],
+    "note": "Hésitation entre présent et nouveau. L’idée qu’un bien exige un mal en face n’est la raison centrale d’aucune entrée. Mais O-016 lui répond d’avance : même si un peu de mal est utile, il y en a beaucoup trop. Et O-003 rappelle que des croyants espèrent un ciel de bonheur sans mal, ce qui serait impossible ici. Point faible : l’aimant a deux pôles par sa structure ; la santé, elle, n’a pas besoin d’un cancer quelque part. Au mieux, il faut un contraste pour remarquer le bien, pas pour qu’il existe."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-21-a06",
+   "minute": "6:51",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Un volcan n’est pas une punition : la nature suit ses lois",
+   "resume": "Les éruptions et les maladies ne visent personne. Elles suivent des règles qui s’appliquent partout de la même façon. Voir dans un malheur la colère de Dieu est donc une erreur.",
+   "sens": "contre",
+   "vise": "L’idée que les malheurs sont des châtiments",
+   "source_citee": "aucune",
+   "citation": "Un volcan n'entre pas en éruption parce que Dieu est en colère",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-077",
+     "O-017",
+     "O-011"
+    ],
+    "note": "O-077 dit qu’on a remplacé l’action directe de Dieu par des causes naturelles, et O-017 montre que les malheurs ne suivent pas le mérite. Sa réponse note que des textes chrétiens refusent aussi ce lien. L’argument ne touche pas un Dieu qui ne punit pas par des volcans."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-21-a07",
+   "minute": "7:11",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Vu du cosmos, il n’y a pas de souffrance, seulement des transformations",
+   "resume": "De l’énergie change de forme, de la matière se réorganise. Le mot « mal » vient de notre regard humain limité. L’univers, lui, est simplement ce qu’il est.",
+   "sens": "contre",
+   "vise": "La réalité du mal comme défaut du monde",
+   "source_citee": "aucune",
+   "citation": "il n'y a pas de souffrance, il n'y a que transformation",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-020",
+     "O-007",
+     "O-006"
+    ],
+    "note": "Hésitation entre présent et nouveau. Aucune entrée ne dit que le mal n’est qu’un point de vue. Mais l’argument d’O-020 suffit presque à répondre : une douleur est une expérience réelle pour celui qui la vit, quel que soit le regard adopté. L’univers n’a pas de regard ; les seuls points de vue sont ceux des êtres qui sentent. L’orateur revient d’ailleurs en arrière, puisqu’il demande ensuite de réduire la souffrance."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-21-a08",
+   "minute": "8:36",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Croire à un Dieu qui punit rend passif, comprendre les causes rend capable d’agir",
+   "resume": "Si le mal vient d’un juge, on ne peut que prier et obéir. S’il est naturel, on peut l’étudier et le réduire. La vision religieuse pousse à attendre, l’autre pousse à agir. Les institutions religieuses n’auraient donc pas intérêt à cette idée.",
+   "sens": "contre",
+   "vise": "La valeur pratique de la foi en un Dieu personnel",
+   "source_citee": "aucune",
+   "citation": "La vision religieuse traditionnelle vous rend impuissant",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-041",
+     "O-021"
+    ],
+    "note": "C’est O-041 : la religion console et fait supporter sans changer. La réponse vaut ici : la foi a aussi nourri des luttes contre l’injustice. Beaucoup de croyants prient et soignent à la fois. Et une idée utile n’est pas vraie pour autant, ce qui vaut dans les deux sens."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-21-a09",
+   "minute": "9:36",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Les actes ont des suites naturelles, il n’y a pas besoin d’un juge",
+   "resume": "Une rivière empoisonnée tue ses poissons, celui qui maltraite les autres finit par en souffrir. La cause et l’effet suffisent à tout régler. Aucun jugement divin n’est nécessaire.",
+   "sens": "contre",
+   "vise": "Le besoin d’un Dieu qui récompense et punit",
+   "source_citee": "paroles prêtées à Einstein",
+   "citation": "Aucune divinité n'a besoin de siéger en jugement",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-155",
+     "O-042",
+     "O-017"
+    ],
+    "note": "Même raison qu’O-155 : une hypothèse en trop. L’idée ressemble au karma de V-14-a05, mais sans vies passées, et cela la fragilise : beaucoup de gens cruels vivent bien, et O-017 montre que les malheurs tombent sans rapport avec la conduite. Les lois de la nature produisent des effets, pas une justice."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-21-a10",
+   "minute": "10:16",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Les mêmes mécanismes donnent la vie et la souffrance",
+   "resume": "Le feu détruit et réchauffe, l’eau noie et nourrit. Les nerfs qui portent le plaisir portent aussi la douleur, et l’attachement permet la trahison. Un Dieu qui supprimerait toute possibilité de souffrir supprimerait la vie telle que nous la connaissons (23:42).",
+   "sens": "pour",
+   "vise": "L’idée que Dieu pouvait ôter la souffrance sans ôter le reste",
+   "source_citee": "aucune",
+   "citation": "Le même feu qui brûle une forêt réchauffe aussi une maison",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-011",
+     "O-012",
+     "O-010"
+    ],
+    "note": "La réponse d’O-011 le dit déjà avec des lois stables et la tectonique des plaques, celle d’O-012 avec les mutations. La réplique d’O-011 s’applique : un tout-puissant choisit aussi les lois. L’orateur ajoute « telle que nous la connaissons », ce qui reconnaît la limite."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-21-a11",
+   "minute": "11:38",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Attendre un Dieu qui exauce, c’est rester un enfant devant ses parents",
+   "resume": "Un petit enfant croit ses parents capables de tout régler. En grandissant, il découvre leurs limites. L’humanité devrait faire de même et cesser d’attendre un protecteur dans le ciel.",
+   "sens": "contre",
+   "vise": "Un Dieu personnel qui répond aux prières",
+   "source_citee": "Einstein, sans référence",
+   "citation": "naïve comme un enfant qui croit que ses parents peuvent résoudre tous les problèmes",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-040",
+     "O-046",
+     "O-175"
+    ],
+    "note": "C’est l’argument de Freud dans O-040 : Dieu comme père protecteur. Même réponse : désirer un père ne prouve pas qu’il n’y en a pas. Einstein emploie une comparaison proche en 1934, où la religion de l’homme naïf prolonge le sentiment de l’enfant pour son père."
+   },
+   "sources": [
+    "einstein-ideas"
+   ]
+  },
+  {
+   "id": "V-21-a12",
+   "minute": "12:42",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Nous donnons nous-mêmes un sens à la vie",
+   "resume": "Sans juge céleste, la vie garde un sens : celui que nous lui donnons par nos actes, nos choix et notre compréhension. Nous ne recevons pas un verdict, nous prenons part au monde.",
+   "sens": "contre",
+   "vise": "L’idée que la vie n’a pas de sens sans Dieu",
+   "source_citee": "aucune",
+   "citation": "nous donnons un sens à la vie par nos actions",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-017",
+     "O-174"
+    ],
+    "note": "La réponse de P-017 cite justement la vie d’Einstein comme exemple d’une vie pleine de sens quelle que soit la réponse sur Dieu. Même argument que V-16-a13."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-21-a13",
+   "minute": "13:02",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Tout acte a des causes : punir a moins de sens que changer les conditions",
+   "resume": "Gènes, cerveau, milieu, histoire : un crime est le résultat de causes sans nombre. Personne ne choisit dans le vide. Le blâme et le châtiment perdent donc leur sens, et la prévention devient plus importante. Un juge divin n’a plus d’objet.",
+   "sens": "contre",
+   "vise": "La responsabilité que suppose un jugement de Dieu",
+   "source_citee": "déterminisme d’Einstein",
+   "citation": "punir quelqu'un pour être le produit de ce réseau",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-091",
+     "O-055"
+    ],
+    "note": "C’est la conclusion d’O-091 (sans libre arbitre, plus de péché ni de jugement), tirée ici du déterminisme en général et non d’une expérience sur le cerveau. La réplique d’O-091 dit que cette question est plus ancienne et pas tranchée. La vraie phrase d’Einstein, en 1941, va plus loin et manque dans la vidéo : si Dieu est tout-puissant, chaque acte humain est aussi son œuvre, et en punissant il se jugerait un peu lui-même."
+   },
+   "sources": [
+    "einstein-ideas"
+   ]
+  },
+  {
+   "id": "V-21-a14",
+   "minute": "15:05",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Le temps est une illusion : le mal n’a ni début ni auteur",
+   "resume": "Selon Einstein, passé, présent et futur ne sont séparés que par une illusion tenace. Tous les instants existeraient ensemble. Il n’y aurait donc pas de moment où le mal a été créé.",
+   "sens": "contre",
+   "vise": "L’idée d’un acte de création, du monde ou du mal",
+   "source_citee": "Einstein, lettre de condoléances de 1955 (présentée sans ce contexte)",
+   "citation": "Il n'y a pas de moment où le mal a commencé",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-079",
+     "O-063",
+     "O-064"
+    ],
+    "note": "Même conclusion qu’O-079, sans premier instant pas de créateur, avec le temps-bloc qu’O-063 utilise déjà. La réponse d’O-079 s’applique : créer peut vouloir dire faire exister l’ensemble. Il y a aussi une erreur de raisonnement : si tous les instants existent au même titre, l’univers peut quand même avoir un bord dans le passé, comme une route a un début."
+   },
+   "sources": [
+    "einstein-wikipedia"
+   ]
+  },
+  {
+   "id": "V-21-a15",
+   "minute": "19:14",
+   "qui": "intervenant 1 (narrateur)",
+   "titre": "Le bien et le mal seraient des règles humaines qui protègent la vie",
+   "resume": "Nous appelons mal ce qui menace notre survie et notre bien-être, et bien ce qui les soutient. Une même action peut être bonne ici et mauvaise là. La morale n’est pas arbitraire pour autant : elle repose sur les besoins réels des humains, et l’on peut la corriger.",
+   "sens": "contre",
+   "vise": "Dieu comme source ou garant du bien et du mal",
+   "source_citee": "aucune",
+   "citation": "cela ne rend pas la moralité arbitraire, cela rend la moralité pratique",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-162",
+     "P-011"
+    ],
+    "note": "Même argument que N-07 : la morale vient de la vie en commun, sans être absolue. Il est nouveau face aux 225 entrées, car O-162 s’appuie sur des vérités morales premières et ne défend pas une morale faite par les humains. Il ne compte pas une fois de plus. Même faiblesse que N-07 : dire d’où vient une règle ne dit pas pourquoi la suivre quand elle me coûte, ni pourquoi un groupe entier peut avoir tort. Einstein n’est pas un appui sûr ici (voir les faits)."
+   },
+   "sources": [
+    "einstein-ideas"
+   ]
+  }
+ ],
+ "faits": [
+  {
+   "minute": "0:21",
+   "qui": "intervenant 1 (narrateur)",
+   "affirmation": "Une lettre d’Einstein de 1954, vendue près de 3 millions de dollars en 2018, dit que le mot « Dieu » exprime la faiblesse humaine et que la Bible est faite de légendes primitives.",
+   "constat": "exact",
+   "explication": "Lettre à Eric Gutkind du 3 janvier 1954, vendue 2 892 500 dollars chez Christie’s. Les phrases citées s’y trouvent, y compris sur la religion juive. Les traductions varient : « superstition primitive » chez Christie’s, « superstitions les plus enfantines » dans la presse de 2008.",
+   "sources": [
+    "einstein-christies",
+    "jta-2008"
+   ]
+  },
+  {
+   "minute": "0:21",
+   "qui": "intervenant 1 (narrateur)",
+   "affirmation": "Dans cette lettre de 1954, Einstein donne sa réponse au problème du mal.",
+   "constat": "faux",
+   "explication": "La traduction complète publiée par Christie’s a été lue. Einstein y parle du mot Dieu, de la Bible, du peuple juif, de Spinoza et de la causalité. Il n’y dit rien du mal ni de la souffrance. La « réponse d’Einstein » est une construction de la vidéo.",
+   "sources": [
+    "einstein-christies"
+   ]
+  },
+  {
+   "minute": "2:45",
+   "qui": "intervenant 1 (narrateur)",
+   "affirmation": "La lettre est restée privée jusqu’en 2018, et les institutions religieuses ont caché ce que croyait Einstein.",
+   "constat": "faux",
+   "explication": "La lettre avait déjà été vendue à Londres en mai 2008, pour 170 000 livres, et la presse l’avait citée. Einstein a surtout publié ses idées lui-même : dans le New York Times Magazine en 1930, dans un colloque en 1941, dans une revue chrétienne en 1948. Aucune preuve d’une dissimulation n’est donnée.",
+   "sources": [
+    "physicsworld-2008",
+    "einstein-christies",
+    "einstein-ideas"
+   ]
+  },
+  {
+   "minute": "3:27",
+   "qui": "intervenant 1 (narrateur)",
+   "affirmation": "Einstein a expliqué la religion cosmique dans un article écrit en 1954.",
+   "constat": "faux",
+   "explication": "L’article « Religion and Science » a paru dans le New York Times Magazine le 9 novembre 1930. Il a été repris dans le recueil Ideas and Opinions en 1954, d’où sans doute la confusion. Le contenu résumé est juste : ni dogme, ni Dieu à l’image de l’homme.",
+   "sources": [
+    "einstein-ideas"
+   ]
+  },
+  {
+   "minute": "4:48",
+   "qui": "intervenant 1 (narrateur)",
+   "affirmation": "L’histoire du jeune Einstein qui répond à son professeur sur le mal et l’obscurité est fausse.",
+   "constat": "exact",
+   "explication": "Snopes classe ce récit comme faux : rien de semblable dans les biographies d’Einstein, et le propos ne lui ressemble pas.",
+   "sources": [
+    "snopes-einstein"
+   ]
+  },
+  {
+   "minute": "9:36",
+   "qui": "intervenant 1 (narrateur)",
+   "affirmation": "Dans la lettre de 1954, Einstein écrit que son Dieu a créé des lois qui s’occupent de récompenser et de punir.",
+   "constat": "faux",
+   "explication": "Cette phrase n’est pas dans la lettre. Elle vient d’un livre de William Hermanns paru en 1983, qui rapporte des conversations de mémoire, bien après la mort d’Einstein. Elle peut refléter ses idées, mais on ne peut pas la citer comme un texte de lui.",
+   "sources": [
+    "einstein-christies",
+    "hermanns-citation"
+   ]
+  },
+  {
+   "minute": "15:05",
+   "qui": "intervenant 1 (narrateur)",
+   "affirmation": "Interrogé sur la mort vers la fin de sa vie, Einstein répond que la distinction entre passé, présent et futur est une illusion tenace.",
+   "constat": "imprecis",
+   "explication": "La phrase est de lui, mais ce n’est pas une réponse à une question. Il l’écrit à la famille de son ami Michele Besso, qui vient de mourir, et la présente comme une conviction de physicien. Il n’en tire rien sur le mal ni sur l’origine du monde.",
+   "sources": [
+    "einstein-wikipedia"
+   ]
+  },
+  {
+   "minute": "17:51",
+   "qui": "intervenant 1 (narrateur)",
+   "affirmation": "En 1950, Einstein écrit à une professeure que la science remplace la création religieuse, sans plus ; la lettre a été vendue aux enchères plus de 100 000 dollars.",
+   "constat": "imprecis",
+   "explication": "La lettre du 11 avril 1950 est adressée à Martha Munk. Einstein y écrit que l’esprit scientifique ne réfute pas l’attitude religieuse mais, dans un certain sens, la remplace : la vidéo laisse de côté cette réserve. Le prix de 125 000 dollars était celui demandé par la maison Raab ; la vente elle-même n’a pas été confirmée.",
+   "sources": [
+    "livescience-munk",
+    "ynet-munk"
+   ]
+  },
+  {
+   "minute": "19:56",
+   "qui": "intervenant 1 (narrateur)",
+   "affirmation": "Einstein aurait approuvé une morale où la même action peut être bonne ici et mauvaise là.",
+   "constat": "imprecis",
+   "explication": "Il pensait bien que la morale est une affaire purement humaine. Mais en 1948 il écrit ne pas croire juste le point de vue dit « relativiste », même pour les choix moraux délicats, et trouve les religions proches sur l’essentiel. La vidéo lui prête la moitié qu’il refusait.",
+   "sources": [
+    "einstein-ideas"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "1:21",
+   "lu": "Ce cassette logique est appelé le problème du mal",
+   "probable": "ce casse-tête logique",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "5:08",
+   "lu": "Barou Spinoza était un philosophe due siècle",
+   "probable": "Baruch Spinoza, philosophe du XVIIe siècle (chiffre perdu)",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "11:18",
+   "lu": "un Dieu qui este la réalité elle-même",
+   "probable": "un Dieu qui est la réalité elle-même",
+   "effet": "V-21-a04, sens clair"
+  },
+  {
+   "minute": "11:38",
+   "lu": "un Dieu personnel qui répond aux prières est nave",
+   "probable": "est naïve",
+   "effet": "V-21-a11, confirmé aussitôt après"
+  },
+  {
+   "minute": "17:10",
+   "lu": "La vision du monde d'Instein est pouvoirante",
+   "probable": "donne du pouvoir (mot calqué de l’anglais « empowering »)",
+   "effet": "sans effet ; signe d’un texte traduit"
+  },
+  {
+   "minute": "18:13",
+   "lu": "une professeure d'études religieuses nommée Martine Morau",
+   "probable": "Martha Munk, d’après la date et le contenu de la lettre",
+   "effet": "fait contrôlé ; un spectateur ne peut pas retrouver la lettre avec le nom entendu"
+  }
+ ],
+ "limites": "Sous-titres automatiques. Narrateur non nommé ; il dit lire les vraies lettres et vérifier les sources, mais plusieurs attributions sont fausses. Des mots calqués de l’anglais et des hésitations étranges font penser à un texte traduit et peut-être à une voix de synthèse ; rien ne le signale dans la description, ce point reste un soupçon. Classement « critique » parce que la vidéo rejette un Dieu personnel et bon ; elle garde pourtant le mot « Dieu » pour la nature, et un second lecteur pourrait hésiter avec « neutre ». Les phrases sûres d’Einstein se mêlent aux idées de l’orateur : la colonne « source » le dit quand c’est contrôlé. La vraie remarque d’Einstein la plus proche du sujet, en 1941, manque dans la vidéo : si Dieu peut tout, les actes humains sont son œuvre, et comment accorder alors ses punitions avec sa justice ? L’étonnement devant l’ordre du monde (24:04) est un sentiment rapporté, sans conclusion : il n’a pas été compté. La naïveté prêtée aux croyants (11:38) vise, dans les lettres connues, l’idée d’un Dieu personnel, pas les personnes.",
+ "sources": [
+  {
+   "cle": "einstein-christies",
+   "reference": "A. Einstein, lettre à Eric Gutkind, 3 janvier 1954, trad. anglaise complète et notice, Christie’s",
+   "domaine": "histoire des sciences",
+   "statut": "verifie",
+   "url": "https://www.christies.com/en/lot/lot-6167096",
+   "controle": "2026-12-28, CLAUDE, traduction complète lue : rien sur le mal ni sur un Dieu qui récompense ; prix de 2 892 500 dollars, vente antérieure à Londres le 15 mai 2008 (T-10, V-21)"
+  },
+  {
+   "cle": "jta-2008",
+   "reference": "« Einstein: Religion childish, Jews not chosen », Jewish Telegraphic Agency, 13 mai 2008",
+   "domaine": "presse",
+   "statut": "verifie",
+   "url": "https://www.jta.org/2008/05/13/default/einstein-religion-childish-jews-not-chosen",
+   "controle": "2026-12-28, CLAUDE, article lu : phrases de la lettre déjà citées en 2008, traduction différente (T-10, V-21)"
+  },
+  {
+   "cle": "physicsworld-2008",
+   "reference": "« Einstein letter fetches record amount at auction », Physics World, 16 mai 2008",
+   "domaine": "presse scientifique",
+   "statut": "verifie",
+   "url": "https://physicsworld.com/a/einstein-letter-fetches-record-amount-at-auction/",
+   "controle": "2026-12-28, CLAUDE, article lu : vente à Londres pour 170 000 livres, lettre gardée cinquante ans en collection privée (T-10, V-21)"
+  },
+  {
+   "cle": "einstein-ideas",
+   "reference": "A. Einstein, Ideas and Opinions, 1954, textes sur la religion (1930, 1934, 1941, 1948), PDF de l’université de Pittsburgh",
+   "domaine": "histoire des sciences",
+   "statut": "verifie",
+   "url": "https://sites.pitt.edu/~jdnorton/teaching/Einstein_graduate/pdfs/Einstein_About_Religion.pdf",
+   "controle": "2026-12-28, CLAUDE, passages lus : date de 1930, sentiment religieux cosmique, déterminisme, toute-puissance et responsabilité (1941), refus du point de vue relativiste (1948) (T-10, V-21)"
+  },
+  {
+   "cle": "hermanns-citation",
+   "reference": "« No Personal God », site Einstein and Religion, A. Lesikar, St. Cloud State University",
+   "domaine": "histoire des sciences",
+   "statut": "verifie",
+   "url": "https://einsteinandreligion.com/personal.html",
+   "controle": "2026-12-28, CLAUDE, page lue : phrase sur les lois donnée d’après W. Hermanns, Einstein and the Poet, 1983, p. 132 ; livre non ouvert (T-10, V-21)"
+  },
+  {
+   "cle": "snopes-einstein",
+   "reference": "B. Mikkelson, « Did Albert Einstein Humiliate an Atheist Professor? », Snopes, 2004",
+   "domaine": "vérification de faits",
+   "statut": "verifie",
+   "url": "https://www.snopes.com/fact-check/false-einstein-humiliates-professor/",
+   "controle": "2026-12-28, CLAUDE, article lu : récit classé faux (T-10, V-21)"
+  },
+  {
+   "cle": "einstein-wikipedia",
+   "reference": "« Religious and philosophical views of Albert Einstein », Wikipédia en anglais",
+   "domaine": "histoire des sciences",
+   "statut": "verifie",
+   "url": "https://en.wikipedia.org/wiki/Religious_and_philosophical_views_of_Albert_Einstein",
+   "controle": "2026-12-28, CLAUDE, passage lu : lettre de condoléances à la famille Besso ; source secondaire (T-10, V-21)"
+  },
+  {
+   "cle": "livescience-munk",
+   "reference": "« Science supersedes creationism, Einstein tells religious students in newly revealed letter », Live Science",
+   "domaine": "presse scientifique",
+   "statut": "verifie",
+   "url": "https://www.livescience.com/human-behavior/religion/science-supersedes-creationism-einstein-tells-religious-students-in-newly-revealed-letter",
+   "controle": "2026-12-28, CLAUDE, article lu : lettre à Martha Munk du 11 avril 1950, phrase complète avec sa réserve, 125 000 dollars (T-10, V-21)"
+  },
+  {
+   "cle": "ynet-munk",
+   "reference": "D. Edelson, « Rare Einstein letter on religion up for auction », Ynetnews",
+   "domaine": "presse",
+   "statut": "verifie",
+   "url": "https://www.ynetnews.com/jewish-world/article/s1qx411h5h",
+   "controle": "2026-12-28, CLAUDE, article lu : mise en vente avec un prix de départ de 125 000 dollars (T-10, V-21)"
+  }
+ ]
+}

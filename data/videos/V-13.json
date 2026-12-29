@@ -1,0 +1,276 @@
+{
+ "id": "V-13",
+ "url": "https://www.youtube.com/watch?v=ylxJCh8aNxs",
+ "titre_reel": "If God is Formless, How to Pray? Dualistic Worship in Non-Dualistic Vedanta",
+ "chaine": "ArshaBodha - Swami Tadatmananda",
+ "date_publication": "2024-05-14",
+ "duree_s": 1223,
+ "vues": 32640,
+ "langue": "en",
+ "categorie": "croyante",
+ "tradition": "hindouisme (Advaita Vedanta, non-dualité)",
+ "sous_titres": {
+  "type": "humain",
+  "fichier": "data/raw/videos/V-13.txt",
+  "sha256": "b47dbe33acab7abe046619fba6215043238bcc99d8977b994a86f33024891c1f",
+  "lecture": "entière, de 0:11 à la fin"
+ },
+ "intervenants": [
+  {
+   "nom": "Swami Tadatmananda",
+   "role": "enseignant d’Advaita Vedanta de la chaîne ArshaBodha, seul orateur ; il lit des questions envoyées par des spectateurs"
+  }
+ ],
+ "resume": "L’orateur ne cherche pas à prouver Dieu. Il répond à une objection contre l’Advaita Vedanta : si seul existe un absolu sans second et sans forme, à qui peut-on adresser une prière ? Il distingue deux niveaux de réalité. L’absolu, brahman, existe par lui-même ; le monde, les croyants et le Dieu personnel, Ishvara, existent aussi, mais en dépendant de lui, comme un pot dépend de l’argile. On prie donc Ishvara, pas brahman. Il ajoute que l’on peut concevoir un Dieu sans forme, choisir une forme divine selon son tempérament, prier une déesse, et prêter à Dieu des traits humains sans mal faire. Il refuse au passage de s’appuyer sur la vie légendaire de Shankara, qu’il juge peu sûre.",
+ "arguments": [
+  {
+   "id": "V-13-a01",
+   "minute": "2:16",
+   "qui": "Swami Tadatmananda",
+   "titre": "Deux niveaux de réalité : l’absolu sans second n’exclut ni Dieu ni la prière",
+   "resume": "Dire que seul brahman est pleinement réel ne revient pas à nier le reste. Le monde, le croyant et Ishvara ont une existence dépendante, donc moins réelle, sans être rien. Les deux niveaux coexistent comme l’argile et le pot. À 11:49, l’orateur en tire la règle pratique : on ne peut pas prier l’absolu, qui n’a pas d’attributs, mais on peut prier Ishvara, qui crée, gouverne et bénit.",
+   "sens": "pour",
+   "vise": "La contradiction reprochée à l’Advaita : un absolu unique, sans attribut et immuable, avec un Dieu personnel que l’on prie",
+   "source_citee": "Shankara (VIIIe siècle) ; notions de satyam et de mithya",
+   "citation": "non-dual brahman doesn't completely deny or negate the dependent existence of the world",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-065",
+     "O-064",
+     "O-066"
+    ],
+    "note": "Aucune entrée ne parle d’un absolu impersonnel ni de deux degrés de réalité. La plus proche est O-065 : prier un Dieu qui ne change pas est inutile. Sa réponse place la prière dans un plan divin fixé de toujours ; elle suppose que l’immuable et celui qui écoute sont le même être, ce que cet argument refuse. O-064 et O-066 discutent aussi un Dieu unique à la fois absolu et créateur. Point faible : le prix est lourd, puisque le Dieu prié n’est pas pleinement réel, et l’orateur le dit à 12:10. Selon l’encyclopédie de Stanford, au niveau ultime il ne reste, chez Shankara, ni monde ni hiérarchie : la coexistence ne vaut que du point de vue ordinaire. Voir aussi V-12-a11, où un Infini dont on ne peut rien dire est opposé au Dieu personnel."
+   },
+   "sources": [
+    "S-476"
+   ]
+  },
+  {
+   "id": "V-13-a02",
+   "minute": "3:26",
+   "qui": "Swami Tadatmananda",
+   "titre": "Le pot dépend de l’argile : ce qui change dépend de ce qui demeure",
+   "resume": "Cassez le pot, l’argile reste ; sans argile, pas de pot. Le monde a commencé et change sans cesse, il n’existe donc pas par lui-même. Il tient son existence d’un fond qui n’est pas créé et ne change pas.",
+   "sens": "pour",
+   "vise": "Une réalité première, non créée, dont tout le reste dépend",
+   "source_citee": "image attribuée à Shankara",
+   "citation": "The existence of this pot depends on clay",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-010",
+     "P-004",
+     "P-005"
+    ],
+    "note": "Même raison centrale que P-010 et P-004 : ce qui n’existe pas par soi dépend d’autre chose. La différence est que brahman joue le rôle de la matière dont les choses sont faites, pas celui d’un fabricant extérieur. La réponse de P-010 convient donc encore mieux ici : l’argile de l’image fait penser à une matière ou à une énergie de base, pas forcément à un absolu conscient. L’orateur illustre la dépendance, il ne la démontre pas."
+   },
+   "sources": [
+    "S-476"
+   ]
+  },
+  {
+   "id": "V-13-a03",
+   "minute": "8:29",
+   "qui": "Swami Tadatmananda",
+   "titre": "Plusieurs dieux avec des formes, un seul absolu sans forme",
+   "resume": "Rama, Krishna et les autres formes divines reçoivent tous leur existence d’une même réalité, comme plusieurs pots faits de la même argile. Avoir beaucoup de dieux et affirmer un seul absolu ne se contredit donc pas.",
+   "sens": "pour",
+   "vise": "L’objection : on ne peut pas dire que Dieu est un et sans forme, et adorer plusieurs incarnations",
+   "source_citee": "aucune",
+   "citation": "many forms of God can indeed coexist with one formless brahman",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-037",
+     "O-034",
+     "O-032"
+    ],
+    "note": "C’est l’idée de John Hick citée dans la réponse d’O-037 : une même réalité ultime sous des figures différentes. La réplique d’O-037 s’applique : on sauve l’unité en retirant à chaque figure son statut de vérité dernière. L’orateur ne parle ici que des formes de l’hindouisme, pas des autres religions."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-13-a04",
+   "minute": "12:58",
+   "qui": "Swami Tadatmananda",
+   "titre": "On conçoit bien l’espace vide, le zéro ou la justice, donc on peut concevoir un Dieu sans forme",
+   "resume": "Une question envoyée dit que l’esprit humain ne saisit que ce que donnent les cinq sens. L’orateur répond que nous comprenons des choses sans aucune forme : le vide, le nombre zéro, l’idée de justice. Prier un Dieu sans forme n’est donc pas impossible.",
+   "sens": "pour",
+   "vise": "L’idée qu’un Dieu sans forme est impensable",
+   "source_citee": "aucune",
+   "citation": "Most of us can comprehend things like empty space, or the number zero",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-072",
+     "O-156"
+    ],
+    "note": "Hésitation entre présent et nouveau. O-072 porte sur une personne sans corps, et sa réponse défend déjà que l’idée est concevable, mais par un autre exemple (une vie mentale faite d’images). Ici la raison est que nous pensons tous les jours des choses sans forme. Point faible : le zéro et la justice sont des abstractions ; ils n’écoutent personne et ne causent rien, comme le rappelle le groupe M-01. L’exemple montre qu’on peut penser le sans-forme, pas qu’une personne sans forme est possible."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-13-a05",
+   "minute": "13:47",
+   "qui": "Swami Tadatmananda",
+   "titre": "Les gens sont différents, donc les façons d’adorer peuvent l’être aussi",
+   "resume": "La tradition hindoue admet un principe : chaque pratiquant a son tempérament et ses besoins. Il est donc normal que l’un prie avec une image et l’autre sans, et que chacun choisisse sa divinité. À 19:08, l’orateur ajoute que ce choix est si personnel qu’on ne le demande pas même à un maître.",
+   "sens": "pour",
+   "vise": "La légitimité de formes de culte multiples pour un même Dieu",
+   "source_citee": "principe d’adhikari bheda",
+   "citation": "Hinduism recognizes the differences among individuals",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-037",
+     "O-027"
+    ],
+    "note": "Suite de V-13-a03 et de la réponse d’O-037 : une réalité, plusieurs approches selon les personnes et les cultures. O-027 admet aussi que les croyances se répartissent sans que Dieu soit injuste. La raison ajoutée, la différence des tempéraments, justifie des pratiques différentes. Elle ne dit rien des doctrines qui se contredisent, ce que vise O-032."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-13-a06",
+   "minute": "16:21",
+   "qui": "Swami Tadatmananda",
+   "titre": "Le Dieu masculin vient des auteurs des textes ; on peut aussi prier Dieu comme déesse",
+   "resume": "L’orateur accorde que le biais masculin existe dans beaucoup de traditions, hindouisme compris, et l’explique par des textes écrits par des hommes. Il répond que le défaut n’est pas dans l’idée de Dieu : l’hindouisme permet d’adorer le même être suprême sous des formes féminines, comme Durga, Lakshmi ou Sarasvati.",
+   "sens": "pour",
+   "vise": "Le reproche que Dieu est une image d’homme faite par des hommes",
+   "source_citee": "aucune",
+   "citation": "scriptures that were written exclusively by men are likely to be biased in some ways",
+   "rapprochement": {
+    "statut": "meilleure_version",
+    "entrees": [
+     "O-172",
+     "O-039"
+    ],
+    "note": "O-172 porte ce reproche contre les monothéismes. Sa réponse dit que Dieu n’est ni homme ni femme, et sa réplique objecte que cela change peu si l’on n’en parle qu’au masculin. L’argument apporte la donnée qui manque : une grande tradition parle vraiment de l’être suprême au féminin. Cela affaiblit la réplique pour l’idée de Dieu en général. Cela ne dit rien des institutions : l’orateur reconnaît lui-même du patriarcat dans l’hindouisme."
+   },
+   "sources": [
+    "witzel-femmes"
+   ]
+  },
+  {
+   "id": "V-13-a07",
+   "minute": "17:33",
+   "qui": "Swami Tadatmananda",
+   "titre": "Prêter des traits humains à Dieu est inexact mais utile, comme avec un chat",
+   "resume": "Nous disons que le chat nous aime quand il se frotte à nous, alors qu’il marque son territoire. Cette erreur ne fait pas de mal et renforce le lien. De même, les récits qui donnent à Ishvara des traits humains ne le décrivent pas exactement, mais ils nourrissent la dévotion.",
+   "sens": "pour",
+   "vise": "Le reproche que parler de Dieu comme d’un humain est une faute",
+   "source_citee": "aucune",
+   "citation": "can strengthen your relationship with Ishvara and deepen your feelings of devotion",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-039",
+     "P-050"
+    ],
+    "note": "Hésitation entre présent et nouveau. O-039 reproche à l’homme de faire Dieu à son image, et sa réponse veut purifier cette idée. Ici, l’orateur accorde la projection et la défend comme un outil, ce qui n’est écrit nulle part. Mais la réplique d’O-039 garde sa force : une image que l’on sait fausse n’apprend rien sur Dieu. Et la comparaison a un défaut : le chat est là, on peut le voir, alors que l’existence d’Ishvara est ce que le critique discute."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "3:26",
+   "qui": "Swami Tadatmananda",
+   "affirmation": "Shankara explique le rapport entre brahman et le monde par l’image d’un pot d’argile.",
+   "constat": "exact",
+   "explication": "L’encyclopédie de Stanford appelle le pot d’argile son illustration habituelle : l’argile est plus réelle, parce qu’elle dure et que le pot dépend d’elle. Elle ajoute que l’image ne suffit pas pour les deux ordres de réalité, et que celle du rêve et de la veille convient mieux.",
+   "sources": [
+    "S-476"
+   ]
+  },
+  {
+   "minute": "2:16",
+   "qui": "Swami Tadatmananda",
+   "affirmation": "Shankara a écrit la formule « brahman est réel, le monde est mithya ».",
+   "constat": "imprecis",
+   "explication": "La formule se lit au verset 20 du Vivekachudamani. La tradition donne ce texte à Shankara, mais des spécialistes en doutent : selon le traducteur John Grimes, la plupart des savants modernes rejettent cette attribution, qu’il défend pourtant comme possible. La présence de la formule dans ses commentaires sûrs n’a pas été contrôlée.",
+   "sources": [
+    "vivekachudamani-20",
+    "vivekachudamani-auteur"
+   ]
+  },
+  {
+   "minute": "4:53",
+   "qui": "Swami Tadatmananda",
+   "affirmation": "Shankara n’a jamais voulu dire par mithya que le monde est une illusion ou un rêve.",
+   "constat": "imprecis",
+   "explication": "L’orateur a raison sur un point : pour Shankara, le monde n’est pas un pur néant. Mais « jamais » est trop fort. Selon l’encyclopédie de Stanford, il compare bien le monde à un tour de magie et à un rêve dont on s’éveille, et il le nie du point de vue ultime. Elle le dit partagé sur la réalité du monde. La lecture de la vidéo est l’une des lectures possibles.",
+   "sources": [
+    "S-476"
+   ]
+  },
+  {
+   "minute": "1:51",
+   "qui": "Swami Tadatmananda",
+   "affirmation": "Shankara a vécu il y a plus de douze siècles, et les récits de sa vie sont très embellis.",
+   "constat": "exact",
+   "explication": "Il est placé au VIIIe siècle. Il n’existe pas de source historique sûre sur sa vie en dehors de ses écrits ; les récits de ses conquêtes ont été composés plusieurs siècles après lui. L’orateur a donc raison de ne pas fonder sa réponse dessus.",
+   "sources": [
+    "S-476"
+   ]
+  },
+  {
+   "minute": "16:21",
+   "qui": "Swami Tadatmananda",
+   "affirmation": "Les textes sacrés ont été écrits uniquement par des hommes.",
+   "constat": "imprecis",
+   "explication": "Pour le Rig-Véda, l’index ancien nomme une vingtaine de figures féminines comme auteurs. L’indianiste Michael Witzel juge que c’est une erreur courante : ces femmes parlent dans l’hymne, et c’est l’index qui en a fait des auteurs. Sur le fond l’orateur est donc proche de cet avis, mais sa phrase est absolue et la tradition hindoue dit autre chose.",
+   "sources": [
+    "witzel-femmes"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "4:31",
+   "lu": "according to Shakara",
+   "probable": "Shankara, faute de frappe des sous-titres",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "0:38",
+   "lu": "leads some people wrongly conclude",
+   "probable": "leads some people to wrongly conclude",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "16:45",
+   "lu": "forms goddess Durga, Lakshmi, or Sarasvati",
+   "probable": "forms like goddess Durga, Lakshmi, or Sarasvati",
+   "effet": "V-13-a06, sens clair"
+  }
+ ],
+ "limites": "Sous-titres mis en ligne par la chaîne, de bonne qualité. La piste automatique déforme presque tous les mots sanskrits (« mithya », « jagat », « Ishvara ») : sans la piste humaine, l’argument principal serait illisible. Vidéo de questions et réponses pour des personnes déjà proches de cette école : l’existence de brahman et d’Ishvara y est supposée, jamais démontrée. Elle est classée « croyante » parce que l’orateur défend un être suprême qui crée, gouverne et répond aux prières, même s’il le place sous un absolu impersonnel. L’Advaita est une école du Vedanta parmi d’autres : des écoles hindoues dévotionnelles refusent de tenir le Dieu personnel pour moins réel (point connu, non contrôlé ici), et la vidéo ne le dit pas. Le verset du Vivekachudamani a été lu en sanskrit et en anglais ; les commentaires de Shankara n’ont pas été ouverts, seulement leur présentation par l’encyclopédie de Stanford.",
+ "sources": [
+  {
+   "cle": "vivekachudamani-20",
+   "reference": "Vivekachudamani, verset 20, texte sanskrit et trad. anglaise, Wisdom Library",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://www.wisdomlib.org/hinduism/book/vivekachudamani/d/doc144468.html",
+   "controle": "2026-12-28, CLAUDE, verset lu : brahma satyaṃ jaganmithyā (T-10, V-13)"
+  },
+  {
+   "cle": "vivekachudamani-auteur",
+   "reference": "« Vivekachudamani », Wikipédia en anglais, section sur l’auteur",
+   "domaine": "philosophie indienne",
+   "statut": "verifie",
+   "url": "https://en.wikipedia.org/wiki/Vivekachudamani",
+   "controle": "2026-12-28, CLAUDE, section lue : Isayeva et Mayeda contre l’attribution, Hacker pour, Ingalls contre, position de Grimes ; source secondaire (T-10, V-13)"
+  },
+  {
+   "cle": "witzel-femmes",
+   "reference": "M. Witzel, étude sur les femmes tenues pour auteurs d’hymnes du Rig-Véda, dépôt DASH de Harvard",
+   "domaine": "philologie védique",
+   "statut": "verifie",
+   "url": "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-afca-6bd4-e053-0100007fdf3b/content",
+   "controle": "2026-12-28, CLAUDE, introduction et cas d’Apala et de Ghosha lus : une vingtaine de figures féminines nommées par l’Anukramani, attribution jugée peu fiable (T-10, V-13)"
+  }
+ ]
+}

@@ -1,0 +1,728 @@
+{
+ "id": "V-23",
+ "url": "https://www.youtube.com/watch?v=0wAy0Kptq3c",
+ "titre_reel": "Ep 25 L'Inexistence de Dieu - Raisonnement par Inférence",
+ "chaine": "Hygiène Mentale",
+ "date_publication": "2018-05-07",
+ "duree_s": 1694,
+ "vues": 889744,
+ "langue": "fr",
+ "categorie": "critique",
+ "tradition": "athéisme et scepticisme (agnostique sur un dieu qui n'intervient pas)",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-23.txt",
+  "sha256": "5d658487b6774ee11eb848a4e39b6bdd29a9288ed7ec200bc201f2a7f4d85767",
+  "lecture": "entière, de 0:00 à la fin"
+ },
+ "intervenants": [
+  {
+   "nom": "intervenant 1",
+   "role": "auteur de la chaîne Hygiène Mentale, seul orateur ; ni la vidéo ni sa description ne donnent son nom"
+  },
+  {
+   "nom": "prédicateurs non nommés",
+   "role": "extrait d'une vidéo sur les miracles scientifiques du Coran, montré pour y répondre (24:16 à 25:17)"
+  }
+ ],
+ "resume": "L'orateur demande si l'on peut avoir des raisons de croire qu'un dieu n'existe pas. Il sépare deux idées. Un dieu qui a créé le monde et n'intervient jamais échappe à tout contrôle : il ne croit ni qu'il existe, ni qu'il n'existe pas. Le dieu d'une religion, lui, fait des choses qu'on peut vérifier : exaucer des prières, guérir, dicter un livre. L'orateur compare alors deux mondes, avec et sans ce dieu, et demande lequel rend les faits plus attendus. Il applique la méthode aux études sur la prière, à Lourdes, aux apparitions, à la Genèse et au Coran. Il insiste : ce n'est pas une démonstration, chacun reste libre de faire un acte de foi, et la méthode ne sert qu'à celui qui veut régler ses croyances sur les preuves.",
+ "arguments": [
+  {
+   "id": "V-23-a01",
+   "minute": "1:46",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Régler ses croyances sur les preuves",
+   "resume": "Être rationnel, c'est croire quand il y a des preuves et ne pas croire quand il n'y en a pas. Celui qui préfère un acte de foi est libre de le faire, mais il quitte ce terrain. Une part de jugement personnel reste toujours, d'où l'intérêt de mesurer et de chiffrer.",
+   "sens": "methode",
+   "vise": "La croyance en Dieu sans preuve",
+   "source_citee": "aucune",
+   "citation": "s'il y a des preuves alors il faut y croire",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-158",
+     "O-151"
+    ],
+    "note": "C'est la règle de Clifford, citée dans O-158, sous une forme plus douce : l'orateur la propose à ceux qui la veulent, il ne condamne pas les autres. La réponse de O-158 vaut encore : quelle preuve montre qu'il ne faut croire que sur preuve ?"
+   },
+   "sources": []
+  },
+  {
+   "id": "V-23-a02",
+   "minute": "3:48",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Le dieu qui n'intervient pas échappe à toute preuve",
+   "resume": "Un dieu qui crée le monde puis ne fait plus rien ne laisse aucune trace à chercher. Aucune expérience ne peut le confirmer ni l'exclure. Devant lui, la bonne position est de ne croire ni qu'il existe, ni qu'il n'existe pas.",
+   "sens": "methode",
+   "vise": "L'affirmation que l'on peut prouver l'existence ou l'inexistence de n'importe quel dieu",
+   "source_citee": "aucune",
+   "citation": "il est impossible d'avoir des preuves ni de l'existence ni de l'inexistence",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-152",
+     "O-154"
+    ],
+    "note": "La réponse de O-152 fait la même distinction : l'absence de traces touche un Dieu qui voudrait se faire connaître, pas n'importe quel créateur. O-154 ajoute la critique inverse : un dieu compatible avec tout ne peut pas non plus être confirmé. L'orateur écarte ici, sans les examiner, les arguments philosophiques qui ne passent pas par une expérience (P-004, P-010)."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-23-a03",
+   "minute": "6:10",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Le dieu d'une religion fait des affirmations qu'on peut contrôler",
+   "resume": "Il a créé le monde en six jours, il répond aux prières, il guérit, il a dicté un livre : ces phrases parlent du monde. On peut donc imaginer des tests. Ici, deux personnes qui se contredisent ne peuvent pas avoir raison toutes les deux.",
+   "sens": "methode",
+   "vise": "L'idée que toute croyance religieuse est hors de portée des faits",
+   "source_citee": "aucune",
+   "citation": "il est possible d'avoir des preuves de l'inexistence",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-154",
+     "O-094"
+    ],
+    "note": "La réponse de O-154 le dit déjà : des affirmations précises ont été testées, comme l'effet d'une prière à distance. Le portrait donné mélange les croyances : un monde de six mille ans n'est pas une doctrine catholique, alors que l'orateur annonce parler du catholicisme."
+   },
+   "sources": [
+    "S-141",
+    "S-312"
+   ]
+  },
+  {
+   "id": "V-23-a04",
+   "minute": "7:52",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Le sapin clignotant : ce qu'on devrait voir et qu'on ne voit pas",
+   "resume": "On me dit qu'il y a un sapin dans l'appartement d'en face, dans le noir. S'il est simple, je ne peux rien dire. S'il est couvert de guirlandes qui clignotent, je devrais le voir. Ne rien voir n'est pas une preuve formelle, mais c'est une bonne raison de croire qu'il n'est pas là. Le dieu d'une religion ressemble à ce second sapin.",
+   "sens": "contre",
+   "vise": "Un Dieu qui agit dans le monde et dont l'action devrait se voir",
+   "source_citee": "aucune",
+   "citation": "s'il y avait ce sapin je pense qu'on le verrait",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-152"
+    ],
+    "note": "Même raison et même image que O-152, où un éléphant dans la pièce remplace le sapin. L'orateur donne la forme prudente : une inférence, pas une démonstration. La réponse de O-152 s'applique : tout dépend de ce qu'un tel Dieu devait laisser voir."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-23-a05",
+   "minute": "8:35",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Testée comme un médicament, la prière ne guérit pas",
+   "resume": "On tire au sort deux groupes de malades, on prie pour l'un, et ni les malades ni les soignants ne savent lequel. Deux synthèses et un grand essai ne montrent pas d'effet. Mieux les études sont faites, moins elles trouvent de résultat. Et des malades qui se savaient priés ont eu plus de complications.",
+   "sens": "contre",
+   "vise": "L'affirmation que prier pour un malade l'aide à guérir",
+   "source_citee": "Masters 2006 ; Hodge 2007 ; Benson 2006",
+   "citation": "la prière a apparemment une sorte d'effet nocebo plutôt que placebo",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-094",
+     "O-046"
+    ],
+    "note": "C'est O-094, avec le même essai central. Le dossier ne donne pas le chiffre des malades qui se savaient priés (59 % de complications contre 52 %), mais cela ne change pas le verdict. L'orateur cite Hodge sans dire que sa synthèse conclut à un petit effet positif : voir les faits contrôlés. L'argument vise l'effet d'une prière commandée à des inconnus, pas l'existence de Dieu."
+   },
+   "sources": [
+    "S-125",
+    "S-126",
+    "masters-2006",
+    "hodge-2007"
+   ]
+  },
+  {
+   "id": "V-23-a06",
+   "minute": "10:58",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Des guérisons inexpliquées, il y en a partout",
+   "resume": "À l'hôpital aussi, des malades condamnés guérissent sans qu'on sache pourquoi. Une chance sur mille, cela veut dire qu'un malade sur mille s'en sort. Il est très improbable que tel pèlerin guérisse, mais très probable qu'il y ait des guérisons parmi des millions de pèlerins. Huit cas reconnus en quarante ans n'ont donc rien d'étonnant.",
+   "sens": "contre",
+   "vise": "Les guérisons de Lourdes comme preuve d'une action divine",
+   "source_citee": "description : une bibliographie des rémissions spontanées (1993) et une page de charlatans.info",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-045",
+     "O-048"
+    ],
+    "note": "C'est la réponse écrite dans P-045 : il manque un point de comparaison, et des millions de visites donnent peu de cas. La distinction entre « ce malade » et « un malade quelque part » est très claire ici. La réplique de P-045 reste debout : certains cas seraient plus rapides et plus variés que les guérisons spontanées connues."
+   },
+   "sources": [
+    "S-137",
+    "S-138"
+   ]
+  },
+  {
+   "id": "V-23-a07",
+   "minute": "12:20",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Les apparitions de Marie suivent les dogmes du moment",
+   "resume": "La Salette, Lourdes et Fatima ont lieu autour du moment où l'Église fixe le dogme de l'Immaculée Conception. Les dogmes et les témoignages s'influencent : on voit ce dont on parle. C'est ce qu'on attend d'un phénomène humain, comme pour les ovnis.",
+   "sens": "contre",
+   "vise": "Les apparitions de Marie comme signes venus de Dieu",
+   "source_citee": "aucune ; le modèle dit « socio-psychologique », appliqué aux ovnis, est nommé",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-037",
+     "O-039",
+     "P-043"
+    ],
+    "note": "Hésitation entre présent et nouveau. Aucune entrée ne dit que le contenu des visions suit la doctrine discutée au même moment. Mais O-039 (le croyant retrouve ses propres idées en Dieu) et la réponse de Hick dans O-037 (une même réalité perçue à travers une culture) couvrent une partie du terrain. Point faible à contrôler : la date de Fatima ne va pas, et l'on répond souvent que les voyants étaient des enfants peu instruits."
+   },
+   "sources": [
+    "ineffabilis-deus",
+    "wiki-salette",
+    "S-378"
+   ]
+  },
+  {
+   "id": "V-23-a08",
+   "minute": "12:41",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Il existe des témoignages de tout, même de ce que personne ne croit",
+   "resume": "Des gens racontent leur voyage sur Vénus, leur visite de la Terre creuse ou leur rencontre avec Moïse, Jésus et Bouddha. Dans un monde sans dieu, on s'attend aussi à des récits d'apparitions. Leur existence ne permet donc pas de choisir.",
+   "sens": "contre",
+   "vise": "Les récits de miracles et d'apparitions comme preuve",
+   "source_citee": "aucune",
+   "citation": "il existe des témoignages de tous les styles",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-146",
+     "O-147",
+     "O-037"
+    ],
+    "note": "Même raison que O-146 et O-147 : les récits extraordinaires sont courants, et les témoins se trompent. L'orateur précise honnêtement que cela ne prouve pas l'inexistence des miracles. Il ne distingue pas les récits d'une seule personne de ceux d'un groupe, alors que c'est le point discuté dans P-043."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-23-a09",
+   "minute": "13:41",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "La Genèse se trompe de durée et d'ordre",
+   "resume": "L'univers n'a pas été fait en six jours. Dire qu'un jour vaut des milliards d'années ne sauve rien, car l'ordre aussi est faux : les plantes viennent avant le Soleil. On sait que les étoiles sont apparues d'abord, puis le Soleil et la Terre ensemble, puis la Lune, puis la vie.",
+   "sens": "contre",
+   "vise": "La Genèse comme récit exact de la création",
+   "source_citee": "Genèse",
+   "citation": "non les végétaux avant le soleil",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-096",
+     "O-108"
+    ],
+    "note": "C'est O-096, y compris le refus des « longues périodes » qui ne réparent pas l'ordre (réplique de O-096). L'orateur fond en un seul récit les deux créations de la Genèse, que O-108 distingue. Il ne parle pas des croyants, comme Augustin, qui ne lisaient pas ce texte comme un calendrier."
+   },
+   "sources": [
+    "S-253",
+    "S-254",
+    "segond-v23"
+   ]
+  },
+  {
+   "id": "V-23-a10",
+   "minute": "15:01",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Ces textes disent ce que l'on croyait à l'époque",
+   "resume": "Une terre posée sur des colonnes, une voûte qui retient des eaux, des vannes pour la pluie : c'est l'image du monde des peuples du Proche-Orient. Un texte soufflé par celui qui a fabriqué le monde aurait dû s'en écarter. Dans un monde sans ce dieu, c'est au contraire exactement ce qu'on attend.",
+   "sens": "contre",
+   "vise": "L'inspiration divine de la Bible",
+   "source_citee": "Genèse et autres passages de la Bible, sans référence",
+   "citation": "les textes sont tout à fait compatibles avec les conceptions très humaine",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-125",
+     "O-107"
+    ],
+    "note": "Même raison que O-125 : la voûte solide et l'univers des peuples voisins. La réponse de O-125 (Dieu parle avec les images du temps) explique le fait, mais après coup : c'est là que la comparaison des deux mondes de l'argument suivant est utile. La date donnée pour la rédaction est trop simple, voir les faits."
+   },
+   "sources": [
+    "S-281",
+    "S-399"
+   ]
+  },
+  {
+   "id": "V-23-a11",
+   "minute": "15:44",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Additionner les indices contre le dieu d'une religion, comme une enquête",
+   "resume": "On pose deux hypothèses à égalité : le monde sans dieu, et le même monde avec le dieu d'une religion. Pour chaque fait, on se demande dans lequel des deux il est le plus attendu, et l'on déplace un peu sa confiance. Chaque phrase d'un livre saint qui se révèle fausse rend ce dieu moins crédible. Le résultat ne touche pas un dieu qui n'intervient pas.",
+   "sens": "contre",
+   "vise": "Le dieu d'une religion précise, avec ses livres, ses miracles et ses promesses, et lui seul",
+   "source_citee": "aucune ; la description parle d'inférences bayésiennes",
+   "citation": "les démonstrations formelle ça n'existe qu'en mathématiques",
+   "rapprochement": {
+    "statut": "meilleure_version",
+    "entrees": [
+     "O-152",
+     "O-007",
+     "P-022"
+    ],
+    "note": "O-152 ne pèse qu'une chose, l'absence de traces. Ici on ajoute les affirmations testées et trouvées fausses, on les cumule, et l'on dit à l'avance quel dieu est visé. C'est l'image inversée de P-022, et la comparaison d'hypothèses de O-007 étendue à toute une religion. Point faible, le même que dans la réponse de P-022 : aucun rapport de force n'est chiffré, et les indices ne sont pas séparés (la voûte, les colonnes et les vannes sont une seule et même image du monde). Le dieu décrit est aussi celui d'une lecture littérale."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-23-a12",
+   "minute": "17:06",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Tous les peuples ont leur récit des origines, et on les appelle des mythes",
+   "resume": "Égyptiens, Babyloniens, hindous, Vikings : chacun a raconté la naissance du monde. Tout le monde admet que ces récits sont des légendes. Chaque mythe auquel je ne crois pas rend plus vraisemblable que celui-ci en soit un de plus.",
+   "sens": "contre",
+   "vise": "Le récit biblique de la création comme récit à part",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-034",
+     "O-035",
+     "O-107"
+    ],
+    "note": "Même raison que O-034 et O-035 : juger sa propre religion comme on juge les autres. La réponse de O-034 s'applique à la forme : que presque tous soient faux ne prouve pas que le dernier l'est. « Tout le monde reconnaît » est inexact pour les hindous : beaucoup tiennent leurs textes pour sacrés."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-23-a13",
+   "minute": "18:06",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Un Dieu bienveillant aurait donné des conseils qui sauvent des vies",
+   "resume": "Un Dieu qui sait tout et qui aime les hommes connaissait les microbes. On attendrait de lui des règles efficaces : se laver les mains, éloigner les déchets. On trouve à la place des règles sans effet connu, comme ne pas cuire un agneau dans le lait de sa mère. C'est ce qu'on attend de textes écrits seulement par des hommes.",
+   "sens": "contre",
+   "vise": "Un Dieu bon et omniscient comme auteur d'un livre saint",
+   "source_citee": "la règle du petit dans le lait de sa mère, sans référence (Exode 23, 19)",
+   "citation": "je m'attendrais à des conseils efficaces",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-125",
+     "O-012",
+     "O-029"
+    ],
+    "note": "Aucune entrée ne reproche à un livre saint ce qu'il tait. O-125 porte sur des erreurs, et sa réponse (la science n'est pas le sujet de la Bible) ne suffit pas : ici le reproche est moral, car ce silence coûte des vies. O-012 porte sur la maladie elle-même, pas sur l'aide refusée dans la révélation. Point faible important : l'exemple choisi est mauvais. Deutéronome 23, 12-13 ordonne justement d'aller hors du camp et de recouvrir ses excréments, et d'autres lois demandent de se laver les mains. La forme solide est donc : ni la cause des maladies, ni l'eau bouillie, ni le soin des plaies ne sont donnés."
+   },
+   "sources": [
+    "segond-v23"
+   ]
+  },
+  {
+   "id": "V-23-a14",
+   "minute": "21:13",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Un argument qui marche pour tous les dieux ne prouve pas le vôtre",
+   "resume": "« Tout a une cause, donc l'univers a une cause » : un musulman, un zoroastrien, un Zoulou ou un amateur du monstre en spaghettis volant peut dire la même chose. Même s'il était valable, il ne mènerait qu'à un dieu qui n'intervient pas. Celui qui n'a que ce genre d'arguments défend en fait autre chose que sa religion.",
+   "sens": "methode",
+   "vise": "Le passage de « il y a une cause ou un ordre » à « ma religion est vraie »",
+   "source_citee": "l'argument cosmologique, l'œil, l'atmosphère et le réglage des constantes, résumés sans auteur",
+   "citation": "ça ne prouverait pas que sa religion est la vraie",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-010",
+     "P-008",
+     "O-034",
+     "P-027"
+    ],
+    "note": "Les fiches le disent déjà : un être nécessaire n'est pas encore Dieu (réponse de P-010), et le Dieu des fidèles est plus qu'une cause première (réplique de O-034). L'orateur donne la version faible de l'argument (« tout ce qui existe a une cause »), que ses défenseurs ne soutiennent pas (O-157). Dire que les théologiens n'emploient jamais d'argument propre à leur religion est faux, voir les faits."
+   },
+   "sources": [
+    "S-336",
+    "S-370"
+   ]
+  },
+  {
+   "id": "V-23-a15",
+   "minute": "23:34",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Le Coran est plus récent, il est normal qu'il en sache plus",
+   "resume": "Le Coran contient plus de phrases sur la nature que la Torah ou la Bible chrétienne. Rien d'étonnant : il vient beaucoup plus tard. Et l'on oublie à quel point le monde arabe du Moyen Âge était savant.",
+   "sens": "contre",
+   "vise": "Les « miracles scientifiques » du Coran",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-049"
+    ],
+    "note": "La réponse de P-049 va plus loin avec un exemple précis : un traité grec, environ mille ans plus ancien, décrit déjà des étapes proches. L'argument de l'orateur est plus faible, car l'âge d'or de la science arabe vient après le Coran, pas avant."
+   },
+   "sources": [
+    "S-383",
+    "wiki-age-or"
+   ]
+  },
+  {
+   "id": "V-23-a16",
+   "minute": "24:16",
+   "qui": "prédicateurs d'une vidéo citée par l'intervenant 1",
+   "titre": "Le Coran décrit l'embryon, un savoir impossible il y a 1 400 ans",
+   "resume": "Le Coran explique étape par étape comment l'enfant se forme. Il compare l'embryon à une sangsue, or les images montrent cette forme, et l'embryon s'accroche à la paroi. Il a fallu des appareils modernes pour le voir. Un grand spécialiste l'aurait confirmé : ce savoir vient donc de Dieu.",
+   "sens": "pour",
+   "vise": "Dieu comme auteur du Coran",
+   "source_citee": "Coran, sourate 23 ; un professeur d'embryologie, sans doute Keith Moore",
+   "citation": "le foetus à la forme d'une sangsue dans le ventre de sa mère",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-049"
+    ],
+    "note": "C'est P-049. L'extrait est montré par l'orateur pour y répondre : ce n'est pas sa position. Le choix du sens « sangsue » est fait après coup, selon la réponse de P-049."
+   },
+   "sources": [
+    "S-383",
+    "quran-23"
+   ]
+  },
+  {
+   "id": "V-23-a17",
+   "minute": "25:38",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Lu en entier, le passage ne correspond pas à l'embryologie",
+   "resume": "Le verset part d'un extrait d'argile, puis d'une goutte de sperme, puis d'un caillot de sang, d'une masse, d'os, enfin de chair posée sur les os. Or c'est l'ovule fécondé qui se développe, aucun stade n'est un caillot de sang, et les os ne se forment pas avant la chair. Le lire « sangsue » n'arrange rien, puisque la sangsue devient ensuite une bouillie, puis des os.",
+   "sens": "contre",
+   "vise": "L'accord entre la sourate 23 et la science moderne",
+   "source_citee": "Coran 23, 12-14 ; une encyclopédie non nommée",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-049"
+    ],
+    "note": "La réponse et la réplique de P-049 donnent déjà les deux points principaux : le mot désignait aussi du sang coagulé, et le Coran place les os avant la chair. Deux corrections. Le « reposoir solide » est lu d'habitude comme l'utérus, pas les testicules, que l'orateur propose sans certitude. Et l'os ne vient pas « vers la fin » : les membres ont du cartilage dès la sixième semaine, et le fémur commence à s'ossifier à la fin de la septième."
+   },
+   "sources": [
+    "S-383",
+    "quran-23",
+    "openstax-8-5"
+   ]
+  },
+  {
+   "id": "V-23-a18",
+   "minute": "27:01",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "titre": "Dans un livre très long, quelques phrases tombent forcément juste",
+   "resume": "Le Coran est long et plein de passages à interpréter. Personne ne se trompe toujours. Quelques versets sembleront donc exacts sans qu'il faille rien supposer.",
+   "sens": "contre",
+   "vise": "Le choix, après coup, de versets qui semblent annoncer une découverte",
+   "source_citee": "aucune",
+   "citation": "dans le tas il ya forcément des trucs qui tombe un peu plus juste",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-049",
+     "P-040",
+     "O-048"
+    ],
+    "note": "Même raison que P-040 (beaucoup de choix possibles font apparaître des résultats frappants) et O-048 (on compte les succès et on oublie le reste). La réponse de P-049 parle aussi de cette souplesse."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "9:35",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "affirmation": "Masters (2006), sur quatorze études, ne trouve pas d'effet mesurable de la prière, et Benson (2006) trouve plus de complications chez les malades qui se savaient priés.",
+   "constat": "exact",
+   "explication": "Les deux résumés le disent. Masters : quatorze études, effet non différent de zéro, et conseil de ne plus financer ces recherches. Benson : 52 % de complications avec prière et 51 % sans, chez ceux qui ne savaient pas ; 59 % chez ceux qui se savaient priés. Les cas graves et les décès étaient semblables dans les trois groupes, ce que l'orateur ne dit pas.",
+   "sources": [
+    "masters-2006",
+    "S-125"
+   ]
+  },
+  {
+   "minute": "9:55",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "affirmation": "La synthèse de 2007 sur dix-sept études montre que plus une étude est rigoureuse, moins elle trouve d'effet.",
+   "constat": "imprecis",
+   "explication": "La conclusion principale manque. L'auteur, David Hodge, trouve un effet petit mais significatif en faveur de la prière (0,171 ; p = 0,015), et son université a annoncé que la prière marche. Il juge tout de même ce traitement non validé. Le lien avec la rigueur des études n'est pas dans le résumé ; il est peut-être dans l'article, non ouvert. Le neurologue Steven Novella critique cette synthèse, car elle garde une étude discréditée. Pour les malades suivis dans dix essais, la synthèse Cochrane ne trouve pas d'effet clair.",
+   "sources": [
+    "hodge-2007",
+    "asu-hodge",
+    "novella-hodge",
+    "S-126"
+   ]
+  },
+  {
+   "minute": "11:59",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "affirmation": "Lourdes reçoit des millions de pèlerins par an, et l'Église y a reconnu huit miracles en quarante ans.",
+   "constat": "imprecis",
+   "explication": "Presque exact. Entre 1978 et 2018, sept guérisons sont reconnues miraculeuses (1978, 1989, 1999, 2005, 2012, 2013, 2018), et une huitième, en 2011, est déclarée remarquable mais pas miraculeuse. Le total est de 72 depuis 1858. L'ordre de grandeur des visites est juste : plus de 200 millions entre 1952 et 2008.",
+   "sources": [
+    "wiki-lourdes",
+    "S-137",
+    "S-138"
+   ]
+  },
+  {
+   "minute": "12:20",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "affirmation": "Les apparitions de La Salette, Lourdes et Fatima datent toutes de l'époque où l'Église vote le dogme de l'Immaculée Conception.",
+   "constat": "imprecis",
+   "explication": "Le dogme est défini par Pie IX le 8 décembre 1854. La Salette (1846) et Lourdes (1858) en sont proches. Fatima (1917) vient 63 ans plus tard. Il n'y a pas eu de vote : le pape a demandé par lettre l'avis des évêques en 1849, puis a décidé de sa propre autorité.",
+   "sources": [
+    "ineffabilis-deus",
+    "wiki-salette",
+    "S-378"
+   ]
+  },
+  {
+   "minute": "14:01",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "affirmation": "Dans la Genèse, l'ordre est : terre, ciel, plantes, soleil, lune, étoiles, homme, animaux, femme.",
+   "constat": "imprecis",
+   "explication": "Ce sont deux récits collés. Dans Genèse 1, les animaux viennent avant l'homme et la femme, créés ensemble. L'ordre homme, animaux, femme est celui de Genèse 2. La remarque utile reste vraie : dans Genèse 1, les plantes (versets 11-12) précèdent le Soleil (versets 14-16).",
+   "sources": [
+    "segond-v23",
+    "S-269"
+   ]
+  },
+  {
+   "minute": "15:01",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "affirmation": "L'essentiel de la Torah a été rédigé à Babylone, pendant l'exil, il y a 2 600 ans.",
+   "constat": "imprecis",
+   "explication": "C'est une étape parmi d'autres. La Société de littérature biblique décrit une première grande période aux VIIIe-VIe siècles, puis une grande part du Pentateuque à l'époque perse. La Commission biblique pontificale place aussi la rédaction finale à l'époque perse, donc après le retour d'exil.",
+   "sources": [
+    "S-399",
+    "S-279"
+   ]
+  },
+  {
+   "minute": "18:06",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "affirmation": "Des conseils comme se laver les mains ou éloigner les déchets des habitations ne sont pas dans les livres saints.",
+   "constat": "faux",
+   "explication": "Deutéronome 23, 12-13 demande un lieu hors du camp, et un outil pour creuser et recouvrir ses excréments. Exode 30, 19-21 fait laver mains et pieds aux prêtres, Lévitique 15, 11 parle de mains lavées. Le but annoncé est la pureté devant Dieu, pas la santé, et aucune cause des maladies n'est donnée.",
+   "sources": [
+    "segond-v23"
+   ]
+  },
+  {
+   "minute": "21:13",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "affirmation": "Les théologiens de métier n'utilisent jamais d'arguments propres à leur religion.",
+   "constat": "faux",
+   "explication": "Gary Habermas défend depuis des décennies la résurrection de Jésus par des « faits minimaux ». Le manuel de théologie naturelle dirigé par William Craig et J. P. Moreland contient un long chapitre qui calcule la probabilité de cette résurrection. Ces arguments ne serviraient à aucune autre religion.",
+   "sources": [
+    "S-367",
+    "S-370"
+   ]
+  },
+  {
+   "minute": "23:55",
+   "qui": "intervenant 1 (auteur de la chaîne Hygiène Mentale)",
+   "affirmation": "Le Coran sait plus de choses parce que le monde arabe était alors à la pointe : c'est l'âge d'or islamique.",
+   "constat": "imprecis",
+   "explication": "L'âge d'or est daté du VIIIe au XIVe siècle, avec les grandes traductions du grec à Bagdad. Le Coran est du VIIe siècle. Cette science ne peut donc pas expliquer son contenu. Des idées médicales grecques plus anciennes pouvaient en revanche circuler, sans que l'emprunt soit établi.",
+   "sources": [
+    "wiki-age-or",
+    "S-383"
+   ]
+  },
+  {
+   "minute": "24:37",
+   "qui": "prédicateurs d'une vidéo citée par l'intervenant 1",
+   "affirmation": "Un professeur d'embryologie, prix Nobel au Canada, a confirmé que le Coran ne pouvait venir que de Dieu.",
+   "constat": "faux",
+   "explication": "Il s'agit très probablement de Keith Moore, professeur d'anatomie à Toronto. La base officielle des prix Nobel n'a qu'un lauréat Moore : Stanford Moore, chimie, 1972. Moore a bien écrit en 1986 un article favorable à cette lecture. En 2002, il aurait refusé d'en reparler à un journaliste. L'orateur montre l'extrait sans relever l'erreur.",
+   "sources": [
+    "nobel-api",
+    "springer-moore"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "3:48",
+   "lu": "les dieux des religions théistes avec le dieu des east",
+   "probable": "les dieux des religions théistes avec le dieu des déistes",
+   "effet": "V-23-a02 : « déistes » est écrit « east », « listes » ou « des ismes » dans toute la vidéo. Lecture sûre."
+  },
+  {
+   "minute": "4:28",
+   "lu": "je suis athée à moustiques",
+   "probable": "je suis athée agnostique",
+   "effet": "V-23-a02, lecture sûre d'après 27:22."
+  },
+  {
+   "minute": "8:35",
+   "lu": "ça saft est dans la même phase on conteste l'efficacité",
+   "probable": "ça se teste, exactement de la même façon qu'on teste l'efficacité",
+   "effet": "V-23-a05 : « conteste » donnerait le sens contraire. Lecture sûre d'après la suite."
+  },
+  {
+   "minute": "9:55",
+   "lu": "puis les études ont des défauts méthodologiques et plus le résultat est significatif",
+   "probable": "plus les études ont des défauts méthodologiques, plus le résultat est significatif",
+   "effet": "V-23-a05 et le deuxième fait contrôlé, lecture sûre."
+  },
+  {
+   "minute": "10:16",
+   "lu": "le groupe pour qu'ils ont pris geri moins bien",
+   "probable": "le groupe pour qui on prie guérit moins bien",
+   "effet": "V-23-a05, lecture sûre."
+  },
+  {
+   "minute": "12:20",
+   "lu": "la salle est lourde fatima ce sont tous des cas",
+   "probable": "La Salette, Lourdes, Fatima, ce sont tous des cas",
+   "effet": "V-23-a07 et le quatrième fait contrôlé en dépendent. Lecture très probable."
+  },
+  {
+   "minute": "13:21",
+   "lu": "5 lui-même parfaitement non ce que l'on pourrait attendre",
+   "probable": "sont eux-mêmes parfaitement ce que l'on pourrait attendre",
+   "effet": "V-23-a08 : le « non » écrit dirait le contraire. Lecture sûre d'après la suite."
+  },
+  {
+   "minute": "18:26",
+   "lu": "9 fait jamais au grand jamais fuir un agneau",
+   "probable": "ne fais jamais, au grand jamais, cuire un agneau",
+   "effet": "V-23-a13 : Exode 23, 19 parle d'un chevreau. Lecture sûre."
+  },
+  {
+   "minute": "21:33",
+   "lu": "prouver à la 1 0 à ce triste pourra utiliser",
+   "probable": "prouver Allah, un zoroastrien pourra utiliser",
+   "effet": "V-23-a14, lecture très probable : la phrase finit par Ahura Mazda."
+  },
+  {
+   "minute": "21:53",
+   "lu": "pour prouver une colonne cloud",
+   "probable": "pour prouver Unkulunkulu",
+   "effet": "V-23-a14 : nom du créateur chez les Zoulous. Lecture probable."
+  },
+  {
+   "minute": "24:37",
+   "lu": "le professeur kate moore qui a aussi le prix nobel en canada",
+   "probable": "le professeur Keith Moore, qui a eu le prix Nobel, au Canada",
+   "effet": "V-23-a16 et le dernier fait contrôlé. Nom très probable ; la mention du prix est nette."
+  },
+  {
+   "minute": "27:01",
+   "lu": "geôles cette même personne ne saurait avoir le privilège de se tromper toujours",
+   "probable": "début perdu, puis « personne n'a le privilège de se tromper toujours »",
+   "effet": "V-23-a18 : début illisible, il cache peut-être le nom d'un auteur cité. Le sens reste clair."
+  }
+ ],
+ "limites": "Sous-titres automatiques sans ponctuation, avec beaucoup de mots mal lus. L'orateur dit lui-même que ses comparaisons gardent une part personnelle : aucune vraisemblance n'est chiffrée. Il annonce viser le catholicisme, mais décrit surtout une lecture littérale (monde de six mille ans, six jours). Les graphiques envoyés par les spectateurs (2:26 à 3:28) ne sont pas des arguments, et l'orateur précise qu'ils ne représentent pas la population. Hodge 2007 n'a été lu que par son résumé. La vidéo a un seul point de vue : les réponses des croyants n'y sont pas exposées, sauf un extrait sur le Coran.",
+ "sources": [
+  {
+   "cle": "masters-2006",
+   "reference": "K. S. Masters, G. I. Spielmans, J. T. Goodson, « Are there demonstrable effects of distant intercessory prayer? A meta-analytic review », Annals of Behavioral Medicine 32(1), 2006, p. 21-26",
+   "domaine": "tests empiriques",
+   "statut": "verifie",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16827626/",
+   "controle": "2026-12-28, CLAUDE, résumé PubMed lu : 14 études, effet global de 0,100 non différent de zéro, 0,012 sans une étude discutée, conseil de ne plus financer (T-10, V-23)"
+  },
+  {
+   "cle": "hodge-2007",
+   "reference": "D. R. Hodge, « A Systematic Review of the Empirical Literature on Intercessory Prayer », Research on Social Work Practice 17(2), 2007, p. 174-187",
+   "domaine": "tests empiriques",
+   "statut": "verifie",
+   "url": "https://api.openalex.org/works/doi:10.1177/1049731506296170",
+   "controle": "2026-12-28, CLAUDE, résumé lu dans la base OpenAlex, article payant non ouvert : effet petit mais significatif, g = -0,171, p = 0,015, intervention classée expérimentale (T-10, V-23)"
+  },
+  {
+   "cle": "asu-hodge",
+   "reference": "Arizona State University, « Does God answer prayer? ASU research says 'yes' », communiqué, 2007",
+   "domaine": "tests empiriques",
+   "statut": "verifie",
+   "url": "https://news.asu.edu/content/does-god-answer-prayer-asu-research-says-yes",
+   "controle": "2026-12-28, CLAUDE, communiqué lu : 17 études, effet net positif selon l'auteur, pas assez pour un traitement validé (T-10, V-23)"
+  },
+  {
+   "cle": "novella-hodge",
+   "reference": "S. Novella, « An Intercessory Prayer Hodge Podge », NeuroLogica Blog, 15 mars 2007",
+   "domaine": "tests empiriques",
+   "statut": "verifie",
+   "url": "https://theness.com/neurologicablog/?p=89",
+   "controle": "2026-12-28, CLAUDE, billet lu : critique de la synthèse de Hodge, qui mélange des mesures différentes et garde l'étude discréditée de Wirth (T-10, V-23)"
+  },
+  {
+   "cle": "wiki-lourdes",
+   "reference": "Wikipédia en français, « Guérisons de Lourdes »",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://fr.wikipedia.org/wiki/Gu%C3%A9risons_de_Lourdes",
+   "controle": "2026-12-28, CLAUDE, texte lu par l'API du site : liste datée des reconnaissances, 72 au total en 2025, cas de 2011 dit remarquable et non miraculeux ; source secondaire (T-10, V-23)"
+  },
+  {
+   "cle": "ineffabilis-deus",
+   "reference": "Pie IX, Ineffabilis Deus, 8 décembre 1854, trad. anglaise (New Advent)",
+   "domaine": "theologie",
+   "statut": "verifie",
+   "url": "https://www.newadvent.org/library/docs_pi09id.htm",
+   "controle": "2026-12-28, CLAUDE, texte ouvert, passages lus : lettre aux évêques du 2 février 1849, définition par l'autorité du pape, date (T-10, V-23)"
+  },
+  {
+   "cle": "wiki-salette",
+   "reference": "Wikipédia en français, « Notre-Dame de La Salette »",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://fr.wikipedia.org/wiki/Notre-Dame_de_La_Salette",
+   "controle": "2026-12-28, CLAUDE, texte lu par l'API du site : apparition rapportée le 19 septembre 1846 ; source secondaire (T-10, V-23)"
+  },
+  {
+   "cle": "segond-v23",
+   "reference": "Bible, trad. Louis Segond 1910 : Genèse 1, Exode 30.17-21, Lévitique 15.11, Deutéronome 23.10-15 (Bible Gateway)",
+   "domaine": "texte biblique",
+   "statut": "verifie",
+   "url": "https://www.biblegateway.com/passage/?search=Deut%C3%A9ronome+23:10-15&version=LSG",
+   "controle": "2026-12-28, CLAUDE, quatre passages ouverts et lus : ordre de la création, mains et pieds lavés, lieu hors du camp et outil pour creuser (T-10, V-23)"
+  },
+  {
+   "cle": "wiki-age-or",
+   "reference": "Wikipédia en anglais, « Islamic Golden Age »",
+   "domaine": "histoire des sciences",
+   "statut": "verifie",
+   "url": "https://en.wikipedia.org/wiki/Islamic_Golden_Age",
+   "controle": "2026-12-28, CLAUDE, introduction lue par l'API du site : du VIIIe au XIVe siècle, début sous Harun al-Rashid, traductions à Bagdad ; source secondaire (T-10, V-23)"
+  },
+  {
+   "cle": "quran-23",
+   "reference": "Coran 23, 13-14, texte arabe et traductions, dont Saheeh International et la traduction française de Hamidullah révisée (Quran.com)",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://quran.com/23/13",
+   "controle": "2026-12-28, CLAUDE, deux versets lus par l'API du site : « reposoir solide » glosé par « the womb », mot rendu par « adhérence » ou « grumeau de sang », os puis chair (T-10, V-23)"
+  },
+  {
+   "cle": "openstax-8-5",
+   "reference": "Anatomy and Physiology, section 8.5 « Development of the Appendicular Skeleton », OpenStax",
+   "domaine": "biologie",
+   "statut": "verifie",
+   "url": "https://openstax.org/books/anatomy-and-physiology/pages/8-5-development-of-the-appendicular-skeleton",
+   "controle": "2026-12-28, CLAUDE, section lue : même tissu d'origine pour os et muscle, cartilage des membres à la sixième semaine, début d'ossification du fémur à la fin de la septième (T-10, V-23)"
+  },
+  {
+   "cle": "nobel-api",
+   "reference": "Fondation Nobel, base des lauréats",
+   "domaine": "histoire des sciences",
+   "statut": "verifie",
+   "url": "https://api.nobelprize.org/2.1/laureates?name=moore",
+   "controle": "2026-12-28, CLAUDE, base interrogée : un seul lauréat nommé Moore, Stanford Moore, chimie, 1972 (T-10, V-23)"
+  },
+  {
+   "cle": "springer-moore",
+   "reference": "« Why Does an Ancient Text Ask Humanity to Think About Creation? », Springer Nature Research Communities",
+   "domaine": "histoire des sciences",
+   "statut": "verifie",
+   "url": "https://communities.springernature.com/posts/why-does-an-ancient-text-ask-humanity-to-think-about-creation",
+   "controle": "2026-12-28, CLAUDE, billet lu, partie sur K. Moore : professeur d'anatomie à Toronto, édition de 1983 avec al-Zindani, article de 1986, refus d'entretien rapporté en 2002 ; source secondaire (T-10, V-23)"
+  }
+ ]
+}

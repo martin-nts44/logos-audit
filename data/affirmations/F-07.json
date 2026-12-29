@@ -1,0 +1,219 @@
+{
+ "id": "F-07",
+ "affirmation": "Des guérisons restent inexpliquées à Lourdes",
+ "traditions": "Christianisme catholique (France)",
+ "entrees": [
+  "P-045",
+  "O-047",
+  "O-094",
+  "O-146"
+ ],
+ "videos": [
+  "V-03-a29"
+ ],
+ "resume": "Lourdes a un bureau médical depuis 1883 et un comité international depuis 1954. Au 28 décembre 2026, 72 guérisons ont été déclarées miraculeuses, pour plus de 7 000 guérisons déclarées. C'est un travail plus sérieux que dans la plupart des lieux de guérison. Mais presque tout ce que l'on sait passe par ces mêmes dossiers : cela fait une seule origine, même si les malades sont différents. Une équipe d'historiens et de médecins qui les a relus juge certaines guérisons remarquables et encore sans explication, et la plupart des anciennes impossibles à vérifier. « Inexpliqué » est ici un vote de médecins, à la majorité, sur un dossier. Cela ne dit pas que Dieu a agi, et le bureau le rappelle lui-même.",
+ "chaine": [
+  {
+   "source": "Bureau des constatations médicales et comité médical international de Lourdes",
+   "date": "depuis 1883 et 1954 ; chiffres d'août 2026",
+   "genre": "enquete",
+   "tire_de": "dossiers des malades, examinés par le bureau",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Plus de 7 000 guérisons déclarées depuis 1858, 72 reconnues : 56 en France, 9 en Italie, 3 en Belgique et 4 ailleurs. Plus de 80 % sont des femmes. Le bureau dit constater une guérison sans explication connue, pas un miracle.",
+   "sources": [
+    "specialiste",
+    "lourdes-musee",
+    "lourdes-bureau"
+   ]
+  },
+  {
+   "source": "Évêques qui déclarent le miracle : sept guérisons le 18 janvier 1862, puis les autres une par une",
+   "date": "1862 à 2025",
+   "genre": "archive",
+   "tire_de": "avis des médecins de Lourdes",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "La décision est religieuse. Les sept premières datent d'avant le bureau : un seul professeur, Henri Vergez, avait examiné les malades. Trente-trois autres ont été reconnues entre 1907 et 1913.",
+   "sources": [
+    "lourdes-bureau",
+    "S-137"
+   ]
+  },
+  {
+   "source": "Gustave Boissarie, chef du bureau de 1891 à 1917, avertissement dans les Annales",
+   "date": "années 1900",
+   "genre": "archive",
+   "tire_de": "déclarations des malades et certificats de leurs médecins",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "Il prévient que les comptes rendus publics reprennent les paroles des malades et des certificats souvent insuffisants, sans moyen de les vérifier. Cela touche l'époque où l'on comptait plus de cent guérisons par an.",
+   "sources": [
+    "S-137"
+   ]
+  },
+  {
+   "source": "Alexis Carrel, médecin, cas de Marie Bailly, dossier 54 de Lourdes",
+   "date": "28 mai 1902",
+   "genre": "temoignage_direct",
+   "tire_de": "observation propre",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Il voit le ventre gonflé d'une malade jugée mourante se vider en une demi-heure. Le comité international a refusé ce cas en 1964, car on n'avait pas écarté un ventre gonflé d'origine nerveuse. C'est pourtant le récit le plus cité.",
+   "sources": [
+    "jaki-carrel",
+    "S-137"
+   ]
+  },
+  {
+   "source": "Dossier de Bernadette Moriau, 70e cas",
+   "date": "guérison de 2008, vote de novembre 2016, reconnue en 2018",
+   "genre": "enquete",
+   "tire_de": "examens de la malade et avis du comité",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "Vingt-sept médecins votent à bulletin secret, un seul contre. Le comité dit qu'elle était malade et qu'elle est guérie sans explication connue de lui. L'article lu ne donne pas la raison du vote contre.",
+   "sources": [
+    "specialiste"
+   ]
+  },
+  {
+   "source": "Dossier d'Antonia Raco, 72e cas",
+   "date": "guérison de 2009, vote de novembre 2024, reconnue le 16 avril 2025",
+   "genre": "enquete",
+   "tire_de": "examens de la malade ; diagnostic revu à l'université de Milan en 2013",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Une maladie grave des nerfs, la sclérose latérale primaire, disparaît en quelques semaines. Un service extérieur a confirmé le diagnostic. Le comité a voté « à la majorité », donc pas à l'unanimité.",
+   "sources": [
+    "infovaticana-raco",
+    "S-138"
+   ]
+  },
+  {
+   "source": "B. François, E. Sternberg, E. Fee, étude historique et médicale",
+   "date": "2012 en ligne, 2014 en revue",
+   "genre": "etude",
+   "tire_de": "archives du bureau, Annales, publications médicales",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "Les diagnostics d'avant 1947 sont trop fragiles pour compter les vraies guérisons. Sur 25 cas de 1947 à 1976, ils doutent de huit dossiers et de deux autres qu'ils écartent, mais jugent d'autres guérisons sans équivalent connu par leur rapidité. Ils attendent une explication scientifique.",
+   "sources": [
+    "S-137"
+   ]
+  },
+  {
+   "source": "Donald J. West, médecin, « Eleven Lourdes Miracles »",
+   "date": "1957",
+   "genre": "etude",
+   "tire_de": "onze guérisons récentes reconnues par l'Église",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Selon le compte rendu du Spectator, il trouve les preuves trop maigres. La plupart des cas seraient des guérisons normales accélérées, et aucun changement soudain n'est confirmé par des radios. Il n'a pas examiné les malades.",
+   "sources": [
+    "spectator-west"
+   ]
+  },
+  {
+   "source": "Presse catholique et médicale, annonce du 72e miracle",
+   "date": "avril 2025",
+   "genre": "presse",
+   "tire_de": "communiqués du sanctuaire et de l'évêque",
+   "niveau": "repetition",
+   "camp": "favorable",
+   "dit": "Elle répète le chiffre et la formule du comité. Dix articles sur le même cas ne font pas dix preuves.",
+   "sources": [
+    "S-138",
+    "infovaticana-raco"
+   ]
+  }
+ ],
+ "origines_independantes": 1,
+ "etabli": "72 guérisons reconnues par l'Église au 28 décembre 2026, dont la guérison la plus récente que nous ayons trouvée date de 2009. Les règles anciennes demandaient une maladie grave, une guérison soudaine, complète et durable, sans traitement efficace. Des médecins, croyants ou non, peuvent assister aux discussions du bureau. Des malades très atteints ont vécu ensuite des dizaines d'années sans rechute, dont trois avec un diagnostic de sclérose en plaques et quatre de tuberculose. Des historiens extérieurs jugent une partie de ces cas inexpliquée à ce jour.",
+ "non_etabli": "Que ces guérisons soient plus fréquentes à Lourdes qu'ailleurs : personne n'a compté combien de malades semblables guérissent sans y aller. Que les règles aient toujours été suivies : 8 des 25 guérisons de 1947 à 1976 ont pris des jours, des mois ou des années, et ces règles semblent abandonnées depuis 2006-2008. Que les guérisons d'avant 1947 aient été de vraies guérisons : le diagnostic manque souvent. Que l'explication soit Dieu.",
+ "explications": [
+  {
+   "explication": "Une guérison naturelle rare",
+   "appui": "Des maladies graves reculent parfois seules, et la sclérose en plaques avance par poussées. Des millions de visiteurs viennent chaque année : quelques cas rares sont attendus.",
+   "limite": "Les historiens écrivent que les reculs spontanés connus n'ont ni la vitesse ni la variété de certains cas de Lourdes. Dire « c'est le hasard » sans connaître la fréquence de base n'est pas une preuve non plus.",
+   "sources": [
+    "S-137"
+   ]
+  },
+  {
+   "explication": "Une erreur de diagnostic, ou l'effet d'un traitement déjà reçu",
+   "appui": "Les auteurs de 2014 doutent pour ces raisons d'une dizaine de dossiers, même après 1947 : absence de radio ou de test, chimiothérapie, rechute possible.",
+   "limite": "Cela ne vaut pas pour tous. Dans deux cas de cancer des os récents, ils jugent le diagnostic hors de doute, même si pour l'un la maladie s'est d'abord aggravée après le voyage.",
+   "sources": [
+    "S-137"
+   ]
+  },
+  {
+   "explication": "Un effet du corps lié à l'émotion, à l'attente et à la prière",
+   "appui": "Les auteurs de 2014 jugent cette piste possible, et elle a sans doute joué pour des troubles nerveux, surtout avant 1914.",
+   "limite": "Aucun mécanisme connu ne fait disparaître ainsi une tuberculose ou un cancer. C'est une hypothèse de recherche, pas une explication faite.",
+   "sources": [
+    "S-137"
+   ]
+  },
+  {
+   "explication": "Une action de Dieu",
+   "appui": "Guérisons parfois soudaines, dans un cadre de prière, sans cause trouvée par le comité.",
+   "limite": "Le comité s'arrête à « inexpliqué ». Le nombre de cas baisse quand les moyens de diagnostic progressent, et aucun cas du type « membre qui repousse » n'est connu. L'enquête est organisée par l'institution intéressée au résultat.",
+   "sources": [
+    "S-137",
+    "specialiste"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "cle": "specialiste",
+   "reference": "« À Lourdes, quand les médecins enquêtent sur les guérisons inexpliquées », Le Spécialiste (Belgique), 15 août 2026",
+   "domaine": "médecine",
+   "statut": "verifie",
+   "url": "https://www.lespecialiste.be/fr/actualites/a-lourdes-quand-les-medecins-enquetent-sur-les-laquo-miracles-raquo-trois-belges-parmi-les-72-cas-reconnus.html",
+   "controle": "2026-12-28, CLAUDE, article lu en entier (presse médicale) : plus de 7 000 déclarations, 72 cas par pays, vote de 27 médecins dont un contre, critères cités par A. de Franciscis (T-10, F-07)"
+  },
+  {
+   "cle": "lourdes-musee",
+   "reference": "Sanctuaire de Lourdes, « Visiter le musée des Miraculés »",
+   "domaine": "médecine",
+   "statut": "verifie",
+   "url": "https://www.lourdes-france.com/fr/les-miracles/",
+   "controle": "2026-12-28, CLAUDE, page lue : 72 guérisons reconnues depuis 1858, la dernière en 2025, plus de 7 000 dossiers enregistrés (T-10, F-07)"
+  },
+  {
+   "cle": "lourdes-bureau",
+   "reference": "Sanctuaire de Lourdes, « The Medical Bureau of the Sanctuary »",
+   "domaine": "médecine",
+   "statut": "verifie",
+   "url": "https://www.lourdes-france.com/en/?p=780994",
+   "controle": "2026-12-28, CLAUDE, page lue : sept guérisons du 18 janvier 1862, création du bureau en 1883, comité de 1947 devenu international en 1954 (T-10, F-07)"
+  },
+  {
+   "cle": "infovaticana-raco",
+   "reference": "« Lourdes reconnaît son 72e miracle », InfoVaticana, 5 décembre 2026",
+   "domaine": "médecine",
+   "statut": "verifie",
+   "url": "https://infovaticana.com/fr/2026/12/05/lourdes-reconnait-son-72e-miracle-litalienne-antonia-raco-a-gueri-dune-sclerose-laterale-primaire/",
+   "controle": "2026-12-28, CLAUDE, article lu en entier (presse catholique, d'après le sanctuaire) : diagnostic de 2006, avis de Milan en 2013, vote à la majorité en novembre 2024 (T-10, F-07)"
+  },
+  {
+   "cle": "spectator-west",
+   "reference": "B. Inglis, « Faith Healing », The Spectator, 7 juin 1957, p. 10, compte rendu de D. J. West, Eleven Lourdes Miracles, Duckworth, 1957",
+   "domaine": "médecine",
+   "statut": "verifie",
+   "url": "https://archive.spectator.co.uk/article/7th-june-1957/10/faith-healing",
+   "controle": "2026-12-28, CLAUDE, compte rendu lu : conclusion de West citée, preuves jugées trop maigres ; le livre lui-même n'a pas été ouvert (T-10, F-07)"
+  },
+  {
+   "cle": "jaki-carrel",
+   "reference": "S. L. Jaki, « Two Lourdes Miracles and a Nobel Laureate: What Really Happened? », Catholic Culture",
+   "domaine": "médecine",
+   "statut": "verifie",
+   "url": "https://www.catholicculture.org/culture/library/view.cfm?id=2866",
+   "controle": "2026-12-28, CLAUDE, article lu en partie (auteur catholique favorable) : dossier 54, dépositions de trois médecins, refus du comité international en 1964 (T-10, F-07)"
+  }
+ ]
+}

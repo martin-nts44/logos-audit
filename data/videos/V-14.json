@@ -1,0 +1,398 @@
+{
+ "id": "V-14",
+ "url": "https://www.youtube.com/watch?v=vn6szyVLUgU",
+ "titre_reel": "If God Exists, Why is there Suffering? | Swami Sarvapriyananda",
+ "chaine": "Vedanta Society of New York",
+ "date_publication": "2019-01-19",
+ "duree_s": 711,
+ "vues": 596026,
+ "langue": "en",
+ "categorie": "croyante",
+ "tradition": "hindouisme (Vedanta)",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-14.txt",
+  "sha256": "d142e25d535d69443802baae563e1909f8f9d99b8d0dc2789944793e9f38347f",
+  "lecture": "entière, de 0:01 à la fin"
+ },
+ "intervenants": [
+  {
+   "nom": "Swami Sarvapriyananda",
+   "role": "moine et enseignant de la Vedanta Society of New York, répond à la question"
+  },
+  {
+   "nom": "intervenant 1",
+   "role": "adolescent de 14 ans, auteur de la question ; son prénom est mal transcrit"
+  }
+ ],
+ "resume": "Un adolescent demande si Dieu fait souffrir les pauvres pour mettre à l’épreuve notre bonté. L’orateur reconnaît là le problème du mal, l’un des plus vieux de la religion. Il l’expose honnêtement et dit que, sur les nombreuses réponses connues, aucune n’est vraiment convaincante. Il en présente trois : la souffrance qui forme le caractère, qu’il critique lui-même ; la loi du karma ; et l’idée bouddhiste que tout ce qui est composé finit par se défaire. Il soutient aussi qu’un deuil personnel n’est pas une raison nouvelle de perdre la foi. Il conclut que Dieu ne fait pas souffrir des gens pour notre progrès, mais qu’aider les autres nous transforme.",
+ "arguments": [
+  {
+   "id": "V-14-a01",
+   "minute": "0:22",
+   "qui": "adolescent de 14 ans (question lue à voix haute)",
+   "titre": "Les pauvres serviraient de test à la bonté des autres",
+   "resume": "On dit que l’on s’approche de Dieu en aidant les pauvres. Mais les pauvres sont aussi ses créatures et veulent aussi être heureux. Dieu les laisserait donc souffrir pour que d’autres montrent leur bonté. Ce serait injuste et contradictoire.",
+   "sens": "contre",
+   "vise": "Un Dieu bon envers tous, qui utiliserait la souffrance des uns pour le bien des autres",
+   "source_citee": "aucune",
+   "citation": "is God therefore biased enough to let them be a test",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-021",
+     "O-012",
+     "O-013"
+    ],
+    "note": "La réplique d’O-021 dit exactement cela : si le mal est permis pour nous donner l’occasion de secourir, la victime que personne ne secourt paie pour un autre. O-012 parle aussi de traiter l’enfant comme un simple moyen."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-14-a02",
+   "minute": "1:25",
+   "qui": "Swami Sarvapriyananda",
+   "titre": "Un Dieu puissant, savant et aimant devrait supprimer la souffrance",
+   "resume": "Dieu peut tout, sait tout et aime. Des parents aimants laissent souffrir leur enfant seulement parce que leur pouvoir est limité ; s’ils pouvaient tout, ils supprimeraient sa douleur. Pourquoi Dieu ne le fait-il pas ?",
+   "sens": "contre",
+   "vise": "Un Dieu à la fois tout-puissant, omniscient et aimant",
+   "source_citee": "aucune",
+   "citation": "a loving powerful knowing God why does he not remove the sufferings of people",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-001",
+     "O-005"
+    ],
+    "note": "C’est O-001, avec l’image du parent qui se trouve déjà dans sa réplique : le parent a des limites qu’un tout-puissant n’a pas. L’orateur expose l’objection avec force, puis y répond."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-14-a03",
+   "minute": "3:07",
+   "qui": "Swami Sarvapriyananda",
+   "titre": "La souffrance forme le caractère, comme la chenille qui doit percer son cocon",
+   "resume": "Selon cette réponse, l’épreuve rend plus fort. On raconte que si l’on aide un papillon à sortir de son cocon, ses ailes ne se développent pas et il ne vole jamais. L’effort douloureux serait donc utile.",
+   "sens": "pour",
+   "vise": "La compatibilité de la souffrance avec un Dieu bon",
+   "source_citee": "une expérience sur les papillons, entendue sans référence",
+   "citation": "suffering makes you stronger",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-018"
+    ],
+    "note": "C’est la théodicée de John Hick, visée par O-018. L’orateur la rapporte sans la défendre : il dit qu’elle vaut dans certains cas seulement, et qu’il ignore si l’histoire du papillon est vraie."
+   },
+   "sources": [
+    "carleton-papillon"
+   ]
+  },
+  {
+   "id": "V-14-a04",
+   "minute": "3:07",
+   "qui": "Swami Sarvapriyananda",
+   "titre": "Un bébé qui meurt et un animal qui souffre n’en sortent pas plus forts",
+   "resume": "On ne voit pas en quoi la maladie d’un nourrisson, la mort de faim d’un enfant ou la douleur d’un animal les rendrait plus forts. L’explication par l’épreuve ne couvre donc pas ces cas.",
+   "sens": "contre",
+   "vise": "L’explication de la souffrance par la formation du caractère",
+   "source_citee": "aucune",
+   "citation": "how does this happening of a baby make it stronger",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-018",
+     "O-004",
+     "O-009"
+    ],
+    "note": "Mêmes exemples et même raison que l’argument et la réplique d’O-018 : le bébé n’apprend rien, et rien n’est dit des animaux."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-14-a05",
+   "minute": "4:27",
+   "qui": "Swami Sarvapriyananda",
+   "titre": "La loi du karma : nous récoltons nos propres actes, la faute n’est pas à Dieu",
+   "resume": "Dans l’hindouisme, le jaïnisme et le bouddhisme, dit l’orateur, toute action a des suites. Ce qui nous arrive, agréable ou pénible, vient de ce que nous avons fait. Nous n’interrogeons jamais une bonne surprise, seulement les malheurs. La souffrance n’est donc pas une décision de Dieu.",
+   "sens": "pour",
+   "vise": "La responsabilité de Dieu dans la souffrance",
+   "source_citee": "loi du karma, sans texte cité",
+   "citation": "it's not God's fault whose fault is it it's yours it's ours",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-017",
+     "O-022",
+     "O-012"
+    ],
+    "note": "Aucune entrée ne contient le mot ni l’idée du karma. La plus proche, O-017, dit que les bébés pauvres ne sont pas plus coupables que les autres : le karma le conteste par des vies passées, et la réponse d’O-017, tirée de textes chrétiens, n’en dit rien. O-022 refuse qu’on paie la faute d’un autre : ici chacun paie la sienne. Points faibles : l’orateur ne mentionne pas les vies antérieures, sans lesquelles ses propres exemples (bébé, animal) restent sans réponse ; personne ne se souvient de la faute, on ne peut donc ni la contrôler ni s’en corriger ; cela peut faire porter le blâme aux victimes ; et si Dieu applique cette loi, on peut demander pourquoi il l’a voulue. Les Brahma-sutras (2, 1, 34-35) prévoient en partie l’objection : Dieu tient compte des mérites, et la série des vies n’a pas de début."
+   },
+   "sources": [
+    "brahma-sutra-2-1-34",
+    "sn-36-21"
+   ]
+  },
+  {
+   "id": "V-14-a06",
+   "minute": "5:30",
+   "qui": "Swami Sarvapriyananda",
+   "titre": "Un deuil personnel n’apporte pas de raison nouvelle contre Dieu",
+   "resume": "Des gens perdent la foi quand un proche souffre. Or l’immense souffrance du monde était déjà connue. Si elle comptait contre Dieu, il fallait cesser de croire dès le début, pas le jour où le malheur nous touche. L’orateur cite Huston Smith, spécialiste des religions, à propos du meurtre de sa petite-fille.",
+   "sens": "methode",
+   "vise": "Le passage de « mon proche a souffert » à « donc Dieu n’existe pas »",
+   "source_citee": "propos de Huston Smith à la radio, rapportés par une religieuse qui le connaissait",
+   "citation": "today it is my granddaughter I should stop believing in God how absurd",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-006",
+     "O-062"
+    ],
+    "note": "Les entrées sur le mal pèsent la souffrance elle-même ; aucune ne demande si un malheur vécu change le dossier de celui qui le vit. La réponse d’O-006 (nos limites pour juger) ne traite pas ce point. L’argument se retourne : il ne protège pas Dieu, il dit que l’objection valait déjà avant, ce que l’orateur admet pour lui-même. La conclusion de Smith, « ni raison de croire ni raison de ne pas croire », va donc trop loin. Et l’on peut répondre, avec O-062, que vivre une douleur fait comprendre ce que l’on savait seulement de loin."
+   },
+   "sources": [
+    "cnn-smith"
+   ]
+  },
+  {
+   "id": "V-14-a07",
+   "minute": "8:00",
+   "qui": "Swami Sarvapriyananda",
+   "titre": "Tout ce qui est composé se défait, donc la souffrance est inévitable",
+   "resume": "Réponse attribuée au Bouddha : tout change. Les corps vieillissent, les goûts et les relations passent. Ce qui nous plaît finira forcément par disparaître, et cette perte fait souffrir. La souffrance vient de la nature des choses composées, pas d’une volonté.",
+   "sens": "pour",
+   "vise": "L’idée que la souffrance demande une décision ou un coupable",
+   "source_citee": "le Bouddha, sans référence",
+   "citation": "the transitoriness of the world will lead to suffering inevitably",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-011",
+     "O-007",
+     "O-010"
+    ],
+    "note": "Hésitation entre présent et nouveau. L’impermanence n’est dans aucune entrée. Mais la réplique d’O-011 lui répond presque : un tout-puissant choisit aussi les lois et les conditions de départ, il pouvait donc faire un monde moins fragile. L’idée est forte si l’on ne suppose aucun créateur, comme le Bouddha ; elle aide moins celui qui en suppose un. Elle n’explique pas non plus les douleurs qui ne viennent pas d’une perte."
+   },
+   "sources": [
+    "dn-16"
+   ]
+  },
+  {
+   "id": "V-14-a08",
+   "minute": "10:43",
+   "qui": "Swami Sarvapriyananda",
+   "titre": "Dieu ne fait pas souffrir pour nous améliorer, mais aider les autres nous transforme",
+   "resume": "Réponse directe à l’adolescent : personne ne souffre pour que je devienne un saint. Le monde reste misérable, et même les grands maîtres ne l’ont pas réparé. Chacun fait de son mieux, soulage un peu les autres, et change lui-même en le faisant.",
+   "sens": "pour",
+   "vise": "L’accusation que les pauvres seraient un instrument de Dieu",
+   "source_citee": "aucune",
+   "citation": "God has not made people suffer so that you can become a saint",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-021",
+     "O-018"
+    ],
+    "note": "La réponse d’O-021 parle déjà du secours comme du bien visé. L’orateur est plus prudent : il refuse d’en faire le but de la souffrance. Mais il ne dit plus alors pourquoi Dieu la permet : la question posée reste ouverte, sauf à revenir au karma."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "4:27",
+   "qui": "Swami Sarvapriyananda",
+   "affirmation": "Le karma est la réponse habituelle à la souffrance dans l’hindouisme, le jaïnisme et le bouddhisme.",
+   "constat": "imprecis",
+   "explication": "L’idée est commune à ces traditions, mais le Bouddha des textes palis refuse qu’elle explique tout. Dans le Samyutta Nikaya (36, 21), il donne aussi des causes comme le climat ou la maladie, et déclare dans l’erreur ceux qui rapportent toute sensation aux actes passés. L’Anguttara Nikaya (3, 61) critique la même thèse. De plus, ni ce bouddhisme ni le jaïnisme n’ont de Dieu créateur à innocenter.",
+   "sources": [
+    "sn-36-21",
+    "an-3-61"
+   ]
+  },
+  {
+   "minute": "7:18",
+   "qui": "Swami Sarvapriyananda",
+   "affirmation": "Arthur Herman, professeur de philosophie à l’université d’Hawaï, a réuni vingt-trois réponses au problème du mal, venues du monde entier.",
+   "constat": "imprecis",
+   "explication": "Le livre existe : A. L. Herman, The Problem of Evil and Indian Thought. Mais sa présentation annonce environ vingt et une solutions, ramenées à huit vraiment différentes, et présente l’auteur comme professeur à l’université du Wisconsin, à Stevens Point. Un passage à Hawaï n’est ni confirmé ni exclu.",
+   "sources": [
+    "herman-livre"
+   ]
+  },
+  {
+   "minute": "6:14",
+   "qui": "Swami Sarvapriyananda",
+   "affirmation": "La petite-fille de Huston Smith a été assassinée, et il est mort il y a deux ans environ.",
+   "constat": "exact",
+   "explication": "CNN rapporte que Smith évoque dans ses mémoires le meurtre de sa petite-fille Serena, lors d’un drame en mer lié à un joueur de basket célèbre, et sa mort le 30 décembre 2016 ; la causerie date de mai 2018. Une source secondaire précise que le crime de 2002 est présumé. La phrase prononcée à la radio n’a pas été retrouvée : l’orateur la tient d’une tierce personne.",
+   "sources": [
+    "cnn-smith",
+    "dele-wikipedia"
+   ]
+  },
+  {
+   "minute": "8:00",
+   "qui": "Swami Sarvapriyananda",
+   "affirmation": "Le Bouddha enseigne que toutes les choses composées se défont.",
+   "constat": "exact",
+   "explication": "C’est le contenu de ses dernières paroles dans le Digha Nikaya (16) : tout ce qui est composé doit disparaître, efforcez-vous avec soin. Le texte ne le présente pas comme une réponse au problème du mal.",
+   "sources": [
+    "dn-16"
+   ]
+  },
+  {
+   "minute": "3:27",
+   "qui": "Swami Sarvapriyananda",
+   "affirmation": "Un papillon que l’on aide à sortir de son cocon ne pourra jamais voler.",
+   "constat": "non_verifiable",
+   "explication": "L’orateur dit lui-même ne pas savoir si c’est vrai. La page de biologie ouverte explique que le papillon déploie ses ailes en y pompant un liquide après être sorti, ce qui ne soutient pas l’histoire. Aucune étude sur des papillons aidés n’a été retrouvée.",
+   "sources": [
+    "carleton-papillon"
+   ]
+  },
+  {
+   "minute": "9:22",
+   "qui": "Swami Sarvapriyananda",
+   "affirmation": "Selon Heinrich Zimmer, un optimisme sans limite soutient toute la philosophie indienne.",
+   "constat": "exact",
+   "explication": "Le sens est fidèle, les mots diffèrent. Dans Philosophies of India, Zimmer parle d’un optimisme suprême présent partout en Inde, malgré l’état très imparfait des affaires humaines. Page lue dans une copie numérisée, avec des fautes de lecture.",
+   "sources": [
+    "zimmer-572"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "0:01",
+   "lu": "the teenager from our Joe who is 14",
+   "probable": "prénom indien non identifié (« our Jos » à 10:22, « our just » à 11:23)",
+   "effet": "sans effet, le nom n’est pas reconstitué"
+  },
+  {
+   "minute": "1:05",
+   "lu": "he has come apart upon it himself",
+   "probable": "he has come upon it himself",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "4:07",
+   "lu": "we have to charge God",
+   "probable": "nous devons à la fois accuser Dieu et assurer sa défense",
+   "effet": "sans effet, image du procès"
+  },
+  {
+   "minute": "5:52",
+   "lu": "Houston Smith",
+   "probable": "Huston Smith",
+   "effet": "source de V-14-a06, confirmée par le titre de son livre"
+  },
+  {
+   "minute": "6:34",
+   "lu": "this is done edited she's a nun in Santa Barbara",
+   "probable": "nom de la religieuse perdu",
+   "effet": "V-14-a06 : le témoin de la phrase ne peut pas être identifié"
+  },
+  {
+   "minute": "7:18",
+   "lu": "suppose that doesn't cut ties with you",
+   "probable": "doesn't cut ice with you",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "7:39",
+   "lu": "he has collected dancers",
+   "probable": "he has collected answers",
+   "effet": "sans effet, corrigé aussitôt par l’orateur"
+  },
+  {
+   "minute": "9:42",
+   "lu": "except the chair Walker the materialist",
+   "probable": "except the Charvaka, the materialists",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "10:02",
+   "lu": "they call it moksha Cavalia nirvana",
+   "probable": "moksha, kaivalya, nirvana",
+   "effet": "sans effet"
+  }
+ ],
+ "limites": "Sous-titres automatiques, sans ponctuation, avec des mots sanskrits et des noms déformés. Extrait d’une séance publique du 27 mai 2018, date donnée par la description ; la vidéo a été mise en ligne en 2019. L’orateur est honnête sur la faiblesse des réponses : il n’en juge aucune vraiment convaincante, y compris celles qu’il présente. Il est classé « croyant » parce qu’il défend la foi et décharge Dieu de la souffrance. Un développement (9:22 à 10:22) dit que la religion est optimiste, puisqu’elle promet une fin de la souffrance : il n’a pas été compté, car il porte sur l’humeur des religions, pas sur leur vérité. Le livre de Herman n’a pas été ouvert, seulement sa présentation.",
+ "sources": [
+  {
+   "cle": "sn-36-21",
+   "reference": "Samyutta Nikaya 36.21 (Sivaka Sutta), trad. anglaise Thanissaro Bhikkhu, Access to Insight",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://www.accesstoinsight.org/tipitaka/sn/sn36/sn36.021.than.html",
+   "controle": "2026-12-28, CLAUDE, texte lu : liste de causes des sensations, erreur de ceux qui rapportent tout aux actes passés (T-10, V-14)"
+  },
+  {
+   "cle": "an-3-61",
+   "reference": "Anguttara Nikaya 3.61 (Titthayatana Sutta), trad. anglaise Thanissaro Bhikkhu, Access to Insight",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://www.accesstoinsight.org/tipitaka/an/an03/an03.061.than.html",
+   "controle": "2026-12-28, CLAUDE, passage lu : critique de trois thèses, tout vient des actes passés, d’un être suprême, ou de rien (T-10, V-14)"
+  },
+  {
+   "cle": "dn-16",
+   "reference": "Digha Nikaya 16 (Maha-parinibbana Sutta), trad. anglaise, Access to Insight",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html",
+   "controle": "2026-12-28, CLAUDE, passage lu : dernières paroles sur les choses composées (T-10, V-14)"
+  },
+  {
+   "cle": "brahma-sutra-2-1-34",
+   "reference": "Brahma-sutras 2.1.34-35 avec commentaire, trad. anglaise, Wisdom Library",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://www.wisdomlib.org/hinduism/book/brahma-sutras/d/doc63662.html",
+   "controle": "2026-12-28, CLAUDE, versets et commentaire lus : ni partialité ni cruauté, Dieu tient compte des mérites, série sans début (T-10, V-14)"
+  },
+  {
+   "cle": "herman-livre",
+   "reference": "Présentation de A. L. Herman, The Problem of Evil and Indian Thought, Exotic India",
+   "domaine": "philosophie indienne",
+   "statut": "verifie",
+   "url": "https://www.exoticindiaart.com/book/details/problem-of-evil-and-indian-thought-ide768/",
+   "controle": "2026-12-28, CLAUDE, quatrième de couverture et notice d’auteur lues : vingt et une solutions ramenées à huit, Stevens Point (T-10, V-14)"
+  },
+  {
+   "cle": "cnn-smith",
+   "reference": "« Huston Smith », portrait de 2009 republié par CNN le 2 janvier 2017",
+   "domaine": "biographie",
+   "statut": "verifie",
+   "url": "https://edition.cnn.com/2017/01/02/us/huston-smith-daughter",
+   "controle": "2026-12-28, CLAUDE, passages lus : mort le 30 décembre 2016, meurtre de sa petite-fille Serena (T-10, V-14)"
+  },
+  {
+   "cle": "dele-wikipedia",
+   "reference": "« Bison Dele », Wikipédia en anglais",
+   "domaine": "biographie",
+   "statut": "verifie",
+   "url": "https://en.wikipedia.org/wiki/Bison_Dele",
+   "controle": "2026-12-28, CLAUDE, passage lu : disparition en mer en juillet 2002, Serena Karlan présumée tuée ; source secondaire (T-10, V-14)"
+  },
+  {
+   "cle": "zimmer-572",
+   "reference": "H. Zimmer, Philosophies of India, chapitre sur le Bodhisattva, page 572 de la copie numérisée",
+   "domaine": "philosophie indienne",
+   "statut": "verifie",
+   "url": "https://jainqq.org/pagetext/Philosophies_of_India/007309/572",
+   "controle": "2026-12-28, CLAUDE, page lue : optimisme suprême malgré le chaos des affaires humaines (T-10, V-14)"
+  },
+  {
+   "cle": "carleton-papillon",
+   "reference": "Carleton University, département de biologie, page sur la sortie du papillon",
+   "domaine": "biologie",
+   "statut": "verifie",
+   "url": "https://carleton.ca/biology/description/how-do-butterflies-evolve-from-the-cocoon-age-9/",
+   "controle": "2026-12-28, CLAUDE, page lue : liquide pompé dans les veines des ailes après la sortie (T-10, V-14)"
+  }
+ ]
+}

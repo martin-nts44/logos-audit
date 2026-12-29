@@ -1,0 +1,670 @@
+{
+ "id": "V-24",
+ "url": "https://www.youtube.com/watch?v=Oxrm2hJ11BA",
+ "titre_reel": "(64-1) Encore un \"miracle scientifique\" du Coran ? On va vérifier.",
+ "chaine": "JackLeFou",
+ "date_publication": "2025-06-11",
+ "duree_s": 3938,
+ "vues": 42896,
+ "langue": "fr",
+ "categorie": "critique",
+ "tradition": "athéisme (critique de l'islam) ; un appelant musulman défend le Coran",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-24.txt",
+  "sha256": "dfb69461217cd62985f28557865246a017e4a693b895043be6ad3e45428fad98",
+  "lecture": "entière, de 0:07 à la fin"
+ },
+ "intervenants": [
+  {
+   "nom": "JackLeFou",
+   "role": "animateur du direct ; se dit athée ; critique l'origine divine du Coran"
+  },
+  {
+   "nom": "intervenant 1",
+   "role": "appelant musulman, présent du début à la fin ; défend un miracle scientifique et une lecture douce de Coran 4,34"
+  },
+  {
+   "nom": "intervenante 2",
+   "role": "appelée « Amina » ou « Mina » ; lit le commentaire de Qurtubi en arabe que JackLeFou traduit ; du côté de l'animateur"
+  },
+  {
+   "nom": "intervenant 3",
+   "role": "appelé « Lor » ou « Ramlo » selon les sous-titres ; lit des textes à l'écran ; une ou deux personnes, attribution incertaine"
+  }
+ ],
+ "resume": "Un appelant musulman affirme que Coran 16,66 décrit la formation du lait, prouvée seulement depuis 50 ans, et qu'un homme illettré ne pouvait pas le savoir. JackLeFou répond que l'illettrisme du prophète vient des mêmes textes que ses miracles, puis fait lire une réponse de ChatGPT selon laquelle le verset ne correspond pas à la physiologie. La seconde moitié porte sur Coran 4,34, qui dit de frapper l'épouse. L'appelant y voit un geste symbolique, limité par les commentateurs. L'animateur fait lire Qurtubi et conclut que rien ne justifie un tel droit. L'échange est tendu et plusieurs traductions faites en direct sont fausses.",
+ "arguments": [
+  {
+   "id": "V-24-a01",
+   "minute": "2:54",
+   "qui": "intervenant 1 (musulman, premier appelant)",
+   "titre": "Le Coran décrit la formation du lait, prouvée quatorze siècles plus tard",
+   "resume": "La sourate 16, verset 66, dit que le lait des bêtes vient d'entre le contenu de leur ventre et le sang. La science ne l'aurait prouvé qu'il y a une cinquantaine d'années. Un homme qui ne savait pas lire, il y a quatorze siècles, ne pouvait pas le savoir seul. Le texte vient donc de Dieu.",
+   "sens": "pour",
+   "vise": "L'origine divine du Coran",
+   "source_citee": "Coran 16,66",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-049"
+    ],
+    "note": "Même raison que P-049, avec le lait à la place de l'embryon. La réponse de P-049 vaut mot pour mot : l'argument suppose que personne ne pouvait savoir, or Aristote et le Talmud disaient déjà que le lait vient du sang. Le sens moderne est aussi choisi après coup : le verset ne parle ni de glande ni de sécrétion. Pour les commentateurs lus, il invite à admirer la bonté de Dieu."
+   },
+   "sources": [
+    "aristote-ga",
+    "talmud-bekhorot",
+    "tabari-16-66",
+    "S-383"
+   ]
+  },
+  {
+   "id": "V-24-a02",
+   "minute": "3:15",
+   "qui": "intervenant 1 (musulman, premier appelant)",
+   "titre": "Un homme qui ne sait pas lire ne peut pas apporter un tel livre",
+   "resume": "Le prophète ne savait ni lire ni écrire. Or un livre est arrivé par lui. Il ne peut pas en être l'auteur, donc ce livre a une autre origine.",
+   "sens": "pour",
+   "vise": "L'idée que Mahomet a composé lui-même le Coran",
+   "source_citee": "« des livres d'histoire » et les chaînes de narration, sans référence",
+   "citation": null,
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "P-049"
+    ],
+    "note": "Argument classique de l'islam, absent des 225 entrées. P-049 part d'un savoir impossible à l'époque ; ici la raison est l'incapacité de l'homme à produire un texte. Sa réponse (un auteur grec le savait déjà) ne touche donc pas ce point. Il est très bref dans la vidéo. Sa forme forte, rapportée par l'Encyclopaedia of the Qur'an : s'il avait su écrire, on l'aurait accusé d'avoir copié. Points faibles : on peut composer et réciter sans savoir écrire, surtout dans une culture orale ; le mot arabe « ummi » a plusieurs sens ; et l'illettrisme est lui-même connu par la tradition (V-24-a03)."
+   },
+   "sources": [
+    "gunther-ummi"
+   ]
+  },
+  {
+   "id": "V-24-a03",
+   "minute": "3:56",
+   "qui": "JackLeFou",
+   "titre": "Ce qui dit l'illettrisme vient des mêmes textes que les miracles",
+   "resume": "Aucun travail d'historien n'établit que le prophète était illettré. On le lit dans des textes religieux, ceux qui racontent aussi qu'il a voyagé dans le ciel et fendu la lune. Un croyant peut les accepter. Il ne peut pas en faire un point de départ évident pour quelqu'un qui n'y croit pas.",
+   "sens": "contre",
+   "vise": "L'usage de la tradition musulmane comme preuve devant un incroyant",
+   "source_citee": "aucune",
+   "citation": "c'est ces mêmes texteslà qui nous disent aussi qu'il est prophète",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-047",
+     "O-146",
+     "O-032"
+    ],
+    "note": "Hésitation entre nouveau et présent. Aucune entrée ne traite ce cercle : prouver un livre par des textes qui le supposent déjà vrai. V-18-a23 dit la même chose de la Bible et a été jugé nouveau. Mais la réponse de P-047 s'en approche : un décor exact se trouve aussi dans des récits embellis. La forme de l'animateur est trop large : un historien peut garder un détail ordinaire d'un texte et laisser de côté ses miracles. Il faut une raison pour chaque détail, pas un rejet en bloc."
+   },
+   "sources": [
+    "gunther-ummi"
+   ]
+  },
+  {
+   "id": "V-24-a04",
+   "minute": "5:18",
+   "qui": "intervenant 1 (musulman, premier appelant)",
+   "titre": "Des chaînes de narration nombreuses garantissent le récit",
+   "resume": "Les paroles et la vie du prophète ont été transmises par des chaînes de personnes nommées, à toutes les époques et par des foules de gens. Cette transmission est une garantie sérieuse, même pour quelqu'un qui n'était pas là.",
+   "sens": "pour",
+   "vise": "La fiabilité des récits sur Mahomet",
+   "source_citee": "les chaînes de narration de la sunna",
+   "citation": null,
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-047",
+     "O-131",
+     "O-146"
+    ],
+    "note": "Hésitation entre présent et meilleure version. Même idée que M-12, une transmission orale soignée, appliquée à l'islam. P-047 défend un texte par le nombre de ses copies, et sa réponse vaut : mille copies parentes ne sont pas mille témoins. La donnée en plus est la chaîne de garants nommés, que l'on peut examiner. L'appelant ne la développe pas. L'animateur répond que les mêmes chaînes rapportent les miracles. Les savants musulmans jugent d'ailleurs certaines chaînes faibles : voir le hadith contrôlé plus bas."
+   },
+   "sources": [
+    "abudawud-2147"
+   ]
+  },
+  {
+   "id": "V-24-a05",
+   "minute": "5:40",
+   "qui": "intervenant 1 (musulman, premier appelant)",
+   "titre": "La science est limitée : elle ne prouve pas non plus la conscience",
+   "resume": "Personne ne voit Dieu, qui est au-dessus de la science. La science ne peut pas non plus prouver nos pensées ou notre conscience, et pourtant elles existent. Son silence sur Dieu ne prouve donc rien contre lui.",
+   "sens": "pour",
+   "vise": "La demande d'une preuve scientifique de Dieu",
+   "source_citee": "aucune",
+   "citation": "la science elle est limitée",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-154",
+     "O-076",
+     "P-013"
+    ],
+    "note": "La réponse de O-154 (être testable n'est pas la condition pour être vrai) et celle de O-076 (la science suit une règle de travail) disent la même chose, et P-013 porte sur la conscience. La comparaison a une limite : chacun constate directement ses propres pensées, ce qui n'est pas le cas de Dieu. L'appelant demande d'ailleurs à la même science de confirmer le verset 16,66."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-24-a06",
+   "minute": "6:21",
+   "qui": "JackLeFou",
+   "titre": "Que la science n'y arrive pas ne prouve pas que la chose existe",
+   "resume": "Si l'échec de la science suffisait, il faudrait accepter un dragon rose qui parle, situé à 50 milliards d'années-lumière, où personne ne pourra vérifier. L'appelant demande alors des preuves : il admet donc que l'impossibilité de vérifier ne compte pas en faveur d'une affirmation.",
+   "sens": "contre",
+   "vise": "Le passage de « la science ne peut pas trancher » à « Dieu existe »",
+   "source_citee": "aucune",
+   "citation": "c'est la preuve que ce truc existe",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-151",
+     "O-154",
+     "O-077"
+    ],
+    "note": "C'est la théière de Russell (O-151) avec un dragon. La réponse de O-151 vaut aussi : l'exemple est absurde parce qu'on sait qu'il vient d'être inventé, alors que les croyants avancent des raisons. L'animateur répond bien à la phrase de l'appelant. Celui-ci ne disait pourtant pas que l'échec de la science prouve Dieu, mais qu'il ne prouve rien contre lui."
+   },
+   "sources": [
+    "S-310"
+   ]
+  },
+  {
+   "id": "V-24-a07",
+   "minute": "19:25",
+   "qui": "voix non identifiée, du côté de l'animateur (attribution incertaine)",
+   "titre": "On garde le verset du lait et on oublie l'urine de chameau",
+   "resume": "On présente un verset sur le lait comme un miracle, mais on passe sous silence un hadith où le prophète conseille de boire de l'urine de chameau comme remède. Il faut appliquer le même esprit critique aux deux.",
+   "sens": "contre",
+   "vise": "Le choix des seuls passages qui semblent confirmés par la science",
+   "source_citee": "un hadith sur l'urine de chameau",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-049",
+     "O-125",
+     "O-048"
+    ],
+    "note": "O-048 donne la raison (compter les succès, oublier le reste) et O-125 l'applique aux erreurs scientifiques d'un texte sacré. Le hadith existe, dans le recueil de Bukhari. L'appelant répond que c'est un autre sujet. Une réponse plus solide existerait : un hadith n'a pas le rang du Coran, que les musulmans tiennent pour la parole même de Dieu."
+   },
+   "sources": [
+    "bukhari-5686"
+   ]
+  },
+  {
+   "id": "V-24-a08",
+   "minute": "23:34",
+   "qui": "intervenant 1 (musulman, premier appelant)",
+   "titre": "La science est laïque, elle ne dira jamais « miracle »",
+   "resume": "Il est normal qu'une réponse scientifique refuse le mot « miracle » : la science est laïque et sépare la religion du reste. Son refus ne montre donc pas que le verset n'a rien d'exceptionnel.",
+   "sens": "methode",
+   "vise": "La valeur d'un jugement scientifique sur un miracle du Coran",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-076"
+    ],
+    "note": "La réponse de O-076 contient la partie juste : la science cherche des causes naturelles par règle de travail, et cette règle ne dit rien de ce qui existe en dehors. Mais cela n'aide pas l'appelant ici. La question posée est une question de fait : ce que dit le verset, et quand on l'a su. La science et l'histoire peuvent y répondre sans parler de miracle."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-24-a09",
+   "minute": "24:16",
+   "qui": "JackLeFou, qui lit une réponse de ChatGPT",
+   "titre": "Le verset ne correspond pas à la biologie, le sens moderne est ajouté après coup",
+   "resume": "Le lait est fabriqué par les mamelles à partir d'éléments portés par le sang. Les excréments ne se mélangent ni au sang ni au lait. Le verset reflète ce que l'on voyait à l'œil nu : des bêtes qui mangent, saignent et donnent du lait. On projette ensuite la science d'aujourd'hui sur un texte ancien, ce qu'on appelle le concordisme.",
+   "sens": "contre",
+   "vise": "Les miracles scientifiques du Coran",
+   "source_citee": "ChatGPT ; Maurice Bucaille cité comme source de l'argument adverse",
+   "citation": "ce verset reflète une compréhension primitive du corps animal",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-049",
+     "O-125"
+    ],
+    "note": "La seconde partie est la réponse de P-049 : le sens moderne est choisi après coup. La première rappelle O-125. Mais elle vise un mot qui n'est pas dans l'arabe : le « mélange » vient de la traduction française, voir les faits contrôlés. La critique juste est plus simple : le verset ne décrit aucun mécanisme, donc il ne peut être ni confirmé ni réfuté en détail. Une réponse d'intelligence artificielle, sans référence, n'est pas une source."
+   },
+   "sources": [
+    "tanzil-16-66",
+    "tabari-16-66",
+    "pang-hartmann"
+   ]
+  },
+  {
+   "id": "V-24-a10",
+   "minute": "31:30",
+   "qui": "JackLeFou",
+   "titre": "Le créateur de l'univers ne dirait pas de frapper les épouses",
+   "resume": "Coran 4,34 donne aux hommes autorité sur les femmes et leur dit de frapper celles dont ils craignent la désobéissance. Si le Coran n'est pas miraculeux, rien n'oblige à l'accepter. Et on voit mal le créateur de l'univers donner, pour tous les temps et tous les lieux, une telle consigne.",
+   "sens": "contre",
+   "vise": "Le Coran comme parole d'un Dieu bon, valable en tout temps",
+   "source_citee": "Coran 4,34",
+   "citation": "une parole qui doit être valable en tout temps et en tout lieu",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-121",
+     "O-172",
+     "O-122"
+    ],
+    "note": "Même raison que O-121 : une loi dite divine permet un mal évident, donc elle n'est pas une norme parfaite. Un autre livre et un autre exemple ne rendent pas l'argument nouveau. O-172 porte sur l'autorité donnée aux hommes. Le verset dit bien « frappez-les » : la traduction L-048 du dépôt le confirme, dans trois copies anciennes."
+   },
+   "sources": [
+    "tanzil-16-66"
+   ]
+  },
+  {
+   "id": "V-24-a11",
+   "minute": "32:32",
+   "qui": "intervenant 1 (musulman, premier appelant)",
+   "titre": "« Frapper » veut dire un geste symbolique, en dernier recours",
+   "resume": "Le mot ne désigne pas une vraie violence. Les commentateurs parlent d'un bâtonnet pour les dents, le miswak, sans douleur ni marque. C'est la dernière étape, après le conseil et la séparation au lit, et pour une faute grave. Un non-spécialiste n'a pas à donner son propre sens au mot.",
+   "sens": "pour",
+   "vise": "Le reproche que le Coran autorise la violence conjugale",
+   "source_citee": "Qurtubi, Nawawi, Ibn Achour, Ibn Kathir",
+   "citation": "Ça doit pas faire mal",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-121",
+     "O-172",
+     "O-122"
+    ],
+    "note": "Hésitation entre nouveau et présent. La raison précise, le sens du mot fixé par les anciens commentateurs, n'est dans aucune entrée. Mais la réponse de O-121 a la même forme : la loi limite une pratique. Et sa réplique s'applique : limiter n'est pas interdire, et une règle de son temps n'est pas une norme parfaite. L'appelant a raison sur un point : la limite est ancienne, chez Tabari et Qurtubi, elle n'a pas été inventée récemment. Elle n'est pourtant pas dans le verset."
+   },
+   "sources": [
+    "qurtubi-4-34",
+    "tabari-4-34"
+   ]
+  },
+  {
+   "id": "V-24-a12",
+   "minute": "35:39",
+   "qui": "JackLeFou",
+   "titre": "Le texte punit le vol et l'adultère, mais pas celui qui frappe sa femme",
+   "resume": "L'appelant dit que frapper sa femme est interdit. Pourtant, la loi religieuse fixe une peine précise pour le vol ou les relations hors mariage, et aucune pour le mari violent. Ce silence montre que l'interdit n'est pas dans le texte.",
+   "sens": "contre",
+   "vise": "L'affirmation que l'islam interdit de frapper son épouse",
+   "source_citee": "les peines prévues pour le vol et l'adultère",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-121"
+    ],
+    "note": "O-121 utilise le même raisonnement : la loi de Moïse interdit sans exception le porc, elle pouvait donc interdire l'esclavage. M-11 raisonne aussi sur un silence. L'argument a une limite de fait : Qurtubi, lu dans la même émission, écrit qu'une compensation est due si les coups mènent à la mort. Il existe donc une sanction dans la tradition, pour les cas extrêmes."
+   },
+   "sources": [
+    "qurtubi-4-34"
+   ]
+  },
+  {
+   "id": "V-24-a13",
+   "minute": "36:42",
+   "qui": "JackLeFou",
+   "titre": "Un islam souhaité n'est pas l'islam du texte",
+   "resume": "L'appelant affirme qu'il existe une interdiction et une punition, sans pouvoir les montrer. Il décrit la religion qu'il voudrait, pas celle qui a été transmise. Sa propre conscience lui dit que frapper est mal, puis il attribue ce jugement à Dieu.",
+   "sens": "contre",
+   "vise": "Les lectures modernes adoucies d'un texte sacré",
+   "source_citee": "aucune",
+   "citation": "un islam révélé sur le prophète ou c'est un islam rêvé",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-122",
+     "O-161"
+    ],
+    "note": "La réplique de O-122 dit la même chose des adoucissements juifs et chrétiens : ils viennent après, et de la conscience des hommes. O-161 porte la question de fond : si l'on juge le texte avec une idée du bien, d'où vient-elle ? Limite : une tradition qui s'interprète n'est pas forcément un rêve, et les limites données aux coups sont anciennes."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-24-a14",
+   "minute": "50:15",
+   "qui": "JackLeFou et l'intervenante 2",
+   "titre": "Le commentaire invoqué parle de coups qui ne cassent pas d'os, pas d'un symbole",
+   "resume": "L'appelant cite Qurtubi. On le lit : le coup permis est celui qui ne casse pas d'os et n'abîme pas un membre, dans le but de corriger. Le mot « symbolique » n'y est pas. On discute donc de la bonne façon de frapper, ce qui suppose déjà le droit de le faire.",
+   "sens": "contre",
+   "vise": "La lecture symbolique de Coran 4,34",
+   "source_citee": "Qurtubi, commentaire de Coran 4,34",
+   "citation": "la frapper, l'éduquer sans lui casser des os",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-120",
+     "O-121"
+    ],
+    "note": "Même raison que la réplique de O-120 : la lecture symbolique contredit le sens premier du texte. La lecture de Qurtubi est exacte sur ce point. Elle est incomplète : le même passage cite aussi Ibn Abbas, pour qui il s'agit d'un bâtonnet ou d'un objet semblable, ce qui donne en partie raison à l'appelant. Deux autres phrases traduites en direct sont fausses : voir les faits contrôlés."
+   },
+   "sources": [
+    "qurtubi-4-34"
+   ]
+  },
+  {
+   "id": "V-24-a15",
+   "minute": "58:06",
+   "qui": "JackLeFou",
+   "titre": "Même léger, ce coup suppose un droit que personne ne devrait avoir",
+   "resume": "Aucune circonstance ne justifie qu'un mari frappe sa femme, de quelque façon que ce soit. Corriger un adulte pour l'éduquer est déjà le problème, que le geste fasse mal ou non. L'animateur demande aussi si l'épouse aurait le même droit.",
+   "sens": "contre",
+   "vise": "La défense de Coran 4,34 par la légèreté du coup",
+   "source_citee": "aucune",
+   "citation": "il n'y a absolument aucune excuse, aucune circonstance, aucune justification",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-121",
+     "O-172"
+    ],
+    "note": "C'est la meilleure forme du reproche dans cette vidéo, car elle tient même si l'appelant a raison sur le miswak. La réplique de O-121 donne la même raison : une loi qui encadre un mal n'est pas une norme parfaite. O-172 couvre l'autorité réservée à l'homme. L'animateur parle ici « en tant qu'athée » : il juge le texte avec une règle morale qu'il ne fonde pas, ce qu'un croyant pourrait lui demander (P-011)."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "2:54",
+   "qui": "intervenant 1 (musulman, premier appelant)",
+   "affirmation": "Le contenu de Coran 16,66 sur le lait n'a été prouvé qu'il y a 50 ans, ou 1 000 ans après le Coran.",
+   "constat": "faux",
+   "explication": "L'idée que le lait vient du sang est bien plus ancienne que le Coran. Aristote écrit que le lait est du sang « cuit », pas du sang gâté, et le Talmud de Babylone rapporte que le sang se transforme en lait. Côté moderne, une revue de 2007 place la fin des anciennes théories au XIXe siècle, et des travaux sur ce que le sang apporte aux protéines du lait datent au moins de 1938. L'appelant ne cite aucune étude. Ce qui est vrai : les éléments du lait viennent bien du sang.",
+   "sources": [
+    "aristote-ga",
+    "talmud-bekhorot",
+    "pang-hartmann",
+    "mepham-1989"
+   ]
+  },
+  {
+   "minute": "3:15",
+   "qui": "intervenant 1 (musulman, premier appelant)",
+   "affirmation": "Des livres d'histoire disent que le prophète ne savait ni lire ni écrire.",
+   "constat": "imprecis",
+   "explication": "La tradition musulmane l'affirme nettement, et l'appelant pouvait citer Coran 7,157 et 29,48, ce qu'il dit ignorer. Mais selon S. Günther, dans l'Encyclopaedia of the Qur'an, des recherches récentes comprennent « ummi » comme venant d'un peuple sans Écriture, et cette croyance semble s'être fixée au VIIIe siècle. Un hadith raconte aussi qu'il a écrit son nom. L'illettrisme est donc une tradition ancienne et discutée, pas un fait établi par des historiens.",
+   "sources": [
+    "gunther-ummi",
+    "tanzil-16-66"
+   ]
+  },
+  {
+   "minute": "9:27",
+   "qui": "lecteur du verset et JackLeFou",
+   "affirmation": "Le verset dit que le lait est extrait d'un mélange d'excréments et de sang ; il est donc faux, car ils ne se mélangent jamais.",
+   "constat": "imprecis",
+   "explication": "La biologie est exacte. Mais l'arabe dit « min bayni farthin wa-dam », « d'entre le contenu de la panse et le sang ». Le mot « mélange » est un ajout entre crochets dans la traduction de Hamidullah. Tabari (IXe-Xe siècle) et Ibn Kathir précisent même que le lait ne se mélange ni à l'un ni à l'autre. Le verset n'est donc ni faux pour cette raison, ni une description de la sécrétion : il ne nomme ni mamelle ni transformation.",
+   "sources": [
+    "tanzil-16-66",
+    "hamidullah-16-66",
+    "tabari-16-66",
+    "ibn-kathir-16-66"
+   ]
+  },
+  {
+   "minute": "32:32",
+   "qui": "intervenant 1 (musulman, premier appelant)",
+   "affirmation": "Des commentateurs anciens précisent que le coup se donne avec un miswak, un bâtonnet pour les dents, sans violence.",
+   "constat": "exact",
+   "explication": "Tabari et Qurtubi rapportent tous deux la réponse d'Ibn Abbas, un compagnon du prophète : le coup non violent se donne « avec le siwak ou un objet semblable ». Ibn Kathir parle d'un coup sans violence. L'appelant avait donc raison, alors que l'émission le traite comme s'il inventait.",
+   "sources": [
+    "qurtubi-4-34",
+    "tabari-4-34",
+    "ibn-kathir-4-34"
+   ]
+  },
+  {
+   "minute": "50:59",
+   "qui": "JackLeFou et l'intervenante 2",
+   "affirmation": "Qurtubi dit que ce n'est pas grave si les coups provoquent des blessures ou des fractures.",
+   "constat": "faux",
+   "explication": "Le texte dit l'inverse. L'arabe « fa-lā jarama idhā addā ilā l-halāk wajaba l-ḍamān » veut dire : il est certain que, si cela mène à la mort, une compensation est due. La même phrase vient de définir le coup permis comme celui qui ne casse pas d'os. L'erreur vient de « lā jarama », compris comme « pas de faute » alors qu'il signifie « assurément ». L'animateur hésitait à voix haute sur cette traduction.",
+   "sources": [
+    "qurtubi-4-34"
+   ]
+  },
+  {
+   "minute": "52:46",
+   "qui": "JackLeFou",
+   "affirmation": "Le hadith cité dit de frapper la femme si quelqu'un que le mari n'aime pas a un contact sexuel avec elle.",
+   "constat": "faux",
+   "explication": "Le hadith dit que les épouses ne doivent laisser personne que le mari n'aime pas fouler ses tapis ou son lit. Qurtubi explique aussitôt le sens : ne pas laisser entrer chez lui une personne qu'il n'aime pas, et il précise que ce n'est pas l'adultère, puni autrement. La suite du même hadith demande de bien nourrir et vêtir l'épouse. Une voix conteste d'ailleurs la traduction sur le moment.",
+   "sources": [
+    "qurtubi-4-34",
+    "abudawud-1905"
+   ]
+  },
+  {
+   "minute": "53:59",
+   "qui": "JackLeFou",
+   "affirmation": "Selon le prophète, un homme ne doit pas être interrogé sur la raison pour laquelle il a frappé sa femme.",
+   "constat": "imprecis",
+   "explication": "La phrase est bien dans le commentaire de Qurtubi, et dans les recueils d'Abu Dawud et d'Ibn Majah. Mais son authenticité est contestée : trois des quatre spécialistes modernes cités par la base consultée la jugent faible, un quatrième la juge acceptable. L'émission la donne comme une parole sûre du prophète. Elle montre au moins ce qu'un commentateur du XIIIe siècle trouvait normal de citer.",
+   "sources": [
+    "qurtubi-4-34",
+    "abudawud-2147"
+   ]
+  },
+  {
+   "minute": "57:26",
+   "qui": "intervenant 1 (musulman, premier appelant)",
+   "affirmation": "Tous les savants disent que ce coup doit être symbolique.",
+   "constat": "imprecis",
+   "explication": "Beaucoup limitent le coup, mais « symbolique » est un mot moderne et « tous » est trop fort. Le commentaire qu'il cite dit aussi que la femme de haut rang se corrige par le reproche et celle de basse condition par le fouet, et il rapporte un hadith où l'homme n'a pas à répondre d'avoir frappé sa femme. Les textes de Nawawi et d'Ibn Achour qu'il nomme n'ont pas été ouverts.",
+   "sources": [
+    "qurtubi-4-34"
+   ]
+  },
+  {
+   "minute": "59:28",
+   "qui": "intervenant 1 (musulman, premier appelant)",
+   "affirmation": "Un hadith authentique dit que l'épouse a aussi le droit de frapper son époux.",
+   "constat": "non_verifiable",
+   "explication": "Aucune référence n'est donnée malgré plusieurs demandes. Nous n'en avons pas trouvé dans les textes ouverts. Qurtubi rapporte plutôt le contraire : une femme giflée se plaint, le prophète lui accorde d'abord de rendre le coup, puis le verset 4,34 arrive et cette décision est annulée. C'est un récit de commentateur, dont l'authenticité n'a pas été contrôlée.",
+   "sources": [
+    "qurtubi-4-34"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "2:12",
+   "lu": "la sécrétation du lait",
+   "probable": "la sécrétion du lait",
+   "effet": "V-24-a01, sens clair ; l'animateur relève lui-même le mot"
+  },
+  {
+   "minute": "2:54",
+   "lu": "un quelqu'un dit les lettré il sait même pas lire",
+   "probable": "quelqu'un d'illettré, il ne sait même pas lire (ailleurs « il est trit », « il est très »)",
+   "effet": "V-24-a01, a02 et a03 en dépendent ; la suite le confirme"
+  },
+  {
+   "minute": "3:56",
+   "lu": "le bourak pour aller dans l'espace",
+   "probable": "Bouraq, la monture du voyage nocturne",
+   "effet": "exemple de V-24-a03, sans effet"
+  },
+  {
+   "minute": "19:25",
+   "lu": "boire la piste de chameau",
+   "probable": "l'urine de chameau",
+   "effet": "V-24-a07 en dépend ; le hadith existe et confirme la lecture"
+  },
+  {
+   "minute": "21:52",
+   "lu": "Du fameux Maurice Bucar",
+   "probable": "Maurice Bucaille, auteur de La Bible, le Coran et la science",
+   "effet": "origine de V-24-a01 ; confirmé à 28:07 par le titre du livre"
+  },
+  {
+   "minute": "26:43",
+   "lu": "Ce qu'on appelle les les Égèes",
+   "probable": "l'eiségèse, projeter un sens dans un texte",
+   "effet": "V-24-a09, la définition donnée juste après le confirme"
+  },
+  {
+   "minute": "32:32",
+   "lu": "frapper avec le missouc",
+   "probable": "le miswak ou siwak, bâtonnet pour les dents",
+   "effet": "V-24-a11 en dépend ; expliqué à 32:52"
+  },
+  {
+   "minute": "36:01",
+   "lu": "Punition sans coup de fouet",
+   "probable": "cent coups de fouet (Coran 24,2)",
+   "effet": "V-24-a12 : le sens lu est l'inverse du sens probable"
+  },
+  {
+   "minute": "43:25",
+   "lu": "Vous montrez de tabar ou de ce que tu veux",
+   "probable": "montre-moi le tafsir de Tabari",
+   "effet": "sans effet"
+  },
+  {
+   "minute": "46:34",
+   "lu": "Qurobi c'est il a dit qurtoi",
+   "probable": "al-Qurtubi, commentateur du XIIIe siècle",
+   "effet": "V-24-a11, a14 et plusieurs faits contrôlés ; confirmé par le texte lu ensuite"
+  },
+  {
+   "minute": "55:21",
+   "lu": "alors le mot mob, tu j'aimerais bien que tu m'expliques",
+   "probable": "« mubarrih », violent",
+   "effet": "V-24-a14 ; le texte de Qurtubi porte « ghayr al-mubarrih », non violent"
+  },
+  {
+   "minute": "1:00:31",
+   "lu": "On vient de lire barb ça veut dire la frapper",
+   "probable": "darb, le coup",
+   "effet": "V-24-a14, sens clair"
+  }
+ ],
+ "limites": "Les sous-titres ne disent pas qui parle. L'attribution est déduite du contenu : elle est sûre pour l'animateur et l'appelant principal, incertaine pour les autres voix (a07, lecteur du verset à 9:27). L'arabe récité ou lu à voix haute est absent des sous-titres, donc les faits sur Qurtubi reposent sur le texte de son commentaire ouvert en ligne, pas sur ce qui a été prononcé. Face-à-face inégal : l'animateur coupe le micro, et l'appelant n'a ni ordinateur ni références. Ses arguments sont donc connus sous une forme plus faible que chez des défenseurs préparés, et leur échec ici ne dit rien de leur forme forte. N'ont pas été comptés comme arguments : les moqueries des deux côtés, les paris d'argent, et l'idée que si ce miracle échoue les autres échouent aussi (31:09), affirmée sans examen. Les textes de Nawawi et d'Ibn Achour cités par l'appelant n'ont pas été ouverts. Les dates d'Harvey ou de Claude Bernard, données par ChatGPT, n'ont pas été contrôlées. Les mots arabes ont été lus par nous, sans relecture par un arabisant.",
+ "sources": [
+  {
+   "cle": "aristote-ga",
+   "reference": "Aristote, Génération des animaux, livre IV, chapitre 8 (777a), trad. anglaise A. L. Peck, Loeb, 1943, copie Internet Archive",
+   "domaine": "histoire des sciences",
+   "statut": "verifie",
+   "url": "https://archive.org/stream/generationofanim00arisuoft/generationofanim00arisuoft_djvu.txt",
+   "controle": "2026-12-28, CLAUDE, passage lu dans le texte numérisé : le lait est du sang élaboré, non du sang décomposé, critique d'Empédocle (T-10, V-24)"
+  },
+  {
+   "cle": "talmud-bekhorot",
+   "reference": "Talmud de Babylone, Bekhorot 6b, trad. anglaise, éd. Sefaria (William Davidson)",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://www.sefaria.org/Bekhorot.6b",
+   "controle": "2026-12-28, CLAUDE, passage lu par l'interface de Sefaria : le lait vient du sang, le sang se gâte et devient du lait ; avis contraire rapporté aussi (T-10, V-24)"
+  },
+  {
+   "cle": "pang-hartmann",
+   "reference": "W. W. Pang, P. E. Hartmann, « Initiation of human lactation: secretory differentiation and secretory activation », Journal of Mammary Gland Biology and Neoplasia 12(4), 2007, p. 211-221",
+   "domaine": "biologie",
+   "statut": "verifie",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18027076/",
+   "controle": "2026-12-28, CLAUDE, résumé lu par l'interface de PubMed : théories depuis les Grecs, théorie du chyle jusqu'au XIXe siècle, puis éléments du lait reconnus comme venant du sang (T-10, V-24)"
+  },
+  {
+   "cle": "mepham-1989",
+   "reference": "T. B. Mepham, « Questions of validity in mammary physiology: methodology and ethics », Proceedings of the Nutrition Society 48, 1989",
+   "domaine": "biologie",
+   "statut": "verifie",
+   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/65C21BB43C48EB5F1A9455314765CF71/S0029665189000078a.pdf/questions-of-validity-in-mammary-physiology-methodology-and-ethics.pdf",
+   "controle": "2026-12-28, CLAUDE, PDF ouvert, passages lus : travaux de Graham et collègues, 1938, sur les précurseurs sanguins des protéines du lait (T-10, V-24)"
+  },
+  {
+   "cle": "tanzil-16-66",
+   "reference": "Coran 4,34, 7,157, 16,66 et 29,48, texte arabe, Tanzil, fichier XML du corpus C-06",
+   "domaine": "texte religieux",
+   "statut": "verifie",
+   "url": "https://tanzil.net/download/",
+   "controle": "2026-12-28, CLAUDE, versets lus en arabe dans le fichier : « min bayni farthin wa-damin », « wa-ḍribūhunna », « al-nabiyya l-ummiyya » (T-10, V-24)"
+  },
+  {
+   "cle": "hamidullah-16-66",
+   "reference": "Coran 16,66, traduction de M. Hamidullah, API alquran.cloud",
+   "domaine": "traductions",
+   "statut": "verifie",
+   "url": "https://api.alquran.cloud/v1/ayah/16:66/fr.hamidullah",
+   "controle": "2026-12-28, CLAUDE, verset lu : « mélange » est entre crochets, donc ajouté par le traducteur (T-10, V-24)"
+  },
+  {
+   "cle": "tabari-16-66",
+   "reference": "al-Tabari (mort en 923), Jami al-bayan, commentaire arabe de Coran 16,66",
+   "domaine": "commentaire ancien",
+   "statut": "verifie",
+   "url": "https://quran.com/16:66/tafsirs/ar-tafsir-al-tabari",
+   "controle": "2026-12-28, CLAUDE, fin du commentaire lue en arabe par l'interface de quran.com : lait dégagé du sang et du contenu de la panse, qui ne s'y sont pas mélangés (T-10, V-24)"
+  },
+  {
+   "cle": "ibn-kathir-16-66",
+   "reference": "Ibn Kathir (mort en 1373), commentaire de Coran 16,66, trad. anglaise abrégée",
+   "domaine": "commentaire ancien",
+   "statut": "verifie",
+   "url": "https://quran.com/16:66/tafsirs/en-tafisr-ibn-kathir",
+   "controle": "2026-12-28, CLAUDE, passage lu par l'interface de quran.com : sang, lait, urine et excréments suivent chacun leur chemin sans se mélanger (T-10, V-24)"
+  },
+  {
+   "cle": "ibn-kathir-4-34",
+   "reference": "Ibn Kathir (mort en 1373), commentaire de Coran 4,34, trad. anglaise abrégée",
+   "domaine": "commentaire ancien",
+   "statut": "verifie",
+   "url": "https://quran.com/4:34/tafsirs/en-tafisr-ibn-kathir",
+   "controle": "2026-12-28, CLAUDE, passage lu par l'interface de quran.com : coup sans violence après les deux autres étapes, hadith du pèlerinage d'adieu (T-10, V-24)"
+  },
+  {
+   "cle": "qurtubi-4-34",
+   "reference": "al-Qurtubi (mort en 1273), commentaire arabe de Coran 4,34",
+   "domaine": "commentaire ancien",
+   "statut": "verifie",
+   "url": "https://quran.com/4:34/tafsirs/ar-tafseer-al-qurtubi",
+   "controle": "2026-12-28, CLAUDE, questions 1, 7, 8 et 11 lues en arabe par l'interface de quran.com : occasion du verset, coup qui ne casse pas d'os, compensation en cas de mort, siwak d'après Ibn Abbas, fouet pour la femme de basse condition (T-10, V-24)"
+  },
+  {
+   "cle": "tabari-4-34",
+   "reference": "al-Tabari (mort en 923), Jami al-bayan, commentaire arabe de Coran 4,34",
+   "domaine": "commentaire ancien",
+   "statut": "verifie",
+   "url": "https://quran.com/4:34/tafsirs/ar-tafsir-al-tabari",
+   "controle": "2026-12-28, CLAUDE, passages sur le coup non violent lus en arabe par l'interface de quran.com : réponse d'Ibn Abbas, le siwak ou un objet semblable (T-10, V-24)"
+  },
+  {
+   "cle": "gunther-ummi",
+   "reference": "S. Günther, article « Ummi », Encyclopaedia of the Qur'an, vol. 5, Brill, 2006, copie de l'Université de Göttingen",
+   "domaine": "histoire des religions",
+   "statut": "verifie",
+   "url": "https://wwwt1.uni-goettingen.de/de/document/download/93ca6bdf24b34762a6937c355d2cd450.pdf/Guenther%20--%202006%20(art.%20UMMI%20-%20Encyclopaedia%20of%20the%20Qur'an%205).pdf",
+   "controle": "2026-12-28, CLAUDE, article lu dans le PDF : sens traditionnel et sens discutés, dogme formé vers le VIIIe siècle, argument classique de l'illettrisme comme preuve, récit de Hudaybiya (T-10, V-24)"
+  },
+  {
+   "cle": "bukhari-5686",
+   "reference": "Sahih al-Bukhari, hadith 5686, trad. anglaise, base hadith-api",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/5686.json",
+   "controle": "2026-12-28, CLAUDE, texte lu : lait et urine de chameau prescrits comme remède à des malades de Médine (T-10, V-24)"
+  },
+  {
+   "cle": "abudawud-1905",
+   "reference": "Sunan Abu Dawud, hadith 1905, récit de Jabir sur le pèlerinage d'adieu, trad. anglaise, base hadith-api",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-abudawud/1905.json",
+   "controle": "2026-12-28, CLAUDE, passage lu : ne laisser s'étendre sur vos lits personne que vous n'aimez pas, coup non sévère, nourriture et vêtements dus à l'épouse (T-10, V-24)"
+  },
+  {
+   "cle": "abudawud-2147",
+   "reference": "Sunan Abu Dawud, hadith 2147, et Sunan Ibn Majah, hadith 1986, base hadith-api",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-abudawud/2147.json",
+   "controle": "2026-12-28, CLAUDE, deux textes et avis sur leur authenticité lus : faible selon Albani, Arnaut et un troisième spécialiste, acceptable selon Zubair Ali Zai (T-10, V-24)"
+  }
+ ]
+}

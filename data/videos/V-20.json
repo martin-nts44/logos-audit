@@ -1,0 +1,878 @@
+{
+ "id": "V-20",
+ "url": "https://www.youtube.com/watch?v=dV0pbuXnM7Q",
+ "titre_reel": "Ces 5 preuves de l'existence de Dieu",
+ "chaine": "Absinners",
+ "date_publication": "2023-04-08",
+ "duree_s": 1497,
+ "vues": 39150,
+ "langue": "fr",
+ "categorie": "critique",
+ "tradition": "athéisme",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-20.txt",
+  "sha256": "014a6643185033633b9c0cfffec14f674aa1856ec5a8460a12f2d07a794afb69",
+  "lecture": "entière, de 0:00 à la fin ; six passages, surtout des extraits montrés par l'orateur, n'ont pas de sous-titres"
+ },
+ "intervenants": [
+  {
+   "nom": "Absinners",
+   "role": "auteur de la chaîne, seul orateur en dehors des extraits qu'il montre ; critique des preuves de Dieu"
+  }
+ ],
+ "resume": "L'orateur examine cinq arguments : le réglage fin, l'argument ontologique, l'argument cosmologique, l'argument moral et le pari de Pascal. Il leur fait trois reproches qui reviennent : ils tournent en rond, ils bouchent un trou dans nos connaissances, et ils ne mènent à aucune religion précise. Contre le pari de Pascal, il ajoute le grand nombre de religions, le poids de la culture et l'injustice d'un salut accordé à la seule foi. Il ne prétend pas prouver que Dieu n'existe pas. Sa conclusion est qu'il vaut mieux dire « on ne sait pas » que remplir ce vide avec Dieu.",
+ "arguments": [
+  {
+   "id": "V-20-a01",
+   "minute": "2:02",
+   "qui": "Absinners",
+   "titre": "On peut avoir lancé les dés un nombre immense de fois",
+   "resume": "Le réglage fin fait croire que l'univers n'a eu qu'un seul essai pour produire la vie. Rien ne le prouve. Avec une infinité d'univers, ou un univers qui recommence sans cesse, il serait normal que la vie apparaisse quelque part, comme on finirait par gagner au loto en jouant sans fin. L'orateur ne dit pas que ces modèles sont prouvés : il oppose une hypothèse à une autre, aussi peu vérifiée.",
+   "sens": "contre",
+   "vise": "L'idée que notre existence est trop improbable pour se passer d'un créateur",
+   "source_citee": "Gérald Bronner, sans référence",
+   "citation": "il n'y a aucune preuve qu'on a eu le droit qu'à un lancer",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-082",
+     "P-027"
+    ],
+    "note": "Même raison que O-082. La précision « une hypothèse contre une autre » est aussi dans sa réplique : un Dieu régleur n'est pas plus facile à tester. La réponse de O-082 vaut ici : aucun autre univers n'a été observé, et un tirage remarquable ne prouve pas qu'il y en ait eu beaucoup. L'orateur cite aussi le principe anthropique (sans ces constantes, personne ne serait là pour en parler) et le juge lui-même insuffisant."
+   },
+   "sources": [
+    "S-028"
+   ]
+  },
+  {
+   "id": "V-20-a02",
+   "minute": "3:04",
+   "qui": "Absinners",
+   "titre": "On ne sait pas quelles constantes permettraient la vie",
+   "resume": "Pour un dé, on connaît les six faces, donc on peut calculer une chance. Pour les constantes de l'univers, on ne connaît ni les valeurs possibles ni leur probabilité. On sait que les nôtres conviennent, on ne sait pas qu'elles sont les seules à convenir.",
+   "sens": "contre",
+   "vise": "Le calcul d'une probabilité du réglage fin",
+   "source_citee": "des physiciens, dans un extrait en anglais sans sous-titres",
+   "citation": "on ne connaît pas la probabilité de distribution de la vie",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-027"
+    ],
+    "note": "C'est la première phrase de la réponse de P-027 : personne ne connaît de tirage au sort des constantes. L'autre moitié, sur la largeur de la zone favorable, y est aussi, avec Fred Adams. La forme donnée ici va trop loin quand elle parle d'une absence totale de données : voir les faits contrôlés."
+   },
+   "sources": [
+    "S-028",
+    "S-541"
+   ]
+  },
+  {
+   "id": "V-20-a03",
+   "minute": "4:53",
+   "qui": "Absinners",
+   "titre": "Si une seule valeur permet la vie, cela plaide pour la nature seule",
+   "resume": "L'orateur retourne l'argument. Admettons qu'une seule valeur des constantes permette la vie. Ce serait alors une raison de plus en faveur du naturalisme, l'idée que seule la nature existe. L'explication est donnée dans un extrait en anglais qui n'a pas de sous-titres.",
+   "sens": "contre",
+   "vise": "L'idée que des lois très exigeantes pour la vie indiquent un créateur",
+   "source_citee": "un extrait en anglais, sans sous-titres",
+   "citation": "c'est un excellent argument en faveur du naturalisme",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-027",
+     "O-083",
+     "O-082"
+    ],
+    "note": "Hésitation entre nouveau et présent, parce que la raison elle-même manque dans les sous-titres. Un raisonnement voisin est présenté par la Stanford Encyclopedia d'après Jonathan Weisberg (2012) : un créateur qui voudrait la vie choisirait plutôt des lois souples, donc des lois très exigeantes parlent contre lui, tant qu'on n'ajoute pas que la vie existe. Aucune entrée ne le dit sous cette forme. La réplique de O-083 s'en approche : un tout-puissant n'était pas lié à ces lois. La réponse de P-027 ne le traite pas. Roger White soutient l'inverse. Candidat sérieux si une autre vidéo le défend en entier."
+   },
+   "sources": [
+    "S-028"
+   ]
+  },
+  {
+   "id": "V-20-a04",
+   "minute": "5:45",
+   "qui": "Absinners",
+   "titre": "Un auteur des lois n'est le Dieu d'aucune religion",
+   "resume": "Même s'il réussissait, l'argument ne donnerait qu'un dieu quelconque. Il ne valide pas une religion plutôt qu'une autre. L'orateur refait la remarque pour l'argument ontologique (9:12), l'argument cosmologique (10:33) et le pari de Pascal (18:31).",
+   "sens": "contre",
+   "vise": "Le passage d'un auteur du monde au Dieu d'une religion",
+   "source_citee": "aucune",
+   "citation": "il ne cherche pas à valider une religion plus qu'une autre",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-007",
+     "P-010",
+     "O-034"
+    ],
+    "note": "P-007 vise déjà une intelligence « pas forcément le Dieu des religions », et la réponse de P-010 dit qu'un être nécessaire n'est pas encore Dieu. La réplique de O-034 rappelle que le Dieu des fidèles est plus qu'une cause première. La remarque est juste, mais elle ne réfute pas ces preuves : elle dit jusqu'où elles vont."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-20-a05",
+   "minute": "5:45",
+   "qui": "Absinners",
+   "titre": "L'origine de la vie : un trou que l'on bouche avec Dieu",
+   "resume": "On ne sait pas fabriquer la vie à partir de matière inerte. On en conclut que ce doit être Dieu, faute de mieux. L'orateur dit que ce schéma se répète dans presque tous les arguments de la vidéo.",
+   "sens": "contre",
+   "vise": "Dieu proposé comme explication de ce que l'on ignore encore",
+   "source_citee": "aucune",
+   "citation": "faute de meilleures explications ça ne peut qu'être Dieu",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-077",
+     "O-088"
+    ],
+    "note": "C'est O-077 mot à mot dans l'idée, appliqué au sujet de O-088. La réponse de O-077 s'applique : les défenseurs du réglage fin disent partir de ce que l'on sait (la valeur des constantes), pas seulement de ce que l'on ignore."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-20-a06",
+   "minute": "6:06",
+   "qui": "Absinners",
+   "titre": "Séismes, famines, enfants malades : la planète n'est pas faite pour nous",
+   "resume": "Que penseraient d'un monde « finement réglé » les habitants de Pompéi, les victimes des cyclones, des séismes et de la peste, ou les enfants atteints de leucémie ? La Terre permet la vie, mais elle reste dangereuse et notre existence y est fragile.",
+   "sens": "contre",
+   "vise": "L'idée d'un monde réglé pour nous par un Dieu bienveillant",
+   "source_citee": "aucune",
+   "citation": "si la planète permet la vie elle n'en demeure pas moins chaotique",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-011",
+     "O-012",
+     "O-083"
+    ],
+    "note": "Mêmes raisons que O-011 (catastrophes), O-012 (maladies d'enfants) et O-083 (un univers presque partout mortel). L'argument vise un Dieu bon qui prend soin de nous. Il ne touche pas la prémisse physique du réglage fin."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-20-a07",
+   "minute": "6:27",
+   "qui": "Absinners",
+   "titre": "Cinq grandes extinctions et presque toutes les espèces disparues",
+   "resume": "Au cours de son histoire, la Terre a connu cinq extinctions massives, et 90 à 99 % des espèces apparues ont disparu. Cela cadre mal avec l'idée que nous sommes le centre des préoccupations d'un créateur.",
+   "sens": "contre",
+   "vise": "Un créateur dont les humains seraient le but",
+   "source_citee": "Futura et National Geographic (liens en description)",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-086",
+     "O-083"
+    ],
+    "note": "Même fait et même conclusion que O-086. La réponse de O-086 vaut : le mot « gaspillage » suppose un agent aux moyens limités. Les chiffres sont exacts."
+   },
+   "sources": [
+    "S-246",
+    "natgeo-extinctions"
+   ]
+  },
+  {
+   "id": "V-20-a08",
+   "minute": "6:47",
+   "qui": "Absinners",
+   "titre": "Se croire voulu par le créateur est une idée qui nous flatte",
+   "resume": "Les croyances qui affirment un dieu personnel nous disent que nous sommes au centre de tout, faits à l'image du créateur. L'idée est agréable. Mais il ne faut pas confondre ce que l'on souhaite avec ce que l'on sait. La vie peut être un résultat passager des lois de l'univers.",
+   "sens": "contre",
+   "vise": "La croyance que l'être humain est voulu et privilégié",
+   "source_citee": "aucune",
+   "citation": "il est préférable de ne pas confondre ce qu'on veut avec ce qu'on sait",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-040",
+     "O-083"
+    ],
+    "note": "Même raison que O-040 : une croyance qui tombe juste sur nos désirs doit rendre prudent. La réponse de O-040 s'applique aussi : désirer une chose ne la rend pas fausse. L'orateur est prudent, il parle de deux idées également possibles."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-20-a09",
+   "minute": "7:49",
+   "qui": "Absinners",
+   "titre": "« Possible » pour nous n'est pas « possible » dans les faits",
+   "resume": "L'argument ontologique part de : il est possible que Dieu existe. L'orateur l'accorde si « possible » veut dire « je ne peux pas l'exclure », comme pour une visite d'extraterrestres. Mais de là on ne peut pas passer à : Dieu existe dans un monde possible. Une idée sans contradiction visible ne donne pas encore une chose réelle quelque part.",
+   "sens": "contre",
+   "vise": "La deuxième prémisse de l'argument ontologique par les mondes possibles",
+   "source_citee": "une vidéo de la chaîne InspiringPhilosophy (lien en description)",
+   "citation": "ce n'est pas parce qu'une idée ou un concept est cohérent donc plausible qu'il existe",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-002",
+     "O-073"
+    ],
+    "note": "La réplique de O-073 le dit : ne pas voir de contradiction n'est pas prouver que la chose est possible. La réponse de P-002 aussi : il manque une raison indépendante d'accepter la prémisse de possibilité. Il faut corriger la forme. Si « possible » a son sens de logique, la prémisse 2 n'est pas une fraude, c'est la définition du mot. L'erreur que l'orateur vise est un changement de sens entre la prémisse 1 et la prémisse 2, et sa comparaison avec les extraterrestres le montre bien."
+   },
+   "sources": [
+    "S-024"
+   ]
+  },
+  {
+   "id": "V-20-a10",
+   "minute": "8:31",
+   "qui": "Absinners",
+   "titre": "La même logique prouverait des licornes et tous les anciens dieux",
+   "resume": "S'il suffit d'être possible pour exister, les licornes multicolores existent. On répond que Dieu est nécessaire et pas la licorne. Mais alors tous les dieux inventés par les humains, aujourd'hui tenus pour des mythes, seraient nécessaires eux aussi.",
+   "sens": "contre",
+   "vise": "L'argument ontologique, par une copie absurde du même raisonnement",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-001",
+     "P-002"
+    ],
+    "note": "C'est la méthode de Gaunilon dans la réponse de P-001 : le même raisonnement ferait exister n'importe quoi. La version des licornes est faible contre P-002, car une licorne n'est pas définie comme nécessaire, ce que l'orateur reconnaît. La version des anciens dieux repose sur un fait inexact : beaucoup d'entre eux naissent dans leurs propres récits. La parodie qui résiste le mieux est celle de V-20-a13."
+   },
+   "sources": [
+    "hesiode-theogonie"
+   ]
+  },
+  {
+   "id": "V-20-a11",
+   "minute": "9:12",
+   "qui": "Absinners",
+   "titre": "On met l'existence dans la définition, puis on l'en ressort",
+   "resume": "Dire que Dieu est nécessaire, c'est répéter sa définition. On obtient à la fin ce que l'on avait mis au début. À l'extrême, cela revient à dire : Dieu existe parce qu'il doit exister.",
+   "sens": "contre",
+   "vise": "La preuve de Dieu par sa seule définition",
+   "source_citee": "aucune",
+   "citation": "la réponse est contenue dans la question",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-001",
+     "P-002"
+    ],
+    "note": "La réponse de P-001 le dit avec Thomas d'Aquin : comprendre un mot ne montre pas que la chose existe hors de la pensée. L'orateur mélange deux arguments. Le reproche touche la preuve par la définition. Il touche mal la preuve par la contingence (P-010), qui part du fait que des choses existent et pourraient ne pas exister."
+   },
+   "sources": [
+    "S-024"
+   ]
+  },
+  {
+   "id": "V-20-a12",
+   "minute": "9:52",
+   "qui": "Absinners",
+   "titre": "Dieu paraît nécessaire parce que l'on ne connaît pas d'autre cause",
+   "resume": "On dit que Dieu est nécessaire parce qu'on n'a pas d'autre idée de ce qui aurait pu causer l'univers. Cette nécessité ne vient donc pas de Dieu, mais de notre ignorance.",
+   "sens": "contre",
+   "vise": "L'idée que l'univers exige un être nécessaire",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-077",
+     "P-010"
+    ],
+    "note": "C'est O-077 appliqué à P-010. Le défenseur de P-010 ne dit pas « on ne connaît pas d'autre cause », il dit que toute chose qui aurait pu ne pas exister a une explication. Il faut donc discuter ce principe, ce que fait la réponse de P-010."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-20-a13",
+   "minute": "10:12",
+   "qui": "Absinners",
+   "titre": "L'argument retourné prouve aussi bien que Dieu n'existe pas",
+   "resume": "Remplaçons la première prémisse par : il est possible que Dieu n'existe pas. Les mêmes étapes donnent : Dieu n'existe dans aucun monde possible, donc pas dans le nôtre.",
+   "sens": "contre",
+   "vise": "L'argument ontologique par les mondes possibles",
+   "source_citee": "aucune",
+   "citation": "on peut s'amuser à postuler son contraire",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-002"
+    ],
+    "note": "C'est la réponse écrite dans P-002, contrôlée par ordinateur dans ce coffre. C'est l'objection la plus solide de cette partie. Elle ne montre pas que l'argument est « circulaire » : elle montre que la logique ne dit pas laquelle des deux prémisses choisir."
+   },
+   "sources": [
+    "S-024"
+   ]
+  },
+  {
+   "id": "V-20-a14",
+   "minute": "10:54",
+   "qui": "Absinners",
+   "titre": "On ne sait pas si l'univers a commencé",
+   "resume": "La deuxième prémisse de l'argument cosmologique dit que l'univers a commencé. Or on ne le sait pas. On ne peut pas observer ce qu'il y a avant le mur de Planck. Pour Étienne Klein, la question de l'origine reste ouverte dans les deux sens.",
+   "sens": "contre",
+   "vise": "La prémisse « l'univers a commencé à exister »",
+   "source_citee": "Étienne Klein, conférence « L'Univers a-t-il connu l'instant zéro ? »",
+   "citation": "on ne sait pas si l'Univers a commencé à exister",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-080",
+     "P-026"
+    ],
+    "note": "Même raison que O-080. La réponse de O-080 rappelle un appui que l'orateur ne cite pas : le théorème de Borde, Guth et Vilenkin, dont la portée est discutée."
+   },
+   "sources": [
+    "S-240",
+    "futura-klein"
+   ]
+  },
+  {
+   "id": "V-20-a15",
+   "minute": "12:01",
+   "qui": "Absinners",
+   "titre": "« Rien ne vient de rien » n'est pas une certitude",
+   "resume": "On dit que rien ne sort de rien, donc que l'univers a une cause même si on ne la voit pas. L'orateur répond que des scientifiques ne disent pas cela. Il ajoute plus loin (13:45) que n'avoir jamais observé une chose sans cause ne prouve pas qu'il n'y en a pas.",
+   "sens": "contre",
+   "vise": "Le principe « tout ce qui commence a une cause »",
+   "source_citee": "des physiciens, dans un extrait en anglais sans sous-titres",
+   "citation": "ce n'est pas ce que nous disent les scientifiques",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-092",
+     "O-078"
+    ],
+    "note": "Deux entrées portent cette raison : O-092 (événements quantiques sans cause) et O-078 (univers né de rien). L'extrait qui devait l'expliquer n'a pas de sous-titres, donc on ne sait pas laquelle est visée. La réponse de O-078 compte : le « rien » des physiciens obéit déjà à des lois."
+   },
+   "sources": [
+    "S-239"
+   ]
+  },
+  {
+   "id": "V-20-a16",
+   "minute": "12:43",
+   "qui": "Absinners",
+   "titre": "Une règle valable dans l'univers ne vaut pas forcément pour l'univers",
+   "resume": "Même si toute chose autour de nous a une cause, cela ne dit rien de ce qui est en dehors de l'univers. Dire que c'est plus probable ne vaut pas mieux : on n'a aucune donnée pour en juger.",
+   "sens": "contre",
+   "vise": "L'extension de la règle des causes à l'univers entier",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-008",
+     "O-092"
+    ],
+    "note": "La réponse de P-008 donne la même raison : nos exemples de causes sont pris dans le temps et dans la matière, et une cause du temps est tout autre chose. V-18-a07 défend le même argument."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-20-a17",
+   "minute": "13:04",
+   "qui": "Absinners",
+   "titre": "Une cause de l'univers ne serait pas forcément Dieu",
+   "resume": "Accordons que l'univers a une cause sans cause, éternelle et hors du temps. Rien ne dit qu'elle soit parfaite, intelligente ou consciente, ni qu'elle écoute des prières. Un grand événement n'a pas toujours une grande cause.",
+   "sens": "contre",
+   "vise": "Le passage de la cause première à Dieu",
+   "source_citee": "aucune",
+   "citation": "il n'est pas exclu que cette cause n'est pas de conscience",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-008",
+     "P-010"
+    ],
+    "note": "Point déjà traité : la réponse de P-008 conteste l'étape vers une cause personnelle, celle de P-010 rappelle qu'un être nécessaire n'est pas encore Dieu. L'orateur dit que le saut est « arbitraire » ; il est plutôt argumenté et contesté. Les défenseurs avancent des raisons, comme le choix libre d'un moment pour créer."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-20-a18",
+   "minute": "15:29",
+   "qui": "Absinners",
+   "titre": "L'argument moral suppose déjà que la morale vient de Dieu",
+   "resume": "L'argument dit : des actes sont vraiment mauvais, donc la morale est réelle, donc Dieu existe. Il suppose sans preuve qu'elle ne peut venir que de Dieu. Quand l'athée ne sait pas dire d'où elle vient, on met Dieu dans le trou. À ce compte, une ancienne civilisation extraterrestre ferait aussi bien l'affaire.",
+   "sens": "contre",
+   "vise": "La prémisse « sans Dieu, pas de morale réelle »",
+   "source_citee": "William Lane Craig et Frank Turek (vidéo liée en description)",
+   "citation": "supposer que la morale ne peut venir d'autres choses que de Dieu",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-011",
+     "O-162",
+     "O-077"
+    ],
+    "note": "La réponse de P-011 conteste la même prémisse, et O-162 donne la raison positive : des vérités morales peuvent ne pas avoir d'auteur. La comparaison avec des extraterrestres est moins juste : ils pourraient nous transmettre des règles, pas créer une obligation, qui est ce dont parle P-011."
+   },
+   "sources": [
+    "S-318"
+   ]
+  },
+  {
+   "id": "V-20-a19",
+   "minute": "16:10",
+   "qui": "Absinners",
+   "titre": "L'évolution explique au moins une partie de la morale",
+   "resume": "Des biologistes ont de bonnes raisons, tirées d'observations, de penser que l'évolution explique en partie notre sens moral. Une explication naturelle étudiée sur le terrain vaut mieux qu'une réponse posée d'avance. L'orateur précise qu'il croit pourtant à une morale objective.",
+   "sens": "contre",
+   "vise": "Dieu comme seule origine possible de la morale",
+   "source_citee": "des biologistes, sans nom",
+   "citation": "l'évolution explique au moins partiellement la moralité",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-162",
+     "P-011"
+    ],
+    "note": "Même argument que N-07 : une origine naturelle de la morale. O-162 défend des vérités morales premières, et sa réponse demande comment l'évolution y donnerait accès ; elle ne dit rien d'une morale expliquée par l'évolution elle-même. Différence avec N-07 : l'orateur garde une morale objective, ce qui rend sa position plus difficile. Il doit dire pourquoi des sentiments utiles à la survie tomberaient juste, et c'est la question posée par la réplique de P-011."
+   },
+   "sources": [
+    "sep-morale-evolution",
+    "S-587"
+   ]
+  },
+  {
+   "id": "V-20-a20",
+   "minute": "16:30",
+   "qui": "Absinners",
+   "titre": "Une bonne action faite sous surveillance perd de sa valeur",
+   "resume": "Le croyant sait que Dieu le regarde, le récompense ou le punit. Ses bonnes actions ne sont donc plus tout à fait gratuites, même s'il est bon au départ. L'athée peut agir par égoïsme lui aussi, mais personne ne lui impose sa conduite.",
+   "sens": "contre",
+   "vise": "La valeur de la morale religieuse",
+   "source_citee": "Monsieur Phi (vidéo liée en description)",
+   "citation": "tu deviens le mercenaire de Dieu",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-163"
+    ],
+    "note": "C'est O-163, jusqu'au mot « mercenaire ». Sa réponse le cite justement : le Catéchisme (§ 1828), d'après Basile de Césarée, range le mercenaire parmi les attitudes imparfaites et attend du croyant qu'il agisse pour le bien lui-même. L'argument ne dit rien de l'existence de Dieu."
+   },
+   "sources": [
+    "S-319"
+   ]
+  },
+  {
+   "id": "V-20-a21",
+   "minute": "17:51",
+   "qui": "Absinners",
+   "titre": "L'humanité était morale avant le christianisme",
+   "resume": "Des croyants prennent le bon sens commun pour une propriété de leur religion. Mais l'humanité n'a pas attendu les religions pour avoir une morale. Avant le christianisme, la terre n'était pas un lieu sans règles.",
+   "sens": "contre",
+   "vise": "L'idée que la morale est la propriété d'une religion",
+   "source_citee": "aucune",
+   "citation": "l'humanité n'a pas attendu les religions pour être morales",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-164",
+     "O-162"
+    ],
+    "note": "Même conclusion que O-164 (on peut être bon sans croire) et O-162 (la morale se passe de Dieu), avec un exemple historique. La phrase glisse de « avant le christianisme » à « avant les religions » : la première est évidente, la seconde n'est pas montrée. L'argument touche ceux qui disent qu'il faut leur religion pour être bon, pas l'argument de P-011, qui accorde une conscience morale à tous."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-20-a22",
+   "minute": "18:31",
+   "qui": "Absinners",
+   "titre": "Le pari oublie les autres religions et les autres enfers",
+   "resume": "Pascal fait comme s'il n'y avait que le christianisme ou rien. Des milliers de religions existent, beaucoup promettent un enfer à ceux qui se trompent, et les Églises se condamnent entre elles. La vraie religion peut même être éteinte ou ne pas exister encore. La chance de choisir la bonne est minuscule, et prier le mauvais Dieu peut coûter cher.",
+   "sens": "contre",
+   "vise": "Le pari de Pascal comme raison de devenir chrétien",
+   "source_citee": "les dix commandements ; Coran, sourate 5, verset 17",
+   "citation": "choisir la bonne religion parmi les milliers qui existent",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-160",
+     "P-021"
+    ],
+    "note": "Même raison que O-160, y compris l'idée que certains dieux puniraient le mauvais pari. La meilleure réponse est dans O-160 : on peut écarter les dieux qu'aucune tradition ne défend et choisir le plus probable. Compter toutes les religions comme également probables est une supposition de l'orateur, pas un résultat."
+   },
+   "sources": [
+    "S-317",
+    "pensees-autres-religions"
+   ]
+  },
+  {
+   "id": "V-20-a23",
+   "minute": "20:13",
+   "qui": "Absinners",
+   "titre": "On a la religion de son pays et de sa famille",
+   "resume": "On ne devient pas chrétien parce que le christianisme est plus croyable, mais parce qu'on est né dans un pays ou une famille chrétienne. Né à Istanbul, on serait probablement musulman. Les convertis sont des exceptions. Croire que sa religion est la meilleure revient à placer son pays au centre de la carte.",
+   "sens": "contre",
+   "vise": "La confiance du croyant dans sa propre religion",
+   "source_citee": "aucune",
+   "citation": "le fait d'acquérir une religion est avant tout culturel",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-036"
+    ],
+    "note": "C'est O-036. Sa réponse s'applique : l'origine d'une croyance ne dit pas si elle est fausse. L'orateur écarte les convertis en disant que l'exception confirme la règle. Ce n'est pas une raison : une exception montre seulement que la règle a des exceptions."
+   },
+   "sources": [
+    "S-194"
+   ]
+  },
+  {
+   "id": "V-20-a24",
+   "minute": "20:53",
+   "qui": "Absinners",
+   "titre": "Si la vérité était accessible à tous, les religions seraient réparties partout",
+   "resume": "Si chacun choisissait sa religion par un examen objectif, on trouverait les mêmes proportions dans tous les pays. Ce n'est pas le cas : le Brésil et le Rwanda, évangélisés, sont chrétiens, et le Pakistan est musulman.",
+   "sens": "contre",
+   "vise": "L'idée que l'on adhère à une religion parce qu'on a reconnu sa vérité",
+   "source_citee": "statistiques liées en description (Brésil, Rwanda, Pakistan)",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-027",
+     "O-036"
+    ],
+    "note": "Même donnée et même raison que O-027 : la carte des croyances suit l'histoire et la culture. La conclusion est un peu différente. O-027 vise un Dieu qui voudrait être connu de tous, l'orateur vise le choix libre du croyant, ce qui est dans O-036. Un autre exemple de pays ne rend pas l'argument nouveau."
+   },
+   "sources": [
+    "wiki-religions-pays"
+   ]
+  },
+  {
+   "id": "V-20-a25",
+   "minute": "21:13",
+   "qui": "Absinners",
+   "titre": "Un salut par la foi seule serait injuste",
+   "resume": "Selon le pari, un athée généreux n'irait pas au paradis, alors qu'un croyant criminel, par exemple un prêtre pédophile, garderait ses chances grâce à sa foi. Une telle justice est difficile à défendre, et un Dieu qui l'appliquerait serait un étrange modèle moral.",
+   "sens": "contre",
+   "vise": "Un Dieu juste qui jugerait sur la croyance et non sur la conduite",
+   "source_citee": "aucune",
+   "citation": "c'est une conception de Dieu et de la moralité franchement très bancale",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-028",
+     "O-074",
+     "P-021"
+    ],
+    "note": "Hésitation entre nouveau et présent. Aucune entrée ne compare le bon athée perdu et le mauvais croyant sauvé. O-028 s'en approche, mais parle de ceux qui n'ont jamais entendu le message, et sa réponse (suivre sa conscience peut suffire) couvre seulement la première moitié. La réplique de O-074 touche la seconde : pardonner une faute dont la victime est quelqu'un d'autre. La cible est étroite : l'orateur parle du « pari pris strictement ». Le Catéchisme (§ 1033) dit au contraire qu'on ne peut pas être uni à Dieu en péchant gravement contre son prochain."
+   },
+   "sources": [
+    "S-172"
+   ]
+  },
+  {
+   "id": "V-20-a26",
+   "minute": "21:34",
+   "qui": "Absinners",
+   "titre": "On ne trompe pas un Dieu qui sait tout avec une foi calculée",
+   "resume": "Un Dieu qui sait tout verrait que l'on croit par intérêt. Parier parce que c'est rentable n'est pas croire de tout son cœur. Penser que cela suffirait est naïf, même du point de vue d'un croyant.",
+   "sens": "contre",
+   "vise": "Le pari de Pascal comme moyen d'obtenir le salut",
+   "source_citee": "aucune",
+   "citation": "au mieux une idée naïve",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-021",
+     "O-163"
+    ],
+    "note": "La réponse de P-021 le dit : un Dieu juste pourrait peu goûter une foi intéressée. Il manque ici la réponse de Pascal lui-même, qui ne propose pas de faire semblant pour toujours : voir les faits contrôlés."
+   },
+   "sources": [
+    "pensees-pari"
+   ]
+  },
+  {
+   "id": "V-20-a27",
+   "minute": "21:54",
+   "qui": "Absinners",
+   "titre": "Le pari ne dit rien de l'existence de Dieu",
+   "resume": "Le pari s'occupe de ce que l'on gagne ou perd à croire. Il ne donne aucune raison de penser que Dieu existe. C'est un raisonnement « au cas où », qui s'appuie sur nos peurs.",
+   "sens": "methode",
+   "vise": "La place du pari de Pascal parmi les preuves de Dieu",
+   "source_citee": "aucune",
+   "citation": "un raisonnement au cas où",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-021",
+     "O-160"
+    ],
+    "note": "P-021 le précise dès sa cible : ce n'est pas une preuve de l'existence de Dieu. Pascal serait d'accord, car il part de l'idée que la raison ne peut pas trancher. L'orateur a raison de le mettre à part (23:10) : le pari n'est pas un argument bouche-trou."
+   },
+   "sources": [
+    "S-317"
+   ]
+  },
+  {
+   "id": "V-20-a28",
+   "minute": "23:51",
+   "qui": "Absinners",
+   "titre": "Dire « on ne sait pas » laisse chercher, répondre « Dieu » ferme la question",
+   "resume": "Tous ces arguments vivent dans les zones que l'on connaît mal, et chaque découverte ouvre de nouvelles questions. Admettre son ignorance garde toutes les pistes ouvertes. Le croyant, lui, tient déjà la réponse aux plus grandes questions : pourquoi nous sommes là, ce qu'il y a après la mort.",
+   "sens": "contre",
+   "vise": "Dieu comme réponse finale aux grandes questions",
+   "source_citee": "une citation finale sur l'illusion de la connaissance, sans auteur nommé",
+   "citation": "le fait d'admettre son ignorance permet l'ouverture aux possibilités",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-077",
+     "O-076",
+     "O-168"
+    ],
+    "note": "Hésitation entre présent et nouveau. O-077 dit que l'ignorance n'est pas une preuve, pas que la réponse « Dieu » arrête la recherche. O-168 parle de conflits entre l'Église et des savants, pas de cet effet sur l'esprit. L'argument juge une attitude, pas l'existence de Dieu. L'orateur l'affaiblit lui-même : il admet qu'un croyant peut continuer à faire des découvertes."
+   },
+   "sources": []
+  }
+ ],
+ "faits": [
+  {
+   "minute": "3:04",
+   "qui": "Absinners",
+   "affirmation": "On ne sait pas quelles constantes permettent la vie, et aucune donnée ne montre que les nôtres sont les seules favorables.",
+   "constat": "imprecis",
+   "explication": "Deux idées sont mêlées. La première est exacte : personne n'a de probabilité établie pour les constantes, et la Stanford Encyclopedia présente cette difficulté comme une objection sérieuse. La seconde est trop forte : des physiciens calculent ce qui se passerait avec d'autres valeurs. Luke Barnes conclut que la zone favorable est petite, Fred Adams qu'elle est assez large. Les deux disent que d'autres valeurs que les nôtres conviendraient, donc l'orateur a raison sur ce point précis.",
+   "sources": [
+    "S-028",
+    "S-049",
+    "S-541"
+   ]
+  },
+  {
+   "minute": "6:27",
+   "qui": "Absinners",
+   "affirmation": "La Terre a connu cinq grandes extinctions massives, et 90 à 99 % des espèces ayant existé ont disparu.",
+   "constat": "exact",
+   "explication": "National Geographic donne plus de 99 % et cinq crises. Une précision utile : ces cinq crises tiennent dans les 500 derniers millions d'années, parce que les traces plus anciennes sont très mal connues, et non dans les 4,5 milliards d'années de la Terre.",
+   "sources": [
+    "natgeo-extinctions",
+    "owid-extinctions"
+   ]
+  },
+  {
+   "minute": "8:52",
+   "qui": "Absinners",
+   "affirmation": "Les innombrables dieux tenus aujourd'hui pour des mythes étaient eux aussi des êtres nécessaires.",
+   "constat": "faux",
+   "explication": "C'est faux pour les dieux grecs, l'exemple le plus connu. Dans la Théogonie d'Hésiode, Cronos naît de la Terre et du Ciel, puis Zeus naît de Rhéa et de Cronos. Un être qui naît et qui remplace son père n'est pas un être qui ne peut pas ne pas exister. L'argument de l'orateur contre l'argument ontologique perd donc cet appui, mais pas l'argument retourné de V-20-a13. Toutes les religions anciennes n'ont pas été contrôlées.",
+   "sources": [
+    "hesiode-theogonie"
+   ]
+  },
+  {
+   "minute": "11:15",
+   "qui": "Étienne Klein, cité dans un extrait",
+   "affirmation": "La science n'a prouvé ni que l'univers a une origine, ni qu'il n'en a pas : la question reste ouverte.",
+   "constat": "exact",
+   "explication": "La position est bien celle de Klein : dans un entretien de 2018 pour Futura, le Big Bang ne peut pas être défini comme l'instant zéro, faute de savoir ce qui l'a précédé. Elle s'accorde avec un article de 2022 qui juge ouverte la portée du théorème de Borde, Guth et Vilenkin. La phrase exacte n'a pas été retrouvée par écrit ; elle vient d'une conférence filmée.",
+   "sources": [
+    "futura-klein",
+    "S-240"
+   ]
+  },
+  {
+   "minute": "16:10",
+   "qui": "Absinners",
+   "affirmation": "Selon des biologistes, qui s'appuient sur des recherches de terrain, l'évolution rend compte d'une partie au moins de la moralité.",
+   "constat": "exact",
+   "explication": "La Stanford Encyclopedia décrit ces travaux, dont des études sur les primates, et parle de sentiments que nous partageons avec eux. Elle ajoute une limite qui compte pour l'argument : expliquer d'où viennent nos jugements moraux n'est pas dire s'ils sont justes. Elle note aussi que le jugement moral réfléchi pourrait demander une autre explication que l'évolution.",
+   "sources": [
+    "sep-morale-evolution"
+   ]
+  },
+  {
+   "minute": "18:31",
+   "qui": "Absinners",
+   "affirmation": "Dans son calcul, Pascal ignore volontairement les autres religions, car pour lui seul le christianisme était vrai.",
+   "constat": "imprecis",
+   "explication": "Le fragment du pari ne parle en effet que de Dieu ou rien. Mais Pascal n'ignore pas les autres religions : les Pensées consacrent des fragments à Mahomet et aux livres de Chine, pour les écarter. Il pensait donc devoir donner des raisons à part. Ses raisons sont discutables, et le calcul seul reste ouvert à l'objection.",
+   "sources": [
+    "pensees-pari",
+    "pensees-autres-religions"
+   ]
+  },
+  {
+   "minute": "19:12",
+   "qui": "Absinners",
+   "affirmation": "La sourate 5, verset 17, montre le sort réservé aux autres religions, comparable à l'enfer chrétien.",
+   "constat": "imprecis",
+   "explication": "Le verset 17 déclare mécréants ceux qui disent que Dieu est le Messie, fils de Marie. Il ne parle ni d'enfer ni de châtiment, et il vise une doctrine chrétienne, pas toutes les religions. L'idée de l'orateur se trouve plus loin, au verset 72 : le paradis interdit et le Feu pour qui associe un autre à Dieu. La référence est donc décalée, l'idée existe bien.",
+   "sources": [
+    "coran-5"
+   ]
+  },
+  {
+   "minute": "20:53",
+   "qui": "Absinners",
+   "affirmation": "Le Brésil et le Rwanda sont massivement chrétiens, le Pakistan massivement musulman.",
+   "constat": "exact",
+   "explication": "Pakistan : 96,35 % de musulmans au recensement de 2023. Rwanda : christianisme largement majoritaire, environ 3 % sans religion et 2 % de musulmans. Brésil : christianisme majoritaire. Chiffres lus sur Wikipédia, faute d'accès aux pages officielles.",
+   "sources": [
+    "wiki-religions-pays"
+   ]
+  },
+  {
+   "minute": "21:34",
+   "qui": "Absinners",
+   "affirmation": "Le pari suppose que l'on peut berner Dieu avec une foi de pur calcul.",
+   "constat": "imprecis",
+   "explication": "Pascal prévoit l'objection. À celui qui dit ne pas pouvoir croire, il conseille de vivre comme les croyants, avec l'eau bénite et les messes, jusqu'à ce que la foi vienne et que les passions diminuent. Le calcul sert à se mettre en chemin, pas à remplacer la foi. On peut trouver ce moyen douteux, mais ce n'est pas une ruse envers Dieu.",
+   "sources": [
+    "pensees-pari"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "0:40",
+   "lu": "l'argument théologique ou encore du réglage fin",
+   "probable": "l'argument téléologique (du but), aussi à 5:45 et 23:10",
+   "effet": "nom de l'argument de V-20-a01 à a05 ; sans effet, la suite le confirme"
+  },
+  {
+   "minute": "2:23",
+   "lu": "la vie a des chances même un film de se produire",
+   "probable": "même infimes",
+   "effet": "V-20-a01, sens inchangé"
+  },
+  {
+   "minute": "4:53",
+   "lu": "et bien avril vous annoncer que",
+   "probable": "navré de vous annoncer que",
+   "effet": "V-20-a03, sens clair"
+  },
+  {
+   "minute": "5:45",
+   "lu": "l'argument théologique est un argumentiste",
+   "probable": "est un argument déiste",
+   "effet": "V-20-a04 en dépend ; le mot « déiste » revient à 9:12 et 10:33"
+  },
+  {
+   "minute": "7:08",
+   "lu": "l'argument anthologique",
+   "probable": "l'argument ontologique",
+   "effet": "sans effet, le titre du chapitre le confirme"
+  },
+  {
+   "minute": "8:52",
+   "lu": "des mythes et des bizarres étaient eux aussi",
+   "probable": "des mythes bizarres étaient eux aussi",
+   "effet": "V-20-a10 et un fait contrôlé en dépendent ; le sens est clair"
+  },
+  {
+   "minute": "14:26",
+   "lu": "qui ne peuvent pas justifier pourquoi elles sont morts",
+   "probable": "pourquoi ils sont moraux",
+   "effet": "exposé de l'argument moral, sans effet"
+  },
+  {
+   "minute": "15:09",
+   "lu": "garde directement implique dans ces que si Dieu existe",
+   "probable": "l'argument implique que, si Dieu existe,",
+   "effet": "V-20-a18, début de phrase perdu ; la suite suffit"
+  },
+  {
+   "minute": "16:30",
+   "lu": "le principe de la carotte et de l'âne",
+   "probable": "la carotte et le bâton, ou la carotte et l'âne",
+   "effet": "V-20-a20, sens inchangé"
+  },
+  {
+   "minute": "17:31",
+   "lu": "la ténéchappe pas à se constate",
+   "probable": "l'athée n'échappe pas à ce constat",
+   "effet": "V-20-a20 : l'orateur applique la critique aux athées aussi"
+  },
+  {
+   "minute": "23:31",
+   "lu": "la prédisposition à être cru de Dieu",
+   "probable": "incertain, peut-être « la prétention à l'existence de Dieu »",
+   "effet": "V-20-a27, sens déduit de la phrase voisine"
+  },
+  {
+   "minute": "23:51",
+   "lu": "là où les séismes ferme",
+   "probable": "là où le théisme ferme",
+   "effet": "V-20-a28 en dépend ; l'opposition avec « ouverture » le confirme"
+  }
+ ],
+ "limites": "Six passages, surtout des extraits montrés par l'orateur, n'ont pas de sous-titres : 0:58 à 1:22, 3:23 à 4:08, 4:58 à 5:46, 11:42 à 12:01, 12:24 à 12:41 et 22:07 à 23:11. Trois d'entre eux portent une partie du raisonnement (a02, a03, a15) : pour a03, la raison n'est donc connue que par une source extérieure, et non par la vidéo. La description renvoie à des vidéos d'autres chaînes, qui n'ont pas été lues ; une bonne part des arguments en vient, et la vidéo ne compte pas comme une source indépendante pour ceux-là. L'orateur ne conclut pas que Dieu n'existe pas, mais que ces cinq arguments ne le prouvent pas ; il est classé critique parce que toutes ses raisons vont dans ce sens. N'ont pas été comptés comme arguments : les moqueries, et la remarque que les croyants jugent leur religion meilleure sans dire pourquoi. Non contrôlés : la phrase attribuée à Gérald Bronner, les enfers chinois et mongol cités à 19:33, l'auteur de la citation finale.",
+ "sources": [
+  {
+   "cle": "natgeo-extinctions",
+   "reference": "M. Greshko, « Extinctions de masse : comment la quasi-totalité des espèces a été décimée 5 fois », National Geographic France",
+   "domaine": "biologie",
+   "statut": "verifie",
+   "url": "https://www.nationalgeographic.fr/sciences/extinctions-de-masse-comment-la-quasi-totalite-des-especes-ete-decimee-5-fois",
+   "controle": "2026-12-28, CLAUDE, début de l'article lu : plus de 99 % des organismes ayant vécu sont éteints, cinq crises en 500 millions d'années. Article cité par l'orateur (T-10, V-20)"
+  },
+  {
+   "cle": "owid-extinctions",
+   "reference": "H. Ritchie, « There have been five mass extinctions in Earth's history », Our World in Data, 30 novembre 2022",
+   "domaine": "biologie",
+   "statut": "verifie",
+   "url": "https://ourworldindata.org/mass-extinctions",
+   "controle": "2026-12-28, CLAUDE, page lue : cinq crises depuis environ 500 millions d'années, dates, et très faible connaissance des périodes plus anciennes (T-10, V-20)"
+  },
+  {
+   "cle": "hesiode-theogonie",
+   "reference": "Hésiode, Théogonie, vers 126-146 et 453-491, trad. anglaise H. G. Evelyn-White, Project Gutenberg",
+   "domaine": "histoire des religions",
+   "statut": "verifie",
+   "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+   "controle": "2026-12-28, CLAUDE, passages lus : Cronos né de la Terre et du Ciel, Zeus né de Rhéa et de Cronos (T-10, V-20)"
+  },
+  {
+   "cle": "futura-klein",
+   "reference": "J. Sare, « Interview : l'univers a-t-il connu un instant zéro ? », Futura, 11 septembre 2018, sur Étienne Klein",
+   "domaine": "cosmologie",
+   "statut": "verifie",
+   "url": "https://www.futura-sciences.com/sciences/actualites/temps-interview-univers-t-il-connu-instant-zero-91080/",
+   "controle": "2026-12-28, CLAUDE, article lu, vidéo non regardée : la science ne sait pas si le Big Bang est précédé du néant, il ne peut donc pas être défini comme l'instant zéro (T-10, V-20)"
+  },
+  {
+   "cle": "sep-morale-evolution",
+   "reference": "« Morality and Evolutionary Biology », Stanford Encyclopedia of Philosophy",
+   "domaine": "philosophie",
+   "statut": "verifie",
+   "url": "https://plato.stanford.edu/entries/morality-biology/",
+   "controle": "2026-12-28, CLAUDE, passages des sections 1 et 2 lus : sens empirique et sens normatif du mot « morale », études sur les primates, limite de l'explication pour le jugement réfléchi (T-10, V-20)"
+  },
+  {
+   "cle": "coran-5",
+   "reference": "Coran 5.17 et 5.72, texte arabe (corpus C-06) et traduction de M. Hamidullah, API alquran.cloud",
+   "domaine": "texte religieux",
+   "statut": "verifie",
+   "url": "https://api.alquran.cloud/v1/ayah/5:17/fr.hamidullah",
+   "controle": "2026-12-28, CLAUDE, versets 17 et 72 lus en arabe et en français : pas de châtiment au verset 17, le Feu au verset 72 (T-10, V-20)"
+  },
+  {
+   "cle": "wiki-religions-pays",
+   "reference": "Wikipédia en anglais, « Religion in Pakistan », « Religion in Rwanda » et « Religion in Brazil »",
+   "domaine": "sociologie",
+   "statut": "verifie",
+   "url": "https://en.wikipedia.org/wiki/Religion_in_Pakistan",
+   "controle": "2026-12-28, CLAUDE, introductions des trois articles lues ; source secondaire, les pages officielles étaient fermées aux robots (T-10, V-20)"
+  },
+  {
+   "cle": "pensees-pari",
+   "reference": "B. Pascal, Pensées, « Infini rien », transcription modernisée, site penseesdepascal.fr (D. Descotes, G. Proust)",
+   "domaine": "philosophie",
+   "statut": "verifie",
+   "url": "http://www.penseesdepascal.fr/II/II1-moderne.php",
+   "controle": "2026-12-28, CLAUDE, fragment du pari lu : « si vous gagnez, vous gagnez tout », conseil de faire comme les croyants, eau bénite et messes (T-10, V-20)"
+  },
+  {
+   "cle": "pensees-autres-religions",
+   "reference": "B. Pascal, Pensées, trad. anglaise W. F. Trotter, fragments 592 à 600 (numérotation Brunschvicg), Project Gutenberg",
+   "domaine": "philosophie",
+   "statut": "verifie",
+   "url": "https://www.gutenberg.org/cache/epub/18269/pg18269.txt",
+   "controle": "2026-12-28, CLAUDE, fragments sur Mahomet et sur l'histoire de la Chine parcourus : Pascal compare et écarte d'autres religions (T-10, V-20)"
+  }
+ ]
+}

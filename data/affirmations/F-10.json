@@ -1,0 +1,287 @@
+{
+ "id": "F-10",
+ "affirmation": "Des corps de saints ou de maîtres ne se décomposent pas",
+ "traditions": "Christianisme catholique (Europe) ; bouddhisme (Bouriatie, Japon)",
+ "entrees": [
+  "P-045",
+  "O-147",
+  "O-032",
+  "O-153"
+ ],
+ "videos": [
+  "V-03-a23",
+  "V-03-a11"
+ ],
+ "resume": "Des corps ont été retrouvés entiers des dizaines d'années après la mort, chez des catholiques comme chez des bouddhistes. Deux dossiers séparés le montrent avec des médecins : Bernadette Soubirous en France, le lama Itigilov en Sibérie. Mais « ne se décomposent pas » est trop fort. Les médecins de Nevers parlent d'un corps momifié, avec de la moisissure et de la peau disparue par endroits ; le visage montré au public est un masque de cire. Le corps d'Itigilov était dans du sel. Des momies de saints italiens et de moines japonais ont été préparées par des humains. Les mêmes questions valent partout : qui a vu, quand, le corps a-t-il été traité, et combien d'autres corps ont pourri normalement ?",
+ "chaine": [
+  {
+   "source": "Docteurs Jourdan et David, première exhumation de Bernadette Soubirous, à Nevers",
+   "date": "22 septembre 1909, trente ans après la mort",
+   "genre": "enquete",
+   "tire_de": "observation propre, sous serment",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Pas d'odeur, corps entier, raide et desséché, mains bien conservées, ventre creusé, nez déjà rétréci. Le corps noircit en quelques heures à l'air. Les sœurs le lavent avant de le remettre au cercueil.",
+   "sources": [
+    "ravier"
+   ]
+  },
+  {
+   "source": "Docteurs Talon et Comte, deuxième et troisième exhumations",
+   "date": "3 avril 1919 et 18 avril 1925",
+   "genre": "enquete",
+   "tire_de": "observation propre, rapports écrits séparément",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Le corps est « pratiquement momifié », couvert de moisissures et de sels, la peau a disparu par endroits. En 1925, Comte trouve le foie presque souple et juge que cela ne lui semble pas naturel. Il prélève des reliques.",
+   "sources": [
+    "ravier"
+   ]
+  },
+  {
+   "source": "André Ravier, jésuite, « Le corps de sainte Bernadette »",
+   "date": "XXe siècle",
+   "genre": "synthese",
+   "tire_de": "archives du couvent de Nevers",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "Il publie les rapports et dit clairement que ce n'est pas un miracle au sens strict. Il précise que visage et mains sont couverts d'une fine cire, faite par la maison Pierre Imans, pour cacher les yeux creux et la peau noircie.",
+   "sources": [
+    "ravier"
+   ]
+  },
+  {
+   "source": "Joan Carroll Cruz, « The Incorruptibles », 102 saints",
+   "date": "1977",
+   "genre": "synthese",
+   "tire_de": "courrier avec les sanctuaires qui gardent les corps",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "C'est la liste que presque tout le monde recopie. Elle repose sur les réponses des sanctuaires, pas sur des examens. Elle signale déjà de fausses rumeurs et des figures de cire prises pour des corps.",
+   "sources": [
+    "ewtn-incorruptibles"
+   ]
+  },
+  {
+   "source": "Ezio Fulcheri, médecin légiste des corps de saints, inventaire des momies italiennes",
+   "date": "2013",
+   "genre": "etude",
+   "tire_de": "examens propres de corps, archives",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Sur 42 corps momifiés, 9 ont été embaumés de façon certaine, dont Marguerite de Cortone, incisée et recousue. Pour les 33 autres, il pense surtout à un séchage naturel. Il refuse le mot « incorruptible ».",
+   "sources": [
+    "fulcheri"
+   ]
+  },
+  {
+   "source": "Moines et fidèles de Bouriatie, premières ouvertures du cercueil d'Itigilov",
+   "date": "années 1950 et 1973",
+   "genre": "recit_rapporte",
+   "tire_de": "récits oraux, écrits après 2002",
+   "niveau": "origine_inconnue",
+   "camp": "favorable",
+   "dit": "Le corps, enterré en 1927, aurait été trouvé intact deux fois et enterré de nouveau. Aucun document d'époque n'est cité. Les récits se contredisent sur le sel : mis dès 1927 pour l'un, ajouté plus tard pour l'autre.",
+   "sources": [
+    "nyt-lama",
+    "gw2ru",
+    "techinsider"
+   ]
+  },
+  {
+   "source": "Médecins légistes présents à l'exhumation d'Itigilov, procès-verbal cité par la presse russe",
+   "date": "septembre 2002",
+   "genre": "enquete",
+   "tire_de": "observation propre",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Corps assis, sans signe de pourriture, sans odeur, tissus élastiques, articulations mobiles, 75 ans après la mort. Le texte complet n'est pas publié. Il y avait du sel dans la caisse.",
+   "sources": [
+    "aif-legistes",
+    "nyt-lama"
+   ]
+  },
+  {
+   "source": "Viktor Zviaguine, chef de service au centre russe de médecine légale",
+   "date": "2002 à 2005",
+   "genre": "etude",
+   "tire_de": "observation du corps et analyse de cheveux, de peau et d'ongles",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Pas de trace d'ouverture ni d'embaumement. Les protéines auraient gardé des traits de tissu vivant. Résultats donnés à la presse ; aucune publication scientifique trouvée. L'examen complet n'a pas pu être fait.",
+   "sources": [
+    "aif-legistes",
+    "rg-2004",
+    "techinsider"
+   ]
+  },
+  {
+   "source": "Galina Erchova, historienne, hypothèse du brome",
+   "date": "2004 et après",
+   "genre": "etude",
+   "tire_de": "mêmes prélèvements",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "Du brome quarante fois plus haut que la normale. Elle suppose un régime de légumineuses puis une méditation profonde. L'idée n'est pas démontrée, et elle n'explique pas la conservation après la mort.",
+   "sources": [
+    "aif-legistes",
+    "techinsider"
+   ]
+  },
+  {
+   "source": "Vladislav Kozeltsev, laboratoire qui conserve le corps de Lénine",
+   "date": "1er octobre 2002",
+   "genre": "presse",
+   "tire_de": "avis à distance, sans examen",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Le sel a pu ralentir la décomposition mais ne suffit pas. Il parle du sol, de la caisse, d'un gène, ou d'un embaumement secret. Aucune de ces idées n'a été vérifiée sur le corps.",
+   "sources": [
+    "nyt-lama"
+   ]
+  },
+  {
+   "source": "Temples du nord du Japon, récits de moines enterrés vivants pour devenir des momies",
+   "date": "époque d'Edo, 1603-1868",
+   "genre": "recit_rapporte",
+   "tire_de": "traditions orales et écrites des temples",
+   "niveau": "origine_inconnue",
+   "camp": "favorable",
+   "dit": "On compte 18 de ces corps au Japon. Le récit dit que le moine se dessèche lui-même par le jeûne, puis meurt sous terre. Selon un spécialiste, cet enterrement vivant tient plus de la légende que du fait établi.",
+   "sources": [
+    "nippon"
+   ]
+  },
+  {
+   "source": "École de médecine de l'université de Niigata, étude des moines momifiés",
+   "date": "années 1960",
+   "genre": "etude",
+   "tire_de": "examen de corps",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "La momification a été faite par des humains après la mort. Le climat chaud et humide du Japon ne sèche pas un corps enterré, et des tombes de pierre fouillées ont donné des os, pas des momies.",
+   "sources": [
+    "nippon"
+   ]
+  }
+ ],
+ "origines_independantes": 2,
+ "etabli": "Des corps se sont conservés longtemps, dans deux religions qui ne disent pas la même chose de Dieu : le bouddhisme n'attribue pas ce fait à un dieu créateur. Bernadette n'a pas été embaumée selon les rapports, mais son corps est une momie, abîmée, avec un masque de cire. Itigilov n'avait pas de trace visible d'embaumement en 2002, mais il était dans du sel. Un corps peut se momifier sans aucune aide, dans certains lieux. Plusieurs saints et les moines japonais étudiés ont été traités par des humains.",
+ "non_etabli": "Que ces corps ne se décomposent pas : ils changent, et on les protège avec soin. Qu'un seul soit resté comme vivant sous contrôle indépendant. Que la sainteté en soit la cause : personne n'a compté les saints dont il ne reste que des os, ni les inconnus retrouvés momifiés. Que le corps de Bouriatie soit bien celui d'Itigilov : un journal russe dit qu'aucun test ADN n'a été fait. L'état actuel de ce corps, que les moines ne laissent plus examiner depuis 2005.",
+ "explications": [
+  {
+   "explication": "Un séchage naturel du corps",
+   "appui": "Bien connu en médecine, avec une tombe close, fraîche et sèche. Fulcheri le pense pour la plupart des saints italiens. Les médecins de Bernadette emploient le mot « momifié ».",
+   "limite": "Pour Bernadette, le caveau était humide, l'habit mouillé et le chapelet rouillé : l'explication est la bonne famille de causes, mais personne n'a montré pourquoi ici. Les tissus souples d'Itigilov ne ressemblent pas à une momie sèche ordinaire.",
+   "sources": [
+    "fulcheri",
+    "ravier",
+    "aif-legistes"
+   ]
+  },
+  {
+   "explication": "Une aide humaine, oubliée ou cachée",
+   "appui": "Prouvée pour neuf saints italiens et pour les moines japonais étudiés. Le sel conserve, et il y en avait autour d'Itigilov.",
+   "limite": "Pour Bernadette, rien ne l'indique. Pour Itigilov, le légiste n'a pas vu d'ouverture du corps, et un spécialiste juge le sel insuffisant. L'embaumement secret reste une hypothèse.",
+   "sources": [
+    "fulcheri",
+    "nippon",
+    "nyt-lama",
+    "techinsider"
+   ]
+  },
+  {
+   "explication": "Une aide de présentation prise pour un prodige",
+   "appui": "Masque de cire à Nevers. En 2020, l'évêque d'Assise a dû rappeler que le corps de Carlo Acutis avait changé normalement et que son visage était en silicone.",
+   "limite": "Cela explique l'impression des visiteurs, pas les constats des médecins de 1909 ou de 2002.",
+   "sources": [
+    "ravier",
+    "ewtn-incorruptibles"
+   ]
+  },
+  {
+   "explication": "Un signe de sainteté, ou l'effet de la méditation",
+   "appui": "Conservation parfois étonnante même pour les médecins présents, chez des personnes tenues pour saintes.",
+   "limite": "Les deux religions donnent des causes différentes au même constat : le constat ne les départage donc pas. Des corps sans aucune réputation de sainteté se momifient aussi. L'auteur jésuite de Nevers ne parle pas de miracle.",
+   "sources": [
+    "ravier",
+    "nyt-lama",
+    "fulcheri"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "cle": "ravier",
+   "reference": "A. Ravier, « The Body of St. Bernadette of Lourdes », traduction anglaise, EWTN",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://www.ewtn.com/catholicism/library/body-of-st-bernadette-of-lourdes-5236",
+   "controle": "2026-12-28, CLAUDE, texte lu en grande partie : extraits des rapports de 1909, 1919 et 1925, cire de Pierre Imans, « not a miracle in the strictest sense » ; auteur jésuite, archives de Nevers (T-10, F-10)"
+  },
+  {
+   "cle": "ewtn-incorruptibles",
+   "reference": "H. Brockhaus, « What does it mean if a saint's body is incorrupt? », EWTN News, 2 octobre 2020",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://www.ewtnnews.com/world/europe/carlo-acutis-raises-question-what-does-it-mean-if-a-saints-body-is-incorrupt",
+   "controle": "2026-12-28, CLAUDE, article lu en partie (presse catholique) : démenti sur Carlo Acutis, visage en silicone, 102 noms chez J. C. Cruz, règle de Lambertini (T-10, F-10)"
+  },
+  {
+   "cle": "fulcheri",
+   "reference": "E. Fulcheri, « Ricognizioni canoniche ed indagini scientifiche sulle mummie dei santi », Medicina nei Secoli 25(1), 2013, p. 139-166",
+   "domaine": "médecine",
+   "statut": "verifie",
+   "url": "https://rosa.uniroma1.it/rosa01/medicina_nei_secoli/article/download/300/284",
+   "controle": "2026-12-28, CLAUDE, passages et tableau 1 lus en italien : 42 corps momifiés, 9 embaumements certains, critique du mot incorruptible (T-10, F-10)"
+  },
+  {
+   "cle": "nyt-lama",
+   "reference": "S. L. Myers, « Ivolginsk Journal: A Russian Lama... », The New York Times, 1er octobre 2002, copie du Kenyon College",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://www2.kenyon.edu/Depts/Religion/Fac/Adler/Reln260/Russian%20lama.htm",
+   "controle": "2026-12-28, CLAUDE, article lu : deux légistes le 11 septembre 2002, sel ajouté au deuxième enterrement, avis de V. Kozeltsev ; titre connu seulement par le début de son adresse (T-10, F-10)"
+  },
+  {
+   "cle": "gw2ru",
+   "reference": "« Can a Buddhist monk dead for almost a century still be alive? », Gateway to Russia",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://www.gw2ru.com/science-and-tech/3262-buddhist-monk-dead-alive",
+   "controle": "2026-12-28, CLAUDE, article lu en partie : ouvertures après 28 ans et en 1973, sel mis dès la mort, plus d'examen depuis 2005 ; média russe, ton favorable (T-10, F-10)"
+  },
+  {
+   "cle": "techinsider",
+   "reference": "Article sur Hambo Lama Itigilov, TechInsider (ancien Popular Mechanics Russie)",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://www.techinsider.ru/popmem/1618617-govoryat-chto-mertvye-ne-poteyut-pochemu-hambo-lama-kotoryi-umer-v-1927-godu-vyglyadit-luchshe-chem-mnogie-iz-nas-po-utram/",
+   "controle": "2026-12-28, CLAUDE, article russe lu en partie : ouvertures de 1955 et 1973, citation de Zviaguine sur la peau, les tissus et l'absence d'ouverture (T-10, F-10)"
+  },
+  {
+   "cle": "aif-legistes",
+   "reference": "Article sur les analyses du corps d'Itigilov, Argumenty i Fakty, no 45801",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://aif.ru/society/45801",
+   "controle": "2026-12-28, CLAUDE, article russe lu en partie : extrait du procès-verbal, brome, test ADN non fait, examens complets impossibles ; presse grand public (T-10, F-10)"
+  },
+  {
+   "cle": "rg-2004",
+   "reference": "E. Novosselova, article sur le lama Itigilov, Rossiïskaïa Gazeta, 2 décembre 2004",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://rg.ru/2004/12/02/lama.html",
+   "controle": "2026-12-28, CLAUDE, article russe lu en entier : groupe dirigé par Zviaguine, aucun embaumement trouvé, nouvelle expertise annoncée sous deux mois (T-10, F-10)"
+  },
+  {
+   "cle": "nippon",
+   "reference": "Iwahana Michiaki, « Sokushinbutsu: Japan's Buddhist Mummies », Nippon.com",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://nippon.com/en/japan-topics/g02008",
+   "controle": "2026-12-28, CLAUDE, article lu en entier (spécialiste des croyances populaires) : 18 corps, étude de Niigata des années 1960, enterrement vivant jugé légendaire ; étude d'origine non ouverte (T-10, F-10)"
+  }
+ ]
+}

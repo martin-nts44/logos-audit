@@ -1,0 +1,334 @@
+{
+ "id": "F-03",
+ "affirmation": "Jésus a existé et a été crucifié sous Ponce Pilate",
+ "traditions": "Christianisme ; judaïsme rabbinique ; islam (nie la crucifixion) ; thèse mythiste ; historiens non croyants",
+ "entrees": [
+  "O-126",
+  "O-128",
+  "O-129",
+  "O-131",
+  "P-033",
+  "P-047"
+ ],
+ "videos": [
+  "V-09-a67",
+  "V-09-a68",
+  "V-09-a69",
+  "V-09-a71"
+ ],
+ "resume": "Deux origines séparées parlent de Jésus comme d'un homme réel : Paul, qui a rencontré son frère Jacques et son disciple Pierre une quinzaine d'années avant d'écrire ses lettres, et Josèphe, qui vivait à Jérusalem quand ce même Jacques fut tué. Paul atteste clairement la mise en croix. Le nom de Pilate vient surtout des Évangiles ; Tacite et le second passage de Josèphe le donnent aussi, mais on ne peut pas montrer qu'ils le tiennent d'ailleurs que des chrétiens. Aucune des deux origines sûres ne donne donc à elle seule toute la phrase dans un texte non discuté. On entend souvent que Tacite a lu les archives romaines : il ne le dit pas, et il appelle Pilate « procurateur » alors que l'inscription de Césarée dit « préfet ». Règle de lecture : une source qui contredit la phrase, ou qui parle d'un fait voisin, est notée « partiel » et ne compte pas.",
+ "chaine": [
+  {
+   "source": "Paul, lettres : 1 Corinthiens, Galates, 1 Thessaloniciens",
+   "date": "vers 50-55",
+   "genre": "temoignage_direct",
+   "tire_de": "Lui-même pour la rencontre de Pierre et de Jacques, « le frère du Seigneur » ; les premiers croyants pour la mort de Jésus",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Jésus est mort, a été enseveli, et sa croix est au centre de sa prédication. Paul avait d'abord persécuté le groupe, il en connaissait donc aussi les adversaires. Il ne nomme pas Pilate dans ces lettres. La mention de Pilate en 1 Timothée 6.13 est dans une lettre dont l'auteur est discuté.",
+   "sources": [
+    "paul-lettres",
+    "date-1co",
+    "S-287"
+   ]
+  },
+  {
+   "source": "Évangile de Marc 15",
+   "date": "vers 65-80",
+   "genre": "recit_rapporte",
+   "tire_de": "Tradition chrétienne plus ancienne, dont les témoins ne sont pas nommés",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Plus ancien récit conservé du procès. Pilate livre Jésus « pour être crucifié ». Le texte ne dépend pas des lettres de Paul de façon visible, mais il vient du même milieu.",
+   "sources": [
+    "passion-lsg",
+    "date-marc"
+   ]
+  },
+  {
+   "source": "Évangiles de Matthieu et de Luc",
+   "date": "fin du Ier siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Marc, pour l'essentiel du récit de la mort",
+   "niveau": "repetition",
+   "camp": "favorable",
+   "dit": "Même procès devant Pilate et même croix. Quelques détails propres, mais ils ne forment pas un nouveau témoin du fait principal.",
+   "sources": [
+    "S-287"
+   ]
+  },
+  {
+   "source": "Évangile de Jean 19",
+   "date": "fin du Ier siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Discuté : Marc, une tradition commune, ou une tradition propre",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Pilate livre Jésus « pour être crucifié », avec d'autres détails que Marc. Les spécialistes ne s'accordent pas sur le lien entre Jean et les trois autres Évangiles ; le niveau prudent est retenu.",
+   "sources": [
+    "passion-lsg",
+    "jean-synoptiques"
+   ]
+  },
+  {
+   "source": "Flavius Josèphe, Antiquités juives 20.200 (20.9.1)",
+   "date": "vers 93-94",
+   "genre": "recit_rapporte",
+   "tire_de": "Connaissance probable du milieu : prêtre de Jérusalem, il avait environ 25 ans quand Jacques fut tué en 62",
+   "niveau": "independant",
+   "camp": "neutre",
+   "dit": "Le grand prêtre Ananus fait juger Jacques, « the brother of Jesus who was called Christ ». Phrase brève et neutre. Elle atteste l'existence de Jésus, pas sa croix. Une minorité d'auteurs y soupçonne un ajout.",
+   "sources": [
+    "S-286",
+    "josephe-vie",
+    "S-288"
+   ]
+  },
+  {
+   "source": "Flavius Josèphe, Antiquités juives 18.63-64",
+   "date": "vers 93-94, texte retouché ensuite",
+   "genre": "recit_rapporte",
+   "tire_de": "Inconnu ; même auteur que la ligne précédente, donc jamais compté deux fois",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "Pilate condamne Jésus à la croix. Des phrases comme « He was [the] Christ » ne peuvent guère être d'un Juif resté juif. La plupart des chercheurs pensent à un texte vrai puis retouché ; d'autres à une création chrétienne ; T. C. Schmidt défend presque tout.",
+   "sources": [
+    "S-286",
+    "S-041",
+    "S-114",
+    "S-115"
+   ]
+  },
+  {
+   "source": "Tacite, Annales 15.44",
+   "date": "vers 116",
+   "genre": "recit_rapporte",
+   "tire_de": "Non nommé ; archives, Josèphe ou propos de chrétiens sont possibles, rien ne tranche",
+   "niveau": "origine_inconnue",
+   "camp": "critique",
+   "dit": "Le Christ fut mis à mort sous Tibère, « by sentence of the procurator Pontius Pilatus ». L'auteur méprise les chrétiens, il n'invente donc pas pour les aider. Mais il peut répéter ce que l'on disait d'eux à Rome.",
+   "sources": [
+    "S-285",
+    "S-096"
+   ]
+  },
+  {
+   "source": "Lucien de Samosate, La mort de Pérégrinus 11-13",
+   "date": "après 165",
+   "genre": "recit_rapporte",
+   "tire_de": "Les chrétiens de son temps, dont il se moque",
+   "niveau": "repetition",
+   "camp": "critique",
+   "dit": "Il parle de l'homme crucifié en Palestine, que les chrétiens adorent encore. Un adversaire qui ne doute pas du fait, mais qui l'apprend par eux.",
+   "sources": [
+    "lucien-peregrinus"
+   ]
+  },
+  {
+   "source": "Lettre de Mara bar Sérapion",
+   "date": "entre 73 et le IVe siècle, très discuté",
+   "genre": "recit_rapporte",
+   "tire_de": "Inconnu, peut-être des chrétiens",
+   "niveau": "origine_inconnue",
+   "camp": "neutre",
+   "dit": "Elle parle du meurtre par les Juifs de « leur roi sage ». Ni Jésus, ni la croix, ni Pilate ne sont nommés. Certains y voient un exercice d'école ou un écrit chrétien.",
+   "sources": [
+    "mara-texte",
+    "mara-gedsh"
+   ]
+  },
+  {
+   "source": "Talmud de Babylone, Sanhédrin 43a",
+   "date": "mis en forme vers le Ve-VIe siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Inconnu ; peut-être une réponse aux récits chrétiens",
+   "niveau": "origine_inconnue",
+   "camp": "critique",
+   "dit": "Jésus le Nazaréen est lapidé puis pendu la veille de la Pâque, pour sorcellerie, sur décision d'un tribunal juif. Le texte hostile ne nie pas son existence. Il ne parle ni de croix romaine ni de Pilate.",
+   "sources": [
+    "talmud-43a"
+   ]
+  },
+  {
+   "source": "Inscription de Césarée",
+   "date": "26-37",
+   "genre": "archeologie",
+   "tire_de": "Pierre gravée au nom de Pilate, trouvée en 1961",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Elle prouve que Pilate a existé et qu'il portait le titre de préfet de Judée. Elle ne dit rien de Jésus.",
+   "sources": [
+    "S-096"
+   ]
+  },
+  {
+   "source": "Basilide, selon Irénée, Contre les hérésies 1.24.4",
+   "date": "IIe siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Inconnu ; connu seulement par un adversaire",
+   "niveau": "origine_inconnue",
+   "camp": "critique",
+   "dit": "Simon de Cyrène aurait été crucifié à la place de Jésus, qui aurait pris son apparence. C'est une idée religieuse : un être divin ne pouvait pas souffrir. Elle suppose déjà un récit de crucifixion.",
+   "sources": [
+    "basilide-irenee"
+   ]
+  },
+  {
+   "source": "Coran 4.157",
+   "date": "VIIe siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Révélation pour les musulmans ; aucune source humaine n'est donnée",
+   "niveau": "origine_inconnue",
+   "camp": "critique",
+   "dit": "Ils ne l'ont « ni tué ni crucifié », ce n'était qu'une apparence. Le texte affirme l'existence de Jésus et nie sa crucifixion. Il est écrit environ six siècles après les faits.",
+   "sources": [
+    "coran-4-157"
+   ]
+  },
+  {
+   "source": "R. Carrier, thèse du Jésus céleste, et réponse de D. Gullotta",
+   "date": "2014 et 2017",
+   "genre": "etude",
+   "tire_de": "Les mêmes textes anciens, lus autrement",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "Selon Carrier, les premiers chrétiens croyaient en un être céleste, placé plus tard dans l'histoire. Gullotta juge la thèse « problematic and unpersuasive ». Aucune donnée nouvelle d'un côté ni de l'autre.",
+   "sources": [
+    "S-288"
+   ]
+  }
+ ],
+ "origines_independantes": 2,
+ "etabli": "Jésus a existé : c'est l'avis de presque tous les historiens, croyants ou non, et deux origines séparées l'appuient. Sa mise en croix est attestée très tôt par Paul. Les adversaires connus des premiers siècles, Celse ou Lucien, ne la contestent pas ; ceux qui la nient, Basilide et le Coran, le font pour des raisons religieuses. Pilate a gouverné la Judée de 26 à 36 ou 37.",
+ "non_etabli": "Aucun auteur romain ou juif ne donne une preuve clairement séparée des chrétiens pour le rôle de Pilate. Ce rôle est très probable, car tous les récits anciens s'accordent et le cadre est exact, mais le nombre de témoins indépendants est plus petit qu'on ne le dit. Le détail du procès n'est pas établi. Une mort en croix, même certaine, ne dit rien d'une résurrection.",
+ "explications": [
+  {
+   "explication": "Un homme réel, exécuté par le pouvoir romain",
+   "appui": "Paul connaissait son frère ; Josèphe parle de la mort de ce frère ; une croix était une honte difficile à inventer pour un messie.",
+   "limite": "Presque tout ce qui dépasse ce noyau vient d'un seul milieu, celui des croyants.",
+   "sources": [
+    "paul-lettres",
+    "S-286",
+    "S-303"
+   ]
+  },
+  {
+   "explication": "Un personnage inventé ou céleste, rendu humain après coup",
+   "appui": "Paul raconte très peu la vie de Jésus, et aucun texte n'est écrit de son vivant.",
+   "limite": "Il faut écarter une à une les mentions du frère Jacques, dans deux auteurs sans lien connu, ce que peu de spécialistes acceptent.",
+   "sources": [
+    "S-288",
+    "paul-lettres",
+    "S-286"
+   ]
+  },
+  {
+   "explication": "Jésus a existé mais n'a pas été crucifié",
+   "appui": "C'est la lecture courante de Coran 4.157, et un groupe chrétien du IIe siècle disait quelque chose de proche.",
+   "limite": "Ces textes sont bien plus tardifs que Paul, et leur raison est religieuse, pas un témoignage contraire.",
+   "sources": [
+    "coran-4-157",
+    "basilide-irenee",
+    "paul-lettres"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "cle": "paul-lettres",
+   "reference": "Bible, trad. Louis Segond 1910 : 1 Corinthiens 15.1-11, Galates 1.11-24, 1 Thessaloniciens 2.14-16, 1 Timothée 6.13 (Bible Gateway)",
+   "domaine": "texte biblique",
+   "statut": "verifie",
+   "url": "https://www.biblegateway.com/passage/?search=1+Corinthiens+15%3A1-11&version=LSG",
+   "controle": "2026-12-28, CLAUDE, quatre passages lus : tradition reçue, liste des apparitions, visite à Céphas et à Jacques, mise à mort de Jésus, mention de Ponce Pilate (T-10, F-03 et F-04)"
+  },
+  {
+   "cle": "date-1co",
+   "reference": "P. Kirby, « 1 Corinthians », Early Christian Writings",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://www.earlychristianwritings.com/1corinthians.html",
+   "controle": "2026-12-28, CLAUDE, notice lue : lettre tenue pour authentique, datée vers 54 ou 55 (T-10, F-03 et F-04)"
+  },
+  {
+   "cle": "date-marc",
+   "reference": "P. Kirby, « Gospel of Mark », Early Christian Writings",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://www.earlychristianwritings.com/mark.html",
+   "controle": "2026-12-28, CLAUDE, notice ouverte : fourchette 65-80 (T-10, F-03 et F-04)"
+  },
+  {
+   "cle": "jean-synoptiques",
+   "reference": "J. D. Dvorak, « The Relationship Between John and the Synoptic Gospels », Journal of the Evangelical Theological Society 41/2, 1998, p. 201-213",
+   "domaine": "exégèse",
+   "statut": "verifie",
+   "url": "https://etsjets.org/wp-content/uploads/2010/06/files_JETS-PDFs_41_41-2_41-2-pp201-213-JETS.pdf",
+   "controle": "2026-12-28, CLAUDE, introduction lue : trois positions, dépendance, tradition commune, ou connaissance sans copie ; aucun accord (T-10, F-03 et F-04)"
+  },
+  {
+   "cle": "passion-lsg",
+   "reference": "Bible, trad. Louis Segond 1910 : Marc 15.1-39 et Jean 19.1-37 (Bible Gateway)",
+   "domaine": "texte biblique",
+   "statut": "verifie",
+   "url": "https://www.biblegateway.com/passage/?search=Marc+15%3A1-39&version=LSG",
+   "controle": "2026-12-28, CLAUDE, deux récits ouverts, Marc 15.15 et Jean 19.16 lus : Pilate livre Jésus pour être crucifié (T-10, F-03)"
+  },
+  {
+   "cle": "josephe-vie",
+   "reference": "Flavius Josèphe, Autobiographie, §1 à 3, trad. anglaise W. Whiston",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://penelope.uchicago.edu/josephus/autobiog.html",
+   "controle": "2026-12-28, CLAUDE, passages lus : famille de prêtres, voyage à Rome dans sa vingt-sixième année, vers 63 (T-10, F-03)"
+  },
+  {
+   "cle": "lucien-peregrinus",
+   "reference": "Lucien de Samosate, La mort de Pérégrinus, trad. anglaise A. M. Harmon (tertullian.org)",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://www.tertullian.org/rpearse/lucian/peregrinus.htm",
+   "controle": "2026-12-28, CLAUDE, paragraphes 11 à 13 lus : homme crucifié en Palestine, sophiste crucifié (T-10, F-03)"
+  },
+  {
+   "cle": "mara-texte",
+   "reference": "Lettre de Mara bar Sérapion à son fils, trad. anglaise (Early Christian Writings)",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://www.earlychristianwritings.com/text/mara.html",
+   "controle": "2026-12-28, CLAUDE, passage lu : meurtre du roi sage des Juifs, comparé à Socrate et à Pythagore (T-10, F-03)"
+  },
+  {
+   "cle": "mara-gedsh",
+   "reference": "« Mara bar Serapion, Letter of », Gorgias Encyclopedic Dictionary of the Syriac Heritage, édition en ligne Beth Mardutho",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://gedsh.bethmardutho.org/Mara-bar-Serapion-Letter-of",
+   "controle": "2026-12-28, CLAUDE, notice lue : années 70 selon certains, exercice d'école ou écrit chrétien selon d'autres, pas après le IVe siècle (T-10, F-03)"
+  },
+  {
+   "cle": "talmud-43a",
+   "reference": "Talmud de Babylone, Sanhédrin 43a, éd. et trad. William Davidson (Sefaria)",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://www.sefaria.org/Sanhedrin.43a",
+   "controle": "2026-12-28, CLAUDE, texte lu par l'interface de données du site : Jésus le Nazaréen lapidé et pendu la veille de la Pâque (T-10, F-03)"
+  },
+  {
+   "cle": "basilide-irenee",
+   "reference": "Irénée de Lyon, Contre les hérésies 1.24.4, trad. anglaise (New Advent)",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://www.newadvent.org/fathers/0103124.htm",
+   "controle": "2026-12-28, CLAUDE, passage lu : Simon de Cyrène crucifié à la place de Jésus selon Basilide (T-10, F-03)"
+  },
+  {
+   "cle": "coran-4-157",
+   "reference": "Coran 4.157, texte arabe et trad. anglaise (quran.com) ; trad. Hamidullah dans la copie locale C-08",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://quran.com/4/157",
+   "controle": "2026-12-28, CLAUDE, verset lu en anglais et en français : ni tué ni crucifié, un faux semblant (T-10, F-03)"
+  }
+ ]
+}

@@ -1,0 +1,982 @@
+{
+ "id": "V-27",
+ "url": "https://www.youtube.com/watch?v=DDH9RmSSAE8",
+ "titre_reel": "Why I Don't Believe In God Pt 2 Response",
+ "chaine": "Joe Bart Philosophy",
+ "date_publication": "2025-04-06",
+ "duree_s": 3405,
+ "vues": 2244342,
+ "langue": "en",
+ "categorie": "critique",
+ "tradition": "agnosticisme (réponse à un chrétien non catholique)",
+ "sous_titres": {
+  "type": "automatique",
+  "fichier": "data/raw/videos/V-27.txt",
+  "sha256": "ce5f35689caa72bdd1ae4a8373b243b9a2ccea487c976cd4d667239139922e1d",
+  "lecture": "entière, de 0:00 à la fin"
+ },
+ "intervenants": [
+  {
+   "nom": "Joe Bart",
+   "role": "auteur de la chaîne, Joe Bartolozzi d'après les liens de la description ; il se dit agnostique, penchant vers l'absence de Dieu"
+  },
+  {
+   "nom": "intervenant 1",
+   "role": "vidéaste chrétien, non nommé, qui répondait à une première vidéo de Joe Bart ; sa vidéo est passée et commentée ici"
+  }
+ ],
+ "resume": "Joe Bart regarde et commente la vidéo d'un chrétien qui critiquait ses raisons de ne pas croire. Il ne dit pas avoir prouvé que Dieu n'existe pas : il se dit agnostique et vise surtout le Dieu unique des trois monothéismes. Il s'appuie sur la souffrance d'enfants innocents, l'enfer, la peur de la mort, l'évolution, et une morale qui change avec la société. Il refuse surtout qu'on lui prouve Dieu par la Bible, car il faudrait déjà y croire. Le chrétien répond que, sans Dieu, ni la raison ni le bien n'ont de base, et qu'on ne doit pas quitter la Bible pour la défendre. Joe Bart lui donne raison sur un point : la Bible parle bien des animaux. Le ton est vif, et plusieurs passages sont des moqueries, laissées de côté.",
+ "arguments": [
+  {
+   "id": "V-27-a01",
+   "minute": "4:09",
+   "qui": "Joe Bart",
+   "titre": "Beaucoup de chrétiens ne vivent pas l'amour qu'ils prêchent",
+   "resume": "Aimer Dieu et son prochain est une belle règle, mais la plupart des gens ne l'appliquent pas. Certains se servent même de leur religion pour justifier leur haine, par exemple envers les personnes homosexuelles. L'orateur ajoute que les religions apprennent aussi à bien agir.",
+   "sens": "contre",
+   "vise": "La religion comme guide moral meilleur que les autres",
+   "source_citee": "aucune",
+   "citation": "they use Christianity as a defense on why they're able to act that way",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-164",
+     "O-173"
+    ],
+    "note": "Même raison que O-164 : les croyants ne se conduisent pas mieux que les autres. L'orateur l'appuie sur ce qu'il voit, O-164 sur des mesures. La réponse de O-164 vaut : une mauvaise conduite ne montre pas que la règle est mauvaise, et le chrétien de la vidéo dirait la même chose."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a02",
+   "minute": "7:13",
+   "qui": "Joe Bart",
+   "titre": "Ce qui est bien ou mal dépend de la société où l'on vit",
+   "resume": "On ne juge pas de la même façon un vol ordinaire et le vol d'un parent dont les enfants ont faim. On ne se conduit pas pareil à Singapour et à Philadelphie. Né ailleurs, avec d'autres parents et d'autres lois, on sentirait autre chose comme juste. La morale est une « illusion nécessaire », née du langage et de la vie en groupe. Chacun peut vivre selon sa règle sans qu'elle soit vraie pour tous.",
+   "sens": "contre",
+   "vise": "Une morale objective, valable pour tous, donnée par Dieu",
+   "source_citee": "son mémoire d'études, sur la Généalogie de la morale de Nietzsche et le bouddhisme",
+   "citation": "Morality is something that is, you know, agreeable or disagreeable depending on the society",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-162",
+     "P-011"
+    ],
+    "note": "Même argument que N-07 : la morale vient de la vie en groupe, sans être absolue. O-162 garde des vérités morales premières ; ici, il n'y en a pas. Les réponses de O-162 et de P-011 supposent que ces vérités existent, elles ne répondent donc pas à celui qui le nie. L'ajout de cette vidéo est la diversité des mœurs, vieux thème relativiste. Point faible, soulevé dans la vidéo même : un monde entier pourrait approuver le vol et avoir tort. L'orateur dit aussi que le meurtre est mal, sans dire pour qui."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a03",
+   "minute": "9:20",
+   "qui": "intervenant 1 (vidéaste chrétien)",
+   "titre": "Volez le portefeuille d'un relativiste, et il criera à l'injustice",
+   "resume": "Celui qui dit que la morale est subjective ne peut plus dire que le vol est mal. Il peut seulement dire que cela ne lui plaît pas. Pourtant il protestera, car le vol est mal en soi. Si le monde entier le trouvait bien, il resterait mal.",
+   "sens": "pour",
+   "vise": "Des devoirs moraux qui ne dépendent pas des hommes, donc une source au-dessus d'eux",
+   "source_citee": "aucune",
+   "citation": "that's against the law. Not just the law of the land",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-011"
+    ],
+    "note": "Même raison que P-011 : certains actes sont mal quoi qu'on en pense. L'argument touche le relativisme, pas l'athée qui admet des vérités morales sans Dieu (réponse de P-011 et O-162). Protester quand on est volé montre aussi un intérêt, pas forcément une vérité."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a04",
+   "minute": "12:48",
+   "qui": "Joe Bart",
+   "titre": "C'est à vous de prouver que votre Dieu existe",
+   "resume": "L'orateur dit seulement qu'il ne croit pas. Il part d'un point neutre et n'a rien à démontrer. C'est à celui qui affirme le Dieu chrétien de donner ses raisons.",
+   "sens": "methode",
+   "vise": "La demande faite à l'incroyant de prouver que Dieu n'existe pas",
+   "source_citee": "aucune",
+   "citation": "Your job is to prove he does to me",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-151"
+    ],
+    "note": "C'est O-151. Sa réponse accepte la règle pour celui qui n'affirme rien : c'est bien la position de l'orateur, qui se dit agnostique. Elle ne vaut plus quand il ajoute que Dieu n'existe probablement pas (19:03)."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a05",
+   "minute": "14:11",
+   "qui": "intervenant 1 (vidéaste chrétien)",
+   "titre": "Des pensées faites de chimie ne peuvent pas atteindre le vrai",
+   "resume": "Si nous descendons d'un poisson et si nos pensées ne sont que des réactions chimiques, nous ne pouvons pas savoir si nous pensons juste. Le même doute touche alors tout ce que nous croyons. La vérité n'a de sens que dans la vision chrétienne du monde.",
+   "sens": "pour",
+   "vise": "Le naturalisme ; le Dieu chrétien comme base de tout savoir",
+   "source_citee": "des athées non nommés ; Proverbes 1, 7",
+   "citation": "you couldn't know if you're thinking correctly",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-012",
+     "P-023"
+    ],
+    "note": "C'est P-012, puis P-023 pour la dernière phrase. La réponse de P-012 vaut : une pensée peut avoir une cause dans le cerveau et de bonnes raisons. Et même un naturalisme réfuté ne donnerait pas encore le Dieu chrétien. Descendre d'un poisson n'ajoute rien : seule compte la fiabilité du cerveau actuel."
+   },
+   "sources": [
+    "S-340",
+    "S-341"
+   ]
+  },
+  {
+   "id": "V-27-a06",
+   "minute": "14:35",
+   "qui": "Joe Bart",
+   "titre": "L'évolution est établie, et l'on peut être chrétien et l'accepter",
+   "resume": "Les tests d'ADN, notre corps, les fossiles d'espèces disparues et les changements rapides observés chez des animaux vont tous dans le même sens. Des oiseaux aux ailes plus courtes évitent mieux les voitures, et ce sont eux qui restent. Refuser l'évolution, c'est refuser la science.",
+   "sens": "contre",
+   "vise": "La création directe des espèces, lue à la lettre dans la Genèse",
+   "source_citee": "aucune étude citée",
+   "citation": "We see it in our own anatomy",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-084",
+     "O-085",
+     "O-097"
+    ],
+    "note": "Conclusion et preuves de O-084 et O-085. L'exemple des oiseaux est juste, mais il montre un petit changement que le chrétien peut accepter. L'orateur le dit lui-même. Comme dans la réponse de O-084, l'évolution ne dit rien d'un créateur des lois."
+   },
+   "sources": [
+    "S-236",
+    "hirondelles-2013"
+   ]
+  },
+  {
+   "id": "V-27-a07",
+   "minute": "15:36",
+   "qui": "Joe Bart",
+   "titre": "Les hommes savaient des choses avant de croire en ce Dieu",
+   "resume": "On apprend par essais et erreurs, puis on transmet par le langage : c'est ce qui nous distingue des autres animaux. Avant le judaïsme, des peuples avaient d'autres dieux, et ils avaient tout de même des connaissances. Croire au Dieu de la Bible n'est donc pas la condition du savoir.",
+   "sens": "contre",
+   "vise": "La thèse que rien ne peut être connu sans le Dieu chrétien",
+   "source_citee": "la mythologie grecque, comme exemple",
+   "citation": "but they still had knowledge",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-023",
+     "P-012",
+     "O-031"
+    ],
+    "note": "Hésitation entre présent et nouveau. Cette réponse par l'histoire n'est pas dans P-023. Mais le défenseur de P-023 a déjà la parade : il ne dit pas que l'incroyant ne sait rien, il dit que son savoir repose sur un Dieu qu'il ignore. Contre la phrase du chrétien prise à la lettre (« on ne peut rien savoir du tout »), l'argument porte. L'idée que le Dieu unique est tardif est dans O-031 et O-113."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a08",
+   "minute": "18:00",
+   "qui": "intervenant 1 (vidéaste chrétien)",
+   "titre": "« La morale est subjective » : est-ce une vérité objective ?",
+   "resume": "Celui qui dit que tout est subjectif en morale présente cela comme vrai pour tous. Il pense aussi qu'il vaudrait mieux que les autres le croient. Il se contredit donc, et l'athéisme avec lui.",
+   "sens": "pour",
+   "vise": "Le relativisme moral, et l'athéisme que l'orateur lui associe",
+   "source_citee": "aucune",
+   "citation": "Is it objectively true that morality is subjective?",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-011",
+     "P-023",
+     "O-156"
+    ],
+    "note": "Hésitation entre présent et nouveau. Le procédé (une thèse qui se condamne elle-même) est dans la réponse de O-156, mais contre une autre cible. P-023 dit que l'incroyant s'appuie sur ce qu'il nie. Point faible : « la morale dépend des sociétés » est une phrase sur la morale, pas un devoir moral ; elle peut être vraie pour tous sans contradiction. Et beaucoup d'athées ne sont pas relativistes (O-162)."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a09",
+   "minute": "19:45",
+   "qui": "Joe Bart",
+   "titre": "Pourquoi une seule espèce serait-elle choisie ?",
+   "resume": "Nous sommes plus intelligents qu'un cerf, mais nous venons des mêmes ancêtres, de petits mammifères qui vivaient dans des trous au temps des dinosaures. Nous avons eu de la chance. Dire que Dieu nous a mis à part, pour être jugés et aller au ciel, n'est pas logique.",
+   "sens": "contre",
+   "vise": "Un Dieu qui aurait choisi l'espèce humaine entre toutes",
+   "source_citee": "aucune",
+   "citation": "that doesn't mean that we are handpicked by God",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-087",
+     "O-083"
+    ],
+    "note": "Même raison que O-087 : l'humain serait un accident de parcours. Sa réponse vaut : « au hasard » en biologie ne veut pas dire « hors de portée de Dieu ». Être parent des animaux n'empêche pas non plus un rôle à part, et le chrétien répond sur ce point avec la Bible."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a10",
+   "minute": "20:06",
+   "qui": "intervenant 1 (vidéaste chrétien)",
+   "titre": "Dans la Bible, Dieu bénit et protège aussi les animaux",
+   "resume": "Le premier être vivant béni dans la Bible n'est pas l'homme : ce sont les poissons et les oiseaux. Un psaume dit que Dieu sauve l'homme et la bête. À Ninive, il a pitié aussi du bétail. Et le mot traduit par « âme » sert aussi pour les animaux. L'homme a une charge particulière, pas toute la place.",
+   "sens": "pour",
+   "vise": "Le reproche que la Bible fait de l'homme le seul souci de Dieu",
+   "source_citee": "Genèse 1, 22 ; Psaume 36 ; Jonas 4, 11",
+   "citation": "God loves his creation, including the animals, not just the human being",
+   "rapprochement": {
+    "statut": "meilleure_version",
+    "entrees": [
+     "O-083",
+     "O-087"
+    ],
+    "note": "La réponse de O-083 dit que « rien n'oblige à croire que les humains sont son seul but ». Ici, on le montre par des textes précis, tous exacts. Cela affaiblit la cible de O-083, un Dieu dont les humains seraient le souci principal. Joe Bart l'admet (22:30). Limites : ces textes disent ce que la Bible enseigne, pas que Dieu existe, et ils rendent plus dure la question de la souffrance animale (O-009, O-010)."
+   },
+   "sources": [
+    "segond-v27",
+    "wlc-genese"
+   ]
+  },
+  {
+   "id": "V-27-a11",
+   "minute": "21:09",
+   "qui": "Joe Bart",
+   "titre": "Des adolescents meurent d'une leucémie sans avoir rien fait",
+   "resume": "Si nous sommes à l'image d'un Dieu tout-puissant et tout bon, pourquoi laisse-t-il mourir des enfants de quatorze ans qui n'ont fait aucun mal ? Ce n'est même pas la faute des hommes, c'est la nature. Répondre « Dieu a ses raisons », c'est de la foi, et cela ne vaut que pour celui qui croit déjà.",
+   "sens": "contre",
+   "vise": "Un Dieu à la fois tout-puissant et parfaitement bon",
+   "source_citee": "aucune",
+   "citation": "That God can't be all good",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-012",
+     "O-006",
+     "O-011"
+    ],
+    "note": "C'est O-012, avec la remarque de O-011 : aucun coupable humain. La réponse « Dieu a ses raisons » est discutée dans O-006. Dans l'extrait montré, le chrétien ne répond pas sur ce point."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a12",
+   "minute": "25:55",
+   "qui": "intervenant 1 (vidéaste chrétien)",
+   "titre": "Les faits ne tranchent pas, tout dépend du récit à travers lequel on les lit",
+   "resume": "Croyants et incroyants ont les mêmes fossiles et les mêmes étoiles. Ils les lisent selon l'histoire qu'on leur a racontée : l'évolution, ou la parole de Dieu. Ceux qui rejettent cette parole inventent un récit des origines et y font entrer tous les faits.",
+   "sens": "methode",
+   "vise": "L'évolution comme conclusion tirée des faits",
+   "source_citee": "aucune",
+   "citation": "It's going to be about how you're interpreting the evidence",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "P-023",
+     "O-084"
+    ],
+    "note": "Hésitation entre présent et nouveau. L'idée que chacun part de ses présupposés est au cœur de P-023, mais P-023 parle de la logique et des valeurs, pas des preuves en biologie. Joe Bart répond bien (26:16) : cela vaut autant pour la Bible, donc cela ne donne raison à personne. Surtout, une bonne lecture des faits annonce ce qu'on va trouver, et l'évolution l'a souvent fait. O-084 l'appuie sur les fossiles et la génétique."
+   },
+   "sources": [
+    "ucb-evolution"
+   ]
+  },
+  {
+   "id": "V-27-a13",
+   "minute": "26:36",
+   "qui": "Joe Bart",
+   "titre": "Si Dieu peut exister depuis toujours, l'univers aussi",
+   "resume": "Vous dites que rien ne vient de rien, donc qu'il faut un créateur. Mais d'où vient Dieu ? S'il a toujours existé, je fais la même supposition que vous, avec une étape de moins : l'univers a toujours existé. Dire que Dieu n'est pas fait de matière ne change pas ce point.",
+   "sens": "contre",
+   "vise": "Dieu comme cause première de l'univers",
+   "source_citee": "aucune",
+   "citation": "I'm just removing God and just saying, well, the universe always existed",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-157",
+     "O-155",
+     "O-079"
+    ],
+    "note": "C'est la seconde phrase de O-157, celle que sa réplique juge solide, avec l'économie de O-155. L'orateur connaît la réponse classique (Dieu ne serait pas soumis aux lois de la matière) et la rapporte honnêtement. Il ne parle pas de la vraie question de P-010 : pourquoi un univers éternel existerait-il plutôt que rien ?"
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a14",
+   "minute": "28:21",
+   "qui": "Joe Bart",
+   "titre": "On ne prouve pas Dieu par un livre qui tire son autorité de Dieu",
+   "resume": "Je ne crois pas en Dieu, donc je ne crois pas que la Bible vienne de lui. Me citer la Bible ne peut pas me convaincre : il faudrait d'abord croire en Dieu pour croire la Bible. C'est un cercle. Il faut partir d'un terrain commun, la raison, comme le font des philosophes croyants. D'ailleurs la Bible elle-même est écrite et lue avec des mots humains.",
+   "sens": "methode",
+   "vise": "La Bible, ou tout livre saint, employée comme preuve de l'existence de Dieu",
+   "source_citee": "des philosophes chrétiens, sans nom, qui n'utilisent pas la Bible",
+   "citation": "It's a circular argument",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-032",
+     "O-158",
+     "P-023",
+     "P-019"
+    ],
+    "note": "Aucune entrée ne traite ce cercle. O-032 reproche aux textes sacrés de se contredire entre eux, pas de se garantir eux-mêmes, et sa réponse (l'un des témoins peut avoir raison) ne répond pas au cercle. Descartes, croyant, l'écrit déjà en 1641 aux théologiens : cette preuve ne peut pas être proposée aux incroyants. Point faible : l'argument ne vise pas Dieu, seulement une mauvaise preuve. Il ne touche pas celui qui utilise la Bible comme source historique ordinaire (P-033, P-047), ni une prophétie qu'on pourrait contrôler du dehors (P-037)."
+   },
+   "sources": [
+    "descartes-epitre"
+   ]
+  },
+  {
+   "id": "V-27-a15",
+   "minute": "31:05",
+   "qui": "Joe Bart",
+   "titre": "La peur de l'enfer fait obéir, elle ne rend pas bon",
+   "resume": "L'enfer sert à empêcher les gens de mal agir. Le chrétien le reconnaît lui-même : il veut qu'on ait peur de Dieu. Mais celui qui agit bien par peur n'est pas bon, et celui qui vise le ciel cherche son intérêt. Ne pas tuer parce qu'on ne veut pas tuer vaut mieux.",
+   "sens": "contre",
+   "vise": "La morale fondée sur le ciel et l'enfer",
+   "source_citee": "aucune",
+   "citation": "They're being good because they're scared of the consequences",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-163",
+     "O-042"
+    ],
+    "note": "C'est O-163. Sa réponse cite le Catéchisme : agir par peur est une étape imparfaite, et le but est de faire le bien pour lui-même. Le chrétien de la vidéo ne prend pas cette voie, il défend la peur : l'objection le touche donc plus que l'enseignement catholique."
+   },
+   "sources": [
+    "S-319"
+   ]
+  },
+  {
+   "id": "V-27-a16",
+   "minute": "31:26",
+   "qui": "intervenant 1 (vidéaste chrétien)",
+   "titre": "Craindre Dieu délivre de toutes les autres peurs",
+   "resume": "Oui, il faut craindre Dieu, et davantage. Celui qui craint Dieu ne craint plus rien d'autre quand viennent les malheurs, car Dieu le protège et le tient debout.",
+   "sens": "pour",
+   "vise": "Le reproche que la religion règne par la peur",
+   "source_citee": "aucune",
+   "citation": "so that we don't fear anything else in the world",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-163",
+     "P-050"
+    ],
+    "note": "Hésitation entre présent et nouveau. Aucune entrée ne présente la crainte de Dieu comme un bien. Mais l'idée que la foi aide à vivre est dans P-050, avec sa réponse : une croyance utile peut être fausse. Et le reproche de O-163 reste entier, puisqu'il porte sur le motif de l'acte, pas sur le courage."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a17",
+   "minute": "32:48",
+   "qui": "Joe Bart",
+   "titre": "Un Dieu bon n'envoie pas la plupart des hommes brûler sans fin",
+   "resume": "Créer les hommes à son image puis en envoyer la majorité en enfer ne va pas avec un être tout-puissant, qui sait tout et qui est tout bon. Parmi eux, il y a des gens honnêtes que nous connaissons tous. Comment dire que cela est juste ?",
+   "sens": "contre",
+   "vise": "Un enfer éternel et conscient, voulu par un Dieu bon",
+   "source_citee": "aucune",
+   "citation": "I can't sit there and look at them and go, \"Yeah, that makes sense.\"",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-024",
+     "O-023",
+     "O-028"
+    ],
+    "note": "Raison centrale de O-024 et O-023, et O-028 pour les non-chrétiens. Le chrétien refuse lui-même la meilleure réponse, une séparation choisie : pour lui, le feu est réel (34:32). Il semble pourtant penser que les damnés meurent pour de bon, une « seconde mort » qu'il oppose à « l'opinion courante » (36:38 à 36:58), mais sa phrase est coupée. Si c'est bien son idée, le reproche d'une torture sans fin ne l'atteint pas, et c'est une des sorties notées dans O-023. « La majorité » vient d'une lecture de Matthieu 7, 13-14, que tous les chrétiens ne partagent pas."
+   },
+   "sources": [
+    "S-163",
+    "segond-v27"
+   ]
+  },
+  {
+   "id": "V-27-a18",
+   "minute": "35:56",
+   "qui": "Joe Bart",
+   "titre": "On ne vivra pas pour toujours sur une Terre qui finira",
+   "resume": "Le chrétien dit que les croyants ressuscités vivront à jamais sur la Terre. L'orateur répond que l'univers lui-même aura une fin : cette vie ne peut donc pas être physique et sans fin.",
+   "sens": "contre",
+   "vise": "La promesse d'une vie éternelle sur cette Terre",
+   "source_citee": "aucune",
+   "citation": null,
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-100"
+    ],
+    "note": "C'est O-100, dite en une phrase. Sa réponse : la tradition annonce une création nouvelle, pas la durée sans fin de ce monde. L'orateur parle d'un univers qui s'effondre ; l'avenir jugé le plus probable est plutôt un univers qui se dilue et se refroidit, comme l'écrit O-100."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a19",
+   "minute": "36:58",
+   "qui": "Joe Bart",
+   "titre": "L'homme a inventé la vie éternelle parce qu'il a peur de mourir",
+   "resume": "Cesser d'exister fait peur à tout le monde. Alors on se dit qu'on ne mourra pas vraiment. Vous croyez à une religion qui vous promet de vivre toujours : c'est encore chercher à survivre.",
+   "sens": "contre",
+   "vise": "La croyance en une vie après la mort",
+   "source_citee": "aucune",
+   "citation": "humans created the idea of everlasting life",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-040"
+    ],
+    "note": "C'est O-040. Sa réponse vaut : une croyance qui rassure n'est pas fausse pour autant, et une synthèse de cent études ne trouve qu'un lien faible entre peur de la mort et religion. L'orateur se met lui-même dans le lot : il aimerait croire (40:02)."
+   },
+   "sources": [
+    "S-200"
+   ]
+  },
+  {
+   "id": "V-27-a20",
+   "minute": "37:39",
+   "qui": "Joe Bart",
+   "titre": "J'aimerais croire, mais on ne croit pas sur commande",
+   "resume": "L'orateur envie ceux qui ont la foi. Si Dieu existait, ce serait la meilleure nouvelle. Mais il ne peut pas se forcer à croire sans être convaincu. Si Dieu lui a donné la raison et la liberté, c'est avec elles qu'il ne croit pas.",
+   "sens": "contre",
+   "vise": "L'idée que l'incroyant refuse Dieu, ou qu'il lui suffirait de vouloir",
+   "source_citee": "aucune",
+   "citation": "I can't believe in it unless I was convinced of it",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-026",
+     "O-030"
+    ],
+    "note": "C'est un cas concret de O-026 : quelqu'un qui dit ne rien refuser et ne croit pas. Schellenberg appelle cela une incroyance sans résistance (V-26). Son témoignage ne prouve pas à lui seul l'absence de toute résistance cachée. La réponse de O-026 juge pourtant que nier de tels cas est la réponse la plus faible."
+   },
+   "sources": [
+    "S-185"
+   ]
+  },
+  {
+   "id": "V-27-a21",
+   "minute": "37:59",
+   "qui": "intervenant 1 (vidéaste chrétien)",
+   "titre": "Vous croyez à bien des choses sans les avoir vues",
+   "resume": "Je n'ai jamais vu la mère de cet homme, ni la gravité, ni le centre du Soleil. Si seul comptait ce qu'on voit, il faudrait nier tout cela. L'expérience directe ne peut donc pas être la preuve ultime.",
+   "sens": "methode",
+   "vise": "La demande d'une preuve physique de Dieu",
+   "source_citee": "aucune",
+   "citation": "I have also never physically seen gravity or the center of the sun",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-154",
+     "P-019"
+    ],
+    "note": "Même raison que la réponse de O-154 : être testable n'est pas la condition pour être vrai. Joe Bart répond en partie : la gravité et l'intérieur du Soleil laissent des effets que chacun peut mesurer. Il reconnaît ensuite ne pas savoir quoi répondre de plus. L'exemple vise l'exigence de voir de ses yeux, pas la demande d'un indice."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a22",
+   "minute": "39:21",
+   "qui": "Joe Bart",
+   "titre": "Seigneur, menteur ou fou : il manque des cas",
+   "resume": "On lui a appris au lycée que Jésus était le Seigneur, un menteur ou un fou. Il se peut qu'il ne soit rien de cela : on a pu mal le comprendre, ou mal rapporter ses paroles, écrites il y a des milliers d'années et souvent traduites.",
+   "sens": "contre",
+   "vise": "Le raisonnement en trois cas pour prouver la divinité de Jésus",
+   "source_citee": "« Lord, liar, lunatic », appris au lycée, sans auteur",
+   "citation": "People may have just misinterpreted him, right?",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-143",
+     "O-139",
+     "O-131"
+    ],
+    "note": "L'argument visé est celui de N-06, et la réponse de l'orateur est notée là-bas comme sa principale faiblesse. La raison (des paroles déformées ou prêtées) est dans O-143 pour les titres de Jésus et dans O-131 pour les Évangiles. L'appui sur les traductions est faible, voir les faits."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a23",
+   "minute": "40:02",
+   "qui": "intervenant 1 (vidéaste chrétien)",
+   "titre": "Demander une preuve, c'est déjà supposer Dieu",
+   "resume": "Pourquoi vouloir une preuve ? Si nous ne sommes que chimie et survie, la vérité n'a pas d'importance. Celui qui réclame des raisons admet qu'il est bon de bien raisonner. Seul un homme créé à l'image de Dieu peut avoir ce désir. Votre demande prouve donc ce que vous niez.",
+   "sens": "pour",
+   "vise": "Le Dieu chrétien comme seule explication du désir de vérité",
+   "source_citee": "la doctrine de l'homme à l'image de Dieu",
+   "citation": "anytime an atheist asks for proof, they're proving that God exists",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-023",
+     "P-012",
+     "P-017"
+    ],
+    "note": "C'est P-023 appliqué au désir de preuve. La réponse de P-023 vaut : avoir besoin d'une chose pour penser ne montre pas qu'elle est vraie, et il faudrait écarter toutes les autres explications. Une espèce qui survit grâce à ce qu'elle sait a déjà une raison simple de chercher le vrai."
+   },
+   "sources": [
+    "S-355",
+    "S-356"
+   ]
+  },
+  {
+   "id": "V-27-a24",
+   "minute": "42:47",
+   "qui": "Joe Bart",
+   "titre": "Toutes les religions cherchent à comprendre le monde",
+   "resume": "Judaïsme, hindouisme, bouddhisme, islam, et même des sagesses comme le confucianisme, essaient d'expliquer le monde. Le désir de comprendre ne désigne donc pas le Dieu chrétien plus qu'un autre.",
+   "sens": "contre",
+   "vise": "L'idée que seule la vision chrétienne explique la raison humaine",
+   "source_citee": "aucune",
+   "citation": "That's not just Christianity. That's Judaism, Hinduism, Buddhism, Islam",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-023",
+     "O-032"
+    ],
+    "note": "C'est la fin de la réplique de P-023 : un Dieu autre que celui de la Bible conviendrait peut-être aussi bien."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a25",
+   "minute": "43:49",
+   "qui": "intervenant 1 (vidéaste chrétien)",
+   "titre": "On ne juge pas la parole de Dieu avec un outil plus faible qu'elle",
+   "resume": "Essayez de prouver que vous existez sans vous servir de vous-même. Toute base ultime s'appuie sur elle-même. Si je quitte la Bible pour la défendre par des raisonnements humains, c'est la raison humaine qui devient la base. La foi ainsi acquise tombera au premier raisonnement contraire, et c'est ce qui arrive à ceux qui la perdent.",
+   "sens": "pour",
+   "vise": "Le reproche de cercle, et l'exigence d'un terrain neutre",
+   "source_citee": "Jésus demandant de se tenir sur sa parole, sans référence",
+   "citation": "Jesus commands us to stand on his word, the Bible",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-019",
+     "P-023"
+    ],
+    "note": "Même idée que P-019 (certaines croyances de base n'ont pas à être prouvées par d'autres) et P-023 (Dieu condition de tout raisonnement). La réponse de P-019 vaut : n'importe quel livre saint pourrait être défendu ainsi, et un musulman dirait la même phrase du Coran. La remarque finale est plus forte : une foi fondée sur un argument dépend de cet argument. Mais c'est une raison de prudence, pas une preuve."
+   },
+   "sources": [
+    "S-351"
+   ]
+  },
+  {
+   "id": "V-27-a26",
+   "minute": "46:37",
+   "qui": "Joe Bart",
+   "titre": "Un enfant à qui l'on ne parle d'aucune religion ne croirait pas en Dieu",
+   "resume": "On ne naît pas croyant. Un enfant élevé sans religion inventerait peut-être quelques explications, mais il ne croirait sans doute en aucun dieu précis. Ne pas croire est donc le point de départ, pas un camp.",
+   "sens": "contre",
+   "vise": "L'idée que la foi en Dieu est naturelle, et que l'incroyant est dans un camp",
+   "source_citee": "aucune",
+   "citation": "A human spawning into the world does not believe in God",
+   "rapprochement": {
+    "statut": "doute",
+    "entrees": [
+     "O-151",
+     "O-031",
+     "P-020"
+    ],
+    "note": "Hésitation entre présent et nouveau. O-151 fait aussi de l'absence de croyance le point de départ, mais comme règle de débat, pas comme fait d'enfance. O-031 parle des premiers humains. Le fait est contrôlable et discuté, voir plus bas. Même vrai, il ne dit pas si Dieu existe : un enfant ne naît pas non plus avec l'idée de l'atome."
+   },
+   "sources": [
+    "tarzan-2013",
+    "S-190"
+   ]
+  },
+  {
+   "id": "V-27-a27",
+   "minute": "50:02",
+   "qui": "Joe Bart",
+   "titre": "J'ai gagné la course par mon travail, Dieu n'a fait que regarder",
+   "resume": "Un an d'entraînement, de course et d'efforts explique la victoire. Que Dieu voie toute ma vie d'un coup, ou qu'il me laisse gagner, ne fait pas de lui la cause. Il ne m'a pas touché. Se remercier soi-même n'est pas de l'orgueil.",
+   "sens": "contre",
+   "vise": "L'habitude d'attribuer à Dieu ses réussites",
+   "source_citee": "son expérience de coureur",
+   "citation": "he's not the reason I won the event",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-155",
+     "O-055"
+    ],
+    "note": "Deux raisons déjà connues : une cause naturelle suffit (O-155), et savoir d'avance n'est pas causer (réponse de O-055). Le croyant répond que Dieu donne la vie, la santé et la liberté de s'entraîner. L'orateur l'accorde pour l'existence, pas pour le résultat."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a28",
+   "minute": "52:49",
+   "qui": "Joe Bart",
+   "titre": "Le bien viendrait de Dieu, et le mal seulement de moi",
+   "resume": "Le chrétien dit que Dieu seul est bon : si quelqu'un fait le bien, c'est Dieu qui agit à travers lui. L'orateur répond : alors tout ce que je fais de bien est à Dieu, et tout ce que je fais de mal est ma faute. Je serais une marionnette quand j'agis bien et un coupable quand j'agis mal.",
+   "sens": "contre",
+   "vise": "La doctrine qui attribue à Dieu tout le mérite du bien, et à l'homme toute la faute du mal",
+   "source_citee": "réponse au chrétien, qui cite Jésus (« nul n'est bon que Dieu seul »)",
+   "citation": "anything I ever do that's bad is my own fault",
+   "rapprochement": {
+    "statut": "nouveau",
+    "entrees": [
+     "O-020",
+     "O-055",
+     "O-024"
+    ],
+    "note": "Aucune entrée ne relève cette différence de traitement. O-020 parle de la nature du mal, et sa réponse (le mal est un manque) dit pourquoi Dieu n'a pas créé le mal, pas pourquoi je n'aurais aucune part au bien. O-055 porte sur ce que Dieu sait d'avance. Réponse possible, non donnée dans la vidéo : dans le Catéchisme (§ 2008), l'homme collabore librement, et le mérite revient à Dieu d'abord, à lui ensuite. L'objection touche donc surtout la version entendue ici, où l'homme n'est bon en rien."
+   },
+   "sources": [
+    "cec-2008",
+    "segond-v27"
+   ]
+  },
+  {
+   "id": "V-27-a29",
+   "minute": "53:30",
+   "qui": "Joe Bart",
+   "titre": "On peut être bon sans Dieu, parce que les autres vivent la même chose que nous",
+   "resume": "Il n'y aura rien après la mort, et la vie est confuse. Mais les autres traversent la même épreuve. Autant être bon avec ceux qui nous entourent.",
+   "sens": "contre",
+   "vise": "L'idée que, sans Dieu, il n'y a plus de raison de faire le bien",
+   "source_citee": "aucune",
+   "citation": "I should be good to those around me",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "O-162",
+     "O-164"
+    ],
+    "note": "Même conclusion que O-162 et O-164 : la bonté n'attend pas Dieu. Le chrétien demande « bon selon qui ? » (54:50), ce qui est la question de P-011. L'orateur donne un motif, la compassion, pas une obligation, et cela va avec sa position de l'argument a02."
+   },
+   "sources": []
+  },
+  {
+   "id": "V-27-a30",
+   "minute": "53:50",
+   "qui": "intervenant 1 (vidéaste chrétien)",
+   "titre": "Personne ne craint que la gravité s'arrête demain",
+   "resume": "Les athées parlent d'un univers de hasard, mais ils ne vivent pas ainsi. Ils comptent sur la gravité chaque matin. Ils savent, sans le dire, qu'un Dieu fidèle à lui-même maintient la nature.",
+   "sens": "pour",
+   "vise": "Un Dieu qui garantit la régularité de la nature",
+   "source_citee": "« la parole de sa puissance » (allusion à l'épître aux Hébreux)",
+   "citation": "He's consistent and he upholds nature by the word of his power",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-007",
+     "P-023"
+    ],
+    "note": "C'est P-007 joint à P-023. La réponse de P-007 vaut : la régularité peut être un fait de base. Le mot « hasard » change aussi de sens en route : l'orateur parlait des accidents de la vie, pas de lois qui changent, et il le corrige aussitôt."
+   },
+   "sources": [
+    "S-354"
+   ]
+  },
+  {
+   "id": "V-27-a31",
+   "minute": "54:50",
+   "qui": "intervenant 1 (vidéaste chrétien)",
+   "titre": "La loi morale est écrite dans nos cœurs",
+   "resume": "Personne n'est vraiment relativiste. Nous savons tous ce qui est bien et mal, car cette loi est écrite en nous. Nous la connaissons, et nous choisissons souvent de ne pas la suivre.",
+   "sens": "pour",
+   "vise": "Une conscience morale universelle donnée par Dieu",
+   "source_citee": "allusion à Romains 2, 15",
+   "citation": "the moral law is written on our hearts",
+   "rapprochement": {
+    "statut": "present",
+    "entrees": [
+     "P-011",
+     "O-162"
+    ],
+    "note": "Même conclusion que P-011. La réponse de Joe Bart est celle de a02 : ce que l'on sent comme juste change avec la société où l'on a grandi. Une partie commune peut exister sans désigner sa source."
+   },
+   "sources": [
+    "segond-v27"
+   ]
+  }
+ ],
+ "faits": [
+  {
+   "minute": "14:35",
+   "qui": "Joe Bart",
+   "affirmation": "L'évolution est prouvée : des tests d'ADN font remonter à des centaines de milliers d'années, et notre coccyx ne sert à rien.",
+   "constat": "imprecis",
+   "explication": "Le fond est juste : l'ascendance commune est admise par la science. Les deux exemples sont trop forts. Un test d'ADN vendu au public voit bien quelques générations ; seule la lignée des mères remonte à une femme d'il y a environ 150 000 à 200 000 ans, commune à tous. Le coccyx est bien un reste de queue, mais des muscles du bassin et de la fesse y sont attachés.",
+   "sources": [
+    "ucb-evolution",
+    "thetech-adn",
+    "spine-coccyx"
+   ]
+  },
+  {
+   "minute": "20:06",
+   "qui": "intervenant 1 (vidéaste chrétien)",
+   "affirmation": "La première bénédiction de la Bible est pour les animaux, et ils ont une âme en hébreu.",
+   "constat": "exact",
+   "explication": "Genèse 1, 22 bénit poissons et oiseaux avant l'homme (1, 28). Psaume 36, 7 et Jonas 4, 11 disent bien ce qu'il en dit. En hébreu, Genèse 1, 20 et 2, 7 emploient les mêmes mots, « nefesh haya », pour les animaux et pour l'homme. Le sens est « être vivant » : cela ne dit pas que l'âme survit à la mort.",
+   "sources": [
+    "segond-v27",
+    "wlc-genese"
+   ]
+  },
+  {
+   "minute": "23:10",
+   "qui": "intervenant 1 (vidéaste chrétien)",
+   "affirmation": "L'évolution, le darwinisme, a été réfutée plusieurs fois.",
+   "constat": "faux",
+   "explication": "Le centre de l'université de Berkeley sur l'évolution range cette idée parmi les erreurs courantes. Les chercheurs discutent de la façon dont l'évolution agit, pas de son existence. Les découvertes depuis Darwin ont complété la théorie sans renverser l'ascendance commune ni la sélection.",
+   "sources": [
+    "ucb-evolution",
+    "S-236"
+   ]
+  },
+  {
+   "minute": "23:54",
+   "qui": "Joe Bart",
+   "affirmation": "Des oiseaux aux ailes plus courtes évitent mieux les voitures, et la population change.",
+   "constat": "exact",
+   "explication": "Charles et Mary Brown ont suivi une espèce, l'hirondelle à front blanc, au Nebraska pendant trente ans. Les oiseaux tués ont diminué, et ceux qui meurent encore ont des ailes plus longues que la moyenne. Les auteurs parlent de sélection, mais n'excluent pas d'autres causes, comme l'apprentissage. L'orateur parle à tort de nombreux oiseaux et de vols très longs.",
+   "sources": [
+    "hirondelles-2013"
+   ]
+  },
+  {
+   "minute": "28:00",
+   "qui": "intervenant 1 (vidéaste chrétien)",
+   "affirmation": "La chance n'existe pas, car Proverbes 16 dit que toute décision vient de Dieu.",
+   "constat": "imprecis",
+   "explication": "Le verset existe : on jette le sort, mais la décision vient de l'Éternel (Proverbes 16, 33). La même Bible dit aussi que la course n'est pas aux plus rapides, car tout dépend du temps et des circonstances (Ecclésiaste 9, 11). Un verset seul ne résume donc pas la Bible sur le hasard.",
+   "sources": [
+    "segond-v27"
+   ]
+  },
+  {
+   "minute": "29:24",
+   "qui": "Joe Bart",
+   "affirmation": "Des philosophes comme David Hume ont essayé, souvent bien, de prouver Dieu par la seule raison.",
+   "constat": "faux",
+   "explication": "C'est l'inverse pour Hume. Dans les Dialogues, partie 9, un personnage juge absurde de vouloir démontrer un fait a priori, et en conclut qu'aucun être ne peut avoir son existence démontrée. L'encyclopédie de Stanford y voit la critique de Hume lui-même. Anselme, Descartes ou Samuel Clarke auraient été de bons exemples.",
+   "sources": [
+    "hume-sep",
+    "hume-dialogues"
+   ]
+  },
+  {
+   "minute": "34:32",
+   "qui": "intervenant 1 (vidéaste chrétien)",
+   "affirmation": "Spurgeon demandait qui se soucierait d'un feu métaphorique, comme d'un coup métaphorique.",
+   "constat": "exact",
+   "explication": "Sermon du 17 février 1856 sur la résurrection des morts. Spurgeon y compare un feu métaphorique à un coup métaphorique sur la tête, dont il se moquerait, puis affirme un feu réel. Cela montre ce que croyait ce prédicateur, pas que tous les chrétiens lisent ces textes ainsi.",
+   "sources": [
+    "spurgeon-1856",
+    "S-163"
+   ]
+  },
+  {
+   "minute": "37:18",
+   "qui": "Joe Bart",
+   "affirmation": "Le nirvana bouddhiste, c'est cesser d'exister au bout d'une suite de renaissances.",
+   "constat": "imprecis",
+   "explication": "La fin des renaissances est exacte. Mais dans un discours ancien, le moine Yamaka dit que celui qui est libéré est anéanti à la mort. Les autres moines le reprennent : le Bouddha ne dit pas cela. Sariputta l'amène ensuite à abandonner cette idée.",
+   "sources": [
+    "yamaka-sutta"
+   ]
+  },
+  {
+   "minute": "39:41",
+   "qui": "Joe Bart",
+   "affirmation": "La Bible a été traduite tant de fois qu'on ne sait plus ce que Jésus a dit.",
+   "constat": "imprecis",
+   "explication": "Les grandes traductions actuelles partent des textes hébreux, araméens et grecs, pas d'une traduction précédente. La vraie question porte sur les copies : environ un demi-million de variantes, dont peu touchent le sens. L'orateur corrige d'ailleurs lui-même à 49:22, où il parle d'un texte gardé avec grand soin. Reste une étape réelle : Jésus parlait sans doute araméen, et les Évangiles sont en grec.",
+   "sources": [
+    "catholic-traductions",
+    "S-086"
+   ]
+  },
+  {
+   "minute": "46:37",
+   "qui": "Joe Bart",
+   "affirmation": "Un enfant élevé sans religion ne croirait pas en Dieu.",
+   "constat": "imprecis",
+   "explication": "La question est disputée. Konika Banerjee et Paul Bloom (2013) lui donnent raison : les enfants n'ont pas d'idées de Dieu spontanées, et la religion dépend de la culture. Mais ils écrivent que beaucoup de chercheurs pensent le contraire, à cause de penchants naturels de l'esprit. L'expérience directe n'est pas faisable.",
+   "sources": [
+    "tarzan-2013"
+   ]
+  }
+ ],
+ "passages_douteux": [
+  {
+   "minute": "9:20",
+   "lu": "rather than it's subjectively wrong to do that",
+   "probable": "rather than it's objectively wrong to do that",
+   "effet": "V-27-a03 : le mot écrit affaiblit la phrase du chrétien. Lecture très probable d'après le reste."
+  },
+  {
+   "minute": "11:46",
+   "lu": "Frederick Nichzche's genealogy of morals",
+   "probable": "Friedrich Nietzsche's Genealogy of Morals",
+   "effet": "V-27-a02 : titre du livre cité, lecture sûre."
+  },
+  {
+   "minute": "16:38",
+   "lu": "You can go into nicomachi and ethics and Aristotle",
+   "probable": "You can go into Nicomachean Ethics and Aristotle",
+   "effet": "Sans effet : ouvrage cité en passant."
+  },
+  {
+   "minute": "20:06",
+   "lu": "fill the waters and the seeds, and let the birds multiply",
+   "probable": "fill the waters in the seas, and let the birds multiply",
+   "effet": "V-27-a10 : citation de Genèse 1, 22, lecture sûre."
+  },
+  {
+   "minute": "29:24",
+   "lu": "very convincing arguments of God's existence a priority",
+   "probable": "very convincing arguments of God's existence a priori",
+   "effet": "Fait contrôlé sur Hume, lecture sûre."
+  },
+  {
+   "minute": "29:44",
+   "lu": "but Hume's not a great philosopher IMO",
+   "probable": "peut-être : « Hume's not a great example », ou une remarque sur le tchat",
+   "effet": "Fait contrôlé sur Hume : l'orateur corrige peut-être son exemple. Lecture incertaine."
+  },
+  {
+   "minute": "34:12",
+   "lu": "for your own self-game",
+   "probable": "for your own self-gain",
+   "effet": "V-27-a15, lecture sûre."
+  },
+  {
+   "minute": "43:28",
+   "lu": "I love the reasons b the reason based proof",
+   "probable": "I love the reason-based proof",
+   "effet": "Sans effet."
+  },
+  {
+   "minute": "51:45",
+   "lu": "because he allowed it elves and praising themselves",
+   "probable": "because he allowed it. / [reprise de l'autre vidéo] themselves and praising themselves",
+   "effet": "V-27-a28 : changement de voix non signalé, deux orateurs dans la même ligne."
+  },
+  {
+   "minute": "55:30",
+   "lu": "if you lived in China or Mongolia or Russia or [ __ ] Lasso",
+   "probable": "un nom de pays mal lu, peut-être Laos",
+   "effet": "V-27-a02 : un exemple parmi d'autres, sans effet."
+  }
+ ],
+ "limites": "Les sous-titres ne disent pas qui parle, et les deux voix se suivent parfois dans une même ligne. L'attribution est déduite du sens ; elle paraît sûre pour les arguments retenus. La vidéo du chrétien et la première vidéo de Joe Bart ne sont connues que par les extraits montrés : une forme plus complète de leurs arguments a pu être coupée. Le chrétien n'est pas nommé ici, et une recherche rapide ne l'a pas identifié. Malgré les deux voix, la vidéo n'est pas classée « débat » : l'auteur garde le dernier mot et choisit les coupures. Ne sont pas comptés, faute de raison donnée : l'idée que Dieu serait l'univers (8:16), le refus de croire à une âme (30:44), le reproche fait à l'Église catholique d'être une fausse Église (2:27) et l'affirmation que Jésus est la vérité (6:32 et 7:34). Les gros mots et les moqueries des deux côtés sont laissés de côté.",
+ "sources": [
+  {
+   "cle": "segond-v27",
+   "reference": "Bible, trad. Louis Segond 1910 : Genèse 1, Psaume 36, Proverbes 1 et 16, Ecclésiaste 9, Jonas 4, Matthieu 7, Marc 10, Romains 2 (Bible Gateway)",
+   "domaine": "texte biblique",
+   "statut": "verifie",
+   "url": "https://www.biblegateway.com/passage/?search=Proverbes+16:33;Eccl%C3%A9siaste+9:11;Proverbes+1:7&version=LSG",
+   "controle": "2026-12-28, CLAUDE, versets lus un par un, sur le site et dans la copie locale du corpus C-03 (T-10, V-27)"
+  },
+  {
+   "cle": "wlc-genese",
+   "reference": "Genèse 1.20 et 2.7, texte hébreu du codex de Leningrad, Open Scriptures Hebrew Bible",
+   "domaine": "texte biblique",
+   "statut": "verifie",
+   "url": "https://github.com/openscriptures/morphhb",
+   "controle": "2026-12-28, CLAUDE, deux versets lus dans la copie locale du corpus C-01 : mêmes mots pour les animaux et pour l'homme (T-10, V-27)"
+  },
+  {
+   "cle": "ucb-evolution",
+   "reference": "Understanding Evolution, « Misconceptions about evolution », University of California Museum of Paleontology, Berkeley",
+   "domaine": "biologie",
+   "statut": "verifie",
+   "url": "https://evolution.berkeley.edu/misconceptions-about-evolution/",
+   "controle": "2026-12-28, CLAUDE, page lue, deux entrées : la théorie n'est pas en crise, le débat porte sur le comment, le darwinisme a été complété et non renversé (T-10, V-27)"
+  },
+  {
+   "cle": "thetech-adn",
+   "reference": "« How far back can an ancestry test go? », The Tech Interactive, Ask a Geneticist",
+   "domaine": "genetique",
+   "statut": "verifie",
+   "url": "https://thetech.org/ask-a-geneticist/how-far-back-can-ancestry-test-go",
+   "controle": "2026-12-28, CLAUDE, page lue : environ cinq générations pour les tests ordinaires, lignée des mères jusqu'à 150 000 à 200 000 ans (T-10, V-27)"
+  },
+  {
+   "cle": "spine-coccyx",
+   "reference": "« Soft Tissues and Essential Functions of the Coccyx », Spine-health",
+   "domaine": "anatomie",
+   "statut": "verifie",
+   "url": "https://www.spine-health.com/conditions/spine-anatomy/soft-tissues-and-essential-functions-coccyx",
+   "controle": "2026-12-28, CLAUDE, page lue : muscles et ligaments attachés au coccyx, soutien du bassin (T-10, V-27)"
+  },
+  {
+   "cle": "hirondelles-2013",
+   "reference": "« Where, oh where, has the road kill gone? », ScienceDaily, 18 mars 2013, sur C. R. Brown et M. B. Brown, Current Biology 23(6), 2013, R233-R234",
+   "domaine": "biologie",
+   "statut": "verifie",
+   "url": "https://sciencedaily.com/releases/2013/03/130318132627.htm",
+   "controle": "2026-12-28, CLAUDE, communiqué lu, article non ouvert : trente ans de relevés, moins d'oiseaux tués, ailes plus longues chez les victimes, autres causes possibles (T-10, V-27)"
+  },
+  {
+   "cle": "hume-sep",
+   "reference": "P. Russell, « Hume on Religion », Stanford Encyclopedia of Philosophy",
+   "domaine": "philosophie",
+   "statut": "verifie",
+   "url": "https://plato.stanford.edu/entries/hume-religion/",
+   "controle": "2026-12-28, CLAUDE, partie sur l'argument cosmologique lue : critique de toute démonstration a priori de l'existence d'un être (T-10, V-27)"
+  },
+  {
+   "cle": "hume-dialogues",
+   "reference": "D. Hume, Dialogues sur la religion naturelle, partie 9 (Hume Texts Online)",
+   "domaine": "philosophie",
+   "statut": "verifie",
+   "url": "https://davidhume.org/texts/d/9",
+   "controle": "2026-12-28, CLAUDE, texte lu : aucun être n'a une existence démontrable, selon Cléanthe (T-10, V-27)"
+  },
+  {
+   "cle": "spurgeon-1856",
+   "reference": "C. H. Spurgeon, « The Resurrection of the Dead », sermon n° 66-67, 17 février 1856 (Spurgeon Center)",
+   "domaine": "theologie",
+   "statut": "verifie",
+   "url": "https://www.spurgeon.org/resource-library/sermons/the-resurrection-of-the-dead/",
+   "controle": "2026-12-28, CLAUDE, sermon ouvert, passages sur le feu lus : comparaison avec un coup métaphorique, feu réel (T-10, V-27)"
+  },
+  {
+   "cle": "yamaka-sutta",
+   "reference": "Samyutta Nikaya 22.85, « Avec Yamaka », trad. anglaise de Bhikkhu Sujato (SuttaCentral)",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://suttacentral.net/sn22.85/en/sujato",
+   "controle": "2026-12-28, CLAUDE, discours lu par l'API du site, en grande partie : l'idée d'anéantissement est refusée au nom du Bouddha, Yamaka y renonce (T-10, V-27)"
+  },
+  {
+   "cle": "catholic-traductions",
+   "reference": "« Translations of Translations? », Catholic Answers",
+   "domaine": "histoire du texte",
+   "statut": "verifie",
+   "url": "https://www.catholic.com/audio/ddp/translations-of-translations",
+   "controle": "2026-12-28, CLAUDE, page lue : les grandes traductions modernes partent des langues d'origine ; site d'apologétique catholique, point non disputé (T-10, V-27)"
+  },
+  {
+   "cle": "tarzan-2013",
+   "reference": "K. Banerjee, P. Bloom, « Would Tarzan believe in God? Conditions for the emergence of religious belief », Trends in Cognitive Sciences 17(1), 2013, p. 7-8",
+   "domaine": "psychologie",
+   "statut": "verifie",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23238119/",
+   "controle": "2026-12-28, CLAUDE, résumé PubMed lu : réponse négative des auteurs, position contraire de beaucoup de chercheurs signalée (T-10, V-27)"
+  },
+  {
+   "cle": "descartes-epitre",
+   "reference": "R. Descartes, Méditations métaphysiques, épître aux doyen et docteurs de la faculté de théologie, éd. Cousin, Wikisource",
+   "domaine": "philosophie",
+   "statut": "verifie",
+   "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques/%C3%89p%C3%AEtre",
+   "controle": "2026-12-28, CLAUDE, passage lu : croire Dieu par l'Écriture et l'Écriture par Dieu paraîtrait un cercle aux incroyants (T-10, V-27)"
+  },
+  {
+   "cle": "cec-2008",
+   "reference": "Catéchisme de l'Église catholique, § 2006 à 2011, texte français du Vatican",
+   "domaine": "theologie",
+   "statut": "verifie",
+   "url": "https://www.vatican.va/archive/FRA0013/__P6U.HTM",
+   "controle": "2026-12-28, CLAUDE, § 2008 lu : libre collaboration de l'homme, mérite attribué à la grâce d'abord, au fidèle ensuite (T-10, V-27)"
+  }
+ ]
+}

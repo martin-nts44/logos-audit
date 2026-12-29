@@ -1,0 +1,339 @@
+{
+ "id": "F-16",
+ "affirmation": "L'Exode a laissé, ou non, des traces archéologiques",
+ "traditions": "Judaïsme, christianisme, islam ; archéologues croyants et non croyants",
+ "entrees": [
+  "O-101",
+  "O-102",
+  "O-103",
+  "O-105",
+  "O-112"
+ ],
+ "videos": [
+  "V-11-a02",
+  "V-12-a14",
+  "V-18-a37",
+  "V-18-a46"
+ ],
+ "resume": "Aucune trace directe de l'Exode n'est connue : ni texte égyptien, ni objet, ni campement. Le compte porte sur ce point : zéro origine indépendante. Le récit vient d'une seule tradition, la Bible, et de textes qui en dépendent. Il existe des traces du décor : des étrangers du Proche-Orient dans le Delta, une ville de Ramsès, des fuyards vers le désert, un peuple « Israël » en Canaan vers 1208 av. J.-C. Elles rendent possible un départ modeste, elles ne le montrent pas. À l'inverse, les fouilles s'accordent mal avec une foule de deux millions de personnes et une conquête rapide. Croyants ou non, les spécialistes lus ici ne présentent aucune preuve directe ; ils se séparent sur ce qu'il faut en conclure. Règle de lecture : une source qui parle du décor, ou qui conteste, est notée « partiel » ou « meme_origine » et ne compte pas.",
+ "chaine": [
+  {
+   "source": "Bible : Exode, Osée 11.1, Amos 9.7",
+   "date": "du VIIIe au Ve siècle av. J.-C. environ pour la mise par écrit",
+   "genre": "recit_rapporte",
+   "tire_de": "Tradition d'Israël, plus ancienne que les textes, dont on ne voit pas le départ",
+   "niveau": "origine_inconnue",
+   "camp": "favorable",
+   "dit": "Dieu fait sortir Israël d'Égypte. Plusieurs textes le disent, mais ils appartiennent à la même tradition. Le livre de l'Exode ne nomme pas le pharaon. Pour la notice de WiBiLex, aucune source extérieure ne mentionne l'Exode.",
+   "sources": [
+    "prophetes-lsg",
+    "exode-wibilex"
+   ]
+  },
+  {
+   "source": "Stèle de Mérenptah",
+   "date": "vers 1208 av. J.-C.",
+   "genre": "archeologie",
+   "tire_de": "Inscription égyptienne, sans lien avec la Bible",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "« Israel is laid waste, his seed is no more. » Le signe qui suit le nom désigne un peuple, pas une ville. Elle prouve un Israël en Canaan à cette date. Elle ne dit rien d'une sortie d'Égypte.",
+   "sources": [
+    "merenptah-bas",
+    "S-260"
+   ]
+  },
+  {
+   "source": "Papyrus Anastasi V",
+   "date": "XIIIe siècle av. J.-C.",
+   "genre": "archive",
+   "tire_de": "Lettre d'un officier égyptien de la frontière",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Il poursuit deux fuyards, passés au nord du Migdol vers le désert. Cela montre qu'une fuite par là était possible et que les Égyptiens l'écrivaient, même pour deux personnes.",
+   "sources": [
+    "anastasi-cojs",
+    "S-260"
+   ]
+  },
+  {
+   "source": "Papyrus d'Ipou-Our (Leyde I 344)",
+   "date": "poème vers 1980-1630 av. J.-C. ; copie conservée plus récente, date non contrôlée ici",
+   "genre": "archive",
+   "tire_de": "Poème égyptien du Moyen Empire",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "On cite « the river is blood » comme un écho des plaies d'Égypte. Mais le même texte se plaint d'étrangers qui envahissent le Delta : l'inverse d'un départ. C'est une plainte littéraire sur le désordre, antérieure aux dates proposées pour l'Exode.",
+   "sources": [
+    "ipouour-gardiner",
+    "ipouour-enmarch"
+   ]
+  },
+  {
+   "source": "Fouilles de Pi-Ramsès (Qantir) et d’Avaris",
+   "date": "ville fondée au XIIIe siècle av. J.-C., mesures de 1996 à 2012",
+   "genre": "archeologie",
+   "tire_de": "Fouilles et mesures magnétiques",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "La ville de Ramsès nommée en Exode 1.11 a bien existé et couvrait plusieurs kilomètres carrés. Elle est bâtie au nord d'Avaris, ancienne capitale des Hyksos, venus du Proche-Orient. Aucun document trouvé là ne parle d'Israélites.",
+   "sources": [
+    "piramses-wibilex",
+    "S-260"
+   ]
+  },
+  {
+   "source": "Fouilles de Cadès (Tell el-Qudeirat), R. Cohen",
+   "date": "1976-1982, relecture en 2015",
+   "genre": "archeologie",
+   "tire_de": "Fouilles propres",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Trois forteresses, rien de clair avant le Xe siècle av. J.-C., alors que le récit y place un long séjour. Une spécialiste rattache des tessons peints aux XIIe-XIe siècles : le lieu n'était peut-être pas vide, mais c'est après la stèle de Mérenptah.",
+   "sources": [
+    "cades-bas",
+    "S-260"
+   ]
+  },
+  {
+   "source": "H. Bruins, J. van der Plicht, carbone 14 au nord-est du Sinaï et au Néguev",
+   "date": "2007",
+   "genre": "etude",
+   "tire_de": "Mesures propres sur des champs et un canal",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Les fouilles ne voyaient rien pour tout le deuxième millénaire av. J.-C. ; le carbone 14 en trouve des traces. Une absence d'objets n'est donc pas toujours une absence de gens. Rien ne relie ces champs à Israël.",
+   "sources": [
+    "zin-2007"
+   ]
+  },
+  {
+   "source": "Carbone 14 de Jéricho",
+   "date": "1995, débat jusqu’en 2023",
+   "genre": "etude",
+   "tire_de": "Mesures propres sur des grains et du charbon",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "La ville est détruite vers 1600-1520 av. J.-C., bien avant un Israël en Canaan. T. Kennedy défend une date vers 1400 et admet que le carbone 14 ne tranche pas en sa faveur. Cela touche la suite du récit, pas la sortie d'Égypte.",
+   "sources": [
+    "S-098",
+    "S-099"
+   ]
+  },
+  {
+   "source": "Villages des hautes terres, W. Dever",
+   "date": "relevés depuis les années 1970",
+   "genre": "archeologie",
+   "tire_de": "Relevés de terrain de plusieurs équipes",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Environ 300 petits villages des XIIIe-XIIe siècles, bâtis sur un sol vierge, sans trace de guerre dans la plupart. Beaucoup de chercheurs y voient surtout des Cananéens. Dever ajoute que l'absence de preuve directe ne veut pas dire que rien n'a eu lieu : quelque chose « more modest ».",
+   "sources": [
+    "dever-nova"
+   ]
+  },
+  {
+   "source": "C. Meyers, commentaire de l’Exode",
+   "date": "2005",
+   "genre": "synthese",
+   "tire_de": "Les mêmes fouilles et textes",
+   "niveau": "meme_origine",
+   "camp": "neutre",
+   "dit": "Aucune trace directe en Égypte ni au Sinaï. Le cadre est plausible, mais plausible ne veut pas dire vérifié.",
+   "sources": [
+    "S-260"
+   ]
+  },
+  {
+   "source": "J. Hoffmeier, égyptologue croyant",
+   "date": "1997",
+   "genre": "synthese",
+   "tire_de": "Les mêmes documents égyptiens",
+   "niveau": "meme_origine",
+   "camp": "favorable",
+   "dit": "Les Sémites sont bien attestés en Égypte, les lieux nommés dans l'Exode se laissent situer. Il défend un récit crédible, en harmonie avec les fouilles. Selon C. Meyers, les auteurs de ce genre de défense, lui compris, reconnaissent montrer une vraisemblance, pas plus.",
+   "sources": [
+    "hoffmeier-hess",
+    "S-260"
+   ]
+  },
+  {
+   "source": "Manéthon, cité par Josèphe, Contre Apion 1",
+   "date": "IIIe siècle av. J.-C., connu par un texte de la fin du Ier siècle",
+   "genre": "recit_rapporte",
+   "tire_de": "Inconnu : archives égyptiennes, rumeurs, ou réponse aux récits juifs",
+   "niveau": "origine_inconnue",
+   "camp": "critique",
+   "dit": "Deux récits égyptiens de gens partis vers Jérusalem : des bergers envahisseurs chassés, puis des lépreux conduits par un prêtre. Josèphe accepte le premier et rejette le second. Écrit environ mille ans après, ce n'est pas une trace de l'époque.",
+   "sources": [
+    "manethon-josephe"
+   ]
+  },
+  {
+   "source": "D. Wolpe, rabbin",
+   "date": "2004",
+   "genre": "synthese",
+   "tire_de": "Les travaux des archéologues",
+   "niveau": "repetition",
+   "camp": "critique",
+   "dit": "Croyant. Il dit que l'Exode n'a presque sûrement pas eu lieu comme la Bible le raconte, et que la foi ne doit pas dépendre de mers fendues. Il juge probable que quelques esclaves soient partis.",
+   "sources": [
+    "wolpe-2004"
+   ]
+  },
+  {
+   "source": "Commission biblique pontificale",
+   "date": "2014",
+   "genre": "synthese",
+   "tire_de": "Travaux d’exégètes",
+   "niveau": "repetition",
+   "camp": "neutre",
+   "dit": "Organe catholique. Le récit de l'Exode ne vise pas d'abord un compte rendu « à la manière d'un document d'archives » ; il garde une tradition ancienne et lui donne un sens de foi.",
+   "sources": [
+    "S-279"
+   ]
+  }
+ ],
+ "origines_independantes": 0,
+ "etabli": "Aucun document et aucun objet connu ne montre directement l'Exode. Un peuple nommé Israël est en Canaan vers 1208 av. J.-C. Des gens du Proche-Orient vivaient dans le Delta, la ville de Ramsès a existé, et des fuites par la frontière sont attestées.",
+ "non_etabli": "Il n'est établi ni que l'Exode a eu lieu, ni qu'il n'a pas eu lieu. Pour un petit groupe, on n'attendait presque aucune trace : le silence prouve peu. Pour deux millions de personnes pendant quarante ans, on en attendait : le silence pèse lourd contre cette version. Le papyrus d'Ipou-Our et la stèle de Mérenptah ne sont pas des preuves de l'Exode. Une sortie d'Égypte établie ne prouverait pas non plus qu'un dieu l'a causée.",
+ "explications": [
+  {
+   "explication": "Un petit groupe est sorti, puis son récit est devenu celui de tout un peuple",
+   "appui": "Le décor égyptien est exact sur plusieurs points, et Dever comme Wolpe, qui ne lisent pas le texte à la lettre, gardent cette idée.",
+   "limite": "C'est une hypothèse raisonnable, construite pour s'accorder avec le silence des fouilles ; rien ne la confirme.",
+   "sources": [
+    "dever-nova",
+    "wolpe-2004",
+    "S-260"
+   ]
+  },
+  {
+   "explication": "Un récit d'origine formé plus tard, sans événement précis",
+   "appui": "Les textes prennent leur forme longtemps après, et les premiers villages israélites ressemblent à ceux du pays.",
+   "limite": "Cela explique mal pourquoi un peuple se donnerait des ancêtres esclaves, et pourquoi le souvenir de l'Égypte est si ancien.",
+   "sources": [
+    "exode-wibilex",
+    "dever-nova",
+    "prophetes-lsg"
+   ]
+  },
+  {
+   "explication": "Un événement réel et massif, dont les traces manquent",
+   "appui": "Les pharaons racontaient peu leurs échecs, et le carbone 14 montre que des présences peuvent échapper aux fouilles.",
+   "limite": "Une foule de cette taille aurait changé le peuplement de Canaan, ce que les relevés ne montrent pas ; Jéricho était en ruine depuis longtemps.",
+   "sources": [
+    "zin-2007",
+    "dever-nova",
+    "S-098",
+    "S-261"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "cle": "prophetes-lsg",
+   "reference": "Bible, trad. Louis Segond 1910 : Osée 11.1 et Amos 9.7 (Bible Gateway)",
+   "domaine": "texte biblique",
+   "statut": "verifie",
+   "url": "https://www.biblegateway.com/passage/?search=Os%C3%A9e+11%3A1&version=LSG",
+   "controle": "2026-12-28, CLAUDE, deux versets lus : fils appelé hors d'Égypte, sortie d'Israël comparée à celle des Philistins et des Syriens (T-10, F-16)"
+  },
+  {
+   "cle": "exode-wibilex",
+   "reference": "« Exodustradition », WiBiLex, Deutsche Bibelgesellschaft, en allemand",
+   "domaine": "exégèse",
+   "statut": "verifie",
+   "url": "https://www.die-bibel.de/ressourcen/wibilex/altes-testament/exodustradition",
+   "controle": "2026-12-28, CLAUDE, article lu par passages : sources extérieures muettes, première mise par écrit après 722 av. J.-C. selon l'auteur, noyau historique non assuré (T-10, F-16)"
+  },
+  {
+   "cle": "merenptah-bas",
+   "reference": "« The Merneptah Stela: Israel Enters History », bibliothèque de la Biblical Archaeology Society",
+   "domaine": "archéologie",
+   "statut": "verifie",
+   "url": "https://library.biblicalarchaeology.org/sidebar/the-merneptah-stela-israel-enters-history/",
+   "controle": "2026-12-28, CLAUDE, encadré lu : traduction des lignes sur Canaan, vers 1208 av. J.-C., signe désignant un peuple (T-10, F-16)"
+  },
+  {
+   "cle": "anastasi-cojs",
+   "reference": "« Papyrus Anastasi V, c. 1200 BCE », Center for Online Judaic Studies, d'après H. Shanks (dir.), Ancient Israel, 1999",
+   "domaine": "archéologie",
+   "statut": "verifie",
+   "url": "https://cojs.org/papyrus_anastasi_v-_c-_1200_bce/",
+   "controle": "2026-12-28, CLAUDE, traduction et commentaire lus : deux esclaves en fuite, Migdol, « does not confirm the Israelite Exodus » (T-10, F-16)"
+  },
+  {
+   "cle": "ipouour-gardiner",
+   "reference": "A. H. Gardiner, The Admonitions of an Egyptian Sage, Hinrichs, 1909, texte numérisé (Internet Archive)",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://archive.org/stream/admonitionsofegy00gard/admonitionsofegy00gard_djvu.txt",
+   "controle": "2026-12-28, CLAUDE, passages lus : fleuve de sang (2, 10), Delta occupé par des Asiatiques, discussion de la date (T-10, F-16)"
+  },
+  {
+   "cle": "ipouour-enmarch",
+   "reference": "R. Enmarch, A World Upturned, Oxford University Press et British Academy, 2009, présentation de l'éditeur",
+   "domaine": "histoire",
+   "statut": "verifie",
+   "url": "https://www.theportobellobookshop.com/9780197264331",
+   "controle": "2026-12-28, CLAUDE, présentation lue chez un libraire : poème du Moyen Empire, vers 1980-1630 av. J.-C. ; livre non ouvert (T-10, F-16)"
+  },
+  {
+   "cle": "piramses-wibilex",
+   "reference": "E. B. Pusch, H. Franzmeier, « Pi-Ramesse », WiBiLex, Deutsche Bibelgesellschaft, en allemand",
+   "domaine": "archéologie",
+   "statut": "verifie",
+   "url": "https://www.die-bibel.de/ressourcen/wibilex/altes-testament/pi-ramesse",
+   "controle": "2026-12-28, CLAUDE, article lu par passages : fondation sous les Ramsès, Avaris au sud, mesures de 1996 à 2012, plusieurs kilomètres carrés (T-10, F-16)"
+  },
+  {
+   "cle": "cades-bas",
+   "reference": "« Wilderness Wanderings: Where is Kadesh? », Bible History Daily, d'après D. Ussishkin, L. Singer-Avitz, H. Shanks, Biblical Archaeology Review, 2015",
+   "domaine": "archéologie",
+   "statut": "verifie",
+   "url": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-places/wilderness-wanderings-where-is-kadesh/",
+   "controle": "2026-12-28, CLAUDE, page lue : rien avant le Xe siècle selon Cohen, tessons des XIIe-XIe siècles selon Singer-Avitz (T-10, F-16)"
+  },
+  {
+   "cle": "zin-2007",
+   "reference": "H. J. Bruins, J. van der Plicht, « Radiocarbon Dating the Wilderness of Zin », Radiocarbon 49(2), 2007, p. 481-497",
+   "domaine": "archéologie",
+   "statut": "verifie",
+   "url": "https://doi.org/10.1017/S0033822200042417",
+   "controle": "2026-12-28, CLAUDE, PDF ouvert, résumé, passages sur le vide du deuxième millénaire et conclusion lus (T-10, F-16)"
+  },
+  {
+   "cle": "dever-nova",
+   "reference": "W. Dever, entretien « Archeology of the Hebrew Bible », NOVA, PBS, 2008",
+   "domaine": "archéologie",
+   "statut": "verifie",
+   "url": "https://www.pbs.org/wgbh/nova/article/archeology-hebrew-bible/",
+   "controle": "2026-12-28, CLAUDE, entretien lu par passages : pas de preuve directe, événement plus modeste, environ 300 villages (T-10, F-16)"
+  },
+  {
+   "cle": "hoffmeier-hess",
+   "reference": "R. Hess, recension de J. K. Hoffmeier, Israel in Egypt, Oxford University Press, 1997, Denver Journal",
+   "domaine": "archéologie",
+   "statut": "verifie",
+   "url": "https://denverjournal.denverseminary.edu/the-denver-journal-article/israel-in-egypt-the-evidence-for-the-authenticity-of-the-exodus-tradition/",
+   "controle": "2026-12-28, CLAUDE, recension lue par passages : Sémites en Égypte, lieux de l'Exode, date discutée ; livre non ouvert (T-10, F-16)"
+  },
+  {
+   "cle": "manethon-josephe",
+   "reference": "Flavius Josèphe, Contre Apion, livre I, §14 à 27, trad. anglaise W. Whiston",
+   "domaine": "texte primaire",
+   "statut": "verifie",
+   "url": "https://penelope.uchicago.edu/josephus/apion-1.html",
+   "controle": "2026-12-28, CLAUDE, §26 et 27 lus : bergers partis vers Jérusalem, puis lépreux, selon Manéthon ; critique de Josèphe (T-10, F-16)"
+  },
+  {
+   "cle": "wolpe-2004",
+   "reference": "D. Wolpe, « Did the Exodus Really Happen? », Beliefnet, 2004",
+   "domaine": "théologie",
+   "statut": "verifie",
+   "url": "https://www.beliefnet.com/faiths/judaism/2004/12/did-the-exodus-really-happen.aspx",
+   "controle": "2026-12-28, CLAUDE, article lu : pas de preuve fiable, études du peuplement, quelques esclaves partis jugés probables (T-10, F-16)"
+  }
+ ]
+}
