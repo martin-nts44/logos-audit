@@ -7,6 +7,7 @@
  *   node revisions.mjs file                         affiche l'ordre des tentatives
  *   node revisions.mjs dossier R-01 O-109 P-052 …   écrit dans _tmp/lots/ ce que lisent l'attaquant et le défenseur
  *   node revisions.mjs faits R-01                   réunit les faits à contrôler
+ *   node revisions.mjs assembler R-01 <choix.json>  écrit data/revisions/R-01.json et ajoute les sources contrôlées au registre
  *   node revisions.mjs verifier [R-01]              contrôle la forme des lots de révision
  *   node revisions.mjs a_juger R-01                 mêle les versions 2 à 10 témoins, sous des codes
  *   node revisions.mjs juge <a_juger.json> <avis.json>   contrôle un fichier d'avis
@@ -119,9 +120,58 @@ function dossierLot(nom, ids) {
 /** Réunit les faits avancés par les deux camps, numérotés, pour le vérificateur. */
 function faits(nom) {
   const l = ['attaque', 'defense'].flatMap(c => lireSi(resolve(racine, '_tmp/lots', `${nom}_${c}.json`), []).flatMap(e => (e.faits ?? []).map(f => ({ id: e.id, avance_par: c, ...f }))));
-  const tri = l.sort((a, b) => a.id.localeCompare(b.id)).map((f, i) => ({ n: i + 1, ...f }));
+  const tri = l.filter(f => f.decisif !== false).sort((a, b) => a.id.localeCompare(b.id)).map((f, i) => ({ n: i + 1, ...f }));
   ecrire(resolve(racine, '_tmp/lots', nom + '_faits.json'), tri);
   console.log(nom, tri.length, 'faits,', tri.filter(f => f.decisif).length, 'décisifs');
+}
+
+/**
+ * Assemble un lot à partir de l'attaque, de la défense, des contrôles et des choix de l'orchestrateur.
+ * choix.json : { "O-001": { resume, reponse, replique, argument?, propositions? } }. « = » reprend le texte de l'attaquant
+ * ou du défenseur tel quel ; { base: "=", changer: [["avant", "après"]] } le reprend avec des corrections.
+ */
+function assembler(nom, fichierChoix) {
+  const sortie = resolve(revisions, nom + '.json');
+  if (existsSync(resolve(revisions, nom + '_a_juger.json'))) throw new Error('déjà soumis aux juges');
+  const tmp = f => lire(resolve(racine, '_tmp/lots', `${nom}_${f}.json`));
+  const [att, def, listeFaits, controles] = [tmp('attaque'), tmp('defense'), tmp('faits'), tmp('controles')];
+  const choix = lire(fichierChoix), par = new Map(args().map(e => [e.id, e]));
+  const reg = resolve(racine, '04_Sources_et_References.md');
+  let registre = readFileSync(reg, 'utf8').replace(/\r\n/g, '\n');
+  const cle = u => u.replace(/^https?:\/\/(www\.)?/, '').replace(/#.*$/, '').replace(/\/$/, '');
+  const connues = new Map([...registre.matchAll(/^\| (S-\d{3,4}) \|.*?(https?:\/\/[^\s|]+)/gm)].map(m => [cle(m[2]), m[1]]));
+  let n = Math.max(3000, ...[...registre.matchAll(/^\| S-(3\d{3}) \|/gm)].map(m => Number(m[1])));
+  const lignes = [], net = s => String(s ?? '').replace(/[|\n]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const texteDe = (v, origine, id) => {
+    if (v === '=') return origine;
+    if (typeof v === 'string') return v;
+    let s = v.base === '=' ? origine : v.base;
+    for (const [a, b] of v.changer) { if (!s.includes(a)) throw new Error(`${id} : « ${a} » absent`); s = s.replace(a, () => b); }
+    return s;
+  };
+  const entrees = att.map(a => {
+    const c = choix[a.id], d = def.find(x => x.id === a.id);
+    if (!c || !d) throw new Error(a.id + ' : choix ou défense absent');
+    const mes = listeFaits.filter(f => f.id === a.id).map(f => ({ f, k: controles.find(k => k.n === f.n) }));
+    const sources = new Set();
+    for (const { k } of mes) {
+      if (!k || !['exact', 'imprecis'].includes(k.constat) || !/^https?:/.test(k.url ?? '')) continue;
+      let id = connues.get(cle(k.url));
+      if (!id) {
+        id = 'S-' + (++n); connues.set(cle(k.url), id);
+        lignes.push(`| ${id} | ${net(k.reference)} | ${par.get(a.id).natures[0].replaceAll('_', ' ')} | verifie | ${k.url.trim()} | 2026-12-29, CLAUDE : ${net(k.lu)} |`);
+      }
+      sources.add(id);
+    }
+    return { id: a.id, resume: c.resume, ...(c.argument ? { argument: c.argument } : {}),
+      reponse: texteDe(c.reponse ?? '=', a.reponse, a.id), replique: texteDe(c.replique ?? '=', d.replique, a.id),
+      attaque: `${a.erreur.enonce} (${a.erreur.type === 'aucune' ? 'aucune erreur décisive trouvée' : 'type : ' + a.erreur.type}, force : ${a.force})`,
+      defense: d.forme_forte, limite: d.limite, propositions: c.propositions ?? [],
+      controles: mes.map(({ f, k }) => ({ fait: f.fait, avance_par: f.avance_par, constat: k?.constat ?? 'non_verifiable', phrase_juste: k?.phrase_juste, url: k?.url })), sources: [...sources] };
+  });
+  ecrire(sortie, entrees);
+  if (lignes.length) writeFileSync(reg, registre.trimEnd() + '\n' + lignes.join('\n') + '\n');
+  console.log(nom, entrees.length, 'entrées,', lignes.length, 'sources ajoutées');
 }
 
 function verifier(seul) {
@@ -208,6 +258,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   else if (cmd === 'file') console.log(file().join(' '));
   else if (cmd === 'dossier') dossierLot(x, [y, ...reste]);
   else if (cmd === 'faits') faits(x);
+  else if (cmd === 'assembler') assembler(x, resolve(y));
   else if (cmd === 'verifier') rendre(verifier(x));
   else if (cmd === 'a_juger') aJuger(x);
   else if (cmd === 'juge') rendre(juge(resolve(x), resolve(y)));
