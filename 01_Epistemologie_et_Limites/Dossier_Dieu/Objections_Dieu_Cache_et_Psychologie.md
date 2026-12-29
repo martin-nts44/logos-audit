@@ -52,6 +52,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Trouver un bien important qui exige vraiment l’incroyance sincère ferait passer l’argument à « affaibli ». Démontrer qu’un amour parfait exclut tout délai le ferait passer à « tient ».
 - **Motif du juge 1 :** Le raisonnement est valide et l'existence d'incroyants sincères est bien appuyée. Le désaccord porte sur la prémisse que l'amour parfait exige une relation consciente possible à tout moment, que chaque camp peut raisonnablement accepter ou refuser.
 - **Motif du juge 2 :** Pour la cible qui promet une relation consciente toujours accessible, un chercheur sincère incapable de croire pose directement problème. Espérer que quelqu’un existe ne suffit pas à reconnaître sa présence, et un délai abandonne la disponibilité permanente.
+- **Entendu dans :** [V-02 à 16:57](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=1017s), [V-03 à 12:28](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=748s), [V-04 à 1:13:08](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=4388s), [V-09 à 25:44](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1544s), [V-11 à 13:54](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=834s), [V-26 à 0:44](https://www.youtube.com/watch?v=7hBpZ-ystOg&t=44s), [V-26 à 2:09](https://www.youtube.com/watch?v=7hBpZ-ystOg&t=129s), [V-26 à 3:34](https://www.youtube.com/watch?v=7hBpZ-ystOg&t=214s), [V-26 à 5:18](https://www.youtube.com/watch?v=7hBpZ-ystOg&t=318s), [V-27 à 37:39](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2259s)
 - **Sources :** S-185, S-154
 
 ## O-027 La croyance en Dieu suit la carte du monde
@@ -65,6 +66,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une raison indépendante de penser que Dieu accepterait un tel écart l’affaiblirait. Montrer que ces hypothèses sont ajoutées après coup, seulement pour sauver la thèse, le renforcerait.
 - **Motif du juge 1 :** La carte des croyances est mieux prévue par la culture seule, sauf si l'on ajoute des hypothèses sur le salut et la transmission entre humains. Ces ajouts sont raisonnables pour certains croyants et refusés par d'autres.
 - **Motif du juge 2 :** La transmission sociale explique une part du regroupement même si Dieu existe. La persistance des écarts reste gênante pour une connaissance universelle dès cette vie.
+- **Entendu dans :** [V-12 à 28:08](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=1688s), [V-20 à 20:53](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1253s)
 - **Sources :** S-185, S-194
 
 ## O-028 Que deviennent ceux qui n’ont jamais entendu parler de Jésus ?
@@ -78,6 +80,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une raison indépendante de penser que tous les non-évangélisés perdus auraient refusé, ou une explication montrant qu’exiger une foi impossible à avoir peut être juste.
 - **Motif du juge 1 :** Contre la doctrine stricte jointe à un Dieu juste qui veut sauver tout le monde, les réponses solides abandonnent la doctrine. L'hypothèse de Craig est seulement possible en logique, et rien ne la rend plausible à l'échelle de peuples entiers.
 - **Motif du juge 2 :** Contre la doctrine stricte jointe à un Dieu qui veut le salut de tous, l'objection reste entière. La plupart des réponses abandonnent cette doctrine, et l'hypothèse de Craig est seulement possible, sans rien qui la rende croyable.
+- **Entendu dans :** [V-05 à 4:22](https://www.youtube.com/watch?v=tygtsVbfgwM&t=262s), [V-12 à 28:08](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=1688s), [V-27 à 32:48](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1968s)
+- **Textes traduits depuis un témoin ancien :** L-038 (Coran 3,85) ; L-029 (Jean 14,6) ; L-059 (Bhagavad-Gita 9, 23 et 9, 29). Voir [[Traductions_Passages]]
 - **Sources :** S-186, S-187, S-188
 
 ## O-029 S’il existait, Dieu pourrait se montrer clairement
@@ -91,6 +95,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une bonne raison de croire qu’un signe plus clair ferait plus de mal que de bien affaiblirait l’argument. La preuve que Dieu, tel qu’on le décrit, veut avant tout que chacun sache qu’il existe le renforcerait.
 - **Motif du juge 1 :** L'argument suppose que Dieu veut avant tout être reconnu comme un fait, ce que beaucoup de croyants refusent. Mais dire qu'un signe clair détruirait la liberté est aussi une prémisse contestable, que les récits bibliques eux-mêmes affaiblissent.
 - **Motif du juge 2 :** Des signes plus clairs pourraient informer sans forcer l’amour. Leur absence pèse selon la priorité qu’un tel Dieu donnerait à une reconnaissance publique par rapport à ses autres buts.
+- **Entendu dans :** [V-03 à 27:11](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=1631s), [V-09 à 7:51](https://www.youtube.com/watch?v=TSyYf_Kokos&t=471s), [V-09 à 12:16](https://www.youtube.com/watch?v=TSyYf_Kokos&t=736s), [V-09 à 12:36](https://www.youtube.com/watch?v=TSyYf_Kokos&t=756s), [V-09 à 17:06](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1026s)
 - **Sources :** S-185, S-134, S-136
 
 ## O-030 Dieu se tait même pour ceux qui le cherchent de tout leur cœur
@@ -104,6 +109,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un signe distinctif, fixé d’avance, qui séparerait la « nuit obscure » d’une simple absence. Ou une étude suivant sur la durée des personnes qui cherchent sincèrement.
 - **Motif du juge 1 :** Le croyant dit que trouver n'est pas ressentir et que la promesse ne fixe pas de délai ; l'autre camp répond qu'une promesse que rien ne peut démentir ne dit plus grand-chose. Le cas de ceux qui cherchent sincèrement et perdent la foi reste sérieux, sans être décisif.
 - **Motif du juge 2 :** La réponse suppose que trouver Dieu peut se faire sans rien sentir et sans délai ; l'objection suppose qu'un chercheur sincère devrait finir par trouver de façon reconnaissable. Ceux qui perdent la foi après une vraie recherche pèsent lourd, mais leur cas ne peut pas être tranché de l'extérieur.
+- **Entendu dans :** [V-04 à 1:13:08](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=4388s), [V-09 à 25:44](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1544s)
+- **Textes traduits depuis un témoin ancien :** L-078 (L’homme et son dieu (ETCSL 5.2.4), lignes 28 à 32, 98 et 100 à 105 : la plainte). Voir [[Traductions_Passages]]
 - **Sources :** S-185, S-189, S-207
 
 ## O-031 Les premiers humains n’avaient pas l’idée d’un Dieu unique
@@ -117,6 +124,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des indices solides d’une croyance très ancienne en un Dieu unique et proche l’affaibliraient fortement. Des données plus sûres sur l’absence de cette idée le renforceraient.
 - **Motif du juge 1 :** L'étude suggère qu'un dieu actif n'était pas une idée première, mais elle ne permet que des déductions indirectes sur un passé très lointain. Le reste dépend d'un point disputé : un Dieu aimant devait-il se faire connaître clairement dès le début ?
 - **Motif du juge 2 :** La rareté des créateurs actifs dans l’échantillon pose une difficulté pour une relation universelle dès l’origine. La reconstitution ne permet pas de dater une longue absence de cette croyance dans toute l’humanité.
+- **Entendu dans :** [V-27 à 46:37](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2797s)
+- **Textes traduits depuis un témoin ancien :** L-080 (Hymne au temple de Kesh (ETCSL 4.80.2), lignes 1 à 9). Voir [[Traductions_Passages]]
 - **Sources :** S-185, S-190, S-196
 
 ## O-032 Les religions se contredisent, donc elles sont sans doute toutes fausses
@@ -130,6 +139,9 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Montrer que toutes les religions ont vraiment des preuves de même force ferait remonter l’argument. Une religion aux preuves nettement meilleures, reconnues hors de ses rangs, le ferait tomber.
 - **Motif du juge 1 :** « Une seule au plus est vraie » ne donne pas « toutes sont fausses », et encore moins « pas de Dieu ». La version modeste tient : une méthode qui mène à des résultats opposés doit être justifiée autrement.
 - **Motif du juge 2 :** « Une seule au plus est vraie » ne donne pas « toutes sont fausses », et encore moins « pas de Dieu ». La version modeste tient : s'appuyer seulement sur un texte sacré et des témoins est une méthode qui se trompe souvent, donc il faut des raisons vérifiables par les autres.
+- **Entendu dans :** [V-02 à 22:30](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=1350s), [V-03 à 15:32](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=932s), [V-09 à 53:08](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3188s)
+- **Textes traduits depuis un témoin ancien :** L-038 (Coran 3,85) ; L-039 (Coran 4,157) ; L-047 (Coran 112,1-4) ; L-066 (Udana 8.3 (Pataligamiya-vagga 3)) ; L-067 (Digha-Nikaya 1 (Brahmajala-sutta), 2.3-2.5, vol. I p. 17-18) ; L-068 (Anguttara-Nikaya 3.61 (numéro 62 dans l’édition birmane), partie sur le créateur, vol. I p. 173-174) ; L-074 (Feuilles d’or de Khin Ba (Sri Ksetra, Birmanie), premier extrait, feuilles I à III, ligne 1 : la chaîne des conditions) ; L-050 (Rig-Véda 1, 164, 46) ; L-052 (Brihadaranyaka-Upanishad 3, 9, 1 (combien de dieux ?)) ; L-055 (Chandogya-Upanishad 6, 8, 7 (« tat tvam asi »)) ; L-058 (Bhagavad-Gita 4, 7-8) ; L-059 (Bhagavad-Gita 9, 23 et 9, 29). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-05 (Une foule a vu une forme lumineuse à Zeitoun en 1968) ; F-06 (Une foule a vu le soleil bouger à Fatima en 1917) ; F-10 (Des corps de saints ou de maîtres ne se décomposent pas) ; F-11 (Des enfants se souviennent d'une vie passée) ; F-12 (Des statues hindoues ont bu du lait en septembre 1995) ; F-14 (La Lune a été fendue du temps de Mahomet). Voir [[Corpus_Affirmations]]
 - **Sources :** S-191, S-192
 
 ## O-033 Des gens aussi intelligents et honnêtes que vous pensent le contraire
@@ -156,6 +168,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Montrer que les raisons d’écarter Zeus s’appliquent une par une au Dieu unique ferait remonter l’argument. Un examen aussi sévère des deux côtés, réussi par une seule religion, le ferait tomber.
 - **Motif du juge 1 :** Rejeter mille dieux n'oblige pas à rejeter le dernier, surtout si les raisons de croire en lui sont d'un autre type. La demande de juger sa religion aussi sévèrement que les autres reste juste.
 - **Motif du juge 2 :** Rejeter tous les dieux sauf un n'oblige pas à rejeter le dernier, et les raisons d'écarter Zeus ne valent pas toutes contre un Dieu cause de tout. La règle de prudence reste bonne : examiner sa propre religion aussi sévèrement que celle des autres.
+- **Entendu dans :** [V-03 à 15:11](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=911s), [V-09 à 18:09](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1089s), [V-09 à 53:49](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3229s), [V-23 à 17:06](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=1026s), [V-23 à 21:13](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=1273s)
+- **Textes traduits depuis un témoin ancien :** L-005 (Exode 3,14) ; L-050 (Rig-Véda 1, 164, 46) ; L-052 (Brihadaranyaka-Upanishad 3, 9, 1 (combien de dieux ?)). Voir [[Traductions_Passages]]
 - **Sources :** S-193
 
 ## O-035 Tous les anciens dieux sont morts, le vôtre suivra
@@ -182,6 +196,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Montrer que presque aucun croyant n’a de raison indépendante de son éducation renforcerait l’argument. Des conversions massives fondées sur des preuves examinées publiquement l’affaibliraient.
 - **Motif du juge 1 :** Le fait statistique est solide, mais passer de « croyance héritée » à « aucun contact avec la vérité » ne suit pas, et l'argument touche aussi l'athée. Il reste que celui qui n'a que la transmission familiale devrait baisser sa confiance.
 - **Motif du juge 2 :** La transmission de convictions incompatibles justifie de réexaminer une foi héritée. Les chiffres de fidélité familiale ne disent pas quelles raisons chaque adulte a depuis examinées.
+- **Entendu dans :** [V-04 à 4:48](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=288s), [V-06 à 18:01](https://www.youtube.com/watch?v=dykLwHWB7qk&t=1081s), [V-09 à 26:47](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1607s), [V-09 à 53:49](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3229s), [V-15 à 3:52](https://www.youtube.com/watch?v=UqpQ73GGuNY&t=232s), [V-18 à 52:40](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3160s), [V-18 à 53:41](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3221s), [V-20 à 20:13](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1213s), [V-20 à 20:53](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1253s)
 - **Sources :** S-191, S-194
 
 ## O-037 Des expériences et des conversions dans tous les sens
@@ -195,6 +210,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des expériences qui apporteraient, dans une seule religion et sous contrôle, des informations vérifiables et impossibles à connaître autrement.
 - **Motif du juge 1 :** Des certitudes intérieures égales mènent à des doctrines incompatibles, donc elles ne peuvent pas prouver une religion précise. Alston défend le droit de croire de celui qui vit l'expérience, et Hick renonce aux doctrines : aucun ne rétablit cette preuve.
 - **Motif du juge 2 :** Une même certitude accompagne des doctrines incompatibles. La confiance personnelle et l’hypothèse d’une source commune ne donnent aucun moyen de choisir entre elles par cette certitude seule.
+- **Entendu dans :** [V-03 à 22:50](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=1370s), [V-11 à 26:41](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=1601s), [V-12 à 47:19](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=2839s), [V-13 à 8:29](https://www.youtube.com/watch?v=ylxJCh8aNxs&t=509s), [V-13 à 13:47](https://www.youtube.com/watch?v=ylxJCh8aNxs&t=827s), [V-18 à 33:27](https://www.youtube.com/watch?v=eiurNQntyqQ&t=2007s), [V-18 à 53:41](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3221s), [V-23 à 12:41](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=761s)
+- **Textes traduits depuis un témoin ancien :** L-055 (Chandogya-Upanishad 6, 8, 7 (« tat tvam asi »)). Voir [[Traductions_Passages]]
 - **Sources :** S-207, S-194
 
 ## O-038 Notre cerveau voit des êtres partout, et Dieu en serait un effet
@@ -208,6 +225,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un mécanisme bien confirmé par des expériences, qui expliquerait en détail la croyance en un Dieu unique, renforcerait l’argument. D’autres échecs de réplication l’affaibliraient encore.
 - **Motif du juge 1 :** Le détecteur d'êtres trop sensible est une hypothèse mal confirmée, et l'origine d'une croyance ne montre pas qu'elle est fausse. Il reste une version modeste : le grand nombre de croyants est un indice plus faible qu'on ne le dit.
 - **Motif du juge 2 :** Les erreurs de détection possibles réduisent la portée du nombre de croyants. Il faudrait encore établir que ce mécanisme explique la diffusion de la croyance aussi bien en l’absence de Dieu.
+- **Entendu dans :** [V-09 à 13:59](https://www.youtube.com/watch?v=TSyYf_Kokos&t=839s), [V-09 à 33:15](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1995s)
 - **Sources :** S-196, S-197
 
 ## O-039 L’homme a fait Dieu à son image
@@ -221,6 +239,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une expérience montrant que des croyants reçoivent de façon régulière un avis commun, contraire au leur, l’affaiblirait. La même étude reproduite dans beaucoup de religions le renforcerait.
 - **Motif du juge 1 :** L'étude montre que les croyants projettent leurs avis sur Dieu, pas que Dieu est inventé, car on projette aussi ses idées sur des personnes réelles. Il reste une critique solide de la prétention à connaître sa volonté par l'intuition.
 - **Motif du juge 2 :** Le déplacement des opinions attribuées à Dieu révèle un biais dans le jugement des croyants. Il ne permet de conclure ni que tout discernement est vain ni que son objet est fictif.
+- **Entendu dans :** [V-11 à 4:03](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=243s)
+- **Textes traduits depuis un témoin ancien :** L-067 (Digha-Nikaya 1 (Brahmajala-sutta), 2.3-2.5, vol. I p. 17-18). Voir [[Traductions_Passages]]
 - **Sources :** S-198
 
 ## O-040 On croit par besoin : le désir d’un père et la peur de la mort
@@ -234,6 +254,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des données montrant que la peur ou le désir suffisent à produire la foi, et que celle-ci disparaît avec eux, le renforceraient. Une foi fréquente là où elle contrarie tous les désirs l’affaiblirait.
 - **Motif du juge 1 :** L'origine d'une croyance dans un désir ne montre pas qu'elle est fausse, Freud le dit lui-même, et le lien mesuré avec la peur de la mort est faible. L'argument retire seulement sa valeur de preuve au besoin ressenti.
 - **Motif du juge 2 :** L'origine d'une croyance ne dit pas si elle est vraie, Freud l'admet, et le lien mesuré avec la peur de la mort est faible. Il reste une bonne règle : le désir de croire n'est pas une preuve et demande plus de prudence.
+- **Entendu dans :** [V-03 à 28:53](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=1733s), [V-04 à 4:48](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=288s), [V-06 à 16:29](https://www.youtube.com/watch?v=dykLwHWB7qk&t=989s), [V-06 à 18:01](https://www.youtube.com/watch?v=dykLwHWB7qk&t=1081s), [V-09 à 10:13](https://www.youtube.com/watch?v=TSyYf_Kokos&t=613s), [V-09 à 26:47](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1607s), [V-11 à 4:03](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=243s), [V-11 à 13:54](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=834s), [V-16 à 3:03](https://www.youtube.com/watch?v=Q6m28472q6Q&t=183s), [V-16 à 4:52](https://www.youtube.com/watch?v=Q6m28472q6Q&t=292s), [V-20 à 6:47](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=407s), [V-21 à 11:38](https://www.youtube.com/watch?v=q0HrSuRozPg&t=698s), [V-27 à 36:58](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2218s)
 - **Sources :** S-199, S-200
 
 ## O-041 La religion est l’opium du peuple
@@ -247,6 +268,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Montrer que la religion disparaît partout où la misère disparaît, et seulement là, renforcerait l’argument. Des religions fortes et durables dans des sociétés justes et prospères l’affaibliraient.
 - **Motif du juge 1 :** Qu'une croyance console ne dit pas si elle est vraie, donc le passage à Dieu ne marche pas. La critique de la religion comme moyen de faire accepter l'injustice garde des exemples historiques solides.
 - **Motif du juge 2 :** La réaction aux séismes appuie la fonction consolatrice de la religion. Elle ne permet de conclure ni à la passivité politique générale ni à la fausseté des croyances.
+- **Entendu dans :** [V-21 à 8:36](https://www.youtube.com/watch?v=q0HrSuRozPg&t=516s)
 - **Sources :** S-201, S-202, S-207
 
 ## O-042 Les dieux qui punissent auraient été inventés pour tenir les foules
@@ -260,6 +282,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un accord sur l’ordre des événements, obtenu avec des données complètes. Même alors, il faudrait un argument de plus pour passer de « utile » à « faux ».
 - **Motif du juge 1 :** L'ordre historique entre dieux moraux et grandes sociétés est disputé, et l'utilité d'une croyance ne montre pas qu'elle est fausse. Il reste une explication sociale possible, qui affaiblit l'indice tiré de la diffusion de ces croyances.
 - **Motif du juge 2 :** La coopération peut favoriser la diffusion de la croyance sans expliquer sa naissance ni exclure sa vérité. L’ordre historique incertain fragilise encore le scénario proposé.
+- **Affirmations remontées à leur origine :** F-15 (La morale a des racines dans l'évolution) ; F-17 (La religion rend plus généreux, ou plus violent). Voir [[Corpus_Affirmations]]
 - **Sources :** S-203, S-196
 
 ## O-043 Les prophètes étaient peut-être épileptiques
@@ -299,6 +322,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un critère indépendant qui séparerait les rencontres véritables des hallucinations. Ou des informations vérifiables, obtenues pendant ces expériences et impossibles à connaître autrement.
 - **Motif du juge 1 :** Produire l'expérience par une molécule fait baisser sa valeur de preuve, mais ne montre pas qu'elle est toujours trompeuse. Voir la drogue comme une illusion ou comme une ouverture dépend de ce que chacun admet au départ, même si le manque de contrôle extérieur pèse contre l'expérience.
 - **Motif du juge 2 :** Qu'une molécule déclenche l'expérience ne montre pas que l'expérience est toujours trompeuse, donc « ne prouve rien » est trop fort. Mais sans contrôle extérieur, elle reste un indice faible, surtout pour ceux qui ne l'ont pas vécue.
+- **Affirmations remontées à leur origine :** F-08 (Les expériences de mort imminente sont les mêmes partout). Voir [[Corpus_Affirmations]]
 - **Sources :** S-206, S-207
 
 ## O-046 « Tout ce que vous demanderez, je le ferai » : les prières restent sans effet
@@ -325,6 +349,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un seul membre restitué, avec examens médicaux avant et après et contrôle indépendant.
 - **Motif du juge 1 :** Un Dieu qui guérirait régulièrement et visiblement devrait aussi le faire là où le corps ne se répare pas seul. Le cas de Calanda est unique et disputé, et l'idée de signes rares abandonne la cible.
 - **Motif du juge 2 :** Des guérisons régulières et visibles rendent surprenante l’absence de repousse humaine solidement documentée. Le récit contesté de Calanda ne suffit pas à expliquer cette répartition.
+- **Affirmations remontées à leur origine :** F-07 (Des guérisons restent inexpliquées à Lourdes). Voir [[Corpus_Affirmations]]
 - **Sources :** S-208, S-137
 
 ## O-048 On compte les prières exaucées et on oublie les autres
@@ -338,6 +363,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des carnets de prières tenus d’avance, avec toutes les demandes et tous les résultats, qui dépasseraient nettement ce que donne le hasard.
 - **Motif du juge 1 :** Sans le compte des prières restées sans effet, des témoignages d'exaucement ne mesurent rien. La réponse rappelle avec raison qu'un cas précis n'est pas réfuté pour autant, mais l'argument ne dit pas cela : il dit que ces récits ne prouvent pas.
 - **Motif du juge 2 :** Compter les seules réussites ne permet pas de savoir si elles dépassent ce que produirait le hasard. Un récit soigneusement vérifié peut lui aussi avoir été sélectionné pour son succès.
+- **Entendu dans :** [V-18 à 13:48](https://www.youtube.com/watch?v=eiurNQntyqQ&t=828s), [V-18 à 23:02](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1382s), [V-23 à 10:58](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=658s), [V-24 à 19:25](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=1165s)
 - **Sources :** S-192, S-195, S-126
 
 ## O-049 Les plus intelligents et les grands savants ne croient pas
@@ -351,6 +377,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des études qui suivraient les mêmes personnes et montreraient que l’examen des arguments, et non le milieu, fait perdre ou gagner la foi.
 - **Motif du juge 1 :** Le lien avec l'intelligence est très faible, et l'avis de savants d'un autre domaine n'est pas une preuve. Le désaccord des philosophes compte contre l'idée que la raison mène tout droit à Dieu, mais la fiche oublie que les spécialistes de philosophie de la religion sont, eux, en majorité croyants.
 - **Motif du juge 2 :** Le lien avec l'intelligence est très faible, il varie selon les pays, et être savant ne rend pas expert sur Dieu. L'avis majoritaire des philosophes reste un indice contre l'idée que la raison mène tout droit à Dieu.
+- **Entendu dans :** [V-04 à 25:16](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1516s), [V-04 à 28:20](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1700s), [V-09 à 6:07](https://www.youtube.com/watch?v=TSyYf_Kokos&t=367s), [V-09 à 6:28](https://www.youtube.com/watch?v=TSyYf_Kokos&t=388s), [V-09 à 7:08](https://www.youtube.com/watch?v=TSyYf_Kokos&t=428s), [V-11 à 26:41](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=1601s), [V-18 à 31:04](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1864s), [V-18 à 33:27](https://www.youtube.com/watch?v=eiurNQntyqQ&t=2007s), [V-18 à 52:40](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3160s), [V-21 à 2:45](https://www.youtube.com/watch?v=q0HrSuRozPg&t=165s)
 - **Sources :** S-209
 
 ## O-050 Les pays les moins croyants vont très bien
@@ -364,6 +391,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Pour l’affirmation sociale, un effondrement durable de sociétés sécularisées à cause de la perte de la foi. Pour l’existence de Dieu, aucune statistique de ce genre ne peut trancher.
 - **Motif du juge 1 :** L'existence de pays peu croyants et prospères suffit contre l'idée que la foi est nécessaire à une société bonne. Mais passer de « on vit bien sans » à « ce n'est pas vrai » est une faute de raisonnement.
 - **Motif du juge 2 :** Les faits suffisent contre l'idée qu'une société s'effondre sans la foi. Mais passer de « on vit bien sans » à « c'est faux » ne suit pas, et le lien entre richesse et recul religieux ne prouve pas une cause.
+- **Entendu dans :** [V-04 à 1:05:08](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=3908s), [V-09 à 47:57](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2877s), [V-09 à 1:09:15](https://www.youtube.com/watch?v=TSyYf_Kokos&t=4155s)
 - **Sources :** S-202, S-194
 
 ## Liens du coffre

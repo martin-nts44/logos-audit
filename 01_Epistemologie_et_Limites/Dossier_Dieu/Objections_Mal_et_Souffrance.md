@@ -52,6 +52,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Démontrer qu'aucune raison, même inconnue, ne peut justifier un tout-puissant de permettre un seul mal ferait passer le verdict à « tient ».
 - **Motif du juge 1 :** La contradiction stricte demande qu'un être bon supprime toujours tout mal qu'il peut supprimer, ce qui n'est pas une vérité nécessaire ; Mackie l'a en partie concédé. Les versions fondées sur les probabilités ou sur les maux atroces restent debout.
 - **Motif du juge 2 :** La contradiction exige que la bonté exclue même un mal inséparable d’un bien. La possibilité de choix libres que Dieu ne pourrait dicter suffit à laisser cette prémisse sans preuve.
+- **Entendu dans :** [V-02 à 20:17](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=1217s), [V-14 à 1:25](https://www.youtube.com/watch?v=vn6szyVLUgU&t=85s), [V-19 à 3:48](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=228s), [V-21 à 1:01](https://www.youtube.com/watch?v=q0HrSuRozPg&t=61s)
+- **Textes traduits depuis un témoin ancien :** L-061 (Yasna 30, 3-5 (Gathas, les deux esprits)). Voir [[Traductions_Passages]]
 - **Sources :** S-161, S-160, S-173, S-182
 
 ## O-002 Dieu pouvait créer des êtres libres qui choisissent toujours le bien
@@ -104,6 +106,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un accord raisonné sur la question de savoir si un créateur a, ou non, les mêmes devoirs de secours qu'une personne humaine.
 - **Motif du juge 1 :** L'argument est solide si Dieu a les mêmes devoirs qu'un témoin humain et si aucun bien ne justifie de laisser faire. Le croyant rejette l'une ou l'autre de ces prémisses, au prix d'un sens moins ordinaire du mot « bon ».
 - **Motif du juge 2 :** Limiter les conséquences atroces préserverait de nombreux choix et protégerait les victimes. Reste à savoir si les mêmes responsabilités seraient possibles avec une telle garantie de secours.
+- **Entendu dans :** [V-19 à 4:50](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=290s)
 - **Sources :** S-167, S-160, S-161
 
 ## O-006 Des souffrances apparemment inutiles rendent Dieu improbable
@@ -117,6 +120,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un argument indépendant fixant la probabilité qu'une raison unique justifie tous les maux, ou montrant que nous verrions cette raison si elle existait.
 - **Motif du juge 1 :** Rowe suppose que ne voir aucune raison est un bon indice qu'il n'y en a pas ; le théisme sceptique le conteste, à un prix élevé pour notre jugement moral. La borne de Tooley dépend aussi de la probabilité de départ, comme la réplique le reconnaît.
 - **Motif du juge 2 :** Le poids des souffrances apparemment gratuites dépend de nos chances de reconnaître une justification éventuelle. Multiplier les cas ne règle pas la question si une même raison peut tous les couvrir.
+- **Entendu dans :** [V-27 à 21:09](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1269s)
 - **Sources :** S-161, S-160, S-162
 
 ## O-007 La douleur et le plaisir suivent la biologie, pas la morale
@@ -156,6 +160,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des preuves géologiques d'un monde animal sans maladie ni mort avant l'apparition de l'humain.
 - **Motif du juge 1 :** Les fossiles montrent maladie et mort bien avant l'humain, et les deux premières réponses abandonnent la thèse visée. La réponse oublie celle de William Dembski (Dieu aurait appliqué d'avance les effets du péché), mais elle est ajoutée pour les besoins de la cause et fait payer les animaux avant la faute.
 - **Motif du juge 2 :** Une seule maladie animale antérieure aux humains suffit contre la thèse universelle. Restreindre la faute aux humains ou invoquer les anges change la cause proposée.
+- **Textes traduits depuis un témoin ancien :** L-032 (Romains 5,12). Voir [[Traductions_Passages]]
 - **Sources :** S-174, S-173, S-175, S-160, S-178
 
 ## O-010 Créer par l'évolution, c'est créer par la lutte, la faim et la mort
@@ -182,6 +187,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une démonstration que tout monde stable et habitable contient des catastrophes comparables, ou qu'une intervention discrète détruirait un bien plus grand.
 - **Motif du juge 1 :** Le besoin de lois stables est une réponse sérieuse, mais elle n'explique pas pourquoi un tout-puissant n'aurait pas choisi d'autres lois ou des interventions discrètes. On ne sait pas montrer si une meilleure physique était possible.
 - **Motif du juge 2 :** La stabilité des lois et la vulnérabilité des bâtiments expliquent une partie du risque. Le désaccord subsiste sur les moyens de prévenir certaines catastrophes sans compromettre d’autres biens.
+- **Entendu dans :** [V-20 à 6:06](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=366s), [V-21 à 6:51](https://www.youtube.com/watch?v=q0HrSuRozPg&t=411s), [V-21 à 10:16](https://www.youtube.com/watch?v=q0HrSuRozPg&t=616s)
+- **Textes traduits depuis un témoin ancien :** L-014 (Isaïe 45,6-7). Voir [[Traductions_Passages]]
 - **Sources :** S-179, S-160, S-161, S-182
 
 ## O-012 Des enfants naissent pour souffrir et mourir : maladies de naissance et cancers
@@ -195,6 +202,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une raison précise et crédible pour laquelle un bien offert à l'enfant lui-même exigeait sa maladie.
 - **Motif du juge 1 :** C'est l'une des formes les plus fortes du problème du mal, car aucun agresseur libre n'est en cause et l'enfant n'en tire rien. Elle suppose pourtant qu'aucune raison inconnue ne peut exister, ce que le croyant refuse sans pouvoir donner cette raison.
 - **Motif du juge 2 :** La nécessité de variations biologiques ne justifie aucune agonie particulière. L’objection dépend de ce qu’on peut raisonnablement conclure de l’absence de raison visible pour l’enfant.
+- **Entendu dans :** [V-20 à 6:06](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=366s), [V-21 à 10:16](https://www.youtube.com/watch?v=q0HrSuRozPg&t=616s), [V-27 à 21:09](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1269s)
 - **Sources :** S-177, S-160, S-172, S-182
 
 ## O-013 Certains maux détruisent le sens d'une vie entière
@@ -221,6 +229,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une explication de ce qui distingue la sortie d'Égypte d'Auschwitz, et qui justifie d'agir dans un cas et pas dans l'autre.
 - **Motif du juge 1 :** Wyschogrod renonce à comprendre et accorde donc l'essentiel à Jonas, mais Berkovits garde une réponse par la liberté humaine. Cette réponse s'accorde mal avec les délivrances de la Bible, sans être réfutée.
 - **Motif du juge 2 :** Les délivrances bibliques fragilisent l’idée que toute intervention détruirait la liberté. Reste à savoir si comprendre en partie la bonté divine impose de comprendre cette absence de secours.
+- **Entendu dans :** [V-11 à 39:18](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=2358s)
 - **Sources :** S-180, S-161
 
 ## O-015 Dieu ferait des miracles, mais pas à Auschwitz
@@ -234,6 +243,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un critère clair, connu d'avance, qui prédirait où Dieu intervient et où il n'intervient pas.
 - **Motif du juge 1 :** L'objection est forte, car elle ferme l'excuse « Dieu n'intervient jamais ». Mais elle suppose que nous saurions quels cas Dieu devrait choisir, ce que le croyant conteste ; et l'idée du miracle comme simple signe n'explique pas l'absence dans les pires cas.
 - **Motif du juge 2 :** Les miracles admis obligent à expliquer pourquoi certains secours seraient prioritaires. Le désaccord porte sur ce que la bonté exige quand une intervention sert aussi de signe.
+- **Entendu dans :** [V-09 à 25:23](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1523s)
 - **Sources :** S-184, S-012, S-172
 
 ## O-016 Même si un peu de mal est utile, il y en a beaucoup trop
@@ -260,6 +270,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des données montrant que les épreuves suivent, même faiblement, le mérite, le besoin ou la force des personnes.
 - **Motif du juge 1 :** La répartition des morts d'enfants suit le lieu et l'époque, pas le mérite ni la force, et la réponse abandonne presque toute l'idée visée. Un dosage que personne ne peut constater n'est pas une défense.
 - **Motif du juge 2 :** L'inégalité massive selon le lieu et l'époque de naissance contredit un dosage selon le mérite ou la force. Les textes chrétiens cités rejettent eux-mêmes cette idée, et un dosage invisible n'explique rien.
+- **Entendu dans :** [V-21 à 6:51](https://www.youtube.com/watch?v=q0HrSuRozPg&t=411s)
 - **Sources :** S-178, S-177, S-183, S-386
 
 ## O-018 La souffrance brise aussi : elle ne fait pas toujours grandir
@@ -273,6 +284,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des études suivies dans le temps montrant que les pires souffrances améliorent en général le caractère, ou une raison pour laquelle la formation après la mort exige ces souffrances-là.
 - **Motif du juge 1 :** L'argument montre que la souffrance ne forme pas toujours ici-bas, mais Hick l'admet et compte sur une suite après la mort. Tout dépend donc de cette suite, que l'autre camp refuse, et la question « pourquoi pas sans cancer ? » reste sans bonne réponse.
 - **Motif du juge 2 :** Des souffrances qui détruisent la personne sont un vrai problème pour Hick, qui ne s'en sort qu'en prolongeant la formation après la mort. Cette suite est justement une prémisse que le critique refuse et que le croyant peut admettre.
+- **Entendu dans :** [V-14 à 3:07](https://www.youtube.com/watch?v=vn6szyVLUgU&t=187s), [V-14 à 10:43](https://www.youtube.com/watch?v=vn6szyVLUgU&t=643s)
 - **Sources :** S-160, S-161, S-181
 
 ## O-019 Un paradis futur ne justifie pas la torture d'un enfant
@@ -299,6 +311,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Montrer qu'on n'est jamais responsable d'un manque que l'on connaissait et que l'on pouvait combler sans effort.
 - **Motif du juge 1 :** Même si tout mal était un manque, il faudrait encore dire pourquoi un tout-puissant laisse ce manque : ne pas nourrir un enfant est aussi une faute. Augustin lui-même ajoute une autre explication.
 - **Motif du juge 2 :** Même une privation peut engager la responsabilité de celui qui aurait pu y remédier. La théorie du mal comme manque ne justifie donc pas à elle seule sa permission.
+- **Entendu dans :** [V-21 à 4:08](https://www.youtube.com/watch?v=q0HrSuRozPg&t=248s)
+- **Textes traduits depuis un témoin ancien :** L-061 (Yasna 30, 3-5 (Gathas, les deux esprits)) ; L-014 (Isaïe 45,6-7). Voir [[Traductions_Passages]]
 - **Sources :** S-165, S-168, S-173
 
 ## O-021 Si Dieu tire toujours un bien du mal, pourquoi l'empêcher ?
@@ -312,6 +326,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une preuve que croire tout mal finalement bénéfique supprime réellement le devoir de secours, et ne fait pas que l'affaiblir.
 - **Motif du juge 1 :** Nos devoirs dépendent de ce que nous savons, et ce que Dieu peut permettre n'est pas ce que nous pouvons laisser faire. L'argument garde une force plus limitée contre l'idée que chaque souffrance profite toujours à la victime.
 - **Motif du juge 2 :** Que les maux survenus soient finalement réparés ne rend pas préférable de les laisser arriver. La croyance peut affaiblir une motivation à secourir sans abolir le devoir.
+- **Entendu dans :** [V-14 à 0:22](https://www.youtube.com/watch?v=vn6szyVLUgU&t=22s), [V-14 à 10:43](https://www.youtube.com/watch?v=vn6szyVLUgU&t=643s), [V-21 à 8:36](https://www.youtube.com/watch?v=q0HrSuRozPg&t=516s)
 - **Sources :** S-170, S-162
 
 ## O-022 Punir les descendants pour la faute d'Adam est injuste
@@ -325,6 +340,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une théorie solide de la responsabilité montrant qu'on peut être coupable d'un acte antérieur à sa propre existence.
 - **Motif du juge 1 :** Être tenu pour coupable d'un acte commis avant sa naissance heurte l'idée même de culpabilité, et un représentant non choisi n'y change rien. La version catholique échappe à l'objection en abandonnant la culpabilité héritée ; l'idée que nous étions réellement « un » avec Adam reste très peu défendue.
 - **Motif du juge 2 :** Être représenté peut expliquer qu’on subisse des conséquences sans avoir agi. Il manque toujours une raison d’attribuer au nouveau-né une faute personnelle.
+- **Entendu dans :** [V-09 à 1:04:25](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3865s), [V-09 à 1:05:06](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3906s)
+- **Textes traduits depuis un témoin ancien :** L-044 (Coran 45,21-22) ; L-032 (Romains 5,12) ; L-006 (Exode 20,2-6 et 20,13-17) ; L-078 (L’homme et son dieu (ETCSL 5.2.4), lignes 28 à 32, 98 et 100 à 105 : la plainte). Voir [[Traductions_Passages]]
 - **Sources :** S-163, S-164, S-172, S-183
 
 ## O-023 Une faute finie ne mérite pas une peine infinie
@@ -338,6 +355,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Montrer qu'un choix pleinement lucide et libre du malheur sans fin est possible, ou qu'il est impossible.
 - **Motif du juge 1 :** L'argument est fort si la faute est finie, mais les défenseurs répondent que le damné continue de vouloir sa faute. Les deux camps ne s'accordent ni sur la mesure de la faute, ni sur la possibilité d'un refus libre et sans fin.
 - **Motif du juge 2 :** L'argument suppose que la faute est finie et close ; les défenseurs répondent qu'elle continue ou qu'elle se mesure à Dieu. Ces prémisses sont contestables, surtout celle du rang de l'offensé, mais pas démontrées fausses.
+- **Entendu dans :** [V-09 à 57:34](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3454s), [V-09 à 57:57](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3477s), [V-27 à 32:48](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1968s)
+- **Textes traduits depuis un témoin ancien :** L-044 (Coran 45,21-22). Voir [[Traductions_Passages]]
 - **Sources :** S-163, S-161, S-173, S-172
 
 ## O-024 Pourquoi créer des personnes que l'on sait damnées ?
@@ -351,6 +370,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un argument montrant qu'exister et être damné vaut mieux, pour la personne elle-même, que ne jamais exister.
 - **Motif du juge 1 :** Le théisme ouvert et l'universalisme quittent la cible, et la réponse de Craig n'est qu'une possibilité. Mais une réponse connue manque ici : si la connaissance de l'avenir dépend de ce qui arrivera vraiment, Dieu ne peut pas s'en servir pour décider de ne pas créer la personne ; la prémisse centrale reste donc discutable.
 - **Motif du juge 2 :** La liberté du damné ne décharge pas le créateur de sa décision initiale. La conclusion dépend toutefois du jugement que toute existence vouée à cette fin est un tort envers celui qui la reçoit.
+- **Entendu dans :** [V-27 à 32:48](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1968s)
 - **Sources :** S-163, S-164, S-161
 
 ## O-025 Et si Dieu était mauvais ? Les mêmes arguments marcheraient
@@ -364,6 +384,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un argument pour la bonté de Dieu qui ne puisse pas être retourné en faveur d'un dieu mauvais.
 - **Motif du juge 1 :** Le parallèle de Law est fort contre les excuses seules, mais le croyant peut défendre une différence de fond entre bien et mal (le mal comme manque, la bonté liée à la connaissance parfaite). Ces thèses sont contestées sans être réfutées.
 - **Motif du juge 2 :** Le retournement des justifications oblige à expliquer pourquoi on privilégie le bien. Sa portée dépend du lien contesté entre connaissance parfaite, liberté et volonté du bien.
+- **Textes traduits depuis un témoin ancien :** L-014 (Isaïe 45,6-7). Voir [[Traductions_Passages]]
 - **Sources :** S-168, S-165, S-160
 
 ## Liens du coffre

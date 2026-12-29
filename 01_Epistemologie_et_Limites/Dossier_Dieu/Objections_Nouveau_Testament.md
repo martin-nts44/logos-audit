@@ -52,6 +52,9 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un texte chrétien du Ier siècle disant clairement que Jésus n’a pas vécu sur terre, ou la preuve manuscrite que les mentions de Jacques ont été ajoutées.
 - **Motif du juge 1 :** Paul connaît le frère de Jésus, Josèphe et Tacite le mentionnent, et Nazareth a livré des vestiges du Ier siècle. La thèse ne tient qu'en ajoutant une explication spéciale pour chaque source, et presque tous les historiens, croyants ou non, la rejettent.
 - **Motif du juge 2 :** Les contacts de Paul et la mention de Jacques chez Josèphe favorisent une personne historique. La rareté des témoignages précoces limite surtout la précision de la biographie.
+- **Entendu dans :** [V-09 à 54:50](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3290s)
+- **Textes traduits depuis un témoin ancien :** L-031 (Romains 1,3-4) ; L-033 (1 Corinthiens 15,3-8). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-03 (Jésus a existé et a été crucifié sous Ponce Pilate). Voir [[Corpus_Affirmations]]
 - **Sources :** S-285, S-286, S-287, S-288, S-289, S-303
 
 ## O-127 Jésus serait une copie d’Horus, de Mithra ou d’Osiris
@@ -65,6 +68,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un texte ou une image d’avant le Ier siècle montrant l’un de ces dieux né d’une vierge, crucifié, puis ressuscité.
 - **Motif du juge 1 :** Les ressemblances précises (vierge, 25 décembre, douze disciples, croix, troisième jour) ne se trouvent pas dans les sources anciennes sur Horus, Mithra ou Osiris. Des parallèles généraux existent, mais ils ne font pas une copie.
 - **Motif du juge 2 :** Les ressemblances précises (vierge, douze disciples, croix, troisième jour) ne se trouvent pas dans les textes anciens sur Horus, Mithra ou Osiris. Des thèmes généraux communs existent, mais cela n'en fait pas une copie.
+- **Textes traduits depuis un témoin ancien :** L-063 (Yasht 19, 89-90 (le sauveur à venir et les morts qui se relèvent)) ; L-058 (Bhagavad-Gita 4, 7-8). Voir [[Traductions_Passages]]
 - **Sources :** S-290, S-291, S-292
 
 ## O-128 Aucun historien de son temps ne parle de Jésus
@@ -78,6 +82,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** La découverte d’une chronique complète de la Judée des années 30, qui parlerait de Jésus ou l’ignorerait tout en citant des prédicateurs comparables.
 - **Motif du juge 1 :** Le silence pèse peu, car la plupart des écrits de l'époque sont perdus et un prédicateur de Galilée intéressait peu Rome. Il reste une version modeste : la renommée de Jésus était sans doute plus locale que certains versets ne le disent.
 - **Motif du juge 2 :** Le silence des sources conservées invite à la prudence sur l’étendue de la renommée de Jésus. La perte des textes et les sujets choisis par les chroniqueurs empêchent de conclure que personne hors du groupe ne l’a remarqué.
+- **Entendu dans :** [V-09 à 55:11](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3311s)
+- **Affirmations remontées à leur origine :** F-03 (Jésus a existé et a été crucifié sous Ponce Pilate). Voir [[Corpus_Affirmations]]
 - **Sources :** S-293, S-285, S-286, S-287, S-094, S-096
 
 ## O-129 Le passage de Josèphe sur Jésus serait un faux
@@ -91,6 +97,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un manuscrit ou une citation du passage antérieurs à Eusèbe, ou un test de style au taux d’erreur connu sur des textes aussi courts.
 - **Motif du juge 1 :** Le faux complet n'est pas démontré : la notice retouchée est l'avis le plus courant, et la mention du livre 20 suffit comme indice de l'existence de Jésus. L'argument reste bon contre l'usage de ce texte comme preuve de la résurrection.
 - **Motif du juge 2 :** Conclure que tout le paragraphe est un faux dépasse les indices : la thèse la plus courante est un texte authentique retouché, et le livre 20 mentionne encore Jésus. Il reste vrai que ce passage ne peut pas servir de preuve indépendante de la résurrection.
+- **Affirmations remontées à leur origine :** F-03 (Jésus a existé et a été crucifié sous Ponce Pilate) ; F-04 (Des disciples ont dit avoir vu Jésus vivant après sa mort). Voir [[Corpus_Affirmations]]
 - **Sources :** S-286, S-040, S-041, S-046, S-114, S-115, S-116
 
 ## O-130 Matthieu détourne les prophéties de leur sens
@@ -104,6 +111,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un texte juif antérieur à Jésus lisant déjà Ésaïe 7.14 ou Osée 11.1 comme l’annonce du Messie à venir.
 - **Motif du juge 1 :** Dans leur contexte, ces textes parlent d'autre chose, et « Nazaréen » ne se trouve nulle part dans l'Ancien Testament. La lecture typologique défend l'honnêteté de Matthieu, mais elle abandonne la preuve par la prédiction, qui est la cible.
 - **Motif du juge 2 :** Le contexte des passages explique leur sens ancien sans annonce précise de Jésus. Une relecture à partir de sa vie ne fournit pas la prédiction indépendante requise pour la preuve.
+- **Textes traduits depuis un témoin ancien :** L-019 (Matthieu 1,23) ; L-013 (Isaïe 7,14). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-02 (Un peuple attendait un sauveur au Ier siècle, selon des auteurs non chrétiens). Voir [[Corpus_Affirmations]]
 - **Sources :** S-287, S-296
 
 ## O-131 Les Évangiles sont anonymes et tardifs
@@ -117,6 +126,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un manuscrit du début du IIe siècle avec un titre différent ou sans titre, ou une citation du Ier siècle nommant l’auteur.
 - **Motif du juge 1 :** Contre l'idée de témoins directs et sûrement identifiés, l'argument est solide : textes sans nom d'auteur dans le récit, dépendance envers Marc, attributions connues surtout au IIe siècle. Papias lui-même ne fait pas de Marc un témoin direct.
 - **Motif du juge 2 :** Même les attributions traditionnelles font de Marc un intermédiaire et Luc décrit sa collecte de témoignages. La date et le motif d’un ajout des titres restent conjecturaux, mais la certitude invoquée manque.
+- **Entendu dans :** [V-09 à 55:11](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3311s), [V-09 à 55:51](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3351s), [V-25 à 3:40](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=220s), [V-25 à 30:26](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=1826s), [V-27 à 39:21](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2361s)
+- **Affirmations remontées à leur origine :** F-03 (Jésus a existé et a été crucifié sous Ponce Pilate). Voir [[Corpus_Affirmations]]
 - **Sources :** S-294, S-295, S-287, S-291, S-037
 
 ## O-132 Les récits de la résurrection se contredisent
@@ -130,6 +141,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une reconstitution unique qui respecte tous les versets sans inventer d’épisode absent des textes.
 - **Motif du juge 1 :** Contre l'exactitude de chaque détail, les écarts sur les lieux, les messages et les réactions sont réels, et les accorder demande des scènes qu'aucun Évangile ne raconte. L'accord sur l'essentiel est vrai, mais ce n'est pas la cible.
 - **Motif du juge 2 :** Le silence des femmes et les consignes sur les lieux créent des tensions réelles. Des visites distinctes ou un récit condensé restent possibles, au prix d’hypothèses supplémentaires.
+- **Textes traduits depuis un témoin ancien :** L-023 (Marc 16,8) ; L-025 (Luc 24,15-16) ; L-033 (1 Corinthiens 15,3-8). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-04 (Des disciples ont dit avoir vu Jésus vivant après sa mort). Voir [[Corpus_Affirmations]]
 - **Sources :** S-287, S-037
 
 ## O-133 Judas meurt de deux façons différentes
@@ -143,6 +156,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une source du Ier siècle, indépendante des deux récits, sur l’achat du champ ou la mort de Judas.
 - **Motif du juge 1 :** Une contradiction stricte n'est pas prouvée, car on peut accorder les deux récits en ajoutant des détails. Ces ajouts sont forcés, et la réponse oublie la citation attribuée à Jérémie : la lecture naturelle reste celle de deux traditions différentes.
 - **Motif du juge 2 :** Les deux récits peuvent être accordés sans contradiction stricte, donc l'erreur n'est pas démontrée. Mais l'accord demande des détails absents des textes, et la lecture naturelle reste celle de deux traditions différentes, à quoi s'ajoute la citation attribuée à Jérémie.
+- **Textes traduits depuis un témoin ancien :** L-030 (Matthieu 27,5 et Actes 1,18). Voir [[Traductions_Passages]]
 - **Sources :** S-287
 
 ## O-134 Les deux généalogies de Jésus ne concordent pas
@@ -169,6 +183,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une inscription montrant Quirinius en charge de la Syrie, ou un recensement romain en Judée, du vivant d’Hérode.
 - **Motif du juge 1 :** L'écart entre Hérode et le recensement de l'an 6 est bien établi, et aucune des trois issues ne repose sur un document. La traduction par « avant » est peu naturelle en grec.
 - **Motif du juge 2 :** Le recensement attesté sous Quirinius reste postérieur à la mort d’Hérode même avec la date tardive proposée. Aucune preuve indépendante ne vient établir le recensement antérieur requis.
+- **Textes traduits depuis un témoin ancien :** L-024 (Luc 2,1-2). Voir [[Traductions_Passages]]
 - **Sources :** S-286, S-287, S-297, S-104, S-110
 
 ## O-136 Le massacre des innocents aurait été inventé
@@ -195,6 +210,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un auteur du Ier siècle, indépendant des chrétiens, décrivant ces ténèbres ou ces morts à Jérusalem.
 - **Motif du juge 1 :** Des morts vus par beaucoup de gens en ville auraient dû laisser une trace, au moins chez les autres auteurs chrétiens. La lecture symbolique abandonne la cible, et la mention de Thallus, perdue et indirecte, ne concerne que les ténèbres.
 - **Motif du juge 2 :** L’apparition publique de nombreux morts reste sans confirmation indépendante dans les sources invoquées. La lecture symbolique concède précisément la difficulté de la lecture littérale.
+- **Textes traduits depuis un témoin ancien :** L-020 (Matthieu 27,51-53). Voir [[Traductions_Passages]]
 - **Sources :** S-287, S-299, S-293, S-106, S-107
 
 ## O-138 La fin de Marc et la femme adultère ont été ajoutées
@@ -208,6 +224,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des manuscrits grecs du IIe ou du IIIe siècle contenant ces passages à leur place actuelle.
 - **Motif du juge 1 :** L'ajout de ces deux passages est admis par presque tous les spécialistes, croyants compris, et la réponse le reconnaît. Cela suffit contre l'idée d'un texte transmis sans aucun ajout, mais pas contre la foi en la résurrection.
 - **Motif du juge 2 :** Les manuscrits montrent clairement que ces deux passages sont des ajouts, et la réponse l'admet. Elle limite seulement les conséquences pour la foi, ce qui n'est pas la cible.
+- **Textes traduits depuis un témoin ancien :** L-023 (Marc 16,8) ; L-033 (1 Corinthiens 15,3-8) ; L-035 (1 Jean 5,7-8). Voir [[Traductions_Passages]]
 - **Sources :** S-078, S-085, S-287, S-295
 
 ## O-139 400 000 variantes : le texte d’origine serait perdu
@@ -221,6 +238,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un manuscrit très ancien montrant un texte largement différent du nôtre sur des chapitres entiers.
 - **Motif du juge 1 :** Le grand nombre de variantes vient du grand nombre de copies, et la plupart sont sans effet sur le sens, ce qu'Ehrman admet aussi. Reste une incertitude réelle mais locale, et un manque de données sur les premières décennies.
 - **Motif du juge 2 :** Compter les variantes sans tenir compte des copies et de leur accord exagère l’incertitude. Des doutes locaux et la possibilité de changements très anciens demeurent.
+- **Textes traduits depuis un témoin ancien :** L-022 (Marc 15,34) ; L-027 (Jean 1,18) ; L-035 (1 Jean 5,7-8). Voir [[Traductions_Passages]]
 - **Sources :** S-086, S-085, S-056, S-078
 
 ## O-140 Des lettres du Nouveau Testament portent de faux noms
@@ -234,6 +252,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une méthode au taux d’erreur mesuré sur des lettres grecques du Ier siècle, ou une citation très ancienne attribuant ces lettres à un autre.
 - **Motif du juge 1 :** Il suffit d'une seule lettre mal attribuée, et pour 2 Pierre comme pour les Pastorales le doute repose sur bien plus que le style. La réponse montre surtout que ce n'était pas toujours une tromperie, ce qui ne sauve pas l'idée que chaque lettre est de l'auteur nommé.
 - **Motif du juge 2 :** Le style seul ne tranche pas pour les lettres de Paul, et parler de tromperie dans tous les cas est discuté. Mais le dossier contre 2 Pierre reste fort, avec des doutes anciens et modernes, et un seul cas suffirait contre l'idée que chaque lettre est bien de l'auteur nommé.
+- **Entendu dans :** [V-25 à 23:41](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=1421s), [V-25 à 30:26](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=1826s)
 - **Sources :** S-301, S-295, S-287, S-047, S-048, S-068, S-069, S-070
 
 ## O-141 Jésus avait annoncé la fin pour sa génération
@@ -247,6 +266,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des textes juifs de l’époque où « la venue du Fils de l’homme » désigne clairement un événement comme la chute de Jérusalem, ou de bonnes raisons de penser que ces phrases ne viennent pas de Jésus.
 - **Motif du juge 1 :** La lecture simple de Marc 9.1 et 13.30 favorise nettement l'objection, et Marc 8.38 s'accorde mal avec l'année 70. Mais la lecture par Daniel 7 et l'idée de prophétie conditionnelle sont défendues par des spécialistes sérieux et ne sont pas réfutées.
 - **Motif du juge 2 :** Le langage du jugement et le délai annoncé favorisent la lecture d’une attente imminente. Les images de Daniel et le contexte de la chute du Temple permettent aussi de discuter ce qui devait arriver dans ce délai.
+- **Textes traduits depuis un témoin ancien :** L-021 (Marc 13,30-32) ; L-082 (1 Hénoch 46,1-3 (Livre des Paraboles)). Voir [[Traductions_Passages]]
 - **Sources :** S-287, S-300, S-304
 
 ## O-142 Constantin et Nicée auraient inventé la divinité de Jésus et choisi la Bible
@@ -260,6 +280,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un document du concile contenant une liste de livres, ou la preuve que les passages de Paul et de Pline ont été ajoutés après 325.
 - **Motif du juge 1 :** Des textes antérieurs de deux siècles et plus (Paul, Pline, Irénée) montrent déjà le culte de Jésus et les quatre Évangiles. Nicée n'a pas choisi la Bible, et aucun des deux camps n'y tenait Jésus pour un simple homme.
 - **Motif du juge 2 :** Paul et Pline attestent une dévotion au Christ bien avant Constantin, et Irénée défend déjà quatre Évangiles. La pression impériale à Nicée ne modifie pas cette chronologie.
+- **Entendu dans :** [V-11 à 4:44](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=284s), [V-25 à 5:06](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=306s)
+- **Textes traduits depuis un témoin ancien :** L-026 (Jean 1,1) ; L-027 (Jean 1,18) ; L-031 (Romains 1,3-4) ; L-034 (Philippiens 2,6-7). Voir [[Traductions_Passages]]
 - **Sources :** S-302, S-305, S-285, S-287
 
 ## O-143 La divinité de Jésus aurait grandi avec le temps
@@ -273,6 +295,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une source des années 30 ou 40 disant comment Jésus parlait de lui-même, ou comment ses premiers disciples le priaient.
 - **Motif du juge 1 :** L'idée d'une divinité ajoutée peu à peu se heurte à Paul, qui parle déjà très tôt d'un Christ existant avant sa naissance. Reste debout le point modeste : une croyance ancienne des disciples n'est pas forcément l'enseignement de Jésus.
 - **Motif du juge 2 :** Une montée lente vers la divinité ne va pas avec les dates : Paul parle déjà d'un Christ préexistant avant les Évangiles. Reste un point sérieux : une croyance précoce des disciples n'est pas forcément l'enseignement de Jésus lui-même.
+- **Entendu dans :** [V-25 à 12:59](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=779s), [V-27 à 39:21](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2361s)
+- **Textes traduits depuis un témoin ancien :** L-026 (Jean 1,1) ; L-027 (Jean 1,18) ; L-028 (Jean 8,58) ; L-031 (Romains 1,3-4) ; L-034 (Philippiens 2,6-7) ; L-081 (1 Hénoch 1,9 et Jude 14-15) ; L-082 (1 Hénoch 46,1-3 (Livre des Paraboles)) ; L-083 (1 Hénoch 48,2-6 (Livre des Paraboles)) ; L-085 (Évangile selon Thomas, parole 77). Voir [[Traductions_Passages]]
 - **Sources :** S-302, S-303, S-304, S-287
 
 ## O-144 L’Église aurait caché les autres évangiles
@@ -286,6 +310,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un évangile non retenu, daté du Ier siècle et indépendant des quatre autres.
 - **Motif du juge 1 :** Ces textes étaient discutés et rejetés au grand jour, et ils sont en général plus tardifs que les quatre Évangiles : l'idée d'une version d'origine cachée ne tient pas. Il reste vrai que le tri a été long, disputé, et que les textes condamnés ont cessé d'être recopiés.
 - **Motif du juge 2 :** Le rejet de certains textes a pu réduire leur transmission. Cela ne montre ni leur priorité historique ni une volonté de supprimer des témoignages plus fiables.
+- **Entendu dans :** [V-25 à 8:36](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=516s), [V-25 à 12:59](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=779s), [V-25 à 14:02](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=842s), [V-25 à 14:47](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=887s), [V-25 à 23:41](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=1421s), [V-25 à 34:21](https://www.youtube.com/watch?v=Ho0Aiec7ihU&t=2061s)
+- **Textes traduits depuis un témoin ancien :** L-084 (Évangile selon Thomas, prologue et paroles 1 à 3) ; L-085 (Évangile selon Thomas, parole 77) ; L-086 (Évangile selon Thomas, parole 114) ; L-087 (Évangile de Pierre 35-42). Voir [[Traductions_Passages]]
 - **Sources :** S-305, S-295, S-306
 
 ## O-145 Tombeau vide et apparitions : vol, erreur ou visions de deuil
@@ -299,6 +325,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un texte du Ier siècle décrivant le sort du corps, ou des cas bien documentés de visions de groupe comparables.
 - **Motif du juge 1 :** Aucune cause ordinaire n'explique bien l'ensemble à elle seule, mais plusieurs peuvent s'additionner. Le choix dépend surtout de la probabilité que l'on donne au départ à un miracle.
 - **Motif du juge 2 :** Plusieurs causes ordinaires peuvent se combiner, mais leur fréquence isolée ne donne pas celle de l’ensemble. La comparaison dépend du crédit accordé aux apparitions collectives et de la possibilité initiale du miracle.
+- **Textes traduits depuis un témoin ancien :** L-039 (Coran 4,157) ; L-025 (Luc 24,15-16) ; L-033 (1 Corinthiens 15,3-8) ; L-087 (Évangile de Pierre 35-42). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-04 (Des disciples ont dit avoir vu Jésus vivant après sa mort). Voir [[Corpus_Affirmations]]
 - **Sources :** S-307, S-308, S-286, S-287
 
 ## O-146 Aucun témoignage ne suffit pour croire un miracle
@@ -312,6 +340,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un miracle observé par des témoins nombreux et réellement séparés, avec des preuves matérielles conservées.
 - **Motif du juge 1 :** La version forte est fausse : assez de témoins vraiment indépendants peuvent rendre un miracle probable, et la chance de départ dépend de ce qu'on pense de Dieu. Il reste une exigence raisonnable que peu de récits remplissent.
 - **Motif du juge 2 :** Des témoignages suffisamment fiables et indépendants pourraient surmonter une faible probabilité initiale. La dépendance entre récits reste une objection sérieuse à examiner dans chaque cas.
+- **Entendu dans :** [V-03 à 7:50](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=470s), [V-18 à 50:14](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3014s), [V-23 à 12:41](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=761s)
+- **Affirmations remontées à leur origine :** F-04 (Des disciples ont dit avoir vu Jésus vivant après sa mort) ; F-05 (Une foule a vu une forme lumineuse à Zeitoun en 1968) ; F-06 (Une foule a vu le soleil bouger à Fatima en 1917) ; F-07 (Des guérisons restent inexpliquées à Lourdes) ; F-09 (Des personnes ont porté des stigmates d'origine inexpliquée) ; F-12 (Des statues hindoues ont bu du lait en septembre 1995) ; F-14 (La Lune a été fendue du temps de Mahomet). Voir [[Corpus_Affirmations]]
 - **Sources :** S-012
 
 ## O-147 D’autres faiseurs de miracles antiques : Apollonios, Vespasien
@@ -325,6 +355,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un récit de miracle rival, contemporain des faits et porté par plusieurs sources indépendantes, ou à l’inverse un critère accepté par tous qui ne retienne que ceux de Jésus.
 - **Motif du juge 1 :** Le choix « tout accepter ou tout refuser » est trop simple, car les témoignages n'ont ni la même date ni la même qualité. L'argument garde un point : un récit de miracle ne suffit pas seul, d'autant que Tacite rapporte aussi les guérisons de Vespasien en invoquant des témoins.
 - **Motif du juge 2 :** Le « tout ou rien » ne tient pas, car les dossiers n'ont ni la même date ni le même contexte ; celui de Vespasien est pourtant meilleur que présenté, puisque Tacite en parle aussi. Il reste qu'un récit de miracle, à lui seul, ne suffit pas à désigner le vrai Dieu.
+- **Affirmations remontées à leur origine :** F-02 (Un peuple attendait un sauveur au Ier siècle, selon des auteurs non chrétiens) ; F-10 (Des corps de saints ou de maîtres ne se décomposent pas) ; F-12 (Des statues hindoues ont bu du lait en septembre 1995) ; F-14 (La Lune a été fendue du temps de Mahomet). Voir [[Corpus_Affirmations]]
 - **Sources :** S-291, S-012
 
 ## O-148 Le martyre des apôtres est mal attesté
@@ -338,6 +369,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des sources des Ier ou IIe siècles, indépendantes entre elles, sur la mort des autres apôtres et sur ce qu’on leur reprochait.
 - **Motif du juge 1 :** L'affirmation courante sur les Douze n'est pas soutenue par les sources. Des quatre cas solides cités, deux seulement font partie des Douze (Pierre et Jacques fils de Zébédée), et la version réduite de l'argument ne prouve que la sincérité.
 - **Motif du juge 2 :** Les sources documentent seulement quelques morts et précisent rarement ce qu’une rétractation aurait changé. Paul et Jacques frère de Jésus ne font d’ailleurs pas partie des Douze.
+- **Entendu dans :** [V-03 à 20:03](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=1203s)
 - **Sources :** S-309, S-286, S-287
 
 ## O-149 La Trinité n’est pas dans la Bible
@@ -351,6 +383,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un texte chrétien du Ier siècle qui expose, ou qui exclut, l’égalité des trois personnes.
 - **Motif du juge 1 :** Le Nouveau Testament n'énonce pas la doctrine, mais il contient des affirmations qu'elle cherche à tenir ensemble. Qu'une telle déduction compte comme « enseignée par la Bible » se discute, même entre chrétiens.
 - **Motif du juge 2 :** L’absence de formule explicite fragilise la prétention à un enseignement évident. Elle laisse possible une déduction à partir de plusieurs passages, dont le sens reste débattu.
+- **Textes traduits depuis un témoin ancien :** L-047 (Coran 112,1-4) ; L-026 (Jean 1,1) ; L-027 (Jean 1,18) ; L-028 (Jean 8,58) ; L-034 (Philippiens 2,6-7) ; L-035 (1 Jean 5,7-8) ; L-088 (Didachè 7,1). Voir [[Traductions_Passages]]
 - **Sources :** S-302, S-078, S-287
 
 ## O-150 Punir un innocent à la place des coupables est injuste
@@ -364,6 +397,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un principe de justice largement accepté qui permette de transférer une faute grave, ou l’abandon de la version pénale par ceux qui la défendent.
 - **Motif du juge 1 :** L'idée qu'une peine ne se transfère pas est très forte, mais les défenseurs répondent par le consentement et par le fait que le juge prend la peine sur lui. Le désaccord porte sur ce qu'est une peine juste ; les autres modèles, eux, sortent de la cible.
 - **Motif du juge 2 :** L'argument suppose qu'une peine grave ne peut jamais passer à un innocent, même volontaire ; les défenseurs répondent que ce volontaire est le juge lui-même. Les autres modèles de salut ne défendent pas la cible, ils la quittent.
+- **Textes traduits depuis un témoin ancien :** L-015 (Isaïe 53,10-11). Voir [[Traductions_Passages]]
 - **Sources :** S-302, S-387
 
 ## Liens du coffre

@@ -52,6 +52,9 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une théorie testée de la gravité quantique (la physique des tout premiers instants) qui trancherait entre un premier instant et un état antérieur.
 - **Motif du juge 1 :** Le théorème dit que l'expansion ne se prolonge pas sans fin vers le passé, pas qu'il n'y avait rien avant : la « preuve » d'un commencement absolu n'est pas là. Il reste une version modeste : un commencement est possible et s'accorde avec une création.
 - **Motif du juge 2 :** La limite passée de certaines trajectoires ne suffit pas à exclure une phase physique antérieure. La création reste compatible avec ces résultats sans en découler.
+- **Entendu dans :** [V-02 à 6:23](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=383s), [V-03 à 1:08](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=68s), [V-04 à 20:49](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1249s), [V-04 à 31:13](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1873s), [V-11 à 15:57](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=957s), [V-17 à 3:28](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=208s), [V-18 à 43:40](https://www.youtube.com/watch?v=eiurNQntyqQ&t=2620s), [V-22 à 1:45](https://www.youtube.com/watch?v=lB54ddOWvIA&t=105s)
+- **Textes traduits depuis un témoin ancien :** L-042 (Coran 21,30) ; L-045 (Coran 51,47) ; L-001 (Genèse 1,1-3). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-01 (L'univers a eu un commencement) ; F-13 (Le Coran contient un savoir impossible au VIIe siècle). Voir [[Corpus_Affirmations]]
 - **Sources :** S-360, S-361, S-145, S-025
 
 ## P-027 L’univers est réglé avec précision pour permettre la vie
@@ -65,6 +68,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une théorie qui fixerait les constantes par nécessité, ou une observation indépendante d’autres univers. À l’inverse, une méthode admise par tous pour attribuer ces probabilités.
 - **Motif du juge 1 :** Le fait physique est assez bien admis, mais la probabilité des constantes et ce que Dieu voudrait restent des suppositions disputées. Le multivers, principale solution rivale, est tout aussi peu vérifié.
 - **Motif du juge 2 :** L'argument suppose qu'on peut parler de probabilité pour les constantes et deviner ce que Dieu voudrait ; la critique suppose qu'on ne le peut pas, ou qu'il existe d'autres univers. Aucune de ces prémisses n'est établie.
+- **Entendu dans :** [V-02 à 19:15](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=1155s), [V-03 à 1:21](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=81s), [V-04 à 22:52](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1372s), [V-04 à 37:04](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=2224s), [V-07 à 0:37](https://www.youtube.com/watch?v=kV319mkU8W8&t=37s), [V-08 à 3:56](https://www.youtube.com/watch?v=pbNWOS67Go8&t=236s), [V-09 à 15:02](https://www.youtube.com/watch?v=TSyYf_Kokos&t=902s), [V-11 à 14:15](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=855s), [V-17 à 2:24](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=144s), [V-20 à 2:02](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=122s), [V-20 à 3:04](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=184s), [V-22 à 14:23](https://www.youtube.com/watch?v=lB54ddOWvIA&t=863s)
 - **Sources :** S-028, S-049, S-144
 
 ## P-028 L’ordre du début de l’univers : une chance sur 10^(10^123)
@@ -78,6 +82,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une loi physique testée qui impose un départ de basse entropie, ou la preuve que tout état initial était également possible.
 - **Motif du juge 1 :** Le nombre mesure une taille dans un ensemble d'états ; il ne devient une chance que si l'état initial est tiré au sort à égalité, ce que rien n'établit. « Un choix, pas un hasard » oublie aussi la possibilité d'une loi. Il reste un vrai fait inexpliqué : un départ très ordonné.
 - **Motif du juge 2 :** La faible part des états compatibles avec ce début demande une explication. Sans distribution des états initiaux ni raison de prévoir cet ordre sous un créateur, elle ne désigne aucun choix.
+- **Entendu dans :** [V-17 à 2:45](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=165s), [V-22 à 14:23](https://www.youtube.com/watch?v=lB54ddOWvIA&t=863s)
+- **Affirmations remontées à leur origine :** F-01 (L'univers a eu un commencement). Voir [[Corpus_Affirmations]]
 - **Sources :** S-362, S-028
 
 ## P-029 La vie et l’information de l’ADN sont trop improbables sans intelligence
@@ -91,6 +97,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** La production en laboratoire, dans des conditions naturelles plausibles, d’un système qui se copie et évolue seul. À l’inverse, la preuve qu’aucun chemin chimique ne peut y mener.
 - **Motif du juge 1 :** Le calcul vise une seule suite exacte obtenue d'un coup, alors que beaucoup de suites conviennent et que le tri fait naître de l'information sans auteur. Il reste une vraie question ouverte, l'apparition du premier système qui se copie, mais une question ouverte n'est pas une preuve.
 - **Motif du juge 2 :** Le calcul est mal posé : il vise une seule suite exacte tirée d'un coup, alors que beaucoup de suites conviennent et que des essais peuvent s'accumuler. Dire que ce genre d'information vient toujours d'un esprit est aussi faux, car la sélection en produit ; l'origine de la vie reste ouverte, ce qui n'est pas un indice d'intelligence.
+- **Entendu dans :** [V-01 à 16:40](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=1000s), [V-04 à 38:48](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=2328s), [V-04 à 42:12](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=2532s), [V-09 à 9:53](https://www.youtube.com/watch?v=TSyYf_Kokos&t=593s), [V-11 à 19:24](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=1164s), [V-17 à 4:50](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=290s), [V-18 à 14:50](https://www.youtube.com/watch?v=eiurNQntyqQ&t=890s)
 - **Sources :** S-363
 
 ## P-030 Certains organes du vivant ne peuvent pas s’être formés par étapes
@@ -104,6 +111,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Un système vivant pour lequel on démontrerait qu’aucune étape intermédiaire ne pouvait servir à quoi que ce soit.
 - **Motif du juge 1 :** Il est faux qu'un système incomplet ne serve à rien : ses pièces peuvent avoir eu une autre fonction, ce que la biologie observe. Que toutes les étapes du flagelle ne soient pas connues ne rend pas l'évolution impossible, et cette impossibilité est ce que l'argument affirmait.
 - **Motif du juge 2 :** Retirer une pièce du système actuel ne reconstitue pas son histoire. Des étapes utiles à une autre fonction suffisent à invalider la déduction d’impossibilité, même si leur succession exacte reste inconnue.
+- **Entendu dans :** [V-11 à 20:44](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=1244s)
 - **Sources :** S-364
 
 ## P-031 L’explosion cambrienne est trop brusque pour l’évolution
@@ -130,6 +138,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une expérience où le résultat dépendrait de la présence d’un observateur conscient, et non du seul appareil de mesure.
 - **Motif du juge 1 :** En physique, « mesurer » ne veut pas dire « être vu par une conscience » : une interaction avec un appareil ou avec l'environnement suffit à la pratique. L'argument se détruit aussi lui-même, car un observateur permanent empêcherait les superpositions qu'on observe en laboratoire.
 - **Motif du juge 2 :** Une mesure physique ne requiert pas par définition une conscience. Même en adoptant cette interprétation, rien ne démontre la nécessité d’une observation permanente par un esprit unique.
+- **Entendu dans :** [V-03 à 2:52](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=172s)
 - **Sources :** S-366
 
 ## P-033 La résurrection explique le mieux les « faits minimaux »
@@ -143,6 +152,9 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une source ancienne et indépendante décrivant l’origine de cette croyance, ou un accord sur la probabilité de départ d’un miracle.
 - **Motif du juge 1 :** Les faits admis portent sur ce que les disciples ont cru vivre ; passer à la résurrection dépend de la probabilité accordée d'avance à Dieu, que l'argument ne fournit pas. Il reste une version modeste : si l'on admet déjà un Dieu qui agit, la résurrection devient une hypothèse sérieuse.
 - **Motif du juge 2 :** Les témoignages anciens rendent compte de convictions précoces. La préférence pour une intervention divine unique dépend de la plausibilité qu’on lui accorde face à plusieurs expériences humaines distinctes.
+- **Entendu dans :** [V-03 à 6:01](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=361s)
+- **Textes traduits depuis un témoin ancien :** L-039 (Coran 4,157) ; L-025 (Luc 24,15-16) ; L-033 (1 Corinthiens 15,3-8). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-03 (Jésus a existé et a été crucifié sous Ponce Pilate) ; F-04 (Des disciples ont dit avoir vu Jésus vivant après sa mort). Voir [[Corpus_Affirmations]]
 - **Sources :** S-367, S-012, S-370
 
 ## P-034 Le tombeau vide, découvert par des femmes
@@ -156,6 +168,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une découverte datée concernant la sépulture, ou une source non chrétienne du Ier siècle sur ce tombeau.
 - **Motif du juge 1 :** Le rôle des femmes est un indice réel contre une invention pure, mais un tombeau vide peut avoir une cause ordinaire, comme un corps déplacé. À lui seul, il ne mène ni à la résurrection ni au Dieu chrétien.
 - **Motif du juge 2 :** Les femmes étaient des visiteuses plausibles pour les soins funéraires, ce qui limite l’argument contre l’invention. Même un tombeau réellement vide laisse ouverte la cause de la disparition.
+- **Textes traduits depuis un témoin ancien :** L-023 (Marc 16,8) ; L-033 (1 Corinthiens 15,3-8). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-04 (Des disciples ont dit avoir vu Jésus vivant après sa mort). Voir [[Corpus_Affirmations]]
 - **Sources :** S-368, S-367, S-370
 
 ## P-035 Les apôtres sont morts en martyrs : on ne meurt pas pour un mensonge
@@ -169,6 +183,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Des sources du Ier siècle décrivant ces morts et leur motif, ou au contraire la trace d’un apôtre qui se rétracte.
 - **Motif du juge 1 :** L'argument écarte assez bien le mensonge organisé, mais un témoin sincère peut se tromper. Il ne vaut en outre que pour quelques personnes bien attestées, pas pour tous les apôtres.
 - **Motif du juge 2 :** Accepter des risques pour son témoignage rend une fraude moins plausible. Les témoins peuvent cependant se tromper sur ce qu’ils ont vécu, et les conditions du martyre restent mal connues.
+- **Entendu dans :** [V-03 à 8:17](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=497s), [V-03 à 20:03](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=1203s), [V-11 à 26:41](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=1601s)
+- **Affirmations remontées à leur origine :** F-04 (Des disciples ont dit avoir vu Jésus vivant après sa mort). Voir [[Corpus_Affirmations]]
 - **Sources :** S-369, S-370
 
 ## P-036 Un calcul de probabilité rend la résurrection presque certaine
@@ -182,6 +198,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Un accord sur la probabilité qu’un groupe endeuillé partage une telle conviction sans cause surnaturelle, et sur la fiabilité des récits.
 - **Motif du juge 1 :** Le chiffre de 10^44 vient surtout de treize témoins multipliés comme s'ils étaient indépendants, et il suppose des Évangiles déjà fiables. Il peut rester un indice pour qui accepte ces récits, mais pas une quasi-certitude.
 - **Motif du juge 2 :** Multiplier treize témoins comme s'ils étaient indépendants gonfle énormément le résultat, et le calcul suppose des Évangiles déjà fiables. Un soutien plus faible peut rester, mais il dépend alors surtout de la probabilité de départ.
+- **Affirmations remontées à leur origine :** F-04 (Des disciples ont dit avoir vu Jésus vivant après sa mort). Voir [[Corpus_Affirmations]]
 - **Sources :** S-370, S-012
 
 ## P-037 Isaïe 53 annonce la Passion, dans un manuscrit antérieur à Jésus
@@ -195,6 +212,9 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Un texte juif d’avant Jésus qui lirait clairement ce chapitre comme l’annonce d’un messie mis à mort, ou des détails de la Passion attestés hors des Évangiles.
 - **Motif du juge 1 :** La ressemblance est réelle et le texte est antérieur, mais il ne se présente pas clairement comme une annonce. Le serviteur peut être Israël, et les récits de la Passion ont été écrits avec ce chapitre en tête, donc l'annonce inspirée n'est pas la seule explication.
 - **Motif du juge 2 :** Le texte est bien antérieur à Jésus, mais son sens est disputé, et les premiers chrétiens ont raconté la Passion avec ce texte en tête : la ressemblance peut s'expliquer sans prédiction. Elle reste frappante sur quelques points, sans imposer une annonce inspirée.
+- **Entendu dans :** [V-03 à 9:47](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=587s)
+- **Textes traduits depuis un témoin ancien :** L-015 (Isaïe 53,10-11). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-02 (Un peuple attendait un sauveur au Ier siècle, selon des auteurs non chrétiens). Voir [[Corpus_Affirmations]]
 - **Sources :** S-007, S-046
 
 ## P-038 Daniel 9 donne au jour près l’entrée de Jésus à Jérusalem
@@ -208,6 +228,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Un point de départ, une longueur d’année et une date d’arrivée justifiés avant tout calcul, et acceptés par des spécialistes des deux camps.
 - **Motif du juge 1 :** La précision au jour près est fausse : le compte ne tombe pas juste, la date de départ est contestée même par un défenseur de la prophétie, et l'année 32 convient mal. Le choix entre plusieurs décrets, durées et longueurs d'année enlève sa force au résultat.
 - **Motif du juge 2 :** Le compte est faux : il y a 173 882 jours entre les deux dates de l'ère julienne, pas 173 880 (calcul que j'ai refait). La date de départ et l'année de 360 jours sont aussi choisies pour tomber juste ; un rapprochement général avec l'époque de Jésus est un autre argument.
+- **Textes traduits depuis un témoin ancien :** L-016 (Daniel 9,24-27). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-02 (Un peuple attendait un sauveur au Ier siècle, selon des auteurs non chrétiens) ; F-13 (Le Coran contient un savoir impossible au VIIe siècle). Voir [[Corpus_Affirmations]]
 - **Sources :** S-371, S-107, S-057
 
 ## P-039 Huit prophéties accomplies : une chance sur 10^17
@@ -221,6 +243,9 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une liste de prophéties fixée à partir de textes juifs antérieurs, avec des accomplissements attestés par des sources indépendantes.
 - **Motif du juge 1 :** Le calcul multiplie des avis d'étudiants comme s'ils étaient des mesures indépendantes, compte un verset hors de son contexte (Zacharie 13, 6) et ignore que les récits ont pu être écrits à partir des textes. Ce sont des erreurs de méthode que les deux camps devraient admettre.
 - **Motif du juge 2 :** Multiplier des fréquences séparées comme si des épisodes liés étaient indépendants invalide le calcul. Réduire les estimations ne corrige pas cette erreur.
+- **Entendu dans :** [V-03 à 9:47](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=587s)
+- **Textes traduits depuis un témoin ancien :** L-013 (Isaïe 7,14) ; L-016 (Daniel 9,24-27) ; L-017 (Psaume 22,17). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-02 (Un peuple attendait un sauveur au Ier siècle, selon des auteurs non chrétiens). Voir [[Corpus_Affirmations]]
 - **Sources :** S-372
 
 ## P-040 Un code caché dans la Genèse annonce l’avenir
@@ -234,6 +259,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Un nouvel essai dont les noms, les dates et la méthode seraient déposés à l’avance et réalisé par une équipe neutre.
 - **Motif du juge 1 :** Le résultat dépend de la liberté de choisir les surnoms : avec la même liberté, on l'obtient dans Guerre et Paix, et il disparaît avec des experts indépendants. L'effet statistique annoncé n'est donc pas établi.
 - **Motif du juge 2 :** Le résultat vient de la liberté laissée dans le choix des surnoms : on obtient aussi bien avec Guerre et Paix, et l'effet disparaît avec des experts indépendants. Le seuil d'une chance sur 60 000 ne prouve donc rien.
+- **Entendu dans :** [V-23 à 27:01](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=1621s)
 - **Sources :** S-373
 
 ## P-041 Le linceul de Turin est le drap de Jésus
@@ -247,6 +273,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une nouvelle datation en aveugle, sur plusieurs points du tissu, par des laboratoires indépendants. Même une date du Ier siècle ne prouverait pas une résurrection.
 - **Motif du juge 1 :** L'écart entre laboratoires porte sur un siècle, pas sur treize, et la mesure par rayons X dépend d'une température passée supposée. Reste debout la demande d'un nouveau test et l'énigme de l'image, qui ne prouvent ni Jésus ni la résurrection.
 - **Motif du juge 2 :** L'écart entre laboratoires porte sur un siècle, pas sur treize, et la mesure par rayons X dépend de conditions de conservation supposées ; même un drap du Ier siècle ne serait pas forcément celui de Jésus. La critique du prélèvement unique et la demande d'un nouveau test restent justifiées.
+- **Entendu dans :** [V-03 à 25:28](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=1528s), [V-09 à 5:05](https://www.youtube.com/watch?v=TSyYf_Kokos&t=305s)
 - **Sources :** S-374, S-375
 
 ## P-042 Des hosties changées en chair et en sang ont été analysées
@@ -260,6 +287,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une analyse en aveugle, avec hosties témoins, chaîne de garde et profil ADN identique trouvé dans des cas indépendants.
 - **Motif du juge 1 :** Des microbes, des tests peu fiables sur des échantillons abîmés et un faux rapport affaiblissent beaucoup le dossier, et aucun profil ADN ne relie les cas à une même personne. Quelques observations de fibres restent mal expliquées et mériteraient un contrôle indépendant.
 - **Motif du juge 2 :** Champignons, bactéries et tests mal adaptés expliquent la plupart des signes, et un groupe AB, partagé par des millions de gens, ne désigne pas une même personne. Quelques cas aux tests contradictoires restent à étudier, sans mener à la présence du Christ.
+- **Entendu dans :** [V-03 à 10:03](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=603s)
+- **Affirmations remontées à leur origine :** F-09 (Des personnes ont porté des stigmates d'origine inexpliquée). Voir [[Corpus_Affirmations]]
 - **Sources :** S-377, S-376
 
 ## P-043 Le miracle du soleil à Fatima, le 13 octobre 1917
@@ -273,6 +302,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Des témoignages écrits le jour même par des observateurs éloignés et indépendants, ou une image du phénomène. À l’inverse, la reproduction complète des effets dans des conditions météo semblables.
 - **Motif du juge 1 :** Le Soleil n'a pas bougé, et les effets d'un regard fixé sur un soleil voilé, ajoutés à l'attente de la foule, expliquent une bonne part des récits. Il reste une annonce faite d'avance et des témoignages nombreux, donc un fait curieux mais pas une signature divine.
 - **Motif du juge 2 :** Le Soleil n'a pas bougé, et passer d'un phénomène lumineux mal compris au Dieu catholique est un saut. Reste un fait rare : une date annoncée d'avance et de très nombreux témoins d'un phénomène dont l'explication est discutée.
+- **Entendu dans :** [V-04 à 54:33](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=3273s), [V-04 à 57:57](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=3477s)
+- **Affirmations remontées à leur origine :** F-05 (Une foule a vu une forme lumineuse à Zeitoun en 1968) ; F-06 (Une foule a vu le soleil bouger à Fatima en 1917) ; F-12 (Des statues hindoues ont bu du lait en septembre 1995). Voir [[Corpus_Affirmations]]
 - **Sources :** S-378
 
 ## P-044 L’image de Guadalupe n’a pas été faite de main d’homme
@@ -299,6 +330,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Un registre ouvert de tous les malades avant leur venue, comparés à des malades semblables, ou une guérison impossible en principe, filmée et documentée avant et après.
 - **Motif du juge 1 :** « Inexpliqué » ne veut pas dire « causé par Dieu », et il manque un groupe de comparaison pour savoir combien de guérisons semblables arrivent ailleurs. Quelques cas restent étonnants et méritent l'examen, sans porter la conclusion.
 - **Motif du juge 2 :** La rapidité de certaines guérisons mérite examen. Sans comparaison avec des malades semblables, leur rareté ne permet pas de privilégier une intervention divine.
+- **Entendu dans :** [V-03 à 11:16](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=676s), [V-03 à 17:50](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=1070s), [V-23 à 10:58](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=658s)
+- **Affirmations remontées à leur origine :** F-07 (Des guérisons restent inexpliquées à Lourdes) ; F-09 (Des personnes ont porté des stigmates d'origine inexpliquée) ; F-10 (Des corps de saints ou de maîtres ne se décomposent pas). Voir [[Corpus_Affirmations]]
 - **Sources :** S-137, S-138, S-380, S-125, S-012
 
 ## P-046 Des mourants ont vu des scènes réelles, hors de leur corps
@@ -312,6 +345,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Plusieurs patients qui identifient une image cachée, dans un essai déclaré d’avance et surveillé par des sceptiques.
 - **Motif du juge 1 :** Rien ne prouve que ces perceptions aient lieu pendant l'arrêt du cerveau, et les tests avec image cachée n'ont donné aucun succès. Quelques cas restent difficiles à expliquer, mais on est loin d'une âme prouvée, et plus loin encore de Dieu.
 - **Motif du juge 2 :** Les récits confirmés sont fragiles (moment incertain, confirmations tardives), le test de l'image cachée n'a rien donné, et même un succès parlerait de la conscience, pas de Dieu. Quelques cas restent difficiles à expliquer et les tests sont encore trop petits pour exclure tout.
+- **Entendu dans :** [V-03 à 11:16](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=676s), [V-11 à 34:50](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=2090s)
+- **Affirmations remontées à leur origine :** F-08 (Les expériences de mort imminente sont les mêmes partout) ; F-11 (Des enfants se souviennent d'une vie passée). Voir [[Corpus_Affirmations]]
 - **Sources :** S-381, S-133
 
 ## P-047 Des manuscrits nombreux et l’archéologie confirment les Évangiles
@@ -325,6 +360,9 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Des copies du Ier siècle, ou des sources extérieures de cette époque confirmant des scènes précises et pas seulement des noms et des lieux.
 - **Motif du juge 1 :** Un texte bien copié et un décor exact ne prouvent pas les miracles racontés, et encore moins un Dieu. La version modeste tient : le texte n'a pas été réécrit tardivement et son cadre est réel.
 - **Motif du juge 2 :** Les copies aident à retrouver le texte et les inscriptions confirment certains détails du cadre. Ni les unes ni les autres ne fournissent des témoins indépendants des miracles.
+- **Entendu dans :** [V-09 à 54:50](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3290s)
+- **Textes traduits depuis un témoin ancien :** L-024 (Luc 2,1-2). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-03 (Jésus a existé et a été crucifié sous Ponce Pilate). Voir [[Corpus_Affirmations]]
 - **Sources :** S-086, S-085, S-056, S-096, S-097, S-098, S-104
 
 ## P-048 L’essor du christianisme et la survie d’Israël sont inexplicables sans Dieu
@@ -338,6 +376,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Un taux de croissance hors de portée de tout mouvement connu, ou une prédiction datée et précise sur l’histoire d’un peuple.
 - **Motif du juge 1 :** Une croissance d'environ 3 % par an n'a rien d'inexplicable, et la survie d'un peuple est un exemple retenu parce qu'il a réussi. Cela reste remarquable et peut servir de signe à un croyant, pas de preuve.
 - **Motif du juge 2 :** Une croissance d'environ 3 % par an est remarquable mais reste humaine, et l'exemple d'Israël est en partie choisi parce qu'il a survécu : « inexplicable sans Dieu » n'est pas établi. Il reste deux histoires rares, qui peuvent servir de signe à celui qui croit déjà.
+- **Entendu dans :** [V-03 à 6:39](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=399s), [V-03 à 8:53](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=533s)
 - **Sources :** S-382
 
 ## P-049 Le Coran décrit l’embryon avant la science moderne
@@ -351,6 +390,9 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une affirmation précise, sans ambiguïté de traduction, contraire au savoir de l’époque et confirmée ensuite.
 - **Motif du juge 1 :** L'argument repose sur l'idée que personne ne pouvait savoir, et c'est faux : des textes grecs bien plus anciens décrivent déjà des étapes semblables. De plus, dans l'embryon, les os ne sont pas formés d'abord puis habillés de chair : muscles et squelette se développent en même temps.
 - **Motif du juge 2 :** Les descriptions antiques démentent la prétendue impossibilité de connaître ces grandes étapes sans microscope. Le développement des muscles et du squelette se chevauche aussi.
+- **Entendu dans :** [V-23 à 23:34](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=1414s), [V-23 à 24:16](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=1456s), [V-23 à 25:38](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=1538s), [V-23 à 27:01](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=1621s), [V-24 à 2:54](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=174s), [V-24 à 19:25](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=1165s), [V-24 à 24:16](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=1456s)
+- **Textes traduits depuis un témoin ancien :** L-042 (Coran 21,30) ; L-043 (Coran 23,12-14) ; L-045 (Coran 51,47). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-13 (Le Coran contient un savoir impossible au VIIe siècle) ; F-14 (La Lune a été fendue du temps de Mahomet). Voir [[Corpus_Affirmations]]
 - **Sources :** S-383
 
 ## P-050 La foi rend plus heureux et fait vivre plus longtemps, donc elle est vraie
@@ -364,6 +406,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Un bienfait propre à la croyance vraie d’une religion précise, absent chez les fidèles des autres et des groupes non religieux aussi unis.
 - **Motif du juge 1 :** Passer de « cela fait du bien » à « c'est vrai » est une faute de raisonnement, et l'étude mesure la présence au culte, pas la vérité d'une foi. Les données sont sérieuses, mais elles répondent à une autre question, celle de la santé.
 - **Motif du juge 2 :** Une croyance peut faire du bien et être fausse : passer de « utile » à « vraie » est une faute de raisonnement, que les deux camps devraient admettre. L'étude mesure la présence au culte et vaudrait pour toute religion dont les fidèles vont bien.
+- **Entendu dans :** [V-09 à 4:24](https://www.youtube.com/watch?v=TSyYf_Kokos&t=264s), [V-11 à 24:18](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=1458s)
+- **Affirmations remontées à leur origine :** F-17 (La religion rend plus généreux, ou plus violent). Voir [[Corpus_Affirmations]]
 - **Sources :** S-384
 
 ## Liens du coffre

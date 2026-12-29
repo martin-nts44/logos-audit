@@ -52,6 +52,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une théorie claire de ce que veut dire « exister dans la pensée », qui permette la comparaison avec le réel pour Dieu sans la permettre pour tout autre maximum.
 - **Motif du juge 1 :** La parodie de l'île montre que le même raisonnement prouverait trop, et comparer une chose pensée à une chose réelle est une prémisse non justifiée. Il reste une version plus modeste, fondée sur l'existence nécessaire, qui est un autre argument.
 - **Motif du juge 2 :** Même si la perfection admet un maximum, il reste à montrer que penser ce maximum exige qu’il soit réalisé. La réponse sur les îles laisse ce passage sans justification.
+- **Entendu dans :** [V-05 à 4:48](https://www.youtube.com/watch?v=tygtsVbfgwM&t=288s), [V-05 à 5:05](https://www.youtube.com/watch?v=tygtsVbfgwM&t=305s), [V-05 à 5:24](https://www.youtube.com/watch?v=tygtsVbfgwM&t=324s), [V-06 à 9:55](https://www.youtube.com/watch?v=dykLwHWB7qk&t=595s), [V-06 à 13:29](https://www.youtube.com/watch?v=dykLwHWB7qk&t=809s), [V-06 à 15:06](https://www.youtube.com/watch?v=dykLwHWB7qk&t=906s), [V-10 à 0:23](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=23s), [V-19 à 7:58](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=478s), [V-20 à 8:31](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=511s), [V-20 à 9:12](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=552s)
 - **Sources :** S-335, S-336, S-024, S-029
 
 ## P-002 Si Dieu est possible, alors il existe
@@ -65,6 +66,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Un brise-symétrie accepté par des gens des deux camps, ou la preuve que la notion d'être parfait est contradictoire.
 - **Motif du juge 1 :** La déduction est valide, mais tout repose sur « Dieu est possible », et la prémisse inverse donne la conclusion inverse. L'absence de contradiction visible ne suffit pas à trancher, et les raisons de préférer l'une des deux restent disputées.
 - **Motif du juge 2 :** La déduction est valide, tout se joue sur la prémisse « il est possible qu'un tel être existe ». La prémisse inverse est aussi plausible à première vue, et les raisons de préférer l'une à l'autre restent disputées.
+- **Entendu dans :** [V-05 à 5:05](https://www.youtube.com/watch?v=tygtsVbfgwM&t=305s), [V-06 à 13:29](https://www.youtube.com/watch?v=dykLwHWB7qk&t=809s), [V-19 à 7:58](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=478s), [V-20 à 7:49](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=469s), [V-20 à 8:31](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=511s), [V-20 à 9:12](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=552s), [V-20 à 10:12](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=612s)
 - **Sources :** S-024
 
 ## P-003 La preuve ontologique de Gödel
@@ -78,6 +80,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une définition des propriétés positives, acceptable par un athée, d'où l'on tirerait que la toute-puissance et la bonté parfaite en font partie.
 - **Motif du juge 1 :** Dans sa version corrigée, la déduction est juste, donc tout repose sur les axiomes. Rien ne dit de façon indépendante quelles propriétés sont « positives », et ces axiomes rendent tout nécessaire, ce que beaucoup refusent, croyants compris.
 - **Motif du juge 2 :** La version de Scott donne la conclusion si ses axiomes sont admis. Les variantes corrigent certaines conséquences gênantes sans établir que réunir toutes les perfections est en soi une propriété positive.
+- **Entendu dans :** [V-02 à 19:24](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=1164s), [V-04 à 11:40](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=700s), [V-05 à 5:58](https://www.youtube.com/watch?v=tygtsVbfgwM&t=358s), [V-05 à 7:13](https://www.youtube.com/watch?v=tygtsVbfgwM&t=433s), [V-05 à 8:21](https://www.youtube.com/watch?v=tygtsVbfgwM&t=501s)
 - **Sources :** S-005, S-024, S-030, S-032, S-033, S-003
 
 ## P-004 Premier moteur et cause première
@@ -91,6 +94,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Un argument non circulaire montrant qu'un pouvoir transmis exige une source, ou un exemple réel accepté de dépendance sans fond.
 - **Motif du juge 1 :** Tout dépend d'une prémisse disputée : une chaîne de causes sans premier maillon est-elle impossible, ou seulement sans explication finale ? L'argument suppose aussi que le monde a besoin d'être soutenu à chaque instant, et il ne montre pas que toutes les chaînes mènent à une seule et même source.
 - **Motif du juge 2 :** La chaîne formelle ne tranche pas la question de savoir si un pouvoir entièrement reçu exige une source indépendante. L’exemple du bâton suppose déjà une telle source pour le mouvement considéré.
+- **Entendu dans :** [V-01 à 7:18](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=438s), [V-01 à 9:45](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=585s), [V-02 à 14:35](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=875s), [V-04 à 1:01:25](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=3685s), [V-08 à 8:08](https://www.youtube.com/watch?v=pbNWOS67Go8&t=488s), [V-09 à 18:09](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1089s), [V-09 à 18:30](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1110s), [V-10 à 0:40](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=40s), [V-12 à 27:07](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=1627s), [V-12 à 34:22](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=2062s), [V-13 à 3:26](https://www.youtube.com/watch?v=ylxJCh8aNxs&t=206s), [V-17 à 4:09](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=249s), [V-18 à 22:42](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1362s), [V-18 à 26:11](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1571s), [V-18 à 46:47](https://www.youtube.com/watch?v=eiurNQntyqQ&t=2807s), [V-18 à 1:12:17](https://www.youtube.com/watch?v=eiurNQntyqQ&t=4337s)
+- **Textes traduits depuis un témoin ancien :** L-074 (Feuilles d’or de Khin Ba (Sri Ksetra, Birmanie), premier extrait, feuilles I à III, ligne 1 : la chaîne des conditions). Voir [[Traductions_Passages]]
 - **Sources :** S-336, S-025, S-145
 
 ## P-005 Si tout pouvait disparaître, il n'y aurait plus rien (troisième voie)
@@ -104,6 +109,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Un principe justifié qui permette de passer de l'absence de chaque chose à l'absence de toutes ensemble.
 - **Motif du juge 1 :** Passer de « chaque chose manque à un moment » à « à un moment tout manque » est une faute de logique, et la cible est bien la version écrite avec le temps. La lecture par la dépendance est plus solide, mais c'est un autre argument.
 - **Motif du juge 2 :** De « chaque chose est absente à un moment », on ne peut pas tirer « à un moment, tout est absent » : c'est une faute de logique nette. La lecture par la dépendance l'évite, mais c'est un autre argument que celui sur le temps visé ici.
+- **Entendu dans :** [V-01 à 11:30](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=690s), [V-02 à 14:10](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=850s)
 - **Sources :** S-336, S-025
 
 ## P-006 Le plus et le moins supposent un maximum (quatrième voie)
@@ -117,6 +123,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une raison indépendante d'admettre que toute bonté limitée est reçue d'une bonté sans limite.
 - **Motif du juge 1 :** Les deux principes généraux sont faux : on compare des nombres sans maximum, et le plus haut degré d'une qualité n'est pas la cause de tous les autres, comme le montre l'exemple du feu. La version thomiste n'est pas plus modeste : elle ajoute une théorie de la participation qu'il faudrait prouver.
 - **Motif du juge 2 :** Une comparaison n’implique aucun maximum réalisé, et un maximum ne cause pas à lui seul les autres degrés. La théorie de la participation introduit une nouvelle prémisse pour franchir ces deux étapes.
+- **Entendu dans :** [V-01 à 17:41](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=1061s)
 - **Sources :** S-336
 
 ## P-007 L'ordre et la stabilité des lois de la nature
@@ -130,6 +137,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une manière justifiée de comparer les probabilités de mondes avec et sans lois, ou une théorie des lois qui explique la régularité sans la poser au départ.
 - **Motif du juge 1 :** Le croyant juge qu'un ordre aussi général demande une explication ; l'athée peut raisonnablement y voir un fait de base ou la nature même des choses. L'idée qu'un monde sans lois serait « plus probable » n'a pas de mesure admise par tous.
 - **Motif du juge 2 :** Un agent poursuivant des buts pourrait vouloir un monde régulier. Rien ne permet de mesurer à quel point cet ordre serait improbable sans lui.
+- **Entendu dans :** [V-01 à 3:31](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=211s), [V-01 à 5:55](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=355s), [V-01 à 14:57](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=897s), [V-01 à 16:19](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=979s), [V-03 à 1:21](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=81s), [V-04 à 46:18](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=2778s), [V-07 à 0:37](https://www.youtube.com/watch?v=kV319mkU8W8&t=37s), [V-07 à 2:29](https://www.youtube.com/watch?v=kV319mkU8W8&t=149s), [V-08 à 2:58](https://www.youtube.com/watch?v=pbNWOS67Go8&t=178s), [V-09 à 9:53](https://www.youtube.com/watch?v=TSyYf_Kokos&t=593s), [V-09 à 11:35](https://www.youtube.com/watch?v=TSyYf_Kokos&t=695s), [V-09 à 11:56](https://www.youtube.com/watch?v=TSyYf_Kokos&t=716s), [V-09 à 15:24](https://www.youtube.com/watch?v=TSyYf_Kokos&t=924s), [V-10 à 1:13](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=73s), [V-11 à 17:22](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=1042s), [V-12 à 34:22](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=2062s), [V-16 à 14:34](https://www.youtube.com/watch?v=Q6m28472q6Q&t=874s), [V-17 à 2:03](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=123s), [V-17 à 4:50](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=290s), [V-17 à 5:10](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=310s), [V-18 à 15:30](https://www.youtube.com/watch?v=eiurNQntyqQ&t=930s), [V-18 à 16:10](https://www.youtube.com/watch?v=eiurNQntyqQ&t=970s), [V-18 à 1:15:00](https://www.youtube.com/watch?v=eiurNQntyqQ&t=4500s), [V-27 à 53:50](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=3230s)
+- **Textes traduits depuis un témoin ancien :** L-062 (Yasna 44, 3-5 (Gathas, questions au Seigneur)). Voir [[Traductions_Passages]]
 - **Sources :** S-354, S-336
 
 ## P-008 Tout ce qui commence a une cause (kalam)
@@ -143,6 +152,9 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une théorie physique confirmée des premiers instants, ou un argument accepté sur ce que « cause » veut dire quand il n'y a pas encore de temps.
 - **Motif du juge 1 :** Le raisonnement est valide, mais ses prémisses (toute chose qui commence a une cause, l'univers a commencé) sont acceptées ou refusées raisonnablement. Le passage à une cause personnelle est l'étape la plus fragile.
 - **Motif du juge 2 :** Même si l’univers a commencé et possède une cause, rien ne réserve à une personne le pouvoir de fonder un temps fini. Distinguer vouloir et agir ne montre pas comment ce passage se fait hors du temps.
+- **Entendu dans :** [V-01 à 4:13](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=253s), [V-02 à 3:02](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=182s), [V-02 à 8:29](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=509s), [V-02 à 11:42](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=702s), [V-02 à 14:10](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=850s), [V-03 à 1:08](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=68s), [V-04 à 20:07](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1207s), [V-04 à 20:49](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1249s), [V-07 à 2:02](https://www.youtube.com/watch?v=kV319mkU8W8&t=122s), [V-08 à 2:13](https://www.youtube.com/watch?v=pbNWOS67Go8&t=133s), [V-09 à 18:30](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1110s), [V-17 à 3:28](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=208s), [V-17 à 3:48](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=228s), [V-17 à 5:10](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=310s), [V-18 à 6:09](https://www.youtube.com/watch?v=eiurNQntyqQ&t=369s), [V-18 à 1:09:33](https://www.youtube.com/watch?v=eiurNQntyqQ&t=4173s), [V-20 à 12:43](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=763s), [V-20 à 13:04](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=784s)
+- **Textes traduits depuis un témoin ancien :** L-046 (Coran 52,35-36) ; L-089 (2 Maccabées 7,28) ; L-090 (Sagesse 11,17) ; L-072 (Samyutta-Nikaya 15.1 (l’herbe et le bois), paragraphes 3 à 7, vol. II p. 178) ; L-049 (Rig-Véda 10, 129, 1-7 (hymne de l’origine)) ; L-054 (Chandogya-Upanishad 6, 2, 1-3 (l’être au commencement)) ; L-056 (Shvetashvatara-Upanishad 1, 2-3 (les causes possibles du monde)). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-01 (L'univers a eu un commencement). Voir [[Corpus_Affirmations]]
 - **Sources :** S-025, S-145
 
 ## P-009 Un passé infini serait impossible (hôtel de Hilbert, Faucheurs)
@@ -156,6 +168,9 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une justification indépendante du principe qui assemble les Faucheurs, valable pour le passé et non pour l'avenir.
 - **Motif du juge 1 :** L'hôtel de Hilbert est étrange mais pas contradictoire, et la contradiction des Faucheurs vient de la consigne elle-même. Pour condamner tout passé infini, il faut un principe de plus, qui est contesté ; il reste un argument sérieux contre certaines chaînes infinies de causes.
 - **Motif du juge 2 :** L’hôtel ne contient aucune contradiction. Le paradoxe des Faucheurs exclut leur combinaison particulière sans établir qu’un passé infini devrait permettre cette combinaison.
+- **Entendu dans :** [V-18 à 1:12:17](https://www.youtube.com/watch?v=eiurNQntyqQ&t=4337s)
+- **Textes traduits depuis un témoin ancien :** L-071 (Majjhima-Nikaya 63 (petit discours à Malunkyaputta), la flèche, vol. I p. 429-430) ; L-072 (Samyutta-Nikaya 15.1 (l’herbe et le bois), paragraphes 3 à 7, vol. II p. 178). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-01 (L'univers a eu un commencement). Voir [[Corpus_Affirmations]]
 - **Sources :** S-337, S-025
 
 ## P-010 Pourquoi y a-t-il quelque chose plutôt que rien ?
@@ -169,6 +184,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une preuve du principe de raison suffisante, ou un cas incontestable de fait sans explication.
 - **Motif du juge 1 :** L'argument repose sur le principe que tout ce qui aurait pu ne pas être a une explication, que l'on peut raisonnablement refuser ou défendre. Même accepté, il mène à un être nécessaire, pas encore à Dieu.
 - **Motif du juge 2 :** L'argument repose sur l'idée que tout ce qui aurait pu ne pas être a une explication ; le critique peut admettre un fait brut. Chaque choix a un prix reconnu, et aucun des deux n'est démontré.
+- **Entendu dans :** [V-01 à 4:13](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=253s), [V-01 à 6:15](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=375s), [V-01 à 11:30](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=690s), [V-01 à 13:35](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=815s), [V-02 à 8:29](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=509s), [V-02 à 11:42](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=702s), [V-03 à 0:56](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=56s), [V-04 à 1:01:25](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=3685s), [V-08 à 0:45](https://www.youtube.com/watch?v=pbNWOS67Go8&t=45s), [V-08 à 3:07](https://www.youtube.com/watch?v=pbNWOS67Go8&t=187s), [V-08 à 3:22](https://www.youtube.com/watch?v=pbNWOS67Go8&t=202s), [V-09 à 19:53](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1193s), [V-13 à 3:26](https://www.youtube.com/watch?v=ylxJCh8aNxs&t=206s), [V-18 à 5:09](https://www.youtube.com/watch?v=eiurNQntyqQ&t=309s), [V-18 à 19:57](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1197s), [V-18 à 26:11](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1571s), [V-18 à 30:22](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1822s), [V-18 à 46:47](https://www.youtube.com/watch?v=eiurNQntyqQ&t=2807s), [V-18 à 55:26](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3326s), [V-18 à 1:13:58](https://www.youtube.com/watch?v=eiurNQntyqQ&t=4438s), [V-20 à 5:45](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=345s), [V-20 à 9:52](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=592s), [V-22 à 12:37](https://www.youtube.com/watch?v=lB54ddOWvIA&t=757s)
+- **Textes traduits depuis un témoin ancien :** L-037 (Coran 2,255 (verset du Trône)) ; L-041 (Coran 20,12-14) ; L-062 (Yasna 44, 3-5 (Gathas, questions au Seigneur)) ; L-005 (Exode 3,14) ; L-066 (Udana 8.3 (Pataligamiya-vagga 3)) ; L-070 (Samyutta-Nikaya 12.15 (à Kaccayana), paragraphes 4 à 8, vol. II p. 17) ; L-049 (Rig-Véda 10, 129, 1-7 (hymne de l’origine)) ; L-054 (Chandogya-Upanishad 6, 2, 1-3 (l’être au commencement)) ; L-056 (Shvetashvatara-Upanishad 1, 2-3 (les causes possibles du monde)). Voir [[Traductions_Passages]]
 - **Sources :** S-025
 
 ## P-011 Sans Dieu, pas de devoirs moraux objectifs
@@ -182,6 +199,9 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une théorie reconnue de l'obligation morale sans Dieu qui explique son autorité, ou la preuve qu'aucune ne le peut.
 - **Motif du juge 1 :** Le raisonnement est correct, mais ses prémisses sont disputées : des athées admettent des devoirs réels sans Dieu, d'autres nient qu'il y ait de tels devoirs. La réponse d'Adams à la vieille question du bien et de l'ordre divin est sérieuse sans faire l'unanimité.
 - **Motif du juge 2 :** Le croyant pense qu'un vrai devoir demande quelqu'un qui oblige ; l'athée réaliste pense que des vérités morales de base suffisent. Les deux prémisses sont défendues sérieusement et aucune n'est démontrée.
+- **Entendu dans :** [V-01 à 19:25](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=1165s), [V-02 à 21:27](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=1287s), [V-02 à 21:41](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=1301s), [V-03 à 1:55](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=115s), [V-03 à 4:59](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=299s), [V-04 à 15:03](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=903s), [V-09 à 23:19](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1399s), [V-09 à 36:22](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2182s), [V-09 à 47:16](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2836s), [V-10 à 1:33](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=93s), [V-10 à 1:45](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=105s), [V-12 à 59:44](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=3584s), [V-18 à 24:06](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1446s), [V-20 à 15:29](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=929s), [V-27 à 9:20](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=560s), [V-27 à 54:50](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=3290s)
+- **Textes traduits depuis un témoin ancien :** L-068 (Anguttara-Nikaya 3.61 (numéro 62 dans l’édition birmane), partie sur le créateur, vol. I p. 173-174). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-15 (La morale a des racines dans l'évolution). Voir [[Corpus_Affirmations]]
 - **Sources :** S-338, S-342, S-348
 
 ## P-012 Le naturalisme scie la branche de la raison
@@ -195,6 +215,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une explication admise de la façon dont le sens d'une pensée agit dans un monde physique, ou une estimation solide de la fiabilité attendue d'esprits issus de l'évolution.
 - **Motif du juge 1 :** Anscombe montre qu'une cause dans le cerveau et de bonnes raisons peuvent aller ensemble, mais Reppert et Plantinga contestent que cela suffise. Tout dépend de la probabilité que l'évolution donne des facultés fiables, que chaque camp estime autrement.
 - **Motif du juge 2 :** Une cause cérébrale peut réaliser un raisonnement valide. La difficulté à expliquer ce lien ne montre pas que la sélection rend nos facultés globalement suspectes.
+- **Entendu dans :** [V-01 à 19:45](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=1185s), [V-27 à 14:11](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=851s), [V-27 à 40:02](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2402s)
 - **Sources :** S-339, S-340, S-341, S-348
 
 ## P-013 La conscience et son accord avec le corps
@@ -208,6 +229,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une théorie scientifique qui déduise le vécu de l'état du cerveau, ou une preuve qu'une telle théorie est impossible.
 - **Motif du juge 1 :** Personne n'explique aujourd'hui pourquoi un état du cerveau est ressenti, et le croyant y voit un signe d'un esprit premier. L'autre camp peut raisonnablement refuser ce passage : état physique, loi de base ou limite provisoire de nos théories.
 - **Motif du juge 2 :** L’accord entre vécu et comportement appelle une explication distincte si le vécu peut varier indépendamment du cerveau. Le partisan de leur identité conteste précisément cette possibilité.
+- **Entendu dans :** [V-09 à 35:00](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2100s), [V-10 à 1:45](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=105s)
 - **Sources :** S-342, S-343, S-344
 
 ## P-014 L'efficacité étonnante des mathématiques
@@ -221,6 +243,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Un cas où une mathématique s'applique au monde sans qu'aucune structure commune ne l'explique.
 - **Motif du juge 1 :** L'étonnement dépend de la façon de voir les mathématiques, comme un monde à part ou comme l'étude des structures du réel, et ce point est disputé. On peut aussi noter que beaucoup de mathématiques viennent de la physique et qu'on retient surtout les succès ; la question des lois élégantes reste.
 - **Motif du juge 2 :** L'argument suppose des mathématiques séparées du monde ; Franklin suppose qu'elles étudient des structures présentes dans les choses. Les deux vues sont défendables, et la question des lois élégantes reste posée dans les deux cas.
+- **Entendu dans :** [V-01 à 5:55](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=355s), [V-03 à 2:52](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=172s), [V-05 à 10:58](https://www.youtube.com/watch?v=tygtsVbfgwM&t=658s), [V-09 à 15:24](https://www.youtube.com/watch?v=TSyYf_Kokos&t=924s)
 - **Sources :** S-345, S-044
 
 ## P-015 Les vérités éternelles demandent un esprit éternel
@@ -234,6 +257,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Un accord sur ce que sont les vérités mathématiques et logiques : des objets, des pensées, ou de simples façons de parler.
 - **Motif du juge 1 :** L'argument demande d'accepter que les vérités logiques sont des choses qui existent et que seules des pensées peuvent être « à propos » de quelque chose. On peut raisonnablement refuser les deux, et ses auteurs reconnaissent que la preuve n'est pas incontestable.
 - **Motif du juge 2 :** La nécessité d’un contenu vrai ne suffit pas à rendre nécessaire un acte individuel de pensée. Attribuer ce contenu à un seul esprit dans tous les mondes exige donc une prémisse supplémentaire.
+- **Entendu dans :** [V-03 à 2:52](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=172s), [V-05 à 10:58](https://www.youtube.com/watch?v=tygtsVbfgwM&t=658s)
 - **Sources :** S-346, S-044
 
 ## P-016 La beauté du monde et de la musique
@@ -247,6 +271,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Des raisons fortes de penser que la beauté existe indépendamment de tout spectateur, avec une estimation de ce qu'on devrait observer sans créateur.
 - **Motif du juge 1 :** Une explication ordinaire du sens de la beauté existe, et la laideur doit aussi être comptée, donc le passage à un créateur bon n'est pas établi. Il reste un petit indice possible, parmi d'autres.
 - **Motif du juge 2 :** L’absence de projet cosmique n’empêche ni des préférences naturelles ni des artistes de produire de la beauté. Même une beauté objective demanderait une comparaison plus solide des deux explications.
+- **Entendu dans :** [V-01 à 17:41](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=1061s), [V-03 à 3:36](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=216s), [V-09 à 35:00](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2100s)
 - **Sources :** S-347, S-349
 
 ## P-017 Le désir d'infini et le besoin de sens
@@ -260,6 +285,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une raison indépendante de croire qu'un désir naturel ne peut jamais être vain, ou des données montrant si ce désir est universel ou appris.
 - **Motif du juge 1 :** La règle « tout désir naturel a un objet réel » vient de cas comme la faim, et l'étendre à l'infini suppose ce qu'il faut montrer. Le besoin de sens ne prouve pas non plus que Dieu existe ; il reste un indice faible.
 - **Motif du juge 2 :** La faim fournit une analogie avec un besoin dont on connaît déjà l’objet. Elle ne permet pas de préférer un objet transcendant à une tendance durable à chercher de nouveaux buts.
+- **Entendu dans :** [V-01 à 19:25](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=1165s), [V-03 à 14:48](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=888s), [V-04 à 12:21](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=741s), [V-08 à 6:47](https://www.youtube.com/watch?v=pbNWOS67Go8&t=407s), [V-08 à 7:33](https://www.youtube.com/watch?v=pbNWOS67Go8&t=453s), [V-09 à 27:49](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1669s), [V-09 à 35:00](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2100s), [V-11 à 37:35](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=2255s), [V-16 à 23:39](https://www.youtube.com/watch?v=Q6m28472q6Q&t=1419s), [V-21 à 12:42](https://www.youtube.com/watch?v=q0HrSuRozPg&t=762s)
 - **Sources :** S-347, S-348, S-359
 
 ## P-018 Des millions de personnes ont fait l'expérience de Dieu
@@ -273,6 +299,9 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Des études montrant que ces expériences donnent, ou ne donnent jamais, une information vraie que la personne ne pouvait pas connaître autrement.
 - **Motif du juge 1 :** L'argument demande seulement d'accorder du poids à ces expériences. Tout dépend de savoir si le principe de confiance s'applique encore quand les témoins se contredisent et qu'aucun contrôle extérieur n'existe, ce qui se discute raisonnablement des deux côtés.
 - **Motif du juge 2 :** Le désaccord porte sur la confiance initiale due à une expérience privée quand les interprétations divergent. Une cause cérébrale ne tranche pas davantage que le nombre de témoignages.
+- **Entendu dans :** [V-01 à 20:05](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=1205s), [V-03 à 9:30](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=570s), [V-03 à 22:50](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=1370s)
+- **Textes traduits depuis un témoin ancien :** L-069 (Samyutta-Nikaya 22.59 (discours sur le non-soi), début). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-08 (Les expériences de mort imminente sont les mêmes partout). Voir [[Corpus_Affirmations]]
 - **Sources :** S-342, S-350
 
 ## P-019 On peut croire en Dieu sans preuve et sans être irrationnel
@@ -286,6 +315,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Un critère de rationalité accepté des deux côtés, qui garde la mémoire et la perception mais écarte la croyance en Dieu, ou l'inverse.
 - **Motif du juge 1 :** La critique de la règle « tout doit être prouvé » est forte, mais il reste disputé que la foi soit une croyance de base comme la mémoire. La dernière phrase va aussi trop loin : on peut affaiblir la rationalité d'une croyance sans prouver qu'elle est fausse, par exemple en montrant que sa source est peu fiable.
 - **Motif du juge 2 :** L'argument est défensif et la Grande Citrouille ne le détruit pas, car une croyance de base peut être battue par de bonnes raisons. Mais la prémisse centrale, que la foi en Dieu soit une croyance de base du même genre que la mémoire, est rejetée raisonnablement par l'autre camp.
+- **Entendu dans :** [V-06 à 1:54](https://www.youtube.com/watch?v=dykLwHWB7qk&t=114s), [V-12 à 47:19](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=2839s), [V-17 à 1:01](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=61s), [V-27 à 37:59](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2279s)
 - **Sources :** S-351, S-350
 
 ## P-020 Presque toute l'humanité a cru au divin
@@ -299,6 +329,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Des données montrant que des cultures sans contact entre elles arrivent au même contenu précis, et non seulement à l'idée de forces invisibles.
 - **Motif du juge 1 :** L'accord est vague, et les avis ne sont pas indépendants puisque la religion se transmet surtout par la famille et la société. Il reste au mieux un indice faible, ce que le défenseur admet.
 - **Motif du juge 2 :** La transmission familiale réduit le nombre de jugements indépendants et les croyances partagent peu de contenu précis. Leur récurrence entre cultures garde un poids possible.
+- **Entendu dans :** [V-02 à 17:47](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=1067s), [V-03 à 3:36](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=216s), [V-09 à 13:17](https://www.youtube.com/watch?v=TSyYf_Kokos&t=797s), [V-09 à 27:49](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1669s), [V-10 à 2:05](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=125s), [V-11 à 25:19](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=1519s), [V-11 à 28:03](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=1683s), [V-17 à 1:01](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=61s), [V-19 à 1:45](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=105s), [V-27 à 46:37](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2797s)
+- **Textes traduits depuis un témoin ancien :** L-066 (Udana 8.3 (Pataligamiya-vagga 3)) ; L-067 (Digha-Nikaya 1 (Brahmajala-sutta), 2.3-2.5, vol. I p. 17-18) ; L-050 (Rig-Véda 1, 164, 46) ; L-052 (Brihadaranyaka-Upanishad 3, 9, 1 (combien de dieux ?)) ; L-080 (Hymne au temple de Kesh (ETCSL 4.80.2), lignes 1 à 9). Voir [[Traductions_Passages]]
 - **Sources :** S-347, S-352, S-350
 
 ## P-021 Le pari de Pascal
@@ -312,6 +344,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une théorie de la décision admise pour les gains infinis, qui départage aussi les religions rivales.
 - **Motif du juge 1 :** Tel quel, le calcul ne conclut pas : il vaut pour des religions opposées et même pour un choix à pile ou face. Une version réparée garde un intérêt pour quelqu'un qui hésite vraiment entre une seule foi et l'incroyance.
 - **Motif du juge 2 :** Le calcul tel quel ne marche pas : d'autres dieux promettent aussi l'infini, et toute décision qui garde une petite chance de foi a la même valeur infinie. Une version réparée garde un sens pour quelqu'un qui hésite entre une foi précise et l'incroyance.
+- **Entendu dans :** [V-04 à 12:21](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=741s), [V-05 à 3:10](https://www.youtube.com/watch?v=tygtsVbfgwM&t=190s), [V-05 à 4:00](https://www.youtube.com/watch?v=tygtsVbfgwM&t=240s), [V-05 à 4:07](https://www.youtube.com/watch?v=tygtsVbfgwM&t=247s), [V-05 à 4:22](https://www.youtube.com/watch?v=tygtsVbfgwM&t=262s), [V-06 à 1:54](https://www.youtube.com/watch?v=dykLwHWB7qk&t=114s), [V-20 à 18:31](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1111s), [V-20 à 21:34](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1294s), [V-20 à 21:54](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1314s)
 - **Sources :** S-353, S-347
 
 ## P-022 Un faisceau d'indices qui rend Dieu probable
@@ -325,6 +358,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Un accord préalable entre croyants et incroyants sur le point de départ et sur la force de chaque indice, y compris les indices contraires.
 - **Motif du juge 1 :** La méthode est correcte, mais le résultat dépend de la probabilité de départ, du poids de chaque indice et de celui du mal, que chaque camp évalue autrement. Personne n'a de mesure commune pour trancher.
 - **Motif du juge 2 :** Plusieurs indices peuvent renforcer une hypothèse sans porter sa probabilité au-dessus de la moitié. Les poids retenus, leurs dépendances et le point de départ restent à justifier.
+- **Entendu dans :** [V-03 à 4:06](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=246s), [V-04 à 11:00](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=660s), [V-08 à 8:08](https://www.youtube.com/watch?v=pbNWOS67Go8&t=488s), [V-10 à 3:15](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=195s), [V-17 à 0:20](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=20s), [V-18 à 0:20](https://www.youtube.com/watch?v=eiurNQntyqQ&t=20s), [V-18 à 1:21](https://www.youtube.com/watch?v=eiurNQntyqQ&t=81s), [V-23 à 15:44](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=944s)
 - **Sources :** S-342, S-025, S-142, S-143, S-154
 
 ## P-023 Celui qui nie Dieu s'appuie déjà sur lui
@@ -338,6 +372,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une démonstration que tout fondement de la logique autre que le Dieu chrétien est impossible, et pas seulement incomplet.
 - **Motif du juge 1 :** L'argument affirme que seul le Dieu de la Bible peut fonder la raison, sans écarter les autres fondements possibles, et avoir besoin d'une croyance ne la rend pas vraie. La question du fondement de la logique reste sérieuse.
 - **Motif du juge 2 :** Avoir besoin de la logique pour penser ne montre pas que seul le Dieu de la Bible peut la fonder, et rien n'écarte toutes les autres visions du monde. Il reste une question sérieuse posée à l'incroyant : sur quoi reposent la logique et la confiance dans la nature ?
+- **Entendu dans :** [V-01 à 19:45](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=1185s), [V-09 à 36:22](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2182s), [V-09 à 1:02:41](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3761s), [V-27 à 14:11](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=851s), [V-27 à 15:36](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=936s), [V-27 à 40:02](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2402s), [V-27 à 42:47](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2567s), [V-27 à 43:49](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2629s), [V-27 à 53:50](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=3230s)
 - **Sources :** S-355, S-356
 
 ## P-024 Le monde n'existe que perçu par un esprit (Berkeley, simulation)
@@ -351,6 +386,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Ce qui changerait le verdict :** Une raison solide de préférer un monde fait d'esprits à un monde matériel, tenant compte du succès des sciences.
 - **Motif du juge 1 :** Le fait que mes sensations ne dépendent pas de moi peut aussi s'expliquer par un monde matériel, que l'argument écarte sans le réfuter. Même si on l'accorde, on obtient « un autre esprit », pas un esprit infini, et un auteur de simulation serait un être limité.
 - **Motif du juge 2 :** Une perception involontaire peut avoir une cause extérieure sans que cette cause soit un esprit. Même une simulation intentionnelle pourrait dépendre de créateurs finis.
+- **Entendu dans :** [V-05 à 8:33](https://www.youtube.com/watch?v=tygtsVbfgwM&t=513s), [V-16 à 4:52](https://www.youtube.com/watch?v=Q6m28472q6Q&t=292s)
+- **Textes traduits depuis un témoin ancien :** L-065 (Dhammapada 1-2 (Dharmapada de Khotan, vers 201-202)). Voir [[Traductions_Passages]]
 - **Sources :** S-357, S-358
 
 ## P-025 Le théorème d'incomplétude prouverait Dieu

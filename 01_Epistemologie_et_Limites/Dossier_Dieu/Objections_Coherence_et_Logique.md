@@ -52,6 +52,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Trouver une contradiction dans la définition par les situations possibles renforcerait l’argument ; montrer que cette définition est bien le sens ordinaire du mot le réfuterait.
 - **Motif du juge 1 :** Si la toute-puissance veut dire produire tout ce qui ne se contredit pas, la pierre demandée n'est pas une chose possible et le paradoxe disparaît. Il garde sa force contre la définition naïve « pouvoir faire n'importe quoi ».
 - **Motif du juge 2 :** Avec la définition classique (pouvoir tout ce qui n'est pas contradictoire), le paradoxe disparaît ; de plus, pouvoir créer la pierre ne veut pas dire qu'elle existe déjà. Il reste efficace contre la définition naïve « pouvoir faire absolument tout ».
+- **Entendu dans :** [V-09 à 22:17](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1337s), [V-09 à 22:57](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1377s)
 - **Sources :** S-210, S-222
 
 ## O-052 Un Dieu incapable de faire le mal n’est pas tout-puissant
@@ -78,6 +79,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une manière cohérente d’affirmer quelque chose de Dieu, et d’en écarter le contraire, sans accepter aucune règle logique.
 - **Motif du juge 1 :** Contre un Dieu affranchi de toute logique, l'argument est solide : dès qu'une phrase doit en exclure une autre, on accepte des règles. La logique paraconsistante reste une logique, et la théologie classique donne raison à l'objection.
 - **Motif du juge 2 :** La logique classique rend toute conclusion dérivable dans ce cas. Une logique qui bloque cette conséquence conserve des règles et abandonne donc la dispense totale revendiquée.
+- **Entendu dans :** [V-09 à 22:57](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1377s)
+- **Textes traduits depuis un témoin ancien :** L-070 (Samyutta-Nikaya 12.15 (à Kaccayana), paragraphes 4 à 8, vol. II p. 17). Voir [[Traductions_Passages]]
 - **Sources :** S-222, S-217, S-229
 
 ## O-054 Les nombres et la logique existeraient sans Dieu
@@ -91,6 +94,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un accord sur la nature des objets mathématiques : s’ils ne sont que des façons de parler, l’objection tombe ; s’ils existent sans pouvoir dépendre de rien, elle tient contre sa cible.
 - **Motif du juge 1 :** L'argument ne marche que si les nombres sont des choses qui existent réellement et sans dépendre de rien, ce que le croyant peut refuser raisonnablement. Mais chacune des sorties proposées (rien de tel n'existe, pensées de Dieu, exception) a un coût réel.
 - **Motif du juge 2 :** La nécessité des vérités arithmétiques ne tranche pas la question de savoir si elles exigent des objets indépendants. Si ces objets existent ainsi, limiter la création aux choses contingentes concède le point visé.
+- **Textes traduits depuis un témoin ancien :** L-090 (Sagesse 11,17). Voir [[Traductions_Passages]]
 - **Sources :** S-221
 
 ## O-055 Si Dieu sait d’avance ce que je ferai, je ne suis pas libre
@@ -104,6 +108,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une raison indépendante, acceptée des deux camps, de dire que les croyances passées de Dieu ne sont pas fixées, ou l’échec reconnu de toutes les sorties.
 - **Motif du juge 1 :** La version complète est valide, donc le débat porte sur les prémisses : le savoir de Dieu est-il un fait passé et fixé, et faut-il pouvoir faire autrement pour être libre ? Chaque camp a des raisons sérieuses de refuser la prémisse de l'autre.
 - **Motif du juge 2 :** Si la croyance divine passée est fixée indépendamment du choix, la conclusion suit. Le désaccord porte sur la possibilité que cette croyance aurait été différente si le choix avait été autre.
+- **Entendu dans :** [V-27 à 50:02](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=3002s)
+- **Textes traduits depuis un témoin ancien :** L-037 (Coran 2,255 (verset du Trône)) ; L-068 (Anguttara-Nikaya 3.61 (numéro 62 dans l’édition birmane), partie sur le créateur, vol. I p. 173-174) ; L-060 (Bhagavad-Gita 11, 32). Voir [[Traductions_Passages]]
 - **Sources :** S-212
 
 ## O-056 Dieu connaît ses propres décisions, donc il ne choisit pas
@@ -182,6 +188,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une version du cercle dont les principes n’entraînent rien d’absurde pour les savoirs humains ferait remonter l’argument.
 - **Motif du juge 1 :** Le premier raisonnement confond celui qui croit à tort tout savoir et celui qui sait vraiment tout. Le second prouve trop : ses principes interdiraient à quiconque de savoir que quelqu'un sait quelque chose. Demander comment Dieu le saurait est une question, pas une preuve d'impossibilité.
 - **Motif du juge 2 :** La possibilité de se croire omniscient à tort ne démontre pas l’impossibilité de l’être. Le raisonnement circulaire confond ce qu’un savoir englobe avec ce qui le justifie.
+- **Entendu dans :** [V-16 à 9:37](https://www.youtube.com/watch?v=Q6m28472q6Q&t=577s), [V-16 à 10:19](https://www.youtube.com/watch?v=Q6m28472q6Q&t=619s)
 - **Sources :** S-227, S-211
 
 ## O-062 Avoir peur, pécher, être moi : un savoir que Dieu n’aurait pas
@@ -208,6 +215,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un accord, venu de la physique ou de la philosophie, sur le passage du temps : s’il est réel, l’argument tient contre un Dieu hors du temps ; sinon il tombe.
 - **Motif du juge 1 :** L'argument marche si le temps passe réellement, et échoue si tous les moments existent au même titre. Les deux théories du temps ont des défenseurs sérieux, donc rien n'est tranché.
 - **Motif du juge 2 :** L’objection suppose que le présent ajoute un fait aux événements datés. L’utilité pratique de savoir que le moment est venu ne tranche pas cette question pour un être hors du temps.
+- **Entendu dans :** [V-21 à 15:05](https://www.youtube.com/watch?v=q0HrSuRozPg&t=905s)
 - **Sources :** S-216, S-215, S-211
 
 ## O-064 Un Dieu hors du temps ne pourrait rien créer
@@ -221,6 +229,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une théorie de la cause qui montre soit qu’une cause doit précéder son effet, soit qu’un choix peut exister sans aucune durée.
 - **Motif du juge 1 :** Une cause sans antériorité et une volonté éternelle d'un effet qui commence ne sont pas clairement contradictoires. Mais on n'explique pas bien pourquoi l'effet ne serait pas éternel lui aussi, et les croyants eux-mêmes sont divisés.
 - **Motif du juge 2 :** L'argument suppose que créer demande un avant et un après ; la réponse suppose qu'une dépendance sans durée a un sens. Aucune contradiction stricte n'est montrée, mais le passage d'une volonté éternelle à un effet qui commence reste mal expliqué.
+- **Entendu dans :** [V-18 à 1:09:33](https://www.youtube.com/watch?v=eiurNQntyqQ&t=4173s), [V-21 à 15:05](https://www.youtube.com/watch?v=q0HrSuRozPg&t=905s)
 - **Sources :** S-215, S-228, S-229
 
 ## O-065 Prier un Dieu qui ne change pas est inutile
@@ -273,6 +282,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une preuve que toute raison d’agir est un manque ferait tenir l’argument ; un exemple admis par tous d’action purement désintéressée affaiblirait encore sa prémisse.
 - **Motif du juge 1 :** L'argument suppose que toute action comble un manque, alors qu'on peut aussi agir pour le bien d'un autre. Il reste une question plus modeste et sérieuse : si la bonté pousse à créer, Dieu était-il libre de ne pas le faire ?
 - **Motif du juge 2 :** Une raison de favoriser le bien d’autrui peut guider un choix sans combler un manque ni imposer ce choix. Reste à expliquer le choix particulier de créer.
+- **Entendu dans :** [V-02 à 11:42](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=702s)
 - **Sources :** S-228, S-229
 
 ## O-069 Dieu aurait toujours pu créer un monde meilleur
@@ -299,6 +309,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une théorie de l’identité relative acceptée pour des raisons étrangères à la théologie, ou la preuve qu’elle retombe toujours sur l’identité ordinaire.
 - **Motif du juge 1 :** Le choix entre deux sens de « est Dieu » n'est pas complet : une lecture par identité relative évite la contradiction formelle. Il reste une version plus modeste et sérieuse : l'identité ordinaire est exclue, et la solution de rechange est coûteuse et contestée.
 - **Motif du juge 2 :** La contradiction vaut pour une lecture précise du mot « est ». Distinguer les critères pour compter les personnes et les dieux suffit à contester le dilemme, même si cette distinction demande une explication.
+- **Textes traduits depuis un témoin ancien :** L-047 (Coran 112,1-4). Voir [[Traductions_Passages]]
 - **Sources :** S-217
 
 ## O-071 Jésus omniscient et ignorant à la fois
@@ -312,6 +323,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un modèle clair d’une seule personne avec deux esprits, admis hors de la théologie, ou la preuve que deux esprits complets font toujours deux personnes.
 - **Motif du juge 1 :** Il y a contradiction seulement si Jésus sait et ignore sous le même rapport, ce que le modèle des deux esprits refuse. Mais ce modèle ressemble à deux personnes, et l'on peut raisonnablement douter qu'il respecte la doctrine.
 - **Motif du juge 2 :** La distinction des natures évite la contradiction si une seule personne peut disposer de deux accès différents au savoir. La cohérence de cette unité personnelle reste débattue.
+- **Textes traduits depuis un témoin ancien :** L-021 (Marc 13,30-32) ; L-034 (Philippiens 2,6-7). Voir [[Traductions_Passages]]
 - **Sources :** S-218
 
 ## O-072 Une personne sans corps et sans lieu serait une idée absurde
@@ -325,6 +337,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une démonstration que la pensée est par définition un processus physique ferait tenir l’argument ; un cas établi de pensée sans support physique le réfuterait.
 - **Motif du juge 1 :** Que toutes les personnes connues aient un corps ne rend pas l'idée contraire incohérente. La version modeste tient : le lien constant entre pensée et cerveau est un indice contre un esprit sans support.
 - **Motif du juge 2 :** Ne connaître que des personnes avec un corps ne rend pas l'idée contraire incohérente, ce que des athées comme Mackie admettent. La version modeste garde du poids : tout ce qu'on observe lie la pensée à un cerveau.
+- **Entendu dans :** [V-09 à 31:15](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1875s), [V-13 à 12:58](https://www.youtube.com/watch?v=ylxJCh8aNxs&t=778s)
+- **Textes traduits depuis un témoin ancien :** L-037 (Coran 2,255 (verset du Trône)). Voir [[Traductions_Passages]]
 - **Sources :** S-228, S-231, S-232
 
 ## O-073 « Le plus grand être possible », comme « le plus grand nombre »
@@ -338,6 +352,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une preuve que toutes les perfections ont un maximum et sont compatibles réfuterait l’argument ; une contradiction démontrée entre deux d’entre elles le ferait tenir.
 - **Motif du juge 1 :** La comparaison montre qu'on ne peut pas supposer gratuitement que l'être parfait est possible, mais elle ne prouve pas qu'il est impossible. Savoir si la bonté ou l'amour ont un maximum reste disputé.
 - **Motif du juge 2 :** Certains attributs admettent un maximum intelligible, mais leur compatibilité avec une bonté maximale reste à établir. Pouvoir accomplir davantage de bien ne signifie pas forcément devenir meilleur.
+- **Entendu dans :** [V-20 à 7:49](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=469s)
 - **Sources :** S-220, S-024
 
 ## O-074 Parfaitement juste ou parfaitement miséricordieux, pas les deux
@@ -351,6 +366,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un accord sur le point de savoir si la justice oblige à punir, ou seulement à ne pas punir trop.
 - **Motif du juge 1 :** L'incompatibilité vient d'une définition stricte de la justice ; si être juste, c'est ne léser personne, pardonner n'est pas injuste. Restent deux difficultés plus modestes : les autres victimes, et le choix d'épargner l'un plutôt que l'autre.
 - **Motif du juge 2 :** La contradiction exige que la justice impose toujours la peine entière et que la miséricorde la réduise toujours. Les droits des victimes limitent le pardon sans établir ces deux obligations universelles.
+- **Textes traduits depuis un témoin ancien :** L-036 (Coran 1,1-7) ; L-044 (Coran 45,21-22). Voir [[Traductions_Passages]]
 - **Sources :** S-228, S-229, S-230
 
 ## O-075 Dieu serait encore plus complexe que ce qu’il explique
@@ -364,6 +380,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une mesure de la complexité qui s’applique à un esprit sans parties et qui fixe sa probabilité trancherait dans un sens ou dans l’autre.
 - **Motif du juge 1 :** « Complexe donc improbable » vaut pour des objets assemblés par hasard, et une explication n'a pas besoin d'être elle-même expliquée pour être bonne. Il reste que la simplicité de Dieu et sa probabilité de départ doivent être défendues.
 - **Motif du juge 2 :** La richesse du savoir attribué à Dieu soulève une question sur sa simplicité. Elle ne donne aucune probabilité pour son existence sans modèle de formation aléatoire.
+- **Entendu dans :** [V-04 à 18:05](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1085s), [V-09 à 11:56](https://www.youtube.com/watch?v=TSyYf_Kokos&t=716s), [V-09 à 17:49](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1069s), [V-22 à 16:06](https://www.youtube.com/watch?v=lB54ddOWvIA&t=966s)
 - **Sources :** S-233, S-214, S-027
 
 ## Liens du coffre

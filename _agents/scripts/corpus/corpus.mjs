@@ -21,7 +21,7 @@ export const lister = genre => existsSync(resolve(racine, dossiers[genre]))
   ? readdirSync(resolve(racine, dossiers[genre])).filter(f => /^[CV]-\d{2}\.json$/.test(f)).map(f => f.slice(0, 4)).sort() : [];
 /** Statut de chaque source du registre commun. */
 const registre = new Map([...readFileSync(resolve(racine, '04_Sources_et_References.md'), 'utf8')
-  .matchAll(/^\| (S-\d{3}) \|(?:[^|\n]*\|){2} (\w+) \|/gm)].map(m => [m[1], m[2]]));
+  .matchAll(/^\| (S-\d{3,4}) \|(?:[^|\n]*\|){2} (\w+) \|/gm)].map(m => [m[1], m[2]]));
 const entrees = new Set(lireJson(resolve(racine, '_agents/scripts/dossier/arguments.json')).map(e => e.id));
 
 const plein = s => typeof s === 'string' && s.trim().length > 0;
@@ -232,6 +232,20 @@ export function verifierTri() {
   return e;
 }
 
+/** data/propositions.json : corrections proposées aux entrées déjà jugées, dont le texte n'est pas modifié. */
+export function verifierPropositions() {
+  const l = lireJson(resolve(racine, 'data/propositions.json'));
+  const e = [];
+  for (const [i, p] of l.entries()) {
+    if (p.id !== 'R-' + String(i + 1).padStart(2, '0')) e.push(p.id + ' : numéro inattendu');
+    if (!p.entrees?.length || p.entrees.some(x => !entrees.has(x))) e.push(p.id + ' : entrée inconnue');
+    if (!['meilleure_version', 'precision', 'confirmation'].includes(p.genre)) e.push(p.id + ' : genre invalide');
+    if (!p.origine?.length || p.origine.some(o => !/^([NM]-\d{2}|[LVF]-\d{2,3})/.test(o))) e.push(p.id + ' : origine invalide');
+    if (!plein(p.constat) || !plein(p.proposition)) e.push(p.id + ' : champ vide');
+  }
+  return e;
+}
+
 const NOM = { present: 'déjà présent', meilleure_version: 'meilleure version', nouveau: '**nouveau**', doute: 'doute' };
 const PUBLIER = { oui: 'oui', non_commercial: 'sans but commercial', non: 'non' };
 const cellule = s => String(s ?? '').replace(/\s+/g, ' ').replaceAll('|', '/').trim();
@@ -290,6 +304,7 @@ function fiches() {
   }
   writeFileSync(sortie('Corpus_Videos.md'), [...q, ...pied].join('\n'));
   affirmations(sortie);
+  propositions(sortie);
   passages(sortie);
   console.log('Pages du corpus écrites.');
   return [];
@@ -315,6 +330,21 @@ function affirmations(sortie) {
       ...f.explications.map(x => `| ${cellule(x.explication)} | ${cellule(x.appui)} | ${cellule(x.limite)} |`), '');
   }
   writeFileSync(sortie('Corpus_Affirmations.md'), [...p, ...piedAvec('Corpus_Ecritures_et_Arguments')].join('\n'));
+}
+
+function propositions(sortie) {
+  if (!existsSync(resolve(racine, 'data/propositions.json'))) return;
+  const l = lireJson(resolve(racine, 'data/propositions.json'));
+  const titres = new Map(lireJson(resolve(racine, '_agents/scripts/dossier/arguments.json')).map(a => [a.id, a.titre]));
+  const genres = { precision: 'Précisions et corrections de fait', meilleure_version: 'Meilleures versions entendues dans les vidéos', confirmation: 'Points confirmés par le texte ancien' };
+  const p = [...entete('Corpus : propositions pour les entrées déjà jugées', 'corpus, propositions, dossier'),
+    'Page écrite par `corpus.mjs` à partir de `data/propositions.json` : corriger les données, pas cette page.', '',
+    `**Rien n'est appliqué.** Le texte des 225 entrées est celui que les juges ont lu. Ces ${l.length} propositions attendent l'accord du responsable, puis un nouveau jugement si le sens change. Origines : \`N\` et \`M\` dans [[Corpus_Videos]], \`L\` dans [[Traductions_Passages]], \`F\` dans [[Corpus_Affirmations]].`, ''];
+  for (const [g, titre] of Object.entries(genres)) {
+    p.push('## ' + titre, '', '| Réf. | Entrée | Constat | Proposition | Origine |', '| :--- | :--- | :--- | :--- | :--- |',
+      ...l.filter(x => x.genre === g).map(x => `| ${x.id} | ${x.entrees.map(i => i + ' ' + cellule(titres.get(i))).join(' ; ')} | ${cellule(x.constat)} | ${cellule(x.proposition)} | ${x.origine.join(', ')} |`), '');
+  }
+  writeFileSync(sortie('Corpus_Propositions.md'), [...p, ...piedAvec('Corpus_Ecritures_et_Arguments')].join('\n'));
 }
 
 const TITRES = { hebreu: 'Hébreu', grec: 'Grec du Nouveau Testament', arabe: 'Arabe du Coran', sanskrit: 'Sanskrit', avestique: 'Avestique', pali: 'Pali et gandhari', sumerien: 'Sumérien', henoch: 'Hénoch, apocryphes et livres grecs' };
@@ -379,7 +409,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   else if (cmd === 'fiches') erreurs = fiches();
   else if (cmd === 'verifier') {
     erreurs = [...lister('texte').flatMap(x => verifierTexte(x).map(m => x + ' ' + m)),
-      ...lister('video').flatMap(x => verifierVideo(x).map(m => x + ' ' + m)), ...verifierTri(),
+      ...lister('video').flatMap(x => verifierVideo(x).map(m => x + ' ' + m)), ...verifierTri(), ...verifierPropositions(),
       ...presents('data/traductions').flatMap(x => verifierTraduction(x).map(m => x + ' : ' + m)), ...verifierControle(),
       ...presents('data/affirmations').flatMap(x => verifierAffirmation(x).map(m => x + ' ' + m))];
     console.log(`${lister('texte').length} textes, ${lister('video').length} vidéos`);

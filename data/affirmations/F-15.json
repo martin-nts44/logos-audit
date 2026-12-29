@@ -1,0 +1,369 @@
+{
+ "id": "F-15",
+ "affirmation": "La morale a des racines dans l'évolution",
+ "traditions": "Argument surtout avancé par des critiques de la religion ; accepté par beaucoup de croyants, qui y voient un moyen et non un rival ; contesté par des philosophes sur ce qu'il prouve",
+ "entrees": [
+  "O-162",
+  "P-011",
+  "O-084",
+  "O-042"
+ ],
+ "videos": [
+  "V-09-a45",
+  "V-09-a47",
+  "V-18-a05",
+  "V-18-a22",
+  "V-20-a18",
+  "V-20-a19",
+  "V-21-a15",
+  "V-27-a02",
+  "V-27-a29"
+ ],
+ "resume": "Le mot « racines » compte. Personne n'a vu la morale apparaître : on observe des ingrédients. Quatre origines séparées appuient la phrase : des rongeurs qui aident un compagnon, des chauves-souris qui nourrissent celles qui les ont nourries, des jumeaux dont la confiance a une part héritée, et soixante sociétés où aider sa famille ou son groupe est jugé bien. Règle de lecture : un résultat qui contredit la phrase, qui la nuance ou qui n'a pas été retrouvé est noté « partiel » et ne compte pas. C'est le cas des deux preuves les plus citées. Les bébés qui préfèrent le gentil : refait avec 1 018 bébés dans 37 laboratoires, l'effet disparaît (49 %). Les singes qui refusent l'injustice : sur 60 430 essais et 18 espèces, aucune trace. Les jeux d'argent dans quinze petites sociétés montrent à la fois un fond commun et une forte part de culture. Enfin, savoir d'où vient une règle ne dit pas si elle est juste, ni si Dieu existe.",
+ "chaine": [
+  {
+   "source": "Rats et souris qui aident un congénère : I. Ben-Ami Bartal et ses collègues, puis W. Sun et ses collègues",
+   "date": "2011 et 2025",
+   "genre": "etude",
+   "tire_de": "Observations propres, deux équipes différentes",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Des rats ouvrent la cage d'un compagnon enfermé. Des souris agissent sur un congénère inconscient, surtout s'il leur est familier, et il se réveille plus vite. Les auteurs parlent d'aide ; le mot « morale » serait une interprétation.",
+   "sources": [
+    "S-587",
+    "S-586"
+   ]
+  },
+  {
+   "source": "G. Carter et G. Wilkinson, chauves-souris vampires",
+   "date": "2013",
+   "genre": "etude",
+   "tire_de": "Observation propre : 20 animaux privés de repas à tour de rôle pendant 48 jours",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Elles rendent la nourriture. Avoir été nourrie prédit le don 8,5 fois mieux que la parenté, et 64 % des paires ne sont pas parentes. La coopération entre non-parents existe donc sans religion ni langage.",
+   "sources": [
+    "vampires-2013"
+   ]
+  },
+  {
+   "source": "D. Cesarini et ses collègues, jumeaux de Suède et des États-Unis",
+   "date": "2008",
+   "genre": "etude",
+   "tire_de": "Observation propre : jeu de confiance joué par de vrais et de faux jumeaux, deux études menées à part",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Une part des différences entre les gens, quand il faut faire confiance ou rendre, est héritée. C'est la condition pour que l'évolution puisse agir. Un jeu d'argent ne mesure qu'un petit morceau de la morale.",
+   "sources": [
+    "jumeaux-2008"
+   ]
+  },
+  {
+   "source": "O. Curry, D. Mullins et H. Whitehouse, soixante sociétés",
+   "date": "2019",
+   "genre": "archive",
+   "tire_de": "Récits d'ethnologues réunis à Yale ; repris en 2024 par ordinateur sur 256 sociétés des mêmes archives",
+   "niveau": "independant",
+   "camp": "favorable",
+   "dit": "Aider sa famille, son groupe, rendre, être courageux, obéir aux aînés, partager, respecter ce qui est à autrui : jugé bien dans 961 cas sur 962. L'exception vient des îles Chuuk. Ces règles ne sont pas toutes relevées partout, et les textes parlent surtout de l'intérieur du groupe.",
+   "sources": [
+    "curry-2019",
+    "alfano-2024"
+   ]
+  },
+  {
+   "source": "F. Warneken et ses collègues, chimpanzés et petits enfants",
+   "date": "2007",
+   "genre": "etude",
+   "tire_de": "Observation propre, institut Max-Planck de Leipzig",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Des chimpanzés aident un humain inconnu autant que de petits enfants, sans récompense, et aident un congénère à atteindre de la nourriture. Résultat important, mais discuté : voir la ligne suivante.",
+   "sources": [
+    "warneken-2007"
+   ]
+  },
+  {
+   "source": "C. Tennie, K. Jensen et J. Call, chimpanzés",
+   "date": "2016",
+   "genre": "etude",
+   "tire_de": "Observation propre, même milieu de recherche",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "Avec un montage qui sépare l'aide voulue de l'aide par accident, les chimpanzés agissent pareil, que cela aide ou empêche l'autre. L'aide observée ailleurs pourrait venir du montage lui-même.",
+   "sources": [
+    "tennie-2016"
+   ]
+  },
+  {
+   "source": "S. Brosnan et F. de Waal, « Des singes refusent un salaire inégal »",
+   "date": "2003",
+   "genre": "etude",
+   "tire_de": "Observation propre : singes capucins",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Un singe refuse de continuer quand son voisin reçoit une meilleure récompense pour le même effort. C'est le résultat le plus connu du public. Le résultat n'a pas tenu quand on a réuni toutes les études.",
+   "sources": [
+    "brosnan-2003"
+   ]
+  },
+  {
+   "source": "O. Ritov et ses collègues, réunion de 23 études sur l'injustice chez l'animal",
+   "date": "2024",
+   "genre": "synthese",
+   "tire_de": "Données d'origine des études déjà faites, dont celles sur les capucins",
+   "niveau": "meme_origine",
+   "camp": "critique",
+   "dit": "60 430 observations, 18 espèces : aucune preuve d'un refus de l'inégalité, ni en général, ni chez les chimpanzés ou les capucins. L'étude porte sur les tests où l'animal accepte ou refuse.",
+   "sources": [
+    "ritov-2024"
+   ]
+  },
+  {
+   "source": "K. Hamlin, K. Wynn et P. Bloom, bébés de 6 et 10 mois",
+   "date": "2007",
+   "genre": "etude",
+   "tire_de": "Observation propre, petits groupes, université Yale",
+   "niveau": "partiel",
+   "camp": "favorable",
+   "dit": "Les bébés choisiraient la marionnette qui aide plutôt que celle qui gêne. L'étude a servi à dire que le sens du bien est inné. Une réunion des études, en 2018, trouvait encore deux bébés sur trois, mais avec des signes de résultats négatifs restés non publiés.",
+   "sources": [
+    "hamlin-2007",
+    "margoni-2018"
+   ]
+  },
+  {
+   "source": "K. Lucca et le projet ManyBabies, même expérience refaite",
+   "date": "2025",
+   "genre": "etude",
+   "tire_de": "Observation propre : 1 018 bébés, 567 gardés, 37 laboratoires, cinq continents ; méthode annoncée d'avance, avec l'autrice de 2007",
+   "niveau": "partiel",
+   "camp": "critique",
+   "dit": "49,34 % des bébés préfèrent celui qui aide : c'est le hasard. L'effet est plus faible, plus tardif ou absent.",
+   "sources": [
+    "manybabies-2025",
+    "salvadori-2015"
+   ]
+  },
+  {
+   "source": "P. Blake et ses collègues, enfants de sept sociétés",
+   "date": "2015",
+   "genre": "etude",
+   "tire_de": "Observation propre : 866 paires d'enfants de 4 à 15 ans",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "Refuser d'avoir moins que l'autre apparaît partout. Refuser d'avoir plus que l'autre n'apparaît que dans trois sociétés, et plus tard. Le souci de soi est commun ; le souci d'équité envers autrui dépend beaucoup de la culture.",
+   "sources": [
+    "blake-2015"
+   ]
+  },
+  {
+   "source": "J. Henrich et ses collègues, jeux d'argent dans quinze petites sociétés",
+   "date": "2001 à 2010",
+   "genre": "etude",
+   "tire_de": "Observation propre sur le terrain, puis nouvelle série de quinze populations",
+   "niveau": "partiel",
+   "camp": "neutre",
+   "dit": "L'être purement égoïste des économistes n'existe dans aucune société étudiée. Mais les écarts sont grands et suivent la vie économique. En 2010, le partage équitable augmente avec le marché et, en partie, avec une religion mondiale : la morale envers des inconnus ne vient pas seulement d'une nature innée.",
+   "sources": [
+    "henrich-2005",
+    "henrich-2010"
+   ]
+  },
+  {
+   "source": "W. FitzPatrick, article « Morality and Evolutionary Biology », encyclopédie de Stanford",
+   "date": "version lue en 2026",
+   "genre": "synthese",
+   "tire_de": "Travaux de biologie et de philosophie",
+   "niveau": "repetition",
+   "camp": "neutre",
+   "dit": "Que nos capacités morales aient une explication évolutive est peu contesté. Qu'elles soient des adaptations, et non un effet secondaire de l'intelligence, reste ouvert. Le contenu de nos jugements dépend aussi de la réflexion et de la culture.",
+   "sources": [
+    "sep-morale-biologie"
+   ]
+  }
+ ],
+ "origines_independantes": 4,
+ "etabli": "L'aide et la réciprocité existent chez des animaux éloignés de nous, y compris entre non-parents. La tendance à faire confiance a une part héritée. Dans toutes les sociétés étudiées, des règles de coopération sont tenues pour bonnes, et aucune société ne se conduit au jeu en pure égoïste. Les capacités qui servent à la morale ont donc une histoire naturelle : même des philosophes prudents l'admettent.",
+ "non_etabli": "Que la morale soit innée chez le bébé : l'expérience la plus citée n'a pas été retrouvée. Que les singes aient le sens de la justice. Que l'évolution explique le souci des étrangers, l'égalité de tous ou le pardon : les données montrent là un grand rôle des normes et des institutions. Qu'une morale née de l'évolution soit vraie, ou fausse, ou sans Dieu : aucune de ces études ne porte là-dessus.",
+ "explications": [
+  {
+   "explication": "Une adaptation : coopérer aidait à survivre en petit groupe",
+   "appui": "Réciprocité mesurée chez les chauves-souris, part héritée chez les jumeaux, mêmes sept règles louées dans des sociétés très diverses.",
+   "limite": "Elle explique bien la famille et le groupe, mal la justice envers des inconnus. Une histoire plausible n'est pas une preuve : on ne peut pas remonter observer nos ancêtres.",
+   "sources": [
+    "vampires-2013",
+    "jumeaux-2008",
+    "curry-2019",
+    "henrich-2010"
+   ]
+  },
+  {
+   "explication": "Surtout la culture : des normes apprises",
+   "appui": "Les offres au jeu changent fortement d'une société à l'autre et suivent le marché et la taille des communautés. Chez les enfants, le partage coûteux se rapproche peu à peu de celui des adultes de leur société.",
+   "limite": "Il faut encore expliquer pourquoi tous les humains apprennent des normes, et pourquoi certaines reviennent partout. La culture s'ajoute à la nature, elle ne la remplace pas.",
+   "sources": [
+    "henrich-2005",
+    "henrich-2010",
+    "house-2013",
+    "blake-2015"
+   ]
+  },
+  {
+   "explication": "Un effet secondaire de l'intelligence",
+   "appui": "Un être capable de réfléchir à ses actes et de se mettre à la place d'autrui pourrait en tirer des règles, comme il a fait des mathématiques, sans que l'évolution ait visé la morale.",
+   "limite": "Très difficile à tester. L'aide chez des animaux peu doués pour le raisonnement montre qu'une partie au moins n'en a pas besoin.",
+   "sources": [
+    "sep-morale-biologie",
+    "vampires-2013"
+   ]
+  },
+  {
+   "explication": "Dieu se servirait de l'évolution, ou la morale serait vraie en elle-même",
+   "appui": "L'origine d'une idée ne dit pas si elle est vraie : nos capacités en calcul viennent aussi de l'évolution. Un croyant peut accepter tous ces résultats, et un incroyant peut croire à des vérités morales.",
+   "limite": "Ces données n'appuient pas non plus cette lecture : elles sont seulement compatibles avec elle. Il reste à expliquer comment l'évolution, qui favorise la survie, nous aurait conduits à des vérités morales. Cette difficulté pèse sur tous ceux qui croient à une morale objective.",
+   "sources": [
+    "sep-morale-biologie",
+    "S-318"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "cle": "vampires-2013",
+   "reference": "G. G. Carter, G. S. Wilkinson, « Food sharing in vampire bats: reciprocal help predicts donations more than relatedness or harassment », Proceedings of the Royal Society B 280, 2013, 20122573",
+   "domaine": "biologie",
+   "statut": "verifie",
+   "url": "https://europepmc.org/article/MED/23282995",
+   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : 20 chauves-souris, 48 jours, facteur 8,5, 64 % de paires non parentes (T-10, F-15)"
+  },
+  {
+   "cle": "jumeaux-2008",
+   "reference": "D. Cesarini et al., « Heritability of cooperative behavior in the trust game », PNAS 105, 2008, p. 3721-3726",
+   "domaine": "génétique du comportement",
+   "statut": "verifie",
+   "url": "https://europepmc.org/article/MED/18316737",
+   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : deux études de jumeaux, part génétique, sans chiffre dans le résumé (T-10, F-15)"
+  },
+  {
+   "cle": "curry-2019",
+   "reference": "O. S. Curry, D. A. Mullins, H. Whitehouse, « Is It Good to Cooperate? Testing the Theory of Morality-as-Cooperation in 60 Societies », Current Anthropology 60(1), 2019, p. 47-69",
+   "domaine": "anthropologie",
+   "statut": "verifie",
+   "url": "https://ora.ox.ac.uk/objects/uuid:8dd8d82d-3829-4857-bcf4-eebf196d11be/files/r3r074t925",
+   "controle": "2026-12-28, CLAUDE, PDF d’Oxford ouvert, méthode, résultats et limites lus : 961 cas sur 962, exception de Chuuk (T-10, F-15)"
+  },
+  {
+   "cle": "alfano-2024",
+   "reference": "M. Alfano, M. Cheong, O. S. Curry, « Moral universals: A machine-reading analysis of 256 societies », Heliyon 10, 2024, e25940",
+   "domaine": "anthropologie",
+   "statut": "verifie",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10945118/",
+   "controle": "2026-12-28, CLAUDE, texte intégral ouvert par Europe PMC, résumé et limites lus : mêmes archives, 196 sociétés de plus (T-10, F-15)"
+  },
+  {
+   "cle": "warneken-2007",
+   "reference": "F. Warneken et al., « Spontaneous altruism by chimpanzees and young children », PLoS Biology 5, 2007, e184",
+   "domaine": "biologie",
+   "statut": "verifie",
+   "url": "https://europepmc.org/article/MED/17594177",
+   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : trois expériences, aide à un humain et à un congénère (T-10, F-15)"
+  },
+  {
+   "cle": "tennie-2016",
+   "reference": "C. Tennie, K. Jensen, J. Call, « The nature of prosociality in chimpanzees », Nature Communications 7, 2016, 13915",
+   "domaine": "biologie",
+   "statut": "verifie",
+   "url": "https://europepmc.org/article/MED/27996969",
+   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : deux études, pas de preuve d’aide voulue (T-10, F-15)"
+  },
+  {
+   "cle": "brosnan-2003",
+   "reference": "S. F. Brosnan, F. B. M. de Waal, « Monkeys reject unequal pay », Nature 425, 2003, p. 297-299",
+   "domaine": "biologie",
+   "statut": "verifie",
+   "url": "https://europepmc.org/article/MED/13679918",
+   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : capucins, refus devant une récompense inégale (T-10, F-15)"
+  },
+  {
+   "cle": "ritov-2024",
+   "reference": "O. Ritov et al., « No evidence for inequity aversion in non-human animals: a meta-analysis of accept/reject paradigms », Proceedings of the Royal Society B 291, 2024, 20241452",
+   "domaine": "biologie",
+   "statut": "verifie",
+   "url": "https://europepmc.org/article/MED/39591994",
+   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : 23 études, 60 430 observations, 18 espèces, aucune preuve (T-10, F-15)"
+  },
+  {
+   "cle": "hamlin-2007",
+   "reference": "J. K. Hamlin, K. Wynn, P. Bloom, « Social evaluation by preverbal infants », Nature 450, 2007, p. 557-559",
+   "domaine": "psychologie",
+   "statut": "verifie",
+   "url": "https://europepmc.org/article/MED/18033298",
+   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : bébés de 6 et 10 mois, préférence pour celui qui aide (T-10, F-15)"
+  },
+  {
+   "cle": "margoni-2018",
+   "reference": "F. Margoni, L. Surian, « Infants' evaluation of prosocial and antisocial agents: A meta-analysis », Developmental Psychology 54, 2018, p. 1445-1455",
+   "domaine": "psychologie",
+   "statut": "verifie",
+   "url": "https://europepmc.org/article/MED/30010354",
+   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : environ deux bébés sur trois, biais de publication (T-10, F-15)"
+  },
+  {
+   "cle": "manybabies-2025",
+   "reference": "K. Lucca et al., « Infants' Social Evaluation of Helpers and Hinderers: A Large-Scale, Multi-Lab, Coordinated Replication Study », Developmental Science 28, 2025, e13581",
+   "domaine": "psychologie",
+   "statut": "verifie",
+   "url": "https://europepmc.org/article/MED/39600132",
+   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : 1 018 bébés, 37 laboratoires, 49,34 %, J. K. Hamlin parmi les auteurs ; un correctif de 2025 existe, sans résumé, non ouvert (T-10, F-15)"
+  },
+  {
+   "cle": "salvadori-2015",
+   "reference": "E. Salvadori et al., « Probing the Strength of Infants' Preference for Helpers over Hinderers », PLoS ONE 10, 2015, e0140570",
+   "domaine": "psychologie",
+   "statut": "verifie",
+   "url": "https://europepmc.org/article/MED/26565412",
+   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : deux répétitions, 62,5 % et 50 %, pas d’écart sûr avec le hasard (T-10, F-15)"
+  },
+  {
+   "cle": "blake-2015",
+   "reference": "P. R. Blake et al., « The ontogeny of fairness in seven societies », Nature 528, 2015, p. 258-261",
+   "domaine": "psychologie",
+   "statut": "verifie",
+   "url": "https://europepmc.org/article/MED/26580018",
+   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : 866 paires d’enfants, un refus commun, l’autre dans trois sociétés (T-10, F-15)"
+  },
+  {
+   "cle": "henrich-2005",
+   "reference": "J. Henrich et al., « “Economic man” in cross-cultural perspective: behavioral experiments in 15 small-scale societies », Behavioral and Brain Sciences 28, 2005, p. 795-855",
+   "domaine": "anthropologie",
+   "statut": "verifie",
+   "url": "https://europepmc.org/article/MED/16372952",
+   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : modèle égoïste en échec partout, forte variation liée au marché (T-10, F-15)"
+  },
+  {
+   "cle": "henrich-2010",
+   "reference": "J. Henrich et al., « Markets, religion, community size, and the evolution of fairness and punishment », Science 327, 2010, p. 1480-1484",
+   "domaine": "anthropologie",
+   "statut": "verifie",
+   "url": "https://europepmc.org/article/MED/20299588",
+   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : quinze populations, marché, religion mondiale et taille des communautés (T-10, F-15)"
+  },
+  {
+   "cle": "house-2013",
+   "reference": "B. R. House et al., « Ontogeny of prosocial behavior across diverse societies », PNAS 110, 2013, p. 14586-14591",
+   "domaine": "anthropologie",
+   "statut": "verifie",
+   "url": "https://europepmc.org/article/MED/23959869",
+   "controle": "2026-12-28, CLAUDE, résumé seulement, lu par l’interface d’Europe PMC : 326 enfants et 120 adultes de six sociétés, partage coûteux qui rejoint celui des adultes (T-10, F-15)"
+  },
+  {
+   "cle": "sep-morale-biologie",
+   "reference": "W. FitzPatrick, « Morality and Evolutionary Biology », Stanford Encyclopedia of Philosophy",
+   "domaine": "philosophie",
+   "statut": "verifie",
+   "url": "https://plato.stanford.edu/entries/morality-biology/",
+   "controle": "2026-12-28, CLAUDE, page ouverte, sections 1.2, 2.1 et 4 lues par passages : deux sens du mot morale, adaptation ou effet secondaire, arguments de démystification (T-10, F-15)"
+  }
+ ]
+}

@@ -122,7 +122,7 @@ function checkRegistry(lines, ids, report) {
   for (const [i, line] of lines.entries()) {
     const cells = line.trim().replace(/^\|/, '').split(/(?<!\\)\|/).map(s => s.trim());
     const [id, , , status = '', url = '', control = ''] = cells;
-    if (!/^S-\d{3}$/.test(id) || cells.length < 2) continue;
+    if (!/^S-\d{3,4}$/.test(id) || cells.length < 2) continue;
     if (ids.has(id)) report(i + 1, id + ' en double (ligne ' + ids.get(id) + ')');
     else ids.set(id, i + 1);
     if (status === 'verifie') {
@@ -178,7 +178,7 @@ function audit(dir) {
         } else if (file === index) linked.add(target);
       }
       // Une citation répétée sur la même ligne a une seule localisation.
-      for (const id of new Set(citations[i].match(/\bS-\d{3}\b/g))) {
+      for (const id of new Set(citations[i].match(/\bS-\d{3,4}\b/g))) {
         if (!ids.has(id)) report(i + 1, id + ' absent du registre');
       }
     }

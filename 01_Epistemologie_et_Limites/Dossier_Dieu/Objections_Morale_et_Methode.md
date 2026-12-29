@@ -52,6 +52,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une raison acceptable par les deux camps de juger Dieu très improbable avant tout examen des indices. L'objection serait alors solide contre un Dieu tout-puissant et parfaitement bon.
 - **Motif du juge 1 :** La théière répond bien à « prouvez que Dieu n'existe pas », mais elle ne dispense pas de raisons celui qui affirme qu'il n'existe pas. La comparaison suppose aussi que Dieu est aussi peu probable au départ, ce qui demande un argument.
 - **Motif du juge 2 :** La théière montre bien qu'on n'a pas à croire faute de réfutation. Mais celui qui affirme « Dieu n'existe pas » doit aussi donner ses raisons, donc l'athée n'est pas dispensé de tout.
+- **Entendu dans :** [V-02 à 18:40](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=1120s), [V-03 à 4:06](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=246s), [V-04 à 19:27](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1167s), [V-05 à 2:32](https://www.youtube.com/watch?v=tygtsVbfgwM&t=152s), [V-05 à 5:47](https://www.youtube.com/watch?v=tygtsVbfgwM&t=347s), [V-09 à 2:43](https://www.youtube.com/watch?v=TSyYf_Kokos&t=163s), [V-10 à 3:00](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=180s), [V-18 à 1:08:11](https://www.youtube.com/watch?v=eiurNQntyqQ&t=4091s), [V-19 à 1:25](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=85s), [V-24 à 6:21](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=381s), [V-27 à 12:48](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=768s)
 - **Sources :** S-310, S-026
 
 ## O-152 Aucune preuve de Dieu, donc Dieu n'existe pas
@@ -65,6 +66,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un accord précis, fixé avant de chercher, sur les traces qu'un tel Dieu laisserait. Leur absence réfuterait alors cette idée de Dieu ; leur présence réfuterait l'objection.
 - **Motif du juge 1 :** Le principe de l'éléphant est correct, mais tout dépend des traces que Dieu devrait laisser et de la valeur des indices avancés par les croyants. Contre un Dieu qui veut être connu, l'objection rejoint celle du Dieu caché, qui reste discutée.
 - **Motif du juge 2 :** Le désir divin d’être connu rend plausible l’attente de signes accessibles. Leur degré de clarté attendu et la valeur des indices disponibles restent disputés.
+- **Entendu dans :** [V-03 à 16:06](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=966s), [V-07 à 3:20](https://www.youtube.com/watch?v=kV319mkU8W8&t=200s), [V-09 à 2:43](https://www.youtube.com/watch?v=TSyYf_Kokos&t=163s), [V-09 à 12:36](https://www.youtube.com/watch?v=TSyYf_Kokos&t=756s), [V-10 à 2:26](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=146s), [V-10 à 3:00](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=180s), [V-18 à 26:32](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1592s), [V-18 à 1:08:11](https://www.youtube.com/watch?v=eiurNQntyqQ&t=4091s), [V-23 à 3:48](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=228s), [V-23 à 7:52](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=472s), [V-23 à 15:44](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=944s)
 - **Sources :** S-026, S-154
 
 ## O-153 Une affirmation extraordinaire demande des preuves extraordinaires
@@ -78,6 +80,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une façon admise par les deux camps de fixer la probabilité de départ de Dieu ou d'un miracle, ou un cas documenté par des témoignages dont l'indépendance est établie.
 - **Motif du juge 1 :** La règle est juste si « extraordinaire » veut dire « très improbable au départ ». Mais les deux camps n'accordent pas la même probabilité de départ à Dieu ni la même valeur aux témoignages, et l'argument ne tranche pas cela.
 - **Motif du juge 2 :** La force requise dépend de la probabilité initiale du miracle et de la fiabilité des témoignages pris ensemble. Le calcul fictif ne règle ni l’une ni l’autre.
+- **Entendu dans :** [V-19 à 1:45](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=105s)
+- **Affirmations remontées à leur origine :** F-05 (Une foule a vu une forme lumineuse à Zeitoun en 1968) ; F-06 (Une foule a vu le soleil bouger à Fatima en 1917) ; F-09 (Des personnes ont porté des stigmates d'origine inexpliquée) ; F-10 (Des corps de saints ou de maîtres ne se décomposent pas) ; F-14 (La Lune a été fendue du temps de Mahomet). Voir [[Corpus_Affirmations]]
 - **Sources :** S-311, S-012
 
 ## O-154 Dieu est irréfutable, donc vide : le jardinier invisible et ses parodies
@@ -91,6 +95,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une liste, donnée d'avance par des croyants, de faits qui leur feraient abandonner leur foi, suivie d'effet. L'objection tomberait pour eux. Elle tiendrait contre ceux qui refusent toute liste.
 - **Motif du juge 1 :** Ne pas pouvoir être testé ne rend pas une phrase vide de sens, et beaucoup de croyants admettent que des faits comptent contre leur foi. Il reste une version modeste : une affirmation compatible avec tout ne peut pas non plus être confirmée par des faits.
 - **Motif du juge 2 :** Soustraire une affirmation à toute observation contraire lui retire sa portée comme prévision empirique. Cela ne démontre pas qu’elle soit dépourvue de sens.
+- **Entendu dans :** [V-09 à 3:23](https://www.youtube.com/watch?v=TSyYf_Kokos&t=203s), [V-09 à 19:11](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1151s), [V-10 à 2:26](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=146s), [V-18 à 2:23](https://www.youtube.com/watch?v=eiurNQntyqQ&t=143s), [V-18 à 21:39](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1299s), [V-18 à 26:32](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1592s), [V-18 à 27:57](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1677s), [V-19 à 4:50](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=290s), [V-19 à 6:15](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=375s), [V-19 à 7:18](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=438s), [V-19 à 8:19](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=499s), [V-23 à 6:10](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=370s), [V-24 à 5:40](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=340s), [V-24 à 6:21](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=381s)
+- **Textes traduits depuis un témoin ancien :** L-053 (Brihadaranyaka-Upanishad 2, 3, 6 (« neti neti »)). Voir [[Traductions_Passages]]
 - **Sources :** S-312, S-009, S-026, S-125
 
 ## O-155 Dieu est une hypothèse inutile : le rasoir d'Ockham
@@ -104,6 +110,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une explication complète de l'existence de l'univers sans aucun fait laissé sans raison rendrait l'objection très forte. Un fait que seul un créateur expliquerait la ferait tomber.
 - **Motif du juge 1 :** Le rasoir ne joue que si la nature explique aussi bien, or c'est justement le point disputé pour l'existence du monde et de ses lois. S'arrêter à l'univers ou à Dieu dépend de prémisses que chaque camp refuse à l'autre.
 - **Motif du juge 2 :** Le rasoir est une bonne règle, mais « la nature suffit » est justement ce que le croyant conteste, pour l'existence du monde et de ses lois. Savoir s'il vaut mieux s'arrêter à l'univers ou à Dieu reste disputé.
+- **Entendu dans :** [V-19 à 8:19](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=499s), [V-27 à 26:36](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1596s)
 - **Sources :** S-313, S-326, S-026, S-025
 
 ## O-156 Le mot « Dieu » n'a aucun sens : le positivisme logique
@@ -117,6 +124,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un critère de sens précis, qui garde toutes les phrases des sciences, écarte les phrases religieuses et se justifie lui-même. Aucun critère connu ne fait les trois.
 - **Motif du juge 1 :** Le critère de sens échoue sur ses propres bases : les versions d'Ayer laissent passer n'importe quelle phrase, et le critère ne se satisfait pas lui-même. Croyants et athées l'ont largement abandonné sous cette forme.
 - **Motif du juge 2 :** Le critère de vérification invoqué laisse passer les phrases qu’il devait exclure. Le proposer comme règle pour les sciences ne démontre plus une absence de sens.
+- **Entendu dans :** [V-09 à 3:23](https://www.youtube.com/watch?v=TSyYf_Kokos&t=203s), [V-09 à 19:11](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1151s), [V-18 à 21:39](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1299s), [V-18 à 29:21](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1761s), [V-19 à 6:56](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=416s)
+- **Textes traduits depuis un témoin ancien :** L-053 (Brihadaranyaka-Upanishad 2, 3, 6 (« neti neti »)). Voir [[Traductions_Passages]]
 - **Sources :** S-314
 
 ## O-157 Et qui a créé Dieu ?
@@ -130,6 +139,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une démonstration que l'univers ne peut pas exister par nécessité ferait tomber la version forte. Une démonstration qu'il le peut la rendrait très solide contre l'argument de la cause première.
 - **Motif du juge 1 :** La première phrase attaque un principe (« tout a une cause ») que les défenseurs sérieux ne soutiennent pas. La deuxième reste valable : il faut encore montrer pourquoi l'univers ne pourrait pas être lui-même le fait ultime.
 - **Motif du juge 2 :** La règle des causes ne vise que ce qui commence ou dépend d’autre chose. Il reste à justifier pourquoi la réalité physique elle-même ne pourrait être nécessaire.
+- **Entendu dans :** [V-02 à 16:08](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=968s), [V-09 à 17:49](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1069s), [V-10 à 0:40](https://www.youtube.com/watch?v=eTiHfDK_CFA&t=40s), [V-16 à 14:55](https://www.youtube.com/watch?v=Q6m28472q6Q&t=895s), [V-17 à 4:09](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=249s), [V-18 à 1:11:56](https://www.youtube.com/watch?v=eiurNQntyqQ&t=4316s), [V-18 à 1:15:00](https://www.youtube.com/watch?v=eiurNQntyqQ&t=4500s), [V-22 à 12:37](https://www.youtube.com/watch?v=lB54ddOWvIA&t=757s), [V-27 à 26:36](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1596s)
+- **Textes traduits depuis un témoin ancien :** L-056 (Shvetashvatara-Upanishad 1, 2-3 (les causes possibles du monde)). Voir [[Traductions_Passages]]
 - **Sources :** S-025
 
 ## O-158 La foi, c'est croire sans preuve
@@ -143,6 +154,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Si la certitude réclamée était ramenée à la force des indices, l'objection tomberait. Si les Églises définissaient la foi comme une croyance contre les indices, elle tiendrait.
 - **Motif du juge 1 :** La définition donnée n'est pas celle des grandes Églises, et la règle de Clifford a du mal à satisfaire sa propre exigence. L'argument reste valable contre une foi dont la certitude dépasse de loin ses raisons.
 - **Motif du juge 2 :** Une confiance raisonnée peut dépasser la démonstration sans manquer d’indices. La critique vise mieux une certitude que rien ne pourrait corriger.
+- **Entendu dans :** [V-01 à 0:23](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=23s), [V-03 à 7:50](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=470s), [V-06 à 1:54](https://www.youtube.com/watch?v=dykLwHWB7qk&t=114s), [V-09 à 7:51](https://www.youtube.com/watch?v=TSyYf_Kokos&t=471s), [V-12 à 27:07](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=1627s), [V-15 à 3:52](https://www.youtube.com/watch?v=UqpQ73GGuNY&t=232s), [V-17 à 1:22](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=82s), [V-23 à 1:46](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=106s)
 - **Sources :** S-315, S-319
 
 ## O-159 Des gens aussi compétents pensent le contraire
@@ -156,6 +168,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une règle admise sur ce qu'il faut faire quand des pairs sont en désaccord, ou un moyen indépendant de savoir quel camp juge le mieux en matière religieuse.
 - **Motif du juge 1 :** La règle « baisse ta confiance devant un désaccord entre pairs » est défendue et refusée par des philosophes sérieux, et l'on discute aussi de qui compte comme pair. L'argument vise d'ailleurs autant l'athée sûr de lui que le croyant.
 - **Motif du juge 2 :** Faut-il baisser sa confiance quand des gens aussi compétents pensent l'inverse ? Les philosophes sont eux-mêmes partagés sur cette règle, et chaque camp a des raisons sérieuses.
+- **Entendu dans :** [V-03 à 33:27](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=2007s)
 - **Sources :** S-316, S-023
 
 ## O-160 Le pari de Pascal marche pour n'importe quel dieu
@@ -169,6 +182,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une version du pari qui désigne une seule religion sans utiliser d'autres preuves en sa faveur.
 - **Motif du juge 1 :** Contre le pari pris comme raison suffisante de devenir chrétien, l'objection est solide. Trier les dieux selon leur probabilité revient à demander des preuves, et le problème des paris mixtes s'ajoute au reste.
 - **Motif du juge 2 :** Plusieurs croyances incompatibles offrent le même gain infini. Les départager exige un critère supplémentaire que le pari seul ne fournit pas.
+- **Entendu dans :** [V-20 à 18:31](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1111s), [V-20 à 21:54](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1314s)
+- **Textes traduits depuis un témoin ancien :** L-059 (Bhagavad-Gita 9, 23 et 9, 29). Voir [[Traductions_Passages]]
 - **Sources :** S-317
 
 ## O-161 Le dilemme d'Euthyphron
@@ -182,6 +197,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une explication, acceptée hors du cercle des croyants, de ce qui fait de la nature de Dieu l'étalon du bien. À l'inverse, montrer que cette réponse retombe forcément dans l'un des deux cas ferait passer l'objection à « tient ».
 - **Motif du juge 1 :** Le dilemme simple oublie une troisième voie : le bien serait la nature même de Dieu, donc ni au-dessus de lui ni décidé au hasard. Il garde sa force contre l'idée que Dieu crée le bien par simple décret, et la question peut être reposée un cran plus haut.
 - **Motif du juge 2 :** Identifier le bien à une nature divine nécessaire échappe au choix entre décret arbitraire et règle extérieure. Il reste à expliquer pourquoi cette nature ferait autorité.
+- **Textes traduits depuis un témoin ancien :** L-048 (Coran 4,34) ; L-064 (Ashem Vohu (Yasna 27, 14)). Voir [[Traductions_Passages]]
 - **Sources :** S-318
 
 ## O-162 Le bien et le mal existent très bien sans Dieu
@@ -195,6 +211,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une démonstration que des obligations exigent une personne pour les fonder, ou au contraire une explication complète et sans mystère de vérités morales qui ne dépendent de personne.
 - **Motif du juge 1 :** L'athée peut prendre certaines vérités morales comme premières, tout comme le croyant prend la bonté de Dieu. Mais ce que sont ces devoirs sans personne pour les fonder, et comment nous les connaissons, reste discuté entre philosophes sérieux.
 - **Motif du juge 2 :** Des devoirs objectifs sans législateur offrent une alternative au fondement divin. Le désaccord porte sur la capacité de vérités premières impersonnelles à obliger quelqu’un.
+- **Entendu dans :** [V-04 à 15:03](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=903s), [V-04 à 16:04](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=964s), [V-09 à 47:16](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2836s), [V-09 à 51:43](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3103s), [V-20 à 15:29](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=929s), [V-27 à 53:30](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=3210s)
+- **Affirmations remontées à leur origine :** F-15 (La morale a des racines dans l'évolution). Voir [[Corpus_Affirmations]]
 - **Sources :** S-318, S-023
 
 ## O-163 Une morale de carotte et de bâton
@@ -208,6 +226,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des études montrant que la foi agit surtout par la peur et l'intérêt renforceraient l'objection. Si elle agissait surtout par attachement au bien, il n'en resterait qu'une critique de certains prédicateurs.
 - **Motif du juge 1 :** L'idéal enseigné est d'aimer le bien pour lui-même, donc l'argument vise un usage et non toute la morale religieuse. La critique de la peur de l'enfer comme moyen de faire obéir reste debout.
 - **Motif du juge 2 :** Agir uniquement pour éviter une peine ou obtenir une récompense relève du calcul personnel. La distinction chrétienne entre peur, salaire et amour confirme la critique de cette motivation précise.
+- **Entendu dans :** [V-20 à 16:30](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=990s), [V-27 à 31:05](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1865s)
+- **Textes traduits depuis un témoin ancien :** L-064 (Ashem Vohu (Yasna 27, 14)). Voir [[Traductions_Passages]]
 - **Sources :** S-319, S-317
 
 ## O-164 Les croyants ne sont pas meilleurs que les autres
@@ -221,6 +241,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des études solides, fondées sur des actes et non sur des déclarations, montrant un écart net et causé par la foi.
 - **Motif du juge 1 :** Un lien aussi faible montre que des non-croyants se conduisent bien, ce qui suffit contre l'idée que la foi est nécessaire pour être moral. La réponse déplace le sujet sans défendre cette idée.
 - **Motif du juge 2 :** L'idée visée, qu'il faudrait croire en Dieu pour bien se conduire, est contredite par un écart aussi petit entre croyants et non-croyants. La réponse défend la religion sur d'autres points, sans sauver cette idée.
+- **Entendu dans :** [V-04 à 16:04](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=964s), [V-09 à 47:57](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2877s), [V-09 à 51:43](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3103s), [V-20 à 17:51](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1071s), [V-27 à 4:09](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=249s), [V-27 à 53:30](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=3210s)
+- **Affirmations remontées à leur origine :** F-17 (La religion rend plus généreux, ou plus violent). Voir [[Corpus_Affirmations]]
 - **Sources :** S-321, S-320
 
 ## O-165 Adorer un Dieu, c'est renoncer à juger par soi-même
@@ -234,6 +256,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une définition admise de l'adoration qui exige vraiment d'obéir même contre sa conscience. L'argument serait alors fort contre ce Dieu-là.
 - **Motif du juge 1 :** Si Dieu est parfaitement bon, lui obéir n'oblige jamais à trahir son jugement, donc la conclusion « Dieu ne peut pas exister » ne suit pas. L'argument garde sa force contre l'obéissance aveugle.
 - **Motif du juge 2 :** Devoir vérifier la source d’un ordre limite la soumission aveugle. Cela ne montre pas qu’un être réellement parfait serait indigne d’obéissance une fois reconnu.
+- **Entendu dans :** [V-09 à 40:27](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2427s), [V-12 à 1:11:18](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=4278s)
 - **Sources :** S-322
 
 ## O-166 La religion est la cause de la plupart des guerres
@@ -247,6 +270,9 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un comptage indépendant, avec des critères publics, où la religion serait l'enjeu principal de plus de la moitié des guerres connues.
 - **Motif du juge 1 :** L'affirmation historique est fausse d'après tous les comptages disponibles, même grossiers : les guerres surtout religieuses sont une nette minorité. Dire que la religion pèse dans beaucoup de conflits récents est une autre thèse.
 - **Motif du juge 2 :** Quelques conflits célèbres ne représentent pas l’ensemble des guerres. Les décomptes cités contredisent la majorité annoncée et la présence d’un enjeu religieux ne suffit même pas à établir une cause indispensable.
+- **Entendu dans :** [V-09 à 4:24](https://www.youtube.com/watch?v=TSyYf_Kokos&t=264s), [V-09 à 44:12](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2652s), [V-12 à 1:08:01](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=4081s), [V-12 à 1:11:18](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=4278s), [V-19 à 7:18](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=438s)
+- **Textes traduits depuis un témoin ancien :** L-040 (Coran 9,5-6). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-17 (La religion rend plus généreux, ou plus violent). Voir [[Corpus_Affirmations]]
 - **Sources :** S-323
 
 ## O-167 Croisades, Inquisition, bûchers : on a tué au nom de Dieu
@@ -260,6 +286,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des archives montrant que ces violences ont été imposées aux Églises contre leur volonté affaibliraient encore l'objection. Une doctrine officielle qui les présenterait toujours comme voulues par Dieu la renforcerait.
 - **Motif du juge 1 :** Les faits sont établis, et ils pèsent lourd contre une Église qui serait un guide moral sûr. Mais beaucoup de croyants pensent que Dieu guide son Église sans empêcher les fautes graves de ses chefs : tout dépend de ce que « guidée par Dieu » veut dire.
 - **Motif du juge 2 :** Les faits sont établis, et comparer avec d'autres crimes ne répond pas au reproche. Mais tout dépend de ce que « guidée par Dieu » promet : beaucoup de croyants y voient une aide sur l'essentiel, pas une garantie contre les fautes graves, ce que le critique juge trop commode.
+- **Entendu dans :** [V-09 à 4:24](https://www.youtube.com/watch?v=TSyYf_Kokos&t=264s), [V-09 à 44:12](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2652s), [V-09 à 52:26](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3146s), [V-09 à 1:09:15](https://www.youtube.com/watch?v=TSyYf_Kokos&t=4155s), [V-18 à 31:04](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1864s), [V-19 à 7:18](https://www.youtube.com/watch?v=Qmcvtxh2RL8&t=438s)
 - **Sources :** S-334, S-323
 
 ## O-168 L'Église contre la science : l'affaire Galilée
@@ -273,6 +300,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une étude large montrant que les Églises ont freiné la science la plupart du temps renforcerait l'objection. Montrer que la Bible n'a joué aucun rôle dans la condamnation l'affaiblirait.
 - **Motif du juge 1 :** L'erreur et la contrainte exercée sur Galilée sont réelles et touchent l'autorité de l'Église sur la nature. La « guerre permanente » entre foi et science, elle, est rejetée par la plupart des historiens.
 - **Motif du juge 2 :** La « guerre permanente » entre foi et science est rejetée par la plupart des historiens. Mais l'erreur d'un tribunal d'Église, qui a condamné une idée vraie au nom de la Bible, reste un coup réel contre son autorité sur le savoir.
+- **Entendu dans :** [V-09 à 6:28](https://www.youtube.com/watch?v=TSyYf_Kokos&t=388s), [V-09 à 6:48](https://www.youtube.com/watch?v=TSyYf_Kokos&t=408s), [V-18 à 43:40](https://www.youtube.com/watch?v=eiurNQntyqQ&t=2620s)
 - **Sources :** S-324
 
 ## O-169 L'Église enseignait la Terre plate et a tué Hypatie pour sa science
@@ -286,6 +314,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un texte officiel de l'Église médiévale imposant la Terre plate, ou un témoignage d'époque disant qu'Hypatie fut tuée à cause de ses travaux.
 - **Motif du juge 1 :** L'Église médiévale n'enseignait pas la Terre plate : c'est une légende du XIXe siècle. Hypatie a bien été tuée par des chrétiens, mais la source la plus proche l'explique par un conflit politique, pas par sa science.
 - **Motif du juge 2 :** Les écrits médiévaux sur la sphéricité terrestre contredisent la thèse d’une doctrine ecclésiale de la Terre plate. Le meurtre d’Hypatie ne démontre pas une suppression millénaire de la science.
+- **Entendu dans :** [V-09 à 6:48](https://www.youtube.com/watch?v=TSyYf_Kokos&t=408s)
 - **Sources :** S-325, S-326
 
 ## O-170 Les Églises ont justifié l'esclavage
@@ -299,6 +328,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une condamnation constante de l'esclavage lui-même par une grande Église, des origines à nos jours, ferait tomber l'objection. Si les abolitionnistes croyants n'avaient joué aucun rôle, elle tiendrait.
 - **Motif du juge 1 :** Des Églises ont justifié l'esclavage pendant des siècles, ce qui suffit contre l'idée de guides moraux clairs et sûrs. Les voix contraires, réelles et importantes, montrent justement que le message n'était pas clair.
 - **Motif du juge 2 :** Les opposants chrétiens à l’esclavage ont coexisté avec des institutions qui le justifiaient. Ce désaccord durable suffit à écarter la prétention à une direction morale claire et constante sur cette question.
+- **Entendu dans :** [V-09 à 45:54](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2754s), [V-09 à 1:04:25](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3865s)
+- **Textes traduits depuis un témoin ancien :** L-006 (Exode 20,2-6 et 20,13-17) ; L-008 (Lévitique 25,44-46). Voir [[Traductions_Passages]]
 - **Sources :** S-328, S-329
 
 ## O-171 Les abus sexuels et leur couverture par l'Église
@@ -325,6 +356,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Si une Église enseignait que Dieu est réellement masculin, l'objection tiendrait contre elle. Un langage et un partage de l'autorité sans privilège masculin la videraient de son contenu.
 - **Motif du juge 1 :** L'usage fait d'une image ne montre pas qu'elle est inventée, et la doctrine dit elle-même que Dieu n'est ni homme ni femme. La critique du langage tout au masculin et des institutions réservées aux hommes reste debout.
 - **Motif du juge 2 :** La doctrine reconnaît des images maternelles mais laisse intacte la question de l’usage du masculin pour légitimer une autorité réservée aux hommes. C’est précisément cet usage que vise la critique.
+- **Entendu dans :** [V-24 à 31:30](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=1890s), [V-24 à 58:06](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=3486s)
+- **Textes traduits depuis un témoin ancien :** L-048 (Coran 4,34) ; L-086 (Évangile selon Thomas, parole 114). Voir [[Traductions_Passages]]
 - **Sources :** S-330, S-319
 
 ## O-173 Un Dieu d'amour ne condamnerait pas l'homosexualité
@@ -338,6 +371,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un argument non religieux convaincant qui distingue couples stériles et couples de même sexe ferait tomber l'objection. La preuve que l'enseignement lui-même cause ces souffrances la renforcerait.
 - **Motif du juge 1 :** L'argument suppose qu'un acte sans tort pour autrui n'est pas mauvais ; la loi naturelle de Finnis et George refuse cette prémisse, avec ses propres difficultés, comme le cas des couples stériles. L'enquête montre une association, pas une cause.
 - **Motif du juge 2 :** Les souffrances rapportées comptent contre la condamnation, sans en établir seules les effets. Le désaccord porte sur la valeur morale d’une union aimante et sur la nécessité de son orientation vers la procréation.
+- **Entendu dans :** [V-27 à 4:09](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=249s)
 - **Sources :** S-331, S-319
 
 ## O-174 « Dieu est mort »
@@ -351,6 +385,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un retour durable de la foi en Europe démentirait le diagnostic. Pour devenir un argument contre Dieu, il faudrait montrer que la foi recule parce que ses raisons ont été réfutées.
 - **Motif du juge 1 :** Le recul de la foi comme base commune est réel dans plusieurs pays d'Europe. Mais ce constat ne montre ni que cette foi n'est plus croyable, ni que la morale tombe avec elle, ni qu'il faut créer ses propres valeurs.
 - **Motif du juge 2 :** Le recul de la foi comme base commune est réel dans une partie de l'Europe. Mais « plus croyable » décrit une société et non la vérité, et l'idée que toute la morale tombe avec la foi, ou qu'il faut créer ses valeurs, est contestée par des croyants comme par des athées.
+- **Entendu dans :** [V-04 à 1:05:08](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=3908s), [V-06 à 16:29](https://www.youtube.com/watch?v=dykLwHWB7qk&t=989s), [V-09 à 1:02:41](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3761s)
 - **Sources :** S-332, S-320
 
 ## O-175 Mieux vaut que Dieu n'existe pas
@@ -364,6 +399,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Montrer que l'intimité et l'indépendance totales sont des biens en elles-mêmes, qu'un Dieu parfait devrait respecter, renforcerait la version de Schellenberg. Montrer qu'elles ne valent que comme moyens l'affaiblirait.
 - **Motif du juge 1 :** Souhaiter que Dieu n'existe pas ne montre rien, et l'idée qu'un Dieu parfait n'enlèverait jamais aucun bien à personne est très contestable. La version prudente reste debout : à certains égards, pour certaines personnes, Dieu serait une perte.
 - **Motif du juge 2 :** La perte d’intimité peut compter contre le souhait de certains de vivre sous un regard divin. Rien ne montre que la bonté parfaite doive préserver tous les biens possibles à la fois.
+- **Entendu dans :** [V-09 à 10:13](https://www.youtube.com/watch?v=TSyYf_Kokos&t=613s), [V-21 à 11:38](https://www.youtube.com/watch?v=q0HrSuRozPg&t=698s)
 - **Sources :** S-333
 
 ## Liens du coffre

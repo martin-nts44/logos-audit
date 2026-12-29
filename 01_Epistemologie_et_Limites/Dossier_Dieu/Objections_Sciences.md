@@ -52,6 +52,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une démonstration que l'existence du monde et de ses lois n'appelle aucune explication renforcerait l'objection. Un phénomène dont la seule explication testée avec succès serait un agent surnaturel la ferait tomber.
 - **Motif du juge 1 :** Le succès de la science sans Dieu vient en partie de sa méthode et ne répond pas à la question de savoir pourquoi il y a un monde et des lois. Il reste que Dieu n'est pas utile comme hypothèse scientifique, et que le croyant doit donner d'autres raisons.
 - **Motif du juge 2 :** Le succès des explications naturelles réduit le besoin d’interventions particulières. Il ne tranche pas la valeur d’une explication de l’existence des lois elles-mêmes.
+- **Entendu dans :** [V-01 à 1:46](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=106s), [V-05 à 0:00](https://www.youtube.com/watch?v=tygtsVbfgwM&t=0s), [V-05 à 10:23](https://www.youtube.com/watch?v=tygtsVbfgwM&t=623s), [V-09 à 19:11](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1151s), [V-17 à 0:20](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=20s), [V-18 à 2:23](https://www.youtube.com/watch?v=eiurNQntyqQ&t=143s), [V-18 à 10:36](https://www.youtube.com/watch?v=eiurNQntyqQ&t=636s), [V-18 à 30:01](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1801s), [V-24 à 23:34](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=1414s)
 - **Sources :** S-237, S-236
 
 ## O-077 Le Dieu bouche-trou recule à chaque découverte
@@ -65,6 +66,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un cas bien documenté où une explication surnaturelle aurait remplacé durablement une explication naturelle, grâce à une prédiction vérifiée.
 - **Motif du juge 1 :** Contre l'usage de Dieu pour combler un trou de la science, l'argument est solide, et des croyants comme Drummond le font eux-mêmes. Il ne dit rien contre un Dieu défendu par d'autres raisons, ce qui n'est pas la cible.
 - **Motif du juge 2 :** La cible est étroite : Dieu utilisé pour combler une ignorance actuelle. Contre cela l'argument est solide, et des croyants comme Drummond le reprennent ; la réponse défend un autre Dieu que celui visé.
+- **Entendu dans :** [V-08 à 6:20](https://www.youtube.com/watch?v=pbNWOS67Go8&t=380s), [V-09 à 11:35](https://www.youtube.com/watch?v=TSyYf_Kokos&t=695s), [V-09 à 15:44](https://www.youtube.com/watch?v=TSyYf_Kokos&t=944s), [V-09 à 25:02](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1502s), [V-20 à 5:45](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=345s), [V-20 à 9:52](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=592s), [V-20 à 15:29](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=929s), [V-20 à 23:51](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=1431s)
 - **Sources :** S-238, S-236, S-014
 
 ## O-078 La physique fait naître l'univers de rien, sans créateur
@@ -78,6 +80,9 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une théorie confirmée qui montrerait que les lois elles-mêmes ne pouvaient pas ne pas exister ferait tenir l'objection.
 - **Motif du juge 1 :** Le « rien » de ces modèles contient déjà des lois physiques, donc la question « pourquoi quelque chose plutôt que rien ? » n'est pas résolue. Reste un point modeste : un début de l'univers n'exige pas forcément une matière préalable ni une cause extérieure.
 - **Motif du juge 2 :** Le « rien » de départ obéit déjà à des lois quantiques, donc la question « pourquoi quelque chose plutôt que rien ? » n'a pas reçu de réponse. Il reste qu'un début de l'univers n'exige pas forcément une matière préalable, dans un modèle encore spéculatif.
+- **Entendu dans :** [V-02 à 13:25](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=805s), [V-04 à 23:33](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1413s), [V-08 à 1:52](https://www.youtube.com/watch?v=pbNWOS67Go8&t=112s), [V-18 à 5:09](https://www.youtube.com/watch?v=eiurNQntyqQ&t=309s), [V-18 à 9:13](https://www.youtube.com/watch?v=eiurNQntyqQ&t=553s), [V-18 à 11:39](https://www.youtube.com/watch?v=eiurNQntyqQ&t=699s), [V-22 à 8:50](https://www.youtube.com/watch?v=lB54ddOWvIA&t=530s)
+- **Textes traduits depuis un témoin ancien :** L-046 (Coran 52,35-36) ; L-001 (Genèse 1,1-3) ; L-089 (2 Maccabées 7,28) ; L-090 (Sagesse 11,17) ; L-049 (Rig-Véda 10, 129, 1-7 (hymne de l’origine)) ; L-054 (Chandogya-Upanishad 6, 2, 1-3 (l’être au commencement)). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-01 (L'univers a eu un commencement). Voir [[Corpus_Affirmations]]
 - **Sources :** S-239, S-025
 
 ## O-079 Un univers sans premier instant ne laisse aucune place à un créateur
@@ -91,6 +96,9 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une preuve que « créer » ne peut avoir d'autre sens que « déclencher un premier instant », jointe à une confirmation du modèle sans bord.
 - **Motif du juge 1 :** L'argument suppose que créer veut dire agir au premier instant, alors que la création comme soutien permanent du monde n'est pas touchée. Il garde sa force contre la preuve populaire tirée du Big Bang.
 - **Motif du juge 2 :** L'argument suppose que créer veut dire lancer le monde à un premier instant, alors que la tradition classique parle d'un monde soutenu à chaque moment ; le modèle est en plus une proposition non confirmée. Il garde sa force seulement contre l'idée que le Big Bang prouverait à lui seul un créateur.
+- **Entendu dans :** [V-16 à 15:36](https://www.youtube.com/watch?v=Q6m28472q6Q&t=936s), [V-16 à 18:04](https://www.youtube.com/watch?v=Q6m28472q6Q&t=1084s), [V-18 à 34:48](https://www.youtube.com/watch?v=eiurNQntyqQ&t=2088s), [V-21 à 15:05](https://www.youtube.com/watch?v=q0HrSuRozPg&t=905s), [V-22 à 2:28](https://www.youtube.com/watch?v=lB54ddOWvIA&t=148s)
+- **Textes traduits depuis un témoin ancien :** L-071 (Majjhima-Nikaya 63 (petit discours à Malunkyaputta), la flèche, vol. I p. 429-430) ; L-072 (Samyutta-Nikaya 15.1 (l’herbe et le bois), paragraphes 3 à 7, vol. II p. 178). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-01 (L'univers a eu un commencement). Voir [[Corpus_Affirmations]]
 - **Sources :** S-235, S-025
 
 ## O-080 La science n'a pas prouvé que l'univers a commencé
@@ -104,6 +112,9 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une théorie quantique de la gravitation, confirmée par l'observation, qui imposerait un premier instant.
 - **Motif du juge 1 :** La cible est l'idée d'une preuve, et le principal auteur du théorème dit lui-même « probablement ». Le théorème suppose une expansion moyenne positive et ne décrit pas ce qu'il y a au-delà de la limite.
 - **Motif du juge 2 :** Même sous ses hypothèses, le théorème établit que certaines trajectoires ont une longueur passée finie. Cela ne démontre pas un début absolu de toute réalité physique.
+- **Entendu dans :** [V-02 à 6:23](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=383s), [V-04 à 23:33](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1413s), [V-11 à 15:57](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=957s), [V-16 à 15:36](https://www.youtube.com/watch?v=Q6m28472q6Q&t=936s), [V-18 à 34:48](https://www.youtube.com/watch?v=eiurNQntyqQ&t=2088s), [V-20 à 10:54](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=654s), [V-22 à 0:43](https://www.youtube.com/watch?v=lB54ddOWvIA&t=43s), [V-22 à 1:45](https://www.youtube.com/watch?v=lB54ddOWvIA&t=105s), [V-22 à 3:53](https://www.youtube.com/watch?v=lB54ddOWvIA&t=233s)
+- **Textes traduits depuis un témoin ancien :** L-071 (Majjhima-Nikaya 63 (petit discours à Malunkyaputta), la flèche, vol. I p. 429-430) ; L-072 (Samyutta-Nikaya 15.1 (l’herbe et le bois), paragraphes 3 à 7, vol. II p. 178). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-01 (L'univers a eu un commencement). Voir [[Corpus_Affirmations]]
 - **Sources :** S-239, S-240, S-235
 
 ## O-081 L'énergie totale de l'univers est nulle, il n'a rien coûté
@@ -117,6 +128,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une démonstration que toute chose dont le bilan d'énergie est nul n'a besoin d'aucune explication.
 - **Motif du juge 1 :** Un total d'énergie nul n'est pas l'absence de tout, et ce total n'est même pas bien défini pour tout univers. L'argument montre seulement que la conservation de l'énergie n'interdit pas une apparition naturelle.
 - **Motif du juge 2 :** Un total nul n'explique pas pourquoi il y a un monde et des lois, et ce zéro ne vaut clairement que pour un univers fermé. L'argument montre seulement que la conservation de l'énergie n'interdit pas une apparition naturelle.
+- **Entendu dans :** [V-22 à 11:36](https://www.youtube.com/watch?v=lB54ddOWvIA&t=696s)
 - **Sources :** S-239, S-241, S-253
 
 ## O-082 Le multivers explique le réglage fin sans régleur
@@ -130,6 +142,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une trace observable d'autres univers renforcerait l'objection. Une théorie fondamentale qui fixerait les constantes sans multivers la rendrait inutile.
 - **Motif du juge 1 :** Le multivers expliquerait bien le réglage s'il existait, mais il n'est pas observé et l'on ne sait pas y calculer les probabilités. Le reproche de faute de raisonnement est lui aussi disputé, donc aucun camp ne l'emporte.
 - **Motif du juge 2 :** Le multivers n'est pas observé et sa valeur comme explication est contestée, mais l'objection de la faute de raisonnement l'est tout autant. Chaque camp s'appuie sur une hypothèse que l'autre peut raisonnablement refuser.
+- **Entendu dans :** [V-04 à 23:33](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1413s), [V-08 à 5:27](https://www.youtube.com/watch?v=pbNWOS67Go8&t=327s), [V-08 à 5:45](https://www.youtube.com/watch?v=pbNWOS67Go8&t=345s), [V-08 à 6:01](https://www.youtube.com/watch?v=pbNWOS67Go8&t=361s), [V-18 à 14:50](https://www.youtube.com/watch?v=eiurNQntyqQ&t=890s), [V-20 à 2:02](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=122s), [V-22 à 3:53](https://www.youtube.com/watch?v=lB54ddOWvIA&t=233s), [V-22 à 15:04](https://www.youtube.com/watch?v=lB54ddOWvIA&t=904s)
 - **Sources :** S-028, S-235
 
 ## O-083 Un univers immense et presque partout mortel n'est pas fait pour nous
@@ -143,6 +156,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un argument indépendant montrant ce qu'un créateur préférerait en matière de taille et de durée.
 - **Motif du juge 1 :** L'argument dit seulement que cette immensité rend ce Dieu moins probable, ce qui dépend du monde qu'on attendait de lui. Le croyant refuse cette attente, car un être tout-puissant ne manque pas de place, mais il ne montre pas que l'immensité était prévisible.
 - **Motif du juge 2 :** La faible place occupée par les humains contredit une attente de monde à leur échelle. La priorité que leur donnerait un créateur n’impose toutefois aucune proportion entre importance et étendue.
+- **Entendu dans :** [V-09 à 14:19](https://www.youtube.com/watch?v=TSyYf_Kokos&t=859s), [V-18 à 1:04:44](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3884s), [V-20 à 6:06](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=366s), [V-27 à 19:45](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1185s)
 - **Sources :** S-242, S-253, S-028
 
 ## O-084 L'évolution explique le vivant sans concepteur
@@ -156,6 +170,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** La preuve que l'évolution ne peut pas s'être produite dans un monde voulu par un créateur, ou au contraire la preuve qu'elle a eu besoin d'un guidage.
 - **Motif du juge 1 :** L'évolution ruine bien l'argument tiré des organes fabriqués un par un. Elle ne dit rien d'un Dieu créateur en général, qui pourrait agir par des lois et des causes naturelles.
 - **Motif du juge 2 :** La sélection explique l’adaptation sans exiger une fabrication directe des organes. Elle ne tranche pas la question d’une intention à l’origine du processus.
+- **Entendu dans :** [V-04 à 46:18](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=2778s), [V-09 à 8:52](https://www.youtube.com/watch?v=TSyYf_Kokos&t=532s), [V-09 à 25:02](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1502s), [V-11 à 19:24](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=1164s), [V-11 à 20:44](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=1244s), [V-18 à 14:50](https://www.youtube.com/watch?v=eiurNQntyqQ&t=890s), [V-27 à 14:35](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=875s)
+- **Affirmations remontées à leur origine :** F-15 (La morale a des racines dans l'évolution). Voir [[Corpus_Affirmations]]
 - **Sources :** S-013, S-236, S-243, S-252
 
 ## O-085 Des organes mal conçus contredisent un concepteur direct
@@ -182,6 +198,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une raison précise pour laquelle un être tout-puissant et bon aurait besoin de cette durée et de ces extinctions, ou la preuve qu'il ne peut pas y en avoir.
 - **Motif du juge 1 :** L'idée de gaspillage ne convient pas à un être aux moyens illimités, et les espèces disparues ont pu avoir leur propre valeur. Ce qui reste debout est une autre question : la souffrance animale accumulée pendant ce long chemin.
 - **Motif du juge 2 :** Vouloir les humains dès le départ laisse place à d’autres fins qui donnent une valeur aux espèces disparues. La souffrance animale soulève une difficulté distincte.
+- **Entendu dans :** [V-20 à 6:27](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=387s)
 - **Sources :** S-246, S-247, S-385
 
 ## O-087 Les mutations sont dues au hasard, donc personne ne nous a voulus
@@ -195,6 +212,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une preuve que le hasard biologique est aussi un hasard absolu, que rien ne pourrait orienter ; ou, dans l'autre sens, une série de mutations orientées vers un but et inexplicables autrement.
 - **Motif du juge 1 :** Le mot « hasard » change de sens en route : en biologie il veut dire « sans lien avec les besoins de l'organisme », pas « voulu par personne ». Même des philosophes non croyants, comme Elliott Sober, admettent que la théorie ne dit rien sur ce point.
 - **Motif du juge 2 :** Le hasard relatif aux besoins biologiques ne renseigne pas sur une intention divine. L’histoire évolutive ne manifeste cependant aucun projet humain identifiable par cette méthode.
+- **Entendu dans :** [V-04 à 46:18](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=2778s), [V-27 à 19:45](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1185s)
 - **Sources :** S-236
 
 ## O-088 La vie est née de la chimie, sans intervention
@@ -208,6 +226,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Obtenir, dans les conditions de la Terre primitive, un système capable de se reproduire et d'évoluer ferait tenir l'objection. Une preuve qu'aucune voie chimique n'est possible la ferait tomber.
 - **Motif du juge 1 :** Contre l'affirmation qu'une intervention divine était nécessaire, l'argument suffit : rien ne l'indique, et une étape encore inexpliquée n'est pas une preuve. Il ne montre pas que la chimie a suffi, ce que le titre affirme trop vite.
 - **Motif du juge 2 :** Les étapes chimiques connues offrent des pistes vérifiables. L’absence de reconstitution complète ne fournit aucune raison de tenir une intervention divine pour indispensable.
+- **Entendu dans :** [V-04 à 38:48](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=2328s)
 - **Sources :** S-247
 
 ## O-089 Le monde physique est fermé et l'énergie se conserve : Dieu ne peut pas agir
@@ -221,6 +240,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une démonstration de la clôture causale qui ne suppose pas d'avance l'absence d'influence extérieure ; ou un écart à la conservation, mesuré et reproduit.
 - **Motif du juge 1 :** La conservation de l'énergie vaut pour un système sur lequel rien d'extérieur n'agit : elle ne peut donc pas exclure une action extérieure. Il reste une version plus modeste : aucune expérience contrôlée ne montre une telle action.
 - **Motif du juge 2 :** La conservation de l’énergie ne démontre ni la clôture causale ni l’impossibilité de toute action extérieure. L’absence de signal expérimental est une conclusion plus limitée.
+- **Entendu dans :** [V-09 à 25:02](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1502s), [V-22 à 11:36](https://www.youtube.com/watch?v=lB54ddOWvIA&t=696s)
 - **Sources :** S-248, S-249, S-236
 
 ## O-090 La conscience dépend du cerveau, donc l'âme ne survit pas
@@ -234,6 +254,9 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des perceptions vérifiées et reproduites pendant un arrêt complet du cerveau affaibliraient l'objection. Une théorie expliquant pleinement la conscience par le cerveau la ferait tenir.
 - **Motif du juge 1 :** La dépendance envers le cerveau est un indice fort contre une âme qui pense seule, car la lésion change la personne même. Mais elle ne tranche pas entre production et instrument, et l'expérience vécue reste inexpliquée.
 - **Motif du juge 2 :** Les lésions modifient jusqu’aux préférences et au jugement de la personne. L’hypothèse du cerveau instrument ne prévoit pas à elle seule une dépendance aussi profonde, qui rend la survie autonome moins crédible.
+- **Entendu dans :** [V-09 à 33:15](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1995s), [V-09 à 33:36](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2016s)
+- **Textes traduits depuis un témoin ancien :** L-003 (Genèse 2,7) ; L-069 (Samyutta-Nikaya 22.59 (discours sur le non-soi), début) ; L-071 (Majjhima-Nikaya 63 (petit discours à Malunkyaputta), la flèche, vol. I p. 429-430) ; L-057 (Bhagavad-Gita 2, 19-20). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-08 (Les expériences de mort imminente sont les mêmes partout) ; F-11 (Des enfants se souviennent d'une vie passée). Voir [[Corpus_Affirmations]]
 - **Sources :** S-250, S-026, S-249
 
 ## O-091 Le cerveau décide avant nous : ni libre arbitre, ni péché
@@ -247,6 +270,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une prédiction fiable, faite avant la prise de conscience, de décisions réfléchies et importantes.
 - **Motif du juge 1 :** Le signal de Libet peut venir de simples fluctuations du cerveau et n'apparaît pas pour des choix importants, donc il ne montre pas que le cerveau décide avant nous. La question plus générale du déterminisme reste posée.
 - **Motif du juge 2 :** Une activité antérieure à la prise de conscience ne signale pas forcément une décision arrêtée. Son absence dans certains choix réfléchis limite encore la portée de l’expérience pour la responsabilité morale.
+- **Entendu dans :** [V-02 à 21:27](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=1287s), [V-21 à 13:02](https://www.youtube.com/watch?v=q0HrSuRozPg&t=782s)
 - **Sources :** S-251
 
 ## O-092 La physique quantique montre des événements sans cause
@@ -260,6 +284,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une expérience capable de trancher entre les lectures déterministes et indéterministes de la mécanique quantique.
 - **Motif du juge 1 :** Le résultat dépend de deux points non tranchés : la bonne lecture de la mécanique quantique, et le droit d'appeler « cause » ce qui rend un effet seulement probable. L'atome existe avant sa désintégration, ce qui rend fragile la comparaison avec un univers entier.
 - **Motif du juge 2 :** La désintégration met en difficulté l’exigence d’une cause qui fixe chaque instant. Elle reste compatible avec une cause probabiliste et ne décrit pas le commencement de l’univers.
+- **Entendu dans :** [V-09 à 20:54](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1254s), [V-18 à 6:09](https://www.youtube.com/watch?v=eiurNQntyqQ&t=369s), [V-20 à 12:01](https://www.youtube.com/watch?v=dV0pbuXnM7Q&t=721s)
 - **Sources :** S-025, S-239
 
 ## O-093 Les lois de la nature rendent les miracles impossibles
@@ -273,6 +298,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une démonstration, faite sans supposer l'absence de Dieu, que rien ne peut agir sur la nature de l'extérieur.
 - **Motif du juge 1 :** La contradiction vient seulement d'une définition qui exclut d'avance toute intervention ; l'argument suppose ce qu'il doit prouver. Même l'athée Mackie rejette cette impossibilité, et l'argument de Hume est différent.
 - **Motif du juge 2 :** La contradiction disparaît si les lois décrivent les processus naturels en l’absence d’intervention extérieure. Il reste à évaluer la crédibilité des témoignages.
+- **Entendu dans :** [V-18 à 50:14](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3014s)
 - **Sources :** S-012, S-236
 
 ## O-094 Les essais cliniques montrent que la prière ne guérit pas
@@ -286,6 +312,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un grand essai déposé d'avance, à résultat positif net, reproduit par une équipe indépendante et critique.
 - **Motif du juge 1 :** Les grands essais ne trouvent aucun effet clair, ce qui suffit contre l'idée d'un effet mesurable. La réponse rappelle avec raison que seule la prière d'inconnus sur commande a été testée, mais elle n'apporte aucune mesure positive.
 - **Motif du juge 2 :** Les essais ne montrent pas de bénéfice fiable de la prière supplémentaire testée. Les prières éventuelles des proches limitent la portée du résultat sans établir un effet mesurable.
+- **Entendu dans :** [V-23 à 8:35](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=515s)
+- **Affirmations remontées à leur origine :** F-07 (Des guérisons restent inexpliquées à Lourdes). Voir [[Corpus_Affirmations]]
 - **Sources :** S-125, S-126, S-128, S-130
 
 ## O-095 Le dessein intelligent n'est pas une science
@@ -312,6 +340,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Des mesures indépendantes qui renverseraient à la fois l'âge de l'univers et l'ordre d'apparition des étoiles et de la Terre.
 - **Motif du juge 1 :** La durée et l'ordre de Genèse 1 ne correspondent pas aux mesures si on lit le texte comme un compte rendu daté. Les réponses consistent à abandonner cette lecture, qui est justement la cible.
 - **Motif du juge 2 :** Même en allongeant les jours, le récit place les plantes avant le Soleil. Les lectures symboliques renoncent justement à la chronologie littérale en cause.
+- **Entendu dans :** [V-12 à 32:37](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=1957s), [V-18 à 27:14](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1634s), [V-18 à 50:56](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3056s), [V-18 à 51:17](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3077s), [V-18 à 1:05:27](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3927s), [V-22 à 6:22](https://www.youtube.com/watch?v=lB54ddOWvIA&t=382s), [V-23 à 13:41](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=821s)
+- **Textes traduits depuis un témoin ancien :** L-001 (Genèse 1,1-3) ; L-002 (Genèse 1,6-8). Voir [[Traductions_Passages]]
 - **Sources :** S-253, S-254, S-236
 
 ## O-097 La génétique exclut un couple unique et récent
@@ -325,6 +355,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un modèle publié et vérifié par des équipes indépendantes, qui reproduirait la diversité actuelle à partir de deux personnes vivant il y a moins de 10 000 ans.
 - **Motif du juge 1 :** Contre un couple à la fois unique et vieux de quelques milliers d'années, les données génétiques sont nettes. Les réponses de Swamidass et de Hössjer et Gauger abandonnent chacune l'un de ces deux traits.
 - **Motif du juge 2 :** Une population déjà présente ou un couple très ancien abandonne une condition de la cible. La diversité observée et son histoire restent incompatibles avec une origine exclusive récente selon les mécanismes connus.
+- **Entendu dans :** [V-09 à 39:05](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2345s)
+- **Textes traduits depuis un témoin ancien :** L-003 (Genèse 2,7). Voir [[Traductions_Passages]]
 - **Sources :** S-255, S-256, S-236
 
 ## O-098 L'intelligence artificielle montre que l'esprit n'a pas besoin d'âme
@@ -338,6 +370,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une théorie acceptée de la conscience, et une machine qui en remplirait toutes les conditions.
 - **Motif du juge 1 :** Réussir une tâche ne montre ni compréhension ni expérience vécue, et « la pensée est un calcul » est ici supposé, pas prouvé. Il reste que certaines capacités autrefois citées comme signes de l'âme n'en sont plus.
 - **Motif du juge 2 :** Les machines montrent que certaines opérations abstraites peuvent être automatisées. Leur réussite ne suffit pas à identifier toute pensée à ces opérations.
+- **Textes traduits depuis un témoin ancien :** L-003 (Genèse 2,7). Voir [[Traductions_Passages]]
 - **Sources :** S-257, S-258, S-005
 
 ## O-099 Le rasoir d'Ockham : un univers sans Dieu est plus simple
@@ -351,6 +384,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une mesure de la simplicité acceptée par les deux camps et applicable à des hypothèses aussi générales.
 - **Motif du juge 1 :** Les deux camps ne mesurent pas la simplicité de la même façon : un seul être sans limites pour Swinburne, une hypothèse très chargée pour l'autre camp. Ils ne s'accordent pas non plus sur l'égalité de pouvoir explicatif.
 - **Motif du juge 2 :** Tout dépend de la façon de mesurer la simplicité : pour Swinburne un être sans limites est simple, pour Draper il affirme beaucoup. Les deux camps contestent aussi que le pouvoir explicatif soit égal.
+- **Entendu dans :** [V-22 à 16:06](https://www.youtube.com/watch?v=lB54ddOWvIA&t=966s)
 - **Sources :** S-026, S-235
 
 ## O-100 La mort de l'univers contredit l'idée d'un but
@@ -364,6 +398,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une preuve qu'un but réel exige une durée infinie dans ce monde-ci ferait tenir l'objection.
 - **Motif du juge 1 :** Le Dieu visé n'a jamais été censé garder ce monde pour toujours : la foi chrétienne annonce sa fin et une création nouvelle. Il reste une remarque plus modeste : la physique ne donne aucun signe d'un but durable.
 - **Motif du juge 2 :** La fin de la vie dans cet univers fragilise l’idée qu’il lui servira toujours de demeure. Un but durable peut pourtant se réaliser au-delà de cette phase.
+- **Entendu dans :** [V-09 à 14:19](https://www.youtube.com/watch?v=TSyYf_Kokos&t=859s), [V-27 à 35:56](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=2156s)
+- **Affirmations remontées à leur origine :** F-01 (L'univers a eu un commencement). Voir [[Corpus_Affirmations]]
 - **Sources :** S-259, S-235
 
 ## Liens du coffre

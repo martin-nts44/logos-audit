@@ -52,6 +52,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un manuscrit ancien ou un argument de grammaire montrant que « elef » veut dire « troupe » dans ces listes précises, y compris dans le compte de l'argent.
 - **Motif du juge 1 :** Les chiffres pris à la lettre sont incompatibles avec le nombre de fils aînés et avec l'absence de traces. La lecture par « troupes » est contredite par le calcul d'Exode 38, et de toute façon elle abandonne la lecture littérale.
 - **Motif du juge 2 :** Le total des contributions confirme la lecture en milliers et rend difficile la réduction à quelques troupes. Même sans ratio familial précis, l’ampleur démographique et les traces attendues restent problématiques.
+- **Affirmations remontées à leur origine :** F-16 (L'Exode a laissé, ou non, des traces archéologiques). Voir [[Corpus_Affirmations]]
 - **Sources :** S-261, S-269, S-260
 
 ## O-102 L'Exode n'a laissé aucune trace, donc il n'a pas eu lieu
@@ -65,6 +66,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Vers « tient » : la preuve que le récit a été inventé tardivement. Vers « refute » : une inscription égyptienne ou un site du Sinaï attestant ce départ.
 - **Motif du juge 1 :** Le silence des fouilles pèse contre le grand récit avec un peuple immense, mais pas contre le départ d'un petit groupe, que la cible inclut. On peut dire « non prouvé », pas « cela n'a pas eu lieu ».
 - **Motif du juge 2 :** L'absence de traces pèse lourd contre un départ massif comme dans le récit. Contre une sortie modeste, qui est la cible, elle ne suffit pas, car un petit groupe n'aurait presque rien laissé.
+- **Affirmations remontées à leur origine :** F-16 (L'Exode a laissé, ou non, des traces archéologiques). Voir [[Corpus_Affirmations]]
 - **Sources :** S-260, S-279
 
 ## O-103 Jéricho et Aï n'étaient plus des villes quand Josué les aurait prises
@@ -78,6 +80,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une ville habitée et détruite à la bonne époque, datée sans s'appuyer sur la Bible, à Jéricho et sur le site d'Aï.
 - **Motif du juge 1 :** Les fouilles de Jéricho et d'Aï contredisent un compte rendu exact d'une conquête rapide, et la réponse passe elle-même à une lecture non littérale. Les autres dates ou lieux proposés restent très minoritaires.
 - **Motif du juge 2 :** Contre un compte rendu exact d'une conquête rapide, les fouilles de Jéricho et d'Aï sont très solides. Les réponses (style exagéré, autre site pour Aï) renoncent à l'exactitude ou restent minoritaires.
+- **Affirmations remontées à leur origine :** F-16 (L'Exode a laissé, ou non, des traces archéologiques). Voir [[Corpus_Affirmations]]
 - **Sources :** S-098, S-099, S-260, S-262, S-269, S-279, S-280
 
 ## O-104 David et Salomon sont des légendes
@@ -104,6 +107,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** La preuve que ces documents assyriens et babyloniens sont faux ou mal lus, ce qu'aucun spécialiste ne soutient.
 - **Motif du juge 1 :** Dire qu'on ne peut rien en tirer pour l'histoire est faux : le prisme de Sennachérib et les tablettes de Babylone confirment des rois et des événements de la fin de la monarchie. Le doute reste justifié pour les périodes plus anciennes, mais c'est une autre thèse.
 - **Motif du juge 2 :** L’accord de sources indépendantes sur Ézéchias et son tribut suffit à réfuter le rejet de toute valeur historique. Les divergences sur d’autres détails imposent un examen au cas par cas.
+- **Affirmations remontées à leur origine :** F-16 (L'Exode a laissé, ou non, des traces archéologiques). Voir [[Corpus_Affirmations]]
 - **Sources :** S-264, S-262, S-101, S-265, S-263, S-269
 
 ## O-106 Aucun déluge n'a recouvert la Terre, aucune arche n'a sauvé les animaux
@@ -117,6 +121,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Une même couche de dépôt marin, de même âge, présente sur tous les continents, avec une coupure nette dans les cernes d'arbres et les glaces.
 - **Motif du juge 1 :** La géologie, les cernes d'arbres et la quantité d'eau excluent un déluge mondial récent. Les lectures régionale ou symbolique abandonnent la lecture littérale visée.
 - **Motif du juge 2 :** Contre un déluge mondial pris à la lettre, la géologie, les cernes d'arbres et la quantité d'eau sont décisifs. Les lectures régionale ou symbolique abandonnent la cible au lieu de la défendre.
+- **Entendu dans :** [V-09 à 1:01:00](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3660s)
+- **Textes traduits depuis un témoin ancien :** L-075 (Récit du déluge sumérien (ETCSL 1.7.4), segment D, lignes 1 à 6 : arrivée du déluge). Voir [[Traductions_Passages]]
 - **Sources :** S-266, S-052, S-269, S-270, S-279
 
 ## O-107 Le déluge de la Bible est copié sur des mythes plus anciens
@@ -130,6 +136,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Vers « tient » : un argument montrant qu'un texte inspiré ne peut pas reprendre un récit existant. Vers « refute » : la preuve que la version de la Genèse est la plus ancienne.
 - **Motif du juge 1 :** La dépendance envers les récits de Mésopotamie est très probable et ruine l'originalité de l'histoire. Mais « repris d'un mythe » n'entraîne pas « non inspiré », car reprendre un récit peut servir à lui faire dire autre chose.
 - **Motif du juge 2 :** Les parallèles rendent douteuse l’originalité de la trame du déluge. L’inspiration pourrait porter sur la transformation du récit, même si on ne peut la déceler par cette comparaison.
+- **Entendu dans :** [V-18 à 1:04:04](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3844s), [V-23 à 17:06](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=1026s)
+- **Textes traduits depuis un témoin ancien :** L-075 (Récit du déluge sumérien (ETCSL 1.7.4), segment D, lignes 1 à 6 : arrivée du déluge) ; L-077 (Gilgamesh, Enkidu et les Enfers (ETCSL 1.8.1.4, version A), lignes 1 à 13) ; L-079 (Instructions de Shuruppak (ETCSL 5.6.1), lignes 1 à 13). Voir [[Traductions_Passages]]
 - **Sources :** S-267, S-268, S-269
 
 ## O-108 Genèse 1 et Genèse 2 se contredisent
@@ -143,6 +151,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Vers « tient » : la preuve que l'auteur final voulait un ordre chronologique exact dans les deux chapitres. Vers « refute » : un argument de grammaire décisif pour « avait formé ».
 - **Motif du juge 1 :** L'ordre des événements diffère vraiment, donc la lecture comme compte rendu exact est touchée. L'inspiration du livre ne l'est pas forcément, car celui qui a réuni les deux récits a gardé la différence sans chercher à la cacher.
 - **Motif du juge 2 :** L’ordre apparent des événements complique une chronologie commune. La juxtaposition de récits aux visées différentes reste compatible avec une inspiration qui ne garantirait pas cette chronologie.
+- **Textes traduits depuis un témoin ancien :** L-004 (Genèse 2,19). Voir [[Traductions_Passages]]
 - **Sources :** S-269, S-279
 
 ## O-109 Les langues ne viennent pas de la tour de Babel
@@ -195,6 +204,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un manuscrit du Pentateuque, ou une longue citation, daté d'avant l'époque des rois.
 - **Motif du juge 1 :** Le récit de sa mort et les phrases écrites après coup montrent que Moïse n'a pas tout écrit, et la réponse l'accepte. Un noyau ancien reste possible, mais ce n'est plus la cible.
 - **Motif du juge 2 :** Le récit de sa mort et les indices d'une époque plus tardive montrent que Moïse n'a pas écrit tout le Pentateuque. La réponse d'un noyau ancien complété accorde ce point.
+- **Affirmations remontées à leur origine :** F-16 (L'Exode a laissé, ou non, des traces archéologiques). Voir [[Corpus_Affirmations]]
 - **Sources :** S-273, S-279
 
 ## O-113 Yahvé était d'abord un dieu parmi d'autres, avec une épouse
@@ -208,6 +218,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un texte ancien, daté sans discussion, montrant soit un culte officiel de Yahvé avec une épouse, soit un monothéisme clair avant l'époque des rois.
 - **Motif du juge 1 :** Les inscriptions et Deutéronome 32 s'accordent avec une évolution à partir de plusieurs dieux. Ils s'accordent aussi avec un culte mêlé que les prophètes condamnaient, et les données ne suffisent pas à départager les deux lectures.
 - **Motif du juge 2 :** La diversité des cultes anciens rend plausible une évolution du monothéisme. Les inscriptions ne permettent pas de départager une pratique originelle et un abandon précoce d’une révélation.
+- **Entendu dans :** [V-12 à 38:56](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=2336s)
+- **Textes traduits depuis un témoin ancien :** L-006 (Exode 20,2-6 et 20,13-17) ; L-009 (Deutéronome 32,8-9). Voir [[Traductions_Passages]]
 - **Sources :** S-274, S-275, S-269
 
 ## O-114 Le livre de Daniel a été écrit après les événements qu'il « prédit »
@@ -221,6 +233,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un manuscrit de Daniel 11 daté avec certitude d'avant 167. Une copie de Qumrân (4Q114) donne au carbone 14 deux plages, 355-285 et 230-160 av. J.-C. : si la première se confirmait, le verdict changerait.
 - **Motif du juge 1 :** L'exactitude jusqu'à Antiochus IV puis l'erreur sur sa fin s'expliquent très bien par une rédaction vers 167-164. Repousser la suite à un avenir lointain est une réponse sans appui dans le texte, et accepter la date tardive abandonne la cible.
 - **Motif du juge 2 :** La rupture de précision au moment de la mort d’Antiochus favorise une rédaction des visions pendant la crise. Le changement de personnage proposé à cet endroit manque d’indice indépendant.
+- **Textes traduits depuis un témoin ancien :** L-016 (Daniel 9,24-27). Voir [[Traductions_Passages]]
 - **Sources :** S-277, S-276, S-269, S-050
 
 ## O-115 La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée
@@ -260,6 +273,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Vers « refute » : la preuve qu'« almah » voulait dire « vierge » au sens strict. Vers « tient » : la preuve que la croyance est née de ce verset grec.
 - **Motif du juge 1 :** Le contexte d'Achaz ruine bien la prédiction directe. Mais Matthieu suit la traduction grecque des Juifs, et Luc raconte la conception virginale sans citer ce verset : la croyance ne repose donc pas seulement sur un mot mal traduit.
 - **Motif du juge 2 :** Le délai indiqué à Achaz compromet la prédiction directe de Jésus. La traduction grecque antérieure et le récit de Luc empêchent toutefois de réduire la croyance entière à une erreur de Matthieu.
+- **Textes traduits depuis un témoin ancien :** L-019 (Matthieu 1,23) ; L-013 (Isaïe 7,14). Voir [[Traductions_Passages]]
 - **Sources :** S-269, S-276
 
 ## O-118 Jonas et Esther sont des romans, pas de l'histoire
@@ -299,6 +313,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Un argument moral, admis au-delà des croyants, montrant qu'un être parfaitement bon peut ordonner cela. Renoncer à attribuer ces ordres à Dieu protège sa bonté, mais change la cible.
 - **Motif du juge 1 :** La cible est un Dieu parfaitement bon qui aurait vraiment donné ces ordres : dire que rien n'a eu lieu ou que c'est symbolique l'abandonne. L'idée d'un jugement n'explique pas la mise à mort de nourrissons, sauf à changer le sens du mot « bon ».
 - **Motif du juge 2 :** Si l’ordre de tuer les nourrissons a réellement été donné, les crimes des adultes ne justifient pas de les viser. L’interprétation figurée écarte cette hypothèse au lieu de la défendre.
+- **Entendu dans :** [V-09 à 44:32](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2672s), [V-09 à 1:01:00](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3660s)
+- **Textes traduits depuis un témoin ancien :** L-006 (Exode 20,2-6 et 20,13-17) ; L-012 (1 Samuel 15,3) ; L-057 (Bhagavad-Gita 2, 19-20) ; L-060 (Bhagavad-Gita 11, 32). Voir [[Traductions_Passages]]
 - **Sources :** S-269, S-279, S-280, S-260
 
 ## O-121 La loi de Moïse autorise l'esclavage
@@ -312,6 +328,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** La preuve que ces versets ne parlent pas de propriété sur des personnes. Dire que la loi était provisoire change la cible, pas le verdict.
 - **Motif du juge 1 :** Le texte permet d'acheter des étrangers, de les garder à vie et de les léguer. Dire que Dieu tolérait un mal de l'époque revient à admettre que cette loi n'est pas la norme morale parfaite.
 - **Motif du juge 2 :** Les protections accordées aux esclaves laissent intact le droit de transmettre des personnes en héritage. Justifier cette permission comme concession historique abandonne sa valeur de norme morale parfaite.
+- **Entendu dans :** [V-09 à 35:41](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2141s), [V-09 à 45:54](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2754s), [V-24 à 31:30](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=1890s), [V-24 à 35:39](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=2139s), [V-24 à 50:15](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=3015s), [V-24 à 58:06](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=3486s)
+- **Textes traduits depuis un témoin ancien :** L-006 (Exode 20,2-6 et 20,13-17) ; L-007 (Exode 21,20-21) ; L-008 (Lévitique 25,44-46). Voir [[Traductions_Passages]]
 - **Sources :** S-280, S-269
 
 ## O-122 Dieu fait lapider un homme qui ramasse du bois
@@ -325,6 +343,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Vers « affaibli » : de bons arguments montrant que le récit de Nombres 15 est une mise en garde inventée. Vers « tient » : un accord sur le fait qu'aucune pédagogie divine ne peut passer par de telles peines.
 - **Motif du juge 1 :** Le texte attribue l'ordre à Dieu lui-même, et la peine est sans proportion avec la faute. Les réponses (adoucissements tardifs, loi dépassée) reviennent à ne plus faire d'un Dieu parfaitement juste l'auteur direct de cette peine.
 - **Motif du juge 2 :** Les garanties de procédure et les restrictions ultérieures ne justifient pas la peine elle-même. Le récit du bois impose encore d’expliquer en quoi la mort serait proportionnée à cette faute.
+- **Entendu dans :** [V-24 à 31:30](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=1890s), [V-24 à 36:42](https://www.youtube.com/watch?v=Oxrm2hJ11BA&t=2202s)
 - **Sources :** S-282, S-279, S-269
 
 ## O-123 Dieu demande ou accepte des sacrifices humains (Isaac, la fille de Jephté)
@@ -338,6 +357,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Vers « tient » : la preuve que la religion officielle d'Israël a prescrit ces sacrifices. Vers « refute » : une condamnation claire de Jephté, et une lecture d'Abraham où Dieu ne demande rien.
 - **Motif du juge 1 :** Dans le cas de Jephté, Dieu ne demande rien, et le récit d'Abraham s'arrête avant le sacrifice, avec ailleurs des condamnations nettes. Restent l'ordre donné et loué en Genèse 22, et des textes gênants comme Exode 22.29 et Ézéchiel 20.25-26.
 - **Motif du juge 2 :** L’ordre initial à Abraham reste moralement difficile malgré le dénouement. En revanche, la victoire de Jephté et le silence du narrateur ne suffisent pas à faire de son vœu une exigence divine.
+- **Entendu dans :** [V-09 à 44:12](https://www.youtube.com/watch?v=TSyYf_Kokos&t=2652s)
+- **Textes traduits depuis un témoin ancien :** L-011 (Juges 11,30-31). Voir [[Traductions_Passages]]
 - **Sources :** S-269, S-279
 
 ## O-124 Le soleil ne s'est pas arrêté pour Josué
@@ -351,6 +372,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Vers « tient » : la preuve que l'auteur voulait décrire un arrêt réel du soleil, et rien d'autre. Vers « refute » : un texte ancien indépendant décrivant le même phénomène, au même moment.
 - **Motif du juge 1 :** Dire que le soleil s'arrête décrit ce qu'on voit et ne prouve pas une erreur d'astronomie, et le passage cite un poème. Reste debout la version modeste : un arrêt réel du soleil pendant un jour n'est appuyé par aucune trace, et l'éclipse colle mal au verset 14.
 - **Motif du juge 2 :** Décrire le soleil tel qu'on le voit n'est pas enseigner une théorie, et si Dieu existe un miracle ne peut pas être exclu d'avance : « donc c'est un mythe » va trop loin. Reste que la lecture littérale demande un bouleversement planétaire dont on n'a aucune trace, et que l'éclipse colle mal au verset 14.
+- **Textes traduits depuis un témoin ancien :** L-010 (Josué 10,12-13). Voir [[Traductions_Passages]]
 - **Sources :** S-269, S-123, S-112
 
 ## O-125 La Bible décrit un ciel solide et un lièvre qui rumine
@@ -364,6 +386,9 @@ tags: [recherche, dieu, dossier, contre]
 - **Ce qui changerait le verdict :** Vers « tient » : un argument montrant que Dieu ne peut inspirer qu'un texte sans erreur dans tous les domaines. Vers « refute » : la preuve que ces mots hébreux n'avaient pas ce sens.
 - **Motif du juge 1 :** L'argument est bon contre une Bible exacte en science. Il n'atteint pas l'inspiration elle-même si Dieu parle à travers les idées d'une époque, même si les croyants doivent alors dire comment ils trient.
 - **Motif du juge 2 :** Les erreurs relevées sont réelles et ruinent l'idée d'une Bible exacte en science. Elles ne suffisent pas contre l'inspiration en général, car beaucoup de croyants admettent un message donné avec les idées fausses de l'époque.
+- **Entendu dans :** [V-12 à 32:37](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=1957s), [V-18 à 27:36](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1656s), [V-18 à 27:57](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1677s), [V-18 à 50:56](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3056s), [V-18 à 1:05:27](https://www.youtube.com/watch?v=eiurNQntyqQ&t=3927s), [V-23 à 15:01](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=901s)
+- **Textes traduits depuis un témoin ancien :** L-002 (Genèse 1,6-8) ; L-018 (Lévitique 11,5-6) ; L-077 (Gilgamesh, Enkidu et les Enfers (ETCSL 1.8.1.4, version A), lignes 1 à 13). Voir [[Traductions_Passages]]
+- **Affirmations remontées à leur origine :** F-13 (Le Coran contient un savoir impossible au VIIe siècle). Voir [[Corpus_Affirmations]]
 - **Sources :** S-281, S-284, S-269, S-279
 
 ## Liens du coffre
