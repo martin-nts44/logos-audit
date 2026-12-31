@@ -275,7 +275,7 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 | Contre Dieu | 132 sur 190 | 256 sur 277 |
 | Pour Dieu | 55 sur 65 | 144 sur 152 |
 
-**Arguments nouveaux : 174** (87 contre, 87 pour), dont 174 jugés.
+**Arguments nouveaux : 182** (87 contre, 95 pour), dont 174 jugés.
 
 | Nouveaux | Réfuté | Affaibli | Ouvert | Tient | Désaccord |
 | :--- | ---: | ---: | ---: | ---: | ---: |
