@@ -17,23 +17,34 @@ Consigne : `C:\Users\PC\.t3-personal\projects\logos-audit\Consigne_nuit_2.md`. C
 - 01:38 22 cartes d'arguments ouverts rangées. Résolus : 209 sur 255 (187 au départ).
 - 01:39 **Codex : quota de 5 heures épuisé, retour prévu à 03:02.** Les feuilles l'attendent. Réveil programmé à 03:04 (`scheduled-task:158217a8-d761-4031-bab3-a6a38092a627`). Jamais un second Claude à sa place.
 
+- 01:44 R-12, R-13 assemblés ; A14, A15 ajoutés ; feuilles J-04, R-12, R-13.
+- 01:45 Mal_Possible.lean : prouvé (O-215). Deux fichiers Lean sur trois.
+- 01:47 Autre session finie : `langues-et-version-simple` (17 langues) fusionnée dans cette branche. Six agents d'arguments permis, plus un ou deux pour le site.
+
 ## Feuilles des juges
 | Feuille | Claude | Codex |
 | :--- | :--- | :--- |
-| J-03 (A18, 6 entrées) | fait | attend |
+| J-03 (A18, 6) | fait | attend 03:02 |
+| J-04 (A14 et A15, 20) | fait | attend 03:02 |
+| R-12 (12 + 10 témoins) | fait | attend 03:02 |
+| R-13 (12 + 10 témoins) | fait | attend 03:02 |
 
 ## En cours (agents lancés, voir _tmp/lots/)
 | Tâche | Sortie attendue | Modèle |
 | :--- | :--- | :--- |
-| Contrôle A14 et A15 | A14_A15_controles.json | Sonnet moyen |
-| Contrôle R-12 ; R-12_choix.json est écrit, à ajuster selon le contrôle | R-12_controles.json | Sonnet moyen |
-| R-13 : attaque rendue, défense en cours, contrôle lancé sur les 23 premiers faits (compléter à partir de n = 24, sans renuméroter) | R-13_defense.json, R-13_controles.json | Opus, Sonnet |
-| Recherche de fond A16 (contre), A17 (pour) | A16.json, A17.json | Opus moyen |
+| R-14 attaque et défense | R-14_attaque.json, R-14_defense.json | Opus moyen |
+| R-15 attaque et défense | R-15_attaque.json, R-15_defense.json | Opus moyen |
+| Contrôle A16 (lot rendu) | A16_controles.json | Sonnet moyen |
+| Recherche A17 | A17.json | Opus moyen |
+| Site : version simple et tableaux des 26 nouveaux | _tmp/langues/fr-simple/rendu_fiches_01.json, au-fil.ts | Sonnet moyen |
 
 ## Prochaine action exacte
-1. R-12 : ajuster R-12_choix.json, `assembler R-12`, `verifier R-12`, `a_juger R-12`, commit, juge Claude neuf, Codex à 03:04.
-2. A14 et A15 : `integrer_lot.mjs <lot> _tmp/lots/A14_A15_controles.json`, puis `nouvelles J-04`, commit, juges.
-3. R-14 : dossier et pistes prêts (_tmp/lots/R-14*), lancer attaque et défense. Puis R-15.
+1. R-14, R-15 : `faits`, vérificateur Sonnet, choix écrit par l'orchestrateur, `assembler`, `a_juger`, commit, juge Claude neuf.
+2. A16, A17 : contrôle, `integrer_lot.mjs`, `nouvelles J-05`, commit, juge Claude neuf.
+3. 03:04 : Codex sur toutes les feuilles en attente (3 feuilles par agent au plus). Puis `integrer_nouvelles`, `fiches`, commit.
+4. Ouverts des deux juges : une carte pour chacun.
+5. Site : version simple relue par une seconde IA, puis 17 langues, 2 agents au plus.
+6. Vague suivante : A19 (pour, thèses modestes : P-052 et le principe de raison, etc.), A20 et A21.
 
 ## À traduire à la fin (interface du site)
 « Ce qui décide » ; « Pourquoi un croyant peut garder sa position » ; « Pourquoi un incroyant peut garder la sienne » ; « Ce qui la rendrait plus probable » ; « Ce qui la rendrait moins probable » ; « Élément neuf ».
