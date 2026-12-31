@@ -1,0 +1,78 @@
+{
+ "K2001": {
+  "id": "O-139",
+  "temoin": true
+ },
+ "K2002": {
+  "id": "P-153",
+  "temoin": false
+ },
+ "K2003": {
+  "id": "P-039",
+  "temoin": true
+ },
+ "K2004": {
+  "id": "P-136",
+  "temoin": false
+ },
+ "K2005": {
+  "id": "O-108",
+  "temoin": true
+ },
+ "K2006": {
+  "id": "O-050",
+  "temoin": true
+ },
+ "K2007": {
+  "id": "P-150",
+  "temoin": false
+ },
+ "K2008": {
+  "id": "O-111",
+  "temoin": true
+ },
+ "K2009": {
+  "id": "O-059",
+  "temoin": true
+ },
+ "K2010": {
+  "id": "P-034",
+  "temoin": true
+ },
+ "K2011": {
+  "id": "O-157",
+  "temoin": true
+ },
+ "K2012": {
+  "id": "O-264",
+  "temoin": false
+ },
+ "K2013": {
+  "id": "O-266",
+  "temoin": false
+ },
+ "K2014": {
+  "id": "O-040",
+  "temoin": true
+ },
+ "K2015": {
+  "id": "P-159",
+  "temoin": false
+ },
+ "K2016": {
+  "id": "O-136",
+  "temoin": true
+ },
+ "K2017": {
+  "id": "P-138",
+  "temoin": false
+ },
+ "K2018": {
+  "id": "P-139",
+  "temoin": false
+ },
+ "K2019": {
+  "id": "O-269",
+  "temoin": false
+ }
+}

@@ -19,13 +19,22 @@ En cas de conflit entre ta mémoire et le coffre, le coffre fait foi. Aucune aff
 
 ## Images : des peintures, par défaut
 
-Demande du responsable, le 2026-12-29. **Toute page faite pour être lue par le public est illustrée par des peintures, sans qu'on ait à le demander** : site, `README.md`, `GRAND_PUBLIC/`, `DEV/`, bilans.
+Demande du responsable, le 2026-12-29, complétée le 2026-12-31. **Toute page faite pour être lue par le public est illustrée par des peintures, sans qu'on ait à le demander** : site, `README.md`, `GRAND_PUBLIC/`, `DEV/`, bilans.
 
 1. Domaine public vérifié sur la fiche du musée ou de Wikimedia Commons, avec auteur, date et ligne au registre des sources. Jamais d'image faite par une IA.
 2. L'œuvre telle quelle : on peut cadrer et réduire, jamais retoucher.
-3. **Toujours par deux** : une œuvre du monde catholique et une œuvre du monde musulman sunnite, même taille, côte à côte. Les deux répondent au sujet de la page.
-4. Aucun prophète représenté par une œuvre du monde musulman. Pas d'œuvre qui se moque d'une religion ou d'un peuple.
-5. Texte alternatif qui décrit ce que l'on voit. Une légende ne dit que ce que sa source dit.
-6. Pas de peinture au milieu d'un tableau, d'une preuve ou d'une fiche d'argument : elle accompagne, elle n'argumente pas.
+3. **En tête d'une grande page, toujours par deux** : une œuvre du monde catholique et une œuvre du monde musulman sunnite, même taille, côte à côte. Les deux répondent au sujet de la page.
+4. **Dans chaque fiche (argument, texte ancien, origine, débat), deux ou trois tableaux au fil de la lecture**, choisis selon le sujet, puis selon la religion dont la page parle. Chacun porte une courte question philosophique liée au sujet. Elle ne dit jamais qui a raison, et le choix ne dépend ni du camp ni du verdict. Un nouvel argument reçoit ses tableaux dans `SUJETS` (`site/src/lib/au-fil.ts`).
+5. Aucun prophète représenté par une œuvre du monde musulman, et aucune image de Dieu, de Jésus ou d'un prophète sur une page qui parle seulement de l'islam (marque `figure`). Pas d'œuvre qui se moque d'une religion ou d'un peuple.
+6. Texte alternatif qui décrit ce que l'on voit. Une légende ne dit que ce que sa source dit.
+7. Un tableau se place entre deux rubriques, jamais au milieu d'un texte, d'une preuve ou d'un tableau de chiffres : il accompagne, il n'argumente pas.
 
-Prendre d'abord dans `assets/oeuvres/` (listées dans `site/src/lib/oeuvres.ts`). Pour en ajouter une : `site/scripts/oeuvres.mjs`.
+Prendre d'abord dans `assets/oeuvres/` (listées dans `site/src/lib/oeuvres.ts`). Pour en ajouter une : `site/scripts/oeuvres.mjs` (paires) ou `site/scripts/au-fil.mjs` (fil de la lecture).
+
+## Version simple et langues, toujours
+
+Demande du responsable, le 2026-12-31. **Tout texte ajouté ou changé sur le site existe dans les deux versions (complète et simple) et dans toutes les langues de `site/src/lib/langues.ts`, sans qu'on ait à le demander.** Une tâche sur le site n'est pas finie avant.
+
+1. Écrire la page en français, puis la version simple, puis les traductions (faites depuis la version simple). Étapes et commandes : `site/docs/Langues.md`.
+2. `npm run langues` dit ce qui manque. `npm test` échoue tant qu'il manque quelque chose. Ne jamais contourner ce test.
+3. Même sens et même force que l'original, même soin pour chaque camp et chaque religion.

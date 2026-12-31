@@ -1,0 +1,164 @@
+[
+ {
+  "id": "O-074",
+  "date": "2026-12-31",
+  "texte": "La réponse dit que la solution d'Anselme « vient juste après » son objection. C'est inexact : la règle stricte se trouve dans « Pourquoi Dieu s'est fait homme » (livre I, chapitre 12), et l'idée d'une justice qui épargne se trouve dans un livre plus ancien, le « Proslogion » (chapitres 9 à 11). Les deux citations sont exactes, et l'échange d'arguments ne change pas.",
+  "signale_par": "juge Codex, contrôlé à la source"
+ },
+ {
+  "id": "O-227",
+  "date": "2026-12-31",
+  "texte": "« Des livres écrits 150 à 200 ans après sa mort » vaut pour les livres qui nous sont parvenus. Ibn Ishaq, dont l'ouvrage est perdu sous sa première forme, est mort en 767, soit 135 ans après Mahomet.",
+  "signale_par": "juge Codex, calcul refait"
+ },
+ {
+  "id": "O-229",
+  "date": "2026-12-31",
+  "texte": "La phrase sur les 13 % peut tromper. Selon ce modèle, l'extinction de masse n'aurait eu lieu que si l'astéroïde tombait sur une zone riche en hydrocarbures, soit environ 13 % de la surface du globe. Il ne s'agit pas de la taille de la région touchée.",
+  "signale_par": "relecture de la version simple, contrôlé à la source"
+ },
+ {
+  "id": "O-136",
+  "date": "2026-12-31",
+  "texte": "Matthieu 2, 16 parle de Bethléhem et de tout son territoire, pas du seul village. Le calcul de la réponse ne compte que le village. Le nombre de victimes serait donc un peu plus élevé, sans changer l'ordre de grandeur ni l'argument.",
+  "signale_par": "juge Codex, contrôlé dans le verset"
+ },
+ {
+  "id": "O-148",
+  "date": "2026-12-31",
+  "texte": "Dans l'argument, « ce dernier fut lapidé » désigne Jacques, frère de Jésus, et non Jacques, fils de Zébédée. C'est du frère de Jésus que parle Josèphe. L'ajout d'une phrase pendant la révision avait rendu le mot ambigu.",
+  "signale_par": "juge Codex, erreur de rédaction de la nuit"
+ },
+ {
+  "id": "O-306",
+  "date": "2026-12-31",
+  "texte": "La réponse dit que la faute d'Honorius est de n'avoir pas tranché. C'est incomplet : dans la même lettre, il écrit aussi « nous confessons une seule volonté de notre Seigneur Jésus-Christ », la formule même qui sera condamnée. Selon John Chapman et le pape Jean IV, il voulait seulement exclure deux volontés contraires.",
+  "signale_par": "relecture critique de Codex, contrôlé dans l'article de Chapman"
+ },
+ {
+  "id": "P-195",
+  "date": "2026-12-31",
+  "texte": "« Les traductions modernes l'ont retirée du texte » est trop général. La plupart l'ont retirée, mais quelques-unes la gardent, comme la New King James Version, avec une note.",
+  "signale_par": "relecture critique de Codex, contrôlé dans la traduction"
+ },
+ {
+  "id": "O-299",
+  "date": "2026-12-31",
+  "texte": "L'argument résume Descartes par « exister est une perfection ». Descartes parle aussi d'une existence nécessaire, contenue dans l'idée de Dieu. L'objection de Kant touche la version résumée ici ; la version par l'existence nécessaire demande une autre discussion, comme le dit la réplique.",
+  "signale_par": "relecture critique de Codex, contrôlé dans l'encyclopédie de Stanford"
+ },
+ {
+  "id": "O-279",
+  "date": "2026-12-31",
+  "texte": "La date de Pâques garde un lien d'origine avec la Pâque juive, mais les Églises la calculent à part, avec leurs propres règles. Elle ne suit donc pas le calendrier juif d'aujourd'hui.",
+  "signale_par": "relecture critique de Codex, calendrier connu"
+ },
+ {
+  "id": "P-171",
+  "date": "2026-12-31",
+  "texte": "La réplique dit que la loi devait s'appliquer dans la région d'Israël. Les règles alimentaires juives valent partout. Il faut lire : la liste parle des animaux de la région où vivaient ceux qui recevaient la loi.",
+  "signale_par": "relecture critique de Codex, règle de la Michna, Kiddouchin 1, 9"
+ },
+ {
+  "id": "P-147",
+  "date": "2026-12-31",
+  "texte": "1907 est la date de publication. Duncan MacDougall avait commencé ses pesées en 1901.",
+  "signale_par": "relecture critique de Codex, contrôlé"
+ },
+ {
+  "id": "P-081",
+  "date": "2026-12-31",
+  "texte": "La première estimation européenne date de 1676, et non de 1675 : Ole Rømer mesure alors un retard de la lumière, et d'autres en tirent ensuite une vitesse.",
+  "signale_par": "relecture critique de Codex, contrôlé"
+ },
+ {
+  "id": "P-079",
+  "date": "2026-12-31",
+  "texte": "Le verset 39, 6 parle de huit bêtes, soit quatre espèces avec un mâle et une femelle, comme le précise le Coran en 6, 143 et 144. « Huit couples » est une traduction courante, mais trompeuse.",
+  "signale_par": "relecture critique de Codex, contrôlé dans les versets"
+ },
+ {
+  "id": "P-072",
+  "date": "2026-12-31",
+  "texte": "« Ce Dieu ne prie pas » est une erreur d'écriture. Il faut lire : ce Dieu n'exauce pas les prières.",
+  "signale_par": "relecture critique de Codex, erreur de rédaction"
+ },
+ {
+  "id": "P-105",
+  "date": "2026-12-31",
+  "texte": "La réponse parle de « l'exemple de départ, naître handicapé ». Cet exemple vient de propos tenus par Glenn Hoddle en 1999, à l'origine de cette discussion. Il n'est plus dans l'argument affiché.",
+  "signale_par": "relecture critique de Codex, erreur de rédaction"
+ },
+ {
+  "id": "P-086",
+  "date": "2026-12-31",
+  "texte": "La réponse dit qu'il manque le hasard. L'argument en parle, mais l'écarte, car il n'y voit pas une cause. La vraie question est donc : a-t-on le droit de l'écarter ?",
+  "signale_par": "relecture critique de Codex, erreur de rédaction"
+ },
+ {
+  "id": "O-301",
+  "date": "2026-12-31",
+  "texte": "« La liste de tous les entiers » : le petit programme cité donne les entiers positifs, à partir de un.",
+  "signale_par": "relecture critique de Codex, exact"
+ },
+ {
+  "id": "P-199",
+  "date": "2026-12-31",
+  "texte": "Dans la réplique, « de tels fruits » désigne les fruits de bonté, et non la cruauté dont parle la phrase d'avant.",
+  "signale_par": "relecture critique de Codex, erreur de rédaction"
+ },
+ {
+  "id": "P-151",
+  "date": "2026-12-31",
+  "texte": "Le titre affiché dit « autant de foi ». C'est la conclusion de l'argument, et le sens du titre du livre de Geisler et Turek, qui parlent de « plus de foi ».",
+  "signale_par": "relecture critique de Codex, erreur de rédaction"
+ },
+ {
+  "id": "P-085",
+  "date": "2026-12-31",
+  "texte": "« Le feu ne fume que si le bois est humide » est l'exemple ancien de Ratnakirti, pas une loi exacte. Du bois sec peut aussi fumer quand il brûle mal, faute de chaleur ou d'air. L'exemple garde son rôle : une condition cachée peut nous échapper.",
+  "signale_par": "relecture critique de Codex, exact"
+ },
+ {
+  "id": "O-241",
+  "date": "2026-12-31",
+  "texte": "Les analyses confirment que le papyrus est ancien. Elles ne disent pas quand on a écrit dessus. L'encre est au carbone, comme beaucoup d'encres antiques, et la spécialiste Ira Rabin juge que ces mesures ne permettent pas de dater l'écriture (New Testament Studies).",
+  "signale_par": "relecture critique de Codex, exact, contrôlé à la source"
+ },
+ {
+  "id": "P-117",
+  "date": "2026-12-31",
+  "texte": "« Droite et continue » est trop fort. L'Agence spatiale européenne décrit une chaîne de hauts-fonds et de bancs de sable, dont une partie seulement est hors de l'eau.",
+  "signale_par": "relecture critique de Codex, exact, contrôlé à la source"
+ },
+ {
+  "id": "O-267",
+  "date": "2026-12-31",
+  "texte": "« L'univers sort d'un point où aucune loi ne vaut » est la lecture de Quentin Smith. Pour l'encyclopédie de philosophie de Stanford (« Singularities and Black Holes »), le Big Bang n'est ni un lieu ni un instant : c'est une limite où la théorie cesse de décrire le monde. Dire que n'importe quoi peut en sortir est une hypothèse de plus.",
+  "signale_par": "relecture critique de Codex, exact, contrôlé à la source"
+ },
+ {
+  "id": "P-144",
+  "date": "2026-12-31",
+  "texte": "« Dans chacune de nos cellules » est inexact. Les globules rouges perdent leur noyau en mûrissant, et avec lui l'ADN du noyau. Il faut lire : dans nos cellules qui ont un noyau.",
+  "signale_par": "relecture critique de Codex, exact, contrôlé à la source"
+ },
+ {
+  "id": "O-278",
+  "date": "2026-12-31",
+  "texte": "Fausser la balance n'est pas interdit dans les dix commandements, mais ailleurs dans la Bible (Lévitique 19, 35-36). Et les dix commandements parlent d'adultère, pas de fornication. Le rapprochement direct porte donc sur le meurtre et le vol.",
+  "signale_par": "relecture critique de Codex, exact, contrôlé à la source"
+ },
+ {
+  "id": "O-223",
+  "date": "2026-12-31",
+  "texte": "La réplique dit que, dans la physique admise, le champ d'un objet est la somme de ceux de ses particules. C'est la formule simplifiée de Carroll. Elle vaut pour les champs qui s'ajoutent simplement. Pour une gravitation très forte, par exemple, ce n'est qu'une approximation. Le point utile reste le même : rien n'indique une force propre aux cerveaux.",
+  "signale_par": "juge Codex, exact"
+ },
+ {
+  "id": "P-039",
+  "date": "2026-12-31",
+  "texte": "« L’argument ne peut plus dépasser un facteur cent » est trop rapide. Ce plafond vaut seulement si des évangélistes inspirés par ces textes auraient sûrement raconté les huit accords. S’ils l’auraient fait une fois sur deux, le plafond est de deux cents. L’idée reste juste : tant que cette inspiration est possible, le nombre géant de Stoner ne tient pas.",
+  "signale_par": "juge Codex, calcul refait"
+ }
+]

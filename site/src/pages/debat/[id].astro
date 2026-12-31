@@ -3,20 +3,30 @@ import '../../styles/fiche.css';
 import Base from '../../layouts/Base.astro';
 import Verdict from '../../components/Verdict.astro';
 import Riche from '../../components/Riche.astro';
+import Tableau from '../../components/Tableau.astro';
+import { RELIGION_EQUIPE, tableauxPour } from '../../lib/au-fil';
+import EnBref from '../../components/EnBref.astro';
+import Detail from '../../components/Detail.astro';
+import { bref } from '../../lib/dictionnaires';
+import { version } from '../../lib/langues';
 import Sources from '../../components/Sources.astro';
 import { debatTextes as t, juges, typo, verdicts } from '../../lib/textes/fr.pages';
 import { debat } from '../../lib/contenu';
 import { langueDe } from '../../components/outils';
 
 const d = debat();
+const enBref = version(Astro.locals).bref;
 const a = d.arguments.find((x) => x.id === (Astro.params.id ?? '').toUpperCase());
 if (!a) return Astro.rewrite('/404');
 if (Astro.params.id !== a.id) return Astro.redirect(`/debat/${a.id}`, 301);
+// Une œuvre pour la religion qui parle, une pour celle qui répond.
+const tableaux = tableauxPour(a.id, [a.equipe, a.attaque?.par].flatMap((e) => (e ? [RELIGION_EQUIPE[e]] : [])), 2);
+const court = enBref ? await bref(a.id) : undefined;
 const ids = [...a.faits, ...a.mots, a.attaque, a.defense, ...a.constats].flatMap((x) => x?.sources ?? []);
 const sources = [...new Set(ids)].map((id) => d.sources[id]).filter((x) => x !== undefined);
 ---
 
-<Base titre={typo(a.titre)} description={`${d.equipes[a.equipe]}, ${d.axes[a.axe].toLowerCase()}. ${a.these.slice(0, 140)}`} actif="/debat">
+<Base titre={typo(a.titre)} description={court?.a ?? `${d.equipes[a.equipe]}, ${d.axes[a.axe].toLowerCase()}. ${a.these.slice(0, 140)}`} actif="/debat">
   <article class="page fiche">
     <nav class="fil" aria-label="Fil d'Ariane">
       <ol>
@@ -30,15 +40,18 @@ const sources = [...new Set(ids)].map((id) => d.sources[id]).filter((x) => x !==
         <Verdict verdict={a.verdict} grand />
         <p>{verdicts[a.verdict].court}</p>
       </div>
-      <p class="ui fiche-meta"><span>Défendu au nom de cette tradition : {d.equipes[a.equipe]}</span></p>
+      <p class="ui fiche-meta"><span><span>Défendu au nom de cette tradition :</span> <span>{d.equipes[a.equipe]}</span></span></p>
     </header>
     <hr class="ecart" />
 
+    {enBref && <EnBref id={a.id} genre="debat" secours={{ a: a.these, r: a.attaque?.texte, q: a.defense?.texte }} tableaux={tableaux} />}
+    <Detail>
     <div class="fiche-corps">
       <section class="rubrique">
         <h2>{t.these}</h2>
         <div class="fiche-texte"><p><Riche texte={a.these} /></p></div>
       </section>
+      {!enBref && <Tableau t={tableaux[0]} />}
       <section class="rubrique">
         <h2>{t.faits}</h2>
         <ul class="faits">{a.faits.map((f) => <li><Riche texte={f.enonce} /></li>)}</ul>
@@ -104,6 +117,7 @@ const sources = [...new Set(ids)].map((id) => d.sources[id]).filter((x) => x !==
           </section>
         )
       }
+      {!enBref && <Tableau t={tableaux[1]} inverse />}
       <section class="rubrique">
         <h2>{t.avis}</h2>
         <div class="pile">
@@ -141,6 +155,7 @@ const sources = [...new Set(ids)].map((id) => d.sources[id]).filter((x) => x !==
         <Sources sources={sources} />
       </section>
     </div>
+    </Detail>
     <p class="petit fiche-avis">Texte écrit par des IA. Aucun spécialiste humain ne l’a encore relu.</p>
   </article>
 </Base>

@@ -4,6 +4,8 @@ import Base from '../layouts/Base.astro';
 import LigneArgument from '../components/LigneArgument.astro';
 import { avancements, dateLongue, nombre, suivi as t, typo } from '../lib/textes/fr.pages';
 import { changements, listerArguments, statistiques } from '../lib/contenu';
+import { version } from '../lib/langues';
+import Change from '../components/Change.astro';
 import { base } from '../lib/base';
 import { propositionsAcceptees } from '../lib/propositions';
 import { vitrine } from '../lib/vitrine';
@@ -29,6 +31,7 @@ const chiffres: [number, string][] = [
   [c.videos, 'vidéos étudiées'],
   [c.debat + c.questions, 'échanges dans le débat entre religions'],
 ];
+const enBref = version(Astro.locals).bref;
 const tousChangements = changements();
 // D'abord ce qui touche un argument ; le journal de travail, plus technique, vient ensuite, replié.
 const surArguments = tousChangements.filter((x) => x.id);
@@ -121,7 +124,7 @@ const VISIBLES = 8;
             <ul class="liste-nue recents">
               {surArguments.slice(0, VISIBLES).map((x) => (
                 <li>
-                  <a href={`/arguments/${x.id}`}>{typo(x.texte)}</a>
+                  {enBref && x.titre ? <Change c={x} /> : <a href={`/arguments/${x.id}`}>{typo(x.texte)}</a>}
                   <time class="petit" datetime={x.date}>{dateLongue(x.date)}</time>
                 </li>
               ))}
@@ -135,7 +138,7 @@ const VISIBLES = 8;
               <ul class="liste-nue recents depli-corps">
                 {surArguments.slice(VISIBLES).map((x) => (
                   <li>
-                    <a href={`/arguments/${x.id}`}>{typo(x.texte)}</a>
+                    {enBref && x.titre ? <Change c={x} /> : <a href={`/arguments/${x.id}`}>{typo(x.texte)}</a>}
                     <time class="petit" datetime={x.date}>{dateLongue(x.date)}</time>
                   </li>
                 ))}
@@ -143,7 +146,7 @@ const VISIBLES = 8;
             </details>
           )
         }
-        <details class="depli">
+        {!enBref && <details class="depli">
           <summary>Journal de travail du projet</summary>
           <div class="depli-corps">
             <p class="petit">Notes de travail, telles qu'elles sont écrites dans le dépôt.</p>
@@ -162,7 +165,7 @@ const VISIBLES = 8;
               ))
             }
           </div>
-        </details>
+        </details>}
         <p class="ui"><a href="/flux.xml">{t.flux}</a></p>
       </section>
     </div>

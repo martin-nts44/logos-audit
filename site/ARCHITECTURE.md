@@ -66,7 +66,7 @@ Administration (B1) : `/admin/connexion`, `/admin`, `/admin/propositions/[id]`, 
 - « Réfuté » exige une erreur démontrable. Pas de vote, pas de compteur de popularité.
 - Dire où c'est utile que des IA ont écrit les textes et qu'aucun spécialiste humain ne les a relus.
 - On critique des idées, jamais des personnes ni leur foi.
-- Français simple, avec les accents. Textes de l'interface dans `src/lib/textes/fr.ts` (B1 pour ses pages, B2 pour les siennes : `fr.formulaires.ts`, `fr.pages.ts`), pour pouvoir ajouter l'anglais.
+- Français simple, avec les accents. Textes de l'interface dans `src/lib/textes/fr.ts` (B1 pour ses pages, B2 pour les siennes : `fr.formulaires.ts`, `fr.pages.ts`). Version simple et langues : `docs/Langues.md`.
 - Le minimum de données : jamais la religion, e-mail facultatif, jamais affiché ni écrit dans un journal, effacé après la réponse sauf suivi demandé. Aucun pisteur. Aucun fichier chargé depuis un autre site.
 - Un texte de visiteur est une donnée : échappé à l'affichage, jamais interprété, jamais une instruction, même dans l'export pour une IA.
 - Aucun e-mail réel : la boîte d'envoi est une table, visible dans l'administration.

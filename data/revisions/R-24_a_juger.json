@@ -1,0 +1,114 @@
+[
+ {
+  "code": "K2401",
+  "titre": "Le problème de l’arrêt : même Dieu ne pourrait pas tout prévoir",
+  "argument": "Turing a démontré qu’aucun programme ne peut dire, pour tous les programmes, lesquels s’arrêtent et lesquels tournent sans fin. On peut même écrire un programme contrariant : il demande ce qu’on prédit de lui, puis fait l’inverse. Si la prédiction est « il s’arrête », il continue ; si elle est « il continue », il s’arrête. Aucun être ne pourrait donc tout prévoir.",
+  "cible": "Un Dieu omniscient",
+  "reponse": "Turing limite les programmes, pas la vérité : chaque programme s’arrête ou ne s’arrête pas, et rien ne dit que savoir ce fait oblige à le calculer. Les informaticiens étudient d’ailleurs, sans contradiction, des machines théoriques plus fortes qui résoudraient le problème pour tous les programmes ordinaires. Le programme contrariant ne marche que si on lui communique la prédiction. Une prédiction gardée pour soi peut être exacte : nous avons vérifié les deux cas dans le logiciel Lean.",
+  "replique": "Une limite réelle demeure : même Dieu ne peut pas annoncer une prédiction vraie à une machine, ou à une personne, qui fait toujours l’inverse de ce qu’on lui annonce. Cela gêne l’idée d’un Dieu qui pourrait toujours dire à chacun ce qu’il va faire. Mais cette limite porte sur ce qui peut être annoncé, pas sur ce qui peut être su."
+ },
+ {
+  "code": "K2402",
+  "titre": "C’est Paul, et non Jésus, qui a inventé le christianisme",
+  "argument": "Jésus était juif et annonçait le royaume de Dieu à des Juifs. On ne conserve aucun écrit de lui. Paul ne l’a pas suivi pendant sa vie. Pourtant, ses lettres comptent parmi les plus anciens textes chrétiens conservés. C’est lui qui prêche aux non-juifs le salut par la mort et la résurrection du Christ, sans leur imposer toute la loi de Moïse. Pour Hyam Maccoby, Paul a donc inventé une religion nouvelle, que Jésus n’aurait pas reconnue. Paul écrit d’ailleurs que son évangile ne lui vient pas d’un homme, et il s’est opposé en face à Pierre. Le christianisme d’aujourd’hui viendrait de Paul, pas de Jésus.",
+  "cible": "L’idée que la foi en la mort et la résurrection du Christ, prêchée aussi à des non-juifs, existait avant Paul ; pas l’existence de Dieu",
+  "reponse": "Trois faits s’y opposent. D’abord, Paul persécutait des croyants avant de croire : leur foi existait donc avant lui. Ensuite, il cite aux Corinthiens un résumé de cette foi, la mort pour les péchés, la résurrection, l’apparition à Pierre et aux douze. Il précise qu’il l’a « aussi reçu », et que les autres apôtres prêchent la même chose (15, 3-11). Enfin, même l’ouverture aux non-juifs ne commence pas avec lui. Selon les Actes, des croyants de Chypre et de Cyrène annoncent Jésus à des Grecs, à Antioche. C’est seulement après que Barnabas va chercher Paul à Tarse. Et c’est dans cette ville que les disciples reçoivent le nom de chrétiens (11, 19-26). Paul rejoint donc un mouvement déjà en marche.",
+  "replique": "Les Actes sont écrits plus tard, par un auteur qui aime montrer l’accord entre tous. Leur récit sur Antioche peut être arrangé. Mais les lettres de Paul suffisent sur le point principal : il reçoit cette foi, il ne la crée pas, et il l’écrit à des gens qui connaissent Pierre au moins de nom. La part de vérité de Maccoby est ailleurs. Paul a donné à cette foi ses plus anciens écrits, il a défendu l’entrée des non-juifs sans toute la loi, et cela a pesé dans la séparation d’avec le judaïsme. On peut donc dire qu’il a beaucoup façonné le christianisme. On ne peut pas dire qu’il l’a inventé. La distance entre ce que Jésus annonçait et ce que l’on a cru de lui reste une vraie question, mais elle commence avant Paul."
+ },
+ {
+  "code": "K2403",
+  "titre": "Abraham ne pouvait pas avoir de chameaux",
+  "argument": "La Genèse donne des chameaux de transport à Abraham et à Jacob, que l'on place entre 2000 et 1500 av. J.-C. Or des chercheurs de Tel-Aviv ont daté les os de chameaux domestiques de la vallée de l'Arava, au sud d'Israël : ils apparaissent vers la fin du Xe siècle av. J.-C. C'est un anachronisme, un détail d'une époque glissé dans une autre : le récit a donc été écrit bien plus tard, et n'est pas un souvenir fiable.",
+  "cible": "L'ancienneté et la fiabilité des récits sur Abraham, Isaac et Jacob",
+  "reponse": "L'étude porte sur des sites de cuivre d'une seule vallée. Or Abraham vient de Mésopotamie, où Mark Chavalas cite une plaque du milieu du IIIe millénaire montrant un chameau monté. Et même si le détail est anachronique, il date la rédaction ou une mise à jour du texte ; il ne prouve pas que les personnages sont inventés. Un peintre qui habille César en chevalier n'a pas inventé César.",
+  "replique": "Les récits montrent ces chameaux en Canaan, là où même Chavalas admet qu'ils ne sont domestiqués qu'au Xe siècle. D'autres indices vont dans le même sens : la Genèse nomme la ville de Dan et parle des rois d'Israël, qui sont bien postérieurs. Et rien, hors de la Bible, n'atteste Abraham."
+ },
+ {
+  "code": "K2404",
+  "titre": "Huit prophéties accomplies : une chance sur 10^17",
+  "argument": "Peter Stoner a pris huit prophéties, comme la naissance à Bethléem, l’entrée sur un âne, les trente pièces d’argent et la crucifixion. Il a demandé à des classes d’étudiants quelle part des hommes a rempli chacune. En multipliant les réponses, il trouve une chance sur 10^17 qu’un homme les ait toutes accomplies par hasard. C’est comme trouver une pièce marquée dans un Texas couvert de pièces sur soixante centimètres.",
+  "cible": "Dieu chrétien, par le calcul des prophéties",
+  "reponse": "La multiplication est juste, mais ses nombres ne sont pas des mesures : ce sont des avis d’étudiants. Ils sont traités comme indépendants, alors que la trahison, les trente pièces et le champ du potier forment une seule histoire. Zacharie 13, 6, compté comme une prophétie sur Jésus, parle dans son contexte de faux prophètes. Surtout, le calcul suppose que les Évangiles ne se sont jamais inspirés de ces textes. S’il y a une chance sur cent qu’ils l’aient fait, l’argument ne peut plus dépasser un facteur cent, quels que soient les huit nombres.",
+  "replique": "Stoner invite chacun à refaire le compte avec ses propres chiffres et dit avoir réduit ceux des étudiants. Certains points, comme la crucifixion, ne viennent pas de l’imagination des évangélistes. Une version sérieuse garderait seulement les faits attestés hors des Évangiles et les textes déjà lus comme messianiques avant Jésus."
+ },
+ {
+  "code": "K2405",
+  "titre": "Les pays les moins croyants vont très bien",
+  "argument": "Les pays les plus religieux sont en général les plus pauvres, alors que le Japon ou les Pays-Bas, où les gens sans religion sont majoritaires, comptent parmi les plus riches et les plus sûrs. La part des sans-religion a encore augmenté dans le monde entre 2010 et 2020. On vit donc bien sans Dieu, et la foi recule quand on n’en a plus besoin. Cela ressemble au destin d’une béquille, pas à celui d’une vérité.",
+  "cible": "L’idée que la foi est nécessaire à une société bonne ; la vérité de la religion par extension",
+  "reponse": "Vivre bien sans croire une chose ne montre pas qu’elle est fausse. De plus, corrélation n’est pas cause : une étude portant sur un siècle trouve que le recul de la religion a plutôt précédé la croissance, et que la tolérance envers les individus la prédit encore mieux. Le mouvement n’est pas non plus à sens unique : en dix ans, les sans-religion sont passés de 23,3 % à 24,2 % de l’humanité, tandis que la part des musulmans montait de 1,8 point.",
+  "replique": "Ces faits suffisent contre une affirmation très répandue : sans Dieu, une société s’effondrerait. Et si la foi rendait les peuples meilleurs ou mieux protégés, on s’attendrait à le voir dans les comparaisons entre pays, ce qui n’est pas le cas. L’argument ne touche donc pas l’existence de Dieu, mais il touche ceux qui la défendent par ses bienfaits."
+ },
+ {
+  "code": "K2406",
+  "titre": "400 000 variantes : le texte d’origine serait perdu",
+  "argument": "Nous n’avons aucun original du Nouveau Testament, seulement des copies de copies. Elles contiennent des centaines de milliers de différences, plus que le livre ne compte de mots, aime dire Bart Ehrman. Les premiers fragments sont postérieurs de plusieurs dizaines d’années aux originaux. On ne saurait donc plus ce que les auteurs ont écrit.",
+  "cible": "Fiabilité du texte du Nouveau Testament",
+  "reponse": "Le nombre est grand parce qu’il y a beaucoup de copies. Peter Gurry l’estime même à environ un demi-million, sans les fautes d’orthographe. Mais en Jean 18, réparties sur 1 659 manuscrits, cela fait une variante distincte pour environ 430 mots copiés, et une édition courante pour traducteurs n’en retient que dix pour ce chapitre. La plupart ne changent pas le sens ou se reconnaissent tout de suite comme des fautes. Plus de copies, c’est plus de différences, mais aussi plus de moyens de corriger.",
+  "replique": "Le nombre de copies ne dit rien des premières décennies, dont il ne reste presque rien. La critique textuelle vise un « texte initial », celui d’où viennent nos copies, sans garantir que ce soit mot pour mot celui de l’auteur. Quelques passages discutés touchent un point de doctrine ou de pratique, comme 1 Corinthiens 14.34-35 sur le silence des femmes. L’incertitude est donc réelle, mais locale."
+ },
+ {
+  "code": "K2407",
+  "titre": "On a envie de dire merci d’exister : il faut donc quelqu’un à remercier",
+  "argument": "Certains jours, on se sent reconnaissant d’être en vie, devant un enfant qui naît ou un beau matin. Chesterton le raconte : il se sentait reconnaissant, sans bien savoir envers qui. Les enfants remercient le père Noël pour des jouets. Ne pourrais-je remercier personne, demande-t-il, pour ce cadeau d’anniversaire qu’est la naissance ? Car remercier, c’est remercier quelqu’un. On ne dit pas merci à un hasard. Si cette reconnaissance est juste, et non une illusion, il faut quelqu’un à qui elle s’adresse, et qui ait voulu donner la vie. Ce sentiment si commun est donc un signe de Dieu.",
+  "cible": "L’idée que l’envie de dire merci d’exister ne prouve pas qu’il y ait quelqu’un à remercier",
+  "reponse": "Accordons au défenseur ce qu’il dit du mot. Selon l’encyclopédie de philosophie de Stanford, beaucoup de philosophes pensent qu’une vraie gratitude s’adresse à quelqu’un. Dire « je suis reconnaissant qu’il ait fait beau », c’est seulement dire qu’on en est content. Mais cela ne suffit pas. Il faut encore savoir si, devant la vie, notre sentiment est un vrai merci ou une grande joie. Et s’il est un merci, il peut se tromper d’adresse, comme on peut avoir peur dans le noir sans qu’il y ait personne. Le sentiment ne peut pas prouver lui-même qu’il est à sa place. Enfin, si une vie heureuse appelait un merci à quelqu’un, une vie détruite par la douleur appellerait un reproche à la même personne.",
+  "replique": "C’est vrai : un sentiment peut se tromper. Mais la remarque sur le mot a une conséquence. Celui qui ne croit à aucun donateur ne garde pas la même chose sous un autre nom : il garde une joie, et il doit renoncer au merci. Beaucoup de gens trouvent que c’est une perte, et que « content » dit trop peu. Michael Lacewing demande lui aussi si la foi n’offre pas un cadre plus riche pour ce sentiment. L’argument montre donc un prix de l’incroyance. Il ne montre pas que Dieu existe, car une idée peut nous manquer sans être vraie. Et le reproche reste la question la plus dure : les beaux jours ne peuvent pas compter seuls comme des signes."
+ },
+ {
+  "code": "K2408",
+  "titre": "On croit par besoin : le désir d’un père et la peur de la mort",
+  "argument": "Selon Freud, la religion exauce nos vœux les plus anciens : un père protecteur, une justice finale, une vie qui ne s’arrête pas. Une croyance qui tombe aussi exactement sur nos désirs est suspecte. Et puisqu’on connaît sa source psychologique, on n’a plus besoin de supposer qu’elle est vraie.",
+  "cible": "La croyance en un Dieu protecteur et en une vie après la mort",
+  "reponse": "Freud l’écrit lui-même : une illusion, au sens de croyance née d’un désir, n’est pas forcément fausse, et juger la vérité des doctrines sort de son enquête. Les faits soutiennent mal la version simple : une synthèse de 100 études ne trouve qu’un lien faible entre peur de la mort et religiosité. Désirer une chose ne la rend pas fausse, et la faim n’est pas un argument contre le pain. On peut d’ailleurs aussi désirer qu’aucun Dieu ne nous juge.",
+  "replique": "Freud ajoute que cette découverte change beaucoup notre attitude, et il a raison sur un point : quand on souhaite fort une chose, il faut exiger de meilleures preuves. La même synthèse laisse aussi penser que la peur est la plus forte chez les indécis, ce qui va avec l’idée d’une foi qui rassure. L’argument ne réfute pas Dieu, mais il retire sa valeur de preuve à « j’en ai besoin, je le sens »."
+ },
+ {
+  "code": "K2409",
+  "titre": "Et qui a créé Dieu ?",
+  "argument": "Si tout a une cause, Dieu doit en avoir une aussi. Et si une chose peut exister sans cause, pourquoi pas l'univers lui-même ? Ajouter Dieu ne fait que repousser la question d'un cran.",
+  "cible": "Les arguments qui remontent de l'univers à une cause première",
+  "reponse": "La première phrase vise un argument que ses défenseurs ne soutiennent pas. Ils disent que tout ce qui commence, ou tout ce qui aurait pu ne pas exister, a une cause. Un être qui ne peut pas ne pas exister sort de cette règle : demander qui l'a créé revient à demander ce qu'il y a au nord du pôle Nord. L'univers, lui, semble avoir pu être autrement ou ne pas être, d'où la différence de traitement.",
+  "replique": "La deuxième phrase résiste. Rien ne prouve que l'univers, ou un premier état physique, ne soit pas lui aussi nécessaire ; le philosophe Bede Rundle l'a soutenu pour la matière. Et si l'on accepte qu'un fait ultime n'ait pas d'explication, l'univers peut jouer ce rôle aussi bien que Dieu. Le débat porte alors sur un principe : toute chose a-t-elle une raison d'être ?"
+ },
+ {
+  "code": "K2410",
+  "titre": "Le massacre des innocents aurait été inventé",
+  "argument": "Matthieu raconte qu’Hérode fit tuer tous les enfants de deux ans et moins à Bethléhem. Josèphe, qui détaille longuement les crimes d’Hérode, n’en dit rien, et Luc non plus. Le récit ressemble à celui de Moïse échappant au Pharaon et sert à citer Jérémie. Il aurait été composé pour présenter Jésus comme un nouveau Moïse.",
+  "cible": "Exactitude historique de Matthieu 2.16",
+  "reponse": "Le silence de Josèphe pèse peu si le fait était petit. Pour un village de 300 à 1 000 habitants, un calcul simple (35 à 50 naissances par an pour 1 000 habitants) donne entre 8 et 40 garçons de cet âge ; l’historien Paul Maier estime 20 à 25 victimes au plus. Josèphe raconte qu’Hérode mourant fit enfermer les notables du pays, avec ordre de les tuer à sa mort pour que tout le peuple pleure. Un tel homme pouvait donner cet ordre, et un village obscur pouvait être oublié.",
+  "replique": "Montrer qu’un fait est possible ne montre pas qu’il a eu lieu. Une seule source le rapporte, dans un récit construit sur des textes de l’Ancien Testament. Luc raconte autre chose : après la naissance, la famille va au Temple de Jérusalem puis rentre à Nazareth, sans fuite en Égypte. Il reste donc un doute sérieux, mais pas une preuve d’invention."
+ },
+ {
+  "code": "K2411",
+  "titre": "Le tombeau vide, découvert par des femmes",
+  "argument": "Les quatre Évangiles racontent que des femmes ont trouvé vide le tombeau de Jésus. Un inventeur aurait choisi des hommes, dont le témoignage comptait davantage à l’époque. Selon Habermas, entre deux tiers et trois quarts des auteurs critiques qui traitent le sujet penchent pour un tombeau vide. Le récit de l’ensevelissement est conforme à ce que l’archéologie sait des usages juifs de Jérusalem. La résurrection explique la disparition du corps.",
+  "cible": "Dieu chrétien, par la résurrection de Jésus",
+  "reponse": "L’archéologue Jodi Magness trouve bien le récit compatible avec les usages. Mais elle donne aussi une explication ordinaire : placé en hâte avant le sabbat dans la tombe d’un autre, le corps a pu être déplacé et enterré ailleurs ensuite. Licona, qui défend la résurrection, ne range pas le tombeau vide parmi les faits sûrs. Paul, notre plus ancien témoin, parle d’un ensevelissement et d’apparitions, pas d’un tombeau trouvé vide. Un tombeau vide ne dit pas comment il s’est vidé.",
+  "replique": "Si un proche avait déplacé le corps, il aurait pu le dire quand les disciples ont commencé à prêcher à Jérusalem. Le rôle donné aux femmes reste un indice sérieux contre une invention pure. Le tombeau vide seul prouve peu, mais il se renforce avec les récits d’apparitions, car chacun répond à une faiblesse de l’autre."
+ },
+ {
+  "code": "K2412",
+  "titre": "Des habitants sur d’autres mondes ruineraient la foi chrétienne",
+  "argument": "En 1794, Thomas Paine regarde le ciel. S’il existe autant de mondes que d’étoiles, écrit-il, l’histoire chrétienne devient petite et ridicule. Pourquoi le créateur de millions de mondes viendrait-il mourir dans le nôtre ? Et les autres ? Ou bien Dieu délaisse tous les autres pour venir mourir ici. Ou bien le Fils de Dieu va de monde en monde, dans une suite sans fin de morts, et c’est absurde. Paine conclut que les deux croyances ne peuvent pas tenir dans le même esprit. Aujourd’hui, on connaît plus de six mille planètes autour d’autres étoiles. La découverte d’un autre peuple intelligent ferait donc tomber une foi centrée sur la Terre.",
+  "cible": "L’idée que l’on ne peut pas croire à la fois au salut chrétien et à d’autres mondes habités sans se contredire ; pas l’existence de Dieu, ni les religions qui n’ont pas d’incarnation",
+  "reponse": "Paine pense que ces deux idées ne tiennent pas dans le même esprit. Or un théologien les avait déjà réunies trois siècles avant lui. Guillaume de Vaurouillon, un franciscain mort en 1463, se demandait si d’autres mondes pouvaient être habités. Pour lui, leurs habitants ne descendraient pas d’Adam et n’auraient pas hérité de son péché. Et la mort du Christ sur cette terre pourrait les racheter, même s’il existait une infinité de mondes, sans qu’il doive mourir de nouveau ailleurs. Les deux cas de Paine ne sont donc pas les seuls. José Funes, alors directeur de l’Observatoire du Vatican, donnait une réponse proche en 2008. On peut trouver cette réponse étrange. Elle ne contient pas de contradiction.",
+  "replique": "C’est exact, et la thèse forte de Paine tombe. Il faut pourtant voir ce qui reste. Montrer que deux idées peuvent aller ensemble ne montre pas qu’elles vont bien ensemble. Dans cette réponse, des peuples entiers seraient sauvés par un événement survenu sur une autre planète, qu’ils n’apprendraient sans doute jamais. Aucun texte fondateur ne le dit : c’est une solution de théologien. Il reste donc une question ouverte pour les chrétiens, et une surprise possible si l’on trouvait un jour d’autres êtres intelligents. Mais une question sans réponse dans les textes n’est pas une contradiction, et Paine annonçait une contradiction."
+ },
+ {
+  "code": "K2413",
+  "titre": "Genèse 1 et Genèse 2 se contredisent",
+  "argument": "Dans Genèse 1, Dieu crée les plantes, puis les animaux, puis l'homme et la femme ensemble. Dans Genèse 2, l'homme vient d'abord, puis le jardin, puis les animaux, et la femme en dernier. Le nom de Dieu et le style changent aussi. Ce sont deux récits différents mis bout à bout. Un livre venu de Dieu ne se contredirait pas dès sa deuxième page.",
+  "cible": "L'inspiration de la Genèse, et sa lecture comme compte rendu exact de la création",
+  "reponse": "Beaucoup lisent le second récit comme un gros plan sur l'homme, après la vue d'ensemble du premier. Certains traduisent Genèse 2.19 par « Dieu avait formé les animaux », ce qui supprime le désaccord. Surtout, celui qui a réuni ces pages voyait la différence et l'a gardée : il ne cherchait donc pas à donner un horaire. Pour la Commission biblique pontificale, ces récits ne disent pas « comment » le monde a commencé, mais pourquoi et par qui.",
+  "replique": "Les traducteurs de la NET Bible, de tradition évangélique, jugent peu probable la traduction « avait formé », et notent que le récit place le jardin après l'homme. Le désaccord est donc réel dans le texte. Dire qu'il ne compte pas demande une règle, fixée d'avance, pour savoir quelles phrases prendre au sens propre."
+ },
+ {
+  "code": "K2414",
+  "titre": "Le mot « jour » est écrit 365 fois dans le Coran",
+  "argument": "Une année a 365 jours. Or le mot « jour » est écrit 365 fois dans le Coran, et le mot « mois » douze fois. Abd al-Razzaq Nawfal a publié un livre sur ces accords de nombres, et ces deux comptes circulent partout en ligne. Le Coran a été récité par morceaux, pendant plus de vingt ans, dans des circonstances très diverses. Il semble difficile de compter les mots à mesure et de viser ces nombres. Un tel accord avec le calendrier ne peut pas être dû au hasard. Il montre que l’auteur du livre est aussi l’auteur du monde.",
+  "cible": "L’idée que cet accord de nombres peut être un hasard trouvé après coup ; pas la valeur religieuse du Coran",
+  "reponse": "Nous avons refait le compte sur le texte arabe. On trouve bien 365, mais avec une règle précise : le mot au singulier, sans « votre jour » ni « leur jour », sans « deux jours », sans les pluriels et sans « ce jour-là ». D’autres règles donnent 375, 405 ou 475. Appliquons alors la bonne règle aux autres mots du temps. « Nuit » y est 87 fois, et non 365. « Heure » y est 48 fois, et non 24. « Année » y est 16 fois. La règle ne suit donc pas le calendrier : elle réussit pour deux mots et échoue pour les autres. De plus, l’année du Coran a douze mois lunaires, soit environ 354 jours. Le site IslamQA cite lui-même une étude musulmane pour qui ce miracle des nombres n’est pas réel.",
+  "replique": "Les deux accords sont exacts, et ils sortent de la même règle : 365 pour « jour », douze pour « mois ». C’est ce qui frappe, et ce n’est pas une tricherie. Mais un défenseur devrait dire pourquoi cette règle vaut pour ces deux mots et pas pour « nuit » ou « heure ». Un livre contient des milliers de mots, et le monde ne manque pas de nombres connus. En cherchant longtemps, on trouve quelques accords, puis on ne parle que de ceux-là. Le Coran, lui, ne dit nulle part que ses mots ont été comptés. Il reste une curiosité réelle, facile à vérifier. Elle ne montre pas une intention. Et cela n’enlève rien à ce que ce texte vaut pour un musulman."
+ }
+]

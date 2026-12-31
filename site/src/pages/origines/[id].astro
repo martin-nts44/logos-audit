@@ -3,6 +3,12 @@ import '../../styles/arguments.css';
 import '../../styles/fiche.css';
 import Base from '../../layouts/Base.astro';
 import Riche from '../../components/Riche.astro';
+import Tableau from '../../components/Tableau.astro';
+import { religionsDuTexte, tableauxPour } from '../../lib/au-fil';
+import EnBref from '../../components/EnBref.astro';
+import Detail from '../../components/Detail.astro';
+import { bref } from '../../lib/dictionnaires';
+import { version } from '../../lib/langues';
 import Sources from '../../components/Sources.astro';
 import SchemaSources from '../../components/SchemaSources.astro';
 import LigneArgument from '../../components/LigneArgument.astro';
@@ -16,13 +22,16 @@ if (!f) return Astro.rewrite('/404');
 if (Astro.params.id !== f.id) return Astro.redirect(`/origines/${f.id}`, 301);
 const lies = f.arguments.map((id) => trouverArgument(id)).filter((x) => x !== undefined);
 const n = f.origines_independantes;
+const enBref = version(Astro.locals).bref;
+const tableaux = tableauxPour(f.id, religionsDuTexte(f.traditions), 2);
+const court = enBref ? await bref(f.id) : undefined;
 const phrase =
   n === 0
     ? `Nous avons suivi ${nombre(f.chaine.length)} sources. Aucune ne compte comme une origine indépendante pour cette phrase précise.`
     : `Nous avons suivi ${nombre(f.chaine.length)} sources. ${n === 1 ? 'Une seule est vraiment indépendante' : `${nombre(n)} sont vraiment indépendantes`} des autres.`;
 ---
 
-<Base titre={typo(f.affirmation)} description={`D'où vient cette idée ? ${phrase}`} actif="/origines">
+<Base titre={typo(f.affirmation)} description={court?.a ?? `D'où vient cette idée ? ${phrase}`} actif="/origines">
   <article class="page fiche">
     <nav class="fil" aria-label="Fil d'Ariane"><ol><li><a href="/origines">{t.titre}</a></li></ol></nav>
     <header class="page-tete">
@@ -30,6 +39,8 @@ const phrase =
       <p class="petit">{t.avis}</p>
     </header>
 
+    {enBref && <EnBref id={f.id} genre="origine" secours={{ a: f.etabli, r: f.non_etabli }} tableaux={tableaux} />}
+    <Detail>
     <section class="etabli" aria-label="Ce qui est établi, ce qui ne l'est pas">
       <div>
         <h2>{t.etabli}</h2>
@@ -40,6 +51,8 @@ const phrase =
         <p><Riche texte={f.non_etabli} sauf={f.id} /></p>
       </div>
     </section>
+
+    {!enBref && <Tableau t={tableaux[0]} />}
 
     <section class="section">
       <h2>{t.schema}</h2>
@@ -78,6 +91,8 @@ const phrase =
       </ol>
     </section>
 
+    {!enBref && <Tableau t={tableaux[1]} inverse />}
+
     {
       f.explications.length > 0 && (
         <section class="section">
@@ -95,6 +110,8 @@ const phrase =
       )
     }
 
+    </Detail>
+
     {
       lies.length > 0 && (
         <section class="section pas-imprimer">
@@ -111,8 +128,8 @@ const phrase =
           <ul class="liste-nue entendu">
             {f.entendu.map((e) => (
               <li>
-                <a href={lienSur(e.url)} rel="noopener noreferrer external">{typo(e.titre)}</a>
-                <span class="petit chiffres">à {e.minute}</span>
+                <a href={lienSur(e.url)} rel="noopener noreferrer external" data-brut>{typo(e.titre)}</a>
+                <span class="petit chiffres">{enBref ? e.minute : `à ${e.minute}`}</span>
               </li>
             ))}
           </ul>

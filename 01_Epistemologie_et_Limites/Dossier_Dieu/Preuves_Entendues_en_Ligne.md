@@ -5,7 +5,7 @@ statut_epistemique: "debattu"
 auteur_initial: "claude"
 verifie_par: "codex"
 confiance: "moyenne"
-derniere_maj: "2026-12-29"
+derniere_maj: "2026-12-31"
 tags: [recherche, dieu, dossier, pour]
 ---
 
@@ -16,11 +16,11 @@ tags: [recherche, dieu, dossier, pour]
 | Réf. | Argument | Verdict |
 | :--- | :--- | :--- |
 | P-051 | L’univers s’use, il ne peut donc pas exister depuis toujours | Affaibli |
-| P-052 | On ne peut pas traverser un passé infini, instant après instant | Affaibli |
+| P-052 | On ne peut pas traverser un passé infini, instant après instant | Réfuté (version 2) |
 | P-053 | L’idée d’infini ne peut venir que d’un être infini (Descartes) | Affaibli (version 2) |
 | P-054 | « Je suis celui qui suis » : le nom donné à Moïse serait déjà l’être nécessaire | Affaibli |
 | P-055 | Les visions désigneraient un seul camp : Jésus et Marie, jamais Mahomet ni Bouddha | Affaibli |
-| P-056 | Celui qui dit « je suis la vérité » dit vrai ou il est fou | Affaibli |
+| P-056 | Celui qui dit « je suis la vérité » dit vrai ou il est fou | Affaibli (version 2) |
 | P-057 | Au Sinaï, tout un peuple a vu : on ne peut pas inventer une mémoire nationale | Affaibli |
 | P-058 | La science change sans cesse, elle ne peut donc pas juger la foi | Affaibli |
 | P-059 | Deux niveaux de réalité : l’absolu, et le Dieu que l’on prie | Tient (version 2) |
@@ -45,7 +45,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-052 On ne peut pas traverser un passé infini, instant après instant
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** L’impossibilité d’un passé sans commencement, à cause de la traversée pas à pas, et non des paradoxes sur la taille de l’infini
 - **L'argument** (Jean Philopon, puis al-Kindi (IXe siècle) ; de nos jours William Lane Craig (depuis 1979)) : Le passé s’est formé pas à pas : une seconde, puis une autre, puis une autre. Or une suite formée ainsi n’est jamais une infinité achevée, car on peut toujours ajouter un pas. Si le passé était infini, une infinité de secondes aurait pourtant fini de s’écouler pour que le présent arrive. Imaginons quelqu’un qui compte à rebours depuis toujours et finit aujourd’hui : pourquoi pas hier, ou l’an dernier ? Il avait déjà eu un temps infini. Le passé est donc fini. L’argument ne dit pas que l’infini est absurde partout, seulement qu’on ne peut pas l’achever pas à pas.
@@ -56,6 +56,21 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** L’impossibilité d’atteindre l’infini en ajoutant des secondes à partir d’un début ne s’applique pas à une suite sans premier instant. Chaque date passée reste à distance finie du présent, et le choix du jour où finit le compte ne crée aucune contradiction.
 - **Entendu dans :** [V-02 à 1:41](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=101s)
 - **Sources :** S-2751, S-2750, S-2109, S-499, S-2752, S-500, S-025
+
+### P-052, version 2 (lot R-13)
+
+**Verdict en vigueur :** Réfuté (Claude : réfuté ; Codex : réfuté). Il change.
+
+- **Résumé de la tentative :** L'argument garde son texte. L'attaque donne un contre-modèle simple à la phrase centrale. La défense l'admet et garde l'énigme du compte à rebours, qui relève d'un autre principe.
+- **Élément neuf :** Un contre-exemple exact à la phrase « car on peut toujours ajouter un pas » : les nombres …, -3, -2, -1, 0. Et la cohérence de tous les comptes décalés est vérifiée en Lean (Passe_Infini.lean) : la logique seule n'exclut rien.
+- **Critique, version 2 :** La preuve tient en une phrase : une suite faite pas à pas n'est jamais une infinité achevée, « car on peut toujours ajouter un pas ». Or ce « car » ne marche pas. Prenons les nombres …, -3, -2, -1, 0. Chacun suit le précédent, on peut encore ajouter 1, et la suite est déjà infinie. Pouvoir ajouter un pas montre qu'elle n'a pas de fin, pas qu'elle est finie. La phrase n'est vraie que d'une suite qui a un premier pas, et c'est justement ce qu'il fallait prouver. Wes Morriston fait la même remarque contre William Craig. L'énigme du compte à rebours demande pourquoi il finit aujourd'hui ; elle ne montre aucune contradiction. Cela ne dit pas que le passé est infini : d'autres arguments peuvent soutenir un commencement.
+- **Réplique, version 2 :** Reconnaissons ce qui est perdu : on ne peut pas tirer une contradiction de « sans commencement ». Chaque jour passé est à une distance finie du nôtre. Mais l'énigme demeure. Quelqu'un compte à rebours depuis toujours et dit « zéro » aujourd'hui. Un autre, tout pareil, dirait « zéro » demain. Les deux histoires sont cohérentes, et aucun moment du passé n'explique la différence, car chaque étape renvoie à la précédente. Même Alex Malpass, qui critique l'argument, trouve assez étrange l'idée de finir un compte que l'on n'a jamais commencé. Celui qui pense que les faits de ce genre ont une raison a donc un motif de préférer un passé fini. Mais c'est alors ce principe qui parle, et non plus l'impossibilité de la traversée.
+- **Attaque tentée :** « On peut toujours ajouter un pas » ne prouve pas qu'une suite est finie : une suite infinie sans début reçoit elle aussi un pas de plus chaque jour. (type : logique, force : decisive)
+- **Défense tentée :** Une suite formée pas à pas depuis un départ n'est jamais infinie. Un passé sans départ échappe à cette règle, mais il laisse une énigme : un compte à rebours mené depuis toujours finit aujourd'hui, alors qu'un compte décalé d'un jour serait tout aussi cohérent. Rien dans son histoire ne dit pourquoi aujourd'hui. Si tout fait de ce genre a une explication, un passé formé ainsi, sans commencement, devient difficile à admettre.
+- **Faits contrôlés :** Morriston : de l'impossibilité de finir une infinité en partant d'un membre, il suit seulement qu'une série infinie ne peut pas être formée par une addition qui a un premier membre. [exact] ; Malpass admet qu'il y a quelque chose d'assez étrange à avoir toujours compté à rebours sans jamais avoir commencé ; il ajoute qu'invoquer ici le principe « on ne peut achever que ce qu'on a commencé » semble être une pétition de principe. [imprécis] ; Morriston répond que l'impossibilité ne vaut que pour une suite ajoutée à partir d'un premier membre, et demande pourquoi une suite sans premier membre ne pourrait pas être formée ainsi. [exact]
+- **Motif de Claude :** Pouvoir toujours ajouter un pas montre qu'une suite n'a pas de fin, pas qu'elle est finie : la preuve suppose un premier pas, donc ce qu'elle devait montrer. La réplique reconnaît qu'il n'y a pas de contradiction et se replie sur un autre principe, celui de raison.
+- **Motif de Codex :** La suite des entiers négatifs jusqu’à zéro est déjà infinie et on peut encore lui ajouter un terme. L’objection sur la date du dernier pas demande une explication sans montrer que la traversée est impossible.
+- **Sources ajoutées :** S-499, S-025
 
 ## P-053 L’idée d’infini ne peut venir que d’un être infini (Descartes)
 
@@ -115,7 +130,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-056 Celui qui dit « je suis la vérité » dit vrai ou il est fou
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** La divinité de Jésus, déduite de ce qu’il a dit de lui-même
 - **L'argument** (C. S. Lewis, Mere Christianity (1952) ; version retravaillée par le philosophe Stephen T. Davis (2006)) : Dans les Évangiles, Jésus pardonne des péchés commis contre d’autres, dit avoir toujours existé et annonce qu’il jugera le monde. En Jean 14, 6, il se dit « le chemin, la vérité et la vie ». Un simple homme qui parle ainsi n’est pas un grand sage. Ou bien il ment, et il est mauvais ; ou bien il se trompe à ce point, et il est fou ; ou bien il dit vrai. Or ni sa vie ni son enseignement ne font penser à un menteur ou à un fou. Le plus raisonnable est donc de le croire. On peut rejeter Jésus, mais pas le garder comme simple maître de morale.
@@ -126,6 +141,22 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** Le choix forcé oublie qu’un récit peut attribuer à Jésus une parole qu’il n’a pas prononcée. Même si la scène du pardon est authentique, elle ne garantit ni les paroles de Jean ni leur lecture littérale.
 - **Entendu dans :** [V-09 à 54:09](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3249s)
 - **Sources :** S-2759, S-2760, S-595, S-594, S-2230, S-2761
+
+### P-056, version 2 (lot R-14)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** L'argument compte maintenant les portes oubliées, l'erreur sincère et les paroles prêtées, et s'appuie sur Marc. La conclusion ne change pas. L'attaque montre que ces portes restent ouvertes.
+- **Élément neuf :** Marc 2, 6-8 et 14, 61-64 lus en grec : l'appui passe de Jean à Marc, plus ancien, et une erreur est corrigée (les scribes pensent au blasphème, ils ne crient pas). Et la version par comparaison des explications (Matthew Frise, 2013).
+- **Argument corrigé :** Dans les Évangiles, Jésus pardonne des péchés commis contre d’autres (Marc 2, 5-12), annonce qu’on le verra siéger à la droite de Dieu et venir avec les nuées (Marc 14, 62), et dit avoir toujours existé (Jean 8, 58). En Jean 14, 6, il se dit « le chemin, la vérité et la vie ». Comparons les explications : il ment, il est fou, il se trompe sincèrement, on lui a prêté ces paroles, ou il dit vrai. Ni sa vie ni son enseignement ne font penser à un menteur ou à un fou. Se croire par erreur juge du monde s’accorde mal avec un esprit équilibré. Et cette autorité apparaît déjà en Marc, pas seulement en Jean. Le plus raisonnable est donc de le croire. On peut rejeter Jésus, mais pas le garder comme simple maître de morale.
+- **Critique, version 2 :** Fermer les cinq portes demande des preuves pour chacune. L'argument passe de « dans les Évangiles, Jésus dit » à « Jésus a dit » : la plupart des historiens ne tiennent pas les discours de Jean pour ses paroles exactes. Marc est plus ancien, mais plus discret. Jésus dit : « tes péchés sont pardonnés », puis que le Fils de l'homme a autorité pour pardonner. C'est une forte revendication d'autorité reçue de Dieu, pas la phrase « je suis Dieu ». Quant à l'erreur sincère, l'histoire connaît des hommes estimés et cohérents qui se sont crus choisis pour un rôle unique à la fin des temps. Se tromper là-dessus n'est pas forcément être fou. Et un homme peut se tromper sur lui-même et dire des choses justes sur l'amour du prochain. Le choix reste ouvert.
+- **Réplique, version 2 :** L'objection la plus forte est la parole prêtée. Mais elle ne peut pas viser Jean seul : dans Marc, généralement tenu pour le plus ancien Évangile, Jésus pardonne des péchés, et des scribes pensent aussitôt au blasphème, car « qui peut pardonner, sinon Dieu seul ? ». Devant le grand prêtre, il annonce qu'il siégera à la droite de Dieu, et il est condamné pour cela. Reste l'erreur sincère. On peut se tromper de bonne foi sur beaucoup de choses. Croire à tort que l'on viendra juger le monde bouleverserait en général tout le jugement d'un homme, ce que ses paroles ne montrent pas. Le philosophe Stephen Davis a publié en 2004 une réponse à cette objection.
+- **Attaque tentée :** La liste « menteur, fou ou vrai » n'est complète que si Jésus a bien dit ces phrases dans ce sens, et si une erreur aussi grande est forcément une folie ; l'argument suppose les deux sans les montrer. (type : logique, force : decisive)
+- **Défense tentée :** Sans l'Évangile de Jean, Marc suffit à poser le problème. Jésus y pardonne les péchés d'un homme (2, 5-10), puis répond au grand prêtre « Je le suis » et annonce qu'on le verra siéger à la droite de la Puissance et venir avec les nuées (14, 62). On le juge blasphémateur. Se tromper à ce point sur soi n'est pas une erreur ordinaire. Or il paraît lucide et bon : le croire est raisonnable.
+- **Faits contrôlés :** Matthew Frise critique l'argument par élimination de Stephen Davis et esquisse à la place un argument par la meilleure explication. [exact] ; En Marc 14, 62, Jésus répond « Je le suis » à la question sur le Christ, Fils du Béni, puis annonce le Fils de l'homme assis à la droite de la Puissance et venant avec les nuées. Le grand prêtre parle de blasphème (14, 64). Ici « Egō eimi » répond à une question ; ce n'est pas à lui seul le nom divin. [exact] ; En Marc 2, 6-8, ce sont des scribes qui se demandent en eux-mêmes qui peut pardonner les péchés sinon Dieu seul ; ils ne crient pas. [exact]
+- **Motif de Claude :** Deux explications restent possibles : des paroles arrangées par les Évangiles et une erreur sincère, donc « il dit vrai » n'est pas obtenu par élimination. Marc appuie tout de même une forte revendication d'autorité, qui gêne l'image du simple maître de morale.
+- **Motif de Codex :** Dans Marc, le pouvoir de pardonner peut être compris comme une autorité reçue de Dieu. Même si les paroles sont authentiques, l’équilibre apparent de Jésus ne suffit pas à exclure une erreur sincère sur sa mission.
+- **Sources ajoutées :** S-3224, S-3225, S-3226
 
 ## P-057 Au Sinaï, tout un peuple a vu : on ne peut pas inventer une mémoire nationale
 

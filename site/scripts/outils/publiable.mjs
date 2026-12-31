@@ -23,6 +23,7 @@ export const EXPRESSIONS_ORDINAIRES = [
   'dans leur vie et dans leur mort', // L-044, traduction mot à mot
   'entre leurs mains et derrière eux', // L-037 : ce que la traduction bloquée a justement remplacé
   'dans chaque communauté un messager', // IS-03, traduction mot à mot
+  'il est éternel', // O-213, trois mots de notre propre texte sur le Veda, sans rapport avec la traduction bloquée
 ];
 
 /** Tous les endroits marqués « non », à n'importe quelle profondeur du fichier. */

@@ -1,0 +1,470 @@
+[
+ {
+  "id": "O-155",
+  "resume": "L'attaque montre que « de trop » ne dit pas s'il faut nier Dieu ou se taire. La défense fournit le pas manquant : une affirmation plus chargée part avec moins de chances.",
+  "argument": "Entre deux explications qui rendent compte des mêmes faits, on garde celle qui affirme le moins de choses. C'est le « rasoir d'Ockham ». Dire que le monde physique est premier est une hypothèse courte. Dire qu'un esprit tout-puissant, qui sait tout et parfaitement bon l'a voulu en affirme bien plus, et une affirmation plus chargée a plus de façons d'être fausse. Or les faits connus ne la favorisent pas nettement. Dieu est donc de trop.",
+  "neuf": "Les deux rasoirs séparés par Elliott Sober (nier, ou suspendre son jugement), et l'argument des faibles probabilités de départ de Paul Draper, qui relie « de trop » à « improbable ».",
+  "reponse": "Il y a deux rasoirs, pas un seul. Le philosophe Elliott Sober les sépare : quand les indices ne départagent pas « X existe » et « X n'existe pas », l'un dit de nier X, l'autre de suspendre son jugement. Pour aller jusqu'à « improbable », l'argument compte les affirmations contenues dans l'idée de Dieu. Mais ce compte est discuté. Richard Swinburne soutient que Dieu est l'hypothèse la plus simple : une seule personne, et des pouvoirs sans limite, donc sans chiffre à expliquer. Un univers premier, avec ses lois et ses quantités précises, n'est pas une hypothèse courte non plus. Enfin, « les faits connus ne la favorisent pas nettement » est justement ce qui est en débat : l'argument suppose ce point, il ne l'établit pas.",
+  "replique": "Comparons deux idées de même taille : « la matière est première » et « l'esprit est premier ». Le Dieu classique est une version très précise de la seconde : un seul esprit, tout-puissant, qui sait tout, parfaitement bon. Une affirmation précise a plus de façons d'être fausse qu'une affirmation vague. Elle part donc avec un handicap, et si les indices se compensent, elle reste improbable, pas seulement non prouvée. Dire « sans limite, donc simple » ne supprime pas ce qui est affirmé en plus : la bonté parfaite n'est pas contenue dans la puissance. Le croyant peut combler ce retard en montrant que le monde s'explique mieux par ce Dieu précis que par toute autre source. C'est à lui de le faire. Que les indices se compensent reste, il est vrai, à examiner cas par cas.",
+  "attaque": "L'argument suppose l'égalité des deux explications, qui est justement en débat, et « de trop » ne dit pas si Dieu n'existe pas ou si l'on doit seulement se taire. (type : logique, force : forte)",
+  "defense": "Entre deux explications, on garde la moins chargée si elle rend compte des mêmes faits. « Le monde physique est premier » est une hypothèse courte. « Un esprit tout-puissant, qui sait tout et parfaitement bon est premier » en dit beaucoup plus, donc a plus de façons d'être faux. Si les faits ne la favorisent pas nettement, elle n'est pas seulement inutile : elle est improbable.",
+  "limite": "Que les indices se compensent n'est pas établi : c'est la prémisse discutée. Swinburne soutient aussi que la simplicité ne se réduit pas au peu de contenu. L'argument vise le Dieu tout-puissant et parfaitement bon, pas toute cause première.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Sober formule deux rasoirs, celui du déni et celui du silence, qui donnent des conseils incompatibles quand les indices ne départagent pas l'existence et l'inexistence d'une chose.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Sober distingue le rasoir du déni et le rasoir du silence ; Velasco note qu'ils donnent des recommandations incompatibles quand les indices ne départagent pas l'existence et l'inexistence.",
+    "url": "https://mail.joelvelasco.net/Papers/velasco_mind_review_sober.pdf"
+   },
+   {
+    "fait": "Draper expose un argument selon lequel, si les indices sont ambigus ou absents, il s'ensuit que le théisme est très probablement faux, car sa probabilité de départ est très basse.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Draper expose un argument selon lequel, si les indices sont ambigus ou absents, il s'ensuit que le théisme est très probablement faux, car sa probabilité de départ est très basse.",
+    "url": "https://plato.stanford.edu/entries/atheism-agnosticism/"
+   },
+   {
+    "fait": "Draper présente le théisme classique comme une version très précise de l'idée que l'esprit est premier, donc bien moins probable au départ que cette idée générale.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Draper présente le théisme classique comme une version très précise de l'idée que l'esprit est premier, donc bien moins probable au départ que cette idée générale.",
+    "url": "https://plato.stanford.edu/entries/atheism-agnosticism/"
+   }
+  ],
+  "sources": [
+   "S-3205",
+   "S-026"
+  ]
+ },
+ {
+  "id": "O-167",
+  "resume": "L'argument cite maintenant la règle, et non seulement les fautes. L'attaque demande ce que « guidée » promet au juste ; la défense répond que la règle elle-même était mauvaise.",
+  "argument": "Pendant des siècles, des chrétiens ont tué et torturé en disant obéir à Dieu. Ce n'étaient pas des dérapages isolés. En 1252, le pape Innocent IV ordonne aux dirigeants de contraindre les hérétiques à avouer. En 1520, Léon X condamne la thèse selon laquelle les brûler est contraire à l'Esprit. L'Église catholique reconnaît aujourd'hui que ces pratiques violaient les droits de la personne. Une Église guidée par un Dieu d'amour ne devrait pas produire cela.",
+  "neuf": "La loi 25 de la bulle Ad extirpanda (1252), qui ordonne la contrainte, et deux textes de l'Église sur elle-même : le Catéchisme, n° 2298, et Vatican II, Dignitatis humanae, n° 12.",
+  "reponse": "L'argument dit qu'une Église guidée par Dieu « ne devrait pas produire cela », sans dire ce que « guidée » promet. Si le mot promet des chefs toujours bons, l'histoire le dément. Mais l'Église catholique ne promet pas cela. En 1965, le concile Vatican II reconnaît des façons d'agir contraires à l'Évangile, tout en disant que sa doctrine, « personne ne doit être forcé à croire », est restée ferme. Un croyant peut donc dire que le guide a été mal suivi, puis que l'Église s'est corrigée elle-même, ce qui est aussi un signe. Les deux bulles citées sont catholiques et ne valent pas pour toutes les Églises. L'argument pèse sur la confiance due à des chefs. Il ne montre pas que toute conduite divine est absente.",
+  "replique": "« Le guide était bon, on l'a mal suivi » vaut pour une faute privée. Ici, la règle elle-même est mauvaise. En 1252, un pape ordonne aux dirigeants de contraindre des prisonniers à avouer, « sans mutilation ni danger de mort », dit le latin. En 1520, un autre rejette la thèse que brûler les hérétiques est contre l'Esprit. Le Catéchisme admet aujourd'hui que ces pratiques cruelles n'étaient pas conformes aux droits de la personne. Dire que ce n'était pas un enseignement infaillible protège une définition technique. Le fidèle de l'époque, lui, recevait bien un ordre faux de l'autorité chargée de le guider. Une aide divine qui laisse passer cela pendant des siècles ne se distingue plus, sur ce point, d'une absence d'aide.",
+  "attaque": "Pas d'erreur décisive : les faits sont exacts. Le point faible est une prémisse non défendue, à savoir ce qu'une Église « guidée » devrait éviter à coup sûr. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "En 1252, la bulle Ad extirpanda ordonne aux dirigeants de forcer les hérétiques à avouer et à dénoncer. En 1520, une autre bulle condamne la thèse qui juge les bûchers contraires à l'Esprit. Le Catéchisme actuel reconnaît que ces pratiques étaient contraires aux droits de la personne. L'erreur vient donc des actes officiels de ceux qui se disaient guidés, sur une question morale grave et pendant des siècles.",
+  "limite": "L'argument ne touche ni l'existence de Dieu, ni une Église qui n'annonce qu'une protection très étroite, limitée à ses définitions solennelles. Il ne vise pas de la même façon toutes les Églises : les deux bulles sont catholiques. Vatican II affirme que la doctrine contre la foi forcée n'a jamais changé.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Vatican II reconnaît des conduites peu conformes ou même opposées à l'Évangile, mais affirme que la doctrine contre la contrainte en matière de foi est toujours restée ferme.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Vatican II reconnaît des conduites peu conformes ou même opposées à l'Évangile, mais affirme que la doctrine contre la contrainte en matière de foi est toujours restée ferme.",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html"
+   },
+   {
+    "fait": "Le Catéchisme reconnaît que des pasteurs de l'Église ont adopté dans leurs propres tribunaux les règles du droit romain sur la torture.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Le Catéchisme reconnaît que des pasteurs de l'Église ont adopté dans leurs propres tribunaux les règles du droit romain sur la torture.",
+    "url": "https://www.scborromeo.org/ccc/p3s2c2a5.htm"
+   },
+   {
+    "fait": "La loi 25 de la bulle Ad extirpanda (1252) dit que le dirigeant doit forcer les hérétiques détenus à avouer leurs erreurs et à en accuser d'autres, sans les tuer ni leur briser bras ou jambes.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "La loi 25 d'Ad extirpanda (1252) ordonne au dirigeant de contraindre les hérétiques qu'il détient à avouer leurs erreurs et à en dénoncer d'autres, « sans mutilation ni danger de mort » (citra membri diminutionem et mortis periculum) ; « sans leur briser bras ou jambes » est la traduction anglaise, plus étroite que le latin.",
+    "url": "https://it.wikipedia.org/wiki/Ad_extirpanda"
+   },
+   {
+    "fait": "Le Catéchisme dit que des pasteurs de l'Église ont adopté dans leurs tribunaux les règles du droit romain sur la torture, et que ces pratiques cruelles n'étaient ni nécessaires ni conformes aux droits de la personne. Il ajoute que l'Église a toujours enseigné la clémence.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le Catéchisme (n° 2298) dit que des pasteurs de l'Église ont adopté dans leurs tribunaux les prescriptions du droit romain sur la torture, qu'il est devenu évident « dans les temps récents » que ces pratiques cruelles n'étaient ni nécessaires à l'ordre public ni conformes aux droits légitimes de la personne, et que l'Église a toujours enseigné la clémence et la miséricorde.",
+    "url": "https://www.vatican.va/archive/ENG0015/__P80.HTM"
+   }
+  ],
+  "sources": [
+   "S-3206",
+   "S-3207",
+   "S-3208",
+   "S-3209"
+  ]
+ },
+ {
+  "id": "O-187",
+  "resume": "L'exemple contesté (l'eau bouillie, déjà connue) disparaît. L'attaque montre que la Bible parle de mains rincées ; la défense retourne ce fait : le conseil était à portée de main.",
+  "argument": "Pendant presque toute l'histoire, environ un enfant sur deux est mort avant l'âge adulte, et beaucoup de femmes sont mortes en couches. Un Dieu qui sait tout savait comment les maladies se transmettent. Une phrase aurait aidé, sans aucune théorie : lavez-vous les mains avec soin avant d'aider une femme qui accouche. Le Lévitique règle l'impureté de l'accouchée et parle même de mains rincées, mais ne donne pas ce conseil. C'est ce qu'on attend d'auteurs qui savaient seulement ce que l'on savait à leur époque.",
+  "neuf": "Lévitique 15, 11 lu en hébreu parle déjà de mains rincées à l'eau, et le chapitre 12 traite de l'accouchée : le geste et la situation sont dans le même livre sans être réunis. L'exemple de l'eau bouillie est retiré.",
+  "reponse": "L'idée d'une main non rincée qui transmet quelque chose est dans le Lévitique (15, 11), même si la règle est rituelle et si des lecteurs juifs, comme Rachi, y voient un bain de tout le corps. Et « une phrase aurait aidé » reste à montrer. À Vienne, en 1847, Semmelweis n'a pas fait passer les mains sous l'eau : il exigeait une solution chlorée, et ses médecins venaient de la salle d'autopsie. Un simple rinçage, dans un village antique, aurait-il beaucoup changé ? On ne le sait pas. Un croyant peut aussi dire qu'un livre saint n'est pas un manuel de médecine : il parle du bien, de Dieu et du salut, et laisse aux hommes la recherche. S'il donnait un conseil, il faudrait demander pourquoi pas mille autres. Le silence sur les accouchements reste pourtant difficile à entendre pour celles qui en sont mortes.",
+  "replique": "Le sujet n'était pas écarté. Le Lévitique fixe des règles pour la femme qui vient d'accoucher (chapitre 12) et parle de mains rincées à l'eau (15, 11). Il a donc le geste et la situation, mais ne les réunit jamais. C'est naturel si l'auteur pense à la pureté rituelle ; c'est surprenant s'il sait ce qui tue les mères. Semmelweis a été rejeté parce qu'il n'était qu'un médecin contre d'autres. Une règle tenue pour divine a une autre force : des peuples entiers ont suivi des siècles durant des règles alimentaires sans explication. Dieu peut avoir une raison de se taire, mais ce silence correspond mieux à ce que des auteurs humains savaient. Que ce livre ne soit pas un manuel ne règle rien : il entre déjà dans ces détails.",
+  "attaque": "L'exemple de l'eau bouillie est mal choisi, et « ne disent pas cela » est trop large : le Lévitique lie déjà les mains rincées à la transmission d'une impureté par le toucher. (type : fait, force : moyenne)",
+  "defense": "Le Lévitique connaît le geste : il parle de mains rincées à l'eau, mais pour une impureté rituelle. Le même livre légifère sur l'accouchée, sans demander à celui qui l'aide de se laver les mains. À Vienne, en 1847, un lavage au chlore fait passer les morts de 18,3 % en avril à 2,2 % en juin. Une phrase était donc à portée du texte, sur un sujet qu'il traite déjà.",
+  "limite": "C'est un indice, pas une preuve, et il ne vise qu'un Dieu auteur d'un livre saint. Les chiffres de Vienne concernent un hôpital où les médecins venaient de la salle d'autopsie, avec du chlore : on ne peut pas les étendre à tous les accouchements anciens. Je n'ai vérifié que le Lévitique, pas tous les livres saints.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le Lévitique prévoit le cas où un homme atteint d'un écoulement touche quelqu'un sans avoir rincé ses mains dans l'eau (hébreu : veyadav lo shataf bamayim).",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Lévitique 15, 11 (we-yadav lo shataf ba-mayim, verbe shataf : rincer, laver à grande eau) prévoit qu'une personne touchée par l'homme atteint d'un écoulement, sans qu'il se soit rincé les mains, devient impure jusqu'au soir. La lecture rabbinique (Sifra, Rachi) y voit toutefois l'immersion de tout le corps de cet homme, pas un simple lavage des mains.",
+    "url": "https://www.sefaria.org/api/texts/Leviticus.15?context=0"
+   },
+   {
+    "fait": "Lévitique 15, 11 parle de celui qui a un écoulement et touche quelqu'un sans s'être rincé les mains à l'eau ; la conséquence est une impureté jusqu'au soir.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Lévitique 15, 11 parle de celui qui a un écoulement et touche quelqu'un sans s'être rincé les mains à l'eau ; la personne touchée doit laver ses vêtements, se baigner et reste impure jusqu'au soir (Rachi comprend « rincer les mains » comme l'immersion du corps entier).",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus%2015%3A11-13&version=WEB"
+   },
+   {
+    "fait": "À la première clinique de Vienne, la mortalité est de 18,3 % en avril 1847 (57 sur 312) et de 2,2 % en juin (6 sur 268), après la règle de lavage de la mi-mai. Elle avait déjà été basse, de 1,9 à 3,6 %, de janvier à mars, quand les visites à la morgue étaient rares.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "À la première clinique de Vienne, la mortalité est de 18,3 % en avril 1847 (57 sur 312) et de 2,2 % en juin (6 sur 268), après la règle de lavage de la mi-mai. Elle avait déjà été basse, de 1,9 à 3,6 %, de janvier à mars, quand les visites à la morgue étaient rares.",
+    "url": "https://en.wikipedia.org/wiki/Historical_mortality_rates_of_puerperal_fever"
+   }
+  ],
+  "sources": [
+   "S-3210",
+   "S-3211",
+   "S-3212"
+  ]
+ },
+ {
+  "id": "O-011",
+  "resume": "L'aide discrète n'est plus une simple idée, elle a un modèle réel. L'attaque répond par Peter van Inwagen : chaque malheur était évitable, sans que tous le soient.",
+  "argument": "Le séisme de Lisbonne en 1755 a tué des dizaines de milliers de personnes, le tsunami de 2004 environ 228 000. Personne ne les a voulus : la liberté humaine ne suffit donc pas à les expliquer. Certaines failles glissent pourtant lentement, sans secousse. Un Dieu tout-puissant pouvait faire céder ainsi la faille de 2004 sans que personne ne le remarque. Il ne l'a pas fait.",
+  "neuf": "Un fait de géologie : des failles glissent lentement, sans secousse ressentie, avec l'énergie d'un séisme de magnitude 6 à 7. L'intervention discrète existe déjà dans la nature.",
+  "reponse": "La meilleure critique vient du philosophe Peter van Inwagen. Il accorde que Dieu pouvait empêcher tel ou tel malheur précis. Mais il se peut, dit-il, qu'un grand bien demande qu'une certaine quantité de maux reste dans le monde. Dans ce cas, chaque catastrophe prise seule était évitable, sans que toutes le soient. Montrer que Dieu pouvait arrêter le tsunami de 2004 ne suffit donc pas à montrer qu'il devait le faire. Un monde aux lois stables, où l'on apprend à prévoir et à s'entraider, demande peut-être des dangers réels. On ne sait pas non plus combien de catastrophes ont déjà été évitées sans qu'on le remarque. La raison précise reste inconnue ; le croyant l'admet, et dit que ne pas la voir ne prouve pas qu'il n'y en a pas.",
+  "replique": "Empêcher ce tsunami ne demandait pas un monde différent. La nature connaît déjà des glissements lents, sans secousse, équivalents à un fort séisme. Personne n'aurait vu la différence : les lois resteraient fiables à nos yeux et nos choix resteraient libres. Il est vrai qu'on ne sait pas dire combien de catastrophes il faudrait éviter. Mais ne pas connaître la limite exacte n'oblige pas à approuver chaque cas : un secouriste qui ne peut pas tout faire n'est pas excusé de n'avoir rien fait. Un tout-puissant, lui, ne manque ni de temps ni de moyens. Quant à la raison cachée, elle est possible, mais elle excuserait n'importe quel bilan. Ce mal pèse donc bien contre un Dieu tout-puissant et bon.",
+  "attaque": "Pas d'erreur décisive : il manque seulement une prémisse, qu'aucune raison d'ensemble ne justifie de laisser arriver certains de ces maux. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Certaines failles glissent déjà en silence : en 1999, au large du Canada, une zone de 50 km sur 300 a glissé de 2 cm environ, l'équivalent d'un séisme de magnitude 6,7, sans secousse. Un glissement doux est donc compatible avec les lois actuelles. Un Dieu tout-puissant pouvait relâcher ainsi la faille de 2004, sans que personne le remarque et sans rien changer à la liberté.",
+  "limite": "L'argument rend ce Dieu moins probable, il ne l'exclut pas. Le glissement lent de 1999 s'est produit plus bas que la zone dangereuse et a ajouté de la tension à celle-ci : il montre que le phénomène existe, pas qu'il remplace naturellement les grands séismes. Il faudrait une intervention.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Des glissements lents de failles durent des jours ou des semaines, passent inaperçus du public et peuvent libérer l'énergie d'un séisme de magnitude 6.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Des glissements lents de failles durent des jours ou des semaines, passent inaperçus du public et peuvent libérer l'énergie d'un séisme de magnitude 6.",
+    "url": "https://faculty.washington.edu/dasc/site/research:slowslip"
+   },
+   {
+    "fait": "Van Inwagen propose que Dieu pouvait empêcher un mal précis, mais que le monde devait contenir une certaine quantité de maux horribles pour un plus grand bien.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Van Inwagen propose, comme récit plausible (une « défense »), que Dieu pouvait empêcher un mal précis mais aurait alors dû en permettre un autre, parce qu'une certaine quantité de maux horribles est nécessaire à un plus grand bien.",
+    "url": "https://plato.stanford.edu/entries/evil/"
+   },
+   {
+    "fait": "En 1999, dans la zone de Cascadia, un glissement d'environ 2 cm sur 50 km par 300 km, équivalent à un séisme de magnitude 6,7, s'est produit sans sismicité associée, plus bas que la zone sismogène. Les auteurs disent que ces glissements chargent la zone des grands séismes.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "En 1999, dans la zone de Cascadia, un glissement d'environ 2 cm sur 50 km par 300 km, équivalent à un séisme de magnitude 6,7, s'est produit sans sismicité associée, plus bas que la zone sismogène. Les auteurs disent que ces glissements chargent la zone des grands séismes.",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11313500&rettype=abstract&retmode=text"
+   }
+  ],
+  "sources": [
+   "S-3213",
+   "S-160",
+   "S-3214"
+  ]
+ },
+ {
+  "id": "O-051",
+  "resume": "L'argument garde son texte. L'attaque sépare « pouvoir créer la pierre » et « l'avoir créée ». La défense admet que seule la définition naïve tombe.",
+  "neuf": "Un second cas, absent des textes : un être qui pourrait cesser d'être tout-puissant peut créer la pierre sans contradiction. Et la limite du côté de la défense : même la définition par les situations possibles doit être retouchée.",
+  "reponse": "L'argument oublie une différence simple : pouvoir faire une chose n'est pas l'avoir faite. Il y a deux cas. Premier cas : l'être tout-puissant pourrait cesser de l'être. Il peut alors créer la pierre, puis perdre son pouvoir et ne plus la soulever. Tant qu'il ne le fait pas, rien ne lui échappe, et à aucun moment il n'est à la fois tout-puissant et trop faible. Second cas : il est tout-puissant par nature. Alors « une pierre que cet être ne peut pas soulever » décrit une situation impossible, et ne pas la produire n'est pas un manque. Le maçon, lui, produit une autre situation : une pierre trop lourde pour un maçon. Dieu peut produire celle-là aussi. Le paradoxe élimine une définition naïve, « faire tout ce qu'une phrase peut dire », pas l'idée de toute-puissance.",
+  "replique": "L'argument ne demande pas un cercle carré. « Fabriquer une chose qu'on ne peut pas soulever » est une action réelle, que des êtres limités accomplissent. Le mot « tout-puissant », pris comme « capable de toute action possible », se heurte donc à un vrai mur. On s'en sort en changeant de définition : non plus « toute action », mais « toute situation possible pour lui ». Cette correction a un prix : même la formule « produire toute situation qui n'est pas contradictoire » doit encore être retouchée, car personne ne peut produire un fait passé. Le paradoxe a donc une vraie force : il oblige à préciser une idée que beaucoup croient claire.",
+  "attaque": "L'argument passe de « il peut créer cette pierre » à « il y a une chose qu'il ne peut pas soulever », et tire de là une contradiction qui ne touche pas toutes les définitions de la toute-puissance. (type : logique, force : decisive)",
+  "defense": "Prenons « tout-puissant » au sens courant : capable de faire toute action possible, toujours et par nature. Fabriquer un objet qu'on ne peut pas soulever est une action possible, un maçon le fait. L'être tout-puissant doit pouvoir la faire ; mais s'il la fait, une autre action possible lui échappe aussitôt : soulever cet objet. Cette toute-puissance se contredit.",
+  "limite": "Je ne peux pas sauver la conclusion générale. La toute-puissance comprise comme le plus grand pouvoir possible échappe au paradoxe, et la situation demandée est impossible pour un être tout-puissant par nature. De plus, l'argument ne marche que si cette puissance est nécessaire et permanente.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Pour un être qui n'est pas tout-puissant par nature, les deux situations sont réalisables à des moments différents : il soulève la pierre, puis perd sa toute-puissance.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Pour un être tout-puissant mais non par nature (par accident), les deux situations sont réalisables à des moments différents : il crée et déplace la pierre tant qu'il est tout-puissant, puis renonce à la toute-puissance et ne peut plus la déplacer.",
+    "url": "https://plato.stanford.edu/entries/omnipotence/"
+   },
+   {
+    "fait": "Pour un être tout-puissant par nature, une pierre qu'il ne peut pas déplacer est une situation impossible, qu'il n'a pas à pouvoir produire.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Pour un être tout-puissant par nature, une pierre qu'il ne peut pas déplacer est une situation impossible, qu'il n'a pas à pouvoir produire.",
+    "url": "https://plato.stanford.edu/entries/omnipotence/"
+   },
+   {
+    "fait": "L'Internet Encyclopedia of Philosophy dit que le paradoxe de la pierre est le plus efficace contre les définitions par les actions, car fabriquer une pierre qu'on ne peut pas soulever est une action possible.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "L'Internet Encyclopedia of Philosophy dit que le paradoxe de la pierre est le plus efficace contre les définitions par les actions, car fabriquer une pierre qu'on ne peut pas soulever est une action possible.",
+    "url": "https://iep.utm.edu/omnipote/"
+   },
+   {
+    "fait": "Hoffman et Rosenkrantz résolvent le paradoxe pour un être tout-puissant par nature, mais jugent insuffisante l'analyse simple par le pouvoir de produire toute situation contingente.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Hoffman et Rosenkrantz proposent une solution pour l'être tout-puissant par nature et une autre pour l'être tout-puissant par accident, mais jugent insuffisante l'analyse simple par le pouvoir de produire toute situation contingente.",
+    "url": "https://plato.stanford.edu/entries/omnipotence/"
+   }
+  ],
+  "sources": [
+   "S-210",
+   "S-222"
+  ]
+ },
+ {
+  "id": "O-056",
+  "resume": "L'argument reçoit la prémisse qui lui manquait (le passé est fixé), sans changer de conclusion. L'attaque montre le mot « nécessairement » déplacé ; la défense demande quand ce Dieu a choisi.",
+  "argument": "Un Dieu qui sait tout connaît d'avance ses propres actes. Ce savoir est déjà là avant qu'il agisse, il ne peut pas être faux, et le passé ne peut plus changer. Dieu ne peut donc ni changer d'avis ni faire autre chose que ce qu'il sait déjà. Il n'y a jamais eu de moment où la question était ouverte pour lui. Or choisir librement, c'est trancher entre des options encore ouvertes. Soit il ne sait pas tout, soit il ne choisit pas librement.",
+  "neuf": "Le pas de logique exact, la place du mot « nécessairement », et la prémisse qui manquait : un savoir passé, fixé, qui ne peut plus changer.",
+  "reponse": "Comparons deux phrases. « Forcément, si Dieu sait qu'il fera A, il fera A » : c'est vrai. « Si Dieu sait qu'il fera A, il fera A forcément » : cela ne suit pas. De même, si je vous vois assis, vous êtes assis, mais vous n'êtes pas obligé de l'être. S'il avait choisi B, il aurait toujours su B : c'est la décision qui explique le savoir, pas l'inverse. L'argument ajoute que ce savoir est passé, donc fixé. Mais cela suppose que Dieu vit dans le temps comme nous. Beaucoup de croyants le nient : pour eux, il n'y a pas d'« avant » de sa décision. Et une décision éternelle peut être libre si rien d'extérieur ne la cause. Il manque la preuve que choisir demande un moment d'ignorance : nous hésitons parce que nous ne savons pas, pas parce que nous sommes libres.",
+  "replique": "Dire « s'il avait choisi B, il aurait su B » répond à la question de la contrainte, pas à celle du choix. Demandons plutôt : quand ce Dieu a-t-il choisi ? S'il a toujours su ce qu'il ferait, il n'y a jamais eu d'instant où la question était ouverte. Le savoir devrait découler de la décision ; or il est là avant tout moment où elle pourrait être prise. Des croyants jugent le problème sérieux : Richard Swinburne l'admet, et répond que Dieu limite lui-même son savoir pour rester libre. Cette réponse abandonne le Dieu visé, celui qui connaît tout l'avenir. Reste un Dieu hors du temps, qui échappe à l'argument ; mais sa liberté doit alors être expliquée autrement, sans délibération ni avant ni après. La contradiction n'est pas démontrée pour lui ; elle l'est presque pour un Dieu qui vivrait dans le temps.",
+  "attaque": "L'argument déplace le mot « nécessairement » : il est nécessaire que, si Dieu sait qu'il fera A, il fasse A ; cela ne rend pas A nécessaire. (type : logique, force : forte)",
+  "defense": "Supposons un Dieu dans le temps, qui n'a jamais ignoré ce qu'il ferait. Avant chacun de ses choix, il sait déjà, sans erreur possible, ce qu'il fera. Rien ne reste donc à décider : il n'y a aucun moment où plusieurs options lui sont ouvertes. Or choisir librement, c'est trancher entre des options encore ouvertes. Un tel Dieu exécute, il ne choisit pas.",
+  "limite": "La contradiction n'est pas démontrée. Elle suppose que choisir librement exige un moment d'ignorance, ce qu'on peut nier : une décision éternelle peut être libre si rien ne la cause de l'extérieur. L'argument n'atteint pas un Dieu hors du temps. « Il ne peut pas tout » ne tient pas non plus : agir contre son savoir infaillible est contradictoire.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La question de savoir si la prescience de Dieu menace sa propre liberté reste discutée ; Swinburne accepte le conflit et limite le savoir de Dieu.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "La question de savoir si la prescience de Dieu menace sa propre liberté a été étonnamment peu discutée ; Swinburne (1977) accepte le conflit et soutient que Dieu limite volontairement son savoir.",
+    "url": "https://plato.stanford.edu/entries/divine-freedom/"
+   },
+   {
+    "fait": "Swinburne accepte que la connaissance de l'avenir entre en conflit avec la liberté de Dieu, et soutient que Dieu limite volontairement son savoir pour préserver sa liberté.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Swinburne (1977) accepte que la prescience entre en conflit avec la liberté de Dieu et soutient que Dieu limite volontairement son savoir pour la préserver, tout en pouvant connaître ce qui est déterminé par le passé et les lois de la nature.",
+    "url": "https://plato.stanford.edu/entries/divine-freedom/"
+   }
+  ],
+  "sources": [
+   "S-213"
+  ]
+ },
+ {
+  "id": "O-057",
+  "resume": "L'argument garde son texte. L'attaque montre que savoir chaque vérité ne demande pas d'ensemble. La défense garde une question sur l'expression « toutes les vérités », qui ne vise pas Dieu en particulier.",
+  "neuf": "Un contre-exemple exact : on sait que tout ensemble est égal à lui-même, alors qu'il n'existe pas d'ensemble de tous les ensembles. Et, du côté de la défense, le paradoxe de Russell et Myhill, qui touche toute théorie parlant de « toutes les vérités ».",
+  "reponse": "Le début est juste : il n'existe pas d'ensemble de toutes les vérités. L'erreur est à la fin, quand l'argument dit qu'un être omniscient « connaîtrait exactement cet ensemble ». La définition courante ne parle d'aucun ensemble : pour chaque proposition, si elle est vraie, cet être la sait. Un exemple montre la différence. Les mathématiciens savent que tout ensemble est égal à lui-même. Pourtant, il n'existe pas d'ensemble de tous les ensembles. On peut donc dire quelque chose de chaque objet sans pouvoir les réunir. Si l'argument interdisait cela, il interdirait aussi sa propre conclusion, qui parle de tous les ensembles possibles. Patrick Grim propose une version sans ensemble, mais ce n'est pas celle-ci, et elle doit à son tour expliquer comment elle parle de toutes les vérités.",
+  "replique": "La réponse de Plantinga écarte le mot « ensemble », mais pas toute la difficulté. Bertrand Russell avait trouvé dès 1902 un problème proche : à chaque groupe d'affirmations correspond l'affirmation « toutes celles de ce groupe sont vraies ». On arrive à une contradiction que sa première solution, celle qui bloquait les paradoxes d'ensembles, n'arrête pas. Il faut donc renoncer à quelque chose de naturel : par exemple à l'idée que deux affirmations qui parlent de choses différentes sont toujours différentes. Celui qui dit « Dieu connaît toutes les vérités » doit préciser ce qu'il abandonne. Tant qu'il ne le fait pas, son idée n'est pas réfutée, mais elle n'est pas claire non plus.",
+  "attaque": "Le dernier pas est faux : connaître chaque vérité n'oblige pas à connaître un ensemble qui les contient toutes. (type : logique, force : decisive)",
+  "defense": "Laissons de côté les ensembles. À chaque groupe de vérités répond une vérité qui porte sur lui, et à deux groupes différents répondent deux vérités différentes. Demandons alors ce qu'il en est de « toutes les vérités » : le raisonnement de Cantor recommence et mène à une contradiction. Parler de la totalité des vérités, et donc d'un esprit qui la connaît, n'a pas de sens stable.",
+  "limite": "Je ne peux pas sauver la conclusion « donc il n'existe pas ». Le paradoxe touche toute théorie qui parle de toutes les propositions, avec ou sans Dieu. On peut y voir la preuve qu'une hypothèse sur les propositions est fausse, comme le font plusieurs philosophes récents. Dire « Dieu connaît chaque vérité » reste alors possible. Le lien exact avec la version de Grim n'a pas été vérifié dans son texte.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "L'omniscience se définit d'ordinaire par « pour chaque proposition p, si p est vraie, alors S sait p », sans mention d'un ensemble.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "L'omniscience est typiquement définie par « pour chaque proposition p, si p est vraie, alors S sait p » (D1) ; la difficulté des ensembles est traitée à part (section 4.4).",
+    "url": "https://plato.stanford.edu/entries/omniscience/"
+   },
+   {
+    "fait": "À chaque classe de propositions semble correspondre une proposition différente, celle qui dit que toutes ses propositions sont vraies, ce qui heurte le théorème de Cantor ; la théorie simple des types ne bloque pas ce paradoxe.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "À chaque classe de propositions semble correspondre une proposition différente, celle qui dit que toutes ses propositions sont vraies, ce qui heurte le théorème de Cantor ; la théorie simple des types ne bloque pas ce paradoxe.",
+    "url": "https://iep.utm.edu/par-rusm/"
+   },
+   {
+    "fait": "Des philosophes récents (Goodman, Uzquiano) lisent cette contradiction comme la preuve que le principe de structure de Russell est faux ; Russell a laissé le problème ouvert et Church a changé de théorie des types.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Des travaux récents sur des versions d'ordre supérieur du paradoxe (Goodman 2017, Uzquiano 2015) y voient la preuve que le principe de structure de Russell est faux ; Russell a laissé le problème ouvert et Church s'est tourné vers la théorie ramifiée des types.",
+    "url": "https://plato.stanford.edu/entries/church/"
+   }
+  ],
+  "sources": [
+   "S-211",
+   "S-3215",
+   "S-3216"
+  ]
+ },
+ {
+  "id": "O-072",
+  "resume": "L'argument garde son texte. L'attaque montre qu'aucune contradiction n'est donnée, seulement des observations. La défense reconnaît que « incohérente » ne peut pas être sauvé.",
+  "neuf": "Le pas fautif est nommé : la façon d'apprendre un mot ne fixe pas ses limites. Et Theodore Drange, cité comme défenseur, déclare le sujet « difficile et très controversé » et ne tranche pas.",
+  "reponse": "L'argument annonce une contradiction, mais ne la montre pas. Il donne trois choses. D'abord, les personnes connues ont un corps : cela rend un esprit sans corps moins probable, pas contradictoire. Ensuite, nous apprenons les mots « penser » ou « vouloir » avec des êtres qui ont un corps. Mais la façon d'apprendre un mot ne fixe pas ses limites : on apprend les nombres avec des billes, et les nombres ne sont pas des billes. Enfin, on ne voit pas comment un esprit agirait sur la matière : c'est une question sans réponse, pas une contradiction. Theodore Drange, cité parmi les défenseurs, juge d'ailleurs le sujet « difficile et très controversé » et ne tranche pas dans son article. Il reste un indice sérieux : toute pensée observée dépend d'un cerveau. C'est un autre argument, plus modeste.",
+  "replique": "L'argument ne se réduit pas à « nous n'en avons jamais vu ». Il demande ce que l'on affirme encore quand on dit « quelqu'un » après avoir retiré le visage, la voix, la place et tout geste. Pouvoir raconter l'histoire d'un esprit sans corps ne suffit pas : on peut aussi raconter un voyage dans le passé sans que cela le rende possible. Répondre que Dieu est unique aide à le distinguer, mais n'explique pas comment sa volonté touche la matière en un endroit précis. L'expérience va dans le même sens : partout où nous observons une pensée, nous trouvons un corps vivant. À défaut de contradiction prouvée, c'est au croyant de donner un contenu à cette idée.",
+  "attaque": "L'argument part de cas observés et de la façon d'apprendre des mots, et conclut à une incohérence, ce que ces prémisses ne peuvent pas montrer. (type : logique, force : decisive)",
+  "defense": "Une personne est quelqu'un qu'on peut reconnaître, distinguer d'un autre, et à qui l'on peut attribuer des actes. Toutes ces opérations passent par un corps et un lieu. Ôtons-les : on ne sait plus dire ce qui ferait qu'il y a un esprit plutôt que deux, ni ce que « agir ici » veut dire. Le mot « personne » garde son son, mais il a perdu ses conditions d'emploi.",
+  "limite": "Je ne peux pas sauver « incohérente » : aucune contradiction n'est montrée. Theodore Drange lui-même, cité comme défenseur, ne tranche pas et ne range pas cet argument parmi les plus forts. La fiche devrait donc le présenter comme quelqu'un qui expose l'argument, pas comme son garant.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Drange dit que la cohérence d'une personne sans corps est une question difficile et très controversée, qu'il ne traite pas dans son article ; il renvoie à son livre pour les raisons de la juger incohérente.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Drange dit que la cohérence d'une personne sans corps est une question difficile et très controversée, qu'il ne traite pas dans son article ; il renvoie à son livre pour les raisons de la juger incohérente.",
+    "url": "https://infidels.org/library/modern/theodore-drange-incompatible/"
+   },
+   {
+    "fait": "Drange attribue la prémisse à Kai Nielsen, note que Mackie ne l'accepte pas, dit qu'il ne traitera pas la question et ne range pas ce type d'argument parmi les plus forts.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Drange attribue la prémisse à Kai Nielsen, note que Mackie ne l'accepte pas, dit qu'il ne traitera pas la question et ne range pas ce type d'argument parmi les plus forts.",
+    "url": "https://infidels.org/library/modern/theodore-drange-incompatible/"
+   }
+  ],
+  "sources": [
+   "S-228"
+  ]
+ },
+ {
+  "id": "O-079",
+  "resume": "L'argument garde son texte et sa cible. L'attaque montre qu'il n'écarte qu'un geste au premier instant. La défense admet que « Dieu créateur en général » n'est pas touché.",
+  "neuf": "Le petit livre de Thomas d'Aquin sur l'éternité du monde, qui pose et tranche la question exacte ; et le passage entier de Hawking, avec ses deux « si ».",
+  "reponse": "Accordons tout le modèle : pas de premier instant. Il s'ensuit que personne n'a donné une poussée au premier instant. Il ne s'ensuit pas que le monde n'est pas créé. Thomas d'Aquin a posé la question exacte vers 1270, dans un petit livre sur l'éternité du monde : « être entièrement créé par Dieu » et « ne pas avoir de commencement » se contredisent-ils ? Il répond que non, parce qu'une cause n'a pas besoin de venir avant son effet dans le temps. Ce n'est donc pas une réponse inventée après Hawking. De plus, « sans premier instant » ne veut pas dire « éternel » : les premiers modèles de Hawking donnent toujours un univers d'âge fini. L'argument gêne la preuve populaire par le Big Bang. Il ne touche pas le créateur en général.",
+  "replique": "La réponse par le « soutien permanent » est ancienne et cohérente. Mais voyons ce qu'elle change. Des croyants, dont le pape Pie XII en 1951, ont présenté le Big Bang comme un signe du Créateur. Hawking répond à cet argument-là : si l'univers n'a ni bord ni commencement, ce signe disparaît. Il retire aussi le choix des conditions de départ, que l'on pouvait encore confier à Dieu. Il reste un Dieu qui soutient tout également, à tout instant, et dont aucune observation ne dépend. On peut y croire, mais la cosmologie ne lui donne plus d'appui particulier. La question de Hawking garde donc son sens : quel travail précis lui reste-t-il ?",
+  "attaque": "L'argument écarte seulement un geste au premier instant, alors que sa cible est « Dieu créateur en général ». (type : cible, force : decisive)",
+  "defense": "On invoque un créateur parce que le monde aurait commencé. Dans le modèle sans bord, l'univers est complet par lui-même : ni bord, ni état initial à fixer de l'extérieur, seulement ses lois. Il n'y a plus de moment où agir, ni de réglage de départ à choisir. Le rôle que l'on confiait au créateur a disparu ; rien, dans la description du monde, ne l'appelle encore.",
+  "limite": "Je ne peux pas sauver « aucune place pour un créateur en général ». La phrase de Hawking est une question, au conditionnel, sur un univers supposé sans bord. Le Dieu qui fait exister les lois et le monde à chaque instant n'est pas touché, et le modèle n'est pas confirmé.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Thomas d'Aquin soutient qu'être entièrement créé par Dieu et ne pas avoir de commencement dans le temps ne se contredisent pas.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Thomas d'Aquin (De aeternitate mundi, vers 1270-1271) soutient qu'il n'est pas contradictoire d'être entièrement créé par Dieu et de ne pas avoir de commencement ; c'est une thèse de possibilité logique, non que le monde a toujours existé.",
+    "url": "https://www.corpusthomisticum.org/ocm.html"
+   },
+   {
+    "fait": "Hawking écrit que, tant que l'univers avait un commencement, on pouvait supposer un créateur ; mais que, s'il est sans bord, il n'aurait ni commencement ni fin et existerait simplement. Il finit par une question.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Hawking écrit que, tant que l'univers avait un commencement, on pouvait supposer un créateur ; mais que, s'il est sans bord, il n'aurait ni commencement ni fin et existerait simplement. Il finit par une question.",
+    "url": "https://preposterousuniverse.com/writings/dtung/"
+   },
+   {
+    "fait": "À la question de Hawking, le physicien et prêtre John Polkinghorne répond « toute la place » : Dieu soutient l'espace-temps et crée ses lois. C'est la réponse la plus dangereuse pour l'argument.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "À la question de Hawking, John Polkinghorne répond « toute la place » : Dieu est celui qui soutient l'espace-temps et le créateur de ses lois quantiques. (Que ce soit la réponse la plus dangereuse est notre jugement, pas celui de la source, qui la discute ensuite.)",
+    "url": "https://preposterousuniverse.com/writings/dtung/"
+   }
+  ],
+  "sources": [
+   "S-3217",
+   "S-3218"
+  ]
+ },
+ {
+  "id": "O-087",
+  "resume": "L'argument garde son texte. Il passe du mot « hasard » à la fragilité de l'histoire. L'attaque montre qu'un événement peu probable peut être voulu ou non ; la défense garde un indice, pas une preuve.",
+  "neuf": "L'expérience de Lenski (2008), qui a vraiment « rejoué » l'évolution, et une revue de 2018 sur l'évolution qui se répète ou non. Du côté de l'attaque : peu probable ne veut pas dire non voulu.",
+  "reponse": "Le titre dit : hasard, « donc » personne ne nous a voulus. Ce « donc » ne tient pas. En biologie, « au hasard » veut dire « sans lien avec les besoins de l'organisme ». Le philosophe Elliott Sober, qui ne plaide pas pour des causes surnaturelles, le dit nettement : la théorie se tait sur ce point. La version de Gould paraît plus solide : si l'on rejouait le film, nous ne serions pas là. Mais elle dit seulement que notre venue était peu probable par les causes naturelles connues. Un événement peu probable peut être voulu ou non : sa rareté ne le dit pas. De plus, cette thèse reste discutée : une revue de 2018, signée par Blount, Lenski et Losos, trouve des cas où l'évolution se répète et d'autres où elle diverge. La biologie ne montre pas de projet ; elle ne montre pas non plus son absence.",
+  "replique": "L'argument de Gould ne joue pas sur le mot « hasard ». Il porte sur l'histoire : un petit changement ancien peut fermer ou ouvrir toute la suite. L'expérience de Lenski le montre à petite échelle : en relançant l'évolution à partir de bactéries conservées, la nouveauté revenait surtout chez les plus tardives. L'arrivée des humains ne semble donc pas garantie par les lois de la vie. Un Dieu a pu choisir en secret ce chemin précis, et la biologie ne peut pas l'exclure. Mais si quelqu'un visait l'humain, on s'attendrait plutôt à un chemin qui y mène sûrement. Une route aussi fragile est ce que l'on attend quand personne ne vise. C'est un indice contre le projet, pas une démonstration.",
+  "attaque": "Le mot « hasard » change de sens, et la version de Gould a le même défaut : un résultat peu probable, ou qui ne se répéterait pas, n'est pas pour autant un résultat que personne n'a voulu. (type : logique, force : decisive)",
+  "defense": "Des mutations sans lien avec les besoins, puis des accidents d'histoire, décident de la suite. En laboratoire, sur douze populations identiques de bactéries, une seule a su utiliser le citrate après plus de 30 000 générations, et cela dépendait de son passé. Si une nouveauté tient à si peu, l'humain, au bout d'une chaîne immense de tels hasards, ressemble à un accident, pas à un but.",
+  "limite": "Je ne peux pas sauver le « donc » du titre : ni le hasard des mutations ni la fragilité de l'histoire ne prouvent que personne ne nous a voulus. Un Dieu qui connaît toutes les suites possibles peut vouloir une histoire fragile. L'expérience porte sur une seule fonction chez une bactérie, pas sur l'apparition des humains.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Sober écrit que la théorie de l'évolution laisse ouverte la possibilité de variables cachées surnaturelles, sans dire qu'il faut y croire.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Sober écrit que la théorie de l'évolution laisse ouverte la possibilité de variables cachées surnaturelles, sans dire qu'il faut y croire.",
+    "url": "https://whyevolutionistrue.com/2012/05/16/elliott-sober-responds-to-my-challenge/"
+   },
+   {
+    "fait": "Sur douze populations d'abord identiques, une seule a produit une bactérie utilisant le citrate, vers 31 500 générations. En rejouant l'évolution depuis plusieurs moments, les clones tardifs y arrivaient nettement plus souvent : cette nouveauté dépendait de l'histoire de la population.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Sur douze populations d'abord identiques, une seule a produit, au plus tard à la génération 31 500, une bactérie utilisant le citrate ; en rejouant l'évolution, les clones tardifs y arrivaient nettement plus souvent : cette nouveauté dépendait de l'histoire de la population.",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=18524956&rettype=abstract&retmode=text"
+   }
+  ],
+  "sources": [
+   "S-3219",
+   "S-3220"
+  ]
+ },
+ {
+  "id": "O-089",
+  "resume": "L'argument est réparé sur un point (déplacer un atome ne crée pas forcément d'énergie), sans changer de conclusion. L'attaque montre qu'il tourne en rond ; la défense se replie sur l'observation.",
+  "argument": "Chaque événement physique semble avoir une cause physique qui suffit à l'expliquer : on parle de clôture causale. De plus, l'énergie et la quantité de mouvement se conservent. Si Dieu changeait le mouvement d'un seul atome sans cause physique, l'une des deux ne serait plus conservée à cet endroit, ce qui n'a jamais été établi en laboratoire. Un Dieu qui agit dans le monde est donc exclu par la physique.",
+  "neuf": "Le cercle est rendu exact : la conservation de l'énergie vaut là où rien d'extérieur n'agit (Cucu et Pitts, 2019). Ces auteurs indiquent eux-mêmes la seule voie recevable, l'observation.",
+  "reponse": "D'où vient la conservation de l'énergie ? D'un fait plus profond : les lois restent les mêmes au fil du temps. Et cela se vérifie lieu par lieu. Si quelque chose d'extérieur agissait à un endroit, l'énergie n'y serait pas conservée, et elle le resterait partout ailleurs. La loi dit donc : « là où rien d'extérieur n'agit, l'énergie se conserve. » On ne peut pas s'en servir pour prouver que rien n'agit. J. Brian Pitts le montre pour l'action de l'esprit sur le corps, et le raisonnement est le même pour Dieu. Il reste une version plus modeste : aucune anomalie de ce genre n'a été établie. C'est un constat sur les observations, pas une interdiction par la physique.",
+  "replique": "Le reproche de cercle vise la loi de conservation, et il est juste. Il ne vise pas l'enquête. Cucu et Pitts, qui font ce reproche à propos de l'esprit et du corps, disent eux-mêmes qu'une bonne objection doit venir de l'observation. Or les forces connues suffisent à décrire la matière ordinaire, et aucune mesure fiable n'a imposé d'y ajouter une action divine. Des miracles très rares pourraient nous échapper, c'est vrai. Mais la cible comprend aussi les réponses aux prières, que beaucoup de croyants disent fréquentes : une action régulière devrait finir par se voir. Plus on la dit rare ou cachée, moins on a de raisons de l'affirmer.",
+  "attaque": "L'argument tourne en rond : l'énergie se conserve là où les lois restent les mêmes dans le temps, donc là où rien d'extérieur n'agit ; on ne peut pas en tirer que rien n'agit. (type : logique, force : decisive)",
+  "defense": "La loi de conservation ne prouve rien à elle seule. Mais la physique décrit avec un petit nombre de particules et de forces tout ce qui compose la vie courante, et aucune cause non physique n'a jamais dû y être ajoutée. Plus on a cherché, moins il est resté de place. Un Dieu qui agit dans le monde laisserait des écarts ; on n'en a établi aucun.",
+  "limite": "Je ne peux pas sauver « exclu par la physique ». Il reste un argument tiré de l'expérience, qui rend une action fréquente et repérable peu probable. Il ne touche ni un miracle unique, ni un Dieu qui agit à travers les causes naturelles. Déplacer un atome ne crée d'ailleurs pas forcément de l'énergie.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Pitts explique que la conservation échoue là où une influence non physique brise la symétrie et vaut ailleurs ; supposer d'avance la conservation revient à supposer la conclusion.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Pitts explique que, s'il y a des lieux et des moments où une influence non physique brise la symétrie, la conservation y échoue et vaut ailleurs ; s'attendre à ce qu'elle vaille dans le cerveau, sans regarder, présuppose la fausseté du dualisme cartésien.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9038821/"
+   },
+   {
+    "fait": "Cucu et Pitts défendent la réponse selon laquelle l'énergie se conserve quand et où l'esprit n'agit pas sur le corps, et notent que des croyants l'ont appliquée à l'action divine.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Cucu et Pitts défendent la réponse selon laquelle l'énergie se conserve quand et où l'esprit n'agit pas sur le corps, et notent que des croyants l'ont appliquée à l'action divine.",
+    "url": "https://arxiv.org/pdf/1909.13643"
+   },
+   {
+    "fait": "Cucu et Pitts jugent que la conservation dépend de symétries, donc n'exclut pas d'avance une action extérieure de l'esprit ; une objection correcte doit venir de l'étude du cerveau. Leur texte ne parle pas de l'action de Dieu : l'extension est la nôtre.",
+    "avance_par": "defense",
+    "constat": "faux",
+    "phrase_juste": "Cucu et Pitts jugent que la conservation dépend de symétries, donc n'exclut pas d'avance une action de l'esprit ; une objection correcte doit venir de l'étude du cerveau. Leur sujet est l'esprit et le corps, mais ils notent que des théistes ont donné la même réponse à l'objection contre l'action divine (Larmer 2014).",
+    "url": "https://arxiv.org/pdf/1909.13643"
+   },
+   {
+    "fait": "Le physicien Sean Carroll soutient que les particules ou forces encore inconnues sont trop faibles, trop brèves ou trop courtes de portée pour influencer ce que nous voyons dans la vie courante.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Sean Carroll soutient que, dans le domaine de la vie courante, des particules ou forces inconnues seraient trop massives, trop brèves, trop faiblement couplées, trop faibles ou de trop courte portée pour influencer ce que nous voyons.",
+    "url": "https://preposterousuniverse.com/blog/2010/09/23/the-laws-underlying-the-physics-of-everyday-life-are-completely-understood/"
+   }
+  ],
+  "sources": [
+   "S-3221",
+   "S-3222",
+   "S-3223"
+  ]
+ },
+ {
+  "id": "P-056",
+  "resume": "L'argument compte maintenant les portes oubliées, l'erreur sincère et les paroles prêtées, et s'appuie sur Marc. La conclusion ne change pas. L'attaque montre que ces portes restent ouvertes.",
+  "argument": "Dans les Évangiles, Jésus pardonne des péchés commis contre d’autres (Marc 2, 5-12), annonce qu’on le verra siéger à la droite de Dieu et venir avec les nuées (Marc 14, 62), et dit avoir toujours existé (Jean 8, 58). En Jean 14, 6, il se dit « le chemin, la vérité et la vie ». Comparons les explications : il ment, il est fou, il se trompe sincèrement, on lui a prêté ces paroles, ou il dit vrai. Ni sa vie ni son enseignement ne font penser à un menteur ou à un fou. Se croire par erreur juge du monde s’accorde mal avec un esprit équilibré. Et cette autorité apparaît déjà en Marc, pas seulement en Jean. Le plus raisonnable est donc de le croire. On peut rejeter Jésus, mais pas le garder comme simple maître de morale.",
+  "neuf": "Marc 2, 6-8 et 14, 61-64 lus en grec : l'appui passe de Jean à Marc, plus ancien, et une erreur est corrigée (les scribes pensent au blasphème, ils ne crient pas). Et la version par comparaison des explications (Matthew Frise, 2013).",
+  "reponse": "Fermer les cinq portes demande des preuves pour chacune. L'argument passe de « dans les Évangiles, Jésus dit » à « Jésus a dit » : la plupart des historiens ne tiennent pas les discours de Jean pour ses paroles exactes. Marc est plus ancien, mais plus discret. Jésus dit : « tes péchés sont pardonnés », puis que le Fils de l'homme a autorité pour pardonner. C'est une forte revendication d'autorité reçue de Dieu, pas la phrase « je suis Dieu ». Quant à l'erreur sincère, l'histoire connaît des hommes estimés et cohérents qui se sont crus choisis pour un rôle unique à la fin des temps. Se tromper là-dessus n'est pas forcément être fou. Et un homme peut se tromper sur lui-même et dire des choses justes sur l'amour du prochain. Le choix reste ouvert.",
+  "replique": "L'objection la plus forte est la parole prêtée. Mais elle ne peut pas viser Jean seul : dans Marc, généralement tenu pour le plus ancien Évangile, Jésus pardonne des péchés, et des scribes pensent aussitôt au blasphème, car « qui peut pardonner, sinon Dieu seul ? ». Devant le grand prêtre, il annonce qu'il siégera à la droite de Dieu, et il est condamné pour cela. Reste l'erreur sincère. On peut se tromper de bonne foi sur beaucoup de choses. Croire à tort que l'on viendra juger le monde bouleverserait en général tout le jugement d'un homme, ce que ses paroles ne montrent pas. Le philosophe Stephen Davis a publié en 2004 une réponse à cette objection.",
+  "attaque": "La liste « menteur, fou ou vrai » n'est complète que si Jésus a bien dit ces phrases dans ce sens, et si une erreur aussi grande est forcément une folie ; l'argument suppose les deux sans les montrer. (type : logique, force : decisive)",
+  "defense": "Sans l'Évangile de Jean, Marc suffit à poser le problème. Jésus y pardonne les péchés d'un homme (2, 5-10), puis répond au grand prêtre « Je le suis » et annonce qu'on le verra siéger à la droite de la Puissance et venir avec les nuées (14, 62). On le juge blasphémateur. Se tromper à ce point sur soi n'est pas une erreur ordinaire. Or il paraît lucide et bon : le croire est raisonnable.",
+  "limite": "L'argument dépend de l'authenticité de ces paroles, qu'il ne prouve pas ; Marc est écrit des dizaines d'années après les faits. Marc 14, 62 affirme une autorité unique reçue de Dieu, pas en toutes lettres la divinité. L'erreur sincère reste possible ; l'article de Davis n'a pas pu être ouvert, seulement sa notice. La réplique en place contient aussi une faute : en Marc 2, 6-8, les scribes ne crient pas, ils pensent en eux-mêmes.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Matthew Frise critique l'argument par élimination de Stephen Davis et esquisse à la place un argument par la meilleure explication.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Matthew Frise critique l'argument par élimination de Stephen Davis et esquisse à la place un argument par la meilleure explication.",
+    "url": "https://www.cambridge.org/core/journals/religious-studies/article/abs/mad-bad-or-god-argument-explained/4528023AE255AD551B647F8736A66665"
+   },
+   {
+    "fait": "En Marc 14, 62, Jésus répond « Je le suis » à la question sur le Christ, Fils du Béni, puis annonce le Fils de l'homme assis à la droite de la Puissance et venant avec les nuées. Le grand prêtre parle de blasphème (14, 64). Ici « Egō eimi » répond à une question ; ce n'est pas à lui seul le nom divin.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "En Marc 14, 62, Jésus répond « Je le suis » à la question sur le Christ, Fils du Béni, puis annonce le Fils de l'homme assis à la droite de la Puissance et venant avec les nuées. Le grand prêtre parle de blasphème (14, 64). Ici « Egō eimi » répond à une question ; ce n'est pas à lui seul le nom divin.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark%2014%3A61-64&version=SBLGNT"
+   },
+   {
+    "fait": "En Marc 2, 6-8, ce sont des scribes qui se demandent en eux-mêmes qui peut pardonner les péchés sinon Dieu seul ; ils ne crient pas.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "En Marc 2, 6-8, ce sont des scribes qui se demandent en eux-mêmes qui peut pardonner les péchés sinon Dieu seul ; ils ne crient pas.",
+    "url": "https://bible.usccb.org/bible/mark/2"
+   }
+  ],
+  "sources": [
+   "S-3224",
+   "S-3225",
+   "S-3226"
+  ]
+ }
+]

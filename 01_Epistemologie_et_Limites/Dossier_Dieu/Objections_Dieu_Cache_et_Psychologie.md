@@ -5,7 +5,7 @@ statut_epistemique: "debattu"
 auteur_initial: "claude"
 verifie_par: "codex"
 confiance: "moyenne"
-derniere_maj: "2026-12-29"
+derniere_maj: "2026-12-31"
 tags: [recherche, dieu, dossier, contre]
 ---
 
@@ -17,27 +17,27 @@ tags: [recherche, dieu, dossier, contre]
 | :--- | :--- | :--- |
 | O-026 | Des gens sincères ne croient pas, sans faute de leur part | Ouvert (version 2) |
 | O-027 | La croyance en Dieu suit la carte du monde | Ouvert (version 2) |
-| O-028 | Que deviennent ceux qui n’ont jamais entendu parler de Jésus ? | Tient (version 2) |
-| O-029 | S’il existait, Dieu pourrait se montrer clairement | Ouvert (version 2) |
+| O-028 | Que deviennent ceux qui n’ont jamais entendu parler de Jésus ? | Affaibli (version 3) |
+| O-029 | S’il existait, Dieu pourrait se montrer clairement | Ouvert (version 3) |
 | O-030 | Dieu se tait même pour ceux qui le cherchent de tout leur cœur | Affaibli (version 2) |
 | O-031 | Les premiers humains n’avaient pas l’idée d’un Dieu unique | Affaibli (version 2) |
 | O-032 | Les religions se contredisent, donc elles sont sans doute toutes fausses | Affaibli |
 | O-033 | Des gens aussi intelligents et honnêtes que vous pensent le contraire | Affaibli (version 2) |
-| O-034 | « Vous êtes déjà athée de tous les autres dieux, j’en retire un de plus » | Affaibli |
+| O-034 | « Vous êtes déjà athée de tous les autres dieux, j’en retire un de plus » | Affaibli (version 2) |
 | O-035 | Tous les anciens dieux sont morts, le vôtre suivra | Affaibli |
 | O-036 | Né ailleurs, vous auriez une autre religion | Affaibli |
-| O-037 | Des expériences et des conversions dans tous les sens | Tient (version 2) |
+| O-037 | Des expériences et des conversions dans tous les sens | Tient (version 3) |
 | O-038 | Notre cerveau voit des êtres partout, et Dieu en serait un effet | Affaibli |
 | O-039 | L’homme a fait Dieu à son image | Affaibli |
 | O-040 | On croit par besoin : le désir d’un père et la peur de la mort | Affaibli |
-| O-041 | La religion est l’opium du peuple | Affaibli |
+| O-041 | La religion est l’opium du peuple | Affaibli (version 2) |
 | O-042 | Les dieux qui punissent auraient été inventés pour tenir les foules | Affaibli |
 | O-043 | Les prophètes étaient peut-être épileptiques | Affaibli |
 | O-044 | Un casque magnétique ferait rencontrer Dieu en laboratoire | Réfuté |
 | O-045 | Une drogue peut donner la même rencontre avec Dieu | Affaibli (version 2) |
-| O-046 | « Tout ce que vous demanderez, je le ferai » : les prières restent sans effet | Tient (version 2) |
-| O-047 | Pourquoi Dieu ne guérit-il jamais les amputés ? | Juges en désaccord (version 2) |
-| O-048 | On compte les prières exaucées et on oublie les autres | Tient (version 2) |
+| O-046 | « Tout ce que vous demanderez, je le ferai » : les prières restent sans effet | Tient (version 3) |
+| O-047 | Pourquoi Dieu ne guérit-il jamais les amputés ? | Tient (version 3) |
+| O-048 | On compte les prières exaucées et on oublie les autres | Tient (version 3) |
 | O-049 | Les plus intelligents et les grands savants ne croient pas | Affaibli |
 | O-050 | Les pays les moins croyants vont très bien | Affaibli |
 
@@ -69,6 +69,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Le désaccord porte sur ce qui suffit pour commencer une relation consciente. Une prière adressée à un interlocuteur dont on espère seulement l’existence peut compter comme un premier contact ou comme une recherche encore sans réponse.
 - **Sources ajoutées :** S-185
 
+### O-026, ce qui décide
+
+- **Prémisses :** Un Dieu parfaitement aimant est toujours ouvert à une relation avec qui ne la refuse pas. ; Cette relation doit être consciente et réciproque. ; On ne peut pas la commencer sans croire que Dieu existe. ; Des gens ne croient pas, sans aucune résistance de leur part. ; Prémisse que personne ne dit : chercher ou espérer Dieu n’est pas encore être en relation avec lui.
+- **Prémisse décisive :** On ne peut pas commencer une relation consciente avec Dieu sans croire déjà qu’il existe.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Daniel Howard-Snyder défend l’idée d’une foi sans croyance ferme : on peut agir, prier et faire confiance en supposant que Dieu existe, sans en être convaincu. Un chercheur sincère pourrait donc déjà commencer une relation. Son doute ne prouverait pas que Dieu lui a fermé la porte.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** John Schellenberg répond qu’une relation personnelle est consciente et réciproque : on sait qu’on y est. On ne peut donc même pas la commencer sans croire que l’autre existe. Et comme on ne choisit pas de croire, un Dieu qui se tait rend cette relation impossible au chercheur sincère.
+- **Ce qui la rendrait plus probable :** Montrer que, dans les relations humaines, parler à quelqu’un dont on doute de l’existence ne compte jamais comme une relation, même quand il existe vraiment et entend.
+- **Ce qui la rendrait moins probable :** Des exemples clairs, admis des deux camps, de relations commencées dans le doute sur l’existence de l’autre, comme des messages échangés avec un inconnu peut-être imaginaire.
+- **Sources de la carte :** S-185
+
 ## O-027 La croyance en Dieu suit la carte du monde
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
@@ -98,6 +108,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** L’enquête porte bien sur la croyance, mais le mot « Dieu » peut changer de sens selon le pays. La force de l’écart dépend de ce qu’on pense qu’un Dieu aimant voudrait faire reconnaître à chacun malgré ces différences de culture.
 - **Sources ajoutées :** S-3036, S-3037, S-185
 
+### O-027, ce qui décide
+
+- **Prémisses :** La croyance en Dieu varie beaucoup d’un pays à l’autre. ; L’histoire et la culture expliquent bien cette carte. ; Un Dieu aimant voudrait être connu de tous. ; Prémisse que personne ne dit : ce Dieu voudrait être connu dès cette vie, et sans dépendre des autres humains.
+- **Prémisse décisive :** Un Dieu qui veut être connu de tous ne laisserait pas cette connaissance dépendre du pays de naissance.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** T. J. Mawson répond que Dieu peut vouloir plus encore que la foi naisse sans forcer la liberté humaine. Or les hommes sont libres de répandre la croyance ou de la freiner. Et si l’échéance fixée par Dieu est le jugement dernier, et non la mort, une carte inégale n’a rien de surprenant.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Stephen Maitzen soutient qu’une carte irrégulière a des causes irrégulières : l’histoire, la politique, la culture. Les raisons données pour l’incroyance, comme le besoin de mûrir, devraient jouer partout de la même façon. Il paraît donc peu probable qu’un Dieu juste ait favorisé certains peuples.
+- **Ce qui la rendrait plus probable :** Montrer qu’une connaissance de base de Dieu pouvait être donnée à tous sans réduire la liberté. Ou constater que l’écart entre pays reste fort quand on précise le sens du mot « Dieu ».
+- **Ce qui la rendrait moins probable :** Trouver, par des enquêtes précises, une croyance en un être suprême répartie presque également partout. Ou une doctrine ancienne, antérieure à l’objection, qui annonçait une rencontre après la mort.
+- **Sources de la carte :** S-185, S-3037
+
 ## O-028 Que deviennent ceux qui n’ont jamais entendu parler de Jésus ?
 
 **Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
@@ -116,7 +136,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-028, version 2 (lot R-11)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque montre que Thomas d'Aquin n'exigeait pas une foi explicite avant la venue de Jésus : le chiffre de 55 milliards vise à côté. La défense garde les peuples nés plus tard et jamais atteints.
 - **Réponse, version 2 :** Le grand chiffre de l'argument ne touche pas la version classique de la doctrine. Thomas d'Aquin demande une foi explicite au Christ, mais après sa venue. Pour ceux qui vivaient avant, il admet une foi implicite. Il la juge possible même pour des païens sans révélation, s'ils croyaient que Dieu délivrerait les hommes à sa manière. Compter 55 milliards de personnes nées avant l'an 1 comme exclues par cette doctrine est donc une erreur de cible. Il faut retirer ce chiffre, ou nommer une version qui exige vraiment de connaître Jésus avant sa naissance. L'objection reste forte pour les peuples nés plus tard et jamais atteints par le message : c'est là qu'elle doit se placer.
@@ -127,6 +147,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Contre une règle stricte jointe à la volonté de sauver tous les hommes, les peuples jamais atteints par le message suffisent. La foi implicite change la règle, et l'hypothèse de Craig évite la contradiction sans rendre cette répartition crédible.
 - **Motif de Codex :** Même après la venue de Jésus, des peuples entiers ont vécu sans pouvoir entendre son message. Admettre pour eux une foi implicite abandonne la règle visée, et rien ici ne montre qu’ils auraient tous refusé de croire.
 - **Sources ajoutées :** S-3146, S-187, S-188
+
+### O-028, version 3 (lot R-16)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** Une réponse classique touche la cible exacte : personne ne serait privé de la foi sans faute. Elle lève la contradiction, au prix de révélations dont on n'a aucune trace. L'argument est recentré sur les peuples nés après Jésus.
+- **Élément neuf :** Deux textes : Thomas d'Aquin (De veritate, 14, 11), qui garde la foi explicite et dit que Dieu la fera connaître à qui cherche le bien ; et le concile de Florence (1442), qui montre que la doctrine stricte a bien été enseignée.
+- **Argument corrigé :** En 1442, le concile de Florence enseigne que les païens iront au feu éternel s'ils ne sont pas réunis à l'Église avant la mort. Or, à la veille de 1492, l'Amérique comptait environ 60 millions d'habitants, selon une estimation, et ses peuples avaient vécu près de quinze siècles sans pouvoir entendre parler de Jésus. D'autres, en Océanie et ailleurs, étaient dans le même cas. S'il faut croire en Jésus avant de mourir pour être sauvé, une grande part de l'humanité est exclue sans y être pour rien. Un Dieu juste qui veut le salut de tous ne ferait pas cela.
+- **Réponse, version 3 :** Thomas d'Aquin a traité ce cas sans abandonner la règle stricte. Il imagine un homme élevé dans la forêt, parmi les bêtes. Si cet homme cherche le bien et évite le mal, dit-il, Dieu lui révélera intérieurement ce qu'il faut croire, ou lui enverra un prédicateur, comme Pierre fut envoyé à Corneille. La foi explicite reste donc exigée, et personne n'en est privé sans faute de sa part. De nos jours, le philosophe William Craig propose une idée proche : Dieu aurait envoyé l'Évangile à toute personne prête à y répondre. L'argument suppose le contraire quand il dit que ces gens sont exclus « sans y être pour rien ». Ces réponses lèvent la contradiction. Un Dieu juste et une règle stricte peuvent tenir ensemble.
+- **Réplique, version 3 :** La contradiction est levée, c'est vrai, mais regardons à quel prix. Appliquons ces réponses à l'Amérique d'avant 1492, environ 60 millions d'habitants à la veille du contact. Pendant près de quinze siècles, il faudrait ou bien que Dieu ait révélé Jésus à des gens sans qu'aucune trace n'en reste, ou bien que presque personne, sur tout un continent, n'ait cherché le bien. Puis il faudrait que beaucoup y deviennent prêts à croire au moment où arrivent les missionnaires. Thomas ne donne aucun exemple de tels peuples. Rien n'appuie ces idées, sinon le besoin de sauver la règle. Vatican II, lui, admet le salut de ceux qui ignorent l'Évangile sans faute : c'est plus généreux, mais ce n'est plus la doctrine visée.
+- **Attaque tentée :** L'argument passe de « jamais atteint par un missionnaire » à « privé de toute possibilité de croire » ; Thomas d'Aquin garde la foi explicite obligatoire et nie ce passage. (type : logique, force : forte)
+- **Défense tentée :** La doctrine stricte a réellement été enseignée : en 1442, le concile de Florence exclut du salut les païens non rejoints à l'Église avant la mort. Or, avant 1492, l'Amérique comptait des dizaines de millions d'habitants qui ne pouvaient rien savoir de Jésus. Les exclure pour une foi impossible à avoir ne s'accorde pas avec un Dieu juste qui veut le salut de tous.
+- **Faits contrôlés :** Thomas tient que chacun doit croire explicitement quelque chose et que, si un homme élevé dans les bois ou parmi les bêtes suit la raison naturelle en recherchant le bien et fuyant le mal, Dieu lui révélera par inspiration intérieure ce qu'il faut croire ou lui enverra un prédicateur, comme Pierre à Corneille. [exact] ; Au temps de la grâce, tous, grands et petits, sont tenus à la foi explicite en la Trinité et au Rédempteur ; les simples ne sont pas tenus à tous les détails, seulement aux articles généraux. [exact] ; La bulle tient que nul hors de l'Église catholique, païens, juifs, hérétiques et schismatiques, ne peut avoir part à la vie éternelle, à moins de lui être agrégé avant la fin de sa vie. [exact] ; Koch et al. estiment la population des Amériques avant 1492 à 60,5 millions (intervalle interquartile 44,8-78,2), d'après 119 estimations régionales publiées. [exact]
+- **Motif de Claude :** L'homme de la forêt de Thomas d'Aquin montre qu'une règle stricte et un Dieu juste ne se contredisent pas forcément, et la réplique l'accorde. Il reste une forte invraisemblance, faute de trace d'une telle révélation chez des peuples entiers.
+- **Motif de Codex :** L’absence de prédication ne suffit pas à exclure une révélation intérieure avant la mort. Cette possibilité sauve la cohérence de la règle, mais son application à des populations entières reste sans appui dans le dossier.
+- **Sources ajoutées :** S-3253, S-3254, S-3255
 
 ## O-029 S’il existait, Dieu pourrait se montrer clairement
 
@@ -144,7 +180,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-029, version 2 (lot R-07)
 
-**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque dit qu'un signe absent ne compte que si on l'attendait. La défense répond par l'Exode : voir n'a pas empêché le veau d'or, donc la clarté ne force personne.
 - **Réponse, version 2 :** L'absence d'un signe ne compte que si ce signe était attendu. Or aucune religion n'annonçait un message codé dans la plus vieille lumière de l'univers : ne rien y trouver n'apprend presque rien. Ensuite, « cela ne lui coûterait rien » suppose que Dieu veut surtout être reconnu comme un fait. Les religions parlent plutôt d'une personne à transformer, et l'on peut savoir que quelqu'un existe sans que cela change rien. Dieu peut aussi vouloir passer par des humains, pour les associer à son œuvre. Un prodige prouverait d'ailleurs une puissance, pas forcément Dieu. Il faut pourtant l'admettre : dire qu'un signe clair supprimerait la liberté est faible, car dans la Bible des témoins de prodiges se révoltent. Un peu plus de clarté semble donc possible, et c'est la vraie force de l'objection.
@@ -155,6 +191,32 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Un message caché dans la lumière fossile n'était pas attendu, et un prodige public ne crée pas forcément la relation cherchée. Reste une version plus modeste : un peu plus de clarté aiderait ceux qui cherchent sans forcer personne.
 - **Motif de Codex :** Le silence du fond cosmique pèse peu, mais un signe plus clair aiderait celui qui cherche sans l’obliger à aimer. Les deux lectures divergent sur la valeur que Dieu pourrait accorder à une découverte par l’intermédiaire d’autres humains.
 - **Sources ajoutées :** S-136, S-3092
+
+### O-029, version 3 (lot R-13)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** Le mauvais exemple disparaît. L'argument porte sur un signe suffisant pour chaque personne qui cherche. L'attaque demande quel prix un tel signe aurait pour une relation libre.
+- **Élément neuf :** L'exemple du message caché dans le fond du ciel est retiré : Scott et Zibin (2005) montrent qu'il ne pouvait pas être lu à l'identique par tous. Le signe attendu est défini par ce que la tradition annonce elle-même (Romains 1, 19-20).
+- **Argument corrigé :** Un Dieu tout-puissant qui veut être connu de chacun pourrait donner à toute personne qui le cherche sincèrement un signe suffisant pour croire qu'il existe. Ce signe ne la forcerait ni à aimer ni à obéir : dans la Bible, des témoins de prodiges se révoltent. Or nous avons des textes anciens, des témoignages et des expériences privées, et des personnes sincères restent dans le doute après avoir cherché. Cette discrétion s'explique plus simplement s'il n'y a personne.
+- **Réponse, version 3 :** L'argument suppose que Dieu cherche d'abord à faire admettre un fait : « j'existe ». S'il cherche une relation libre, le moment et la manière comptent aussi. Il peut vouloir que les humains se le fassent connaître les uns aux autres, ce qui donne un vrai rôle à leur aide. On ne sait pas non plus si une personne qui cherche encore ne trouvera jamais : sa vie n'est pas finie, et selon beaucoup de croyants la rencontre peut venir après la mort. Pour l'apôtre Paul, le signe est d'ailleurs déjà donné à tous, dans la création. Enfin, « s'explique plus simplement s'il n'y a personne » ne regarde que le doute. Il faudrait compter aussi les très nombreuses personnes qui disent avoir trouvé.
+- **Réplique, version 3 :** Le signe demandé est modeste : assez de lumière pour croire que Dieu existe. Il ne remplace pas la relation, il la rend possible, car on ne peut pas aimer quelqu'un dont on pense qu'il n'existe pas. Si Dieu passe par des humains, il reste à dire pourquoi certains n'en rencontrent aucun de convaincant. S'il attend le bon moment, des gens meurent en cherchant encore ; une rencontre après la mort est possible, mais on l'ajoute pour sauver l'idée. Paul écrit que Dieu se voit clairement dans la création : c'est bien admettre qu'un signe clair était attendu, et beaucoup ne le voient pas. Ceux qui disent avoir trouvé ont trouvé des choses très différentes selon leur pays. Sans Dieu, tout cela n'a rien d'étonnant.
+- **Attaque tentée :** L'exemple du message dans la plus vieille lumière de l'univers ne vaut pas comme recherche d'un signe public ; le reste de l'argument n'en dépend pas. (type : fait, force : moyenne)
+- **Défense tentée :** Un Dieu tout-puissant qui veut que chacun puisse le connaître pourrait donner à toute personne qui le cherche sincèrement un signe suffisant pour croire, sans l'obliger à aimer ni à obéir. Paul affirme d'ailleurs que Dieu s'est rendu clairement visible. Or des personnes sincères cherchent et restent dans le doute. C'est surprenant si ce Dieu existe, et banal s'il n'existe pas.
+- **Faits contrôlés :** Les détails du fond cosmologique dépendent de la position de l'observateur dans l'espace et le temps ; un long message n'y serait pas moins propre à un observateur que des feuilles de thé. [exact] ; Paul écrit que ce qu'on peut connaître de Dieu a été manifesté aux hommes et que ses perfections invisibles se voient clairement depuis la création ; il en conclut qu'ils sont sans excuse. [exact] ; Une prémisse de Schellenberg dit que, si Dieu est à tout moment ouvert à une relation consciente avec toute personne finie capable, alors aucune n'est jamais dans une incroyance sans résistance quant à l'existence de Dieu. « Ne demande pas un prodige » est une lecture de la défense, que ce passage ne dit pas. [imprécis]
+- **Motif de Claude :** L'argument suppose qu'un Dieu voulant être connu donnerait sans délai assez de lumière à chaque chercheur sincère ; la réponse admet un délai ou un passage par d'autres humains. Ces deux idées de ce que Dieu ferait restent défendables.
+- **Motif de Codex :** Savoir que Dieu existe laisserait chacun libre de lui répondre. Le désaccord porte sur la raison qu’aurait un Dieu désireux d’être connu de différer ce savoir jusqu’au-delà de la vie de certains chercheurs sincères.
+- **Sources ajoutées :** S-135, S-3192, S-185
+
+### O-029, ce qui décide
+
+- **Prémisses :** Un Dieu tout-puissant peut donner à chaque chercheur sincère un signe suffisant. ; Ce signe ne force ni à aimer ni à obéir. ; Un Dieu qui veut être connu de chacun donnerait ce signe. ; Des personnes sincères cherchent et restent dans le doute. ; prémisse que personne ne dit : aucun bien ne justifie de faire attendre ce signe, même quelque temps ou jusqu'après la mort.
+- **Prémisse décisive :** Un Dieu qui veut être connu de chacun ne laisserait jamais, même pour un temps, un chercheur sincère sans raison suffisante de croire.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Richard Swinburne propose un bien qui demande du temps : que les humains aient une vraie responsabilité les uns envers les autres, y compris pour s'aider à connaître Dieu. Un signe donné d'emblée à chacun viderait ce rôle. Le doute sincère peut alors être permis.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** J. L. Schellenberg soutient qu'un Dieu aimant serait à tout moment ouvert à une relation avec toute personne capable. Or on ne peut pas entrer dans cette relation consciente sans croire qu'il existe. Il n'y aurait donc jamais de doute sans résistance, et il y en a.
+- **Ce qui la rendrait plus probable :** Montrer que les biens invoqués, comme l'entraide ou la liberté, peuvent tous exister à l'intérieur d'une relation où l'on sait déjà que Dieu existe. Des croyants très sûrs, et pourtant libres et solidaires, sont un indice en ce sens.
+- **Ce qui la rendrait moins probable :** Montrer qu'une certitude précoce abîme souvent la relation, ou que le doute mène plus tard à une foi meilleure. On peut étudier des parcours de vie, mais le sort de ceux qui meurent en cherchant reste hors de toute observation.
+- **Sources de la carte :** S-185
 
 ## O-030 Dieu se tait même pour ceux qui le cherchent de tout leur cœur
 
@@ -261,7 +323,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-034 « Vous êtes déjà athée de tous les autres dieux, j’en retire un de plus »
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Le Dieu unique des monothéismes, présenté comme un dieu parmi d’autres
 - **L'objection** (Stephen F. Roberts, slogan sur Usenet vers 1995 ; Richard Dawkins ; version plus exigeante de John Loftus) : Vous ne croyez ni à Zeus, ni à Thor, ni à des milliers d’autres dieux. Vous les écartez parce que les preuves manquent et que leurs récits ressemblent à des inventions humaines. Appliquez le même examen à votre propre Dieu, comme si vous n’aviez pas grandi avec lui. Vous comprendrez alors pourquoi d’autres l’écartent aussi.
@@ -274,6 +336,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-03 à 15:11](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=911s), [V-09 à 18:09](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1089s), [V-09 à 53:49](https://www.youtube.com/watch?v=TSyYf_Kokos&t=3229s), [V-23 à 17:06](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=1026s), [V-23 à 21:13](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=1273s)
 - **Textes traduits depuis un témoin ancien :** L-005 (Exode 3,14) ; L-050 (Rig-Véda 1, 164, 46) ; L-052 (Brihadaranyaka-Upanishad 3, 9, 1 (combien de dieux ?)). Voir [[Traductions_Passages]]
 - **Sources :** S-193
+
+### O-034, version 2 (lot R-17)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** Le slogan devient un argument : même examen pour toutes les religions, y compris la sienne. L'attaque montre qu'un examen demandé n'est pas un résultat obtenu.
+- **Élément neuf :** Les étapes exactes du « test de l'étranger » de John Loftus (2013) remplacent le passage de « mille » à « mille et un ». En face, Justin, vers 155, acceptait déjà le slogan presque mot pour mot.
+- **Argument corrigé :** Les religions se contredisent sur l’essentiel, et chacun reçoit le plus souvent celle de son milieu. La plupart des croyances religieuses adoptées ainsi sont donc fausses. Vous l’admettez déjà pour Zeus, pour Thor et pour les religions des autres, que vous jugez avec exigence. Jugez votre propre Dieu avec le même doute, comme si vous n’aviez pas grandi avec lui : mêmes questions sur les miracles, les textes et les prières exaucées. Vous comprendrez alors pourquoi d’autres l’écartent aussi (John Loftus, « test de l’étranger », 2013, version argumentée du slogan de Stephen Roberts).
+- **Réponse, version 2 :** Le slogan n'apprend rien au croyant : des chrétiens l'ont accepté il y a près de 1 900 ans. Accusé d'athéisme, Justin répond vers 155 : oui, nous sommes athées pour ces dieux-là, mais pas pour le vrai Dieu, qu'il présente comme le créateur de l'univers. Il donne une raison : les actes honteux prêtés à ces dieux. On peut la trouver mauvaise, mais elle ne vise pas l'idée d'un créateur unique. Edward Feser fait la même distinction aujourd'hui. Refuser mille dieux ne donne donc pas, à soi seul, une raison d'en refuser un de plus. La demande de John Loftus reste juste : examiner sa propre foi comme celle des autres. Mais demander un examen n'en donne pas le résultat, et il faut encore juger les raisons propres à chaque cas.
+- **Réplique, version 2 :** Edward Feser répond que Dieu n’est pas un être puissant de plus, mais la source de toute existence. Cela protège l’idée d’une cause première, pas une religion précise. Aucun raisonnement sur la cause première ne dit que Dieu a parlé à tel prophète ou exaucé telle prière. Pour cela, le croyant s’appuie sur des récits et des témoignages, comme les fidèles des autres religions. C’est là que le test de Loftus s’applique : même exigence pour tous. Talbott a raison de dire que le test vaut aussi pour l’athée. Ce n’est pas une réfutation, c’est la règle commune que l’argument réclame.
+- **Attaque tentée :** Le slogan suppose que le croyant écarte Zeus et garde son Dieu avec les mêmes raisons ; or il peut écarter Zeus pour des raisons qui ne touchent pas un créateur unique. La demande d'un examen égal, elle, ne contient pas d'erreur démontrable. (type : logique, force : moyenne)
+- **Défense tentée :** L’argument n’est pas « vous en rejetez mille, donc rejetez le dernier ». Des croyances incompatibles, transmises surtout par le milieu, sont pour la plupart fausses. Cette manière de croire est donc peu fiable, et chacun doit examiner la sienne avec le doute qu’il réserve aux autres. Celui qui le fait comprend le rejet des autres (Loftus).
+- **Faits contrôlés :** Justin se dit athée à l'égard des dieux de la cité, mais non du vrai Dieu. [exact] ; Loftus conclut que la meilleure façon d’éprouver sa religion est de se placer en étranger, avec le même doute que pour les autres. Le passage est cité par son critique Thomas Talbott. [exact]
+- **Motif de Claude :** Rejeter Zeus ne donne pas à soi seul une raison de rejeter un créateur unique, qui n'est pas un dieu du même genre. Reste une règle juste : examiner sa propre religion aussi sévèrement que celle des autres.
+- **Motif de Codex :** Appliquer la même exigence à tous les récits de miracles est justifié. Les raisons de rejeter les actes prêtés à Zeus ne valent pas forcément contre l’idée d’un créateur unique.
+- **Sources ajoutées :** S-3286, S-3287
 
 ## O-035 Tous les anciens dieux sont morts, le vôtre suivra
 
@@ -319,7 +397,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-037, version 2 (lot R-10)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque note que personne n'a mesuré si la certitude est « la même » partout. La défense répond que, pour choisir entre ces certitudes, il faut une autre preuve.
 - **Réponse, version 2 :** L'argument affirme que la certitude est « la même » partout, mais il ne le montre pas : personne n'a comparé ici la force ou la durée de ces convictions. De plus, un désaccord prouve qu'au moins une partie des gens se trompe, pas que toutes les expériences se valent. Deux témoins qui se contredisent peuvent être l'un fiable, l'autre non. Il reste que, pour celui qui regarde du dehors, la certitude du témoin ne suffit pas à trancher. William James, favorable à la mystique, le disait déjà : ces états font autorité pour celui qui les vit, mais n'obligent pas les autres à les accepter sans examen. La critique corrige donc le ton de l'argument, pas sa conclusion.
@@ -330,6 +408,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Des certitudes intimes attachées à des doctrines incompatibles ne peuvent pas, à elles seules, désigner la vraie religion. La réponse admet cette conclusion et ne corrige que l'expression « la même certitude ».
 - **Motif de Codex :** Des témoins convaincus soutiennent des doctrines incompatibles. Même sans mesurer leur degré de certitude, il faudrait un critère indépendant pour savoir lequel croire.
 - **Sources ajoutées :** S-350
+
+### O-037, version 3 (lot R-16)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** La réponse la plus travaillée (Alston, Plantinga) défend le droit de garder sa foi, pas la valeur de preuve de l'expérience. L'argument ne dit plus que la certitude est « la même » partout, ce qu'il ne mesurait pas.
+- **Élément neuf :** Un pas de logique : chez William Alston, ce qui trie les vraies expériences chrétiennes des fausses, c'est la doctrine chrétienne elle-même. Ce tri ne peut donc pas départager les religions sans tourner en rond.
+- **Argument corrigé :** Certains font l'expérience d'un Dieu créateur et parfait, d'autres d'une conscience immense et impersonnelle, d'autres encore d'un vide ultime. Des gens se convertissent dans des directions opposées, y compris vers l'incroyance, avec une conviction sincère. Prises au pied de la lettre, ces expériences décrivent des réalités incompatibles. Et chaque religion trie les vraies expériences des fausses avec ses propres textes. Le sentiment intérieur de vérité ne permet donc pas de savoir quelle religion est vraie.
+- **Réponse, version 3 :** La réponse la plus travaillée est celle de William Alston et d'Alvin Plantinga. Celui qui vit dans une tradition peut voir des choses que l'on ne voit pas du dehors, comme le voyageur parvenu au cœur d'une jungle. Que d'autres le contredisent ne l'oblige pas à renoncer. C'est sérieux, et cela interdit de dire que toutes ces expériences se valent. Mais cette réponse défend le droit de continuer à croire. Elle admet que d'autres peuvent avoir, pour l'avis contraire, des raisons comparables. Elle ne fournit donc pas de quoi montrer à un tiers quelle religion est vraie, ce qui est la question posée. Elle change en revanche ce que l'on peut dire au croyant : son expérience n'est pas sans valeur pour lui.
+- **Réplique, version 3 :** La meilleure réponse est celle de William Alston, dans Perceiving God (1991) : un chrétien peut raisonnablement se fier à sa pratique, comme nous nous fions à nos sens, tant qu'elle n'est pas prise en défaut. Admettons-le. Alston explique aussi comment cette pratique trie les vraies expériences des fausses : par les Écritures, les dogmes et l'histoire de la tradition chrétienne. Une autre religion trie avec ses propres textes. Chacune confirme donc les siennes, et ce tri ne peut pas dire laquelle a raison. Alston défend le droit du croyant à garder sa foi ; il ne donne pas de preuve à celui qui cherche entre plusieurs religions. C'est cette preuve que l'argument refuse.
+- **Attaque tentée :** Aucune erreur décisive : Alston et Plantinga défendent le droit du croyant à garder sa foi, pas la valeur de preuve de son expérience pour départager les religions. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Des gens sincères rencontrent intérieurement un Dieu personnel, un absolu impersonnel ou un vide ultime, et se convertissent dans des directions opposées. Pour dire laquelle de ces expériences est vraie, il faut un critère qui ne soit pas l'expérience elle-même. Si ce critère est la doctrine d'une religion, on suppose déjà ce qu'on voulait prouver.
+- **Faits contrôlés :** La SEP résume la stratégie d'Alston et de Plantinga : mes raisons justifient toujours mes croyances, même si vous avez des ressources comparables pour une vue contraire. [exact] ; Pour Alston, la pratique doxastique mystique chrétienne a un système de contrôle : Écritures, dogme chrétien et règles issues de son histoire. [exact] ; L'article juge que ce conflit affaiblit la fiabilité des affirmations mystiques comme source de connaissance : il semble que la plupart des mystiques, et peut-être tous, se trompent dans leurs affirmations ontologiques précises, même s'ils font l'expérience de la même réalité. [imprécis]
+- **Motif de Claude :** Alston défend le droit du croyant à garder sa foi, mais chaque tradition trie les expériences avec ses propres textes. Cela ne donne à un tiers aucune preuve en faveur d'une religion précise, et c'est tout ce que l'argument refuse.
+- **Motif de Codex :** Chaque tradition juge les expériences à l’aide de ses propres textes. Une personne qui hésite entre deux religions ne peut donc les départager par la seule conviction des convertis.
+- **Sources ajoutées :** S-350, S-3256
 
 ## O-038 Notre cerveau voit des êtres partout, et Dieu en serait un effet
 
@@ -377,7 +471,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-041 La religion est l’opium du peuple
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** La religion comme institution et comme consolation ; Dieu par extension
 - **L'objection** (Karl Marx, 1843-1844) : Pour Marx, la religion est « le soupir de la créature opprimée » : un calmant face à une misère réelle, qui aide aussi à la supporter sans rien changer. Des faits vont dans ce sens : une étude mondiale montre que les gens deviennent plus religieux après un tremblement de terre proche. Si la croyance monte avec le malheur, c’est qu’elle sert à consoler, pas à décrire le monde.
@@ -388,6 +482,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** La réaction aux séismes appuie la fonction consolatrice de la religion. Elle ne permet de conclure ni à la passivité politique générale ni à la fausseté des croyances.
 - **Entendu dans :** [V-21 à 8:36](https://www.youtube.com/watch?v=q0HrSuRozPg&t=516s)
 - **Sources :** S-201, S-202, S-207
+
+### O-041, version 2 (lot R-17)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** La citation de Marx est rendue entière, et deux études portent sur le pouvoir, pas seulement sur la consolation. L'attaque montre que consoler n'exclut pas décrire.
+- **Élément neuf :** Le texte allemand de Marx (1844) : il suppose l'erreur déjà montrée, il ne la déduit pas ; et il appelle aussi la religion une « protestation ». Et l'étude de Solt, Habel et Grant (2011) sur l'inégalité et la religion.
+- **Argument corrigé :** Pour Marx, la religion est à la fois « l’expression de la misère réelle » et « la protestation » contre elle, « le soupir de la créature opprimée », « l’opium du peuple ». Elle soulage un mal sans en ôter la cause. Des études vont dans ce sens. Là où les revenus sont plus inégaux, on est plus religieux, riches compris, ce que les auteurs expliquent par le pouvoir des riches de répandre leurs croyances (Solt, Habel et Grant, 2011). Religion et protection sociale semblent aussi se remplacer (Scheve et Stasavage, 2006). Si la croyance suit le malheur et le pouvoir, et non des preuves, c’est qu’elle sert à consoler et à maintenir l’ordre, pas à décrire le monde.
+- **Réponse, version 2 :** L'argument oppose consoler et décrire, alors qu'une croyance peut faire les deux : appeler un médecin rassure, et le médecin existe. C'est l'erreur dite génétique, qui juge une idée sur son origine ou son utilité. Marx ne la commet pas : son texte s'ouvre en disant que, pour l'Allemagne, la critique de la religion est pour l'essentiel terminée. Il tient l'erreur pour déjà montrée, puis cherche à quoi elle sert. Les études citées trouvent des liens statistiques entre pays ; que les riches « répandent » la religion est une interprétation, et d'autres sont possibles, comme l'entraide. La religion a aussi nourri des révoltes, de l'abolition de l'esclavage aux droits civiques. Sa fonction sociale ne dit donc pas si Dieu existe.
+- **Réplique, version 2 :** On objecte à Marx le sophisme génétique : l’origine d’une croyance ne dit rien de sa vérité. C’est exact pour qui a d’autres raisons de croire. Mais si une croyance se répand surtout sous l’effet de l’inégalité et du pouvoir, sa diffusion ne peut plus servir de témoignage en sa faveur : elle serait aussi répandue si elle était fausse. L’étude de Solt, Habel et Grant ajoute un point que la simple consolation n’explique pas : les riches aussi sont plus religieux quand l’inégalité monte. Quant aux révoltes religieuses, Marx leur laisse une place, puisqu’il appelle aussi la religion une « protestation contre la misère réelle ».
+- **Attaque tentée :** « Elle sert à consoler, pas à décrire le monde » ne suit pas : une croyance peut faire les deux, et Marx ne tire pas la fausseté de la religion de sa fonction, il la suppose déjà établie. (type : logique, force : decisive)
+- **Défense tentée :** La religiosité varie avec l’inégalité et l’insécurité, pas avec la découverte de preuves. Une croyance dont la force dépend de causes étrangères à la vérité perd son crédit, sauf raisons indépendantes. La religion se comprend alors comme consolation et instrument d’ordre (Marx, 1844 ; Solt, Habel et Grant, 2011), et non comme connaissance de Dieu.
+- **Faits contrôlés :** Marx écrit que, pour l'Allemagne, la critique de la religion est pour l'essentiel terminée (« Für Deutschland ist die Kritik der Religion im Wesentlichen beendigt ») et qu'elle est la condition de toute critique ; il dit la misère religieuse à la fois expression de la misère réelle et protestation contre elle. [imprécis] ; Une étude de nombreux pays sur deux décennies, et des États-Unis sur un demi-siècle, trouve que l’inégalité augmente la religiosité à tous les niveaux de revenu. [exact]
+- **Motif de Claude :** Une croyance peut consoler et être vraie, donc sa fonction sociale ne décide pas de l'existence de Dieu. L'argument garde du poids sur le rôle de l'institution et contre l'usage du grand nombre de croyants comme preuve.
+- **Motif de Codex :** Le lien avec les inégalités donne une raison de chercher des causes sociales à la diffusion de la foi. Il ne prouve ni que les riches imposent leurs croyances ni qu’une croyance consolante soit fausse.
+- **Sources ajoutées :** S-3282, S-3283
 
 ## O-042 Les dieux qui punissent auraient été inventés pour tenir les foules
 
@@ -475,7 +585,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-046, version 2 (lot R-10)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque montre que les deux versets portent une condition : croire sans douter, demander en son nom. La défense prend le cas de Paul, qui croit, prie trois fois et ne reçoit pas ce qu'il demande.
 - **Réponse, version 2 :** Les phrases citées ne disent pas « tout ce que vous demanderez, sans condition ». Marc écrit : « croyez que vous l'avez reçu », juste après avoir exclu le doute. Jean écrit : « en mon nom ». Ces conditions sont dans les versets eux-mêmes ; elles ne sont pas ajoutées après coup. L'argument les remplace par des « croyants sincères », ce qui n'est pas la même chose. L'essai cité mesure une prière organisée et n'est pas un test de ces conditions. On peut trouver la promesse difficile à vérifier, car nul ne sait si la condition est remplie. C'est un vrai reproche, mais c'en est un autre : invérifiable ne veut pas dire faux. « Prise au mot, la promesse est fausse » n'est donc pas démontré.
@@ -486,6 +596,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** La cible est la promesse lue sans condition, et des demandes sincères non exaucées suffisent à la démentir. Rappeler les conditions des versets revient à abandonner cette lecture, pas à la défendre.
 - **Motif de Codex :** La demande répétée de Paul reste insatisfaite, ce qui suffit contre une garantie sans exception. Invoquer les conditions présentes dans les versets revient précisément à écarter la lecture visée.
 - **Sources ajoutées :** S-3131, S-3132, S-3133
+
+### O-046, version 3 (lot R-16)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** L'essai clinique, qui ne testait pas la promesse, est retiré au profit des textes. Augustin montre que « en mon nom » limite la promesse de Jean ; restent Marc et Jacques, sans cette limite.
+- **Élément neuf :** Jacques 5, 14-15 applique la promesse aux malades avec la foi pour seule condition nommée ; Paul prie trois fois sans être délivré (2 Corinthiens 12) ; Augustin, dans son traité 73 sur Jean, traitait déjà l'objection.
+- **Argument corrigé :** Jésus promet : « Tout ce que vous demanderez en priant, croyez que vous l'avez reçu, et vous le verrez s'accomplir » (Marc 11.24), et « tout ce que vous demanderez en mon nom, je le ferai » (Jean 14.13). La lettre de Jacques l'applique aux malades : « la prière de la foi sauvera le malade » (5.15). Or des croyants prient avec foi pour un enfant malade, et l'enfant meurt. Paul lui-même prie trois fois d'être délivré d'un mal, et ne l'est pas (2 Corinthiens 12.8-9). Prise au mot, comme une garantie, la promesse est fausse.
+- **Réponse, version 3 :** Cette objection est très ancienne : Augustin la pose lui-même. Il remarque que des fidèles demandent sans recevoir, et que Paul a prié trois fois en vain. Il répond par les mots du verset. Jésus ne dit pas « demandez n'importe comment », mais « en mon nom », c'est-à-dire au nom du Sauveur ; ce qui nuit au salut n'est donc pas demandé en son nom. Le même discours de Jésus dit aussi : « si vous demeurez en moi ». La première lettre de Jean précise encore : Dieu écoute ce que l'on demande « selon sa volonté » (5, 14). La phrase de Jean, prise au mot, contient donc une limite, et l'argument ne montre pas qu'elle est fausse. Il ne réfute que la garantie sans condition.
+- **Réplique, version 3 :** C'est bien la garantie sans condition qui est visée, celle que des parents entendent quand on leur lit ces versets. Les limites citées viennent de Jean. Or Marc 11, 24 parle de foi, sans dire « en mon nom ». Et Jacques 5, 15 prend le cas même du malade : « la prière de la foi sauvera le malade, et le Seigneur le relèvera ». La seule condition nommée dans cette phrase est la foi. Si l'on ajoute « quand Dieu le veut », elle devient acceptable, mais elle ne promet plus la guérison au parent qui prie. Si l'on dit que la foi manquait, on accuse ce parent sans preuve. La lecture d'Augustin protège la foi, et elle est ancienne. Elle le fait en renonçant à prendre la promesse au mot.
+- **Attaque tentée :** « Prise au mot, la promesse est fausse » dit trop : les mots de Jean 14 comprennent « en mon nom ». Seule la lecture sans condition est réfutée. (type : cible, force : moyenne)
+- **Défense tentée :** Marc 11,24 et Jean 14,13 promettent « tout ce que vous demanderez ». La lettre de Jacques applique la promesse au cas même des malades : « la prière de la foi sauvera le malade ». Or des croyants prient avec foi et le malade meurt ; Paul lui-même prie trois fois sans être délivré. Prise au mot, comme une garantie, la promesse est fausse.
+- **Faits contrôlés :** Augustin pose l'objection des demandes non exaucées, dont les trois prières de Paul, et répond surtout par « en mon nom » (rien de contraire au salut), en ajoutant que certaines demandes sont différées. [exact] ; Dans le discours d'adieu (Jn 15,7), la promesse revient sous condition : demeurer en lui et que ses paroles demeurent en vous. [exact] ; Jacques écrit que la prière de la foi (euchè tès pisteôs) sauvera (sôsei, aussi « guérira ») le malade et que le Seigneur le relèvera. [exact] ; 1 Jn 5,14 : l'assurance est que, si nous demandons quelque chose selon sa volonté, il nous écoute. [exact]
+- **Motif de Claude :** Augustin sauve la promesse en y ajoutant une condition, donc en quittant la lecture visée. Prise comme une garantie sans condition, elle est démentie par les malades qui meurent malgré la prière et par le cas de Paul.
+- **Motif de Codex :** La demande répétée de Paul reste sans le résultat demandé, ce qui suffit contre une garantie universelle. La condition d’un accord avec la volonté divine abandonne cette garantie.
+- **Sources ajoutées :** S-3257, S-3258, S-3259, S-3260
 
 ## O-047 Pourquoi Dieu ne guérit-il jamais les amputés ?
 
@@ -503,7 +629,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-047, version 2 (lot R-11)
 
-**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
+**Verdict de la version 2 :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
 
 - **Résumé de la tentative :** L'attaque montre que « rien n'expliquerait » et « les seuls cas » vont trop loin. La défense garde le constat : les guérisons rapportées ressemblent à celles qui sont possibles sans miracle.
 - **Réponse, version 2 :** L'argument choisit un exemple frappant, puis en fait une règle. Une jambe qui repousse serait très claire, mais ce ne serait pas la seule guérison sans ambiguïté : un œil détruit ou un os disparu qui revient d'un coup le serait aussi. Avant d'écrire que les miracles évitent « les seuls cas sans ambiguïté », il faudrait examiner ces autres cas un par un. L'argument ne le fait pas. De même, « rien n'expliquerait » ce fait est trop fort : celui qui voit les miracles comme des signes rares n'attend pas une guérison dans chaque catégorie. Il reste que l'absence de repousse bien documentée pèse contre un Dieu qui guérirait régulièrement et visiblement sur demande.
@@ -514,6 +640,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Un Dieu qui accorderait régulièrement des guérisons visibles devrait aussi en donner là où le corps ne se répare pas seul, et aucune série documentée n'est proposée. L'idée de signes rares abandonne la régularité visée.
 - **Motif de Codex :** L’absence de repousse bien attestée pèse contre des guérisons régulières sur demande. Pour conclure que toutes les guérisons sans ambiguïté manquent, il faudrait aussi examiner les autres lésions irréversibles.
 - **Sources ajoutées :** S-208
+
+### O-047, version 3 (lot R-12)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
+
+- **Résumé de la tentative :** « Jamais » et « les seuls cas sans ambiguïté » disparaissent de l'argument. L'attaque ajoute le dossier Micheli et Calanda ; la défense montre que la limite est reconnue par des historiens favorables à Lourdes.
+- **Élément neuf :** Une étude historique des guérisons de Lourdes les classe « au-delà » du cours de la nature et non « contre » elle, avec la repousse d'un membre pour exemple de ce qui manque. Et un cas de lésion osseuse visible (Micheli) est ajouté du côté de la critique.
+- **Argument corrigé :** On attribue à la prière des guérisons de cancers, de douleurs ou de paralysies, des maux qui peuvent parfois reculer seuls ou avoir été mal diagnostiqués. La repousse d'une jambe amputée serait bien plus difficile à contester, et aucun cas n'en est solidement établi. À Lourdes, des historiens de la médecine classent les guérisons « au-delà » du cours de la nature, mais pas « contre » elle. Si Dieu guérissait régulièrement et visiblement sur demande, cette limite serait très surprenante.
+- **Réponse, version 3 :** La limite est moins nette qu'il n'y paraît. À Lourdes, le dossier de Vittorio Micheli décrit un os du bassin rongé par une tumeur, visible aux rayons X, avec une biopsie, sans rayons ni chimiothérapie. Des médecins ont jugé la guérison inexplicable. En Espagne, des témoins de 1640 et 1641 disent qu'une jambe amputée a été rendue à un jeune homme, à Calanda. Ces cas ne prouvent pas un miracle : le comité est lié au sanctuaire, des tumeurs reculent parfois seules, et le récit de Calanda est isolé et discuté. Mais ils obligent à ouvrir les dossiers un par un. De plus, beaucoup de croyants n'attendent pas des guérisons régulières sur demande : ils parlent de signes rares, et l'argument ne dit rien contre eux.
+- **Réplique, version 3 :** La limite n'est pas inventée par des incroyants. Une étude historique des guérisons de Lourdes les classe « au-delà du cours habituel de la nature », et non « contre la nature ». Pour illustrer ce qui manque, ses auteurs prennent justement la repousse d'un membre amputé. Le cas Micheli entre dans cette série : un os peut se refaire quand la maladie s'arrête, une jambe non. Lourdes est un bon test : beaucoup de malades, un bureau médical, plus d'un siècle de dossiers. Calanda, même vrai, montrerait une exception, pas des guérisons régulières. Un Dieu qui agit rarement, par signes, n'est pas touché, et l'argument ne le vise pas. Celui qui guérirait visiblement et régulièrement sur demande l'est.
+- **Attaque tentée :** « C'est justement là que les guérisons s'arrêtent » est inexact : la liste officielle de Lourdes contient un cas de lésion visible de l'os, que l'argument ne discute pas. (type : fait, force : moyenne)
+- **Défense tentée :** Les guérisons attribuées à la prière concernent surtout des maux qui peuvent reculer, varier ou être mal évalués. La repousse d'un membre amputé, que personne ne pourrait confondre avec une rémission, n'est pas solidement établie. Si Dieu accordait régulièrement des guérisons visibles, cette limite serait étonnante. Elle est attendue si les guérisons rapportées restent dans ce que le corps sait parfois faire.
+- **Faits contrôlés :** Le résumé rapporte une ostéolyse de l'os iliaque et du toit du cotyle vue aux rayons X, une biopsie (du muscle fessier) montrant des cellules d'aspect sarcomateux, ni radiothérapie ni chimiothérapie, et un avis unanime du Comité médical international de Lourdes : guérison médicalement inexplicable. [exact] ; Selon l'étude de François, Sternberg et Fee (2014), les guérisons de Lourdes sont « au-delà du cours naturel de la nature », et non « contraires à la nature » ; la repousse d'un membre amputé est leur exemple du second cas. Texte lu par le défenseur, puis retrouvé dans un compte rendu écrit par un croyant. [imprécis]
+- **Motif de Claude :** La cible est un Dieu qui guérirait régulièrement et visiblement sur demande : Micheli et Calanda seraient au mieux des exceptions, pas cette régularité. Le Dieu des signes rares, que la réponse défend, n'est pas visé.
+- **Motif de Codex :** Une réparation osseuse après une tumeur ne comble pas le manque de cas vérifiés de repousse d’un membre. Même accepté, le récit isolé de Calanda laisserait ce manque surprenant pour des guérisons régulières.
+- **Sources ajoutées :** S-3163, S-3164
 
 ## O-048 On compte les prières exaucées et on oublie les autres
 
@@ -531,7 +673,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-048, version 2 (lot R-08)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque rappelle qu'un cas très improbable, annoncé d'avance, demanderait un examen à part. La défense l'accepte et demande comment le cas a été choisi.
 - **Réponse, version 2 :** L'argument est juste sur les récits triés après coup, mais il a une limite. Son calcul suppose des demandes qui avaient déjà une chance sur dix de se réaliser. Il ne dit rien d'un événement très improbable, annoncé d'avance et bien documenté : là, il faut examiner le cas, pas seulement réclamer le nombre total de prières. L'anecdote antique ne prouve pas non plus que les noyés avaient tous prié ; elle pose une question de méthode. L'objection retire donc au témoignage ordinaire sa valeur de preuve, sans montrer que Dieu ne répond jamais. C'est d'ailleurs tout ce qu'elle affirme, et sur ce point elle résiste.
@@ -542,6 +684,21 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Sans le compte des échecs, des réussites racontées après coup ne se distinguent pas du hasard. L'argument ne conclut que sur la valeur de preuve des témoignages, et la réponse lui accorde ce point.
 - **Motif de Codex :** Sans connaître les demandes restées sans suite, on ne sait pas si les réussites racontées dépassent ce que produirait le hasard. Même pour un cas rare, il importe de savoir parmi combien de récits il a été choisi.
 - **Sources ajoutées :** S-3096
+
+### O-048, version 3 (lot R-16)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** La meilleure réponse ne vient pas des témoignages, mais d'essais. Elle existe, elle est dite, et elle confirme la méthode de l'argument : compter tous les cas et comparer.
+- **Élément neuf :** Un essai de 2026 par tirage au sort (180 patients, prière en présence contre musique) trouve un effet sur la douleur et l'anxiété déclarées ; s'y ajoutent les études du Mozambique (2010) et des Pays-Bas (2023).
+- **Réponse, version 3 :** La meilleure réponse consiste à mesurer au lieu de raconter. En 2010, l'équipe de Candy Gunther Brown a testé, au Mozambique, l'ouïe et la vue de 24 personnes prises à la suite, avant et après une prière faite près d'elles : les résultats s'améliorent nettement. En 2026, un essai par tirage au sort sur 180 patients trouve que cinq minutes de prière en leur présence font baisser la douleur et l'anxiété déclarées davantage que cinq minutes de musique. Ici, on ne garde pas seulement les réussites. Le tri après coup n'explique donc pas tout. On peut aussi dire que des proches qui prient et remercient ne cherchent pas à prouver quelque chose : ils racontent ce qu'ils ont vécu, et l'argument n'a rien à leur reprocher.
+- **Réplique, version 3 :** L'essai de 2026 donne un vrai résultat, et il faut le dire. Mais il confirme la méthode de l'argument, car il compte tous les patients et compare. De plus, la douleur et l'anxiété sont déclarées par des gens qui savaient si l'on priait pour eux : un moment d'attention et d'espoir peut suffire à soulager. Six semaines plus tard, la différence sur la douleur n'est plus nette. L'étude du Mozambique est petite, et son résumé ne signale aucun groupe sans prière. Aux Pays-Bas, des médecins ont examiné 27 récits de guérison choisis parmi 83 : onze remarquables, aucun inexpliqué. Ces travaux montrent que la question peut s'étudier. Ils ne rendent pas aux témoignages triés après coup la valeur de preuve que l'argument leur retire. Remercier reste permis ; en faire une preuve, non.
+- **Attaque tentée :** Aucune erreur décisive : les études qui évitent une partie du tri après coup sont petites ou ne trouvent rien d'inexpliqué. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Un récit de prière exaucée ne devient un indice que si l'on connaît aussi les prières restées sans effet et ce que le hasard aurait donné. Les témoignages, choisis parce qu'ils ont réussi, ne donnent ni l'un ni l'autre. Les croyants qui veulent mesurer la prière le savent : ils comptent tous les cas et prennent un groupe de comparaison. Le témoignage seul ne prouve donc pas que Dieu répond.
+- **Faits contrôlés :** L'étude, prospective et sans groupe témoin mentionné, porte sur 24 sujets consécutifs (14 ouïe, 11 vue) et mesure une amélioration de l'ouïe (P<0,003) et de la vue (P<0,02) après la prière en présence. [exact] ; 27 cas choisis selon des critères parmi 83 signalements : onze guérisons « médicalement remarquables », aucune « médicalement inexpliquée ». [exact] ; Essai randomisé publié (Ann Fam Med 24/3, 2026, p. 192-197), 180 patients, 90 prière et 90 musique : la douleur baisse davantage avec la prière (1 à 2 points) tout de suite et à 2 semaines, mais pas de façon significative à 6 semaines ; l'anxiété baisse davantage (environ 2 points) tout de suite, à 2 et à 6 semaines. Ni patients ni prieurs en aveugle, témoin sans contact humain équivalent : placebo et présence non écartés. Financement par le Global Medical Research Institute, auquel des auteurs sont liés. [imprécis]
+- **Motif de Claude :** Des récits retenus parce qu'ils ont réussi ne permettent pas d'écarter le hasard. Les essais cités comptent justement tous les cas : ils ouvrent une autre voie de preuve, sans rendre leur force aux témoignages triés.
+- **Motif de Codex :** Les récits des rescapés ne disent pas combien de prières ont échoué. Les études qui comptent aussi les échecs ne rendent pas cette information aux témoignages sélectionnés.
+- **Sources ajoutées :** S-3261, S-3262, S-3263
 
 ## O-049 Les plus intelligents et les grands savants ne croient pas
 

@@ -13,6 +13,7 @@ date: 2026-12-29
 - `data/videos/` garde l'avis du premier lecteur, `data/tri.json` l'avis du second, la décision et le regroupement des doublons. C'est `tri.json` qui fait foi.
 - `data/traductions/` contient la traduction A avec l'analyse de chaque mot, `data/traductions_controle.json` la traduction B et la comparaison, `data/affirmations/` les 18 chaînes de sources, `data/propositions.json` les corrections **non appliquées**.
 - `dossier.mjs fiches` ajoute aux entrées des lignes « Entendu dans », « Textes traduits » et « Affirmations remontées ». Elles viennent de `data/` : le texte jugé ne change pas.
+- **Session 2 (T-19).** `revisions.mjs` : `file2` (ce qui reste à reprendre), `resolus` (compte par camp), `cartes <fichier>` (arguments ouverts), et les seconds passages à partir de R-12, avec un champ `neuf` obligatoire. `integrer_lot.mjs <lot> <controles>` applique les corrections du vérificateur et ajoute le lot. Consignes : `data/revisions/consigne_*.md`.
 - Firecrawl et Composio sont facturés : non utilisés, à la demande du responsable.
 - Le dépôt est un coffre [Obsidian](https://obsidian.md). Les liens `[[Nom]]` y sont cliquables, pas sur GitHub ; les pages de `GRAND_PUBLIC/` et `DEV/` utilisent des liens ordinaires.
 - Les fiches de `Dossier_Dieu/`, la page des arguments et les tableaux de résultats sont **écrits par script**. Modifier les données, pas les pages.

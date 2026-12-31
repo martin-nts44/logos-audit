@@ -5,7 +5,7 @@ statut_epistemique: "debattu"
 auteur_initial: "claude"
 verifie_par: "codex"
 confiance: "moyenne"
-derniere_maj: "2026-12-29"
+derniere_maj: "2026-12-31"
 tags: [recherche, dieu, dossier, pour]
 ---
 
@@ -18,7 +18,7 @@ tags: [recherche, dieu, dossier, pour]
 | P-026 | Le Big Bang prouve que l’univers a été créé | Affaibli |
 | P-027 | L’univers est réglé avec précision pour permettre la vie | Ouvert (version 2) |
 | P-028 | L’ordre du début de l’univers : une chance sur 10^(10^123) | Affaibli |
-| P-029 | La vie et l’information de l’ADN sont trop improbables sans intelligence | Affaibli |
+| P-029 | La vie et l’information de l’ADN sont trop improbables sans intelligence | Affaibli (version 2) |
 | P-030 | Certains organes du vivant ne peuvent pas s’être formés par étapes | Réfuté |
 | P-031 | L’explosion cambrienne est trop brusque pour l’évolution | Affaibli |
 | P-032 | La mécanique quantique prouve qu’un esprit crée la réalité | Réfuté |
@@ -29,12 +29,12 @@ tags: [recherche, dieu, dossier, pour]
 | P-037 | Isaïe 53 annonce la Passion, dans un manuscrit antérieur à Jésus | Affaibli |
 | P-038 | Daniel 9 donne au jour près l’entrée de Jésus à Jérusalem | Réfuté |
 | P-039 | Huit prophéties accomplies : une chance sur 10^17 | Réfuté |
-| P-040 | Un code caché dans la Genèse annonce l’avenir | Affaibli |
+| P-040 | Un code caché dans la Genèse annonce l’avenir | Réfuté (version 2) |
 | P-041 | Le linceul de Turin est le drap de Jésus | Affaibli |
-| P-042 | Des hosties changées en chair et en sang ont été analysées | Affaibli |
-| P-043 | Le miracle du soleil à Fatima, le 13 octobre 1917 | Affaibli |
+| P-042 | Des hosties changées en chair et en sang ont été analysées | Affaibli (version 2) |
+| P-043 | Le miracle du soleil à Fatima, le 13 octobre 1917 | Affaibli (version 2) |
 | P-044 | L’image de Guadalupe n’a pas été faite de main d’homme | Affaibli |
-| P-045 | Des guérisons inexpliquées sont constatées, à Lourdes et ailleurs | Affaibli |
+| P-045 | Des guérisons inexpliquées sont constatées, à Lourdes et ailleurs | Affaibli (version 2) |
 | P-046 | Des mourants ont vu des scènes réelles, hors de leur corps | Affaibli |
 | P-047 | Des manuscrits nombreux et l’archéologie confirment les Évangiles | Affaibli |
 | P-048 | L’essor du christianisme et la survie d’Israël sont inexplicables sans Dieu | Affaibli |
@@ -86,6 +86,16 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif de Codex :** Les bornes proposées par Barnes ont une justification physique, mais leur choix et la répartition des valeurs pèsent sur le résultat. Le désaccord porte sur la valeur de ce modèle pour estimer ce que donnerait un univers sans intention.
 - **Sources ajoutées :** S-028, S-3074, S-3075
 
+### P-027, ce qui décide
+
+- **Prémisses :** De petits changements de certaines constantes rendraient la vie impossible. ; Un tel réglage est très improbable sans intention. ; Il l’est beaucoup moins si un créateur voulait la vie. ; Prémisse que personne ne dit : les constantes auraient pu être autres, et l’on sait dans quelles limites et avec quelles chances.
+- **Prémisse décisive :** On peut donner une probabilité fiable aux constantes de la physique sans avoir observé d’autres univers.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Luke Barnes répond que toute théorie à constantes libres pose ce problème, et que la physique le règle déjà. Elle borne les valeurs par l’échelle de Planck, ou n’impose pas une répartition égale. Refuser ces probabilités pour le réglage obligerait donc à les refuser aussi dans des tests ordinaires.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Timothy McGrew et ses coauteurs soulignent que, si toute valeur réelle est possible à égalité, aucune probabilité ne peut être calculée : toute zone finie, petite ou énorme, reçoit zéro. Mark Colyvan et d’autres le disent aussi. Choisir des limites ou une autre répartition serait alors arbitraire.
+- **Ce qui la rendrait plus probable :** Une méthode de répartition admise en physique, qui réussit à prédire des constantes mesurées ensuite, et qui donne le même ordre de grandeur quel que soit le choix de départ.
+- **Ce qui la rendrait moins probable :** Une théorie plus profonde qui fixe les constantes sans aucune liberté. Ou la preuve que le résultat change du tout au tout selon la répartition choisie.
+- **Sources de la carte :** S-3074, S-028
+
 ## P-028 L’ordre du début de l’univers : une chance sur 10^(10^123)
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
@@ -103,7 +113,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-029 La vie et l’information de l’ADN sont trop improbables sans intelligence
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un concepteur de la vie, identifié ensuite à Dieu
 - **L'argument** (Fred Hoyle pour les calculs, Stephen Meyer, Signature in the Cell (2009), pour l’information) : Obtenir au hasard une protéine précise de 80 éléments a une chance sur 10^104, et une cellule en demande des centaines. L’ADN contient en outre des instructions codées. Partout où nous voyons naître une information de ce genre, elle vient d’un esprit. La meilleure explication de la première cellule est donc une intelligence.
@@ -115,6 +125,22 @@ tags: [recherche, dieu, dossier, pour]
 - **Ancien avis d'un second Claude, remplacé par Codex :** réfuté. Le calcul est mal posé : il vise une seule suite exacte tirée d'un coup, alors que beaucoup de suites conviennent et que des essais peuvent s'accumuler. Dire que ce genre d'information vient toujours d'un esprit est aussi faux, car la sélection en produit ; l'origine de la vie reste ouverte, ce qui n'est pas un indice d'intelligence.
 - **Entendu dans :** [V-01 à 16:40](https://www.youtube.com/watch?v=h6rmg7L-3FI&t=1000s), [V-04 à 38:48](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=2328s), [V-04 à 42:12](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=2532s), [V-09 à 9:53](https://www.youtube.com/watch?v=TSyYf_Kokos&t=593s), [V-11 à 19:24](https://www.youtube.com/watch?v=0Gkxo2WHHlE&t=1164s), [V-17 à 4:50](https://www.youtube.com/watch?v=RcEkl3CiqUQ&t=290s), [V-18 à 14:50](https://www.youtube.com/watch?v=eiurNQntyqQ&t=890s)
 - **Sources :** S-363
+
+### P-029, version 2 (lot R-17)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** Le vieux calcul (une chance sur 10^104) est abandonné : il tirait une seule suite exacte. La défense vise l'étape d'avant le tri naturel ; l'attaque montre que cette étape commence à être explorée.
+- **Élément neuf :** Le calcul d'Eugene Koonin (2007), qui n'invoque aucun concepteur, remplace celui d'une protéine précise ; il vise le système de copie et de traduction entier. En face : des ARN trouvés au hasard qui copient de l'ARN (équipe Holliger, 2026).
+- **Argument corrigé :** Pour évoluer, un vivant doit déjà se copier et fabriquer ses protéines d’après un code. Le tri naturel ne peut donc pas expliquer l’origine de ce premier système : il en dépend. Le biologiste Eugene Koonin, qui n’invoque aucun concepteur, estime qu’un tel système couplé n’a pratiquement aucune chance d’apparaître par hasard dans notre seul univers observable ; il compte sur une infinité d'univers. Or, quand nous remontons à la source d’instructions codées qui remplissent une fonction, nous trouvons un esprit. La meilleure explication de la première cellule est donc une intelligence (Stephen Meyer, Signature in the Cell, 2009, et sa réponse à Dennis Venema, 2011).
+- **Critique, version 2 :** « Pratiquement aucune chance par hasard » ne vaut que pour un départ déjà complet, et Koonin dit lui-même que son modèle n'est pas réaliste. Les chercheurs cherchent un départ plus simple : une molécule capable de se copier, avant le code et les protéines. En 2001, Anthony Keefe et Jack Szostak ont trouvé des protéines utiles parmi des suites tirées au hasard. En 2026, l'équipe de Philipp Holliger a trouvé de même trois petits ARN capables de copier de l'ARN ; l'un d'eux, amélioré au laboratoire et nourri de briques toutes prêtes, a fait son double, puis une copie de lui-même, en deux étapes séparées et très lentes. Rien de cela n'est encore une cellule. Mais l'argument passe de « nous ne savons pas » à « c'est un esprit », et tous les esprits que nous connaissons sont eux-mêmes des vivants.
+- **Réplique, version 2 :** Dennis Venema objecte que mutations et tri créent de l’information nouvelle. Meyer répond que cela vaut pour un vivant qui se copie déjà ; son argument porte sur l’étape d’avant. Des chercheurs proposent un départ plus simple, un ARN capable de se copier. C’est la meilleure réponse, mais le passage de cet ARN à un code qui fabrique des protéines reste, selon Koonin, un problème très difficile. Lui-même fait appel à une infinité d’univers pour rendre le hasard suffisant. L’explication par un esprit s’appuie au moins sur un type de cause que nous voyons agir. Elle reste une comparaison entre hypothèses, et un chemin chimique démontré la renverserait.
+- **Attaque tentée :** Le chiffre 10^104 est la chance de tirer une seule suite exacte ; ce n'est pas la chance d'obtenir une suite qui fait le travail, et l'argument passe de l'une à l'autre. (type : logique, force : forte)
+- **Défense tentée :** Le premier système qui se copie et traduit un code ne peut pas venir du tri naturel, puisque ce tri le suppose. Par hasard seul, il est hors de portée dans un univers fini, selon le calcul simplifié d’un biologiste évolutionniste. La seule cause connue par expérience capable de produire des instructions codées est un esprit : c’est donc la meilleure explication (Meyer).
+- **Faits contrôlés :** Au laboratoire de biologie moléculaire du MRC (Cambridge, équipe Holliger), trois petits ARN sans parenté tirés de suites au hasard ont montré une activité de copie ; après évolution, QT45 (45 nucléotides), à partir de triplets fournis et dans de la glace eutectique légèrement alcaline, synthétise son brin complémentaire et, dans une réaction séparée avec des substrats choisis, une copie de lui-même, avec environ 0,2 % de rendement en 72 jours : ce n'est pas un cycle d'autoréplication complet. [imprécis] ; Dans un calcul-jouet volontairement généreux, Koonin estime à moins de 10^-1018 la probabilité qu'un système couplé de copie et de traduction apparaisse par hasard dans un seul univers observable ; il en conclut que, dans un multivers infini, son apparition par hasard est au contraire inévitable. [imprécis] ; Meyer précise que son livre porte sur l’information nécessaire à la première vie, et non sur l’évolution des vivants déjà existants. [exact]
+- **Motif de Claude :** L'improbabilité calculée vaut pour un système déjà complet formé d'un coup, pas pour un départ plus simple par un ARN qui se copie. Le passage au code reste inexpliqué, mais cette lacune ne suffit pas à conclure à un esprit.
+- **Motif de Codex :** Le calcul porte sur un système où copie et fabrication des protéines sont déjà réunies. La difficulté de passer d’une copie plus simple à ce système ne permet pas de classer une intelligence divine en tête des explications.
+- **Sources ajoutées :** S-3271, S-3272, S-3273
 
 ## P-030 Certains organes du vivant ne peuvent pas s’être formés par étapes
 
@@ -282,9 +308,11 @@ tags: [recherche, dieu, dossier, pour]
 - **Affirmations remontées à leur origine :** F-02 (Un peuple attendait un sauveur au Ier siècle, selon des auteurs non chrétiens). Voir [[Corpus_Affirmations]]
 - **Sources :** S-372
 
+- **Rectificatif du 2026-12-31 (juge Codex, calcul refait) :** « L’argument ne peut plus dépasser un facteur cent » est trop rapide. Ce plafond vaut seulement si des évangélistes inspirés par ces textes auraient sûrement raconté les huit accords. S’ils l’auraient fait une fois sur deux, le plafond est de deux cents. L’idée reste juste : tant que cette inspiration est possible, le nombre géant de Stoner ne tient pas.
+
 ## P-040 Un code caché dans la Genèse annonce l’avenir
 
-**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** Dieu auteur du texte hébreu de la Bible
 - **L'argument** (Doron Witztum, Eliyahu Rips, Yoav Rosenberg ; popularisé par Michael Drosnin en 1997) : En 1994, Witztum, Rips et Rosenberg ont cherché dans la Genèse des mots formés en sautant un nombre fixe de lettres. Les noms de 32 rabbins célèbres y sont plus proches de leurs dates que le hasard ne le prévoit, au seuil d’une chance sur 60 000. Ces rabbins ont vécu bien après la rédaction du texte. Son auteur connaissait donc l’avenir, et l’article a paru dans une revue de statistique reconnue.
@@ -296,6 +324,21 @@ tags: [recherche, dieu, dossier, pour]
 - **Ancien avis d'un second Claude, remplacé par Codex :** réfuté. Le résultat vient de la liberté laissée dans le choix des surnoms : on obtient aussi bien avec Guerre et Paix, et l'effet disparaît avec des experts indépendants. Le seuil d'une chance sur 60 000 ne prouve donc rien.
 - **Entendu dans :** [V-23 à 27:01](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=1621s)
 - **Sources :** S-373
+
+### P-040, version 2 (lot R-13)
+
+**Verdict en vigueur :** Réfuté (Claude : réfuté ; Codex : réfuté). Il change.
+
+- **Résumé de la tentative :** L'argument garde son texte. L'attaque et la défense s'accordent sur les essais refaits, qui n'ont rien trouvé ; la défense dit elle-même qu'il ne reste aucun résultat solide.
+- **Élément neuf :** Les deux essais du comité de l'Université hébraïque (Aumann, Bar-Natan, Furstenberg, Lapides, Rips) sur l'expérience voisine de Gans : rangs de 463 406 et 578 075 sur un million, ce que donne le hasard. Et effacer 50 lettres au hasard suffit en moyenne à supprimer l'effet de 1994.
+- **Critique, version 2 :** L'argument repose sur un seul appui : un résultat trop beau pour le hasard. Or cet appui a cédé. En 1999, quatre chercheurs ont montré, dans la même revue, qu'en choisissant les surnoms des rabbins avec une petite partie de la même liberté, on obtient un résultat aussi fort dans Guerre et Paix. Un comité de l'Université hébraïque a refait deux fois l'expérience voisine de Harold Gans, avec des données réunies par des experts extérieurs : selon le rapport signé par deux de ses membres, les deux essais ont donné ce que donne le hasard. De plus, effacer une cinquantaine de lettres au hasard suffit en moyenne à supprimer l'effet, alors que l'édition utilisée diffère sans doute davantage du texte ancien. Cela ne réfute ni la Bible ni Dieu, seulement cette preuve.
+- **Réplique, version 2 :** L'étude n'était pas une plaisanterie : elle a été relue, publiée, et prise au sérieux par de grands mathématiciens. Fabriquer un faux code montre qu'une erreur est possible, pas qu'elle a eu lieu. Il fallait donc refaire l'essai, et cela a été fait, par un comité où siégeaient Eliyahu Rips, l'un des auteurs, et Robert Aumann. Les deux essais n'ont rien trouvé. Un autre membre du comité et l'un des auteurs de 1994 contestent ce rapport, il portait sur une expérience voisine, et un échec ne prouve pas qu'aucun code n'existe. Mais il faut le dire honnêtement : il ne reste aujourd'hui aucun résultat solide sur lequel s'appuyer. Seul un nouvel essai, aux règles fixées d'avance et contrôlé par des gens extérieurs, pourrait rouvrir la question.
+- **Attaque tentée :** L'effet statistique, seule preuve de l'argument, n'est pas établi : il tient au choix des données et ne se retrouve pas dans des essais contrôlés. (type : fait, force : decisive)
+- **Défense tentée :** En 1994, une étude publiée dans une revue de statistique a trouvé, dans la Genèse, des noms de rabbins plus proches de leurs dates que le hasard ne le prévoit selon son test. Les auteurs disent avoir suivi des règles fixées par un expert. Ce qui tient aujourd'hui est modeste : un résultat curieux a été publié. Il n'établit ni un code, ni un auteur qui connaissait l'avenir.
+- **Faits contrôlés :** Le rapport signé par Aumann et Furstenberg, deux des membres du comité formé en 1996, dit que deux tests faits dans l'esprit des expériences de Gans (lieux de naissance et de mort de rabbins) n'ont pas confirmé le code. Un autre membre, Lapides, et Witztum contestent ce rapport : selon eux les données étaient viciées. [imprécis] ; McKay, Bar-Natan, Bar-Hillel et Kalai concluent que le résultat de 1994 reflète les choix faits en concevant l'expérience et en réunissant les données ; leurs nombreux essais n'ont rien détecté. [exact] ; Les deux essais du comité, sur des listes de lieux établies par des experts extérieurs, ont donné 463 406 et 578 075 sur un million, des rangs ordinaires pour le hasard ; ils rejouent l'expérience de Gans et non directement celle de 1994. Rips et Lapides étaient aussi membres ; Lapides, avec Witztum, soutient que les données étaient viciées et les essais sans valeur. [imprécis] ; Dans les essais de McKay et de ses collègues, supprimer 10 lettres au hasard affaiblit le résultat de 1994 d'un facteur moyen de 4 000 et en supprimer 50 l'élimine (avec une très grande variance) ; selon eux, il n'y a guère de chance que l'édition Koren soit proche, lettre à lettre, du texte original. [exact]
+- **Motif de Claude :** Un peu de liberté dans le choix des surnoms suffit à obtenir un résultat aussi fort dans Guerre et Paix, et les essais du comité n'ont donné que le hasard. La réplique reconnaît qu'il ne reste aucun résultat solide.
+- **Motif de Codex :** Le choix des surnoms permet de produire un résultat comparable dans un autre livre. Le seuil annoncé ne mesure donc pas le risque de trouver une coïncidence en profitant de cette liberté de choix.
+- **Sources ajoutées :** S-3202, S-3203, S-3204, S-373
 
 ## P-041 Le linceul de Turin est le drap de Jésus
 
@@ -314,7 +357,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-042 Des hosties changées en chair et en sang ont été analysées
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Dieu catholique, par la présence réelle du Christ dans l’hostie
 - **L'argument** (Ricardo Castañón Gómez, Franco Serafini) : À Lanciano, à Buenos Aires ou à Sokolka, des hosties auraient pris l’aspect du sang ou de la chair. Des médecins y ont reconnu du muscle du cœur, parfois en état de souffrance, et le groupe sanguin AB revient souvent. À Buenos Aires, l’ADN n’a pas pu être lu par les tests habituels. Des cas éloignés dans le temps et l’espace convergent donc vers une même personne.
@@ -328,9 +371,25 @@ tags: [recherche, dieu, dossier, pour]
 - **Affirmations remontées à leur origine :** F-09 (Des personnes ont porté des stigmates d'origine inexpliquée). Voir [[Corpus_Affirmations]]
 - **Sources :** S-377, S-376
 
+### P-042, version 2 (lot R-17)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** Une étude récente sur 25 cas ne trouve aucun sang humain. L'ADN illisible et le groupe AB, qui ne reliaient rien, sortent de l'argument, qui s'appuie maintenant sur le tissu observé au microscope. La conclusion ne change pas.
+- **Élément neuf :** Une étude de 2025 sur 25 hosties réellement signalées (Grzybowski et ses collègues) : aucune preuve de sang humain, des microbes à pigment rouge. Et le groupe AB n'a été déterminé que dans deux cas, Lanciano et Tixtla. En face, l'étude de Lanciano (Linoli, 1971) est réellement publiée.
+- **Argument corrigé :** À Lanciano, le professeur Odoardo Linoli a publié en 1971, dans une revue médicale, une étude qui reconnaît du muscle du cœur et un sang de groupe AB. À Sokolka, deux spécialistes de l’université de médecine de Bialystok ont dit reconnaître, en 2009, des signes typiques du muscle du cœur. Des médecins différents, à des époques différentes, arrivent donc au même tissu, là où la foi catholique affirme la présence du corps du Christ. Pour le cardiologue Franco Serafini, cet accord désigne une même origine : le Christ présent dans l’hostie.
+- **Critique, version 2 :** En 2025, une équipe polonaise a publié l'analyse de 25 hosties signalées pour leur aspect étrange. Aucune ne montrait de vraie preuve de sang humain, à part quelques cellules sans doute déposées par contact ; plusieurs portaient des microbes ou des champignons à pigment rouge ou rosé. Pour les auteurs, une contamination suffit à expliquer ces cas. Le résumé ne dit pas si Sokolka en fait partie. Quant à « une même origine : le Christ », cela ne suivrait pas même avec du vrai muscle : reconnaître un tissu n'est pas reconnaître une personne. Il faudrait des profils ADN lisibles et identiques, et aucun n'a été obtenu. Le groupe AB, souvent cité, n'a été déterminé que dans deux cas d'hosties, rappelle l'autrice catholique Stacy Trasancos, et des bactéries portent les mêmes marqueurs.
+- **Réplique, version 2 :** L'étude de 2025 montre que la plupart des taches rouges ont une cause banale, et le défenseur doit l'admettre. L'Église elle-même, disent ses auteurs, s'est montrée très réservée. Mais elle ne dit rien de Lanciano, où Odoardo Linoli a publié en 1971 une étude dans une revue médicale. Et à Sokolka, les deux spécialistes disent s'appuyer sur la forme des fibres et la place des noyaux, non sur une couleur. Il reste donc deux observations précises à recontrôler, en aveugle, avec des hosties témoins. Le défenseur doit pourtant reconnaître qu'une ressemblance de tissu n'identifie pas une personne, et n'exclut ni erreur ni contamination. La foi en la présence du Christ ne dépend pas de ces analyses.
+- **Attaque tentée :** Un ADN qu'on n'a pas pu lire et un groupe sanguin partagé par des centaines de millions de gens ne peuvent pas montrer que des échantillons viennent d'une même personne. (type : logique, force : decisive)
+- **Défense tentée :** Des spécialistes différents, à des décennies de distance, ont décrit le même tissu, du muscle du cœur, sur des hosties. Une moisissure peut expliquer une tache rouge, mais pas à elle seule une structure de fibres cardiaques. L’accord de ces observations avec la foi en la présence réelle désignerait le Christ (Serafini).
+- **Faits contrôlés :** Selon Trasancos, qui présente Kearse, les deux seuls miracles eucharistiques dont le groupe sanguin a été déterminé sont Lanciano et Tixtla, et aucun test n'a vérifié si le résultat AB venait de bactéries. [exact] ; À Sokolka, deux spécialistes de Bialystok ont, selon ce document catholique, fondé leur avis sur la structure des fibres. [exact] ; Sur 25 cas réels analysés, aucun n'a montré de preuve de sang humain ; on n'a trouvé comme matière humaine que des cellules de peau isolées et des globules rouges (contamination probable, très faible), et dans un cas un peu d'ADN masculin ; plusieurs échantillons portaient des microbes et champignons, dont des espèces à pigment rougeâtre. [exact]
+- **Motif de Claude :** Même un vrai muscle du cœur n'identifierait pas le Christ, faute de profils ADN lisibles et comparables, et la contamination n'est pas exclue. Il reste deux observations à recontrôler en aveugle, pas une preuve de la présence réelle.
+- **Motif de Codex :** Les observations de Lanciano et de Sokolka méritent un contrôle distinct des autres cas. Même du muscle cardiaque confirmé dans les deux échantillons ne permettrait pas d’en identifier la source au Christ.
+- **Sources ajoutées :** S-3275, S-3276, S-3277
+
 ## P-043 Le miracle du soleil à Fatima, le 13 octobre 1917
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Dieu catholique, par un signe public annoncé d’avance
 - **L'argument** (Tradition catholique ; étude détaillée de Philippe Dalleur (2021)) : Trois enfants avaient annoncé un signe pour ce jour précis, trois mois à l’avance. Entre 30 000 et 100 000 personnes étaient présentes, dont des sceptiques et des journalistes. Beaucoup ont vu le soleil pâlir, tourner et sembler tomber. Des témoins situés à plus de dix kilomètres, loin de l’émotion de la foule, ont aussi vu quelque chose.
@@ -343,6 +402,22 @@ tags: [recherche, dieu, dossier, pour]
 - **Entendu dans :** [V-04 à 54:33](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=3273s), [V-04 à 57:57](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=3477s)
 - **Affirmations remontées à leur origine :** F-05 (Une foule a vu une forme lumineuse à Zeitoun en 1968) ; F-06 (Une foule a vu le soleil bouger à Fatima en 1917) ; F-12 (Des statues hindoues ont bu du lait en septembre 1995). Voir [[Corpus_Affirmations]]
 - **Sources :** S-378
+
+### P-043, version 2 (lot R-17)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** L'annonce est décrite plus justement (un signe, sans dire lequel). Un croyant présent dit avoir revu les mêmes couleurs un autre jour ; la défense répond par les limites de l'explication par l'œil.
+- **Élément neuf :** La direction du regard des témoins lointains, étudiée par Philippe Dalleur (2021) : ils regardaient vers Fatima, pas vers le Soleil. Et, contre l'argument, le récit d'un avocat catholique présent, Domingos Pinto Coelho (16 octobre 1917).
+- **Argument corrigé :** Trois enfants avaient annoncé, trois mois à l’avance, un miracle pour ce jour et à cet endroit, sans dire lequel. Entre 30 000 et 100 000 personnes sont venues, croyantes ou non. Beaucoup ont vu un soleil pâle, facile à regarder, tourner et sembler tomber. Dès décembre 1917, le professeur Gonçalo Garrett en a donné une description précise. D’autres récits, recueillis bien plus tard, viennent de quatre lieux situés à plus de dix kilomètres. Selon l’étude de Philippe Dalleur (2021), ces témoins regardaient vers Fatima, et non vers le Soleil. Un signe annoncé, public, et sans cause naturelle connue désigne le plus probablement Dieu.
+- **Critique, version 2 :** La critique la plus forte vient d'un croyant présent. Dans A Ordem du 16 octobre 1917, l'avocat catholique Domingos Pinto Coelho raconte avoir vu les couleurs et la rotation. Mais la veille, dit-il, devant un soleil à demi voilé, il a revu les mêmes couleurs et la même rotation. Pour lui, le seul fait extraordinaire disparaît. Quant aux témoins lointains, Philippe Dalleur, qui défend l'événement, précise qu'ils regardaient vers Fatima et non vers le soleil. Ils décrivent donc autre chose que la foule, et le premier connaissait la prédiction. Et « sans cause naturelle connue » ne veut pas dire « causé par Dieu » : une foule venue pour voir un signe, un soleil voilé que l'on fixe, un œil qui se fatigue suffisent peut-être à expliquer l'essentiel.
+- **Réplique, version 2 :** Auguste Meessen explique la vision par l’effet d’un regard fixé sur un soleil voilé. Dalleur lui répond sur trois points. Meessen a essayé sans voir le disque tourner. Aucune lésion des yeux n’a été signalée, alors que fixer le Soleil en provoque souvent. Enfin, un berger placé au sud de Fatima dit avoir vu le soleil tomber vers Fatima, donc au nord, alors que le Soleil de midi est au sud. Ce dernier récit est tardif et ne peut pas tout porter. Mais une explication complète doit rendre compte de l’annonce, du disque facile à regarder et de ces directions, et aucune ne le fait de façon reconnue par tous.
+- **Attaque tentée :** L'annonce portait sur un signe à une date et en un lieu, pas sur un phénomène solaire, et les témoins lointains ne confirment pas ce que la foule a décrit ; le passage à Dieu n'est pas établi. (type : fait, force : forte)
+- **Défense tentée :** La date et le lieu étaient annoncés trois mois avant. Des milliers de personnes ont vu un disque pâle tourner et descendre. Des témoins éloignés disent l’avoir vu en direction de Fatima, parfois à l’opposé du Soleil : fixer le Soleil n’explique pas leurs récits. Un signe annoncé et inexpliqué, dans un contexte religieux, désigne Dieu (Dalleur pour les faits, tradition catholique pour la conclusion).
+- **Faits contrôlés :** Pinto Coelho, témoin catholique présent le 13, dit avoir revu peu après (« hier ») les mêmes couleurs et la même rotation devant un soleil à demi voilé ; il en reste au doute sur le miracle. [exact] ; Selon Dalleur, les quatre groupes lointains ne regardaient pas dans la direction du soleil ; le premier témoin s'est souvenu de la prédiction en regardant. [exact] ; Selon les récits réunis par Dalleur, un témoin de Minde, à 12 km au sud, regardait vers le nord, à l’opposé du Soleil de midi. [exact]
+- **Motif de Claude :** Un témoin catholique dit avoir revu les mêmes effets un autre jour, et « sans cause connue » ne mène pas directement à Dieu. L'annonce faite d'avance et le nombre de témoins restent à expliquer.
+- **Motif de Codex :** La date était annoncée, mais aucun phénomène solaire précis ne l’était. Le témoin qui a revu la rotation un autre jour et les directions différentes des récits lointains rendent incertaine l’identification d’un signe unique.
+- **Sources ajoutées :** S-2413, S-3274
 
 ## P-044 L’image de Guadalupe n’a pas été faite de main d’homme
 
@@ -360,7 +435,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-045 Des guérisons inexpliquées sont constatées, à Lourdes et ailleurs
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu qui agit encore dans le monde
 - **L'argument** (Bureau des constatations médicales de Lourdes, Craig Keener, Candy Gunther Brown) : À Lourdes, un bureau médical examine les dossiers depuis 1883, et l’Église n’a reconnu que 72 miracles sur des milliers de déclarations. Des historiens de la médecine ont relu les cas et jugent certaines guérisons sans équivalent connu. Craig Keener a rassemblé en deux volumes des témoignages du monde entier. Au Mozambique, une équipe a mesuré une meilleure audition et une meilleure vue juste après une prière. Dieu est la cause la plus simple.
@@ -372,6 +447,22 @@ tags: [recherche, dieu, dossier, pour]
 - **Entendu dans :** [V-03 à 11:16](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=676s), [V-03 à 17:50](https://www.youtube.com/watch?v=Tb9T-W7erY0&t=1070s), [V-23 à 10:58](https://www.youtube.com/watch?v=0wAy0Kptq3c&t=658s)
 - **Affirmations remontées à leur origine :** F-07 (Des guérisons restent inexpliquées à Lourdes) ; F-09 (Des personnes ont porté des stigmates d'origine inexpliquée) ; F-10 (Des corps de saints ou de maîtres ne se décomposent pas). Voir [[Corpus_Affirmations]]
 - **Sources :** S-137, S-138, S-380, S-125, S-012
+
+### P-045, version 2 (lot R-17)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** Les témoins cités par l'argument sont relus de près : ils disent « inexpliqué », pas « Dieu ». L'étude du Mozambique, trop petite, sort de l'argument.
+- **Élément neuf :** L'échantillon exact des historiens (411 guérisons de 1909 à 1914, et les 25 reconnues de 1947 à 1976) et leur conclusion : le phénomène « attend encore une explication scientifique ». En face, le médecin de Lourdes refuse lui-même de conclure au miracle.
+- **Argument corrigé :** À Lourdes, un bureau médical examine les dossiers depuis 1883, et l’Église n’a reconnu que 72 miracles sur des milliers de déclarations. Deux médecins et une historienne de la médecine ont réexaminé 411 guérisons de 1909 à 1914 et les 25 reconnues entre 1947 et 1976. Ils relèvent des faiblesses, mais concluent que le phénomène « attend encore une explication scientifique ». Des guérisons rares, examinées avec soin et survenues dans un lieu de prière, s’expliquent le mieux par l’action de Dieu (Craig Keener, Miracles, 2011).
+- **Critique, version 2 :** Les témoins cités ne disent pas ce que l'argument leur fait dire. Alessandro de Franciscis, longtemps responsable du bureau médical de Lourdes, précise que ce n'est pas à lui de dire si une guérison est miraculeuse : il constate, l'Église décide du reste. Les historiens François, Sternberg et Fee écrivent aussi que la plupart des quelque 4 500 guérisons admises autrefois datent d'avant la Seconde Guerre mondiale et reposaient sur des preuves fragiles. Aucune n'a été certifiée entre 1976 et 2006, alors que la médecine observait mieux. Surtout, il manque une comparaison : sur des millions de malades, combien guérissent de façon surprenante sans prier et sans aller à Lourdes ? Passer d'« inexpliqué » à « l'action de Dieu » demande une raison de plus, que ces dossiers ne donnent pas.
+- **Réplique, version 2 :** François, Sternberg et Fee soulignent les faiblesses des anciens dossiers, et l’absence de guérison certifiée entre 1976 et 2006. Pourtant ces mêmes auteurs ne concluent pas que tout est expliqué : pour eux, le phénomène attend encore une explication scientifique. La baisse des cas peut montrer que d’anciens diagnostics étaient fragiles ; elle peut aussi venir de critères plus stricts et de malades déjà soignés, qui ne remplissent plus les conditions. Craig Keener en tire qu’il faut juger cas par cas, sans exclure Dieu d’avance. Cela n’établit pas la cause : il faudrait savoir combien de malades semblables guérissent sans prière.
+- **Attaque tentée :** « Dieu est la cause la plus simple » ne suit pas de « inexpliqué » : les médecins cités comme témoins refusent eux-mêmes de tirer cette conclusion. (type : logique, force : forte)
+- **Défense tentée :** Le tri est sévère : 72 cas reconnus sur des milliers. Un réexamen publié dans une revue d’histoire de la médecine écarte bien des dossiers, mais juge que le phénomène reste sans explication scientifique. Pour qui n’exclut pas Dieu d’avance, le lien avec la prière fait de son action la meilleure explication (Keener).
+- **Faits contrôlés :** Alessandro de Franciscis, président du Bureau des constatations médicales de Lourdes de 2009 à avril 2026 (il n'en est plus le responsable), dit que ce n'est pas à lui de dire si une guérison est miraculeuse. [imprécis] ; Les auteurs estiment à environ 4 516 les « guérisons » admises entre 1858 et 1976 (ce ne sont pas les miracles reconnus par l'Église) ; la plupart datent d'avant la Seconde Guerre mondiale et reposaient sur des preuves assez fragiles. [imprécis] ; Les auteurs ont étudié 411 malades guéris de 1909 à 1914 et les 25 guérisons reconnues de 1947 à 1976, et jugent le phénomène encore sans explication scientifique. [exact]
+- **Motif de Claude :** Il manque une comparaison avec les guérisons surprenantes survenues sans prière, et « inexpliqué » ne désigne pas une cause. Quelques dossiers sérieux méritent tout de même un examen au cas par cas.
+- **Motif de Codex :** Même des guérisons bien documentées à Lourdes ne disent pas si elles y sont plus fréquentes que chez des malades comparables ailleurs. Leur rareté seule ne permet pas de les attribuer à Dieu.
+- **Sources ajoutées :** S-2417, S-137, S-3281
 
 ## P-046 Des mourants ont vu des scènes réelles, hors de leur corps
 

@@ -1,0 +1,17 @@
+.view-content.cerveau { position: relative; padding: 0; overflow: hidden; --c-fond: rgba(255,255,255,.94); --c-texte: #2c2a26; --c-doux: #5d5a52; --c-trait: #dcd9cf; }
+.view-content.cerveau.cerveau-sombre { --c-fond: rgba(33,33,43,.96); --c-texte: #eceaf4; --c-doux: #b9b7c4; --c-trait: #3b3b4a; }
+.cerveau canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; }
+.cerveau-barre { position: absolute; top: 12px; left: 12px; display: flex; gap: 6px; }
+.cerveau .cerveau-barre input, .cerveau .cerveau-barre button { background: var(--c-fond); color: var(--c-texte); border: 1px solid var(--c-trait); box-shadow: none; }
+.cerveau .cerveau-barre input { width: 210px; }
+.cerveau .cerveau-barre input::placeholder { color: var(--c-doux); }
+.cerveau-panneau { position: absolute; top: 54px; left: 12px; width: 300px; max-width: calc(100% - 24px); max-height: calc(100% - 190px); overflow-y: auto; padding: 8px; background: var(--c-fond); color: var(--c-texte); border: 1px solid var(--c-trait); border-radius: 8px; font-size: 13px; }
+.cerveau-tete { display: flex; justify-content: space-between; align-items: center; padding: 2px 6px 6px; }
+.cerveau .cerveau-tete button { background: none; box-shadow: none; color: var(--c-doux); padding: 4px; height: auto; }
+.cerveau .cerveau-ligne { display: block; width: 100%; height: auto; padding: 5px 6px; text-align: left; white-space: normal; line-height: 1.35; background: none; box-shadow: none; color: var(--c-texte); font-size: 13px; }
+.cerveau .cerveau-ligne:hover, .cerveau .cerveau-ligne:focus-visible { background: rgba(47,69,232,.12); }
+.cerveau-ligne span { margin-right: 7px; color: var(--c-doux); font-family: var(--font-monospace); font-size: 11px; }
+.cerveau-bulle { position: absolute; max-width: 320px; padding: 8px 10px; pointer-events: none; background: var(--c-fond); color: var(--c-texte); border: 1px solid var(--c-trait); border-radius: 8px; font-size: 13px; line-height: 1.35; z-index: 2; }
+.cerveau-bulle div { margin-top: 3px; color: var(--c-doux); font-size: 12px; }
+.cerveau-legende { position: absolute; left: 14px; bottom: 34px; color: var(--c-doux); font-size: 11.5px; line-height: 1.6; pointer-events: none; }
+.cerveau-legende span { display: inline-block; width: 8px; height: 8px; margin-right: 7px; border-radius: 50%; }

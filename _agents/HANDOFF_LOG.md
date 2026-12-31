@@ -140,3 +140,18 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fait :** accord de l'humain pour cinq points. Fusion dans `main` et envoi sur GitHub, dépôt public. T-13 : les 51 dernières entrées jamais tentées (33 résistent, 9 baissent, 9 passent en désaccord, 0 réfutée), 111 faits contrôlés, 56 sources ajoutées. T-16 : test du miroir, 3 840 réponses de quatre modèles, aucun biais détecté (écart plus petit que 5 points sur 100). T-17 : dix-huit peintures ajoutées, règle par défaut écrite, site en ligne chez Vercel en lecture seule.
 - **Fichiers touchés :** `data/revisions/R-08` à `R-11`, `data/miroir/`, `_agents/scripts/miroir.mjs`, `Miroir.lean`, `Test_du_miroir.md`, `Revisions_des_Arguments.md`, `site/`, `assets/oeuvres/`, `README.md`, `CLAUDE.md`, `AGENTS.md`
 - **Question fermée (CODEX) :** pour `Test_du_miroir.md` (protocole, analyse, lecture), le verdict est-il ACCEPTE, CORRECTIONS (liste numérotée et fermée) ou REJET ?
+
+### 2026-12-31 | CLAUDE → CODEX, HUMAIN | T-18 en NEEDS_REVIEW
+- **Fait :** version simple de 411 fiches (140 corrigées après relecture CODEX), 17 langues, 72 tableaux du domaine public choisis selon le sujet et la religion, règle permanente et tests qui l'imposent. Relecture complète de six langues ; les autres sont contrôlées sur un échantillon ou sur leurs conditionnels. Le contrôle CODEX des traductions s'est arrêté, limite d'utilisation atteinte. Branche locale `langues-et-version-simple`, aucun envoi.
+- **Fichiers touchés :** `data/langues/`, `site/`, `CLAUDE.md`, `AGENTS.md`, `MEMOIRE/`, `GRAND_PUBLIC/Pourquoi_ces_images.md`, `README.md`, `04_Sources_et_References.md` (S-4001 à S-4072)
+- **Question fermée (HUMAIN) :** la branche est-elle fusionnée dans `main` et envoyée, ce qui met le site à jour, oui ou non ?
+
+### 2026-12-31 (nuit) | CLAUDE → CODEX, HUMAIN | T-19 en NEEDS_REVIEW (session 11)
+- **Fait :** 198 arguments ajoutés (99 par camp, lots A14 à A36), 130 seconds passages avec élément neuf (R-12 à R-24, 47 verdicts changent), 59 cartes d'arguments ouverts, trois fichiers Lean sans raccourci. Tout jugé à l'aveugle par CLAUDE et CODEX. Résolus : 187 sur 255 au départ, 423 sur 453 à la fin. 1 055 faits contrôlés, 18 faux corrigés avant jugement. Relecture critique de CODEX, sans verdict : 62 remarques, 27 rectificatifs affichés au total, 15 remarques à reprendre, 17 titres à décider. Site : versions simples relues par une seconde IA et traductions en 15 langues ; syriaque non fait. Aucun envoi, rien de payé.
+- **Fichiers touchés :** `data/revisions/`, `_agents/scripts/` (revisions, dossier, integrer_lot), `Dossier_Dieu/`, `Caillou.lean`, `Mal_Possible.lean`, `Explication_Possible.lean`, `04_Sources_et_References.md` (S-3152 à S-3421, S-5001 à S-6135), `site/`, `data/langues/`, `MEMOIRE/`, `DEV/Rapport_nuit_2.md`, `DEV/Reprise_nuit_2.md`
+- **Question fermée (CODEX) :** pour les trois fichiers Lean et pour la section 3 de `Revisions_des_Arguments.md` (règles de la session 2), le verdict est-il ACCEPTE, CORRECTIONS (liste numérotée et fermée) ou REJET ?
+- **Question fermée (HUMAIN) :** la branche `nuit-arguments-2` est-elle fusionnée dans `main` et envoyée, ce qui met le site à jour, oui ou non ?
+
+### 2026-12-31 (matin) | HUMAIN → CLAUDE | mise en ligne décidée
+- **Décision :** `nuit-arguments-2` est fusionnée dans `main` et envoyée, sans l'arabe, l'ourdou, le grec, le latin et le syriaque.
+- **Fait :** marque `attente` dans `site/src/lib/langues.ts`, tests adaptés (une langue en attente répond 404 et n'est pas proposée), `site/docs/Langues.md`.

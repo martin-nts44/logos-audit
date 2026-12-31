@@ -5,7 +5,7 @@ statut_epistemique: "debattu"
 auteur_initial: "claude"
 verifie_par: "codex"
 confiance: "moyenne"
-derniere_maj: "2026-12-29"
+derniere_maj: "2026-12-31"
 tags: [recherche, dieu, dossier, contre]
 ---
 
@@ -19,14 +19,14 @@ tags: [recherche, dieu, dossier, contre]
 | O-177 | Sans Adam réel, le salut par Jésus n’a plus d’objet | Affaibli |
 | O-178 | Mourir trois jours n’est pas un vrai sacrifice | Affaibli |
 | O-179 | Ses contemporains juifs, les mieux placés pour juger, ne l’ont pas cru | Affaibli |
-| O-180 | Un Dieu infini ne peut pas dicter un texte à un homme fini | Affaibli |
+| O-180 | Un Dieu infini ne peut pas dicter un texte à un homme fini | Affaibli (version 2) |
 | O-181 | La flèche empoisonnée : la question de Dieu ne guérit personne | Affaibli |
 | O-182 | Un être divin peut se croire créateur et se tromper | Tient (version 2) |
-| O-183 | « Pourquoi quelque chose plutôt que rien ? » est une question mal posée | Affaibli |
+| O-183 | « Pourquoi quelque chose plutôt que rien ? » est une question mal posée | Ouvert (version 2) |
 | O-184 | Prouver Dieu par un livre qui tire son autorité de Dieu, c’est tourner en rond | Tient (version 2) |
-| O-185 | Dans la Genèse, les eaux sont déjà là avant la première parole | Tient (version 2) |
+| O-185 | Dans la Genèse, les eaux sont déjà là avant la première parole | Ouvert (version 3) |
 | O-186 | Si Dieu est la nature elle-même, personne n’a créé le mal | Affaibli |
-| O-187 | Un Dieu bienveillant aurait donné des conseils qui sauvent des vies | Ouvert (version 2) |
+| O-187 | Un Dieu bienveillant aurait donné des conseils qui sauvent des vies | Ouvert (version 3) |
 | O-188 | Le bien viendrait de Dieu, et le mal seulement de moi | Affaibli (version 2) |
 
 ## O-176 La morale vient de l’évolution et de la vie en groupe
@@ -101,7 +101,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-180 Un Dieu infini ne peut pas dicter un texte à un homme fini
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** Un livre saint reçu mot à mot comme la pensée même de Dieu, sans rien d’humain
 - **L'objection** (Abraham Joshua Heschel et Karl Barth (XXe siècle), tous deux croyants. L’idée est parfois prêtée au Maharal de Prague, qui donne en fait d’autres raisons) : Toute parole humaine est limitée : elle appartient à une langue, à une époque, à un esprit. Ce qui est sans limite ne peut pas y entrer tel quel. Un texte reçu par un homme n’est donc jamais la pensée de Dieu à l’état pur, seulement ce que cet homme a pu en saisir. Des croyants le disent. Pour le rabbin Abraham Heschel, la Bible, qui raconte la révélation, en est déjà une interprétation. Pour le théologien protestant Karl Barth, elle n’est pas la révélation elle-même, mais le chemin par lequel Dieu peut se faire entendre.
@@ -112,6 +112,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** L’argument confond transmettre exactement une pensée et transmettre toutes les pensées d’un être infini. Un seul commandement voulu dans les mots précis d’une langue humaine suffit comme contre-exemple à l’impossibilité de la dictée.
 - **Entendu dans :** [V-12 à 53:49](https://www.youtube.com/watch?v=jI3WSr7-KU4&t=3229s)
 - **Sources :** S-2707, S-2708, S-2709, S-2710, S-2025
+
+### O-180, version 2 (lot R-15)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** L'argument reçoit sa version la plus forte, celle de Spinoza, sans changer de conclusion. L'attaque répond qu'un texte fini peut être exactement voulu ; la défense passe de la dictée à la compréhension.
+- **Élément neuf :** Un défenseur publié d'une version plus forte : Spinoza (Traité théologico-politique, chapitre IV, lu en latin), pour qui la forme du message est changée par celui qui le reçoit. Du côté de l'attaque : le Coran (18, 109 et 43, 3) dit lui-même être en arabe pour être compris, et ne pas épuiser les paroles de Dieu.
+- **Argument corrigé :** Toute parole humaine appartient à une langue, à une époque, à un esprit. Pour Spinoza, ce que Dieu révèle est reçu selon les idées de celui qui l'entend : Adam a pris pour l'ordre d'un prince ce qui était une vérité éternelle, faute de connaissance. Un texte reçu par un homme n'est donc jamais la pensée de Dieu à l'état pur, seulement ce que cet homme a pu en saisir. Des croyants le disent aussi. Pour le rabbin Abraham Heschel, la Bible, qui raconte la révélation, en est déjà une interprétation. Pour le théologien protestant Karl Barth, elle n'est pas la révélation elle-même, mais le chemin par lequel Dieu peut se faire entendre. Un Dieu infini ne peut donc pas dicter sa pensée telle quelle à un homme fini.
+- **Réponse, version 2 :** L'argument mélange deux idées. Un livre ne peut pas contenir tout ce que pense un être infini : c'est vrai. Un être infini ne peut donc pas dicter un livre : cela ne suit pas. Pour dicter, il suffit de vouloir ces mots-là. Une lettre de trois lignes peut être exactement de son auteur sans contenir toute sa pensée. Le Coran, que beaucoup de musulmans tiennent pour reçu mot à mot, dit déjà les deux choses : Dieu en a fait un texte arabe pour qu'on le comprenne, et la mer ne suffirait pas comme encre pour écrire toutes ses paroles. L'argument reproche donc à cette croyance une prétention qu'elle n'a pas. Il reste une question honnête, celle du lecteur : bien comprendre ces mots demande une interprétation humaine.
+- **Réplique, version 2 :** La réponse habituelle distingue « incomplet » et « faux » : on peut dire peu et dire vrai. Spinoza vise autre chose. Des mots exacts peuvent être mal compris par celui qui les reçoit, parce qu'il les range dans ses propres idées. Selon lui, Adam et les Hébreux ont pris pour l'ordre d'un roi ce qui était une vérité éternelle, « par défaut de connaissance ». La forme même du message, un Dieu qui commande et punit, viendrait alors de l'homme. Celui qui tient un livre pour la pensée pure de Dieu doit donc garantir deux choses : que les mots sont exacts, et que l'homme n'y a rien mis de lui. L'exactitude des mots ne suffit pas à garantir leur compréhension.
+- **Attaque tentée :** L'argument passe de « un texte fini ne contient pas tout Dieu » à « un Dieu infini ne peut pas dicter ce texte ». Le premier est vrai et la tradition visée le dit elle-même ; le second n'en suit pas. (type : logique, force : decisive)
+- **Défense tentée :** Spinoza donne la version la plus forte. Un message n'arrive pas seulement incomplet : il est reçu selon les idées de celui qui l'entend, et parfois changé par elles. Une vérité que Dieu connaît comme éternelle, Adam l'a comprise comme l'ordre d'un prince, faute de savoir. Les visions des prophètes varient selon leur caractère et leurs opinions. Un texte reçu par un homme n'est donc jamais la pensée de Dieu à l'état pur.
+- **Faits contrôlés :** Coran 18,109 : la mer changée en encre pour les paroles de mon Seigneur (kalimāt rabbī) s'épuiserait avant elles, même avec une mer de renfort. [exact] ; Coran 43,3 : « Nous en avons fait un Coran arabe, afin que vous raisonniez (ou compreniez) » (laʿallakum taʿqilūn). [exact] ; Pour Spinoza, la révélation faite à Adam ne fut une loi que pour lui, et seulement par défaut de connaissance ; pour la même raison le Décalogue ne fut une loi que pour les Hébreux. [exact]
+- **Motif de Claude :** Qu'un texte ne contienne pas toute la pensée d'un être infini n'empêche pas cet être d'en choisir chaque mot : l'impossibilité de dicter ne suit pas. Il reste que l'homme comprend ces mots avec ses propres idées.
+- **Motif de Codex :** Dieu pourrait choisir quelques mots que le destinataire reproduirait fidèlement tout en se trompant sur leur sens. Le risque d’une interprétation humaine ne prouve donc pas que la dictée exacte soit impossible.
+- **Sources ajoutées :** S-3239, S-3240, S-3241
 
 ## O-181 La flèche empoisonnée : la question de Dieu ne guérit personne
 
@@ -157,7 +173,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-183 « Pourquoi quelque chose plutôt que rien ? » est une question mal posée
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** La question d’où part la preuve de Dieu par l’existence du monde
 - **L'objection** (Henri Bergson (1907) et Adolf Grünbaum (2004, 2009) pour la première raison ; Bertrand Russell pour le passage des choses au tout) : Trois raisons de la refuser. 1. Le néant n’est pas une vraie possibilité. Pour Bergson, supprimer une chose en pensée, c’est la remplacer par une autre : « plus rien du tout » est une idée vide. Et pourquoi le néant serait-il l’état normal, dont il faudrait expliquer l’absence ? demande Adolf Grünbaum. 2. « Pourquoi ? » suppose un but, donc quelqu’un qui l’a voulu : la réponse est cachée dans la question. 3. Nous sommes dans le monde. Ce qu’on peut demander d’une chose, on ne peut pas toujours le demander du tout, et personne ne le voit du dehors.
@@ -168,6 +184,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Demander une raison n’implique aucun but, et la difficulté de se représenter le néant ne rend pas la question absurde. La réplique montre surtout qu’il faut justifier la possibilité d’un autre monde et l’exigence d’une explication.
 - **Entendu dans :** [V-18 à 18:14](https://www.youtube.com/watch?v=eiurNQntyqQ&t=1094s), [V-18 à 13:05](https://www.youtube.com/watch?v=eiurNQntyqQ&t=785s), [V-16 à 20:07](https://www.youtube.com/watch?v=Q6m28472q6Q&t=1207s)
 - **Sources :** S-2071, S-2713, S-2065, S-025, S-2714
+
+### O-183, version 2 (lot R-17)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'idée que « pourquoi » suppose un but, qui ne tenait pas, est retirée. Maitzen répond d'avance à la reformulation des juges ; Leibniz avait pourtant déjà posé la question sans parler du rien.
+- **Élément neuf :** L'argument de Stephen Maitzen (2012, 2013) : « chose » ne désigne aucune sorte d'objet, donc la question n'a pas de réponse tant qu'on ne précise pas. En face, le texte français de Leibniz (1714, § 7), qui donne une seconde forme de la question, sans néant.
+- **Argument corrigé :** « Pourquoi y a-t-il quelque chose ? » paraît profond, mais « chose » n’y désigne aucune sorte d’objet. Demandez combien de « choses » vous tenez avec un stylo : le stylo, son capuchon, ses atomes ? Sans préciser la sorte, la question n’a pas de réponse. Précisez-la, et elle en a une : la science explique pourquoi il y a des manchots, des prunes ou des protons. Ajouter « matériel » ou « qui aurait pu ne pas exister » n’aide pas, car ces mots ne nomment pas non plus une sorte d’objet. La question est donc mal posée (Stephen Maitzen, 2012, 2013 et 2017). Adolf Grünbaum ajoute que rien ne montre que le néant soit l’état normal, dont il faudrait expliquer l’absence.
+- **Réponse, version 2 :** Il suffit de relire l'auteur de la question. En 1714, Leibniz part du principe que rien n'arrive sans une raison suffisante, puis demande pourquoi il y a quelque chose plutôt que rien. Il ajoute aussitôt une seconde demande, souvent oubliée : si des choses doivent exister, pourquoi existent-elles ainsi et non autrement ? Celle-là ne parle pas du néant, et ne demande pas de compter les choses. « Il existe au moins une chose qui aurait pu ne pas exister » est d'ailleurs une phrase claire, vraie ou fausse, même si l'on ne sait pas combien il y a de choses dans un stylo. On peut nier que tout ait une raison. Mais c'est alors refuser une réponse, pas montrer que la question est mal posée.
+- **Réplique, version 2 :** Alexander Pruss reformule la question : pourquoi existe-t-il des choses qui auraient pu ne pas exister ? Maitzen répond que l’ajout de « contingent » ne change rien : le stylo, son capuchon et ses atomes répondent tous à ce mot, qui ne désigne donc aucune sorte à expliquer. Si l’on explique les manchots, les prunes et les protons, puis qu’on demande encore pourquoi il y a « l’une de ces choses », on ne demande rien de plus. Leibniz dirait qu’il manque la raison de l’ensemble. Mais il faut alors montrer que l’ensemble est un objet de plus, qui réclame sa propre cause, et cela ne va pas de soi.
+- **Attaque tentée :** « Pourquoi ? » change de sens en route : la question de Leibniz demande une raison suffisante, pas un but, et elle a une seconde forme qui ne parle pas du néant. (type : logique, force : forte)
+- **Défense tentée :** « Chose » est un mot passe-partout. Une question « pourquoi » a besoin d’une sorte précise : manchots, protons. Quand on la précise, elle relève des sciences ; quand on refuse de la préciser, elle est vide. Dire « choses contingentes » ne nomme pas davantage une sorte. Il n’y a donc pas de question restante à laquelle Dieu serait la réponse (Maitzen).
+- **Faits contrôlés :** Leibniz tire du principe de raison suffisante la question « Pourquoi il y a plutôt quelque chose que rien ? », puis ajoute une seconde exigence distincte : à supposer que des choses doivent exister, rendre raison de ce qu'elles existent ainsi et non autrement. [imprécis] ; Maitzen soutient qu’ajouter « physique », « concret » ou « contingent » ne sauve pas la question, car ces mots ne remédient pas au vide du mot « chose ». [exact]
+- **Motif de Claude :** Le désaccord porte sur un point de fond : une fois chaque sorte d'objet expliquée, reste-t-il un ensemble à expliquer ? Maitzen le nie, Leibniz et Pruss l'affirment, et aucun ne montre d'erreur évidente chez l'autre.
+- **Motif de Codex :** On peut savoir qu’on tient quelque chose sans décider si le capuchon compte séparément. Reste à discuter si les explications particulières suffisent, ce qui suppose déjà une question compréhensible.
+- **Sources ajoutées :** S-2070, S-3284
 
 ## O-184 Prouver Dieu par un livre qui tire son autorité de Dieu, c’est tourner en rond
 
@@ -213,7 +245,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-185, version 2 (lot R-02)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. La défense montre que la NET Bible, citée par la critique, favorise elle aussi un verset 1 servant de titre.
 - **Réponse, version 2 :** La meilleure critique porte sur ce que l’on tire du silence. Le texte ne dit pas d’où viennent les eaux ; il ne dit pas non plus qu’elles existaient sans Dieu. Rachi, cité à l’appui, lit bien « quand Dieu commença à créer », mais il parle lui-même de la création des eaux : pour lui, elles sont venues avant la terre, pas avant Dieu. La Genèse laisserait alors la question ouverte, au lieu d’enseigner une matière déjà là. Cela ne renverse pourtant pas l’argument, qui vise seulement l’idée que cette page enseigne clairement une création à partir de rien. Sur ce point précis, il tient : la grammaire permet les deux lectures, et Justin, au IIe siècle, lisait déjà le passage ainsi.
@@ -224,6 +256,32 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** La page ne dit pas d'où viennent les eaux, et sa grammaire permet une lecture sans création à partir de rien. La réponse concède ce point : l'origine divine des eaux peut être crue, mais Genèse 1 ne l'enseigne pas clairement.
 - **Motif de Codex :** Même lu comme une phrase complète, le premier verset peut résumer la mise en ordre racontée ensuite. On peut donc croire, comme Rachi, que Dieu a créé les eaux sans trouver dans cette page un enseignement sur leur création à partir de rien.
 - **Sources ajoutées :** S-3034, S-2077
+
+### O-185, version 3 (lot R-21)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il change.
+
+- **Résumé de la tentative :** Des lecteurs juifs anciens lisaient les deux choses. Le texte lui-même ne dit ni « à partir de rien », ni d'où viennent les eaux.
+- **Élément neuf :** Le livre des Jubilés (2,2), relecture juive ancienne où Dieu crée les eaux le premier jour ; et l'étude de grammaire de Robert Holmstedt sur le premier verset.
+- **Argument corrigé :** Au verset 2, avant que Dieu dise un mot, il y a déjà une terre informe, un abîme et des eaux. Le texte ne dit jamais « que les eaux soient ». Le verset 1 peut se lire « Quand Dieu commença à créer… » : c'est le choix d'une grande traduction savante, la NRSVue, et Rachi, commentateur juif du Moyen Âge, l'expliquait déjà ainsi. Le récit commencerait alors avec une matière dont il ne dit pas l'origine ; Rachi, lui, pense que Dieu avait créé les eaux. Des croyants anciens l'ont compris de cette façon : la Sagesse (11.17) parle d'une matière sans forme, et Justin, chrétien du IIe siècle, dit que Dieu en a tiré le monde.
+- **Réponse, version 3 :** La meilleure réponse est celle de Jeremy Lyon (2019). Au verset 1, Dieu crée le ciel et la terre ; le verset 2 décrit la terre telle qu'elle vient d'être créée, encore vide et couverte d'eau. L'hébreu commence ce verset par « et la terre était », tournure qui, comme en Juges 8, 11 ou Jonas 3, 3, donne un détail sur ce qui précède. Les traductions anciennes, dont la grecque, lisent aussi « Au commencement, Dieu créa ». Et le livre des Jubilés, relecture juive ancienne de la Genèse, dit que Dieu créa les eaux le premier jour. Des lecteurs juifs n'y voyaient donc pas une matière sans origine. Cela rend cette lecture très défendable. Mais le verset 1 peut aussi être un titre, et le texte ne dit nulle part « à partir de rien » : la page reste ouverte.
+- **Réplique, version 3 :** La lecture opposée la plus solide fait du verset 1 un premier acte : Dieu crée tout, puis met en ordre ce qu'il a créé. Elle est ancienne et reste défendue. Mais elle a deux difficultés. Un hébraïsant, Robert Holmstedt, a étudié la grammaire de la phrase : pour lui, seules deux analyses sont plausibles, et aucune ne donne « Au commencement, Dieu créa ». D'autres ne le suivent pas. Ensuite, le récit nomme le ciel au deuxième jour et la terre au troisième : si tout était déjà créé au verset 1, il faut dire que ces mots y ont un autre sens. Rachi, lui, pense que Dieu avait créé les eaux, mais il remarque que le texte ne dit pas quand. Voilà le point : on peut croire à une création à partir de rien, et même la lire ailleurs dans la Bible. Cette page ne la formule pas.
+- **Attaque tentée :** Pas d'erreur décisive. La meilleure réponse lit le verset 1 comme un premier acte et le verset 2 comme l'état de la terre ainsi créée ; elle est solide, mais ne s'impose pas. (aucune erreur décisive trouvée, force : forte)
+- **Défense tentée :** Au verset 2, la terre informe, l'abîme et les eaux sont là avant la première parole, et le texte ne dit jamais d'où ils viennent. Si le verset 1 se lit « quand Dieu commença », c'est l'état de départ. S'il est un titre, il résume la suite. Dans les deux cas, cette page raconte la mise en ordre du monde et n'enseigne pas une création de toutes choses à partir de rien, sans la nier non plus.
+- **Faits contrôlés :** Lyon lit le verset 2 comme l'état de la terre créée au verset 1, en comparant avec Juges 8,11 et Jonas 3,3. [exact] ; Jubilés 2,2 range les eaux parmi ce que Dieu créa le premier jour. [exact] ; Holmstedt conclut à deux analyses linguistiquement plausibles de Genèse 1,1-3, dont aucune ne correspond à la traduction traditionnelle. [exact] ; Rachi remarque que l'Écriture n'avait pas encore dit quand les eaux furent créées, et en déduit que leur création précéda celle de la terre. [exact]
+- **Motif de Claude :** Tout dépend de la lecture du verset 1 : début d'une phrase ou titre d'un côté, premier acte créateur de l'autre. Les deux lectures ont des appuis anciens et savants, et le texte ne tranche pas.
+- **Motif de Codex :** Si le premier verset raconte un premier acte, les eaux peuvent déjà en être le résultat, tandis qu’un simple titre laisse leur origine en suspens. Les deux lectures ont des appuis dans la langue du récit.
+- **Sources ajoutées :** S-3387, S-3388, S-3389, S-3390
+
+### O-185, ce qui décide
+
+- **Prémisses :** Au verset 2, la terre informe, l’abîme et les eaux sont là avant la première parole de Dieu. ; Le texte ne dit jamais « que les eaux soient ». ; Le verset 1 peut se lire comme un début de phrase (« Quand Dieu commença à créer ») ou comme un titre du récit. ; Prémisse que personne ne dit : le verset 1 ne raconte pas lui-même un acte qui aurait produit la terre et les eaux du verset 2.
+- **Prémisse décisive :** Genèse 1.1 ouvre ou résume le récit ; il ne raconte pas un premier acte produisant la terre et les eaux du verset 2.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Celui qui lit ici une création à partir de rien suit Jeremy Lyon : le verset 1 est une phrase complète, le premier acte de Dieu. Le verset 2 décrit la terre telle qu’elle vient d’être créée. Sa tournure, « et la terre était », donne ailleurs un détail sur ce qui précède, comme en Juges 8.11 et Jonas 3.3.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Celui qui ne la lit pas ici, même s’il croit en Dieu, peut suivre l’hébraïsant Robert Holmstedt : seules deux analyses de la phrase sont plausibles, et aucune ne donne « Au commencement, Dieu créa ». De plus, le récit ne fait le ciel qu’au deuxième jour et la terre sèche qu’au troisième.
+- **Ce qui la rendrait plus probable :** Un témoin ancien qui lirait clairement « Quand Dieu commença à créer », ou des phrases hébraïques parallèles montrant que le premier mot demande cette lecture.
+- **Ce qui la rendrait moins probable :** Un témoin hébreu ancien qui lirait clairement « Au commencement », ou d’autres récits bibliques où une première phrase du même type raconte un acte, puis où « et la chose était » décrit son résultat.
+- **Sources de la carte :** S-3387, S-3389, S-3034
 
 ## O-186 Si Dieu est la nature elle-même, personne n’a créé le mal
 
@@ -255,7 +313,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-187, version 2 (lot R-02)
 
-**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque montre que l'eau bouillie était connue dans l'Antiquité : le silence n'est donc pas de l'ignorance sur ce point. La défense passe à l'eau salée et sucrée et aux mains lavées, plus solides.
 - **Réponse, version 2 :** L’argument lit le silence des livres saints comme un signe d’ignorance. Cela ne marche pas pour l’eau bouillie. Vers 400 avant notre ère, un traité attribué à Hippocrate demande déjà de faire bouillir l’eau de pluie, contre l’odeur et la toux il est vrai, et Hérodote raconte que le roi de Perse voyage avec de l’eau bouillie. Se taire là-dessus montre donc un choix de sujet, pas un savoir manquant. Il n’est pas sûr non plus que « quelques phrases » auraient suffi : au XIXe siècle, Semmelweis a dit clairement de se laver les mains, et on l’a rejeté. Reste la question la plus forte, que cela ne règle pas : pourquoi un Dieu bon n’aurait-il rien dit pour les femmes qui accouchent ?
@@ -266,6 +324,32 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** L'eau bouillie déjà connue affaiblit un exemple, mais l'absence de conseils vitaux, surtout pour les accouchements, reste mieux attendue d'auteurs humains. Le désaccord porte sur ce qu'un Dieu bon devrait mettre dans un livre saint.
 - **Motif de Codex :** L’usage ancien de l’eau bouillie montre qu’un auteur pouvait connaître ce procédé et le passer sous silence. L’absence de conseils pour prévenir les morts en couches reste surprenante dans un livre qui donne des consignes domestiques détaillées.
 - **Sources ajoutées :** S-3025, S-3026, S-2722, S-3027
+
+### O-187, version 3 (lot R-14)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'exemple contesté (l'eau bouillie, déjà connue) disparaît. L'attaque montre que la Bible parle de mains rincées ; la défense retourne ce fait : le conseil était à portée de main.
+- **Élément neuf :** Lévitique 15, 11 lu en hébreu parle déjà de mains rincées à l'eau, et le chapitre 12 traite de l'accouchée : le geste et la situation sont dans le même livre sans être réunis. L'exemple de l'eau bouillie est retiré.
+- **Argument corrigé :** Pendant presque toute l'histoire, environ un enfant sur deux est mort avant l'âge adulte, et beaucoup de femmes sont mortes en couches. Un Dieu qui sait tout savait comment les maladies se transmettent. Une phrase aurait aidé, sans aucune théorie : lavez-vous les mains avec soin avant d'aider une femme qui accouche. Le Lévitique règle l'impureté de l'accouchée et parle même de mains rincées, mais ne donne pas ce conseil. C'est ce qu'on attend d'auteurs qui savaient seulement ce que l'on savait à leur époque.
+- **Réponse, version 3 :** L'idée d'une main non rincée qui transmet quelque chose est dans le Lévitique (15, 11), même si la règle est rituelle et si des lecteurs juifs, comme Rachi, y voient un bain de tout le corps. Et « une phrase aurait aidé » reste à montrer. À Vienne, en 1847, Semmelweis n'a pas fait passer les mains sous l'eau : il exigeait une solution chlorée, et ses médecins venaient de la salle d'autopsie. Un simple rinçage, dans un village antique, aurait-il beaucoup changé ? On ne le sait pas. Un croyant peut aussi dire qu'un livre saint n'est pas un manuel de médecine : il parle du bien, de Dieu et du salut, et laisse aux hommes la recherche. S'il donnait un conseil, il faudrait demander pourquoi pas mille autres. Le silence sur les accouchements reste pourtant difficile à entendre pour celles qui en sont mortes.
+- **Réplique, version 3 :** Le sujet n'était pas écarté. Le Lévitique fixe des règles pour la femme qui vient d'accoucher (chapitre 12) et parle de mains rincées à l'eau (15, 11). Il a donc le geste et la situation, mais ne les réunit jamais. C'est naturel si l'auteur pense à la pureté rituelle ; c'est surprenant s'il sait ce qui tue les mères. Semmelweis a été rejeté parce qu'il n'était qu'un médecin contre d'autres. Une règle tenue pour divine a une autre force : des peuples entiers ont suivi des siècles durant des règles alimentaires sans explication. Dieu peut avoir une raison de se taire, mais ce silence correspond mieux à ce que des auteurs humains savaient. Que ce livre ne soit pas un manuel ne règle rien : il entre déjà dans ces détails.
+- **Attaque tentée :** L'exemple de l'eau bouillie est mal choisi, et « ne disent pas cela » est trop large : le Lévitique lie déjà les mains rincées à la transmission d'une impureté par le toucher. (type : fait, force : moyenne)
+- **Défense tentée :** Le Lévitique connaît le geste : il parle de mains rincées à l'eau, mais pour une impureté rituelle. Le même livre légifère sur l'accouchée, sans demander à celui qui l'aide de se laver les mains. À Vienne, en 1847, un lavage au chlore fait passer les morts de 18,3 % en avril à 2,2 % en juin. Une phrase était donc à portée du texte, sur un sujet qu'il traite déjà.
+- **Faits contrôlés :** Lévitique 15, 11 (we-yadav lo shataf ba-mayim, verbe shataf : rincer, laver à grande eau) prévoit qu'une personne touchée par l'homme atteint d'un écoulement, sans qu'il se soit rincé les mains, devient impure jusqu'au soir. La lecture rabbinique (Sifra, Rachi) y voit toutefois l'immersion de tout le corps de cet homme, pas un simple lavage des mains. [exact] ; Lévitique 15, 11 parle de celui qui a un écoulement et touche quelqu'un sans s'être rincé les mains à l'eau ; la personne touchée doit laver ses vêtements, se baigner et reste impure jusqu'au soir (Rachi comprend « rincer les mains » comme l'immersion du corps entier). [exact] ; À la première clinique de Vienne, la mortalité est de 18,3 % en avril 1847 (57 sur 312) et de 2,2 % en juin (6 sur 268), après la règle de lavage de la mi-mai. Elle avait déjà été basse, de 1,9 à 3,6 %, de janvier à mars, quand les visites à la morgue étaient rares. [exact]
+- **Motif de Claude :** Le silence du Lévitique s'accorde bien avec des auteurs humains, mais il ne pèse contre Dieu que si un livre saint devait donner des conseils de santé. Le croyant peut refuser cette attente, et l'autre camp peut la juger naturelle, puisque le texte règle déjà l'accouchement.
+- **Motif de Codex :** Le livre traite déjà des mains et des accouchements, ce qui donne du poids à son silence. Le désaccord porte sur le conseil qu’un auteur bienveillant aurait dû inclure dans des règles rituelles et sur le secours réel qu’il aurait apporté.
+- **Sources ajoutées :** S-3210, S-3211, S-3212
+
+### O-187, ce qui décide
+
+- **Prémisses :** Un Dieu qui sait tout savait comment les maladies se transmettent. ; Une phrase simple sur les mains lavées aurait sauvé des vies. ; Un Dieu bon, auteur d'un livre saint, y aurait mis cette phrase. ; Le Lévitique parle de l'accouchement et des mains rincées, mais ne donne pas ce conseil. ; prémisse que personne ne dit : un livre saint a aussi pour rôle de protéger la vie du corps, surtout quand il règle déjà la vie quotidienne.
+- **Prémisse décisive :** Un livre inspiré par un Dieu bon devrait contenir des conseils qui sauvent la vie du corps, et pas seulement ce qui sert au salut.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Augustin, cité par Galilée, écrit à propos de la forme du ciel que l'Esprit saint n'a pas voulu enseigner des choses inutiles au salut. Un croyant peut étendre cette règle à la médecine : le silence du livre vient alors de son but, et non de l'ignorance de son auteur.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Bob Seidensticker répond que la santé du corps et l'hygiène de base ne sont pas évidentes et méritaient une mention : faire bouillir l'eau, bien placer les latrines. Un livre qui entre déjà dans tant de détails pratiques n'avait pas de raison de taire ceux qui sauvent.
+- **Ce qui la rendrait plus probable :** Montrer que les règles de pureté du livre se présentent elles-mêmes comme des règles de santé. Montrer aussi, par l'histoire et la médecine, qu'un simple lavage des mains aurait nettement réduit les morts dans un village antique.
+- **Ce qui la rendrait moins probable :** Montrer que ces règles n'ont qu'un sens rituel pour leurs premiers lecteurs, ou qu'un lavage à l'eau seule aurait peu changé. Ces deux points s'étudient. Ce qu'un Dieu bon mettrait dans un livre, en revanche, ne s'observe pas.
+- **Sources de la carte :** S-3291, S-3292
 
 ## O-188 Le bien viendrait de Dieu, et le mal seulement de moi
 

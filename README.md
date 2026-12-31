@@ -4,6 +4,8 @@
 
 **[Ouvrir le site : croire-douter-verifier.vercel.app](https://croire-douter-verifier.vercel.app)**
 
+Chaque page existe en **version complète** et en **version simple**, et se lit en 17 langues, dont l'arabe, l'hébreu, le grec, le turc, le latin et l'araméen. Des IA ont traduit ces textes, et aucune personne parlant ces langues ne les a encore relus. [Comment ça marche](site/docs/Langues.md).
+
 **Peut-on prouver que Dieu existe ? Que valent les preuves, et que valent les objections ?**
 
 Ce projet passe au crible les arguments pour et contre Dieu avec la même grille dans les deux sens. Des IA cherchent, écrivent et se contredisent. Chaque affirmation a une source, et les preuves logiques sont vérifiées par ordinateur. Tout est public et refaisable.
@@ -44,8 +46,8 @@ Ce projet passe au crible les arguments pour et contre Dieu avec la même grille
 
 | | Réfuté | Affaibli | Ouvert | Tient | Juges en désaccord | Total |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Objections **contre** Dieu | 10 | 99 | 31 | 38 | 12 | 190 |
-| Arguments **pour** Dieu | 10 | 46 | 7 | 2 | 0 | 65 |
+| Objections **contre** Dieu | 29 | 127 | 50 | 74 | 9 | 289 |
+| Arguments **pour** Dieu | 37 | 89 | 18 | 19 | 1 | 164 |
 
 <!-- fin du bilan -->
 

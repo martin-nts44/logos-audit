@@ -18,7 +18,7 @@ export const ADRESSE = `http://localhost:${PORT}`;
 
 const ordinateur = { ...devices['Desktop Chrome'], viewport: { width: 1440, height: 900 } };
 const telephone = { ...devices['Desktop Chrome'], viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 };
-const lecture = /(pages|accessibilite)\.spec\.ts/;
+const lecture = /(pages|accessibilite|langues)\.spec\.ts/;
 const ecriture = /(parcours|securite)\.spec\.ts/;
 
 export default defineConfig({

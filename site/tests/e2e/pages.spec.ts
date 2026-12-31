@@ -248,7 +248,7 @@ test.describe('langues anciennes', () => {
     for (const c of ['/textes', ...PASSAGES.map(p => `/textes/${p.id}`), '/debat', ...DEBAT.map(a => `/debat/${a.id}`), '/origines', ...AFFIRMATIONS.slice(0, 6).map(a => `/origines/${a.id}`), ...EXEMPLES.slice(0, 4).map(i => `/arguments/${i}`)]) {
       await page.goto(c);
       for (const m of await morceaux(page, '\\u0590-\\u05ff')) { hebreu++; if (!/^(he|hbo|arc|yi)\b/.test(m.lang) || m.dir !== 'rtl') fautes.push(`${c} : « ${m.texte} » lang=${m.lang} dir=${m.dir}`); }
-      for (const m of await morceaux(page, '\\u0600-\\u06ff')) { arabe++; if (!/^(ar|fa)\b/.test(m.lang) || m.dir !== 'rtl') fautes.push(`${c} : « ${m.texte} » lang=${m.lang} dir=${m.dir}`); }
+      for (const m of await morceaux(page, '\\u0600-\\u06ff')) { arabe++; if (!/^(ar|fa|ur)\b/.test(m.lang) || m.dir !== 'rtl') fautes.push(`${c} : « ${m.texte} » lang=${m.lang} dir=${m.dir}`); }
     }
     expect(fautes.slice(0, 15)).toEqual([]);
     expect(hebreu, 'textes en hébreu affichés').toBeGreaterThan(0);

@@ -1,4 +1,7 @@
 import { defineMiddleware } from 'astro:middleware';
+import { dictionnaire } from './lib/dictionnaires.ts';
+import { SANS_VERSION, lireVersion, type Version } from './lib/langues.ts';
+import { traduireHtml } from './lib/traduire.ts';
 import { FERME, vitrine } from './lib/vitrine.ts';
 
 /**
@@ -21,16 +24,29 @@ const PERMISSIONS = ['accelerometer', 'autoplay', 'browsing-topics', 'camera', '
 /** Pages qui dépendent d'une personne : jamais gardées en mémoire, jamais indexées. */
 const PRIVE = /^\/(admin|suivi|confirmer|desinscription|proposer|api\/(proposer|suivre))(\/|$)/;
 
-export const onRequest = defineMiddleware(async ({ request, url, rewrite }, next) => {
+export const onRequest = defineMiddleware(async ({ request, url, rewrite, locals }, suivant) => {
+  // Second passage, après Astro.rewrite('/404') : la version est déjà connue, et la page sera traduite par le premier passage.
+  const v = locals.version ?? lireVersion(url.pathname, process.env.LANGUES_TEST === '1');
+  const premier = !locals.version;
+  locals.version = v;
+  /** Rend la page sans le début de l'adresse, puis met ses textes dans la version demandée. */
+  const next = async () => {
+    if (!premier || !v.prefixe) return suivant();
+    if (SANS_VERSION.test(v.chemin)) return rewrite('/404');
+    return enVersion(await suivant(v.chemin + url.search), v);
+  };
+  const chemin = premier ? v.chemin : url.pathname;
   if (!['GET', 'HEAD', 'OPTIONS'].includes(request.method)) {
     // Complète security.checkOrigin, qui ne regarde que les envois de formulaire : ici, tout envoi doit venir du site.
     const origine = request.headers.get('origin');
     if (origine !== url.origin) return poser(new Response('Envoi refusé : il ne vient pas de ce site.', { status: 403, headers: { 'Content-Type': 'text/plain; charset=utf-8' } }), url);
   }
+  // /fr/arguments : le français n'a pas de début d'adresse.
+  if (premier && /^\/fr(\/|$)/.test(url.pathname) && ['GET', 'HEAD'].includes(request.method)) return poser(new Response(null, { status: 301, headers: { Location: (url.pathname.slice(3).replace(/^\/{2,}/, '/') || '/') + url.search } }), url);
   if (vitrine()) {
     // Lecture seule : aucune page ne reçoit d'envoi, et ce qui dépend d'une base n'existe pas.
     if (!['GET', 'HEAD', 'OPTIONS'].includes(request.method)) return poser(new Response('Ce site ne reçoit rien pour le moment.', { status: 405, headers: { 'Content-Type': 'text/plain; charset=utf-8', Allow: 'GET, HEAD' } }), url);
-    if (FERME.test(url.pathname)) return poser(await rewrite('/404'), url);
+    if (FERME.test(chemin)) return poser(await rewrite('/404'), url);
     const r = poser(await next(), url);
     // Les pages sont les mêmes pour tous : l'hébergeur en garde une copie une heure, vidée à chaque mise en ligne.
     if (r.status === 200 && !r.headers.has('Cache-Control')) r.headers.set('Cache-Control', 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400');
@@ -38,6 +54,24 @@ export const onRequest = defineMiddleware(async ({ request, url, rewrite }, next
   }
   return poser(await next(), url);
 });
+
+/** Traduit une page, ou ajoute le début de l'adresse à une redirection. */
+async function enVersion(r: Response, v: Version): Promise<Response> {
+  const vers = r.headers.get('Location');
+  if (vers && /^\/(?!\/)/.test(vers)) {
+    const h = new Headers(r.headers);
+    h.set('Location', v.prefixe + vers);
+    return new Response(null, { status: r.status, headers: h });
+  }
+  if (!r.headers.get('Content-Type')?.includes('text/html') || !r.body) return r;
+  const h = new Headers(r.headers);
+  h.delete('Content-Length');
+  h.set('Content-Language', v.langue.html);
+  // Contrôles : la page étrangère telle qu'elle est avant sa traduction.
+  if (v.langue.code === 'x-source') return new Response(r.body, { status: r.status, headers: h });
+  const dico = await dictionnaire(v);
+  return new Response(traduireHtml(await r.text(), { dico, intl: v.langue.intl, mois: v.langue.mois, prefixe: v.prefixe, sansVersion: SANS_VERSION }), { status: r.status, headers: h });
+}
 
 function poser(reponse: Response, url: URL): Response {
   const h = reponse.headers;

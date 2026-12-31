@@ -34,10 +34,10 @@
 
   --serif: 'EB Garamond Variable', 'EB Garamond', 'Noto Serif Hebrew Variable', 'Amiri',
     'Noto Serif Devanagari Variable', 'Noto Sans Coptic', 'Noto Serif Ethiopic Variable',
-    'Noto Sans Brahmi', Garamond, 'Times New Roman', serif;
+    'Noto Sans Brahmi', 'Noto Sans Syriac', 'Noto Serif Bengali Variable', Garamond, 'Times New Roman', serif;
   --sans: 'Ysabeau Office Variable', 'Noto Serif Hebrew Variable', 'Amiri',
     'Noto Serif Devanagari Variable', 'Noto Sans Coptic', 'Noto Serif Ethiopic Variable',
-    'Noto Sans Brahmi', 'Segoe UI', system-ui, sans-serif;
+    'Noto Sans Brahmi', 'Noto Sans Syriac', 'Noto Serif Bengali Variable', 'Segoe UI', system-ui, sans-serif;
 
   --t-petit: 0.9375rem;
   --t-ui: 1.0625rem;

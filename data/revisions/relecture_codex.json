@@ -1,0 +1,629 @@
+[
+ {
+  "id": "P-079",
+  "type": "fait_faux",
+  "champ": "reponse",
+  "passage": "huit couples d’animaux",
+  "probleme": "Le décompte de 6,143-144 précise celui de 39,6. Il énumère quatre espèces, avec un mâle et une femelle pour chacune, soit huit bêtes et non seize.",
+  "propose": "huit bêtes réparties en quatre couples",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "P-081",
+  "type": "fait_faux",
+  "champ": "argument",
+  "passage": "à partir de 1675, avec Rømer",
+  "probleme": "Rømer a annoncé en 1676 le retard des éclipses d’Io dû au temps de trajet de la lumière. Huygens en a ensuite tiré une vitesse en utilisant la distance du Soleil.",
+  "propose": "En 1676, Rømer estime le temps de trajet de la lumière. Huygens en déduit ensuite une vitesse.",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "P-085",
+  "type": "fait_faux",
+  "champ": "reponse",
+  "passage": "le feu ne fume que si le bois est humide",
+  "probleme": "Même du bois sec peut fumer si la combustion est incomplète. Le texte présente un exemple ancien comme une loi physique.",
+  "propose": "Dans l’exemple ancien, l’humidité du bois est censée expliquer pourquoi certains feux fument.",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "O-212",
+  "type": "fait_faux",
+  "champ": "reponse",
+  "passage": "la plupart des théistes de l’Inde disent que Dieu met en ordre des atomes et des âmes éternels",
+  "probleme": "C’est notamment la position du Nyaya. Des courants théistes du Vedanta, comme celui de Ramanuja, font de Dieu la cause matérielle du monde et ne partent pas de ces atomes indépendants.",
+  "propose": "Dans l’école Nyaya, Dieu ordonne des atomes éternels et les âmes sont elles aussi éternelles.",
+  "certitude": "moyenne",
+  "suite": "ecartee",
+  "raison": "La source S-5112 (Hayes, 1991) dit bien que la plupart des théistes indiens admettent des atomes et des âmes éternels. Le Vedanta de Ramanuja est une exception réelle, que le mot « la plupart » laisse ouverte."
+ },
+ {
+  "id": "O-227",
+  "type": "fait_faux",
+  "champ": "argument",
+  "passage": "livres écrits 150 à 200 ans après sa mort, en 632",
+  "probleme": "Ibn Ishaq est mort en 767, soit 135 ans après 632. Sa biographie a donc été écrite avant la période indiquée, même si on la lit surtout dans des versions plus tardives.",
+  "propose": "Distinguer la biographie d’Ibn Ishaq, écrite avant 767, des versions qui nous l’ont transmise.",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "O-229",
+  "type": "fait_faux",
+  "champ": "argument",
+  "passage": "n’aurait provoqué une extinction de masse que sur environ 13 % de la surface du globe",
+  "probleme": "Les 13 % mesurent la surface des zones où l’astéroïde aurait dû tomber pour provoquer une extinction mondiale. La phrase les présente comme la surface frappée par l’extinction.",
+  "propose": "Seuls environ 13 % de la surface du globe auraient offert des lieux d’impact capables de déclencher une extinction de masse.",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "O-200",
+  "type": "homme_de_paille",
+  "champ": "reponse",
+  "passage": "Le texte hébreu ne sort donc pas du seul code de Hammurabi. Il puise dans un droit plus large, connu par plusieurs recueils. Cela réfute « copiée sur Hammurabi ».",
+  "probleme": "L’argument distingue déjà les deux recueils. L’existence d’une autre source écarte une source unique, mais laisse ouverte la dépendance directe défendue par Wright pour d’autres passages.",
+  "propose": "Distinguer l’emprunt à Hammurabi de l’hypothèse qu’il serait la seule source.",
+  "certitude": "forte",
+  "suite": "a_reprendre"
+ },
+ {
+  "id": "O-218",
+  "type": "homme_de_paille",
+  "champ": "reponse",
+  "passage": "L’objection suppose que toute cause agit en poussant, comme une boule de billard.",
+  "probleme": "Élisabeth demande aussi comment une âme sans étendue agit sur un corps. Un champ physique peut agir sans choc tout en ayant des effets localisés dans l’espace.",
+  "propose": "Distinguer l’absence de choc et l’absence de toute étendue.",
+  "certitude": "forte",
+  "suite": "reprise",
+  "raison": "Repris dans le lot R-23, avec un élément neuf, et rejugé par Claude et Codex."
+ },
+ {
+  "id": "O-223",
+  "type": "homme_de_paille",
+  "champ": "reponse",
+  "passage": "demander « de quelles particules est-elle faite ? » suppose déjà qu'elle est matérielle",
+  "probleme": "L’argument demande quels effets de l’âme on devrait observer sur les particules du cerveau. Il ne demande jamais de quoi l’âme est faite.",
+  "propose": "Répondre à la question de savoir si les expériences auraient détecté ces effets.",
+  "certitude": "forte",
+  "suite": "reprise",
+  "raison": "Repris dans le lot R-23, avec un élément neuf, et rejugé par Claude et Codex."
+ },
+ {
+  "id": "P-108",
+  "type": "homme_de_paille",
+  "champ": "reponse",
+  "passage": "Pour le convaincre, il faudrait une raison indépendante de la règle. L'argument n'en donne pas.",
+  "probleme": "L’argument invoque une règle plus générale sur les causes de même genre, appuyée par les exemples du veau et du yaourt. La réponse la réduit à une affirmation sur la conscience qui se prend elle-même pour preuve.",
+  "propose": "Discuter la portée des exemples et le classement du ressenti dans un genre à part.",
+  "certitude": "forte",
+  "suite": "a_reprendre"
+ },
+ {
+  "id": "P-090",
+  "type": "replique_a_cote",
+  "champ": "replique",
+  "passage": "On répond que les parties du cerveau, elles, sont reliées. Mais relier, c’est transmettre.",
+  "probleme": "La réponse distingue douze sujets déjà conscients de parties qui ne sont pas elles-mêmes des sujets. Faire parler les douze hommes conserve précisément ce que la réponse conteste.",
+  "propose": "Expliquer pourquoi le raisonnement vaudrait aussi pour des parties sans conscience propre.",
+  "certitude": "forte",
+  "suite": "a_reprendre"
+ },
+ {
+  "id": "O-224",
+  "type": "replique_a_cote",
+  "champ": "replique",
+  "passage": "on ajoute que l'union au corps le rend dépendant, pour rejoindre ce que l'on observe",
+  "probleme": "La réponse donne justement un exemple ancien de cette dépendance chez Thomas d’Aquin. La réplique le cite sans expliquer quelles observations auraient exigé un ajout à sa doctrine.",
+  "propose": "Préciser quels effets des lésions la doctrine ancienne ne permettait pas de prévoir.",
+  "certitude": "moyenne",
+  "suite": "a_reprendre"
+ },
+ {
+  "id": "P-093",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "Des enfants se souviennent d’une vie passée, et l’on a vérifié (Stevenson)",
+  "probleme": "Les vérifications portent sur la correspondance entre des propos et la vie d’un défunt. L’argument présente l’origine des souvenirs comme une hypothèse.",
+  "propose": "Des récits d’enfants correspondent à des détails de la vie de défunts (Stevenson)",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "O-221",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "On sait déjà que la vie est née de la chimie, sans créateur",
+  "probleme": "L’argument se limite explicitement à une origine naturelle probable. Il ne démontre ni sa certitude ni l’absence d’un créateur qui agirait par ces causes.",
+  "propose": "Une origine naturelle de la vie paraît déjà probable",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "P-098",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "Appliquer Isaïe 53 au Messie n’est pas une invention chrétienne",
+  "probleme": "Le titre tranche la question de l’origine. Les exemples établissent l’existence d’une lecture juive que la réplique reconnaît elle-même comme potentiellement postérieure au christianisme et influencée par lui.",
+  "propose": "Des textes juifs appliquent aussi Isaïe 53 au Messie",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "P-072",
+  "type": "contradiction",
+  "champ": "reponse",
+  "passage": "Ce Dieu ne prie pas",
+  "probleme": "La prière a été attribuée à Dieu alors que la réplique parle de la prière des humains et de son exaucement.",
+  "propose": "Ce Dieu n’exauce pas les prières",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "P-086",
+  "type": "contradiction",
+  "champ": "reponse",
+  "passage": "Il manque un troisième candidat : un événement sans raison qui le fixe d'avance, autrement dit le hasard.",
+  "probleme": "L’argument mentionne expressément le hasard et l’écarte parce qu’il n’y voit pas une cause. La réponse lui reproche de l’avoir oublié.",
+  "propose": "L’argument écarte le hasard, mais pourquoi faudrait-il une raison qui fixe le résultat d’avance ?",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "P-105",
+  "type": "contradiction",
+  "champ": "reponse",
+  "passage": "l'exemple de départ, naître handicapé",
+  "probleme": "L’argument ne prend jamais cet exemple. La réponse le lui attribue et le déclare en échec sur un cas que la cible met à part.",
+  "propose": "Une question distincte reste ouverte, celle des inégalités à la naissance.",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "O-241",
+  "type": "fait_faux",
+  "champ": "argument",
+  "passage": "Des analyses trouvent ensuite que le papyrus et l'encre paraissent anciens.",
+  "probleme": "La datation au carbone 14 porte sur le papyrus. L’analyse a identifié une encre au carbone compatible avec des encres anciennes, sans permettre de dater son application.",
+  "propose": "Le papyrus est ancien. L’analyse de l’encre ne permet pas de dire quand le texte a été écrit.",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "P-117",
+  "type": "fait_faux",
+  "champ": "argument",
+  "passage": "cette ligne droite et continue",
+  "probleme": "Les images montrent une chaîne de bancs et d’îlots séparés par des passes. La continuité de la crête sous la mer est une autre observation.",
+  "propose": "cet alignement de hauts-fonds et d’îlots",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "O-267",
+  "type": "fait_faux",
+  "champ": "argument",
+  "passage": "Selon la cosmologie classique, l’univers sort d’un point où aucune loi ne vaut : n’importe quoi peut en jaillir",
+  "probleme": "La relativité générale classique atteint une limite où elle ne décrit plus l’évolution. Elle ne prédit ni un point physique d’où sort l’univers entier ni la possibilité que tout en sorte.",
+  "propose": "Présenter l’absence de toute loi comme une hypothèse philosophique supplémentaire.",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "P-144",
+  "type": "fait_faux",
+  "champ": "argument",
+  "passage": "Dans chacune de nos cellules",
+  "probleme": "Les globules rouges humains matures n’ont plus d’ADN. Même si l’on acceptait le décodage proposé, il ne pourrait pas s’appliquer à chaque cellule.",
+  "propose": "Dans nos cellules qui contiennent de l’ADN",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "O-278",
+  "type": "fait_faux",
+  "champ": "argument",
+  "passage": "Les commandements reprennent ces phrases en les mettant à l’impératif.",
+  "probleme": "L’interdiction de fausser la balance ne figure pas dans les dix commandements. On la trouve ailleurs dans la Torah, par exemple en Lévitique 19,35-36.",
+  "propose": "Limiter le rapprochement avec le Décalogue au meurtre, au vol et à l’adultère, en distinguant ce dernier de la fornication.",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "P-147",
+  "type": "fait_faux",
+  "champ": "argument",
+  "passage": "En 1907, le médecin Duncan MacDougall a placé des mourants sur une balance très sensible.",
+  "probleme": "1907 est l’année de publication du compte rendu. MacDougall avait commencé ses pesées en 1901.",
+  "propose": "En 1907, le médecin Duncan MacDougall publie le compte rendu de ses pesées de mourants.",
+  "certitude": "moyenne",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "O-279",
+  "type": "fait_faux",
+  "champ": "reponse",
+  "passage": "Sa date suit le calendrier de la Pâque juive",
+  "probleme": "La fête chrétienne est liée historiquement à la Pâque juive, mais son calcul usuel repose sur une pleine lune ecclésiastique et un dimanche. Il ne suit pas le calendrier juif actuel.",
+  "propose": "Sa date garde un lien historique avec la Pâque juive, mais les Églises la calculent séparément.",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "P-133",
+  "type": "homme_de_paille",
+  "champ": "argument",
+  "passage": "Puis il ajoute « tu n’as pas à m’imposer la tienne », ce qui est une règle morale imposée à l’autre.",
+  "probleme": "Le simple énoncé sur la subjectivité de la morale n’engage pas son auteur à imposer une règle de tolérance. Ce deuxième engagement fournit la contradiction qu’il faudrait établir à partir du premier seul.",
+  "propose": "Réserver cette objection à ceux qui ajoutent une règle de tolérance valable pour tous.",
+  "certitude": "forte",
+  "suite": "a_reprendre"
+ },
+ {
+  "id": "O-270",
+  "type": "homme_de_paille",
+  "champ": "argument",
+  "passage": "La différence ne tient qu’au nombre, qui ne rend rien plus vrai.",
+  "probleme": "Le critère culturel discuté dans la réponse concerne le sens d’une croyance dans le milieu de la personne. Le réduire à un décompte des croyants permet de l’écarter sans en discuter la raison.",
+  "propose": "Distinguer ce qu’une culture reconnaît comme une croyance ordinaire du nombre de personnes qui la partagent.",
+  "certitude": "forte",
+  "suite": "a_reprendre"
+ },
+ {
+  "id": "O-282",
+  "type": "homme_de_paille",
+  "champ": "reponse",
+  "passage": "Une conversion à la pointe de l’épée n’explique pas ce rythme.",
+  "probleme": "L’argument propose une pression durable par le tribut et le statut social. Le délai des conversions ne réfute que la contrainte immédiate, que l’argument ne suppose pas.",
+  "propose": "Examiner ce que les chiffres permettent de dire du rôle du tribut et du statut social dans les conversions.",
+  "certitude": "forte",
+  "suite": "reprise",
+  "raison": "Repris dans le lot R-23, avec un élément neuf, et rejugé par Claude et Codex."
+ },
+ {
+  "id": "P-151",
+  "type": "homme_de_paille",
+  "champ": "argument",
+  "passage": "L’athée aussi croit des choses sans preuve complète : que l’univers existe sans cause voulue, que la vie est née de la matière, que sa raison est fiable, que les miracles rapportés sont tous faux.",
+  "probleme": "L’argument prête à tout athée des certitudes sur l’origine de la vie et sur chaque récit de miracle. Même une personne qui nie l’existence de Dieu peut suspendre son jugement sur ces points.",
+  "propose": "Préciser quelles affirmations supplémentaires sont défendues par les personnes visées.",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "P-112",
+  "type": "replique_a_cote",
+  "champ": "replique",
+  "passage": "Que d'autres aient aussi annoncé une victoire byzantine ne dit pas que Mahomet les a copiés",
+  "probleme": "La réponse invoque les annonces parallèles pour montrer que des gens pouvaient faire ce pari. Elle n’avance aucune accusation de copie.",
+  "propose": "Expliquer en quoi cette prévision aurait été plus difficile à faire que les annonces contemporaines.",
+  "certitude": "forte",
+  "suite": "reprise",
+  "raison": "Repris dans le lot R-23, avec un élément neuf, et rejugé par Claude et Codex."
+ },
+ {
+  "id": "P-134",
+  "type": "replique_a_cote",
+  "champ": "replique",
+  "passage": "Ce point est fort contre une conservation par la mémoire seule. Il l'est bien moins ici, car la thèse parle de deux chaînes.",
+  "probleme": "La réponse envisage déjà les deux chaînes et demande si la mémoire pouvait corriger l’écrit dont elle dépendait. Établir qu’on écrivait tôt ne montre pas que ce contrôle fonctionnait dans les deux sens.",
+  "propose": "Distinguer la transmission de la prononciation du contrôle des erreurs dans les copies.",
+  "certitude": "forte",
+  "suite": "a_reprendre"
+ },
+ {
+  "id": "O-241",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "Un papyrus ancien montre que Jésus avait une femme",
+  "probleme": "Même si le texte était ancien, l’argument dit seulement que des chrétiens auraient tenu Jésus pour marié. Il reste à établir que leur croyance rapporte un fait.",
+  "propose": "Un papyrus semble présenter Jésus comme marié",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "P-116",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "seule la chute explique notre contradiction",
+  "probleme": "L’argument présente la chute comme la meilleure explication des deux côtés de la condition humaine. Cela laisse place à d’autres explications.",
+  "propose": "La chute expliquerait à la fois la grandeur et la misère de l’homme (Pascal)",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "O-248",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "toujours aucun miracle filmé",
+  "probleme": "L’argument parle de l’absence d’images vérifiées de certains prodiges publics spectaculaires. Le titre étend ce constat à tout miracle et confond filmer et établir.",
+  "propose": "Où sont les images vérifiées des grands miracles publics ?",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "P-150",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "Des corps de saints restés intacts",
+  "probleme": "Le cas principal mentionne une peau abîmée et un visage noirci. C’est la conservation inhabituelle de certains tissus qui étonne le médecin.",
+  "propose": "Des corps de saints exceptionnellement bien conservés",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "P-151",
+  "type": "contradiction",
+  "champ": "replique",
+  "passage": "Le titre, qui veut que l’athée ait besoin de plus de foi",
+  "probleme": "Le titre affiché dit « autant de foi ». Seule la fin de l’argument parle de « plus de foi », sous condition.",
+  "propose": "La conclusion de l’argument, selon laquelle l’athée aurait besoin de plus de foi si les indices penchaient vers Dieu",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "P-146",
+  "type": "ton",
+  "champ": "reponse",
+  "passage": "La revue est consacrée aux sujets que la science ordinaire écarte.",
+  "probleme": "Cette formule discrédite la revue par les sujets qu’elle traite sans identifier de défaut dans l’évaluation de cette étude.",
+  "propose": "Supprimer cette phrase et garder les objections sur la méthode et la réplication.",
+  "certitude": "moyenne",
+  "suite": "a_reprendre"
+ },
+ {
+  "id": "O-301",
+  "type": "fait_faux",
+  "champ": "argument",
+  "passage": "La liste de tous les entiers tient dans un programme minuscule : « pars de un, ajoute un, recommence ».",
+  "probleme": "Ce programme ne donne jamais zéro ni les entiers négatifs.",
+  "propose": "Parler des entiers strictement positifs.",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "P-171",
+  "type": "fait_faux",
+  "champ": "replique",
+  "passage": "la région d’Israël, là où la loi devait s’appliquer",
+  "probleme": "La lecture locale peut limiter la liste des animaux aux espèces de la région. Les interdits alimentaires juifs s’appliquent aussi hors de la terre d’Israël, selon la distinction de la Michna (Kiddouchin 1, 9).",
+  "propose": "Distinguer la région où les animaux étaient connus du territoire où la loi s’applique.",
+  "certitude": "moyenne",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "O-306",
+  "type": "fait_faux",
+  "champ": "reponse",
+  "passage": "Sa faute est justement de n’avoir pas tranché.",
+  "probleme": "Honorius évite de trancher sur le nombre d’opérations du Christ, mais sa première lettre à Serge affirme une seule volonté du Christ. Réduire sa position au silence omet la formule même qui pose problème.",
+  "propose": "Mentionner la formule sur la volonté et traiter séparément la question de sa portée doctrinale.",
+  "certitude": "moyenne",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "P-195",
+  "type": "fait_faux",
+  "champ": "argument",
+  "passage": "Les traductions modernes l’ont retirée du texte.",
+  "probleme": "Certaines traductions modernes conservent les témoins célestes dans le texte de 1 Jean 5, 7. C’est le cas de la New King James Version, qui signale la variante en note.",
+  "propose": "Préciser que de nombreuses traductions modernes omettent cet ajout.",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "O-299",
+  "type": "homme_de_paille",
+  "champ": "argument",
+  "passage": "Descartes raisonne ainsi : Dieu a toutes les perfections, exister en est une, donc Dieu existe.",
+  "probleme": "Dans la cinquième Méditation, Descartes parle déjà de l’existence nécessaire et éternelle de Dieu. La cible exclut cette version, puis la réplique la présente comme une autre preuve après lui avoir accordé qu’elle échappe à l’exemple des pièces.",
+  "propose": "Examiner la nécessité chez Descartes ou retirer son nom de la version simplifiée.",
+  "certitude": "forte",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "P-170",
+  "type": "homme_de_paille",
+  "champ": "reponse",
+  "passage": "Deux idées sont mélangées : garder un récit stable et garder un récit vrai.",
+  "probleme": "L’argument dit expressément que le contrôle collectif ne garantit pas l’exactitude du récit de départ. Le cas de Hogg illustre cette distinction déjà admise.",
+  "propose": "Centrer l’objection sur les raisons de généraliser à partir du cas de Hogg.",
+  "certitude": "forte",
+  "suite": "a_reprendre"
+ },
+ {
+  "id": "O-303",
+  "type": "homme_de_paille",
+  "champ": "argument",
+  "passage": "Et des peuples entiers, des musulmans, des protestants, des disciples de Kabir et de Nanak, prient sans elles. L’image n’est donc pas nécessaire.",
+  "probleme": "L’interlocuteur cité défend une obligation religieuse pour tous. Montrer que des gens prient sans image répond à la question de savoir si on peut s’en passer, mais laisse ouverte celle de savoir si les textes le permettent.",
+  "propose": "Réserver les exemples à la possibilité de prier sans image et examiner la prescription à partir des textes.",
+  "certitude": "moyenne",
+  "suite": "a_reprendre"
+ },
+ {
+  "id": "O-312",
+  "type": "homme_de_paille",
+  "champ": "reponse",
+  "passage": "Contre cette version, dire « le bébé n’a rien signé » ne suffit plus.",
+  "probleme": "L’argument admet déjà qu’un traité engage les enfants à naître et demande en quoi cela justifie une peine. La réponse lui prête une objection sur la signature et lui demande alors de prouver que toute peine de ce genre serait injuste.",
+  "propose": "Répondre au passage de l’obligation héritée à la peine méritée.",
+  "certitude": "forte",
+  "suite": "a_reprendre"
+ },
+ {
+  "id": "P-184",
+  "type": "homme_de_paille",
+  "champ": "cible",
+  "passage": "L’idée répandue que le karma rendrait à chacun son dû par une loi sans contenu moral, comme la gravité.",
+  "probleme": "La comparaison rapportée par Hayes porte sur la régularité et admet un contenu moral. Même le commentaire cité dans la réplique le reconnaît, si bien qu’aucun des exemples ne défend la thèse dite répandue.",
+  "propose": "Citer un défenseur de cette lecture ou la présenter comme une confusion possible.",
+  "certitude": "moyenne",
+  "suite": "a_reprendre"
+ },
+ {
+  "id": "P-183",
+  "type": "replique_a_cote",
+  "champ": "replique",
+  "passage": "Supposer des auteurs assez prudents pour effacer toute trace, dans deux livres, demande une hypothèse de plus.",
+  "probleme": "La réponse envisage aussi quelques versets ajoutés à un livre ancien. Un rédacteur pouvait ajouter un rappel de la sortie d’Égypte sans avoir à effacer la moindre mention de Babylone.",
+  "propose": "Examiner les indices qui permettraient de dater les versets eux-mêmes.",
+  "certitude": "forte",
+  "suite": "reprise",
+  "raison": "Repris dans le lot R-23, avec un élément neuf, et rejugé par Claude et Codex."
+ },
+ {
+  "id": "O-327",
+  "type": "replique_a_cote",
+  "champ": "replique",
+  "passage": "Manfred Lang, qui discute son autre livre, sur les Actes des apôtres, juge bon de replacer leur auteur dans la culture grecque, avec des réserves.",
+  "probleme": "La réponse demande ce qui distingue un emprunt à Homère d’un emprunt à Jonas dans le récit de Marc. Un avis sur la culture grecque de l’auteur des Actes ne départage pas ces deux modèles.",
+  "propose": "Comparer les détails de la tempête chez Marc, dans Jonas et chez Homère.",
+  "certitude": "moyenne",
+  "suite": "reprise",
+  "raison": "Repris dans le lot R-23, avec un élément neuf, et rejugé par Claude et Codex."
+ },
+ {
+  "id": "P-152",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "À Zeitoun, des foules ont vu la Vierge au-dessus d’une église",
+  "probleme": "Le récit distingue une figure lumineuse vue par la foule et son identification par les témoins. Le titre tient cette identification pour acquise.",
+  "propose": "Attribuer l’identification de la figure aux témoins.",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "O-284",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "Hitler était chrétien : voilà où mène le christianisme",
+  "probleme": "L’argument documente des déclarations publiques et l’influence d’un antijudaïsme chrétien. Le titre affirme une conviction personnelle et présente le nazisme comme l’aboutissement du christianisme.",
+  "propose": "Limiter le titre aux références chrétiennes du discours de Hitler et aux antécédents de l’antijudaïsme nazi.",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "O-287",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "Sans limite aux valeurs possibles, « une chance infime » d’avoir un univers vivable ne se calcule pas",
+  "probleme": "L’argument suppose aussi que toutes les tranches de même longueur ont la même probabilité. Sur un domaine infini, une répartition non uniforme peut donner des probabilités calculables.",
+  "propose": "Préciser que la répartition supposée est uniforme.",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "O-301",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "Tous les univers possibles seraient plus simples à décrire qu’un seul : le multivers n’est pas un gaspillage",
+  "probleme": "L’argument compare la longueur des descriptions pour les seuls univers calculables. Il ne couvre ni tous les univers possibles ni tous les sens du mot « gaspillage ».",
+  "propose": "Limiter la comparaison aux univers calculables et à la longueur de leur description collective.",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "P-174",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "Aux portes de la mort, on raconte partout la même chose : c’est donc un lieu réel",
+  "probleme": "L’argument avance des ressemblances entre des témoignages de plusieurs cultures. Le titre les transforme en récits identiques partout et en certitude sur un lieu.",
+  "propose": "Parler de traits communs et présenter le lieu réel comme une hypothèse.",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "P-175",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "Les ordinateurs de la NASA ont retrouvé le jour manquant de Josué",
+  "probleme": "Le texte rapporte une histoire qui circule et emploie le conditionnel. Le titre annonce la découverte comme un résultat de la NASA.",
+  "propose": "Signaler dès le titre qu’il s’agit d’un récit attribué à la NASA.",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "P-192",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "Des roues de chars égyptiens reposent au fond de la mer Rouge",
+  "probleme": "L’argument attribue la découverte à Ron Wyatt et conditionne sa conclusion à la présence réelle des roues. Le titre affirme à la fois leur présence et leur origine.",
+  "propose": "Attribuer l’annonce à Ron Wyatt.",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "O-324",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "Sans un soi qui dure, personne ne renaît et le karma est injuste",
+  "probleme": "L’argument conteste que le nouvel être mérite les conséquences des actes du précédent. Il ne montre pas que toute forme de renaissance est impossible.",
+  "propose": "Limiter le titre à la question du mérite entre deux vies.",
+  "certitude": "moyenne",
+  "suite": "a_decider"
+ },
+ {
+  "id": "O-328",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "Jésus a étudié en Inde pendant ses années inconnues",
+  "probleme": "L’argument rapporte ce que Notovitch dit avoir lu dans un manuscrit. Le titre présente ce récit comme un fait de la vie de Jésus.",
+  "propose": "Attribuer le récit à Notovitch dès le titre.",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "O-330",
+  "type": "titre_trop_fort",
+  "champ": "titre",
+  "passage": "Une femme, la papesse Jeanne, a été pape au IXe siècle",
+  "probleme": "L’argument rapporte au conditionnel une chronique médiévale et sa réception. Le titre transforme le règne raconté en événement établi.",
+  "propose": "Attribuer le récit à la chronique de Martin d’Opava.",
+  "certitude": "forte",
+  "suite": "a_decider"
+ },
+ {
+  "id": "P-180",
+  "type": "contradiction",
+  "champ": "replique",
+  "passage": "La thèse accorde tout cela.",
+  "probleme": "La réponse vient de dire qu’on peut rejeter la preuve sans savoir quel axiome est faux. L’argument exige expressément de désigner cet axiome.",
+  "propose": "Préciser si l’on doit identifier un axiome ou si une conséquence commune aux axiomes suffit pour les contester ensemble.",
+  "certitude": "forte",
+  "suite": "a_reprendre"
+ },
+ {
+  "id": "P-199",
+  "type": "contradiction",
+  "champ": "replique",
+  "passage": "La cruauté des fanatiques compte aussi, et il faut l'écrire dans l'autre colonne : le crédit va à une foi qui porte de tels fruits, pas à toute foi.",
+  "probleme": "Le dernier fruit nommé est la cruauté des fanatiques. Le renvoi à « de tels fruits » donne ainsi le crédit à la conduite que la phrase vient de compter à charge.",
+  "propose": "Remplacer « de tels fruits » par « des fruits de bonté ».",
+  "certitude": "moyenne",
+  "suite": "rectificatif"
+ },
+ {
+  "id": "O-313",
+  "type": "ton",
+  "champ": "replique",
+  "passage": "Les défenseurs le sentent.",
+  "probleme": "La phrase prête aux défenseurs la conviction tacite que leur explication échoue. Le recours à d’autres raisons ne dit rien de ce qu’ils pensent de la première.",
+  "propose": "Supprimer cette phrase et présenter directement les raisons avancées.",
+  "certitude": "forte",
+  "suite": "a_reprendre"
+ },
+ {
+  "id": "O-330",
+  "type": "ton",
+  "champ": "replique",
+  "passage": "Cela parle de la crédulité d’une époque, pas d’une femme pape.",
+  "probleme": "Le texte étend à une époque entière un jugement sur les personnes à partir de quelques exemples de réception d’un récit.",
+  "propose": "S’en tenir à la diffusion de la légende et à l’absence de contestation rapportée au procès de Hus.",
+  "certitude": "forte",
+  "suite": "a_reprendre"
+ }
+]

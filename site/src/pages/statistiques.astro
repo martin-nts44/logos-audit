@@ -1,4 +1,5 @@
 ---
+import { version } from '../lib/langues';
 import Base from '../layouts/Base.astro';
 import Diptyque from '../components/Diptyque.astro';
 import BarreVerdicts from '../components/BarreVerdicts.astro';
@@ -20,6 +21,8 @@ const religions = s.traditions
   .filter((x) => x.total > 0)
   .map((x) => ({ ...x, nom: traditions[x.code] ?? x.code }))
   .sort((a, b) => (a.code === 'general' ? 1 : b.code === 'general' ? -1 : a.nom.localeCompare(b.nom, 'fr')));
+// La cible est un texte précis, sans version simple.
+const enBref = version(Astro.locals).bref;
 ---
 
 <Base titre="Les chiffres" description="Les verdicts par sujet, l'accord entre les juges, et pourquoi ces nombres ne sont pas un score." actif="/statistiques">
@@ -43,7 +46,7 @@ const religions = s.traditions
             <div>
               <h3>{e.titre}</h3>
               <ul class="liste-nue">
-                {e.liste.map((a) => <li><a href={`/arguments/${a!.id}`}>{typo(a!.titre)}</a><span>{typo(`Vise : ${a!.cible}`)}</span></li>)}
+                {e.liste.map((a) => <li><a href={`/arguments/${a!.id}`}>{typo(a!.titre)}</a>{!enBref && <span>{typo(`Vise : ${a!.cible}`)}</span>}</li>)}
               </ul>
             </div>
           ))
@@ -116,7 +119,7 @@ const religions = s.traditions
             <p>Des tentatives de renverser des verdicts sont prévues. Aucune n’est encore publiée.</p>
           ) : (
             <>
-              <p>{typo(`Nous avons essayé ${nombre(t.total)} fois de faire changer un verdict, avec un meilleur argument ou une meilleure réponse.${t.jugees ? ` ${nombre(t.jugees)} ${t.jugees > 1 ? 'tentatives ont été rejugées' : 'tentative a été rejugée'} : ${nombre(t.changees)} ${t.changees > 1 ? 'ont changé le verdict' : 'a changé le verdict'}, ${nombre(t.inchangees)} non.` : ' Les juges ne se sont pas encore prononcés.'}`)}</p>
+              <p>{typo(`Nous avons essayé ${nombre(t.essais ?? t.total)} fois de faire changer un verdict, avec un meilleur argument ou une meilleure réponse.${t.jugees ? ` ${nombre(t.jugees)} ${t.jugees > 1 ? 'tentatives ont été rejugées' : 'tentative a été rejugée'} : ${nombre(t.changees)} ${t.changees > 1 ? 'ont changé le verdict' : 'a changé le verdict'}, ${nombre(t.inchangees)} non.` : ' Les juges ne se sont pas encore prononcés.'}`)}</p>
               <p>Les échecs restent publiés dans l’historique de chaque argument. Un verdict qui a résisté à plusieurs attaques est plus solide qu’un verdict jamais testé.</p>
               {t.fragile && <p><strong>Attention :</strong> les juges ont parfois changé d’avis sur des textes qui n’avaient pas bougé. Ces résultats sont donc fragiles.</p>}
             </>

@@ -5,7 +5,7 @@ statut_epistemique: "debattu"
 auteur_initial: "claude"
 verifie_par: "codex"
 confiance: "moyenne"
-derniere_maj: "2026-12-29"
+derniere_maj: "2026-12-31"
 tags: [recherche, dieu, dossier, contre]
 ---
 
@@ -15,35 +15,35 @@ tags: [recherche, dieu, dossier, contre]
 
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
-| O-126 | Jésus n’a jamais existé | Affaibli |
+| O-126 | Jésus n’a jamais existé | Affaibli (version 2) |
 | O-127 | Jésus serait une copie d’Horus, de Mithra ou d’Osiris | Réfuté |
 | O-128 | Aucun historien de son temps ne parle de Jésus | Affaibli |
 | O-129 | Le passage de Josèphe sur Jésus serait un faux | Affaibli |
-| O-130 | Matthieu détourne les prophéties de leur sens | Tient (version 2) |
-| O-131 | Les Évangiles sont anonymes et tardifs | Tient (version 2) |
-| O-132 | Les récits de la résurrection se contredisent | Juges en désaccord (version 2) |
+| O-130 | Matthieu détourne les prophéties de leur sens | Tient (version 3) |
+| O-131 | Les Évangiles sont anonymes et tardifs | Tient (version 3) |
+| O-132 | Les récits de la résurrection se contredisent | Ouvert (version 3) |
 | O-133 | Judas meurt de deux façons différentes | Affaibli |
 | O-134 | Les deux généalogies de Jésus ne concordent pas | Tient (version 2) |
-| O-135 | Le recensement de Quirinius est mal daté | Tient (version 2) |
+| O-135 | Le recensement de Quirinius est mal daté | Tient (version 3) |
 | O-136 | Le massacre des innocents aurait été inventé | Affaibli |
 | O-137 | Morts revenus et ténèbres : des prodiges que personne d’autre ne signale | Affaibli (version 2) |
 | O-138 | La fin de Marc et la femme adultère ont été ajoutées | Tient (version 2) |
 | O-139 | 400 000 variantes : le texte d’origine serait perdu | Affaibli |
-| O-140 | Des lettres du Nouveau Testament portent de faux noms | Tient (version 2) |
+| O-140 | Des lettres du Nouveau Testament portent de faux noms | Juges en désaccord (version 3) |
 | O-141 | Jésus avait annoncé la fin pour sa génération | Ouvert (version 2) |
 | O-142 | Constantin et Nicée auraient inventé la divinité de Jésus et choisi la Bible | Réfuté |
 | O-143 | La divinité de Jésus aurait grandi avec le temps | Affaibli |
 | O-144 | L’Église aurait caché les autres évangiles | Affaibli |
-| O-145 | Tombeau vide et apparitions : vol, erreur ou visions de deuil | Ouvert (version 2) |
+| O-145 | Tombeau vide et apparitions : vol, erreur ou visions de deuil | Tient (version 3) |
 | O-146 | Aucun témoignage ne suffit pour croire un miracle | Affaibli |
 | O-147 | D’autres faiseurs de miracles antiques : Apollonios, Vespasien | Affaibli |
-| O-148 | Le martyre des apôtres est mal attesté | Tient (version 2) |
+| O-148 | Le martyre des apôtres est mal attesté | Tient (version 3) |
 | O-149 | La Trinité n’est pas dans la Bible | Affaibli (version 2) |
-| O-150 | Punir un innocent à la place des coupables est injuste | Tient (version 2) |
+| O-150 | Punir un innocent à la place des coupables est injuste | Ouvert (version 3) |
 
 ## O-126 Jésus n’a jamais existé
 
-**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** Existence historique de Jésus, base de toute la foi chrétienne
 - **L'objection** (Bruno Bauer (XIXe siècle), Arthur Drews, G. A. Wells, Robert Price, Richard Carrier (XXIe siècle)) : Aucun texte écrit du vivant de Jésus ne parle de lui. Les lettres de Paul, plus anciennes que les Évangiles, disent très peu de sa vie. Selon la version la plus travaillée, celle de Richard Carrier, les premiers chrétiens croyaient en un être céleste, que l’on a ensuite placé dans l’histoire. Certains ajoutent que le village de Nazareth n’existait pas à cette époque.
@@ -56,6 +56,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Textes traduits depuis un témoin ancien :** L-031 (Romains 1,3-4) ; L-033 (1 Corinthiens 15,3-8). Voir [[Traductions_Passages]]
 - **Affirmations remontées à leur origine :** F-03 (Jésus a existé et a été crucifié sous Ponce Pilate). Voir [[Corpus_Affirmations]]
 - **Sources :** S-285, S-286, S-287, S-288, S-289, S-303
+
+### O-126, version 2 (lot R-15)
+
+**Verdict en vigueur :** Affaibli (Claude : réfuté ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** L'argument est mis à jour : Nazareth, réfuté par les fouilles, en sort ; la lecture de « frère du Seigneur » y entre. L'attaque montre que la conclusion dépasse même son meilleur défenseur.
+- **Élément neuf :** Les aveux de Richard Carrier, son meilleur défenseur : jusqu'à une chance sur trois que Jésus ait existé selon ses estimations prudentes, et Galates 1, 19 compté comme un indice en faveur de son existence.
+- **Argument corrigé :** Aucun texte connu écrit du vivant de Jésus ne parle de lui. Les lettres de Paul, plus anciennes que les Évangiles, disent peu de sa vie. Selon la version la plus travaillée, celle de Richard Carrier, les premiers chrétiens croyaient en un être céleste, que l'on a ensuite placé dans l'histoire. « Jacques, le frère du Seigneur » (Galates 1,19) serait alors un simple chrétien, appelé frère comme les autres, et non un membre de la famille de Jésus. Jésus n'aurait donc jamais existé.
+- **Réponse, version 2 :** Le titre affirme : Jésus n'a jamais existé. Mais Richard Carrier, le défenseur le plus travaillé de cette thèse, ne va pas jusque-là. Avec ses estimations les plus prudentes, il laisse une chance sur trois à l'existence de Jésus, et il écrit que le contraire est loin d'être certain. Avec celles qu'il préfère, il descend à une sur douze mille, mais ces chiffres dépendent de ses propres choix. Il reconnaît aussi que les mots de Paul sur « le frère du Seigneur » sont le meilleur indice en faveur d'un homme réel. Pour l'écarter, il doit y voir un titre donné à tous les baptisés. Le silence des contemporains ne suffit pas non plus : ne pas trouver un texte n'est pas trouver une absence. La conclusion n'est donc pas établie.
+- **Réplique, version 2 :** La meilleure réponse de Carrier est la suivante. Chez Paul, « frère » désigne presque toujours un croyant. En Galates 1,19 et en 1 Corinthiens 9,5, « frère du Seigneur » servirait à distinguer un simple chrétien d'un apôtre. Le silence de Paul sur la vie de Jésus devient alors moins étonnant. Mais il faut dire ce que cela coûte. Carrier lui-même accepte, par prudence, que Galates 1,19 soit deux fois plus probable si Jésus a existé. Et en 1 Corinthiens 9,5, les « frères du Seigneur » sont un groupe à part, cité avec les apôtres et Pierre. Le sens familial explique cela simplement. L'hypothèse reste pensable, elle n'est pas établie.
+- **Attaque tentée :** La conclusion « Jésus n'a jamais existé » dépasse les preuves, même selon le défenseur principal cité : Carrier laisse jusqu'à une chance sur trois à l'existence de Jésus et dit que le contraire est loin d'être certain. (type : logique, force : decisive)
+- **Défense tentée :** Aucun texte écrit du vivant de Jésus ne parle de lui. Paul, notre plus ancien témoin, dit très peu de sa vie et tient son message d'une révélation. Selon Richard Carrier, les premiers chrétiens croyaient en un être céleste, placé ensuite dans l'histoire. « Frère du Seigneur » (Galates 1,19) désignerait un chrétien qui n'est pas apôtre, sens possible puisque Paul appelle très souvent « frères » les croyants. Jésus n'aurait donc pas existé.
+- **Faits contrôlés :** Carrier donne au plus une chance sur trois à l'existence de Jésus avec des probabilités qu'il juge bien trop généreuses, environ une sur 12 000 avec celles qu'il croit plus réalistes, et dit que l'inexistence n'est certaine dans aucun cas. [exact] ; Carrier écrit que l'argument « Paul connaissait Jacques, frère de Jésus » est le meilleur indice en faveur de l'existence, qu'il compte à 2 contre 1 dans OHJ, mais il ajoute aussitôt qu'il conteste la solidité de la prémisse (le sens biologique de « frère ») ; le 2 contre 1 est une concession a fortiori contre sa propre thèse. [imprécis] ; Carrier concède, en raisonnant a fortiori (contre lui-même), que Galates 1,19 (grec : Iakōbon ton adelphon tou Kyriou, « Jacques le frère du Seigneur ») pourrait être deux fois plus probable si Jésus a existé, malgré l'ambiguïté du texte. Citation lue chez Vridar, non dans le livre. [exact] ; En 1 Corinthiens 9,5, Paul nomme « les frères du Seigneur » (hoi adelphoi tou Kyriou) à côté des autres apôtres et de Céphas. [exact]
+- **Motif de Claude :** Conclure que Jésus n'a jamais existé à partir du silence des textes et d'une lecture seulement possible de Galates 1,19 n'est pas un raisonnement valide. La réplique admet que la thèse n'est pas établie, et 1 Corinthiens 9,5 s'explique plus simplement par de vrais frères.
+- **Motif de Codex :** Le silence des contemporains laisse peu de traces à examiner. La lecture familiale de « frères du Seigneur » explique pourquoi Paul les distingue des autres croyants, ce que la thèse céleste peine à expliquer.
+- **Sources ajoutées :** S-3233, S-3234, S-3235, S-3236
 
 ## O-127 Jésus serait une copie d’Horus, de Mithra ou d’Osiris
 
@@ -119,7 +135,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-130, version 2 (lot R-11)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque montre que le titre accuse Matthieu plus que la preuve ne le permet. La défense l'accorde et garde ceci : ces versets ne sont pas des prédictions contrôlables.
 - **Réponse, version 2 :** Le titre et la preuve ne disent pas la même chose. Montrer qu'Osée parle d'Israël au passé prouve que ce verset n'était pas une prédiction de Jésus. Cela ne prouve pas que Matthieu en « détourne » le sens. Il peut dire « accompli » pour présenter Jésus comme celui qui revit l'histoire d'Israël, sans prétendre que le prophète annonçait cet événement. L'argument suppose qu'« accomplir » veut toujours dire « réaliser une prédiction », sans le démontrer. La réplique reconnaît d'ailleurs que cette lecture sauve l'honnêteté de Matthieu. Il faut donc changer le titre. La conclusion utile demeure : ces versets ne peuvent pas servir de prédictions qui prouveraient l'origine divine de la Bible.
@@ -130,6 +146,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Osée parle d'Israël au passé, le signe d'Ésaïe s'adresse à Achaz et la phrase sur le Nazaréen est introuvable telle quelle. Une relecture symbolique peut défendre Matthieu, mais elle ne fournit pas de prédictions qui prouveraient une origine divine.
 - **Motif de Codex :** Osée rappelle la sortie d’Égypte d’Israël et le signe d’Ésaïe répond à la situation d’Achaz. Lire ensuite ces passages à la lumière de Jésus ne fournit pas une prédiction reconnaissable à l’avance.
 - **Sources ajoutées :** S-3150, S-296, S-3151
+
+### O-130, version 3 (lot R-21)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Matthieu ne triche pas : il relit. Mais ce lien n'apparaît qu'une fois Jésus connu, et ne peut donc pas servir de prédiction vérifiée.
+- **Élément neuf :** Osée 11,10-11 et Nombres 24,7-8 en grec, qui relient l'Égypte à un salut ou à un roi à venir ; et l'ancienne traduction grecque d'Osée 11,1, qui dit « ses enfants ».
+- **Argument corrigé :** Matthieu présente la naissance de Jésus comme l'accomplissement de textes qui parlent d'autre chose. En Ésaïe 7.14, le mot hébreu désigne une jeune femme, pas forcément vierge, et l'enfant est un signe pour le roi Achaz, menacé par deux rois de son temps. En Osée 11.1, « j'appelai mon fils hors d'Égypte » parle d'Israël, au passé ; l'ancienne traduction grecque dit même « ses enfants ». Quant à « il sera appelé Nazaréen », cette phrase ne se trouve nulle part dans l'Ancien Testament.
+- **Réponse, version 3 :** La réponse la plus forte est celle de Gregory Beale (2012). Osée 11 commence par la sortie d'Égypte passée, mais finit par un retour futur : les fils reviendront « d'Égypte » (11, 10-11). Le prophète voyait donc lui-même dans l'ancien exode l'image d'un salut à venir. De plus, la vieille traduction grecque des Nombres (24, 7-8), faite par des juifs, annonce un homme qui dominera des nations, puis dit : « Dieu l'a conduit hors d'Égypte ». Relier l'Égypte à un roi attendu n'est donc pas une invention de Matthieu : il lit Osée dans ce cadre. Cela réfute l'idée d'un détournement arbitraire. Mais Osée 11, 1 reste une phrase au passé sur Israël. Ce lien donne du sens à qui lit toute la Bible ; il ne fournit pas une prédiction que chacun pourrait contrôler.
+- **Réplique, version 3 :** La meilleure défense de Matthieu dit qu'il ne cherche pas une prédiction : pour lui, Jésus revit l'histoire d'Israël, et Osée espère lui aussi un nouveau départ pour son peuple. Cette lecture est cohérente, et elle écarte l'accusation de tricherie. Mais elle confirme le point discuté : le lien n'apparaît qu'une fois Jésus connu. Le passage des Nombres parle bien d'un homme à venir, mais c'est Osée que Matthieu cite. Un indice ancien le montre. Quand des Juifs ont traduit Osée en grec, ils ont écrit « j'ai rappelé d'Égypte ses enfants », au pluriel : ils y voyaient le peuple. Matthieu suit une forme proche de l'hébreu, « mon fils », qui est sans doute la bonne ; mais là aussi, ce fils est Israël, nommé dans la même phrase. On peut croire que Dieu a voulu cette ressemblance. On ne peut pas la donner comme preuve à quelqu'un qui n'y croit pas encore.
+- **Attaque tentée :** Pas d'erreur décisive sur la preuve par prédiction. Mais « parlent d'autre chose » ignore que le livre d'Osée annonce aussi un futur retour d'Égypte, et que la Bible grecque des juifs reliait déjà l'Égypte à un roi à venir. (type : cible, force : forte)
+- **Défense tentée :** Osée 11,1 parle d'Israël sorti d'Égypte, et les traducteurs juifs de la Bible grecque l'ont compris ainsi : ils écrivent « ses enfants », au pluriel. Ésaïe 7,14 donne un signe au roi Achaz. « Il sera appelé Nazaréen » ne se lit nulle part. Matthieu relit ces textes à partir de Jésus. Ils ne sont donc pas des prédictions qu'un lecteur aurait pu contrôler à l'avance, et ne prouvent pas une origine divine.
+- **Faits contrôlés :** Beale soutient qu'Osée 11,10-11 annonce un retour futur, notamment d'Égypte, et y voit la clé de l'usage de Matthieu. [exact] ; Dans la Septante, Nombres 24,7-8 annonce un homme qui régnera sur des nations, puis dit que Dieu l'a conduit hors d'Égypte. L'hébreu est différent au verset 7. [exact] ; Dans la Septante (édition Swete), Osée 11,1 dit que Dieu a rappelé d'Égypte « ses enfants », et non « mon fils ». [exact] ; La NET Bible note cette différence et garde l'hébreu « mon fils », mieux adapté au contexte. [exact]
+- **Motif de Claude :** Lire Osée comme une image de l'histoire de Jésus défend l'honnêteté de Matthieu, mais accorde que ce verset parle d'Israël au passé. Il n'y a donc pas là de prédiction contrôlable qui servirait de preuve, et c'est le seul point visé.
+- **Motif de Codex :** Osée nomme Israël et raconte sa sortie d’Égypte au passé. Même si Matthieu a de bonnes raisons de rapprocher cette histoire de celle de Jésus, ce rapprochement ne permettait pas de prédire sa venue.
+- **Sources ajoutées :** S-3374, S-3375, S-3376, S-3150
 
 ## O-131 Les Évangiles sont anonymes et tardifs
 
@@ -148,7 +180,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-131, version 2 (lot R-08)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque montre que le silence du récit ne prouve pas un livre sans nom, et que l'ajout des noms « pour l'autorité » est une hypothèse. La défense garde la version modeste : ni Marc ni Luc ne sont présentés comme témoins.
 - **Réponse, version 2 :** Le titre va trop loin. Qu'un auteur ne se nomme pas dans son récit ne prouve pas que son livre ait circulé sans nom : le nom pouvait figurer dans le titre. L'idée que les noms auraient été ajoutés pour donner de l'autorité est une hypothèse, sans document qui la montre. Elle explique mal le choix de Marc et de Luc, qui n'étaient pas des apôtres. De plus, une date entre 70 et 100 n'exclut pas des souvenirs de témoins. L'argument garde une version plus modeste, qui tient : nous n'avons pas d'identification certaine, et la tradition elle-même ne présente ni Marc ni Luc comme des témoins directs de la vie de Jésus.
@@ -159,6 +191,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** L'ajout des noms « pour donner de l'autorité » n'est qu'une hypothèse, mais la cible exige des témoins directs sûrement identifiés. Or Marc et Luc ne sont pas présentés comme témoins, même par la tradition, et l'identification reste incertaine.
 - **Motif de Codex :** Même en acceptant tous les noms transmis, Marc et Luc restent tributaires de témoins. Il suffit de ce constat pour écarter la certitude de disposer de quatre récits directs, sans spéculer sur les motifs des attributions.
 - **Sources ajoutées :** S-3099, S-3100
+
+### O-131, version 3 (lot R-22)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** « Anonymes » est trop rapide, mais « quatre témoins identifiés » l'est aussi, même chez le meilleur défenseur des témoins.
+- **Élément neuf :** La phrase de Jean 21,24, qui attribue le livre à un disciple témoin ; l'article de Simon Gathercole sur les titres ; et l'avis de Richard Bauckham, pour qui l'apôtre Matthieu n'a pas écrit l'Évangile de Matthieu.
+- **Argument corrigé :** Aucun des quatre Évangiles ne nomme son auteur dans son texte. La plupart des historiens les datent entre 70 et 100 environ, soit quarante à soixante-dix ans après les faits. Luc reconnaît travailler sur ce que d'autres ont transmis. Les noms de Matthieu, Marc, Luc et Jean nous viennent des titres et d'auteurs du IIe siècle. Ils sont peut-être anciens, mais on ne sait pas avec certitude quand ils ont été attachés aux livres. Et, même exacts, ils ne feraient de Marc et de Luc ni des apôtres ni des témoins directs.
+- **Réponse, version 3 :** La meilleure réponse vient de Simon Gathercole, spécialiste du Nouveau Testament. Qu’un auteur ne se nomme pas dans son récit ne prouve pas que son livre circulait sans nom. Au IIe siècle, les auteurs chrétiens citent souvent Matthieu, Marc, Luc et Jean comme auteurs. L’argument oublie aussi une phrase importante : l’Évangile de Jean se termine en disant que le disciple témoin « a écrit ces choses ». Richard Bauckham s’appuie sur elle pour défendre un témoin direct. Ce livre affirme donc bien venir d’un témoin, même s’il ne donne pas son nom. Cela ne fait pas quatre témoins identifiés : Marc et Luc ne sont pas présentés ainsi. Mais « anonymes et tardifs » est un résumé trop rapide.
+- **Réplique, version 3 :** La meilleure défense récente est celle de Richard Bauckham : les Évangiles reposeraient sur des témoins que l'on pouvait encore interroger. C'est une thèse sérieuse, et l'accord des titres est un vrai indice. Mais Bauckham lui-même ne confirme pas la formule courante. Il pense que l'apôtre Matthieu n'a pas écrit l'Évangile de Matthieu : l'auteur aurait seulement voulu lier son livre à lui. Et il attribue l'Évangile de Jean à un autre Jean que l'apôtre. Quant à Luc, il dit que les témoins « nous » ont transmis les faits : il se place après eux. S'appuyer sur des témoins et être un témoin sont deux choses. La première reste possible. La seconde n'est pas établie pour les quatre livres.
+- **Attaque tentée :** Le mot « anonymes » dit plus que sa preuve : un auteur absent du récit ne fait pas un livre sans nom. Et l’argument omet que Jean 21.24 attribue l’écrit à un disciple témoin. La cible, quatre témoins directs sûrement identifiés, reste touchée. (type : logique, force : moyenne)
+- **Défense tentée :** Aucun Évangile ne nomme son auteur dans son récit. La tradition ne présente ni Marc ni Luc comme des témoins, et Luc se range parmi ceux qui ont reçu ce que des témoins ont transmis. On ne peut donc pas présenter les quatre Évangiles comme les récits de témoins directs, sûrement identifiés.
+- **Faits contrôlés :** Jean 21,24 : « C'est ce disciple qui témoigne de ces choses et les a écrites, et nous savons que son témoignage est vrai. » Le verset ne le nomme pas (le contexte renvoie au disciple aimé, v. 20). [exact] ; Bauckham, p. 112, cité par le recenseur : l'auteur du premier Évangile voulait associer son livre à l'apôtre Matthieu mais n'était pas lui-même cet apôtre. Le recenseur conteste cette thèse. [exact] ; Luc 1,2 : les récits sont tels que « nous les ont transmis » ceux qui furent dès le début témoins oculaires et serviteurs de la parole. [exact]
+- **Motif de Claude :** La finale de Jean et l'accord des titres sont de vrais indices, mais ils ne donnent pas quatre témoins directs sûrement identifiés. Marc et Luc ne sont pas présentés ainsi, et Bauckham lui-même n'attribue pas Matthieu à l'apôtre.
+- **Motif de Codex :** Les titres et la fin de Jean donnent des indices sur les auteurs, mais ne permettent pas d’identifier quatre témoins directs. Luc se place lui-même parmi ceux qui ont reçu le récit des témoins.
+- **Sources ajoutées :** S-3406, S-3407, S-3408
 
 ## O-132 Les récits de la résurrection se contredisent
 
@@ -177,7 +225,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-132, version 2 (lot R-01)
 
-**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il ne change pas.
+**Verdict de la version 2 :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque montre que l'ordre de rester à Jérusalem, « le premier soir », n'est pas daté par Luc. La défense déplace le poids sur la phrase dite aux femmes, changée de Marc à Luc.
 - **Réponse, version 2 :** Deux récits se contredisent quand ils ne peuvent pas être vrais ensemble, pas quand l'un omet ce que l'autre raconte. Or le point le plus fort de la liste vacille. Lu seul, le chapitre de Luc semble placer l'ordre de rester à Jérusalem le premier soir, mais il ne donne pas de date. Le même auteur, au début des Actes, parle de quarante jours d'apparitions et place cet ordre peu avant la Pentecôte. Un voyage en Galilée entre-temps reste donc possible. Et chez Jean, Marie dit « nous ne savons où ils l'ont mis » : elle n'était sans doute pas seule. Le silence des femmes chez Marc, face à Matthieu où elles courent prévenir, reste la vraie difficulté pour qui défend l'exactitude de chaque détail.
@@ -188,6 +236,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** La cible exige que chaque détail soit exact : le silence des femmes chez Marc face à leur course chez Matthieu, et le rendez-vous en Galilée devenu un souvenir chez Luc, suffisent contre elle. La réponse desserre la date de l'ordre de rester à Jérusalem, mais le reste ne se sauve que par des scènes ajoutées au texte.
 - **Motif de Codex :** Les quarante jours des Actes laissent place à un voyage en Galilée avant l’ordre de rester à Jérusalem. Le silence des femmes chez Marc reste difficile à concilier avec leur témoignage chez Luc, mais on ignore combien de temps ce silence a duré.
 - **Sources ajoutées :** S-3010, S-3011, S-3012, S-3013
+
+### O-132, version 3 (lot R-12)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attaque montre que l'argument coupait Jean au milieu et s'appuyait sur l'ordre de rester à Jérusalem, que les quarante jours desserrent. La défense recentre tout sur Marie de Magdala, chez Matthieu et chez Jean.
+- **Élément neuf :** Lecture suivie du grec : en Matthieu 28,1 à 9, le groupe qui rencontre Jésus en chemin comprend Marie de Magdala, sans changement de sujet ; en Jean 20,2 et 20,14, la même Marie dit qu'on a enlevé le corps et ne reconnaît pas Jésus. L'harmoniste John Wenham admet que Matthieu lu seul désigne les deux Marie.
+- **Argument corrigé :** Chez Matthieu, Marie de Magdala et l'autre Marie entendent un ange annoncer la résurrection ; elles courent prévenir les disciples, et Jésus vient à leur rencontre en chemin. Chez Jean, la même Marie voit la pierre ôtée, court dire à Pierre qu'on a enlevé le corps, puis prend Jésus pour le jardinier. Chez Marc, les femmes « ne dirent rien à personne » ; chez Luc, elles racontent tout. Pour tout garder, il faut ajouter des départs et des retours qu'aucun Évangile ne raconte.
+- **Réponse, version 3 :** L'harmonisation la plus connue, celle de John Wenham, répond point par point. Marie de Magdala voit la pierre ôtée et part seule prévenir Pierre, avant que les autres femmes entrent et entendent l'ange. Matthieu raccourcit et parle du groupe sans dire qu'elle l'a quitté. Chez Jean, elle dit d'ailleurs « nous ne savons pas où on l'a mis » : elle n'était donc pas venue seule. Quant au silence chez Marc, une formule semblable, « ne dis rien à personne », est suivie en Marc 1,44 d'un ordre d'aller parler au prêtre : elle peut admettre une exception. Aucun texte n'en nie un autre mot pour mot. Un récit qui abrège n'est pas un récit faux.
+- **Réplique, version 3 :** Laissons Marc de côté et lisons Matthieu. Il nomme deux femmes, Marie de Magdala et l'autre Marie. L'ange parle « aux femmes », elles partent, et Jésus « vint à leur rencontre » : elles lui saisissent les pieds. Le grec ne signale aucun changement de groupe. Chez Jean, la même Marie court dire à Pierre : « ils ont enlevé le Seigneur », puis ne reconnaît pas Jésus. Wenham lui-même reconnaît qu'avec Matthieu seul on comprendrait qu'il s'agit des deux Marie. Le lecteur de Matthieu serait donc trompé sur la première femme nommée. L'ensemble peut rester cohérent, mais au prix d'une scène ajoutée. Or la cible n'est pas « les récits s'accordent en gros » : c'est « chaque détail est exact ».
+- **Attaque tentée :** L'argument coupe le récit de Jean au milieu : Marie n'y voit pas « seulement » la pierre ôtée, elle voit ensuite deux anges, puis Jésus. (type : source, force : forte)
+- **Défense tentée :** Chez Matthieu, Marie de Magdala et l'autre Marie entendent l'ange annoncer la résurrection, courent prévenir les disciples, et Jésus vient à leur rencontre avant qu'elles arrivent. Chez Jean, Marie arrive chez Pierre en disant qu'on a enlevé le corps, puis prend Jésus pour le jardinier. Lus simplement, les deux récits ne peuvent pas être vrais ensemble. L'exactitude de chaque détail ne tient qu'en corrigeant l'un par l'autre.
+- **Faits contrôlés :** En Jean 20,2 Marie court prévenir Pierre et l'autre disciple ; en 20,12, revenue au tombeau, elle voit deux anges en blanc. En 20,2 elle dit « nous ne savons pas » (οἴδαμεν), au pluriel. [exact] ; Marc 1,44 a la même construction à double négation, mais en défense (μηδενὶ μηδὲν εἴπῃς, « ne dis rien à personne »), suivie de l'ordre d'aller se montrer au prêtre ; Marc 16,8 est un récit avec l'autre négation (οὐδενὶ οὐδὲν εἶπον, « elles ne dirent rien à personne »). [imprécis] ; Matthieu 28,1 nomme Marie de Magdala et l'autre Marie ; en 28,8 elles courent l'annoncer aux disciples, et en 28,9 Jésus vient à leur rencontre (ὑπήντησεν αὐταῖς), sans changement de groupe signalé. Marc 16,8 dit en revanche qu'elles « ne dirent rien à personne ». [exact] ; Wenham écrit qu'avec Matthieu seul on prendrait « les femmes » pour les deux Marie, mais qu'il y avait sans doute cinq femmes et que Marie de Magdala est partie avant que les femmes n'entrent au tombeau. [exact]
+- **Motif de Claude :** La lecture naturelle de Matthieu place Marie de Magdala dans la rencontre en chemin, ce qui s'accorde mal avec Jean. Mais il n'y a pas de contradiction mot pour mot : tout dépend de savoir si un récit qui abrège sans prévenir reste « exact ».
+- **Motif de Codex :** La suite du récit de Matthieu laisse naturellement les deux Marie ensemble. Supposer un départ passé sous silence rend la lecture difficile, mais une omission ne suffit pas à prouver qu’un détail est faux.
+- **Sources ajoutées :** S-3174, S-3175, S-3176, S-3177
 
 ## O-133 Judas meurt de deux façons différentes
 
@@ -247,7 +311,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-135, version 2 (lot R-09)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque apporte le cas des Clites, recensés « à la manière romaine » chez un roi allié. La défense répond que rien ne place Quirinius en Syrie du vivant d'Hérode.
 - **Réponse, version 2 :** Un appui secondaire est à nuancer. L'argument dit qu'on ne connaît aucun cas clair de recensement romain chez un roi allié. Tacite raconte pourtant que les Clites, sujets du roi Archélaos de Cappadoce, furent forcés de déclarer leurs revenus « à la manière romaine ». Le cas est discutable, car la mesure peut venir du roi et non de Rome, mais il montre qu'une telle pratique n'était pas impensable. Il ne faut donc pas tirer trop de cette absence. Le cœur de l'argument résiste malgré tout : ce cas est plus tardif, il ne concerne pas la Judée, et rien ne montre Quirinius à la tête de la Syrie du vivant d'Hérode.
@@ -258,6 +322,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Le cas des Clites nuance un appui secondaire, mais le recensement de Quirinius reste lié à l'annexion de l'an 6, après la mort d'Hérode. Un gouvernement antérieur de Quirinius ou la traduction par « avant » ne reposent sur aucun document.
 - **Motif de Codex :** L’annexion de la Judée situe le recensement connu après la mort d’Hérode. Le précédent de Cappadoce ne fournit aucune trace du gouvernement plus ancien de Quirinius qu’exigerait la conciliation des dates.
 - **Sources ajoutées :** S-297, S-3123
+
+### O-135, version 3 (lot R-21)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Toutes les solutions sont possibles et aucune n'est attestée : corriger Josèphe, traduire autrement, ou admettre une erreur de date.
+- **Élément neuf :** L'hypothèse de John Rhoads (2011), pour qui c'est Josèphe qui se trompe ; et la tension à l'intérieur de Luc lui-même (1,5 et 2,2).
+- **Argument corrigé :** Luc 2 place la naissance de Jésus pendant un recensement fait quand Quirinius gouvernait la Syrie. Josèphe date ce recensement de l'an 6 après J.-C., quand Rome annexe la Judée. Or Matthieu fait naître Jésus sous le roi Hérode, mort en 4 avant J.-C. selon la date la plus courante, et Luc lui-même commence son récit « du temps d'Hérode, roi de Judée » (1.5). L'écart est d'environ neuf ans, et l'on ne connaît aucun cas clair de recensement romain dans le royaume d'un roi allié.
+- **Réponse, version 3 :** La réponse la plus complète est celle de John Rhoads (2011) : ce serait Josèphe qui se trompe. L'historien juif raconte trois fois l'histoire d'un rebelle nommé Judas : sous Hérode, juste après sa mort, puis lors du recensement. Le premier et le dernier sont des maîtres qui agissent avec un autre maître et des disciples, et le même grand prêtre, Joazar, apparaît dans les trois dossiers de façon peu cohérente. Rhoads y voit un seul homme, dédoublé par des sources mal raccordées. Comme Hérode fit exécuter le premier Judas, le recensement aurait eu lieu de son vivant, comme le veut Luc. Mais il faut alors corriger Josèphe sur plusieurs points, sans document qui la confirme. Rhoads admet que le consensus reste du côté de l'an 6. L'erreur de Luc demeure donc l'explication la plus simple.
+- **Réplique, version 3 :** L'hypothèse est ingénieuse, mais elle corrige la source la plus précise que nous ayons pour sauver l'autre. Il faut supposer un seul homme raconté trois fois, un grand prêtre mal placé et une date fausse d'environ dix ans, sans document qui le dise. D'autres préfèrent traduire : « ce recensement eut lieu avant que Quirinius gouverne la Syrie ». Même un article évangélique qui juge cette solution possible la dit rare, et la NET Bible garde « le premier recensement », en notant que celui de l'an 6 est trop tardif pour ce récit. On ne peut pas non plus tout mettre sur le compte de Matthieu : Luc place aussi l'annonce de ces naissances au temps d'Hérode. Une solution reste possible ; aucune n'est attestée. L'erreur touche une date, pas l'existence de Jésus.
+- **Attaque tentée :** Pas d'erreur décisive. La meilleure réponse accuse Josèphe, et non Luc, d'avoir mal placé le recensement ; elle repose sur une reconstruction de ses sources. (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** Luc 2,2 place le recensement sous Quirinius, que Josèphe rattache à l'annexion de la Judée, en l'an 6. Or Luc lui-même ouvre son récit « du temps d'Hérode, roi de Judée » (1,5), mort en 4 av. J.-C. selon la date courante. La difficulté ne vient donc pas seulement de Matthieu. Aucune source ne montre Quirinius gouvernant la Syrie, ni un recensement romain en Judée, sous Hérode. L'indication de Luc 2,2 est très probablement inexacte.
+- **Faits contrôlés :** Rhoads rapproche trois récits de Josèphe sur un Judas : s'il s'agit du même homme et si chaque récit est exact, son activité est antérieure à la mort d'Hérode. Il soutient ensuite cette identification. [imprécis] ; Rhoads reconnaît que le consensus, depuis plus d'un siècle, favorise la date de Josèphe. [exact] ; Un article d'un séminaire baptiste, favorable à Luc, admet que « avant » serait un emploi rare du mot prōtē. [exact] ; La NET Bible traduit « le premier recensement » et note que Josèphe ne connaît qu'un recensement en l'an 6, trop tardif pour cette scène. [exact]
+- **Motif de Claude :** Pour sauver la date de Luc, il faut corriger Josèphe sur plusieurs points ou choisir une traduction rare, sans aucun document à l'appui. L'erreur de date reste l'explication la plus simple, même si elle n'est pas prouvée absolument.
+- **Motif de Codex :** Josèphe rattache le recensement à l’annexion de la Judée, plusieurs années après la mort d’Hérode. Les ressemblances entre les récits sur Judas ne suffisent pas à déplacer ce repère, et aucun recensement antérieur de Quirinius n’est attesté ici.
+- **Sources ajoutées :** S-3379, S-3380, S-3381
 
 ## O-136 Le massacre des innocents aurait été inventé
 
@@ -271,6 +351,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Le silence de Josèphe prouve peu pour un village de quelques centaines d'habitants, donc l'invention n'est pas démontrée. Une source unique, le parallèle avec Moïse et le récit différent de Luc laissent quand même un doute sérieux.
 - **Motif du juge 2 :** Les parallèles avec Moïse éclairent la rédaction du récit. Ni ces parallèles ni le silence de sources sélectives ne suffisent à établir son invention.
 - **Sources :** S-287, S-298, S-286
+
+- **Rectificatif du 2026-12-31 (juge Codex, contrôlé dans le verset) :** Matthieu 2, 16 parle de Bethléhem et de tout son territoire, pas du seul village. Le calcul de la réponse ne compte que le village. Le nombre de victimes serait donc un peu plus élevé, sans changer l'ordre de grandeur ni l'argument.
 
 ## O-137 Morts revenus et ténèbres : des prodiges que personne d’autre ne signale
 
@@ -360,7 +442,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-140, version 2 (lot R-01)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée contre « chaque lettre est de l'auteur nommé ». La critique porte seulement sur le mot « tromperie ».
 - **Réponse, version 2 :** Sur la question « qui a écrit ? », l'argument est sérieux et je n'y trouve pas d'erreur décisive. Il va plus vite sur la question « était-ce mentir ? ». Que des lettres ne soient pas de Paul ou de Pierre ne dit pas encore pourquoi on y a mis leur nom. Les historiens distinguent des cas : certains auteurs voulaient tromper, d'autres prolongeaient ou interprétaient la pensée d'un maître. Il faut donc le montrer lettre par lettre. Les cas ne se valent pas non plus : le doute est fort pour 2 Pierre et pour les lettres à Timothée et à Tite, bien moins net pour d'autres, comme 2 Thessaloniciens. « Écrit par un autre » est souvent probable ; « donc tromperie indigne » reste à prouver.
@@ -371,6 +453,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** La cible est l'attribution de chaque lettre à l'auteur nommé, et un seul cas solide suffit : 2 Pierre, avec ses emprunts à Jude et les doutes anciens, en est un. La réponse conteste surtout le mot « tromperie », ce qui laisse la question de l'auteur intacte.
 - **Motif de Codex :** Les emprunts à Jude et les doutes anciens sur la seconde lettre de Pierre mettent en cause son attribution. Même si écrire au nom d’un maître était admis, un seul cas de ce genre suffirait à démentir que chaque signataire a écrit sa lettre.
 - **Sources ajoutées :** S-301, S-3006, S-3007
+
+### O-140, version 3 (lot R-21)
+
+**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** L'attribution de plusieurs lettres ne va pas de soi, même pour leurs défenseurs. Mais parler de « tromperie » demande une preuve cas par cas.
+- **Élément neuf :** La défense de la seconde lettre de Pierre par Michael Kruger (1999), la proposition de Chadwick Thornhill (2026), et 2 Thessaloniciens 2,2, qui met en garde contre de fausses lettres.
+- **Argument corrigé :** Treize lettres portent le nom de Paul, mais beaucoup de spécialistes n'en jugent que sept sûrement de lui. Les lettres à Timothée et à Tite s'écartent des autres par leur langue. La seconde lettre de Pierre était déjà discutée dans l'Antiquité, comme le note Eusèbe. Si un auteur a pris le nom d'un apôtre pour se faire obéir, il a trompé ses lecteurs ; et 2 Thessaloniciens 2.2 montre que l'on se méfiait déjà de lettres faussement attribuées.
+- **Réponse, version 3 :** La défense la plus citée est celle de Michael Kruger (1999), sur le cas le plus difficile : la seconde lettre de Pierre. Il répond que les doutes anciens prouvent moins qu'on ne le dit. Origène, au IIIe siècle, signale qu'on la discute, mais la cite six fois comme Écriture et parle des deux lettres de Pierre. Une lettre peut être peu connue sans être fausse. Pour Kruger, le dossier contre elle est donc trop incomplet pour être tenu pour clos. C'est un bon rappel de prudence, mais non une preuve que Pierre l'a écrite, et il reconnaît que presque tous les spécialistes pensent le contraire. L'argument garde ainsi sa force sur les auteurs. Il va trop loin en concluant toujours à une « tromperie » : l'intention de chaque auteur reste à montrer.
+- **Réplique, version 3 :** Que l'Antiquité ait cité la lettre ne dit pas qui l'a écrite : on citait ce que l'on croyait de Pierre. Une réponse récente, de Chadwick Thornhill, propose un secrétaire, ou un proche écrivant peu après la mort de Pierre ; il reconnaît que rien ne permet de trancher. Le secrétaire sauverait la signature. Le proche, non : la lettre dit « nous avons vu sa majesté de nos propres yeux ». On répond parfois que tout le monde reconnaissait une fiction ; Thornhill lui-même en doute, car des textes de ce genre étaient souvent cités comme authentiques. Et une lettre signée de Paul met en garde contre des lettres « qu'on dirait venir de nous » : le nom comptait. Il est vrai que l'intention de chaque auteur nous échappe, et que « tromperie » se montre cas par cas. L'attribution, elle, ne va pas de soi.
+- **Attaque tentée :** Pas d'erreur décisive sur l'auteur. La meilleure défense de 2 Pierre soutient que le dossier contre elle est incomplet, sans prouver que Pierre l'a écrite. Seule la dernière phrase dépasse sa preuve. (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** Il suffit d'une lettre pour démentir que chaque auteur nommé a écrit la sienne, et 2 Pierre est le meilleur candidat : doutes anciens, emprunts à Jude, attribution rejetée par la plupart des spécialistes. L'auteur s'y présente comme témoin oculaire. Et les premiers chrétiens savaient que de fausses lettres circulaient : 2 Thessaloniciens 2,2 met en garde contre une lettre « qu'on dirait venir de nous ».
+- **Faits contrôlés :** Kruger juge le dossier contre l'authenticité trop incomplet pour justifier une conclusion ferme. [exact] ; Selon Kruger, Origène connaît les doutes mais cite la lettre six fois et la tient pour Écriture. [exact] ; Thornhill conteste que les testaments aient été vus par tous comme des fictions, et envisage un secrétaire du vivant de Pierre ou un proche autorisé juste après sa mort, sans conclusion ferme. [exact] ; 2 Thessaloniciens 2,2 demande de ne pas se laisser troubler par une lettre qu'on dirait venir de l'auteur. [exact]
+- **Motif de Claude :** La cible est l'attribution de chaque lettre, et la défense de 2 Pierre montre seulement que le dossier n'est pas clos, contre l'avis de presque tous les spécialistes. La tromperie n'est avancée que sous un « si », donc la réserve sur l'intention ne change pas le point visé.
+- **Motif de Codex :** Les écarts de langue et les doutes anciens justifient de réexaminer certaines signatures. Dans le cas de Pierre, les éléments cités ne départagent pas un secrétaire écrivant pour lui et un proche écrivant après sa mort.
+- **Sources ajoutées :** S-3383, S-3384, S-3385, S-3386
 
 ## O-141 Jésus avait annoncé la fin pour sa génération
 
@@ -399,6 +497,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Le sens naturel de Marc 9.1 et 13.30 favorise une annonce non réalisée, et ignorer le jour n'annule pas un délai. Mais ce que désigne « tout cela », les signes et la chute du Temple ou la venue finale, reste un vrai débat de lecture que le croyant peut trancher autrement.
 - **Motif de Codex :** Chez Marc, « il est proche » suggère que les auditeurs verront les signes avant la venue elle-même. La mention du jugement chez Matthieu appuie la lecture qui inclut la venue dans le délai d’une génération, même si le jour précis reste inconnu.
 - **Sources ajoutées :** S-3014, S-3015, S-3016
+
+### O-141, ce qui décide
+
+- **Prémisses :** Jésus a bien prononcé les phrases de Marc 9,1 et 13,30. ; « Cette génération » désigne les gens de son temps. ; « Tout cela » comprend la venue finale du Fils de l’homme. ; Cette fin n’est pas arrivée. ; Prémisse que personne ne dit : l’annonce était ferme, sans condition cachée.
+- **Prémisse décisive :** Dans Marc 13,30, « tout cela » comprend la fin du monde, et pas seulement la ruine du Temple.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** N. T. Wright lit tout le chapitre comme une annonce de la ruine du Temple, arrivée en 70. R. T. France suit en partie cette lecture et note que « ce jour », au verset 32, ouvre un autre sujet, sans date. La promesse faite à cette génération se serait alors réalisée.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Dale Allison, dans la ligne d’Albert Schweitzer, voit en Jésus un prophète qui attendait la fin prochaine du monde. Il refuse de ramener les paroles sur la venue à la seule ruine du Temple. Selon le compte rendu de son livre, il ne sort pas de la conclusion que Jésus s’est trompé de date.
+- **Ce qui la rendrait plus probable :** Des textes juifs du même temps où la venue sur les nuées désigne toujours la fin de l’histoire. Ou des écrits chrétiens anciens gênés par un retard sur cette promesse précise.
+- **Ce qui la rendrait moins probable :** Des textes juifs du même temps où cette image désigne clairement la chute d’une ville ou d’un empire. Ou une preuve que les premiers lecteurs de Marc voyaient dans l’an 70 son accomplissement.
+- **Sources de la carte :** S-3155, S-3156
 
 ## O-142 Constantin et Nicée auraient inventé la divinité de Jésus et choisi la Bible
 
@@ -463,7 +571,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-145, version 2 (lot R-03)
 
-**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque montre que deux des causes s'excluent et que « souvent » est trop fort pour les crucifiés sans sépulture. La défense additionne les causes et répond sur Paul et sur les groupes.
 - **Argument corrigé :** Un tombeau vide a des causes ordinaires : corps déplacé ou volé, erreur de tombe, histoire née plus tard. Les Romains laissaient parfois les crucifiés sans sépulture. Les apparitions peuvent être des visions de deuil : 30 à 60 % des endeuillés disent percevoir le défunt, et 14 à 26 % le voir. Chacune de ces causes est plus banale qu’un mort revenu à la vie.
@@ -475,6 +583,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** L'absence de sépulture et l'erreur de tombe s'excluent, mais d'autres combinaisons ordinaires restent possibles, sans être établies. Le jugement final dépend de ce que l'on accorde d'avance au miracle face à une addition de causes banales.
 - **Motif de Codex :** Les chiffres sur le deuil rendent certaines apparitions plausibles, mais ne s’appliquent pas à Paul. On peut combiner plusieurs causes ordinaires sans encore avoir montré que cette combinaison explique mieux le tombeau et les témoignages réunis.
 - **Sources ajoutées :** S-3042, S-3043, S-308, S-2411
+
+### O-145, version 3 (lot R-13)
+
+**Verdict en vigueur :** Tient (Claude : ouvert ; Codex : tient). Il change.
+
+- **Résumé de la tentative :** L'attaque exige de comparer toutes les causes réunies. La défense l'accepte, et rappelle que la résurrection a elle aussi une probabilité de départ, qui dépend de ce que l'on croit déjà.
+- **Élément neuf :** Un calcul explicite compare les ensembles au lieu de comparer chaque cause seule ; Jean 20 montre que l'enlèvement du corps est la première explication de Marie de Magdala ; et le Digeste (48.24) lu en latin donne la règle romaine et son exception.
+- **Argument corrigé :** Un tombeau vide peut avoir des causes ordinaires : corps déplacé ou volé, erreur de tombe, ou histoire née plus tard. Dans l'évangile de Jean, Marie de Magdala pense d'abord qu'on a emporté le corps. Des apparitions peuvent être des visions de deuil : 30 à 60 % des endeuillés disent percevoir le défunt, et 14 à 26 % le voir. Paul, qui n'était pas en deuil, a pu avoir une vision d'une autre sorte. Même réunies, ces causes sont plus banales qu'un mort revenu à la vie. L'argument historique ne suffit donc pas à établir la résurrection.
+- **Réponse, version 3 :** Il faut comparer des ensembles, pas des causes une à une. Pour le tombeau, les explications s'ajoutent : vol, erreur ou récit tardif. Mais il faut aussi des visions chez des proches, puis celle de Paul, un adversaire. Trois étapes indépendantes, chacune à une chance sur dix, font ensemble une chance sur mille. Ces chiffres ne sont qu'un exemple, et une étape peut en favoriser une autre. Les visions de deuil sont surtout privées et n'amènent pas d'ordinaire à dire qu'un mort est sorti de sa tombe. Quant à la sépulture, un juriste romain dit de rendre les corps des condamnés à qui les demande ; un autre note que c'est parfois refusé. L'argument affirme que tout cela réuni reste plus banal ; il ne le calcule pas.
+- **Réplique, version 3 :** Comparons donc les ensembles. Une chance sur mille, c'est peu, et il faut l'accepter. Mais la résurrection a elle aussi une probabilité de départ. Pour celui qui ne croit pas déjà à un Dieu qui agit, elle est bien plus basse que une sur mille : on connaît beaucoup de vols, d'erreurs et de visions, et aucun retour à la vie bien établi. Pour celui qui y croit déjà, elle est plus haute, mais alors c'est sa foi qui porte la conclusion, pas l'histoire. Même Dale Allison, historien qui croit à la résurrection, juge que les seules données historiques ne rendent pas l'incroyance déraisonnable. Il ajoute qu'elles ne rendent pas la foi intenable. C'est ce que dit l'argument : ces données ne suffisent pas à établir la résurrection.
+- **Attaque tentée :** « Chacune de ces causes est plus banale » ne donne pas la probabilité de l'ensemble requis. Pas d'erreur décisive. (type : logique, force : moyenne)
+- **Défense tentée :** Une suite de causes connues suffit peut-être : un corps déplacé, une ou deux visions, puis des récits qui grandissent. La première étape n'est pas une invention moderne : dans l'évangile de Jean, Marie de Magdala pense d'abord qu'on a emporté le corps. Et Paul range sa propre expérience, appelée « vision » dans les Actes, avec les autres apparitions, sous le même verbe grec. L'histoire seule n'oblige donc pas à conclure à une résurrection.
+- **Faits contrôlés :** Paul (Digeste 48.24.3) : les corps des suppliciés (animadversorum) doivent être donnés à quiconque les demande (danda sunt) pour la sépulture. Ulpien (48.24.1) : on ne les refuse pas aux parents, mais de son temps ils ne sont ensevelis que sur demande accordée, et parfois on ne l'accorde pas (nonnumquam non permittitur), surtout pour les condamnés de lèse-majesté. [exact] ; Dans Jean 20, Marie de Magdala dit deux fois qu'on a enlevé le corps, puis demande à celui qu'elle prend pour le jardinier s'il l'a emporté. [exact] ; Allison croit personnellement à la résurrection, mais juge que les données purement historiques ne sont ni assez bonnes pour rendre l'incroyance déraisonnable, ni assez mauvaises pour rendre la foi intenable. Cité par Loke, qui le critique et juge intenable son hypothèse sceptique. [exact]
+- **Motif de Claude :** La réponse montre que la réunion des causes ordinaires a un coût, la réplique que la résurrection en a un aussi. La comparaison dépend de la probabilité donnée d'avance à un Dieu qui agit, sur laquelle les deux camps diffèrent raisonnablement.
+- **Motif de Codex :** Le calcul proposé pour les explications ordinaires reste un exemple et ne donne aucun chiffre comparable pour la résurrection. Sans hypothèse supplémentaire sur une intervention divine, les récits ne suffisent pas à départager ces explications.
+- **Sources ajoutées :** S-3198, S-3199, S-3200
 
 ## O-146 Aucun témoignage ne suffit pour croire un miracle
 
@@ -522,7 +646,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-148, version 2 (lot R-09)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque ajoute les cas de Thomas et d'André, et rappelle que l'argument sérieux porte sur des hommes prêts à souffrir. La défense répond que ce n'est plus « presque tous sont morts martyrs ».
 - **Réponse, version 2 :** L'argument résume McDowell de façon incomplète. Outre les quatre cas les plus sûrs, celui-ci juge le martyre de Thomas plus probable que non, et trouve un léger indice pour André. Surtout, son raisonnement ne dépend pas du nombre de morts : il porte sur des hommes prêts à souffrir pour ce qu'ils annonçaient. Montrer que beaucoup de récits sont légendaires ne réfute donc pas cette version. Mais l'argument annonce une cible plus précise, la phrase « presque tous sont morts martyrs », et là il résiste. McDowell écrit lui-même que, pour les autres apôtres, les récits sont tardifs, légendaires et contradictoires.
@@ -533,6 +657,24 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** La cible est la formule courante sur les Douze morts martyrs, et McDowell lui-même juge la plupart des récits tardifs et légendaires. L'argument plus prudent sur la disposition à souffrir est une autre thèse.
 - **Motif de Codex :** Même en ajoutant Thomas et André, les cas cités restent loin de couvrir les Douze. Accepter un risque ne prouve pas davantage que chacun ait été exécuté pour avoir refusé de renier ce qu’il disait avoir vu.
 - **Sources ajoutées :** S-309
+
+### O-148, version 3 (lot R-22)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+
+- **Résumé de la tentative :** Quelques témoins importants ont accepté le danger. « Presque tous les Douze sont morts martyrs » reste impossible à prouver, même pour le meilleur défenseur.
+- **Élément neuf :** Un témoin du IIe siècle, Héracléon, cité par Clément d'Alexandrie : tous les sauvés n'ont pas confessé leur foi devant les autorités, et il nomme des apôtres. En face, la scène des Actes où Pierre et Jean pouvaient se taire.
+- **Argument corrigé :** On répète que les apôtres sont presque tous morts pour avoir dit que Jésus était vivant, et que personne ne meurt pour ce qu'il sait faux. Mais pour la plupart d'entre eux, les sources sont tardives, légendaires et contradictoires. Sean McDowell, pourtant défenseur de la résurrection, ne donne la plus haute probabilité qu'à quatre martyres : Pierre, Paul, Jacques fils de Zébédée et Jacques frère de Jésus. Deux seulement, Pierre et Jacques fils de Zébédée, étaient des Douze. Et selon Josèphe, ce dernier fut lapidé pour violation de la loi, sans mention de la résurrection.
+- **Réponse, version 3 :** La meilleure réponse est celle de Sean McDowell : peu importe combien sont morts, car ce qui compte, c’est qu’ils ont accepté le danger. Il a un bon texte pour lui. Dans les Actes, les autorités ordonnent à Pierre et Jean de ne plus parler de Jésus, les menacent, puis les relâchent. Ils avaient donc le choix de se taire, et ils répondent qu’ils ne peuvent pas cacher ce qu’ils ont vu et entendu. Une lettre chrétienne de la fin du Ier siècle rappelle aussi les souffrances et le martyre de Pierre. Cela appuie la sincérité de quelques témoins importants, à condition de faire confiance aux Actes. Mais cela ne rétablit pas la phrase « presque tous les Douze sont morts martyrs », que McDowell juge lui-même impossible à prouver.
+- **Réplique, version 3 :** Sean McDowell donne la meilleure réponse : peu importe le nombre de morts, il suffit que les apôtres aient été prêts à souffrir. C'est un bon argument pour leur sincérité. Mais ce n'est plus la formule courante sur les Douze. Et un témoin ancien la contredit. Au IIe siècle, Héracléon écrit que tous les sauvés n'ont pas confessé leur foi de vive voix devant les autorités ; il cite Matthieu, Philippe et Thomas. Il était d'un courant chrétien minoritaire et ne donnait pas au martyre la même place que d'autres : il faut donc être prudent. Mais Clément d'Alexandrie, qui le cite et le critique sur un autre point, ne lui reproche pas ces noms. Les récits de leur martyre n'étaient donc pas une évidence pour tous.
+- **Attaque tentée :** Aucune erreur décisive contre la formule courante sur les Douze. La meilleure réponse, celle de McDowell, change de thèse : la volonté de souffrir, non le nombre de morts. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** La formule « presque tous les Douze sont morts martyrs pour ce qu'ils avaient vu » dépasse les sources. Sean McDowell, qui défend la résurrection, ne donne la plus haute probabilité qu'à quatre martyres, dont deux seulement parmi les Douze. Et un auteur chrétien du IIe siècle, Héracléon, cite déjà des apôtres qui n'eurent pas à confesser leur foi devant les autorités.
+- **Faits contrôlés :** Actes 4,18-21 : Pierre et Jean, sommés de ne plus parler au nom de Jésus, répondent qu'ils ne peuvent pas taire ce qu'ils ont vu et entendu ; on les menace encore puis on les relâche. [exact] ; Sean McDowell écrit que l'argument ne repose pas sur la preuve que tous les apôtres sont morts martyrs (ce qui est impossible à établir) mais sur leur volonté de souffrir et de mourir. [exact] ; Selon le résumé de Wace, Héracléon dit que beaucoup n'ont jamais eu à faire la confession orale devant les magistrats, par exemple Matthieu, Philippe, Thomas et Lévi. Le grec confirme : « tous ceux qui sont sauvés n'ont pas fait la confession par la voix avant de partir ». [exact] ; La traduction polonaise lit bien « tous les sauvés n'ont pas fait la confession par la voix avant leur mort » (Matthieu, Philippe, Thomas, Lévi et beaucoup d'autres). C'est ce que dit le grec (οὐ γὰρ πάντες οἱ σῳζόμενοι ὡμολόγησαν) ; la traduction anglaise ANF reproduite en ligne (« all the saved have confessed ») a perdu la négation. [exact]
+- **Motif de Claude :** La réponse remplace la mort des Douze par leur acceptation du danger, ce qui est une autre affirmation. Elle reconnaît que la formule courante sur leur martyre ne peut pas être prouvée.
+- **Motif de Codex :** Les menaces contre Pierre et Jean donnent du poids à leur sincérité. Même en écartant la confusion entre les deux Jacques, les sources citées ne permettent pas d’affirmer que presque tous les Douze sont morts pour leur témoignage.
+- **Sources ajoutées :** S-3411, S-309, S-3412, S-3413
+
+- **Rectificatif du 2026-12-31 (juge Codex, erreur de rédaction de la nuit) :** Dans l'argument, « ce dernier fut lapidé » désigne Jacques, frère de Jésus, et non Jacques, fils de Zébédée. C'est du frère de Jésus que parle Josèphe. L'ajout d'une phrase pendant la révision avait rendu le mot ambigu.
 
 ## O-149 La Trinité n’est pas dans la Bible
 
@@ -579,7 +721,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-150, version 2 (lot R-03)
 
-**Verdict en vigueur :** Tient (Claude : ouvert ; Codex : tient). Il change.
+**Verdict de la version 2 :** Tient (Claude : ouvert ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** L'attaque montre que Harnack visait la théorie d'Anselme, pas la punition d'un remplaçant, et cite David Lewis sur les amendes. La défense garde le cœur : une faute grave ne se transfère pas.
 - **Argument corrigé :** Selon une explication très répandue, Dieu a puni Jésus à notre place. Or punir un innocent ne rend pas le coupable moins coupable, et un tribunal qui accepterait cet échange serait injuste. Et si Dieu veut pardonner, il peut le faire sans faire mourir quelqu’un.
@@ -591,6 +733,32 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** L'objection repose sur l'idée qu'une peine grave ne se transfère jamais, même avec consentement. L'exemple de l'amende de Lewis montre que nos jugements sont partagés, sans prouver que l'échange soit juste pour une mise à mort.
 - **Motif de Codex :** Un ami peut fournir l’argent de l’amende sans que le tribunal le condamne à la place du coupable. Cet exemple ne justifie donc pas que la peine de mort elle-même frappe un innocent, même volontaire, dans la théorie visée.
 - **Sources ajoutées :** S-3061, S-3060, S-3062, S-3063, S-387
+
+### O-150, version 3 (lot R-15)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il change.
+
+- **Résumé de la tentative :** La raison qui visait à côté est retirée. L'argument repose maintenant sur l'injustice du remplacement et sur l'opposition entre être payé et pardonner. L'attaque répond par la faute comptée au Christ.
+- **Élément neuf :** David Lewis lu jusqu'au bout (1997) : son exemple de l'amende n'est pas, dit-il, une défense de la substitution pénale. Et le catéchisme des disciples de Socin : celui qui est payé n'a rien pardonné. Du côté de l'attaque : « avoir commis la faute » n'est pas « devoir encore une peine ».
+- **Argument corrigé :** Selon une explication très répandue, Dieu a puni Jésus à notre place. Or une peine grave est due par celui qui a commis la faute. La faire subir à un innocent, même volontaire, n'est pas justice : aucun tribunal juste n'exécuterait un ami à la place d'un meurtrier. Et si la peine a été entièrement payée, Dieu n'a rien pardonné ; s'il veut pardonner, il peut le faire sans faire mourir quelqu'un. Punir un innocent à la place des coupables est donc injuste.
+- **Réponse, version 3 :** La théorie visée ne dit pas que Dieu frappe un passant. Elle dit que Jésus, qui est Dieu lui-même, prend librement sur lui la peine due par d'autres. William Craig donne deux réponses à l'objection. Nos fautes sont comptées comme celles du Christ : il n'est donc plus, devant la loi, un innocent que l'on punit. Ou bien un bien immense l'emporte sur la règle ordinaire. Nous acceptons d'ailleurs qu'un ami paie une amende à notre place, et des tribunaux tiennent parfois quelqu'un pour responsable de l'acte d'un autre. Quant au pardon, c'est Dieu qui fournit le paiement : il ne reçoit rien de nous. Le principe « une peine grave ne se transfère jamais » est donc très partagé, mais il n'est pas démontré.
+- **Réplique, version 3 :** Il faut lire Lewis jusqu'au bout. Il dit que nous refusons tous le remplacement pour la prison, le fouet ou la mort, et que nous l'admettons pour l'amende. Il y voit un indice que l'idée a parfois un sens, sans savoir dire lequel, et précise que ce n'est pas une défense de la substitution pénale. Un refus cohérent devrait aussi juger l'amende mauvaise comme peine : c'est une issue possible, même si Lewis doute que nous pensions ainsi. Quant au pardon, le catéchisme des disciples de Socin l'avait dit : celui qui est apaisé peut renoncer à son droit, celui qui est payé n'a renoncé à rien. L'accord de Jésus montre sa générosité ; il ne rend pas juste la peine d'un innocent. Compter nos fautes comme les siennes ne règle rien : c'est justement ce compte qu'il faudrait trouver juste.
+- **Attaque tentée :** La première raison donnée vise à côté : la théorie ne dit pas que le coupable devient moins coupable d'avoir agi, elle dit que sa dette de peine est éteinte. Même un coupable qui purge toute sa peine reste celui qui a commis la faute. (type : logique, force : moyenne)
+- **Défense tentée :** Dans la substitution pénale stricte, Dieu inflige à Jésus la peine due aux coupables. Or une peine n'est pas une simple perte : elle répond à la faute de celui qui la subit. Appliquée à un innocent, même volontaire, elle est injuste. De plus, celui qui a reçu tout le paiement n'a plus rien à remettre : si la peine est entièrement payée, Dieu ne pardonne pas, il encaisse. Et s'il peut pardonner, cette mort n'était pas exigée par la justice.
+- **Faits contrôlés :** Craig définit la substitution pénale par la peine que nous ne méritons plus ; il répond notamment que le Christ n'était pas légalement innocent selon la doctrine de l'imputation, et que les exigences prima facie de la justice rétributive pouvaient céder devant des raisons morales plus fortes (il ajoute d'autres réponses). [exact] ; À propos de l'expiation (purification de la faute), l'encyclopédie dit que « guilt » n'y désigne ni le sentiment ni le seul fait d'avoir mal agi, mais un statut objectif ; Craig l'analyse comme une passibilité de peine, et l'on peut aussi l'analyser comme une dette morale envers la victime (Radzik). [imprécis] ; Le catéchisme de Rakow dit que celui qui est rendu propice ou apaisé peut remettre une grande partie de son droit, tandis que celui qui a reçu satisfaction (au sens contesté) ne remet rien. [exact] ; Lewis examine une explication possible de nos hésitations et la rejette : si nous refusions fermement la substitution pénale, il faudrait juger les amendes insatisfaisantes plutôt qu'abandonner l'objection ; or ce mécontentement ne se manifeste pas. Il s'en sert donc pour mettre en doute que nous soyons fermement contre la substitution pénale. [imprécis]
+- **Motif de Claude :** L'objection suppose qu'une peine grave ne se transfère jamais, même à un volontaire, et la défense suppose que nos fautes peuvent être comptées au Christ. Chaque camp refuse la prémisse de l'autre avec des raisons sérieuses.
+- **Motif de Codex :** Tout dépend de la possibilité de porter justement la faute d’un autre en se proposant à sa place. L’amende et l’exécution donnent des raisons opposées de juger ce transfert acceptable.
+- **Sources ajoutées :** S-3237, S-387, S-3238, S-3062
+
+### O-150, ce qui décide
+
+- **Prémisses :** Selon la substitution pénale, Jésus subit la peine due aux coupables. ; Jésus n'a commis aucune de ces fautes. ; Une peine grave n'est juste que pour celui qui la mérite. ; L'accord d'un volontaire ne change pas cela. ; prémisse que personne ne dit : devant Dieu comme devant nos tribunaux, la faute ne peut pas passer d'une personne à une autre.
+- **Prémisse décisive :** Une faute grave, avec la peine qu'elle mérite, peut être justement portée au compte d'un innocent qui se propose.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** William Craig répond que, selon la doctrine de l'imputation, nos fautes sont comptées au Christ : il n'est donc plus légalement innocent. Il ajoute que, même sinon, l'exigence de ne punir que le coupable peut céder devant une raison morale plus forte, le salut des humains.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** David Lewis constate, dans une ligne qui remonte à Socin, que nous refusons ce transfert pour la prison ou la mort : l'offre d'un frère paraîtrait insensée aux juges. Il note que nous l'acceptons pour l'amende, mais l'opposant peut répondre qu'une dette d'argent n'est pas une faute.
+- **Ce qui la rendrait plus probable :** Trouver des systèmes de droit réfléchis qui font porter à un volontaire la faute d'autrui, avec une peine grave, et que l'on juge justes. Craig invoque des cas de responsabilité sans faute : il faudrait montrer qu'ils vont jusque-là.
+- **Ce qui la rendrait moins probable :** Montrer que punir exprime toujours un blâme envers celui qui a agi, si bien qu'une peine subie par un autre n'est plus une punition. Montrer aussi que les cas de droit invoqués concernent des dommages ou des amendes, jamais la faute elle-même.
+- **Sources de la carte :** S-3237, S-387
 
 ## Liens du coffre
 - [[00_INDEX]]

@@ -226,3 +226,38 @@ Aucune ligne ne contient `sorryAx`. Les trois axiomes cités sont ceux de la log
 
 `[MÉTAPHYSIQUE]` Ces résultats disent quelles prémisses il manque. Ils ne tranchent ni le commencement du monde, ni sa cause.
 
+
+## Le caillou « divin » (`Caillou.lean`)
+
+Écrit le 2026-12-31 pour T-19, parce que le verdict de P-003 dépendait de ce pas. Aucun `axiom`, `sorry` ni `native_decide` ; `#print axioms` ne cite aucun axiome, pas même ceux de la logique classique. Pas encore relu par CODEX.
+
+| Théorème | Ce qu'il montre | Ce qu'il ne montre pas |
+| :--- | :--- | :--- |
+| `caillou_scott`, `caillou_scott_divin` | `[PROUVÉ]` Quel que soit l'objet choisi, on peut appeler « positives » des propriétés de façon que les cinq règles de Gödel et Scott soient respectées, et que l'être « divin » soit cet objet, et lui seul | Que la preuve de Gödel est fausse : elle est valide |
+| `caillou_anderson`, `caillou_anderson_divin` | `[PROUVÉ]` Même résultat pour les règles d'Anderson, avec autant de mondes possibles que l'on veut | Que personne ne peut ajouter une règle qui fixe le sens de « positif » |
+| `caillou_sans_effondrement` | `[PROUVÉ]` Dans ce modèle d'Anderson, un fait peut rester contingent | Qu'un tel monde est le nôtre |
+
+`[MÉTAPHYSIQUE]` Ces règles ne disent donc pas ce qu'est une perfection. La bonté, le savoir et la puissance doivent être ajoutés, puis défendus.
+
+## Un seul monde de mal inutile (`Mal_Possible.lean`)
+
+Écrit le 2026-12-31 pour T-19, pour l'argument de Guleserian (O-215). Aucun `axiom`, `sorry` ni `native_decide` ; `#print axioms` ne cite aucun axiome. Pas encore relu par CODEX.
+
+| Théorème | Ce qu'il montre | Ce qu'il ne montre pas |
+| :--- | :--- | :--- |
+| `mal_possible_exclut_dieu` | `[PROUVÉ]` Si un Dieu nécessaire et parfait ne laisse exister aucun mal inutile, un seul monde possible avec ce mal suffit pour que ce Dieu n'existe nulle part | Qu'un tel monde est vraiment possible |
+| `dieu_possible_exclut_mal` | `[PROUVÉ]` Le même raisonnement se retourne : un seul monde avec ce Dieu suffit pour que ce mal soit impossible partout | Que ce Dieu est vraiment possible |
+| `pas_les_deux`, `chacune_seule_est_coherente` | `[PROUVÉ]` Les deux possibilités s'excluent, et chacune, prise seule, est cohérente | Laquelle choisir : la logique ne tranche pas |
+| `sans_necessite_rien_ne_suit` | `[PROUVÉ]` Si Dieu n'est pas nécessaire, l'argument ne conclut rien | |
+
+`[MÉTAPHYSIQUE]` « Je peux le concevoir, donc c'est possible » ne peut pas servir pour les deux camps à la fois (O-215, P-002).
+
+## Une explication seulement possible (`Explication_Possible.lean`)
+
+Écrit le 2026-12-31 pour T-19, pour l'argument de Gale et Pruss (P-088). Aucun `axiom`, `sorry` ni `native_decide`. Seul `faible_entraine_fort` utilise la logique classique de Lean. Pas encore relu par CODEX.
+
+| Théorème | Ce qu'il montre | Ce qu'il ne montre pas |
+| :--- | :--- | :--- |
+| `un_fait_brut_suffit` | `[PROUVÉ]` Si expliquer deux faits ensemble, c'est expliquer chacun, un seul fait sans explication contredit « pour chaque fait, une explication est possible » | Qu'il existe un tel fait |
+| `faible_entraine_fort`, `fort_entraine_faible` | `[PROUVÉ]` Le principe « modeste » et le principe fort « tout fait a une explication » disent la même chose | Lequel accepter : le résultat se lit dans les deux sens |
+| `deux_modeles` | `[PROUVÉ]` L'hypothèse sur l'explication est compatible avec le principe comme avec son contraire | |

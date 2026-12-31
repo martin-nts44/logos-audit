@@ -1,0 +1,133 @@
+---
+/* Un tableau au fil de la lecture : l'œuvre entière, son titre et une question. Elle accompagne le texte, elle ne répond pas à sa place. */
+import type { Tableau } from '../lib/au-fil';
+import { typo } from '../lib/textes/fr.pages';
+
+interface Props {
+  t: Tableau | undefined;
+  /** L'image du côté opposé : deux tableaux qui se suivent se répondent. */
+  inverse?: boolean;
+  /** Dans une colonne étroite, à côté d'un texte : la légende passe sous l'image. */
+  cote?: boolean;
+}
+const { t, inverse = false, cote = false } = Astro.props;
+// Taille affichée (30rem sur 26rem au plus), donnée avant le chargement : la place est gardée et la page ne saute pas quand l'image arrive.
+const rapport = t ? t.taille[0] / t.taille[1] : 1, largeur = Math.round(Math.min(480, 416 * rapport));
+---
+
+{
+  t && (
+    <figure class:list={['tableau', inverse && 'tableau--inverse', cote && 'tableau--cote', rapport < 0.6 && 'tableau--haut']}>
+      <img
+        src={`/oeuvres/${t.nom}-entier.webp`}
+        srcset={`/oeuvres/${t.nom}-m640.webp ${Math.min(640, Math.round((800 * t.taille[0]) / t.taille[1]), t.taille[0])}w, /oeuvres/${t.nom}-entier.webp ${t.taille[0]}w`}
+        sizes="(max-width: 48rem) 92vw, 30rem"
+        alt={typo(t.alt)}
+        width={largeur}
+        height={Math.round(largeur / rapport)}
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption>
+        <p class="tableau-question">{typo(t.question)}</p>
+        <p class="petit">
+          <cite>{typo(t.titre)}</cite>
+          <span data-brut={t.neutre ? '' : undefined}>{typo(t.auteur)}</span>
+          <a href={t.source} rel="noopener noreferrer external">Source</a>
+        </p>
+      </figcaption>
+    </figure>
+  )
+}
+
+<style>
+  .tableau {
+    display: grid;
+    grid-template-columns: auto minmax(12rem, 1fr);
+    align-items: end;
+    gap: var(--e5) var(--e6);
+    margin-block: var(--e7);
+  }
+  .tableau--inverse {
+    grid-template-columns: minmax(12rem, 1fr) auto;
+  }
+  .tableau--inverse img {
+    order: 2;
+  }
+  .tableau--inverse figcaption {
+    text-align: end;
+  }
+  /* La largeur vient de l'attribut : la connaître d'avance suffit à réserver la place. */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  .tableau-question {
+    font-size: var(--t-h3);
+    font-style: italic;
+    line-height: 1.25;
+    text-wrap: balance;
+  }
+  .petit {
+    margin-block-start: var(--e3);
+  }
+  .petit > * {
+    margin-inline-end: 0.5em;
+  }
+  cite {
+    font-weight: 600;
+  }
+  .tableau--cote {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--e3);
+    margin-block: 0;
+  }
+  .tableau--cote .tableau-question {
+    font-size: var(--t-texte);
+  }
+  .tableau--cote .petit {
+    margin-block-start: var(--e1);
+  }
+  @media (max-width: 48rem) {
+    .tableau,
+    .tableau--inverse {
+      grid-template-columns: minmax(0, 1fr);
+      margin-block: var(--e6);
+    }
+    .tableau--inverse img {
+      order: 0;
+    }
+    .tableau--inverse figcaption {
+      text-align: start;
+    }
+    img {
+      width: min(100%, 24rem);
+      margin-inline: auto;
+    }
+    /* Une peinture très haute remplirait tout l'écran du téléphone. */
+    .tableau--haut img {
+      width: min(68%, 16rem);
+    }
+  }
+  /* L'œuvre monte et s'éclaire quand on arrive à elle. Rien ne bouge si la personne a demandé moins de mouvement. */
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      img {
+        animation: tableau linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 35%;
+      }
+    }
+  }
+  @keyframes tableau {
+    from {
+      opacity: 0.2;
+      transform: translateY(2.5rem) scale(0.97);
+    }
+  }
+  @media print {
+    .tableau {
+      display: none;
+    }
+  }
+</style>

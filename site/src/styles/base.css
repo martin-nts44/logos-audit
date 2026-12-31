@@ -229,3 +229,73 @@ html.avec-js .sans-js {
     scroll-behavior: auto !important;
   }
 }
+
+/* Flèche entre deux mots : elle suit le sens de lecture. */
+.fleche::before {
+  content: '\2192';
+  margin-inline: 0.35em;
+}
+[dir='rtl'] .fleche::before {
+  content: '\2190';
+}
+
+/* ---------- Site dans une autre langue ---------- */
+
+/* L'arabe, l'ourdou, l'hébreu, le syriaque et les écritures de l'Inde ne supportent pas les lettres serrées,
+   et leurs signes au-dessus et au-dessous demandent des lignes plus hautes. */
+html:is([lang='ar'], [lang='ur'], [lang='he'], [lang='syc'], [lang='hi'], [lang='bn'], [lang='zh-Hans']) :is(h1, h2, h3, h4, .marque) {
+  letter-spacing: 0;
+}
+html:is([lang='ar'], [lang='ur']) {
+  --serif: 'Amiri', 'EB Garamond Variable', serif;
+  --sans: 'Segoe UI', 'Noto Sans Arabic', 'Geeza Pro', Tahoma, 'Amiri', 'Ysabeau Office Variable', sans-serif;
+}
+html[lang='he'] {
+  --serif: 'Noto Serif Hebrew Variable', 'EB Garamond Variable', serif;
+  --sans: 'Segoe UI', 'Arial Hebrew', Arial, 'Noto Serif Hebrew Variable', sans-serif;
+}
+html[lang='syc'] {
+  --serif: 'Noto Sans Syriac', 'EB Garamond Variable', serif;
+  --sans: 'Noto Sans Syriac', 'Ysabeau Office Variable', sans-serif;
+}
+html[lang='hi'] {
+  --serif: 'Noto Serif Devanagari Variable', 'EB Garamond Variable', serif;
+  --sans: 'Nirmala UI', 'Kohinoor Devanagari', 'Noto Serif Devanagari Variable', 'Ysabeau Office Variable', sans-serif;
+}
+html[lang='bn'] {
+  --serif: 'Noto Serif Bengali Variable', 'EB Garamond Variable', serif;
+  --sans: 'Nirmala UI', 'Kohinoor Bangla', 'Noto Serif Bengali Variable', 'Ysabeau Office Variable', sans-serif;
+}
+/* Une police chinoise pèse plusieurs mégaoctets : on prend celle de l'appareil. */
+html[lang='zh-Hans'] {
+  --serif: 'EB Garamond Variable', 'Songti SC', 'Noto Serif SC', 'Source Han Serif SC', SimSun, serif;
+  --sans: 'Ysabeau Office Variable', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+}
+html:is([lang='ar'], [lang='ur'], [lang='syc'], [lang='hi'], [lang='bn']) body {
+  line-height: 1.75;
+}
+html:is([lang='ar'], [lang='ur'], [lang='syc'], [lang='hi'], [lang='bn']) :is(h1, h2, h3, h4) {
+  line-height: 1.4;
+}
+/* L'italique n'existe pas dans ces écritures : le navigateur pencherait les lettres. */
+html:is([lang='ar'], [lang='ur'], [lang='he'], [lang='syc'], [lang='hi'], [lang='bn'], [lang='zh-Hans']) :is(em, i, cite, h2, h3, .tableau-question) {
+  font-style: normal;
+}
+/* Le français gardé dans une page étrangère retrouve ses propres lettres. */
+html:not([lang='fr']) [lang='fr'] {
+  --serif: 'EB Garamond Variable', 'EB Garamond', 'Noto Serif Hebrew Variable', 'Amiri', 'Noto Serif Devanagari Variable', 'Noto Sans Coptic', Garamond, serif;
+  --sans: 'Ysabeau Office Variable', 'Noto Serif Hebrew Variable', 'Amiri', 'Segoe UI', system-ui, sans-serif;
+  font-family: var(--serif);
+  line-height: 1.5;
+}
+/* Choix des langues : chaque nom dans sa police. */
+.langues [lang='syc'] {
+  font-family: 'Noto Sans Syriac', sans-serif;
+}
+.langues [lang='bn'] {
+  font-family: 'Nirmala UI', 'Noto Serif Bengali Variable', sans-serif;
+}
+/* En latin, EB Garamond écrit les u comme des v, à l'antique (« Devm »). On garde les lettres d'aujourd'hui. */
+html[lang='la'] {
+  font-feature-settings: 'locl' 0;
+}

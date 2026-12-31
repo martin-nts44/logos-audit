@@ -2,10 +2,12 @@
 import Base from '../layouts/Base.astro';
 import Paire from '../components/Paire.astro';
 import Echelle from '../components/Echelle.astro';
+import Change from '../components/Change.astro';
 import { accueil as t, avancements, dateLongue, nombre, typo } from '../lib/textes/fr.pages';
 import { changements, statistiques } from '../lib/contenu';
 import { PAIRES, SALLES } from '../lib/oeuvres';
 import { vitrine } from '../lib/vitrine';
+import { version } from '../lib/langues';
 
 const s = statistiques();
 const contre = s.domaines.filter((d) => d.camp === 'contre');
@@ -14,7 +16,9 @@ const etats = (['propose', 'verification', 'examen', 'juge', 'revoir'] as const)
   ...avancements[k],
   n: s.avancement[k],
 }));
-const derniers = changements().slice(0, 4);
+const enBref = version(Astro.locals).bref;
+// Les notes de travail du dépôt n'existent qu'en français : ailleurs, seuls les arguments revus sont montrés.
+const derniers = changements().filter((c) => !enBref || c.id).slice(0, 4);
 ---
 
 <Base titre={t.titre} description={t.description} actif="/">
@@ -139,7 +143,7 @@ const derniers = changements().slice(0, 4);
             derniers.map((c) => (
               <li>
                 <time datetime={c.date}>{dateLongue(c.date)}</time>
-                <span>{c.id ? <a href={`/arguments/${c.id}`}>{typo(c.texte)}</a> : typo(c.texte)}</span>
+                <span>{enBref && c.titre ? <Change c={c} /> : c.id ? <a href={`/arguments/${c.id}`}>{typo(c.texte)}</a> : typo(c.texte)}</span>
               </li>
             ))
           }

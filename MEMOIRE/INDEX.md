@@ -27,6 +27,7 @@ Une erreur vue deux fois devient un contrôle dans un script. Une méthode réus
 - **Jugement :** lire la cible (L-012), deux fournisseurs (L-013), case « alerte » (L-014), ne jamais réécrire ce que les juges ont lu (L-015), règle commitée avant (L-016), réplique qui répond à la critique affichée (L-032).
 - **Langues :** lettres restituées (L-018), mots à plusieurs sens (L-019), textes sus par cœur (L-031).
 - **Technique :** corriger les données, pas les pages (L-027), plages de numéros (L-028), contrôler le fichier d'un agent coupé (L-029), adresse Git (L-030).
+- **Site : deux versions (complète, simple) et toutes les langues pour chaque texte ajouté**, sans attendre qu'on le demande : `site/docs/Langues.md`, `npm run langues`.
 - **Publier :** rien de personnel dans une adresse (L-035), relecture par un agent neuf (L-036), mesurer avec un test qui n'est pas réussi d'avance (L-034).
 
 ## Où trouver quoi

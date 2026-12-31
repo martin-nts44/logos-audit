@@ -5,7 +5,7 @@ statut_epistemique: "debattu"
 auteur_initial: "claude"
 verifie_par: "codex"
 confiance: "moyenne"
-derniere_maj: "2026-12-29"
+derniere_maj: "2026-12-31"
 tags: [recherche, dieu, dossier, contre]
 ---
 
@@ -15,35 +15,35 @@ tags: [recherche, dieu, dossier, contre]
 
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
-| O-051 | La pierre que Dieu ne peut pas soulever | Affaibli |
+| O-051 | La pierre que Dieu ne peut pas soulever | Réfuté (version 2) |
 | O-052 | Un Dieu incapable de faire le mal n’est pas tout-puissant | Ouvert (version 2) |
 | O-053 | Un Dieu au-dessus de la logique ne veut plus rien dire | Affaibli (version 2) |
 | O-054 | Les nombres et la logique existeraient sans Dieu | Affaibli (version 2) |
 | O-055 | Si Dieu sait d’avance ce que je ferai, je ne suis pas libre | Ouvert (version 2) |
-| O-056 | Dieu connaît ses propres décisions, donc il ne choisit pas | Affaibli |
-| O-057 | Il n’existe pas d’ensemble de toutes les vérités (Cantor) | Affaibli |
+| O-056 | Dieu connaît ses propres décisions, donc il ne choisit pas | Affaibli (version 2) |
+| O-057 | Il n’existe pas d’ensemble de toutes les vérités (Cantor) | Réfuté (version 2) |
 | O-058 | Gödel aurait prouvé qu’on ne peut pas tout savoir | Réfuté |
 | O-059 | Le problème de l’arrêt : même Dieu ne pourrait pas tout prévoir | Réfuté |
 | O-060 | « Dieu ne croit pas que cette phrase est vraie » | Affaibli |
 | O-061 | Dieu ne pourrait pas savoir qu’il sait tout | Réfuté |
 | O-062 | Avoir peur, pécher, être moi : un savoir que Dieu n’aurait pas | Affaibli (version 2) |
 | O-063 | Dieu sait-il quelle heure il est ? | Ouvert (version 2) |
-| O-064 | Un Dieu hors du temps ne pourrait rien créer | Ouvert (version 2) |
+| O-064 | Un Dieu hors du temps ne pourrait rien créer | Ouvert (version 3) |
 | O-065 | Prier un Dieu qui ne change pas est inutile | Affaibli |
 | O-066 | Un Dieu parfaitement simple rendrait le monde obligatoire | Affaibli (version 2) |
-| O-067 | Si tout a une raison qui l’impose, Dieu n’a pas pu créer librement | Ouvert (version 2) |
+| O-067 | Si tout a une raison qui l’impose, Dieu n’a pas pu créer librement | Tient (version 3) |
 | O-068 | Un être parfait n’aurait aucune raison de créer | Affaibli |
 | O-069 | Dieu aurait toujours pu créer un monde meilleur | Ouvert (version 2) |
 | O-070 | Trois personnes et un seul Dieu : une erreur de calcul ? | Affaibli |
 | O-071 | Jésus omniscient et ignorant à la fois | Ouvert (version 2) |
-| O-072 | Une personne sans corps et sans lieu serait une idée absurde | Affaibli |
+| O-072 | Une personne sans corps et sans lieu serait une idée absurde | Affaibli (version 2) |
 | O-073 | « Le plus grand être possible », comme « le plus grand nombre » | Affaibli (version 2) |
-| O-074 | Parfaitement juste ou parfaitement miséricordieux, pas les deux | Affaibli |
-| O-075 | Dieu serait encore plus complexe que ce qu’il explique | Affaibli |
+| O-074 | Parfaitement juste ou parfaitement miséricordieux, pas les deux | Ouvert (version 2) |
+| O-075 | Dieu serait encore plus complexe que ce qu’il explique | Affaibli (version 2) |
 
 ## O-051 La pierre que Dieu ne peut pas soulever
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** La toute-puissance en général, dans toutes les religions qui l’affirment
 - **L'objection** (Paradoxe ancien ; forme moderne chez J. L. Mackie (1955) ; très répandu en ligne) : Un être tout-puissant peut-il créer une pierre si lourde qu’il ne peut pas la soulever ? S’il ne peut pas la créer, il y a une chose qu’il ne peut pas faire. S’il peut la créer, il y aurait une chose qu’il ne pourrait pas soulever. Dans les deux cas il n’est pas tout-puissant, donc l’idée de toute-puissance se contredit.
@@ -55,6 +55,21 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Avec la définition classique (pouvoir tout ce qui n'est pas contradictoire), le paradoxe disparaît ; de plus, pouvoir créer la pierre ne veut pas dire qu'elle existe déjà. Il reste efficace contre la définition naïve « pouvoir faire absolument tout ».
 - **Entendu dans :** [V-09 à 22:17](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1337s), [V-09 à 22:57](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1377s)
 - **Sources :** S-210, S-222
+
+### O-051, version 2 (lot R-14)
+
+**Verdict en vigueur :** Réfuté (Claude : réfuté ; Codex : réfuté). Il change.
+
+- **Résumé de la tentative :** L'argument garde son texte. L'attaque sépare « pouvoir créer la pierre » et « l'avoir créée ». La défense admet que seule la définition naïve tombe.
+- **Élément neuf :** Un second cas, absent des textes : un être qui pourrait cesser d'être tout-puissant peut créer la pierre sans contradiction. Et la limite du côté de la défense : même la définition par les situations possibles doit être retouchée.
+- **Réponse, version 2 :** L'argument oublie une différence simple : pouvoir faire une chose n'est pas l'avoir faite. Il y a deux cas. Premier cas : l'être tout-puissant pourrait cesser de l'être. Il peut alors créer la pierre, puis perdre son pouvoir et ne plus la soulever. Tant qu'il ne le fait pas, rien ne lui échappe, et à aucun moment il n'est à la fois tout-puissant et trop faible. Second cas : il est tout-puissant par nature. Alors « une pierre que cet être ne peut pas soulever » décrit une situation impossible, et ne pas la produire n'est pas un manque. Le maçon, lui, produit une autre situation : une pierre trop lourde pour un maçon. Dieu peut produire celle-là aussi. Le paradoxe élimine une définition naïve, « faire tout ce qu'une phrase peut dire », pas l'idée de toute-puissance.
+- **Réplique, version 2 :** L'argument ne demande pas un cercle carré. « Fabriquer une chose qu'on ne peut pas soulever » est une action réelle, que des êtres limités accomplissent. Le mot « tout-puissant », pris comme « capable de toute action possible », se heurte donc à un vrai mur. On s'en sort en changeant de définition : non plus « toute action », mais « toute situation possible pour lui ». Cette correction a un prix : même la formule « produire toute situation qui n'est pas contradictoire » doit encore être retouchée, car personne ne peut produire un fait passé. Le paradoxe a donc une vraie force : il oblige à préciser une idée que beaucoup croient claire.
+- **Attaque tentée :** L'argument passe de « il peut créer cette pierre » à « il y a une chose qu'il ne peut pas soulever », et tire de là une contradiction qui ne touche pas toutes les définitions de la toute-puissance. (type : logique, force : decisive)
+- **Défense tentée :** Prenons « tout-puissant » au sens courant : capable de faire toute action possible, toujours et par nature. Fabriquer un objet qu'on ne peut pas soulever est une action possible, un maçon le fait. L'être tout-puissant doit pouvoir la faire ; mais s'il la fait, une autre action possible lui échappe aussitôt : soulever cet objet. Cette toute-puissance se contredit.
+- **Faits contrôlés :** Pour un être tout-puissant mais non par nature (par accident), les deux situations sont réalisables à des moments différents : il crée et déplace la pierre tant qu'il est tout-puissant, puis renonce à la toute-puissance et ne peut plus la déplacer. [imprécis] ; Pour un être tout-puissant par nature, une pierre qu'il ne peut pas déplacer est une situation impossible, qu'il n'a pas à pouvoir produire. [exact] ; L'Internet Encyclopedia of Philosophy dit que le paradoxe de la pierre est le plus efficace contre les définitions par les actions, car fabriquer une pierre qu'on ne peut pas soulever est une action possible. [exact] ; Hoffman et Rosenkrantz proposent une solution pour l'être tout-puissant par nature et une autre pour l'être tout-puissant par accident, mais jugent insuffisante l'analyse simple par le pouvoir de produire toute situation contingente. [exact]
+- **Motif de Claude :** Pouvoir créer la pierre n'est pas l'avoir créée : tant qu'elle n'existe pas, rien n'échappe à cet être. Et s'il est tout-puissant par nature, la pierre décrit une situation impossible ; seule une définition naïve tombe, pas la toute-puissance en général.
+- **Motif de Codex :** Une pierre trop lourde pour son fabricant suppose une limite chez ce fabricant. Qu’un maçon puisse se trouver dans cette situation ne prouve pas qu’elle soit cohérente pour un être qui reste tout-puissant.
+- **Sources ajoutées :** S-210, S-222
 
 ## O-052 Un Dieu incapable de faire le mal n’est pas tout-puissant
 
@@ -82,6 +97,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Tout dépend de la définition de la toute-puissance : pour les uns, pouvoir pécher est un défaut, pour les autres, mentir est un vrai pouvoir. Aucune des deux définitions n'est imposée à l'autre camp.
 - **Motif de Codex :** Le désaccord porte sur ce que pouvoir mentir ajoute à la capacité de parler. Si choisir de tromper est un pouvoir à part entière, la difficulté demeure, tandis qu’une volonté incapable de mal employer ses moyens peut aussi passer pour une volonté sans défaut.
 - **Sources ajoutées :** S-3087
+
+### O-052, ce qui décide
+
+- **Prémisses :** Un être tout-puissant peut faire tout ce qui est possible. ; Mentir ou être cruel est une action possible. ; Un Dieu bon par nature ne peut faire ni l’un ni l’autre. ; Prémisse que personne ne dit : ne pas pouvoir mal agir, c’est manquer d’un pouvoir, et non être libre d’un défaut.
+- **Prémisse décisive :** Pouvoir mal agir est un vrai pouvoir, et non une simple possibilité d’échouer.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Thomas d’Aquin répond que pécher, c’est manquer une action parfaite. Pouvoir pécher, c’est donc pouvoir échouer, ce qui est contraire à la toute-puissance. Dieu ne peut pas pécher parce qu’il est tout-puissant, et non malgré cela. Il ne lui manque aucune force, seulement un défaut.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Wes Morriston prend un état du monde très mauvais, par exemple que tous les êtres sensibles souffrent sans fin. Un être nécessairement bon ne peut le produire dans aucun monde possible. Un tout-puissant devrait pourtant en avoir le pouvoir. Le même être ne peut donc pas être les deux.
+- **Ce qui la rendrait plus probable :** Une définition de la toute-puissance qui compte tous les effets qu’un être peut produire, et qui résiste aux paradoxes connus, comme celui de la pierre trop lourde.
+- **Ce qui la rendrait moins probable :** Une définition qui exclut les êtres faibles sans exclure un Dieu incapable de mal, et qui ne soit pas faite exprès. C’est une question de concept : aucune observation ne peut la trancher.
+- **Sources de la carte :** S-3087, S-222
 
 ## O-053 Un Dieu au-dessus de la logique ne veut plus rien dire
 
@@ -169,9 +194,19 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Le désaccord porte sur ce qui doit rester identique dans le passé quand on envisage un autre choix. Une annonce déjà gravée rend la difficulté concrète, mais savoir d’avance n’implique pas d’avoir fait une telle annonce.
 - **Sources ajoutées :** S-212
 
+### O-055, ce qui décide
+
+- **Prémisses :** Hier, Dieu savait sans erreur possible ce que je ferai demain. ; Personne ne peut plus rien au passé. ; Le savoir de Dieu entraîne mon acte à coup sûr. ; Être libre, c’est pouvoir faire autrement. ; Prémisse que personne ne dit : le savoir de Dieu est un fait passé comme les autres, qui ne dépend plus de mon choix.
+- **Prémisse décisive :** Ce que Dieu sait de mon acte futur est déjà fixé, exactement comme un fait passé ordinaire.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Guillaume d’Ockham répond que la fixité du passé ne vaut pas pour tout le passé. La croyance de Dieu sur demain porte en partie sur demain : elle n’est pas encore un fait clos. Boèce refuse même le mot « hier » : Dieu n’est pas dans le temps, et son savoir n’appartient à aucun passé.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Nelson Pike a donné sa forme moderne à l’argument : si Dieu a cru hier, agir autrement demanderait de changer ce passé. L’article de Stanford juge qu’il est difficile de ne pas voir dans la solution d’Ockham une règle sur mesure. Quant à la sortie de Boèce, le même problème peut revenir avec un savoir hors du temps.
+- **Ce qui la rendrait plus probable :** Une définition du « fait passé fixé », acceptée pour d’autres raisons, qui classe clairement les croyances de Dieu parmi ces faits.
+- **Ce qui la rendrait moins probable :** Une définition indépendante qui les exclut sans penser d’abord à Dieu. Ou une bonne raison, tirée d’ailleurs, de placer Dieu hors du temps. Rien d’observable ne peut trancher.
+- **Sources de la carte :** S-212
+
 ## O-056 Dieu connaît ses propres décisions, donc il ne choisit pas
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** Un Dieu personnel, libre, tout-puissant et connaissant tout l’avenir
 - **L'objection** (Dan Barker, Theodore Drange (1998), Michael Martin (1990) ; repris par Richard Dawkins (2006)) : Un Dieu qui sait tout connaît d’avance ses propres actes. Il ne peut donc ni changer d’avis ni faire autre chose que ce qu’il sait déjà. Soit il ne sait pas tout, soit il ne peut pas tout. Et un être qui n’a jamais plusieurs options ouvertes n’est pas libre.
@@ -183,9 +218,25 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Savoir ce qu'on fera ne force pas à le faire : si Dieu avait choisi autrement, il aurait su autrement. Le dilemme échoue donc, mais il reste une vraie difficulté à parler de choix chez un être qui ne délibère jamais.
 - **Sources :** S-213, S-228
 
+### O-056, version 2 (lot R-14)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** L'argument reçoit la prémisse qui lui manquait (le passé est fixé), sans changer de conclusion. L'attaque montre le mot « nécessairement » déplacé ; la défense demande quand ce Dieu a choisi.
+- **Élément neuf :** Le pas de logique exact, la place du mot « nécessairement », et la prémisse qui manquait : un savoir passé, fixé, qui ne peut plus changer.
+- **Argument corrigé :** Un Dieu qui sait tout connaît d'avance ses propres actes. Ce savoir est déjà là avant qu'il agisse, il ne peut pas être faux, et le passé ne peut plus changer. Dieu ne peut donc ni changer d'avis ni faire autre chose que ce qu'il sait déjà. Il n'y a jamais eu de moment où la question était ouverte pour lui. Or choisir librement, c'est trancher entre des options encore ouvertes. Soit il ne sait pas tout, soit il ne choisit pas librement.
+- **Réponse, version 2 :** Comparons deux phrases. « Forcément, si Dieu sait qu'il fera A, il fera A » : c'est vrai. « Si Dieu sait qu'il fera A, il fera A forcément » : cela ne suit pas. De même, si je vous vois assis, vous êtes assis, mais vous n'êtes pas obligé de l'être. S'il avait choisi B, il aurait toujours su B : c'est la décision qui explique le savoir, pas l'inverse. L'argument ajoute que ce savoir est passé, donc fixé. Mais cela suppose que Dieu vit dans le temps comme nous. Beaucoup de croyants le nient : pour eux, il n'y a pas d'« avant » de sa décision. Et une décision éternelle peut être libre si rien d'extérieur ne la cause. Il manque la preuve que choisir demande un moment d'ignorance : nous hésitons parce que nous ne savons pas, pas parce que nous sommes libres.
+- **Réplique, version 2 :** Dire « s'il avait choisi B, il aurait su B » répond à la question de la contrainte, pas à celle du choix. Demandons plutôt : quand ce Dieu a-t-il choisi ? S'il a toujours su ce qu'il ferait, il n'y a jamais eu d'instant où la question était ouverte. Le savoir devrait découler de la décision ; or il est là avant tout moment où elle pourrait être prise. Des croyants jugent le problème sérieux : Richard Swinburne l'admet, et répond que Dieu limite lui-même son savoir pour rester libre. Cette réponse abandonne le Dieu visé, celui qui connaît tout l'avenir. Reste un Dieu hors du temps, qui échappe à l'argument ; mais sa liberté doit alors être expliquée autrement, sans délibération ni avant ni après. La contradiction n'est pas démontrée pour lui ; elle l'est presque pour un Dieu qui vivrait dans le temps.
+- **Attaque tentée :** L'argument déplace le mot « nécessairement » : il est nécessaire que, si Dieu sait qu'il fera A, il fasse A ; cela ne rend pas A nécessaire. (type : logique, force : forte)
+- **Défense tentée :** Supposons un Dieu dans le temps, qui n'a jamais ignoré ce qu'il ferait. Avant chacun de ses choix, il sait déjà, sans erreur possible, ce qu'il fera. Rien ne reste donc à décider : il n'y a aucun moment où plusieurs options lui sont ouvertes. Or choisir librement, c'est trancher entre des options encore ouvertes. Un tel Dieu exécute, il ne choisit pas.
+- **Faits contrôlés :** La question de savoir si la prescience de Dieu menace sa propre liberté a été étonnamment peu discutée ; Swinburne (1977) accepte le conflit et soutient que Dieu limite volontairement son savoir. [imprécis] ; Swinburne (1977) accepte que la prescience entre en conflit avec la liberté de Dieu et soutient que Dieu limite volontairement son savoir pour la préserver, tout en pouvant connaître ce qui est déterminé par le passé et les lois de la nature. [exact]
+- **Motif de Claude :** L'argument suppose un Dieu qui vit dans le temps, alors que la cible comprend aussi un Dieu hors du temps, pour qui la réplique admet que rien n'est démontré. Il garde une force contre un Dieu temporel qui connaît tous ses actes d'avance.
+- **Motif de Codex :** Un savoir déjà fixé pose problème si Dieu doit trancher à un instant donné entre plusieurs options. L’argument ne montre pas pourquoi une décision libre devrait toujours avoir un avant où son issue reste inconnue.
+- **Sources ajoutées :** S-213
+
 ## O-057 Il n’existe pas d’ensemble de toutes les vérités (Cantor)
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** Un Dieu omniscient, défini comme celui qui connaît toutes les vérités
 - **L'objection** (Patrick Grim (1984, 1988)) : Cantor a prouvé qu’un ensemble, même infini, a toujours plus de sous-ensembles que d’éléments. Supposons l’ensemble de toutes les vérités. À chacun de ses sous-ensembles correspond une vérité propre, par exemple « telle vérité en fait partie ». Il y aurait donc plus de vérités que toutes les vérités, ce qui est absurde : cet ensemble n’existe pas. Un être omniscient connaîtrait exactement cet ensemble, donc il n’existe pas non plus.
@@ -196,6 +247,21 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Connaître chaque vérité n’implique pas que les vérités forment un ensemble au sens de Cantor. La réplique évoque une autre démonstration sans fournir le lien dont celle-ci a besoin.
 - **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Le théorème interdit de ranger toutes les vérités dans un ensemble, mais on peut dire que Dieu connaît chaque vérité sans supposer cet ensemble. Une difficulté réelle demeure sur la façon de parler de « toutes les vérités » sans paradoxe.
 - **Sources :** S-211, S-224, S-225, S-226
+
+### O-057, version 2 (lot R-14)
+
+**Verdict en vigueur :** Réfuté (Claude : réfuté ; Codex : réfuté). Il change.
+
+- **Résumé de la tentative :** L'argument garde son texte. L'attaque montre que savoir chaque vérité ne demande pas d'ensemble. La défense garde une question sur l'expression « toutes les vérités », qui ne vise pas Dieu en particulier.
+- **Élément neuf :** Un contre-exemple exact : on sait que tout ensemble est égal à lui-même, alors qu'il n'existe pas d'ensemble de tous les ensembles. Et, du côté de la défense, le paradoxe de Russell et Myhill, qui touche toute théorie parlant de « toutes les vérités ».
+- **Réponse, version 2 :** Le début est juste : il n'existe pas d'ensemble de toutes les vérités. L'erreur est à la fin, quand l'argument dit qu'un être omniscient « connaîtrait exactement cet ensemble ». La définition courante ne parle d'aucun ensemble : pour chaque proposition, si elle est vraie, cet être la sait. Un exemple montre la différence. Les mathématiciens savent que tout ensemble est égal à lui-même. Pourtant, il n'existe pas d'ensemble de tous les ensembles. On peut donc dire quelque chose de chaque objet sans pouvoir les réunir. Si l'argument interdisait cela, il interdirait aussi sa propre conclusion, qui parle de tous les ensembles possibles. Patrick Grim propose une version sans ensemble, mais ce n'est pas celle-ci, et elle doit à son tour expliquer comment elle parle de toutes les vérités.
+- **Réplique, version 2 :** La réponse de Plantinga écarte le mot « ensemble », mais pas toute la difficulté. Bertrand Russell avait trouvé dès 1902 un problème proche : à chaque groupe d'affirmations correspond l'affirmation « toutes celles de ce groupe sont vraies ». On arrive à une contradiction que sa première solution, celle qui bloquait les paradoxes d'ensembles, n'arrête pas. Il faut donc renoncer à quelque chose de naturel : par exemple à l'idée que deux affirmations qui parlent de choses différentes sont toujours différentes. Celui qui dit « Dieu connaît toutes les vérités » doit préciser ce qu'il abandonne. Tant qu'il ne le fait pas, son idée n'est pas réfutée, mais elle n'est pas claire non plus.
+- **Attaque tentée :** Le dernier pas est faux : connaître chaque vérité n'oblige pas à connaître un ensemble qui les contient toutes. (type : logique, force : decisive)
+- **Défense tentée :** Laissons de côté les ensembles. À chaque groupe de vérités répond une vérité qui porte sur lui, et à deux groupes différents répondent deux vérités différentes. Demandons alors ce qu'il en est de « toutes les vérités » : le raisonnement de Cantor recommence et mène à une contradiction. Parler de la totalité des vérités, et donc d'un esprit qui la connaît, n'a pas de sens stable.
+- **Faits contrôlés :** L'omniscience est typiquement définie par « pour chaque proposition p, si p est vraie, alors S sait p » (D1) ; la difficulté des ensembles est traitée à part (section 4.4). [exact] ; À chaque classe de propositions semble correspondre une proposition différente, celle qui dit que toutes ses propositions sont vraies, ce qui heurte le théorème de Cantor ; la théorie simple des types ne bloque pas ce paradoxe. [exact] ; Des travaux récents sur des versions d'ordre supérieur du paradoxe (Goodman 2017, Uzquiano 2015) y voient la preuve que le principe de structure de Russell est faux ; Russell a laissé le problème ouvert et Church s'est tourné vers la théorie ramifiée des types. [exact]
+- **Motif de Claude :** Le résultat de Cantor est juste, mais le dernier pas est faux : savoir chaque vérité ne demande pas qu'elles forment un ensemble, comme on parle de tous les ensembles sans les réunir. Les paradoxes proches de Russell relèvent d'un autre argument.
+- **Motif de Codex :** Connaître chaque vérité ne suppose pas de pouvoir les réunir en un ensemble. Le passage de la limite établie par Cantor à une limite du savoir repose sur cette exigence ajoutée.
+- **Sources ajoutées :** S-211, S-3215, S-3216
 
 ## O-058 Gödel aurait prouvé qu’on ne peut pas tout savoir
 
@@ -306,6 +372,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Si le présent est un fait qui change pour tout le réel, connaître toutes les dates ne suffit pas à savoir laquelle est actuelle. Si « maintenant » dépend du point de vue de celui qui parle, un être hors du temps peut tout savoir sans changer.
 - **Sources ajoutées :** S-216, S-215
 
+### O-063, ce qui décide
+
+- **Prémisses :** Un être omniscient connaît tous les faits. ; L’heure qu’il est change sans cesse. ; Celui dont le savoir change n’est pas immuable. ; Prémisse que personne ne dit : « maintenant » désigne un trait du monde lui-même, et non la place de celui qui parle.
+- **Prémisse décisive :** « Il est midi maintenant » est un fait du réel lui-même, et non un simple point de vue.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Paul Helm et Katherin Rogers renoncent à un présent privilégié. Tous les moments existent au même titre, et une description complète du temps ne change jamais. Dieu connaît donc sans changer toutes les dates et leur ordre. Il ne lui manque aucun fait, car « maintenant » n’en ajoute aucun.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Norman Kretzmann soutenait en 1966 qu’un être qui sait tout sait l’heure qu’il est, donc change. Il a retiré son accord en 1981, mais d’autres défendent encore l’argument, dont le croyant William Craig. Si le temps passe vraiment, un Dieu à la fois omniscient et immuable est exclu.
+- **Ce qui la rendrait plus probable :** Une physique où un présent commun à tout l’univers joue un rôle réel. Ou un argument montrant que notre expérience du passage du temps ne peut pas être une illusion.
+- **Ce qui la rendrait moins probable :** Le succès durable d’une physique sans présent privilégié, comme la lecture courante de la relativité, joint à une bonne explication de notre impression que le temps passe.
+- **Sources de la carte :** S-215, S-216
+
 ## O-064 Un Dieu hors du temps ne pourrait rien créer
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
@@ -323,7 +399,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-064, version 2 (lot R-03)
 
-**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque relève que « éternel » change de sens et que la conclusion est déjà dans la définition de « créer ». La défense garde une tension : créer sans temps, c'est soutenir, pas faire commencer.
 - **Réponse, version 2 :** L'argument gagne par sa définition. Il pose que créer demande un avant et un après, donc qu'un Dieu hors du temps ne crée pas. Mais c'est justement ce qui est en discussion : pour Thomas d'Aquin, créer n'est pas un changement qui se déroule, c'est faire dépendre une chose de soi, sans mouvement ni temps. Demander à quel moment Dieu a créé le temps suppose un temps avant le temps, ce qui est impossible pour tout le monde. La dernière phrase joue sur le mot « éternel ». Pour Dieu, il veut dire hors du temps ; pour le monde, sans début. Une volonté hors du temps n'a pas attendu une durée infinie avant d'agir. L'argument garde du poids contre un Dieu qui dure dans le temps sans changer, et il reste à expliquer ce qu'est un choix sans durée.
@@ -334,6 +410,32 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Si créer veut dire faire commencer, l'objection porte ; si créer veut dire faire dépendre de soi, elle tombe. Chaque camp a des raisons pour sa définition, et le choix sans durée reste obscur sans être démontré impossible.
 - **Motif de Codex :** La réplique admet qu’un univers doté d’un premier instant pourrait dépendre tout entier d’une volonté hors du temps. L’objection atteint une décision qui succéderait à une attente, sans établir que créer exige une telle succession chez le créateur.
 - **Sources ajoutées :** S-228, S-3052, S-215
+
+### O-064, version 3 (lot R-13)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
+
+- **Résumé de la tentative :** L'ancienne règle (« il faut un avant et un après ») prouvait trop. L'argument s'appuie maintenant sur la relation nouvelle entre Dieu et un univers qui surgit. L'attaque répond que la nouveauté peut être toute du côté du monde.
+- **Élément neuf :** La prémisse cachée est nommée : la difficulté n'existe que si le temps passe réellement. Et un pas de logique du côté de l'attaque : la règle « il faut un avant » interdirait tout premier instant, avec ou sans Dieu.
+- **Argument corrigé :** Si le temps passe réellement, un univers qui commence vient à l'existence : quelque chose de nouveau arrive. Or un Dieu hors du temps, ou qui ne change en rien, ne peut ni commencer à agir, ni entrer dans une relation nouvelle avec cet univers. Il ne peut donc pas créer un univers qui commence vraiment. S'il agit, il entre dans le temps. S'il reste hors du temps, le monde dépend de lui sans être jamais « venu » à l'existence, et il n'a pas été créé au sens où les croyants le disent.
+- **Réponse, version 3 :** La règle cachée est : celui qui fait venir une chose nouvelle doit changer lui-même. Thomas d'Aquin la refuse. Vouloir de toute éternité un monde qui commence n'oblige pas ce monde à être éternel, et celui qui produit aussi le temps n'agit pas « maintenant et pas avant ». La relation nouvelle est du côté du monde. Quand un enfant naît, un homme devient oncle sans avoir changé en rien. De plus, si toute venue à l'existence demandait un changement antérieur, le premier instant du temps serait impossible pour tout le monde, avec ou sans Dieu. Ce qu'est une volonté sans durée reste obscur. Mais une idée obscure n'est pas une contradiction, et c'est une contradiction qu'il fallait montrer.
+- **Réplique, version 3 :** Devenir oncle ne demande rien à l'oncle ; créer, au contraire, est son acte à lui. C'est cet acte qu'il faut pouvoir situer. La réponse est facile si l'histoire est un tout déjà là, où aucun instant n'arrive vraiment. Si au contraire le temps passe et que l'univers surgit, quelque chose commence entre Dieu et lui. C'est ce qui amène William Craig, croyant, à placer Dieu dans le temps depuis la création. Le croyant peut donc garder un Dieu hors du temps, ou un vrai surgissement du monde. Pour garder les deux, il doit dire que la nouveauté est toute du côté du monde, et expliquer comment un acte peut avoir un effet nouveau sans rien de nouveau dans celui qui agit. On le dit ; on ne l'explique pas.
+- **Attaque tentée :** La première prémisse prouve trop : si venir à l'existence exige un avant, alors le temps lui-même n'a pas pu venir à l'existence, avec ou sans Dieu. (type : logique, force : forte)
+- **Défense tentée :** Trois idées vont mal ensemble : Dieu ne change en rien et reste hors du temps ; le temps passe réellement ; et le monde est vraiment venu à l'existence. Si l'univers surgit, une relation nouvelle commence avec Dieu. Si rien ne surgit, l'univers dépend de Dieu mais ne vient pas à l'existence. Craig, qui garde le vrai commencement, conclut que Dieu est dans le temps depuis la création.
+- **Faits contrôlés :** Thomas d'Aquin répond que Dieu a eu la volonté éternelle de produire un effet sans produire un effet éternel, et que celui qui produit la chose et le temps n'agit pas maintenant plutôt qu'avant. [exact] ; Dans la position de Craig, quand la réalité temporelle vient à l'existence, Dieu lui-même doit changer, et il est donc temporel avec la création. [exact]
+- **Motif de Claude :** Le point décisif est de savoir si un effet nouveau exige du nouveau dans celui qui agit. Thomas d'Aquin le nie, les partisans d'un temps qui passe réellement peuvent l'affirmer, et aucun des deux ne le démontre ici.
+- **Motif de Codex :** Si le temps commence avec le monde, aucun instant antérieur ne marque une attente de Dieu. Reste à savoir si produire un effet nouveau exige pourtant un changement chez celui qui agit.
+- **Sources ajoutées :** S-3193, S-3194
+
+### O-064, ce qui décide
+
+- **Prémisses :** Le temps passe réellement et l'univers a commencé. ; Créer cet univers, c'est faire arriver quelque chose de nouveau. ; Un Dieu hors du temps ou immuable ne peut rien commencer et ne change en rien. ; Il ne peut donc pas créer un univers qui commence vraiment. ; prémisse que personne ne dit : la nouveauté d'un effet doit se retrouver, comme un changement, dans celui qui le produit.
+- **Prémisse décisive :** Celui qui fait commencer une chose nouvelle doit lui-même changer, ou exister dans le temps avant elle.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Thomas d'Aquin répond que Dieu a voulu de toute éternité un effet qui, lui, n'est pas éternel. Un artisan travaille dans le temps sur une matière déjà là. Celui qui produit le tout, y compris le temps, n'a pas à changer pour que le monde commence.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Theodore Drange répond que « créer » veut dire faire venir à l'existence, donc exister avant ce qu'on crée. Un être hors du temps n'est avant rien. Même William Craig, croyant, admet que Dieu change et entre dans le temps quand le monde apparaît.
+- **Ce qui la rendrait plus probable :** Une théorie de la cause, bien établie, où tout effet nouveau suppose un état nouveau de la cause. Aussi : une preuve que le temps passe réellement, car la difficulté est bien moindre si tous les instants existent au même titre.
+- **Ce qui la rendrait moins probable :** Une théorie cohérente où une cause sans durée a un effet daté, ou une preuve que tous les instants sont également réels. La physique du temps peut peser sur ce second point, mais elle n'observe pas une cause hors du temps.
+- **Sources de la carte :** S-3193, S-228, S-3194
 
 ## O-065 Prier un Dieu qui ne change pas est inutile
 
@@ -391,7 +493,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-067, version 2 (lot R-10)
 
-**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il change.
+**Verdict de la version 2 :** Ouvert (Claude : affaibli ; Codex : ouvert). Il change.
 
 - **Résumé de la tentative :** L'attaque montre qu'il manque une étape : dire ce que veut dire « libre ». La défense répond que garder le mot sans le pouvoir de faire autrement change ce que l'on voulait défendre.
 - **Réponse, version 2 :** La démonstration peut montrer qu'un seul monde est possible. Elle ne montre pas encore que Dieu n'est pas libre. Pour franchir ce dernier pas, il faut ajouter une règle : être libre exige d'avoir pu faire autrement. Or cette règle n'est écrite nulle part dans l'argument, et elle est discutée. Une tradition philosophique appelle libre l'acte qui vient entièrement de celui qui agit, sans contrainte extérieure. Leibniz, grand défenseur du principe de raison, pense la liberté dans cette direction, en ajoutant que le contraire du choix reste pensable sans contradiction. Avec cette définition, Dieu pourrait créer librement même si sa nature rend son choix certain. L'argument vaut donc contre une liberté de pouvoir faire autrement, et il doit le dire.
@@ -402,6 +504,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Le passage du nécessaire au nécessaire est valide, mais la perte de liberté suppose en plus qu'être libre exige de pouvoir faire autrement, règle non énoncée et discutée. L'argument vaut donc contre cette liberté-là, pas contre toute création libre.
 - **Motif de Codex :** Si une raison nécessaire rend la création inévitable, Dieu ne pouvait s’en abstenir. Le désaccord porte sur la liberté elle-même, selon qu’elle exige cette possibilité ou qu’un acte issu de la seule nature de son auteur suffit.
 - **Sources ajoutées :** S-3130, S-025
+
+### O-067, version 3 (lot R-13)
+
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
+
+- **Résumé de la tentative :** La règle non dite, « être libre exige de pouvoir s'abstenir », est maintenant énoncée, avec un texte de croyants qui l'affirme. L'attaque vise la thèse d'une raison qui rend inévitable.
+- **Élément neuf :** Le concile Vatican I (1870) fournit la définition de « libre » qui manquait : une volonté libre de toute nécessité, et non aussi nécessaire que l'amour de Dieu pour lui-même.
+- **Argument corrigé :** Supposons que toute vérité qui aurait pu être fausse ait une raison suffisante, au sens fort : une raison qui la rend inévitable. Prenons l'ensemble de ces vérités. Sa raison ne peut pas en faire partie, sinon elle s'expliquerait elle-même ; c'est donc une vérité nécessaire, par exemple la nature de Dieu. Mais ce qui découle inévitablement du nécessaire est nécessaire. Rien n'aurait donc pu être autrement, et Dieu n'aurait pas pu s'abstenir de créer. Il n'a donc pas créé librement, si « librement » veut dire « sans aucune nécessité », comme l'enseigne le concile Vatican I.
+- **Réponse, version 3 :** L'argument vise trois thèses ensemble, et il suffit d'en refuser une. La plus fragile est la raison « qui rend inévitable ». On peut expliquer un choix par ses raisons sans dire qu'elles le forçaient : je comprends pourquoi tu es venu, tu aurais pu ne pas venir. Alexander Pruss garde ainsi le principe « tout a une explication » sans rendre le monde nécessaire. D'autres philosophes refusent l'autre bout : pour eux, est libre l'acte qui vient de soi, sans contrainte du dehors, même si la nature de celui qui agit le rend certain. Le texte de Vatican I engage les catholiques, pas tous les croyants. Rien ici ne touche un Dieu qui crée pour des raisons qui ne l'obligent pas.
+- **Réplique, version 3 :** C'est exact : l'argument ne vise que la combinaison des trois thèses. Mais elle a été tenue, et l'argument dit ce qu'elle coûte. On peut changer le sens du mot « libre » et dire que Dieu est libre parce que rien d'extérieur ne le force. Ce n'est pas la liberté que défend l'Église catholique : en 1870, le concile condamne celui qui dit que Dieu a créé aussi nécessairement qu'il s'aime lui-même. Une nécessité venue de sa propre nature est donc exclue aussi. L'autre sortie, dire que ses raisons ne l'obligeaient pas, est sérieuse. Mais elle abandonne la troisième thèse, « toute vérité a une raison qui la rend inévitable ». C'est exactement ce que l'argument voulait montrer : on ne peut pas garder les trois.
+- **Attaque tentée :** La dernière étape, « Dieu n'a pas choisi librement », demande une règle non dite : être libre exige de pouvoir faire autrement. Le reste tient, si l'on admet qu'une raison rend son effet inévitable. (type : logique, force : moyenne)
+- **Défense tentée :** Trois thèses ne tiennent pas ensemble : Dieu existe nécessairement ; toute vérité a une raison qui la rend inévitable ; Dieu a créé sans aucune nécessité. Si tout remonte à une raison nécessaire qui rend la suite inévitable, la création est nécessaire elle aussi. Or le concile Vatican I condamne justement l'idée que Dieu aurait créé aussi nécessairement qu'il s'aime lui-même. Le croyant catholique doit donc abandonner le principe de raison sous cette forme forte.
+- **Faits contrôlés :** Vatican I condamne qui soutient que Dieu n'a pas créé par une volonté libre de toute nécessité, mais aussi nécessairement qu'il s'aime lui-même. [exact] ; Le concile Vatican I condamne celui qui tient que Dieu n'a pas créé par sa volonté libre de toute nécessité, mais aussi nécessairement qu'il s'aime lui-même. [exact]
+- **Motif de Claude :** La cible est la réunion des trois thèses, et ce qui découle inévitablement du nécessaire est bien nécessaire. Les réponses abandonnent la raison qui rend inévitable ou changent le sens de « librement » : elles confirment qu'on ne peut pas garder les trois.
+- **Motif de Codex :** Si la raison nécessaire de toute l’histoire rend la création inévitable, Dieu ne pouvait s’en abstenir. Les deux réponses proposées abandonnent chacune une des conditions visées.
+- **Sources ajoutées :** S-489
 
 ## O-068 Un être parfait n’aurait aucune raison de créer
 
@@ -445,6 +563,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** En l’absence de meilleur monde, chaque résultat peut être dépassé. Le désaccord porte sur la bonté de l’auteur, selon qu’on la mesure au bonheur supplémentaire qu’il pouvait offrir sans effort ou à la générosité de sa décision.
 - **Sources ajoutées :** S-213
 
+### O-069, ce qui décide
+
+- **Prémisses :** Pour tout monde que Dieu peut créer, il en existe un meilleur. ; Dieu aurait donc toujours pu faire mieux. ; Un être dont l’œuvre est dépassable est lui-même dépassable. ; Prémisse que personne ne dit : la règle « tu aurais pu mieux choisir » garde un sens quand aucun choix n’est le meilleur.
+- **Prémisse décisive :** Si l’œuvre d’un être pouvait être meilleure, l’être lui-même pouvait être meilleur.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Bruce Langtry répond que, dans une suite sans fin, une bonne théorie du choix ne peut pas condamner toutes les options. Elle doit permettre de prendre un monde assez bon. L’œuvre peut alors être dépassée sans que le choix, ni celui qui choisit, soit moins bon.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** William Rowe distingue la faute et la perfection. Dieu ne fait peut-être rien de mal en choisissant un monde moins bon qu’un autre. Mais son action reste dépassable, et un être dont l’action est dépassable l’est aussi. Or le Dieu parfait est, par définition, celui que rien ne peut dépasser.
+- **Ce qui la rendrait plus probable :** Une théorie du choix dans une suite infinie d’options où prendre moins, sans aucun coût évité, montre toujours une bonté moindre.
+- **Ce qui la rendrait moins probable :** Une théorie acceptée ailleurs, par exemple pour les choix infinis en économie, où deux agents également parfaits prennent des options inégales. Rien d’observable ne peut trancher.
+- **Sources de la carte :** S-213
+
 ## O-070 Trois personnes et un seul Dieu : une erreur de calcul ?
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
@@ -487,9 +615,19 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** La formule de Marc attribue l’ignorance au Fils, ce qui donne du poids à la lecture de la réplique. Le point disputé reste de savoir si une seule personne peut connaître par son esprit divin ce qui échappe à son esprit humain sans devenir deux sujets.
 - **Sources ajoutées :** S-3058, S-218, S-3059, S-3060
 
+### O-071, ce qui décide
+
+- **Prémisses :** Jésus est une seule personne, vrai Dieu et vrai homme. ; Dieu sait tout. ; Jésus dit ignorer le jour de la fin. ; Un même sujet ne peut pas savoir et ignorer la même chose. ; Prémisse que personne ne dit : c’est la personne qui sait ou ignore, jamais sa nature.
+- **Prémisse décisive :** Savoir et ignorer se disent de la personne entière, et jamais selon l’une de ses natures seulement.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Timothy Pawl précise le sens des phrases. « Le Christ sait tout » veut dire : il a une nature qui sait tout. « Le Christ a un savoir limité » veut dire : il a une nature au savoir limité. Comme il a deux natures, les deux phrases sont vraies ensemble, sans contradiction.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** John Hick demande comment un même être peut avoir à la fois un savoir sans limite et un savoir limité. Dire « en tant que Dieu » et « en tant qu’homme » ne suffit pas : Thomas Senor montre que le même Christ est réellement les deux, et que les deux affirmations retombent donc sur lui.
+- **Ce qui la rendrait plus probable :** Une preuve, tirée de l’étude de l’esprit, que deux ensembles complets de pensées font toujours deux sujets.
+- **Ce qui la rendrait moins probable :** Un cas net, admis hors de la théologie, où une seule personne sait par une partie de son esprit ce qu’elle ignore par une autre. Les patients au cerveau divisé sont discutés dans ce sens, sans accord.
+- **Sources de la carte :** S-3060, S-218
+
 ## O-072 Une personne sans corps et sans lieu serait une idée absurde
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** Un Dieu personnel et immatériel
 - **L'objection** (Kai Nielsen, Theodore Drange (1998) ; difficulté du lien causal chez Jaegwon Kim (1973, 2005)) : Toutes les personnes que nous connaissons ont un corps. Penser, vouloir, agir, s’adresser à quelqu’un : ces mots s’apprennent sur des êtres qui ont un corps et une place. On ne voit pas non plus ce qui relierait un esprit situé nulle part à un effet précis dans la matière. L’idée d’un Dieu qui serait une personne sans corps ni lieu est donc incohérente.
@@ -502,6 +640,21 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-09 à 31:15](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1875s), [V-13 à 12:58](https://www.youtube.com/watch?v=ylxJCh8aNxs&t=778s)
 - **Textes traduits depuis un témoin ancien :** L-037 (Coran 2,255 (verset du Trône)). Voir [[Traductions_Passages]]
 - **Sources :** S-228, S-231, S-232
+
+### O-072, version 2 (lot R-14)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** L'argument garde son texte. L'attaque montre qu'aucune contradiction n'est donnée, seulement des observations. La défense reconnaît que « incohérente » ne peut pas être sauvé.
+- **Élément neuf :** Le pas fautif est nommé : la façon d'apprendre un mot ne fixe pas ses limites. Et Theodore Drange, cité comme défenseur, déclare le sujet « difficile et très controversé » et ne tranche pas.
+- **Réponse, version 2 :** L'argument annonce une contradiction, mais ne la montre pas. Il donne trois choses. D'abord, les personnes connues ont un corps : cela rend un esprit sans corps moins probable, pas contradictoire. Ensuite, nous apprenons les mots « penser » ou « vouloir » avec des êtres qui ont un corps. Mais la façon d'apprendre un mot ne fixe pas ses limites : on apprend les nombres avec des billes, et les nombres ne sont pas des billes. Enfin, on ne voit pas comment un esprit agirait sur la matière : c'est une question sans réponse, pas une contradiction. Theodore Drange, cité parmi les défenseurs, juge d'ailleurs le sujet « difficile et très controversé » et ne tranche pas dans son article. Il reste un indice sérieux : toute pensée observée dépend d'un cerveau. C'est un autre argument, plus modeste.
+- **Réplique, version 2 :** L'argument ne se réduit pas à « nous n'en avons jamais vu ». Il demande ce que l'on affirme encore quand on dit « quelqu'un » après avoir retiré le visage, la voix, la place et tout geste. Pouvoir raconter l'histoire d'un esprit sans corps ne suffit pas : on peut aussi raconter un voyage dans le passé sans que cela le rende possible. Répondre que Dieu est unique aide à le distinguer, mais n'explique pas comment sa volonté touche la matière en un endroit précis. L'expérience va dans le même sens : partout où nous observons une pensée, nous trouvons un corps vivant. À défaut de contradiction prouvée, c'est au croyant de donner un contenu à cette idée.
+- **Attaque tentée :** L'argument part de cas observés et de la façon d'apprendre des mots, et conclut à une incohérence, ce que ces prémisses ne peuvent pas montrer. (type : logique, force : decisive)
+- **Défense tentée :** Une personne est quelqu'un qu'on peut reconnaître, distinguer d'un autre, et à qui l'on peut attribuer des actes. Toutes ces opérations passent par un corps et un lieu. Ôtons-les : on ne sait plus dire ce qui ferait qu'il y a un esprit plutôt que deux, ni ce que « agir ici » veut dire. Le mot « personne » garde son son, mais il a perdu ses conditions d'emploi.
+- **Faits contrôlés :** Drange dit que la cohérence d'une personne sans corps est une question difficile et très controversée, qu'il ne traite pas dans son article ; il renvoie à son livre pour les raisons de la juger incohérente. [exact] ; Drange attribue la prémisse à Kai Nielsen, note que Mackie ne l'accepte pas, dit qu'il ne traitera pas la question et ne range pas ce type d'argument parmi les plus forts. [exact]
+- **Motif de Claude :** L'argument annonce une incohérence, mais il montre seulement que l'idée est éloignée de notre expérience et mal expliquée ; aucune contradiction n'est exhibée. Le lien observé entre pensée et corps vivant reste un indice contre un esprit pur.
+- **Motif de Codex :** Le lien observé entre pensée et corps rend difficile à expliquer l’action précise d’un esprit sans lieu. Cette difficulté ne révèle aucune contradiction entre les propriétés attribuées à cet esprit.
+- **Sources ajoutées :** S-228
 
 ## O-073 « Le plus grand être possible », comme « le plus grand nombre »
 
@@ -533,7 +686,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-074 Parfaitement juste ou parfaitement miséricordieux, pas les deux
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu juge, parfaitement juste et parfaitement miséricordieux
 - **L'objection** (Objection qu’Anselme de Cantorbéry s’adresse à lui-même (vers 1077) ; forme moderne de Theodore Drange (1998)) : Un juge parfaitement juste donne à chaque coupable exactement la peine qu’il mérite. Un juge parfaitement miséricordieux donne moins que la peine méritée. On ne peut pas faire les deux pour la même faute. Dieu ne peut donc pas être à la fois parfaitement juste et parfaitement miséricordieux.
@@ -545,9 +698,37 @@ tags: [recherche, dieu, dossier, contre]
 - **Textes traduits depuis un témoin ancien :** L-036 (Coran 1,1-7) ; L-044 (Coran 45,21-22). Voir [[Traductions_Passages]]
 - **Sources :** S-228, S-229, S-230
 
+### O-074, version 2 (lot R-17)
+
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il change.
+
+- **Résumé de la tentative :** La définition stricte n'est plus arbitraire : elle vient d'un grand théologien. Mais le même théologien donne aussi la réponse, et avoue ne pas savoir pourquoi Dieu épargne l'un plutôt que l'autre.
+- **Élément neuf :** Anselme lu en latin : il défend lui-même la définition stricte de la justice (Cur Deus Homo, I, 12), et il propose aussi une seconde manière d'être juste (Proslogion, 10). Theodore Drange (1998) reconnaît que tout dépend du sens des mots.
+- **Argument corrigé :** Un juge parfaitement juste traite chaque coupable exactement comme il le mérite. Un juge parfaitement miséricordieux traite chaque coupable moins durement qu’il ne le mérite. On ne peut pas faire les deux pour la même faute (Theodore Drange, 1998). La première définition n’est pas inventée par les athées : Anselme de Cantorbéry écrit lui-même qu’il n’est pas juste d’effacer une faute sans réparation ni punition. S’il y a réparation ou punition complète, la dette n’est pas remise. S’il n’y en a pas, la justice manque. Dieu ne peut donc pas être à la fois parfaitement juste et parfaitement miséricordieux.
+- **Réponse, version 2 :** L'argument cite Anselme pour l'objection, mais pas pour sa réponse, qui vient juste après. Punir le méchant est juste, écrit-il, car cela convient à ce qu'il mérite ; l'épargner est juste aussi, car cela convient à la bonté de Dieu. Être juste ne veut donc pas toujours dire appliquer la peine exacte. On peut refuser cette idée, mais il faut la discuter. Theodore Drange, qui donne à l'argument sa forme moderne, reconnaît d'ailleurs que tout dépend du sens donné aux mots, et que le croyant peut refuser ses définitions. Il n'y a donc pas de contradiction démontrée, seulement une définition contestée. Une question reste sérieuse : si Dieu épargne l'un et punit l'autre pour la même faute, quelle est la raison ? Anselme avoue ne pas la connaître.
+- **Réplique, version 2 :** Thomas d’Aquin répond que celui qui remet une dette fait un cadeau et ne viole pas la justice. Cela vaut quand la dette n’est due qu’à lui. Quand un homme en a blessé un autre, la victime aussi a reçu un tort, et Dieu juge entre deux personnes. Drange ajoute que si Dieu épargne les uns et punit les autres, il n’est pas tout à fait juste, ni miséricordieux envers tous. Anselme propose une autre sortie : le Christ paie à notre place. Mais une dette payée en entier n’est plus une dette remise. La miséricorde se trouve alors dans l’offre du paiement, non dans l’abandon de la peine, ce qui change le sens du mot.
+- **Attaque tentée :** La contradiction n'existe que si « juste » veut dire « toujours la peine exacte » et « miséricordieux » « toujours moins » ; ces deux définitions sont posées, pas démontrées. (type : logique, force : forte)
+- **Défense tentée :** La justice qui exige la peine ou la réparation est affirmée par Anselme lui-même (Pourquoi Dieu s’est fait homme, I, 12). Si la dette est payée, rien n’est remis ; si elle est remise, la justice d’Anselme manque. Épargner certains et punir les autres pour la même faute ne donne ni une justice parfaite ni une miséricorde parfaite (Drange).
+- **Faits contrôlés :** Anselme répond qu'il est juste de punir selon les mérites et juste d'épargner selon la bonté de Dieu. [exact] ; Drange écrit que cette dispute, comme d'autres attaques contre ces arguments, est affaire de sens des mots ; il ajoute que les théistes peuvent nier que les termes signifient ce que disent les critiques, mais que ces dénis créent souvent d'autres difficultés pour eux. [imprécis] ; Anselme fait dire à son propre personnage qu’il n’est pas juste d’annuler une faute sans compensation ni punition. [exact] ; Drange répond qu’un juge qui épargne seulement certains coupables ne serait ni tout à fait juste ni tout à fait miséricordieux. [exact]
+- **Motif de Claude :** La contradiction ne vaut que si la justice parfaite impose toujours la peine exacte, ce que le croyant peut refuser avec Anselme ou Thomas d'Aquin. Mais le tort fait aux victimes et l'inégalité entre coupables donnent des raisons sérieuses de garder cette définition.
+- **Motif de Codex :** La contradiction existe si la justice exige la peine exacte et la miséricorde sa réduction pour tous. Le désaccord porte sur la possibilité de réparer le tort de la victime tout en faisant grâce au coupable.
+- **Sources ajoutées :** S-3082, S-228, S-3288
+
+- **Rectificatif du 2026-12-31 (juge Codex, contrôlé à la source) :** La réponse dit que la solution d'Anselme « vient juste après » son objection. C'est inexact : la règle stricte se trouve dans « Pourquoi Dieu s'est fait homme » (livre I, chapitre 12), et l'idée d'une justice qui épargne se trouve dans un livre plus ancien, le « Proslogion » (chapitres 9 à 11). Les deux citations sont exactes, et l'échange d'arguments ne change pas.
+
+### O-074, ce qui décide
+
+- **Prémisses :** Dieu juge avec une justice parfaite et une miséricorde parfaite. ; Un juge parfaitement juste donne à chacun exactement la peine méritée. ; Un juge parfaitement miséricordieux donne à chacun moins que la peine méritée. ; On ne peut pas faire les deux pour la même faute. ; prémisse que personne ne dit : la peine méritée est un dû que la justice oblige à infliger, et non une limite à ne pas dépasser.
+- **Prémisse décisive :** La justice parfaite oblige à infliger toute la peine méritée ; elle n'interdit pas seulement de punir davantage.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Anselme, dans le Proslogion, soutient que Dieu épargne le méchant par justice : il est juste que celui qui est bon au plus haut point soit bon aussi envers les méchants. Sa miséricorde naît donc de sa justice, même si nous comprenons mal comment les deux s'accordent.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Theodore Drange répond que ses définitions suivent mieux le langage ordinaire. Un juge qui traite certains coupables plus doucement que d'autres, par rapport à ce qu'ils méritent, ne serait pas dit tout à fait juste. Et s'il n'épargne pas tout le monde, il n'est pas tout à fait miséricordieux.
+- **Ce qui la rendrait plus probable :** Montrer que renoncer à une peine méritée fait toujours du tort à quelqu'un, par exemple à la victime, même quand le juge est bon et le coupable repenti. Montrer aussi que la grâce est vue partout comme une entorse à la justice.
+- **Ce qui la rendrait moins probable :** Montrer qu'une grâce peut être pleinement juste, par exemple quand la victime est réparée et pardonne. Les pratiques de grâce et de justice réparatrice donnent des indices sur le sens du mot « juste », mais aucune observation ne fixe ce que serait une justice parfaite.
+- **Sources de la carte :** S-335, S-3288, S-228
+
 ## O-075 Dieu serait encore plus complexe que ce qu’il explique
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu concepteur, invoqué pour expliquer la complexité du monde
 - **L'objection** (Richard Dawkins (2006), sous le nom de « Boeing 747 ultime ») : Un être capable de concevoir l’univers et de tout savoir doit être au moins aussi complexe que ce qu’il conçoit. Or plus une chose est complexe, moins il est probable qu’elle existe par hasard. Dieu serait donc encore plus improbable que ce qu’il devait expliquer. L’hypothèse ajoute un mystère plus grand au lieu d’en ôter un.
@@ -558,6 +739,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** La richesse du savoir attribué à Dieu soulève une question sur sa simplicité. Elle ne donne aucune probabilité pour son existence sans modèle de formation aléatoire.
 - **Entendu dans :** [V-04 à 18:05](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=1085s), [V-09 à 11:56](https://www.youtube.com/watch?v=TSyYf_Kokos&t=716s), [V-09 à 17:49](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1069s), [V-22 à 16:06](https://www.youtube.com/watch?v=lB54ddOWvIA&t=966s)
 - **Sources :** S-233, S-214, S-027
+
+### O-075, version 2 (lot R-17)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** L'argument ne suppose plus que Dieu soit fait de pièces assemblées. L'attaque, venue d'un athée, montre qu'il manque toujours une mesure de la probabilité de départ.
+- **Élément neuf :** Le passage de Hume (Dialogues, partie IV) remplace l'idée d'un assemblage par hasard : un esprit qui conçoit le monde contient déjà un ordre à expliquer. En face, un athée, Erik Wielenberg (2009), juge que l'argument de Dawkins échoue.
+- **Argument corrigé :** Dieu, dit-on, explique l’ordre du monde. Mais un esprit qui conçoit ce monde contient un plan, c’est-à-dire des idées distinctes et bien arrangées. Selon Philon, dans les Dialogues de David Hume (1779), ce monde d’idées réclame une cause autant que le monde matériel. S’il peut être ordonné sans cause, pourquoi pas la matière ? L’hypothèse garde donc la difficulté et ajoute un être de plus, très particulier : sans corps, sans limite de savoir et de pouvoir. Une hypothèse qui affirme davantage est moins probable au départ. Dieu est donc plus improbable que l’ordre qu’il devait expliquer (Richard Dawkins, 2006, appuyé sur Hume).
+- **Réponse, version 2 :** Cette critique vient aussi d'un athée. Le philosophe Erik Wielenberg a consacré un article à cet argument de Richard Dawkins et conclut à son échec : il vise un dieu que peu de monothéistes défendent. Il juge la critique de Hume plus redoutable, mais elle ne donne pas non plus de probabilité. Les croyants parlent d'un être qui n'a jamais commencé et n'a pas de parties. Richard Swinburne ajoute qu'une explication n'a pas besoin d'être expliquée pour être bonne : on accepte qu'une machine trouvée sur une planète ait des constructeurs, sans savoir d'où ils viennent. Hume montre que l'on peut demander la cause de l'ordre divin, pas que Dieu soit « plus improbable » que le monde. Personne n'a donné de mesure de cette probabilité. La conclusion annonce donc un calcul que l'argument ne fait pas.
+- **Réplique, version 2 :** Richard Swinburne répond qu’une explication n’a pas besoin d’être expliquée pour être bonne, et que Dieu est une hypothèse simple. Le premier point est juste, mais il ne suffit pas. On accepte des constructeurs inconnus derrière une machine parce qu’on sait par ailleurs que des constructeurs existent. Ici, on demande si l’ordre a besoin d’une cause ; répondre par un esprit déjà ordonné, sans cause, revient à admettre qu’un ordre peut exister sans cause. Pourquoi ne pas l’admettre du monde ? Dire que Dieu n’a pas de parties demande d’expliquer comment un être sans parties connaît une infinité de choses distinctes.
+- **Attaque tentée :** L'improbabilité d'un assemblage fait au hasard ne donne aucune probabilité à un être que personne ne dit assemblé ; l'argument vise donc un dieu que les monothéismes classiques ne défendent pas. (type : logique, force : decisive)
+- **Défense tentée :** Il ne s’agit plus de pièces assemblées par hasard. Un esprit créateur contient l’ordre qu’il doit expliquer, sous forme d’idées. S’il n’a pas besoin de cause, l’ordre de la matière peut s’en passer aussi ; s’il en a besoin, rien n’est gagné. L’hypothèse ajoute alors un être très particulier sans ôter le mystère (Hume, qu’Erik Wielenberg juge plus fort que Dawkins).
+- **Faits contrôlés :** Wielenberg juge que l'argument de Dawkins échoue ; parmi ses défauts, il vise une version de l'hypothèse de Dieu que peu de monothéistes traditionnels soutiennent, alors que la critique de Hume, plus redoutable, vise des versions centrales du monothéisme traditionnel. [imprécis] ; Dans les Dialogues de Hume, Philon soutient qu’un monde d’idées réclame une cause autant qu’un monde matériel. [exact] ; Wielenberg juge que l’argument de Dawkins échoue et qu’il est un fragment d’une critique plus complète, celle de Hume. [exact]
+- **Motif de Claude :** « Plus improbable que le monde » est affirmé sans mesure, et suppose un Dieu composé de parties que beaucoup de croyants refusent. La question de Hume demeure : si un esprit ordonné peut se passer de cause, pourquoi pas le monde ?
+- **Motif de Codex :** Hume donne une raison de demander pourquoi l’ordre des idées divines se passerait de cause. Cela ne permet pas de comparer la probabilité d’un tel esprit à celle d’un monde ordonné.
+- **Sources ajoutées :** S-3285, S-5265
 
 ## Liens du coffre
 - [[00_INDEX]]

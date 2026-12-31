@@ -1,0 +1,465 @@
+[
+ {
+  "id": "O-022",
+  "resume": "Le mauvais exemple (Calvin) est remplacé par le texte qui enseigne vraiment la faute imputée. L'attaque montre qu'Augustin parle d'une unité avec Adam ; la défense garde l'objection contre la seule imputation.",
+  "argument": "La Confession de Westminster (1646), texte officiel d'Églises presbytériennes, dit que la culpabilité de la faute d'Adam est « imputée » à toute sa descendance. Chaque enfant naît donc coupable d'un acte commis avant lui. Or on n'est coupable que de ce que l'on a fait ou pu éviter. Aucun tribunal juste ne condamnerait un nouveau-né pour cela. La Bible dit elle-même que « le fils ne portera pas la faute de son père » (Ézéchiel 18, 20).",
+  "cible": "La culpabilité héritée par imputation directe : l'idée que la faute même d'Adam est comptée à chacun de ses descendants",
+  "neuf": "La cible exacte est trouvée : la Confession de Westminster (VI, 3) emploie le mot « imputée » pour la culpabilité, et le distingue de la corruption « transmise ». Calvin, mal choisi, est retiré.",
+  "reponse": "Les défenseurs de cette doctrine ne disent pas que Dieu punit un étranger. Pour eux, Adam agissait comme le représentant de tous : un chef engage son peuple par un traité, même ceux qui ne sont pas encore nés. Augustin va plus loin : nous étions tous en Adam, « nous étions tous cet homme unique ». Dans les deux cas, la faute est comptée comme la nôtre, pas comme celle d'un autre. La même règle sert au salut : la justice du Christ est comptée à des gens qui ne l'ont pas méritée. Refuser la première, c'est devoir expliquer la seconde. Enfin, beaucoup de chrétiens, dont les catholiques, n'enseignent pas une faute personnelle héritée et ne sont pas visés.",
+  "replique": "Un représentant juste est accepté par ceux qu'il engage, ou ne leur transmet que des conséquences. Un enfant peut hériter d'une dette familiale ; on ne dit pas qu'il a mal agi en la signant. Or la Confession sépare elle-même les deux : une nature corrompue est « transmise », une culpabilité est « imputée ». Dire que nous étions tous en Adam ne répond pas mieux : un enfant qui n'existait pas encore n'a rien décidé. Quant au salut, la comparaison ne tient pas : recevoir un cadeau sans l'avoir mérité n'est pas injuste ; recevoir une condamnation sans l'avoir méritée l'est. L'objection ne vise que ceux qui comptent la faute elle-même, et contre eux elle reste entière.",
+  "attaque": "Ni Calvin ni Augustin ne disent que l'enfant est condamné pour l'acte d'un étranger : l'argument vise en fait la doctrine de l'imputation, qu'il ne nomme pas. (type : cible, force : forte)",
+  "defense": "Une partie importante de la tradition chrétienne enseigne que la faute d'Adam est comptée à chaque enfant dès sa naissance. Augustin écrit que tous ont péché dans ce seul homme, même sans y ajouter de péché personnel. La Confession de Westminster dit que la culpabilité de cette faute a été « imputée » à toute sa postérité. Or on ne mérite une peine que pour ce qu'on a fait, voulu ou pu éviter. Cette doctrine est donc injuste.",
+  "limite": "Calvin doit sortir de la liste. L'argument ne touche pas ceux qui parlent seulement d'un état blessé (catholiques, orthodoxes), ni ceux qui condamnent la seule corruption : contre eux il faut une autre objection, celle de l'état non choisi.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Augustin fonde la condamnation des descendants sur leur unité réelle avec Adam : nous étions tous en lui, nous étions tous cet homme unique.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Augustin écrit que nous étions tous en cet homme unique, puisque nous étions tous cet homme ; il précise que ce n'était pas encore individuellement, mais par la « nature séminale » d'où nous serions engendrés.",
+    "url": "https://www.thelatinlibrary.com/augustine/civ13.shtml"
+   },
+   {
+    "fait": "La Confession de Westminster (VI, 3) enseigne en toutes lettres que la culpabilité du premier péché a été imputée à la descendance d'Adam et Ève.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon la Confession de Westminster (VI, 3), Adam et Ève étant la racine de l'humanité, la culpabilité de ce péché a été imputée, et la même mort dans le péché et la nature corrompue transmises, à toute leur descendance par génération ordinaire.",
+    "url": "https://en.wikisource.org/wiki/The_Confession_of_Faith_of_the_Assembly_of_Divines_at_Westminster"
+   },
+   {
+    "fait": "La Confession de Westminster (VI, 3) dit que la culpabilité du péché d'Adam et Ève est imputée à leur descendance, et que la nature corrompue lui est transmise : deux choses distinctes.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Westminster VI, 3 distingue la culpabilité, imputée, et la mort dans le péché avec la nature corrompue, transmise.",
+    "url": "https://www.opc.org/wcf.html"
+   },
+   {
+    "fait": "Augustin dit que la mort règne par la faute d'un seul, en qui tous ont péché, même sans péchés personnels ajoutés.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Augustin explique que la mort a régné par la faute d'un seul parce que les hommes étaient liés par la mort en cet homme en qui tous ont péché, même sans ajouter de péchés personnels.",
+    "url": "https://www.newadvent.org/fathers/15011.htm"
+   }
+  ],
+  "sources": [
+   "S-3159",
+   "S-3160",
+   "S-3161",
+   "S-3162"
+  ]
+ },
+ {
+  "id": "O-047",
+  "resume": "« Jamais » et « les seuls cas sans ambiguïté » disparaissent de l'argument. L'attaque ajoute le dossier Micheli et Calanda ; la défense montre que la limite est reconnue par des historiens favorables à Lourdes.",
+  "argument": "On attribue à la prière des guérisons de cancers, de douleurs ou de paralysies, des maux qui peuvent parfois reculer seuls ou avoir été mal diagnostiqués. La repousse d'une jambe amputée serait bien plus difficile à contester, et aucun cas n'en est solidement établi. À Lourdes, des historiens de la médecine classent les guérisons « au-delà » du cours de la nature, mais pas « contre » elle. Si Dieu guérissait régulièrement et visiblement sur demande, cette limite serait très surprenante.",
+  "neuf": "Une étude historique des guérisons de Lourdes les classe « au-delà » du cours de la nature et non « contre » elle, avec la repousse d'un membre pour exemple de ce qui manque. Et un cas de lésion osseuse visible (Micheli) est ajouté du côté de la critique.",
+  "reponse": "La limite est moins nette qu'il n'y paraît. À Lourdes, le dossier de Vittorio Micheli décrit un os du bassin rongé par une tumeur, visible aux rayons X, avec une biopsie, sans rayons ni chimiothérapie. Des médecins ont jugé la guérison inexplicable. En Espagne, des témoins de 1640 et 1641 disent qu'une jambe amputée a été rendue à un jeune homme, à Calanda. Ces cas ne prouvent pas un miracle : le comité est lié au sanctuaire, des tumeurs reculent parfois seules, et le récit de Calanda est isolé et discuté. Mais ils obligent à ouvrir les dossiers un par un. De plus, beaucoup de croyants n'attendent pas des guérisons régulières sur demande : ils parlent de signes rares, et l'argument ne dit rien contre eux.",
+  "replique": "La limite n'est pas inventée par des incroyants. Une étude historique des guérisons de Lourdes les classe « au-delà du cours habituel de la nature », et non « contre la nature ». Pour illustrer ce qui manque, ses auteurs prennent justement la repousse d'un membre amputé. Le cas Micheli entre dans cette série : un os peut se refaire quand la maladie s'arrête, une jambe non. Lourdes est un bon test : beaucoup de malades, un bureau médical, plus d'un siècle de dossiers. Calanda, même vrai, montrerait une exception, pas des guérisons régulières. Un Dieu qui agit rarement, par signes, n'est pas touché, et l'argument ne le vise pas. Celui qui guérirait visiblement et régulièrement sur demande l'est.",
+  "attaque": "« C'est justement là que les guérisons s'arrêtent » est inexact : la liste officielle de Lourdes contient un cas de lésion visible de l'os, que l'argument ne discute pas. (type : fait, force : moyenne)",
+  "defense": "Les guérisons attribuées à la prière concernent surtout des maux qui peuvent reculer, varier ou être mal évalués. La repousse d'un membre amputé, que personne ne pourrait confondre avec une rémission, n'est pas solidement établie. Si Dieu accordait régulièrement des guérisons visibles, cette limite serait étonnante. Elle est attendue si les guérisons rapportées restent dans ce que le corps sait parfois faire.",
+  "limite": "« Jamais », « les seuls cas » et « rien n'expliquerait » doivent partir. Je n'ai pas trouvé d'étude qui passe en revue une par une les autres lésions irréversibles (moelle sectionnée, œil perdu, trisomie). Des cas de Lourdes étaient tenus pour incurables à leur époque, dont une atrophie des nerfs optiques.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le dossier Micheli rapporte une destruction osseuse vue aux rayons X, une biopsie, l'absence de radiothérapie et de chimiothérapie, et un avis unanime de guérison médicalement inexplicable.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Le résumé rapporte une ostéolyse de l'os iliaque et du toit du cotyle vue aux rayons X, une biopsie (du muscle fessier) montrant des cellules d'aspect sarcomateux, ni radiothérapie ni chimiothérapie, et un avis unanime du Comité médical international de Lourdes : guérison médicalement inexplicable.",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMC6027009&resultType=core&format=json"
+   },
+   {
+    "fait": "Les auteurs classent les guérisons de Lourdes comme praeter naturam et non contra naturam ; la repousse d'un membre amputé est leur exemple de contra naturam.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Selon l'étude de François, Sternberg et Fee (2014), les guérisons de Lourdes sont « au-delà du cours naturel de la nature », et non « contraires à la nature » ; la repousse d'un membre amputé est leur exemple du second cas. Texte lu par le défenseur, puis retrouvé dans un compte rendu écrit par un croyant.",
+    "url": "https://christiancadre.blogspot.com/2013/05/medical-historians-agree-lourdes-cures.html"
+   }
+  ],
+  "sources": [
+   "S-3163",
+   "S-3164"
+  ]
+ },
+ {
+  "id": "O-085",
+  "resume": "La demande des juges, « montrez qu'un autre trajet marche », reçoit une réponse mesurée. L'attaque rappelle que le nerf dessert aussi la trachée et l'œsophage, et que le trajet direct accompagne souvent une artère anormale.",
+  "argument": "Le nerf qui commande le larynx part du cerveau, descend dans la poitrine, contourne un gros vaisseau et remonte dans le cou. Chez les plus grandes girafes, le trajet approche 5 mètres. Tous les vertébrés à quatre membres ont ce détour, parce que le nerf se met en place chez l'embryon avant que le cou ne s'allonge. Or un trajet direct est possible : environ 0,7 % des humains l'ont du côté droit, en général sans trouble. La parenté des espèces explique ce détour commun. Un plan choisi pour être le meilleur dans chaque espèce ne l'explique pas.",
+  "neuf": "Un trajet direct du nerf existe chez environ 0,7 % des humains (synthèse de 53 études, 33 571 nerfs), le plus souvent sans trouble : on n'a plus à imaginer un autre plan, on l'observe.",
+  "reponse": "Le trajet n'est pas inutile sur toute sa longueur : en chemin, le nerf donne aussi des branches à la trachée et à l'œsophage. Le trajet direct observé chez quelques humains ne prouve pas qu'il soit meilleur : il accompagne le plus souvent une artère mal placée (près de 9 cas sur 10), et il expose davantage aux blessures pendant une opération. Pour dire qu'un plan est mauvais, il faudrait comparer deux animaux entiers, de l'embryon à l'adulte, et non deux longueurs de câble. Un concepteur peut aussi garder un même plan d'une espèce à l'autre, comme un ingénieur garde un moteur d'un modèle à l'autre. Un détour commun ne suffit donc pas, à lui seul, à exclure toute création directe.",
+  "replique": "Les branches vers la trachée et l'œsophage expliquent une partie du chemin. Elles n'expliquent pas que les fibres du larynx elles-mêmes fassent l'aller et le retour. Or le larynx peut être commandé sans descendre dans la poitrine : on l'observe chez l'humain. Et la cause est parlante. Le plus souvent, le nerf va droit parce que l'artère qui devait l'accrocher s'est formée autrement : le détour suit donc la mise en place des vaisseaux, pas un besoin du larynx. Garder le même plan partout se comprend chez un ingénieur pressé ou limité. La cible, elle, est un concepteur qui choisit le meilleur plan pour chaque espèce. Pour lui, une girafe n'a pas à garder le câblage d'un animal sans cou.",
+  "attaque": "Pas d'erreur décisive contre la cible étroite. Une formule est inexacte : le nerf ne relie pas seulement « deux points voisins », il dessert aussi la trachée et l'œsophage. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Le nerf récurrent du larynx descend dans la poitrine puis remonte, chez tous les vertébrés à quatre membres, jusqu'à près de 5 mètres chez les plus grandes girafes. Un trajet court est possible : environ 0,7 % des humains l'ont à droite. Le détour s'explique par le développement de l'embryon et la parenté des espèces. Il ne ressemble pas à un plan choisi espèce par espèce pour être le meilleur.",
+  "limite": "Cette variante ne prouve pas que le trajet direct soit meilleur : elle accompagne souvent une artère anormale, qui gêne parfois la déglutition, et elle expose davantage aux blessures en chirurgie, où on ne l'attend pas. Elle n'existe en général qu'à droite. Le titre, « des organes mal conçus », est trop large pour un seul exemple. Un Dieu qui crée par l'évolution n'est pas visé.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le nerf laryngé récurrent donne aussi une innervation sensitive à la trachée et à l'œsophage : il ne relie pas seulement le cerveau au larynx.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Le nerf laryngé récurrent innerve la plupart des muscles du larynx et donne aussi une part de la sensibilité de la trachée et de l'œsophage.",
+    "url": "https://www.app.pan.pl/archive/published/app57/app20110019.pdf"
+   },
+   {
+    "fait": "Sur 33 571 nerfs droits (53 études), la fréquence du nerf non récurrent est estimée à 0,7 % ; il est associé à une artère sous-clavière aberrante dans 86,7 % des cas.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Sur 33 571 nerfs droits (53 études), la prévalence estimée du nerf non récurrent est de 0,7 % (IC 95 % : 0,6-0,9) ; un nerf droit non récurrent s'accompagne d'une artère sous-clavière aberrante dans 86,7 % des cas.",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?resultType=core&format=json&query=DOI:10.7717/peerj.3012"
+   },
+   {
+    "fait": "La conclusion de l'étude qualifie ce nerf direct de variante asymptomatique, mais plus exposée aux blessures chirurgicales.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La conclusion le dit asymptomatique, mais associé à un risque accru de lésion chirurgicale, le plus souvent avec paralysie temporaire ou permanente d'une corde vocale.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5363258/"
+   }
+  ],
+  "sources": [
+   "S-244",
+   "S-3165",
+   "S-3166"
+  ]
+ },
+ {
+  "id": "O-097",
+  "resume": "L'attaque montre que l'ancien calcul (190 000) ne touchait pas un couple créé avec un ADN varié. La défense apporte un calcul sur le brassage de l'ADN ; le contrôle en a corrigé l'hypothèse de départ.",
+  "argument": "L'ADN des humains actuels garde la trace des populations passées. Un couple sans diversité vivant il y a 6 000 ans laisserait une différence pour environ 190 000 lettres entre deux personnes ; on en observe une pour 1 300. Et si ce couple portait un ADN très varié ? Il n'aurait que quatre copies de chaque région, et 240 générations pour les mélanger. Si les variantes sont réparties au hasard entre ces copies, le lien entre voisines ne tomberait de moitié qu'à environ 150 000 lettres (calcul fait ici, taux moyen). On l'observe à 60 000 lettres en Europe du Nord, et à moins de 5 000 au Nigeria. Un couple unique et récent ne correspond donc pas à notre ADN.",
+  "neuf": "Un calcul qui vaut même pour un couple à l'ADN très varié, refait après contrôle : le lien entre variantes voisines tiendrait sur environ 150 000 lettres, contre 60 000 observées en Europe du Nord et moins de 5 000 au Nigeria (Reich et al., 2001).",
+  "reponse": "Un couple créé avec quatre copies très différentes donnerait d'emblée une différence pour 1 300 lettres, comme aujourd'hui, sans attendre une seule mutation (calcul fait ici). Le premier chiffre ne dit donc rien contre lui. Le second suppose des variantes réparties au hasard. Un créateur a pu les répartir autrement, et certaines répartitions donnent des liens courts dès le départ. Il suppose aussi un brassage égal partout, alors qu'il se concentre en certains points de l'ADN. Des créationnistes ont publié un modèle qui s'accorde, selon eux, avec la fréquence des variantes. L'argument montre donc que l'idée demande des hypothèses en plus, pas qu'elle est impossible. Et il ne vise pas un couple ancêtre de tous par la généalogie, vivant parmi d'autres humains.",
+  "replique": "Donnons à ce couple tout l'ADN varié possible : cela règle la quantité de différences, pas leur mélange. À chaque génération, les copies se recoupent, mais lentement, environ une fois sur cent par million de lettres. Même en 10 000 ans, le lien tiendrait encore sur près de 90 000 lettres. Au Nigeria, on l'observe sur moins de 5 000. Un brassage inégal rend le calcul approximatif, mais l'écart est de un à vingt. Le modèle créationniste cité traite de la fréquence des variantes, pas de ce mélange. Deux défenseurs d'un couple unique, Ola Hössjer et Ann Gauger, trouvent un accord avec les données vers 500 000 ans, pas vers 6 000. Une répartition choisie exprès sauve l'idée, mais ce n'est plus un résultat tiré de l'ADN : c'est une hypothèse ajoutée pour l'accorder.",
+  "attaque": "Le calcul des 190 000 lettres ne teste pas la version que défendent les partisans d'un couple récent : un couple créé avec une forte diversité. (type : logique, force : forte)",
+  "defense": "Un couple unique vivant il y a 6 000 à 10 000 ans n'aurait transmis que quatre copies de chaque région de l'ADN. Même si ces copies étaient très variées, le brassage n'aurait pas eu le temps de les découper finement : les variantes resteraient liées sur des centaines de milliers de lettres. On observe des liens bien plus courts, environ 60 000 lettres en Europe du Nord et nettement moins au Nigeria. Un tel couple est donc exclu par les mécanismes connus.",
+  "limite": "Le calcul est un ordre de grandeur : taux moyen de brassage, 25 ans par génération, mesure simplifiée du lien ; le brassage est inégal selon les régions. Un miracle qui changerait ces taux, ou des cellules reproductrices créées toutes différentes, échappe au test. Un couple ancêtre de tous par la généalogie, parmi d'autres humains, n'est pas visé.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Des créationnistes ont publié un modèle de couple créé avec une diversité interne et soutiennent qu'il s'accorde avec les fréquences actuelles des variantes.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Sanford et ses coauteurs soutiennent, par simulation numérique, qu'un couple créé avec une diversité interne (allèles « conçus ») peut donner des distributions de fréquences alléliques du même type que celles d'aujourd'hui. Le résumé ne traite que des fréquences, pas des liens entre variantes. Swamidass, qui le commentait en 2018, notait que l'accord en 6 000 ans exigerait une population de taille variable et une forte sélection, sans l'avoir vérifié.",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.15385/jpicc.2018.8.1.20?fields=title,abstract,openAccessPdf"
+   },
+   {
+    "fait": "Le lien entre variantes voisines s'étend typiquement sur 60 000 lettres dans une population américaine d'origine nord-européenne, et nettement moins loin dans une population nigériane.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Reich et al. : la « demi-longueur » (distance où le |D'| moyen passe sous 0,5) est d'environ 60 000 lettres chez des Américains d'origine nord-européenne (Utah), autour d'allèles fréquents, en moyenne sur 19 régions ; elle est bien plus courte au Nigeria. Le chiffre de 60 000 vient bien de la source. CALCULS DU LOT. Attaque : 3/4 × 1/1 000 = 1/1 333, exact ; suppose 4 copies toutes différentes, à parts égales, toutes à 1 différence pour 1 000 (valeur choisie, non déduite), sans perte par dérive, nouvelles mutations négligées. Défense : (1 - d × 10⁻⁸)^240 = 0,5 donne d = 289 000 (173 000 pour 400 générations), arithmétique exacte ; mais elle suppose que toutes les paires de variantes partent en liaison complète (D' = 1), avec 1 cM par million de lettres, 25 ans par génération, sans dérive. La première hypothèse est fragile : avec 4 copies créées, deux variantes peuvent exister dans les 4 combinaisons, donc D' = 0 dès le départ. Un couple « créé très varié » peut donc avoir des liens courts sans attendre le brassage : « la diversité de départ ne règle pas le problème » n'est pas démontré par ce calcul.",
+    "url": "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2001_Reich_Nature.pdf"
+   }
+  ],
+  "sources": [
+   "S-3167",
+   "S-3168"
+  ]
+ },
+ {
+  "id": "O-109",
+  "resume": "L'attaque voit que les tablettes n'écartent que la date tardive de Babel. La défense remplace la preuve par des peuples déjà séparés avant 3500 av. J.-C., ce qui vaut aussi pour la date la plus haute.",
+  "argument": "Selon Genèse 11, toute la terre parlait une seule langue jusqu'à ce que Dieu la brouille à Babel. Les briques cuites, le bitume et la haute tour situent la scène en Mésopotamie, pas avant 3500 av. J.-C. environ. Or des humains vivaient en Amérique et en Australie bien plus de dix mille ans avant, loin de là. Et la famille des langues indo-européennes existait déjà, vers 6100 av. J.-C. selon une étude, vers 4000 selon l'hypothèse rivale. Les langues du monde ne sortent donc pas d'un événement unique à Babel.",
+  "neuf": "Des peuples étaient séparés du Proche-Orient bien avant toute tour possible (traces de White Sands, 21 000 à 23 000 ans), et la famille indo-européenne est plus ancienne que 3500 av. J.-C. selon les deux hypothèses rivales.",
+  "reponse": "Personne n'a de trace des langues parlées il y a dix mille ans en Australie ou en Amérique. Leur diversité est déduite de l'isolement des peuples, pas observée. Les dates de la famille indo-européenne viennent de modèles que les spécialistes discutent : l'écart entre les deux grandes hypothèses est d'environ deux mille ans. Une langue mère unique, beaucoup plus ancienne, reste possible. Beaucoup de croyants comprennent aussi « toute la terre » comme « tout le pays », et Babel comme un événement local ou un récit sur l'orgueil des empires. L'argument n'atteint donc que ceux qui lisent ces mots comme l'histoire de toutes les langues, à une date récente.",
+  "replique": "C'est bien cette lecture qui est visée. Même avec la date la plus haute que permettent les matériaux du récit, vers 3500 av. J.-C., il est trop tard. Des traces de pas au Nouveau-Mexique ont entre 21 000 et 23 000 ans, date confirmée par des méthodes différentes. Il faudrait que ces peuples, coupés du Proche-Orient depuis des millénaires, aient gardé la même langue que lui jusqu'à Babel : aucune langue connue ne reste la même aussi longtemps. Pour l'indo-européen, même l'hypothèse la plus récente place sa racine avant la tour. Une langue mère très ancienne ou une Babel locale restent possibles, mais aucune des deux n'est l'origine des langues que raconte la lecture littérale.",
+  "attaque": "La conclusion générale dépend d'une seule date. Il manque la preuve que plusieurs langues existaient avant une tour plus ancienne. (type : logique, force : moyenne)",
+  "defense": "Genèse 11 fait sortir la diversité des langues d'une ville de Babylonie aux briques cuites et au bitume, ce qui ne remonte pas avant 3500 av. J.-C. environ. Or l'Australie et l'Amérique étaient habitées depuis bien plus de dix mille ans, et la famille indo-européenne avait déjà commencé à exister. Des peuples séparés depuis si longtemps ne parlaient pas une seule langue. Babel arrive trop tard pour être l'origine de toutes les langues.",
+  "limite": "On ne possède aucun enregistrement des langues parlées alors en Australie ou en Amérique : leur diversité est déduite de la séparation des peuples. Une langue mère très ancienne reste possible. Qui rejette toutes ces datations rejette aussi l'argument, mais il doit alors contester plusieurs méthodes indépendantes.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La montée de la mer a séparé la Tasmanie de l'Australie vers 6000 av. J.-C. ; l'île était habitée depuis très longtemps et ses habitants sont restés isolés environ 8 000 ans.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "La montée de la mer a isolé la Tasmanie à la fin de la dernière glaciation : une étude bathymétrique place la submersion finale du pont terrestre il y a environ 12 000 ans (et non vers 6000 av. J.-C., soit 8 000 ans, date reprise de Wikipédia). Les dates publiées varient (8 000 à 14 000 ans) ; la durée d'isolement « environ 8 000 ans » ne tient pas avec la date de 12 000 ans.",
+    "url": "https://api.openalex.org/works/doi:10.1016/j.jas.2023.105819"
+   },
+   {
+    "fait": "L'analyse place la racine de la famille indo-européenne il y a environ 8 120 ans ; l'hypothèse rivale des steppes la situe il y a environ 6 000 ans.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "L'analyse donne à la racine de la famille indo-européenne un âge d'environ 8 120 ans avant le présent, contre environ 6 000 pour l'hypothèse des steppes ; les auteurs proposent un modèle hybride.",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?resultType=core&format=json&query=DOI:10.1126/science.abg0818"
+   },
+   {
+    "fait": "Des pollens et des sédiments datés séparément confirment l'âge des traces de pas humaines de White Sands, entre 23 000 et 21 000 ans.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "De nouvelles datations (radiocarbone sur pollens terrestres, luminescence des sédiments) confirment selon leurs auteurs la chronologie de White Sands, entre environ 23 000 et 21 000 ans.",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?resultType=core&format=json&query=DOI:10.1126/science.adh5007"
+   }
+  ],
+  "sources": [
+   "S-3169",
+   "S-3170",
+   "S-3171"
+  ]
+ },
+ {
+  "id": "O-110",
+  "resume": "L'attaque montre que des âges arrondis existent aussi sur des tombes romaines bien réelles. La défense met la biologie et la comparaison sumérienne au centre, et laisse les chiffres ronds de côté.",
+  "argument": "Adam vit 930 ans et Mathusalem 969 ans. Rien ne le confirme en biologie : aucun reste humain ni document contrôlable n'atteste une vie de plusieurs siècles, et une étude du vieillissement place entre 120 et 150 ans le point où le corps ne récupère plus. Des durées énormes avant un déluge existent aussi dans la liste royale sumérienne, où un roi règne 43 200 ans : c'est une façon ancienne de raconter les origines. Enfin, les versions anciennes de la Genèse ne donnent pas les mêmes chiffres. Ces âges ne sont donc pas des mesures.",
+  "neuf": "Deux appuis directs remplacent les preuves secondaires : une limite de résilience du corps estimée entre 120 et 150 ans (2021), et la liste royale sumérienne, où des rois d'avant le déluge règnent de 21 000 à 43 200 ans.",
+  "reponse": "La limite de 120 à 150 ans est une extrapolation faite sur des gens d'aujourd'hui. Elle dit ce que peut notre corps, pas ce qu'aurait pu un corps différent, ou soutenu par Dieu. Celui qui croit au récit croit déjà à un monde où Dieu agit directement. La liste sumérienne ne tranche pas non plus : deux peuples peuvent garder, chacun à sa façon, le souvenir d'ancêtres à la vie longue, et ses règnes se comptent en dizaines de milliers d'années, loin des 930 ans d'Adam. Les écarts entre manuscrits montrent que des chiffres ont été changés ou mal copiés, pas que tous sont inventés. L'argument montre donc que rien n'appuie ces âges ; il ne montre pas qu'un miracle est exclu.",
+  "replique": "Vivre 900 ans demanderait un autre organisme, pas une meilleure santé. Dire que tout était différent avant le déluge est possible, mais rien ne le montre : ni os, ni objet, ni texte. À ce compte, aucun récit ancien ne pourrait plus être dit faux. Il y a en plus un point de comparaison. Un croyant lit les règnes sumériens de 21 000 à 43 200 ans, suivis de durées bien plus courtes après le déluge, comme une manière de grandir le passé. La même règle doit valoir pour des nombres construits sur le même dessin dans la Genèse. On peut toujours ajouter un miracle, mais ce serait alors une décision de foi, et non ce que le texte et le corps humain permettent d'établir.",
+  "attaque": "Le calcul sur les derniers chiffres ne soutient pas la conclusion : des âges arrondis se rencontrent pour des personnes bien réelles. (type : logique, force : moyenne)",
+  "defense": "Adam vivrait 930 ans et Mathusalem 969. Or une étude du vieillissement humain place entre 120 et 150 ans le point où le corps ne se remet plus d'aucun choc. Des durées énormes avant un déluge se lisent aussi dans la liste royale sumérienne, jusqu'à 43 200 ans pour un roi, et personne ne les prend au pied de la lettre. Les âges de la Genèse se comprennent mieux comme une convention de récit que comme un état civil.",
+  "limite": "La limite de 120 à 150 ans est une extrapolation, et un miracle ne peut pas être exclu. La ressemblance avec la liste sumérienne ne prouve pas un emprunt. Je n'ai pas trouvé de source ouverte et sûre sur l'âge au décès des squelettes anciens : une des méthodes, par les dents, est elle-même contestée sur du matériel archéologique. Le calcul sur les chiffres finaux et les 14 ans de Mathusalem doivent rester secondaires.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Dans les épitaphes romaines, les âges multiples de 5 dominent au point de cacher la forme réelle de la distribution : une préférence de chiffres existe donc pour des personnes réelles.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Dans les épitaphes romaines, la domination des âges multiples de 5 cache la forme de la distribution ; l'auteur juge toutefois cet arrondi un problème mineur, qu'un lissage (Gompertz) réduit, l'échantillon n'étant de toute façon pas représentatif de la mortalité.",
+    "url": "https://eldorado.tu-dortmund.de/bitstream/2003/35692/1/ProceedingsPaper389502.pdf"
+   },
+   {
+    "fait": "L'extrapolation des données de vieillissement donne une perte complète de résilience entre 120 et 150 ans.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "L'extrapolation d'un indicateur tiré de prises de sang suggère une perte complète de résilience entre 120 et 150 ans (projection d'un modèle).",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Longitudinal%20analysis%20of%20blood%20markers%20reveals%20progressive%20loss%20of%20resilience%22&resultType=core&format=json"
+   }
+  ],
+  "sources": [
+   "S-3172",
+   "S-3173"
+  ]
+ },
+ {
+  "id": "O-132",
+  "resume": "L'attaque montre que l'argument coupait Jean au milieu et s'appuyait sur l'ordre de rester à Jérusalem, que les quarante jours desserrent. La défense recentre tout sur Marie de Magdala, chez Matthieu et chez Jean.",
+  "argument": "Chez Matthieu, Marie de Magdala et l'autre Marie entendent un ange annoncer la résurrection ; elles courent prévenir les disciples, et Jésus vient à leur rencontre en chemin. Chez Jean, la même Marie voit la pierre ôtée, court dire à Pierre qu'on a enlevé le corps, puis prend Jésus pour le jardinier. Chez Marc, les femmes « ne dirent rien à personne » ; chez Luc, elles racontent tout. Pour tout garder, il faut ajouter des départs et des retours qu'aucun Évangile ne raconte.",
+  "neuf": "Lecture suivie du grec : en Matthieu 28,1 à 9, le groupe qui rencontre Jésus en chemin comprend Marie de Magdala, sans changement de sujet ; en Jean 20,2 et 20,14, la même Marie dit qu'on a enlevé le corps et ne reconnaît pas Jésus. L'harmoniste John Wenham admet que Matthieu lu seul désigne les deux Marie.",
+  "reponse": "L'harmonisation la plus connue, celle de John Wenham, répond point par point. Marie de Magdala voit la pierre ôtée et part seule prévenir Pierre, avant que les autres femmes entrent et entendent l'ange. Matthieu raccourcit et parle du groupe sans dire qu'elle l'a quitté. Chez Jean, elle dit d'ailleurs « nous ne savons pas où on l'a mis » : elle n'était donc pas venue seule. Quant au silence chez Marc, une formule semblable, « ne dis rien à personne », est suivie en Marc 1,44 d'un ordre d'aller parler au prêtre : elle peut admettre une exception. Aucun texte n'en nie un autre mot pour mot. Un récit qui abrège n'est pas un récit faux.",
+  "replique": "Laissons Marc de côté et lisons Matthieu. Il nomme deux femmes, Marie de Magdala et l'autre Marie. L'ange parle « aux femmes », elles partent, et Jésus « vint à leur rencontre » : elles lui saisissent les pieds. Le grec ne signale aucun changement de groupe. Chez Jean, la même Marie court dire à Pierre : « ils ont enlevé le Seigneur », puis ne reconnaît pas Jésus. Wenham lui-même reconnaît qu'avec Matthieu seul on comprendrait qu'il s'agit des deux Marie. Le lecteur de Matthieu serait donc trompé sur la première femme nommée. L'ensemble peut rester cohérent, mais au prix d'une scène ajoutée. Or la cible n'est pas « les récits s'accordent en gros » : c'est « chaque détail est exact ».",
+  "attaque": "L'argument coupe le récit de Jean au milieu : Marie n'y voit pas « seulement » la pierre ôtée, elle voit ensuite deux anges, puis Jésus. (type : source, force : forte)",
+  "defense": "Chez Matthieu, Marie de Magdala et l'autre Marie entendent l'ange annoncer la résurrection, courent prévenir les disciples, et Jésus vient à leur rencontre avant qu'elles arrivent. Chez Jean, Marie arrive chez Pierre en disant qu'on a enlevé le corps, puis prend Jésus pour le jardinier. Lus simplement, les deux récits ne peuvent pas être vrais ensemble. L'exactitude de chaque détail ne tient qu'en corrigeant l'un par l'autre.",
+  "limite": "Ce n'est pas une contradiction logique stricte : le départ anticipé de Marie reste possible, et le « nous ne savons » de Jean 20,2 suggère qu'elle n'était pas seule. Une inerrance souple, qui admet les raccourcis de récit, n'est pas touchée. L'accord sur le tombeau vide demeure.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Chez Jean, après avoir couru prévenir Pierre, Marie voit dans le tombeau deux anges vêtus de blanc.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "En Jean 20,2 Marie court prévenir Pierre et l'autre disciple ; en 20,12, revenue au tombeau, elle voit deux anges en blanc. En 20,2 elle dit « nous ne savons pas » (οἴδαμεν), au pluriel.",
+    "url": "https://bolls.life/get-text/TISCH/43/20/"
+   },
+   {
+    "fait": "En Marc 1,44, la même double négation, « ne dis rien à personne », précède l'ordre d'aller se montrer au prêtre.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Marc 1,44 a la même construction à double négation, mais en défense (μηδενὶ μηδὲν εἴπῃς, « ne dis rien à personne »), suivie de l'ordre d'aller se montrer au prêtre ; Marc 16,8 est un récit avec l'autre négation (οὐδενὶ οὐδὲν εἶπον, « elles ne dirent rien à personne »).",
+    "url": "https://bolls.life/get-text/TR/41/1/"
+   },
+   {
+    "fait": "En grec, Matthieu 28,1 nomme deux femmes, puis 28,8-9 dit qu'elles courent l'annoncer et que Jésus vint à « leur » rencontre, sans signaler de changement de groupe.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Matthieu 28,1 nomme Marie de Magdala et l'autre Marie ; en 28,8 elles courent l'annoncer aux disciples, et en 28,9 Jésus vient à leur rencontre (ὑπήντησεν αὐταῖς), sans changement de groupe signalé. Marc 16,8 dit en revanche qu'elles « ne dirent rien à personne ».",
+    "url": "https://bolls.life/get-text/TISCH/40/28/"
+   },
+   {
+    "fait": "Wenham place le départ de Marie de Magdala avant l'entrée des femmes, mais admet qu'avec Matthieu seul on comprendrait les deux Marie.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Wenham écrit qu'avec Matthieu seul on prendrait « les femmes » pour les deux Marie, mais qu'il y avait sans doute cinq femmes et que Marie de Magdala est partie avant que les femmes n'entrent au tombeau.",
+    "url": "https://christianthinktank.com/ordorise.html"
+   }
+  ],
+  "sources": [
+   "S-3174",
+   "S-3175",
+   "S-3176",
+   "S-3177"
+  ]
+ },
+ {
+  "id": "O-164",
+  "resume": "Le chiffre de 0,06, qui compare des degrés de religiosité, ne portait pas sur la cible. Deux études plus directes le complètent, dont une qui va un peu en sens contraire et qui est dite.",
+  "argument": "Dans 34 pays sondés, 45 % des gens (médiane) disent qu'il faut croire en Dieu pour être moral. Les mesures ne suivent pas. Quand on suit 1 252 personnes dans leur vie quotidienne, religieux et non religieux rapportent autant d'actes bons et mauvais. Une synthèse de 237 échantillons trouve un lien positif mais très faible, 0,06, entre le degré de religiosité et les bonnes actions observées. Les croyants donnent un peu plus dans certains tests, mais l'écart est petit. On peut donc bien agir sans croire.",
+  "neuf": "Deux mesures plus directes : 1 252 personnes suivies au quotidien (religieux et non religieux ne diffèrent pas), et des dons d'argent réel selon la croyance en Dieu (petit avantage aux croyants, lien d'environ 0,12).",
+  "reponse": "Ces études mesurent de petits écarts de moyenne, et elles ne mesurent pas tout. Dans la vie quotidienne, les gens racontent eux-mêmes leurs actes, et chacun peut se donner le beau rôle. « Non religieux » ne veut pas dire « sans croyance en Dieu » : beaucoup croient sans pratiquer. Quand on regarde la croyance elle-même et de l'argent réellement donné, les croyants donnent un peu plus, avec un lien d'environ 0,12. Un croyant peut ajouter que les incroyants étudiés ont grandi dans des sociétés façonnées par la religion : leur conduite ne dit pas ce que serait une morale sans elle. Le titre, « ne sont pas meilleurs », va donc un peu plus loin que les chiffres.",
+  "replique": "Le petit avantage des croyants dans les jeux d'argent est réel, et il faut le dire. Il devient d'ailleurs peu sûr, dans la même étude, quand on tient compte de l'âge, du milieu et de la façon de raisonner. Mais la cible n'est pas « les croyants donnent-ils un peu plus ? ». C'est « faut-il croire en Dieu pour bien se conduire ? ». Pour le soutenir, il faudrait que ceux qui ne croient pas se conduisent nettement mal. Or leurs dons, leurs actes rapportés et leur conduite observée sont tout proches de ceux des croyants. L'idée d'un héritage religieux de la société est possible, mais elle change la thèse : ce ne serait plus la croyance de chacun qui serait nécessaire, seulement une histoire commune.",
+  "attaque": "L'argument appuie sa conclusion sur une mesure qui ne porte pas sur elle : le chiffre de 0,06 compare des degrés de religiosité, pas des personnes avec et sans religion. (type : source, force : moyenne)",
+  "defense": "L'idée visée est qu'il faut croire en Dieu pour bien se conduire. Or, quand on a suivi 1 252 adultes dans leur vie de tous les jours, personnes religieuses et non religieuses ne différaient ni par la fréquence ni par la qualité de leurs actes moraux ou immoraux. D'autres tests trouvent un petit avantage chez les croyants, jamais un gouffre. La foi n'est donc pas une condition nécessaire pour bien agir.",
+  "limite": "Le titre « ne sont pas meilleurs » dépasse les preuves : plusieurs mesures donnent un petit avantage aux croyants. L'étude de la vie quotidienne repose sur ce que les gens rapportent, et « non religieux » ne veut pas toujours dire « athée ». Rien ici ne parle du fondement de la morale ni de l'existence de Dieu.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Dans une étude de 1 252 adultes suivis au quotidien, les participants religieux et non religieux ne différaient ni par la fréquence ni par la qualité de leurs actes moraux et immoraux.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Sur 1 252 personnes interrogées à plusieurs reprises au quotidien, religieux et non religieux ne différaient ni par la probabilité ni par la qualité des actes moraux et immoraux commis (actes déclarés par les participants).",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1126/science.1251560&resultType=core&format=json"
+   },
+   {
+    "fait": "Chez 1 252 personnes suivies au quotidien, religieux et non religieux ne différaient pas dans la probabilité ni la qualité des actes moraux et immoraux commis.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Même phrase que pour le fait 21 : c'est la même étude et le même résultat.",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1126/science.1251560&resultType=core&format=json"
+   },
+   {
+    "fait": "Dans des jeux de don (15 827 personnes), la croyance en Dieu est liée au don, r = 0,122 ; dans une seconde étude, le lien n'est plus significatif après contrôle du style de pensée et de données démographiques.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Étude 1 (N = 15 827) : r = 0,122 entre croyance et don, robuste aux données démographiques. Étude 2 (N = 2 334) : r = 0,106 ; le lien baisse de 34 % avec le style cognitif contrôlé, et devient non significatif en ajoutant les données démographiques.",
+    "url": "https://dspace.mit.edu/handle/1721.1/133308"
+   }
+  ],
+  "sources": [
+   "S-3178",
+   "S-3179"
+  ]
+ },
+ {
+  "id": "O-170",
+  "resume": "L'exemple du Vatican en 2023 (les terres) est remplacé par les bulles qui parlent bien d'esclavage. L'attaque ajoute les condamnations chrétiennes, de Grégoire de Nysse à Grégoire XVI.",
+  "argument": "Posséder un être humain est un mal évident. Si Dieu guidait ses Églises, elles l'auraient dit nettement dès le début. Or, en 1452 et 1455, des bulles du pape Nicolas V accordent au roi du Portugal le droit de réduire des musulmans et des païens « en servitude perpétuelle ». Et la grande Convention baptiste du Sud, aux États-Unis, reconnaît que l'esclavage a joué un rôle dans sa fondation en 1845. D'autres papes et d'autres chrétiens ont combattu l'esclavage : sur ce mal, les Églises n'ont pas donné une direction claire et sûre.",
+  "cible": "L'idée que les grandes Églises ont été, sur l'esclavage, des guides moraux clairs et sûrs ; pas l'existence de Dieu",
+  "neuf": "Le latin des bulles de Nicolas V (1452 et 1455) : « in perpetuam servitutem redigendi », réduire en servitude perpétuelle. Et la contre-preuve : Grégoire de Nysse au IVe siècle, Paul III en 1537.",
+  "reponse": "Le dossier a deux faces. Dès le IVe siècle, l'évêque Grégoire de Nysse demande à quel prix on peut acheter un être fait à l'image de Dieu, et accuse le maître de légiférer contre Dieu. En 1537, le pape Paul III écrit que les Indiens ne doivent en aucun cas être privés de leur liberté. En 1839, Grégoire XVI condamne la traite. Les bulles de 1452 et 1455 accordent un droit à un roi en guerre : ce n'est pas une leçon de morale adressée à tous les fidèles. Deux exemples ne valent pas non plus pour toutes les Églises. Et une Église peut se dire guidée dans sa foi tout en reconnaissant que ses chefs ont gravement péché.",
+  "replique": "Ces voix honorent ceux qui les ont portées, et il faut les citer. Mais elles montrent aussi que la vérité était accessible : si un évêque voyait déjà le mal au IVe siècle, pourquoi un pape l'autorise-t-il au XVe ? La bulle de 1455 n'est pas un simple papier politique : elle se dit donnée « par autorité apostolique » et « dans la plénitude du pouvoir apostolique », et elle parle de réduire des personnes en servitude perpétuelle. Autoriser, puis condamner plus tard, ce n'est pas être un guide clair et sûr. On peut répondre que les chefs ont péché ; alors le fidèle de l'époque n'avait aucun moyen sûr de savoir quand les suivre. C'est tout ce que dit l'argument, qui ne touche pas l'existence de Dieu.",
+  "attaque": "La déclaration vaticane de 2023 est un mauvais témoin sur l'esclavage, et « les Églises » du titre efface des condamnations chrétiennes très anciennes. (type : source, force : moyenne)",
+  "defense": "Posséder un être humain est un mal grave, et un guide moral sûr l'aurait dit nettement. Or en 1452 et 1455, des bulles du pape Nicolas V accordent au roi du Portugal le droit de réduire des musulmans et des païens « en servitude perpétuelle ». En 1845, la Convention baptiste du Sud naît en partie de la défense de l'esclavage. Ce sont des actes officiels d'Églises, pas des écarts de fidèles isolés.",
+  "limite": "Deux exemples, catholique et baptiste, ne valent pas pour toutes les Églises. L'argument ne touche pas l'existence de Dieu et ne doit pas effacer les abolitionnistes chrétiens. Je n'ai pas ouvert le texte de Sublimis Deus (1537) ; Grégoire XVI rappelle lui-même les condamnations de papes avant lui.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La bulle Romanus Pontifex (1455) rappelle au roi Alphonse la faculté de réduire des personnes en servitude perpétuelle.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Romanus Pontifex (1455) rappelle la faculté déjà accordée au roi Alphonse de soumettre les Sarrasins, les païens et les autres ennemis du Christ et de « réduire leurs personnes en servitude perpétuelle » (illorumque personas in perpetuam servitutem redigendi) : la phrase ne vise pas des personnes quelconques.",
+    "url": "https://archive.org/stream/europeantreaties01daveuoft/europeantreaties01daveuoft_djvu.txt"
+   },
+   {
+    "fait": "Grégoire de Nysse, évêque du IVe siècle, reproche au maître d'esclaves de condamner à la servitude un être de nature libre et de légiférer contre Dieu.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Grégoire de Nysse reproche au maître de condamner à l'esclavage un homme dont la nature est libre et douée de volonté propre, et de légiférer en concurrence avec Dieu en renversant sa loi pour l'espèce humaine.",
+    "url": "https://roger-pearse.com/weblog/2019/01/24/a-fuller-extract-from-gregory-of-nyssa-on-the-evils-of-slavery/"
+   },
+   {
+    "fait": "Romanus Pontifex (1455) rappelle la faculté accordée au roi Alphonse de réduire en servitude perpétuelle les Sarrasins, les païens et les autres ennemis du Christ ; la bulle du 18 juin 1452, citée en note, a la même formule.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Romanus Pontifex rappelle cette faculté contre « les Sarrasins, les païens et les autres ennemis du Christ » ; la bulle du 18 juin 1452 (Dum Diversas), citée en note par Davenport d'après Jordão, l'accorde contre « les Sarrasins, les païens, les autres infidèles et ennemis du Christ » avec la même formule : illorumque personas in perpetuam servitutem redigendi, « et de réduire leurs personnes en servitude (esclavage) perpétuelle ».",
+    "url": "https://archive.org/stream/europeantreaties01daveuoft/europeantreaties01daveuoft_djvu.txt"
+   }
+  ],
+  "sources": [
+   "S-3180",
+   "S-3181"
+  ]
+ },
+ {
+  "id": "P-003",
+  "resume": "L'attaque prouve que les règles ne disent pas ce qu'est une perfection : un caillou les satisfait. La défense répond que le sens de « positif » vient de l'extérieur, et montre ce que la preuve démontre vraiment.",
+  "argument": "Certaines propriétés sont « positives », comme des perfections. Une propriété ou sa négation est positive, jamais les deux, et ce qui découle d'une propriété positive l'est aussi. Deux perfections ne peuvent donc jamais s'exclure. Si l'on accorde en plus que les avoir toutes est encore une perfection, et qu'exister nécessairement en est une, on déduit qu'un être divin est possible, puis qu'il existe nécessairement. Qui refuse la conclusion doit dire lequel de ces axiomes il rejette.",
+  "neuf": "Démontré en Lean, sans aucun axiome ajouté (fichier Caillou.lean) : quel que soit l'objet choisi, un caillou par exemple, on peut satisfaire toutes les règles de Gödel et Scott, ou d'Anderson, avec cet objet pour seul être « divin ». Et, du côté de la défense : deux perfections sont toujours compatibles, c'est démontré et non posé.",
+  "reponse": "La preuve est valide, mais ses règles ne disent pas ce qu'est une perfection. On peut le démontrer (preuve vérifiée par ordinateur pour ce dossier). Prenez un objet quelconque, par exemple un caillou. Appelez « positif » ce que ce caillou possède dans tous les mondes possibles. Toutes les règles sont alors respectées, dans la version de Gödel corrigée par Scott, avec un seul monde, comme dans celle d'Anderson, avec autant de mondes que l'on veut. Et l'être « divin » de la preuve est ce caillou, lui seul. La bonté, le savoir et la puissance n'y sont pour rien : il faut les ajouter de l'extérieur, puis les défendre. Un incroyant peut donc accepter toute la logique sans rien accorder sur Dieu.",
+  "replique": "Le caillou montre que les règles seules ne fixent pas le sens de « positif ». Le défenseur l'accorde : des axiomes ont souvent des modèles étranges, même en arithmétique. Mais Gödel ne parle pas d'un mot vide. Est positive une perfection, ce qu'il vaut mieux avoir que ne pas avoir. « Être ce caillou » n'en est pas une : ce modèle n'est donc pas le bon. Avec ce sens, la preuve apporte quelque chose. Deux perfections quelconques, comme le savoir et la bonté, sont toujours compatibles : c'est démontré, pas posé. Il reste à accorder que de telles perfections existent, et que les avoir toutes en est encore une. Le désaccord se trouve là, et il est plus précis que « Dieu est-il possible ? ». Ce n'est pas une preuve pour qui refuse ces deux points.",
+  "attaque": "Les axiomes n'imposent aucun contenu divin au mot « positif » : un simple caillou peut les satisfaire tous. (type : logique, force : forte)",
+  "defense": "Si les propriétés positives respectent quelques règles simples, si l'ensemble de ces perfections est lui-même positif et si exister nécessairement en est une, alors un être divin existe nécessairement. La déduction est vérifiée par ordinateur, et des versions récentes évitent que toute vérité devienne nécessaire. Refuser la conclusion oblige à refuser un axiome précis.",
+  "limite": "Le pas de deux perfections à toutes les perfections réunies reste un axiome, et l'incroyant peut le refuser sans se contredire. Rien n'oblige non plus à tenir le savoir ou la bonté pour « positifs » au sens de Gödel. Benzmüller laisse ouverte la question de savoir si sa version rend l'argument plus ou moins convaincant. Ce n'est donc pas une preuve pour qui n'accorde pas les axiomes.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Les axiomes de Gödel n'offrent pas de moyen indépendant de reconnaître les propriétés positives, ce qui paraît fatal à ces arguments.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Selon la SEP, à moins qu'on dispose d'un moyen indépendant et sans pétition de principe de reconnaître les propriétés positives, les arguments de type gödelien semblent perdus ; les axiomes n'en disent pas le contenu, mais l'article examine ensuite des propositions (dont les cinq discutées par Pruss). La conclusion est conditionnelle.",
+    "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+   },
+   {
+    "fait": "Une version simplifiée de l'argument est valide dans les logiques modales de base K ou KT, sans effondrement modal et sans les prédicats d'essence et d'existence nécessaire ; l'auteur laisse ouverte sa force de persuasion.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La variante simplifiée est valide dès les logiques K ou KT, sans effondrement modal et sans les prédicats d'essence et d'existence nécessaire ; l'auteur laisse à la philosophie et à la théologie la question de son pouvoir de persuasion.",
+    "url": "https://arxiv.org/abs/2202.06264"
+   }
+  ],
+  "sources": [
+   "S-024",
+   "S-3182"
+  ]
+ },
+ {
+  "id": "P-007",
+  "resume": "La formule « de loin le plus probable » disparaît. L'attaque montre qu'elle repose sur un compte qui interdirait toute science ; la défense compare des explications sans chiffre.",
+  "argument": "Des corps sans intelligence se comportent partout de la même façon, et cela depuis des milliards d'années. Pourquoi y a-t-il des régularités, et non un désordre ? Les poser comme un fait premier n'en donne aucune raison. Une volonté qui a des buts en donne une : presque tout but, comme faire exister des êtres capables d'apprendre et de choisir, contient déjà de la régularité. Une intelligence explique donc mieux qu'il y ait des lois que l'absence de toute explication.",
+  "neuf": "Du côté de l'attaque, un pas de logique : le poids égal donné à tous les mondes, qui rend l'ordre étonnant, empêche aussi d'apprendre du passé. Du côté de la défense : la régularité fait partie du contenu de presque tout but, elle n'est pas un outil.",
+  "reponse": "On ne peut pas dire que l'ordre était improbable sans dire selon quel compte. Donnez le même poids à chaque histoire possible du monde : l'ordre paraît incroyable, mais mille levers de soleil ne rendent plus le suivant plus probable, et l'on ne peut rien apprendre du passé. Donnez plus de poids aux mondes réguliers : la science redevient possible, mais l'ordre cesse d'être surprenant. Reste la question : pourquoi des lois ? Répondre « une volonté » déplace le fait premier. Un esprit qui a des buts stables, qui prévoit et qui réussit toujours est déjà une régularité, et personne ne l'explique. L'incroyant peut s'arrêter aux lois, que l'on observe, plutôt qu'à un esprit que l'on n'observe pas.",
+  "replique": "Le défenseur abandonne le compte des mondes possibles et compare des explications. Il faut bien s'arrêter quelque part, mais tous les points d'arrêt ne se valent pas. Des lois premières ne donnent de raison à rien. Une volonté en donne une, par ce qu'elle cherche : un être qui apprend, qui prévoit et qui répond de ses actes ne peut pas vivre là où rien ne se répète. La régularité n'est donc pas un outil dont un tout-puissant aurait besoin, elle fait partie du but. Les autres explications ont aussi leurs trous : dire que les choses ont telles « dispositions » rend mal compte de lois qui portent sur un trajet entier, comme le principe de moindre action. Que l'esprit soit lui-même un fait premier, il faut l'accorder. L'indice reste modeste.",
+  "attaque": "Le poids égal donné à tous les mondes, qui rend l'ordre « de loin » improbable, est aussi un poids qui empêche d'apprendre quoi que ce soit de l'expérience. (type : logique, force : forte)",
+  "defense": "La nature suit partout des régularités stables, que la science décrit par des lois générales. Les théories rivales des lois les constatent, les posent au départ ou les expliquent mal. Une intelligence, elle, a une raison d'en vouloir : presque tous les buts d'un esprit, comme faire exister des êtres qui apprennent et choisissent, contiennent déjà de la régularité. L'ordre du monde est donc un indice en faveur d'une intelligence.",
+  "limite": "Aucune probabilité chiffrée ne peut être défendue, et l'on peut toujours tenir la régularité pour un fait premier : les auteurs de l'argument admettent que leur réponse sur ce point s'appuie sur un principe contesté. L'argument n'indique ni un Dieu bon, ni un Dieu unique. La cinquième voie de Thomas d'Aquin est un autre raisonnement.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Pour permettre d'apprendre de l'expérience, la mesure de Carnap donne plus de poids aux mondes homogènes qu'aux mondes hétérogènes, au lieu d'un poids égal à chaque description.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "La mesure m* de Carnap donne le même poids à chaque description de structure, donc plus de poids aux descriptions d'état homogènes, ce qui permet d'apprendre de l'expérience.",
+    "url": "https://plato.stanford.edu/entries/probability-interpret/"
+   },
+   {
+    "fait": "Selon la SEP, on voit mal comment des dispositions, qui agissent localement et à chaque instant, fonderaient des principes de moindre action, qui sélectionnent un trajet entier.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La SEP, dans son exposé des critiques de Hildebrand et Metcalf contre les théories des lois, juge peu clair comment des dispositions, locales et instantanées, fonderaient des principes de moindre action qui sélectionnent un trajet entier.",
+    "url": "https://plato.stanford.edu/entries/teleological-arguments/"
+   },
+   {
+    "fait": "Hildebrand et Metcalf soutiennent que la grande majorité des buts d'ordre supérieur qu'un esprit pourrait avoir demandent des régularités.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Hildebrand et Metcalf soutiennent que la grande majorité des buts d'ordre supérieur qu'un esprit pourrait avoir exigent des régularités.",
+    "url": "https://plato.stanford.edu/entries/teleological-arguments/"
+   }
+  ],
+  "sources": [
+   "S-3183",
+   "S-354"
+  ]
+ },
+ {
+  "id": "P-011",
+  "resume": "L'attaque vise la prémisse cachée, « un devoir est une exigence adressée par quelqu'un », avec le cas de l'incroyant de bonne foi. La défense répond par la version d'Adams, où l'ordre et le devoir sont une seule chose.",
+  "argument": "Certains actes sont mal quoi qu'en pensent les gens, comme torturer un enfant pour s'amuser. Un devoir de ce type nous est adressé, il s'impose à tous, et le violer nous rend coupables. Nos autres obligations naissent de liens entre personnes, mais une société peut se tromper ou être mauvaise. Un Dieu bon, en lien avec tous, aurait l'autorité qui manque aux sociétés. Être moralement obligé, ce serait alors être appelé par lui, sans qu'il faille un devoir plus ancien de lui obéir. Un Dieu bon est donc la meilleure explication de l'existence de vrais devoirs.",
+  "neuf": "Le problème des incroyants de bonne foi (Morriston, 2009), et la réponse publiée : on peut connaître un ordre de Dieu sans savoir qu'il vient de lui (Evans, encyclopédie de Stanford).",
+  "reponse": "L'argument dit qu'être obligé, c'est être appelé par Dieu. Pensons à quelqu'un qui, de bonne foi, ne croit pas en Dieu et n'a jamais reconnu d'ordre venant de lui. A-t-il le devoir de ne pas torturer ? Oui, et il le sait. Mais comment un appel l'oblige-t-il, s'il ne sait pas qu'on l'appelle ? Si l'on répond que sa conscience suffit, le devoir fonctionne sans être reçu comme l'exigence d'une personne, et la ressemblance qui portait l'argument s'affaiblit. Le philosophe Wes Morriston oppose ce problème à la théorie de Robert Adams. On peut aussi poser des devoirs sans auteur, comme on pose des vérités de mathématiques. C'est peut-être étrange, mais la bonté de Dieu, elle non plus, n'a pas d'auteur.",
+  "replique": "On peut recevoir un ordre sans savoir de qui il vient. L'encyclopédie de Stanford le dit ainsi : une personne peut connaître les lois de Dieu sans se rendre compte que ce sont les siennes. L'incroyant de bonne foi est donc bien appelé, par sa conscience, même s'il en ignore l'auteur. Pour Adams, être obligé et être commandé par un Dieu bon sont une seule et même chose, comme l'eau et H2O : on buvait de l'eau avant de connaître sa formule. Des devoirs sans auteur restent possibles, et l'athée peut les poser sans se contredire. Mais il doit alors admettre des exigences que personne n'adresse à personne, et qui nous rendent coupables envers personne. Chacun choisit ici ce qu'il trouve le moins étrange ; l'argument n'est qu'une comparaison.",
+  "attaque": "Si un devoir est une exigence adressée par Dieu, ceux qui n'ont jamais reconnu cet ordre semblent sans devoirs, alors que l'argument affirme que le devoir s'impose à tous. (type : logique, force : forte)",
+  "defense": "Il y a de vrais devoirs, valables quoi qu'en pensent les gens. Un devoir n'est pas seulement une bonne raison d'agir : il nous est réclamé, et le violer nous rend coupables envers quelqu'un. Les devoirs que nous connaissons le mieux naissent de liens entre personnes. Mais une société peut être mauvaise. Seul un être bon, en lien avec tous, aurait une autorité valable sur tous. Un Dieu bon explique donc bien ces devoirs.",
+  "limite": "Tout repose sur la prémisse qu'un devoir est une exigence adressée par quelqu'un. L'athée réaliste peut la refuser sans se contredire, et la théorie du commandement divin reste minoritaire chez les philosophes. Reste aussi la question de ceux qui ignorent tout commandement de Dieu. Le titre « Sans Dieu, pas de devoirs » dit plus que l'argument. Kant ne doit pas être cité comme défenseur de cette version.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Wes Morriston soutient que les incroyants ont des obligations et en ont conscience, sans « entendre » d'ordres divins, et qu'Adams n'en rend pas bien compte.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Morriston : les incroyants ont des obligations morales et en ont souvent conscience, mais on voit mal comment dire qu'ils « entendent » des ordres divins ; selon lui Adams n'en rend pas compte de façon satisfaisante.",
+    "url": "https://secularfrontier.infidels.org/2012/09/wes-morristons-the-moral-obligations-of-reasonable-non-believers-a-special-problem-for-divine-command-metaethics/"
+   },
+   {
+    "fait": "La version normative pose un devoir d'obéir à Dieu ; la version métaéthique n'affirme l'existence d'aucun état normatif de départ.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La version normative affirme qu'un état normatif existe (l'obligation d'obéir à Dieu), d'où découlent les autres ; la version métaéthique, elle, n'affirme l'existence d'aucun état normatif.",
+    "url": "https://plato.stanford.edu/entries/voluntarism-theological/"
+   },
+   {
+    "fait": "Pour Adams, les obligations morales sont en fait identiques aux commandements de Dieu, et les obligations en général sont constituées par des exigences sociales.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Pour Adams, toute obligation est constituée par des exigences sociales ; les obligations morales sont en fait identiques aux commandements de Dieu (thèse ontologique, non sur le sens des mots).",
+    "url": "https://plato.stanford.edu/entries/moral-arguments-god/"
+   }
+  ],
+  "sources": [
+   "S-3184",
+   "S-318",
+   "S-573"
+  ]
+ }
+]

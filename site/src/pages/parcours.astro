@@ -6,6 +6,8 @@ import Echelle from '../components/Echelle.astro';
 import Riche from '../components/Riche.astro';
 import { camps, parcours as t, typo, verdicts } from '../lib/textes/fr.pages';
 import { listerArguments, passages, trouverArgument } from '../lib/contenu';
+import { bref } from '../lib/dictionnaires';
+import { version } from '../lib/langues';
 import type { Argument } from '../lib/types';
 
 const tous = listerArguments();
@@ -14,6 +16,8 @@ const choisir = (ids: string[], v: string, camp: string) =>
   ids.map((id) => trouverArgument(id)).find((a) => a?.verdict === v) ?? tous.find((a) => a.verdict === v && a.camp === camp);
 const ouverts = [choisir(['O-012', 'O-015', 'O-027'], 'ouvert', 'contre'), choisir(['P-010', 'P-018', 'P-007'], 'ouvert', 'pour')].filter((a): a is Argument => !!a);
 const refutes = [choisir(['O-127', 'O-142', 'O-166'], 'refute', 'contre'), choisir(['P-025', 'P-040', 'P-032'], 'refute', 'pour')].filter((a): a is Argument => !!a);
+const enBref = version(Astro.locals).bref;
+const courts = new Map(enBref ? await Promise.all([...ouverts, ...refutes].map(async (a) => [a.id, await bref(a.id)] as const)) : []);
 const litteral = choisir(['O-106', 'O-101', 'O-096'], 'tient', 'contre');
 const genese = passages().find((p) => p.id === 'L-001');
 ---
@@ -42,7 +46,7 @@ const genese = passages().find((p) => p.id === 'L-001');
               <article>
                 <p class="ui camp">{camps[a.camp].phrase}</p>
                 <h3>{typo(a.titre)}</h3>
-                <p><Riche texte={a.courante.argument} /></p>
+                <p><Riche texte={courts.get(a.id)?.a ?? a.courante.argument} /></p>
                 <details>
                   <summary>{t.avis}</summary>
                   <p><Verdict verdict={a.verdict} /></p>
@@ -64,7 +68,7 @@ const genese = passages().find((p) => p.id === 'L-001');
               <article>
                 <p class="ui camp">{camps[a.camp].phrase}</p>
                 <h3>{typo(a.titre)}</h3>
-                <p><Riche texte={a.courante.reponse} /></p>
+                <p><Riche texte={courts.get(a.id)?.r ?? a.courante.reponse} /></p>
                 <p><a href={`/arguments/${a.id}`}>{t.lire}</a></p>
               </article>
             ))
@@ -80,7 +84,7 @@ const genese = passages().find((p) => p.id === 'L-001');
               <p>{t.cible.texte}</p>
               <p class="exemple">
                 <a href={`/arguments/${litteral.id}`}>{typo(litteral.titre)}</a>
-                <span>{typo(`Il vise : ${litteral.cible}.`)}</span>
+                {!enBref && <span>{typo(`Il vise : ${litteral.cible}.`)}</span>}
               </p>
             </div>
             <div class="echelle-cadre"><Echelle /></div>

@@ -3,17 +3,19 @@
 export type Camp = 'contre' | 'pour';
 export type Verdict = 'refute' | 'affaibli' | 'ouvert' | 'tient' | 'litige' | 'attente';
 export type Avancement = 'propose' | 'verification' | 'examen' | 'juge' | 'revoir';
-export interface Avis { juge: 'Claude' | 'Codex' | 'Second Claude'; verdict: Verdict; motif: string; version: 1 | 2; archive?: boolean; alerte?: string }
+export interface Avis { juge: 'Claude' | 'Codex' | 'Second Claude'; verdict: Verdict; motif: string; version: number; archive?: boolean; alerte?: string }
 export interface Source { id: string; reference: string; url: string | null; statut: 'verifie' | 'a_verifier' | (string & {}); controle: string }
-export interface Version { numero: 1 | 2; argument: string; reponse: string; replique: string; verdict: Verdict; avis: Avis[] }
+export interface Version { numero: number; cible?: string; argument: string; reponse: string; replique: string; verdict: Verdict; avis: Avis[] }
 export interface Controle { fait: string; constat: string; url?: string }
-export interface Tentative { lot: string; attaque: string; defense: string; resume: string; controles: Controle[]; change: boolean; avant: Verdict; apres: Verdict | null; fragile: boolean }
+export interface Tentative { lot: string; attaque: string; defense: string; resume: string; controles: Controle[]; change: boolean; avant: Verdict; apres: Verdict | null; fragile: boolean; neuf?: string }
+/** « Ce qui décide » pour un argument ouvert (data/revisions/cartes.json). */
+export interface Carte { premisses: string[]; decisive: string; croyant: string; incroyant: string; plus: string; moins: string }
 export interface Entendu { id: string; video: string; titre: string; minute: string; url: string }
 export interface Argument {
   id: string; camp: Camp; titre: string; defenseur: string; cible: string; domaine: string; domaineCode: string;
   natures: string[]; traditions: string[]; verdict: Verdict; avancement: Avancement;
   courante: Version; versions: Version[]; tentatives: Tentative[]; changerait: string; sources: Source[];
-  entendu: Entendu[]; passages: string[]; affirmations: string[]; voisins: string[];
+  entendu: Entendu[]; passages: string[]; affirmations: string[]; voisins: string[]; carte?: Carte; rectificatifs?: { date: string; texte: string }[];
 }
 
 export interface Passage {
@@ -89,11 +91,12 @@ export interface Statistiques {
   natures: { code: string; total: number; verdicts: Compte }[];
   avancement: Record<Avancement, number>;
   juges: { total: number; accord: number; unCran: number; desaccord: number };
-  tentatives: { total: number; jugees: number; changees: number; inchangees: number; fragile: boolean; stabilite: { claude: number | null; codex: number | null }; temoins: { claude: number; codex: number } };
+  tentatives: { total: number; essais: number; jugees: number; changees: number; inchangees: number; fragile: boolean; stabilite: { claude: number | null; codex: number | null }; temoins: { claude: number; codex: number } };
   sources: { total: number; verifiees: number; aVerifier: number };
   corpus: { textes: number; passages: number; affirmations: number; videos: number; argumentsEntendus: number; debat: number; questions: number };
 }
-export interface Changement { date: string; texte: string; id?: string }
+/** quoi et titre : les deux parties de texte, quand le changement touche un argument. avant, apres : ses verdicts. */
+export interface Changement { date: string; texte: string; id?: string; quoi?: string; titre?: string; avant?: Verdict; apres?: Verdict }
 export interface Filtres { camp?: Camp; verdict?: Verdict; tradition?: string; nature?: string; domaine?: string; avancement?: Avancement; tri?: 'pertinence' | 'numero' | 'titre' }
 
 /** Test de neutralité des juges (data/miroir/resultats.json). */

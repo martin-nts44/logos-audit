@@ -4,12 +4,18 @@ import '../../styles/fiche.css';
 import Base from '../../layouts/Base.astro';
 import Verdict from '../../components/Verdict.astro';
 import Riche from '../../components/Riche.astro';
+import Tableau from '../../components/Tableau.astro';
+import { tableauxPour } from '../../lib/au-fil';
+import EnBref from '../../components/EnBref.astro';
+import Detail from '../../components/Detail.astro';
 import Sources from '../../components/Sources.astro';
 import LigneArgument from '../../components/LigneArgument.astro';
 import { camps, dateLongue, fiche as t, juges, typo, verdicts } from '../../lib/textes/fr.pages';
 import { affirmations, passages, trouverArgument } from '../../lib/contenu';
 import Suivre from '../../lib/pages/Suivre.astro';
 import { vitrine } from '../../lib/vitrine';
+import { bref } from '../../lib/dictionnaires';
+import { version } from '../../lib/langues';
 import { langueDe, lienSur } from '../../components/outils';
 
 const a = trouverArgument(Astro.params.id ?? '');
@@ -18,6 +24,10 @@ if (!a) return Astro.rewrite('/404');
 if (Astro.params.id !== a.id) return Astro.redirect(`/arguments/${a.id}`, 301);
 
 const v = a.courante;
+/** Texte simple : version simple, ou autre langue. */
+const enBref = version(Astro.locals).bref;
+const court = enBref ? await bref(a.id) : undefined;
+const tableaux = tableauxPour(a.id, a.traditions, 3, a.domaineCode);
 const enVigueur = v.avis.filter((x) => !x.archive);
 const anciens = v.avis.filter((x) => x.archive);
 const lesPassages = passages().filter((p) => a.passages.includes(p.id));
@@ -31,7 +41,7 @@ const citation = typo(
 const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
 ---
 
-<Base titre={typo(a.titre)} description={`${camps[a.camp].phrase}. Verdict : ${verdicts[a.verdict].nom.toLowerCase()}. ${a.cible}.`} actif="/arguments">
+<Base titre={typo(a.titre)} description={court?.a ?? `${camps[a.camp].phrase}. Verdict : ${verdicts[a.verdict].nom.toLowerCase()}. ${a.cible}.`} actif="/arguments">
   <article class="page fiche">
     <nav class="fil" aria-label="Fil d'Ariane">
       <ol>
@@ -49,13 +59,15 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
       <p class="ui fiche-meta">
         <span>{camps[a.camp].phrase}</span>
         <span class="chiffres">{a.id}</span>
-        {v.numero > 1 && <a href="#histoire">Texte revu, version {v.numero}</a>}
+        {v.numero > 1 && !enBref && <a href="#histoire">Texte revu, version {v.numero}</a>}
       </p>
       <p class="petit fiche-avis-tete">{t.avis}</p>
     </header>
 
     <hr class="ecart" />
 
+    {enBref && <EnBref id={a.id} genre="argument" secours={{ a: v.argument, r: v.reponse, q: v.replique }} tableaux={tableaux} />}
+    <Detail>
     <div class="fiche-corps">
       <section class="rubrique">
         <h2>{t.vise}</h2>
@@ -70,6 +82,8 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
         </div>
       </section>
 
+      {!enBref && <Tableau t={tableaux[0]} />}
+
       <section class="rubrique">
         <h2>{t.reponse}</h2>
         <div class="fiche-texte">{paragraphes(v.reponse).map((p) => <p><Riche texte={p} sauf={a.id} /></p>)}</div>
@@ -79,6 +93,8 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
         <h2>{t.replique}</h2>
         <div class="fiche-texte">{paragraphes(v.replique).map((p) => <p><Riche texte={p} sauf={a.id} /></p>)}</div>
       </section>
+
+      {!enBref && <Tableau t={tableaux[1]} inverse />}
 
       <section class="rubrique" id="juges">
         <h2>{t.juges}</h2>
@@ -108,6 +124,35 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
           <p class="petit">{t.jugesNote} <a href="/methode#juges">Comment ils jugent</a></p>
         </div>
       </section>
+
+      {
+        a.rectificatifs && (
+          <section class="rubrique" id="rectificatif">
+            <h2>{t.rectificatif}</h2>
+            <div class="fiche-texte">
+              <p class="petit">{t.rectificatifNote}</p>
+              {a.rectificatifs.map((r) => <p><Riche texte={r.texte} sauf={a.id} /></p>)}
+            </div>
+          </section>
+        )
+      }
+
+      {
+        a.carte && (
+          <section class="rubrique" id="decide">
+            <h2>{t.decide}</h2>
+            <div class="fiche-texte">
+              <p><Riche texte={a.carte.decisive} sauf={a.id} /></p>
+              {(['croyant', 'incroyant', 'plus', 'moins'] as const).map((k) => (
+                <>
+                  <h3>{t[k]}</h3>
+                  <p><Riche texte={a.carte![k]} sauf={a.id} /></p>
+                </>
+              ))}
+            </div>
+          </section>
+        )
+      }
 
       <section class="rubrique">
         <h2>{t.changerait}</h2>
@@ -159,6 +204,8 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
           </section>
         )
       }
+
+      {!enBref && <Tableau t={tableaux[2]} />}
 
       <section class="rubrique" id="sources">
         <h2>{t.sources}</h2>
@@ -215,6 +262,12 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
                 </summary>
                 <div class="depli-corps">
                   {x.resume && <p><Riche texte={x.resume} sauf={a.id} /></p>}
+                  {x.neuf && (
+                    <>
+                      <h3>{t.neuf}</h3>
+                      <p><Riche texte={x.neuf} sauf={a.id} /></p>
+                    </>
+                  )}
                   <h3>L’attaque</h3>
                   <p><Riche texte={x.attaque} sauf={a.id} /></p>
                   <h3>La défense</h3>
@@ -253,6 +306,12 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
                     </span>
                   </summary>
                   <div class="depli-corps">
+                    {x.cible && x.cible !== a.cible && (
+                      <>
+                        <h3>{t.vise}</h3>
+                        <p><Riche texte={x.cible} sauf={a.id} /></p>
+                      </>
+                    )}
                     <h3>{t.argument}</h3>
                     <p><Riche texte={x.argument} sauf={a.id} /></p>
                     <h3>{t.reponse}</h3>
@@ -291,6 +350,10 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
         </div>
       </section>
 
+    </div>
+    </Detail>
+
+    <div class="fiche-corps">
       <section class="rubrique pas-imprimer" id="outils">
         <h2>{t.outils}</h2>
         <div class="pile">
@@ -308,11 +371,15 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
           </div>
           <p class="petit" role="status" id="etat-actions"></p>
 
-          <h3>{t.citer}</h3>
-          <p class="citation" id="citation">{citation}<br />{adresse}</p>
-          <p class="si-js"><button class="bouton bouton--second" type="button" data-copier="citation">{t.copier}</button></p>
+          {!enBref && (
+            <>
+              <h3>{t.citer}</h3>
+              <p class="citation" id="citation">{citation}<br />{adresse}</p>
+              <p class="si-js"><button class="bouton bouton--second" type="button" data-copier="citation">{t.copier}</button></p>
+            </>
+          )}
 
-          {!vitrine() && <Suivre argument={a.id} />}
+          {!vitrine() && !enBref && <Suivre argument={a.id} />}
         </div>
       </section>
     </div>

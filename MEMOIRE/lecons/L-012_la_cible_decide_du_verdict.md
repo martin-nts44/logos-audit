@@ -5,8 +5,8 @@ etat: prouve
 portee: projet
 etiquettes: jugement, verdict, cible, tableau
 date: 2026-12-28
-servi: 1
-servi_le: 2026-12-29
+servi: 2
+servi_le: 2026-12-31
 ---
 
 **Ce qui s'est passé.** Une objection contre une lecture littérale « tient » facilement ; la même contre Dieu en général est affaiblie. « 47 contre 0 » n’est donc pas un score.

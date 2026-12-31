@@ -4,8 +4,11 @@ import Diptyque from '../../components/Diptyque.astro';
 import SchemaSources from '../../components/SchemaSources.astro';
 import { origines as t, pluriel, typo } from '../../lib/textes/fr.pages';
 import { affirmations } from '../../lib/contenu';
+import { bref } from '../../lib/dictionnaires';
+import { version } from '../../lib/langues';
 
-const liste = affirmations();
+const enBref = version(Astro.locals).bref;
+const liste = await Promise.all(affirmations().map(async (f) => ({ ...f, court: enBref ? await bref(f.id) : undefined })));
 const ind = (n: number) => (n === 0 ? 'aucune ne compte comme origine indépendante pour cette phrase précise' : `dont ${pluriel(n, 'indépendante')}`);
 ---
 
@@ -31,7 +34,7 @@ const ind = (n: number) => (n === 0 ? 'aucune ne compte comme origine indépenda
             <h2>
               <a href={`/origines/${f.id}`}>{typo(f.affirmation)}</a>
             </h2>
-            <p class="resume">{typo(f.etabli.length > 190 ? `${f.etabli.slice(0, 190).replace(/\s\S*$/, '')} …` : f.etabli)}</p>
+            <p class="resume">{f.court?.a ?? typo(f.etabli.length > 190 ? `${f.etabli.slice(0, 190).replace(/\s\S*$/, '')} …` : f.etabli)}</p>
             <div class="compte">
               <SchemaSources chaine={f.chaine} mini />
               <p class="petit">

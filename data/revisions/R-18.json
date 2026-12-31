@@ -1,0 +1,397 @@
+[
+ {
+  "id": "O-200",
+  "resume": "Le meilleur parallèle n'est pas chez Hammurabi mais dans un autre recueil, celui d'Eshnunna. La copie d'un seul code tombe ; l'héritage d'un droit humain en sort plus net.",
+  "argument": "Le code de Hammurabi, roi de Babylone, est gravé vers 1750 avant notre ère, bien avant tout texte biblique. Le Code de l’Alliance (Exode 20 à 23) lui ressemble : même forme « si un homme… », œil pour œil, des règles sur le bœuf qui tue une personne. Un autre recueil de Mésopotamie, celui d’Eshnunna (loi 53), a un cas presque jumeau d’Exode 21, 35 : quand un bœuf en tue un autre, les propriétaires partagent le prix du vivant et le bœuf mort. David Wright soutient que le texte hébreu dépend directement du code de Hammurabi ; d’autres parlent d’une tradition commune. Dans les deux cas, la loi dite reçue de Dieu au Sinaï est une réécriture d’un droit humain.",
+  "neuf": "La loi 53 d'Eshnunna, vrai jumeau d'Exode 21,35. Le code de Hammurabi ne parle que du bœuf qui tue un homme.",
+  "reponse": "Le bœuf qui encorne est présenté comme la preuve de la copie. Il montre plutôt autre chose. Le code de Hammurabi parle du bœuf qui tue un homme. Il ne dit rien du bœuf qui tue un autre bœuf. Or l'Exode règle ce cas (21,35) : on vend le bœuf vivant, on partage le prix, et on partage aussi la bête morte. Cette solution se trouve presque mot pour mot dans les lois d'Eshnunna, un autre recueil de Mésopotamie. Le texte hébreu ne sort donc pas du seul code de Hammurabi. Il puise dans un droit plus large, connu par plusieurs recueils. Cela réfute « copiée sur Hammurabi ». Un point plus modeste reste vrai : le contenu de ces lois a des précédents humains. Mais un croyant peut admettre que Dieu ait inspiré un peuple à travers le droit de son temps.",
+  "replique": "La meilleure preuve n’est pas chez Hammurabi, mais à Eshnunna. Les deux textes traitent le même cas et partagent la perte de la même façon, le vivant et le mort. Dire « tradition commune » ne sauve pas la cible : une tradition juridique commune est justement une source humaine. Que le rédacteur ait eu sous les yeux un code, plusieurs codes ou un usage appris à l’école des scribes change le chemin, pas le résultat. Un croyant peut encore dire que Dieu a repris ce droit et l’a corrigé. Il ne peut plus dire que cette loi a été dictée sans rien devoir aux hommes, et c’est cela que l’argument vise.",
+  "attaque": "Le titre et la conclusion disent « copiée sur Hammurabi », mais le parallèle le plus étroit de la loi du bœuf n'est pas chez Hammurabi : il est dans les lois d'Eshnunna, un autre recueil mésopotamien. (type : logique, force : forte)",
+  "defense": "Le Code de l’Alliance reprend des lois humaines plus anciennes : même forme, œil pour œil, et surtout le bœuf. Pour un bœuf qui en tue un autre, Exode 21, 35 donne la même solution que la loi 53 d’Eshnunna, une autre ville de Mésopotamie : on partage le prix du bœuf vivant et le bœuf mort. Une solution aussi particulière ne se retrouve pas par hasard. La loi dite reçue au Sinaï réécrit donc un droit humain déjà en usage.",
+  "limite": "La copie directe du seul code de Hammurabi, annoncée par le titre, reste une thèse discutée. L’argument atteint l’absence de source humaine, pas l’inspiration en général.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Hammurabi 250 à 252 ne traite que du bœuf qui tue une personne ; le code ne contient pas de règle sur un bœuf qui en tue un autre",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Aucun paragraphe conservé du code de Hammurabi ne règle le cas d’un bœuf qui en tue un autre ; les § 250 à 252 traitent du bœuf qui tue une personne. Réserve : la traduction King (Yale) rend mal le § 250 (un homme qui « pousse » le bœuf et le tue) ; il s’agit d’un bœuf qui encorne un homme à mort dans la rue.",
+    "url": "https://avalon.law.yale.edu/ancient/hamcode.asp"
+   },
+   {
+    "fait": "Eshnunna 53 donne la même solution qu'Exode 21,35",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Eshnunna § 53 : les deux propriétaires se partagent le prix du bœuf vivant et la chair du bœuf mort. Exode 21,35 donne le même partage, en ajoutant que l’on vend le bœuf vivant. (Citer l’édition savante plutôt que le document de cours.)",
+    "url": "https://pressto.amu.edu.pl/index.php/cph/article/download/36385/32606/82907"
+   },
+   {
+    "fait": "La loi 53 d’Eshnunna et Exode 21, 35 donnent la même solution pour un bœuf qui en tue un autre : partager le prix du vivant et le mort.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La loi 53 d’Eshnunna et Exode 21,35 donnent la même solution pour un bœuf qui en tue un autre : on partage la valeur du vivant et celle (la chair) du mort.",
+    "url": "https://www.etzion.org.il/en/halakha/studies-halakha/philosophy-halakha/torah-and-ancient-near-eastern-law-2"
+   }
+  ],
+  "sources": [
+   "S-3303",
+   "S-3304",
+   "S-3305"
+  ]
+ },
+ {
+  "id": "P-086",
+  "resume": "Le hasard, oublié par la première version, est maintenant traité des deux côtés. Il reste un choix à faire entre une volonté et un fait sans raison.",
+  "argument": "Le monde aurait pu être un peu plus grand ou un peu plus petit, ou avoir une autre forme. Rien dans ces possibilités n’en désigne une plutôt qu’une autre. Une cause aveugle, qui agit par nécessité et toujours de la même façon, n’a pas de quoi trancher entre des cas semblables. Dire « le hasard » n’est pas nommer une cause : c’est renoncer à en donner une. Une volonté, elle, peut trancher : un homme affamé devant deux dattes identiques n’attend pas la mort, il en prend une. Le propre de la volonté est de distinguer une chose de sa semblable. Si le monde a une cause qui rend compte de ses traits, c’est donc un être qui choisit. Maïmonide, qui critique les autres preuves de ces théologiens, juge celle-ci la meilleure.",
+  "neuf": "L'objection du hasard est déjà dans le livre d'al-Ghazali, dans la bouche des philosophes, avec sa réponse : distinguer une chose de sa semblable est le propre de la volonté.",
+  "reponse": "L'argument écarte une cause aveugle qui agit toujours de la même façon. Il en déduit une volonté. Il manque un troisième candidat : un événement sans raison qui le fixe d'avance, autrement dit le hasard. L'objection n'est pas moderne. Al-Ghazali la cite lui-même dans la bouche des philosophes : si l'on admet que Dieu tranche sans raison entre deux moments semblables, pourquoi ne pas dire que le monde a pris sa forme par hasard ? Pour eux, cette conséquence était absurde ; elle ne l'est pas pour tout le monde. Il répond que la volonté est, par définition, ce qui distingue deux choses semblables. Mais nommer cette faculté ne prouve pas que la volonté soit seule à l'avoir. Les dattes montrent qu'une volonté peut trancher. Elles ne montrent pas que le hasard ne le peut pas.",
+  "replique": "L’argument vise d’abord des adversaires qui refusent le hasard, et Al-Ghazali le retourne contre eux : votre monde aussi a telle forme parmi d’autres possibles. La question du choix leur est donc posée. Reste celui qui accepte le hasard. Il a bien un résultat, mais il ne nomme pas une cause qui tranche : hasard est ici le nom de l’absence de raison. Il sort donc de l’argument, en payant ce prix : un trait du monde sans aucune raison. L’argument ne montre pas que ce prix est trop élevé. Il montre qu’une cause qui agit toujours de la même façon ne suffit pas, et qu’il faut prendre parti entre un choix et un fait sans raison.",
+  "attaque": "L'argument suppose qu'il n'y a que deux candidats, une cause qui agit toujours de la même façon et une volonté. Il oublie le hasard, que l'objection rapportée par al-Ghazali lui-même met pourtant en avant. (type : logique, force : forte)",
+  "defense": "Le monde aurait pu avoir une autre taille ou une autre forme, sans qu’aucune ne s’impose. Il faut donc que quelque chose ait tranché. Une cause qui agit par nécessité et de façon égale envers tous les cas ne peut pas trancher entre eux. Si l’on refuse aussi le pur hasard, qui n’explique rien, il reste une cause dont le propre est de choisir : une volonté.",
+  "limite": "L’argument ne réfute pas celui qui accepte un hasard de base ou un fait sans raison. Il ne montre pas non plus qu’une volonté sans motif explique mieux.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Al-Ghazali rapporte l'objection du hasard : la forme du monde pourrait être arrivée par hasard, comme le choix sans raison attribué à la volonté divine",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Al-Ghazali rapporte un argument des philosophes, par l’absurde : si la volonté éternelle pouvait distinguer deux possibles par hasard, on pourrait aussi bien dire que les formes du monde sont arrivées par hasard, ce que l’argument tient pour une absurdité extrême.",
+    "url": "http://www.muslimphilosophy.com/ir/tt/tt-ch1.htm"
+   },
+   {
+    "fait": "Sa réponse consiste à attribuer cette faculté à la volonté, par contraste avec la puissance",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Al-Ghazali répond que la volonté est une qualité dont la nature est de distinguer une chose d’une autre semblable ; la puissance, égale envers les contraires, ne le peut pas.",
+    "url": "http://www.muslimphilosophy.com/ir/tt/tt-ch1.htm"
+   },
+   {
+    "fait": "Al-Ghazali étend lui-même la question à toute cause, y compris naturelle.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Al-Ghazali étend lui-même la question à toute cause, y compris naturelle.",
+    "url": "http://www.muslimphilosophy.com/ir/tt/tt-all.htm"
+   },
+   {
+    "fait": "Dans ce débat, les philosophes visés tiennent le hasard pour exclu : ils s’en servent comme conséquence inacceptable.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Dans le résumé qu’Averroès fait de leur argument, les philosophes tiennent le hasard pour exclu et s’en servent comme conséquence inacceptable, en raisonnant sur une prémisse concédée pour la discussion.",
+    "url": "http://www.muslimphilosophy.com/ir/tt/tt-all.htm"
+   }
+  ],
+  "sources": [
+   "S-3306",
+   "S-3307"
+  ]
+ },
+ {
+  "id": "O-206",
+  "resume": "Les chiffres sont refaits avec une meilleure comparaison. Ils réfutent « sans Dieu, on devient criminel », mais ne montrent pas que l'incroyance protège.",
+  "argument": "Aux États-Unis, les athées déclarés ne sont qu’environ 0,1 % des détenus fédéraux, bien moins que dans la population. Le mot « athée » est étroit, mais une catégorie large donne le même sens : en Angleterre et au pays de Galles, 31,0 % des détenus se disent sans religion en 2024, contre environ 40 % des hommes et des garçons au recensement de 2021. Si la foi retenait du crime, on attendrait l’inverse. On en conclut que la religion ne rend pas meilleur, et que ne pas croire protège plutôt du crime.",
+  "neuf": "Une comparaison plus juste (sans-religion en prison et chez les hommes, Angleterre et pays de Galles) et une synthèse de 60 études sur la religion et la délinquance (Baier et Wright, 2001).",
+  "reponse": "L'argument passe d'un pourcentage de détenus à une cause. Or la religion est relevée en prison, donc après les faits, et rien ne tient compte de la pauvreté ou des études. Mieux vaut étudier directement le lien entre la religion et les délits. Baier et Wright ont réuni 60 études sur ce lien en 2001. Leur résultat va dans l'autre sens : croyances et pratiques religieuses ont un effet modéré de dissuasion. Ces études varient beaucoup selon leur méthode, et elles ne prouvent pas qu'un athée est moins honnête. Mais « ne pas croire protège du crime » n'a pas pour lui les chiffres des prisons, et il a contre lui cette synthèse. Il reste un point juste : rien ici ne montre que les athées remplissent les prisons.",
+  "replique": "La bonne comparaison rend le fait plus net, pas plus faible. Les détenus sont surtout des hommes jeunes ou d’âge moyen, or les sans-religion sont plus nombreux chez les hommes et plus jeunes que la moyenne : 32 ans d’âge médian, contre 40. À partir des chiffres du recensement, on trouve environ 40 % de sans-religion chez les hommes et les garçons. L’écart avec la prison passe donc de 6 à 9 points. Les conversions en prison peuvent en expliquer une part, mais il faudrait les compter. La synthèse de 2001 trouve un effet modéré, qui change beaucoup selon la méthode : elle ne règle pas la question à elle seule. Le chiffre des prisons suffit contre la phrase « sans Dieu, on devient criminel ». Il ne prouve pas que l’incroyance protège, car ni la pauvreté ni les études ne sont prises en compte.",
+  "attaque": "Un taux de croyants en prison ne mesure pas l'effet de la croyance sur le crime ; et les études qui essaient de le mesurer trouvent plutôt l'effet contraire à la conclusion. (type : logique, force : decisive)",
+  "defense": "Si la foi retenait fortement du crime et si son absence y menait, les sans-religion devraient être trop nombreux en prison. C’est le contraire. En Angleterre et au pays de Galles, ils sont 31,0 % des détenus, contre 37,2 % de la population et environ 40 % des hommes. Or les détenus sont surtout des hommes. Même avec une catégorie large, l’incroyance est donc moins présente en prison que dehors.",
+  "limite": "La conclusion causale (« ne pas croire protège du crime ») ne peut pas être sauvée. Une méta-analyse de 60 études (Baier et Wright, 2001) trouve même un effet modérément protecteur de la religion ; je n’ai pas pu ouvrir sa page.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Une méta-analyse de 60 études trouve un effet modéré de dissuasion de la religion sur les comportements criminels, avec de fortes différences de méthode entre études",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Une méta-analyse de 60 études conclut que les croyances et pratiques religieuses ont un effet dissuasif modéré sur la conduite criminelle, et que les résultats varient systématiquement selon la conception et la méthode des études.",
+    "url": "https://api.crossref.org/works/10.1177/0022427801038001001"
+   },
+   {
+    "fait": "11,7 millions des 22,2 millions de sans-religion sont des hommes (52,9 %), et leur âge médian est de 32 ans contre 40. Calcul : 11,7 millions divisés par 29 177 200 hommes recensés (bulletin « Population and household estimates » de l’ONS, ouvert aussi) = 40,1 %. Les enfants sont inclus.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Sur 22,2 millions de sans-religion, 11,7 millions (52,9 %) sont des hommes, soit environ 40 % des 29 177 200 hommes recensés, enfants compris. L’âge médian de 32 ans, contre 40 pour l’ensemble de la population, vaut pour tous les sans-religion et non pour les seuls hommes.",
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/articles/religionbyageandsexenglandandwales/census2021"
+   },
+   {
+    "fait": "Au 31 mars 2024, 31,0 % des détenus d’Angleterre et du pays de Galles se disent sans religion.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Au 31 mars 2024, 31,0 % (27 122) des détenus d’Angleterre et du pays de Galles se disent sans religion.",
+    "url": "https://www.gov.uk/government/statistics/hmpps-offender-equalities-annual-report-2023-to-2024/hmpps-offender-equalities-report-202324"
+   }
+  ],
+  "sources": [
+   "S-3308",
+   "S-5040",
+   "S-5029"
+  ]
+ },
+ {
+  "id": "P-090",
+  "resume": "L'exemple répond maintenant à « mais les parties du cerveau sont reliées ». La critique précise pourquoi des neurones ne sont pas comme des personnes.",
+  "argument": "En ce moment, vous voyez cette page, vous entendez un bruit et vous sentez votre chaise, le tout ensemble, dans une seule expérience. Supposons que votre cerveau se partage le travail : une partie voit, une autre entend. Alors aucune partie n’a l’expérience entière. Si douze personnes connaissent chacune un mot d’une phrase, personne ne connaît la phrase, disait William James. Et si elles se parlent ? Ou bien l’une apprend tous les mots, et c’est elle seule qui connaît la phrase ; ou bien aucune, et il n’y a que des morceaux échangés. Être conscient d’un ensemble ne peut donc pas consister, pour des parties, à être conscientes de morceaux, même reliées. Il faut un sujet unique, qui n’est pas un assemblage de matière. Des esprits de ce genre surprennent moins si la réalité première est elle-même un esprit.",
+  "neuf": "L'image des douze mots de William James, poussée un pas plus loin : que se passe-t-il si les douze personnes se parlent ? Et les études de 2017 et 2020 sur les cerveaux divisés.",
+  "reponse": "L'exemple des douze personnes frappe, mais il est mal choisi. Chacune est déjà une conscience complète. Les parties d'un cerveau ne sont pas des consciences séparées : ce sont des éléments d'un seul système en activité. L'exemple montre donc qu'un groupe de sujets ne fait pas un sujet, même s'ils se parlent. Il ne montre pas qu'un système relié n'en fait pas un. Les patients au cerveau divisé ne tranchent pas non plus. Une étude de 2017 sur deux patients conclut à une perception divisée, mais à une seule conscience. Une revue collective de 2020, signée en partie par les mêmes auteurs, juge les données insuffisantes. La question que pose Hasker est réelle : comment un travail partagé devient-il une seule expérience ? Mais une question sans réponse n'est pas une impossibilité.",
+  "replique": "L’image vient de William James : douze hommes, un mot chacun, et nulle part la conscience de la phrase. On répond que les parties du cerveau, elles, sont reliées. Mais relier, c’est transmettre. Laissez les douze hommes se parler : si l’un d’eux apprend tous les mots, c’est lui qui connaît la phrase ; si aucun ne les apprend tous, personne ne la connaît. La liaison déplace la question sans y répondre. Dire que « le tout » a l’expérience, c’est admettre un sujet de plus que les parties, ce que James appelait un fait totalement nouveau. Le matérialiste peut l’accepter, mais il doit alors dire pourquoi ce tout-là est un sujet, et pas une foule ou un ordinateur.",
+  "attaque": "L'exemple des dix personnes suppose ce qu'il faut prouver : dix sujets déjà complets et sans lien entre eux ne ressemblent pas à des parties reliées d'un même cerveau. (type : logique, force : moyenne)",
+  "defense": "Je vois, j’entends et je sens dans une seule expérience. Si une partie du cerveau voit et une autre entend, aucune n’a le tout. Les relier ne suffit pas : ou bien une partie reçoit tout, et c’est elle le sujet unique ; ou bien aucune ne reçoit tout, et l’on a seulement des morceaux qui communiquent. Un sujet qui a l’expérience entière n’est donc pas un assemblage.",
+  "limite": "Reste possible un fait nouveau du tout, produit par la matière : Hasker lui-même fait naître l’esprit du cerveau. Le pas vers un esprit premier est faible.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Une revue collective de 2020 dit que les données ne permettent pas de décider si la conscience d'un cerveau divisé est une ou double",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Une revue collective de 2020 dit que les données ne permettent pas de décider si la conscience d'un cerveau divisé est une ou double",
+    "url": "https://api.openalex.org/works/doi:10.1007/s11065-020-09439-3"
+   },
+   {
+    "fait": "L’exemple des personnes et des mots vient de William James, qui en conclut que des esprits séparés ne s’additionnent pas.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "William James donne l’exemple de douze hommes recevant chacun un mot d’une phrase et conclut que les esprits privés ne s’agglomèrent pas en un esprit composé ; il rattache cette thèse à une longue tradition et cite Brentano en note.",
+    "url": "https://psychclassics.yorku.ca/James/Principles/prin6.htm"
+   }
+  ],
+  "sources": [
+   "S-3309",
+   "S-3310"
+  ]
+ },
+ {
+  "id": "O-229",
+  "resume": "L'exemple de l'astéroïde est chiffré, et la critique dit clairement ce qui porte tout : un seul cas connu d'intelligence capable de science.",
+  "argument": "L’évolution trie ce qui se présente, mais ce qui se présente dépend aussi d’accidents. Il y a 66 millions d’années, un astéroïde a contribué à faire disparaître les grands dinosaures, et les mammifères se sont ensuite diversifiés. Aucune loi du vivant n’imposait cette chute. Selon un modèle publié en 2017, le même astéroïde n’aurait provoqué une extinction de masse que sur environ 13 % de la surface du globe. En laboratoire, sur 12 populations de bactéries parties du même point, une seule a appris à se nourrir de citrate en présence d’oxygène, après plus de 30 000 générations, et grâce à son histoire propre. D’autres chemins vers l’intelligence sont possibles, mais aucune loi connue ne les rend certains. On ne peut donc pas dire que l’évolution, à elle seule, devait mener à des êtres comme nous.",
+  "neuf": "Une étude de 2017 : le même astéroïde n'aurait causé une extinction de masse que sur environ 13 % du globe. En face, Vermeij (2006) sur les innovations qui reviennent.",
+  "reponse": "L'astéroïde et les bactéries prouvent que l'histoire de la vie aurait pu suivre une autre route. Mais Conway Morris ne dit pas que cette route était forcée. Il dit que beaucoup de routes mènent à une intelligence comme la nôtre. Contre lui, il faut un autre argument : une telle intelligence n'est connue que dans une seule lignée. C'est ce fait qui porte tout, et il faut le lire avec prudence. Un cas unique ne permet pas de calculer une probabilité, ni dans un sens ni dans l'autre. La conclusion exacte est donc plus courte : aucune loi connue ne garantit l'apparition d'êtres comme nous. Dire « elle n'était pas garantie » irait plus loin que les données. Dire « elle était inévitable » aussi.",
+  "replique": "L’argument ne dit pas que l’intelligence était impossible sans l’astéroïde. Il dit qu’aucune loi connue ne la garantissait. À celui qui affirme « forcément » de le montrer. Or les autres chemins proposés, comme un refroidissement du climat ou des oiseaux devenus savants, sont des possibilités. Les répétitions sont réelles, et l’œil ou l’usage d’outils sont revenus plusieurs fois. Mais l’intelligence capable de science n’est connue qu’une fois. On ne peut pas tirer « cela arrive toujours » d’un seul cas. Même Vermeij, qui défend un monde vivant assez prévisible, garde comme dépendants du hasard les conditions de départ, les chemins, les formes et les dates.",
+  "attaque": "Les deux exemples montrent que le chemin aurait pu être autre, pas que l'arrivée aurait pu manquer ; or la cible parle de l'arrivée. (type : logique, force : moyenne)",
+  "defense": "L’évolution trie ce qui se présente, mais ce qui se présente dépend d’accidents. Selon une étude de 2017, l’astéroïde qui a mis fin aux grands dinosaures n’aurait causé une extinction de masse que s’il tombait sur environ 13 % de la surface du globe. Un autre point de chute pouvait changer la suite. Aucune loi connue du vivant n’imposait donc des êtres comme nous.",
+  "limite": "L’argument ne montre pas que des êtres intelligents étaient évitables à coup sûr, ni rares. Le chiffre de 13 % vient d’un seul modèle.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Des philosophes de la biologie concluent que l'argument tiré des convergences mélange des cas de valeur inégale et ne touche pas les points clés de la thèse de Gould",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Powell et Mariscal reconnaissent que certaines convergences peuvent servir d’expériences naturelles, mais jugent que leurs partisans ont mêlé des cas hétérogènes comme s’ils pesaient autant, de sorte que la critique ne touche pas des thèses clés de la contingence radicale.",
+    "url": "https://api.openalex.org/works/doi:10.1098/rsfs.2015.0040"
+   },
+   {
+    "fait": "Selon ce modèle, l’extinction de masse demandait un impact dans des zones riches en hydrocarbures, environ 13 % de la surface.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon le modèle de Kaiho et Oshima, l’extinction de masse pouvait se produire si l’astéroïde frappait une zone riche en hydrocarbures, environ 13 % de la surface.",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5680197/"
+   },
+   {
+    "fait": "Fait contraire à connaître : Vermeij juge les affirmations d’unicité mal soutenues, mais tient les conditions de départ, les chemins, les formes et les dates pour contingents.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Vermeij juge les affirmations d’unicité mal soutenues : les détails (conditions initiales, chemins, phénotypes, dates) sont contingents, mais des aspects écologiques, fonctionnels et directionnels importants sont répétables et prévisibles.",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?resultType=core&format=json&query=DOI:10.1073/pnas.0508724103"
+   }
+  ],
+  "sources": [
+   "S-3311",
+   "S-3312",
+   "S-3313"
+  ]
+ },
+ {
+  "id": "P-101",
+  "resume": "L'argument ne repose plus seulement sur la date d'Osée. Il ajoute un indice venu d'un texte hostile au royaume du Nord.",
+  "argument": "Le récit complet de l’Exode a reçu sa forme finale tard, sans doute à l’époque perse. Certains en concluent qu’il a été inventé pendant l’exil, au VIe siècle av. J.-C., ou après. Or deux prophètes actifs au VIIIe siècle dans le royaume du Nord en parlent déjà. Osée fait dire à Dieu : « j’appelai mon fils hors d’Égypte », et mentionne un prophète qui a fait monter Israël. Amos évoque l’Égypte et quarante ans au désert. Ils y font allusion, comme à une chose connue de leur public. Un autre indice ne dépend pas d’eux : le livre des Rois, hostile au Nord, fait dire à Jéroboam devant ses veaux d’or : « voici tes dieux, qui t’ont fait monter du pays d’Égypte » (1 Rois 12, 28). Des exilés de Juda n’auraient guère prêté leur propre invention à ce rival. Le souvenir est donc plus vieux que l’exil.",
+  "neuf": "Deux indices qui ne tournent pas en rond : la formule de l'Exode prêtée au roi rival du Nord (1 Rois 12,28), et l'absence de Babylone dans le livre d'Osée.",
+  "reponse": "La meilleure critique porte sur la date des textes. Nous n'avons aucun manuscrit du VIIIe siècle, et des rédacteurs ont pu travailler ces livres. Quelques spécialistes placent même Osée à l'époque perse. La phrase de Jéroboam ne date pas mieux la tradition : le livre des Rois raconte jusqu'à la libération d'un roi pendant l'exil (2 Rois 25, 27), donc sa forme finale est tardive, et son auteur a pu prêter au roi rival une formule connue de ses propres lecteurs. Un indice plaide pourtant contre l'invention tardive : dans Osée, la menace vient de l'Assyrie, et Babylone n'est jamais nommée. Il n'est pas une preuve, car un rédacteur peut imiter une époque passée. Il ne garantit ni le VIIIe siècle ni les paroles exactes du prophète.",
+  "replique": "Que le livre des Rois soit achevé tard ne règle pas tout. Il est écrit du point de vue de Jérusalem, et il condamne le culte de Jéroboam. Il attribue pourtant au sanctuaire rival la formule de l’Exode. Si le récit avait été inventé par des exilés de Juda, ce serait un étrange cadeau. Cela s’accorde avec Osée, qui parle d’un prophète qui fit monter Israël d’Égypte. Une date perse pour Osée est défendue par quelques spécialistes ; la date du VIIIe siècle a aussi été défendue contre eux, notamment par Nadav Na’aman en 2015. L’imitation d’une époque passée reste possible. Mais elle demande un auteur de l’exil qui parle de l’Assyrie, tait Babylone et honore un rival : l’explication la plus simple est un souvenir plus ancien.",
+  "attaque": "Pas d'erreur décisive. L'objection de la date peut même recevoir une réponse par le texte : chez Osée, l'Égypte est liée à l'Assyrie, la puissance du VIIIe siècle, et Babylone n'est jamais nommée. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Osée et Amos, prophètes du VIIIe siècle liés au royaume du Nord, font allusion à la sortie d’Égypte comme à une chose connue. Un texte de Juda, pourtant hostile au Nord, met la même formule dans la bouche de son roi Jéroboam, devant les veaux d’or. Des scribes exilés de Juda n’avaient pas de raison de donner à ce rival condamné leur souvenir fondateur. La tradition est donc plus ancienne que l’exil.",
+  "limite": "Aucun manuscrit du VIIIe siècle n’existe, et le texte des Rois a lui aussi été rédigé plus tard. On obtient une forte probabilité, pas une preuve. L’événement lui-même n’est pas établi.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Osée 11 associe la sortie d'Égypte (11,1) et la domination de l'Assyrie (11,5)",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Osée 11 évoque la sortie d’Égypte (11,1) et annonce que l’Assyrie sera le roi d’Israël (11,5).",
+    "url": "https://www.sefaria.org/api/v3/texts/Hosea.11?version=hebrew&return_format=text_only"
+   },
+   {
+    "fait": "Osée 12 nomme l'Assyrie et l'Égypte ensemble (12,2) et la sortie d'Égypte conduite par un prophète (12,14)",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Osée 12 nomme l’Assyrie et l’Égypte ensemble (12,2) et la sortie d’Égypte par un prophète (12,14).",
+    "url": "https://www.sefaria.org/api/v3/texts/Hosea.12?version=english&return_format=text_only"
+   },
+   {
+    "fait": "Le livre des Rois, qui condamne les veaux de Béthel et de Dan, met la formule de la sortie d’Égypte dans la bouche du roi du Nord.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "1 Rois 12,28-30, qui tient cela pour un péché, fait dire à Jéroboam, à propos des veaux de Béthel et de Dan : voici tes dieux qui t’ont fait monter d’Égypte.",
+    "url": "https://biblehub.com/kjv/1_kings/12.htm"
+   },
+   {
+    "fait": "Des dates tardives d’Osée existent (Ben Zvi, Bos), mais la date du VIIIe siècle a été défendue contre elles par Sparks et Na’aman.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Tebes, note 43 : des auteurs datent tout ou partie d’Osée après l’exil (Ben Zvi, Bos), mais la date du VIIIe siècle est bien défendue, entre autres par Sparks (recension de Ben Zvi) et Na’aman.",
+    "url": "https://repositorio.uca.edu.ar/bitstream/123456789/9036/1/southern-home-yhwh%20pre-priestly.pdf"
+   }
+  ],
+  "sources": [
+   "S-3314",
+   "S-3315",
+   "S-3316",
+   "S-3317"
+  ]
+ },
+ {
+  "id": "O-244",
+  "resume": "Les deux camps nomment maintenant de vrais défenseurs : Clarke fait ce saut, Copleston dit qu'il ne le fait pas.",
+  "argument": "Une propriété des parties n’est pas forcément celle du tout. Chaque homme a une mère, mais l’humanité n’a pas de mère. De même, chaque chose dans l’univers peut dépendre d’une cause sans que l’univers entier en ait une. Et si chaque chose peut manquer, il se peut quand même qu’il y ait toujours quelque chose, tantôt l’une, tantôt l’autre : dans un jeu, chaque joueur peut perdre, mais il y a un gagnant. Passer de l’un à l’autre sans autre raison est un sophisme de composition. L’argument qui remonte ainsi du monde à une cause première, comme William Rowe le reproche à Samuel Clarke, commet ce saut : il applique à la totalité une règle observée seulement à l’intérieur. Rien, dans les choses du monde, n’interdit donc que l’univers soit simplement là.",
+  "neuf": "La faute décrite avec précision par William Rowe chez Samuel Clarke (dans un jeu, chaque joueur peut perdre et il y a un gagnant), et la réponse de Copleston en 1948.",
+  "reponse": "La règle est juste : une propriété des parties n'est pas toujours celle du tout. Mais tous les défenseurs de la preuve font-ils ce saut ? En 1948, Russell donnait l'exemple de la mère, et Copleston lui a répondu aussitôt. S'il disait « chaque objet a une cause, donc la série entière a une cause du même genre », la comparaison avec la mère serait bonne. Il dit autre chose : une série de causes, même infinie, ne suffit pas à expliquer pourquoi il y a une série. Ce n'est pas un passage des parties au tout. C'est une demande de raison adressée directement au tout. On peut la refuser, et Russell la refuse : l'univers est là, voilà tout. Mais c'est un désaccord sur ce qui demande une explication, pas un sophisme découvert chez l'autre. L'objection garde sa force contre ceux qui font vraiment ce saut.",
+  "replique": "William Rowe a montré la faute précise. Supposons que chaque chose puisse manquer. Il reste possible que, dans toute situation, au moins une chose existe, sans que ce soit toujours la même. Dans un jeu, chaque joueur peut perdre, et pourtant il faut un gagnant. Il est donc faux que la contingence passe toujours des parties à la question « pourquoi y a-t-il quelque chose ? ». Rowe reproche ce saut à Samuel Clarke, un vrai défenseur de la preuve : la cible n’est pas inventée. Copleston, lui, répond qu’il ne le fait pas. Mais il doit alors ajouter que toute série réclame une raison. C’est ce principe qui porte tout le poids, et les choses du monde, à elles seules, ne le donnent pas.",
+  "attaque": "L'argument attribue à la preuve cosmologique un saut que Copleston, l'adversaire même de Russell, a refusé en réponse directe à l'exemple de la mère. (type : cible, force : forte)",
+  "defense": "Que chaque chose dépende d’une autre ne montre pas que le tout dépende de quelque chose. Il se peut que chaque chose puisse manquer, et que pourtant il y ait toujours forcément quelque chose : tantôt ceci, tantôt cela. « Chacune peut ne pas exister » n’entraîne donc pas « il pourrait ne rien y avoir ». Une preuve qui passe de l’un à l’autre sans autre raison commet une faute.",
+  "limite": "La phrase « l’univers peut être là sans explication » n’est pas prouvée par l’objection. Les preuves fondées sur un principe de raison, ou sur « tout ce qui commence a une cause », ne sont pas touchées.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Copleston rejette la comparaison avec la mère et nie faire le passage des parties au tout",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Copleston rejette la comparaison avec la mère : il dit ne pas conclure que la série a une cause phénoménale parce que chaque objet en a une. Il soutient pourtant que la série des causes phénoménales ne s’explique pas elle-même et a une cause transcendante.",
+    "url": "https://strangenotions.com/the-most-famous-debate-on-the-existence-of-god/"
+   },
+   {
+    "fait": "Rowe montre que chaque être peut être contingent alors que toute situation possible contient au moins un être ; il juge fautif un raisonnement de Samuel Clarke.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "D’après Rowe, rapporté par la Stanford Encyclopedia, même si chaque être contingent manque dans un monde possible, il se peut qu’aucun monde possible ne soit sans être contingent ; le raisonnement de Clarke qui passe de l’un à l’autre est donc fautif.",
+    "url": "https://plato.stanford.edu/entries/cosmological-argument/"
+   }
+  ],
+  "sources": [
+   "S-3318",
+   "S-5361"
+  ]
+ },
+ {
+  "id": "P-102",
+  "resume": "L'ancien exemple échouait selon les idées mêmes de Leibniz. Le nouveau tient mieux : deux livres différents ne sont pas la même histoire décalée.",
+  "argument": "Dans les Dialogues de Hume, Cléanthe soutient que, dans une suite éternelle, chaque chose est causée par la précédente : une fois les parties expliquées, il ne reste rien à demander. Voici un cas où il reste quelque chose. Leibniz imagine un livre de géométrie qui a toujours existé, chaque exemplaire copié sur un plus ancien, sans premier. Pourquoi cet exemplaire ? Parce que le précédent était pareil, et ainsi de suite, sans fin. Chaque étape a sa raison. Pourtant, un livre tout différent, recopié lui aussi depuis toujours, donnerait une histoire aussi cohérente. Rien dans la série ne dit pourquoi c’est la première qui est réelle. Si tout fait a une raison, elle se trouve ailleurs que dans la série.",
+  "neuf": "Le livre recopié depuis toujours, exemple de Leibniz (1697), remplace le compteur. Il échappe à l'objection « décaler toute la suite ne change rien », que Leibniz lui-même acceptait.",
+  "reponse": "Le livre recopié montre que l'on peut poser une question de plus : pourquoi cette série, et pas une autre ? Il ne montre pas que cette question doit avoir une réponse. Celui qui suit Hume dira que la série n'est rien de plus que ses exemplaires. Chacun est expliqué, et il n'existe rien d'autre dont il faudrait donner la raison. L'autre livre n'a jamais existé : c'est une simple idée. L'argument ajoute « si tout fait a une raison ». Tout est dans ce « si ». On peut le refuser sans se contredire, et l'accepter partout a un prix, car il faudrait aussi une raison qui force le choix de Dieu. L'exemple trompe enfin un peu : nous savons qu'un livre a un auteur, alors qu'une suite de causes naturelles n'en suggère aucun.",
+  "replique": "Deux séries de copies, l’une d’un livre de géométrie, l’autre d’un livre de cuisine, ne sont pas la même histoire. Or dans chacune, chaque copie s’explique par la précédente, aussi bien que dans l’autre. L’explication étape par étape ne peut donc pas dire laquelle existe. Voilà une question qui reste, que l’on exige ou non une raison pour tout. On peut répondre « il n’y a pas de raison ». Mais ce n’est plus la position de Cléanthe, pour qui il n’y avait plus rien à demander. L’auteur du livre ne joue aucun rôle : une suite sans début de poules et d’œufs, plutôt que de chênes et de glands, pose la même question.",
+  "attaque": "L'histoire « qui finirait demain » n'est une autre histoire que si le temps existe à part des événements ; Leibniz, que l'entrée cite comme appui, le nie précisément au nom de la raison suffisante. (type : logique, force : forte)",
+  "defense": "Imaginez un livre de géométrie recopié depuis toujours, chaque exemplaire sur le précédent. On explique ainsi chaque copie. On n’explique jamais pourquoi ce livre, avec ce contenu, plutôt qu’un autre ou aucun. Hume disait qu’une fois les parties expliquées, il ne reste rien à demander. Il reste cela. Si tout fait a une raison, elle est hors de la série.",
+  "limite": "Pour conclure que la raison existe vraiment hors de la série, il faut le principe selon lequel tout fait a une raison. Celui qui le refuse ne se contredit pas. Rien ici ne désigne un Dieu.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Leibniz soutient qu'un monde décalé dans le temps ne diffère en rien du monde réel, si l'ordre des choses reste le même",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Leibniz soutient que, si l’ordre des choses reste le même, un monde supposé anticipé ne différerait en rien du monde actuel, car les instants sans les choses ne sont rien.",
+    "url": "https://newtonproject.ox.ac.uk/view/texts/normalized/THEM00230"
+   },
+   {
+    "fait": "Leibniz donne l’exemple d’un livre de géométrie recopié depuis toujours et demande pourquoi de tels livres, et pourquoi écrits ainsi.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Leibniz donne l’exemple d’un livre de géométrie recopié depuis toujours et demande pourquoi de tels livres, et pourquoi écrits ainsi.",
+    "url": "https://www.informationphilosopher.com/solutions/philosophers/leibniz/leibniz1697b.pdf"
+   }
+  ],
+  "sources": [
+   "S-3319",
+   "S-3320"
+  ]
+ },
+ {
+  "id": "O-246",
+  "resume": "La cible devient nette : la condamnation de celui qui a cherché honnêtement. Le devoir de chercher, lui, n'est pas visé.",
+  "argument": "Croire n’est pas une décision. Essayez de croire maintenant qu’il fait nuit en plein jour : vous ne le pouvez pas, même contre récompense. On devient convaincu quand les raisons nous convainquent. On peut nous ordonner de chercher et d’écouter honnêtement ; on ne peut pas nous ordonner le résultat. Or un devoir suppose un pouvoir. Un commandement d’être convaincu n’a donc pas de sens : « une foi commandée est un non-sens », écrit Kant. Punir quelqu’un qui a cherché honnêtement parce qu’il ne croit pas serait le punir pour ce qu’il n’a pas choisi. Une religion qui fait dépendre le salut de cette conviction demande l’impossible.",
+  "cible": "L’idée que Dieu commande la conviction elle-même et juge coupable celui qui, après une recherche honnête, ne croit pas ; pas la foi elle-même ni l’existence de Dieu",
+  "neuf": "Deux croyants qui posent eux-mêmes la limite : Kant (« une foi commandée est un non-sens ») et Thomas d'Aquin, qui place la faute dans le refus d'écouter. La cible est dite plus exactement.",
+  "reponse": "On ne croit pas sur commande, c'est vrai. Reste à savoir ce qui est commandé. Thomas d'Aquin distingue deux incroyances. Celle de l'homme qui n'a jamais entendu parler de la foi n'est pas un péché. Celle de l'homme qui refuse d'écouter, ou qui méprise ce qu'il entend, en est un. Refuser d'écouter est un acte, et un acte peut être jugé. Le commandement n'est donc pas forcément absurde. Mais deux points restent. Thomas ne parle pas ici de celui qui a écouté, cherché avec honnêteté, et n'est pas convaincu. Et il ajoute que celui qui n'a rien entendu peut être perdu pour ses autres péchés, que la foi aurait permis d'ôter. L'argument touche donc encore toute doctrine où l'absence de conviction, seule, ferme le salut.",
+  "replique": "Chercher est un acte ; être convaincu est un résultat. La critique défend l’ordre de chercher, ce que l’argument accorde. Des croyants ont vu la même limite. Kant écrit qu’une foi commandée est un non-sens. Thomas d’Aquin ne voit pas de péché d’incroyance chez celui qui n’a rien entendu de la foi, mais chez celui qui refuse d’écouter ou méprise. La faute est donc placée dans un refus, pas dans l’absence de conviction. Reste la confiance : elle se donne librement, mais à quelqu’un dont on admet l’existence. On ne peut pas reprocher de ne pas faire confiance à Dieu à celui qui, de bonne foi, ne pense pas qu’il existe.",
+  "attaque": "L'argument va d'un point juste, on ne croit pas par simple décision, à une conclusion trop large : « une religion qui fait dépendre le salut de la foi demande l'impossible ». La faute que vise un auteur central comme Thomas d'Aquin n'est pas l'absence de conviction, mais le refus d'écouter ou le mépris. (type : cible, force : moyenne)",
+  "defense": "On peut ordonner un acte, pas une conviction. Si les raisons ne me convainquent pas, aucun ordre ne le fera. On peut m’ordonner de chercher, d’écouter, d’être honnête. Mais après une recherche honnête, le résultat ne m’appartient pas. Commander ce résultat n’a pas de sens, et punir celui qui ne l’atteint pas est injuste. Kant, qui croyait en Dieu, le dit : une foi commandée est un non-sens.",
+  "limite": "L’argument n’atteint pas une religion qui juge le refus d’écouter ou la mauvaise foi. Thomas d’Aquin croit d’ailleurs que l’incroyant qui n’a rien entendu peut être perdu pour d’autres péchés.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Thomas d'Aquin : l'incroyance de ceux qui n'ont rien entendu n'est pas un péché ; le péché est de refuser d'entendre la foi ou de la mépriser",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Pour Thomas d’Aquin, l’incroyance de pure absence, chez ceux qui n’ont rien entendu, n’a pas le caractère d’un péché mais d’une peine ; le péché est de s’opposer à la foi, en refusant de l’entendre ou en la méprisant.",
+    "url": "https://www.newadvent.org/summa/3010.htm"
+   },
+   {
+    "fait": "Kant, qui défend une foi fondée sur la raison pratique, refuse l’idée d’une foi commandée.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Kant écrit qu’une foi commandée est un non-sens, à propos de la « foi de la raison pure pratique » qui admet la possibilité du souverain bien.",
+    "url": "https://www.gutenberg.org/cache/epub/5683/pg5683.txt"
+   },
+   {
+    "fait": "Thomas d’Aquin : l’incroyance est un péché quand on refuse d’écouter ; chez ceux qui n’ont rien entendu, elle n’a pas le caractère d’un péché.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Thomas d’Aquin : l’incroyance est un péché quand on refuse d’écouter ; chez ceux qui n’ont rien entendu, elle n’a pas le caractère d’un péché.",
+    "url": "https://www.newadvent.org/summa/3010.htm"
+   }
+  ],
+  "sources": [
+   "S-3321",
+   "S-3322"
+  ]
+ },
+ {
+  "id": "P-103",
+  "resume": "L'attaque et la défense citaient toutes deux un verset que Jefferson avait en fait retiré : le contrôle l'a vu. Ce qu'il a gardé suffit à poser la question, pas à la trancher.",
+  "argument": "Beaucoup de gens admirent Jésus comme un sage, et rien de plus. Thomas Jefferson a même découpé les Évangiles pour ne garder que la morale. Or Marc, sans doute le plus ancien Évangile, montre autre chose. Jésus dit à un homme que ses péchés sont pardonnés, et affirme avoir autorité pour cela (2, 5-10). Devant le grand prêtre, il annonce qu’on le verra siéger à la droite de Dieu et venir avec les nuées (14, 62). Même le recueil de Jefferson garde le Fils de l’homme qui juge toutes les nations (Matthieu 25, 31-46). Si ces paroles sont de lui, Jésus se donnait un rôle unique dans l’action de Dieu. On peut le croire ou penser qu’il se trompait. On ne peut pas dire qu’il enseignait seulement à bien vivre.",
+  "neuf": "Le recueil de Jefferson, relu page par page : il coupe la scène du pardon juste avant les mots qui gênent (Luc 7,46), mais il garde le Fils de l'homme qui juge toutes les nations (Matthieu 25).",
+  "reponse": "La critique la plus forte tient en un mot : « si ». Les paroles de Marc 2 et 14 sont discutées, et Jefferson les écartait. Il a même coupé la scène de la femme aux parfums juste avant le pardon des péchés (Luc 7, 46). Son choix se tient : ce qui dépasse la morale lui paraissait ajouté par d'autres. Ce refuge n'est pourtant pas parfait, car son recueil garde le Fils de l'homme qui vient dans sa gloire juger toutes les nations (Matthieu 25). Mais on peut y lire une image sur la conduite à tenir envers les pauvres, et rien n'y dit que Jésus parle de lui-même. Un maître de morale peut aussi annoncer un jugement. La thèse reste donc conditionnelle, et tout le poids est sur la condition.",
+  "replique": "Prenons le livre de Jefferson lui-même. Il a retiré les miracles, la résurrection et le pardon des péchés. Il a pourtant laissé le Fils de l’homme envoyer ses anges à la fin du monde (Matthieu 13, 41), puis s’asseoir sur son trône et séparer les nations (Matthieu 25, 31). Un juge du monde n’est plus seulement un maître de morale. Il est vrai que le texte ne dit pas là que Jésus parle de lui. Mais retirer d’un livre tout ce qui gêne, c’est choisir le portrait d’avance. Pour douter de Marc 2, il faut une autre raison que « cela dépasse la morale ». Et si ces paroles sont de Jésus, l’image du pur moraliste tombe. L’argument ne demande rien de plus : son titre annonce la condition.",
+  "attaque": "Pas d'erreur décisive : la thèse est conditionnelle. Son défaut est de s'appuyer sur deux passages discutés, alors que la Bible de Jefferson elle-même garde des paroles qui dépassent la morale. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Selon Marc, Jésus pardonne les péchés et annonce qu’on le verra venir avec les nuées. Si ces paroles sont de lui, il se donnait un rôle dans l’action de Dieu. Et même Jefferson n’a pas pu tout couper : la Bible qu’il a découpée pour ne garder que la morale contient encore « tes péchés sont pardonnés » et le Fils de l’homme qui juge toutes les nations. Le simple moraliste ne se trouve même pas dans cet extrait.",
+  "limite": "L’argument reste conditionnel : il ne prouve pas que ces paroles sont de Jésus. Garder un passage ne prouve pas que Jefferson le croyait vrai. Un prophète qui parle au nom de Dieu suffit à la conclusion, sans aucune divinité.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le recueil de Jefferson conserve le pardon des péchés et la question des convives (Luc 7,48-49)",
+    "avance_par": "attaque",
+    "constat": "faux",
+    "phrase_juste": "FAUX pour le recueil de Jefferson : sa table va de Luc 7,36 à 7,46, et dans le fac-similé de ses pages découpées (1904) le verset 46 est suivi directement de Marc 3,31. Ni le pardon (7,47-48) ni la question des convives (7,49) n’y sont. La page Wikisource reproduit une réédition de 1902 (N. D. Thompson), qui a ajouté les versets 47 à 50.",
+    "url": "https://archive.org/download/thelifeandmorals00jeffuoft/thelifeandmorals00jeffuoft_djvu.txt"
+   },
+   {
+    "fait": "Il conserve aussi la venue du Fils de l'homme pour juger les nations (Matthieu 25,31-32)",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Le recueil de Jefferson conserve Matthieu 25,31-36 (et la suite) : le Fils de l’homme dans sa gloire juge les nations.",
+    "url": "https://thejeffersonbible.com/index.php/toc/"
+   },
+   {
+    "fait": "La Bible de Jefferson garde Luc 7, 48-49 : le pardon des péchés et la question des convives.",
+    "avance_par": "defense",
+    "constat": "faux",
+    "phrase_juste": "FAUX pour le recueil de Jefferson : sa table va de Luc 7,36 à 7,46, et dans le fac-similé de ses pages découpées (1904) le verset 46 est suivi directement de Marc 3,31. Ni le pardon (7,47-48) ni la question des convives (7,49) n’y sont. La page Wikisource reproduit une réédition de 1902 (N. D. Thompson), qui a ajouté les versets 47 à 50.",
+    "url": "https://archive.org/download/thelifeandmorals00jeffuoft/thelifeandmorals00jeffuoft_djvu.txt"
+   },
+   {
+    "fait": "Elle garde aussi Matthieu 25, 31-32 et 13, 41 : le Fils de l’homme sur son trône, les anges, le jugement des nations.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le recueil de Jefferson garde Matthieu 25,31-32 et 13,41 : sa table comprend Mt 25,31-36 et Mt 13,39-52.",
+    "url": "https://thejeffersonbible.com/index.php/toc/"
+   }
+  ],
+  "sources": [
+   "S-3323"
+  ]
+ }
+]
