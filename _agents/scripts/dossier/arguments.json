@@ -4792,6 +4792,110 @@
   "sens": "contre"
  },
  {
+  "id": "O-227",
+  "titre": "La vie détaillée de Mahomet repose sur des récits mis par écrit bien après lui",
+  "argument": "Mahomet a existé, c’est acquis. Mais les récits qui racontent sa vie jour après jour viennent de livres écrits 150 à 200 ans après sa mort, en 632. La biographie d’Ibn Ishaq, mort en 767, est perdue sous sa forme d’origine. On la lit surtout chez Ibn Hisham, mort vers 833, qui dit en avoir retiré des passages gênants. Aucun de ces livres n’est un document de l’époque. On ne peut donc pas présenter chaque dialogue, chaque date ou chaque miracle comme un fait établi. L’enfance et la vie à La Mecque sont les plus fragiles : aucun texte extérieur de l’époque ne les décrit.",
+  "defenseur": "Patricia Crone (2008), Stephen Shoemaker (2011) ; Andreas Görke, Harald Motzki et Gregor Schoeler (2012), plus confiants, admettent aussi que ces sources sont très problématiques",
+  "cible": "L’idée que Mahomet a vécu « en pleine lumière de l’histoire » et que sa vie est connue dans ses moindres détails (Ernest Renan, 1851, et des présentations musulmanes actuelles) ; ni son existence, ni sa mission",
+  "natures": [
+   "histoire",
+   "critique_textuelle"
+  ],
+  "reponse": "Un livre tardif peut garder des souvenirs anciens. Les auteurs citent leurs informateurs, et en comparant les versions d’un même récit, on peut parfois remonter plus haut. Görke et Schoeler attribuent ainsi à Urwa, neveu d’Aïcha, né vers 644, un noyau sur l’hégire : musulmans maltraités à La Mecque, départs vers l’Abyssinie, puis vers Médine, enfin départ du Prophète avec Abou Bakr. Même le sceptique Shoemaker accorde que, dans certains cas, on peut peut-être isoler quelques détails de base assez crédibles. Le Coran est plus ancien que les biographies, et la Constitution de Médine, conservée à l’intérieur de livres plus tardifs, est elle aussi jugée ancienne. Crone elle-même pense que l’on en sait sans doute plus sur Mahomet que sur Jésus.",
+  "replique": "Ce travail confirme la thèse au lieu de la renverser. Il retrouve quelques grandes lignes, pas une vie complète, et il s’arrête à un homme né après la mort du Prophète. Les spécialistes disputent encore de ce qui remonte vraiment à Urwa. Le Coran, lui, nomme peu de gens et raconte peu d’événements : pour le situer, on revient souvent aux récits tardifs. Il faut donc distinguer trois niveaux : l’existence et le rôle de Mahomet, solides ; quelques grands épisodes, probables ; les détails, incertains. La même prudence vaut pour les Évangiles, même si leur délai est plus court.",
+  "changerait": "Un récit suivi de la vie de Mahomet, écrit au VIIe siècle et daté par son support, ou une méthode acceptée par les deux camps qui ferait remonter les détails à des témoins directs.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-5301",
+   "S-5302",
+   "S-5303",
+   "S-5304",
+   "S-5021",
+   "S-5039",
+   "S-5317"
+  ],
+  "lot": "A20",
+  "sens": "contre"
+ },
+ {
+  "id": "O-228",
+  "titre": "« Dieu peut tout faire » est faux si on le prend au mot",
+  "argument": "Prenons « tout-puissant » au sens courant : capable de faire toute action possible. Un humain peut apprendre qu’il n’a jamais été tout-puissant. Un être tout-puissant ne le peut pas, car on ne peut pas apprendre une chose fausse. Il y a donc une action possible qui lui échappe, et aucun être ne correspond à cette définition. Aucune contradiction n’est demandée à Dieu : l’action est réelle, et beaucoup d’entre nous l’ont faite. Cela ne prouve pas que Dieu n’existe pas. Cela montre que la phrase « Dieu peut tout faire » doit être corrigée, et qu’on ne peut rien conclure d’elle telle quelle.",
+  "defenseur": "Peter Geach (1973), philosophe catholique, qui refuse « Dieu peut tout faire » ; Kenneth Pearce expose l’exemple dans l’Internet Encyclopedia of Philosophy",
+  "cible": "La définition « tout-puissant veut dire capable de faire absolument tout », sens courant du mot, défendu dans sa forme extrême par Descartes ; pas les définitions plus étroites des théologiens, ni l’existence de Dieu",
+  "natures": [
+   "logique",
+   "philosophie",
+   "theologie"
+  ],
+  "reponse": "Les théologiens l’ont dit bien avant les critiques. Thomas d’Aquin note que tous disent Dieu tout-puissant, mais que le sens du mot « tout » est difficile à expliquer. Des réponses musulmanes disent de même que la puissance de Dieu porte sur le possible seulement. On définit alors ce pouvoir par les situations à produire, ou comme le plus grand pouvoir qui puisse exister. Ne pas pouvoir apprendre que l’on est faible n’est pas une faiblesse. Geach garde même l’essentiel : Dieu a pouvoir sur toutes choses, et rien ne peut lui résister. Le croyant ne perd donc qu’une formule de louange prise trop à la lettre.",
+  "replique": "C’est bien la thèse : la formule doit changer. Et ce n’est pas un simple détail de mots. Geach parle de théologiens qui ont voulu prouver que Dieu peut tout faire, ou en tirer des conclusions. Répondre à une difficulté par « rien n’est impossible à Dieu » ne suffit donc pas : il faut dire quel pouvoir on lui prête, et montrer que l’action en question en fait partie. De plus, les définitions corrigées restent discutées entre philosophes. Mais il faut être juste : l’argument s’arrête là. Il ne touche pas un Dieu décrit comme plus puissant que tout autre être possible.",
+  "changerait": "Montrer que cette action n’est pas une vraie action possible, ou que le sens courant de « pouvoir tout faire » contient déjà la restriction des théologiens.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-5305",
+   "S-5306",
+   "S-5307",
+   "S-222",
+   "S-210",
+   "S-5318"
+  ],
+  "lot": "A20",
+  "sens": "contre"
+ },
+ {
+  "id": "O-229",
+  "titre": "Les lois connues de l’évolution ne garantissaient pas l’apparition d’êtres comme nous",
+  "argument": "L’évolution trie ce qui se présente, mais ce qui se présente dépend aussi d’accidents. Il y a 66 millions d’années, un astéroïde a contribué à faire disparaître les grands dinosaures, et les mammifères se sont ensuite diversifiés. Aucune loi du vivant n’imposait cette chute. En laboratoire, sur 12 populations de bactéries parties du même point, une seule a appris à se nourrir de citrate en présence d’oxygène, après plus de 30 000 générations, et grâce à son histoire propre. On ne peut donc pas dire que l’évolution, à elle seule, devait mener à des êtres comme nous.",
+  "defenseur": "Stephen Jay Gould (1989) pour l’idée ; Jonathan Losos, Zachary Blount et Richard Lenski pour les expériences et les comparaisons",
+  "cible": "L’idée que l’évolution mène forcément à une intelligence de type humain, défendue par le paléontologue chrétien Simon Conway Morris (2003, 2015) ; pas l’idée que Dieu a pu vouloir les humains",
+  "natures": [
+   "science",
+   "philosophie"
+  ],
+  "reponse": "Conway Morris ne parle pas de notre espèce exacte, mais d’êtres proches de nous. Or des solutions semblables sont apparues plusieurs fois : l’œil de la pieuvre et le nôtre, l’usage d’outils, l’intelligence de certains oiseaux. Une revue de 2018 confirme que l’évolution se répète souvent entre lignées proches. Conway Morris répond aussi que, sans l’astéroïde, le refroidissement du climat aurait tout de même favorisé les mammifères et les oiseaux à sang chaud. L’expérience sur des bactéries dit peu de chose sur des milliards d’années, et d’autres chercheurs ont obtenu le même pouvoir en moins de 100 générations en le sélectionnant directement (2016). Enfin, « non garanti » ne veut pas dire « non voulu » : un Dieu créateur pouvait choisir aussi les accidents.",
+  "replique": "Le dernier point est juste, et la thèse ne le nie pas : elle porte sur les lois, pas sur les intentions. Pour le reste, « peut-être » n’est pas « forcément ». La même revue de 2018 conclut que les résultats diffèrent plus souvent quand les lignées sont séparées depuis longtemps, et qu’il est difficile de mesurer la fréquence des répétitions. Des listes d’exemples semblables ne suffisent pas : il faut aussi compter les cas uniques, comme l’ornithorynque. Une intelligence capable de science n’est connue que dans une seule lignée. Qui voit dans l’évolution une route tracée vers nous ajoute donc une croyance aux données.",
+  "changerait": "Une théorie vérifiée qui prédirait l’apparition d’une intelligence de type humain, ou la découverte d’une telle intelligence née à part, sur une autre planète.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-5308",
+   "S-5309",
+   "S-5310",
+   "S-5311",
+   "S-5312",
+   "S-5313",
+   "S-5314",
+   "S-236",
+   "S-5319"
+  ],
+  "lot": "A20",
+  "sens": "contre"
+ },
+ {
+  "id": "O-230",
+  "titre": "La plupart des premiers Israélites ne sont pas venus d’Égypte",
+  "argument": "Vers 1200 av. J.-C., environ 250 petits villages apparaissent dans les hauteurs de Canaan. C’est là que l’on situe le premier Israël, celui que nomme la stèle du pharaon Mérenptah. Or leurs habitants prolongent en grande partie la culture matérielle des Cananéens, et l’hébreu est très proche de la langue cananéenne. La plupart des villages sont bâtis sur un sol vierge, sans trace de guerre. Beaucoup d’archéologues y voient surtout des gens du pays, paysans ou bergers. Un petit groupe a pu venir d’Égypte ; le peuple entier, non.",
+  "defenseur": "William Dever ; Israel Finkelstein et Neil Silberman (2001) ; synthèse chez Carol Meyers (2005)",
+  "cible": "L’idée que tout le peuple d’Israël descendait d’esclaves sortis d’Égypte et entrés ensemble en Canaan, comme le disent l’Exode et Josué pris à la lettre ; pas la sortie d’un petit groupe, ni la foi juive ou chrétienne",
+  "natures": [
+   "archeologie",
+   "histoire"
+  ],
+  "reponse": "Des pots et des maisons ne disent pas d’où viennent les gens : des arrivants adoptent vite les objets du pays. Anson Rainey, spécialiste reconnu, soutient que les premiers Israélites étaient des bergers des steppes situées à l’est du Jourdain, et il rapproche cela du récit biblique. Les villages ont aussi des traits propres, comme une poterie simple et peu ou pas de porc. Enfin, un petit groupe sorti d’Égypte a pu transmettre son histoire à tous les autres, comme un peuple adopte le récit de quelques fondateurs. La Bible garderait alors un souvenir réel, élargi à la nation.",
+  "replique": "La réponse discute le point de départ, entre Canaan et l’est du Jourdain, mais aucun de ces deux lieux n’est l’Égypte. Carol Meyers le note : même ceux qui contestent l’origine cananéenne ne font pas venir ces arrivants d’Égypte. L’idée du petit groupe est raisonnable, et la thèse l’accepte. Mais elle change le récit : la plupart des ancêtres n’auraient alors connu ni l’esclavage, ni le Sinaï. Reste une limite honnête : la stèle et les villages ne livrent aucun registre d’origine. On raisonne sur des indices qui vont dans le même sens, pas sur une preuve directe.",
+  "changerait": "Des villages des hauteurs riches en objets ou en usages égyptiens dès leur fondation, ou des analyses d’os montrant que la majorité de leurs habitants venaient d’Égypte.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-5315",
+   "S-5316",
+   "S-260",
+   "S-2540",
+   "S-5320"
+  ],
+  "lot": "A20",
+  "sens": "contre"
+ },
+ {
   "id": "P-001",
   "titre": "L'être tel que rien de plus grand ne peut être pensé",
   "argument": "Nous comprenons l'idée d'un être tel que rien de plus grand ne puisse être pensé. S'il n'existait que dans la pensée, on pourrait penser quelque chose de plus grand : le même être, existant aussi en réalité. Ce serait contradictoire, puisque rien ne peut le dépasser. Donc cet être existe aussi en réalité.",
@@ -6687,6 +6791,267 @@
    "S-5177"
   ],
   "lot": "A17",
+  "sens": "pour"
+ },
+ {
+  "id": "P-096",
+  "titre": "Les premiers témoins de la résurrection croyaient ce qu’ils annonçaient",
+  "argument": "Vers l’an 55, Paul transmet une liste reçue avant lui : Jésus serait apparu à Pierre, aux Douze, puis à Jacques ; Paul y ajoute sa propre rencontre. Paul écrit à la première personne et dit avoir persécuté l’Église. Il avait plus à perdre qu’à gagner en changeant de camp. Pierre, Paul et Jacques, frère de Jésus, ont très probablement été tués ensuite. Inventer ensemble une histoire, puis la défendre toute sa vie malgré le danger, sans qu’aucun aveu nous soit parvenu, est une mauvaise explication. Ces personnes étaient donc sincères. Cela ne prouve pas qu’elles avaient raison.",
+  "defenseur": "Sean McDowell (2016), qui limite lui-même l’argument à la sincérité ; Ed Parish Sanders juge aussi une fraude improbable. Gerd Lüdemann et Bart Ehrman, non croyants, partent de visions, pas d’un mensonge",
+  "cible": "L’idée que la résurrection est un mensonge monté par les disciples : accusation de vol du corps rapportée par Justin au IIe siècle, reprise par Hermann Samuel Reimarus au XVIIIe siècle ; pas l’idée d’une erreur ou d’une vision",
+  "natures": [
+   "histoire",
+   "logique"
+  ],
+  "reponse": "On connaît bien Paul, beaucoup moins les autres. Aucun écrit reconnu par tous ne vient de Pierre ou des Douze, et la liste de Paul est un témoignage rapporté. Les Évangiles gardent des traces de doute, et Ehrman pense que peu de disciples ont eu des visions. Certains ont pu se taire ou partir. Un fondateur peut aussi tirer du pouvoir de son récit, puis finir par y croire. Nous ignorons enfin si l’on a proposé à ces hommes la vie sauve contre un reniement. L’absence d’aveu dans des textes gardés par les chrétiens ne pèse pas lourd.",
+  "replique": "Ces remarques limitent la thèse à quelques personnes, surtout Paul, Pierre et Jacques, et c’est assez contre le complot. Paul dit avoir rencontré Pierre et Jacques : il ne parle pas d’inconnus. Un ancien adversaire ne faisait pas partie d’une ruse préparée par les disciples. Quelqu’un qui finit par croire à son récit n’est plus un menteur. Il faut pourtant rester exact : la sincérité est très probable pour ces quelques noms, et inconnue pour la plupart des Douze. Elle laisse ouvertes la vision, l’erreur et la résurrection.",
+  "changerait": "Un texte ancien et indépendant rapportant l’aveu d’un des premiers témoins, ou la preuve que Paul n’a pas écrit les lettres où il raconte son changement.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-5251",
+   "S-5252",
+   "S-5253",
+   "S-369",
+   "S-303",
+   "S-5275"
+  ],
+  "lot": "A19",
+  "sens": "pour"
+ },
+ {
+  "id": "P-097",
+  "titre": "Le texte du Coran n’a pas été composé deux siècles après Mahomet",
+  "argument": "Le Coran se lit sur des feuillets très anciens. Ceux de Birmingham, avec des parties des sourates 18 à 20, sont sur une peau datée entre 568 et 645. Marijn van Putten a aussi comparé 14 manuscrits anciens. Une même expression, « la grâce de Dieu », y est écrite de deux façons, et chaque passage garde la même façon d’un manuscrit à l’autre. Des copistes travaillant de mémoire n’auraient pas produit cet accord. Ces livres descendent donc d’un même modèle écrit, fixé au premier siècle de l’islam. Le texte n’a pas grandi librement jusqu’au IXe siècle.",
+  "defenseur": "Marijn van Putten (2019) pour l’orthographe ; François Déroche pour l’étude des manuscrits. Même Stephen Shoemaker (2022), très critique du récit traditionnel, place la forme finale vers 700",
+  "cible": "L’idée que le Coran a été composé et réuni sur environ 200 ans, dans l’Irak des VIIIe et IXe siècles (John Wansbrough, 1977) ; ni l’origine divine du texte, ni son absence totale de changement",
+  "natures": [
+   "histoire",
+   "critique_textuelle"
+  ],
+  "reponse": "Le carbone 14 date la mort de l’animal, pas l’encre, et les mesures d’un même manuscrit de Sanaa ne concordent pas toujours. Un modèle commun peut être plus tardif que le calife Uthman, vers 650 : Shoemaker place la version finale sous Abd al-Malik, vers 700. Déroche note des variantes et des retouches à cette époque, et ne reconnaît aucun manuscrit certain du règne d’Uthman. Enfin, le palimpseste de Sanaa porte un texte différent du texte courant. Une fixation précoce ne dit rien non plus de l’auteur, ni de ce que Mahomet a vraiment prononcé.",
+  "replique": "Rien de tout cela ne ramène aux 200 ans de Wansbrough. Entre 650 et 700, le désaccord porte sur une cinquantaine d’années, pas sur deux siècles. Le texte de Sanaa garde des variantes, mais il montre lui aussi un Coran déjà écrit très tôt. L’argument de l’orthographe ne dépend pas du carbone 14 : il repose sur l’accord entre les copies. La thèse reste étroite. Elle ne dit pas que chaque lettre est restée intacte, et elle ne prouve pas une révélation. Elle écarte seulement l’idée d’un livre inventé par des générations bien plus tardives.",
+  "changerait": "Montrer que ces manuscrits anciens datent en fait du IXe siècle, ou trouver des corans du VIIIe siècle au contenu très différent, avec d’autres sourates.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-5254",
+   "S-423",
+   "S-424",
+   "S-425",
+   "S-427",
+   "S-430",
+   "S-1145",
+   "S-5276",
+   "S-5277",
+   "S-5278"
+  ],
+  "lot": "A19",
+  "sens": "pour"
+ },
+ {
+  "id": "P-098",
+  "titre": "Appliquer Isaïe 53 au Messie n’est pas une invention chrétienne",
+  "argument": "Isaïe 52, 13 à 53, 12 parle d’un serviteur souffrant. On entend souvent que les juifs y ont toujours vu le peuple d’Israël, et que seuls les chrétiens ont pensé au Messie. Or le Targum, vieille traduction juive en araméen, écrit au premier verset : « mon serviteur le Messie ». Le Talmud de Babylone (Sanhédrin 98b) cite Isaïe 53, 4 à propos d’un nom du Messie, « le lépreux ». Au Moyen Âge, Nahmanide préfère y voir Israël, mais il explique aussi la lecture messianique du Midrash. Des juifs qui ne croyaient pas en Jésus ont donc lié ce texte au Messie.",
+  "defenseur": "Joel Rembaum (1982) pour l’histoire des lectures juives du chapitre ; Martin Hengel et Daniel Bailey, qui voient même une lecture messianique possible dans le grand rouleau d’Isaïe de Qumrân",
+  "cible": "L’idée que la lecture messianique d’Isaïe 53 est étrangère au judaïsme et vient des seuls chrétiens ; ni la lecture qui y voit Israël, ni le rejet de Jésus comme Messie",
+  "natures": [
+   "critique_textuelle",
+   "histoire",
+   "theologie"
+  ],
+  "reponse": "Ces textes sont mis par écrit après la naissance du christianisme : ils ne montrent pas ce que l’on pensait avant Jésus. Surtout, le Targum ne décrit pas un Messie qui souffre. Il change le texte : le Messie prie pour les fautes, rebâtit le Temple et triomphe, tandis que les coups tombent sur d’autres. Le Talmud donne le nom du « lépreux » parmi plusieurs autres. La lecture qui y voit Israël est ancienne aussi : Origène la rapporte déjà au IIIe siècle, chez des juifs de son temps, et Rachi la défend. Nahmanide lui-même la juge la meilleure.",
+  "replique": "Tout cela est vrai, et la thèse le respecte. Elle ne dit pas que les juifs attendaient un Messie mis à mort. Elle dit que lier ce chapitre au Messie est aussi une lecture juive. Le remaniement du Targum le confirme : il garde le Messie dans un passage qui le gênait, au lieu de l’effacer. Il est peu probable que des rabbins aient repris ce lien aux chrétiens, leurs adversaires. Le débat honnête ne porte donc pas sur « messie ou non », mais sur ce que ce Messie subit, et sur son identité. Là, ces textes ne donnent pas raison aux chrétiens.",
+  "changerait": "Montrer que les mots « le Messie » ont été ajoutés au Targum et au Talmud par des copistes chrétiens, ou empruntés à eux.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-5255",
+   "S-5256",
+   "S-1094",
+   "S-1096",
+   "S-1092",
+   "S-046",
+   "S-5279",
+   "S-5280",
+   "S-5281"
+  ],
+  "lot": "A19",
+  "sens": "pour"
+ },
+ {
+  "id": "P-099",
+  "titre": "Nous lisons, pour l’essentiel, le Nouveau Testament qui circulait dans l’Antiquité",
+  "argument": "On compare souvent la Bible au jeu du téléphone : des copies de copies, puis des traductions de traductions, et un message perdu. L’image est fausse. Les traductions modernes partent du grec, pas d’une chaîne de langues. Et nous n’avons pas seulement la dernière copie : nous en avons beaucoup, de lieux et d’époques différents, que l’on peut comparer. Un papyrus ancien de Luc et de Jean s’accorde à plus de 90 % avec un grand manuscrit du IVe siècle. Bart Ehrman, critique et non croyant, dit qu’il ne serait en désaccord avec Bruce Metzger, savant chrétien, que sur une ou deux dizaines d’endroits.",
+  "defenseur": "Bruce Metzger ; Peter Gurry (2016) pour le compte des variantes ; Bart Ehrman accorde le point principal dans un entretien joint à son livre Misquoting Jesus",
+  "cible": "L’idée que le texte a été tellement recopié et retraduit que plus personne ne peut lire le Nouveau Testament (Kurt Eichenwald, Newsweek, 2015) ; pas la question de savoir si ses récits sont vrais",
+  "natures": [
+   "critique_textuelle",
+   "histoire"
+  ],
+  "reponse": "Les copies anciennes sont rares et incomplètes : trois manuscrits seulement seraient du IIe siècle selon une étude prudente. Les premières décennies nous échappent, or c’est là que les copistes étaient peut-être les plus libres. Le papyrus cité est parfois daté du IVe siècle, ce qui réduirait sa valeur. Gurry estime les variantes à environ 500 000, sans compter les fautes d’orthographe. Certaines touchent des passages célèbres, comme la fin de Marc ou la femme adultère. Enfin, un accord entre deux savants modernes n’est pas l’original retrouvé.",
+  "replique": "Le grand nombre de variantes vient surtout du grand nombre de copies, et la plupart ne changent pas le sens, dit Ehrman lui-même. Les passages discutés sont connus : les bibles actuelles les signalent en note, ce qui montre que la comparaison fonctionne. Il reste une vraie limite. On atteint le texte qui a donné naissance à nos copies, sans pouvoir prouver qu’il est en tout point celui de l’auteur. C’est pourquoi le titre dit « pour l’essentiel ». Et bien connaître un texte ne prouve pas qu’il dit vrai : les deux questions doivent rester séparées.",
+  "changerait": "La découverte de copies du Ier ou du IIe siècle qui donneraient des Évangiles ou des lettres très différents dans leur contenu, et pas seulement dans les détails.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-5257",
+   "S-5258",
+   "S-5259",
+   "S-086",
+   "S-085",
+   "S-056"
+  ],
+  "lot": "A19",
+  "sens": "pour"
+ },
+ {
+  "id": "P-100",
+  "titre": "En moyenne, aller régulièrement au culte va avec une meilleure santé, pas avec une pire",
+  "argument": "Une étude de Harvard a suivi 74 534 infirmières américaines pendant seize ans. Celles qui allaient au culte plus d’une fois par semaine avaient une mortalité plus basse de 33 % que celles qui n’y allaient jamais, après correction pour le tabac, l’alimentation et la santé de départ. En 2022, une revue publiée dans le JAMA a retenu 215 études sur la vie spirituelle et la santé. Ses experts jugent fortes les données qui lient une communauté spirituelle à une meilleure santé. Si la religion était en général un poison, on attendrait l’inverse. Cela ne dit pas qu’une religion est vraie, ni qu’il faut croire pour vivre longtemps.",
+  "defenseur": "Tyler VanderWeele, Tracy Balboni et leurs collègues (2016, 2022), qui n’en tirent aucune preuve de Dieu",
+  "cible": "L’idée que la religion « empoisonne tout », sous-titre américain du livre de Christopher Hitchens (2007), quand on l’applique à la santé des pratiquants ; pas les dégâts réels de certaines croyances",
+  "natures": [
+   "sciences_humaines",
+   "science"
+  ],
+  "reponse": "Personne n’a tiré au sort des gens pour les envoyer au culte. Un malade sort moins, donc va moins au culte : une partie du lien peut aller dans ce sens. L’étude principale porte sur des femmes, surtout chrétiennes, aux États-Unis, où pratiquer est bien vu. L’effet passe en partie par le soutien des autres et l’absence de tabac : une chorale ou un club aideraient peut-être autant. Hors des États-Unis, le tableau est moins net : une enquête du Pew Research Center dans plus de vingt-cinq pays (2019) trouve que les pratiquants fument et boivent moins, mais que dans la plupart des pays les personnes très religieuses ne se disent pas en meilleure santé. Une moyenne cache aussi des victimes. Hitchens parlait de vaccins refusés, de préservatifs interdits et de mutilations, que ces chiffres n’effacent pas.",
+  "replique": "Les auteurs ont tenu compte de la santé de départ, et ils calculent qu’il faudrait un facteur caché assez puissant pour effacer le lien. Ce n’est pas une preuve de cause, et le titre dit seulement « va avec ». Que l’effet passe par l’entraide ne contredit pas la thèse : cette entraide fait partie de la vie religieuse. Les dégâts cités par Hitchens sont réels et doivent être combattus un par un. Mais ils montrent que certaines pratiques nuisent, pas que la pratique nuit en général. Hors des pays étudiés, il faut rester prudent.",
+  "changerait": "Des suivis aussi larges, dans plusieurs pays et religions, où les pratiquants réguliers seraient en plus mauvaise santé que les autres à situation égale.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-384",
+   "S-5260",
+   "S-5261",
+   "S-5282"
+  ],
+  "lot": "A19",
+  "sens": "pour"
+ },
+ {
+  "id": "P-101",
+  "titre": "Israël racontait déjà sa sortie d’Égypte avant l’exil à Babylone",
+  "argument": "Le récit complet de l’Exode a reçu sa forme finale tard, sans doute à l’époque perse. Certains en concluent qu’il a été inventé pendant l’exil, au VIe siècle av. J.-C., ou après. Or deux prophètes actifs au VIIIe siècle dans le royaume du Nord en parlent déjà. Osée fait dire à Dieu : « j’appelai mon fils hors d’Égypte », et mentionne un prophète qui a fait monter Israël. Amos évoque l’Égypte et quarante ans au désert. Ils ne racontent pas l’histoire : ils y font allusion, comme à une chose connue de leur public. Le souvenir est donc plus vieux que l’exil.",
+  "defenseur": "Position courante chez les biblistes, par exemple John Collins (2018), pour qui l’Exode était le récit fondateur du royaume du Nord",
+  "cible": "L’idée que les traditions de l’Exode sont une invention de la communauté juive pendant ou après l’exil, associée à l’école dite minimaliste ; pas la question de savoir si l’événement a eu lieu",
+  "natures": [
+   "histoire",
+   "critique_textuelle"
+  ],
+  "reponse": "Nous n’avons aucun manuscrit d’Osée ou d’Amos du VIIIe siècle, et leurs livres ont été retouchés plus tard. Une partie des allusions à l’Égypte, surtout chez Amos, peut venir de ces éditeurs. Isaïe, qui vit à la même époque à Jérusalem, n’y fait presque pas allusion, et les rares passages de son livre (10, 26 ; 11, 16) sont d’une date discutée : le récit n’était donc peut-être pas celui de tout le peuple. Lester Grabbe pense que ses détails conviennent mieux à une époque tardive. Enfin, une tradition du VIIIe siècle reste éloignée d’environ cinq siècles des faits supposés : ancien ne veut pas dire vrai.",
+  "replique": "Des retouches sont possibles, mais il faudrait qu’elles expliquent toutes les allusions, dans deux livres. Chez Osée, elles sont liées au royaume du Nord, détruit vers 722. Des scribes de Jérusalem, plus tard, avaient peu de raisons de placer chez ce rival la mémoire centrale du peuple. La quasi-absence chez Isaïe va dans le même sens : une tradition du Nord, adoptée ensuite par tous. La thèse perd donc le « peuple entier », mais garde l’ancienneté. Elle ne prouve ni Moïse, ni le Sinaï. Elle écarte seulement une histoire créée de toutes pièces par des exilés.",
+  "changerait": "Montrer que chaque allusion à l’Égypte, chez Osée comme chez Amos, a été ajoutée après l’exil, par des indices de langue ou de manuscrits.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-5262",
+   "S-5263",
+   "S-5264",
+   "S-260",
+   "S-5283",
+   "S-5284"
+  ],
+  "lot": "A19",
+  "sens": "pour"
+ },
+ {
+  "id": "P-102",
+  "titre": "Expliquer chaque étape d’un passé sans début n’explique pas tout",
+  "argument": "Dans les Dialogues de Hume, Cléanthe soutient que, dans une suite éternelle, chaque chose est causée par la précédente : une fois les parties expliquées, il ne reste rien à demander. Voici un cas où il reste quelque chose. Quelqu’un compte à rebours depuis toujours, un nombre par jour, et dit « zéro » aujourd’hui. Pourquoi zéro ? Parce qu’il disait « un » hier, et ainsi de suite, sans fin. Chaque étape a sa raison. Pourtant, une autre histoire, tout aussi cohérente, finirait demain. Rien dans la série ne dit pourquoi c’est la première qui est réelle. Si tout fait a une raison, elle se trouve ailleurs que dans la série.",
+  "defenseur": "Énigme employée par William Lane Craig contre un passé infini ; ici, elle sert seulement contre l’explication de Hume. Leibniz (1714) cherchait déjà la raison des choses hors de leur suite",
+  "cible": "L’idée que, si le monde a toujours existé, expliquer chaque état par le précédent suffit et ne laisse aucune question (David Hume, 1779) ; pas la possibilité d’un passé infini",
+  "natures": [
+   "philosophie",
+   "logique"
+  ],
+  "reponse": "Tout repose sur le « si » : on peut refuser que chaque fait ait une raison, et accepter que certains soient simplement là. De plus, dire « finir demain plutôt qu’aujourd’hui » suppose un calendrier indépendant des événements. Si le compteur est seul au monde, un compte décalé d’un jour est peut-être la même histoire, sous un autre nom. Spinoza admettait à la fois des suites infinies et une raison pour tout : pour lui, une seule histoire est possible. Enfin, la raison trouvée hors de la série pourrait être une loi, et non un Dieu.",
+  "replique": "Le premier point est accordé : la thèse est conditionnelle. Mais le texte de Hume disait davantage, à savoir que les parties suffisent ; il faut maintenant dire qu’il reste un fait sans raison, et c’est un prix. Le second point perd de sa force si autre chose existe à côté du compteur, une étoile par exemple : on peut alors comparer les deux histoires. Spinoza, lui, ne répond pas par la série : il fait appel à une nécessité plus haute, donc à une raison venue d’ailleurs. L’énigme ne prouve ni Dieu ni un commencement. Elle montre où la question se déplace.",
+  "changerait": "Montrer que deux comptes décalés sont toujours une seule et même histoire, même à côté d’autres événements, ou tirer de la série seule la raison du jour où le compte finit.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5265",
+   "S-5274",
+   "S-2070",
+   "S-025",
+   "S-499"
+  ],
+  "lot": "A19",
+  "sens": "pour"
+ },
+ {
+  "id": "P-103",
+  "titre": "Si les paroles de Marc 2 et 14 sont de Jésus, il ne fut pas seulement un maître de morale",
+  "argument": "Beaucoup de gens admirent Jésus comme un sage, et rien de plus. Thomas Jefferson a même découpé les Évangiles pour ne garder que la morale. Or Marc, sans doute le plus ancien Évangile, montre autre chose. Jésus dit à un homme que ses péchés sont pardonnés, et affirme avoir autorité pour cela (2, 5-10). Devant le grand prêtre, il annonce qu’on le verra siéger à la droite de Dieu et venir avec les nuées (14, 62). Si ces paroles sont de lui, il se donnait un rôle unique dans l’action de Dieu. On peut le croire ou penser qu’il se trompait. On ne peut pas dire qu’il enseignait seulement à bien vivre.",
+  "defenseur": "Version réduite de l’argument de C. S. Lewis (1952). Dale Allison, historien, voit aussi en Jésus un prophète de la fin des temps, et non un simple moraliste",
+  "cible": "L’image d’un Jésus qui ne fut qu’un maître de morale, défendue par Thomas Jefferson et très répandue ; ni sa divinité, ni son existence",
+  "natures": [
+   "histoire",
+   "theologie",
+   "logique"
+  ],
+  "reponse": "Tout dépend du « si ». Aucun disciple n’assistait à l’interrogatoire de Marc 14, et l’Évangile est écrit vers 70 : les premiers chrétiens ont pu prêter ces mots à Jésus. En Marc 2, « tes péchés sont pardonnés » peut vouloir dire « Dieu te pardonne », comme le dirait un prophète. L’expression « Fils de l’homme » est aussi discutée. Enfin, rien n’empêche d’admirer sa morale en laissant de côté le reste. C’est ce que faisait Jefferson, qui attribuait ces passages aux évangélistes et non à Jésus ; il jugeait pourtant très possible que Jésus se soit cru, de bonne foi, inspiré d’en haut (lettre à William Short, 1820).",
+  "replique": "La condition est dans le titre, et elle n’est pas gratuite. Marc ne montre pas un sage auquel on aurait ajouté deux phrases : l’annonce du règne de Dieu ouvre sa prédication (1, 15) et revient ensuite. Un prophète qui pardonne au nom de Dieu est déjà plus qu’un professeur de morale. On garde le droit d’admirer sa morale seule, mais c’est alors un choix du lecteur, pas un portrait historique. Jefferson devait trier les textes pour l’obtenir. La thèse ne dit pas que Jésus avait raison : un homme peut croire à tort à sa mission et enseigner des choses justes.",
+  "changerait": "Établir que Jésus n’a rien dit de son propre rôle ni du règne de Dieu qui vient, et que ces thèmes ont tous été ajoutés après lui.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-5266",
+   "S-2759",
+   "S-2761",
+   "S-3225",
+   "S-594",
+   "S-3156",
+   "S-2760",
+   "S-5285",
+   "S-5286"
+  ],
+  "lot": "A19",
+  "sens": "pour"
+ },
+ {
+  "id": "P-104",
+  "titre": "La croyance en Dieu ne s’explique pas par le seul endoctrinement des enfants",
+  "argument": "On dit souvent que l’on croit seulement parce qu’on nous l’a appris petits. L’URSS a fait l’expérience contraire : un État officiellement athée, pendant des décennies. En Russie, 38 % des adultes disaient croire en Dieu en 1991, puis 56 % en 2008. En Russie, en Ukraine et en Biélorussie, beaucoup d’adultes se disent orthodoxes après avoir été élevés sans religion. Et des tests rapides montrent que même des adultes non religieux, aux États-Unis et en Finlande, ont tendance à voir la nature comme faite exprès. L’éducation compte beaucoup, mais elle n’est pas toute l’explication.",
+  "defenseur": "Deborah Kelemen et ses collègues (2015) pour l’intuition ; enquêtes du Pew Research Center (2014, 2017) pour l’ancienne URSS. Aucun n’en tire l’existence de Dieu",
+  "cible": "L’idée que la foi n’existe que parce qu’on l’inculque aux enfants, souvent tirée de la critique de l’éducation religieuse par Richard Dawkins (2006), qui invoque pourtant aussi des penchants naturels ; pas l’idée que Dieu est une illusion",
+  "natures": [
+   "sciences_humaines",
+   "science"
+  ],
+  "reponse": "L’apprentissage reste le facteur le plus fort. Dans une étude sur 1 417 Américains, c’est le fait d’avoir vu pendant l’enfance peu d’exemples de foi vécue chez ses proches qui prédit le mieux l’incroyance. Les psychologues Banerjee et Bloom pensent qu’un enfant élevé sans aucune culture religieuse ne croirait pas en Dieu. En Russie, des familles ont pu transmettre la foi en secret, et se dire orthodoxe est aussi une façon de se dire russe : environ un sur dix seulement va au culte chaque mois. Certains cachaient peut-être leur foi en 1991. Enfin, une intuition naturelle peut être une erreur naturelle.",
+  "replique": "Ces points ramènent la thèse à sa juste taille, sans la renverser. Voir un but dans la nature n’est pas encore croire en Dieu, et la forme de la foi vient bien de la culture. Il faut reconnaître que l’étude américaine renforce le poids de l’enfance. Elle n’établit pas pour autant que rien d’autre ne compte. Les adultes élevés sans religion et devenus croyants sont le cas décisif, et ils sont nombreux. Il en existe aussi qui font le chemin inverse. Rien de cela ne prouve que Dieu existe : expliquer d’où vient une croyance ne dit pas si elle est vraie.",
+  "changerait": "Des enquêtes montrant que presque personne ne devient croyant sans avoir reçu une éducation religieuse dans l’enfance, à la maison ou à l’école.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-5267",
+   "S-5268",
+   "S-5269",
+   "S-5270",
+   "S-5271",
+   "S-2173",
+   "S-5287"
+  ],
+  "lot": "A19",
+  "sens": "pour"
+ },
+ {
+  "id": "P-105",
+  "titre": "Croire au karma n’oblige pas à dire que tout malheur est mérité",
+  "argument": "On résume souvent le karma ainsi : si tu souffres, c’est que tu l’as mérité dans une autre vie. Un discours bouddhique ancien dit le contraire. On demande au Bouddha si tout ce que l’on ressent vient des actes passés. Il répond que ceux qui le pensent ont tort. Il cite d’autres causes : les troubles du corps, les saisons, les mauvais traitements ; le karma n’est qu’une cause parmi elles. Du côté hindou, le Mahabharata donne aussi sa place à l’effort présent. On peut donc croire au karma sans accuser chaque malade ou chaque pauvre d’une faute ancienne.",
+  "defenseur": "Samyutta Nikaya 36, 21 (discours à Sivaka) ; pour l’effort présent, Mahabharata, livre 13",
+  "cible": "L’idée que tout malheur, comme naître handicapé, est la suite d’une faute passée, telle qu’on l’a comprise dans les propos de Glenn Hoddle (1999), et le reproche fait à toute croyance au karma d’accuser les victimes",
+  "natures": [
+   "theologie",
+   "philosophie"
+  ],
+  "reponse": "Le traducteur du discours, Thanissaro Bhikkhu, refuse cette lecture facile : selon lui, l’ancien karma agit à travers la maladie ou les coups, et non à côté d’eux. D’autres textes sont plus durs. Dans le canon bouddhique même, un autre discours (Majjhima 135) explique par les actes passés que l’on soit maladif ou pauvre. Le commentaire des Brahma-sutras explique que l’un naît pauvre et l’autre riche selon leur mérite. Whitley Kaufman reproche à la doctrine de faire peser une faute sur les victimes. Si l’on retire au karma les inégalités de naissance, il n’explique plus le mal, et c’était l’une de ses grandes raisons d’être.",
+  "replique": "Le dernier point est juste : on ne peut pas à la fois se servir du karma pour expliquer tout le mal et dire qu’il n’explique pas tout. Le croyant doit choisir. Mais la thèse dit seulement que le second choix existe, dans un texte ancien et reconnu. La lecture de Thanissaro est sérieuse, sans effacer la phrase du discours : tout rapporter aux actes passés est une erreur. Lui-même en conclut que la doctrine évite le déterminisme et laisse agir maintenant. Pour Majjhima 135 comme pour les écoles hindoues qui lient la naissance au mérite, le reproche garde sa force.",
+  "changerait": "Montrer que le discours à Sivaka a toujours été compris, dans les écoles bouddhiques, comme rapportant malgré tout chaque douleur à un acte passé.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-2032",
+   "S-5272",
+   "S-5273",
+   "S-2035",
+   "S-2769",
+   "S-5288",
+   "S-5289"
+  ],
+  "lot": "A19",
   "sens": "pour"
  }
 ]

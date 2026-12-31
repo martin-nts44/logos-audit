@@ -273,7 +273,7 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 | Contre Dieu | 132 sur 190 | 150 sur 190 |
 | Pour Dieu | 55 sur 65 | 59 sur 65 |
 
-**Arguments nouveaux : 46** (26 contre, 20 pour), dont 0 jugés.
+**Arguments nouveaux : 60** (30 contre, 30 pour), dont 0 jugés.
 
 | Nouveaux | Réfuté | Affaibli | Ouvert | Tient | Désaccord |
 | :--- | ---: | ---: | ---: | ---: | ---: |
@@ -289,7 +289,7 @@ Témoins, part des verdicts redonnés à l’identique :
 | R-12 | 100 % | pas encore |
 | R-13 | 100 % | pas encore |
 | R-14 | 90 % | pas encore |
-| R-15 | pas encore | pas encore |
+| R-15 | 100 % | pas encore |
 
 ### Second passage, entrée par entrée
 
