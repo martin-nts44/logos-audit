@@ -24,7 +24,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-182 | Un être divin peut se croire créateur et se tromper | Tient (version 2) |
 | O-183 | « Pourquoi quelque chose plutôt que rien ? » est une question mal posée | Ouvert (version 2) |
 | O-184 | Prouver Dieu par un livre qui tire son autorité de Dieu, c’est tourner en rond | Tient (version 2) |
-| O-185 | Dans la Genèse, les eaux sont déjà là avant la première parole | Tient (version 2) |
+| O-185 | Dans la Genèse, les eaux sont déjà là avant la première parole | Ouvert (version 3) |
 | O-186 | Si Dieu est la nature elle-même, personne n’a créé le mal | Affaibli |
 | O-187 | Un Dieu bienveillant aurait donné des conseils qui sauvent des vies | Ouvert (version 3) |
 | O-188 | Le bien viendrait de Dieu, et le mal seulement de moi | Affaibli (version 2) |
@@ -259,7 +259,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-185, version 3 (lot R-21)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il change.
 
 - **Résumé de la tentative :** Des lecteurs juifs anciens lisaient les deux choses. Le texte lui-même ne dit ni « à partir de rien », ni d'où viennent les eaux.
 - **Élément neuf :** Le livre des Jubilés (2,2), relecture juive ancienne où Dieu crée les eaux le premier jour ; et l'étude de grammaire de Robert Holmstedt sur le premier verset.
@@ -269,6 +269,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Pas d'erreur décisive. La meilleure réponse lit le verset 1 comme un premier acte et le verset 2 comme l'état de la terre ainsi créée ; elle est solide, mais ne s'impose pas. (aucune erreur décisive trouvée, force : forte)
 - **Défense tentée :** Au verset 2, la terre informe, l'abîme et les eaux sont là avant la première parole, et le texte ne dit jamais d'où ils viennent. Si le verset 1 se lit « quand Dieu commença », c'est l'état de départ. S'il est un titre, il résume la suite. Dans les deux cas, cette page raconte la mise en ordre du monde et n'enseigne pas une création de toutes choses à partir de rien, sans la nier non plus.
 - **Faits contrôlés :** Lyon lit le verset 2 comme l'état de la terre créée au verset 1, en comparant avec Juges 8,11 et Jonas 3,3. [exact] ; Jubilés 2,2 range les eaux parmi ce que Dieu créa le premier jour. [exact] ; Holmstedt conclut à deux analyses linguistiquement plausibles de Genèse 1,1-3, dont aucune ne correspond à la traduction traditionnelle. [exact] ; Rachi remarque que l'Écriture n'avait pas encore dit quand les eaux furent créées, et en déduit que leur création précéda celle de la terre. [exact]
+- **Motif de Claude :** Tout dépend de la lecture du verset 1 : début d'une phrase ou titre d'un côté, premier acte créateur de l'autre. Les deux lectures ont des appuis anciens et savants, et le texte ne tranche pas.
+- **Motif de Codex :** Si le premier verset raconte un premier acte, les eaux peuvent déjà en être le résultat, tandis qu’un simple titre laisse leur origine en suspens. Les deux lectures ont des appuis dans la langue du récit.
 - **Sources ajoutées :** S-3387, S-3388, S-3389, S-3390
 
 ## O-186 Si Dieu est la nature elle-même, personne n’a créé le mal

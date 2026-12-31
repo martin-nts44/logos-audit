@@ -17,7 +17,7 @@ tags: [recherche, dieu, dossier, pour]
 | :--- | :--- | :--- |
 | P-132 | Sans Dieu, le sens de la vie ne serait que fabriqué | Affaibli |
 | P-133 | Dire que la morale est subjective, c’est se contredire | Réfuté |
-| P-134 | Le Coran a été gardé par cœur depuis le début, pas seulement sur le papier | Tient |
+| P-134 | Le Coran a été gardé par cœur depuis le début, pas seulement sur le papier | Juges en désaccord (version 2) |
 | P-135 | À Calanda, en 1640, une jambe amputée a été rendue | Ouvert |
 | P-136 | Les Évangiles s’emboîtent sans l’avoir voulu : c’est la marque de témoins | Affaibli (version 2) |
 | P-137 | Le sang de saint Janvier redevient liquide : la science ne peut pas l’expliquer | Réfuté |
@@ -52,7 +52,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-134 Le Coran a été gardé par cœur depuis le début, pas seulement sur le papier
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L’existence d’une transmission par la mémoire à côté de l’écrit, comme protection du texte. Pas l’origine divine du Coran ni l’absence de toute variante
 - **L'argument** (La tradition sunnite (récit de la collecte dans le Sahih al-Bukhari) ; l’historien Gregor Schoeler admet, lui, l’existence d’une transmission orale parallèle à l’écrit) : Un livre copié à la main peut être modifié sans que personne le voie. Le Coran a eu une seconde sauvegarde : des croyants l’ont appris par cœur du vivant du Prophète et l’ont récité sans interruption jusqu’à nous. Quand beaucoup de récitateurs sont morts à la bataille de Yamama, le texte a été rassemblé à partir des écrits et de la mémoire des hommes. Deux chaînes qui se contrôlent protègent mieux qu’une seule. Des millions de personnes le savent encore en entier aujourd’hui.
@@ -65,7 +65,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-134, version 2 (lot R-21)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Juges en désaccord (Claude : affaibli ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** La récitation a existé très tôt à côté de l'écrit. Son rôle exact avant l'édition d'Uthman nous vient surtout de la tradition.
 - **Élément neuf :** Le jugement de l'anthropologue Jack Goody sur la mémoire sans écrit, et en sens contraire l'étude de Hythem Sidky (2023) et la réponse de Bruce Fudge (2025).
@@ -75,6 +75,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** « Deux chaînes qui se contrôlent » suppose que la mémoire était indépendante de l'écrit ; pour la période d'avant la fixation, rien ne le démontre, et les anthropologues en doutent. (type : logique, force : forte)
 - **Défense tentée :** Dès les débuts, le Coran a été récité par une communauté en même temps qu'il était écrit. La mémoire seule n'aurait peut-être pas suffi, et l'écrit seul, sans voyelles, ne disait pas tout. Ensemble, ils se sont contrôlés : un récitateur peut repérer une copie fautive, et un livre peut corriger une mémoire. Cette double transmission explique mieux des variantes restées assez mineures qu'une seule chaîne isolée.
 - **Faits contrôlés :** Goody, cité par Shoemaker, juge pratiquement impossible de retenir dans une culture orale une œuvre longue comme le Coran ; Shoemaker parle de mémorisation mot pour mot (ouvrages de Goody non ouverts). [exact] ; Sidky conclut, d'après la ponctuation des consonnes dans les lectures canoniques, à une tradition orale héritée qui remonte probablement à l'époque de la recension écrite d'Uthman ; il s'agit de la lecture d'un texte écrit, ce qui ne répond pas directement à Goody sur la mémorisation d'une longue œuvre sans écrit. [imprécis] ; Fudge juge probablement intenable la conservation strictement orale, tout en notant que ces chapitres mènent dans une direction différente de celle de Shoemaker. [exact] ; Van Putten conclut que les manuscrits du type de texte othmanien (tous les anciens connus sauf la couche inférieure du palimpseste de Sanaa) ont été copiés sur des modèles écrits, et non sous la dictée. [imprécis]
+- **Motif de Claude :** Une récitation ancienne à côté de l'écrit est bien appuyée, mais l'indépendance des deux chaînes, nécessaire pour qu'elles se contrôlent, n'est pas montrée pour les débuts. Il reste une mémoire qui complète l'écrit.
+- **Motif de Codex :** Un récitant qui a appris avec un écrit peut ensuite repérer une faute de copie et restituer les voyelles absentes. Les accords entre villes appuient l’existence d’une récitation ancienne, même si son rôle avant 650 reste incertain.
 - **Sources ajoutées :** S-3359, S-3382, S-3361, S-3360
 
 ## P-135 À Calanda, en 1640, une jambe amputée a été rendue

@@ -19,17 +19,17 @@ tags: [recherche, dieu, dossier, contre]
 | O-127 | Jésus serait une copie d’Horus, de Mithra ou d’Osiris | Réfuté |
 | O-128 | Aucun historien de son temps ne parle de Jésus | Affaibli |
 | O-129 | Le passage de Josèphe sur Jésus serait un faux | Affaibli |
-| O-130 | Matthieu détourne les prophéties de leur sens | Tient (version 2) |
+| O-130 | Matthieu détourne les prophéties de leur sens | Tient (version 3) |
 | O-131 | Les Évangiles sont anonymes et tardifs | Tient (version 2) |
 | O-132 | Les récits de la résurrection se contredisent | Ouvert (version 3) |
 | O-133 | Judas meurt de deux façons différentes | Affaibli |
 | O-134 | Les deux généalogies de Jésus ne concordent pas | Tient (version 2) |
-| O-135 | Le recensement de Quirinius est mal daté | Tient (version 2) |
+| O-135 | Le recensement de Quirinius est mal daté | Tient (version 3) |
 | O-136 | Le massacre des innocents aurait été inventé | Affaibli |
 | O-137 | Morts revenus et ténèbres : des prodiges que personne d’autre ne signale | Affaibli (version 2) |
 | O-138 | La fin de Marc et la femme adultère ont été ajoutées | Tient (version 2) |
 | O-139 | 400 000 variantes : le texte d’origine serait perdu | Affaibli |
-| O-140 | Des lettres du Nouveau Testament portent de faux noms | Tient (version 2) |
+| O-140 | Des lettres du Nouveau Testament portent de faux noms | Juges en désaccord (version 3) |
 | O-141 | Jésus avait annoncé la fin pour sa génération | Ouvert (version 2) |
 | O-142 | Constantin et Nicée auraient inventé la divinité de Jésus et choisi la Bible | Réfuté |
 | O-143 | La divinité de Jésus aurait grandi avec le temps | Affaibli |
@@ -149,7 +149,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-130, version 3 (lot R-21)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Matthieu ne triche pas : il relit. Mais ce lien n'apparaît qu'une fois Jésus connu, et ne peut donc pas servir de prédiction vérifiée.
 - **Élément neuf :** Osée 11,10-11 et Nombres 24,7-8 en grec, qui relient l'Égypte à un salut ou à un roi à venir ; et l'ancienne traduction grecque d'Osée 11,1, qui dit « ses enfants ».
@@ -159,6 +159,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Pas d'erreur décisive sur la preuve par prédiction. Mais « parlent d'autre chose » ignore que le livre d'Osée annonce aussi un futur retour d'Égypte, et que la Bible grecque des juifs reliait déjà l'Égypte à un roi à venir. (type : cible, force : forte)
 - **Défense tentée :** Osée 11,1 parle d'Israël sorti d'Égypte, et les traducteurs juifs de la Bible grecque l'ont compris ainsi : ils écrivent « ses enfants », au pluriel. Ésaïe 7,14 donne un signe au roi Achaz. « Il sera appelé Nazaréen » ne se lit nulle part. Matthieu relit ces textes à partir de Jésus. Ils ne sont donc pas des prédictions qu'un lecteur aurait pu contrôler à l'avance, et ne prouvent pas une origine divine.
 - **Faits contrôlés :** Beale soutient qu'Osée 11,10-11 annonce un retour futur, notamment d'Égypte, et y voit la clé de l'usage de Matthieu. [exact] ; Dans la Septante, Nombres 24,7-8 annonce un homme qui régnera sur des nations, puis dit que Dieu l'a conduit hors d'Égypte. L'hébreu est différent au verset 7. [exact] ; Dans la Septante (édition Swete), Osée 11,1 dit que Dieu a rappelé d'Égypte « ses enfants », et non « mon fils ». [exact] ; La NET Bible note cette différence et garde l'hébreu « mon fils », mieux adapté au contexte. [exact]
+- **Motif de Claude :** Lire Osée comme une image de l'histoire de Jésus défend l'honnêteté de Matthieu, mais accorde que ce verset parle d'Israël au passé. Il n'y a donc pas là de prédiction contrôlable qui servirait de preuve, et c'est le seul point visé.
+- **Motif de Codex :** Osée nomme Israël et raconte sa sortie d’Égypte au passé. Même si Matthieu a de bonnes raisons de rapprocher cette histoire de celle de Jésus, ce rapprochement ne permettait pas de prédire sa venue.
 - **Sources ajoutées :** S-3374, S-3375, S-3376, S-3150
 
 ## O-131 Les Évangiles sont anonymes et tardifs
@@ -307,7 +309,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-135, version 3 (lot R-21)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Toutes les solutions sont possibles et aucune n'est attestée : corriger Josèphe, traduire autrement, ou admettre une erreur de date.
 - **Élément neuf :** L'hypothèse de John Rhoads (2011), pour qui c'est Josèphe qui se trompe ; et la tension à l'intérieur de Luc lui-même (1,5 et 2,2).
@@ -317,6 +319,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Pas d'erreur décisive. La meilleure réponse accuse Josèphe, et non Luc, d'avoir mal placé le recensement ; elle repose sur une reconstruction de ses sources. (aucune erreur décisive trouvée, force : moyenne)
 - **Défense tentée :** Luc 2,2 place le recensement sous Quirinius, que Josèphe rattache à l'annexion de la Judée, en l'an 6. Or Luc lui-même ouvre son récit « du temps d'Hérode, roi de Judée » (1,5), mort en 4 av. J.-C. selon la date courante. La difficulté ne vient donc pas seulement de Matthieu. Aucune source ne montre Quirinius gouvernant la Syrie, ni un recensement romain en Judée, sous Hérode. L'indication de Luc 2,2 est très probablement inexacte.
 - **Faits contrôlés :** Rhoads rapproche trois récits de Josèphe sur un Judas : s'il s'agit du même homme et si chaque récit est exact, son activité est antérieure à la mort d'Hérode. Il soutient ensuite cette identification. [imprécis] ; Rhoads reconnaît que le consensus, depuis plus d'un siècle, favorise la date de Josèphe. [exact] ; Un article d'un séminaire baptiste, favorable à Luc, admet que « avant » serait un emploi rare du mot prōtē. [exact] ; La NET Bible traduit « le premier recensement » et note que Josèphe ne connaît qu'un recensement en l'an 6, trop tardif pour cette scène. [exact]
+- **Motif de Claude :** Pour sauver la date de Luc, il faut corriger Josèphe sur plusieurs points ou choisir une traduction rare, sans aucun document à l'appui. L'erreur de date reste l'explication la plus simple, même si elle n'est pas prouvée absolument.
+- **Motif de Codex :** Josèphe rattache le recensement à l’annexion de la Judée, plusieurs années après la mort d’Hérode. Les ressemblances entre les récits sur Judas ne suffisent pas à déplacer ce repère, et aucun recensement antérieur de Quirinius n’est attesté ici.
 - **Sources ajoutées :** S-3379, S-3380, S-3381
 
 ## O-136 Le massacre des innocents aurait été inventé
@@ -434,7 +438,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-140, version 3 (lot R-21)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
 
 - **Résumé de la tentative :** L'attribution de plusieurs lettres ne va pas de soi, même pour leurs défenseurs. Mais parler de « tromperie » demande une preuve cas par cas.
 - **Élément neuf :** La défense de la seconde lettre de Pierre par Michael Kruger (1999), la proposition de Chadwick Thornhill (2026), et 2 Thessaloniciens 2,2, qui met en garde contre de fausses lettres.
@@ -444,6 +448,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Pas d'erreur décisive sur l'auteur. La meilleure défense de 2 Pierre soutient que le dossier contre elle est incomplet, sans prouver que Pierre l'a écrite. Seule la dernière phrase dépasse sa preuve. (aucune erreur décisive trouvée, force : moyenne)
 - **Défense tentée :** Il suffit d'une lettre pour démentir que chaque auteur nommé a écrit la sienne, et 2 Pierre est le meilleur candidat : doutes anciens, emprunts à Jude, attribution rejetée par la plupart des spécialistes. L'auteur s'y présente comme témoin oculaire. Et les premiers chrétiens savaient que de fausses lettres circulaient : 2 Thessaloniciens 2,2 met en garde contre une lettre « qu'on dirait venir de nous ».
 - **Faits contrôlés :** Kruger juge le dossier contre l'authenticité trop incomplet pour justifier une conclusion ferme. [exact] ; Selon Kruger, Origène connaît les doutes mais cite la lettre six fois et la tient pour Écriture. [exact] ; Thornhill conteste que les testaments aient été vus par tous comme des fictions, et envisage un secrétaire du vivant de Pierre ou un proche autorisé juste après sa mort, sans conclusion ferme. [exact] ; 2 Thessaloniciens 2,2 demande de ne pas se laisser troubler par une lettre qu'on dirait venir de l'auteur. [exact]
+- **Motif de Claude :** La cible est l'attribution de chaque lettre, et la défense de 2 Pierre montre seulement que le dossier n'est pas clos, contre l'avis de presque tous les spécialistes. La tromperie n'est avancée que sous un « si », donc la réserve sur l'intention ne change pas le point visé.
+- **Motif de Codex :** Les écarts de langue et les doutes anciens justifient de réexaminer certaines signatures. Dans le cas de Pierre, les éléments cités ne départagent pas un secrétaire écrivant pour lui et un proche écrivant après sa mort.
 - **Sources ajoutées :** S-3383, S-3384, S-3385, S-3386
 
 ## O-141 Jésus avait annoncé la fin pour sa génération

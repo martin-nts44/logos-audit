@@ -16,8 +16,8 @@ tags: [recherche, dieu, dossier, contre]
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
 | O-299 | Exister n’est pas une qualité de plus : on ne peut pas tirer Dieu de sa définition | Tient |
-| O-300 | Rien ne fait être les choses : à l’origine, elles sont ainsi d’elles-mêmes (Guo Xiang) | Ouvert |
-| O-301 | Tous les univers possibles seraient plus simples à décrire qu’un seul : le multivers n’est pas un gaspillage | Tient |
+| O-300 | Rien ne fait être les choses : à l’origine, elles sont ainsi d’elles-mêmes (Guo Xiang) | Ouvert (version 2) |
+| O-301 | Tous les univers possibles seraient plus simples à décrire qu’un seul : le multivers n’est pas un gaspillage | Tient (version 2) |
 | O-302 | La Bible ne donne pas la liste de ses propres livres | Tient |
 | O-303 | On peut adorer un Dieu invisible sans passer par une image (Rammohun Roy) | Tient |
 | O-304 | Le Zohar n’a pas été écrit par Shimon bar Yohaï au IIe siècle | Tient |
@@ -39,7 +39,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-300 Rien ne fait être les choses : à l’origine, elles sont ainsi d’elles-mêmes (Guo Xiang)
 
-**Verdict :** Ouvert (juge 1, Claude : affaibli ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : affaibli ; juge 2, Codex : ouvert)
 
 - **Vise :** L’idée que l’existence des choses exige un auteur ou une source qui les produise ; pas un dieu qui serait lui-même une partie du monde
 - **L'objection** (Guo Xiang (mort en 312), dans son commentaire du Zhuangzi. On l’a accusé très tôt d’avoir repris Xiang Xiu ; les spécialistes lui reconnaissent en général des conclusions propres.) : Qui a fait naître les êtres ? Guo Xiang examine les réponses. Le néant ? Il n’est rien, il ne peut donc rien produire. Un être ? Tant que l’être n’est pas là, il ne peut pas en produire d’autres. Il ne reste aucun auteur : les choses sont ainsi d’elles-mêmes. Nous trouvons bien des causes aux affaires proches de nous. Mais si l’on remonte jusqu’au bout, on arrive à ce qui est tel sans cause. À cet endroit, demander « pourquoi ? » n’a plus de prise. Même le Dao, la Voie, n’est pas un fabricant placé derrière le monde. On n’a donc pas besoin d’un créateur pour comprendre que des choses existent.
@@ -52,7 +52,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-300, version 2 (lot R-21)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
 
 - **Résumé de la tentative :** Le vrai désaccord apparaît : un être sans commencement est admis des deux côtés. Est-ce le monde, ou un créateur ? Tout dépend d'un principe que l'un accorde et l'autre non.
 - **Élément neuf :** Pour Guo Xiang lui-même, l'être a toujours existé, selon l'encyclopédie de Stanford ; et le livre recopié depuis toujours, réponse de Leibniz à un monde sans début (1697).
@@ -62,11 +62,13 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** L'élimination ne traite que des auteurs qui commencent à exister ; elle ne peut donc pas conclure qu'il ne reste aucun auteur. (type : logique, force : forte)
 - **Défense tentée :** Guo Xiang ne propose pas que les choses se fabriquent. Il remonte la suite des causes et dit qu'elle s'arrête à ce qui est « ainsi de soi-même ». Selon une lecture savante, cela implique que l'être existe depuis toujours. L'idée d'un être sans commencement ni auteur n'est donc pas réservée à Dieu : on peut l'appliquer à l'être lui-même. Un créateur n'est alors pas exigé par le seul fait que des choses existent.
 - **Faits contrôlés :** Pour Guo Xiang, l'être est « ainsi de lui-même », ce qui implique, selon l'article, qu'il existe éternellement. [exact] ; Leibniz accorde un monde sans début et soutient qu'il lui faudrait encore une raison hors de lui. [exact] ; Selon l'article de la Stanford Encyclopedia, dire avec Guo Xiang que l'être est « ainsi de lui-même » implique qu'il existe éternellement. [exact] ; Selon l'article, pour les défenseurs de l'argument par la contingence, c'est le contingent qui demande une explication ; les êtres nécessaires ne s'expliquent pas eux-mêmes, ils « sont, tout simplement » (faits bruts). [exact]
+- **Motif de Claude :** Tout repose sur un principe : un monde sans commencement a-t-il encore besoin d'une raison d'être ? Guo Xiang le refuse, Leibniz l'affirme, et chacun peut raisonnablement rejeter la prémisse de l'autre.
+- **Motif de Codex :** Guo Xiang accepte que l’existence du monde n’ait aucune cause ultime. Pour Leibniz, même une suite éternelle de causes appelle une explication si elle aurait pu ne pas exister, et c’est cette exigence qui reste en débat.
 - **Sources ajoutées :** S-5854, S-3358, S-5902
 
 ## O-301 Tous les univers possibles seraient plus simples à décrire qu’un seul : le multivers n’est pas un gaspillage
 
-**Verdict :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
 
 - **Vise :** L’objection selon laquelle un multivers serait forcément une hypothèse plus compliquée qu’un créateur ; pas l’existence de Dieu, et pas une preuve que ces univers existent
 - **L'objection** (L’idée de simplicité vient de Max Tegmark et de Jürgen Schmidhuber (1997), qui ne la présentent pas dans ces textes comme une preuve contre Dieu. Elle sert ici de réponse à ceux qui jugent le multivers trop coûteux.) : On reproche au multivers d’inventer une foule d’univers pour éviter un seul Dieu. Mais il y a deux façons de compter. Un grand nombre pris au hasard demande une longue suite de chiffres. La liste de tous les entiers tient dans un programme minuscule : « pars de un, ajoute un, recommence ». Le tout est donc plus simple à décrire que la plupart de ses parties. De même, donner des équations est court ; préciser une de leurs solutions, avec tous ses détails, est très long. Jürgen Schmidhuber note qu’il peut coûter moins d’information de calculer tous les univers calculables que le nôtre seul. Le nombre des univers n’est donc pas, à lui seul, un défaut.
@@ -79,7 +81,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-301, version 2 (lot R-21)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Sur la longueur de description, les deux hypothèses finissent presque à égalité. Le nombre d'univers ne condamne donc pas le multivers, et ne l'avantage pas non plus.
 - **Élément neuf :** L'analyse de Marcus Hutter (2010) : dire dans quel univers nous sommes coûte à peu près autant que décrire directement le nôtre.
@@ -89,6 +91,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** L'argument compare la description de l'ensemble sans notre adresse à celle de notre univers seul ; à travail égal, l'avantage disparaît. (type : logique, force : forte)
 - **Défense tentée :** Compter les univers n'est pas mesurer une hypothèse. Une règle courte peut en engendrer une infinité. Et le prix à payer pour dire lequel est le nôtre n'est pas un supplément : pour l'ensemble des univers calculables, désigner le nôtre revient à donner le programme qui l'engendre, donc sa propre description. Le total n'est pas nettement plus long que celui d'un univers seul. Le grand nombre n'est donc pas, à lui seul, un défaut.
 - **Faits contrôlés :** Hutter juge que se situer dans le multivers calculable est aussi difficile que trouver une théorie ordinaire de notre univers. [exact] ; Il précise que cette perte ne vient pas du multivers en tant que tel : un seul univers immense pose le même problème. [exact] ; Hutter écrit que se situer dans le multivers calculable est équivalent, et donc aussi difficile, que trouver une théorie ordinaire de notre univers. [exact]
+- **Motif de Claude :** Le coût pour situer notre univers supprime l'avantage du multivers, mais ne le rend pas forcément plus compliqué. La réponse accorde que le nombre d'univers ne suffit pas à condamner l'idée, et l'argument ne vise que cela.
+- **Motif de Codex :** Une règle brève peut décrire une multitude d’univers. Préciser lequel nous habitons peut coûter autant que décrire le nôtre seul, mais le nombre d’univers ne suffit pas à prouver que l’hypothèse est plus complexe que celle d’un créateur.
 - **Sources ajoutées :** S-3365
 
 ## O-302 La Bible ne donne pas la liste de ses propres livres

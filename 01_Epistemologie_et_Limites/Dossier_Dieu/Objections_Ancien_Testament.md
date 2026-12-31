@@ -17,7 +17,7 @@ tags: [recherche, dieu, dossier, contre]
 | :--- | :--- | :--- |
 | O-101 | 600 000 hommes ont quitté l'Égypte : un chiffre impossible | Tient (version 2) |
 | O-102 | L'Exode n'a laissé aucune trace, donc il n'a pas eu lieu | Affaibli |
-| O-103 | Jéricho et Aï n'étaient plus des villes quand Josué les aurait prises | Tient (version 2) |
+| O-103 | Jéricho et Aï n'étaient plus des villes quand Josué les aurait prises | Tient (version 3) |
 | O-104 | David et Salomon sont des légendes | Affaibli |
 | O-105 | L'Ancien Testament est une fiction tardive, sans aucune valeur historique | Réfuté |
 | O-106 | Aucun déluge n'a recouvert la Terre, aucune arche n'a sauvé les animaux | Tient (version 2) |
@@ -29,13 +29,13 @@ tags: [recherche, dieu, dossier, contre]
 | O-112 | Moïse n'a pas écrit les cinq premiers livres | Tient (version 2) |
 | O-113 | Yahvé était d'abord un dieu parmi d'autres, avec une épouse | Affaibli (version 3) |
 | O-114 | Le livre de Daniel a été écrit après les événements qu'il « prédit » | Tient (version 2) |
-| O-115 | La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée | Tient (version 2) |
+| O-115 | La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée | Tient (version 3) |
 | O-116 | Le livre d'Isaïe a plusieurs auteurs, et Cyrus n'était pas prédit | Affaibli |
 | O-117 | « La vierge concevra » est une erreur de traduction | Affaibli |
 | O-118 | Jonas et Esther sont des romans, pas de l'histoire | Affaibli |
 | O-119 | Les livres des Rois et des Chroniques se contredisent | Tient (version 2) |
 | O-120 | Dieu ordonne des massacres, même de nourrissons | Tient (version 3) |
-| O-121 | La loi de Moïse autorise l'esclavage | Tient (version 2) |
+| O-121 | La loi de Moïse autorise l'esclavage | Tient (version 3) |
 | O-122 | Dieu fait lapider un homme qui ramasse du bois | Tient (version 3) |
 | O-123 | Dieu demande ou accepte des sacrifices humains (Isaac, la fille de Jephté) | Affaibli |
 | O-124 | Le soleil ne s'est pas arrêté pour Josué | Affaibli |
@@ -116,7 +116,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-103, version 3 (lot R-21)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** La meilleure défense porte sur Jéricho et sur une date minoritaire. Elle ne dit rien d'Aï. L'argument perd sa phrase sur les 31 rois, qui n'était pas une preuve.
 - **Élément neuf :** L'étude de Titus Kennedy (2023), meilleur défenseur récent du récit : il place la chute de Jéricho vers 1400 et reconnaît que presque personne ne voit de destruction au XIIIe siècle.
@@ -126,6 +126,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Pas d'erreur décisive. La meilleure réponse savante conteste la date de Jéricho, mais elle ne touche pas Aï et les dates au carbone des grains restent contre elle. (aucune erreur décisive trouvée, force : moyenne)
 - **Défense tentée :** Josué raconte en détail deux villes prises et brûlées, Jéricho et Aï. À Jéricho, la ville détruite par le feu est datée au carbone 14 de la fin du XVIIe ou du XVIe siècle av. J.-C. ; pour le XIIIe siècle, date la plus souvent proposée pour la conquête, aucune ville détruite n'y est connue. À Aï, le site habituel était vide. Le récit ne peut donc pas être présenté comme un compte rendu exact confirmé par les fouilles.
 - **Faits contrôlés :** Kennedy recalcule avec IntCal20 (sans correction géographique) les mesures publiées en 1995 sur 18 échantillons : de 1699-1623 av. J.-C. (70,3 % de probabilité) pour la plus haute à 1617-1531 (95,4 %) pour la plus basse, hors une valeur aberrante (2031-1899). Il reconnaît que ces dates sont nettement plus hautes que les dates historiques proposées, mais conteste ensuite la fiabilité du radiocarbone pour le Levant à l'âge du Bronze. [imprécis] ; Deux échantillons de l'expédition italo-palestinienne donnent 1347 ± 85 et 1597 ± 91 av. J.-C. [exact] ; Kennedy, qui défend une chute vers 1400 av. J.-C., écrit que les archéologues admettent presque tous l'absence de destruction ou de ville fortifiée habitée à Jéricho au XIIIe siècle. [exact] ; Le même article rapporte, pour les échantillons des fouilles de Kenyon, des dates de 1601-1566 ou 1561-1524 av. J.-C. (Bruins et van der Plicht), et juge l'ensemble des mesures irrégulier ; deux mesures italiennes donnent 1347 ± 85 et 1597 ± 91. [exact]
+- **Motif de Claude :** La défense de Jéricho dépend d'une date minoritaire que les mesures au carbone 14 ne confirment pas, et elle ne dit rien d'Aï. Le récit comme compte rendu exact d'une conquête rapide n'est donc pas rétabli.
+- **Motif de Codex :** Les datations les plus précises placent la destruction de Jéricho avant les deux dates proposées pour la conquête. Même en retenant la date défendue par Kennedy, il reste à expliquer l’absence d’occupation à l’emplacement habituel d’Aï.
 - **Sources ajoutées :** S-099
 
 ## O-104 David et Salomon sont des légendes
@@ -446,7 +448,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-115, version 3 (lot R-21)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Lire l'oracle comme un chant de jugement se défend, mais il cesse alors d'être une prédiction vérifiée. Le livre lui-même parle d'un salaire manqué.
 - **Élément neuf :** Le livre d'Ézéchiel reprend pour l'Égypte (29,19) les mots du pillage annoncé contre Tyr (26,12) ; et la thèse de John James Baker sur le langage de formules.
@@ -456,6 +458,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Pas d'erreur décisive. La meilleure réponse porte sur le genre du texte, et elle abandonne la prédiction exacte visée par l'argument. (aucune erreur décisive trouvée, force : moyenne)
 - **Défense tentée :** Ézéchiel 26 nomme Nabuchodonosor, décrit son entrée dans Tyr, le pillage et la fin définitive de la ville. Ézéchiel 29 reconnaît que l'armée n'a rien gagné à Tyr et lui promet l'Égypte à la place, avec les mots mêmes du pillage manqué. Une histoire phénicienne citée par Josèphe fait suivre le siège d'un nouveau roi de Tyr, puis de juges. L'annonce ne s'est pas réalisée comme elle était dite.
 - **Faits contrôlés :** Baker défend une lecture stylisée d'Ézéchiel 26 et part de la différence entre le langage du prophète et son accomplissement historique. [exact] ; Dans le texte hébreu, les mots « piller » et « dépouiller » de l'oracle contre Tyr reviennent en Ézéchiel 29 pour l'Égypte, donnée en compensation. [exact] ; Josèphe cite des annales où, après le siège de treize ans sous Ithobal, Baal règne dix ans à Tyr, puis des juges gouvernent. [exact]
+- **Motif de Claude :** Lire l'oracle comme un chant de jugement revient à renoncer à une prédiction exacte, ce qui est justement la cible. Ézéchiel 29 constate lui-même que l'armée n'a rien tiré de Tyr.
+- **Motif de Codex :** Le livre revient lui-même sur l’absence de butin à Tyr et promet une compensation en Égypte. Lire la ruine définitive comme une image de jugement laisse sans preuve l’exactitude littérale invoquée.
 - **Sources ajoutées :** S-3362, S-3363, S-3364
 
 ## O-116 Le livre d'Isaïe a plusieurs auteurs, et Cyrus n'était pas prédit
@@ -603,7 +607,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-121, version 3 (lot R-21)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** La meilleure défense dit que la loi fixait un plancher, pas un idéal. Elle accorde donc que cette loi n'est pas une norme parfaite, ce qui est exactement le point visé.
 - **Élément neuf :** L'hébreu de Lévitique 25,45 : on peut acheter des enfants nés dans le pays, qui deviennent une « propriété ». En face, la distinction de Gordon Wenham entre la loi et l'idéal, déjà proche de Thomas d'Aquin.
@@ -613,6 +617,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Pas d'erreur sur les textes. La cible, une loi donnée comme norme morale parfaite, n'est pas la doctrine chrétienne classique. (type : cible, force : forte)
 - **Défense tentée :** Lévitique 25,44-46 permet d'acheter des étrangers, y compris des enfants nés dans le pays, d'en faire une « propriété », le mot du chapitre pour la terre, et de les léguer pour toujours. Le même passage interdit de traiter ainsi un Israélite. Exode 21 limite les coups sans interdire de posséder l'esclave. Une loi qui permet cela n'est pas une norme morale parfaite, même si elle protège mieux que rien.
 - **Faits contrôlés :** Wenham soutient que les lois expriment les limites de la tolérance du législateur, pas son idéal, et cite l'esclavage parmi ses exemples. [exact] ; Thomas d'Aquin qualifie la Loi ancienne de bonne mais imparfaite. [exact] ; Copan soutient que « acquérir » un serviteur étranger (Lv 25,44) désignait un arrangement contractuel, comme le transfert d'un sportif professionnel ; il admet qu'un étranger pouvait s'engager à vie. [exact] ; Une étude universitaire lit Lévitique 25,39-46 comme un modèle à deux niveaux, où les étrangers peuvent être une propriété permanente. [exact]
+- **Motif de Claude :** Dire que la loi est un plancher ou qu'elle est imparfaite, c'est accorder qu'elle n'est pas la norme morale parfaite. La réponse protège une autre doctrine que celle qui est visée.
+- **Motif de Codex :** Le Lévitique autorise expressément à acheter des personnes et à les transmettre en héritage. Présenter cette permission comme une concession aux usages du temps revient à distinguer la loi de l’idéal moral parfait qu’on lui attribue ici.
 - **Sources ajoutées :** S-3368, S-3369, S-3370, S-3371
 
 ## O-122 Dieu fait lapider un homme qui ramasse du bois

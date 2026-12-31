@@ -17,7 +17,7 @@ tags: [recherche, dieu, dossier, pour]
 | :--- | :--- | :--- |
 | P-168 | La première cause est un esprit, car une idée abstraite ne cause rien (William Lane Craig) | Affaibli |
 | P-169 | Une machine à produire des univers devrait elle aussi être réglée (Robin Collins) | Affaibli |
-| P-170 | Avant les Évangiles, des villages pouvaient garder un récit sans l’écrire (Kenneth Bailey) | Juges en désaccord |
+| P-170 | Avant les Évangiles, des villages pouvaient garder un récit sans l’écrire (Kenneth Bailey) | Tient (version 2) |
 | P-171 | La Torah a nommé les seuls animaux qui n’ont qu’un des deux signes : qui pouvait le savoir ? | Réfuté |
 | P-172 | Le savoir a des degrés, il a donc un sommet : celui qui sait tout (Yoga-sutra 1, 25) | Réfuté |
 | P-173 | Chaque chose ne sait faire que son travail : un autre les a accordées (Mardan-Farrukh, zoroastrien) | Affaibli |
@@ -52,7 +52,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-170 Avant les Évangiles, des villages pouvaient garder un récit sans l’écrire (Kenneth Bailey)
 
-**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** L’idée que quarante ans de transmission orale suffisent à rendre méconnaissables les récits sur Jésus. L’argument défend un noyau possible, pas l’exactitude de chaque récit ni les miracles
 - **L'argument** (Kenneth Bailey, « Informal Controlled Oral Tradition and the Synoptic Gospels », 1991 ; repris par N. T. Wright (1996) et James Dunn) : Entre Jésus et le premier Évangile, il s’écoule environ quarante ans. On imagine souvent des récits qui se déforment de bouche en bouche. Kenneth Bailey, qui a enseigné environ quarante ans au Proche-Orient, décrit autre chose. Dans des villages, on raconte librement, mais devant tous. La communauté laisse varier les détails et protège le cœur de l’histoire. Il n’y a ni école ni maître officiel, et pourtant il y a un contrôle. Cela ressemble aux trois premiers Évangiles : mêmes scènes, même pointe, mots et détails différents. Les récits sur Jésus ont donc pu garder leur noyau.
@@ -65,7 +65,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-170, version 2 (lot R-21)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** Un récit peut rester stable sans avoir été exact au départ. Quarante ans ne prouvent donc ni la fidélité du récit, ni sa perte.
 - **Élément neuf :** Une mesure sur quarante ans : 78 témoins du camp d'Erika, entendus entre 1943 et 1947, puis de nouveau vers 1985 (Wagenaar et Groeneweg, 1990). Et la distinction entre récit stable et récit vrai.
@@ -75,6 +75,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** Le contrôle du village n'a pas protégé le cœur du récit dans le seul cas vérifiable ; il a pu stabiliser une version déjà fausse. (type : logique, force : forte)
 - **Défense tentée :** Quarante ans ne suffisent pas à rendre un récit méconnaissable. On le voit chez Bailey, dont un récit de village est resté stable après un premier changement. On le voit mieux dans une étude de contrôle : 78 témoins d'un camp nazi, entendus dans les années 1940 puis quarante ans après, se souvenaient en général bien, malgré l'oubli de détails importants. Un noyau de récits sur Jésus a donc pu être gardé.
 - **Faits contrôlés :** Pour le seul récit des brigands, Keener constate que le fond semble avoir peu changé entre 1910 et la version entendue par Bailey 45 à 55 ans plus tard, ce qui, dit-il, appuie Bailey ; mais le récit d'origine dont les deux dépendent montre que ce qui se transmet oralement n'est pas toujours exact historiquement. [imprécis] ; Shoemaker résume les études qui suivent Parry et Lord : le noyau survit parfois à une série de redites, mais il n'est pas rare qu'il se perde vite. [exact] ; Comparant les témoignages de 78 témoins (1943-1947 puis 1984-1987), Wagenaar et Groeneweg trouvent les expériences du camp en général bien retenues, mais des détails précis et essentiels oubliés (avoir été maltraité, noms et apparence des tortionnaires, avoir vu un meurtre) ; ils concluent que l'intensité d'une expérience ne protège pas assez contre l'oubli, ce qui compte pour l'usage de ces témoignages en justice. [imprécis] ; Eve écrit que les données de Bailey sur la tradition « contrôlée de façon informelle » soutiennent à peine sa théorie. [exact]
+- **Motif de Claude :** La conclusion est modeste : quarante ans ne suffisent pas à conclure que le noyau est perdu, et la réponse l'accorde. Le cas de Hogg, bien que mince, réduit la confiance dans le noyau sans rétablir l'idée d'une déformation inévitable.
+- **Motif de Codex :** Le récit de John Hogg aurait peu changé pendant plus de quarante ans, même si des déformations avaient pu se produire au départ. La durée seule ne permet donc pas de conclure que les récits sur Jésus avaient perdu leur noyau.
 - **Sources ajoutées :** S-5907, S-3359, S-3372, S-3373
 
 ## P-171 La Torah a nommé les seuls animaux qui n’ont qu’un des deux signes : qui pouvait le savoir ?

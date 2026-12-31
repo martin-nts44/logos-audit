@@ -16,9 +16,9 @@ tags: [recherche, dieu, dossier, pour]
 | Réf. | Argument | Verdict |
 | :--- | :--- | :--- |
 | P-096 | Les premiers témoins de la résurrection croyaient ce qu’ils annonçaient | Affaibli |
-| P-097 | Le texte du Coran n’a pas été composé deux siècles après Mahomet | Tient |
-| P-098 | Appliquer Isaïe 53 au Messie n’est pas une invention chrétienne | Tient |
-| P-099 | Nous lisons, pour l’essentiel, le Nouveau Testament qui circulait dans l’Antiquité | Tient |
+| P-097 | Le texte du Coran n’a pas été composé deux siècles après Mahomet | Tient (version 2) |
+| P-098 | Appliquer Isaïe 53 au Messie n’est pas une invention chrétienne | Tient (version 2) |
+| P-099 | Nous lisons, pour l’essentiel, le Nouveau Testament qui circulait dans l’Antiquité | Tient (version 2) |
 | P-100 | En moyenne, aller régulièrement au culte va avec une meilleure santé, pas avec une pire | Affaibli |
 | P-101 | Israël racontait déjà sa sortie d’Égypte avant l’exil à Babylone | Tient (version 2) |
 | P-102 | Expliquer chaque étape d’un passé sans début n’explique pas tout | Tient (version 2) |
@@ -41,7 +41,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-097 Le texte du Coran n’a pas été composé deux siècles après Mahomet
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L’idée que le Coran a été composé et réuni sur environ 200 ans, dans l’Irak des VIIIe et IXe siècles (John Wansbrough, 1977) ; ni l’origine divine du texte, ni son absence totale de changement
 - **L'argument** (Marijn van Putten (2019) pour l’orthographe ; François Déroche pour l’étude des manuscrits. Même Stephen Shoemaker (2022), très critique du récit traditionnel, place la forme finale vers 700) : Le Coran se lit sur des feuillets très anciens. Ceux de Birmingham, avec des parties des sourates 18 à 20, sont sur une peau datée entre 568 et 645. Marijn van Putten a aussi comparé 14 manuscrits anciens. Une même expression, « la grâce de Dieu », y est écrite de deux façons, et chaque passage garde la même façon d’un manuscrit à l’autre. Des copistes travaillant de mémoire n’auraient pas produit cet accord. Ces livres descendent donc d’un même modèle écrit, fixé au premier siècle de l’islam. Le texte n’a pas grandi librement jusqu’au IXe siècle.
@@ -54,7 +54,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-097, version 2 (lot R-21)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Le meilleur critique actuel accorde la conclusion : le Coran n'est pas un livre du IXe siècle. Le débat se déplace vers les premières décennies.
 - **Élément neuf :** La phrase de Stephen Shoemaker (2022), qui juge « impossiblement tardive » la date des deux cents ans, et la réponse que lui fait Bruce Fudge (2025).
@@ -64,11 +64,13 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** Aucune erreur. Le critique le plus sévère de la tradition juge lui-même la date de Wansbrough impossible. (aucune erreur décisive trouvée, force : faible)
 - **Défense tentée :** Quatorze manuscrits anciens du Coran écrivent « la grâce de Dieu » avec la même orthographe, passage par passage, alors que deux étaient possibles. Un tel accord vient de la copie d'un même livre écrit. Comme beaucoup de ces manuscrits sont très anciens, ce modèle date du premier siècle de l'islam. Une composition étalée jusqu'au IXe siècle est exclue, même si l'on place la forme finale vers 700.
 - **Faits contrôlés :** Shoemaker écarte la date impossiblement tardive de Wansbrough pour la composition finale, mais lui donne en bonne partie raison sur le milieu de formation (« milieu sectaire » de Syro-Palestine et de Mésopotamie). [exact] ; Van Putten conclut à une mise par écrit normalisée au premier siècle de l'islam. [exact] ; Fudge objecte à Shoemaker que toutes les données montrent, de façon très constante, des variations assez mineures. [exact] ; Van Putten conclut à un modèle écrit unique et à une codification au premier siècle pour le type de texte othmanien ; la couche inférieure du palimpseste de Sanaa (et non le manuscrit entier, dont la couche supérieure est l'un de ses témoins) relève d'un type de texte séparé. [imprécis]
+- **Motif de Claude :** Le modèle écrit commun et les feuillets anciens excluent une composition étalée jusqu'au IXe siècle. La critique la plus forte propose une forme finale vers 700 et accorde donc ce point.
+- **Motif de Codex :** Les mêmes choix d’orthographe aux mêmes endroits dans quatorze manuscrits indiquent un modèle écrit commun. Même la date proposée par la critique pour ce modèle, vers 700, exclut une composition qui se serait poursuivie jusqu’au IXe siècle.
 - **Sources ajoutées :** S-3359, S-3360, S-3361
 
 ## P-098 Appliquer Isaïe 53 au Messie n’est pas une invention chrétienne
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L’idée que la lecture messianique d’Isaïe 53 est étrangère au judaïsme et vient des seuls chrétiens ; ni la lecture qui y voit Israël, ni le rejet de Jésus comme Messie
 - **L'argument** (Joel Rembaum (1982) pour l’histoire des lectures juives du chapitre ; Martin Hengel et Daniel Bailey, qui voient même une lecture messianique possible dans le grand rouleau d’Isaïe de Qumrân) : Isaïe 52, 13 à 53, 12 parle d’un serviteur souffrant. On entend souvent que les juifs y ont toujours vu le peuple d’Israël, et que seuls les chrétiens ont pensé au Messie. Or le Targum, vieille traduction juive en araméen, écrit au premier verset : « mon serviteur le Messie ». Le Talmud de Babylone (Sanhédrin 98b) cite Isaïe 53, 4 à propos d’un nom du Messie, « le lépreux ». Au Moyen Âge, Nahmanide préfère y voir Israël, mais il explique aussi la lecture messianique du Midrash. Des juifs qui ne croyaient pas en Jésus ont donc lié ce texte au Messie.
@@ -81,7 +83,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-098, version 2 (lot R-21)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Un Messie qui souffre se trouve aussi dans des textes rabbiniques. Leur date tardive laisse ouverte la question de savoir qui a lu ainsi en premier.
 - **Élément neuf :** Ruth Rabba 5,6 applique Isaïe 53,5 aux souffrances du « roi Messie » ; et la thèse de Peter Schäfer sur une reprise tardive, peut-être en réponse aux chrétiens.
@@ -91,11 +93,13 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** Pas d'erreur décisive contre la cible, mais l'appui du Talmud est plus mince qu'il n'y paraît : le verset sert à justifier un nom, dans une série de jeux de mots. (type : source, force : moyenne)
 - **Défense tentée :** Plusieurs textes juifs anciens lient Isaïe 53 au Messie : le Targum au premier verset, le Talmud à propos de son nom, et Ruth Rabba, qui applique Isaïe 53,5 aux souffrances mêmes du roi Messie. Ce sont des textes rabbiniques, écrits par des gens qui ne suivaient pas Jésus. La lecture messianique du chapitre n'est donc pas étrangère au judaïsme.
 - **Faits contrôlés :** Schäfer rapporte que, selon des travaux récents, les textes de la Pesiqta Rabbati sur le Messie Éphraïm datent très probablement de la première moitié du VIIe siècle et pourraient être une réponse assez tardive aux chrétiens, « si cette interprétation est juste ». [imprécis] ; Parmi six lectures de Ruth 2,14 (David, Salomon, Ézéchias, Manassé, le Messie, Booz), Ruth Rabba 5,6 en donne une qui le rapporte au roi Messie et explique le vinaigre par ses souffrances, en citant Isaïe 53,5 ; le vinaigre désigne aussi des souffrances pour David et Ézéchias. [imprécis]
+- **Motif de Claude :** Le Targum nomme le Messie en toutes lettres et Ruth Rabba lui applique Isaïe 53, 5 : la lecture existe bien dans le judaïsme. La date tardive et une possible réplique aux chrétiens ne la rendent pas étrangère à lui.
+- **Motif de Codex :** Le Targum nomme le Messie et Ruth Rabba applique un verset d’Isaïe à ses souffrances. Ces lectures ont donc leur place dans des écrits juifs, quelle que soit la date des premiers échanges avec les chrétiens.
 - **Sources ajoutées :** S-3366, S-3367
 
 ## P-099 Nous lisons, pour l’essentiel, le Nouveau Testament qui circulait dans l’Antiquité
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L’idée que le texte a été tellement recopié et retraduit que plus personne ne peut lire le Nouveau Testament (Kurt Eichenwald, Newsweek, 2015) ; pas la question de savoir si ses récits sont vrais
 - **L'argument** (Bruce Metzger ; Peter Gurry (2016) pour le compte des variantes ; Bart Ehrman accorde le point principal dans un entretien joint à son livre Misquoting Jesus) : On compare souvent la Bible au jeu du téléphone : des copies de copies, puis des traductions de traductions, et un message perdu. L’image est fausse. Les traductions modernes partent du grec, pas d’une chaîne de langues. Et nous n’avons pas seulement la dernière copie : nous en avons beaucoup, de lieux et d’époques différents, que l’on peut comparer. Un papyrus ancien de Luc et de Jean s’accorde à plus de 90 % avec un grand manuscrit du IVe siècle. Bart Ehrman, critique et non croyant, dit qu’il ne serait en désaccord avec Bruce Metzger, savant chrétien, que sur une ou deux dizaines d’endroits.
@@ -108,7 +112,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-099, version 2 (lot R-21)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** On ne tient pas chaque mot des auteurs, et plusieurs formes du texte ont circulé. Mais le « jeu du téléphone » reste une image fausse.
 - **Élément neuf :** L'hypothèse d'une révision à la fin du IIe siècle (Koester, Petersen, Parker), et un test du texte imprimé par une méthode informatique : trente-quatre et cinquante-deux endroits changés.
@@ -118,6 +122,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** Pas d'erreur décisive. La meilleure critique vise le texte d'avant l'an 200, que l'argument ne prétend pas atteindre avec certitude. (aucune erreur décisive trouvée, force : moyenne)
 - **Défense tentée :** Les traductions modernes partent du grec, et ce grec se vérifie en comparant de nombreuses copies. Quand les éditeurs ont repris les lettres catholiques et les Actes avec une méthode informatique nouvelle, ils n'ont changé le texte principal qu'en trente-quatre et cinquante-deux endroits. Le texte qui circulait dans l'Antiquité est donc connu pour l'essentiel, et les doutes sont localisés.
 - **Faits contrôlés :** Koester, Petersen et Parker tiennent les plus anciens papyrus pour le produit d'une révision alexandrine de la fin du IIe siècle. [exact] ; La même thèse juge improbable, vu la diversité des papyrus, qu'ils soient seulement le produit d'une recension alexandrine de la fin du IIe siècle. [exact] ; La nouvelle méthode a changé le texte du Nestle-Aland en trente-quatre endroits dans les épîtres catholiques et cinquante-deux dans les Actes. [exact]
+- **Motif de Claude :** Une révision possible à Alexandrie limite ce que l'on sait du texte d'avant 200, mais les formes différentes sont connues et comparables. L'image du téléphone, seule visée, est donc bien écartée.
+- **Motif de Codex :** Même si plusieurs versions circulaient dans l’Antiquité, on peut encore les comparer en grec et traduire directement ces textes. Une incertitude sur les premiers états du livre ne rend donc pas son contenu inaccessible.
 - **Sources ajoutées :** S-3377, S-3378
 
 ## P-100 En moyenne, aller régulièrement au culte va avec une meilleure santé, pas avec une pire
