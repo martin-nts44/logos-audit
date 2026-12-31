@@ -70,6 +70,26 @@ Une ligne dans `src/lib/langues.ts`, une police dans `src/styles/polices.css` si
 
 Le contrôle est fait par un Claude qui n'a pas traduit (anglais, allemand, espagnol, portugais : par l'agent principal). Codex a relu l'échantillon mais s'est arrêté, faute de crédit, avant de rendre ses notes. L'échantillon date d'avant les corrections. Le hindi montre sa limite : aucune erreur sur 20 fiches, 41 sur 411. **Les langues non relues en entier contiennent donc sûrement encore des erreurs de sens.**
 
+### Les fiches de la nuit du 31 décembre 2026
+
+Environ 220 fiches ajoutées ou refaites par langue, traduites par Claude (Haiku ou Sonnet). Codex, qui n’a pas traduit, en a relu 24 au hasard dans six langues.
+
+| Langue | Fiches avec au moins une erreur de sens, sur 24 | Relecture ensuite, avant la limite de Codex |
+| :--- | ---: | :--- |
+| Turc | 22 | @@TR@@ |
+| Bengali | 18 | lots 1 à 4 sur 6, 25 fiches corrigées |
+| Hindi | 18 | lots 1 et 2 sur 6, 30 |
+| Chinois | 16 | lots 1 et 2 sur 6, 4 |
+| Indonésien | 16 | lots 1 et 2 sur 6, 7 |
+| Hébreu | 13 | lots 1 à 3 sur 6, 22 |
+| Arabe | pas d’échantillon | lot 1 sur 7, 18 |
+| Ourdou | pas d’échantillon | lot 1 sur 7, 15 |
+| Anglais, allemand, russe | pas d’échantillon | lots 1 à 3 sur 7 ; 4, 3 et 4 |
+| Espagnol, portugais | pas d’échantillon | lots 1 à 3 sur 7 ; aucune |
+| Grec, latin | pas d’échantillon | lot 1 sur 7 ; 3 et aucune rangée |
+
+Un lot compte 30 fiches. Le relecteur était plus sévère sur l’échantillon que sur les lots : les deux colonnes ne se comparent pas. **À faire avant de se fier à ces langues : relire le reste, en commençant par le turc, le hindi, l’arabe et l’ourdou.** Le contrôle des mots à deux sens est utile : « violer un devoir » était devenu un viol en cinq langues (P-011).
+
 ## Limites
 
 - Des IA ont écrit et traduit ces textes. Aucune personne parlant ces langues ne les a relus. Chaque page étrangère le dit.
