@@ -640,10 +640,11 @@ class Cerveau extends Plugin {
     this.addCommand({ id: 'ouvrir', name: 'Ouvrir le cerveau', callback: () => this.montrer() });
     const bientot = debounce(() => this.relire(), 1200, true);
     this.app.workspace.onLayoutReady(async () => {
-      await this.relire();
+      // Écouter avant de lire : un changement pendant la première lecture serait perdu.
       for (const e of ['create', 'modify', 'delete', 'rename']) {
         this.registerEvent(this.app.vault.on(e, (f) => { if (/\.md$/.test(f.path) && !IGNORER.test(f.path) || e !== 'modify') bientot(); }));
       }
+      await this.relire();
       if (!this.app.workspace.getLeavesOfType(TYPE_VUE).length) this.montrer();
     });
   }
