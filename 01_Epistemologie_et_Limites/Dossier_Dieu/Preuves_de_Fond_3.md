@@ -23,7 +23,7 @@ tags: [recherche, dieu, dossier, pour]
 | P-173 | Chaque chose ne sait faire que son travail : un autre les a accordées (Mardan-Farrukh, zoroastrien) | Affaibli |
 | P-174 | Aux portes de la mort, on raconte partout la même chose : c’est donc un lieu réel | Affaibli |
 | P-175 | Les ordinateurs de la NASA ont retrouvé le jour manquant de Josué | Réfuté |
-| P-176 | On a envie de dire merci d’exister : il faut donc quelqu’un à remercier | Ouvert |
+| P-176 | On a envie de dire merci d’exister : il faut donc quelqu’un à remercier | Affaibli (version 2) |
 
 ## P-168 La première cause est un esprit, car une idée abstraite ne cause rien (William Lane Craig)
 
@@ -149,7 +149,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-176 On a envie de dire merci d’exister : il faut donc quelqu’un à remercier
 
-**Verdict :** Ouvert (juge 1, Claude : affaibli ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : affaibli ; juge 2, Codex : ouvert)
 
 - **Vise :** L’idée que la reconnaissance d’exister se comprend aussi bien sans personne à remercier
 - **L'argument** (G. K. Chesterton, Orthodoxy, 1908) : Certains jours, on se sent reconnaissant d’être en vie, devant un enfant qui naît ou un beau matin. Chesterton le raconte : il se sentait reconnaissant, sans bien savoir envers qui. Les enfants remercient le père Noël pour des jouets. Ne pourrais-je remercier personne, demande-t-il, pour ce cadeau d’anniversaire qu’est la naissance ? Car remercier, c’est remercier quelqu’un. On ne dit pas merci à un hasard. Si cette reconnaissance est juste, et non une illusion, il faut quelqu’un à qui elle s’adresse, et qui ait voulu donner la vie. Ce sentiment si commun est donc un signe de Dieu.
@@ -159,6 +159,22 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 1 :** On peut être reconnaissant qu'une chose soit sans supposer un donateur, et un sentiment ne garantit pas que son objet existe : le « il faut quelqu'un » ne suit pas. Il reste que la foi donne un cadre cohérent à cette impression de cadeau.
 - **Motif du juge 2 :** Pour les uns, on peut être reconnaissant de vivre sans penser à un donateur. Pour les autres, cette explication laisse de côté ce qui distingue un merci de la simple joie de vivre, et rien ici ne tranche entre ces deux lectures.
 - **Sources :** S-5925, S-5926, S-5927
+
+### P-176, version 2 (lot R-24)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
+
+- **Résumé de la tentative :** Un vrai merci s’adresse à quelqu’un : le défenseur a raison sur le mot. Mais le sentiment ne prouve pas qu’il est à sa place, ni qu’il y a quelqu’un pour le recevoir.
+- **Élément neuf :** L’accord signalé par l’encyclopédie de Stanford : la gratitude au sens propre s’adresse à quelqu’un, le reste s’appelle plutôt être content.
+- **Cible précisée :** L’idée que l’envie de dire merci d’exister ne prouve pas qu’il y ait quelqu’un à remercier
+- **Critique, version 2 :** Accordons au défenseur ce qu’il dit du mot. Selon l’encyclopédie de philosophie de Stanford, beaucoup de philosophes pensent qu’une vraie gratitude s’adresse à quelqu’un. Dire « je suis reconnaissant qu’il ait fait beau », c’est seulement dire qu’on en est content. Mais cela ne suffit pas. Il faut encore savoir si, devant la vie, notre sentiment est un vrai merci ou une grande joie. Et s’il est un merci, il peut se tromper d’adresse, comme on peut avoir peur dans le noir sans qu’il y ait personne. Le sentiment ne peut pas prouver lui-même qu’il est à sa place. Enfin, si une vie heureuse appelait un merci à quelqu’un, une vie détruite par la douleur appellerait un reproche à la même personne.
+- **Réplique, version 2 :** C’est vrai : un sentiment peut se tromper. Mais la remarque sur le mot a une conséquence. Celui qui ne croit à aucun donateur ne garde pas la même chose sous un autre nom : il garde une joie, et il doit renoncer au merci. Beaucoup de gens trouvent que c’est une perte, et que « content » dit trop peu. Michael Lacewing demande lui aussi si la foi n’offre pas un cadre plus riche pour ce sentiment. L’argument montre donc un prix de l’incroyance. Il ne montre pas que Dieu existe, car une idée peut nous manquer sans être vraie. Et le reproche reste la question la plus dure : les beaux jours ne peuvent pas compter seuls comme des signes.
+- **Attaque tentée :** L’argument suppose que le sentiment est un vrai merci, et non une joie d’exister. C’est justement ce qu’il faudrait établir : le sentiment ne porte pas sa preuve. (type : logique, force : moyenne)
+- **Défense tentée :** Les philosophes s’accordent de plus en plus à dire qu’une vraie gratitude s’adresse à quelqu’un. Celui qui refuse tout donateur ne garde donc pas la même chose : il garde une joie, pas un merci.
+- **Faits contrôlés :** « A consensus is emerging » : l’analyse doit porter sur la gratitude envers quelqu’un ; l’autre sens est « more or less identical » à l’appréciation ou à la joie. [exact] ; Le résumé se termine par cette question. [exact]
+- **Motif de Claude :** Même si un vrai merci demande un destinataire, le sentiment ne prouve pas qu’il est à sa place : l’argument suppose ce point au lieu de le montrer. Il reste une version modeste, où l’incroyant doit renoncer à une part de cette gratitude.
+- **Motif de Codex :** Si la vie est un don volontaire, il y a bien quelqu’un à remercier. Le sentiment de gratitude explique pourquoi cette idée attire, mais il ne permet pas de savoir si la vie a été donnée volontairement.
+- **Sources ajoutées :** S-5926, S-5927
 
 ## Liens du coffre
 - [[00_INDEX]]

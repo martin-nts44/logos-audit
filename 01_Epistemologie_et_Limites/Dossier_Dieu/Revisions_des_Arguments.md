@@ -272,8 +272,8 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 
 | | Résolus au départ | Résolus à la fin |
 | :--- | ---: | ---: |
-| Contre Dieu | 132 sur 190 | 266 sur 289 |
-| Pour Dieu | 55 sur 65 | 153 sur 164 |
+| Contre Dieu | 132 sur 190 | 268 sur 289 |
+| Pour Dieu | 55 sur 65 | 155 sur 164 |
 
 **Arguments nouveaux : 198** (99 contre, 99 pour), dont 198 jugés.
 
@@ -282,7 +282,7 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 | Contre Dieu | 13 | 33 | 16 | 31 | 6 |
 | Pour Dieu | 24 | 44 | 14 | 12 | 5 |
 
-**Second passage : 126 entrées**, 126 rejugées, 43 verdicts changent. Faits contrôlés : 392, dont 329 exacts, 60 imprécis, 3 faux, 0 non vérifiables. Cartes d'arguments ouverts : 59. Sans élément neuf : 2.
+**Second passage : 130 entrées**, 130 rejugées, 47 verdicts changent. Faits contrôlés : 400, dont 337 exacts, 60 imprécis, 3 faux, 0 non vérifiables. Cartes d'arguments ouverts : 59. Sans élément neuf : 2.
 
 Témoins, part des verdicts redonnés à l’identique :
 
@@ -300,6 +300,7 @@ Témoins, part des verdicts redonnés à l’identique :
 | R-21 | 100 % | 100 % |
 | R-22 | 100 % | 100 % |
 | R-23 | 90 % | 90 % |
+| R-24 | 90 % | 90 % |
 
 ### Second passage, entrée par entrée
 
@@ -431,6 +432,10 @@ Témoins, part des verdicts redonnés à l’identique :
 | O-327 | L’Évangile de Marc est bâti sur l’Iliade et l’Odyssée | Affaibli | Affaibli | La comparaison en grec de la tempête chez Marc (4, 35-41) et dans Jonas 1, puis avec le chant 10 de l’Odyssée. | Dans la scène de la tempête, les mots grecs de Marc rejoignent ceux de Jonas, pas une scène d’Ulysse. Un écho d’Homère reste possible, le livre bâti sur Homère n’est pas établi. |
 | P-112 | Le Coran a annoncé la victoire des Romains quand tout les donnait perdus | Affaibli | Affaibli | L’article entier de Tommaso Tesei : les annonces voisines ont été écrites après les faits, et il place le verset après 628. Seul le résumé avait été lu avant. | Les annonces voisines ont été écrites après la victoire : elles ne prouvent ni que le pari était courant, ni que le verset est tardif. Sa date reste le point décisif. |
 | P-183 | Osée et Amos parlent de la sortie d’Égypte sans nommer Babylone : c’est un indice contre une invention de l’exil | Affaibli | Ouvert | Une lecture de l’hébreu verset par verset : Osée nomme l’Égypte et l’Assyrie ensemble cinq fois, et les rappels de la sortie se trouvent dans les mêmes poèmes. | L’indice porte maintenant sur les versets eux-mêmes : en Osée 11 et 12, la sortie d’Égypte est liée à la menace assyrienne. Cela reste un indice, pas une date. |
+| O-308 | Des habitants sur d’autres mondes ruineraient la foi chrétienne | Affaibli | Réfuté | La réponse de Guillaume de Vaurouillon, franciscain mort en 1463 : la mort du Christ sur cette terre suffirait même pour une infinité de mondes. | Guillaume de Vaurouillon avait déjà accordé les deux idées au XVe siècle. La contradiction annoncée par Paine n’existe pas ; il reste une question ouverte pour les chrétiens. |
+| O-331 | C’est Paul, et non Jésus, qui a inventé le christianisme | Affaibli | Réfuté | Le récit des Actes sur Antioche (11, 19-26) : des croyants y prêchent à des Grecs avant que Barnabas aille chercher Paul. | Ni la foi en la résurrection, ni la prédication à des non-juifs ne commencent avec Paul. Il a beaucoup façonné le christianisme, il ne l’a pas inventé. |
+| P-154 | Le mot « jour » est écrit 365 fois dans le Coran | Affaibli | Réfuté | La même règle de comptage appliquée ici à d’autres mots du temps : « nuit » 87 fois, « heure » 48, « année » 16. | La règle qui donne 365 pour « jour » ne donne rien pour « nuit », « heure » ou « année ». L’accord est réel, mais choisi après coup : il ne prouve pas une intention. |
+| P-176 | On a envie de dire merci d’exister : il faut donc quelqu’un à remercier | Ouvert | Affaibli | L’accord signalé par l’encyclopédie de Stanford : la gratitude au sens propre s’adresse à quelqu’un, le reste s’appelle plutôt être content. | Un vrai merci s’adresse à quelqu’un : le défenseur a raison sur le mot. Mais le sentiment ne prouve pas qu’il est à sa place, ni qu’il y a quelqu’un pour le recevoir. |
 
 ### Arguments ouverts : la prémisse qui décide
 

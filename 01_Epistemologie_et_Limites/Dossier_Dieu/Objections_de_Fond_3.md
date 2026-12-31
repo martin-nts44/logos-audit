@@ -24,7 +24,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-305 | Les papyrus conservés de Joseph Smith ne contiennent pas le livre d’Abraham | Tient |
 | O-306 | Un concile a condamné un pape comme hérétique : l’enseignement d’un pape peut donc égarer | Tient |
 | O-307 | Un être parfait n’aurait pas besoin qu’on l’adore | Affaibli |
-| O-308 | Des habitants sur d’autres mondes ruineraient la foi chrétienne | Affaibli |
+| O-308 | Des habitants sur d’autres mondes ruineraient la foi chrétienne | Réfuté (version 2) |
 
 ## O-299 Exister n’est pas une qualité de plus : on ne peut pas tirer Dieu de sa définition
 
@@ -193,7 +193,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-308 Des habitants sur d’autres mondes ruineraient la foi chrétienne
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** La foi chrétienne en un salut donné une fois, sur la Terre ; pas l’existence de Dieu, ni les religions qui n’ont pas d’incarnation
 - **L'objection** (Thomas Paine, The Age of Reason, première partie, 1794) : En 1794, Thomas Paine regarde le ciel. S’il existe autant de mondes que d’étoiles, écrit-il, l’histoire chrétienne devient petite et ridicule. Pourquoi le créateur de millions de mondes viendrait-il mourir dans le nôtre ? Et les autres ? Ou bien Dieu délaisse tous les autres pour venir mourir ici. Ou bien le Fils de Dieu va de monde en monde, dans une suite sans fin de morts, et c’est absurde. Paine conclut que les deux croyances ne peuvent pas tenir dans le même esprit. Aujourd’hui, on connaît plus de six mille planètes autour d’autres étoiles. La découverte d’un autre peuple intelligent ferait donc tomber une foi centrée sur la Terre.
@@ -203,6 +203,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Paine ne retient que deux cas, alors qu'un seul acte valable pour tous, ou une autre action de Dieu ailleurs, sont possibles sans contradiction : la foi ne tomberait donc pas forcément. Il reste une vraie difficulté pour ceux qui lient le salut à la seule descendance d'Adam.
 - **Motif du juge 2 :** Paine suppose que pour sauver plusieurs peuples, il faudrait mourir chez chacun d’eux. La possibilité qu’un seul acte sur Terre profite à tous suffit à écarter la contradiction annoncée.
 - **Sources :** S-5884, S-5885, S-5886, S-5887, S-5888, S-5890
+
+### O-308, version 2 (lot R-24)
+
+**Verdict en vigueur :** Réfuté (Claude : réfuté ; Codex : réfuté). Il change.
+
+- **Résumé de la tentative :** Guillaume de Vaurouillon avait déjà accordé les deux idées au XVe siècle. La contradiction annoncée par Paine n’existe pas ; il reste une question ouverte pour les chrétiens.
+- **Élément neuf :** La réponse de Guillaume de Vaurouillon, franciscain mort en 1463 : la mort du Christ sur cette terre suffirait même pour une infinité de mondes.
+- **Cible précisée :** L’idée que l’on ne peut pas croire à la fois au salut chrétien et à d’autres mondes habités sans se contredire ; pas l’existence de Dieu, ni les religions qui n’ont pas d’incarnation
+- **Réponse, version 2 :** Paine pense que ces deux idées ne tiennent pas dans le même esprit. Or un théologien les avait déjà réunies trois siècles avant lui. Guillaume de Vaurouillon, un franciscain mort en 1463, se demandait si d’autres mondes pouvaient être habités. Pour lui, leurs habitants ne descendraient pas d’Adam et n’auraient pas hérité de son péché. Et la mort du Christ sur cette terre pourrait les racheter, même s’il existait une infinité de mondes, sans qu’il doive mourir de nouveau ailleurs. Les deux cas de Paine ne sont donc pas les seuls. José Funes, alors directeur de l’Observatoire du Vatican, donnait une réponse proche en 2008. On peut trouver cette réponse étrange. Elle ne contient pas de contradiction.
+- **Réplique, version 2 :** C’est exact, et la thèse forte de Paine tombe. Il faut pourtant voir ce qui reste. Montrer que deux idées peuvent aller ensemble ne montre pas qu’elles vont bien ensemble. Dans cette réponse, des peuples entiers seraient sauvés par un événement survenu sur une autre planète, qu’ils n’apprendraient sans doute jamais. Aucun texte fondateur ne le dit : c’est une solution de théologien. Il reste donc une question ouverte pour les chrétiens, et une surprise possible si l’on trouvait un jour d’autres êtres intelligents. Mais une question sans réponse dans les textes n’est pas une contradiction, et Paine annonçait une contradiction.
+- **Attaque tentée :** Paine dit que les deux croyances ne tiennent pas dans le même esprit. Un théologien les a tenues ensemble trois siècles avant lui : une seule mort peut valoir pour une infinité de mondes. (type : fait, force : forte)
+- **Défense tentée :** La foi chrétienne lie le salut à un événement survenu une fois, sur une planète. D’autres peuples ne l’apprendraient sans doute jamais. Rien dans les textes fondateurs ne dit ce qu’il en serait d’eux.
+- **Faits contrôlés :** Il écrit que le Christ peut racheter ces habitants, même si les mondes étaient infinis, et qu’il ne conviendrait pas qu’il meure de nouveau ailleurs. [exact] ; Ils n’auraient pas contracté le péché, puisque leur humanité ne vient pas d’Adam. [exact]
+- **Motif de Claude :** Paine annonce une contradiction et ne laisse que deux issues. Vaurouillon en décrit une troisième, une seule mort du Christ qui vaut pour tous les mondes : elle peut sembler étrange, mais elle suffit à faire tomber l’incompatibilité.
+- **Motif de Codex :** Une seule mort pourrait, sans contradiction, bénéficier aux habitants de plusieurs mondes. Cette possibilité suffit à écarter le choix imposé par Paine entre les abandonner et mourir sur chaque planète.
+- **Sources ajoutées :** S-3420
 
 ## Liens du coffre
 - [[00_INDEX]]

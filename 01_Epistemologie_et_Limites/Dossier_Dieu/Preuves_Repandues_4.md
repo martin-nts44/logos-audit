@@ -25,7 +25,7 @@ tags: [recherche, dieu, dossier, pour]
 | P-151 | L’athéisme demande autant de foi que la croyance | Affaibli |
 | P-152 | À Zeitoun, des foules ont vu la Vierge au-dessus d’une église | Affaibli |
 | P-153 | Les stigmates de Padre Pio sont inexplicables | Affaibli (version 2) |
-| P-154 | Le mot « jour » est écrit 365 fois dans le Coran | Affaibli |
+| P-154 | Le mot « jour » est écrit 365 fois dans le Coran | Réfuté (version 2) |
 | P-155 | La Terre est à la bonne distance du Soleil : quelqu’un l’a donc placée là | Réfuté |
 
 ## P-144 Le nom de Dieu est inscrit dans notre ADN
@@ -198,7 +198,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-154 Le mot « jour » est écrit 365 fois dans le Coran
 
-**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** L’idée que ces comptes de mots pourraient être un hasard ou un choix ; pas la valeur religieuse du Coran
 - **L'argument** (Abd al-Razzaq Nawfal, auteur d’un livre sur le miracle des nombres dans le Coran ; le site Masjid Tucson défend aussi ce calcul) : Une année a 365 jours. Or le mot « jour » est écrit 365 fois dans le Coran, et le mot « mois » douze fois. Abd al-Razzaq Nawfal a publié un livre sur ces accords de nombres, et ces deux comptes circulent partout en ligne. Le Coran a été récité par morceaux, pendant plus de vingt ans, dans des circonstances très diverses. Il semble difficile de compter les mots à mesure et de viser ces nombres. Un tel accord avec le calendrier ne peut pas être dû au hasard. Il montre que l’auteur du livre est aussi l’auteur du monde.
@@ -208,6 +208,22 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 1 :** Le nombre 365 dépend d'une règle de tri non annoncée à l'avance : d'autres règles donnent 375, 405 ou 475. Un accord choisi après coup parmi beaucoup de comptes possibles n'exclut pas le hasard, et l'année du Coran compte d'ailleurs environ 354 jours.
 - **Motif du juge 2 :** On trouve bien 365 en écartant notamment « votre jour » et « leur jour ». Faute de raison donnée à l’avance de retenir ce compte parmi tant d’autres, cet accord avec l’année solaire ne permet pas d’écarter une coïncidence.
 - **Sources :** S-5728, S-5729, S-5730, S-5731, S-5736
+
+### P-154, version 2 (lot R-24)
+
+**Verdict en vigueur :** Réfuté (Claude : réfuté ; Codex : réfuté). Il change.
+
+- **Résumé de la tentative :** La règle qui donne 365 pour « jour » ne donne rien pour « nuit », « heure » ou « année ». L’accord est réel, mais choisi après coup : il ne prouve pas une intention.
+- **Élément neuf :** La même règle de comptage appliquée ici à d’autres mots du temps : « nuit » 87 fois, « heure » 48, « année » 16.
+- **Cible précisée :** L’idée que cet accord de nombres peut être un hasard trouvé après coup ; pas la valeur religieuse du Coran
+- **Critique, version 2 :** Nous avons refait le compte sur le texte arabe. On trouve bien 365, mais avec une règle précise : le mot au singulier, sans « votre jour » ni « leur jour », sans « deux jours », sans les pluriels et sans « ce jour-là ». D’autres règles donnent 375, 405 ou 475. Appliquons alors la bonne règle aux autres mots du temps. « Nuit » y est 87 fois, et non 365. « Heure » y est 48 fois, et non 24. « Année » y est 16 fois. La règle ne suit donc pas le calendrier : elle réussit pour deux mots et échoue pour les autres. De plus, l’année du Coran a douze mois lunaires, soit environ 354 jours. Le site IslamQA cite lui-même une étude musulmane pour qui ce miracle des nombres n’est pas réel.
+- **Réplique, version 2 :** Les deux accords sont exacts, et ils sortent de la même règle : 365 pour « jour », douze pour « mois ». C’est ce qui frappe, et ce n’est pas une tricherie. Mais un défenseur devrait dire pourquoi cette règle vaut pour ces deux mots et pas pour « nuit » ou « heure ». Un livre contient des milliers de mots, et le monde ne manque pas de nombres connus. En cherchant longtemps, on trouve quelques accords, puis on ne parle que de ceux-là. Le Coran, lui, ne dit nulle part que ses mots ont été comptés. Il reste une curiosité réelle, facile à vérifier. Elle ne montre pas une intention. Et cela n’enlève rien à ce que ce texte vaut pour un musulman.
+- **Attaque tentée :** La règle qui donne 365 pour « jour » donne 87 pour « nuit », 48 pour « heure » et 16 pour « année ». Elle ne suit donc pas le calendrier. (type : calcul, force : forte)
+- **Défense tentée :** Deux nombres du calendrier sortent avec la même règle : 365 pour « jour » et 12 pour « mois ». Ce double accord est réel et facile à vérifier.
+- **Faits contrôlés :** Comptage par script sur les 6 236 versets : layl et layla 87, sāʿa 48, sana 16 (et ʿām 7) ; « jour » 365, « mois » 12. [exact] ; « Mois » au singulier : 12 fois ; 21 en comptant duel et pluriels. [exact]
+- **Motif de Claude :** Le compte de 365 dépend d’une règle parmi d’autres, et cette même règle échoue pour « nuit », « heure » et « année ». Dire que l’accord ne peut pas être un hasard est donc une erreur : on n’a retenu que les réussites parmi de très nombreux essais possibles.
+- **Motif de Codex :** La même règle donne les nombres attendus pour « jour » et « mois », mais échoue pour « nuit » et « heure ». Retenir après coup les deux réussites parmi tant de choix possibles ne permet pas d’exclure le hasard.
+- **Sources ajoutées :** S-5728
 
 ## P-155 La Terre est à la bonne distance du Soleil : quelqu’un l’a donc placée là
 

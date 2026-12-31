@@ -23,7 +23,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-328 | Jésus a étudié en Inde pendant ses années inconnues | Réfuté |
 | O-329 | Dès l’Antiquité, Épicure a posé contre Dieu une question restée sans réponse | Réfuté |
 | O-330 | Une femme, la papesse Jeanne, a été pape au IXe siècle | Réfuté |
-| O-331 | C’est Paul, et non Jésus, qui a inventé le christianisme | Affaibli |
+| O-331 | C’est Paul, et non Jésus, qui a inventé le christianisme | Réfuté (version 2) |
 | O-332 | La naissance de Jésus à Bethléem n’est pas établie | Tient |
 
 ## O-323 Le Coran confirme la Torah et l’Évangile, puis il les contredit
@@ -157,7 +157,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-331 C’est Paul, et non Jésus, qui a inventé le christianisme
 
-**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** L’idée que la foi en la mort et la résurrection du Christ vient des premiers disciples de Jésus ; pas l’existence de Dieu
 - **L'objection** (Hyam Maccoby, The Mythmaker: Paul and the Invention of Christianity, 1986) : Jésus était juif et annonçait le royaume de Dieu à des Juifs. On ne conserve aucun écrit de lui. Paul ne l’a pas suivi pendant sa vie. Pourtant, ses lettres comptent parmi les plus anciens textes chrétiens conservés. C’est lui qui prêche aux non-juifs le salut par la mort et la résurrection du Christ, sans leur imposer toute la loi de Moïse. Pour Hyam Maccoby, Paul a donc inventé une religion nouvelle, que Jésus n’aurait pas reconnue. Paul écrit d’ailleurs que son évangile ne lui vient pas d’un homme, et il s’est opposé en face à Pierre. Le christianisme d’aujourd’hui viendrait de Paul, pas de Jésus.
@@ -167,6 +167,22 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Contre la cible, l'argument se trompe sur l'ordre des faits : Paul persécutait déjà des croyants et dit avoir reçu le résumé de foi sur la mort et la résurrection. Son grand rôle auprès des non-juifs est réel, mais ce n'est pas l'invention de cette foi, et la réplique admet qu'elle commence avant lui.
 - **Motif du juge 2 :** Paul dit avoir reçu le récit de la mort et de la résurrection du Christ. On peut douter de l’étendue de son accord avec Pierre, mais leur désaccord sur la conduite à tenir envers les non-juifs ne montre pas que Paul a inventé ce récit.
 - **Sources :** S-6084, S-6085, S-6086, S-6087, S-6088
+
+### O-331, version 2 (lot R-24)
+
+**Verdict en vigueur :** Réfuté (Claude : réfuté ; Codex : réfuté). Il change.
+
+- **Résumé de la tentative :** Ni la foi en la résurrection, ni la prédication à des non-juifs ne commencent avec Paul. Il a beaucoup façonné le christianisme, il ne l’a pas inventé.
+- **Élément neuf :** Le récit des Actes sur Antioche (11, 19-26) : des croyants y prêchent à des Grecs avant que Barnabas aille chercher Paul.
+- **Cible précisée :** L’idée que la foi en la mort et la résurrection du Christ, prêchée aussi à des non-juifs, existait avant Paul ; pas l’existence de Dieu
+- **Réponse, version 2 :** Trois faits s’y opposent. D’abord, Paul persécutait des croyants avant de croire : leur foi existait donc avant lui. Ensuite, il cite aux Corinthiens un résumé de cette foi, la mort pour les péchés, la résurrection, l’apparition à Pierre et aux douze. Il précise qu’il l’a « aussi reçu », et que les autres apôtres prêchent la même chose (15, 3-11). Enfin, même l’ouverture aux non-juifs ne commence pas avec lui. Selon les Actes, des croyants de Chypre et de Cyrène annoncent Jésus à des Grecs, à Antioche. C’est seulement après que Barnabas va chercher Paul à Tarse. Et c’est dans cette ville que les disciples reçoivent le nom de chrétiens (11, 19-26). Paul rejoint donc un mouvement déjà en marche.
+- **Réplique, version 2 :** Les Actes sont écrits plus tard, par un auteur qui aime montrer l’accord entre tous. Leur récit sur Antioche peut être arrangé. Mais les lettres de Paul suffisent sur le point principal : il reçoit cette foi, il ne la crée pas, et il l’écrit à des gens qui connaissent Pierre au moins de nom. La part de vérité de Maccoby est ailleurs. Paul a donné à cette foi ses plus anciens écrits, il a défendu l’entrée des non-juifs sans toute la loi, et cela a pesé dans la séparation d’avec le judaïsme. On peut donc dire qu’il a beaucoup façonné le christianisme. On ne peut pas dire qu’il l’a inventé. La distance entre ce que Jésus annonçait et ce que l’on a cru de lui reste une vraie question, mais elle commence avant Paul.
+- **Attaque tentée :** Selon les Actes, la prédication à des Grecs commence à Antioche avant l’arrivée de Paul, et des communautés croyaient déjà avant lui. (type : fait, force : forte)
+- **Défense tentée :** Paul a donné à cette foi sa forme la plus durable et ses premiers écrits. Ce qui nous reste du début passe surtout par lui et par les Actes, favorables à l’accord.
+- **Faits contrôlés :** Actes 11, 19-26 : annonce aux Grecs (20), envoi de Barnabas (22), recherche de Saul à Tarse (25), nom de chrétiens à Antioche (26). [exact] ; 1 Corinthiens 15, 3-5 et 15, 11. [exact]
+- **Motif de Claude :** Les lettres de Paul suffisent contre la cible : il a persécuté des croyants avant de croire, et il dit avoir reçu le résumé de foi qu’il transmet. Qu’il ait beaucoup façonné le christianisme ne montre pas qu’il l’a inventé.
+- **Motif de Codex :** Paul dit avoir reçu le récit de la mort et de la résurrection qu’il prêche avec les autres apôtres. Même si la date des premières prédications aux non-juifs reste moins sûre, il ne peut avoir inventé cette foi qu’il a reçue.
+- **Sources ajoutées :** S-3421, S-6130
 
 ## O-332 La naissance de Jésus à Bethléem n’est pas établie
 
