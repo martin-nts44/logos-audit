@@ -32,28 +32,31 @@ Consigne : `C:\Users\PC\.t3-personal\projects\logos-audit\Consigne_nuit_2.md`. C
 - 02:49 Site : 26 fiches en 15 langues ; 54 autres en version simple relue, en traduction.
 - 02:50 R-16 (12 objections qui tenaient, attaquées par la meilleure réponse publiée) assemblé et jugé par Claude.
 
-## Feuilles des juges
-| Feuille | Claude | Codex |
-| :--- | :--- | :--- |
-| J-03 (6), J-04 (20), J-05 (20), J-06 (14), J-07 (20) | fait | attend 03:02 |
-| R-12, R-13, R-14 (22 lignes), R-15 (17), R-16 (22) | fait | attend 03:02 |
+- 03:00 A23 et A24 ajoutés (autres traditions, 8 et 8). Dossier : 351 arguments, 48 contre et 48 pour ajoutés.
+- 03:07 **Codex revenu, toutes les feuilles jugées par les deux juges** : J-03 à J-08, R-12 à R-17. Verdicts rangés. Résolus : 195 sur 238 contre, 95 sur 113 pour.
 
-## En cours (agents lancés, voir _tmp/lots/)
+## Feuilles des juges
+J-03 à J-08 et R-12 à R-17 : les deux avis sont rangés. Prochaines feuilles : J-09 (A25, A26), R-18, R-19, puis J-10 (A27, A28).
+
+## En cours (agents lancés à 03:07, voir _tmp/lots/)
 | Tâche | Sortie attendue | Modèle |
 | :--- | :--- | :--- |
-| R-17 (12 affaiblis, six par camp, tirés au sort) : attaque et défense | R-17_attaque.json, R-17_defense.json | Opus moyen |
-| Contrôle A23 et A24 (autres traditions, 8 + 8, rendus) | A23_A24_controles.json | Sonnet moyen |
+| Cartes des 24 arguments « ouvert » des deux juges | cartes_2.json, cartes_3.json | Opus moyen |
+| R-18 (10) et R-19 (8), nouvelles entrées en désaccord : attaque et défense | R-18_attaque.json, R-18_defense.json, R-19_… | Opus moyen |
+| Contrôle A25 et A26 (8 contre, 8 pour) | A25_A26_controles.json | Sonnet moyen |
+| Recherche A27 (10 contre, répandues) | A27.json | Sonnet moyen |
 | Site : 54 fiches, 8 langues (Haiku) et 7 langues (Sonnet bas) | _tmp/langues/2-<code>, data/langues | |
+
+À lancer dès qu'une place se libère : A28 (10 pour, répandues, pistes écrites), puis A29 (contre, fond) et A30 (pour, fond), numéros déjà réservés dans dossier.mjs.
 
 Trois fichiers Lean faits (le maximum) : Caillou, Mal_Possible, Explication_Possible.
 
 ## Prochaine action exacte
-1. A23, A24 : `integrer_lot.mjs` avec A23_A24_controles.json, ajouter Objections_Autres_Traditions et Preuves_Autres_Traditions à 00_INDEX.md, `nouvelles J-08`, commit, juge Claude neuf.
-2. 03:04 : Codex (gpt-6.3-astra, high) sur toutes les feuilles : R-12 à R-16, J-03 à J-08. Puis `integrer_nouvelles J-NN`, `fiches`, commit.
-3. R-17 : faits, contrôle, choix, assembler, juges.
-4. Ouverts des deux juges : une carte pour chacun (consigne_cartes.md, `revisions.mjs cartes`).
-5. Site : troisième série (A23, A24, R-12 à R-17 une fois jugés), puis catalogue des phrases d'interface, puis syriaque.
-6. Rapport, mémoire, journal à partir de 05:30.
+1. Cartes : relire, `revisions.mjs cartes _tmp/lots/cartes_2.json` puis cartes_3, `fiches`, commit.
+2. A25, A26 : `integrer_lot.mjs` avec A25_A26_controles.json, ajouter Objections_Repandues_3 et Preuves_Repandues_3 à 00_INDEX.md, `nouvelles J-09`, commit, juges Claude neuf et Codex.
+3. R-18, R-19 : faits, contrôle, choix, assembler, juges.
+4. Site : troisième série (A23 à A26, versions rejugées R-12 à R-17) en version simple vers 4h, relecture, traductions. Puis phrases d'interface, puis syriaque.
+5. Rapport, mémoire, journal à partir de 05:30.
 
 ## À traduire à la fin (interface du site)
 « Ce qui décide » ; « Pourquoi un croyant peut garder sa position » ; « Pourquoi un incroyant peut garder la sienne » ; « Ce qui la rendrait plus probable » ; « Ce qui la rendrait moins probable » ; « Élément neuf ».
@@ -64,7 +67,12 @@ Trois fichiers Lean faits (le maximum) : Caillou, Mal_Possible, Explication_Poss
 - Un vérificateur a fait un appel gratuit de découverte à Firecrawl, service exclu ; rien payé, rien utilisé.
 - Auteur et juge Claude donnent le même verdict pour 43 nouveaux sur 46 : c'est le même modèle, seul l'avis de Codex est indépendant.
 
+- O-227 : « livres écrits 150 à 200 ans après » vise les livres conservés ; Ibn Ishaq lui-même est mort 135 ans après (alerte de Codex, le texte le dit à part mais la phrase est trop large).
+- O-080 : l'étude de Kinney et Stein est datée 2022, un ancien témoin dit 2021 (alerte du juge Claude).
+- P-017 : affaibli selon Claude, ouvert selon Codex, déjà rejugé cette nuit : reste non résolu.
+
 ## Choix faits à la place du responsable
+- R-18, R-19 : second passage sur des entrées nouvelles en désaccord (section 6, point 7 de la consigne).
 - Désaccords : 9 traités par une nouvelle version (le désaccord porte sur un fait ou un exemple), 3 par deux entrées resserrées (O-088, O-090, O-172).
 - Ouvertes avec juges d'accord : une carte, sans nouveau jugement, car leur texte ne change pas.
 - Agent du site lancé tout de suite et non à 4h30 : demande du responsable.
