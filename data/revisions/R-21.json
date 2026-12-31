@@ -1,0 +1,625 @@
+[
+ {
+  "id": "O-103",
+  "resume": "La meilleure défense porte sur Jéricho et sur une date minoritaire. Elle ne dit rien d'Aï. L'argument perd sa phrase sur les 31 rois, qui n'était pas une preuve.",
+  "argument": "Josué 1 à 12 raconte une conquête rapide de Canaan. À Jéricho, le carbone 14 (une méthode de datation) place la destruction à la fin du XVIIe ou au XVIe siècle av. J.-C., bien avant les deux dates proposées pour Josué, vers 1400 ou vers 1230 av. J.-C. À et-Tell, le site où l'on place d'ordinaire Aï, les fouilles n'ont trouvé aucune occupation à l'époque voulue.",
+  "neuf": "L'étude de Titus Kennedy (2023), meilleur défenseur récent du récit : il place la chute de Jéricho vers 1400 et reconnaît que presque personne ne voit de destruction au XIIIe siècle.",
+  "reponse": "L'archéologue Titus Kennedy (2023) conteste la date admise pour Jéricho. Selon lui, la poterie et des scarabées égyptiens montrent une ville encore habitée au XVe siècle av. J.-C. et détruite vers 1400, date possible pour Josué. Il rappelle aussi que deux échantillons mesurés en 2000 donnent des résultats éloignés : environ 1347 et 1597, avec de larges marges. La date n'est donc pas portée par le seul carbone 14, et elle reste discutée. Mais cette défense a deux limites. Les dix-huit mesures plus précises, recalculées avec la courbe récente, restent autour des XVIIe et XVIe siècles, comme il le reconnaît. Et elle ne dit rien d'Aï. Elle affaiblit l'argument sur une ville, sans rétablir le récit entier.",
+  "replique": "La meilleure réponse déplace la date : des poteries et des scarabées égyptiens montreraient que Jéricho est tombée vers 1400 av. J.-C. L'archéologue qui la défend, Titus Kennedy, reconnaît pourtant que presque tous ses collègues ne voient aucune ville détruite à Jéricho au XIIIe siècle, date que la plupart des chercheurs donnaient à la conquête. Il ne reste donc que la date haute. Or les mesures sur les échantillons des fouilles de Kenyon tombent un siècle ou plus avant 1400. Il les juge peu sûres ; mais des mesures incertaines ne deviennent pas une confirmation. Pour Aï, il faut encore changer de site. On peut défendre chacun de ces choix. Mais un récit qui a besoin d'une date minoritaire et d'un autre lieu n'est pas un compte rendu que les fouilles confirment.",
+  "attaque": "Pas d'erreur décisive. La meilleure réponse savante conteste la date de Jéricho, mais elle ne touche pas Aï et les dates au carbone des grains restent contre elle. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Josué raconte en détail deux villes prises et brûlées, Jéricho et Aï. À Jéricho, la ville détruite par le feu est datée au carbone 14 de la fin du XVIIe ou du XVIe siècle av. J.-C. ; pour le XIIIe siècle, date la plus souvent proposée pour la conquête, aucune ville détruite n'y est connue. À Aï, le site habituel était vide. Le récit ne peut donc pas être présenté comme un compte rendu exact confirmé par les fouilles.",
+  "limite": "La date de 1400 garde des défenseurs qualifiés, et une des mesures italiennes (1347 ± 85) peut s'y accorder. L'argument établit un désaccord sérieux, pas une réfutation définitive. Le compte des 31 rois ne doit plus rien porter.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Kennedy recalcule les 18 mesures de 1995 avec la courbe IntCal20 : de 1699-1623 à 1617-1531 av. J.-C. selon l'échantillon, hors une valeur aberrante. Il reconnaît que ces dates sont nettement plus hautes que les dates historiques proposées.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Kennedy recalcule avec IntCal20 (sans correction géographique) les mesures publiées en 1995 sur 18 échantillons : de 1699-1623 av. J.-C. (70,3 % de probabilité) pour la plus haute à 1617-1531 (95,4 %) pour la plus basse, hors une valeur aberrante (2031-1899). Il reconnaît que ces dates sont nettement plus hautes que les dates historiques proposées, mais conteste ensuite la fiabilité du radiocarbone pour le Levant à l'âge du Bronze.",
+    "url": "https://www.mdpi.com/2077-1444/14/6/796"
+   },
+   {
+    "fait": "Deux échantillons de l'expédition italo-palestinienne donnent 1347 ± 85 et 1597 ± 91 av. J.-C.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Deux échantillons de l'expédition italo-palestinienne donnent 1347 ± 85 et 1597 ± 91 av. J.-C.",
+    "url": "https://www.mdpi.com/2077-1444/14/6/796"
+   },
+   {
+    "fait": "Kennedy, qui défend une chute vers 1400 av. J.-C., écrit que les archéologues admettent presque tous l'absence de destruction ou de ville fortifiée habitée à Jéricho au XIIIe siècle.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Kennedy, qui défend une chute vers 1400 av. J.-C., écrit que les archéologues admettent presque tous l'absence de destruction ou de ville fortifiée habitée à Jéricho au XIIIe siècle.",
+    "url": "https://www.mdpi.com/2077-1444/14/6/796"
+   },
+   {
+    "fait": "Le même article rapporte, pour les échantillons des fouilles de Kenyon, des dates de 1601-1566 ou 1561-1524 av. J.-C. (Bruins et van der Plicht), et juge l'ensemble des mesures irrégulier ; deux mesures italiennes donnent 1347 ± 85 et 1597 ± 91.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le même article rapporte, pour les échantillons des fouilles de Kenyon, des dates de 1601-1566 ou 1561-1524 av. J.-C. (Bruins et van der Plicht), et juge l'ensemble des mesures irrégulier ; deux mesures italiennes donnent 1347 ± 85 et 1597 ± 91.",
+    "url": "https://www.mdpi.com/2077-1444/14/6/796"
+   }
+  ],
+  "sources": [
+   "S-099"
+  ]
+ },
+ {
+  "id": "O-300",
+  "resume": "Le vrai désaccord apparaît : un être sans commencement est admis des deux côtés. Est-ce le monde, ou un créateur ? Tout dépend d'un principe que l'un accorde et l'autre non.",
+  "argument": "Qui a fait naître les êtres ? Guo Xiang examine les réponses. Le néant ? Il n'est rien, il ne peut donc rien produire. Un être ? Tant que l'être n'est pas là, il ne peut pas en produire d'autres. Reste un être qui n'a jamais commencé ; mais pourquoi le placer hors du monde ? Pour Guo Xiang, l'être est ainsi de lui-même. Nous trouvons bien des causes aux affaires proches de nous. Mais si l'on remonte jusqu'au bout, on arrive à ce qui est tel sans cause. À cet endroit, demander « pourquoi ? » n'a plus de prise. Même le Dao, la Voie, n'est pas un fabricant placé derrière le monde. L'existence des choses n'exige donc pas, à elle seule, un créateur.",
+  "neuf": "Pour Guo Xiang lui-même, l'être a toujours existé, selon l'encyclopédie de Stanford ; et le livre recopié depuis toujours, réponse de Leibniz à un monde sans début (1697).",
+  "reponse": "L'argument écarte l'être comme auteur parce qu'il ne peut rien produire avant d'être là. Cette raison ne vaut que pour un être qui commence. Elle laisse intact un être sans commencement. Or les spécialistes comprennent que, pour Guo Xiang, l'être a toujours existé : il accepte donc lui-même une réalité sans début. La question devient : le monde peut-il jouer ce rôle ? Leibniz a répondu à ce cas précis en 1697. Imaginez un livre recopié depuis toujours, chaque exemplaire sur le précédent. On explique chaque copie, jamais pourquoi il y a de tels livres. Un monde éternel serait dans le même cas. On peut refuser cette demande de raison, mais il faut le défendre : l'élimination, elle, n'a pas exclu tout auteur.",
+  "replique": "L'être sans commencement n'est pas un oubli : c'est aussi le point d'arrivée de Guo Xiang. Dire que l'être est « ainsi de lui-même » revient, selon une encyclopédie savante, à dire qu'il existe depuis toujours. La vraie question est donc : pourquoi cet être sans auteur devrait-il être Dieu, et non l'être lui-même ? Le croyant répond que le monde aurait pu ne pas exister et qu'il lui faut une raison, même s'il est éternel. C'est une réponse sérieuse, mais elle ajoute deux principes : que l'être dans son ensemble aurait pu ne pas être, et que tout ce qui est dans ce cas a une raison. Guo Xiang n'accorde pas le second. Il ne prouve pas qu'il n'y a pas de créateur ; il montre que l'existence des choses ne suffit pas, sans ces principes, à en exiger un.",
+  "attaque": "L'élimination ne traite que des auteurs qui commencent à exister ; elle ne peut donc pas conclure qu'il ne reste aucun auteur. (type : logique, force : forte)",
+  "defense": "Guo Xiang ne propose pas que les choses se fabriquent. Il remonte la suite des causes et dit qu'elle s'arrête à ce qui est « ainsi de soi-même ». Selon une lecture savante, cela implique que l'être existe depuis toujours. L'idée d'un être sans commencement ni auteur n'est donc pas réservée à Dieu : on peut l'appliquer à l'être lui-même. Un créateur n'est alors pas exigé par le seul fait que des choses existent.",
+  "limite": "Le texte ne réfute ni un créateur sans commencement ni l'argument de la contingence. « L'être existe depuis toujours » est la lecture de l'encyclopédie, pas une phrase de Guo Xiang.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Pour Guo Xiang, l'être est « ainsi de lui-même », ce qui implique, selon l'article, qu'il existe éternellement.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Pour Guo Xiang, l'être est « ainsi de lui-même », ce qui implique, selon l'article, qu'il existe éternellement.",
+    "url": "https://plato.stanford.edu/entries/neo-daoism/"
+   },
+   {
+    "fait": "Leibniz accorde un monde sans début et soutient qu'il lui faudrait encore une raison hors de lui.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Leibniz accorde un monde sans début et soutient qu'il lui faudrait encore une raison hors de lui.",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1697b.pdf"
+   },
+   {
+    "fait": "Selon l'article de la Stanford Encyclopedia, dire avec Guo Xiang que l'être est « ainsi de lui-même » implique qu'il existe éternellement.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon l'article de la Stanford Encyclopedia, dire avec Guo Xiang que l'être est « ainsi de lui-même » implique qu'il existe éternellement.",
+    "url": "https://plato.stanford.edu/entries/neo-daoism/"
+   },
+   {
+    "fait": "L'article sur l'argument cosmologique précise que, pour ses défenseurs, c'est le contingent qui demande une explication ; les êtres nécessaires, eux, « sont, tout simplement ».",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon l'article, pour les défenseurs de l'argument par la contingence, c'est le contingent qui demande une explication ; les êtres nécessaires ne s'expliquent pas eux-mêmes, ils « sont, tout simplement » (faits bruts).",
+    "url": "https://plato.stanford.edu/entries/cosmological-argument/"
+   }
+  ],
+  "sources": [
+   "S-5854",
+   "S-3358",
+   "S-5902"
+  ]
+ },
+ {
+  "id": "P-097",
+  "resume": "Le meilleur critique actuel accorde la conclusion : le Coran n'est pas un livre du IXe siècle. Le débat se déplace vers les premières décennies.",
+  "argument": "Le Coran se lit sur des feuillets très anciens. Ceux de Birmingham, avec des parties des sourates 18 à 20, sont sur une peau datée entre 568 et 645. Marijn van Putten a aussi comparé 14 manuscrits anciens. Une même expression, « la grâce de Dieu », y est écrite de deux façons, et chaque passage garde la même façon d'un manuscrit à l'autre. Des copistes travaillant de mémoire n'auraient pas produit cet accord. Ces quatorze livres, qui portent le texte courant, descendent donc d'un même modèle écrit, fixé au premier siècle de l'islam. Le texte effacé d'un manuscrit de Sanaa garde une autre famille, elle aussi très ancienne. Le texte n'a pas grandi librement jusqu'au IXe siècle.",
+  "neuf": "La phrase de Stephen Shoemaker (2022), qui juge « impossiblement tardive » la date des deux cents ans, et la réponse que lui fait Bruce Fudge (2025).",
+  "reponse": "La meilleure critique vient de Stephen Shoemaker (2022). Il ne défend pas les deux cents ans : il parle au contraire d'une date « impossiblement tardive ». Mais il garde une autre partie de la thèse de Wansbrough. Le texte aurait pris forme surtout hors d'Arabie, au contact des juifs et des chrétiens du Proche-Orient, et n'aurait reçu sa forme finale que vers 700. Un modèle écrit commun à nos manuscrits montre quand le texte a été copié de façon fixe. Il ne montre pas ce qui s'est passé avant : plusieurs décennies ont pu suffire pour ajouter et remanier. Cette critique limite donc ce que l'on peut tirer de l'argument. Elle ne le renverse pas, car elle accorde sa conclusion : le Coran n'est pas un livre du IXe siècle.",
+  "replique": "La réponse la plus forte dit : le modèle commun ne remonte qu'à l'an 700 environ, et le texte a pu beaucoup changer avant. Même si c'était vrai, le livre ne serait pas une œuvre du IXe siècle. Mais il y a plus. L'islamologue Bruce Fudge, qui trouve pourtant peu tenable l'idée d'une conservation purement orale, pose la bonne question : si le texte avait tant changé pendant des décennies, pourquoi toutes les traces ne montrent-elles que des écarts assez mineurs ? Le manuscrit effacé de Sanaa aide à répondre. Il n'appartient pas à la même famille de copies, et ses variantes sont réelles ; il reste pourtant reconnaissable comme un Coran. Deux familles différentes supposent un texte plus ancien que chacune d'elles. Cela dit quand le livre existait, pas d'où il vient.",
+  "attaque": "Aucune erreur. Le critique le plus sévère de la tradition juge lui-même la date de Wansbrough impossible. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Quatorze manuscrits anciens du Coran écrivent « la grâce de Dieu » avec la même orthographe, passage par passage, alors que deux étaient possibles. Un tel accord vient de la copie d'un même livre écrit. Comme beaucoup de ces manuscrits sont très anciens, ce modèle date du premier siècle de l'islam. Une composition étalée jusqu'au IXe siècle est exclue, même si l'on place la forme finale vers 700.",
+  "limite": "L'orthographe ne départage pas Uthman (vers 650) et Abd al-Malik (vers 700) à elle seule : van Putten s'appuie aussi sur la date des manuscrits. Elle ne dit rien de ce qui précède le modèle.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Shoemaker rejette la date de Wansbrough tout en lui donnant raison sur le milieu de formation du texte.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Shoemaker écarte la date impossiblement tardive de Wansbrough pour la composition finale, mais lui donne en bonne partie raison sur le milieu de formation (« milieu sectaire » de Syro-Palestine et de Mésopotamie).",
+    "url": "https://scholarsbank.uoregon.edu/server/api/core/bitstreams/228ad768-3ca3-4697-acd5-518592e98aad/content"
+   },
+   {
+    "fait": "Van Putten conclut à une mise par écrit normalisée au premier siècle de l'islam.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Van Putten conclut à une mise par écrit normalisée au premier siècle de l'islam.",
+    "url": "https://www.cambridge.org/core/product/23C45AC7BC649A5228E0DA6F6BA15C06"
+   },
+   {
+    "fait": "Fudge objecte à Shoemaker que toutes les données montrent, de façon très constante, des variations assez mineures.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Fudge objecte à Shoemaker que toutes les données montrent, de façon très constante, des variations assez mineures.",
+    "url": "https://www.cambridge.org/core/product/118AF4B5308122CE4AEAAAF257E97680/core-reader"
+   },
+   {
+    "fait": "Van Putten conclut à un modèle écrit unique et à une codification au premier siècle ; il range le palimpseste de Sanaa dans un type de texte séparé.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Van Putten conclut à un modèle écrit unique et à une codification au premier siècle pour le type de texte othmanien ; la couche inférieure du palimpseste de Sanaa (et non le manuscrit entier, dont la couche supérieure est l'un de ses témoins) relève d'un type de texte séparé.",
+    "url": "https://www.cambridge.org/core/product/23C45AC7BC649A5228E0DA6F6BA15C06"
+   }
+  ],
+  "sources": [
+   "S-3359",
+   "S-3360",
+   "S-3361"
+  ]
+ },
+ {
+  "id": "O-115",
+  "resume": "Lire l'oracle comme un chant de jugement se défend, mais il cesse alors d'être une prédiction vérifiée. Le livre lui-même parle d'un salaire manqué.",
+  "argument": "Ézéchiel 26 annonce, au nom de Dieu, que le roi Nabuchodonosor entrera dans Tyr, la rasera, et qu'elle ne sera plus jamais rebâtie. Le siège dura treize ans, mais l'île ne fut pas détruite : elle garda des rois et un commerce. Ézéchiel 29.18-19 en prend acte : l'armée n'a reçu « aucun salaire » de Tyr, et Dieu lui promet le pillage de l'Égypte en échange. Or Deutéronome 18.22 dit qu'une parole qui ne se réalise pas ne vient pas de Dieu.",
+  "neuf": "Le livre d'Ézéchiel reprend pour l'Égypte (29,19) les mots du pillage annoncé contre Tyr (26,12) ; et la thèse de John James Baker sur le langage de formules.",
+  "reponse": "La réponse la plus solide porte sur le genre du texte. Dans une thèse consacrée à Ézéchiel 26, John James Baker soutient que le prophète ne décrit pas à l'avance chaque étape d'un siège. Il emploie des formules de jugement communes aux annonces contre les nations : murs abattus, ville rasée, silence, ruine sans retour. Le sens serait : Tyr l'orgueilleuse sera jugée et abaissée par Dieu. Lui reprocher des pierres restées debout serait comme prendre un chant de guerre pour un rapport. Cette lecture peut sauver l'honnêteté du prophète. Mais elle part justement de l'écart entre les mots et l'histoire. Elle renonce donc à faire de ce texte une prédiction exacte, vérifiable et capable de prouver Dieu. Sur ce point, l'argument garde sa force.",
+  "replique": "On peut lire l'oracle comme un chant de jugement. Mais le livre lui-même le traite comme une annonce. Au chapitre 29, il constate que l'armée de Nabuchodonosor n'a rien reçu de Tyr, et Dieu lui promet de piller l'Égypte : les mots du pillage annoncé contre Tyr reviennent. Si ce n'étaient que des formules, il n'y aurait rien à compenser. D'autres disent que l'hébreu passe de « il » à « ils » au verset 12, et qu'Alexandre a achevé le travail en 332 av. J.-C. Mais l'attaque de Nabuchodonosor, avec « une multitude de peuples », vient d'être décrite, et « ils » désigne naturellement son armée. L'oracle peut garder sa valeur d'avertissement. On ne peut plus alors s'en servir comme d'une prédiction vérifiée qui prouverait Dieu.",
+  "attaque": "Pas d'erreur décisive. La meilleure réponse porte sur le genre du texte, et elle abandonne la prédiction exacte visée par l'argument. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Ézéchiel 26 nomme Nabuchodonosor, décrit son entrée dans Tyr, le pillage et la fin définitive de la ville. Ézéchiel 29 reconnaît que l'armée n'a rien gagné à Tyr et lui promet l'Égypte à la place, avec les mots mêmes du pillage manqué. Une histoire phénicienne citée par Josèphe fait suivre le siège d'un nouveau roi de Tyr, puis de juges. L'annonce ne s'est pas réalisée comme elle était dite.",
+  "limite": "L'argument n'atteint pas ceux qui, comme l'auteur de la page de la PThU, disent que la prophétie n'est pas une prédiction. Un échec ne réfute pas toutes les prophéties. Je n'ai pas pu lire Ulrich ni Block.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Baker défend une lecture stylisée d'Ézéchiel 26 et part de la différence entre le langage du prophète et son accomplissement historique.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Baker défend une lecture stylisée d'Ézéchiel 26 et part de la différence entre le langage du prophète et son accomplissement historique.",
+    "url": "https://repository.sbts.edu/handle/10392/7456"
+   },
+   {
+    "fait": "Dans le texte hébreu, les mots « piller » et « dépouiller » de l'oracle contre Tyr reviennent en Ézéchiel 29 pour l'Égypte, donnée en compensation.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Dans le texte hébreu, les mots « piller » et « dépouiller » de l'oracle contre Tyr reviennent en Ézéchiel 29 pour l'Égypte, donnée en compensation.",
+    "url": "https://pthu.nl/en/bibleblog/2024/10/when-prophecy-doesnt-come-true"
+   },
+   {
+    "fait": "Josèphe cite des annales où, après le siège de treize ans sous Ithobal, Baal règne dix ans à Tyr, puis des juges gouvernent.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Josèphe cite des annales où, après le siège de treize ans sous Ithobal, Baal règne dix ans à Tyr, puis des juges gouvernent.",
+    "url": "https://www.gutenberg.org/files/2849/2849-h/2849-h.htm"
+   }
+  ],
+  "sources": [
+   "S-3362",
+   "S-3363",
+   "S-3364"
+  ]
+ },
+ {
+  "id": "O-301",
+  "resume": "Sur la longueur de description, les deux hypothèses finissent presque à égalité. Le nombre d'univers ne condamne donc pas le multivers, et ne l'avantage pas non plus.",
+  "argument": "On reproche au multivers d'inventer une foule d'univers pour éviter un seul Dieu. Mais il y a deux façons de compter. Un grand nombre pris au hasard demande une longue suite de chiffres. La liste de tous les entiers tient dans un programme minuscule : « pars de un, ajoute un, recommence ». Le tout est donc plus simple à décrire que la plupart de ses parties. De même, donner des équations est court ; préciser une de leurs solutions, avec tous ses détails, est très long. Jürgen Schmidhuber note qu'il peut coûter moins d'information de calculer tous les univers calculables que le nôtre seul. Il faut ensuite dire lequel est le nôtre, mais cela ne coûte guère plus que de le décrire directement. Le nombre des univers n'est donc pas, à lui seul, un défaut.",
+  "neuf": "L'analyse de Marcus Hutter (2010) : dire dans quel univers nous sommes coûte à peu près autant que décrire directement le nôtre.",
+  "reponse": "La comparaison n'est pas à égalité. Une liste de tous les livres possibles tient en une ligne, mais elle ne raconte aucune histoire tant qu'on ne dit pas quel livre ouvrir. Marcus Hutter, spécialiste de cette mesure de la simplicité, a fait le calcul pour les univers. Décrire tous les univers calculables est très court. Pour prévoir ce que nous voyons, il faut encore dire lequel est le nôtre. Or cela revient à donner son programme : c'est aussi difficile que de trouver directement ses lois. On n'a donc presque rien gagné. Il reste une idée juste : le nombre d'univers ne suffit pas à condamner une théorie. Mais « plus simple à décrire » ne veut pas dire « meilleure explication de ce que nous voyons ».",
+  "replique": "L'objection la plus précise vient d'un informaticien, Marcus Hutter : pour prédire, il faut dire dans quel univers nous sommes, et cela coûte de l'information. C'est vrai. Mais il ajoute que nous situer dans l'ensemble des univers calculables équivaut à trouver la théorie ordinaire du nôtre. La facture est donc à peu près la même dans les deux cas : celui qui ne croit qu'à un univers doit aussi en donner les lois et les détails. Le multivers n'y gagne rien, dit Hutter ; il n'y perd presque rien non plus. Reste la règle de Swinburne : supposer peu de choses. On peut la préférer, mais c'est un choix de mesure à défendre, pas une évidence. Le grand nombre ne suffit donc pas à condamner l'idée. Cela ne prouve pas que ces univers existent.",
+  "attaque": "L'argument compare la description de l'ensemble sans notre adresse à celle de notre univers seul ; à travail égal, l'avantage disparaît. (type : logique, force : forte)",
+  "defense": "Compter les univers n'est pas mesurer une hypothèse. Une règle courte peut en engendrer une infinité. Et le prix à payer pour dire lequel est le nôtre n'est pas un supplément : pour l'ensemble des univers calculables, désigner le nôtre revient à donner le programme qui l'engendre, donc sa propre description. Le total n'est pas nettement plus long que celui d'un univers seul. Le grand nombre n'est donc pas, à lui seul, un défaut.",
+  "limite": "Le multivers n'est pas plus simple une fois le repérage payé : il est à peu près à égalité. Le calcul vaut pour les univers calculables, à une constante près ; il ne dit rien des autres multivers ni de la simplicité de Dieu. Il n'y a pas de gain de prédiction.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Hutter juge que se situer dans le multivers calculable est aussi difficile que trouver une théorie ordinaire de notre univers.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Hutter juge que se situer dans le multivers calculable est aussi difficile que trouver une théorie ordinaire de notre univers.",
+    "url": "https://arxiv.org/pdf/0912.5434"
+   },
+   {
+    "fait": "Il précise que cette perte ne vient pas du multivers en tant que tel : un seul univers immense pose le même problème.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Il précise que cette perte ne vient pas du multivers en tant que tel : un seul univers immense pose le même problème.",
+    "url": "https://arxiv.org/pdf/0912.5434"
+   },
+   {
+    "fait": "Hutter écrit que se situer dans le multivers calculable est équivalent, et donc aussi difficile, que trouver une théorie ordinaire de notre univers.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Hutter écrit que se situer dans le multivers calculable est équivalent, et donc aussi difficile, que trouver une théorie ordinaire de notre univers.",
+    "url": "https://arxiv.org/pdf/0912.5434"
+   }
+  ],
+  "sources": [
+   "S-3365"
+  ]
+ },
+ {
+  "id": "P-098",
+  "resume": "Un Messie qui souffre se trouve aussi dans des textes rabbiniques. Leur date tardive laisse ouverte la question de savoir qui a lu ainsi en premier.",
+  "argument": "Isaïe 52, 13 à 53, 12 parle d'un serviteur souffrant. On entend souvent que les juifs y ont toujours vu le peuple d'Israël, et que seuls les chrétiens ont pensé au Messie. Or le Targum, vieille traduction juive en araméen, écrit au premier verset : « mon serviteur le Messie ». Le Talmud de Babylone (Sanhédrin 98b) cite Isaïe 53, 4 à propos d'un nom du Messie, « le lépreux », dans une suite de jeux sur les noms. Un autre recueil, Ruth Rabba (5, 6), donne six lectures d'un verset de Ruth ; l'une parle du roi Messie, et cite Isaïe 53, 5 pour ses souffrances. Au Moyen Âge, Nahmanide préfère y voir Israël, mais il explique aussi la lecture messianique du Midrash. Des juifs qui ne croyaient pas en Jésus ont donc lié ce texte au Messie.",
+  "neuf": "Ruth Rabba 5,6 applique Isaïe 53,5 aux souffrances du « roi Messie » ; et la thèse de Peter Schäfer sur une reprise tardive, peut-être en réponse aux chrétiens.",
+  "reponse": "La meilleure réponse vient de l'historien Peter Schäfer. Selon lui, on ne peut pas tracer une ligne continue d'Isaïe 53 jusqu'aux rabbins. Le Messie qui souffre pour les autres revient clairement dans un recueil juif, la Pesiqta Rabbati, sans doute au VIIe siècle, et peut-être en réponse aux chrétiens. La plupart des rabbins auraient auparavant laissé ce thème de côté. L'idée d'un emprunt ou d'une réplique n'est donc pas absurde. Le Talmud est aussi un appui mince : il joue sur les noms, chaque école proposant pour le Messie un nom proche de celui de son maître. Mais Schäfer dit que le thème est bien enraciné dans la Bible hébraïque. Et le Targum écrit « le Messie » en toutes lettres. La lecture existe donc chez des juifs ; son ancienneté reste incertaine.",
+  "replique": "Que ce thème soit tardif ne change pas le point visé, qui n'est pas de savoir qui l'a dit en premier. Et il ne se trouve pas dans un seul recueil. Ruth Rabba commente l'invitation « trempe ton pain dans le vinaigre » et l'applique au roi Messie : le vinaigre, ce sont ses souffrances, et la preuve citée est Isaïe 53, 5. Le même passage essaie d'abord d'autres rois, David, Salomon, Ézéchias : c'est une lecture parmi plusieurs, pas un dogme. Rien n'y parle de Jésus. Une réplique aux chrétiens reste possible. Mais des rabbins ont alors jugé cette lecture recevable chez eux, sans devenir chrétiens. Dire qu'elle est étrangère au judaïsme est donc faux. Ces textes ne montrent pas ce que l'on croyait avant le christianisme.",
+  "attaque": "Pas d'erreur décisive contre la cible, mais l'appui du Talmud est plus mince qu'il n'y paraît : le verset sert à justifier un nom, dans une série de jeux de mots. (type : source, force : moyenne)",
+  "defense": "Plusieurs textes juifs anciens lient Isaïe 53 au Messie : le Targum au premier verset, le Talmud à propos de son nom, et Ruth Rabba, qui applique Isaïe 53,5 aux souffrances mêmes du roi Messie. Ce sont des textes rabbiniques, écrits par des gens qui ne suivaient pas Jésus. La lecture messianique du chapitre n'est donc pas étrangère au judaïsme.",
+  "limite": "Aucun de ces textes ne prouve une lecture messianique avant Jésus, et la lecture qui y voit Israël est ancienne et respectable. Le titre doit le laisser voir.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Schäfer estime que les textes sur le Messie Éphraïm datent probablement de la première moitié du VIIe siècle et peuvent être une réponse tardive aux chrétiens.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Schäfer rapporte que, selon des travaux récents, les textes de la Pesiqta Rabbati sur le Messie Éphraïm datent très probablement de la première moitié du VIIe siècle et pourraient être une réponse assez tardive aux chrétiens, « si cette interprétation est juste ».",
+    "url": "https://newrepublic.com/article/103373/jewish-gospels-christ-boyarin"
+   },
+   {
+    "fait": "Ruth Rabba 5,6 rapporte Ruth 2,14 au roi Messie et explique le vinaigre par ses souffrances, en citant Isaïe 53,5.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Parmi six lectures de Ruth 2,14 (David, Salomon, Ézéchias, Manassé, le Messie, Booz), Ruth Rabba 5,6 en donne une qui le rapporte au roi Messie et explique le vinaigre par ses souffrances, en citant Isaïe 53,5 ; le vinaigre désigne aussi des souffrances pour David et Ézéchias.",
+    "url": "https://www.sefaria.org/api/v3/texts/Ruth_Rabbah.5.6?version=english"
+   }
+  ],
+  "sources": [
+   "S-3366",
+   "S-3367"
+  ]
+ },
+ {
+  "id": "O-121",
+  "resume": "La meilleure défense dit que la loi fixait un plancher, pas un idéal. Elle accorde donc que cette loi n'est pas une norme parfaite, ce qui est exactement le point visé.",
+  "argument": "Lévitique 25.44-46 permet d'acheter des esclaves étrangers, même des enfants nés dans le pays, d'en faire une propriété à vie et de les laisser en héritage. Exode 21.20-21 punit le maître si l'esclave meurt sous les coups, mais pas s'il survit un jour ou deux, car il est « son argent ». La même loi interdit le porc, et le travail du sabbat sauf pour le culte. Dieu pouvait donc interdire l'esclavage, et il ne l'a pas fait.",
+  "neuf": "L'hébreu de Lévitique 25,45 : on peut acheter des enfants nés dans le pays, qui deviennent une « propriété ». En face, la distinction de Gordon Wenham entre la loi et l'idéal, déjà proche de Thomas d'Aquin.",
+  "reponse": "La meilleure réponse vient de Gordon Wenham, spécialiste de l'Ancien Testament. Une loi, dit-il, fixe un plancher, pas un idéal. Elle dit ce qui sera puni, non tout ce que le législateur approuve. Régler l'esclavage n'est donc pas le déclarer bon. Jésus lit ainsi la loi sur le divorce : Moïse l'a permis « à cause de la dureté de vos cœurs », mais « au commencement » il n'en était pas ainsi. Ce n'est pas une excuse moderne : au XIIIe siècle, Thomas d'Aquin enseignait déjà que la Loi ancienne était bonne mais imparfaite. L'argument touche donc ceux qui voient dans chaque loi de Moïse un modèle éternel. Il ne touche pas cette doctrine ancienne. Une question demeure pourtant : aucun texte ne dit, pour l'esclavage, ce que Jésus dit pour le divorce.",
+  "replique": "Cette réponse est sérieuse, et elle accorde le point visé : si la loi est un plancher, ou une loi imparfaite donnée à un peuple au cœur dur, elle n'est pas la norme morale parfaite. Elle laisse aussi une différence. Pour le divorce, un texte dit que ce n'était pas voulu au commencement ; pour l'esclavage, aucun. Et ce plancher est bas : on peut acheter des enfants nés dans le pays de familles étrangères, en faire une « propriété » et les laisser en héritage à ses fils. Paul Copan compare cet achat au transfert d'un sportif entre deux clubs. Mais ces enfants n'ont rien signé, et on ne lègue pas un sportif. Il est vrai que la loi interdit de livrer un esclave en fuite. Elle interdit aussi le porc et le travail du sabbat, sans ménager les cœurs durs : elle savait donc interdire.",
+  "attaque": "Pas d'erreur sur les textes. La cible, une loi donnée comme norme morale parfaite, n'est pas la doctrine chrétienne classique. (type : cible, force : forte)",
+  "defense": "Lévitique 25,44-46 permet d'acheter des étrangers, y compris des enfants nés dans le pays, d'en faire une « propriété », le mot du chapitre pour la terre, et de les léguer pour toujours. Le même passage interdit de traiter ainsi un Israélite. Exode 21 limite les coups sans interdire de posséder l'esclave. Une loi qui permet cela n'est pas une norme morale parfaite, même si elle protège mieux que rien.",
+  "limite": "L'argument n'atteint pas ceux qui tiennent cette loi pour provisoire, ni l'existence de Dieu. Il faut citer au crédit de la loi Deutéronome 23,15-16, sur l'esclave en fuite, dont la portée exacte est discutée.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Wenham soutient que les lois expriment les limites de la tolérance du législateur, pas son idéal, et cite l'esclavage parmi ses exemples.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Wenham soutient que les lois expriment les limites de la tolérance du législateur, pas son idéal, et cite l'esclavage parmi ses exemples.",
+    "url": "https://oneinjesus.info/2016/08/gordon-wenhams-story-as-torah-reading-the-old-testament-narrative-ethically-part-4/"
+   },
+   {
+    "fait": "Thomas d'Aquin qualifie la Loi ancienne de bonne mais imparfaite.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Thomas d'Aquin qualifie la Loi ancienne de bonne mais imparfaite.",
+    "url": "https://www.newadvent.org/summa/2098.htm"
+   },
+   {
+    "fait": "Copan soutient qu'acquérir un serviteur supposait un arrangement contractuel, comme le transfert d'un sportif professionnel.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Copan soutient que « acquérir » un serviteur étranger (Lv 25,44) désignait un arrangement contractuel, comme le transfert d'un sportif professionnel ; il admet qu'un étranger pouvait s'engager à vie.",
+    "url": "https://www.reasonablefaith.org/writings/question-answer/servitude-in-ancient-israel-pt.-i"
+   },
+   {
+    "fait": "Une étude universitaire lit Lévitique 25,39-46 comme un modèle à deux niveaux, où les étrangers peuvent être une propriété permanente.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Une étude universitaire lit Lévitique 25,39-46 comme un modèle à deux niveaux, où les étrangers peuvent être une propriété permanente.",
+    "url": "https://www.mdpi.com/2077-1444/12/8/570"
+   }
+  ],
+  "sources": [
+   "S-3368",
+   "S-3369",
+   "S-3370",
+   "S-3371"
+  ]
+ },
+ {
+  "id": "P-170",
+  "resume": "Un récit peut rester stable sans avoir été exact au départ. Quarante ans ne prouvent donc ni la fidélité du récit, ni sa perte.",
+  "argument": "Entre Jésus et le premier Évangile, il s'écoule environ quarante ans. On imagine souvent des récits qui se déforment de bouche en bouche. Kenneth Bailey, qui a enseigné environ quarante ans au Proche-Orient, décrit autre chose. Dans des villages, on raconte librement, mais devant tous. Selon lui, la communauté laisse varier les détails et protège le cœur de l'histoire. Ce contrôle peut garder un récit stable ; il ne garantit pas qu'il était exact au départ. Cela ressemble aux trois premiers Évangiles : mêmes scènes, même pointe, mots et détails différents. Quarante ans ne suffisent donc pas à conclure que les récits sur Jésus ont perdu leur noyau.",
+  "neuf": "Une mesure sur quarante ans : 78 témoins du camp d'Erika, entendus entre 1943 et 1947, puis de nouveau vers 1985 (Wagenaar et Groeneweg, 1990). Et la distinction entre récit stable et récit vrai.",
+  "reponse": "Deux idées sont mélangées : garder un récit stable et garder un récit vrai. L'aventure de John Hogg, le cas où l'on peut comparer, les sépare. Selon Craig Keener, pourtant favorable à Bailey, l'histoire a peu changé entre 1910 et le moment où Bailey l'entendit, 45 à 55 ans plus tard. Mais des changements importants étaient déjà là, peut-être dès le récit d'un témoin. Le village a donc bien gardé une histoire, sans en garantir le cœur. De plus, ce n'est qu'un cas, et la comparaison repose sur ce que Bailey rapporte lui-même. Stephen Shoemaker résume les études de terrain : l'essentiel survit parfois, mais il se perd souvent vite. Quarante ans ne rendent pas forcément un récit méconnaissable ; ils n'assurent pas non plus son noyau.",
+  "replique": "Il faut l'admettre : le contrôle du village garde un récit stable, il ne garantit pas la vérité. Mais la question ici est plus simple : quarante ans effacent-ils tout ? On peut le tester ailleurs. Aux Pays-Bas, 78 témoins du camp nazi d'Erika ont été entendus entre 1943 et 1947, puis de nouveau vers 1985. Dans l'ensemble, ils se souvenaient bien. Certains avaient pourtant oublié des faits graves : des noms, des coups reçus, un meurtre vu. Ce sont des témoins, pas des conteurs répétant ce qu'on leur a dit ; l'étude ne prouve donc rien sur une longue chaîne. Mais des témoins de Jésus ont pu vivre encore pendant une partie de ces quarante ans. Un noyau conservé est donc plausible ; chaque récit reste à examiner.",
+  "attaque": "Le contrôle du village n'a pas protégé le cœur du récit dans le seul cas vérifiable ; il a pu stabiliser une version déjà fausse. (type : logique, force : forte)",
+  "defense": "Quarante ans ne suffisent pas à rendre un récit méconnaissable. On le voit chez Bailey, dont un récit de village est resté stable après un premier changement. On le voit mieux dans une étude de contrôle : 78 témoins d'un camp nazi, entendus dans les années 1940 puis quarante ans après, se souvenaient en général bien, malgré l'oubli de détails importants. Un noyau de récits sur Jésus a donc pu être gardé.",
+  "limite": "Ni Bailey ni l'étude d'Erika ne montrent que les récits sur Jésus ont gardé leur noyau : ils montrent que c'est possible. « Contrôle » ne doit pas être présenté comme une garantie. L'étude porte sur la mémoire personnelle ; je n'en ai lu que le résumé.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Keener constate peu de changement entre 1910 et la version entendue par Bailey 45 à 55 ans plus tard, et avertit que le récit transmis peut être inexact.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Pour le seul récit des brigands, Keener constate que le fond semble avoir peu changé entre 1910 et la version entendue par Bailey 45 à 55 ans plus tard, ce qui, dit-il, appuie Bailey ; mais le récit d'origine dont les deux dépendent montre que ce qui se transmet oralement n'est pas toujours exact historiquement.",
+    "url": "https://www.jgrchj.net/volume13/JGRChJ13-2_Keener.pdf"
+   },
+   {
+    "fait": "Shoemaker résume les études qui suivent Parry et Lord : le noyau survit parfois, mais il est souvent vite perdu.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Shoemaker résume les études qui suivent Parry et Lord : le noyau survit parfois à une série de redites, mais il n'est pas rare qu'il se perde vite.",
+    "url": "https://scholarsbank.uoregon.edu/server/api/core/bitstreams/228ad768-3ca3-4697-acd5-518592e98aad/content"
+   },
+   {
+    "fait": "Après quarante ans, les expériences du camp étaient en général bien retenues, mais des détails précis et essentiels étaient oubliés.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Comparant les témoignages de 78 témoins (1943-1947 puis 1984-1987), Wagenaar et Groeneweg trouvent les expériences du camp en général bien retenues, mais des détails précis et essentiels oubliés (avoir été maltraité, noms et apparence des tortionnaires, avoir vu un meurtre) ; ils concluent que l'intensité d'une expérience ne protège pas assez contre l'oubli, ce qui compte pour l'usage de ces témoignages en justice.",
+    "url": "https://api.crossref.org/works?query.bibliographic=Wagenaar+Groeneweg+memory+of+concentration+camp+survivors&rows=2&select=title,abstract,DOI,author"
+   },
+   {
+    "fait": "Eve écrit que les données de Bailey sur la tradition « contrôlée de façon informelle » soutiennent à peine sa théorie.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Eve écrit que les données de Bailey sur la tradition « contrôlée de façon informelle » soutiennent à peine sa théorie.",
+    "url": "https://ora.ox.ac.uk/objects/uuid:e268c883-15f6-485d-9141-0f0654fda6e9/files/m9d0607df83a6e8e4f6fe7e56be922df9"
+   }
+  ],
+  "sources": [
+   "S-5907",
+   "S-3359",
+   "S-3372",
+   "S-3373"
+  ]
+ },
+ {
+  "id": "O-130",
+  "resume": "Matthieu ne triche pas : il relit. Mais ce lien n'apparaît qu'une fois Jésus connu, et ne peut donc pas servir de prédiction vérifiée.",
+  "argument": "Matthieu présente la naissance de Jésus comme l'accomplissement de textes qui parlent d'autre chose. En Ésaïe 7.14, le mot hébreu désigne une jeune femme, pas forcément vierge, et l'enfant est un signe pour le roi Achaz, menacé par deux rois de son temps. En Osée 11.1, « j'appelai mon fils hors d'Égypte » parle d'Israël, au passé ; l'ancienne traduction grecque dit même « ses enfants ». Quant à « il sera appelé Nazaréen », cette phrase ne se trouve nulle part dans l'Ancien Testament.",
+  "neuf": "Osée 11,10-11 et Nombres 24,7-8 en grec, qui relient l'Égypte à un salut ou à un roi à venir ; et l'ancienne traduction grecque d'Osée 11,1, qui dit « ses enfants ».",
+  "reponse": "La réponse la plus forte est celle de Gregory Beale (2012). Osée 11 commence par la sortie d'Égypte passée, mais finit par un retour futur : les fils reviendront « d'Égypte » (11, 10-11). Le prophète voyait donc lui-même dans l'ancien exode l'image d'un salut à venir. De plus, la vieille traduction grecque des Nombres (24, 7-8), faite par des juifs, annonce un homme qui dominera des nations, puis dit : « Dieu l'a conduit hors d'Égypte ». Relier l'Égypte à un roi attendu n'est donc pas une invention de Matthieu : il lit Osée dans ce cadre. Cela réfute l'idée d'un détournement arbitraire. Mais Osée 11, 1 reste une phrase au passé sur Israël. Ce lien donne du sens à qui lit toute la Bible ; il ne fournit pas une prédiction que chacun pourrait contrôler.",
+  "replique": "La meilleure défense de Matthieu dit qu'il ne cherche pas une prédiction : pour lui, Jésus revit l'histoire d'Israël, et Osée espère lui aussi un nouveau départ pour son peuple. Cette lecture est cohérente, et elle écarte l'accusation de tricherie. Mais elle confirme le point discuté : le lien n'apparaît qu'une fois Jésus connu. Le passage des Nombres parle bien d'un homme à venir, mais c'est Osée que Matthieu cite. Un indice ancien le montre. Quand des Juifs ont traduit Osée en grec, ils ont écrit « j'ai rappelé d'Égypte ses enfants », au pluriel : ils y voyaient le peuple. Matthieu suit une forme proche de l'hébreu, « mon fils », qui est sans doute la bonne ; mais là aussi, ce fils est Israël, nommé dans la même phrase. On peut croire que Dieu a voulu cette ressemblance. On ne peut pas la donner comme preuve à quelqu'un qui n'y croit pas encore.",
+  "attaque": "Pas d'erreur décisive sur la preuve par prédiction. Mais « parlent d'autre chose » ignore que le livre d'Osée annonce aussi un futur retour d'Égypte, et que la Bible grecque des juifs reliait déjà l'Égypte à un roi à venir. (type : cible, force : forte)",
+  "defense": "Osée 11,1 parle d'Israël sorti d'Égypte, et les traducteurs juifs de la Bible grecque l'ont compris ainsi : ils écrivent « ses enfants », au pluriel. Ésaïe 7,14 donne un signe au roi Achaz. « Il sera appelé Nazaréen » ne se lit nulle part. Matthieu relit ces textes à partir de Jésus. Ils ne sont donc pas des prédictions qu'un lecteur aurait pu contrôler à l'avance, et ne prouvent pas une origine divine.",
+  "limite": "Il faut renoncer à « détourne ». L'argument ne vise que ces passages, et n'exclut pas un second sens pour un croyant. Je n'ai pas pu ouvrir Beale ni Hays : leur position est résumée de mémoire.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Beale montre qu'Osée 11,10-11 annonce un retour futur, notamment d'Égypte, et y voit la clé de l'usage de Matthieu.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Beale soutient qu'Osée 11,10-11 annonce un retour futur, notamment d'Égypte, et y voit la clé de l'usage de Matthieu.",
+    "url": "https://etsjets.org/wp-content/uploads/2013/02/files_JETS-PDFs_55_55-4_JETS_55-4_697-715_Beale.pdf"
+   },
+   {
+    "fait": "Dans la Septante, Nombres 24,7-8 annonce un homme qui régnera sur des nations, puis dit que Dieu l'a conduit hors d'Égypte. L'hébreu est différent au verset 7.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Dans la Septante, Nombres 24,7-8 annonce un homme qui régnera sur des nations, puis dit que Dieu l'a conduit hors d'Égypte. L'hébreu est différent au verset 7.",
+    "url": "https://ebible.org/eng-Brenton/NUM24.htm"
+   },
+   {
+    "fait": "Dans la Septante (édition Swete), Osée 11,1 dit que Dieu a rappelé d'Égypte « ses enfants », et non « mon fils ».",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Dans la Septante (édition Swete), Osée 11,1 dit que Dieu a rappelé d'Égypte « ses enfants », et non « mon fils ».",
+    "url": "https://biblehub.com/sepd/hosea/11.htm"
+   },
+   {
+    "fait": "La NET Bible note cette différence et garde l'hébreu « mon fils », mieux adapté au contexte.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La NET Bible note cette différence et garde l'hébreu « mon fils », mieux adapté au contexte.",
+    "url": "https://www.biblegateway.com/passage/?search=Hosea+11:1&version=NET"
+   }
+  ],
+  "sources": [
+   "S-3374",
+   "S-3375",
+   "S-3376",
+   "S-3150"
+  ]
+ },
+ {
+  "id": "P-099",
+  "resume": "On ne tient pas chaque mot des auteurs, et plusieurs formes du texte ont circulé. Mais le « jeu du téléphone » reste une image fausse.",
+  "argument": "On compare souvent la Bible au jeu du téléphone : des copies de copies, puis des traductions de traductions, et un message perdu. L'image est fausse. Les traductions modernes partent du grec, pas d'une chaîne de langues. Et nous n'avons pas seulement la dernière copie : nous en avons beaucoup, de lieux et d'époques différents, que l'on peut comparer. Un papyrus de Luc et de Jean, daté du IIIe siècle par beaucoup et du IVe par d'autres, s'accorde à plus de 90 % avec un grand manuscrit du IVe siècle. Bart Ehrman, critique et non croyant, dit qu'il ne serait en désaccord avec Bruce Metzger, savant chrétien, que sur une ou deux dizaines d'endroits.",
+  "neuf": "L'hypothèse d'une révision à la fin du IIe siècle (Koester, Petersen, Parker), et un test du texte imprimé par une méthode informatique : trente-quatre et cinquante-deux endroits changés.",
+  "reponse": "La critique la plus forte vient de Helmut Koester, William Petersen et David Parker. Nos plus anciens papyrus viendraient d'une révision faite à Alexandrie vers la fin du IIe siècle. Leur accord avec un grand manuscrit du IVe siècle montrerait alors que cette édition a été bien copiée, pas que le texte était stable avant elle. Les citations de Justin, vers 150, diffèrent souvent de nos éditions, et le texte plus libre du Codex de Bèze serait lui aussi très ancien. Il n'y aurait donc pas eu un seul texte en circulation, mais plusieurs. Cette critique interdit de dire que l'on tient les mots exacts des auteurs. Elle ne rétablit pas le jeu du téléphone : ces formes sont connues, comparables, et d'autres spécialistes trouvent les papyrus trop variés pour venir d'une seule révision.",
+  "replique": "Presque aucune copie ne date d'avant l'an 200. Ce trou est réel, une révision à Alexandrie reste possible, et l'on ne peut pas promettre chaque mot de l'auteur. Mais cela ne rend pas vrai le jeu du téléphone, où chacun n'entend que le dernier joueur. Ici, on compare des lignes de copies différentes. On a même pu tester la solidité du résultat : une méthode informatique nouvelle a servi à revoir sept lettres du Nouveau Testament, puis les Actes. Le texte imprimé a changé en trente-quatre et cinquante-deux endroits. Ce n'est pas rien, mais c'est une révision, pas un autre livre. Ce texte est celui qui circulait dans l'Antiquité ; savoir s'il dit vrai est une autre question.",
+  "attaque": "Pas d'erreur décisive. La meilleure critique vise le texte d'avant l'an 200, que l'argument ne prétend pas atteindre avec certitude. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Les traductions modernes partent du grec, et ce grec se vérifie en comparant de nombreuses copies. Quand les éditeurs ont repris les lettres catholiques et les Actes avec une méthode informatique nouvelle, ils n'ont changé le texte principal qu'en trente-quatre et cinquante-deux endroits. Le texte qui circulait dans l'Antiquité est donc connu pour l'essentiel, et les doutes sont localisés.",
+  "limite": "Le petit nombre de changements mesure la stabilité de l'édition, pas sa fidélité à l'auteur, et la méthode part des mêmes manuscrits. L'accord du papyrus à plus de 90 % pèse moins si ce papyrus est du IVe siècle.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Koester, Petersen et Parker tiennent les plus anciens papyrus pour le produit d'une révision alexandrine de la fin du IIe siècle.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Koester, Petersen et Parker tiennent les plus anciens papyrus pour le produit d'une révision alexandrine de la fin du IIe siècle.",
+    "url": "https://era.ed.ac.uk/bitstreams/d0df3d87-ad26-436e-9225-2b3e33e7be86/download"
+   },
+   {
+    "fait": "La même thèse juge cette explication improbable, vu la diversité des papyrus.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "La même thèse juge improbable, vu la diversité des papyrus, qu'ils soient seulement le produit d'une recension alexandrine de la fin du IIe siècle.",
+    "url": "https://era.ed.ac.uk/bitstreams/d0df3d87-ad26-436e-9225-2b3e33e7be86/download"
+   },
+   {
+    "fait": "La nouvelle méthode a changé le texte du Nestle-Aland en trente-quatre endroits dans les épîtres catholiques et cinquante-deux dans les Actes.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La nouvelle méthode a changé le texte du Nestle-Aland en trente-quatre endroits dans les épîtres catholiques et cinquante-deux dans les Actes.",
+    "url": "https://ojs.uclouvain.be/index.php/babelao/article/download/64933/61263/120463"
+   }
+  ],
+  "sources": [
+   "S-3377",
+   "S-3378"
+  ]
+ },
+ {
+  "id": "O-135",
+  "resume": "Toutes les solutions sont possibles et aucune n'est attestée : corriger Josèphe, traduire autrement, ou admettre une erreur de date.",
+  "argument": "Luc 2 place la naissance de Jésus pendant un recensement fait quand Quirinius gouvernait la Syrie. Josèphe date ce recensement de l'an 6 après J.-C., quand Rome annexe la Judée. Or Matthieu fait naître Jésus sous le roi Hérode, mort en 4 avant J.-C. selon la date la plus courante, et Luc lui-même commence son récit « du temps d'Hérode, roi de Judée » (1.5). L'écart est d'environ neuf ans, et l'on ne connaît aucun cas clair de recensement romain dans le royaume d'un roi allié.",
+  "neuf": "L'hypothèse de John Rhoads (2011), pour qui c'est Josèphe qui se trompe ; et la tension à l'intérieur de Luc lui-même (1,5 et 2,2).",
+  "reponse": "La réponse la plus complète est celle de John Rhoads (2011) : ce serait Josèphe qui se trompe. L'historien juif raconte trois fois l'histoire d'un rebelle nommé Judas : sous Hérode, juste après sa mort, puis lors du recensement. Le premier et le dernier sont des maîtres qui agissent avec un autre maître et des disciples, et le même grand prêtre, Joazar, apparaît dans les trois dossiers de façon peu cohérente. Rhoads y voit un seul homme, dédoublé par des sources mal raccordées. Comme Hérode fit exécuter le premier Judas, le recensement aurait eu lieu de son vivant, comme le veut Luc. Mais il faut alors corriger Josèphe sur plusieurs points, sans document qui la confirme. Rhoads admet que le consensus reste du côté de l'an 6. L'erreur de Luc demeure donc l'explication la plus simple.",
+  "replique": "L'hypothèse est ingénieuse, mais elle corrige la source la plus précise que nous ayons pour sauver l'autre. Il faut supposer un seul homme raconté trois fois, un grand prêtre mal placé et une date fausse d'environ dix ans, sans document qui le dise. D'autres préfèrent traduire : « ce recensement eut lieu avant que Quirinius gouverne la Syrie ». Même un article évangélique qui juge cette solution possible la dit rare, et la NET Bible garde « le premier recensement », en notant que celui de l'an 6 est trop tardif pour ce récit. On ne peut pas non plus tout mettre sur le compte de Matthieu : Luc place aussi l'annonce de ces naissances au temps d'Hérode. Une solution reste possible ; aucune n'est attestée. L'erreur touche une date, pas l'existence de Jésus.",
+  "attaque": "Pas d'erreur décisive. La meilleure réponse accuse Josèphe, et non Luc, d'avoir mal placé le recensement ; elle repose sur une reconstruction de ses sources. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Luc 2,2 place le recensement sous Quirinius, que Josèphe rattache à l'annexion de la Judée, en l'an 6. Or Luc lui-même ouvre son récit « du temps d'Hérode, roi de Judée » (1,5), mort en 4 av. J.-C. selon la date courante. La difficulté ne vient donc pas seulement de Matthieu. Aucune source ne montre Quirinius gouvernant la Syrie, ni un recensement romain en Judée, sous Hérode. L'indication de Luc 2,2 est très probablement inexacte.",
+  "limite": "C'est une forte probabilité, pas une démonstration. La NET Bible propose elle-même des issues (recensement commencé plus tôt, autre fonction de Quirinius). Luc 1,5 date l'annonce de la naissance de Jean, non celle de Jésus ; mais Luc 1,26 et 1,36 ne mettent que six mois entre les deux grossesses. Je n'ai pas pu ouvrir Rhoads.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Rhoads identifie les trois Judas de Josèphe et en tire une activité antérieure à la mort d'Hérode.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Rhoads rapproche trois récits de Josèphe sur un Judas : s'il s'agit du même homme et si chaque récit est exact, son activité est antérieure à la mort d'Hérode. Il soutient ensuite cette identification.",
+    "url": "https://www.rcyoung.org/articles/Rhoads.pdf"
+   },
+   {
+    "fait": "Rhoads reconnaît que le consensus, depuis plus d'un siècle, favorise la date de Josèphe.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Rhoads reconnaît que le consensus, depuis plus d'un siècle, favorise la date de Josèphe.",
+    "url": "https://www.rcyoung.org/articles/Rhoads.pdf"
+   },
+   {
+    "fait": "Un article d'un séminaire baptiste, favorable à Luc, admet que « avant » serait un emploi rare du mot prōtē.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Un article d'un séminaire baptiste, favorable à Luc, admet que « avant » serait un emploi rare du mot prōtē.",
+    "url": "https://cfc.sebts.edu/faith-and-culture/the-census-did-luke-make-a-mistake/"
+   },
+   {
+    "fait": "La NET Bible traduit « le premier recensement » et note que Josèphe ne connaît qu'un recensement en l'an 6, trop tardif pour cette scène.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La NET Bible traduit « le premier recensement » et note que Josèphe ne connaît qu'un recensement en l'an 6, trop tardif pour cette scène.",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+2:1-2&version=NET"
+   }
+  ],
+  "sources": [
+   "S-3379",
+   "S-3380",
+   "S-3381"
+  ]
+ },
+ {
+  "id": "P-134",
+  "resume": "La récitation a existé très tôt à côté de l'écrit. Son rôle exact avant l'édition d'Uthman nous vient surtout de la tradition.",
+  "argument": "Un livre copié à la main peut être modifié sans que personne le voie. Le Coran a eu une seconde sauvegarde : selon la tradition musulmane, des croyants l'ont appris par cœur du vivant du Prophète, et la récitation n'a pas cessé depuis. Toujours selon elle, quand beaucoup de récitateurs sont morts à la bataille de Yamama, le texte a été rassemblé à partir des écrits et de la mémoire des hommes. Deux chaînes qui se contrôlent protègent mieux qu'une seule. Des millions de personnes le savent encore en entier aujourd'hui.",
+  "neuf": "Le jugement de l'anthropologue Jack Goody sur la mémoire sans écrit, et en sens contraire l'étude de Hythem Sidky (2023) et la réponse de Bruce Fudge (2025).",
+  "reponse": "Pour se contrôler, deux chaînes doivent être indépendantes. Or l'anthropologue Jack Goody, spécialiste des cultures orales, juge presque impossible d'y retenir mot à mot une œuvre longue comme le Coran. C'est l'écrit qui permet de vérifier et de corriger sa mémoire. Stephen Shoemaker en conclut que les récitateurs parfaits d'aujourd'hui dépendent d'un texte déjà fixé et ne montrent pas ce qui se passait avant. Les manuscrits, eux, ont été copiés sur d'autres manuscrits, pas sous la dictée. La mémoire serait donc surtout l'élève de l'écrit. Cette critique a une limite : Hythem Sidky (2023) trouve, dans les accords entre lectures de plusieurs villes, la trace d'une tradition orale de lecture du texte, remontant sans doute à l'époque d'Uthman. Une récitation a donc existé tôt à côté de l'écrit ; son rôle de contrôle avant 650 n'est pas prouvé.",
+  "replique": "La critique la plus sérieuse vient de Stephen Shoemaker : la mémoire humaine déforme, et un long texte ne se garde pas mot à mot sans appui écrit. Ce point est fort contre une conservation par la mémoire seule. Il l'est bien moins ici, car la thèse parle de deux chaînes. L'islamologue Bruce Fudge en tire même la conclusion inverse : si la mémoire seule ne suffisait pas, et si les variantes connues restent assez mineures, alors on a sans doute écrit tôt, et la transmission fut dans l'ensemble fiable. La récitation gardait ce que l'écriture ancienne, sans voyelles, ne notait pas ; l'écrit empêchait la mémoire de dériver. Les manuscrits montrent surtout le rôle du livre. La part exacte de la mémoire, au tout début, nous vient surtout de la tradition.",
+  "attaque": "« Deux chaînes qui se contrôlent » suppose que la mémoire était indépendante de l'écrit ; pour la période d'avant la fixation, rien ne le démontre, et les anthropologues en doutent. (type : logique, force : forte)",
+  "defense": "Dès les débuts, le Coran a été récité par une communauté en même temps qu'il était écrit. La mémoire seule n'aurait peut-être pas suffi, et l'écrit seul, sans voyelles, ne disait pas tout. Ensemble, ils se sont contrôlés : un récitateur peut repérer une copie fautive, et un livre peut corriger une mémoire. Cette double transmission explique mieux des variantes restées assez mineures qu'une seule chaîne isolée.",
+  "limite": "L'accord des plus anciens manuscrits s'explique par la copie, pas par la récitation : il ne prouve pas l'apport de la mémoire. Le nombre de récitateurs du vivant du Prophète et le récit de Yamama reposent sur des textes musulmans postérieurs.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Goody, cité par Shoemaker, juge pratiquement impossible de mémoriser une œuvre longue comme le Coran dans une culture orale.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Goody, cité par Shoemaker, juge pratiquement impossible de retenir dans une culture orale une œuvre longue comme le Coran ; Shoemaker parle de mémorisation mot pour mot (ouvrages de Goody non ouverts).",
+    "url": "https://scholarsbank.uoregon.edu/server/api/core/bitstreams/228ad768-3ca3-4697-acd5-518592e98aad/content"
+   },
+   {
+    "fait": "Sidky conclut, à l'inverse, à une tradition orale héritée qui remonte probablement à l'époque de l'édition d'Uthman.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Sidky conclut, d'après la ponctuation des consonnes dans les lectures canoniques, à une tradition orale héritée qui remonte probablement à l'époque de la recension écrite d'Uthman ; il s'agit de la lecture d'un texte écrit, ce qui ne répond pas directement à Goody sur la mémorisation d'une longue œuvre sans écrit.",
+    "url": "https://api.crossref.org/works/10.7817/jaos.143.4.2023.ar029"
+   },
+   {
+    "fait": "Fudge juge probablement intenable la conservation strictement orale, tout en notant que ces chapitres mènent dans une direction différente de celle de Shoemaker.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Fudge juge probablement intenable la conservation strictement orale, tout en notant que ces chapitres mènent dans une direction différente de celle de Shoemaker.",
+    "url": "https://www.cambridge.org/core/product/118AF4B5308122CE4AEAAAF257E97680/core-reader"
+   },
+   {
+    "fait": "Van Putten conclut que les plus anciens corans ont été copiés sur des modèles écrits, et non transmis par dictée : une limite pour l'argument.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Van Putten conclut que les manuscrits du type de texte othmanien (tous les anciens connus sauf la couche inférieure du palimpseste de Sanaa) ont été copiés sur des modèles écrits, et non sous la dictée.",
+    "url": "https://www.cambridge.org/core/product/23C45AC7BC649A5228E0DA6F6BA15C06"
+   }
+  ],
+  "sources": [
+   "S-3359",
+   "S-3382",
+   "S-3361",
+   "S-3360"
+  ]
+ },
+ {
+  "id": "O-140",
+  "resume": "L'attribution de plusieurs lettres ne va pas de soi, même pour leurs défenseurs. Mais parler de « tromperie » demande une preuve cas par cas.",
+  "argument": "Treize lettres portent le nom de Paul, mais beaucoup de spécialistes n'en jugent que sept sûrement de lui. Les lettres à Timothée et à Tite s'écartent des autres par leur langue. La seconde lettre de Pierre était déjà discutée dans l'Antiquité, comme le note Eusèbe. Si un auteur a pris le nom d'un apôtre pour se faire obéir, il a trompé ses lecteurs ; et 2 Thessaloniciens 2.2 montre que l'on se méfiait déjà de lettres faussement attribuées.",
+  "neuf": "La défense de la seconde lettre de Pierre par Michael Kruger (1999), la proposition de Chadwick Thornhill (2026), et 2 Thessaloniciens 2,2, qui met en garde contre de fausses lettres.",
+  "reponse": "La défense la plus citée est celle de Michael Kruger (1999), sur le cas le plus difficile : la seconde lettre de Pierre. Il répond que les doutes anciens prouvent moins qu'on ne le dit. Origène, au IIIe siècle, signale qu'on la discute, mais la cite six fois comme Écriture et parle des deux lettres de Pierre. Une lettre peut être peu connue sans être fausse. Pour Kruger, le dossier contre elle est donc trop incomplet pour être tenu pour clos. C'est un bon rappel de prudence, mais non une preuve que Pierre l'a écrite, et il reconnaît que presque tous les spécialistes pensent le contraire. L'argument garde ainsi sa force sur les auteurs. Il va trop loin en concluant toujours à une « tromperie » : l'intention de chaque auteur reste à montrer.",
+  "replique": "Que l'Antiquité ait cité la lettre ne dit pas qui l'a écrite : on citait ce que l'on croyait de Pierre. Une réponse récente, de Chadwick Thornhill, propose un secrétaire, ou un proche écrivant peu après la mort de Pierre ; il reconnaît que rien ne permet de trancher. Le secrétaire sauverait la signature. Le proche, non : la lettre dit « nous avons vu sa majesté de nos propres yeux ». On répond parfois que tout le monde reconnaissait une fiction ; Thornhill lui-même en doute, car des textes de ce genre étaient souvent cités comme authentiques. Et une lettre signée de Paul met en garde contre des lettres « qu'on dirait venir de nous » : le nom comptait. Il est vrai que l'intention de chaque auteur nous échappe, et que « tromperie » se montre cas par cas. L'attribution, elle, ne va pas de soi.",
+  "attaque": "Pas d'erreur décisive sur l'auteur. La meilleure défense de 2 Pierre soutient que le dossier contre elle est incomplet, sans prouver que Pierre l'a écrite. Seule la dernière phrase dépasse sa preuve. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Il suffit d'une lettre pour démentir que chaque auteur nommé a écrit la sienne, et 2 Pierre est le meilleur candidat : doutes anciens, emprunts à Jude, attribution rejetée par la plupart des spécialistes. L'auteur s'y présente comme témoin oculaire. Et les premiers chrétiens savaient que de fausses lettres circulaient : 2 Thessaloniciens 2,2 met en garde contre une lettre « qu'on dirait venir de nous ».",
+  "limite": "« Tromperie » et « indigne d'un livre inspiré » ne sont pas démontrés. L'hypothèse du secrétaire du vivant de Pierre n'est pas exclue : la conclusion reste une forte probabilité. L'origine de 2 Thessaloniciens est elle-même discutée. Je n'ai pas pu ouvrir Kruger, défenseur de l'authenticité.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Kruger juge le dossier contre l'authenticité trop incomplet pour justifier une conclusion ferme.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Kruger juge le dossier contre l'authenticité trop incomplet pour justifier une conclusion ferme.",
+    "url": "https://www.galaxie.com/article/jets42-4-04"
+   },
+   {
+    "fait": "Selon Kruger, Origène connaît les doutes mais cite la lettre six fois et la tient pour Écriture.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon Kruger, Origène connaît les doutes mais cite la lettre six fois et la tient pour Écriture.",
+    "url": "https://scripturalmormonism.blogspot.com/2021/02/michael-kruger-on-problem-of-external.html"
+   },
+   {
+    "fait": "Thornhill conteste que les testaments aient été vus par tous comme des fictions, et envisage un secrétaire du vivant de Pierre ou un proche autorisé juste après sa mort, sans conclusion ferme.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Thornhill conteste que les testaments aient été vus par tous comme des fictions, et envisage un secrétaire du vivant de Pierre ou un proche autorisé juste après sa mort, sans conclusion ferme.",
+    "url": "https://cambridgeblog.org/2026/01/reconsidering-2-peter-as-a-letter-testament/"
+   },
+   {
+    "fait": "2 Thessaloniciens 2,2 demande de ne pas se laisser troubler par une lettre qu'on dirait venir de l'auteur.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "2 Thessaloniciens 2,2 demande de ne pas se laisser troubler par une lettre qu'on dirait venir de l'auteur.",
+    "url": "https://ebible.org/fraLSG/2TH02.htm"
+   }
+  ],
+  "sources": [
+   "S-3383",
+   "S-3384",
+   "S-3385",
+   "S-3386"
+  ]
+ },
+ {
+  "id": "O-185",
+  "resume": "Des lecteurs juifs anciens lisaient les deux choses. Le texte lui-même ne dit ni « à partir de rien », ni d'où viennent les eaux.",
+  "argument": "Au verset 2, avant que Dieu dise un mot, il y a déjà une terre informe, un abîme et des eaux. Le texte ne dit jamais « que les eaux soient ». Le verset 1 peut se lire « Quand Dieu commença à créer… » : c'est le choix d'une grande traduction savante, la NRSVue, et Rachi, commentateur juif du Moyen Âge, l'expliquait déjà ainsi. Le récit commencerait alors avec une matière dont il ne dit pas l'origine ; Rachi, lui, pense que Dieu avait créé les eaux. Des croyants anciens l'ont compris de cette façon : la Sagesse (11.17) parle d'une matière sans forme, et Justin, chrétien du IIe siècle, dit que Dieu en a tiré le monde.",
+  "neuf": "Le livre des Jubilés (2,2), relecture juive ancienne où Dieu crée les eaux le premier jour ; et l'étude de grammaire de Robert Holmstedt sur le premier verset.",
+  "reponse": "La meilleure réponse est celle de Jeremy Lyon (2019). Au verset 1, Dieu crée le ciel et la terre ; le verset 2 décrit la terre telle qu'elle vient d'être créée, encore vide et couverte d'eau. L'hébreu commence ce verset par « et la terre était », tournure qui, comme en Juges 8, 11 ou Jonas 3, 3, donne un détail sur ce qui précède. Les traductions anciennes, dont la grecque, lisent aussi « Au commencement, Dieu créa ». Et le livre des Jubilés, relecture juive ancienne de la Genèse, dit que Dieu créa les eaux le premier jour. Des lecteurs juifs n'y voyaient donc pas une matière sans origine. Cela rend cette lecture très défendable. Mais le verset 1 peut aussi être un titre, et le texte ne dit nulle part « à partir de rien » : la page reste ouverte.",
+  "replique": "La lecture opposée la plus solide fait du verset 1 un premier acte : Dieu crée tout, puis met en ordre ce qu'il a créé. Elle est ancienne et reste défendue. Mais elle a deux difficultés. Un hébraïsant, Robert Holmstedt, a étudié la grammaire de la phrase : pour lui, seules deux analyses sont plausibles, et aucune ne donne « Au commencement, Dieu créa ». D'autres ne le suivent pas. Ensuite, le récit nomme le ciel au deuxième jour et la terre au troisième : si tout était déjà créé au verset 1, il faut dire que ces mots y ont un autre sens. Rachi, lui, pense que Dieu avait créé les eaux, mais il remarque que le texte ne dit pas quand. Voilà le point : on peut croire à une création à partir de rien, et même la lire ailleurs dans la Bible. Cette page ne la formule pas.",
+  "attaque": "Pas d'erreur décisive. La meilleure réponse lit le verset 1 comme un premier acte et le verset 2 comme l'état de la terre ainsi créée ; elle est solide, mais ne s'impose pas. (aucune erreur décisive trouvée, force : forte)",
+  "defense": "Au verset 2, la terre informe, l'abîme et les eaux sont là avant la première parole, et le texte ne dit jamais d'où ils viennent. Si le verset 1 se lit « quand Dieu commença », c'est l'état de départ. S'il est un titre, il résume la suite. Dans les deux cas, cette page raconte la mise en ordre du monde et n'enseigne pas une création de toutes choses à partir de rien, sans la nier non plus.",
+  "limite": "Le silence ne prouve pas une matière éternelle, et Rachi ne peut pas servir à la soutenir. L'analyse de Holmstedt est contestée ; je n'en ai lu que le résumé. La lecture du verset 1 comme premier acte n'est pas exclue.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Lyon lit le verset 2 comme l'état de la terre créée au verset 1, en comparant avec Juges 8,11 et Jonas 3,3.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Lyon lit le verset 2 comme l'état de la terre créée au verset 1, en comparant avec Juges 8,11 et Jonas 3,3.",
+    "url": "https://etsjets.org/wp-content/uploads/2019/06/files_JETS-PDFs_62_62-2_JETS_62.2_269-85_Lyon.pdf"
+   },
+   {
+    "fait": "Jubilés 2,2 range les eaux parmi ce que Dieu créa le premier jour.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Jubilés 2,2 range les eaux parmi ce que Dieu créa le premier jour.",
+    "url": "https://www.sefaria.org/api/texts/Book_of_Jubilees.2"
+   },
+   {
+    "fait": "Holmstedt conclut à deux analyses linguistiquement plausibles de Genèse 1,1-3, dont aucune ne correspond à la traduction traditionnelle.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Holmstedt conclut à deux analyses linguistiquement plausibles de Genèse 1,1-3, dont aucune ne correspond à la traduction traditionnelle.",
+    "url": "https://unisapressjournals.co.za/index.php/JSEM/article/view/11647"
+   },
+   {
+    "fait": "Rachi remarque que l'Écriture n'avait pas encore dit quand les eaux furent créées, et en déduit que leur création précéda celle de la terre.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Rachi remarque que l'Écriture n'avait pas encore dit quand les eaux furent créées, et en déduit que leur création précéda celle de la terre.",
+    "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Genesis.1.1?version=english"
+   }
+  ],
+  "sources": [
+   "S-3387",
+   "S-3388",
+   "S-3389",
+   "S-3390"
+  ]
+ }
+]

@@ -101,7 +101,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-103, version 2 (lot R-08)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque corrige un fait : Josué 12 compte 31 rois vaincus, pas 31 villes prises. L'argument a été corrigé. La défense garde Jéricho et Aï.
 - **Argument corrigé :** Josué 1 à 12 raconte une conquête rapide de Canaan. À Jéricho, le carbone 14 (une méthode de datation) place la destruction à la fin du XVIIe ou au XVIe siècle av. J.-C., bien avant Josué. À Aï, les fouilles n'ont trouvé aucune occupation à l'époque voulue. Josué 12 dresse aussi la liste de 31 rois vaincus ; parmi leurs villes, une seule, Béthel, correspond aux fouilles selon l'exégète Carol Meyers (2005), et le cas d'Haçor est discuté.
@@ -113,6 +113,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Le bilan des 31 rois est un mauvais indice, mais Josué raconte la prise et la destruction de Jéricho et d'Aï, que les fouilles ne trouvent pas à la bonne époque. Invoquer l'exagération du récit revient à abandonner le compte rendu exact.
 - **Motif de Codex :** Le récit décrit bien la destruction de Jéricho et d’Aï. La date trop ancienne de la première et l’absence d’occupation au site habituel de la seconde pèsent contre son exactitude, indépendamment du décompte des rois.
 - **Sources ajoutées :** S-3103, S-3104, S-3105, S-3106, S-3107
+
+### O-103, version 3 (lot R-21)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** La meilleure défense porte sur Jéricho et sur une date minoritaire. Elle ne dit rien d'Aï. L'argument perd sa phrase sur les 31 rois, qui n'était pas une preuve.
+- **Élément neuf :** L'étude de Titus Kennedy (2023), meilleur défenseur récent du récit : il place la chute de Jéricho vers 1400 et reconnaît que presque personne ne voit de destruction au XIIIe siècle.
+- **Argument corrigé :** Josué 1 à 12 raconte une conquête rapide de Canaan. À Jéricho, le carbone 14 (une méthode de datation) place la destruction à la fin du XVIIe ou au XVIe siècle av. J.-C., bien avant les deux dates proposées pour Josué, vers 1400 ou vers 1230 av. J.-C. À et-Tell, le site où l'on place d'ordinaire Aï, les fouilles n'ont trouvé aucune occupation à l'époque voulue.
+- **Réponse, version 3 :** L'archéologue Titus Kennedy (2023) conteste la date admise pour Jéricho. Selon lui, la poterie et des scarabées égyptiens montrent une ville encore habitée au XVe siècle av. J.-C. et détruite vers 1400, date possible pour Josué. Il rappelle aussi que deux échantillons mesurés en 2000 donnent des résultats éloignés : environ 1347 et 1597, avec de larges marges. La date n'est donc pas portée par le seul carbone 14, et elle reste discutée. Mais cette défense a deux limites. Les dix-huit mesures plus précises, recalculées avec la courbe récente, restent autour des XVIIe et XVIe siècles, comme il le reconnaît. Et elle ne dit rien d'Aï. Elle affaiblit l'argument sur une ville, sans rétablir le récit entier.
+- **Réplique, version 3 :** La meilleure réponse déplace la date : des poteries et des scarabées égyptiens montreraient que Jéricho est tombée vers 1400 av. J.-C. L'archéologue qui la défend, Titus Kennedy, reconnaît pourtant que presque tous ses collègues ne voient aucune ville détruite à Jéricho au XIIIe siècle, date que la plupart des chercheurs donnaient à la conquête. Il ne reste donc que la date haute. Or les mesures sur les échantillons des fouilles de Kenyon tombent un siècle ou plus avant 1400. Il les juge peu sûres ; mais des mesures incertaines ne deviennent pas une confirmation. Pour Aï, il faut encore changer de site. On peut défendre chacun de ces choix. Mais un récit qui a besoin d'une date minoritaire et d'un autre lieu n'est pas un compte rendu que les fouilles confirment.
+- **Attaque tentée :** Pas d'erreur décisive. La meilleure réponse savante conteste la date de Jéricho, mais elle ne touche pas Aï et les dates au carbone des grains restent contre elle. (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** Josué raconte en détail deux villes prises et brûlées, Jéricho et Aï. À Jéricho, la ville détruite par le feu est datée au carbone 14 de la fin du XVIIe ou du XVIe siècle av. J.-C. ; pour le XIIIe siècle, date la plus souvent proposée pour la conquête, aucune ville détruite n'y est connue. À Aï, le site habituel était vide. Le récit ne peut donc pas être présenté comme un compte rendu exact confirmé par les fouilles.
+- **Faits contrôlés :** Kennedy recalcule avec IntCal20 (sans correction géographique) les mesures publiées en 1995 sur 18 échantillons : de 1699-1623 av. J.-C. (70,3 % de probabilité) pour la plus haute à 1617-1531 (95,4 %) pour la plus basse, hors une valeur aberrante (2031-1899). Il reconnaît que ces dates sont nettement plus hautes que les dates historiques proposées, mais conteste ensuite la fiabilité du radiocarbone pour le Levant à l'âge du Bronze. [imprécis] ; Deux échantillons de l'expédition italo-palestinienne donnent 1347 ± 85 et 1597 ± 91 av. J.-C. [exact] ; Kennedy, qui défend une chute vers 1400 av. J.-C., écrit que les archéologues admettent presque tous l'absence de destruction ou de ville fortifiée habitée à Jéricho au XIIIe siècle. [exact] ; Le même article rapporte, pour les échantillons des fouilles de Kenyon, des dates de 1601-1566 ou 1561-1524 av. J.-C. (Bruins et van der Plicht), et juge l'ensemble des mesures irrégulier ; deux mesures italiennes donnent 1347 ± 85 et 1597 ± 91. [exact]
+- **Sources ajoutées :** S-099
 
 ## O-104 David et Salomon sont des légendes
 
@@ -418,7 +432,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-115, version 2 (lot R-11)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque rappelle que des menaces bibliques peuvent être levées, comme à Ninive. La défense répond qu'aucun repentir de Tyr n'est signalé.
 - **Réponse, version 2 :** La meilleure réserve porte sur la dernière étape. L'argument applique la règle du Deutéronome comme si toute annonce de malheur était une prédiction sans condition. Or la Bible connaît des menaces qui ne s'accomplissent pas, comme celle contre Ninive, sans traiter le prophète de menteur. On peut donc contester que l'échec suffise à dire que la parole ne vient pas de Dieu. Mais cette défense a un coût. Rien dans l'annonce contre Tyr ne signale une condition, et le livre reconnaît lui-même que l'armée n'a pas eu son salaire. Si une prédiction peut changer sans avertir, elle ne peut plus servir de preuve par son exactitude. La cible reste donc atteinte.
@@ -429,6 +443,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Le livre reconnaît lui-même que Nabuchodonosor n'a pas tiré de Tyr le salaire attendu, et l'annonce ne signale aucune condition. Supposer une condition cachée retire à la prophétie sa valeur de preuve, ce qui est la cible.
 - **Motif de Codex :** La persistance de Tyr cadre mal avec l’annonce de sa disparition définitive. Une condition tacite pourrait expliquer l’écart, mais elle retire à l’annonce la valeur de prédiction toujours exacte qu’on lui prête.
 - **Sources ajoutées :** S-3147, S-3148
+
+### O-115, version 3 (lot R-21)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** Lire l'oracle comme un chant de jugement se défend, mais il cesse alors d'être une prédiction vérifiée. Le livre lui-même parle d'un salaire manqué.
+- **Élément neuf :** Le livre d'Ézéchiel reprend pour l'Égypte (29,19) les mots du pillage annoncé contre Tyr (26,12) ; et la thèse de John James Baker sur le langage de formules.
+- **Argument corrigé :** Ézéchiel 26 annonce, au nom de Dieu, que le roi Nabuchodonosor entrera dans Tyr, la rasera, et qu'elle ne sera plus jamais rebâtie. Le siège dura treize ans, mais l'île ne fut pas détruite : elle garda des rois et un commerce. Ézéchiel 29.18-19 en prend acte : l'armée n'a reçu « aucun salaire » de Tyr, et Dieu lui promet le pillage de l'Égypte en échange. Or Deutéronome 18.22 dit qu'une parole qui ne se réalise pas ne vient pas de Dieu.
+- **Réponse, version 3 :** La réponse la plus solide porte sur le genre du texte. Dans une thèse consacrée à Ézéchiel 26, John James Baker soutient que le prophète ne décrit pas à l'avance chaque étape d'un siège. Il emploie des formules de jugement communes aux annonces contre les nations : murs abattus, ville rasée, silence, ruine sans retour. Le sens serait : Tyr l'orgueilleuse sera jugée et abaissée par Dieu. Lui reprocher des pierres restées debout serait comme prendre un chant de guerre pour un rapport. Cette lecture peut sauver l'honnêteté du prophète. Mais elle part justement de l'écart entre les mots et l'histoire. Elle renonce donc à faire de ce texte une prédiction exacte, vérifiable et capable de prouver Dieu. Sur ce point, l'argument garde sa force.
+- **Réplique, version 3 :** On peut lire l'oracle comme un chant de jugement. Mais le livre lui-même le traite comme une annonce. Au chapitre 29, il constate que l'armée de Nabuchodonosor n'a rien reçu de Tyr, et Dieu lui promet de piller l'Égypte : les mots du pillage annoncé contre Tyr reviennent. Si ce n'étaient que des formules, il n'y aurait rien à compenser. D'autres disent que l'hébreu passe de « il » à « ils » au verset 12, et qu'Alexandre a achevé le travail en 332 av. J.-C. Mais l'attaque de Nabuchodonosor, avec « une multitude de peuples », vient d'être décrite, et « ils » désigne naturellement son armée. L'oracle peut garder sa valeur d'avertissement. On ne peut plus alors s'en servir comme d'une prédiction vérifiée qui prouverait Dieu.
+- **Attaque tentée :** Pas d'erreur décisive. La meilleure réponse porte sur le genre du texte, et elle abandonne la prédiction exacte visée par l'argument. (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** Ézéchiel 26 nomme Nabuchodonosor, décrit son entrée dans Tyr, le pillage et la fin définitive de la ville. Ézéchiel 29 reconnaît que l'armée n'a rien gagné à Tyr et lui promet l'Égypte à la place, avec les mots mêmes du pillage manqué. Une histoire phénicienne citée par Josèphe fait suivre le siège d'un nouveau roi de Tyr, puis de juges. L'annonce ne s'est pas réalisée comme elle était dite.
+- **Faits contrôlés :** Baker défend une lecture stylisée d'Ézéchiel 26 et part de la différence entre le langage du prophète et son accomplissement historique. [exact] ; Dans le texte hébreu, les mots « piller » et « dépouiller » de l'oracle contre Tyr reviennent en Ézéchiel 29 pour l'Égypte, donnée en compensation. [exact] ; Josèphe cite des annales où, après le siège de treize ans sous Ithobal, Baal règne dix ans à Tyr, puis des juges gouvernent. [exact]
+- **Sources ajoutées :** S-3362, S-3363, S-3364
 
 ## O-116 Le livre d'Isaïe a plusieurs auteurs, et Cyrus n'était pas prédit
 
@@ -560,7 +588,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-121, version 2 (lot R-11)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque corrige deux détails : la loi punit le maître si l'esclave meurt sous les coups, et le sabbat a une exception pour le culte. L'argument a été corrigé. La défense garde l'achat et l'héritage des étrangers.
 - **Argument corrigé :** Lévitique 25.44-46 permet d'acheter des esclaves étrangers, de les garder à vie et de les laisser en héritage comme un bien. Exode 21.20-21 punit le maître si l'esclave meurt sous les coups, mais pas s'il survit un jour ou deux, car il est « son argent ». La même loi interdit le porc, et le travail du sabbat sauf pour le culte. Dieu pouvait donc interdire l'esclavage, et il ne l'a pas fait.
@@ -572,6 +600,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Le Lévitique permet clairement d'acheter des étrangers, de les garder et de les léguer, et la réponse l'admet. En faire une étape provisoire, c'est accorder que cette loi n'est pas une norme morale parfaite.
 - **Motif de Codex :** Le Lévitique autorise à léguer des étrangers comme des biens alors qu’il protège les Israélites de ce traitement. Les limites imposées au maître atténuent les abus sans justifier cette permission comme norme morale parfaite.
 - **Sources ajoutées :** S-3144, S-3145
+
+### O-121, version 3 (lot R-21)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** La meilleure défense dit que la loi fixait un plancher, pas un idéal. Elle accorde donc que cette loi n'est pas une norme parfaite, ce qui est exactement le point visé.
+- **Élément neuf :** L'hébreu de Lévitique 25,45 : on peut acheter des enfants nés dans le pays, qui deviennent une « propriété ». En face, la distinction de Gordon Wenham entre la loi et l'idéal, déjà proche de Thomas d'Aquin.
+- **Argument corrigé :** Lévitique 25.44-46 permet d'acheter des esclaves étrangers, même des enfants nés dans le pays, d'en faire une propriété à vie et de les laisser en héritage. Exode 21.20-21 punit le maître si l'esclave meurt sous les coups, mais pas s'il survit un jour ou deux, car il est « son argent ». La même loi interdit le porc, et le travail du sabbat sauf pour le culte. Dieu pouvait donc interdire l'esclavage, et il ne l'a pas fait.
+- **Réponse, version 3 :** La meilleure réponse vient de Gordon Wenham, spécialiste de l'Ancien Testament. Une loi, dit-il, fixe un plancher, pas un idéal. Elle dit ce qui sera puni, non tout ce que le législateur approuve. Régler l'esclavage n'est donc pas le déclarer bon. Jésus lit ainsi la loi sur le divorce : Moïse l'a permis « à cause de la dureté de vos cœurs », mais « au commencement » il n'en était pas ainsi. Ce n'est pas une excuse moderne : au XIIIe siècle, Thomas d'Aquin enseignait déjà que la Loi ancienne était bonne mais imparfaite. L'argument touche donc ceux qui voient dans chaque loi de Moïse un modèle éternel. Il ne touche pas cette doctrine ancienne. Une question demeure pourtant : aucun texte ne dit, pour l'esclavage, ce que Jésus dit pour le divorce.
+- **Réplique, version 3 :** Cette réponse est sérieuse, et elle accorde le point visé : si la loi est un plancher, ou une loi imparfaite donnée à un peuple au cœur dur, elle n'est pas la norme morale parfaite. Elle laisse aussi une différence. Pour le divorce, un texte dit que ce n'était pas voulu au commencement ; pour l'esclavage, aucun. Et ce plancher est bas : on peut acheter des enfants nés dans le pays de familles étrangères, en faire une « propriété » et les laisser en héritage à ses fils. Paul Copan compare cet achat au transfert d'un sportif entre deux clubs. Mais ces enfants n'ont rien signé, et on ne lègue pas un sportif. Il est vrai que la loi interdit de livrer un esclave en fuite. Elle interdit aussi le porc et le travail du sabbat, sans ménager les cœurs durs : elle savait donc interdire.
+- **Attaque tentée :** Pas d'erreur sur les textes. La cible, une loi donnée comme norme morale parfaite, n'est pas la doctrine chrétienne classique. (type : cible, force : forte)
+- **Défense tentée :** Lévitique 25,44-46 permet d'acheter des étrangers, y compris des enfants nés dans le pays, d'en faire une « propriété », le mot du chapitre pour la terre, et de les léguer pour toujours. Le même passage interdit de traiter ainsi un Israélite. Exode 21 limite les coups sans interdire de posséder l'esclave. Une loi qui permet cela n'est pas une norme morale parfaite, même si elle protège mieux que rien.
+- **Faits contrôlés :** Wenham soutient que les lois expriment les limites de la tolérance du législateur, pas son idéal, et cite l'esclavage parmi ses exemples. [exact] ; Thomas d'Aquin qualifie la Loi ancienne de bonne mais imparfaite. [exact] ; Copan soutient que « acquérir » un serviteur étranger (Lv 25,44) désignait un arrangement contractuel, comme le transfert d'un sportif professionnel ; il admet qu'un étranger pouvait s'engager à vie. [exact] ; Une étude universitaire lit Lévitique 25,39-46 comme un modèle à deux niveaux, où les étrangers peuvent être une propriété permanente. [exact]
+- **Sources ajoutées :** S-3368, S-3369, S-3370, S-3371
 
 ## O-122 Dieu fait lapider un homme qui ramasse du bois
 

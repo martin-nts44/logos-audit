@@ -245,7 +245,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-185, version 2 (lot R-02)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. La défense montre que la NET Bible, citée par la critique, favorise elle aussi un verset 1 servant de titre.
 - **Réponse, version 2 :** La meilleure critique porte sur ce que l’on tire du silence. Le texte ne dit pas d’où viennent les eaux ; il ne dit pas non plus qu’elles existaient sans Dieu. Rachi, cité à l’appui, lit bien « quand Dieu commença à créer », mais il parle lui-même de la création des eaux : pour lui, elles sont venues avant la terre, pas avant Dieu. La Genèse laisserait alors la question ouverte, au lieu d’enseigner une matière déjà là. Cela ne renverse pourtant pas l’argument, qui vise seulement l’idée que cette page enseigne clairement une création à partir de rien. Sur ce point précis, il tient : la grammaire permet les deux lectures, et Justin, au IIe siècle, lisait déjà le passage ainsi.
@@ -256,6 +256,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** La page ne dit pas d'où viennent les eaux, et sa grammaire permet une lecture sans création à partir de rien. La réponse concède ce point : l'origine divine des eaux peut être crue, mais Genèse 1 ne l'enseigne pas clairement.
 - **Motif de Codex :** Même lu comme une phrase complète, le premier verset peut résumer la mise en ordre racontée ensuite. On peut donc croire, comme Rachi, que Dieu a créé les eaux sans trouver dans cette page un enseignement sur leur création à partir de rien.
 - **Sources ajoutées :** S-3034, S-2077
+
+### O-185, version 3 (lot R-21)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** Des lecteurs juifs anciens lisaient les deux choses. Le texte lui-même ne dit ni « à partir de rien », ni d'où viennent les eaux.
+- **Élément neuf :** Le livre des Jubilés (2,2), relecture juive ancienne où Dieu crée les eaux le premier jour ; et l'étude de grammaire de Robert Holmstedt sur le premier verset.
+- **Argument corrigé :** Au verset 2, avant que Dieu dise un mot, il y a déjà une terre informe, un abîme et des eaux. Le texte ne dit jamais « que les eaux soient ». Le verset 1 peut se lire « Quand Dieu commença à créer… » : c'est le choix d'une grande traduction savante, la NRSVue, et Rachi, commentateur juif du Moyen Âge, l'expliquait déjà ainsi. Le récit commencerait alors avec une matière dont il ne dit pas l'origine ; Rachi, lui, pense que Dieu avait créé les eaux. Des croyants anciens l'ont compris de cette façon : la Sagesse (11.17) parle d'une matière sans forme, et Justin, chrétien du IIe siècle, dit que Dieu en a tiré le monde.
+- **Réponse, version 3 :** La meilleure réponse est celle de Jeremy Lyon (2019). Au verset 1, Dieu crée le ciel et la terre ; le verset 2 décrit la terre telle qu'elle vient d'être créée, encore vide et couverte d'eau. L'hébreu commence ce verset par « et la terre était », tournure qui, comme en Juges 8, 11 ou Jonas 3, 3, donne un détail sur ce qui précède. Les traductions anciennes, dont la grecque, lisent aussi « Au commencement, Dieu créa ». Et le livre des Jubilés, relecture juive ancienne de la Genèse, dit que Dieu créa les eaux le premier jour. Des lecteurs juifs n'y voyaient donc pas une matière sans origine. Cela rend cette lecture très défendable. Mais le verset 1 peut aussi être un titre, et le texte ne dit nulle part « à partir de rien » : la page reste ouverte.
+- **Réplique, version 3 :** La lecture opposée la plus solide fait du verset 1 un premier acte : Dieu crée tout, puis met en ordre ce qu'il a créé. Elle est ancienne et reste défendue. Mais elle a deux difficultés. Un hébraïsant, Robert Holmstedt, a étudié la grammaire de la phrase : pour lui, seules deux analyses sont plausibles, et aucune ne donne « Au commencement, Dieu créa ». D'autres ne le suivent pas. Ensuite, le récit nomme le ciel au deuxième jour et la terre au troisième : si tout était déjà créé au verset 1, il faut dire que ces mots y ont un autre sens. Rachi, lui, pense que Dieu avait créé les eaux, mais il remarque que le texte ne dit pas quand. Voilà le point : on peut croire à une création à partir de rien, et même la lire ailleurs dans la Bible. Cette page ne la formule pas.
+- **Attaque tentée :** Pas d'erreur décisive. La meilleure réponse lit le verset 1 comme un premier acte et le verset 2 comme l'état de la terre ainsi créée ; elle est solide, mais ne s'impose pas. (aucune erreur décisive trouvée, force : forte)
+- **Défense tentée :** Au verset 2, la terre informe, l'abîme et les eaux sont là avant la première parole, et le texte ne dit jamais d'où ils viennent. Si le verset 1 se lit « quand Dieu commença », c'est l'état de départ. S'il est un titre, il résume la suite. Dans les deux cas, cette page raconte la mise en ordre du monde et n'enseigne pas une création de toutes choses à partir de rien, sans la nier non plus.
+- **Faits contrôlés :** Lyon lit le verset 2 comme l'état de la terre créée au verset 1, en comparant avec Juges 8,11 et Jonas 3,3. [exact] ; Jubilés 2,2 range les eaux parmi ce que Dieu créa le premier jour. [exact] ; Holmstedt conclut à deux analyses linguistiquement plausibles de Genèse 1,1-3, dont aucune ne correspond à la traduction traditionnelle. [exact] ; Rachi remarque que l'Écriture n'avait pas encore dit quand les eaux furent créées, et en déduit que leur création précéda celle de la terre. [exact]
+- **Sources ajoutées :** S-3387, S-3388, S-3389, S-3390
 
 ## O-186 Si Dieu est la nature elle-même, personne n’a créé le mal
 
