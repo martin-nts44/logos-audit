@@ -1785,6 +1785,54 @@
   "alerte": ""
  },
  {
+  "id": "O-323",
+  "verdict": "affaibli",
+  "motif": "Renvoyer les chrétiens à ce que Dieu a révélé dans leur livre n’engage pas le Coran à garantir chaque récit de la croix. Si le Coran tranche lui-même ce qu’il faut retenir, la valeur de ces récits comme confirmation indépendante reste en question.",
+  "alerte": ""
+ },
+ {
+  "id": "O-324",
+  "verdict": "ouvert",
+  "motif": "Une maison peut subir les effets d’un incendie sans les avoir mérités. Reste à savoir si la continuité des états d’esprit suffit à rendre quelqu’un responsable de ses actes passés ou si cette responsabilité exige un sujet qui dure.",
+  "alerte": ""
+ },
+ {
+  "id": "O-325",
+  "verdict": "tient",
+  "motif": "Une Terre en disque autour du mont Meru est incompatible avec la forme observée de la Terre. L’usage de cette image pour méditer ne lui rend aucune valeur comme carte du monde.",
+  "alerte": ""
+ },
+ {
+  "id": "O-326",
+  "verdict": "tient",
+  "motif": "On peut engager toute sa vie sur la foi de récits jugés probables sans que cet engagement les rende certains. Si Dieu donne lui-même la certitude, les récits ne sont plus son seul fondement.",
+  "alerte": ""
+ },
+ {
+  "id": "O-327",
+  "verdict": "affaibli",
+  "motif": "Le sommeil de Jonas pendant la tempête explique déjà un détail précis du récit de Marc. Une influence d’Homère reste possible, mais même un emprunt de style ne suffirait pas à établir que Marc a inventé la scène.",
+  "alerte": ""
+ },
+ {
+  "id": "O-328",
+  "verdict": "refute",
+  "motif": "Le supérieur de Himis dément à la fois le séjour du blessé et la présence du livre, et aucun manuscrit ne permet de vérifier le récit de Notovitch. Même un texte relatant ce voyage ne suffirait pas à établir que Jésus tenait son enseignement de l’Inde.",
+  "alerte": "Le séjour de Notovitch à Himis pour une jambe cassée est contredit par le témoignage signé du supérieur."
+ },
+ {
+  "id": "O-329",
+  "verdict": "refute",
+  "motif": "Lactance propose lui-même une réponse, ce qui contredit l’affirmation que personne n’a jamais répondu. Son témoignage tardif ne suffit pas non plus à établir ce qu’Épicure voulait démontrer.",
+  "alerte": "L’affirmation que les croyants n’ont jamais répondu est démentie par le passage même de Lactance invoqué."
+ },
+ {
+  "id": "O-330",
+  "verdict": "refute",
+  "motif": "La charte signée par Benoît III en octobre 855 ne laisse que quelques semaines depuis la mort de Léon IV en juillet. Le règne de plus de deux ans rapporté des siècles après ne tient pas dans cet intervalle.",
+  "alerte": "Le règne attribué à Jeanne entre Léon IV et Benoît III est incompatible avec les dates des documents cités."
+ },
+ {
   "id": "P-001",
   "verdict": "affaibli",
   "motif": "Même si la perfection admet un maximum, il reste à montrer que penser ce maximum exige qu’il soit réalisé. La réponse sur les îles laisse ce passage sans justification.",
@@ -2721,6 +2769,54 @@
   "id": "P-184",
   "verdict": "tient",
   "motif": "La haine peut faire souffrir celui qui la nourrit sans que chacun reçoive pour autant ce qu’il mérite. La réponse renonce à cette garantie de justice, qui est précisément ce que la comparaison avec la gravité devait expliquer.",
+  "alerte": ""
+ },
+ {
+  "id": "P-192",
+  "verdict": "refute",
+  "motif": "Les photos ne suffisent pas à identifier des roues égyptiennes. Même des roues authentiques auraient pu couler avec un navire, sans qu’une armée ait péri en poursuivant Israël.",
+  "alerte": ""
+ },
+ {
+  "id": "P-193",
+  "verdict": "refute",
+  "motif": "Les trois doigts visibles à l’avant des traces et l’appui de la plante du pied expliquent leur forme allongée. L’hypothèse d’un pas humain superposé n’apporte aucune empreinte humaine distincte.",
+  "alerte": "Les pistes du site Taylor présentées comme humaines montrent des traces de doigts de dinosaures."
+ },
+ {
+  "id": "P-194",
+  "verdict": "tient",
+  "motif": "Une flamme peut en allumer une autre sans passer d’une lampe à l’autre. Si renaître désigne une telle suite de causes, l’absence d’âme permanente ne crée aucune contradiction, même si le lien entre deux vies reste à établir.",
+  "alerte": ""
+ },
+ {
+  "id": "P-195",
+  "verdict": "affaibli",
+  "motif": "L’ajout des trois témoins célestes suffit à écarter l’idée d’une transmission sans aucun ajout. Rien ne relie toutefois cette phrase de la lettre de Jean aux actes que le passage du Coran reproche à un groupe de Juifs.",
+  "alerte": ""
+ },
+ {
+  "id": "P-196",
+  "verdict": "tient",
+  "motif": "Deux traditions peuvent décrire de façon incompatible une même réalité et se tromper sur ses traits. Même si un changement intérieur suffit à expliquer leurs effets moraux, leur désaccord seul ne prouve donc pas que leurs expériences sont sans objet.",
+  "alerte": ""
+ },
+ {
+  "id": "P-197",
+  "verdict": "affaibli",
+  "motif": "Un témoin peut transmettre un savoir sur ce qu’il connaît. Le succès d’un remède ne montre ni que son auteur a transmis le Veda ni qu’il a pu connaître l’au-delà.",
+  "alerte": ""
+ },
+ {
+  "id": "P-198",
+  "verdict": "ouvert",
+  "motif": "Le fait que toute preuve parte de convictions premières laisse ouverte la place de la croyance en Dieu parmi elles. Le désaccord porte sur la confiance qu’on peut accorder d’emblée à cette intuition quand elle varie avec l’éducation.",
+  "alerte": ""
+ },
+ {
+  "id": "P-199",
+  "verdict": "tient",
+  "motif": "Quand des croyants puisent dans leur foi le courage d’aider des gens délaissés, on a une raison de les écouter avant de juger cette foi stérile. Le courage des incroyants et les excès d’autres fidèles n’effacent pas ces cas.",
   "alerte": ""
  }
 ]

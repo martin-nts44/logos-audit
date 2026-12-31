@@ -46,8 +46,8 @@ Ce projet passe au crible les arguments pour et contre Dieu avec la même grille
 
 | | Réfuté | Affaibli | Ouvert | Tient | Juges en désaccord | Total |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Objections **contre** Dieu | 24 | 124 | 49 | 71 | 9 | 277 |
-| Arguments **pour** Dieu | 33 | 86 | 16 | 16 | 1 | 152 |
+| Objections **contre** Dieu | 27 | 126 | 50 | 73 | 9 | 285 |
+| Arguments **pour** Dieu | 35 | 88 | 17 | 17 | 3 | 160 |
 
 <!-- fin du bilan -->
 
