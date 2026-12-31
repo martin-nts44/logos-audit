@@ -16,12 +16,12 @@ tags: [recherche, dieu, dossier, contre]
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
 | O-263 | Nul ne s'est fait lui-même : personne ne peut mériter l'enfer ni le ciel | Ouvert |
-| O-264 | La résurrection ne referait pas vous, mais une copie | Ouvert |
+| O-264 | La résurrection ne referait pas vous, mais une copie | Ouvert (version 2) |
 | O-265 | La naissance de Moïse reprend la légende de Sargon | Affaibli |
-| O-266 | Le Dieu unique de la Bible vient d’Akhenaton | Affaibli |
+| O-266 | Le Dieu unique de la Bible vient d’Akhenaton | Affaibli (version 2) |
 | O-267 | Un Dieu n’aurait pas commencé le monde par une singularité sans loi | Affaibli |
 | O-268 | La Mecque d’origine était Pétra : les premières mosquées le montrent | Affaibli |
-| O-269 | Le Coran vient d’un livre de prières chrétien en syriaque mal lu | Affaibli |
+| O-269 | Le Coran vient d’un livre de prières chrétien en syriaque mal lu | Affaibli (version 2) |
 | O-270 | La foi en Dieu est un délire, une maladie de l’esprit | Réfuté |
 
 ## O-263 Nul ne s'est fait lui-même : personne ne peut mériter l'enfer ni le ciel
@@ -49,7 +49,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-264 La résurrection ne referait pas vous, mais une copie
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** La résurrection pour qui tient que l'homme est seulement son corps : la même personne refaite après destruction complète ; pas la survie d'une âme immatérielle
 - **L'objection** (L'objection est posée contre la simple reconstitution du corps par Peter van Inwagen, philosophe chrétien, qui cherche une autre voie. Le Coran rapporte déjà le doute sur les ossements devenus poussière.) : Le corps mort pourrit, ses atomes passent dans d'autres vivants. Si Dieu fabrique à la fin un corps tout pareil, avec les mêmes souvenirs, ce n'est pas vous : c'est un double. Van Inwagen prend un manuscrit de saint Augustin détruit : Dieu peut en faire un parfait sosie, pas rendre celui qu'Augustin a touché. La preuve : Dieu pourrait faire deux sosies, et tous deux ne peuvent pas être vous. Pour qui pense que l'homme est son corps, l'espoir de revivre, chrétien ou musulman, promettrait la vie à un autre.
@@ -62,7 +62,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-264, version 2 (lot R-20)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
 
 - **Résumé de la tentative :** Deux copies ne peuvent pas être toutes deux vous. Pour une copie unique, il faut choisir : une règle étrange, ou autre chose qu'une simple refabrication.
 - **Élément neuf :** Le pas qui manquait entre « deux copies » et « une seule copie » : dire que la copie est vous tant qu'elle est seule fait dépendre votre identité d'un autre corps.
@@ -72,6 +72,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Le cas des deux sosies prouve seulement que deux corps ne peuvent pas être tous deux la même personne ; il ne prouve pas qu'un corps unique ne peut pas l'être. (type : logique, force : forte)
 - **Défense tentée :** Refaire un corps semblable, avec les mêmes souvenirs, ne suffit pas à refaire la même personne. Dieu pourrait le faire deux fois avec le même résultat, et les deux ne peuvent pas être vous. Si le premier corps n'est vous qu'à condition que Dieu n'en fasse pas un second, votre identité dépend d'un autre que vous. Pour qui tient que l'homme est seulement son corps, une refabrication après destruction complète promet donc la vie à un double.
 - **Faits contrôlés :** Baber rapporte que, selon Zimmerman (qui se dit dualiste), la meilleure option pour le chrétien matérialiste QUI ADOPTE L'ENDURANTISME est d'« apprendre à vivre avec » la théorie du plus proche continuateur (successeur unique ; en cas d'égalité, la personne cesse d'exister). [imprécis] ; Olson juge « surprenante » la conséquence de la règle sans rival et pose l'objection en question : comment un événement qui assure normalement votre survie vous détruirait-il s'il s'accompagne d'un second (Noonan) ? [exact]
+- **Motif de Claude :** Tout dépend de ce qui fait qu'une personne reste la même : l'argument refuse que cela tienne à l'absence d'un double, alors que la théorie du plus proche successeur l'accepte. Chaque position a un coût, et aucune n'est démontrée fausse.
+- **Motif de Codex :** Deux doubles ne peuvent pas être tous les deux la personne disparue. Pour un seul double, le désaccord porte sur la question de savoir si l’identité peut dépendre de l’absence d’un autre successeur.
 - **Sources ajoutées :** S-3340, S-3341
 
 ## O-265 La naissance de Moïse reprend la légende de Sargon
@@ -89,7 +91,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-266 Le Dieu unique de la Bible vient d’Akhenaton
 
-**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** L’idée que le monothéisme d’Israël a été reçu d’Akhenaton ; pas la question de savoir si Dieu existe
 - **L'objection** (Sigmund Freud, 1939, pour la filiation par Moïse ; Jan Assmann et Donald Redford soutiennent une influence égyptienne sur le Psaume 104, ce qui est une thèse plus étroite.) : Vers 1350 avant notre ère, le pharaon Akhenaton supprime le culte des autres dieux au profit d’un seul, Aton, le disque solaire. Son grand hymne ressemble de près au Psaume 104 : lions la nuit, hommes au travail le jour, bateaux, richesse des créatures. Freud en a conclu que Moïse, Égyptien, avait emporté cette religion en quittant l’Égypte. Le monothéisme biblique serait donc l’héritage d’une réforme royale égyptienne, et non une révélation faite à Israël.
@@ -102,7 +104,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-266, version 2 (lot R-20)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** Le langage d'Aton a bien atteint la côte de Canaan. Mais rien ne suit cette croyance jusqu'à Israël, et le spécialiste souvent cité refuse lui-même la filiation.
 - **Élément neuf :** Une voie de passage datée, la lettre du gouverneur de Tyr au pharaon (Amarna, EA 147), et la position exacte de Jan Assmann, qui rejette la filiation imaginée par Freud.
@@ -112,6 +114,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Une ressemblance entre deux poèmes sur la nature ne montre pas qu'une doctrine du Dieu unique a été transmise, et Assmann, cité en appui, rejette lui-même la filiation de Freud. (type : logique, force : decisive)
 - **Défense tentée :** Vers 1350 avant notre ère, Akhenaton impose un dieu solaire unique ; son grand hymne dit « ô dieu seul, sans pareil » et ressemble au Psaume 104. À la même époque, le gouverneur de Tyr écrit au pharaon une lettre contenant un poème très proche de cette théologie. Cette religion était donc connue sur la côte de Canaan. Le monothéisme biblique en serait l'héritier, par Moïse selon Freud, ou par cette voie.
 - **Faits contrôlés :** Assmann rejette la thèse de Freud (Moïse, Égyptien disciple d'Akhenaton) et soutient qu'il n'y a pas de relation directe entre les deux ; il tient cependant que la légende rapportée par Manéthon les relie et, d'une certaine façon, les identifie. [exact] ; Le nom d'Akhenaton fut effacé des listes royales ; Assmann voit dans le récit biblique des souvenirs vagues, « et parfois tout à fait précis », de sa réforme, survenue environ huit siècles avant la rédaction du récit. [imprécis] ; Selon Siddall, Abi-milki, gouverneur de Tyr, puise dans la théologie d'Aton (premier poème d'EA 147) ; l'auteur y voit une habileté destinée à gagner la faveur du pharaon, ce qui ne dit rien d'une adhésion, et note que certains motifs sont anciens en Égypte. [exact]
+- **Motif de Claude :** Des images communes et une lettre de Tyr montrent un contact avec la théologie d'Aton, pas la transmission du Dieu unique à Israël. Une influence littéraire reste défendable, mais l'héritage affirmé n'a aucun document pour lui.
+- **Motif de Codex :** La lettre de Tyr montre qu’un gouverneur de Canaan connaissait le langage du culte d’Aton. Ni cette lettre ni les images communes aux deux poèmes ne montrent qu’Israël lui a emprunté la croyance en un Dieu unique.
 - **Sources ajoutées :** S-3345, S-3346
 
 ## O-267 Un Dieu n’aurait pas commencé le monde par une singularité sans loi
@@ -142,7 +146,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-269 Le Coran vient d’un livre de prières chrétien en syriaque mal lu
 
-**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** L’idée que le Coran est pour une bonne part un texte syriaque chrétien mal déchiffré ; pas l’existence de mots d’origine araméenne en arabe
 - **L'objection** (Christoph Luxenberg, pseudonyme, 2000.) : Les plus anciens Corans s’écrivent presque sans points ni voyelles. Le syriaque, langue des chrétiens voisins, a donné à l’arabe des mots religieux. Luxenberg soutient que de nombreux passages obscurs s’éclairent si on les relit comme du syriaque : les houris deviendraient des raisins blancs. Le noyau du Coran serait un recueil de lectures chrétiennes, mal compris plus tard par des savants qui n’avaient plus de tradition orale sûre.
@@ -155,7 +159,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-269, version 2 (lot R-20)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** Des relectures de quelques passages ne donnent pas un livre entier. La question des matières chrétiennes et juives reprises par le Coran reste, elle, une vraie question.
 - **Élément neuf :** L'ampleur réelle du travail (environ 57 passages relus), le mot jahannam, qui ne vient pas du syriaque, et le verset où le Coran répond lui-même à l'accusation d'un maître étranger (16,103).
@@ -165,6 +169,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** D'une cinquantaine de passages relus un par un, l'argument tire l'origine du livre entier ; et il suppose une rupture de la récitation qu'il n'établit pas. (type : logique, force : decisive)
 - **Défense tentée :** Le mot « Coran » est proche du syriaque qeryana, lecture d'église, et le Coran se présente comme une « lecture arabe ». Il rapporte lui-même que des adversaires l'accusaient d'être enseigné par un homme de langue étrangère. Comme l'écriture ancienne note mal les lettres, Luxenberg relit des passages obscurs comme du syriaque et y voit un ancien recueil de lectures chrétiennes, mal compris plus tard.
 - **Faits contrôlés :** Selon Livius, Luxenberg réinterprète environ 57 passages et en conclut que le Coran a été écrit dans une langue mêlée d'arabe et de syriaque. Le chiffre n'a pas été recompté dans le livre. [exact] ; Le m final de jahannam manque en syriaque et en grec mais figure en hébreu ; Jeffery signale que l'argument ne vaut pas contre l'éthiopien, qu'il tient avec Nöldeke pour la source la plus probable (Livius dit : emprunt à l'hébreu). [exact] ; Le Coran rapporte l'accusation et oppose la langue étrangère (a'jamî) à une langue arabe « mubîn » ; Gilliot discute la traduction « claire » et comprend aussi « qui rend clair ». [exact] ; Gilliot rapproche le « lectionnaire » mecquois du qeryânâ syriaque et soutient que, dans certains passages, Mahomet apparaît comme interprétant (traduisant et expliquant) des écritures antérieures non arabes. [exact]
+- **Motif de Claude :** Quelques dizaines de relectures seulement possibles ne permettent pas de conclure sur le noyau d'un livre de plus de 6 200 versets, et aucun recueil syriaque correspondant n'est connu. Des emprunts et un contact avec des lectures chrétiennes restent défendables.
+- **Motif de Codex :** Les rapprochements avec le syriaque justifient d’étudier certains mots et passages. Pour conclure à un recueil chrétien mal déchiffré, il faudrait encore relier ces passages à une source commune et expliquer comment la récitation en aurait perdu le sens.
 - **Sources ajoutées :** S-3349, S-3350, S-2776, S-3351
 
 ## O-270 La foi en Dieu est un délire, une maladie de l’esprit

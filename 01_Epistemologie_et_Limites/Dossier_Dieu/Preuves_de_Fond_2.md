@@ -18,7 +18,7 @@ tags: [recherche, dieu, dossier, pour]
 | P-156 | L’univers est réglé pour être découvert, pas seulement habité (Robin Collins) | Affaibli |
 | P-157 | Quand la preuve ne tranche pas et que le choix presse, on a le droit de croire (William James) | Ouvert |
 | P-158 | Se souvenir demande une conscience qui dure, et cette conscience est Shiva (Utpaladeva) | Affaibli |
-| P-159 | Le karma ne peut pas juger tout seul : il lui faut un Seigneur qui sait (Shankara) | Ouvert |
+| P-159 | Le karma ne peut pas juger tout seul : il lui faut un Seigneur qui sait (Shankara) | Ouvert (version 2) |
 | P-160 | La bonté pousse en nous comme une plante, et c’est le Ciel qui l’a semée (Mengzi) | Affaibli |
 | P-161 | Un homme suspendu dans le vide saurait qu’il existe : l’âme n’est donc pas le corps (Avicenne) | Affaibli |
 | P-162 | Se sacrifier pour un inconnu : l’évolution n’explique pas cet amour-là (Francis Collins) | Affaibli |
@@ -75,7 +75,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-159 Le karma ne peut pas juger tout seul : il lui faut un Seigneur qui sait (Shankara)
 
-**Verdict :** Ouvert (juge 1, Claude : affaibli ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : affaibli ; juge 2, Codex : ouvert)
 
 - **Vise :** L’idée qu’une loi du karma juste peut fonctionner sans aucun être conscient, chez les mimamsakas et, par extension, chez les bouddhistes et les jaïns. L’argument ne vise pas ceux qui rejettent le karma
 - **L'argument** (Shankara, commentaire des Brahma-sutras 3.2.38 à 41 (vers le 8e siècle) ; Uddyotakara, école Nyaya) : Supposons que chaque acte porte un jour son fruit, dans cette vie ou dans une autre. Qui fait le lien ? L’acte est bref : il a disparu depuis longtemps. Et il ne pense pas : il ne sait ni qui l’a commis, ni ce qui est mérité, ni quand. Aucune chose sans conscience ne distribue des récompenses selon le mérite. Uddyotakara compare le karma à une hache, qui ne coupe que si quelqu’un la tient. Il faut donc un être conscient, qui connaît tous les actes et donne à chacun son dû : le Seigneur. Celui qui croit au karma devrait donc croire aussi en Dieu.
@@ -88,7 +88,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-159, version 2 (lot R-20)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
 
 - **Résumé de la tentative :** La trace laissée par l'acte et le Seigneur ne sont pas rivaux chez Shankara. Tout se joue sur une question : ajuster un sort au mérite demande-t-il de connaître ?
 - **Élément neuf :** Deux passages de Shankara lui-même : le Seigneur est comme la pluie et la différence est dans la graine (2.1.34) ; il tient compte de la puissance laissée par l'acte (3.2.41).
@@ -98,6 +98,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** Shankara attribue lui-même les différences de sort au mérite des êtres, comme la différence des plantes à leurs graines : la proportion est alors dans le karma, pas dans le Seigneur. (type : logique, force : forte)
 - **Défense tentée :** Si chaque acte reçoit un jour son juste fruit, il ne suffit pas qu'une trace dure. Il faut que le bon fruit aille à la bonne personne, au bon moment, selon le mérite. Une force sans conscience ne connaît ni la personne ni l'intention. Shankara conclut qu'un Seigneur qui connaît les temps, les lieux et les mérites rend ce compte possible. Qui croit à un karma juste a donc une bonne raison de croire en lui.
 - **Faits contrôlés :** Shankara compare le Seigneur à la pluie, cause commune, et attribue les différences au mérite propre de chaque âme, comme aux graines. [exact] ; La conclusion de Shankara fait dépendre les fruits du Seigneur, qui tient compte des actes ou de l'apurva. (La page, intitulée III,2,40, contient aussi 41.) [exact] ; Shankara soutient que seul le Seigneur, qui connaît les différences de lieu et de temps, peut donner les rétributions conformes au mérite ; il ajoute que ni l'acte ni l'apurva, inintelligents, ne le peuvent. [exact]
+- **Motif de Claude :** L'argument suppose qu'ajuster un fruit à un mérite demande une connaissance ; ses adversaires tiennent cet ajustement pour une loi de base. L'image de la pluie affaiblit le besoin d'un juge, mais aucun des deux camps ne démontre sa prémisse.
+- **Motif de Codex :** Les deux camps admettent que le fruit doit correspondre à l’acte. Le désaccord porte sur la nécessité de connaître consciemment l’intention et l’auteur de l’acte pour que cette correspondance soit juste.
 - **Sources ajoutées :** S-3355, S-3356, S-3357
 
 ## P-160 La bonté pousse en nous comme une plante, et c’est le Ciel qui l’a semée (Mengzi)

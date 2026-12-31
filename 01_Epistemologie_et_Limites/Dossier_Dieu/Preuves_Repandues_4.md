@@ -21,10 +21,10 @@ tags: [recherche, dieu, dossier, pour]
 | P-147 | L’âme pèse 21 grammes : on l’a mesuré | Réfuté |
 | P-148 | Il reste du carbone 14 dans les diamants : la Terre est jeune | Réfuté |
 | P-149 | L’ossuaire de Jacques atteste l’existence de Jésus | Affaibli |
-| P-150 | Des corps de saints restés intacts : Dieu les a préservés | Affaibli |
+| P-150 | Des corps de saints restés intacts : Dieu les a préservés | Affaibli (version 2) |
 | P-151 | L’athéisme demande autant de foi que la croyance | Affaibli |
 | P-152 | À Zeitoun, des foules ont vu la Vierge au-dessus d’une église | Affaibli |
-| P-153 | Les stigmates de Padre Pio sont inexplicables | Affaibli |
+| P-153 | Les stigmates de Padre Pio sont inexplicables | Affaibli (version 2) |
 
 ## P-144 Le nom de Dieu est inscrit dans notre ADN
 
@@ -106,7 +106,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-150 Des corps de saints restés intacts : Dieu les a préservés
 
-**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** Une intervention de Dieu qui empêche le corps de certains saints de se décomposer
 - **L'argument** (Joan Carroll Cruz, The Incorruptibles (1977) ; des théologiens catholiques aujourd’hui) : Un corps enterré se décompose. Or, à l’ouverture de tombes, on en a trouvé de saints bien conservés, parfois après des siècles, sans embaumement connu. Joan Carroll Cruz en a réuni une centaine. Le cas de Bernadette de Lourdes est constaté par procès-verbal : morte en 1879, exhumée en 1909 devant des médecins sous serment, elle n’avait aucune mauvaise odeur, ses mains et ses ongles étaient conservés. Ce que la nature détruit, Dieu l’a gardé, comme un signe de la résurrection.
@@ -119,7 +119,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-150, version 2 (lot R-20)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** Le cas le mieux décrit est présenté avec ses vrais détails, bons et mauvais. Il manque la comparaison avec des morts ordinaires, dont les corps se conservent aussi parfois.
 - **Élément neuf :** Une enquête de 1999 en Allemagne sur la décomposition dans des cimetières ordinaires, et le rapport du docteur Comte (1925) sur le foie de Bernadette.
@@ -129,6 +129,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** La prémisse « un corps enterré se décompose, la nature le détruit » est fausse comme règle : des cimetières ordinaires connaissent couramment des décompositions bloquées. (type : fait, force : decisive)
 - **Défense tentée :** Des corps ordinaires se conservent parfois, mais il faut expliquer chaque cas. Celui de Bernadette était dans un caveau humide : robe mouillée, chapelet rouillé. Quarante-six ans après la mort, le chirurgien trouve des muscles encore souples et un foie mou, presque normal à la coupe. Il dit aux témoins que cela ne lui semble pas naturel. Le croyant y voit un signe de Dieu.
 - **Faits contrôlés :** Selon une enquête par questionnaire menée en 1999 en Bade-Wurtemberg (Schmidt 2002, citée de seconde main), des troubles de la décomposition apparaissent dans environ 38 % des cimetières (unité : cimetières, non tombes ni corps). Original de Schmidt non ouvert. [exact] ; Le docteur Comte écrit que le foie, à la coupe, était mou et presque normal après 46 ans (1879-1925) et que cela ne semblait pas un phénomène naturel (récit publié en 1928). [exact] ; La page note l'humidité du caveau (constat de 1909 : habit humide, chapelet rouillé), propice à la décomposition, parle d'un phénomène biologique assez rare et dit que ce n'est pas un « miracle » au sens strict. [exact]
+- **Motif de Claude :** Des corps ordinaires se conservent aussi, et nul n'a vérifié si ceux des saints se conservent plus souvent : l'action de Dieu n'est pas établie. L'état du foie de Bernadette reste un fait étonnant à expliquer, sans plus.
+- **Motif de Codex :** L’enquête sur les cimetières ne dit pas combien de foies se conservent comme celui de Bernadette dans une tombe humide. Sans cas comparables, la surprise du chirurgien ne permet pas d’attribuer cette conservation à Dieu.
 - **Sources ajoutées :** S-3354, S-5713
 
 ## P-151 L’athéisme demande autant de foi que la croyance
@@ -159,7 +161,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-153 Les stigmates de Padre Pio sont inexplicables
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** L’origine surnaturelle des plaies de Padre Pio
 - **L'argument** (Giorgio Festa (années 1920 et 1930) ; les capucins et le Messenger of Saint Anthony après 2007) : À partir de 1918, le capucin Padre Pio a porté pendant cinquante ans des plaies aux mains, aux pieds et au côté, comme celles du Christ. Des médecins envoyés par les autorités de l’Église les ont examinées. Le docteur Giorgio Festa, qui les a revues à des années d’écart, a conclu que ni brûlure ni objet tranchant ne les expliquaient ; elles sont restées ouvertes des décennies. L’Église, d’abord très méfiante, a fini par le canoniser. Une blessure que la médecine n’explique pas vient de Dieu.
@@ -172,7 +174,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-153, version 2 (lot R-20)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** Les meilleurs faits des deux camps sont maintenant dans le texte. Aucun ne dit ce qui causait les plaies, et « inexpliqué » ne veut pas dire « divin ».
 - **Élément neuf :** Le contrôle de 1919 sous bandages scellés, rapporté par des sources favorables et contredit par une autre, et l'enquête de l'évêque Rossi en 1921.
@@ -182,6 +184,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** « La médecine n'explique pas » ne donne pas « cela vient de Dieu » : l'argument nomme une cause que les examens n'ont pas trouvée. (type : logique, force : decisive)
 - **Défense tentée :** Padre Pio a porté pendant cinquante ans des plaies examinées par plusieurs médecins. Bignami, qui n'y voyait rien de surnaturel, aurait fait bander et sceller les plaies huit jours devant des témoins assermentés ; selon ce récit, elles n'ont pas guéri. L'évêque Rossi, envoyé par le Saint-Office en 1921, a écarté la fraude. Aucune cause naturelle n'ayant été établie, le croyant y reconnaît un signe de Dieu.
 - **Faits contrôlés :** Selon un site favorable (un seul), Bignami ordonna de panser et sceller les plaies huit jours, sous le contrôle de trois pères capucins, et elles restèrent les mêmes. Version contraire : la Psi Encyclopedia (citant Castelli 2011) dit que le pansement fit saigner davantage et qu'on retira les bandes. [imprécis] ; Selon ce site dévot, les pansements furent scellés huit jours sous un comité assermenté et les plaies restèrent les mêmes. La Psi Encyclopedia donne une autre issue (saignement accru, bandes retirées). [exact] ; Mgr Rossi (visite de 1921) écarte le diable, la fraude et la suggestion. [exact]
+- **Motif de Claude :** Passer de « aucune cause établie » à « ces plaies viennent de Dieu » ne suit pas, et la réplique l'admet. Il reste un cas mal expliqué, où la fraude n'est pas prouvée non plus.
+- **Motif de Codex :** Même si les plaies sont restées ouvertes huit jours sous les scellés, cette épreuve renseigne peu sur leur apparition. Leur ressemblance avec les plaies du Christ donne un sens religieux au récit sans en établir la cause.
 - **Sources ajoutées :** S-2443, S-2445
 
 ## Liens du coffre

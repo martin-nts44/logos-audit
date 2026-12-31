@@ -19,10 +19,10 @@ tags: [recherche, dieu, dossier, pour]
 | P-133 | Dire que la morale est subjective, c’est se contredire | Réfuté |
 | P-134 | Le Coran a été gardé par cœur depuis le début, pas seulement sur le papier | Tient |
 | P-135 | À Calanda, en 1640, une jambe amputée a été rendue | Ouvert |
-| P-136 | Les Évangiles s’emboîtent sans l’avoir voulu : c’est la marque de témoins | Ouvert |
+| P-136 | Les Évangiles s’emboîtent sans l’avoir voulu : c’est la marque de témoins | Affaibli (version 2) |
 | P-137 | Le sang de saint Janvier redevient liquide : la science ne peut pas l’expliquer | Réfuté |
-| P-138 | L’astronomie date la naissance de Rama : le Ramayana est de l’histoire | Affaibli |
-| P-139 | Les perles trouvées dans les cendres des maîtres prouvent leur réalisation | Affaibli |
+| P-138 | L’astronomie date la naissance de Rama : le Ramayana est de l’histoire | Affaibli (version 2) |
+| P-139 | Les perles trouvées dans les cendres des maîtres prouvent leur réalisation | Affaibli (version 2) |
 
 ## P-132 Sans Dieu, le sens de la vie ne serait que fabriqué
 
@@ -88,7 +88,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-136 Les Évangiles s’emboîtent sans l’avoir voulu : c’est la marque de témoins
 
-**Verdict :** Ouvert (juge 1, Claude : affaibli ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : affaibli ; juge 2, Codex : ouvert)
 
 - **Vise :** La fiabilité historique des récits des Évangiles sur des détails concrets, contre l’idée qu’ils sont des inventions tardives
 - **L'argument** (John James Blunt, 1847, à la suite de William Paley ; Lydia McGrew, « Hidden in Plain View », 2017) : Des détails d’un Évangile expliquent un autre sans que les auteurs semblent y penser. Chez Jean, Jésus demande à Philippe où acheter du pain avant de nourrir la foule. Pourquoi lui ? Jean dit ailleurs que Philippe est de Bethsaïde, et seul Luc situe la scène près de Bethsaïde. Chaque auteur laisse un bout, et les bouts s’ajustent. Des faussaires n’auraient pas semé des indices aussi discrets. Des dizaines de cas de ce genre indiquent des récits appuyés sur des souvenirs réels.
@@ -101,7 +101,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-136, version 2 (lot R-20)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
 
 - **Résumé de la tentative :** L'exemple le plus connu, celui de Philippe, est faible. Deux autres le remplacent. Personne n'a encore compté les raccords avec les cas contraires.
 - **Élément neuf :** Deux exemples relus dans le texte, qui ne dépendent pas de Philippe : Hérode qui parle « à ses serviteurs » (Matthieu 14,2 et Luc 8,3), et la parole sur le Temple (Marc 14,58 et Jean 2,19).
@@ -111,6 +111,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** L'exemple de Philippe a une explication plus simple que le lieu : chez Jean, Philippe prend souvent la parole, y compris loin de Bethsaïde. (type : logique, force : moyenne)
 - **Défense tentée :** Des détails d'un Évangile en expliquent un autre sans que les auteurs le signalent. Seul Matthieu dit qu'Hérode parle de Jésus à ses serviteurs ; seul Luc, dans un tout autre passage, nomme parmi les disciples Jeanne, femme de l'intendant d'Hérode. Chez Marc, Jésus est accusé d'avoir parlé de détruire le Temple ; c'est Jean qui rapporte une parole proche, sans la relier au procès. Une série de tels raccords s'explique bien par des souvenirs réels.
 - **Faits contrôlés :** En Jean 12,20-22, à la fête à Jérusalem, des Grecs s'adressent à Philippe, « de Bethsaïde de Galilée », qui va le dire à André. [exact] ; Jean 6,6 : Jésus pose la question à Philippe pour l'éprouver, sachant ce qu'il allait faire. [exact] ; Matthieu 14,2 précise qu'Hérode parle à ses serviteurs ; Luc 8,3 nomme Jeanne, femme de Chuza, intendant d'Hérode ; Marc 14,58 et Jean 2,19 rapportent deux formes de la parole sur le Temple. [exact]
+- **Motif de Claude :** Les accords cités peuvent venir d'une parole connue de tous ou d'une façon d'écrire, et personne n'a compté les cas contraires. L'argument appuie des informations anciennes sur certains détails, pas la présence de témoins.
+- **Motif de Codex :** Jeanne aurait pu transmettre les propos d’Hérode, mais aucun récit ne dit qu’elle l’a fait. Faute de compter aussi les détails qui s’accordent mal, on ignore si les rapprochements dépassent ce que le hasard ferait attendre.
 - **Sources ajoutées :** S-3342, S-3343, S-3344
 
 ## P-137 Le sang de saint Janvier redevient liquide : la science ne peut pas l’expliquer
@@ -128,7 +130,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-138 L’astronomie date la naissance de Rama : le Ramayana est de l’histoire
 
-**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** La datation de Rama par le ciel décrit dans le texte. Ni la foi en Rama ni la valeur religieuse de l’épopée
 - **L'argument** (Pushkar Bhatnagar, « Dating the Era of Lord Ram », 2004, repris par des auteurs et des sites hindous) : Valmiki décrit le ciel à la naissance de Rama : neuvième jour du mois de Chaitra, cinq astres en exaltation, Cancer à l’ascendant. Un tel ensemble est rare. Avec un logiciel d’astronomie, on retrouve ces positions le 10 janvier 5114 avant notre ère. Un poète n’aurait pas pu inventer un ciel que le calcul confirme des millénaires plus tard. Le texte conserve donc une observation réelle, Rama a vécu à cette date, et l’épopée rapporte des faits.
@@ -141,7 +143,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-138, version 2 (lot R-20)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : réfuté ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** Le calcul repose sur des vers ajoutés après coup au poème. La date de 5114 avant notre ère n'a donc plus d'appui dans le texte ancien.
 - **Élément neuf :** Les vers qui décrivent le ciel sont absents de l'édition critique du Ramayana, et les notes de sa traduction anglaise les disent ajoutés.
@@ -151,11 +153,13 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** Les vers qui décrivent les planètes sont un ajout : l'édition critique du Ramayana ne les a pas dans son texte. (type : fait, force : decisive)
 - **Défense tentée :** La version la plus répandue du Ramayana donne pour la naissance de Rama un ciel précis : neuvième jour de Chaitra, cinq astres en exaltation, Cancer à l'ascendant. Un tel ensemble est rare, et des auteurs disent le retrouver le 10 janvier 5114 avant notre ère. S'il venait d'une observation transmise, même mise en vers plus tard, il garderait la trace d'une naissance réelle.
 - **Faits contrôlés :** Les sept lignes astrologiques, insérées après le verset 5 par de nombreux manuscrits du Sud, sont selon la note une interpolation absente du texte critique. [exact] ; Dans le texte critique (GRETIL), 1.17.5 (départ de Rishyashringa) est suivi de 1.17.6, la naissance de Rama, sans donnée astronomique. [exact] ; Goldman tient le passage pour une interpolation et renvoie à B. V. Kamesvara Aiyar (1921), selon qui l'horoscope du Balakanda ne peut être antérieur au Ve siècle de notre ère. [exact] ; Dans ce texte sanskrit, le récit passe directement à la naissance, sans horoscope. [exact]
+- **Motif de Claude :** La date de 5114 repose sur la position des planètes, or l'édition critique écarte ce passage comme un ajout tardif. Le calcul ne part donc pas d'une observation ancienne, et la réplique admet qu'il ne prouve pas que Rama a vécu à cette date.
+- **Motif de Codex :** Une tradition ancienne a pu garder le jour de la fête. Or ce sont les positions des planètes qui servent à choisir l’année 5114, et rien ne relie cet ajout tardif à une observation faite lors de la naissance.
 - **Sources ajoutées :** S-3347, S-3348
 
 ## P-139 Les perles trouvées dans les cendres des maîtres prouvent leur réalisation
 
-**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** Les sharira comme preuve matérielle d’un accomplissement spirituel. Pas la vénération des reliques ni l’enseignement du Bouddha
 - **L'argument** (Une tradition bouddhiste ancienne ; parmi les modernes, Lama Zopa Rinpoché au sujet de Geshe Lama Konchog, mort en 2001) : Après la crémation de certains maîtres bouddhistes, on recueille de petites billes brillantes, parfois de plusieurs couleurs, appelées sharira. On n’en attendrait pas d’un corps brûlé. Elles apparaissent chez des pratiquants connus pour leur longue méditation et leur pureté. La pratique aurait donc transformé le corps lui-même. C’est un signe visible, que l’on peut tenir dans la main, que la voie du Bouddha mène à un accomplissement réel et pas seulement à un apaisement de l’esprit.
@@ -168,7 +172,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-139, version 2 (lot R-20)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : réfuté ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** Si tout le monde peut laisser des perles, elles ne distinguent plus le maître. Leur origine reste mal connue, faute d'analyses.
 - **Élément neuf :** La tradition elle-même rapporte ces perles chez de simples fidèles et chez des animaux, et aussi sur des vivants et des cheveux. Aucune analyse publiée des billes n'a été trouvée.
@@ -178,6 +182,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** Un objet surprenant dans des cendres ne dit rien de l'état spirituel du mort, et des sources bouddhistes rapportent des sharira hors du cercle des maîtres, même chez des animaux. (type : logique, force : decisive)
 - **Défense tentée :** Après la crémation de certains maîtres, on recueille de petites billes brillantes, appelées sharira ou ringsel. La tradition en signale aussi sur des vivants et sur des cheveux coupés, et un historien dit en avoir tenu et observé. Le feu sur l'os n'explique donc pas tout ce qui est rapporté. Leur lien avec des pratiquants réputés serait le signe visible d'un accomplissement.
 - **Faits contrôlés :** La page rapporte que des textes de la Terre pure signalent des sharira chez de nombreux fidèles, et que des perroquets et un chien en auraient laissé. [exact] ; Dan Martin écrit que le phénomène des « perles » ne se limite pas à la crémation (on en rapporte sur des vivants, des cheveux, des dents, des images). [exact] ; Il dit avoir manié et observé de petits globules de cristaux et ajoute qu'il existe plusieurs explications naturelles possibles, qu'il n'examine pas. [exact]
+- **Motif de Claude :** Une preuve de réalisation devrait distinguer les maîtres, or la même tradition rapporte ces perles chez de simples fidèles et des animaux. Supposer que ceux-ci étaient avancés sans le montrer revient à admettre d'avance ce qu'il fallait prouver.
+- **Motif de Codex :** Si l’on déduit des perles qu’un animal aussi était spirituellement avancé, on se sert du signe pour définir ce qu’il devait prouver. Il manque une comparaison entre des personnes dont on aurait évalué la pratique indépendamment des perles.
 - **Sources ajoutées :** S-3352, S-3353
 
 ## Liens du coffre

@@ -272,8 +272,8 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 
 | | Résolus au départ | Résolus à la fin |
 | :--- | ---: | ---: |
-| Contre Dieu | 132 sur 190 | 248 sur 272 |
-| Pour Dieu | 55 sur 65 | 135 sur 147 |
+| Contre Dieu | 132 sur 190 | 250 sur 272 |
+| Pour Dieu | 55 sur 65 | 138 sur 147 |
 
 **Arguments nouveaux : 164** (82 contre, 82 pour), dont 164 jugés.
 
@@ -282,7 +282,7 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 | Contre Dieu | 10 | 28 | 15 | 23 | 6 |
 | Pour Dieu | 21 | 39 | 12 | 7 | 3 |
 
-**Second passage : 94 entrées**, 85 rejugées, 35 verdicts changent. Faits contrôlés : 283, dont 232 exacts, 48 imprécis, 3 faux, 0 non vérifiables. Cartes d'arguments ouverts : 53. Sans élément neuf : 2.
+**Second passage : 94 entrées**, 94 rejugées, 36 verdicts changent. Faits contrôlés : 283, dont 232 exacts, 48 imprécis, 3 faux, 0 non vérifiables. Cartes d'arguments ouverts : 53. Sans élément neuf : 2.
 
 Témoins, part des verdicts redonnés à l’identique :
 
@@ -296,7 +296,7 @@ Témoins, part des verdicts redonnés à l’identique :
 | R-17 | 100 % | 100 % |
 | R-18 | 100 % | 100 % |
 | R-19 | 100 % | 100 % |
-| R-20 | pas encore | pas encore |
+| R-20 | 100 % | 100 % |
 
 ### Second passage, entrée par entrée
 
@@ -387,15 +387,15 @@ Témoins, part des verdicts redonnés à l’identique :
 | P-108 | La conscience ne peut naître que d'une conscience antérieure (Dharmakīrti) | Ouvert | Affaibli | Un pas de logique : le corps est comme la terre et l'eau, condition nécessaire mais pas source. La critique montre que même la règle accordée ne mène pas à la renaissance. | L'argument sépare condition et source. La difficulté du matérialisme est réelle ; le passage à une vie antérieure reste sans appui. |
 | P-115 | La voix de la conscience suppose quelqu'un devant qui l'on est responsable | Ouvert | Ouvert | Newman lu dans son chapitre : il dit ne pas prouver Dieu ici, et il répond déjà à l'objection de l'éducation. | L'expérience décrite est réelle. Tout dépend de la confiance qu'on lui fait, et de ce que l'enfance suffit ou non à l'expliquer. |
 | P-120 | Ce qui bouge par soi-même est vivant, donc une âme est à l’origine de tout mouvement (Platon) | Affaibli | Affaibli | Platon lu dans les Lois, livre X : le monde immobile est une supposition prêtée à ses adversaires, et « mouvement » y comprend la croissance et la destruction. | Le reproche de l'inertie touchait mal Platon. Le vrai point faible est ailleurs : une source première d'activité n'est pas forcément vivante. |
-| O-264 | La résurrection ne referait pas vous, mais une copie | Ouvert | à juger | Le pas qui manquait entre « deux copies » et « une seule copie » : dire que la copie est vous tant qu'elle est seule fait dépendre votre identité d'un autre corps. | Deux copies ne peuvent pas être toutes deux vous. Pour une copie unique, il faut choisir : une règle étrange, ou autre chose qu'une simple refabrication. |
-| P-136 | Les Évangiles s’emboîtent sans l’avoir voulu : c’est la marque de témoins | Ouvert | à juger | Deux exemples relus dans le texte, qui ne dépendent pas de Philippe : Hérode qui parle « à ses serviteurs » (Matthieu 14,2 et Luc 8,3), et la parole sur le Temple (Marc 14,58 et Jean 2,19). | L'exemple le plus connu, celui de Philippe, est faible. Deux autres le remplacent. Personne n'a encore compté les raccords avec les cas contraires. |
-| O-266 | Le Dieu unique de la Bible vient d’Akhenaton | Affaibli | à juger | Une voie de passage datée, la lettre du gouverneur de Tyr au pharaon (Amarna, EA 147), et la position exacte de Jan Assmann, qui rejette la filiation imaginée par Freud. | Le langage d'Aton a bien atteint la côte de Canaan. Mais rien ne suit cette croyance jusqu'à Israël, et le spécialiste souvent cité refuse lui-même la filiation. |
-| P-138 | L’astronomie date la naissance de Rama : le Ramayana est de l’histoire | Affaibli | à juger | Les vers qui décrivent le ciel sont absents de l'édition critique du Ramayana, et les notes de sa traduction anglaise les disent ajoutés. | Le calcul repose sur des vers ajoutés après coup au poème. La date de 5114 avant notre ère n'a donc plus d'appui dans le texte ancien. |
-| O-269 | Le Coran vient d’un livre de prières chrétien en syriaque mal lu | Affaibli | à juger | L'ampleur réelle du travail (environ 57 passages relus), le mot jahannam, qui ne vient pas du syriaque, et le verset où le Coran répond lui-même à l'accusation d'un maître étranger (16,103). | Des relectures de quelques passages ne donnent pas un livre entier. La question des matières chrétiennes et juives reprises par le Coran reste, elle, une vraie question. |
-| P-139 | Les perles trouvées dans les cendres des maîtres prouvent leur réalisation | Affaibli | à juger | La tradition elle-même rapporte ces perles chez de simples fidèles et chez des animaux, et aussi sur des vivants et des cheveux. Aucune analyse publiée des billes n'a été trouvée. | Si tout le monde peut laisser des perles, elles ne distinguent plus le maître. Leur origine reste mal connue, faute d'analyses. |
-| P-150 | Des corps de saints restés intacts : Dieu les a préservés | Affaibli | à juger | Une enquête de 1999 en Allemagne sur la décomposition dans des cimetières ordinaires, et le rapport du docteur Comte (1925) sur le foie de Bernadette. | Le cas le mieux décrit est présenté avec ses vrais détails, bons et mauvais. Il manque la comparaison avec des morts ordinaires, dont les corps se conservent aussi parfois. |
-| P-153 | Les stigmates de Padre Pio sont inexplicables | Affaibli | à juger | Le contrôle de 1919 sous bandages scellés, rapporté par des sources favorables et contredit par une autre, et l'enquête de l'évêque Rossi en 1921. | Les meilleurs faits des deux camps sont maintenant dans le texte. Aucun ne dit ce qui causait les plaies, et « inexpliqué » ne veut pas dire « divin ». |
-| P-159 | Le karma ne peut pas juger tout seul : il lui faut un Seigneur qui sait (Shankara) | Ouvert | à juger | Deux passages de Shankara lui-même : le Seigneur est comme la pluie et la différence est dans la graine (2.1.34) ; il tient compte de la puissance laissée par l'acte (3.2.41). | La trace laissée par l'acte et le Seigneur ne sont pas rivaux chez Shankara. Tout se joue sur une question : ajuster un sort au mérite demande-t-il de connaître ? |
+| O-264 | La résurrection ne referait pas vous, mais une copie | Ouvert | Ouvert | Le pas qui manquait entre « deux copies » et « une seule copie » : dire que la copie est vous tant qu'elle est seule fait dépendre votre identité d'un autre corps. | Deux copies ne peuvent pas être toutes deux vous. Pour une copie unique, il faut choisir : une règle étrange, ou autre chose qu'une simple refabrication. |
+| P-136 | Les Évangiles s’emboîtent sans l’avoir voulu : c’est la marque de témoins | Ouvert | Affaibli | Deux exemples relus dans le texte, qui ne dépendent pas de Philippe : Hérode qui parle « à ses serviteurs » (Matthieu 14,2 et Luc 8,3), et la parole sur le Temple (Marc 14,58 et Jean 2,19). | L'exemple le plus connu, celui de Philippe, est faible. Deux autres le remplacent. Personne n'a encore compté les raccords avec les cas contraires. |
+| O-266 | Le Dieu unique de la Bible vient d’Akhenaton | Affaibli | Affaibli | Une voie de passage datée, la lettre du gouverneur de Tyr au pharaon (Amarna, EA 147), et la position exacte de Jan Assmann, qui rejette la filiation imaginée par Freud. | Le langage d'Aton a bien atteint la côte de Canaan. Mais rien ne suit cette croyance jusqu'à Israël, et le spécialiste souvent cité refuse lui-même la filiation. |
+| P-138 | L’astronomie date la naissance de Rama : le Ramayana est de l’histoire | Affaibli | Affaibli | Les vers qui décrivent le ciel sont absents de l'édition critique du Ramayana, et les notes de sa traduction anglaise les disent ajoutés. | Le calcul repose sur des vers ajoutés après coup au poème. La date de 5114 avant notre ère n'a donc plus d'appui dans le texte ancien. |
+| O-269 | Le Coran vient d’un livre de prières chrétien en syriaque mal lu | Affaibli | Affaibli | L'ampleur réelle du travail (environ 57 passages relus), le mot jahannam, qui ne vient pas du syriaque, et le verset où le Coran répond lui-même à l'accusation d'un maître étranger (16,103). | Des relectures de quelques passages ne donnent pas un livre entier. La question des matières chrétiennes et juives reprises par le Coran reste, elle, une vraie question. |
+| P-139 | Les perles trouvées dans les cendres des maîtres prouvent leur réalisation | Affaibli | Affaibli | La tradition elle-même rapporte ces perles chez de simples fidèles et chez des animaux, et aussi sur des vivants et des cheveux. Aucune analyse publiée des billes n'a été trouvée. | Si tout le monde peut laisser des perles, elles ne distinguent plus le maître. Leur origine reste mal connue, faute d'analyses. |
+| P-150 | Des corps de saints restés intacts : Dieu les a préservés | Affaibli | Affaibli | Une enquête de 1999 en Allemagne sur la décomposition dans des cimetières ordinaires, et le rapport du docteur Comte (1925) sur le foie de Bernadette. | Le cas le mieux décrit est présenté avec ses vrais détails, bons et mauvais. Il manque la comparaison avec des morts ordinaires, dont les corps se conservent aussi parfois. |
+| P-153 | Les stigmates de Padre Pio sont inexplicables | Affaibli | Affaibli | Le contrôle de 1919 sous bandages scellés, rapporté par des sources favorables et contredit par une autre, et l'enquête de l'évêque Rossi en 1921. | Les meilleurs faits des deux camps sont maintenant dans le texte. Aucun ne dit ce qui causait les plaies, et « inexpliqué » ne veut pas dire « divin ». |
+| P-159 | Le karma ne peut pas juger tout seul : il lui faut un Seigneur qui sait (Shankara) | Ouvert | Ouvert | Deux passages de Shankara lui-même : le Seigneur est comme la pluie et la différence est dans la graine (2.1.34) ; il tient compte de la puissance laissée par l'acte (3.2.41). | La trace laissée par l'acte et le Seigneur ne sont pas rivaux chez Shankara. Tout se joue sur une question : ajuster un sort au mérite demande-t-il de connaître ? |
 
 ### Arguments ouverts : la prémisse qui décide
 
