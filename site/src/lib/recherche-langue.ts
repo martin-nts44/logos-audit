@@ -8,7 +8,11 @@ export const normaliserTout = (t: string): string =>
   t.normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05c7\u0610-\u061a\u0640\u064b-\u065f\u0670\u0730-\u074a]/g, '').normalize('NFC').toLowerCase()
     .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ς/g, 'σ').replace(/ı/g, 'i').replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ').trim();
 
+/** Un numéro de fiche seul : « O-012 », « p 45 ». Cherché comme un mot, « 012 » ramènerait tous les textes qui citent 2012. */
+const NUMERO = /^\s*[op][-\s]?\d{1,3}\s*$/i;
+
 export async function rechercherDansLangue(v: Version, texte: string, f: Filtres): Promise<Argument[]> {
+  if (NUMERO.test(texte)) return rechercher(texte, f);
   const contenu = await contenuDe(v), liste = listerArguments().filter(a => filtrer(a, f));
   const titre = (a: Argument) => contenu[a.id]?.t ?? a.titre;
   const parTitre = (l: Argument[]) => [...l].sort((a, b) => titre(a).localeCompare(titre(b), v.langue.intl));
@@ -29,7 +33,7 @@ export async function rechercherDansLangue(v: Version, texte: string, f: Filtres
     }
     if (total) notes.set(a.id, total);
   }
-  // Un numéro (O-012) ou un nom connu en français : la recherche française prend le relais.
+  // Un nom connu en français : la recherche française prend le relais.
   if (!notes.size) return rechercher(texte, f);
   const trouves = liste.filter(a => notes.has(a.id));
   return f.tri === 'titre' ? parTitre(trouves) : f.tri === 'numero' ? trouves.sort((a, b) => a.id.localeCompare(b.id)) : trouves.sort((a, b) => notes.get(b.id)! - notes.get(a.id)! || a.id.localeCompare(b.id));
