@@ -62,6 +62,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** L’oubli du fils écarte la douleur de la mère, mais laisse ouverte la question de savoir si elle peut encore l’aimer pleinement. Le jugement dépend de la place que l’on donne à la mémoire et à la compassion dans un amour parfait.
 - **Sources :** S-5103, S-5104, S-5105
 
+### O-210, ce qui décide
+
+- **Prémisses :** Les élus du ciel ont un bonheur parfait et un amour parfait. ; Certains de leurs proches sont perdus pour toujours. ; Les élus le savent, ou bien leur bonheur repose sur une ignorance. ; Un bonheur fondé sur l’ignorance n’est pas parfait. ; Prémisse que personne ne dit : l’amour parfait garde la forme que nous lui connaissons ici, où l’on ne peut aimer sans être blessé par le malheur de l’autre.
+- **Prémisse décisive :** Celui qui aime parfaitement un être qu’il sait perdu pour toujours ne peut pas éviter d’en souffrir.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** J. I. Packer répond que nos cœurs seront transformés et verront le jugement comme le Christ le voit. Nous approuverions alors la justice de Dieu, même envers des proches. Il admet que cela nous paraît dur, mais dit que nous ne pouvons pas encore concevoir cet état. Notre façon actuelle d’aimer ne serait donc pas la mesure du ciel.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** L’incroyant peut reprendre une critique née chez des théologiens. Pour Thomas Talbott, l’amour lie le bien de l’un au bien de l’autre. La mère d’un condamné peut approuver la peine et pleurer encore son fils. Un cœur qui ne pleure plus n’aurait pas mieux aimé, il aurait cessé d’aimer.
+- **Ce qui la rendrait plus probable :** Une analyse de l’amour montrant que vouloir le bien de quelqu’un, sans aucun espoir de l’obtenir, contient toujours une peine. Des cas humains étudiés iraient dans ce sens si toute paix devant le malheur définitif d’un proche s’expliquait par l’oubli ou le détachement.
+- **Ce qui la rendrait moins probable :** Un cas net d’amour entier et lucide, sans peine devant une perte définitive et méritée. Une définition de l’amour qui sépare vouloir le bien et ressentir la douleur aiderait aussi. Rien d’observable ne montre ce que ressentiraient des élus.
+- **Sources de la carte :** S-5103, S-5105
+
 ## O-211 Le bien et le mal s’expliquent mieux par deux principes que par un seul Dieu bon
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
@@ -126,6 +136,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Le raisonnement est valide, mais il se retourne : la possibilité du monde affreux et celle du Dieu nécessaire s’excluent. Rien dans l’échange n’oblige les deux camps à préférer la même intuition de possibilité.
 - **Motif du juge 2 :** Le raisonnement aboutit si un monde de souffrance entièrement inutile est réellement possible. Ceux qui jugent possible un Dieu nécessaire peuvent inverser le raisonnement, et la seule facilité à imaginer ce monde ne les départage pas.
 - **Sources :** S-5117, S-5131
+
+### O-215, ce qui décide
+
+- **Prémisses :** Un Dieu nécessaire existe dans toutes les façons dont la réalité aurait pu être. ; Ce Dieu est partout tout-puissant et parfaitement bon. ; Un tel être ne laisserait jamais exister un monde rempli de souffrance sans aucun bien en échange. ; Un tel monde est possible. ; Prémisse que personne ne dit : quand nous concevons clairement une chose, nous avons une bonne raison de la croire possible, même face à un être supposé nécessaire.
+- **Prémisse décisive :** Un monde rempli de souffrance, sans aucun bien en échange, est réellement possible, et pas seulement imaginable.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Thomas Morris répond qu’un Dieu nécessaire et bon fixe les limites du possible. Des mondes qui passent tous les tests de la logique et du langage seraient alors strictement impossibles, car sa nature les exclut. Celui qui a de bonnes raisons de croire en ce Dieu n’a donc pas à se fier ici à la seule imagination.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Theodore Guleserian juge que nous concevons bien des mondes si pleins de misère qu’aucun être parfait ne les permettrait, et que cela indique leur possibilité. Klaas Kraay, qui expose le débat, ajoute que refuser ce guide semble mener à un doute extrême sur tout ce que nous disons possible.
+- **Ce qui la rendrait plus probable :** Une théorie de la possibilité, admise pour d’autres raisons, où concevoir clairement et sans contradiction suffit d’ordinaire. Ou un échec durable à trouver la moindre incohérence dans la description de ce monde.
+- **Ce qui la rendrait moins probable :** Une preuve indépendante qu’un Dieu nécessaire est possible, ou une contradiction cachée dans la description de ce monde. Des cas où une chose clairement conçue s’est révélée impossible affaibliraient aussi le guide. Aucune observation ne tranche : on ne visite pas les mondes possibles.
+- **Sources de la carte :** S-5117
 
 ## O-216 Un Dieu qui sait tout n’a pas à remplacer ses propres versets
 

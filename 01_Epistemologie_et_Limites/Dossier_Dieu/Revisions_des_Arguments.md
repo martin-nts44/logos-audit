@@ -272,17 +272,17 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 
 | | Résolus au départ | Résolus à la fin |
 | :--- | ---: | ---: |
-| Contre Dieu | 132 sur 190 | 207 sur 238 |
-| Pour Dieu | 55 sur 65 | 95 sur 113 |
+| Contre Dieu | 132 sur 190 | 213 sur 238 |
+| Pour Dieu | 55 sur 65 | 101 sur 113 |
 
-**Arguments nouveaux : 96** (48 contre, 48 pour), dont 96 jugés.
+**Arguments nouveaux : 112** (56 contre, 56 pour), dont 96 jugés.
 
 | Nouveaux | Réfuté | Affaibli | Ouvert | Tient | Désaccord |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | Contre Dieu | 5 | 17 | 8 | 12 | 6 |
 | Pour Dieu | 12 | 20 | 8 | 6 | 2 |
 
-**Second passage : 67 entrées**, 67 rejugées, 25 verdicts changent. Faits contrôlés : 197, dont 158 exacts, 38 imprécis, 1 faux, 0 non vérifiables. Cartes d'arguments ouverts : 34. Sans élément neuf : 2.
+**Second passage : 67 entrées**, 67 rejugées, 25 verdicts changent. Faits contrôlés : 197, dont 158 exacts, 38 imprécis, 1 faux, 0 non vérifiables. Cartes d'arguments ouverts : 46. Sans élément neuf : 2.
 
 Témoins, part des verdicts redonnés à l’identique :
 
@@ -401,10 +401,22 @@ Témoins, part des verdicts redonnés à l’identique :
 | O-187 | Un Dieu bienveillant aurait donné des conseils qui sauvent des vies | Un livre inspiré par un Dieu bon devrait contenir des conseils qui sauvent la vie du corps, et pas seulement ce qui sert au salut. |
 | O-202 | Selon le Coran, le soleil se couche dans une source boueuse | Dans ce verset, « il le trouva se couchant » affirme où va réellement le soleil, et ne décrit pas seulement ce que voyait le voyageur. |
 | O-209 | Deux vies presque égales ne peuvent pas mériter deux sorts opposés | La justice de Dieu lui interdit de donner des sorts opposés à deux personnes presque pareilles, même si chacune reçoit au moins son dû. |
+| O-210 | Nul ne peut être pleinement heureux au ciel en sachant son enfant en enfer | Celui qui aime parfaitement un être qu’il sait perdu pour toujours ne peut pas éviter d’en souffrir. |
+| O-215 | S’il existait un seul monde possible rempli de mal inutile, un Dieu nécessaire serait impossible | Un monde rempli de souffrance, sans aucun bien en échange, est réellement possible, et pas seulement imaginable. |
+| O-224 | Penser dépend du cerveau : la survie de l'âme est donc peu probable | Si l’âme pouvait penser sans le corps, une dépendance aussi fine de l’esprit envers le cerveau serait nettement moins attendue. |
+| O-243 | La Torah est donnée pour toujours : aucun prophète ne peut venir l'annuler | Les « pour toujours » de la Torah excluent que Dieu lui-même, par un envoyé, lève un jour certains de ses commandements. |
+| O-247 | Un Dieu qui veut être compris ne laisserait pas ses fidèles aussi divisés | Un Dieu qui veut guider les siens ferait passer, dès cette vie, la clarté sur le salut avant tout autre bien. |
+| O-258 | Le salut dépendrait trop de la chance | Une part de chance resterait dans le verdict éternel, même rendu par un juge qui sait tout et qui donne sa grâce. |
+| P-007 | L'ordre et la stabilité des lois de la nature | Un esprit pris comme point de départ explique mieux la régularité de la nature que des lois prises comme point de départ. |
 | P-010 | Pourquoi y a-t-il quelque chose plutôt que rien ? | Tout fait qui aurait pu ne pas être a une explication, même l’univers pris en entier. |
+| P-011 | Sans Dieu, pas de devoirs moraux objectifs | Être moralement obligé, c’est toujours être tenu par l’exigence de quelqu’un, et non par une vérité que personne n’adresse. |
 | P-013 | La conscience et son accord avec le corps | Le même état du cerveau aurait pu s’accompagner d’un autre vécu, ou d’aucun. |
 | P-015 | Les vérités éternelles demandent un esprit éternel | Rien ne peut parler du monde ou le représenter sans un esprit qui le pense. |
 | P-027 | L’univers est réglé avec précision pour permettre la vie | On peut donner une probabilité fiable aux constantes de la physique sans avoir observé d’autres univers. |
+| P-084 | Même une chaîne infinie de choses dépendantes dépend d’autre chose qu’elle (Avicenne) | Même si chaque membre d’une série infinie a sa cause dans la série, la série entière réclame encore une cause extérieure. |
+| P-089 | Toute limite demande une explication, donc la réalité première n’en a pas (Rasmussen) | Même au niveau premier, un degré précis de puissance réclame une raison, alors qu’une puissance sans limite n’en réclame pas. |
+| P-123 | Rien n’existe sans être un, donc tout dépend d’une source parfaitement simple (Plotin) | L’unité d’une chose composée lui vient d’une source distincte d’elle, et non de sa propre nature. |
+| P-124 | L’existence est une seule réalité, plus ou moins intense, et à son degré pur elle est Dieu (Mulla Sadra) | Exister a des degrés : une chose peut avoir plus ou moins d’existence, et pas seulement plus ou moins de pouvoirs. |
 
 ### Rien de neuf trouvé
 

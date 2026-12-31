@@ -231,6 +231,16 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif de Codex :** Un monde régulier convient à des êtres qui apprennent. Reste à savoir si prêter ce but à un esprit lui-même stable explique mieux l’ordre que de prendre les lois pour point de départ.
 - **Sources ajoutées :** S-3183, S-354
 
+### P-007, ce qui décide
+
+- **Prémisses :** La nature suit partout des régularités stables. ; Une régularité aussi générale réclame une explication. ; Une volonté qui a des buts a une raison de vouloir de la régularité. ; Les lois posées au départ n’en donnent aucune raison. ; Prémisse que personne ne dit : un esprit aux buts stables est un meilleur point d’arrêt que les lois, alors qu’il est lui aussi sans explication.
+- **Prémisse décisive :** Un esprit pris comme point de départ explique mieux la régularité de la nature que des lois prises comme point de départ.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Tyler Hildebrand et Thomas Metcalf soutiennent que des lois posées au départ ne font que reculer la question d’un pas : rien en elles ne favorise l’ordre. La plupart des buts qu’un esprit peut avoir demandent au contraire des régularités. Elles sont donc bien plus attendues s’il existe un être capable de les vouloir.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Dans les Dialogues de David Hume, Philon demande : si l’on s’arrête à un esprit, pourquoi ne pas s’arrêter au monde matériel ? Un monde d’idées bien ordonné réclame une cause autant qu’un monde d’objets. Remonter d’un pas n’apporte donc rien, et le monde peut contenir en lui le principe de son ordre.
+- **Ce qui la rendrait plus probable :** Une façon justifiée de comparer les chances d’un monde réglé et d’un monde sans règle. Ou une raison de penser qu’agir pour un but est une explication dernière, qui ne suppose pas déjà des régularités dans l’esprit.
+- **Ce qui la rendrait moins probable :** Une théorie où les régularités découlent de presque rien, par exemple d’un principe unique qui ne pouvait pas être autrement. Ou la preuve que tout esprit capable de buts dépend déjà de lois. La physique peut simplifier les lois, mais pas dire seule s’il faut s’y arrêter.
+- **Sources de la carte :** S-354, S-5265
+
 ## P-008 Tout ce qui commence a une cause (kalam)
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
@@ -363,6 +373,16 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif de Claude :** L'incroyant peut poser des devoirs sans auteur, et le croyant peut dire que la conscience transmet un appel dont on ignore la source. Le choix entre les deux repose sur ce que chacun trouve le moins étrange.
 - **Motif de Codex :** On peut reconnaître un ordre sans en connaître l’auteur. Le désaccord porte sur la question de savoir si se sentir obligé suppose que quelqu’un nous adresse un ordre.
 - **Sources ajoutées :** S-3184, S-318, S-573
+
+### P-011, ce qui décide
+
+- **Prémisses :** Certains actes sont mal quoi qu’en pensent les gens. ; Un vrai devoir s’impose à tous, et le violer nous rend coupables. ; Les sociétés humaines peuvent se tromper : elles n’ont pas l’autorité voulue. ; Un Dieu bon, en lien avec tous, aurait cette autorité. ; Prémisse que personne ne dit : un devoir ne peut pas exister sans quelqu’un qui l’exige de nous, même si nous ignorons qui.
+- **Prémisse décisive :** Être moralement obligé, c’est toujours être tenu par l’exigence de quelqu’un, et non par une vérité que personne n’adresse.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Robert Adams part des obligations que nous connaissons : parent, citoyen. Toutes sont faites d’exigences sociales, et les violer appelle le blâme, ce qu’une simple erreur de calcul ne fait pas. Aucun groupe humain n’a l’autorité voulue pour les devoirs moraux. Les ordres d’un Dieu bon remplissent le mieux ce rôle.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Erik Wielenberg tient des vérités morales pour premières : elles ne viennent ni de la nature ni d’une volonté. Un devoir n’a alors pas besoin d’auteur. Wes Morriston ajoute que des gens qui ne croient pas en Dieu ont des devoirs et le savent, alors qu’on voit mal comment ils entendraient ses ordres.
+- **Ce qui la rendrait plus probable :** Une analyse de la culpabilité montrant qu’elle n’a de sens qu’envers quelqu’un, même quand aucune victime n’existe. Une théorie expliquant comment un ordre oblige celui qui en ignore l’auteur aiderait aussi.
+- **Ce qui la rendrait moins probable :** Un cas admis par les deux camps de devoir réel que personne n’exige. Ou une théorie qui tire l’autorité du devoir de la raison ou de la valeur des personnes. Savoir comment les gens ressentent le devoir éclaire la question, sans dire ce qu’il est.
+- **Sources de la carte :** S-573, S-3184
 
 ## P-012 Le naturalisme scie la branche de la raison
 

@@ -76,6 +76,16 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** Pour Plotin, expliquer l’unité par les rapports entre les parties laisse à expliquer pourquoi elles tiennent ensemble. Pour Aristote, la forme de la chose et son origine peuvent suffire, sans remonter à une source commune.
 - **Sources :** S-5509, S-5510, S-5511
 
+### P-123, ce qui décide
+
+- **Prémisses :** Rien n’existe sans être une chose une. ; Ce qui a des parties a une unité que ses parties, prises à part, ne donnent pas. ; Cette unité vient donc d’une source plus simple. ; La remontée s’arrête à une réalité sans aucune partie, et il n’y en a qu’une. ; Prémisse que personne ne dit : l’unité est quelque chose qui se reçoit du dehors, et non la façon même dont la chose existe.
+- **Prémisse décisive :** L’unité d’une chose composée lui vient d’une source distincte d’elle, et non de sa propre nature.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Plotin répond qu’une armée, une maison ou une plante cesse d’être ce qu’elle est dès qu’elle perd son unité : l’unité passe donc avant la chose. Thomas d’Aquin donne la règle en une phrase : des éléments différents ne s’unissent que si une cause les unit. Seul ce qui n’a pas de parties échappe à la question.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** L’incroyant peut reprendre Aristote. La matière proche et la forme sont une seule et même chose, l’une en puissance, l’autre en acte. Demander la cause de leur unité, c’est demander pourquoi une chose est une. Il n’y a pas d’autre cause que celle qui l’a fait passer de la puissance à l’acte, comme l’artisan.
+- **Ce qui la rendrait plus probable :** Un argument montrant que des éléments liés par leur propre nature restent sans explication, même quand on connaît cette nature. Ou l’échec de toute théorie qui décrit un être composé sans principe d’unité ajouté.
+- **Ce qui la rendrait moins probable :** Un cas admis de réalité composée et première, dont les éléments ne peuvent pas exister séparés. La physique peut montrer comment des morceaux tiennent ensemble, mais pas dire si ce lien demande encore une source simple.
+- **Sources de la carte :** S-5509, S-3300, S-5511
+
 ## P-124 L’existence est une seule réalité, plus ou moins intense, et à son degré pur elle est Dieu (Mulla Sadra)
 
 **Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
@@ -88,6 +98,16 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 1 :** Tout repose sur l’idée que l’existence est une réalité une, qui a des degrés. Ses défenseurs y voient une évidence, ses critiques pensent qu’exister n’admet pas de plus ou de moins, et aucun des deux ne force l’autre.
 - **Motif du juge 2 :** Pour Sadra, une existence limitée dépend de la réalité sans limite dont elle tire ce qu’elle a d’être. On peut aussi tenir les différences entre les choses pour des différences de pouvoirs et rejeter cette dépendance dès le départ.
 - **Sources :** S-5512
+
+### P-124, ce qui décide
+
+- **Prémisses :** Il y a de l’existence. ; L’existence est ce qu’il y a de réel dans les choses, et non une simple idée. ; Elle est une seule réalité, avec des degrés plus ou moins intenses. ; Un degré faible est de l’existence avec un manque, et dépend de l’existence sans manque. ; Prémisse que personne ne dit : le degré pur n’est pas seulement pensable, il est réel.
+- **Prémisse décisive :** Exister a des degrés : une chose peut avoir plus ou moins d’existence, et pas seulement plus ou moins de pouvoirs.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Sajjad Rizvi expose la réponse de Mulla Sadra : l’existence est une réalité simple, qui ne varie que par perfection et par manque. Le manque n’est pas de l’existence, il en est la privation. Tout degré faible renvoie donc à une existence pleine. Cette vue explique aussi comment les choses sont à la fois une et multiples.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** L’incroyant peut reprendre Peter van Inwagen : être n’est pas une activité, et « exister » a un seul sens pour tout. Dire qu’une chose existe, c’est dire qu’il y a une telle chose, rien de plus. Un caillou et un esprit diffèrent alors par ce qu’ils sont, pas par une quantité d’existence.
+- **Ce qui la rendrait plus probable :** Une théorie qui a besoin de degrés d’existence pour résoudre un problème reconnu, sans pouvoir les remplacer par des degrés de pouvoir. Kris McDaniel défend de tels degrés aujourd’hui.
+- **Ce qui la rendrait moins probable :** La preuve que tout ce que l’on dit avec des degrés d’existence se dit aussi bien avec « il y a » et des différences de propriétés. Rien d’observable ne tranche : un degré d’existence ne se mesure pas. Seule la valeur comparée des théories peut compter.
+- **Sources de la carte :** S-5512, S-3301, S-3302
 
 ## P-125 Le raisonnement ne mène pas jusqu’à Dieu, seule l’Écriture le fait connaître (Ramanuja)
 

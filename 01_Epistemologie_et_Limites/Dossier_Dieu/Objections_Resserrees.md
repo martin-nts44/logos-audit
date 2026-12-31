@@ -74,6 +74,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Les lésions rendent la perte définitive de la mémoire plausible si le cerveau la produit. La dépendance pendant la vie était aussi prévue par une théorie ancienne de l’âme, et les deux camps divergent sur ce qu’elle laisse attendre après la mort.
 - **Sources :** S-5204, S-026, S-3136, S-250, S-5205
 
+### O-224, ce qui décide
+
+- **Prémisses :** Une lésion, une maladie ou une anesthésie changent la mémoire, le caractère et le jugement. ; À la mort, la structure du cerveau se défait. ; Ce qui dépend d’une structure cesse probablement quand elle disparaît. ; L’idée d’une âme qui peut penser sans corps n’annonçait pas une dépendance aussi fine. ; Prémisse que personne ne dit : ce que l’on observe chez des vivants renseigne sur ce qui arrive après la mort.
+- **Prémisse décisive :** Si l’âme pouvait penser sans le corps, une dépendance aussi fine de l’esprit envers le cerveau serait nettement moins attendue.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Thomas d’Aquin enseignait déjà que l’âme unie au corps pense en se tournant vers des images liées aux organes. Séparée, elle aurait une autre façon de connaître, parce qu’elle aurait une autre façon d’exister. La dépendance vue chez les vivants est donc prévue par cette doctrine ancienne, et non ajoutée après coup.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Paul Draper note que les états conscients, et même l’intégrité de la personnalité, dépendent à un très haut degré du cerveau. Si le monde physique est la source de l’esprit, on s’y attend. Si Dieu existe, un esprit plus indépendant n’aurait rien d’étonnant, puisque l’esprit de Dieu ne dépend de rien de physique.
+- **Ce qui la rendrait plus probable :** Montrer que des capacités dites propres à l’âme, comme le jugement abstrait, s’expliquent en entier par des mécanismes du cerveau, sans reste. Chaque progrès précis de ce genre renforce l’indice.
+- **Ce qui la rendrait moins probable :** Des perceptions vérifiées et reproduites pendant un arrêt complet du cerveau. Ou une raison, établie sans regarder les lésions, pour laquelle une âme capable de penser seule devrait dépendre si finement du corps pendant la vie.
+- **Sources de la carte :** S-3136, S-026
+
 ## O-225 Dieu le Père est une projection inventée à partir des hommes
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)

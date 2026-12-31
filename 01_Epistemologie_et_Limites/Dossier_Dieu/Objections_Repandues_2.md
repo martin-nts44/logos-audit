@@ -91,6 +91,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** L’interdit de modifier la Loi oblige les fidèles, mais sa portée sur une nouvelle parole de Dieu reste disputée. Les lectures de l’alliance annoncée par Jérémie divergent justement sur ce que Dieu s’engage à maintenir.
 - **Sources :** S-5359, S-5360, S-5373, S-5374, S-5375
 
+### O-243, ce qui décide
+
+- **Prémisses :** La Torah vient de Dieu, ce que les trois religions admettent sous une forme ou une autre. ; Elle interdit d’ajouter ou de retrancher, et dit que certaines lois valent pour toutes les générations. ; Le christianisme et l’islam tiennent certaines de ces lois pour levées. ; Un prophète qui contredit la Torah doit être refusé, même s’il fait des signes. ; Prémisse que personne ne dit : l’interdit de changer la Loi annonce aussi que Dieu lui-même n’enverra jamais personne pour la changer.
+- **Prémisse décisive :** Les « pour toujours » de la Torah excluent que Dieu lui-même, par un envoyé, lève un jour certains de ses commandements.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Le croyant est ici le chrétien ou le musulman. Thomas d’Aquin répond que la loi morale dure absolument, mais que les rites durent par la réalité qu’ils annonçaient, et qu’ils cessent quand elle est venue. Le Coran (2, 106) dit de son côté que Dieu peut abroger un verset et en apporter un meilleur ou un semblable.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Celui qui rejette ces deux messages peut s’appuyer sur Maïmonide. Il lit dans le Deutéronome que la Loi est « pour nous et nos enfants, pour toujours » et qu’elle n’est plus au ciel. Aucun prophète ne peut donc ajouter, retirer ou dire provisoire un commandement, car Dieu ne se dédit pas.
+- **Ce qui la rendrait plus probable :** Une étude de la langue montrant que ces formules, dans les textes de loi et de traités de l’époque, excluent toute révision par celui qui a donné la loi. Ou des témoins anciens, antérieurs au christianisme, qui les comprennent tous ainsi.
+- **Ce qui la rendrait moins probable :** Un passage clair de la Bible hébraïque où Dieu lève une loi dite « pour toujours ». Ou des textes juifs antérieurs au christianisme qui attendent un changement de la Loi. L’histoire peut éclairer le sens des mots, mais pas dire si Dieu a parlé ensuite.
+- **Sources de la carte :** S-3295, S-3296, S-3297
+
 ## O-244 Que chaque chose ait une cause ne prouve pas que l'univers en ait une
 
 **Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
@@ -142,6 +152,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** La division sur le salut est réelle, mais le poids de l'argument dépend de ce que Dieu ferait passer en premier : la clarté dès cette vie, ou la liberté et la recherche. Chaque camp peut raisonnablement refuser la priorité posée par l'autre.
 - **Motif du juge 2 :** Des croyants sincères divergent sur les conditions du salut. Le poids de ces désaccords dépend de ce que chacun doit réellement comprendre dès cette vie et de la place que Dieu laisse à la recherche.
 - **Sources :** S-5367
+
+### O-247, ce qui décide
+
+- **Prémisses :** Dieu sait tout, peut se faire comprendre et aime les siens. ; Des croyants sincères se contredisent sur ce qu’il faut faire pour être sauvé. ; Un Dieu qui tient à une chose et peut l’obtenir l’obtient, sauf s’il tient davantage à autre chose. ; Prémisse que personne ne dit : aucun autre bien, comme le fait d’apprendre les uns des autres, ne passe pour Dieu avant l’accord sur le salut dès cette vie.
+- **Prémisse décisive :** Un Dieu qui veut guider les siens ferait passer, dès cette vie, la clarté sur le salut avant tout autre bien.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Max Baker-Hytch étudie la diversité des croyances, pas les Églises, mais son idée s’applique ici. Dieu nous aurait faits dépendants les uns des autres pour connaître : cela crée la confiance et une responsabilité partagée. Des divergences sont donc attendues, et ne perdent personne si le sort éternel ne dépend pas de ce que l’on croit à sa mort.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Theodore Drange répond qu’éclairer les gens ne leur ôte pas la liberté : cela l’augmente. Remettre la clarté à l’au-delà vide cette vie de son importance. Et un Dieu qui inspire une Écriture pour instruire les hommes, puis fait passer avant cela un but inconnu, n’est pas le Dieu que la plupart des chrétiens décrivent.
+- **Ce qui la rendrait plus probable :** Des textes reconnus par toutes les Églises où Dieu promet de garder les croyants sincères dans la vérité sur le salut. Ou des signes que ces divisions détruisent la recherche et la confiance plus qu’elles ne les nourrissent.
+- **Ce qui la rendrait moins probable :** Une raison indépendante de penser que le salut ne dépend pas de la bonne doctrine. Des observations montrant que la recherche à plusieurs forme des qualités que la certitude reçue ne donne pas aideraient, sans dire ce que Dieu préfère.
+- **Sources de la carte :** S-3298, S-185
 
 ## O-248 Des caméras partout, et toujours aucun miracle filmé
 

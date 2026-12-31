@@ -128,6 +128,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Mourir avant d’avoir pu se repentir serait décisif si seul comptait le repentir accompli. La question reste de savoir si un juge qui connaît les cœurs peut isoler la part libre de chacun ou compenser les occasions manquées.
 - **Sources :** S-5471, S-5472
 
+### O-258, ce qui décide
+
+- **Prémisses :** Notre caractère, nos occasions et nos rencontres dépendent en partie de la chance. ; Ces éléments pèsent sur nos choix, donc sur la vie que Dieu juge. ; Le verdict est éternel : l’enjeu est sans mesure. ; Il est injuste qu’un enjeu sans mesure dépende de la chance. ; Prémisse que personne ne dit : ni le jugement ni la grâce de Dieu n’enlèvent cette part de chance avant le verdict.
+- **Prémisse décisive :** Une part de chance resterait dans le verdict éternel, même rendu par un juge qui sait tout et qui donne sa grâce.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Russell Jones propose une issue : l’enfer resterait ouvert, et Dieu y donnerait assez de grâce pour annuler toute malchance morale. Il reconnaît que la porte ouverte ne suffit pas seule. Le croyant garde alors un sort éternel et un juge équitable, s’il accepte que tout ne se joue pas ici-bas.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Thomas Nagel montre que, si l’on retire tout ce qui échappe à une personne, la part à juger semble se réduire à un point sans étendue. Linda Zagzebski, qui cherche pourtant une issue chrétienne, juge très douteux qu’un degré exact de maîtrise existe. Même un juge qui sait tout ne pourrait alors s’appuyer dessus.
+- **Ce qui la rendrait plus probable :** Un argument montrant que la responsabilité est vague en elle-même, et pas seulement mal connue de nous. Ou une doctrine de la grâce qui affirme clairement qu’elle est donnée de façon inégale.
+- **Ce qui la rendrait moins probable :** Une théorie précise de la liberté qui isole ce qui revient à la personne. Ou une raison, tirée des textes de la religion visée, de croire que chacun reçoit une chance réelle et égale. L’observation montre des vies inégales, mais ne montre pas la grâce.
+- **Sources de la carte :** S-5471, S-5472, S-3299
+
 ## Liens du coffre
 - [[00_INDEX]]
 - [[Dossier_Dieu_Bilan]]

@@ -39,6 +39,16 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** Une chaîne infinie permet de donner à chaque membre une cause sans que personne ne se cause soi-même. Les deux camps divergent sur la nécessité d’expliquer encore, par une cause extérieure, l’existence de la série entière.
 - **Sources :** S-5151, S-5152, S-5153, S-025
 
+### P-084, ce qui décide
+
+- **Prémisses :** Quelque chose existe. ; Toute chose dépendante a une cause, et rien ne se cause soi-même. ; Toutes les choses dépendantes, prises ensemble, forment un ensemble qui dépend lui aussi d’une cause. ; Cette cause n’est pas dans l’ensemble, sinon elle se causerait elle-même. ; Prémisse que personne ne dit : les membres d’une série sans fin, pris tous ensemble, ne suffisent pas à rendre compte de la série.
+- **Prémisse décisive :** Même si chaque membre d’une série infinie a sa cause dans la série, la série entière réclame encore une cause extérieure.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Alexander Pruss, qui prolonge William Rowe, répond qu’expliquer chaque partie par une autre ne dit pas pourquoi ces parties existent plutôt que rien. La poule explique l’œuf et l’œuf la poule, mais une suite sans fin de poules et d’œufs reste sans raison. Il faut donc sortir de la série.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** David Hume répond que réunir des choses en un tout est un acte de l’esprit. Si l’on a donné la cause de chacune de vingt particules, demander la cause des vingt n’a plus de sens. Mahmoud Morvarid précise le point faible chez Avicenne : les membres d’une série infinie pourraient causer ensemble leur somme.
+- **Ce qui la rendrait plus probable :** Une démonstration que tout ensemble de choses dépendantes a une cause unique, et pas seulement plusieurs causes agissant ensemble. Ou une raison solide d’admettre que tout fait qui aurait pu ne pas être a une explication complète.
+- **Ce qui la rendrait moins probable :** Un exemple admis d’ensemble pleinement expliqué par une suite sans fin de membres dépendants. Ou la preuve qu’exiger une explication pour tout mène à l’absurde, par exemple à dire que rien n’aurait pu être autrement. L’observation ne tranche pas : on ne voit jamais la série entière.
+- **Sources de la carte :** S-5361, S-5151
+
 ## P-085 Le monde est un effet, il a donc un auteur qui sait (Udayana, école Nyaya)
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
@@ -103,6 +113,16 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 1 :** Tout repose sur la règle que chaque limite demande une raison extérieure, même au niveau premier. L’un la tire des cas ordinaires, l’autre peut accepter une limite nécessaire ou brute, sans erreur démontrée d’aucun côté.
 - **Motif du juge 2 :** Tout dépend de savoir si un degré précis de puissance exige une cause extérieure ou peut appartenir par nature à la réalité première. L’exemple de l’immeuble laisse ce choix ouvert puisqu’il s’agit déjà d’un objet fabriqué.
 - **Sources :** S-5166, S-5167
+
+### P-089, ce qui décide
+
+- **Prémisses :** Il existe une réalité première, qui ne dépend de rien. ; Une limite est un degré précis, alors qu’un degré plus grand est pensable. ; Toute limite demande une raison, et cette raison se trouve dans autre chose. ; La réalité première n’a rien d’autre qu’elle pour expliquer une limite. ; Prémisse que personne ne dit : l’absence de limite, elle, n’a pas besoin de raison, et la règle tirée des objets ordinaires vaut aussi pour ce qui est premier.
+- **Prémisse décisive :** Même au niveau premier, un degré précis de puissance réclame une raison, alors qu’une puissance sans limite n’en réclame pas.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Joshua Rasmussen part d’un immeuble de 1 000 mètres : on demande pourquoi pas plus. L’expérience et la raison étendent cette question à toute limite. Fixer juste assez de puissance pour notre univers glisse la réponse dans l’hypothèse. Une puissance sans limite est plus simple, car elle ne contient aucun degré à justifier.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Sebastian Montesinos, dont Rasmussen cite les objections, répond qu’une cause ayant juste la puissance requise est plus économe. Et si l’état premier est nécessaire, demander pourquoi il a telle valeur plutôt qu’une autre n’a peut-être pas de sens : il ne pouvait pas être différent.
+- **Ce qui la rendrait plus probable :** Une raison de traiter les limites à part qui ne vienne pas d’objets fabriqués ou causés. Ou l’histoire des sciences, si les valeurs précises y reçoivent toujours, à la longue, une raison plus profonde.
+- **Ce qui la rendrait moins probable :** Une valeur de base que la physique aurait de bonnes raisons de tenir pour dernière. Ou une preuve qu’une valeur précise peut être nécessaire, comme le sont des valeurs en mathématiques. Aucune mesure ne montrera pourtant à elle seule qu’une limite est sans raison.
+- **Sources de la carte :** S-5166
 
 ## P-090 Des parties séparées ne font pas un seul « moi » (Hasker)
 
