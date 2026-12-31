@@ -180,7 +180,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-131, version 2 (lot R-08)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque montre que le silence du récit ne prouve pas un livre sans nom, et que l'ajout des noms « pour l'autorité » est une hypothèse. La défense garde la version modeste : ni Marc ni Luc ne sont présentés comme témoins.
 - **Réponse, version 2 :** Le titre va trop loin. Qu'un auteur ne se nomme pas dans son récit ne prouve pas que son livre ait circulé sans nom : le nom pouvait figurer dans le titre. L'idée que les noms auraient été ajoutés pour donner de l'autorité est une hypothèse, sans document qui la montre. Elle explique mal le choix de Marc et de Luc, qui n'étaient pas des apôtres. De plus, une date entre 70 et 100 n'exclut pas des souvenirs de témoins. L'argument garde une version plus modeste, qui tient : nous n'avons pas d'identification certaine, et la tradition elle-même ne présente ni Marc ni Luc comme des témoins directs de la vie de Jésus.
@@ -191,6 +191,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** L'ajout des noms « pour donner de l'autorité » n'est qu'une hypothèse, mais la cible exige des témoins directs sûrement identifiés. Or Marc et Luc ne sont pas présentés comme témoins, même par la tradition, et l'identification reste incertaine.
 - **Motif de Codex :** Même en acceptant tous les noms transmis, Marc et Luc restent tributaires de témoins. Il suffit de ce constat pour écarter la certitude de disposer de quatre récits directs, sans spéculer sur les motifs des attributions.
 - **Sources ajoutées :** S-3099, S-3100
+
+### O-131, version 3 (lot R-22)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** « Anonymes » est trop rapide, mais « quatre témoins identifiés » l'est aussi, même chez le meilleur défenseur des témoins.
+- **Élément neuf :** La phrase de Jean 21,24, qui attribue le livre à un disciple témoin ; l'article de Simon Gathercole sur les titres ; et l'avis de Richard Bauckham, pour qui l'apôtre Matthieu n'a pas écrit l'Évangile de Matthieu.
+- **Argument corrigé :** Aucun des quatre Évangiles ne nomme son auteur dans son texte. La plupart des historiens les datent entre 70 et 100 environ, soit quarante à soixante-dix ans après les faits. Luc reconnaît travailler sur ce que d'autres ont transmis. Les noms de Matthieu, Marc, Luc et Jean nous viennent des titres et d'auteurs du IIe siècle. Ils sont peut-être anciens, mais on ne sait pas avec certitude quand ils ont été attachés aux livres. Et, même exacts, ils ne feraient de Marc et de Luc ni des apôtres ni des témoins directs.
+- **Réponse, version 3 :** La meilleure réponse vient de Simon Gathercole, spécialiste du Nouveau Testament. Qu’un auteur ne se nomme pas dans son récit ne prouve pas que son livre circulait sans nom. Au IIe siècle, les auteurs chrétiens citent souvent Matthieu, Marc, Luc et Jean comme auteurs. L’argument oublie aussi une phrase importante : l’Évangile de Jean se termine en disant que le disciple témoin « a écrit ces choses ». Richard Bauckham s’appuie sur elle pour défendre un témoin direct. Ce livre affirme donc bien venir d’un témoin, même s’il ne donne pas son nom. Cela ne fait pas quatre témoins identifiés : Marc et Luc ne sont pas présentés ainsi. Mais « anonymes et tardifs » est un résumé trop rapide.
+- **Réplique, version 3 :** La meilleure défense récente est celle de Richard Bauckham : les Évangiles reposeraient sur des témoins que l'on pouvait encore interroger. C'est une thèse sérieuse, et l'accord des titres est un vrai indice. Mais Bauckham lui-même ne confirme pas la formule courante. Il pense que l'apôtre Matthieu n'a pas écrit l'Évangile de Matthieu : l'auteur aurait seulement voulu lier son livre à lui. Et il attribue l'Évangile de Jean à un autre Jean que l'apôtre. Quant à Luc, il dit que les témoins « nous » ont transmis les faits : il se place après eux. S'appuyer sur des témoins et être un témoin sont deux choses. La première reste possible. La seconde n'est pas établie pour les quatre livres.
+- **Attaque tentée :** Le mot « anonymes » dit plus que sa preuve : un auteur absent du récit ne fait pas un livre sans nom. Et l’argument omet que Jean 21.24 attribue l’écrit à un disciple témoin. La cible, quatre témoins directs sûrement identifiés, reste touchée. (type : logique, force : moyenne)
+- **Défense tentée :** Aucun Évangile ne nomme son auteur dans son récit. La tradition ne présente ni Marc ni Luc comme des témoins, et Luc se range parmi ceux qui ont reçu ce que des témoins ont transmis. On ne peut donc pas présenter les quatre Évangiles comme les récits de témoins directs, sûrement identifiés.
+- **Faits contrôlés :** Jean 21,24 : « C'est ce disciple qui témoigne de ces choses et les a écrites, et nous savons que son témoignage est vrai. » Le verset ne le nomme pas (le contexte renvoie au disciple aimé, v. 20). [exact] ; Bauckham, p. 112, cité par le recenseur : l'auteur du premier Évangile voulait associer son livre à l'apôtre Matthieu mais n'était pas lui-même cet apôtre. Le recenseur conteste cette thèse. [exact] ; Luc 1,2 : les récits sont tels que « nous les ont transmis » ceux qui furent dès le début témoins oculaires et serviteurs de la parole. [exact]
+- **Sources ajoutées :** S-3406, S-3407, S-3408
 
 ## O-132 Les récits de la résurrection se contredisent
 
@@ -630,7 +644,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-148, version 2 (lot R-09)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque ajoute les cas de Thomas et d'André, et rappelle que l'argument sérieux porte sur des hommes prêts à souffrir. La défense répond que ce n'est plus « presque tous sont morts martyrs ».
 - **Réponse, version 2 :** L'argument résume McDowell de façon incomplète. Outre les quatre cas les plus sûrs, celui-ci juge le martyre de Thomas plus probable que non, et trouve un léger indice pour André. Surtout, son raisonnement ne dépend pas du nombre de morts : il porte sur des hommes prêts à souffrir pour ce qu'ils annonçaient. Montrer que beaucoup de récits sont légendaires ne réfute donc pas cette version. Mais l'argument annonce une cible plus précise, la phrase « presque tous sont morts martyrs », et là il résiste. McDowell écrit lui-même que, pour les autres apôtres, les récits sont tardifs, légendaires et contradictoires.
@@ -641,6 +655,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** La cible est la formule courante sur les Douze morts martyrs, et McDowell lui-même juge la plupart des récits tardifs et légendaires. L'argument plus prudent sur la disposition à souffrir est une autre thèse.
 - **Motif de Codex :** Même en ajoutant Thomas et André, les cas cités restent loin de couvrir les Douze. Accepter un risque ne prouve pas davantage que chacun ait été exécuté pour avoir refusé de renier ce qu’il disait avoir vu.
 - **Sources ajoutées :** S-309
+
+### O-148, version 3 (lot R-22)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** Quelques témoins importants ont accepté le danger. « Presque tous les Douze sont morts martyrs » reste impossible à prouver, même pour le meilleur défenseur.
+- **Élément neuf :** Un témoin du IIe siècle, Héracléon, cité par Clément d'Alexandrie : tous les sauvés n'ont pas confessé leur foi devant les autorités, et il nomme des apôtres. En face, la scène des Actes où Pierre et Jean pouvaient se taire.
+- **Argument corrigé :** On répète que les apôtres sont presque tous morts pour avoir dit que Jésus était vivant, et que personne ne meurt pour ce qu'il sait faux. Mais pour la plupart d'entre eux, les sources sont tardives, légendaires et contradictoires. Sean McDowell, pourtant défenseur de la résurrection, ne donne la plus haute probabilité qu'à quatre martyres : Pierre, Paul, Jacques fils de Zébédée et Jacques frère de Jésus. Deux seulement, Pierre et Jacques fils de Zébédée, étaient des Douze. Et selon Josèphe, ce dernier fut lapidé pour violation de la loi, sans mention de la résurrection.
+- **Réponse, version 3 :** La meilleure réponse est celle de Sean McDowell : peu importe combien sont morts, car ce qui compte, c’est qu’ils ont accepté le danger. Il a un bon texte pour lui. Dans les Actes, les autorités ordonnent à Pierre et Jean de ne plus parler de Jésus, les menacent, puis les relâchent. Ils avaient donc le choix de se taire, et ils répondent qu’ils ne peuvent pas cacher ce qu’ils ont vu et entendu. Une lettre chrétienne de la fin du Ier siècle rappelle aussi les souffrances et le martyre de Pierre. Cela appuie la sincérité de quelques témoins importants, à condition de faire confiance aux Actes. Mais cela ne rétablit pas la phrase « presque tous les Douze sont morts martyrs », que McDowell juge lui-même impossible à prouver.
+- **Réplique, version 3 :** Sean McDowell donne la meilleure réponse : peu importe le nombre de morts, il suffit que les apôtres aient été prêts à souffrir. C'est un bon argument pour leur sincérité. Mais ce n'est plus la formule courante sur les Douze. Et un témoin ancien la contredit. Au IIe siècle, Héracléon écrit que tous les sauvés n'ont pas confessé leur foi de vive voix devant les autorités ; il cite Matthieu, Philippe et Thomas. Il était d'un courant chrétien minoritaire et ne donnait pas au martyre la même place que d'autres : il faut donc être prudent. Mais Clément d'Alexandrie, qui le cite et le critique sur un autre point, ne lui reproche pas ces noms. Les récits de leur martyre n'étaient donc pas une évidence pour tous.
+- **Attaque tentée :** Aucune erreur décisive contre la formule courante sur les Douze. La meilleure réponse, celle de McDowell, change de thèse : la volonté de souffrir, non le nombre de morts. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** La formule « presque tous les Douze sont morts martyrs pour ce qu'ils avaient vu » dépasse les sources. Sean McDowell, qui défend la résurrection, ne donne la plus haute probabilité qu'à quatre martyres, dont deux seulement parmi les Douze. Et un auteur chrétien du IIe siècle, Héracléon, cite déjà des apôtres qui n'eurent pas à confesser leur foi devant les autorités.
+- **Faits contrôlés :** Actes 4,18-21 : Pierre et Jean, sommés de ne plus parler au nom de Jésus, répondent qu'ils ne peuvent pas taire ce qu'ils ont vu et entendu ; on les menace encore puis on les relâche. [exact] ; Sean McDowell écrit que l'argument ne repose pas sur la preuve que tous les apôtres sont morts martyrs (ce qui est impossible à établir) mais sur leur volonté de souffrir et de mourir. [exact] ; Selon le résumé de Wace, Héracléon dit que beaucoup n'ont jamais eu à faire la confession orale devant les magistrats, par exemple Matthieu, Philippe, Thomas et Lévi. Le grec confirme : « tous ceux qui sont sauvés n'ont pas fait la confession par la voix avant de partir ». [exact] ; La traduction polonaise lit bien « tous les sauvés n'ont pas fait la confession par la voix avant leur mort » (Matthieu, Philippe, Thomas, Lévi et beaucoup d'autres). C'est ce que dit le grec (οὐ γὰρ πάντες οἱ σῳζόμενοι ὡμολόγησαν) ; la traduction anglaise ANF reproduite en ligne (« all the saved have confessed ») a perdu la négation. [exact]
+- **Sources ajoutées :** S-3411, S-309, S-3412, S-3413
 
 ## O-149 La Trinité n’est pas dans la Bible
 
