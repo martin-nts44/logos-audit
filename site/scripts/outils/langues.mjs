@@ -3,12 +3,14 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LANGUES } from '../../src/lib/langues.ts';
+import { LANGUES, TOUTES } from '../../src/lib/langues.ts';
 
 export const racine = resolve(process.env.LOGOS_RACINE ?? fileURLToPath(new URL('../../../', import.meta.url)));
 export const SIMPLE = 'fr-simple';
 /** Versions qui ont un dossier dans data/langues : le français simple, puis chaque langue. */
-export const VERSIONS = [SIMPLE, ...LANGUES.filter(l => l.code !== 'fr').map(l => l.code)];
+const codes = liste => [SIMPLE, ...liste.filter(l => l.code !== 'fr').map(l => l.code)];
+/** Tout ce qui se traduit, et ce que le site montre (les langues en attente de relecture n'y sont pas). */
+export const VERSIONS = codes(TOUTES), PUBLIEES = codes(LANGUES);
 const CHAMPS = ['t', 'a', 'r', 'q'];
 
 export const fichier = (code, nom) => resolve(racine, 'data/langues', code, `${nom}.json`);

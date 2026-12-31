@@ -18,10 +18,12 @@ export interface Langue {
   intl: string;
   /** Noms des mois, quand le navigateur et le serveur ne connaissent pas la langue. */
   mois?: readonly string[];
+  /** Traduite, mais pas montrée : trop peu relue. Retirer cette marque suffit à la publier. */
+  attente?: true;
 }
 
 /** Les onze langues les plus parlées (Ethnologue 2025), l'allemand, puis celles demandées pour leur lien avec les textes étudiés. */
-export const LANGUES: readonly Langue[] = [
+export const TOUTES: readonly Langue[] = [
   { code: 'fr', nom: 'Français', francais: 'français', html: 'fr', dir: 'ltr', intl: 'fr-FR' },
   { code: 'en', nom: 'English', francais: 'anglais', html: 'en', dir: 'ltr', intl: 'en-GB' },
   { code: 'es', nom: 'Español', francais: 'espagnol', html: 'es', dir: 'ltr', intl: 'es' },
@@ -32,15 +34,17 @@ export const LANGUES: readonly Langue[] = [
   { code: 'hi', nom: 'हिन्दी', francais: 'hindi', html: 'hi', dir: 'ltr', intl: 'hi-u-nu-latn' },
   { code: 'bn', nom: 'বাংলা', francais: 'bengali', html: 'bn', dir: 'ltr', intl: 'bn-u-nu-latn' },
   { code: 'id', nom: 'Bahasa Indonesia', francais: 'indonésien', html: 'id', dir: 'ltr', intl: 'id' },
-  { code: 'ar', nom: 'العربية', francais: 'arabe', html: 'ar', dir: 'rtl', intl: 'ar-u-nu-latn' },
-  { code: 'ur', nom: 'اردو', francais: 'ourdou', html: 'ur', dir: 'rtl', intl: 'ur-u-nu-latn' },
+  { code: 'ar', attente: true, nom: 'العربية', francais: 'arabe', html: 'ar', dir: 'rtl', intl: 'ar-u-nu-latn' },
+  { code: 'ur', attente: true, nom: 'اردو', francais: 'ourdou', html: 'ur', dir: 'rtl', intl: 'ur-u-nu-latn' },
   { code: 'tr', nom: 'Türkçe', francais: 'turc', html: 'tr', dir: 'ltr', intl: 'tr' },
-  { code: 'el', nom: 'Ελληνικά', francais: 'grec', html: 'el', dir: 'ltr', intl: 'el' },
+  { code: 'el', attente: true, nom: 'Ελληνικά', francais: 'grec', html: 'el', dir: 'ltr', intl: 'el' },
   { code: 'he', nom: 'עברית', francais: 'hébreu', html: 'he', dir: 'rtl', intl: 'he' },
-  { code: 'la', nom: 'Latina', francais: 'latin', html: 'la', dir: 'ltr', intl: 'fr-FR', mois: 'Ianuarii Februarii Martii Aprilis Maii Iunii Iulii Augusti Septembris Octobris Novembris Decembris'.split(' ') },
+  { code: 'la', attente: true, nom: 'Latina', francais: 'latin', html: 'la', dir: 'ltr', intl: 'fr-FR', mois: 'Ianuarii Februarii Martii Aprilis Maii Iunii Iulii Augusti Septembris Octobris Novembris Decembris'.split(' ') },
   // L'araméen écrit encore employé (Églises, écoles) est le syriaque classique.
-  { code: 'syc', nom: 'ܐܪܡܝܐ', francais: 'araméen (syriaque)', html: 'syc', dir: 'rtl', intl: 'en-GB', mois: 'ܟܢܘܢ ܐܚܪܝ,ܫܒܛ,ܐܕܪ,ܢܝܣܢ,ܐܝܪ,ܚܙܝܪܢ,ܬܡܘܙ,ܐܒ,ܐܝܠܘܠ,ܬܫܪܝܢ ܩܕܝܡ,ܬܫܪܝܢ ܐܚܪܝ,ܟܢܘܢ ܩܕܝܡ'.split(',') },
+  { code: 'syc', attente: true, nom: 'ܐܪܡܝܐ', francais: 'araméen (syriaque)', html: 'syc', dir: 'rtl', intl: 'en-GB', mois: 'ܟܢܘܢ ܐܚܪܝ,ܫܒܛ,ܐܕܪ,ܢܝܣܢ,ܐܝܪ,ܚܙܝܪܢ,ܬܡܘܙ,ܐܒ,ܐܝܠܘܠ,ܬܫܪܝܢ ܩܕܝܡ,ܬܫܪܝܢ ܐܚܪܝ,ܟܢܘܢ ܩܕܝܡ'.split(',') },
 ];
+/** Les langues que le site montre. */
+export const LANGUES: readonly Langue[] = TOUTES.filter(l => !l.attente);
 export const FRANCAIS = LANGUES[0];
 
 /** Fausse langue des contrôles : la page étrangère, avec ses textes français d'origine. Ouverte seulement si LANGUES_TEST=1. */

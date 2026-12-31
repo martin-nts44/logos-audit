@@ -1,6 +1,6 @@
 # Rapport de la nuit du 31 décembre 2026 (session 2, T-19)
 
-Travail dans la branche locale `nuit-arguments-2`, copie `D:\logos-audit-nuit-2`. Rien n'est envoyé, publié ni payé. `main` et `D:\logos-audit` n'ont pas bougé.
+Travail dans la branche locale `nuit-arguments-2`, copie `D:\logos-audit-nuit-2`. Rien n'a été envoyé, publié ni payé pendant la nuit ; la mise en ligne a été décidée au matin. `main` et `D:\logos-audit` n'ont pas bougé.
 
 ## Les nombres
 
@@ -83,7 +83,7 @@ Ajoutés après 4h30 :
 
 ## À décider
 
-1. La branche `nuit-arguments-2` est-elle fusionnée dans `main` et envoyée, ce qui met le site à jour ? Oui ou non. Mon avis : relire d’abord l’arabe, l’ourdou, le grec et le latin.
+1. ~~Mise en ligne~~ : décidée par le responsable le 2026-12-31 au matin. Oui, mais sans l’arabe, l’ourdou, le grec, le latin et le syriaque, qui attendent une relecture.
 2. Les 17 titres jugés trop forts sont-ils mis entre guillemets, ou précédés de « On dit que » ? Oui ou non.
 3. Les 15 remarques de Codex sont-elles reprises dans une prochaine session, avec un nouveau jugement ? Oui ou non.
 4. Le syriaque est-il complété, malgré son coût et sans relecteur ? Oui ou non.

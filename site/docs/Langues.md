@@ -42,6 +42,10 @@ npm run build && npm test
 
 Dans une page : un texte normal n'a rien de spécial à faire. `data-brut` marque ce qui ne se traduit pas (nom d'auteur, texte de visiteur). Éviter les phrases assemblées (« Verdict : X, de Y ») : mettre chaque partie dans son `<span>`.
 
+## Langues traduites mais pas montrées
+
+L’arabe, l’ourdou, le grec, le latin et le syriaque portent la marque `attente: true` dans `src/lib/langues.ts` (décision du 2026-12-31 : trop peu relus). Leurs textes restent dans `data/langues`, `exporter` et `ranger` marchent, mais leurs adresses n’existent pas et le menu ne les propose pas. Pour en publier une : finir sa relecture, puis retirer la marque.
+
 ## Écrire la version simple
 
 Phrases de 12 mots en moyenne, 18 au plus, une idée par phrase, mots de tous les jours. **Même sens, même force :** « peut-être » et « ne prouve pas » restent. Même soin pour chaque camp. Une seconde IA relit le sens : la première fois, elle a corrigé 140 fiches sur 411.

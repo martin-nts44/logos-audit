@@ -21,11 +21,11 @@ test('le choix de la langue garde la page et la version', async ({ page }) => {
   await page.goto('/simple/arguments/P-010');
   await page.locator('.langues > summary').click();
   await expect(page.locator('.langues li a')).toHaveCount(LANGUES.length);
-  await page.locator('.langues li a[lang="ar"]').click();
-  await expect(page).toHaveURL(/\/ar\/simple\/arguments\/P-010$/);
+  await page.locator('.langues li a[lang="he"]').click();
+  await expect(page).toHaveURL(/\/he\/simple\/arguments\/P-010$/);
   await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
   await page.locator('nav.fil a').first().click();
-  await expect(page).toHaveURL(/\/ar\/simple\/arguments$/);
+  await expect(page).toHaveURL(/\/he\/simple\/arguments$/);
 });
 
 test('sans JavaScript, les deux boutons marchent', async ({ browser, baseURL }) => {

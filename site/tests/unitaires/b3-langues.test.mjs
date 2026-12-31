@@ -8,12 +8,12 @@ import { resolve } from 'node:path';
 import { after, before, test } from 'node:test';
 import { FICHES, manquantes, ouvrir, phrasesDesFiches } from '../../scripts/langues.mjs';
 import { lireContenu, site } from '../../scripts/outils/commun.mjs';
-import { SIMPLE, VERSIONS, contenuAJour, defaut, lire, originaux } from '../../scripts/outils/langues.mjs';
-import { LANGUES, SANS_VERSION, lireVersion } from '../../src/lib/langues.ts';
+import { PUBLIEES, SIMPLE, contenuAJour, defaut, lire, originaux } from '../../scripts/outils/langues.mjs';
+import { LANGUES, SANS_VERSION, TOUTES, lireVersion } from '../../src/lib/langues.ts';
 import { cle, traduireHtml } from '../../src/lib/traduire.ts';
 
 const NOMS = { [SIMPLE]: 'français simple', ...Object.fromEntries(LANGUES.map(l => [l.code, l.francais])) };
-const etrangeres = VERSIONS.filter(c => c !== SIMPLE);
+const etrangeres = PUBLIEES.filter(c => c !== SIMPLE);
 
 // ---------- Le traducteur ----------
 const traduire = (html, paires, plus = {}) => { const manque = []; const r = traduireHtml(html, { dico: new Map(Object.entries(paires)), intl: 'en-GB', prefixe: '/en', sansVersion: SANS_VERSION, manque: k => manque.push(k), ...plus }); return { r, manque }; };
@@ -44,15 +44,15 @@ test('l’adresse dit la langue et la version', () => {
   const v = a => { const x = lireVersion(a); return [x.langue.code, x.simple, x.chemin, x.prefixe]; };
   assert.deepEqual(v('/arguments'), ['fr', false, '/arguments', '']);
   assert.deepEqual(v('/simple'), ['fr', true, '/', '/simple']);
-  assert.deepEqual(v('/ar/simple/arguments/O-001'), ['ar', true, '/arguments/O-001', '/ar/simple']);
-  assert.deepEqual(v('/syc'), ['syc', false, '/', '/syc']);
+  assert.deepEqual(v('/he/simple/arguments/O-001'), ['he', true, '/arguments/O-001', '/he/simple']);
+  for (const l of TOUTES.filter(l => l.attente)) assert.deepEqual(v(`/${l.code}/arguments`), ['fr', false, `/${l.code}/arguments`, ''], `${l.francais} attend sa relecture`);
   assert.deepEqual(v('/x-source/arguments'), ['fr', false, '/x-source/arguments', ''], 'la fausse langue des contrôles reste fermée');
   assert.deepEqual(v('/simplement'), ['fr', false, '/simplement', '']);
 });
 
 // ---------- Rien ne manque ----------
 const sources = originaux(Object.fromEntries(['arguments', 'affirmations', 'debat', 'passages'].map(n => [n, lireContenu(n)])));
-for (const code of VERSIONS) {
+for (const code of PUBLIEES) {
   test(`fiches : la version « ${NOMS[code]} » est complète et à jour`, () => {
     const { perimes, absents } = contenuAJour(code, sources);
     assert.deepEqual({ perimes, absents }, { perimes: [], absents: [] }, 'npm run langues');
@@ -110,17 +110,18 @@ test('l’avertissement sur la traduction est dans la langue de la page', async 
   }
 });
 test('chaque page propose les deux versions et toutes les langues', async () => {
-  for (const p of ['/', '/arguments/P-010', '/ar/debat', '/simple/textes/L-001']) {
+  for (const p of ['/', '/arguments/P-010', '/he/debat', '/simple/textes/L-001']) {
     const h = await (await fetch(s.u + p)).text();
     for (const l of LANGUES) assert.ok(h.includes(`hreflang="${l.html}"`), `${p} ${l.code}`);
+    for (const l of TOUTES.filter(l => l.attente)) assert.ok(!h.includes(`hreflang="${l.html}"`), `${p} : ${l.francais} ne doit pas être proposé`);
     assert.match(h, /class="versions"/);
   }
 });
 test('adresses : /fr mène au français, une langue inconnue ou une page privée n’existe pas', async () => {
   const r = await fetch(`${s.u}/fr/arguments?q=mal`, { redirect: 'manual' }); assert.equal(r.status, 301); assert.equal(r.headers.get('location'), '/arguments?q=mal');
-  const h = await fetch(`${s.u}/ar/hasard`, { redirect: 'manual' }); assert.match(h.headers.get('location'), /^\/ar\/arguments\/[OP]-\d{3}$/);
-  for (const c of ['/xx/arguments', '/ar/admin', '/ar/api/recherche', '/simple/suivi/abc', '/ar/zzz']) assert.equal((await fetch(s.u + c)).status, 404, c);
-  assert.match(await (await fetch(`${s.u}/ar/zzz`)).text(), /<html lang="ar" dir="rtl"/);
+  const h = await fetch(`${s.u}/he/hasard`, { redirect: 'manual' }); assert.match(h.headers.get('location'), /^\/he\/arguments\/[OP]-\d{3}$/);
+  for (const c of ['/xx/arguments', '/he/admin', '/he/api/recherche', '/simple/suivi/abc', '/he/zzz', ...TOUTES.filter(l => l.attente).flatMap(l => [`/${l.code}`, `/${l.code}/arguments/O-001`])]) assert.equal((await fetch(s.u + c)).status, 404, c);
+  assert.match(await (await fetch(`${s.u}/he/zzz`)).text(), /<html lang="he" dir="rtl"/);
 });
 test('la recherche trouve dans la langue de la page', async () => {
   for (const code of etrangeres) {

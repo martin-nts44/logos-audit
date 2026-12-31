@@ -12,7 +12,7 @@ date: 2026-12-31
 | :--- | :--- | :--- |
 | T-01 à T-06, T-08 | Cadre, domaines mesurables, logique, Enoch, Trinité | clos |
 | T-07 | Tests déjà tentés, plan d'action | écrit, jamais relu par un autre modèle |
-| T-09, T-19 | Dossier d'arguments | 453 entrées, toutes jugées par Claude et Codex ; 423 « résolues » (268 sur 289 contre, 155 sur 164 pour). Branche locale `nuit-arguments-2`, pas fusionnée |
+| T-09, T-19 | Dossier d'arguments | 453 entrées, toutes jugées par Claude et Codex ; 423 « résolues » (268 sur 289 contre, 155 sur 164 pour). Fusionné dans `main` le 2026-12-31 |
 | T-10, T-11 | Textes, vidéos, 90 passages traduits | faits, aucun spécialiste humain n'a relu |
 | T-12 | Débat entre religions | jugé deux fois, synthèse non relue |
 | T-13 | Tentatives de réfutation, première passe | 128 faites, aucune réfutation nouvelle |

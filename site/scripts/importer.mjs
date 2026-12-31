@@ -9,13 +9,13 @@
  */
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { EXPRESSIONS_ORDINAIRES, Filtre, controler, sansCitation, sourcesBloquees, textesBloques } from './outils/publiable.mjs';
 import { indexer, normaliser, ressemblances } from '../src/lib/recherche.ts';
 import { versionsDe } from './outils/versions.mjs';
-import { VERSIONS, contenuAJour, lire as lireLangue, originaux } from './outils/langues.mjs';
+import { PUBLIEES, contenuAJour, lire as lireLangue, originaux } from './outils/langues.mjs';
 
 const site = fileURLToPath(new URL('../', import.meta.url));
 const racine = resolve(process.env.LOGOS_RACINE ?? resolve(site, '..'));
@@ -285,11 +285,13 @@ async function importer() {
   donnees.meta = { importe, empreinte: createHash('sha256').update(JSON.stringify(libres)).digest('hex').slice(0, 16), commit: git('rev-parse', '--short', 'HEAD') || null, retraits: filtre.retires.map(({ ou, id }) => ({ ou, id })), avertissements };
   // Version simple et langues : seules les fiches à jour passent. Le détail de ce qui manque : npm run langues.
   const sourcesLangues = originaux(donnees), langues = {};
-  for (const code of VERSIONS) {
+  for (const code of PUBLIEES) {
     const { bon, perimes, absents } = contenuAJour(code, sourcesLangues);
     langues[code] = { interface: lireLangue(code, 'interface'), contenu: bon };
     if (perimes.length || absents.length) avertissements.push(`Version « ${code} » : ${perimes.length} fiche(s) à revoir, ${absents.length} à écrire. Le site montre le français à leur place.`);
   }
+  // Une langue retirée ne doit pas laisser son ancien fichier.
+  rmSync(resolve(sortie, 'langues'), { recursive: true, force: true });
   mkdirSync(resolve(sortie, 'langues'), { recursive: true });
   for (const [code, v] of Object.entries(langues)) writeFileSync(resolve(sortie, 'langues', `${code}.json`), JSON.stringify(v));
   for (const [nom, v] of Object.entries(donnees)) {

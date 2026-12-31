@@ -151,3 +151,7 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Fichiers touchés :** `data/revisions/`, `_agents/scripts/` (revisions, dossier, integrer_lot), `Dossier_Dieu/`, `Caillou.lean`, `Mal_Possible.lean`, `Explication_Possible.lean`, `04_Sources_et_References.md` (S-3152 à S-3421, S-5001 à S-6135), `site/`, `data/langues/`, `MEMOIRE/`, `DEV/Rapport_nuit_2.md`, `DEV/Reprise_nuit_2.md`
 - **Question fermée (CODEX) :** pour les trois fichiers Lean et pour la section 3 de `Revisions_des_Arguments.md` (règles de la session 2), le verdict est-il ACCEPTE, CORRECTIONS (liste numérotée et fermée) ou REJET ?
 - **Question fermée (HUMAIN) :** la branche `nuit-arguments-2` est-elle fusionnée dans `main` et envoyée, ce qui met le site à jour, oui ou non ?
+
+### 2026-12-31 (matin) | HUMAIN → CLAUDE | mise en ligne décidée
+- **Décision :** `nuit-arguments-2` est fusionnée dans `main` et envoyée, sans l'arabe, l'ourdou, le grec, le latin et le syriaque.
+- **Fait :** marque `attente` dans `site/src/lib/langues.ts`, tests adaptés (une langue en attente répond 404 et n'est pas proposée), `site/docs/Langues.md`.
