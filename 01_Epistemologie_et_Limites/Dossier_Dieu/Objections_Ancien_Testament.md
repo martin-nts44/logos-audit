@@ -15,7 +15,7 @@ tags: [recherche, dieu, dossier, contre]
 
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
-| O-101 | 600 000 hommes ont quitté l'Égypte : un chiffre impossible | Tient (version 2) |
+| O-101 | 600 000 hommes ont quitté l'Égypte : un chiffre impossible | Tient (version 3) |
 | O-102 | L'Exode n'a laissé aucune trace, donc il n'a pas eu lieu | Affaibli |
 | O-103 | Jéricho et Aï n'étaient plus des villes quand Josué les aurait prises | Tient (version 3) |
 | O-104 | David et Salomon sont des légendes | Affaibli |
@@ -26,9 +26,9 @@ tags: [recherche, dieu, dossier, contre]
 | O-109 | Les langues ne viennent pas de la tour de Babel | Tient (version 3) |
 | O-110 | Personne n'a vécu 900 ans | Juges en désaccord (version 3) |
 | O-111 | Abraham ne pouvait pas avoir de chameaux | Affaibli |
-| O-112 | Moïse n'a pas écrit les cinq premiers livres | Tient (version 2) |
+| O-112 | Moïse n'a pas écrit les cinq premiers livres | Tient (version 3) |
 | O-113 | Yahvé était d'abord un dieu parmi d'autres, avec une épouse | Affaibli (version 3) |
-| O-114 | Le livre de Daniel a été écrit après les événements qu'il « prédit » | Tient (version 2) |
+| O-114 | Le livre de Daniel a été écrit après les événements qu'il « prédit » | Tient (version 3) |
 | O-115 | La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée | Tient (version 3) |
 | O-116 | Le livre d'Isaïe a plusieurs auteurs, et Cyrus n'était pas prédit | Affaibli |
 | O-117 | « La vierge concevra » est une erreur de traduction | Affaibli |
@@ -71,7 +71,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-101, version 3 (lot R-22)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** La meilleure réponse publiée sauve un petit départ d'Égypte, mais elle tient elle-même le chiffre écrit pour une erreur.
 - **Élément neuf :** L'addition refaite sur les douze tribus : 598 milliers et 5 550 hommes donnent bien 603 550. L'hypothèse de Colin Humphreys doit donc supposer une erreur de copie, et une seconde pour l'argent.
@@ -81,6 +81,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Aucune erreur décisive contre la lecture littérale. La meilleure réponse savante (Humphreys, 1998) abandonne elle-même le chiffre littéral. (aucune erreur décisive trouvée, force : faible)
 - **Défense tentée :** Pris à la lettre, le chiffre de 603 550 hommes donne environ deux millions de personnes. Et le texte veut bien dire ce chiffre : la somme des douze tribus ne tombe juste que si « elef » vaut mille, et l'argent versé correspond à un demi-sicle par homme. Une telle foule, quarante ans au désert, n'est pas crédible. La lecture littérale des chiffres est donc à rejeter.
 - **Faits contrôlés :** Humphreys propose que le total d'origine était « 598 troupes, 5 mille et 550 hommes », compris comme 598 troupes contenant 5 550 hommes, qu'un scribe aurait ensuite additionné en 603 milliers ; il applique la même hypothèse aux 603 550 d'Exode 38,26. L'article n'examine pas l'argent du verset 25. [exact] ; Exode 38,25-26 : 100 talents et 1 775 sicles, un demi-sicle par homme recensé, 603 550 hommes. Calcul refait : 100 × 3 000 + 1 775 = 301 775 sicles = 603 550 demi-sicles (avec le talent de 3 000 sicles). [exact] ; Humphreys suppose qu'un scribe a confondu deux sens d'« elef » dans le total de 603 550 (Nombres 1,46), et propose que le même total d'Exode 38,26 était à l'origine 598 troupes, 5 milliers et 550 hommes. [exact] ; Table 2 : les douze tribus donnent 598 « troupes » et 5 550 hommes. Sommes refaites sur Nombres 1 : 603 550 ; milliers 598 ; centaines 5 550 (Gad : 45 650). [exact]
+- **Motif de Claude :** L'hypothèse des « troupes » de Humphreys sauve peut-être un petit départ, mais en déclarant faux le total écrit. L'argent recueilli confirme que le texte veut bien dire 603 550 : la lecture littérale n'est pas défendue.
+- **Motif de Codex :** Lire « mille » comme « troupe » oblige à corriger aussi la somme recueillie à raison d’un demi-sicle par homme. Cette hypothèse laisse donc entière la difficulté de concilier les effectifs écrits avec le petit nombre de fils aînés.
 - **Sources ajoutées :** S-261, S-3396
 
 ## O-102 L'Exode n'a laissé aucune trace, donc il n'a pas eu lieu
@@ -360,7 +362,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-112, version 3 (lot R-22)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** « Moïse a tout écrit » ne tient pas. « Tout est tardif » n'est pas montré par ces quelques versets.
 - **Élément neuf :** La ville de Dan, nommée en Genèse 14,14 alors qu'elle n'a reçu ce nom que plus tard (Juges 18,29) ; et les réponses de Carl Friedrich Keil et de Rachi à deux des exemples.
@@ -370,6 +372,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** La dernière phrase (« le texte a donc été écrit bien après lui ») passe de quelques versets à tout l’ouvrage, et deux des trois exemples ont une lecture ancienne qui ne suppose pas de date tardive. La cible (Moïse auteur de tout) reste pourtant touchée par Deutéronome 34. (type : logique, force : moyenne)
 - **Défense tentée :** Le Pentateuque raconte la mort de Moïse, parle d'un temps « avant qu'un roi règne sur Israël » et nomme une ville Dan, nom reçu seulement après la conquête selon Juges 18.29. Ces lignes viennent d'une main plus tardive. Moïse n'a donc pas écrit tout le Pentateuque tel que nous le lisons.
 - **Faits contrôlés :** Keil écrit que la formule de Genèse 36,31 ne renvoie pas à l'époque de Saül : elle a été écrite en pensant à la promesse de rois faite à Jacob (Genèse 35,11) et dit qu'Édom a été un royaume avant Israël. [exact] ; Rachi, sur Genèse 12,6 : les Cananéens conquéraient alors peu à peu le pays d'Israël sur les descendants de Sem. [exact] ; Juges 18,29 : ils nommèrent la ville Dan, du nom de leur ancêtre ; son nom était auparavant Laïs. Genèse 14,14 dit qu'Abram poursuivit jusqu'à Dan. [exact] ; Michael Heiser, sur le site de Logos, soutient que ce n'est pas une erreur : un éditeur inconnu a mis à jour Genèse 14,14 après le changement de nom. [exact]
+- **Motif de Claude :** Deux versets ont une autre lecture possible, mais le récit de la mort de Moïse et le nom de Dan demandent une autre main. La réponse accorde que Moïse n'a pas tout écrit, ce qui est exactement la thèse.
+- **Motif de Codex :** Le récit de la mort de Moïse et la remarque sur sa tombe suffisent à mettre en cause l’attribution intégrale. Même l’hypothèse d’une simple fin ajoutée reconnaît qu’une autre main a écrit une partie du texte.
 - **Sources ajoutées :** S-3397, S-3398, S-3399, S-3400
 
 ## O-113 Yahvé était d'abord un dieu parmi d'autres, avec une épouse
@@ -448,7 +452,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-114, version 3 (lot R-22)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : ouvert). Il ne change pas.
 
 - **Résumé de la tentative :** Placer un saut de plusieurs siècles dans le chapitre 11 reste possible, mais le texte ne l'annonce pas. Il n'explique pas non plus pourquoi l'exactitude s'arrête à Antiochus.
 - **Élément neuf :** L'expression « temps de la fin » lue aux deux endroits, Daniel 11,35 et 11,40 : c'est l'appui de la meilleure réponse, et sa faiblesse.
@@ -458,6 +462,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Aucune erreur décisive contre la date tardive des visions. Mais dire que le texte n’annonce aucun saut est trop fort : Daniel 11.35 et 11.40 parlent du « temps de la fin ». (aucune erreur décisive trouvée, force : moyenne)
 - **Défense tentée :** Daniel 11 suit de près les rois grecs jusqu'à la persécution d'Antiochus IV. Puis il annonce, sans changer clairement de personnage, une dernière guerre et une mort qui n'ont pas eu lieu ainsi. C'est ce qu'on attend d'un auteur qui écrit pendant la crise. Les visions, et donc la forme finale du livre, datent très probablement des années 160 av. J.-C.
 - **Faits contrôlés :** Daniel 11,35 renvoie le « temps de la fin » à plus tard (« car il est encore pour le temps fixé ») ; 11,40 s'ouvre par « au temps de la fin » et le pronom « avec lui » reprend le roi des versets 36 à 39. [exact] ; L'étude retient pour 4Q114 la plage 230-160 av. J.-C. (45,9 %) et écarte pour des raisons paléographiques une plage plus ancienne, 355-285 (49,5 %), un peu plus probable au radiocarbone ; elle précise que la plage retenue n'est pas la plage calibrée complète. [exact] ; « Temps de la fin » (ʿet qets) figure déjà au verset 35, et le verset 36 continue par « le roi » (ha-melekh) sans le présenter. [exact] ; Le commentaire rapporte le « temps de la fin » du verset 35 à la fin des persécutions d'Antiochus, puis place un intervalle indéterminé entre les versets 35 et 36 et comprend le « temps de la fin » du verset 40 comme futur. [exact]
+- **Motif de Claude :** Les détails sont exacts jusqu'à Antiochus, puis cessent de l'être, et la réponse reconnaît ne pas expliquer cet arrêt. Le saut vers un ennemi lointain reste possible, mais le texte ne l'annonce pas.
+- **Motif de Codex :** La mention du « temps de la fin » et la résurrection annoncée ensuite permettent de lire la suite comme une vision lointaine. La continuité du récit et la fin des détails exacts sous Antiochus favorisent une rédaction pendant la crise.
 - **Sources ajoutées :** S-3401, S-3402, S-3403, S-3404
 
 ## O-115 La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée

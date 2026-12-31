@@ -20,7 +20,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-128 | Aucun historien de son temps ne parle de Jésus | Affaibli |
 | O-129 | Le passage de Josèphe sur Jésus serait un faux | Affaibli |
 | O-130 | Matthieu détourne les prophéties de leur sens | Tient (version 3) |
-| O-131 | Les Évangiles sont anonymes et tardifs | Tient (version 2) |
+| O-131 | Les Évangiles sont anonymes et tardifs | Tient (version 3) |
 | O-132 | Les récits de la résurrection se contredisent | Ouvert (version 3) |
 | O-133 | Judas meurt de deux façons différentes | Affaibli |
 | O-134 | Les deux généalogies de Jésus ne concordent pas | Tient (version 2) |
@@ -37,7 +37,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-145 | Tombeau vide et apparitions : vol, erreur ou visions de deuil | Tient (version 3) |
 | O-146 | Aucun témoignage ne suffit pour croire un miracle | Affaibli |
 | O-147 | D’autres faiseurs de miracles antiques : Apollonios, Vespasien | Affaibli |
-| O-148 | Le martyre des apôtres est mal attesté | Tient (version 2) |
+| O-148 | Le martyre des apôtres est mal attesté | Tient (version 3) |
 | O-149 | La Trinité n’est pas dans la Bible | Affaibli (version 2) |
 | O-150 | Punir un innocent à la place des coupables est injuste | Ouvert (version 3) |
 
@@ -194,7 +194,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-131, version 3 (lot R-22)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** « Anonymes » est trop rapide, mais « quatre témoins identifiés » l'est aussi, même chez le meilleur défenseur des témoins.
 - **Élément neuf :** La phrase de Jean 21,24, qui attribue le livre à un disciple témoin ; l'article de Simon Gathercole sur les titres ; et l'avis de Richard Bauckham, pour qui l'apôtre Matthieu n'a pas écrit l'Évangile de Matthieu.
@@ -204,6 +204,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Le mot « anonymes » dit plus que sa preuve : un auteur absent du récit ne fait pas un livre sans nom. Et l’argument omet que Jean 21.24 attribue l’écrit à un disciple témoin. La cible, quatre témoins directs sûrement identifiés, reste touchée. (type : logique, force : moyenne)
 - **Défense tentée :** Aucun Évangile ne nomme son auteur dans son récit. La tradition ne présente ni Marc ni Luc comme des témoins, et Luc se range parmi ceux qui ont reçu ce que des témoins ont transmis. On ne peut donc pas présenter les quatre Évangiles comme les récits de témoins directs, sûrement identifiés.
 - **Faits contrôlés :** Jean 21,24 : « C'est ce disciple qui témoigne de ces choses et les a écrites, et nous savons que son témoignage est vrai. » Le verset ne le nomme pas (le contexte renvoie au disciple aimé, v. 20). [exact] ; Bauckham, p. 112, cité par le recenseur : l'auteur du premier Évangile voulait associer son livre à l'apôtre Matthieu mais n'était pas lui-même cet apôtre. Le recenseur conteste cette thèse. [exact] ; Luc 1,2 : les récits sont tels que « nous les ont transmis » ceux qui furent dès le début témoins oculaires et serviteurs de la parole. [exact]
+- **Motif de Claude :** La finale de Jean et l'accord des titres sont de vrais indices, mais ils ne donnent pas quatre témoins directs sûrement identifiés. Marc et Luc ne sont pas présentés ainsi, et Bauckham lui-même n'attribue pas Matthieu à l'apôtre.
+- **Motif de Codex :** Les titres et la fin de Jean donnent des indices sur les auteurs, mais ne permettent pas d’identifier quatre témoins directs. Luc se place lui-même parmi ceux qui ont reçu le récit des témoins.
 - **Sources ajoutées :** S-3406, S-3407, S-3408
 
 ## O-132 Les récits de la résurrection se contredisent
@@ -658,7 +660,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-148, version 3 (lot R-22)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Quelques témoins importants ont accepté le danger. « Presque tous les Douze sont morts martyrs » reste impossible à prouver, même pour le meilleur défenseur.
 - **Élément neuf :** Un témoin du IIe siècle, Héracléon, cité par Clément d'Alexandrie : tous les sauvés n'ont pas confessé leur foi devant les autorités, et il nomme des apôtres. En face, la scène des Actes où Pierre et Jean pouvaient se taire.
@@ -668,6 +670,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Aucune erreur décisive contre la formule courante sur les Douze. La meilleure réponse, celle de McDowell, change de thèse : la volonté de souffrir, non le nombre de morts. (aucune erreur décisive trouvée, force : faible)
 - **Défense tentée :** La formule « presque tous les Douze sont morts martyrs pour ce qu'ils avaient vu » dépasse les sources. Sean McDowell, qui défend la résurrection, ne donne la plus haute probabilité qu'à quatre martyres, dont deux seulement parmi les Douze. Et un auteur chrétien du IIe siècle, Héracléon, cite déjà des apôtres qui n'eurent pas à confesser leur foi devant les autorités.
 - **Faits contrôlés :** Actes 4,18-21 : Pierre et Jean, sommés de ne plus parler au nom de Jésus, répondent qu'ils ne peuvent pas taire ce qu'ils ont vu et entendu ; on les menace encore puis on les relâche. [exact] ; Sean McDowell écrit que l'argument ne repose pas sur la preuve que tous les apôtres sont morts martyrs (ce qui est impossible à établir) mais sur leur volonté de souffrir et de mourir. [exact] ; Selon le résumé de Wace, Héracléon dit que beaucoup n'ont jamais eu à faire la confession orale devant les magistrats, par exemple Matthieu, Philippe, Thomas et Lévi. Le grec confirme : « tous ceux qui sont sauvés n'ont pas fait la confession par la voix avant de partir ». [exact] ; La traduction polonaise lit bien « tous les sauvés n'ont pas fait la confession par la voix avant leur mort » (Matthieu, Philippe, Thomas, Lévi et beaucoup d'autres). C'est ce que dit le grec (οὐ γὰρ πάντες οἱ σῳζόμενοι ὡμολόγησαν) ; la traduction anglaise ANF reproduite en ligne (« all the saved have confessed ») a perdu la négation. [exact]
+- **Motif de Claude :** La réponse remplace la mort des Douze par leur acceptation du danger, ce qui est une autre affirmation. Elle reconnaît que la formule courante sur leur martyre ne peut pas être prouvée.
+- **Motif de Codex :** Les menaces contre Pierre et Jean donnent du poids à leur sincérité. Même en écartant la confusion entre les deux Jacques, les sources citées ne permettent pas d’affirmer que presque tous les Douze sont morts pour leur témoignage.
 - **Sources ajoutées :** S-3411, S-309, S-3412, S-3413
 
 ## O-149 La Trinité n’est pas dans la Bible

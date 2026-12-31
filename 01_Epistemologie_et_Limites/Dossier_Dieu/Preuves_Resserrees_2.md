@@ -16,10 +16,10 @@ tags: [recherche, dieu, dossier, pour]
 | Réf. | Argument | Verdict |
 | :--- | :--- | :--- |
 | P-180 | La preuve de Gödel, corrigée par Scott, ne contient pas de faute de raisonnement : il faut discuter ses axiomes | Tient |
-| P-181 | Dire que la conscience nous vient de nos parents ne montre pas qu’elle nous trompe | Tient |
-| P-182 | Dire que le cerveau se partage le travail n’explique pas encore pourquoi tout est vécu ensemble | Tient |
+| P-181 | Dire que la conscience nous vient de nos parents ne montre pas qu’elle nous trompe | Tient (version 2) |
+| P-182 | Dire que le cerveau se partage le travail n’explique pas encore pourquoi tout est vécu ensemble | Tient (version 2) |
 | P-183 | Osée et Amos parlent de la sortie d’Égypte sans nommer Babylone : c’est un indice contre une invention de l’exil | Affaibli |
-| P-184 | Un karma juste n’est pas une loi comme la gravité : il lui faut une règle morale ou un juge | Tient |
+| P-184 | Un karma juste n’est pas une loi comme la gravité : il lui faut une règle morale ou un juge | Tient (version 2) |
 
 ## P-180 La preuve de Gödel, corrigée par Scott, ne contient pas de faute de raisonnement : il faut discuter ses axiomes
 
@@ -36,7 +36,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-181 Dire que la conscience nous vient de nos parents ne montre pas qu’elle nous trompe
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Le raisonnement : « la conscience vient de l’éducation, donc elle ne nous apprend rien de vrai ». L’argument ne dit pas que la conscience est la voix de Dieu
 - **L'argument** (Forme resserrée, écrite pour ce dossier ; le philosophe Guy Kahane, 2011, expose la règle générale, sans parler de Dieu. Newman, 1870, répondait autrement : l’enfant reçoit ces idées trop spontanément pour qu’elles ne viennent que de l’éducation) : On entend souvent : « Ta conscience, c’est la voix de tes parents. » Freud a donné une forme savante à cette idée. L’explication peut être vraie. Mais que montre-t-elle ? Nos parents nous ont aussi appris à compter, et deux et deux font quand même quatre. Toute croyance a une cause : si avoir une cause suffisait à la rendre douteuse, il faudrait douter de tout, y compris de cette explication. Il faut un pas de plus : montrer que cette façon d’apprendre ne tient aucun compte du vrai. Tant qu’on ne l’a pas montré, l’origine de la conscience ne dit pas si elle a tort ou raison.
@@ -49,7 +49,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-181, version 2 (lot R-22)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'origine d'une certitude est une raison d'enquêter, pas une condamnation. Ce qui la fait douter, c'est un fait de plus : le désaccord entre les éducations.
 - **Élément neuf :** Le conseil du philosophe Roger Crisp (« est-ce un produit de mon éducation ? ») et la forme la plus forte de l'objection, chez Sharon Street.
@@ -59,11 +59,13 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** Aucune erreur décisive. Le spécialiste des arguments de ce genre, Guy Kahane, exige lui aussi une seconde prémisse : le processus ne suit pas le vrai. (aucune erreur décisive trouvée, force : faible)
 - **Défense tentée :** Savoir qu'une croyance morale vient de l'éducation ne dit pas encore si elle est fausse, ni même si elle est mal fondée. Il faut ajouter une prémisse : cette éducation nous aurait donné la même croyance, qu'elle soit vraie ou non. Sans elle, « ta conscience, c'est la voix de tes parents » ne conclut rien.
 - **Faits contrôlés :** Kahane donne le schéma : prémisse causale (la croyance que p s'explique par X) et prémisse épistémique (X est un processus qui ne suit pas le vrai), d'où : la croyance est injustifiée. [exact] ; Selon la SEP, à première vue, le seul fait que la sélection naturelle n'ait pas conçu nos facultés pour suivre les vérités morales n'est pas manifestement problématique (l'article expose ensuite pourquoi des sceptiques le contestent). [exact] ; Selon l'exposé de l'argument de Street, puisque pour le réaliste les vérités morales ne dépendent pas du succès reproductif, ce serait une pure coïncidence que nos croyances façonnées par l'évolution s'accordent avec elles, et rien ne permet de croire que cette coïncidence a eu lieu. [exact]
+- **Motif de Claude :** La réponse s'appuie sur le désaccord entre familles, donc sur un fait de plus que l'origine. Elle confirme que « cela vient des parents » ne suffit pas à montrer que la conscience se trompe.
+- **Motif de Codex :** Pour ébranler une certitude morale, la réponse ajoute que des familles différentes auraient pu transmettre des jugements opposés avec la même force. La seule origine familiale du jugement ne donne pas cette information.
 - **Sources ajoutées :** S-6003, S-2089
 
 ## P-182 Dire que le cerveau se partage le travail n’explique pas encore pourquoi tout est vécu ensemble
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L’idée qu’on a expliqué l’expérience consciente quand on a dit quelle zone du cerveau fait quoi. L’argument ne conclut ni à une âme ni à Dieu
 - **L'argument** (Forme resserrée de l’argument de William Hasker sur l’unité de la conscience ; image de William James, 1890) : Vous voyez cette page, vous entendez un bruit, vous sentez votre chaise. Le cerveau traite ces choses dans des zones différentes. On croit parfois avoir ainsi expliqué l’esprit : chaque partie fait sa part. Mais le partage explique la séparation, pas la réunion. William James donnait cette image : douze hommes reçoivent chacun un mot, et nulle part il n’y a conscience de la phrase entière. Or vous, vous vivez la scène entière d’un seul coup. Les chercheurs ont un nom pour cette question, le problème de la liaison, et aucun modèle complet n’y répond. Il manque donc quelque chose à l’explication par les parties, quoi que ce soit.
@@ -76,7 +78,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-182, version 2 (lot R-22)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** La science avance sur la première question. La seconde reste discutée, et la liste des tâches du cerveau n'y répond pas.
 - **Élément neuf :** Deux questions séparées : comment le cerveau rassemble les informations, et pourquoi on les vit ensemble (Tim Bayne et David Chalmers). William James répondait lui-même par une expérience sans parties.
@@ -86,6 +88,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** L’argument confond deux questions : le « problème de la liaison », qui porte sur le mécanisme réunissant des traits, et l’unité vécue de toute la scène. L’absence de modèle complet pour la première ne prouve rien, à elle seule, sur la seconde. (type : fait, force : moyenne)
 - **Défense tentée :** Dire quelle zone du cerveau traite la couleur, le son ou le toucher explique un partage. Cela n'explique pas pourquoi une seule personne vit tout cela ensemble. Même en ajoutant un réseau qui met les informations en commun, il reste à dire pourquoi cette mise en commun est vécue comme une seule scène. La liste des tâches ne suffit donc pas.
 - **Faits contrôlés :** Christopher Hill (2018) distingue unité introspective, représentationnelle, de liaison, d'accès et attentionnelle, liées par ressemblance et non par une nature commune. [exact] ; Selon la SEP, James (1890) soutenait qu'une conscience unifiée consiste en une seule expérience, sans expériences qui en seraient les parties. [exact] ; Bayne et Chalmers : deux états sont unifiés pour l'accès quand le sujet accède conjointement à leurs contenus, phénoménalement quand ils sont vécus conjointement. [exact] ; Ils distinguent un problème de liaison neurophysiologique ou cognitif (unité d'accès) et un second : expliquer comment nous percevons des informations séparées comme liées dans un même objet. [exact]
+- **Motif de Claude :** La réponse sépare deux problèmes et propose une expérience unique, mais c'est déjà ajouter une thèse à la carte des zones. Contre l'idée que cette carte suffit, l'argument reste intact.
+- **Motif de Codex :** Même si la scène est vécue d’emblée comme un tout, la liste des tâches de chaque zone ne dit pas pourquoi elle forme une seule expérience. La réponse reconnaît cette limite.
 - **Sources ajoutées :** S-6020, S-3405
 
 ## P-183 Osée et Amos parlent de la sortie d’Égypte sans nommer Babylone : c’est un indice contre une invention de l’exil
@@ -103,7 +107,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-184 Un karma juste n’est pas une loi comme la gravité : il lui faut une règle morale ou un juge
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L’idée répandue que le karma rendrait à chacun son dû par une loi sans contenu moral, comme la gravité. L’argument ne prouve ni le karma ni Dieu, car la règle morale de base suffit
 - **L'argument** (Forme resserrée de l’argument de Shankara ; Bruce Reichenbach, 1989, sur l’insuffisance des explications naturelles) : On dit souvent que le karma est une loi naturelle, comme la gravité, sans personne qui juge. Mais la gravité ne regarde pas les intentions : elle fait tomber le saint comme le voleur. Le karma, lui, doit distinguer un don sincère d’un don fait pour tromper, puis donner à chacun un sort qui convient, parfois dans une autre vie. Pour cela, il faut que « bon » et « mauvais » comptent dans la marche du monde. Ou bien c’est un fait de base, une règle morale inscrite dans la réalité. Ou bien quelqu’un connaît les actes et les juge. Dans les deux cas, on a plus qu’une loi physique. Celui qui croit à un karma juste ne peut donc pas s’en tenir à la comparaison avec la gravité.
@@ -116,7 +120,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-184, version 2 (lot R-22)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** On peut parler d'une loi sans juge. Mais cette loi parle du bien et du mal, ce qu'aucune loi physique ne fait.
 - **Élément neuf :** Le sens de « comme la gravité » chez les bouddhistes, selon Richard Hayes : sans juge et sans exception. Et un commentaire ancien qui range le karma parmi cinq régularités.
@@ -126,6 +130,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** La comparaison avec la gravité ne dit pas que le karma est sans contenu moral : ses défenseurs disent qu’il agit sans juge et sans exception, et que la morale fait partie de la nature. L’argument vise donc une thèse que ces auteurs ne soutiennent pas. (type : cible, force : forte)
 - **Défense tentée :** La gravité se décrit sans jamais dire « bien » ou « mal ». Un karma qui rend à chacun son dû ne le peut pas : sa loi relie la valeur d'un acte à ce qui arrive ensuite. On peut la dire impersonnelle et sans juge. Mais elle contient alors une règle morale de base, que la gravité n'a pas. La comparaison ne suffit donc pas.
 - **Faits contrôlés :** Hayes décrit la version courante : la dimension morale fait partie de l'univers naturel autant que la gravité et la thermodynamique. Il juge ensuite cette version la moins prometteuse. [exact] ; Lion's Roar compare le karma à la gravité, sans intelligence surnaturelle qui récompense ou punisse ; le karma positif ou sain mûrit en conséquences bénéfiques, celui marqué par la haine, la colère et l'ignorance en conséquences nuisibles (le texte ne dit pas « bonté »). [imprécis] ; Le commentaire du Dīgha (traduit par Jayarava) nomme cinq certitudes, distingue celle des actes (suites agréables à l'habileté, désagréables à la maladresse) de celle des saisons. [exact]
+- **Motif de Claude :** La réponse parle d'une loi sans juge et sans exception, mais y met une dimension morale naturelle : c'est ce que l'argument demande. La comparaison avec une loi sans contenu moral échoue donc bien.
+- **Motif de Codex :** Pour que chacun reçoive ce qu’il mérite, la règle doit tenir compte de la valeur des actes. La comparaison avec la gravité explique comment cette règle pourrait agir sans juge, mais laisse ce critère moral intact.
 - **Sources ajoutées :** S-3409, S-6010, S-3410
 
 ## Liens du coffre

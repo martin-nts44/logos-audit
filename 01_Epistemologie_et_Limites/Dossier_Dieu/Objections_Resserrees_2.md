@@ -16,7 +16,7 @@ tags: [recherche, dieu, dossier, contre]
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
 | O-311 | Les textes anciens de la Genèse ne permettent pas de dater la création à l’année près | Tient |
-| O-312 | Être engagé par un représentant ne rend pas coupable de ce qu’il a fait | Tient |
+| O-312 | Être engagé par un représentant ne rend pas coupable de ce qu’il a fait | Tient (version 2) |
 | O-313 | La raison que le texte donne pour frapper Amalek ne vaut pas pour ses nourrissons | Tient |
 | O-314 | La physique n’interdit pas à Dieu d’agir, mais aucune mesure d’énergie n’a montré qu’il le fait | Tient |
 | O-315 | Qui lit Matthieu seul se trompe sur ce que Marie de Magdala savait en quittant le tombeau, si Jean dit vrai | Tient |
@@ -36,7 +36,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-312 Être engagé par un représentant ne rend pas coupable de ce qu’il a fait
 
-**Verdict :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
 
 - **Vise :** L’explication par le représentant, dite « fédérale » : nous serions coupables du péché d’Adam parce qu’il nous représentait. Les Églises qui parlent seulement d’un état blessé ne sont pas visées
 - **L'objection** (Forme resserrée, écrite pour ce dossier, de l’objection à la culpabilité héritée ; Thomas Talbott et Philip Quinn critiquent la doctrine elle-même) : Pour expliquer que chacun naisse coupable du péché d’Adam, on dit qu’il était notre représentant. L’idée paraît familière : un chef signe un traité, et tout son peuple est lié, même les enfants à naître. Mais que transmet ce traité ? Une dette, une frontière, une guerre, donc des conséquences. Personne ne dit que le bébé a mal agi en signant. Si le chef a menti, c’est lui le menteur. Être lié par un acte et être coupable de cet acte sont deux choses. L’exemple du représentant montre la première. Il ne montre pas la seconde, qui était justement à expliquer.
@@ -49,7 +49,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-312, version 2 (lot R-22)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'objection dit maintenant de quoi elle parle : une faute, ou une peine. L'exemple du représentant ne montre ni l'une ni la justice de l'autre.
 - **Élément neuf :** Les deux sens du mot « coupable », séparés dès le début, et la position exacte de Charles Hodge : ce qui passe d'Adam à nous serait une dette envers la justice, pas un démérite.
@@ -60,6 +60,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** L’argument passe sans le dire d’un sens de « coupable » (avoir mal agi) à un autre (avoir à répondre devant Dieu) : il réfute le premier par l’exemple du traité, mais le second demande un argument de justice qu’il ne donne pas. (type : logique, force : moyenne)
 - **Défense tentée :** Le traité signé par un chef montre qu'un représentant peut engager les siens et leur faire porter des suites. Il ne montre pas qu'ils aient mal agi, ni qu'il soit juste de les punir comme s'ils avaient mal agi. Or c'est l'un ou l'autre que l'explication devait établir. L'exemple du représentant ne suffit donc pas à rendre chacun coupable du péché d'Adam.
 - **Faits contrôlés :** Madueme (note 47) rapporte que Hodge entendait par culpabilité imputée « l'obligation judiciaire de satisfaire la justice », dit qu'il avait tort, et affirme que l'imputation du péché d'Adam comprend la peine et la faute. [exact] ; Hodge : la culpabilité imputée n'est pas la criminalité ni le démérite moral, encore moins la souillure, mais l'obligation judiciaire de satisfaire la justice. [exact] ; Hodge : la culpabilité au sens de démérite ne s'ôte pas par la justification et ne se transfère pas ; seule l'obligation de satisfaire la justice peut être transférée. [exact]
+- **Motif de Claude :** La version de Hodge, une peine à porter sans faute personnelle, est déjà prévue par le second sens de « coupable ». L'exemple du traité montre des conséquences transmises, mais pas qu'une telle punition serait juste.
+- **Motif de Codex :** Un traité peut obliger des enfants à payer une dette laissée par un chef. Cet exemple ne montre ni qu’ils ont commis sa faute ni qu’ils méritent une peine pour elle.
 - **Sources ajoutées :** S-3394, S-3395
 
 ## O-313 La raison que le texte donne pour frapper Amalek ne vaut pas pour ses nourrissons

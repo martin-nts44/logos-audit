@@ -17,12 +17,12 @@ tags: [recherche, dieu, dossier, pour]
 | :--- | :--- | :--- |
 | P-192 | Des roues de chars égyptiens reposent au fond de la mer Rouge | Réfuté |
 | P-193 | Au Texas, des pas d’homme croisent ceux des dinosaures | Réfuté |
-| P-194 | Une lampe en allume une autre : on peut renaître sans qu’une âme voyage | Tient |
+| P-194 | Une lampe en allume une autre : on peut renaître sans qu’une âme voyage | Tient (version 2) |
 | P-195 | Des mains humaines ont ajouté à la Bible, comme le Coran l’en accuse | Affaibli |
-| P-196 | Une seule réalité divine se tient derrière les grandes religions (John Hick) | Juges en désaccord |
+| P-196 | Une seule réalité divine se tient derrière les grandes religions (John Hick) | Tient (version 2) |
 | P-197 | Un témoin fiable là où l’on peut vérifier mérite d’être cru au-delà (Nyaya) | Affaibli |
 | P-198 | On connaît Dieu avant toute preuve, par une disposition de naissance (Ibn Taymiyya) | Ouvert |
-| P-199 | La bonté des saints donne du crédit à la foi qui les porte (William James) | Juges en désaccord |
+| P-199 | La bonté des saints donne du crédit à la foi qui les porte (William James) | Tient (version 2) |
 
 ## P-192 Des roues de chars égyptiens reposent au fond de la mer Rouge
 
@@ -52,7 +52,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-194 Une lampe en allume une autre : on peut renaître sans qu’une âme voyage
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L’objection selon laquelle « pas de soi » et « renaissance » se contredisent ; l’argument ne prouve pas que la renaissance a lieu
 - **L'argument** (Nagasena dans les Questions de Milinda, texte bouddhique ancien ; Vasubandhu défend aussi une personne faite d’une suite de causes) : On objecte aux bouddhistes : si rien ne passe d’une vie à l’autre, personne ne renaît. Le moine Nagasena répond au roi Milinda par une image. J’allume une lampe à une autre lampe. La première flamme est-elle passée dans la seconde ? Non. Pourtant, la seconde ne brûlerait pas sans elle. De même, un élève apprend un vers de son maître, et le vers ne quitte pas le maître. Un lien de cause suffit donc à faire une suite, sans objet qui se déplace. La renaissance serait un lien de ce genre : la vie nouvelle dépend de l’ancienne, sans être portée par un soi permanent. Nier l’âme et admettre la renaissance n’est pas se contredire.
@@ -65,7 +65,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-194, version 2 (lot R-22)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** La lampe seule montre une influence, pas une renaissance. Une suite plus étroite, comme celle de l'enfant à l'adulte, n'est pas contradictoire ; elle reste à établir d'une vie à l'autre.
 - **Élément neuf :** L'objection du logicien hindou Udayana : le maître agit sur l'élève, et l'élève n'est pas le maître né de nouveau. En réponse, une autre image de Nagasena, le bébé et l'adulte.
@@ -75,6 +75,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** « Un lien de cause suffit donc à faire une suite » est trop fort, et l’exemple du maître et de l’élève le montre : le lien de cause est là, et pourtant l’élève n’est pas la suite du maître. La thèse étroite, pas de contradiction, résiste. (type : logique, force : forte)
 - **Défense tentée :** Renaître ne veut pas forcément dire qu'une chose passe d'un corps à l'autre. Si une vie prolonge une autre par une suite de causes, comme l'adulte prolonge l'enfant, on peut parler de renaissance sans âme permanente. Nier l'âme et admettre la renaissance ne se contredisent donc pas. Que cette suite existe entre deux vies reste à prouver.
 - **Faits contrôlés :** Selon l'essai d'Agnieszka Rostalska, pour Udayana, si perceptions et souvenirs n'appartenaient pas au même connaissant, un élève pourrait se souvenir de la connaissance du maître, ce qui est absurde. [exact] ; Nāgasena répond « ni le même ni un autre », puis prend l'exemple du bébé et de l'adulte (et ensuite de la lampe et du lait). [exact] ; Selon l'article de la SEP, pour Vasubandhu, je me souviens de mon passé parce que mes agrégats présents sont le résultat causal des agrégats passés dont je me rappelle les actes. [exact]
+- **Motif de Claude :** L'objection de l'élève demande de préciser le lien, ce que l'argument fait déjà en exigeant une suite étroite comme celle du bébé à l'adulte. La réponse accorde elle-même que la position n'est pas contradictoire.
+- **Motif de Codex :** On peut concevoir que chaque état de l’esprit garde la trace du précédent sans qu’une âme demeure identique. Les dix lampes posent la question de savoir quelle vie continue la première, sans faire apparaître de contradiction.
 - **Sources ajoutées :** S-3414, S-6055, S-6057
 
 ## P-195 Des mains humaines ont ajouté à la Bible, comme le Coran l’en accuse
@@ -92,7 +94,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-196 Une seule réalité divine se tient derrière les grandes religions (John Hick)
 
-**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** Le passage de « les religions se contredisent » à « elles n’ont aucun objet réel » ; l’argument ne défend aucune religion précise
 - **L'argument** (John Hick, « An Interpretation of Religion », 1989. Guru Nanak, fondateur du sikhisme, affirme un Dieu unique, mais créateur : ce n’est pas la même thèse) : Les grandes religions se contredisent, mais elles font une chose semblable : elles tournent des gens centrés sur eux-mêmes vers une réalité plus grande. Aucune ne semble y réussir nettement mieux que les autres. Pour John Hick, l’explication la plus simple n’est pas qu’une seule voit juste. Une même Réalité ultime est perçue à travers des cultures différentes, comme une chose vue par des yeux différents. Les images de Dieu varient, la source est une. Les désaccords ne prouvent donc pas que toute expérience religieuse est une illusion. Le sikhisme avait dit autrement l’unité divine : un seul être, sans peur et sans haine.
@@ -105,7 +107,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-196, version 2 (lot R-22)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** Le désaccord des religions affaiblit leurs témoignages, sans montrer à lui seul qu'ils sont sans objet. La Réalité unique de Hick reste une simple possibilité.
 - **Élément neuf :** La remarque de Kelly James Clark : des causes sans dieu transforment aussi les vies. La thèse de Hick est présentée comme une explication possible, et non plus comme la plus simple.
@@ -115,6 +117,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** Le titre et la phrase « l’explication la plus simple » affirment la thèse de Hick, alors que la conclusion modeste (le désaccord seul ne prouve pas l’illusion) n’en a pas besoin et ne la soutient pas. (type : logique, force : forte)
 - **Défense tentée :** Des descriptions qui se contredisent ne peuvent pas être toutes exactes, mais elles peuvent viser une même réalité mal décrite. Hick donne un modèle de ce cas : une Réalité, perçue à travers des cultures différentes. Il suffit que ce modèle soit possible pour que le passage de « les religions se contredisent » à « elles n'ont aucun objet » ne soit pas valable à lui seul.
 - **Faits contrôlés :** La SEP le présente comme une question et une apparence : des engagements non religieux transforment souvent, semble-t-il, les vies de façon assez semblable ; si c'est le cas, ne serait-il pas aussi plausible que la parité vienne d'un réaménagement intérieur (Clark 1997) ? [imprécis] ; Dans l'exposé de l'objection de la diversité : si deux témoins oculaires sont en désaccord sur les faits les plus élémentaires, ni l'un ni l'autre ne semble donner de bonne raison de croire quoi que ce soit sur les faits. [exact] ; L'argument principal de Hick est la réalité d'une parité de transformation ; la SEP signale qu'on débat de l'existence de cette parité, et demande en outre si un réaménagement intérieur ne l'expliquerait pas aussi bien. [exact]
+- **Motif de Claude :** L'hypothèse de Hick n'a pas besoin d'être prouvée : il suffit qu'elle soit possible pour montrer que le désaccord seul n'établit pas l'absence d'objet. La réponse affaiblit les témoignages, mais ne rétablit pas ce passage.
+- **Motif de Codex :** Deux témoins peuvent se tromper sur les traits d’une même chose réelle. Une explication psychologique du changement des croyants reste possible, mais le seul désaccord ne suffit toujours pas à conclure à l’illusion.
 - **Sources ajoutées :** S-6116, S-350
 
 ## P-197 Un témoin fiable là où l’on peut vérifier mérite d’être cru au-delà (Nyaya)
@@ -155,7 +159,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-199 La bonté des saints donne du crédit à la foi qui les porte (William James)
 
-**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** Le mépris de la foi comme erreur stérile ou nuisible ; l’argument donne un crédit, pas une démonstration
 - **L'argument** (William James, « The Varieties of Religious Experience », 1902, conférences 14 et 15. Il n’en tire pas une preuve que Dieu existe) : On reconnaît un arbre à ses fruits. Certains croyants montrent une bonté qui dépasse la prudence ordinaire : ils aiment leurs ennemis, vivent avec les plus pauvres, font confiance à des gens que tous croyaient perdus. William James y voit une force créatrice : traités comme dignes, des hommes endurcis le deviennent. Il propose de juger la vie religieuse par le bon sens humain. Si elle se recommande comme une forme de vie, les croyances qui l’inspirent en reçoivent un certain crédit. Une foi qui produit régulièrement une telle bonté mérite donc mieux que le mépris réservé à une simple erreur.
@@ -168,7 +172,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-199, version 2 (lot R-22)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** Le crédit accordé par James est pratique : cette foi peut aider à bien vivre. Il ne dit pas qu'elle est vraie, et les mauvais fruits comptent aussi.
 - **Élément neuf :** Les mots exacts de William James : le crédit est donné « dans cette mesure », et il se perd si les fruits sont mauvais. Il nomme aussi trois épreuves, dont une seule est concernée ici.
@@ -178,6 +182,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** L’argument laisse dans le flou « un certain crédit » et omet la fin de la phrase de James : l’épreuve peut aussi discréditer, et elle ne suit que des critères humains pratiques. (type : source, force : forte)
 - **Défense tentée :** Des vies d'une bonté hors du commun, que ceux qui les mènent rattachent à leur foi, montrent que cette foi peut porter un fruit réel. Dans cette mesure, et pas au-delà, elles la recommandent : elle passe l'une des épreuves qu'on peut raisonnablement lui faire passer, celle de l'aide morale. Il est donc injuste de la traiter comme une erreur stérile.
 - **Faits contrôlés :** Aux conférences 14 et 15, James juge la sainteté par des critères humains et dit que les croyances sont accréditées ou discréditées « sans référence à autre chose que des principes humains » ; mais il conclut que cela ne tranche pas la vérité, qu'il faut alors examiner (mystique, philosophie). Ses critères, en conférence 1, ne sont pas seulement pratiques. [imprécis] ; James : si la vie religieuse se recommande comme un idéal d'activité humaine, les croyances qui l'inspirent sont accréditées dans cette mesure ; sinon elles sont discréditées (la question de leur vérité reste ensuite ouverte). [exact] ; James : la luminosité immédiate, le caractère raisonnable en philosophie et l'aide morale sont les seuls critères disponibles. [exact]
+- **Motif de Claude :** L'argument dit lui-même que le crédit porte sur la valeur pour la vie, pas sur la vérité. La cruauté des fanatiques compte contre d'autres formes de foi, mais ne rend pas stérile celle qui porte de bons fruits.
+- **Motif de Codex :** Si une foi aide certains croyants à aimer leurs ennemis, elle a déjà porté un fruit. Les actes des fanatiques pèsent dans un bilan général sans effacer ce bien précis.
 - **Sources ajoutées :** S-6123
 
 ## Liens du coffre
