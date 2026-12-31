@@ -190,7 +190,9 @@ P-144 scribe pacioli|P-145 pacioli lievre|P-146 vague orrery|P-147 balance medec
 O-287 cartes cosmos|O-288 mai horizon|O-289 sughrat averroes|O-290 averroes danse_temps|O-291 mains aieul|O-292 voyageur moine|O-293 echecs cartes|O-294 theologien elephant
 P-156 orrery astronome|P-157 balance icare|P-158 shankara narcisse|P-159 balance gita|P-160 aieul vinaigre|P-161 sughrat icare|P-162 samaritain medecin|P-163 verite scribe
 O-299 philosophe balance|O-300 kakis vague|O-301 babel etoiles|O-302 jerome scribe|O-303 gita moine|O-304 sarajevo scribe|O-305 ani ecrivain|O-306 nicee theologien
-P-168 philosophe oeuf_dor|P-169 orrery cartes|P-170 aieul burnand|P-171 lievre sarajevo|P-172 shankara etoiles|P-173 gayumars anatomie|P-174 montee vanite|P-175 josue astronome`.trim().split(/[|\n]/).map((l) => { const [id, ...n] = l.split(' '); return [id, n.join(' ')]; }));
+P-168 philosophe oeuf_dor|P-169 orrery cartes|P-170 aieul burnand|P-171 lievre sarajevo|P-172 shankara etoiles|P-173 gayumars anatomie|P-174 montee vanite|P-175 josue astronome
+O-311 scribe gayumars|O-312 aieul echecs|O-313 mai samaritain|O-314 orrery icare|O-315 burnand jeremie
+P-180 echecs pacioli|P-181 aieul belz|P-182 menines anatomie|P-183 jeremie mer_rouge|P-184 balance gita`.trim().split(/[|\n]/).map((l) => { const [id, ...n] = l.split(' '); return [id, n.join(' ')]; }));
 
 /** Nombre stable tiré d'un identifiant : deux pages voisines ne montrent pas les mêmes tableaux. */
 const rang = (id: string) => [...id].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
