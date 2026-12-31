@@ -77,6 +77,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Plusieurs lignées ont acquis des outils, mais une seule est connue pour avoir développé la science. La réponse ne donne aucune loi qui garantirait ce résultat par une voie ou une autre.
 - **Sources ajoutées :** S-3311, S-3312, S-3313
 
+- **Rectificatif du 2026-12-31 (relecture de la version simple, contrôlé à la source) :** La phrase sur les 13 % peut tromper. Selon ce modèle, l'extinction de masse n'aurait eu lieu que si l'astéroïde tombait sur une zone riche en hydrocarbures, soit environ 13 % de la surface du globe. Il ne s'agit pas de la taille de la région touchée.
+
 ## O-230 La plupart des premiers Israélites ne sont pas venus d’Égypte
 
 **Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
