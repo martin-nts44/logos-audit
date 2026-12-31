@@ -238,3 +238,16 @@ Aucune ligne ne contient `sorryAx`. Les trois axiomes cités sont ceux de la log
 | `caillou_sans_effondrement` | `[PROUVÉ]` Dans ce modèle d'Anderson, un fait peut rester contingent | Qu'un tel monde est le nôtre |
 
 `[MÉTAPHYSIQUE]` Ces règles ne disent donc pas ce qu'est une perfection. La bonté, le savoir et la puissance doivent être ajoutés, puis défendus.
+
+## Un seul monde de mal inutile (`Mal_Possible.lean`)
+
+Écrit le 2026-12-31 pour T-19, pour l'argument de Guleserian (O-215). Aucun `axiom`, `sorry` ni `native_decide` ; `#print axioms` ne cite aucun axiome. Pas encore relu par CODEX.
+
+| Théorème | Ce qu'il montre | Ce qu'il ne montre pas |
+| :--- | :--- | :--- |
+| `mal_possible_exclut_dieu` | `[PROUVÉ]` Si un Dieu nécessaire et parfait ne laisse exister aucun mal inutile, un seul monde possible avec ce mal suffit pour que ce Dieu n'existe nulle part | Qu'un tel monde est vraiment possible |
+| `dieu_possible_exclut_mal` | `[PROUVÉ]` Le même raisonnement se retourne : un seul monde avec ce Dieu suffit pour que ce mal soit impossible partout | Que ce Dieu est vraiment possible |
+| `pas_les_deux`, `chacune_seule_est_coherente` | `[PROUVÉ]` Les deux possibilités s'excluent, et chacune, prise seule, est cohérente | Laquelle choisir : la logique ne tranche pas |
+| `sans_necessite_rien_ne_suit` | `[PROUVÉ]` Si Dieu n'est pas nécessaire, l'argument ne conclut rien | |
+
+`[MÉTAPHYSIQUE]` « Je peux le concevoir, donc c'est possible » ne peut pas servir pour les deux camps à la fois (O-215, P-002).

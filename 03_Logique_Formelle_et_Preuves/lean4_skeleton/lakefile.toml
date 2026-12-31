@@ -1,5 +1,5 @@
 name = "ontologique"
-defaultTargets = ["Ontologique", "Anderson", "Trinite_AFP", "Passe_Infini", "Miroir", "Caillou"]
+defaultTargets = ["Ontologique", "Anderson", "Trinite_AFP", "Passe_Infini", "Miroir", "Caillou", "Mal_Possible"]
 
 [[lean_lib]]
 name = "Ontologique"
@@ -19,3 +19,6 @@ name = "Miroir"
 
 [[lean_lib]]
 name = "Caillou"
+
+[[lean_lib]]
+name = "Mal_Possible"
