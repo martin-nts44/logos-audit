@@ -22,7 +22,7 @@ Règles : [[PROTOCOL]]. Statuts : `TODO | IN_PROGRESS | NEEDS_REVIEW | DONE | BL
 | T-16 | Test du miroir (D-006) | CLAUDE | NEEDS_REVIEW | 0/2 | Protocole, raisonnements et script commités avant toute mesure ; bonnes réponses prouvées en Lean ; 48 demandes à quatre modèles de deux fournisseurs ; résultat publié tel quel |
 | T-17 | Peintures et mise en ligne | CLAUDE | NEEDS_REVIEW | 0/2 | Chaque grande page porte une peinture du domaine public créditée ; règle écrite pour les prochains agents ; site en ligne sur Vercel, lecture seule tant que la partie juridique n'est pas relue |
 | T-18 | Version simple, langues et tableaux au fil de la lecture | CLAUDE | NEEDS_REVIEW | 0/2 | Chaque page existe en version simple et dans 17 langues ; `npm run langues` et `npm test` échouent s'il manque un texte ; chaque fiche porte deux ou trois tableaux accordés à son sujet et à sa religion |
-| T-19 | Remplir et résoudre les arguments (session 2) | CLAUDE | IN_PROGRESS | 0/2 | Règles commitées avant la première attaque ; verdicts des 255 entrées inchangés par l’adaptation des scripts ; chaque second passage apporte un élément neuf ; autant d’entrées nouvelles pour que contre, à deux près ; tout jugé à l’aveugle par CLAUDE et CODEX ; rapport `DEV/Rapport_nuit_2.md` |
+| T-19 | Remplir et résoudre les arguments (session 2) | CLAUDE | NEEDS_REVIEW | 0/2 | Règles commitées avant la première attaque ; verdicts des 255 entrées inchangés par l’adaptation des scripts ; chaque second passage apporte un élément neuf ; autant d’entrées nouvelles pour que contre, à deux près ; tout jugé à l’aveugle par CLAUDE et CODEX ; rapport `DEV/Rapport_nuit_2.md` |
 
 ## Détails
 
