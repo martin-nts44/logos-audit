@@ -58,6 +58,8 @@ export const LOTS = {
   A22: { sens: 'pour', titre: 'Affirmations répandues pour Dieu, seconde série', fiche: 'Preuves_Repandues_2', ids: ['P', 108, 119], src: [5401, 5450] },
   A23: { sens: 'contre', titre: 'Objections d’autres traditions et d’autres époques', fiche: 'Objections_Autres_Traditions', ids: ['O', 251, 262], src: [5451, 5500] },
   A24: { sens: 'pour', titre: 'Arguments d’autres traditions et d’autres époques', fiche: 'Preuves_Autres_Traditions', ids: ['P', 120, 131], src: [5501, 5550] },
+  A25: { sens: 'contre', titre: 'Affirmations répandues contre Dieu, troisième série', fiche: 'Objections_Repandues_3', ids: ['O', 263, 274], src: [5551, 5600] },
+  A26: { sens: 'pour', titre: 'Affirmations répandues pour Dieu, troisième série', fiche: 'Preuves_Repandues_3', ids: ['P', 132, 143], src: [5601, 5650] },
 };
 
 const numero = id => Number(id.slice(2));
