@@ -112,5 +112,41 @@
   "date": "2026-12-31",
   "texte": "Le titre affiché dit « autant de foi ». C'est la conclusion de l'argument, et le sens du titre du livre de Geisler et Turek, qui parlent de « plus de foi ».",
   "signale_par": "relecture critique de Codex, erreur de rédaction"
+ },
+ {
+  "id": "P-085",
+  "date": "2026-12-31",
+  "texte": "« Le feu ne fume que si le bois est humide » est l'exemple ancien de Ratnakirti, pas une loi exacte. Du bois sec peut aussi fumer quand il brûle mal, faute de chaleur ou d'air. L'exemple garde son rôle : une condition cachée peut nous échapper.",
+  "signale_par": "relecture critique de Codex, exact"
+ },
+ {
+  "id": "O-241",
+  "date": "2026-12-31",
+  "texte": "Les analyses confirment que le papyrus est ancien. Elles ne disent pas quand on a écrit dessus. L'encre est au carbone, comme beaucoup d'encres antiques, et la spécialiste Ira Rabin juge que ces mesures ne permettent pas de dater l'écriture (New Testament Studies).",
+  "signale_par": "relecture critique de Codex, exact, contrôlé à la source"
+ },
+ {
+  "id": "P-117",
+  "date": "2026-12-31",
+  "texte": "« Droite et continue » est trop fort. L'Agence spatiale européenne décrit une chaîne de hauts-fonds et de bancs de sable, dont une partie seulement est hors de l'eau.",
+  "signale_par": "relecture critique de Codex, exact, contrôlé à la source"
+ },
+ {
+  "id": "O-267",
+  "date": "2026-12-31",
+  "texte": "« L'univers sort d'un point où aucune loi ne vaut » est la lecture de Quentin Smith. Pour l'encyclopédie de philosophie de Stanford (« Singularities and Black Holes »), le Big Bang n'est ni un lieu ni un instant : c'est une limite où la théorie cesse de décrire le monde. Dire que n'importe quoi peut en sortir est une hypothèse de plus.",
+  "signale_par": "relecture critique de Codex, exact, contrôlé à la source"
+ },
+ {
+  "id": "P-144",
+  "date": "2026-12-31",
+  "texte": "« Dans chacune de nos cellules » est inexact. Les globules rouges perdent leur noyau en mûrissant, et avec lui l'ADN du noyau. Il faut lire : dans nos cellules qui ont un noyau.",
+  "signale_par": "relecture critique de Codex, exact, contrôlé à la source"
+ },
+ {
+  "id": "O-278",
+  "date": "2026-12-31",
+  "texte": "Fausser la balance n'est pas interdit dans les dix commandements, mais ailleurs dans la Bible (Lévitique 19, 35-36). Et les dix commandements parlent d'adultère, pas de fornication. Le rapprochement direct porte donc sur le meurtre et le vol.",
+  "signale_par": "relecture critique de Codex, exact, contrôlé à la source"
  }
 ]

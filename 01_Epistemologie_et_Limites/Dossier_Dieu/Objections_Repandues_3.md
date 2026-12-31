@@ -141,6 +141,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Même si la singularité est réelle, le fait que les lois connues cessent de la décrire ne montre pas que n’importe quoi puisse en sortir. L’objection porte si le premier état laisse réellement la vie au hasard alors que Dieu veut qu’il la garantisse.
 - **Sources :** S-5560, S-5561, S-5562
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, exact, contrôlé à la source) :** « L'univers sort d'un point où aucune loi ne vaut » est la lecture de Quentin Smith. Pour l'encyclopédie de philosophie de Stanford (« Singularities and Black Holes »), le Big Bang n'est ni un lieu ni un instant : c'est une limite où la théorie cesse de décrire le monde. Dire que n'importe quoi peut en sortir est une hypothèse de plus.
+
 ## O-268 La Mecque d’origine était Pétra : les premières mosquées le montrent
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)

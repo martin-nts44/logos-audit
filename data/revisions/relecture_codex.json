@@ -27,7 +27,7 @@
   "probleme": "Même du bois sec peut fumer si la combustion est incomplète. Le texte présente un exemple ancien comme une loi physique.",
   "propose": "Dans l’exemple ancien, l’humidité du bois est censée expliquer pourquoi certains feux fument.",
   "certitude": "forte",
-  "suite": "a_reprendre"
+  "suite": "rectificatif"
  },
  {
   "id": "O-212",
@@ -37,7 +37,8 @@
   "probleme": "C’est notamment la position du Nyaya. Des courants théistes du Vedanta, comme celui de Ramanuja, font de Dieu la cause matérielle du monde et ne partent pas de ces atomes indépendants.",
   "propose": "Dans l’école Nyaya, Dieu ordonne des atomes éternels et les âmes sont elles aussi éternelles.",
   "certitude": "moyenne",
-  "suite": "a_reprendre"
+  "suite": "ecartee",
+  "raison": "La source S-5112 (Hayes, 1991) dit bien que la plupart des théistes indiens admettent des atomes et des âmes éternels. Le Vedanta de Ramanuja est une exception réelle, que le mot « la plupart » laisse ouverte."
  },
  {
   "id": "O-227",
@@ -187,7 +188,7 @@
   "probleme": "La datation au carbone 14 porte sur le papyrus. L’analyse a identifié une encre au carbone compatible avec des encres anciennes, sans permettre de dater son application.",
   "propose": "Le papyrus est ancien. L’analyse de l’encre ne permet pas de dire quand le texte a été écrit.",
   "certitude": "forte",
-  "suite": "a_reprendre"
+  "suite": "rectificatif"
  },
  {
   "id": "P-117",
@@ -197,7 +198,7 @@
   "probleme": "Les images montrent une chaîne de bancs et d’îlots séparés par des passes. La continuité de la crête sous la mer est une autre observation.",
   "propose": "cet alignement de hauts-fonds et d’îlots",
   "certitude": "forte",
-  "suite": "a_reprendre"
+  "suite": "rectificatif"
  },
  {
   "id": "O-267",
@@ -207,7 +208,7 @@
   "probleme": "La relativité générale classique atteint une limite où elle ne décrit plus l’évolution. Elle ne prédit ni un point physique d’où sort l’univers entier ni la possibilité que tout en sorte.",
   "propose": "Présenter l’absence de toute loi comme une hypothèse philosophique supplémentaire.",
   "certitude": "forte",
-  "suite": "a_reprendre"
+  "suite": "rectificatif"
  },
  {
   "id": "P-144",
@@ -217,7 +218,7 @@
   "probleme": "Les globules rouges humains matures n’ont plus d’ADN. Même si l’on acceptait le décodage proposé, il ne pourrait pas s’appliquer à chaque cellule.",
   "propose": "Dans nos cellules qui contiennent de l’ADN",
   "certitude": "forte",
-  "suite": "a_reprendre"
+  "suite": "rectificatif"
  },
  {
   "id": "O-278",
@@ -227,7 +228,7 @@
   "probleme": "L’interdiction de fausser la balance ne figure pas dans les dix commandements. On la trouve ailleurs dans la Torah, par exemple en Lévitique 19,35-36.",
   "propose": "Limiter le rapprochement avec le Décalogue au meurtre, au vol et à l’adultère, en distinguant ce dernier de la fornication.",
   "certitude": "forte",
-  "suite": "a_reprendre"
+  "suite": "rectificatif"
  },
  {
   "id": "P-147",

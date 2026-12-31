@@ -46,13 +46,13 @@ Travail dans la branche locale `nuit-arguments-2`, copie `D:\logos-audit-nuit-2`
 ## Faits faux trouvés dans nos propres textes
 
 - **Anciens :** la peine de l'homme au bois existait déjà dans l'Exode (O-122) ; Calvin était un mauvais exemple de la faute héritée (O-022) ; les scribes de Marc 2 ne crient pas (P-056) ; le calcul génétique ne touchait pas un couple à l'ADN très varié (O-097).
-- **De cette nuit, vus après le jugement :** 19 rectificatifs, affichés à côté du texte jugé, qui reste tel quel. Le plus important : nous disions que le pape Honorius n'avait pas tranché, alors qu'il a aussi écrit « une seule volonté » (O-306).
+- **De cette nuit, vus après le jugement :** 25 rectificatifs, affichés à côté du texte jugé, qui reste tel quel. Le plus important : nous disions que le pape Honorius n'avait pas tranché, alors qu'il a aussi écrit « une seule volonté » (O-306).
 
 ## Fragile, raté ou pas fait
 
 - **Tous les textes viennent de Claude**, qui est aussi l'un des deux juges. Seul l'avis de Codex est indépendant. Aucun spécialiste humain n'a relu.
 - **R-13 est « fragile »** : Codex n'y redonne que 70 % de ses propres verdicts. R-18 et R-19 avaient les mêmes témoins par erreur.
-- **Relecture critique de Codex sur les 190 nouveaux :** 62 remarques, aucun « deux poids, deux mesures ». 17 ont mené à un rectificatif, **28 restent à reprendre** (`data/revisions/relecture_codex.json`), surtout des critiques ou des répliques qui visent un peu à côté.
+- **Relecture critique de Codex sur les 190 nouveaux :** 62 remarques, aucun « deux poids, deux mesures ». 23 ont mené à un rectificatif, une a été écartée car notre source dit bien ce que nous écrivons, **21 restent à reprendre** (`data/revisions/relecture_codex.json`), surtout des critiques ou des répliques qui visent un peu à côté.
 - **Déséquilibre réel :** les objections « tiennent » plus souvent (68 contre 17). Elles visent souvent une affirmation précise, plus facile à défendre. Beaucoup d'affirmations répandues « pour » sont fausses, mais nous les avons aussi choisies pour les vérifier.
 - Beaucoup d'articles sont lus en résumé, quelques livres par un compte rendu. C'est noté source par source.
 - Quotas épuisés : Claude de 1h52 à 2h20, Codex jusqu'à 3h02. Un vérificateur a fait un appel gratuit à Firecrawl, service exclu ; rien n'a été payé ni utilisé.
@@ -72,5 +72,5 @@ Travail dans la branche locale `nuit-arguments-2`, copie `D:\logos-audit-nuit-2`
 
 1. La branche `nuit-arguments-2` est-elle fusionnée dans `main` et envoyée, ce qui met le site à jour ? Oui ou non.
 2. Les 17 titres jugés trop forts sont-ils mis entre guillemets, ou précédés de « On dit que » ? Oui ou non.
-3. Les 28 remarques de Codex sont-elles reprises dans une prochaine session, avec un nouveau jugement ? Oui ou non.
+3. Les 21 remarques de Codex sont-elles reprises dans une prochaine session, avec un nouveau jugement ? Oui ou non.
 4. Le syriaque est-il complété, malgré son coût et sans relecteur ? Oui ou non.

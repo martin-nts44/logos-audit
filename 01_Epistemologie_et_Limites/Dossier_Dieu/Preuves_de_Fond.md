@@ -62,6 +62,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** Pots et étoffes ont en commun d’être des objets fabriqués. Pour étendre la règle aux montagnes, il faudrait montrer que le simple assemblage de parties exige lui aussi un savoir-faire.
 - **Sources :** S-5154, S-5155, S-5156
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, exact) :** « Le feu ne fume que si le bois est humide » est l'exemple ancien de Ratnakirti, pas une loi exacte. Du bois sec peut aussi fumer quand il brûle mal, faute de chaleur ou d'air. L'exemple garde son rôle : une condition cachée peut nous échapper.
+
 ## P-086 Pourquoi ce moment et cette taille du monde ? Quelqu’un a dû choisir (al-Ghazali)
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)

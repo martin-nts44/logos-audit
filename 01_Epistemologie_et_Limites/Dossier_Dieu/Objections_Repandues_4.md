@@ -78,6 +78,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Les déclarations égyptiennes attestent que plusieurs interdits étaient déjà connus. Ces règles très répandues ne permettent ni de retrouver un emprunt précis ni d’exclure que la révélation les rappelle.
 - **Sources :** S-5659, S-5660, S-5661
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, exact, contrôlé à la source) :** Fausser la balance n'est pas interdit dans les dix commandements, mais ailleurs dans la Bible (Lévitique 19, 35-36). Et les dix commandements parlent d'adultère, pas de fornication. Le rapprochement direct porte donc sur le meurtre et le vol.
+
 ## O-279 Pâques est la fête d’une déesse païenne, Ishtar ou Eostre
 
 **Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)

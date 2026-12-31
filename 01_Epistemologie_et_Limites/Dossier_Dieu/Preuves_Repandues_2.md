@@ -188,6 +188,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** La forme visible sur les images est compatible avec une crête qui prolonge les côtes. L’alignement ne permet donc de conclure ni à des travaux ni à l’identité de leurs auteurs.
 - **Sources :** S-5415, S-5416, S-5423
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, exact, contrôlé à la source) :** « Droite et continue » est trop fort. L'Agence spatiale européenne décrit une chaîne de hauts-fonds et de bancs de sable, dont une partie seulement est hors de l'eau.
+
 ## Liens du coffre
 - [[00_INDEX]]
 - [[Dossier_Dieu_Bilan]]

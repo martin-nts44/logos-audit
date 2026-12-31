@@ -65,6 +65,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Les emprunts à une édition moderne de Thomas et les failles du dossier d’origine retirent au fragment sa valeur de témoignage ancien. L’âge du support ne date pas la phrase sur la femme de Jésus.
 - **Sources :** S-5356, S-5357
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, exact, contrôlé à la source) :** Les analyses confirment que le papyrus est ancien. Elles ne disent pas quand on a écrit dessus. L'encre est au carbone, comme beaucoup d'encres antiques, et la spécialiste Ira Rabin juge que ces mesures ne permettent pas de dater l'écriture (New Testament Studies).
+
 ## O-242 Un miracle ne prouve pas une doctrine : la Bible elle-même le dit
 
 **Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)

@@ -39,6 +39,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** Le choix des éléments et de leur ordre vient du lecteur. Même avec ce choix, la quatrième lettre obtenue diffère de celle du nom cherché, et lui donner un sens après coup ne corrige pas l’écart.
 - **Sources :** S-5701, S-5722
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, exact, contrôlé à la source) :** « Dans chacune de nos cellules » est inexact. Les globules rouges perdent leur noyau en mûrissant, et avec lui l'ADN du noyau. Il faut lire : dans nos cellules qui ont un noyau.
+
 ## P-145 Le nombre d’or est la signature du Créateur
 
 **Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)

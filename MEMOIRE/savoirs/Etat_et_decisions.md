@@ -51,7 +51,7 @@ date: 2026-12-31
 - Après les jugements, 12 textes ont été corrigés sans repasser devant les juges. La liste est dans le [bilan](../../01_Epistemologie_et_Limites/Dossier_Dieu/Dossier_Dieu_Bilan.md).
 - Plusieurs noms et dates du champ « qui le défend » viennent de la mémoire des modèles.
 - Le christianisme occupe encore la plus grande place. T-19 ajoute des arguments musulmans, juifs, hindous, bouddhistes, chinois, zoroastriens, sikhs et africains.
-- 28 remarques de la relecture critique de Codex restent à reprendre et 17 titres sont à décider (`data/revisions/relecture_codex.json`).
+- 21 remarques de la relecture critique de Codex restent à reprendre et 17 titres sont à décider (`data/revisions/relecture_codex.json`).
 - Le syriaque du site n'a pas suivi T-19 : ses fiches nouvelles ou révisées s'affichent en français. Le protestantisme n'est représenté par aucune vidéo.
 - Le tri de T-10 dépend des lecteurs : 85 % d'accord entre deux Claude, 76 % entre Claude et Codex (kappa 0,46). Claude a arbitré.
 - Les traductions de T-11 n'ont été relues par aucun spécialiste. Les deux modèles ont pu réciter des versions connues : le test D-008 le mesurerait.
