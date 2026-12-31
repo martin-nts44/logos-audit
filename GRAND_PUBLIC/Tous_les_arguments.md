@@ -1,6 +1,6 @@
 # Tous les arguments, sur une page
 
-437 arguments, une ligne chacun, dont 8 pas encore jugés. Cliquez sur un titre pour lire l'argument, la réponse, la réplique, l'avis des deux juges et les sources.
+445 arguments, une ligne chacun, dont 16 pas encore jugés. Cliquez sur un titre pour lire l'argument, la réponse, la réplique, l'avis des deux juges et les sources.
 
 **Réfuté** : une erreur démontrable. **Affaibli** : ne prouve pas tout ce qu'il annonce. **Ouvert** : chaque camp peut raisonnablement garder sa position. **Tient** : pas de bonne réponse connue, contre la cible précise de l'argument.
 
@@ -604,6 +604,19 @@ Page écrite automatiquement. Pour comprendre la méthode : [Comprendre le proje
 | P-182 | [Dire que le cerveau se partage le travail n’explique pas encore pourquoi tout est vécu ensemble](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Resserrees_2.md#p-182-dire-que-le-cerveau-se-partage-le-travail-nexplique-pas-encore-pourquoi-tout-est-vécu-ensemble) | L’idée qu’on a expliqué l’expérience consciente quand on a dit quelle zone du cerveau fait quoi. L’argument ne conclut ni à une âme ni à Dieu | Tient |
 | P-183 | [Osée et Amos parlent de la sortie d’Égypte sans nommer Babylone : c’est un indice contre une invention de l’exil](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Resserrees_2.md#p-183-osée-et-amos-parlent-de-la-sortie-dégypte-sans-nommer-babylone--cest-un-indice-contre-une-invention-de-lexil) | L’idée que les traditions de l’Exode sont une invention de l’exil ou d’après l’exil. L’argument ne dit pas que la sortie d’Égypte a eu lieu | Affaibli |
 | P-184 | [Un karma juste n’est pas une loi comme la gravité : il lui faut une règle morale ou un juge](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Resserrees_2.md#p-184-un-karma-juste-nest-pas-une-loi-comme-la-gravité--il-lui-faut-une-règle-morale-ou-un-juge) | L’idée répandue que le karma rendrait à chacun son dû par une loi sans contenu moral, comme la gravité. L’argument ne prouve ni le karma ni Dieu, car la règle morale de base suffit | Tient |
+
+## Contre Dieu : Dernière série de la nuit, contre Dieu ou contre une doctrine
+
+| Réf. | Argument | Ce qu'il vise | Verdict |
+| :--- | :--- | :--- | :--- |
+| O-323 | [Le Coran confirme la Torah et l’Évangile, puis il les contredit](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Derniere_Serie.md#o-323-le-coran-confirme-la-torah-et-lévangile-puis-il-les-contredit) | L’idée que le Coran est sans erreur, jointe à celle que les Évangiles lus au VIIe siècle étaient déjà faux sur la croix ; ni l’existence de Dieu, ni toute lecture musulmane de la Bible | Pas encore jugé |
+| O-324 | [Sans un soi qui dure, personne ne renaît et le karma est injuste](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Derniere_Serie.md#o-324-sans-un-soi-qui-dure-personne-ne-renaît-et-le-karma-est-injuste) | L’union de deux enseignements bouddhiques : l’absence de soi permanent, et la justice du karma d’une vie à l’autre | Pas encore jugé |
+| O-325 | [Des textes sacrés de l’Inde décrivent un monde plat autour d’une montagne qui n’existe pas](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Derniere_Serie.md#o-325-des-textes-sacrés-de-linde-décrivent-un-monde-plat-autour-dune-montagne-qui-nexiste-pas) | La cosmologie du mont Meru prise au sens propre, et l’autorité de ces textes sur la forme du monde ; ni leur enseignement moral, ni l’existence de Dieu | Pas encore jugé |
+| O-326 | [Un fait du passé, toujours incertain, ne peut pas fonder une foi absolue](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Derniere_Serie.md#o-326-un-fait-du-passé-toujours-incertain-ne-peut-pas-fonder-une-foi-absolue) | La prétention de tirer une certitude religieuse sans réserve de seuls témoignages historiques ; ni la réalité des faits racontés, ni une foi qui accepte de rester sans preuve complète | Pas encore jugé |
+| O-327 | [L’Évangile de Marc est bâti sur l’Iliade et l’Odyssée](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Derniere_Serie.md#o-327-lévangile-de-marc-est-bâti-sur-liliade-et-lodyssée) | La valeur historique des récits de Marc, en tant qu’ils seraient composés à partir d’Homère ; ni l’existence de Jésus, ni les autres sources des Évangiles | Pas encore jugé |
+| O-328 | [Jésus a étudié en Inde pendant ses années inconnues](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Derniere_Serie.md#o-328-jésus-a-étudié-en-inde-pendant-ses-années-inconnues) | L’affirmation qu’un manuscrit ancien raconte les études de Jésus en Inde, et la conclusion que son enseignement en vient ; pas la simple ressemblance entre certaines paroles | Pas encore jugé |
+| O-329 | [Dès l’Antiquité, Épicure a posé contre Dieu une question restée sans réponse](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Derniere_Serie.md#o-329-dès-lantiquité-épicure-a-posé-contre-dieu-une-question-restée-sans-réponse) | L’usage historique du trilemme : son attribution à Épicure, son sens de départ et l’idée qu’il est resté sans réponse ; pas la valeur du raisonnement lui-même | Pas encore jugé |
+| O-330 | [Une femme, la papesse Jeanne, a été pape au IXe siècle](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Derniere_Serie.md#o-330-une-femme-la-papesse-jeanne-a-été-pape-au-ixe-siècle) | L’existence d’une femme pape au IXe siècle, et l’argument qu’on en tire contre la succession des papes ; pas la question de savoir si des femmes peuvent être prêtres | Pas encore jugé |
 
 ## Pour Dieu : Dernière série de la nuit, pour Dieu
 
