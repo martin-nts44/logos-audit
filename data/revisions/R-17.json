@@ -1,0 +1,454 @@
+[
+ {
+  "id": "P-029",
+  "resume": "Le vieux calcul (une chance sur 10^104) est abandonné : il tirait une seule suite exacte. La défense vise l'étape d'avant le tri naturel ; l'attaque montre que cette étape commence à être explorée.",
+  "argument": "Pour évoluer, un vivant doit déjà se copier et fabriquer ses protéines d’après un code. Le tri naturel ne peut donc pas expliquer l’origine de ce premier système : il en dépend. Le biologiste Eugene Koonin, qui n’invoque aucun concepteur, estime qu’un tel système couplé n’a pratiquement aucune chance d’apparaître par hasard dans notre seul univers observable ; il compte sur une infinité d'univers. Or, quand nous remontons à la source d’instructions codées qui remplissent une fonction, nous trouvons un esprit. La meilleure explication de la première cellule est donc une intelligence (Stephen Meyer, Signature in the Cell, 2009, et sa réponse à Dennis Venema, 2011).",
+  "neuf": "Le calcul d'Eugene Koonin (2007), qui n'invoque aucun concepteur, remplace celui d'une protéine précise ; il vise le système de copie et de traduction entier. En face : des ARN trouvés au hasard qui copient de l'ARN (équipe Holliger, 2026).",
+  "reponse": "« Pratiquement aucune chance par hasard » ne vaut que pour un départ déjà complet, et Koonin dit lui-même que son modèle n'est pas réaliste. Les chercheurs cherchent un départ plus simple : une molécule capable de se copier, avant le code et les protéines. En 2001, Anthony Keefe et Jack Szostak ont trouvé des protéines utiles parmi des suites tirées au hasard. En 2026, l'équipe de Philipp Holliger a trouvé de même trois petits ARN capables de copier de l'ARN ; l'un d'eux, amélioré au laboratoire et nourri de briques toutes prêtes, a fait son double, puis une copie de lui-même, en deux étapes séparées et très lentes. Rien de cela n'est encore une cellule. Mais l'argument passe de « nous ne savons pas » à « c'est un esprit », et tous les esprits que nous connaissons sont eux-mêmes des vivants.",
+  "replique": "Dennis Venema objecte que mutations et tri créent de l’information nouvelle. Meyer répond que cela vaut pour un vivant qui se copie déjà ; son argument porte sur l’étape d’avant. Des chercheurs proposent un départ plus simple, un ARN capable de se copier. C’est la meilleure réponse, mais le passage de cet ARN à un code qui fabrique des protéines reste, selon Koonin, un problème très difficile. Lui-même fait appel à une infinité d’univers pour rendre le hasard suffisant. L’explication par un esprit s’appuie au moins sur un type de cause que nous voyons agir. Elle reste une comparaison entre hypothèses, et un chemin chimique démontré la renverserait.",
+  "attaque": "Le chiffre 10^104 est la chance de tirer une seule suite exacte ; ce n'est pas la chance d'obtenir une suite qui fait le travail, et l'argument passe de l'une à l'autre. (type : logique, force : forte)",
+  "defense": "Le premier système qui se copie et traduit un code ne peut pas venir du tri naturel, puisque ce tri le suppose. Par hasard seul, il est hors de portée dans un univers fini, selon le calcul simplifié d’un biologiste évolutionniste. La seule cause connue par expérience capable de produire des instructions codées est un esprit : c’est donc la meilleure explication (Meyer).",
+  "limite": "Le calcul de départ (une chance sur 10^104 pour une suite précise) doit être abandonné. Koonin dit que son modèle n’est pas réaliste et ne vise qu’un départ déjà complexe. La conclusion « une intelligence est la meilleure explication » n’est pas établie : l’ignorance du chemin chimique ne le rend pas impossible, et l’identification à Dieu demande un autre argument.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Trois petites suites d'ARN sans parenté, tirées de réserves de suites au hasard, copient de l'ARN ; après évolution au laboratoire, QT45 (45 nucléotides) réalise séparément les deux étapes de sa copie.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Au laboratoire de biologie moléculaire du MRC (Cambridge, équipe Holliger), trois petits ARN sans parenté tirés de suites au hasard ont montré une activité de copie ; après évolution, QT45 (45 nucléotides), à partir de triplets fournis et dans de la glace eutectique légèrement alcaline, synthétise son brin complémentaire et, dans une réaction séparée avec des substrats choisis, une copie de lui-même, avec environ 0,2 % de rendement en 72 jours : ce n'est pas un cycle d'autoréplication complet.",
+    "url": "https://mrclmb.ac.uk/news-events/articles/bridging-the-gap-from-chemistry-to-life-discovery-of-a-tiny-rna-that-can-copy-itself/"
+   },
+   {
+    "fait": "Dans un modèle simplifié et volontairement généreux, Koonin estime à moins de 10^-1018 la probabilité qu’un système couplé de copie et de traduction apparaisse par hasard dans un seul univers observable. Il ajoute que le modèle n’est pas réaliste.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Dans un calcul-jouet volontairement généreux, Koonin estime à moins de 10^-1018 la probabilité qu'un système couplé de copie et de traduction apparaisse par hasard dans un seul univers observable ; il en conclut que, dans un multivers infini, son apparition par hasard est au contraire inévitable.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1892545"
+   },
+   {
+    "fait": "Meyer précise que son livre porte sur l’information nécessaire à la première vie, et non sur l’évolution des vivants déjà existants.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Meyer précise que son livre porte sur l’information nécessaire à la première vie, et non sur l’évolution des vivants déjà existants.",
+    "url": "https://asa3.org/ASA/PSCF/2011/PSCF9-11Meyer.pdf"
+   }
+  ],
+  "sources": [
+   "S-3271",
+   "S-3272",
+   "S-3273"
+  ]
+ },
+ {
+  "id": "P-043",
+  "resume": "L'annonce est décrite plus justement (un signe, sans dire lequel). Un croyant présent dit avoir revu les mêmes couleurs un autre jour ; la défense répond par les limites de l'explication par l'œil.",
+  "argument": "Trois enfants avaient annoncé, trois mois à l’avance, un miracle pour ce jour et à cet endroit, sans dire lequel. Entre 30 000 et 100 000 personnes sont venues, croyantes ou non. Beaucoup ont vu un soleil pâle, facile à regarder, tourner et sembler tomber. Dès décembre 1917, le professeur Gonçalo Garrett en a donné une description précise. D’autres récits, recueillis bien plus tard, viennent de quatre lieux situés à plus de dix kilomètres. Selon l’étude de Philippe Dalleur (2021), ces témoins regardaient vers Fatima, et non vers le Soleil. Un signe annoncé, public, et sans cause naturelle connue désigne le plus probablement Dieu.",
+  "neuf": "La direction du regard des témoins lointains, étudiée par Philippe Dalleur (2021) : ils regardaient vers Fatima, pas vers le Soleil. Et, contre l'argument, le récit d'un avocat catholique présent, Domingos Pinto Coelho (16 octobre 1917).",
+  "reponse": "La critique la plus forte vient d'un croyant présent. Dans A Ordem du 16 octobre 1917, l'avocat catholique Domingos Pinto Coelho raconte avoir vu les couleurs et la rotation. Mais la veille, dit-il, devant un soleil à demi voilé, il a revu les mêmes couleurs et la même rotation. Pour lui, le seul fait extraordinaire disparaît. Quant aux témoins lointains, Philippe Dalleur, qui défend l'événement, précise qu'ils regardaient vers Fatima et non vers le soleil. Ils décrivent donc autre chose que la foule, et le premier connaissait la prédiction. Et « sans cause naturelle connue » ne veut pas dire « causé par Dieu » : une foule venue pour voir un signe, un soleil voilé que l'on fixe, un œil qui se fatigue suffisent peut-être à expliquer l'essentiel.",
+  "replique": "Auguste Meessen explique la vision par l’effet d’un regard fixé sur un soleil voilé. Dalleur lui répond sur trois points. Meessen a essayé sans voir le disque tourner. Aucune lésion des yeux n’a été signalée, alors que fixer le Soleil en provoque souvent. Enfin, un berger placé au sud de Fatima dit avoir vu le soleil tomber vers Fatima, donc au nord, alors que le Soleil de midi est au sud. Ce dernier récit est tardif et ne peut pas tout porter. Mais une explication complète doit rendre compte de l’annonce, du disque facile à regarder et de ces directions, et aucune ne le fait de façon reconnue par tous.",
+  "attaque": "L'annonce portait sur un signe à une date et en un lieu, pas sur un phénomène solaire, et les témoins lointains ne confirment pas ce que la foule a décrit ; le passage à Dieu n'est pas établi. (type : fait, force : forte)",
+  "defense": "La date et le lieu étaient annoncés trois mois avant. Des milliers de personnes ont vu un disque pâle tourner et descendre. Des témoins éloignés disent l’avoir vu en direction de Fatima, parfois à l’opposé du Soleil : fixer le Soleil n’explique pas leurs récits. Un signe annoncé et inexpliqué, dans un contexte religieux, désigne Dieu (Dalleur pour les faits, tradition catholique pour la conclusion).",
+  "limite": "Le passage de « inexpliqué » à « signe de Dieu » n’est pas démontré, et Dalleur ne propose pas lui-même de cause. Les témoignages lointains n’ont pas de trace écrite de 1917 connue. L’annonce avait aussi créé l’attente de la foule.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Un témoin catholique présent dit avoir revu les mêmes couleurs et la même rotation peu après, devant un soleil à demi voilé.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Pinto Coelho, témoin catholique présent le 13, dit avoir revu peu après (« hier ») les mêmes couleurs et la même rotation devant un soleil à demi voilé ; il en reste au doute sur le miracle.",
+    "url": "https://slatestarcodex.com/Stuff/fatima_coelho.txt"
+   },
+   {
+    "fait": "Selon Dalleur, les quatre groupes lointains ne regardaient pas dans la direction du soleil ; le premier témoin s'est souvenu de la prédiction en regardant.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon Dalleur, les quatre groupes lointains ne regardaient pas dans la direction du soleil ; le premier témoin s'est souvenu de la prédiction en regardant.",
+    "url": "https://apcz.umk.pl/SetF/article/download/SetF.2021.001/28737"
+   },
+   {
+    "fait": "Selon les récits réunis par Dalleur, un témoin de Minde, à 12 km au sud, regardait vers le nord, à l’opposé du Soleil de midi.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon les récits réunis par Dalleur, un témoin de Minde, à 12 km au sud, regardait vers le nord, à l’opposé du Soleil de midi.",
+    "url": "https://apcz.umk.pl/SetF/article/download/SetF.2021.001/28737"
+   }
+  ],
+  "sources": [
+   "S-2413",
+   "S-3274"
+  ]
+ },
+ {
+  "id": "P-042",
+  "resume": "Une étude récente sur 25 cas ne trouve aucun sang humain. L'ADN illisible et le groupe AB, qui ne reliaient rien, sortent de l'argument, qui s'appuie maintenant sur le tissu observé au microscope. La conclusion ne change pas.",
+  "argument": "À Lanciano, le professeur Odoardo Linoli a publié en 1971, dans une revue médicale, une étude qui reconnaît du muscle du cœur et un sang de groupe AB. À Sokolka, deux spécialistes de l’université de médecine de Bialystok ont dit reconnaître, en 2009, des signes typiques du muscle du cœur. Des médecins différents, à des époques différentes, arrivent donc au même tissu, là où la foi catholique affirme la présence du corps du Christ. Pour le cardiologue Franco Serafini, cet accord désigne une même origine : le Christ présent dans l’hostie.",
+  "neuf": "Une étude de 2025 sur 25 hosties réellement signalées (Grzybowski et ses collègues) : aucune preuve de sang humain, des microbes à pigment rouge. Et le groupe AB n'a été déterminé que dans deux cas, Lanciano et Tixtla. En face, l'étude de Lanciano (Linoli, 1971) est réellement publiée.",
+  "reponse": "En 2025, une équipe polonaise a publié l'analyse de 25 hosties signalées pour leur aspect étrange. Aucune ne montrait de vraie preuve de sang humain, à part quelques cellules sans doute déposées par contact ; plusieurs portaient des microbes ou des champignons à pigment rouge ou rosé. Pour les auteurs, une contamination suffit à expliquer ces cas. Le résumé ne dit pas si Sokolka en fait partie. Quant à « une même origine : le Christ », cela ne suivrait pas même avec du vrai muscle : reconnaître un tissu n'est pas reconnaître une personne. Il faudrait des profils ADN lisibles et identiques, et aucun n'a été obtenu. Le groupe AB, souvent cité, n'a été déterminé que dans deux cas d'hosties, rappelle l'autrice catholique Stacy Trasancos, et des bactéries portent les mêmes marqueurs.",
+  "replique": "L'étude de 2025 montre que la plupart des taches rouges ont une cause banale, et le défenseur doit l'admettre. L'Église elle-même, disent ses auteurs, s'est montrée très réservée. Mais elle ne dit rien de Lanciano, où Odoardo Linoli a publié en 1971 une étude dans une revue médicale. Et à Sokolka, les deux spécialistes disent s'appuyer sur la forme des fibres et la place des noyaux, non sur une couleur. Il reste donc deux observations précises à recontrôler, en aveugle, avec des hosties témoins. Le défenseur doit pourtant reconnaître qu'une ressemblance de tissu n'identifie pas une personne, et n'exclut ni erreur ni contamination. La foi en la présence du Christ ne dépend pas de ces analyses.",
+  "attaque": "Un ADN qu'on n'a pas pu lire et un groupe sanguin partagé par des centaines de millions de gens ne peuvent pas montrer que des échantillons viennent d'une même personne. (type : logique, force : decisive)",
+  "defense": "Des spécialistes différents, à des décennies de distance, ont décrit le même tissu, du muscle du cœur, sur des hosties. Une moisissure peut expliquer une tache rouge, mais pas à elle seule une structure de fibres cardiaques. L’accord de ces observations avec la foi en la présence réelle désignerait le Christ (Serafini).",
+  "limite": "La conclusion ne peut pas être sauvée en l’état : même si le tissu était humain, rien ne montre qu’il vient d’une seule personne, ni que cette personne est Jésus. L’argument de l’ADN illisible et celui du groupe AB doivent être retirés comme preuves. Je n’ai pas lu le texte complet de Linoli, et le compte rendu de Sokolka vient d’un site catholique.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Parmi les cas d'hosties, le groupe sanguin n'a été déterminé que pour Lanciano et Tixtla ; l'origine bactérienne du résultat AB n'a jamais été contrôlée.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon Trasancos, qui présente Kearse, les deux seuls miracles eucharistiques dont le groupe sanguin a été déterminé sont Lanciano et Tixtla, et aucun test n'a vérifié si le résultat AB venait de bactéries.",
+    "url": "https://stacytrasancos.substack.com/p/the-ab-blood-type-claim"
+   },
+   {
+    "fait": "À Sokolka, deux spécialistes de Bialystok ont, selon ce document catholique, fondé leur avis sur la structure des fibres.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "À Sokolka, deux spécialistes de Bialystok ont, selon ce document catholique, fondé leur avis sur la structure des fibres.",
+    "url": "https://www.miracolieucaristici.org/en/download/sokolka.pdf"
+   },
+   {
+    "fait": "Sur 25 hosties signalées et analysées, aucune n'a montré de preuve de sang humain ; plusieurs portaient des microbes ou champignons à pigment rouge.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Sur 25 cas réels analysés, aucun n'a montré de preuve de sang humain ; on n'a trouvé comme matière humaine que des cellules de peau isolées et des globules rouges (contamination probable, très faible), et dans un cas un peu d'ADN masculin ; plusieurs échantillons portaient des microbes et champignons, dont des espèces à pigment rougeâtre.",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1007/s00253-025-13439-9&resultType=core&format=json"
+   }
+  ],
+  "sources": [
+   "S-3275",
+   "S-3276",
+   "S-3277"
+  ]
+ },
+ {
+  "id": "P-017",
+  "resume": "L'argument ne dépend plus de la règle tirée de la faim et de la soif : il compare deux hypothèses. L'attaque propose une autre origine à ce désir, par l'évolution.",
+  "argument": "Beaucoup d’êtres humains éprouvent un désir que rien dans ce monde ne semble pouvoir combler. Si Dieu existe et veut être cherché, un tel désir est attendu : il oriente vers lui. Si la nature est tout ce qui existe, il est plus surprenant, car rien n’obligeait l’évolution à produire un désir sans objet possible. Ce désir rend donc l’existence de Dieu plus probable. « Si je trouve en moi un désir qu’aucune expérience de ce monde ne peut satisfaire, l’explication la plus probable est que j’ai été fait pour un autre monde » (C. S. Lewis ; version par les probabilités dans la revue Sophia, 2022).",
+  "neuf": "Une version par les probabilités (revue Sophia, 2022) qui se passe de la règle « tout désir naturel a un objet », rejetée par les deux juges. En face, un ami de l'argument, Steve Lovell, se dit enclin à admettre que cette règle manque d'appui.",
+  "reponse": "Le désir d'infini est-il vraiment surprenant dans un monde sans Dieu ? Le philosophe Erik Wielenberg répond que non : une insatisfaction qui ne s'éteint jamais pousse à agir, à chercher, à recommencer, ce qui a pu servir nos ancêtres. On désire « toujours plus », et l'imagination prolonge ce mouvement à l'infini. Cette explication reste une hypothèse, mais elle retire à l'indice une grande part de son poids. De plus, Dieu existerait-il qu'on attendrait peut-être un désir mieux dirigé : beaucoup de gens ne le ressentent pas, d'autres le tournent vers le nirvana, qui est l'extinction du désir. Enfin, « plus probable qu'avant » ne veut pas dire « probable » : un indice faible ne fait pas, à lui seul, une conclusion.",
+  "replique": "John Beversluis objecte à Lewis qu’on ne peut pas savoir qu’un désir a un objet avant d’avoir trouvé cet objet. La version par les probabilités n’a pas besoin de le savoir d’avance. Elle demande seulement sous quelle hypothèse ce désir est le plus attendu. L’évolution explique bien qu’on ne soit jamais satisfait longtemps ; elle explique moins directement qu’on désire quelque chose d’un autre ordre que tous les biens connus. Et montrer d’où vient un désir ne montre pas que son objet est absent. L’indice a donc un poids, qui dépend de la force des explications naturelles et qu’il faut ajouter aux autres raisons.",
+  "attaque": "La règle « à tout désir naturel répond un objet réel » est tirée de désirs dont l'objet est déjà connu dans la nature ; elle ne dit rien d'un désir dont l'objet serait hors de la nature. (type : logique, force : forte)",
+  "defense": "L’argument ne demande pas que tout désir naturel ait un objet. Il compare deux hypothèses : un désir durable d’infini est plus attendu si Dieu existe et veut être cherché que si la nature est seule. Il compte donc comme un indice en faveur de Dieu, même si l’on discute son caractère naturel ou appris (version bayésienne, Sophia, 2022).",
+  "limite": "La conclusion forte, « le plus probable est que son objet existe », n’est pas établie : l’argument donne un indice, pas une probabilité supérieure à un demi. L’idée que personne ne peut vivre sans Dieu doit être retirée. Je n’ai lu que le résumé de l’article de 2022.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Lovell, attaché à l'argument du désir, accorde à Wielenberg que la prémisse sur les désirs naturels manque d'appui.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Lovell dit que Wielenberg juge sans appui la prémisse selon laquelle tout désir naturel et inné peut être satisfait, et qu'il est enclin à en convenir ; il soutient pourtant que la version « sinon la vie est absurde » n'est pas sans poids.",
+    "url": "https://dangerousidea.blogspot.com/2007/10/steve-lovell-reviews-erik-wielenbergs.html?m=1"
+   },
+   {
+    "fait": "Wielenberg objecte que l'objet de ce désir est surnaturel alors que ceux des autres désirs sont naturels.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Wielenberg objecte à la généralisation inductive sur les désirs naturels que l'objet de ce désir est surnaturel alors que ceux des autres désirs sont naturels.",
+    "url": "https://ndpr.nd.edu/reviews/god-and-the-reach-of-reason-c-s-lewis-david-hume-and-bertrand-russell/"
+   },
+   {
+    "fait": "Un article de 2022 reformule l’argument avec le théorème de Bayes, ce qui évite en grande partie la question de savoir si ce désir est naturel ou artificiel.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Un article de 2022 reformule l’argument avec le théorème de Bayes, ce qui évite en grande partie la question de savoir si ce désir est naturel ou artificiel.",
+    "url": "https://api.crossref.org/works/10.1007/s11841-021-00887-9"
+   }
+  ],
+  "sources": [
+   "S-3278",
+   "S-348",
+   "S-3279"
+  ]
+ },
+ {
+  "id": "P-023",
+  "resume": "L'argument garde sa conclusion. La critique la plus nette vient de son propre camp. La défense renvoie à une autre version, qui part de ce que sont les lois logiques, et non de nos besoins (voir P-015).",
+  "argument": "Pour argumenter, il faut admettre les lois de la logique, la régularité de la nature et des valeurs comme l'honnêteté, et les admettre comme réelles, pas seulement comme utiles. Seul le Dieu chrétien donnerait un fondement à tout cela. L'athée emprunte donc à la vision chrétienne les outils avec lesquels il la combat. Dieu serait la condition même de toute pensée, et sa négation se détruirait elle-même.",
+  "neuf": "La difficulté est décrite par un défenseur de l'argument, Michael Butler : sous sa forme courante, il montre au mieux que la vision chrétienne est nécessaire à notre expérience, pas qu'elle est vraie. Butler cherche ensuite une issue. En face, la version directe d'Anderson et Welty (2011).",
+  "reponse": "La difficulté est exposée dans le camp même de l'argument. Michael Butler, qui le défend à la suite de Greg Bahnsen, examine l'objection tirée du philosophe Barry Stroud : devoir croire une chose pour penser ne la rend pas vraie. Il répond que, compris ainsi, l'argument montre au mieux que la vision chrétienne est nécessaire à notre expérience, pas qu'elle est vraie. Il juge « sans fondement » la réponse de Bahnsen sur ce point, puis propose sa propre issue. Il reste un second trou : « seul le Dieu chrétien » demande d'écarter aussi les visions voisines, par exemple un Dieu presque identique mais sans Trinité. Demander à l'athée ce qui fonde la logique est une bonne question ; ce n'est pas une preuve.",
+  "replique": "Barry Stroud objecte qu’avoir besoin d’une croyance pour penser ne la rend pas vraie. La version d’Anderson et Welty ne part pas de nos besoins : elle part de ce que sont les lois logiques, des vérités qui ne pouvaient pas être fausses et qui portent sur quelque chose. Elle n’oblige donc pas à réfuter toutes les visions du monde possibles. On peut refuser son étape centrale et dire que ces vérités existent sans aucun esprit. Il faut alors expliquer comment une chose sans esprit peut avoir un sens et porter sur autre chose qu’elle. L’argument, s’il réussit, mène à un esprit nécessaire ; le reste du portrait biblique demande d’autres raisons. C'est alors un autre argument, plus étroit que « seul le Dieu de la Bible ».",
+  "attaque": "Même si penser exigeait de croire au Dieu chrétien, il ne s'ensuivrait pas que ce Dieu existe ; l'argument passe de « il faut le croire » à « c'est vrai ». (type : logique, force : decisive)",
+  "defense": "Au lieu de réfuter une à une toutes les visions du monde, Anderson et Welty raisonnent directement : lois logiques vraies, nécessaires, portant sur quelque chose, donc pensées ; pensées nécessaires, donc pensées d’un esprit nécessaire. Nier Dieu par un raisonnement utiliserait alors ce qui dépend de lui.",
+  "limite": "La cible exacte, « le Dieu de la Bible est la seule condition possible de la raison », ne peut pas être sauvée par cette voie : elle mène au mieux à un esprit nécessaire. Le pas « ce qui porte sur quelque chose est une pensée » reste très discuté.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Un défenseur de l'argument admet que, dans cette version, il ne prouve pas que la vision chrétienne est vraie.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Butler admet que, construit comme argument de « type B », l'argument ne prouve pas que la vision chrétienne est vraie ; mais il cherche ensuite une issue à cette difficulté et conclut que l'argument établit bien la vérité de la vision chrétienne.",
+    "url": "https://staticweb.hum.uu.nl/susanne.k.langer/butlertag4and5.html"
+   },
+   {
+    "fait": "Anderson et Welty concluent que des pensées qui existent nécessairement ne peuvent appartenir qu’à un esprit qui existe nécessairement.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Anderson et Welty concluent que des pensées qui existent nécessairement ne peuvent appartenir qu’à un esprit qui existe nécessairement.",
+    "url": "https://www.proginosko.com/docs/The_Lord_of_Non-Contradiction.pdf"
+   }
+  ],
+  "sources": [
+   "S-3280",
+   "S-346"
+  ]
+ },
+ {
+  "id": "P-045",
+  "resume": "Les témoins cités par l'argument sont relus de près : ils disent « inexpliqué », pas « Dieu ». L'étude du Mozambique, trop petite, sort de l'argument.",
+  "argument": "À Lourdes, un bureau médical examine les dossiers depuis 1883, et l’Église n’a reconnu que 72 miracles sur des milliers de déclarations. Deux médecins et une historienne de la médecine ont réexaminé 411 guérisons de 1909 à 1914 et les 25 reconnues entre 1947 et 1976. Ils relèvent des faiblesses, mais concluent que le phénomène « attend encore une explication scientifique ». Des guérisons rares, examinées avec soin et survenues dans un lieu de prière, s’expliquent le mieux par l’action de Dieu (Craig Keener, Miracles, 2011).",
+  "neuf": "L'échantillon exact des historiens (411 guérisons de 1909 à 1914, et les 25 reconnues de 1947 à 1976) et leur conclusion : le phénomène « attend encore une explication scientifique ». En face, le médecin de Lourdes refuse lui-même de conclure au miracle.",
+  "reponse": "Les témoins cités ne disent pas ce que l'argument leur fait dire. Alessandro de Franciscis, longtemps responsable du bureau médical de Lourdes, précise que ce n'est pas à lui de dire si une guérison est miraculeuse : il constate, l'Église décide du reste. Les historiens François, Sternberg et Fee écrivent aussi que la plupart des quelque 4 500 guérisons admises autrefois datent d'avant la Seconde Guerre mondiale et reposaient sur des preuves fragiles. Aucune n'a été certifiée entre 1976 et 2006, alors que la médecine observait mieux. Surtout, il manque une comparaison : sur des millions de malades, combien guérissent de façon surprenante sans prier et sans aller à Lourdes ? Passer d'« inexpliqué » à « l'action de Dieu » demande une raison de plus, que ces dossiers ne donnent pas.",
+  "replique": "François, Sternberg et Fee soulignent les faiblesses des anciens dossiers, et l’absence de guérison certifiée entre 1976 et 2006. Pourtant ces mêmes auteurs ne concluent pas que tout est expliqué : pour eux, le phénomène attend encore une explication scientifique. La baisse des cas peut montrer que d’anciens diagnostics étaient fragiles ; elle peut aussi venir de critères plus stricts et de malades déjà soignés, qui ne remplissent plus les conditions. Craig Keener en tire qu’il faut juger cas par cas, sans exclure Dieu d’avance. Cela n’établit pas la cause : il faudrait savoir combien de malades semblables guérissent sans prière.",
+  "attaque": "« Dieu est la cause la plus simple » ne suit pas de « inexpliqué » : les médecins cités comme témoins refusent eux-mêmes de tirer cette conclusion. (type : logique, force : forte)",
+  "defense": "Le tri est sévère : 72 cas reconnus sur des milliers. Un réexamen publié dans une revue d’histoire de la médecine écarte bien des dossiers, mais juge que le phénomène reste sans explication scientifique. Pour qui n’exclut pas Dieu d’avance, le lien avec la prière fait de son action la meilleure explication (Keener).",
+  "limite": "« Dieu est la cause la plus simple » n’est pas démontré, faute de comparaison avec des malades semblables. Toutes les guérisons reconnues ne furent pas soudaines. L’étude du Mozambique, très petite, ne doit pas porter l’argument. Le texte complet de l’article n’a pas pu être ouvert, seulement son résumé.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le médecin responsable du bureau de Lourdes dit ne pas avoir à déclarer un miracle.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Alessandro de Franciscis, président du Bureau des constatations médicales de Lourdes de 2009 à avril 2026 (il n'en est plus le responsable), dit que ce n'est pas à lui de dire si une guérison est miraculeuse.",
+    "url": "https://www.lespecialiste.be/fr/actualites/a-lourdes-quand-les-medecins-enquetent-sur-les-laquo-miracles-raquo-trois-belges-parmi-les-72-cas-reconnus.html"
+   },
+   {
+    "fait": "La plupart des guérisons admises datent d'avant la guerre et reposent sur des preuves fragiles.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Les auteurs estiment à environ 4 516 les « guérisons » admises entre 1858 et 1976 (ce ne sont pas les miracles reconnus par l'Église) ; la plupart datent d'avant la Seconde Guerre mondiale et reposaient sur des preuves assez fragiles.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3854941/"
+   },
+   {
+    "fait": "Les auteurs ont étudié 411 malades guéris de 1909 à 1914 et les 25 guérisons reconnues de 1947 à 1976, et jugent le phénomène encore sans explication scientifique.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Les auteurs ont étudié 411 malades guéris de 1909 à 1914 et les 25 guérisons reconnues de 1947 à 1976, et jugent le phénomène encore sans explication scientifique.",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=22843835&rettype=abstract&retmode=text"
+   }
+  ],
+  "sources": [
+   "S-2417",
+   "S-137",
+   "S-3281"
+  ]
+ },
+ {
+  "id": "O-041",
+  "resume": "La citation de Marx est rendue entière, et deux études portent sur le pouvoir, pas seulement sur la consolation. L'attaque montre que consoler n'exclut pas décrire.",
+  "argument": "Pour Marx, la religion est à la fois « l’expression de la misère réelle » et « la protestation » contre elle, « le soupir de la créature opprimée », « l’opium du peuple ». Elle soulage un mal sans en ôter la cause. Des études vont dans ce sens. Là où les revenus sont plus inégaux, on est plus religieux, riches compris, ce que les auteurs expliquent par le pouvoir des riches de répandre leurs croyances (Solt, Habel et Grant, 2011). Religion et protection sociale semblent aussi se remplacer (Scheve et Stasavage, 2006). Si la croyance suit le malheur et le pouvoir, et non des preuves, c’est qu’elle sert à consoler et à maintenir l’ordre, pas à décrire le monde.",
+  "neuf": "Le texte allemand de Marx (1844) : il suppose l'erreur déjà montrée, il ne la déduit pas ; et il appelle aussi la religion une « protestation ». Et l'étude de Solt, Habel et Grant (2011) sur l'inégalité et la religion.",
+  "reponse": "L'argument oppose consoler et décrire, alors qu'une croyance peut faire les deux : appeler un médecin rassure, et le médecin existe. C'est l'erreur dite génétique, qui juge une idée sur son origine ou son utilité. Marx ne la commet pas : son texte s'ouvre en disant que, pour l'Allemagne, la critique de la religion est pour l'essentiel terminée. Il tient l'erreur pour déjà montrée, puis cherche à quoi elle sert. Les études citées trouvent des liens statistiques entre pays ; que les riches « répandent » la religion est une interprétation, et d'autres sont possibles, comme l'entraide. La religion a aussi nourri des révoltes, de l'abolition de l'esclavage aux droits civiques. Sa fonction sociale ne dit donc pas si Dieu existe.",
+  "replique": "On objecte à Marx le sophisme génétique : l’origine d’une croyance ne dit rien de sa vérité. C’est exact pour qui a d’autres raisons de croire. Mais si une croyance se répand surtout sous l’effet de l’inégalité et du pouvoir, sa diffusion ne peut plus servir de témoignage en sa faveur : elle serait aussi répandue si elle était fausse. L’étude de Solt, Habel et Grant ajoute un point que la simple consolation n’explique pas : les riches aussi sont plus religieux quand l’inégalité monte. Quant aux révoltes religieuses, Marx leur laisse une place, puisqu’il appelle aussi la religion une « protestation contre la misère réelle ».",
+  "attaque": "« Elle sert à consoler, pas à décrire le monde » ne suit pas : une croyance peut faire les deux, et Marx ne tire pas la fausseté de la religion de sa fonction, il la suppose déjà établie. (type : logique, force : decisive)",
+  "defense": "La religiosité varie avec l’inégalité et l’insécurité, pas avec la découverte de preuves. Une croyance dont la force dépend de causes étrangères à la vérité perd son crédit, sauf raisons indépendantes. La religion se comprend alors comme consolation et instrument d’ordre (Marx, 1844 ; Solt, Habel et Grant, 2011), et non comme connaissance de Dieu.",
+  "limite": "Le passage à « Dieu n’existe pas » ne peut pas être sauvé : ces données parlent de la fonction de la religion, pas de sa vérité. Elles montrent des liens statistiques, et leur interprétation par le pouvoir des riches est discutée.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Marx présente la critique de la religion comme déjà faite pour l'essentiel, et dit la religion à la fois expression de la misère et protestation contre elle.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Marx écrit que, pour l'Allemagne, la critique de la religion est pour l'essentiel terminée (« Für Deutschland ist die Kritik der Religion im Wesentlichen beendigt ») et qu'elle est la condition de toute critique ; il dit la misère religieuse à la fois expression de la misère réelle et protestation contre elle.",
+    "url": "https://de.wikisource.org/wiki/Zur_Kritik_der_Hegel%E2%80%99schen_Rechtsphilosophie"
+   },
+   {
+    "fait": "Une étude de nombreux pays sur deux décennies, et des États-Unis sur un demi-siècle, trouve que l’inégalité augmente la religiosité à tous les niveaux de revenu.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Une étude de nombreux pays sur deux décennies, et des États-Unis sur un demi-siècle, trouve que l’inégalité augmente la religiosité à tous les niveaux de revenu.",
+    "url": "https://fsolt.org/res/published/solthabelgrant2011/index.html"
+   }
+  ],
+  "sources": [
+   "S-3282",
+   "S-3283"
+  ]
+ },
+ {
+  "id": "O-183",
+  "resume": "L'idée que « pourquoi » suppose un but, qui ne tenait pas, est retirée. Maitzen répond d'avance à la reformulation des juges ; Leibniz avait pourtant déjà posé la question sans parler du rien.",
+  "argument": "« Pourquoi y a-t-il quelque chose ? » paraît profond, mais « chose » n’y désigne aucune sorte d’objet. Demandez combien de « choses » vous tenez avec un stylo : le stylo, son capuchon, ses atomes ? Sans préciser la sorte, la question n’a pas de réponse. Précisez-la, et elle en a une : la science explique pourquoi il y a des manchots, des prunes ou des protons. Ajouter « matériel » ou « qui aurait pu ne pas exister » n’aide pas, car ces mots ne nomment pas non plus une sorte d’objet. La question est donc mal posée (Stephen Maitzen, 2012, 2013 et 2017). Adolf Grünbaum ajoute que rien ne montre que le néant soit l’état normal, dont il faudrait expliquer l’absence.",
+  "neuf": "L'argument de Stephen Maitzen (2012, 2013) : « chose » ne désigne aucune sorte d'objet, donc la question n'a pas de réponse tant qu'on ne précise pas. En face, le texte français de Leibniz (1714, § 7), qui donne une seconde forme de la question, sans néant.",
+  "reponse": "Il suffit de relire l'auteur de la question. En 1714, Leibniz part du principe que rien n'arrive sans une raison suffisante, puis demande pourquoi il y a quelque chose plutôt que rien. Il ajoute aussitôt une seconde demande, souvent oubliée : si des choses doivent exister, pourquoi existent-elles ainsi et non autrement ? Celle-là ne parle pas du néant, et ne demande pas de compter les choses. « Il existe au moins une chose qui aurait pu ne pas exister » est d'ailleurs une phrase claire, vraie ou fausse, même si l'on ne sait pas combien il y a de choses dans un stylo. On peut nier que tout ait une raison. Mais c'est alors refuser une réponse, pas montrer que la question est mal posée.",
+  "replique": "Alexander Pruss reformule la question : pourquoi existe-t-il des choses qui auraient pu ne pas exister ? Maitzen répond que l’ajout de « contingent » ne change rien : le stylo, son capuchon et ses atomes répondent tous à ce mot, qui ne désigne donc aucune sorte à expliquer. Si l’on explique les manchots, les prunes et les protons, puis qu’on demande encore pourquoi il y a « l’une de ces choses », on ne demande rien de plus. Leibniz dirait qu’il manque la raison de l’ensemble. Mais il faut alors montrer que l’ensemble est un objet de plus, qui réclame sa propre cause, et cela ne va pas de soi.",
+  "attaque": "« Pourquoi ? » change de sens en route : la question de Leibniz demande une raison suffisante, pas un but, et elle a une seconde forme qui ne parle pas du néant. (type : logique, force : forte)",
+  "defense": "« Chose » est un mot passe-partout. Une question « pourquoi » a besoin d’une sorte précise : manchots, protons. Quand on la précise, elle relève des sciences ; quand on refuse de la préciser, elle est vide. Dire « choses contingentes » ne nomme pas davantage une sorte. Il n’y a donc pas de question restante à laquelle Dieu serait la réponse (Maitzen).",
+  "limite": "La phrase « il existe au moins une chose contingente » semble avoir un sens sans qu’on compte les choses : la thèse que la question est vide reste donc fragile. Dire que « pourquoi » suppose toujours un but ne peut pas être sauvé, et cet appui est retiré.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Leibniz tire sa question du principe de raison suffisante et y ajoute une seconde forme, sans le néant.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Leibniz tire du principe de raison suffisante la question « Pourquoi il y a plutôt quelque chose que rien ? », puis ajoute une seconde exigence distincte : à supposer que des choses doivent exister, rendre raison de ce qu'elles existent ainsi et non autrement.",
+    "url": "https://fr.wikisource.org/wiki/Principes_de_la_nature_et_de_la_gr%C3%A2ce_fond%C3%A9s_en_raison"
+   },
+   {
+    "fait": "Maitzen soutient qu’ajouter « physique », « concret » ou « contingent » ne sauve pas la question, car ces mots ne remédient pas au vide du mot « chose ».",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Maitzen soutient qu’ajouter « physique », « concret » ou « contingent » ne sauve pas la question, car ces mots ne remédient pas au vide du mot « chose ».",
+    "url": "https://philosophy.acadiau.ca/files/sites/philosophy/resources/documents/Maitzen_NFQ.pdf"
+   }
+  ],
+  "sources": [
+   "S-2070",
+   "S-3284"
+  ]
+ },
+ {
+  "id": "O-075",
+  "resume": "L'argument ne suppose plus que Dieu soit fait de pièces assemblées. L'attaque, venue d'un athée, montre qu'il manque toujours une mesure de la probabilité de départ.",
+  "argument": "Dieu, dit-on, explique l’ordre du monde. Mais un esprit qui conçoit ce monde contient un plan, c’est-à-dire des idées distinctes et bien arrangées. Selon Philon, dans les Dialogues de David Hume (1779), ce monde d’idées réclame une cause autant que le monde matériel. S’il peut être ordonné sans cause, pourquoi pas la matière ? L’hypothèse garde donc la difficulté et ajoute un être de plus, très particulier : sans corps, sans limite de savoir et de pouvoir. Une hypothèse qui affirme davantage est moins probable au départ. Dieu est donc plus improbable que l’ordre qu’il devait expliquer (Richard Dawkins, 2006, appuyé sur Hume).",
+  "neuf": "Le passage de Hume (Dialogues, partie IV) remplace l'idée d'un assemblage par hasard : un esprit qui conçoit le monde contient déjà un ordre à expliquer. En face, un athée, Erik Wielenberg (2009), juge que l'argument de Dawkins échoue.",
+  "reponse": "Cette critique vient aussi d'un athée. Le philosophe Erik Wielenberg a consacré un article à cet argument de Richard Dawkins et conclut à son échec : il vise un dieu que peu de monothéistes défendent. Il juge la critique de Hume plus redoutable, mais elle ne donne pas non plus de probabilité. Les croyants parlent d'un être qui n'a jamais commencé et n'a pas de parties. Richard Swinburne ajoute qu'une explication n'a pas besoin d'être expliquée pour être bonne : on accepte qu'une machine trouvée sur une planète ait des constructeurs, sans savoir d'où ils viennent. Hume montre que l'on peut demander la cause de l'ordre divin, pas que Dieu soit « plus improbable » que le monde. Personne n'a donné de mesure de cette probabilité. La conclusion annonce donc un calcul que l'argument ne fait pas.",
+  "replique": "Richard Swinburne répond qu’une explication n’a pas besoin d’être expliquée pour être bonne, et que Dieu est une hypothèse simple. Le premier point est juste, mais il ne suffit pas. On accepte des constructeurs inconnus derrière une machine parce qu’on sait par ailleurs que des constructeurs existent. Ici, on demande si l’ordre a besoin d’une cause ; répondre par un esprit déjà ordonné, sans cause, revient à admettre qu’un ordre peut exister sans cause. Pourquoi ne pas l’admettre du monde ? Dire que Dieu n’a pas de parties demande d’expliquer comment un être sans parties connaît une infinité de choses distinctes.",
+  "attaque": "L'improbabilité d'un assemblage fait au hasard ne donne aucune probabilité à un être que personne ne dit assemblé ; l'argument vise donc un dieu que les monothéismes classiques ne défendent pas. (type : logique, force : decisive)",
+  "defense": "Il ne s’agit plus de pièces assemblées par hasard. Un esprit créateur contient l’ordre qu’il doit expliquer, sous forme d’idées. S’il n’a pas besoin de cause, l’ordre de la matière peut s’en passer aussi ; s’il en a besoin, rien n’est gagné. L’hypothèse ajoute alors un être très particulier sans ôter le mystère (Hume, qu’Erik Wielenberg juge plus fort que Dawkins).",
+  "limite": "La conclusion forte, « Dieu est encore plus improbable », n’est pas démontrée : aucune mesure admise ne donne la probabilité de départ de Dieu. Wielenberg lui-même juge que l’argument de Dawkins échoue. Hume montre au mieux que l’hypothèse ne fait rien gagner.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Wielenberg illustre l'échec de l'argument de Dawkins : il vise une version de Dieu que peu de monothéistes traditionnels soutiennent.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Wielenberg juge que l'argument de Dawkins échoue ; parmi ses défauts, il vise une version de l'hypothèse de Dieu que peu de monothéistes traditionnels soutiennent, alors que la critique de Hume, plus redoutable, vise des versions centrales du monothéisme traditionnel.",
+    "url": "https://www.pdcnet.org/pc/content/pc_2009_0011_0001_0111_0125"
+   },
+   {
+    "fait": "Dans les Dialogues de Hume, Philon soutient qu’un monde d’idées réclame une cause autant qu’un monde matériel.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Dans les Dialogues de Hume, Philon soutient qu’un monde d’idées réclame une cause autant qu’un monde matériel.",
+    "url": "https://www.gutenberg.org/cache/epub/4583/pg4583.txt"
+   },
+   {
+    "fait": "Wielenberg juge que l’argument de Dawkins échoue et qu’il est un fragment d’une critique plus complète, celle de Hume.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Wielenberg juge que l’argument de Dawkins échoue et qu’il est un fragment d’une critique plus complète, celle de Hume.",
+    "url": "https://www.pdcnet.org/pc/content/pc_2009_0011_0001_0111_0125"
+   }
+  ],
+  "sources": [
+   "S-3285",
+   "S-5265"
+  ]
+ },
+ {
+  "id": "O-034",
+  "resume": "Le slogan devient un argument : même examen pour toutes les religions, y compris la sienne. L'attaque montre qu'un examen demandé n'est pas un résultat obtenu.",
+  "argument": "Les religions se contredisent sur l’essentiel, et chacun reçoit le plus souvent celle de son milieu. La plupart des croyances religieuses adoptées ainsi sont donc fausses. Vous l’admettez déjà pour Zeus, pour Thor et pour les religions des autres, que vous jugez avec exigence. Jugez votre propre Dieu avec le même doute, comme si vous n’aviez pas grandi avec lui : mêmes questions sur les miracles, les textes et les prières exaucées. Vous comprendrez alors pourquoi d’autres l’écartent aussi (John Loftus, « test de l’étranger », 2013, version argumentée du slogan de Stephen Roberts).",
+  "neuf": "Les étapes exactes du « test de l'étranger » de John Loftus (2013) remplacent le passage de « mille » à « mille et un ». En face, Justin, vers 155, acceptait déjà le slogan presque mot pour mot.",
+  "reponse": "Le slogan n'apprend rien au croyant : des chrétiens l'ont accepté il y a près de 1 900 ans. Accusé d'athéisme, Justin répond vers 155 : oui, nous sommes athées pour ces dieux-là, mais pas pour le vrai Dieu, qu'il présente comme le créateur de l'univers. Il donne une raison : les actes honteux prêtés à ces dieux. On peut la trouver mauvaise, mais elle ne vise pas l'idée d'un créateur unique. Edward Feser fait la même distinction aujourd'hui. Refuser mille dieux ne donne donc pas, à soi seul, une raison d'en refuser un de plus. La demande de John Loftus reste juste : examiner sa propre foi comme celle des autres. Mais demander un examen n'en donne pas le résultat, et il faut encore juger les raisons propres à chaque cas.",
+  "replique": "Edward Feser répond que Dieu n’est pas un être puissant de plus, mais la source de toute existence. Cela protège l’idée d’une cause première, pas une religion précise. Aucun raisonnement sur la cause première ne dit que Dieu a parlé à tel prophète ou exaucé telle prière. Pour cela, le croyant s’appuie sur des récits et des témoignages, comme les fidèles des autres religions. C’est là que le test de Loftus s’applique : même exigence pour tous. Talbott a raison de dire que le test vaut aussi pour l’athée. Ce n’est pas une réfutation, c’est la règle commune que l’argument réclame.",
+  "attaque": "Le slogan suppose que le croyant écarte Zeus et garde son Dieu avec les mêmes raisons ; or il peut écarter Zeus pour des raisons qui ne touchent pas un créateur unique. La demande d'un examen égal, elle, ne contient pas d'erreur démontrable. (type : logique, force : moyenne)",
+  "defense": "L’argument n’est pas « vous en rejetez mille, donc rejetez le dernier ». Des croyances incompatibles, transmises surtout par le milieu, sont pour la plupart fausses. Cette manière de croire est donc peu fiable, et chacun doit examiner la sienne avec le doute qu’il réserve aux autres. Celui qui le fait comprend le rejet des autres (Loftus).",
+  "limite": "Le test ne montre pas que le Dieu unique est faux : une religion pourrait le réussir. Il n’atteint pas les arguments philosophiques pour une cause première. Le slogan, pris comme raisonnement, échoue.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Justin se dit athée à l'égard des dieux de la cité, mais non du vrai Dieu.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Justin se dit athée à l'égard des dieux de la cité, mais non du vrai Dieu.",
+    "url": "https://www.newadvent.org/fathers/0126.htm"
+   },
+   {
+    "fait": "Loftus conclut que la meilleure façon d’éprouver sa religion est de se placer en étranger, avec le même doute que pour les autres. Le passage est cité par son critique Thomas Talbott.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Loftus conclut que la meilleure façon d’éprouver sa religion est de se placer en étranger, avec le même doute que pour les autres. Le passage est cité par son critique Thomas Talbott.",
+    "url": "https://people.willamette.edu/~ttalbott/Loftus%20OTF2.pdf"
+   }
+  ],
+  "sources": [
+   "S-3286",
+   "S-3287"
+  ]
+ },
+ {
+  "id": "O-074",
+  "resume": "La définition stricte n'est plus arbitraire : elle vient d'un grand théologien. Mais le même théologien donne aussi la réponse, et avoue ne pas savoir pourquoi Dieu épargne l'un plutôt que l'autre.",
+  "argument": "Un juge parfaitement juste traite chaque coupable exactement comme il le mérite. Un juge parfaitement miséricordieux traite chaque coupable moins durement qu’il ne le mérite. On ne peut pas faire les deux pour la même faute (Theodore Drange, 1998). La première définition n’est pas inventée par les athées : Anselme de Cantorbéry écrit lui-même qu’il n’est pas juste d’effacer une faute sans réparation ni punition. S’il y a réparation ou punition complète, la dette n’est pas remise. S’il n’y en a pas, la justice manque. Dieu ne peut donc pas être à la fois parfaitement juste et parfaitement miséricordieux.",
+  "neuf": "Anselme lu en latin : il défend lui-même la définition stricte de la justice (Cur Deus Homo, I, 12), et il propose aussi une seconde manière d'être juste (Proslogion, 10). Theodore Drange (1998) reconnaît que tout dépend du sens des mots.",
+  "reponse": "L'argument cite Anselme pour l'objection, mais pas pour sa réponse, qui vient juste après. Punir le méchant est juste, écrit-il, car cela convient à ce qu'il mérite ; l'épargner est juste aussi, car cela convient à la bonté de Dieu. Être juste ne veut donc pas toujours dire appliquer la peine exacte. On peut refuser cette idée, mais il faut la discuter. Theodore Drange, qui donne à l'argument sa forme moderne, reconnaît d'ailleurs que tout dépend du sens donné aux mots, et que le croyant peut refuser ses définitions. Il n'y a donc pas de contradiction démontrée, seulement une définition contestée. Une question reste sérieuse : si Dieu épargne l'un et punit l'autre pour la même faute, quelle est la raison ? Anselme avoue ne pas la connaître.",
+  "replique": "Thomas d’Aquin répond que celui qui remet une dette fait un cadeau et ne viole pas la justice. Cela vaut quand la dette n’est due qu’à lui. Quand un homme en a blessé un autre, la victime aussi a reçu un tort, et Dieu juge entre deux personnes. Drange ajoute que si Dieu épargne les uns et punit les autres, il n’est pas tout à fait juste, ni miséricordieux envers tous. Anselme propose une autre sortie : le Christ paie à notre place. Mais une dette payée en entier n’est plus une dette remise. La miséricorde se trouve alors dans l’offre du paiement, non dans l’abandon de la peine, ce qui change le sens du mot.",
+  "attaque": "La contradiction n'existe que si « juste » veut dire « toujours la peine exacte » et « miséricordieux » « toujours moins » ; ces deux définitions sont posées, pas démontrées. (type : logique, force : forte)",
+  "defense": "La justice qui exige la peine ou la réparation est affirmée par Anselme lui-même (Pourquoi Dieu s’est fait homme, I, 12). Si la dette est payée, rien n’est remis ; si elle est remise, la justice d’Anselme manque. Épargner certains et punir les autres pour la même faute ne donne ni une justice parfaite ni une miséricorde parfaite (Drange).",
+  "limite": "La contradiction n’est démontrée que si l’on accepte que la justice oblige toujours à punir ou à exiger réparation. Avec la définition de Thomas d’Aquin, elle disparaît. Drange reconnaît lui-même que tout dépend du sens des mots.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Anselme répond qu'il est juste de punir selon les mérites et juste d'épargner selon la bonté de Dieu.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Anselme répond qu'il est juste de punir selon les mérites et juste d'épargner selon la bonté de Dieu.",
+    "url": "https://www.thelatinlibrary.com/anselmproslogion.html"
+   },
+   {
+    "fait": "Drange reconnaît que l'argument dépend du sens donné aux mots.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Drange écrit que cette dispute, comme d'autres attaques contre ces arguments, est affaire de sens des mots ; il ajoute que les théistes peuvent nier que les termes signifient ce que disent les critiques, mais que ces dénis créent souvent d'autres difficultés pour eux.",
+    "url": "https://infidels.org/library/modern/theodore-drange-incompatible/"
+   },
+   {
+    "fait": "Anselme fait dire à son propre personnage qu’il n’est pas juste d’annuler une faute sans compensation ni punition.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Anselme fait dire à son propre personnage qu’il n’est pas juste d’annuler une faute sans compensation ni punition.",
+    "url": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp"
+   },
+   {
+    "fait": "Drange répond qu’un juge qui épargne seulement certains coupables ne serait ni tout à fait juste ni tout à fait miséricordieux.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Drange répond qu’un juge qui épargne seulement certains coupables ne serait ni tout à fait juste ni tout à fait miséricordieux.",
+    "url": "https://infidels.org/library/modern/theodore-drange-incompatible/"
+   }
+  ],
+  "sources": [
+   "S-3082",
+   "S-228",
+   "S-3288"
+  ]
+ },
+ {
+  "id": "O-091",
+  "resume": "L'expérience de Libet ne peut pas porter la conclusion : son auteur la refuse. L'argument repose maintenant sur les causes de nos choix, et la défense précise quelle responsabilité est visée.",
+  "argument": "Nos choix dépendent de l'état de notre cerveau, et cet état dépend de causes que nous n'avons pas choisies : nos gènes, notre passé, notre milieu. Des expériences montrent déjà que certains gestes se préparent avant que nous en ayons conscience, même si leur auteur, Benjamin Libet, n'en concluait pas la fin du libre arbitre. Si le libre arbitre est une illusion, les idées de péché, de mérite et de jugement divin s'effondrent.",
+  "neuf": "Benjamin Libet, dont l'expérience portait tout l'argument, conclut que le libre arbitre n'est pas exclu. L'argument passe de l'expérience à ce qu'elle illustre : nos choix dépendent de causes que nous n'avons pas choisies (Galen Strawson, 1994).",
+  "reponse": "L'auteur de l'expérience refuse cette conclusion. Benjamin Libet observe que l'on peut encore tout arrêter après le signal du cerveau, et il écrit qu'il reste légitime de tenir les gens pour responsables. Quant aux causes que nous n'avons pas choisies, elles ne suffisent pas à supprimer la liberté. Pour des philosophes comme Harry Frankfurt, est libre celui qui agit selon sa propre volonté, même si cette volonté a une histoire. Nos gènes et notre milieu nous donnent des penchants ; ils ne nous ôtent pas la capacité d'y réfléchir, d'y résister et de changer. Le mot « illusion » est donc affirmé, pas démontré. Et beaucoup de croyants disent que Dieu, justement, juge en connaissant tout ce que chacun a reçu au départ.",
+  "replique": "Des philosophes comme Harry Frankfurt répondent qu’il suffit d’agir selon sa propre volonté pour être responsable. Strawson l’accorde pour la vie courante : on peut ainsi blâmer, corriger, protéger. Mais il parle d’une autre responsabilité, celle qui rendrait juste une peine éternelle. Si je ne suis pour rien, au bout du compte, dans ce que je suis, une telle peine semble injuste. Robert Kane invoque des choix indécis qui nous forment. Mais ce qui départage un choix indécis vient soit de ce que j’étais déjà, soit du hasard, et aucun des deux ne me rend responsable de moi-même jusqu’au bout. Reste un jugement qui guérirait au lieu de punir : l’argument ne le vise pas.",
+  "attaque": "Libet, dont l'expérience porte tout l'argument, en tire la conclusion opposée : la conscience peut arrêter l'acte, le libre arbitre n'est pas exclu et la responsabilité demeure. (type : source, force : decisive)",
+  "defense": "Nul ne peut être la cause de soi. Or une responsabilité capable de justifier un enfer ou un paradis éternels exigerait d’être cause de ce qu’on est, au moins sur les points décisifs. Cette responsabilité n’existe donc pas, que le déterminisme soit vrai ou faux. Le mérite et le jugement divin perdent leur base (Strawson, « argument de base »).",
+  "limite": "L’expérience de Libet ne peut pas porter la conclusion et devient un simple rappel. L’argument suppose qu’il faut être responsable de ce qu’on est pour l’être de ce qu’on fait, ce que beaucoup de philosophes refusent. Il n’atteint pas un jugement divin conçu pour guérir plutôt que pour punir.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Libet conclut que la conscience peut arrêter l'acte et que le libre arbitre n'est pas exclu.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Libet conclut que la conscience peut arrêter l'acte et que le libre arbitre n'est pas exclu.",
+    "url": "https://personal.lse.ac.uk/robert49/teaching/ph103/pdf/libet2005.pdf"
+   },
+   {
+    "fait": "Libet juge légitime de tenir les personnes pour responsables de leurs actes.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Libet juge légitime de tenir les personnes pour responsables de leurs actes.",
+    "url": "https://personal.lse.ac.uk/robert49/teaching/ph103/pdf/libet2005.pdf"
+   },
+   {
+    "fait": "Strawson soutient que rien ne peut être cause de soi et que la pleine responsabilité morale l’exigerait, que le déterminisme soit vrai ou faux. Il illustre cette responsabilité par le ciel et l’enfer. (Espaces rétablis dans l’extrait, mal numérisé.)",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Strawson soutient que rien ne peut être cause de soi et que la pleine responsabilité morale l’exigerait, que le déterminisme soit vrai ou faux. Il illustre cette responsabilité par le ciel et l’enfer. (Espaces rétablis dans l’extrait, mal numérisé.)",
+    "url": "https://history.as.uky.edu/sites/default/files/The%20Impossibility%20of%20Moral%20Responsibility%20-%20Galen%20Strawson.pdf"
+   }
+  ],
+  "sources": [
+   "S-3289",
+   "S-3290"
+  ]
+ }
+]

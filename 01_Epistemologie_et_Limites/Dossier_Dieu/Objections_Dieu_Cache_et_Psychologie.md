@@ -325,6 +325,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Textes traduits depuis un témoin ancien :** L-005 (Exode 3,14) ; L-050 (Rig-Véda 1, 164, 46) ; L-052 (Brihadaranyaka-Upanishad 3, 9, 1 (combien de dieux ?)). Voir [[Traductions_Passages]]
 - **Sources :** S-193
 
+### O-034, version 2 (lot R-17)
+
+**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+
+- **Résumé de la tentative :** Le slogan devient un argument : même examen pour toutes les religions, y compris la sienne. L'attaque montre qu'un examen demandé n'est pas un résultat obtenu.
+- **Élément neuf :** Les étapes exactes du « test de l'étranger » de John Loftus (2013) remplacent le passage de « mille » à « mille et un ». En face, Justin, vers 155, acceptait déjà le slogan presque mot pour mot.
+- **Argument corrigé :** Les religions se contredisent sur l’essentiel, et chacun reçoit le plus souvent celle de son milieu. La plupart des croyances religieuses adoptées ainsi sont donc fausses. Vous l’admettez déjà pour Zeus, pour Thor et pour les religions des autres, que vous jugez avec exigence. Jugez votre propre Dieu avec le même doute, comme si vous n’aviez pas grandi avec lui : mêmes questions sur les miracles, les textes et les prières exaucées. Vous comprendrez alors pourquoi d’autres l’écartent aussi (John Loftus, « test de l’étranger », 2013, version argumentée du slogan de Stephen Roberts).
+- **Réponse, version 2 :** Le slogan n'apprend rien au croyant : des chrétiens l'ont accepté il y a près de 1 900 ans. Accusé d'athéisme, Justin répond vers 155 : oui, nous sommes athées pour ces dieux-là, mais pas pour le vrai Dieu, qu'il présente comme le créateur de l'univers. Il donne une raison : les actes honteux prêtés à ces dieux. On peut la trouver mauvaise, mais elle ne vise pas l'idée d'un créateur unique. Edward Feser fait la même distinction aujourd'hui. Refuser mille dieux ne donne donc pas, à soi seul, une raison d'en refuser un de plus. La demande de John Loftus reste juste : examiner sa propre foi comme celle des autres. Mais demander un examen n'en donne pas le résultat, et il faut encore juger les raisons propres à chaque cas.
+- **Réplique, version 2 :** Edward Feser répond que Dieu n’est pas un être puissant de plus, mais la source de toute existence. Cela protège l’idée d’une cause première, pas une religion précise. Aucun raisonnement sur la cause première ne dit que Dieu a parlé à tel prophète ou exaucé telle prière. Pour cela, le croyant s’appuie sur des récits et des témoignages, comme les fidèles des autres religions. C’est là que le test de Loftus s’applique : même exigence pour tous. Talbott a raison de dire que le test vaut aussi pour l’athée. Ce n’est pas une réfutation, c’est la règle commune que l’argument réclame.
+- **Attaque tentée :** Le slogan suppose que le croyant écarte Zeus et garde son Dieu avec les mêmes raisons ; or il peut écarter Zeus pour des raisons qui ne touchent pas un créateur unique. La demande d'un examen égal, elle, ne contient pas d'erreur démontrable. (type : logique, force : moyenne)
+- **Défense tentée :** L’argument n’est pas « vous en rejetez mille, donc rejetez le dernier ». Des croyances incompatibles, transmises surtout par le milieu, sont pour la plupart fausses. Cette manière de croire est donc peu fiable, et chacun doit examiner la sienne avec le doute qu’il réserve aux autres. Celui qui le fait comprend le rejet des autres (Loftus).
+- **Faits contrôlés :** Justin se dit athée à l'égard des dieux de la cité, mais non du vrai Dieu. [exact] ; Loftus conclut que la meilleure façon d’éprouver sa religion est de se placer en étranger, avec le même doute que pour les autres. Le passage est cité par son critique Thomas Talbott. [exact]
+- **Sources ajoutées :** S-3286, S-3287
+
 ## O-035 Tous les anciens dieux sont morts, le vôtre suivra
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
@@ -453,6 +467,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** La réaction aux séismes appuie la fonction consolatrice de la religion. Elle ne permet de conclure ni à la passivité politique générale ni à la fausseté des croyances.
 - **Entendu dans :** [V-21 à 8:36](https://www.youtube.com/watch?v=q0HrSuRozPg&t=516s)
 - **Sources :** S-201, S-202, S-207
+
+### O-041, version 2 (lot R-17)
+
+**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+
+- **Résumé de la tentative :** La citation de Marx est rendue entière, et deux études portent sur le pouvoir, pas seulement sur la consolation. L'attaque montre que consoler n'exclut pas décrire.
+- **Élément neuf :** Le texte allemand de Marx (1844) : il suppose l'erreur déjà montrée, il ne la déduit pas ; et il appelle aussi la religion une « protestation ». Et l'étude de Solt, Habel et Grant (2011) sur l'inégalité et la religion.
+- **Argument corrigé :** Pour Marx, la religion est à la fois « l’expression de la misère réelle » et « la protestation » contre elle, « le soupir de la créature opprimée », « l’opium du peuple ». Elle soulage un mal sans en ôter la cause. Des études vont dans ce sens. Là où les revenus sont plus inégaux, on est plus religieux, riches compris, ce que les auteurs expliquent par le pouvoir des riches de répandre leurs croyances (Solt, Habel et Grant, 2011). Religion et protection sociale semblent aussi se remplacer (Scheve et Stasavage, 2006). Si la croyance suit le malheur et le pouvoir, et non des preuves, c’est qu’elle sert à consoler et à maintenir l’ordre, pas à décrire le monde.
+- **Réponse, version 2 :** L'argument oppose consoler et décrire, alors qu'une croyance peut faire les deux : appeler un médecin rassure, et le médecin existe. C'est l'erreur dite génétique, qui juge une idée sur son origine ou son utilité. Marx ne la commet pas : son texte s'ouvre en disant que, pour l'Allemagne, la critique de la religion est pour l'essentiel terminée. Il tient l'erreur pour déjà montrée, puis cherche à quoi elle sert. Les études citées trouvent des liens statistiques entre pays ; que les riches « répandent » la religion est une interprétation, et d'autres sont possibles, comme l'entraide. La religion a aussi nourri des révoltes, de l'abolition de l'esclavage aux droits civiques. Sa fonction sociale ne dit donc pas si Dieu existe.
+- **Réplique, version 2 :** On objecte à Marx le sophisme génétique : l’origine d’une croyance ne dit rien de sa vérité. C’est exact pour qui a d’autres raisons de croire. Mais si une croyance se répand surtout sous l’effet de l’inégalité et du pouvoir, sa diffusion ne peut plus servir de témoignage en sa faveur : elle serait aussi répandue si elle était fausse. L’étude de Solt, Habel et Grant ajoute un point que la simple consolation n’explique pas : les riches aussi sont plus religieux quand l’inégalité monte. Quant aux révoltes religieuses, Marx leur laisse une place, puisqu’il appelle aussi la religion une « protestation contre la misère réelle ».
+- **Attaque tentée :** « Elle sert à consoler, pas à décrire le monde » ne suit pas : une croyance peut faire les deux, et Marx ne tire pas la fausseté de la religion de sa fonction, il la suppose déjà établie. (type : logique, force : decisive)
+- **Défense tentée :** La religiosité varie avec l’inégalité et l’insécurité, pas avec la découverte de preuves. Une croyance dont la force dépend de causes étrangères à la vérité perd son crédit, sauf raisons indépendantes. La religion se comprend alors comme consolation et instrument d’ordre (Marx, 1844 ; Solt, Habel et Grant, 2011), et non comme connaissance de Dieu.
+- **Faits contrôlés :** Marx écrit que, pour l'Allemagne, la critique de la religion est pour l'essentiel terminée (« Für Deutschland ist die Kritik der Religion im Wesentlichen beendigt ») et qu'elle est la condition de toute critique ; il dit la misère religieuse à la fois expression de la misère réelle et protestation contre elle. [imprécis] ; Une étude de nombreux pays sur deux décennies, et des États-Unis sur un demi-siècle, trouve que l’inégalité augmente la religiosité à tous les niveaux de revenu. [exact]
+- **Sources ajoutées :** S-3282, S-3283
 
 ## O-042 Les dieux qui punissent auraient été inventés pour tenir les foules
 

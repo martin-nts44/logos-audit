@@ -474,6 +474,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-02 à 21:27](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=1287s), [V-21 à 13:02](https://www.youtube.com/watch?v=q0HrSuRozPg&t=782s)
 - **Sources :** S-251
 
+### O-091, version 2 (lot R-17)
+
+**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+
+- **Résumé de la tentative :** L'expérience de Libet ne peut pas porter la conclusion : son auteur la refuse. L'argument repose maintenant sur les causes de nos choix, et la défense précise quelle responsabilité est visée.
+- **Élément neuf :** Benjamin Libet, dont l'expérience portait tout l'argument, conclut que le libre arbitre n'est pas exclu. L'argument passe de l'expérience à ce qu'elle illustre : nos choix dépendent de causes que nous n'avons pas choisies (Galen Strawson, 1994).
+- **Argument corrigé :** Nos choix dépendent de l'état de notre cerveau, et cet état dépend de causes que nous n'avons pas choisies : nos gènes, notre passé, notre milieu. Des expériences montrent déjà que certains gestes se préparent avant que nous en ayons conscience, même si leur auteur, Benjamin Libet, n'en concluait pas la fin du libre arbitre. Si le libre arbitre est une illusion, les idées de péché, de mérite et de jugement divin s'effondrent.
+- **Réponse, version 2 :** L'auteur de l'expérience refuse cette conclusion. Benjamin Libet observe que l'on peut encore tout arrêter après le signal du cerveau, et il écrit qu'il reste légitime de tenir les gens pour responsables. Quant aux causes que nous n'avons pas choisies, elles ne suffisent pas à supprimer la liberté. Pour des philosophes comme Harry Frankfurt, est libre celui qui agit selon sa propre volonté, même si cette volonté a une histoire. Nos gènes et notre milieu nous donnent des penchants ; ils ne nous ôtent pas la capacité d'y réfléchir, d'y résister et de changer. Le mot « illusion » est donc affirmé, pas démontré. Et beaucoup de croyants disent que Dieu, justement, juge en connaissant tout ce que chacun a reçu au départ.
+- **Réplique, version 2 :** Des philosophes comme Harry Frankfurt répondent qu’il suffit d’agir selon sa propre volonté pour être responsable. Strawson l’accorde pour la vie courante : on peut ainsi blâmer, corriger, protéger. Mais il parle d’une autre responsabilité, celle qui rendrait juste une peine éternelle. Si je ne suis pour rien, au bout du compte, dans ce que je suis, une telle peine semble injuste. Robert Kane invoque des choix indécis qui nous forment. Mais ce qui départage un choix indécis vient soit de ce que j’étais déjà, soit du hasard, et aucun des deux ne me rend responsable de moi-même jusqu’au bout. Reste un jugement qui guérirait au lieu de punir : l’argument ne le vise pas.
+- **Attaque tentée :** Libet, dont l'expérience porte tout l'argument, en tire la conclusion opposée : la conscience peut arrêter l'acte, le libre arbitre n'est pas exclu et la responsabilité demeure. (type : source, force : decisive)
+- **Défense tentée :** Nul ne peut être la cause de soi. Or une responsabilité capable de justifier un enfer ou un paradis éternels exigerait d’être cause de ce qu’on est, au moins sur les points décisifs. Cette responsabilité n’existe donc pas, que le déterminisme soit vrai ou faux. Le mérite et le jugement divin perdent leur base (Strawson, « argument de base »).
+- **Faits contrôlés :** Libet conclut que la conscience peut arrêter l'acte et que le libre arbitre n'est pas exclu. [exact] ; Libet juge légitime de tenir les personnes pour responsables de leurs actes. [exact] ; Strawson soutient que rien ne peut être cause de soi et que la pleine responsabilité morale l’exigerait, que le déterminisme soit vrai ou faux. Il illustre cette responsabilité par le ciel et l’enfer. (Espaces rétablis dans l’extrait, mal numérisé.) [exact]
+- **Sources ajoutées :** S-3289, S-3290
+
 ## O-092 La physique quantique montre des événements sans cause
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
