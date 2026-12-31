@@ -180,7 +180,11 @@ O-227 ecrivain istanbul_nasuh|O-228 pacioli balance|O-229 dodo lievre|O-230 mer_
 P-090 menines anatomie|P-091 burnand scribe|P-092 theologien emir2|P-093 avadana narcisse|P-096 burnand verite|P-097 theologien ecrivain|P-098 sarajevo scribe|P-099 scribe jerome|P-100 kippour medecin|P-101 mer_rouge haggadah
 P-102 danse_temps echecs|P-103 verite samaritain|P-104 belz aieul|P-105 avadana medecin
 O-239 ecrivain emir2|O-240 scribe theologien|O-241 scribe voyageur|O-242 mer_rouge balance|O-243 sarajevo kippour|O-244 aveugles cosmos|O-245 averroes theologien|O-246 tortues philosophe|O-247 nicee babel|O-248 menines ambassadeurs
-P-108 avadana anatomie|P-109 temeraire lievre|P-110 istanbul_nasuh astronome|P-111 sughrat ecrivain|P-112 cartes istanbul_nasuh|P-113 vague theologien|P-114 mai mains|P-115 aieul narcisse|P-116 vanite voyageur|P-117 gita ambassadeurs`.trim().split(/[|\n]/).map((l) => { const [id, ...n] = l.split(' '); return [id, n.join(' ')]; }));
+P-108 avadana anatomie|P-109 temeraire lievre|P-110 istanbul_nasuh astronome|P-111 sughrat ecrivain|P-112 cartes istanbul_nasuh|P-113 vague theologien|P-114 mai mains|P-115 aieul narcisse|P-116 vanite voyageur|P-117 gita ambassadeurs
+O-251 vinaigre etoiles|O-252 colere vague|O-253 temeraire aveugles|O-254 oeuf_dor samaritain|O-255 socrate josue|O-256 averroes philosophe|O-257 dodo sarajevo|O-258 cartes negrier
+P-120 danse_temps etoiles|P-121 cosmos sughrat|P-122 vinaigre moine|P-123 montee horizon|P-124 derviches etoiles|P-125 shankara saraswati|P-126 mains horizon|P-127 menines astronome
+O-263 echecs narcisse|O-264 ani anatomie|O-265 mari scribe|O-266 ani temple|O-267 oeuf_dor orrery|O-268 istanbul_nasuh horizon|O-269 oiseaux ecrivain|O-270 raison medecin
+P-132 vanite horizon|P-133 aveugles socrate|P-134 ecrivain sughrat|P-135 medecin burnand|P-136 scribe burnand|P-137 anatomie moine|P-138 arjuna etoiles|P-139 munis vanite`.trim().split(/[|\n]/).map((l) => { const [id, ...n] = l.split(' '); return [id, n.join(' ')]; }));
 
 /** Nombre stable tiré d'un identifiant : deux pages voisines ne montrent pas les mêmes tableaux. */
 const rang = (id: string) => [...id].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
