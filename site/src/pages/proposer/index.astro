@@ -59,7 +59,7 @@ const faux = (c: Champ) => erreurs[c] ? 'true' : undefined;
             <p>{typo(t.ferme.raison)}</p>
             <p class="boutons"><a class="bouton" href={GITHUB_PROPOSER}>{t.ferme.bouton}</a></p>
             <p class="petit">{typo(t.ferme.public)} <a href="/charte">Charte</a></p>
-            {vise && <p class="petit">{typo(t.ferme.numero)} <strong>{vise.id}</strong>, {typo(vise.titre)}</p>}
+            {vise && <p class="petit"><span>{typo(t.ferme.numero)}</span> <strong>{vise.id}</strong> <span>{typo(vise.titre)}</span></p>}
           </div>
           <Diptyque paire="proposer" />
         </header>

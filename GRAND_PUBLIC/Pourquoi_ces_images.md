@@ -42,6 +42,10 @@ Depuis le 2026-12-29, chaque grande page porte aussi deux peintures, toujours un
 <br><sub><b>Remonter à l'origine.</b> À gauche, La Tour de Babel (Pieter Bruegel l'Ancien, 1563). À droite, Istanbul (Matrakçı Nasuh, 1537).</sub>
 </p>
 
+### Au fil de la lecture
+
+Depuis le 2026-12-31, chaque argument, chaque texte ancien et chaque échange du débat porte deux ou trois tableaux. Ils suivent **le sujet**, puis **la religion dont on parle** : *Job et ses amis* (Ilia Répine, 1869) pour la souffrance, *Les Aveugles et l'éléphant* (Hanabusa Itchō, 1888) pour la diversité des religions, *Narcisse* (Le Caravage) pour l'idée que nous aurions fait Dieu à notre image. Soixante-douze œuvres s'ajoutent ainsi : juives, chrétiennes, musulmanes, hindoues, bouddhistes, et des peintures de philosophes et de savants. Sous chacune, une question. Elle ne dit jamais qui a raison, et le choix ne dépend ni du camp ni du verdict.
+
 ## Vos questions
 
 **Pensez-vous que Dieu ressemble à l'homme de la bannière ?** Non, nous n'en disons rien. L'Église catholique elle-même enseigne que Dieu [n'est ni homme ni femme, et qu'il est pur esprit](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_6_man.html).
@@ -50,9 +54,9 @@ Depuis le 2026-12-29, chaque grande page porte aussi deux peintures, toujours un
 
 **Pourquoi ne pas avoir changé sa couleur de peau ?** Parce que nous montrons l'œuvre telle qu'elle est. La modifier reviendrait à donner notre avis sur l'apparence de Dieu, et ce n'est pas notre sujet. D'autres ont fait ce choix : en 2017, Harmonia Rosales a peint Dieu et Adam en femmes noires. [Certains l'ont accusée de blasphème](https://theweek.com/speedreads/704224/chicago-artist-portrays-god-adam-black-women-called-disgrace), [d'autres d'appropriation culturelle](https://www.americamagazine.org/arts-culture/2017/06/06/afro-latina-artist-reimagines-michelangelos-creation-adam/). Elle avait le droit de peindre Dieu ainsi, comme Michel-Ange à sa façon.
 
-**Ma religion interdit de représenter Dieu ou les prophètes.** Nous le savons, et nous ne voulons blesser personne. La Bible hébraïque [interdit les images sculptées](https://www.sefaria.org/Exodus.20.4), Maïmonide écrit que Dieu [n'a ni corps ni forme](https://www.sefaria.org/Mishneh_Torah%2C_Foundations_of_the_Torah.1.8), et le Coran dit que [rien ne Lui ressemble](https://quran.com/42/11). Dieu et Jésus n'apparaissent ici que dans des œuvres catholiques, montrées comme des œuvres d'art. Muhammad n'est représenté nulle part, et les œuvres du monde musulman montrent des savants, des lecteurs, des musiciennes, une ville, une forêt et une machine, jamais un prophète.
+**Ma religion interdit de représenter Dieu ou les prophètes.** Nous le savons, et nous ne voulons blesser personne. La Bible hébraïque [interdit les images sculptées](https://www.sefaria.org/Exodus.20.4), Maïmonide écrit que Dieu [n'a ni corps ni forme](https://www.sefaria.org/Mishneh_Torah%2C_Foundations_of_the_Torah.1.8), et le Coran dit que [rien ne Lui ressemble](https://quran.com/42/11). Dieu, Jésus et les prophètes de la Bible n'apparaissent ici que dans des œuvres du monde chrétien, montrées comme des œuvres d'art, et jamais sur une page du site qui parle seulement de l'islam. Muhammad n'est représenté nulle part, et les œuvres du monde musulman montrent des savants, des lecteurs, des musiciennes, des animaux et des villes, jamais un prophète. Les dieux hindous et le Bouddha sont montrés comme leurs propres fidèles les peignent.
 
-**Pourquoi seulement le catholicisme et l'islam sunnite ?** C'est un choix du responsable du projet, pas un classement. Le judaïsme, les autres chrétiens, les chiites, les religions d'Asie et les athées ont la même place dans la discussion. Une œuvre à proposer ? [Dites-le-nous](https://github.com/martin-nts44/logos-audit/issues/new/choose).
+**Pourquoi ces religions ?** En tête des grandes pages, les œuvres vont par deux : une du monde catholique, une du monde sunnite. C'est un choix du responsable du projet, pas un classement. Dans les arguments, les tableaux suivent le sujet et la religion concernée. Toutes les religions et les athées ont la même place dans la discussion. Une œuvre à proposer ? [Dites-le-nous](https://github.com/martin-nts44/logos-audit/issues/new/choose).
 
 **Des images religieuses pour un projet neutre ?** La remarque est juste. Nous les avons choisies parce qu'elles racontent bien nos trois verbes. Elles ne changent rien aux verdicts : la même grille sert pour tous les arguments, dans les deux sens.
 

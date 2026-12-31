@@ -548,7 +548,7 @@
  },
  "Comptés automatiquement à partir des fichiers du projet, le {0}.": {
   "page": "/avancement",
-  "ex": "Comptés automatiquement à partir des fichiers du projet, le 30 décembre 2026."
+  "ex": "Comptés automatiquement à partir des fichiers du projet, le 31 décembre 2026."
  },
  "Confidentialité": {
   "page": "/"
@@ -1705,9 +1705,8 @@
  "Nouveau Testament et textes grecs": {
   "page": "/textes"
  },
- "Numéro à rappeler dans votre message : <1>O-{0}</1>, Des enfants naissent pour souffrir et mourir : maladies de naissance et cancers": {
-  "page": "/proposer?type=contestation&argument=O-012",
-  "ex": "Numéro à rappeler dans votre message : <1>O-012</1>, Des enfants naissent pour souffrir et mourir : maladies de naissance et cancers"
+ "Numéro à rappeler dans votre message": {
+  "page": "/proposer?type=contestation&argument=O-012"
  },
  "Objections entendues en ligne": {
   "page": "/"

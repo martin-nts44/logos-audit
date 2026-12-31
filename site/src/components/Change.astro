@@ -11,6 +11,6 @@ const noms = [...new Set([c.avant, c.apres])].flatMap((v) => (v ? [verdicts[v].n
 ---
 
 <span class="change">
-  <a href={`/arguments/${c.id}`}>{typo(c.titre ?? '')}</a>
-  <span class="petit">{noms.map((n, i) => <>{i > 0 && ' → '}<span>{n}</span></>)}</span>
+  <a href={`/arguments/${c.id}`}>{typo(c.titre ?? '')}</a>{' '}
+  <span class="petit">{noms.map((n, i) => <>{i > 0 && <span class="fleche" aria-hidden="true" />}<span>{n}</span></>)}</span>
 </span>

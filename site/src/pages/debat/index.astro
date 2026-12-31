@@ -101,7 +101,7 @@ const questions = [...d.questions].sort((a, b) => rang(a.par) - rang(b.par) || r
               <span>
                 {typo(q.titre)}
                 <span class="petit bloc">
-                  <span>{d.equipes[q.par]}</span> → <span>{d.equipes[q.cible]}</span>. <span>{t.issues[q.issue] ?? q.issue}</span>
+                  <span>{d.equipes[q.par]}</span><span class="fleche" aria-hidden="true" /><span>{d.equipes[q.cible]}</span>. <span>{t.issues[q.issue] ?? q.issue}</span>
                 </span>
               </span>
             </summary>

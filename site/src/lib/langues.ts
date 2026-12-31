@@ -20,7 +20,7 @@ export interface Langue {
   mois?: readonly string[];
 }
 
-/** Les douze langues les plus parlées, puis celles demandées pour leur lien avec les textes étudiés. */
+/** Les onze langues les plus parlées (Ethnologue 2025), l'allemand, puis celles demandées pour leur lien avec les textes étudiés. */
 export const LANGUES: readonly Langue[] = [
   { code: 'fr', nom: 'Français', francais: 'français', html: 'fr', dir: 'ltr', intl: 'fr-FR' },
   { code: 'en', nom: 'English', francais: 'anglais', html: 'en', dir: 'ltr', intl: 'en-GB' },

@@ -230,6 +230,15 @@ html.avec-js .sans-js {
   }
 }
 
+/* Flèche entre deux mots : elle suit le sens de lecture. */
+.fleche::before {
+  content: '\2192';
+  margin-inline: 0.35em;
+}
+[dir='rtl'] .fleche::before {
+  content: '\2190';
+}
+
 /* ---------- Site dans une autre langue ---------- */
 
 /* L'arabe, l'ourdou, l'hébreu, le syriaque et les écritures de l'Inde ne supportent pas les lettres serrées,

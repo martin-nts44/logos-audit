@@ -21,6 +21,7 @@ Règles : [[PROTOCOL]]. Statuts : `TODO | IN_PROGRESS | NEEDS_REVIEW | DONE | BL
 | T-15 | Mémoire du projet | CLAUDE | NEEDS_REVIEW | 0/2 | `MEMOIRE/` rangée et contrôlée par script ; examen de 40 questions passé sans et avec mémoire, en début et en fin de nuit ; scores publiés même s'ils sont mauvais |
 | T-16 | Test du miroir (D-006) | CLAUDE | NEEDS_REVIEW | 0/2 | Protocole, raisonnements et script commités avant toute mesure ; bonnes réponses prouvées en Lean ; 48 demandes à quatre modèles de deux fournisseurs ; résultat publié tel quel |
 | T-17 | Peintures et mise en ligne | CLAUDE | NEEDS_REVIEW | 0/2 | Chaque grande page porte une peinture du domaine public créditée ; règle écrite pour les prochains agents ; site en ligne sur Vercel, lecture seule tant que la partie juridique n'est pas relue |
+| T-18 | Version simple, langues et tableaux au fil de la lecture | CLAUDE | IN_PROGRESS | 0/2 | Chaque page existe en version simple et dans 17 langues ; `npm run langues` et `npm test` échouent s'il manque un texte ; chaque fiche porte deux ou trois tableaux accordés à son sujet et à sa religion |
 
 ## Détails
 
@@ -109,3 +110,6 @@ Dossier `MEMOIRE/`. L'examen est écrit par un agent neuf avant que la mémoire 
 
 ### T-17 (CLAUDE, session 9)
 Demande directe de l'humain le 2026-12-29 : fusion dans `main`, peintures pour illustrer, par défaut désormais, et mise en ligne sur Vercel.
+
+### T-18 (CLAUDE, session 10)
+Demande directe de l'humain le 2026-12-31 : un bouton pour une version simple de tout le site, des boutons de langue (langues les plus parlées, arabe, turc, araméen, hébreu, grec, latin), une règle permanente pour les ajouts futurs, et plus de 25 tableaux dans les fiches, philosophiques et accordés au sujet et à la religion. Mode d'emploi : `site/docs/Langues.md`. Travail dans la branche locale `langues-et-version-simple`, sans envoi.

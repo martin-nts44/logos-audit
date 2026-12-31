@@ -4,6 +4,8 @@
 
 **[Ouvrir le site : croire-douter-verifier.vercel.app](https://croire-douter-verifier.vercel.app)**
 
+Chaque page existe en **version complète** et en **version simple**, et se lit en 17 langues, dont l'arabe, l'hébreu, le grec, le turc, le latin et l'araméen. Des IA ont traduit ces textes, et aucune personne parlant ces langues ne les a encore relus. [Comment ça marche](site/docs/Langues.md).
+
 **Peut-on prouver que Dieu existe ? Que valent les preuves, et que valent les objections ?**
 
 Ce projet passe au crible les arguments pour et contre Dieu avec la même grille dans les deux sens. Des IA cherchent, écrivent et se contredisent. Chaque affirmation a une source, et les preuves logiques sont vérifiées par ordinateur. Tout est public et refaisable.

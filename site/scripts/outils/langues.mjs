@@ -49,12 +49,16 @@ export const reperes = t => (t.match(/<\/?\d+\/?>|\{\d+\}/g) ?? []).sort().join(
 
 /** Lettres attendues dans chaque langue. Le latin seul ne prouve rien : on cherche aussi les mots français restés là. */
 const ECRITURES = { ru: 'Cyrillic', zh: 'Han', hi: 'Devanagari', bn: 'Bengali', ar: 'Arabic', ur: 'Arabic', el: 'Greek', he: 'Hebrew', syc: 'Syriac' };
+const INVARIABLES = new Set(['logos', 'audit', 'vercel.com', 'youtube.com', 'npm']);
 export function defaut(code, francais, texte) {
   if (typeof texte !== 'string' || !texte.trim()) return 'vide';
   if (reperes(francais) !== reperes(texte)) return `repères différents (${reperes(francais) || 'aucun'} → ${reperes(texte) || 'aucun'})`;
   const e = ECRITURES[code], mots = francais.match(/\p{Ll}{3,}/gu) ?? [];
+  // Les noms propres (« EB Garamond, Ysabeau Office ») peuvent rester en lettres latines : on compte seulement le reste.
+  const noms = new Set(francais.match(/\p{Lu}[\p{L}.]*/gu) ?? []);
+  const reste = texte.replace(/[\p{Script=Latin}.]+/gu, m => noms.has(m) || INVARIABLES.has(m) ? '' : m);
   if (e && mots.length > 3) {
-    const n = (texte.match(new RegExp(`\\p{Script=${e}}`, 'gu')) ?? []).length, latin = (texte.match(/\p{Script=Latin}/gu) ?? []).length;
+    const n = (texte.match(new RegExp(`\\p{Script=${e}}`, 'gu')) ?? []).length, latin = (reste.match(/\p{Script=Latin}/gu) ?? []).length;
     if (n < latin) return 'pas écrit dans la bonne écriture';
   }
   if (code !== SIMPLE && mots.length > 5 && texte === francais) return 'resté en français';

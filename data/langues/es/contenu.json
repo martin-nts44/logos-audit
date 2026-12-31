@@ -1761,6 +1761,13 @@
   "r": "El silencio de Flavio Josefo pesa poco si el pueblo era pequeño. Habría habido pocas víctimas. Herodes era capaz de una orden así, y un hecho local podía olvidarse.",
   "q": "Un hecho posible no ha ocurrido necesariamente. Una sola fuente lo cuenta, y Lucas cuenta otra cosa. Queda una duda seria, pero no una prueba de que sea inventado."
  },
+ "O-137": {
+  "e": "5228d0f1ac",
+  "t": "Prodigios en la muerte de Jesús que nadie más señala",
+  "a": "En la muerte de Jesús, Mateo describe tinieblas y un terremoto. También salen muertos de los sepulcros. Muchas personas los habrían visto. Nadie más habla de esos muertos que volvieron. Hechos así deberían haber dejado huellas.",
+  "r": "Marcos y Lucas también hablan de las tinieblas. No son necesariamente testigos independientes. Solo los muertos que vuelven son propios de Mateo. Sobre esos muertos, el testimonio es muy débil.",
+  "q": "El título va demasiado lejos en lo de las tinieblas. Pero otros autores cristianos tenían fuertes razones para hablar de los muertos que volvieron. Verlo como una imagen sigue siendo posible, pero ya no es el sentido literal."
+ },
  "O-138": {
   "e": "f554cb7171",
   "t": "El final de Marcos y la mujer adúltera se añadieron después",
@@ -2411,6 +2418,13 @@
   "a": "Unos investigadores leyeron el Génesis saltando letras. Encuentran nombres de rabinos cerca de sus fechas, más de lo que cabría por azar. El autor del texto conocía, pues, el futuro.",
   "r": "Los autores podían elegir entre varios apodos para cada rabino. Con la misma libertad, se encuentra un resultado parecido en la novela Guerra y paz. Con expertos independientes, no aparece nada.",
   "q": "Los autores dicen haber seguido reglas fijadas por un experto. Elegir los apodos exigiría una competencia real."
+ },
+ "P-041": {
+  "e": "a252fce2b7",
+  "t": "La Sábana Santa de Turín sería la tela de Jesús",
+  "a": "Esta tela lleva la imagen de un hombre crucificado. La datación que la situaba en la Edad Media está en discusión. Otra medición es compatible con una tela antigua. Sería la de Jesús.",
+  "r": "Tres laboratorios la fecharon en la Edad Media. Sus resultados difieren en unos cien años. Para volver a la época de Jesús, haría falta un error de trece siglos. La otra medición supone condiciones desconocidas durante siglos.",
+  "q": "Solo se analizó una esquina de la tela, y eso es una verdadera debilidad. Un nuevo análisis estaría justificado. El origen de la imagen sigue discutido."
  },
  "P-042": {
   "e": "68acd1f4e1",

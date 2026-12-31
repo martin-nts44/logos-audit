@@ -27,6 +27,8 @@ date: 2026-12-29
 ## Décisions, et pourquoi
 
 - **Des peintures par défaut** (demande du responsable, 2026-12-29) : toute page publique est illustrée, sans qu'on ait à le demander, par une œuvre du monde catholique et une œuvre du monde sunnite. Règle complète dans `CLAUDE.md` et `AGENTS.md`.
+- **Deux versions et toutes les langues** (demande du responsable, 2026-12-31) : tout texte ajouté au site existe en version complète et simple, et dans les 17 langues. Étapes : `site/docs/Langues.md`. Le contrôle est automatique (`npm run langues`, `npm test`).
+- **Tableaux au fil de la lecture** (même jour) : deux ou trois par fiche, choisis selon le sujet et la religion, avec une question philosophique. `site/src/lib/au-fil.ts`.
 - **Site en lecture seule.** Un avis sur Dieu peut révéler une croyance : on ne garde aucun texte de visiteur avant l'analyse d'impact et la relecture juridique. Les propositions passent par GitHub.
 - **On n'annonce pas « prouver Dieu ».** L'idée de départ était de marquer l'histoire de l'IA avec une preuve. Aucune donnée ne le permet, et des chatbots donnent déjà 99,9 % à qui le demande. Le résultat utile est de dire, preuve à l'appui, ce qui tient et ce qui ne tient pas.
 - **Même échelle dans les deux sens.** La demande était de réfuter les objections contre Dieu. On cherche vraiment la meilleure réponse, mais une objection qui résiste reste écrite. Sans cela, personne ne pourrait se fier au reste.
