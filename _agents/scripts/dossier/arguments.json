@@ -5117,6 +5117,186 @@
   "sens": "contre"
  },
  {
+  "id": "O-251",
+  "titre": "Le Ciel suit sa marche : il ne récompense pas les bons et ne punit pas les méchants",
+  "argument": "« La marche du Ciel est constante. Elle ne dure pas pour Yao, elle ne cesse pas pour Jie. » Yao est le roi modèle, Jie le tyran. Pour Xunzi, les saisons, la pluie et les éclipses sont les mêmes sous un bon et sous un mauvais règne. Ce qui change, c’est ce que les hommes en font : des réserves, des digues, des lois justes, ou le contraire. On prie pour la pluie et il pleut ? Il aurait plu sans prière. Le vrai mauvais présage est un champ mal labouré ou un pouvoir cruel. Un peuple ne doit donc ni accuser le Ciel de ses malheurs, ni attendre de lui sa réussite.",
+  "defenseur": "Xunzi, penseur confucéen, IIIe siècle av. J.-C.",
+  "cible": "L’idée qu’un Ciel ou un Dieu récompense et punit les peuples en ce monde par la nature et par l’histoire ; pas l’existence d’un Dieu créateur, ni un jugement après la mort",
+  "natures": [
+   "philosophie",
+   "theologie",
+   "histoire"
+  ],
+  "reponse": "Les moïstes, avant lui, soutenaient l’inverse : le Ciel est un agent juste, qui récompense et punit. Xunzi ne les réfute pas par une enquête, il décrit autrement les mêmes faits. Ensuite, une marche régulière n’exclut pas une volonté. Un croyant peut dire que Dieu a voulu un monde stable, où semer et récolter ait un sens, et que la ruine d’un mauvais règne est justement la sanction, inscrite dans l’ordre des choses. Jésus dit aussi que la pluie tombe sur les justes et les injustes (Matthieu 5, 45), et il y voit la bonté de Dieu, pas son absence. Enfin, le jugement peut venir après la mort.",
+  "replique": "Cette réponse abandonne la doctrine visée. Si la sanction passe par les récoltes perdues et les révoltes, elle suit les causes que Xunzi nomme, et l’on peut tout prévoir sans parler de volonté. Les moïstes, eux, promettaient davantage : un Ciel qui intervient selon le mérite. Or une sécheresse ne choisit pas les villages coupables. Xunzi garde donc un acquis solide : devant un malheur public, il faut chercher les causes et les fautes humaines avant un message du ciel. Mais son texte ne va pas plus loin. Il ne montre pas que l’ordre constant du monde n’a pas d’auteur, et il ne dit rien contre une justice après la mort.",
+  "changerait": "Des relevés sérieux montrant que pluies, séismes ou épidémies suivent la conduite morale des peuples, une fois écartées les causes humaines ordinaires, renverseraient l’argument.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5451",
+   "S-5452",
+   "S-5453"
+  ],
+  "lot": "A23",
+  "sens": "contre"
+ },
+ {
+  "id": "O-252",
+  "titre": "Un Ciel qui gronde par des catastrophes aurait mieux fait de choisir de bons rois",
+  "argument": "Sous les Han, des lettrés enseignent que le Ciel avertit les mauvais souverains : il envoie d’abord des calamités, puis des prodiges, avant de laisser venir la ruine. Wang Chong répond que ce Ciel-là serait bien maladroit. S’il peut réprimander exprès, il peut aussi exprès donner le trône à un sage, et n’avoir plus rien à corriger. Au lieu de cela, il ferait de mauvais princes, puis se fatiguerait à les gronder. De plus, vouloir suppose des désirs, et des organes pour les éprouver : rien de tel dans le Ciel. Les choses naissent d’elles-mêmes, comme un enfant naît sans que ses parents l’aient façonné. Une catastrophe n’est donc pas une lettre à déchiffrer.",
+  "defenseur": "Wang Chong, lettré chinois, Lunheng, Ier siècle",
+  "cible": "La lecture des catastrophes et des prodiges comme des avertissements envoyés par une puissance qui gouverne tout ; pas l’existence de Dieu, ni une révélation par la parole",
+  "natures": [
+   "philosophie",
+   "theologie",
+   "histoire"
+  ],
+  "reponse": "Avertir n’est pas forcément une maladresse. Nommer d’office des princes parfaits enlèverait aux hommes la charge de se gouverner ; un avertissement leur laisse le choix de changer. Dans le livre de Jonas, Ninive est menacée, se repent, et la menace tombe. Ensuite, dire que le Ciel n’a pas de bouche vise un Ciel matériel : un Dieu esprit n’en a pas besoin pour vouloir. Enfin, Wang Chong n’est pas aussi net qu’on le dit. Dans d’autres chapitres, il admet des signes favorables à la naissance des grands hommes et vante ceux de sa propre dynastie. Il refuse la réprimande, pas tous les présages.",
+  "replique": "L’exemple de Jonas aide surtout Wang Chong. À Ninive, un prophète parle avant l’événement, et les habitants comprennent que leur conduite est en cause. Une inondation, seule, ne dit ni qui est visé, ni pour quelle faute ; elle noie des paysans pour corriger un roi. Le respect de la liberté n’explique pas un message aussi obscur, envoyé à d’autres que le coupable. L’argument garde donc sa force contre ceux qui lisent un séisme comme un reproche sans autre preuve. Il en a moins contre une religion où une parole claire précède le signe. Quant aux présages favorables de Wang Chong, ils montrent un auteur en désaccord avec lui-même, pas une erreur dans cet argument.",
+  "changerait": "Des catastrophes annoncées avant les faits, avec le coupable et la faute nommés, et vérifiées par des témoins neutres, rendraient crédible l’idée d’un avertissement.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5454",
+   "S-5455"
+  ],
+  "lot": "A23",
+  "sens": "contre"
+ },
+ {
+  "id": "O-253",
+  "titre": "De la fumée on ne peut pas toujours conclure au feu, encore moins conclure à Dieu",
+  "argument": "Toute preuve de l’invisible part d’une règle : où il y a fumée, il y a feu ; où il y a un effet, il y a un auteur. D’où sait-on que la règle vaut toujours ? Pas des yeux : ils ne voient ni le passé, ni l’avenir, ni tous les cas. Pas d’un autre raisonnement : il lui faudrait une règle à son tour, sans fin. Pas de la parole d’autrui : il faudrait déjà savoir qu’elle est fiable. Les Carvaka, matérialistes de l’Inde, en concluent que seule la perception fait connaître. Dieu, l’âme et l’autre monde, que personne ne perçoit, ne peuvent donc pas être prouvés. Le seul souverain qu’on constate est le roi de la terre.",
+  "defenseur": "L’école Carvaka (ou Lokayata), telle que Madhava l’expose au XIVe siècle ; ses propres traités sont perdus pour l’essentiel",
+  "cible": "Les preuves de Dieu, de l’âme ou de l’au-delà qui vont d’une chose vue à une chose que personne ne peut voir ; pas la foi fondée autrement",
+  "natures": [
+   "philosophie",
+   "logique"
+  ],
+  "reponse": "Les adversaires indiens des Carvaka ont répondu vite. Celui qui dit « aucun raisonnement ne fait connaître » le soutient par un raisonnement, et se coupe la parole. Il conclut aussi de vos mots à vos pensées, qu’il ne voit pas. Gangesha, de l’école Nyaya, ajoute que personne ne vit ainsi : qui veut du feu cherche du bois, qui veut répondre fait confiance au sens des mots. Le doute doit s’arrêter là où il rend toute action absurde. Une règle peut donc être fiable sans qu’on ait vu tous les cas. Et si l’on refuse tout raisonnement sur l’invisible, les atomes tombent avec Dieu.",
+  "replique": "La version stricte est perdue : elle se contredit. Mais une version plus prudente existe, et certains témoignages l’attribuent à l’école elle-même. On garde les raisonnements tirés de l’expérience, comme de la fumée au feu, parce qu’on a vu les deux ensemble et qu’on peut aller vérifier. On se méfie de ceux dont la conclusion n’a jamais été observée, même une fois. Les atomes de la physique d’aujourd’hui passent l’épreuve, car ils permettent des prédictions que l’on contrôle. Un auteur du monde n’a pas été vu à côté d’autres mondes. Cela n’interdit pas de le tenir pour la meilleure explication ; cela retire à cette conclusion la certitude de la fumée et du feu.",
+  "changerait": "Une preuve de Dieu qui n’utilise aucune règle étendue au-delà de l’expérience, ou qui permette une prédiction contrôlable, échapperait à la version prudente.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5456",
+   "S-5457",
+   "S-5458"
+  ],
+  "lot": "A23",
+  "sens": "contre"
+ },
+ {
+  "id": "O-254",
+  "titre": "Dieu n’a pas pu créer par pitié : avant le monde, personne ne souffrait",
+  "argument": "Un être intelligent agit par intérêt ou par bonté. Un Dieu qui a tout n’a pas d’intérêt à créer. Reste la bonté, comprise comme pitié. Or la pitié est le désir d’ôter la douleur d’un autre. Avant la création, les âmes n’avaient ni corps ni organes, donc aucune douleur : il n’y avait rien à soulager. Dira-t-on que Dieu a eu pitié de ceux qui souffrent dans le monde ? On tourne en rond : la création viendrait de la pitié, et la pitié de la création. Enfin, un Dieu poussé par la pitié n’aurait fait que des êtres heureux. Le Samkhya préfère une nature sans pensée, qui agit comme le lait coule pour le veau.",
+  "defenseur": "Vachaspati Mishra, commentaire de la strophe 57 de la Samkhya-karika, vers le IXe ou le Xe siècle",
+  "cible": "Un créateur comblé qui aurait fait le monde par compassion, là où des âmes l’attendent ; pas un Dieu qui créerait pour une autre raison",
+  "natures": [
+   "philosophie",
+   "theologie",
+   "logique"
+  ],
+  "reponse": "Le Vedanta a deux réponses. La première : Dieu crée par jeu (lila), sans manque ni but, comme on respire ; Shankara écarte ainsi l’idée que Dieu ait besoin d’un but pour créer. La seconde : le monde n’a pas de commencement. Les âmes portent déjà le poids de leurs actes passés, et Dieu en tient compte. Il n’y a pas de premier moment, donc pas de cercle, et l’inégalité des sorts ne vient pas de lui. Un chrétien ou un musulman dira autre chose : la bonté n’est pas seulement la pitié. Donner l’existence et la joie à qui n’avait rien est un bien, même si personne ne souffrait de ne pas exister.",
+  "replique": "Chaque réponse sauve Dieu en quittant la thèse visée. Si le monde est un jeu, il n’est pas né de la compassion, et l’on peut demander si un être bon joue avec des vies qui souffrent. Si les actes passés expliquent tout, Vachaspati demande à quoi sert encore un surveillant. Reste l’idée d’un don de l’existence. Elle échappe au cercle, et c’est la meilleure. Mais elle rencontre sa dernière remarque : celui qui donne par pure bonté, sans y être obligé, ne donnerait pas aussi des vies écrasées de douleur. On revient alors au problème du mal. L’argument ne prouve donc pas l’absence de créateur ; il montre que la compassion seule n’explique pas la création.",
+  "changerait": "Une raison de créer qui ne soit ni un manque, ni une pitié sans objet, et qui explique aussi les vies malheureuses, répondrait à l’argument entier.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5459",
+   "S-5460",
+   "S-5461"
+  ],
+  "lot": "A23",
+  "sens": "contre"
+ },
+ {
+  "id": "O-255",
+  "titre": "Un dieu qui ne risque rien ne peut être ni courageux ni sage",
+  "argument": "On dit qu’un dieu a toutes les vertus. Lesquelles ? Le courage se montre dans la peine et le danger : rien ne menace un dieu. La tempérance consiste à résister à des plaisirs : il faudrait qu’ils le tentent. La prudence choisit entre le bien et le mal : à quoi bon, pour qui aucun mal n’est possible ? Raisonner sert à passer du clair à l’obscur : rien ne lui est obscur. La justice règle les rapports entre hommes : elle ne concerne pas les dieux. Il faut donc choisir. Ou ce dieu peut souffrir, hésiter, être tenté, et il est fragile comme tout vivant ; ou il est à l’abri de tout, et nos mots de vertu ne s’appliquent plus à lui. Or comment tenir pour un dieu un être sans aucune vertu ?",
+  "defenseur": "Cotta, le sceptique que Cicéron fait parler en 45 av. J.-C., dans un passage nourri des objections de Carnéade (IIe siècle av. J.-C.)",
+  "cible": "Un dieu invulnérable à qui l’on attribue toutes les vertus humaines au sens propre, comme chez les stoïciens ; pas un Dieu dont on parle par analogie",
+  "natures": [
+   "philosophie",
+   "theologie",
+   "logique"
+  ],
+  "reponse": "Thomas d’Aquin accorde la moitié de l’argument. Tempérance et courage règlent des passions ; Dieu n’en a pas ; on ne les dit donc de lui que par image. Mais d’autres vertus ne supposent ni peur ni manque : donner, être juste, être généreux. Elles sont dans la volonté, et Dieu peut les avoir vraiment. De même, la sagesse n’est pas forcément une recherche pas à pas. Voir d’un coup ce que nous trouvons lentement est savoir mieux, pas moins. Les vertus de lutte seraient des remèdes à nos faiblesses, non le sommet du bien. Les chrétiens ajoutent qu’en Jésus, Dieu a connu la peur et la tentation.",
+  "replique": "La réponse sauve la justice et la bonté, et c’est beaucoup. Elle a pourtant un prix. Une grande part de ce que nous admirons, tenir malgré la peur, pardonner malgré la blessure, rester fidèle quand cela coûte, n’existe pas en Dieu au sens propre. Le dire modèle de toutes les vertus devient inexact : il est bon autrement que nous. L’incarnation répond pour les seuls chrétiens, et elle confirme l’intuition de départ, puisqu’il a fallu une vie vulnérable pour montrer le courage. L’argument ne prouve donc pas qu’aucun dieu n’existe. Selon Cicéron, Carnéade ne le voulait d’ailleurs pas : il montrait que les stoïciens n’avaient rien expliqué.",
+  "changerait": "Une description du courage ou de la maîtrise de soi qui garde leur sens ordinaire sans aucun risque ni tentation ferait tomber l’argument.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5462",
+   "S-5463",
+   "S-5464",
+   "S-5473"
+  ],
+  "lot": "A23",
+  "sens": "contre"
+ },
+ {
+  "id": "O-256",
+  "titre": "Si le prophète dit ce que dit la raison, il est inutile ; s’il dit le contraire, il a tort",
+  "argument": "Un homme se présente avec un message de Dieu. Deux cas. Ou ce message s’accorde avec la raison : alors nous pouvions le trouver sans lui, et le prophète est de trop. Ou il la contredit : alors il faut le refuser, car la raison est ce que Dieu nous a donné pour juger, et c’est elle qui devrait reconnaître un vrai prophète. Dans les deux cas, on se passe de lui. Cela vaut pour la morale : voler était mal avant tout livre. Cela vaut pour les rites : pourquoi honorer telle colline plutôt que sa voisine ? Un Créateur peut exister, mais il n’a pas besoin de messagers.",
+  "defenseur": "Ibn al-Rawandi, IXe siècle, dans le Livre de l’émeraude, qui attribue l’argument aux « Barahima » ; le livre est perdu et connu par ses adversaires",
+  "cible": "La nécessité d’un prophète ou d’un livre révélé, en particulier dans l’islam ; pas l’existence de Dieu",
+  "natures": [
+   "philosophie",
+   "theologie",
+   "logique"
+  ],
+  "reponse": "Les deux cas ne sont pas les seuls. Un message peut porter sur ce que la raison laisse ouvert : comment prier, ce que Dieu a décidé librement, ce qui suit la mort. Il n’est alors ni inutile ni contraire à la raison. Et même dans le premier cas, « trouvable » ne veut pas dire « trouvé ». Thomas d’Aquin note que sans révélation, la vérité sur Dieu ne serait connue que de peu de gens, après longtemps, et mêlée d’erreurs. Un médecin nous dit ce que nous aurions pu découvrir en dix ans : il n’est pas de trop. Des théologiens mutazilites ont travaillé longuement à répondre sur ces deux points.",
+  "replique": "Le dilemme est donc incomplet, et la conclusion « tout prophète est inutile » ne suit pas. Il en reste deux choses. D’abord la seconde branche : un message qui contredit ce que l’on sait vraiment doit être relu ou refusé, et beaucoup de croyants l’admettent. Ensuite, le cas ajouté par la critique crée une difficulté. Si le message porte sur ce que la raison ne peut pas contrôler, comment distinguer un vrai prophète d’un faux ? Le médecin se juge à ses guérisons. Ici, il faut un autre signe, par exemple un miracle, et Ibn al-Rawandi demandait justement qui l’avait vu. L’argument devient une demande de preuve, sérieuse, mais plus modeste.",
+  "changerait": "Un moyen sûr de reconnaître un vrai message sur des points que la raison ne peut pas contrôler ôterait presque toute sa force à ce qui reste.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5465",
+   "S-5466",
+   "S-5467"
+  ],
+  "lot": "A23",
+  "sens": "contre"
+ },
+ {
+  "id": "O-257",
+  "titre": "La Torah promet une longue vie à qui épargne la mère oiseau, et l’enfant obéissant tombe et meurt",
+  "argument": "Le Deutéronome demande de laisser partir la mère avant de prendre les petits, « afin que tu sois heureux et que tu aies une longue vie ». Il promet la même chose à qui honore ses parents. Le Talmud raconte ceci. Un père dit à son fils de monter chercher des oisillons. Le fils obéit, laisse partir la mère, prend les petits, et se tue en redescendant. Il accomplissait ensemble les deux commandements qui promettent la longue vie. « Où est la longue vie de celui-ci ? » Selon une tradition, c’est en voyant un tel cas que le savant Elisha ben Abouya perdit la foi. Lue comme une promesse pour cette vie, la parole est démentie.",
+  "defenseur": "Elisha ben Abouya, dit Aher (« l’Autre »), IIe siècle, selon une des explications du Talmud (Kiddoushin 39b, Houllin 142a)",
+  "cible": "La promesse d’une vie longue et heureuse sur terre à toute personne qui obéit à ces commandements ; pas l’existence de Dieu, ni une récompense après la mort",
+  "natures": [
+   "theologie",
+   "philosophie"
+  ],
+  "reponse": "Le Talmud ne cache pas l’objection, il la raconte et y répond. Rabbi Yaakov, petit-fils d’Elisha selon le texte, lit la promesse autrement : la « longue vie » est celle du monde où tout dure, le « bonheur » celui du monde où tout est bien. Selon lui, il n’y a pas de récompense en ce monde pour les commandements, avis que tous les maîtres ne partagent pas. Rav Yosef conclut que si Elisha avait lu ainsi, il n’aurait pas fauté. D’autres voix cherchent une cause : l’échelle était branlante, et l’on ne compte pas sur un miracle devant un danger connu. On peut aussi y voir une promesse faite en général, à un peuple qui vit bien, non une garantie pour chacun.",
+  "replique": "Ces réponses confirment le point visé. Rabbi Yaakov n’explique pas l’accident : il renonce à la récompense sur terre, parce que les faits l’y obligent. L’échelle branlante ne sauve pas mieux la promesse, car une promesse qui cesse devant un danger ordinaire ne protège plus de grand-chose. La lecture par le monde à venir est possible, mais le verset lui-même n’en parle pas, et personne ne peut la vérifier. Ce qui tombe est donc précis : l’idée que l’obéissance garantit à chacun une vie longue. Ce qui reste debout l’est aussi : un Dieu juste dont la justice n’est pas visible ici. Il est remarquable que la tradition ait gardé elle-même le récit.",
+  "changerait": "Un sens ancien du verset, établi par des textes de la même époque, qui exclurait toute garantie personnelle sur terre, ôterait sa cible à l’argument.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-5468",
+   "S-5469",
+   "S-5470"
+  ],
+  "lot": "A23",
+  "sens": "contre"
+ },
+ {
+  "id": "O-258",
+  "titre": "Le salut dépendrait trop de la chance",
+  "argument": "Nos actes dépendent en partie de ce que nous n’avons pas choisi : caractère, parents, rencontres, occasions. Deux hommes boivent et prennent le volant ; un seul croise un enfant. On appelle cela la chance morale. Entre humains, on s’en accommode. Mais si un ciel et un enfer sans fin en dépendent, l’enjeu devient sans mesure. Exemple : deux personnes ont la même vie et le même cœur ; l’une meurt la veille du jour où elle se serait repentie, l’autre vit un an de plus. Il s’y ajoute la grâce, don que nul ne maîtrise entièrement. Un Dieu qui sait tout voit d’avance qui aura de la chance, et laisse faire.",
+  "defenseur": "Linda Zagzebski, philosophe chrétienne, 1994 ; elle pose le problème et pense que le christianisme peut le résoudre, à un certain prix. L’exemple des deux morts est ajouté ici.",
+  "cible": "La doctrine où un sort éternel, ciel ou enfer, sanctionne une vie dont une part échappe à la personne ; pas le salut de tous, ni l’existence de Dieu",
+  "natures": [
+   "philosophie",
+   "theologie"
+  ],
+  "reponse": "Zagzebski examine elle-même plusieurs issues. Dieu, qui connaît les cœurs, peut juger chacun sur la seule part qui dépendait de lui. Il peut aussi donner plus de grâce à ceux qui ont eu moins de chance, de sorte que nul ne se perde faute d’occasion ; les différences que nous voyons seraient alors trompeuses. Enfin, si tous sont sauvés, la chance ne décide plus de rien d’essentiel. Un humain ne peut pas corriger la chance, un Dieu qui sait tout le peut : la religion serait mieux placée que la morale ordinaire. Quant à celui qui meurt trop tôt, rien n’oblige à croire que Dieu ignore ce qu’il était en train de devenir.",
+  "replique": "Ces issues existent, mais chacune change la doctrine visée. Juger la seule part maîtrisée suppose qu’elle ait une mesure exacte ; or notre caractère, nos occasions et nos efforts se mêlent, et Zagzebski doute qu’une telle mesure existe, même pour un juge qui sait tout. Une grâce qui compenserait toujours la malchance s’accorde mal avec ce que l’on observe, et il faut dire que l’on observe mal. Le salut de tous règle le problème, mais en renonçant à l’enfer éternel. Laisser une porte ouverte après la mort ne suffit pas : Russell Jones montre que l’on repousse alors la chance dans l’au-delà, et propose d’y ajouter une grâce suffisante. L’argument ne vise donc pas Dieu, mais il rend coûteuse l’idée d’un verdict éternel tiré d’une seule vie.",
+  "changerait": "Une manière claire de séparer, dans une vie, ce qui dépend de la personne et ce qui dépend des circonstances rendrait la première issue solide.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5471",
+   "S-5472"
+  ],
+  "lot": "A23",
+  "sens": "contre"
+ },
+ {
   "id": "P-001",
   "titre": "L'être tel que rien de plus grand ne peut être pensé",
   "argument": "Nous comprenons l'idée d'un être tel que rien de plus grand ne puisse être pensé. S'il n'existait que dans la pensée, on pourrait penser quelque chose de plus grand : le même être, existant aussi en réalité. Ce serait contradictoire, puisque rien ne peut le dépasser. Donc cet être existe aussi en réalité.",
@@ -7491,6 +7671,182 @@
    "S-5423"
   ],
   "lot": "A22",
+  "sens": "pour"
+ },
+ {
+  "id": "P-120",
+  "titre": "Ce qui bouge par soi-même est vivant, donc une âme est à l’origine de tout mouvement (Platon)",
+  "argument": "Une chose en pousse une autre, qui en pousse une troisième. Mais ce qui est mû par autre chose ne peut pas être le début du mouvement. Supposons que tout soit immobile : quel mouvement pourrait apparaître le premier ? Seulement celui de quelque chose qui se meut soi-même. Or, quand nous voyons une chose se mouvoir d’elle-même, nous disons qu’elle vit, et ce qui la fait vivre s’appelle l’âme. L’âme est donc plus ancienne que les corps. La pensée et la volonté viennent avant le dur, le lourd et le chaud. Et comme le ciel suit un mouvement régulier, semblable à celui de l’intelligence, c’est la meilleure âme qui le conduit.",
+  "defenseur": "Platon, Les Lois, livre X, IVe siècle av. J.-C., contre ceux qui font naître le monde de la nature et du hasard",
+  "cible": "Une âme, c’est-à-dire une réalité vivante et pensante, à l’origine des mouvements du monde ; ni un Dieu unique, ni un créateur à partir de rien",
+  "natures": [
+   "philosophie",
+   "science"
+  ],
+  "reponse": "Aristote, élève de Platon, attaque le cœur de l’argument. Rien ne se meut tout entier soi-même : dans un animal, une partie meut et une autre est mue. Et ce qui met en mouvement n’a pas besoin de bouger. L’âme n’est donc pas « ce qui se meut soi-même ». La physique moderne retire une autre pièce : un corps soumis à aucune force continue tout droit à vitesse constante. Le repos n’est plus l’état normal d’où il faudrait sortir. Un monde toujours en mouvement ne réclame pas de premier élan. Enfin, le texte parle d’au moins deux âmes, l’une cause du bien, l’autre du mal. On est loin d’un Dieu unique.",
+  "replique": "Le défenseur peut céder sur le mot et garder l’idée. Aristote lui-même conclut qu’une série de choses mues mène à une source qui ne reçoit pas son mouvement d’une autre : il corrige Platon, il ne revient pas au hasard. L’inertie explique qu’un mouvement dure, pas pourquoi il y a des corps, des forces et des lois. Et la vraie question de Platon demeure : l’esprit est-il un produit tardif de la matière, ou une réalité première ? Mais il faut l’admettre, cette question n’est plus réglée par le mouvement. Le passage de « source du mouvement » à « vivant et pensant » reposait sur les animaux, seuls exemples connus, et la physique ne le soutient plus.",
+  "changerait": "Montrer qu’une source première d’activité doit être un esprit, sans s’appuyer sur l’exemple des animaux, redonnerait sa force à l’argument. Un accord sur le fait que la matière peut être active par elle-même le réfuterait.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5501",
+   "S-5502",
+   "S-5503",
+   "S-5504"
+  ],
+  "lot": "A24",
+  "sens": "pour"
+ },
+ {
+  "id": "P-121",
+  "titre": "Rien n’est meilleur que le monde, et la raison vaut mieux que son absence : le monde pense donc (Zénon de Kition)",
+  "argument": "Ce qui raisonne vaut mieux que ce qui ne raisonne pas. Or rien n’est meilleur que le monde, puisqu’il contient tout. Le monde raisonne donc, et un être vivant, sage et éternel mérite le nom de Dieu. Zénon ajoute une seconde raison : rien de ce qui est privé de vie et de raison ne peut produire des êtres vivants et raisonnables. Le monde en produit, il n’en est donc pas privé. Si un olivier donnait des flûtes jouant en mesure, douterait-on qu’il y ait en lui un savoir de la flûte ? Ce Dieu n’est pas hors du monde : il est le monde lui-même, animé par une raison.",
+  "defenseur": "Zénon de Kition, fondateur du stoïcisme, vers 300 av. J.-C., rapporté et défendu par le stoïcien Balbus chez Cicéron, De la nature des dieux, livre II",
+  "cible": "Un monde lui-même vivant, raisonnable et divin ; pas un créateur distinct du monde",
+  "natures": [
+   "logique",
+   "philosophie"
+  ],
+  "reponse": "Chez Cicéron, Cotta garde la forme et change un mot. Ce qui sait lire vaut mieux que ce qui ne sait pas lire ; rien n’est meilleur que le monde ; le monde sait donc lire. De même il serait orateur, mathématicien et musicien. Si la forme donne des absurdités, elle ne prouve rien. L’erreur vient du mot « meilleur », que les stoïciens ne définissent pas. Le monde peut être ce qu’il y a de plus vaste et de plus beau sans avoir chaque qualité de ses habitants. Quant à l’olivier, la même règle ferait jouer le monde de la flûte, puisqu’il produit des flûtistes. Que toute cause ait déjà ce qu’elle donne reste à prouver.",
+  "replique": "Le stoïcien peut répondre que lire et jouer de la flûte sont des talents particuliers, utiles à des êtres limités, alors que la raison est une perfection pure, bonne pour tout être qui l’a. La parodie de Cotta ne vaudrait alors que pour les talents. Mais cette réponse déplace la difficulté. Il faut encore prouver que le monde a toutes les perfections pures, et « rien n’est meilleur » ne le dit pas : le meilleur d’un ensemble peut manquer d’une qualité. Le syllogisme tombe donc. Il reste une question sérieuse, séparée de lui : comment un monde sans aucune raison produit-il des êtres qui raisonnent ? Elle demande un autre argument.",
+  "changerait": "Une preuve indépendante que l’univers possède toute perfection véritable sauverait le raisonnement. Le verdict vise le raisonnement de Zénon ; il ne dit pas que l’idée d’un monde divin est fausse.",
+  "verdict_auteur": "refute",
+  "sources": [
+   "S-5505"
+  ],
+  "lot": "A24",
+  "sens": "pour"
+ },
+ {
+  "id": "P-122",
+  "titre": "Les anciens l’ont dit, des foules l’ont vu, tous y gagnent : les esprits justiciers existent (Mozi)",
+  "argument": "Comment savoir si une affirmation est bonne ? Mozi et son école proposent trois critères, à appliquer à tout, et pas seulement à la religion. Est-elle appuyée par l’exemple des sages rois ? Des gens ont-ils vu ou entendu la chose ? Que produit-elle quand on la suit ? Les esprits qui récompensent le bien et punissent le mal passent les trois. Les sages rois les honoraient. De nombreux récits bien connus rapportent qu’on les a vus et entendus. Et celui qui se sait observé s’abstient du crime, même caché. Refuser tous ces témoignages obligerait à refuser bien d’autres choses que l’on ne sait que par autrui.",
+  "defenseur": "L’école de Mozi, Chine, Ve au IIIe siècle av. J.-C., Mozi, chapitre 31, « Démontrer les esprits » (Ming gui)",
+  "cible": "L’existence d’esprits qui surveillent et sanctionnent les actes humains au service du Ciel (Tian) ; pas celle d’un Dieu unique créateur",
+  "natures": [
+   "philosophie",
+   "sciences_humaines"
+  ],
+  "reponse": "Les trois critères ne mesurent pas la même chose. L’exemple des rois montre ce qu’ils croyaient, et le bienfait social montre qu’une croyance est utile. Ni l’un ni l’autre ne montre qu’elle est vraie. Le texte le laisse voir : il ajoute que, même sans esprits, les offrandes qu’on leur fait ne seraient pas perdues, car elles réunissent parents et voisins. Seul le témoignage touche au vrai, et il est fragile. Au Ier siècle, le Chinois Wang Chong demande pourquoi les fantômes ne sont pas plus nombreux que les vivants, puisque les morts le sont. Et pourquoi aucune victime ne vient-elle au tribunal nommer son assassin ? Des récits célèbres ne remplacent pas des cas contrôlés.",
+  "replique": "Le spécialiste Hui-chieh Loy rappelle que ces critères servent d’abord à choisir une doctrine pour guider la conduite. L’utilité n’y est pas une preuve déguisée du vrai : elle répond à une autre question. La phrase « même sans esprits » n’est donc pas un aveu, seulement une seconde raison, pour celui qui doute encore. Quant à Wang Chong, il vise l’idée que chaque mort devient un fantôme ; Mozi a besoin de quelques esprits justiciers, pas de tous les morts. Cela sauve la cohérence, pas la preuve. Il reste une méthode remarquable pour son temps, qui demande des témoins et des effets, et des témoignages trop faibles pour conclure.",
+  "changerait": "Des témoignages indépendants, notés sur le moment et contrôlés, changeraient le verdict. S’il était établi que tous les récits cités sont des légendes tardives, il ne resterait que l’utilité, et l’argument serait réfuté comme preuve d’existence.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5506",
+   "S-5507",
+   "S-5508",
+   "S-5522"
+  ],
+  "lot": "A24",
+  "sens": "pour"
+ },
+ {
+  "id": "P-123",
+  "titre": "Rien n’existe sans être un, donc tout dépend d’une source parfaitement simple (Plotin)",
+  "argument": "Une armée, un chœur, un troupeau n’existent que s’ils forment une unité. Une maison ou un navire aussi : défaites leur unité, il ne reste que des morceaux. Une plante ou un animal meurt en se défaisant. Être, c’est donc être un. Mais tout ce qui a des parties reçoit son unité : ses parties, prises à part, ne la donnent pas. Il faut donc remonter à ce qui unifie, toujours plus simple que ce qu’il unifie. La pensée elle-même ne suffit pas, car elle compte encore deux termes : ce qui pense et ce qui est pensé. Au sommet, il y a l’Un, sans aucune partie, dont tout reçoit d’être une chose.",
+  "defenseur": "Plotin, Ennéades VI, 9, IIIe siècle, philosophe de langue grecque ni juif ni chrétien",
+  "cible": "Une source unique et absolument simple de tout ce qui existe ; pas un Dieu personnel qui parle, choisit ou juge",
+  "natures": [
+   "philosophie"
+  ],
+  "reponse": "Six siècles plus tôt, Aristote avait posé la même question : qu’est-ce qui rend une chose une ? Il répond sans quitter la chose. Des morceaux tiennent par contact ou par une colle. Un être vivant ou une sphère de bronze est un parce que sa matière et sa forme sont une seule réalité, vue comme possible puis comme accomplie. La seule cause à chercher est celle qui l’a fabriqué ou engendré. Il n’y a pas d’unité en réserve qu’il faudrait recevoir. De plus, que chaque chose ait une source d’unité ne montre pas que toutes ont la même. Enfin, comment une réalité sans aucune différence produirait-elle tant de choses différentes ?",
+  "replique": "Le défenseur répond qu’Aristote décrit l’unité sans l’expliquer. Dire que forme et matière ne font qu’un, c’est nommer le fait. Si une chose est composée, on peut toujours demander pourquoi ses éléments sont ensemble, et la question ne s’arrête que devant ce qui n’a pas d’éléments. Il ne peut pas y avoir deux réalités absolument simples, car il faudrait un trait de plus pour les distinguer. Quant à la multiplicité, l’effet n’a pas à ressembler à sa source : celle-ci peut être plus simple que lui. Le désaccord est donc net : l’unité d’une chose demande-t-elle une explication, ou est-elle un point de départ ?",
+  "changerait": "Une raison de penser que toute composition exige une cause extérieure ferait avancer l’argument. Un accord sur des réalités composées et premières, dont l’unité n’a pas besoin de source, le réfuterait.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5509",
+   "S-5510",
+   "S-5511"
+  ],
+  "lot": "A24",
+  "sens": "pour"
+ },
+ {
+  "id": "P-124",
+  "titre": "L’existence est une seule réalité, plus ou moins intense, et à son degré pur elle est Dieu (Mulla Sadra)",
+  "argument": "D’ordinaire, on part du monde et l’on remonte à sa cause. Mulla Sadra veut partir de l’existence elle-même. Il y a de l’existence : on ne peut pas en douter. Elle n’est pas une étiquette collée sur les choses, elle est ce qu’il y a de réel en elles. Elle est une, mais elle a des degrés, comme une lumière forte ou faible. Un degré faible, c’est de l’existence avec un manque. Or le manque ne vient pas de l’existence : il n’est rien par lui-même. L’existence pure, sans manque, ne dépend donc de rien. Les degrés faibles dépendent d’elle. Cette existence pure et sans limite est celle que l’on nomme Dieu.",
+  "defenseur": "Mulla Sadra (Sadr al-Din al-Shirazi, vers 1571 à 1636), philosophe chiite iranien, Les Quatre Voyages ; il l’appelle la « voie des véridiques »",
+  "cible": "Une existence pure, sans manque et sans cause, dont tout dépend ; tirée de l’existence même et non d’une chaîne de causes",
+  "natures": [
+   "philosophie",
+   "theologie"
+  ],
+  "reponse": "Tout dépend de l’image de départ. Beaucoup de philosophes refusent qu’exister ait des degrés : un caillou n’existe pas moins qu’un ange, il a seulement moins de pouvoirs. Et si l’on accepte des degrés, une échelle peut monter sans fin, ou s’arrêter à un sommet encore limité. Le spécialiste Sajjad Rizvi juge que l’argument reste exposé aux critiques des preuves ontologiques, et qu’il semble même tautologique : on met au départ « l’existence parfaite », puis on la retrouve à l’arrivée. Au XXe siècle, Tabatabai, grand commentateur de cette école, y voit lui-même un rappel de ce que l’on sait déjà plutôt qu’une démonstration au sens strict.",
+  "replique": "Le défenseur répond que l’échelle n’est pas une suite de nombres, où l’on ajoute toujours un de plus. Un degré faible est mêlé de manque, et c’est ce manque qui le rend dépendant. L’existence sans manque n’est pas le dernier barreau : elle est ce dont les barreaux sont faits. Il ne part pas non plus d’une définition de Dieu, comme Anselme, mais d’un fait, qu’il y a de l’existence. Et rappeler une évidence n’est pas tricher, si elle est vraie. Reste que cette vision doit être acceptée d’abord. Pour qui la partage, l’argument l’éclaire et la relie à Dieu. Pour les autres, il ne force pas l’accord.",
+  "changerait": "Une raison indépendante d’admettre que l’existence est une seule réalité à degrés renforcerait beaucoup l’argument. Si exister se dit de tout de la même façon, sans plus ni moins, il est réfuté.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5512"
+  ],
+  "lot": "A24",
+  "sens": "pour"
+ },
+ {
+  "id": "P-125",
+  "titre": "Le raisonnement ne mène pas jusqu’à Dieu, seule l’Écriture le fait connaître (Ramanuja)",
+  "argument": "Dieu n’est pas visible, et les preuves tirées du monde ne l’atteignent pas. Admettons que la terre et les mers soient des effets. Rien ne montre qu’elles ont été faites d’un seul coup, ni par un seul auteur : nous voyons des choses diverses produites à des moments divers par des auteurs divers. Et si l’on raisonne d’après les potiers, on obtient un artisan avec un corps et un savoir limité, pas un être infini. Mais ce qui échappe aux sens et au raisonnement n’est pas pour autant faux. Il faut un autre moyen de connaître, et c’est le Veda éternel. L’échec des preuves n’atteint donc pas la foi : il montre où elle a sa source.",
+  "defenseur": "Ramanuja, théologien hindou dévot de Vishnou, XIe-XIIe siècle, Shri Bhashya, commentaire du Brahma Sutra I, 1, 3, contre les preuves de l’école Nyaya",
+  "cible": "L’Écriture comme seul moyen de connaître un Dieu unique et infini ; un croyant n’aurait donc pas besoin de preuves tirées du monde",
+  "natures": [
+   "theologie",
+   "philosophie"
+  ],
+  "reponse": "La première moitié est forte, mais elle se paie. Si aucun raisonnement n’atteint Dieu, comment savoir que ce texte-là dit vrai sur lui ? D’autres Écritures disent autre chose, et leurs fidèles peuvent tenir le même discours. Le philosophe hindou Jayanta, lui aussi croyant, refusait l’idée d’un texte sans auteur : pour son école, un texte est fiable quand son auteur l’est. Il faut alors connaître Dieu avant de se fier au livre. Enfin, montrer qu’un moyen de connaître échoue ne montre pas qu’un autre réussit. Il est aussi possible que, sur ce sujet, nous n’en ayons aucun.",
+  "replique": "Le défenseur répond que toute source de connaissance première est dans ce cas. On ne prouve pas la vue par autre chose que la vue, l’ouïe ou la mémoire, et l’on s’y fie tant que rien ne la dément. Une parole sur l’invisible mérite le même crédit au départ, puisque les sens ne peuvent ni la confirmer ni la contredire. La comparaison a pourtant une limite sérieuse : les yeux des hommes s’accordent en gros, les Écritures non. Il reste debout la partie négative, utile à tous : passer d’un monde produit à un auteur unique et infini est un saut, et un croyant peut le dire sans perdre sa foi.",
+  "changerait": "Un moyen de départager les Écritures sans supposer déjà l’une d’elles renforcerait la seconde moitié. Une preuve tirée du monde qui mènerait bien à un auteur unique et infini réfuterait la première.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5513",
+   "S-5514",
+   "S-5114",
+   "S-5523"
+  ],
+  "lot": "A24",
+  "sens": "pour"
+ },
+ {
+  "id": "P-126",
+  "titre": "L’Afrique connaissait un Dieu suprême avant les missionnaires (Mbiti)",
+  "argument": "On a souvent dit que les peuples d’Afrique n’avaient que des fétiches et des esprits, et que l’idée de Dieu leur était venue d’ailleurs. Le Kényan John Mbiti a étudié près de 300 peuples et dit avoir trouvé chez tous un Être suprême, avec ses noms propres, ses proverbes et ses prières. Cet être est d’abord le créateur, au-dessus des autres esprits. L’idée d’un Dieu créateur n’est donc pas la propriété de la Bible ou du Coran. Pour Mbiti et le Nigérian Bolaji Idowu, ce Dieu est le même que celui des chrétiens : des peuples sans Bible l’auraient réellement connu.",
+  "defenseur": "John Mbiti, African Religions and Philosophy, 1969 ; Bolaji Idowu, 1973, sur la religion africaine",
+  "cible": "Une connaissance de Dieu, créateur suprême, répandue en Afrique avant les missions ; et l’idée que c’est bien le même Dieu",
+  "natures": [
+   "histoire",
+   "sciences_humaines",
+   "theologie"
+  ],
+  "reponse": "L’Ougandais Okot p’Bitek accuse en 1970 plusieurs auteurs africains, dont Mbiti, d’habiller les divinités africaines de « robes grecques » pour les montrer à l’Occident. L’histoire du nom Rubanga l’illustre : chez les Luo du centre, en Ouganda, des missionnaires l’auraient pris pour le nom du Créateur, alors qu’on y voyait un esprit qui déforme le dos. Des exceptions sont signalées, comme les Luo du Kenya. Le Ghanéen Kwasi Wiredu admet un Être suprême, mais qui façonne une matière déjà là, et non un créateur à partir de rien. Enfin, beaucoup d’enquêtes datent d’après l’arrivée de l’islam et des missions. Et une idée répandue n’est pas pour cela vraie.",
+  "replique": "Le défenseur répond qu’une mauvaise traduction chez un peuple ne vaut pas pour tous. Même des critiques comme Wiredu parlent d’un Être suprême créateur, sans vouloir défendre le christianisme. Thaddeus Metz et Motsamai Molefe y voient un véritable monothéisme, différent des autres, qui mérite d’être discuté pour lui-même. Décrire Dieu autrement n’oblige pas à parler d’un autre Dieu. Il reste donc un point solide : l’idée d’un créateur suprême est largement attestée dans les religions africaines, et la réduire à un apport étranger est injuste. Mais « tous les peuples », « le même Dieu » et « donc il existe » demandent d’autres preuves.",
+  "changerait": "Des témoignages datés d’avant tout contact avec l’islam et le christianisme, chez de nombreux peuples, renforceraient l’argument. La preuve que la plupart de ces noms ont pris le sens de « créateur » sous l’effet des missions le réfuterait.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5515",
+   "S-5516",
+   "S-5517"
+  ],
+  "lot": "A24",
+  "sens": "pour"
+ },
+ {
+  "id": "P-127",
+  "titre": "Se tromper n’est possible que si une pensée connaît toute la vérité (Royce)",
+  "argument": "Personne ne peut nier qu’il y ait des erreurs : celui qui le nie accuse d’erreur ceux qui le disent. Mais qu’est-ce que se tromper ? C’est viser une chose et mal la décrire. Si je ne la connais pas, comment puis-je la viser, elle et pas une autre ? Et si je la connais, comment puis-je me tromper ? Un jugement seul, enfermé en lui-même, ne peut ni atteindre ni manquer son objet. Il faut une pensée plus large, qui contienne à la fois mon jugement et la chose visée, et qui les compare. Comme les erreurs possibles sont sans fin, cette pensée doit contenir toute vérité.",
+  "defenseur": "Josiah Royce, philosophe américain, The Religious Aspect of Philosophy, 1885, chapitre « La possibilité de l’erreur »",
+  "cible": "Une pensée absolue qui contient toute vérité, comme condition pour que l’erreur existe ; pas un Dieu créateur distinct du monde",
+  "natures": [
+   "philosophie",
+   "logique"
+  ],
+  "reponse": "William James, ami et collègue de Royce, avoue qu’il n’a d’abord pas su réfuter cet argument. Puis il a trouvé une issue, grâce à Dickinson Miller. Ce qui relie ma pensée à une chose, ce sont des liens concrets : elle me fait aller vers cette chose, agir sur elle, en attendre des effets. Je crois mes clés sur la table, j’y vais, elles n’y sont pas : l’erreur apparaît, sans qu’un esprit absolu ait tout comparé. On peut aussi dire plus simplement que les clés étaient dans la poche, que quelqu’un le sache ou non. L’erreur demande une réalité, pas quelqu’un qui la connaît tout entière.",
+  "replique": "Royce avait prévu la réponse réaliste. Si la chose est tout à fait indépendante de ma pensée, dit-il, rien n’explique que ma pensée parle d’elle. Et les effets de James se produisent plus tard : qui les relie à ce que je voulais dire ? Ces questions restent difficiles, et la philosophie du langage en discute encore. Mais une difficulté ouverte n’impose pas la solution la plus grande. Il suffit qu’un lien réel entre pensée et chose soit possible pour que l’Absolu ne soit plus obligatoire. Il reste une thèse plus modeste, que James accepte : pour qu’il y ait du vrai et du faux, il faut une mesure hors de celui qui pense.",
+  "changerait": "La preuve qu’aucun lien naturel ne peut relier une pensée à son objet redonnerait sa force à l’argument. Une explication complète et admise de ce lien, sans esprit absolu, le réfuterait.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5518",
+   "S-5519",
+   "S-5520",
+   "S-5521"
+  ],
+  "lot": "A24",
   "sens": "pour"
  }
 ]
