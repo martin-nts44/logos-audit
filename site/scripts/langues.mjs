@@ -93,7 +93,8 @@ const executer = {
     if (!VERSIONS.includes(code) || !dossier) throw new Error('Usage : exporter <code> <dossier>');
     mkdirSync(dossier, { recursive: true });
     const e = etat(code), simple = lire(SIMPLE, 'contenu'), simples = lire(SIMPLE, 'interface'), cat = catalogue();
-    const fiches = [...e.perimes, ...e.absents].map(id => code === SIMPLE ? { id, ...sources.get(id) } : (({ e: _, ...x }) => ({ id, ...x }))(simple[id] ?? {}));
+    // Une fiche sans version simple ne peut pas encore être traduite : elle attend.
+    const fiches = [...e.perimes, ...e.absents].filter(id => code === SIMPLE || simple[id]).map(id => code === SIMPLE ? { id, ...sources.get(id) } : (({ e: _, ...x }) => ({ id, ...x }))(simple[id] ?? {}));
     // Chaque phrase porte un numéro : l'agent rend { "12": "traduction" }, sans recopier le français.
     const cles = [...e.aFaire, ...e.fautes.map(([k]) => k)], phrases = cles.map((k, i) => ({ n: i + 1, texte: simples[k] ?? k, ...(cat[k]?.ex && !simples[k] ? { exemple: cat[k].ex } : {}) }));
     const parts = (l, t) => Array.from({ length: Math.ceil(l.length / t) }, (_, i) => l.slice(i * t, (i + 1) * t));
