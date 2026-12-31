@@ -1,0 +1,364 @@
+[
+ {
+  "id": "O-264",
+  "resume": "Deux copies ne peuvent pas être toutes deux vous. Pour une copie unique, il faut choisir : une règle étrange, ou autre chose qu'une simple refabrication.",
+  "argument": "Le corps mort pourrit, ses atomes passent dans d'autres vivants. Si Dieu fabrique à la fin un corps tout pareil, avec les mêmes souvenirs, ce n'est pas vous : c'est un double. Van Inwagen prend un manuscrit de saint Augustin détruit : Dieu peut en faire un parfait sosie, pas rendre celui qu'Augustin a touché. Dieu pourrait d'ailleurs faire deux sosies, et tous deux ne peuvent pas être vous. Dire que le premier est vous tant qu'il n'y en a pas de second ferait dépendre votre identité d'un autre corps que le vôtre. Pour qui pense que l'homme est son corps, l'espoir de revivre par simple refabrication promettrait la vie à un autre.",
+  "neuf": "Le pas qui manquait entre « deux copies » et « une seule copie » : dire que la copie est vous tant qu'elle est seule fait dépendre votre identité d'un autre corps.",
+  "reponse": "L'argument s'appuie sur le cas des deux sosies. Or ce cas montre une seule chose : si Dieu en faisait deux, ils ne pourraient pas être tous deux vous. Il ne dit pas ce qui se passe s'il n'en fait qu'un. Des philosophes répondent qu'une personne continue dans son plus proche successeur, à condition qu'il soit seul. Dean Zimmerman conseille à certains chrétiens matérialistes de s'accommoder de cette idée. Elle a un coût : votre survie dépendrait de l'absence d'un autre que vous, ce qui paraît étrange. Il reste l'exemple du manuscrit brûlé, qui rend difficile l'idée d'une copie devenue l'original. C'est une intuition sérieuse, pas une démonstration.",
+  "replique": "On peut dire : deux copies, non ; une seule, oui. Mais regardez ce que cela demande. Dieu refait un corps, avec vos souvenirs, et vous revivez. S'il en refait un second dans la pièce voisine, le premier n'est plus vous, alors que rien n'a changé en lui. Votre survie tiendrait donc à ce qui arrive à un autre. Certains philosophes acceptent ce prix. Mais il faut alors l'accepter en face, et dire pourquoi l'absence d'un voisin transformerait une copie en original. Il ne suffit pas de promettre que Dieu ne fera jamais deux corps : cela garantit qu'il n'y aura qu'un successeur, pas que ce successeur soit vous. La difficulté vise la simple refabrication ; une âme, ou une vraie continuité du corps, serait une autre réponse.",
+  "attaque": "Le cas des deux sosies prouve seulement que deux corps ne peuvent pas être tous deux la même personne ; il ne prouve pas qu'un corps unique ne peut pas l'être. (type : logique, force : forte)",
+  "defense": "Refaire un corps semblable, avec les mêmes souvenirs, ne suffit pas à refaire la même personne. Dieu pourrait le faire deux fois avec le même résultat, et les deux ne peuvent pas être vous. Si le premier corps n'est vous qu'à condition que Dieu n'en fasse pas un second, votre identité dépend d'un autre que vous. Pour qui tient que l'homme est seulement son corps, une refabrication après destruction complète promet donc la vie à un double.",
+  "limite": "L'argument des deux copies ne démontre pas qu'un successeur unique soit impossible : la règle « sans rival » est coûteuse, pas contradictoire. Le mot « preuve » est trop fort dans l'argument.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Zimmerman, qui n'est pas matérialiste, juge que le chrétien matérialiste doit accepter la théorie du plus proche continuateur : une personne survit dans un successeur unique, pas en cas d'égalité.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Baber rapporte que, selon Zimmerman (qui se dit dualiste), la meilleure option pour le chrétien matérialiste QUI ADOPTE L'ENDURANTISME est d'« apprendre à vivre avec » la théorie du plus proche continuateur (successeur unique ; en cas d'égalité, la personne cesse d'exister).",
+    "url": "https://ojs.uclouvain.be/index.php/theologica/article/download/82213/72563"
+   },
+   {
+    "fait": "La règle « sans rival » a une conséquence jugée surprenante : le même événement vous sauverait seul et vous supprimerait s'il est accompagné d'un second.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Olson juge « surprenante » la conséquence de la règle sans rival et pose l'objection en question : comment un événement qui assure normalement votre survie vous détruirait-il s'il s'accompagne d'un second (Noonan) ?",
+    "url": "https://plato.stanford.edu/entries/identity-personal/"
+   }
+  ],
+  "sources": [
+   "S-3340",
+   "S-3341"
+  ]
+ },
+ {
+  "id": "P-136",
+  "resume": "L'exemple le plus connu, celui de Philippe, est faible. Deux autres le remplacent. Personne n'a encore compté les raccords avec les cas contraires.",
+  "argument": "Des détails d'un Évangile expliquent un autre sans que les auteurs semblent y penser. Seul Matthieu dit qu'Hérode parle de Jésus à ses serviteurs. Comment l'a-t-on su ? Luc, dans un autre passage, nomme parmi les disciples Jeanne, femme de l'intendant d'Hérode. Chez Marc, on accuse Jésus d'avoir parlé de détruire le Temple, sans que Marc dise d'où cela vient ; Jean rapporte une parole proche, sans la relier au procès. Chaque auteur laisse un bout, et les bouts s'ajustent. Des faussaires n'auraient guère semé des indices aussi discrets. Une série de cas de ce genre indique des récits appuyés sur des souvenirs réels.",
+  "neuf": "Deux exemples relus dans le texte, qui ne dépendent pas de Philippe : Hérode qui parle « à ses serviteurs » (Matthieu 14,2 et Luc 8,3), et la parole sur le Temple (Marc 14,58 et Jean 2,19).",
+  "reponse": "Un auteur qui fait parler un roi le fait parler à quelqu'un : « à ses serviteurs » est la façon la plus simple de l'écrire, sans qu'un témoin soit nécessaire. La parole sur le Temple, elle, était connue : Marc la cite deux fois, et les Actes des Apôtres y font encore allusion. Que Jean la rapporte aussi montre une parole répandue, non un souvenir discret. L'exemple le plus célèbre, celui de Philippe interrogé près de Bethsaïde, est plus faible encore : Jean fait souvent intervenir Philippe, ailleurs et sans lien avec ce lieu. Enfin, on retient les détails qui s'ajustent parmi des centaines, et l'on oublie ceux qui se heurtent. Une information ancienne reste possible ; la présence de témoins n'en découle pas.",
+  "replique": "La parole sur le Temple était connue, soit. Mais Marc dit que l'accusation était fausse et n'explique pas d'où elle vient ; Jean donne une parole voisine, au début de son récit, et ne dit pas qu'elle a servi au procès. Aucun des deux ne renvoie à l'autre. Pour Hérode, la phrase peut être une façon d'écrire ; il reste que Luc, ailleurs et pour une autre raison, nomme Jeanne, femme de l'intendant d'Hérode, parmi celles qui suivaient Jésus. Un auteur qui fabrique un accord a intérêt à le montrer. Chaque cas peut être un hasard ou un emprunt : c'est leur nombre qu'il faudrait expliquer, et il est vrai que personne ne l'a compté avec les cas contraires. L'argument appuie donc des informations anciennes sur des détails. Il ne prouve pas, à lui seul, des témoins directs ni les miracles.",
+  "attaque": "L'exemple de Philippe a une explication plus simple que le lieu : chez Jean, Philippe prend souvent la parole, y compris loin de Bethsaïde. (type : logique, force : moyenne)",
+  "defense": "Des détails d'un Évangile en expliquent un autre sans que les auteurs le signalent. Seul Matthieu dit qu'Hérode parle de Jésus à ses serviteurs ; seul Luc, dans un tout autre passage, nomme parmi les disciples Jeanne, femme de l'intendant d'Hérode. Chez Marc, Jésus est accusé d'avoir parlé de détruire le Temple ; c'est Jean qui rapporte une parole proche, sans la relier au procès. Une série de tels raccords s'explique bien par des souvenirs réels.",
+  "limite": "Aucun compte des cas et des contre-cas, ni comparaison avec des récits inventés, n'a été trouvé. Le lien entre Jeanne et les paroles d'Hérode reste supposé, et beaucoup de chercheurs pensent aujourd'hui que Jean connaissait les autres Évangiles.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Jean fait aussi intervenir Philippe, avec André, à Jérusalem, loin de Bethsaïde.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "En Jean 12,20-22, à la fête à Jérusalem, des Grecs s'adressent à Philippe, « de Bethsaïde de Galilée », qui va le dire à André.",
+    "url": "https://bible-api.com/john%2012:20-22"
+   },
+   {
+    "fait": "Jean donne lui-même le motif de la question : mettre Philippe à l'épreuve.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Jean 6,6 : Jésus pose la question à Philippe pour l'éprouver, sachant ce qu'il allait faire.",
+    "url": "https://bible-api.com/john%206:5-9"
+   },
+   {
+    "fait": "Matthieu 14,2 précise qu'Hérode parle à ses serviteurs ; Luc 8,3 nomme Jeanne, femme de Chuza, intendant d'Hérode ; Marc 14,58 et Jean 2,19 rapportent deux formes de la parole sur le Temple.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Matthieu 14,2 précise qu'Hérode parle à ses serviteurs ; Luc 8,3 nomme Jeanne, femme de Chuza, intendant d'Hérode ; Marc 14,58 et Jean 2,19 rapportent deux formes de la parole sur le Temple.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+14:55-59,John+2:18-22,Matthew+14:1-2,Luke+8:1-3&version=ESV"
+   }
+  ],
+  "sources": [
+   "S-3342",
+   "S-3343",
+   "S-3344"
+  ]
+ },
+ {
+  "id": "O-266",
+  "resume": "Le langage d'Aton a bien atteint la côte de Canaan. Mais rien ne suit cette croyance jusqu'à Israël, et le spécialiste souvent cité refuse lui-même la filiation.",
+  "argument": "Vers 1350 avant notre ère, le pharaon Akhenaton impose un dieu unique, Aton, le disque solaire, et fait attaquer le culte d'Amon. Son grand hymne ressemble de près au Psaume 104 : lions la nuit, hommes au travail le jour, bateaux, richesse des créatures. Cette théologie était connue en Canaan : le gouverneur de Tyr en reprend le langage dans une lettre au pharaon. Freud pensait que Moïse, Égyptien, avait emporté cette religion en quittant l'Égypte. Par lui ou par Canaan, le monothéisme biblique serait donc l'héritage d'une réforme royale égyptienne, et non une révélation faite à Israël.",
+  "neuf": "Une voie de passage datée, la lettre du gouverneur de Tyr au pharaon (Amarna, EA 147), et la position exacte de Jan Assmann, qui rejette la filiation imaginée par Freud.",
+  "reponse": "La conclusion ne suit pas. Des lions, des bateaux et des hommes au travail peuvent passer d'un poème à l'autre sans que passe l'idée d'un Dieu unique. Jan Assmann, égyptologue qui a consacré plusieurs livres à ce rapprochement, rejette la théorie de Freud et tout lien direct entre Akhenaton et Moïse. Il rappelle que la réforme fut vite abolie et le nom du roi effacé des listes royales : « une figure de l'histoire sans mémoire ». Il pense pourtant que la Bible garde des souvenirs, parfois vagues et parfois précis, de cette crise, environ huit siècles après. Cela laisse place à une trace, pas à un héritage. Pour dire que le Dieu de la Bible « vient » d'Akhenaton, il faudrait montrer qui a transmis cette foi, et comment. Aucun document connu ne le montre.",
+  "replique": "On demande par où l'idée aurait voyagé. Une piste existe, et elle est datée. Parmi les lettres retrouvées dans la capitale d'Akhenaton, l'une vient d'Abi-milki, gouverneur de Tyr, sur la côte de Canaan. Il y place un poème où le pharaon est le soleil et a pour père le disque solaire. Un spécialiste de ces lettres le trouve frappant de parenté avec le grand hymne à Aton. Ce n'étaient donc pas seulement des images vagues : au moins un responsable de la région connaissait cette théologie de près, même s'il la reprenait sans doute pour plaire au pharaon. Il n'est plus nécessaire de tout faire porter à un Moïse égyptien. Reste le plus difficile, qu'il faut reconnaître : aucun texte ne suit cette croyance de Tyr jusqu'à Israël.",
+  "attaque": "Une ressemblance entre deux poèmes sur la nature ne montre pas qu'une doctrine du Dieu unique a été transmise, et Assmann, cité en appui, rejette lui-même la filiation de Freud. (type : logique, force : decisive)",
+  "defense": "Vers 1350 avant notre ère, Akhenaton impose un dieu solaire unique ; son grand hymne dit « ô dieu seul, sans pareil » et ressemble au Psaume 104. À la même époque, le gouverneur de Tyr écrit au pharaon une lettre contenant un poème très proche de cette théologie. Cette religion était donc connue sur la côte de Canaan. Le monothéisme biblique en serait l'héritier, par Moïse selon Freud, ou par cette voie.",
+  "limite": "La lettre montre une connaissance à Tyr, dans un éloge du pharaon, pas l'adoption d'un dieu unique en Canaan. Le passage à Israël et le Moïse de Freud restent sans document : l'héritage n'est pas établi.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Assmann rejette la théorie de Freud et soutient qu'il n'y a pas de relation directe entre Akhenaton et Moïse.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Assmann rejette la thèse de Freud (Moïse, Égyptien disciple d'Akhenaton) et soutient qu'il n'y a pas de relation directe entre les deux ; il tient cependant que la légende rapportée par Manéthon les relie et, d'une certaine façon, les identifie.",
+    "url": "https://www.pthu.nl/Over-PThU/Organisatie/Medewerkers/p.sanders/downloads/review-assmann-akhenaten-moses.pdf"
+   },
+   {
+    "fait": "Le nom d'Akhenaton fut effacé des listes royales ; Assmann admet cependant des souvenirs vagues de sa réforme dans la Bible, environ huit siècles après.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Le nom d'Akhenaton fut effacé des listes royales ; Assmann voit dans le récit biblique des souvenirs vagues, « et parfois tout à fait précis », de sa réforme, survenue environ huit siècles avant la rédaction du récit.",
+    "url": "https://www.pthu.nl/Over-PThU/Organisatie/Medewerkers/p.sanders/downloads/review-assmann-akhenaten-moses.pdf"
+   },
+   {
+    "fait": "Un gouverneur de Tyr, sous Akhenaton, connaissait et reprenait la théologie d'Aton.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon Siddall, Abi-milki, gouverneur de Tyr, puise dans la théologie d'Aton (premier poème d'EA 147) ; l'auteur y voit une habileté destinée à gagner la faveur du pharaon, ce qui ne dit rien d'une adhésion, et note que certains motifs sont anciens en Égypte.",
+    "url": "https://journals.librarypublishing.arizona.edu/jaei/article/912/galley/907/download"
+   }
+  ],
+  "sources": [
+   "S-3345",
+   "S-3346"
+  ]
+ },
+ {
+  "id": "P-138",
+  "resume": "Le calcul repose sur des vers ajoutés après coup au poème. La date de 5114 avant notre ère n'a donc plus d'appui dans le texte ancien.",
+  "argument": "La version la plus répandue du Ramayana décrit le ciel à la naissance de Rama : neuvième jour du mois de Chaitra, Lune en Punarvasu, cinq astres en exaltation, Cancer à l'ascendant. Un tel ensemble est rare. Avec un logiciel d'astronomie, Pushkar Bhatnagar dit retrouver ces positions, pour l'essentiel, le 10 janvier 5114 avant notre ère. Même si les versets ont été mis en forme plus tard, ils garderaient une observation réelle. Rama aurait donc vécu à cette date, et l'épopée rapporterait des faits.",
+  "neuf": "Les vers qui décrivent le ciel sont absents de l'édition critique du Ramayana, et les notes de sa traduction anglaise les disent ajoutés.",
+  "reponse": "Le calcul part de vers qui n'appartiennent sans doute pas au poème ancien. L'édition critique, qui compare les manuscrits, raconte la naissance de Rama sans donner ni mois, ni planètes, ni ascendant. Le passage astrologique, long de sept lignes, se trouve dans de nombreux manuscrits du Sud. Les notes de la traduction anglaise de cette édition le qualifient nettement d'interpolation, ajoutée pour l'intérêt que ces données avaient pour le public indien. On ne peut donc pas dire que Valmiki a transmis une observation du ciel : le ciel en question a été ajouté au récit. Un logiciel peut trouver une date qui lui ressemble, mais cette date ne renseigne pas sur la naissance de Rama. Cela ne touche ni la foi en Rama, ni la valeur de l'épopée.",
+  "replique": "L'âge des mots n'est pas toujours l'âge du souvenir. Un poète tardif peut redire avec les signes du zodiaque un repère plus ancien, comme on donne aujourd'hui en calendrier moderne la date d'une bataille antique. Le mois de Chaitra et l'étoile de naissance, Punarvasu, appartiennent d'ailleurs au vieux système indien des mois et des demeures de la Lune, et non au zodiaque. Il reste donc possible qu'une tradition sur le jour de naissance ait existé avant l'horoscope. Mais cela protège un jour de fête, pas une année. L'année 5114 repose sur les planètes, c'est-à-dire sur la partie la plus tardive de la description. Ce calcul ne prouve donc pas que Rama a vécu à cette date.",
+  "attaque": "Les vers qui décrivent les planètes sont un ajout : l'édition critique du Ramayana ne les a pas dans son texte. (type : fait, force : decisive)",
+  "defense": "La version la plus répandue du Ramayana donne pour la naissance de Rama un ciel précis : neuvième jour de Chaitra, cinq astres en exaltation, Cancer à l'ascendant. Un tel ensemble est rare, et des auteurs disent le retrouver le 10 janvier 5114 avant notre ère. S'il venait d'une observation transmise, même mise en vers plus tard, il garderait la trace d'une naissance réelle.",
+  "limite": "La datation ne peut pas être sauvée. Les spécialistes qui ont traduit l'édition critique tiennent les versets pour un ajout. De plus, avec des divisions égales, un neuvième jour croissant et la Lune en Punarvasu mettent le Soleil entre 2,7 et 28 degrés avant le Bélier, donc en Poissons, alors que son exaltation est en Bélier.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le passage astrologique de sept lignes est une interpolation, présente dans de nombreux manuscrits du Sud et absente du texte critique.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Les sept lignes astrologiques, insérées après le verset 5 par de nombreux manuscrits du Sud, sont selon la note une interpolation absente du texte critique.",
+    "url": "https://claysanskritlibrary.org/book-extras/ramayana-book-i-boyhood-ancilliaries-notes-to-the-text/"
+   },
+   {
+    "fait": "Le texte sanskrit critique passe directement du verset 1.17.5 à « Kausalya mit au monde Rama », sans donnée astronomique.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Dans le texte critique (GRETIL), 1.17.5 (départ de Rishyashringa) est suivi de 1.17.6, la naissance de Rama, sans donnée astronomique.",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/ramayana/ram_01_u.htm"
+   },
+   {
+    "fait": "Les sept lignes de l'horoscope sont une interpolation, absente du texte critique ; un auteur cité ne les croit pas antérieures au Ve siècle de notre ère.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Goldman tient le passage pour une interpolation et renvoie à B. V. Kamesvara Aiyar (1921), selon qui l'horoscope du Balakanda ne peut être antérieur au Ve siècle de notre ère.",
+    "url": "https://claysanskritlibrary.org/book-extras/ramayana-book-i-boyhood-ancilliaries-notes-to-the-text/"
+   },
+   {
+    "fait": "Dans ce texte sanskrit, le récit passe directement à la naissance, sans horoscope.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Dans ce texte sanskrit, le récit passe directement à la naissance, sans horoscope.",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/ramayana/ram_01_u.htm"
+   }
+  ],
+  "sources": [
+   "S-3347",
+   "S-3348"
+  ]
+ },
+ {
+  "id": "O-269",
+  "resume": "Des relectures de quelques passages ne donnent pas un livre entier. La question des matières chrétiennes et juives reprises par le Coran reste, elle, une vraie question.",
+  "argument": "Les plus anciens Corans s'écrivent presque sans points ni voyelles. Le syriaque, langue des chrétiens voisins, a donné à l'arabe des mots religieux ; le mot Coran lui-même est proche de qeryana, la lecture faite à l'église. Le Coran rapporte que des adversaires l'accusaient d'être enseigné par un homme de langue étrangère. Luxenberg soutient que de nombreux passages obscurs s'éclairent si on les relit comme du syriaque : les houris deviendraient des raisins blancs. Le noyau du Coran serait un recueil de lectures chrétiennes, mal compris plus tard par des savants qui n'avaient plus de tradition orale sûre.",
+  "neuf": "L'ampleur réelle du travail (environ 57 passages relus), le mot jahannam, qui ne vient pas du syriaque, et le verset où le Coran répond lui-même à l'accusation d'un maître étranger (16,103).",
+  "reponse": "Même si toutes ses lectures étaient justes, la conclusion serait trop grande. Luxenberg relit environ 57 passages, dans un livre de plus de 6 200 versets. On ne peut pas en tirer que le noyau entier est un recueil chrétien en syriaque. Certains mots indiquent d'ailleurs un autre chemin : jahannam, l'enfer, garde le m final de l'hébreu, que le syriaque a perdu. Il faut aussi supposer que la récitation s'est interrompue assez longtemps pour qu'on oublie le sens du texte, ce que rien n'établit. Pour les houris, sa lecture change les points d'un verbe : « nous les marierons » devient « nous les ferons reposer ». C'est possible sur le papier, mais une lecture possible n'est pas une preuve. Restent des emprunts réels à l'araméen, que personne ne nie.",
+  "replique": "L'idée d'un lien avec des lectures étrangères n'est pas née chez un moderne. Le Coran rapporte que des contemporains disaient : c'est un homme qui l'enseigne. Il répond que cet homme parle une langue étrangère, tandis que ce texte est en arabe clair. La réponse écarte une copie mot pour mot ; elle n'exclut pas une matière entendue ailleurs et redite en arabe. Le mot même de Coran a un proche parent syriaque qui désigne la lecture faite à l'église, où l'on utilisait des recueils de textes choisis. Chercher de ce côté est donc raisonnable. En revanche, une accusation n'est pas une preuve, et aucun recueil syriaque correspondant n'a été retrouvé. Les relectures proposées doivent être jugées une par une.",
+  "attaque": "D'une cinquantaine de passages relus un par un, l'argument tire l'origine du livre entier ; et il suppose une rupture de la récitation qu'il n'établit pas. (type : logique, force : decisive)",
+  "defense": "Le mot « Coran » est proche du syriaque qeryana, lecture d'église, et le Coran se présente comme une « lecture arabe ». Il rapporte lui-même que des adversaires l'accusaient d'être enseigné par un homme de langue étrangère. Comme l'écriture ancienne note mal les lettres, Luxenberg relit des passages obscurs comme du syriaque et y voit un ancien recueil de lectures chrétiennes, mal compris plus tard.",
+  "limite": "La thèse forte, un livre syriaque mal déchiffré, reste sans texte source. Ce qui se défend le mieux est un Coran composé en arabe à partir de matières connues aussi des Églises syriaques, ce qui est une autre thèse.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Luxenberg relit environ 57 passages et en tire une thèse sur la langue du Coran entier.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon Livius, Luxenberg réinterprète environ 57 passages et en conclut que le Coran a été écrit dans une langue mêlée d'arabe et de syriaque. Le chiffre n'a pas été recompté dans le livre.",
+    "url": "https://www.livius.org/articles/misc/luxenberg-thesis/"
+   },
+   {
+    "fait": "Le mot jahannam garde un m final qui manquerait s'il venait du syriaque.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Le m final de jahannam manque en syriaque et en grec mais figure en hébreu ; Jeffery signale que l'argument ne vaut pas contre l'éthiopien, qu'il tient avec Nöldeke pour la source la plus probable (Livius dit : emprunt à l'hébreu).",
+    "url": "https://almuslih.org/wp-content/uploads/Library/Jeffery,%20A%20-%20The%20Foreign%20Vocabulary%20of%20the%20Qur%E2%80%99%C4%81n.pdf"
+   },
+   {
+    "fait": "Le Coran rapporte l'accusation et y répond en opposant une langue étrangère à l'arabe clair.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le Coran rapporte l'accusation et oppose la langue étrangère (a'jamî) à une langue arabe « mubîn » ; Gilliot discute la traduction « claire » et comprend aussi « qui rend clair ».",
+    "url": "https://api.alquran.cloud/v1/ayah/16:103/editions/quran-uthmani,fr.hamidullah"
+   },
+   {
+    "fait": "Un spécialiste rapproche le Coran de La Mecque du qeryana syriaque et y voit une activité d'interprétation d'écritures antérieures.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Gilliot rapproche le « lectionnaire » mecquois du qeryânâ syriaque et soutient que, dans certains passages, Mahomet apparaît comme interprétant (traduisant et expliquant) des écritures antérieures non arabes.",
+    "url": "https://almuslih.org/wp-content/uploads/Library/Gilliot,%20C%20-%20Le%20Coran%20production.pdf"
+   }
+  ],
+  "sources": [
+   "S-3349",
+   "S-3350",
+   "S-2776",
+   "S-3351"
+  ]
+ },
+ {
+  "id": "P-139",
+  "resume": "Si tout le monde peut laisser des perles, elles ne distinguent plus le maître. Leur origine reste mal connue, faute d'analyses.",
+  "argument": "Après la crémation de certains maîtres bouddhistes, on recueille de petites billes brillantes, parfois de plusieurs couleurs, appelées sharira. La tradition en signale aussi sur des vivants et sur des cheveux, ce que le feu n'explique pas. Elles sont rapportées chez des pratiquants connus pour leur longue méditation et leur pureté. La pratique aurait donc transformé le corps lui-même. C'est un signe visible, que l'on peut tenir dans la main, que la voie du Bouddha mène à un accomplissement réel et pas seulement à un apaisement de l'esprit.",
+  "neuf": "La tradition elle-même rapporte ces perles chez de simples fidèles et chez des animaux, et aussi sur des vivants et des cheveux. Aucune analyse publiée des billes n'a été trouvée.",
+  "reponse": "Pour prouver l'accomplissement d'un maître, ces perles devraient se trouver chez les maîtres et pas ailleurs. Or des récits bouddhistes en signalent aussi chez de simples fidèles de la Terre pure, et même après la crémation de perroquets et d'un chien. Ces récits ne sont pas vérifiés, mais ceux qui concernent les maîtres ne le sont pas davantage : on ne peut pas garder les uns et oublier les autres. Si on les accepte tous, la perle n'est plus la marque d'une longue méditation. Si on les refuse tous, il n'y a plus de preuve. L'origine de ces billes reste mal connue, faute d'analyses comparées. Mais « on ne sait pas d'où cela vient » ne veut pas dire « cela vient de l'éveil ».",
+  "replique": "Un bouddhiste peut accepter ces récits sans abandonner le signe : pour lui, un simple fidèle, ou même un animal, peut être plus avancé qu’il n’en a l’air. La tradition tibétaine rapporte aussi de ces perles sur des personnes vivantes et sur des cheveux coupés, loin de tout bûcher. Un historien des religions raconte en avoir tenu et observé, faites de minuscules cristaux. Les billes ne sont donc pas une simple légende, et la chaleur n’explique pas tous les récits. Mais si chacun peut en laisser, leur présence ne distingue plus le maître. C’est un signe lu dans une foi, non une démonstration. Pour en faire une preuve, il faudrait analyser ces billes et les chercher avec le même soin chez tous les morts.",
+  "attaque": "Un objet surprenant dans des cendres ne dit rien de l'état spirituel du mort, et des sources bouddhistes rapportent des sharira hors du cercle des maîtres, même chez des animaux. (type : logique, force : decisive)",
+  "defense": "Après la crémation de certains maîtres, on recueille de petites billes brillantes, appelées sharira ou ringsel. La tradition en signale aussi sur des vivants et sur des cheveux coupés, et un historien dit en avoir tenu et observé. Le feu sur l'os n'explique donc pas tout ce qui est rapporté. Leur lien avec des pratiquants réputés serait le signe visible d'un accomplissement.",
+  "limite": "Le passage de l'objet à l'accomplissement spirituel n'est pas montré. L'historien cité dit lui-même que plusieurs explications naturelles sont possibles, et des savants tibétains ont dénoncé des fausses reliques.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Des sources bouddhistes rapportent des sharira chez de simples fidèles et des animaux.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "La page rapporte que des textes de la Terre pure signalent des sharira chez de nombreux fidèles, et que des perroquets et un chien en auraient laissé.",
+    "url": "https://www.tibetanbuddhistencyclopedia.com/en/index.php?title=Sarira"
+   },
+   {
+    "fait": "Les perles ne sont pas rapportées seulement après une crémation.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Dan Martin écrit que le phénomène des « perles » ne se limite pas à la crémation (on en rapporte sur des vivants, des cheveux, des dents, des images).",
+    "url": "https://sites.google.com/site/tiblical/pearls-from-bones"
+   },
+   {
+    "fait": "L'auteur dit en avoir manié et observé, et ajoute que plusieurs explications naturelles sont possibles.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Il dit avoir manié et observé de petits globules de cristaux et ajoute qu'il existe plusieurs explications naturelles possibles, qu'il n'examine pas.",
+    "url": "https://sites.google.com/site/tiblical/pearls-from-bones"
+   }
+  ],
+  "sources": [
+   "S-3352",
+   "S-3353"
+  ]
+ },
+ {
+  "id": "P-150",
+  "resume": "Le cas le mieux décrit est présenté avec ses vrais détails, bons et mauvais. Il manque la comparaison avec des morts ordinaires, dont les corps se conservent aussi parfois.",
+  "argument": "Un corps enterré se décompose d'ordinaire. Or, à l'ouverture de tombes, on en a trouvé de saints bien conservés, parfois après des siècles, sans embaumement connu. Joan Carroll Cruz en a réuni une centaine. Bernadette de Lourdes, morte en 1879, a été examinée par des médecins sous serment en 1909, 1919 et 1925. Le caveau était humide, et la peau était abîmée. Pourtant, après quarante-six ans, le chirurgien a trouvé le foie mou et presque normal, et a dit que cela ne lui semblait pas naturel. Ce que la nature détruit d'ordinaire, Dieu l'a gardé, comme un signe de la résurrection.",
+  "neuf": "Une enquête de 1999 en Allemagne sur la décomposition dans des cimetières ordinaires, et le rapport du docteur Comte (1925) sur le foie de Bernadette.",
+  "reponse": "L'argument s'étonne qu'un corps enterré se conserve. Mais cela arrive aussi à des gens ordinaires. En Allemagne, où l'on réutilise les tombes après vingt ou trente ans, c'est un problème étudié. Une enquête par questionnaire, menée en 1999 en Bade-Wurtemberg, relève des troubles de la décomposition dans environ 38 % des cimetières. Ce chiffre compte des cimetières, non des corps, et ne dit pas que ces morts ressemblent à Bernadette. Mais il montre que la nature conserve parfois ce qu'elle est censée détruire, chez des gens ordinaires. Une bonne conservation ne désigne donc pas Dieu à elle seule. Il faudrait montrer que les saints se conservent plus souvent que leurs voisins de cimetière, et ce compte n'a pas été fait.",
+  "replique": "Oui, le froid, la sécheresse ou un cercueil étanche conservent des corps. Mais ici, la robe était humide et le chapelet rouillé. Le visage avait noirci, la peau était abîmée : il ne s'agit pas d'un corps comme vivant. Le plus étonnant est à l'intérieur. En 1925, quarante-six ans après la mort, le docteur Comte prélève un morceau du foie. Il s'attendait à le trouver décomposé ou durci ; il le décrit comme mou, presque normal. Il dit aux personnes présentes que cela ne lui paraît pas être un phénomène naturel. C'est l'avis d'un médecin, pas une preuve de Dieu. Mais nommer la momification ne suffit pas : il faut dire comment elle a gardé cet organe dans ces conditions. Pour un croyant, cette rareté peut être un signe.",
+  "attaque": "La prémisse « un corps enterré se décompose, la nature le détruit » est fausse comme règle : des cimetières ordinaires connaissent couramment des décompositions bloquées. (type : fait, force : decisive)",
+  "defense": "Des corps ordinaires se conservent parfois, mais il faut expliquer chaque cas. Celui de Bernadette était dans un caveau humide : robe mouillée, chapelet rouillé. Quarante-six ans après la mort, le chirurgien trouve des muscles encore souples et un foie mou, presque normal à la coupe. Il dit aux témoins que cela ne lui semble pas naturel. Le croyant y voit un signe de Dieu.",
+  "limite": "La phrase « ce que la nature détruit » est trop générale, car la nature conserve aussi des corps. La page qui cite Comte parle elle-même d'un phénomène biologique assez rare, pas d'un miracle au sens strict. Le comparatif manque toujours.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Une enquête de 1999 en Bade-Wurtemberg relève des troubles de la décomposition dans environ 38 % des cimetières.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon une enquête par questionnaire menée en 1999 en Bade-Wurtemberg (Schmidt 2002, citée de seconde main), des troubles de la décomposition apparaissent dans environ 38 % des cimetières (unité : cimetières, non tombes ni corps). Original de Schmidt non ouvert.",
+    "url": "https://diebodenkultur.boku.ac.at/volltexte/band-65/heft-1/zimmermann.pdf"
+   },
+   {
+    "fait": "Le chirurgien a trouvé le foie presque normal après 46 ans et a dit que cela ne semblait pas naturel.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le docteur Comte écrit que le foie, à la coupe, était mou et presque normal après 46 ans (1879-1925) et que cela ne semblait pas un phénomène naturel (récit publié en 1928).",
+    "url": "https://www.ewtn.com/catholicism/library/body-of-st-bernadette-of-lourdes-5236"
+   },
+   {
+    "fait": "Le caveau était humide, ce qui aurait dû favoriser la décomposition ; la même page refuse pourtant le mot miracle au sens strict.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La page note l'humidité du caveau (constat de 1909 : habit humide, chapelet rouillé), propice à la décomposition, parle d'un phénomène biologique assez rare et dit que ce n'est pas un « miracle » au sens strict.",
+    "url": "https://www.ewtn.com/catholicism/library/body-of-st-bernadette-of-lourdes-5236"
+   }
+  ],
+  "sources": [
+   "S-3354",
+   "S-5713"
+  ]
+ },
+ {
+  "id": "P-153",
+  "resume": "Les meilleurs faits des deux camps sont maintenant dans le texte. Aucun ne dit ce qui causait les plaies, et « inexpliqué » ne veut pas dire « divin ».",
+  "argument": "À partir de 1918, le capucin Padre Pio a porté pendant cinquante ans des plaies aux mains, aux pieds et au côté, comme celles du Christ. Le docteur Giorgio Festa, qui les a examinées en 1919 et en 1920, a conclu que ni brûlure ni objet tranchant ne les expliquaient. L'évêque Raffaele Rossi, envoyé par le Saint-Office en 1921, a écarté la fraude et la suggestion. L'Église, d'abord très méfiante, a fini par le canoniser. Aucune cause naturelle n'a été établie. Par leur forme, leur durée et la vie de prière de celui qui les portait, ces plaies viennent de Dieu.",
+  "neuf": "Le contrôle de 1919 sous bandages scellés, rapporté par des sources favorables et contredit par une autre, et l'enquête de l'évêque Rossi en 1921.",
+  "reponse": "Prenons le fait le plus fort en faveur de Padre Pio. En 1919, le médecin Amico Bignami, qui soupçonnait des plaies entretenues par un produit, fit poser des bandages scellés pendant huit jours. Une source favorable dit que les plaies n'avaient pas changé. Les trois témoins étaient des capucins de son ordre, et une autre source dit que l'on retira les bandages parce que le saignement augmentait. La même année, selon le témoignage sous serment d'une pharmacienne, il lui demanda en secret de l'acide phénique, qui brûle la peau. Admettons pourtant le récit entier des scellés. Il ne montre pas ce qui causait les plaies. Écrire « la médecine n'explique pas, donc Dieu », c'est donner un nom à une cause restée inconnue. La fraude n'est pas prouvée, le miracle non plus.",
+  "replique": "L'hypothèse d'une plaie entretenue par un produit a été prise au sérieux dès 1919. Selon des récits favorables au religieux, Bignami, qui la défendait, a fait bander les plaies et poser des scellés pendant huit jours, devant trois frères sous serment. Elles n'ont pas guéri. Une autre source dit que les pansements furent retirés parce que le sang coulait davantage : le détail reste donc à établir. Deux ans plus tard, l'évêque Rossi, envoyé par Rome pour enquêter, conclut qu'il n'y a ni fraude ni suggestion. Ce ne sont pas des preuves de laboratoire, mais une demande d'acide n'est pas une preuve non plus : il a dit s'en servir pour désinfecter des seringues. Pour un croyant, ces plaies dans une vie de prière ont un sens. Leur origine divine reste une lecture de foi, que la seule absence d'explication ne démontre pas.",
+  "attaque": "« La médecine n'explique pas » ne donne pas « cela vient de Dieu » : l'argument nomme une cause que les examens n'ont pas trouvée. (type : logique, force : decisive)",
+  "defense": "Padre Pio a porté pendant cinquante ans des plaies examinées par plusieurs médecins. Bignami, qui n'y voyait rien de surnaturel, aurait fait bander et sceller les plaies huit jours devant des témoins assermentés ; selon ce récit, elles n'ont pas guéri. L'évêque Rossi, envoyé par le Saint-Office en 1921, a écarté la fraude. Aucune cause naturelle n'ayant été établie, le croyant y reconnaît un signe de Dieu.",
+  "limite": "La dernière phrase de l'argument ne suit pas : une cause inconnue n'est pas une cause divine. Le récit des scellés vient d'un site dévot, les témoins étaient des frères du couvent, et une autre source le raconte autrement. Rossi a aussi noté des plaies différentes de celles de 1919.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Bignami fit sceller les bandages huit jours ; des sources favorables disent que les plaies restèrent les mêmes, sous le contrôle de trois pères capucins.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Selon un site favorable (un seul), Bignami ordonna de panser et sceller les plaies huit jours, sous le contrôle de trois pères capucins, et elles restèrent les mêmes. Version contraire : la Psi Encyclopedia (citant Castelli 2011) dit que le pansement fit saigner davantage et qu'on retira les bandes.",
+    "url": "https://caccioppoli.com/6%20Examinations%20of%20the%20wounds.html"
+   },
+   {
+    "fait": "Selon un site favorable à Padre Pio, Bignami fit sceller les pansements huit jours, sous le contrôle d'un comité assermenté, sans guérison.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon ce site dévot, les pansements furent scellés huit jours sous un comité assermenté et les plaies restèrent les mêmes. La Psi Encyclopedia donne une autre issue (saignement accru, bandes retirées).",
+    "url": "https://caccioppoli.com/6%20Examinations%20of%20the%20wounds.html"
+   },
+   {
+    "fait": "L'enquêteur envoyé en 1921 a écarté la fraude et la suggestion.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Mgr Rossi (visite de 1921) écarte le diable, la fraude et la suggestion.",
+    "url": "https://www.ewtnnews.com/world/europe/details-of-first-investigation-into-padre-pios-stigmata-revealed"
+   }
+  ],
+  "sources": [
+   "S-2443",
+   "S-2445"
+  ]
+ },
+ {
+  "id": "P-159",
+  "resume": "La trace laissée par l'acte et le Seigneur ne sont pas rivaux chez Shankara. Tout se joue sur une question : ajuster un sort au mérite demande-t-il de connaître ?",
+  "argument": "Supposons que chaque acte porte un jour son juste fruit, dans cette vie ou dans une autre. Qui fait le lien ? L'acte est bref : il a disparu depuis longtemps. On peut dire qu'il laisse une trace. Mais cette trace ne pense pas : elle ne sait ni qui a agi, ni ce qui est mérité, ni quand. Une chose sans conscience peut produire un effet régulier ; donner à chacun selon son mérite demande de le connaître. Uddyotakara compare le karma à une hache, qui ne coupe que si quelqu'un la tient. Il faut donc un être conscient, qui connaît tous les actes et donne à chacun son dû : le Seigneur. Celui qui croit au karma devrait donc croire aussi en Dieu.",
+  "neuf": "Deux passages de Shankara lui-même : le Seigneur est comme la pluie et la différence est dans la graine (2.1.34) ; il tient compte de la puissance laissée par l'acte (3.2.41).",
+  "reponse": "Shankara fournit lui-même une difficulté. Ailleurs dans le même commentaire, il doit expliquer pourquoi Dieu n'est pas injuste quand les vies sont si inégales. Il répond que le Seigneur est comme la pluie : elle fait pousser le riz et l'orge, mais ce qui les rend différents se trouve dans chaque graine. De même, les différences entre les êtres viennent de leur mérite. Alors, ce qui fixe la juste part est déjà dans le mérite. Le Seigneur peut rester nécessaire pour que le fruit pousse, mais la pluie n'a pas besoin de connaître les graines. L'image n'impose donc pas un juge qui sait tout. Reste une vraie question : comment un mérite sans pensée atteint-il la bonne personne ? Elle est ouverte, et ne donne pas à elle seule un Seigneur.",
+  "replique": "La trace laissée par l'acte répond à une question : comment un acte passé agit-il encore ? Shankara en pose une autre : qui ajuste le fruit au mérite ? Il peut même accepter cette trace. Dans sa conclusion, le Seigneur donne les fruits en tenant compte des actes, ou, si l'on préfère, de la puissance invisible qu'ils laissent. Dieu n'est donc ni inutile ni arbitraire : le mérite fournit la raison, le Seigneur fournit la connaissance. On peut dire qu'une loi morale de base fait cet ajustement toute seule. C'est possible, mais elle devrait distinguer l'intention, la personne et le moment, puis choisir un effet qui convienne. L'affirmer sans dire comment laisse entier ce qu'il fallait expliquer. Un être qui sait en donne une explication.",
+  "attaque": "Shankara attribue lui-même les différences de sort au mérite des êtres, comme la différence des plantes à leurs graines : la proportion est alors dans le karma, pas dans le Seigneur. (type : logique, force : forte)",
+  "defense": "Si chaque acte reçoit un jour son juste fruit, il ne suffit pas qu'une trace dure. Il faut que le bon fruit aille à la bonne personne, au bon moment, selon le mérite. Une force sans conscience ne connaît ni la personne ni l'intention. Shankara conclut qu'un Seigneur qui connaît les temps, les lieux et les mérites rend ce compte possible. Qui croit à un karma juste a donc une bonne raison de croire en lui.",
+  "limite": "Une loi morale de base, sans juge, n'est pas contradictoire : la nécessité du Seigneur n'est pas démontrée. La règle « rien d'inconscient n'agit sans guide » est trop forte ; seule sa forme limitée à la récompense selon le mérite se défend.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Shankara compare le Seigneur à la pluie, cause commune, et attribue les différences au mérite propre de chaque âme, comme aux graines.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Shankara compare le Seigneur à la pluie, cause commune, et attribue les différences au mérite propre de chaque âme, comme aux graines.",
+    "url": "https://www.wisdomlib.org/hinduism/book/brahma-sutras-thibaut/d/doc63842.html"
+   },
+   {
+    "fait": "La conclusion de Shankara fait dépendre les fruits du Seigneur, qui tient compte des actes ou de l'apurva.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La conclusion de Shankara fait dépendre les fruits du Seigneur, qui tient compte des actes ou de l'apurva. (La page, intitulée III,2,40, contient aussi 41.)",
+    "url": "https://www.wisdomlib.org/hinduism/book/brahma-sutras-thibaut/d/doc64039.html"
+   },
+   {
+    "fait": "Shankara fonde l'argument sur la connaissance des lieux, des temps et du mérite.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Shankara soutient que seul le Seigneur, qui connaît les différences de lieu et de temps, peut donner les rétributions conformes au mérite ; il ajoute que ni l'acte ni l'apurva, inintelligents, ne le peuvent.",
+    "url": "https://www.wisdomlib.org/hinduism/book/brahma-sutras-thibaut/d/doc64037.html"
+   }
+  ],
+  "sources": [
+   "S-3355",
+   "S-3356",
+   "S-3357"
+  ]
+ }
+]
