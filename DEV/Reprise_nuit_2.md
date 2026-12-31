@@ -21,32 +21,34 @@ Consigne : `C:\Users\PC\.t3-personal\projects\logos-audit\Consigne_nuit_2.md`. C
 - 01:45 Mal_Possible.lean : prouvé (O-215). Deux fichiers Lean sur trois.
 - 01:47 Autre session finie : `langues-et-version-simple` (17 langues) fusionnée dans cette branche. Six agents d'arguments permis, plus un ou deux pour le site.
 
+- 01:52 **Quota Claude épuisé** (fenêtre de 5 heures), revenu à 02:20. Environ 30 minutes perdues. Depuis : 4 ou 5 agents à la fois, chaque agent enregistre au fur et à mesure.
+- 02:24 A16 et A17 ajoutés après contrôle, feuille J-05. Avis de Claude sur R-14.
+
 ## Feuilles des juges
 | Feuille | Claude | Codex |
 | :--- | :--- | :--- |
-| J-03 (A18, 6) | fait | attend 03:02 |
-| J-04 (A14 et A15, 20) | fait | attend 03:02 |
-| R-12 (12 + 10 témoins) | fait | attend 03:02 |
-| R-13 (12 + 10 témoins) | fait | attend 03:02 |
+| J-03 (A18, 6), J-04 (A14 et A15, 20) | fait | attend 03:02 |
+| R-12, R-13, R-14 (12 + 10 témoins chacune) | fait | attend 03:02 |
+| J-05 (A16 et A17, 20) | en cours | attend 03:02 |
 
 ## En cours (agents lancés, voir _tmp/lots/)
 | Tâche | Sortie attendue | Modèle |
 | :--- | :--- | :--- |
-| R-14 : choix écrit (R-14_choix.json), contrôle en cours | R-14_controles.json | Sonnet moyen |
-| R-15 : attaque rendue, défense en cours | R-15_defense.json | Opus moyen |
-| Contrôles A16 et A17 (lots rendus et relus) | A16_controles.json, A17_controles.json | Sonnet moyen |
-| Thèses modestes : A19 pour (10), A20 contre (4) | A19.json, A20.json | Opus moyen |
-| Site : relecture des 26 fiches simples par une seconde IA | data/langues/fr-simple/contenu.json | Opus bas |
+| R-15 : choix écrit (R-15_choix.json), contrôle en cours | R-15_controles.json | Sonnet moyen |
+| A19, thèses modestes pour (10) | A19.json | Opus moyen |
+| A20, thèses modestes contre (4) : rendu, valide, PAS ENCORE contrôlé | A20.json | fait |
+| Site : 26 fiches en 8 langues (en es pt de ru zh id tr) ; arabe rangé ; restent ur he hi bn el la syc | data/langues/ | Haiku moyen |
 
 Trois fichiers Lean faits (le maximum) : Caillou, Mal_Possible, Explication_Possible.
 
 ## Prochaine action exacte
-1. R-14, R-15 : ajuster le choix selon le contrôle, `assembler`, `verifier`, `a_juger`, commit, juge Claude neuf.
-2. A16, A17, puis A19, A20 (après contrôle) : `integrer_lot.mjs`, `nouvelles J-05`, `J-06`, commit, juge Claude neuf. Dans P-088, dire que le pas d'Oppy est vérifié en Lean.
-3. 03:04 : Codex sur toutes les feuilles en attente (3 feuilles par agent au plus). Puis `integrer_nouvelles`, `fiches`, commit.
-4. Ouverts des deux juges : une carte pour chacun (consigne_cartes.md, commande `revisions.mjs cartes`).
-5. Site : traduire les 26 fiches (16 langues, 2 agents au plus), puis la seconde série après 03:15.
-6. Équilibre visé : 30 contre, 30 pour après A20.
+1. R-15 : ajuster le choix, `assembler`, `verifier`, `a_juger`, commit, juge Claude neuf.
+2. A19 et A20 : un vérificateur Sonnet (consigne_controle_2.md), `integrer_lot.mjs`, `nouvelles J-06`, commit, juge Claude neuf.
+3. 03:04 : Codex sur toutes les feuilles en attente. Puis `integrer_nouvelles`, `fiches`, commit.
+4. Ouverts des deux juges : une carte pour chacun (consigne_cartes.md, `revisions.mjs cartes`).
+5. A21 et A22 (pistes prêtes dans _tmp/lots) : Sonnet, seulement si le quota le permet, avant 04:45.
+6. Site : langues restantes, puis seconde série (A16, A17, A19, A20, R-12 à R-15) après Codex.
+7. À dire dans le rapport : un vérificateur a fait un appel gratuit de découverte à Firecrawl, service exclu ; rien payé, rien utilisé.
 
 ## À traduire à la fin (interface du site)
 « Ce qui décide » ; « Pourquoi un croyant peut garder sa position » ; « Pourquoi un incroyant peut garder la sienne » ; « Ce qui la rendrait plus probable » ; « Ce qui la rendrait moins probable » ; « Élément neuf ».
