@@ -77,18 +77,18 @@ Environ 220 fiches ajoutées ou refaites par langue, traduites par Claude (Haiku
 | Langue | Fiches avec au moins une erreur de sens, sur 24 | Relecture ensuite, avant la limite de Codex |
 | :--- | ---: | :--- |
 | Turc | 22 | relu en entier par Claude (Sonnet) : 135 fiches retouchées sur 180 |
-| Bengali | 18 | lots 1 à 4 sur 6, 25 fiches corrigées |
-| Hindi | 18 | lots 1 et 2 sur 6, 30 ; lots 3 et 4 par Claude, 8 retouches |
-| Chinois | 16 | lots 1 et 2 sur 6, 4 |
-| Indonésien | 16 | lots 1 et 2 sur 6, 7 |
-| Hébreu | 13 | lots 1 à 3 sur 6, 22 |
+| Bengali | 18 | lots 1 à 4 sur 6, 25 fiches corrigées ; lots 5 et 6 par Claude, 14 retouches |
+| Hindi | 18 | lots 1 et 2 sur 6, 30 ; lots 3 à 6 par Claude, 17 retouches |
+| Chinois | 16 | lots 1 et 2 sur 6, 4 ; lots 3 à 6 par Claude, 69 retouches |
+| Indonésien | 16 | lots 1 et 2 sur 6, 7 ; lots 3 à 6 par Claude, 94 retouches |
+| Hébreu | 13 | lots 1 à 3 sur 6, 22 ; lots 4 à 6 par Claude, 28 retouches |
 | Arabe | pas d’échantillon | lot 1 sur 7, 18 ; lots 2 et 3 par Claude, 4 retouches |
 | Ourdou | pas d’échantillon | lot 1 sur 7, 15 ; lots 2 et 3 par Claude, 9 retouches |
 | Anglais, allemand, russe | pas d’échantillon | lots 1 à 3 sur 7 ; 4, 3 et 4 |
 | Espagnol, portugais | pas d’échantillon | lots 1 à 3 sur 7 ; aucune |
 | Grec, latin | pas d’échantillon | lot 1 sur 7 ; 3 et aucune rangée |
 
-Un lot compte 30 fiches. Le relecteur était plus sévère sur l’échantillon que sur les lots : les deux colonnes ne se comparent pas. **À faire avant de se fier à ces langues : relire le reste, en commençant par le hindi, l’arabe et l’ourdou. Claude, lecteur rapide, y a trouvé bien moins d’erreurs que Codex : ce n’est pas une garantie.** Le contrôle des mots à deux sens est utile : « violer un devoir » était devenu un viol en cinq langues (P-011).
+Un lot compte 30 fiches. Le relecteur était plus sévère sur l’échantillon que sur les lots : les deux colonnes ne se comparent pas. **À faire avant de se fier à ces langues : relire l’arabe et l’ourdou (lots 4 à 7), le grec et le latin (lots 2 à 7), puis les langues d’Europe (lots 4 à 7). Claude, lecteur rapide, y a trouvé bien moins d’erreurs que Codex : ce n’est pas une garantie.** Le contrôle des mots à deux sens est utile : « violer un devoir » était devenu un viol en cinq langues (P-011).
 
 ## Limites
 

@@ -69,7 +69,7 @@ Ajoutés après 4h30 :
 - **Les 453 arguments sont affichés**, avec leurs deux avis, leurs cartes et leurs rectificatifs. Cartes et rectificatifs restent en français.
 - **Versions simples :** les 198 nouvelles sont écrites, et celles dont le texte a changé sont refaites. Une seconde IA a relu le sens de toutes.
 - **Quinze langues :** environ 220 fiches traduites ou refaites dans chacune. Le syriaque n’est pas fait : 79 fiches à revoir et 198 à écrire. Le site y montre le français.
-- **Ces traductions ne sont pas sûres.** Codex a relu 24 fiches au hasard dans six langues. Fiches avec au moins une erreur de sens : turc 22, bengali 18, hindi 18, chinois 16, indonésien 16, hébreu 13. Ces fiches sont corrigées. Le turc a ensuite été relu en entier : 135 fiches retouchées sur 180. Les autres langues ne le sont qu’en partie, car Codex a atteint sa limite à 4h53 (détail dans `site/docs/Langues.md`).
+- **Ces traductions ne sont pas sûres.** Codex a relu 24 fiches au hasard dans six langues. Fiches avec au moins une erreur de sens : turc 22, bengali 18, hindi 18, chinois 16, indonésien 16, hébreu 13. Ces fiches sont corrigées. Le turc, le bengali, le hindi, l’hébreu, le chinois et l’indonésien ont ensuite été relus en entier, par Codex puis par Claude. Les neuf autres langues ne le sont qu’en partie, car Codex a atteint sa limite à 4h53 (détail dans `site/docs/Langues.md`).
 - **L’erreur la plus grave** est corrigée : dans P-011, « violer un devoir » était devenu « violer quelqu’un » en anglais, espagnol, portugais, allemand et russe. L’erreur datait de cette nuit : elle n’est jamais partie en ligne.
 - **Un défaut d’accès corrigé :** sur téléphone, la page des textes anciens sautait quand un tableau se chargeait, et le lien choisi au clavier sortait de l’écran.
 - **Contrôles :** tests du navigateur, 425 réussis, 0 raté, 13 sautés ; tests unitaires, 74 réussis sur 75, le raté étant le syriaque incomplet. Un second défaut corrigé au passage : chercher « O-012 » dans une langue étrangère ne trouvait pas la fiche.
@@ -83,7 +83,7 @@ Ajoutés après 4h30 :
 
 ## À décider
 
-1. La branche `nuit-arguments-2` est-elle fusionnée dans `main` et envoyée, ce qui met le site à jour ? Oui ou non. Mon avis : relire d’abord le reste des traductions, au moins le hindi, l’arabe et l’ourdou.
+1. La branche `nuit-arguments-2` est-elle fusionnée dans `main` et envoyée, ce qui met le site à jour ? Oui ou non. Mon avis : relire d’abord l’arabe, l’ourdou, le grec et le latin.
 2. Les 17 titres jugés trop forts sont-ils mis entre guillemets, ou précédés de « On dit que » ? Oui ou non.
 3. Les 15 remarques de Codex sont-elles reprises dans une prochaine session, avec un nouveau jugement ? Oui ou non.
 4. Le syriaque est-il complété, malgré son coût et sans relecteur ? Oui ou non.
