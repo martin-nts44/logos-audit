@@ -53,23 +53,27 @@ J-03 à J-08 et R-12 à R-17 : les deux avis sont rangés. Prochaines feuilles :
 - 03:37 R-20 jugé (7 accords sur 9). 03:46 A33 et A34 (thèses resserrées) ajoutés, J-12 jugée (9 accords sur 10). Dossier : 429 arguments, 87 contre et 87 pour ajoutés. Résolus : 254 sur 277 contre, 143 sur 152 pour.
 - 03:48 R-21 assemblé (11 arguments qui « tiennent » face à leur meilleure réponse publiée, 3 désaccords), chez les juges. Quota Claude : 56 %.
 
+- 03:49 R-21 jugé (12 accords sur 14). Sur 11 arguments qui « tenaient », mis face à leur meilleure réponse publiée, 8 tiennent toujours pour les deux juges. 4 cartes de plus (57).
+- 03:58 A35 et A36 ajoutés, J-13 jugée (14 accords sur 16). Dossier : 445 arguments, 95 contre et 95 pour ajoutés. Résolus : 263 sur 285 contre, 149 sur 160 pour. Quota Claude : 65 %. **Plus aucun argument nouveau cette nuit.**
+
 ## En cours (agents lancés, voir _tmp/lots/)
 | Tâche | Sortie attendue | Modèle |
 | :--- | :--- | :--- |
-| Juges de R-21 | R-21_claude.json, R-21_codex.json | Opus moyen, Codex |
-| Recherche A35 (8 contre) et A36 (8 pour), dernière série | A35.json, A36.json | Opus moyen |
-| Site : 79 fiches (_tmp/langues/3-<code>) : zh pt de id tr | data/langues | Haiku moyen |
-| Site : même série, hi ur bn ; he el la | data/langues | Sonnet bas, 2 agents |
-| Site : 73 fiches (_tmp/langues/5-<code>) : en es pt de ; ar | data/langues | Haiku moyen ; Sonnet bas |
-| Site : version simple de 22 fiches | _tmp/langues/fr-simple-6 | Sonnet bas |
+| R-22 (9 qui « tiennent », 3 désaccords) : attaque et défense | R-22_attaque.json, R-22_defense.json | Opus moyen |
+| Cartes O-324 et P-198 | cartes_6.json | Opus moyen |
+| Site : 79 fiches (3-<code>) : de id tr | data/langues | Haiku moyen |
+| Site : 73 fiches (5-<code>) : de ; el ; bn ; hi ur | data/langues | Haiku, Sonnet bas |
+| Site : relecture de 13 fiches simples | _tmp/langues/fr-simple-8 | Opus bas |
 
 Trois fichiers Lean faits (le maximum) : Caillou, Mal_Possible, Explication_Possible.
 
 ## Prochaine action exacte
-1. R-21 : `fiches`, commit. Cartes pour O-264, P-159 et les nouveaux « ouverts ».
-2. A35, A36 : relecture, contrôle Sonnet, `integrer_lot`, Objections_Derniere_Serie et Preuves_Derniere_Serie dans 00_INDEX.md, feuille J-13, juges. Après, plus aucun argument nouveau.
-3. Site : relecture de fr-simple-6 (Opus bas) ; série 5 en ru zh id tr (Haiku), he ur hi bn el la (Sonnet) ; puis la dernière série (fr-simple-6, R-21, A35, A36) en 15 langues ; tableaux SUJETS de A35 et A36 ; phrases d'interface ; syriaque si le quota le permet.
-4. Rapport, mémoire, journal à partir de 05:30, ou plus tôt si le quota dépasse 80 %.
+1. R-22 : `faits`, contrôle Sonnet, choix, `assembler`, `verifier`, `a_juger`, juges, commit. C'est le dernier second passage.
+2. Série 5 encore à lancer : ru zh id tr (Haiku).
+3. Dernière série de traductions (dossiers 8-<code>) : 42 fiches (fr-simple-6, 7 et 8, sans O-312 P-181 P-182 P-184 P-194 P-196 P-199), puis les 12 de R-22 une fois jugées et simplifiées.
+4. Phrases d'interface : `npm run build`, `langues.mjs catalogue` une fois tout rangé (environ 22 titres de séries), 15 langues.
+5. Rapport, mémoire, journal : dès que les agents ne demandent plus rien, au plus tard 05:30.
+6. Syriaque : pas fait, trop cher pour ce quota. À dire dans le rapport.
 
 ## À traduire à la fin (interface du site)
 « Ce qui décide » ; « Pourquoi un croyant peut garder sa position » ; « Pourquoi un incroyant peut garder la sienne » ; « Ce qui la rendrait plus probable » ; « Ce qui la rendrait moins probable » ; « Élément neuf ».
