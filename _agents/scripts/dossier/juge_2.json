@@ -1599,6 +1599,54 @@
   "alerte": ""
  },
  {
+  "id": "O-287",
+  "verdict": "tient",
+  "motif": "Sur une infinité de tranches égales, aucune probabilité commune ne donne un total égal à un. Fixer des bornes ou privilégier certaines valeurs abandonne précisément l’hypothèse visée.",
+  "alerte": ""
+ },
+ {
+  "id": "O-288",
+  "verdict": "ouvert",
+  "motif": "Si mon existence est déjà acquise, la mesure ne m’apprend rien de plus sur la possibilité de la vie. Le désaccord porte sur le droit de tenir cette existence pour acquise quand on compare les deux hypothèses.",
+  "alerte": ""
+ },
+ {
+  "id": "O-289",
+  "verdict": "ouvert",
+  "motif": "Connaître plusieurs choses par un seul acte évite de compter un acte par objet. Le désaccord demeure sur la nécessité d’une différence au sein même de cet acte pour que Dieu distingue le cheval de l’homme.",
+  "alerte": ""
+ },
+ {
+  "id": "O-290",
+  "verdict": "affaibli",
+  "motif": "Un Dieu qui produit directement les mêmes effets dans les mêmes circonstances laisse un ordre que l’on peut étudier. Averroès peut demander ce qui garantit cette régularité sans avoir montré que toute connaissance disparaît.",
+  "alerte": ""
+ },
+ {
+  "id": "O-291",
+  "verdict": "tient",
+  "motif": "Même en accordant que Dieu guérit parfois sur demande, la guérison observée ne permet pas de savoir si la demande a compté cette fois. Dans le cas du prêt, on connaît les habitudes de l’ami qui permettent de faire la différence.",
+  "alerte": ""
+ },
+ {
+  "id": "O-292",
+  "verdict": "ouvert",
+  "motif": "Le randonneur ignore qui a posé le panneau, mais il reconnaît une consigne. Tout dépend de savoir si une personne qui perçoit un devoir sans y reconnaître la parole de quiconque a tout de même reçu un ordre.",
+  "alerte": ""
+ },
+ {
+  "id": "O-293",
+  "verdict": "ouvert",
+  "motif": "Un choix futur aura lieu, tandis que le choix imaginé ne se produira jamais. La question reste de savoir si ce que Saül aurait fait peut être vrai par soi-même, sans aucun événement qui en décide.",
+  "alerte": ""
+ },
+ {
+  "id": "O-294",
+  "verdict": "tient",
+  "motif": "Pour conclure qu’il y a une source du monde, la preuve doit garder un sens commun à « il y a » jusque dans sa conclusion. Écarter toute description positive de cette source ne dispense pas d’affirmer qu’elle existe.",
+  "alerte": ""
+ },
+ {
   "id": "P-001",
   "verdict": "affaibli",
   "motif": "Même si la perfection admet un maximum, il reste à montrer que penser ce maximum exige qu’il soit réalisé. La réponse sur les îles laisse ce passage sans justification.",
@@ -2349,6 +2397,114 @@
   "id": "P-139",
   "verdict": "affaibli",
   "motif": "Les cristaux observés au microscope ne suffisent pas à expliquer les billes visibles. Faute de chercher ces billes avec le même soin après des crémations comparables, on ignore même si elles sont plus fréquentes chez les maîtres.",
+  "alerte": ""
+ },
+ {
+  "id": "P-144",
+  "verdict": "refute",
+  "motif": "Le choix des éléments et de leur ordre vient du lecteur. Même avec ce choix, la quatrième lettre obtenue diffère de celle du nom cherché, et lui donner un sens après coup ne corrige pas l’écart.",
+  "alerte": "La correspondance proposée donne un Gimel à la place du dernier He du nom biblique."
+ },
+ {
+  "id": "P-145",
+  "verdict": "refute",
+  "motif": "Le nautile fournit un contre-exemple à la proportion annoncée partout. La fréquence des spirales liées à la suite de Fibonacci chez certaines plantes ne rétablit pas cette prémisse.",
+  "alerte": "La spirale du nautile ne suit généralement pas le nombre d’or."
+ },
+ {
+  "id": "P-146",
+  "verdict": "affaibli",
+  "motif": "Les juges ignoraient l’origine des photos, ce qui donne du poids à la comparaison avec le témoin voisin. Mais le témoin éloigné obtient une note encore meilleure que l’eau visée, et aucune équipe indépendante n’a confirmé l’effet décrit.",
+  "alerte": ""
+ },
+ {
+  "id": "P-147",
+  "verdict": "refute",
+  "motif": "La perte de 21 grammes d’un patient ne se retrouve pas de façon régulière chez les autres. Même une perte de masse confirmée ne permettrait pas à la balance d’identifier ce qui part ni de constater la survie de la personne.",
+  "alerte": "Les pesées rapportées ne donnent pas un poids commun de 21 grammes."
+ },
+ {
+  "id": "P-148",
+  "verdict": "refute",
+  "motif": "Le signal à vide ne mesure pas tout le bruit produit lors de l’analyse d’une pierre. Même si l’on datait correctement un diamant jeune, son âge ne fixerait aucune limite supérieure à celui de la Terre.",
+  "alerte": ""
+ },
+ {
+  "id": "P-149",
+  "verdict": "affaibli",
+  "motif": "La mention rare d’un frère rend le rapprochement intéressant. L’acquittement ne garantit pourtant pas que ces mots soient anciens, et même une inscription authentique pourrait désigner une autre famille.",
+  "alerte": ""
+ },
+ {
+  "id": "P-150",
+  "verdict": "affaibli",
+  "motif": "Le procès-verbal atteste la conservation partielle du corps de Bernadette. Pour y voir un effet particulier de la sainteté, il manque une comparaison avec des corps enterrés aussi longtemps dans les mêmes conditions.",
+  "alerte": ""
+ },
+ {
+  "id": "P-151",
+  "verdict": "affaibli",
+  "motif": "Celui qui affirme que seule la nature existe doit en donner des raisons. Celui qui suspend son jugement sur Dieu ne prend pas cet engagement, et l’absence de preuve complète ne mesure pas la part de foi de chacun.",
+  "alerte": ""
+ },
+ {
+  "id": "P-152",
+  "verdict": "affaibli",
+  "motif": "Plusieurs témoins peuvent partager la vue d’une lueur et aussi l’attente d’y reconnaître Marie, que les deux religions honorent. Les récits détaillés laissent la cause des lueurs en question sans établir cette identification.",
+  "alerte": ""
+ },
+ {
+  "id": "P-153",
+  "verdict": "refute",
+  "motif": "La demande d’acide ne prouve pas que Padre Pio entretenait ses plaies. Même si leur cause restait entièrement inconnue, en conclure que Dieu les a produites revient à donner pour établie une cause que les examens n’ont pas identifiée.",
+  "alerte": ""
+ },
+ {
+  "id": "P-156",
+  "verdict": "affaibli",
+  "motif": "Le feu de bois et le rayonnement fossile illustrent ce qui facilite nos recherches. Sans compter les obstacles ni les autres moyens de découverte possibles, on ne peut pas dire à quel point ces avantages seraient rares sous l’effet du hasard.",
+  "alerte": ""
+ },
+ {
+  "id": "P-157",
+  "verdict": "ouvert",
+  "motif": "James admet que certains biens se perdent si l’on attend pour y croire. Reste à décider si la confiance exige alors une conviction ou si l’on peut tenter l’expérience en gardant son doute, comme le permet la règle de Clifford.",
+  "alerte": ""
+ },
+ {
+  "id": "P-158",
+  "verdict": "affaibli",
+  "motif": "Il reste à expliquer pourquoi le souvenir se présente comme mon vécu. Même si cela exigeait un sujet qui dure, rien dans mon souvenir ne montre que ce sujet est aussi le vôtre.",
+  "alerte": ""
+ },
+ {
+  "id": "P-159",
+  "verdict": "ouvert",
+  "motif": "Une trace durable peut relier un acte à un effet lointain. Reste à savoir si la juste proportion entre le mérite et cet effet exige que quelqu’un l’apprécie ou si elle peut être une loi fondamentale.",
+  "alerte": ""
+ },
+ {
+  "id": "P-160",
+  "verdict": "affaibli",
+  "motif": "La pitié spontanée donne à l’éducation un élan sur lequel s’appuyer. Comme l’envie est spontanée elle aussi, il faut encore expliquer pourquoi la pitié révèle mieux qu’elle le caractère moral du Ciel.",
+  "alerte": ""
+ },
+ {
+  "id": "P-161",
+  "verdict": "affaibli",
+  "motif": "Même si l’homme suspendu se savait exister, il pourrait ignorer une part essentielle de ce qu’il est. L’exemple du triangle suppose justement la connaissance complète de l’essence qui manque dans son cas.",
+  "alerte": ""
+ },
+ {
+  "id": "P-162",
+  "verdict": "affaibli",
+  "motif": "Une disposition à aider peut s’étendre à des cas où elle ne rapporte rien. Les simulations laissent le don d’un rein à expliquer, mais cette limite ne donne aucune raison de préférer un auteur divin.",
+  "alerte": ""
+ },
+ {
+  "id": "P-163",
+  "verdict": "affaibli",
+  "motif": "Le soin que prend Matthieu à expliquer le baptême montre le poids d’un récit reçu. Comme Marc pouvait avoir intérêt à mettre Jean en scène, la gêne de Matthieu ne suffit pas à établir l’origine historique de ce récit.",
   "alerte": ""
  }
 ]
