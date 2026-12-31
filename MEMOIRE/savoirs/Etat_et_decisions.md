@@ -12,11 +12,11 @@ date: 2026-12-31
 | :--- | :--- | :--- |
 | T-01 à T-06, T-08 | Cadre, domaines mesurables, logique, Enoch, Trinité | clos |
 | T-07 | Tests déjà tentés, plan d'action | écrit, jamais relu par un autre modèle |
-| T-09, T-19 | Dossier d'arguments | 445 entrées, toutes jugées par Claude et Codex ; 416 « résolues » (264 sur 285 contre, 152 sur 160 pour). Branche locale `nuit-arguments-2`, pas fusionnée |
+| T-09, T-19 | Dossier d'arguments | 453 entrées, toutes jugées par Claude et Codex ; 423 « résolues » (268 sur 289 contre, 155 sur 164 pour). Branche locale `nuit-arguments-2`, pas fusionnée |
 | T-10, T-11 | Textes, vidéos, 90 passages traduits | faits, aucun spécialiste humain n'a relu |
 | T-12 | Débat entre religions | jugé deux fois, synthèse non relue |
 | T-13 | Tentatives de réfutation, première passe | 128 faites, aucune réfutation nouvelle |
-| T-19 | Session 2 : second passage et arguments nouveaux | 120 seconds passages (42 verdicts changent), 190 entrées nouvelles, 59 cartes d'arguments ouverts. Rapport : `DEV/Rapport_nuit_2.md` |
+| T-19 | Session 2 : second passage et arguments nouveaux | 130 seconds passages (47 verdicts changent), 198 entrées nouvelles, 59 cartes d'arguments ouverts. Rapport : `DEV/Rapport_nuit_2.md` |
 | T-14, T-17 | Site (`site/`) | en ligne chez Vercel, en lecture seule : https://croire-douter-verifier.vercel.app ; formulaire fermé jusqu'à la relecture juridique |
 | T-16 | Test du miroir | fait, aucun biais détecté |
 | T-15 | Mémoire | en place, mesurée par un examen trop facile |
@@ -47,11 +47,11 @@ date: 2026-12-31
 ## Faiblesses connues
 
 - Auteurs, juges et relecteur sont des IA. Claude est à la fois auteur, juge et rédacteur du bilan.
-- Sur 445 entrées, un avis vient toujours de Claude, qui est aussi l'auteur, l'attaquant, le défenseur et le rédacteur du bilan. Claude et Codex s'accordent à 83 % sur les entrées nouvelles de T-19 (157 sur 190) et à 78 % sur les seconds passages (94 sur 120).
+- Sur 453 entrées, un avis vient toujours de Claude, qui est aussi l'auteur, l'attaquant, le défenseur et le rédacteur du bilan. Claude et Codex s'accordent à 81 % sur les entrées nouvelles de T-19 (161 sur 198) et à 79 % sur les seconds passages (103 sur 130).
 - Après les jugements, 12 textes ont été corrigés sans repasser devant les juges. La liste est dans le [bilan](../../01_Epistemologie_et_Limites/Dossier_Dieu/Dossier_Dieu_Bilan.md).
 - Plusieurs noms et dates du champ « qui le défend » viennent de la mémoire des modèles.
 - Le christianisme occupe encore la plus grande place. T-19 ajoute des arguments musulmans, juifs, hindous, bouddhistes, chinois, zoroastriens, sikhs et africains.
-- 21 remarques de la relecture critique de Codex restent à reprendre et 17 titres sont à décider (`data/revisions/relecture_codex.json`).
+- 15 remarques de la relecture critique de Codex restent à reprendre et 17 titres sont à décider (`data/revisions/relecture_codex.json`).
 - Le syriaque du site n'a pas suivi T-19 : ses fiches nouvelles ou révisées s'affichent en français. Le protestantisme n'est représenté par aucune vidéo.
 - Le tri de T-10 dépend des lecteurs : 85 % d'accord entre deux Claude, 76 % entre Claude et Codex (kappa 0,46). Claude a arbitré.
 - Les traductions de T-11 n'ont été relues par aucun spécialiste. Les deux modèles ont pu réciter des versions connues : le test D-008 le mesurerait.

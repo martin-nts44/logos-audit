@@ -308,6 +308,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Affirmations remontées à leur origine :** F-02 (Un peuple attendait un sauveur au Ier siècle, selon des auteurs non chrétiens). Voir [[Corpus_Affirmations]]
 - **Sources :** S-372
 
+- **Rectificatif du 2026-12-31 (juge Codex, calcul refait) :** « L’argument ne peut plus dépasser un facteur cent » est trop rapide. Ce plafond vaut seulement si des évangélistes inspirés par ces textes auraient sûrement raconté les huit accords. S’ils l’auraient fait une fois sur deux, le plafond est de deux cents. L’idée reste juste : tant que cette inspiration est possible, le nombre géant de Stoner ne tient pas.
+
 ## P-040 Un code caché dans la Genèse annonce l’avenir
 
 **Verdict de la version 1 :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)

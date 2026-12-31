@@ -6,23 +6,23 @@ Travail dans la branche locale `nuit-arguments-2`, copie `D:\logos-audit-nuit-2`
 
 | | Arguments au départ | Résolus au départ | Arguments à la fin | Résolus à la fin |
 | :--- | ---: | ---: | ---: | ---: |
-| Contre Dieu | 190 | 132 | 285 | **264** |
-| Pour Dieu | 65 | 55 | 160 | **152** |
-| Total | 255 | 187 | 445 | **416** |
+| Contre Dieu | 190 | 132 | 289 | **268** |
+| Pour Dieu | 65 | 55 | 164 | **155** |
+| Total | 255 | 187 | 453 | **423** |
 
 **« Résolu » veut dire :** l'argument est écrit sous sa forme la plus forte, ses faits sont contrôlés à la source, Claude et Codex l'ont jugé à l'aveugle et sont d'accord. S'il est « ouvert », une carte nomme la prémisse qui décide de tout. Résolu ne veut dire ni vrai, ni faux.
 
 | Résolus, par verdict | Réfuté | Affaibli | Ouvert, avec sa carte | Tient |
 | :--- | ---: | ---: | ---: | ---: |
-| Contre Dieu | 27 | 124 | 45 | 68 |
-| Pour Dieu | 35 | 86 | 14 | 17 |
+| Contre Dieu | 29 | 125 | 45 | 69 |
+| Pour Dieu | 37 | 87 | 14 | 17 |
 
-- **190 arguments ajoutés**, 95 par camp. 88 touchent une ou plusieurs religions précises ; les autres sont généraux.
-- **120 seconds passages**, chacun avec un élément neuf : 42 verdicts changent. **59 cartes** d'arguments ouverts.
-- **1 023 faits contrôlés** par un agent neuf : 189 imprécis et 18 faux, corrigés avant le jugement.
-- Accord des juges : 157 sur 190 pour les nouveaux, 94 sur 120 pour les seconds passages.
+- **198 arguments ajoutés**, 99 par camp. Parmi les 190 premiers, 88 touchent une ou plusieurs religions précises ; les autres sont généraux.
+- **130 seconds passages**, chacun avec un élément neuf : 47 verdicts changent. **59 cartes** d'arguments ouverts.
+- **1 055 faits contrôlés** par un agent neuf : 198 imprécis et 18 faux, corrigés avant le jugement. Les 25 faits des deux derniers lots (R-23 et R-24) ont été ouverts à la source par leur seul auteur, sans second agent.
+- Accord des juges : 161 sur 198 pour les nouveaux, 103 sur 130 pour les seconds passages.
 
-**Le résultat principal :** 85 arguments tiennent. Aucun ne montre que Dieu existe, et aucun ne montre qu'il n'existe pas. Les objections qui tiennent visent une lecture littérale, une preuve ou une doctrine. Les arguments favorables qui tiennent défendent des thèses modestes.
+**Le résultat principal :** 86 arguments tiennent. Aucun ne montre que Dieu existe, et aucun ne montre qu'il n'existe pas. Les objections qui tiennent visent une lecture littérale, une preuve ou une doctrine. Les arguments favorables qui tiennent défendent des thèses modestes.
 
 ## Dix résultats marquants
 
@@ -37,24 +37,31 @@ Travail dans la branche locale `nuit-arguments-2`, copie `D:\logos-audit-nuit-2`
 9. **25 hosties signalées pour leur aspect étrange**, analysées en 2025 : aucune vraie preuve de sang humain. Lanciano et Sokolka restent à recontrôler (P-042).
 10. **Une prière exaucée** ne peut pas être *connue* comme telle, même si Dieu existe (O-291) ; et croire quelqu'un sur parole peut être un vrai savoir (P-197).
 
+Ajoutés après 4h30 :
+
+- **Le mot « jour » est bien écrit 365 fois dans le Coran**, avec une règle choisie. La même règle donne 87 pour « nuit », 48 pour « heure » et 16 pour « année » (P-154).
+- **D’autres mondes habités ne contredisent pas la foi chrétienne** : Guillaume de Vaurouillon, mort en 1463, répondait déjà à l’objection de Thomas Paine (O-308).
+- **Paul n’a pas inventé le christianisme** : il persécutait déjà des croyants avant de croire, et selon les Actes d’autres prêchaient à des Grecs avant lui (O-331). Mais **la naissance à Bethléem n’est pas établie** (O-332).
+
 ## Ce qui a résisté
 
 - **Face à la meilleure réponse publiée d'un spécialiste de l'autre camp**, 26 arguments sur 32 tiennent encore. Contre : l'esclavage dans la loi de Moïse, Quirinius, Tyr, Jéricho, les 600 000 hommes, le martyre mal attesté des apôtres. Pour : le texte du Coran et du Nouveau Testament, Isaïe 53, l'origine de la conscience, l'unité du vécu.
-- **29 arguments restent non résolus**, presque tous parce qu'un juge évalue la thèse forte et l'autre la thèse étroite.
+- **30 arguments restent non résolus**, presque tous parce qu'un juge évalue la thèse forte et l'autre la thèse étroite.
 - **Trois prémisses décisives, parmi 59 cartes :** une bonté formée par ses propres choix vaut-elle assez pour justifier le mal de l'histoire (O-003) ? Un monde qui aurait toujours existé a-t-il besoin d'une raison hors de lui (O-300) ? Un devoir est-il toujours l'exigence de quelqu'un (P-011) ?
 
 ## Faits faux trouvés dans nos propres textes
 
 - **Anciens :** la peine de l'homme au bois existait déjà dans l'Exode (O-122) ; Calvin était un mauvais exemple de la faute héritée (O-022) ; les scribes de Marc 2 ne crient pas (P-056) ; le calcul génétique ne touchait pas un couple à l'ADN très varié (O-097).
-- **De cette nuit, vus après le jugement :** 25 rectificatifs, affichés à côté du texte jugé, qui reste tel quel. Le plus important : nous disions que le pape Honorius n'avait pas tranché, alors qu'il a aussi écrit « une seule volonté » (O-306).
+- **De cette nuit, vus après le jugement :** 27 rectificatifs, affichés à côté du texte jugé, qui reste tel quel. Le plus important : nous disions que le pape Honorius n'avait pas tranché, alors qu'il a aussi écrit « une seule volonté » (O-306).
 
 ## Fragile, raté ou pas fait
 
 - **Tous les textes viennent de Claude**, qui est aussi l'un des deux juges. Seul l'avis de Codex est indépendant. Aucun spécialiste humain n'a relu.
 - **R-13 est « fragile »** : Codex n'y redonne que 70 % de ses propres verdicts. R-18 et R-19 avaient les mêmes témoins par erreur.
-- **Relecture critique de Codex sur les 190 nouveaux :** 62 remarques, aucun « deux poids, deux mesures ». 23 ont mené à un rectificatif, une a été écartée car notre source dit bien ce que nous écrivons, **21 restent à reprendre** (`data/revisions/relecture_codex.json`), surtout des critiques ou des répliques qui visent un peu à côté.
-- **Déséquilibre réel :** les objections « tiennent » plus souvent (68 contre 17). Elles visent souvent une affirmation précise, plus facile à défendre. Beaucoup d'affirmations répandues « pour » sont fausses, mais nous les avons aussi choisies pour les vérifier.
+- **Relecture critique de Codex sur les 190 nouveaux :** 62 remarques, aucun « deux poids, deux mesures ». 23 ont mené à un rectificatif et six à une nouvelle réponse rejugée (R-23). Une a été écartée, car notre source dit bien ce que nous écrivons. **15 restent à reprendre** (`data/revisions/relecture_codex.json`), surtout des critiques ou des répliques qui visent un peu à côté.
+- **Déséquilibre réel :** les objections « tiennent » plus souvent (69 contre 17). Elles visent souvent une affirmation précise, plus facile à défendre. Beaucoup d'affirmations répandues « pour » sont fausses, mais nous les avons aussi choisies pour les vérifier.
 - Beaucoup d'articles sont lus en résumé, quelques livres par un compte rendu. C'est noté source par source.
+- **Une erreur de ma part, réparée :** à 4h40, un ajout à des lots existants a retiré 42 arguments du fichier de travail pendant une minute. Git les avait ; ils sont remis, et le script ne peut plus le faire.
 - Quotas épuisés : Claude de 1h52 à 2h20, Codex jusqu'à 3h02. Un vérificateur a fait un appel gratuit à Firecrawl, service exclu ; rien n'a été payé ni utilisé.
 
 ## Le site
@@ -72,5 +79,5 @@ Travail dans la branche locale `nuit-arguments-2`, copie `D:\logos-audit-nuit-2`
 
 1. La branche `nuit-arguments-2` est-elle fusionnée dans `main` et envoyée, ce qui met le site à jour ? Oui ou non.
 2. Les 17 titres jugés trop forts sont-ils mis entre guillemets, ou précédés de « On dit que » ? Oui ou non.
-3. Les 21 remarques de Codex sont-elles reprises dans une prochaine session, avec un nouveau jugement ? Oui ou non.
+3. Les 15 remarques de Codex sont-elles reprises dans une prochaine session, avec un nouveau jugement ? Oui ou non.
 4. Le syriaque est-il complété, malgré son coût et sans relecteur ? Oui ou non.

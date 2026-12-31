@@ -28,15 +28,15 @@
  },
  "{0} arguments": {
   "page": "/arguments",
-  "ex": "445 arguments"
+  "ex": "453 arguments"
  },
  "{0} arguments, chacun lu par deux juges. Ces nombres décrivent notre collection. Ils ne mesurent pas les chances que Dieu existe.": {
   "page": "/statistiques",
-  "ex": "445 arguments, chacun lu par deux juges. Ces nombres décrivent notre collection. Ils ne mesurent pas les chances que Dieu existe."
+  "ex": "453 arguments, chacun lu par deux juges. Ces nombres décrivent notre collection. Ils ne mesurent pas les chances que Dieu existe."
  },
  "{0} autres arguments revus": {
   "page": "/avancement",
-  "ex": "186 autres arguments revus"
+  "ex": "196 autres arguments revus"
  },
  "{0} heures": {
   "page": "/confidentialite",
@@ -624,7 +624,7 @@
  },
  "Côté sources, {0} sur {1} ont été ouvertes et contrôlées.": {
   "page": "/statistiques",
-  "ex": "Côté sources, 1 451 sur 1 452 ont été ouvertes et contrôlées."
+  "ex": "Côté sources, 1 500 sur 1 501 ont été ouvertes et contrôlées."
  },
  "Couleurs": {
   "page": "/"
@@ -794,7 +794,7 @@
  },
  "Désaccord : {0} sur {1}": {
   "page": "/statistiques",
-  "ex": "Désaccord : 10 sur 445"
+  "ex": "Désaccord : 10 sur 453"
  },
  "Détail de la comparaison non affiché : une des traductions comparées est protégée par le droit d'auteur.": {
   "page": "/textes/L-037"
@@ -1639,15 +1639,15 @@
  },
  "Même verdict : {0}": {
   "page": "/statistiques",
-  "ex": "Même verdict : 416"
+  "ex": "Même verdict : 423"
  },
  "Même verdict : {0} sur {1}": {
   "page": "/statistiques",
-  "ex": "Même verdict : 416 sur 445"
+  "ex": "Même verdict : 423 sur 453"
  },
  "Même verdict : {0}. Un cran d'écart : {1}. Désaccord : {2}. Total : {3}.": {
   "page": "/statistiques",
-  "ex": "Même verdict : 416. Un cran d'écart : 19. Désaccord : 10. Total : 445."
+  "ex": "Même verdict : 423. Un cran d'écart : 20. Désaccord : 10. Total : 453."
  },
  "Même verdict : il est retenu.": {
   "page": "/methode"
@@ -1720,7 +1720,7 @@
  },
  "Nous avons essayé {0} fois de faire changer un verdict, avec un meilleur argument ou une meilleure réponse. {1} tentatives ont été rejugées : {2} ont changé le verdict, {3} non.": {
   "page": "/statistiques",
-  "ex": "Nous avons essayé 248 fois de faire changer un verdict, avec un meilleur argument ou une meilleure réponse. 194 tentatives ont été rejugées : 84 ont changé le verdict, 110 non."
+  "ex": "Nous avons essayé 258 fois de faire changer un verdict, avec un meilleur argument ou une meilleure réponse. 204 tentatives ont été rejugées : 89 ont changé le verdict, 115 non."
  },
  "Nous gardons le moins possible, le moins longtemps possible.": {
   "page": "/confidentialite"
@@ -2437,11 +2437,11 @@
  },
  "Un cran d'écart : {0}": {
   "page": "/statistiques",
-  "ex": "Un cran d'écart : 19"
+  "ex": "Un cran d'écart : 20"
  },
  "Un cran d'écart : {0} sur {1}": {
   "page": "/statistiques",
-  "ex": "Un cran d'écart : 19 sur 445"
+  "ex": "Un cran d'écart : 20 sur 453"
  },
  "Un cran d'écart : nous gardons le plus prudent, donc le plus favorable à l'argument attaqué.": {
   "page": "/methode"
