@@ -17,7 +17,7 @@ tags: [recherche, dieu, dossier, contre]
 | :--- | :--- | :--- |
 | O-227 | La vie détaillée de Mahomet repose sur des récits mis par écrit bien après lui | Tient |
 | O-228 | « Dieu peut tout faire » est faux si on le prend au mot | Tient |
-| O-229 | Les lois connues de l’évolution ne garantissaient pas l’apparition d’êtres comme nous | Juges en désaccord |
+| O-229 | Les lois connues de l’évolution ne garantissaient pas l’apparition d’êtres comme nous | Tient (version 2) |
 | O-230 | La plupart des premiers Israélites ne sont pas venus d’Égypte | Tient |
 
 ## O-227 La vie détaillée de Mahomet repose sur des récits mis par écrit bien après lui
@@ -50,7 +50,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-229 Les lois connues de l’évolution ne garantissaient pas l’apparition d’êtres comme nous
 
-**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** L’idée que l’évolution mène forcément à une intelligence de type humain, défendue par le paléontologue chrétien Simon Conway Morris (2003, 2015) ; pas l’idée que Dieu a pu vouloir les humains
 - **L'objection** (Stephen Jay Gould (1989) pour l’idée ; Jonathan Losos, Zachary Blount et Richard Lenski pour les expériences et les comparaisons) : L’évolution trie ce qui se présente, mais ce qui se présente dépend aussi d’accidents. Il y a 66 millions d’années, un astéroïde a contribué à faire disparaître les grands dinosaures, et les mammifères se sont ensuite diversifiés. Aucune loi du vivant n’imposait cette chute. En laboratoire, sur 12 populations de bactéries parties du même point, une seule a appris à se nourrir de citrate en présence d’oxygène, après plus de 30 000 générations, et grâce à son histoire propre. On ne peut donc pas dire que l’évolution, à elle seule, devait mener à des êtres comme nous.
@@ -63,7 +63,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-229, version 2 (lot R-18)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** L'exemple de l'astéroïde est chiffré, et la critique dit clairement ce qui porte tout : un seul cas connu d'intelligence capable de science.
 - **Élément neuf :** Une étude de 2017 : le même astéroïde n'aurait causé une extinction de masse que sur environ 13 % du globe. En face, Vermeij (2006) sur les innovations qui reviennent.
@@ -73,6 +73,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Les deux exemples montrent que le chemin aurait pu être autre, pas que l'arrivée aurait pu manquer ; or la cible parle de l'arrivée. (type : logique, force : moyenne)
 - **Défense tentée :** L’évolution trie ce qui se présente, mais ce qui se présente dépend d’accidents. Selon une étude de 2017, l’astéroïde qui a mis fin aux grands dinosaures n’aurait causé une extinction de masse que s’il tombait sur environ 13 % de la surface du globe. Un autre point de chute pouvait changer la suite. Aucune loi connue du vivant n’imposait donc des êtres comme nous.
 - **Faits contrôlés :** Powell et Mariscal reconnaissent que certaines convergences peuvent servir d’expériences naturelles, mais jugent que leurs partisans ont mêlé des cas hétérogènes comme s’ils pesaient autant, de sorte que la critique ne touche pas des thèses clés de la contingence radicale. [exact] ; Selon le modèle de Kaiho et Oshima, l’extinction de masse pouvait se produire si l’astéroïde frappait une zone riche en hydrocarbures, environ 13 % de la surface. [exact] ; Vermeij juge les affirmations d’unicité mal soutenues : les détails (conditions initiales, chemins, phénotypes, dates) sont contingents, mais des aspects écologiques, fonctionnels et directionnels importants sont répétables et prévisibles. [exact]
+- **Motif de Claude :** L'argument dit seulement qu'aucune loi connue ne garantissait des êtres comme nous, et la réponse arrive à la même conclusion. Les convergences citées par Conway Morris montrent des chemins possibles, pas une arrivée forcée.
+- **Motif de Codex :** Plusieurs lignées ont acquis des outils, mais une seule est connue pour avoir développé la science. La réponse ne donne aucune loi qui garantirait ce résultat par une voie ou une autre.
 - **Sources ajoutées :** S-3311, S-3312, S-3313
 
 ## O-230 La plupart des premiers Israélites ne sont pas venus d’Égypte

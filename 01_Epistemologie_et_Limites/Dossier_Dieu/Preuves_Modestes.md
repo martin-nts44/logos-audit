@@ -20,11 +20,11 @@ tags: [recherche, dieu, dossier, pour]
 | P-098 | Appliquer Isaïe 53 au Messie n’est pas une invention chrétienne | Tient |
 | P-099 | Nous lisons, pour l’essentiel, le Nouveau Testament qui circulait dans l’Antiquité | Tient |
 | P-100 | En moyenne, aller régulièrement au culte va avec une meilleure santé, pas avec une pire | Affaibli |
-| P-101 | Israël racontait déjà sa sortie d’Égypte avant l’exil à Babylone | Tient |
-| P-102 | Expliquer chaque étape d’un passé sans début n’explique pas tout | Tient |
-| P-103 | Si les paroles de Marc 2 et 14 sont de Jésus, il ne fut pas seulement un maître de morale | Tient |
-| P-104 | La croyance en Dieu ne s’explique pas par le seul endoctrinement des enfants | Juges en désaccord |
-| P-105 | Croire au karma n’oblige pas à dire que tout malheur est mérité | Juges en désaccord |
+| P-101 | Israël racontait déjà sa sortie d’Égypte avant l’exil à Babylone | Tient (version 2) |
+| P-102 | Expliquer chaque étape d’un passé sans début n’explique pas tout | Tient (version 2) |
+| P-103 | Si les paroles de Marc 2 et 14 sont de Jésus, il ne fut pas seulement un maître de morale | Tient (version 2) |
+| P-104 | La croyance en Dieu ne s’explique pas par le seul endoctrinement des enfants | Tient (version 2) |
+| P-105 | Croire au karma n’oblige pas à dire que tout malheur est mérité | Tient (version 2) |
 
 ## P-096 Les premiers témoins de la résurrection croyaient ce qu’ils annonçaient
 
@@ -93,7 +93,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-101 Israël racontait déjà sa sortie d’Égypte avant l’exil à Babylone
 
-**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : ouvert)
+**Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : ouvert)
 
 - **Vise :** L’idée que les traditions de l’Exode sont une invention de la communauté juive pendant ou après l’exil, associée à l’école dite minimaliste ; pas la question de savoir si l’événement a eu lieu
 - **L'argument** (Position courante chez les biblistes, par exemple John Collins (2018), pour qui l’Exode était le récit fondateur du royaume du Nord) : Le récit complet de l’Exode a reçu sa forme finale tard, sans doute à l’époque perse. Certains en concluent qu’il a été inventé pendant l’exil, au VIe siècle av. J.-C., ou après. Or deux prophètes actifs au VIIIe siècle dans le royaume du Nord en parlent déjà. Osée fait dire à Dieu : « j’appelai mon fils hors d’Égypte », et mentionne un prophète qui a fait monter Israël. Amos évoque l’Égypte et quarante ans au désert. Ils ne racontent pas l’histoire : ils y font allusion, comme à une chose connue de leur public. Le souvenir est donc plus vieux que l’exil.
@@ -106,7 +106,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-101, version 2 (lot R-18)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : ouvert). Il ne change pas.
 
 - **Résumé de la tentative :** L'argument ne repose plus seulement sur la date d'Osée. Il ajoute un indice venu d'un texte hostile au royaume du Nord.
 - **Élément neuf :** Deux indices qui ne tournent pas en rond : la formule de l'Exode prêtée au roi rival du Nord (1 Rois 12,28), et l'absence de Babylone dans le livre d'Osée.
@@ -116,11 +116,13 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** Pas d'erreur décisive. L'objection de la date peut même recevoir une réponse par le texte : chez Osée, l'Égypte est liée à l'Assyrie, la puissance du VIIIe siècle, et Babylone n'est jamais nommée. (aucune erreur décisive trouvée, force : faible)
 - **Défense tentée :** Osée et Amos, prophètes du VIIIe siècle liés au royaume du Nord, font allusion à la sortie d’Égypte comme à une chose connue. Un texte de Juda, pourtant hostile au Nord, met la même formule dans la bouche de son roi Jéroboam, devant les veaux d’or. Des scribes exilés de Juda n’avaient pas de raison de donner à ce rival condamné leur souvenir fondateur. La tradition est donc plus ancienne que l’exil.
 - **Faits contrôlés :** Osée 11 évoque la sortie d’Égypte (11,1) et annonce que l’Assyrie sera le roi d’Israël (11,5). [exact] ; Osée 12 nomme l’Assyrie et l’Égypte ensemble (12,2) et la sortie d’Égypte par un prophète (12,14). [exact] ; 1 Rois 12,28-30, qui tient cela pour un péché, fait dire à Jéroboam, à propos des veaux de Béthel et de Dan : voici tes dieux qui t’ont fait monter d’Égypte. [exact] ; Tebes, note 43 : des auteurs datent tout ou partie d’Osée après l’exil (Ben Zvi, Bos), mais la date du VIIIe siècle est bien défendue, entre autres par Sparks (recension de Ben Zvi) et Na’aman. [exact]
+- **Motif de Claude :** Osée, Amos et la formule prêtée au sanctuaire rival de Jéroboam s'accordent mieux avec un souvenir ancien qu'avec une invention de l'exil. La réponse montre que des retouches tardives sont possibles, mais reconnaît elle-même un indice contraire et n'explique pas l'ensemble ; c'est une forte probabilité, pas une certitude.
+- **Motif de Codex :** Le cadre assyrien d’Osée favorise une tradition ancienne, mais la date des versets sur l’Égypte reste discutée. La formule prêtée à Jéroboam ne tranche pas si le rédacteur des Rois a pu la puiser dans les traditions de son propre temps.
 - **Sources ajoutées :** S-3314, S-3315, S-3316, S-3317
 
 ## P-102 Expliquer chaque étape d’un passé sans début n’explique pas tout
 
-**Verdict :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
 
 - **Vise :** L’idée que, si le monde a toujours existé, expliquer chaque état par le précédent suffit et ne laisse aucune question (David Hume, 1779) ; pas la possibilité d’un passé infini
 - **L'argument** (Énigme employée par William Lane Craig contre un passé infini ; ici, elle sert seulement contre l’explication de Hume. Leibniz (1714) cherchait déjà la raison des choses hors de leur suite) : Dans les Dialogues de Hume, Cléanthe soutient que, dans une suite éternelle, chaque chose est causée par la précédente : une fois les parties expliquées, il ne reste rien à demander. Voici un cas où il reste quelque chose. Quelqu’un compte à rebours depuis toujours, un nombre par jour, et dit « zéro » aujourd’hui. Pourquoi zéro ? Parce qu’il disait « un » hier, et ainsi de suite, sans fin. Chaque étape a sa raison. Pourtant, une autre histoire, tout aussi cohérente, finirait demain. Rien dans la série ne dit pourquoi c’est la première qui est réelle. Si tout fait a une raison, elle se trouve ailleurs que dans la série.
@@ -133,7 +135,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-102, version 2 (lot R-18)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'ancien exemple échouait selon les idées mêmes de Leibniz. Le nouveau tient mieux : deux livres différents ne sont pas la même histoire décalée.
 - **Élément neuf :** Le livre recopié depuis toujours, exemple de Leibniz (1697), remplace le compteur. Il échappe à l'objection « décaler toute la suite ne change rien », que Leibniz lui-même acceptait.
@@ -143,11 +145,13 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** L'histoire « qui finirait demain » n'est une autre histoire que si le temps existe à part des événements ; Leibniz, que l'entrée cite comme appui, le nie précisément au nom de la raison suffisante. (type : logique, force : forte)
 - **Défense tentée :** Imaginez un livre de géométrie recopié depuis toujours, chaque exemplaire sur le précédent. On explique ainsi chaque copie. On n’explique jamais pourquoi ce livre, avec ce contenu, plutôt qu’un autre ou aucun. Hume disait qu’une fois les parties expliquées, il ne reste rien à demander. Il reste cela. Si tout fait a une raison, elle est hors de la série.
 - **Faits contrôlés :** Leibniz soutient que, si l’ordre des choses reste le même, un monde supposé anticipé ne différerait en rien du monde actuel, car les instants sans les choses ne sont rien. [exact] ; Leibniz donne l’exemple d’un livre de géométrie recopié depuis toujours et demande pourquoi de tels livres, et pourquoi écrits ainsi. [exact]
+- **Motif de Claude :** Deux séries sans début s'expliquent aussi bien étape par étape, donc cette explication ne dit pas laquelle est réelle. Répondre qu'il n'y a pas de raison est permis, mais c'est admettre la question que Cléanthe disait épuisée ; l'argument ne demande pas plus contre sa cible.
+- **Motif de Codex :** La même règle de copie conserve aussi bien un livre de cuisine qu’un livre de géométrie. Elle laisse donc ouverte la question du contenu transmis, même si on refuse de lui chercher une raison extérieure.
 - **Sources ajoutées :** S-3319, S-3320
 
 ## P-103 Si les paroles de Marc 2 et 14 sont de Jésus, il ne fut pas seulement un maître de morale
 
-**Verdict :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
 
 - **Vise :** L’image d’un Jésus qui ne fut qu’un maître de morale, défendue par Thomas Jefferson et très répandue ; ni sa divinité, ni son existence
 - **L'argument** (Version réduite de l’argument de C. S. Lewis (1952). Dale Allison, historien, voit aussi en Jésus un prophète de la fin des temps, et non un simple moraliste) : Beaucoup de gens admirent Jésus comme un sage, et rien de plus. Thomas Jefferson a même découpé les Évangiles pour ne garder que la morale. Or Marc, sans doute le plus ancien Évangile, montre autre chose. Jésus dit à un homme que ses péchés sont pardonnés, et affirme avoir autorité pour cela (2, 5-10). Devant le grand prêtre, il annonce qu’on le verra siéger à la droite de Dieu et venir avec les nuées (14, 62). Si ces paroles sont de lui, il se donnait un rôle unique dans l’action de Dieu. On peut le croire ou penser qu’il se trompait. On ne peut pas dire qu’il enseignait seulement à bien vivre.
@@ -160,7 +164,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-103, version 2 (lot R-18)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque et la défense citaient toutes deux un verset que Jefferson avait en fait retiré : le contrôle l'a vu. Ce qu'il a gardé suffit à poser la question, pas à la trancher.
 - **Élément neuf :** Le recueil de Jefferson, relu page par page : il coupe la scène du pardon juste avant les mots qui gênent (Luc 7,46), mais il garde le Fils de l'homme qui juge toutes les nations (Matthieu 25).
@@ -170,11 +174,13 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** Pas d'erreur décisive : la thèse est conditionnelle. Son défaut est de s'appuyer sur deux passages discutés, alors que la Bible de Jefferson elle-même garde des paroles qui dépassent la morale. (aucune erreur décisive trouvée, force : faible)
 - **Défense tentée :** Selon Marc, Jésus pardonne les péchés et annonce qu’on le verra venir avec les nuées. Si ces paroles sont de lui, il se donnait un rôle dans l’action de Dieu. Et même Jefferson n’a pas pu tout couper : la Bible qu’il a découpée pour ne garder que la morale contient encore « tes péchés sont pardonnés » et le Fils de l’homme qui juge toutes les nations. Le simple moraliste ne se trouve même pas dans cet extrait.
 - **Faits contrôlés :** FAUX pour le recueil de Jefferson : sa table va de Luc 7,36 à 7,46, et dans le fac-similé de ses pages découpées (1904) le verset 46 est suivi directement de Marc 3,31. Ni le pardon (7,47-48) ni la question des convives (7,49) n’y sont. La page Wikisource reproduit une réédition de 1902 (N. D. Thompson), qui a ajouté les versets 47 à 50. [faux] ; Le recueil de Jefferson conserve Matthieu 25,31-36 (et la suite) : le Fils de l’homme dans sa gloire juge les nations. [exact] ; FAUX pour le recueil de Jefferson : sa table va de Luc 7,36 à 7,46, et dans le fac-similé de ses pages découpées (1904) le verset 46 est suivi directement de Marc 3,31. Ni le pardon (7,47-48) ni la question des convives (7,49) n’y sont. La page Wikisource reproduit une réédition de 1902 (N. D. Thompson), qui a ajouté les versets 47 à 50. [faux] ; Le recueil de Jefferson garde Matthieu 25,31-32 et 13,41 : sa table comprend Mt 25,31-36 et Mt 13,39-52. [exact]
+- **Motif de Claude :** La thèse est conditionnelle : si ces paroles sont de Jésus, il s'attribue une autorité qui dépasse l'enseignement moral. La réponse conteste seulement que la condition soit remplie, sans casser le lien entre la condition et la conclusion.
+- **Motif de Codex :** Si Jésus revendique lui-même le pouvoir de pardonner les péchés, il s’attribue déjà un rôle qui dépasse l’enseignement moral. Le doute sur l’authenticité de ces paroles est prévu dans la thèse.
 - **Sources ajoutées :** S-3323
 
 ## P-104 La croyance en Dieu ne s’explique pas par le seul endoctrinement des enfants
 
-**Verdict :** Juges en désaccord (juge 1, Claude : tient ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : tient ; juge 2, Codex : affaibli)
 
 - **Vise :** L’idée que la foi n’existe que parce qu’on l’inculque aux enfants, souvent tirée de la critique de l’éducation religieuse par Richard Dawkins (2006), qui invoque pourtant aussi des penchants naturels ; pas l’idée que Dieu est une illusion
 - **L'argument** (Deborah Kelemen et ses collègues (2015) pour l’intuition ; enquêtes du Pew Research Center (2014, 2017) pour l’ancienne URSS. Aucun n’en tire l’existence de Dieu) : On dit souvent que l’on croit seulement parce qu’on nous l’a appris petits. L’URSS a fait l’expérience contraire : un État officiellement athée, pendant des décennies. En Russie, 38 % des adultes disaient croire en Dieu en 1991, puis 56 % en 2008. En Russie, en Ukraine et en Biélorussie, beaucoup d’adultes se disent orthodoxes après avoir été élevés sans religion. Et des tests rapides montrent que même des adultes non religieux, aux États-Unis et en Finlande, ont tendance à voir la nature comme faite exprès. L’éducation compte beaucoup, mais elle n’est pas toute l’explication.
@@ -187,7 +193,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-104, version 2 (lot R-19)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** Les chiffres séparent maintenant l'étiquette et la croyance. Le nombre est modeste, mais il suffit contre le mot « seulement ».
 - **Élément neuf :** Une enquête du Pew Research Center de 2025 demande à des adultes élevés sans religion pourquoi ils en ont une : la croyance vient en premier (61 %).
@@ -197,11 +203,13 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** Le chiffre « 38 % puis 56 % » ne porte pas sur des adultes élevés sans religion, et se dire orthodoxe n'est pas dire qu'on croit. Le bon fait existe, mais l'entrée ne le cite pas. (type : source, force : moyenne)
 - **Défense tentée :** Si la foi venait seulement de ce qu’on inculque aux enfants, presque aucun adulte élevé sans religion n’en aurait une. Or, aux États-Unis, plus d’un quart de ceux qui ont été élevés sans religion en ont une aujourd’hui, environ 9 millions d’adultes. Parmi ces convertis, 61 % disent que croire à l’enseignement de leur religion est une raison importante. L’enfance compte beaucoup, mais elle n’est pas tout.
 - **Faits contrôlés :** 3 % des adultes américains sont passés d’une enfance sans religion à une religion, ce que Pew dit relativement rare ; 61 % d’entre eux jugent extrêmement ou très importante la raison « je crois à ses enseignements » (10 raisons proposées, enquête de mai 2025 auprès de 8 937 adultes ; effectif du sous-groupe non publié dans les pages lues). [exact] ; En Ukraine et en Russie, les adultes élevés sans religion et devenus orthodoxes citent le plus souvent une religion devenue mieux acceptée [exact] ; 12,6 % des adultes ont été élevés sans religion ; 3,5 % de tous les adultes (environ 9 millions) ne se disent plus sans religion, en comptant quelques non-réponses. Pew donne lui-même la part de ceux qui ont une religion : 26 % des élevés sans religion (73 % sont restés sans), et non 28 %. [imprécis] ; Parmi les adultes élevés sans religion qui en ont une aujourd’hui, 61 % jugent extrêmement ou très importante la raison « je crois à ses enseignements » (sous-groupe d’une enquête de 8 937 adultes, mai 2025 ; effectif propre non publié dans les pages lues). [exact]
+- **Motif de Claude :** La cible dit « seulement », et des adultes élevés sans religion qui en adoptent une pour ses enseignements suffisent à la contredire, même s'ils sont peu nombreux. La réponse réduit le poids des chiffres russes et des tests, mais accorde ce point.
+- **Motif de Codex :** Des adultes élevés sans religion disent avoir adopté une foi dont ils partagent les enseignements. Leur faible nombre ne sauve pas la thèse du seul endoctrinement, et un contact possible avec la religion dans l’enfance ne suffit pas à établir cet endoctrinement.
 - **Sources ajoutées :** S-3326, S-5268, S-3327
 
 ## P-105 Croire au karma n’oblige pas à dire que tout malheur est mérité
 
-**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** L’idée que tout malheur, comme naître handicapé, est la suite d’une faute passée, telle qu’on l’a comprise dans les propos de Glenn Hoddle (1999), et le reproche fait à toute croyance au karma d’accuser les victimes
 - **L'argument** (Samyutta Nikaya 36, 21 (discours à Sivaka) ; pour l’effort présent, Mahabharata, livre 13) : On résume souvent le karma ainsi : si tu souffres, c’est que tu l’as mérité dans une autre vie. Un discours bouddhique ancien dit le contraire. On demande au Bouddha si tout ce que l’on ressent vient des actes passés. Il répond que ceux qui le pensent ont tort. Il cite d’autres causes : les troubles du corps, les saisons, les mauvais traitements ; le karma n’est qu’une cause parmi elles. Du côté hindou, le Mahabharata donne aussi sa place à l’effort présent. On peut donc croire au karma sans accuser chaque malade ou chaque pauvre d’une faute ancienne.
@@ -214,7 +222,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-105, version 2 (lot R-19)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** Le texte ancien répond à l'avance à la meilleure objection. Mais pour les inégalités de naissance, le même canon parle bien d'actes passés.
 - **Élément neuf :** Les Questions de Milinda : le roi dit que toutes les causes de douleur viennent du karma, et le moine Nagasena le refuse. La cible est séparée en deux.
@@ -225,6 +233,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** La cible contient deux thèses. L'argument atteint « toute croyance au karma dit que tout malheur est mérité ». Il n'atteint pas l'exemple choisi, naître handicapé, que Majjhima 135 rattache bien aux actes passés. (type : cible, force : moyenne)
 - **Défense tentée :** On peut croire au karma sans accuser chaque malade. Le Bouddha dit à Sivaka que rapporter tout ressenti aux actes passés est une erreur. Un texte bouddhique ancien, les Questions de Milinda, va plus loin : à qui objecte que les autres causes viennent elles aussi du karma, le moine Nagasena répond non. Il est même faux, dit-il, de tenir le karma pour la seule cause de la douleur.
 - **Faits contrôlés :** AN 3,61 rejette l’idée que tout ce qu’on éprouve vient des actes passés : s’y tenir ôte le désir et l’effort de faire ou de ne pas faire. [exact] ; Majjhima 135 dit que celui qui blesse les êtres, s’il renaît humain, est maladif. [exact] ; Milinda objecte que les sept autres causes viennent aussi du karma ; Nagasena refuse cette lecture. [exact] ; Le discours qui range l’idée que tout vient des actes passés parmi trois doctrines menant à l’inaction est le même que celui cité comme AN 3,61 (numéroté 3,62 sur dhammatalks.org) : ce n’est pas une seconde source. [imprécis]
+- **Motif de Claude :** Les textes cités nomment d'autres causes que les actes passés et rejettent l'idée que toute douleur en vienne : on peut donc croire au karma sans tenir tout malheur pour mérité. Le cas des inégalités de naissance, soulevé par la réponse, est laissé hors de la cible pour les écoles qui expliquent tout par le mérite.
+- **Motif de Codex :** Nagasena reconnaît le karma tout en attribuant certaines douleurs à d’autres causes, comme la blessure du Bouddha. Cela suffit à écarter l’obligation de voir dans chaque malheur la sanction d’une faute passée.
 - **Sources ajoutées :** S-2711, S-3331, S-3332, S-3333
 
 ## Liens du coffre

@@ -16,11 +16,11 @@ tags: [recherche, dieu, dossier, contre]
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
 | O-251 | Le Ciel suit sa marche : il ne récompense pas les bons et ne punit pas les méchants | Affaibli |
-| O-252 | Un Ciel qui gronde par des catastrophes aurait mieux fait de choisir de bons rois | Juges en désaccord |
+| O-252 | Un Ciel qui gronde par des catastrophes aurait mieux fait de choisir de bons rois | Juges en désaccord (version 2) |
 | O-253 | De la fumée on ne peut pas toujours conclure au feu, encore moins conclure à Dieu | Affaibli |
-| O-254 | Dieu n’a pas pu créer par pitié : avant le monde, personne ne souffrait | Juges en désaccord |
+| O-254 | Dieu n’a pas pu créer par pitié : avant le monde, personne ne souffrait | Ouvert (version 2) |
 | O-255 | Un dieu qui ne risque rien ne peut être ni courageux ni sage | Tient |
-| O-256 | Si le prophète dit ce que dit la raison, il est inutile ; s’il dit le contraire, il a tort | Affaibli |
+| O-256 | Si le prophète dit ce que dit la raison, il est inutile ; s’il dit le contraire, il a tort | Affaibli (version 2) |
 | O-257 | La Torah promet une longue vie à qui épargne la mère oiseau, et l’enfant obéissant tombe et meurt | Tient |
 | O-258 | Le salut dépendrait trop de la chance | Ouvert |
 
@@ -39,7 +39,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-252 Un Ciel qui gronde par des catastrophes aurait mieux fait de choisir de bons rois
 
-**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** La lecture des catastrophes et des prodiges comme des avertissements envoyés par une puissance qui gouverne tout ; pas l’existence de Dieu, ni une révélation par la parole
 - **L'objection** (Wang Chong, lettré chinois, Lunheng, Ier siècle) : Sous les Han, des lettrés enseignent que le Ciel avertit les mauvais souverains : il envoie d’abord des calamités, puis des prodiges, avant de laisser venir la ruine. Wang Chong répond que ce Ciel-là serait bien maladroit. S’il peut réprimander exprès, il peut aussi exprès donner le trône à un sage, et n’avoir plus rien à corriger. Au lieu de cela, il ferait de mauvais princes, puis se fatiguerait à les gronder. De plus, vouloir suppose des désirs, et des organes pour les éprouver : rien de tel dans le Ciel. Les choses naissent d’elles-mêmes, comme un enfant naît sans que ses parents l’aient façonné. Une catastrophe n’est donc pas une lettre à déchiffrer.
@@ -52,7 +52,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-252, version 2 (lot R-19)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** La critique la plus sérieuse est ajoutée : le message avait une clé. La réplique montre que cette clé ne fixait pas le sens.
 - **Élément neuf :** Les lettrés avaient un code (froid pour les punitions, chaleur pour les récompenses), et une étude de Liang Cai montre que ces lectures servaient des luttes de factions.
@@ -62,6 +62,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Dans la doctrine visée, l'avertissement n'est pas muet : un code relie le temps qu'il fait à la faute. Le reproche « une catastrophe ne dit pas quelle faute », sur lequel la réplique s'appuie, ne décrit donc pas l'adversaire de Wang Chong. (type : cible, force : moyenne)
 - **Défense tentée :** Un avertissement n’a de sens que si celui qui le reçoit peut le comprendre. Une inondation ne dit ni qui est visé, ni pour quelle faute, et elle noie des paysans pour corriger un roi. Il faut des interprètes, qui se disputent. Un Ciel qui gouverne tout avait mieux : parler clairement, ou choisir de bons princes. Une catastrophe n’est donc pas une lettre à déchiffrer.
 - **Faits contrôlés :** La doctrine que le chapitre expose tient les calamités et les anomalies pour des réprimandes du Ciel envers un mauvais gouvernement ; par exemple, punir hors de saison amène le froid, récompenser à contretemps la chaleur. « Chaque phénomène » est trop large. [imprécis] ; Wang Chong objecte que le Ciel, au lieu de changer le temps pour éveiller le prince, augmente le même temps et aggrave son erreur [exact] ; Selon Liang Cai, sous les Han de l’Ouest, faute de savoir réservé, de règles d’interprétation communes et de postes établis, le discours des présages a servi le pouvoir ; il a accompagné de sanglantes luttes de factions. [exact]
+- **Motif de Claude :** Un avertissement doit pouvoir être compris par celui qu'il vise, or ces signes ne désignent pas la faute, se lisent dans tous les sens et frappent des innocents. La liberté laissée au prince explique pourquoi avertir, pas pourquoi le faire ainsi, et le code des lettrés n'a pas fixé le sens.
+- **Motif de Codex :** Les lectures rivales à la cour et les victimes innocentes rendent difficile de comprendre ce qu’une inondation devait apprendre au prince. Elles ne suffisent pas à exclure tout avertissement, et la liberté du prince donne une raison de le laisser se corriger.
 - **Sources ajoutées :** S-3324, S-3325
 
 ## O-253 De la fumée on ne peut pas toujours conclure au feu, encore moins conclure à Dieu
@@ -79,7 +81,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-254 Dieu n’a pas pu créer par pitié : avant le monde, personne ne souffrait
 
-**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** Un créateur comblé qui aurait fait le monde par compassion, là où des âmes l’attendent ; pas un Dieu qui créerait pour une autre raison
 - **L'objection** (Vachaspati Mishra, commentaire de la strophe 57 de la Samkhya-karika, vers le IXe ou le Xe siècle) : Un être intelligent agit par intérêt ou par bonté. Un Dieu qui a tout n’a pas d’intérêt à créer. Reste la bonté, comprise comme pitié. Or la pitié est le désir d’ôter la douleur d’un autre. Avant la création, les âmes n’avaient ni corps ni organes, donc aucune douleur : il n’y avait rien à soulager. Dira-t-on que Dieu a eu pitié de ceux qui souffrent dans le monde ? On tourne en rond : la création viendrait de la pitié, et la pitié de la création. Enfin, un Dieu poussé par la pitié n’aurait fait que des êtres heureux. Le Samkhya préfère une nature sans pensée, qui agit comme le lait coule pour le veau.
@@ -92,7 +94,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-254, version 2 (lot R-19)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il change.
 
 - **Résumé de la tentative :** « Le monde n'a pas de début » ne répond pas à la question : elle revient à chaque nouvelle création. Une autre bonté que la pitié reste possible.
 - **Élément neuf :** Les Brahma-sutras (2, 1, 35) invoquent un monde sans commencement pour un autre problème, celui des mérites inégaux. Et la même critique chez le bouddhiste Shantarakshita, au VIIIe siècle.
@@ -102,6 +104,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** L'argument remplace la bonté par la pitié. Dans le texte de Vachaspati, on part de deux motifs, l'intérêt ou la bienveillance, puis seule la pitié est réfutée ; vouloir donner un bien n'est ni l'un ni l'autre. (type : logique, force : moyenne)
 - **Défense tentée :** La pitié veut ôter une douleur qui existe. Avant la création, les âmes n’ont ni corps ni organes, donc aucune douleur : la pitié n’a pas d’objet. Et si le monde est sans commencement, le problème revient à chaque recréation, puisque les âmes y attendent sans corps. Enfin, un être plein de pitié aurait fait un monde heureux. La compassion n’explique donc pas la création.
 - **Faits contrôlés :** Vachaspati pose deux motifs, égoïsme ou bienveillance, puis définit la pitié comme le désir d'ôter la douleur d'autrui [exact] ; Brahma-sutra 2,1,35 répond par le monde sans commencement à l’objection qu’aucun mérite ne pouvait fonder l’inégalité lors de la première création ; il ne parle pas de la pitié. (La cruauté est traitée au sutra précédent, 2,1,34, par le mérite.) [exact] ; Shantarakshita (VIIIe siècle), à propos du Purusha créateur, objecte qu’avant la création il n’y a personne à prendre en pitié. [exact] ; Au verset 160, un Créateur compatissant devrait écarter le destin invisible (mérite et démérite) qui conduit à la douleur, au lieu d’en dépendre. [exact]
+- **Motif de Claude :** L'argument limite la pitié à une douleur sentie sur le moment, alors qu'on peut avoir pitié d'âmes encore liées à leurs actes et vouloir les en libérer. Il garde sa force contre une compassion qui ne ferait que soulager une souffrance présente, car il n'y en a pas avant le monde.
+- **Motif de Codex :** Si la pitié suppose une douleur présente, les âmes sans corps entre deux mondes ne donnent rien à soulager. Si elle peut viser leur délivrance future, le souci de les libérer des suites de leurs actes peut déjà motiver le créateur.
 - **Sources ajoutées :** S-5459, S-3328, S-3329, S-3330
 
 ## O-255 Un dieu qui ne risque rien ne peut être ni courageux ni sage
@@ -119,7 +123,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-256 Si le prophète dit ce que dit la raison, il est inutile ; s’il dit le contraire, il a tort
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** La nécessité d’un prophète ou d’un livre révélé, en particulier dans l’islam ; pas l’existence de Dieu
 - **L'objection** (Ibn al-Rawandi, IXe siècle, dans le Livre de l’émeraude, qui attribue l’argument aux « Barahima » ; le livre est perdu et connu par ses adversaires) : Un homme se présente avec un message de Dieu. Deux cas. Ou ce message s’accorde avec la raison : alors nous pouvions le trouver sans lui, et le prophète est de trop. Ou il la contredit : alors il faut le refuser, car la raison est ce que Dieu nous a donné pour juger, et c’est elle qui devrait reconnaître un vrai prophète. Dans les deux cas, on se passe de lui. Cela vaut pour la morale : voler était mal avant tout livre. Cela vaut pour les rites : pourquoi honorer telle colline plutôt que sa voisine ? Un Créateur peut exister, mais il n’a pas besoin de messagers.
@@ -132,7 +136,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-256, version 2 (lot R-19)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** Le dilemme à deux cas ne tenait pas. Avec un troisième cas, la question devient : quel signe permet de croire un messager ?
 - **Élément neuf :** Le troisième cas, oublié par la première version : ce que la raison ne peut ni trouver ni exclure. Saadia Gaon le nomme dès le Xe siècle ; le livre d'Ibn al-Rawandi vise aussi les miracles.
@@ -142,6 +146,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Le dilemme suppose que « conforme à la raison » veut dire « trouvable par la raison ». Ce qui ne contredit pas la raison peut lui rester inconnu : le premier cas mélange deux situations, et la conclusion générale tombe. (type : logique, force : decisive)
 - **Défense tentée :** Le message est soit d’accord avec la raison, soit contre elle, soit hors de sa portée. S’il est d’accord, la raison suffit. S’il est contre, il faut le refuser. S’il est hors de portée, rien en lui ne montre qu’il vient de Dieu : tout repose sur un signe, vu par peu de gens et raconté par eux. Dans aucun des cas, on n’est tenu de suivre le prophète sur parole.
 - **Faits contrôlés :** Dilemme des Barahima : ou le prophète enseigne ce qui s’accorde avec la raison, et il est superflu, ou ce qui la contredit, et il faut le rejeter. Il a poussé les théologiens à désigner un manque de connaissance que seul un prophète pouvait combler. [exact] ; Saadia distingue les lois de la raison et les lois « entendues » (sam‘iyyat), dites aussi de révélation ; la distinction est déjà dans les sources rabbiniques. [exact] ; Le Livre de l’émeraude critiquait aussi les récits de miracles : trop peu de témoins, qui ont pu s’entendre pour mentir. Il visait aussi les rites du pèlerinage. [exact]
+- **Motif de Claude :** Un message peut porter sur ce que Dieu a librement décidé, que la raison ne peut ni trouver ni contredire : le troisième cas ne rend donc pas tout prophète inutile. Il reste une exigence juste, celle d'un signe solide, mais elle se juge cas par cas et non d'avance.
+- **Motif de Codex :** Comme l’heure d’un rendez-vous, une décision libre peut être raisonnable tout en restant impossible à deviner. On peut exiger des preuves que le messager est digne de confiance sans exclure d’avance le besoin de son message.
 - **Sources ajoutées :** S-3334, S-3335, S-5466
 
 ## O-257 La Torah promet une longue vie à qui épargne la mère oiseau, et l’enfant obéissant tombe et meurt

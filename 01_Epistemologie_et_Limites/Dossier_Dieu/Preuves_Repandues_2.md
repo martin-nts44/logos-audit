@@ -15,20 +15,20 @@ tags: [recherche, dieu, dossier, pour]
 
 | Réf. | Argument | Verdict |
 | :--- | :--- | :--- |
-| P-108 | La conscience ne peut naître que d'une conscience antérieure (Dharmakīrti) | Ouvert |
+| P-108 | La conscience ne peut naître que d'une conscience antérieure (Dharmakīrti) | Affaibli (version 2) |
 | P-109 | Le deuxième principe de la thermodynamique interdit l'évolution | Réfuté |
 | P-110 | Les photos de la NASA montrent que la Lune a été fendue | Réfuté |
 | P-111 | Les paroles du Prophète ont été transmises par des garants nommés | Affaibli |
 | P-112 | Le Coran a annoncé la victoire des Romains quand tout les donnait perdus | Affaibli |
 | P-113 | Le Coran savait que deux mers se touchent sans se mélanger | Réfuté |
 | P-114 | Il n'y a pas d'athées dans les tranchées | Réfuté |
-| P-115 | La voix de la conscience suppose quelqu'un devant qui l'on est responsable | Ouvert |
+| P-115 | La voix de la conscience suppose quelqu'un devant qui l'on est responsable | Ouvert (version 2) |
 | P-116 | Grandeur et misère de l'homme : seule la chute explique notre contradiction (Pascal) | Affaibli |
 | P-117 | Le pont de Rama a été construit : les images satellites le montrent | Réfuté |
 
 ## P-108 La conscience ne peut naître que d'une conscience antérieure (Dharmakīrti)
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Le matérialisme : la thèse que la conscience vient du corps seul. L'argument ne vise pas à prouver un Dieu créateur, que le bouddhisme rejette
 - **L'argument** (Dharmakīrti, Pramāṇavārttika, VIIe siècle ; la tradition bouddhiste, surtout tibétaine, reprend l'argument) : Toute chose naît de plusieurs causes, mais il faut parmi elles une cause de même nature. Un moment de pensée demande donc un moment de pensée qui le précède. Le corps est nécessaire mais ne suffit pas : sans graine pas d'arbre, mais la graine seule ne le donne pas, il lui faut d'autres conditions. La première conscience d'un nouveau-né vient donc d'une conscience d'avant cette naissance. La matière seule n'explique pas l'esprit, la renaissance est réelle, et l'entraînement de la compassion peut se poursuivre d'une vie à l'autre.
@@ -41,7 +41,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-108, version 2 (lot R-19)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
 
 - **Résumé de la tentative :** L'argument sépare condition et source. La difficulté du matérialisme est réelle ; le passage à une vie antérieure reste sans appui.
 - **Élément neuf :** Un pas de logique : le corps est comme la terre et l'eau, condition nécessaire mais pas source. La critique montre que même la règle accordée ne mène pas à la renaissance.
@@ -51,6 +51,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** La règle « il faut une cause de même nature » est la conclusion sous une autre forme : l'admettre pour la conscience, c'est déjà nier qu'elle puisse naître du corps. Et le problème du ressenti montre une ignorance, pas cette règle. (type : logique, force : forte)
 - **Défense tentée :** Dans la nature, on voit les choses naître de choses du même genre. Une description du corps, si complète soit-elle, ne contient aucun ressenti. Le corps peut donc être une condition de la pensée, comme la terre pour l’arbre, sans en être la source. Si la conscience ne vient que d’une conscience, la première pensée du nouveau-né en suit une autre, d’avant sa naissance.
 - **Faits contrôlés :** Richard Hayes relève que Dharmakirti n’envisage pas que les pensées aient une base physique autre que les cinq sens, comme le cœur selon certaines écoles bouddhistes. [exact] ; Coseru, exposant la position de Dharmakirti, invoque l’observation que le semblable cause le semblable, et note que Dharmakirti parle de conséquences injustifiées de la thèse contraire sans dire lesquelles. [exact]
+- **Motif de Claude :** La règle « une conscience ne vient que d'une conscience » est justement ce que le matérialiste nie, et quelques exemples de causes de même genre ne l'établissent pas. La difficulté d'expliquer le ressenti par le corps reste réelle, mais la renaissance n'en découle pas.
+- **Motif de Codex :** Les exemples du veau et du yaourt ne prouvent pas que tout ressenti doive venir d’un autre ressenti. La difficulté à expliquer l’expérience par le cerveau laisse une question ouverte sans exclure une origine physique.
 - **Sources ajoutées :** S-5401, S-3336
 
 ## P-109 Le deuxième principe de la thermodynamique interdit l'évolution
@@ -133,7 +135,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-115 La voix de la conscience suppose quelqu'un devant qui l'on est responsable
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Un monde sans personne au-dessus de l'homme. L'argument part de l'expérience vécue, pas de l'existence de devoirs objectifs
 - **L'argument** (John Henry Newman, Grammaire de l'assentiment, 1870) : Quand nous trahissons notre conscience, nous n'avons pas seulement le sentiment d'une erreur. Nous avons honte, nous nous sentons responsables, nous craignons un reproche. Quand nous agissons bien, nous avons la paix d'un enfant approuvé par son père. Or on n'a pas honte devant une chose : ces sentiments visent une personne. Si personne sur terre ne suffit à les expliquer, il y a quelqu'un au-delà, à qui nous avons à répondre.
@@ -146,7 +148,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-115, version 2 (lot R-19)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
 
 - **Résumé de la tentative :** L'expérience décrite est réelle. Tout dépend de la confiance qu'on lui fait, et de ce que l'enfance suffit ou non à l'expliquer.
 - **Élément neuf :** Newman lu dans son chapitre : il dit ne pas prouver Dieu ici, et il répond déjà à l'objection de l'éducation.
@@ -156,6 +158,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** L'entrée présente comme une preuve un passage où Newman dit ne pas proposer ici de prouver l'existence de Dieu, et suppose sans l'établir que nous avons par nature une conscience. Le pas « ces sentiments visent une personne, donc elle existe » reste à défendre. (type : source, force : forte)
 - **Défense tentée :** La conscience ne dit pas seulement « erreur ». Elle accuse, même quand l’acte est caché, utile, agréable et sans tort pour la société. On n’a pas honte devant une pierre : ce sentiment vise quelqu’un. Aucun témoin humain n’est là, et parfois tout le groupe approuve. Si l’on se fie à la conscience comme à nos sens, elle désigne quelqu’un au-delà, à qui nous répondons.
 - **Faits contrôlés :** Newman avertit qu'il ne propose pas ici de prouver l'existence de Dieu, tout en disant où il chercherait cette preuve [exact] ; Il décrit la conscience par les sentiments éprouvés envers une mère et un père [exact] ; Newman dit que celui qui s’est laissé aller à une immoralité se sent responsable et coupable même si l’acte n’offense pas la société, même s’il lui est utile sur le moment, fort agréable ou sans témoins. Il décrit la conscience, il ne se limite pas à ces cas. [imprécis] ; Newman admet que l’enfant a toujours déjà appris de ceux qui l’élèvent, et y répond. [exact]
+- **Motif de Claude :** La honte a bien la forme d'une réponse à quelqu'un, mais cette forme peut venir des premières personnes devant qui l'enfant a répondu, même si l'adulte la retourne ensuite contre elles. Le sentiment reste un indice à expliquer, pas la preuve d'un juge au-delà des hommes.
+- **Motif de Codex :** Le désaccord porte sur la confiance à accorder au sentiment d’être jugé. On peut y voir la présence d’une personne ou penser qu’un regard appris dans l’enfance sert ensuite à juger même ses parents.
 - **Sources ajoutées :** S-5413
 
 ## P-116 Grandeur et misère de l'homme : seule la chute explique notre contradiction (Pascal)

@@ -17,11 +17,11 @@ tags: [recherche, dieu, dossier, pour]
 | :--- | :--- | :--- |
 | P-084 | Même une chaîne infinie de choses dépendantes dépend d’autre chose qu’elle (Avicenne) | Ouvert |
 | P-085 | Le monde est un effet, il a donc un auteur qui sait (Udayana, école Nyaya) | Affaibli |
-| P-086 | Pourquoi ce moment et cette taille du monde ? Quelqu’un a dû choisir (al-Ghazali) | Ouvert |
+| P-086 | Pourquoi ce moment et cette taille du monde ? Quelqu’un a dû choisir (al-Ghazali) | Affaibli (version 2) |
 | P-087 | Un monde de taille finie a une force finie, il a donc commencé (Saadia Gaon) | Réfuté |
 | P-088 | Il suffit qu’une explication du monde soit possible (Gale et Pruss) | Affaibli |
 | P-089 | Toute limite demande une explication, donc la réalité première n’en a pas (Rasmussen) | Ouvert |
-| P-090 | Des parties séparées ne font pas un seul « moi » (Hasker) | Ouvert |
+| P-090 | Des parties séparées ne font pas un seul « moi » (Hasker) | Ouvert (version 2) |
 | P-091 | Les prénoms des Évangiles sont bien ceux de la Palestine de l’époque (Bauckham) | Affaibli |
 | P-092 | Personne n’a pu imiter la langue du Coran (al-Jurjani) | Affaibli |
 | P-093 | Des enfants se souviennent d’une vie passée, et l’on a vérifié (Stevenson) | Affaibli |
@@ -64,7 +64,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-086 Pourquoi ce moment et cette taille du monde ? Quelqu’un a dû choisir (al-Ghazali)
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** Une cause du monde douée de volonté, et non une nature qui agit par nécessité
 - **L'argument** (Al-Ghazali, L’Incohérence des philosophes, vers 1095 ; argument des théologiens du kalam, rapporté par Maïmonide (Guide des égarés, I, 74)) : Le monde aurait pu être un peu plus grand ou un peu plus petit, commencer plus tôt ou plus tard. Rien dans ces possibilités n’en désigne une plutôt qu’une autre. Une cause aveugle, qui agit toujours de la même façon, n’a pas de quoi trancher entre des cas semblables. Une volonté, si : un homme affamé devant deux dattes identiques n’attend pas la mort, il en prend une. Le propre de la volonté est de distinguer une chose de sa semblable. Le monde tel qu’il est vient donc d’un être qui choisit. Maïmonide, qui critique les autres preuves de ces théologiens, juge celle-ci la meilleure.
@@ -77,7 +77,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-086, version 2 (lot R-18)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
 
 - **Résumé de la tentative :** Le hasard, oublié par la première version, est maintenant traité des deux côtés. Il reste un choix à faire entre une volonté et un fait sans raison.
 - **Élément neuf :** L'objection du hasard est déjà dans le livre d'al-Ghazali, dans la bouche des philosophes, avec sa réponse : distinguer une chose de sa semblable est le propre de la volonté.
@@ -87,6 +87,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** L'argument suppose qu'il n'y a que deux candidats, une cause qui agit toujours de la même façon et une volonté. Il oublie le hasard, que l'objection rapportée par al-Ghazali lui-même met pourtant en avant. (type : logique, force : forte)
 - **Défense tentée :** Le monde aurait pu avoir une autre taille ou une autre forme, sans qu’aucune ne s’impose. Il faut donc que quelque chose ait tranché. Une cause qui agit par nécessité et de façon égale envers tous les cas ne peut pas trancher entre eux. Si l’on refuse aussi le pur hasard, qui n’explique rien, il reste une cause dont le propre est de choisir : une volonté.
 - **Faits contrôlés :** Al-Ghazali rapporte un argument des philosophes, par l’absurde : si la volonté éternelle pouvait distinguer deux possibles par hasard, on pourrait aussi bien dire que les formes du monde sont arrivées par hasard, ce que l’argument tient pour une absurdité extrême. [imprécis] ; Al-Ghazali répond que la volonté est une qualité dont la nature est de distinguer une chose d’une autre semblable ; la puissance, égale envers les contraires, ne le peut pas. [exact] ; Al-Ghazali étend lui-même la question à toute cause, y compris naturelle. [exact] ; Dans le résumé qu’Averroès fait de leur argument, les philosophes tiennent le hasard pour exclu et s’en servent comme conséquence inacceptable, en raisonnant sur une prémisse concédée pour la discussion. [exact]
+- **Motif de Claude :** Les dattes montrent qu'une volonté peut trancher entre deux cas semblables, pas qu'elle seule le peut : le hasard reste un candidat non écarté. Il reste une version plus modeste : une cause qui agit toujours pareil ne suffit pas à expliquer un choix entre des possibles équivalents.
+- **Motif de Codex :** L’homme qui prend une datte montre qu’une volonté peut trancher. Pour en déduire que seule une volonté le peut, il faudrait encore exclure une cause qui laisse plusieurs résultats possibles.
 - **Sources ajoutées :** S-3306, S-3307
 
 ## P-087 Un monde de taille finie a une force finie, il a donc commencé (Saadia Gaon)
@@ -140,7 +142,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-090 Des parties séparées ne font pas un seul « moi » (Hasker)
 
-**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
 
 - **Vise :** L’idée que la personne consciente n’est qu’un assemblage de parties matérielles ; Dieu n’est visé que de façon indirecte
 - **L'argument** (William Hasker, The Emergent Self, 1999 ; idée voisine chez Descartes et Leibniz) : En ce moment, vous voyez cette page, vous entendez un bruit et vous sentez votre chaise, le tout ensemble, dans une seule expérience. Supposons que votre cerveau se partage le travail : une partie voit, une autre entend. Alors aucune partie n’a l’expérience entière. Si dix personnes connaissent chacune un mot d’une phrase, personne ne connaît la phrase. Être conscient d’un ensemble ne peut pas consister, pour des parties, à être conscientes de morceaux. Il faut donc un sujet unique, qui n’est pas un assemblage de matière. Des esprits de ce genre surprennent moins si la réalité première est elle-même un esprit.
@@ -153,7 +155,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-090, version 2 (lot R-18)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'exemple répond maintenant à « mais les parties du cerveau sont reliées ». La critique précise pourquoi des neurones ne sont pas comme des personnes.
 - **Élément neuf :** L'image des douze mots de William James, poussée un pas plus loin : que se passe-t-il si les douze personnes se parlent ? Et les études de 2017 et 2020 sur les cerveaux divisés.
@@ -163,6 +165,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** L'exemple des dix personnes suppose ce qu'il faut prouver : dix sujets déjà complets et sans lien entre eux ne ressemblent pas à des parties reliées d'un même cerveau. (type : logique, force : moyenne)
 - **Défense tentée :** Je vois, j’entends et je sens dans une seule expérience. Si une partie du cerveau voit et une autre entend, aucune n’a le tout. Les relier ne suffit pas : ou bien une partie reçoit tout, et c’est elle le sujet unique ; ou bien aucune ne reçoit tout, et l’on a seulement des morceaux qui communiquent. Un sujet qui a l’expérience entière n’est donc pas un assemblage.
 - **Faits contrôlés :** Une revue collective de 2020 dit que les données ne permettent pas de décider si la conscience d'un cerveau divisé est une ou double [exact] ; William James donne l’exemple de douze hommes recevant chacun un mot d’une phrase et conclut que les esprits privés ne s’agglomèrent pas en un esprit composé ; il rattache cette thèse à une longue tradition et cite Brentano en note. [exact]
+- **Motif de Claude :** L'argument suppose qu'un tout matériel ne peut avoir une expérience que si une de ses parties l'a en entier ; le matérialiste répond qu'un système relié peut être lui-même le sujet. Aucun des deux ne démontre sa prémisse, et l'unité de la conscience reste inexpliquée.
+- **Motif de Codex :** Les douze personnes ont déjà chacune une expérience distincte, ce que rien n’établit pour les parties du cerveau. Il reste à expliquer comment elles forment un seul sujet, mais l’exemple ne montre pas que ce sujet soit immatériel.
 - **Sources ajoutées :** S-3309, S-3310
 
 ## P-091 Les prénoms des Évangiles sont bien ceux de la Palestine de l’époque (Bauckham)

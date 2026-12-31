@@ -58,8 +58,8 @@ tags: [methode, dieu, dossier, arguments]
 
 | | Réfuté | Affaibli | Ouvert | Tient | Juges en désaccord | Total |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Objections **contre** Dieu | 19 | 119 | 42 | 53 | 13 | 246 |
-| Arguments **pour** Dieu | 26 | 66 | 17 | 10 | 2 | 121 |
+| Objections **contre** Dieu | 20 | 118 | 43 | 57 | 8 | 246 |
+| Arguments **pour** Dieu | 26 | 68 | 15 | 12 | 0 | 121 |
 
 <!-- fin du bilan -->
 

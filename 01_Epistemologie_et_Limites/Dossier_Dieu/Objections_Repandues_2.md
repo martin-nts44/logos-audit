@@ -20,9 +20,9 @@ tags: [recherche, dieu, dossier, contre]
 | O-241 | Un papyrus ancien montre que Jésus avait une femme | Réfuté |
 | O-242 | Un miracle ne prouve pas une doctrine : la Bible elle-même le dit | Tient |
 | O-243 | La Torah est donnée pour toujours : aucun prophète ne peut venir l'annuler | Ouvert |
-| O-244 | Que chaque chose ait une cause ne prouve pas que l'univers en ait une | Juges en désaccord |
+| O-244 | Que chaque chose ait une cause ne prouve pas que l'univers en ait une | Tient (version 2) |
 | O-245 | Le Coran se trompe sur la Trinité : il y met Marie | Affaibli |
-| O-246 | On ne peut pas ordonner à quelqu'un de croire | Juges en désaccord |
+| O-246 | On ne peut pas ordonner à quelqu'un de croire | Tient (version 2) |
 | O-247 | Un Dieu qui veut être compris ne laisserait pas ses fidèles aussi divisés | Ouvert |
 | O-248 | Des caméras partout, et toujours aucun miracle filmé | Tient |
 
@@ -103,7 +103,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-244 Que chaque chose ait une cause ne prouve pas que l'univers en ait une
 
-**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** Le passage de « les choses du monde sont causées ou pourraient ne pas exister » à « le monde entier l'est aussi », dans les preuves par la cause ou la contingence
 - **L'objection** (Bertrand Russell face au père Copleston, à la radio britannique en 1948 ; l'objection reste très employée.) : Une propriété des parties n'est pas forcément celle du tout. Chaque homme a une mère, mais l'humanité n'a pas de mère. De même, chaque chose dans l'univers peut dépendre d'une cause sans que l'univers entier en ait une. Passer de l'un à l'autre est un sophisme de composition. L'argument qui remonte du monde à une cause première commet ce saut : il applique à la totalité une règle observée seulement à l'intérieur. L'univers peut simplement être là, sans explication.
@@ -116,7 +116,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-244, version 2 (lot R-18)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** Les deux camps nomment maintenant de vrais défenseurs : Clarke fait ce saut, Copleston dit qu'il ne le fait pas.
 - **Élément neuf :** La faute décrite avec précision par William Rowe chez Samuel Clarke (dans un jeu, chaque joueur peut perdre et il y a un gagnant), et la réponse de Copleston en 1948.
@@ -126,6 +126,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** L'argument attribue à la preuve cosmologique un saut que Copleston, l'adversaire même de Russell, a refusé en réponse directe à l'exemple de la mère. (type : cible, force : forte)
 - **Défense tentée :** Que chaque chose dépende d’une autre ne montre pas que le tout dépende de quelque chose. Il se peut que chaque chose puisse manquer, et que pourtant il y ait toujours forcément quelque chose : tantôt ceci, tantôt cela. « Chacune peut ne pas exister » n’entraîne donc pas « il pourrait ne rien y avoir ». Une preuve qui passe de l’un à l’autre sans autre raison commet une faute.
 - **Faits contrôlés :** Copleston rejette la comparaison avec la mère : il dit ne pas conclure que la série a une cause phénoménale parce que chaque objet en a une. Il soutient pourtant que la série des causes phénoménales ne s’explique pas elle-même et a une cause transcendante. [imprécis] ; D’après Rowe, rapporté par la Stanford Encyclopedia, même si chaque être contingent manque dans un monde possible, il se peut qu’aucun monde possible ne soit sans être contingent ; le raisonnement de Clarke qui passe de l’un à l’autre est donc fautif. [exact]
+- **Motif de Claude :** L'exemple du jeu où chacun peut perdre mais où il faut un gagnant montre que le passage des parties au tout ne vaut pas sans autre raison. Copleston échappe au reproche en ajoutant un principe d'explication, donc en renonçant au saut que la cible désigne.
+- **Motif de Codex :** Chaque joueur peut perdre alors que la partie doit avoir un gagnant. De même, pour conclure que toutes les choses pourraient manquer ensemble ou que leur ensemble a une cause, il faut une raison supplémentaire.
 - **Sources ajoutées :** S-3318, S-5361
 
 ## O-245 Le Coran se trompe sur la Trinité : il y met Marie
@@ -143,7 +145,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-246 On ne peut pas ordonner à quelqu'un de croire
 
-**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** L'idée que Dieu commande de croire et juge coupable celui qui ne croit pas ; pas la foi elle-même ni l'existence de Dieu
 - **L'objection** (Le philosophe juif Hasdaï Crescas soutient au début du XVe siècle, contre l'école de Maïmonide, que croire ne dépend pas de la volonté ; il reste croyant et fait porter la récompense sur le désir et la joie de croire.) : Croire n'est pas une décision. Essayez de croire maintenant qu'il fait nuit en plein jour : vous ne le pouvez pas, même contre récompense. On devient convaincu quand les raisons nous convainquent. Or un devoir suppose un pouvoir : on ne peut pas exiger ce qui ne dépend pas de nous. Un commandement de croire n'a donc pas de sens, et punir quelqu'un parce qu'il ne croit pas serait le punir pour ce qu'il n'a pas choisi. Une religion qui fait dépendre le salut de la foi demande l'impossible.
@@ -156,7 +158,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-246, version 2 (lot R-18)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** La cible devient nette : la condamnation de celui qui a cherché honnêtement. Le devoir de chercher, lui, n'est pas visé.
 - **Élément neuf :** Deux croyants qui posent eux-mêmes la limite : Kant (« une foi commandée est un non-sens ») et Thomas d'Aquin, qui place la faute dans le refus d'écouter. La cible est dite plus exactement.
@@ -167,6 +169,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** L'argument va d'un point juste, on ne croit pas par simple décision, à une conclusion trop large : « une religion qui fait dépendre le salut de la foi demande l'impossible ». La faute que vise un auteur central comme Thomas d'Aquin n'est pas l'absence de conviction, mais le refus d'écouter ou le mépris. (type : cible, force : moyenne)
 - **Défense tentée :** On peut ordonner un acte, pas une conviction. Si les raisons ne me convainquent pas, aucun ordre ne le fera. On peut m’ordonner de chercher, d’écouter, d’être honnête. Mais après une recherche honnête, le résultat ne m’appartient pas. Commander ce résultat n’a pas de sens, et punir celui qui ne l’atteint pas est injuste. Kant, qui croyait en Dieu, le dit : une foi commandée est un non-sens.
 - **Faits contrôlés :** Pour Thomas d’Aquin, l’incroyance de pure absence, chez ceux qui n’ont rien entendu, n’a pas le caractère d’un péché mais d’une peine ; le péché est de s’opposer à la foi, en refusant de l’entendre ou en la méprisant. [exact] ; Kant écrit qu’une foi commandée est un non-sens, à propos de la « foi de la raison pure pratique » qui admet la possibilité du souverain bien. [exact] ; Thomas d’Aquin : l’incroyance est un péché quand on refuse d’écouter ; chez ceux qui n’ont rien entendu, elle n’a pas le caractère d’un péché. [exact]
+- **Motif de Claude :** Un ordre porte sur ce qu'on peut faire : chercher, écouter, pas sur le fait d'être convaincu. La réponse déplace la faute vers le refus d'écouter, ce que l'argument accorde, et laisse intact le cas du chercheur honnête, seul visé par la cible.
+- **Motif de Codex :** La personne visée a déjà cherché et écouté de bonne foi. Lui reprocher de rester sans conviction suppose qu’elle puisse choisir le résultat de cette recherche, ce que la réponse ne défend pas.
 - **Sources ajoutées :** S-3321, S-3322
 
 ## O-247 Un Dieu qui veut être compris ne laisserait pas ses fidèles aussi divisés

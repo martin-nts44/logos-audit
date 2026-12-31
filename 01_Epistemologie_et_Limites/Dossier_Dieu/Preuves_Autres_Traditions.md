@@ -15,7 +15,7 @@ tags: [recherche, dieu, dossier, pour]
 
 | Réf. | Argument | Verdict |
 | :--- | :--- | :--- |
-| P-120 | Ce qui bouge par soi-même est vivant, donc une âme est à l’origine de tout mouvement (Platon) | Affaibli |
+| P-120 | Ce qui bouge par soi-même est vivant, donc une âme est à l’origine de tout mouvement (Platon) | Affaibli (version 2) |
 | P-121 | Rien n’est meilleur que le monde, et la raison vaut mieux que son absence : le monde pense donc (Zénon de Kition) | Réfuté |
 | P-122 | Les anciens l’ont dit, des foules l’ont vu, tous y gagnent : les esprits justiciers existent (Mozi) | Affaibli |
 | P-123 | Rien n’existe sans être un, donc tout dépend d’une source parfaitement simple (Plotin) | Ouvert |
@@ -26,7 +26,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-120 Ce qui bouge par soi-même est vivant, donc une âme est à l’origine de tout mouvement (Platon)
 
-**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** Une âme, c’est-à-dire une réalité vivante et pensante, à l’origine des mouvements du monde ; ni un Dieu unique, ni un créateur à partir de rien
 - **L'argument** (Platon, Les Lois, livre X, IVe siècle av. J.-C., contre ceux qui font naître le monde de la nature et du hasard) : Une chose en pousse une autre, qui en pousse une troisième. Mais ce qui est mû par autre chose ne peut pas être le début du mouvement. Supposons que tout soit immobile : quel mouvement pourrait apparaître le premier ? Seulement celui de quelque chose qui se meut soi-même. Or, quand nous voyons une chose se mouvoir d’elle-même, nous disons qu’elle vit, et ce qui la fait vivre s’appelle l’âme. L’âme est donc plus ancienne que les corps. La pensée et la volonté viennent avant le dur, le lourd et le chaud. Et comme le ciel suit un mouvement régulier, semblable à celui de l’intelligence, c’est la meilleure âme qui le conduit.
@@ -39,7 +39,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-120, version 2 (lot R-19)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** Le reproche de l'inertie touchait mal Platon. Le vrai point faible est ailleurs : une source première d'activité n'est pas forcément vivante.
 - **Élément neuf :** Platon lu dans les Lois, livre X : le monde immobile est une supposition prêtée à ses adversaires, et « mouvement » y comprend la croissance et la destruction.
@@ -49,6 +49,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** Deux pas manquent. Se mouvoir soi-même ne veut pas dire être vivant et pensant. Et le tout immobile n'est qu'une hypothèse prêtée aux adversaires : sans elle, rien n'oblige à un premier mouvement. (type : logique, force : forte)
 - **Défense tentée :** Platon parle de tout changement, pas du seul déplacement. Ce qui ne change que sous l’effet d’autre chose transmet le changement ; il n’en est pas l’origine. Cela vaut que tout parte du repos ou soit déjà en mouvement. L’origine doit donc agir d’elle-même. Platon appelle « âme » ce qui agit ainsi. Le premier principe est une activité propre, pas une matière passive.
 - **Faits contrôlés :** Platon prête à la plupart de ces penseurs l’hypothèse que toutes choses pourraient être réunies et immobiles. [exact] ; Son autre raison est qu'une chose mue par une autre ne peut pas être le début du changement [exact] ; La conclusion de Platon : le mouvement qui se meut soi-même est l’origine de tous, premier parmi les choses en repos comme parmi les choses en mouvement. [exact] ; Le mouvement comprend chez Platon la croissance, la diminution, la naissance et la destruction. [exact]
+- **Motif de Claude :** Appeler vivant ce qui se meut de soi-même décrit les animaux, mais ne prouve pas que toute activité première pense et veut. Il reste la question de l'origine de l'activité transmise, sans que l'âme en soit la réponse établie.
+- **Motif de Codex :** Même si les changements du monde exigent une source première, rien ne montre qu’elle pense ou veuille. Le fait que des animaux se meuvent d’eux-mêmes ne donne pas ces facultés à toute source de mouvement.
 - **Sources ajoutées :** S-3337
 
 ## P-121 Rien n’est meilleur que le monde, et la raison vaut mieux que son absence : le monde pense donc (Zénon de Kition)

@@ -18,13 +18,13 @@ tags: [recherche, dieu, dossier, contre]
 | O-197 | Noël est une fête païenne du Soleil rebaptisée | Affaibli |
 | O-198 | L'Église a brûlé neuf millions de sorcières | Réfuté |
 | O-199 | Giordano Bruno a été brûlé parce qu'il défendait la science | Affaibli |
-| O-200 | La loi de Moïse est copiée sur le code de Hammurabi | Juges en désaccord |
+| O-200 | La loi de Moïse est copiée sur le code de Hammurabi | Tient (version 2) |
 | O-201 | Les parts d'héritage du Coran dépassent le total à partager | Tient |
 | O-202 | Selon le Coran, le soleil se couche dans une source boueuse | Ouvert |
 | O-203 | Allah est un ancien dieu de la Lune | Réfuté |
 | O-204 | Mahomet n'a jamais existé | Réfuté |
 | O-205 | L'hindouisme fait des castes un ordre voulu depuis la création | Affaibli |
-| O-206 | Les prisons sont pleines de croyants et presque vides d'athées | Affaibli |
+| O-206 | Les prisons sont pleines de croyants et presque vides d'athées | Réfuté (version 2) |
 
 ## O-197 Noël est une fête païenne du Soleil rebaptisée
 
@@ -67,7 +67,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-200 La loi de Moïse est copiée sur le code de Hammurabi
 
-**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
+**Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** L'idée que la loi de l'Exode a été dictée par Dieu sans source humaine ; juive et chrétienne
 - **L'objection** (Friedrich Delitzsch, conférences Babel et Bible (1902 et 1903) ; David P. Wright, Inventing God's Law (Oxford, 2009)) : Le code de Hammurabi, roi de Babylone, est gravé vers 1750 avant notre ère, bien avant tout texte biblique. Le Code de l'Alliance (Exode 20 à 23) lui ressemble : même forme « si un homme… », œil pour œil, et un cas presque jumeau du bœuf qui encorne. David Wright soutient que le texte hébreu dépend directement et d'un bout à l'autre du code babylonien. On en conclut que la loi dite reçue de Dieu au Sinaï est une réécriture d'une loi humaine.
@@ -80,7 +80,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-200, version 2 (lot R-18)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** Le meilleur parallèle n'est pas chez Hammurabi mais dans un autre recueil, celui d'Eshnunna. La copie d'un seul code tombe ; l'héritage d'un droit humain en sort plus net.
 - **Élément neuf :** La loi 53 d'Eshnunna, vrai jumeau d'Exode 21,35. Le code de Hammurabi ne parle que du bœuf qui tue un homme.
@@ -90,6 +90,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Le titre et la conclusion disent « copiée sur Hammurabi », mais le parallèle le plus étroit de la loi du bœuf n'est pas chez Hammurabi : il est dans les lois d'Eshnunna, un autre recueil mésopotamien. (type : logique, force : forte)
 - **Défense tentée :** Le Code de l’Alliance reprend des lois humaines plus anciennes : même forme, œil pour œil, et surtout le bœuf. Pour un bœuf qui en tue un autre, Exode 21, 35 donne la même solution que la loi 53 d’Eshnunna, une autre ville de Mésopotamie : on partage le prix du bœuf vivant et le bœuf mort. Une solution aussi particulière ne se retrouve pas par hasard. La loi dite reçue au Sinaï réécrit donc un droit humain déjà en usage.
 - **Faits contrôlés :** Aucun paragraphe conservé du code de Hammurabi ne règle le cas d’un bœuf qui en tue un autre ; les § 250 à 252 traitent du bœuf qui tue une personne. Réserve : la traduction King (Yale) rend mal le § 250 (un homme qui « pousse » le bœuf et le tue) ; il s’agit d’un bœuf qui encorne un homme à mort dans la rue. [exact] ; Eshnunna § 53 : les deux propriétaires se partagent le prix du bœuf vivant et la chair du bœuf mort. Exode 21,35 donne le même partage, en ajoutant que l’on vend le bœuf vivant. (Citer l’édition savante plutôt que le document de cours.) [exact] ; La loi 53 d’Eshnunna et Exode 21,35 donnent la même solution pour un bœuf qui en tue un autre : on partage la valeur du vivant et celle (la chair) du mort. [exact]
+- **Motif de Claude :** Le cas du bœuf qui en tue un autre, réglé de la même façon à Eshnunna, montre une source humaine, que ce soit par copie ou par tradition commune. La réponse corrige le titre sur Hammurabi et propose une inspiration à travers le droit du temps, ce qui abandonne la dictée sans source humaine visée ici.
+- **Motif de Codex :** Le partage précis du bœuf mort et du prix du vivant se retrouve déjà à Eshnunna. La réponse reconnaît une tradition juridique humaine, ce qui suffit contre la dictée sans source humaine, même si la copie directe de Hammurabi reste discutée.
 - **Sources ajoutées :** S-3303, S-3304, S-3305
 
 ## O-201 Les parts d'héritage du Coran dépassent le total à partager
@@ -169,7 +171,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-206 Les prisons sont pleines de croyants et presque vides d'athées
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** Le passage des chiffres des prisons à la conclusion que la foi pousse au crime ou que l'incroyance en protège
 - **L'objection** (Phil Zuckerman, « Atheism, Secularity, and Well-Being » (Sociology Compass, 2009), pour le chiffre ; il conclut seulement que rien ne montre que les incroyants commettent plus de crimes graves. La version forte est répandue en ligne) : Aux États-Unis, les athées déclarés ne sont qu'environ 0,1 % des détenus fédéraux, bien moins que dans la population. Phil Zuckerman écrit que les prisons débordantes d'Amérique ne sont pas pleines d'athées, avec un chiffre de 0,2 % daté de 1997. Si la foi retenait du crime, on attendrait l'inverse. On en conclut que la religion ne rend pas meilleur, et que ne pas croire protège plutôt du crime.
@@ -182,7 +184,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-206, version 2 (lot R-18)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Réfuté (Claude : réfuté ; Codex : réfuté). Il change.
 
 - **Résumé de la tentative :** Les chiffres sont refaits avec une meilleure comparaison. Ils réfutent « sans Dieu, on devient criminel », mais ne montrent pas que l'incroyance protège.
 - **Élément neuf :** Une comparaison plus juste (sans-religion en prison et chez les hommes, Angleterre et pays de Galles) et une synthèse de 60 études sur la religion et la délinquance (Baier et Wright, 2001).
@@ -192,6 +194,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Un taux de croyants en prison ne mesure pas l'effet de la croyance sur le crime ; et les études qui essaient de le mesurer trouvent plutôt l'effet contraire à la conclusion. (type : logique, force : decisive)
 - **Défense tentée :** Si la foi retenait fortement du crime et si son absence y menait, les sans-religion devraient être trop nombreux en prison. C’est le contraire. En Angleterre et au pays de Galles, ils sont 31,0 % des détenus, contre 37,2 % de la population et environ 40 % des hommes. Or les détenus sont surtout des hommes. Même avec une catégorie large, l’incroyance est donc moins présente en prison que dehors.
 - **Faits contrôlés :** Une méta-analyse de 60 études conclut que les croyances et pratiques religieuses ont un effet dissuasif modéré sur la conduite criminelle, et que les résultats varient systématiquement selon la conception et la méthode des études. [exact] ; Sur 22,2 millions de sans-religion, 11,7 millions (52,9 %) sont des hommes, soit environ 40 % des 29 177 200 hommes recensés, enfants compris. L’âge médian de 32 ans, contre 40 pour l’ensemble de la population, vaut pour tous les sans-religion et non pour les seuls hommes. [imprécis] ; Au 31 mars 2024, 31,0 % (27 122) des détenus d’Angleterre et du pays de Galles se disent sans religion. [exact]
+- **Motif de Claude :** On ne peut pas tirer une cause d'un simple pourcentage de détenus, relevé en prison et sans tenir compte de l'âge, de la pauvreté ou des études. La réplique reconnaît elle-même que le chiffre ne prouve pas que l'incroyance protège, or c'est ce passage que la cible désigne.
+- **Motif de Codex :** La religion déclarée en prison peut avoir changé depuis le délit. Même en comparant les hommes entre eux, on ne peut donc pas déduire de cet écart que l’incroyance protège du crime.
 - **Sources ajoutées :** S-3308, S-5040, S-5029
 
 ## Liens du coffre
