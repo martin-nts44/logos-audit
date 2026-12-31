@@ -178,7 +178,9 @@ P-072 astronome etoiles|P-073 dodo socrate|P-074 astronome orrery|P-075 mai temp
 O-209 colere balance|O-210 aieul colere|O-211 gayumars vague|O-212 oeuf_dor elephant|O-213 shankara gita|O-214 theologien sughrat|O-215 vague pacioli|O-216 theologien ecrivain|O-217 sarajevo scribe|O-218 anatomie menines
 O-227 ecrivain istanbul_nasuh|O-228 pacioli balance|O-229 dodo lievre|O-230 mer_rouge sarajevo|P-084 orrery oiseaux|P-085 lievre shankara|P-086 horizon cosmos|P-087 cosmos temeraire|P-088 etoiles philosophe|P-089 voyageur horizon
 P-090 menines anatomie|P-091 burnand scribe|P-092 theologien emir2|P-093 avadana narcisse|P-096 burnand verite|P-097 theologien ecrivain|P-098 sarajevo scribe|P-099 scribe jerome|P-100 kippour medecin|P-101 mer_rouge haggadah
-P-102 danse_temps echecs|P-103 verite samaritain|P-104 belz aieul|P-105 avadana medecin`.trim().split(/[|\n]/).map((l) => { const [id, ...n] = l.split(' '); return [id, n.join(' ')]; }));
+P-102 danse_temps echecs|P-103 verite samaritain|P-104 belz aieul|P-105 avadana medecin
+O-239 ecrivain emir2|O-240 scribe theologien|O-241 scribe voyageur|O-242 mer_rouge balance|O-243 sarajevo kippour|O-244 aveugles cosmos|O-245 averroes theologien|O-246 tortues philosophe|O-247 nicee babel|O-248 menines ambassadeurs
+P-108 avadana anatomie|P-109 temeraire lievre|P-110 istanbul_nasuh astronome|P-111 sughrat ecrivain|P-112 cartes istanbul_nasuh|P-113 vague theologien|P-114 mai mains|P-115 aieul narcisse|P-116 vanite voyageur|P-117 gita ambassadeurs`.trim().split(/[|\n]/).map((l) => { const [id, ...n] = l.split(' '); return [id, n.join(' ')]; }));
 
 /** Nombre stable tiré d'un identifiant : deux pages voisines ne montrent pas les mêmes tableaux. */
 const rang = (id: string) => [...id].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
