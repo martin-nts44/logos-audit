@@ -50,23 +50,26 @@ J-03 à J-08 et R-12 à R-17 : les deux avis sont rangés. Prochaines feuilles :
 - 03:34 A31 et A32 ajoutés, J-11 jugée (23 accords sur 26). Dossier : 419 arguments, 82 contre et 82 pour ajoutés. Résolus : 248 sur 272 contre, 135 sur 147 pour. Quota Claude : 47 %.
 - 03:35 Site : 79 fiches traduites en ar et en ; version simple de 74 autres lancée.
 
+- 03:37 R-20 jugé (7 accords sur 9). 03:46 A33 et A34 (thèses resserrées) ajoutés, J-12 jugée (9 accords sur 10). Dossier : 429 arguments, 87 contre et 87 pour ajoutés. Résolus : 254 sur 277 contre, 143 sur 152 pour.
+- 03:48 R-21 assemblé (11 arguments qui « tiennent » face à leur meilleure réponse publiée, 3 désaccords), chez les juges. Quota Claude : 56 %.
+
 ## En cours (agents lancés, voir _tmp/lots/)
 | Tâche | Sortie attendue | Modèle |
 | :--- | :--- | :--- |
-| Contrôle des faits de R-20 (textes prêts : _tmp/lots/choix20.cjs, retouches dans choix20_retouches.json) | R-20_controles.json | Sonnet moyen |
-| Thèses resserrées A33 (5 contre) et A34 (5 pour) | A33.json, A34.json | Opus moyen |
-| Site : traduction de 79 fiches (_tmp/langues/3-<code>) : es ru zh pt de id tr | data/langues | Haiku moyen |
-| Site : même série, hi ur bn, puis he el la | data/langues | Sonnet bas, 2 agents |
-| Site : version simple de 74 fiches | _tmp/langues/fr-simple-5 | Sonnet bas |
+| Juges de R-21 | R-21_claude.json, R-21_codex.json | Opus moyen, Codex |
+| Recherche A35 (8 contre) et A36 (8 pour), dernière série | A35.json, A36.json | Opus moyen |
+| Site : 79 fiches (_tmp/langues/3-<code>) : zh pt de id tr | data/langues | Haiku moyen |
+| Site : même série, hi ur bn ; he el la | data/langues | Sonnet bas, 2 agents |
+| Site : 73 fiches (_tmp/langues/5-<code>) : en es pt de ; ar | data/langues | Haiku moyen ; Sonnet bas |
+| Site : version simple de 22 fiches | _tmp/langues/fr-simple-6 | Sonnet bas |
 
 Trois fichiers Lean faits (le maximum) : Caillou, Mal_Possible, Explication_Possible.
 
 ## Prochaine action exacte
-1. R-20 : retouches, `node _tmp/lots/choix20.cjs`, `assembler`, `verifier`, `a_juger`, commit, juges.
-2. A33, A34 : relecture, contrôle Sonnet, `integrer_lot`, ajouter Objections_Resserrees_2 et Preuves_Resserrees_2 à 00_INDEX.md, feuille J-12, juges.
-3. R-21 : O-300, O-301, P-170 (désaccords de J-11) et ceux de J-12, si l'heure le permet (avant 5h20).
-4. Site : relecture de fr-simple-5 par Opus bas, traduction en 15 langues (dossiers 5-<code>), tableaux SUJETS de A33 et A34, phrases d'interface (`npm run build`, `langues.mjs catalogue`), syriaque si le quota le permet.
-5. Rapport, mémoire, journal à partir de 05:30.
+1. R-21 : `fiches`, commit. Cartes pour O-264, P-159 et les nouveaux « ouverts ».
+2. A35, A36 : relecture, contrôle Sonnet, `integrer_lot`, Objections_Derniere_Serie et Preuves_Derniere_Serie dans 00_INDEX.md, feuille J-13, juges. Après, plus aucun argument nouveau.
+3. Site : relecture de fr-simple-6 (Opus bas) ; série 5 en ru zh id tr (Haiku), he ur hi bn el la (Sonnet) ; puis la dernière série (fr-simple-6, R-21, A35, A36) en 15 langues ; tableaux SUJETS de A35 et A36 ; phrases d'interface ; syriaque si le quota le permet.
+4. Rapport, mémoire, journal à partir de 05:30, ou plus tôt si le quota dépasse 80 %.
 
 ## À traduire à la fin (interface du site)
 « Ce qui décide » ; « Pourquoi un croyant peut garder sa position » ; « Pourquoi un incroyant peut garder la sienne » ; « Ce qui la rendrait plus probable » ; « Ce qui la rendrait moins probable » ; « Élément neuf ».
@@ -85,6 +88,9 @@ Aussi : « Rectificatif » et sa note, titres des nouveaux lots.
 
 - R-18 et R-19 ont reçu les mêmes 10 témoins (feuilles faites en même temps) : leur stabilité n'est mesurée qu'une fois, pas deux.
 - P-103 : l'attaquant et le défenseur citaient tous deux Luc 7,48 dans la Bible de Jefferson ; c'est faux (réédition de 1902). Corrigé avant jugement.
+
+- Neuf titres disent un peu plus que leur argument (vu en R-21) : O-115, O-121, O-130, O-135, O-140, O-185, O-301, P-098, P-134, et O-200. Les scripts ne savent pas changer un titre après coup : à décider avec le responsable.
+- Accords plus faciles sur les thèses resserrées : elles sont écrites pour être nettes, ce n'est pas un signe que les juges sont devenus plus sûrs.
 
 ## Choix faits à la place du responsable
 - R-18, R-19 : second passage sur des entrées nouvelles en désaccord (section 6, point 7 de la consigne).
