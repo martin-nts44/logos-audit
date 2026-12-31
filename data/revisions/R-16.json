@@ -1,0 +1,486 @@
+[
+ {
+  "id": "O-004",
+  "resume": "La meilleure réponse publiée ne sauve pas la thèse visée : elle l'abandonne. L'argument tient contre « nécessaire à chacun », et laisse ouverte l'idée d'un bien offert à certains.",
+  "argument": "On justifie souvent la souffrance par le but de la vie terrestre : y choisir librement, y grandir, y être mis à l'épreuve. Or, dans les sociétés du passé étudiées, environ un nouveau-né sur quatre mourait avant un an. Appliqué aux quelque 105 milliards de naissances estimées jusqu'en 1900, cela donne un ordre de grandeur de 25 à 30 milliards de personnes mortes sans avoir pu faire un seul choix moral. Si Dieu les conduit quand même au bonheur ultime, tout de suite ou en les faisant grandir après la mort, l'épreuve terrestre n'était pas nécessaire à chacun. S'il ne les y conduit pas, elles sont perdues sans avoir rien choisi.",
+  "neuf": "Richard Swinburne (2025), grand défenseur de l'épreuve, admet que Dieu puisse donner la sainteté sans elle. Et Benoît XII (Benedictus Deus, 1336) : des enfants baptisés morts avant tout choix sont au ciel.",
+  "reponse": "L'argument est juste contre l'idée que chacun doit passer par l'épreuve terrestre. Mais ce n'est pas la thèse de ses adversaires les plus connus. Richard Swinburne défend le grand bien de pouvoir choisir de devenir un saint. Il envisage pourtant que Dieu puisse offrir ce choix après la mort à ceux qui ne l'ont pas eu ici, ou leur donner directement la sainteté. L'Église catholique enseigne de son côté qu'un bébé baptisé est sauvé sans avoir coopéré. Pour eux, l'épreuve est un bien offert à certains, pas un passage obligé pour tous. L'argument ne réfute donc pas cette version. Il lui laisse une vraie question : si Dieu peut donner la sainteté sans épreuve, pourquoi exposer les autres à des maux atroces ?",
+  "replique": "Dire « ce n'est pas un passage obligé », c'est accorder ce que l'argument soutient. On l'entend pourtant souvent : « la vie est une épreuve par laquelle il faut passer ». Timothy Pawl et Kevin Timpe donnent la version la plus soignée : au ciel, on reste libre sans pouvoir pécher, parce que nos choix passés ont formé notre caractère, et le purgatoire peut achever ce travail. Mais un nouveau-né n'a fait aucun choix : tout devrait alors se former après la mort. En 1336, le pape Benoît XII enseigne même que des enfants baptisés, morts avant l'usage de leur liberté, sont au ciel. Ni épreuve, ni choix. L'épreuve peut être utile à ceux qui la vivent ; elle n'est pas nécessaire à chacun. Et la question de Swinburne reste posée : pourquoi exposer les autres au pire ?",
+  "attaque": "Aucune erreur décisive contre « nécessaire à chaque personne », mais cette thèse n'est tenue ni par le grand défenseur actuel de l'épreuve, Swinburne, ni par la doctrine catholique ; et la seconde branche du dilemme oublie des issues publiées. (type : cible, force : moyenne)",
+  "defense": "Beaucoup d'êtres humains sont morts bébés, sans un seul choix moral. Si ces enfants atteignent le bien ultime, tout de suite ou en grandissant après la mort, l'épreuve terrestre n'est pas nécessaire à chaque personne. S'ils ne l'atteignent pas, ils sont perdus sans avoir rien choisi. Aucune des trois issues ne sauve l'idée d'une épreuve terrestre indispensable à tous.",
+  "limite": "L'argument ne montre pas que l'épreuve est inutile à ceux qui la vivent. Le texte de 1336 est catholique et ne parle que des enfants baptisés. Pawl et Timpe ne traitent pas des nouveau-nés dans le passage lu : l'application à ce cas est la nôtre.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Swinburne admet que Dieu offre le choix après la mort à ceux qui ne l'ont pas eu, et juge peut-être aussi bon que Dieu leur impose la sainteté.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Swinburne (2025) avance que Dieu pourrait offrir après la mort le choix de la sainteté à ceux qui ne l'ont pas eu, et approuve désormais aussi qu'il serait peut-être aussi bon que Dieu impose la sainteté à ceux qui, ayant vécu assez bien, n'ont pas eu ce choix. Il dit osciller : ce sont des hypothèses, pas une affirmation que Dieu offre ce choix.",
+    "url": "https://ora.ox.ac.uk/objects/uuid:f23d9006-9520-47e6-9434-76c1152abc95/files/r5999n549v"
+   },
+   {
+    "fait": "La Commission théologique internationale dit que l'enfant mort baptisé est sauvé même sans sa coopération.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "La CTI écrit que l'enfant qui meurt avec le baptême est sauvé par la grâce du Christ et l'intercession de l'Église, même sans sa coopération.",
+    "url": "https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20070419_un-baptised-infants_fr.html"
+   },
+   {
+    "fait": "Benoît XII enseigne que les enfants baptisés morts avant l'usage du libre arbitre sont au ciel aussitôt après la mort.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Benoît XII définit que les âmes des enfants baptisés morts avant l'usage du libre arbitre sont au ciel et voient l'essence divine aussitôt après la mort.",
+    "url": "https://www.papalencyclicals.net/ben12/b12bdeus.htm"
+   },
+   {
+    "fait": "Pawl et Timpe fondent l'absence de péché au ciel sur un caractère formé avant le ciel, et admettent que le purgatoire permet de continuer cette formation.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Pawl et Timpe fondent l'impossibilité de pécher au ciel sur le caractère formé avant le ciel (la grâce y jouant un rôle) et jugent que la doctrine du purgatoire permet de continuer cette formation.",
+    "url": "https://kevin-timpe.publicplatform.net/wp-content/uploads/sites/26/2018/12/heavenly_freedom.pdf"
+   }
+  ],
+  "sources": [
+   "S-3242",
+   "S-3243",
+   "S-3186",
+   "S-3187"
+  ]
+ },
+ {
+  "id": "O-013",
+  "resume": "La phrase « ne donne rien à la victime » est remplacée par ce que l'on peut montrer. Swinburne touche cette phrase ; Adams, croyante, donne raison à l'argument contre les raisons générales.",
+  "argument": "Marilyn McCord Adams appelle « horreurs » les maux qui donnent, à celui qui les subit ou les commet, une raison de douter que sa vie soit encore un bien pour lui. Elle cite la torture qui brise la personnalité, l'inceste ou la mort lente par la faim. Dire que ces maux servent la liberté en général ou l'ordre du monde ne montre pas que la vie de la victime reste un bien pour elle. Or un Dieu bon devrait l'être envers chaque personne, pas seulement envers l'ensemble.",
+  "neuf": "Deux réponses publiées et nommées : Richard Swinburne (1998), pour qui être utile aux autres est un bien pour la victime elle-même ; et Marilyn McCord Adams (1989), qui juge que les raisons générales, prises seules, aggravent le problème.",
+  "reponse": "L'argument dit que la liberté en général ou l'ordre du monde ne donnent rien à la victime. Le philosophe chrétien Richard Swinburne le conteste directement. Pour lui, être utile aux autres est un bien pour celui qui l'est, même s'il ne l'a pas choisi : les proches d'un mort se consolent souvent en disant qu'il n'est pas mort pour rien. Le bien général deviendrait ainsi, en partie, un bien pour la victime. C'est une vraie réponse à la phrase centrale. Elle reste limitée. Dans ce passage, Swinburne dit ne pas encore juger si ce bien est aussi grand que le mal subi, ni qui aurait le droit de l'imposer. Or une vie brisée au point de ne plus rien valoir aux yeux de la victime demande plus qu'une utilité pour autrui.",
+  "replique": "« Il n'est pas mort pour rien » console les proches. Cela ne dit pas que la vie brisée redevient un bien pour celui qui l'a vécue, et Swinburne ne le prétend pas ici. La meilleure réponse chrétienne vient justement de Marilyn McCord Adams, dès 1989 : l'intimité avec Dieu serait un bien si grand qu'elle rendrait à chaque victime une vie bonne. Mais cette réponse ne défend pas les raisons générales, elle les remplace. Prises seules, dit-elle, elles donnent l'image d'un Dieu indifférent, ou même hostile au sort de chacun. Et elle laisse inconnue la raison d'avoir permis l'horreur. Contre une défense faite seulement de liberté ou d'ordre du monde, l'argument tient. Il ne touche pas un Dieu qui rend à chaque victime une vie bonne.",
+  "attaque": "La phrase « ne donne rien à la victime » est affirmée sans preuve, alors que Swinburne soutient qu'être utile aux autres, même sans l'avoir choisi, est un bien pour la victime elle-même. (type : logique, force : moyenne)",
+  "defense": "Certains maux donnent à la personne touchée une raison de douter que sa vie soit encore un bien pour elle. Les expliquer par la liberté en général ou par l'ordre du monde ne montre pas que Dieu a été bon envers elle. Prises seules, ces raisons générales donnent même l'image d'un Dieu indifférent. Un Dieu bon envers chacun doit donner à chaque victime un bien qui lui revient.",
+  "limite": "L'argument n'atteint pas un Dieu qui rend à chaque victime une vie bonne. Il ne montre pas que Dieu et les horreurs sont incompatibles.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Swinburne soutient qu'il est bon pour nous que nos souffrances servent à d'autres, ce qui les compense au moins en partie, même sans choix de notre part.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Swinburne écrit qu'il est bon pour nous que nos expériences servent à d'autres, ce qui les compense au moins en partie, même subies sans choix ; il réserve au chapitre 12 la question du droit d'imposer ce mal et dit ne pas juger ici si ce bien égale le mal.",
+    "url": "https://archive.org/stream/RichardSwinburne/RichardSwinburne-ProvidenceAndTheProblemOfEvil_djvu.txt"
+   },
+   {
+    "fait": "Adams écrit que les raisons générales, portées seules, donnent l'image d'une indifférence ou même d'une hostilité de Dieu.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Adams écrit que ces raisons génériques, prises isolément et chargées de porter toute l'explication, dessinent une indifférence, voire une hostilité divine envers la condition humaine.",
+    "url": "https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/c/1227/files/2017/01/Adams-M-Horrendous-Evils-and-the-Goodness-of-God-PAS-clean-23rkflc.pdf"
+   }
+  ],
+  "sources": [
+   "S-3244",
+   "S-3245"
+  ]
+ },
+ {
+  "id": "O-017",
+  "resume": "Aucune réponse publiée ne défend le dosage pour tous. L'attaque montre que le verset de Paul dit autre chose que le proverbe ; la défense ajoute que Paul dit même le contraire ailleurs.",
+  "argument": "On dit souvent que Dieu dose les épreuves selon le mérite, le besoin ou la force de chacun. Or le malheur dépend beaucoup du lieu et de la date de naissance. Au Niger, environ 11 % des enfants meurent avant cinq ans, contre 0,24 % au Japon ou en Finlande, soit plus de quarante fois plus. Rien n'indique que les bébés nés au Niger soient plus coupables ou plus forts. Paul lui-même écrit avoir été accablé « au-delà de nos forces » (2 Corinthiens 1,8). Une telle carte ressemble à une loterie, pas à une attention personnelle.",
+  "neuf": "Paul lui-même, en 2 Corinthiens 1, 8 : accablé « au-delà de la force » (hyper dynamin). Il écrit donc aux mêmes lecteurs l'inverse du proverbe. Et Jean Chrysostome lit déjà le verset célèbre comme une force donnée, non comme un dosage.",
+  "reponse": "La phrase populaire vient souvent d'un verset de Paul, qui dit autre chose. Paul s'adresse à des croyants de Corinthe, au pluriel. Il parle de l'épreuve qui pousse à abandonner Dieu, promet une issue pour tenir, et conclut aussitôt : « fuyez l'idolâtrie ». Le commentateur protestant Albert Barnes en tirait bien que Dieu adapte les épreuves à la force des siens, mais pour qu'ils ne perdent pas la foi. Il ne disait pas qu'ils ne mourraient pas. La mort d'un nourrisson ne contredit donc pas cette promesse-là. Elle contredit la version étendue à tous et à tous les malheurs, celle que l'argument vise. Contre elle, il résiste : aucun texte et aucun chiffre ne montrent que les bébés les plus frappés étaient les plus forts.",
+  "replique": "On répond par 1 Corinthiens 10,13 : Dieu ne permettra pas que vous soyez tentés « au-delà de vos forces ». Mais le passage parle de l'idolâtrie et d'une issue pour ne pas tomber, pas de la répartition des malheurs. Surtout, Paul écrit aux mêmes lecteurs, en 2 Corinthiens 1,8, qu'il a été accablé « au-delà de nos forces », jusqu'à désespérer de vivre. Jean Chrysostome, au IVe siècle, donne une meilleure lecture : pour ainsi dire toutes les tentations nous dépassent, et c'est Dieu qui donne la force de les porter. Mais alors l'épreuve n'est plus dosée d'après la force de chacun, et c'est bien cette idée que l'argument vise. Et l'enfant mort à deux ans n'a pas porté la sienne.",
+  "attaque": "Pas d'erreur décisive contre un dosage universel ; mais la meilleure version chrétienne promet de ne pas perdre la foi, non de survivre, et ne s'adresse pas aux nourrissons. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "L'idée d'un Dieu qui dose les épreuves selon la force de chacun se heurte à trois faits. Le risque de mourir petit enfant suit le lieu de naissance. Un nourrisson qui meurt n'a pas porté son épreuve. Et Paul, dont on tire souvent la formule, écrit lui-même avoir été accablé au-delà de ses forces. La formule n'a donc d'appui ni dans les faits ni chez lui.",
+  "limite": "Un dosage entièrement caché ne peut pas être exclu. L'argument ne touche pas la lecture de Chrysostome, où Dieu soutient sans doser.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le verset 13 parle d'une tentation que « vous » (pluriel) subissez et d'une issue pour la supporter ; le verset 14 en tire l'ordre de fuir l'idolâtrie.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "1 Co 10,13 parle d'un peirasmos (tentation ou épreuve) qui atteint « vous » (hymas) et d'une issue (ekbasis) pour pouvoir le supporter ; le v. 14 en tire : « c'est pourquoi » fuyez l'idolâtrie.",
+    "url": "https://ebible.org/grctr/1CO10.htm"
+   },
+   {
+    "fait": "Paul écrit avoir été accablé au-delà de ses forces, au point de désespérer de vivre. Grec : hyper dynamin.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Paul écrit avoir été accablé à l'excès, au-delà de ses forces (kath' hyperbolèn … hyper dynamin), au point de désespérer de vivre ; le v. 9 ajoute que c'était pour ne pas se confier en lui-même mais en Dieu.",
+    "url": "https://ebible.org/grctr/2CO01.htm"
+   },
+   {
+    "fait": "Jean Chrysostome dit que presque toutes les épreuves nous dépassent et que la capacité de les porter vient de la grâce de Dieu.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Chrysostome dit que, « pour ainsi dire », toutes les tentations dépassent nos propres forces, et que la capacité de les porter vient de la grâce de Dieu, que nous attirons par notre volonté (et non « presque toutes »).",
+    "url": "https://www.newadvent.org/fathers/220124.htm"
+   }
+  ],
+  "sources": [
+   "S-3246",
+   "S-3247",
+   "S-3248"
+  ]
+ },
+ {
+  "id": "O-019",
+  "resume": "Vitale touche la dernière phrase de l'argument, mais remplace le paradis par une autre raison. Hart accorde la thèse. L'idée que le bonheur futur suffit à justifier n'a pas trouvé de défenseur.",
+  "argument": "Ivan Karamazov imagine l'harmonie finale, où tout serait compris et pardonné. Il la refuse : elle ne vaut pas les larmes d'un seul enfant torturé. Dédommager n'est pas justifier : verser une fortune à celui qu'on a laissé torturer ne rend pas innocent. Et si cet enfant pouvait recevoir le même bonheur sans avoir été torturé, la torture n'avait pas ce bonheur pour raison d'être.",
+  "neuf": "Deux réponses croyantes récentes : Vince Vitale (2020), pour qui d'autres personnes que nous existeraient dans un monde sans maux ; et David Bentley Hart (2005), qui donne raison à Ivan sur ce point.",
+  "reponse": "La réponse récente la plus directe vient du philosophe chrétien Vince Vitale (2020). L'argument suppose que Dieu pouvait donner le même bonheur aux mêmes personnes sans aucun mal. Dans une première version, Vitale répond que non : dans un monde sans maux, l'histoire et les rencontres auraient changé, et d'autres que nous seraient nés. Dieu aurait permis ce monde pour aimer ces personnes-là. Cela touche la dernière phrase de l'argument. Mais il y a deux limites. Empêcher la torture d'un enfant déjà né n'efface pas cet enfant. Et cette réponse ajoute au paradis une autre raison : l'existence des personnes. Elle accorde donc que le bonheur futur, seul, ne justifie pas la torture. C'est exactement ce que l'argument soutenait.",
+  "replique": "Vitale le montre malgré lui : pour justifier, il a dû ajouter une raison au paradis. Et cette raison ne vaut pas pour l'enfant déjà né que l'on torture. La réponse chrétienne la plus forte est peut-être celle de David Bentley Hart, théologien orthodoxe, en 2005. Il ne défend pas l'harmonie finale contre Ivan : il lui donne raison sur ce point. Il serait bien pire, écrit-il, que l'histoire de la souffrance soit moralement compréhensible. Dieu ne se sert pas de la mort d'un enfant ; il la combat et la vaincra. Cela change la foi visée, cela ne sauve pas l'idée que le bonheur éternel justifie la torture. Consoler, vaincre et justifier restent trois choses différentes. L'argument ne touche ni Hart, ni celui qui espère sans expliquer.",
+  "attaque": "Pas d'erreur décisive, mais la dernière prémisse (« si le bonheur pouvait être donné sans la torture ») est contestée : selon Vitale, ces personnes-là n'auraient pas existé dans un monde sans maux. (type : logique, force : moyenne)",
+  "defense": "Un bonheur donné après coup peut réparer une vie ; il ne dit pas pourquoi l'on a laissé torturer. S'il pouvait être donné sans la torture, celle-ci ne lui servait à rien. S'il ne le pouvait pas, il faut le montrer, et la raison n'est plus le paradis seul. Le bonheur éternel ne suffit donc pas à justifier la permission de souffrances atroces.",
+  "limite": "L'argument ne touche pas Hart, qui espère le salut sans en faire une justification. Il ne réfute pas non plus une défense qui ajoute une vraie raison de permettre.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Vitale soutient que notre existence comme individus dépend du fait que Dieu permet le mal, et que le bien visé est ces personnes elles-mêmes.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Le chapitre soutient, dans une première version de la théodicée de la non-identité, que notre existence comme individus dépend de la politique divine de permission du mal et que le bien visé est ces personnes elles-mêmes ; il note que cette version peut heurter la liberté humaine et en propose une seconde, fondée sur le type d'êtres que nous sommes.",
+    "url": "https://api.crossref.org/works?query.bibliographic=Vitale+Non-Identity+Theodicy&rows=1"
+   },
+   {
+    "fait": "Hart écrit que Dostoïevski voit qu'il serait bien plus terrible que l'histoire de la souffrance et de la mort soit moralement intelligible.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Hart écrit que Dostoïevski voit — et cela marque son génie moral et sa vision chrétienne — qu'il serait bien plus terrible que l'histoire réelle de la souffrance et de la mort soit moralement intelligible.",
+    "url": "https://firstthings.com/tsunami-and-theodicy/"
+   },
+   {
+    "fait": "Pour Adams, l'intimité divine annulerait pour la créature le besoin de savoir pourquoi.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Adams écrit que l'intimité divine (dans la vision béatifique) est un bien incommensurable qui annulerait pour la créature tout besoin de savoir pourquoi.",
+    "url": "https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/c/1227/files/2017/01/Adams-M-Horrendous-Evils-and-the-Goodness-of-God-PAS-clean-23rkflc.pdf"
+   }
+  ],
+  "sources": [
+   "S-3249",
+   "S-3250",
+   "S-3245"
+  ]
+ },
+ {
+  "id": "O-020",
+  "resume": "L'exemple de la faim passe du mauvais côté au bon : on peut répondre d'un manque. Les meilleurs défenseurs de la théorie ajoutent tous une autre raison.",
+  "argument": "Pour Augustin, le mal n'est pas une chose créée mais un manque : la maladie est l'absence de la santé qui devrait être là. On en tire souvent que Dieu n'a pas à en répondre. Or on peut avoir à répondre d'un manque : laisser un enfant mourir de faim quand on peut le nourrir est une faute. Thomas d'Aquin, qui défend cette théorie, écrit d'ailleurs que Dieu cause indirectement la corruption des choses, en voulant l'ordre du monde. De plus, une douleur vive semble être une expérience bien présente, pas une simple absence de plaisir. Dire que le mal est un manque ne disculpe donc pas Dieu.",
+  "neuf": "Thomas d'Aquin (Somme, I, 49, 2) rapporte lui-même à Dieu, indirectement, la corruption des choses : la théorie du manque ne lui sert donc pas à disculper Dieu. Et Brian Davies, son défenseur actuel, ajoute une seconde raison.",
+  "reponse": "Le meilleur défenseur récent de cette idée est le dominicain Brian Davies. Selon l'exposé qu'en fait Edward Feser, il dit deux choses : le mal subi est un manque, et Dieu ne le veut pas pour lui-même, mais seulement comme l'accompagnement d'un bien. Un lion ne peut vivre en lion sans que des agneaux meurent. C'est plus solide que le slogan « le mal est au bien ce que le froid est à la chaleur ». Mais c'est la seconde idée qui répond à la question, pas la première. Feser le montre : celui qui trace un cercle incomplet doit encore dire pourquoi il ne l'a pas fini. L'argument a donc raison contre le slogan. Il ne réfute pas pour autant la théorie d'Augustin, qui reste une manière sérieuse de dire ce qu'est le mal.",
+  "replique": "C'est tout ce que l'argument demande : si c'est la seconde idée qui répond, la première ne suffit pas. Thomas d'Aquin le montre bien. Il admet que le mal est un manque, puis écrit que la corruption des choses a Dieu pour cause, indirectement, parce que Dieu veut l'ordre du monde. Il lui faut donc une raison en plus. L'exemple du lion et de l'agneau est cette raison, et il doit être défendu pour lui-même : vaut-il pour un enfant qui meurt de faim ? Davies répond ailleurs que Dieu n'est pas un agent moral soumis à des devoirs. C'est encore une autre thèse. Le slogan du froid et de la chaleur, lui, s'arrête à la définition, et une définition n'excuse personne.",
+  "attaque": "L'exemple de la faim illustre la théorie de la privation au lieu de la contredire ; la conclusion contre l'excuse tient pourtant. (type : logique, force : faible)",
+  "defense": "Dire que le mal est un manque décrit ce qu'est le mal. Cela ne dit pas pourquoi celui qui fait exister tout le reste laisse ce manque, ou l'entraîne. Thomas d'Aquin, qui défend cette théorie, écrit lui-même que le mal de corruption des choses a Dieu pour cause, de façon indirecte. La définition ne suffit donc pas à dispenser Dieu d'en répondre.",
+  "limite": "L'argument ne réfute ni la théorie de la privation, ni la thèse de Davies. Thomas exclut que Dieu cause le mal de faute : son aveu porte sur la corruption des choses.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Davies, selon Feser, joint à la privation une seconde thèse : Dieu ne veut le mal subi que comme accompagnement d'un bien.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon Feser, Davies avance sur le mal subi deux thèses : c'est une privation, et Dieu ne le veut pas comme fin en soi mais seulement comme accompagnement d'un bien.",
+    "url": "https://www.goodreads.com/author_blog_posts/15123932-davies-on-evil-suffered"
+   },
+   {
+    "fait": "Thomas écrit que le mal qui consiste dans la corruption de certaines choses se ramène à Dieu comme à sa cause, par accident, en vue de l'ordre de l'univers.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Thomas écrit que le mal qui consiste dans la corruption de certaines choses (naturelles ou volontaires) se ramène à Dieu comme à sa cause, comme par accident, en causant le bien de l'ordre de l'univers ; le mal qui consiste dans le défaut de l'action ne s'y ramène pas.",
+    "url": "https://www.corpusthomisticum.org/sth1044.html"
+   }
+  ],
+  "sources": [
+   "S-3251",
+   "S-3252"
+  ]
+ },
+ {
+  "id": "O-028",
+  "resume": "Une réponse classique touche la cible exacte : personne ne serait privé de la foi sans faute. Elle lève la contradiction, au prix de révélations dont on n'a aucune trace. L'argument est recentré sur les peuples nés après Jésus.",
+  "argument": "En 1442, le concile de Florence enseigne que les païens iront au feu éternel s'ils ne sont pas réunis à l'Église avant la mort. Or, à la veille de 1492, l'Amérique comptait environ 60 millions d'habitants, selon une estimation, et ses peuples avaient vécu près de quinze siècles sans pouvoir entendre parler de Jésus. D'autres, en Océanie et ailleurs, étaient dans le même cas. S'il faut croire en Jésus avant de mourir pour être sauvé, une grande part de l'humanité est exclue sans y être pour rien. Un Dieu juste qui veut le salut de tous ne ferait pas cela.",
+  "neuf": "Deux textes : Thomas d'Aquin (De veritate, 14, 11), qui garde la foi explicite et dit que Dieu la fera connaître à qui cherche le bien ; et le concile de Florence (1442), qui montre que la doctrine stricte a bien été enseignée.",
+  "reponse": "Thomas d'Aquin a traité ce cas sans abandonner la règle stricte. Il imagine un homme élevé dans la forêt, parmi les bêtes. Si cet homme cherche le bien et évite le mal, dit-il, Dieu lui révélera intérieurement ce qu'il faut croire, ou lui enverra un prédicateur, comme Pierre fut envoyé à Corneille. La foi explicite reste donc exigée, et personne n'en est privé sans faute de sa part. De nos jours, le philosophe William Craig propose une idée proche : Dieu aurait envoyé l'Évangile à toute personne prête à y répondre. L'argument suppose le contraire quand il dit que ces gens sont exclus « sans y être pour rien ». Ces réponses lèvent la contradiction. Un Dieu juste et une règle stricte peuvent tenir ensemble.",
+  "replique": "La contradiction est levée, c'est vrai, mais regardons à quel prix. Appliquons ces réponses à l'Amérique d'avant 1492, environ 60 millions d'habitants à la veille du contact. Pendant près de quinze siècles, il faudrait ou bien que Dieu ait révélé Jésus à des gens sans qu'aucune trace n'en reste, ou bien que presque personne, sur tout un continent, n'ait cherché le bien. Puis il faudrait que beaucoup y deviennent prêts à croire au moment où arrivent les missionnaires. Thomas ne donne aucun exemple de tels peuples. Rien n'appuie ces idées, sinon le besoin de sauver la règle. Vatican II, lui, admet le salut de ceux qui ignorent l'Évangile sans faute : c'est plus généreux, mais ce n'est plus la doctrine visée.",
+  "attaque": "L'argument passe de « jamais atteint par un missionnaire » à « privé de toute possibilité de croire » ; Thomas d'Aquin garde la foi explicite obligatoire et nie ce passage. (type : logique, force : forte)",
+  "defense": "La doctrine stricte a réellement été enseignée : en 1442, le concile de Florence exclut du salut les païens non rejoints à l'Église avant la mort. Or, avant 1492, l'Amérique comptait des dizaines de millions d'habitants qui ne pouvaient rien savoir de Jésus. Les exclure pour une foi impossible à avoir ne s'accorde pas avec un Dieu juste qui veut le salut de tous.",
+  "limite": "Il reste une possibilité logique, celle de Craig, qui admet en outre de rares saluts hors de l'Évangile. L'argument ne vise pas les Églises qui admettent un salut sans foi explicite. Le sens exact du texte de 1442 est discuté.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Thomas maintient que chacun doit croire explicitement certaines choses, et que Dieu les fera connaître à celui qui suit la raison naturelle, par inspiration ou par un prédicateur.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Thomas tient que chacun doit croire explicitement quelque chose et que, si un homme élevé dans les bois ou parmi les bêtes suit la raison naturelle en recherchant le bien et fuyant le mal, Dieu lui révélera par inspiration intérieure ce qu'il faut croire ou lui enverra un prédicateur, comme Pierre à Corneille.",
+    "url": "https://www.corpusthomisticum.org/qdv14.html"
+   },
+   {
+    "fait": "Dans le même article, Thomas exige de tous, au temps de la grâce, une foi explicite en la Trinité et au Rédempteur.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Au temps de la grâce, tous, grands et petits, sont tenus à la foi explicite en la Trinité et au Rédempteur ; les simples ne sont pas tenus à tous les détails, seulement aux articles généraux.",
+    "url": "https://www.corpusthomisticum.org/qdv14.html"
+   },
+   {
+    "fait": "Le concile de Florence exclut de la vie éternelle ceux qui sont hors de l'Église, païens compris, s'ils ne lui sont pas réunis avant la fin de leur vie.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La bulle tient que nul hors de l'Église catholique, païens, juifs, hérétiques et schismatiques, ne peut avoir part à la vie éternelle, à moins de lui être agrégé avant la fin de sa vie.",
+    "url": "https://www.vatican.va/content/eugenius-iv/la/documents/bulla-cantate-domino-4-febr-1442.html"
+   },
+   {
+    "fait": "La population de l'Amérique avant 1492 est estimée à 60,5 millions (intervalle interquartile de 44,8 à 78,2 millions).",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Koch et al. estiment la population des Amériques avant 1492 à 60,5 millions (intervalle interquartile 44,8-78,2), d'après 119 estimations régionales publiées.",
+    "url": "https://eprints.whiterose.ac.uk/id/eprint/154711/"
+   }
+  ],
+  "sources": [
+   "S-3253",
+   "S-3254",
+   "S-3255"
+  ]
+ },
+ {
+  "id": "O-037",
+  "resume": "La réponse la plus travaillée (Alston, Plantinga) défend le droit de garder sa foi, pas la valeur de preuve de l'expérience. L'argument ne dit plus que la certitude est « la même » partout, ce qu'il ne mesurait pas.",
+  "argument": "Certains font l'expérience d'un Dieu créateur et parfait, d'autres d'une conscience immense et impersonnelle, d'autres encore d'un vide ultime. Des gens se convertissent dans des directions opposées, y compris vers l'incroyance, avec une conviction sincère. Prises au pied de la lettre, ces expériences décrivent des réalités incompatibles. Et chaque religion trie les vraies expériences des fausses avec ses propres textes. Le sentiment intérieur de vérité ne permet donc pas de savoir quelle religion est vraie.",
+  "neuf": "Un pas de logique : chez William Alston, ce qui trie les vraies expériences chrétiennes des fausses, c'est la doctrine chrétienne elle-même. Ce tri ne peut donc pas départager les religions sans tourner en rond.",
+  "reponse": "La réponse la plus travaillée est celle de William Alston et d'Alvin Plantinga. Celui qui vit dans une tradition peut voir des choses que l'on ne voit pas du dehors, comme le voyageur parvenu au cœur d'une jungle. Que d'autres le contredisent ne l'oblige pas à renoncer. C'est sérieux, et cela interdit de dire que toutes ces expériences se valent. Mais cette réponse défend le droit de continuer à croire. Elle admet que d'autres peuvent avoir, pour l'avis contraire, des raisons comparables. Elle ne fournit donc pas de quoi montrer à un tiers quelle religion est vraie, ce qui est la question posée. Elle change en revanche ce que l'on peut dire au croyant : son expérience n'est pas sans valeur pour lui.",
+  "replique": "La meilleure réponse est celle de William Alston, dans Perceiving God (1991) : un chrétien peut raisonnablement se fier à sa pratique, comme nous nous fions à nos sens, tant qu'elle n'est pas prise en défaut. Admettons-le. Alston explique aussi comment cette pratique trie les vraies expériences des fausses : par les Écritures, les dogmes et l'histoire de la tradition chrétienne. Une autre religion trie avec ses propres textes. Chacune confirme donc les siennes, et ce tri ne peut pas dire laquelle a raison. Alston défend le droit du croyant à garder sa foi ; il ne donne pas de preuve à celui qui cherche entre plusieurs religions. C'est cette preuve que l'argument refuse.",
+  "attaque": "Aucune erreur décisive : Alston et Plantinga défendent le droit du croyant à garder sa foi, pas la valeur de preuve de son expérience pour départager les religions. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Des gens sincères rencontrent intérieurement un Dieu personnel, un absolu impersonnel ou un vide ultime, et se convertissent dans des directions opposées. Pour dire laquelle de ces expériences est vraie, il faut un critère qui ne soit pas l'expérience elle-même. Si ce critère est la doctrine d'une religion, on suppose déjà ce qu'on voulait prouver.",
+  "limite": "L'argument ne montre pas que le croyant a tort de se fier à son expérience, ni que toutes sont fausses. L'égalité exacte des certitudes n'est pas mesurée : il vaut mieux ne pas l'affirmer.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La réponse d'Alston et de Plantinga admet que d'autres peuvent avoir des ressources comparables en faveur d'une vue contraire.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "La SEP résume la stratégie d'Alston et de Plantinga : mes raisons justifient toujours mes croyances, même si vous avez des ressources comparables pour une vue contraire.",
+    "url": "https://plato.stanford.edu/entries/religious-experience/"
+   },
+   {
+    "fait": "Pour Alston, la pratique chrétienne contrôle les expériences par les Écritures, les dogmes et des règles tirées de sa propre histoire.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Pour Alston, la pratique doxastique mystique chrétienne a un système de contrôle : Écritures, dogme chrétien et règles issues de son histoire.",
+    "url": "https://plato.stanford.edu/entries/mysticism/"
+   },
+   {
+    "fait": "Le même article juge que ce conflit affaiblit la fiabilité des affirmations mystiques : la plupart des mystiques semblent se tromper dans leurs affirmations précises, même s'ils touchent la même réalité.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "L'article juge que ce conflit affaiblit la fiabilité des affirmations mystiques comme source de connaissance : il semble que la plupart des mystiques, et peut-être tous, se trompent dans leurs affirmations ontologiques précises, même s'ils font l'expérience de la même réalité.",
+    "url": "https://plato.stanford.edu/entries/mysticism/"
+   }
+  ],
+  "sources": [
+   "S-350",
+   "S-3256"
+  ]
+ },
+ {
+  "id": "O-046",
+  "resume": "L'essai clinique, qui ne testait pas la promesse, est retiré au profit des textes. Augustin montre que « en mon nom » limite la promesse de Jean ; restent Marc et Jacques, sans cette limite.",
+  "argument": "Jésus promet : « Tout ce que vous demanderez en priant, croyez que vous l'avez reçu, et vous le verrez s'accomplir » (Marc 11.24), et « tout ce que vous demanderez en mon nom, je le ferai » (Jean 14.13). La lettre de Jacques l'applique aux malades : « la prière de la foi sauvera le malade » (5.15). Or des croyants prient avec foi pour un enfant malade, et l'enfant meurt. Paul lui-même prie trois fois d'être délivré d'un mal, et ne l'est pas (2 Corinthiens 12.8-9). Prise au mot, comme une garantie, la promesse est fausse.",
+  "neuf": "Jacques 5, 14-15 applique la promesse aux malades avec la foi pour seule condition nommée ; Paul prie trois fois sans être délivré (2 Corinthiens 12) ; Augustin, dans son traité 73 sur Jean, traitait déjà l'objection.",
+  "reponse": "Cette objection est très ancienne : Augustin la pose lui-même. Il remarque que des fidèles demandent sans recevoir, et que Paul a prié trois fois en vain. Il répond par les mots du verset. Jésus ne dit pas « demandez n'importe comment », mais « en mon nom », c'est-à-dire au nom du Sauveur ; ce qui nuit au salut n'est donc pas demandé en son nom. Le même discours de Jésus dit aussi : « si vous demeurez en moi ». La première lettre de Jean précise encore : Dieu écoute ce que l'on demande « selon sa volonté » (5, 14). La phrase de Jean, prise au mot, contient donc une limite, et l'argument ne montre pas qu'elle est fausse. Il ne réfute que la garantie sans condition.",
+  "replique": "C'est bien la garantie sans condition qui est visée, celle que des parents entendent quand on leur lit ces versets. Les limites citées viennent de Jean. Or Marc 11, 24 parle de foi, sans dire « en mon nom ». Et Jacques 5, 15 prend le cas même du malade : « la prière de la foi sauvera le malade, et le Seigneur le relèvera ». La seule condition nommée dans cette phrase est la foi. Si l'on ajoute « quand Dieu le veut », elle devient acceptable, mais elle ne promet plus la guérison au parent qui prie. Si l'on dit que la foi manquait, on accuse ce parent sans preuve. La lecture d'Augustin protège la foi, et elle est ancienne. Elle le fait en renonçant à prendre la promesse au mot.",
+  "attaque": "« Prise au mot, la promesse est fausse » dit trop : les mots de Jean 14 comprennent « en mon nom ». Seule la lecture sans condition est réfutée. (type : cible, force : moyenne)",
+  "defense": "Marc 11,24 et Jean 14,13 promettent « tout ce que vous demanderez ». La lettre de Jacques applique la promesse au cas même des malades : « la prière de la foi sauvera le malade ». Or des croyants prient avec foi et le malade meurt ; Paul lui-même prie trois fois sans être délivré. Prise au mot, comme une garantie, la promesse est fausse.",
+  "limite": "L'argument n'atteint pas la lecture conditionnelle, appuyée sur 1 Jean 5,14, ni ceux qui lisent Jacques 5,15 d'un salut spirituel. L'essai clinique ne teste pas la promesse et n'apporte presque rien.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Augustin soulève l'objection des demandes non exaucées, y compris celle de Paul, et y répond par « en mon nom ».",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Augustin pose l'objection des demandes non exaucées, dont les trois prières de Paul, et répond surtout par « en mon nom » (rien de contraire au salut), en ajoutant que certaines demandes sont différées.",
+    "url": "https://www.newadvent.org/fathers/1701073.htm"
+   },
+   {
+    "fait": "Dans le même discours, la promesse est répétée avec une condition explicite.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Dans le discours d'adieu (Jn 15,7), la promesse revient sous condition : demeurer en lui et que ses paroles demeurent en vous.",
+    "url": "https://ebible.org/fraLSG/JHN15.htm"
+   },
+   {
+    "fait": "Jacques écrit que la prière de la foi sauvera le malade et que le Seigneur le relèvera.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Jacques écrit que la prière de la foi (euchè tès pisteôs) sauvera (sôsei, aussi « guérira ») le malade et que le Seigneur le relèvera.",
+    "url": "https://ebible.org/grctr/JAS05.htm"
+   },
+   {
+    "fait": "La première lettre de Jean limite l'assurance à ce qui est demandé selon la volonté de Dieu.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "1 Jn 5,14 : l'assurance est que, si nous demandons quelque chose selon sa volonté, il nous écoute.",
+    "url": "https://ebible.org/fraLSG/1JN05.htm"
+   }
+  ],
+  "sources": [
+   "S-3257",
+   "S-3258",
+   "S-3259",
+   "S-3260"
+  ]
+ },
+ {
+  "id": "O-048",
+  "resume": "La meilleure réponse ne vient pas des témoignages, mais d'essais. Elle existe, elle est dite, et elle confirme la méthode de l'argument : compter tous les cas et comparer.",
+  "neuf": "Un essai de 2026 par tirage au sort (180 patients, prière en présence contre musique) trouve un effet sur la douleur et l'anxiété déclarées ; s'y ajoutent les études du Mozambique (2010) et des Pays-Bas (2023).",
+  "reponse": "La meilleure réponse consiste à mesurer au lieu de raconter. En 2010, l'équipe de Candy Gunther Brown a testé, au Mozambique, l'ouïe et la vue de 24 personnes prises à la suite, avant et après une prière faite près d'elles : les résultats s'améliorent nettement. En 2026, un essai par tirage au sort sur 180 patients trouve que cinq minutes de prière en leur présence font baisser la douleur et l'anxiété déclarées davantage que cinq minutes de musique. Ici, on ne garde pas seulement les réussites. Le tri après coup n'explique donc pas tout. On peut aussi dire que des proches qui prient et remercient ne cherchent pas à prouver quelque chose : ils racontent ce qu'ils ont vécu, et l'argument n'a rien à leur reprocher.",
+  "replique": "L'essai de 2026 donne un vrai résultat, et il faut le dire. Mais il confirme la méthode de l'argument, car il compte tous les patients et compare. De plus, la douleur et l'anxiété sont déclarées par des gens qui savaient si l'on priait pour eux : un moment d'attention et d'espoir peut suffire à soulager. Six semaines plus tard, la différence sur la douleur n'est plus nette. L'étude du Mozambique est petite, et son résumé ne signale aucun groupe sans prière. Aux Pays-Bas, des médecins ont examiné 27 récits de guérison choisis parmi 83 : onze remarquables, aucun inexpliqué. Ces travaux montrent que la question peut s'étudier. Ils ne rendent pas aux témoignages triés après coup la valeur de preuve que l'argument leur retire. Remercier reste permis ; en faire une preuve, non.",
+  "attaque": "Aucune erreur décisive : les études qui évitent une partie du tri après coup sont petites ou ne trouvent rien d'inexpliqué. (aucune erreur décisive trouvée, force : faible)",
+  "defense": "Un récit de prière exaucée ne devient un indice que si l'on connaît aussi les prières restées sans effet et ce que le hasard aurait donné. Les témoignages, choisis parce qu'ils ont réussi, ne donnent ni l'un ni l'autre. Les croyants qui veulent mesurer la prière le savent : ils comptent tous les cas et prennent un groupe de comparaison. Le témoignage seul ne prouve donc pas que Dieu répond.",
+  "limite": "L'argument ne montre pas que Dieu ne répond jamais. On ne peut plus écrire sans nuance que les essais ne trouvent aucun effet : celui de 2026 en trouve un sur des symptômes déclarés. Seul son résumé a été lu ; que les patients savaient s'ils recevaient la prière se déduit du protocole.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "L'étude du Mozambique mesure 24 sujets consécutifs et trouve une amélioration de l'ouïe et de la vue après la prière.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "L'étude, prospective et sans groupe témoin mentionné, porte sur 24 sujets consécutifs (14 ouïe, 11 vue) et mesure une amélioration de l'ouïe (P<0,003) et de la vue (P<0,02) après la prière en présence.",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=Brown%20proximal%20intercessory%20prayer%20Mozambique&resultType=core&format=json"
+   },
+   {
+    "fait": "Une équipe néerlandaise a évalué 27 récits choisis parmi 83 : onze « médicalement remarquables », aucun « médicalement inexpliqué ».",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "27 cas choisis selon des critères parmi 83 signalements : onze guérisons « médicalement remarquables », aucune « médicalement inexpliquée ».",
+    "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A3720703/view"
+   },
+   {
+    "fait": "Dans un essai randomisé de 180 patients, la prière en présence réduit davantage que la musique la douleur (1 à 2 points, tout de suite et à 2 semaines) et l'anxiété déclarées.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Essai randomisé publié (Ann Fam Med 24/3, 2026, p. 192-197), 180 patients, 90 prière et 90 musique : la douleur baisse davantage avec la prière (1 à 2 points) tout de suite et à 2 semaines, mais pas de façon significative à 6 semaines ; l'anxiété baisse davantage (environ 2 points) tout de suite, à 2 et à 6 semaines. Ni patients ni prieurs en aveugle, témoin sans contact humain équivalent : placebo et présence non écartés. Financement par le Global Medical Research Institute, auquel des auteurs sont liés.",
+    "url": "https://www.umaryland.edu/news/archived-news/june-2026/study-five-minutes-of-prayer-eases-pain-and-anxiety.php"
+   }
+  ],
+  "sources": [
+   "S-3261",
+   "S-3262",
+   "S-3263"
+  ]
+ },
+ {
+  "id": "O-077",
+  "resume": "« À chaque fois » et « toujours » disparaissent au profit d'un cas vérifiable. Larmer montre qu'une absence peut être un indice ; il manque encore le passage de « cause inconnue » à « Dieu ».",
+  "argument": "On a longtemps vu l'action directe de Dieu dans la foudre, les maladies ou la forme des espèces. Newton pensait même que le système des planètes aurait un jour besoin d'une remise en ordre par Dieu. Dans ces cas, on a trouvé ensuite des causes naturelles. Cela ne prouve pas que tous les mystères seront résolus, mais cela invite à la prudence. Et même un mystère qui durerait toujours ne dirait pas quelle est sa cause. Il est donc imprudent de dire : « la science n'explique pas ceci, donc c'est Dieu ». L'ignorance d'aujourd'hui n'est pas une preuve.",
+  "neuf": "Un cas historique précis, Newton (Optique, question 31), pour qui le système des planètes aurait un jour besoin d'une remise en ordre ; et la défense publiée du raisonnement par les lacunes, celle de Robert Larmer (2002).",
+  "reponse": "Le philosophe chrétien Robert Larmer a défendu en 2002 les raisonnements dits « du Dieu bouche-trou ». Selon lui, presque personne ne dit seulement « on ne sait pas, donc c'est Dieu ». On dit plutôt : si une cause naturelle existait, on l'aurait trouvée ; or on a bien cherché et rien ne vient. Ne pas voir de grand chien dans la salle de bains est une bonne raison de penser qu'il n'y en a pas. La remarque est juste : une absence peut être un indice. Et le passé ne garantit pas l'avenir : que la foudre ait été expliquée ne prouve pas que tout le sera. Dire « on finira par trouver » est aussi une confiance, pas un résultat. L'argument vise donc un raisonnement paresseux, plus que les raisonnements de ses adversaires sérieux.",
+  "replique": "Le philosophe chrétien Robert Larmer (2002) conclut que le raisonnement du « Dieu des trous » n'a en général rien de fautif. Dans sa meilleure version, cette défense dit : nous n'ignorons pas tout, nous savons ce que les causes naturelles peuvent faire, et ceci les dépasse. C'est mieux qu'un simple aveu d'ignorance. Mais il reste deux pas à faire : montrer qu'aucune cause naturelle, même inconnue, ne convient, puis donner une raison de choisir Dieu. Newton connaissait mieux que personne les lois de son temps, et il a cru que les planètes finiraient par avoir besoin d'une remise en ordre. Si l'on donne ces deux raisons, on ne raisonne plus à partir d'un trou, et l'argument ne s'y oppose pas.",
+  "attaque": "« L'ignorance d'aujourd'hui n'est pas une preuve » est trop général : une recherche assez complète qui ne trouve rien peut être un indice. Mais cet indice ne désigne pas Dieu à lui seul. (type : logique, force : moyenne)",
+  "defense": "« La science n'explique pas ceci, donc c'est Dieu » est un mauvais raisonnement, même quand il vient d'un génie. Newton pensait que Dieu devrait corriger le système des planètes ; ses successeurs ont expliqué par la gravitation des écarts qui semblaient le menacer. Ignorer une cause ne dit pas laquelle est la bonne. Il faut une raison positive de penser à Dieu.",
+  "limite": "L'argument ne dit rien contre l'existence de Dieu, ni contre une preuve fondée sur une raison positive. Laplace n'a pas démontré la stabilité définitive du système solaire. L'article de Larmer n'a pas pu être ouvert : seule sa conclusion, citée sur un blog, a été lue.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Larmer soutient que l'absence d'indices attendus est une bonne raison de juger une thèse fausse, et que le vrai sophisme de l'ignorance est rare.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon l'article cité par le blog, Larmer juge le vrai sophisme de l'ignorance rare : quand il y a de bonnes raisons de penser que, si P était vraie, on aurait trouvé des indices, leur absence est une bonne raison, par modus tollens, de conclure que P est fausse.",
+    "url": "https://christiancadre.blogspot.com/2007/09/god-of-gaps-is-dead.html"
+   },
+   {
+    "fait": "Newton écrit que les irrégularités des planètes grandiront jusqu'à ce que le système ait besoin d'une remise en ordre.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Newton écrit que de petites irrégularités, dues à l'action mutuelle des comètes et des planètes, tendront à grandir jusqu'à ce que le système ait besoin d'une remise en ordre.",
+    "url": "https://www.gutenberg.org/files/33504/33504-h/33504-h.htm"
+   }
+  ],
+  "sources": [
+   "S-3264",
+   "S-3265"
+  ]
+ },
+ {
+  "id": "O-080",
+  "resume": "L'attaque rappelle d'où vient le mot « preuve » : d'un physicien, pas des croyants. La défense revient à l'article lui-même, qui prouve moins que la phrase célèbre.",
+  "argument": "L'argument du kalam dit : tout ce qui commence a une cause, l'univers a commencé, donc il a une cause. Or le Big Bang décrit un état très chaud et très dense il y a 13,8 milliards d'années, pas forcément le début de tout. Le théorème souvent cité comme preuve, celui de Borde, Guth et Vilenkin (2003), montre que l'expansion a une limite dans le passé ; ses auteurs citent plusieurs possibilités au-delà de cette limite. Pour trancher, il faudrait une théorie qui unisse gravitation et physique quantique, et aucune n'est encore confirmée. La science n'a donc pas prouvé que l'univers a commencé.",
+  "neuf": "L'article de Borde, Guth et Vilenkin (2003) demande lui-même ce qu'il y a au-delà de la limite, et cite un début comme une possibilité parmi plusieurs. En face : la phrase de Vilenkin en 2006, « la preuve étant maintenant en place », et Kinney et Stein (2022).",
+  "reponse": "Les croyants n'ont pas inventé le mot « preuve ». En 2006, le physicien Alexander Vilenkin, coauteur du théorème le plus cité, écrivait : « la preuve étant maintenant en place », les cosmologistes ne peuvent plus se cacher derrière un univers éternel dans le passé. Le philosophe William Craig s'appuie sur cette phrase. De plus, les modèles avec un « avant » ne se valent pas : en 2022, Kinney et Stein ont montré que des univers à rebonds qui évacuent leur désordre en grandissant ne peuvent pas être éternels dans le passé. Craig ajoute : s'il n'y a rien au-delà de la limite, c'est le début ; s'il y a un état quantique, ce serait lui le début. Attendre une théorie finale pour dire quoi que ce soit serait trop demander : la science donne ici un indice sérieux en faveur d'un commencement.",
+  "replique": "Un indice sérieux, oui ; une preuve, non, et c'est le mot « prouvé » que l'argument vise. Le théorème impose une frontière au passé de l'univers en expansion. Craig dit que, s'il y a un état quantique au-delà, ce serait lui le début. Mais cette branche est affirmée, pas démontrée : le théorème ne dit pas si cet état a lui-même commencé. L'article de 2003 pose d'ailleurs la question (« que peut-il y avoir au-delà de cette frontière ? ») et cite un début comme une possibilité parmi plusieurs. Il est vrai que Vilenkin a parlé ailleurs de « preuve ». L'article, lui, prouve seulement que l'expansion ne suffit pas à décrire tout le passé. Le début est une hypothèse sérieuse, pas un résultat établi.",
+  "attaque": "Pas d'erreur décisive, mais l'argument cite les modèles à cycles ou sans début sans dire que plusieurs ont été montrés incomplets dans le passé. (aucune erreur décisive trouvée, force : moyenne)",
+  "defense": "Des défenseurs du kalam, dont William Craig, présentent le théorème de Borde, Guth et Vilenkin comme une preuve que l'univers a commencé. Or les auteurs du théorème écrivent que la phase d'expansion a une frontière dans le passé, puis demandent ce qu'il peut y avoir au-delà et citent plusieurs possibilités. La science n'a donc pas prouvé un commencement absolu.",
+  "limite": "L'argument ne montre pas que l'univers est éternel. Un article de 2023 juge même que les modèles d'inflation sans début sont le plus souvent physiquement singuliers. Le kalam peut aussi s'appuyer sur la philosophie, ou parler seulement de probabilité.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Craig cite Vilenkin (2006) : la preuve est en place et les cosmologistes doivent affronter un commencement.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Craig cite Vilenkin (Many Worlds in One, 2006, p. 176) : la preuve étant en place, les cosmologistes ne peuvent plus se cacher derrière un passé éternel ; ils doivent affronter le problème d'un commencement cosmique.",
+    "url": "https://www.reasonablefaith.org/writings/question-answer/contemporary-cosmology-and-the-beginning-of-the-universe"
+   },
+   {
+    "fait": "Kinney et Stein montrent que tout univers à rebonds qui dissipe son entropie par croissance du facteur d'échelle est incomplet dans le passé.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Kinney et Stein montrent que tout univers à rebonds qui dissipe l'entropie par la croissance du facteur d'échelle est nécessairement incomplet dans le passé, donc pas vraiment cyclique.",
+    "url": "https://arxiv.org/abs/2110.15380"
+   },
+   {
+    "fait": "Les auteurs du théorème écrivent que plusieurs possibilités ont été discutées au-delà de la frontière, dont un début de l'univers par nucléation quantique.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Borde, Guth et Vilenkin écrivent que plusieurs possibilités ont été discutées au-delà de la frontière, dont celle qu'elle soit le début de l'univers par un événement de nucléation quantique ; une physique nouvelle est en tout cas nécessaire.",
+    "url": "https://arxiv.org/pdf/gr-qc/0110012"
+   },
+   {
+    "fait": "Craig soutient que l'univers a commencé dans les deux cas, et cite Vilenkin parlant d'une preuve désormais établie.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Craig soutient que, frontière absolue ou région quantique au-delà, l'univers a commencé, et cite Vilenkin sur la preuve « en place ».",
+    "url": "https://www.reasonablefaith.org/writings/question-answer/contemporary-cosmology-and-the-beginning-of-the-universe"
+   }
+  ],
+  "sources": [
+   "S-3266",
+   "S-2371",
+   "S-3267"
+  ]
+ },
+ {
+  "id": "O-095",
+  "resume": "L'argument ne repose plus sur un tribunal, mais sur l'absence de théorie, reconnue par un partisan. Monton a raison contre les critères de Dover ; il ne fait pas du dessein intelligent une théorie rivale.",
+  "argument": "Le dessein intelligent affirme que certains systèmes vivants sont « irréductiblement complexes » : ils cesseraient de marcher si l'on retirait une pièce, donc ils n'auraient pas pu se former par étapes. Or une pièce peut avoir servi d'abord à autre chose, puis avoir été réutilisée. Surtout, une difficulté de l'évolution ne serait pas encore une théorie du dessein. En 2004, Paul Nelson, un de ses défenseurs, reconnaissait que son camp n'avait « pas de théorie générale » du dessein en biologie. En 2005, au procès de Dover, un juge fédéral américain a relevé aussi l'absence de recherches et de publications relues par des pairs. Le dessein intelligent n'est donc pas une science.",
+  "neuf": "L'aveu de Paul Nelson, partisan du dessein intelligent (2004) : pas encore de « théorie générale ». Et la meilleure critique publiée, celle d'un athée, Bradley Monton (2009), contre les critères du procès de Dover.",
+  "reponse": "La critique la plus gênante vient d'un athée. Le philosophe Bradley Monton juge défectueux les critères employés au procès de Dover pour dire ce qui est une science. Selon lui, on ne réfute pas le dessein intelligent en le déclarant non scientifique, mais en montrant que les preuves manquent. L'argument mêle justement les deux. La réutilisation d'une pièce montre que le raisonnement sur la complexité ne prouve pas l'impossibilité annoncée ; elle ne le met pas hors de la science. Une idée peut être examinée et perdre. Un tribunal ne décide pas non plus de ce qui est une science, et l'aveu d'un partisan en 2004 ne vaut pas pour toujours. Dire « ce n'est pas une science » permet de ne pas discuter ; il vaut mieux discuter.",
+  "replique": "La meilleure réponse vient d'un athée, Bradley Monton (2009), à la suite de Larry Laudan : aucun critère net ne sépare science et non-science, et une idée réfutée n'est pas pour autant hors de la science. Il a raison contre une partie du jugement de Dover. Mais la cible est ici plus précise : une théorie rivale de l'évolution. Pour cela, il faut d'abord une théorie. Or Paul Nelson, partisan du dessein intelligent, a reconnu en 2004 que son camp n'en avait pas encore : « un sac d'intuitions fortes et une poignée de notions », dont la complexité irréductible, mais aucune théorie générale. Ce constat ne dépend ni d'un tribunal ni d'une définition de la science.",
+  "attaque": "Montrer qu'une thèse est fausse ou sans appui ne montre pas qu'elle n'est « pas une science » ; le titre dépend d'un critère de la science que des philosophes non partisans du dessein rejettent. (type : logique, force : moyenne)",
+  "defense": "Une théorie scientifique rivale doit dire quelque chose de positif et de vérifiable. Le dessein intelligent affirme surtout que l'évolution ne peut pas produire certains systèmes, ce que la réutilisation de pièces suffit à mettre en doute. Un de ses propres défenseurs, Paul Nelson, a reconnu qu'il n'avait pas de théorie générale. Il n'est donc pas une théorie scientifique rivale de l'évolution.",
+  "limite": "Une version testable reste possible un jour. Si « pas une science » veut dire « hors de toute science par définition », Monton et Laudan ont raison. La citation de Nelson date de 2004 et a été lue dans une source secondaire. L'argument ne touche pas l'existence de Dieu.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Monton soutient que les critères du juge Jones sont défectueux et que la bonne réfutation passe par l'absence de preuves empiriques.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Le résumé de Monton soutient que les critères du juge Jones sont défectueux (surtout le naturalisme méthodologique) et qu'on réfute le dessein intelligent en montrant que les preuves empiriques manquent.",
+    "url": "https://dangerousidea.blogspot.com/2006/03/paper-on-judge-jones-and.html?m=0"
+   },
+   {
+    "fait": "Paul Nelson, partisan du dessein intelligent, dit que son camp n'a pas encore de théorie générale du dessein biologique.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Paul Nelson (Touchstone, 2004, cité par Wikipédia) : le camp du dessein intelligent a des intuitions et quelques notions, « mais pas encore de théorie générale du dessein biologique ».",
+    "url": "https://en.wikipedia.org/wiki/Paul_Nelson_(creationist)"
+   },
+   {
+    "fait": "Monton juge la décision de Dover défectueuse dans la mesure où elle repose sur un critère net séparant science et non-science.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Sarkar rapporte que Monton juge la décision de Dover défectueuse dans la mesure où elle reposait sur un critère net de démarcation entre science et non-science.",
+    "url": "https://ndpr.nd.edu/reviews/seeking-god-in-science-an-atheist-defends-intelligent-design/"
+   }
+  ],
+  "sources": [
+   "S-3268",
+   "S-3269",
+   "S-3270"
+  ]
+ }
+]

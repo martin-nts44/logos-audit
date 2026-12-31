@@ -72,7 +72,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-077, version 2 (lot R-10)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque note qu'une liste de succès ne donne pas un taux de succès. La défense répond que l'ignorance ne serait pas une preuve, même si elle durait toujours.
 - **Réponse, version 2 :** L'argument raconte une série sans exception : « à chaque fois » et « toujours ». Mais il ne cite que des énigmes déjà résolues. Une liste faite uniquement de succès ne peut pas montrer un taux de succès : il faudrait aussi compter les questions restées ouvertes. L'histoire invoquée appuie donc moins qu'elle ne le semble l'idée que tous les trous se fermeront. Il faut aussi distinguer deux façons de raisonner. Dire « on ne sait pas, donc c'est Dieu » est mauvais. Dire « ce fait précis s'explique mieux par Dieu que par ses rivaux » est une comparaison, à juger sur ses raisons. La conclusion prudente reste juste, mais elle n'atteint que la première façon.
@@ -83,6 +83,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Passer de « la science n'explique pas ceci » à « c'est Dieu » reste une faute, même si certains trous ne se ferment jamais. La réponse reconnaît ce point et ne défend qu'un autre raisonnement, fondé sur des raisons positives.
 - **Motif de Codex :** Même une énigme qui resterait sans solution ne donnerait à elle seule aucune raison de choisir Dieu parmi les causes possibles. La conclusion ne dépend donc pas du nombre de succès passés de la science.
 - **Sources ajoutées :** S-238
+
+### O-077, version 3 (lot R-16)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** « À chaque fois » et « toujours » disparaissent au profit d'un cas vérifiable. Larmer montre qu'une absence peut être un indice ; il manque encore le passage de « cause inconnue » à « Dieu ».
+- **Élément neuf :** Un cas historique précis, Newton (Optique, question 31), pour qui le système des planètes aurait un jour besoin d'une remise en ordre ; et la défense publiée du raisonnement par les lacunes, celle de Robert Larmer (2002).
+- **Argument corrigé :** On a longtemps vu l'action directe de Dieu dans la foudre, les maladies ou la forme des espèces. Newton pensait même que le système des planètes aurait un jour besoin d'une remise en ordre par Dieu. Dans ces cas, on a trouvé ensuite des causes naturelles. Cela ne prouve pas que tous les mystères seront résolus, mais cela invite à la prudence. Et même un mystère qui durerait toujours ne dirait pas quelle est sa cause. Il est donc imprudent de dire : « la science n'explique pas ceci, donc c'est Dieu ». L'ignorance d'aujourd'hui n'est pas une preuve.
+- **Réponse, version 3 :** Le philosophe chrétien Robert Larmer a défendu en 2002 les raisonnements dits « du Dieu bouche-trou ». Selon lui, presque personne ne dit seulement « on ne sait pas, donc c'est Dieu ». On dit plutôt : si une cause naturelle existait, on l'aurait trouvée ; or on a bien cherché et rien ne vient. Ne pas voir de grand chien dans la salle de bains est une bonne raison de penser qu'il n'y en a pas. La remarque est juste : une absence peut être un indice. Et le passé ne garantit pas l'avenir : que la foudre ait été expliquée ne prouve pas que tout le sera. Dire « on finira par trouver » est aussi une confiance, pas un résultat. L'argument vise donc un raisonnement paresseux, plus que les raisonnements de ses adversaires sérieux.
+- **Réplique, version 3 :** Le philosophe chrétien Robert Larmer (2002) conclut que le raisonnement du « Dieu des trous » n'a en général rien de fautif. Dans sa meilleure version, cette défense dit : nous n'ignorons pas tout, nous savons ce que les causes naturelles peuvent faire, et ceci les dépasse. C'est mieux qu'un simple aveu d'ignorance. Mais il reste deux pas à faire : montrer qu'aucune cause naturelle, même inconnue, ne convient, puis donner une raison de choisir Dieu. Newton connaissait mieux que personne les lois de son temps, et il a cru que les planètes finiraient par avoir besoin d'une remise en ordre. Si l'on donne ces deux raisons, on ne raisonne plus à partir d'un trou, et l'argument ne s'y oppose pas.
+- **Attaque tentée :** « L'ignorance d'aujourd'hui n'est pas une preuve » est trop général : une recherche assez complète qui ne trouve rien peut être un indice. Mais cet indice ne désigne pas Dieu à lui seul. (type : logique, force : moyenne)
+- **Défense tentée :** « La science n'explique pas ceci, donc c'est Dieu » est un mauvais raisonnement, même quand il vient d'un génie. Newton pensait que Dieu devrait corriger le système des planètes ; ses successeurs ont expliqué par la gravitation des écarts qui semblaient le menacer. Ignorer une cause ne dit pas laquelle est la bonne. Il faut une raison positive de penser à Dieu.
+- **Faits contrôlés :** Selon l'article cité par le blog, Larmer juge le vrai sophisme de l'ignorance rare : quand il y a de bonnes raisons de penser que, si P était vraie, on aurait trouvé des indices, leur absence est une bonne raison, par modus tollens, de conclure que P est fausse. [exact] ; Newton écrit que de petites irrégularités, dues à l'action mutuelle des comètes et des planètes, tendront à grandir jusqu'à ce que le système ait besoin d'une remise en ordre. [exact]
+- **Sources ajoutées :** S-3264, S-3265
 
 ## O-078 La physique fait naître l'univers de rien, sans créateur
 
@@ -150,7 +164,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-080, version 2 (lot R-07)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Tentative sans succès contre le mot « prouvé ». Vilenkin, cité en entier, dit « probablement », et la question reste ouverte en 2022.
 - **Réponse, version 2 :** L'argument a raison sur le mot « prouvé », mais il ne faut pas lui en faire dire plus. Citer des modèles sans début n'est pas montrer qu'ils fonctionnent. Le théorème de Borde, Guth et Vilenkin indique qu'un univers en expansion assez rapide ne peut pas être prolongé sans fin vers le passé, sans dépendre d'une condition sur l'énergie. Vilenkin en tire que l'univers a « probablement » commencé et juge qu'aucun modèle éternel viable n'est connu. D'autres physiciens contestent la portée du théorème. La science penche peut-être, elle ne tranche pas. Enfin, le kalam a aussi des arguments philosophiques contre un passé infini : cette objection ne les réfute pas. Elle retire au croyant une preuve scientifique, pas toute raison de penser à un début.
@@ -161,6 +175,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** L'argument vise seulement le mot « prouvé », et la réponse le lui accorde. Le théorème cité et le « probablement » de Vilenkin soutiennent un début sans l'établir, faute de théorie confirmée de la gravitation quantique.
 - **Motif de Codex :** Le théorème cité limite la prolongation vers le passé sous certaines conditions. Pour en tirer un début absolu, il faudrait encore exclure toute phase antérieure où ces conditions cesseraient de valoir.
 - **Sources ajoutées :** S-239
+
+### O-080, version 3 (lot R-16)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'attaque rappelle d'où vient le mot « preuve » : d'un physicien, pas des croyants. La défense revient à l'article lui-même, qui prouve moins que la phrase célèbre.
+- **Élément neuf :** L'article de Borde, Guth et Vilenkin (2003) demande lui-même ce qu'il y a au-delà de la limite, et cite un début comme une possibilité parmi plusieurs. En face : la phrase de Vilenkin en 2006, « la preuve étant maintenant en place », et Kinney et Stein (2022).
+- **Argument corrigé :** L'argument du kalam dit : tout ce qui commence a une cause, l'univers a commencé, donc il a une cause. Or le Big Bang décrit un état très chaud et très dense il y a 13,8 milliards d'années, pas forcément le début de tout. Le théorème souvent cité comme preuve, celui de Borde, Guth et Vilenkin (2003), montre que l'expansion a une limite dans le passé ; ses auteurs citent plusieurs possibilités au-delà de cette limite. Pour trancher, il faudrait une théorie qui unisse gravitation et physique quantique, et aucune n'est encore confirmée. La science n'a donc pas prouvé que l'univers a commencé.
+- **Réponse, version 3 :** Les croyants n'ont pas inventé le mot « preuve ». En 2006, le physicien Alexander Vilenkin, coauteur du théorème le plus cité, écrivait : « la preuve étant maintenant en place », les cosmologistes ne peuvent plus se cacher derrière un univers éternel dans le passé. Le philosophe William Craig s'appuie sur cette phrase. De plus, les modèles avec un « avant » ne se valent pas : en 2022, Kinney et Stein ont montré que des univers à rebonds qui évacuent leur désordre en grandissant ne peuvent pas être éternels dans le passé. Craig ajoute : s'il n'y a rien au-delà de la limite, c'est le début ; s'il y a un état quantique, ce serait lui le début. Attendre une théorie finale pour dire quoi que ce soit serait trop demander : la science donne ici un indice sérieux en faveur d'un commencement.
+- **Réplique, version 3 :** Un indice sérieux, oui ; une preuve, non, et c'est le mot « prouvé » que l'argument vise. Le théorème impose une frontière au passé de l'univers en expansion. Craig dit que, s'il y a un état quantique au-delà, ce serait lui le début. Mais cette branche est affirmée, pas démontrée : le théorème ne dit pas si cet état a lui-même commencé. L'article de 2003 pose d'ailleurs la question (« que peut-il y avoir au-delà de cette frontière ? ») et cite un début comme une possibilité parmi plusieurs. Il est vrai que Vilenkin a parlé ailleurs de « preuve ». L'article, lui, prouve seulement que l'expansion ne suffit pas à décrire tout le passé. Le début est une hypothèse sérieuse, pas un résultat établi.
+- **Attaque tentée :** Pas d'erreur décisive, mais l'argument cite les modèles à cycles ou sans début sans dire que plusieurs ont été montrés incomplets dans le passé. (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** Des défenseurs du kalam, dont William Craig, présentent le théorème de Borde, Guth et Vilenkin comme une preuve que l'univers a commencé. Or les auteurs du théorème écrivent que la phase d'expansion a une frontière dans le passé, puis demandent ce qu'il peut y avoir au-delà et citent plusieurs possibilités. La science n'a donc pas prouvé un commencement absolu.
+- **Faits contrôlés :** Craig cite Vilenkin (Many Worlds in One, 2006, p. 176) : la preuve étant en place, les cosmologistes ne peuvent plus se cacher derrière un passé éternel ; ils doivent affronter le problème d'un commencement cosmique. [exact] ; Kinney et Stein montrent que tout univers à rebonds qui dissipe l'entropie par la croissance du facteur d'échelle est nécessairement incomplet dans le passé, donc pas vraiment cyclique. [exact] ; Borde, Guth et Vilenkin écrivent que plusieurs possibilités ont été discutées au-delà de la frontière, dont celle qu'elle soit le début de l'univers par un événement de nucléation quantique ; une physique nouvelle est en tout cas nécessaire. [exact] ; Craig soutient que, frontière absolue ou région quantique au-delà, l'univers a commencé, et cite Vilenkin sur la preuve « en place ». [exact]
+- **Sources ajoutées :** S-3266, S-2371, S-3267
 
 ## O-081 L'énergie totale de l'univers est nulle, il n'a rien coûté
 
@@ -545,7 +573,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-095, version 2 (lot R-08)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque sépare « réfuté » et « pas scientifique », et écarte le procès de Dover comme preuve. La défense garde deux points : l'impossibilité affirmée par Behe n'est pas montrée, et il manque une prédiction positive.
 - **Réponse, version 2 :** L'argument mélange deux questions. Montrer qu'une pièce a pu servir à autre chose répond au raisonnement de Behe : c'est dire qu'il est faux ou insuffisant. Cela ne montre pas qu'il n'est pas scientifique, car une hypothèse que l'on peut réfuter est justement ouverte à l'examen. Le juge de Dover a tranché une affaire d'enseignement public ; il précise que ces arguments « peuvent être vrais » et ne prend pas position là-dessus. Son avis n'est donc pas une preuve scientifique. Il reste le meilleur motif : l'absence d'un programme de recherche avec ses propres prédictions. C'est lui, et non le procès, qui porte la conclusion.
@@ -556,6 +584,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Le procès de Dover ne prouve rien en science, mais la réutilisation de pièces lève l'impossibilité affirmée et l'absence de programme de recherche suffit contre le statut de théorie rivale. La réponse reconnaît que ce dernier motif porte la conclusion.
 - **Motif de Codex :** Le retrait d’une pièce teste le fonctionnement actuel du système et laisse ouverte son histoire. Même une étape évolutive inexpliquée ne fournirait aucune prédiction propre au dessein qui permettrait de le départager de l’évolution.
 - **Sources ajoutées :** S-252
+
+### O-095, version 3 (lot R-16)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'argument ne repose plus sur un tribunal, mais sur l'absence de théorie, reconnue par un partisan. Monton a raison contre les critères de Dover ; il ne fait pas du dessein intelligent une théorie rivale.
+- **Élément neuf :** L'aveu de Paul Nelson, partisan du dessein intelligent (2004) : pas encore de « théorie générale ». Et la meilleure critique publiée, celle d'un athée, Bradley Monton (2009), contre les critères du procès de Dover.
+- **Argument corrigé :** Le dessein intelligent affirme que certains systèmes vivants sont « irréductiblement complexes » : ils cesseraient de marcher si l'on retirait une pièce, donc ils n'auraient pas pu se former par étapes. Or une pièce peut avoir servi d'abord à autre chose, puis avoir été réutilisée. Surtout, une difficulté de l'évolution ne serait pas encore une théorie du dessein. En 2004, Paul Nelson, un de ses défenseurs, reconnaissait que son camp n'avait « pas de théorie générale » du dessein en biologie. En 2005, au procès de Dover, un juge fédéral américain a relevé aussi l'absence de recherches et de publications relues par des pairs. Le dessein intelligent n'est donc pas une science.
+- **Réponse, version 3 :** La critique la plus gênante vient d'un athée. Le philosophe Bradley Monton juge défectueux les critères employés au procès de Dover pour dire ce qui est une science. Selon lui, on ne réfute pas le dessein intelligent en le déclarant non scientifique, mais en montrant que les preuves manquent. L'argument mêle justement les deux. La réutilisation d'une pièce montre que le raisonnement sur la complexité ne prouve pas l'impossibilité annoncée ; elle ne le met pas hors de la science. Une idée peut être examinée et perdre. Un tribunal ne décide pas non plus de ce qui est une science, et l'aveu d'un partisan en 2004 ne vaut pas pour toujours. Dire « ce n'est pas une science » permet de ne pas discuter ; il vaut mieux discuter.
+- **Réplique, version 3 :** La meilleure réponse vient d'un athée, Bradley Monton (2009), à la suite de Larry Laudan : aucun critère net ne sépare science et non-science, et une idée réfutée n'est pas pour autant hors de la science. Il a raison contre une partie du jugement de Dover. Mais la cible est ici plus précise : une théorie rivale de l'évolution. Pour cela, il faut d'abord une théorie. Or Paul Nelson, partisan du dessein intelligent, a reconnu en 2004 que son camp n'en avait pas encore : « un sac d'intuitions fortes et une poignée de notions », dont la complexité irréductible, mais aucune théorie générale. Ce constat ne dépend ni d'un tribunal ni d'une définition de la science.
+- **Attaque tentée :** Montrer qu'une thèse est fausse ou sans appui ne montre pas qu'elle n'est « pas une science » ; le titre dépend d'un critère de la science que des philosophes non partisans du dessein rejettent. (type : logique, force : moyenne)
+- **Défense tentée :** Une théorie scientifique rivale doit dire quelque chose de positif et de vérifiable. Le dessein intelligent affirme surtout que l'évolution ne peut pas produire certains systèmes, ce que la réutilisation de pièces suffit à mettre en doute. Un de ses propres défenseurs, Paul Nelson, a reconnu qu'il n'avait pas de théorie générale. Il n'est donc pas une théorie scientifique rivale de l'évolution.
+- **Faits contrôlés :** Le résumé de Monton soutient que les critères du juge Jones sont défectueux (surtout le naturalisme méthodologique) et qu'on réfute le dessein intelligent en montrant que les preuves empiriques manquent. [exact] ; Paul Nelson (Touchstone, 2004, cité par Wikipédia) : le camp du dessein intelligent a des intuitions et quelques notions, « mais pas encore de théorie générale du dessein biologique ». [exact] ; Sarkar rapporte que Monton juge la décision de Dover défectueuse dans la mesure où elle reposait sur un critère net de démarcation entre science et non-science. [exact]
+- **Sources ajoutées :** S-3268, S-3269, S-3270
 
 ## O-096 Genèse 1 contredit la cosmologie
 

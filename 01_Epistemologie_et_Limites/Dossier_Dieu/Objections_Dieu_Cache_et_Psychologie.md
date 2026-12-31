@@ -136,7 +136,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-028, version 2 (lot R-11)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque montre que Thomas d'Aquin n'exigeait pas une foi explicite avant la venue de Jésus : le chiffre de 55 milliards vise à côté. La défense garde les peuples nés plus tard et jamais atteints.
 - **Réponse, version 2 :** Le grand chiffre de l'argument ne touche pas la version classique de la doctrine. Thomas d'Aquin demande une foi explicite au Christ, mais après sa venue. Pour ceux qui vivaient avant, il admet une foi implicite. Il la juge possible même pour des païens sans révélation, s'ils croyaient que Dieu délivrerait les hommes à sa manière. Compter 55 milliards de personnes nées avant l'an 1 comme exclues par cette doctrine est donc une erreur de cible. Il faut retirer ce chiffre, ou nommer une version qui exige vraiment de connaître Jésus avant sa naissance. L'objection reste forte pour les peuples nés plus tard et jamais atteints par le message : c'est là qu'elle doit se placer.
@@ -147,6 +147,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Contre une règle stricte jointe à la volonté de sauver tous les hommes, les peuples jamais atteints par le message suffisent. La foi implicite change la règle, et l'hypothèse de Craig évite la contradiction sans rendre cette répartition crédible.
 - **Motif de Codex :** Même après la venue de Jésus, des peuples entiers ont vécu sans pouvoir entendre son message. Admettre pour eux une foi implicite abandonne la règle visée, et rien ici ne montre qu’ils auraient tous refusé de croire.
 - **Sources ajoutées :** S-3146, S-187, S-188
+
+### O-028, version 3 (lot R-16)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** Une réponse classique touche la cible exacte : personne ne serait privé de la foi sans faute. Elle lève la contradiction, au prix de révélations dont on n'a aucune trace. L'argument est recentré sur les peuples nés après Jésus.
+- **Élément neuf :** Deux textes : Thomas d'Aquin (De veritate, 14, 11), qui garde la foi explicite et dit que Dieu la fera connaître à qui cherche le bien ; et le concile de Florence (1442), qui montre que la doctrine stricte a bien été enseignée.
+- **Argument corrigé :** En 1442, le concile de Florence enseigne que les païens iront au feu éternel s'ils ne sont pas réunis à l'Église avant la mort. Or, à la veille de 1492, l'Amérique comptait environ 60 millions d'habitants, selon une estimation, et ses peuples avaient vécu près de quinze siècles sans pouvoir entendre parler de Jésus. D'autres, en Océanie et ailleurs, étaient dans le même cas. S'il faut croire en Jésus avant de mourir pour être sauvé, une grande part de l'humanité est exclue sans y être pour rien. Un Dieu juste qui veut le salut de tous ne ferait pas cela.
+- **Réponse, version 3 :** Thomas d'Aquin a traité ce cas sans abandonner la règle stricte. Il imagine un homme élevé dans la forêt, parmi les bêtes. Si cet homme cherche le bien et évite le mal, dit-il, Dieu lui révélera intérieurement ce qu'il faut croire, ou lui enverra un prédicateur, comme Pierre fut envoyé à Corneille. La foi explicite reste donc exigée, et personne n'en est privé sans faute de sa part. De nos jours, le philosophe William Craig propose une idée proche : Dieu aurait envoyé l'Évangile à toute personne prête à y répondre. L'argument suppose le contraire quand il dit que ces gens sont exclus « sans y être pour rien ». Ces réponses lèvent la contradiction. Un Dieu juste et une règle stricte peuvent tenir ensemble.
+- **Réplique, version 3 :** La contradiction est levée, c'est vrai, mais regardons à quel prix. Appliquons ces réponses à l'Amérique d'avant 1492, environ 60 millions d'habitants à la veille du contact. Pendant près de quinze siècles, il faudrait ou bien que Dieu ait révélé Jésus à des gens sans qu'aucune trace n'en reste, ou bien que presque personne, sur tout un continent, n'ait cherché le bien. Puis il faudrait que beaucoup y deviennent prêts à croire au moment où arrivent les missionnaires. Thomas ne donne aucun exemple de tels peuples. Rien n'appuie ces idées, sinon le besoin de sauver la règle. Vatican II, lui, admet le salut de ceux qui ignorent l'Évangile sans faute : c'est plus généreux, mais ce n'est plus la doctrine visée.
+- **Attaque tentée :** L'argument passe de « jamais atteint par un missionnaire » à « privé de toute possibilité de croire » ; Thomas d'Aquin garde la foi explicite obligatoire et nie ce passage. (type : logique, force : forte)
+- **Défense tentée :** La doctrine stricte a réellement été enseignée : en 1442, le concile de Florence exclut du salut les païens non rejoints à l'Église avant la mort. Or, avant 1492, l'Amérique comptait des dizaines de millions d'habitants qui ne pouvaient rien savoir de Jésus. Les exclure pour une foi impossible à avoir ne s'accorde pas avec un Dieu juste qui veut le salut de tous.
+- **Faits contrôlés :** Thomas tient que chacun doit croire explicitement quelque chose et que, si un homme élevé dans les bois ou parmi les bêtes suit la raison naturelle en recherchant le bien et fuyant le mal, Dieu lui révélera par inspiration intérieure ce qu'il faut croire ou lui enverra un prédicateur, comme Pierre à Corneille. [exact] ; Au temps de la grâce, tous, grands et petits, sont tenus à la foi explicite en la Trinité et au Rédempteur ; les simples ne sont pas tenus à tous les détails, seulement aux articles généraux. [exact] ; La bulle tient que nul hors de l'Église catholique, païens, juifs, hérétiques et schismatiques, ne peut avoir part à la vie éternelle, à moins de lui être agrégé avant la fin de sa vie. [exact] ; Koch et al. estiment la population des Amériques avant 1492 à 60,5 millions (intervalle interquartile 44,8-78,2), d'après 119 estimations régionales publiées. [exact]
+- **Sources ajoutées :** S-3253, S-3254, S-3255
 
 ## O-029 S’il existait, Dieu pourrait se montrer clairement
 
@@ -354,7 +368,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-037, version 2 (lot R-10)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque note que personne n'a mesuré si la certitude est « la même » partout. La défense répond que, pour choisir entre ces certitudes, il faut une autre preuve.
 - **Réponse, version 2 :** L'argument affirme que la certitude est « la même » partout, mais il ne le montre pas : personne n'a comparé ici la force ou la durée de ces convictions. De plus, un désaccord prouve qu'au moins une partie des gens se trompe, pas que toutes les expériences se valent. Deux témoins qui se contredisent peuvent être l'un fiable, l'autre non. Il reste que, pour celui qui regarde du dehors, la certitude du témoin ne suffit pas à trancher. William James, favorable à la mystique, le disait déjà : ces états font autorité pour celui qui les vit, mais n'obligent pas les autres à les accepter sans examen. La critique corrige donc le ton de l'argument, pas sa conclusion.
@@ -365,6 +379,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Des certitudes intimes attachées à des doctrines incompatibles ne peuvent pas, à elles seules, désigner la vraie religion. La réponse admet cette conclusion et ne corrige que l'expression « la même certitude ».
 - **Motif de Codex :** Des témoins convaincus soutiennent des doctrines incompatibles. Même sans mesurer leur degré de certitude, il faudrait un critère indépendant pour savoir lequel croire.
 - **Sources ajoutées :** S-350
+
+### O-037, version 3 (lot R-16)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** La réponse la plus travaillée (Alston, Plantinga) défend le droit de garder sa foi, pas la valeur de preuve de l'expérience. L'argument ne dit plus que la certitude est « la même » partout, ce qu'il ne mesurait pas.
+- **Élément neuf :** Un pas de logique : chez William Alston, ce qui trie les vraies expériences chrétiennes des fausses, c'est la doctrine chrétienne elle-même. Ce tri ne peut donc pas départager les religions sans tourner en rond.
+- **Argument corrigé :** Certains font l'expérience d'un Dieu créateur et parfait, d'autres d'une conscience immense et impersonnelle, d'autres encore d'un vide ultime. Des gens se convertissent dans des directions opposées, y compris vers l'incroyance, avec une conviction sincère. Prises au pied de la lettre, ces expériences décrivent des réalités incompatibles. Et chaque religion trie les vraies expériences des fausses avec ses propres textes. Le sentiment intérieur de vérité ne permet donc pas de savoir quelle religion est vraie.
+- **Réponse, version 3 :** La réponse la plus travaillée est celle de William Alston et d'Alvin Plantinga. Celui qui vit dans une tradition peut voir des choses que l'on ne voit pas du dehors, comme le voyageur parvenu au cœur d'une jungle. Que d'autres le contredisent ne l'oblige pas à renoncer. C'est sérieux, et cela interdit de dire que toutes ces expériences se valent. Mais cette réponse défend le droit de continuer à croire. Elle admet que d'autres peuvent avoir, pour l'avis contraire, des raisons comparables. Elle ne fournit donc pas de quoi montrer à un tiers quelle religion est vraie, ce qui est la question posée. Elle change en revanche ce que l'on peut dire au croyant : son expérience n'est pas sans valeur pour lui.
+- **Réplique, version 3 :** La meilleure réponse est celle de William Alston, dans Perceiving God (1991) : un chrétien peut raisonnablement se fier à sa pratique, comme nous nous fions à nos sens, tant qu'elle n'est pas prise en défaut. Admettons-le. Alston explique aussi comment cette pratique trie les vraies expériences des fausses : par les Écritures, les dogmes et l'histoire de la tradition chrétienne. Une autre religion trie avec ses propres textes. Chacune confirme donc les siennes, et ce tri ne peut pas dire laquelle a raison. Alston défend le droit du croyant à garder sa foi ; il ne donne pas de preuve à celui qui cherche entre plusieurs religions. C'est cette preuve que l'argument refuse.
+- **Attaque tentée :** Aucune erreur décisive : Alston et Plantinga défendent le droit du croyant à garder sa foi, pas la valeur de preuve de son expérience pour départager les religions. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Des gens sincères rencontrent intérieurement un Dieu personnel, un absolu impersonnel ou un vide ultime, et se convertissent dans des directions opposées. Pour dire laquelle de ces expériences est vraie, il faut un critère qui ne soit pas l'expérience elle-même. Si ce critère est la doctrine d'une religion, on suppose déjà ce qu'on voulait prouver.
+- **Faits contrôlés :** La SEP résume la stratégie d'Alston et de Plantinga : mes raisons justifient toujours mes croyances, même si vous avez des ressources comparables pour une vue contraire. [exact] ; Pour Alston, la pratique doxastique mystique chrétienne a un système de contrôle : Écritures, dogme chrétien et règles issues de son histoire. [exact] ; L'article juge que ce conflit affaiblit la fiabilité des affirmations mystiques comme source de connaissance : il semble que la plupart des mystiques, et peut-être tous, se trompent dans leurs affirmations ontologiques précises, même s'ils font l'expérience de la même réalité. [imprécis]
+- **Sources ajoutées :** S-350, S-3256
 
 ## O-038 Notre cerveau voit des êtres partout, et Dieu en serait un effet
 
@@ -510,7 +538,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-046, version 2 (lot R-10)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque montre que les deux versets portent une condition : croire sans douter, demander en son nom. La défense prend le cas de Paul, qui croit, prie trois fois et ne reçoit pas ce qu'il demande.
 - **Réponse, version 2 :** Les phrases citées ne disent pas « tout ce que vous demanderez, sans condition ». Marc écrit : « croyez que vous l'avez reçu », juste après avoir exclu le doute. Jean écrit : « en mon nom ». Ces conditions sont dans les versets eux-mêmes ; elles ne sont pas ajoutées après coup. L'argument les remplace par des « croyants sincères », ce qui n'est pas la même chose. L'essai cité mesure une prière organisée et n'est pas un test de ces conditions. On peut trouver la promesse difficile à vérifier, car nul ne sait si la condition est remplie. C'est un vrai reproche, mais c'en est un autre : invérifiable ne veut pas dire faux. « Prise au mot, la promesse est fausse » n'est donc pas démontré.
@@ -521,6 +549,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** La cible est la promesse lue sans condition, et des demandes sincères non exaucées suffisent à la démentir. Rappeler les conditions des versets revient à abandonner cette lecture, pas à la défendre.
 - **Motif de Codex :** La demande répétée de Paul reste insatisfaite, ce qui suffit contre une garantie sans exception. Invoquer les conditions présentes dans les versets revient précisément à écarter la lecture visée.
 - **Sources ajoutées :** S-3131, S-3132, S-3133
+
+### O-046, version 3 (lot R-16)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'essai clinique, qui ne testait pas la promesse, est retiré au profit des textes. Augustin montre que « en mon nom » limite la promesse de Jean ; restent Marc et Jacques, sans cette limite.
+- **Élément neuf :** Jacques 5, 14-15 applique la promesse aux malades avec la foi pour seule condition nommée ; Paul prie trois fois sans être délivré (2 Corinthiens 12) ; Augustin, dans son traité 73 sur Jean, traitait déjà l'objection.
+- **Argument corrigé :** Jésus promet : « Tout ce que vous demanderez en priant, croyez que vous l'avez reçu, et vous le verrez s'accomplir » (Marc 11.24), et « tout ce que vous demanderez en mon nom, je le ferai » (Jean 14.13). La lettre de Jacques l'applique aux malades : « la prière de la foi sauvera le malade » (5.15). Or des croyants prient avec foi pour un enfant malade, et l'enfant meurt. Paul lui-même prie trois fois d'être délivré d'un mal, et ne l'est pas (2 Corinthiens 12.8-9). Prise au mot, comme une garantie, la promesse est fausse.
+- **Réponse, version 3 :** Cette objection est très ancienne : Augustin la pose lui-même. Il remarque que des fidèles demandent sans recevoir, et que Paul a prié trois fois en vain. Il répond par les mots du verset. Jésus ne dit pas « demandez n'importe comment », mais « en mon nom », c'est-à-dire au nom du Sauveur ; ce qui nuit au salut n'est donc pas demandé en son nom. Le même discours de Jésus dit aussi : « si vous demeurez en moi ». La première lettre de Jean précise encore : Dieu écoute ce que l'on demande « selon sa volonté » (5, 14). La phrase de Jean, prise au mot, contient donc une limite, et l'argument ne montre pas qu'elle est fausse. Il ne réfute que la garantie sans condition.
+- **Réplique, version 3 :** C'est bien la garantie sans condition qui est visée, celle que des parents entendent quand on leur lit ces versets. Les limites citées viennent de Jean. Or Marc 11, 24 parle de foi, sans dire « en mon nom ». Et Jacques 5, 15 prend le cas même du malade : « la prière de la foi sauvera le malade, et le Seigneur le relèvera ». La seule condition nommée dans cette phrase est la foi. Si l'on ajoute « quand Dieu le veut », elle devient acceptable, mais elle ne promet plus la guérison au parent qui prie. Si l'on dit que la foi manquait, on accuse ce parent sans preuve. La lecture d'Augustin protège la foi, et elle est ancienne. Elle le fait en renonçant à prendre la promesse au mot.
+- **Attaque tentée :** « Prise au mot, la promesse est fausse » dit trop : les mots de Jean 14 comprennent « en mon nom ». Seule la lecture sans condition est réfutée. (type : cible, force : moyenne)
+- **Défense tentée :** Marc 11,24 et Jean 14,13 promettent « tout ce que vous demanderez ». La lettre de Jacques applique la promesse au cas même des malades : « la prière de la foi sauvera le malade ». Or des croyants prient avec foi et le malade meurt ; Paul lui-même prie trois fois sans être délivré. Prise au mot, comme une garantie, la promesse est fausse.
+- **Faits contrôlés :** Augustin pose l'objection des demandes non exaucées, dont les trois prières de Paul, et répond surtout par « en mon nom » (rien de contraire au salut), en ajoutant que certaines demandes sont différées. [exact] ; Dans le discours d'adieu (Jn 15,7), la promesse revient sous condition : demeurer en lui et que ses paroles demeurent en vous. [exact] ; Jacques écrit que la prière de la foi (euchè tès pisteôs) sauvera (sôsei, aussi « guérira ») le malade et que le Seigneur le relèvera. [exact] ; 1 Jn 5,14 : l'assurance est que, si nous demandons quelque chose selon sa volonté, il nous écoute. [exact]
+- **Sources ajoutées :** S-3257, S-3258, S-3259, S-3260
 
 ## O-047 Pourquoi Dieu ne guérit-il jamais les amputés ?
 
@@ -581,7 +623,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-048, version 2 (lot R-08)
 
-**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque rappelle qu'un cas très improbable, annoncé d'avance, demanderait un examen à part. La défense l'accepte et demande comment le cas a été choisi.
 - **Réponse, version 2 :** L'argument est juste sur les récits triés après coup, mais il a une limite. Son calcul suppose des demandes qui avaient déjà une chance sur dix de se réaliser. Il ne dit rien d'un événement très improbable, annoncé d'avance et bien documenté : là, il faut examiner le cas, pas seulement réclamer le nombre total de prières. L'anecdote antique ne prouve pas non plus que les noyés avaient tous prié ; elle pose une question de méthode. L'objection retire donc au témoignage ordinaire sa valeur de preuve, sans montrer que Dieu ne répond jamais. C'est d'ailleurs tout ce qu'elle affirme, et sur ce point elle résiste.
@@ -592,6 +634,19 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Sans le compte des échecs, des réussites racontées après coup ne se distinguent pas du hasard. L'argument ne conclut que sur la valeur de preuve des témoignages, et la réponse lui accorde ce point.
 - **Motif de Codex :** Sans connaître les demandes restées sans suite, on ne sait pas si les réussites racontées dépassent ce que produirait le hasard. Même pour un cas rare, il importe de savoir parmi combien de récits il a été choisi.
 - **Sources ajoutées :** S-3096
+
+### O-048, version 3 (lot R-16)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** La meilleure réponse ne vient pas des témoignages, mais d'essais. Elle existe, elle est dite, et elle confirme la méthode de l'argument : compter tous les cas et comparer.
+- **Élément neuf :** Un essai de 2026 par tirage au sort (180 patients, prière en présence contre musique) trouve un effet sur la douleur et l'anxiété déclarées ; s'y ajoutent les études du Mozambique (2010) et des Pays-Bas (2023).
+- **Réponse, version 3 :** La meilleure réponse consiste à mesurer au lieu de raconter. En 2010, l'équipe de Candy Gunther Brown a testé, au Mozambique, l'ouïe et la vue de 24 personnes prises à la suite, avant et après une prière faite près d'elles : les résultats s'améliorent nettement. En 2026, un essai par tirage au sort sur 180 patients trouve que cinq minutes de prière en leur présence font baisser la douleur et l'anxiété déclarées davantage que cinq minutes de musique. Ici, on ne garde pas seulement les réussites. Le tri après coup n'explique donc pas tout. On peut aussi dire que des proches qui prient et remercient ne cherchent pas à prouver quelque chose : ils racontent ce qu'ils ont vécu, et l'argument n'a rien à leur reprocher.
+- **Réplique, version 3 :** L'essai de 2026 donne un vrai résultat, et il faut le dire. Mais il confirme la méthode de l'argument, car il compte tous les patients et compare. De plus, la douleur et l'anxiété sont déclarées par des gens qui savaient si l'on priait pour eux : un moment d'attention et d'espoir peut suffire à soulager. Six semaines plus tard, la différence sur la douleur n'est plus nette. L'étude du Mozambique est petite, et son résumé ne signale aucun groupe sans prière. Aux Pays-Bas, des médecins ont examiné 27 récits de guérison choisis parmi 83 : onze remarquables, aucun inexpliqué. Ces travaux montrent que la question peut s'étudier. Ils ne rendent pas aux témoignages triés après coup la valeur de preuve que l'argument leur retire. Remercier reste permis ; en faire une preuve, non.
+- **Attaque tentée :** Aucune erreur décisive : les études qui évitent une partie du tri après coup sont petites ou ne trouvent rien d'inexpliqué. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Un récit de prière exaucée ne devient un indice que si l'on connaît aussi les prières restées sans effet et ce que le hasard aurait donné. Les témoignages, choisis parce qu'ils ont réussi, ne donnent ni l'un ni l'autre. Les croyants qui veulent mesurer la prière le savent : ils comptent tous les cas et prennent un groupe de comparaison. Le témoignage seul ne prouve donc pas que Dieu répond.
+- **Faits contrôlés :** L'étude, prospective et sans groupe témoin mentionné, porte sur 24 sujets consécutifs (14 ouïe, 11 vue) et mesure une amélioration de l'ouïe (P<0,003) et de la vue (P<0,02) après la prière en présence. [exact] ; 27 cas choisis selon des critères parmi 83 signalements : onze guérisons « médicalement remarquables », aucune « médicalement inexpliquée ». [exact] ; Essai randomisé publié (Ann Fam Med 24/3, 2026, p. 192-197), 180 patients, 90 prière et 90 musique : la douleur baisse davantage avec la prière (1 à 2 points) tout de suite et à 2 semaines, mais pas de façon significative à 6 semaines ; l'anxiété baisse davantage (environ 2 points) tout de suite, à 2 et à 6 semaines. Ni patients ni prieurs en aveugle, témoin sans contact humain équivalent : placebo et présence non écartés. Financement par le Global Medical Research Institute, auquel des auteurs sont liés. [imprécis]
+- **Sources ajoutées :** S-3261, S-3262, S-3263
 
 ## O-049 Les plus intelligents et les grands savants ne croient pas
 
