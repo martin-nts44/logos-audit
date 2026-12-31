@@ -71,12 +71,12 @@ J-03 à J-08 et R-12 à R-17 : les deux avis sont rangés. Prochaines feuilles :
 Trois fichiers Lean faits (le maximum) : Caillou, Mal_Possible, Explication_Possible.
 
 ## Prochaine action exacte
-Mis à jour à 04:38.
-1. Huit arguments nouveaux (O-307, O-308, O-331, O-332, P-176, P-200, P-154, P-155) : fichiers `_tmp/a37/A31.json, A35.json, A32.json, A36.json, A28.json`. Un vérificateur Codex écrit `_tmp/a37/controles.json`. Ensuite : `integrer_lot.mjs <fichier> _tmp/a37/controles.json` pour chacun, `revisions.mjs nouvelles J-14`, deux juges, `integrer_nouvelles J-14`, `dossier.mjs fiches`.
-2. Leurs versions simples : `_tmp/simple12.mjs` (à reporter si le vérificateur corrige), relecture par Codex, puis série 10 en 15 langues avec les six fiches de R-23 (déjà simples et rangées).
-3. Tout à la fin des traductions : repasser `langues.mjs ranger <code> ../_tmp/langues/9-<code>` puis `10-<code>`.
-4. Rapport : remplacer `@@SITE@@`, mettre les chiffres à jour (R-23, J-14). Contrôles finaux du site. Mémoire automatique.
-5. Plus aucun argument nouveau ni seconde tentative après ce lot. Quota Claude à 85 % à 04:38 : garder 5 % pour la fin.
+Mis à jour à 04:55.
+1. Arguments : fini. 453 entrées, 423 résolues (R-23, J-14 et R-24 jugés). Codex est à sa limite jusqu’à 8h03 : plus aucun jugement possible cette nuit, donc plus d’argument nouveau.
+2. Traductions, série 10 (14 fiches) : il manque id, tr, ur, la. Deux agents y travaillent. À leur retour : `npm run -s langues`, puis commit de `data/langues`.
+3. Tests du navigateur : relancés sur la page des textes (saut de page corrigé dans `site/src/components/Tableau.astro`). Après le dernier rangement : importer, construire, `node --test`, `tests/outils/tout.sh`.
+4. Rapport : remplacer `@@SITE@@` ; `site/docs/Langues.md` : résultat de la relecture de Codex (échantillon de 24 fiches en six langues, relecture complète arrêtée par la limite).
+5. Mémoire automatique, puis fin de nuit : 5h45 autres sessions, 6h15 dernier commit, 6h20 désactiver la reprise.
 6. Syriaque : pas fait, trop cher pour ce quota. À dire dans le rapport.
 
 ## À traduire à la fin (interface du site)
