@@ -1,0 +1,66 @@
+{
+ "K2301": {
+  "id": "P-183",
+  "temoin": false
+ },
+ "K2302": {
+  "id": "O-111",
+  "temoin": true
+ },
+ "K2303": {
+  "id": "P-039",
+  "temoin": true
+ },
+ "K2304": {
+  "id": "O-108",
+  "temoin": true
+ },
+ "K2305": {
+  "id": "O-059",
+  "temoin": true
+ },
+ "K2306": {
+  "id": "O-218",
+  "temoin": false
+ },
+ "K2307": {
+  "id": "P-034",
+  "temoin": true
+ },
+ "K2308": {
+  "id": "O-223",
+  "temoin": false
+ },
+ "K2309": {
+  "id": "P-112",
+  "temoin": false
+ },
+ "K2310": {
+  "id": "O-327",
+  "temoin": false
+ },
+ "K2311": {
+  "id": "O-050",
+  "temoin": true
+ },
+ "K2312": {
+  "id": "O-282",
+  "temoin": false
+ },
+ "K2313": {
+  "id": "O-040",
+  "temoin": true
+ },
+ "K2314": {
+  "id": "O-139",
+  "temoin": true
+ },
+ "K2315": {
+  "id": "O-157",
+  "temoin": true
+ },
+ "K2316": {
+  "id": "O-136",
+  "temoin": true
+ }
+}

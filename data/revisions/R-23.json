@@ -1,0 +1,219 @@
+[
+ {
+  "id": "O-218",
+  "resume": "La réponse traite maintenant les deux raisons d’Élisabeth, le contact et l’étendue. L’objection montre un coût pour l’âme séparée, pas une impossibilité.",
+  "neuf": "La seconde raison d’Élisabeth, l’étendue, enfin traitée pour elle-même, et la réponse par un pouvoir propre à chaque âme (John Foster, Peter Unger), avec sa difficulté.",
+  "reponse": "Élisabeth donne deux raisons : pour mouvoir un corps, il faut un contact ou une étendue. La première est dépassée, car notre physique connaît des actions sans choc. La seconde est plus forte : un aimant agit sans toucher, mais il agit depuis un lieu, et une âme sans étendue n’en a pas. Pourtant l’objection doit montrer une impossibilité, pas une étrangeté. Que toute cause soit quelque part est vrai des causes physiques. Pour l’âme, c’est justement ce qui est en débat. Reste à dire pourquoi mon âme agit sur mon corps et pas sur un autre. John Foster et Peter Unger proposent une réponse : une âme aurait le pouvoir d’agir sur un seul corps, le sien. Enfin, beaucoup de croyants, avec Thomas d’Aquin, ne voient pas l’âme comme un pilote dans une machine.",
+  "replique": "On peut accorder que le contact n’est pas nécessaire, et que l’impossibilité n’est pas démontrée. Mais le pouvoir propre a un prix. Les pouvoirs que nous connaissons visent un genre de choses, pas un individu. Une clé ouvre cette serrure parce qu’elle ouvre toute serrure de la même forme. Une clé qui ouvrirait celle-ci, mais pas sa copie parfaite, serait très étrange. L’encyclopédie de philosophie de Stanford note qu’il n’est pas du tout évident qu’un tel pouvoir soit possible. Entre deux corps, le lieu règle la question : ce qui est ici agit ici. Sans lieu, il faut poser le lien entre cette âme et ce corps comme un fait sans explication. Ce n’est pas une contradiction, et des philosophes sérieux l’acceptent. C’est un coût, que n’a pas l’idée d’une pensée qui dépend du cerveau.",
+  "attaque": "L’objection a deux raisons, le contact et l’étendue. La réponse précédente ne traitait que la première. La seconde demande qu’une cause soit quelque part, ce qui est justement contesté pour une âme. (type : logique, force : moyenne)",
+  "defense": "Une cause sans étendue n’a pas de lieu. Rien ne dit alors pourquoi elle agirait sur ce corps plutôt que sur un autre. Poser un lien propre à chaque âme est possible, mais c’est un fait sans explication.",
+  "limite": "L’objection ne démontre pas qu’une action de l’âme est impossible : elle montre un coût.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "John Foster et Peter Unger répondent au problème du lien entre une âme et un corps par des pouvoirs qui visent un seul objet.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "L’article dit qu’un dualiste peut invoquer des pouvoirs « individualistes » et renvoie à Unger (2006) et Foster (1991).",
+    "url": "https://plato.stanford.edu/entries/mental-causation/"
+   },
+   {
+    "fait": "Il n’est pas évident que de tels pouvoirs soient possibles.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "« It is by no means obvious that powers could be individualistic in this sense » ; l’article renvoie à Audi (2011) pour une défense.",
+    "url": "https://plato.stanford.edu/entries/mental-causation/"
+   }
+  ],
+  "sources": [
+   "S-231"
+  ]
+ },
+ {
+  "id": "O-223",
+  "resume": "Carroll reconnaît que son raisonnement suppose un monde entièrement physique. L’âme qui survit n’est donc pas exclue ; elle reste sans appui dans la physique connue.",
+  "neuf": "L’article de Sean Carroll de 2021, où il donne lui-même deux limites : une force propre au cerveau n’a pas été étudiée avec soin, et tout son raisonnement suppose un monde entièrement physique.",
+  "reponse": "L’argument dit qu’une force nouvelle agissant sur nos particules aurait déjà été vue. Cela vaut pour une force qui agirait partout de la même façon. Mais une âme n’agirait que sur un cerveau vivant. Dans un article de 2021, Carroll examine ce cas : une force qui dépendrait de l’arrangement des particules, présente dans un cerveau et absente dans un melon. Il écrit qu’à sa connaissance cette possibilité n’a pas été étudiée avec soin. Il ajoute une limite plus large : tout son raisonnement suppose dès le départ que le monde est entièrement physique, et si ce n’est pas le cas, plus rien n’est garanti. Or l’âme sans matière est justement ce cas. L’argument ne peut donc pas l’exclure sans supposer d’avance qu’elle n’existe pas. Il ne touche pas non plus la résurrection par un acte de Dieu.",
+  "replique": "C’est vrai, et le mot « exclu » doit tomber. Mais il faut voir ce que demande l’issue de secours. Dans la physique admise, le champ produit par un objet est la somme de ceux de ses particules. Il faudrait abandonner cette règle, qui marche partout où on l’a testée, pour les seuls cerveaux. Carroll dit dans la même phrase qu’on a peu de raisons de chercher de ce côté. Une porte qui n’est pas fermée n’est pas une raison d’entrer. De plus, même une force propre au cerveau vivant ne dirait pas que les souvenirs survivent à la mort. Or des lésions du cerveau effacent des souvenirs. Il reste donc une conclusion plus modeste, mais solide : une âme qui agit sur le corps et garde nos souvenirs après la mort n’a aucun appui dans la physique connue.",
+  "attaque": "L’argument dit qu’une force nouvelle aurait déjà été vue. Carroll écrit lui-même que son raisonnement suppose dès le départ un monde entièrement physique, et qu’une force propre au cerveau n’a pas été étudiée avec soin. (type : fait, force : forte)",
+  "defense": "Une âme qui agit sur un corps doit changer le mouvement de ses particules. Il faudrait alors abandonner, pour les seuls cerveaux, une règle qui marche partout où on l’a testée. Rien ne donne de raison de le faire.",
+  "limite": "« Exclu » ne peut pas être gardé : l’auteur de l’argument dit lui-même que tout change si le monde n’est pas seulement physique.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Carroll écrit qu’une force dépendant de l’arrangement des particules, présente dans un cerveau humain, n’a pas été étudiée avec soin à sa connaissance.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "« To the best of my knowledge, this possibility has not been investigated carefully (and to be honest, there is not a lot of motivation for it). »",
+    "url": "https://arxiv.org/pdf/2101.07884"
+   },
+   {
+    "fait": "Carroll écrit que son raisonnement suppose dès le départ un monde entièrement physique, et que sinon rien n’est garanti.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "« Everything we have said presumes from the start that the world is ultimately physical […] if so, all bets are off. »",
+    "url": "https://arxiv.org/pdf/2101.07884"
+   },
+   {
+    "fait": "Dans la physique admise, le champ produit par un objet est la somme des champs de ses particules.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Les champs produits par un objet « are simply the net fields produced by each of the constituent particles individually ».",
+    "url": "https://arxiv.org/pdf/2101.07884"
+   }
+  ],
+  "sources": [
+   "S-3415"
+  ]
+ },
+ {
+  "id": "O-282",
+  "resume": "« Par l’épée » est le mauvais mot, mais l’impôt a vraiment poussé des gens à se convertir. Le grand nombre des conversions ne prouve ni la vérité du message, ni sa fausseté.",
+  "neuf": "L’étude de l’économiste Mohamed Saleh sur l’Égypte : l’impôt par tête pesait plus sur les pauvres, et les coptes pauvres se sont convertis davantage.",
+  "reponse": "Il faut séparer la conversion forcée et la pression de l’impôt. La première n’est pas ce que l’on observe. Le verset cité demande un tribut, pas une conversion, et en Iran, selon Richard Bulliet, les conversions restent limitées un siècle après la conquête. La pression de l’impôt, elle, est réelle. L’économiste Mohamed Saleh l’a étudiée en Égypte : l’impôt par tête pesait plus lourd sur les pauvres, et les coptes pauvres se sont convertis davantage. Mais l’impôt n’explique pas tout. Des coptes l’ont payé pendant des siècles sans changer de religion. L’Indonésie est devenue musulmane sans conquête arabe, d’abord par le commerce, même si des guerres entre royaumes y ont compté ensuite. « Par l’épée » est donc le mauvais mot. Et la façon dont une religion se répand ne dit pas si elle est vraie.",
+  "replique": "L’étude sur l’Égypte donne raison à l’objection sur un point important. Un impôt réservé aux non-musulmans, levé par un pouvoir né de la conquête, a poussé des gens à changer de religion, et d’abord les plus pauvres. Ce n’est pas l’épée sur la gorge. Ce n’est pas non plus un libre examen du message. La formule reste fausse si elle parle de conversions forcées en masse. Elle l’est aussi si elle veut tout expliquer. Ce qui reste est plus modeste : dans les pays conquis, le grand nombre des conversions ne prouve pas que le message soit vrai, puisque d’autres raisons ont joué. Cela vaut pour toute religion portée par un État. Et cela ne prouve pas non plus que le message soit faux.",
+  "attaque": "La formule mêle la conversion forcée et la pression de l’impôt. La première n’est pas ce que montrent les chiffres. La seconde est réelle, mais n’explique pas tout, et ne dit rien de la vérité du message. (type : fait, force : moyenne)",
+  "defense": "Un impôt réservé aux non-musulmans, levé par un pouvoir né de la conquête, a poussé des gens à changer de religion, d’abord les plus pauvres. Leur nombre ne prouve donc pas la vérité du message.",
+  "limite": "« Par l’épée » est faux au sens de conversions forcées en masse, et l’impôt ne suffit pas à tout expliquer.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "En Égypte, l’impôt par tête des non-musulmans pesait plus sur les pauvres, et les coptes pauvres se sont convertis davantage.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "« Because the poll tax […] was regressive, poorer Copts were more likely to convert to Islam, holding Copt religiosity constant. »",
+    "url": "https://conference.nber.org/conf_papers/f106661.pdf"
+   },
+   {
+    "fait": "De 641 à 750, le califat a mis en place un impôt qui incitait les coptes à se convertir ; l’impôt par tête a duré jusqu’en 1856.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "L’introduction donne ces dates : 641-750 pour le premier système, 750-1856 pour le second.",
+    "url": "https://conference.nber.org/conf_papers/f106661.pdf"
+   }
+  ],
+  "sources": [
+   "S-3416"
+  ]
+ },
+ {
+  "id": "O-327",
+  "resume": "Dans la scène de la tempête, les mots grecs de Marc rejoignent ceux de Jonas, pas une scène d’Ulysse. Un écho d’Homère reste possible, le livre bâti sur Homère n’est pas établi.",
+  "neuf": "La comparaison en grec de la tempête chez Marc (4, 35-41) et dans Jonas 1, puis avec le chant 10 de l’Odyssée.",
+  "reponse": "Prenons une scène précise, la tempête apaisée, en grec. Chez Marc, Jésus dort dans la barque, on le réveille en disant « nous périssons », le vent « s’apaise », et les témoins « craignirent d’une grande crainte ». La vieille traduction grecque de Jonas a la même suite. Jonas dort dans le navire, le pilote le réveille pour que l’équipage ne « périsse » pas, la mer doit « s’apaiser », et les marins « craignirent d’une grande crainte ». Ce sont les mêmes verbes. Dans l’Odyssée, Ulysse dort aussi, mais c’est pendant son sommeil que ses hommes lâchent les vents. Il se réveille seul, et personne ne calme la tempête. Le modèle proche est donc la Bible, que Marc cite ouvertement dès ses premières lignes. Karl Olav Sandnes ajoute que l’imitation cachée d’Homère va d’ordinaire avec une imitation visible, absente ici.",
+  "replique": "Sur la tempête, la comparaison est nette, et Jonas l’emporte. Mais un auteur peut suivre deux modèles. Un détail de Marc ne vient pas de Jonas : « d’autres barques étaient avec lui » (4, 36). Elles ne jouent aucun rôle ensuite. Jonas n’a qu’un navire, tandis qu’Ulysse mène plusieurs bateaux, emportés par la même tempête. C’est le genre d’indice que la thèse doit réunir. Seul, il reste faible : sur un lac de pêcheurs, d’autres barques n’ont rien d’étonnant. Pour parler d’un livre bâti sur Homère, il faudrait une suite de mots communs, comme celle que l’on trouve avec Jonas. Et même alors, une scène racontée avec les mots d’un modèle célèbre n’est pas forcément inventée. L’idée qui reste est plus modeste : Marc écrit avec art, à partir de modèles, et l’historien doit en tenir compte.",
+  "attaque": "Sur la scène de la tempête, le grec de Marc partage plusieurs mots avec la traduction grecque de Jonas, et aucune suite semblable n’est montrée avec l’Odyssée. (type : fait, force : forte)",
+  "defense": "Marc a pu suivre deux modèles. Il note d’autres barques, qui ne servent à rien ensuite et que Jonas n’a pas, alors qu’Ulysse mène une flotte prise dans la même tempête.",
+  "limite": "Un livre entier bâti sur Homère n’est pas établi. Un détail de décor ne suffit pas.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Marc 4, 38-41 emploie « périr », « s’apaiser » et « craindre d’une grande crainte ».",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "ἀπολλύμεθα (4, 38), ἐκόπασεν ὁ ἄνεμος (4, 39), ἐφοβήθησαν φόβον μέγαν (4, 41).",
+    "url": "https://bolls.life/get-text/TISCH/41/4/"
+   },
+   {
+    "fait": "La traduction grecque de Jonas 1 emploie les mêmes verbes.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "ἀπόλλυμι (1, 6), κοπάζω (1, 11 et 12), φοβέω avec φόβος μέγας (1, 10 et 16). Chez Jonas, c’est la mer qui s’apaise ; chez Marc, le vent.",
+    "url": "https://bolls.life/get-text/LXX/32/1/"
+   },
+   {
+    "fait": "Dans l’Odyssée, Ulysse s’endort, ses hommes ouvrent l’outre des vents, il se réveille et la tempête emporte les navires.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Chant 10, vers 28 à 55 : il se réveille, se couvre la tête et reste couché ; « the ships were borne by an evil blast of wind ».",
+    "url": "https://www.theoi.com/Text/HomerOdyssey10.html"
+   },
+   {
+    "fait": "Marc 4, 36 mentionne d’autres barques.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "καὶ ἄλλα πλοῖα ἦσαν μετ’ αὐτοῦ.",
+    "url": "https://bolls.life/get-text/TISCH/41/4/"
+   }
+  ],
+  "sources": [
+   "S-3417",
+   "S-3418",
+   "S-3419"
+  ]
+ },
+ {
+  "id": "P-112",
+  "resume": "Les annonces voisines ont été écrites après la victoire : elles ne prouvent ni que le pari était courant, ni que le verset est tardif. Sa date reste le point décisif.",
+  "neuf": "L’article entier de Tommaso Tesei : les annonces voisines ont été écrites après les faits, et il place le verset après 628. Seul le résumé avait été lu avant.",
+  "reponse": "Le texte sans points ni voyelles permet une seconde lecture, ancienne mais minoritaire : les Romains ont vaincu et seront vaincus. Les récits sur le pari ne s’accordent ni sur la durée, ni sur la date, 624 ou 628. Surtout, des annonces très proches circulaient au Proche-Orient. L’historien byzantin Théophylacte en prête une au roi de Perse Khosro lui-même. Selon Tommaso Tesei, ces annonces ont été écrites après les faits, puis attribuées à un personnage du passé : c’était un procédé courant. Il juge raisonnable de penser la même chose du verset, et le place après 628. S’il a raison, il n’y a plus de prédiction. S’il a tort et que le verset date de la défaite, prévoir le retour d’un grand empire, sans nommer de bataille, reste un pari risqué, mais possible à un homme.",
+  "replique": "Tesei s’appuie sur une ressemblance avec d’autres textes. Or cette comparaison peut se retourner. Si les annonces voisines ont été écrites après la victoire, elles ne montrent pas que des gens faisaient ce pari quand Byzance perdait. Et pour ranger le verset dans le même genre, il faut une raison qui lui soit propre. Ces textes prêtent leur annonce à un personnage du passé, comme Khosro ou Élie. Le verset ne le fait pas. La lecture « vaincus, puis vainqueurs » est celle de la grande majorité des récitateurs, et le camp désigné était alors au plus bas. Il faut pourtant reconnaître deux limites. La date d’avant la victoire vient de la tradition musulmane, mise par écrit plus tard. Et une prévision réussie, même risquée, ne prouve pas à elle seule qu’elle vient de Dieu.",
+  "attaque": "Des annonces très proches de cette guerre ont été écrites après la victoire et prêtées à des personnages anciens. Tommaso Tesei juge que le verset est du même genre et le place après 628. (type : fait, force : forte)",
+  "defense": "Si les annonces voisines ont été écrites après coup, elles ne montrent pas qu’on faisait ce pari quand Byzance perdait. Et le verset ne prête son annonce à aucun personnage du passé.",
+  "limite": "La date d’avant la victoire repose sur la tradition musulmane, et une prévision réussie ne prouve pas seule une origine divine.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Théophylacte Simocatta prête à Khosro II une prophétie sur cette guerre.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "L’article cite le passage de l’Histoire de Maurice, composée sous Héraclius.",
+    "url": "https://almuslih.org/wp-content/uploads/Library/Tesei%20-%20'The%20Romans%20Will%20Win'.pdf"
+   },
+   {
+    "fait": "Selon Tesei, les prophéties étudiées ont été écrites après les faits et attribuées à un personnage du passé, et le verset l’a probablement été aussi.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "« One reasonably may assume that, as in the other prophecies, the prophecy in the Qurʾān represents a vaticinium ex eventu. »",
+    "url": "https://almuslih.org/wp-content/uploads/Library/Tesei%20-%20'The%20Romans%20Will%20Win'.pdf"
+   },
+   {
+    "fait": "Tesei place Coran 30, 2-7 après la paix de 628.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "« Q 30:2‒7 must have been composed after the conclusion of the peace treaty in 628. »",
+    "url": "https://almuslih.org/wp-content/uploads/Library/Tesei%20-%20'The%20Romans%20Will%20Win'.pdf"
+   },
+   {
+    "fait": "Les textes voisins prêtent leur annonce à Élie, à Éphrem ou à Khosro.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "« recent events [attributed] to an authoritative personality from the past ‒ in the present cases, Elijah, Ephrem and Khosrow II ».",
+    "url": "https://almuslih.org/wp-content/uploads/Library/Tesei%20-%20'The%20Romans%20Will%20Win'.pdf"
+   }
+  ],
+  "sources": [
+   "S-1161"
+  ]
+ },
+ {
+  "id": "P-183",
+  "resume": "L’indice porte maintenant sur les versets eux-mêmes : en Osée 11 et 12, la sortie d’Égypte est liée à la menace assyrienne. Cela reste un indice, pas une date.",
+  "neuf": "Une lecture de l’hébreu verset par verset : Osée nomme l’Égypte et l’Assyrie ensemble cinq fois, et les rappels de la sortie se trouvent dans les mêmes poèmes.",
+  "reponse": "Un silence n’est pas une date. Un auteur tardif qui fait parler un prophète ancien a tout intérêt à ne pas nommer Babylone : le mot le trahirait. Ehud Ben Zvi et James Bos placent justement Osée à l’époque perse, quand Babylone n’était plus la menace. De plus, le livre peut être ancien dans l’ensemble et avoir reçu des ajouts. Les phrases sur l’Égypte pourraient en faire partie, même si aucun ajout ne nomme Babylone. La fin d’Amos, qui promet de relever la maison de David tombée, est souvent tenue pour un tel ajout. Compter des mots sur un livre entier ne date donc pas ces versets-là. Enfin, « Égypte » peut désigner un pays voisin et un allié dangereux, sans renvoyer chaque fois à l’Exode.",
+  "replique": "La critique a raison sur un point : compter des mots dans un livre entier ne date pas un verset. Regardons donc les versets, en hébreu. Osée nomme l’Égypte et l’Assyrie ensemble dans cinq d’entre eux (7, 11 ; 9, 3 ; 11, 5 ; 11, 11 ; 12, 2). C’est la situation du VIIIe siècle : deux puissances entre lesquelles Israël hésite. Or les rappels de la sortie sont dans les mêmes poèmes. « D’Égypte j’ai appelé mon fils » ouvre le chapitre 11. Quatre versets plus loin, la menace lui répond : il ne reviendra pas au pays d’Égypte, l’Assyrie sera son roi. Cette menace renverse la sortie, et perd sa force si on l’enlève. Retirer le rappel comme un ajout abîmerait donc le poème. Un rédacteur habile a pu tout écrire plus tard, en imitant l’époque. L’indice reste donc un indice. Mais il porte maintenant sur les versets, et plus seulement sur un silence.",
+  "attaque": "Compter des noms dans un livre entier ne date pas les quelques versets sur la sortie d’Égypte, qui peuvent être des ajouts. (type : logique, force : moyenne)",
+  "defense": "En Osée, les rappels de la sortie d’Égypte sont dans les mêmes poèmes que la menace assyrienne. En Osée 11, la menace répond au rappel. Les retirer comme des ajouts abîmerait le poème.",
+  "limite": "Un rédacteur habile a pu écrire tout le poème plus tard. C’est un indice, pas une date.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Osée nomme l’Égypte et l’Assyrie dans le même verset cinq fois : 7, 11 ; 9, 3 ; 11, 5 ; 11, 11 ; 12, 2.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Comptage refait par script sur les quatorze chapitres hébreux, voyelles retirées.",
+    "url": "https://bolls.life/get-text/WLC/28/11/"
+   },
+   {
+    "fait": "Osée 11, 1 rappelle la sortie d’Égypte et Osée 11, 5 dit qu’Israël ne reviendra pas en Égypte et que l’Assyrie sera son roi.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "וממצרים קראתי לבני (11, 1) ; לא ישוב אל ארץ מצרים ואשור הוא מלכו (11, 5). Certaines traductions lisent 11, 5 autrement.",
+    "url": "https://bolls.life/get-text/WLC/28/11/"
+   }
+  ],
+  "sources": [
+   "S-6008"
+  ]
+ }
+]
