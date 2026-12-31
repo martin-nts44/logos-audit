@@ -674,6 +674,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Les menaces contre Pierre et Jean donnent du poids à leur sincérité. Même en écartant la confusion entre les deux Jacques, les sources citées ne permettent pas d’affirmer que presque tous les Douze sont morts pour leur témoignage.
 - **Sources ajoutées :** S-3411, S-309, S-3412, S-3413
 
+- **Rectificatif du 2026-12-31 (juge Codex, erreur de rédaction de la nuit) :** Dans l'argument, « ce dernier fut lapidé » désigne Jacques, frère de Jésus, et non Jacques, fils de Zébédée. C'est du frère de Jésus que parle Josèphe. L'ajout d'une phrase pendant la révision avait rendu le mot ambigu.
+
 ## O-149 La Trinité n’est pas dans la Bible
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
