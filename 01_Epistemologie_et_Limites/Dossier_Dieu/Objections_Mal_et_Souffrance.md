@@ -71,7 +71,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-002, version 2 (lot R-06)
 
-**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque sépare « ce monde est possible » et « Dieu pouvait l'obtenir ». La défense répond par les bienheureux au ciel et par Dieu lui-même, libres sans pouvoir mal agir.
 - **Réponse, version 2 :** « Ce monde est possible » ne veut pas dire « Dieu peut l'obtenir ». Imaginons deux joueurs qui doivent choisir la même carte : la partie gagnée est possible, mais aucun des deux ne peut la garantir seul. Si un choix est vraiment libre, Dieu non plus ne peut pas en fixer le résultat sans le supprimer. Il se peut donc que, dans chaque monde sans faute, quelqu'un aurait mal choisi. L'argument ne marche que si l'on peut être libre tout en recevant d'avance un caractère toujours bon. Or c'est justement ce que refusent ceux qu'il vise. Reste sa meilleure pointe : si Dieu est libre sans pouvoir mal agir, pourquoi pas nous ? On peut répondre que nul n'a donné à Dieu son caractère, mais ce point reste discuté.
@@ -82,6 +82,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** L'argument exige qu'un caractère toujours bon donné d'avance soit compatible avec la liberté, ce que nient les défenseurs du libre arbitre. Leur idée d'un monde hors de portée de Dieu est elle-même une hypothèse, mise en difficulté par le cas du ciel.
 - **Motif de Codex :** Que tous puissent choisir le bien ne donne pas encore à Dieu le moyen de garantir leurs choix libres. Le cas des bienheureux invite à expliquer pourquoi une liberté sans faute exigerait d’abord une vie de choix risqués.
 - **Sources ajoutées :** S-160, S-166
+
+### O-002, version 3 (lot R-13)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'attaque montre le trou entre « ce monde est possible » et « Dieu pouvait l'obtenir ». La défense le comble par le cas de Dieu, bon sans l'avoir mérité, et par la critique d'Otte.
+- **Élément neuf :** La version d'origine de l'hypothèse de Plantinga est jugée fausse par Richard Otte, qui défend pourtant cette voie ; et la prémisse qui manque à l'argument est nommée (Alexander Pruss, 2012).
+- **Argument corrigé :** Une personne libre peut choisir le bien une fois, et rien n'empêche en théorie qu'elle le choisisse chaque fois. Un monde où tous choisissent librement le bien est donc possible. Un tout-puissant pouvait l'obtenir, par exemple en donnant à chacun, dès le départ, un caractère bon. Cela n'enlève pas la liberté : Dieu lui-même est décrit comme libre et incapable de mal agir, sans avoir gagné sa bonté. Le mal moral n'est donc pas le prix inévitable de créatures libres.
+- **Réponse, version 3 :** Qu'un monde sans faute soit possible ne dit pas que Dieu pouvait l'obtenir. Il peut choisir les personnes et les situations ; si leurs choix sont vraiment libres, il ne choisit pas leurs réponses. Alvin Plantinga ajoute : peut-être que toute personne possible aurait mal agi au moins une fois. Il suffit que ce soit possible pour qu'il n'y ait pas de contradiction. Le philosophe Alexander Pruss a cherché à montrer le contraire, mais il lui faut deux appuis : que Dieu sache d'avance ce que chacun ferait librement, et une règle qu'il reconnaît controversée. L'exemple de Dieu ne suffit pas non plus : personne ne lui a donné son caractère, alors que le nôtre serait fixé par un autre.
+- **Réplique, version 3 :** Il faut choisir ce que « libre » veut dire. Si la liberté exige de pouvoir mal agir, alors Dieu n'est pas libre et les élus au ciel ne le sont plus : cette liberté n'est donc pas indispensable à une vie parfaite. Si elle ne l'exige pas, un bon caractère reçu ne la détruit pas forcément : nous recevons déjà nos penchants de nos parents et de notre éducation. Reste l'idée que, peut-être, Dieu ne pouvait pas obtenir un monde sans faute. Richard Otte, qui défend pourtant cette voie, soutient que la version d'origine de Plantinga est fausse. Il en propose une autre, plus faible, sans montrer qu'elle est logiquement possible. Dire « c'est peut-être impossible » évite une contradiction ; cela n'explique pas pourquoi le mal serait le prix inévitable de la liberté.
+- **Attaque tentée :** L'argument passe de « ce monde est possible » à « un tout-puissant pouvait le créer » sans donner la prémisse qui relie les deux. (type : logique, force : forte)
+- **Défense tentée :** Un monde où chacun choisit toujours librement le bien est possible. Pour dire que Dieu ne pouvait pas l'obtenir, il faut une hypothèse de plus, et sa version la plus célèbre, celle de Plantinga, est impossible telle qu'il l'avait définie, selon Otte. Or la foi classique décrit Dieu et les élus comme libres, et pourtant incapables de pécher. Le libre arbitre seul n'explique donc pas pourquoi Dieu n'a pas donné ce caractère dès le départ.
+- **Faits contrôlés :** Pruss soutient, si le molinisme ordinaire est vrai, que Dieu peut nécessairement réaliser au moins un de deux mondes moralement parfaits ; il s'appuie sur un principe de domination qu'il appelle controversé. [exact] ; Otte soutient que la dépravation transmonde, telle que Plantinga la définit, ne peut pas toucher toutes les essences (l'hypothèse est nécessairement fausse) ; il corrige d'abord la définition pour la rendre possible, puis propose une notion distincte et plus faible (les mondes moralement parfaits « inaccessibles ») pour fonder la défense, sans avoir démontré qu'elle est logiquement possible (il la tient pour épistémiquement possible). [imprécis]
+- **Sources ajoutées :** S-3185, S-166
 
 ## O-003 Si l'on est libre et sans péché au ciel, pourquoi ne pas avoir créé le ciel directement ?
 
@@ -99,7 +113,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-003, version 2 (lot R-04)
 
-**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. La défense prend un cas admis par les catholiques : Marie, libre de tout péché par la grâce.
 - **Réponse, version 2 :** L'argument passe trop vite de « cela existe à la fin » à « cela pouvait exister au début ». On ne peut pas offrir à quelqu'un, dès sa naissance, une amitié de trente ans : certains biens contiennent leur propre histoire. Si le bon caractère des élus est de cette sorte, le ciel est un aboutissement et ne pouvait pas être la première étape. La seconde branche ne marche pas mieux : même si l'on ne pouvait plus mal choisir au ciel, la liberté aurait pu être précieuse comme chemin, le temps de devenir soi-même. L'argument doit donc prouver que la bonté du ciel aurait la même valeur sans aucun passé. C'est défendable, mais ce n'est pas prouvé.
@@ -110,6 +124,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Le croyant peut dire que la bonté des élus tire sa valeur d'une histoire et ne pouvait pas être donnée d'emblée. Le cas de Marie et des enfants morts tôt rend cette prémisse contestable, sans prouver que le parcours n'ajoute rien.
 - **Motif de Codex :** Marie a fait des choix au cours de sa vie et le salut des enfants est présenté comme une espérance. Ces exemples pressent d’expliquer la nécessité de l’épreuve, sans établir qu’on puisse donner dès la création tous les biens d’une liberté exercée.
 - **Sources ajoutées :** S-163, S-3066
+
+### O-003, version 3 (lot R-13)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'exemple contesté de Marie est remplacé par celui des enfants baptisés. L'attaque répond qu'un bonheur possible sans épreuve n'a pas forcément tous les biens d'une vie choisie.
+- **Élément neuf :** La constitution Benedictus Deus (1336) affirme, sans parler de simple espérance, que des enfants baptisés morts avant tout choix sont au ciel : un exemple plus net que Marie.
+- **Argument corrigé :** Selon la doctrine chrétienne courante, les élus au ciel ne pèchent plus, tout en restant des personnes libres et pleinement heureuses. L'Église catholique enseigne même que des enfants baptisés, morts avant tout choix, y sont déjà. Un bonheur parfait sans épreuve est donc possible. Un Dieu tout-puissant et bon pouvait commencer par là et éviter toute l'histoire du mal. Si au contraire on n'est pas libre au ciel, alors la liberté n'est pas un bien si précieux qu'il faille la payer de tant de souffrance.
+- **Réponse, version 3 :** L'argument montre qu'un bonheur sans épreuve est possible, pas qu'il contient tous les biens d'une vie choisie. Un monde peuplé seulement de tels élus n'aurait ni fidélité tenue dans la difficulté, ni caractère formé par ses propres choix, ni pardon. Ces biens ne sont peut-être pas nécessaires au bonheur de chacun, mais leur absence serait une perte pour l'ensemble. Thomas d'Aquin pense d'ailleurs que même les anges n'ont pas reçu d'emblée le bonheur final, qui est un but et non un point de départ. Les enfants morts tôt entrent aussi dans une histoire où d'autres ont choisi, et qu'ils partagent. Enfin, l'exemple vaut surtout pour les catholiques et pour ceux qui croient sauvés les petits enfants.
+- **Réplique, version 3 :** L'Église catholique ne dit pas seulement qu'elle espère pour ces enfants baptisés, elle enseigne qu'ils sont au ciel. Aucun choix, aucune épreuve, et pourtant le bonheur le plus haut selon cette foi. Dire qu'il leur manque un bien important, c'est dire que ce bonheur n'est pas complet. Dire qu'il ne leur manque rien, c'est admettre que l'épreuve n'était pas nécessaire. On peut soutenir qu'un monde où l'on a lutté vaut plus, dans l'ensemble. Mais ce bien-là se paie par des enfants torturés et par des gens que beaucoup de croyants pensent perdus. Il faut alors montrer qu'il dépasse ce prix, et dire pourquoi ceux qui paient ne sont pas toujours ceux qui y gagnent.
+- **Attaque tentée :** L'argument suppose que commencer au ciel donnerait les mêmes biens, et que le seul prix évité serait le mal ; il ne l'établit pas. Pas d'erreur décisive. (type : logique, force : moyenne)
+- **Défense tentée :** L'Église catholique enseigne solennellement, depuis 1336, que les enfants baptisés morts avant l'usage du libre arbitre sont au ciel. Ces enfants n'ont formé aucun caractère par des choix. Un bonheur parfait sans épreuve préalable est donc possible, et même réel, selon cette foi. Il faut alors dire quel bien l'épreuve ajoute, et pourquoi ce bien vaut tout le mal de l'histoire.
+- **Faits contrôlés :** La constitution Benedictus Deus (1336) range parmi les âmes qui sont au ciel celles des enfants baptisés morts avant l'usage du libre arbitre. [exact] ; Benoît XII définit que les âmes des enfants baptisés, morts avant l'usage du libre arbitre, sont au ciel avec le Christ. [exact] ; Pawl et Timpe expliquent que les élus ne peuvent plus pécher à cause du caractère formé avant le ciel. Dans la note 31, sur l'idée que ceux qui sont sur terre ne peuvent apparemment pas être gardés du péché, ils signalent comme exceptions possibles Jésus et, selon certaines théologies, la Vierge Marie, et laissent la question de côté. [imprécis]
+- **Sources ajoutées :** S-3186, S-3187
 
 ## O-004 Des milliards de bébés morts : l'épreuve terrestre n'est donc pas nécessaire
 
@@ -154,7 +182,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-005, version 2 (lot R-04)
 
-**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque trouve une phrase trop forte : certains biens, comme pardonner, n'existent que si le mal a eu lieu. La défense répond que ces biens ne valent pas le prix d'un crime atroce.
 - **Réponse, version 2 :** L'argument repose sur une phrase trop forte : un tout-puissant pourrait « toujours » donner les mêmes biens autrement. C'est faux pour certains biens. Pardonner à son agresseur suppose une agression ; secourir vraiment quelqu'un suppose un danger réel. Aucune puissance ne peut donner le pardon d'un mal qui n'a pas eu lieu. James Sterba le sait : il range ces biens à part et doit ajouter une autre règle, selon laquelle ils ne valent jamais le prix d'un crime atroce. Cette règle paraît juste entre humains. On répond aussi qu'un monde où tout crime serait bloqué ne serait qu'un jardin d'enfants, et que Dieu peut avoir des raisons que nous ignorons. Surtout, que cette règle lie aussi un créateur capable de réparer la vie de la victime au-delà de la mort, c'est précisément ce qu'il faudrait démontrer.
@@ -165,6 +193,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** La règle de Sterba est forte entre humains, mais son application à un créateur capable de réparer la vie de la victime après la mort est contestée. Celui qui prend « bon » au sens ordinaire peut raisonnablement la maintenir.
 - **Motif de Codex :** Même un tout-puissant ne peut offrir le pardon d’une agression précise tout en empêchant cette agression. La comparaison avec un bon père appuie une autre règle, selon laquelle ce bien ne justifie pas de laisser subir une atrocité.
 - **Sources ajoutées :** S-167, S-160
+
+### O-005, version 3 (lot R-13)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** La phrase fausse (« un tout-puissant peut toujours les donner autrement ») est remplacée par les deux règles de Sterba. L'attaque vise la seconde, que Sterba dit lui-même plus difficile à établir.
+- **Élément neuf :** La seconde règle de Sterba, absente de l'ancienne version, répond aux biens qui supposent le crime, comme le pardon ; et sa réponse de 2023 au consentement donné après la mort, face aux cas de Robin Collins (2022).
+- **Argument corrigé :** Celui qui peut arrêter sans effort le meurtre d'un enfant, et qui regarde, est coupable, même s'il invoque la liberté du meurtrier. James Sterba en tire deux règles. On ne laisse pas subir un mal atroce pour procurer des biens qu'on pouvait donner autrement. Et si un bien exige ce mal, comme pardonner un crime, on ne l'offre pas à ce prix à des gens qui auraient de bonnes raisons morales de le refuser. De plus, être libre n'exige pas un pouvoir de nuire illimité : nous sommes libres sans pouvoir tuer par la pensée. Un Dieu bon, au sens ordinaire du mot, bloquerait donc au moins les conséquences des pires crimes.
+- **Réponse, version 3 :** Tout repose sur la seconde règle : les personnes concernées auraient de bonnes raisons morales de refuser. Sterba la défend longuement, mais reconnaît qu'elle est moins facile à établir que les autres. Le philosophe Robin Collins imagine deux cas où elle ferait défaut : une victime qui aurait consenti d'avance, ou qui, voyant tout, approuverait ce qu'elle a subi en vue d'un plus grand bien. Ces cas sont spéculatifs et peuvent choquer, mais il suffit qu'ils soient possibles pour empêcher une démonstration. De plus, Dieu n'est pas un témoin parmi d'autres : selon la foi, il peut rendre à la victime bien plus que ce qu'elle a perdu. Un passant n'a ni ce pouvoir ni ce savoir. Les règles qui nous obligent ne s'appliquent donc pas à lui sans preuve.
+- **Réplique, version 3 :** Demandons à la victime ce qu'elle devrait préférer. Si elle peut avoir l'amitié de Dieu, une vie décente et de bonnes occasions de grandir sans l'atrocité, elle a de fortes raisons de refuser le marché. Même au ciel, regardant en arrière, elle saurait que Dieu pouvait lui offrir l'essentiel sans ce crime : c'est la réponse de Sterba à l'idée d'un accord donné après la mort. Quant au pouvoir de réparer, il ne donne pas le droit de laisser faire : un médecin capable de tout guérir ne devrait pas regarder quelqu'un être torturé. On peut dire que Dieu n'est tenu par aucune règle de ce genre. Mais alors « bon » ne veut plus dire ce que nous entendons d'ordinaire, et c'est ce sens-là que vise l'argument.
+- **Attaque tentée :** « Un tout-puissant peut toujours les donner autrement » est faux pour les biens qui supposent logiquement le mal ; la conclusion a besoin d'une autre règle, absente de l'argument. (type : logique, force : forte)
+- **Défense tentée :** Une personne bonne qui peut arrêter sans effort un crime atroce l'arrête. Certains biens, comme le pardon, exigent bien le crime. Mais Sterba leur applique une autre règle : on ne permet pas une atrocité pour offrir un bien dont le bénéficiaire préférerait moralement se passer. Qui voudrait l'occasion de pardonner au prix du meurtre d'un enfant ? Un Dieu bon au sens ordinaire bloquerait donc les pires conséquences.
+- **Faits contrôlés :** Sterba distingue, parmi les biens, ceux auxquels nous n'avons pas droit et qui dépendent logiquement de la permission de conséquences atroces ; il répond que les gens bons préféreraient moralement que Dieu empêche ces conséquences plutôt que de recevoir ces biens. [exact] ; Collins oppose à Sterba trois scénarios : consentement donné avant la vie terrestre, approbation donnée après coup dans l'au-delà par les victimes, et l'un des deux avec des biens qui reviennent aux victimes. [exact] ; Sterba reconnaît que la règle II (ne pas permettre des conséquences atroces simplement pour donner à leurs bénéficiaires des biens qu'ils préféreraient moralement ne pas avoir) ne se montre pas aussi facilement nécessaire que les règles I et III, et ajoute aussitôt qu'une grande partie de son argument vise à montrer qu'elle l'est. [imprécis] ; À l'objection d'un consentement donné après la mort, Sterba répond que les victimes sauraient que Dieu pouvait leur offrir une vie décente et de bonnes occasions de grandir sans ces atrocités, et qu'y consentir serait déraisonnable. [exact]
+- **Sources ajoutées :** S-167, S-3188, S-3189
 
 ## O-006 Des souffrances apparemment inutiles rendent Dieu improbable
 
@@ -378,7 +420,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-012, version 2 (lot R-07)
 
-**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque sépare « aucune raison visible » et « aucune raison possible ». La défense répond que compenser n'est pas justifier.
 - **Réponse, version 2 :** Le chiffre est exact, et l'argument écarte à raison les explications qui utilisent l'enfant pour instruire les autres. Mais il passe de « nous ne voyons aucune raison » à « aucune raison n'est possible », ce qui n'est pas démontré. Le croyant peut penser à un bien donné à l'enfant lui-même, dans une vie qui ne s'arrête pas à la mort. Il peut aussi rappeler que les mutations ont permis l'apparition des humains, et que certaines de ces maladies sont évitables : l'OMS cite les vaccins, l'acide folique et de meilleurs soins. Tout cela allège la difficulté sans la supprimer. Consoler ensuite n'explique pas pourquoi permettre d'abord. L'objection reste l'une des plus fortes, et l'aveu d'ignorance est sans doute la réponse la plus honnête.
@@ -389,6 +431,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Le croyant s'appuie sur un bien inconnu ou une vie future pour l'enfant ; l'objecteur répond que combler ensuite n'autorise pas à laisser souffrir. Aucun des deux ne démontre sa prémisse sur ce qui peut justifier ce mal.
 - **Motif de Codex :** Un bonheur ultérieur ne dit pas pourquoi l’enfant devait souffrir pour y accéder. L’argument met à nu cette lacune, mais écarter la punition, la leçon et la simple compensation ne suffit pas à exclure toute raison de permettre la maladie.
 - **Sources ajoutées :** S-177
+
+### O-012, version 3 (lot R-13)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** « Simple moyen » et « corps destiné à cela » sont corrigés, car ils supposaient une intention. L'attaque défend une raison tirée de lois générales ; la défense répond par le devoir de soigner.
+- **Élément neuf :** La distinction entre se servir de quelqu'un et laisser se produire un effet prévu (encyclopédie de Stanford), et le dilemme de Stephen Maitzen : si chaque maladie servait l'enfant, pourquoi serait-ce un devoir de la soigner ?
+- **Argument corrigé :** Selon l'Organisation mondiale de la santé, les troubles présents dès la naissance tuent environ 410 000 enfants de moins de cinq ans chaque année. L'enfant n'a commis aucune faute et meurt sans pouvoir en tirer une leçon. Aucun agresseur libre n'est en cause. Dire que sa souffrance profite à d'autres, c'est lui faire payer, sans son accord, un bien qui n'est pas pour lui. Dire qu'il sera comblé ensuite n'explique pas pourquoi il devait souffrir d'abord. Un Dieu bon et tout-puissant envers chaque enfant ne laisserait pas se former un corps condamné à cela.
+- **Réponse, version 3 :** Une raison qui concerne d'autres que l'enfant n'est pas écartée d'avance. Se servir de quelqu'un, c'est lui faire quelque chose exprès pour atteindre un but. Laisser se produire un mal que l'on prévoit sans le vouloir peut être grave, mais ce n'est pas la même faute. Si la maladie est un effet de lois générales qui rendent la vie possible, l'enfant n'est pas l'outil de ce projet. Exiger que le bien soit toujours pour lui est une règle forte, que tous n'acceptent pas. Beaucoup de croyants ajoutent qu'il vit auprès de Dieu, où rien de ce qu'il a perdu ne lui manquera. L'argument rend une raison très difficile à imaginer. Il ne montre pas qu'il n'y en a aucune.
+- **Réplique, version 3 :** Un tout-puissant a choisi ces lois en sachant ce qu'elles feraient à cet enfant : « je ne le voulais pas, je le prévoyais » excuse mal celui qui pouvait tout régler autrement. Une raison inconnue reste possible. Mais supposons qu'il y ait à chaque fois un bien pour l'enfant, impossible sans sa maladie. Pourquoi serait-ce encore un devoir si clair de vacciner et d'opérer ? Le philosophe Stephen Maitzen voit là un conflit entre cette idée et notre morale ordinaire. Le croyant peut répondre que Dieu veut aussi nos soins. Il doit alors expliquer comment la même maladie est à la fois un mal à combattre et une condition du bien de l'enfant. Et un cadeau reçu ensuite ne rend pas nécessaire ce qui l'a précédé.
+- **Attaque tentée :** « Dire que sa souffrance profite à d'autres, c'est le traiter comme un simple moyen » confond permettre un mal dont sort un bien et se servir de quelqu'un. (type : logique, force : moyenne)
+- **Défense tentée :** Des troubles présents dès la naissance tuent environ 410 000 enfants de moins de cinq ans par an. Si une raison justifie cela, elle doit passer par un bien pour l'enfant lui-même, et un bien qui exigeait sa maladie : sinon il est traité comme un moyen, ou seulement consolé. Personne n'a montré un tel bien. Un Dieu tout-puissant et bon envers chaque enfant devient donc improbable.
+- **Faits contrôlés :** Selon une définition discutée dans l'encyclopédie de Stanford, un pilote qui prévoit que des passants seront touchés, sans rien leur faire intentionnellement, ne les traite pas comme des moyens. [exact] ; Maitzen défend l'exigence que seul le bien de celui qui souffre puisse justifier qu'un Dieu parfait permette une souffrance non voulue et non méritée, et y voit un conflit entre le théisme et la morale ordinaire. [exact]
+- **Sources ajoutées :** S-3190, S-3191
 
 ## O-013 Certains maux détruisent le sens d'une vie entière
 
@@ -675,7 +731,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-022, version 2 (lot R-08)
 
-**Verdict en vigueur :** Juges en désaccord (Claude : affaibli ; Codex : tient). Il change.
+**Verdict de la version 2 :** Juges en désaccord (Claude : affaibli ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** L'attaque montre que Calvin nie punir un innocent pour la faute d'un autre. La défense répond que la corruption héritée reste, elle aussi, un état que personne n'a choisi.
 - **Réponse, version 2 :** L'argument vise mal Calvin. Celui-ci n'enseigne pas qu'un enfant innocent est puni pour l'acte d'un autre : il le nie en toutes lettres. Selon lui, chacun reçoit d'Adam une nature réellement corrompue, et c'est cette corruption, devenue la sienne, qui est condamnée. Il ajoute pourtant que la malédiction de tous vient de la faute d'Adam. Citer Ézéchiel, « le fils ne portera pas la faute de son père », ne suffit donc pas contre lui. Le tribunal qui juge un nouveau-né pour un acte ancien est une image inexacte de sa doctrine. Il reste une objection sérieuse : peut-on être coupable d'un état que l'on n'a pas choisi ? Mais c'est un autre argument, qu'il faut formuler et défendre. Le titre, lui, ne touche que les versions où la faute d'Adam est directement imputée.
@@ -686,6 +742,21 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** L'argument range Calvin parmi ceux qui punissent l'enfant pour l'acte d'un autre, alors que Calvin condamne une corruption devenue celle de l'enfant. Le principe « subir n'est pas mériter » reste fort contre la seule imputation directe de la faute d'Adam.
 - **Motif de Codex :** Un représentant peut transmettre les conséquences de son acte sans en transmettre la culpabilité. La distinction faite par Calvin corrige le choix de l’exemple mais laisse entière l’objection à l’imputation directe de la faute d’Adam.
 - **Sources ajoutées :** S-3097, S-164, S-3098
+
+### O-022, version 3 (lot R-12)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** Le mauvais exemple (Calvin) est remplacé par le texte qui enseigne vraiment la faute imputée. L'attaque montre qu'Augustin parle d'une unité avec Adam ; la défense garde l'objection contre la seule imputation.
+- **Élément neuf :** La cible exacte est trouvée : la Confession de Westminster (VI, 3) emploie le mot « imputée » pour la culpabilité, et le distingue de la corruption « transmise ». Calvin, mal choisi, est retiré.
+- **Argument corrigé :** La Confession de Westminster (1646), texte officiel d'Églises presbytériennes, dit que la culpabilité de la faute d'Adam est « imputée » à toute sa descendance. Chaque enfant naît donc coupable d'un acte commis avant lui. Or on n'est coupable que de ce que l'on a fait ou pu éviter. Aucun tribunal juste ne condamnerait un nouveau-né pour cela. La Bible dit elle-même que « le fils ne portera pas la faute de son père » (Ézéchiel 18, 20).
+- **Cible précisée :** La culpabilité héritée par imputation directe : l'idée que la faute même d'Adam est comptée à chacun de ses descendants
+- **Réponse, version 3 :** Les défenseurs de cette doctrine ne disent pas que Dieu punit un étranger. Pour eux, Adam agissait comme le représentant de tous : un chef engage son peuple par un traité, même ceux qui ne sont pas encore nés. Augustin va plus loin : nous étions tous en Adam, « nous étions tous cet homme unique ». Dans les deux cas, la faute est comptée comme la nôtre, pas comme celle d'un autre. La même règle sert au salut : la justice du Christ est comptée à des gens qui ne l'ont pas méritée. Refuser la première, c'est devoir expliquer la seconde. Enfin, beaucoup de chrétiens, dont les catholiques, n'enseignent pas une faute personnelle héritée et ne sont pas visés.
+- **Réplique, version 3 :** Un représentant juste est accepté par ceux qu'il engage, ou ne leur transmet que des conséquences. Un enfant peut hériter d'une dette familiale ; on ne dit pas qu'il a mal agi en la signant. Or la Confession sépare elle-même les deux : une nature corrompue est « transmise », une culpabilité est « imputée ». Dire que nous étions tous en Adam ne répond pas mieux : un enfant qui n'existait pas encore n'a rien décidé. Quant au salut, la comparaison ne tient pas : recevoir un cadeau sans l'avoir mérité n'est pas injuste ; recevoir une condamnation sans l'avoir méritée l'est. L'objection ne vise que ceux qui comptent la faute elle-même, et contre eux elle reste entière.
+- **Attaque tentée :** Ni Calvin ni Augustin ne disent que l'enfant est condamné pour l'acte d'un étranger : l'argument vise en fait la doctrine de l'imputation, qu'il ne nomme pas. (type : cible, force : forte)
+- **Défense tentée :** Une partie importante de la tradition chrétienne enseigne que la faute d'Adam est comptée à chaque enfant dès sa naissance. Augustin écrit que tous ont péché dans ce seul homme, même sans y ajouter de péché personnel. La Confession de Westminster dit que la culpabilité de cette faute a été « imputée » à toute sa postérité. Or on ne mérite une peine que pour ce qu'on a fait, voulu ou pu éviter. Cette doctrine est donc injuste.
+- **Faits contrôlés :** Augustin écrit que nous étions tous en cet homme unique, puisque nous étions tous cet homme ; il précise que ce n'était pas encore individuellement, mais par la « nature séminale » d'où nous serions engendrés. [exact] ; Selon la Confession de Westminster (VI, 3), Adam et Ève étant la racine de l'humanité, la culpabilité de ce péché a été imputée, et la même mort dans le péché et la nature corrompue transmises, à toute leur descendance par génération ordinaire. [exact] ; Westminster VI, 3 distingue la culpabilité, imputée, et la mort dans le péché avec la nature corrompue, transmise. [exact] ; Augustin explique que la mort a régné par la faute d'un seul parce que les hommes étaient liés par la mort en cet homme en qui tous ont péché, même sans ajouter de péchés personnels. [exact]
+- **Sources ajoutées :** S-3159, S-3160, S-3161, S-3162
 
 ## O-023 Une faute finie ne mérite pas une peine infinie
 

@@ -164,7 +164,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-029, version 2 (lot R-07)
 
-**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque dit qu'un signe absent ne compte que si on l'attendait. La défense répond par l'Exode : voir n'a pas empêché le veau d'or, donc la clarté ne force personne.
 - **Réponse, version 2 :** L'absence d'un signe ne compte que si ce signe était attendu. Or aucune religion n'annonçait un message codé dans la plus vieille lumière de l'univers : ne rien y trouver n'apprend presque rien. Ensuite, « cela ne lui coûterait rien » suppose que Dieu veut surtout être reconnu comme un fait. Les religions parlent plutôt d'une personne à transformer, et l'on peut savoir que quelqu'un existe sans que cela change rien. Dieu peut aussi vouloir passer par des humains, pour les associer à son œuvre. Un prodige prouverait d'ailleurs une puissance, pas forcément Dieu. Il faut pourtant l'admettre : dire qu'un signe clair supprimerait la liberté est faible, car dans la Bible des témoins de prodiges se révoltent. Un peu plus de clarté semble donc possible, et c'est la vraie force de l'objection.
@@ -175,6 +175,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Un message caché dans la lumière fossile n'était pas attendu, et un prodige public ne crée pas forcément la relation cherchée. Reste une version plus modeste : un peu plus de clarté aiderait ceux qui cherchent sans forcer personne.
 - **Motif de Codex :** Le silence du fond cosmique pèse peu, mais un signe plus clair aiderait celui qui cherche sans l’obliger à aimer. Les deux lectures divergent sur la valeur que Dieu pourrait accorder à une découverte par l’intermédiaire d’autres humains.
 - **Sources ajoutées :** S-136, S-3092
+
+### O-029, version 3 (lot R-13)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** Le mauvais exemple disparaît. L'argument porte sur un signe suffisant pour chaque personne qui cherche. L'attaque demande quel prix un tel signe aurait pour une relation libre.
+- **Élément neuf :** L'exemple du message caché dans le fond du ciel est retiré : Scott et Zibin (2005) montrent qu'il ne pouvait pas être lu à l'identique par tous. Le signe attendu est défini par ce que la tradition annonce elle-même (Romains 1, 19-20).
+- **Argument corrigé :** Un Dieu tout-puissant qui veut être connu de chacun pourrait donner à toute personne qui le cherche sincèrement un signe suffisant pour croire qu'il existe. Ce signe ne la forcerait ni à aimer ni à obéir : dans la Bible, des témoins de prodiges se révoltent. Or nous avons des textes anciens, des témoignages et des expériences privées, et des personnes sincères restent dans le doute après avoir cherché. Cette discrétion s'explique plus simplement s'il n'y a personne.
+- **Réponse, version 3 :** L'argument suppose que Dieu cherche d'abord à faire admettre un fait : « j'existe ». S'il cherche une relation libre, le moment et la manière comptent aussi. Il peut vouloir que les humains se le fassent connaître les uns aux autres, ce qui donne un vrai rôle à leur aide. On ne sait pas non plus si une personne qui cherche encore ne trouvera jamais : sa vie n'est pas finie, et selon beaucoup de croyants la rencontre peut venir après la mort. Pour l'apôtre Paul, le signe est d'ailleurs déjà donné à tous, dans la création. Enfin, « s'explique plus simplement s'il n'y a personne » ne regarde que le doute. Il faudrait compter aussi les très nombreuses personnes qui disent avoir trouvé.
+- **Réplique, version 3 :** Le signe demandé est modeste : assez de lumière pour croire que Dieu existe. Il ne remplace pas la relation, il la rend possible, car on ne peut pas aimer quelqu'un dont on pense qu'il n'existe pas. Si Dieu passe par des humains, il reste à dire pourquoi certains n'en rencontrent aucun de convaincant. S'il attend le bon moment, des gens meurent en cherchant encore ; une rencontre après la mort est possible, mais on l'ajoute pour sauver l'idée. Paul écrit que Dieu se voit clairement dans la création : c'est bien admettre qu'un signe clair était attendu, et beaucoup ne le voient pas. Ceux qui disent avoir trouvé ont trouvé des choses très différentes selon leur pays. Sans Dieu, tout cela n'a rien d'étonnant.
+- **Attaque tentée :** L'exemple du message dans la plus vieille lumière de l'univers ne vaut pas comme recherche d'un signe public ; le reste de l'argument n'en dépend pas. (type : fait, force : moyenne)
+- **Défense tentée :** Un Dieu tout-puissant qui veut que chacun puisse le connaître pourrait donner à toute personne qui le cherche sincèrement un signe suffisant pour croire, sans l'obliger à aimer ni à obéir. Paul affirme d'ailleurs que Dieu s'est rendu clairement visible. Or des personnes sincères cherchent et restent dans le doute. C'est surprenant si ce Dieu existe, et banal s'il n'existe pas.
+- **Faits contrôlés :** Les détails du fond cosmologique dépendent de la position de l'observateur dans l'espace et le temps ; un long message n'y serait pas moins propre à un observateur que des feuilles de thé. [exact] ; Paul écrit que ce qu'on peut connaître de Dieu a été manifesté aux hommes et que ses perfections invisibles se voient clairement depuis la création ; il en conclut qu'ils sont sans excuse. [exact] ; Une prémisse de Schellenberg dit que, si Dieu est à tout moment ouvert à une relation consciente avec toute personne finie capable, alors aucune n'est jamais dans une incroyance sans résistance quant à l'existence de Dieu. « Ne demande pas un prodige » est une lecture de la défense, que ce passage ne dit pas. [imprécis]
+- **Sources ajoutées :** S-135, S-3192, S-185
 
 ## O-030 Dieu se tait même pour ceux qui le cherchent de tout leur cœur
 
@@ -523,7 +537,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-047, version 2 (lot R-11)
 
-**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
+**Verdict de la version 2 :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
 
 - **Résumé de la tentative :** L'attaque montre que « rien n'expliquerait » et « les seuls cas » vont trop loin. La défense garde le constat : les guérisons rapportées ressemblent à celles qui sont possibles sans miracle.
 - **Réponse, version 2 :** L'argument choisit un exemple frappant, puis en fait une règle. Une jambe qui repousse serait très claire, mais ce ne serait pas la seule guérison sans ambiguïté : un œil détruit ou un os disparu qui revient d'un coup le serait aussi. Avant d'écrire que les miracles évitent « les seuls cas sans ambiguïté », il faudrait examiner ces autres cas un par un. L'argument ne le fait pas. De même, « rien n'expliquerait » ce fait est trop fort : celui qui voit les miracles comme des signes rares n'attend pas une guérison dans chaque catégorie. Il reste que l'absence de repousse bien documentée pèse contre un Dieu qui guérirait régulièrement et visiblement sur demande.
@@ -534,6 +548,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Un Dieu qui accorderait régulièrement des guérisons visibles devrait aussi en donner là où le corps ne se répare pas seul, et aucune série documentée n'est proposée. L'idée de signes rares abandonne la régularité visée.
 - **Motif de Codex :** L’absence de repousse bien attestée pèse contre des guérisons régulières sur demande. Pour conclure que toutes les guérisons sans ambiguïté manquent, il faudrait aussi examiner les autres lésions irréversibles.
 - **Sources ajoutées :** S-208
+
+### O-047, version 3 (lot R-12)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** « Jamais » et « les seuls cas sans ambiguïté » disparaissent de l'argument. L'attaque ajoute le dossier Micheli et Calanda ; la défense montre que la limite est reconnue par des historiens favorables à Lourdes.
+- **Élément neuf :** Une étude historique des guérisons de Lourdes les classe « au-delà » du cours de la nature et non « contre » elle, avec la repousse d'un membre pour exemple de ce qui manque. Et un cas de lésion osseuse visible (Micheli) est ajouté du côté de la critique.
+- **Argument corrigé :** On attribue à la prière des guérisons de cancers, de douleurs ou de paralysies, des maux qui peuvent parfois reculer seuls ou avoir été mal diagnostiqués. La repousse d'une jambe amputée serait bien plus difficile à contester, et aucun cas n'en est solidement établi. À Lourdes, des historiens de la médecine classent les guérisons « au-delà » du cours de la nature, mais pas « contre » elle. Si Dieu guérissait régulièrement et visiblement sur demande, cette limite serait très surprenante.
+- **Réponse, version 3 :** La limite est moins nette qu'il n'y paraît. À Lourdes, le dossier de Vittorio Micheli décrit un os du bassin rongé par une tumeur, visible aux rayons X, avec une biopsie, sans rayons ni chimiothérapie. Des médecins ont jugé la guérison inexplicable. En Espagne, des témoins de 1640 et 1641 disent qu'une jambe amputée a été rendue à un jeune homme, à Calanda. Ces cas ne prouvent pas un miracle : le comité est lié au sanctuaire, des tumeurs reculent parfois seules, et le récit de Calanda est isolé et discuté. Mais ils obligent à ouvrir les dossiers un par un. De plus, beaucoup de croyants n'attendent pas des guérisons régulières sur demande : ils parlent de signes rares, et l'argument ne dit rien contre eux.
+- **Réplique, version 3 :** La limite n'est pas inventée par des incroyants. Une étude historique des guérisons de Lourdes les classe « au-delà du cours habituel de la nature », et non « contre la nature ». Pour illustrer ce qui manque, ses auteurs prennent justement la repousse d'un membre amputé. Le cas Micheli entre dans cette série : un os peut se refaire quand la maladie s'arrête, une jambe non. Lourdes est un bon test : beaucoup de malades, un bureau médical, plus d'un siècle de dossiers. Calanda, même vrai, montrerait une exception, pas des guérisons régulières. Un Dieu qui agit rarement, par signes, n'est pas touché, et l'argument ne le vise pas. Celui qui guérirait visiblement et régulièrement sur demande l'est.
+- **Attaque tentée :** « C'est justement là que les guérisons s'arrêtent » est inexact : la liste officielle de Lourdes contient un cas de lésion visible de l'os, que l'argument ne discute pas. (type : fait, force : moyenne)
+- **Défense tentée :** Les guérisons attribuées à la prière concernent surtout des maux qui peuvent reculer, varier ou être mal évalués. La repousse d'un membre amputé, que personne ne pourrait confondre avec une rémission, n'est pas solidement établie. Si Dieu accordait régulièrement des guérisons visibles, cette limite serait étonnante. Elle est attendue si les guérisons rapportées restent dans ce que le corps sait parfois faire.
+- **Faits contrôlés :** Le résumé rapporte une ostéolyse de l'os iliaque et du toit du cotyle vue aux rayons X, une biopsie (du muscle fessier) montrant des cellules d'aspect sarcomateux, ni radiothérapie ni chimiothérapie, et un avis unanime du Comité médical international de Lourdes : guérison médicalement inexplicable. [exact] ; Selon l'étude de François, Sternberg et Fee (2014), les guérisons de Lourdes sont « au-delà du cours naturel de la nature », et non « contraires à la nature » ; la repousse d'un membre amputé est leur exemple du second cas. Texte lu par le défenseur, puis retrouvé dans un compte rendu écrit par un croyant. [imprécis]
+- **Sources ajoutées :** S-3163, S-3164
 
 ## O-048 On compte les prières exaucées et on oublie les autres
 

@@ -1,6 +1,6 @@
 # Tous les arguments, sur une page
 
-261 arguments, une ligne chacun, dont 6 pas encore jugés. Cliquez sur un titre pour lire l'argument, la réponse, la réplique, l'avis des deux juges et les sources.
+281 arguments, une ligne chacun, dont 26 pas encore jugés. Cliquez sur un titre pour lire l'argument, la réponse, la réplique, l'avis des deux juges et les sources.
 
 **Réfuté** : une erreur démontrable. **Affaibli** : ne prouve pas tout ce qu'il annonce. **Ouvert** : chaque camp peut raisonnablement garder sa position. **Tient** : pas de bonne réponse connue, contre la cible précise de l'argument.
 
@@ -325,6 +325,36 @@ Page écrite automatiquement. Pour comprendre la méthode : [Comprendre le proje
 | :--- | :--- | :--- | :--- |
 | P-064 | [Dieu est au-delà de toute description : les objections viseraient une image, pas lui](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Nouvelles.md#p-064-dieu-est-au-delà-de-toute-description--les-objections-viseraient-une-image-pas-lui) | Les objections qui supposent un Dieu semblable à nous, avec un corps, des émotions ou des qualités humaines agrandies ; ce n’est pas une preuve de son existence | Tient |
 | P-065 | [Sans justice finale, la morale nous demanderait l’impossible](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Nouvelles.md#p-065-sans-justice-finale-la-morale-nous-demanderait-limpossible) | Un Dieu juge, qui accorde finalement le bonheur avec la vertu ; chez Kant, une raison pratique d’y croire et non une démonstration | Affaibli |
+
+## Contre Dieu : Affirmations répandues contre Dieu, vérifiées
+
+| Réf. | Argument | Ce qu'il vise | Verdict |
+| :--- | :--- | :--- | :--- |
+| O-197 | [Noël est une fête païenne du Soleil rebaptisée](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues.md#o-197-noël-est-une-fête-païenne-du-soleil-rebaptisée) | L'idée que la date du 25 décembre garde le souvenir de la naissance de Jésus, ou qu'elle n'a rien à voir avec le culte du Soleil ; pas la foi en Jésus | Pas encore jugé |
+| O-198 | [L'Église a brûlé neuf millions de sorcières](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues.md#o-198-léglise-a-brûlé-neuf-millions-de-sorcières) | Le chiffre de neuf millions et l'idée que l'Église seule a mené ces procès ; pas la réalité des bûchers | Pas encore jugé |
+| O-199 | [Giordano Bruno a été brûlé parce qu'il défendait la science](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues.md#o-199-giordano-bruno-a-été-brûlé-parce-quil-défendait-la-science) | L'affirmation que Bruno est mort pour une découverte scientifique ; pas le droit qu'avait l'Église de le brûler | Pas encore jugé |
+| O-200 | [La loi de Moïse est copiée sur le code de Hammurabi](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues.md#o-200-la-loi-de-moïse-est-copiée-sur-le-code-de-hammurabi) | L'idée que la loi de l'Exode a été dictée par Dieu sans source humaine ; juive et chrétienne | Pas encore jugé |
+| O-201 | [Les parts d'héritage du Coran dépassent le total à partager](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues.md#o-201-les-parts-dhéritage-du-coran-dépassent-le-total-à-partager) | Le Coran comme texte sans erreur dont les parts s'appliqueraient telles quelles | Pas encore jugé |
+| O-202 | [Selon le Coran, le soleil se couche dans une source boueuse](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues.md#o-202-selon-le-coran-le-soleil-se-couche-dans-une-source-boueuse) | Le Coran comme texte exempt d'erreur sur la nature | Pas encore jugé |
+| O-203 | [Allah est un ancien dieu de la Lune](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues.md#o-203-allah-est-un-ancien-dieu-de-la-lune) | L'affirmation que le Dieu de l'islam est à l'origine un dieu de la Lune | Pas encore jugé |
+| O-204 | [Mahomet n'a jamais existé](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues.md#o-204-mahomet-na-jamais-existé) | L'existence d'un homme nommé Mahomet à l'origine du mouvement ; pas les détails de sa biographie ni sa mission | Pas encore jugé |
+| O-205 | [L'hindouisme fait des castes un ordre voulu depuis la création](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues.md#o-205-lhindouisme-fait-des-castes-un-ordre-voulu-depuis-la-création) | L'idée qu'un ordre sacré assigne à chacun sa place par la naissance ; une doctrine, pas les hindous | Pas encore jugé |
+| O-206 | [Les prisons sont pleines de croyants et presque vides d'athées](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues.md#o-206-les-prisons-sont-pleines-de-croyants-et-presque-vides-dathées) | Le passage des chiffres des prisons à la conclusion que la foi pousse au crime ou que l'incroyance en protège | Pas encore jugé |
+
+## Pour Dieu : Affirmations répandues pour Dieu, vérifiées
+
+| Réf. | Argument | Ce qu'il vise | Verdict |
+| :--- | :--- | :--- | :--- |
+| P-072 | [Einstein croyait en Dieu](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues.md#p-072-einstein-croyait-en-dieu) | L’idée qu’un Dieu est compatible avec la science et même suggéré par elle, sur l’autorité d’Einstein | Pas encore jugé |
+| P-073 | [Darwin est revenu à la foi sur son lit de mort](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues.md#p-073-darwin-est-revenu-à-la-foi-sur-son-lit-de-mort) | La valeur de la théorie de l’évolution et de l’incroyance, par un prétendu retournement de son auteur | Pas encore jugé |
+| P-074 | [Les fondateurs de la science moderne croyaient en Dieu](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues.md#p-074-les-fondateurs-de-la-science-moderne-croyaient-en-dieu) | L’accord entre foi et science, et, par là, la crédibilité de la croyance en Dieu | Pas encore jugé |
+| P-075 | [Ce sont les régimes athées qui ont le plus tué](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues.md#p-075-ce-sont-les-régimes-athées-qui-ont-le-plus-tué) | La thèse selon laquelle un monde sans religion serait moins violent, et la valeur morale de l’athéisme | Pas encore jugé |
+| P-076 | [L’arche de Noé a été retrouvée à Durupınar, en Turquie](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues.md#p-076-larche-de-noé-a-été-retrouvée-à-durupınar-en-turquie) | La vérité historique du récit de l’arche, et par là la fiabilité de la Bible et du Coran sur ce point | Pas encore jugé |
+| P-077 | [Le Coran est construit sur le nombre 19, preuve qu’il vient de Dieu](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues.md#p-077-le-coran-est-construit-sur-le-nombre-19-preuve-quil-vient-de-dieu) | L’origine divine du Coran, prouvée par un code chiffré dans son texte | Pas encore jugé |
+| P-078 | [Le Coran annonce l’expansion de l’univers](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues.md#p-078-le-coran-annonce-lexpansion-de-lunivers) | L’origine divine du Coran, par une connaissance scientifique en avance sur son temps | Pas encore jugé |
+| P-079 | [Le Coran dit que le fer est descendu du ciel, et la science le confirme](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues.md#p-079-le-coran-dit-que-le-fer-est-descendu-du-ciel-et-la-science-le-confirme) | L’origine divine du Coran, par une connaissance de l’origine stellaire du fer | Pas encore jugé |
+| P-080 | [En 1995, les statues de Ganesh ont bu du lait](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues.md#p-080-en-1995-les-statues-de-ganesh-ont-bu-du-lait) | L’intervention d’une divinité hindoue dans le monde, constatée par des témoins | Pas encore jugé |
+| P-081 | [Les Védas connaissaient la vitesse de la lumière](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues.md#p-081-les-védas-connaissaient-la-vitesse-de-la-lumière) | Le caractère révélé ou surhumain du savoir des Védas | Pas encore jugé |
 
 ## Contre Dieu : Thèses resserrées après un désaccord entre juges
 

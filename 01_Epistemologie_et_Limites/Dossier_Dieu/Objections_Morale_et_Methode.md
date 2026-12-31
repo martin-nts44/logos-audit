@@ -72,7 +72,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-152, version 2 (lot R-06)
 
-**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque montre que tout dépend du signe que l'on attendait. La défense s'appuie sur des religions qui annoncent un Dieu désireux d'être connu. Le titre reste trop fort.
 - **Réponse, version 2 :** Le principe est bon, mais l'exemple de l'éléphant triche un peu : nous savons exactement ce qu'un éléphant ferait voir. Pour Dieu, c'est la question. Partons d'une chance sur deux. S'il devait laisser une preuve claire dans 90 % des cas, ne rien trouver le fait tomber à 9 %. S'il n'avait aucune raison d'en laisser, on reste à 50 %. Le résultat dépend donc du chiffre choisi. De plus, « on n'en trouve pas » est contesté : les croyants citent des indices, discutables mais pas inexistants. Dire qu'ils sont mauvais demande de les examiner un par un. L'argument pèse surtout contre un Dieu qui voudrait une preuve évidente pour tous ; il ne dit presque rien d'un créateur discret.
@@ -83,6 +83,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** L'absence de trace ne pèse qu'à la mesure de ce qu'on attendait, et cette attente n'est pas chiffrable comme pour un éléphant. L'argument abaisse la probabilité d'un Dieu voulant être évident pour tous, sans établir son inexistence.
 - **Motif de Codex :** Les écarts entre pays et les recherches sincères restées vaines surprennent si Dieu veut rendre sa présence reconnaissable à chacun. Le poids de ces absences dépend de la clarté des signes que ce désir devrait entraîner.
 - **Sources ajoutées :** S-185
+
+### O-152, version 3 (lot R-13)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'image de l'éléphant est remplacée par un calcul dont les hypothèses sont dites. L'attaque montre que la conclusion dépend du point de départ ; la défense montre ce qu'il faut soutenir pour y échapper.
+- **Élément neuf :** L'inégalité exacte est écrite : l'absence divise les chances selon (1 - p) / (1 - q). Elle donne le sens, la force, et le seuil à partir duquel « probablement pas » devient juste.
+- **Argument corrigé :** L'absence de preuve compte quand on devrait en trouver une. Plus un signe est attendu, plus son absence pèse. Un Dieu qui agit et veut être connu de tous laisserait très probablement des signes que chacun puisse reconnaître. Or des personnes sincères cherchent et n'en trouvent pas. Si l'on part d'une chance sur deux, et si un tel Dieu avait 90 % de chances de laisser un signe clair, l'absence de ce signe fait tomber sa probabilité à 9 %. Un tel Dieu n'existe donc probablement pas.
+- **Réponse, version 3 :** Le calcul est juste, mais il dépend de deux chiffres que personne ne connaît. Celui qui part de 80 %, à cause d'autres raisons de croire, ne tombe sous 50 % que si Dieu avait plus de 75 % de chances de laisser un signe clair pour tous. Et pourquoi 90 % ? Un Dieu peut vouloir être cherché, se faire connaître par d'autres humains ou au bon moment. S'il n'avait que 20 % de chances de donner un tel signe, l'absence ferait passer de 50 % à 44 % : presque rien. Le philosophe Elliott Sober fait la même mise en garde : une absence peut être un indice réel mais négligeable. L'argument montre dans quel sens l'absence pèse. « Probablement pas » n'en découle qu'avec des chiffres choisis d'avance.
+- **Réplique, version 3 :** On n'a pas besoin du chiffre exact pour voir l'essentiel. L'absence de signe ne compte pour rien seulement si un Dieu désireux d'être connu de tous ne rend pas un signe clair plus probable que s'il n'y avait pas de Dieu. Descendre à 20 %, c'est dire que ce Dieu veut être connu de chacun et que, quatre fois sur cinq, il ne le fait pas : le mot « veut » perd presque son sens. Or la cible est ce Dieu-là, pas un créateur discret. Il est vrai que d'autres raisons de croire peuvent remonter la probabilité ; elles sont à examiner à part. Mais on ne peut pas dire à la fois qu'il veut se faire reconnaître de tous, et que son absence de signe pour ceux qui cherchent n'a rien d'étonnant.
+- **Attaque tentée :** L'absence de trace fait baisser la probabilité, mais « il n'existe probablement pas » demande en plus un seuil que l'argument ne donne pas. Le titre, lui, conclut trop. (type : logique, force : forte)
+- **Défense tentée :** Ne pas trouver un signe baisse la probabilité d'une idée dès que ce signe était plus attendu si l'idée est vraie que si elle est fausse. Or un Dieu qui veut être connu de tous rend plus attendu un signe que chacun puisse reconnaître. Des personnes sincères cherchent et n'en trouvent pas. Ce Dieu-là devient donc moins probable. La force de la baisse dépend de la clarté attendue ; son sens, non.
+- **Faits contrôlés :** Sober montre que l'absence de preuve est parfois un indice d'absence, et demande quand cet indice est important et quand il est négligeable. [exact] ; Sober montre que le slogan est parfois vrai et parfois faux ; au-delà des cas où l'on est sûr d'avoir (ou de ne pas avoir) l'indice si la chose était vraie, il étudie les cas intermédiaires, où l'absence peut compter comme preuve d'absence, fortement ou de façon négligeable, selon les probabilités. [imprécis]
+- **Sources ajoutées :** S-3201
 
 ## O-153 Une affirmation extraordinaire demande des preuves extraordinaires
 
@@ -349,7 +363,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-164, version 2 (lot R-09)
 
-**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
+**Verdict de la version 2 :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
 
 - **Résumé de la tentative :** L'attaque montre que l'étude compare des degrés de religiosité, pas des croyants et des non-croyants. La défense garde la version simple : des non-croyants agissent bien, donc croire n'est pas nécessaire pour cela.
 - **Réponse, version 2 :** L'étude ne mesure pas exactement ce que le titre annonce. Elle relie un degré de religiosité à la conduite ; elle ne compare pas simplement des croyants à des non-croyants. Une personne peu pratiquante peut croire en Dieu, et les auteurs signalent de fortes différences entre les résultats. Le 0,06 ne donne donc pas directement l'écart moral entre les deux groupes, encore moins l'effet de la foi. Le titre est aussi trop absolu, car le lien trouvé est petit mais positif. En revanche, la conclusion modeste ne dépend pas de ce chiffre : s'il existe des non-croyants qui agissent bien, croire n'est pas nécessaire pour bien agir. C'est ce point simple qui résiste.
@@ -360,6 +374,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Le lien de 0,06 mesure la religiosité et non l'écart entre croyants et non-croyants, donc le titre est trop fort. Mais la cible est la nécessité de croire, et l'existence de non-croyants qui agissent bien suffit à l'écarter.
 - **Motif de Codex :** Un faible lien entre degré de religiosité et bonnes actions renseigne peu sur le cas précis des personnes sans croyance en Dieu. Un seul exemple de bonne conduite chez elles suffirait, mais le chiffre global ne le fournit pas.
 - **Sources ajoutées :** S-3125, S-3126
+
+### O-164, version 3 (lot R-12)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** Le chiffre de 0,06, qui compare des degrés de religiosité, ne portait pas sur la cible. Deux études plus directes le complètent, dont une qui va un peu en sens contraire et qui est dite.
+- **Élément neuf :** Deux mesures plus directes : 1 252 personnes suivies au quotidien (religieux et non religieux ne diffèrent pas), et des dons d'argent réel selon la croyance en Dieu (petit avantage aux croyants, lien d'environ 0,12).
+- **Argument corrigé :** Dans 34 pays sondés, 45 % des gens (médiane) disent qu'il faut croire en Dieu pour être moral. Les mesures ne suivent pas. Quand on suit 1 252 personnes dans leur vie quotidienne, religieux et non religieux rapportent autant d'actes bons et mauvais. Une synthèse de 237 échantillons trouve un lien positif mais très faible, 0,06, entre le degré de religiosité et les bonnes actions observées. Les croyants donnent un peu plus dans certains tests, mais l'écart est petit. On peut donc bien agir sans croire.
+- **Réponse, version 3 :** Ces études mesurent de petits écarts de moyenne, et elles ne mesurent pas tout. Dans la vie quotidienne, les gens racontent eux-mêmes leurs actes, et chacun peut se donner le beau rôle. « Non religieux » ne veut pas dire « sans croyance en Dieu » : beaucoup croient sans pratiquer. Quand on regarde la croyance elle-même et de l'argent réellement donné, les croyants donnent un peu plus, avec un lien d'environ 0,12. Un croyant peut ajouter que les incroyants étudiés ont grandi dans des sociétés façonnées par la religion : leur conduite ne dit pas ce que serait une morale sans elle. Le titre, « ne sont pas meilleurs », va donc un peu plus loin que les chiffres.
+- **Réplique, version 3 :** Le petit avantage des croyants dans les jeux d'argent est réel, et il faut le dire. Il devient d'ailleurs peu sûr, dans la même étude, quand on tient compte de l'âge, du milieu et de la façon de raisonner. Mais la cible n'est pas « les croyants donnent-ils un peu plus ? ». C'est « faut-il croire en Dieu pour bien se conduire ? ». Pour le soutenir, il faudrait que ceux qui ne croient pas se conduisent nettement mal. Or leurs dons, leurs actes rapportés et leur conduite observée sont tout proches de ceux des croyants. L'idée d'un héritage religieux de la société est possible, mais elle change la thèse : ce ne serait plus la croyance de chacun qui serait nécessaire, seulement une histoire commune.
+- **Attaque tentée :** L'argument appuie sa conclusion sur une mesure qui ne porte pas sur elle : le chiffre de 0,06 compare des degrés de religiosité, pas des personnes avec et sans religion. (type : source, force : moyenne)
+- **Défense tentée :** L'idée visée est qu'il faut croire en Dieu pour bien se conduire. Or, quand on a suivi 1 252 adultes dans leur vie de tous les jours, personnes religieuses et non religieuses ne différaient ni par la fréquence ni par la qualité de leurs actes moraux ou immoraux. D'autres tests trouvent un petit avantage chez les croyants, jamais un gouffre. La foi n'est donc pas une condition nécessaire pour bien agir.
+- **Faits contrôlés :** Sur 1 252 personnes interrogées à plusieurs reprises au quotidien, religieux et non religieux ne différaient ni par la probabilité ni par la qualité des actes moraux et immoraux commis (actes déclarés par les participants). [exact] ; Même phrase que pour le fait 21 : c'est la même étude et le même résultat. [exact] ; Étude 1 (N = 15 827) : r = 0,122 entre croyance et don, robuste aux données démographiques. Étude 2 (N = 2 334) : r = 0,106 ; le lien baisse de 34 % avec le style cognitif contrôlé, et devient non significatif en ajoutant les données démographiques. [exact]
+- **Sources ajoutées :** S-3178, S-3179
 
 ## O-165 Adorer un Dieu, c'est renoncer à juger par soi-même
 
@@ -466,7 +494,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-170, version 2 (lot R-11)
 
-**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
+**Verdict de la version 2 :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
 
 - **Résumé de la tentative :** L'attaque montre que la déclaration du Vatican de 2023 porte sur les terres des peuples autochtones, pas sur l'esclavage. La défense garde les baptistes du Sud et la lettre papale de 1839.
 - **Réponse, version 2 :** Un des deux exemples ne prouve pas ce qu'on lui fait dire. La déclaration du Vatican de 2023 traite de la « doctrine de la découverte », c'est-à-dire du droit que des colons s'attribuaient sur les terres des peuples autochtones. Elle reconnaît que des bulles n'ont pas assez respecté l'égale dignité de ces peuples, et demande pardon. Ce n'est pas un aveu d'avoir justifié l'esclavage ; le texte rappelle même que des papes l'ont condamné. Pour ce point, il faudrait citer directement les bulles du XVe siècle et ce qu'elles autorisaient. L'exemple des baptistes du Sud suffit à montrer qu'une Église a failli. Il ne suffit pas, seul, à juger toutes « les Églises » du titre.
@@ -477,6 +505,21 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Des institutions chrétiennes ont défendu l'esclavage avec des arguments religieux, comme l'ont reconnu les baptistes du Sud ; la direction donnée n'était donc ni claire ni sûre. L'exemple du Vatican est mal employé, mais la conclusion n'en dépend pas.
 - **Motif de Codex :** L’aveu des baptistes du Sud établit une défaillance institutionnelle précise. La déclaration sur les terres autochtones ne suffit pas à étendre ce constat sur l’esclavage à l’ensemble des Églises.
 - **Sources ajoutées :** S-3139, S-3140
+
+### O-170, version 3 (lot R-12)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'exemple du Vatican en 2023 (les terres) est remplacé par les bulles qui parlent bien d'esclavage. L'attaque ajoute les condamnations chrétiennes, de Grégoire de Nysse à Grégoire XVI.
+- **Élément neuf :** Le latin des bulles de Nicolas V (1452 et 1455) : « in perpetuam servitutem redigendi », réduire en servitude perpétuelle. Et la contre-preuve : Grégoire de Nysse au IVe siècle, Paul III en 1537.
+- **Argument corrigé :** Posséder un être humain est un mal évident. Si Dieu guidait ses Églises, elles l'auraient dit nettement dès le début. Or, en 1452 et 1455, des bulles du pape Nicolas V accordent au roi du Portugal le droit de réduire des musulmans et des païens « en servitude perpétuelle ». Et la grande Convention baptiste du Sud, aux États-Unis, reconnaît que l'esclavage a joué un rôle dans sa fondation en 1845. D'autres papes et d'autres chrétiens ont combattu l'esclavage : sur ce mal, les Églises n'ont pas donné une direction claire et sûre.
+- **Cible précisée :** L'idée que les grandes Églises ont été, sur l'esclavage, des guides moraux clairs et sûrs ; pas l'existence de Dieu
+- **Réponse, version 3 :** Le dossier a deux faces. Dès le IVe siècle, l'évêque Grégoire de Nysse demande à quel prix on peut acheter un être fait à l'image de Dieu, et accuse le maître de légiférer contre Dieu. En 1537, le pape Paul III écrit que les Indiens ne doivent en aucun cas être privés de leur liberté. En 1839, Grégoire XVI condamne la traite. Les bulles de 1452 et 1455 accordent un droit à un roi en guerre : ce n'est pas une leçon de morale adressée à tous les fidèles. Deux exemples ne valent pas non plus pour toutes les Églises. Et une Église peut se dire guidée dans sa foi tout en reconnaissant que ses chefs ont gravement péché.
+- **Réplique, version 3 :** Ces voix honorent ceux qui les ont portées, et il faut les citer. Mais elles montrent aussi que la vérité était accessible : si un évêque voyait déjà le mal au IVe siècle, pourquoi un pape l'autorise-t-il au XVe ? La bulle de 1455 n'est pas un simple papier politique : elle se dit donnée « par autorité apostolique » et « dans la plénitude du pouvoir apostolique », et elle parle de réduire des personnes en servitude perpétuelle. Autoriser, puis condamner plus tard, ce n'est pas être un guide clair et sûr. On peut répondre que les chefs ont péché ; alors le fidèle de l'époque n'avait aucun moyen sûr de savoir quand les suivre. C'est tout ce que dit l'argument, qui ne touche pas l'existence de Dieu.
+- **Attaque tentée :** La déclaration vaticane de 2023 est un mauvais témoin sur l'esclavage, et « les Églises » du titre efface des condamnations chrétiennes très anciennes. (type : source, force : moyenne)
+- **Défense tentée :** Posséder un être humain est un mal grave, et un guide moral sûr l'aurait dit nettement. Or en 1452 et 1455, des bulles du pape Nicolas V accordent au roi du Portugal le droit de réduire des musulmans et des païens « en servitude perpétuelle ». En 1845, la Convention baptiste du Sud naît en partie de la défense de l'esclavage. Ce sont des actes officiels d'Églises, pas des écarts de fidèles isolés.
+- **Faits contrôlés :** Romanus Pontifex (1455) rappelle la faculté déjà accordée au roi Alphonse de soumettre les Sarrasins, les païens et les autres ennemis du Christ et de « réduire leurs personnes en servitude perpétuelle » (illorumque personas in perpetuam servitutem redigendi) : la phrase ne vise pas des personnes quelconques. [imprécis] ; Grégoire de Nysse reproche au maître de condamner à l'esclavage un homme dont la nature est libre et douée de volonté propre, et de légiférer en concurrence avec Dieu en renversant sa loi pour l'espèce humaine. [exact] ; Romanus Pontifex rappelle cette faculté contre « les Sarrasins, les païens et les autres ennemis du Christ » ; la bulle du 18 juin 1452 (Dum Diversas), citée en note par Davenport d'après Jordão, l'accorde contre « les Sarrasins, les païens, les autres infidèles et ennemis du Christ » avec la même formule : illorumque personas in perpetuam servitutem redigendi, « et de réduire leurs personnes en servitude (esclavage) perpétuelle ». [exact]
+- **Sources ajoutées :** S-3180, S-3181
 
 ## O-171 Les abus sexuels et leur couverture par l'Église
 

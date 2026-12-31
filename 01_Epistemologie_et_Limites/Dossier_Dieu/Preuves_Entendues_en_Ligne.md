@@ -57,6 +57,19 @@ tags: [recherche, dieu, dossier, pour]
 - **Entendu dans :** [V-02 à 1:41](https://www.youtube.com/watch?v=0AhcTJZjvs0&t=101s)
 - **Sources :** S-2751, S-2750, S-2109, S-499, S-2752, S-500, S-025
 
+### P-052, version 2 (lot R-13)
+
+**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+
+- **Résumé de la tentative :** L'argument garde son texte. L'attaque donne un contre-modèle simple à la phrase centrale. La défense l'admet et garde l'énigme du compte à rebours, qui relève d'un autre principe.
+- **Élément neuf :** Un contre-exemple exact à la phrase « car on peut toujours ajouter un pas » : les nombres …, -3, -2, -1, 0. Et la cohérence de tous les comptes décalés est vérifiée en Lean (Passe_Infini.lean) : la logique seule n'exclut rien.
+- **Critique, version 2 :** La preuve tient en une phrase : une suite faite pas à pas n'est jamais une infinité achevée, « car on peut toujours ajouter un pas ». Or ce « car » ne marche pas. Prenons les nombres …, -3, -2, -1, 0. Chacun suit le précédent, on peut encore ajouter 1, et la suite est déjà infinie. Pouvoir ajouter un pas montre qu'elle n'a pas de fin, pas qu'elle est finie. La phrase n'est vraie que d'une suite qui a un premier pas, et c'est justement ce qu'il fallait prouver. Wes Morriston fait la même remarque contre William Craig. L'énigme du compte à rebours demande pourquoi il finit aujourd'hui ; elle ne montre aucune contradiction. Cela ne dit pas que le passé est infini : d'autres arguments peuvent soutenir un commencement.
+- **Réplique, version 2 :** Reconnaissons ce qui est perdu : on ne peut pas tirer une contradiction de « sans commencement ». Chaque jour passé est à une distance finie du nôtre. Mais l'énigme demeure. Quelqu'un compte à rebours depuis toujours et dit « zéro » aujourd'hui. Un autre, tout pareil, dirait « zéro » demain. Les deux histoires sont cohérentes, et aucun moment du passé n'explique la différence, car chaque étape renvoie à la précédente. Même Alex Malpass, qui critique l'argument, trouve assez étrange l'idée de finir un compte que l'on n'a jamais commencé. Celui qui pense que les faits de ce genre ont une raison a donc un motif de préférer un passé fini. Mais c'est alors ce principe qui parle, et non plus l'impossibilité de la traversée.
+- **Attaque tentée :** « On peut toujours ajouter un pas » ne prouve pas qu'une suite est finie : une suite infinie sans début reçoit elle aussi un pas de plus chaque jour. (type : logique, force : decisive)
+- **Défense tentée :** Une suite formée pas à pas depuis un départ n'est jamais infinie. Un passé sans départ échappe à cette règle, mais il laisse une énigme : un compte à rebours mené depuis toujours finit aujourd'hui, alors qu'un compte décalé d'un jour serait tout aussi cohérent. Rien dans son histoire ne dit pourquoi aujourd'hui. Si tout fait de ce genre a une explication, un passé formé ainsi, sans commencement, devient difficile à admettre.
+- **Faits contrôlés :** Morriston : de l'impossibilité de finir une infinité en partant d'un membre, il suit seulement qu'une série infinie ne peut pas être formée par une addition qui a un premier membre. [exact] ; Malpass admet qu'il y a quelque chose d'assez étrange à avoir toujours compté à rebours sans jamais avoir commencé ; il ajoute qu'invoquer ici le principe « on ne peut achever que ce qu'on a commencé » semble être une pétition de principe. [imprécis] ; Morriston répond que l'impossibilité ne vaut que pour une suite ajoutée à partir d'un premier membre, et demande pourquoi une suite sans premier membre ne pourrait pas être formée ainsi. [exact]
+- **Sources ajoutées :** S-499, S-025
+
 ## P-053 L’idée d’infini ne peut venir que d’un être infini (Descartes)
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : affaibli ; juge 2, Codex : ouvert)

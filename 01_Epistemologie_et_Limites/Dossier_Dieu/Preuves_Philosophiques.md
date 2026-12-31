@@ -100,7 +100,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-003, version 2 (lot R-07)
 
-**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque montre que les axiomes accordent déjà que Dieu est possible. La défense garde une valeur modeste : l'endroit exact du désaccord. La déduction et l'effondrement sont vérifiés en Lean dans ce dépôt.
 - **Critique, version 2 :** La déduction corrigée par Dana Scott est juste ; le problème est dans les points de départ. Selon ces règles, une propriété impossible ne peut pas être « positive ». Dire qu'être divin est positif, c'est donc déjà admettre qu'un être divin est possible. Or c'est la seule chose que l'incroyant conteste, et aucun test indépendant ne dit quelles propriétés sont positives. Deuxième souci : avec ces axiomes, tout ce qui est vrai devient nécessaire, y compris votre petit déjeuner de ce matin. Des variantes évitent cet effet, mais pas le premier problème. Enfin, le manuscrit de 1970, pris à la lettre, se contredisait, ce qu'un programme a découvert. L'argument reste un bel objet logique, pas une raison de changer d'avis.
@@ -111,6 +111,20 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif de Claude :** La déduction est valide, mais admettre qu'être divin est « positif » engage déjà la possibilité de Dieu, que l'incroyant refuse. Les variantes règlent l'effondrement des modalités, pas ce désaccord sur les axiomes.
 - **Motif de Codex :** La déduction corrigée établit ce qui suit des axiomes. Les variantes qui évitent de rendre chaque fait nécessaire ne donnent toujours pas de raison indépendante de tenir la réunion de toutes les perfections pour une propriété positive.
 - **Sources ajoutées :** S-024, S-030
+
+### P-003, version 3 (lot R-12)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'attaque prouve que les règles ne disent pas ce qu'est une perfection : un caillou les satisfait. La défense répond que le sens de « positif » vient de l'extérieur, et montre ce que la preuve démontre vraiment.
+- **Élément neuf :** Démontré en Lean, sans aucun axiome ajouté (fichier Caillou.lean) : quel que soit l'objet choisi, un caillou par exemple, on peut satisfaire toutes les règles de Gödel et Scott, ou d'Anderson, avec cet objet pour seul être « divin ». Et, du côté de la défense : deux perfections sont toujours compatibles, c'est démontré et non posé.
+- **Argument corrigé :** Certaines propriétés sont « positives », comme des perfections. Une propriété ou sa négation est positive, jamais les deux, et ce qui découle d'une propriété positive l'est aussi. Deux perfections ne peuvent donc jamais s'exclure. Si l'on accorde en plus que les avoir toutes est encore une perfection, et qu'exister nécessairement en est une, on déduit qu'un être divin est possible, puis qu'il existe nécessairement. Qui refuse la conclusion doit dire lequel de ces axiomes il rejette.
+- **Critique, version 3 :** La preuve est valide, mais ses règles ne disent pas ce qu'est une perfection. On peut le démontrer (preuve vérifiée par ordinateur pour ce dossier). Prenez un objet quelconque, par exemple un caillou. Appelez « positif » ce que ce caillou possède dans tous les mondes possibles. Toutes les règles sont alors respectées, dans la version de Gödel corrigée par Scott, avec un seul monde, comme dans celle d'Anderson, avec autant de mondes que l'on veut. Et l'être « divin » de la preuve est ce caillou, lui seul. La bonté, le savoir et la puissance n'y sont pour rien : il faut les ajouter de l'extérieur, puis les défendre. Un incroyant peut donc accepter toute la logique sans rien accorder sur Dieu.
+- **Réplique, version 3 :** Le caillou montre que les règles seules ne fixent pas le sens de « positif ». Le défenseur l'accorde : des axiomes ont souvent des modèles étranges, même en arithmétique. Mais Gödel ne parle pas d'un mot vide. Est positive une perfection, ce qu'il vaut mieux avoir que ne pas avoir. « Être ce caillou » n'en est pas une : ce modèle n'est donc pas le bon. Avec ce sens, la preuve apporte quelque chose. Deux perfections quelconques, comme le savoir et la bonté, sont toujours compatibles : c'est démontré, pas posé. Il reste à accorder que de telles perfections existent, et que les avoir toutes en est encore une. Le désaccord se trouve là, et il est plus précis que « Dieu est-il possible ? ». Ce n'est pas une preuve pour qui refuse ces deux points.
+- **Attaque tentée :** Les axiomes n'imposent aucun contenu divin au mot « positif » : un simple caillou peut les satisfaire tous. (type : logique, force : forte)
+- **Défense tentée :** Si les propriétés positives respectent quelques règles simples, si l'ensemble de ces perfections est lui-même positif et si exister nécessairement en est une, alors un être divin existe nécessairement. La déduction est vérifiée par ordinateur, et des versions récentes évitent que toute vérité devienne nécessaire. Refuser la conclusion oblige à refuser un axiome précis.
+- **Faits contrôlés :** Selon la SEP, à moins qu'on dispose d'un moyen indépendant et sans pétition de principe de reconnaître les propriétés positives, les arguments de type gödelien semblent perdus ; les axiomes n'en disent pas le contenu, mais l'article examine ensuite des propositions (dont les cinq discutées par Pruss). La conclusion est conditionnelle. [imprécis] ; La variante simplifiée est valide dès les logiques K ou KT, sans effondrement modal et sans les prédicats d'essence et d'existence nécessaire ; l'auteur laisse à la philosophie et à la théologie la question de son pouvoir de persuasion. [exact]
+- **Sources ajoutées :** S-024, S-3182
 
 ## P-004 Premier moteur et cause première
 
@@ -187,7 +201,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-007, version 2 (lot R-01)
 
-**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque conteste la mesure des « mondes possibles ». La défense renonce au chiffre et garde une simple comparaison entre deux explications.
 - **Critique, version 2 :** Dire qu'un monde sans lois serait « de loin le cas le plus probable » demande de compter les mondes possibles et de donner à chacun le même poids. Personne ne sait justifier ce poids, et les auteurs modernes de l'argument reconnaissent que ce principe a des objections bien connues. Sans lui, il reste une question légitime (pourquoi des lois ?), mais plus de comparaison chiffrée. La suite boite aussi : nous avons besoin de régularités pour atteindre nos buts parce que nos moyens sont limités. Une volonté assez puissante pour créer les lois pourrait viser ses buts directement. Enfin, Thomas d'Aquin raisonnait autrement : des corps sans pensée tendent vers un bien. Ce n'est pas un calcul de chances.
@@ -198,6 +212,20 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif de Claude :** Dire que le désordre serait de loin le plus probable demande un poids sur les mondes possibles que personne ne sait fonder. La comparaison plus simple de la réplique reste défendable, mais elle suppose qu'un fait premier explique moins bien qu'un esprit, ce que l'autre camp refuse avec de bonnes raisons.
 - **Motif de Codex :** Avec une pièce équilibrée, on sait pourquoi il serait surprenant d’obtenir mille fois pile de suite. Rien de comparable ne montre que l’ordre serait rare sans intelligence, ni qu’un créateur capable d’agir directement aurait besoin de lois stables.
 - **Sources ajoutées :** S-354
+
+### P-007, version 3 (lot R-12)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** La formule « de loin le plus probable » disparaît. L'attaque montre qu'elle repose sur un compte qui interdirait toute science ; la défense compare des explications sans chiffre.
+- **Élément neuf :** Du côté de l'attaque, un pas de logique : le poids égal donné à tous les mondes, qui rend l'ordre étonnant, empêche aussi d'apprendre du passé. Du côté de la défense : la régularité fait partie du contenu de presque tout but, elle n'est pas un outil.
+- **Argument corrigé :** Des corps sans intelligence se comportent partout de la même façon, et cela depuis des milliards d'années. Pourquoi y a-t-il des régularités, et non un désordre ? Les poser comme un fait premier n'en donne aucune raison. Une volonté qui a des buts en donne une : presque tout but, comme faire exister des êtres capables d'apprendre et de choisir, contient déjà de la régularité. Une intelligence explique donc mieux qu'il y ait des lois que l'absence de toute explication.
+- **Critique, version 3 :** On ne peut pas dire que l'ordre était improbable sans dire selon quel compte. Donnez le même poids à chaque histoire possible du monde : l'ordre paraît incroyable, mais mille levers de soleil ne rendent plus le suivant plus probable, et l'on ne peut rien apprendre du passé. Donnez plus de poids aux mondes réguliers : la science redevient possible, mais l'ordre cesse d'être surprenant. Reste la question : pourquoi des lois ? Répondre « une volonté » déplace le fait premier. Un esprit qui a des buts stables, qui prévoit et qui réussit toujours est déjà une régularité, et personne ne l'explique. L'incroyant peut s'arrêter aux lois, que l'on observe, plutôt qu'à un esprit que l'on n'observe pas.
+- **Réplique, version 3 :** Le défenseur abandonne le compte des mondes possibles et compare des explications. Il faut bien s'arrêter quelque part, mais tous les points d'arrêt ne se valent pas. Des lois premières ne donnent de raison à rien. Une volonté en donne une, par ce qu'elle cherche : un être qui apprend, qui prévoit et qui répond de ses actes ne peut pas vivre là où rien ne se répète. La régularité n'est donc pas un outil dont un tout-puissant aurait besoin, elle fait partie du but. Les autres explications ont aussi leurs trous : dire que les choses ont telles « dispositions » rend mal compte de lois qui portent sur un trajet entier, comme le principe de moindre action. Que l'esprit soit lui-même un fait premier, il faut l'accorder. L'indice reste modeste.
+- **Attaque tentée :** Le poids égal donné à tous les mondes, qui rend l'ordre « de loin » improbable, est aussi un poids qui empêche d'apprendre quoi que ce soit de l'expérience. (type : logique, force : forte)
+- **Défense tentée :** La nature suit partout des régularités stables, que la science décrit par des lois générales. Les théories rivales des lois les constatent, les posent au départ ou les expliquent mal. Une intelligence, elle, a une raison d'en vouloir : presque tous les buts d'un esprit, comme faire exister des êtres qui apprennent et choisissent, contiennent déjà de la régularité. L'ordre du monde est donc un indice en faveur d'une intelligence.
+- **Faits contrôlés :** La mesure m* de Carnap donne le même poids à chaque description de structure, donc plus de poids aux descriptions d'état homogènes, ce qui permet d'apprendre de l'expérience. [exact] ; La SEP, dans son exposé des critiques de Hildebrand et Metcalf contre les théories des lois, juge peu clair comment des dispositions, locales et instantanées, fonderaient des principes de moindre action qui sélectionnent un trajet entier. [exact] ; Hildebrand et Metcalf soutiennent que la grande majorité des buts d'ordre supérieur qu'un esprit pourrait avoir exigent des régularités. [exact]
+- **Sources ajoutées :** S-3183, S-354
 
 ## P-008 Tout ce qui commence a une cause (kalam)
 
@@ -304,7 +332,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-011, version 2 (lot R-04)
 
-**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque demande pourquoi obéir à Dieu, et relève que Kant ne défend pas cet argument. La défense passe au problème de la connaissance du bien.
 - **Critique, version 2 :** L'argument dit qu'un devoir est une exigence venant d'une personne qui a autorité sur nous. Mais pourquoi devons-nous obéir à cette personne ? Si c'est parce qu'elle l'ordonne, on tourne en rond. Si c'est un devoir qui vaut par lui-même, alors au moins un devoir n'a pas besoin d'un ordre divin, et d'autres peuvent être dans le même cas. Il y a aussi un écart entre le titre, « sans Dieu, pas de devoirs », et la conclusion, bien plus modeste, « Dieu est la meilleure explication ». Enfin, Kant ne soutient pas cet argument : pour lui, l'obligation repose sur la raison seule, et Dieu n'intervient que pour espérer l'accord de la vertu et du bonheur.
@@ -315,6 +343,20 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif de Claude :** L'argument suppose qu'une obligation doit venir d'une personne, alors que l'athée réaliste peut la tenir pour une vérité de base. Adams évite l'arbitraire en partant de la bonté de Dieu, mais cet arrêt n'est pas plus imposé que l'autre.
 - **Motif de Codex :** La bonté de Dieu expliquerait le contenu de ses ordres, mais pourquoi serait-il obligatoire de lui obéir ? La réplique explique surtout comment nous pourrions connaître le bien et laisse cette question entière.
 - **Sources ajoutées :** S-3068, S-573
+
+### P-011, version 3 (lot R-12)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'attaque vise la prémisse cachée, « un devoir est une exigence adressée par quelqu'un », avec le cas de l'incroyant de bonne foi. La défense répond par la version d'Adams, où l'ordre et le devoir sont une seule chose.
+- **Élément neuf :** Le problème des incroyants de bonne foi (Morriston, 2009), et la réponse publiée : on peut connaître un ordre de Dieu sans savoir qu'il vient de lui (Evans, encyclopédie de Stanford).
+- **Argument corrigé :** Certains actes sont mal quoi qu'en pensent les gens, comme torturer un enfant pour s'amuser. Un devoir de ce type nous est adressé, il s'impose à tous, et le violer nous rend coupables. Nos autres obligations naissent de liens entre personnes, mais une société peut se tromper ou être mauvaise. Un Dieu bon, en lien avec tous, aurait l'autorité qui manque aux sociétés. Être moralement obligé, ce serait alors être appelé par lui, sans qu'il faille un devoir plus ancien de lui obéir. Un Dieu bon est donc la meilleure explication de l'existence de vrais devoirs.
+- **Critique, version 3 :** L'argument dit qu'être obligé, c'est être appelé par Dieu. Pensons à quelqu'un qui, de bonne foi, ne croit pas en Dieu et n'a jamais reconnu d'ordre venant de lui. A-t-il le devoir de ne pas torturer ? Oui, et il le sait. Mais comment un appel l'oblige-t-il, s'il ne sait pas qu'on l'appelle ? Si l'on répond que sa conscience suffit, le devoir fonctionne sans être reçu comme l'exigence d'une personne, et la ressemblance qui portait l'argument s'affaiblit. Le philosophe Wes Morriston oppose ce problème à la théorie de Robert Adams. On peut aussi poser des devoirs sans auteur, comme on pose des vérités de mathématiques. C'est peut-être étrange, mais la bonté de Dieu, elle non plus, n'a pas d'auteur.
+- **Réplique, version 3 :** On peut recevoir un ordre sans savoir de qui il vient. L'encyclopédie de Stanford le dit ainsi : une personne peut connaître les lois de Dieu sans se rendre compte que ce sont les siennes. L'incroyant de bonne foi est donc bien appelé, par sa conscience, même s'il en ignore l'auteur. Pour Adams, être obligé et être commandé par un Dieu bon sont une seule et même chose, comme l'eau et H2O : on buvait de l'eau avant de connaître sa formule. Des devoirs sans auteur restent possibles, et l'athée peut les poser sans se contredire. Mais il doit alors admettre des exigences que personne n'adresse à personne, et qui nous rendent coupables envers personne. Chacun choisit ici ce qu'il trouve le moins étrange ; l'argument n'est qu'une comparaison.
+- **Attaque tentée :** Si un devoir est une exigence adressée par Dieu, ceux qui n'ont jamais reconnu cet ordre semblent sans devoirs, alors que l'argument affirme que le devoir s'impose à tous. (type : logique, force : forte)
+- **Défense tentée :** Il y a de vrais devoirs, valables quoi qu'en pensent les gens. Un devoir n'est pas seulement une bonne raison d'agir : il nous est réclamé, et le violer nous rend coupables envers quelqu'un. Les devoirs que nous connaissons le mieux naissent de liens entre personnes. Mais une société peut être mauvaise. Seul un être bon, en lien avec tous, aurait une autorité valable sur tous. Un Dieu bon explique donc bien ces devoirs.
+- **Faits contrôlés :** Morriston : les incroyants ont des obligations morales et en ont souvent conscience, mais on voit mal comment dire qu'ils « entendent » des ordres divins ; selon lui Adams n'en rend pas compte de façon satisfaisante. [exact] ; La version normative affirme qu'un état normatif existe (l'obligation d'obéir à Dieu), d'où découlent les autres ; la version métaéthique, elle, n'affirme l'existence d'aucun état normatif. [exact] ; Pour Adams, toute obligation est constituée par des exigences sociales ; les obligations morales sont en fait identiques aux commandements de Dieu (thèse ontologique, non sur le sens des mots). [exact]
+- **Sources ajoutées :** S-3184, S-318, S-573
 
 ## P-012 Le naturalisme scie la branche de la raison
 

@@ -215,7 +215,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-109, version 2 (lot R-01)
 
-**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il ne change pas.
+**Verdict de la version 2 :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. L'indice des premières tablettes est remplacé par un plus solide : les matériaux du récit et le peuplement ancien de la Terre.
 - **Réponse, version 2 :** Contre une tour de Babel datée par la Bible hébraïque, l'argument est solide : des tablettes d'Ebla, vers 2500 à 2250 avant notre ère, notent déjà deux langues très différentes. Mais il prouve moins que sa dernière phrase. Tout repose sur la date. Or les manuscrits ne sont pas d'accord : entre le Déluge et Abraham, le texte grec compte près de huit siècles de plus que l'hébreu. Et des langues « sans parenté connue » peuvent avoir une parenté trop ancienne pour être vue : cette ignorance ne prouve pas des origines séparées. L'argument écarte donc une Babel tardive, pas toute origine commune des langues. Pour la lecture littérale courante, cela suffit.
@@ -226,6 +226,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Des langues très différentes sont écrites avant la date biblique de Babel, et reculer cette date se heurte aux briques cuites et au bitume du récit, propres à la Mésopotamie tardive. Une origine commune très ancienne des langues reste possible, mais ce ne serait plus la Babel de la lecture littérale.
 - **Motif de Codex :** Les textes en plusieurs langues écartent la date tardive tirée des généalogies hébraïques. Pour écarter aussi une tour vers 3500 avant notre ère, il faudrait montrer que plusieurs langues existaient déjà à cette date, ce que les exemples fournis ne font pas.
 - **Sources ajoutées :** S-270, S-3008, S-3009
+
+### O-109, version 3 (lot R-12)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'attaque voit que les tablettes n'écartent que la date tardive de Babel. La défense remplace la preuve par des peuples déjà séparés avant 3500 av. J.-C., ce qui vaut aussi pour la date la plus haute.
+- **Élément neuf :** Des peuples étaient séparés du Proche-Orient bien avant toute tour possible (traces de White Sands, 21 000 à 23 000 ans), et la famille indo-européenne est plus ancienne que 3500 av. J.-C. selon les deux hypothèses rivales.
+- **Argument corrigé :** Selon Genèse 11, toute la terre parlait une seule langue jusqu'à ce que Dieu la brouille à Babel. Les briques cuites, le bitume et la haute tour situent la scène en Mésopotamie, pas avant 3500 av. J.-C. environ. Or des humains vivaient en Amérique et en Australie bien plus de dix mille ans avant, loin de là. Et la famille des langues indo-européennes existait déjà, vers 6100 av. J.-C. selon une étude, vers 4000 selon l'hypothèse rivale. Les langues du monde ne sortent donc pas d'un événement unique à Babel.
+- **Réponse, version 3 :** Personne n'a de trace des langues parlées il y a dix mille ans en Australie ou en Amérique. Leur diversité est déduite de l'isolement des peuples, pas observée. Les dates de la famille indo-européenne viennent de modèles que les spécialistes discutent : l'écart entre les deux grandes hypothèses est d'environ deux mille ans. Une langue mère unique, beaucoup plus ancienne, reste possible. Beaucoup de croyants comprennent aussi « toute la terre » comme « tout le pays », et Babel comme un événement local ou un récit sur l'orgueil des empires. L'argument n'atteint donc que ceux qui lisent ces mots comme l'histoire de toutes les langues, à une date récente.
+- **Réplique, version 3 :** C'est bien cette lecture qui est visée. Même avec la date la plus haute que permettent les matériaux du récit, vers 3500 av. J.-C., il est trop tard. Des traces de pas au Nouveau-Mexique ont entre 21 000 et 23 000 ans, date confirmée par des méthodes différentes. Il faudrait que ces peuples, coupés du Proche-Orient depuis des millénaires, aient gardé la même langue que lui jusqu'à Babel : aucune langue connue ne reste la même aussi longtemps. Pour l'indo-européen, même l'hypothèse la plus récente place sa racine avant la tour. Une langue mère très ancienne ou une Babel locale restent possibles, mais aucune des deux n'est l'origine des langues que raconte la lecture littérale.
+- **Attaque tentée :** La conclusion générale dépend d'une seule date. Il manque la preuve que plusieurs langues existaient avant une tour plus ancienne. (type : logique, force : moyenne)
+- **Défense tentée :** Genèse 11 fait sortir la diversité des langues d'une ville de Babylonie aux briques cuites et au bitume, ce qui ne remonte pas avant 3500 av. J.-C. environ. Or l'Australie et l'Amérique étaient habitées depuis bien plus de dix mille ans, et la famille indo-européenne avait déjà commencé à exister. Des peuples séparés depuis si longtemps ne parlaient pas une seule langue. Babel arrive trop tard pour être l'origine de toutes les langues.
+- **Faits contrôlés :** La montée de la mer a isolé la Tasmanie à la fin de la dernière glaciation : une étude bathymétrique place la submersion finale du pont terrestre il y a environ 12 000 ans (et non vers 6000 av. J.-C., soit 8 000 ans, date reprise de Wikipédia). Les dates publiées varient (8 000 à 14 000 ans) ; la durée d'isolement « environ 8 000 ans » ne tient pas avec la date de 12 000 ans. [imprécis] ; L'analyse donne à la racine de la famille indo-européenne un âge d'environ 8 120 ans avant le présent, contre environ 6 000 pour l'hypothèse des steppes ; les auteurs proposent un modèle hybride. [exact] ; De nouvelles datations (radiocarbone sur pollens terrestres, luminescence des sédiments) confirment selon leurs auteurs la chronologie de White Sands, entre environ 23 000 et 21 000 ans. [exact]
+- **Sources ajoutées :** S-3169, S-3170, S-3171
 
 ## O-110 Personne n'a vécu 900 ans
 
@@ -242,7 +256,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-110, version 2 (lot R-10)
 
-**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
+**Verdict de la version 2 :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il change.
 
 - **Résumé de la tentative :** L'attaque corrige deux appuis : la survie de Mathusalem au déluge dépend des manuscrits, et des âges arrondis donneraient aussi des chiffres non dus au hasard. La défense garde le fond : personne n'a vécu 969 ans.
 - **Réponse, version 2 :** Deux preuves sont présentées plus fortement qu'elles ne le sont. D'abord, « dans la Bible grecque, Mathusalem vit encore 14 ans après le déluge » n'est pas vrai de toutes les copies. Augustin, cité par l'argument, signale trois manuscrits grecs, un latin et un syriaque où il meurt six ans avant. Il s'agit donc peut-être d'une erreur de copie, comme il le pensait. Ensuite, le calcul montre seulement que les chiffres ne sont pas tirés au hasard. Des âges simplement arrondis, souvent à 0 ou à 5, donneraient aussi un résultat anormal. Il ne prouve donc pas une invention. L'absence de tout appui biologique pour des vies de 900 ans reste, elle, l'argument solide.
@@ -253,6 +267,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Aucun appui biologique ne permet des vies de 900 ans, et la réponse garde ce point comme solide. Les réserves sur les manuscrits et le calcul touchent des preuves secondaires, sans rétablir la lecture littérale.
 - **Motif de Codex :** Des arrondis pourraient produire des terminaisons atypiques, et les copies grecques divergent sur la mort de Mathusalem. L’absence d’appui biologique pour des vies de neuf siècles reste une objection sérieuse.
 - **Sources ajoutées :** S-271
+
+### O-110, version 3 (lot R-12)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'attaque montre que des âges arrondis existent aussi sur des tombes romaines bien réelles. La défense met la biologie et la comparaison sumérienne au centre, et laisse les chiffres ronds de côté.
+- **Élément neuf :** Deux appuis directs remplacent les preuves secondaires : une limite de résilience du corps estimée entre 120 et 150 ans (2021), et la liste royale sumérienne, où des rois d'avant le déluge règnent de 21 000 à 43 200 ans.
+- **Argument corrigé :** Adam vit 930 ans et Mathusalem 969 ans. Rien ne le confirme en biologie : aucun reste humain ni document contrôlable n'atteste une vie de plusieurs siècles, et une étude du vieillissement place entre 120 et 150 ans le point où le corps ne récupère plus. Des durées énormes avant un déluge existent aussi dans la liste royale sumérienne, où un roi règne 43 200 ans : c'est une façon ancienne de raconter les origines. Enfin, les versions anciennes de la Genèse ne donnent pas les mêmes chiffres. Ces âges ne sont donc pas des mesures.
+- **Réponse, version 3 :** La limite de 120 à 150 ans est une extrapolation faite sur des gens d'aujourd'hui. Elle dit ce que peut notre corps, pas ce qu'aurait pu un corps différent, ou soutenu par Dieu. Celui qui croit au récit croit déjà à un monde où Dieu agit directement. La liste sumérienne ne tranche pas non plus : deux peuples peuvent garder, chacun à sa façon, le souvenir d'ancêtres à la vie longue, et ses règnes se comptent en dizaines de milliers d'années, loin des 930 ans d'Adam. Les écarts entre manuscrits montrent que des chiffres ont été changés ou mal copiés, pas que tous sont inventés. L'argument montre donc que rien n'appuie ces âges ; il ne montre pas qu'un miracle est exclu.
+- **Réplique, version 3 :** Vivre 900 ans demanderait un autre organisme, pas une meilleure santé. Dire que tout était différent avant le déluge est possible, mais rien ne le montre : ni os, ni objet, ni texte. À ce compte, aucun récit ancien ne pourrait plus être dit faux. Il y a en plus un point de comparaison. Un croyant lit les règnes sumériens de 21 000 à 43 200 ans, suivis de durées bien plus courtes après le déluge, comme une manière de grandir le passé. La même règle doit valoir pour des nombres construits sur le même dessin dans la Genèse. On peut toujours ajouter un miracle, mais ce serait alors une décision de foi, et non ce que le texte et le corps humain permettent d'établir.
+- **Attaque tentée :** Le calcul sur les derniers chiffres ne soutient pas la conclusion : des âges arrondis se rencontrent pour des personnes bien réelles. (type : logique, force : moyenne)
+- **Défense tentée :** Adam vivrait 930 ans et Mathusalem 969. Or une étude du vieillissement humain place entre 120 et 150 ans le point où le corps ne se remet plus d'aucun choc. Des durées énormes avant un déluge se lisent aussi dans la liste royale sumérienne, jusqu'à 43 200 ans pour un roi, et personne ne les prend au pied de la lettre. Les âges de la Genèse se comprennent mieux comme une convention de récit que comme un état civil.
+- **Faits contrôlés :** Dans les épitaphes romaines, la domination des âges multiples de 5 cache la forme de la distribution ; l'auteur juge toutefois cet arrondi un problème mineur, qu'un lissage (Gompertz) réduit, l'échantillon n'étant de toute façon pas représentatif de la mortalité. [imprécis] ; L'extrapolation d'un indicateur tiré de prises de sang suggère une perte complète de résilience entre 120 et 150 ans (projection d'un modèle). [exact]
+- **Sources ajoutées :** S-3172, S-3173
 
 ## O-111 Abraham ne pouvait pas avoir de chameaux
 
@@ -313,7 +341,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-113, version 2 (lot R-03)
 
-**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque sépare l'histoire d'une croyance et sa vérité : « pas d'une révélation » ne suit pas. La défense ajoute la collecte d'Éléphantine et limite la conclusion à un Dieu unique connu dès l'origine.
 - **Argument corrigé :** Des inscriptions hébraïques des IXe et VIIIe siècles av. J.-C., à Kuntillet Ajrud, bénissent par Yahvé et par « son Ashéra », une déesse ou l'objet sacré qui porte son nom. Dans Deutéronome 32.8, un manuscrit de Qumrân dit que le Très-Haut partagea les nations selon le nombre des « fils de Dieu » ; le texte hébreu courant porte « fils d'Israël ». Le Psaume 82 montre Dieu jugeant au milieu des dieux. Le Dieu unique serait donc le produit d'une lente évolution humaine, pas d'une révélation.
@@ -325,6 +353,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Les inscriptions et la variante de Deutéronome 32.8 pèsent contre un monothéisme clair dès l'origine. Mais une évolution lente n'exclut pas une révélation, et une pratique attestée ne dit pas ce que tous tenaient pour la règle.
 - **Motif de Codex :** Les dons publics et la présence d’une idole au Temple rendent plausible que la règle du Dieu unique se soit imposée tardivement. Pour y voir des écarts à une révélation déjà reçue, il faut établir l’ancienneté de cette règle, que les témoignages sur les cultes ne permettent pas de dater.
 - **Sources ajoutées :** S-3044, S-3045, S-3046
+
+### O-113, version 3 (lot R-13)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** La preuve passe des pratiques populaires à la parole d'un chef d'Israël. L'attaque ajoute les noms de personnes et le verset d'Osée. « Pas d'une révélation » est ramené à la cible : pas une révélation claire dès l'origine.
+- **Élément neuf :** Juges 11, 24 lu en hébreu : le même verbe (« faire posséder », ou « déposséder ») sert pour Kemosh « ton dieu » et pour Yahvé « notre Dieu ». Du côté de l'attaque : 213 noms de personnes formés sur Yahvé contre 20 probablement païens (Tigay), et Osée 13, 4 en hébreu.
+- **Argument corrigé :** Des inscriptions hébraïques des IXe et VIIIe siècles av. J.-C., à Kuntillet Ajrud, bénissent par Yahvé et par « son Ashéra », une déesse ou l'objet sacré qui porte son nom. Dans Deutéronome 32, 8, un manuscrit de Qumrân dit que le Très-Haut partagea les nations selon le nombre des « fils de Dieu » ; le texte hébreu courant porte « fils d'Israël ». En Juges 11, 24, Jephté, chef d'Israël, parle de Kemosh comme du dieu qui donne sa terre à un autre peuple. Le Psaume 82 montre Dieu jugeant au milieu des dieux. Le Dieu unique s'est donc imposé peu à peu en Israël : ce n'est pas une révélation reçue dès l'origine.
+- **Réponse, version 3 :** Une idée qui se précise lentement peut être une invention, ou une révélation reçue peu à peu : les traces seraient les mêmes. Le dossier est aussi incomplet. Dans les inscriptions israélites venues de fouilles contrôlées, le savant Jeffrey Tigay compte 213 noms de personnes formés sur Yahvé et 20 probablement païens. Cela suggère un attachement très dominant à Yahvé. Le livre d'Osée, prophète placé au VIIIe siècle, dit : « tu ne connais pas d'autre dieu que moi ». Si ce verset est bien de lui, la règle est à peu près contemporaine des inscriptions. Quant à Jephté, il parle à un ennemi, dans le langage de cet ennemi. L'argument touche un Dieu unique clair pour tous dès l'origine, rien de plus.
+- **Réplique, version 3 :** C'est justement cette idée-là qui est visée. Les noms montrent que Yahvé était le dieu principal, pas que l'on niait les autres : on peut porter le nom d'un dieu et en reconnaître plusieurs. En Juges 11, 24, le même verbe hébreu, « faire posséder » ou « déposséder », sert pour Kemosh et pour Yahvé, et le récit ne corrige rien. La règle nette du Dieu unique apparaît liée à un livre que la Bible dit retrouvé au Temple sous le roi Josias, à la surprise du roi, qui déchire ses vêtements. Même en croyant à un livre ancien perdu, il faut admettre que sa règle n'était plus connue au sommet du royaume. Une révélation lente reste possible pour le croyant ; une révélation claire dès l'origine s'accorde mal avec ces textes.
+- **Attaque tentée :** « Pas d'une révélation » ne suit pas d'une histoire lente ; et le titre affirme une « épouse » alors que le corps de l'argument laisse le choix entre une déesse et un objet sacré. (type : logique, force : forte)
+- **Défense tentée :** Les traces les plus anciennes montrent Yahvé au milieu d'autres êtres divins. Et ce ne sont pas seulement des fautes du peuple : dans la Bible, Jephté, chef d'Israël, parle de Kemosh comme du dieu qui donne sa terre à son peuple, et le récit ne le reprend pas. À Éléphantine, vers 400 av. J.-C., une collecte nomme trois divinités. Un Dieu unique, clairement connu de tout Israël dès l'origine, n'est donc pas ce que montrent les documents.
+- **Faits contrôlés :** Dans le corpus des noms issus de fouilles contrôlées, Tigay compte 213 noms yahvistes (91,4 %) et 20 probablement païens (8,6 %) ; il compte les noms en Baal comme païens pour donner sa chance à la thèse adverse et écarte les noms en El, équivoques. [exact] ; En Juges 11,24, Jephté met en parallèle Kemosh « ton dieu » et Yahvé « notre Dieu » avec le même verbe au causatif (yarash, hifil : yorishkha, horish). Ce verbe veut dire « faire posséder » ou « déposséder, chasser » : la première fois, ce que Kemosh te fait posséder ; la seconde, avec mippanénu (« de devant nous »), tout ce que (ou tous ceux que) Yahvé a dépossédé devant nous. [imprécis] ; Selon 2 Rois 22,8-11, le grand prêtre Hilqiyahou dit avoir trouvé le livre de la Torah (la Loi, l'enseignement) dans la maison de Yahvé, et le roi, en entendant les paroles du livre, déchire ses vêtements. [exact]
+- **Sources ajoutées :** S-3195, S-3196, S-3197
 
 ## O-114 Le livre de Daniel a été écrit après les événements qu'il « prédit »
 

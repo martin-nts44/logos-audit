@@ -353,7 +353,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-064, version 2 (lot R-03)
 
-**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque relève que « éternel » change de sens et que la conclusion est déjà dans la définition de « créer ». La défense garde une tension : créer sans temps, c'est soutenir, pas faire commencer.
 - **Réponse, version 2 :** L'argument gagne par sa définition. Il pose que créer demande un avant et un après, donc qu'un Dieu hors du temps ne crée pas. Mais c'est justement ce qui est en discussion : pour Thomas d'Aquin, créer n'est pas un changement qui se déroule, c'est faire dépendre une chose de soi, sans mouvement ni temps. Demander à quel moment Dieu a créé le temps suppose un temps avant le temps, ce qui est impossible pour tout le monde. La dernière phrase joue sur le mot « éternel ». Pour Dieu, il veut dire hors du temps ; pour le monde, sans début. Une volonté hors du temps n'a pas attendu une durée infinie avant d'agir. L'argument garde du poids contre un Dieu qui dure dans le temps sans changer, et il reste à expliquer ce qu'est un choix sans durée.
@@ -364,6 +364,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Si créer veut dire faire commencer, l'objection porte ; si créer veut dire faire dépendre de soi, elle tombe. Chaque camp a des raisons pour sa définition, et le choix sans durée reste obscur sans être démontré impossible.
 - **Motif de Codex :** La réplique admet qu’un univers doté d’un premier instant pourrait dépendre tout entier d’une volonté hors du temps. L’objection atteint une décision qui succéderait à une attente, sans établir que créer exige une telle succession chez le créateur.
 - **Sources ajoutées :** S-228, S-3052, S-215
+
+### O-064, version 3 (lot R-13)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'ancienne règle (« il faut un avant et un après ») prouvait trop. L'argument s'appuie maintenant sur la relation nouvelle entre Dieu et un univers qui surgit. L'attaque répond que la nouveauté peut être toute du côté du monde.
+- **Élément neuf :** La prémisse cachée est nommée : la difficulté n'existe que si le temps passe réellement. Et un pas de logique du côté de l'attaque : la règle « il faut un avant » interdirait tout premier instant, avec ou sans Dieu.
+- **Argument corrigé :** Si le temps passe réellement, un univers qui commence vient à l'existence : quelque chose de nouveau arrive. Or un Dieu hors du temps, ou qui ne change en rien, ne peut ni commencer à agir, ni entrer dans une relation nouvelle avec cet univers. Il ne peut donc pas créer un univers qui commence vraiment. S'il agit, il entre dans le temps. S'il reste hors du temps, le monde dépend de lui sans être jamais « venu » à l'existence, et il n'a pas été créé au sens où les croyants le disent.
+- **Réponse, version 3 :** La règle cachée est : celui qui fait venir une chose nouvelle doit changer lui-même. Thomas d'Aquin la refuse. Vouloir de toute éternité un monde qui commence n'oblige pas ce monde à être éternel, et celui qui produit aussi le temps n'agit pas « maintenant et pas avant ». La relation nouvelle est du côté du monde. Quand un enfant naît, un homme devient oncle sans avoir changé en rien. De plus, si toute venue à l'existence demandait un changement antérieur, le premier instant du temps serait impossible pour tout le monde, avec ou sans Dieu. Ce qu'est une volonté sans durée reste obscur. Mais une idée obscure n'est pas une contradiction, et c'est une contradiction qu'il fallait montrer.
+- **Réplique, version 3 :** Devenir oncle ne demande rien à l'oncle ; créer, au contraire, est son acte à lui. C'est cet acte qu'il faut pouvoir situer. La réponse est facile si l'histoire est un tout déjà là, où aucun instant n'arrive vraiment. Si au contraire le temps passe et que l'univers surgit, quelque chose commence entre Dieu et lui. C'est ce qui amène William Craig, croyant, à placer Dieu dans le temps depuis la création. Le croyant peut donc garder un Dieu hors du temps, ou un vrai surgissement du monde. Pour garder les deux, il doit dire que la nouveauté est toute du côté du monde, et expliquer comment un acte peut avoir un effet nouveau sans rien de nouveau dans celui qui agit. On le dit ; on ne l'explique pas.
+- **Attaque tentée :** La première prémisse prouve trop : si venir à l'existence exige un avant, alors le temps lui-même n'a pas pu venir à l'existence, avec ou sans Dieu. (type : logique, force : forte)
+- **Défense tentée :** Trois idées vont mal ensemble : Dieu ne change en rien et reste hors du temps ; le temps passe réellement ; et le monde est vraiment venu à l'existence. Si l'univers surgit, une relation nouvelle commence avec Dieu. Si rien ne surgit, l'univers dépend de Dieu mais ne vient pas à l'existence. Craig, qui garde le vrai commencement, conclut que Dieu est dans le temps depuis la création.
+- **Faits contrôlés :** Thomas d'Aquin répond que Dieu a eu la volonté éternelle de produire un effet sans produire un effet éternel, et que celui qui produit la chose et le temps n'agit pas maintenant plutôt qu'avant. [exact] ; Dans la position de Craig, quand la réalité temporelle vient à l'existence, Dieu lui-même doit changer, et il est donc temporel avec la création. [exact]
+- **Sources ajoutées :** S-3193, S-3194
 
 ## O-065 Prier un Dieu qui ne change pas est inutile
 
@@ -421,7 +435,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-067, version 2 (lot R-10)
 
-**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il change.
+**Verdict de la version 2 :** Ouvert (Claude : affaibli ; Codex : ouvert). Il change.
 
 - **Résumé de la tentative :** L'attaque montre qu'il manque une étape : dire ce que veut dire « libre ». La défense répond que garder le mot sans le pouvoir de faire autrement change ce que l'on voulait défendre.
 - **Réponse, version 2 :** La démonstration peut montrer qu'un seul monde est possible. Elle ne montre pas encore que Dieu n'est pas libre. Pour franchir ce dernier pas, il faut ajouter une règle : être libre exige d'avoir pu faire autrement. Or cette règle n'est écrite nulle part dans l'argument, et elle est discutée. Une tradition philosophique appelle libre l'acte qui vient entièrement de celui qui agit, sans contrainte extérieure. Leibniz, grand défenseur du principe de raison, pense la liberté dans cette direction, en ajoutant que le contraire du choix reste pensable sans contradiction. Avec cette définition, Dieu pourrait créer librement même si sa nature rend son choix certain. L'argument vaut donc contre une liberté de pouvoir faire autrement, et il doit le dire.
@@ -432,6 +446,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Le passage du nécessaire au nécessaire est valide, mais la perte de liberté suppose en plus qu'être libre exige de pouvoir faire autrement, règle non énoncée et discutée. L'argument vaut donc contre cette liberté-là, pas contre toute création libre.
 - **Motif de Codex :** Si une raison nécessaire rend la création inévitable, Dieu ne pouvait s’en abstenir. Le désaccord porte sur la liberté elle-même, selon qu’elle exige cette possibilité ou qu’un acte issu de la seule nature de son auteur suffit.
 - **Sources ajoutées :** S-3130, S-025
+
+### O-067, version 3 (lot R-13)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** La règle non dite, « être libre exige de pouvoir s'abstenir », est maintenant énoncée, avec un texte de croyants qui l'affirme. L'attaque vise la thèse d'une raison qui rend inévitable.
+- **Élément neuf :** Le concile Vatican I (1870) fournit la définition de « libre » qui manquait : une volonté libre de toute nécessité, et non aussi nécessaire que l'amour de Dieu pour lui-même.
+- **Argument corrigé :** Supposons que toute vérité qui aurait pu être fausse ait une raison suffisante, au sens fort : une raison qui la rend inévitable. Prenons l'ensemble de ces vérités. Sa raison ne peut pas en faire partie, sinon elle s'expliquerait elle-même ; c'est donc une vérité nécessaire, par exemple la nature de Dieu. Mais ce qui découle inévitablement du nécessaire est nécessaire. Rien n'aurait donc pu être autrement, et Dieu n'aurait pas pu s'abstenir de créer. Il n'a donc pas créé librement, si « librement » veut dire « sans aucune nécessité », comme l'enseigne le concile Vatican I.
+- **Réponse, version 3 :** L'argument vise trois thèses ensemble, et il suffit d'en refuser une. La plus fragile est la raison « qui rend inévitable ». On peut expliquer un choix par ses raisons sans dire qu'elles le forçaient : je comprends pourquoi tu es venu, tu aurais pu ne pas venir. Alexander Pruss garde ainsi le principe « tout a une explication » sans rendre le monde nécessaire. D'autres philosophes refusent l'autre bout : pour eux, est libre l'acte qui vient de soi, sans contrainte du dehors, même si la nature de celui qui agit le rend certain. Le texte de Vatican I engage les catholiques, pas tous les croyants. Rien ici ne touche un Dieu qui crée pour des raisons qui ne l'obligent pas.
+- **Réplique, version 3 :** C'est exact : l'argument ne vise que la combinaison des trois thèses. Mais elle a été tenue, et l'argument dit ce qu'elle coûte. On peut changer le sens du mot « libre » et dire que Dieu est libre parce que rien d'extérieur ne le force. Ce n'est pas la liberté que défend l'Église catholique : en 1870, le concile condamne celui qui dit que Dieu a créé aussi nécessairement qu'il s'aime lui-même. Une nécessité venue de sa propre nature est donc exclue aussi. L'autre sortie, dire que ses raisons ne l'obligeaient pas, est sérieuse. Mais elle abandonne la troisième thèse, « toute vérité a une raison qui la rend inévitable ». C'est exactement ce que l'argument voulait montrer : on ne peut pas garder les trois.
+- **Attaque tentée :** La dernière étape, « Dieu n'a pas choisi librement », demande une règle non dite : être libre exige de pouvoir faire autrement. Le reste tient, si l'on admet qu'une raison rend son effet inévitable. (type : logique, force : moyenne)
+- **Défense tentée :** Trois thèses ne tiennent pas ensemble : Dieu existe nécessairement ; toute vérité a une raison qui la rend inévitable ; Dieu a créé sans aucune nécessité. Si tout remonte à une raison nécessaire qui rend la suite inévitable, la création est nécessaire elle aussi. Or le concile Vatican I condamne justement l'idée que Dieu aurait créé aussi nécessairement qu'il s'aime lui-même. Le croyant catholique doit donc abandonner le principe de raison sous cette forme forte.
+- **Faits contrôlés :** Vatican I condamne qui soutient que Dieu n'a pas créé par une volonté libre de toute nécessité, mais aussi nécessairement qu'il s'aime lui-même. [exact] ; Le concile Vatican I condamne celui qui tient que Dieu n'a pas créé par sa volonté libre de toute nécessité, mais aussi nécessairement qu'il s'aime lui-même. [exact]
+- **Sources ajoutées :** S-489
 
 ## O-068 Un être parfait n’aurait aucune raison de créer
 
