@@ -56,4 +56,6 @@ Une ligne dans `src/lib/langues.ts`, une police dans `src/styles/polices.css` si
 
 - Des IA ont écrit et traduit ces textes. Aucune personne parlant ces langues ne les a relus. Chaque page étrangère le dit.
 - Le syriaque et le latin sont les plus fragiles. Le syriaque est annoncé comme un essai.
+- **À relire en premier par un syriacisant :** les mots de l'interface (site ܫܘܦܐ, navigateur ܡܦܐܬܢܐ, favoris ܓܒܝ̈ܬܐ, lien ܐܣܪܐ, IA ܗܘܢܐ ܐܘܡܢܝܐ), pris au syriaque moderne ou inventés faute de mot classique ; et les verdicts, surtout « réfuté » (ܐܫܬܪܝ), qui veut aussi dire « résolu ».
+- **À relire par un hébraïsant :** Jésus est écrit ישו, la forme la plus courante ; des chrétiens préfèrent ישוע.
 - L'araméen a plusieurs formes. Le site emploie le syriaque classique, encore écrit et lu dans des Églises.

@@ -101,6 +101,14 @@ test('langue, sens de lecture et liens', async () => {
     assert.equal(r.headers.get('content-language'), l.html);
   }
 });
+test('l’avertissement sur la traduction est dans la langue de la page', async () => {
+  const francais = /Une IA a traduit|Essai de traduction/;
+  for (const code of etrangeres) {
+    const h = await (await fetch(`${s.u}/${code}/methode`)).text(), avis = /<p class="avis-version"[^>]*>([\s\S]*?)<\/p>/.exec(h)?.[1] ?? '';
+    assert.ok(avis.includes(lire(code, 'interface')["Une IA a traduit cette page depuis le français. Personne qui parle cette langue ne l'a encore relue."].slice(0, 12)), code);
+    assert.doesNotMatch(avis, francais, code);
+  }
+});
 test('chaque page propose les deux versions et toutes les langues', async () => {
   for (const p of ['/', '/arguments/P-010', '/ar/debat', '/simple/textes/L-001']) {
     const h = await (await fetch(s.u + p)).text();
