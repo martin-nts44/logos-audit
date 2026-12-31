@@ -27,8 +27,8 @@ tags: [index, tableau-de-bord]
 - [[Test_du_miroir]] : une IA juge-t-elle pareil pour et contre Dieu ?
 - [[Dossier_Dieu_Bilan]] : arguments pour et contre Dieu, règles et bilan
   - [[Revisions_des_Arguments]] : jugements en attente et tentatives de réfutation, règles et résultats (T-13)
-  - Contre : [[Objections_Mal_et_Souffrance]], [[Objections_Dieu_Cache_et_Psychologie]], [[Objections_Coherence_et_Logique]], [[Objections_Sciences]], [[Objections_Ancien_Testament]], [[Objections_Nouveau_Testament]], [[Objections_Morale_et_Methode]], [[Objections_Entendues_en_Ligne]], [[Objections_Nouvelles]], [[Objections_Repandues]], [[Objections_Resserrees]]
-  - Pour : [[Preuves_Philosophiques]], [[Preuves_Scientifiques_et_Historiques]], [[Preuves_Entendues_en_Ligne]], [[Preuves_Nouvelles]], [[Preuves_Repandues]]
+  - Contre : [[Objections_Mal_et_Souffrance]], [[Objections_Dieu_Cache_et_Psychologie]], [[Objections_Coherence_et_Logique]], [[Objections_Sciences]], [[Objections_Ancien_Testament]], [[Objections_Nouveau_Testament]], [[Objections_Morale_et_Methode]], [[Objections_Entendues_en_Ligne]], [[Objections_Nouvelles]], [[Objections_Repandues]], [[Objections_de_Fond]], [[Objections_Resserrees]]
+  - Pour : [[Preuves_Philosophiques]], [[Preuves_Scientifiques_et_Historiques]], [[Preuves_Entendues_en_Ligne]], [[Preuves_Nouvelles]], [[Preuves_Repandues]], [[Preuves_de_Fond]]
 - [[Debat_Religions_Bilan]] : débat entre judaïsme, christianisme, islam et hindouisme, règles et bilan (T-12)
   - [[Debat_Religions_Actes]] : le texte complet, avec contrôles et verdicts
 - [[Corpus_Ecritures_et_Arguments]] : textes sacrés et vidéos, règles et état (T-10)

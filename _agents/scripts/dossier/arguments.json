@@ -4430,6 +4430,236 @@
   "sens": "contre"
  },
  {
+  "id": "O-209",
+  "titre": "Deux vies presque égales ne peuvent pas mériter deux sorts opposés",
+  "argument": "Imaginons un au-delà à deux places seulement : le ciel, très bon, et l’enfer, très mauvais. La foi, la bonté ou le repentir existent par degrés, sans marche nette. Si chacun va d’un côté ou de l’autre, et s'il n'y a pas de trou entre les personnes, il y a forcément deux personnes presque pareilles, l’une juste au-dessus de la limite, l’autre juste au-dessous. La première est heureuse pour toujours, la seconde perdue pour toujours. Or la justice demande de traiter à peu près pareil ceux qui sont à peu près pareils. Un juge humain est limité par le temps ou les places. Un Dieu qui sait tout et peut tout ne l’est pas. Il ne choisirait donc pas ce système.",
+  "defenseur": "Theodore Sider, philosophe américain, 2002",
+  "cible": "Un au-delà à deux états seulement, très inégaux, où Dieu fixe le critère et où ce critère existe par degrés ; ni l’universalisme, ni un au-delà gradué",
+  "natures": [
+   "philosophie",
+   "theologie",
+   "logique"
+  ],
+  "reponse": "On peut refuser que la justice compare les personnes entre elles. Si chacun reçoit au moins ce qu’il mérite, être généreux avec l’un ne fait pas de tort à l’autre : c’est la leçon que l’on tire de la parabole des ouvriers de la onzième heure (Matthieu 20). On peut aussi dire que le critère n’est pas une note mais une réponse : accepter ou refuser Dieu. Un oui n’est pas un non un peu plus fort. Enfin, le purgatoire et des degrés dans le bonheur ou la peine rapprochent les cas voisins. Sider admet lui-même que son argument ne touche pas un au-delà continu.",
+  "replique": "Sider a prévu la parabole. Le maître de la vigne donne un salaire égal à des mérites différents ; ici, des mérites presque égaux reçoivent des sorts opposés. Le maître a une bourse limitée, Dieu non. Quant au oui et au non, ils ont aussi leurs cas limites : une foi hésitante, un refus à moitié compris, un consentement qui s’éteint. Il faudrait que Dieu connaisse une frontière nette là où nous voyons un dégradé. Le purgatoire ne suffit pas, car il mène seulement au ciel : la coupure avec l’enfer reste entière. L’objection oblige donc à choisir : des sorts gradués, un salut de tous, ou un critère sans cas limite, encore à décrire.",
+  "changerait": "Un critère juste, clairement décrit, qui n’ait ni degrés ni cas limites ; ou une raison pour laquelle un être sans limites ne serait pas tenu de traiter pareil des cas presque pareils.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5101",
+   "S-5102"
+  ],
+  "lot": "A16",
+  "sens": "contre"
+ },
+ {
+  "id": "O-210",
+  "titre": "Nul ne peut être pleinement heureux au ciel en sachant son enfant en enfer",
+  "argument": "Le ciel est décrit comme un bonheur parfait, et l’amour des autres y est à son sommet. Or aimer quelqu’un, c’est souffrir de son malheur. Une mère dont le fils serait perdu pour toujours ne pourrait donc pas être parfaitement heureuse, même en admettant qu’il soit coupable. Si elle ne souffre plus, c’est qu’elle ne l’aime plus, ou qu’elle ne sait plus. Dans le premier cas, le ciel l’a rendue moins aimante. Dans le second, son bonheur repose sur une ignorance. Un ciel parfait à côté d’un enfer éternel semble donc impossible.",
+  "defenseur": "Friedrich Schleiermacher, XIXe siècle ; Thomas Talbott, 1990",
+  "cible": "L’idée que des élus parfaitement heureux et aimants coexistent avec des proches perdus pour toujours ; pas l’existence de Dieu",
+  "natures": [
+   "theologie",
+   "philosophie"
+  ],
+  "reponse": "William Lane Craig donne deux issues. Dieu peut retirer aux élus le souvenir des perdus, ce qui serait un geste de pitié et ne forcerait aucun choix moral. Ou bien ils le savent encore, mais la présence de Dieu les remplit tant qu’ils n’y pensent pas, comme une douleur extrême chasse toute autre pensée. J. I. Packer refuse l’oubli : selon lui, les élus verront la justice de Dieu comme Dieu la voit et l’approuveront. On ajoute qu’une joie qui dépendrait du refus des autres leur donnerait un droit de veto sur tout bonheur.",
+  "replique": "Chaque issue a un prix. L’oubli peut effacer une grande partie d’une vie, si toute une famille est perdue, et l’on peut douter qu’un bonheur fondé sur l’ignorance soit le meilleur. La distraction ne change rien au fond : la joie tient tant qu’on ne regarde pas. Packer écrit que l’amour et la pitié pour les damnés n’entreront plus dans nos cœurs, et reconnaît que cela ressemble à de la dureté. Il faut alors dire qu’un amour parfait cesse d’aimer certains. Enfin, Dieu, lui, n’oublie rien et aime tous les hommes, dit-on : la question se pose aussi pour lui. L’objection laisse intactes les doctrines du salut de tous.",
+  "changerait": "Une description d’un amour complet et informé qui ne souffre pas du malheur sans fin de l’être aimé, sans oubli ni indifférence.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5103",
+   "S-5104",
+   "S-5105"
+  ],
+  "lot": "A16",
+  "sens": "contre"
+ },
+ {
+  "id": "O-211",
+  "titre": "Le bien et le mal s’expliquent mieux par deux principes que par un seul Dieu bon",
+  "argument": "Le monde mêle lumière et ténèbres, santé et maladie, vérité et mensonge. Un penseur zoroastrien demande à ceux qui croient en un Dieu unique : si votre Dieu est bon, puissant et sage, et n’a pas d’adversaire, d’où vient le mal ? S’il l’ignorait, il n’est pas sage. S’il l’a voulu, il n’est pas bon. S’il n’a pas pu l’empêcher, il n’est pas tout-puissant. Mieux vaut dire qu’il y a deux origines : un créateur entièrement bon, et un ennemi qu’il n’a pas créé. Le mal est alors expliqué, et Dieu n’en est ni l’auteur ni le complice. Chez Hume, le personnage de Philon la juge même, à certains égards, plus probable que l’hypothèse courante.",
+  "defenseur": "Mardan-Farrukh, penseur zoroastrien, IXe siècle, dans le Shkand-gumanig Vizar",
+  "cible": "L’idée qu’un seul Dieu bon et tout-puissant est la meilleure explication d’un monde mêlé de bien et de mal ; pas l’existence d’un dieu bon",
+  "natures": [
+   "philosophie",
+   "theologie"
+  ],
+  "reponse": "Deux principes éternels expliquent le mélange, mais pas l’accord. Chez Hume, Philon, qui trouve l’idée spécieuse, l’écarte aussitôt : le monde est uniforme, les mêmes lois portent la guérison et la maladie, et l’on n’y voit pas les marques d’un combat. Thomas d’Aquin ajoute que deux contraires supposent quelque chose de commun, donc une cause au-dessus d’eux. Pour lui, le mal est un manque dans une chose bonne, et un mal pur se détruirait lui-même. Enfin, un dieu qui a un rival éternel n’est plus tout-puissant : on a changé de Dieu, on n’a pas sauvé le premier.",
+  "replique": "L’argument d’Aquin suppose déjà que tout ce qui existe est bon, ce que l’autre camp conteste : une douleur n’a rien d’un simple manque. Et Mardan-Farrukh a prévu le reproche de faiblesse : un Dieu unique dont les propres créatures lui désobéissent n’a pas l’air plus fort. Mais la remarque de Hume garde sa force. Un seul jeu de lois, sans trace de deux auteurs, s’accorde mal avec deux créateurs. Philon en tirait que la source du monde est sans doute indifférente au bien et au mal. Il reste donc une comparaison utile : devant le mal seul, un Dieu unique et bon n’est pas l’explication la plus simple ; devant l’ordre du monde, le dualisme échoue à son tour.",
+  "changerait": "Une trace, dans les lois ou l’histoire du monde, de deux origines distinctes ; ou, à l’inverse, une explication acceptée du mal par un seul Dieu bon.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5106",
+   "S-5107",
+   "S-5108"
+  ],
+  "lot": "A16",
+  "sens": "contre"
+ },
+ {
+  "id": "O-212",
+  "titre": "Avec quoi Dieu aurait-il fait le monde ? Toute réponse mène à un monde sans créateur",
+  "argument": "Jinasena, maître jaïn, pose une question simple : avec quelle matière Dieu a-t-il fait le monde ? S’il a d’abord créé la matière, avec quoi l’a-t-il faite ? On recule sans fin. Si la matière existait par elle-même, alors une chose peut exister sans créateur, et l’univers entier le peut aussi. Et si Dieu a tout fait par sa seule volonté, sans rien, on ne donne plus une explication mais un mot, « sa volonté », et Jinasena demande qui pourrait croire cela. Il est plus simple de dire que le monde, comme le temps, n’a ni début ni fin, et tient par sa propre nature.",
+  "defenseur": "Jinasena, moine jaïn, IXe siècle, dans le Mahapurana ; texte repris par Carl Sagan au XXe siècle",
+  "cible": "L’idée que le monde a été fabriqué ou produit par un dieu, avec ou sans matière de départ",
+  "natures": [
+   "philosophie",
+   "theologie"
+  ],
+  "reponse": "Pour Thomas d’Aquin, la question confond créer et fabriquer. L’artisan transforme un bois qu’il n’a pas fait. Créer, c’est donner l’existence entière, sans rien changer d’avant : demander « avec quoi ? » n’a donc pas de sens. D’autres choisissent la deuxième branche sans gêne : la plupart des théistes de l’Inde disent que Dieu met en ordre des atomes et des âmes éternels. La matière brute existerait seule, mais pas son organisation. Enfin, demander qui pourrait le croire ne suffit pas : un univers éternel, personne ne l’a vu non plus.",
+  "replique": "Dire que créer n’est pas fabriquer évite la contradiction, mais n’explique rien de plus : on ne sait toujours pas comment une volonté fait exister une pierre. La réponse indienne coûte cher à ceux qui veulent un Dieu source de tout, car elle admet des êtres éternels et sans cause à côté de lui. Il reste alors à prouver que l’ordre, lui, demande un ordonnateur. Mais Jinasena va trop loin à son tour. Que la matière existe sans cause ne montre pas que le monde ordonné s’en passe, et « incréé » n’est pas prouvé non plus. Son argument retire une fausse évidence, celle du monde fabriqué comme un pot ; il ne ferme pas la porte à un créateur.",
+  "changerait": "Un exemple compris de production sans matière préalable, ou une preuve que ce qui existe sans cause ne peut pas être aussi le monde.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5109",
+   "S-5110",
+   "S-5111",
+   "S-5112"
+  ],
+  "lot": "A16",
+  "sens": "contre"
+ },
+ {
+  "id": "O-213",
+  "titre": "Un texte sacré peut faire autorité sans aucun Dieu",
+  "argument": "On dit souvent : sans Dieu, pas de texte sacré ni de devoir religieux. L’école hindoue de la Mimamsa répond non. Pour elle, le Veda n’a pas d’auteur, ni humain ni divin : il est éternel, comme la langue. Une parole trompe parce que celui qui parle se trompe ou ment ; une parole sans auteur n’a pas ce défaut. Faire de Dieu l’auteur affaiblirait donc le texte. Kumarila ajoute que personne n’a pu voir la création, et qu’un dieu pourrait se vanter à tort de l’avoir faite. Une grande tradition fidèle à ses Écritures s’est ainsi construite en rejetant le créateur.",
+  "defenseur": "Kumarila Bhatta, philosophe de la Mimamsa, vers le VIIe siècle",
+  "cible": "L’idée qu’une Écriture et des devoirs religieux ont besoin d’un Dieu pour auteur ; pas l’existence de Dieu en général",
+  "natures": [
+   "philosophie",
+   "theologie",
+   "histoire"
+  ],
+  "reponse": "Jayanta, philosophe hindou croyant, répond qu’un texte sans auteur est difficile à admettre : partout où l’on voit des phrases composées, quelqu’un les a composées. La Mimamsa fait donc du Veda une exception unique, qu’il faudrait prouver. L’argument se retourne aussi. Pas d’auteur, pas de menteur, certes ; mais pas non plus de témoin compétent, ni de personne qui veuille dire quelque chose. Enfin, les historiens voient dans le Veda des textes composés par des hommes au fil des siècles, les plus anciens entre 1500 et 1200 av. J.-C. environ.",
+  "replique": "Kumarila a une vraie réponse de méthode : on se fie à une source tant qu’elle n’est pas démentie, sinon aucune connaissance ne commence, puisque toute preuve en suppose une autre. Cela défend le droit de croire le Veda, pas son éternité. Sur ce second point, la critique l’emporte : l’indianiste Sheldon Pollock note que cette doctrine poussait les savants à taire l’histoire de leurs propres textes. Il reste un fait solide et peu connu : une tradition religieuse savante a gardé Écritures, rites et devoirs tout en réfutant le créateur. « Sans Dieu, pas de religion ni de loi sacrée » est donc faux comme règle générale.",
+  "changerait": "Pour sauver la thèse entière : une raison indépendante de penser qu’un texte peut exister sans avoir été composé.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5113",
+   "S-5114",
+   "S-5129",
+   "S-5130"
+  ],
+  "lot": "A16",
+  "sens": "contre"
+ },
+ {
+  "id": "O-214",
+  "titre": "Un Dieu juste aurait éclairé tout le monde, pas quelques prophètes",
+  "argument": "Si une connaissance est utile à tous, il est injuste de ne la donner qu’à quelques-uns. Or un prophète reçoit seul le message, et tous les autres doivent le croire sur parole. Chaque peuple suit alors son guide, et les disciples se divisent, jusqu’à se combattre. Un Dieu sage et bon prendrait le chemin le plus court : donner à chacun de quoi trouver par lui-même ce qui le sauve. Il l’a d’ailleurs fait, dit l’argument, puisqu’il a donné la raison à tous. Les prophètes sont donc inutiles, et un message réservé à quelques hommes ne ressemble pas à l’œuvre de Dieu.",
+  "defenseur": "Attribué à Abu Bakr al-Razi, médecin persan (mort en 925), surtout par son adversaire Abu Hatim al-Razi",
+  "cible": "La révélation confiée à quelques prophètes ; l’argument admet un Dieu sage et bon",
+  "natures": [
+   "philosophie",
+   "theologie",
+   "histoire"
+  ],
+  "reponse": "Presque tout ce que nous savons passe par d’autres. Personne ne découvre seul la médecine, et il n’est pas injuste que certains la connaissent d’abord et l’enseignent : al-Razi en vivait. Dépendre des autres peut même être un bien, car cela crée un devoir de transmettre. La raison, donnée à tous, ne met d’ailleurs pas les hommes d’accord ; les philosophes se divisent autant que les fidèles. Elle peut montrer qu’il faut être juste, pas ce que Dieu a décidé librement. Enfin, l’attribution est discutée : d’autres fragments montrent al-Razi interprétant le Coran, et Marwan Rashed l’a cru favorable à la prophétie.",
+  "replique": "La comparaison avec la médecine a une limite : un remède se vérifie, même par ceux qui ne l’ont pas découvert, alors qu’une révélation se croit sur la parole d’un homme. Et un médecin n’a pas le pouvoir d’instruire tout le monde à la fois ; Dieu, si. Que la raison divise aussi ne justifie pas d’ajouter une seconde source de division. Pour l’histoire, le doute est réel : Philippe Vallat lit dans les fragments une attaque contre la prophétie, d’autres non, et le texte d’origine est perdu. L’argument vaut cependant sans son auteur. Il touche surtout les doctrines où le salut dépend d’un message que tous n’ont pas reçu.",
+  "changerait": "Une raison précise pour laquelle le savoir utile à tous devait passer par quelques-uns ; ou, pour l’histoire, le livre perdu d’al-Razi lui-même.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5115",
+   "S-5116"
+  ],
+  "lot": "A16",
+  "sens": "contre"
+ },
+ {
+  "id": "O-215",
+  "titre": "S’il existait un seul monde possible rempli de mal inutile, un Dieu nécessaire serait impossible",
+  "argument": "Beaucoup de philosophes croyants disent que Dieu existe nécessairement : dans toutes les façons dont la réalité aurait pu être, il est là, tout-puissant et parfaitement bon. Or nous concevons sans peine une réalité affreuse, où des animaux naissent, souffrent sans répit et meurent, sans aucun bien en échange. Aucun être parfait ne la laisserait exister. Si cette réalité est seulement possible, il y a donc un cas où ce Dieu n’existe pas. Mais un être nécessaire qui manque dans un cas n’existe dans aucun. Il n’est même pas besoin que notre monde soit mauvais : il suffit qu’un tel monde soit possible.",
+  "defenseur": "Theodore Guleserian, philosophe, 1983",
+  "cible": "Un Dieu qui existe nécessairement et qui est par essence tout-puissant, omniscient et parfaitement bon ; pas un Dieu qui existerait sans être nécessaire",
+  "natures": [
+   "logique",
+   "philosophie"
+  ],
+  "reponse": "Le raisonnement est valide (vérifié par ordinateur pour ce dossier), mais il se retourne exactement : si un tel Dieu est seulement possible, c'est ce monde affreux qui est impossible. Tout tient donc à une prémisse : ce monde est-il vraiment possible, ou seulement imaginable ? Thomas Morris et Alvin Plantinga répondent que, si Dieu est nécessaire et bon, un tel monde est impossible, même si nous croyons le concevoir. Laura Garcia et Paul Tidman jugent les deux intuitions à peu près aussi fortes : chacun peut garder la sienne. Michael Almeida prend une autre voie : si les mondes mauvais existent forcément parmi les possibles, on ne peut pas reprocher à Dieu qu’il y en ait.",
+  "replique": "Klaas Kraay, qui cherche pourtant une solution pour les croyants, montre le prix de chaque réponse. Dire ce monde impossible, c’est refuser de se fier à ce que l’on conçoit clairement, et tomber, selon Kraay, dans un doute extrême sur ce qui est possible. On peut ajouter que le croyant s’y fie ailleurs, par exemple quand il dit que Dieu est possible parce que son idée paraît cohérente. Suivre Almeida, c’est admettre qu’aucune quantité de souffrance inutile ne compterait jamais contre Dieu. L’argument ne force pas la conclusion, car un croyant qui a de bonnes raisons de tenir Dieu pour nécessaire peut rejeter la prémisse. Mais il montre que la nécessité de Dieu n’est pas gratuite : elle oblige à déclarer impossibles des choses qui semblent très possibles.",
+  "changerait": "Une façon admise par tous de distinguer ce qui est vraiment possible de ce qui est seulement imaginable.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5117",
+   "S-5131"
+  ],
+  "lot": "A16",
+  "sens": "contre"
+ },
+ {
+  "id": "O-216",
+  "titre": "Un Dieu qui sait tout n’a pas à remplacer ses propres versets",
+  "argument": "Le Coran dit que Dieu peut abroger un verset et en apporter un meilleur ou un semblable (2.106). Un cas cité par la tradition est frappant. Un verset demande à vingt combattants endurants d’en vaincre deux cents (8.65). Le suivant abaisse la règle à cent contre deux cents : « Maintenant, Dieu a allégé votre charge », car il sait qu’il y a en vous de la faiblesse (8.66). Mais il le savait déjà avant. Si la première règle était bonne, pourquoi la changer ? Si elle ne l’était pas, pourquoi la donner ? Un texte qui se corrige ainsi ressemble à la parole d’un chef qui s’adapte, pas à celle d’un Dieu qui sait tout.",
+  "defenseur": "Des savants juifs du Moyen Âge contre l’idée que la loi de Moïse ait été abrogée (Saadia Gaon, Xe siècle), raisonnement retourné ensuite vers les versets du Coran ; objection rapportée aussi par les commentateurs musulmans",
+  "cible": "L’abrogation de versets du Coran par d’autres, comme signe contre son origine divine ; pas l’existence de Dieu",
+  "natures": [
+   "theologie",
+   "histoire",
+   "critique_textuelle"
+  ],
+  "reponse": "Changer un ordre n’est pas changer d’avis. Le commentaire Ma’arif al-Qur’an donne l’image du médecin : il prescrit un remède pour deux jours en sachant déjà qu’il en donnera ensuite un autre. Répondant aux juifs, des théologiens musulmans du Moyen Âge ont soutenu qu’une loi pouvait avoir dès le départ une durée fixée. L’abrogation touche des règles, pas des faits. De plus, l’objection prouve trop : la Bible aussi change des règles, et le christianisme dit que la loi nouvelle accomplit l’ancienne. Enfin, quelques musulmans, comme Abu Muslim al-Isfahani, ont nié qu’un verset du Coran en abroge un autre.",
+  "replique": "L’image du médecin lève la contradiction : un Dieu qui sait tout peut donner des ordres provisoires. L’objection échoue donc comme preuve. Il reste une gêne plus modeste. Le médecin peut prévenir que l’ordonnance est provisoire, alors que le premier verset ne le disait pas. Le commentaire répond que tout annoncer d’avance aurait chargé les fidèles. Selon John Burton, aucun ne désigne clairement lui-même un autre verset comme abrogé, et les savants ne s’accordent même pas sur la définition du mot. Des croyants ont donc débattu longtemps pour savoir quelles règles valent encore. Un texte lié aux circonstances de sa communauté s’explique aisément si l’auteur est humain ; il reste compatible avec un Dieu qui éduque par étapes.",
+  "changerait": "Un verset qui en corrigerait un autre sur un fait, et non sur une règle ; ou, à l’inverse, un texte ancien annonçant d’avance quelles règles étaient provisoires.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5118",
+   "S-5119",
+   "S-5120",
+   "S-5121",
+   "S-5132",
+   "S-5133"
+  ],
+  "lot": "A16",
+  "sens": "contre"
+ },
+ {
+  "id": "O-217",
+  "titre": "La Loi « retrouvée » sous Josias arrivait trop à propos pour être ancienne",
+  "argument": "Vers 622 av. J.-C., le roi Josias fait réparer le Temple, et le grand prêtre annonce : « J’ai trouvé un rouleau de la Loi » (2 Rois 22.8). Le roi déchire ses vêtements : les ancêtres n’ont pas obéi à ce livre. Il détruit alors les autres sanctuaires et réserve le culte à Jérusalem. Or c’est justement ce que demande le Deutéronome. Le livre surgit donc au bon endroit, trouvé par les prêtres qui en profitent, pour appuyer la réforme du moment. Depuis de Wette, en 1805, beaucoup de savants pensent que son noyau date de cette époque. La loi donnée à Moïse serait un texte écrit pour le roi, puis vieilli.",
+  "defenseur": "Wilhelm de Wette, 1805, pour le lien avec Josias ; William Dever, 2001, à qui l’on attribue l’idée d’un texte écrit puis caché par des prêtres",
+  "cible": "L’origine mosaïque du Deutéronome, et l’idée que sa découverte sous Josias en garantit l’ancienneté",
+  "natures": [
+   "histoire",
+   "critique_textuelle"
+  ],
+  "reponse": "Que le livre serve la réforme ne prouve pas qu’il a été écrit pour elle : un texte ancien peut aussi en être la cause. Son contenu gêne d’ailleurs le roi. Il lui interdit d’amasser chevaux, femmes et argent, et le place sous la Loi (Deutéronome 17.14-20) : drôle de faux royal. La date reste disputée ; certains placent le noyau sous Ézéchias ou Manassé, avant Josias, d’autres pendant ou après l’exil. Et une lecture récente voit dans la découverte elle-même un récit en grande partie légendaire. S’il n’y a pas eu de découverte, il n’y a pas eu non plus de faux déposé dans le Temple. Une minorité, avec Joshua Berman, rapproche aussi ces textes de traités hittites bien plus anciens.",
+  "replique": "L’accusation de fraude n’est pas prouvée : personne ne connaît l’intention de Hilqiya, et le texte limite bien le pouvoir du roi. Mais des prêtres, et non le roi, pouvaient avoir intérêt à une telle loi. Surtout, aucune des dates les plus suivies ne rend le livre à Moïse : Ézéchias, Manassé, Josias ou l’exil sont tous des siècles trop tard. Le récit avoue aussi que les ancêtres n’ont pas suivi ce livre, ce qui convient à un livre nouveau. Les Rois parlent ailleurs d’un livre de la loi de Moïse (2 Rois 14.6), mais cette histoire a été achevée après Josias. Reste donc une thèse plus prudente : un noyau du royaume de Juda, sans doute du VIIe siècle, dont le lien avec Josias est probable mais discuté. Cela n’empêche pas un croyant d’y voir une inspiration plus tardive.",
+  "changerait": "Un manuscrit ou une citation datée du Deutéronome nettement antérieurs au VIIe siècle ; ou un document montrant qui a rédigé le rouleau.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5122",
+   "S-5123",
+   "S-5124",
+   "S-5125",
+   "S-5134",
+   "S-5135",
+   "S-5136"
+  ],
+  "lot": "A16",
+  "sens": "contre"
+ },
+ {
+  "id": "O-218",
+  "titre": "Une âme sans matière ne pourrait pas faire bouger un corps",
+  "argument": "Je décide de lever le bras, et il se lève. Si ma volonté est dans une âme sans matière, comment pousse-t-elle mes nerfs ? Élisabeth de Bohême le demande à Descartes en 1643. Un corps bouge parce qu’on le pousse, ou à cause de la forme et de la surface de ce qui le pousse. Il faut donc un contact, ou une étendue. Or l’âme, selon Descartes, n’a ni l’un ni l’autre. Élisabeth conclut qu’il lui serait plus facile d’accorder de la matière à l’âme que d’accorder à une chose immatérielle le pouvoir de mouvoir un corps. Si l’objection tient, on peut douter qu’une âme séparable, qui survivrait au corps, ait pu le diriger.",
+  "defenseur": "Élisabeth de Bohême, lettres à Descartes, 1643",
+  "cible": "L’âme comprise comme une chose entièrement immatérielle qui agit sur le corps ; pas l’âme comprise comme la forme du corps, ni l’existence de Dieu",
+  "natures": [
+   "philosophie",
+   "science"
+  ],
+  "reponse": "L’objection suppose que toute cause agit en poussant, comme une boule de billard. Notre physique n’en demande plus autant : la gravitation ou un champ magnétique agissent sans choc. Et si une cause est seulement ce qui est régulièrement suivi d’un effet, rien n’interdit en principe qu’une pensée cause un mouvement. Ne pas savoir comment n’est pas savoir que non : nous constatons chaque jour que vouloir fait bouger. Enfin, beaucoup de croyants ne pensent pas l’âme comme un pilote dans une machine. Pour la tradition d’Aristote et de Thomas d’Aquin, l’âme est ce qui fait du corps un corps vivant.",
+  "replique": "La version « il faut un contact » est bien dépassée. Mais une question demeure. La gravitation est décrite par des lois : on sait dire quelle masse agit, où et combien. Pour une âme sans lieu, on n’a ni loi, ni mesure, ni raison claire pour laquelle elle agirait sur ce cerveau et pas sur un autre. Constater que la volonté fait bouger ne prouve pas qu’elle soit immatérielle : si elle dépend du cerveau, le problème disparaît. L’objection n’est donc pas une réfutation du dualisme, qui garde des défenseurs sérieux. Elle montre qu’il ajoute une cause dont le fonctionnement reste inexpliqué. L’âme « forme du corps » y échappe, mais doit alors dire comment elle survit sans lui.",
+  "changerait": "Une loi vérifiable reliant une âme à son cerveau ; ou des mouvements du cerveau établis comme sans cause physique suffisante.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5126",
+   "S-5127",
+   "S-5128"
+  ],
+  "lot": "A16",
+  "sens": "contre"
+ },
+ {
   "id": "O-221",
   "titre": "On sait déjà que la vie est née de la chimie, sans créateur",
   "argument": "On n'a pas besoin de connaître le chemin exact pour savoir de quel type il est. Un enquêteur peut savoir qu'il y a eu meurtre sans savoir qui a tué. Or il existe plusieurs scénarios naturels pour l'origine de la vie, tous compatibles avec la physique et la chimie connues, alors qu'aucun fait n'appuie une intervention. Si plusieurs explications naturelles sont plausibles et qu'aucune autre ne l'est, alors nous savons déjà, comme un fait, que la vie vient probablement de causes naturelles. L'origine de la vie n'est plus une question ouverte sur ce point.",
@@ -6233,6 +6463,230 @@
    "S-5075"
   ],
   "lot": "A15",
+  "sens": "pour"
+ },
+ {
+  "id": "P-084",
+  "titre": "Même une chaîne infinie de choses dépendantes dépend d’autre chose qu’elle (Avicenne)",
+  "argument": "Quelque chose existe. Ou bien cette chose existe par elle-même, ou bien elle a besoin d’une cause. Prenons alors toutes les choses qui ont besoin d’une cause, ensemble, même si elles sont en nombre infini. Cet ensemble a lui aussi besoin d’une cause. Elle ne peut pas être une partie de l’ensemble, car elle devrait se causer elle-même. Elle est donc en dehors, et n’a besoin de rien. Si l’on répond que l’ensemble existe par lui-même, on accorde déjà un être nécessaire. L’argument ne part ni du mouvement, ni d’un début du monde, et ne dit pas qu’une chaîne infinie est impossible.",
+  "defenseur": "Avicenne (Ibn Sina, 980-1037), dans les Remarques et admonitions et Le Salut ; reconstruction critique par Mahmoud Morvarid, 2022",
+  "cible": "L’existence d’au moins un être qui ne dépend de rien, que la chaîne des causes soit finie ou infinie",
+  "natures": [
+   "logique",
+   "philosophie"
+  ],
+  "reponse": "Le philosophe Mahmoud Morvarid juge qu’une étape manque. Avicenne cherche une cause unique pour l’ensemble. Mais un tout peut avoir plusieurs causes qui agissent ensemble, et ces causes peuvent être ses propres parties. Dans une série infinie, chaque chose aurait sa cause dans la série, et l’ensemble viendrait de ses membres pris ensemble. Aucune ne se causerait elle-même. On peut aussi refuser l’idée que toute collection forme un objet de plus, à expliquer à part. Enfin, l’être obtenu n’est pas encore Dieu : ce pourrait être l’univers, ou plusieurs êtres. Al-Ghazali reprochait en outre à Avicenne un Dieu qui crée par nécessité et non par choix.",
+  "replique": "Le défenseur répond que les membres de la série n’expliquent l’ensemble que si leur existence est déjà donnée. Or chacun ne fait que recevoir la sienne. Expliquer chaque chose par la précédente ne dit pas pourquoi il y a une série plutôt que rien. L’argument évite aussi une erreur qu’on lui prête : il ne dit pas « chaque partie est dépendante, donc le tout l’est ». Il suppose que rien n’est indépendant, et cherche où cela mène. Pour l’unicité et la simplicité de cet être, Avicenne donne d’autres preuves, à juger à part. Il reste donc un désaccord sur ce qu’« expliquer un ensemble » veut dire.",
+  "changerait": "Une preuve que tout ensemble de choses dépendantes exige une cause unique ferait tenir l’argument. Un exemple admis d’ensemble pleinement expliqué par une série sans fin de membres dépendants le réfuterait.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5151",
+   "S-5152",
+   "S-5153",
+   "S-025"
+  ],
+  "lot": "A17",
+  "sens": "pour"
+ },
+ {
+  "id": "P-085",
+  "titre": "Le monde est un effet, il a donc un auteur qui sait (Udayana, école Nyaya)",
+  "argument": "Un pot a un potier, une étoffe a un tisserand. Tout ce qui est produit demande un auteur qui connaît la matière et sait la travailler. Or la terre et les choses composées sont produites : elles sont faites de parties assemblées. Elles ont donc un auteur. Personne d’ordinaire ne peut connaître et manier des atomes invisibles : cet auteur sait et peut tout. On n’a pas besoin de dire que le monde ressemble à une machine, ni qu’il est bien réglé. Il suffit qu’il soit un effet. L’argument ne demande pas non plus une création à partir de rien : pour cette école, les atomes et les âmes sont éternels.",
+  "defenseur": "Udayana, Nyayakusumanjali, livre 5, Xe siècle ; avant lui, Uddyotakara et Vachaspati, de l’école Nyaya",
+  "cible": "Un auteur intelligent (Ishvara) qui assemble le monde, et non un créateur à partir de rien",
+  "natures": [
+   "philosophie",
+   "logique"
+  ],
+  "reponse": "Les bouddhistes ont répondu avec précision. La règle « tout effet a un auteur » vient des pots et des étoffes, faits par des humains. L’étendre aux montagnes, c’est sortir des cas où on l’a vérifiée, et justement là où elle est contestée. Ratnakirti ajoute que des conditions peuvent nous échapper : le feu ne fume que si le bois est humide. Peut-être l’auteur n’est-il requis que pour certains effets. Et même si la règle passait, elle ne dirait pas quel auteur. De la fumée on tire un feu, pas sa couleur ni le nombre de foyers. On ne peut donc pas en tirer un être unique, éternel et sans corps, alors que tous les auteurs connus ont un corps.",
+  "replique": "Udayana répond qu’une règle générale ne retient pas les détails des exemples. On apprend « pas de fumée sans feu » sans noter la couleur du feu ; de même, on apprend « pas d’effet sans auteur » sans exiger un corps. Les qualités de l’auteur se règlent ensuite, selon ce que l’œuvre demande. Vachaspati ajoute que tout raisonnement utile va un peu au-delà des cas vus, vers la meilleure explication. C’est vrai, mais cela change l’argument. Il ne s’agit plus d’une règle sans exception, seulement d’une explication à comparer aux autres. Et l’idée que tout effet, même naturel, a un auteur reste la question posée.",
+  "changerait": "Une raison, indépendante des objets fabriqués, de penser que tout assemblage demande un esprit renforcerait l’argument. Un accord sur le fait que des choses se forment sans aucun auteur le réfuterait.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5154",
+   "S-5155",
+   "S-5156"
+  ],
+  "lot": "A17",
+  "sens": "pour"
+ },
+ {
+  "id": "P-086",
+  "titre": "Pourquoi ce moment et cette taille du monde ? Quelqu’un a dû choisir (al-Ghazali)",
+  "argument": "Le monde aurait pu être un peu plus grand ou un peu plus petit, commencer plus tôt ou plus tard. Rien dans ces possibilités n’en désigne une plutôt qu’une autre. Une cause aveugle, qui agit toujours de la même façon, n’a pas de quoi trancher entre des cas semblables. Une volonté, si : un homme affamé devant deux dattes identiques n’attend pas la mort, il en prend une. Le propre de la volonté est de distinguer une chose de sa semblable. Le monde tel qu’il est vient donc d’un être qui choisit. Maïmonide, qui critique les autres preuves de ces théologiens, juge celle-ci la meilleure.",
+  "defenseur": "Al-Ghazali, L’Incohérence des philosophes, vers 1095 ; argument des théologiens du kalam, rapporté par Maïmonide (Guide des égarés, I, 74)",
+  "cible": "Une cause du monde douée de volonté, et non une nature qui agit par nécessité",
+  "natures": [
+   "philosophie",
+   "logique"
+  ],
+  "reponse": "Averroès attaque l’exemple. L’affamé ne préfère pas une datte à l’autre : il préfère manger plutôt que mourir de faim, et prend n’importe laquelle. Rien n’a été départagé. Il nie aussi que la taille du monde soit indifférente : un monde plus grand ou plus petit serait, selon lui, impossible. Pour le moment du début, on peut répondre avec Leibniz que deux possibilités sans aucune différence n’en font qu’une. S’il n’y a pas de temps avant le monde, « plus tôt » ne veut rien dire. Enfin, une volonté qui choisit sans raison n’explique pas pourquoi ceci plutôt que cela. Elle déplace le fait sans explication, elle ne le supprime pas.",
+  "replique": "Al-Ghazali avait prévu l’objection de la taille. Dire qu’un monde plus grand d’une coudée est impossible n’est pas comme dire que le noir est blanc : on n’y voit aucune contradiction. Et si cette taille est nécessaire, le monde n’a plus besoin de cause du tout, ce que ses adversaires refusaient. La réponse sur le temps ne vaut pas pour la taille, ni pour les autres traits du monde. Quant au choix sans raison, il rend au moins compte du fait qu’il y ait un résultat. Mais la comparaison avec un hasard de base reste ouverte : un athée peut dire que la nature, elle aussi, tranche sans raison.",
+  "changerait": "Une théorie qui montre que les traits de base du monde ne pouvaient pas être autres réfuterait l’argument. Une raison de penser que seule une volonté peut trancher entre des cas égaux le ferait tenir.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5157",
+   "S-5158",
+   "S-5159",
+   "S-5160"
+  ],
+  "lot": "A17",
+  "sens": "pour"
+ },
+ {
+  "id": "P-087",
+  "titre": "Un monde de taille finie a une force finie, il a donc commencé (Saadia Gaon)",
+  "argument": "La terre est limitée, puisque le ciel l’entoure. Le ciel est limité aussi, puisqu’il fait son tour en un jour. Le monde entier est donc un corps fini. Or un corps fini ne peut contenir qu’une force finie : Aristote lui-même l’enseignait. La force qui maintient le monde en marche s’épuisera donc un jour. Mais si elle peut s’épuiser, elle n’a pas pu durer depuis toujours. Le monde a commencé, et rien ne se crée soi-même : il a un créateur. L’argument retourne contre Aristote, qui croyait le monde éternel, un principe de sa propre physique.",
+  "defenseur": "Saadia Gaon, Livre des croyances et des opinions, Xe siècle, première de ses quatre preuves ; avant lui, Jean Philopon, VIe siècle",
+  "cible": "Un commencement du monde tiré de sa taille et de sa force limitées, sans passer par l’infini du temps",
+  "natures": [
+   "philosophie",
+   "science",
+   "logique"
+  ],
+  "reponse": "Le pas décisif ne suit pas. Une force finie à l’intérieur du monde n’interdit pas une durée infinie si le monde est soutenu du dehors. C’est ce que disait Aristote, et Maïmonide reprend l’idée : en supposant un mouvement éternel, il conclut à un moteur sans corps, de puissance infinie. Le même principe sert donc aussi bien avec un monde sans début. La physique a changé, elle aussi : un corps laissé à lui-même garde son mouvement sans dépenser de force. Durer n’est pas un effort qui vide un réservoir. Enfin, la preuve de la taille finie du ciel suppose que le ciel tourne autour de la terre en un jour, ce qui est faux.",
+  "replique": "Le défenseur peut dire qu’il ne reste alors qu’un choix : un monde qui a commencé, ou un monde tenu par une puissance infinie extérieure. Les deux mènent vers Dieu. C’est habile, mais c’est un autre argument, celui de la dépendance, et la preuve du commencement est perdue. Il suppose en plus que durer demande une force, ce que l’inertie ne soutient pas. On peut aussi remplacer la force par l’ordre qui s’use : c’est l’argument de l’entropie, qui a ses propres difficultés. Reste l’intérêt historique : dès le Xe siècle, un penseur juif cherche à prouver le début du monde sans s’appuyer sur la Bible.",
+  "changerait": "Une preuve qu’exister ou se mouvoir consomme une réserve limitée, sans apport extérieur possible, relancerait l’argument.",
+  "verdict_auteur": "refute",
+  "sources": [
+   "S-5161",
+   "S-5162",
+   "S-5163"
+  ],
+  "lot": "A17",
+  "sens": "pour"
+ },
+ {
+  "id": "P-088",
+  "titre": "Il suffit qu’une explication du monde soit possible (Gale et Pruss)",
+  "argument": "On n’a pas besoin de dire que tout a une explication. Disons seulement ceci : pour chaque fait, une explication est possible. Prenons le fait total, qui réunit tout ce qui aurait pu être autrement dans notre monde. Il existe donc un monde possible où ce fait total est expliqué. Mais ce fait décrit notre monde en entier : un monde où il est vrai, c’est le nôtre. L’explication existe donc ici. Elle ne peut pas faire partie des choses à expliquer. Il reste un être nécessaire, qui a produit le monde par un choix libre. Même un athée devrait accorder un point de départ aussi modeste.",
+  "defenseur": "Richard Gale et Alexander Pruss, « A New Cosmological Argument », Religious Studies, 1999",
+  "cible": "Un être nécessaire et libre, à partir du seul principe « une explication est possible »",
+  "natures": [
+   "logique",
+   "philosophie"
+  ],
+  "reponse": "Graham Oppy a montré en 2000 que le point de départ n’est pas modeste. Supposons un fait sans explication. Joignons-lui la phrase « et ce fait n’a pas d’explication ». Si l’ensemble pouvait être expliqué, on aurait un fait à la fois expliqué et sans explication. Le principe faible interdit donc tout fait brut : il entraîne le principe fort, « tout a une explication ». Ce pas a été vérifié par ordinateur pour ce dossier. Un athée qui admet des faits bruts n’a pas de raison de l’accorder. Kevin Davey et Rob Clifton l’ont critiqué aussi. De plus, selon la Stanford Encyclopedia, l’argument seul dit peu de la puissance et de la bonté de l’être obtenu, et ne le donne pas parfaitement bon.",
+  "replique": "Gale et Pruss ont reconnu en 2002 que le principe faible entraîne le fort. Mais ils retournent le résultat : si le principe faible paraît vrai avant qu’on voie où il mène, il donne une raison de croire au fort. Le rejeter parce qu’il conduit à Dieu ne serait pas une raison indépendante. On peut répondre qu’une première impression ne suffit pas, quand on n’avait pas vu ce que l’on accordait. Il reste une version plus modeste : qui trouve évident que tout fait pourrait avoir une explication doit renoncer aux faits bruts. Mais la promesse d’un argument plus facile à accepter pour l’athée n’est pas tenue.",
+  "changerait": "Une raison d’accepter le principe faible, sans s’appuyer sur le principe fort, rendrait sa force à l’argument. Un fait dont on montrerait qu’aucune explication n’est possible le réfuterait.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5164",
+   "S-5165",
+   "S-025",
+   "S-5178",
+   "S-5179"
+  ],
+  "lot": "A17",
+  "sens": "pour"
+ },
+ {
+  "id": "P-089",
+  "titre": "Toute limite demande une explication, donc la réalité première n’en a pas (Rasmussen)",
+  "argument": "Un immeuble mesure 1 000 mètres. On peut demander : pourquoi pas 900, ou 1 100 ? Une limite précise appelle toujours une raison, et cette raison se trouve dans autre chose. Or la réalité première, par définition, ne dépend de rien d’autre. Si elle avait une limite, par exemple une puissance de tel degré et pas plus, cette limite resterait sans raison. La réalité première n’a donc aucune limite de base. Une réalité sans limite dans sa puissance peut aussi produire la pensée : elle ressemble à un esprit parfait. L’argument ne dit pas que tout a une explication, seulement que les limites en ont une.",
+  "defenseur": "Joshua Rasmussen, How Reason Can Lead to God (2019), et sa défense de l’argument en juillet 2026",
+  "cible": "Une réalité première sans limite, si une réalité première existe",
+  "natures": [
+   "philosophie"
+  ],
+  "reponse": "Pourquoi une limite demanderait-elle une raison, et pas une absence de limite ? Un critique inverse la règle : ce qu’il faut expliquer, c’est une capacité, pas son absence. Personne ne cherche pourquoi un caillou ne vole pas. Sebastian Montesinos ajoute d’autres difficultés. Donner à la cause première plus de puissance qu’il n’en faut pour l’univers n’est pas plus simple. Un état premier sans bord dans l’espace ou le temps serait sans limite, et pourtant sans pensée ni bonté. Et si l’état premier est nécessaire, demander pourquoi il n’est pas autre n’a peut-être pas de sens. On peut encore remarquer que la règle vient d’objets ordinaires, qui ont tous des causes, limités ou non.",
+  "replique": "Rasmussen répond point par point. Dire « juste assez de puissance pour notre univers », c’est glisser dans l’hypothèse ce qu’on voulait expliquer. Coller l’étiquette « nécessaire » sur un degré précis ne le rend pas nécessaire : un peu plus reste pensable. Et une puissance sans limite comprend celle de produire des pensées. Il présente d’ailleurs sa règle avec prudence : elle donne du poids à un côté de la balance, sans tout régler. Il reste deux trous. Pouvoir produire la pensée n’est pas encore penser. Et passer de « sans limite » à « bon » demande une théorie de la perfection que l’autre camp n’a pas à accepter.",
+  "changerait": "Une limite de base reconnue par la physique comme n’ayant aucune raison plus profonde affaiblirait l’argument. Une raison de traiter les limites à part, sans passer par les objets ordinaires, le renforcerait.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5166",
+   "S-5167"
+  ],
+  "lot": "A17",
+  "sens": "pour"
+ },
+ {
+  "id": "P-090",
+  "titre": "Des parties séparées ne font pas un seul « moi » (Hasker)",
+  "argument": "En ce moment, vous voyez cette page, vous entendez un bruit et vous sentez votre chaise, le tout ensemble, dans une seule expérience. Supposons que votre cerveau se partage le travail : une partie voit, une autre entend. Alors aucune partie n’a l’expérience entière. Si dix personnes connaissent chacune un mot d’une phrase, personne ne connaît la phrase. Être conscient d’un ensemble ne peut pas consister, pour des parties, à être conscientes de morceaux. Il faut donc un sujet unique, qui n’est pas un assemblage de matière. Des esprits de ce genre surprennent moins si la réalité première est elle-même un esprit.",
+  "defenseur": "William Hasker, The Emergent Self, 1999 ; idée voisine chez Descartes et Leibniz",
+  "cible": "L’idée que la personne consciente n’est qu’un assemblage de parties matérielles ; Dieu n’est visé que de façon indirecte",
+  "natures": [
+   "philosophie",
+   "science"
+  ],
+  "reponse": "Kant rejetait déjà la version de Descartes. L’argument montre que l’expérience n’appartient pas à une partie. Il ne montre pas qu’elle ne peut pas appartenir au tout : un système entier fait des choses qu’aucun de ses morceaux ne fait. L’unité est peut-être une relation entre des états du cerveau. Les patients dont on a séparé les deux moitiés du cerveau gênent aussi l’argument : certains chercheurs leur attribuent deux courants de conscience, ce qui surprend si le moi est sans parties. La question reste débattue. Enfin, Frank Dilley retourne l’objection : Hasker décrit l’esprit comme un champ étendu dans l’espace. Où ses contenus se rejoignent-ils ?",
+  "replique": "Le défenseur répond que « le tout le fait » nomme le problème. Une machine entière fait son travail parce que ses pièces en font chacune une part, et l’on peut décrire comment. Pour l’expérience, découper en parts, c’est la fausser, dit Hasker. Quant aux cerveaux divisés, ces patients se conduisent presque toujours comme une seule personne, et Tim Bayne défend l’idée d’une conscience restée unie. Mais Hasker admet que l’esprit naît du cerveau, par une capacité présente dans la matière. L’argument, même réussi, écarte donc un certain matérialisme. Il ne donne ni une âme créée par Dieu, ni Dieu lui-même.",
+  "changerait": "Une théorie qui explique, à partir du cerveau, comment des activités séparées forment une seule expérience réfuterait l’argument. La preuve que les patients au cerveau divisé gardent une conscience unie l’aiderait.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5168",
+   "S-5169",
+   "S-5170"
+  ],
+  "lot": "A17",
+  "sens": "pour"
+ },
+ {
+  "id": "P-091",
+  "titre": "Les prénoms des Évangiles sont bien ceux de la Palestine de l’époque (Bauckham)",
+  "argument": "Grâce aux tombes, aux papyrus et à Flavius Josèphe, on connaît les prénoms courants chez les Juifs de Palestine : Simon, Joseph, Judas et quelques autres. Ils n’étaient pas les mêmes chez les Juifs d’Égypte ou de Rome. Or les personnages des Évangiles et des Actes portent ces prénoms à peu près dans les bonnes proportions. Quelqu’un qui aurait inventé des noms loin de là, des dizaines d’années plus tard, n’aurait pas trouvé cet équilibre, car personne ne connaissait ces statistiques. Le plus simple est que ces noms soient ceux de vraies personnes, gardés par des témoins.",
+  "defenseur": "Richard Bauckham, Jesus and the Eyewitnesses, 2006, 2e édition 2017 ; Luuk van de Weghe et Jason Wilson, 2024",
+  "cible": "L’idée que les personnages nommés des Évangiles et des Actes ont surtout été inventés par une tradition anonyme",
+  "natures": [
+   "histoire",
+   "critique_textuelle",
+   "mathematiques"
+  ],
+  "reponse": "Kamil Gregor et Brian Blais ont fait le calcul en 2023. Une fois retirés les personnages connus par ailleurs, il reste 53 personnes, et 24 des 32 prénoms n’apparaissent qu’une fois. C’est trop peu, disent-ils, pour séparer la thèse de Bauckham d’une tradition anonyme. Ils voient même des indices contraires, qu’ils jugent faibles. En 2024, ils ajoutent que des textes apocryphes et le Talmud de Babylone ne s’accordent pas nettement moins bien avec les prénoms de Palestine. Or on ne tient pas ces textes pour des témoignages directs. Enfin, un prénom exact n’atteste pas la scène : un récit embelli peut garder de vrais noms.",
+  "replique": "Van de Weghe et Wilson contestent la méthode : avec la méthode de Gregor et Blais, 53 noms tirés de Josèphe passeraient eux aussi pour compatibles avec le hasard. Leur propre test compare tous les noms aux registres. Les Évangiles et les Actes s’y accordent au moins aussi bien que Josèphe, et mieux que deux romans historiques modernes pris ensemble. Les auteurs ont toutefois reconnu en 2025 que l’un d’eux, Ben-Hur, passe seul le même test après correction des orthographes. Mais « ne pas s’écarter nettement » n’est pas « être prouvé exact », surtout avec environ 80 noms. Une version modeste reste debout : ces textes gardent une mémoire locale, et l’invention libre et lointaine s’accorde mal avec elle. Cela ne dit rien des miracles, et le débat statistique n’est pas clos.",
+  "changerait": "Un test accepté par les deux équipes, qui distingue nettement les Évangiles de récits inventés de même taille, trancherait. Un roman ancien écrit au loin avec des proportions aussi justes affaiblirait encore l’argument.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5171",
+   "S-5172",
+   "S-5173"
+  ],
+  "lot": "A17",
+  "sens": "pour"
+ },
+ {
+  "id": "P-092",
+  "titre": "Personne n’a pu imiter la langue du Coran (al-Jurjani)",
+  "argument": "Le Coran met ses adversaires au défi de produire un texte semblable. Les Arabes du VIIe siècle étaient maîtres dans l’art de la parole, et ils avaient tout intérêt à répondre : quelques lignes auraient coûté moins cher qu’une guerre. Ils ne l’ont pas fait. Al-Jurjani explique pourquoi. La force du texte n’est pas dans les mots, que tous possédaient, mais dans leur agencement : l’ordre, les ellipses, le lien exact entre la phrase et le sens. Cet agencement dépasse ce qu’un humain sait faire. Ce signe ne repose pas seulement sur des récits anciens : l’agencement reste sous les yeux de qui connaît l’arabe.",
+  "defenseur": "Abd al-Qahir al-Jurjani, Les Preuves de l’inimitabilité, XIe siècle ; al-Baqillani, mort en 1013 ; de nos jours Hamza Tzortzis",
+  "cible": "L’origine divine du Coran, tirée de son style et de son agencement, et non de l’illettrisme du Prophète",
+  "natures": [
+   "critique_textuelle",
+   "histoire",
+   "philosophie"
+  ],
+  "reponse": "Le philosophe Erkki Kojonen a examiné l’argument en 2025. Le silence des adversaires nous est connu par des récits musulmans plus tardifs, qui peuvent refléter la défense de la foi. Les experts cités partagent souvent déjà cette foi, et la doctrine a pu guider leur jugement. Devin Stewart a montré qu’une grande partie du Coran est en saj‘, une prose rimée arabe déjà connue : la forme n’est pas sans parenté. Surtout, le dernier pas manque. Des œuvres humaines sont elles aussi uniques en leur genre. Passer de « très beau » ou de « jamais égalé » à « impossible pour un humain » demande une mesure que personne n’a donnée.",
+  "replique": "Le défenseur répond que le jugement des connaisseurs compte en littérature comme ailleurs, et qu’al-Jurjani donne des analyses précises, pas un simple « c’est beau ». Le saj‘ du Coran a d’ailleurs ses traits propres, Stewart le reconnaît. Et l’argument n’a pas besoin d’être une démonstration : pour qui connaît l’arabe, la force du texte peut soutenir une foi appuyée aussi sur d’autres raisons. Cette version tient, et Kojonen ne l’exclut pas. Mais elle n’offre au mieux qu’un appui faible à celui qui ne partage pas déjà cette expérience, ou qui doit croire des experts sur parole.",
+  "changerait": "Un critère fixé d’avance, accepté par des arabisants de tous bords, et que seul le Coran remplirait, renforcerait l’argument. Un texte que des juges ne sachant pas son origine mettraient au même niveau l’affaiblirait encore.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5174",
+   "S-5180"
+  ],
+  "lot": "A17",
+  "sens": "pour"
+ },
+ {
+  "id": "P-093",
+  "titre": "Des enfants se souviennent d’une vie passée, et l’on a vérifié (Stevenson)",
+  "argument": "De jeunes enfants parlent d’une autre famille, d’un autre village, d’une mort violente. Ian Stevenson, psychiatre à l’Université de Virginie, a enquêté dès 1961 en interrogeant les témoins des deux familles. Son équipe a réuni environ 2 500 cas. Dans certains, les paroles de l’enfant ont été notées par écrit avant toute vérification, et une personne morte correspondait. Dans une comparaison de cas d’Inde et du Sri Lanka, les déclarations justes y sont à peu près aussi nombreuses que dans les autres cas : 76,7 % contre 78,4 %. Une vie passée expliquerait ces souvenirs. Ce serait un appui pour la renaissance qu’enseignent l’hindouisme et le bouddhisme.",
+  "defenseur": "Ian Stevenson, de 1961 à sa mort en 2007 ; puis Jim Tucker et Jürgen Keil. Stevenson y voyait la meilleure explication des cas les plus forts, non une preuve",
+  "cible": "L’existence de vies passées, base du karma et de la renaissance ; l’argument ne vise pas un Dieu créateur",
+  "natures": [
+   "sciences_humaines",
+   "histoire"
+  ],
+  "reponse": "En 2005, 33 cas seulement sur environ 2 500, soit 1,3 %, avaient été notés avant vérification. Dans les autres, les familles s’étaient souvent déjà parlé, et la mémoire s’arrange après coup. Les 76,7 % ne disent pas grand-chose sans comparaison : combien de phrases justes obtient-on en cherchant, parmi tous les morts des environs, celui qui convient le mieux ? La distance médiane entre les deux lieux n’est que de 25 km. Le philosophe Leonard Angel a repris le cas d’Imad Elawar, jugé parmi les plus forts, et estime qu’il ne tient pas. Un ancien assistant, Champe Ransom, a signalé des questions orientées et des entretiens tardifs.",
+  "replique": "Les défenseurs peuvent répondre que ces critiques portent sur les premiers travaux. Si la mémoire arrangeait tout, les cas notés d’avance devraient être bien moins exacts, ce qui n’apparaît pas. C’est un vrai point. Mais ces cas sont rares, choisis, et étudiés surtout par des chercheurs convaincus que la question mérite d’être posée. Il reste donc des récits à expliquer et une méthode qui pourrait trancher : noter d’abord, vérifier ensuite, avec des groupes de comparaison. Même réussie, elle ne montrerait pas un lien entre les actes d’une vie et le sort de la suivante.",
+  "changerait": "Des cas nombreux, notés et déposés d’avance, puis vérifiés par des équipes neutres, avec un taux nettement supérieur au hasard, renforceraient beaucoup l’argument. Un taux égal au hasard le réfuterait.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5175",
+   "S-5176",
+   "S-5177"
+  ],
+  "lot": "A17",
   "sens": "pour"
  }
 ]
