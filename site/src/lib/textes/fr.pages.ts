@@ -136,7 +136,6 @@ export const lecture = soigner({
   choisir: 'Choisir la langue',
   avisSimple: 'Version simple : des mots plus faciles, le même sens. Pour les détails et les sources, choisissez la version complète.',
   avisLangue: "Une IA a traduit cette page depuis le français. Personne qui parle cette langue ne l'a encore relue.",
-  avisSyriaque: "Essai de traduction en araméen classique (syriaque), fait par une IA. Il contient sûrement des erreurs. Personne qui connaît cette langue ne l'a encore relu.",
 });
 
 /** Textes simples d'une fiche (composants EnBref et Detail). */

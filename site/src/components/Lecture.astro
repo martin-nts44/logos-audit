@@ -43,7 +43,16 @@ const vers = (code: string, simple: boolean) => `${prefixeDe(code, simple)}${pag
 {
   v.bref && (
     <p class="avis-version">
-      {v.langue.code === 'fr' ? t.avisSimple : v.langue.code === 'syc' ? t.avisSyriaque : t.avisLangue}
+      <span>{v.langue.code === 'fr' ? t.avisSimple : t.avisLangue}</span>
+      {
+        /* Cette traduction est la plus fragile : l'avertissement est aussi dans deux langues que ses lecteurs connaissent souvent. */
+        v.langue.code === 'syc' && (
+          <>
+            <span class="essai" lang="ar" dir="rtl">ترجمة تجريبية إلى السريانية الكلاسيكية، أعدّها ذكاء اصطناعي. فيها أخطاء بلا شك.</span>
+            <span class="essai" lang="en" dir="ltr">Trial translation into Classical Syriac, made by an AI. It surely contains errors.</span>
+          </>
+        )
+      }
     </p>
   )
 }
@@ -165,6 +174,11 @@ const vers = (code: string, simple: boolean) => `${prefixeDe(code, simple)}${pag
     color: var(--encre-douce);
     font-family: var(--sans);
     font-size: var(--t-petit);
+  }
+  .essai {
+    display: block;
+    line-height: 1.6;
+    text-align: start;
   }
   @container lecture (max-width: 27rem) {
     .versions a,

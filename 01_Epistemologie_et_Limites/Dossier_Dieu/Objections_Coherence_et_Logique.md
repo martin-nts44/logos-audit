@@ -377,6 +377,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** La première prémisse prouve trop : si venir à l'existence exige un avant, alors le temps lui-même n'a pas pu venir à l'existence, avec ou sans Dieu. (type : logique, force : forte)
 - **Défense tentée :** Trois idées vont mal ensemble : Dieu ne change en rien et reste hors du temps ; le temps passe réellement ; et le monde est vraiment venu à l'existence. Si l'univers surgit, une relation nouvelle commence avec Dieu. Si rien ne surgit, l'univers dépend de Dieu mais ne vient pas à l'existence. Craig, qui garde le vrai commencement, conclut que Dieu est dans le temps depuis la création.
 - **Faits contrôlés :** Thomas d'Aquin répond que Dieu a eu la volonté éternelle de produire un effet sans produire un effet éternel, et que celui qui produit la chose et le temps n'agit pas maintenant plutôt qu'avant. [exact] ; Dans la position de Craig, quand la réalité temporelle vient à l'existence, Dieu lui-même doit changer, et il est donc temporel avec la création. [exact]
+- **Motif de Claude :** Le point décisif est de savoir si un effet nouveau exige du nouveau dans celui qui agit. Thomas d'Aquin le nie, les partisans d'un temps qui passe réellement peuvent l'affirmer, et aucun des deux ne le démontre ici.
 - **Sources ajoutées :** S-3193, S-3194
 
 ## O-065 Prier un Dieu qui ne change pas est inutile
@@ -459,6 +460,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** La dernière étape, « Dieu n'a pas choisi librement », demande une règle non dite : être libre exige de pouvoir faire autrement. Le reste tient, si l'on admet qu'une raison rend son effet inévitable. (type : logique, force : moyenne)
 - **Défense tentée :** Trois thèses ne tiennent pas ensemble : Dieu existe nécessairement ; toute vérité a une raison qui la rend inévitable ; Dieu a créé sans aucune nécessité. Si tout remonte à une raison nécessaire qui rend la suite inévitable, la création est nécessaire elle aussi. Or le concile Vatican I condamne justement l'idée que Dieu aurait créé aussi nécessairement qu'il s'aime lui-même. Le croyant catholique doit donc abandonner le principe de raison sous cette forme forte.
 - **Faits contrôlés :** Vatican I condamne qui soutient que Dieu n'a pas créé par une volonté libre de toute nécessité, mais aussi nécessairement qu'il s'aime lui-même. [exact] ; Le concile Vatican I condamne celui qui tient que Dieu n'a pas créé par sa volonté libre de toute nécessité, mais aussi nécessairement qu'il s'aime lui-même. [exact]
+- **Motif de Claude :** La cible est la réunion des trois thèses, et ce qui découle inévitablement du nécessaire est bien nécessaire. Les réponses abandonnent la raison qui rend inévitable ou changent le sens de « librement » : elles confirment qu'on ne peut pas garder les trois.
 - **Sources ajoutées :** S-489
 
 ## O-068 Un être parfait n’aurait aucune raison de créer

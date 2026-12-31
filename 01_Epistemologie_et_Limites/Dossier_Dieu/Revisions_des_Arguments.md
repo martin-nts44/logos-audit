@@ -286,8 +286,8 @@ Témoins, part des verdicts redonnés à l’identique :
 
 | Lot | Claude | Codex |
 | :--- | ---: | ---: |
-| R-12 | pas encore | pas encore |
-| R-13 | pas encore | pas encore |
+| R-12 | 100 % | pas encore |
+| R-13 | 100 % | pas encore |
 
 ### Second passage, entrée par entrée
 

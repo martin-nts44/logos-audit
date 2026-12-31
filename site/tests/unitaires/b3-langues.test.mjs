@@ -67,6 +67,15 @@ test('chaque traduction est dans la bonne écriture et garde ses repères', () =
   assert.deepEqual(mal.slice(0, 20), []);
 });
 
+test('chaque langue dit que le texte complet est en français', () => {
+  // Une traduction trop libre écrivait « en portugais » : le lecteur ouvrait un texte qu'il ne pouvait pas lire.
+  const francais = { en: /French/, es: /francés/, pt: /francês/, de: /Französisch/, ru: /французск/, zh: /法语|法文/, hi: /फ़्रेंच/, bn: /ফরাসি/, id: /Prancis/, ar: /فرنسية/, ur: /فرانسیسی/, tr: /Fransızca/, el: /γαλλικά/, he: /צרפתית/, la: /Gallic/, syc: /ܦܪܢ/ };
+  for (const code of etrangeres) for (const k of ['Texte complet, avis des juges et sources, en français', "Une IA a traduit cette page depuis le français. Personne qui parle cette langue ne l'a encore relue."]) {
+    const x = lire(code, 'interface')[k];
+    if (x) assert.match(x, francais[code] ?? /./, `${code} : ${k}`);
+  }
+});
+
 // ---------- Le site construit ----------
 let s;
 before(async () => { s = await ouvrir(); });
@@ -90,6 +99,14 @@ test('langue, sens de lecture et liens', async () => {
     const sortis = [...h.matchAll(/<a\s([^>]*)>/g)].map(m => m[1]).filter(a => !/hreflang=/.test(a)).map(a => /href="(\/[^"]*)"/.exec(a)?.[1]).filter(u => u && !SANS_VERSION.test(u.split(/[?#]/)[0]) && !(u === p || u.startsWith(`${p}/`) || u.startsWith(`${p}?`)));
     assert.deepEqual(sortis, [], p);
     assert.equal(r.headers.get('content-language'), l.html);
+  }
+});
+test('l’avertissement sur la traduction est dans la langue de la page', async () => {
+  const francais = /Une IA a traduit|Essai de traduction/;
+  for (const code of etrangeres) {
+    const h = await (await fetch(`${s.u}/${code}/methode`)).text(), avis = /<p class="avis-version"[^>]*>([\s\S]*?)<\/p>/.exec(h)?.[1] ?? '';
+    assert.ok(avis.includes(lire(code, 'interface')["Une IA a traduit cette page depuis le français. Personne qui parle cette langue ne l'a encore relue."].slice(0, 12)), code);
+    assert.doesNotMatch(avis, francais, code);
   }
 });
 test('chaque page propose les deux versions et toutes les langues', async () => {

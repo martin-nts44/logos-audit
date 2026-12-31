@@ -52,8 +52,28 @@ Phrases de 12 mots en moyenne, 18 au plus, une idée par phrase, mots de tous le
 
 Une ligne dans `src/lib/langues.ts`, une police dans `src/styles/polices.css` si l'écriture est nouvelle, puis `exporter` et `ranger`.
 
+## Ce qui a été relu, et ce qui ne l'a pas été
+
+| Langue | Contrôle de 20 fiches au hasard : erreurs de sens | Relecture ensuite |
+| :--- | :--- | :--- |
+| Russe, grec, arabe, ourdou | 0 | phrases au conditionnel |
+| Anglais, allemand | 0 | phrases au conditionnel |
+| Espagnol, portugais | 1 | aucune autre |
+| Araméen (syriaque) | 2, contrôle peu sûr | aucune autre |
+| Latin | pas mesuré | phrases au conditionnel |
+| Hindi | 0 | les 411 fiches : 41 erreurs de sens corrigées |
+| Hébreu | 3 | les 411 fiches : 37 |
+| Turc | 4 | les 411 fiches : 49 |
+| Chinois | 4 | les 411 fiches : environ 73 |
+| Indonésien | 5 | les 411 fiches : environ 91 |
+| Bengali | 5 | les 411 fiches : environ 105 |
+
+Le contrôle est fait par un Claude qui n'a pas traduit (anglais, allemand, espagnol, portugais : par l'agent principal). Codex a relu l'échantillon mais s'est arrêté, faute de crédit, avant de rendre ses notes. L'échantillon date d'avant les corrections. Le hindi montre sa limite : aucune erreur sur 20 fiches, 41 sur 411. **Les langues non relues en entier contiennent donc sûrement encore des erreurs de sens.**
+
 ## Limites
 
 - Des IA ont écrit et traduit ces textes. Aucune personne parlant ces langues ne les a relus. Chaque page étrangère le dit.
 - Le syriaque et le latin sont les plus fragiles. Le syriaque est annoncé comme un essai.
+- **À relire en premier par un syriacisant :** les mots de l'interface (site ܫܘܦܐ, navigateur ܡܦܐܬܢܐ, favoris ܓܒܝ̈ܬܐ, lien ܐܣܪܐ, IA ܗܘܢܐ ܐܘܡܢܝܐ), pris au syriaque moderne ou inventés faute de mot classique ; et les verdicts, surtout « réfuté » (ܐܫܬܪܝ), qui veut aussi dire « résolu ».
+- **À relire par un hébraïsant :** Jésus est écrit ישו, la forme la plus courante ; des chrétiens préfèrent ישוע.
 - L'araméen a plusieurs formes. Le site emploie le syriaque classique, encore écrit et lu dans des Églises.

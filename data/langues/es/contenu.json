@@ -2165,7 +2165,7 @@
   "t": "Hace falta una primera causa",
   "a": "La piedra avanza porque un palo la empuja, y la mano empuja el palo. Cada eslabón transmite lo que recibe. Hace falta una primera fuente que actúe sin recibir nada, ahora mismo.",
   "r": "La mano usa una energía recibida antes. La cadena termina, pues, en algo corriente. Hace falta otro argumento para hablar de una causa que sostiene el mundo.",
-  "q": "El argumento habla de un poder recibido. Unos prestamistas sin fin no explican que exista un libro. El crítico debe decir de dónde viene el poder."
+  "q": "El argumento habla de un poder recibido. Una cadena sin fin de personas que toman prestado un libro no explica por qué existe el libro. El crítico debe decir de dónde viene el poder."
  },
  "P-005": {
   "e": "cbdf55473a",
@@ -2596,8 +2596,8 @@
  },
  "Q-CH-HI": {
   "e": "083c7e406e",
-  "t": "¿Dice el karma que el intocable merece su nacimiento?",
-  "a": "Si el karma explica los nacimientos, una persona intocable parece merecer su situación. El maestro hindú Shankara prohíbe también a los miembros de la casta de servidores estudiar el Veda. ¿Qué texto sagrado permite cuestionar esa exclusión?",
+  "t": "¿Dice el karma que una persona fuera de las castas merece su nacimiento?",
+  "a": "Si el karma explica los nacimientos, una persona fuera de las castas parece merecer su situación. El maestro hindú Shankara prohíbe también a los miembros de la casta de servidores estudiar el Veda. ¿Qué texto sagrado permite cuestionar esa exclusión?",
   "r": "Shankara aprueba efectivamente esa exclusión. Pero otro texto cuenta que unos sabios hacen volver al hijo de una esclava después de haberlo echado. El karma puede servir para decir que un nacimiento es merecido. Yo lo uso para explicar la justicia de Dios, nunca para juzgar a una persona."
  },
  "Q-CH-IS": {
@@ -2657,7 +2657,7 @@
  "Q-JU-HI": {
   "e": "fc7be473c1",
   "t": "¿Se puede seguir el Veda y rechazar la casta de nacimiento?",
-  "a": "Un texto sagrado hindú dice que las malas conductas hacen renacer como perro, cerdo o intocable. ¿Cómo puede un reformador corregirlo? ¿Qué vale entonces la autoridad del Veda, el libro sagrado?",
+  "a": "Un texto sagrado hindú dice que las malas conductas hacen renacer como perro, cerdo o persona fuera de las castas. ¿Cómo puede un reformador corregirlo? ¿Qué vale entonces la autoridad del Veda, el libro sagrado?",
   "r": "Este texto describe renacimientos, sin ordenar excluir a nadie. En el mismo libro, un maestro acepta a un alumno por su sinceridad, sin conocer sus orígenes. Pero el vínculo entre falta y nacimiento humilde está bien escrito."
  },
  "Q-JU-IS": {
