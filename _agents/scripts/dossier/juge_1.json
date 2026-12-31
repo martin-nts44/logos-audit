@@ -1632,6 +1632,36 @@
   "alerte": ""
  },
  {
+  "id": "O-311",
+  "verdict": "tient",
+  "motif": "Préférer l’hébreu peut être bien fondé, mais c’est un choix entre des versions qui diffèrent de plusieurs siècles. La Bible ne donne donc pas à elle seule une date à l’année près.",
+  "alerte": ""
+ },
+ {
+  "id": "O-312",
+  "verdict": "ouvert",
+  "motif": "L’argument suppose qu’être coupable, c’est avoir soi-même mal agi ; le défenseur y voit un statut devant Dieu, qu’un représentant peut transmettre. L’image du traité ne tranche pas entre ces deux sens, et chaque camp peut raisonnablement refuser celui de l’autre.",
+  "alerte": ""
+ },
+ {
+  "id": "O-313",
+  "verdict": "tient",
+  "motif": "Le jugement par peuples explique la logique du récit, mais il fait mourir le nourrisson pour son appartenance et non pour une faute. La défense visée, une simple punition de coupables, ne couvre donc pas ce cas.",
+  "alerte": ""
+ },
+ {
+  "id": "O-314",
+  "verdict": "tient",
+  "motif": "La réponse montre qu’une action divine rare ou passant par les lois échapperait aux mesures, ce que l’argument accorde. Elle ne cite aucun bilan d’énergie qui exigerait Dieu, seul point en jeu.",
+  "alerte": ""
+ },
+ {
+  "id": "O-315",
+  "verdict": "tient",
+  "motif": "Matthieu ne nomme que deux femmes puis dit « elles » : son lecteur comprend que Marie de Magdala a entendu l’ange. Le résumé explique cette impression fausse, si Jean dit vrai, mais ne la supprime pas.",
+  "alerte": ""
+ },
+ {
   "id": "P-001",
   "verdict": "affaibli",
   "motif": "La parodie de l'île montre que le même raisonnement prouverait trop, et comparer une chose pensée à une chose réelle est une prémisse non justifiée. Il reste une version plus modeste, fondée sur l'existence nécessaire, qui est un autre argument.",
@@ -2511,6 +2541,36 @@
   "id": "P-175",
   "verdict": "refute",
   "motif": "Le calcul est impossible sans une autre source sur la position des astres avant Josué, et la NASA n’en connaît aucune trace. Les mêmes chiffres figuraient déjà dans un livre de 1936.",
+  "alerte": ""
+ },
+ {
+  "id": "P-180",
+  "verdict": "tient",
+  "motif": "La critique porte sur les axiomes et leurs conséquences gênantes, non sur une étape du raisonnement de la version de Scott. On peut douter sans savoir quel axiome est faux, mais l’accusation de faute de logique tombe bien.",
+  "alerte": ""
+ },
+ {
+  "id": "P-181",
+  "verdict": "tient",
+  "motif": "Pour rendre la conscience douteuse, la réponse doit ajouter à son origine le désaccord entre les éducations. Elle confirme ainsi que venir des parents ne suffit pas, à soi seul, à montrer que la conscience trompe.",
+  "alerte": ""
+ },
+ {
+  "id": "P-182",
+  "verdict": "tient",
+  "motif": "La réponse doit ajouter un réseau commun au partage des tâches : elle admet donc que dire quelle zone fait quoi ne suffit pas. La cible étroite est atteinte, sans rien conclure sur l’âme.",
+  "alerte": ""
+ },
+ {
+  "id": "P-183",
+  "verdict": "affaibli",
+  "motif": "Compter des noms dans un livre entier ne date pas les quelques versets sur la sortie d’Égypte, qui peuvent être des ajouts, et un auteur tardif pouvait taire Babylone. Il reste un indice modeste, que l’exemple de Michée ne suffit pas à rendre décisif.",
+  "alerte": ""
+ },
+ {
+  "id": "P-184",
+  "verdict": "tient",
+  "motif": "La réponse sauve un karma psychologique en renonçant à l’idée que chacun reçoit son dû. Dès qu’on garde ce dosage selon la valeur des actes, il faut un contenu moral que la gravité n’a pas.",
   "alerte": ""
  }
 ]

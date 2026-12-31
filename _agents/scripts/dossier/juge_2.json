@@ -1755,6 +1755,36 @@
   "alerte": ""
  },
  {
+  "id": "O-311",
+  "verdict": "tient",
+  "motif": "Écarter les copies où Mathusalem survit au déluge laisse encore plusieurs chronologies possibles. Pour obtenir une année précise, il faut choisir entre elles et relier les âges du récit à notre calendrier.",
+  "alerte": ""
+ },
+ {
+  "id": "O-312",
+  "verdict": "tient",
+  "motif": "Le traité montre comment un chef peut engager ses descendants sans leur transmettre la faute d’avoir menti. Pour que sa faute compte aussi comme la leur devant Dieu, il faut ajouter une règle que le seul rôle de représentant ne suffit pas à justifier.",
+  "alerte": ""
+ },
+ {
+  "id": "O-313",
+  "verdict": "tient",
+  "motif": "Le jugement du peuple entier explique pourquoi l’ordre inclut les nourrissons. Ni l’attaque ancienne ni les crimes d’Agag ne permettent de compter ces enfants parmi les auteurs des fautes punies.",
+  "alerte": ""
+ },
+ {
+  "id": "O-314",
+  "verdict": "tient",
+  "motif": "Des miracles rares pourraient échapper aux mesures. Cette possibilité ne fournit aucun bilan d’énergie qui oblige à conclure à une intervention divine, et l’écart cité a trouvé une explication vérifiable.",
+  "alerte": ""
+ },
+ {
+  "id": "O-315",
+  "verdict": "tient",
+  "motif": "Matthieu ne nomme que deux femmes, et le lecteur comprend naturellement que les deux entendent l’ange. Si Marie de Magdala est déjà partie, rien dans ce récit ne permet au lecteur de deviner qui désigne alors le pluriel « elles ».",
+  "alerte": ""
+ },
+ {
   "id": "P-001",
   "verdict": "affaibli",
   "motif": "Même si la perfection admet un maximum, il reste à montrer que penser ce maximum exige qu’il soit réalisé. La réponse sur les îles laisse ce passage sans justification.",
@@ -2662,5 +2692,35 @@
   "verdict": "refute",
   "motif": "Sans observation ancienne indépendante à comparer aux positions calculées, le programme décrit ne pouvait déceler le décalage. Les deux durées circulaient déjà avant la création de la NASA.",
   "alerte": "La découverte des 23 heures 20 et des 40 minutes est attribuée à tort aux ordinateurs de la NASA."
+ },
+ {
+  "id": "P-180",
+  "verdict": "tient",
+  "motif": "On peut rejeter les axiomes de Scott en bloc si l’on refuse que toute vérité soit nécessaire. Cette conséquence gênante ne révèle aucune erreur dans la déduction vérifiée, et la contradiction citée concerne une autre version.",
+  "alerte": ""
+ },
+ {
+  "id": "P-181",
+  "verdict": "tient",
+  "motif": "Pour mettre en doute certains sentiments de faute, la réponse ajoute que des éducations opposées peuvent susciter la même honte. Le seul fait que nos parents nous aient transmis une règle ne dit donc pas si elle est juste.",
+  "alerte": ""
+ },
+ {
+  "id": "P-182",
+  "verdict": "tient",
+  "motif": "Pour expliquer comment les perceptions se rejoignent, la réponse ajoute un réseau qui relie les zones du cerveau. La seule liste des tâches de chaque zone laissait donc bien cette question sans réponse.",
+  "alerte": ""
+ },
+ {
+  "id": "P-183",
+  "verdict": "affaibli",
+  "motif": "Le silence sur Babylone peut renseigner sur le cadre général des deux livres. Un rédacteur tardif pouvait pourtant ajouter quelques phrases sur la sortie d’Égypte sans avoir à y parler de Babylone ni à en effacer le nom.",
+  "alerte": ""
+ },
+ {
+  "id": "P-184",
+  "verdict": "tient",
+  "motif": "La haine peut faire souffrir celui qui la nourrit sans que chacun reçoive pour autant ce qu’il mérite. La réponse renonce à cette garantie de justice, qui est précisément ce que la comparaison avec la gravité devait expliquer.",
+  "alerte": ""
  }
 ]
