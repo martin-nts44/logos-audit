@@ -1632,6 +1632,18 @@
   "alerte": ""
  },
  {
+  "id": "O-307",
+  "verdict": "affaibli",
+  "motif": "Le dilemme entre besoin et vanité ne tient pas, car on peut demander une chose pour le bien de celui qui la fait, et les textes visés disent que Dieu n'a besoin de rien. Une question plus étroite reste debout : pourquoi en faire un ordre, et punir un refus de bonne foi ?",
+  "alerte": ""
+ },
+ {
+  "id": "O-308",
+  "verdict": "affaibli",
+  "motif": "Paine ne retient que deux cas, alors qu'un seul acte valable pour tous, ou une autre action de Dieu ailleurs, sont possibles sans contradiction : la foi ne tomberait donc pas forcément. Il reste une vraie difficulté pour ceux qui lient le salut à la seule descendance d'Adam.",
+  "alerte": ""
+ },
+ {
   "id": "O-311",
   "verdict": "tient",
   "motif": "Préférer l’hébreu peut être bien fondé, mais c’est un choix entre des versions qui diffèrent de plusieurs siècles. La Bible ne donne donc pas à elle seule une date à l’année près.",
@@ -1707,6 +1719,18 @@
   "id": "O-330",
   "verdict": "refute",
   "motif": "Les monnaies au nom de Benoît III et de Lothaire, et la charte du 7 octobre 855, ne laissent que quelques semaines après Léon IV. Un règne de plus de deux ans n’y entre pas, et la croyance tardive des catholiques ne remplace pas un témoin d’époque.",
+  "alerte": ""
+ },
+ {
+  "id": "O-331",
+  "verdict": "refute",
+  "motif": "Contre la cible, l'argument se trompe sur l'ordre des faits : Paul persécutait déjà des croyants et dit avoir reçu le résumé de foi sur la mort et la résurrection. Son grand rôle auprès des non-juifs est réel, mais ce n'est pas l'invention de cette foi, et la réplique admet qu'elle commence avant lui.",
+  "alerte": ""
+ },
+ {
+  "id": "O-332",
+  "verdict": "tient",
+  "motif": "La thèse est modeste : les sources ne permettent pas d'établir Bethléem. L'accord de Matthieu et de Luc montre au mieux une tradition plus ancienne, pas son exactitude, car les deux avaient la même raison religieuse de la retenir et leurs récits s'accordent mal.",
   "alerte": ""
  },
  {
@@ -2496,6 +2520,18 @@
   "alerte": ""
  },
  {
+  "id": "P-154",
+  "verdict": "refute",
+  "motif": "Le nombre 365 dépend d'une règle de tri non annoncée à l'avance : d'autres règles donnent 375, 405 ou 475. Un accord choisi après coup parmi beaucoup de comptes possibles n'exclut pas le hasard, et l'année du Coran compte d'ailleurs environ 354 jours.",
+  "alerte": ""
+ },
+ {
+  "id": "P-155",
+  "verdict": "refute",
+  "motif": "Le raisonnement passe d'une place favorable à une intention, alors que des milliards de planètes suffisent à ce que certaines soient bien placées, et que nous ne pouvons nous trouver que sur l'une d'elles. La réplique elle-même reconnaît qu'il ne reste rien à expliquer sur la seule distance.",
+  "alerte": ""
+ },
+ {
   "id": "P-156",
   "verdict": "affaibli",
   "motif": "L’idée est testable et mérite examen, mais la liste des grandeurs peut être choisie et les calculs viennent surtout de Collins. Sans compte complet et indépendant, la conclusion dépasse les données.",
@@ -2592,6 +2628,12 @@
   "alerte": ""
  },
  {
+  "id": "P-176",
+  "verdict": "affaibli",
+  "motif": "On peut être reconnaissant qu'une chose soit sans supposer un donateur, et un sentiment ne garantit pas que son objet existe : le « il faut quelqu'un » ne suit pas. Il reste que la foi donne un cadre cohérent à cette impression de cadeau.",
+  "alerte": ""
+ },
+ {
   "id": "P-180",
   "verdict": "tient",
   "motif": "La critique porte sur les axiomes et leurs conséquences gênantes, non sur une étape du raisonnement de la version de Scott. On peut douter sans savoir quel axiome est faux, mais l’accusation de faute de logique tombe bien.",
@@ -2667,6 +2709,12 @@
   "id": "P-199",
   "verdict": "affaibli",
   "motif": "Les fruits de la sainteté empêchent de traiter la foi comme stérile ou seulement nuisible. Mais le crédit ne passe pas aux croyances elles-mêmes : l’utile n’est pas le vrai, et la même bonté se trouve dans des religions opposées et chez des incroyants.",
+  "alerte": ""
+ },
+ {
+  "id": "P-200",
+  "verdict": "affaibli",
+  "motif": "L'élimination est incomplète : écarter le mensonge, le désir et la tromperie n'écarte pas une vision sincère, qui laisserait le même témoignage. Il reste un témoin ancien, d'abord hostile et sans doute sincère, ce qui a du poids sans être une preuve.",
   "alerte": ""
  }
 ]

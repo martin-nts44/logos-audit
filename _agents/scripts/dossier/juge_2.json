@@ -1755,6 +1755,18 @@
   "alerte": ""
  },
  {
+  "id": "O-307",
+  "verdict": "affaibli",
+  "motif": "Dieu pourrait demander l’adoration pour le bien de celui qui l’adore, sans avoir besoin de louanges. Il reste à expliquer pourquoi un Dieu parfaitement bon punirait celui qui doute de bonne foi.",
+  "alerte": ""
+ },
+ {
+  "id": "O-308",
+  "verdict": "refute",
+  "motif": "Paine suppose que pour sauver plusieurs peuples, il faudrait mourir chez chacun d’eux. La possibilité qu’un seul acte sur Terre profite à tous suffit à écarter la contradiction annoncée.",
+  "alerte": ""
+ },
+ {
   "id": "O-311",
   "verdict": "tient",
   "motif": "Écarter les copies où Mathusalem survit au déluge laisse encore plusieurs chronologies possibles. Pour obtenir une année précise, il faut choisir entre elles et relier les âges du récit à notre calendrier.",
@@ -1831,6 +1843,18 @@
   "verdict": "refute",
   "motif": "La charte signée par Benoît III en octobre 855 ne laisse que quelques semaines depuis la mort de Léon IV en juillet. Le règne de plus de deux ans rapporté des siècles après ne tient pas dans cet intervalle.",
   "alerte": "Le règne attribué à Jeanne entre Léon IV et Benoît III est incompatible avec les dates des documents cités."
+ },
+ {
+  "id": "O-331",
+  "verdict": "affaibli",
+  "motif": "Paul dit avoir reçu le récit de la mort et de la résurrection du Christ. On peut douter de l’étendue de son accord avec Pierre, mais leur désaccord sur la conduite à tenir envers les non-juifs ne montre pas que Paul a inventé ce récit.",
+  "alerte": ""
+ },
+ {
+  "id": "O-332",
+  "verdict": "tient",
+  "motif": "Même si Matthieu et Luc ont écrit séparément, ils ont pu reprendre la même tradition sur la ville de David. Leur accord ne suffit donc pas à établir le lieu de naissance, et le doute ne prouve pas non plus que Jésus est né à Nazareth.",
+  "alerte": ""
  },
  {
   "id": "P-001",
@@ -2646,6 +2670,18 @@
   "alerte": ""
  },
  {
+  "id": "P-154",
+  "verdict": "affaibli",
+  "motif": "On trouve bien 365 en écartant notamment « votre jour » et « leur jour ». Faute de raison donnée à l’avance de retenir ce compte parmi tant d’autres, cet accord avec l’année solaire ne permet pas d’écarter une coïncidence.",
+  "alerte": ""
+ },
+ {
+  "id": "P-155",
+  "verdict": "refute",
+  "motif": "Même si la limite du côté du Soleil est proche, il existe toute une plage de distances favorables. Avec des milliards de planètes, trouver des observateurs sur l’une de celles où ils peuvent vivre ne permet pas d’exclure le hasard.",
+  "alerte": ""
+ },
+ {
   "id": "P-156",
   "verdict": "affaibli",
   "motif": "Le feu de bois et le rayonnement fossile illustrent ce qui facilite nos recherches. Sans compter les obstacles ni les autres moyens de découverte possibles, on ne peut pas dire à quel point ces avantages seraient rares sous l’effet du hasard.",
@@ -2742,6 +2778,12 @@
   "alerte": "La découverte des 23 heures 20 et des 40 minutes est attribuée à tort aux ordinateurs de la NASA."
  },
  {
+  "id": "P-176",
+  "verdict": "ouvert",
+  "motif": "Pour les uns, on peut être reconnaissant de vivre sans penser à un donateur. Pour les autres, cette explication laisse de côté ce qui distingue un merci de la simple joie de vivre, et rien ici ne tranche entre ces deux lectures.",
+  "alerte": ""
+ },
+ {
   "id": "P-180",
   "verdict": "tient",
   "motif": "On peut rejeter les axiomes de Scott en bloc si l’on refuse que toute vérité soit nécessaire. Cette conséquence gênante ne révèle aucune erreur dans la déduction vérifiée, et la contradiction citée concerne une autre version.",
@@ -2817,6 +2859,12 @@
   "id": "P-199",
   "verdict": "tient",
   "motif": "Quand des croyants puisent dans leur foi le courage d’aider des gens délaissés, on a une raison de les écouter avant de juger cette foi stérile. Le courage des incroyants et les excès d’autres fidèles n’effacent pas ces cas.",
+  "alerte": ""
+ },
+ {
+  "id": "P-200",
+  "verdict": "affaibli",
+  "motif": "Les épreuves de Paul rendent un mensonge intéressé peu plausible. Son hostilité passée n’exclut pourtant pas qu’il ait pris en toute sincérité une vision pour une rencontre avec Jésus ressuscité.",
   "alerte": ""
  }
 ]

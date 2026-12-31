@@ -3,7 +3,7 @@ titre: "Témoins, textes anciens et expérience, pour Dieu ou pour une religion"
 domaine: "epistemologie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-31"
 tags: [recherche, dieu, dossier, pour]
@@ -23,7 +23,7 @@ tags: [recherche, dieu, dossier, pour]
 | P-197 | Un témoin fiable là où l’on peut vérifier mérite d’être cru au-delà (Nyaya) | Affaibli |
 | P-198 | On connaît Dieu avant toute preuve, par une disposition de naissance (Ibn Taymiyya) | Ouvert |
 | P-199 | La bonté des saints donne du crédit à la foi qui les porte (William James) | Tient (version 2) |
-| P-200 | Paul persécutait les chrétiens, puis il a cru : c’est que Jésus lui est vraiment apparu | Pas encore jugé |
+| P-200 | Paul persécutait les chrétiens, puis il a cru : c’est que Jésus lui est vraiment apparu | Affaibli |
 
 ## P-192 Des roues de chars égyptiens reposent au fond de la mer Rouge
 
@@ -193,13 +193,15 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-200 Paul persécutait les chrétiens, puis il a cru : c’est que Jésus lui est vraiment apparu
 
-**Pas encore jugé**
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Les explications de la conversion de Paul sans résurrection de Jésus
 - **L'argument** (George Lyttelton, Observations on the Conversion and Apostleship of St. Paul, 1747) : Paul n’était pas un disciple déçu qui espérait revoir son maître. Il persécutait les chrétiens, et il le dit lui-même. Puis il affirme que Jésus ressuscité lui est apparu, et sa vie se retourne. Qu’y gagne-t-il ? Il parle de fouet, de coups de verges, d’une lapidation, de naufrages. George Lyttelton en a tiré un livre en 1747. Paul n’a pas menti, car il n’avait rien à y gagner. Il ne s’est pas laissé emporter par ses désirs, car il était hostile. D’autres ne l’ont pas trompé. Reste une seule explication : ce qu’il raconte est arrivé, et la foi chrétienne est vraie.
 - **Critique** (histoire, sciences humaines) : Que Paul ait été sincère, on peut l’accorder. Mais être sincère n’est pas avoir raison. Des adversaires se convertissent aussi ailleurs. Selon la tradition musulmane, Omar partait tuer Mahomet quand il lut un passage du Coran et se convertit ; il devint un chef de l’islam. Un chrétien n’en conclut pas que le Coran vient de Dieu. De plus, dans ses lettres, Paul dit très peu de ce qu’il a vu. Le récit détaillé, avec la lumière et la chute, vient des Actes, écrits par un autre. Des médecins ont proposé une crise d’épilepsie ou un trouble de l’humeur. Rien ne le prouve. Mais une vision forte et sincère reste une explication possible.
 - **Réplique :** Le cas d’Omar est différent sur un point : il est touché par un texte, il ne dit pas avoir vu un mort vivant. Et Paul cite aussi Pierre et d’autres témoins, qu’il a pu rencontrer. Les diagnostics à distance sont fragiles : dans la même revue médicale, Brorson et Brewer ont répondu que l’épilepsie explique mal le récit. Paul se jugeait irréprochable au regard de la Loi (Philippiens 3, 6), ce qui ne suffit pas à exclure une vision. Les souffrances de Paul rendent moins plausible un mensonge intéressé. Mais l’argument ne va pas jusqu’à la preuve. Une vision sincère et une rencontre réelle peuvent laisser le même témoignage. Ce qui reste : Paul est un témoin ancien, d’abord hostile, que le simple calcul n’explique pas.
 - **Ce qui changerait le verdict :** Un récit détaillé de l’apparition par Paul lui-même, ou par un témoin présent, renforcerait l’argument. Un signe de trouble ou de doute avant sa conversion l’affaiblirait.
+- **Motif du juge 1 :** L'élimination est incomplète : écarter le mensonge, le désir et la tromperie n'écarte pas une vision sincère, qui laisserait le même témoignage. Il reste un témoin ancien, d'abord hostile et sans doute sincère, ce qui a du poids sans être une preuve.
+- **Motif du juge 2 :** Les épreuves de Paul rendent un mensonge intéressé peu plausible. Son hostilité passée n’exclut pourtant pas qu’il ait pris en toute sincérité une vision pour une rencontre avec Jésus ressuscité.
 - **Sources :** S-6129, S-6130, S-6131, S-6132, S-6133, S-6134, S-6135
 
 ## Liens du coffre

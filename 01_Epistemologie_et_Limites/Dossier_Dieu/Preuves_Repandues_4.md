@@ -3,7 +3,7 @@ titre: "Affirmations répandues pour Dieu, quatrième série"
 domaine: "epistemologie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-31"
 tags: [recherche, dieu, dossier, pour]
@@ -25,8 +25,8 @@ tags: [recherche, dieu, dossier, pour]
 | P-151 | L’athéisme demande autant de foi que la croyance | Affaibli |
 | P-152 | À Zeitoun, des foules ont vu la Vierge au-dessus d’une église | Affaibli |
 | P-153 | Les stigmates de Padre Pio sont inexplicables | Affaibli (version 2) |
-| P-154 | Le mot « jour » est écrit 365 fois dans le Coran | Pas encore jugé |
-| P-155 | La Terre est à la bonne distance du Soleil : quelqu’un l’a donc placée là | Pas encore jugé |
+| P-154 | Le mot « jour » est écrit 365 fois dans le Coran | Affaibli |
+| P-155 | La Terre est à la bonne distance du Soleil : quelqu’un l’a donc placée là | Réfuté |
 
 ## P-144 Le nom de Dieu est inscrit dans notre ADN
 
@@ -198,24 +198,28 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-154 Le mot « jour » est écrit 365 fois dans le Coran
 
-**Pas encore jugé**
+**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** L’idée que ces comptes de mots pourraient être un hasard ou un choix ; pas la valeur religieuse du Coran
 - **L'argument** (Abd al-Razzaq Nawfal, auteur d’un livre sur le miracle des nombres dans le Coran ; le site Masjid Tucson défend aussi ce calcul) : Une année a 365 jours. Or le mot « jour » est écrit 365 fois dans le Coran, et le mot « mois » douze fois. Abd al-Razzaq Nawfal a publié un livre sur ces accords de nombres, et ces deux comptes circulent partout en ligne. Le Coran a été récité par morceaux, pendant plus de vingt ans, dans des circonstances très diverses. Il semble difficile de compter les mots à mesure et de viser ces nombres. Un tel accord avec le calendrier ne peut pas être dû au hasard. Il montre que l’auteur du livre est aussi l’auteur du monde.
 - **Critique** (critique textuelle, logique) : Nous avons refait le compte sur le texte arabe. On trouve bien 365, mais avec une règle précise : le mot au singulier, sans « votre jour » ni « leur jour » (10 fois), sans « deux jours » (3 fois), sans les pluriels (27 fois) et sans « ce jour-là », écrit en un mot (70 fois). Avec tous les singuliers, on a 375. Avec le duel et les pluriels, 405. Avec « ce jour-là », 475. Une autre règle donne donc un autre nombre. Le mot « heure », lui, y est 48 fois, pas 24, et il y désigne souvent l’Heure du jugement. De plus, l’année du Coran a douze mois lunaires, soit environ 354 jours. Des savants musulmans refusent aussi ces comptes : le site IslamQA cite une étude pour qui ce miracle des nombres n’est pas réel.
 - **Réplique :** Le compte de 365 est exact, et celui de douze pour « mois » au singulier l’est aussi. La règle n’est pas absurde : garder les préfixes mais exclure les possessifs se défend. Mais il faut l’annoncer avant de compter, puis l’appliquer à d’autres mots, comme « heure » ou « nuit ». Un livre contient des milliers de mots, et chacun peut se compter de plusieurs façons. Quelques accords frappants sont donc attendus, sans aucun plan. Et le Coran ne dit nulle part que ses mots ont été comptés. Reste une coïncidence réelle, facile à vérifier, mais choisie parmi beaucoup de comptes qui ne donnent rien. Cela n’enlève rien à ce que ce texte vaut pour un musulman.
 - **Ce qui changerait le verdict :** Une règle de comptage annoncée d’avance, qui donnerait le bon nombre pour une longue liste de mots choisis par d’autres.
+- **Motif du juge 1 :** Le nombre 365 dépend d'une règle de tri non annoncée à l'avance : d'autres règles donnent 375, 405 ou 475. Un accord choisi après coup parmi beaucoup de comptes possibles n'exclut pas le hasard, et l'année du Coran compte d'ailleurs environ 354 jours.
+- **Motif du juge 2 :** On trouve bien 365 en écartant notamment « votre jour » et « leur jour ». Faute de raison donnée à l’avance de retenir ce compte parmi tant d’autres, cet accord avec l’année solaire ne permet pas d’écarter une coïncidence.
 - **Sources :** S-5728, S-5729, S-5730, S-5731, S-5736
 
 ## P-155 La Terre est à la bonne distance du Soleil : quelqu’un l’a donc placée là
 
-**Pas encore jugé**
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
 
 - **Vise :** L’explication de la place de la Terre par le hasard et le grand nombre des planètes ; pas le réglage des lois de la physique, traité à part
 - **L'argument** (Affirmation courante en ligne, sous une phrase attribuée sans preuve à Isaac Newton) : Une phrase très partagée, attribuée à Isaac Newton, dit que la Terre est à la bonne distance du Soleil pour recevoir la chaleur et la lumière qu’il lui faut, et que cela n’est pas arrivé par hasard. Plus près, l’eau s’évaporerait. Plus loin, elle gèlerait. Sans eau liquide, pas de vie comme la nôtre. Vénus, plus proche du Soleil, est une fournaise. Mars, plus loin, est un désert glacé. Une place aussi juste ne peut pas être un accident. Quelqu’un a donc mis la Terre au bon endroit.
 - **Critique** (science, logique) : Cette place n’est pas un point exact. Au cours d’une année, notre distance au Soleil change déjà d’environ cinq millions de kilomètres, et c’est en janvier que nous en sommes le plus près. Selon un modèle de 2013, l’eau peut rester liquide entre 0,99 et 1,70 fois notre distance moyenne, selon l’atmosphère de la planète : la marge est large vers l’extérieur. Surtout, la NASA parle de milliards de planètes autour d’autres étoiles. Et les données du télescope Kepler suggèrent environ une planète rocheuse bien placée pour deux étoiles semblables au Soleil, avec une grande incertitude. Des planètes tombent donc au bon endroit sans que personne les y mette. Et des êtres vivants ne peuvent se poser la question que sur une planète où l’on peut vivre. S’étonner d’y être, c’est comme s’étonner que les poissons se trouvent là où il y a de l’eau.
 - **Réplique :** Le défenseur a raison sur un point : vers le Soleil, la marge est mince. Dans ce même calcul, la limite n’est qu’à 1 % plus près, soit environ 1,5 million de kilomètres. Mais une marge mince ne prouve pas une intention, quand il y a des milliards de planètes et que les bonnes places semblent fréquentes. Un argument plus solide parle des lois de la physique elles-mêmes, qui sont les mêmes partout. Le grand nombre des planètes n’y répond pas, et c’est une autre question. Sur la seule distance de la Terre au Soleil, il ne reste rien de plus à expliquer que pour un numéro gagnant dans une très grande loterie.
 - **Ce qui changerait le verdict :** Montrer que les planètes à bonne distance sont bien plus rares que ce que donnerait le hasard, malgré leur nombre.
+- **Motif du juge 1 :** Le raisonnement passe d'une place favorable à une intention, alors que des milliards de planètes suffisent à ce que certaines soient bien placées, et que nous ne pouvons nous trouver que sur l'une d'elles. La réplique elle-même reconnaît qu'il ne reste rien à expliquer sur la seule distance.
+- **Motif du juge 2 :** Même si la limite du côté du Soleil est proche, il existe toute une plage de distances favorables. Avec des milliards de planètes, trouver des observateurs sur l’une de celles où ils peuvent vivre ne permet pas d’exclure le hasard.
 - **Sources :** S-5732, S-5733, S-5734, S-5735, S-5737
 
 ## Liens du coffre

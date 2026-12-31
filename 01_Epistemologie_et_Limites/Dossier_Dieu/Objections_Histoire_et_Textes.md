@@ -3,7 +3,7 @@ titre: "Histoire et textes anciens, contre Dieu ou contre une doctrine"
 domaine: "epistemologie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-31"
 tags: [recherche, dieu, dossier, contre]
@@ -23,8 +23,8 @@ tags: [recherche, dieu, dossier, contre]
 | O-328 | Jésus a étudié en Inde pendant ses années inconnues | Réfuté |
 | O-329 | Dès l’Antiquité, Épicure a posé contre Dieu une question restée sans réponse | Réfuté |
 | O-330 | Une femme, la papesse Jeanne, a été pape au IXe siècle | Réfuté |
-| O-331 | C’est Paul, et non Jésus, qui a inventé le christianisme | Pas encore jugé |
-| O-332 | La naissance de Jésus à Bethléem n’est pas établie | Pas encore jugé |
+| O-331 | C’est Paul, et non Jésus, qui a inventé le christianisme | Affaibli |
+| O-332 | La naissance de Jésus à Bethléem n’est pas établie | Tient |
 
 ## O-323 Le Coran confirme la Torah et l’Évangile, puis il les contredit
 
@@ -157,24 +157,28 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-331 C’est Paul, et non Jésus, qui a inventé le christianisme
 
-**Pas encore jugé**
+**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** L’idée que la foi en la mort et la résurrection du Christ vient des premiers disciples de Jésus ; pas l’existence de Dieu
 - **L'objection** (Hyam Maccoby, The Mythmaker: Paul and the Invention of Christianity, 1986) : Jésus était juif et annonçait le royaume de Dieu à des Juifs. On ne conserve aucun écrit de lui. Paul ne l’a pas suivi pendant sa vie. Pourtant, ses lettres comptent parmi les plus anciens textes chrétiens conservés. C’est lui qui prêche aux non-juifs le salut par la mort et la résurrection du Christ, sans leur imposer toute la loi de Moïse. Pour Hyam Maccoby, Paul a donc inventé une religion nouvelle, que Jésus n’aurait pas reconnue. Paul écrit d’ailleurs que son évangile ne lui vient pas d’un homme, et il s’est opposé en face à Pierre. Le christianisme d’aujourd’hui viendrait de Paul, pas de Jésus.
 - **Réponse** (histoire, critique textuelle) : Les lettres de Paul disent autre chose. Aux Corinthiens, il cite un résumé de la foi : le Christ est mort pour nos péchés, il est ressuscité, il est apparu à Céphas, c’est-à-dire Pierre, puis aux douze. Il précise qu’il l’a « aussi reçu » (15, 3-5), et que lui et les autres apôtres prêchent la même chose (15, 11). Il persécutait déjà des croyants avant de croire : leur foi existait donc avant lui. Il raconte ses quinze jours chez Pierre, puis l’accord de Jacques, de Pierre et de Jean (Galates 1, 18 ; 2, 9). Il écrit aux chrétiens de Rome avant de les avoir visités. John Gager, de Princeton, a jugé que le livre de Maccoby n’était pas de la bonne histoire.
 - **Réplique :** Tout cela vient de Paul, qui avait intérêt à montrer cet accord. Et sur un point, son rôle fut très grand : ouvrir la foi aux non-juifs sans leur imposer toute la loi. Sans lui, le christianisme serait peut-être resté un courant du judaïsme. Maccoby admet d’ailleurs qu’un groupe de disciples existait avant lui. Il attribue à Paul la rupture qui en a fait une religion distincte. Et quand Paul dit que tous les apôtres prêchent la même chose, il écrit à des lecteurs qui connaissent Pierre au moins de nom. Paul a donc reçu une part de son message. Son rôle dans la rupture reste à discuter. La distance entre ce que Jésus annonçait et ce que l’on a cru de lui reste une vraie question. Mais elle commence avant Paul.
 - **Ce qui changerait le verdict :** Un texte sûr des premiers disciples de Jérusalem rejetant la mort pour les péchés ou la résurrection renforcerait beaucoup la thèse.
+- **Motif du juge 1 :** Contre la cible, l'argument se trompe sur l'ordre des faits : Paul persécutait déjà des croyants et dit avoir reçu le résumé de foi sur la mort et la résurrection. Son grand rôle auprès des non-juifs est réel, mais ce n'est pas l'invention de cette foi, et la réplique admet qu'elle commence avant lui.
+- **Motif du juge 2 :** Paul dit avoir reçu le récit de la mort et de la résurrection du Christ. On peut douter de l’étendue de son accord avec Pierre, mais leur désaccord sur la conduite à tenir envers les non-juifs ne montre pas que Paul a inventé ce récit.
 - **Sources :** S-6084, S-6085, S-6086, S-6087, S-6088
 
 ## O-332 La naissance de Jésus à Bethléem n’est pas établie
 
-**Pas encore jugé**
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L’exactitude historique du lieu de naissance dans Matthieu et Luc ; pas l’existence de Jésus, ni celle de Dieu
 - **L'objection** (E. P. Sanders, The Historical Figure of Jesus, 1993 ; Géza Vermes, The Nativity, 2006) : Deux évangiles font naître Jésus à Bethléem, mais par deux chemins différents. Chez Luc, Marie et Joseph vivent à Nazareth, viennent à Bethléem pour un recensement, puis rentrent chez eux. Chez Matthieu, les mages trouvent Marie et l’enfant dans une maison à Bethléem. Après l’Égypte, ils vont « demeurer dans une ville appelée Nazareth », et le texte ne dit pas qu’ils y habitaient avant. Marc dit seulement que Jésus vient de Nazareth (1, 9). Chez Jean, des gens le refusent parce que le Christ doit venir de Bethléem (7, 42), et le récit ne les corrige pas. Or on attendait un chef né à Bethléem, la ville de David (Michée 5, 1). E. P. Sanders et Géza Vermes voient donc dans ces récits une pieuse composition.
 - **Réponse** (histoire, critique textuelle) : Matthieu et Luc racontent des choses si différentes qu’ils semblent ne pas se copier. Or ils s’accordent sur Bethléem, sur Marie et Joseph et sur l’enfance à Nazareth, malgré une difficulté de date. Raymond Brown en conclut que leurs récits utilisent des traditions plus anciennes que les évangiles. Le silence de Marc ne prouve rien, car il commence au baptême. Chez Jean, la remarque de la foule peut être une ironie : le lecteur chrétien sait déjà la réponse. Au IIe siècle, Justin parle d’une grotte près du village. Enfin, une prophétie peut servir à raconter un fait vrai aussi bien qu’à en inventer un.
 - **Réplique :** L’accord de Matthieu et de Luc peut venir d’une tradition commune. Il ne montre pas qu’elle est exacte, car tous deux avaient la même raison de dire Bethléem : Matthieu cite lui-même la prophétie, et Luc insiste sur la ville de David. De plus, certains chercheurs pensent que l’un des deux connaissait l’autre. Luc explique le voyage par le recensement de Quirinius. Matthieu situe la naissance sous Hérode, sans expliquer la présence de la famille. Justin écrit plus d’un siècle après la naissance. À l’inverse, on voit mal pourquoi inventer Nazareth, dont Nathanaël parle avec mépris (Jean 1, 46). La thèse ne dit pas que Bethléem est faux. Elle dit que les sources ne permettent pas de l’établir.
 - **Ce qui changerait le verdict :** Un témoignage plus ancien et indépendant sur le lieu de naissance ; ou la preuve que l’on n’attendait pas un messie né à Bethléem avant les évangiles.
+- **Motif du juge 1 :** La thèse est modeste : les sources ne permettent pas d'établir Bethléem. L'accord de Matthieu et de Luc montre au mieux une tradition plus ancienne, pas son exactitude, car les deux avaient la même raison religieuse de la retenir et leurs récits s'accordent mal.
+- **Motif du juge 2 :** Même si Matthieu et Luc ont écrit séparément, ils ont pu reprendre la même tradition sur la ville de David. Leur accord ne suffit donc pas à établir le lieu de naissance, et le doute ne prouve pas non plus que Jésus est né à Nazareth.
 - **Sources :** S-6089, S-6090, S-6091, S-6092, S-6093, S-6094
 
 ## Liens du coffre
