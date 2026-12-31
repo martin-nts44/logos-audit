@@ -46,6 +46,8 @@ Dans une page : un texte normal n'a rien de spécial à faire. `data-brut` marqu
 
 Phrases de 12 mots en moyenne, 18 au plus, une idée par phrase, mots de tous les jours. **Même sens, même force :** « peut-être » et « ne prouve pas » restent. Même soin pour chaque camp. Une seconde IA relit le sens : la première fois, elle a corrigé 140 fiches sur 411.
 
+**Le piège du conditionnel.** « Constantin aurait inventé… » rapporte une thèse. Traduit mot à mot, cela devient un fait (russe), une hypothèse (anglais, allemand) ou même le contraire (latin). La première fois, il a fallu tout relire. Le dire dans la consigne, et contrôler ces phrases dans chaque langue : « is said to », « soll », « якобы », « dicitur ».
+
 ## Ajouter une langue
 
 Une ligne dans `src/lib/langues.ts`, une police dans `src/styles/polices.css` si l'écriture est nouvelle, puis `exporter` et `ranger`.

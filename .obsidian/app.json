@@ -1,0 +1,3 @@
+{
+  "userIgnoreFilters": ["site/node_modules/", "site/dist/", "_tmp/"]
+}

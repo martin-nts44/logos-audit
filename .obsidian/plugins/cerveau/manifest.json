@@ -1,0 +1,9 @@
+{
+  "id": "cerveau",
+  "name": "Cerveau",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Carte du coffre : arguments, sources, vidéos, leçons et tâches, rangés par catégorie. Se met à jour toute seule.",
+  "author": "logos-audit",
+  "isDesktopOnly": false
+}
