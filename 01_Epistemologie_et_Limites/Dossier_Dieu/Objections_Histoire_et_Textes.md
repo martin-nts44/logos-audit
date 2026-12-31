@@ -19,7 +19,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-324 | Sans un soi qui dure, personne ne renaît et le karma est injuste | Ouvert |
 | O-325 | Des textes sacrés de l’Inde décrivent un monde plat autour d’une montagne qui n’existe pas | Tient |
 | O-326 | Un fait du passé, toujours incertain, ne peut pas fonder une foi absolue | Tient |
-| O-327 | L’Évangile de Marc est bâti sur l’Iliade et l’Odyssée | Affaibli |
+| O-327 | L’Évangile de Marc est bâti sur l’Iliade et l’Odyssée | Affaibli (version 2) |
 | O-328 | Jésus a étudié en Inde pendant ses années inconnues | Réfuté |
 | O-329 | Dès l’Antiquité, Épicure a posé contre Dieu une question restée sans réponse | Réfuté |
 | O-330 | Une femme, la papesse Jeanne, a été pape au IXe siècle | Réfuté |
@@ -88,7 +88,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-327 L’Évangile de Marc est bâti sur l’Iliade et l’Odyssée
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** La valeur historique des récits de Marc, en tant qu’ils seraient composés à partir d’Homère ; ni l’existence de Jésus, ni les autres sources des Évangiles
 - **L'objection** (Dennis R. MacDonald, professeur de Nouveau Testament, The Homeric Epics and the Gospel of Mark, 2000) : Dans le monde grec, on apprenait à écrire en imitant Homère. Selon Dennis MacDonald, l’auteur de Marc a fait de même : il a pris des scènes de l’Iliade et de l’Odyssée et leur a donné Jésus pour héros. Comme Ulysse, Jésus parcourt la mer avec des compagnons qui ne le comprennent pas, affronte des êtres surnaturels et souffre beaucoup. MacDonald propose des critères : le modèle était connu, d’autres l’ont imité, les ressemblances sont nombreuses et dans le même ordre. Marc aurait donc composé une contre-épopée en prose, et non une histoire, en voulant que ses lecteurs reconnaissent Homère.
@@ -98,6 +98,21 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Marc ne donne aucun signe net d’Homère, alors que Jonas et Ésaïe offrent des modèles plus proches ; la contre-épopée voulue n’est donc pas établie. Reste l’idée modeste d’un récit écrit avec art, où une influence grecque de détail est possible.
 - **Motif du juge 2 :** Le sommeil de Jonas pendant la tempête explique déjà un détail précis du récit de Marc. Une influence d’Homère reste possible, mais même un emprunt de style ne suffirait pas à établir que Marc a inventé la scène.
 - **Sources :** S-6073, S-6066, S-6067, S-6068, S-6069, S-6070
+
+### O-327, version 2 (lot R-23)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** Dans la scène de la tempête, les mots grecs de Marc rejoignent ceux de Jonas, pas une scène d’Ulysse. Un écho d’Homère reste possible, le livre bâti sur Homère n’est pas établi.
+- **Élément neuf :** La comparaison en grec de la tempête chez Marc (4, 35-41) et dans Jonas 1, puis avec le chant 10 de l’Odyssée.
+- **Réponse, version 2 :** Prenons une scène précise, la tempête apaisée, en grec. Chez Marc, Jésus dort dans la barque, on le réveille en disant « nous périssons », le vent « s’apaise », et les témoins « craignirent d’une grande crainte ». La vieille traduction grecque de Jonas a la même suite. Jonas dort dans le navire, le pilote le réveille pour que l’équipage ne « périsse » pas, la mer doit « s’apaiser », et les marins « craignirent d’une grande crainte ». Ce sont les mêmes verbes. Dans l’Odyssée, Ulysse dort aussi, mais c’est pendant son sommeil que ses hommes lâchent les vents. Il se réveille seul, et personne ne calme la tempête. Le modèle proche est donc la Bible, que Marc cite ouvertement dès ses premières lignes. Karl Olav Sandnes ajoute que l’imitation cachée d’Homère va d’ordinaire avec une imitation visible, absente ici.
+- **Réplique, version 2 :** Sur la tempête, la comparaison est nette, et Jonas l’emporte. Mais un auteur peut suivre deux modèles. Un détail de Marc ne vient pas de Jonas : « d’autres barques étaient avec lui » (4, 36). Elles ne jouent aucun rôle ensuite. Jonas n’a qu’un navire, tandis qu’Ulysse mène plusieurs bateaux, emportés par la même tempête. C’est le genre d’indice que la thèse doit réunir. Seul, il reste faible : sur un lac de pêcheurs, d’autres barques n’ont rien d’étonnant. Pour parler d’un livre bâti sur Homère, il faudrait une suite de mots communs, comme celle que l’on trouve avec Jonas. Et même alors, une scène racontée avec les mots d’un modèle célèbre n’est pas forcément inventée. L’idée qui reste est plus modeste : Marc écrit avec art, à partir de modèles, et l’historien doit en tenir compte.
+- **Attaque tentée :** Sur la scène de la tempête, le grec de Marc partage plusieurs mots avec la traduction grecque de Jonas, et aucune suite semblable n’est montrée avec l’Odyssée. (type : fait, force : forte)
+- **Défense tentée :** Marc a pu suivre deux modèles. Il note d’autres barques, qui ne servent à rien ensuite et que Jonas n’a pas, alors qu’Ulysse mène une flotte prise dans la même tempête.
+- **Faits contrôlés :** ἀπολλύμεθα (4, 38), ἐκόπασεν ὁ ἄνεμος (4, 39), ἐφοβήθησαν φόβον μέγαν (4, 41). [exact] ; ἀπόλλυμι (1, 6), κοπάζω (1, 11 et 12), φοβέω avec φόβος μέγας (1, 10 et 16). Chez Jonas, c’est la mer qui s’apaise ; chez Marc, le vent. [exact] ; Chant 10, vers 28 à 55 : il se réveille, se couvre la tête et reste couché ; « the ships were borne by an evil blast of wind ». [exact] ; καὶ ἄλλα πλοῖα ἦσαν μετ’ αὐτοῦ. [exact]
+- **Motif de Claude :** Sur la tempête, les mots communs mènent à Jonas et non à Ulysse, ce qui prive la thèse d’un livre bâti sur Homère d’un appui important. L’idée d’un Marc qui compose avec art à partir de modèles reste debout.
+- **Motif de Codex :** Dans la scène de la tempête, les mots et leur ordre rapprochent Marc de Jonas bien plus que la présence de plusieurs barques ne le rapproche d’Homère. Même un emprunt à Homère laisserait ouverte la question de ce qui s’est passé.
+- **Sources ajoutées :** S-3417, S-3418, S-3419
 
 ## O-328 Jésus a étudié en Inde pendant ses années inconnues
 

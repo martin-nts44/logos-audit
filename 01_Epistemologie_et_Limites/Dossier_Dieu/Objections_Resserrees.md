@@ -17,7 +17,7 @@ tags: [recherche, dieu, dossier, contre]
 | :--- | :--- | :--- |
 | O-221 | On sait déjà que la vie est née de la chimie, sans créateur | Affaibli |
 | O-222 | Rien n'oblige à faire intervenir Dieu pour expliquer la première vie | Tient |
-| O-223 | La physique exclut qu'une âme survive à la mort | Affaibli |
+| O-223 | La physique exclut qu'une âme survive à la mort | Affaibli (version 2) |
 | O-224 | Penser dépend du cerveau : la survie de l'âme est donc peu probable | Ouvert |
 | O-225 | Dieu le Père est une projection inventée à partir des hommes | Affaibli |
 | O-226 | L'image d'un Dieu masculin a servi à justifier l'autorité des hommes | Tient |
@@ -50,7 +50,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-223 La physique exclut qu'une âme survive à la mort
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Une âme qui agit sur le corps pendant la vie et garde les souvenirs de la personne après la mort
 - **L'objection** (Sean Carroll, physicien (2011)) : Les lois de la physique qui gouvernent la vie de tous les jours sont complètement connues. Le corps et le cerveau sont faits de particules qui suivent ces lois. Nos souvenirs et notre caractère sont de l'information rangée dans le cerveau. À la mort, cette organisation se défait, et rien, dans ces lois, ne permet de garder l'information ailleurs. Si une âme agissait sur le corps, il faudrait une force nouvelle que les expériences auraient déjà vue. Croire à une vie après la mort demande donc une autre physique que la nôtre : c'est exclu autant qu'une chose peut l'être.
@@ -60,6 +60,23 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Les lois connues n'excluent une âme active que si l'on admet déjà que rien d'autre n'agit dans le cerveau, et la réplique reconnaît que ce point n'a pas été testé dans un cerveau vivant et que « exclu » est trop fort. Il reste une version plus modeste : une telle âme n'a aucun appui dans la physique connue et devrait y laisser un écart.
 - **Motif du juge 2 :** Une âme qui agit sur le cerveau devrait avoir des effets physiques. La précision des expériences citées ne suffit pas à montrer qu’elles auraient détecté tout effet de ce genre dans un cerveau vivant.
 - **Sources :** S-5203, S-249, S-5205
+
+### O-223, version 2 (lot R-23)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** Carroll reconnaît que son raisonnement suppose un monde entièrement physique. L’âme qui survit n’est donc pas exclue ; elle reste sans appui dans la physique connue.
+- **Élément neuf :** L’article de Sean Carroll de 2021, où il donne lui-même deux limites : une force propre au cerveau n’a pas été étudiée avec soin, et tout son raisonnement suppose un monde entièrement physique.
+- **Réponse, version 2 :** L’argument dit qu’une force nouvelle agissant sur nos particules aurait déjà été vue. Cela vaut pour une force qui agirait partout de la même façon. Mais une âme n’agirait que sur un cerveau vivant. Dans un article de 2021, Carroll examine ce cas : une force qui dépendrait de l’arrangement des particules, présente dans un cerveau et absente dans un melon. Il écrit qu’à sa connaissance cette possibilité n’a pas été étudiée avec soin. Il ajoute une limite plus large : tout son raisonnement suppose dès le départ que le monde est entièrement physique, et si ce n’est pas le cas, plus rien n’est garanti. Or l’âme sans matière est justement ce cas. L’argument ne peut donc pas l’exclure sans supposer d’avance qu’elle n’existe pas. Il ne touche pas non plus la résurrection par un acte de Dieu.
+- **Réplique, version 2 :** C’est vrai, et le mot « exclu » doit tomber. Mais il faut voir ce que demande l’issue de secours. Dans la physique admise, le champ produit par un objet est la somme de ceux de ses particules. Il faudrait abandonner cette règle, qui marche partout où on l’a testée, pour les seuls cerveaux. Carroll dit dans la même phrase qu’on a peu de raisons de chercher de ce côté. Une porte qui n’est pas fermée n’est pas une raison d’entrer. De plus, même une force propre au cerveau vivant ne dirait pas que les souvenirs survivent à la mort. Or des lésions du cerveau effacent des souvenirs. Il reste donc une conclusion plus modeste, mais solide : une âme qui agit sur le corps et garde nos souvenirs après la mort n’a aucun appui dans la physique connue.
+- **Attaque tentée :** L’argument dit qu’une force nouvelle aurait déjà été vue. Carroll écrit lui-même que son raisonnement suppose dès le départ un monde entièrement physique, et qu’une force propre au cerveau n’a pas été étudiée avec soin. (type : fait, force : forte)
+- **Défense tentée :** Une âme qui agit sur un corps doit changer le mouvement de ses particules. Il faudrait alors abandonner, pour les seuls cerveaux, une règle qui marche partout où on l’a testée. Rien ne donne de raison de le faire.
+- **Faits contrôlés :** « To the best of my knowledge, this possibility has not been investigated carefully (and to be honest, there is not a lot of motivation for it). » [exact] ; « Everything we have said presumes from the start that the world is ultimately physical […] if so, all bets are off. » [exact] ; Les champs produits par un objet « are simply the net fields produced by each of the constituent particles individually ». [exact]
+- **Motif de Claude :** Le mot « exclu » suppose déjà que le monde est entièrement physique, et le cas d’une force propre au cerveau vivant n’a pas été écarté. Il reste qu’une telle âme n’a aucun appui dans la physique connue.
+- **Motif de Codex :** Les pertes de mémoire après une lésion du cerveau rendent difficile à expliquer la conservation des souvenirs après la mort. Pour exclure toute action de l’âme, il faudrait aussi montrer que les expériences auraient détecté une action propre au cerveau vivant.
+- **Sources ajoutées :** S-3415
+
+- **Rectificatif du 2026-12-31 (juge Codex, exact) :** La réplique dit que, dans la physique admise, le champ d'un objet est la somme de ceux de ses particules. C'est la formule simplifiée de Carroll. Elle vaut pour les champs qui s'ajoutent simplement. Pour une gravitation très forte, par exemple, ce n'est qu'une approximation. Le point utile reste le même : rien n'indique une force propre aux cerveaux.
 
 ## O-224 Penser dépend du cerveau : la survie de l'âme est donc peu probable
 

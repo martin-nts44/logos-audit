@@ -18,7 +18,7 @@ tags: [recherche, dieu, dossier, pour]
 | P-180 | La preuve de Gödel, corrigée par Scott, ne contient pas de faute de raisonnement : il faut discuter ses axiomes | Tient |
 | P-181 | Dire que la conscience nous vient de nos parents ne montre pas qu’elle nous trompe | Tient (version 2) |
 | P-182 | Dire que le cerveau se partage le travail n’explique pas encore pourquoi tout est vécu ensemble | Tient (version 2) |
-| P-183 | Osée et Amos parlent de la sortie d’Égypte sans nommer Babylone : c’est un indice contre une invention de l’exil | Affaibli |
+| P-183 | Osée et Amos parlent de la sortie d’Égypte sans nommer Babylone : c’est un indice contre une invention de l’exil | Ouvert (version 2) |
 | P-184 | Un karma juste n’est pas une loi comme la gravité : il lui faut une règle morale ou un juge | Tient (version 2) |
 
 ## P-180 La preuve de Gödel, corrigée par Scott, ne contient pas de faute de raisonnement : il faut discuter ses axiomes
@@ -94,7 +94,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-183 Osée et Amos parlent de la sortie d’Égypte sans nommer Babylone : c’est un indice contre une invention de l’exil
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** L’idée que les traditions de l’Exode sont une invention de l’exil ou d’après l’exil. L’argument ne dit pas que la sortie d’Égypte a eu lieu
 - **L'argument** (Forme resserrée, écrite pour ce dossier, avec un comptage fait sur le texte hébreu ; Nadav Na’aman et Kenton Sparks défendent la date ancienne d’Osée) : Certains pensent que la sortie d’Égypte a été inventée par les Juifs exilés à Babylone, au VIe siècle avant J.-C., ou après. Regardons deux livres de prophètes qui en parlent. En hébreu, Osée nomme l’Égypte treize fois et l’Assyrie neuf fois, la puissance qui menaçait au VIIIe siècle. Il ne nomme jamais Babylone. Amos nomme l’Égypte sept fois, et jamais Babylone non plus. Des livres marqués par l’exil font l’inverse : Ézéchiel nomme Babylone vingt fois, Jérémie plus de cent cinquante. Si ces allusions à l’Égypte venaient des exilés, on attendrait une trace de leur ville. Son absence s’explique mieux si le souvenir est plus ancien.
@@ -104,6 +104,21 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 1 :** Compter des noms dans un livre entier ne date pas les quelques versets sur la sortie d’Égypte, qui peuvent être des ajouts, et un auteur tardif pouvait taire Babylone. Il reste un indice modeste, que l’exemple de Michée ne suffit pas à rendre décisif.
 - **Motif du juge 2 :** Le silence sur Babylone peut renseigner sur le cadre général des deux livres. Un rédacteur tardif pouvait pourtant ajouter quelques phrases sur la sortie d’Égypte sans avoir à y parler de Babylone ni à en effacer le nom.
 - **Sources :** S-6008, S-6009, S-6013, S-6014, S-5262, S-5263, S-6021, S-6022
+
+### P-183, version 2 (lot R-23)
+
+**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il change.
+
+- **Résumé de la tentative :** L’indice porte maintenant sur les versets eux-mêmes : en Osée 11 et 12, la sortie d’Égypte est liée à la menace assyrienne. Cela reste un indice, pas une date.
+- **Élément neuf :** Une lecture de l’hébreu verset par verset : Osée nomme l’Égypte et l’Assyrie ensemble cinq fois, et les rappels de la sortie se trouvent dans les mêmes poèmes.
+- **Critique, version 2 :** Un silence n’est pas une date. Un auteur tardif qui fait parler un prophète ancien a tout intérêt à ne pas nommer Babylone : le mot le trahirait. Ehud Ben Zvi et James Bos placent justement Osée à l’époque perse, quand Babylone n’était plus la menace. De plus, le livre peut être ancien dans l’ensemble et avoir reçu des ajouts. Les phrases sur l’Égypte pourraient en faire partie, même si aucun ajout ne nomme Babylone. La fin d’Amos, qui promet de relever la maison de David tombée, est souvent tenue pour un tel ajout. Compter des mots sur un livre entier ne date donc pas ces versets-là. Enfin, « Égypte » peut désigner un pays voisin et un allié dangereux, sans renvoyer chaque fois à l’Exode.
+- **Réplique, version 2 :** La critique a raison sur un point : compter des mots dans un livre entier ne date pas un verset. Regardons donc les versets, en hébreu. Osée nomme l’Égypte et l’Assyrie ensemble dans cinq d’entre eux (7, 11 ; 9, 3 ; 11, 5 ; 11, 11 ; 12, 2). C’est la situation du VIIIe siècle : deux puissances entre lesquelles Israël hésite. Or les rappels de la sortie sont dans les mêmes poèmes. « D’Égypte j’ai appelé mon fils » ouvre le chapitre 11. Quatre versets plus loin, la menace lui répond : il ne reviendra pas au pays d’Égypte, l’Assyrie sera son roi. Cette menace renverse la sortie, et perd sa force si on l’enlève. Retirer le rappel comme un ajout abîmerait donc le poème. Un rédacteur habile a pu tout écrire plus tard, en imitant l’époque. L’indice reste donc un indice. Mais il porte maintenant sur les versets, et plus seulement sur un silence.
+- **Attaque tentée :** Compter des noms dans un livre entier ne date pas les quelques versets sur la sortie d’Égypte, qui peuvent être des ajouts. (type : logique, force : moyenne)
+- **Défense tentée :** En Osée, les rappels de la sortie d’Égypte sont dans les mêmes poèmes que la menace assyrienne. En Osée 11, la menace répond au rappel. Les retirer comme des ajouts abîmerait le poème.
+- **Faits contrôlés :** Comptage refait par script sur les quatorze chapitres hébreux, voyelles retirées. [exact] ; וממצרים קראתי לבני (11, 1) ; לא ישוב אל ארץ מצרים ואשור הוא מלכו (11, 5). Certaines traductions lisent 11, 5 autrement. [exact]
+- **Motif de Claude :** Le silence sur Babylone ne date pas les versets sur l’Égypte : un auteur tardif pouvait l’éviter, et des ajouts sont possibles. Le lien étroit entre Égypte et Assyrie en Osée 11 laisse un indice réel, mais pas une date.
+- **Motif de Codex :** Dans Osée 11, la menace du retour en arrière répond au départ d’Égypte. Ce lien rend un ajout isolé moins plausible, mais la date du poème dépend encore de la façon dont on lit le cadre assyrien, comme un souvenir de l’époque ou comme une reconstitution tardive.
+- **Sources ajoutées :** S-6008
 
 ## P-184 Un karma juste n’est pas une loi comme la gravité : il lui faut une règle morale ou un juge
 

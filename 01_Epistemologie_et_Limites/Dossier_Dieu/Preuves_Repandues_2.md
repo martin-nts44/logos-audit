@@ -19,7 +19,7 @@ tags: [recherche, dieu, dossier, pour]
 | P-109 | Le deuxième principe de la thermodynamique interdit l'évolution | Réfuté |
 | P-110 | Les photos de la NASA montrent que la Lune a été fendue | Réfuté |
 | P-111 | Les paroles du Prophète ont été transmises par des garants nommés | Affaibli |
-| P-112 | Le Coran a annoncé la victoire des Romains quand tout les donnait perdus | Affaibli |
+| P-112 | Le Coran a annoncé la victoire des Romains quand tout les donnait perdus | Affaibli (version 2) |
 | P-113 | Le Coran savait que deux mers se touchent sans se mélanger | Réfuté |
 | P-114 | Il n'y a pas d'athées dans les tranchées | Réfuté |
 | P-115 | La voix de la conscience suppose quelqu'un devant qui l'on est responsable | Ouvert (version 2) |
@@ -96,7 +96,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-112 Le Coran a annoncé la victoire des Romains quand tout les donnait perdus
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Toute explication purement humaine de ce passage
 - **L'argument** (L'exégèse musulmane classique, qui rapporte le pari d'Abou Bakr sur cette annonce ; l'apologétique actuelle) : La sourate 30 dit : les Romains ont été vaincus, mais après leur défaite ils vaincront, dans quelques années (de trois à neuf). Elle date de La Mecque, quand la Perse écrasait Byzance, prenait la Syrie et l'Égypte et allait menacer Constantinople. Personne ne pouvait miser sur les vaincus. Héraclius a pourtant renversé la guerre à partir de 622. Une telle annonce, risquée et vérifiable de l'extérieur, ne vient pas d'un homme.
@@ -106,6 +106,21 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 1 :** L'annonce est remarquable si le verset date bien du moment où Byzance perdait, mais prévoir le redressement d'un empire reste possible à un homme. Les doutes sur la date et l'accomplissement empêchent d'exclure toute explication humaine.
 - **Motif du juge 2 :** Même en retenant la lecture majoritaire et une annonce antérieure aux victoires, d’autres personnes ont envisagé le même retournement. La prévision pouvait être risquée sans dépasser les moyens humains.
 - **Sources :** S-5406, S-5407, S-5420
+
+### P-112, version 2 (lot R-23)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** Les annonces voisines ont été écrites après la victoire : elles ne prouvent ni que le pari était courant, ni que le verset est tardif. Sa date reste le point décisif.
+- **Élément neuf :** L’article entier de Tommaso Tesei : les annonces voisines ont été écrites après les faits, et il place le verset après 628. Seul le résumé avait été lu avant.
+- **Critique, version 2 :** Le texte sans points ni voyelles permet une seconde lecture, ancienne mais minoritaire : les Romains ont vaincu et seront vaincus. Les récits sur le pari ne s’accordent ni sur la durée, ni sur la date, 624 ou 628. Surtout, des annonces très proches circulaient au Proche-Orient. L’historien byzantin Théophylacte en prête une au roi de Perse Khosro lui-même. Selon Tommaso Tesei, ces annonces ont été écrites après les faits, puis attribuées à un personnage du passé : c’était un procédé courant. Il juge raisonnable de penser la même chose du verset, et le place après 628. S’il a raison, il n’y a plus de prédiction. S’il a tort et que le verset date de la défaite, prévoir le retour d’un grand empire, sans nommer de bataille, reste un pari risqué, mais possible à un homme.
+- **Réplique, version 2 :** Tesei s’appuie sur une ressemblance avec d’autres textes. Or cette comparaison peut se retourner. Si les annonces voisines ont été écrites après la victoire, elles ne montrent pas que des gens faisaient ce pari quand Byzance perdait. Et pour ranger le verset dans le même genre, il faut une raison qui lui soit propre. Ces textes prêtent leur annonce à un personnage du passé, comme Khosro ou Élie. Le verset ne le fait pas. La lecture « vaincus, puis vainqueurs » est celle de la grande majorité des récitateurs, et le camp désigné était alors au plus bas. Il faut pourtant reconnaître deux limites. La date d’avant la victoire vient de la tradition musulmane, mise par écrit plus tard. Et une prévision réussie, même risquée, ne prouve pas à elle seule qu’elle vient de Dieu.
+- **Attaque tentée :** Des annonces très proches de cette guerre ont été écrites après la victoire et prêtées à des personnages anciens. Tommaso Tesei juge que le verset est du même genre et le place après 628. (type : fait, force : forte)
+- **Défense tentée :** Si les annonces voisines ont été écrites après coup, elles ne montrent pas qu’on faisait ce pari quand Byzance perdait. Et le verset ne prête son annonce à aucun personnage du passé.
+- **Faits contrôlés :** L’article cite le passage de l’Histoire de Maurice, composée sous Héraclius. [exact] ; « One reasonably may assume that, as in the other prophecies, the prophecy in the Qurʾān represents a vaticinium ex eventu. » [exact] ; « Q 30:2‒7 must have been composed after the conclusion of the peace treaty in 628. » [exact] ; « recent events [attributed] to an authoritative personality from the past ‒ in the present cases, Elijah, Ephrem and Khosrow II ». [exact]
+- **Motif de Claude :** Même si le verset date de la défaite, prévoir le retour d’un grand empire reste possible à un homme, et cette date vient d’une tradition écrite plus tard. L’annonce demeure remarquable, sans écarter toute explication humaine.
+- **Motif de Codex :** Même si la lecture majoritaire est la bonne et si le verset précède la victoire, un homme pouvait parier sur un retour des Romains dans un délai de plusieurs années. La situation militaire rendait le pari audacieux sans exclure une réussite humaine.
+- **Sources ajoutées :** S-1161
 
 ## P-113 Le Coran savait que deux mers se touchent sans se mélanger
 

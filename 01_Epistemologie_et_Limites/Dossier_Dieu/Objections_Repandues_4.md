@@ -22,7 +22,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-279 | Pâques est la fête d’une déesse païenne, Ishtar ou Eostre | Réfuté |
 | O-280 | Les chrétiens ont détruit la bibliothèque d’Alexandrie | Affaibli |
 | O-281 | Le Moyen Âge chrétien a bloqué la science et interdit la dissection | Réfuté |
-| O-282 | L’islam s’est répandu par l’épée | Affaibli |
+| O-282 | L’islam s’est répandu par l’épée | Affaibli (version 2) |
 | O-283 | Les pays peu croyants vont très bien : la foi n’est pas nécessaire au bonheur | Tient |
 | O-284 | Hitler était chrétien : voilà où mène le christianisme | Affaibli |
 
@@ -123,7 +123,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-282 L’islam s’est répandu par l’épée
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** L’idée que la diffusion de l’islam témoigne de sa vérité, et l’image d’une adhésion toujours libre.
 - **L'objection** (Formule ancienne : l’empereur Manuel II, vers 1391, cité en 2006 par Benoît XVI, qui a précisé ne pas la faire sienne ; argument courant dans les débats actuels.) : Les armées arabes ont conquis en un siècle un espace immense, de l’Espagne à l’Iran. Le Coran ordonne de combattre des gens du Livre jusqu’à ce qu’ils paient un tribut, abaissés. Sous ce régime, rester chrétien ou zoroastrien coûtait de l’argent et un rang inférieur. Les peuples ont fini par se convertir. Sans la conquête, ils ne l’auraient pas fait : le succès de l’islam vient de la force, pas de la vérité de son message.
@@ -133,6 +133,21 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** Le rythme lent des conversions en Iran et le cas de l’Indonésie écartent la conversion générale par l’épée. Reste vrai que la conquête a créé un pouvoir et des avantages qui ont pesé : le succès ne prouve donc pas la vérité du message.
 - **Motif du juge 2 :** Le tribut et le statut inférieur ont pu peser sur les choix religieux bien après les conquêtes. La lenteur des conversions en Iran et le rôle du commerce en Indonésie empêchent d’attribuer toute la diffusion de l’islam à la force.
 - **Sources :** S-5670, S-5671, S-5672, S-5688
+
+### O-282, version 2 (lot R-23)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** « Par l’épée » est le mauvais mot, mais l’impôt a vraiment poussé des gens à se convertir. Le grand nombre des conversions ne prouve ni la vérité du message, ni sa fausseté.
+- **Élément neuf :** L’étude de l’économiste Mohamed Saleh sur l’Égypte : l’impôt par tête pesait plus sur les pauvres, et les coptes pauvres se sont convertis davantage.
+- **Réponse, version 2 :** Il faut séparer la conversion forcée et la pression de l’impôt. La première n’est pas ce que l’on observe. Le verset cité demande un tribut, pas une conversion, et en Iran, selon Richard Bulliet, les conversions restent limitées un siècle après la conquête. La pression de l’impôt, elle, est réelle. L’économiste Mohamed Saleh l’a étudiée en Égypte : l’impôt par tête pesait plus lourd sur les pauvres, et les coptes pauvres se sont convertis davantage. Mais l’impôt n’explique pas tout. Des coptes l’ont payé pendant des siècles sans changer de religion. L’Indonésie est devenue musulmane sans conquête arabe, d’abord par le commerce, même si des guerres entre royaumes y ont compté ensuite. « Par l’épée » est donc le mauvais mot. Et la façon dont une religion se répand ne dit pas si elle est vraie.
+- **Réplique, version 2 :** L’étude sur l’Égypte donne raison à l’objection sur un point important. Un impôt réservé aux non-musulmans, levé par un pouvoir né de la conquête, a poussé des gens à changer de religion, et d’abord les plus pauvres. Ce n’est pas l’épée sur la gorge. Ce n’est pas non plus un libre examen du message. La formule reste fausse si elle parle de conversions forcées en masse. Elle l’est aussi si elle veut tout expliquer. Ce qui reste est plus modeste : dans les pays conquis, le grand nombre des conversions ne prouve pas que le message soit vrai, puisque d’autres raisons ont joué. Cela vaut pour toute religion portée par un État. Et cela ne prouve pas non plus que le message soit faux.
+- **Attaque tentée :** La formule mêle la conversion forcée et la pression de l’impôt. La première n’est pas ce que montrent les chiffres. La seconde est réelle, mais n’explique pas tout, et ne dit rien de la vérité du message. (type : fait, force : moyenne)
+- **Défense tentée :** Un impôt réservé aux non-musulmans, levé par un pouvoir né de la conquête, a poussé des gens à changer de religion, d’abord les plus pauvres. Leur nombre ne prouve donc pas la vérité du message.
+- **Faits contrôlés :** « Because the poll tax […] was regressive, poorer Copts were more likely to convert to Islam, holding Copt religiosity constant. » [exact] ; L’introduction donne ces dates : 641-750 pour le premier système, 750-1856 pour le second. [exact]
+- **Motif de Claude :** L’impôt et le rang inférieur ont bien pesé sur des conversions, mais « par l’épée » et « sans la conquête, ils ne l’auraient pas fait » vont trop loin, comme le montre l’Indonésie. Il reste que le nombre des convertis ne prouve pas la vérité du message.
+- **Motif de Codex :** En Égypte, le poids de l’impôt sur les coptes pauvres donne une raison de se convertir qui ne dépend pas du contenu du message. Cela fragilise l’appel au nombre des conversions, sans établir que toutes exigeaient une conquête.
+- **Sources ajoutées :** S-3416
 
 ## O-283 Les pays peu croyants vont très bien : la foi n’est pas nécessaire au bonheur
 

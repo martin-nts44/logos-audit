@@ -273,7 +273,7 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 | | Résolus au départ | Résolus à la fin |
 | :--- | ---: | ---: |
 | Contre Dieu | 132 sur 190 | 264 sur 285 |
-| Pour Dieu | 55 sur 65 | 152 sur 160 |
+| Pour Dieu | 55 sur 65 | 151 sur 160 |
 
 **Arguments nouveaux : 190** (95 contre, 95 pour), dont 190 jugés.
 
@@ -282,7 +282,7 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 | Contre Dieu | 13 | 30 | 16 | 30 | 6 |
 | Pour Dieu | 23 | 42 | 13 | 12 | 5 |
 
-**Second passage : 120 entrées**, 120 rejugées, 42 verdicts changent. Faits contrôlés : 375, dont 312 exacts, 60 imprécis, 3 faux, 0 non vérifiables. Cartes d'arguments ouverts : 59. Sans élément neuf : 2.
+**Second passage : 126 entrées**, 126 rejugées, 43 verdicts changent. Faits contrôlés : 392, dont 329 exacts, 60 imprécis, 3 faux, 0 non vérifiables. Cartes d'arguments ouverts : 59. Sans élément neuf : 2.
 
 Témoins, part des verdicts redonnés à l’identique :
 
@@ -299,6 +299,7 @@ Témoins, part des verdicts redonnés à l’identique :
 | R-20 | 100 % | 100 % |
 | R-21 | 100 % | 100 % |
 | R-22 | 100 % | 100 % |
+| R-23 | 90 % | 90 % |
 
 ### Second passage, entrée par entrée
 
@@ -424,6 +425,12 @@ Témoins, part des verdicts redonnés à l’identique :
 | P-184 | Un karma juste n’est pas une loi comme la gravité : il lui faut une règle morale ou un juge | Tient | Tient | Le sens de « comme la gravité » chez les bouddhistes, selon Richard Hayes : sans juge et sans exception. Et un commentaire ancien qui range le karma parmi cinq régularités. | On peut parler d'une loi sans juge. Mais cette loi parle du bien et du mal, ce qu'aucune loi physique ne fait. |
 | O-148 | Le martyre des apôtres est mal attesté | Tient | Tient | Un témoin du IIe siècle, Héracléon, cité par Clément d'Alexandrie : tous les sauvés n'ont pas confessé leur foi devant les autorités, et il nomme des apôtres. En face, la scène des Actes où Pierre et Jean pouvaient se taire. | Quelques témoins importants ont accepté le danger. « Presque tous les Douze sont morts martyrs » reste impossible à prouver, même pour le meilleur défenseur. |
 | P-194 | Une lampe en allume une autre : on peut renaître sans qu’une âme voyage | Tient | Tient | L'objection du logicien hindou Udayana : le maître agit sur l'élève, et l'élève n'est pas le maître né de nouveau. En réponse, une autre image de Nagasena, le bébé et l'adulte. | La lampe seule montre une influence, pas une renaissance. Une suite plus étroite, comme celle de l'enfant à l'adulte, n'est pas contradictoire ; elle reste à établir d'une vie à l'autre. |
+| O-218 | Une âme sans matière ne pourrait pas faire bouger un corps | Affaibli | Affaibli | La seconde raison d’Élisabeth, l’étendue, enfin traitée pour elle-même, et la réponse par un pouvoir propre à chaque âme (John Foster, Peter Unger), avec sa difficulté. | La réponse traite maintenant les deux raisons d’Élisabeth, le contact et l’étendue. L’objection montre un coût pour l’âme séparée, pas une impossibilité. |
+| O-223 | La physique exclut qu'une âme survive à la mort | Affaibli | Affaibli | L’article de Sean Carroll de 2021, où il donne lui-même deux limites : une force propre au cerveau n’a pas été étudiée avec soin, et tout son raisonnement suppose un monde entièrement physique. | Carroll reconnaît que son raisonnement suppose un monde entièrement physique. L’âme qui survit n’est donc pas exclue ; elle reste sans appui dans la physique connue. |
+| O-282 | L’islam s’est répandu par l’épée | Affaibli | Affaibli | L’étude de l’économiste Mohamed Saleh sur l’Égypte : l’impôt par tête pesait plus sur les pauvres, et les coptes pauvres se sont convertis davantage. | « Par l’épée » est le mauvais mot, mais l’impôt a vraiment poussé des gens à se convertir. Le grand nombre des conversions ne prouve ni la vérité du message, ni sa fausseté. |
+| O-327 | L’Évangile de Marc est bâti sur l’Iliade et l’Odyssée | Affaibli | Affaibli | La comparaison en grec de la tempête chez Marc (4, 35-41) et dans Jonas 1, puis avec le chant 10 de l’Odyssée. | Dans la scène de la tempête, les mots grecs de Marc rejoignent ceux de Jonas, pas une scène d’Ulysse. Un écho d’Homère reste possible, le livre bâti sur Homère n’est pas établi. |
+| P-112 | Le Coran a annoncé la victoire des Romains quand tout les donnait perdus | Affaibli | Affaibli | L’article entier de Tommaso Tesei : les annonces voisines ont été écrites après les faits, et il place le verset après 628. Seul le résumé avait été lu avant. | Les annonces voisines ont été écrites après la victoire : elles ne prouvent ni que le pari était courant, ni que le verset est tardif. Sa date reste le point décisif. |
+| P-183 | Osée et Amos parlent de la sortie d’Égypte sans nommer Babylone : c’est un indice contre une invention de l’exil | Affaibli | Ouvert | Une lecture de l’hébreu verset par verset : Osée nomme l’Égypte et l’Assyrie ensemble cinq fois, et les rappels de la sortie se trouvent dans les mêmes poèmes. | L’indice porte maintenant sur les versets eux-mêmes : en Osée 11 et 12, la sortie d’Égypte est liée à la menace assyrienne. Cela reste un indice, pas une date. |
 
 ### Arguments ouverts : la prémisse qui décide
 

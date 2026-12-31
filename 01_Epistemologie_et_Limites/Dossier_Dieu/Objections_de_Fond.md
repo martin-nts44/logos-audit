@@ -24,7 +24,7 @@ tags: [recherche, dieu, dossier, contre]
 | O-215 | S’il existait un seul monde possible rempli de mal inutile, un Dieu nécessaire serait impossible | Ouvert |
 | O-216 | Un Dieu qui sait tout n’a pas à remplacer ses propres versets | Affaibli |
 | O-217 | La Loi « retrouvée » sous Josias arrivait trop à propos pour être ancienne | Affaibli |
-| O-218 | Une âme sans matière ne pourrait pas faire bouger un corps | Affaibli |
+| O-218 | Une âme sans matière ne pourrait pas faire bouger un corps | Affaibli (version 2) |
 
 ## O-209 Deux vies presque égales ne peuvent pas mériter deux sorts opposés
 
@@ -175,7 +175,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-218 Une âme sans matière ne pourrait pas faire bouger un corps
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** L’âme comprise comme une chose entièrement immatérielle qui agit sur le corps ; pas l’âme comprise comme la forme du corps, ni l’existence de Dieu
 - **L'objection** (Élisabeth de Bohême, lettres à Descartes, 1643) : Je décide de lever le bras, et il se lève. Si ma volonté est dans une âme sans matière, comment pousse-t-elle mes nerfs ? Élisabeth de Bohême le demande à Descartes en 1643. Un corps bouge parce qu’on le pousse, ou à cause de la forme et de la surface de ce qui le pousse. Il faut donc un contact, ou une étendue. Or l’âme, selon Descartes, n’a ni l’un ni l’autre. Élisabeth conclut qu’il lui serait plus facile d’accorder de la matière à l’âme que d’accorder à une chose immatérielle le pouvoir de mouvoir un corps. Si l’objection tient, on peut douter qu’une âme séparable, qui survivrait au corps, ait pu le diriger.
@@ -185,6 +185,21 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** L’exigence d’un contact ou d’une étendue est dépassée, car on admet des causes qui n’agissent pas par choc. Il reste une demande légitime : dire pourquoi telle âme agirait sur tel cerveau, et selon quelle règle.
 - **Motif du juge 2 :** Le contact mécanique n’est pas indispensable à toute action physique. Il reste à expliquer ce qui relierait une âme sans lieu à ce cerveau précis, difficulté qui ne suffit pas à prouver l’impossibilité du lien.
 - **Sources :** S-5126, S-5127, S-5128
+
+### O-218, version 2 (lot R-23)
+
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
+
+- **Résumé de la tentative :** La réponse traite maintenant les deux raisons d’Élisabeth, le contact et l’étendue. L’objection montre un coût pour l’âme séparée, pas une impossibilité.
+- **Élément neuf :** La seconde raison d’Élisabeth, l’étendue, enfin traitée pour elle-même, et la réponse par un pouvoir propre à chaque âme (John Foster, Peter Unger), avec sa difficulté.
+- **Réponse, version 2 :** Élisabeth donne deux raisons : pour mouvoir un corps, il faut un contact ou une étendue. La première est dépassée, car notre physique connaît des actions sans choc. La seconde est plus forte : un aimant agit sans toucher, mais il agit depuis un lieu, et une âme sans étendue n’en a pas. Pourtant l’objection doit montrer une impossibilité, pas une étrangeté. Que toute cause soit quelque part est vrai des causes physiques. Pour l’âme, c’est justement ce qui est en débat. Reste à dire pourquoi mon âme agit sur mon corps et pas sur un autre. John Foster et Peter Unger proposent une réponse : une âme aurait le pouvoir d’agir sur un seul corps, le sien. Enfin, beaucoup de croyants, avec Thomas d’Aquin, ne voient pas l’âme comme un pilote dans une machine.
+- **Réplique, version 2 :** On peut accorder que le contact n’est pas nécessaire, et que l’impossibilité n’est pas démontrée. Mais le pouvoir propre a un prix. Les pouvoirs que nous connaissons visent un genre de choses, pas un individu. Une clé ouvre cette serrure parce qu’elle ouvre toute serrure de la même forme. Une clé qui ouvrirait celle-ci, mais pas sa copie parfaite, serait très étrange. L’encyclopédie de philosophie de Stanford note qu’il n’est pas du tout évident qu’un tel pouvoir soit possible. Entre deux corps, le lieu règle la question : ce qui est ici agit ici. Sans lieu, il faut poser le lien entre cette âme et ce corps comme un fait sans explication. Ce n’est pas une contradiction, et des philosophes sérieux l’acceptent. C’est un coût, que n’a pas l’idée d’une pensée qui dépend du cerveau.
+- **Attaque tentée :** L’objection a deux raisons, le contact et l’étendue. La réponse précédente ne traitait que la première. La seconde demande qu’une cause soit quelque part, ce qui est justement contesté pour une âme. (type : logique, force : moyenne)
+- **Défense tentée :** Une cause sans étendue n’a pas de lieu. Rien ne dit alors pourquoi elle agirait sur ce corps plutôt que sur un autre. Poser un lien propre à chaque âme est possible, mais c’est un fait sans explication.
+- **Faits contrôlés :** L’article dit qu’un dualiste peut invoquer des pouvoirs « individualistes » et renvoie à Unger (2006) et Foster (1991). [exact] ; « It is by no means obvious that powers could be individualistic in this sense » ; l’article renvoie à Audi (2011) pour une défense. [exact]
+- **Motif de Claude :** L’exigence d’un contact est dépassée, et l’exigence d’un lieu pour toute cause est posée sans preuve : l’impossibilité n’est pas montrée. Il reste un coût sérieux, le lien inexpliqué entre une âme et un seul corps.
+- **Motif de Codex :** L’objection ne montre pas que toute cause doit avoir une position dans l’espace pour agir. Elle laisse toutefois au défenseur de l’âme la tâche d’expliquer ce qui la relie à ce corps précis plutôt qu’à sa copie.
+- **Sources ajoutées :** S-231
 
 ## Liens du coffre
 - [[00_INDEX]]
