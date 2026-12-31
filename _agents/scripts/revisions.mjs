@@ -341,6 +341,10 @@ export function bilan() {
       if (verdict) courant.set(e.id, { verdict, j1: ja, j2: jb, version: avant.version + 1 });
     }
   }
+  // Session 1 : le seuil de 80 % portait sur tous ses témoins ensemble. Session 2 : il porte sur chaque lot.
+  const lots1 = Object.keys(parLot).filter(n => rangLot(n) < SESSION_2), nb = lots1.reduce((k, n) => k + Object.values(lireAvis(n).codes).filter(c => c.temoin).length, 0), t1 = q => stable(temoins[q].slice(0, nb));
+  const fragile1 = ['claude', 'codex'].some(q => { const x = t1(q); return x !== null && x < 0.8; });
+  for (const t of tentatives) if (t.session === 1) t.fragile = fragile1;
   const entrees = [...new Set(tentatives.map(t => t.id))].map(id => {
     const l = tentatives.filter(t => t.id === id);
     return { ...l.at(-1), historique: l.slice(0, -1), en_vigueur: courant.get(id).verdict, ...(c.has(id) ? { carte: c.get(id) } : {}) };

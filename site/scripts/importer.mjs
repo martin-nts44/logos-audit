@@ -252,7 +252,7 @@ async function importer() {
     avancement: Object.fromEntries(['propose', 'verification', 'examen', 'juge', 'revoir'].map(k => [k, libres.filter(a => a.avancement === k).length])),
     juges: { total: ecart.length, accord: ecart.filter(e => e === 0).length, unCran: ecart.filter(e => e === 1).length, desaccord: ecart.filter(e => e > 1).length },
     tentatives: {
-      total: tentees.length, jugees: jugees.length, changees: jugees.filter(a => a.derniere.change).length, inchangees: jugees.filter(a => !a.derniere.change).length,
+      total: tentees.length, essais: tentees.reduce((n, a) => n + a.tentatives.length, 0), jugees: jugees.length, changees: jugees.filter(a => a.derniere.change).length, inchangees: jugees.filter(a => !a.derniere.change).length,
       fragile: bilan?.fragile ?? false, stabilite: bilan?.stabilite ?? { claude: null, codex: null }, temoins: { claude: bilan?.temoins.claude.length ?? 0, codex: bilan?.temoins.codex.length ?? 0 },
     },
     sources: { total: citees.size, verifiees: [...citees.values()].filter(s => s.statut === 'verifie').length, aVerifier: [...citees.values()].filter(s => s.statut !== 'verifie').length },

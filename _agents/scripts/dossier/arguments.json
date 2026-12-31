@@ -4196,6 +4196,138 @@
   "sens": "contre"
  },
  {
+  "id": "O-221",
+  "titre": "On sait déjà que la vie est née de la chimie, sans créateur",
+  "argument": "On n'a pas besoin de connaître le chemin exact pour savoir de quel type il est. Un enquêteur peut savoir qu'il y a eu meurtre sans savoir qui a tué. Or il existe plusieurs scénarios naturels pour l'origine de la vie, tous compatibles avec la physique et la chimie connues, alors qu'aucun fait n'appuie une intervention. Si plusieurs explications naturelles sont plausibles et qu'aucune autre ne l'est, alors nous savons déjà, comme un fait, que la vie vient probablement de causes naturelles. L'origine de la vie n'est plus une question ouverte sur ce point.",
+  "defenseur": "Richard Carrier (2021)",
+  "cible": "L'idée que la science laisse ouverte la question de savoir si la vie a une origine naturelle",
+  "natures": [
+   "science",
+   "philosophie"
+  ],
+  "reponse": "L'image du meurtre suppose ce qu'il faut montrer. L'enquêteur a un corps et des blessures connues, donc il sait déjà que ce type de cause existe et suffit. Pour l'origine de la vie, aucun scénario n'a encore été mené du début à la fin, même en laboratoire. Dire qu'un scénario est « plausible » veut dire qu'on ne voit pas d'impossibilité, pas qu'on a vu qu'il marche. Une revue de 2020, écrite par des chercheurs du domaine, note que la liste de leurs points d'accord s'arrête très vite. On peut donc juger l'origine naturelle probable, à cause des succès passés de la science. Dire qu'on le sait déjà comme un fait va plus loin que les preuves.",
+  "replique": "« Savoir » ne demande pas la certitude. Nous disons savoir que les étoiles lointaines brillent par des réactions nucléaires, sans y être allés, parce que l'explication suit des lois connues et que rien ne s'y oppose. Pour la vie, des étapes ont été obtenues séparément, et aucune barrière de principe n'a été trouvée. L'autre camp, lui, ne propose aucune étape que l'on puisse tester. Le défenseur accorde pourtant le mot « probablement » : ce qu'il tient pour établi, c'est la probabilité d'une origine naturelle, pas le chemin suivi. Il reste à dire d'où vient ce degré de probabilité, puisqu'aucun scénario complet ne permet encore de le mesurer.",
+  "changerait": "Un système chimique qui se reproduit et évolue, obtenu depuis des molécules simples dans des conditions de la Terre primitive, ferait tenir l'argument. La preuve qu'aucune voie chimique n'est possible le réfuterait.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5201",
+   "S-247"
+  ],
+  "lot": "A18",
+  "sens": "contre"
+ },
+ {
+  "id": "O-222",
+  "titre": "Rien n'oblige à faire intervenir Dieu pour expliquer la première vie",
+  "argument": "Certains croyants disent : la science ne sait pas comment la vie est née, donc Dieu l'a fait. Mais ne pas connaître une cause naturelle n'est pas savoir qu'il n'y en a pas. Pour conclure à une intervention, il faudrait montrer qu'aucune voie naturelle n'est possible, ce que personne n'a fait. Des croyants le disent aussi : pour le théologien Ross McCullough, l'apparition de la vie n'est pas, à elle seule, un argument pour l'existence de Dieu. Cette lacune de la science ne prouve donc rien en faveur d'un créateur.",
+  "defenseur": "Position partagée par des athées et des croyants ; du côté croyant, Ross McCullough (2013) et, contre le « Dieu des lacunes », Francis Collins",
+  "cible": "Le raisonnement : « la science n'explique pas l'origine de la vie, donc il a fallu une intervention divine »",
+  "natures": [
+   "logique",
+   "science",
+   "philosophie"
+  ],
+  "reponse": "Les défenseurs du dessein disent ne pas raisonner seulement sur l'ignorance. Selon eux, nous connaissons déjà une cause qui produit de grandes quantités d'information : l'intelligence. La vie en contient, donc l'intelligence serait la meilleure explication connue, et non un simple bouche-trou. McCullough lui-même, dans le même article, demande pourquoi on ne pourrait pas admettre Dieu comme hypothèse possible. Exiger la preuve qu'aucune voie naturelle n'existe serait aussi demander l'impossible : personne ne peut prouver une telle absence, ni pour ce sujet ni pour un autre.",
+  "replique": "Admettre une hypothèse possible n'est pas dire qu'elle est nécessaire, et l'argument vise seulement la nécessité. Quant à l'intelligence, toutes celles que nous connaissons sont des êtres déjà vivants, avec un corps et un cerveau. Elles ne peuvent pas servir de modèle pour ce qui a précédé toute vie. L'exigence n'est pas non plus impossible : il suffirait de trouver une barrière précise, par exemple une étape interdite par les lois de la chimie. On n'en a pas trouvé. L'argument ne dit pas que Dieu n'existe pas, ni qu'il n'a pas agi. Il dit que cette lacune-là, à elle seule, ne le montre pas.",
+  "changerait": "Une étape nécessaire à la vie, démontrée impossible par toute voie chimique, renverserait l'argument.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-5202",
+   "S-247",
+   "S-5201"
+  ],
+  "lot": "A18",
+  "sens": "contre"
+ },
+ {
+  "id": "O-223",
+  "titre": "La physique exclut qu'une âme survive à la mort",
+  "argument": "Les lois de la physique qui gouvernent la vie de tous les jours sont complètement connues. Le corps et le cerveau sont faits de particules qui suivent ces lois. Nos souvenirs et notre caractère sont de l'information rangée dans le cerveau. À la mort, cette organisation se défait, et rien, dans ces lois, ne permet de garder l'information ailleurs. Si une âme agissait sur le corps, il faudrait une force nouvelle que les expériences auraient déjà vue. Croire à une vie après la mort demande donc une autre physique que la nôtre : c'est exclu autant qu'une chose peut l'être.",
+  "defenseur": "Sean Carroll, physicien (2011)",
+  "cible": "Une âme qui agit sur le corps pendant la vie et garde les souvenirs de la personne après la mort",
+  "natures": [
+   "science",
+   "philosophie"
+  ],
+  "reponse": "La physique décrit ce que font les particules quand rien d'autre n'agit sur elles. Elle ne dit pas, par elle-même, qu'il n'existe rien d'autre. Une âme sans matière n'est justement pas une particule : demander « de quelles particules est-elle faite ? » suppose déjà qu'elle est matérielle. L'énergie se conserve dans un système isolé ; si une âme agissait sur le cerveau, il ne serait pas isolé. Enfin, l'expérience vécue elle-même n'est pas encore expliquée par ces lois. L'argument montre que la survie de l'âme est étrangère à la physique connue. Il ne montre pas qu'elle est exclue. Il ne touche pas non plus la résurrection par un acte de Dieu.",
+  "replique": "Dire « ce n'est pas matériel » ne suffit pas à sortir du problème. Si l'âme fait lever le bras, elle change le mouvement de particules dans le cerveau. Ce changement devrait se voir comme un écart aux lois connues. Or ces lois sont testées avec une très grande précision, et aucun écart n'a été signalé. On peut dire que personne n'a cherché au bon endroit, dans un cerveau vivant : c'est vrai, et c'est la limite de l'argument. Mais une âme qui n'agirait jamais de façon visible n'expliquerait plus rien. Le mot « exclu » est trop fort ; « sans aucun appui dans ce que nous savons du monde » reste juste.",
+  "changerait": "La mesure, dans un cerveau vivant, d'un écart aux lois connues réfuterait l'argument. Une explication physique complète de l'expérience vécue le renforcerait beaucoup.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5203",
+   "S-249",
+   "S-5205"
+  ],
+  "lot": "A18",
+  "sens": "contre"
+ },
+ {
+  "id": "O-224",
+  "titre": "Penser dépend du cerveau : la survie de l'âme est donc peu probable",
+  "argument": "Nos souvenirs et nos habitudes sont liés à la structure du cerveau, comme une rivière à son lit. Une lésion, une maladie ou une anesthésie changent ou suspendent la mémoire, le caractère, le jugement. À la mort, cette structure se défait. Personne ne peut prouver que la pensée ne continue pas ailleurs. Mais tout ce que nous observons va dans le même sens : quand le cerveau change, la personne change. Il est donc plus raisonnable de penser que la vie de l'esprit s'arrête avec celle du corps.",
+  "defenseur": "Bertrand Russell (1936) ; Paul Draper pour la version en probabilités",
+  "cible": "Une âme qui penserait et se souviendrait sans le corps après la mort, jugée ici probable ou non, et non prouvée ou exclue",
+  "natures": [
+   "science",
+   "philosophie"
+  ],
+  "reponse": "Tous les faits cités viennent de personnes vivantes. Ils montrent que l'esprit, tant qu'il est uni au corps, a besoin du cerveau. Thomas d'Aquin l'enseignait déjà au XIIIe siècle, et il attribuait à l'âme séparée une autre façon de connaître. Ces faits étaient donc attendus aussi par une partie des croyants, et ils ne départagent pas nettement les deux idées. Paul Draper, qui défend l'argument, accorde d'ailleurs que l'existence même de la conscience semble plus probable si Dieu existe. Enfin, beaucoup de croyants n'attendent pas une âme qui survit seule, mais une résurrection : l'argument ne la concerne pas.",
+  "replique": "La question est de savoir quelle idée attendait le mieux ces faits. Si l'esprit est ce que fait le cerveau, il devait dépendre de lui jusque dans le jugement moral et les souvenirs. Si l'esprit peut penser sans cerveau, rien ne l'annonçait d'avance : on ajoute que l'union au corps le rend dépendant, pour rejoindre ce que l'on observe. Thomas dit lui-même que comprendre sans images n'est pas naturel à l'âme. Un indice qui convient très bien à une idée et seulement après une précision à l'autre penche vers la première. Il ne prouve rien, et l'argument ne le prétend pas. La résurrection reste en dehors de sa cible.",
+  "changerait": "Des perceptions vérifiées et reproduites pendant un arrêt complet du cerveau renverseraient l'indice.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-5204",
+   "S-026",
+   "S-3136",
+   "S-250",
+   "S-5205"
+  ],
+  "lot": "A18",
+  "sens": "contre"
+ },
+ {
+  "id": "O-225",
+  "titre": "Dieu le Père est une projection inventée à partir des hommes",
+  "argument": "Depuis Feuerbach, on sait lire l'image de Dieu comme un miroir de ceux qui la dessinent. Le Dieu des monothéismes est Père, Seigneur et Roi : exactement les places réservées aux hommes dans les sociétés où cette image est née. Mary Daly et Luce Irigaray en concluent que le Dieu Père est l'identité masculine, idéalisée et projetée dans le ciel. L'image ressemble tellement à ceux qui commandaient que la meilleure explication est qu'ils l'ont faite. Ce Dieu-là n'a pas créé l'homme à son image : c'est l'inverse.",
+  "defenseur": "Mary Daly (1973) et Luce Irigaray, à la suite de Feuerbach",
+  "cible": "L'existence du Dieu Père des monothéismes, présenté comme une pure invention masculine",
+  "natures": [
+   "sciences_humaines",
+   "philosophie"
+  ],
+  "reponse": "D'où vient une idée ne dit pas si elle est fausse. Si Dieu existe, des hommes parleront de lui avec les mots qu'ils ont : la ressemblance est donc attendue dans les deux cas et ne départage rien. Le tableau est aussi incomplet. Le Coran n'appelle pas Dieu « Père » et dit que rien ne lui ressemble. La Bible fait dire à Dieu « je suis Dieu, et non pas un homme » et le compare à une mère qui console. La synthèse de Stanford sur le sujet juge risqué de poser un lien de cause à effet simple, à sens unique, entre un symbole et une société. L'argument éclaire l'image. Il ne montre pas qu'il n'y a personne derrière.",
+  "replique": "L'origine d'une idée ne prouve pas qu'elle est fausse, mais elle peut retirer la raison d'y croire. Si l'on montre qu'une carte a été dessinée par quelqu'un qui n'a jamais vu le pays, on cesse de s'y fier. Les textes disent aussi que Dieu n'est pas un homme ; pourtant la prière, les images et les titres disent le contraire chaque jour. Il reste une limite que l'argument doit admettre : il explique pourquoi Dieu est dit au masculin, pas pourquoi des sociétés très différentes ont cru à un dieu. Il atteint le portrait du Père, pas la question d'un créateur sans visage.",
+  "changerait": "Montrer que l'idée d'un Dieu unique apparaît et disparaît avec le pouvoir des hommes, dans des sociétés comparées avec soin, renforcerait l'argument.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-330"
+  ],
+  "lot": "A18",
+  "sens": "contre"
+ },
+ {
+  "id": "O-226",
+  "titre": "L'image d'un Dieu masculin a servi à justifier l'autorité des hommes",
+  "argument": "Parler de Dieu surtout comme Père, Seigneur et Roi n'est pas neutre. Cette image a servi d'argument, dans des textes officiels, pour placer l'homme au-dessus de la femme. En 1930, le pape Pie XI enseigne la primauté du mari et la soumission de la femme. Il s'appuie sur la lettre aux Éphésiens : le mari est la tête de la femme comme le Christ est la tête de l'Église. Il y voit une loi établie par Dieu. L'image de Dieu a donc bien aidé à justifier un pouvoir des hommes sur les femmes.",
+  "defenseur": "Rosemary Radford Ruether et la philosophie féministe de la religion",
+  "cible": "L'idée que l'image masculine de Dieu serait restée sans effet sur la place donnée aux femmes ; l'existence de Dieu n'est pas en cause",
+  "natures": [
+   "histoire",
+   "sciences_humaines",
+   "theologie"
+  ],
+  "reponse": "Le texte de Pie XI fixe aussi des limites : la femme garde sa liberté et sa dignité, elle n'a pas à obéir à une demande contraire à la raison, et elle dirige la famille si le mari manque à son devoir. Il s'appuie sur le lien entre le Christ et l'Église, pas sur un Dieu qui serait de sexe masculin. La même image a aussi servi à résister : dire « un seul est votre Père » a permis de refuser l'autorité absolue d'un père ou d'un roi. L'image n'est donc ni la seule cause, ni une cause qui va dans un seul sens.",
+  "replique": "L'argument ne dit pas que l'image est la seule cause. Il dit qu'elle a servi, et le texte le montre : la place du mari y est tirée d'une comparaison avec le Christ, puis présentée comme voulue par Dieu. Les limites posées par le pape adoucissent la règle sans la supprimer. Qu'une même image ait aussi servi à résister est vrai, et la synthèse de Stanford le dit : elle a joué dans les deux sens. Un usage libérateur n'efface pas l'autre. La thèse, ainsi limitée, est un constat d'histoire. Un croyant peut l'admettre sans rien perdre de sa foi en Dieu.",
+  "changerait": "Montrer que ces textes tirent l'autorité du mari d'une tout autre raison, sans lien avec l'image du Christ ou de Dieu, affaiblirait l'argument.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-330",
+   "S-3005"
+  ],
+  "lot": "A18",
+  "sens": "contre"
+ },
+ {
   "id": "P-001",
   "titre": "L'être tel que rien de plus grand ne peut être pensé",
   "argument": "Nous comprenons l'idée d'un être tel que rien de plus grand ne puisse être pensé. S'il n'existait que dans la pensée, on pourrait penser quelque chose de plus grand : le même être, existant aussi en réalité. Ce serait contradictoire, puisque rien ne peut le dépasser. Donc cet être existe aussi en réalité.",

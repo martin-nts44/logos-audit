@@ -119,7 +119,7 @@ const enBref = version(Astro.locals).bref;
             <p>Des tentatives de renverser des verdicts sont prévues. Aucune n’est encore publiée.</p>
           ) : (
             <>
-              <p>{typo(`Nous avons essayé ${nombre(t.total)} fois de faire changer un verdict, avec un meilleur argument ou une meilleure réponse.${t.jugees ? ` ${nombre(t.jugees)} ${t.jugees > 1 ? 'tentatives ont été rejugées' : 'tentative a été rejugée'} : ${nombre(t.changees)} ${t.changees > 1 ? 'ont changé le verdict' : 'a changé le verdict'}, ${nombre(t.inchangees)} non.` : ' Les juges ne se sont pas encore prononcés.'}`)}</p>
+              <p>{typo(`Nous avons essayé ${nombre(t.essais ?? t.total)} fois de faire changer un verdict, avec un meilleur argument ou une meilleure réponse.${t.jugees ? ` ${nombre(t.jugees)} ${t.jugees > 1 ? 'tentatives ont été rejugées' : 'tentative a été rejugée'} : ${nombre(t.changees)} ${t.changees > 1 ? 'ont changé le verdict' : 'a changé le verdict'}, ${nombre(t.inchangees)} non.` : ' Les juges ne se sont pas encore prononcés.'}`)}</p>
               <p>Les échecs restent publiés dans l’historique de chaque argument. Un verdict qui a résisté à plusieurs attaques est plus solide qu’un verdict jamais testé.</p>
               {t.fragile && <p><strong>Attention :</strong> les juges ont parfois changé d’avis sur des textes qui n’avaient pas bougé. Ces résultats sont donc fragiles.</p>}
             </>

@@ -91,7 +91,7 @@ export interface Statistiques {
   natures: { code: string; total: number; verdicts: Compte }[];
   avancement: Record<Avancement, number>;
   juges: { total: number; accord: number; unCran: number; desaccord: number };
-  tentatives: { total: number; jugees: number; changees: number; inchangees: number; fragile: boolean; stabilite: { claude: number | null; codex: number | null }; temoins: { claude: number; codex: number } };
+  tentatives: { total: number; essais: number; jugees: number; changees: number; inchangees: number; fragile: boolean; stabilite: { claude: number | null; codex: number | null }; temoins: { claude: number; codex: number } };
   sources: { total: number; verifiees: number; aVerifier: number };
   corpus: { textes: number; passages: number; affirmations: number; videos: number; argumentsEntendus: number; debat: number; questions: number };
 }

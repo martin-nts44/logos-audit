@@ -1,6 +1,6 @@
 # Tous les arguments, sur une page
 
-255 arguments, une ligne chacun. Cliquez sur un titre pour lire l'argument, la réponse, la réplique, l'avis des deux juges et les sources.
+261 arguments, une ligne chacun, dont 6 pas encore jugés. Cliquez sur un titre pour lire l'argument, la réponse, la réplique, l'avis des deux juges et les sources.
 
 **Réfuté** : une erreur démontrable. **Affaibli** : ne prouve pas tout ce qu'il annonce. **Ouvert** : chaque camp peut raisonnablement garder sa position. **Tient** : pas de bonne réponse connue, contre la cible précise de l'argument.
 
@@ -325,3 +325,14 @@ Page écrite automatiquement. Pour comprendre la méthode : [Comprendre le proje
 | :--- | :--- | :--- | :--- |
 | P-064 | [Dieu est au-delà de toute description : les objections viseraient une image, pas lui](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Nouvelles.md#p-064-dieu-est-au-delà-de-toute-description--les-objections-viseraient-une-image-pas-lui) | Les objections qui supposent un Dieu semblable à nous, avec un corps, des émotions ou des qualités humaines agrandies ; ce n’est pas une preuve de son existence | Tient |
 | P-065 | [Sans justice finale, la morale nous demanderait l’impossible](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Nouvelles.md#p-065-sans-justice-finale-la-morale-nous-demanderait-limpossible) | Un Dieu juge, qui accorde finalement le bonheur avec la vertu ; chez Kant, une raison pratique d’y croire et non une démonstration | Affaibli |
+
+## Contre Dieu : Thèses resserrées après un désaccord entre juges
+
+| Réf. | Argument | Ce qu'il vise | Verdict |
+| :--- | :--- | :--- | :--- |
+| O-221 | [On sait déjà que la vie est née de la chimie, sans créateur](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Resserrees.md#o-221-on-sait-déjà-que-la-vie-est-née-de-la-chimie-sans-créateur) | L'idée que la science laisse ouverte la question de savoir si la vie a une origine naturelle | Pas encore jugé |
+| O-222 | [Rien n'oblige à faire intervenir Dieu pour expliquer la première vie](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Resserrees.md#o-222-rien-noblige-à-faire-intervenir-dieu-pour-expliquer-la-première-vie) | Le raisonnement : « la science n'explique pas l'origine de la vie, donc il a fallu une intervention divine » | Pas encore jugé |
+| O-223 | [La physique exclut qu'une âme survive à la mort](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Resserrees.md#o-223-la-physique-exclut-quune-âme-survive-à-la-mort) | Une âme qui agit sur le corps pendant la vie et garde les souvenirs de la personne après la mort | Pas encore jugé |
+| O-224 | [Penser dépend du cerveau : la survie de l'âme est donc peu probable](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Resserrees.md#o-224-penser-dépend-du-cerveau--la-survie-de-lâme-est-donc-peu-probable) | Une âme qui penserait et se souviendrait sans le corps après la mort, jugée ici probable ou non, et non prouvée ou exclue | Pas encore jugé |
+| O-225 | [Dieu le Père est une projection inventée à partir des hommes](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Resserrees.md#o-225-dieu-le-père-est-une-projection-inventée-à-partir-des-hommes) | L'existence du Dieu Père des monothéismes, présenté comme une pure invention masculine | Pas encore jugé |
+| O-226 | [L'image d'un Dieu masculin a servi à justifier l'autorité des hommes](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Resserrees.md#o-226-limage-dun-dieu-masculin-a-servi-à-justifier-lautorité-des-hommes) | L'idée que l'image masculine de Dieu serait restée sans effet sur la place donnée aux femmes ; l'existence de Dieu n'est pas en cause | Pas encore jugé |
