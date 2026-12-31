@@ -8,6 +8,9 @@ import garamond from '@fontsource-variable/eb-garamond/files/eb-garamond-latin-w
 import ysabeau from '@fontsource-variable/ysabeau-office/files/ysabeau-office-latin-wght-normal.woff2?url';
 import Entete from '../components/Entete.astro';
 import Pied from '../components/Pied.astro';
+import Lecture from '../components/Lecture.astro';
+import { messages } from '../lib/textes/fr.pages';
+import { LANGUES, prefixeDe, version } from '../lib/langues';
 
 interface Props {
   /** Titre de l'onglet, sans le nom du site. */
@@ -21,12 +24,14 @@ interface Props {
 
 const { titre, description, actif, indexer = true } = Astro.props;
 const titreComplet = titre.includes('logos-audit') ? titre : `${titre} | logos-audit`;
-const canonique = new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
+const v = version(Astro.locals);
+const adresse = (prefixe: string) => new URL(`${prefixe}${Astro.url.pathname}`.replace(/(.)\/$/, '$1'), Astro.site ?? Astro.url).href;
+const canonique = adresse(v.prefixe);
 const image = new URL('/apercu_partage.jpg', Astro.site ?? Astro.url).href;
 ---
 
 <!doctype html>
-<html lang="fr">
+<html lang={v.langue.html} dir={v.langue.dir} data-version={v.simple ? 'simple' : undefined} data-prefixe={v.prefixe || undefined}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -34,6 +39,8 @@ const image = new URL('/apercu_partage.jpg', Astro.site ?? Astro.url).href;
     <meta name="description" content={description} />
     {!indexer && <meta name="robots" content="noindex" />}
     {indexer && <link rel="canonical" href={canonique} />}
+    {indexer && LANGUES.map((l) => <link rel="alternate" hreflang={l.html} href={adresse(prefixeDe(l.code, v.simple))} />)}
+    {indexer && <link rel="alternate" hreflang="x-default" href={adresse(prefixeDe('fr', v.simple))} />}
     <meta name="theme-color" content="#f6f5f4" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0e182b" media="(prefers-color-scheme: dark)" />
     <script is:inline src="/theme.js"></script>
@@ -44,7 +51,7 @@ const image = new URL('/apercu_partage.jpg', Astro.site ?? Astro.url).href;
     <link rel="alternate" type="application/rss+xml" title="Derniers changements" href="/flux.xml" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="logos-audit" />
-    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:locale" content={v.langue.html} />
     <meta property="og:title" content={titreComplet} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonique} />
@@ -61,10 +68,12 @@ const image = new URL('/apercu_partage.jpg', Astro.site ?? Astro.url).href;
   <body>
     <a class="lien-evitement" href="#contenu">Aller au contenu</a>
     <Entete actif={actif} />
+    <Lecture />
     <main id="contenu" tabindex="-1">
       <slot />
     </main>
     <Pied />
+    <div id="messages" hidden>{Object.entries(messages).map(([k, m]) => <p data-message={k}>{m}</p>)}</div>
     <script src="../scripts/interface.ts"></script>
   </body>
 </html>

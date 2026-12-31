@@ -4,6 +4,10 @@ import Base from '../../layouts/Base.astro';
 import Diptyque from '../../components/Diptyque.astro';
 import Verdict from '../../components/Verdict.astro';
 import Riche from '../../components/Riche.astro';
+import Tableau from '../../components/Tableau.astro';
+import { RELIGION_EQUIPE, tableauxPour } from '../../lib/au-fil';
+import EnBref from '../../components/EnBref.astro';
+import { version } from '../../lib/langues';
 import { debatTextes as t, typo } from '../../lib/textes/fr.pages';
 import { debat } from '../../lib/contenu';
 
@@ -16,6 +20,7 @@ const axes = Object.entries(d.axes).map(([k, nom]) => ({
   nom,
   liste: d.arguments.filter((a) => a.axe === k).sort((a, b) => rang(a.equipe) - rang(b.equipe) || a.id.localeCompare(b.id)),
 }));
+const enBref = version(Astro.locals).bref;
 const questions = [...d.questions].sort((a, b) => rang(a.par) - rang(b.par) || rang(a.cible) - rang(b.cible));
 ---
 
@@ -40,7 +45,8 @@ const questions = [...d.questions].sort((a, b) => rang(a.par) - rang(b.par) || r
     <section class="section">
       <h2>{t.axes}</h2>
       {
-        axes.map((x) => (
+        axes.map((x, i) => (
+          <>
           <section class="axe" id={x.k}>
             <h3>{typo(x.nom)}</h3>
             <ul class="lignes">
@@ -57,11 +63,13 @@ const questions = [...d.questions].sort((a, b) => rang(a.par) - rang(b.par) || r
               ))}
             </ul>
           </section>
+          {i % 2 === 1 && equipes[(i - 1) / 2] && <Tableau t={tableauxPour(`axe-${i}`, [RELIGION_EQUIPE[equipes[(i - 1) / 2][0]]], 1)[0]} inverse={i % 4 === 3} />}
+          </>
         ))
       }
     </section>
 
-    <section class="section">
+    {!enBref && <section class="section">
       <h2>{t.equipes}</h2>
       <div class="equipes">
         {
@@ -81,7 +89,7 @@ const questions = [...d.questions].sort((a, b) => rang(a.par) - rang(b.par) || r
           ))
         }
       </div>
-    </section>
+    </section>}
 
     <section class="section">
       <h2>{t.questions}</h2>
@@ -93,11 +101,11 @@ const questions = [...d.questions].sort((a, b) => rang(a.par) - rang(b.par) || r
               <span>
                 {typo(q.titre)}
                 <span class="petit bloc">
-                  {d.equipes[q.par]} à {d.equipes[q.cible]}. {t.issues[q.issue] ?? q.issue}
+                  <span>{d.equipes[q.par]}</span> → <span>{d.equipes[q.cible]}</span>. <span>{t.issues[q.issue] ?? q.issue}</span>
                 </span>
               </span>
             </summary>
-            <div class="depli-corps prose">
+            {enBref ? <div class="depli-corps"><EnBref id={q.id} genre="question" secours={{ a: q.texte, r: q.reponse?.texte }} niveau="h3" /></div> : <div class="depli-corps prose">
               <h3>La question</h3>
               <p><Riche texte={q.texte} /></p>
               {q.reponse && (
@@ -115,7 +123,7 @@ const questions = [...d.questions].sort((a, b) => rang(a.par) - rang(b.par) || r
                   <Riche texte={v.motif} />
                 </p>
               ))}
-            </div>
+            </div>}
           </details>
         ))
       }

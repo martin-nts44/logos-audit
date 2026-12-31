@@ -1,5 +1,7 @@
 // Les favoris restent dans le navigateur. Rien n'est envoyé au site, sauf la liste des numéros
 // quand la personne ouvre sa page de favoris.
+import { message } from './page';
+
 const CLE = 'favoris';
 
 export function lireFavoris(): string[] {
@@ -35,10 +37,10 @@ for (const bouton of document.querySelectorAll<HTMLButtonElement>('[data-favori]
     const etat = document.getElementById('etat-actions');
     if (etat)
       etat.textContent = !ok
-        ? 'Votre navigateur refuse de garder les favoris.'
+        ? message('refus')
         : garde
-          ? 'Retiré de vos favoris.'
-          : 'Ajouté. Vos favoris restent dans ce navigateur.';
+          ? message('retire')
+          : message('ajoute');
     montrer();
   });
 }

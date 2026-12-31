@@ -5,6 +5,8 @@ import Diptyque from '../../components/Diptyque.astro';
 import LigneArgument from '../../components/LigneArgument.astro';
 import { avancements, camps, liste as t, pluriel, traditions, typo, verdicts } from '../../lib/textes/fr.pages';
 import { proches, rechercher, statistiques } from '../../lib/contenu';
+import { rechercherDansLangue } from '../../lib/recherche-langue';
+import { version } from '../../lib/langues';
 import type { Argument, Avancement, Camp, Filtres, Verdict } from '../../lib/types';
 
 const s = statistiques();
@@ -24,7 +26,9 @@ const f = {
 } satisfies Filtres;
 const tri = lire<'pertinence' | 'numero' | 'titre'>('tri', Object.keys(t.tris)) ?? (q ? 'pertinence' : 'numero');
 
-const trouves = rechercher(q, { ...f, tri });
+const v = version(Astro.locals);
+// Dans une autre langue, on cherche dans les textes de cette langue, puis en français si rien ne vient.
+const trouves = v.langue.code === 'fr' ? rechercher(q, { ...f, tri }) : await rechercherDansLangue(v, q, { ...f, tri });
 const actifs = Object.values(f).filter(Boolean).length;
 
 // Classé par sujet : un titre pour chaque sujet. Sinon, une seule liste.
@@ -146,7 +150,7 @@ const parCamp = (c: Camp) => s.domaines.filter((d) => d.camp === c);
 
       <section class="resultats" id="resultats" aria-label="Résultats">
         <p class="compte" role="status" id="compte">
-          {trouves.length ? pluriel(trouves.length, 'argument') : t.vide.titre}{q && <> pour «&nbsp;{q}&nbsp;»</>}
+          <span>{trouves.length ? pluriel(trouves.length, 'argument') : t.vide.titre}</span>{q && (v.bref ? <span data-brut> ({q})</span> : <> pour «&nbsp;{q}&nbsp;»</>)}
         </p>
         <div id="liste">
           <nav class="choix-camp" aria-label="Choisir un camp">
@@ -183,7 +187,7 @@ const parCamp = (c: Camp) => s.domaines.filter((d) => d.camp === c);
                     <summary>
                       <h2>{g.titre}</h2>
                       <span>
-                        {g.camp && camps[g.camp].court}, {pluriel(g.liste.length, 'argument')}
+                        {v.bref ? <><span>{g.camp && camps[g.camp].court}</span> <span data-brut>({g.liste.length})</span></> : <>{g.camp && camps[g.camp].court}, {pluriel(g.liste.length, 'argument')}</>}
                       </span>
                     </summary>
                     {lignes}

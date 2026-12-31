@@ -1,4 +1,5 @@
 ---
+import { version } from '../lib/langues';
 import Base from '../layouts/Base.astro';
 import Diptyque from '../components/Diptyque.astro';
 import BarreVerdicts from '../components/BarreVerdicts.astro';
@@ -20,6 +21,8 @@ const religions = s.traditions
   .filter((x) => x.total > 0)
   .map((x) => ({ ...x, nom: traditions[x.code] ?? x.code }))
   .sort((a, b) => (a.code === 'general' ? 1 : b.code === 'general' ? -1 : a.nom.localeCompare(b.nom, 'fr')));
+// La cible est un texte précis, sans version simple.
+const enBref = version(Astro.locals).bref;
 ---
 
 <Base titre="Les chiffres" description="Les verdicts par sujet, l'accord entre les juges, et pourquoi ces nombres ne sont pas un score." actif="/statistiques">
@@ -43,7 +46,7 @@ const religions = s.traditions
             <div>
               <h3>{e.titre}</h3>
               <ul class="liste-nue">
-                {e.liste.map((a) => <li><a href={`/arguments/${a!.id}`}>{typo(a!.titre)}</a><span>{typo(`Vise : ${a!.cible}`)}</span></li>)}
+                {e.liste.map((a) => <li><a href={`/arguments/${a!.id}`}>{typo(a!.titre)}</a>{!enBref && <span>{typo(`Vise : ${a!.cible}`)}</span>}</li>)}
               </ul>
             </div>
           ))

@@ -1,0 +1,190 @@
+---
+/* La barre de lecture : version complète ou simple, et langue. De simples liens : elle marche sans JavaScript. */
+import { lecture as t } from '../lib/textes/fr.pages';
+import { LANGUES, SANS_VERSION, prefixeDe, version } from '../lib/langues';
+
+const v = version(Astro.locals);
+// Une page introuvable ou privée n'a pas de version : on mène à l'accueil de la version choisie.
+const page = SANS_VERSION.test(v.chemin) || /^\/(404|500)/.test(Astro.url.pathname) ? '/' : v.chemin;
+const vers = (code: string, simple: boolean) => `${prefixeDe(code, simple)}${page}`.replace(/(.)\/$/, '$1') || '/';
+---
+
+<div class="lecture">
+  <div class="lecture-dedans">
+    <nav class="versions" aria-label={t.versions}>
+      <a href={vers(v.langue.code, false)} hreflang={v.langue.html} aria-current={v.simple ? undefined : 'true'} data-version-lien>{t.complete}</a>
+      <a href={vers(v.langue.code, true)} hreflang={v.langue.html} aria-current={v.simple ? 'true' : undefined} data-version-lien>{t.simple}</a>
+    </nav>
+    <a class="suggestion" data-suggestion hidden href="/" hreflang="fr"></a>
+    <details class="langues" data-panneau>
+      <summary>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M3 12H21M12 3C8.5 6.5 8.5 17.5 12 21M12 3C15.5 6.5 15.5 17.5 12 21"></path></svg>
+        <span class="pour-lecteur">{t.langue}</span>
+        <span lang={v.langue.html} data-brut>{v.langue.nom}</span>
+      </summary>
+      <div class="panneau">
+        <nav aria-label={t.choisir}>
+          <ul class="liste-nue" data-brut>
+            {
+              LANGUES.map((l) => (
+                <li>
+                  <a href={vers(l.code, v.simple)} lang={l.html} dir={l.dir} hreflang={l.html} aria-current={l.code === v.langue.code ? 'true' : undefined} data-version-lien>
+                    {l.nom}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
+      </div>
+    </details>
+  </div>
+</div>
+{
+  v.bref && (
+    <p class="avis-version">
+      {v.langue.code === 'fr' ? t.avisSimple : v.langue.code === 'syc' ? t.avisSyriaque : t.avisLangue}
+    </p>
+  )
+}
+
+<style>
+  .lecture {
+    container: lecture / inline-size;
+    position: relative;
+    z-index: 4;
+    border-block-end: 1px solid var(--trait);
+    background: var(--fond-creux);
+    font-family: var(--sans);
+    font-size: var(--t-ui);
+    font-weight: 500;
+  }
+  .lecture-dedans {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--e2) var(--e4);
+    max-width: calc(var(--page) + 2 * var(--marge));
+    margin-inline: auto;
+    padding: var(--e2) var(--marge);
+  }
+  .versions {
+    display: flex;
+    border: 1.5px solid var(--trait-fort);
+    border-radius: var(--rayon);
+    overflow: clip;
+  }
+  .versions a {
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding-inline: var(--e4);
+    color: var(--encre);
+    text-decoration: none;
+  }
+  .versions a:hover {
+    background: var(--surface);
+  }
+  .versions a[aria-current] {
+    background: var(--action);
+    color: var(--sur-action);
+    font-weight: 650;
+  }
+  .versions a:focus-visible {
+    outline-offset: -5px;
+    outline-color: currentColor;
+  }
+  .suggestion {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    margin-inline-start: auto;
+  }
+  .suggestion[hidden] {
+    display: none;
+  }
+  .langues {
+    position: static;
+  }
+  .langues > summary {
+    display: flex;
+    align-items: center;
+    gap: var(--e2);
+    min-height: 2.75rem;
+    padding-inline: var(--e3);
+    border: 1.5px solid var(--trait-fort);
+    border-radius: var(--rayon);
+    list-style: none;
+    cursor: pointer;
+    user-select: none;
+  }
+  .langues > summary::-webkit-details-marker {
+    display: none;
+  }
+  .langues > summary:hover,
+  .langues[open] > summary {
+    background: var(--surface);
+  }
+  .langues svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+  }
+  .langues ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(9rem, 1fr));
+    gap: 0 var(--e4);
+  }
+  .langues li a {
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding-inline: var(--e2);
+    color: var(--encre);
+    text-decoration: none;
+    border-radius: var(--rayon);
+  }
+  .langues li a:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+  }
+  .langues li a[aria-current] {
+    font-weight: 700;
+    box-shadow: inset 3px 0 0 var(--marque);
+  }
+  .langues li a[dir='rtl'][aria-current] {
+    box-shadow: inset -3px 0 0 var(--marque);
+  }
+  .avis-version {
+    width: 100%;
+    max-width: calc(var(--page) + 2 * var(--marge));
+    margin-inline: auto;
+    padding: var(--e2) var(--marge);
+    color: var(--encre-douce);
+    font-family: var(--sans);
+    font-size: var(--t-petit);
+  }
+  @container lecture (max-width: 27rem) {
+    .versions a,
+    .langues > summary {
+      padding-inline: var(--e2);
+      font-size: var(--t-petit);
+    }
+  }
+  @container lecture (max-width: 40rem) {
+    .panneau {
+      inset-inline: 0;
+      min-width: 0;
+      padding-inline: var(--marge);
+      border-inline: 0;
+      border-radius: 0;
+    }
+  }
+  @media print {
+    .lecture {
+      display: none;
+    }
+  }
+</style>

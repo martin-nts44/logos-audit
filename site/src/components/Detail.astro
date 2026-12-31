@@ -1,0 +1,37 @@
+---
+/* Ce qui est long et précis : textes complets, avis des juges, sources.
+   Français complet : montré tel quel. Autre langue : replié, et annoncé comme écrit en français.
+   Version simple : un lien vers la version complète. */
+import { enBref as t } from '../lib/textes/fr.pages';
+import { prefixeDe, version } from '../lib/langues';
+
+const v = version(Astro.locals);
+---
+
+{
+  !v.bref ? (
+    <slot />
+  ) : v.simple ? (
+    <p class="vers-complet">
+      <a class="bouton bouton--second" href={`${prefixeDe(v.langue.code, false)}${v.chemin}`} hreflang={v.langue.html} data-version-lien>
+        {t.complet}
+      </a>
+    </p>
+  ) : (
+    <details class="depli detail-francais">
+      <summary>
+        <span>{t.detail}</span>
+      </summary>
+      <div class="depli-corps" lang="fr" dir="ltr" data-brut>
+        <slot />
+      </div>
+    </details>
+  )
+}
+
+<style>
+  .vers-complet,
+  .detail-francais {
+    margin-block-start: var(--e7);
+  }
+</style>

@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Blocs from '../components/Blocs.astro';
 import Paire from '../components/Paire.astro';
 import { PAIRES, SALLES } from '../lib/oeuvres';
+import { AU_FIL } from '../lib/au-fil';
 import tailles from '../lib/oeuvres-tailles.json';
 import { accueil, images as t, typo } from '../lib/textes/fr.pages';
 ---
@@ -43,6 +44,27 @@ import { accueil, images as t, typo } from '../lib/textes/fr.pages';
     <section class="section paires" aria-labelledby="salle-verbes">
       <h2 id="salle-verbes">{t.verbes}</h2>
       {accueil.verbes.liste.map((v) => <Paire {...v} />)}
+    </section>
+
+    <section class="section" aria-labelledby="au-fil">
+      <h2 id="au-fil">{t.auFil.titre}</h2>
+      <p class="chapeau">{t.auFil.texte}</p>
+      <ul class="liste-nue mur">
+        {
+          AU_FIL.map((o) => (
+            <li>
+              <a href={`/oeuvres/${o.nom}-entier.webp`} aria-label={`Voir en grand : ${o.titre}`}>
+                <img src={`/oeuvres/${o.nom}-m640.webp`} alt={typo(o.alt)} width={o.taille[0]} height={o.taille[1]} loading="lazy" decoding="async" />
+              </a>
+              <p>
+                <cite>{typo(o.titre)}</cite>
+                <span data-brut>{o.auteur}</span>
+                <a href={o.source} rel="noopener noreferrer external">{t.source}</a>
+              </p>
+            </li>
+          ))
+        }
+      </ul>
     </section>
     <div class="section"><Blocs sections={t.sections.slice(1)} /></div>
   </div>
@@ -90,6 +112,34 @@ import { accueil, images as t, typo } from '../lib/textes/fr.pages';
     color: var(--encre-douce);
   }
   figcaption cite {
+    display: block;
+    font-weight: 600;
+    color: var(--encre);
+  }
+  .mur {
+    columns: 4 14rem;
+    column-gap: var(--e5);
+    margin-block-start: var(--e6);
+  }
+  .mur li {
+    break-inside: avoid;
+    margin-block-end: var(--e6);
+  }
+  .mur li > a {
+    display: block;
+  }
+  .mur img {
+    width: 100%;
+    height: auto;
+  }
+  .mur p {
+    margin-block-start: var(--e2);
+    font-family: var(--sans);
+    font-size: var(--t-petit);
+    line-height: 1.4;
+    color: var(--encre-douce);
+  }
+  .mur cite {
     display: block;
     font-weight: 600;
     color: var(--encre);

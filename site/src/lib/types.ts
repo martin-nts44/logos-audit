@@ -93,7 +93,8 @@ export interface Statistiques {
   sources: { total: number; verifiees: number; aVerifier: number };
   corpus: { textes: number; passages: number; affirmations: number; videos: number; argumentsEntendus: number; debat: number; questions: number };
 }
-export interface Changement { date: string; texte: string; id?: string }
+/** quoi et titre : les deux parties de texte, quand le changement touche un argument. avant, apres : ses verdicts. */
+export interface Changement { date: string; texte: string; id?: string; quoi?: string; titre?: string; avant?: Verdict; apres?: Verdict }
 export interface Filtres { camp?: Camp; verdict?: Verdict; tradition?: string; nature?: string; domaine?: string; avancement?: Avancement; tri?: 'pertinence' | 'numero' | 'titre' }
 
 /** Test de neutralité des juges (data/miroir/resultats.json). */

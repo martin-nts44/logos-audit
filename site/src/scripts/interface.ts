@@ -1,4 +1,6 @@
 // Réglages d'affichage et menus. Sans ce fichier, tout le site reste lisible.
+import { message } from './page';
+
 const racine = document.documentElement;
 
 for (const groupe of document.querySelectorAll<HTMLElement>('[data-reglage]')) {
@@ -68,8 +70,24 @@ document.addEventListener('click', async (e) => {
     : location.href.split('#')[0];
   try {
     await navigator.clipboard.writeText(texte);
-    dire(source?.id === 'citation' ? 'Citation copiée.' : 'Adresse copiée.');
+    dire(source?.id === 'citation' ? message('citation') : message('adresse'));
   } catch {
-    dire('La copie a échoué. Sélectionnez le texte et copiez-le à la main.');
+    dire(message('copie'));
   }
 });
+
+// Le navigateur dit quelle langue la personne lit. Si le site l'a, un lien vers elle apparaît à côté du choix des langues.
+const suggestion = document.querySelector<HTMLAnchorElement>('[data-suggestion]');
+if (suggestion && racine.lang === 'fr') {
+  const liens = [...document.querySelectorAll<HTMLAnchorElement>('.langues [data-version-lien]')];
+  const voulue = navigator.languages.map((l) => l.toLowerCase().split('-')[0]);
+  // Une personne qui lit aussi le français n'a pas besoin de cette aide.
+  const lien = voulue.includes('fr') ? undefined : voulue.map((l) => liens.find((a) => a.hreflang.split('-')[0] === l)).find(Boolean);
+  if (lien) {
+    suggestion.href = lien.href;
+    suggestion.lang = lien.lang;
+    suggestion.hreflang = lien.hreflang;
+    suggestion.textContent = lien.textContent!.trim();
+    suggestion.hidden = false;
+  }
+}

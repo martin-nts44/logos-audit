@@ -1,0 +1,77 @@
+---
+/* Le texte simple d'une fiche : version simple, et début de page dans une autre langue que le français.
+   Toujours écrit en français ici. Le middleware met le texte de la langue demandée. */
+import { enBref as t } from '../lib/textes/fr.pages';
+import { bref } from '../lib/dictionnaires';
+import { version } from '../lib/langues';
+import type { Tableau as Oeuvre } from '../lib/au-fil';
+import Tableau from './Tableau.astro';
+
+interface Props {
+  id: string;
+  genre: 'argument' | 'origine' | 'debat' | 'question' | 'texte';
+  /** Textes complets, montrés si le texte simple manque ou n'est plus à jour. */
+  secours: { a: string; r?: string; q?: string };
+  /** Niveau des titres. */
+  niveau?: 'h2' | 'h3';
+  tableaux?: Oeuvre[];
+}
+const { id, genre, secours, niveau: Titre = 'h2', tableaux = [] } = Astro.props;
+const court = await bref(id);
+const x = court ?? secours;
+const v = version(Astro.locals);
+const titres = t.titres[genre];
+const lignes = (['a', 'r', 'q'] as const).flatMap((c) => (x[c] && titres[c] ? [{ titre: titres[c], texte: x[c] }] : []));
+---
+
+<div class="en-bref" data-brut={!court && !v.simple ? '' : undefined}>
+  {
+    // Le premier texte avec le premier tableau, les autres textes avec le second.
+    [lignes.slice(0, 1), lignes.slice(1)].map((groupe, i) =>
+      groupe.length > 0 || tableaux[i] ? (
+        <div class="rang">
+          <div class="textes">
+            {groupe.map((l) => (
+              <section>
+                <Titre>{l.titre}</Titre>
+                <p>{l.texte}</p>
+              </section>
+            ))}
+          </div>
+          <Tableau t={tableaux[i]} cote />
+        </div>
+      ) : null,
+    )
+  }
+</div>
+
+<style>
+  .en-bref {
+    display: grid;
+    gap: var(--e8);
+    margin-block: var(--e6);
+  }
+  .rang {
+    display: grid;
+    grid-template-columns: minmax(0, var(--lecture)) minmax(0, 1fr);
+    gap: var(--e6) var(--e8);
+    align-items: center;
+  }
+  .textes {
+    display: grid;
+    gap: var(--e6);
+  }
+  .en-bref :is(h2, h3) {
+    margin-block-end: var(--e2);
+    font-size: var(--t-h3);
+  }
+  .textes p {
+    font-size: var(--t-chapeau);
+    line-height: 1.55;
+  }
+  @media (max-width: 64rem) {
+    .rang {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

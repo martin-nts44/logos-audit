@@ -127,6 +127,47 @@ export const commun = soigner({
   ],
 } as const);
 
+/** Barre de lecture : version complète ou simple, et langue. */
+export const lecture = soigner({
+  versions: 'Choisir la version',
+  complete: 'Version complète',
+  simple: 'Version simple',
+  langue: 'Langue :',
+  choisir: 'Choisir la langue',
+  avisSimple: 'Version simple : des mots plus faciles, le même sens. Pour les détails et les sources, choisissez la version complète.',
+  avisLangue: "Une IA a traduit cette page depuis le français. Personne qui parle cette langue ne l'a encore relue.",
+  avisSyriaque: "Essai de traduction en araméen classique (syriaque), fait par une IA. Il contient sûrement des erreurs. Personne qui connaît cette langue ne l'a encore relu.",
+});
+
+/** Textes simples d'une fiche (composants EnBref et Detail). */
+export const enBref = soigner({
+  titres: {
+    argument: { a: "L'argument", r: 'La meilleure réponse', q: 'La réplique' },
+    origine: { a: 'Ce que nous avons trouvé', r: "Ce qui n'est pas sûr", q: '' },
+    debat: { a: 'La thèse', r: "L'attaque", q: 'La défense' },
+    question: { a: 'La question', r: 'La réponse', q: '' },
+    texte: { a: 'Ce que cela change', r: '', q: '' },
+  } as Record<string, { a: string; r: string; q: string }>,
+  complet: 'Voir la version complète, avec les sources',
+  detail: 'Texte complet, avis des juges et sources, en français',
+});
+
+/** Phrases écrites par les scripts du navigateur. Elles sont dans la page, pour être traduites comme le reste. */
+export const messages = soigner({
+  adresse: 'Adresse copiée.',
+  citation: 'Citation copiée.',
+  copie: 'La copie a échoué. Sélectionnez le texte et copiez-le à la main.',
+  refus: 'Votre navigateur refuse de garder les favoris.',
+  retire: 'Retiré de vos favoris.',
+  ajoute: 'Ajouté. Vos favoris restent dans ce navigateur.',
+  charge: 'La liste ne se charge pas. Vérifiez votre connexion, puis rechargez la page.',
+  annuler: 'Annuler',
+  revenus: 'Vos favoris sont revenus.',
+  vides: 'Favoris retirés.',
+  lien: 'Lien copié. Il montre votre liste à qui le reçoit.',
+  echec: 'La copie a échoué.',
+});
+
 export const accueil = soigner({
   titre: 'logos-audit : croire, douter, vérifier',
   description:
@@ -685,11 +726,15 @@ export const contact = soigner({
 
 export const images = soigner({
   titre: 'La galerie',
-  description: 'La galerie du site : une fresque de Michel-Ange et douze paires de peintures, du monde catholique et du monde musulman sunnite.',
+  description: 'La galerie du site : une fresque de Michel-Ange, douze paires de peintures, et les tableaux qui accompagnent chaque argument.',
   chapeau: "Des peintures accompagnent chaque grande page. Toujours par deux : une œuvre du monde catholique, une œuvre du monde musulman sunnite, avec un écart entre elles.",
   voirPage: 'Voir la page',
   source: 'Source',
   verbes: 'Croire, douter, vérifier',
+  auFil: {
+    titre: 'Au fil de la lecture',
+    texte: "Chaque argument a ses tableaux, choisis selon son sujet et la religion dont il parle. Ils posent une question. Ils ne disent jamais qui a raison.",
+  },
   sections: [
     {
       titre: 'La grande image',
@@ -708,13 +753,13 @@ export const images = soigner({
     {
       titre: 'Ma religion interdit de représenter Dieu ou les prophètes',
       blocs: [
-        "Nous le savons, et nous ne voulons blesser personne. Dieu et Jésus n'apparaissent ici que dans des œuvres catholiques, montrées comme des œuvres d'art. Muhammad n'est représenté nulle part. Les œuvres du monde musulman montrent des savants, des lecteurs, des musiciennes, une ville, une forêt et une machine, jamais un prophète.",
+        "Nous le savons, et nous ne voulons blesser personne. Dieu, Jésus et les prophètes de la Bible n'apparaissent ici que dans des œuvres du monde chrétien, montrées comme des œuvres d'art. Elles ne sont jamais placées sur une page qui parle seulement de l'islam. Muhammad n'est représenté nulle part. Les œuvres du monde musulman montrent des savants, des lecteurs, des musiciennes, des animaux et des villes, jamais un prophète. Les dieux hindous et le Bouddha sont montrés comme leurs propres fidèles les peignent.",
       ],
     },
     {
-      titre: "Pourquoi seulement le catholicisme et l'islam sunnite ?",
+      titre: 'Pourquoi ces religions ?',
       blocs: [
-        "C'est un choix du responsable du projet, pas un classement. Quelques peintres ne se laissent pas ranger si vite : Vermeer s'est sans doute converti au catholicisme pour se marier, et l'empereur Akbar aimait faire débattre toutes les religions. Le judaïsme, les autres chrétiens, les chiites, les religions d'Asie et les athées ont la même place dans la discussion. Une œuvre à proposer ? [Dites-le-nous](/contact).",
+        "En tête des grandes pages, les œuvres vont par deux : une du monde catholique, une du monde musulman sunnite. C'est un choix du responsable du projet, pas un classement. Dans chaque argument, les tableaux suivent le sujet : œuvres juives, chrétiennes, musulmanes, hindoues, bouddhistes, et peintures de philosophes ou de savants. Quelques peintres ne se laissent pas ranger si vite : Vermeer s'est sans doute converti au catholicisme pour se marier, et l'empereur Akbar aimait faire débattre toutes les religions. Toutes les religions et les athées ont la même place dans la discussion. Une œuvre à proposer ? [Dites-le-nous](/contact).",
       ],
     },
     {

@@ -1,5 +1,7 @@
 // Recherche instantanée : la même page est demandée au serveur, seule la liste est remplacée.
 // Une seule règle de tri et de filtre, avec ou sans script, et l'adresse se partage telle quelle.
+import { prefixe } from './page';
+
 const formulaire = document.querySelector<HTMLFormElement>('[data-recherche]')!;
 const resultats = document.getElementById('resultats')!;
 const effacer = document.querySelector<HTMLElement>('[data-effacer]')!;
@@ -10,7 +12,7 @@ function adresse(): string {
   const p = new URLSearchParams();
   for (const [nom, valeur] of new FormData(formulaire)) if (String(valeur).trim()) p.set(nom, String(valeur).trim());
   const s = p.toString();
-  return s ? `/arguments?${s}` : '/arguments';
+  return `${prefixe}/arguments${s ? `?${s}` : ''}`;
 }
 
 async function charger(url: string, ecrire = true) {
@@ -54,6 +56,6 @@ formulaire.addEventListener('submit', (e) => {
 effacer.addEventListener('click', (e) => {
   e.preventDefault();
   for (const c of formulaire.querySelectorAll<HTMLInputElement | HTMLSelectElement>('input, select')) c.value = '';
-  charger('/arguments');
+  charger(`${prefixe}/arguments`);
   formulaire.querySelector<HTMLInputElement>('#q')!.focus();
 });

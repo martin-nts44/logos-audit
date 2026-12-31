@@ -14,6 +14,7 @@ import { resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { EXPRESSIONS_ORDINAIRES, Filtre, controler, sansCitation, sourcesBloquees, textesBloques } from './outils/publiable.mjs';
 import { indexer, normaliser, ressemblances } from '../src/lib/recherche.ts';
+import { VERSIONS, contenuAJour, lire as lireLangue, originaux } from './outils/langues.mjs';
 
 const site = fileURLToPath(new URL('../', import.meta.url));
 const racine = resolve(process.env.LOGOS_RACINE ?? resolve(site, '..'));
@@ -270,7 +271,7 @@ async function importer() {
   const NOM = { refute: 'réfuté', affaibli: 'affaibli', ouvert: 'ouvert', tient: 'tient', litige: 'juges en désaccord' };
   const jour = f => git('log', '-1', '--format=%cs', '--', f) || importe.slice(0, 10);
   // À date égale, un verdict changé passe avant une tentative sans effet.
-  const parVerdict = [...jugees].sort((a, b) => Number(b.tentatives[0].change) - Number(a.tentatives[0].change)).map(a => { const t = a.tentatives[0]; return { date: jour(`data/revisions/${t.lot}_codex.json`), id: a.id, texte: t.change ? `Verdict changé, de « ${NOM[t.avant]} » à « ${NOM[t.apres]} » : ${a.titre}` : `Nouvelle tentative, verdict inchangé (« ${NOM[t.apres]} ») : ${a.titre}` }; });
+  const parVerdict = [...jugees].sort((a, b) => Number(b.tentatives[0].change) - Number(a.tentatives[0].change)).map(a => { const t = a.tentatives[0]; return { date: jour(`data/revisions/${t.lot}_codex.json`), id: a.id, titre: a.titre, avant: t.avant, apres: t.apres, quoi: t.change ? `Verdict changé, de « ${NOM[t.avant]} » à « ${NOM[t.apres]} »` : `Nouvelle tentative, verdict inchangé (« ${NOM[t.apres]} »)` }; }).map(c => ({ ...c, texte: `${c.quoi} : ${c.titre}` }));
   const parGit = git('log', '-25', '--no-merges', '--format=%cs%x09%s', '--', 'data', '_agents/scripts/dossier').split('\n').filter(l => l && !/\bT-14\b|^\S+\tFusion/.test(l)).map(l => {
     const [date, sujet] = l.split('\t');
     const texte = sujet.replace(/\bT-\d\d(, T-\d\d)*( : )?/g, '').replace(/\s*\(S-\d+ à S-\d+\)/g, '').replace(/\s+/g, ' ').replace(/^[\s:;,]+/, '').trim();
@@ -289,7 +290,15 @@ async function importer() {
 
   donnees.miroir = lireSi('data/miroir/resultats.json', null);
   donnees.meta = { importe, empreinte: createHash('sha256').update(JSON.stringify(libres)).digest('hex').slice(0, 16), commit: git('rev-parse', '--short', 'HEAD') || null, retraits: filtre.retires.map(({ ou, id }) => ({ ou, id })), avertissements };
-  mkdirSync(sortie, { recursive: true });
+  // Version simple et langues : seules les fiches à jour passent. Le détail de ce qui manque : npm run langues.
+  const sourcesLangues = originaux(donnees), langues = {};
+  for (const code of VERSIONS) {
+    const { bon, perimes, absents } = contenuAJour(code, sourcesLangues);
+    langues[code] = { interface: lireLangue(code, 'interface'), contenu: bon };
+    if (perimes.length || absents.length) avertissements.push(`Version « ${code} » : ${perimes.length} fiche(s) à revoir, ${absents.length} à écrire. Le site montre le français à leur place.`);
+  }
+  mkdirSync(resolve(sortie, 'langues'), { recursive: true });
+  for (const [code, v] of Object.entries(langues)) writeFileSync(resolve(sortie, 'langues', `${code}.json`), JSON.stringify(v));
   for (const [nom, v] of Object.entries(donnees)) {
     const f = resolve(sortie, `${nom}.json`);
     writeFileSync(f + '.neuf', JSON.stringify(v));

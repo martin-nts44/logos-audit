@@ -1,6 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Tableau from '../../components/Tableau.astro';
+import { religionsDuGroupe, tableauxPour } from '../../lib/au-fil';
 import Diptyque from '../../components/Diptyque.astro';
+import { version } from '../../lib/langues';
 import Riche from '../../components/Riche.astro';
 import { nombre, textesAnciens as t, typo } from '../../lib/textes/fr.pages';
 import { passages, textes } from '../../lib/contenu';
@@ -10,6 +13,9 @@ const tous = passages();
 const groupes = Object.entries(t.groupes)
   .map(([k, nom]) => ({ k, nom, liste: tous.filter((p) => p.groupe === k) }))
   .filter((g) => g.liste.length);
+const v = version(Astro.locals);
+/** Les traductions des passages et les fiches des livres n'existent qu'en français. */
+const etranger = v.langue.code !== 'fr';
 const court = (x: string, n: number) => (x.length > n ? `${x.slice(0, n).replace(/\s\S*$/, '')} …` : x);
 /** Les premiers mots, sans numéro de verset ni crochets. */
 const debut = (x: string) => court(x.replace(/\([\d,.: -]+\)|[[\]]/g, '').trim(), 42);
@@ -39,9 +45,10 @@ const debut = (x: string) => court(x.replace(/\([\d,.: -]+\)|[[\]]/g, '').trim()
     </nav>
 
     {
-      groupes.map((g) => (
+      groupes.map((g, i) => (
         <section class="section" id={g.k}>
           <h2>{g.nom}</h2>
+          <Tableau t={tableauxPour(g.k, religionsDuGroupe(g.k), 1)[0]} inverse={i % 2 === 1} />
           <ul class="passages liste-nue">
             {g.liste.map((p) => {
               const l = p.texte ? langueDe(p.texte, p.langue) : undefined;
@@ -50,11 +57,11 @@ const debut = (x: string) => court(x.replace(/\([\d,.: -]+\)|[[\]]/g, '').trim()
                   <h3>
                     <a href={`/textes/${p.id}`}>{typo(p.reference)}</a>
                   </h3>
-                  <p class="lisible">{typo(court(p.lisible, 150))}</p>
+                  {!etranger && <p class="lisible">{typo(court(p.lisible, 150))}</p>}
                   {p.texte &&
                     l &&
                     (melange(debut(p.texte)) ? (
-                      <p class="debut">
+                      <p class="debut" data-brut>
                         <Riche texte={debut(p.texte)} />
                       </p>
                     ) : (
@@ -71,7 +78,7 @@ const debut = (x: string) => court(x.replace(/\([\d,.: -]+\)|[[\]]/g, '').trim()
       ))
     }
 
-    <section class="section" id="livres">
+    {!v.bref && <section class="section" id="livres">
       <h2>{t.corpus}</h2>
       <p class="prose livres-intro">{t.corpusTexte}</p>
       {
@@ -118,7 +125,7 @@ const debut = (x: string) => court(x.replace(/\([\d,.: -]+\)|[[\]]/g, '').trim()
           </details>
         ))
       }
-    </section>
+    </section>}
   </div>
 </Base>
 

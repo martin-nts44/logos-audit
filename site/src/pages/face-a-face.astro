@@ -3,6 +3,8 @@ import Base from '../layouts/Base.astro';
 import Verdict from '../components/Verdict.astro';
 import Riche from '../components/Riche.astro';
 import { camps, faceAFace as t, fiche, typo, verdicts } from '../lib/textes/fr.pages';
+import { bref } from '../lib/dictionnaires';
+import { version } from '../lib/langues';
 import { listerArguments, statistiques, trouverArgument } from '../lib/contenu';
 
 const lire = (n: string) => trouverArgument(Astro.url.searchParams.get(n) ?? '');
@@ -21,17 +23,26 @@ const paires = [
 ]
   .map(([x, y]) => [trouverArgument(x), trouverArgument(y)] as const)
   .flatMap(([x, y]) => (x && y ? [[y, x] as const] : []));
-const rubriques = [
+const enBref = version(Astro.locals).bref;
+const courts = new Map(enBref && deux ? await Promise.all(deux.map(async (x) => [x.id, await bref(x.id)] as const)) : []);
+const completes = [
   { titre: fiche.vise, lire: (x: NonNullable<typeof a>) => x.cible },
   { titre: fiche.argument, lire: (x: NonNullable<typeof a>) => x.courante.argument },
   { titre: fiche.reponse, lire: (x: NonNullable<typeof a>) => x.courante.reponse },
   { titre: fiche.replique, lire: (x: NonNullable<typeof a>) => x.courante.replique },
   { titre: fiche.changerait, lire: (x: NonNullable<typeof a>) => x.changerait },
 ];
+const rubriques = enBref
+  ? [
+      { titre: fiche.argument, lire: (x: NonNullable<typeof a>) => courts.get(x.id)?.a ?? x.courante.argument },
+      { titre: fiche.reponse, lire: (x: NonNullable<typeof a>) => courts.get(x.id)?.r ?? x.courante.reponse },
+      { titre: fiche.replique, lire: (x: NonNullable<typeof a>) => courts.get(x.id)?.q ?? x.courante.replique },
+    ]
+  : completes;
 const titre = deux ? `${typo(deux[0].titre)} et ${typo(deux[1].titre)}` : t.titre;
 ---
 
-<Base titre={deux ? `Face à face : ${deux[0].id} et ${deux[1].id}` : t.titre} description={deux ? titre : t.description} actif="/face-a-face">
+<Base titre={deux && !enBref ? `Face à face : ${deux[0].id} et ${deux[1].id}` : t.titre} description={deux && !enBref ? titre : t.description} actif="/face-a-face">
   <div class="page">
     <header class="page-tete">
       <h1>{t.titre}</h1>
@@ -46,7 +57,7 @@ const titre = deux ? `${typo(deux[0].titre)} et ${typo(deux[1].titre)}` : t.titr
             <select id={nom} name={nom} required>
               <option value="">{t.choisir}</option>
               {domaines.map((d) => (
-                <optgroup label={`${camps[d.camp].court} : ${typo(d.titre)}`}>
+                <optgroup label={enBref ? typo(d.titre) : `${camps[d.camp].court} : ${typo(d.titre)}`}>
                   {d.liste.map((x) => (
                     <option value={x.id} selected={choisi?.id === x.id}>
                       {typo(x.titre)}
@@ -80,7 +91,7 @@ const titre = deux ? `${typo(deux[0].titre)} et ${typo(deux[1].titre)}` : t.titr
               <div class="rang">
                 {deux.map((x) => (
                   <div>
-                    <p class="qui petit"><b>{camps[x.camp].phrase} :</b> {typo(x.titre)}</p>
+                    <p class="qui petit"><b>{camps[x.camp].phrase} :</b> <span>{typo(x.titre)}</span></p>
                     <p><Riche texte={r.lire(x)} sauf={x.id} /></p>
                   </div>
                 ))}
