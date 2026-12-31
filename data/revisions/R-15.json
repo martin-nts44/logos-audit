@@ -1,0 +1,300 @@
+[
+ {
+  "id": "O-093",
+  "resume": "L'argument reçoit sa version la plus forte, celle de Spinoza, sans changer de conclusion. L'attaque montre que « immuable » est mis d'avance dans le mot « loi », ou que l'on suppose un Dieu qui ne choisit pas.",
+  "argument": "Pour Spinoza, les lois de la nature sont les décrets mêmes de Dieu, qui découlent de sa nature parfaite. Si Dieu agissait contre elles, il agirait contre sa propre nature, ce qui est absurde. Dire que le miracle est « au-dessus » de la nature ne change rien : il se produirait dans la nature et en romprait l'ordre. Voltaire le dit plus simplement : une loi ne peut pas être à la fois immuable et violée. Un miracle est donc impossible, et il n'y a même pas à examiner les témoignages.",
+  "neuf": "Spinoza et Voltaire lus dans le texte. Spinoza part de Dieu lui-même et répond d'avance à « au-dessus de la nature » ; Voltaire prête la formule sur la contradiction à « plusieurs physiciens » et doit y ajouter une thèse sur la sagesse de Dieu.",
+  "reponse": "Cet argument gagne par ses définitions. On met « immuable » dans le mot « loi », puis on constate qu'une loi immuable ne peut pas être violée. Mais la question revient aussitôt : celui qui a fait la loi ne peut-il pas la suspendre ? Pour répondre non, Spinoza ajoute que les lois découlent nécessairement de la nature de Dieu. C'est une idée sur Dieu, pas un fait sur le mot « miracle ». Un croyant qui pense que Dieu a choisi librement l'ordre du monde ne l'accepte pas. Pour lui, Dieu a pu vouloir, dès l'origine, un ordre avec des exceptions : rien n'est alors contredit. La cible est « la possibilité même des miracles, si Dieu existe » ; l'argument ne l'atteint que pour le Dieu de Spinoza. Il faut donc bien examiner les témoignages.",
+  "replique": "L'exemple de la main qui rattrape la pomme suppose un Dieu extérieur au monde, qui y intervient comme un agent de plus. Il répond à Voltaire tel qu'il est résumé ici, pas à Spinoza. Pour Spinoza, les lois sont la volonté même de Dieu : il n'y a pas de dehors d'où intervenir. Il répond aussi d'avance à ceux qui distinguent « contre la nature » et « au-dessus de la nature » : dans les deux cas, l'ordre voulu par Dieu serait interrompu. L'argument ne suppose donc pas que Dieu n'existe pas. Il part au contraire de sa perfection : pourquoi un être parfait voudrait-il de toute éternité un ordre, puis autre chose que cet ordre ?",
+  "attaque": "La contradiction est mise dans la définition : on ajoute « immuable » à « loi », puis on constate qu'une loi immuable ne peut pas être violée. Cela ne prouve pas que les lois de la nature sont immuables face à Dieu, qui est pourtant la cible. (type : logique, force : decisive)",
+  "defense": "Selon Spinoza, les lois de la nature ne sont pas des habitudes que Dieu pourrait suspendre : elles sont ses propres décrets, qui découlent de sa nature parfaite. Un Dieu qui agirait contre elles agirait contre lui-même, ce qui est absurde. Et un miracle « au-dessus » de la nature revient au même, car il se produit dans la nature et en interrompt l'ordre fixé par Dieu. Même si Dieu existe, le miracle au sens strict est donc impossible.",
+  "limite": "Le point de départ n'est pas démontré ici : si Dieu choisit librement les lois, il peut avoir voulu dès l'origine un ordre avec des exceptions, et la contradiction disparaît. L'impossibilité ne vaut donc que pour le Dieu de Spinoza. Hume n'aide pas à la démontrer : son raisonnement principal porte sur la force des preuves tirées de l'expérience.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Voltaire prête l'argument à « plusieurs physiciens » et fait suivre aussitôt l'objection d'une loi suspendue par son auteur ; la réponse donnée porte alors sur la sagesse de Dieu, plus sur la définition.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Voltaire prête l'argument à « plusieurs physiciens », fait suivre l'objection d'une loi suspendue par son auteur, et la réponse (« ils ») porte sur la sagesse de Dieu. La section se poursuit sur un ton ironique : les « philosophes chrétiens » disent croire par la foi, non par la raison.",
+    "url": "https://fr.wikisource.org/wiki/Dictionnaire_philosophique/Garnier_(1878)/Miracles"
+   },
+   {
+    "fait": "Chez Spinoza, l'absurdité du miracle dépend de la thèse que les lois universelles de la nature sont des décrets de Dieu qui suivent de la nécessité de sa nature.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Chez Spinoza, l'absurdité du miracle découle de la thèse que les lois universelles de la nature sont de purs décrets de Dieu qui suivent de la nécessité et de la perfection de sa nature.",
+    "url": "https://la.wikisource.org/wiki/Tractatus_theologico-politicus/Caput_VI"
+   },
+   {
+    "fait": "Spinoza affirme que celui qui dirait que Dieu agit contre les lois de la nature devrait dire aussi que Dieu agit contre sa propre nature.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Spinoza affirme que celui qui poserait que Dieu agit contre les lois de la nature serait forcé de poser aussi que Dieu agit contre sa propre nature, ce qui est le comble de l'absurde.",
+    "url": "https://la.wikisource.org/wiki/Tractatus_theologico-politicus/Caput_VI"
+   },
+   {
+    "fait": "Spinoza rejette la distinction entre une œuvre contre la nature et une œuvre au-dessus de la nature, et juge le miracle absurde dans les deux cas.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Spinoza ne reconnaît aucune différence entre une œuvre contre la nature et une œuvre au-dessus d'elle : le miracle ainsi entendu est absurde dans les deux cas ; il garde le mot au sens d'une œuvre naturelle qui dépasse la compréhension des hommes.",
+    "url": "https://la.wikisource.org/wiki/Tractatus_theologico-politicus/Caput_VI"
+   }
+  ],
+  "sources": [
+   "S-3227",
+   "S-3228"
+  ]
+ },
+ {
+  "id": "O-120",
+  "resume": "L'attaque défend un droit de Dieu à charger quelqu'un de reprendre la vie. La défense répond que le texte donne une raison, et qu'elle ne vaut pas pour un nourrisson.",
+  "argument": "En 1 Samuel 15.3, Dieu fait dire à Saül de tuer chez les Amalécites hommes, femmes, enfants et nourrissons, pour punir une attaque commise à la sortie d'Égypte, des générations plus tôt. Deutéronome 20.16-17 ordonne de ne rien laisser en vie dans des villes de Canaan. En Nombres 31, c'est Moïse qui ordonne de tuer les garçons et de garder les filles vierges. Aujourd'hui, on parlerait de génocide. Un nourrisson n'a aucune part à la faute de ses ancêtres. Un Dieu parfaitement bon ne peut pas ordonner de le tuer.",
+  "neuf": "Le texte donne lui-même sa raison, une faute ancienne, qui ne peut pas viser un nourrisson (Wes Morriston, 2012) ; et le Talmud (Yoma 22b) met déjà l'objection dans la bouche de Saül. Du côté de l'attaque : le droit de déléguer, défendu par Richard Swinburne.",
+  "reponse": "L'argument affirme qu'un Dieu bon ne peut pas donner un tel ordre, sans le démontrer. À propos des Cananéens, le philosophe croyant Richard Swinburne répond que celui qui donne la vie peut la reprendre, et peut aussi charger quelqu'un de le faire. L'objection doit alors montrer qu'aucune bonne raison n'était possible, ce qui est plus difficile. D'autres croyants disent que ces récits emploient le langage exagéré des guerres anciennes, où « tout détruire » ne se prend pas au mot. D'autres encore pensent que des hommes ont attribué à Dieu leurs propres décisions. Ces deux dernières réponses sortent de la cible, car l'ordre n'a alors pas été réellement donné. Contre celui qui le tient pour réel, il reste à dire qu'une raison inconnue de nous est possible, ce que l'argument n'exclut pas.",
+  "replique": "Admettons que Dieu ait ce droit. Le philosophe Wes Morriston répond qu'un Dieu bon et sage ne l'exercerait qu'avec de très bonnes raisons. Or ici le texte ne se tait pas : il donne sa raison, punir Amalek pour une attaque ancienne. Cette raison ne vaut pas pour un nourrisson. Invoquer une raison cachée, c'est donc remplacer celle que le texte donne. L'objection n'est pas non plus une idée moderne : dans le Talmud, Saül demande déjà en quoi les enfants ont péché. La voix du ciel lui dit de ne pas être trop juste ; elle ne lui explique pas la faute des enfants. Et si le langage est exagéré, alors l'ordre de tuer des nourrissons n'a pas été donné au sens où il est écrit.",
+  "attaque": "Pas d'erreur décisive. Il manque une étape : l'argument passe de « ordre terrible » à « ordre impossible pour un être bon » sans exclure que Dieu ait eu le droit de confier cette tâche et une raison suffisante de le faire. (type : logique, force : faible)",
+  "defense": "En 1 Samuel 15, l'ordre est donné au nom de Dieu, il nomme l'enfant et le nourrisson, et la raison annoncée est une faute commise par Amalek à la sortie d'Égypte, des générations plus tôt. Un nourrisson n'y a aucune part. Même si Dieu a le droit de reprendre la vie, un être parfaitement bon n'use pas d'un droit pour punir un innocent de la faute d'un ancêtre, ni en le faisant tuer par des hommes. Il n'a donc pas donné cet ordre.",
+  "limite": "Le principe moral reste une prémisse : celui qui accepte des raisons divines inconnues, au-delà de celle du texte, peut encore la refuser. La raison ancienne concerne 1 Samuel 15 ; Deutéronome 20 en donne une autre, le risque d'imiter des cultes. En Nombres 31, c'est Moïse qui parle. L'argument ne touche pas ceux qui ne croient pas l'ordre réel.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Swinburne attribue à Dieu le droit de confier à d'autres la tâche de prendre la vie ; Morriston répond qu'un Dieu parfaitement bon n'userait de ce droit que pour de très bonnes raisons.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon Swinburne, Dieu a le droit de prendre la vie et de confier cette tâche à d'autres ; Morriston répond qu'un Dieu parfaitement bon et sage n'exercerait pas un « droit » de commander un génocide sans très bonnes raisons. La citation de Swinburne porte sur les Cananéens ; Morriston note qu'il semble avoir oublié Amalek (1 Samuel 15).",
+    "url": "https://spot.colorado.edu/~morristo/divinely-mandated-genocide.pdf"
+   },
+   {
+    "fait": "Le Talmud prête à Saül l'objection elle-même : si les adultes ont péché, en quoi les enfants ont-ils péché ? Une voix du ciel lui répond de ne pas être trop juste.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le Talmud prête à Saül l'objection (les hommes ont péché, mais les bêtes ? les adultes ont péché, mais les enfants ?) ; une voix du ciel lui répond « Ne sois pas juste à l'excès » (Ecclésiaste 7,16).",
+    "url": "https://www.sefaria.org/api/v3/texts/Yoma.22b?version=english&version=hebrew"
+   },
+   {
+    "fait": "Morriston accorde par hypothèse le droit invoqué par Swinburne, puis répond qu'un Dieu bon et sage ne l'exercerait pas sans très bonnes raisons ; il juge mauvaises celles que donne le texte.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Morriston accorde par hypothèse le droit invoqué par Swinburne, puis répond qu'un Dieu bon et sage ne l'exercerait pas sans très bonnes raisons ; il juge très mauvaises les raisons données par les textes (Cananéens et Amalécites) et très peu plausibles celles de Swinburne et Stump.",
+    "url": "https://spot.colorado.edu/~morristo/divinely-mandated-genocide.pdf"
+   }
+  ],
+  "sources": [
+   "S-3229",
+   "S-3230"
+  ]
+ },
+ {
+  "id": "O-122",
+  "resume": "Notre ancien texte disait que la peine naissait dans ce récit : c'était faux, elle était déjà dans l'Exode. L'homme n'a pas été surpris ; mais la règle elle-même est attribuée à Dieu.",
+  "argument": "La loi de Moïse prévoit la mort, souvent par lapidation (à coups de pierres), pour l'idolâtrie, l'adultère ou un fils rebelle. Exode 31.14 la prévoit aussi pour le travail du sabbat. En Nombres 15.32-36, un homme ramasse du bois ce jour-là, et Dieu lui-même ordonne de le lapider. Ce n'est pas une coutume tolérée : selon le texte, la règle et son application viennent de Dieu. Une telle peine, pour une faute sans victime, n'est pas digne d'un Dieu juste et bon.",
+  "neuf": "Exode 31, 14-15 lu en hébreu et le Talmud (Sanhédrin 78b) : la mort pour le travail du sabbat était déjà annoncée par Dieu. Cela corrige une erreur de notre ancienne réplique, et montre que ce cas n'est pas isolé.",
+  "reponse": "L'homme n'a pas été puni par surprise. La peine est annoncée deux fois dans l'Exode, et le Talmud comprend que Moïse la connaissait : il ignorait seulement comment l'appliquer. Dans le livre des Nombres, le récit suit une règle sur les fautes commises « la main levée », c'est-à-dire en défi ouvert. Le sabbat était le signe de l'alliance de tout un peuple : le rompre ainsi, c'était rejeter ce qui tenait ce peuple ensemble, et le tort n'était donc pas « sans victime ». La tradition juive a ensuite entouré la peine de mort de tant de conditions qu'elle devenait presque impossible. On peut trouver la peine terrible, et penser qu'elle appartenait à un temps. Dire qu'elle est injuste suppose qu'aucune faute contre Dieu ne mérite la mort, ce que ce texte nie.",
+  "replique": "La révolte explique pourquoi l'acte est jugé grave, pas pourquoi il faut tuer. Le récit ne dit d'ailleurs pas que cet homme a défié Dieu. L'idée d'une éducation par étapes marche quand une loi freine une violence déjà là. Ici, selon la Bible, la peine de mort pour le travail du sabbat est annoncée par Dieu en Exode, puis appliquée sur son ordre. Le Talmud comprend ainsi l'histoire : Moïse savait que l'homme devait mourir, il ignorait seulement de quelle manière. Quant à la rareté des exécutions, la Michna rapporte qu'un tribunal qui tue une fois en sept ans, ou en soixante-dix, est dit destructeur. Cela honore ces rabbins, mais ne justifie pas l'ordre du récit.",
+  "attaque": "Pas d'erreur décisive. L'argument présente la mort comme une décision prise pour ce seul geste, alors que la loi l'avait déjà annoncée publiquement (Exode 31,14-15 ; 35,2). Le condamné n'est pas puni par surprise. (type : logique, force : moyenne)",
+  "defense": "En Nombres 15, Dieu ordonne en personne la lapidation d'un homme qui a ramassé du bois le jour du sabbat. Ce n'est pas un accident : Exode 31,14 avait déjà fixé la mort pour ce travail, aussi par une parole de Dieu. La règle et son application viennent donc toutes deux de lui, dans le récit. Même si le geste est une révolte, il ne blesse personne. Tuer pour une faute religieuse sans victime n'est pas digne d'un Dieu juste et bon.",
+  "limite": "La prémisse morale (jamais la mort pour une faute religieuse sans victime) n'est pas démontrée contre celui qui voit dans la rupture de l'alliance un tort fait à tout le peuple. L'argument ne touche pas ceux qui jugent l'ordre non historique. La réplique en vigueur dit que la parole de Dieu « introduit » ici la mise à mort : c'est inexact, Exode 31,14 la prévoyait déjà.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Selon le Talmud, Moïse savait que l'homme au bois devait mourir, à cause d'Exode 31,14, mais ignorait par quel mode d'exécution.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon une baraïta citée en Sanhédrin 78b, Moïse savait que l'homme au bois devait mourir (Exode 31,14), mais ignorait par quel mode d'exécution (Nombres 15,34).",
+    "url": "https://www.sefaria.org/api/texts/Sanhedrin.78b?context=0"
+   },
+   {
+    "fait": "Exode 31,14-15 prévoit déjà la mort pour celui qui profane le sabbat ou y travaille.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Exode 31,14-15 prévoit la mort pour qui profane le sabbat (v. 14, « mot yumat ») et pour qui y travaille (v. 15) ; le v. 14 ajoute le retranchement.",
+    "url": "https://www.sefaria.org/api/texts/Exodus.31.14-15?context=0"
+   },
+   {
+    "fait": "Exode 31,14 fixe déjà la mort pour qui profane le sabbat, en hébreu « mot yumat », et ajoute que celui qui y travaille sera retranché de son peuple.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Exode 31,14 fixe la mort pour qui profane le sabbat (« mot yumat ») et dit que celui qui y travaille sera retranché de son peuple ; le v. 15 ajoute la mort pour celui-ci.",
+    "url": "https://www.sefaria.org/api/texts/Exodus.31.14-15?context=0"
+   },
+   {
+    "fait": "Selon le Talmud, Moïse savait que l'homme devait mourir, à cause d'Exode 31,14, mais ignorait par quel genre de mort.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon le Talmud, Moïse savait que l'homme devait mourir, à cause d'Exode 31,14, mais ignorait par quel genre de mort.",
+    "url": "https://www.sefaria.org/api/texts/Sanhedrin.78b?context=0"
+   }
+  ],
+  "sources": [
+   "S-3231",
+   "S-3232"
+  ]
+ },
+ {
+  "id": "O-126",
+  "resume": "L'argument est mis à jour : Nazareth, réfuté par les fouilles, en sort ; la lecture de « frère du Seigneur » y entre. L'attaque montre que la conclusion dépasse même son meilleur défenseur.",
+  "argument": "Aucun texte connu écrit du vivant de Jésus ne parle de lui. Les lettres de Paul, plus anciennes que les Évangiles, disent peu de sa vie. Selon la version la plus travaillée, celle de Richard Carrier, les premiers chrétiens croyaient en un être céleste, que l'on a ensuite placé dans l'histoire. « Jacques, le frère du Seigneur » (Galates 1,19) serait alors un simple chrétien, appelé frère comme les autres, et non un membre de la famille de Jésus. Jésus n'aurait donc jamais existé.",
+  "neuf": "Les aveux de Richard Carrier, son meilleur défenseur : jusqu'à une chance sur trois que Jésus ait existé selon ses estimations prudentes, et Galates 1, 19 compté comme un indice en faveur de son existence.",
+  "reponse": "Le titre affirme : Jésus n'a jamais existé. Mais Richard Carrier, le défenseur le plus travaillé de cette thèse, ne va pas jusque-là. Avec ses estimations les plus prudentes, il laisse une chance sur trois à l'existence de Jésus, et il écrit que le contraire est loin d'être certain. Avec celles qu'il préfère, il descend à une sur douze mille, mais ces chiffres dépendent de ses propres choix. Il reconnaît aussi que les mots de Paul sur « le frère du Seigneur » sont le meilleur indice en faveur d'un homme réel. Pour l'écarter, il doit y voir un titre donné à tous les baptisés. Le silence des contemporains ne suffit pas non plus : ne pas trouver un texte n'est pas trouver une absence. La conclusion n'est donc pas établie.",
+  "replique": "La meilleure réponse de Carrier est la suivante. Chez Paul, « frère » désigne presque toujours un croyant. En Galates 1,19 et en 1 Corinthiens 9,5, « frère du Seigneur » servirait à distinguer un simple chrétien d'un apôtre. Le silence de Paul sur la vie de Jésus devient alors moins étonnant. Mais il faut dire ce que cela coûte. Carrier lui-même accepte, par prudence, que Galates 1,19 soit deux fois plus probable si Jésus a existé. Et en 1 Corinthiens 9,5, les « frères du Seigneur » sont un groupe à part, cité avec les apôtres et Pierre. Le sens familial explique cela simplement. L'hypothèse reste pensable, elle n'est pas établie.",
+  "attaque": "La conclusion « Jésus n'a jamais existé » dépasse les preuves, même selon le défenseur principal cité : Carrier laisse jusqu'à une chance sur trois à l'existence de Jésus et dit que le contraire est loin d'être certain. (type : logique, force : decisive)",
+  "defense": "Aucun texte écrit du vivant de Jésus ne parle de lui. Paul, notre plus ancien témoin, dit très peu de sa vie et tient son message d'une révélation. Selon Richard Carrier, les premiers chrétiens croyaient en un être céleste, placé ensuite dans l'histoire. « Frère du Seigneur » (Galates 1,19) désignerait un chrétien qui n'est pas apôtre, sens possible puisque Paul appelle très souvent « frères » les croyants. Jésus n'aurait donc pas existé.",
+  "limite": "Je ne peux pas sauver la conclusion « Jésus n'a jamais existé ». Le silence des textes du vivant de Jésus ne la prouve pas, et Galates 1,19 penche contre elle, même selon le calcul prudent de Carrier. L'argument sur Nazareth doit être abandonné : le site a livré des vestiges du Ier siècle.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Carrier donne jusqu'à une chance sur trois à l'existence de Jésus dans son estimation prudente, environ une sur 12 000 dans celle qu'il préfère, et dit que l'inexistence n'est pas certaine.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Carrier donne au plus une chance sur trois à l'existence de Jésus avec des probabilités qu'il juge bien trop généreuses, environ une sur 12 000 avec celles qu'il croit plus réalistes, et dit que l'inexistence n'est certaine dans aucun cas.",
+    "url": "https://www.richardcarrier.info/archives/4733"
+   },
+   {
+    "fait": "Carrier tient les mentions des frères du Seigneur chez Paul pour le meilleur indice en faveur de l'existence de Jésus, qu'il compte à 2 contre 1.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "Carrier écrit que l'argument « Paul connaissait Jacques, frère de Jésus » est le meilleur indice en faveur de l'existence, qu'il compte à 2 contre 1 dans OHJ, mais il ajoute aussitôt qu'il conteste la solidité de la prémisse (le sens biologique de « frère ») ; le 2 contre 1 est une concession a fortiori contre sa propre thèse.",
+    "url": "https://www.richardcarrier.info/archives/11516"
+   },
+   {
+    "fait": "Carrier accorde, en raisonnant contre sa propre thèse, que Galates 1,19 peut être deux fois plus probable si Jésus a existé. Citation lue chez un auteur favorable à Carrier, non dans le livre.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Carrier concède, en raisonnant a fortiori (contre lui-même), que Galates 1,19 (grec : Iakōbon ton adelphon tou Kyriou, « Jacques le frère du Seigneur ») pourrait être deux fois plus probable si Jésus a existé, malgré l'ambiguïté du texte. Citation lue chez Vridar, non dans le livre.",
+    "url": "https://vridar.org/2018/08/12/gullottas-review-of-carriers-on-the-historicity-of-jesus-point-4-james-the-brother-of-the-lord"
+   },
+   {
+    "fait": "En 1 Corinthiens 9,5, Paul nomme les frères du Seigneur à côté des autres apôtres et de Céphas.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "En 1 Corinthiens 9,5, Paul nomme « les frères du Seigneur » (hoi adelphoi tou Kyriou) à côté des autres apôtres et de Céphas.",
+    "url": "https://bolls.life/get-verse/TISCH/46/9/5/"
+   }
+  ],
+  "sources": [
+   "S-3233",
+   "S-3234",
+   "S-3235",
+   "S-3236"
+  ]
+ },
+ {
+  "id": "O-150",
+  "resume": "La raison qui visait à côté est retirée. L'argument repose maintenant sur l'injustice du remplacement et sur l'opposition entre être payé et pardonner. L'attaque répond par la faute comptée au Christ.",
+  "argument": "Selon une explication très répandue, Dieu a puni Jésus à notre place. Or une peine grave est due par celui qui a commis la faute. La faire subir à un innocent, même volontaire, n'est pas justice : aucun tribunal juste n'exécuterait un ami à la place d'un meurtrier. Et si la peine a été entièrement payée, Dieu n'a rien pardonné ; s'il veut pardonner, il peut le faire sans faire mourir quelqu'un. Punir un innocent à la place des coupables est donc injuste.",
+  "neuf": "David Lewis lu jusqu'au bout (1997) : son exemple de l'amende n'est pas, dit-il, une défense de la substitution pénale. Et le catéchisme des disciples de Socin : celui qui est payé n'a rien pardonné. Du côté de l'attaque : « avoir commis la faute » n'est pas « devoir encore une peine ».",
+  "reponse": "La théorie visée ne dit pas que Dieu frappe un passant. Elle dit que Jésus, qui est Dieu lui-même, prend librement sur lui la peine due par d'autres. William Craig donne deux réponses à l'objection. Nos fautes sont comptées comme celles du Christ : il n'est donc plus, devant la loi, un innocent que l'on punit. Ou bien un bien immense l'emporte sur la règle ordinaire. Nous acceptons d'ailleurs qu'un ami paie une amende à notre place, et des tribunaux tiennent parfois quelqu'un pour responsable de l'acte d'un autre. Quant au pardon, c'est Dieu qui fournit le paiement : il ne reçoit rien de nous. Le principe « une peine grave ne se transfère jamais » est donc très partagé, mais il n'est pas démontré.",
+  "replique": "Il faut lire Lewis jusqu'au bout. Il dit que nous refusons tous le remplacement pour la prison, le fouet ou la mort, et que nous l'admettons pour l'amende. Il y voit un indice que l'idée a parfois un sens, sans savoir dire lequel, et précise que ce n'est pas une défense de la substitution pénale. Un refus cohérent devrait aussi juger l'amende mauvaise comme peine : c'est une issue possible, même si Lewis doute que nous pensions ainsi. Quant au pardon, le catéchisme des disciples de Socin l'avait dit : celui qui est apaisé peut renoncer à son droit, celui qui est payé n'a renoncé à rien. L'accord de Jésus montre sa générosité ; il ne rend pas juste la peine d'un innocent. Compter nos fautes comme les siennes ne règle rien : c'est justement ce compte qu'il faudrait trouver juste.",
+  "attaque": "La première raison donnée vise à côté : la théorie ne dit pas que le coupable devient moins coupable d'avoir agi, elle dit que sa dette de peine est éteinte. Même un coupable qui purge toute sa peine reste celui qui a commis la faute. (type : logique, force : moyenne)",
+  "defense": "Dans la substitution pénale stricte, Dieu inflige à Jésus la peine due aux coupables. Or une peine n'est pas une simple perte : elle répond à la faute de celui qui la subit. Appliquée à un innocent, même volontaire, elle est injuste. De plus, celui qui a reçu tout le paiement n'a plus rien à remettre : si la peine est entièrement payée, Dieu ne pardonne pas, il encaisse. Et s'il peut pardonner, cette mort n'était pas exigée par la justice.",
+  "limite": "L'argument vise seulement la version pénale stricte, pas les autres façons de comprendre la croix. Son principe, une peine grave ne se transfère jamais, est très partagé mais pas démontré, et Lewis constate que presque personne ne se plaint des amendes payées par un ami : le refus total n'est donc pas notre pratique. Un défenseur peut dire que Dieu fournit lui-même le paiement, et que c'est là son pardon.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Craig définit la théorie par la peine qui n'est plus due, et répond que le Christ n'était pas légalement innocent selon la doctrine de l'imputation, ou que l'exigence de justice pouvait céder devant des raisons plus fortes.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Craig définit la substitution pénale par la peine que nous ne méritons plus ; il répond notamment que le Christ n'était pas légalement innocent selon la doctrine de l'imputation, et que les exigences prima facie de la justice rétributive pouvaient céder devant des raisons morales plus fortes (il ajoute d'autres réponses).",
+    "url": "https://www.reasonablefaith.org/writings/scholarly-writings/christian-doctrines/is-penal-substitution-unjust/"
+   },
+   {
+    "fait": "La culpabilité peut désigner une dette de peine, et non le seul fait d'avoir mal agi : l'encyclopédie fait cette distinction et attribue la première analyse à Craig.",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "À propos de l'expiation (purification de la faute), l'encyclopédie dit que « guilt » n'y désigne ni le sentiment ni le seul fait d'avoir mal agi, mais un statut objectif ; Craig l'analyse comme une passibilité de peine, et l'on peut aussi l'analyser comme une dette morale envers la victime (Radzik).",
+    "url": "https://plato.stanford.edu/entries/atonement/"
+   },
+   {
+    "fait": "Le catéchisme socinien distingue celui qui est apaisé, qui peut renoncer à une partie de son droit, et celui qui a reçu satisfaction, qui ne remet rien.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le catéchisme de Rakow dit que celui qui est rendu propice ou apaisé peut remettre une grande partie de son droit, tandis que celui qui a reçu satisfaction (au sens contesté) ne remet rien.",
+    "url": "https://archive.org/stream/racoviancatechis00rees/racoviancatechis00rees_djvu.txt"
+   },
+   {
+    "fait": "Lewis envisage que, si l'on rejetait vraiment la substitution pénale, il faudrait conclure que l'amende est une forme de peine insatisfaisante, plutôt que d'abandonner l'objection.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Lewis examine une explication possible de nos hésitations et la rejette : si nous refusions fermement la substitution pénale, il faudrait juger les amendes insatisfaisantes plutôt qu'abandonner l'objection ; or ce mécontentement ne se manifeste pas. Il s'en sert donc pour mettre en doute que nous soyons fermement contre la substitution pénale.",
+    "url": "https://andrewmbailey.com/dkl/Penal_Substitution.pdf"
+   }
+  ],
+  "sources": [
+   "S-3237",
+   "S-387",
+   "S-3238",
+   "S-3062"
+  ]
+ },
+ {
+  "id": "O-162",
+  "resume": "« Que Dieu existe ou non » supposait la conclusion : la phrase est remplacée par la raison du mal, la souffrance de l'enfant. L'attaque montre que bloquer une preuve n'est pas établir le contraire.",
+  "argument": "« Torturer un enfant pour s'amuser est mal » est vrai à cause de ce que la torture fait à l'enfant, sans qu'il faille un ordre pour l'expliquer. Des philosophes soutiennent que de telles vérités sont premières, un peu comme celles des mathématiques : elles n'ont besoin d'aucun auteur. Celui qui dit « sans Dieu, pas de morale » doit montrer que cette explication est impossible, et il ne l'a pas fait. La morale n'est donc ni une preuve de Dieu ni une raison d'en avoir besoin.",
+  "neuf": "Deux pas de logique : « vrai dans tous les cas » ne veut pas dire « indépendant de Dieu » ; et celui qui dit « sans Dieu, pas de morale » affirme une impossibilité, qu'une seule option cohérente suffit à bloquer.",
+  "reponse": "Il faut séparer deux choses. Répondre à « sans Dieu, pas de morale » est assez facile : il suffit d'une autre explication qui tienne debout, et celle de vérités morales premières en est une. Mais le titre dit plus : le bien et le mal existent très bien sans Dieu. La comparaison avec les mathématiques ne le montre pas. Qu'une vérité soit valable toujours et partout ne dit pas de quoi elle dépend. Pour beaucoup de croyants, Dieu aussi existe nécessairement ; une vérité morale pourrait alors être nécessaire et tenir quand même à lui. Dire que la souffrance de l'enfant suffit à expliquer le mal ne dit pas non plus pourquoi cette souffrance nous oblige. L'argument retire une preuve toute faite au croyant. Il n'établit pas la thèse contraire.",
+  "replique": "La charge n'est pas la même des deux côtés. Celui qui dit « sans Dieu, pas de morale » affirme une impossibilité : il doit écarter toutes les autres explications. Son adversaire n'a pas à prouver que la sienne est vraie, seulement qu'elle reste possible. Il peut donc retirer « que Dieu existe ou non » et dire : ce qui rend la torture mauvaise, c'est la souffrance de l'enfant. Le croyant le comprend aussi sans parler d'abord d'un ordre divin. Que cette vérité soit première n'est pas un défaut propre à ce camp : dire « Dieu est bon par nature » s'arrête aussi à un point premier. Il reste à expliquer comment nous connaissons le bien, mais c'est une autre question.",
+  "attaque": "L'argument confond « vrai dans tous les cas » et « vrai sans Dieu ». Une vérité nécessaire peut encore dépendre de Dieu si Dieu lui aussi existe nécessairement. La comparaison avec les mathématiques n'établit donc pas l'indépendance annoncée. (type : logique, force : forte)",
+  "defense": "L'argument « sans Dieu, pas de morale » affirme que rien d'autre que Dieu ne peut fonder le bien et le mal. Pour lui ôter sa force de preuve, il suffit d'une autre explication cohérente et non réfutée. Elle existe : la torture d'un enfant est mauvaise à cause de ce qu'elle lui fait, et cette vérité est première, comme celles des mathématiques. Tant que cette option n'est pas écartée, le bien et le mal ne prouvent pas Dieu et n'obligent pas à l'admettre.",
+  "limite": "Une option possible n'est pas une option démontrée : l'argument n'établit pas que la morale existe sans Dieu, ce que le titre affirme. Il bloque une preuve ; il n'exclut pas que la morale, ou notre connaissance du bien, soit un indice de Dieu par comparaison des explications. De plus, si Dieu existe nécessairement, la formule « s'il n'existait pas » n'apprend rien.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Wielenberg pose des vérités morales premières, qui ne dérivent d'aucun fait plus fondamental. L'encyclopédie y voit une alternative sérieuse, mais note que ces faits bruts restent exposés à l'objection d'étrangeté de Mackie.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Selon Wielenberg les vérités morales sont premières et ne dérivent d'aucun fait plus fondamental ; l'encyclopédie y voit une alternative importante, mais juge que ces faits bruts paraissent exposés à l'objection d'étrangeté de Mackie, peut-être davantage que les vues théistes.",
+    "url": "https://plato.stanford.edu/entries/moral-arguments-god/"
+   },
+   {
+    "fait": "L'encyclopédie de Stanford présente la vision de Wielenberg, où les vérités morales sont premières, comme une autre option sérieuse face à la morale par commandement divin, tout en lui adressant des critiques.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "L'encyclopédie de Stanford présente la vision de Wielenberg comme une alternative importante à la morale du commandement divin, tout en lui adressant des critiques.",
+    "url": "https://plato.stanford.edu/entries/moral-arguments-god/"
+   }
+  ],
+  "sources": [
+   "S-573"
+  ]
+ },
+ {
+  "id": "O-180",
+  "resume": "L'argument reçoit sa version la plus forte, celle de Spinoza, sans changer de conclusion. L'attaque répond qu'un texte fini peut être exactement voulu ; la défense passe de la dictée à la compréhension.",
+  "argument": "Toute parole humaine appartient à une langue, à une époque, à un esprit. Pour Spinoza, ce que Dieu révèle est reçu selon les idées de celui qui l'entend : Adam a pris pour l'ordre d'un prince ce qui était une vérité éternelle, faute de connaissance. Un texte reçu par un homme n'est donc jamais la pensée de Dieu à l'état pur, seulement ce que cet homme a pu en saisir. Des croyants le disent aussi. Pour le rabbin Abraham Heschel, la Bible, qui raconte la révélation, en est déjà une interprétation. Pour le théologien protestant Karl Barth, elle n'est pas la révélation elle-même, mais le chemin par lequel Dieu peut se faire entendre. Un Dieu infini ne peut donc pas dicter sa pensée telle quelle à un homme fini.",
+  "neuf": "Un défenseur publié d'une version plus forte : Spinoza (Traité théologico-politique, chapitre IV, lu en latin), pour qui la forme du message est changée par celui qui le reçoit. Du côté de l'attaque : le Coran (18, 109 et 43, 3) dit lui-même être en arabe pour être compris, et ne pas épuiser les paroles de Dieu.",
+  "reponse": "L'argument mélange deux idées. Un livre ne peut pas contenir tout ce que pense un être infini : c'est vrai. Un être infini ne peut donc pas dicter un livre : cela ne suit pas. Pour dicter, il suffit de vouloir ces mots-là. Une lettre de trois lignes peut être exactement de son auteur sans contenir toute sa pensée. Le Coran, que beaucoup de musulmans tiennent pour reçu mot à mot, dit déjà les deux choses : Dieu en a fait un texte arabe pour qu'on le comprenne, et la mer ne suffirait pas comme encre pour écrire toutes ses paroles. L'argument reproche donc à cette croyance une prétention qu'elle n'a pas. Il reste une question honnête, celle du lecteur : bien comprendre ces mots demande une interprétation humaine.",
+  "replique": "La réponse habituelle distingue « incomplet » et « faux » : on peut dire peu et dire vrai. Spinoza vise autre chose. Des mots exacts peuvent être mal compris par celui qui les reçoit, parce qu'il les range dans ses propres idées. Selon lui, Adam et les Hébreux ont pris pour l'ordre d'un roi ce qui était une vérité éternelle, « par défaut de connaissance ». La forme même du message, un Dieu qui commande et punit, viendrait alors de l'homme. Celui qui tient un livre pour la pensée pure de Dieu doit donc garantir deux choses : que les mots sont exacts, et que l'homme n'y a rien mis de lui. L'exactitude des mots ne suffit pas à garantir leur compréhension.",
+  "attaque": "L'argument passe de « un texte fini ne contient pas tout Dieu » à « un Dieu infini ne peut pas dicter ce texte ». Le premier est vrai et la tradition visée le dit elle-même ; le second n'en suit pas. (type : logique, force : decisive)",
+  "defense": "Spinoza donne la version la plus forte. Un message n'arrive pas seulement incomplet : il est reçu selon les idées de celui qui l'entend, et parfois changé par elles. Une vérité que Dieu connaît comme éternelle, Adam l'a comprise comme l'ordre d'un prince, faute de savoir. Les visions des prophètes varient selon leur caractère et leurs opinions. Un texte reçu par un homme n'est donc jamais la pensée de Dieu à l'état pur.",
+  "limite": "Je ne peux pas sauver le titre, « ne peut pas dicter ». Une phrase courte et exacte, choisie par Dieu, reste possible. Spinoza dit lui-même que, si Dieu avait parlé aux Hébreux sans moyen corporel, ils auraient perçu une vérité éternelle : l'obstacle n'est donc pas absolu. Enfin, mal comprendre une dictée ne prouve pas que le texte dicté soit altéré.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le Coran dit que les paroles de Dieu sont inépuisables : la mer changée en encre s'épuiserait avant elles.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Coran 18,109 : la mer changée en encre pour les paroles de mon Seigneur (kalimāt rabbī) s'épuiserait avant elles, même avec une mer de renfort.",
+    "url": "https://api.alquran.cloud/v1/ayah/18:109/editions/quran-uthmani,fr.hamidullah,en.sahih"
+   },
+   {
+    "fait": "Le Coran se présente comme mis en arabe afin d'être compris.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Coran 43,3 : « Nous en avons fait un Coran arabe, afin que vous raisonniez (ou compreniez) » (laʿallakum taʿqilūn).",
+    "url": "https://api.alquran.cloud/v1/ayah/43:3/editions/quran-uthmani,fr.hamidullah,en.sahih"
+   },
+   {
+    "fait": "Pour Spinoza, la révélation faite à Adam ne fut une loi que pour lui, et seulement à cause de son manque de connaissance ; il étend cela au Décalogue pour les Hébreux.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Pour Spinoza, la révélation faite à Adam ne fut une loi que pour lui, et seulement par défaut de connaissance ; pour la même raison le Décalogue ne fut une loi que pour les Hébreux.",
+    "url": "https://la.wikisource.org/wiki/Tractatus_theologico-politicus/Caput_IV"
+   }
+  ],
+  "sources": [
+   "S-3239",
+   "S-3240",
+   "S-3241"
+  ]
+ }
+]

@@ -320,7 +320,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-162, version 2 (lot R-01)
 
-**Verdict en vigueur :** Tient (Claude : ouvert ; Codex : tient). Il change.
+**Verdict de la version 2 :** Tient (Claude : ouvert ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** L'attaque accorde que la morale n'a pas besoin d'auteur, mais demande comment nous la connaissons. La défense renvoie la même question au croyant.
 - **Réponse, version 2 :** Contre la phrase « sans Dieu, pas de morale », l'argument porte : il propose une autre explication sérieuse. Mais il conclut trop. Même si le mal de la torture n'a besoin d'aucun auteur, il reste à comprendre comment des êtres façonnés pour survivre en sont venus à le connaître. C'est là que Richard Swinburne, croyant, place son argument, tout en accordant que les vérités morales de base sont nécessaires. On peut donc accepter le point de départ et refuser la conclusion. Des défenseurs de la morale sans Dieu, comme David Enoch et Erik Wielenberg, reconnaissent que cette question pose un vrai problème à leur position. Enfin, dire « vrai, que Dieu existe ou non » suppose déjà ce qu'il faut montrer.
@@ -331,6 +331,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Des vérités morales premières sont une option sérieuse face à « sans Dieu, pas de morale », et même Swinburne en accorde l'essentiel. Mais dire qu'elles sont vraies « que Dieu existe ou non » pose ce que le défenseur de la cible nie, et chaque camp s'arrête à un fait premier que l'autre conteste.
 - **Motif de Codex :** Pour tirer un devoir d’un ordre divin, il faut déjà expliquer pourquoi on doit obéir à Dieu. La difficulté de savoir comment nous découvrons le bien ne montre pas que les vérités morales aient besoin d’un auteur.
 - **Sources ajoutées :** S-573, S-3017
+
+### O-162, version 3 (lot R-15)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** « Que Dieu existe ou non » supposait la conclusion : la phrase est remplacée par la raison du mal, la souffrance de l'enfant. L'attaque montre que bloquer une preuve n'est pas établir le contraire.
+- **Élément neuf :** Deux pas de logique : « vrai dans tous les cas » ne veut pas dire « indépendant de Dieu » ; et celui qui dit « sans Dieu, pas de morale » affirme une impossibilité, qu'une seule option cohérente suffit à bloquer.
+- **Argument corrigé :** « Torturer un enfant pour s'amuser est mal » est vrai à cause de ce que la torture fait à l'enfant, sans qu'il faille un ordre pour l'expliquer. Des philosophes soutiennent que de telles vérités sont premières, un peu comme celles des mathématiques : elles n'ont besoin d'aucun auteur. Celui qui dit « sans Dieu, pas de morale » doit montrer que cette explication est impossible, et il ne l'a pas fait. La morale n'est donc ni une preuve de Dieu ni une raison d'en avoir besoin.
+- **Réponse, version 3 :** Il faut séparer deux choses. Répondre à « sans Dieu, pas de morale » est assez facile : il suffit d'une autre explication qui tienne debout, et celle de vérités morales premières en est une. Mais le titre dit plus : le bien et le mal existent très bien sans Dieu. La comparaison avec les mathématiques ne le montre pas. Qu'une vérité soit valable toujours et partout ne dit pas de quoi elle dépend. Pour beaucoup de croyants, Dieu aussi existe nécessairement ; une vérité morale pourrait alors être nécessaire et tenir quand même à lui. Dire que la souffrance de l'enfant suffit à expliquer le mal ne dit pas non plus pourquoi cette souffrance nous oblige. L'argument retire une preuve toute faite au croyant. Il n'établit pas la thèse contraire.
+- **Réplique, version 3 :** La charge n'est pas la même des deux côtés. Celui qui dit « sans Dieu, pas de morale » affirme une impossibilité : il doit écarter toutes les autres explications. Son adversaire n'a pas à prouver que la sienne est vraie, seulement qu'elle reste possible. Il peut donc retirer « que Dieu existe ou non » et dire : ce qui rend la torture mauvaise, c'est la souffrance de l'enfant. Le croyant le comprend aussi sans parler d'abord d'un ordre divin. Que cette vérité soit première n'est pas un défaut propre à ce camp : dire « Dieu est bon par nature » s'arrête aussi à un point premier. Il reste à expliquer comment nous connaissons le bien, mais c'est une autre question.
+- **Attaque tentée :** L'argument confond « vrai dans tous les cas » et « vrai sans Dieu ». Une vérité nécessaire peut encore dépendre de Dieu si Dieu lui aussi existe nécessairement. La comparaison avec les mathématiques n'établit donc pas l'indépendance annoncée. (type : logique, force : forte)
+- **Défense tentée :** L'argument « sans Dieu, pas de morale » affirme que rien d'autre que Dieu ne peut fonder le bien et le mal. Pour lui ôter sa force de preuve, il suffit d'une autre explication cohérente et non réfutée. Elle existe : la torture d'un enfant est mauvaise à cause de ce qu'elle lui fait, et cette vérité est première, comme celles des mathématiques. Tant que cette option n'est pas écartée, le bien et le mal ne prouvent pas Dieu et n'obligent pas à l'admettre.
+- **Faits contrôlés :** Selon Wielenberg les vérités morales sont premières et ne dérivent d'aucun fait plus fondamental ; l'encyclopédie y voit une alternative importante, mais juge que ces faits bruts paraissent exposés à l'objection d'étrangeté de Mackie, peut-être davantage que les vues théistes. [exact] ; L'encyclopédie de Stanford présente la vision de Wielenberg comme une alternative importante à la morale du commandement divin, tout en lui adressant des critiques. [exact]
+- **Sources ajoutées :** S-573
 
 ## O-163 Une morale de carotte et de bâton
 

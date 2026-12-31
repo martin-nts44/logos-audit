@@ -512,7 +512,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-120, version 2 (lot R-09)
 
-**Verdict en vigueur :** Tient (Claude : ouvert ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : ouvert ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque note que la prémisse morale est posée, et que Nombres 31 rapporte les mots de Moïse. La défense répond qu'avoir le droit de reprendre une vie n'explique pas l'ordre donné à des soldats.
 - **Réponse, version 2 :** La phrase « un Dieu parfaitement bon ne peut pas ordonner cela » est posée, pas démontrée. Un croyant peut répondre que l'auteur de la vie a des droits que nous n'avons pas, ou que nous ignorons ses raisons. L'argument mêle aussi des textes différents : un ordre de Dieu en Deutéronome et en Samuel, mais, en Nombres 31, des consignes que le récit met dans la bouche de Moïse. Il faut les distinguer. Ces remarques ne suffisent pourtant pas. Avoir le droit de reprendre une vie n'explique pas pourquoi charger des soldats de tuer des nourrissons. Si l'ordre a été réellement donné, la difficulté reste entière. C'est surtout la réalité de cet ordre que l'on peut contester.
@@ -523,6 +523,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** La conclusion dépend du principe qu'un Dieu bon ne peut jamais commander à des hommes de tuer des nourrissons. Ce principe est très fort, mais celui qui reconnaît à l'auteur de la vie des droits ou des raisons inconnues le rejette, sans le réfuter.
 - **Motif de Codex :** Le passage de Samuel nomme les nourrissons et suffit à poser la difficulté. Même si Dieu peut reprendre la vie, ce droit ne justifie pas de charger des soldats de les tuer.
 - **Sources ajoutées :** S-3122, S-279
+
+### O-120, version 3 (lot R-15)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'attaque défend un droit de Dieu à charger quelqu'un de reprendre la vie. La défense répond que le texte donne une raison, et qu'elle ne vaut pas pour un nourrisson.
+- **Élément neuf :** Le texte donne lui-même sa raison, une faute ancienne, qui ne peut pas viser un nourrisson (Wes Morriston, 2012) ; et le Talmud (Yoma 22b) met déjà l'objection dans la bouche de Saül. Du côté de l'attaque : le droit de déléguer, défendu par Richard Swinburne.
+- **Argument corrigé :** En 1 Samuel 15.3, Dieu fait dire à Saül de tuer chez les Amalécites hommes, femmes, enfants et nourrissons, pour punir une attaque commise à la sortie d'Égypte, des générations plus tôt. Deutéronome 20.16-17 ordonne de ne rien laisser en vie dans des villes de Canaan. En Nombres 31, c'est Moïse qui ordonne de tuer les garçons et de garder les filles vierges. Aujourd'hui, on parlerait de génocide. Un nourrisson n'a aucune part à la faute de ses ancêtres. Un Dieu parfaitement bon ne peut pas ordonner de le tuer.
+- **Réponse, version 3 :** L'argument affirme qu'un Dieu bon ne peut pas donner un tel ordre, sans le démontrer. À propos des Cananéens, le philosophe croyant Richard Swinburne répond que celui qui donne la vie peut la reprendre, et peut aussi charger quelqu'un de le faire. L'objection doit alors montrer qu'aucune bonne raison n'était possible, ce qui est plus difficile. D'autres croyants disent que ces récits emploient le langage exagéré des guerres anciennes, où « tout détruire » ne se prend pas au mot. D'autres encore pensent que des hommes ont attribué à Dieu leurs propres décisions. Ces deux dernières réponses sortent de la cible, car l'ordre n'a alors pas été réellement donné. Contre celui qui le tient pour réel, il reste à dire qu'une raison inconnue de nous est possible, ce que l'argument n'exclut pas.
+- **Réplique, version 3 :** Admettons que Dieu ait ce droit. Le philosophe Wes Morriston répond qu'un Dieu bon et sage ne l'exercerait qu'avec de très bonnes raisons. Or ici le texte ne se tait pas : il donne sa raison, punir Amalek pour une attaque ancienne. Cette raison ne vaut pas pour un nourrisson. Invoquer une raison cachée, c'est donc remplacer celle que le texte donne. L'objection n'est pas non plus une idée moderne : dans le Talmud, Saül demande déjà en quoi les enfants ont péché. La voix du ciel lui dit de ne pas être trop juste ; elle ne lui explique pas la faute des enfants. Et si le langage est exagéré, alors l'ordre de tuer des nourrissons n'a pas été donné au sens où il est écrit.
+- **Attaque tentée :** Pas d'erreur décisive. Il manque une étape : l'argument passe de « ordre terrible » à « ordre impossible pour un être bon » sans exclure que Dieu ait eu le droit de confier cette tâche et une raison suffisante de le faire. (type : logique, force : faible)
+- **Défense tentée :** En 1 Samuel 15, l'ordre est donné au nom de Dieu, il nomme l'enfant et le nourrisson, et la raison annoncée est une faute commise par Amalek à la sortie d'Égypte, des générations plus tôt. Un nourrisson n'y a aucune part. Même si Dieu a le droit de reprendre la vie, un être parfaitement bon n'use pas d'un droit pour punir un innocent de la faute d'un ancêtre, ni en le faisant tuer par des hommes. Il n'a donc pas donné cet ordre.
+- **Faits contrôlés :** Selon Swinburne, Dieu a le droit de prendre la vie et de confier cette tâche à d'autres ; Morriston répond qu'un Dieu parfaitement bon et sage n'exercerait pas un « droit » de commander un génocide sans très bonnes raisons. La citation de Swinburne porte sur les Cananéens ; Morriston note qu'il semble avoir oublié Amalek (1 Samuel 15). [exact] ; Le Talmud prête à Saül l'objection (les hommes ont péché, mais les bêtes ? les adultes ont péché, mais les enfants ?) ; une voix du ciel lui répond « Ne sois pas juste à l'excès » (Ecclésiaste 7,16). [exact] ; Morriston accorde par hypothèse le droit invoqué par Swinburne, puis répond qu'un Dieu bon et sage ne l'exercerait pas sans très bonnes raisons ; il juge très mauvaises les raisons données par les textes (Cananéens et Amalécites) et très peu plausibles celles de Swinburne et Stump. [exact]
+- **Sources ajoutées :** S-3229, S-3230
 
 ## O-121 La loi de Moïse autorise l'esclavage
 
@@ -570,7 +584,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-122, version 2 (lot R-08)
 
-**Verdict en vigueur :** Tient (Claude : ouvert ; Codex : tient). Il ne change pas.
+**Verdict de la version 2 :** Tient (Claude : ouvert ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque replace l'épisode après la règle sur la faute commise par mépris de Dieu. La défense répond que cela explique la gravité, pas la mise à mort.
 - **Réponse, version 2 :** « Dieu fait lapider un homme qui ramasse du bois » décrit l'acte, mais pas la faute telle que le texte la présente. Juste avant, Nombres 15 distingue les erreurs involontaires et la faute commise « la main levée », c'est-à-dire par mépris de Dieu. Le récit suit aussitôt et peut en être l'exemple. Dans cette alliance, violer le sabbat est une révolte publique contre l'autorité qui fonde le peuple. L'argument devrait donc s'en prendre à cette peine pour révolte religieuse, au lieu de laisser croire à une affaire de bois. Cette précision explique la gravité donnée à l'acte. Elle ne montre pas que la mort était une peine juste : la difficulté morale demeure.
@@ -581,6 +595,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** La faute « la main levée » explique la gravité donnée au geste, sans montrer que la mort était juste. Le conflit porte sur une prémisse morale : une révolte religieuse sans victime peut-elle mériter la mort quand Dieu est le législateur ?
 - **Motif de Codex :** Même en admettant un défi délibéré à l’alliance, la réponse explique pourquoi le geste est grave sans justifier la mise à mort. Elle ne dit pas pourquoi une sanction qui épargne la vie aurait été insuffisante.
 - **Sources ajoutées :** S-3108, S-3109
+
+### O-122, version 3 (lot R-15)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** Notre ancien texte disait que la peine naissait dans ce récit : c'était faux, elle était déjà dans l'Exode. L'homme n'a pas été surpris ; mais la règle elle-même est attribuée à Dieu.
+- **Élément neuf :** Exode 31, 14-15 lu en hébreu et le Talmud (Sanhédrin 78b) : la mort pour le travail du sabbat était déjà annoncée par Dieu. Cela corrige une erreur de notre ancienne réplique, et montre que ce cas n'est pas isolé.
+- **Argument corrigé :** La loi de Moïse prévoit la mort, souvent par lapidation (à coups de pierres), pour l'idolâtrie, l'adultère ou un fils rebelle. Exode 31.14 la prévoit aussi pour le travail du sabbat. En Nombres 15.32-36, un homme ramasse du bois ce jour-là, et Dieu lui-même ordonne de le lapider. Ce n'est pas une coutume tolérée : selon le texte, la règle et son application viennent de Dieu. Une telle peine, pour une faute sans victime, n'est pas digne d'un Dieu juste et bon.
+- **Réponse, version 3 :** L'homme n'a pas été puni par surprise. La peine est annoncée deux fois dans l'Exode, et le Talmud comprend que Moïse la connaissait : il ignorait seulement comment l'appliquer. Dans le livre des Nombres, le récit suit une règle sur les fautes commises « la main levée », c'est-à-dire en défi ouvert. Le sabbat était le signe de l'alliance de tout un peuple : le rompre ainsi, c'était rejeter ce qui tenait ce peuple ensemble, et le tort n'était donc pas « sans victime ». La tradition juive a ensuite entouré la peine de mort de tant de conditions qu'elle devenait presque impossible. On peut trouver la peine terrible, et penser qu'elle appartenait à un temps. Dire qu'elle est injuste suppose qu'aucune faute contre Dieu ne mérite la mort, ce que ce texte nie.
+- **Réplique, version 3 :** La révolte explique pourquoi l'acte est jugé grave, pas pourquoi il faut tuer. Le récit ne dit d'ailleurs pas que cet homme a défié Dieu. L'idée d'une éducation par étapes marche quand une loi freine une violence déjà là. Ici, selon la Bible, la peine de mort pour le travail du sabbat est annoncée par Dieu en Exode, puis appliquée sur son ordre. Le Talmud comprend ainsi l'histoire : Moïse savait que l'homme devait mourir, il ignorait seulement de quelle manière. Quant à la rareté des exécutions, la Michna rapporte qu'un tribunal qui tue une fois en sept ans, ou en soixante-dix, est dit destructeur. Cela honore ces rabbins, mais ne justifie pas l'ordre du récit.
+- **Attaque tentée :** Pas d'erreur décisive. L'argument présente la mort comme une décision prise pour ce seul geste, alors que la loi l'avait déjà annoncée publiquement (Exode 31,14-15 ; 35,2). Le condamné n'est pas puni par surprise. (type : logique, force : moyenne)
+- **Défense tentée :** En Nombres 15, Dieu ordonne en personne la lapidation d'un homme qui a ramassé du bois le jour du sabbat. Ce n'est pas un accident : Exode 31,14 avait déjà fixé la mort pour ce travail, aussi par une parole de Dieu. La règle et son application viennent donc toutes deux de lui, dans le récit. Même si le geste est une révolte, il ne blesse personne. Tuer pour une faute religieuse sans victime n'est pas digne d'un Dieu juste et bon.
+- **Faits contrôlés :** Selon une baraïta citée en Sanhédrin 78b, Moïse savait que l'homme au bois devait mourir (Exode 31,14), mais ignorait par quel mode d'exécution (Nombres 15,34). [exact] ; Exode 31,14-15 prévoit la mort pour qui profane le sabbat (v. 14, « mot yumat ») et pour qui y travaille (v. 15) ; le v. 14 ajoute le retranchement. [exact] ; Exode 31,14 fixe la mort pour qui profane le sabbat (« mot yumat ») et dit que celui qui y travaille sera retranché de son peuple ; le v. 15 ajoute la mort pour celui-ci. [exact] ; Selon le Talmud, Moïse savait que l'homme devait mourir, à cause d'Exode 31,14, mais ignorait par quel genre de mort. [exact]
+- **Sources ajoutées :** S-3231, S-3232
 
 ## O-123 Dieu demande ou accepte des sacrifices humains (Isaac, la fille de Jephté)
 
