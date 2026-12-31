@@ -5,8 +5,8 @@ etat: prouve
 portee: general
 etiquettes: equipe, agents, coupure
 date: 2026-12-28
-servi: 1
-servi_le: 2026-12-29
+servi: 2
+servi_le: 2026-12-31
 ---
 
 **Ce qui s'est passé.** La session Codex de la partie 3 s’est arrêtée avant son message final, mais son fichier était complet et valide.
