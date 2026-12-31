@@ -146,7 +146,8 @@ function ajouter(fichier) {
   const lot = lire(fichier);
   const charger = f => existsSync(resolve(donnees, f)) ? lire(resolve(donnees, f)) : [];
   mkdirSync(donnees, { recursive: true });
-  const autres = charger('arguments.json').filter(e => e.lot !== lot.lot);
+  // Un ajout à un lot existant garde ses autres entrées : seules celles du fichier sont remplacées.
+  const remplacees = new Set(lot.entrees.map(e => e.id)), autres = charger('arguments.json').filter(e => !remplacees.has(e.id));
   const entrees = lot.entrees.map(e => ({ ...e, lot: lot.lot, sens: LOTS[lot.lot].sens }));
   ecrire(resolve(donnees, 'arguments.json'), [...autres, ...entrees].sort((a, b) => a.id.localeCompare(b.id)));
   // Les juges ne voient ni le verdict de l'auteur, ni les sources (elles trahissent parfois le camp).

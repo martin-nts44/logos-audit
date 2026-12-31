@@ -3,7 +3,7 @@ titre: "Objections de fond, troisième série"
 domaine: "epistemologie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "codex"
+verifie_par: "aucun"
 confiance: "moyenne"
 derniere_maj: "2026-12-31"
 tags: [recherche, dieu, dossier, contre]
@@ -11,7 +11,7 @@ tags: [recherche, dieu, dossier, contre]
 
 # Objections de fond, troisième série
 
-8 objections **contre Dieu**. Règles et bilan : [[Dossier_Dieu_Bilan]]. Fiche écrite par `dossier.mjs` : corriger les données, pas ce fichier.
+10 objections **contre Dieu**. Règles et bilan : [[Dossier_Dieu_Bilan]]. Fiche écrite par `dossier.mjs` : corriger les données, pas ce fichier.
 
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
@@ -23,6 +23,8 @@ tags: [recherche, dieu, dossier, contre]
 | O-304 | Le Zohar n’a pas été écrit par Shimon bar Yohaï au IIe siècle | Tient |
 | O-305 | Les papyrus conservés de Joseph Smith ne contiennent pas le livre d’Abraham | Tient |
 | O-306 | Un concile a condamné un pape comme hérétique : l’enseignement d’un pape peut donc égarer | Tient |
+| O-307 | Un être parfait n’aurait pas besoin qu’on l’adore | Pas encore jugé |
+| O-308 | Des habitants sur d’autres mondes ruineraient la foi chrétienne | Pas encore jugé |
 
 ## O-299 Exister n’est pas une qualité de plus : on ne peut pas tirer Dieu de sa définition
 
@@ -175,6 +177,28 @@ tags: [recherche, dieu, dossier, contre]
 - **Sources :** S-5877, S-5878, S-5880
 
 - **Rectificatif du 2026-12-31 (relecture critique de Codex, contrôlé dans l'article de Chapman) :** La réponse dit que la faute d'Honorius est de n'avoir pas tranché. C'est incomplet : dans la même lettre, il écrit aussi « nous confessons une seule volonté de notre Seigneur Jésus-Christ », la formule même qui sera condamnée. Selon John Chapman et le pape Jean IV, il voulait seulement exclure deux volontés contraires.
+
+## O-307 Un être parfait n’aurait pas besoin qu’on l’adore
+
+**Pas encore jugé**
+
+- **Vise :** L’idée d’un Dieu parfait qui demande à être adoré ; pas l’existence d’un Dieu qui ne demanderait rien
+- **L'objection** (Question courante ; C. S. Lewis l’expose avant d’y répondre, Reflections on the Psalms, 1958) : Celui qui réclame sans cesse des louanges passe pour vaniteux. Or, dans beaucoup de religions, Dieu demande à être adoré. De deux choses l’une. Ou bien il en a besoin : il lui manque alors quelque chose, et il n’est pas parfait. Ou bien il n’en a pas besoin : pourquoi alors l’exiger, parfois sous menace ? Chez un humain, on y verrait de l’orgueil. L’écrivain chrétien C. S. Lewis a lui-même décrit cette image pénible d’un Dieu qui réclamerait nos louanges comme une personne vaniteuse attend des compliments. Un être vraiment bon préférerait sans doute que l’on aide les autres. Un Dieu qui veut être adoré ressemble donc beaucoup à un roi humain, en plus grand.
+- **Réponse** (philosophie, theologie) : Les textes visés disent justement que Dieu n’a besoin de rien. « Si j’avais faim, je ne te le dirais pas », lit-on au psaume 50. Dans les Actes des apôtres, Paul dit que Dieu n’est pas servi comme s’il avait besoin de quoi que ce soit (17, 25). Le Coran parle de même : « Je ne cherche pas d’eux une subsistance » (51, 57). L’adoration servirait donc à l’homme, pas à Dieu. Lewis ajoute que louer fait partie de la joie. Quand on admire une personne ou un paysage, le dire achève le plaisir. Enfin, demander une chose sans en avoir besoin n’est pas toujours de la vanité : un parent peut demander le respect pour le bien de l’enfant. Si Dieu est le bien lui-même, l’adorer, c’est se tourner vers le bien.
+- **Réplique :** Cela répond à « Dieu est vaniteux », mais pas à tout. Si l’adoration est bonne pour nous, on comprend un conseil. On comprend moins un ordre, et encore moins une peine pour celui qui, de bonne foi, n’est pas convaincu. Le Coran dit d’ailleurs que les hommes n’ont été créés que pour adorer Dieu (51, 56) : ce n’est plus un bienfait parmi d’autres. L’exemple du parent a aussi sa limite, car un bon parent se réjouit de voir son enfant devenir bon, même si l’enfant l’oublie. On peut donc demander une chose sans en avoir besoin, et ce côté du dilemme tombe. L’autre demeure : un être parfaitement bon peut-il en punir le refus ? Reste une question plus étroite et sérieuse : pourquoi l’exiger ?
+- **Ce qui changerait le verdict :** Un texte central disant que Dieu a besoin d’être adoré renforcerait l’objection. Une raison claire pour laquelle l’exigence elle-même est un bien l’affaiblirait encore.
+- **Sources :** S-5881, S-5882, S-5883, S-5889
+
+## O-308 Des habitants sur d’autres mondes ruineraient la foi chrétienne
+
+**Pas encore jugé**
+
+- **Vise :** La foi chrétienne en un salut donné une fois, sur la Terre ; pas l’existence de Dieu, ni les religions qui n’ont pas d’incarnation
+- **L'objection** (Thomas Paine, The Age of Reason, première partie, 1794) : En 1794, Thomas Paine regarde le ciel. S’il existe autant de mondes que d’étoiles, écrit-il, l’histoire chrétienne devient petite et ridicule. Pourquoi le créateur de millions de mondes viendrait-il mourir dans le nôtre ? Et les autres ? Ou bien Dieu délaisse tous les autres pour venir mourir ici. Ou bien le Fils de Dieu va de monde en monde, dans une suite sans fin de morts, et c’est absurde. Paine conclut que les deux croyances ne peuvent pas tenir dans le même esprit. Aujourd’hui, on connaît plus de six mille planètes autour d’autres étoiles. La découverte d’un autre peuple intelligent ferait donc tomber une foi centrée sur la Terre.
+- **Réponse** (theologie, philosophie, science) : Des croyants ont pris cette question au sérieux. José Funes, alors directeur de l’Observatoire du Vatican, disait en 2008 que d’autres êtres intelligents ne contrediraient pas la foi : les exclure, ce serait mettre des limites à la liberté de Dieu. Il ajoutait que ces êtres pourraient n’avoir pas péché. Et pour lui, même s’ils avaient péché, l’unique incarnation pourrait aussi leur profiter. Paine n’envisage que deux cas. Il en existe d’autres : un seul acte peut valoir pour tous, ou Dieu peut agir autrement ailleurs. Dans une enquête de Ted Peters, en 2008, environ neuf personnes sur dix refusent l’idée qu’une telle découverte mettrait leurs croyances en crise. Et, à ce jour, on n’a trouvé personne.
+- **Réplique :** L’enquête dit ce que des gens prévoient de ressentir, pas ce qui est vrai. Et la question de Paine reste ouverte pour les chrétiens. Si d’autres êtres ont péché, sont-ils sauvés par une mort survenue ici, dont ils n’ont peut-être jamais entendu parler ? Répondre « Dieu a pu agir autrement » est possible, mais les textes cités ne précisent pas ce qu’il aurait fait pour eux. Pourtant, « difficile à accorder » ne veut pas dire « impossible à accorder ». Paine soutenait que les deux idées ne tiennent pas dans le même esprit. Cette thèse forte tombe, puisqu’on peut les tenir ensemble sans se contredire. Il reste une gêne réelle pour ceux qui lient le salut de tous à la seule descendance d’Adam.
+- **Ce qui changerait le verdict :** La découverte d’un peuple intelligent, et ce qu’il croirait lui-même ; ou un texte fondateur qui exclut d’autres mondes habités.
+- **Sources :** S-5884, S-5885, S-5886, S-5887, S-5888, S-5890
 
 ## Liens du coffre
 - [[00_INDEX]]
