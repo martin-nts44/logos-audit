@@ -1,5 +1,5 @@
 ---
-titre: "Dernière série de la nuit, pour Dieu"
+titre: "Témoins, textes anciens et expérience, pour Dieu ou pour une religion"
 domaine: "epistemologie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
@@ -9,7 +9,7 @@ derniere_maj: "2026-12-31"
 tags: [recherche, dieu, dossier, pour]
 ---
 
-# Dernière série de la nuit, pour Dieu
+# Témoins, textes anciens et expérience, pour Dieu ou pour une religion
 
 8 arguments **pour Dieu**. Règles et bilan : [[Dossier_Dieu_Bilan]]. Fiche écrite par `dossier.mjs` : corriger les données, pas ce fichier.
 

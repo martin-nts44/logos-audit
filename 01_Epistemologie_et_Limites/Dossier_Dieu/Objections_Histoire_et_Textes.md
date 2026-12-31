@@ -1,5 +1,5 @@
 ---
-titre: "Dernière série de la nuit, contre Dieu ou contre une doctrine"
+titre: "Histoire et textes anciens, contre Dieu ou contre une doctrine"
 domaine: "epistemologie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
@@ -9,7 +9,7 @@ derniere_maj: "2026-12-31"
 tags: [recherche, dieu, dossier, contre]
 ---
 
-# Dernière série de la nuit, contre Dieu ou contre une doctrine
+# Histoire et textes anciens, contre Dieu ou contre une doctrine
 
 8 objections **contre Dieu**. Règles et bilan : [[Dossier_Dieu_Bilan]]. Fiche écrite par `dossier.mjs` : corriger les données, pas ce fichier.
 

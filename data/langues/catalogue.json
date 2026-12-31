@@ -28,15 +28,15 @@
  },
  "{0} arguments": {
   "page": "/arguments",
-  "ex": "429 arguments"
+  "ex": "445 arguments"
  },
  "{0} arguments, chacun lu par deux juges. Ces nombres décrivent notre collection. Ils ne mesurent pas les chances que Dieu existe.": {
   "page": "/statistiques",
-  "ex": "429 arguments, chacun lu par deux juges. Ces nombres décrivent notre collection. Ils ne mesurent pas les chances que Dieu existe."
+  "ex": "445 arguments, chacun lu par deux juges. Ces nombres décrivent notre collection. Ils ne mesurent pas les chances que Dieu existe."
  },
  "{0} autres arguments revus": {
   "page": "/avancement",
-  "ex": "179 autres arguments revus"
+  "ex": "186 autres arguments revus"
  },
  "{0} heures": {
   "page": "/confidentialite",
@@ -277,7 +277,7 @@
   "page": "/images"
  },
  "Artemisia Gentileschi, {0}-{1}": {
-  "page": "/proposer?type=contestation&argument=O-012",
+  "page": "/proposer",
   "ex": "Artemisia Gentileschi, 1638-1639"
  },
  "Artemisia Gentileschi, {0}-{1}. L'artiste se peint elle-même au travail.": {
@@ -457,7 +457,7 @@
   "page": "/cette-page-n-existe-pas"
  },
  "Chacun a-t-il touché une partie de la même chose ?": {
-  "page": "/arguments/O-002"
+  "page": "/textes"
  },
  "Chaque argument a ses tableaux, choisis selon son sujet et la religion dont il parle. Ils posent une question. Ils ne disent jamais qui a raison.": {
   "page": "/images"
@@ -624,7 +624,7 @@
  },
  "Côté sources, {0} sur {1} ont été ouvertes et contrôlées.": {
   "page": "/statistiques",
-  "ex": "Côté sources, 1 369 sur 1 370 ont été ouvertes et contrôlées."
+  "ex": "Côté sources, 1 451 sur 1 452 ont été ouvertes et contrôlées."
  },
  "Couleurs": {
   "page": "/"
@@ -794,7 +794,7 @@
  },
  "Désaccord : {0} sur {1}": {
   "page": "/statistiques",
-  "ex": "Désaccord : 10 sur 429"
+  "ex": "Désaccord : 10 sur 445"
  },
  "Détail de la comparaison non affiché : une des traductions comparées est protégée par le droit d'auteur.": {
   "page": "/textes/L-037"
@@ -1011,8 +1011,11 @@
  "Histoire": {
   "page": "/debat"
  },
+ "Histoire et textes anciens, contre Dieu ou contre une doctrine": {
+  "page": "/"
+ },
  "Il faut un compte gratuit, et le message est public : n'y mettez rien de privé. <1>Charte</1>": {
-  "page": "/proposer?type=contestation&argument=O-012"
+  "page": "/proposer"
  },
  "Il ne prouve pas tout ce qu'il annonce, mais il en reste quelque chose.": {
   "page": "/"
@@ -1340,7 +1343,7 @@
   "page": "/contact"
  },
  "Le formulaire du site n'est pas encore ouvert. En attendant, écrivez-nous sur GitHub.": {
-  "page": "/proposer?type=contestation&argument=O-012"
+  "page": "/proposer"
  },
  "Le grand Ebussuud enseignant le droit": {
   "page": "/"
@@ -1636,15 +1639,15 @@
  },
  "Même verdict : {0}": {
   "page": "/statistiques",
-  "ex": "Même verdict : 400"
+  "ex": "Même verdict : 416"
  },
  "Même verdict : {0} sur {1}": {
   "page": "/statistiques",
-  "ex": "Même verdict : 400 sur 429"
+  "ex": "Même verdict : 416 sur 445"
  },
  "Même verdict : {0}. Un cran d'écart : {1}. Désaccord : {2}. Total : {3}.": {
   "page": "/statistiques",
-  "ex": "Même verdict : 400. Un cran d'écart : 19. Désaccord : 10. Total : 429."
+  "ex": "Même verdict : 416. Un cran d'écart : 19. Désaccord : 10. Total : 445."
  },
  "Même verdict : il est retenu.": {
   "page": "/methode"
@@ -1717,7 +1720,7 @@
  },
  "Nous avons essayé {0} fois de faire changer un verdict, avec un meilleur argument ou une meilleure réponse. {1} tentatives ont été rejugées : {2} ont changé le verdict, {3} non.": {
   "page": "/statistiques",
-  "ex": "Nous avons essayé 236 fois de faire changer un verdict, avec un meilleur argument ou une meilleure réponse. 187 tentatives ont été rejugées : 82 ont changé le verdict, 105 non."
+  "ex": "Nous avons essayé 248 fois de faire changer un verdict, avec un meilleur argument ou une meilleure réponse. 194 tentatives ont été rejugées : 84 ont changé le verdict, 110 non."
  },
  "Nous gardons le moins possible, le moins longtemps possible.": {
   "page": "/confidentialite"
@@ -1981,7 +1984,7 @@
   "page": "/arguments?q=zzzz"
  },
  "Proposer sur GitHub": {
-  "page": "/proposer?type=contestation&argument=O-012"
+  "page": "/proposer"
  },
  "Proposer un argument": {
   "page": "/"
@@ -1990,7 +1993,7 @@
   "page": "/contact"
  },
  "Proposez un argument, une réponse, une source ou une correction. Pas de compte, e-mail facultatif.": {
-  "page": "/proposer?type=contestation&argument=O-012"
+  "page": "/proposer"
  },
  "Proposez un argument, une source ou une correction. Vous recevrez un lien pour suivre votre proposition, même sans donner d'e-mail.": {
   "page": "/avancement"
@@ -2285,6 +2288,9 @@
  "Taille du texte": {
   "page": "/"
  },
+ "Témoins, textes anciens et expérience, pour Dieu ou pour une religion": {
+  "page": "/"
+ },
  "tentatives de renverser un verdict": {
   "page": "/avancement"
  },
@@ -2412,7 +2418,7 @@
   "page": "/charte"
  },
  "Un avis sur Dieu peut révéler une croyance. Avant de garder de tels textes, nous voulons finir la protection des données et la faire relire.": {
-  "page": "/proposer?type=contestation&argument=O-012"
+  "page": "/proposer"
  },
  "Un bouddha assis, entouré de dizaines de petites scènes dans un paysage vert et bleu.": {
   "page": "/images"
@@ -2435,7 +2441,7 @@
  },
  "Un cran d'écart : {0} sur {1}": {
   "page": "/statistiques",
-  "ex": "Un cran d'écart : 19 sur 429"
+  "ex": "Un cran d'écart : 19 sur 445"
  },
  "Un cran d'écart : nous gardons le plus prudent, donc le plus favorable à l'argument attaqué.": {
   "page": "/methode"
