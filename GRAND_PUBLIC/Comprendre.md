@@ -38,8 +38,8 @@ On peut par contre tester des affirmations plus précises. « Prier à distance 
 
 | | Réfuté | Affaibli | Ouvert | Tient | Juges en désaccord | Total |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Objections **contre** Dieu | 20 | 119 | 47 | 60 | 8 | 254 |
-| Arguments **pour** Dieu | 30 | 80 | 17 | 12 | 0 | 139 |
+| Objections **contre** Dieu | 24 | 124 | 48 | 68 | 8 | 272 |
+| Arguments **pour** Dieu | 33 | 84 | 17 | 12 | 1 | 147 |
 
 <!-- fin du bilan -->
 

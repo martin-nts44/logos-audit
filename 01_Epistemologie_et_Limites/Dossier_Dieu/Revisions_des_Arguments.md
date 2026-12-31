@@ -272,15 +272,15 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 
 | | Résolus au départ | Résolus à la fin |
 | :--- | ---: | ---: |
-| Contre Dieu | 132 sur 190 | 232 sur 254 |
-| Pour Dieu | 55 sur 65 | 128 sur 139 |
+| Contre Dieu | 132 sur 190 | 248 sur 272 |
+| Pour Dieu | 55 sur 65 | 135 sur 147 |
 
-**Arguments nouveaux : 164** (82 contre, 82 pour), dont 138 jugés.
+**Arguments nouveaux : 164** (82 contre, 82 pour), dont 164 jugés.
 
 | Nouveaux | Réfuté | Affaibli | Ouvert | Tient | Désaccord |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| Contre Dieu | 6 | 23 | 14 | 15 | 6 |
-| Pour Dieu | 18 | 35 | 12 | 7 | 2 |
+| Contre Dieu | 10 | 28 | 15 | 23 | 6 |
+| Pour Dieu | 21 | 39 | 12 | 7 | 3 |
 
 **Second passage : 85 entrées**, 85 rejugées, 35 verdicts changent. Faits contrôlés : 255, dont 207 exacts, 45 imprécis, 3 faux, 0 non vérifiables. Cartes d'arguments ouverts : 53. Sans élément neuf : 2.
 

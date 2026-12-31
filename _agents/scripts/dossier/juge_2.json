@@ -1599,6 +1599,66 @@
   "alerte": ""
  },
  {
+  "id": "O-275",
+  "verdict": "affaibli",
+  "motif": "Le survivant cité par Josèphe a reçu des soins après avoir été détaché. Son cas établit une possibilité, sans rendre probable le réveil de Jésus au tombeau dans les conditions décrites.",
+  "alerte": ""
+ },
+ {
+  "id": "O-276",
+  "verdict": "refute",
+  "motif": "Deux fouilles distinctes indiquent que le site était habité au premier siècle. Le silence de Josèphe sur un petit village ne suffit donc pas à mettre en cause le récit de l’enfance de Jésus.",
+  "alerte": "Nazareth aurait été déserte au début du premier siècle."
+ },
+ {
+  "id": "O-277",
+  "verdict": "refute",
+  "motif": "Le calcul suppose deux mesures exactes du même cercle, alors que le bord évasé peut être plus large que le corps de la cuve. On ne peut donc attribuer au récit une égalité mathématique qu’il n’énonce pas.",
+  "alerte": ""
+ },
+ {
+  "id": "O-278",
+  "verdict": "affaibli",
+  "motif": "Les déclarations égyptiennes attestent que plusieurs interdits étaient déjà connus. Ces règles très répandues ne permettent ni de retrouver un emprunt précis ni d’exclure que la révélation les rappelle.",
+  "alerte": ""
+ },
+ {
+  "id": "O-279",
+  "verdict": "refute",
+  "motif": "La célébration chrétienne existait avant que les Anglais lui donnent le nom de leur mois. Même si ce nom venait d’une déesse, il ne pourrait expliquer la naissance de la fête.",
+  "alerte": ""
+ },
+ {
+  "id": "O-280",
+  "verdict": "affaibli",
+  "motif": "Orose rapporte que des chrétiens ont vidé des armoires de temples, sans identifier les livres ni préciser leur sort. Ce témoignage laisse une part de responsabilité possible dans la perte de livres, sans établir la destruction de la grande bibliothèque.",
+  "alerte": ""
+ },
+ {
+  "id": "O-281",
+  "verdict": "refute",
+  "motif": "Les autopsies autorisées contredisent l’interdiction générale prêtée à Boniface VIII. Les travaux de Buridan suffisent aussi à démentir un arrêt de la recherche.",
+  "alerte": "Le décret sur le transport des dépouilles est présenté à tort comme une interdiction générale de la dissection."
+ },
+ {
+  "id": "O-282",
+  "verdict": "affaibli",
+  "motif": "Le tribut et le statut inférieur ont pu peser sur les choix religieux bien après les conquêtes. La lenteur des conversions en Iran et le rôle du commerce en Indonésie empêchent d’attribuer toute la diffusion de l’islam à la force.",
+  "alerte": ""
+ },
+ {
+  "id": "O-283",
+  "verdict": "tient",
+  "motif": "Le bien-être observé dans des sociétés peu croyantes contredit l’idée qu’une foi largement partagée soit indispensable. Les autres facteurs de bien-être empêchent surtout d’attribuer ce succès à l’incroyance.",
+  "alerte": ""
+ },
+ {
+  "id": "O-284",
+  "verdict": "affaibli",
+  "motif": "La longue histoire de l’hostilité chrétienne aux Juifs aide à comprendre comment Hitler a pu faire appel à ces préjugés. Ses discours publics ne tranchent ni sa foi personnelle ni la question de savoir si le nazisme découle du christianisme.",
+  "alerte": ""
+ },
+ {
   "id": "O-287",
   "verdict": "tient",
   "motif": "Sur une infinité de tranches égales, aucune probabilité commune ne donne un total égal à un. Fixer des bornes ou privilégier certaines valeurs abandonne précisément l’hypothèse visée.",
@@ -1644,6 +1704,54 @@
   "id": "O-294",
   "verdict": "tient",
   "motif": "Pour conclure qu’il y a une source du monde, la preuve doit garder un sens commun à « il y a » jusque dans sa conclusion. Écarter toute description positive de cette source ne dispense pas d’affirmer qu’elle existe.",
+  "alerte": ""
+ },
+ {
+  "id": "O-299",
+  "verdict": "tient",
+  "motif": "Même si on classe l’existence parmi les perfections, la définition dit seulement ce qui serait vrai de tout être qui y répondrait. Il reste à établir qu’un tel être existe.",
+  "alerte": ""
+ },
+ {
+  "id": "O-300",
+  "verdict": "ouvert",
+  "motif": "Guo Xiang admet que les choses puissent exister sans cause ultime, tandis que son critique exige une raison même pour l’ensemble. Aucune des deux positions ne justifie ce choix de façon décisive, et un auteur sans commencement reste possible.",
+  "alerte": ""
+ },
+ {
+  "id": "O-301",
+  "verdict": "tient",
+  "motif": "Une règle très courte peut décrire une foule de cas. Le coût supplémentaire pour repérer notre univers limite les prédictions, mais le seul nombre d’univers ne permet toujours pas de comparer les deux hypothèses.",
+  "alerte": ""
+ },
+ {
+  "id": "O-302",
+  "verdict": "tient",
+  "motif": "Aucun des livres ne fournit la liste complète, et des croyants qui se disent guidés par l’Esprit retiennent des listes différentes. La possibilité d’avoir choisi les bons livres laisse entière la question de la garantie fournie par le texte seul.",
+  "alerte": ""
+ },
+ {
+  "id": "O-303",
+  "verdict": "tient",
+  "motif": "Les communautés qui prient sans objet consacré suffisent à contredire la nécessité universelle de cet objet. Le recours à des mots imagés dans la prière ne change rien à cet exemple.",
+  "alerte": ""
+ },
+ {
+  "id": "O-304",
+  "verdict": "tient",
+  "motif": "Les mots ibériques et les vers d’un poète du XIe siècle excluent que le texte actuel ait été entièrement écrit au IIe siècle. Les ajouts proposés par la défense laissent place à des traditions plus anciennes.",
+  "alerte": ""
+ },
+ {
+  "id": "O-305",
+  "verdict": "tient",
+  "motif": "Un des fragments conservés est un texte funéraire pour Hor et la figure appelée « Pharaon » est identifiée à Isis. Ni un autre rouleau ni une révélation ne rétabliraient la correspondance avec ces pièces vérifiables.",
+  "alerte": ""
+ },
+ {
+  "id": "O-306",
+  "verdict": "tient",
+  "motif": "Le concile a condamné la réponse officielle d’Honorius, même si sa faute se limitait à laisser faire. Le désaccord entre Hefele et Chapman montre aussi la difficulté de reconnaître une définition infaillible dans cette lettre.",
   "alerte": ""
  },
  {
@@ -2506,5 +2614,53 @@
   "verdict": "affaibli",
   "motif": "Le soin que prend Matthieu à expliquer le baptême montre le poids d’un récit reçu. Comme Marc pouvait avoir intérêt à mettre Jean en scène, la gêne de Matthieu ne suffit pas à établir l’origine historique de ce récit.",
   "alerte": ""
+ },
+ {
+  "id": "P-168",
+  "verdict": "affaibli",
+  "motif": "Écarter les nombres ne suffit à désigner un esprit que si la liste des candidats est complète. L’expérience de la volonté donne une piste, sans établir qu’elle puisse agir hors du temps.",
+  "alerte": ""
+ },
+ {
+  "id": "P-169",
+  "verdict": "affaibli",
+  "motif": "Collins précise les lois dont son mécanisme a besoin, sans montrer que seule une gamme étroite de lois conviendrait. Il reste à expliquer quels univers ce mécanisme produirait et à quelle fréquence.",
+  "alerte": ""
+ },
+ {
+  "id": "P-170",
+  "verdict": "tient",
+  "motif": "Les versions orales de l’aventure de Hogg sont restées proches sur plusieurs décennies, même si le récit avait déjà changé au départ. Quarante ans de transmission ne suffisent donc pas à conclure que le noyau d’un récit a disparu.",
+  "alerte": ""
+ },
+ {
+  "id": "P-171",
+  "verdict": "refute",
+  "motif": "Le pécari échappe à la liste prise au sens mondial, et le texte cité ne revendique même pas cette portée. Limiter les exemples à la région ôte au raisonnement la connaissance extraordinaire qu’il attribue à l’auteur.",
+  "alerte": "Le lièvre est présenté comme un ruminant au sens zoologique."
+ },
+ {
+  "id": "P-172",
+  "verdict": "refute",
+  "motif": "Même si « tout connaître » donne une limite précise au savoir, tous les êtres pourraient rester en dessous. Les différences de savoir entre eux ne permettent donc pas de déduire que l’un atteint cette limite.",
+  "alerte": ""
+ },
+ {
+  "id": "P-173",
+  "verdict": "affaibli",
+  "motif": "La sélection peut favoriser des organes qui fonctionnent ensemble sans que chacun connaisse le rôle des autres. Le temps seul ne suffit pas, mais rien ne montre encore que les lois nécessaires à ce processus aient été voulues.",
+  "alerte": ""
+ },
+ {
+  "id": "P-174",
+  "verdict": "affaibli",
+  "motif": "Les récits antérieurs à 1975 montrent que certains traits communs précèdent la vogue du sujet. Ces ressemblances ne permettent pas de distinguer une réaction commune du cerveau de la perception d’un même lieu.",
+  "alerte": ""
+ },
+ {
+  "id": "P-175",
+  "verdict": "refute",
+  "motif": "Sans observation ancienne indépendante à comparer aux positions calculées, le programme décrit ne pouvait déceler le décalage. Les deux durées circulaient déjà avant la création de la NASA.",
+  "alerte": "La découverte des 23 heures 20 et des 40 minutes est attribuée à tort aux ordinateurs de la NASA."
  }
 ]
