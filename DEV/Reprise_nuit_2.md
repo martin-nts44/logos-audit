@@ -32,19 +32,21 @@ Consigne : `C:\Users\PC\.t3-personal\projects\logos-audit\Consigne_nuit_2.md`. C
 ## En cours (agents lancés, voir _tmp/lots/)
 | Tâche | Sortie attendue | Modèle |
 | :--- | :--- | :--- |
-| R-14 attaque et défense | R-14_attaque.json, R-14_defense.json | Opus moyen |
-| R-15 attaque et défense | R-15_attaque.json, R-15_defense.json | Opus moyen |
-| Contrôle A16 (lot rendu) | A16_controles.json | Sonnet moyen |
-| Recherche A17 | A17.json | Opus moyen |
-| Site : version simple et tableaux des 26 nouveaux | _tmp/langues/fr-simple/rendu_fiches_01.json, au-fil.ts | Sonnet moyen |
+| R-14 : choix écrit (R-14_choix.json), contrôle en cours | R-14_controles.json | Sonnet moyen |
+| R-15 : attaque rendue, défense en cours | R-15_defense.json | Opus moyen |
+| Contrôles A16 et A17 (lots rendus et relus) | A16_controles.json, A17_controles.json | Sonnet moyen |
+| Thèses modestes : A19 pour (10), A20 contre (4) | A19.json, A20.json | Opus moyen |
+| Site : relecture des 26 fiches simples par une seconde IA | data/langues/fr-simple/contenu.json | Opus bas |
+
+Trois fichiers Lean faits (le maximum) : Caillou, Mal_Possible, Explication_Possible.
 
 ## Prochaine action exacte
-1. R-14, R-15 : `faits`, vérificateur Sonnet, choix écrit par l'orchestrateur, `assembler`, `a_juger`, commit, juge Claude neuf.
-2. A16, A17 : contrôle, `integrer_lot.mjs`, `nouvelles J-05`, commit, juge Claude neuf.
+1. R-14, R-15 : ajuster le choix selon le contrôle, `assembler`, `verifier`, `a_juger`, commit, juge Claude neuf.
+2. A16, A17, puis A19, A20 (après contrôle) : `integrer_lot.mjs`, `nouvelles J-05`, `J-06`, commit, juge Claude neuf. Dans P-088, dire que le pas d'Oppy est vérifié en Lean.
 3. 03:04 : Codex sur toutes les feuilles en attente (3 feuilles par agent au plus). Puis `integrer_nouvelles`, `fiches`, commit.
-4. Ouverts des deux juges : une carte pour chacun.
-5. Site : version simple relue par une seconde IA, puis 17 langues, 2 agents au plus.
-6. Vague suivante : A19 (pour, thèses modestes : P-052 et le principe de raison, etc.), A20 et A21.
+4. Ouverts des deux juges : une carte pour chacun (consigne_cartes.md, commande `revisions.mjs cartes`).
+5. Site : traduire les 26 fiches (16 langues, 2 agents au plus), puis la seconde série après 03:15.
+6. Équilibre visé : 30 contre, 30 pour après A20.
 
 ## À traduire à la fin (interface du site)
 « Ce qui décide » ; « Pourquoi un croyant peut garder sa position » ; « Pourquoi un incroyant peut garder la sienne » ; « Ce qui la rendrait plus probable » ; « Ce qui la rendrait moins probable » ; « Élément neuf ».
