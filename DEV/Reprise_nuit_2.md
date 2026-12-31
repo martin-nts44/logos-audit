@@ -27,27 +27,33 @@ Consigne : `C:\Users\PC\.t3-personal\projects\logos-audit\Consigne_nuit_2.md`. C
 - 02:38 A19 (10 pour) et A20 (4 contre), thèses modestes, ajoutées après contrôle. A21 (10 contre) et A22 (10 pour) écrits, contrôle en cours. Équilibre visé atteint : 40 contre, 40 pour.
 - 02:38 Site : 26 fiches traduites en 9 langues (en es pt de ru zh id tr ar).
 
+- 02:40 A21 et A22 ajoutés après contrôle. Dossier : 335 arguments, 40 contre et 40 pour ajoutés.
+- 02:41 Quota Claude mesuré par les journaux locaux : 8 % de la première fenêtre à 02:41. Six agents de nouveau permis.
+- 02:49 Site : 26 fiches en 15 langues ; 54 autres en version simple relue, en traduction.
+- 02:50 R-16 (12 objections qui tenaient, attaquées par la meilleure réponse publiée) assemblé et jugé par Claude.
+
 ## Feuilles des juges
 | Feuille | Claude | Codex |
 | :--- | :--- | :--- |
-| J-03 (6), J-04 (20), J-05 (20) | fait | attend 03:02 |
-| R-12, R-13, R-14 (12 + 10 témoins), R-15 (7 + 10 témoins) | fait | attend 03:02 |
-| J-06 (A19 et A20, 14) | en cours | attend 03:02 |
+| J-03 (6), J-04 (20), J-05 (20), J-06 (14), J-07 (20) | fait | attend 03:02 |
+| R-12, R-13, R-14 (22 lignes), R-15 (17), R-16 (22) | fait | attend 03:02 |
 
 ## En cours (agents lancés, voir _tmp/lots/)
 | Tâche | Sortie attendue | Modèle |
 | :--- | :--- | :--- |
-| Contrôle A21 et A22 (lots rendus et relus) | A21_A22_controles.json | Sonnet moyen |
-| Site : 26 fiches en he ur hi bn el la (reste syc) | data/langues/ | Sonnet bas |
+| R-17 (12 affaiblis, six par camp, tirés au sort) : attaque et défense | R-17_attaque.json, R-17_defense.json | Opus moyen |
+| Contrôle A23 et A24 (autres traditions, 8 + 8, rendus) | A23_A24_controles.json | Sonnet moyen |
+| Site : 54 fiches, 8 langues (Haiku) et 7 langues (Sonnet bas) | _tmp/langues/2-<code>, data/langues | |
 
 Trois fichiers Lean faits (le maximum) : Caillou, Mal_Possible, Explication_Possible.
 
 ## Prochaine action exacte
-1. A21, A22 : `integrer_lot.mjs` avec A21_A22_controles.json, ajouter Objections_Repandues_2 et Preuves_Repandues_2 à 00_INDEX.md, `nouvelles J-07`, commit, juge Claude neuf.
-2. 03:04 : Codex (gpt-6.3-astra, high) sur toutes les feuilles. D'abord R-12 à R-15 et J-03 à J-05, puis J-06 et J-07. Puis `integrer_nouvelles J-NN`, `fiches`, commit.
-3. Ouverts des deux juges : une carte pour chacun (consigne_cartes.md, `revisions.mjs cartes`).
-4. Site : seconde série (tout ce qui est après A18, et R-12 à R-15) : version simple, relecture, tableaux SUJETS, 16 langues, puis catalogue des phrases d'interface.
-5. Rapport, mémoire, journal à partir de 05:30.
+1. A23, A24 : `integrer_lot.mjs` avec A23_A24_controles.json, ajouter Objections_Autres_Traditions et Preuves_Autres_Traditions à 00_INDEX.md, `nouvelles J-08`, commit, juge Claude neuf.
+2. 03:04 : Codex (gpt-6.3-astra, high) sur toutes les feuilles : R-12 à R-16, J-03 à J-08. Puis `integrer_nouvelles J-NN`, `fiches`, commit.
+3. R-17 : faits, contrôle, choix, assembler, juges.
+4. Ouverts des deux juges : une carte pour chacun (consigne_cartes.md, `revisions.mjs cartes`).
+5. Site : troisième série (A23, A24, R-12 à R-17 une fois jugés), puis catalogue des phrases d'interface, puis syriaque.
+6. Rapport, mémoire, journal à partir de 05:30.
 
 ## À traduire à la fin (interface du site)
 « Ce qui décide » ; « Pourquoi un croyant peut garder sa position » ; « Pourquoi un incroyant peut garder la sienne » ; « Ce qui la rendrait plus probable » ; « Ce qui la rendrait moins probable » ; « Élément neuf ».
