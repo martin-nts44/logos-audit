@@ -1,6 +1,6 @@
 # Tous les arguments, sur une page
 
-367 arguments, une ligne chacun. Cliquez sur un titre pour lire l'argument, la réponse, la réplique, l'avis des deux juges et les sources.
+377 arguments, une ligne chacun, dont 10 pas encore jugés. Cliquez sur un titre pour lire l'argument, la réponse, la réplique, l'avis des deux juges et les sources.
 
 **Réfuté** : une erreur démontrable. **Affaibli** : ne prouve pas tout ce qu'il annonce. **Ouvert** : chaque camp peut raisonnablement garder sa position. **Tient** : pas de bonne réponse connue, contre la cible précise de l'argument.
 
@@ -502,3 +502,18 @@ Page écrite automatiquement. Pour comprendre la méthode : [Comprendre le proje
 | P-137 | [Le sang de saint Janvier redevient liquide : la science ne peut pas l’expliquer](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_3.md#p-137-le-sang-de-saint-janvier-redevient-liquide--la-science-ne-peut-pas-lexpliquer) | La liquéfaction comme preuve d’une action surnaturelle. Pas la piété envers le saint | Réfuté |
 | P-138 | [L’astronomie date la naissance de Rama : le Ramayana est de l’histoire](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_3.md#p-138-lastronomie-date-la-naissance-de-rama--le-ramayana-est-de-lhistoire) | La datation de Rama par le ciel décrit dans le texte. Ni la foi en Rama ni la valeur religieuse de l’épopée | Affaibli |
 | P-139 | [Les perles trouvées dans les cendres des maîtres prouvent leur réalisation](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_3.md#p-139-les-perles-trouvées-dans-les-cendres-des-maîtres-prouvent-leur-réalisation) | Les sharira comme preuve matérielle d’un accomplissement spirituel. Pas la vénération des reliques ni l’enseignement du Bouddha | Affaibli |
+
+## Pour Dieu : Affirmations répandues pour Dieu, quatrième série
+
+| Réf. | Argument | Ce qu'il vise | Verdict |
+| :--- | :--- | :--- | :--- |
+| P-144 | [Le nom de Dieu est inscrit dans notre ADN](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_4.md#p-144-le-nom-de-dieu-est-inscrit-dans-notre-adn) | L’existence d’un auteur divin qui aurait signé le corps humain de son nom hébreu | Pas encore jugé |
+| P-145 | [Le nombre d’or est la signature du Créateur](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_4.md#p-145-le-nombre-dor-est-la-signature-du-créateur) | L’existence d’un Créateur, à partir de la présence partout d’une même proportion | Pas encore jugé |
+| P-146 | [L’eau reçoit nos intentions et nos prières : ses cristaux le montrent](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_4.md#p-146-leau-reçoit-nos-intentions-et-nos-prières--ses-cristaux-le-montrent) | Une action de l’intention ou de la prière sur l’eau, à distance | Pas encore jugé |
+| P-147 | [L’âme pèse 21 grammes : on l’a mesuré](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_4.md#p-147-lâme-pèse-21-grammes--on-la-mesuré) | L’existence d’une âme qui quitte le corps à la mort, établie par la pesée | Pas encore jugé |
+| P-148 | [Il reste du carbone 14 dans les diamants : la Terre est jeune](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_4.md#p-148-il-reste-du-carbone-14-dans-les-diamants--la-terre-est-jeune) | L’âge de milliards d’années de la Terre, et par là la lecture d’une création récente de la Genèse | Pas encore jugé |
+| P-149 | [L’ossuaire de Jacques atteste l’existence de Jésus](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_4.md#p-149-lossuaire-de-jacques-atteste-lexistence-de-jésus) | L’existence historique de Jésus de Nazareth et de son frère, à partir d’un objet ancien | Pas encore jugé |
+| P-150 | [Des corps de saints restés intacts : Dieu les a préservés](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_4.md#p-150-des-corps-de-saints-restés-intacts--dieu-les-a-préservés) | Une intervention de Dieu qui empêche le corps de certains saints de se décomposer | Pas encore jugé |
+| P-151 | [L’athéisme demande autant de foi que la croyance](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_4.md#p-151-lathéisme-demande-autant-de-foi-que-la-croyance) | L’idée que seul le croyant doit justifier sa position, et l’athéisme comme position sans pari | Pas encore jugé |
+| P-152 | [À Zeitoun, des foules ont vu la Vierge au-dessus d’une église](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_4.md#p-152-à-zeitoun-des-foules-ont-vu-la-vierge-au-dessus-dune-église) | Une apparition surnaturelle de Marie, vue en public par des croyants de religions différentes | Pas encore jugé |
+| P-153 | [Les stigmates de Padre Pio sont inexplicables](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_4.md#p-153-les-stigmates-de-padre-pio-sont-inexplicables) | L’origine surnaturelle des plaies de Padre Pio | Pas encore jugé |
