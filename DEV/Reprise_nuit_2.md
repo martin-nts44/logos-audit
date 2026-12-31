@@ -38,28 +38,34 @@ Consigne : `C:\Users\PC\.t3-personal\projects\logos-audit\Consigne_nuit_2.md`. C
 ## Feuilles des juges
 J-03 à J-08 et R-12 à R-17 : les deux avis sont rangés. Prochaines feuilles : J-09 (A25, A26), R-18, R-19, puis J-10 (A27, A28).
 
-## En cours (agents lancés à 03:07, voir _tmp/lots/)
+- 03:12 24 cartes rangées (46 en tout). Rectificatifs : data/revisions/rectificatifs.json, affichés à côté du texte jugé (fiches et site).
+- 03:12 Quota Claude : 28 % de la fenêtre (elle finit vers 7h20), et il monte vite. Après A30, plus de grande recherche : garder de quoi juger, traduire et ranger.
+
+## En cours (agents lancés, voir _tmp/lots/)
 | Tâche | Sortie attendue | Modèle |
 | :--- | :--- | :--- |
-| Cartes des 24 arguments « ouvert » des deux juges | cartes_2.json, cartes_3.json | Opus moyen |
 | R-18 (10) et R-19 (8), nouvelles entrées en désaccord : attaque et défense | R-18_attaque.json, R-18_defense.json, R-19_… | Opus moyen |
 | Contrôle A25 et A26 (8 contre, 8 pour) | A25_A26_controles.json | Sonnet moyen |
-| Recherche A27 (10 contre, répandues) | A27.json | Sonnet moyen |
-| Site : 54 fiches, 8 langues (Haiku) et 7 langues (Sonnet bas) | _tmp/langues/2-<code>, data/langues | |
+| Recherche A27 (10 contre) et A28 (10 pour), répandues | A27.json, A28.json | Sonnet moyen |
+| Recherche A29 (8 contre, fond) | A29.json | Opus moyen |
+| Site : version simple de 83 fiches | _tmp/langues/fr-simple-4 | Sonnet bas |
+| Site : 54 fiches, 7 langues (reste el, la) | _tmp/langues/2-<code> | Sonnet bas |
 
-À lancer dès qu'une place se libère : A28 (10 pour, répandues, pistes écrites), puis A29 (contre, fond) et A30 (pour, fond), numéros déjà réservés dans dossier.mjs.
+À lancer dès qu'une place se libère : A30 (8 pour, fond, pistes écrites dans A30_pistes.md).
 
 Trois fichiers Lean faits (le maximum) : Caillou, Mal_Possible, Explication_Possible.
 
 ## Prochaine action exacte
-1. Cartes : relire, `revisions.mjs cartes _tmp/lots/cartes_2.json` puis cartes_3, `fiches`, commit.
-2. A25, A26 : `integrer_lot.mjs` avec A25_A26_controles.json, ajouter Objections_Repandues_3 et Preuves_Repandues_3 à 00_INDEX.md, `nouvelles J-09`, commit, juges Claude neuf et Codex.
-3. R-18, R-19 : faits, contrôle, choix, assembler, juges.
-4. Site : troisième série (A23 à A26, versions rejugées R-12 à R-17) en version simple vers 4h, relecture, traductions. Puis phrases d'interface, puis syriaque.
+1. A25, A26 : `integrer_lot.mjs` avec A25_A26_controles.json, ajouter Objections_Repandues_3 et Preuves_Repandues_3 à 00_INDEX.md, `nouvelles J-09`, commit, juges Claude neuf et Codex.
+2. R-18, R-19 : faits, contrôle, choix, assembler, juges.
+3. A27 à A30 : contrôle, ajout, feuilles J-10 et J-11, juges, cartes des « ouverts ».
+4. Site : relecture de fr-simple-4 par Opus bas, puis traduction en 15 langues ; une dernière série pour A25 à A30, R-18, R-19 ; puis phrases d'interface, puis syriaque.
 5. Rapport, mémoire, journal à partir de 05:30.
 
 ## À traduire à la fin (interface du site)
 « Ce qui décide » ; « Pourquoi un croyant peut garder sa position » ; « Pourquoi un incroyant peut garder la sienne » ; « Ce qui la rendrait plus probable » ; « Ce qui la rendrait moins probable » ; « Élément neuf ».
+
+Aussi : « Rectificatif » et sa note, titres des nouveaux lots.
 
 ## Défauts connus, à dire dans le rapport
 - R-15 : les répliques de O-093 (la main et la pomme) et O-150 (Lewis) répondent à un point absent de la critique affichée. Vu par le juge Claude. Texte non réécrit, car déjà lu.
