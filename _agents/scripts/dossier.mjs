@@ -21,7 +21,7 @@ const racine = fileURLToPath(new URL('../../', import.meta.url));
 const donnees = resolve(racine, '_agents/scripts/dossier');
 const sortie = resolve(racine, '01_Epistemologie_et_Limites/Dossier_Dieu');
 // Date de la dernière modification des données, à changer à la main : les fiches restent identiques d'un jour à l'autre.
-const JOUR = '2026-12-29';
+const JOUR = '2026-12-31';
 const lire = f => JSON.parse(readFileSync(f, 'utf8').replace(/^\uFEFF/, ''));
 const ecrire = (f, o) => writeFileSync(f, JSON.stringify(o, null, 1) + '\n');
 
@@ -46,6 +46,11 @@ export const LOTS = {
   // T-13 : quatre sujets restés en « doute » au tri de T-10, et des pistes nouvelles. Les versions 2 utilisent S-3001 à S-3699.
   A12: { sens: 'contre', titre: 'Objections nouvelles', fiche: 'Objections_Nouvelles', ids: ['O', 189, 196], src: [3700, 3749] },
   A13: { sens: 'pour', titre: 'Arguments nouveaux pour Dieu', fiche: 'Preuves_Nouvelles', ids: ['P', 64, 71], src: [3750, 3799] },
+  // T-19 (session 2) : 12 numéros et 50 sources réservés par lot ; un numéro resté vide n'est pas une erreur.
+  A14: { sens: 'contre', titre: 'Affirmations répandues contre Dieu, vérifiées', fiche: 'Objections_Repandues', ids: ['O', 197, 208], src: [5001, 5050] },
+  A15: { sens: 'pour', titre: 'Affirmations répandues pour Dieu, vérifiées', fiche: 'Preuves_Repandues', ids: ['P', 72, 83], src: [5051, 5100] },
+  A16: { sens: 'contre', titre: 'Objections de fond, seconde série', fiche: 'Objections_de_Fond', ids: ['O', 209, 220], src: [5101, 5150] },
+  A17: { sens: 'pour', titre: 'Arguments de fond pour Dieu, seconde série', fiche: 'Preuves_de_Fond', ids: ['P', 84, 95], src: [5151, 5200] },
 };
 
 const numero = id => Number(id.slice(2));

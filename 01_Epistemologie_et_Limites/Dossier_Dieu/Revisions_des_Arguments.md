@@ -248,7 +248,7 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 
 **Ce qui ne se négocie pas.** Même sévérité pour croyants, athées et chaque religion. « Réfuté » exige une erreur démontrable et l'accord des deux juges. Un seul nouveau jugement par entrée pendant la session : on ne rejuge pas jusqu'à obtenir le verdict voulu. On n'affaiblit pas un argument pour mieux le battre. Zéro réfutation nouvelle est un résultat honnête.
 
-**Second passage (lots R-12 et suivants, sources S-3152 à S-3699).**
+**Second passage (lots R-12 et suivants, sources numérotées de 3152 à 3699).**
 - Permis seulement avec un **élément neuf** : un fait ou une source absents des versions précédentes, une lecture dans la langue d'origine, un calcul refait, un pas vérifié en Lean, ou une cible mieux précisée. Sinon : « rien de neuf trouvé », avec ce qui a été cherché (`data/revisions/sans_neuf.json`), et pas de nouveau jugement.
 - Ordre et lots, fixés maintenant. **R-12** : neuf désaccords qui portent sur un fait ou un exemple (O-022, O-047, O-085, O-097, O-109, O-110, O-132, O-164, O-170), avec P-003, P-007, P-011 pour mêler les camps. **R-13** : O-002, O-003, O-005, O-012, O-029, O-064, O-067, O-113, O-145, O-152, P-040, P-052. **R-14** : O-155, O-167, O-187, O-011, O-051, O-056, O-057, O-072, O-079, O-087, O-089, P-056. **R-15** : O-093, O-120, O-122, O-126, O-150, O-162, O-180, puis celles qui tiennent.
 - **Trois désaccords portent sur la cible** (O-088, O-090, O-172) : l'ancienne entrée garde son texte et son verdict ; deux entrées nouvelles, thèse forte et thèse modeste, la complètent.
@@ -257,7 +257,7 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 
 **Jugement.** Un Claude neuf (Opus 5.6, effort moyen) et Codex (gpt-6.3-astra, effort élevé), les mêmes toute la nuit, à l'aveugle. Dix témoins par lot de second passage. Il reste 51 témoins jamais utilisés ; ensuite, on reprend ceux des lots les plus anciens. Un lot où un juge redonne moins de 80 % de ses propres verdicts est marqué « fragile ». Si Codex manque, le lot attend.
 
-**Arguments nouveaux (lots A14 et suivants, O-197 et P-072 et suivants, sources à partir de S-5001, 50 numéros par lot).** Deux chercheurs par vague, un par camp, même consigne, même nombre. Autant d'entrées pour que contre, à deux près, sur toute la session, thèses resserrées comprises. Au moins un tiers hors du christianisme. Un argument faible n'entre que si beaucoup de gens l'emploient vraiment, preuve à l'appui. Une reformulation est écartée et notée.
+**Arguments nouveaux (lots A14 et suivants, O-197 et P-072 et suivants, sources à partir de 5001, 50 numéros par lot).** Deux chercheurs par vague, un par camp, même consigne, même nombre. Autant d'entrées pour que contre, à deux près, sur toute la session, thèses resserrées comprises. Au moins un tiers hors du christianisme. Un argument faible n'entre que si beaucoup de gens l'emploient vraiment, preuve à l'appui. Une reformulation est écartée et notée.
 
 **Horaire.** Dernier lot lancé si sa durée mesurée, plus 10 minutes, tient avant 6h05. Après 6h00, plus aucun argument nouveau ni attaque. Ce qui n'est pas jugé à 6h15 est rangé dans `data/attente_nuit_2/`.
 

@@ -8,7 +8,7 @@ Consigne : `C:\Users\PC\.t3-personal\projects\logos-audit\Consigne_nuit_2.md`. C
 - **Demande du responsable** : un ou deux agents dédiés au site, à côté des autres, sans attendre 4h30.
 
 ## Fait
-- 01:35 Règles écrites (section 3 de Revisions_des_Arguments), T-19 ouvert.
+- 01:25 Règles écrites (section 3 de Revisions_des_Arguments), T-19 ouvert.
 
 ## En cours
 
