@@ -69,6 +69,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Le désaccord porte sur ce qui suffit pour commencer une relation consciente. Une prière adressée à un interlocuteur dont on espère seulement l’existence peut compter comme un premier contact ou comme une recherche encore sans réponse.
 - **Sources ajoutées :** S-185
 
+### O-026, ce qui décide
+
+- **Prémisses :** Un Dieu parfaitement aimant est toujours ouvert à une relation avec qui ne la refuse pas. ; Cette relation doit être consciente et réciproque. ; On ne peut pas la commencer sans croire que Dieu existe. ; Des gens ne croient pas, sans aucune résistance de leur part. ; Prémisse que personne ne dit : chercher ou espérer Dieu n’est pas encore être en relation avec lui.
+- **Prémisse décisive :** On ne peut pas commencer une relation consciente avec Dieu sans croire déjà qu’il existe.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Daniel Howard-Snyder défend l’idée d’une foi sans croyance ferme : on peut agir, prier et faire confiance en supposant que Dieu existe, sans en être convaincu. Un chercheur sincère pourrait donc déjà commencer une relation. Son doute ne prouverait pas que Dieu lui a fermé la porte.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** John Schellenberg répond qu’une relation personnelle est consciente et réciproque : on sait qu’on y est. On ne peut donc même pas la commencer sans croire que l’autre existe. Et comme on ne choisit pas de croire, un Dieu qui se tait rend cette relation impossible au chercheur sincère.
+- **Ce qui la rendrait plus probable :** Montrer que, dans les relations humaines, parler à quelqu’un dont on doute de l’existence ne compte jamais comme une relation, même quand il existe vraiment et entend.
+- **Ce qui la rendrait moins probable :** Des exemples clairs, admis des deux camps, de relations commencées dans le doute sur l’existence de l’autre, comme des messages échangés avec un inconnu peut-être imaginaire.
+- **Sources de la carte :** S-185
+
 ## O-027 La croyance en Dieu suit la carte du monde
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
@@ -97,6 +107,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** La carte inégale de la croyance est un indice réel contre un Dieu voulant être connu de tous dès maintenant. Son poids dépend d'une prémisse disputée : un tel Dieu passerait-il ou non par la transmission humaine, avec ses retards ?
 - **Motif de Codex :** L’enquête porte bien sur la croyance, mais le mot « Dieu » peut changer de sens selon le pays. La force de l’écart dépend de ce qu’on pense qu’un Dieu aimant voudrait faire reconnaître à chacun malgré ces différences de culture.
 - **Sources ajoutées :** S-3036, S-3037, S-185
+
+### O-027, ce qui décide
+
+- **Prémisses :** La croyance en Dieu varie beaucoup d’un pays à l’autre. ; L’histoire et la culture expliquent bien cette carte. ; Un Dieu aimant voudrait être connu de tous. ; Prémisse que personne ne dit : ce Dieu voudrait être connu dès cette vie, et sans dépendre des autres humains.
+- **Prémisse décisive :** Un Dieu qui veut être connu de tous ne laisserait pas cette connaissance dépendre du pays de naissance.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** T. J. Mawson répond que Dieu peut vouloir plus encore que la foi naisse sans forcer la liberté humaine. Or les hommes sont libres de répandre la croyance ou de la freiner. Et si l’échéance fixée par Dieu est le jugement dernier, et non la mort, une carte inégale n’a rien de surprenant.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Stephen Maitzen soutient qu’une carte irrégulière a des causes irrégulières : l’histoire, la politique, la culture. Les raisons données pour l’incroyance, comme le besoin de mûrir, devraient jouer partout de la même façon. Il paraît donc peu probable qu’un Dieu juste ait favorisé certains peuples.
+- **Ce qui la rendrait plus probable :** Montrer qu’une connaissance de base de Dieu pouvait être donnée à tous sans réduire la liberté. Ou constater que l’écart entre pays reste fort quand on précise le sens du mot « Dieu ».
+- **Ce qui la rendrait moins probable :** Trouver, par des enquêtes précises, une croyance en un être suprême répartie presque également partout. Ou une doctrine ancienne, antérieure à l’objection, qui annonçait une rencontre après la mort.
+- **Sources de la carte :** S-185, S-3037
 
 ## O-028 Que deviennent ceux qui n’ont jamais entendu parler de Jésus ?
 

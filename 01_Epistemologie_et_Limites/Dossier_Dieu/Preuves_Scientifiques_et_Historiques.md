@@ -86,6 +86,16 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif de Codex :** Les bornes proposées par Barnes ont une justification physique, mais leur choix et la répartition des valeurs pèsent sur le résultat. Le désaccord porte sur la valeur de ce modèle pour estimer ce que donnerait un univers sans intention.
 - **Sources ajoutées :** S-028, S-3074, S-3075
 
+### P-027, ce qui décide
+
+- **Prémisses :** De petits changements de certaines constantes rendraient la vie impossible. ; Un tel réglage est très improbable sans intention. ; Il l’est beaucoup moins si un créateur voulait la vie. ; Prémisse que personne ne dit : les constantes auraient pu être autres, et l’on sait dans quelles limites et avec quelles chances.
+- **Prémisse décisive :** On peut donner une probabilité fiable aux constantes de la physique sans avoir observé d’autres univers.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Luke Barnes répond que toute théorie à constantes libres pose ce problème, et que la physique le règle déjà. Elle borne les valeurs par l’échelle de Planck, ou n’impose pas une répartition égale. Refuser ces probabilités pour le réglage obligerait donc à les refuser aussi dans des tests ordinaires.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Timothy McGrew et ses coauteurs soulignent que, si toute valeur réelle est possible à égalité, aucune probabilité ne peut être calculée : toute zone finie, petite ou énorme, reçoit zéro. Mark Colyvan et d’autres le disent aussi. Choisir des limites ou une autre répartition serait alors arbitraire.
+- **Ce qui la rendrait plus probable :** Une méthode de répartition admise en physique, qui réussit à prédire des constantes mesurées ensuite, et qui donne le même ordre de grandeur quel que soit le choix de départ.
+- **Ce qui la rendrait moins probable :** Une théorie plus profonde qui fixe les constantes sans aucune liberté. Ou la preuve que le résultat change du tout au tout selon la répartition choisie.
+- **Sources de la carte :** S-3074, S-028
+
 ## P-028 L’ordre du début de l’univers : une chance sur 10^(10^123)
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)

@@ -1,0 +1,401 @@
+[
+ {
+  "id": "O-006",
+  "premisses": [
+   "Un Dieu tout-puissant et parfaitement bon ne permet un mal que si un bien plus grand l’exige.",
+   "Nous ne connaissons aucun bien qui exigeait l’agonie du faon ou le meurtre de la fillette.",
+   "Prémisse que personne ne dit : si un tel bien existait, il serait à notre portée et nous le remarquerions probablement."
+  ],
+  "decisive": "Si un bien justifiait l’agonie du faon ou le meurtre de la fillette, nous le verrions probablement.",
+  "croyant": "Michael Bergmann répond que rien ne permet de croire que les biens connus de nous représentent bien tous les biens possibles. Stephen Wykstra ajoute une règle : ne rien voir ne compte que si l’on s’attendait à voir quelque chose. Or, entre un esprit humain et un Dieu qui sait tout, cette attente est douteuse.",
+  "incroyant": "William Rowe part de ce que nous savons : aucun bien connu ne justifierait ces deux maux. Il en tire que, probablement, aucun bien ne les justifie. Même si l’on trouvait une raison pour ces deux cas, il resterait selon lui déraisonnable de le croire de toutes les horreurs qui arrivent chaque jour.",
+  "plus": "Montrer que les biens connus de nous sont un bon échantillon des biens possibles. Ou montrer qu’un Dieu aimant ferait au moins sentir aux victimes qu’une raison existe, alors que beaucoup ne sentent rien.",
+  "moins": "Trouver des cas nets où un bien décisif est resté longtemps invisible à des gens attentifs et compétents, surtout en morale. Aucune observation ne peut compter directement les biens inconnus.",
+  "sources": [
+   "S-162",
+   "S-3083"
+  ]
+ },
+ {
+  "id": "O-007",
+  "premisses": [
+   "La douleur et le plaisir suivent surtout leur utilité pour survivre et se reproduire.",
+   "L’hypothèse d’une réalité indifférente à notre bien fait attendre ce fait.",
+   "Un Dieu bon ferait attendre autre chose : un lien entre la douleur et le bien moral.",
+   "Prémisse que personne ne dit : nous savons assez ce que ferait un Dieu bon pour comparer les deux attentes."
+  ],
+  "decisive": "Un Dieu bon donnerait probablement à la douleur un rôle moral visible, en plus de son rôle biologique.",
+  "croyant": "Peter van Inwagen propose une histoire que nous ne pouvons pas écarter : des êtres évolués comme nous exigeraient à peu près cette répartition de plaisirs et de douleurs, sauf dans un monde très irrégulier. Si elle est vraie, un Dieu bon laisserait lui aussi la douleur suivre la biologie.",
+  "incroyant": "Paul Draper compare deux hypothèses. Si rien ne se soucie de nous, la douleur suit la biologie et rien d’autre. Si un Dieu bon existe, on s’attend aussi à un rôle moral ou religieux. Or ce rôle ne se voit pas. Le fait observé est donc mieux prédit par l’indifférence, même s’il ne prouve rien à lui seul.",
+  "plus": "Un argument indépendant montrant qu’un être bon relierait la douleur à la vie morale, et que cela n’abîmerait pas les lois de la nature ni la liberté.",
+  "moins": "Une démonstration que des animaux complexes ne peuvent pas vivre sans une douleur réglée par la seule biologie. Ou la découverte d’un lien mesurable entre souffrance et progrès moral.",
+  "sources": [
+   "S-162",
+   "S-160"
+  ]
+ },
+ {
+  "id": "O-010",
+  "premisses": [
+   "L’évolution avance par la surproduction, la faim et la mort.",
+   "Des animaux conscients en souffrent, sans aucune faute.",
+   "Un Dieu bon choisirait une voie moins cruelle si elle donnait des êtres de même valeur.",
+   "Prémisse que personne ne dit : la valeur d’un être ne dépend pas de l’histoire qui l’a formé."
+  ],
+  "decisive": "Un tout-puissant pouvait obtenir des êtres de même valeur sans passer par des millions d’années de souffrance.",
+  "croyant": "Christopher Southgate soutient que, pour autant qu’on sache, seule l’évolution permet à des êtres complexes de devenir eux-mêmes sans intervention constante de Dieu. Bethany Sollereder ajoute que ces êtres sont inséparables de leur histoire : le modèle même d’un pélican vient de l’évolution.",
+  "incroyant": "L’objection de Mats Wahlberg sert ici l’incroyant : Dieu pourrait créer directement la copie exacte d’un pélican. Elle ne viendrait pas de l’évolution, et ce serait pourtant un pélican. L’évolution n’est donc pas la seule voie pour un tout-puissant, et ses millions d’années de morts restent à justifier.",
+  "plus": "Un modèle précis, avec d’autres lois, où apparaissent des êtres conscients sans prédation ni famine. Ou un bon argument pour dire qu’une copie exacte vaut l’original.",
+  "moins": "Une démonstration qu’aucun ensemble de lois ne donne la vie complexe sans pertes. Ou un bon argument pour dire qu’un être créé tout fait perdrait une valeur importante.",
+  "sources": [
+   "S-3019"
+  ]
+ },
+ {
+  "id": "O-014",
+  "premisses": [
+   "Le Dieu de l’alliance peut agir dans l’histoire et a délivré son peuple d’Égypte.",
+   "Aucun secours divin visible n’est venu à Auschwitz.",
+   "Un Dieu qui pouvait agir et ne l’a pas fait n’est pas bon en un sens que nous comprenons.",
+   "Prémisse que personne ne dit : une bonté que nous ne pouvons plus reconnaître ne mérite plus ce nom."
+  ],
+  "decisive": "La bonté d’un Dieu puissant doit nous rester un peu compréhensible, même devant Auschwitz.",
+  "croyant": "Michael Wyschogrod refuse cette exigence : selon lui, la foi juive croit depuis le début que Dieu peut faire ce qui est incompréhensible pour l’homme. Eliezer Berkovits donne un début de sens : Dieu se cache pour laisser l’homme libre, et il appelle cela un paradoxe tragique.",
+  "incroyant": "Hans Jonas, qui garde pourtant un Dieu sans toute-puissance, juge qu’un Dieu entièrement caché est une idée très peu juive. Pour lui, puissance absolue, bonté absolue et compréhension ne tiennent pas ensemble. Celui qui veut encore comprendre la bonté doit donc renoncer au Dieu tout-puissant.",
+  "plus": "Montrer que la Bible et la tradition demandent de juger les actes de Dieu avec nos mots de justice, comme Abraham devant Sodome. Ou montrer qu’une bonté incompréhensible ne dit plus rien.",
+  "moins": "Une raison claire qui distingue la sortie d’Égypte d’Auschwitz. Ou des textes centraux où la confiance reste entière sans aucune compréhension. Aucune observation ne peut trancher à elle seule.",
+  "sources": [
+   "S-3091",
+   "S-3152"
+  ]
+ },
+ {
+  "id": "O-015",
+  "premisses": [
+   "Dieu fait parfois des miracles ou exauce des prières.",
+   "Ces interventions ne détruisent ni la liberté ni les lois de la nature.",
+   "Il pouvait donc aussi intervenir contre le pire, et il ne l’a pas fait.",
+   "Prémisse que personne ne dit : un miracle est d’abord un secours, et un secours se doit à celui qui en a le plus besoin."
+  ],
+  "decisive": "Un Dieu bon qui fait des miracles devrait les répartir selon l’urgence du secours, et non selon leur valeur de signe.",
+  "croyant": "Samuel Clarke définit le miracle comme une œuvre inhabituelle faite pour prouver une doctrine ou confirmer l’autorité d’une personne. Dans ce sens, il n’est pas un service de secours. Sa rareté et son lieu dépendent alors du message à donner, et non de la gravité des malheurs.",
+  "incroyant": "Christine Overall soutient qu’un Dieu tout-puissant qui intervient déjà serait tenu, sous peine de défaut moral, d’intervenir plus souvent et plus équitablement. Le but de signe n’efface pas ce devoir : celui qui peut sauver et choisit un autre geste doit répondre de ceux qu’il a laissés.",
+  "plus": "Montrer que les récits de miracles les présentent surtout comme des gestes de pitié pour ceux qui souffrent. Ou montrer qu’un sauvetage de masse aurait été un signe au moins aussi clair.",
+  "moins": "Un critère connu d’avance, tiré de la doctrine, qui prédirait où les miracles ont lieu. Ou un argument montrant que des secours répétés détruiraient la liberté ou l’ordre du monde.",
+  "sources": [
+   "S-012"
+  ]
+ },
+ {
+  "id": "O-016",
+  "premisses": [
+   "Un certain mal peut servir à former le courage, l’effort et la bonté.",
+   "Un Dieu parfaitement bon ne permettrait pas beaucoup plus de mal que ce qui sert.",
+   "Notre monde contient bien plus de souffrance que ce minimum utile.",
+   "Prémisse que personne ne dit : nous pouvons imaginer un monde bien moins dur et savoir qu’il garderait tous les biens importants."
+  ],
+  "decisive": "De grandes masses de souffrance pouvaient disparaître sans perdre aucun bien important qui en dépende.",
+  "croyant": "John Hick pense qu’un monde qui forme des personnes doit contenir de vrais dangers et une vraie possibilité d’échec et de tragédie. Peter van Inwagen ajoute qu’il n’existe pas de quantité minimale de mal suffisante pour les buts de Dieu. Dire « il y en a trop » ne montre donc pas une faute.",
+  "incroyant": "Michael Tooley accorde que des épreuves peuvent former le caractère, mais il ne voit aucune raison pour qu’un bon milieu exige des souffrances horribles. Celles-ci ne tombent pas non plus sur ceux qui auraient le plus à apprendre. L’absence de seuil exact explique un peu trop de mal, pas un tel excès.",
+  "plus": "Des comparaisons réelles : là où la mort des enfants ou la famine ont presque disparu, vérifier que courage, entraide et sens de la vie n’ont pas baissé.",
+  "moins": "Des études solides montrant que ces biens reculent nettement quand la grande souffrance recule. Ou un argument montrant qu’un monde plus doux dès le départ perdrait un bien majeur.",
+  "sources": [
+   "S-3083",
+   "S-171",
+   "S-160"
+  ]
+ },
+ {
+  "id": "O-025",
+  "premisses": [
+   "On écarte un dieu mauvais parce que le monde contient trop de bien.",
+   "Les excuses données au Dieu bon se retournent en faveur du dieu mauvais.",
+   "Il faut donc traiter les deux dieux de la même façon.",
+   "Prémisse que personne ne dit : un dieu tout-puissant, qui sait tout et reste mauvais est une idée possible."
+  ],
+  "decisive": "Un être qui connaît parfaitement le bien, et que rien ne contraint, veut forcément ce bien.",
+  "croyant": "Richard Swinburne soutient que savoir parfait et liberté parfaite entraînent la bonté. Celui qui sait tout connaît les vérités morales et y trouve une raison d’agir ; rien ne l’empêche de la suivre. Un dieu tout-puissant et mauvais serait donc impossible, et la symétrie disparaît.",
+  "incroyant": "Stephen Law répond que son défi tient même si l’idée d’un dieu mauvais est contradictoire. Le bien visible dans le monde nous suffirait déjà pour le rejeter ; pourquoi le mal visible ne suffirait-il pas contre le Dieu bon ? De plus, Mark Murphy, cité par Stanford, rejette le lien posé par Swinburne.",
+  "plus": "Un argument montrant que reconnaître une vérité morale donne toujours une raison d’agir, sans exception possible chez un être lucide.",
+  "moins": "Des cas bien établis de personnes lucides, libres et sans trouble, qui voient le bien et restent froides. Cela ne serait qu’un indice : aucune observation ne porte sur un être qui sait tout.",
+  "sources": [
+   "S-3080",
+   "S-3081"
+  ]
+ },
+ {
+  "id": "O-026",
+  "premisses": [
+   "Un Dieu parfaitement aimant est toujours ouvert à une relation avec qui ne la refuse pas.",
+   "Cette relation doit être consciente et réciproque.",
+   "On ne peut pas la commencer sans croire que Dieu existe.",
+   "Des gens ne croient pas, sans aucune résistance de leur part.",
+   "Prémisse que personne ne dit : chercher ou espérer Dieu n’est pas encore être en relation avec lui."
+  ],
+  "decisive": "On ne peut pas commencer une relation consciente avec Dieu sans croire déjà qu’il existe.",
+  "croyant": "Daniel Howard-Snyder défend l’idée d’une foi sans croyance ferme : on peut agir, prier et faire confiance en supposant que Dieu existe, sans en être convaincu. Un chercheur sincère pourrait donc déjà commencer une relation. Son doute ne prouverait pas que Dieu lui a fermé la porte.",
+  "incroyant": "John Schellenberg répond qu’une relation personnelle est consciente et réciproque : on sait qu’on y est. On ne peut donc même pas la commencer sans croire que l’autre existe. Et comme on ne choisit pas de croire, un Dieu qui se tait rend cette relation impossible au chercheur sincère.",
+  "plus": "Montrer que, dans les relations humaines, parler à quelqu’un dont on doute de l’existence ne compte jamais comme une relation, même quand il existe vraiment et entend.",
+  "moins": "Des exemples clairs, admis des deux camps, de relations commencées dans le doute sur l’existence de l’autre, comme des messages échangés avec un inconnu peut-être imaginaire.",
+  "sources": [
+   "S-185"
+  ]
+ },
+ {
+  "id": "O-027",
+  "premisses": [
+   "La croyance en Dieu varie beaucoup d’un pays à l’autre.",
+   "L’histoire et la culture expliquent bien cette carte.",
+   "Un Dieu aimant voudrait être connu de tous.",
+   "Prémisse que personne ne dit : ce Dieu voudrait être connu dès cette vie, et sans dépendre des autres humains."
+  ],
+  "decisive": "Un Dieu qui veut être connu de tous ne laisserait pas cette connaissance dépendre du pays de naissance.",
+  "croyant": "T. J. Mawson répond que Dieu peut vouloir plus encore que la foi naisse sans forcer la liberté humaine. Or les hommes sont libres de répandre la croyance ou de la freiner. Et si l’échéance fixée par Dieu est le jugement dernier, et non la mort, une carte inégale n’a rien de surprenant.",
+  "incroyant": "Stephen Maitzen soutient qu’une carte irrégulière a des causes irrégulières : l’histoire, la politique, la culture. Les raisons données pour l’incroyance, comme le besoin de mûrir, devraient jouer partout de la même façon. Il paraît donc peu probable qu’un Dieu juste ait favorisé certains peuples.",
+  "plus": "Montrer qu’une connaissance de base de Dieu pouvait être donnée à tous sans réduire la liberté. Ou constater que l’écart entre pays reste fort quand on précise le sens du mot « Dieu ».",
+  "moins": "Trouver, par des enquêtes précises, une croyance en un être suprême répartie presque également partout. Ou une doctrine ancienne, antérieure à l’objection, qui annonçait une rencontre après la mort.",
+  "sources": [
+   "S-185",
+   "S-3037"
+  ]
+ },
+ {
+  "id": "O-052",
+  "premisses": [
+   "Un être tout-puissant peut faire tout ce qui est possible.",
+   "Mentir ou être cruel est une action possible.",
+   "Un Dieu bon par nature ne peut faire ni l’un ni l’autre.",
+   "Prémisse que personne ne dit : ne pas pouvoir mal agir, c’est manquer d’un pouvoir, et non être libre d’un défaut."
+  ],
+  "decisive": "Pouvoir mal agir est un vrai pouvoir, et non une simple possibilité d’échouer.",
+  "croyant": "Thomas d’Aquin répond que pécher, c’est manquer une action parfaite. Pouvoir pécher, c’est donc pouvoir échouer, ce qui est contraire à la toute-puissance. Dieu ne peut pas pécher parce qu’il est tout-puissant, et non malgré cela. Il ne lui manque aucune force, seulement un défaut.",
+  "incroyant": "Wes Morriston prend un état du monde très mauvais, par exemple que tous les êtres sensibles souffrent sans fin. Un être nécessairement bon ne peut le produire dans aucun monde possible. Un tout-puissant devrait pourtant en avoir le pouvoir. Le même être ne peut donc pas être les deux.",
+  "plus": "Une définition de la toute-puissance qui compte tous les effets qu’un être peut produire, et qui résiste aux paradoxes connus, comme celui de la pierre trop lourde.",
+  "moins": "Une définition qui exclut les êtres faibles sans exclure un Dieu incapable de mal, et qui ne soit pas faite exprès. C’est une question de concept : aucune observation ne peut la trancher.",
+  "sources": [
+   "S-3087",
+   "S-222"
+  ]
+ },
+ {
+  "id": "O-055",
+  "premisses": [
+   "Hier, Dieu savait sans erreur possible ce que je ferai demain.",
+   "Personne ne peut plus rien au passé.",
+   "Le savoir de Dieu entraîne mon acte à coup sûr.",
+   "Être libre, c’est pouvoir faire autrement.",
+   "Prémisse que personne ne dit : le savoir de Dieu est un fait passé comme les autres, qui ne dépend plus de mon choix."
+  ],
+  "decisive": "Ce que Dieu sait de mon acte futur est déjà fixé, exactement comme un fait passé ordinaire.",
+  "croyant": "Guillaume d’Ockham répond que la fixité du passé ne vaut pas pour tout le passé. La croyance de Dieu sur demain porte en partie sur demain : elle n’est pas encore un fait clos. Boèce refuse même le mot « hier » : Dieu n’est pas dans le temps, et son savoir n’appartient à aucun passé.",
+  "incroyant": "Nelson Pike a donné sa forme moderne à l’argument : si Dieu a cru hier, agir autrement demanderait de changer ce passé. L’article de Stanford juge qu’il est difficile de ne pas voir dans la solution d’Ockham une règle sur mesure. Quant à la sortie de Boèce, le même problème peut revenir avec un savoir hors du temps.",
+  "plus": "Une définition du « fait passé fixé », acceptée pour d’autres raisons, qui classe clairement les croyances de Dieu parmi ces faits.",
+  "moins": "Une définition indépendante qui les exclut sans penser d’abord à Dieu. Ou une bonne raison, tirée d’ailleurs, de placer Dieu hors du temps. Rien d’observable ne peut trancher.",
+  "sources": [
+   "S-212"
+  ]
+ },
+ {
+  "id": "O-063",
+  "premisses": [
+   "Un être omniscient connaît tous les faits.",
+   "L’heure qu’il est change sans cesse.",
+   "Celui dont le savoir change n’est pas immuable.",
+   "Prémisse que personne ne dit : « maintenant » désigne un trait du monde lui-même, et non la place de celui qui parle."
+  ],
+  "decisive": "« Il est midi maintenant » est un fait du réel lui-même, et non un simple point de vue.",
+  "croyant": "Paul Helm et Katherin Rogers renoncent à un présent privilégié. Tous les moments existent au même titre, et une description complète du temps ne change jamais. Dieu connaît donc sans changer toutes les dates et leur ordre. Il ne lui manque aucun fait, car « maintenant » n’en ajoute aucun.",
+  "incroyant": "Norman Kretzmann soutenait en 1966 qu’un être qui sait tout sait l’heure qu’il est, donc change. Il a retiré son accord en 1981, mais d’autres défendent encore l’argument, dont le croyant William Craig. Si le temps passe vraiment, un Dieu à la fois omniscient et immuable est exclu.",
+  "plus": "Une physique où un présent commun à tout l’univers joue un rôle réel. Ou un argument montrant que notre expérience du passage du temps ne peut pas être une illusion.",
+  "moins": "Le succès durable d’une physique sans présent privilégié, comme la lecture courante de la relativité, joint à une bonne explication de notre impression que le temps passe.",
+  "sources": [
+   "S-215",
+   "S-216"
+  ]
+ },
+ {
+  "id": "O-069",
+  "premisses": [
+   "Pour tout monde que Dieu peut créer, il en existe un meilleur.",
+   "Dieu aurait donc toujours pu faire mieux.",
+   "Un être dont l’œuvre est dépassable est lui-même dépassable.",
+   "Prémisse que personne ne dit : la règle « tu aurais pu mieux choisir » garde un sens quand aucun choix n’est le meilleur."
+  ],
+  "decisive": "Si l’œuvre d’un être pouvait être meilleure, l’être lui-même pouvait être meilleur.",
+  "croyant": "Bruce Langtry répond que, dans une suite sans fin, une bonne théorie du choix ne peut pas condamner toutes les options. Elle doit permettre de prendre un monde assez bon. L’œuvre peut alors être dépassée sans que le choix, ni celui qui choisit, soit moins bon.",
+  "incroyant": "William Rowe distingue la faute et la perfection. Dieu ne fait peut-être rien de mal en choisissant un monde moins bon qu’un autre. Mais son action reste dépassable, et un être dont l’action est dépassable l’est aussi. Or le Dieu parfait est, par définition, celui que rien ne peut dépasser.",
+  "plus": "Une théorie du choix dans une suite infinie d’options où prendre moins, sans aucun coût évité, montre toujours une bonté moindre.",
+  "moins": "Une théorie acceptée ailleurs, par exemple pour les choix infinis en économie, où deux agents également parfaits prennent des options inégales. Rien d’observable ne peut trancher.",
+  "sources": [
+   "S-213"
+  ]
+ },
+ {
+  "id": "O-071",
+  "premisses": [
+   "Jésus est une seule personne, vrai Dieu et vrai homme.",
+   "Dieu sait tout.",
+   "Jésus dit ignorer le jour de la fin.",
+   "Un même sujet ne peut pas savoir et ignorer la même chose.",
+   "Prémisse que personne ne dit : c’est la personne qui sait ou ignore, jamais sa nature."
+  ],
+  "decisive": "Savoir et ignorer se disent de la personne entière, et jamais selon l’une de ses natures seulement.",
+  "croyant": "Timothy Pawl précise le sens des phrases. « Le Christ sait tout » veut dire : il a une nature qui sait tout. « Le Christ a un savoir limité » veut dire : il a une nature au savoir limité. Comme il a deux natures, les deux phrases sont vraies ensemble, sans contradiction.",
+  "incroyant": "John Hick demande comment un même être peut avoir à la fois un savoir sans limite et un savoir limité. Dire « en tant que Dieu » et « en tant qu’homme » ne suffit pas : Thomas Senor montre que le même Christ est réellement les deux, et que les deux affirmations retombent donc sur lui.",
+  "plus": "Une preuve, tirée de l’étude de l’esprit, que deux ensembles complets de pensées font toujours deux sujets.",
+  "moins": "Un cas net, admis hors de la théologie, où une seule personne sait par une partie de son esprit ce qu’elle ignore par une autre. Les patients au cerveau divisé sont discutés dans ce sens, sans accord.",
+  "sources": [
+   "S-3060",
+   "S-218"
+  ]
+ },
+ {
+  "id": "O-083",
+  "premisses": [
+   "L’univers est immense, très ancien et presque partout mortel pour nous.",
+   "Les humains n’y occupent presque rien, depuis très peu de temps.",
+   "Un Dieu soucieux d’abord des humains aurait fait autrement.",
+   "Prémisse que personne ne dit : la place et la durée données à un être montrent l’importance qu’on lui accorde."
+  ],
+  "decisive": "Un Dieu soucieux d’abord des humains aurait fait un univers à leur échelle, en taille et en durée.",
+  "croyant": "C. S. Lewis, suivi par Paul Gould, refuse le lien entre taille et valeur : ni la bonté, ni la vérité, ni la beauté ne se mesurent avec une règle. Un ciel immense ne dit donc rien sur l’amour de Dieu pour nous. Selon Lewis, c’est surtout l’imagination moderne qui est devenue sensible à la grandeur.",
+  "incroyant": "L’argument de Nicholas Everitt porte sur ce qu’on attendrait d’un tel Dieu : un monde ni démesuré ni très ancien, où les humains tiennent une vraie place. La science a trouvé l’inverse. C’est pour lui un indice contre ce Dieu, pas une preuve.",
+  "plus": "Montrer que les textes religieux, avant l’astronomie moderne, annonçaient un monde jeune et fait à notre mesure, et que cette attente venait de l’idée même de Dieu.",
+  "moins": "Des textes anciens où des croyants attendaient déjà un monde immense à cause de Dieu. Ou des signes de vie consciente ailleurs, qui donneraient un autre sens à cette étendue.",
+  "sources": [
+   "S-3153",
+   "S-3154",
+   "S-242"
+  ]
+ },
+ {
+  "id": "O-099",
+  "premisses": [
+   "À pouvoir explicatif égal, l’hypothèse la plus simple est la plus probable.",
+   "Croyants et athées admettent tous l’univers et ses lois.",
+   "Le Dieu parfait ajoute un être très précis à cet univers.",
+   "Les indices ne penchent pas nettement en faveur de Dieu.",
+   "Prémisse que personne ne dit : chaque attribut de Dieu compte comme une affirmation de plus, et non comme une suite d’une seule idée."
+  ],
+  "decisive": "Un Dieu sans limites est une hypothèse chargée, faite de plusieurs affirmations risquées, et non une idée simple.",
+  "croyant": "Richard Swinburne juge plus simple d’expliquer le monde par les intentions d’une seule personne. L’explication scientifique, elle, s’arrête à d’innombrables objets qui ont tous, sans raison, les mêmes pouvoirs. Un seul point d’arrêt remplace alors une foule de points d’arrêt, sans perte d’explication.",
+  "incroyant": "Paul Draper compare le Dieu parfait à une idée plus modeste : le monde physique est venu avant les esprits et les a produits. Selon lui, cette seconde hypothèse est bien plus probable au départ. Si l’ensemble des indices ne favorise pas Dieu, son existence reste donc très improbable.",
+  "plus": "Une mesure de la simplicité qui compte les affirmations indépendantes et qui marche bien en science, appliquée ensuite à l’idée de Dieu.",
+  "moins": "Une démonstration que savoir, puissance et bonté parfaits découlent d’une seule propriété. Ou des cas scientifiques où une valeur sans limite est préférée parce qu’elle est plus simple.",
+  "sources": [
+   "S-025",
+   "S-026"
+  ]
+ },
+ {
+  "id": "O-141",
+  "premisses": [
+   "Jésus a bien prononcé les phrases de Marc 9,1 et 13,30.",
+   "« Cette génération » désigne les gens de son temps.",
+   "« Tout cela » comprend la venue finale du Fils de l’homme.",
+   "Cette fin n’est pas arrivée.",
+   "Prémisse que personne ne dit : l’annonce était ferme, sans condition cachée."
+  ],
+  "decisive": "Dans Marc 13,30, « tout cela » comprend la fin du monde, et pas seulement la ruine du Temple.",
+  "croyant": "N. T. Wright lit tout le chapitre comme une annonce de la ruine du Temple, arrivée en 70. R. T. France suit en partie cette lecture et note que « ce jour », au verset 32, ouvre un autre sujet, sans date. La promesse faite à cette génération se serait alors réalisée.",
+  "incroyant": "Dale Allison, dans la ligne d’Albert Schweitzer, voit en Jésus un prophète qui attendait la fin prochaine du monde. Il refuse de ramener les paroles sur la venue à la seule ruine du Temple. Selon le compte rendu de son livre, il ne sort pas de la conclusion que Jésus s’est trompé de date.",
+  "plus": "Des textes juifs du même temps où la venue sur les nuées désigne toujours la fin de l’histoire. Ou des écrits chrétiens anciens gênés par un retard sur cette promesse précise.",
+  "moins": "Des textes juifs du même temps où cette image désigne clairement la chute d’une ville ou d’un empire. Ou une preuve que les premiers lecteurs de Marc voyaient dans l’an 70 son accomplissement.",
+  "sources": [
+   "S-3155",
+   "S-3156"
+  ]
+ },
+ {
+  "id": "O-173",
+  "premisses": [
+   "L’Église enseigne que les actes homosexuels sont toujours mauvais.",
+   "Une relation aimante entre adultes consentants ne fait de tort à personne.",
+   "Un Dieu d’amour n’interdit pas ce qui n’est pas mauvais.",
+   "Prémisse que personne ne dit : en morale sexuelle, seuls comptent le tort, le consentement et l’amour, et non la forme de l’acte."
+  ],
+  "decisive": "Un acte sexuel aimant et consenti, qui ne fait de tort à personne, ne peut pas être moralement mauvais.",
+  "croyant": "Robert George soutient que le mariage est un bien particulier, dont la procréation est l’accomplissement naturel. L’acte du couple stérile garde la forme qui peut donner la vie ; d’autres actes ne l’ont jamais, même entre homme et femme. La règle viserait donc la forme de l’acte, et non les personnes.",
+  "incroyant": "Stephen Macedo demande pourquoi l’union d’un couple qui se sait stérile serait bonne, et celle d’un couple de même sexe mauvaise, alors que les deux vivent un amour durable. Si l’amour et le soutien mutuel suffisent au premier, ils devraient suffire au second. Des chrétiens défendent aussi cet avis.",
+  "plus": "Montrer que, dans tous les autres domaines, nous ne jugeons mauvais aucun acte sans tort ni injustice. Ou montrer que la différence biologique entre les actes n’a pas de poids moral.",
+  "moins": "Un argument non religieux convaincant qui donne un poids moral à la forme procréative, même chez un couple stérile. Des études sur le bien-être des couples peuvent éclairer le tort, pas trancher la règle.",
+  "sources": [
+   "S-331"
+  ]
+ },
+ {
+  "id": "P-010",
+  "premisses": [
+   "Tout fait qui aurait pu ne pas exister a une explication.",
+   "L’univers, pris en entier, aurait pu ne pas exister.",
+   "Une chose du même genre ne peut pas l’expliquer complètement.",
+   "Il faut donc un être qui ne pouvait pas ne pas exister.",
+   "Prémisse que personne ne dit : une explication complète n’oblige pas la chose expliquée à arriver."
+  ],
+  "decisive": "Tout fait qui aurait pu ne pas être a une explication, même l’univers pris en entier.",
+  "croyant": "Alexander Pruss tient ce principe pour évident. S’il était faux, nos propres perceptions pourraient surgir sans aucune raison, et nous ne pourrions même pas dire que c’est improbable. Il ajoute qu’expliquer n’est pas forcer : on comprend un choix libre par ses raisons, sans le rendre nécessaire.",
+  "incroyant": "Bertrand Russell répond que l’univers est là, et c’est tout. Peter van Inwagen, qui n’est pas athée, donne un argument de poids : une explication de tous les faits contingents ne peut être ni l’un d’eux, ni un fait nécessaire, sans quoi tout deviendrait nécessaire. Le principe serait donc faux.",
+  "plus": "Une démonstration que nier ce principe détruit aussi la confiance dans nos sens ou dans la science. Ou une théorie claire de l’explication qui n’oblige pas ce qu’elle explique.",
+  "moins": "Un cas incontestable de fait sans explication, par exemple en physique quantique si le hasard y est vraiment sans cause cachée. Ou une réponse impossible à l’argument de van Inwagen.",
+  "sources": [
+   "S-025",
+   "S-3072"
+  ]
+ },
+ {
+  "id": "P-013",
+  "premisses": [
+   "Nous avons un vécu : douleurs, couleurs, joies.",
+   "Ce vécu s’accorde bien avec notre comportement : la douleur accompagne ce que l’on fuit.",
+   "Sans créateur, cet accord serait une surprise ; avec un Dieu qui veut des êtres conscients, il est attendu.",
+   "Prémisse que personne ne dit : le vécu est une chose de plus que l’état du cerveau, reliée à lui par des lois qui auraient pu être autres."
+  ],
+  "decisive": "Le même état du cerveau aurait pu s’accompagner d’un autre vécu, ou d’aucun.",
+  "croyant": "Brian Cutter et Dustin Crummett comparent les lois qui relient cerveau et vécu à un réglage. On peut imaginer un monde où plaisir et douleur sont échangés, avec les mêmes gestes. L’accord observé était donc une possibilité parmi beaucoup d’autres, et l’évolution, qui trie les gestes, ne l’explique pas.",
+  "incroyant": "J. J. C. Smart soutient que la sensation est un processus du cerveau, et non une chose de plus. « Sensation » et « processus du cerveau » sont deux noms d’une même réalité, comme l’étoile du matin et celle du soir sont Vénus. Il n’y a alors aucun accord à régler, donc aucune surprise à expliquer.",
+  "plus": "Une preuve qu’aucune description complète du cerveau ne permet, même en principe, de déduire ce qui est ressenti.",
+  "moins": "Une théorie du cerveau qui déduise la qualité d’un vécu et fasse des prédictions vérifiées, par exemple sur des sensations nouvelles. L’échange de vécu deviendrait alors inconcevable, comme de l’eau sans H2O.",
+  "sources": [
+   "S-3065",
+   "S-3157"
+  ]
+ },
+ {
+  "id": "P-015",
+  "premisses": [
+   "Les lois de la logique sont vraies de toute nécessité.",
+   "Ces vérités existent, et existent donc nécessairement.",
+   "Une vérité parle de quelque chose.",
+   "Seul un esprit donne ce pouvoir de parler de quelque chose.",
+   "Prémisse que personne ne dit : « exister nécessairement » se dit d’une vérité comme d’une chose, et non comme d’une simple façon de parler."
+  ],
+  "decisive": "Rien ne peut parler du monde ou le représenter sans un esprit qui le pense.",
+  "croyant": "James Anderson et Greg Welty font du pouvoir de parler de quelque chose la marque propre du mental. Les lois de la logique ont ce pouvoir ; elles sont donc des pensées. Comme elles ne pouvaient pas ne pas exister, elles demandent un esprit qui existe lui aussi nécessairement.",
+  "incroyant": "Gottlob Frege refuse la prémisse : une pensée, au sens de ce qui est vrai ou faux, n’a pas besoin de propriétaire et existe même si aucun esprit ne la saisit. Autre sortie, celle de Jeff Speaks : ces contenus sont vrais ou faux, mais ne représentent rien. Aucune des deux ne demande un esprit éternel.",
+  "plus": "Une théorie du sens bien établie où toute représentation, même celle d’une carte ou d’un signal, tire son pouvoir d’un être qui pense.",
+  "moins": "Une bonne théorie où des choses sans esprit représentent vraiment le monde. Ou un accord pour dire que la logique n’a pas besoin d’objets. Rien d’observable ne tranche directement.",
+  "sources": [
+   "S-346",
+   "S-3158",
+   "S-3021"
+  ]
+ },
+ {
+  "id": "P-027",
+  "premisses": [
+   "De petits changements de certaines constantes rendraient la vie impossible.",
+   "Un tel réglage est très improbable sans intention.",
+   "Il l’est beaucoup moins si un créateur voulait la vie.",
+   "Prémisse que personne ne dit : les constantes auraient pu être autres, et l’on sait dans quelles limites et avec quelles chances."
+  ],
+  "decisive": "On peut donner une probabilité fiable aux constantes de la physique sans avoir observé d’autres univers.",
+  "croyant": "Luke Barnes répond que toute théorie à constantes libres pose ce problème, et que la physique le règle déjà. Elle borne les valeurs par l’échelle de Planck, ou n’impose pas une répartition égale. Refuser ces probabilités pour le réglage obligerait donc à les refuser aussi dans des tests ordinaires.",
+  "incroyant": "Timothy McGrew et ses coauteurs soulignent que, si toute valeur réelle est possible à égalité, aucune probabilité ne peut être calculée : toute zone finie, petite ou énorme, reçoit zéro. Mark Colyvan et d’autres le disent aussi. Choisir des limites ou une autre répartition serait alors arbitraire.",
+  "plus": "Une méthode de répartition admise en physique, qui réussit à prédire des constantes mesurées ensuite, et qui donne le même ordre de grandeur quel que soit le choix de départ.",
+  "moins": "Une théorie plus profonde qui fixe les constantes sans aucune liberté. Ou la preuve que le résultat change du tout au tout selon la répartition choisie.",
+  "sources": [
+   "S-3074",
+   "S-028"
+  ]
+ }
+]

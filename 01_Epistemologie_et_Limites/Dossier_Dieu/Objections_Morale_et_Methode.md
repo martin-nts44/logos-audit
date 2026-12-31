@@ -564,6 +564,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** L’enquête ne permet pas d’attribuer les tentatives de suicide à l’enseignement religieux. Le cas du couple stérile fait ressortir le désaccord moral sur la valeur de la forme procréative d’un acte quand aucune conception n’est possible et qu’aucun tort n’est établi.
 - **Sources ajoutées :** S-3084, S-3085
 
+### O-173, ce qui décide
+
+- **Prémisses :** L’Église enseigne que les actes homosexuels sont toujours mauvais. ; Une relation aimante entre adultes consentants ne fait de tort à personne. ; Un Dieu d’amour n’interdit pas ce qui n’est pas mauvais. ; Prémisse que personne ne dit : en morale sexuelle, seuls comptent le tort, le consentement et l’amour, et non la forme de l’acte.
+- **Prémisse décisive :** Un acte sexuel aimant et consenti, qui ne fait de tort à personne, ne peut pas être moralement mauvais.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Robert George soutient que le mariage est un bien particulier, dont la procréation est l’accomplissement naturel. L’acte du couple stérile garde la forme qui peut donner la vie ; d’autres actes ne l’ont jamais, même entre homme et femme. La règle viserait donc la forme de l’acte, et non les personnes.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Stephen Macedo demande pourquoi l’union d’un couple qui se sait stérile serait bonne, et celle d’un couple de même sexe mauvaise, alors que les deux vivent un amour durable. Si l’amour et le soutien mutuel suffisent au premier, ils devraient suffire au second. Des chrétiens défendent aussi cet avis.
+- **Ce qui la rendrait plus probable :** Montrer que, dans tous les autres domaines, nous ne jugeons mauvais aucun acte sans tort ni injustice. Ou montrer que la différence biologique entre les actes n’a pas de poids moral.
+- **Ce qui la rendrait moins probable :** Un argument non religieux convaincant qui donne un poids moral à la forme procréative, même chez un couple stérile. Des études sur le bien-être des couples peuvent éclairer le tort, pas trancher la règle.
+- **Sources de la carte :** S-331
+
 ## O-174 « Dieu est mort »
 
 **Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)

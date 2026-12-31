@@ -220,6 +220,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Le choix des lois rend légitime la question du long délai avant notre apparition. Encore faut-il juger qu’un créateur soucieux avant tout des humains préférerait les faire apparaître tôt et dans un espace à leur échelle.
 - **Sources ajoutées :** S-3076, S-242
 
+### O-083, ce qui décide
+
+- **Prémisses :** L’univers est immense, très ancien et presque partout mortel pour nous. ; Les humains n’y occupent presque rien, depuis très peu de temps. ; Un Dieu soucieux d’abord des humains aurait fait autrement. ; Prémisse que personne ne dit : la place et la durée données à un être montrent l’importance qu’on lui accorde.
+- **Prémisse décisive :** Un Dieu soucieux d’abord des humains aurait fait un univers à leur échelle, en taille et en durée.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** C. S. Lewis, suivi par Paul Gould, refuse le lien entre taille et valeur : ni la bonté, ni la vérité, ni la beauté ne se mesurent avec une règle. Un ciel immense ne dit donc rien sur l’amour de Dieu pour nous. Selon Lewis, c’est surtout l’imagination moderne qui est devenue sensible à la grandeur.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** L’argument de Nicholas Everitt porte sur ce qu’on attendrait d’un tel Dieu : un monde ni démesuré ni très ancien, où les humains tiennent une vraie place. La science a trouvé l’inverse. C’est pour lui un indice contre ce Dieu, pas une preuve.
+- **Ce qui la rendrait plus probable :** Montrer que les textes religieux, avant l’astronomie moderne, annonçaient un monde jeune et fait à notre mesure, et que cette attente venait de l’idée même de Dieu.
+- **Ce qui la rendrait moins probable :** Des textes anciens où des croyants attendaient déjà un monde immense à cause de Dieu. Ou des signes de vie consciente ailleurs, qui donneraient un autre sens à cette étendue.
+- **Sources de la carte :** S-3153, S-3154, S-242
+
 ## O-084 L'évolution explique le vivant sans concepteur
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
@@ -574,6 +584,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Le désaccord porte sur la mesure de la simplicité : Swinburne juge simple un être sans limites, Draper compte chaque attribut comme un risque. L'égalité des indices, condition posée par l'argument, est elle aussi contestée.
 - **Motif de Codex :** Même à indices égaux, le résultat dépend de la façon de mesurer la simplicité. La liste des attributs divins peut compter comme plusieurs exigences supplémentaires ou découler d’une seule idée de perfection sans limites.
 - **Sources ajoutées :** S-026
+
+### O-099, ce qui décide
+
+- **Prémisses :** À pouvoir explicatif égal, l’hypothèse la plus simple est la plus probable. ; Croyants et athées admettent tous l’univers et ses lois. ; Le Dieu parfait ajoute un être très précis à cet univers. ; Les indices ne penchent pas nettement en faveur de Dieu. ; Prémisse que personne ne dit : chaque attribut de Dieu compte comme une affirmation de plus, et non comme une suite d’une seule idée.
+- **Prémisse décisive :** Un Dieu sans limites est une hypothèse chargée, faite de plusieurs affirmations risquées, et non une idée simple.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Richard Swinburne juge plus simple d’expliquer le monde par les intentions d’une seule personne. L’explication scientifique, elle, s’arrête à d’innombrables objets qui ont tous, sans raison, les mêmes pouvoirs. Un seul point d’arrêt remplace alors une foule de points d’arrêt, sans perte d’explication.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Paul Draper compare le Dieu parfait à une idée plus modeste : le monde physique est venu avant les esprits et les a produits. Selon lui, cette seconde hypothèse est bien plus probable au départ. Si l’ensemble des indices ne favorise pas Dieu, son existence reste donc très improbable.
+- **Ce qui la rendrait plus probable :** Une mesure de la simplicité qui compte les affirmations indépendantes et qui marche bien en science, appliquée ensuite à l’idée de Dieu.
+- **Ce qui la rendrait moins probable :** Une démonstration que savoir, puissance et bonté parfaits découlent d’une seule propriété. Ou des cas scientifiques où une valeur sans limite est préférée parce qu’elle est plus simple.
+- **Sources de la carte :** S-025, S-026
 
 ## O-100 La mort de l'univers contredit l'idée d'un but
 

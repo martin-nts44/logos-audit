@@ -275,6 +275,16 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif de Codex :** Si une explication complète doit exclure toute autre issue, une cause nécessaire rendrait le monde nécessaire. L’exemple du choix libre permet de contester cette exigence, à condition de juger les raisons du choix suffisantes malgré les autres possibilités.
 - **Sources ajoutées :** S-025, S-3072
 
+### P-010, ce qui décide
+
+- **Prémisses :** Tout fait qui aurait pu ne pas exister a une explication. ; L’univers, pris en entier, aurait pu ne pas exister. ; Une chose du même genre ne peut pas l’expliquer complètement. ; Il faut donc un être qui ne pouvait pas ne pas exister. ; Prémisse que personne ne dit : une explication complète n’oblige pas la chose expliquée à arriver.
+- **Prémisse décisive :** Tout fait qui aurait pu ne pas être a une explication, même l’univers pris en entier.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Alexander Pruss tient ce principe pour évident. S’il était faux, nos propres perceptions pourraient surgir sans aucune raison, et nous ne pourrions même pas dire que c’est improbable. Il ajoute qu’expliquer n’est pas forcer : on comprend un choix libre par ses raisons, sans le rendre nécessaire.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Bertrand Russell répond que l’univers est là, et c’est tout. Peter van Inwagen, qui n’est pas athée, donne un argument de poids : une explication de tous les faits contingents ne peut être ni l’un d’eux, ni un fait nécessaire, sans quoi tout deviendrait nécessaire. Le principe serait donc faux.
+- **Ce qui la rendrait plus probable :** Une démonstration que nier ce principe détruit aussi la confiance dans nos sens ou dans la science. Ou une théorie claire de l’explication qui n’oblige pas ce qu’elle explique.
+- **Ce qui la rendrait moins probable :** Un cas incontestable de fait sans explication, par exemple en physique quantique si le hasard y est vraiment sans cause cachée. Ou une réponse impossible à l’argument de van Inwagen.
+- **Sources de la carte :** S-025, S-3072
+
 ## P-011 Sans Dieu, pas de devoirs moraux objectifs
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
@@ -362,6 +372,16 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif de Codex :** Si la douleur est l’état cérébral qui pousse à fuir, on ne peut pas simplement remplacer son ressenti par du plaisir en gardant cet état. La possibilité de les dissocier est précisément ce qui rend leur accord surprenant pour un camp et naturel pour l’autre.
 - **Sources ajoutées :** S-026, S-3065
 
+### P-013, ce qui décide
+
+- **Prémisses :** Nous avons un vécu : douleurs, couleurs, joies. ; Ce vécu s’accorde bien avec notre comportement : la douleur accompagne ce que l’on fuit. ; Sans créateur, cet accord serait une surprise ; avec un Dieu qui veut des êtres conscients, il est attendu. ; Prémisse que personne ne dit : le vécu est une chose de plus que l’état du cerveau, reliée à lui par des lois qui auraient pu être autres.
+- **Prémisse décisive :** Le même état du cerveau aurait pu s’accompagner d’un autre vécu, ou d’aucun.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Brian Cutter et Dustin Crummett comparent les lois qui relient cerveau et vécu à un réglage. On peut imaginer un monde où plaisir et douleur sont échangés, avec les mêmes gestes. L’accord observé était donc une possibilité parmi beaucoup d’autres, et l’évolution, qui trie les gestes, ne l’explique pas.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** J. J. C. Smart soutient que la sensation est un processus du cerveau, et non une chose de plus. « Sensation » et « processus du cerveau » sont deux noms d’une même réalité, comme l’étoile du matin et celle du soir sont Vénus. Il n’y a alors aucun accord à régler, donc aucune surprise à expliquer.
+- **Ce qui la rendrait plus probable :** Une preuve qu’aucune description complète du cerveau ne permet, même en principe, de déduire ce qui est ressenti.
+- **Ce qui la rendrait moins probable :** Une théorie du cerveau qui déduise la qualité d’un vécu et fasse des prédictions vérifiées, par exemple sur des sensations nouvelles. L’échange de vécu deviendrait alors inconcevable, comme de l’eau sans H2O.
+- **Sources de la carte :** S-3065, S-3157
+
 ## P-014 L'efficacité étonnante des mathématiques
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)
@@ -418,6 +438,16 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif de Claude :** Le point décisif est « pas de contenu sans esprit » : on peut le refuser en séparant l'acte de penser et ce qui est pensé, mais des philosophes du langage non engagés dans ce débat l'acceptent. L'autre prémisse, que les vérités nécessaires existent comme des choses, est elle aussi contestée sans être fausse de façon démontrable.
 - **Motif de Codex :** Distinguer une vérité des actes de ceux qui la pensent laisse entière la question de savoir si elle peut représenter quelque chose sans aucun esprit. C’est de cette dépendance contestée que l’argument tire le besoin d’un esprit nécessaire.
 - **Sources ajoutées :** S-346, S-3021, S-3022
+
+### P-015, ce qui décide
+
+- **Prémisses :** Les lois de la logique sont vraies de toute nécessité. ; Ces vérités existent, et existent donc nécessairement. ; Une vérité parle de quelque chose. ; Seul un esprit donne ce pouvoir de parler de quelque chose. ; Prémisse que personne ne dit : « exister nécessairement » se dit d’une vérité comme d’une chose, et non comme d’une simple façon de parler.
+- **Prémisse décisive :** Rien ne peut parler du monde ou le représenter sans un esprit qui le pense.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** James Anderson et Greg Welty font du pouvoir de parler de quelque chose la marque propre du mental. Les lois de la logique ont ce pouvoir ; elles sont donc des pensées. Comme elles ne pouvaient pas ne pas exister, elles demandent un esprit qui existe lui aussi nécessairement.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Gottlob Frege refuse la prémisse : une pensée, au sens de ce qui est vrai ou faux, n’a pas besoin de propriétaire et existe même si aucun esprit ne la saisit. Autre sortie, celle de Jeff Speaks : ces contenus sont vrais ou faux, mais ne représentent rien. Aucune des deux ne demande un esprit éternel.
+- **Ce qui la rendrait plus probable :** Une théorie du sens bien établie où toute représentation, même celle d’une carte ou d’un signal, tire son pouvoir d’un être qui pense.
+- **Ce qui la rendrait moins probable :** Une bonne théorie où des choses sans esprit représentent vraiment le monde. Ou un accord pour dire que la logique n’a pas besoin d’objets. Rien d’observable ne tranche directement.
+- **Sources de la carte :** S-346, S-3158, S-3021
 
 ## P-016 La beauté du monde et de la musique
 

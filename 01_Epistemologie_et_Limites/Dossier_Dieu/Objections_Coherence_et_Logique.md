@@ -83,6 +83,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Le désaccord porte sur ce que pouvoir mentir ajoute à la capacité de parler. Si choisir de tromper est un pouvoir à part entière, la difficulté demeure, tandis qu’une volonté incapable de mal employer ses moyens peut aussi passer pour une volonté sans défaut.
 - **Sources ajoutées :** S-3087
 
+### O-052, ce qui décide
+
+- **Prémisses :** Un être tout-puissant peut faire tout ce qui est possible. ; Mentir ou être cruel est une action possible. ; Un Dieu bon par nature ne peut faire ni l’un ni l’autre. ; Prémisse que personne ne dit : ne pas pouvoir mal agir, c’est manquer d’un pouvoir, et non être libre d’un défaut.
+- **Prémisse décisive :** Pouvoir mal agir est un vrai pouvoir, et non une simple possibilité d’échouer.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Thomas d’Aquin répond que pécher, c’est manquer une action parfaite. Pouvoir pécher, c’est donc pouvoir échouer, ce qui est contraire à la toute-puissance. Dieu ne peut pas pécher parce qu’il est tout-puissant, et non malgré cela. Il ne lui manque aucune force, seulement un défaut.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Wes Morriston prend un état du monde très mauvais, par exemple que tous les êtres sensibles souffrent sans fin. Un être nécessairement bon ne peut le produire dans aucun monde possible. Un tout-puissant devrait pourtant en avoir le pouvoir. Le même être ne peut donc pas être les deux.
+- **Ce qui la rendrait plus probable :** Une définition de la toute-puissance qui compte tous les effets qu’un être peut produire, et qui résiste aux paradoxes connus, comme celui de la pierre trop lourde.
+- **Ce qui la rendrait moins probable :** Une définition qui exclut les êtres faibles sans exclure un Dieu incapable de mal, et qui ne soit pas faite exprès. C’est une question de concept : aucune observation ne peut la trancher.
+- **Sources de la carte :** S-3087, S-222
+
 ## O-053 Un Dieu au-dessus de la logique ne veut plus rien dire
 
 **Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
@@ -168,6 +178,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Le raisonnement est valide, donc tout se joue sur ses prémisses : Dieu croyait-il « hier », et sa croyance est-elle fixée comme un fait passé ordinaire ? Boèce ou Ockham le nient, les théistes ouverts l'acceptent, sans erreur évidente d'un côté.
 - **Motif de Codex :** Le désaccord porte sur ce qui doit rester identique dans le passé quand on envisage un autre choix. Une annonce déjà gravée rend la difficulté concrète, mais savoir d’avance n’implique pas d’avoir fait une telle annonce.
 - **Sources ajoutées :** S-212
+
+### O-055, ce qui décide
+
+- **Prémisses :** Hier, Dieu savait sans erreur possible ce que je ferai demain. ; Personne ne peut plus rien au passé. ; Le savoir de Dieu entraîne mon acte à coup sûr. ; Être libre, c’est pouvoir faire autrement. ; Prémisse que personne ne dit : le savoir de Dieu est un fait passé comme les autres, qui ne dépend plus de mon choix.
+- **Prémisse décisive :** Ce que Dieu sait de mon acte futur est déjà fixé, exactement comme un fait passé ordinaire.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Guillaume d’Ockham répond que la fixité du passé ne vaut pas pour tout le passé. La croyance de Dieu sur demain porte en partie sur demain : elle n’est pas encore un fait clos. Boèce refuse même le mot « hier » : Dieu n’est pas dans le temps, et son savoir n’appartient à aucun passé.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Nelson Pike a donné sa forme moderne à l’argument : si Dieu a cru hier, agir autrement demanderait de changer ce passé. L’article de Stanford juge qu’il est difficile de ne pas voir dans la solution d’Ockham une règle sur mesure. Quant à la sortie de Boèce, le même problème peut revenir avec un savoir hors du temps.
+- **Ce qui la rendrait plus probable :** Une définition du « fait passé fixé », acceptée pour d’autres raisons, qui classe clairement les croyances de Dieu parmi ces faits.
+- **Ce qui la rendrait moins probable :** Une définition indépendante qui les exclut sans penser d’abord à Dieu. Ou une bonne raison, tirée d’ailleurs, de placer Dieu hors du temps. Rien d’observable ne peut trancher.
+- **Sources de la carte :** S-212
 
 ## O-056 Dieu connaît ses propres décisions, donc il ne choisit pas
 
@@ -305,6 +325,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Si « il est midi maintenant » est un fait objectif et changeant, un Dieu immuable semble le manquer ; si le passage du temps n'est pas réel, rien ne lui manque. Le résultat dépend d'une théorie du temps encore disputée.
 - **Motif de Codex :** Si le présent est un fait qui change pour tout le réel, connaître toutes les dates ne suffit pas à savoir laquelle est actuelle. Si « maintenant » dépend du point de vue de celui qui parle, un être hors du temps peut tout savoir sans changer.
 - **Sources ajoutées :** S-216, S-215
+
+### O-063, ce qui décide
+
+- **Prémisses :** Un être omniscient connaît tous les faits. ; L’heure qu’il est change sans cesse. ; Celui dont le savoir change n’est pas immuable. ; Prémisse que personne ne dit : « maintenant » désigne un trait du monde lui-même, et non la place de celui qui parle.
+- **Prémisse décisive :** « Il est midi maintenant » est un fait du réel lui-même, et non un simple point de vue.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Paul Helm et Katherin Rogers renoncent à un présent privilégié. Tous les moments existent au même titre, et une description complète du temps ne change jamais. Dieu connaît donc sans changer toutes les dates et leur ordre. Il ne lui manque aucun fait, car « maintenant » n’en ajoute aucun.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Norman Kretzmann soutenait en 1966 qu’un être qui sait tout sait l’heure qu’il est, donc change. Il a retiré son accord en 1981, mais d’autres défendent encore l’argument, dont le croyant William Craig. Si le temps passe vraiment, un Dieu à la fois omniscient et immuable est exclu.
+- **Ce qui la rendrait plus probable :** Une physique où un présent commun à tout l’univers joue un rôle réel. Ou un argument montrant que notre expérience du passage du temps ne peut pas être une illusion.
+- **Ce qui la rendrait moins probable :** Le succès durable d’une physique sans présent privilégié, comme la lecture courante de la relativité, joint à une bonne explication de notre impression que le temps passe.
+- **Sources de la carte :** S-215, S-216
 
 ## O-064 Un Dieu hors du temps ne pourrait rien créer
 
@@ -445,6 +475,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** En l’absence de meilleur monde, chaque résultat peut être dépassé. Le désaccord porte sur la bonté de l’auteur, selon qu’on la mesure au bonheur supplémentaire qu’il pouvait offrir sans effort ou à la générosité de sa décision.
 - **Sources ajoutées :** S-213
 
+### O-069, ce qui décide
+
+- **Prémisses :** Pour tout monde que Dieu peut créer, il en existe un meilleur. ; Dieu aurait donc toujours pu faire mieux. ; Un être dont l’œuvre est dépassable est lui-même dépassable. ; Prémisse que personne ne dit : la règle « tu aurais pu mieux choisir » garde un sens quand aucun choix n’est le meilleur.
+- **Prémisse décisive :** Si l’œuvre d’un être pouvait être meilleure, l’être lui-même pouvait être meilleur.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Bruce Langtry répond que, dans une suite sans fin, une bonne théorie du choix ne peut pas condamner toutes les options. Elle doit permettre de prendre un monde assez bon. L’œuvre peut alors être dépassée sans que le choix, ni celui qui choisit, soit moins bon.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** William Rowe distingue la faute et la perfection. Dieu ne fait peut-être rien de mal en choisissant un monde moins bon qu’un autre. Mais son action reste dépassable, et un être dont l’action est dépassable l’est aussi. Or le Dieu parfait est, par définition, celui que rien ne peut dépasser.
+- **Ce qui la rendrait plus probable :** Une théorie du choix dans une suite infinie d’options où prendre moins, sans aucun coût évité, montre toujours une bonté moindre.
+- **Ce qui la rendrait moins probable :** Une théorie acceptée ailleurs, par exemple pour les choix infinis en économie, où deux agents également parfaits prennent des options inégales. Rien d’observable ne peut trancher.
+- **Sources de la carte :** S-213
+
 ## O-070 Trois personnes et un seul Dieu : une erreur de calcul ?
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
@@ -486,6 +526,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** La formule « selon la divinité, selon l'humanité » évite la contradiction si le savoir peut se dire d'une nature. L'objecteur soutient que seul quelqu'un sait, jamais une nature : ce point de métaphysique n'est tranché ni par l'un ni par l'autre.
 - **Motif de Codex :** La formule de Marc attribue l’ignorance au Fils, ce qui donne du poids à la lecture de la réplique. Le point disputé reste de savoir si une seule personne peut connaître par son esprit divin ce qui échappe à son esprit humain sans devenir deux sujets.
 - **Sources ajoutées :** S-3058, S-218, S-3059, S-3060
+
+### O-071, ce qui décide
+
+- **Prémisses :** Jésus est une seule personne, vrai Dieu et vrai homme. ; Dieu sait tout. ; Jésus dit ignorer le jour de la fin. ; Un même sujet ne peut pas savoir et ignorer la même chose. ; Prémisse que personne ne dit : c’est la personne qui sait ou ignore, jamais sa nature.
+- **Prémisse décisive :** Savoir et ignorer se disent de la personne entière, et jamais selon l’une de ses natures seulement.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Timothy Pawl précise le sens des phrases. « Le Christ sait tout » veut dire : il a une nature qui sait tout. « Le Christ a un savoir limité » veut dire : il a une nature au savoir limité. Comme il a deux natures, les deux phrases sont vraies ensemble, sans contradiction.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** John Hick demande comment un même être peut avoir à la fois un savoir sans limite et un savoir limité. Dire « en tant que Dieu » et « en tant qu’homme » ne suffit pas : Thomas Senor montre que le même Christ est réellement les deux, et que les deux affirmations retombent donc sur lui.
+- **Ce qui la rendrait plus probable :** Une preuve, tirée de l’étude de l’esprit, que deux ensembles complets de pensées font toujours deux sujets.
+- **Ce qui la rendrait moins probable :** Un cas net, admis hors de la théologie, où une seule personne sait par une partie de son esprit ce qu’elle ignore par une autre. Les patients au cerveau divisé sont discutés dans ce sens, sans accord.
+- **Sources de la carte :** S-3060, S-218
 
 ## O-072 Une personne sans corps et sans lieu serait une idée absurde
 

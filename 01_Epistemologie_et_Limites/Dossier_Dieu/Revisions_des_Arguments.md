@@ -269,8 +269,8 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 
 | | Résolus au départ | Résolus à la fin |
 | :--- | ---: | ---: |
-| Contre Dieu | 132 sur 190 | 132 sur 190 |
-| Pour Dieu | 55 sur 65 | 55 sur 65 |
+| Contre Dieu | 132 sur 190 | 150 sur 190 |
+| Pour Dieu | 55 sur 65 | 59 sur 65 |
 
 **Arguments nouveaux : 6** (6 contre, 0 pour), dont 0 jugés.
 
@@ -279,7 +279,34 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 | Contre Dieu | 0 | 0 | 0 | 0 | 0 |
 | Pour Dieu | 0 | 0 | 0 | 0 | 0 |
 
-**Second passage : 0 entrées**, 0 rejugées, 0 verdicts changent. Faits contrôlés : 0, dont 0 exacts, 0 imprécis, 0 faux, 0 non vérifiables. Cartes d'arguments ouverts : 0. Sans élément neuf : 0.
+**Second passage : 0 entrées**, 0 rejugées, 0 verdicts changent. Faits contrôlés : 0, dont 0 exacts, 0 imprécis, 0 faux, 0 non vérifiables. Cartes d'arguments ouverts : 22. Sans élément neuf : 0.
+
+### Arguments ouverts : la prémisse qui décide
+
+| Réf. | Argument | Prémisse décisive |
+| :--- | :--- | :--- |
+| O-006 | Des souffrances apparemment inutiles rendent Dieu improbable | Si un bien justifiait l’agonie du faon ou le meurtre de la fillette, nous le verrions probablement. |
+| O-007 | La douleur et le plaisir suivent la biologie, pas la morale | Un Dieu bon donnerait probablement à la douleur un rôle moral visible, en plus de son rôle biologique. |
+| O-010 | Créer par l'évolution, c'est créer par la lutte, la faim et la mort | Un tout-puissant pouvait obtenir des êtres de même valeur sans passer par des millions d’années de souffrance. |
+| O-014 | Auschwitz et le silence de Dieu | La bonté d’un Dieu puissant doit nous rester un peu compréhensible, même devant Auschwitz. |
+| O-015 | Dieu ferait des miracles, mais pas à Auschwitz | Un Dieu bon qui fait des miracles devrait les répartir selon l’urgence du secours, et non selon leur valeur de signe. |
+| O-016 | Même si un peu de mal est utile, il y en a beaucoup trop | De grandes masses de souffrance pouvaient disparaître sans perdre aucun bien important qui en dépende. |
+| O-025 | Et si Dieu était mauvais ? Les mêmes arguments marcheraient | Un être qui connaît parfaitement le bien, et que rien ne contraint, veut forcément ce bien. |
+| O-026 | Des gens sincères ne croient pas, sans faute de leur part | On ne peut pas commencer une relation consciente avec Dieu sans croire déjà qu’il existe. |
+| O-027 | La croyance en Dieu suit la carte du monde | Un Dieu qui veut être connu de tous ne laisserait pas cette connaissance dépendre du pays de naissance. |
+| O-052 | Un Dieu incapable de faire le mal n’est pas tout-puissant | Pouvoir mal agir est un vrai pouvoir, et non une simple possibilité d’échouer. |
+| O-055 | Si Dieu sait d’avance ce que je ferai, je ne suis pas libre | Ce que Dieu sait de mon acte futur est déjà fixé, exactement comme un fait passé ordinaire. |
+| O-063 | Dieu sait-il quelle heure il est ? | « Il est midi maintenant » est un fait du réel lui-même, et non un simple point de vue. |
+| O-069 | Dieu aurait toujours pu créer un monde meilleur | Si l’œuvre d’un être pouvait être meilleure, l’être lui-même pouvait être meilleur. |
+| O-071 | Jésus omniscient et ignorant à la fois | Savoir et ignorer se disent de la personne entière, et jamais selon l’une de ses natures seulement. |
+| O-083 | Un univers immense et presque partout mortel n'est pas fait pour nous | Un Dieu soucieux d’abord des humains aurait fait un univers à leur échelle, en taille et en durée. |
+| O-099 | Le rasoir d'Ockham : un univers sans Dieu est plus simple | Un Dieu sans limites est une hypothèse chargée, faite de plusieurs affirmations risquées, et non une idée simple. |
+| O-141 | Jésus avait annoncé la fin pour sa génération | Dans Marc 13,30, « tout cela » comprend la fin du monde, et pas seulement la ruine du Temple. |
+| O-173 | Un Dieu d'amour ne condamnerait pas l'homosexualité | Un acte sexuel aimant et consenti, qui ne fait de tort à personne, ne peut pas être moralement mauvais. |
+| P-010 | Pourquoi y a-t-il quelque chose plutôt que rien ? | Tout fait qui aurait pu ne pas être a une explication, même l’univers pris en entier. |
+| P-013 | La conscience et son accord avec le corps | Le même état du cerveau aurait pu s’accompagner d’un autre vécu, ou d’aucun. |
+| P-015 | Les vérités éternelles demandent un esprit éternel | Rien ne peut parler du monde ou le représenter sans un esprit qui le pense. |
+| P-027 | L’univers est réglé avec précision pour permettre la vie | On peut donner une probabilité fiable aux constantes de la physique sans avoir observé d’autres univers. |
 
 <!-- fin de la session 2 -->
 

@@ -194,6 +194,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Pour juger ces souffrances moins probables sous la garde d’un Dieu aimant, il faut savoir à quel secours ou à quel réconfort on pourrait s’attendre. L’écart de savoir rend cette attente discutable, mais l’analogie du parent lui donne un fondement.
 - **Sources ajoutées :** S-3083, S-162
 
+### O-006, ce qui décide
+
+- **Prémisses :** Un Dieu tout-puissant et parfaitement bon ne permet un mal que si un bien plus grand l’exige. ; Nous ne connaissons aucun bien qui exigeait l’agonie du faon ou le meurtre de la fillette. ; Prémisse que personne ne dit : si un tel bien existait, il serait à notre portée et nous le remarquerions probablement.
+- **Prémisse décisive :** Si un bien justifiait l’agonie du faon ou le meurtre de la fillette, nous le verrions probablement.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Michael Bergmann répond que rien ne permet de croire que les biens connus de nous représentent bien tous les biens possibles. Stephen Wykstra ajoute une règle : ne rien voir ne compte que si l’on s’attendait à voir quelque chose. Or, entre un esprit humain et un Dieu qui sait tout, cette attente est douteuse.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** William Rowe part de ce que nous savons : aucun bien connu ne justifierait ces deux maux. Il en tire que, probablement, aucun bien ne les justifie. Même si l’on trouvait une raison pour ces deux cas, il resterait selon lui déraisonnable de le croire de toutes les horreurs qui arrivent chaque jour.
+- **Ce qui la rendrait plus probable :** Montrer que les biens connus de nous sont un bon échantillon des biens possibles. Ou montrer qu’un Dieu aimant ferait au moins sentir aux victimes qu’une raison existe, alors que beaucoup ne sentent rien.
+- **Ce qui la rendrait moins probable :** Trouver des cas nets où un bien décisif est resté longtemps invisible à des gens attentifs et compétents, surtout en morale. Aucune observation ne peut compter directement les biens inconnus.
+- **Sources de la carte :** S-162, S-3083
+
 ## O-007 La douleur et le plaisir suivent la biologie, pas la morale
 
 **Verdict de la version 1 :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)
@@ -220,6 +230,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** L'indice compte seulement si un Dieu bon rendait probable un lien visible entre souffrance et bien moral. Le croyant peut raisonnablement le nier, et son contradicteur peut raisonnablement refuser des raisons qui restent inconnues.
 - **Motif de Codex :** Le rôle biologique de la douleur jusque chez les animaux cadre avec l’indifférence. Le poids de cet indice dépend de ce qu’une bonté parfaite devrait épargner ou rendre compréhensible, et l’exemple du mérite n’éclaire guère les agonies animales.
 - **Sources ajoutées :** S-160
+
+### O-007, ce qui décide
+
+- **Prémisses :** La douleur et le plaisir suivent surtout leur utilité pour survivre et se reproduire. ; L’hypothèse d’une réalité indifférente à notre bien fait attendre ce fait. ; Un Dieu bon ferait attendre autre chose : un lien entre la douleur et le bien moral. ; Prémisse que personne ne dit : nous savons assez ce que ferait un Dieu bon pour comparer les deux attentes.
+- **Prémisse décisive :** Un Dieu bon donnerait probablement à la douleur un rôle moral visible, en plus de son rôle biologique.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Peter van Inwagen propose une histoire que nous ne pouvons pas écarter : des êtres évolués comme nous exigeraient à peu près cette répartition de plaisirs et de douleurs, sauf dans un monde très irrégulier. Si elle est vraie, un Dieu bon laisserait lui aussi la douleur suivre la biologie.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Paul Draper compare deux hypothèses. Si rien ne se soucie de nous, la douleur suit la biologie et rien d’autre. Si un Dieu bon existe, on s’attend aussi à un rôle moral ou religieux. Or ce rôle ne se voit pas. Le fait observé est donc mieux prédit par l’indifférence, même s’il ne prouve rien à lui seul.
+- **Ce qui la rendrait plus probable :** Un argument indépendant montrant qu’un être bon relierait la douleur à la vie morale, et que cela n’abîmerait pas les lois de la nature ni la liberté.
+- **Ce qui la rendrait moins probable :** Une démonstration que des animaux complexes ne peuvent pas vivre sans une douleur réglée par la seule biologie. Ou la découverte d’un lien mesurable entre souffrance et progrès moral.
+- **Sources de la carte :** S-162, S-160
 
 ## O-008 Si les raisons de Dieu nous dépassent, sa parole n'est plus fiable
 
@@ -302,6 +322,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Tout dépend de savoir si un tout-puissant pouvait obtenir les mêmes êtres sans pertes, et s'il pouvait avoir une raison de ne pas le faire. La réplique met une vraie pression avec la création directe, mais le croyant peut raisonnablement refuser que cette voie ait la même valeur, et aucun des deux ne le démontre.
 - **Motif de Codex :** La copie du pélican rend plausible une création directe sans les souffrances de ses ancêtres. Reste à savoir si un monde où les espèces se forment par elles-mêmes a une valeur qui justifierait ce coût.
 - **Sources ajoutées :** S-175, S-3019, S-3020
+
+### O-010, ce qui décide
+
+- **Prémisses :** L’évolution avance par la surproduction, la faim et la mort. ; Des animaux conscients en souffrent, sans aucune faute. ; Un Dieu bon choisirait une voie moins cruelle si elle donnait des êtres de même valeur. ; Prémisse que personne ne dit : la valeur d’un être ne dépend pas de l’histoire qui l’a formé.
+- **Prémisse décisive :** Un tout-puissant pouvait obtenir des êtres de même valeur sans passer par des millions d’années de souffrance.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Christopher Southgate soutient que, pour autant qu’on sache, seule l’évolution permet à des êtres complexes de devenir eux-mêmes sans intervention constante de Dieu. Bethany Sollereder ajoute que ces êtres sont inséparables de leur histoire : le modèle même d’un pélican vient de l’évolution.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** L’objection de Mats Wahlberg sert ici l’incroyant : Dieu pourrait créer directement la copie exacte d’un pélican. Elle ne viendrait pas de l’évolution, et ce serait pourtant un pélican. L’évolution n’est donc pas la seule voie pour un tout-puissant, et ses millions d’années de morts restent à justifier.
+- **Ce qui la rendrait plus probable :** Un modèle précis, avec d’autres lois, où apparaissent des êtres conscients sans prédation ni famine. Ou un bon argument pour dire qu’une copie exacte vaut l’original.
+- **Ce qui la rendrait moins probable :** Une démonstration qu’aucun ensemble de lois ne donne la vie complexe sans pertes. Ou un bon argument pour dire qu’un être créé tout fait perdrait une valeur importante.
+- **Sources de la carte :** S-3019
 
 ## O-011 Séismes, tsunamis, épidémies : un mal sans coupable humain
 
@@ -415,6 +445,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** L’Exode rend difficile d’expliquer tout retrait divin par le respect de la liberté. Reste à savoir si ne pas comprendre l’absence de secours à Auschwitz empêche de donner encore un sens à la bonté divine, même partiellement.
 - **Sources ajoutées :** S-3090, S-3091
 
+### O-014, ce qui décide
+
+- **Prémisses :** Le Dieu de l’alliance peut agir dans l’histoire et a délivré son peuple d’Égypte. ; Aucun secours divin visible n’est venu à Auschwitz. ; Un Dieu qui pouvait agir et ne l’a pas fait n’est pas bon en un sens que nous comprenons. ; Prémisse que personne ne dit : une bonté que nous ne pouvons plus reconnaître ne mérite plus ce nom.
+- **Prémisse décisive :** La bonté d’un Dieu puissant doit nous rester un peu compréhensible, même devant Auschwitz.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Michael Wyschogrod refuse cette exigence : selon lui, la foi juive croit depuis le début que Dieu peut faire ce qui est incompréhensible pour l’homme. Eliezer Berkovits donne un début de sens : Dieu se cache pour laisser l’homme libre, et il appelle cela un paradoxe tragique.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Hans Jonas, qui garde pourtant un Dieu sans toute-puissance, juge qu’un Dieu entièrement caché est une idée très peu juive. Pour lui, puissance absolue, bonté absolue et compréhension ne tiennent pas ensemble. Celui qui veut encore comprendre la bonté doit donc renoncer au Dieu tout-puissant.
+- **Ce qui la rendrait plus probable :** Montrer que la Bible et la tradition demandent de juger les actes de Dieu avec nos mots de justice, comme Abraham devant Sodome. Ou montrer qu’une bonté incompréhensible ne dit plus rien.
+- **Ce qui la rendrait moins probable :** Une raison claire qui distingue la sortie d’Égypte d’Auschwitz. Ou des textes centraux où la confiance reste entière sans aucune compréhension. Aucune observation ne peut trancher à elle seule.
+- **Sources de la carte :** S-3091, S-3152
+
 ## O-015 Dieu ferait des miracles, mais pas à Auschwitz
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
@@ -443,6 +483,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Un geste discret qui sauve des victimes pourrait aussi servir de signe. Le désaccord porte sur la question de savoir si la bonté oblige Dieu à préférer ce signe à une guérison quand les effets des deux interventions nous échappent en partie.
 - **Sources ajoutées :** S-012, S-3018
 
+### O-015, ce qui décide
+
+- **Prémisses :** Dieu fait parfois des miracles ou exauce des prières. ; Ces interventions ne détruisent ni la liberté ni les lois de la nature. ; Il pouvait donc aussi intervenir contre le pire, et il ne l’a pas fait. ; Prémisse que personne ne dit : un miracle est d’abord un secours, et un secours se doit à celui qui en a le plus besoin.
+- **Prémisse décisive :** Un Dieu bon qui fait des miracles devrait les répartir selon l’urgence du secours, et non selon leur valeur de signe.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Samuel Clarke définit le miracle comme une œuvre inhabituelle faite pour prouver une doctrine ou confirmer l’autorité d’une personne. Dans ce sens, il n’est pas un service de secours. Sa rareté et son lieu dépendent alors du message à donner, et non de la gravité des malheurs.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Christine Overall soutient qu’un Dieu tout-puissant qui intervient déjà serait tenu, sous peine de défaut moral, d’intervenir plus souvent et plus équitablement. Le but de signe n’efface pas ce devoir : celui qui peut sauver et choisit un autre geste doit répondre de ceux qu’il a laissés.
+- **Ce qui la rendrait plus probable :** Montrer que les récits de miracles les présentent surtout comme des gestes de pitié pour ceux qui souffrent. Ou montrer qu’un sauvetage de masse aurait été un signe au moins aussi clair.
+- **Ce qui la rendrait moins probable :** Un critère connu d’avance, tiré de la doctrine, qui prédirait où les miracles ont lieu. Ou un argument montrant que des secours répétés détruiraient la liberté ou l’ordre du monde.
+- **Sources de la carte :** S-012
+
 ## O-016 Même si un peu de mal est utile, il y en a beaucoup trop
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
@@ -469,6 +519,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** L'argument porte sur la quantité et l'intensité, que l'utilité d'un certain mal n'explique pas. Tout repose sur le droit de conclure de l'excès apparent à l'excès réel, accordé par les uns et refusé par les autres au nom de biens inconnus.
 - **Motif de Codex :** Le recul de la mortalité infantile montre qu’un monde moins douloureux laisse encore place à l’effort. Reste à savoir si cette comparaison suffit pour juger qu’un monde épargné dès le départ aurait conservé tous les biens en jeu.
 - **Sources ajoutées :** S-160, S-2722, S-171
+
+### O-016, ce qui décide
+
+- **Prémisses :** Un certain mal peut servir à former le courage, l’effort et la bonté. ; Un Dieu parfaitement bon ne permettrait pas beaucoup plus de mal que ce qui sert. ; Notre monde contient bien plus de souffrance que ce minimum utile. ; Prémisse que personne ne dit : nous pouvons imaginer un monde bien moins dur et savoir qu’il garderait tous les biens importants.
+- **Prémisse décisive :** De grandes masses de souffrance pouvaient disparaître sans perdre aucun bien important qui en dépende.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** John Hick pense qu’un monde qui forme des personnes doit contenir de vrais dangers et une vraie possibilité d’échec et de tragédie. Peter van Inwagen ajoute qu’il n’existe pas de quantité minimale de mal suffisante pour les buts de Dieu. Dire « il y en a trop » ne montre donc pas une faute.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Michael Tooley accorde que des épreuves peuvent former le caractère, mais il ne voit aucune raison pour qu’un bon milieu exige des souffrances horribles. Celles-ci ne tombent pas non plus sur ceux qui auraient le plus à apprendre. L’absence de seuil exact explique un peu trop de mal, pas un tel excès.
+- **Ce qui la rendrait plus probable :** Des comparaisons réelles : là où la mort des enfants ou la famine ont presque disparu, vérifier que courage, entraide et sens de la vie n’ont pas baissé.
+- **Ce qui la rendrait moins probable :** Des études solides montrant que ces biens reculent nettement quand la grande souffrance recule. Ou un argument montrant qu’un monde plus doux dès le départ perdrait un bien majeur.
+- **Sources de la carte :** S-3083, S-171, S-160
 
 ## O-017 « Dieu n'envoie que ce qu'on peut porter » : la répartition des malheurs dit le contraire
 
@@ -712,6 +772,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** La symétrie des excuses met en difficulté celui qui juge Dieu bon d'après le monde seul. Elle se brise si, comme le pense Swinburne, un être omniscient et libre fait forcément le bien, mais ce lien entre savoir et vouloir est disputé.
 - **Motif de Codex :** Le recours à des raisons cachées peut défendre les deux dieux. Pour rompre cette symétrie, la réponse suppose qu’un être sans contrainte qui connaît parfaitement le bien le choisit forcément, ce que la réplique n’accorde pas.
 - **Sources ajoutées :** S-3080, S-3081
+
+### O-025, ce qui décide
+
+- **Prémisses :** On écarte un dieu mauvais parce que le monde contient trop de bien. ; Les excuses données au Dieu bon se retournent en faveur du dieu mauvais. ; Il faut donc traiter les deux dieux de la même façon. ; Prémisse que personne ne dit : un dieu tout-puissant, qui sait tout et reste mauvais est une idée possible.
+- **Prémisse décisive :** Un être qui connaît parfaitement le bien, et que rien ne contraint, veut forcément ce bien.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Richard Swinburne soutient que savoir parfait et liberté parfaite entraînent la bonté. Celui qui sait tout connaît les vérités morales et y trouve une raison d’agir ; rien ne l’empêche de la suivre. Un dieu tout-puissant et mauvais serait donc impossible, et la symétrie disparaît.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Stephen Law répond que son défi tient même si l’idée d’un dieu mauvais est contradictoire. Le bien visible dans le monde nous suffirait déjà pour le rejeter ; pourquoi le mal visible ne suffirait-il pas contre le Dieu bon ? De plus, Mark Murphy, cité par Stanford, rejette le lien posé par Swinburne.
+- **Ce qui la rendrait plus probable :** Un argument montrant que reconnaître une vérité morale donne toujours une raison d’agir, sans exception possible chez un être lucide.
+- **Ce qui la rendrait moins probable :** Des cas bien établis de personnes lucides, libres et sans trouble, qui voient le bien et restent froides. Cela ne serait qu’un indice : aucune observation ne porte sur un être qui sait tout.
+- **Sources de la carte :** S-3080, S-3081
 
 ## Liens du coffre
 - [[00_INDEX]]

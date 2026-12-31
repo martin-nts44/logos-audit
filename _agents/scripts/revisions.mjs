@@ -8,6 +8,7 @@
  *   node revisions.mjs integrer                     range ces avis dans juge_1.json et juge_2.json, archive ceux du second Claude
  *   node revisions.mjs file                         affiche l'ordre des tentatives
  *   node revisions.mjs file2                        reste à résoudre, second passage (T-19), par groupe
+ *   node revisions.mjs cartes <cartes.json>        range des cartes d'arguments ouverts et leurs sources
  *   node revisions.mjs resolus                      combien d'arguments sont résolus, au sens de la section 3 des règles
  *   node revisions.mjs dossier R-01 O-109 P-052 …   écrit dans _tmp/lots/ ce que lisent l'attaquant et le défenseur
  *   node revisions.mjs faits R-01                   réunit les faits à contrôler
@@ -255,6 +256,28 @@ function assembler(nom, fichierChoix) {
   console.log(nom, entrees.length, 'entrées,', lignes.length, 'sources ajoutées');
 }
 
+/** Range des cartes (consigne_cartes.md) dans cartes.json ; leurs sources vont au registre, numéros 3152 à 3699. */
+function rangerCartes(fichier) {
+  const reg = resolve(racine, '04_Sources_et_References.md'), f = resolve(revisions, 'cartes.json'), carte = cartes();
+  let registre = readFileSync(reg, 'utf8').replace(/\r\n/g, '\n');
+  const cle = u => u.replace(/^https?:\/\/(www\.)?/, '').replace(/#.*$/, '').replace(/\/$/, ''), net = s => String(s ?? '').replace(/[|\n]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const connues = new Map([...registre.matchAll(/^\| (S-\d{3,4}) \|.*?(https?:\/\/[^\s|]+)/gm)].map(m => [cle(m[2]), m[1]]));
+  let n = Math.max(3000, ...[...registre.matchAll(/^\| S-(3\d{3}) \|/gm)].map(m => Number(m[1])).filter(x => x < 3700));
+  const lignes = [], par = new Map(args().map(e => [e.id, e]));
+  for (const { sources, ...c } of lire(fichier)) {
+    for (const k of ['decisive', 'croyant', 'incroyant', 'plus', 'moins']) if (!c[k]?.trim()) throw new Error(c.id + ' : champ vide ' + k);
+    const ids = sources.map(x => {
+      let id = connues.get(cle(x.url));
+      if (!id) { id = 'S-' + (++n); connues.set(cle(x.url), id); lignes.push(`| ${id} | ${net(x.reference)} | ${par.get(c.id).natures[0].replaceAll('_', ' ')} | verifie | ${x.url.trim()} | ${jour()}, CLAUDE : ${net(x.lu)} |`); }
+      return id;
+    });
+    carte.set(c.id, { ...c, sources: [...new Set(ids)] });
+  }
+  ecrire(f, [...carte.values()].sort((a, b) => a.id.localeCompare(b.id)));
+  if (lignes.length) writeFileSync(reg, registre.trimEnd() + '\n' + lignes.join('\n') + '\n');
+  console.log(carte.size, 'cartes,', lignes.length, 'sources ajoutées');
+}
+
 function verifier(seul) {
   const erreurs = [], ids = new Set(args().map(e => e.id)), vus = new Set();
   const registre = readFileSync(resolve(racine, '04_Sources_et_References.md'), 'utf8');
@@ -418,6 +441,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   else if (cmd === 'dossier') dossierLot(x, [y, ...reste]);
   else if (cmd === 'faits') faits(x);
   else if (cmd === 'assembler') assembler(x, resolve(y));
+  else if (cmd === 'cartes') rangerCartes(resolve(x));
   else if (cmd === 'verifier') rendre(verifier(x));
   else if (cmd === 'a_juger') aJuger(x);
   else if (cmd === 'juge') rendre(juge(resolve(x), resolve(y)));

@@ -227,7 +227,8 @@ const CONSTAT = { exact: 'exact', imprecis: 'imprécis', faux: 'faux', non_verif
 /** Carte d'un argument ouvert (T-19) : ce qui décide, et ce qui ferait basculer. */
 const carteDe = e => e.carte ? [`### ${e.id}, ce qui décide`, '', `- **Prémisses :** ${e.carte.premisses.join(' ; ')}`, `- **Prémisse décisive :** ${e.carte.decisive}`,
   `- **Pourquoi un croyant peut raisonnablement garder sa position :** ${e.carte.croyant}`, `- **Pourquoi un incroyant peut raisonnablement garder la sienne :** ${e.carte.incroyant}`,
-  `- **Ce qui la rendrait plus probable :** ${e.carte.plus}`, `- **Ce qui la rendrait moins probable :** ${e.carte.moins}`, ''] : [];
+  `- **Ce qui la rendrait plus probable :** ${e.carte.plus}`, `- **Ce qui la rendrait moins probable :** ${e.carte.moins}`,
+  ...(e.carte.sources?.length ? [`- **Sources de la carte :** ${e.carte.sources.join(', ')}`] : []), ''] : [];
 
 /** Ce qui a été tenté sur une entrée (T-13, T-19), avec chaque version jugée, de la plus ancienne à la plus récente. */
 const version2 = (e, c) => e.revision ? [...e.revision.historique, e.revision].flatMap(r => uneVersion(e, r, c, r === e.revision)) : [];

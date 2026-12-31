@@ -400,6 +400,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Chez Marc, « il est proche » suggère que les auditeurs verront les signes avant la venue elle-même. La mention du jugement chez Matthieu appuie la lecture qui inclut la venue dans le délai d’une génération, même si le jour précis reste inconnu.
 - **Sources ajoutées :** S-3014, S-3015, S-3016
 
+### O-141, ce qui décide
+
+- **Prémisses :** Jésus a bien prononcé les phrases de Marc 9,1 et 13,30. ; « Cette génération » désigne les gens de son temps. ; « Tout cela » comprend la venue finale du Fils de l’homme. ; Cette fin n’est pas arrivée. ; Prémisse que personne ne dit : l’annonce était ferme, sans condition cachée.
+- **Prémisse décisive :** Dans Marc 13,30, « tout cela » comprend la fin du monde, et pas seulement la ruine du Temple.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** N. T. Wright lit tout le chapitre comme une annonce de la ruine du Temple, arrivée en 70. R. T. France suit en partie cette lecture et note que « ce jour », au verset 32, ouvre un autre sujet, sans date. La promesse faite à cette génération se serait alors réalisée.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Dale Allison, dans la ligne d’Albert Schweitzer, voit en Jésus un prophète qui attendait la fin prochaine du monde. Il refuse de ramener les paroles sur la venue à la seule ruine du Temple. Selon le compte rendu de son livre, il ne sort pas de la conclusion que Jésus s’est trompé de date.
+- **Ce qui la rendrait plus probable :** Des textes juifs du même temps où la venue sur les nuées désigne toujours la fin de l’histoire. Ou des écrits chrétiens anciens gênés par un retard sur cette promesse précise.
+- **Ce qui la rendrait moins probable :** Des textes juifs du même temps où cette image désigne clairement la chute d’une ville ou d’un empire. Ou une preuve que les premiers lecteurs de Marc voyaient dans l’an 70 son accomplissement.
+- **Sources de la carte :** S-3155, S-3156
+
 ## O-142 Constantin et Nicée auraient inventé la divinité de Jésus et choisi la Bible
 
 **Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
