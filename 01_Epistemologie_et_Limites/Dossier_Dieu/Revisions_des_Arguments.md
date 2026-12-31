@@ -280,7 +280,7 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 | Contre Dieu | 0 | 0 | 0 | 0 | 0 |
 | Pour Dieu | 0 | 0 | 0 | 0 | 0 |
 
-**Second passage : 24 entrées**, 0 rejugées, 0 verdicts changent. Faits contrôlés : 67, dont 52 exacts, 15 imprécis, 0 faux, 0 non vérifiables. Cartes d'arguments ouverts : 22. Sans élément neuf : 0.
+**Second passage : 36 entrées**, 0 rejugées, 0 verdicts changent. Faits contrôlés : 103, dont 82 exacts, 20 imprécis, 1 faux, 0 non vérifiables. Cartes d'arguments ouverts : 22. Sans élément neuf : 2.
 
 Témoins, part des verdicts redonnés à l’identique :
 
@@ -288,6 +288,7 @@ Témoins, part des verdicts redonnés à l’identique :
 | :--- | ---: | ---: |
 | R-12 | 100 % | pas encore |
 | R-13 | 100 % | pas encore |
+| R-14 | pas encore | pas encore |
 
 ### Second passage, entrée par entrée
 
@@ -317,6 +318,18 @@ Témoins, part des verdicts redonnés à l’identique :
 | O-152 | Aucune preuve de Dieu, donc Dieu n'existe pas | Ouvert | à juger | L'inégalité exacte est écrite : l'absence divise les chances selon (1 - p) / (1 - q). Elle donne le sens, la force, et le seuil à partir duquel « probablement pas » devient juste. | L'image de l'éléphant est remplacée par un calcul dont les hypothèses sont dites. L'attaque montre que la conclusion dépend du point de départ ; la défense montre ce qu'il faut soutenir pour y échapper. |
 | P-040 | Un code caché dans la Genèse annonce l’avenir | Affaibli | à juger | Les deux essais du comité de l'Université hébraïque (Aumann, Bar-Natan, Furstenberg, Lapides, Rips) sur l'expérience voisine de Gans : rangs de 463 406 et 578 075 sur un million, ce que donne le hasard. Et effacer 50 lettres au hasard suffit en moyenne à supprimer l'effet de 1994. | L'argument garde son texte. L'attaque et la défense s'accordent sur les essais refaits, qui n'ont rien trouvé ; la défense dit elle-même qu'il ne reste aucun résultat solide. |
 | P-052 | On ne peut pas traverser un passé infini, instant après instant | Affaibli | à juger | Un contre-exemple exact à la phrase « car on peut toujours ajouter un pas » : les nombres …, -3, -2, -1, 0. Et la cohérence de tous les comptes décalés est vérifiée en Lean (Passe_Infini.lean) : la logique seule n'exclut rien. | L'argument garde son texte. L'attaque donne un contre-modèle simple à la phrase centrale. La défense l'admet et garde l'énigme du compte à rebours, qui relève d'un autre principe. |
+| O-155 | Dieu est une hypothèse inutile : le rasoir d'Ockham | Ouvert | à juger | Les deux rasoirs séparés par Elliott Sober (nier, ou suspendre son jugement), et l'argument des faibles probabilités de départ de Paul Draper, qui relie « de trop » à « improbable ». | L'attaque montre que « de trop » ne dit pas s'il faut nier Dieu ou se taire. La défense fournit le pas manquant : une affirmation plus chargée part avec moins de chances. |
+| O-167 | Croisades, Inquisition, bûchers : on a tué au nom de Dieu | Ouvert | à juger | La loi 25 de la bulle Ad extirpanda (1252), qui ordonne la contrainte, et deux textes de l'Église sur elle-même : le Catéchisme, n° 2298, et Vatican II, Dignitatis humanae, n° 12. | L'argument cite maintenant la règle, et non seulement les fautes. L'attaque demande ce que « guidée » promet au juste ; la défense répond que la règle elle-même était mauvaise. |
+| O-187 | Un Dieu bienveillant aurait donné des conseils qui sauvent des vies | Ouvert | à juger | Lévitique 15, 11 lu en hébreu parle déjà de mains rincées à l'eau, et le chapitre 12 traite de l'accouchée : le geste et la situation sont dans le même livre sans être réunis. L'exemple de l'eau bouillie est retiré. | L'exemple contesté (l'eau bouillie, déjà connue) disparaît. L'attaque montre que la Bible parle de mains rincées ; la défense retourne ce fait : le conseil était à portée de main. |
+| O-011 | Séismes, tsunamis, épidémies : un mal sans coupable humain | Tient | à juger | Un fait de géologie : des failles glissent lentement, sans secousse ressentie, avec l'énergie d'un séisme de magnitude 6 à 7. L'intervention discrète existe déjà dans la nature. | L'aide discrète n'est plus une simple idée, elle a un modèle réel. L'attaque répond par Peter van Inwagen : chaque malheur était évitable, sans que tous le soient. |
+| O-051 | La pierre que Dieu ne peut pas soulever | Affaibli | à juger | Un second cas, absent des textes : un être qui pourrait cesser d'être tout-puissant peut créer la pierre sans contradiction. Et la limite du côté de la défense : même la définition par les situations possibles doit être retouchée. | L'argument garde son texte. L'attaque sépare « pouvoir créer la pierre » et « l'avoir créée ». La défense admet que seule la définition naïve tombe. |
+| O-056 | Dieu connaît ses propres décisions, donc il ne choisit pas | Affaibli | à juger | Le pas de logique exact, la place du mot « nécessairement », et la prémisse qui manquait : un savoir passé, fixé, qui ne peut plus changer. | L'argument reçoit la prémisse qui lui manquait (le passé est fixé), sans changer de conclusion. L'attaque montre le mot « nécessairement » déplacé ; la défense demande quand ce Dieu a choisi. |
+| O-057 | Il n’existe pas d’ensemble de toutes les vérités (Cantor) | Affaibli | à juger | Un contre-exemple exact : on sait que tout ensemble est égal à lui-même, alors qu'il n'existe pas d'ensemble de tous les ensembles. Et, du côté de la défense, le paradoxe de Russell et Myhill, qui touche toute théorie parlant de « toutes les vérités ». | L'argument garde son texte. L'attaque montre que savoir chaque vérité ne demande pas d'ensemble. La défense garde une question sur l'expression « toutes les vérités », qui ne vise pas Dieu en particulier. |
+| O-072 | Une personne sans corps et sans lieu serait une idée absurde | Affaibli | à juger | Le pas fautif est nommé : la façon d'apprendre un mot ne fixe pas ses limites. Et Theodore Drange, cité comme défenseur, déclare le sujet « difficile et très controversé » et ne tranche pas. | L'argument garde son texte. L'attaque montre qu'aucune contradiction n'est donnée, seulement des observations. La défense reconnaît que « incohérente » ne peut pas être sauvé. |
+| O-079 | Un univers sans premier instant ne laisse aucune place à un créateur | Affaibli | à juger | Le petit livre de Thomas d'Aquin sur l'éternité du monde, qui pose et tranche la question exacte ; et le passage entier de Hawking, avec ses deux « si ». | L'argument garde son texte et sa cible. L'attaque montre qu'il n'écarte qu'un geste au premier instant. La défense admet que « Dieu créateur en général » n'est pas touché. |
+| O-087 | Les mutations sont dues au hasard, donc personne ne nous a voulus | Affaibli | à juger | L'expérience de Lenski (2008), qui a vraiment « rejoué » l'évolution, et une revue de 2018 sur l'évolution qui se répète ou non. Du côté de l'attaque : peu probable ne veut pas dire non voulu. | L'argument garde son texte. Il passe du mot « hasard » à la fragilité de l'histoire. L'attaque montre qu'un événement peu probable peut être voulu ou non ; la défense garde un indice, pas une preuve. |
+| O-089 | Le monde physique est fermé et l'énergie se conserve : Dieu ne peut pas agir | Affaibli | à juger | Le cercle est rendu exact : la conservation de l'énergie vaut là où rien d'extérieur n'agit (Cucu et Pitts, 2019). Ces auteurs indiquent eux-mêmes la seule voie recevable, l'observation. | L'argument est réparé sur un point (déplacer un atome ne crée pas forcément d'énergie), sans changer de conclusion. L'attaque montre qu'il tourne en rond ; la défense se replie sur l'observation. |
+| P-056 | Celui qui dit « je suis la vérité » dit vrai ou il est fou | Affaibli | à juger | Marc 2, 6-8 et 14, 61-64 lus en grec : l'appui passe de Jean à Marc, plus ancien, et une erreur est corrigée (les scribes pensent au blasphème, ils ne crient pas). Et la version par comparaison des explications (Matthew Frise, 2013). | L'argument compte maintenant les portes oubliées, l'erreur sincère et les paroles prêtées, et s'appuie sur Marc. La conclusion ne change pas. L'attaque montre que ces portes restent ouvertes. |
 
 ### Arguments ouverts : la prémisse qui décide
 
@@ -344,6 +357,13 @@ Témoins, part des verdicts redonnés à l’identique :
 | P-013 | La conscience et son accord avec le corps | Le même état du cerveau aurait pu s’accompagner d’un autre vécu, ou d’aucun. |
 | P-015 | Les vérités éternelles demandent un esprit éternel | Rien ne peut parler du monde ou le représenter sans un esprit qui le pense. |
 | P-027 | L’univers est réglé avec précision pour permettre la vie | On peut donner une probabilité fiable aux constantes de la physique sans avoir observé d’autres univers. |
+
+### Rien de neuf trouvé
+
+| Réf. | Argument | Date | Ce qui a été cherché |
+| :--- | :--- | :--- | :--- |
+| P-059 | Deux niveaux de réalité : l’absolu, et le Dieu que l’on prie | 2026-12-31 | Attaque et défense séparées. Ramanuja (Shri Bhashya) lu en anglais : il parle bien de « contradiction flagrante », mais à propos du porteur de l'ignorance, un autre point que la cible. Shankara (I, 1, 11) distingue lui-même objet de dévotion et objet de connaissance. Texte sanskrit et réponse de Madhva non consultés. Le verdict « tient » des deux juges reste. |
+| P-064 | Dieu est au-delà de toute description : les objections viseraient une image, pas lui | 2026-12-31 | Attaque et défense séparées. Hume, Dialogues, partie IV, lu en anglais : Cléanthe demande ce qui distingue un Dieu dont on ne peut rien dire d'une cause inconnue. L'objection est forte, mais vise le contenu de la foi, pas la cible. Alston et Jacobs non consultés. Le verdict « tient » des deux juges reste. |
 
 <!-- fin de la session 2 -->
 

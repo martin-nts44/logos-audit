@@ -395,7 +395,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-011, version 2 (lot R-05)
 
-**Verdict en vigueur :** Tient (Claude : ouvert ; Codex : tient). Il change.
+**Verdict de la version 2 :** Tient (Claude : ouvert ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** Aucune erreur décisive trouvée. L'attaque relève un « donc » trop rapide et des interventions peut-être invisibles. La défense demande quelques interventions rares, pas une autre physique.
 - **Réponse, version 2 :** Le « donc » va trop vite. Que personne n'ait voulu ces séismes n'exclut pas tout lien avec la liberté. Richard Swinburne soutient que nous apprenons par les maux naturels comment un mal arrive et comment l'éviter, et que sans ce savoir nos choix n'auraient pas de poids. L'argument n'examine pas cette réponse. Autre point : si une intervention passe inaperçue, nous ne pouvons pas savoir combien ont eu lieu. « Il ne l'a pas fait » vaut pour Lisbonne et pour 2004, pas pour tous les cas. Des bâtiments fragiles font aussi une partie des morts, et l'on ne sait pas où fixer la limite. Mais ces remarques ne règlent pas le fond. Il est difficile de croire que des centaines de milliers de morts étaient nécessaires pour apprendre, et l'objection garde ici presque toute sa force.
@@ -406,6 +406,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Des interventions discrètes semblent à la portée d'un tout-puissant, et le besoin d'apprendre justifie mal de tels bilans. La conclusion suppose pourtant qu'aucune raison suffisante n'existe, prémisse que le croyant peut encore refuser.
 - **Motif de Codex :** Apprendre à se protéger peut demander des dangers réels, mais la réponse ne dit pas ce qu’aurait empêché le sauvetage discret des victimes sur la plage. La possibilité que d’autres catastrophes aient été évitées laisse ces cas précis sans explication.
 - **Sources ajoutées :** S-3083, S-160
+
+### O-011, version 3 (lot R-14)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'aide discrète n'est plus une simple idée, elle a un modèle réel. L'attaque répond par Peter van Inwagen : chaque malheur était évitable, sans que tous le soient.
+- **Élément neuf :** Un fait de géologie : des failles glissent lentement, sans secousse ressentie, avec l'énergie d'un séisme de magnitude 6 à 7. L'intervention discrète existe déjà dans la nature.
+- **Argument corrigé :** Le séisme de Lisbonne en 1755 a tué des dizaines de milliers de personnes, le tsunami de 2004 environ 228 000. Personne ne les a voulus : la liberté humaine ne suffit donc pas à les expliquer. Certaines failles glissent pourtant lentement, sans secousse. Un Dieu tout-puissant pouvait faire céder ainsi la faille de 2004 sans que personne ne le remarque. Il ne l'a pas fait.
+- **Réponse, version 3 :** La meilleure critique vient du philosophe Peter van Inwagen. Il accorde que Dieu pouvait empêcher tel ou tel malheur précis. Mais il se peut, dit-il, qu'un grand bien demande qu'une certaine quantité de maux reste dans le monde. Dans ce cas, chaque catastrophe prise seule était évitable, sans que toutes le soient. Montrer que Dieu pouvait arrêter le tsunami de 2004 ne suffit donc pas à montrer qu'il devait le faire. Un monde aux lois stables, où l'on apprend à prévoir et à s'entraider, demande peut-être des dangers réels. On ne sait pas non plus combien de catastrophes ont déjà été évitées sans qu'on le remarque. La raison précise reste inconnue ; le croyant l'admet, et dit que ne pas la voir ne prouve pas qu'il n'y en a pas.
+- **Réplique, version 3 :** Empêcher ce tsunami ne demandait pas un monde différent. La nature connaît déjà des glissements lents, sans secousse, équivalents à un fort séisme. Personne n'aurait vu la différence : les lois resteraient fiables à nos yeux et nos choix resteraient libres. Il est vrai qu'on ne sait pas dire combien de catastrophes il faudrait éviter. Mais ne pas connaître la limite exacte n'oblige pas à approuver chaque cas : un secouriste qui ne peut pas tout faire n'est pas excusé de n'avoir rien fait. Un tout-puissant, lui, ne manque ni de temps ni de moyens. Quant à la raison cachée, elle est possible, mais elle excuserait n'importe quel bilan. Ce mal pèse donc bien contre un Dieu tout-puissant et bon.
+- **Attaque tentée :** Pas d'erreur décisive : il manque seulement une prémisse, qu'aucune raison d'ensemble ne justifie de laisser arriver certains de ces maux. (aucune erreur décisive trouvée, force : faible)
+- **Défense tentée :** Certaines failles glissent déjà en silence : en 1999, au large du Canada, une zone de 50 km sur 300 a glissé de 2 cm environ, l'équivalent d'un séisme de magnitude 6,7, sans secousse. Un glissement doux est donc compatible avec les lois actuelles. Un Dieu tout-puissant pouvait relâcher ainsi la faille de 2004, sans que personne le remarque et sans rien changer à la liberté.
+- **Faits contrôlés :** Des glissements lents de failles durent des jours ou des semaines, passent inaperçus du public et peuvent libérer l'énergie d'un séisme de magnitude 6. [exact] ; Van Inwagen propose, comme récit plausible (une « défense »), que Dieu pouvait empêcher un mal précis mais aurait alors dû en permettre un autre, parce qu'une certaine quantité de maux horribles est nécessaire à un plus grand bien. [exact] ; En 1999, dans la zone de Cascadia, un glissement d'environ 2 cm sur 50 km par 300 km, équivalent à un séisme de magnitude 6,7, s'est produit sans sismicité associée, plus bas que la zone sismogène. Les auteurs disent que ces glissements chargent la zone des grands séismes. [exact]
+- **Sources ajoutées :** S-3213, S-160, S-3214
 
 ## O-012 Des enfants naissent pour souffrir et mourir : maladies de naissance et cancers
 

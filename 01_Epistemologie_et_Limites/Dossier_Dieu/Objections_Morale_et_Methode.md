@@ -160,7 +160,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-155, version 2 (lot R-07)
 
-**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
+**Verdict de la version 2 :** Ouvert (Claude : affaibli ; Codex : ouvert). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque dit que « la nature suffit » est affirmé, pas montré. La défense limite le rasoir à la charge de la preuve.
 - **Réponse, version 2 :** Le rasoir se sort après avoir montré que deux explications marchent aussi bien. Ici, cette égalité est affirmée dès le départ : « la nature suffit ». Or c'est justement la question. La nature explique ce qui se passe dans l'univers ; le croyant demande pourquoi il existe un univers avec ces lois. On peut répondre que cette question n'a pas de réponse, mais il faut le défendre, et le rasoir ne le fait pas. Ensuite, « de trop » ne veut pas dire « inexistant ». Le philosophe Elliott Sober distingue ne pas affirmer une chose, ce que le rasoir conseille, et la nier, ce qui demande plus. L'argument touche bien celui qui se sert de Dieu pour expliquer un orage ; il n'atteint pas encore une cause de l'ensemble.
@@ -171,6 +171,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** « La nature suffit » suppose réglée la question de savoir pourquoi il y a une nature, et « de trop » ne signifie pas « inexistant ». Le rasoir laisse seulement la charge de la preuve à celui qui ajoute Dieu.
 - **Motif de Codex :** Le désaccord porte sur ce que le choix d’un créateur explique. Il peut rendre compte de l’existence d’un monde aux yeux du croyant, tandis que son absence de raison connue de choisir ce monde laisse au critique un fait inexpliqué de plus.
 - **Sources ajoutées :** S-313
+
+### O-155, version 3 (lot R-14)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'attaque montre que « de trop » ne dit pas s'il faut nier Dieu ou se taire. La défense fournit le pas manquant : une affirmation plus chargée part avec moins de chances.
+- **Élément neuf :** Les deux rasoirs séparés par Elliott Sober (nier, ou suspendre son jugement), et l'argument des faibles probabilités de départ de Paul Draper, qui relie « de trop » à « improbable ».
+- **Argument corrigé :** Entre deux explications qui rendent compte des mêmes faits, on garde celle qui affirme le moins de choses. C'est le « rasoir d'Ockham ». Dire que le monde physique est premier est une hypothèse courte. Dire qu'un esprit tout-puissant, qui sait tout et parfaitement bon l'a voulu en affirme bien plus, et une affirmation plus chargée a plus de façons d'être fausse. Or les faits connus ne la favorisent pas nettement. Dieu est donc de trop.
+- **Réponse, version 3 :** Il y a deux rasoirs, pas un seul. Le philosophe Elliott Sober les sépare : quand les indices ne départagent pas « X existe » et « X n'existe pas », l'un dit de nier X, l'autre de suspendre son jugement. Pour aller jusqu'à « improbable », l'argument compte les affirmations contenues dans l'idée de Dieu. Mais ce compte est discuté. Richard Swinburne soutient que Dieu est l'hypothèse la plus simple : une seule personne, et des pouvoirs sans limite, donc sans chiffre à expliquer. Un univers premier, avec ses lois et ses quantités précises, n'est pas une hypothèse courte non plus. Enfin, « les faits connus ne la favorisent pas nettement » est justement ce qui est en débat : l'argument suppose ce point, il ne l'établit pas.
+- **Réplique, version 3 :** Comparons deux idées de même taille : « la matière est première » et « l'esprit est premier ». Le Dieu classique est une version très précise de la seconde : un seul esprit, tout-puissant, qui sait tout, parfaitement bon. Une affirmation précise a plus de façons d'être fausse qu'une affirmation vague. Elle part donc avec un handicap, et si les indices se compensent, elle reste improbable, pas seulement non prouvée. Dire « sans limite, donc simple » ne supprime pas ce qui est affirmé en plus : la bonté parfaite n'est pas contenue dans la puissance. Le croyant peut combler ce retard en montrant que le monde s'explique mieux par ce Dieu précis que par toute autre source. C'est à lui de le faire. Que les indices se compensent reste, il est vrai, à examiner cas par cas.
+- **Attaque tentée :** L'argument suppose l'égalité des deux explications, qui est justement en débat, et « de trop » ne dit pas si Dieu n'existe pas ou si l'on doit seulement se taire. (type : logique, force : forte)
+- **Défense tentée :** Entre deux explications, on garde la moins chargée si elle rend compte des mêmes faits. « Le monde physique est premier » est une hypothèse courte. « Un esprit tout-puissant, qui sait tout et parfaitement bon est premier » en dit beaucoup plus, donc a plus de façons d'être faux. Si les faits ne la favorisent pas nettement, elle n'est pas seulement inutile : elle est improbable.
+- **Faits contrôlés :** Sober distingue le rasoir du déni et le rasoir du silence ; Velasco note qu'ils donnent des recommandations incompatibles quand les indices ne départagent pas l'existence et l'inexistence. [exact] ; Draper expose un argument selon lequel, si les indices sont ambigus ou absents, il s'ensuit que le théisme est très probablement faux, car sa probabilité de départ est très basse. [exact] ; Draper présente le théisme classique comme une version très précise de l'idée que l'esprit est premier, donc bien moins probable au départ que cette idée générale. [exact]
+- **Sources ajoutées :** S-3205, S-026
 
 ## O-156 Le mot « Dieu » n'a aucun sens : le positivisme logique
 
@@ -438,7 +452,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-167, version 2 (lot R-07)
 
-**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il change.
+**Verdict de la version 2 :** Ouvert (Claude : affaibli ; Codex : ouvert). Il change.
 
 - **Résumé de la tentative :** Tentative sans succès : l'argument sort renforcé par la bulle de 1520, où Léon X rejette l'idée que brûler les hérétiques soit contraire à l'Esprit.
 - **Réponse, version 2 :** Les faits sont réels, même s'ils sont souvent grossis : pour l'Inquisition espagnole, les archives de 1540 à 1700 donnent 826 exécutions pour 44 674 procès, pas des millions. La meilleure critique porte sur le mot « guidée ». Les Églises ne disent pas que leurs chefs sont sans faute : le Catéchisme catholique affirme que tous, ministres compris, sont pécheurs. Un guide peut être bon et mal suivi. Mais cette défense a une limite sérieuse. En 1520, le pape Léon X a condamné la phrase de Luther selon laquelle brûler les hérétiques est contraire à la volonté de l'Esprit. Il ne s'agissait donc pas seulement de fautes privées. L'objection garde sa force contre une Église qui se dit bien guidée ; elle ne prouve rien contre Dieu.
@@ -449,6 +463,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Un guide peut être mal suivi, donc les violences ne suffisent pas à exclure toute conduite divine. Mais la condamnation de 1520 montre une faute enseignée au sommet, ce qui atteint l'Église prise comme garantie morale.
 - **Motif de Codex :** La condamnation d’une protestation contre les bûchers met en cause le jugement de l’autorité elle-même. La portée de l’objection dépend de ce qu’une Église guidée par Dieu devrait pouvoir éviter d’enseigner malgré les fautes de ses chefs.
 - **Sources ajoutées :** S-3094
+
+### O-167, version 3 (lot R-14)
+
+**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+
+- **Résumé de la tentative :** L'argument cite maintenant la règle, et non seulement les fautes. L'attaque demande ce que « guidée » promet au juste ; la défense répond que la règle elle-même était mauvaise.
+- **Élément neuf :** La loi 25 de la bulle Ad extirpanda (1252), qui ordonne la contrainte, et deux textes de l'Église sur elle-même : le Catéchisme, n° 2298, et Vatican II, Dignitatis humanae, n° 12.
+- **Argument corrigé :** Pendant des siècles, des chrétiens ont tué et torturé en disant obéir à Dieu. Ce n'étaient pas des dérapages isolés. En 1252, le pape Innocent IV ordonne aux dirigeants de contraindre les hérétiques à avouer. En 1520, Léon X condamne la thèse selon laquelle les brûler est contraire à l'Esprit. L'Église catholique reconnaît aujourd'hui que ces pratiques violaient les droits de la personne. Une Église guidée par un Dieu d'amour ne devrait pas produire cela.
+- **Réponse, version 3 :** L'argument dit qu'une Église guidée par Dieu « ne devrait pas produire cela », sans dire ce que « guidée » promet. Si le mot promet des chefs toujours bons, l'histoire le dément. Mais l'Église catholique ne promet pas cela. En 1965, le concile Vatican II reconnaît des façons d'agir contraires à l'Évangile, tout en disant que sa doctrine, « personne ne doit être forcé à croire », est restée ferme. Un croyant peut donc dire que le guide a été mal suivi, puis que l'Église s'est corrigée elle-même, ce qui est aussi un signe. Les deux bulles citées sont catholiques et ne valent pas pour toutes les Églises. L'argument pèse sur la confiance due à des chefs. Il ne montre pas que toute conduite divine est absente.
+- **Réplique, version 3 :** « Le guide était bon, on l'a mal suivi » vaut pour une faute privée. Ici, la règle elle-même est mauvaise. En 1252, un pape ordonne aux dirigeants de contraindre des prisonniers à avouer, « sans mutilation ni danger de mort », dit le latin. En 1520, un autre rejette la thèse que brûler les hérétiques est contre l'Esprit. Le Catéchisme admet aujourd'hui que ces pratiques cruelles n'étaient pas conformes aux droits de la personne. Dire que ce n'était pas un enseignement infaillible protège une définition technique. Le fidèle de l'époque, lui, recevait bien un ordre faux de l'autorité chargée de le guider. Une aide divine qui laisse passer cela pendant des siècles ne se distingue plus, sur ce point, d'une absence d'aide.
+- **Attaque tentée :** Pas d'erreur décisive : les faits sont exacts. Le point faible est une prémisse non défendue, à savoir ce qu'une Église « guidée » devrait éviter à coup sûr. (aucune erreur décisive trouvée, force : moyenne)
+- **Défense tentée :** En 1252, la bulle Ad extirpanda ordonne aux dirigeants de forcer les hérétiques à avouer et à dénoncer. En 1520, une autre bulle condamne la thèse qui juge les bûchers contraires à l'Esprit. Le Catéchisme actuel reconnaît que ces pratiques étaient contraires aux droits de la personne. L'erreur vient donc des actes officiels de ceux qui se disaient guidés, sur une question morale grave et pendant des siècles.
+- **Faits contrôlés :** Vatican II reconnaît des conduites peu conformes ou même opposées à l'Évangile, mais affirme que la doctrine contre la contrainte en matière de foi est toujours restée ferme. [exact] ; Le Catéchisme reconnaît que des pasteurs de l'Église ont adopté dans leurs propres tribunaux les règles du droit romain sur la torture. [exact] ; La loi 25 d'Ad extirpanda (1252) ordonne au dirigeant de contraindre les hérétiques qu'il détient à avouer leurs erreurs et à en dénoncer d'autres, « sans mutilation ni danger de mort » (citra membri diminutionem et mortis periculum) ; « sans leur briser bras ou jambes » est la traduction anglaise, plus étroite que le latin. [imprécis] ; Le Catéchisme (n° 2298) dit que des pasteurs de l'Église ont adopté dans leurs tribunaux les prescriptions du droit romain sur la torture, qu'il est devenu évident « dans les temps récents » que ces pratiques cruelles n'étaient ni nécessaires à l'ordre public ni conformes aux droits légitimes de la personne, et que l'Église a toujours enseigné la clémence et la miséricorde. [exact]
+- **Sources ajoutées :** S-3206, S-3207, S-3208, S-3209
 
 ## O-168 L'Église contre la science : l'affaire Galilée
 

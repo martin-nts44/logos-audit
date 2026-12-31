@@ -56,6 +56,19 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-09 à 22:17](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1337s), [V-09 à 22:57](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1377s)
 - **Sources :** S-210, S-222
 
+### O-051, version 2 (lot R-14)
+
+**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+
+- **Résumé de la tentative :** L'argument garde son texte. L'attaque sépare « pouvoir créer la pierre » et « l'avoir créée ». La défense admet que seule la définition naïve tombe.
+- **Élément neuf :** Un second cas, absent des textes : un être qui pourrait cesser d'être tout-puissant peut créer la pierre sans contradiction. Et la limite du côté de la défense : même la définition par les situations possibles doit être retouchée.
+- **Réponse, version 2 :** L'argument oublie une différence simple : pouvoir faire une chose n'est pas l'avoir faite. Il y a deux cas. Premier cas : l'être tout-puissant pourrait cesser de l'être. Il peut alors créer la pierre, puis perdre son pouvoir et ne plus la soulever. Tant qu'il ne le fait pas, rien ne lui échappe, et à aucun moment il n'est à la fois tout-puissant et trop faible. Second cas : il est tout-puissant par nature. Alors « une pierre que cet être ne peut pas soulever » décrit une situation impossible, et ne pas la produire n'est pas un manque. Le maçon, lui, produit une autre situation : une pierre trop lourde pour un maçon. Dieu peut produire celle-là aussi. Le paradoxe élimine une définition naïve, « faire tout ce qu'une phrase peut dire », pas l'idée de toute-puissance.
+- **Réplique, version 2 :** L'argument ne demande pas un cercle carré. « Fabriquer une chose qu'on ne peut pas soulever » est une action réelle, que des êtres limités accomplissent. Le mot « tout-puissant », pris comme « capable de toute action possible », se heurte donc à un vrai mur. On s'en sort en changeant de définition : non plus « toute action », mais « toute situation possible pour lui ». Cette correction a un prix : même la formule « produire toute situation qui n'est pas contradictoire » doit encore être retouchée, car personne ne peut produire un fait passé. Le paradoxe a donc une vraie force : il oblige à préciser une idée que beaucoup croient claire.
+- **Attaque tentée :** L'argument passe de « il peut créer cette pierre » à « il y a une chose qu'il ne peut pas soulever », et tire de là une contradiction qui ne touche pas toutes les définitions de la toute-puissance. (type : logique, force : decisive)
+- **Défense tentée :** Prenons « tout-puissant » au sens courant : capable de faire toute action possible, toujours et par nature. Fabriquer un objet qu'on ne peut pas soulever est une action possible, un maçon le fait. L'être tout-puissant doit pouvoir la faire ; mais s'il la fait, une autre action possible lui échappe aussitôt : soulever cet objet. Cette toute-puissance se contredit.
+- **Faits contrôlés :** Pour un être tout-puissant mais non par nature (par accident), les deux situations sont réalisables à des moments différents : il crée et déplace la pierre tant qu'il est tout-puissant, puis renonce à la toute-puissance et ne peut plus la déplacer. [imprécis] ; Pour un être tout-puissant par nature, une pierre qu'il ne peut pas déplacer est une situation impossible, qu'il n'a pas à pouvoir produire. [exact] ; L'Internet Encyclopedia of Philosophy dit que le paradoxe de la pierre est le plus efficace contre les définitions par les actions, car fabriquer une pierre qu'on ne peut pas soulever est une action possible. [exact] ; Hoffman et Rosenkrantz proposent une solution pour l'être tout-puissant par nature et une autre pour l'être tout-puissant par accident, mais jugent insuffisante l'analyse simple par le pouvoir de produire toute situation contingente. [exact]
+- **Sources ajoutées :** S-210, S-222
+
 ## O-052 Un Dieu incapable de faire le mal n’est pas tout-puissant
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
@@ -203,6 +216,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Savoir ce qu'on fera ne force pas à le faire : si Dieu avait choisi autrement, il aurait su autrement. Le dilemme échoue donc, mais il reste une vraie difficulté à parler de choix chez un être qui ne délibère jamais.
 - **Sources :** S-213, S-228
 
+### O-056, version 2 (lot R-14)
+
+**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+
+- **Résumé de la tentative :** L'argument reçoit la prémisse qui lui manquait (le passé est fixé), sans changer de conclusion. L'attaque montre le mot « nécessairement » déplacé ; la défense demande quand ce Dieu a choisi.
+- **Élément neuf :** Le pas de logique exact, la place du mot « nécessairement », et la prémisse qui manquait : un savoir passé, fixé, qui ne peut plus changer.
+- **Argument corrigé :** Un Dieu qui sait tout connaît d'avance ses propres actes. Ce savoir est déjà là avant qu'il agisse, il ne peut pas être faux, et le passé ne peut plus changer. Dieu ne peut donc ni changer d'avis ni faire autre chose que ce qu'il sait déjà. Il n'y a jamais eu de moment où la question était ouverte pour lui. Or choisir librement, c'est trancher entre des options encore ouvertes. Soit il ne sait pas tout, soit il ne choisit pas librement.
+- **Réponse, version 2 :** Comparons deux phrases. « Forcément, si Dieu sait qu'il fera A, il fera A » : c'est vrai. « Si Dieu sait qu'il fera A, il fera A forcément » : cela ne suit pas. De même, si je vous vois assis, vous êtes assis, mais vous n'êtes pas obligé de l'être. S'il avait choisi B, il aurait toujours su B : c'est la décision qui explique le savoir, pas l'inverse. L'argument ajoute que ce savoir est passé, donc fixé. Mais cela suppose que Dieu vit dans le temps comme nous. Beaucoup de croyants le nient : pour eux, il n'y a pas d'« avant » de sa décision. Et une décision éternelle peut être libre si rien d'extérieur ne la cause. Il manque la preuve que choisir demande un moment d'ignorance : nous hésitons parce que nous ne savons pas, pas parce que nous sommes libres.
+- **Réplique, version 2 :** Dire « s'il avait choisi B, il aurait su B » répond à la question de la contrainte, pas à celle du choix. Demandons plutôt : quand ce Dieu a-t-il choisi ? S'il a toujours su ce qu'il ferait, il n'y a jamais eu d'instant où la question était ouverte. Le savoir devrait découler de la décision ; or il est là avant tout moment où elle pourrait être prise. Des croyants jugent le problème sérieux : Richard Swinburne l'admet, et répond que Dieu limite lui-même son savoir pour rester libre. Cette réponse abandonne le Dieu visé, celui qui connaît tout l'avenir. Reste un Dieu hors du temps, qui échappe à l'argument ; mais sa liberté doit alors être expliquée autrement, sans délibération ni avant ni après. La contradiction n'est pas démontrée pour lui ; elle l'est presque pour un Dieu qui vivrait dans le temps.
+- **Attaque tentée :** L'argument déplace le mot « nécessairement » : il est nécessaire que, si Dieu sait qu'il fera A, il fasse A ; cela ne rend pas A nécessaire. (type : logique, force : forte)
+- **Défense tentée :** Supposons un Dieu dans le temps, qui n'a jamais ignoré ce qu'il ferait. Avant chacun de ses choix, il sait déjà, sans erreur possible, ce qu'il fera. Rien ne reste donc à décider : il n'y a aucun moment où plusieurs options lui sont ouvertes. Or choisir librement, c'est trancher entre des options encore ouvertes. Un tel Dieu exécute, il ne choisit pas.
+- **Faits contrôlés :** La question de savoir si la prescience de Dieu menace sa propre liberté a été étonnamment peu discutée ; Swinburne (1977) accepte le conflit et soutient que Dieu limite volontairement son savoir. [imprécis] ; Swinburne (1977) accepte que la prescience entre en conflit avec la liberté de Dieu et soutient que Dieu limite volontairement son savoir pour la préserver, tout en pouvant connaître ce qui est déterminé par le passé et les lois de la nature. [exact]
+- **Sources ajoutées :** S-213
+
 ## O-057 Il n’existe pas d’ensemble de toutes les vérités (Cantor)
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
@@ -216,6 +243,19 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Connaître chaque vérité n’implique pas que les vérités forment un ensemble au sens de Cantor. La réplique évoque une autre démonstration sans fournir le lien dont celle-ci a besoin.
 - **Ancien avis d'un second Claude, remplacé par Codex :** affaibli. Le théorème interdit de ranger toutes les vérités dans un ensemble, mais on peut dire que Dieu connaît chaque vérité sans supposer cet ensemble. Une difficulté réelle demeure sur la façon de parler de « toutes les vérités » sans paradoxe.
 - **Sources :** S-211, S-224, S-225, S-226
+
+### O-057, version 2 (lot R-14)
+
+**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+
+- **Résumé de la tentative :** L'argument garde son texte. L'attaque montre que savoir chaque vérité ne demande pas d'ensemble. La défense garde une question sur l'expression « toutes les vérités », qui ne vise pas Dieu en particulier.
+- **Élément neuf :** Un contre-exemple exact : on sait que tout ensemble est égal à lui-même, alors qu'il n'existe pas d'ensemble de tous les ensembles. Et, du côté de la défense, le paradoxe de Russell et Myhill, qui touche toute théorie parlant de « toutes les vérités ».
+- **Réponse, version 2 :** Le début est juste : il n'existe pas d'ensemble de toutes les vérités. L'erreur est à la fin, quand l'argument dit qu'un être omniscient « connaîtrait exactement cet ensemble ». La définition courante ne parle d'aucun ensemble : pour chaque proposition, si elle est vraie, cet être la sait. Un exemple montre la différence. Les mathématiciens savent que tout ensemble est égal à lui-même. Pourtant, il n'existe pas d'ensemble de tous les ensembles. On peut donc dire quelque chose de chaque objet sans pouvoir les réunir. Si l'argument interdisait cela, il interdirait aussi sa propre conclusion, qui parle de tous les ensembles possibles. Patrick Grim propose une version sans ensemble, mais ce n'est pas celle-ci, et elle doit à son tour expliquer comment elle parle de toutes les vérités.
+- **Réplique, version 2 :** La réponse de Plantinga écarte le mot « ensemble », mais pas toute la difficulté. Bertrand Russell avait trouvé dès 1902 un problème proche : à chaque groupe d'affirmations correspond l'affirmation « toutes celles de ce groupe sont vraies ». On arrive à une contradiction que sa première solution, celle qui bloquait les paradoxes d'ensembles, n'arrête pas. Il faut donc renoncer à quelque chose de naturel : par exemple à l'idée que deux affirmations qui parlent de choses différentes sont toujours différentes. Celui qui dit « Dieu connaît toutes les vérités » doit préciser ce qu'il abandonne. Tant qu'il ne le fait pas, son idée n'est pas réfutée, mais elle n'est pas claire non plus.
+- **Attaque tentée :** Le dernier pas est faux : connaître chaque vérité n'oblige pas à connaître un ensemble qui les contient toutes. (type : logique, force : decisive)
+- **Défense tentée :** Laissons de côté les ensembles. À chaque groupe de vérités répond une vérité qui porte sur lui, et à deux groupes différents répondent deux vérités différentes. Demandons alors ce qu'il en est de « toutes les vérités » : le raisonnement de Cantor recommence et mène à une contradiction. Parler de la totalité des vérités, et donc d'un esprit qui la connaît, n'a pas de sens stable.
+- **Faits contrôlés :** L'omniscience est typiquement définie par « pour chaque proposition p, si p est vraie, alors S sait p » (D1) ; la difficulté des ensembles est traitée à part (section 4.4). [exact] ; À chaque classe de propositions semble correspondre une proposition différente, celle qui dit que toutes ses propositions sont vraies, ce qui heurte le théorème de Cantor ; la théorie simple des types ne bloque pas ce paradoxe. [exact] ; Des travaux récents sur des versions d'ordre supérieur du paradoxe (Goodman 2017, Uzquiano 2015) y voient la preuve que le principe de structure de Russell est faux ; Russell a laissé le problème ouvert et Church s'est tourné vers la théorie ramifiée des types. [exact]
+- **Sources ajoutées :** S-211, S-3215, S-3216
 
 ## O-058 Gödel aurait prouvé qu’on ne peut pas tout savoir
 
@@ -582,6 +622,19 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-09 à 31:15](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1875s), [V-13 à 12:58](https://www.youtube.com/watch?v=ylxJCh8aNxs&t=778s)
 - **Textes traduits depuis un témoin ancien :** L-037 (Coran 2,255 (verset du Trône)). Voir [[Traductions_Passages]]
 - **Sources :** S-228, S-231, S-232
+
+### O-072, version 2 (lot R-14)
+
+**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+
+- **Résumé de la tentative :** L'argument garde son texte. L'attaque montre qu'aucune contradiction n'est donnée, seulement des observations. La défense reconnaît que « incohérente » ne peut pas être sauvé.
+- **Élément neuf :** Le pas fautif est nommé : la façon d'apprendre un mot ne fixe pas ses limites. Et Theodore Drange, cité comme défenseur, déclare le sujet « difficile et très controversé » et ne tranche pas.
+- **Réponse, version 2 :** L'argument annonce une contradiction, mais ne la montre pas. Il donne trois choses. D'abord, les personnes connues ont un corps : cela rend un esprit sans corps moins probable, pas contradictoire. Ensuite, nous apprenons les mots « penser » ou « vouloir » avec des êtres qui ont un corps. Mais la façon d'apprendre un mot ne fixe pas ses limites : on apprend les nombres avec des billes, et les nombres ne sont pas des billes. Enfin, on ne voit pas comment un esprit agirait sur la matière : c'est une question sans réponse, pas une contradiction. Theodore Drange, cité parmi les défenseurs, juge d'ailleurs le sujet « difficile et très controversé » et ne tranche pas dans son article. Il reste un indice sérieux : toute pensée observée dépend d'un cerveau. C'est un autre argument, plus modeste.
+- **Réplique, version 2 :** L'argument ne se réduit pas à « nous n'en avons jamais vu ». Il demande ce que l'on affirme encore quand on dit « quelqu'un » après avoir retiré le visage, la voix, la place et tout geste. Pouvoir raconter l'histoire d'un esprit sans corps ne suffit pas : on peut aussi raconter un voyage dans le passé sans que cela le rende possible. Répondre que Dieu est unique aide à le distinguer, mais n'explique pas comment sa volonté touche la matière en un endroit précis. L'expérience va dans le même sens : partout où nous observons une pensée, nous trouvons un corps vivant. À défaut de contradiction prouvée, c'est au croyant de donner un contenu à cette idée.
+- **Attaque tentée :** L'argument part de cas observés et de la façon d'apprendre des mots, et conclut à une incohérence, ce que ces prémisses ne peuvent pas montrer. (type : logique, force : decisive)
+- **Défense tentée :** Une personne est quelqu'un qu'on peut reconnaître, distinguer d'un autre, et à qui l'on peut attribuer des actes. Toutes ces opérations passent par un corps et un lieu. Ôtons-les : on ne sait plus dire ce qui ferait qu'il y a un esprit plutôt que deux, ni ce que « agir ici » veut dire. Le mot « personne » garde son son, mais il a perdu ses conditions d'emploi.
+- **Faits contrôlés :** Drange dit que la cohérence d'une personne sans corps est une question difficile et très controversée, qu'il ne traite pas dans son article ; il renvoie à son livre pour les raisons de la juger incohérente. [exact] ; Drange attribue la prémisse à Kai Nielsen, note que Mackie ne l'accepte pas, dit qu'il ne traitera pas la question et ne range pas ce type d'argument parmi les plus forts. [exact]
+- **Sources ajoutées :** S-228
 
 ## O-073 « Le plus grand être possible », comme « le plus grand nombre »
 

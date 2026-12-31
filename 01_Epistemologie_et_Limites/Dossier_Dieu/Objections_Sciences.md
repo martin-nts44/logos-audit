@@ -118,6 +118,19 @@ tags: [recherche, dieu, dossier, contre]
 - **Affirmations remontées à leur origine :** F-01 (L'univers a eu un commencement). Voir [[Corpus_Affirmations]]
 - **Sources :** S-235, S-025
 
+### O-079, version 2 (lot R-14)
+
+**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+
+- **Résumé de la tentative :** L'argument garde son texte et sa cible. L'attaque montre qu'il n'écarte qu'un geste au premier instant. La défense admet que « Dieu créateur en général » n'est pas touché.
+- **Élément neuf :** Le petit livre de Thomas d'Aquin sur l'éternité du monde, qui pose et tranche la question exacte ; et le passage entier de Hawking, avec ses deux « si ».
+- **Réponse, version 2 :** Accordons tout le modèle : pas de premier instant. Il s'ensuit que personne n'a donné une poussée au premier instant. Il ne s'ensuit pas que le monde n'est pas créé. Thomas d'Aquin a posé la question exacte vers 1270, dans un petit livre sur l'éternité du monde : « être entièrement créé par Dieu » et « ne pas avoir de commencement » se contredisent-ils ? Il répond que non, parce qu'une cause n'a pas besoin de venir avant son effet dans le temps. Ce n'est donc pas une réponse inventée après Hawking. De plus, « sans premier instant » ne veut pas dire « éternel » : les premiers modèles de Hawking donnent toujours un univers d'âge fini. L'argument gêne la preuve populaire par le Big Bang. Il ne touche pas le créateur en général.
+- **Réplique, version 2 :** La réponse par le « soutien permanent » est ancienne et cohérente. Mais voyons ce qu'elle change. Des croyants, dont le pape Pie XII en 1951, ont présenté le Big Bang comme un signe du Créateur. Hawking répond à cet argument-là : si l'univers n'a ni bord ni commencement, ce signe disparaît. Il retire aussi le choix des conditions de départ, que l'on pouvait encore confier à Dieu. Il reste un Dieu qui soutient tout également, à tout instant, et dont aucune observation ne dépend. On peut y croire, mais la cosmologie ne lui donne plus d'appui particulier. La question de Hawking garde donc son sens : quel travail précis lui reste-t-il ?
+- **Attaque tentée :** L'argument écarte seulement un geste au premier instant, alors que sa cible est « Dieu créateur en général ». (type : cible, force : decisive)
+- **Défense tentée :** On invoque un créateur parce que le monde aurait commencé. Dans le modèle sans bord, l'univers est complet par lui-même : ni bord, ni état initial à fixer de l'extérieur, seulement ses lois. Il n'y a plus de moment où agir, ni de réglage de départ à choisir. Le rôle que l'on confiait au créateur a disparu ; rien, dans la description du monde, ne l'appelle encore.
+- **Faits contrôlés :** Thomas d'Aquin (De aeternitate mundi, vers 1270-1271) soutient qu'il n'est pas contradictoire d'être entièrement créé par Dieu et de ne pas avoir de commencement ; c'est une thèse de possibilité logique, non que le monde a toujours existé. [exact] ; Hawking écrit que, tant que l'univers avait un commencement, on pouvait supposer un créateur ; mais que, s'il est sans bord, il n'aurait ni commencement ni fin et existerait simplement. Il finit par une question. [exact] ; À la question de Hawking, John Polkinghorne répond « toute la place » : Dieu est celui qui soutient l'espace-temps et le créateur de ses lois quantiques. (Que ce soit la réponse la plus dangereuse est notre jugement, pas celui de la source, qui la discute ensuite.) [imprécis]
+- **Sources ajoutées :** S-3217, S-3218
+
 ## O-080 La science n'a pas prouvé que l'univers a commencé
 
 **Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
@@ -315,6 +328,19 @@ tags: [recherche, dieu, dossier, contre]
 - **Entendu dans :** [V-04 à 46:18](https://www.youtube.com/watch?v=ZiQiRMZ2XQU&t=2778s), [V-27 à 19:45](https://www.youtube.com/watch?v=DDH9RmSSAE8&t=1185s)
 - **Sources :** S-236
 
+### O-087, version 2 (lot R-14)
+
+**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+
+- **Résumé de la tentative :** L'argument garde son texte. Il passe du mot « hasard » à la fragilité de l'histoire. L'attaque montre qu'un événement peu probable peut être voulu ou non ; la défense garde un indice, pas une preuve.
+- **Élément neuf :** L'expérience de Lenski (2008), qui a vraiment « rejoué » l'évolution, et une revue de 2018 sur l'évolution qui se répète ou non. Du côté de l'attaque : peu probable ne veut pas dire non voulu.
+- **Réponse, version 2 :** Le titre dit : hasard, « donc » personne ne nous a voulus. Ce « donc » ne tient pas. En biologie, « au hasard » veut dire « sans lien avec les besoins de l'organisme ». Le philosophe Elliott Sober, qui ne plaide pas pour des causes surnaturelles, le dit nettement : la théorie se tait sur ce point. La version de Gould paraît plus solide : si l'on rejouait le film, nous ne serions pas là. Mais elle dit seulement que notre venue était peu probable par les causes naturelles connues. Un événement peu probable peut être voulu ou non : sa rareté ne le dit pas. De plus, cette thèse reste discutée : une revue de 2018, signée par Blount, Lenski et Losos, trouve des cas où l'évolution se répète et d'autres où elle diverge. La biologie ne montre pas de projet ; elle ne montre pas non plus son absence.
+- **Réplique, version 2 :** L'argument de Gould ne joue pas sur le mot « hasard ». Il porte sur l'histoire : un petit changement ancien peut fermer ou ouvrir toute la suite. L'expérience de Lenski le montre à petite échelle : en relançant l'évolution à partir de bactéries conservées, la nouveauté revenait surtout chez les plus tardives. L'arrivée des humains ne semble donc pas garantie par les lois de la vie. Un Dieu a pu choisir en secret ce chemin précis, et la biologie ne peut pas l'exclure. Mais si quelqu'un visait l'humain, on s'attendrait plutôt à un chemin qui y mène sûrement. Une route aussi fragile est ce que l'on attend quand personne ne vise. C'est un indice contre le projet, pas une démonstration.
+- **Attaque tentée :** Le mot « hasard » change de sens, et la version de Gould a le même défaut : un résultat peu probable, ou qui ne se répéterait pas, n'est pas pour autant un résultat que personne n'a voulu. (type : logique, force : decisive)
+- **Défense tentée :** Des mutations sans lien avec les besoins, puis des accidents d'histoire, décident de la suite. En laboratoire, sur douze populations identiques de bactéries, une seule a su utiliser le citrate après plus de 30 000 générations, et cela dépendait de son passé. Si une nouveauté tient à si peu, l'humain, au bout d'une chaîne immense de tels hasards, ressemble à un accident, pas à un but.
+- **Faits contrôlés :** Sober écrit que la théorie de l'évolution laisse ouverte la possibilité de variables cachées surnaturelles, sans dire qu'il faut y croire. [exact] ; Sur douze populations d'abord identiques, une seule a produit, au plus tard à la génération 31 500, une bactérie utilisant le citrate ; en rejouant l'évolution, les clones tardifs y arrivaient nettement plus souvent : cette nouveauté dépendait de l'histoire de la population. [exact]
+- **Sources ajoutées :** S-3219, S-3220
+
 ## O-088 La vie est née de la chimie, sans intervention
 
 **Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
@@ -356,6 +382,20 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** La conservation de l’énergie ne démontre ni la clôture causale ni l’impossibilité de toute action extérieure. L’absence de signal expérimental est une conclusion plus limitée.
 - **Entendu dans :** [V-09 à 25:02](https://www.youtube.com/watch?v=TSyYf_Kokos&t=1502s), [V-22 à 11:36](https://www.youtube.com/watch?v=lB54ddOWvIA&t=696s)
 - **Sources :** S-248, S-249, S-236
+
+### O-089, version 2 (lot R-14)
+
+**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+
+- **Résumé de la tentative :** L'argument est réparé sur un point (déplacer un atome ne crée pas forcément d'énergie), sans changer de conclusion. L'attaque montre qu'il tourne en rond ; la défense se replie sur l'observation.
+- **Élément neuf :** Le cercle est rendu exact : la conservation de l'énergie vaut là où rien d'extérieur n'agit (Cucu et Pitts, 2019). Ces auteurs indiquent eux-mêmes la seule voie recevable, l'observation.
+- **Argument corrigé :** Chaque événement physique semble avoir une cause physique qui suffit à l'expliquer : on parle de clôture causale. De plus, l'énergie et la quantité de mouvement se conservent. Si Dieu changeait le mouvement d'un seul atome sans cause physique, l'une des deux ne serait plus conservée à cet endroit, ce qui n'a jamais été établi en laboratoire. Un Dieu qui agit dans le monde est donc exclu par la physique.
+- **Réponse, version 2 :** D'où vient la conservation de l'énergie ? D'un fait plus profond : les lois restent les mêmes au fil du temps. Et cela se vérifie lieu par lieu. Si quelque chose d'extérieur agissait à un endroit, l'énergie n'y serait pas conservée, et elle le resterait partout ailleurs. La loi dit donc : « là où rien d'extérieur n'agit, l'énergie se conserve. » On ne peut pas s'en servir pour prouver que rien n'agit. J. Brian Pitts le montre pour l'action de l'esprit sur le corps, et le raisonnement est le même pour Dieu. Il reste une version plus modeste : aucune anomalie de ce genre n'a été établie. C'est un constat sur les observations, pas une interdiction par la physique.
+- **Réplique, version 2 :** Le reproche de cercle vise la loi de conservation, et il est juste. Il ne vise pas l'enquête. Cucu et Pitts, qui font ce reproche à propos de l'esprit et du corps, disent eux-mêmes qu'une bonne objection doit venir de l'observation. Or les forces connues suffisent à décrire la matière ordinaire, et aucune mesure fiable n'a imposé d'y ajouter une action divine. Des miracles très rares pourraient nous échapper, c'est vrai. Mais la cible comprend aussi les réponses aux prières, que beaucoup de croyants disent fréquentes : une action régulière devrait finir par se voir. Plus on la dit rare ou cachée, moins on a de raisons de l'affirmer.
+- **Attaque tentée :** L'argument tourne en rond : l'énergie se conserve là où les lois restent les mêmes dans le temps, donc là où rien d'extérieur n'agit ; on ne peut pas en tirer que rien n'agit. (type : logique, force : decisive)
+- **Défense tentée :** La loi de conservation ne prouve rien à elle seule. Mais la physique décrit avec un petit nombre de particules et de forces tout ce qui compose la vie courante, et aucune cause non physique n'a jamais dû y être ajoutée. Plus on a cherché, moins il est resté de place. Un Dieu qui agit dans le monde laisserait des écarts ; on n'en a établi aucun.
+- **Faits contrôlés :** Pitts explique que, s'il y a des lieux et des moments où une influence non physique brise la symétrie, la conservation y échoue et vaut ailleurs ; s'attendre à ce qu'elle vaille dans le cerveau, sans regarder, présuppose la fausseté du dualisme cartésien. [imprécis] ; Cucu et Pitts défendent la réponse selon laquelle l'énergie se conserve quand et où l'esprit n'agit pas sur le corps, et notent que des croyants l'ont appliquée à l'action divine. [exact] ; Cucu et Pitts jugent que la conservation dépend de symétries, donc n'exclut pas d'avance une action de l'esprit ; une objection correcte doit venir de l'étude du cerveau. Leur sujet est l'esprit et le corps, mais ils notent que des théistes ont donné la même réponse à l'objection contre l'action divine (Larmer 2014). [faux] ; Sean Carroll soutient que, dans le domaine de la vie courante, des particules ou forces inconnues seraient trop massives, trop brèves, trop faiblement couplées, trop faibles ou de trop courte portée pour influencer ce que nous voyons. [exact]
+- **Sources ajoutées :** S-3221, S-3222, S-3223
 
 ## O-090 La conscience dépend du cerveau, donc l'âme ne survit pas
 
