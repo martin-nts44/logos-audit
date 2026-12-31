@@ -819,6 +819,25 @@
   ]
  },
  {
+  "id": "O-324",
+  "premisses": [
+   "Le bouddhisme enseigne qu’aucun soi permanent ne passe d’une vie à l’autre.",
+   "Il enseigne aussi que les actes d’une vie portent leur fruit dans une autre, et que ce fruit revient à celui qui a agi.",
+   "Entre deux vies, il reste une suite de causes, mais d’ordinaire ni le même corps ni des souvenirs communs.",
+   "Prémisse que personne ne dit : pour qu’un fruit soit mérité, et pas seulement subi, il faut un certain lien entre celui qui agit et celui qui reçoit."
+  ],
+  "decisive": "Être la suite causale de celui qui a agi suffit pour mériter le fruit de ses actes, sans qu’un même soi dure.",
+  "croyant": "Ici, le croyant est le bouddhiste qui tient ensemble l’absence de soi et la renaissance. Vasubandhu lui donne sa raison : l’acte lance une suite de causes qui aboutit plus tard à son fruit. « Je » ne désigne que cette suite, déjà entre l’enfant et l’adulte. Aucun propriétaire caché n’est donc nécessaire.",
+  "incroyant": "Ici, l’incroyant est celui qui refuse cette union, même s’il croit à une âme. C’est le cas de l’évêque Joseph Butler : si la personne n’est jamais la même d’un instant à l’autre, c’est une erreur de charger notre moi présent de ce que nous avons fait hier. Être l’effet d’un coupable ne rend pas coupable.",
+  "plus": "Montrer que, dans tous les cas clairs, nous jugeons quelqu’un responsable d’après la seule continuité de ses états d’esprit, et dire ce qui distingue cette suite d’un feu qui passe d’une maison à l’autre. Des souvenirs vérifiés d’une vie passée appuieraient le lien entre deux vies, sans prouver le mérite.",
+  "moins": "Trouver un cas clair où la suite causale des états d’esprit est entière et où, pourtant, le successeur ne mérite rien : par exemple une copie exacte d’un coupable. Aucune observation ne peut trancher seule, car la question porte sur ce qui rend une peine juste.",
+  "sources": [
+   "S-6057",
+   "S-3391",
+   "S-3392"
+  ]
+ },
+ {
   "id": "P-007",
   "premisses": [
    "La nature suit partout des régularités stables.",
@@ -1065,6 +1084,24 @@
    "S-3357",
    "S-3356",
    "S-5808"
+  ]
+ },
+ {
+  "id": "P-198",
+  "premisses": [
+   "Toute preuve part de choses admises sans preuve.",
+   "Chaque être humain naît avec une disposition, la fitra, qui le tourne vers le Créateur.",
+   "Le milieu et l’éducation peuvent abîmer cette disposition, ce qui explique les incroyants.",
+   "Prémisse que personne ne dit : ce penchant est fiable quand il porte sur Dieu, comme la mémoire ou les sens dans leur domaine."
+  ],
+  "decisive": "Le penchant de naissance vers un Créateur est une source fiable de connaissance, et non un simple effet de notre esprit complété par la culture.",
+  "croyant": "Pour Ibn Taymiyya, la fitra porte aussi les règles de base de la pensée et les premières intuitions morales. Le croyant peut donc dire : je me fie à elle pour raisonner, pourquoi la refuser quand elle me tourne vers Dieu ? Les désaccords montrent qu’elle peut être abîmée, et la révélation vient la redresser.",
+  "incroyant": "Konika Banerjee et Paul Bloom admettent des penchants précoces à voir partout des buts et des agents. Mais, selon eux, les enfants n’ont pas de croyance spontanée en Dieu : il y faut l’appui d’une culture. L’incroyant peut conclure que l’idée du Créateur est apprise, et non connue avant toute preuve.",
+  "plus": "Des enfants élevés sans aucune idée religieuse, et dans des cultures très différentes, qui arriveraient d’eux-mêmes à un créateur unique. Il faudrait aussi une raison, indépendante de l’islam, de distinguer une fitra saine d’une fitra abîmée.",
+  "moins": "Des enfants sans enseignement religieux qui n’y arriveraient jamais, ou qui iraient aussi souvent vers plusieurs dieux ou vers aucun. L’observation peut dire si le penchant existe et vers quoi il va. Elle ne peut pas dire seule s’il est fiable : un penchant naturel peut être vrai ou trompeur.",
+  "sources": [
+   "S-3393",
+   "S-6122"
   ]
  }
 ]

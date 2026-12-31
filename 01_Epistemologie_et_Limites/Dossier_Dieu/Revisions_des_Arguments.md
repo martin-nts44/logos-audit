@@ -272,8 +272,8 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 
 | | Résolus au départ | Résolus à la fin |
 | :--- | ---: | ---: |
-| Contre Dieu | 132 sur 190 | 263 sur 285 |
-| Pour Dieu | 55 sur 65 | 149 sur 160 |
+| Contre Dieu | 132 sur 190 | 264 sur 285 |
+| Pour Dieu | 55 sur 65 | 150 sur 160 |
 
 **Arguments nouveaux : 190** (95 contre, 95 pour), dont 190 jugés.
 
@@ -282,7 +282,7 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 | Contre Dieu | 13 | 30 | 16 | 30 | 6 |
 | Pour Dieu | 23 | 42 | 13 | 12 | 5 |
 
-**Second passage : 108 entrées**, 108 rejugées, 40 verdicts changent. Faits contrôlés : 334, dont 274 exacts, 57 imprécis, 3 faux, 0 non vérifiables. Cartes d'arguments ouverts : 57. Sans élément neuf : 2.
+**Second passage : 108 entrées**, 108 rejugées, 40 verdicts changent. Faits contrôlés : 334, dont 274 exacts, 57 imprécis, 3 faux, 0 non vérifiables. Cartes d'arguments ouverts : 59. Sans élément neuf : 2.
 
 Témoins, part des verdicts redonnés à l’identique :
 
@@ -460,6 +460,7 @@ Témoins, part des verdicts redonnés à l’identique :
 | O-292 | Si le devoir est un ordre de Dieu, celui qui n’a rien entendu n’aurait aucun devoir | Celui qui ressent un devoir, sans y reconnaître la parole de quelqu’un, n’a pas reçu d’ordre. |
 | O-293 | Ce qu’une personne libre aurait fait n’est ni vrai ni faux : même Dieu ne peut pas le savoir | Une phrase sur un choix libre jamais fait ne peut être vraie que si quelque chose de réel la rend vraie. |
 | O-300 | Rien ne fait être les choses : à l’origine, elles sont ainsi d’elles-mêmes (Guo Xiang) | Un monde qui aurait toujours existé n’aurait pas besoin d’une raison d’être située hors de lui. |
+| O-324 | Sans un soi qui dure, personne ne renaît et le karma est injuste | Être la suite causale de celui qui a agi suffit pour mériter le fruit de ses actes, sans qu’un même soi dure. |
 | P-007 | L'ordre et la stabilité des lois de la nature | Un esprit pris comme point de départ explique mieux la régularité de la nature que des lois prises comme point de départ. |
 | P-010 | Pourquoi y a-t-il quelque chose plutôt que rien ? | Tout fait qui aurait pu ne pas être a une explication, même l’univers pris en entier. |
 | P-011 | Sans Dieu, pas de devoirs moraux objectifs | Être moralement obligé, c’est toujours être tenu par l’exigence de quelqu’un, et non par une vérité que personne n’adresse. |
@@ -473,6 +474,7 @@ Témoins, part des verdicts redonnés à l’identique :
 | P-135 | À Calanda, en 1640, une jambe amputée a été rendue | L’homme amputé à Saragosse en 1637 et l’homme aux deux jambes de Calanda en 1640 sont une seule et même personne. |
 | P-157 | Quand la preuve ne tranche pas et que le choix presse, on a le droit de croire (William James) | Les biens que la foi promet demandent une vraie conviction : agir avec confiance en gardant son doute ne suffit pas. |
 | P-159 | Le karma ne peut pas juger tout seul : il lui faut un Seigneur qui sait (Shankara) | Donner à chacun le fruit que ses actes méritent demande un être qui connaît ces actes ; une loi sans conscience n’y suffit pas. |
+| P-198 | On connaît Dieu avant toute preuve, par une disposition de naissance (Ibn Taymiyya) | Le penchant de naissance vers un Créateur est une source fiable de connaissance, et non un simple effet de notre esprit complété par la culture. |
 
 ### Rien de neuf trouvé
 

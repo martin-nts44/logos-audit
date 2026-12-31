@@ -50,6 +50,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Une maison peut subir les effets d’un incendie sans les avoir mérités. Reste à savoir si la continuité des états d’esprit suffit à rendre quelqu’un responsable de ses actes passés ou si cette responsabilité exige un sujet qui dure.
 - **Sources :** S-6055, S-6056, S-6057, S-6058
 
+### O-324, ce qui décide
+
+- **Prémisses :** Le bouddhisme enseigne qu’aucun soi permanent ne passe d’une vie à l’autre. ; Il enseigne aussi que les actes d’une vie portent leur fruit dans une autre, et que ce fruit revient à celui qui a agi. ; Entre deux vies, il reste une suite de causes, mais d’ordinaire ni le même corps ni des souvenirs communs. ; Prémisse que personne ne dit : pour qu’un fruit soit mérité, et pas seulement subi, il faut un certain lien entre celui qui agit et celui qui reçoit.
+- **Prémisse décisive :** Être la suite causale de celui qui a agi suffit pour mériter le fruit de ses actes, sans qu’un même soi dure.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Ici, le croyant est le bouddhiste qui tient ensemble l’absence de soi et la renaissance. Vasubandhu lui donne sa raison : l’acte lance une suite de causes qui aboutit plus tard à son fruit. « Je » ne désigne que cette suite, déjà entre l’enfant et l’adulte. Aucun propriétaire caché n’est donc nécessaire.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Ici, l’incroyant est celui qui refuse cette union, même s’il croit à une âme. C’est le cas de l’évêque Joseph Butler : si la personne n’est jamais la même d’un instant à l’autre, c’est une erreur de charger notre moi présent de ce que nous avons fait hier. Être l’effet d’un coupable ne rend pas coupable.
+- **Ce qui la rendrait plus probable :** Montrer que, dans tous les cas clairs, nous jugeons quelqu’un responsable d’après la seule continuité de ses états d’esprit, et dire ce qui distingue cette suite d’un feu qui passe d’une maison à l’autre. Des souvenirs vérifiés d’une vie passée appuieraient le lien entre deux vies, sans prouver le mérite.
+- **Ce qui la rendrait moins probable :** Trouver un cas clair où la suite causale des états d’esprit est entière et où, pourtant, le successeur ne mérite rien : par exemple une copie exacte d’un coupable. Aucune observation ne peut trancher seule, car la question porte sur ce qui rend une peine juste.
+- **Sources de la carte :** S-6057, S-3391, S-3392
+
 ## O-325 Des textes sacrés de l’Inde décrivent un monde plat autour d’une montagne qui n’existe pas
 
 **Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)

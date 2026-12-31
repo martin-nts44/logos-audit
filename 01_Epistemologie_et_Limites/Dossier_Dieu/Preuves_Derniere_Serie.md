@@ -115,6 +115,16 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** Le fait que toute preuve parte de convictions premières laisse ouverte la place de la croyance en Dieu parmi elles. Le désaccord porte sur la confiance qu’on peut accorder d’emblée à cette intuition quand elle varie avec l’éducation.
 - **Sources :** S-6121, S-6122
 
+### P-198, ce qui décide
+
+- **Prémisses :** Toute preuve part de choses admises sans preuve. ; Chaque être humain naît avec une disposition, la fitra, qui le tourne vers le Créateur. ; Le milieu et l’éducation peuvent abîmer cette disposition, ce qui explique les incroyants. ; Prémisse que personne ne dit : ce penchant est fiable quand il porte sur Dieu, comme la mémoire ou les sens dans leur domaine.
+- **Prémisse décisive :** Le penchant de naissance vers un Créateur est une source fiable de connaissance, et non un simple effet de notre esprit complété par la culture.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Pour Ibn Taymiyya, la fitra porte aussi les règles de base de la pensée et les premières intuitions morales. Le croyant peut donc dire : je me fie à elle pour raisonner, pourquoi la refuser quand elle me tourne vers Dieu ? Les désaccords montrent qu’elle peut être abîmée, et la révélation vient la redresser.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Konika Banerjee et Paul Bloom admettent des penchants précoces à voir partout des buts et des agents. Mais, selon eux, les enfants n’ont pas de croyance spontanée en Dieu : il y faut l’appui d’une culture. L’incroyant peut conclure que l’idée du Créateur est apprise, et non connue avant toute preuve.
+- **Ce qui la rendrait plus probable :** Des enfants élevés sans aucune idée religieuse, et dans des cultures très différentes, qui arriveraient d’eux-mêmes à un créateur unique. Il faudrait aussi une raison, indépendante de l’islam, de distinguer une fitra saine d’une fitra abîmée.
+- **Ce qui la rendrait moins probable :** Des enfants sans enseignement religieux qui n’y arriveraient jamais, ou qui iraient aussi souvent vers plusieurs dieux ou vers aucun. L’observation peut dire si le penchant existe et vers quoi il va. Elle ne peut pas dire seule s’il est fiable : un penchant naturel peut être vrai ou trompeur.
+- **Sources de la carte :** S-3393, S-6122
+
 ## P-199 La bonté des saints donne du crédit à la foi qui les porte (William James)
 
 **Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
