@@ -5,7 +5,7 @@ statut_epistemique: "methodologie"
 auteur_initial: "claude"
 verifie_par: "aucun"
 confiance: "moyenne"
-derniere_maj: "2026-12-29"
+derniere_maj: "2026-12-31"
 tags: [methode, dieu, dossier, revisions]
 ---
 
@@ -239,6 +239,34 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 - Les versions 2 sont plus longues que les versions 1 : un juge attentif pouvait deviner lesquelles étaient neuves.
 - Claude a lu l'index de sa mémoire automatique, chargé d'office, qui dit le but général du projet, sans aucun verdict.
 - Douze pistes nouvelles étaient permises : aucune n'a été cherchée, seuls les quatre sujets en doute ont été rédigés (O-189, O-190, P-064, P-065).
+
+## 3. Session 2, règles fixées le 2026-12-31, avant toute attaque (T-19)
+
+**Ce que le responsable autorise pour cette session seulement :** un second passage sur des entrées déjà attaquées, et le traitement immédiat des arguments trouvés pendant la nuit. Les sections 1 et 2 restent vraies pour les lots R-01 à R-11.
+
+**« Résolu » veut dire :** 1. l'argument est écrit sous sa forme la plus forte, avec un défenseur nommé ; 2. ses faits décisifs ont été contrôlés à la source ; 3. la meilleure réponse et la meilleure réplique sont écrites ; 4. Claude et Codex l'ont jugé à l'aveugle et sont **d'accord** ; 5. la raison du verdict tient en une phrase. « Réfuté », « affaibli » et « tient » sont donc tous des résolutions. « Ouvert » en est une aussi, à condition que la **prémisse décisive** soit nommée, avec ce qui ferait basculer chaque camp (`data/revisions/cartes.json`).
+
+**Ce qui ne se négocie pas.** Même sévérité pour croyants, athées et chaque religion. « Réfuté » exige une erreur démontrable et l'accord des deux juges. Un seul nouveau jugement par entrée pendant la session : on ne rejuge pas jusqu'à obtenir le verdict voulu. On n'affaiblit pas un argument pour mieux le battre. Zéro réfutation nouvelle est un résultat honnête.
+
+**Second passage (lots R-12 et suivants, sources S-3152 à S-3699).**
+- Permis seulement avec un **élément neuf** : un fait ou une source absents des versions précédentes, une lecture dans la langue d'origine, un calcul refait, un pas vérifié en Lean, ou une cible mieux précisée. Sinon : « rien de neuf trouvé », avec ce qui a été cherché (`data/revisions/sans_neuf.json`), et pas de nouveau jugement.
+- Ordre et lots, fixés maintenant. **R-12** : neuf désaccords qui portent sur un fait ou un exemple (O-022, O-047, O-085, O-097, O-109, O-110, O-132, O-164, O-170), avec P-003, P-007, P-011 pour mêler les camps. **R-13** : O-002, O-003, O-005, O-012, O-029, O-064, O-067, O-113, O-145, O-152, P-040, P-052. **R-14** : O-155, O-167, O-187, O-011, O-051, O-056, O-057, O-072, O-079, O-087, O-089, P-056. **R-15** : O-093, O-120, O-122, O-126, O-150, O-162, O-180, puis celles qui tiennent.
+- **Trois désaccords portent sur la cible** (O-088, O-090, O-172) : l'ancienne entrée garde son texte et son verdict ; deux entrées nouvelles, thèse forte et thèse modeste, la complètent.
+- **Les 22 entrées ouvertes où les juges sont d'accord** reçoivent une carte : prémisses, prémisse décisive, pourquoi chaque camp la refuse, ce qui ferait basculer. Leur texte ne change pas, donc elles ne sont pas rejugées.
+- L'attaquant et le défenseur ne se voient pas et reçoivent tout ce qui a déjà été tenté. Un vérificateur rouvre chaque source décisive.
+
+**Jugement.** Un Claude neuf (Opus 5.6, effort moyen) et Codex (gpt-6.3-astra, effort élevé), les mêmes toute la nuit, à l'aveugle. Dix témoins par lot de second passage. Il reste 51 témoins jamais utilisés ; ensuite, on reprend ceux des lots les plus anciens. Un lot où un juge redonne moins de 80 % de ses propres verdicts est marqué « fragile ». Si Codex manque, le lot attend.
+
+**Arguments nouveaux (lots A14 et suivants, O-197 et P-072 et suivants, sources à partir de S-5001, 50 numéros par lot).** Deux chercheurs par vague, un par camp, même consigne, même nombre. Autant d'entrées pour que contre, à deux près, sur toute la session, thèses resserrées comprises. Au moins un tiers hors du christianisme. Un argument faible n'entre que si beaucoup de gens l'emploient vraiment, preuve à l'appui. Une reformulation est écartée et notée.
+
+**Horaire.** Dernier lot lancé si sa durée mesurée, plus 10 minutes, tient avant 6h05. Après 6h00, plus aucun argument nouveau ni attaque. Ce qui n'est pas jugé à 6h15 est rangé dans `data/attente_nuit_2/`.
+
+**Limites connues d'avance.** Tous les auteurs et un juge sur deux sont des Claude. L'orchestrateur connaît les anciens verdicts et choisit le texte final. Un accord entre deux IA n'est pas une vérité : c'est un contrôle.
+
+## 4. Session 2, résultats
+
+<!-- session 2 : écrit par revisions.mjs, ne pas modifier -->
+<!-- fin de la session 2 -->
 
 ## Liens du coffre
 - [[00_INDEX]]

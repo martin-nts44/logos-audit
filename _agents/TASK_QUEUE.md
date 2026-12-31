@@ -22,6 +22,7 @@ Règles : [[PROTOCOL]]. Statuts : `TODO | IN_PROGRESS | NEEDS_REVIEW | DONE | BL
 | T-16 | Test du miroir (D-006) | CLAUDE | NEEDS_REVIEW | 0/2 | Protocole, raisonnements et script commités avant toute mesure ; bonnes réponses prouvées en Lean ; 48 demandes à quatre modèles de deux fournisseurs ; résultat publié tel quel |
 | T-17 | Peintures et mise en ligne | CLAUDE | NEEDS_REVIEW | 0/2 | Chaque grande page porte une peinture du domaine public créditée ; règle écrite pour les prochains agents ; site en ligne sur Vercel, lecture seule tant que la partie juridique n'est pas relue |
 | T-18 | Version simple, langues et tableaux au fil de la lecture | CLAUDE | IN_PROGRESS | 0/2 | Chaque page existe en version simple et dans 17 langues ; `npm run langues` et `npm test` échouent s'il manque un texte ; chaque fiche porte deux ou trois tableaux accordés à son sujet et à sa religion |
+| T-19 | Remplir et résoudre les arguments (session 2) | CLAUDE | IN_PROGRESS | 0/2 | Règles commitées avant la première attaque ; verdicts des 255 entrées inchangés par l’adaptation des scripts ; chaque second passage apporte un élément neuf ; autant d’entrées nouvelles pour que contre, à deux près ; tout jugé à l’aveugle par CLAUDE et CODEX ; rapport `DEV/Rapport_nuit_2.md` |
 
 ## Détails
 
@@ -113,3 +114,6 @@ Demande directe de l'humain le 2026-12-29 : fusion dans `main`, peintures pour i
 
 ### T-18 (CLAUDE, session 10)
 Demande directe de l'humain le 2026-12-31 : un bouton pour une version simple de tout le site, des boutons de langue (langues les plus parlées, arabe, turc, araméen, hébreu, grec, latin), une règle permanente pour les ajouts futurs, et plus de 25 tableaux dans les fiches, philosophiques et accordés au sujet et à la religion. Mode d'emploi : `site/docs/Langues.md`. Travail dans la branche locale `langues-et-version-simple`, sans envoi.
+
+### T-19 (CLAUDE, session 11)
+[[Revisions_des_Arguments]], sections 3 et 4. Demande directe de l'humain le 2026-12-31, qui dort : aucune question posée, choix prudents notés dans `DEV/Reprise_nuit_2.md`. Pour cette session seulement, l'humain lève les points 5, 6 et 7 de la section 4 du protocole pour les arguments, et autorise un second passage. CLAUDE écrit scripts et Lean, CODEX juge. Copie séparée (`D:\logos-audit-nuit-2`, branche `nuit-arguments-2`), aucun envoi.
