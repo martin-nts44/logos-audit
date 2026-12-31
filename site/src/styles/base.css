@@ -295,3 +295,7 @@ html:not([lang='fr']) [lang='fr'] {
 .langues [lang='bn'] {
   font-family: 'Nirmala UI', 'Noto Serif Bengali Variable', sans-serif;
 }
+/* En latin, EB Garamond écrit les u comme des v, à l'antique (« Devm »). On garde les lettres d'aujourd'hui. */
+html[lang='la'] {
+  font-feature-settings: 'locl' 0;
+}

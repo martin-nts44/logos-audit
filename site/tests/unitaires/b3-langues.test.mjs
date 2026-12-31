@@ -67,6 +67,15 @@ test('chaque traduction est dans la bonne écriture et garde ses repères', () =
   assert.deepEqual(mal.slice(0, 20), []);
 });
 
+test('chaque langue dit que le texte complet est en français', () => {
+  // Une traduction trop libre écrivait « en portugais » : le lecteur ouvrait un texte qu'il ne pouvait pas lire.
+  const francais = { en: /French/, es: /francés/, pt: /francês/, de: /Französisch/, ru: /французск/, zh: /法语|法文/, hi: /फ़्रेंच/, bn: /ফরাসি/, id: /Prancis/, ar: /فرنسية/, ur: /فرانسیسی/, tr: /Fransızca/, el: /γαλλικά/, he: /צרפתית/, la: /Gallic/, syc: /ܦܪܢ/ };
+  for (const code of etrangeres) for (const k of ['Texte complet, avis des juges et sources, en français', "Une IA a traduit cette page depuis le français. Personne qui parle cette langue ne l'a encore relue."]) {
+    const x = lire(code, 'interface')[k];
+    if (x) assert.match(x, francais[code] ?? /./, `${code} : ${k}`);
+  }
+});
+
 // ---------- Le site construit ----------
 let s;
 before(async () => { s = await ouvrir(); });
