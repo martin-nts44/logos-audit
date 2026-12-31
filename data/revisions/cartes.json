@@ -549,6 +549,139 @@
   ]
  },
  {
+  "id": "O-210",
+  "premisses": [
+   "Les élus du ciel ont un bonheur parfait et un amour parfait.",
+   "Certains de leurs proches sont perdus pour toujours.",
+   "Les élus le savent, ou bien leur bonheur repose sur une ignorance.",
+   "Un bonheur fondé sur l’ignorance n’est pas parfait.",
+   "Prémisse que personne ne dit : l’amour parfait garde la forme que nous lui connaissons ici, où l’on ne peut aimer sans être blessé par le malheur de l’autre."
+  ],
+  "decisive": "Celui qui aime parfaitement un être qu’il sait perdu pour toujours ne peut pas éviter d’en souffrir.",
+  "croyant": "J. I. Packer répond que nos cœurs seront transformés et verront le jugement comme le Christ le voit. Nous approuverions alors la justice de Dieu, même envers des proches. Il admet que cela nous paraît dur, mais dit que nous ne pouvons pas encore concevoir cet état. Notre façon actuelle d’aimer ne serait donc pas la mesure du ciel.",
+  "incroyant": "L’incroyant peut reprendre une critique née chez des théologiens. Pour Thomas Talbott, l’amour lie le bien de l’un au bien de l’autre. La mère d’un condamné peut approuver la peine et pleurer encore son fils. Un cœur qui ne pleure plus n’aurait pas mieux aimé, il aurait cessé d’aimer.",
+  "plus": "Une analyse de l’amour montrant que vouloir le bien de quelqu’un, sans aucun espoir de l’obtenir, contient toujours une peine. Des cas humains étudiés iraient dans ce sens si toute paix devant le malheur définitif d’un proche s’expliquait par l’oubli ou le détachement.",
+  "moins": "Un cas net d’amour entier et lucide, sans peine devant une perte définitive et méritée. Une définition de l’amour qui sépare vouloir le bien et ressentir la douleur aiderait aussi. Rien d’observable ne montre ce que ressentiraient des élus.",
+  "sources": [
+   "S-5103",
+   "S-5105"
+  ]
+ },
+ {
+  "id": "O-215",
+  "premisses": [
+   "Un Dieu nécessaire existe dans toutes les façons dont la réalité aurait pu être.",
+   "Ce Dieu est partout tout-puissant et parfaitement bon.",
+   "Un tel être ne laisserait jamais exister un monde rempli de souffrance sans aucun bien en échange.",
+   "Un tel monde est possible.",
+   "Prémisse que personne ne dit : quand nous concevons clairement une chose, nous avons une bonne raison de la croire possible, même face à un être supposé nécessaire."
+  ],
+  "decisive": "Un monde rempli de souffrance, sans aucun bien en échange, est réellement possible, et pas seulement imaginable.",
+  "croyant": "Thomas Morris répond qu’un Dieu nécessaire et bon fixe les limites du possible. Des mondes qui passent tous les tests de la logique et du langage seraient alors strictement impossibles, car sa nature les exclut. Celui qui a de bonnes raisons de croire en ce Dieu n’a donc pas à se fier ici à la seule imagination.",
+  "incroyant": "Theodore Guleserian juge que nous concevons bien des mondes si pleins de misère qu’aucun être parfait ne les permettrait, et que cela indique leur possibilité. Klaas Kraay, qui expose le débat, ajoute que refuser ce guide semble mener à un doute extrême sur tout ce que nous disons possible.",
+  "plus": "Une théorie de la possibilité, admise pour d’autres raisons, où concevoir clairement et sans contradiction suffit d’ordinaire. Ou un échec durable à trouver la moindre incohérence dans la description de ce monde.",
+  "moins": "Une preuve indépendante qu’un Dieu nécessaire est possible, ou une contradiction cachée dans la description de ce monde. Des cas où une chose clairement conçue s’est révélée impossible affaibliraient aussi le guide. Aucune observation ne tranche : on ne visite pas les mondes possibles.",
+  "sources": [
+   "S-5117"
+  ]
+ },
+ {
+  "id": "O-224",
+  "premisses": [
+   "Une lésion, une maladie ou une anesthésie changent la mémoire, le caractère et le jugement.",
+   "À la mort, la structure du cerveau se défait.",
+   "Ce qui dépend d’une structure cesse probablement quand elle disparaît.",
+   "L’idée d’une âme qui peut penser sans corps n’annonçait pas une dépendance aussi fine.",
+   "Prémisse que personne ne dit : ce que l’on observe chez des vivants renseigne sur ce qui arrive après la mort."
+  ],
+  "decisive": "Si l’âme pouvait penser sans le corps, une dépendance aussi fine de l’esprit envers le cerveau serait nettement moins attendue.",
+  "croyant": "Thomas d’Aquin enseignait déjà que l’âme unie au corps pense en se tournant vers des images liées aux organes. Séparée, elle aurait une autre façon de connaître, parce qu’elle aurait une autre façon d’exister. La dépendance vue chez les vivants est donc prévue par cette doctrine ancienne, et non ajoutée après coup.",
+  "incroyant": "Paul Draper note que les états conscients, et même l’intégrité de la personnalité, dépendent à un très haut degré du cerveau. Si le monde physique est la source de l’esprit, on s’y attend. Si Dieu existe, un esprit plus indépendant n’aurait rien d’étonnant, puisque l’esprit de Dieu ne dépend de rien de physique.",
+  "plus": "Montrer que des capacités dites propres à l’âme, comme le jugement abstrait, s’expliquent en entier par des mécanismes du cerveau, sans reste. Chaque progrès précis de ce genre renforce l’indice.",
+  "moins": "Des perceptions vérifiées et reproduites pendant un arrêt complet du cerveau. Ou une raison, établie sans regarder les lésions, pour laquelle une âme capable de penser seule devrait dépendre si finement du corps pendant la vie.",
+  "sources": [
+   "S-3136",
+   "S-026"
+  ]
+ },
+ {
+  "id": "O-243",
+  "premisses": [
+   "La Torah vient de Dieu, ce que les trois religions admettent sous une forme ou une autre.",
+   "Elle interdit d’ajouter ou de retrancher, et dit que certaines lois valent pour toutes les générations.",
+   "Le christianisme et l’islam tiennent certaines de ces lois pour levées.",
+   "Un prophète qui contredit la Torah doit être refusé, même s’il fait des signes.",
+   "Prémisse que personne ne dit : l’interdit de changer la Loi annonce aussi que Dieu lui-même n’enverra jamais personne pour la changer."
+  ],
+  "decisive": "Les « pour toujours » de la Torah excluent que Dieu lui-même, par un envoyé, lève un jour certains de ses commandements.",
+  "croyant": "Le croyant est ici le chrétien ou le musulman. Thomas d’Aquin répond que la loi morale dure absolument, mais que les rites durent par la réalité qu’ils annonçaient, et qu’ils cessent quand elle est venue. Le Coran (2, 106) dit de son côté que Dieu peut abroger un verset et en apporter un meilleur ou un semblable.",
+  "incroyant": "Celui qui rejette ces deux messages peut s’appuyer sur Maïmonide. Il lit dans le Deutéronome que la Loi est « pour nous et nos enfants, pour toujours » et qu’elle n’est plus au ciel. Aucun prophète ne peut donc ajouter, retirer ou dire provisoire un commandement, car Dieu ne se dédit pas.",
+  "plus": "Une étude de la langue montrant que ces formules, dans les textes de loi et de traités de l’époque, excluent toute révision par celui qui a donné la loi. Ou des témoins anciens, antérieurs au christianisme, qui les comprennent tous ainsi.",
+  "moins": "Un passage clair de la Bible hébraïque où Dieu lève une loi dite « pour toujours ». Ou des textes juifs antérieurs au christianisme qui attendent un changement de la Loi. L’histoire peut éclairer le sens des mots, mais pas dire si Dieu a parlé ensuite.",
+  "sources": [
+   "S-3295",
+   "S-3296",
+   "S-3297"
+  ]
+ },
+ {
+  "id": "O-247",
+  "premisses": [
+   "Dieu sait tout, peut se faire comprendre et aime les siens.",
+   "Des croyants sincères se contredisent sur ce qu’il faut faire pour être sauvé.",
+   "Un Dieu qui tient à une chose et peut l’obtenir l’obtient, sauf s’il tient davantage à autre chose.",
+   "Prémisse que personne ne dit : aucun autre bien, comme le fait d’apprendre les uns des autres, ne passe pour Dieu avant l’accord sur le salut dès cette vie."
+  ],
+  "decisive": "Un Dieu qui veut guider les siens ferait passer, dès cette vie, la clarté sur le salut avant tout autre bien.",
+  "croyant": "Max Baker-Hytch étudie la diversité des croyances, pas les Églises, mais son idée s’applique ici. Dieu nous aurait faits dépendants les uns des autres pour connaître : cela crée la confiance et une responsabilité partagée. Des divergences sont donc attendues, et ne perdent personne si le sort éternel ne dépend pas de ce que l’on croit à sa mort.",
+  "incroyant": "Theodore Drange répond qu’éclairer les gens ne leur ôte pas la liberté : cela l’augmente. Remettre la clarté à l’au-delà vide cette vie de son importance. Et un Dieu qui inspire une Écriture pour instruire les hommes, puis fait passer avant cela un but inconnu, n’est pas le Dieu que la plupart des chrétiens décrivent.",
+  "plus": "Des textes reconnus par toutes les Églises où Dieu promet de garder les croyants sincères dans la vérité sur le salut. Ou des signes que ces divisions détruisent la recherche et la confiance plus qu’elles ne les nourrissent.",
+  "moins": "Une raison indépendante de penser que le salut ne dépend pas de la bonne doctrine. Des observations montrant que la recherche à plusieurs forme des qualités que la certitude reçue ne donne pas aideraient, sans dire ce que Dieu préfère.",
+  "sources": [
+   "S-3298",
+   "S-185"
+  ]
+ },
+ {
+  "id": "O-258",
+  "premisses": [
+   "Notre caractère, nos occasions et nos rencontres dépendent en partie de la chance.",
+   "Ces éléments pèsent sur nos choix, donc sur la vie que Dieu juge.",
+   "Le verdict est éternel : l’enjeu est sans mesure.",
+   "Il est injuste qu’un enjeu sans mesure dépende de la chance.",
+   "Prémisse que personne ne dit : ni le jugement ni la grâce de Dieu n’enlèvent cette part de chance avant le verdict."
+  ],
+  "decisive": "Une part de chance resterait dans le verdict éternel, même rendu par un juge qui sait tout et qui donne sa grâce.",
+  "croyant": "Russell Jones propose une issue : l’enfer resterait ouvert, et Dieu y donnerait assez de grâce pour annuler toute malchance morale. Il reconnaît que la porte ouverte ne suffit pas seule. Le croyant garde alors un sort éternel et un juge équitable, s’il accepte que tout ne se joue pas ici-bas.",
+  "incroyant": "Thomas Nagel montre que, si l’on retire tout ce qui échappe à une personne, la part à juger semble se réduire à un point sans étendue. Linda Zagzebski, qui cherche pourtant une issue chrétienne, juge très douteux qu’un degré exact de maîtrise existe. Même un juge qui sait tout ne pourrait alors s’appuyer dessus.",
+  "plus": "Un argument montrant que la responsabilité est vague en elle-même, et pas seulement mal connue de nous. Ou une doctrine de la grâce qui affirme clairement qu’elle est donnée de façon inégale.",
+  "moins": "Une théorie précise de la liberté qui isole ce qui revient à la personne. Ou une raison, tirée des textes de la religion visée, de croire que chacun reçoit une chance réelle et égale. L’observation montre des vies inégales, mais ne montre pas la grâce.",
+  "sources": [
+   "S-5471",
+   "S-5472",
+   "S-3299"
+  ]
+ },
+ {
+  "id": "P-007",
+  "premisses": [
+   "La nature suit partout des régularités stables.",
+   "Une régularité aussi générale réclame une explication.",
+   "Une volonté qui a des buts a une raison de vouloir de la régularité.",
+   "Les lois posées au départ n’en donnent aucune raison.",
+   "Prémisse que personne ne dit : un esprit aux buts stables est un meilleur point d’arrêt que les lois, alors qu’il est lui aussi sans explication."
+  ],
+  "decisive": "Un esprit pris comme point de départ explique mieux la régularité de la nature que des lois prises comme point de départ.",
+  "croyant": "Tyler Hildebrand et Thomas Metcalf soutiennent que des lois posées au départ ne font que reculer la question d’un pas : rien en elles ne favorise l’ordre. La plupart des buts qu’un esprit peut avoir demandent au contraire des régularités. Elles sont donc bien plus attendues s’il existe un être capable de les vouloir.",
+  "incroyant": "Dans les Dialogues de David Hume, Philon demande : si l’on s’arrête à un esprit, pourquoi ne pas s’arrêter au monde matériel ? Un monde d’idées bien ordonné réclame une cause autant qu’un monde d’objets. Remonter d’un pas n’apporte donc rien, et le monde peut contenir en lui le principe de son ordre.",
+  "plus": "Une façon justifiée de comparer les chances d’un monde réglé et d’un monde sans règle. Ou une raison de penser qu’agir pour un but est une explication dernière, qui ne suppose pas déjà des régularités dans l’esprit.",
+  "moins": "Une théorie où les régularités découlent de presque rien, par exemple d’un principe unique qui ne pouvait pas être autrement. Ou la preuve que tout esprit capable de buts dépend déjà de lois. La physique peut simplifier les lois, mais pas dire seule s’il faut s’y arrêter.",
+  "sources": [
+   "S-354",
+   "S-5265"
+  ]
+ },
+ {
   "id": "P-010",
   "premisses": [
    "Tout fait qui aurait pu ne pas exister a une explication.",
@@ -565,6 +698,25 @@
   "sources": [
    "S-025",
    "S-3072"
+  ]
+ },
+ {
+  "id": "P-011",
+  "premisses": [
+   "Certains actes sont mal quoi qu’en pensent les gens.",
+   "Un vrai devoir s’impose à tous, et le violer nous rend coupables.",
+   "Les sociétés humaines peuvent se tromper : elles n’ont pas l’autorité voulue.",
+   "Un Dieu bon, en lien avec tous, aurait cette autorité.",
+   "Prémisse que personne ne dit : un devoir ne peut pas exister sans quelqu’un qui l’exige de nous, même si nous ignorons qui."
+  ],
+  "decisive": "Être moralement obligé, c’est toujours être tenu par l’exigence de quelqu’un, et non par une vérité que personne n’adresse.",
+  "croyant": "Robert Adams part des obligations que nous connaissons : parent, citoyen. Toutes sont faites d’exigences sociales, et les violer appelle le blâme, ce qu’une simple erreur de calcul ne fait pas. Aucun groupe humain n’a l’autorité voulue pour les devoirs moraux. Les ordres d’un Dieu bon remplissent le mieux ce rôle.",
+  "incroyant": "Erik Wielenberg tient des vérités morales pour premières : elles ne viennent ni de la nature ni d’une volonté. Un devoir n’a alors pas besoin d’auteur. Wes Morriston ajoute que des gens qui ne croient pas en Dieu ont des devoirs et le savent, alors qu’on voit mal comment ils entendraient ses ordres.",
+  "plus": "Une analyse de la culpabilité montrant qu’elle n’a de sens qu’envers quelqu’un, même quand aucune victime n’existe. Une théorie expliquant comment un ordre oblige celui qui en ignore l’auteur aiderait aussi.",
+  "moins": "Un cas admis par les deux camps de devoir réel que personne n’exige. Ou une théorie qui tire l’autorité du devoir de la raison ou de la valeur des personnes. Savoir comment les gens ressentent le devoir éclaire la question, sans dire ce qu’il est.",
+  "sources": [
+   "S-573",
+   "S-3184"
   ]
  },
  {
@@ -621,6 +773,83 @@
   "sources": [
    "S-3074",
    "S-028"
+  ]
+ },
+ {
+  "id": "P-084",
+  "premisses": [
+   "Quelque chose existe.",
+   "Toute chose dépendante a une cause, et rien ne se cause soi-même.",
+   "Toutes les choses dépendantes, prises ensemble, forment un ensemble qui dépend lui aussi d’une cause.",
+   "Cette cause n’est pas dans l’ensemble, sinon elle se causerait elle-même.",
+   "Prémisse que personne ne dit : les membres d’une série sans fin, pris tous ensemble, ne suffisent pas à rendre compte de la série."
+  ],
+  "decisive": "Même si chaque membre d’une série infinie a sa cause dans la série, la série entière réclame encore une cause extérieure.",
+  "croyant": "Alexander Pruss, qui prolonge William Rowe, répond qu’expliquer chaque partie par une autre ne dit pas pourquoi ces parties existent plutôt que rien. La poule explique l’œuf et l’œuf la poule, mais une suite sans fin de poules et d’œufs reste sans raison. Il faut donc sortir de la série.",
+  "incroyant": "David Hume répond que réunir des choses en un tout est un acte de l’esprit. Si l’on a donné la cause de chacune de vingt particules, demander la cause des vingt n’a plus de sens. Mahmoud Morvarid précise le point faible chez Avicenne : les membres d’une série infinie pourraient causer ensemble leur somme.",
+  "plus": "Une démonstration que tout ensemble de choses dépendantes a une cause unique, et pas seulement plusieurs causes agissant ensemble. Ou une raison solide d’admettre que tout fait qui aurait pu ne pas être a une explication complète.",
+  "moins": "Un exemple admis d’ensemble pleinement expliqué par une suite sans fin de membres dépendants. Ou la preuve qu’exiger une explication pour tout mène à l’absurde, par exemple à dire que rien n’aurait pu être autrement. L’observation ne tranche pas : on ne voit jamais la série entière.",
+  "sources": [
+   "S-5361",
+   "S-5151"
+  ]
+ },
+ {
+  "id": "P-089",
+  "premisses": [
+   "Il existe une réalité première, qui ne dépend de rien.",
+   "Une limite est un degré précis, alors qu’un degré plus grand est pensable.",
+   "Toute limite demande une raison, et cette raison se trouve dans autre chose.",
+   "La réalité première n’a rien d’autre qu’elle pour expliquer une limite.",
+   "Prémisse que personne ne dit : l’absence de limite, elle, n’a pas besoin de raison, et la règle tirée des objets ordinaires vaut aussi pour ce qui est premier."
+  ],
+  "decisive": "Même au niveau premier, un degré précis de puissance réclame une raison, alors qu’une puissance sans limite n’en réclame pas.",
+  "croyant": "Joshua Rasmussen part d’un immeuble de 1 000 mètres : on demande pourquoi pas plus. L’expérience et la raison étendent cette question à toute limite. Fixer juste assez de puissance pour notre univers glisse la réponse dans l’hypothèse. Une puissance sans limite est plus simple, car elle ne contient aucun degré à justifier.",
+  "incroyant": "Sebastian Montesinos, dont Rasmussen cite les objections, répond qu’une cause ayant juste la puissance requise est plus économe. Et si l’état premier est nécessaire, demander pourquoi il a telle valeur plutôt qu’une autre n’a peut-être pas de sens : il ne pouvait pas être différent.",
+  "plus": "Une raison de traiter les limites à part qui ne vienne pas d’objets fabriqués ou causés. Ou l’histoire des sciences, si les valeurs précises y reçoivent toujours, à la longue, une raison plus profonde.",
+  "moins": "Une valeur de base que la physique aurait de bonnes raisons de tenir pour dernière. Ou une preuve qu’une valeur précise peut être nécessaire, comme le sont des valeurs en mathématiques. Aucune mesure ne montrera pourtant à elle seule qu’une limite est sans raison.",
+  "sources": [
+   "S-5166"
+  ]
+ },
+ {
+  "id": "P-123",
+  "premisses": [
+   "Rien n’existe sans être une chose une.",
+   "Ce qui a des parties a une unité que ses parties, prises à part, ne donnent pas.",
+   "Cette unité vient donc d’une source plus simple.",
+   "La remontée s’arrête à une réalité sans aucune partie, et il n’y en a qu’une.",
+   "Prémisse que personne ne dit : l’unité est quelque chose qui se reçoit du dehors, et non la façon même dont la chose existe."
+  ],
+  "decisive": "L’unité d’une chose composée lui vient d’une source distincte d’elle, et non de sa propre nature.",
+  "croyant": "Plotin répond qu’une armée, une maison ou une plante cesse d’être ce qu’elle est dès qu’elle perd son unité : l’unité passe donc avant la chose. Thomas d’Aquin donne la règle en une phrase : des éléments différents ne s’unissent que si une cause les unit. Seul ce qui n’a pas de parties échappe à la question.",
+  "incroyant": "L’incroyant peut reprendre Aristote. La matière proche et la forme sont une seule et même chose, l’une en puissance, l’autre en acte. Demander la cause de leur unité, c’est demander pourquoi une chose est une. Il n’y a pas d’autre cause que celle qui l’a fait passer de la puissance à l’acte, comme l’artisan.",
+  "plus": "Un argument montrant que des éléments liés par leur propre nature restent sans explication, même quand on connaît cette nature. Ou l’échec de toute théorie qui décrit un être composé sans principe d’unité ajouté.",
+  "moins": "Un cas admis de réalité composée et première, dont les éléments ne peuvent pas exister séparés. La physique peut montrer comment des morceaux tiennent ensemble, mais pas dire si ce lien demande encore une source simple.",
+  "sources": [
+   "S-5509",
+   "S-3300",
+   "S-5511"
+  ]
+ },
+ {
+  "id": "P-124",
+  "premisses": [
+   "Il y a de l’existence.",
+   "L’existence est ce qu’il y a de réel dans les choses, et non une simple idée.",
+   "Elle est une seule réalité, avec des degrés plus ou moins intenses.",
+   "Un degré faible est de l’existence avec un manque, et dépend de l’existence sans manque.",
+   "Prémisse que personne ne dit : le degré pur n’est pas seulement pensable, il est réel."
+  ],
+  "decisive": "Exister a des degrés : une chose peut avoir plus ou moins d’existence, et pas seulement plus ou moins de pouvoirs.",
+  "croyant": "Sajjad Rizvi expose la réponse de Mulla Sadra : l’existence est une réalité simple, qui ne varie que par perfection et par manque. Le manque n’est pas de l’existence, il en est la privation. Tout degré faible renvoie donc à une existence pleine. Cette vue explique aussi comment les choses sont à la fois une et multiples.",
+  "incroyant": "L’incroyant peut reprendre Peter van Inwagen : être n’est pas une activité, et « exister » a un seul sens pour tout. Dire qu’une chose existe, c’est dire qu’il y a une telle chose, rien de plus. Un caillou et un esprit diffèrent alors par ce qu’ils sont, pas par une quantité d’existence.",
+  "plus": "Une théorie qui a besoin de degrés d’existence pour résoudre un problème reconnu, sans pouvoir les remplacer par des degrés de pouvoir. Kris McDaniel défend de tels degrés aujourd’hui.",
+  "moins": "La preuve que tout ce que l’on dit avec des degrés d’existence se dit aussi bien avec « il y a » et des différences de propriétés. Rien d’observable ne tranche : un degré d’existence ne se mesure pas. Seule la valeur comparée des théories peut compter.",
+  "sources": [
+   "S-5512",
+   "S-3301",
+   "S-3302"
   ]
  }
 ]
