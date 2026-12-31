@@ -4896,6 +4896,227 @@
   "sens": "contre"
  },
  {
+  "id": "O-239",
+  "titre": "Le Coran n'a pas changé d'une seule lettre : un palimpseste dit le contraire",
+  "argument": "À Sanaa, au Yémen, un parchemin porte deux Corans l'un sur l'autre. Le texte du dessous, effacé, date du VIIe siècle. C'est bien le Coran, mais avec des mots et des bouts de phrase ajoutés, retirés ou remplacés, et un autre ordre des sourates. Un texte transmis sans la moindre différence ne laisserait pas un tel témoin. La formule souvent répétée, pas une lettre changée depuis le Prophète, est donc fausse. Quelqu'un a choisi une version, et les autres ont été écartées.",
+  "defenseur": "La thèse visée est enseignée par exemple par Dar al-Ifta, l'instance égyptienne des avis religieux ; le palimpseste a été édité par Behnam Sadeghi et Mohsen Goudarzi en 2012.",
+  "cible": "L'affirmation que le texte du Coran est resté identique à la lettre près chez tous ceux qui l'ont écrit depuis Mahomet ; pas son origine divine, ni la fidélité du texte fixé sous Othman",
+  "natures": [
+   "critique_textuelle",
+   "histoire"
+  ],
+  "reponse": "La tradition musulmane dit elle-même que des compagnons avaient leurs propres exemplaires, avec des différences, et qu'Othman a imposé un texte commun. Elle admet aussi plusieurs lectures. Le palimpseste confirme ce récit au lieu de le ruiner. Le texte du dessous a été effacé, et la version commune écrite par-dessus. Nicolai Sinai note que l'ordre des versets y est presque partout le même, que c'est reconnaissable comme le Coran, et qu'au moment où il écrit, en 2014, ce parchemin est le seul témoin matériel connu d'une autre version. La grande stabilité du texte commun dès le VIIe siècle reste remarquable.",
+  "replique": "Cela sauve une thèse plus modeste, pas la formule. Si des compagnons du Prophète avaient des textes différents, alors des différences ont existé dès la première génération, et c'est une autorité politique qui a tranché. On peut croire que ce choix a été bien fait, mais c'est une affaire de confiance, pas un fait lu sur le parchemin. Ce qui reste solide pour le croyant : le texte d'Othman a été copié avec une fidélité rare. Ce qui tombe : l'idée qu'il n'y a jamais eu qu'un seul texte, lettre pour lettre.",
+  "changerait": "Asma Hilali soutient que le texte inférieur n'était qu'un exercice d'école, ce que Sinai conteste ; si cette thèse s'imposait, l'argument serait fort affaibli ; la découverte d'autres manuscrits anciens aux variantes plus larges le renforcerait.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5351",
+   "S-5352",
+   "S-5353"
+  ],
+  "lot": "A21",
+  "sens": "contre"
+ },
+ {
+  "id": "O-240",
+  "titre": "L'évangile de Barnabé serait le vrai évangile, et il annonce Muhammad",
+  "argument": "Un évangile attribué à Barnabé, compagnon des apôtres, raconte la vie de Jésus. Jésus y dit qu'il n'est pas Dieu, ne meurt pas sur la croix et annonce par son nom la venue de Muhammad. C'est exactement ce qu'enseigne l'islam. L'Église l'aurait écarté parce qu'il la contredisait, et les quatre évangiles retenus seraient les textes altérés. Ce livre prouverait donc que le christianisme s'est trompé sur Jésus et que le message d'origine annonçait l'islam.",
+  "defenseur": "Rachid Rida en a lancé la traduction arabe en 1908 ; Abul Ala Maududi le jugeait plus authentique que les quatre évangiles. L'argument circule beaucoup en ligne.",
+  "cible": "L'authenticité de l'évangile de Barnabé comme témoignage du Ier siècle ; pas l'islam ni ce que le Coran dit de Jésus",
+  "natures": [
+   "critique_textuelle",
+   "histoire"
+  ],
+  "reponse": "Le texte se date lui-même du Moyen Âge. Il parle d'un jubilé qui revient maintenant tous les cent ans. La loi juive le fixe à cinquante ans ; le pape Boniface VIII a lancé en 1300 un jubilé de cent ans. Un compagnon de Jésus ne pouvait pas écrire cela. Les manuscrits connus sont un italien de la fin du XVIe siècle et une copie espagnole du XVIIIe. Le livre contredit aussi le Coran : Marie y accouche sans douleur, alors que le Coran la montre dans les douleurs, et Jésus y refuse le titre de Messie, que le Coran lui donne, pour l'attribuer à Muhammad.",
+  "replique": "Un défenseur peut dire que le manuscrit italien contient des ajouts médiévaux sur un fond ancien, et que de vieilles listes d'apocryphes citent un évangile de Barnabé. Mais ces listes ne donnent que le titre : rien ne montre qu'il s'agit du même livre. Et aucun manuscrit ancien, aucune citation ancienne ne contient le contenu actuel. On ne peut pas garder les passages utiles et déclarer ajoutés ceux qui gênent sans un témoin indépendant. La foi musulmane ne dépend pas de ce livre.",
+  "changerait": "La découverte d'un manuscrit ancien, daté des premiers siècles, portant ce même texte.",
+  "verdict_auteur": "refute",
+  "sources": [
+   "S-5354",
+   "S-5355"
+  ],
+  "lot": "A21",
+  "sens": "contre"
+ },
+ {
+  "id": "O-241",
+  "titre": "Un papyrus ancien montre que Jésus avait une femme",
+  "argument": "En 2012, une professeure de Harvard, Karen King, présente un petit papyrus copte. On y lit : « Jésus leur dit : ma femme… ». Elle le date d'abord du IVe siècle et y voit la trace d'un évangile grec du IIe siècle. Des analyses trouvent ensuite que le papyrus et l'encre paraissent anciens. Le texte montrerait que des chrétiens tenaient Jésus pour marié. Beaucoup en concluent que l'Église a caché ce mariage, et donc arrangé la figure de Jésus qu'elle enseigne.",
+  "defenseur": "Karen King l'a défendu de 2012 à 2016 comme témoin de ce que croyaient certains chrétiens, en précisant qu'il ne prouvait rien sur Jésus lui-même ; la presse et le public sont allés plus loin.",
+  "cible": "Ce papyrus comme preuve ancienne d'un Jésus marié ; pas la question de savoir si Jésus a été marié",
+  "natures": [
+   "critique_textuelle",
+   "histoire",
+   "archeologie"
+  ],
+  "reponse": "C'est un faux moderne. Francis Watson et Andrew Bernhard ont montré que la phrase recoud des morceaux de l'évangile de Thomas, d'après une édition mise en ligne en 1997. Christian Askeland a relié le fragment à un autre, du même lot, qui est clairement faux. En 2016, le journaliste Ariel Sabar a remonté l'histoire du fragment jusqu'à Walter Fritz, ancien étudiant en égyptologie, et montré que les documents sur son origine ne tenaient pas. Karen King a alors déclaré pencher pour un faux. Un papyrus ancien ne prouve pas un texte ancien : on peut écrire aujourd'hui sur un support vieux.",
+  "replique": "Fritz a nié avoir fabriqué le texte, et King n'a parlé que d'une probabilité. Mais le faisceau est lourd : langue, modèle copié, papiers d'origine douteux. Le papyrus ne peut plus servir de preuve. Il reste une question ouverte et distincte : les évangiles ne disent pas expressément que Jésus était célibataire. Ce silence ne montre pas non plus qu'il avait une femme. L'argument devrait donc être abandonné par les deux camps, sans rien trancher sur la vie de Jésus.",
+  "changerait": "Une preuve matérielle que le texte a été écrit dans l'Antiquité, ou un second témoin ancien indépendant du même passage.",
+  "verdict_auteur": "refute",
+  "sources": [
+   "S-5356",
+   "S-5357"
+  ],
+  "lot": "A21",
+  "sens": "contre"
+ },
+ {
+  "id": "O-242",
+  "titre": "Un miracle ne prouve pas une doctrine : la Bible elle-même le dit",
+  "argument": "Dans l'Exode, les magiciens de Pharaon changent eux aussi leurs bâtons en serpents et l'eau en sang. Le Deutéronome (13, 2-6) va plus loin : si un prophète annonce un signe, que le signe se réalise, et qu'il appelle à suivre d'autres dieux, il ne faut pas l'écouter. Selon le texte même, un prodige réel peut donc accompagner une erreur. Celui qui dit « ce miracle a eu lieu, donc cet enseignement vient de Dieu » saute une étape. Il lui faut un autre moyen de juger l'enseignement, et c'est ce moyen qui décide, pas le prodige.",
+  "defenseur": "Maïmonide le soutient au XIIe siècle pour le judaïsme : un prodige peut venir de la magie, et Israël n'a pas cru Moïse pour cela.",
+  "cible": "La preuve d'une doctrine ou d'une religion par le seul fait d'un miracle ; ni la possibilité des miracles, ni un dossier qui joint le miracle à d'autres raisons",
+  "natures": [
+   "theologie",
+   "philosophie"
+  ],
+  "reponse": "Peu de défenseurs sérieux font du miracle une preuve à lui seul. Le miracle vaut comme signature quand l'enseignement est déjà compatible avec ce qu'on sait de Dieu, et quand le prodige dépasse ses rivaux : le bâton d'Aaron engloutit ceux des magiciens, qui finissent par reconnaître « le doigt de Dieu ». La résurrection serait un signe d'un autre ordre, que seul le maître de la vie peut donner. Le Deutéronome vise un cas précis, l'appel à d'autres dieux : ailleurs, les signes accréditent bien un envoyé.",
+  "replique": "Cette réponse concède l'essentiel : il faut juger la doctrine d'abord, puis comparer les prodiges. Or le Deutéronome dit que Dieu peut permettre un signe réussi pour éprouver son peuple. Un signe plus fort ne tranche donc pas tout seul, et la comparaison suppose qu'on sache déjà ce qui est impossible à toute autre puissance. Les miracles peuvent ajouter du poids à une position défendue par ailleurs. Ils ne peuvent pas la fonder auprès de quelqu'un qui juge autrement la doctrine.",
+  "changerait": "Un critère, accepté d'avance par les deux camps, qui permette de reconnaître à coup sûr qu'un prodige vient de Dieu sans passer par le contenu enseigné.",
+  "verdict_auteur": "tient",
+  "sources": [
+   "S-5358",
+   "S-5359",
+   "S-5370",
+   "S-5371",
+   "S-5372"
+  ],
+  "lot": "A21",
+  "sens": "contre"
+ },
+ {
+  "id": "O-243",
+  "titre": "La Torah est donnée pour toujours : aucun prophète ne peut venir l'annuler",
+  "argument": "La Torah demande de ne rien ajouter à ses commandements et de ne rien en retrancher, et répète que certaines lois valent pour toutes les générations. Elle prévient aussi qu'un prophète qui fait des signes mais détourne du chemin prescrit ne doit pas être suivi. Jésus, tel que le christianisme l'a compris, puis Muhammad, sont présentés comme ayant levé des lois de Moïse, par exemple sur la nourriture ou le sabbat, et le christianisme sur la circoncision. Selon la règle donnée par le Dieu qu'ils invoquent, leur message doit donc être refusé, quels que soient leurs signes.",
+  "defenseur": "C'est la position classique du judaïsme, mise en règle par Maïmonide au XIIe siècle.",
+  "cible": "Le christianisme et l'islam en tant qu'ils disent venir du Dieu de Moïse et remplacer des lois de la Torah ; pas l'existence de Dieu",
+  "natures": [
+   "theologie",
+   "critique_textuelle"
+  ],
+  "reponse": "Le mot hébreu traduit par « pour toujours » ne veut pas toujours dire sans fin : l'esclave qui reste « pour toujours » (Exode 21, 6) meurt un jour. Jérémie annonce une alliance nouvelle, différente de celle de la sortie d'Égypte. Les chrétiens disent que Jésus accomplit la Loi au lieu de l'abolir, et les musulmans que Dieu peut remplacer une loi qu'il a lui-même donnée pour un temps. Enfin, le Deutéronome vise d'abord celui qui appelle à d'autres dieux, ce que ni Jésus ni Muhammad ne disent faire.",
+  "replique": "L'alliance de Jérémie consiste à écrire la Torah dans les cœurs, pas à la changer. Que « pour toujours » soit parfois limité ne montre pas qu'il le soit ici. « Accomplir » doit être précisé : si l'on ne garde plus la loi, qu'est-ce qui la distingue d'une suppression ? Pour le juif, un appel à adorer Jésus tombe d'ailleurs sous l'interdit d'un autre dieu. Tout repose enfin sur la question de savoir qui interprète avec autorité : chaque camp a sa réponse, que les autres rejettent raisonnablement.",
+  "changerait": "Un argument accepté par un lecteur neutre montrant que la Torah annonce elle-même la fin de ses commandements, ou au contraire qu'aucune lecture de ses « pour toujours » ne permet de limite.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5359",
+   "S-5360",
+   "S-5373",
+   "S-5374",
+   "S-5375"
+  ],
+  "lot": "A21",
+  "sens": "contre"
+ },
+ {
+  "id": "O-244",
+  "titre": "Que chaque chose ait une cause ne prouve pas que l'univers en ait une",
+  "argument": "Une propriété des parties n'est pas forcément celle du tout. Chaque homme a une mère, mais l'humanité n'a pas de mère. De même, chaque chose dans l'univers peut dépendre d'une cause sans que l'univers entier en ait une. Passer de l'un à l'autre est un sophisme de composition. L'argument qui remonte du monde à une cause première commet ce saut : il applique à la totalité une règle observée seulement à l'intérieur. L'univers peut simplement être là, sans explication.",
+  "defenseur": "Bertrand Russell face au père Copleston, à la radio britannique en 1948 ; l'objection reste très employée.",
+  "cible": "Le passage de « les choses du monde sont causées ou pourraient ne pas exister » à « le monde entier l'est aussi », dans les preuves par la cause ou la contingence",
+  "natures": [
+   "logique",
+   "philosophie"
+  ],
+  "reponse": "Passer des parties au tout n'est pas toujours une faute. Si chaque brique est petite, le mur n'est pas forcément petit ; mais si chaque brique est rouge, le mur est rouge. Il faut donc examiner la propriété en cause. Or « pouvoir ne pas exister » ressemble à la couleur : un assemblage de choses qui auraient pu manquer semble pouvoir manquer. Robert Koons formule l'argument à partir d'une seule partie contingente, sans ce saut. Et la version qui dit « tout ce qui commence a une cause » ne déduit rien des parties.",
+  "replique": "L'objection interdit de tenir le passage pour automatique, et c'est son acquis. Elle ne suffit pas à ruiner les preuves cosmologiques : leur défenseur peut donner une raison propre pour le tout, ou partir d'un principe général de raison suffisante. Mais il doit alors défendre ce principe, que l'on peut refuser, comme il doit montrer que la contingence se comporte comme la couleur et non comme la petite taille. Le débat se déplace vers ces prémisses, où il reste ouvert.",
+  "changerait": "Une démonstration que la contingence se transmet toujours des parties au tout ôterait toute force à l'objection ; un exemple clair de tout nécessaire fait de parties contingentes la renforcerait.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5361",
+   "S-5376"
+  ],
+  "lot": "A21",
+  "sens": "contre"
+ },
+ {
+  "id": "O-245",
+  "titre": "Le Coran se trompe sur la Trinité : il y met Marie",
+  "argument": "Au verset 5,116, Dieu demande à Jésus : « Est-ce toi qui as dit aux hommes : prenez-moi et ma mère pour deux dieux en dehors de Dieu ? » Dans la même sourate, le verset 5,73 condamne ceux qui disent que Dieu est « le troisième de trois ». Mis ensemble, ils donnent une Trinité faite de Dieu, de Jésus et de Marie. Or aucune grande Église n'a jamais enseigné cela : la troisième personne est l'Esprit saint. Un Dieu qui sait tout connaîtrait la doctrine qu'il réfute.",
+  "defenseur": "Argument courant chez des apologistes chrétiens ; William Lane Craig le soutient dans une vidéo de son site.",
+  "cible": "L'idée que le Coran vient d'un Dieu qui connaît exactement la foi chrétienne qu'il critique ; pas le monothéisme de l'islam",
+  "natures": [
+   "theologie",
+   "critique_textuelle"
+  ],
+  "reponse": "Le verset 5,116 ne contient ni le mot « trois » ni le mot « Trinité ». Il rejette qu'on fasse de Jésus et de sa mère des objets de culte. La prière à Marie, appelée « Mère de Dieu », pouvait être vue ainsi de l'extérieur, et un reproche peut viser une pratique sans décrire un dogme. Le verset 5,73 parle de trois sans nommer Marie, et 4,171 dit « ne dites pas trois » en parlant de Jésus, appelé messager, parole de Dieu et esprit venu de lui. Le rapprochement est fait par le lecteur, pas par le texte.",
+  "replique": "La lecture du culte de Marie est solide pour 5,116 pris seul. Mais 5,75, juste après la mention des trois, ajoute que Jésus et sa mère mangeaient de la nourriture : le texte semble bien les viser tous deux, et certains commentateurs musulmans comprennent ainsi, alors que d'autres voient dans les trois des réalités internes à Dieu. Cela ne suffit pas à prouver une erreur sur le dogme : le Coran peut répondre à des croyances locales mal connues de nous. Il reste que nulle part il n'expose la Trinité telle que les Églises la définissent.",
+  "changerait": "Un verset ou un témoignage ancien définissant clairement les trois comme Père, Fils et Marie confirmerait l'argument ; la preuve d'un groupe qui adorait réellement cette triade, connu en Arabie, le retirerait.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5362",
+   "S-5363",
+   "S-5364",
+   "S-5377",
+   "S-5378"
+  ],
+  "lot": "A21",
+  "sens": "contre"
+ },
+ {
+  "id": "O-246",
+  "titre": "On ne peut pas ordonner à quelqu'un de croire",
+  "argument": "Croire n'est pas une décision. Essayez de croire maintenant qu'il fait nuit en plein jour : vous ne le pouvez pas, même contre récompense. On devient convaincu quand les raisons nous convainquent. Or un devoir suppose un pouvoir : on ne peut pas exiger ce qui ne dépend pas de nous. Un commandement de croire n'a donc pas de sens, et punir quelqu'un parce qu'il ne croit pas serait le punir pour ce qu'il n'a pas choisi. Une religion qui fait dépendre le salut de la foi demande l'impossible.",
+  "defenseur": "Le philosophe juif Hasdaï Crescas soutient au début du XVe siècle, contre l'école de Maïmonide, que croire ne dépend pas de la volonté ; il reste croyant et fait porter la récompense sur le désir et la joie de croire.",
+  "cible": "L'idée que Dieu commande de croire et juge coupable celui qui ne croit pas ; pas la foi elle-même ni l'existence de Dieu",
+  "natures": [
+   "philosophie",
+   "theologie"
+  ],
+  "reponse": "On ne choisit pas une croyance comme on lève le bras, mais on agit sur elle. On peut chercher ou fuir une question, lire ou refuser de lire, fréquenter des croyants, être honnête ou de mauvaise foi devant les raisons. Les philosophes admettent largement ce contrôle indirect. L'ordre de croire viserait alors cette conduite. De plus, la foi biblique ou coranique est souvent une confiance et une fidélité envers un Dieu déjà connu, et cela se refuse ou s'accorde librement.",
+  "replique": "Cette réponse sauve le devoir de chercher, pas le devoir de conclure. Deux personnes aussi appliquées et honnêtes l'une que l'autre peuvent finir en désaccord : si le jugement porte sur le résultat, il porte sur ce qu'elles n'ont pas choisi. La doctrine tient donc si elle juge l'effort et la sincérité, ou si elle soutient que tout incroyant sait au fond que Dieu existe, thèse que les autres rejettent. Le débat porte sur ces deux points, et il reste ouvert.",
+  "changerait": "La preuve qu'on peut adopter une croyance par simple décision ferait tomber l'argument ; la preuve qu'aucune conduite n'influence nos convictions ruinerait la réponse.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5365",
+   "S-5366",
+   "S-5379"
+  ],
+  "lot": "A21",
+  "sens": "contre"
+ },
+ {
+  "id": "O-247",
+  "titre": "Un Dieu qui veut être compris ne laisserait pas ses fidèles aussi divisés",
+  "argument": "Les chrétiens ne s'accordent pas sur des points qu'ils jugent graves : qui est Jésus, ce qu'il faut faire pour être sauvé, quelles règles morales viennent de Dieu. Ils lisent le même livre, prient le même Dieu et demandent à être éclairés. Un Dieu qui sait tout, qui peut se faire comprendre et qui veut que les siens connaissent la vérité sur ces points aurait empêché une telle confusion. Elle existe. Un tel Dieu n'existe donc probablement pas. Le même raisonnement vaut pour les écoles rivales d'autres religions.",
+  "defenseur": "Le philosophe Theodore Drange, sous le nom d'argument de la confusion, dans les années 1990.",
+  "cible": "Un Dieu qui veut que ses fidèles connaissent clairement, dès cette vie, les vérités nécessaires au salut ; pas un Dieu qui n'aurait pas cette volonté",
+  "natures": [
+   "philosophie",
+   "theologie"
+  ],
+  "reponse": "Les désaccords cachent un large fonds commun : la plupart des Églises confessent le même Credo. Dieu peut tenir plus à la recherche, à l'humilité et à l'amour entre désunis qu'à l'accord sur chaque point. La liberté humaine, l'orgueil et la politique suffisent à expliquer bien des ruptures. Enfin, si le salut ne dépend pas d'avoir la bonne théorie, l'erreur ne perd personne, et Dieu peut corriger chacun plus tard.",
+  "replique": "Le fonds commun ne couvre pas la question du salut : foi seule, sacrements, prédestination divisent depuis des siècles des gens sincères. Dire que ces points ne comptent pas répond à l'argument, mais contredit des Églises qui les ont tenus pour décisifs au point de rompre. La correction après la mort rend secondaire la révélation donnée ici. Le défenseur peut retenir la voie d'un Dieu indulgent envers l'erreur : elle est cohérente, mais Drange répond qu'elle rabaisse la vie présente et s'accorde mal avec le souci de vérité que l'Écriture prête à Dieu.",
+  "changerait": "Une raison indépendante de penser que Dieu préfère la recherche à la certitude affaiblirait l'argument ; un engagement explicite et reconnu de Dieu à garder tous les sincères dans la vérité le renforcerait.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5367"
+  ],
+  "lot": "A21",
+  "sens": "contre"
+ },
+ {
+  "id": "O-248",
+  "titre": "Des caméras partout, et toujours aucun miracle filmé",
+  "argument": "Presque tout le monde porte aujourd'hui une caméra. Des milliards d'images montrent des accidents, des météores, des scènes rarissimes. Si des morts se relevaient, si la mer s'ouvrait ou si un membre repoussait, quelqu'un l'aurait filmé, et les images seraient vérifiées. Or rien de tel n'a été établi. Les prodiges les plus spectaculaires restent dans les récits d'époques sans appareils. La meilleure explication est qu'ils ne se produisent pas, et qu'ils ne se sont sans doute jamais produits.",
+  "defenseur": "Argument très répandu en ligne et en vidéo ; le dessinateur Randall Munroe l'a popularisé en 2013 pour les soucoupes volantes et les fantômes.",
+  "cible": "Les miracles spectaculaires et publics qui seraient encore fréquents aujourd'hui ; pas les miracles anciens annoncés comme uniques, ni l'existence de Dieu",
+  "natures": [
+   "philosophie",
+   "sciences_humaines"
+  ],
+  "reponse": "La plupart des croyants ne disent pas que de tels prodiges sont fréquents. Un miracle est rare, libre et imprévisible : il n'a pas à se produire devant un objectif. Au Caire, de 1968 à 1971, des foules ont aussi vu des lumières sur une église de Zeitoun ; il en reste quelques photos discutées, mais aucune vidéo connue. Une vidéo ne suffirait pas, puisqu'on peut la truquer : on la rejetterait. Et l'absence d'images aujourd'hui ne dit rien d'un événement unique d'il y a deux mille ans.",
+  "replique": "Contre des prodiges courants, l'argument porte : des images nombreuses, de plusieurs angles et contrôlées, seraient difficiles à truquer, et les cas avancés, comme Zeitoun, restent des lumières que l'on explique de plusieurs façons. Le saut vers le passé est en revanche trop grand. Qui tient les miracles pour exceptionnels ne prédit presque rien sur nos téléphones. L'argument vaut donc contre une version de la croyance, pas contre toutes.",
+  "changerait": "Un prodige public filmé sous plusieurs angles indépendants, examiné par des sceptiques et resté inexpliqué.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5368",
+   "S-5369"
+  ],
+  "lot": "A21",
+  "sens": "contre"
+ },
+ {
   "id": "P-001",
   "titre": "L'être tel que rien de plus grand ne peut être pensé",
   "argument": "Nous comprenons l'idée d'un être tel que rien de plus grand ne puisse être pensé. S'il n'existait que dans la pensée, on pourrait penser quelque chose de plus grand : le même être, existant aussi en réalité. Ce serait contradictoire, puisque rien ne peut le dépasser. Donc cet être existe aussi en réalité.",
@@ -7052,6 +7273,224 @@
    "S-5289"
   ],
   "lot": "A19",
+  "sens": "pour"
+ },
+ {
+  "id": "P-108",
+  "titre": "La conscience ne peut naître que d'une conscience antérieure (Dharmakīrti)",
+  "argument": "Toute chose naît de plusieurs causes, mais il faut parmi elles une cause de même nature. Un moment de pensée demande donc un moment de pensée qui le précède. Le corps est nécessaire mais ne suffit pas : sans graine pas d'arbre, mais la graine seule ne le donne pas, il lui faut d'autres conditions. La première conscience d'un nouveau-né vient donc d'une conscience d'avant cette naissance. La matière seule n'explique pas l'esprit, la renaissance est réelle, et l'entraînement de la compassion peut se poursuivre d'une vie à l'autre.",
+  "defenseur": "Dharmakīrti, Pramāṇavārttika, VIIe siècle ; la tradition bouddhiste, surtout tibétaine, reprend l'argument",
+  "cible": "Le matérialisme : la thèse que la conscience vient du corps seul. L'argument ne vise pas à prouver un Dieu créateur, que le bouddhisme rejette",
+  "natures": [
+   "philosophie",
+   "science"
+  ],
+  "reponse": "La règle « une cause de même nature » est posée, pas démontrée. La chimie montre des propriétés nouvelles : deux gaz donnent un liquide. Et Dharmakīrti soutient que la pensée continue quand les cinq sens sont abîmés, mais cela n'écarte pas une base physique ailleurs que dans les sens. Richard Hayes le relève comme un oubli net. Des écoles bouddhistes plaçaient d'ailleurs la base de la pensée dans le cœur. Aujourd'hui, le candidat évident est le cerveau, dont les lésions changent la mémoire et le caractère.",
+  "replique": "Un liquide reste fait de propriétés physiques : on peut le déduire du mouvement des molécules. Le ressenti, lui, ne se déduit d'aucune description du cerveau. C'est le problème difficile de la conscience, encore sans solution admise. Les lésions montrent que la pensée dépend du cerveau, ce que Dharmakīrti peut accorder : le corps est une condition. Elles ne montrent pas qu'il est la seule cause. Ce qui reste faible est le saut jusqu'à la renaissance d'un même courant après la mort.",
+  "changerait": "Une explication physique du ressenti admise par les spécialistes ferait tomber la prémisse. Une preuve indépendante d'un esprit sans corps la renforcerait.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5401"
+  ],
+  "lot": "A22",
+  "sens": "pour"
+ },
+ {
+  "id": "P-109",
+  "titre": "Le deuxième principe de la thermodynamique interdit l'évolution",
+  "argument": "La physique dit que le désordre, mesuré par l'entropie, augmente avec le temps. L'évolution voudrait le contraire : des molécules simples puis des êtres de plus en plus organisés. Le soleil fournit de l'énergie, mais une énergie brute détruit plus qu'elle ne construit. Il faut un programme et une machine pour la convertir. Personne n'a montré d'où ils viendraient. Sans eux, la loi d'entropie exclut l'évolution, et il faut un créateur.",
+  "defenseur": "Henry M. Morris, fondateur de l'Institute for Creation Research ; l'argument circule toujours dans les vidéos et les débats",
+  "cible": "La théorie de l'évolution, puis, par ricochet, l'idée d'un monde sans créateur",
+  "natures": [
+   "science",
+   "logique"
+  ],
+  "reponse": "Le principe interdit à l'entropie de baisser dans un système isolé. La Terre ne l'est pas : elle reçoit la lumière du Soleil et renvoie de la chaleur vers l'espace. Une baisse locale est permise si une hausse plus grande a lieu ailleurs, comme dans un cristal de neige. Daniel Styer a chiffré l'échange en 2008 : la baisse qu'on peut attribuer à l'évolution est environ mille milliards de fois plus petite que ce flux. Emory Bunn a refait le calcul avec des hypothèses bien plus sévères : la conclusion tient.",
+  "replique": "Morris répond que l'énergie disponible ne suffit pas : il faut un moyen de l'utiliser. C'est une bonne question, surtout pour l'origine de la vie, qui n'est pas expliquée. Mais ce n'est plus le deuxième principe : la loi ne dit rien du mécanisme. Pour le vivant déjà là, le moyen existe (photosynthèse, reproduction, mutation, sélection). Reste debout une question sur la première cellule, pas une interdiction physique de l'évolution.",
+  "changerait": "Un calcul montrant que l'évolution exige une baisse d'entropie plus grande que ce que les échanges de la Terre avec le Soleil et l'espace permettent.",
+  "verdict_auteur": "refute",
+  "sources": [
+   "S-5402",
+   "S-5403"
+  ],
+  "lot": "A22",
+  "sens": "pour"
+ },
+ {
+  "id": "P-110",
+  "titre": "Les photos de la NASA montrent que la Lune a été fendue",
+  "argument": "Le Coran dit que la Lune s'est fendue (54,1), et des récits rapportent que Mahomet l'a montrée coupée en deux. Des messages très partagés ajoutent une preuve : la NASA a photographié sur la Lune une longue fissure, la trace de la coupure puis du recollage. Une image venue d'une agence qui n'a rien de musulman vaudrait plus que mille récits. La science confirmerait donc le miracle, et avec lui la mission du Prophète.",
+  "defenseur": "Des publications très partagées sur les réseaux sociaux, relevées et contrôlées par l'AFP en 2022",
+  "cible": "La preuve par la photo. Le miracle lui-même, cru par foi, n'est pas jugé ici",
+  "natures": [
+   "science",
+   "histoire"
+  ],
+  "reponse": "La photo vient de l'équipage d'Apollo 10, en 1969. Elle montre Rima Ariadaeus, une rainure d'environ 300 km. La Lune en a près de 11 000 de tour. La NASA l'explique comme une faille, et la Lune porte d'autres rainures du même genre. L'astronome Paul Groot précise que cette « coupure » ne fait pas le tour de l'astre. En 2010, Brad Bailey, du NASA Lunar Science Institute, a répondu qu'aucune donnée scientifique actuelle ne montre que la Lune ait été coupée puis rassemblée.",
+  "replique": "Un croyant peut dire qu'un Dieu capable de fendre la Lune peut la refermer sans trace, et que les exégètes n'ont jamais eu besoin de la NASA. Certains lisent aussi le verset comme un signe de la fin des temps, à venir. Un récit ancien ne se juge pas avec une seule image. Ces réponses gardent la foi au miracle. Elles ne sauvent pas la preuve par la photo : une rainure partielle n'est pas la marque d'une Lune coupée en deux.",
+  "changerait": "Une étude géologique montrant une cassure qui traverse toute la Lune et date de l'époque de Mahomet.",
+  "verdict_auteur": "refute",
+  "sources": [
+   "S-5404",
+   "S-5417"
+  ],
+  "lot": "A22",
+  "sens": "pour"
+ },
+ {
+  "id": "P-111",
+  "titre": "Les paroles du Prophète ont été transmises par des garants nommés",
+  "argument": "Un hadith vient avec sa chaîne : untel a entendu d'untel, qui a entendu d'un compagnon de Mahomet. Très tôt, des savants ont exigé ces noms, étudié la vie de chaque rapporteur, vérifié qu'il avait pu rencontrer le précédent, et comparé les chaînes entre elles. Ils ont rejeté une foule de récits. Peu de textes anciens sont passés par un tel contrôle. Les recueils les plus sûrs, comme celui de Boukhari, méritent donc confiance.",
+  "defenseur": "La science musulmane du hadith (Boukhari, Mouslim, IXe siècle) ; de nos jours, Muhammad Mustafa al-Azami",
+  "cible": "La fiabilité historique des recueils de hadiths réputés sûrs. L'argument ne prouve pas à lui seul que les miracles rapportés ont eu lieu",
+  "natures": [
+   "histoire",
+   "critique_textuelle"
+  ],
+  "reponse": "Une chaîne est elle aussi un texte, qu'on peut inventer. Joseph Schacht a soutenu en 1950 que les chaînes « poussaient à rebours » : un avis tardif finissait attribué au Prophète. G. H. A. Juynboll a daté leur usage régulier de la fin du VIIe siècle, des décennies après Mahomet, et jugé que bien des noms ont été ajoutés ensuite. Le contrôle des rapporteurs juge des réputations, établies par des hommes eux-mêmes partie prenante. Une chaîne parfaite peut donc être un signe de retouche.",
+  "replique": "Le soupçon général de Schacht est aujourd'hui contesté. Harald Motzki a comparé les versions d'un même récit et leurs chaînes : les variations suivent souvent les lignes de transmission, ce qu'une invention d'un bloc n'expliquerait pas bien. Certains récits remontent ainsi à la fin du VIIe siècle. Al-Azami objecte qu'une fraude aussi large, entre régions éloignées, aurait été repérée. Reste que la méthode atteint rarement le Prophète lui-même : elle soutient une partie des récits, pas tout un recueil.",
+  "changerait": "Des recueils écrits datés du vivant des compagnons qui confirment, ou démentent, les chaînes des grands recueils.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5405",
+   "S-5418",
+   "S-5419"
+  ],
+  "lot": "A22",
+  "sens": "pour"
+ },
+ {
+  "id": "P-112",
+  "titre": "Le Coran a annoncé la victoire des Romains quand tout les donnait perdus",
+  "argument": "La sourate 30 dit : les Romains ont été vaincus, mais après leur défaite ils vaincront, dans quelques années (de trois à neuf). Elle date de La Mecque, quand la Perse écrasait Byzance, prenait la Syrie et l'Égypte et allait menacer Constantinople. Personne ne pouvait miser sur les vaincus. Héraclius a pourtant renversé la guerre à partir de 622. Une telle annonce, risquée et vérifiable de l'extérieur, ne vient pas d'un homme.",
+  "defenseur": "L'exégèse musulmane classique, qui rapporte le pari d'Abou Bakr sur cette annonce ; l'apologétique actuelle",
+  "cible": "Toute explication purement humaine de ce passage",
+  "natures": [
+   "histoire",
+   "critique_textuelle",
+   "theologie"
+  ],
+  "reponse": "Le texte sans points ni voyelles permet une seconde lecture, attestée par des récits anciens : les Romains ont vaincu et seront vaincus. Les récits sur le pari ne s'accordent ni sur la durée ni sur la date d'accomplissement, 624 ou 628. Tommaso Tesei montre que des annonces semblables sur cette guerre circulaient alors au Proche-Orient, et il lit le passage dans ce cadre. Prévoir le retour d'un grand empire, sans nommer de bataille, est un pari, pas une chose impossible.",
+  "replique": "La lecture « vaincus puis vainqueurs » est celle de la grande majorité des récitateurs, et Tabari la juge seule juste. Que d'autres aient aussi annoncé une victoire byzantine ne dit pas que Mahomet les a copiés, et beaucoup d'annonces de ce temps ont échoué. La fourchette est courte et le camp désigné était au plus bas. Reste un débat sur la date exacte du verset et sur ce qui compte comme « victoire » avant 628.",
+  "changerait": "Un manuscrit ou une source datée montrant que le passage a été écrit après les victoires d'Héraclius, ou au contraire fixant sa date avant 615.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5406",
+   "S-5407",
+   "S-5420"
+  ],
+  "lot": "A22",
+  "sens": "pour"
+ },
+ {
+  "id": "P-113",
+  "titre": "Le Coran savait que deux mers se touchent sans se mélanger",
+  "argument": "Le Coran dit que Dieu a mis entre les deux mers une barrière qu'elles ne dépassent pas (55,19-20), et entre l'eau douce et l'eau salée une séparation (25,53). L'océanographie a découvert que, là où deux mers se rencontrent, comme à Gibraltar, chacune garde sa chaleur, son sel et sa densité. Un homme du VIIe siècle sans instruments ne pouvait pas le savoir. Seul celui qui a fait les mers pouvait le dire. Le texte vient donc de Dieu.",
+  "defenseur": "I. A. Ibrahim, A Brief Illustrated Guide to Understanding Islam ; thème très répandu dans les vidéos",
+  "cible": "L'origine humaine du Coran",
+  "natures": [
+   "science",
+   "histoire",
+   "critique_textuelle"
+  ],
+  "reponse": "Des eaux de densités différentes gardent leurs différences sur une distance, puis se mélangent. La NOAA, agence océanique américaine, décrit dans les estuaires un mélange quotidien, faible ou fort selon le vent, la marée et le débit. Et le fait se voyait à l'oeil : Pline l'Ancien notait au Ier siècle que des nappes d'eau douce flottent sur la mer parce qu'elles sont plus légères. Marins et pêcheurs de perles pouvaient le connaître.",
+  "replique": "Le Coran ne dit pas que les eaux ne se mêlent jamais : il dit qu'aucune ne dépasse l'autre. Chaque mer garde en effet son caractère, malgré les échanges. Et rien ne montre que Mahomet ait lu Pline ou navigué. Le verset peut aussi être lu comme un signe de la bonté de Dieu, sans prétention de physique. Cette lecture reste permise pour un croyant. Mais elle décrit un fait observable sans instruments et déjà écrit : elle ne prouve pas un savoir impossible.",
+  "changerait": "La preuve que le texte énonce une mesure précise (densité, profondeur) que personne ne pouvait obtenir avant l'océanographie.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5408",
+   "S-5409",
+   "S-5410",
+   "S-5421"
+  ],
+  "lot": "A22",
+  "sens": "pour"
+ },
+ {
+  "id": "P-114",
+  "titre": "Il n'y a pas d'athées dans les tranchées",
+  "argument": "Quand les obus tombent et que la mort est là, celui qui disait ne croire en rien se met à prier. La formule, répétée depuis les grandes guerres, veut dire ceci : l'athéisme est une opinion de temps calme. Devant la mort, le fond de l'homme parle, et il parle à Dieu. Ce que l'on dit à table ne tient pas sous le feu. La croyance serait donc plus vraie et plus profonde que les discours qui la nient.",
+  "defenseur": "Une formule très répandue, reprise dans des discours, des sermons et des débats",
+  "cible": "La sincérité et la solidité de l'incroyance",
+  "natures": [
+   "sciences_humaines",
+   "logique"
+  ],
+  "reponse": "Prise à la lettre, la phrase est fausse : des militaires se déclarent athées, et une association en publie une liste avec noms et grades. Un soldat parti en Irak raconte avoir assisté aux prières de son unité en pensant que la religion était la cause de cette guerre. Et même un cri de détresse ne prouverait rien sur Dieu : sous la peur, on appelle aussi sa mère absente. Une croyance née de la panique n'est pas pour cela plus juste.",
+  "replique": "La version modeste est plus sérieuse : la pensée de la mort toucherait même les non-croyants. Une étude de Jong, Halberstadt et Bluemke (2012) rapporte que, chez les non-croyants, rappeler la mort raffermit l'incroyance déclarée, mais les rend moins fermes dans des mesures indirectes. Ce résultat, obtenu en laboratoire et discuté, parle d'une tendance de l'esprit. Il ne dit ni que personne ne reste athée, ni que la tendance vise quelque chose de réel.",
+  "changerait": "Des enquêtes sur des combattants montrant que les incroyants abandonnent tous ou presque leur incroyance, et durablement. Cela établirait la phrase comme fait, pas encore Dieu.",
+  "verdict_auteur": "refute",
+  "sources": [
+   "S-5411",
+   "S-5412",
+   "S-5422"
+  ],
+  "lot": "A22",
+  "sens": "pour"
+ },
+ {
+  "id": "P-115",
+  "titre": "La voix de la conscience suppose quelqu'un devant qui l'on est responsable",
+  "argument": "Quand nous trahissons notre conscience, nous n'avons pas seulement le sentiment d'une erreur. Nous avons honte, nous nous sentons responsables, nous craignons un reproche. Quand nous agissons bien, nous avons la paix d'un enfant approuvé par son père. Or on n'a pas honte devant une chose : ces sentiments visent une personne. Si personne sur terre ne suffit à les expliquer, il y a quelqu'un au-delà, à qui nous avons à répondre.",
+  "defenseur": "John Henry Newman, Grammaire de l'assentiment, 1870",
+  "cible": "Un monde sans personne au-dessus de l'homme. L'argument part de l'expérience vécue, pas de l'existence de devoirs objectifs",
+  "natures": [
+   "philosophie",
+   "theologie",
+   "sciences_humaines"
+  ],
+  "reponse": "Un sentiment peut viser quelqu'un sans que ce quelqu'un existe. L'enfant apprend la honte devant ses parents et ses proches, puis garde ce regard en lui ; Freud a proposé une explication de ce genre, et la psychologie évolutive en propose d'autres, liées à la réputation dans le groupe. Les contenus de la conscience varient beaucoup selon l'éducation. Enfin, des personnes scrupuleuses et athées ressentent la faute sans y trouver personne.",
+  "replique": "Newman répondrait que la conscience continue de juger quand aucun témoin ne peut savoir, et parfois contre tout le groupe, ce qu'un simple regard intériorisé explique moins bien. Raconter comment un sentiment s'apprend ne dit pas s'il est trompeur : la vue aussi s'éduque. Mais il faut alors admettre que ce sentiment est un témoin fiable de son objet. C'est le point que l'incroyant peut refuser sans se contredire.",
+  "changerait": "Une explication établie du sentiment de responsabilité qui rende compte de ses cas contre le groupe et sans témoin ferait pencher vers « affaibli ».",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5413"
+  ],
+  "lot": "A22",
+  "sens": "pour"
+ },
+ {
+  "id": "P-116",
+  "titre": "Grandeur et misère de l'homme : seule la chute explique notre contradiction (Pascal)",
+  "argument": "L'homme veut la vérité et ne la tient pas, veut le bonheur et ne le trouve pas. Il est à la fois « juge de toutes choses » et « ver de terre », « gloire et rebut de l'univers ». Une philosophie qui le dit grand oublie sa misère, une autre qui le dit misérable oublie sa grandeur. Le récit d'une créature faite pour Dieu puis déchue rend compte des deux à la fois. Il est donc la meilleure clé de notre condition.",
+  "defenseur": "Blaise Pascal, Pensées (XVIIe siècle) ; repris par l'apologétique chrétienne",
+  "cible": "Les explications de l'homme qui ne gardent qu'un côté, et l'indifférence à la question religieuse",
+  "natures": [
+   "philosophie",
+   "theologie",
+   "sciences_humaines"
+  ],
+  "reponse": "D'autres récits tiennent aussi les deux côtés. L'évolution donne un animal doué de raison, mais gouverné par des désirs anciens : capable d'imaginer la perfection et incapable de l'atteindre. Le bouddhisme explique l'insatisfaction par la soif et l'attachement, sans chute ni créateur. Et la chute pose ses propres problèmes : une faute héritée, et un passé que rien dans l'histoire de l'espèce ne montre. Expliquer les deux faces ne suffit pas à départager.",
+  "replique": "Le défenseur peut dire que ces récits expliquent le désir et l'échec, mais pas le sentiment d'être déchu : nous jugeons notre état comme s'il devait être autre. Pascal ne prétend d'ailleurs pas démontrer : il veut qu'on juge la religion digne d'examen, et il avoue que la transmission de la faute choque la raison. La clé éclaire, pour qui l'accepte. Elle ne force pas, car d'autres clés ouvrent au moins en partie.",
+  "changerait": "Un critère admis montrant qu'une explication rivale laisse de côté une des deux faces, ou au contraire qu'elle rend compte aussi du sentiment d'être déchu.",
+  "verdict_auteur": "ouvert",
+  "sources": [
+   "S-5414"
+  ],
+  "lot": "A22",
+  "sens": "pour"
+ },
+ {
+  "id": "P-117",
+  "titre": "Le pont de Rama a été construit : les images satellites le montrent",
+  "argument": "Entre l'Inde et le Sri Lanka, une ligne de hauts-fonds d'une trentaine de kilomètres est visible de l'espace. Le Ramayana raconte que Rama fit bâtir un pont vers l'île de Lanka, avec son armée de singes. Les images de la NASA montrent cette ligne droite et continue, là même où le texte la place. Une telle ligne ne se forme pas par hasard. C'est donc l'ouvrage décrit, et le récit sacré rapporte des faits.",
+  "defenseur": "Des militants hindous lors de la controverse du canal de Sethusamudram (2007) ; une émission de Science Channel en 2017",
+  "cible": "La preuve d'une construction par les images. La foi en Rama n'est pas jugée ici",
+  "natures": [
+   "science",
+   "histoire",
+   "archeologie"
+  ],
+  "reponse": "Des images montrent une forme, pas qui l'a faite. La NASA l'a dit en 2007 : la télédétection ne donne ni l'origine ni l'âge de ces îles et ne permet pas de dire que des hommes y sont pour quelque chose. L'Archaeological Survey of India n'a rien trouvé qui en fasse autre chose qu'une formation naturelle. En 2024, des chercheurs de l'agence spatiale indienne ont mesuré les fonds : une crête sous-marine qui prolonge les deux côtes, dont 0,02 % du volume seulement dépasse le niveau de la mer.",
+  "replique": "Les partisans citent un ancien directeur du Geological Survey of India, pour qui la structure est faite de main d'homme, et des blocs posés sur du sable. La forme générale naturelle n'exclut pas qu'on ait passé à pied, ni même qu'on ait aménagé des passages. Mais il faudrait le montrer par des fouilles datées. L'image seule ne le fait pas. Le récit peut garder le souvenir d'un lieu réel sans que le lieu prouve le récit.",
+  "changerait": "Des forages et des fouilles montrant des blocs taillés ou empilés, datés et vérifiés par des équipes indépendantes.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5415",
+   "S-5416",
+   "S-5423"
+  ],
+  "lot": "A22",
   "sens": "pour"
  }
 ]

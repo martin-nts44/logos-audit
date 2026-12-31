@@ -1,0 +1,142 @@
+---
+titre: "Affirmations répandues pour Dieu, seconde série"
+domaine: "epistemologie"
+statut_epistemique: "debattu"
+auteur_initial: "claude"
+verifie_par: "aucun"
+confiance: "moyenne"
+derniere_maj: "2026-12-31"
+tags: [recherche, dieu, dossier, pour]
+---
+
+# Affirmations répandues pour Dieu, seconde série
+
+10 arguments **pour Dieu**. Règles et bilan : [[Dossier_Dieu_Bilan]]. Fiche écrite par `dossier.mjs` : corriger les données, pas ce fichier.
+
+| Réf. | Argument | Verdict |
+| :--- | :--- | :--- |
+| P-108 | La conscience ne peut naître que d'une conscience antérieure (Dharmakīrti) | Pas encore jugé |
+| P-109 | Le deuxième principe de la thermodynamique interdit l'évolution | Pas encore jugé |
+| P-110 | Les photos de la NASA montrent que la Lune a été fendue | Pas encore jugé |
+| P-111 | Les paroles du Prophète ont été transmises par des garants nommés | Pas encore jugé |
+| P-112 | Le Coran a annoncé la victoire des Romains quand tout les donnait perdus | Pas encore jugé |
+| P-113 | Le Coran savait que deux mers se touchent sans se mélanger | Pas encore jugé |
+| P-114 | Il n'y a pas d'athées dans les tranchées | Pas encore jugé |
+| P-115 | La voix de la conscience suppose quelqu'un devant qui l'on est responsable | Pas encore jugé |
+| P-116 | Grandeur et misère de l'homme : seule la chute explique notre contradiction (Pascal) | Pas encore jugé |
+| P-117 | Le pont de Rama a été construit : les images satellites le montrent | Pas encore jugé |
+
+## P-108 La conscience ne peut naître que d'une conscience antérieure (Dharmakīrti)
+
+**Pas encore jugé**
+
+- **Vise :** Le matérialisme : la thèse que la conscience vient du corps seul. L'argument ne vise pas à prouver un Dieu créateur, que le bouddhisme rejette
+- **L'argument** (Dharmakīrti, Pramāṇavārttika, VIIe siècle ; la tradition bouddhiste, surtout tibétaine, reprend l'argument) : Toute chose naît de plusieurs causes, mais il faut parmi elles une cause de même nature. Un moment de pensée demande donc un moment de pensée qui le précède. Le corps est nécessaire mais ne suffit pas : sans graine pas d'arbre, mais la graine seule ne le donne pas, il lui faut d'autres conditions. La première conscience d'un nouveau-né vient donc d'une conscience d'avant cette naissance. La matière seule n'explique pas l'esprit, la renaissance est réelle, et l'entraînement de la compassion peut se poursuivre d'une vie à l'autre.
+- **Critique** (philosophie, science) : La règle « une cause de même nature » est posée, pas démontrée. La chimie montre des propriétés nouvelles : deux gaz donnent un liquide. Et Dharmakīrti soutient que la pensée continue quand les cinq sens sont abîmés, mais cela n'écarte pas une base physique ailleurs que dans les sens. Richard Hayes le relève comme un oubli net. Des écoles bouddhistes plaçaient d'ailleurs la base de la pensée dans le cœur. Aujourd'hui, le candidat évident est le cerveau, dont les lésions changent la mémoire et le caractère.
+- **Réplique :** Un liquide reste fait de propriétés physiques : on peut le déduire du mouvement des molécules. Le ressenti, lui, ne se déduit d'aucune description du cerveau. C'est le problème difficile de la conscience, encore sans solution admise. Les lésions montrent que la pensée dépend du cerveau, ce que Dharmakīrti peut accorder : le corps est une condition. Elles ne montrent pas qu'il est la seule cause. Ce qui reste faible est le saut jusqu'à la renaissance d'un même courant après la mort.
+- **Ce qui changerait le verdict :** Une explication physique du ressenti admise par les spécialistes ferait tomber la prémisse. Une preuve indépendante d'un esprit sans corps la renforcerait.
+- **Sources :** S-5401
+
+## P-109 Le deuxième principe de la thermodynamique interdit l'évolution
+
+**Pas encore jugé**
+
+- **Vise :** La théorie de l'évolution, puis, par ricochet, l'idée d'un monde sans créateur
+- **L'argument** (Henry M. Morris, fondateur de l'Institute for Creation Research ; l'argument circule toujours dans les vidéos et les débats) : La physique dit que le désordre, mesuré par l'entropie, augmente avec le temps. L'évolution voudrait le contraire : des molécules simples puis des êtres de plus en plus organisés. Le soleil fournit de l'énergie, mais une énergie brute détruit plus qu'elle ne construit. Il faut un programme et une machine pour la convertir. Personne n'a montré d'où ils viendraient. Sans eux, la loi d'entropie exclut l'évolution, et il faut un créateur.
+- **Critique** (science, logique) : Le principe interdit à l'entropie de baisser dans un système isolé. La Terre ne l'est pas : elle reçoit la lumière du Soleil et renvoie de la chaleur vers l'espace. Une baisse locale est permise si une hausse plus grande a lieu ailleurs, comme dans un cristal de neige. Daniel Styer a chiffré l'échange en 2008 : la baisse qu'on peut attribuer à l'évolution est environ mille milliards de fois plus petite que ce flux. Emory Bunn a refait le calcul avec des hypothèses bien plus sévères : la conclusion tient.
+- **Réplique :** Morris répond que l'énergie disponible ne suffit pas : il faut un moyen de l'utiliser. C'est une bonne question, surtout pour l'origine de la vie, qui n'est pas expliquée. Mais ce n'est plus le deuxième principe : la loi ne dit rien du mécanisme. Pour le vivant déjà là, le moyen existe (photosynthèse, reproduction, mutation, sélection). Reste debout une question sur la première cellule, pas une interdiction physique de l'évolution.
+- **Ce qui changerait le verdict :** Un calcul montrant que l'évolution exige une baisse d'entropie plus grande que ce que les échanges de la Terre avec le Soleil et l'espace permettent.
+- **Sources :** S-5402, S-5403
+
+## P-110 Les photos de la NASA montrent que la Lune a été fendue
+
+**Pas encore jugé**
+
+- **Vise :** La preuve par la photo. Le miracle lui-même, cru par foi, n'est pas jugé ici
+- **L'argument** (Des publications très partagées sur les réseaux sociaux, relevées et contrôlées par l'AFP en 2022) : Le Coran dit que la Lune s'est fendue (54,1), et des récits rapportent que Mahomet l'a montrée coupée en deux. Des messages très partagés ajoutent une preuve : la NASA a photographié sur la Lune une longue fissure, la trace de la coupure puis du recollage. Une image venue d'une agence qui n'a rien de musulman vaudrait plus que mille récits. La science confirmerait donc le miracle, et avec lui la mission du Prophète.
+- **Critique** (science, histoire) : La photo vient de l'équipage d'Apollo 10, en 1969. Elle montre Rima Ariadaeus, une rainure d'environ 300 km. La Lune en a près de 11 000 de tour. La NASA l'explique comme une faille, et la Lune porte d'autres rainures du même genre. L'astronome Paul Groot précise que cette « coupure » ne fait pas le tour de l'astre. En 2010, Brad Bailey, du NASA Lunar Science Institute, a répondu qu'aucune donnée scientifique actuelle ne montre que la Lune ait été coupée puis rassemblée.
+- **Réplique :** Un croyant peut dire qu'un Dieu capable de fendre la Lune peut la refermer sans trace, et que les exégètes n'ont jamais eu besoin de la NASA. Certains lisent aussi le verset comme un signe de la fin des temps, à venir. Un récit ancien ne se juge pas avec une seule image. Ces réponses gardent la foi au miracle. Elles ne sauvent pas la preuve par la photo : une rainure partielle n'est pas la marque d'une Lune coupée en deux.
+- **Ce qui changerait le verdict :** Une étude géologique montrant une cassure qui traverse toute la Lune et date de l'époque de Mahomet.
+- **Sources :** S-5404, S-5417
+
+## P-111 Les paroles du Prophète ont été transmises par des garants nommés
+
+**Pas encore jugé**
+
+- **Vise :** La fiabilité historique des recueils de hadiths réputés sûrs. L'argument ne prouve pas à lui seul que les miracles rapportés ont eu lieu
+- **L'argument** (La science musulmane du hadith (Boukhari, Mouslim, IXe siècle) ; de nos jours, Muhammad Mustafa al-Azami) : Un hadith vient avec sa chaîne : untel a entendu d'untel, qui a entendu d'un compagnon de Mahomet. Très tôt, des savants ont exigé ces noms, étudié la vie de chaque rapporteur, vérifié qu'il avait pu rencontrer le précédent, et comparé les chaînes entre elles. Ils ont rejeté une foule de récits. Peu de textes anciens sont passés par un tel contrôle. Les recueils les plus sûrs, comme celui de Boukhari, méritent donc confiance.
+- **Critique** (histoire, critique textuelle) : Une chaîne est elle aussi un texte, qu'on peut inventer. Joseph Schacht a soutenu en 1950 que les chaînes « poussaient à rebours » : un avis tardif finissait attribué au Prophète. G. H. A. Juynboll a daté leur usage régulier de la fin du VIIe siècle, des décennies après Mahomet, et jugé que bien des noms ont été ajoutés ensuite. Le contrôle des rapporteurs juge des réputations, établies par des hommes eux-mêmes partie prenante. Une chaîne parfaite peut donc être un signe de retouche.
+- **Réplique :** Le soupçon général de Schacht est aujourd'hui contesté. Harald Motzki a comparé les versions d'un même récit et leurs chaînes : les variations suivent souvent les lignes de transmission, ce qu'une invention d'un bloc n'expliquerait pas bien. Certains récits remontent ainsi à la fin du VIIe siècle. Al-Azami objecte qu'une fraude aussi large, entre régions éloignées, aurait été repérée. Reste que la méthode atteint rarement le Prophète lui-même : elle soutient une partie des récits, pas tout un recueil.
+- **Ce qui changerait le verdict :** Des recueils écrits datés du vivant des compagnons qui confirment, ou démentent, les chaînes des grands recueils.
+- **Sources :** S-5405, S-5418, S-5419
+
+## P-112 Le Coran a annoncé la victoire des Romains quand tout les donnait perdus
+
+**Pas encore jugé**
+
+- **Vise :** Toute explication purement humaine de ce passage
+- **L'argument** (L'exégèse musulmane classique, qui rapporte le pari d'Abou Bakr sur cette annonce ; l'apologétique actuelle) : La sourate 30 dit : les Romains ont été vaincus, mais après leur défaite ils vaincront, dans quelques années (de trois à neuf). Elle date de La Mecque, quand la Perse écrasait Byzance, prenait la Syrie et l'Égypte et allait menacer Constantinople. Personne ne pouvait miser sur les vaincus. Héraclius a pourtant renversé la guerre à partir de 622. Une telle annonce, risquée et vérifiable de l'extérieur, ne vient pas d'un homme.
+- **Critique** (histoire, critique textuelle, theologie) : Le texte sans points ni voyelles permet une seconde lecture, attestée par des récits anciens : les Romains ont vaincu et seront vaincus. Les récits sur le pari ne s'accordent ni sur la durée ni sur la date d'accomplissement, 624 ou 628. Tommaso Tesei montre que des annonces semblables sur cette guerre circulaient alors au Proche-Orient, et il lit le passage dans ce cadre. Prévoir le retour d'un grand empire, sans nommer de bataille, est un pari, pas une chose impossible.
+- **Réplique :** La lecture « vaincus puis vainqueurs » est celle de la grande majorité des récitateurs, et Tabari la juge seule juste. Que d'autres aient aussi annoncé une victoire byzantine ne dit pas que Mahomet les a copiés, et beaucoup d'annonces de ce temps ont échoué. La fourchette est courte et le camp désigné était au plus bas. Reste un débat sur la date exacte du verset et sur ce qui compte comme « victoire » avant 628.
+- **Ce qui changerait le verdict :** Un manuscrit ou une source datée montrant que le passage a été écrit après les victoires d'Héraclius, ou au contraire fixant sa date avant 615.
+- **Sources :** S-5406, S-5407, S-5420
+
+## P-113 Le Coran savait que deux mers se touchent sans se mélanger
+
+**Pas encore jugé**
+
+- **Vise :** L'origine humaine du Coran
+- **L'argument** (I. A. Ibrahim, A Brief Illustrated Guide to Understanding Islam ; thème très répandu dans les vidéos) : Le Coran dit que Dieu a mis entre les deux mers une barrière qu'elles ne dépassent pas (55,19-20), et entre l'eau douce et l'eau salée une séparation (25,53). L'océanographie a découvert que, là où deux mers se rencontrent, comme à Gibraltar, chacune garde sa chaleur, son sel et sa densité. Un homme du VIIe siècle sans instruments ne pouvait pas le savoir. Seul celui qui a fait les mers pouvait le dire. Le texte vient donc de Dieu.
+- **Critique** (science, histoire, critique textuelle) : Des eaux de densités différentes gardent leurs différences sur une distance, puis se mélangent. La NOAA, agence océanique américaine, décrit dans les estuaires un mélange quotidien, faible ou fort selon le vent, la marée et le débit. Et le fait se voyait à l'oeil : Pline l'Ancien notait au Ier siècle que des nappes d'eau douce flottent sur la mer parce qu'elles sont plus légères. Marins et pêcheurs de perles pouvaient le connaître.
+- **Réplique :** Le Coran ne dit pas que les eaux ne se mêlent jamais : il dit qu'aucune ne dépasse l'autre. Chaque mer garde en effet son caractère, malgré les échanges. Et rien ne montre que Mahomet ait lu Pline ou navigué. Le verset peut aussi être lu comme un signe de la bonté de Dieu, sans prétention de physique. Cette lecture reste permise pour un croyant. Mais elle décrit un fait observable sans instruments et déjà écrit : elle ne prouve pas un savoir impossible.
+- **Ce qui changerait le verdict :** La preuve que le texte énonce une mesure précise (densité, profondeur) que personne ne pouvait obtenir avant l'océanographie.
+- **Sources :** S-5408, S-5409, S-5410, S-5421
+
+## P-114 Il n'y a pas d'athées dans les tranchées
+
+**Pas encore jugé**
+
+- **Vise :** La sincérité et la solidité de l'incroyance
+- **L'argument** (Une formule très répandue, reprise dans des discours, des sermons et des débats) : Quand les obus tombent et que la mort est là, celui qui disait ne croire en rien se met à prier. La formule, répétée depuis les grandes guerres, veut dire ceci : l'athéisme est une opinion de temps calme. Devant la mort, le fond de l'homme parle, et il parle à Dieu. Ce que l'on dit à table ne tient pas sous le feu. La croyance serait donc plus vraie et plus profonde que les discours qui la nient.
+- **Critique** (sciences humaines, logique) : Prise à la lettre, la phrase est fausse : des militaires se déclarent athées, et une association en publie une liste avec noms et grades. Un soldat parti en Irak raconte avoir assisté aux prières de son unité en pensant que la religion était la cause de cette guerre. Et même un cri de détresse ne prouverait rien sur Dieu : sous la peur, on appelle aussi sa mère absente. Une croyance née de la panique n'est pas pour cela plus juste.
+- **Réplique :** La version modeste est plus sérieuse : la pensée de la mort toucherait même les non-croyants. Une étude de Jong, Halberstadt et Bluemke (2012) rapporte que, chez les non-croyants, rappeler la mort raffermit l'incroyance déclarée, mais les rend moins fermes dans des mesures indirectes. Ce résultat, obtenu en laboratoire et discuté, parle d'une tendance de l'esprit. Il ne dit ni que personne ne reste athée, ni que la tendance vise quelque chose de réel.
+- **Ce qui changerait le verdict :** Des enquêtes sur des combattants montrant que les incroyants abandonnent tous ou presque leur incroyance, et durablement. Cela établirait la phrase comme fait, pas encore Dieu.
+- **Sources :** S-5411, S-5412, S-5422
+
+## P-115 La voix de la conscience suppose quelqu'un devant qui l'on est responsable
+
+**Pas encore jugé**
+
+- **Vise :** Un monde sans personne au-dessus de l'homme. L'argument part de l'expérience vécue, pas de l'existence de devoirs objectifs
+- **L'argument** (John Henry Newman, Grammaire de l'assentiment, 1870) : Quand nous trahissons notre conscience, nous n'avons pas seulement le sentiment d'une erreur. Nous avons honte, nous nous sentons responsables, nous craignons un reproche. Quand nous agissons bien, nous avons la paix d'un enfant approuvé par son père. Or on n'a pas honte devant une chose : ces sentiments visent une personne. Si personne sur terre ne suffit à les expliquer, il y a quelqu'un au-delà, à qui nous avons à répondre.
+- **Critique** (philosophie, theologie, sciences humaines) : Un sentiment peut viser quelqu'un sans que ce quelqu'un existe. L'enfant apprend la honte devant ses parents et ses proches, puis garde ce regard en lui ; Freud a proposé une explication de ce genre, et la psychologie évolutive en propose d'autres, liées à la réputation dans le groupe. Les contenus de la conscience varient beaucoup selon l'éducation. Enfin, des personnes scrupuleuses et athées ressentent la faute sans y trouver personne.
+- **Réplique :** Newman répondrait que la conscience continue de juger quand aucun témoin ne peut savoir, et parfois contre tout le groupe, ce qu'un simple regard intériorisé explique moins bien. Raconter comment un sentiment s'apprend ne dit pas s'il est trompeur : la vue aussi s'éduque. Mais il faut alors admettre que ce sentiment est un témoin fiable de son objet. C'est le point que l'incroyant peut refuser sans se contredire.
+- **Ce qui changerait le verdict :** Une explication établie du sentiment de responsabilité qui rende compte de ses cas contre le groupe et sans témoin ferait pencher vers « affaibli ».
+- **Sources :** S-5413
+
+## P-116 Grandeur et misère de l'homme : seule la chute explique notre contradiction (Pascal)
+
+**Pas encore jugé**
+
+- **Vise :** Les explications de l'homme qui ne gardent qu'un côté, et l'indifférence à la question religieuse
+- **L'argument** (Blaise Pascal, Pensées (XVIIe siècle) ; repris par l'apologétique chrétienne) : L'homme veut la vérité et ne la tient pas, veut le bonheur et ne le trouve pas. Il est à la fois « juge de toutes choses » et « ver de terre », « gloire et rebut de l'univers ». Une philosophie qui le dit grand oublie sa misère, une autre qui le dit misérable oublie sa grandeur. Le récit d'une créature faite pour Dieu puis déchue rend compte des deux à la fois. Il est donc la meilleure clé de notre condition.
+- **Critique** (philosophie, theologie, sciences humaines) : D'autres récits tiennent aussi les deux côtés. L'évolution donne un animal doué de raison, mais gouverné par des désirs anciens : capable d'imaginer la perfection et incapable de l'atteindre. Le bouddhisme explique l'insatisfaction par la soif et l'attachement, sans chute ni créateur. Et la chute pose ses propres problèmes : une faute héritée, et un passé que rien dans l'histoire de l'espèce ne montre. Expliquer les deux faces ne suffit pas à départager.
+- **Réplique :** Le défenseur peut dire que ces récits expliquent le désir et l'échec, mais pas le sentiment d'être déchu : nous jugeons notre état comme s'il devait être autre. Pascal ne prétend d'ailleurs pas démontrer : il veut qu'on juge la religion digne d'examen, et il avoue que la transmission de la faute choque la raison. La clé éclaire, pour qui l'accepte. Elle ne force pas, car d'autres clés ouvrent au moins en partie.
+- **Ce qui changerait le verdict :** Un critère admis montrant qu'une explication rivale laisse de côté une des deux faces, ou au contraire qu'elle rend compte aussi du sentiment d'être déchu.
+- **Sources :** S-5414
+
+## P-117 Le pont de Rama a été construit : les images satellites le montrent
+
+**Pas encore jugé**
+
+- **Vise :** La preuve d'une construction par les images. La foi en Rama n'est pas jugée ici
+- **L'argument** (Des militants hindous lors de la controverse du canal de Sethusamudram (2007) ; une émission de Science Channel en 2017) : Entre l'Inde et le Sri Lanka, une ligne de hauts-fonds d'une trentaine de kilomètres est visible de l'espace. Le Ramayana raconte que Rama fit bâtir un pont vers l'île de Lanka, avec son armée de singes. Les images de la NASA montrent cette ligne droite et continue, là même où le texte la place. Une telle ligne ne se forme pas par hasard. C'est donc l'ouvrage décrit, et le récit sacré rapporte des faits.
+- **Critique** (science, histoire, archeologie) : Des images montrent une forme, pas qui l'a faite. La NASA l'a dit en 2007 : la télédétection ne donne ni l'origine ni l'âge de ces îles et ne permet pas de dire que des hommes y sont pour quelque chose. L'Archaeological Survey of India n'a rien trouvé qui en fasse autre chose qu'une formation naturelle. En 2024, des chercheurs de l'agence spatiale indienne ont mesuré les fonds : une crête sous-marine qui prolonge les deux côtes, dont 0,02 % du volume seulement dépasse le niveau de la mer.
+- **Réplique :** Les partisans citent un ancien directeur du Geological Survey of India, pour qui la structure est faite de main d'homme, et des blocs posés sur du sable. La forme générale naturelle n'exclut pas qu'on ait passé à pied, ni même qu'on ait aménagé des passages. Mais il faudrait le montrer par des fouilles datées. L'image seule ne le fait pas. Le récit peut garder le souvenir d'un lieu réel sans que le lieu prouve le récit.
+- **Ce qui changerait le verdict :** Des forages et des fouilles montrant des blocs taillés ou empilés, datés et vérifiés par des équipes indépendantes.
+- **Sources :** S-5415, S-5416, S-5423
+
+## Liens du coffre
+- [[00_INDEX]]
+- [[Dossier_Dieu_Bilan]]
+- [[04_Sources_et_References]]
