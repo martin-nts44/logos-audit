@@ -72,7 +72,7 @@ Ajoutés après 4h30 :
 - **Ces traductions ne sont pas sûres.** Codex a relu 24 fiches au hasard dans six langues. Fiches avec au moins une erreur de sens : turc 22, bengali 18, hindi 18, chinois 16, indonésien 16, hébreu 13. Ces fiches sont corrigées. Le turc a ensuite été relu en entier : 135 fiches retouchées sur 180. Les autres langues ne le sont qu’en partie, car Codex a atteint sa limite à 4h53 (détail dans `site/docs/Langues.md`).
 - **L’erreur la plus grave** est corrigée : dans P-011, « violer un devoir » était devenu « violer quelqu’un » en anglais, espagnol, portugais, allemand et russe. L’erreur datait de cette nuit : elle n’est jamais partie en ligne.
 - **Un défaut d’accès corrigé :** sur téléphone, la page des textes anciens sautait quand un tableau se chargeait, et le lien choisi au clavier sortait de l’écran.
-- **Contrôles :** @@TESTS@@
+- **Contrôles :** tests du navigateur, 425 réussis, 0 raté, 13 sautés ; tests unitaires, 74 réussis sur 75, le raté étant le syriaque incomplet. Un second défaut corrigé au passage : chercher « O-012 » dans une langue étrangère ne trouvait pas la fiche.
 
 ## Choix faits à ta place
 
