@@ -24,19 +24,19 @@
  },
  "{0}": {
   "page": "/",
-  "ex": "29 décembre 2026"
+  "ex": "31 décembre 2026"
  },
  "{0} arguments": {
   "page": "/arguments",
-  "ex": "255 arguments"
+  "ex": "429 arguments"
  },
  "{0} arguments, chacun lu par deux juges. Ces nombres décrivent notre collection. Ils ne mesurent pas les chances que Dieu existe.": {
   "page": "/statistiques",
-  "ex": "255 arguments, chacun lu par deux juges. Ces nombres décrivent notre collection. Ils ne mesurent pas les chances que Dieu existe."
+  "ex": "429 arguments, chacun lu par deux juges. Ces nombres décrivent notre collection. Ils ne mesurent pas les chances que Dieu existe."
  },
  "{0} autres arguments revus": {
   "page": "/avancement",
-  "ex": "120 autres arguments revus"
+  "ex": "179 autres arguments revus"
  },
  "{0} heures": {
   "page": "/confidentialite",
@@ -168,6 +168,30 @@
  "affirmations remontées à leur origine": {
   "page": "/avancement"
  },
+ "Affirmations répandues contre Dieu, quatrième série": {
+  "page": "/"
+ },
+ "Affirmations répandues contre Dieu, seconde série": {
+  "page": "/"
+ },
+ "Affirmations répandues contre Dieu, troisième série": {
+  "page": "/"
+ },
+ "Affirmations répandues contre Dieu, vérifiées": {
+  "page": "/"
+ },
+ "Affirmations répandues pour Dieu, quatrième série": {
+  "page": "/"
+ },
+ "Affirmations répandues pour Dieu, seconde série": {
+  "page": "/"
+ },
+ "Affirmations répandues pour Dieu, troisième série": {
+  "page": "/"
+ },
+ "Affirmations répandues pour Dieu, vérifiées": {
+  "page": "/"
+ },
  "Ajouté. Vos favoris restent dans ce navigateur.": {
   "page": "/"
  },
@@ -210,6 +234,15 @@
  "Arguments contre Dieu": {
   "page": "/"
  },
+ "Arguments d'autres traditions et d'autres époques": {
+  "page": "/"
+ },
+ "Arguments de fond pour Dieu, seconde série": {
+  "page": "/"
+ },
+ "Arguments de fond pour Dieu, troisième série": {
+  "page": "/"
+ },
  "arguments écrits": {
   "page": "/avancement"
  },
@@ -244,7 +277,7 @@
   "page": "/images"
  },
  "Artemisia Gentileschi, {0}-{1}": {
-  "page": "/proposer",
+  "page": "/proposer?type=contestation&argument=O-012",
   "ex": "Artemisia Gentileschi, 1638-1639"
  },
  "Artemisia Gentileschi, {0}-{1}. L'artiste se peint elle-même au travail.": {
@@ -397,7 +430,7 @@
   "page": "/origines/F-01"
  },
  "Ce que nous cherchons si loin est-il déjà en nous ?": {
-  "page": "/arguments/P-008"
+  "page": "/arguments/O-269"
  },
  "Ce que nous refusons": {
   "page": "/charte"
@@ -424,7 +457,7 @@
   "page": "/cette-page-n-existe-pas"
  },
  "Chacun a-t-il touché une partie de la même chose ?": {
-  "page": "/textes"
+  "page": "/arguments/O-002"
  },
  "Chaque argument a ses tableaux, choisis selon son sujet et la religion dont il parle. Ils posent une question. Ils ne disent jamais qui a raison.": {
   "page": "/images"
@@ -529,7 +562,7 @@
   "page": "/methode"
  },
  "Comment lire un livre que l'on croit parfait ?": {
-  "page": "/arguments/P-049"
+  "page": "/arguments/O-202"
  },
  "Comment parler de ce que l'on ne veut pas dessiner ?": {
   "page": "/textes"
@@ -591,7 +624,7 @@
  },
  "Côté sources, {0} sur {1} ont été ouvertes et contrôlées.": {
   "page": "/statistiques",
-  "ex": "Côté sources, 574 sur 574 ont été ouvertes et contrôlées."
+  "ex": "Côté sources, 1 369 sur 1 370 ont été ouvertes et contrôlées."
  },
  "Couleurs": {
   "page": "/"
@@ -757,11 +790,11 @@
  },
  "Désaccord : {0}": {
   "page": "/statistiques",
-  "ex": "Désaccord : 12"
+  "ex": "Désaccord : 10"
  },
  "Désaccord : {0} sur {1}": {
   "page": "/statistiques",
-  "ex": "Désaccord : 12 sur 255"
+  "ex": "Désaccord : 10 sur 429"
  },
  "Détail de la comparaison non affiché : une des traductions comparées est protégée par le droit d'auteur.": {
   "page": "/textes/L-037"
@@ -915,6 +948,9 @@
  "Faites-vous un avis, puis ouvrez le verdict": {
   "page": "/parcours"
  },
+ "Faut-il forcer les autres à avancer ?": {
+  "page": "/arguments/O-246"
+ },
  "Faut-il obéir quand un ordre paraît mauvais ?": {
   "page": "/arguments/O-123"
  },
@@ -976,7 +1012,7 @@
   "page": "/debat"
  },
  "Il faut un compte gratuit, et le message est public : n'y mettez rien de privé. <1>Charte</1>": {
-  "page": "/proposer"
+  "page": "/proposer?type=contestation&argument=O-012"
  },
  "Il ne prouve pas tout ce qu'il annonce, mais il en reste quelque chose.": {
   "page": "/"
@@ -1043,7 +1079,7 @@
   "page": "/lexique"
  },
  "Juges en désaccord": {
-  "page": "/arguments"
+  "page": "/"
  },
  "Juifs priant à la synagogue le jour de Yom Kippour": {
   "page": "/images"
@@ -1304,7 +1340,7 @@
   "page": "/contact"
  },
  "Le formulaire du site n'est pas encore ouvert. En attendant, écrivez-nous sur GitHub.": {
-  "page": "/proposer"
+  "page": "/proposer?type=contestation&argument=O-012"
  },
  "Le grand Ebussuud enseignant le droit": {
   "page": "/"
@@ -1465,7 +1501,7 @@
   "page": "/methode"
  },
  "Les juges ne sont pas d'accord. Rien n'est tranché.": {
-  "page": "/arguments/O-022"
+  "page": "/arguments/O-085"
  },
  "Les juges notent des arguments, pas des religions. Un dossier mieux étayé ici ne rend pas une religion plus vraie, et ne dit rien de la valeur des croyants.": {
   "page": "/debat"
@@ -1600,15 +1636,15 @@
  },
  "Même verdict : {0}": {
   "page": "/statistiques",
-  "ex": "Même verdict : 209"
+  "ex": "Même verdict : 400"
  },
  "Même verdict : {0} sur {1}": {
   "page": "/statistiques",
-  "ex": "Même verdict : 209 sur 255"
+  "ex": "Même verdict : 400 sur 429"
  },
  "Même verdict : {0}. Un cran d'écart : {1}. Désaccord : {2}. Total : {3}.": {
   "page": "/statistiques",
-  "ex": "Même verdict : 209. Un cran d'écart : 34. Désaccord : 12. Total : 255."
+  "ex": "Même verdict : 400. Un cran d'écart : 19. Désaccord : 10. Total : 429."
  },
  "Même verdict : il est retenu.": {
   "page": "/methode"
@@ -1681,7 +1717,7 @@
  },
  "Nous avons essayé {0} fois de faire changer un verdict, avec un meilleur argument ou une meilleure réponse. {1} tentatives ont été rejugées : {2} ont changé le verdict, {3} non.": {
   "page": "/statistiques",
-  "ex": "Nous avons essayé 128 fois de faire changer un verdict, avec un meilleur argument ou une meilleure réponse. 128 tentatives ont été rejugées : 56 ont changé le verdict, 72 non."
+  "ex": "Nous avons essayé 236 fois de faire changer un verdict, avec un meilleur argument ou une meilleure réponse. 187 tentatives ont été rejugées : 82 ont changé le verdict, 105 non."
  },
  "Nous gardons le moins possible, le moins longtemps possible.": {
   "page": "/confidentialite"
@@ -1707,6 +1743,15 @@
  },
  "Numéro à rappeler dans votre message": {
   "page": "/proposer?type=contestation&argument=O-012"
+ },
+ "Objections d'autres traditions et d'autres époques": {
+  "page": "/"
+ },
+ "Objections de fond, seconde série": {
+  "page": "/"
+ },
+ "Objections de fond, troisième série": {
+  "page": "/"
  },
  "Objections entendues en ligne": {
   "page": "/"
@@ -1900,7 +1945,7 @@
   "page": "/statistiques"
  },
  "Pourquoi rêvons-nous d'un début parfait ?": {
-  "page": "/textes/L-061"
+  "page": "/arguments/O-211"
  },
  "Pourquoi tant de peuples racontent-ils un déluge ?": {
   "page": "/arguments/O-106"
@@ -1909,7 +1954,7 @@
   "page": "/arguments/O-004"
  },
  "Pourquoi un grand livre commence-t-il par un doute ?": {
-  "page": "/textes/L-050"
+  "page": "/arguments/O-205"
  },
  "Précédent": {
   "page": "/textes/L-002"
@@ -1936,7 +1981,7 @@
   "page": "/arguments?q=zzzz"
  },
  "Proposer sur GitHub": {
-  "page": "/proposer"
+  "page": "/proposer?type=contestation&argument=O-012"
  },
  "Proposer un argument": {
   "page": "/"
@@ -1945,7 +1990,7 @@
   "page": "/contact"
  },
  "Proposez un argument, une réponse, une source ou une correction. Pas de compte, e-mail facultatif.": {
-  "page": "/proposer"
+  "page": "/proposer?type=contestation&argument=O-012"
  },
  "Proposez un argument, une source ou une correction. Vous recevrez un lien pour suivre votre proposition, même sans donner d'e-mail.": {
   "page": "/avancement"
@@ -2235,7 +2280,7 @@
  },
  "Sur {0} arguments, ils donnent le même verdict pour {1}. Pour {2}, ils ont un cran d'écart, et nous gardons le plus prudent. Pour {3}, ils sont trop loin l'un de l'autre : nous écrivons « juges en désaccord ».": {
   "page": "/statistiques",
-  "ex": "Sur 100 arguments, ils donnent le même verdict pour 82. Pour 13, ils ont un cran d'écart, et nous gardons le plus prudent. Pour 5, ils sont trop loin l'un de l'autre : nous écrivons « juges en désaccord »."
+  "ex": "Sur 100 arguments, ils donnent le même verdict pour 93. Pour 4, ils ont un cran d'écart, et nous gardons le plus prudent. Pour 2, ils sont trop loin l'un de l'autre : nous écrivons « juges en désaccord »."
  },
  "Taille du texte": {
   "page": "/"
@@ -2269,6 +2314,21 @@
  },
  "Théologien musulman avec le Coran": {
   "page": "/images"
+ },
+ "Thèses modestes contre Dieu ou contre une doctrine": {
+  "page": "/"
+ },
+ "Thèses modestes pour Dieu ou pour une religion": {
+  "page": "/"
+ },
+ "Thèses resserrées après un désaccord entre juges": {
+  "page": "/"
+ },
+ "Thèses resserrées contre Dieu ou contre une doctrine, seconde série": {
+  "page": "/"
+ },
+ "Thèses resserrées pour Dieu, seconde série": {
+  "page": "/"
  },
  "Tient": {
   "page": "/"
@@ -2352,7 +2412,7 @@
   "page": "/charte"
  },
  "Un avis sur Dieu peut révéler une croyance. Avant de garder de tels textes, nous voulons finir la protection des données et la faire relire.": {
-  "page": "/proposer"
+  "page": "/proposer?type=contestation&argument=O-012"
  },
  "Un bouddha assis, entouré de dizaines de petites scènes dans un paysage vert et bleu.": {
   "page": "/images"
@@ -2371,11 +2431,11 @@
  },
  "Un cran d'écart : {0}": {
   "page": "/statistiques",
-  "ex": "Un cran d'écart : 34"
+  "ex": "Un cran d'écart : 19"
  },
  "Un cran d'écart : {0} sur {1}": {
   "page": "/statistiques",
-  "ex": "Un cran d'écart : 34 sur 255"
+  "ex": "Un cran d'écart : 19 sur 429"
  },
  "Un cran d'écart : nous gardons le plus prudent, donc le plus favorable à l'argument attaqué.": {
   "page": "/methode"
@@ -2456,7 +2516,7 @@
   "page": "/lexique"
  },
  "Un livre suffit-il pour connaître ?": {
-  "page": "/arguments/P-019"
+  "page": "/arguments/O-239"
  },
  "Un maître en rouge enseigne à quatre élèves, assis près de l'eau.": {
   "page": "/images"
@@ -2550,7 +2610,7 @@
   "page": "/debat"
  },
  "Une bonne question vaut-elle mieux qu'une réponse ?": {
-  "page": "/arguments/P-009"
+  "page": "/arguments/O-204"
  },
  "Une carte du ciel : le Soleil au centre, les planètes en cercles, des savants dans les coins.": {
   "page": "/images"
