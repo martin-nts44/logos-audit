@@ -5890,186 +5890,50 @@
   "sens": "contre"
  },
  {
-  "id": "O-299",
-  "titre": "Exister n’est pas une qualité de plus : on ne peut pas tirer Dieu de sa définition",
-  "argument": "Descartes raisonne ainsi : Dieu a toutes les perfections, exister en est une, donc Dieu existe. Kant refuse la deuxième phrase. « Tout-puissant » dit comment est Dieu. « Il existe » ne dit pas comment il est : cela affirme qu’une chose répond à l’idée. Cent pièces réelles ne contiennent pas une pièce de plus que cent pièces possibles, sinon mon idée ne serait pas l’idée de cette somme. Ma fortune change pourtant, mais pour une raison extérieure à l’idée. Frege le dira autrement : exister, c’est, pour un concept, avoir un exemple. On peut donc compléter la définition de Dieu autant qu’on veut : rien n’y dira si elle a un exemple.",
-  "defenseur": "Emmanuel Kant (Critique de la raison pure, 1781 et 1787) ; dans une forme logique, Gottlob Frege (1884) puis Bertrand Russell. Kant ne nie pas Dieu : il refuse cette preuve.",
-  "cible": "Les preuves qui comptent l’existence parmi les perfections de Dieu, comme celle de Descartes ; ni l’existence de Dieu, ni les preuves tirées du monde, ni celles qui partent de l’existence nécessaire",
+  "id": "O-307",
+  "titre": "Un être parfait n’aurait pas besoin qu’on l’adore",
+  "argument": "Celui qui réclame sans cesse des louanges passe pour vaniteux. Or, dans beaucoup de religions, Dieu demande à être adoré. De deux choses l’une. Ou bien il en a besoin : il lui manque alors quelque chose, et il n’est pas parfait. Ou bien il n’en a pas besoin : pourquoi alors l’exiger, parfois sous menace ? Chez un humain, on y verrait de l’orgueil. L’écrivain chrétien C. S. Lewis a lui-même décrit cette image pénible d’un Dieu qui réclamerait nos louanges comme une personne vaniteuse attend des compliments. Un être vraiment bon préférerait sans doute que l’on aide les autres. Un Dieu qui veut être adoré ressemble donc beaucoup à un roi humain, en plus grand.",
+  "defenseur": "Question courante ; C. S. Lewis l’expose avant d’y répondre, Reflections on the Psalms, 1958",
+  "cible": "L’idée d’un Dieu parfait qui demande à être adoré ; pas l’existence d’un Dieu qui ne demanderait rien",
   "natures": [
    "philosophie",
-   "logique"
-  ],
-  "reponse": "La formule de Kant est moins sûre que sa célébrité. Des philosophes soutiennent qu’exister est bien une propriété, que toutes les choses ont. D’autres, après Meinong, disent même que certaines choses ne l’ont pas. « Cette personne n’existe plus » semble bien parler de quelqu’un. Ensuite, l’exemple des pièces ne touche que des choses ordinaires, qui peuvent être ou ne pas être. Ne pas pouvoir ne pas exister paraît, au contraire, une vraie différence entre deux êtres. Un défenseur peut donc quitter la simple existence et parler d’existence nécessaire. Russell lui-même remarquait qu’il est plus facile de sentir que l’argument est mauvais que de dire où est la faute.",
-  "replique": "Admettons qu’exister soit une propriété : la preuve de Descartes ne marche pas mieux. Une définition dit ce qu’une chose devrait être pour mériter un nom. « Par définition, Dieu existe » veut alors dire : si quelque chose est Dieu, cette chose existe. L’incroyant l’accorde sans rien perdre. La seconde partie de la critique est plus forte : l’existence nécessaire échappe à l’exemple des pièces. Mais c’est une autre preuve, qui doit d’abord établir qu’un tel être est possible. Reste donc ceci : le passage direct de l’idée parfaite à la chose réelle n’est pas fondé. La thèse générale de Kant sur le mot « exister », elle, reste discutée.",
-  "changerait": "Une analyse admise du mot « exister » comme qualité qui distingue une chose d’une autre, avec une raison de passer de la définition au réel, affaiblirait l’objection.",
-  "verdict_auteur": "ouvert",
-  "sources": [
-   "S-5851",
-   "S-5852",
-   "S-5853"
-  ],
-  "lot": "A31",
-  "sens": "contre"
- },
- {
-  "id": "O-300",
-  "titre": "Rien ne fait être les choses : à l’origine, elles sont ainsi d’elles-mêmes (Guo Xiang)",
-  "argument": "Qui a fait naître les êtres ? Guo Xiang examine les réponses. Le néant ? Il n’est rien, il ne peut donc rien produire. Un être ? Tant que l’être n’est pas là, il ne peut pas en produire d’autres. Il ne reste aucun auteur : les choses sont ainsi d’elles-mêmes. Nous trouvons bien des causes aux affaires proches de nous. Mais si l’on remonte jusqu’au bout, on arrive à ce qui est tel sans cause. À cet endroit, demander « pourquoi ? » n’a plus de prise. Même le Dao, la Voie, n’est pas un fabricant placé derrière le monde. On n’a donc pas besoin d’un créateur pour comprendre que des choses existent.",
-  "defenseur": "Guo Xiang (mort en 312), dans son commentaire du Zhuangzi. On l’a accusé très tôt d’avoir repris Xiang Xiu ; les spécialistes lui reconnaissent en général des conclusions propres.",
-  "cible": "L’idée que l’existence des choses exige un auteur ou une source qui les produise ; pas un dieu qui serait lui-même une partie du monde",
-  "natures": [
-   "philosophie"
-  ],
-  "reponse": "Le choix proposé est incomplet. Le croyant ne parle ni du néant ni d’un être de la série qui aurait précédé tous les autres : il parle d’un être sans commencement, qui n’a pas eu à « venir » à l’existence. Guo Xiang écarte un maître caché, faute d’en trouver la trace, mais le raisonnement résumé ici ne répond pas au cas d’un tel être. Ensuite, se produire soi-même est impossible, car il faudrait exister avant d’exister. Et si l’on veut dire « sans cause », on n’a rien expliqué. Pour Leibniz, aucun fait n’est réel sans une raison suffisante. Pourquoi les choses proches auraient-elles des causes, et l’ensemble aucune ? S’arrêter là ressemble à un refus de chercher.",
-  "replique": "Guo Xiang ne dit pas que les choses se fabriquent, comme si elles étaient là avant elles-mêmes. « De soi-même » veut dire : sans rien d’autre derrière. L’accusation de contradiction tombe donc. Cela n’explique pas comment, note un spécialiste ; Guo Xiang dit seulement qu’on ne peut plus demander la raison. Mais le croyant s’arrête lui aussi à un être qui est « de lui-même ». La question devient : où s’arrêter ? La réponse a raison sur un point : un être sans commencement n’est pas réfuté par ce texte. Et si toute chose doit avoir une raison, il faut chercher plus loin que le monde. Ce principe n’est pas démontré, mais son refus ne l’est pas non plus. Il reste une position cohérente, pas une preuve.",
-  "changerait": "Une preuve que tout ce qui existe doit avoir une raison, sauf un être d’un genre à part, réfuterait la thèse ; une preuve que le monde ne pouvait pas ne pas être la renforcerait.",
-  "verdict_auteur": "affaibli",
-  "sources": [
-   "S-5854",
-   "S-5855",
-   "S-5856"
-  ],
-  "lot": "A31",
-  "sens": "contre"
- },
- {
-  "id": "O-301",
-  "titre": "Tous les univers possibles seraient plus simples à décrire qu’un seul : le multivers n’est pas un gaspillage",
-  "argument": "On reproche au multivers d’inventer une foule d’univers pour éviter un seul Dieu. Mais il y a deux façons de compter. Un grand nombre pris au hasard demande une longue suite de chiffres. La liste de tous les entiers tient dans un programme minuscule : « pars de un, ajoute un, recommence ». Le tout est donc plus simple à décrire que la plupart de ses parties. De même, donner des équations est court ; préciser une de leurs solutions, avec tous ses détails, est très long. Jürgen Schmidhuber note qu’il peut coûter moins d’information de calculer tous les univers calculables que le nôtre seul. Le nombre des univers n’est donc pas, à lui seul, un défaut.",
-  "defenseur": "L’idée de simplicité vient de Max Tegmark et de Jürgen Schmidhuber (1997), qui ne la présentent pas dans ces textes comme une preuve contre Dieu. Elle sert ici de réponse à ceux qui jugent le multivers trop coûteux.",
-  "cible": "L’objection selon laquelle un multivers serait forcément une hypothèse plus compliquée qu’un créateur ; pas l’existence de Dieu, et pas une preuve que ces univers existent",
-  "natures": [
-   "informatique",
-   "mathematiques",
-   "philosophie"
-  ],
-  "reponse": "Une description courte n’est pas une hypothèse sobre. Pour Richard Swinburne, la simplicité demande peu de choses, peu de sortes de choses, mais aussi peu de lois et des mathématiques simples ; pour les choses, on n’en suppose pas beaucoup quand quelques-unes suffisent. Or des univers sans aucun lien causal avec le nôtre n’expliquent rien de ce que nous voyons. Ensuite, l’information n’a pas disparu, elle s’est déplacée. Le programme des entiers ne dit pas quel nombre j’ai tiré ; la liste de tous les univers ne dit pas dans lequel nous sommes. Il faut encore l’ajouter pour prédire quoi que ce soit. Enfin, Tegmark admet que presque toutes les théories physiques à succès sortent du cadre calculable qu’il propose.",
-  "replique": "Compter les objets n’est pas toujours la bonne règle : personne ne rejette une théorie des étoiles parce qu’elle en prévoit des milliards. La brièveté des lois compte aussi, et l’on peut donc refuser le mot « gaspillage ». Mais la critique touche juste ailleurs. Dire où nous sommes coûte de l’information, et Tegmark reconnaît que l’on ne sait pas encore calculer ce qu’un observateur devrait s’attendre à voir. Sans ce calcul, la théorie est brève mais prédit peu. Il reste un résultat limité : le grand nombre ne suffit pas à rendre le multivers plus compliqué que Dieu. Cela ne montre ni qu’il existe, ni que Dieu est une hypothèse plus lourde.",
-  "changerait": "Une façon admise de calculer ce qu’un observateur doit voir, confirmée par des mesures, renforcerait la thèse ; une raison de toujours compter les objets plutôt que les lois la réfuterait.",
-  "verdict_auteur": "affaibli",
-  "sources": [
-   "S-5857",
-   "S-5858",
-   "S-5859"
-  ],
-  "lot": "A31",
-  "sens": "contre"
- },
- {
-  "id": "O-302",
-  "titre": "La Bible ne donne pas la liste de ses propres livres",
-  "argument": "Beaucoup de protestants tiennent l’Écriture pour la seule autorité infaillible. Mais quels livres en font partie ? Aucun d’eux ne donne la liste complète. Et les Églises n’ont pas la même. La confession de Westminster écarte des livres comme Tobie et la Sagesse, que l’Église catholique reçoit ; l’Église orthodoxe éthiopienne en compte 81. Le théologien réformé R. C. Sproul accepte la conséquence : le canon, c’est-à-dire la liste des livres bibliques, est « une collection faillible de livres infaillibles ». Il faut donc s’appuyer sur autre chose que l’Écriture pour savoir ce qui est l’Écriture. L’autorité du livre est peut-être infaillible ; la connaissance de ses limites ne l’est pas.",
-  "defenseur": "Des apologistes catholiques comme Patrick Madrid, dont Michael Kruger cite l’objection. L’argument vise une règle protestante ; il n’est pas dirigé contre Dieu.",
-  "cible": "L’idée que l’Écriture seule suffit à donner une certitude infaillible sur tout ce qu’il faut croire, y compris sur la liste de ses livres ; pas la vérité de ces livres",
-  "natures": [
-   "theologie",
-   "histoire",
-   "logique"
-  ],
-  "reponse": "Michael Kruger répond qu’une liste inspirée ne changerait rien. Il faudrait savoir que ce vingt-huitième livre du Nouveau Testament vient de Dieu, puis un vingt-neuvième pour le garantir, et ainsi sans fin. On peut ajouter que toute autorité dernière rencontre cette question, l’Église infaillible aussi : comment sait-on qu’elle l’est ? Mieux vaut dire que les livres se font reconnaître, et que l’Esprit en persuade le croyant, comme l’enseigne la confession de Westminster. Et une décision faillible peut être juste. Sproul pense que l’Église a bien choisi, sans pour cela la croire incapable d’erreur. L’accord des chrétiens sur les 27 livres du Nouveau Testament est d’ailleurs très large.",
-  "replique": "La remarque de Kruger est bonne, et elle atteint aussi le catholique : aucun camp ne sort de la question par un document de plus. Mais elle confirme le point visé, car ce n’est pas une liste écrite qui tranche. Reste la persuasion intérieure. Or des croyants sincères ont reconnu des livres différents. Luther lui-même mettait en doute Hébreux, Jacques, Jude et l’Apocalypse. Que le choix soit juste sans être infaillible est possible, et cela suffit pour vivre sa foi. On a alors une confiance raisonnable, pas une certitude infaillible tirée de l’Écriture seule. La thèse ne montre pas qu’un livre est de trop ou manque, et la version modeste de Sproul lui survit.",
-  "changerait": "Un critère tiré de l’Écriture, qui donnerait la même liste à des lecteurs indépendants, réfuterait l’objection.",
-  "verdict_auteur": "ouvert",
-  "sources": [
-   "S-5860",
-   "S-5861",
-   "S-5862",
-   "S-5863",
-   "S-5864"
-  ],
-  "lot": "A31",
-  "sens": "contre"
- },
- {
-  "id": "O-303",
-  "titre": "On peut adorer un Dieu invisible sans passer par une image (Rammohun Roy)",
-  "argument": "Un hindou de Madras soutenait que les Écritures prescrivent à tout le genre humain d’adorer Dieu par des objets consacrés. Rammohun Roy, hindou lui aussi, répond par les textes et par les faits. Selon lui, les textes n’accordent les images qu’à ceux qui ne peuvent pas s’élever jusqu’à un Être invisible. Et des peuples entiers, des musulmans, des protestants, des disciples de Kabir et de Nanak, prient sans elles. L’image n’est donc pas nécessaire. Elle a aussi un risque : on finit par croire qu’une chose fabriquée par des mains devient, par un rite, l’auteur de l’univers. Mieux vaut alors chercher Dieu dans ses œuvres.",
-  "defenseur": "Rammohun Roy (Calcutta, 1817), réformateur hindou qui défend un Dieu unique, contre Sankara Sastri.",
-  "cible": "L’idée que des images consacrées sont nécessaires à tous pour adorer Dieu ; pas les personnes qui prient ainsi, ni l’hindouisme, ni l’existence de Dieu",
-  "natures": [
-   "theologie",
-   "philosophie",
-   "sciences_humaines"
-  ],
-  "reponse": "Montrer que l’on peut s’en passer ne montre pas que l’image trompe. Toute prière emploie des signes : les mots « Père » ou « Roi » sont aussi des images. Pour Vivekananda, il n’y a idolâtrie que si l’on s’arrête à l’objet, au lieu de s’en aider pour voir Dieu. L’indianiste Diana Eck parle d’une fenêtre. D’autres hindous vont plus loin : pour des vishnouites, comme l’école Gaudiya, Dieu est réellement présent dans la statue consacrée. Personne ne croit donc avoir fabriqué l’auteur du monde. Enfin, réserver l’image aux esprits faibles rabaisse des croyants instruits. Des poèmes que la tradition attribue au grand Shankara décrivent eux-mêmes la forme de Shiva.",
-  "replique": "Sur la nécessité, Roy garde raison : une seule communauté qui prie sans image suffit à réfuter une règle donnée pour tous les humains. Sur le danger, il en dit trop. Il décrit des fidèles qui prennent l’objet pour un dieu à part, mais un abus ne définit pas un usage, et les mots peuvent tromper autant que la pierre. Son mépris pour les fidèles n’est pas un argument. Quant à la présence réelle dans la statue, l’exemple des autres religions ne la réfute pas : elle dépend d’une révélation que l’on accepte ou non. Il reste donc une conclusion courte et solide : l’image peut aider, elle n’est pas obligatoire, et elle demande de ne pas s’y arrêter.",
-  "changerait": "Une raison, valable aussi pour ceux qui prient sans image, de penser que leur prière n’atteint pas Dieu ferait tomber la thèse.",
-  "verdict_auteur": "affaibli",
-  "sources": [
-   "S-5865",
-   "S-5866",
-   "S-5867"
-  ],
-  "lot": "A31",
-  "sens": "contre"
- },
- {
-  "id": "O-304",
-  "titre": "Le Zohar n’a pas été écrit par Shimon bar Yohaï au IIe siècle",
-  "argument": "Le Zohar, grand livre de la mystique juive, se présente comme l’enseignement de Rabbi Shimon bar Yohaï, un maître du IIe siècle. Il ne circule pourtant qu’à partir de la fin du XIIIe siècle, en Espagne, par Moïse de León. Le texte porte des marques de son temps. Il parle des croisades. Il explique les points-voyelles de l’hébreu, ajoutés bien après le Talmud. Il emploie « esnoga », un mot ibérique pour la synagogue. Il contient des vers d’Ibn Gabirol, un poète du XIe siècle. Des savants juifs ont contesté l’attribution : Élie Delmedigo dès la fin du XVe siècle, avec d’autres raisons, puis le rabbin Jacob Emden au XVIIIe, qui relève ces marques, et Gershom Scholem au XXe. Le livre que nous lisons date donc du Moyen Âge.",
-  "defenseur": "Élie Delmedigo, Jacob Emden, puis Gershom Scholem, qui tient Moïse de León pour l’auteur principal.",
-  "cible": "L’attribution du Zohar, tel que nous le lisons, à Shimon bar Yohaï et à son cercle ; ni le judaïsme, ni la valeur spirituelle du livre, ni l’existence de traditions plus anciennes",
-  "natures": [
-   "critique_textuelle",
-   "histoire"
-  ],
-  "reponse": "Moïse Kunitz a répondu point par point en 1815 : selon lui, les points-voyelles étaient connus au temps du Talmud, et les rites jugés tardifs y figurent déjà. Des ajouts de copistes ne datent pas un livre entier. Les kabbalistes parlent d’un enseignement oral, transmis de maître à élève et mis par écrit plus tard : le silence des anciens s’explique alors, et un silence n’est pas une absence. La confession prêtée à la veuve de Moïse de León nous arrive par ouï-dire, et deux témoins ont juré le contraire. Même la Jewish Encyclopedia de 1906 refuse d’y voir l’œuvre d’un seul homme. Des autorités comme Moshe Feinstein ont maintenu l’origine ancienne.",
-  "replique": "La réponse protège un noyau, pas le livre. Admettons des traditions orales et plusieurs mains : le texte écrit, sa langue et ses citations restent médiévaux. La même encyclopédie, qui refuse un auteur unique, ajoute que rien ne relie l’ouvrage à Shimon ou à ses élèves. Une marque tardive peut être un ajout ; plusieurs, de genres différents, demandent une autre raison, et aucun témoin ancien ne montre un texte sans elles. On peut laisser de côté la veuve, dont le récit est douteux : l’argument ne dépend pas d’elle. L’attribution tombe donc. Le livre peut garder sa valeur pour ceux qui le lisent, et, selon un de ses proches, le rabbin Ovadia Yosef refusait de traiter en hérétiques des Juifs qui le rejettent.",
-  "changerait": "Un manuscrit ou une citation sûre du Zohar, nettement antérieurs au XIIIe siècle, obligeraient à revoir la date.",
-  "verdict_auteur": "tient",
-  "sources": [
-   "S-5868",
-   "S-5869",
-   "S-5870",
-   "S-5879"
-  ],
-  "lot": "A31",
-  "sens": "contre"
- },
- {
-  "id": "O-305",
-  "titre": "Les papyrus conservés de Joseph Smith ne contiennent pas le livre d’Abraham",
-  "argument": "Le livre d’Abraham, Écriture des saints des derniers jours, est annoncé comme traduit de papyrus égyptiens, écrits par Abraham « de sa propre main ». Des fragments de cette collection ont été retrouvés à New York et rendus à l’Église en 1967. Ce sont des textes funéraires ordinaires. L’un était un permis de respirer dans l’au-delà pour un prêtre nommé Hor, à l’époque grecque ou au début de l’époque romaine, bien après l’époque prêtée à Abraham. L’Église écrit elle-même que des égyptologues, croyants ou non, s’accordent : ces signes ne correspondent pas au livre. Une image publiée se contrôle aussi. Le « Pharaon » du fac-similé 3 y est la déesse Isis.",
-  "defenseur": "Des égyptologues, dont Klaus Baer (1968) et Robert Ritner ; Flora Brooke Anthony en a donné un exposé en 2026.",
-  "cible": "L’affirmation que le livre d’Abraham est la traduction, au sens courant, des papyrus conservés et des images publiées ; pas la foi des saints des derniers jours, ni l’existence de Dieu",
-  "natures": [
-   "archeologie",
-   "histoire",
-   "critique_textuelle"
-  ],
-  "reponse": "L’Église rappelle qu’il ne reste qu’une partie de la collection. Des témoins parlaient d’un long rouleau, et la plupart des papyrus auraient brûlé à Chicago en 1871. L’égyptologue John Gee estime ce rouleau à environ douze mètres, assez pour un autre texte. Un document peut aussi être la copie tardive d’un récit ancien. Autre voie : les papyrus auraient été l’occasion d’une révélation, et non un texte lu mot à mot. Joseph Smith ne disait pas connaître l’égyptien ; il parlait d’un don de Dieu. « Traduire » n’aurait alors pas son sens courant, et l’on ne peut pas juger une révélation avec un dictionnaire. Enfin, les spécialistes discutent encore certaines images.",
-  "replique": "Aucune de ces réponses ne retrouve le livre dans les papyrus conservés : le point visé est accordé. Le rouleau perdu reste possible, mais sa longueur est contestée : Baer et Ritner estiment le document de Hor à environ un mètre cinquante, et Ritner n’y attend aucune place pour un tel récit. Une perte n’est pas une preuve. De plus, les images publiées, elles, nous restent : la publication donne un sens précis à leurs figures, et ce sens ne correspond pas à la scène égyptienne. L’idée d’une révélation échappe à ce contrôle. Mais elle abandonne la traduction au sens courant, annoncée dans le titre. L’archéologie réfute donc cette affirmation-là. Elle ne peut pas dire si un homme a reçu une révélation.",
-  "changerait": "La découverte d’un papyrus de la même collection portant le récit d’Abraham réfuterait la thèse pour l’ensemble de la collection.",
-  "verdict_auteur": "tient",
-  "sources": [
-   "S-5871",
-   "S-5872",
-   "S-5873",
-   "S-5874",
-   "S-5875",
-   "S-5876"
-  ],
-  "lot": "A31",
-  "sens": "contre"
- },
- {
-  "id": "O-306",
-  "titre": "Un concile a condamné un pape comme hérétique : l’enseignement d’un pape peut donc égarer",
-  "argument": "Vers 634, le patriarche Serge consulte le pape Honorius : faut-il parler d’une ou de deux actions dans le Christ ? Honorius approuve sa prudence, dans une réponse officielle. En 681, un concile que l’Église catholique tient pour œcuménique le déclare anathème avec Serge : il aurait « suivi son avis en toutes choses et confirmé ses doctrines impies ». Les envoyés du pape signent. Léon II, pape à son tour, confirme et accuse Honorius d’avoir laissé souiller la pureté de son Église. Pendant des siècles, chaque nouveau pape répète cette condamnation dans son serment. Un pape consulté sur la foi peut donc répondre mal, et l’Église elle-même l’a dit.",
-  "defenseur": "Des gallicans comme Bossuet et des auteurs protestants ; le cas fut au centre des débats de 1870 sur l’infaillibilité. La version donnée ici est plus modeste que la leur.",
-  "cible": "L’idée que toute réponse officielle d’un pape sur la foi est sûre, et la facilité à reconnaître une réponse infaillible ; pas, à elle seule, le dogme de 1870 pris dans ses conditions exactes",
-  "natures": [
-   "histoire",
    "theologie"
   ],
-  "reponse": "Le dogme de 1870 ne dit pas que tout ce qu’un pape écrit est sûr. Il ne vaut que si le pape définit, par sa plus haute autorité, une doctrine que toute l’Église doit tenir. Honorius ne définit rien : il conseille d’éviter une expression. L’historien catholique John Chapman, qui le juge hérétique « non d’intention, mais de fait », conclut que sa lettre ne peut pas être une décision ex cathedra. Sa faute est justement de n’avoir pas tranché. Le même concile reçoit d’ailleurs avec honneur la lettre du pape Agathon sur la foi constante de Rome. Et dans d’autres lettres, Léon II parle surtout de négligence, même si les historiens discutent la portée de ces mots. Le cas montre un pape négligent, non un dogme faux.",
-  "replique": "Contre le dogme pris à la lettre, cette défense suffit : l’objection classique échoue, et il faut le dire. Mais elle accorde le point plus modeste. Une réponse officielle, donnée à un patriarche qui consultait Rome sur la foi, a pu être condamnée par un concile et par des papes. Le fidèle ne peut donc pas se reposer sur le seul fait que Rome a répondu. Il doit savoir si les conditions sont remplies, et des catholiques ne s’accordaient pas sur cette lettre : Hefele, après 1870, y voyait une définition, Chapman non. La garantie existe peut-être, mais elle couvre peu de textes, et son étendue se discute après coup. L’histoire limite le dogme, elle ne le réfute pas.",
-  "changerait": "Une preuve qu’Honorius imposait sa réponse à toute l’Église renforcerait l’objection ; une liste officielle et complète des décisions infaillibles retirerait la difficulté de les reconnaître.",
+  "reponse": "Les textes visés disent justement que Dieu n’a besoin de rien. « Si j’avais faim, je ne te le dirais pas », lit-on au psaume 50. Dans les Actes des apôtres, Paul dit que Dieu n’est pas servi comme s’il avait besoin de quoi que ce soit (17, 25). Le Coran parle de même : « Je ne cherche pas d’eux une subsistance » (51, 57). L’adoration servirait donc à l’homme, pas à Dieu. Lewis ajoute que louer fait partie de la joie. Quand on admire une personne ou un paysage, le dire achève le plaisir. Enfin, demander une chose sans en avoir besoin n’est pas toujours de la vanité : un parent peut demander le respect pour le bien de l’enfant. Si Dieu est le bien lui-même, l’adorer, c’est se tourner vers le bien.",
+  "replique": "Cela répond à « Dieu est vaniteux », mais pas à tout. Si l’adoration est bonne pour nous, on comprend un conseil. On comprend moins un ordre, et encore moins une peine pour celui qui, de bonne foi, n’est pas convaincu. Le Coran dit d’ailleurs que les hommes n’ont été créés que pour adorer Dieu (51, 56) : ce n’est plus un bienfait parmi d’autres. L’exemple du parent a aussi sa limite, car un bon parent se réjouit de voir son enfant devenir bon, même si l’enfant l’oublie. On peut donc demander une chose sans en avoir besoin, et ce côté du dilemme tombe. L’autre demeure : un être parfaitement bon peut-il en punir le refus ? Reste une question plus étroite et sérieuse : pourquoi l’exiger ?",
+  "changerait": "Un texte central disant que Dieu a besoin d’être adoré renforcerait l’objection. Une raison claire pour laquelle l’exigence elle-même est un bien l’affaiblirait encore.",
   "verdict_auteur": "affaibli",
   "sources": [
-   "S-5877",
-   "S-5878",
-   "S-5880"
+   "S-5881",
+   "S-5882",
+   "S-5883",
+   "S-5889"
+  ],
+  "lot": "A31",
+  "sens": "contre"
+ },
+ {
+  "id": "O-308",
+  "titre": "Des habitants sur d’autres mondes ruineraient la foi chrétienne",
+  "argument": "En 1794, Thomas Paine regarde le ciel. S’il existe autant de mondes que d’étoiles, écrit-il, l’histoire chrétienne devient petite et ridicule. Pourquoi le créateur de millions de mondes viendrait-il mourir dans le nôtre ? Et les autres ? Ou bien Dieu délaisse tous les autres pour venir mourir ici. Ou bien le Fils de Dieu va de monde en monde, dans une suite sans fin de morts, et c’est absurde. Paine conclut que les deux croyances ne peuvent pas tenir dans le même esprit. Aujourd’hui, on connaît plus de six mille planètes autour d’autres étoiles. La découverte d’un autre peuple intelligent ferait donc tomber une foi centrée sur la Terre.",
+  "defenseur": "Thomas Paine, The Age of Reason, première partie, 1794",
+  "cible": "La foi chrétienne en un salut donné une fois, sur la Terre ; pas l’existence de Dieu, ni les religions qui n’ont pas d’incarnation",
+  "natures": [
+   "theologie",
+   "philosophie",
+   "science"
+  ],
+  "reponse": "Des croyants ont pris cette question au sérieux. José Funes, alors directeur de l’Observatoire du Vatican, disait en 2008 que d’autres êtres intelligents ne contrediraient pas la foi : les exclure, ce serait mettre des limites à la liberté de Dieu. Il ajoutait que ces êtres pourraient n’avoir pas péché. Et pour lui, même s’ils avaient péché, l’unique incarnation pourrait aussi leur profiter. Paine n’envisage que deux cas. Il en existe d’autres : un seul acte peut valoir pour tous, ou Dieu peut agir autrement ailleurs. Dans une enquête de Ted Peters, en 2008, environ neuf personnes sur dix refusent l’idée qu’une telle découverte mettrait leurs croyances en crise. Et, à ce jour, on n’a trouvé personne.",
+  "replique": "L’enquête dit ce que des gens prévoient de ressentir, pas ce qui est vrai. Et la question de Paine reste ouverte pour les chrétiens. Si d’autres êtres ont péché, sont-ils sauvés par une mort survenue ici, dont ils n’ont peut-être jamais entendu parler ? Répondre « Dieu a pu agir autrement » est possible, mais les textes cités ne précisent pas ce qu’il aurait fait pour eux. Pourtant, « difficile à accorder » ne veut pas dire « impossible à accorder ». Paine soutenait que les deux idées ne tiennent pas dans le même esprit. Cette thèse forte tombe, puisqu’on peut les tenir ensemble sans se contredire. Il reste une gêne réelle pour ceux qui lient le salut de tous à la seule descendance d’Adam.",
+  "changerait": "La découverte d’un peuple intelligent, et ce qu’il croirait lui-même ; ou un texte fondateur qui exclut d’autres mondes habités.",
+  "verdict_auteur": "affaibli",
+  "sources": [
+   "S-5884",
+   "S-5885",
+   "S-5886",
+   "S-5887",
+   "S-5888",
+   "S-5890"
   ],
   "lot": "A31",
   "sens": "contre"
@@ -6194,185 +6058,50 @@
   "sens": "contre"
  },
  {
-  "id": "O-323",
-  "titre": "Le Coran confirme la Torah et l’Évangile, puis il les contredit",
-  "argument": "Le Coran dit aux gens de l’Évangile de juger d’après ce que Dieu y a fait descendre (5, 47). Il parle de la Torah que des juifs ont « avec eux » (5, 43). Il dit même à son messager, s’il doute, d’interroger ceux qui lisent le Livre révélé avant lui (10, 94). Ces livres devaient donc être encore fiables à cette époque. Or les Évangiles racontent la mort de Jésus en croix, que le Coran nie (4, 157). S’ils étaient fiables, le Coran se trompe sur ce point. S’ils étaient déjà falsifiés, pourquoi y renvoyer ? Dans les deux cas, une affirmation du Coran tombe.",
-  "defenseur": "Argument employé aujourd’hui par des chrétiens sous le nom de « dilemme islamique », par exemple sur le site GotQuestions",
-  "cible": "L’idée que le Coran est sans erreur, jointe à celle que les Évangiles lus au VIIe siècle étaient déjà faux sur la croix ; ni l’existence de Dieu, ni toute lecture musulmane de la Bible",
-  "natures": [
-   "theologie",
-   "logique"
-  ],
-  "reponse": "Le Coran se donne deux rôles : confirmer le Livre d’avant et « prévaloir sur lui » (5, 48). Il confirme donc ce que Dieu a fait descendre, pas chaque page lue par les chrétiens. L’Évangile y est un livre donné à Jésus, pas quatre récits écrits sur lui. Le Coran parle aussi de gens qui écrivent un livre de leurs mains et l’attribuent à Dieu (2, 79), et d’autres qui détournent les paroles de leur sens (5, 13). Des commentateurs classiques y ont lu une altération du texte, d’autres une altération du sens. Un texte mêlé garde assez de vrai pour qu’on y renvoie, avec le Coran pour trier.",
-  "replique": "Cette réponse évite la contradiction stricte, mais elle a un prix. Le verset 5, 47 s’adresse aux gens de l’Évangile et ne leur dit pas que leur livre est faux sur un point central. Si le Coran sert à trier, renvoyer à ces livres n’apporte plus de confirmation indépendante : on n’y garde que ce qui est déjà d’accord. Si seul le sens a été altéré, le récit de la croix reste dans le texte, et il faut l’expliquer autrement. Quant au livre donné à Jésus et distinct des quatre Évangiles, aucun exemplaire n’en est connu. Le dilemme ne réfute donc pas le Coran, mais il oblige à choisir entre ces lectures.",
-  "changerait": "Un verset disant clairement que le texte entier était resté intact renforcerait l’argument. Un exemplaire ancien d’un Évangile donné à Jésus, sans la croix, le ferait tomber.",
-  "verdict_auteur": "ouvert",
-  "sources": [
-   "S-6051",
-   "S-6052",
-   "S-6053",
-   "S-6054"
-  ],
-  "lot": "A35",
-  "sens": "contre"
- },
- {
-  "id": "O-324",
-  "titre": "Sans un soi qui dure, personne ne renaît et le karma est injuste",
-  "argument": "Le bouddhisme enseigne qu’il n’y a pas de soi permanent. Il enseigne aussi que les actes d’une vie portent leur fruit dans une autre. Mais si rien ne passe d’une vie à l’autre, celui qui souffre aujourd’hui n’est pas celui qui a mal agi hier. L’un agit et un autre paie. Le roi Milinda pose déjà la question au moine Nagasena : le nouvel être ne serait-il pas libéré des anciens actes ? Shankara ajoute que se souvenir demande que celui qui se rappelle soit celui qui a vu. Il faut donc un soi qui dure, ou renoncer à dire que chacun récolte ce qu’il a semé.",
-  "defenseur": "Shankara, philosophe hindou du VIIIe siècle, pour l’argument de la mémoire ; l’objection sur le karma est posée par le roi dans les Questions de Milinda, texte bouddhique ancien",
-  "cible": "L’union de deux enseignements bouddhiques : l’absence de soi permanent, et la justice du karma d’une vie à l’autre",
-  "natures": [
-   "philosophie",
-   "theologie"
-  ],
-  "reponse": "Nagasena répond : ni le même, ni un autre. La flamme du début de la nuit n’est pas celle de la fin, et pourtant une seule lampe a brûlé toute la nuit. Celui qui vole des mangues ne peut pas plaider que le propriétaire en avait planté d’autres : elles viennent des premières. Entre l’enfant et l’adulte, il n’y a pas non plus de noyau immobile, et l’on punit pourtant l’adulte pour ses actes d’hier. Vasubandhu explique de même la mémoire par une suite de causes : je me souviens de mon passé parce que mes états présents en sont l’effet. Ce lien suffit, sans propriétaire caché.",
-  "replique": "La flamme montre une continuité, pas une justice. Nagasena prend lui-même l’exemple d’un feu qui se propage et tient pour coupable celui qui l’a allumé, mais c’est le même homme que l’on fait venir devant le juge. Un incendie qui passe d’une maison à l’autre est aussi une suite de causes, et la seconde maison n’a rien mérité. Entre l’enfant et l’adulte, il y a en plus un même corps, et le plus souvent des souvenirs. Entre deux vies, ces liens manquent d’ordinaire. Le bouddhiste peut dire que le karma est une loi de la nature et non un tribunal : le fruit suit l’acte, sans juge. Cette version résiste bien à l’objection. Mais elle ne permet plus de dire sans précision que celui qui souffre « a mérité » son sort. Reste ouverte la question de savoir quel lien suffit pour être la même personne.",
-  "changerait": "Une théorie de la responsabilité, acceptée par les deux camps, montrant qu’un simple lien de causes suffit pour mériter une peine ferait tomber l’objection.",
-  "verdict_auteur": "ouvert",
-  "sources": [
-   "S-6055",
-   "S-6056",
-   "S-6057",
-   "S-6058"
-  ],
-  "lot": "A35",
-  "sens": "contre"
- },
- {
-  "id": "O-325",
-  "titre": "Des textes sacrés de l’Inde décrivent un monde plat autour d’une montagne qui n’existe pas",
-  "argument": "Un grand traité bouddhique de Vasubandhu, au IVe ou Ve siècle, place au centre du monde le mont Meru, entouré de montagnes d’or, d’un océan et de quatre continents. Des textes sacrés hindous décrivent une terre en disque plat autour de cette même montagne. La tradition jaïne y ajoute deux soleils qui se suivent au-dessus de la terre. Ce monde-là n’existe pas : la terre est une sphère qui tourne autour d’un seul soleil. Ces textes se trompent donc quand on les prend pour une description du monde. Leur ancienneté et leur autorité ne garantissent pas ce qu’ils disent de la nature.",
-  "defenseur": "Gendun Chöpel, moine tibétain, défend la terre ronde contre ses compatriotes en 1938 ; le dalaï-lama écrit en 2005 que le bouddhisme doit abandonner de nombreux aspects de cette cosmologie",
-  "cible": "La cosmologie du mont Meru prise au sens propre, et l’autorité de ces textes sur la forme du monde ; ni leur enseignement moral, ni l’existence de Dieu",
-  "natures": [
-   "science",
-   "histoire"
-  ],
-  "reponse": "Ces descriptions n’ont pas forcément été écrites comme une carte. Des spécialistes du bouddhisme y voient une image symbolique, souvent comparée au corps humain, qui sert à méditer. Plusieurs modèles différents existent côte à côte dans le bouddhisme, ce qui invite à ne pas en prendre un au pied de la lettre. L’Inde ancienne avait aussi une astronomie savante où la terre est une sphère, et plusieurs de ses auteurs critiquaient la terre plate. Le cœur de ces voies est la délivrance de la souffrance, pas la géographie. Corriger la carte n’y touche pas.",
-  "replique": "C’est accorder la thèse : comme description du monde, cette cosmologie est fausse. La lecture symbolique est possible, mais elle n’a pas été la seule. En 1938, Gendun Chöpel reprochait encore à des Tibétains de tenir avec obstination à la terre plate. En 2015, l’astronome Chris Impey raconte qu’au début de ses ateliers, quand il demande à des moines de dessiner l’univers, environ la moitié tracent un modèle d’avant Copernic, même s’il ajoute que les savants bouddhistes voient dans ces systèmes des symboles. Le dalaï-lama lui-même parle d’abandonner, pas seulement de mieux interpréter. L’argument s’arrête là : une erreur sur la nature ne montre pas que la méditation ou la morale de ces textes sont fausses. Elle montre qu’il faut les juger sur d’autres raisons.",
-  "changerait": "La preuve que ces textes ont été compris dès l’origine comme de pures images, et jamais comme une description du monde, réduirait la portée de l’argument.",
-  "verdict_auteur": "tient",
-  "sources": [
-   "S-6059",
-   "S-6060",
-   "S-6061"
-  ],
-  "lot": "A35",
-  "sens": "contre"
- },
- {
-  "id": "O-326",
-  "titre": "Un fait du passé, toujours incertain, ne peut pas fonder une foi absolue",
-  "argument": "Voir un miracle est une chose, lire qu’un autre l’a vu en est une autre. Celui qui vient des siècles plus tard n’a que des récits, et un récit d’histoire est au mieux très probable. Or la foi demande bien plus : changer toute sa vie et toute son idée de Dieu, sans réserve. Lessing dit qu’il ne peut pas sauter ce fossé. Répondre que les auteurs étaient inspirés n’aide pas, car cela aussi, on ne le sait que par l’histoire. Même en admettant que Jésus a ressuscité, on ne peut donc pas en tirer avec certitude des vérités éternelles sur Dieu.",
-  "defenseur": "Gotthold Ephraim Lessing, « Sur la preuve de l’esprit et de la force », 1777",
-  "cible": "La prétention de tirer une certitude religieuse sans réserve de seuls témoignages historiques ; ni la réalité des faits racontés, ni une foi qui accepte de rester sans preuve complète",
-  "natures": [
-   "philosophie",
-   "histoire"
-  ],
-  "reponse": "Lessing oppose les vérités de l’histoire aux vérités nécessaires de la raison, comme celles de la géométrie. Mais le christianisme n’est pas une géométrie. Il affirme surtout que Dieu a agi librement dans l’histoire, et un acte libre ne se connaît que par des témoins. Des faits probables peuvent donc très bien appuyer une telle croyance. Dans la vie, on s’engage tout entier sans certitude absolue, dans un mariage par exemple. Kierkegaard va plus loin : la foi ne repose pas sur la force des preuves d’historien. Le récit est l’occasion d’une rencontre avec Dieu, qui donne lui-même la foi.",
-  "replique": "La première partie de la réponse est juste : la formule de Lessing sur les vérités nécessaires est trop forte. Mais l’autre moitié du fossé demeure. Une croyance appuyée sur des faits probables doit rester ouverte à la correction, comme toute conclusion d’historien. Celui qui se marie sait d’ailleurs qu’il peut se tromper sur l’autre. Quant à Kierkegaard, il ne comble pas le fossé, il accorde que l’histoire ne le franchit pas. La certitude vient alors d’une rencontre intérieure, que d’autres religions invoquent aussi. L’argument ne dit donc pas que la foi est fausse. Il dit que sa certitude ne vient pas des documents.",
-  "changerait": "Montrer qu’un témoignage historique peut justifier une certitude sans réserve, et pas seulement une forte probabilité, ferait tomber l’argument.",
-  "verdict_auteur": "affaibli",
-  "sources": [
-   "S-6062",
-   "S-6063",
-   "S-6064",
-   "S-6065"
-  ],
-  "lot": "A35",
-  "sens": "contre"
- },
- {
-  "id": "O-327",
-  "titre": "L’Évangile de Marc est bâti sur l’Iliade et l’Odyssée",
-  "argument": "Dans le monde grec, on apprenait à écrire en imitant Homère. Selon Dennis MacDonald, l’auteur de Marc a fait de même : il a pris des scènes de l’Iliade et de l’Odyssée et leur a donné Jésus pour héros. Comme Ulysse, Jésus parcourt la mer avec des compagnons qui ne le comprennent pas, affronte des êtres surnaturels et souffre beaucoup. MacDonald propose des critères : le modèle était connu, d’autres l’ont imité, les ressemblances sont nombreuses et dans le même ordre. Marc aurait donc composé une contre-épopée en prose, et non une histoire, en voulant que ses lecteurs reconnaissent Homère.",
-  "defenseur": "Dennis R. MacDonald, professeur de Nouveau Testament, The Homeric Epics and the Gospel of Mark, 2000",
-  "cible": "La valeur historique des récits de Marc, en tant qu’ils seraient composés à partir d’Homère ; ni l’existence de Jésus, ni les autres sources des Évangiles",
-  "natures": [
-   "critique_textuelle",
-   "histoire"
-  ],
-  "reponse": "Karl Olav Sandnes a examiné la méthode en 2005. Chez les auteurs anciens, l’imitation cachée d’Homère va avec une imitation visible : des noms, des lieux, des héros. Marc n’en montre aucune. Ce qu’il cite ouvertement, dès ses premières lignes, c’est Ésaïe. La tempête a d’ailleurs un modèle bien plus proche : Jonas dort lui aussi dans un navire en danger, et on le réveille. De plus, la méthode compte les ressemblances comme des emprunts et les différences comme des corrections voulues. Avec une règle pareille, presque deux récits quelconques se ressemblent.",
-  "replique": "Un auteur grec du Ier siècle pouvait connaître à la fois Homère et la Bible, et mêler les deux. Manfred Lang, qui discute son autre livre, sur les Actes des apôtres, juge bon de replacer leur auteur dans la culture grecque, avec des réserves. Cela ne prouve rien pour Marc, où une influence de détail reste pourtant possible, scène par scène. Mais la thèse forte ne tient pas avec les preuves actuelles : il manque un signe net qui oblige à passer par Homère plutôt que par l’Ancien Testament. Et même une scène racontée à la manière d’un modèle célèbre n’est pas forcément inventée. L’idée qui reste est plus modeste : Marc écrit avec art, à partir de modèles, et on doit en tenir compte en historien.",
-  "changerait": "Une série de mots rares, communs à Marc et à Homère, dans le même ordre et absents de la Bible grecque, renforcerait beaucoup la thèse.",
-  "verdict_auteur": "affaibli",
-  "sources": [
-   "S-6073",
-   "S-6066",
-   "S-6067",
-   "S-6068",
-   "S-6069",
-   "S-6070"
-  ],
-  "lot": "A35",
-  "sens": "contre"
- },
- {
-  "id": "O-328",
-  "titre": "Jésus a étudié en Inde pendant ses années inconnues",
-  "argument": "Les Évangiles ne disent presque rien de Jésus entre l’enfance et l’âge d’environ trente ans. En 1894, le voyageur russe Nicolas Notovitch publie la « Vie de saint Issa ». Il dit l’avoir fait traduire de manuscrits tibétains au monastère de Himis, au Ladakh, où il était soigné pour une jambe cassée. On y lit que Jésus a étudié en Inde avec des brahmanes et des bouddhistes, puis est rentré prêcher. Plus tard, le moine hindou Abhedananda dit avoir vu ce texte à son tour. On en conclut que l’enseignement de Jésus vient de l’Inde, et non de Dieu ou de la seule tradition juive.",
-  "defenseur": "Nicolas Notovitch, 1894 ; Swami Abhedananda appuie son récit au XXe siècle",
-  "cible": "L’affirmation qu’un manuscrit ancien raconte les études de Jésus en Inde, et la conclusion que son enseignement en vient ; pas la simple ressemblance entre certaines paroles",
+  "id": "O-331",
+  "titre": "C’est Paul, et non Jésus, qui a inventé le christianisme",
+  "argument": "Jésus était juif et annonçait le royaume de Dieu à des Juifs. On ne conserve aucun écrit de lui. Paul ne l’a pas suivi pendant sa vie. Pourtant, ses lettres comptent parmi les plus anciens textes chrétiens conservés. C’est lui qui prêche aux non-juifs le salut par la mort et la résurrection du Christ, sans leur imposer toute la loi de Moïse. Pour Hyam Maccoby, Paul a donc inventé une religion nouvelle, que Jésus n’aurait pas reconnue. Paul écrit d’ailleurs que son évangile ne lui vient pas d’un homme, et il s’est opposé en face à Pierre. Le christianisme d’aujourd’hui viendrait de Paul, pas de Jésus.",
+  "defenseur": "Hyam Maccoby, The Mythmaker: Paul and the Invention of Christianity, 1986",
+  "cible": "L’idée que la foi en la mort et la résurrection du Christ vient des premiers disciples de Jésus ; pas l’existence de Dieu",
   "natures": [
    "histoire",
    "critique_textuelle"
   ],
-  "reponse": "J. Archibald Douglas, professeur à Agra, est allé vérifier à Himis en 1895. Le supérieur, en charge depuis quinze ans, a signé ses réponses : aucun Européen blessé soigné là, aucun livre sur Issa dans le monastère, et aucun lama interrogé ailleurs n’en connaissait. Douglas a bien trouvé trace de Notovitch à Leh, mais pour un mal de dents. Le savant Max Müller notait qu’un tel texte aurait dû figurer dans les grands recueils tibétains, où il n’est pas. Pour l’historien Bart Ehrman, l’histoire a été inventée par Notovitch.",
-  "replique": "On peut dire que le supérieur protégeait un texte caché, ou qu’il se méfiait des étrangers. Abhedananda affirme l’inverse de Douglas. Mais un témoignage contre un autre ne suffit pas : c’est à celui qui annonce un manuscrit de le montrer. Or le texte tibétain n’a jamais été soumis à l’examen des spécialistes, et l’original en pali dont parlait Notovitch non plus. Une photo lisible aurait suffi à commencer l’examen. Il reste vrai que les Évangiles se taisent sur ces années. Mais un silence laisse la place à toutes les hypothèses et n’en prouve aucune. La thèse, comme fait d’histoire, n’a donc aucun appui sérieux.",
-  "changerait": "Un manuscrit réel de la vie d’Issa, daté par des spécialistes d’avant le contact avec les missionnaires, rouvrirait la question.",
-  "verdict_auteur": "refute",
-  "sources": [
-   "S-6071",
-   "S-6072"
-  ],
-  "lot": "A35",
-  "sens": "contre"
- },
- {
-  "id": "O-329",
-  "titre": "Dès l’Antiquité, Épicure a posé contre Dieu une question restée sans réponse",
-  "argument": "Dieu veut-il supprimer le mal sans le pouvoir ? Le peut-il sans le vouloir ? S’il le veut et le peut, d’où vient le mal ? Lactance, auteur chrétien, attribue ce raisonnement à Épicure et avoue qu’il trouble beaucoup de philosophes. Hume écrit au XVIIIe siècle que les vieilles questions d’Épicure attendent toujours leur réponse. On en conclut que, trois siècles avant Jésus-Christ, un grand penseur avait déjà montré qu’un Dieu bon et tout-puissant n’existe pas, et que les croyants n’ont rien trouvé à répondre depuis.",
-  "defenseur": "David Hume, dans la bouche de Philon, Dialogues sur la religion naturelle, 1779, d’après une attribution de Lactance au début du IVe siècle",
-  "cible": "L’usage historique du trilemme : son attribution à Épicure, son sens de départ et l’idée qu’il est resté sans réponse ; pas la valeur du raisonnement lui-même",
-  "natures": [
-   "histoire",
-   "philosophie"
-  ],
-  "reponse": "Aucun texte conservé d’Épicure ne contient ce raisonnement. Lactance, qui le lui attribue, écrit près de six siècles après lui et ne cite aucun ouvrage. Un texte plus ancien, de Sextus Empiricus, donne un raisonnement très proche sans nommer Épicure. Reinhold Glei parle d’un prétendu fragment et pense à une autre école. De plus, Épicure croyait à des dieux heureux qui ne s’occupent pas des hommes. Sextus n’en conclut pas que Dieu n’existe pas : il conclut qu’on ne peut pas savoir s’il existe, et que ceux qui l’affirment fermement tombent sans doute dans l’impiété. Enfin, Lactance répond dans la même page : Dieu laisse des maux parce qu’il donne aussi la sagesse. Bonne ou mauvaise, c’est une réponse.",
-  "replique": "L’attribution n’est pas démontrée, mais elle n’est pas impossible : la plupart des écrits d’Épicure sont perdus, et l’idée de dieux indifférents va bien avec ce raisonnement. Surtout, un argument ne dépend pas du nom de son auteur. Qu’il vienne d’Épicure ou d’un sceptique, il est ancien et il a été pris au sérieux par un chrétien. Hume a pu vouloir dire « sans réponse satisfaisante ». Il faut donc corriger la phrase, pas jeter la question : un raisonnement antique, transmis sous le nom d’Épicure, vise un dieu qui prendrait soin de tout. Dire qu’Épicure a prouvé que Dieu n’existe pas dépasse les textes.",
-  "changerait": "Un texte d’Épicure, ou d’un de ses proches élèves, contenant le raisonnement trancherait l’attribution en faveur de la thèse.",
+  "reponse": "Les lettres de Paul disent autre chose. Aux Corinthiens, il cite un résumé de la foi : le Christ est mort pour nos péchés, il est ressuscité, il est apparu à Céphas, c’est-à-dire Pierre, puis aux douze. Il précise qu’il l’a « aussi reçu » (15, 3-5), et que lui et les autres apôtres prêchent la même chose (15, 11). Il persécutait déjà des croyants avant de croire : leur foi existait donc avant lui. Il raconte ses quinze jours chez Pierre, puis l’accord de Jacques, de Pierre et de Jean (Galates 1, 18 ; 2, 9). Il écrit aux chrétiens de Rome avant de les avoir visités. John Gager, de Princeton, a jugé que le livre de Maccoby n’était pas de la bonne histoire.",
+  "replique": "Tout cela vient de Paul, qui avait intérêt à montrer cet accord. Et sur un point, son rôle fut très grand : ouvrir la foi aux non-juifs sans leur imposer toute la loi. Sans lui, le christianisme serait peut-être resté un courant du judaïsme. Maccoby admet d’ailleurs qu’un groupe de disciples existait avant lui. Il attribue à Paul la rupture qui en a fait une religion distincte. Et quand Paul dit que tous les apôtres prêchent la même chose, il écrit à des lecteurs qui connaissent Pierre au moins de nom. Paul a donc reçu une part de son message. Son rôle dans la rupture reste à discuter. La distance entre ce que Jésus annonçait et ce que l’on a cru de lui reste une vraie question. Mais elle commence avant Paul.",
+  "changerait": "Un texte sûr des premiers disciples de Jérusalem rejetant la mort pour les péchés ou la résurrection renforcerait beaucoup la thèse.",
   "verdict_auteur": "affaibli",
   "sources": [
-   "S-6074",
-   "S-6075",
-   "S-6076",
-   "S-6077",
-   "S-6078",
-   "S-6079",
-   "S-6082"
+   "S-6084",
+   "S-6085",
+   "S-6086",
+   "S-6087",
+   "S-6088"
   ],
   "lot": "A35",
   "sens": "contre"
  },
  {
-  "id": "O-330",
-  "titre": "Une femme, la papesse Jeanne, a été pape au IXe siècle",
-  "argument": "Selon la chronique de Martin d’Opava, une femme savante déguisée en homme a été pape sous le nom de Jean, après Léon IV, mort en 855. Elle aurait régné un peu plus de deux ans et demi, avant d’accoucher en pleine procession. Des catholiques l’ont cru pendant des siècles : son buste figurait parmi ceux des papes dans la cathédrale de Sienne, et Jan Hus l’a citée à son procès sans que ses juges nient son existence. On en conclut que l’Église a caché le fait, et que la suite des papes, réservée aux hommes, a été rompue.",
-  "defenseur": "Récit de Jean de Mailly et de Martin d’Opava, XIIIe siècle ; employé par Jan Hus en 1415 ; encore défendu comme réel par Ewaldus Kist au XIXe siècle",
-  "cible": "L’existence d’une femme pape au IXe siècle, et l’argument qu’on en tire contre la succession des papes ; pas la question de savoir si des femmes peuvent être prêtres",
+  "id": "O-332",
+  "titre": "La naissance de Jésus à Bethléem n’est pas établie",
+  "argument": "Deux évangiles font naître Jésus à Bethléem, mais par deux chemins différents. Chez Luc, Marie et Joseph vivent à Nazareth, viennent à Bethléem pour un recensement, puis rentrent chez eux. Chez Matthieu, les mages trouvent Marie et l’enfant dans une maison à Bethléem. Après l’Égypte, ils vont « demeurer dans une ville appelée Nazareth », et le texte ne dit pas qu’ils y habitaient avant. Marc dit seulement que Jésus vient de Nazareth (1, 9). Chez Jean, des gens le refusent parce que le Christ doit venir de Bethléem (7, 42), et le récit ne les corrige pas. Or on attendait un chef né à Bethléem, la ville de David (Michée 5, 1). E. P. Sanders et Géza Vermes voient donc dans ces récits une pieuse composition.",
+  "defenseur": "E. P. Sanders, The Historical Figure of Jesus, 1993 ; Géza Vermes, The Nativity, 2006",
+  "cible": "L’exactitude historique du lieu de naissance dans Matthieu et Luc ; pas l’existence de Jésus, ni celle de Dieu",
   "natures": [
-   "histoire"
+   "histoire",
+   "critique_textuelle"
   ],
-  "reponse": "Le premier récit connu date du XIIIe siècle et place cette femme vers 1100. C’est une version un peu plus tardive qui la déplace au IXe siècle, quatre cents ans avant ceux qui la racontent. Or là, il n’y a pas de place pour elle. Léon IV meurt le 17 juillet 855. Des monnaies portent à la fois le nom de Benoît III et celui de l’empereur Lothaire, mort à la fin de septembre de la même année. Benoît signe une charte le 7 octobre. Un messager envoyé à Léon IV apprend sa mort en route et remet sa demande à Benoît. Un règne de plus de deux ans ne tient pas dans ces quelques semaines.",
-  "replique": "On peut dire que les archives ont été corrigées pour effacer un scandale. Mais il faudrait avoir corrigé aussi des monnaies, une charte et une lettre venue de Reims. Et David Blondel, un protestant, qui n’avait pas à protéger Rome, en a démontré l’impossibilité en 1647. Placer la papesse vers 1100, comme le premier récit, laisse encore un silence de plus d’un siècle sur un événement public. Il reste un fait intéressant : beaucoup de catholiques, et même les juges de Hus, ont laissé passer cette histoire sans la contester. Cela parle de la crédulité d’une époque, pas d’une femme pape.",
-  "changerait": "Un document du IXe siècle nommant cette femme comme pape, avec des dates compatibles avec les monnaies de Benoît III, rouvrirait la question.",
-  "verdict_auteur": "refute",
+  "reponse": "Matthieu et Luc racontent des choses si différentes qu’ils semblent ne pas se copier. Or ils s’accordent sur Bethléem, sur Marie et Joseph et sur l’enfance à Nazareth, malgré une difficulté de date. Raymond Brown en conclut que leurs récits utilisent des traditions plus anciennes que les évangiles. Le silence de Marc ne prouve rien, car il commence au baptême. Chez Jean, la remarque de la foule peut être une ironie : le lecteur chrétien sait déjà la réponse. Au IIe siècle, Justin parle d’une grotte près du village. Enfin, une prophétie peut servir à raconter un fait vrai aussi bien qu’à en inventer un.",
+  "replique": "L’accord de Matthieu et de Luc peut venir d’une tradition commune. Il ne montre pas qu’elle est exacte, car tous deux avaient la même raison de dire Bethléem : Matthieu cite lui-même la prophétie, et Luc insiste sur la ville de David. De plus, certains chercheurs pensent que l’un des deux connaissait l’autre. Luc explique le voyage par le recensement de Quirinius. Matthieu situe la naissance sous Hérode, sans expliquer la présence de la famille. Justin écrit plus d’un siècle après la naissance. À l’inverse, on voit mal pourquoi inventer Nazareth, dont Nathanaël parle avec mépris (Jean 1, 46). La thèse ne dit pas que Bethléem est faux. Elle dit que les sources ne permettent pas de l’établir.",
+  "changerait": "Un témoignage plus ancien et indépendant sur le lieu de naissance ; ou la preuve que l’on n’attendait pas un messie né à Bethléem avant les évangiles.",
+  "verdict_auteur": "tient",
   "sources": [
-   "S-6080",
-   "S-6081",
-   "S-6083"
+   "S-6089",
+   "S-6090",
+   "S-6091",
+   "S-6092",
+   "S-6093",
+   "S-6094"
   ],
   "lot": "A35",
   "sens": "contre"
@@ -9111,220 +8840,49 @@
   "sens": "pour"
  },
  {
-  "id": "P-144",
-  "titre": "Le nom de Dieu est inscrit dans notre ADN",
-  "argument": "L’hébreu ancien donne à chaque lettre un nombre. Gregg Braden fait correspondre ces nombres aux éléments qui composent notre ADN : l’hydrogène devient la lettre Yod, l’azote la lettre He, l’oxygène la lettre Vav et le carbone la lettre Gimel. Les trois premières lettres sont celles du nom de Dieu dans la Bible. Dans chacune de nos cellules serait donc écrit un message, qu’il lit ainsi : « Dieu éternel à l’intérieur du corps ». Une telle rencontre ne peut pas être due au hasard. Elle montre une signature, commune à tous les humains.",
-  "defenseur": "Gregg Braden, The God Code (2004)",
-  "cible": "L’existence d’un auteur divin qui aurait signé le corps humain de son nom hébreu",
+  "id": "P-154",
+  "titre": "Le mot « jour » est écrit 365 fois dans le Coran",
+  "argument": "Une année a 365 jours. Or le mot « jour » est écrit 365 fois dans le Coran, et le mot « mois » douze fois. Abd al-Razzaq Nawfal a publié un livre sur ces accords de nombres, et ces deux comptes circulent partout en ligne. Le Coran a été récité par morceaux, pendant plus de vingt ans, dans des circonstances très diverses. Il semble difficile de compter les mots à mesure et de viser ces nombres. Un tel accord avec le calendrier ne peut pas être dû au hasard. Il montre que l’auteur du livre est aussi l’auteur du monde.",
+  "defenseur": "Abd al-Razzaq Nawfal, auteur d’un livre sur le miracle des nombres dans le Coran ; le site Masjid Tucson défend aussi ce calcul",
+  "cible": "L’idée que ces comptes de mots pourraient être un hasard ou un choix ; pas la valeur religieuse du Coran",
   "natures": [
-   "science",
    "critique_textuelle",
-   "philosophie"
-  ],
-  "reponse": "Le code génétique s’écrit avec des bases, notées A, C, G et T, et non avec des atomes pris un à un. En passant aux éléments, on choisit soi-même son alphabet. L’adénine ne contient d’ailleurs aucun oxygène, et la chaîne de l’ADN contient du phosphore, qui n’entre pas dans le message. Les mêmes éléments forment les protéines, les bactéries et bien des poisons. La quatrième lettre du nom biblique est un He, pas un Gimel : le résultat ne donne donc pas le nom. Un biologiste cité par le Miami Herald ajoute que l’hébreu a des milliers d’années et l’ADN des milliards.",
-  "replique": "Un partisan répond que la règle de départ est ancienne : donner des nombres aux lettres est une vraie tradition juive. Les trois premières lettres correspondent, et le Gimel à la place du He marquerait justement la différence entre Dieu et un corps fait de carbone. Que les mêmes éléments soient dans tout le vivant ne gêne pas : la signature serait partout. Reste que la règle de calcul a été retenue en connaissant le nom cherché, et qu’aucun essai n’a montré qu’elle produit ce nom plus souvent qu’un autre mot. Lire la lettre qui ne colle pas comme un second message permet de réussir à tous les coups.",
-  "changerait": "Une règle de correspondance fixée d’avance, appliquée sans exception à toute la molécule, qui donnerait un texte long et lisible que le hasard ne produit pas.",
-  "verdict_auteur": "refute",
-  "sources": [
-   "S-5701",
-   "S-5722"
-  ],
-  "lot": "A28",
-  "sens": "pour"
- },
- {
-  "id": "P-145",
-  "titre": "Le nombre d’or est la signature du Créateur",
-  "argument": "Un même rapport, environ 1,618, apparaîtrait partout : dans la spirale du nautile, les feuilles autour d’une tige, les pommes de pin, le corps humain, l’ADN et jusqu’aux planètes. Des êtres sans lien entre eux, vivants ou non, suivraient la même proportion, que notre œil trouve belle. La matière aveugle n’a aucune raison de choisir un nombre. Un seul auteur, qui aime l’ordre et la beauté, explique qu’on retrouve sa mesure du plus petit au plus grand.",
-  "defenseur": "Fred Willson, Institute for Creation Research (2002) ; l’idée circule beaucoup en ligne",
-  "cible": "L’existence d’un Créateur, à partir de la présence partout d’une même proportion",
-  "natures": [
-   "mathematiques",
-   "science"
-  ],
-  "reponse": "Beaucoup d’exemples sont faux. Le mathématicien George Markowsky a montré que rien n’indique que ce nombre ait servi à dessiner la grande pyramide ou le Parthénon, et que le nom « nombre d’or » date du dix-neuvième siècle. La coquille du nautile dessine bien une spirale régulière, mais sa proportion n’est en général pas le nombre d’or, note Keith Devlin. Les tournesols et les pommes de pin suivent le plus souvent la suite de Fibonacci, liée à ce nombre : une étude de 2016 sur 657 tournesols la trouve dans près des trois quarts des spirales comptées avec le plus de sûreté. Devlin dit pourtant qu’autant de plantes ne la suivent pas, sans donner de chiffre. En choisissant où mesurer et en arrondissant, on trouve presque le rapport qu’on veut.",
-  "replique": "Le cas des plantes résiste : ces spirales sont réelles, fréquentes et remarquables. Un croyant peut abandonner le nautile et les monuments, et dire que des lois simples produisant un tel ordre viennent d’un auteur intelligent. La critique ne le réfute pas. Mais l’argument change alors : ce n’est plus une signature placée partout, c’est l’ordre mathématique de la nature en général, qui se discute pour lui-même. Et si une plante suit ce rapport parce qu’il range bien les feuilles, l’explication par la croissance suffit à ce niveau.",
-  "changerait": "Une présence de ce nombre, mesurée selon une règle fixée d’avance, bien plus fréquente que celle d’autres rapports et sans cause de croissance ou de physique.",
-  "verdict_auteur": "affaibli",
-  "sources": [
-   "S-5702",
-   "S-5703",
-   "S-5704",
-   "S-5723",
-   "S-5724"
-  ],
-  "lot": "A28",
-  "sens": "pour"
- },
- {
-  "id": "P-146",
-  "titre": "L’eau reçoit nos intentions et nos prières : ses cristaux le montrent",
-  "argument": "Masaru Emoto a montré des photos de cristaux de glace beaux pour une eau bénie et informes pour une eau insultée. Une équipe a ensuite testé l’idée à l’aveugle. En 2008, environ 1 900 personnes en Autriche et en Allemagne ont adressé une intention à de l’eau placée en Californie. Plus de 2 500 juges, ignorant l’origine des photos, ont trouvé ces cristaux plus beaux que ceux de l’eau témoin placée à côté. La pensée et la prière agiraient donc sur la matière à distance, et la conscience ne se réduirait pas au cerveau.",
-  "defenseur": "Masaru Emoto ; Dean Radin et ses coauteurs, Explore (2006) et Journal of Scientific Exploration (2008)",
-  "cible": "Une action de l’intention ou de la prière sur l’eau, à distance",
-  "natures": [
-   "science",
-   "mathematiques"
-  ],
-  "reponse": "L’écart est faible : la probabilité annoncée est de 0,03 en ne testant que dans le sens attendu, un seuil facile à franchir par hasard ou par choix d’analyse. Ce qu’on mesure est un goût, la beauté d’une photo. La mesure plus objective, le contraste de l’image, ne sépare pas les trois groupes pris ensemble, même si la comparaison avec le témoin voisin penche dans le même sens. Une seconde eau témoin, gardée plus loin, a été jugée un peu plus belle que l’eau traitée. Emoto, qui vend cette idée dans ses livres, est coauteur, avec un membre de son institut. La revue est consacrée aux sujets que la science ordinaire écarte. Une action sur l’eau à des milliers de kilomètres demanderait des preuves bien plus fortes, répétées par des équipes sans intérêt au résultat.",
-  "replique": "Les auteurs répondent que le photographe, les juges et l’analyste ignoraient quelle eau était laquelle, que toutes les photos ont été gardées, et que le résultat va dans le même sens que leur premier essai de 2006. La présence d’Emoto n’aurait donc pas pu orienter les notes. C’est un vrai effort de contrôle, et l’écart ne s’explique pas par un simple biais des juges. Mais deux essais de la même équipe ne sont pas une confirmation indépendante. Ils ne permettent pas non plus de dire que les photos spectaculaires des livres, choisies une à une, prouvent quoi que ce soit.",
-  "changerait": "Plusieurs répétitions par des équipes indépendantes, avec une analyse annoncée d’avance et des mesures objectives, donnant le même écart.",
-  "verdict_auteur": "affaibli",
-  "sources": [
-   "S-5705"
-  ],
-  "lot": "A28",
-  "sens": "pour"
- },
- {
-  "id": "P-147",
-  "titre": "L’âme pèse 21 grammes : on l’a mesuré",
-  "argument": "En 1907, le médecin Duncan MacDougall a placé des mourants sur une balance très sensible. Chez le premier, au moment de la mort, le fléau est tombé d’un coup : environ 21 grammes. Il avait tenu compte de la sueur, de la respiration, des selles et de l’urine, et il n’a rien vu de tel chez des chiens. Quelque chose de matériel quitte donc le corps humain à la mort. C’est l’âme, et la mort n’est pas la fin de la personne.",
-  "defenseur": "Duncan MacDougall, American Medicine (1907) ; l’idée est reprise par le film « 21 Grams » (2003) et très souvent depuis",
-  "cible": "L’existence d’une âme qui quitte le corps à la mort, établie par la pesée",
-  "natures": [
-   "science",
-   "histoire"
-  ],
-  "reponse": "MacDougall n’a eu que six patients. Ses propres notes montrent que les résultats ne concordent pas : il en écarte deux, les autres perdent des poids différents, parfois en deux temps, et chez l’un la perte s’annule puis revient. L’instant exact de la mort était souvent difficile à fixer. Un confrère, Augustus Clarke, a aussitôt proposé une autre cause : quand le sang s’arrête, la température monte un court moment et l’on transpire davantage. Les quinze chiens n’ont pas été mesurés dans les mêmes conditions de mort lente. Personne n’a confirmé la mesure.",
-  "replique": "MacDougall a répondu à Clarke que sans circulation, le sang n’arrive plus à la peau, donc qu’elle ne peut pas suer davantage. Cette objection précise est discutée. Et il a lui-même écrit qu’il fallait beaucoup plus d’essais avant de conclure : c’était une piste, pas une preuve. Mais les autres problèmes restent : six cas, des résultats qui ne se ressemblent pas, une balance et une heure de la mort incertaines. Un croyant n’a rien à perdre ici. Une âme non matérielle, comme la conçoivent beaucoup de traditions, n’aurait aucun poids.",
-  "changerait": "Des pesées nombreuses, précises et répétées montrant à la mort une perte que ni l’air ni l’eau n’expliquent.",
-  "verdict_auteur": "refute",
-  "sources": [
-   "S-5706",
-   "S-5707"
-  ],
-  "lot": "A28",
-  "sens": "pour"
- },
- {
-  "id": "P-148",
-  "titre": "Il reste du carbone 14 dans les diamants : la Terre est jeune",
-  "argument": "Le carbone 14 disparaît vite : sa moitié en environ 5 700 ans. Après cent mille ans, il ne devrait plus rien en rester de mesurable. Or le projet RATE en a fait mesurer dans des diamants, réputés vieux de plus d’un milliard d’années et si durs que rien n’y entre. Des chercheurs non créationnistes, Taylor et Southon, en ont aussi détecté, bien au-dessus de la limite de l’appareil à vide. Ces diamants, et la Terre avec eux, sont donc jeunes.",
-  "defenseur": "John Baumgardner et l’équipe RATE (Institute for Creation Research, 2005)",
-  "cible": "L’âge de milliards d’années de la Terre, et par là la lecture d’une création récente de la Genèse",
-  "natures": [
-   "science"
-  ],
-  "reponse": "Un détecteur donne toujours un petit signal, même avec un échantillon sans aucun carbone 14. Une partie vient de la mémoire de la source : des atomes de mesures précédentes. Les diamants sont justement utilisés par Taylor et Southon pour mesurer ce bruit de fond, et ces deux auteurs ont rejeté en 2018, avec Santos, l’idée qu’un tel signal prouve une Terre jeune. Kirk Bertsche relève dans leurs chiffres que le taux apparent dépend du courant de l’appareil : un carbone présent dans la pierre donnerait le même taux quel que soit le courant. Une trace de cet ordre est ce qu’on attend d’un bruit d’instrument.",
-  "replique": "Baumgardner répond que la dépendance au courant n’apparaît que dans une partie des diamants, liée à un montage avec de la poudre d’argent, et pas dans six morceaux d’un même cristal. Il souligne que les valeurs dépassent de beaucoup le signal d’un porte-échantillon vide, et cite une phrase des auteurs disant que, dans le bruit de fond habituel, le carbone venu de l’échantillon est probablement dominant. Ce point technique mérite d’être traité. Mais un porte-échantillon vide ne reproduit pas tout le bruit qu’ajoute une pierre, et une trace ne donne pas un âge récent : d’autres méthodes, indépendantes, donnent des âges immenses, et cette mesure n’y répond pas.",
-  "changerait": "Une mesure à l’aveugle, dans plusieurs laboratoires, montrant dans des diamants un taux nettement supérieur à tous les témoins et compatible avec un âge de quelques milliers d’années.",
-  "verdict_auteur": "refute",
-  "sources": [
-   "S-5708",
-   "S-5709",
-   "S-5725"
-  ],
-  "lot": "A28",
-  "sens": "pour"
- },
- {
-  "id": "P-149",
-  "titre": "L’ossuaire de Jacques atteste l’existence de Jésus",
-  "argument": "Un coffret de pierre à ossements, du premier siècle, porte en araméen : « Jacques, fils de Joseph, frère de Jésus ». Le spécialiste des écritures anciennes André Lemaire juge l’inscription ancienne. Il est rare de nommer un frère sur un ossuaire : ce Jésus devait être célèbre. Les trois noms et liens correspondent à Jacques, dont parlent Paul et l’historien Josèphe. En 2012, un tribunal de Jérusalem a acquitté le propriétaire de l’accusation de faux. Voici une trace matérielle de Jésus.",
-  "defenseur": "André Lemaire, Biblical Archaeology Review (2002) ; Hershel Shanks après le jugement de 2012",
-  "cible": "L’existence historique de Jésus de Nazareth et de son frère, à partir d’un objet ancien",
-  "natures": [
-   "archeologie",
-   "histoire",
-   "critique_textuelle"
-  ],
-  "reponse": "L’objet vient du marché des antiquités : on ne sait pas où il a été trouvé. Une commission de l’Autorité des antiquités d’Israël a conclu en 2003 que toute l’inscription est moderne, gravée à travers le vernis ancien puis couverte d’une fausse patine, même si ses spécialistes d’écriture étaient partagés. Au procès, l’accusation a surtout visé la fin, celle qui nomme Jésus. Le juge a dit que le faux n’était pas prouvé au-delà du doute raisonnable, et aussi que cela ne signifiait pas que l’inscription était authentique. Même ancienne, elle peut désigner une autre famille : le nom Jésus était courant, on le lit sur neuf ossuaires environ sur un millier étudiés. Lemaire reconnaît que rien n’y confirme clairement l’identification.",
-  "replique": "Les défenseurs répondent que le coffret est ancien sans conteste, que l’accusation a eu des années et de nombreux experts sans convaincre le juge, et que la mention d’un frère reste inhabituelle. Ensemble, noms et parenté réduisent beaucoup le nombre de familles possibles. L’argument garde donc un poids : il n’est pas écarté comme faux. Il reste deux doutes qui se cumulent, l’authenticité de l’inscription, au moins de sa fin, et l’identité du Jésus nommé. L’existence de Jésus est admise par presque tous les historiens sur d’autres bases ; cet objet ne peut pas la porter seul.",
-  "changerait": "La découverte d’une photo ou d’un relevé ancien du coffret avec l’inscription entière, ou au contraire la preuve de l’ajout moderne.",
-  "verdict_auteur": "affaibli",
-  "sources": [
-   "S-5710",
-   "S-5711",
-   "S-5712",
-   "S-5721"
-  ],
-  "lot": "A28",
-  "sens": "pour"
- },
- {
-  "id": "P-150",
-  "titre": "Des corps de saints restés intacts : Dieu les a préservés",
-  "argument": "Un corps enterré se décompose. Or, à l’ouverture de tombes, on en a trouvé de saints bien conservés, parfois après des siècles, sans embaumement connu. Joan Carroll Cruz en a réuni une centaine. Le cas de Bernadette de Lourdes est constaté par procès-verbal : morte en 1879, exhumée en 1909 devant des médecins sous serment, elle n’avait aucune mauvaise odeur, ses mains et ses ongles étaient conservés. Ce que la nature détruit, Dieu l’a gardé, comme un signe de la résurrection.",
-  "defenseur": "Joan Carroll Cruz, The Incorruptibles (1977) ; des théologiens catholiques aujourd’hui",
-  "cible": "Une intervention de Dieu qui empêche le corps de certains saints de se décomposer",
-  "natures": [
-   "science",
-   "histoire",
-   "theologie"
-  ],
-  "reponse": "Des corps se conservent aussi sans sainteté, par le froid, la sécheresse, la tourbe ou un cercueil bien fermé. Le procès-verbal de Bernadette décrit un corps raidi, au nez rétréci, noirci par endroits : conservé, mais pas comme vivant. En 1925, on a posé des masques de cire sur son visage et ses mains. Le pathologiste Ezio Fulcheri a trouvé sur Marguerite de Cortone, comptée parmi les intacts, des incisions recousues : on l’avait momifiée. L’Église ne retient plus ce fait comme miracle pour canoniser. Un ancien enquêteur du Vatican, Mgr Sarno, dit que cela n’existe pas.",
-  "replique": "Les défenseurs répondent qu’un corps momifié, comme celui de Marguerite, ne dit rien des autres, et que Cruz en présente une centaine. Des croyants voient dans une conservation, même partielle, un signe, sans en faire une preuve. L’avis d’un prêtre n’engage pas toute l’Église. Mais pour conclure à Dieu, il faudrait montrer que ces conservations dépassent ce qu’on observe chez des morts ordinaires enterrés dans les mêmes conditions. Ce comparatif manque. Et la liste part de corps que l’on a ouverts parce que la personne était vénérée.",
-  "changerait": "Une étude comparée de corps enterrés dans les mêmes conditions, montrant une conservation bien plus fréquente chez les saints, sans traitement.",
-  "verdict_auteur": "affaibli",
-  "sources": [
-   "S-5713",
-   "S-5714",
-   "S-5715"
-  ],
-  "lot": "A28",
-  "sens": "pour"
- },
- {
-  "id": "P-151",
-  "titre": "L’athéisme demande autant de foi que la croyance",
-  "argument": "Personne ne sait tout. L’athée aussi croit des choses sans preuve complète : que l’univers existe sans cause voulue, que la vie est née de la matière, que sa raison est fiable, que les miracles rapportés sont tous faux. Refuser Dieu n’est donc pas partir d’un terrain neutre. La vraie question n’est pas qui a la foi et qui a la science, mais quelle position les indices soutiennent le mieux. Si les indices penchent vers Dieu, c’est l’athée qui a besoin du plus de foi.",
-  "defenseur": "Norman Geisler et Frank Turek, I Don’t Have Enough Faith to Be an Atheist (2004)",
-  "cible": "L’idée que seul le croyant doit justifier sa position, et l’athéisme comme position sans pari",
-  "natures": [
-   "philosophie",
    "logique"
   ],
-  "reponse": "Turek définit la foi comme le fait de croire ce qui n’est pas entièrement prouvé. Ainsi défini, tout est foi, la chimie comme l’histoire ; il reste des degrés, selon Turek, mais le mot ne sépare plus la croyance du savoir. Dans la vie courante et dans les religions, il désigne aussi une confiance et un engagement. Ensuite, beaucoup d’athées ne disent pas que Dieu n’existe pas : ils disent ne pas avoir de raison de le croire. Cette réserve ne demande pas les mêmes appuis qu’une affirmation. Enfin, dire que l’athée a « plus » de foi suppose déjà que les indices penchent vers Dieu, ce qui est justement discuté.",
-  "replique": "La simple réserve échappe à la charge, mais elle ne dit alors rien sur le monde. Or beaucoup d’athées affirment davantage : que la nature est tout ce qui existe. Cette thèse doit être défendue comme une autre, et sur ces points Turek a raison. Le croyant gagne ainsi l’égalité de départ, pas la victoire. Le titre, qui veut que l’athée ait besoin de plus de foi, est une conclusion : elle ne vaut que si les arguments des chapitres suivants réussissent. La formule seule ne prouve rien, et un athée peut la retourner avec la même définition.",
-  "changerait": "Un accord sur la façon de comparer le poids des positions, montrant que le naturalisme suppose plus de choses non justifiées que le théisme.",
-  "verdict_auteur": "affaibli",
+  "reponse": "Nous avons refait le compte sur le texte arabe. On trouve bien 365, mais avec une règle précise : le mot au singulier, sans « votre jour » ni « leur jour » (10 fois), sans « deux jours » (3 fois), sans les pluriels (27 fois) et sans « ce jour-là », écrit en un mot (70 fois). Avec tous les singuliers, on a 375. Avec le duel et les pluriels, 405. Avec « ce jour-là », 475. Une autre règle donne donc un autre nombre. Le mot « heure », lui, y est 48 fois, pas 24, et il y désigne souvent l’Heure du jugement. De plus, l’année du Coran a douze mois lunaires, soit environ 354 jours. Des savants musulmans refusent aussi ces comptes : le site IslamQA cite une étude pour qui ce miracle des nombres n’est pas réel.",
+  "replique": "Le compte de 365 est exact, et celui de douze pour « mois » au singulier l’est aussi. La règle n’est pas absurde : garder les préfixes mais exclure les possessifs se défend. Mais il faut l’annoncer avant de compter, puis l’appliquer à d’autres mots, comme « heure » ou « nuit ». Un livre contient des milliers de mots, et chacun peut se compter de plusieurs façons. Quelques accords frappants sont donc attendus, sans aucun plan. Et le Coran ne dit nulle part que ses mots ont été comptés. Reste une coïncidence réelle, facile à vérifier, mais choisie parmi beaucoup de comptes qui ne donnent rien. Cela n’enlève rien à ce que ce texte vaut pour un musulman.",
+  "changerait": "Une règle de comptage annoncée d’avance, qui donnerait le bon nombre pour une longue liste de mots choisis par d’autres.",
+  "verdict_auteur": "refute",
   "sources": [
-   "S-5716"
+   "S-5728",
+   "S-5729",
+   "S-5730",
+   "S-5731",
+   "S-5736"
   ],
   "lot": "A28",
   "sens": "pour"
  },
  {
-  "id": "P-152",
-  "titre": "À Zeitoun, des foules ont vu la Vierge au-dessus d’une église",
-  "argument": "À partir d’avril 1968, au Caire, une figure lumineuse est vue sur l’église copte de Zeitoun, pendant des mois. Les premiers témoins sont des ouvriers musulmans. Des foules de chrétiens et de musulmans, jusqu’à des dizaines de milliers de personnes, disent l’avoir vue ; le patriarche copte Cyrille VI l’a reconnue après enquête. Une hallucination ne se partage pas ainsi entre gens qui ne croient pas la même chose. Une réalité est donc apparue.",
-  "defenseur": "Le patriarcat copte orthodoxe d’Égypte (1968)",
-  "cible": "Une apparition surnaturelle de Marie, vue en public par des croyants de religions différentes",
-  "natures": [
-   "histoire",
-   "sciences_humaines"
-  ],
-  "reponse": "Aucun film connu, et les images qui circulent sont pour beaucoup des dessins ou des montages, note Brian Dunning. L’anthropologue Cynthia Nelson, présente sur place, a vu des lueurs dans les arbres et des éclats intermittents, que la foule saluait comme la Vierge. Elle y voyait un reflet ou une illusion possible, tout en notant que la source restait un mystère, les lampadaires voisins étant coupés. La foule attendait : des récits locaux annonçaient sa venue, et le pays sortait de la défaite de 1967. Le Coran honore Marie, ce qui explique aussi l’accueil des musulmans. Voir une lumière est une chose, y reconnaître une personne en est une autre.",
-  "replique": "Des témoins, dont un évêque, décrivent une figure entière, avec des mouvements du corps et du vêtement, pas un simple reflet, et cela sur une longue durée. Le récit marial rapporte aussi qu’on aurait coupé l’électricité alentour sans que cela cesse. L’hypothèse de lumières liées aux tensions de la terre, proposée par Derr et Persinger, reste très fragile. La cause de certaines lueurs n’est donc pas établie. Mais une cause inconnue n’est pas une cause surnaturelle, et le détail de la figure vient de témoins préparés à la reconnaître.",
-  "changerait": "Un film ou des photos originales datées, prises de plusieurs points, montrant une figure qu’aucune source de lumière n’explique.",
-  "verdict_auteur": "ouvert",
-  "sources": [
-   "S-5717",
-   "S-5718",
-   "S-5726"
-  ],
-  "lot": "A28",
-  "sens": "pour"
- },
- {
-  "id": "P-153",
-  "titre": "Les stigmates de Padre Pio sont inexplicables",
-  "argument": "À partir de 1918, le capucin Padre Pio a porté pendant cinquante ans des plaies aux mains, aux pieds et au côté, comme celles du Christ. Des médecins envoyés par les autorités de l’Église les ont examinées. Le docteur Giorgio Festa, qui les a revues à des années d’écart, a conclu que ni brûlure ni objet tranchant ne les expliquaient ; elles sont restées ouvertes des décennies. L’Église, d’abord très méfiante, a fini par le canoniser. Une blessure que la médecine n’explique pas vient de Dieu.",
-  "defenseur": "Giorgio Festa (années 1920 et 1930) ; les capucins et le Messenger of Saint Anthony après 2007",
-  "cible": "L’origine surnaturelle des plaies de Padre Pio",
+  "id": "P-155",
+  "titre": "La Terre est à la bonne distance du Soleil : quelqu’un l’a donc placée là",
+  "argument": "Une phrase très partagée, attribuée à Isaac Newton, dit que la Terre est à la bonne distance du Soleil pour recevoir la chaleur et la lumière qu’il lui faut, et que cela n’est pas arrivé par hasard. Plus près, l’eau s’évaporerait. Plus loin, elle gèlerait. Sans eau liquide, pas de vie comme la nôtre. Vénus, plus proche du Soleil, est une fournaise. Mars, plus loin, est un désert glacé. Une place aussi juste ne peut pas être un accident. Quelqu’un a donc mis la Terre au bon endroit.",
+  "defenseur": "Affirmation courante en ligne, sous une phrase attribuée sans preuve à Isaac Newton",
+  "cible": "L’explication de la place de la Terre par le hasard et le grand nombre des planètes ; pas le réglage des lois de la physique, traité à part",
   "natures": [
    "science",
-   "histoire"
+   "logique"
   ],
-  "reponse": "L’historien Sergio Luzzatto a publié en 2007 le témoignage sous serment d’une pharmacienne, Maria De Vito : en 1919, le religieux lui a demandé en secret de l’acide phénique, un produit qui brûle la peau. Le médecin Amico Bignami, envoyé à l’époque, pensait à des lésions entretenues par un produit chimique. Le psychologue Agostino Gemelli y voyait de l’autosuggestion, mais il ne l’avait pas examiné. Une plaie que l’on continue à traiter ou à irriter peut rester ouverte. Aucun contrôle long, sous surveillance continue, n’a été publié pour l’exclure.",
-  "replique": "Le religieux a dit que l’acide servait à désinfecter les seringues, usage courant alors, et il soignait des novices. Luzzatto ne prouve pas qu’il s’en soit servi sur ses mains. Festa juge que les plaies ne ressemblent pas à des brûlures. La demande d’acide n’est donc qu’un indice. Mais il reste que l’examen indépendant et surveillé qui trancherait n’a pas eu lieu, et qu’une plaie non expliquée n’est pas pour autant divine. Sa canonisation juge sa vie entière et n’oblige pas à tenir les stigmates pour prouvés.",
-  "changerait": "Des dossiers médicaux montrant des plaies observées sous scellés pendant des semaines, sans accès à aucun produit, et de forme impossible à produire.",
-  "verdict_auteur": "ouvert",
+  "reponse": "Cette place n’est pas un point exact. Au cours d’une année, notre distance au Soleil change déjà d’environ cinq millions de kilomètres, et c’est en janvier que nous en sommes le plus près. Selon un modèle de 2013, l’eau peut rester liquide entre 0,99 et 1,70 fois notre distance moyenne, selon l’atmosphère de la planète : la marge est large vers l’extérieur. Surtout, la NASA parle de milliards de planètes autour d’autres étoiles. Et les données du télescope Kepler suggèrent environ une planète rocheuse bien placée pour deux étoiles semblables au Soleil, avec une grande incertitude. Des planètes tombent donc au bon endroit sans que personne les y mette. Et des êtres vivants ne peuvent se poser la question que sur une planète où l’on peut vivre. S’étonner d’y être, c’est comme s’étonner que les poissons se trouvent là où il y a de l’eau.",
+  "replique": "Le défenseur a raison sur un point : vers le Soleil, la marge est mince. Dans ce même calcul, la limite n’est qu’à 1 % plus près, soit environ 1,5 million de kilomètres. Mais une marge mince ne prouve pas une intention, quand il y a des milliards de planètes et que les bonnes places semblent fréquentes. Un argument plus solide parle des lois de la physique elles-mêmes, qui sont les mêmes partout. Le grand nombre des planètes n’y répond pas, et c’est une autre question. Sur la seule distance de la Terre au Soleil, il ne reste rien de plus à expliquer que pour un numéro gagnant dans une très grande loterie.",
+  "changerait": "Montrer que les planètes à bonne distance sont bien plus rares que ce que donnerait le hasard, malgré leur nombre.",
+  "verdict_auteur": "refute",
   "sources": [
-   "S-5719",
-   "S-5720",
-   "S-5727"
+   "S-5732",
+   "S-5733",
+   "S-5734",
+   "S-5735",
+   "S-5737"
   ],
   "lot": "A28",
   "sens": "pour"
@@ -9505,176 +9063,22 @@
   "sens": "pour"
  },
  {
-  "id": "P-168",
-  "titre": "La première cause est un esprit, car une idée abstraite ne cause rien (William Lane Craig)",
-  "argument": "Supposons que l’univers ait une cause, et que cette cause ait produit l’espace, le temps et la matière. Elle est donc elle-même hors de l’espace, hors du temps et sans matière. Que connaissons-nous qui puisse être ainsi ? Deux candidats seulement. D’un côté, les objets abstraits, comme les nombres. De l’autre, un esprit sans corps. Or un nombre ne fait rien : le chiffre sept n’a jamais rien produit. Il reste donc l’esprit. On arrive ainsi à une cause personnelle sans parler du réglage du monde ni du libre choix de créer.",
-  "defenseur": "William Lane Craig, dans sa défense du kalam ; J. P. Erasmus reprend ce raisonnement en 2014",
-  "cible": "Le passage de « l’univers a une cause hors du temps et de la matière » à « cette cause est un esprit ». L’argument suppose cette cause déjà admise, il ne la prouve pas",
+  "id": "P-176",
+  "titre": "On a envie de dire merci d’exister : il faut donc quelqu’un à remercier",
+  "argument": "Certains jours, on se sent reconnaissant d’être en vie, devant un enfant qui naît ou un beau matin. Chesterton le raconte : il se sentait reconnaissant, sans bien savoir envers qui. Les enfants remercient le père Noël pour des jouets. Ne pourrais-je remercier personne, demande-t-il, pour ce cadeau d’anniversaire qu’est la naissance ? Car remercier, c’est remercier quelqu’un. On ne dit pas merci à un hasard. Si cette reconnaissance est juste, et non une illusion, il faut quelqu’un à qui elle s’adresse, et qui ait voulu donner la vie. Ce sentiment si commun est donc un signe de Dieu.",
+  "defenseur": "G. K. Chesterton, Orthodoxy, 1908",
+  "cible": "L’idée que la reconnaissance d’exister se comprend aussi bien sans personne à remercier",
   "natures": [
    "philosophie"
   ],
-  "reponse": "« Je ne vois que deux candidats » n’est pas « il n’y en a que deux ». Les deux cases, abstrait ou esprit, ne couvrent pas tout : la cause peut être d’un genre que nous ne connaissons pas, ni nombre ni pensée. Et il n’est pas acquis que rien d’abstrait n’agisse : le philosophe Park soutient que la cause est une singularité de départ, qu’il range parmi les objets abstraits, hors du temps et sans personnalité. De plus, le tri n’est pas égal. On écarte les nombres parce qu’ils n’agissent jamais. Mais tous les esprits que nous observons ont un corps, vivent dans le temps et pensent par étapes. Un esprit sans corps et hors du temps est aussi éloigné de notre expérience qu’un nombre qui agirait. Enfin, il paraît plausible que ce qui est hors du temps ne puisse rien causer : la règle qui élimine les nombres menace donc aussi l’esprit.",
-  "replique": "Le défenseur répond qu’une case vide n’est pas un rival. Dire « autre chose, on ne sait quoi » n’explique rien, alors que nous savons au moins ce qu’est agir par volonté. La singularité de Park montre la difficulté : Bruce Reichenbach remarque que son auteur n’explique pas comment une chose abstraite aurait le pouvoir de produire un univers. Quant aux corps, nos exemples disent comment sont nos esprits, pas ce que tout esprit doit être ; et Craig admet que Dieu entre dans le temps en créant. Ces réponses ne ferment pas la liste. L’argument n’est donc pas une démonstration par élimination. Il reste une comparaison : parmi les causes sans matière que l’on sait décrire, l’esprit est la moins étrange. On peut raisonnablement l’accepter, ou préférer dire que l’on ne sait pas.",
-  "changerait": "La description claire d’une cause sans matière, ni abstraite ni mentale, ferait tomber l’argument. Une preuve qu’aucun troisième genre n’est possible le rendrait très fort.",
-  "verdict_auteur": "ouvert",
-  "sources": [
-   "S-5901",
-   "S-5902",
-   "S-5903",
-   "S-5923"
-  ],
-  "lot": "A32",
-  "sens": "pour"
- },
- {
-  "id": "P-169",
-  "titre": "Une machine à produire des univers devrait elle aussi être réglée (Robin Collins)",
-  "argument": "On explique parfois le réglage fin par un très grand nombre d’univers : l’un d’eux devait bien permettre la vie. Mais d’où viennent-ils ? Il faut un mécanisme qui les produise. Collins le compare à une machine à pain : même pour faire de simples pains, elle doit être bien conçue. Dans le scénario de l’inflation, il faut un champ spécial, une loi de la gravité comme celle d’Einstein, et une physique qui fasse varier les constantes d’un univers à l’autre. Il faut encore des lois de fond, comme le principe d’exclusion, sans lequel il n’y aurait pas d’atomes variés. Le multivers ne supprime donc pas la question du réglage : il la remonte d’un étage.",
-  "defenseur": "Robin Collins, réponse à la revue Skeptical Inquirer, 2002",
-  "cible": "Le multivers produit par un mécanisme physique, quand on le présente comme une explication complète du réglage fin. L’argument ne dit pas que le multivers est faux, et Collins admet que Dieu a pu s’en servir",
-  "natures": [
-   "philosophie",
-   "science"
-  ],
-  "reponse": "Avoir besoin de lois n’est pas avoir besoin d’un réglage. Le réglage fin des constantes veut dire qu’une petite plage de valeurs convient parmi beaucoup d’autres. Pour la machine à univers, personne n’a montré une telle plage : Collins énumère des conditions nécessaires, il ne mesure pas leur rareté. Un mécanisme peut être simple et général, et produire de la variété sans viser la vie. Remonter d’un étage peut donc être un vrai progrès, si l’étage du dessus demande moins. Enfin, l’objection vaut pour les deux camps. Un auteur du blog ex-apologist note que le croyant s’arrête lui aussi à un ordre sans explication, celui de l’esprit de Dieu. Si l’un a le droit de s’arrêter là, l’autre peut s’arrêter à la machine.",
-  "replique": "Collins peut accorder que la rareté n’est pas mesurée. Mais la charge est partagée : celui qui dit que le multivers explique tout doit montrer que son mécanisme est simple et banal, et ce n’est pas fait. L’astrophysicien Luke Barnes rappelle qu’il faut préciser quels univers sont possibles, combien de fois chacun apparaît et selon quelle mesure ; il juge ce scénario encore hypothétique, sans exclure qu’il réussisse. Sur l’égalité des camps, le défenseur répond qu’un esprit n’est pas une machine faite de pièces à ajuster ; le critique y verra un ordre tout aussi inexpliqué. Il reste donc un point modeste mais solide : dire « il y a beaucoup d’univers » ne clôt pas la discussion. Savoir si la machine demande un réglage reste une question ouverte.",
-  "changerait": "Une théorie testée où presque toutes les lois de départ donnent un multivers varié ferait tomber l’argument. Un calcul montrant que très peu de lois y mènent le rendrait fort.",
-  "verdict_auteur": "ouvert",
-  "sources": [
-   "S-5904",
-   "S-5905",
-   "S-5906"
-  ],
-  "lot": "A32",
-  "sens": "pour"
- },
- {
-  "id": "P-170",
-  "titre": "Avant les Évangiles, des villages pouvaient garder un récit sans l’écrire (Kenneth Bailey)",
-  "argument": "Entre Jésus et le premier Évangile, il s’écoule environ quarante ans. On imagine souvent des récits qui se déforment de bouche en bouche. Kenneth Bailey, qui a enseigné environ quarante ans au Proche-Orient, décrit autre chose. Dans des villages, on raconte librement, mais devant tous. La communauté laisse varier les détails et protège le cœur de l’histoire. Il n’y a ni école ni maître officiel, et pourtant il y a un contrôle. Cela ressemble aux trois premiers Évangiles : mêmes scènes, même pointe, mots et détails différents. Les récits sur Jésus ont donc pu garder leur noyau.",
-  "defenseur": "Kenneth Bailey, « Informal Controlled Oral Tradition and the Synoptic Gospels », 1991 ; repris par N. T. Wright (1996) et James Dunn",
-  "cible": "L’idée que quarante ans de transmission orale suffisent à rendre méconnaissables les récits sur Jésus. L’argument défend un noyau possible, pas l’exactitude de chaque récit ni les miracles",
-  "natures": [
-   "histoire",
-   "sciences_humaines"
-  ],
-  "reponse": "L’exemple le plus discuté de Bailey se retourne contre lui. Il racontait comment le missionnaire John Hogg, pris par des voleurs, les convertit en une nuit. Theodore Weeden a relu en 2009 le livre de la fille de Hogg. D’après ce qu’elle tenait de son père et du compagnon de celui-ci, la nuit fut bien plus banale : deux hommes perdus, quelques inconnus que Hogg prit pour des gardiens de melons, des histoires échangées. Eric Eve en conclut que la transmission en a fait un récit héroïque, et que, sans l’autre version, on ne pourrait pas retrouver les faits. La communauté a donc gardé une histoire stable, mais pas l’histoire vraie. De plus, des villages du XXe siècle ne prouvent rien de direct sur la Galilée et Jérusalem au Ier siècle.",
-  "replique": "Craig Keener admet que Weeden a raison sur plusieurs exemples. Mais il compare les deux versions orales, celle que la fille de Hogg publia en 1914 et celle que Bailey entendit des dizaines d’années plus tard : autant qu’on puisse en juger par ce que rapporte Bailey lui-même, elles restent très proches. Le changement s’est donc fait au tout début, peut-être chez un témoin même ; le compagnon de Hogg, lui, avait bien cru à des bandits. Pour Keener, le noyau tient en général tant que des témoins vivent. Eve, pourtant critique, juge que des modèles de ce genre s’accordent assez bien avec les textes. Il reste ceci : la transmission orale peut être stable sur quarante ans, et « bouche à oreille » ne veut pas dire « méconnaissable ». Mais stable n’est pas exact, et chaque récit doit être examiné à part.",
-  "changerait": "Des études de terrain nombreuses, comparant récits oraux et documents d’époque après quarante ans : un noyau souvent perdu ferait tomber la thèse, un noyau presque toujours exact la renforcerait.",
-  "verdict_auteur": "ouvert",
-  "sources": [
-   "S-5907",
-   "S-5908"
-  ],
-  "lot": "A32",
-  "sens": "pour"
- },
- {
-  "id": "P-171",
-  "titre": "La Torah a nommé les seuls animaux qui n’ont qu’un des deux signes : qui pouvait le savoir ?",
-  "argument": "Pour être permis, un animal terrestre doit ruminer et avoir le sabot fendu. La Torah nomme quatre animaux qui n’ont qu’un seul de ces signes : le chameau, le lièvre, le daman et le porc. Le Talmud affirme, pour le chameau puis pour le porc, que le Maître du monde sait qu’il n’y en a pas d’autres, et l’argument étend cette audace à toute la liste. Un homme du désert ne connaissait ni l’Amérique ni l’Australie. Il aurait pris un risque énorme, car un seul nouvel animal suffisait à le démentir. Si la liste tient encore après la découverte de toute la Terre, son auteur est celui qui a créé les animaux.",
-  "defenseur": "Argument courant dans l’apologétique juive, connu sous cette forme depuis le XVIIIe siècle selon le rabbin Natan Slifkin, qui le critique ; il s’appuie sur le Talmud, Houllin 59a",
-  "cible": "L’affirmation que la liste des quatre animaux est complète pour toute la Terre et prouve l’origine divine de la Torah ; pas la valeur religieuse des règles alimentaires",
-  "natures": [
-   "science",
-   "theologie"
-  ],
-  "reponse": "La liste n’est pas complète. Le lama rumine et n’a pas de vrai sabot fendu ; le pécari d’Amérique a un seul signe, comme le porc. On répond que le lama est « une sorte de chameau », mais il faut alors élargir le mot « espèce » après coup. Un second problème s’ajoute. Le lièvre ne rumine pas : il mange une partie de ses crottes. Pour le garder dans la liste, il faut prendre « ruminer » en un sens large. Mais alors d’autres animaux y entrent, comme le kangourou ou le cabiai. Natan Slifkin, rabbin orthodoxe, ajoute que le pari n’est pas dans le texte : la Torah ne dit nulle part que ces quatre animaux sont les seuls au monde.",
-  "replique": "Le croyant peut suivre une lecture que Slifkin juge possible : la liste, et le Talmud avec elle, parlent des animaux de la région d’Israël, là où la loi devait s’appliquer. Le lama et le kangourou ne la démentent plus. Cette réponse protège bien le texte contre l’accusation d’erreur sur ce point. Mais elle abandonne la preuve : connaître les animaux de son pays ne demande pas une révélation. On ne peut pas avoir les deux à la fois, une liste mondiale qui étonne et une liste locale qui résiste. La preuve par les quatre animaux est donc réfutée. Il reste une loi cohérente, donnée avec des exemples utiles à ceux qui la recevaient, et cela n’interdit pas d’y croire pour d’autres raisons.",
-  "changerait": "Une définition de « ruminer » et de « sabot fendu », fixée d’avance, sous laquelle les quatre animaux nommés seraient les seuls au monde à n’avoir qu’un signe.",
-  "verdict_auteur": "refute",
-  "sources": [
-   "S-5909",
-   "S-5910",
-   "S-5911"
-  ],
-  "lot": "A32",
-  "sens": "pour"
- },
- {
-  "id": "P-172",
-  "titre": "Le savoir a des degrés, il a donc un sommet : celui qui sait tout (Yoga-sutra 1, 25)",
-  "argument": "L’un sait peu, l’autre davantage, un autre encore plus. Ce qui a du plus et du moins va vers une limite que rien ne dépasse : la taille, par exemple, va de l’atome jusqu’à l’immensité. Il en est de même du savoir. Et ici la limite n’est pas vague. On mesure un savoir à ce qu’il connaît ; son sommet est donc de tout connaître. Là où ce sommet est atteint se trouve l’être qui sait tout, un esprit distinct des autres, que le yoga appelle le Seigneur. Le petit savoir de chacun est comme la graine de ce savoir complet.",
-  "defenseur": "Yoga-sutra 1, 25, attribué à Patanjali ; commentaire de Vyasa et glose de Vachaspati Mishra",
-  "cible": "L’existence d’un être qui sait tout. Le commentaire précise que le raisonnement ne donne qu’une idée générale : le nom et les qualités de cet être viennent du Veda",
-  "natures": [
-   "philosophie",
-   "theologie"
-  ],
-  "reponse": "Un sommet pensable n’est pas un sommet atteint. On peut définir le tour complet d’une course sans que personne l’ait couru. L’argument montre ce que serait un savoir total, pas que quelqu’un le possède. La règle générale est fausse aussi : les nombres ont du plus et du moins, sans dernier nombre. Mandana, philosophe indien actif vers 660-720, attaque même le sommet : si les choses à connaître sont infinies, leur total ne se laisse pas délimiter, et l’on ne peut pas dire que tout est connu. Enfin, l’argument ne mène pas à un Dieu unique. Des penseurs jaïns l’ont repris pour défendre le savoir total d’une âme humaine devenue parfaite.",
-  "replique": "Le défenseur répond que le savoir n’est pas comme les nombres : il a une borne naturelle, « tout ce qui est ». À Mandana, on répliquait déjà que l’on peut connaître chaque chose telle qu’elle est sans en compter le total. Mandana répondait que l’on ne saisit pas « tout » sans en délimiter la quantité, et la dispute n’est pas close. Mais l’absurdité de l’idée n’est pas établie. Sur le Dieu unique, le commentaire est honnête : il dit lui-même que l’inférence s’arrête à une idée générale et renvoie au Veda. Mais le pas décisif manque toujours. Entre « ce sommet a un sens » et « quelqu’un s’y trouve », aucune raison n’est donnée, sauf la comparaison avec la taille. L’argument éclaire ce que veut dire « tout savoir » ; il ne montre pas que cet être existe.",
-  "changerait": "Une raison indépendante de penser que tout degré possible de savoir doit être réalisé par quelqu’un rendrait l’argument fort.",
+  "reponse": "Les philosophes distinguent deux sortes de gratitude. La première s’adresse à quelqu’un : je te remercie de ton aide. La seconde dit seulement qu’on est heureux qu’une chose soit : je suis reconnaissant qu’il ait fait beau. Elle ne demande aucun donateur. Le philosophe Michael Lacewing étudie à quelles conditions on peut éprouver ce sentiment pour sa propre existence sans croire en Dieu. De plus, un sentiment ne prouve pas son objet : on peut avoir peur dans le noir sans qu’il y ait personne. Enfin, si une vie heureuse appelait un merci à quelqu’un, une vie détruite par la douleur appellerait un reproche à la même personne.",
+  "replique": "La distinction est juste, mais est-ce bien la même chose ? « Je suis content qu’il fasse beau » n’a pas la force d’un merci. Celui qui se sent comblé sans l’avoir mérité vit plutôt cela comme un cadeau. Lacewing lui-même termine en demandant si la foi n’offre pas un cadre plus riche pour comprendre ce sentiment. L’argument garde donc une valeur : la foi donne un sens complet à une expérience fréquente. Mais il ne va pas plus loin. Qu’un cadre rende un sentiment plus complet ne montre pas que ce cadre est vrai. Et la remarque sur le reproche est sérieuse : on ne peut pas compter les beaux jours comme des signes, et laisser les autres de côté.",
+  "changerait": "Une raison de penser que cette gratitude perd tout sens sans destinataire, ou qu’elle atteint d’ordinaire un objet réel, renforcerait l’argument.",
   "verdict_auteur": "affaibli",
   "sources": [
-   "S-5912",
-   "S-5913",
-   "S-5914"
-  ],
-  "lot": "A32",
-  "sens": "pour"
- },
- {
-  "id": "P-173",
-  "titre": "Chaque chose ne sait faire que son travail : un autre les a accordées (Mardan-Farrukh, zoroastrien)",
-  "argument": "Le feu, l’eau, l’air et la terre ont chacun leur action, et aucun ne commande aux autres. Dans le corps, le foie, le cœur et les poumons ont chacun leur tâche ; si l’un s’arrête, un autre ne peut pas le remplacer. L’œil réunit le blanc, l’iris et la pupille, protégés par la paupière contre la poussière. Aucune de ces parties ne peut faire le travail d’une autre ni se donner sa tâche. L’accord ne vient donc pas d’elles. Dire que tout cela sort d’un temps sans limite n’explique rien : un texte ne s’écrit pas sans écrivain, pas plus qu’une maison ne se bâtit sans maçon.",
-  "defenseur": "Mardan-Farrukh, Shkand-gumanig Vizar, IXe siècle, contre des négateurs de Dieu qu’il appelle dahari",
-  "cible": "L’idée que le temps seul, sans aucune intention, suffit à expliquer l’accord des éléments et des organes. L’argument vise un organisateur, pas une création à partir de rien",
-  "natures": [
-   "philosophie",
-   "science"
-  ],
-  "reponse": "Il y a une troisième voie entre l’écrivain et le hasard : le tri. Hume l’avait entrevue. Un animal dont les parties ne s’accordent pas périt ; on ne voit donc que ceux où elles s’accordent. L’évolution a donné à cette idée un mécanisme : de petites variations héritées, gardées quand elles servent, forment peu à peu des organes adaptés les uns aux autres. Aucune partie n’a besoin de connaître l’ensemble. Le temps n’agit pas seul, mais avec la reproduction et la sélection. Quant à l’eau et au feu, leurs effets suivent des lois communes ; ils ne sont pas des ouvriers séparés à mettre d’accord. Enfin, un texte ne se reproduit pas : la comparaison laisse de côté ce qui distingue le vivant.",
-  "replique": "Le défenseur peut accorder l’évolution des organes, et l’exemple de l’œil perd alors sa force de preuve. Il garde un argument plus général. Le tri suppose déjà des êtres qui se reproduisent, et des matières dont les actions s’accordent assez pour les faire vivre. Ces lois communes sont justement l’accord qu’il voulait expliquer, et Mardan-Farrukh parlait aussi des éléments, pas seulement du corps. Il a donc raison sur un point : le temps seul n’explique rien, il faut un ordre de départ. Mais passer de cet ordre à quelqu’un qui l’a voulu n’est plus aussi sûr que passer d’un texte à un écrivain. On rejoint le débat sur l’origine des lois, qui reste ouvert, et la forme première de l’argument est nettement affaiblie.",
-  "changerait": "Un organe dont on montrerait qu’aucune suite d’étapes utiles ne peut le produire rendrait sa force à l’argument. Une explication des lois elles-mêmes, sans ordre de départ, l’affaiblirait encore.",
-  "verdict_auteur": "affaibli",
-  "sources": [
-   "S-5915",
-   "S-5916"
-  ],
-  "lot": "A32",
-  "sens": "pour"
- },
- {
-  "id": "P-174",
-  "titre": "Aux portes de la mort, on raconte partout la même chose : c’est donc un lieu réel",
-  "argument": "Des gens passés près de la mort disent avoir quitté leur corps, rencontré des êtres et vu un autre monde. On trouve de tels récits en Europe, en Inde, en Chine ou en Afrique, chez des croyants et des incroyants, et bien avant que le sujet devienne célèbre en 1975. Des voyageurs qui ne se connaissent pas et décrivent le même pays ont sans doute vu ce pays. Si ces récits venaient seulement de l’éducation, ils devraient changer du tout au tout d’une culture à l’autre. Leur ressemblance indique donc une réalité après la mort.",
-  "defenseur": "Argument courant, que la psychologue Susan Blackmore présente, pour le critiquer, sous le nom d’« argument de la ressemblance » ; le psychiatre Bruce Greyson défend, plus prudemment, un même noyau sous des récits différents",
-  "cible": "La conclusion « après la mort, il y a un autre monde », quand elle repose sur la ressemblance des récits ; pas les cas où un mourant aurait vu une scène vérifiable",
-  "natures": [
-   "sciences_humaines",
-   "science"
-  ],
-  "reponse": "Les récits se ressemblent moins qu’on ne le dit. Keith Augustine a comparé 11 études sur 7 cultures non occidentales : le tunnel, la lumière et le film de la vie manquent dans la plupart de ces études, même si la plus grosse, au Japon, les contient. En Inde, on rencontre des employés du dieu de la mort, qui renvoient le mourant parce qu’ils se sont trompés de personne. Le sociologue Allan Kellehear ne trouve que deux traits vraiment communs : des êtres et un autre monde. Greyson lui-même note que le tunnel et la revue de vie sont rares dans plusieurs peuples. Et une ressemblance ne prouverait pas un lieu : tous les humains ont le même cerveau, qui peut réagir de la même façon quand il est en danger.",
-  "replique": "Greyson répond que l’expérience est difficile à dire, et que chacun la raconte avec les images de sa culture. On peut imaginer que l’employé indien et l’ange chrétien traduisent une même rencontre. Il ajoute que des récits contredisent ce que la personne attendait. Et une comparaison de 24 récits d’avant 1975 avec 24 d’après n’a trouvé de différence que pour un trait sur quinze, le tunnel : la mode n’explique donc pas tout. Ces points montrent une expérience humaine répandue, qui n’est pas une simple copie. Mais si toute différence est mise au compte de la culture, plus aucun récit ne peut démentir l’idée d’un noyau commun. Et ce noyau s’explique aussi bien par un cerveau commun que par un monde commun : la ressemblance seule ne tranche pas.",
-  "changerait": "Des détails précis, inattendus et identiques, recueillis dans des cultures sans contact et fixés avant toute comparaison, donneraient du poids à l’argument.",
-  "verdict_auteur": "affaibli",
-  "sources": [
-   "S-5917",
-   "S-5918",
-   "S-5919",
-   "S-5924"
-  ],
-  "lot": "A32",
-  "sens": "pour"
- },
- {
-  "id": "P-175",
-  "titre": "Les ordinateurs de la NASA ont retrouvé le jour manquant de Josué",
-  "argument": "Josué 10 raconte que le soleil s’arrêta presque un jour entier. Selon un récit très partagé, des savants de la NASA calculaient la position des astres dans le passé et l’avenir. L’ordinateur s’arrêta : il manquait un jour. Un membre de l’équipe pensa à la Bible. On trouva 23 heures et 20 minutes au temps de Josué, puis 40 minutes au temps du roi Ézéchias, quand l’ombre recula de dix degrés. Le compte était juste. La science, sans le chercher, aurait donc confirmé deux miracles et la précision du texte.",
-  "defenseur": "Harold Hill, chef d’entreprise américain, dans ses conférences puis dans How to Live Like a King’s Kid, 1974 ; repris ensuite dans des journaux, des bulletins d’église et sur Internet",
-  "cible": "L’affirmation qu’un calcul de la NASA a trouvé un jour manquant ; pas le miracle de Josué lui-même, ni l’interprétation du passage",
-  "natures": [
-   "histoire",
-   "science"
-  ],
-  "reponse": "Le centre Goddard de la NASA a répondu qu’il ne connaissait aucun usage de ses ordinateurs de ce genre. Hill a reconnu ne pas pouvoir fournir de document. Et le calcul est impossible. Un ordinateur dit où les astres devraient avoir été ; pour voir un jour manquer, il faudrait aussi savoir, par une autre source, où ils étaient avant Josué. Le récit est d’ailleurs plus vieux que la NASA : les mêmes 23 heures 20 et 40 minutes figurent dans un livre de Harry Rimmer, en 1936, qui renvoie à Charles Totten, en 1890. Totten partait d’une date supposée de la création, en septembre 4000 avant J.-C. Son jour manquant dépend de ce point de départ.",
-  "replique": "Rien ne sauve la preuve. Hill a répondu que l’absence de document n’enlevait rien à la vérité de son histoire ; mais sans document et sans calcul possible, il ne reste qu’un récit. Des croyants l’ont dit eux-mêmes : Answers in Genesis, un site créationniste, le classe parmi les arguments à éviter, et un auteur chrétien, après enquête, le tient pour un canular. Ce qui reste debout est ailleurs. L’échec de cette légende ne réfute pas Josué 10 : un croyant peut y voir un miracle, une image poétique ou une éclipse, et en discuter avec d’autres raisons. Il ne peut seulement plus dire que la NASA l’a confirmé.",
-  "changerait": "Un document de la NASA daté des années 1960, avec le calcul et une position des astres connue avant Josué par une source indépendante.",
-  "verdict_auteur": "refute",
-  "sources": [
-   "S-5920",
-   "S-5921",
-   "S-5922"
+   "S-5925",
+   "S-5926",
+   "S-5927"
   ],
   "lot": "A32",
   "sens": "pour"
@@ -9806,182 +9210,27 @@
   "sens": "pour"
  },
  {
-  "id": "P-192",
-  "titre": "Des roues de chars égyptiens reposent au fond de la mer Rouge",
-  "argument": "L’Exode raconte que la mer a recouvert les chars de Pharaon. En 1978, Ron Wyatt plonge près de Nuweiba, dans le golfe d’Aqaba. Il annonce des roues de chars couvertes de corail, d’autres plaquées d’or, ainsi que des os d’hommes et de chevaux. Il dit avoir montré un moyeu à huit rayons à un responsable des antiquités du Caire, qui l’aurait daté de la 18e dynastie. Des roues de char n’ont rien à faire au fond d’un bras de mer. Si elles sont là, une armée égyptienne y a péri, et le récit de la traversée est confirmé par des objets.",
-  "defenseur": "Ron Wyatt, à partir de 1978, puis Mary Nell Wyatt ; repris par exemple dans le Philippine Star en 2008",
-  "cible": "L’idée que des objets trouvés près de Nuweiba prouvent la traversée de la mer par Israël ; pas la question de savoir si un exode a eu lieu",
+  "id": "P-200",
+  "titre": "Paul persécutait les chrétiens, puis il a cru : c’est que Jésus lui est vraiment apparu",
+  "argument": "Paul n’était pas un disciple déçu qui espérait revoir son maître. Il persécutait les chrétiens, et il le dit lui-même. Puis il affirme que Jésus ressuscité lui est apparu, et sa vie se retourne. Qu’y gagne-t-il ? Il parle de fouet, de coups de verges, d’une lapidation, de naufrages. George Lyttelton en a tiré un livre en 1747. Paul n’a pas menti, car il n’avait rien à y gagner. Il ne s’est pas laissé emporter par ses désirs, car il était hostile. D’autres ne l’ont pas trompé. Reste une seule explication : ce qu’il raconte est arrivé, et la foi chrétienne est vraie.",
+  "defenseur": "George Lyttelton, Observations on the Conversion and Apostleship of St. Paul, 1747",
+  "cible": "Les explications de la conversion de Paul sans résurrection de Jésus",
   "natures": [
-   "archeologie",
-   "histoire"
-  ],
-  "reponse": "Aucune de ces pièces n’a été étudiée et publiée par des spécialistes indépendants. Le moyeu, la datation orale et l’analyse des os reposent sur la parole de Wyatt et de ses proches. Ce qui reste, ce sont surtout des photographies. Chris Sinkinson, auteur évangélique, y voit des débris de navire couverts de corail et parle de canular. Michael Heiser, spécialiste croyant de la Bible, pose les questions qui manquent : est-ce une roue ? Est-elle égyptienne ? Qu’est-ce qui la relie à l’Exode ? Une armée entière aurait dû laisser bien plus de restes. Un objet sans relevé publié et sans examen ne peut pas dater un événement.",
-  "replique": "Un défenseur peut dire que l’absence d’examen n’est pas une preuve de fraude, que fouiller sous l’eau est difficile et que le bois disparaît. C’est exact, et cela laisse la place à une vraie fouille. Mais la charge revient à celui qui annonce la découverte : sans objet contrôlé, il n’y a pas encore de preuve à discuter. Les critiques cités sont eux-mêmes chrétiens, on ne peut donc pas leur prêter un refus de principe. L’affirmation « on a retrouvé les chars » tombe. Ce qui reste debout est plus modeste : ces photographies ne prouvent rien contre le récit de l’Exode, qui doit être jugé sur d’autres indices.",
-  "changerait": "Une fouille déclarée, avec des roues remontées, conservées, datées par un laboratoire et étudiées par des spécialistes sans lien avec Wyatt.",
-  "verdict_auteur": "refute",
-  "sources": [
-   "S-6101",
-   "S-6102",
-   "S-6103",
-   "S-6104"
-  ],
-  "lot": "A36",
-  "sens": "pour"
- },
- {
-  "id": "P-193",
-  "titre": "Au Texas, des pas d’homme croisent ceux des dinosaures",
-  "argument": "Dans le lit de la rivière Paluxy, au Texas, on voit de longues empreintes dans le même calcaire que des pas de dinosaures. Elles forment des pistes régulières, pied droit puis pied gauche. Certaines ont été dégagées sous des couches intactes : personne n’a donc pu les sculpter. Un film de 1973, puis un livre de John Morris en 1980, y ont reconnu des pas humains. Or la science place des dizaines de millions d’années entre les derniers grands dinosaures et l’homme. Si les deux ont marché dans la même boue, cette chronologie est fausse, et une création récente redevient possible.",
-  "defenseur": "Stanley Taylor, film « Footprints in Stone », 1973 ; John Morris, 1980, avant son recul de 1986 ; Carl Baugh ensuite",
-  "cible": "Les pistes de Paluxy présentées comme preuve que des hommes ont vécu avec les dinosaures ; pas l’idée de création en général",
-  "natures": [
-   "science"
-  ],
-  "reponse": "Ce sont de vraies empreintes, mais de dinosaures. Glen Kuban a montré que certains marchaient en appuyant aussi la plante du pied. La trace devient longue, et les trois doigts, moins marqués ou comblés, se voient mal. Sur le site Taylor, une coloration dessine ces doigts à l’avant des prétendus pas humains. John Morris est allé voir. En janvier 1986, il écrit qu’aucune des quatre pistes du site ne peut plus être tenue pour sûrement humaine, et qu’il ne convient plus d’employer Paluxy contre l’évolution. Il avait pourtant défendu ces pas humains dans un livre. Une équipe de l’université adventiste de Loma Linda avait déjà conclu qu’il s’agissait probablement de traces de dinosaures usées.",
-  "replique": "Carl Baugh et Don Patton ont proposé une issue : un homme aurait marché dans les pas du dinosaure. En 1988, Morris écrit qu’elle peut paraître étrange et que son institut ne la défend pas, tout en y voyant quelques indices. Kuban répond que ces formes sont seulement le creux laissé par la plante du pied, et qu’aucune ne montre un pied humain complet. Morris trouvait aussi la coloration mystérieuse. Mais une question ouverte sur une teinte ne transforme pas une trace à trois doigts en pied d’homme. La preuve annoncée est donc perdue. Il faut porter au crédit de plusieurs créationnistes d’avoir examiné la roche et reculé. Leur croyance en une création ne dépend pas de ce site, mais ce site ne l’appuie plus.",
-  "changerait": "Une piste humaine nette, avec talon, voûte et cinq orteils sur plusieurs pas, trouvée sous une couche intacte du même âge et examinée par des équipes indépendantes.",
-  "verdict_auteur": "refute",
-  "sources": [
-   "S-6105",
-   "S-6106",
-   "S-6107"
-  ],
-  "lot": "A36",
-  "sens": "pour"
- },
- {
-  "id": "P-194",
-  "titre": "Une lampe en allume une autre : on peut renaître sans qu’une âme voyage",
-  "argument": "On objecte aux bouddhistes : si rien ne passe d’une vie à l’autre, personne ne renaît. Le moine Nagasena répond au roi Milinda par une image. J’allume une lampe à une autre lampe. La première flamme est-elle passée dans la seconde ? Non. Pourtant, la seconde ne brûlerait pas sans elle. De même, un élève apprend un vers de son maître, et le vers ne quitte pas le maître. Un lien de cause suffit donc à faire une suite, sans objet qui se déplace. La renaissance serait un lien de ce genre : la vie nouvelle dépend de l’ancienne, sans être portée par un soi permanent. Nier l’âme et admettre la renaissance n’est pas se contredire.",
-  "defenseur": "Nagasena dans les Questions de Milinda, texte bouddhique ancien ; Vasubandhu défend aussi une personne faite d’une suite de causes",
-  "cible": "L’objection selon laquelle « pas de soi » et « renaissance » se contredisent ; l’argument ne prouve pas que la renaissance a lieu",
-  "natures": [
-   "philosophie",
-   "theologie"
-  ],
-  "reponse": "L’image explique une suite, pas une même personne. La seconde flamme n’est pas la première. Si je ne suis pour la vie suivante que l’allumette, pourquoi serait-ce à elle de payer mes fautes, et pourquoi devrais-je m’en soucier comme de moi ? Shankara vise ce point pour le souvenir : sans un principe continu, présent au passé comme au présent, on n’explique ni mémoire ni reconnaissance. Il y a aussi une différence de fait. On voit la première lampe toucher la seconde. Entre un mourant et un nouveau-né, on ne montre aucun contact, ni aucun moyen de transmettre un caractère ou une dette. L’image suppose le lien qu’il faudrait établir.",
-  "replique": "Le bouddhiste accorde que la seconde flamme n’est pas identique à la première : c’est sa thèse. Nagasena a prévu la question des fautes. Un voleur de mangues dirait en vain que les fruits volés ne sont pas ceux que l’on avait plantés : ils en viennent, il est coupable. La responsabilité suivrait donc la chaîne des causes, sans noyau identique, comme de l’enfant à l’adulte. Shankara, qui parle du souvenir et non de la faute, répondrait qu’il faut un principe qui dure : le désaccord porte sur ce point et reste entier. Sur les faits, la critique a raison. L’image montre qu’une renaissance sans âme est pensable, non qu’elle arrive. L’accusation de contradiction pure perd sa force ; la preuve de la renaissance reste à faire.",
-  "changerait": "Une démonstration que la responsabilité exige un sujet strictement identique ruinerait l’argument. Un lien constaté entre une mort et une naissance le ferait passer du possible au réel.",
-  "verdict_auteur": "ouvert",
-  "sources": [
-   "S-6108",
-   "S-6125",
-   "S-6109",
-   "S-6110"
-  ],
-  "lot": "A36",
-  "sens": "pour"
- },
- {
-  "id": "P-195",
-  "titre": "Des mains humaines ont ajouté à la Bible, comme le Coran l’en accuse",
-  "argument": "Le Coran condamne ceux qui composent un livre de leurs mains, puis le disent venu de Dieu (2, 79). Il se présente comme ce qui confirme les Écritures précédentes et prévaut sur elles (5, 48). Or des savants chrétiens reconnaissent eux-mêmes des ajouts. La phrase sur les trois témoins du ciel, en 1 Jean 5, 7, longtemps imprimée dans les Bibles, manque dans les anciens manuscrits grecs. Les traductions modernes l’ont retirée du texte. Pour Ahmed Deedat, la critique a ainsi rapproché la Bible du Coran. L’accusation n’est donc pas gratuite : un ajout humain a bien été lu comme parole de Dieu.",
-  "defenseur": "Ahmed Deedat, « Is the Bible God’s Word? », 1980 ; l’accusation d’altération du texte avait été développée par Ibn Hazm au XIe siècle",
-  "cible": "L’idée que le texte biblique aurait été transmis sans aucun ajout ; puis, dans un second pas, l’accusation d’altération portée par le Coran",
-  "natures": [
-   "critique_textuelle",
-   "theologie",
-   "histoire"
-  ],
-  "reponse": "Un ajout prouvé n’est pas l’altération qu’il faudrait. On repère cette phrase parce que des manuscrits plus anciens ne l’ont pas : le même examen qui montre l’ajout permet de le retirer. Et le texte ainsi corrigé raconte toujours la mort de Jésus sur la croix, que l’islam conteste. Le contexte compte aussi. Le passage 2, 75-79 parle d’un groupe de Juifs. Muqatil, commentateur du VIIIe siècle, y voit des chefs de Médine qui auraient changé la description de Mahomet dans la Torah, non une lettre de Jean. Enfin, 5, 47 demande aux gens de l’Évangile de juger d’après ce que Dieu y a fait descendre. Cela s’accorde mal avec un Évangile déjà perdu.",
-  "replique": "Le musulman peut répondre que 5, 48 donne au Coran le dernier mot : l’Évangile garde du vrai, et le Coran sert à trier. Le verset 5, 47 n’exige donc pas que tout le livre soit intact. Il peut ajouter que 1 Jean 5, 7 n’est qu’un exemple, et que les manuscrits ne remontent pas jusqu’aux originaux. Ces réponses évitent la contradiction, mais elles n’apportent pas la preuve cherchée. Il faudrait montrer qu’un texte plus ancien disait ce que dit le Coran, et ce cas ne le montre pas. Reste un point solide : des copistes ont ajouté des mots à la Bible, et des fidèles les ont lus comme sacrés. Une copie parfaite n’est pas défendable.",
-  "changerait": "Un manuscrit ancien de la Torah ou d’un Évangile portant, sur un point disputé, la version du Coran à la place du texte connu.",
-  "verdict_auteur": "affaibli",
-  "sources": [
-   "S-6111",
-   "S-6112",
-   "S-6113",
-   "S-6114",
-   "S-6126",
-   "S-6127"
-  ],
-  "lot": "A36",
-  "sens": "pour"
- },
- {
-  "id": "P-196",
-  "titre": "Une seule réalité divine se tient derrière les grandes religions (John Hick)",
-  "argument": "Les grandes religions se contredisent, mais elles font une chose semblable : elles tournent des gens centrés sur eux-mêmes vers une réalité plus grande. Aucune ne semble y réussir nettement mieux que les autres. Pour John Hick, l’explication la plus simple n’est pas qu’une seule voit juste. Une même Réalité ultime est perçue à travers des cultures différentes, comme une chose vue par des yeux différents. Les images de Dieu varient, la source est une. Les désaccords ne prouvent donc pas que toute expérience religieuse est une illusion. Le sikhisme avait dit autrement l’unité divine : un seul être, sans peur et sans haine.",
-  "defenseur": "John Hick, « An Interpretation of Religion », 1989. Guru Nanak, fondateur du sikhisme, affirme un Dieu unique, mais créateur : ce n’est pas la même thèse",
-  "cible": "Le passage de « les religions se contredisent » à « elles n’ont aucun objet réel » ; l’argument ne défend aucune religion précise",
-  "natures": [
-   "philosophie",
-   "theologie"
-  ],
-  "reponse": "Hick dit qu’on ne peut dire du Réel en lui-même ni qu’il est un ou plusieurs, ni qu’il est personne ou chose, ni qu’il est bon ou mauvais. Alvin Plantinga et William Rowe répondent que, de deux propriétés contradictoires, l’une doit bien s’appliquer. Et si l’on ne peut rien en dire, comment savoir qu’il est la source de la bonté des saints plutôt que de la cruauté ? George Mavrodes se demande même si l’on n’obtient pas plusieurs dieux réels. De plus, l’accord a un prix. Le chrétien, le musulman et le bouddhiste apprennent tous que leur doctrine centrale n’est pas vraie au sens où ils l’entendent. Enfin, un effet moral semblable peut venir d’un simple changement intérieur, sans réalité extérieure.",
-  "replique": "Hick peut préciser : ne pas décrire le Réel n’empêche pas de dire qu’il est ce que visent ces expériences, comme on parle d’une cause encore inconnue. Il ne nie pas les contradictions, il les place dans nos images. Quant au prix demandé aux croyants, une thèse n’est pas fausse parce qu’elle déplaît. Mais deux critiques gardent leur force. Plus le Réel est vide de contenu, moins il explique pourquoi l’amour serait la bonne réponse. Et l’effet moral partagé ne choisit pas entre une source divine et un changement humain. Il reste donc une possibilité cohérente dans sa forme modeste : le désaccord des religions ne suffit pas, seul, à montrer qu’elles n’ont aucun objet.",
-  "changerait": "Un effet commun aux grandes religions, bien mesuré, que ni la culture ni la psychologie n’expliqueraient ; ou, à l’inverse, la preuve qu’une seule religion transforme ceux qui la suivent.",
-  "verdict_auteur": "affaibli",
-  "sources": [
-   "S-6115",
-   "S-6116",
-   "S-6117"
-  ],
-  "lot": "A36",
-  "sens": "pour"
- },
- {
-  "id": "P-197",
-  "titre": "Un témoin fiable là où l’on peut vérifier mérite d’être cru au-delà (Nyaya)",
-  "argument": "Presque tout ce que nous savons, nous le tenons d’autrui. Pour l’école hindoue du Nyaya, la parole d’une personne fiable est une vraie source de connaissance, au même titre que la vue ou le raisonnement. Elle est fiable si elle connaît directement la chose, veut le bien des autres et désire dire ce qu’elle sait. Comment le vérifier pour l’invisible ? Par ce qui se contrôle. La médecine guérit, et ses auteurs seraient les sages qui ont transmis le Veda. Ils ont dit vrai là où l’on peut regarder ; on a donc une raison de les croire là où l’on ne peut pas. Le Veda est fiable parce que ses auteurs le sont.",
-  "defenseur": "Nyaya-sutras attribués à Gotama (fin du livre 2, chapitre 1), puis Vatsyayana et Uddyotakara",
-  "cible": "La règle selon laquelle une parole religieuse ne peut jamais rien faire connaître ; puis, dans un second pas, l’autorité du Veda",
-  "natures": [
-   "philosophie",
-   "theologie"
-  ],
-  "reponse": "Un bon médecin n’est pas pour autant un bon guide sur l’au-delà. La compétence se prouve domaine par domaine. Un remède se découvre par l’essai, sans aucune vision de l’invisible ; son succès ne montre donc pas un don spécial. Le lien historique manque aussi. Jayanta, grand maître de la même école, rejette cette preuve : pour lui, les traités de médecine viennent de Caraka et d’autres hommes, alors que le Veda vient de Dieu. Il s’appuie plutôt sur l’accord des personnes exemplaires. Enfin, toute religion peut montrer un sage qui a eu raison sur un point vérifiable. La méthode donnerait alors autorité à des textes qui se contredisent.",
-  "replique": "Le partisan du Nyaya peut répondre que l’on ne vérifie jamais tout ce que dit un témoin. Une parole souvent exacte, honnête et désintéressée gagne un crédit raisonnable, et refuser ce crédit ruinerait presque tout notre savoir. C’est juste. Mais ce crédit reste limité aux sujets où le témoin avait un accès, et c’est cet accès à l’invisible qu’il faut montrer. L’appel de Jayanta à l’accord des sages ne le montre pas non plus, car les sages d’autres traditions s’accordent sur autre chose. La preuve du Veda par la médecine ne tient donc pas. La première idée, elle, reste solide : croire quelqu’un sur parole peut être un savoir, et ce n’est pas une faute en soi.",
-  "changerait": "Des textes religieux contenant plusieurs informations précises, vérifiées plus tard, que leurs auteurs ne pouvaient obtenir ni par l’essai, ni par l’observation, ni par emprunt.",
-  "verdict_auteur": "affaibli",
-  "sources": [
-   "S-6118",
-   "S-6119",
-   "S-6120"
-  ],
-  "lot": "A36",
-  "sens": "pour"
- },
- {
-  "id": "P-198",
-  "titre": "On connaît Dieu avant toute preuve, par une disposition de naissance (Ibn Taymiyya)",
-  "argument": "Faut-il un raisonnement savant pour savoir que Dieu existe ? Ibn Taymiyya répond non. Toute preuve part de choses que l’on admet sans preuve, sinon elle ne commencerait jamais. Pour lui, la reconnaissance du Créateur est de ce nombre. Elle vient de la fitra, la disposition saine avec laquelle chacun naît, comme le goût du vrai et de la justice. Le milieu et l’éducation peuvent l’abîmer, ce qui explique les incroyants. Des recherches actuelles notent que de jeunes enfants cherchent volontiers un auteur au monde. Le croyant sans diplôme n’est donc pas irrationnel : il se fie à une connaissance première.",
-  "defenseur": "Ibn Taymiyya, théologien musulman, 1263-1328 ; rapproché des sciences cognitives par Daniel Jou, 2022",
-  "cible": "L’exigence de démontrer Dieu avant d’avoir le droit d’y croire ; pas une preuve destinée à convaincre l’incroyant",
-  "natures": [
-   "philosophie",
-   "theologie",
+   "histoire",
    "sciences_humaines"
   ],
-  "reponse": "Un penchant naturel n’est pas une connaissance. Notre esprit voit aussi des intentions là où il n’y en a pas. Les psychologues Konika Banerjee et Paul Bloom admettent des penchants précoces, mais pensent qu’une vraie croyance en des dieux ou en une création demande l’appui d’une culture. Ce qui vient spontanément n’est d’ailleurs pas le Dieu unique : Daniel Jou reconnaît que le polythéisme a été bien plus répandu que le monothéisme. Dire que le milieu a corrompu ceux qui pensent autrement rend la thèse impossible à prendre en défaut. L’incroyant peut dire la même chose à l’envers : c’est l’éducation qui a caché le doute naturel.",
-  "replique": "Le défenseur répond que toute connaissance commence par une confiance que l’on ne prouve pas : dans la mémoire, dans les sens, dans la raison. Montrer qu’un penchant peut tromper ne montre pas que celui-ci trompe. Et la fitra n’est pas une doctrine complète : selon Ibn Taymiyya, elle incline vers Dieu, et la révélation l’achève. Le polythéisme peut donc être une déviation. Mais cette dernière réponse suppose déjà la vérité de l’islam. De plus, chacun se fie à sa mémoire, tandis que beaucoup de gens réfléchis ne trouvent pas Dieu évident. La thèse protège le croyant du reproche d’irrationalité ; elle ne donne pas à l’autre une raison de croire.",
-  "changerait": "Des enfants élevés sans aucune idée religieuse qui arriveraient d’eux-mêmes à un créateur unique la renforceraient ; s’ils n’y arrivaient jamais, elle serait très affaiblie.",
-  "verdict_auteur": "ouvert",
-  "sources": [
-   "S-6121",
-   "S-6122"
-  ],
-  "lot": "A36",
-  "sens": "pour"
- },
- {
-  "id": "P-199",
-  "titre": "La bonté des saints donne du crédit à la foi qui les porte (William James)",
-  "argument": "On reconnaît un arbre à ses fruits. Certains croyants montrent une bonté qui dépasse la prudence ordinaire : ils aiment leurs ennemis, vivent avec les plus pauvres, font confiance à des gens que tous croyaient perdus. William James y voit une force créatrice : traités comme dignes, des hommes endurcis le deviennent. Il propose de juger la vie religieuse par le bon sens humain. Si elle se recommande comme une forme de vie, les croyances qui l’inspirent en reçoivent un certain crédit. Une foi qui produit régulièrement une telle bonté mérite donc mieux que le mépris réservé à une simple erreur.",
-  "defenseur": "William James, « The Varieties of Religious Experience », 1902, conférences 14 et 15. Il n’en tire pas une preuve que Dieu existe",
-  "cible": "Le mépris de la foi comme erreur stérile ou nuisible ; l’argument donne un crédit, pas une démonstration",
-  "natures": [
-   "philosophie",
-   "sciences_humaines"
-  ],
-  "reponse": "Une croyance peut faire du bien et être fausse : une utilité n’est pas une vérité. Il faut aussi compter tous les fruits. James lui-même décrit des saints étroits, fanatiques ou perdus dans une piété sans utilité pour les autres. Choisir les meilleurs, c’est choisir la réponse. Et la grande bonté n’appartient pas aux croyants. Samuel et Pearl Oliner ont comparé ceux qui sauvèrent des Juifs sous le nazisme à ceux qui ne le firent pas : selon leur livre, ni la religiosité ni l’éducation religieuse ne différaient de façon nette. Un compte rendu du livre note pourtant que les sauveteurs se disaient plus souvent religieux. Enfin, des saints existent dans des religions qui se contredisent. Leurs vies ne peuvent pas rendre toutes ces doctrines vraies.",
-  "replique": "James accorde l’essentiel : il juge « dans l’ensemble », reconnaît les excès et ne prétend pas prouver Dieu. L’étude des Oliner porte sur la religiosité en général, non sur les rares personnes dont la foi a réorganisé toute la vie. Elle n’exclut donc pas que la foi ait été, pour certaines, la source de leur courage. Mais elle interdit de dire que la foi est nécessaire à l’héroïsme moral. Et la distinction entre utile et vrai demeure. Ce qui reste est limité et réel : des vies admirables sont un motif sérieux d’écouter ce que ces personnes disent de la source de leur force, et une raison de ne pas réduire la foi à ses dégâts. Elles ne tranchent pas la question de Dieu.",
-  "changerait": "Une comparaison solide montrant qu’une bonté extrême apparaît presque seulement avec la foi renforcerait l’argument. La même fréquence chez des incroyants, à situation égale, lui ôterait presque tout son poids.",
+  "reponse": "Que Paul ait été sincère, on peut l’accorder. Mais être sincère n’est pas avoir raison. Des adversaires se convertissent aussi ailleurs. Selon la tradition musulmane, Omar partait tuer Mahomet quand il lut un passage du Coran et se convertit ; il devint un chef de l’islam. Un chrétien n’en conclut pas que le Coran vient de Dieu. De plus, dans ses lettres, Paul dit très peu de ce qu’il a vu. Le récit détaillé, avec la lumière et la chute, vient des Actes, écrits par un autre. Des médecins ont proposé une crise d’épilepsie ou un trouble de l’humeur. Rien ne le prouve. Mais une vision forte et sincère reste une explication possible.",
+  "replique": "Le cas d’Omar est différent sur un point : il est touché par un texte, il ne dit pas avoir vu un mort vivant. Et Paul cite aussi Pierre et d’autres témoins, qu’il a pu rencontrer. Les diagnostics à distance sont fragiles : dans la même revue médicale, Brorson et Brewer ont répondu que l’épilepsie explique mal le récit. Paul se jugeait irréprochable au regard de la Loi (Philippiens 3, 6), ce qui ne suffit pas à exclure une vision. Les souffrances de Paul rendent moins plausible un mensonge intéressé. Mais l’argument ne va pas jusqu’à la preuve. Une vision sincère et une rencontre réelle peuvent laisser le même témoignage. Ce qui reste : Paul est un témoin ancien, d’abord hostile, que le simple calcul n’explique pas.",
+  "changerait": "Un récit détaillé de l’apparition par Paul lui-même, ou par un témoin présent, renforcerait l’argument. Un signe de trouble ou de doute avant sa conversion l’affaiblirait.",
   "verdict_auteur": "affaibli",
   "sources": [
-   "S-6123",
-   "S-6124",
-   "S-6128"
+   "S-6129",
+   "S-6130",
+   "S-6131",
+   "S-6132",
+   "S-6133",
+   "S-6134",
+   "S-6135"
   ],
   "lot": "A36",
   "sens": "pour"
