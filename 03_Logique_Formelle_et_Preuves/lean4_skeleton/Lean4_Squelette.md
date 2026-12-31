@@ -226,3 +226,15 @@ Aucune ligne ne contient `sorryAx`. Les trois axiomes cités sont ceux de la log
 
 `[MÉTAPHYSIQUE]` Ces résultats disent quelles prémisses il manque. Ils ne tranchent ni le commencement du monde, ni sa cause.
 
+
+## Le caillou « divin » (`Caillou.lean`)
+
+Écrit le 2026-12-31 pour T-19, parce que le verdict de P-003 dépendait de ce pas. Aucun `axiom`, `sorry` ni `native_decide` ; `#print axioms` ne cite aucun axiome, pas même ceux de la logique classique. Pas encore relu par CODEX.
+
+| Théorème | Ce qu'il montre | Ce qu'il ne montre pas |
+| :--- | :--- | :--- |
+| `caillou_scott`, `caillou_scott_divin` | `[PROUVÉ]` Quel que soit l'objet choisi, on peut appeler « positives » des propriétés de façon que les cinq règles de Gödel et Scott soient respectées, et que l'être « divin » soit cet objet, et lui seul | Que la preuve de Gödel est fausse : elle est valide |
+| `caillou_anderson`, `caillou_anderson_divin` | `[PROUVÉ]` Même résultat pour les règles d'Anderson, avec autant de mondes possibles que l'on veut | Que personne ne peut ajouter une règle qui fixe le sens de « positif » |
+| `caillou_sans_effondrement` | `[PROUVÉ]` Dans ce modèle d'Anderson, un fait peut rester contingent | Qu'un tel monde est le nôtre |
+
+`[MÉTAPHYSIQUE]` Ces règles ne disent donc pas ce qu'est une perfection. La bonté, le savoir et la puissance doivent être ajoutés, puis défendus.
