@@ -28,5 +28,89 @@
   "date": "2026-12-31",
   "texte": "Dans l'argument, « ce dernier fut lapidé » désigne Jacques, frère de Jésus, et non Jacques, fils de Zébédée. C'est du frère de Jésus que parle Josèphe. L'ajout d'une phrase pendant la révision avait rendu le mot ambigu.",
   "signale_par": "juge Codex, erreur de rédaction de la nuit"
+ },
+ {
+  "id": "O-306",
+  "date": "2026-12-31",
+  "texte": "La réponse dit que la faute d'Honorius est de n'avoir pas tranché. C'est incomplet : dans la même lettre, il écrit aussi « nous confessons une seule volonté de notre Seigneur Jésus-Christ », la formule même qui sera condamnée. Selon John Chapman et le pape Jean IV, il voulait seulement exclure deux volontés contraires.",
+  "signale_par": "relecture critique de Codex, contrôlé dans l'article de Chapman"
+ },
+ {
+  "id": "P-195",
+  "date": "2026-12-31",
+  "texte": "« Les traductions modernes l'ont retirée du texte » est trop général. La plupart l'ont retirée, mais quelques-unes la gardent, comme la New King James Version, avec une note.",
+  "signale_par": "relecture critique de Codex, contrôlé dans la traduction"
+ },
+ {
+  "id": "O-299",
+  "date": "2026-12-31",
+  "texte": "L'argument résume Descartes par « exister est une perfection ». Descartes parle aussi d'une existence nécessaire, contenue dans l'idée de Dieu. L'objection de Kant touche la version résumée ici ; la version par l'existence nécessaire demande une autre discussion, comme le dit la réplique.",
+  "signale_par": "relecture critique de Codex, contrôlé dans l'encyclopédie de Stanford"
+ },
+ {
+  "id": "O-279",
+  "date": "2026-12-31",
+  "texte": "La date de Pâques garde un lien d'origine avec la Pâque juive, mais les Églises la calculent à part, avec leurs propres règles. Elle ne suit donc pas le calendrier juif d'aujourd'hui.",
+  "signale_par": "relecture critique de Codex, calendrier connu"
+ },
+ {
+  "id": "P-171",
+  "date": "2026-12-31",
+  "texte": "La réplique dit que la loi devait s'appliquer dans la région d'Israël. Les règles alimentaires juives valent partout. Il faut lire : la liste parle des animaux de la région où vivaient ceux qui recevaient la loi.",
+  "signale_par": "relecture critique de Codex, règle de la Michna, Kiddouchin 1, 9"
+ },
+ {
+  "id": "P-147",
+  "date": "2026-12-31",
+  "texte": "1907 est la date de publication. Duncan MacDougall avait commencé ses pesées en 1901.",
+  "signale_par": "relecture critique de Codex, contrôlé"
+ },
+ {
+  "id": "P-081",
+  "date": "2026-12-31",
+  "texte": "La première estimation européenne date de 1676, et non de 1675 : Ole Rømer mesure alors un retard de la lumière, et d'autres en tirent ensuite une vitesse.",
+  "signale_par": "relecture critique de Codex, contrôlé"
+ },
+ {
+  "id": "P-079",
+  "date": "2026-12-31",
+  "texte": "Le verset 39, 6 parle de huit bêtes, soit quatre espèces avec un mâle et une femelle, comme le précise le Coran en 6, 143 et 144. « Huit couples » est une traduction courante, mais trompeuse.",
+  "signale_par": "relecture critique de Codex, contrôlé dans les versets"
+ },
+ {
+  "id": "P-072",
+  "date": "2026-12-31",
+  "texte": "« Ce Dieu ne prie pas » est une erreur d'écriture. Il faut lire : ce Dieu n'exauce pas les prières.",
+  "signale_par": "relecture critique de Codex, erreur de rédaction"
+ },
+ {
+  "id": "P-105",
+  "date": "2026-12-31",
+  "texte": "La réponse parle de « l'exemple de départ, naître handicapé ». Cet exemple vient de propos tenus par Glenn Hoddle en 1999, à l'origine de cette discussion. Il n'est plus dans l'argument affiché.",
+  "signale_par": "relecture critique de Codex, erreur de rédaction"
+ },
+ {
+  "id": "P-086",
+  "date": "2026-12-31",
+  "texte": "La réponse dit qu'il manque le hasard. L'argument en parle, mais l'écarte, car il n'y voit pas une cause. La vraie question est donc : a-t-on le droit de l'écarter ?",
+  "signale_par": "relecture critique de Codex, erreur de rédaction"
+ },
+ {
+  "id": "O-301",
+  "date": "2026-12-31",
+  "texte": "« La liste de tous les entiers » : le petit programme cité donne les entiers positifs, à partir de un.",
+  "signale_par": "relecture critique de Codex, exact"
+ },
+ {
+  "id": "P-199",
+  "date": "2026-12-31",
+  "texte": "Dans la réplique, « de tels fruits » désigne les fruits de bonté, et non la cruauté dont parle la phrase d'avant.",
+  "signale_par": "relecture critique de Codex, erreur de rédaction"
+ },
+ {
+  "id": "P-151",
+  "date": "2026-12-31",
+  "texte": "Le titre affiché dit « autant de foi ». C'est la conclusion de l'argument, et le titre du livre de Geisler et Turek, qui disent « plus de foi ».",
+  "signale_par": "relecture critique de Codex, erreur de rédaction"
  }
 ]

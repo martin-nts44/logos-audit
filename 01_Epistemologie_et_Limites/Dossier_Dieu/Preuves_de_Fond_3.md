@@ -92,6 +92,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** Le pécari échappe à la liste prise au sens mondial, et le texte cité ne revendique même pas cette portée. Limiter les exemples à la région ôte au raisonnement la connaissance extraordinaire qu’il attribue à l’auteur.
 - **Sources :** S-5909, S-5910, S-5911
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, règle de la Michna, Kiddouchin 1, 9) :** La réplique dit que la loi devait s'appliquer dans la région d'Israël. Les règles alimentaires juives valent partout. Il faut lire : la liste parle des animaux de la région où vivaient ceux qui recevaient la loi.
+
 ## P-172 Le savoir a des degrés, il a donc un sommet : celui qui sait tout (Yoga-sutra 1, 25)
 
 **Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)

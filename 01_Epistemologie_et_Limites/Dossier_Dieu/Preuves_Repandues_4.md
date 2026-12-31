@@ -78,6 +78,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** La perte de 21 grammes d’un patient ne se retrouve pas de façon régulière chez les autres. Même une perte de masse confirmée ne permettrait pas à la balance d’identifier ce qui part ni de constater la survie de la personne.
 - **Sources :** S-5706, S-5707
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, contrôlé) :** 1907 est la date de publication. Duncan MacDougall avait commencé ses pesées en 1901.
+
 ## P-148 Il reste du carbone 14 dans les diamants : la Terre est jeune
 
 **Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
@@ -145,6 +147,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 1 :** L’athée qui affirme que la nature est tout ce qui existe doit bien défendre sa thèse. Mais la simple réserve échappe à cette charge, et le mot « foi », pris aussi largement, ne départage plus personne.
 - **Motif du juge 2 :** Celui qui affirme que seule la nature existe doit en donner des raisons. Celui qui suspend son jugement sur Dieu ne prend pas cet engagement, et l’absence de preuve complète ne mesure pas la part de foi de chacun.
 - **Sources :** S-5716
+
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, erreur de rédaction) :** Le titre affiché dit « autant de foi ». C'est la conclusion de l'argument, et le titre du livre de Geisler et Turek, qui disent « plus de foi ».
 
 ## P-152 À Zeitoun, des foules ont vu la Vierge au-dessus d’une église
 

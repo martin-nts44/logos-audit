@@ -92,6 +92,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** L’ajout des trois témoins célestes suffit à écarter l’idée d’une transmission sans aucun ajout. Rien ne relie toutefois cette phrase de la lettre de Jean aux actes que le passage du Coran reproche à un groupe de Juifs.
 - **Sources :** S-6111, S-6112, S-6113, S-6114, S-6126, S-6127
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, contrôlé dans la traduction) :** « Les traductions modernes l'ont retirée du texte » est trop général. La plupart l'ont retirée, mais quelques-unes la gardent, comme la New King James Version, avec une note.
+
 ## P-196 Une seule réalité divine se tient derrière les grandes religions (John Hick)
 
 **Verdict de la version 1 :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
@@ -185,6 +187,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif de Claude :** L'argument dit lui-même que le crédit porte sur la valeur pour la vie, pas sur la vérité. La cruauté des fanatiques compte contre d'autres formes de foi, mais ne rend pas stérile celle qui porte de bons fruits.
 - **Motif de Codex :** Si une foi aide certains croyants à aimer leurs ennemis, elle a déjà porté un fruit. Les actes des fanatiques pèsent dans un bilan général sans effacer ce bien précis.
 - **Sources ajoutées :** S-6123
+
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, erreur de rédaction) :** Dans la réplique, « de tels fruits » désigne les fruits de bonté, et non la cruauté dont parle la phrase d'avant.
 
 ## Liens du coffre
 - [[00_INDEX]]

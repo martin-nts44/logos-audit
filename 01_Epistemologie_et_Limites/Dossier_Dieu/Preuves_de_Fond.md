@@ -91,6 +91,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif de Codex :** L’homme qui prend une datte montre qu’une volonté peut trancher. Pour en déduire que seule une volonté le peut, il faudrait encore exclure une cause qui laisse plusieurs résultats possibles.
 - **Sources ajoutées :** S-3306, S-3307
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, erreur de rédaction) :** La réponse dit qu'il manque le hasard. L'argument en parle, mais l'écarte, car il n'y voit pas une cause. La vraie question est donc : a-t-on le droit de l'écarter ?
+
 ## P-087 Un monde de taille finie a une force finie, il a donc commencé (Saadia Gaon)
 
 **Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)

@@ -91,6 +91,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** La célébration chrétienne existait avant que les Anglais lui donnent le nom de leur mois. Même si ce nom venait d’une déesse, il ne pourrait expliquer la naissance de la fête.
 - **Sources :** S-5662, S-5663, S-5685, S-5686
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, calendrier connu) :** La date de Pâques garde un lien d'origine avec la Pâque juive, mais les Églises la calculent à part, avec leurs propres règles. Elle ne suit donc pas le calendrier juif d'aujourd'hui.
+
 ## O-280 Les chrétiens ont détruit la bibliothèque d’Alexandrie
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)

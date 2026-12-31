@@ -37,6 +37,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Même si on classe l’existence parmi les perfections, la définition dit seulement ce qui serait vrai de tout être qui y répondrait. Il reste à établir qu’un tel être existe.
 - **Sources :** S-5851, S-5852, S-5853
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, contrôlé dans l'encyclopédie de Stanford) :** L'argument résume Descartes par « exister est une perfection ». Descartes parle aussi d'une existence nécessaire, contenue dans l'idée de Dieu. L'objection de Kant touche la version résumée ici ; la version par l'existence nécessaire demande une autre discussion, comme le dit la réplique.
+
 ## O-300 Rien ne fait être les choses : à l’origine, elles sont ainsi d’elles-mêmes (Guo Xiang)
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : affaibli ; juge 2, Codex : ouvert)
@@ -105,6 +107,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Une règle brève peut décrire une multitude d’univers. Préciser lequel nous habitons peut coûter autant que décrire le nôtre seul, mais le nombre d’univers ne suffit pas à prouver que l’hypothèse est plus complexe que celle d’un créateur.
 - **Sources ajoutées :** S-3365
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, exact) :** « La liste de tous les entiers » : le petit programme cité donne les entiers positifs, à partir de un.
+
 ## O-302 La Bible ne donne pas la liste de ses propres livres
 
 **Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
@@ -169,6 +173,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** La réponse sauve le dogme de 1870 en disant qu’Honorius n’a rien défini, mais la cible met ce dogme à part. Une réponse officielle sur la foi a bien été condamnée par un concile et par des papes : elle n’était donc pas sûre par elle-même.
 - **Motif du juge 2 :** Le concile a condamné la réponse officielle d’Honorius, même si sa faute se limitait à laisser faire. Le désaccord entre Hefele et Chapman montre aussi la difficulté de reconnaître une définition infaillible dans cette lettre.
 - **Sources :** S-5877, S-5878, S-5880
+
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, contrôlé dans l'article de Chapman) :** La réponse dit que la faute d'Honorius est de n'avoir pas tranché. C'est incomplet : dans la même lettre, il écrit aussi « nous confessons une seule volonté de notre Seigneur Jésus-Christ », la formule même qui sera condamnée. Selon John Chapman et le pape Jean IV, il voulait seulement exclure deux volontés contraires.
 
 ## Liens du coffre
 - [[00_INDEX]]

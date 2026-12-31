@@ -39,6 +39,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** Einstein pouvait étudier la nature et éprouver un sentiment religieux devant son ordre. Quand il précise ce qu’il entend par le Dieu de Spinoza, son témoignage ne donne aucune raison scientifique de conclure à un esprit distinct de cet ordre.
 - **Sources :** S-5051, S-5052
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, erreur de rédaction) :** « Ce Dieu ne prie pas » est une erreur d'écriture. Il faut lire : ce Dieu n'exauce pas les prières.
+
 ## P-073 Darwin est revenu à la foi sur son lit de mort
 
 **Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
@@ -130,6 +132,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** Le même verbe sert pour le don du bétail. Même en retenant le sens de descente, le verset ne précise ni où ni comment le fer s’est formé.
 - **Sources :** S-5070, S-5071, S-5072, S-5073, S-5084
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, contrôlé dans les versets) :** Le verset 39, 6 parle de huit bêtes, soit quatre espèces avec un mâle et une femelle, comme le précise le Coran en 6, 143 et 144. « Huit couples » est une traduction courante, mais trompeuse.
+
 ## P-080 En 1995, les statues de Ganesh ont bu du lait
 
 **Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
@@ -155,6 +159,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 1 :** Le nombre vient d’un commentaire de Sayana, au XIVe siècle, et non des Védas : le fait central est faux. De plus, le texte parle du Soleil, et le résultat dépend de la valeur choisie pour le yojana.
 - **Motif du juge 2 :** La phrase chiffrée appartient à un commentaire médiéval et son sujet pourrait être le Soleil lui-même. Même une conversion exacte des unités ne ferait pas de cette phrase une mesure donnée par les Védas.
 - **Sources :** S-5075
+
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, contrôlé) :** La première estimation européenne date de 1676, et non de 1675 : Ole Rømer mesure alors un retard de la lumière, et d'autres en tirent ensuite une vitesse.
 
 ## Liens du coffre
 - [[00_INDEX]]

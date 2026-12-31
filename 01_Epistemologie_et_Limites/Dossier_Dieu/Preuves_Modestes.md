@@ -285,6 +285,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif de Codex :** Nagasena reconnaît le karma tout en attribuant certaines douleurs à d’autres causes, comme la blessure du Bouddha. Cela suffit à écarter l’obligation de voir dans chaque malheur la sanction d’une faute passée.
 - **Sources ajoutées :** S-2711, S-3331, S-3332, S-3333
 
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, erreur de rédaction) :** La réponse parle de « l'exemple de départ, naître handicapé ». Cet exemple vient de propos tenus par Glenn Hoddle en 1999, à l'origine de cette discussion. Il n'est plus dans l'argument affiché.
+
 ## Liens du coffre
 - [[00_INDEX]]
 - [[Dossier_Dieu_Bilan]]
