@@ -29,12 +29,12 @@ Consigne : `C:\Users\PC\.t3-personal\projects\logos-audit\Consigne_nuit_2.md`. C
 | :--- | :--- | :--- |
 | J-03 (A18, 6), J-04 (A14 et A15, 20) | fait | attend 03:02 |
 | R-12, R-13, R-14 (12 + 10 témoins chacune) | fait | attend 03:02 |
-| J-05 (A16 et A17, 20) | en cours | attend 03:02 |
+| J-05 (A16 et A17, 20), R-15 (7 + 10 témoins) | fait | attend 03:02 |
 
 ## En cours (agents lancés, voir _tmp/lots/)
 | Tâche | Sortie attendue | Modèle |
 | :--- | :--- | :--- |
-| R-15 : choix écrit (R-15_choix.json), contrôle en cours | R-15_controles.json | Sonnet moyen |
+| A21 contre et A22 pour (10 chacun) | A21.json, A22.json | Sonnet moyen |
 | A19, thèses modestes pour (10) | A19.json | Opus moyen |
 | A20, thèses modestes contre (4) : rendu, valide, PAS ENCORE contrôlé | A20.json | fait |
 | Site : 26 fiches en 8 langues (en es pt de ru zh id tr) ; arabe rangé ; restent ur he hi bn el la syc | data/langues/ | Haiku moyen |
@@ -52,6 +52,12 @@ Trois fichiers Lean faits (le maximum) : Caillou, Mal_Possible, Explication_Poss
 
 ## À traduire à la fin (interface du site)
 « Ce qui décide » ; « Pourquoi un croyant peut garder sa position » ; « Pourquoi un incroyant peut garder la sienne » ; « Ce qui la rendrait plus probable » ; « Ce qui la rendrait moins probable » ; « Élément neuf ».
+
+## Défauts connus, à dire dans le rapport
+- R-15 : les répliques de O-093 (la main et la pomme) et O-150 (Lewis) répondent à un point absent de la critique affichée. Vu par le juge Claude. Texte non réécrit, car déjà lu.
+- R-14, O-057 : la réplique nomme Plantinga, que la critique affichée ne cite pas.
+- Un vérificateur a fait un appel gratuit de découverte à Firecrawl, service exclu ; rien payé, rien utilisé.
+- Auteur et juge Claude donnent le même verdict pour 43 nouveaux sur 46 : c'est le même modèle, seul l'avis de Codex est indépendant.
 
 ## Choix faits à la place du responsable
 - Désaccords : 9 traités par une nouvelle version (le désaccord porte sur un fait ou un exemple), 3 par deux entrées resserrées (O-088, O-090, O-172).
