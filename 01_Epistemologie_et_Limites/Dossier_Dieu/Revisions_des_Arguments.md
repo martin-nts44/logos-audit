@@ -55,9 +55,9 @@ Travail du 2026-12-29, en deux fois. La nuit : lots R-01 à R-07, toutes les ent
 | | Réfuté | Affaibli | Ouvert | Tient | Désaccord |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | Contre Dieu, version 1 | 10 | 73 | 50 | 51 | 6 |
-| Contre Dieu, en vigueur | 10 | 99 | 31 | 38 | 12 |
+| Contre Dieu, après la première session | 10 | 99 | 31 | 38 | 12 |
 | Pour Dieu, version 1 | 10 | 34 | 19 | 2 | 0 |
-| Pour Dieu, en vigueur | 10 | 46 | 7 | 2 | 0 |
+| Pour Dieu, après la première session | 10 | 46 | 7 | 2 | 0 |
 
 Faits contrôlés à la source : 329, dont 258 exacts, 71 imprécis (réécrits plus justement ou laissés de côté), 0 faux, 0 non vérifiables.
 
@@ -266,6 +266,21 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 ## 4. Session 2, résultats
 
 <!-- session 2 : écrit par revisions.mjs, ne pas modifier -->
+
+| | Résolus au départ | Résolus à la fin |
+| :--- | ---: | ---: |
+| Contre Dieu | 132 sur 190 | 132 sur 190 |
+| Pour Dieu | 55 sur 65 | 55 sur 65 |
+
+**Arguments nouveaux : 0** (0 contre, 0 pour), dont 0 jugés.
+
+| Nouveaux | Réfuté | Affaibli | Ouvert | Tient | Désaccord |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| Contre Dieu | 0 | 0 | 0 | 0 | 0 |
+| Pour Dieu | 0 | 0 | 0 | 0 | 0 |
+
+**Second passage : 0 entrées**, 0 rejugées, 0 verdicts changent. Faits contrôlés : 0, dont 0 exacts, 0 imprécis, 0 faux, 0 non vérifiables. Cartes d'arguments ouverts : 0. Sans élément neuf : 0.
+
 <!-- fin de la session 2 -->
 
 ## Liens du coffre

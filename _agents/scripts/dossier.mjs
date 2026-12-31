@@ -177,14 +177,14 @@ function kappa(paires) {
 function bilan() {
   const args = lire(resolve(donnees, 'arguments.json'));
   const [j1, j2] = ['juge_1.json', 'juge_2.json'].map(f => new Map(lire(resolve(donnees, f)).map(j => [j.id, j])));
-  const revisions = new Map(bilanRevisions().entrees.map(e => [e.id, e]));
+  const rev = bilanRevisions(), revisions = new Map(rev.entrees.map(e => [e.id, e]));
   const lignes = args.map(e => {
     const a = j1.get(e.id), b = j2.get(e.id);
     // Sans second juge, le verdict du premier est provisoire et compté à part.
     const verdict = a && b ? trancher(a.verdict, b.verdict) : (a ?? b)?.verdict ?? 'attente';
     // Le verdict en vigueur est celui de la dernière version jugée par Claude et par Codex.
     const revision = revisions.get(e.id);
-    return { ...e, juge_1: a ?? b, juge_2: a ? b : undefined, provisoire: !(a && b), verdict, revision, en_vigueur: revision?.verdict ?? verdict };
+    return { ...e, carte: rev.cartes.get(e.id), juge_1: a ?? b, juge_2: a ? b : undefined, provisoire: !(a && b), verdict, revision, en_vigueur: revision?.en_vigueur ?? verdict };
   });
   const compter = (l, f) => Object.fromEntries([...VERDICTS, 'litige'].map(v => [v, l.filter(e => f(e) === v).length]));
   const stats = {};
@@ -223,16 +223,21 @@ const suffixe = e => e.provisoire && e.juge_1 ? ' (provisoire)' : '';
 
 const CONSTAT = { exact: 'exact', imprecis: 'imprécis', faux: 'faux', non_verifiable: 'non vérifiable' };
 
-/** Ce qui a été tenté sur une entrée (T-13), et la version 2 si elle a été jugée. */
-function version2(e, c) {
-  const r = e.revision;
-  if (!r) return [];
+/** Carte d'un argument ouvert (T-19) : ce qui décide, et ce qui ferait basculer. */
+const carteDe = e => e.carte ? [`### ${e.id}, ce qui décide`, '', `- **Prémisses :** ${e.carte.premisses.join(' ; ')}`, `- **Prémisse décisive :** ${e.carte.decisive}`,
+  `- **Pourquoi un croyant peut raisonnablement garder sa position :** ${e.carte.croyant}`, `- **Pourquoi un incroyant peut raisonnablement garder la sienne :** ${e.carte.incroyant}`,
+  `- **Ce qui la rendrait plus probable :** ${e.carte.plus}`, `- **Ce qui la rendrait moins probable :** ${e.carte.moins}`, ''] : [];
+
+/** Ce qui a été tenté sur une entrée (T-13, T-19), avec chaque version jugée, de la plus ancienne à la plus récente. */
+const version2 = (e, c) => e.revision ? [...e.revision.historique, e.revision].flatMap(r => uneVersion(e, r, c, r === e.revision)) : [];
+function uneVersion(e, r, c, derniere) {
   const nom = c.sens === 'contre' ? 'Réponse' : 'Critique';
-  return [`### ${e.id}, version 2 (lot ${r.lot})`, '',
-    r.verdict ? `**Verdict en vigueur :** ${ETIQUETTE[r.verdict]} (Claude : ${ETIQUETTE[r.claude.verdict].toLowerCase()} ; Codex : ${ETIQUETTE[r.codex.verdict].toLowerCase()}). ${r.change ? 'Il change' : 'Il ne change pas'}.` : '**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.', '',
+  return [`### ${e.id}, version ${r.version} (lot ${r.lot})`, '',
+    r.verdict ? `**Verdict ${derniere ? 'en vigueur' : `de la version ${r.version}`} :** ${ETIQUETTE[r.verdict]} (Claude : ${ETIQUETTE[r.claude.verdict].toLowerCase()} ; Codex : ${ETIQUETTE[r.codex.verdict].toLowerCase()}). ${r.change ? 'Il change' : 'Il ne change pas'}.` : `**Pas encore rejugée** : le verdict de la version ${r.version - 1} reste en vigueur.`, '',
     `- **Résumé de la tentative :** ${r.resume}`,
-    ...(r.argument ? [`- **Argument corrigé :** ${r.argument}`] : []),
-    `- **${nom}, version 2 :** ${r.reponse}`, `- **Réplique, version 2 :** ${r.replique}`,
+    ...(r.neuf ? [`- **Élément neuf :** ${r.neuf}`] : []),
+    ...(r.argument ? [`- **Argument corrigé :** ${r.argument}`] : []), ...(r.cible ? [`- **Cible précisée :** ${r.cible}`] : []),
+    `- **${nom}, version ${r.version} :** ${r.reponse}`, `- **Réplique, version ${r.version} :** ${r.replique}`,
     `- **Attaque tentée :** ${r.attaque}`, `- **Défense tentée :** ${r.defense}`,
     ...((r.controles ?? []).length ? [`- **Faits contrôlés :** ${r.controles.map(k => `${k.phrase_juste ?? k.fait} [${CONSTAT[k.constat]}]`).join(' ; ')}`] : []),
     ...(r.claude ? [`- **Motif de Claude :** ${r.claude.motif}`] : []), ...(r.codex ? [`- **Motif de Codex :** ${r.codex.motif}`] : []),
@@ -253,11 +258,11 @@ function fiches() {
       `tags: [recherche, dieu, dossier, ${c.sens}]`, '---', '', `# ${c.titre}`, '',
       `${l.length} ${nom}s **${c.sens} Dieu**. Règles et bilan : [[Dossier_Dieu_Bilan]]. Fiche écrite par \`dossier.mjs\` : corriger les données, pas ce fichier.`, '',
       `| Réf. | ${c.sens === 'contre' ? 'Objection' : 'Argument'} | Verdict |`, '| :--- | :--- | :--- |',
-      ...l.map(e => `| ${e.id} | ${e.titre} | ${ETIQUETTE[e.en_vigueur]}${suffixe(e)}${e.revision?.verdict ? ' (version 2)' : ''} |`), ''];
+      ...l.map(e => `| ${e.id} | ${e.titre} | ${ETIQUETTE[e.en_vigueur]}${suffixe(e)}${e.revision?.verdict ? ` (version ${e.revision.version})` : e.revision?.historique.length ? ` (version ${e.revision.version - 1})` : ''} |`), ''];
     for (const e of l) {
       texte.push(`## ${e.id} ${e.titre}`, '',
         !e.juge_1 ? '**Pas encore jugé**' : e.provisoire ? `**Verdict provisoire :** ${ETIQUETTE[e.verdict]} (un seul juge)`
-          : `**Verdict${e.revision?.verdict ? ' de la version 1' : ''} :** ${ETIQUETTE[e.verdict]} (juge 1, Claude : ${ETIQUETTE[e.juge_1.verdict].toLowerCase()} ; juge 2, ${(e.juge_2.juge ?? 'codex') === 'codex' ? 'Codex' : 'autre Claude'} : ${ETIQUETTE[e.juge_2.verdict].toLowerCase()})`, '',
+          : `**Verdict${e.revision?.verdict || e.revision?.historique.length ? ' de la version 1' : ''} :** ${ETIQUETTE[e.verdict]} (juge 1, Claude : ${ETIQUETTE[e.juge_1.verdict].toLowerCase()} ; juge 2, ${(e.juge_2.juge ?? 'codex') === 'codex' ? 'Codex' : 'autre Claude'} : ${ETIQUETTE[e.juge_2.verdict].toLowerCase()})`, '',
         `- **Vise :** ${e.cible}`, `- **L'${nom}** (${e.defenseur}) : ${e.argument}`,
         `- **${c.sens === 'contre' ? 'Réponse' : 'Critique'}** (${e.natures.join(', ').replaceAll('_', ' ')}) : ${e.reponse}`,
         `- **Réplique :** ${e.replique}`, `- **Ce qui changerait le verdict :** ${e.changerait}`,
@@ -266,7 +271,7 @@ function fiches() {
         ...(carte.get(e.id)?.videos.length ? [`- **Entendu dans :** ${carte.get(e.id).videos.join(', ')}`] : []),
         ...(carte.get(e.id)?.passages.length ? [`- **Textes traduits depuis un témoin ancien :** ${carte.get(e.id).passages.join(' ; ')}. Voir [[Traductions_Passages]]`] : []),
         ...(carte.get(e.id)?.affirmations.length ? [`- **Affirmations remontées à leur origine :** ${carte.get(e.id).affirmations.join(' ; ')}. Voir [[Corpus_Affirmations]]`] : []),
-        `- **Sources :** ${e.sources.join(', ')}`, '', ...version2(e, c));
+        `- **Sources :** ${e.sources.join(', ')}`, '', ...version2(e, c), ...carteDe(e));
     }
     texte.push('## Liens du coffre', '- [[00_INDEX]]', '- [[Dossier_Dieu_Bilan]]', '- [[04_Sources_et_References]]', '');
     writeFileSync(resolve(sortie, c.fiche + '.md'), texte.join('\n'));
