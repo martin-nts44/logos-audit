@@ -14,6 +14,7 @@ import { resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { EXPRESSIONS_ORDINAIRES, Filtre, controler, sansCitation, sourcesBloquees, textesBloques } from './outils/publiable.mjs';
 import { indexer, normaliser, ressemblances } from '../src/lib/recherche.ts';
+import { versionsDe } from './outils/versions.mjs';
 import { VERSIONS, contenuAJour, lire as lireLangue, originaux } from './outils/langues.mjs';
 
 const site = fileURLToPath(new URL('../', import.meta.url));
@@ -172,29 +173,18 @@ async function importer() {
     if (b) avis.push(avisDe(b, (b.juge ?? 'codex') === 'claude' ? 'Second Claude' : 'Codex', 1));
     if (archive.has(e.id)) avis.push(avisDe(archive.get(e.id), 'Second Claude', 1, { archive: true }));
     const verdict1 = a && b ? trancher(a.verdict, b.verdict, VERDICTS.slice(0, 4)) : 'attente';
-    const versions = [{ numero: 1, argument: e.argument, reponse: e.reponse, replique: e.replique, verdict: verdict1, avis }];
-    const tentatives = [];
     const r = revisions.get(e.id);
-    if (r) {
-      const avis2 = [...(r.claude ? [avisDe(r.claude, 'Claude', 2)] : []), ...(r.codex ? [avisDe(r.codex, 'Codex', 2)] : [])];
-      versions.push({ numero: 2, argument: r.argument ?? e.argument, reponse: r.reponse, replique: r.replique, verdict: r.verdict ?? 'attente', avis: avis2 });
-      tentatives.push({
-        lot: r.lot, attaque: r.attaque, defense: r.defense, resume: r.resume,
-        controles: (r.controles ?? []).map(c => ({ fait: c.fait ?? c.phrase_juste ?? c.enonce ?? '', constat: c.constat, ...(/^https?:/.test(c.url ?? '') ? { url: c.url } : {}) })),
-        change: r.change === true, avant: r.avant, apres: r.verdict ?? null, fragile: bilan.fragile,
-      });
-    }
-    // En vigueur : la dernière version jugée par Claude et par Codex.
-    const jugees = versions.filter(v => v.verdict !== 'attente');
-    const enVigueur = jugees.at(-1)?.verdict ?? 'attente';
-    const courante = jugees.at(-1) ?? versions[0];
+    const { versions, tentatives, courante, cible, sources: revues } = versionsDe(e, { verdict: verdict1, avis }, r, avisDe);
+    const enVigueur = courante.verdict;
+    // La carte « Ce qui décide » ne vaut que pour un argument ouvert.
+    const carte = enVigueur === 'ouvert' ? bilan?.cartes.get(e.id) : undefined;
     const avancement = enVigueur === 'attente' ? 'examen' : r && r.verdict === null ? 'verification' : enVigueur === 'litige' ? 'revoir' : 'juge';
     const entendu = (entendus.get(e.id) ?? []).sort((x, y) => x.id.localeCompare(y.id));
-    const citees = [...new Set([...e.sources, ...(r?.sources ?? [])])];
+    const citees = [...new Set([...e.sources, ...revues])];
     return {
-      id: e.id, camp: e.sens, titre: e.titre, defenseur: e.defenseur, cible: e.cible, domaine: cadre.titre, domaineCode: e.lot,
+      id: e.id, camp: e.sens, titre: e.titre, defenseur: e.defenseur, cible, domaine: cadre.titre, domaineCode: e.lot,
       natures: e.natures, traditions: traditions(e, entendu, videoDe), verdict: enVigueur, avancement, courante, versions, tentatives,
-      changerait: e.changerait, sources: resoudre(e.id, citees), entendu,
+      changerait: e.changerait, sources: resoudre(e.id, citees), entendu, ...(carte ? { carte } : {}),
       passages: passages.filter(p => p.arguments.includes(e.id)).map(p => p.id),
       affirmations: affirmations.filter(f => f.arguments.includes(e.id)).map(f => f.id),
       voisins: ressemblances(index, texteDe.get(e.id), 5, e.id).filter(x => x.score > 0.08).map(x => x.id),
@@ -248,7 +238,9 @@ async function importer() {
   // Statistiques
   const groupe = (cles, de) => cles.map(code => { const l = libres.filter(a => de(a).includes(code)); return { code, total: l.length, verdicts: compter(l) }; }).filter(g => g.total);
   const ecart = libres.filter(a => a.courante.verdict !== 'attente').map(a => { const [x, y] = a.courante.avis.filter(v => !v.archive).map(v => VERDICTS.indexOf(v.verdict)); return Math.abs(x - y); });
-  const tentees = libres.filter(a => a.tentatives.length), jugees = tentees.filter(a => a.tentatives[0].apres);
+  // On compte les arguments tentés, pas les tentatives ; pour le résultat, la dernière tentative jugée.
+  const tentees = libres.filter(a => a.tentatives.length);
+  const jugees = tentees.flatMap(a => { const derniere = a.tentatives.findLast(t => t.apres); return derniere ? [{ ...a, derniere }] : []; });
   const citees = new Map(libres.flatMap(a => a.sources).map(s => [s.id, s]));
   const importe = new Date().toISOString();
   const statistiques = {
@@ -260,7 +252,7 @@ async function importer() {
     avancement: Object.fromEntries(['propose', 'verification', 'examen', 'juge', 'revoir'].map(k => [k, libres.filter(a => a.avancement === k).length])),
     juges: { total: ecart.length, accord: ecart.filter(e => e === 0).length, unCran: ecart.filter(e => e === 1).length, desaccord: ecart.filter(e => e > 1).length },
     tentatives: {
-      total: tentees.length, jugees: jugees.length, changees: jugees.filter(a => a.tentatives[0].change).length, inchangees: jugees.filter(a => !a.tentatives[0].change).length,
+      total: tentees.length, jugees: jugees.length, changees: jugees.filter(a => a.derniere.change).length, inchangees: jugees.filter(a => !a.derniere.change).length,
       fragile: bilan?.fragile ?? false, stabilite: bilan?.stabilite ?? { claude: null, codex: null }, temoins: { claude: bilan?.temoins.claude.length ?? 0, codex: bilan?.temoins.codex.length ?? 0 },
     },
     sources: { total: citees.size, verifiees: [...citees.values()].filter(s => s.statut === 'verifie').length, aVerifier: [...citees.values()].filter(s => s.statut !== 'verifie').length },
@@ -271,7 +263,7 @@ async function importer() {
   const NOM = { refute: 'réfuté', affaibli: 'affaibli', ouvert: 'ouvert', tient: 'tient', litige: 'juges en désaccord' };
   const jour = f => git('log', '-1', '--format=%cs', '--', f) || importe.slice(0, 10);
   // À date égale, un verdict changé passe avant une tentative sans effet.
-  const parVerdict = [...jugees].sort((a, b) => Number(b.tentatives[0].change) - Number(a.tentatives[0].change)).map(a => { const t = a.tentatives[0]; return { date: jour(`data/revisions/${t.lot}_codex.json`), id: a.id, titre: a.titre, avant: t.avant, apres: t.apres, quoi: t.change ? `Verdict changé, de « ${NOM[t.avant]} » à « ${NOM[t.apres]} »` : `Nouvelle tentative, verdict inchangé (« ${NOM[t.apres]} »)` }; }).map(c => ({ ...c, texte: `${c.quoi} : ${c.titre}` }));
+  const parVerdict = [...jugees].sort((a, b) => Number(b.derniere.change) - Number(a.derniere.change)).map(a => { const t = a.derniere; return { date: jour(`data/revisions/${t.lot}_codex.json`), id: a.id, titre: a.titre, avant: t.avant, apres: t.apres, quoi: t.change ? `Verdict changé, de « ${NOM[t.avant]} » à « ${NOM[t.apres]} »` : `Nouvelle tentative, verdict inchangé (« ${NOM[t.apres]} »)` }; }).map(c => ({ ...c, texte: `${c.quoi} : ${c.titre}` }));
   const parGit = git('log', '-25', '--no-merges', '--format=%cs%x09%s', '--', 'data', '_agents/scripts/dossier').split('\n').filter(l => l && !/\bT-14\b|^\S+\tFusion/.test(l)).map(l => {
     const [date, sujet] = l.split('\t');
     const texte = sujet.replace(/\bT-\d\d(, T-\d\d)*( : )?/g, '').replace(/\s*\(S-\d+ à S-\d+\)/g, '').replace(/\s+/g, ' ').replace(/^[\s:;,]+/, '').trim();

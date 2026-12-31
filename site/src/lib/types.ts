@@ -3,17 +3,19 @@
 export type Camp = 'contre' | 'pour';
 export type Verdict = 'refute' | 'affaibli' | 'ouvert' | 'tient' | 'litige' | 'attente';
 export type Avancement = 'propose' | 'verification' | 'examen' | 'juge' | 'revoir';
-export interface Avis { juge: 'Claude' | 'Codex' | 'Second Claude'; verdict: Verdict; motif: string; version: 1 | 2; archive?: boolean; alerte?: string }
+export interface Avis { juge: 'Claude' | 'Codex' | 'Second Claude'; verdict: Verdict; motif: string; version: number; archive?: boolean; alerte?: string }
 export interface Source { id: string; reference: string; url: string | null; statut: 'verifie' | 'a_verifier' | (string & {}); controle: string }
-export interface Version { numero: 1 | 2; argument: string; reponse: string; replique: string; verdict: Verdict; avis: Avis[] }
+export interface Version { numero: number; cible?: string; argument: string; reponse: string; replique: string; verdict: Verdict; avis: Avis[] }
 export interface Controle { fait: string; constat: string; url?: string }
-export interface Tentative { lot: string; attaque: string; defense: string; resume: string; controles: Controle[]; change: boolean; avant: Verdict; apres: Verdict | null; fragile: boolean }
+export interface Tentative { lot: string; attaque: string; defense: string; resume: string; controles: Controle[]; change: boolean; avant: Verdict; apres: Verdict | null; fragile: boolean; neuf?: string }
+/** « Ce qui décide » pour un argument ouvert (data/revisions/cartes.json). */
+export interface Carte { premisses: string[]; decisive: string; croyant: string; incroyant: string; plus: string; moins: string }
 export interface Entendu { id: string; video: string; titre: string; minute: string; url: string }
 export interface Argument {
   id: string; camp: Camp; titre: string; defenseur: string; cible: string; domaine: string; domaineCode: string;
   natures: string[]; traditions: string[]; verdict: Verdict; avancement: Avancement;
   courante: Version; versions: Version[]; tentatives: Tentative[]; changerait: string; sources: Source[];
-  entendu: Entendu[]; passages: string[]; affirmations: string[]; voisins: string[];
+  entendu: Entendu[]; passages: string[]; affirmations: string[]; voisins: string[]; carte?: Carte;
 }
 
 export interface Passage {
