@@ -1,6 +1,6 @@
 # Tous les arguments, sur une page
 
-393 arguments, une ligne chacun. Cliquez sur un titre pour lire l'argument, la réponse, la réplique, l'avis des deux juges et les sources.
+403 arguments, une ligne chacun, dont 10 pas encore jugés. Cliquez sur un titre pour lire l'argument, la réponse, la réplique, l'avis des deux juges et les sources.
 
 **Réfuté** : une erreur démontrable. **Affaibli** : ne prouve pas tout ce qu'il annonce. **Ouvert** : chaque camp peut raisonnablement garder sa position. **Tient** : pas de bonne réponse connue, contre la cible précise de l'argument.
 
@@ -502,6 +502,21 @@ Page écrite automatiquement. Pour comprendre la méthode : [Comprendre le proje
 | P-137 | [Le sang de saint Janvier redevient liquide : la science ne peut pas l’expliquer](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_3.md#p-137-le-sang-de-saint-janvier-redevient-liquide--la-science-ne-peut-pas-lexpliquer) | La liquéfaction comme preuve d’une action surnaturelle. Pas la piété envers le saint | Réfuté |
 | P-138 | [L’astronomie date la naissance de Rama : le Ramayana est de l’histoire](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_3.md#p-138-lastronomie-date-la-naissance-de-rama--le-ramayana-est-de-lhistoire) | La datation de Rama par le ciel décrit dans le texte. Ni la foi en Rama ni la valeur religieuse de l’épopée | Affaibli |
 | P-139 | [Les perles trouvées dans les cendres des maîtres prouvent leur réalisation](../01_Epistemologie_et_Limites/Dossier_Dieu/Preuves_Repandues_3.md#p-139-les-perles-trouvées-dans-les-cendres-des-maîtres-prouvent-leur-réalisation) | Les sharira comme preuve matérielle d’un accomplissement spirituel. Pas la vénération des reliques ni l’enseignement du Bouddha | Affaibli |
+
+## Contre Dieu : Affirmations répandues contre Dieu, quatrième série
+
+| Réf. | Argument | Ce qu'il vise | Verdict |
+| :--- | :--- | :--- | :--- |
+| O-275 | [Jésus n’est pas mort sur la croix : il s’est évanoui et a survécu](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues_4.md#o-275-jésus-nest-pas-mort-sur-la-croix--il-sest-évanoui-et-a-survécu) | La résurrection : l’idée que Jésus était vraiment mort avant d’être vu vivant. | Pas encore jugé |
+| O-276 | [Nazareth n’existait pas au temps de Jésus](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues_4.md#o-276-nazareth-nexistait-pas-au-temps-de-jésus) | La fiabilité historique des Évangiles et, plus loin, l’existence de Jésus. | Pas encore jugé |
+| O-277 | [La Bible dit que pi vaut 3 : elle se trompe](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues_4.md#o-277-la-bible-dit-que-pi-vaut-3--elle-se-trompe) | L’inerrance biblique : l’idée que le texte ne contient aucune erreur, même sur le monde matériel. | Pas encore jugé |
+| O-278 | [Les dix commandements viennent du Livre des morts égyptien](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues_4.md#o-278-les-dix-commandements-viennent-du-livre-des-morts-égyptien) | L’origine révélée des dix commandements et la nouveauté de leur morale. | Pas encore jugé |
+| O-279 | [Pâques est la fête d’une déesse païenne, Ishtar ou Eostre](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues_4.md#o-279-pâques-est-la-fête-dune-déesse-païenne-ishtar-ou-eostre) | L’origine chrétienne de la fête de Pâques. | Pas encore jugé |
+| O-280 | [Les chrétiens ont détruit la bibliothèque d’Alexandrie](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues_4.md#o-280-les-chrétiens-ont-détruit-la-bibliothèque-dalexandrie) | Le bilan du christianisme face au savoir antique. | Pas encore jugé |
+| O-281 | [Le Moyen Âge chrétien a bloqué la science et interdit la dissection](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues_4.md#o-281-le-moyen-âge-chrétien-a-bloqué-la-science-et-interdit-la-dissection) | La thèse que le christianisme, comme tel, a arrêté la recherche. | Pas encore jugé |
+| O-282 | [L’islam s’est répandu par l’épée](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues_4.md#o-282-lislam-sest-répandu-par-lépée) | L’idée que la diffusion de l’islam témoigne de sa vérité, et l’image d’une adhésion toujours libre. | Pas encore jugé |
+| O-283 | [Les pays peu croyants vont très bien : la foi n’est pas nécessaire au bonheur](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues_4.md#o-283-les-pays-peu-croyants-vont-très-bien--la-foi-nest-pas-nécessaire-au-bonheur) | L’argument que Dieu ou la foi sont nécessaires au bien-être d’une société. | Pas encore jugé |
+| O-284 | [Hitler était chrétien : voilà où mène le christianisme](../01_Epistemologie_et_Limites/Dossier_Dieu/Objections_Repandues_4.md#o-284-hitler-était-chrétien--voilà-où-mène-le-christianisme) | Le christianisme comme source du nazisme, et la réponse qui range Hitler parmi les athées. | Pas encore jugé |
 
 ## Pour Dieu : Affirmations répandues pour Dieu, quatrième série
 
