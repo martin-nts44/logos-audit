@@ -171,7 +171,10 @@ P-021 cartes vanite|P-022 balance astronome|P-023 narcisse philosophe|P-024 meni
 P-031 dodo vague|P-032 menines orrery|P-033 burnand desert|P-034 burnand emmaus|P-035 socrate burnand|P-036 cartes burnand|P-037 scribe desert|P-038 belsazar temple|P-039 cartes scribe|P-040 haggadah pacioli
 P-041 burnand narcisse|P-042 roublev orrery|P-043 etoiles josue|P-044 guadalupe allegorie|P-045 medecin mains|P-046 montee anatomie|P-047 scribe jerome|P-048 temple kippour|P-049 theologien orrery|P-050 mains medecin
 P-051 temeraire etoiles|P-052 danse_temps horizon|P-053 horizon etoiles|P-054 haggadah philosophe|P-055 guadalupe aveugles|P-056 verite desert|P-057 mer_rouge kippour|P-058 orrery belz|P-059 shankara menines|P-060 arjuna avadana
-P-061 arjuna job|P-062 kakis moine|P-063 theologien ecrivain|P-064 narcisse haggadah|P-065 ani job`.trim().split(/[|\n]/).map((l) => { const [id, ...n] = l.split(' '); return [id, n.join(' ')]; }));
+P-061 arjuna job|P-062 kakis moine|P-063 theologien ecrivain|P-064 narcisse haggadah|P-065 ani job
+O-197 etoiles nicee|O-198 mai negrier|O-199 galilee cosmos|O-200 mari sarajevo|O-201 balance pacioli|O-202 theologien orrery|O-203 theologien etoiles|O-204 ecrivain sughrat|O-205 gita arjuna|O-206 glaneuses balance
+O-221 oeuf_dor lievre|O-222 lievre horizon|O-223 anatomie orrery|O-224 anatomie melencolia|O-225 narcisse aieul|O-226 allegorie aieul
+P-072 astronome etoiles|P-073 dodo socrate|P-074 astronome orrery|P-075 mai temple|P-076 arche mari|P-077 pacioli theologien|P-078 horizon theologien|P-079 etoiles theologien|P-080 saraswati ambassadeurs|P-081 orrery oeuf_dor`.trim().split(/[|\n]/).map((l) => { const [id, ...n] = l.split(' '); return [id, n.join(' ')]; }));
 
 /** Nombre stable tiré d'un identifiant : deux pages voisines ne montrent pas les mêmes tableaux. */
 const rang = (id: string) => [...id].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);

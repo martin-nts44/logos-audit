@@ -52,6 +52,8 @@ export const LOTS = {
   A16: { sens: 'contre', titre: 'Objections de fond, seconde série', fiche: 'Objections_de_Fond', ids: ['O', 209, 220], src: [5101, 5150] },
   A17: { sens: 'pour', titre: 'Arguments de fond pour Dieu, seconde série', fiche: 'Preuves_de_Fond', ids: ['P', 84, 95], src: [5151, 5200] },
   A18: { sens: 'contre', titre: 'Thèses resserrées après un désaccord entre juges', fiche: 'Objections_Resserrees', ids: ['O', 221, 226], src: [5201, 5250] },
+  A19: { sens: 'pour', titre: 'Thèses modestes pour Dieu ou pour une religion', fiche: 'Preuves_Modestes', ids: ['P', 96, 107], src: [5251, 5300] },
+  A20: { sens: 'contre', titre: 'Thèses modestes contre Dieu ou contre une doctrine', fiche: 'Objections_Modestes', ids: ['O', 227, 238], src: [5301, 5350] },
 };
 
 const numero = id => Number(id.slice(2));

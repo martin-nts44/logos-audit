@@ -16,7 +16,7 @@ variable {W : Type}
 
 /-- `E p w` : dans le monde `w`, le fait `p` a une explication. Expliquer « p et q », c'est expliquer p. -/
 structure Explication (E : (W → Prop) → W → Prop) : Prop where
-  partie : ∀ p q w, E (fun v => p v ∧ q v) w → E p w
+  partie : ∀ (p q : W → Prop) (w : W), E (fun v => p v ∧ q v) w → E p w
 
 /-- Principe faible : si `p` est vrai, il y a un monde possible où `p` est vrai et expliqué. -/
 def Faible (E : (W → Prop) → W → Prop) : Prop := ∀ p w, p w → ∃ v, p v ∧ E p v
