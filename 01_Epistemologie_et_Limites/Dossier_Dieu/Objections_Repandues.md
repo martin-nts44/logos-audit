@@ -104,6 +104,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Le lieu et la boue donnent du poids à la lecture littérale. Le verbe « trouver » permet aussi de raconter ce que voit le voyageur depuis le rivage, et les deux lectures ont des défenseurs anciens.
 - **Sources :** S-5015, S-5016, S-5017, S-5018, S-5036, S-5037
 
+### O-202, ce qui décide
+
+- **Prémisses :** Le Coran (18, 86) dit que Dhou al-Qarnayn atteint le lieu du coucher et trouve le soleil se couchant dans une source boueuse. ; Le soleil ne se couche dans aucune source. ; Un texte exempt d'erreur ne présenterait pas cela comme un fait. ; prémisse que personne ne dit : dans ce récit, « il trouva » donne l'avis du narrateur divin sur le monde, et pas seulement ce que voit le voyageur.
+- **Prémisse décisive :** Dans ce verset, « il le trouva se couchant » affirme où va réellement le soleil, et ne décrit pas seulement ce que voyait le voyageur.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Ibn Kathir, au 14e siècle, explique que le voyageur vit le soleil comme s'il se couchait dans l'océan, ce que chacun peut voir depuis une côte. Il juge impossible d'atteindre le lieu du ciel où le soleil se couche. Le musulman peut donc lire une apparence, sans suivre la science moderne.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Sam Shamoun et Jochen Katz répondent que le texte ne dit pas que le soleil « semblait » se coucher : il parle d'un lieu atteint, avec un peuple à côté. Ils ajoutent que des musulmans anciens discutaient si la source était boueuse ou chaude, ce qui suppose une vraie source.
+- **Ce qui la rendrait plus probable :** Des textes arabes du 7e siècle où la même tournure, « trouver » suivi d'une action, affirme toujours un fait réel. Aussi : des récits de l'époque sur un voyageur arrivé au lieu où le soleil se couche, compris au sens propre par leurs auditeurs.
+- **Ce qui la rendrait moins probable :** Des emplois anciens de la même tournure pour une simple apparence, dans le Coran ou la poésie arabe. Aussi : des commentaires plus anciens qu'Ibn Kathir qui lisent déjà une apparence. Ici, la langue et l'histoire peuvent réellement faire avancer la question.
+- **Sources de la carte :** S-3293, S-5016
+
 ## O-203 Allah est un ancien dieu de la Lune
 
 **Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)

@@ -15,7 +15,7 @@ export interface Argument {
   id: string; camp: Camp; titre: string; defenseur: string; cible: string; domaine: string; domaineCode: string;
   natures: string[]; traditions: string[]; verdict: Verdict; avancement: Avancement;
   courante: Version; versions: Version[]; tentatives: Tentative[]; changerait: string; sources: Source[];
-  entendu: Entendu[]; passages: string[]; affirmations: string[]; voisins: string[]; carte?: Carte;
+  entendu: Entendu[]; passages: string[]; affirmations: string[]; voisins: string[]; carte?: Carte; rectificatifs?: { date: string; texte: string }[];
 }
 
 export interface Passage {

@@ -197,7 +197,7 @@ function bilan() {
     const verdict = a && b ? trancher(a.verdict, b.verdict) : (a ?? b)?.verdict ?? 'attente';
     // Le verdict en vigueur est celui de la dernière version jugée par Claude et par Codex.
     const revision = revisions.get(e.id);
-    return { ...e, carte: rev.cartes.get(e.id), juge_1: a ?? b, juge_2: a ? b : undefined, provisoire: !(a && b), verdict, revision, en_vigueur: revision?.en_vigueur ?? verdict };
+    return { ...e, carte: rev.cartes.get(e.id), rectificatifs: rev.rectificatifs.filter(r => r.id === e.id), juge_1: a ?? b, juge_2: a ? b : undefined, provisoire: !(a && b), verdict, revision, en_vigueur: revision?.en_vigueur ?? verdict };
   });
   const compter = (l, f) => Object.fromEntries([...VERDICTS, 'litige'].map(v => [v, l.filter(e => f(e) === v).length]));
   const stats = {};
@@ -242,6 +242,8 @@ const carteDe = e => e.carte ? [`### ${e.id}, ce qui décide`, '', `- **Prémiss
   `- **Ce qui la rendrait plus probable :** ${e.carte.plus}`, `- **Ce qui la rendrait moins probable :** ${e.carte.moins}`,
   ...(e.carte.sources?.length ? [`- **Sources de la carte :** ${e.carte.sources.join(', ')}`] : []), ''] : [];
 
+const rectificatifsDe = e => e.rectificatifs?.length ? [...e.rectificatifs.map(r => `- **Rectificatif du ${r.date} (${r.signale_par}) :** ${r.texte}`), ''] : [];
+
 /** Ce qui a été tenté sur une entrée (T-13, T-19), avec chaque version jugée, de la plus ancienne à la plus récente. */
 const version2 = (e, c) => e.revision ? [...e.revision.historique, e.revision].flatMap(r => uneVersion(e, r, c, r === e.revision)) : [];
 function uneVersion(e, r, c, derniere) {
@@ -285,7 +287,7 @@ function fiches() {
         ...(carte.get(e.id)?.videos.length ? [`- **Entendu dans :** ${carte.get(e.id).videos.join(', ')}`] : []),
         ...(carte.get(e.id)?.passages.length ? [`- **Textes traduits depuis un témoin ancien :** ${carte.get(e.id).passages.join(' ; ')}. Voir [[Traductions_Passages]]`] : []),
         ...(carte.get(e.id)?.affirmations.length ? [`- **Affirmations remontées à leur origine :** ${carte.get(e.id).affirmations.join(' ; ')}. Voir [[Corpus_Affirmations]]`] : []),
-        `- **Sources :** ${e.sources.join(', ')}`, '', ...version2(e, c), ...carteDe(e));
+        `- **Sources :** ${e.sources.join(', ')}`, '', ...version2(e, c), ...rectificatifsDe(e), ...carteDe(e));
     }
     texte.push('## Liens du coffre', '- [[00_INDEX]]', '- [[Dossier_Dieu_Bilan]]', '- [[04_Sources_et_References]]', '');
     writeFileSync(resolve(sortie, c.fiche + '.md'), texte.join('\n'));

@@ -178,13 +178,14 @@ async function importer() {
     const enVigueur = courante.verdict;
     // La carte « Ce qui décide » ne vaut que pour un argument ouvert.
     const carte = enVigueur === 'ouvert' ? bilan?.cartes.get(e.id) : undefined;
+    const rectificatifs = (bilan?.rectificatifs ?? []).filter(x => x.id === e.id).map(x => ({ date: x.date, texte: x.texte }));
     const avancement = enVigueur === 'attente' ? 'examen' : r && r.verdict === null ? 'verification' : enVigueur === 'litige' ? 'revoir' : 'juge';
     const entendu = (entendus.get(e.id) ?? []).sort((x, y) => x.id.localeCompare(y.id));
     const citees = [...new Set([...e.sources, ...revues])];
     return {
       id: e.id, camp: e.sens, titre: e.titre, defenseur: e.defenseur, cible, domaine: cadre.titre, domaineCode: e.lot,
       natures: e.natures, traditions: traditions(e, entendu, videoDe), verdict: enVigueur, avancement, courante, versions, tentatives,
-      changerait: e.changerait, sources: resoudre(e.id, citees), entendu, ...(carte ? { carte } : {}),
+      changerait: e.changerait, sources: resoudre(e.id, citees), entendu, ...(carte ? { carte } : {}), ...(rectificatifs.length ? { rectificatifs } : {}),
       passages: passages.filter(p => p.arguments.includes(e.id)).map(p => p.id),
       affirmations: affirmations.filter(f => f.arguments.includes(e.id)).map(f => f.id),
       voisins: ressemblances(index, texteDe.get(e.id), 5, e.id).filter(x => x.score > 0.08).map(x => x.id),

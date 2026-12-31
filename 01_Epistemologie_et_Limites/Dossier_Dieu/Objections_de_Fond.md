@@ -39,6 +39,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Avec un critère continu et deux sorts opposés, des cas très voisins peuvent recevoir des traitements extrêmes. Le désaccord porte sur la justice elle-même, selon qu’elle exige des sorts comparables ou permet une faveur inégale dès que chacun reçoit son dû.
 - **Sources :** S-5101, S-5102
 
+### O-209, ce qui décide
+
+- **Prémisses :** L'au-delà n'a que deux états, l'un très bon, l'autre très mauvais. ; Le critère de Dieu, foi ou bonté, existe par degrés ou a des cas limites. ; Il existe donc deux personnes presque pareilles de part et d'autre de la limite. ; La justice interdit de traiter très différemment des personnes presque pareilles. ; prémisse que personne ne dit : le tri est fixé une fois pour toutes, et la justice se mesure en comparant les personnes entre elles, pas seulement à leur dû.
+- **Prémisse décisive :** La justice de Dieu lui interdit de donner des sorts opposés à deux personnes presque pareilles, même si chacune reçoit au moins son dû.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Taylor-Grey Miller et Derek Haderlie, qui écrivent en théologie mormone, refusent que cette proportion s'impose au jugement divin. Si chacun garde la possibilité réelle de passer dans le meilleur état, deux voisins peuvent être séparés sans injustice. Le croyant doit alors renoncer à un tri sans retour.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Theodore Sider soutient que la justice demande des sorts proportionnés, quoi que l'on pense d'elle par ailleurs. Payer beaucoup plus pour un travail à peine meilleur serait injuste. Nos jurys coupent au hasard faute de places ou d'informations ; un Dieu sans limites n'a pas cette excuse.
+- **Ce qui la rendrait plus probable :** Montrer que nous jugeons injuste un écart énorme entre deux cas voisins même quand personne ne reçoit moins que son dû. Des études sur nos jugements de justice peuvent l'éclairer, sans prouver que Dieu y est tenu.
+- **Ce qui la rendrait moins probable :** Un cas clair où un don très inégal entre deux personnes presque pareilles n'est pas injuste, sans manque de moyens ni d'informations. Aussi : un critère juste, bien décrit, sans degrés ni cas limites, qui rendrait la règle sans effet ici.
+- **Sources de la carte :** S-5101, S-3294
+
 ## O-210 Nul ne peut être pleinement heureux au ciel en sachant son enfant en enfer
 
 **Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)

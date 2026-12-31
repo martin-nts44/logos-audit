@@ -126,6 +126,18 @@ const paragraphes = (x: string) => x.split(/\n{1,}/).filter(Boolean);
       </section>
 
       {
+        a.rectificatifs && (
+          <section class="rubrique" id="rectificatif">
+            <h2>{t.rectificatif}</h2>
+            <div class="fiche-texte">
+              <p class="petit">{t.rectificatifNote}</p>
+              {a.rectificatifs.map((r) => <p><Riche texte={r.texte} sauf={a.id} /></p>)}
+            </div>
+          </section>
+        )
+      }
+
+      {
         a.carte && (
           <section class="rubrique" id="decide">
             <h2>{t.decide}</h2>

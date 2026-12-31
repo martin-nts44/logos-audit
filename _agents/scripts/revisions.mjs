@@ -23,6 +23,7 @@
  * R-NN_a_juger.json est le texte exact lu par les juges ; R-NN_codes.json dit qui est qui ;
  * R-NN_claude.json et R-NN_codex.json sont leurs avis.
  * Session 2 (T-19) : à partir de R-12, une entrée peut être tentée une seconde fois. Sa version 3 s'ajoute, rien n'est remplacé.
+ * rectificatifs.json : erreurs de fait trouvées après le jugement, affichées sans toucher au texte jugé.
  * cartes.json : prémisses des arguments ouverts. sans_neuf.json : secondes tentatives abandonnées, faute d'élément neuf.
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -151,6 +152,8 @@ function lireAvis(nom) {
   const [a, b] = ['claude', 'codex'].map(q => new Map(lireSi(resolve(revisions, `${nom}_${q}.json`), []).map(j => [j.code, j])));
   return { codes, a, b, codeDe: new Map(Object.entries(codes).filter(([, c]) => !c.temoin).map(([k, c]) => [c.id, k])) };
 }
+/** Erreur de fait trouvée après le jugement : le texte jugé ne bouge pas, la correction s'affiche à côté. */
+const rectificatifs = () => lireSi(resolve(revisions, 'rectificatifs.json'), []);
 const cartes = () => new Map(lireSi(resolve(revisions, 'cartes.json'), []).map(c => [c.id, c]));
 const sansNeuf = () => lireSi(resolve(revisions, 'sans_neuf.json'), []);
 
@@ -374,7 +377,7 @@ export function bilan() {
   });
   const stabilite = { claude: stable(temoins.claude), codex: stable(temoins.codex) };
   const fragile = Object.values(stabilite).some(x => x !== null && x < 0.8);
-  return { entrees, tentatives, temoins, stabilite, stabiliteLots: parLot, fragile, cartes: c, sansNeuf: sansNeuf() };
+  return { entrees, tentatives, temoins, stabilite, stabiliteLots: parLot, fragile, cartes: c, sansNeuf: sansNeuf(), rectificatifs: rectificatifs() };
 }
 
 const NOM = { refute: 'Réfuté', affaibli: 'Affaibli', ouvert: 'Ouvert', tient: 'Tient', litige: 'Désaccord' };

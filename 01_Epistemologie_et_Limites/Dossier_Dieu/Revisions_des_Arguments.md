@@ -272,7 +272,7 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 
 | | Résolus au départ | Résolus à la fin |
 | :--- | ---: | ---: |
-| Contre Dieu | 132 sur 190 | 195 sur 238 |
+| Contre Dieu | 132 sur 190 | 207 sur 238 |
 | Pour Dieu | 55 sur 65 | 95 sur 113 |
 
 **Arguments nouveaux : 96** (48 contre, 48 pour), dont 96 jugés.
@@ -282,7 +282,7 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 | Contre Dieu | 5 | 17 | 8 | 12 | 6 |
 | Pour Dieu | 12 | 20 | 8 | 6 | 2 |
 
-**Second passage : 67 entrées**, 67 rejugées, 25 verdicts changent. Faits contrôlés : 197, dont 158 exacts, 38 imprécis, 1 faux, 0 non vérifiables. Cartes d'arguments ouverts : 22. Sans élément neuf : 2.
+**Second passage : 67 entrées**, 67 rejugées, 25 verdicts changent. Faits contrôlés : 197, dont 158 exacts, 38 imprécis, 1 faux, 0 non vérifiables. Cartes d'arguments ouverts : 34. Sans élément neuf : 2.
 
 Témoins, part des verdicts redonnés à l’identique :
 
@@ -371,24 +371,36 @@ Témoins, part des verdicts redonnés à l’identique :
 
 | Réf. | Argument | Prémisse décisive |
 | :--- | :--- | :--- |
+| O-002 | Dieu pouvait créer des êtres libres qui choisissent toujours le bien | Un choix peut rester vraiment libre même si Dieu l'a rendu certain en fixant d'avance le caractère de la personne. |
+| O-003 | Si l'on est libre et sans péché au ciel, pourquoi ne pas avoir créé le ciel directement ? | Une bonté formée par ses propres choix vaut tellement plus qu'une bonté reçue que cet écart justifie le mal de l'histoire. |
+| O-005 | Toute personne bonne empêcherait un crime atroce qu'elle peut arrêter sans risque | Même en sachant tout, une victime aurait toujours de bonnes raisons morales de refuser un bien obtenu au prix d'un crime atroce. |
 | O-006 | Des souffrances apparemment inutiles rendent Dieu improbable | Si un bien justifiait l’agonie du faon ou le meurtre de la fillette, nous le verrions probablement. |
 | O-007 | La douleur et le plaisir suivent la biologie, pas la morale | Un Dieu bon donnerait probablement à la douleur un rôle moral visible, en plus de son rôle biologique. |
 | O-010 | Créer par l'évolution, c'est créer par la lutte, la faim et la mort | Un tout-puissant pouvait obtenir des êtres de même valeur sans passer par des millions d’années de souffrance. |
+| O-011 | Séismes, tsunamis, épidémies : un mal sans coupable humain | Un grand bien exige qu'il arrive réellement un certain nombre de catastrophes, même quand une intervention invisible suffirait à les éviter. |
+| O-012 | Des enfants naissent pour souffrir et mourir : maladies de naissance et cancers | Dieu ne peut permettre la souffrance d'un enfant innocent que si elle est nécessaire à un bien pour cet enfant lui-même. |
 | O-014 | Auschwitz et le silence de Dieu | La bonté d’un Dieu puissant doit nous rester un peu compréhensible, même devant Auschwitz. |
 | O-015 | Dieu ferait des miracles, mais pas à Auschwitz | Un Dieu bon qui fait des miracles devrait les répartir selon l’urgence du secours, et non selon leur valeur de signe. |
 | O-016 | Même si un peu de mal est utile, il y en a beaucoup trop | De grandes masses de souffrance pouvaient disparaître sans perdre aucun bien important qui en dépende. |
 | O-025 | Et si Dieu était mauvais ? Les mêmes arguments marcheraient | Un être qui connaît parfaitement le bien, et que rien ne contraint, veut forcément ce bien. |
 | O-026 | Des gens sincères ne croient pas, sans faute de leur part | On ne peut pas commencer une relation consciente avec Dieu sans croire déjà qu’il existe. |
 | O-027 | La croyance en Dieu suit la carte du monde | Un Dieu qui veut être connu de tous ne laisserait pas cette connaissance dépendre du pays de naissance. |
+| O-029 | S’il existait, Dieu pourrait se montrer clairement | Un Dieu qui veut être connu de chacun ne laisserait jamais, même pour un temps, un chercheur sincère sans raison suffisante de croire. |
 | O-052 | Un Dieu incapable de faire le mal n’est pas tout-puissant | Pouvoir mal agir est un vrai pouvoir, et non une simple possibilité d’échouer. |
 | O-055 | Si Dieu sait d’avance ce que je ferai, je ne suis pas libre | Ce que Dieu sait de mon acte futur est déjà fixé, exactement comme un fait passé ordinaire. |
 | O-063 | Dieu sait-il quelle heure il est ? | « Il est midi maintenant » est un fait du réel lui-même, et non un simple point de vue. |
+| O-064 | Un Dieu hors du temps ne pourrait rien créer | Celui qui fait commencer une chose nouvelle doit lui-même changer, ou exister dans le temps avant elle. |
 | O-069 | Dieu aurait toujours pu créer un monde meilleur | Si l’œuvre d’un être pouvait être meilleure, l’être lui-même pouvait être meilleur. |
 | O-071 | Jésus omniscient et ignorant à la fois | Savoir et ignorer se disent de la personne entière, et jamais selon l’une de ses natures seulement. |
+| O-074 | Parfaitement juste ou parfaitement miséricordieux, pas les deux | La justice parfaite oblige à infliger toute la peine méritée ; elle n'interdit pas seulement de punir davantage. |
 | O-083 | Un univers immense et presque partout mortel n'est pas fait pour nous | Un Dieu soucieux d’abord des humains aurait fait un univers à leur échelle, en taille et en durée. |
 | O-099 | Le rasoir d'Ockham : un univers sans Dieu est plus simple | Un Dieu sans limites est une hypothèse chargée, faite de plusieurs affirmations risquées, et non une idée simple. |
 | O-141 | Jésus avait annoncé la fin pour sa génération | Dans Marc 13,30, « tout cela » comprend la fin du monde, et pas seulement la ruine du Temple. |
+| O-150 | Punir un innocent à la place des coupables est injuste | Une faute grave, avec la peine qu'elle mérite, peut être justement portée au compte d'un innocent qui se propose. |
 | O-173 | Un Dieu d'amour ne condamnerait pas l'homosexualité | Un acte sexuel aimant et consenti, qui ne fait de tort à personne, ne peut pas être moralement mauvais. |
+| O-187 | Un Dieu bienveillant aurait donné des conseils qui sauvent des vies | Un livre inspiré par un Dieu bon devrait contenir des conseils qui sauvent la vie du corps, et pas seulement ce qui sert au salut. |
+| O-202 | Selon le Coran, le soleil se couche dans une source boueuse | Dans ce verset, « il le trouva se couchant » affirme où va réellement le soleil, et ne décrit pas seulement ce que voyait le voyageur. |
+| O-209 | Deux vies presque égales ne peuvent pas mériter deux sorts opposés | La justice de Dieu lui interdit de donner des sorts opposés à deux personnes presque pareilles, même si chacune reçoit au moins son dû. |
 | P-010 | Pourquoi y a-t-il quelque chose plutôt que rien ? | Tout fait qui aurait pu ne pas être a une explication, même l’univers pris en entier. |
 | P-013 | La conscience et son accord avec le corps | Le même état du cerveau aurait pu s’accompagner d’un autre vécu, ou d’aucun. |
 | P-015 | Les vérités éternelles demandent un esprit éternel | Rien ne peut parler du monde ou le représenter sans un esprit qui le pense. |

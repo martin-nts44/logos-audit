@@ -666,6 +666,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Tout dépend de la possibilité de porter justement la faute d’un autre en se proposant à sa place. L’amende et l’exécution donnent des raisons opposées de juger ce transfert acceptable.
 - **Sources ajoutées :** S-3237, S-387, S-3238, S-3062
 
+### O-150, ce qui décide
+
+- **Prémisses :** Selon la substitution pénale, Jésus subit la peine due aux coupables. ; Jésus n'a commis aucune de ces fautes. ; Une peine grave n'est juste que pour celui qui la mérite. ; L'accord d'un volontaire ne change pas cela. ; prémisse que personne ne dit : devant Dieu comme devant nos tribunaux, la faute ne peut pas passer d'une personne à une autre.
+- **Prémisse décisive :** Une faute grave, avec la peine qu'elle mérite, peut être justement portée au compte d'un innocent qui se propose.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** William Craig répond que, selon la doctrine de l'imputation, nos fautes sont comptées au Christ : il n'est donc plus légalement innocent. Il ajoute que, même sinon, l'exigence de ne punir que le coupable peut céder devant une raison morale plus forte, le salut des humains.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** David Lewis constate, dans une ligne qui remonte à Socin, que nous refusons ce transfert pour la prison ou la mort : l'offre d'un frère paraîtrait insensée aux juges. Il note que nous l'acceptons pour l'amende, mais l'opposant peut répondre qu'une dette d'argent n'est pas une faute.
+- **Ce qui la rendrait plus probable :** Trouver des systèmes de droit réfléchis qui font porter à un volontaire la faute d'autrui, avec une peine grave, et que l'on juge justes. Craig invoque des cas de responsabilité sans faute : il faudrait montrer qu'ils vont jusque-là.
+- **Ce qui la rendrait moins probable :** Montrer que punir exprime toujours un blâme envers celui qui a agi, si bien qu'une peine subie par un autre n'est plus une punition. Montrer aussi que les cas de droit invoqués concernent des dommages ou des amendes, jamais la faute elle-même.
+- **Sources de la carte :** S-3237, S-387
+
 ## Liens du coffre
 - [[00_INDEX]]
 - [[Dossier_Dieu_Bilan]]

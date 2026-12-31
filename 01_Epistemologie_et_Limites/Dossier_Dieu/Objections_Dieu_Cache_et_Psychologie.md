@@ -208,6 +208,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Savoir que Dieu existe laisserait chacun libre de lui répondre. Le désaccord porte sur la raison qu’aurait un Dieu désireux d’être connu de différer ce savoir jusqu’au-delà de la vie de certains chercheurs sincères.
 - **Sources ajoutées :** S-135, S-3192, S-185
 
+### O-029, ce qui décide
+
+- **Prémisses :** Un Dieu tout-puissant peut donner à chaque chercheur sincère un signe suffisant. ; Ce signe ne force ni à aimer ni à obéir. ; Un Dieu qui veut être connu de chacun donnerait ce signe. ; Des personnes sincères cherchent et restent dans le doute. ; prémisse que personne ne dit : aucun bien ne justifie de faire attendre ce signe, même quelque temps ou jusqu'après la mort.
+- **Prémisse décisive :** Un Dieu qui veut être connu de chacun ne laisserait jamais, même pour un temps, un chercheur sincère sans raison suffisante de croire.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Richard Swinburne propose un bien qui demande du temps : que les humains aient une vraie responsabilité les uns envers les autres, y compris pour s'aider à connaître Dieu. Un signe donné d'emblée à chacun viderait ce rôle. Le doute sincère peut alors être permis.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** J. L. Schellenberg soutient qu'un Dieu aimant serait à tout moment ouvert à une relation avec toute personne capable. Or on ne peut pas entrer dans cette relation consciente sans croire qu'il existe. Il n'y aurait donc jamais de doute sans résistance, et il y en a.
+- **Ce qui la rendrait plus probable :** Montrer que les biens invoqués, comme l'entraide ou la liberté, peuvent tous exister à l'intérieur d'une relation où l'on sait déjà que Dieu existe. Des croyants très sûrs, et pourtant libres et solidaires, sont un indice en ce sens.
+- **Ce qui la rendrait moins probable :** Montrer qu'une certitude précoce abîme souvent la relation, ou que le doute mène plus tard à une foi meilleure. On peut étudier des parcours de vie, mais le sort de ceux qui meurent en cherchant reste hors de toute observation.
+- **Sources de la carte :** S-185
+
 ## O-030 Dieu se tait même pour ceux qui le cherchent de tout leur cœur
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)

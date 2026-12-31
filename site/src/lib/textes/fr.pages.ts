@@ -346,6 +346,8 @@ export const fiche = soigner({
   jugesNote: "Chaque juge a lu le texte sans connaître l'avis de l'auteur ni celui de l'autre juge.",
   jugeAlerte: 'Le juge a aussi signalé ceci. La remarque date du vote : elle a pu être traitée depuis.',
   jugeAncien: 'Avis remplacé',
+  rectificatif: 'Rectificatif',
+  rectificatifNote: 'Une erreur de fait a été trouvée après le jugement. Le texte lu par les juges reste tel quel, et la correction est écrite ici.',
   decide: 'Ce qui décide',
   croyant: 'Pourquoi un croyant peut garder sa position',
   incroyant: 'Pourquoi un incroyant peut garder la sienne',

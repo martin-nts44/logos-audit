@@ -315,6 +315,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Le livre traite déjà des mains et des accouchements, ce qui donne du poids à son silence. Le désaccord porte sur le conseil qu’un auteur bienveillant aurait dû inclure dans des règles rituelles et sur le secours réel qu’il aurait apporté.
 - **Sources ajoutées :** S-3210, S-3211, S-3212
 
+### O-187, ce qui décide
+
+- **Prémisses :** Un Dieu qui sait tout savait comment les maladies se transmettent. ; Une phrase simple sur les mains lavées aurait sauvé des vies. ; Un Dieu bon, auteur d'un livre saint, y aurait mis cette phrase. ; Le Lévitique parle de l'accouchement et des mains rincées, mais ne donne pas ce conseil. ; prémisse que personne ne dit : un livre saint a aussi pour rôle de protéger la vie du corps, surtout quand il règle déjà la vie quotidienne.
+- **Prémisse décisive :** Un livre inspiré par un Dieu bon devrait contenir des conseils qui sauvent la vie du corps, et pas seulement ce qui sert au salut.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Augustin, cité par Galilée, écrit à propos de la forme du ciel que l'Esprit saint n'a pas voulu enseigner des choses inutiles au salut. Un croyant peut étendre cette règle à la médecine : le silence du livre vient alors de son but, et non de l'ignorance de son auteur.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Bob Seidensticker répond que la santé du corps et l'hygiène de base ne sont pas évidentes et méritaient une mention : faire bouillir l'eau, bien placer les latrines. Un livre qui entre déjà dans tant de détails pratiques n'avait pas de raison de taire ceux qui sauvent.
+- **Ce qui la rendrait plus probable :** Montrer que les règles de pureté du livre se présentent elles-mêmes comme des règles de santé. Montrer aussi, par l'histoire et la médecine, qu'un simple lavage des mains aurait nettement réduit les morts dans un village antique.
+- **Ce qui la rendrait moins probable :** Montrer que ces règles n'ont qu'un sens rituel pour leurs premiers lecteurs, ou qu'un lavage à l'eau seule aurait peu changé. Ces deux points s'étudient. Ce qu'un Dieu bon mettrait dans un livre, en revanche, ne s'observe pas.
+- **Sources de la carte :** S-3291, S-3292
+
 ## O-188 Le bien viendrait de Dieu, et le mal seulement de moi
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)

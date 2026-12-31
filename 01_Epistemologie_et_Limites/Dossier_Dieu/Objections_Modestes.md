@@ -33,6 +33,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Retrouver chez Urwa les grandes étapes de l’hégire ne permet pas de vérifier les dialogues ni les dates de l’enfance. La précision de toute la biographie reste donc en cause.
 - **Sources :** S-5301, S-5302, S-5303, S-5304, S-5021, S-5039, S-5317
 
+- **Rectificatif du 2026-12-31 (juge Codex, calcul refait) :** « Des livres écrits 150 à 200 ans après sa mort » vaut pour les livres qui nous sont parvenus. Ibn Ishaq, dont l'ouvrage est perdu sous sa première forme, est mort en 767, soit 135 ans après Mahomet.
+
 ## O-228 « Dieu peut tout faire » est faux si on le prend au mot
 
 **Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)

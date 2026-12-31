@@ -427,6 +427,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Si le temps commence avec le monde, aucun instant antérieur ne marque une attente de Dieu. Reste à savoir si produire un effet nouveau exige pourtant un changement chez celui qui agit.
 - **Sources ajoutées :** S-3193, S-3194
 
+### O-064, ce qui décide
+
+- **Prémisses :** Le temps passe réellement et l'univers a commencé. ; Créer cet univers, c'est faire arriver quelque chose de nouveau. ; Un Dieu hors du temps ou immuable ne peut rien commencer et ne change en rien. ; Il ne peut donc pas créer un univers qui commence vraiment. ; prémisse que personne ne dit : la nouveauté d'un effet doit se retrouver, comme un changement, dans celui qui le produit.
+- **Prémisse décisive :** Celui qui fait commencer une chose nouvelle doit lui-même changer, ou exister dans le temps avant elle.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Thomas d'Aquin répond que Dieu a voulu de toute éternité un effet qui, lui, n'est pas éternel. Un artisan travaille dans le temps sur une matière déjà là. Celui qui produit le tout, y compris le temps, n'a pas à changer pour que le monde commence.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Theodore Drange répond que « créer » veut dire faire venir à l'existence, donc exister avant ce qu'on crée. Un être hors du temps n'est avant rien. Même William Craig, croyant, admet que Dieu change et entre dans le temps quand le monde apparaît.
+- **Ce qui la rendrait plus probable :** Une théorie de la cause, bien établie, où tout effet nouveau suppose un état nouveau de la cause. Aussi : une preuve que le temps passe réellement, car la difficulté est bien moindre si tous les instants existent au même titre.
+- **Ce qui la rendrait moins probable :** Une théorie cohérente où une cause sans durée a un effet daté, ou une preuve que tous les instants sont également réels. La physique du temps peut peser sur ce second point, mais elle n'observe pas une cause hors du temps.
+- **Sources de la carte :** S-3193, S-228, S-3194
+
 ## O-065 Prier un Dieu qui ne change pas est inutile
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
@@ -703,6 +713,18 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** La contradiction ne vaut que si la justice parfaite impose toujours la peine exacte, ce que le croyant peut refuser avec Anselme ou Thomas d'Aquin. Mais le tort fait aux victimes et l'inégalité entre coupables donnent des raisons sérieuses de garder cette définition.
 - **Motif de Codex :** La contradiction existe si la justice exige la peine exacte et la miséricorde sa réduction pour tous. Le désaccord porte sur la possibilité de réparer le tort de la victime tout en faisant grâce au coupable.
 - **Sources ajoutées :** S-3082, S-228, S-3288
+
+- **Rectificatif du 2026-12-31 (juge Codex, contrôlé à la source) :** La réponse dit que la solution d'Anselme « vient juste après » son objection. C'est inexact : la règle stricte se trouve dans « Pourquoi Dieu s'est fait homme » (livre I, chapitre 12), et l'idée d'une justice qui épargne se trouve dans un livre plus ancien, le « Proslogion » (chapitres 9 à 11). Les deux citations sont exactes, et l'échange d'arguments ne change pas.
+
+### O-074, ce qui décide
+
+- **Prémisses :** Dieu juge avec une justice parfaite et une miséricorde parfaite. ; Un juge parfaitement juste donne à chacun exactement la peine méritée. ; Un juge parfaitement miséricordieux donne à chacun moins que la peine méritée. ; On ne peut pas faire les deux pour la même faute. ; prémisse que personne ne dit : la peine méritée est un dû que la justice oblige à infliger, et non une limite à ne pas dépasser.
+- **Prémisse décisive :** La justice parfaite oblige à infliger toute la peine méritée ; elle n'interdit pas seulement de punir davantage.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Anselme, dans le Proslogion, soutient que Dieu épargne le méchant par justice : il est juste que celui qui est bon au plus haut point soit bon aussi envers les méchants. Sa miséricorde naît donc de sa justice, même si nous comprenons mal comment les deux s'accordent.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Theodore Drange répond que ses définitions suivent mieux le langage ordinaire. Un juge qui traite certains coupables plus doucement que d'autres, par rapport à ce qu'ils méritent, ne serait pas dit tout à fait juste. Et s'il n'épargne pas tout le monde, il n'est pas tout à fait miséricordieux.
+- **Ce qui la rendrait plus probable :** Montrer que renoncer à une peine méritée fait toujours du tort à quelqu'un, par exemple à la victime, même quand le juge est bon et le coupable repenti. Montrer aussi que la grâce est vue partout comme une entorse à la justice.
+- **Ce qui la rendrait moins probable :** Montrer qu'une grâce peut être pleinement juste, par exemple quand la victime est réparée et pardonne. Les pratiques de grâce et de justice réparatrice donnent des indices sur le sens du mot « juste », mais aucune observation ne fixe ce que serait une justice parfaite.
+- **Sources de la carte :** S-335, S-3288, S-228
 
 ## O-075 Dieu serait encore plus complexe que ce qu’il explique
 

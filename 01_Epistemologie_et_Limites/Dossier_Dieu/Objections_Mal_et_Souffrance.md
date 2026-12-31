@@ -99,6 +99,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Tout dépend de la liberté qu’aurait une personne dont le caractère reçu garantit toujours le bon choix. Si ses décisions doivent rester hors du contrôle de Dieu, la possibilité d’un monde sans faute ne garantit pas qu’il puisse le réaliser.
 - **Sources ajoutées :** S-3185, S-166
 
+### O-002, ce qui décide
+
+- **Prémisses :** Une personne libre peut choisir le bien à chaque fois. ; Un monde où tous choisissent toujours librement le bien est donc possible. ; Un tout-puissant peut obtenir ce monde, par exemple en donnant à chacun un caractère bon. ; Un Dieu bon préférerait ce monde au nôtre. ; prémisse que personne ne dit : un choix reste libre, au sens qui compte, même quand un autre a fixé d'avance ce qui le rend certain.
+- **Prémisse décisive :** Un choix peut rester vraiment libre même si Dieu l'a rendu certain en fixant d'avance le caractère de la personne.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Alvin Plantinga répond qu'un monde contenant du bien moral est une œuvre commune : il faut l'accord non forcé des créatures. Si Dieu fixe le résultat, l'accord n'est plus le leur. Un monde sans faute reste possible, mais l'obtenir ne dépend pas de Dieu seul.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** John L. Mackie répond que, si choisir librement le bien une fois est possible, le choisir chaque fois l'est aussi. Dieu n'avait donc pas à choisir entre des automates et des êtres qui fautent : il pouvait créer des êtres libres qui agissent toujours bien.
+- **Ce qui la rendrait plus probable :** Une analyse solide de la responsabilité montrant qu'on mérite éloge ou blâme pour des actes issus d'un caractère reçu d'un autre. Aussi : montrer que les élus au ciel, ou Dieu, sont libres au même sens que nous sans pouvoir mal agir.
+- **Ce qui la rendrait moins probable :** Un argument montrant que celui dont un autre a fixé le caractère exprès n'est pas l'auteur de ses choix, même s'il agit comme il veut. Aucune observation ne peut trancher seule : la question porte sur ce que « libre » doit vouloir dire.
+- **Sources de la carte :** S-161, S-160
+
 ## O-003 Si l'on est libre et sans péché au ciel, pourquoi ne pas avoir créé le ciel directement ?
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
@@ -142,6 +152,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Le cas des enfants baptisés montre qu'un bonheur parfait sans épreuve est possible dans cette foi. Reste à savoir si une histoire de choix et de luttes vaut son prix en souffrance, et ce jugement de valeur sépare raisonnablement les deux camps.
 - **Motif de Codex :** Le cas des enfants baptisés montre que l’épreuve personnelle peut manquer au bonheur parfait. Reste à savoir si les biens acquis en traversant des épreuves peuvent justifier leur coût pour d’autres personnes.
 - **Sources ajoutées :** S-3186, S-3187
+
+### O-003, ce qui décide
+
+- **Prémisses :** Les élus au ciel sont libres, heureux et ne pèchent plus. ; Selon l'Église catholique, des enfants baptisés morts avant tout choix y sont déjà. ; Un bonheur parfait sans épreuve est donc possible. ; Un Dieu bon choisirait ce départ s'il ne coûtait aucun bien assez grand. ; prémisse que personne ne dit : ce qu'une histoire de choix et de luttes ajoute ne vaut pas le mal qu'elle coûte.
+- **Prémisse décisive :** Une bonté formée par ses propres choix vaut tellement plus qu'une bonté reçue que cet écart justifie le mal de l'histoire.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** John Hick soutient que la bonté de celui qui a affronté puis dominé la tentation est plus riche et plus précieuse que celle d'un être créé d'emblée innocent ou vertueux. Commencer par le ciel aurait donc fait perdre un grand bien, même avec des gens heureux.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Michael Tooley répond que rien n'oblige un monde à contenir des souffrances atroces pour offrir de quoi former un caractère. De plus, cette explication ne rend pas compte de ce qu'endurent de jeunes enfants innocents. Le prix dépasse donc ce que le but demandait.
+- **Ce qui la rendrait plus probable :** Montrer qu'un bien précis, comme la fidélité dans l'épreuve, ne peut pas exister chez des êtres créés bons, et qu'il exige des maux aussi graves que ceux de l'histoire. Des enquêtes peuvent dire si l'épreuve forme le caractère, pas si cela vaut ce prix.
+- **Ce qui la rendrait moins probable :** Montrer que des épreuves bien plus légères forment un caractère aussi solide, ou que les grandes souffrances brisent plus souvent qu'elles ne forment. Aussi : admettre qu'il ne manque rien d'important aux enfants morts tôt et déjà au ciel.
+- **Sources de la carte :** S-160
 
 ## O-004 Des milliards de bébés morts : l'épreuve terrestre n'est donc pas nécessaire
 
@@ -229,6 +249,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** Tout dépend de la règle selon laquelle la victime aurait de bonnes raisons de refuser, et de son application à un Dieu qui peut tout réparer. Un camp y voit le sens ordinaire du mot « bon », l'autre peut raisonnablement le contester.
 - **Motif de Codex :** Pouvoir réparer le tort ne suffit pas à autoriser le crime. Le désaccord décisif est de savoir si le consentement pleinement éclairé de la victime pourrait justifier de laisser arriver un mal évitable.
 - **Sources ajoutées :** S-167, S-3188, S-3189
+
+### O-005, ce qui décide
+
+- **Prémisses :** Une personne bonne qui peut arrêter sans risque un crime atroce l'arrête. ; Un tout-puissant peut toujours arrêter les conséquences d'un tel crime. ; Les biens qu'on peut donner autrement ne justifient pas de laisser faire. ; Les biens qui exigent le crime ne le justifient pas non plus, car on aurait de bonnes raisons morales de les refuser. ; prémisse que personne ne dit : ce refus resterait le bon choix même pour une victime qui saurait tout et serait comblée ensuite.
+- **Prémisse décisive :** Même en sachant tout, une victime aurait toujours de bonnes raisons morales de refuser un bien obtenu au prix d'un crime atroce.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Robin Collins décrit des cas où cette règle échouerait : des personnes qui auraient accepté d'avance une vie exposée au mal, ou des victimes qui, pleinement informées dans l'au-delà, approuveraient librement. Si un seul de ces cas est moralement acceptable, la démonstration s'arrête.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** James Sterba répond que Dieu pouvait offrir une vie décente et d'aussi bonnes occasions de grandir sans ces atrocités. Dans l'au-delà, les victimes le sauraient. Il serait donc déraisonnable de leur part d'accepter l'échange, même en regardant leur vie en arrière.
+- **Ce qui la rendrait plus probable :** Montrer que tout grand bien offert aux victimes, comme l'amitié de Dieu, pouvait être donné sans le crime. Montrer aussi qu'on ne peut pas consentir validement à une atrocité subie par soi-même enfant.
+- **Ce qui la rendrait moins probable :** Un exemple admis par les deux camps où une personne informée et libre a raison d'accepter une atrocité pour un bien, et non pour éviter un mal pire. Les témoignages de victimes éclairent la question ; l'accord d'une victime qui saurait tout n'est pas observable.
+- **Sources de la carte :** S-3188, S-3189
 
 ## O-006 Des souffrances apparemment inutiles rendent Dieu improbable
 
@@ -442,6 +472,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Un glissement lent rend concevable une catastrophe évitée sans perturber les prévisions humaines. Reste à savoir si la valeur d’un monde exposé à des dangers réels peut justifier de laisser survenir ce désastre précis.
 - **Sources ajoutées :** S-3213, S-160, S-3214
 
+### O-011, ce qui décide
+
+- **Prémisses :** Des séismes et des tsunamis tuent en masse sans qu'aucun humain les ait voulus. ; Un tout-puissant pouvait en empêcher certains sans que personne ne le remarque. ; Un Dieu bon empêche un mal immense s'il n'a pas de raison suffisante de le laisser. ; prémisse que personne ne dit : aucun grand bien ne dépend de la quantité totale de catastrophes réelles, seulement de lois assez stables à nos yeux.
+- **Prémisse décisive :** Un grand bien exige qu'il arrive réellement un certain nombre de catastrophes, même quand une intervention invisible suffirait à les éviter.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Peter van Inwagen propose de ne pas chercher une raison pour chaque malheur. Il se peut qu'un grand bien demande une certaine quantité de maux terribles dans le monde. Chaque désastre était alors évitable, mais Dieu ne pouvait pas les éviter tous sans perdre ce bien.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Michael Tooley répond que des interventions non détectées pouvaient empêcher des séismes ou le tsunami de 2004 sans gêner l'action humaine. Quant à l'idée d'un niveau de mal nécessaire, personne n'a selon lui de raison de croire qu'un désastre de moins le ferait franchir.
+- **Ce qui la rendrait plus probable :** Nommer ce bien et montrer pourquoi il disparaît si les désastres diminuent. Par exemple, prouver que le courage, l'entraide ou la connaissance du danger exigent des catastrophes de cette taille, et non de plus petites.
+- **Ce qui la rendrait moins probable :** Constater que des régions ou des époques peu touchées par les désastres ne perdent aucun grand bien moral ou humain. L'observation peut affaiblir un bien nommé, mais elle ne peut pas exclure un bien inconnu.
+- **Sources de la carte :** S-160
+
 ## O-012 Des enfants naissent pour souffrir et mourir : maladies de naissance et cancers
 
 **Verdict de la version 1 :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
@@ -485,6 +525,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Claude :** L'argument exige que le bien obtenu soit pour l'enfant lui-même ; la réponse admet un mal prévu sans être voulu, au nom de lois générales. Aucune de ces deux règles morales n'est démontrée, et chacune a de sérieux défenseurs.
 - **Motif de Codex :** Le débat porte sur le droit de laisser un enfant subir un mal prévisible pour préserver des lois bonnes pour tous. Une vie heureuse ensuite ne règle pas cette question, et les deux camps ne donnent pas la même portée au devoir de protéger chacun.
 - **Sources ajoutées :** S-3190, S-3191
+
+### O-012, ce qui décide
+
+- **Prémisses :** Des enfants meurent de maladies de naissance sans faute, sans agresseur et sans leçon possible pour eux. ; Un tout-puissant pouvait l'empêcher, puisqu'il a choisi les lois de la nature. ; Un bien donné ensuite à l'enfant ne rend pas sa maladie nécessaire. ; Un bien qui profite à d'autres ne justifie pas de la permettre. ; prémisse que personne ne dit : Dieu doit à chaque enfant une justification qui vaille pour lui, et pas seulement pour l'ensemble du monde.
+- **Prémisse décisive :** Dieu ne peut permettre la souffrance d'un enfant innocent que si elle est nécessaire à un bien pour cet enfant lui-même.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Bruce Reichenbach explique les maux naturels comme les effets inévitables des lois qui gouvernent la création. Dans cette approche, la maladie n'est pas un outil choisi contre l'enfant. La raison de la permettre tient à un monde réglé, bon pour tous, et non à un gain propre à chaque malade.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Stephen Maitzen défend cette règle : seul le bien de celui qui souffre pourrait justifier un Dieu parfait. Il en tire un conflit avec la morale ordinaire. Si chaque souffrance d'enfant servait à l'enfant, pourquoi aurions-nous le devoir si clair de l'empêcher ?
+- **Ce qui la rendrait plus probable :** Montrer que nos jugements moraux les plus sûrs condamnent toujours celui qui laisse souffrir un enfant pour le bien d'autrui, même sans le vouloir et même pour un bien immense. Des cas de médecine ou de secours peuvent servir de test.
+- **Ce qui la rendrait moins probable :** Un cas admis par les deux camps où il est juste de laisser un innocent subir un mal prévu pour préserver un ordre utile à tous, sans gain pour lui, et alors qu'on pouvait faire autrement. Aucune mesure ne tranche : c'est une règle morale.
+- **Sources de la carte :** S-3083, S-3191
 
 ## O-013 Certains maux détruisent le sens d'une vie entière
 
