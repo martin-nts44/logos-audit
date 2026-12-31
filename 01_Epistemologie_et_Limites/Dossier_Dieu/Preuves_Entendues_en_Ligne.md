@@ -16,11 +16,11 @@ tags: [recherche, dieu, dossier, pour]
 | Réf. | Argument | Verdict |
 | :--- | :--- | :--- |
 | P-051 | L’univers s’use, il ne peut donc pas exister depuis toujours | Affaibli |
-| P-052 | On ne peut pas traverser un passé infini, instant après instant | Affaibli |
+| P-052 | On ne peut pas traverser un passé infini, instant après instant | Réfuté (version 2) |
 | P-053 | L’idée d’infini ne peut venir que d’un être infini (Descartes) | Affaibli (version 2) |
 | P-054 | « Je suis celui qui suis » : le nom donné à Moïse serait déjà l’être nécessaire | Affaibli |
 | P-055 | Les visions désigneraient un seul camp : Jésus et Marie, jamais Mahomet ni Bouddha | Affaibli |
-| P-056 | Celui qui dit « je suis la vérité » dit vrai ou il est fou | Affaibli |
+| P-056 | Celui qui dit « je suis la vérité » dit vrai ou il est fou | Affaibli (version 2) |
 | P-057 | Au Sinaï, tout un peuple a vu : on ne peut pas inventer une mémoire nationale | Affaibli |
 | P-058 | La science change sans cesse, elle ne peut donc pas juger la foi | Affaibli |
 | P-059 | Deux niveaux de réalité : l’absolu, et le Dieu que l’on prie | Tient (version 2) |
@@ -45,7 +45,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-052 On ne peut pas traverser un passé infini, instant après instant
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** L’impossibilité d’un passé sans commencement, à cause de la traversée pas à pas, et non des paradoxes sur la taille de l’infini
 - **L'argument** (Jean Philopon, puis al-Kindi (IXe siècle) ; de nos jours William Lane Craig (depuis 1979)) : Le passé s’est formé pas à pas : une seconde, puis une autre, puis une autre. Or une suite formée ainsi n’est jamais une infinité achevée, car on peut toujours ajouter un pas. Si le passé était infini, une infinité de secondes aurait pourtant fini de s’écouler pour que le présent arrive. Imaginons quelqu’un qui compte à rebours depuis toujours et finit aujourd’hui : pourquoi pas hier, ou l’an dernier ? Il avait déjà eu un temps infini. Le passé est donc fini. L’argument ne dit pas que l’infini est absurde partout, seulement qu’on ne peut pas l’achever pas à pas.
@@ -59,7 +59,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-052, version 2 (lot R-13)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Réfuté (Claude : réfuté ; Codex : réfuté). Il change.
 
 - **Résumé de la tentative :** L'argument garde son texte. L'attaque donne un contre-modèle simple à la phrase centrale. La défense l'admet et garde l'énigme du compte à rebours, qui relève d'un autre principe.
 - **Élément neuf :** Un contre-exemple exact à la phrase « car on peut toujours ajouter un pas » : les nombres …, -3, -2, -1, 0. Et la cohérence de tous les comptes décalés est vérifiée en Lean (Passe_Infini.lean) : la logique seule n'exclut rien.
@@ -69,6 +69,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Défense tentée :** Une suite formée pas à pas depuis un départ n'est jamais infinie. Un passé sans départ échappe à cette règle, mais il laisse une énigme : un compte à rebours mené depuis toujours finit aujourd'hui, alors qu'un compte décalé d'un jour serait tout aussi cohérent. Rien dans son histoire ne dit pourquoi aujourd'hui. Si tout fait de ce genre a une explication, un passé formé ainsi, sans commencement, devient difficile à admettre.
 - **Faits contrôlés :** Morriston : de l'impossibilité de finir une infinité en partant d'un membre, il suit seulement qu'une série infinie ne peut pas être formée par une addition qui a un premier membre. [exact] ; Malpass admet qu'il y a quelque chose d'assez étrange à avoir toujours compté à rebours sans jamais avoir commencé ; il ajoute qu'invoquer ici le principe « on ne peut achever que ce qu'on a commencé » semble être une pétition de principe. [imprécis] ; Morriston répond que l'impossibilité ne vaut que pour une suite ajoutée à partir d'un premier membre, et demande pourquoi une suite sans premier membre ne pourrait pas être formée ainsi. [exact]
 - **Motif de Claude :** Pouvoir toujours ajouter un pas montre qu'une suite n'a pas de fin, pas qu'elle est finie : la preuve suppose un premier pas, donc ce qu'elle devait montrer. La réplique reconnaît qu'il n'y a pas de contradiction et se replie sur un autre principe, celui de raison.
+- **Motif de Codex :** La suite des entiers négatifs jusqu’à zéro est déjà infinie et on peut encore lui ajouter un terme. L’objection sur la date du dernier pas demande une explication sans montrer que la traversée est impossible.
 - **Sources ajoutées :** S-499, S-025
 
 ## P-053 L’idée d’infini ne peut venir que d’un être infini (Descartes)
@@ -129,7 +130,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-056 Celui qui dit « je suis la vérité » dit vrai ou il est fou
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** La divinité de Jésus, déduite de ce qu’il a dit de lui-même
 - **L'argument** (C. S. Lewis, Mere Christianity (1952) ; version retravaillée par le philosophe Stephen T. Davis (2006)) : Dans les Évangiles, Jésus pardonne des péchés commis contre d’autres, dit avoir toujours existé et annonce qu’il jugera le monde. En Jean 14, 6, il se dit « le chemin, la vérité et la vie ». Un simple homme qui parle ainsi n’est pas un grand sage. Ou bien il ment, et il est mauvais ; ou bien il se trompe à ce point, et il est fou ; ou bien il dit vrai. Or ni sa vie ni son enseignement ne font penser à un menteur ou à un fou. Le plus raisonnable est donc de le croire. On peut rejeter Jésus, mais pas le garder comme simple maître de morale.
@@ -143,7 +144,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-056, version 2 (lot R-14)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'argument compte maintenant les portes oubliées, l'erreur sincère et les paroles prêtées, et s'appuie sur Marc. La conclusion ne change pas. L'attaque montre que ces portes restent ouvertes.
 - **Élément neuf :** Marc 2, 6-8 et 14, 61-64 lus en grec : l'appui passe de Jean à Marc, plus ancien, et une erreur est corrigée (les scribes pensent au blasphème, ils ne crient pas). Et la version par comparaison des explications (Matthew Frise, 2013).
@@ -154,6 +155,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Défense tentée :** Sans l'Évangile de Jean, Marc suffit à poser le problème. Jésus y pardonne les péchés d'un homme (2, 5-10), puis répond au grand prêtre « Je le suis » et annonce qu'on le verra siéger à la droite de la Puissance et venir avec les nuées (14, 62). On le juge blasphémateur. Se tromper à ce point sur soi n'est pas une erreur ordinaire. Or il paraît lucide et bon : le croire est raisonnable.
 - **Faits contrôlés :** Matthew Frise critique l'argument par élimination de Stephen Davis et esquisse à la place un argument par la meilleure explication. [exact] ; En Marc 14, 62, Jésus répond « Je le suis » à la question sur le Christ, Fils du Béni, puis annonce le Fils de l'homme assis à la droite de la Puissance et venant avec les nuées. Le grand prêtre parle de blasphème (14, 64). Ici « Egō eimi » répond à une question ; ce n'est pas à lui seul le nom divin. [exact] ; En Marc 2, 6-8, ce sont des scribes qui se demandent en eux-mêmes qui peut pardonner les péchés sinon Dieu seul ; ils ne crient pas. [exact]
 - **Motif de Claude :** Deux explications restent possibles : des paroles arrangées par les Évangiles et une erreur sincère, donc « il dit vrai » n'est pas obtenu par élimination. Marc appuie tout de même une forte revendication d'autorité, qui gêne l'image du simple maître de morale.
+- **Motif de Codex :** Dans Marc, le pouvoir de pardonner peut être compris comme une autorité reçue de Dieu. Même si les paroles sont authentiques, l’équilibre apparent de Jésus ne suffit pas à exclure une erreur sincère sur sa mission.
 - **Sources ajoutées :** S-3224, S-3225, S-3226
 
 ## P-057 Au Sinaï, tout un peuple a vu : on ne peut pas inventer une mémoire nationale

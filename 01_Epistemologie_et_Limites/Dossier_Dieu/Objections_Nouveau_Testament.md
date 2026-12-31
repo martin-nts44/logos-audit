@@ -15,13 +15,13 @@ tags: [recherche, dieu, dossier, contre]
 
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
-| O-126 | Jésus n’a jamais existé | Affaibli |
+| O-126 | Jésus n’a jamais existé | Affaibli (version 2) |
 | O-127 | Jésus serait une copie d’Horus, de Mithra ou d’Osiris | Réfuté |
 | O-128 | Aucun historien de son temps ne parle de Jésus | Affaibli |
 | O-129 | Le passage de Josèphe sur Jésus serait un faux | Affaibli |
 | O-130 | Matthieu détourne les prophéties de leur sens | Tient (version 2) |
 | O-131 | Les Évangiles sont anonymes et tardifs | Tient (version 2) |
-| O-132 | Les récits de la résurrection se contredisent | Juges en désaccord (version 2) |
+| O-132 | Les récits de la résurrection se contredisent | Ouvert (version 3) |
 | O-133 | Judas meurt de deux façons différentes | Affaibli |
 | O-134 | Les deux généalogies de Jésus ne concordent pas | Tient (version 2) |
 | O-135 | Le recensement de Quirinius est mal daté | Tient (version 2) |
@@ -34,16 +34,16 @@ tags: [recherche, dieu, dossier, contre]
 | O-142 | Constantin et Nicée auraient inventé la divinité de Jésus et choisi la Bible | Réfuté |
 | O-143 | La divinité de Jésus aurait grandi avec le temps | Affaibli |
 | O-144 | L’Église aurait caché les autres évangiles | Affaibli |
-| O-145 | Tombeau vide et apparitions : vol, erreur ou visions de deuil | Ouvert (version 2) |
+| O-145 | Tombeau vide et apparitions : vol, erreur ou visions de deuil | Tient (version 3) |
 | O-146 | Aucun témoignage ne suffit pour croire un miracle | Affaibli |
 | O-147 | D’autres faiseurs de miracles antiques : Apollonios, Vespasien | Affaibli |
 | O-148 | Le martyre des apôtres est mal attesté | Tient (version 2) |
 | O-149 | La Trinité n’est pas dans la Bible | Affaibli (version 2) |
-| O-150 | Punir un innocent à la place des coupables est injuste | Tient (version 2) |
+| O-150 | Punir un innocent à la place des coupables est injuste | Ouvert (version 3) |
 
 ## O-126 Jésus n’a jamais existé
 
-**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** Existence historique de Jésus, base de toute la foi chrétienne
 - **L'objection** (Bruno Bauer (XIXe siècle), Arthur Drews, G. A. Wells, Robert Price, Richard Carrier (XXIe siècle)) : Aucun texte écrit du vivant de Jésus ne parle de lui. Les lettres de Paul, plus anciennes que les Évangiles, disent très peu de sa vie. Selon la version la plus travaillée, celle de Richard Carrier, les premiers chrétiens croyaient en un être céleste, que l’on a ensuite placé dans l’histoire. Certains ajoutent que le village de Nazareth n’existait pas à cette époque.
@@ -59,7 +59,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-126, version 2 (lot R-15)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : réfuté ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'argument est mis à jour : Nazareth, réfuté par les fouilles, en sort ; la lecture de « frère du Seigneur » y entre. L'attaque montre que la conclusion dépasse même son meilleur défenseur.
 - **Élément neuf :** Les aveux de Richard Carrier, son meilleur défenseur : jusqu'à une chance sur trois que Jésus ait existé selon ses estimations prudentes, et Galates 1, 19 compté comme un indice en faveur de son existence.
@@ -70,6 +70,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Aucun texte écrit du vivant de Jésus ne parle de lui. Paul, notre plus ancien témoin, dit très peu de sa vie et tient son message d'une révélation. Selon Richard Carrier, les premiers chrétiens croyaient en un être céleste, placé ensuite dans l'histoire. « Frère du Seigneur » (Galates 1,19) désignerait un chrétien qui n'est pas apôtre, sens possible puisque Paul appelle très souvent « frères » les croyants. Jésus n'aurait donc pas existé.
 - **Faits contrôlés :** Carrier donne au plus une chance sur trois à l'existence de Jésus avec des probabilités qu'il juge bien trop généreuses, environ une sur 12 000 avec celles qu'il croit plus réalistes, et dit que l'inexistence n'est certaine dans aucun cas. [exact] ; Carrier écrit que l'argument « Paul connaissait Jacques, frère de Jésus » est le meilleur indice en faveur de l'existence, qu'il compte à 2 contre 1 dans OHJ, mais il ajoute aussitôt qu'il conteste la solidité de la prémisse (le sens biologique de « frère ») ; le 2 contre 1 est une concession a fortiori contre sa propre thèse. [imprécis] ; Carrier concède, en raisonnant a fortiori (contre lui-même), que Galates 1,19 (grec : Iakōbon ton adelphon tou Kyriou, « Jacques le frère du Seigneur ») pourrait être deux fois plus probable si Jésus a existé, malgré l'ambiguïté du texte. Citation lue chez Vridar, non dans le livre. [exact] ; En 1 Corinthiens 9,5, Paul nomme « les frères du Seigneur » (hoi adelphoi tou Kyriou) à côté des autres apôtres et de Céphas. [exact]
 - **Motif de Claude :** Conclure que Jésus n'a jamais existé à partir du silence des textes et d'une lecture seulement possible de Galates 1,19 n'est pas un raisonnement valide. La réplique admet que la thèse n'est pas établie, et 1 Corinthiens 9,5 s'explique plus simplement par de vrais frères.
+- **Motif de Codex :** Le silence des contemporains laisse peu de traces à examiner. La lecture familiale de « frères du Seigneur » explique pourquoi Paul les distingue des autres croyants, ce que la thèse céleste peine à expliquer.
 - **Sources ajoutées :** S-3233, S-3234, S-3235, S-3236
 
 ## O-127 Jésus serait une copie d’Horus, de Mithra ou d’Osiris
@@ -206,7 +207,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-132, version 3 (lot R-12)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il change.
 
 - **Résumé de la tentative :** L'attaque montre que l'argument coupait Jean au milieu et s'appuyait sur l'ordre de rester à Jérusalem, que les quarante jours desserrent. La défense recentre tout sur Marie de Magdala, chez Matthieu et chez Jean.
 - **Élément neuf :** Lecture suivie du grec : en Matthieu 28,1 à 9, le groupe qui rencontre Jésus en chemin comprend Marie de Magdala, sans changement de sujet ; en Jean 20,2 et 20,14, la même Marie dit qu'on a enlevé le corps et ne reconnaît pas Jésus. L'harmoniste John Wenham admet que Matthieu lu seul désigne les deux Marie.
@@ -217,6 +218,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Chez Matthieu, Marie de Magdala et l'autre Marie entendent l'ange annoncer la résurrection, courent prévenir les disciples, et Jésus vient à leur rencontre avant qu'elles arrivent. Chez Jean, Marie arrive chez Pierre en disant qu'on a enlevé le corps, puis prend Jésus pour le jardinier. Lus simplement, les deux récits ne peuvent pas être vrais ensemble. L'exactitude de chaque détail ne tient qu'en corrigeant l'un par l'autre.
 - **Faits contrôlés :** En Jean 20,2 Marie court prévenir Pierre et l'autre disciple ; en 20,12, revenue au tombeau, elle voit deux anges en blanc. En 20,2 elle dit « nous ne savons pas » (οἴδαμεν), au pluriel. [exact] ; Marc 1,44 a la même construction à double négation, mais en défense (μηδενὶ μηδὲν εἴπῃς, « ne dis rien à personne »), suivie de l'ordre d'aller se montrer au prêtre ; Marc 16,8 est un récit avec l'autre négation (οὐδενὶ οὐδὲν εἶπον, « elles ne dirent rien à personne »). [imprécis] ; Matthieu 28,1 nomme Marie de Magdala et l'autre Marie ; en 28,8 elles courent l'annoncer aux disciples, et en 28,9 Jésus vient à leur rencontre (ὑπήντησεν αὐταῖς), sans changement de groupe signalé. Marc 16,8 dit en revanche qu'elles « ne dirent rien à personne ». [exact] ; Wenham écrit qu'avec Matthieu seul on prendrait « les femmes » pour les deux Marie, mais qu'il y avait sans doute cinq femmes et que Marie de Magdala est partie avant que les femmes n'entrent au tombeau. [exact]
 - **Motif de Claude :** La lecture naturelle de Matthieu place Marie de Magdala dans la rencontre en chemin, ce qui s'accorde mal avec Jean. Mais il n'y a pas de contradiction mot pour mot : tout dépend de savoir si un récit qui abrège sans prévenir reste « exact ».
+- **Motif de Codex :** La suite du récit de Matthieu laisse naturellement les deux Marie ensemble. Supposer un départ passé sous silence rend la lecture difficile, mais une omission ne suffit pas à prouver qu’un détail est faux.
 - **Sources ajoutées :** S-3174, S-3175, S-3176, S-3177
 
 ## O-133 Judas meurt de deux façons différentes
@@ -518,7 +520,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-145, version 3 (lot R-13)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : ouvert ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** L'attaque exige de comparer toutes les causes réunies. La défense l'accepte, et rappelle que la résurrection a elle aussi une probabilité de départ, qui dépend de ce que l'on croit déjà.
 - **Élément neuf :** Un calcul explicite compare les ensembles au lieu de comparer chaque cause seule ; Jean 20 montre que l'enlèvement du corps est la première explication de Marie de Magdala ; et le Digeste (48.24) lu en latin donne la règle romaine et son exception.
@@ -529,6 +531,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Une suite de causes connues suffit peut-être : un corps déplacé, une ou deux visions, puis des récits qui grandissent. La première étape n'est pas une invention moderne : dans l'évangile de Jean, Marie de Magdala pense d'abord qu'on a emporté le corps. Et Paul range sa propre expérience, appelée « vision » dans les Actes, avec les autres apparitions, sous le même verbe grec. L'histoire seule n'oblige donc pas à conclure à une résurrection.
 - **Faits contrôlés :** Paul (Digeste 48.24.3) : les corps des suppliciés (animadversorum) doivent être donnés à quiconque les demande (danda sunt) pour la sépulture. Ulpien (48.24.1) : on ne les refuse pas aux parents, mais de son temps ils ne sont ensevelis que sur demande accordée, et parfois on ne l'accorde pas (nonnumquam non permittitur), surtout pour les condamnés de lèse-majesté. [exact] ; Dans Jean 20, Marie de Magdala dit deux fois qu'on a enlevé le corps, puis demande à celui qu'elle prend pour le jardinier s'il l'a emporté. [exact] ; Allison croit personnellement à la résurrection, mais juge que les données purement historiques ne sont ni assez bonnes pour rendre l'incroyance déraisonnable, ni assez mauvaises pour rendre la foi intenable. Cité par Loke, qui le critique et juge intenable son hypothèse sceptique. [exact]
 - **Motif de Claude :** La réponse montre que la réunion des causes ordinaires a un coût, la réplique que la résurrection en a un aussi. La comparaison dépend de la probabilité donnée d'avance à un Dieu qui agit, sur laquelle les deux camps diffèrent raisonnablement.
+- **Motif de Codex :** Le calcul proposé pour les explications ordinaires reste un exemple et ne donne aucun chiffre comparable pour la résurrection. Sans hypothèse supplémentaire sur une intervention divine, les récits ne suffisent pas à départager ces explications.
 - **Sources ajoutées :** S-3198, S-3199, S-3200
 
 ## O-146 Aucun témoignage ne suffit pour croire un miracle
@@ -649,7 +652,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-150, version 3 (lot R-15)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il change.
 
 - **Résumé de la tentative :** La raison qui visait à côté est retirée. L'argument repose maintenant sur l'injustice du remplacement et sur l'opposition entre être payé et pardonner. L'attaque répond par la faute comptée au Christ.
 - **Élément neuf :** David Lewis lu jusqu'au bout (1997) : son exemple de l'amende n'est pas, dit-il, une défense de la substitution pénale. Et le catéchisme des disciples de Socin : celui qui est payé n'a rien pardonné. Du côté de l'attaque : « avoir commis la faute » n'est pas « devoir encore une peine ».
@@ -660,6 +663,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Dans la substitution pénale stricte, Dieu inflige à Jésus la peine due aux coupables. Or une peine n'est pas une simple perte : elle répond à la faute de celui qui la subit. Appliquée à un innocent, même volontaire, elle est injuste. De plus, celui qui a reçu tout le paiement n'a plus rien à remettre : si la peine est entièrement payée, Dieu ne pardonne pas, il encaisse. Et s'il peut pardonner, cette mort n'était pas exigée par la justice.
 - **Faits contrôlés :** Craig définit la substitution pénale par la peine que nous ne méritons plus ; il répond notamment que le Christ n'était pas légalement innocent selon la doctrine de l'imputation, et que les exigences prima facie de la justice rétributive pouvaient céder devant des raisons morales plus fortes (il ajoute d'autres réponses). [exact] ; À propos de l'expiation (purification de la faute), l'encyclopédie dit que « guilt » n'y désigne ni le sentiment ni le seul fait d'avoir mal agi, mais un statut objectif ; Craig l'analyse comme une passibilité de peine, et l'on peut aussi l'analyser comme une dette morale envers la victime (Radzik). [imprécis] ; Le catéchisme de Rakow dit que celui qui est rendu propice ou apaisé peut remettre une grande partie de son droit, tandis que celui qui a reçu satisfaction (au sens contesté) ne remet rien. [exact] ; Lewis examine une explication possible de nos hésitations et la rejette : si nous refusions fermement la substitution pénale, il faudrait juger les amendes insatisfaisantes plutôt qu'abandonner l'objection ; or ce mécontentement ne se manifeste pas. Il s'en sert donc pour mettre en doute que nous soyons fermement contre la substitution pénale. [imprécis]
 - **Motif de Claude :** L'objection suppose qu'une peine grave ne se transfère jamais, même à un volontaire, et la défense suppose que nos fautes peuvent être comptées au Christ. Chaque camp refuse la prémisse de l'autre avec des raisons sérieuses.
+- **Motif de Codex :** Tout dépend de la possibilité de porter justement la faute d’un autre en se proposant à sa place. L’amende et l’exécution donnent des raisons opposées de juger ce transfert acceptable.
 - **Sources ajoutées :** S-3237, S-387, S-3238, S-3062
 
 ## Liens du coffre

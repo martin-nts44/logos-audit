@@ -1,0 +1,8 @@
+[
+{"code":"N0301","verdict":"tient","motif":"Pie XI invoque la place du Christ à la tête de l’Église pour justifier celle du mari dans le couple. Les limites qu’il impose au mari laissent subsister cette primauté.","alerte":""},
+{"code":"N0302","verdict":"tient","motif":"Ignorer comment la vie a commencé ne permet pas d’écarter toute voie naturelle. Proposer une intelligence comme cause possible laisse entière la question de sa nécessité.","alerte":""},
+{"code":"N0303","verdict":"affaibli","motif":"La ressemblance avec les chefs de famille peut expliquer le choix du titre de Père même si Dieu existe. Pour que la comparaison avec la carte porte, il faudrait déjà savoir que ses auteurs n’ont rien connu de ce qu’ils décrivent.","alerte":"L’affirmation que le Dieu des monothéismes est appelé Père généralise à tort ce titre au Coran."},
+{"code":"N0304","verdict":"affaibli","motif":"Les étapes obtenues séparément donnent des raisons de poursuivre la piste chimique. Leur nombre ne dit pas avec quelle probabilité elles ont pu s’enchaîner dans les conditions d’origine.","alerte":""},
+{"code":"N0305","verdict":"affaibli","motif":"Une âme qui agit sur le cerveau devrait avoir des effets physiques. La précision des expériences citées ne suffit pas à montrer qu’elles auraient détecté tout effet de ce genre dans un cerveau vivant.","alerte":""},
+{"code":"N0306","verdict":"ouvert","motif":"Les lésions rendent la perte définitive de la mémoire plausible si le cerveau la produit. La dépendance pendant la vie était aussi prévue par une théorie ancienne de l’âme, et les deux camps divergent sur ce qu’elle laisse attendre après la mort.","alerte":""}
+]

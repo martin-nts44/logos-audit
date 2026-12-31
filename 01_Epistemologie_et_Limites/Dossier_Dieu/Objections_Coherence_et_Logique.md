@@ -15,35 +15,35 @@ tags: [recherche, dieu, dossier, contre]
 
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
-| O-051 | La pierre que Dieu ne peut pas soulever | Affaibli |
+| O-051 | La pierre que Dieu ne peut pas soulever | Réfuté (version 2) |
 | O-052 | Un Dieu incapable de faire le mal n’est pas tout-puissant | Ouvert (version 2) |
 | O-053 | Un Dieu au-dessus de la logique ne veut plus rien dire | Affaibli (version 2) |
 | O-054 | Les nombres et la logique existeraient sans Dieu | Affaibli (version 2) |
 | O-055 | Si Dieu sait d’avance ce que je ferai, je ne suis pas libre | Ouvert (version 2) |
-| O-056 | Dieu connaît ses propres décisions, donc il ne choisit pas | Affaibli |
-| O-057 | Il n’existe pas d’ensemble de toutes les vérités (Cantor) | Affaibli |
+| O-056 | Dieu connaît ses propres décisions, donc il ne choisit pas | Affaibli (version 2) |
+| O-057 | Il n’existe pas d’ensemble de toutes les vérités (Cantor) | Réfuté (version 2) |
 | O-058 | Gödel aurait prouvé qu’on ne peut pas tout savoir | Réfuté |
 | O-059 | Le problème de l’arrêt : même Dieu ne pourrait pas tout prévoir | Réfuté |
 | O-060 | « Dieu ne croit pas que cette phrase est vraie » | Affaibli |
 | O-061 | Dieu ne pourrait pas savoir qu’il sait tout | Réfuté |
 | O-062 | Avoir peur, pécher, être moi : un savoir que Dieu n’aurait pas | Affaibli (version 2) |
 | O-063 | Dieu sait-il quelle heure il est ? | Ouvert (version 2) |
-| O-064 | Un Dieu hors du temps ne pourrait rien créer | Ouvert (version 2) |
+| O-064 | Un Dieu hors du temps ne pourrait rien créer | Ouvert (version 3) |
 | O-065 | Prier un Dieu qui ne change pas est inutile | Affaibli |
 | O-066 | Un Dieu parfaitement simple rendrait le monde obligatoire | Affaibli (version 2) |
-| O-067 | Si tout a une raison qui l’impose, Dieu n’a pas pu créer librement | Ouvert (version 2) |
+| O-067 | Si tout a une raison qui l’impose, Dieu n’a pas pu créer librement | Tient (version 3) |
 | O-068 | Un être parfait n’aurait aucune raison de créer | Affaibli |
 | O-069 | Dieu aurait toujours pu créer un monde meilleur | Ouvert (version 2) |
 | O-070 | Trois personnes et un seul Dieu : une erreur de calcul ? | Affaibli |
 | O-071 | Jésus omniscient et ignorant à la fois | Ouvert (version 2) |
-| O-072 | Une personne sans corps et sans lieu serait une idée absurde | Affaibli |
+| O-072 | Une personne sans corps et sans lieu serait une idée absurde | Affaibli (version 2) |
 | O-073 | « Le plus grand être possible », comme « le plus grand nombre » | Affaibli (version 2) |
-| O-074 | Parfaitement juste ou parfaitement miséricordieux, pas les deux | Affaibli |
-| O-075 | Dieu serait encore plus complexe que ce qu’il explique | Affaibli |
+| O-074 | Parfaitement juste ou parfaitement miséricordieux, pas les deux | Ouvert (version 2) |
+| O-075 | Dieu serait encore plus complexe que ce qu’il explique | Affaibli (version 2) |
 
 ## O-051 La pierre que Dieu ne peut pas soulever
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** La toute-puissance en général, dans toutes les religions qui l’affirment
 - **L'objection** (Paradoxe ancien ; forme moderne chez J. L. Mackie (1955) ; très répandu en ligne) : Un être tout-puissant peut-il créer une pierre si lourde qu’il ne peut pas la soulever ? S’il ne peut pas la créer, il y a une chose qu’il ne peut pas faire. S’il peut la créer, il y aurait une chose qu’il ne pourrait pas soulever. Dans les deux cas il n’est pas tout-puissant, donc l’idée de toute-puissance se contredit.
@@ -58,7 +58,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-051, version 2 (lot R-14)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Réfuté (Claude : réfuté ; Codex : réfuté). Il change.
 
 - **Résumé de la tentative :** L'argument garde son texte. L'attaque sépare « pouvoir créer la pierre » et « l'avoir créée ». La défense admet que seule la définition naïve tombe.
 - **Élément neuf :** Un second cas, absent des textes : un être qui pourrait cesser d'être tout-puissant peut créer la pierre sans contradiction. Et la limite du côté de la défense : même la définition par les situations possibles doit être retouchée.
@@ -68,6 +68,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Prenons « tout-puissant » au sens courant : capable de faire toute action possible, toujours et par nature. Fabriquer un objet qu'on ne peut pas soulever est une action possible, un maçon le fait. L'être tout-puissant doit pouvoir la faire ; mais s'il la fait, une autre action possible lui échappe aussitôt : soulever cet objet. Cette toute-puissance se contredit.
 - **Faits contrôlés :** Pour un être tout-puissant mais non par nature (par accident), les deux situations sont réalisables à des moments différents : il crée et déplace la pierre tant qu'il est tout-puissant, puis renonce à la toute-puissance et ne peut plus la déplacer. [imprécis] ; Pour un être tout-puissant par nature, une pierre qu'il ne peut pas déplacer est une situation impossible, qu'il n'a pas à pouvoir produire. [exact] ; L'Internet Encyclopedia of Philosophy dit que le paradoxe de la pierre est le plus efficace contre les définitions par les actions, car fabriquer une pierre qu'on ne peut pas soulever est une action possible. [exact] ; Hoffman et Rosenkrantz proposent une solution pour l'être tout-puissant par nature et une autre pour l'être tout-puissant par accident, mais jugent insuffisante l'analyse simple par le pouvoir de produire toute situation contingente. [exact]
 - **Motif de Claude :** Pouvoir créer la pierre n'est pas l'avoir créée : tant qu'elle n'existe pas, rien n'échappe à cet être. Et s'il est tout-puissant par nature, la pierre décrit une situation impossible ; seule une définition naïve tombe, pas la toute-puissance en général.
+- **Motif de Codex :** Une pierre trop lourde pour son fabricant suppose une limite chez ce fabricant. Qu’un maçon puisse se trouver dans cette situation ne prouve pas qu’elle soit cohérente pour un être qui reste tout-puissant.
 - **Sources ajoutées :** S-210, S-222
 
 ## O-052 Un Dieu incapable de faire le mal n’est pas tout-puissant
@@ -205,7 +206,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-056 Dieu connaît ses propres décisions, donc il ne choisit pas
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** Un Dieu personnel, libre, tout-puissant et connaissant tout l’avenir
 - **L'objection** (Dan Barker, Theodore Drange (1998), Michael Martin (1990) ; repris par Richard Dawkins (2006)) : Un Dieu qui sait tout connaît d’avance ses propres actes. Il ne peut donc ni changer d’avis ni faire autre chose que ce qu’il sait déjà. Soit il ne sait pas tout, soit il ne peut pas tout. Et un être qui n’a jamais plusieurs options ouvertes n’est pas libre.
@@ -219,7 +220,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-056, version 2 (lot R-14)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'argument reçoit la prémisse qui lui manquait (le passé est fixé), sans changer de conclusion. L'attaque montre le mot « nécessairement » déplacé ; la défense demande quand ce Dieu a choisi.
 - **Élément neuf :** Le pas de logique exact, la place du mot « nécessairement », et la prémisse qui manquait : un savoir passé, fixé, qui ne peut plus changer.
@@ -230,11 +231,12 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Supposons un Dieu dans le temps, qui n'a jamais ignoré ce qu'il ferait. Avant chacun de ses choix, il sait déjà, sans erreur possible, ce qu'il fera. Rien ne reste donc à décider : il n'y a aucun moment où plusieurs options lui sont ouvertes. Or choisir librement, c'est trancher entre des options encore ouvertes. Un tel Dieu exécute, il ne choisit pas.
 - **Faits contrôlés :** La question de savoir si la prescience de Dieu menace sa propre liberté a été étonnamment peu discutée ; Swinburne (1977) accepte le conflit et soutient que Dieu limite volontairement son savoir. [imprécis] ; Swinburne (1977) accepte que la prescience entre en conflit avec la liberté de Dieu et soutient que Dieu limite volontairement son savoir pour la préserver, tout en pouvant connaître ce qui est déterminé par le passé et les lois de la nature. [exact]
 - **Motif de Claude :** L'argument suppose un Dieu qui vit dans le temps, alors que la cible comprend aussi un Dieu hors du temps, pour qui la réplique admet que rien n'est démontré. Il garde une force contre un Dieu temporel qui connaît tous ses actes d'avance.
+- **Motif de Codex :** Un savoir déjà fixé pose problème si Dieu doit trancher à un instant donné entre plusieurs options. L’argument ne montre pas pourquoi une décision libre devrait toujours avoir un avant où son issue reste inconnue.
 - **Sources ajoutées :** S-213
 
 ## O-057 Il n’existe pas d’ensemble de toutes les vérités (Cantor)
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** Un Dieu omniscient, défini comme celui qui connaît toutes les vérités
 - **L'objection** (Patrick Grim (1984, 1988)) : Cantor a prouvé qu’un ensemble, même infini, a toujours plus de sous-ensembles que d’éléments. Supposons l’ensemble de toutes les vérités. À chacun de ses sous-ensembles correspond une vérité propre, par exemple « telle vérité en fait partie ». Il y aurait donc plus de vérités que toutes les vérités, ce qui est absurde : cet ensemble n’existe pas. Un être omniscient connaîtrait exactement cet ensemble, donc il n’existe pas non plus.
@@ -248,7 +250,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-057, version 2 (lot R-14)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Réfuté (Claude : réfuté ; Codex : réfuté). Il change.
 
 - **Résumé de la tentative :** L'argument garde son texte. L'attaque montre que savoir chaque vérité ne demande pas d'ensemble. La défense garde une question sur l'expression « toutes les vérités », qui ne vise pas Dieu en particulier.
 - **Élément neuf :** Un contre-exemple exact : on sait que tout ensemble est égal à lui-même, alors qu'il n'existe pas d'ensemble de tous les ensembles. Et, du côté de la défense, le paradoxe de Russell et Myhill, qui touche toute théorie parlant de « toutes les vérités ».
@@ -258,6 +260,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Laissons de côté les ensembles. À chaque groupe de vérités répond une vérité qui porte sur lui, et à deux groupes différents répondent deux vérités différentes. Demandons alors ce qu'il en est de « toutes les vérités » : le raisonnement de Cantor recommence et mène à une contradiction. Parler de la totalité des vérités, et donc d'un esprit qui la connaît, n'a pas de sens stable.
 - **Faits contrôlés :** L'omniscience est typiquement définie par « pour chaque proposition p, si p est vraie, alors S sait p » (D1) ; la difficulté des ensembles est traitée à part (section 4.4). [exact] ; À chaque classe de propositions semble correspondre une proposition différente, celle qui dit que toutes ses propositions sont vraies, ce qui heurte le théorème de Cantor ; la théorie simple des types ne bloque pas ce paradoxe. [exact] ; Des travaux récents sur des versions d'ordre supérieur du paradoxe (Goodman 2017, Uzquiano 2015) y voient la preuve que le principe de structure de Russell est faux ; Russell a laissé le problème ouvert et Church s'est tourné vers la théorie ramifiée des types. [exact]
 - **Motif de Claude :** Le résultat de Cantor est juste, mais le dernier pas est faux : savoir chaque vérité ne demande pas qu'elles forment un ensemble, comme on parle de tous les ensembles sans les réunir. Les paradoxes proches de Russell relèvent d'un autre argument.
+- **Motif de Codex :** Connaître chaque vérité ne suppose pas de pouvoir les réunir en un ensemble. Le passage de la limite établie par Cantor à une limite du savoir repose sur cette exigence ajoutée.
 - **Sources ajoutées :** S-211, S-3215, S-3216
 
 ## O-058 Gödel aurait prouvé qu’on ne peut pas tout savoir
@@ -410,7 +413,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-064, version 3 (lot R-13)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
 
 - **Résumé de la tentative :** L'ancienne règle (« il faut un avant et un après ») prouvait trop. L'argument s'appuie maintenant sur la relation nouvelle entre Dieu et un univers qui surgit. L'attaque répond que la nouveauté peut être toute du côté du monde.
 - **Élément neuf :** La prémisse cachée est nommée : la difficulté n'existe que si le temps passe réellement. Et un pas de logique du côté de l'attaque : la règle « il faut un avant » interdirait tout premier instant, avec ou sans Dieu.
@@ -421,6 +424,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Trois idées vont mal ensemble : Dieu ne change en rien et reste hors du temps ; le temps passe réellement ; et le monde est vraiment venu à l'existence. Si l'univers surgit, une relation nouvelle commence avec Dieu. Si rien ne surgit, l'univers dépend de Dieu mais ne vient pas à l'existence. Craig, qui garde le vrai commencement, conclut que Dieu est dans le temps depuis la création.
 - **Faits contrôlés :** Thomas d'Aquin répond que Dieu a eu la volonté éternelle de produire un effet sans produire un effet éternel, et que celui qui produit la chose et le temps n'agit pas maintenant plutôt qu'avant. [exact] ; Dans la position de Craig, quand la réalité temporelle vient à l'existence, Dieu lui-même doit changer, et il est donc temporel avec la création. [exact]
 - **Motif de Claude :** Le point décisif est de savoir si un effet nouveau exige du nouveau dans celui qui agit. Thomas d'Aquin le nie, les partisans d'un temps qui passe réellement peuvent l'affirmer, et aucun des deux ne le démontre ici.
+- **Motif de Codex :** Si le temps commence avec le monde, aucun instant antérieur ne marque une attente de Dieu. Reste à savoir si produire un effet nouveau exige pourtant un changement chez celui qui agit.
 - **Sources ajoutées :** S-3193, S-3194
 
 ## O-065 Prier un Dieu qui ne change pas est inutile
@@ -493,7 +497,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-067, version 3 (lot R-13)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** La règle non dite, « être libre exige de pouvoir s'abstenir », est maintenant énoncée, avec un texte de croyants qui l'affirme. L'attaque vise la thèse d'une raison qui rend inévitable.
 - **Élément neuf :** Le concile Vatican I (1870) fournit la définition de « libre » qui manquait : une volonté libre de toute nécessité, et non aussi nécessaire que l'amour de Dieu pour lui-même.
@@ -504,6 +508,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Trois thèses ne tiennent pas ensemble : Dieu existe nécessairement ; toute vérité a une raison qui la rend inévitable ; Dieu a créé sans aucune nécessité. Si tout remonte à une raison nécessaire qui rend la suite inévitable, la création est nécessaire elle aussi. Or le concile Vatican I condamne justement l'idée que Dieu aurait créé aussi nécessairement qu'il s'aime lui-même. Le croyant catholique doit donc abandonner le principe de raison sous cette forme forte.
 - **Faits contrôlés :** Vatican I condamne qui soutient que Dieu n'a pas créé par une volonté libre de toute nécessité, mais aussi nécessairement qu'il s'aime lui-même. [exact] ; Le concile Vatican I condamne celui qui tient que Dieu n'a pas créé par sa volonté libre de toute nécessité, mais aussi nécessairement qu'il s'aime lui-même. [exact]
 - **Motif de Claude :** La cible est la réunion des trois thèses, et ce qui découle inévitablement du nécessaire est bien nécessaire. Les réponses abandonnent la raison qui rend inévitable ou changent le sens de « librement » : elles confirment qu'on ne peut pas garder les trois.
+- **Motif de Codex :** Si la raison nécessaire de toute l’histoire rend la création inévitable, Dieu ne pouvait s’en abstenir. Les deux réponses proposées abandonnent chacune une des conditions visées.
 - **Sources ajoutées :** S-489
 
 ## O-068 Un être parfait n’aurait aucune raison de créer
@@ -612,7 +617,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-072 Une personne sans corps et sans lieu serait une idée absurde
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** Un Dieu personnel et immatériel
 - **L'objection** (Kai Nielsen, Theodore Drange (1998) ; difficulté du lien causal chez Jaegwon Kim (1973, 2005)) : Toutes les personnes que nous connaissons ont un corps. Penser, vouloir, agir, s’adresser à quelqu’un : ces mots s’apprennent sur des êtres qui ont un corps et une place. On ne voit pas non plus ce qui relierait un esprit situé nulle part à un effet précis dans la matière. L’idée d’un Dieu qui serait une personne sans corps ni lieu est donc incohérente.
@@ -628,7 +633,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-072, version 2 (lot R-14)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'argument garde son texte. L'attaque montre qu'aucune contradiction n'est donnée, seulement des observations. La défense reconnaît que « incohérente » ne peut pas être sauvé.
 - **Élément neuf :** Le pas fautif est nommé : la façon d'apprendre un mot ne fixe pas ses limites. Et Theodore Drange, cité comme défenseur, déclare le sujet « difficile et très controversé » et ne tranche pas.
@@ -638,6 +643,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Une personne est quelqu'un qu'on peut reconnaître, distinguer d'un autre, et à qui l'on peut attribuer des actes. Toutes ces opérations passent par un corps et un lieu. Ôtons-les : on ne sait plus dire ce qui ferait qu'il y a un esprit plutôt que deux, ni ce que « agir ici » veut dire. Le mot « personne » garde son son, mais il a perdu ses conditions d'emploi.
 - **Faits contrôlés :** Drange dit que la cohérence d'une personne sans corps est une question difficile et très controversée, qu'il ne traite pas dans son article ; il renvoie à son livre pour les raisons de la juger incohérente. [exact] ; Drange attribue la prémisse à Kai Nielsen, note que Mackie ne l'accepte pas, dit qu'il ne traitera pas la question et ne range pas ce type d'argument parmi les plus forts. [exact]
 - **Motif de Claude :** L'argument annonce une incohérence, mais il montre seulement que l'idée est éloignée de notre expérience et mal expliquée ; aucune contradiction n'est exhibée. Le lien observé entre pensée et corps vivant reste un indice contre un esprit pur.
+- **Motif de Codex :** Le lien observé entre pensée et corps rend difficile à expliquer l’action précise d’un esprit sans lieu. Cette difficulté ne révèle aucune contradiction entre les propriétés attribuées à cet esprit.
 - **Sources ajoutées :** S-228
 
 ## O-073 « Le plus grand être possible », comme « le plus grand nombre »
@@ -670,7 +676,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-074 Parfaitement juste ou parfaitement miséricordieux, pas les deux
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu juge, parfaitement juste et parfaitement miséricordieux
 - **L'objection** (Objection qu’Anselme de Cantorbéry s’adresse à lui-même (vers 1077) ; forme moderne de Theodore Drange (1998)) : Un juge parfaitement juste donne à chaque coupable exactement la peine qu’il mérite. Un juge parfaitement miséricordieux donne moins que la peine méritée. On ne peut pas faire les deux pour la même faute. Dieu ne peut donc pas être à la fois parfaitement juste et parfaitement miséricordieux.
@@ -684,7 +690,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-074, version 2 (lot R-17)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il change.
 
 - **Résumé de la tentative :** La définition stricte n'est plus arbitraire : elle vient d'un grand théologien. Mais le même théologien donne aussi la réponse, et avoue ne pas savoir pourquoi Dieu épargne l'un plutôt que l'autre.
 - **Élément neuf :** Anselme lu en latin : il défend lui-même la définition stricte de la justice (Cur Deus Homo, I, 12), et il propose aussi une seconde manière d'être juste (Proslogion, 10). Theodore Drange (1998) reconnaît que tout dépend du sens des mots.
@@ -694,11 +700,13 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** La contradiction n'existe que si « juste » veut dire « toujours la peine exacte » et « miséricordieux » « toujours moins » ; ces deux définitions sont posées, pas démontrées. (type : logique, force : forte)
 - **Défense tentée :** La justice qui exige la peine ou la réparation est affirmée par Anselme lui-même (Pourquoi Dieu s’est fait homme, I, 12). Si la dette est payée, rien n’est remis ; si elle est remise, la justice d’Anselme manque. Épargner certains et punir les autres pour la même faute ne donne ni une justice parfaite ni une miséricorde parfaite (Drange).
 - **Faits contrôlés :** Anselme répond qu'il est juste de punir selon les mérites et juste d'épargner selon la bonté de Dieu. [exact] ; Drange écrit que cette dispute, comme d'autres attaques contre ces arguments, est affaire de sens des mots ; il ajoute que les théistes peuvent nier que les termes signifient ce que disent les critiques, mais que ces dénis créent souvent d'autres difficultés pour eux. [imprécis] ; Anselme fait dire à son propre personnage qu’il n’est pas juste d’annuler une faute sans compensation ni punition. [exact] ; Drange répond qu’un juge qui épargne seulement certains coupables ne serait ni tout à fait juste ni tout à fait miséricordieux. [exact]
+- **Motif de Claude :** La contradiction ne vaut que si la justice parfaite impose toujours la peine exacte, ce que le croyant peut refuser avec Anselme ou Thomas d'Aquin. Mais le tort fait aux victimes et l'inégalité entre coupables donnent des raisons sérieuses de garder cette définition.
+- **Motif de Codex :** La contradiction existe si la justice exige la peine exacte et la miséricorde sa réduction pour tous. Le désaccord porte sur la possibilité de réparer le tort de la victime tout en faisant grâce au coupable.
 - **Sources ajoutées :** S-3082, S-228, S-3288
 
 ## O-075 Dieu serait encore plus complexe que ce qu’il explique
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu concepteur, invoqué pour expliquer la complexité du monde
 - **L'objection** (Richard Dawkins (2006), sous le nom de « Boeing 747 ultime ») : Un être capable de concevoir l’univers et de tout savoir doit être au moins aussi complexe que ce qu’il conçoit. Or plus une chose est complexe, moins il est probable qu’elle existe par hasard. Dieu serait donc encore plus improbable que ce qu’il devait expliquer. L’hypothèse ajoute un mystère plus grand au lieu d’en ôter un.
@@ -712,7 +720,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-075, version 2 (lot R-17)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'argument ne suppose plus que Dieu soit fait de pièces assemblées. L'attaque, venue d'un athée, montre qu'il manque toujours une mesure de la probabilité de départ.
 - **Élément neuf :** Le passage de Hume (Dialogues, partie IV) remplace l'idée d'un assemblage par hasard : un esprit qui conçoit le monde contient déjà un ordre à expliquer. En face, un athée, Erik Wielenberg (2009), juge que l'argument de Dawkins échoue.
@@ -722,6 +730,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** L'improbabilité d'un assemblage fait au hasard ne donne aucune probabilité à un être que personne ne dit assemblé ; l'argument vise donc un dieu que les monothéismes classiques ne défendent pas. (type : logique, force : decisive)
 - **Défense tentée :** Il ne s’agit plus de pièces assemblées par hasard. Un esprit créateur contient l’ordre qu’il doit expliquer, sous forme d’idées. S’il n’a pas besoin de cause, l’ordre de la matière peut s’en passer aussi ; s’il en a besoin, rien n’est gagné. L’hypothèse ajoute alors un être très particulier sans ôter le mystère (Hume, qu’Erik Wielenberg juge plus fort que Dawkins).
 - **Faits contrôlés :** Wielenberg juge que l'argument de Dawkins échoue ; parmi ses défauts, il vise une version de l'hypothèse de Dieu que peu de monothéistes traditionnels soutiennent, alors que la critique de Hume, plus redoutable, vise des versions centrales du monothéisme traditionnel. [imprécis] ; Dans les Dialogues de Hume, Philon soutient qu’un monde d’idées réclame une cause autant qu’un monde matériel. [exact] ; Wielenberg juge que l’argument de Dawkins échoue et qu’il est un fragment d’une critique plus complète, celle de Hume. [exact]
+- **Motif de Claude :** « Plus improbable que le monde » est affirmé sans mesure, et suppose un Dieu composé de parties que beaucoup de croyants refusent. La question de Hume demeure : si un esprit ordonné peut se passer de cause, pourquoi pas le monde ?
+- **Motif de Codex :** Hume donne une raison de demander pourquoi l’ordre des idées divines se passerait de cause. Cela ne permet pas de comparer la probabilité d’un tel esprit à celle d’un monde ordonné.
 - **Sources ajoutées :** S-3285, S-5265
 
 ## Liens du coffre

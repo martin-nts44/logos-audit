@@ -23,20 +23,20 @@ tags: [recherche, dieu, dossier, contre]
 | O-106 | Aucun déluge n'a recouvert la Terre, aucune arche n'a sauvé les animaux | Tient (version 2) |
 | O-107 | Le déluge de la Bible est copié sur des mythes plus anciens | Affaibli |
 | O-108 | Genèse 1 et Genèse 2 se contredisent | Affaibli |
-| O-109 | Les langues ne viennent pas de la tour de Babel | Juges en désaccord (version 2) |
-| O-110 | Personne n'a vécu 900 ans | Juges en désaccord (version 2) |
+| O-109 | Les langues ne viennent pas de la tour de Babel | Tient (version 3) |
+| O-110 | Personne n'a vécu 900 ans | Juges en désaccord (version 3) |
 | O-111 | Abraham ne pouvait pas avoir de chameaux | Affaibli |
 | O-112 | Moïse n'a pas écrit les cinq premiers livres | Tient (version 2) |
-| O-113 | Yahvé était d'abord un dieu parmi d'autres, avec une épouse | Ouvert (version 2) |
+| O-113 | Yahvé était d'abord un dieu parmi d'autres, avec une épouse | Affaibli (version 3) |
 | O-114 | Le livre de Daniel a été écrit après les événements qu'il « prédit » | Tient (version 2) |
 | O-115 | La prophétie d'Ézéchiel contre Tyr ne s'est pas réalisée | Tient (version 2) |
 | O-116 | Le livre d'Isaïe a plusieurs auteurs, et Cyrus n'était pas prédit | Affaibli |
 | O-117 | « La vierge concevra » est une erreur de traduction | Affaibli |
 | O-118 | Jonas et Esther sont des romans, pas de l'histoire | Affaibli |
 | O-119 | Les livres des Rois et des Chroniques se contredisent | Tient (version 2) |
-| O-120 | Dieu ordonne des massacres, même de nourrissons | Tient (version 2) |
+| O-120 | Dieu ordonne des massacres, même de nourrissons | Tient (version 3) |
 | O-121 | La loi de Moïse autorise l'esclavage | Tient (version 2) |
-| O-122 | Dieu fait lapider un homme qui ramasse du bois | Tient (version 2) |
+| O-122 | Dieu fait lapider un homme qui ramasse du bois | Tient (version 3) |
 | O-123 | Dieu demande ou accepte des sacrifices humains (Isaac, la fille de Jephté) | Affaibli |
 | O-124 | Le soleil ne s'est pas arrêté pour Josué | Affaibli |
 | O-125 | La Bible décrit un ciel solide et un lièvre qui rumine | Affaibli |
@@ -229,7 +229,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-109, version 3 (lot R-12)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** L'attaque voit que les tablettes n'écartent que la date tardive de Babel. La défense remplace la preuve par des peuples déjà séparés avant 3500 av. J.-C., ce qui vaut aussi pour la date la plus haute.
 - **Élément neuf :** Des peuples étaient séparés du Proche-Orient bien avant toute tour possible (traces de White Sands, 21 000 à 23 000 ans), et la famille indo-européenne est plus ancienne que 3500 av. J.-C. selon les deux hypothèses rivales.
@@ -240,6 +240,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Genèse 11 fait sortir la diversité des langues d'une ville de Babylonie aux briques cuites et au bitume, ce qui ne remonte pas avant 3500 av. J.-C. environ. Or l'Australie et l'Amérique étaient habitées depuis bien plus de dix mille ans, et la famille indo-européenne avait déjà commencé à exister. Des peuples séparés depuis si longtemps ne parlaient pas une seule langue. Babel arrive trop tard pour être l'origine de toutes les langues.
 - **Faits contrôlés :** La montée de la mer a isolé la Tasmanie à la fin de la dernière glaciation : une étude bathymétrique place la submersion finale du pont terrestre il y a environ 12 000 ans (et non vers 6000 av. J.-C., soit 8 000 ans, date reprise de Wikipédia). Les dates publiées varient (8 000 à 14 000 ans) ; la durée d'isolement « environ 8 000 ans » ne tient pas avec la date de 12 000 ans. [imprécis] ; L'analyse donne à la racine de la famille indo-européenne un âge d'environ 8 120 ans avant le présent, contre environ 6 000 pour l'hypothèse des steppes ; les auteurs proposent un modèle hybride. [exact] ; De nouvelles datations (radiocarbone sur pollens terrestres, luminescence des sédiments) confirment selon leurs auteurs la chronologie de White Sands, entre environ 23 000 et 21 000 ans. [exact]
 - **Motif de Claude :** Des peuples vivaient déjà loin du Proche-Orient des millénaires avant la date la plus haute de la tour, et il est irréaliste qu'ils aient tous gardé la même langue jusque-là. Une Babel locale ou une langue mère très ancienne ne sont pas la lecture visée.
+- **Motif de Codex :** Les deux dates proposées pour la racine indo-européenne précèdent déjà la tour. L’isolement ancien de populations éloignées rend encore moins plausible le maintien d’une langue commune jusqu’à cette époque.
 - **Sources ajoutées :** S-3169, S-3170, S-3171
 
 ## O-110 Personne n'a vécu 900 ans
@@ -271,7 +272,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-110, version 3 (lot R-12)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque montre que des âges arrondis existent aussi sur des tombes romaines bien réelles. La défense met la biologie et la comparaison sumérienne au centre, et laisse les chiffres ronds de côté.
 - **Élément neuf :** Deux appuis directs remplacent les preuves secondaires : une limite de résilience du corps estimée entre 120 et 150 ans (2021), et la liste royale sumérienne, où des rois d'avant le déluge règnent de 21 000 à 43 200 ans.
@@ -282,6 +283,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Adam vivrait 930 ans et Mathusalem 969. Or une étude du vieillissement humain place entre 120 et 150 ans le point où le corps ne se remet plus d'aucun choc. Des durées énormes avant un déluge se lisent aussi dans la liste royale sumérienne, jusqu'à 43 200 ans pour un roi, et personne ne les prend au pied de la lettre. Les âges de la Genèse se comprennent mieux comme une convention de récit que comme un état civil.
 - **Faits contrôlés :** Dans les épitaphes romaines, la domination des âges multiples de 5 cache la forme de la distribution ; l'auteur juge toutefois cet arrondi un problème mineur, qu'un lissage (Gompertz) réduit, l'échantillon n'étant de toute façon pas représentatif de la mortalité. [imprécis] ; L'extrapolation d'un indicateur tiré de prises de sang suggère une perte complète de résilience entre 120 et 150 ans (projection d'un modèle). [exact]
 - **Motif de Claude :** Contre la lecture littérale, l'absence de toute trace, le parallèle sumérien et les chiffres variables des manuscrits vont dans le même sens. Invoquer un corps différent ou un miracle garde une possibilité, mais n'apporte aucune raison de lire ces âges comme des mesures.
+- **Motif de Codex :** La biologie actuelle et le parallèle sumérien donnent de bonnes raisons de douter de ces durées. Les variantes des manuscrits ne suffisent pas à établir que les chiffres d’origine ne mesuraient aucun âge réel.
 - **Sources ajoutées :** S-3172, S-3173
 
 ## O-111 Abraham ne pouvait pas avoir de chameaux
@@ -358,7 +360,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-113, version 3 (lot R-13)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
 
 - **Résumé de la tentative :** La preuve passe des pratiques populaires à la parole d'un chef d'Israël. L'attaque ajoute les noms de personnes et le verset d'Osée. « Pas d'une révélation » est ramené à la cible : pas une révélation claire dès l'origine.
 - **Élément neuf :** Juges 11, 24 lu en hébreu : le même verbe (« faire posséder », ou « déposséder ») sert pour Kemosh « ton dieu » et pour Yahvé « notre Dieu ». Du côté de l'attaque : 213 noms de personnes formés sur Yahvé contre 20 probablement païens (Tigay), et Osée 13, 4 en hébreu.
@@ -369,6 +371,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Les traces les plus anciennes montrent Yahvé au milieu d'autres êtres divins. Et ce ne sont pas seulement des fautes du peuple : dans la Bible, Jephté, chef d'Israël, parle de Kemosh comme du dieu qui donne sa terre à son peuple, et le récit ne le reprend pas. À Éléphantine, vers 400 av. J.-C., une collecte nomme trois divinités. Un Dieu unique, clairement connu de tout Israël dès l'origine, n'est donc pas ce que montrent les documents.
 - **Faits contrôlés :** Dans le corpus des noms issus de fouilles contrôlées, Tigay compte 213 noms yahvistes (91,4 %) et 20 probablement païens (8,6 %) ; il compte les noms en Baal comme païens pour donner sa chance à la thèse adverse et écarte les noms en El, équivoques. [exact] ; En Juges 11,24, Jephté met en parallèle Kemosh « ton dieu » et Yahvé « notre Dieu » avec le même verbe au causatif (yarash, hifil : yorishkha, horish). Ce verbe veut dire « faire posséder » ou « déposséder, chasser » : la première fois, ce que Kemosh te fait posséder ; la seconde, avec mippanénu (« de devant nous »), tout ce que (ou tous ceux que) Yahvé a dépossédé devant nous. [imprécis] ; Selon 2 Rois 22,8-11, le grand prêtre Hilqiyahou dit avoir trouvé le livre de la Torah (la Loi, l'enseignement) dans la maison de Yahvé, et le roi, en entendant les paroles du livre, déchire ses vêtements. [exact]
 - **Motif de Claude :** Ces textes et inscriptions montrent des croyances et des pratiques mêlées, mais pas directement ce qui avait été ou non révélé au départ. Ils rendent tout de même peu crédible un Dieu unique clairement reconnu par tout Israël dès l'origine.
+- **Motif de Codex :** Les inscriptions et la surprise de Josias fragilisent l’idée d’une règle connue et suivie sans interruption. Elles ne distinguent pas une révélation initiale oubliée d’une règle apparue plus tard.
 - **Sources ajoutées :** S-3195, S-3196, S-3197
 
 ## O-114 Le livre de Daniel a été écrit après les événements qu'il « prédit »
@@ -526,7 +529,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-120, version 3 (lot R-15)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : ouvert ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque défend un droit de Dieu à charger quelqu'un de reprendre la vie. La défense répond que le texte donne une raison, et qu'elle ne vaut pas pour un nourrisson.
 - **Élément neuf :** Le texte donne lui-même sa raison, une faute ancienne, qui ne peut pas viser un nourrisson (Wes Morriston, 2012) ; et le Talmud (Yoma 22b) met déjà l'objection dans la bouche de Saül. Du côté de l'attaque : le droit de déléguer, défendu par Richard Swinburne.
@@ -537,6 +540,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** En 1 Samuel 15, l'ordre est donné au nom de Dieu, il nomme l'enfant et le nourrisson, et la raison annoncée est une faute commise par Amalek à la sortie d'Égypte, des générations plus tôt. Un nourrisson n'y a aucune part. Même si Dieu a le droit de reprendre la vie, un être parfaitement bon n'use pas d'un droit pour punir un innocent de la faute d'un ancêtre, ni en le faisant tuer par des hommes. Il n'a donc pas donné cet ordre.
 - **Faits contrôlés :** Selon Swinburne, Dieu a le droit de prendre la vie et de confier cette tâche à d'autres ; Morriston répond qu'un Dieu parfaitement bon et sage n'exercerait pas un « droit » de commander un génocide sans très bonnes raisons. La citation de Swinburne porte sur les Cananéens ; Morriston note qu'il semble avoir oublié Amalek (1 Samuel 15). [exact] ; Le Talmud prête à Saül l'objection (les hommes ont péché, mais les bêtes ? les adultes ont péché, mais les enfants ?) ; une voix du ciel lui répond « Ne sois pas juste à l'excès » (Ecclésiaste 7,16). [exact] ; Morriston accorde par hypothèse le droit invoqué par Swinburne, puis répond qu'un Dieu bon et sage ne l'exercerait pas sans très bonnes raisons ; il juge très mauvaises les raisons données par les textes (Cananéens et Amalécites) et très peu plausibles celles de Swinburne et Stump. [exact]
 - **Motif de Claude :** La raison donnée par le texte, une faute ancienne, ne vaut pas pour un nourrisson, ce qui donne du poids à l'objection. Mais l'impossibilité affirmée repose sur le refus de tout droit divin sur la vie ou de toute raison inconnue, que certains croyants acceptent.
+- **Motif de Codex :** La raison donnée pour frapper Amalek est une faute ancienne dont les nourrissons sont innocents. Le droit de reprendre la vie ne justifie pas de les faire tuer pour cette faute.
 - **Sources ajoutées :** S-3229, S-3230
 
 ## O-121 La loi de Moïse autorise l'esclavage
@@ -599,7 +603,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-122, version 3 (lot R-15)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : ouvert ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** Notre ancien texte disait que la peine naissait dans ce récit : c'était faux, elle était déjà dans l'Exode. L'homme n'a pas été surpris ; mais la règle elle-même est attribuée à Dieu.
 - **Élément neuf :** Exode 31, 14-15 lu en hébreu et le Talmud (Sanhédrin 78b) : la mort pour le travail du sabbat était déjà annoncée par Dieu. Cela corrige une erreur de notre ancienne réplique, et montre que ce cas n'est pas isolé.
@@ -610,6 +614,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** En Nombres 15, Dieu ordonne en personne la lapidation d'un homme qui a ramassé du bois le jour du sabbat. Ce n'est pas un accident : Exode 31,14 avait déjà fixé la mort pour ce travail, aussi par une parole de Dieu. La règle et son application viennent donc toutes deux de lui, dans le récit. Même si le geste est une révolte, il ne blesse personne. Tuer pour une faute religieuse sans victime n'est pas digne d'un Dieu juste et bon.
 - **Faits contrôlés :** Selon une baraïta citée en Sanhédrin 78b, Moïse savait que l'homme au bois devait mourir (Exode 31,14), mais ignorait par quel mode d'exécution (Nombres 15,34). [exact] ; Exode 31,14-15 prévoit la mort pour qui profane le sabbat (v. 14, « mot yumat ») et pour qui y travaille (v. 15) ; le v. 14 ajoute le retranchement. [exact] ; Exode 31,14 fixe la mort pour qui profane le sabbat (« mot yumat ») et dit que celui qui y travaille sera retranché de son peuple ; le v. 15 ajoute la mort pour celui-ci. [exact] ; Selon le Talmud, Moïse savait que l'homme devait mourir, à cause d'Exode 31,14, mais ignorait par quel genre de mort. [exact]
 - **Motif de Claude :** Tout dépend de savoir si une faute contre Dieu et contre l'alliance peut mériter la mort. Le croyant peut l'admettre, le critique le refuse au nom de la proportion des peines, et le texte seul ne tranche pas entre eux.
+- **Motif de Codex :** Le récit ne précise pas que l’homme voulait défier Dieu. Même si le sabbat engageait tout le peuple, connaître la peine à l’avance ne dit pas pourquoi la mort serait proportionnée à cet acte.
 - **Sources ajoutées :** S-3231, S-3232
 
 ## O-123 Dieu demande ou accepte des sacrifices humains (Isaac, la fille de Jephté)

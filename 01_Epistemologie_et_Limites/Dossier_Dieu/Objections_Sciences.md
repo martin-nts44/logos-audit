@@ -16,27 +16,27 @@ tags: [recherche, dieu, dossier, contre]
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
 | O-076 | La science se passe très bien de l'hypothèse Dieu | Affaibli |
-| O-077 | Le Dieu bouche-trou recule à chaque découverte | Tient (version 2) |
+| O-077 | Le Dieu bouche-trou recule à chaque découverte | Tient (version 3) |
 | O-078 | La physique fait naître l'univers de rien, sans créateur | Affaibli |
-| O-079 | Un univers sans premier instant ne laisse aucune place à un créateur | Affaibli |
-| O-080 | La science n'a pas prouvé que l'univers a commencé | Tient (version 2) |
+| O-079 | Un univers sans premier instant ne laisse aucune place à un créateur | Réfuté (version 2) |
+| O-080 | La science n'a pas prouvé que l'univers a commencé | Tient (version 3) |
 | O-081 | L'énergie totale de l'univers est nulle, il n'a rien coûté | Affaibli |
 | O-082 | Le multivers explique le réglage fin sans régleur | Affaibli (version 2) |
 | O-083 | Un univers immense et presque partout mortel n'est pas fait pour nous | Ouvert (version 2) |
 | O-084 | L'évolution explique le vivant sans concepteur | Affaibli |
-| O-085 | Des organes mal conçus contredisent un concepteur direct | Juges en désaccord (version 2) |
+| O-085 | Des organes mal conçus contredisent un concepteur direct | Juges en désaccord (version 3) |
 | O-086 | Des milliards d'années et des extinctions massives : un étrange chemin vers nous | Affaibli |
-| O-087 | Les mutations sont dues au hasard, donc personne ne nous a voulus | Affaibli |
+| O-087 | Les mutations sont dues au hasard, donc personne ne nous a voulus | Affaibli (version 2) |
 | O-088 | La vie est née de la chimie, sans intervention | Juges en désaccord (version 2) |
-| O-089 | Le monde physique est fermé et l'énergie se conserve : Dieu ne peut pas agir | Affaibli |
+| O-089 | Le monde physique est fermé et l'énergie se conserve : Dieu ne peut pas agir | Affaibli (version 2) |
 | O-090 | La conscience dépend du cerveau, donc l'âme ne survit pas | Juges en désaccord (version 2) |
-| O-091 | Le cerveau décide avant nous : ni libre arbitre, ni péché | Affaibli |
+| O-091 | Le cerveau décide avant nous : ni libre arbitre, ni péché | Ouvert (version 2) |
 | O-092 | La physique quantique montre des événements sans cause | Affaibli (version 2) |
-| O-093 | Les lois de la nature rendent les miracles impossibles | Affaibli |
+| O-093 | Les lois de la nature rendent les miracles impossibles | Affaibli (version 2) |
 | O-094 | Les essais cliniques montrent que la prière ne guérit pas | Affaibli (version 2) |
-| O-095 | Le dessein intelligent n'est pas une science | Tient (version 2) |
+| O-095 | Le dessein intelligent n'est pas une science | Juges en désaccord (version 3) |
 | O-096 | Genèse 1 contredit la cosmologie | Tient (version 2) |
-| O-097 | La génétique exclut un couple unique et récent | Juges en désaccord (version 2) |
+| O-097 | La génétique exclut un couple unique et récent | Juges en désaccord (version 3) |
 | O-098 | L'intelligence artificielle montre que l'esprit n'a pas besoin d'âme | Affaibli |
 | O-099 | Le rasoir d'Ockham : un univers sans Dieu est plus simple | Ouvert (version 2) |
 | O-100 | La mort de l'univers contredit l'idée d'un but | Affaibli |
@@ -86,7 +86,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-077, version 3 (lot R-16)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** « À chaque fois » et « toujours » disparaissent au profit d'un cas vérifiable. Larmer montre qu'une absence peut être un indice ; il manque encore le passage de « cause inconnue » à « Dieu ».
 - **Élément neuf :** Un cas historique précis, Newton (Optique, question 31), pour qui le système des planètes aurait un jour besoin d'une remise en ordre ; et la défense publiée du raisonnement par les lacunes, celle de Robert Larmer (2002).
@@ -97,6 +97,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** « La science n'explique pas ceci, donc c'est Dieu » est un mauvais raisonnement, même quand il vient d'un génie. Newton pensait que Dieu devrait corriger le système des planètes ; ses successeurs ont expliqué par la gravitation des écarts qui semblaient le menacer. Ignorer une cause ne dit pas laquelle est la bonne. Il faut une raison positive de penser à Dieu.
 - **Faits contrôlés :** Selon l'article cité par le blog, Larmer juge le vrai sophisme de l'ignorance rare : quand il y a de bonnes raisons de penser que, si P était vraie, on aurait trouvé des indices, leur absence est une bonne raison, par modus tollens, de conclure que P est fausse. [exact] ; Newton écrit que de petites irrégularités, dues à l'action mutuelle des comètes et des planètes, tendront à grandir jusqu'à ce que le système ait besoin d'une remise en ordre. [exact]
 - **Motif de Claude :** Larmer montre qu'une absence bien cherchée peut être un indice, mais il faut alors des raisons positives d'écarter les causes naturelles et de choisir Dieu. L'argument ne vise que le passage direct de l'ignorance à Dieu.
+- **Motif de Codex :** Une recherche infructueuse peut écarter une cause qu’on aurait su détecter. Elle ne désigne pas Dieu comme cause du phénomène encore inexpliqué.
 - **Sources ajoutées :** S-3264, S-3265
 
 ## O-078 La physique fait naître l'univers de rien, sans créateur
@@ -118,7 +119,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-079 Un univers sans premier instant ne laisse aucune place à un créateur
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** Dieu créateur en général
 - **L'objection** (Stephen Hawking, 1988) : Dans le modèle « sans bord » de James Hartle et Stephen Hawking (1983), le temps cesse de se comporter comme un temps ordinaire tout près du Big Bang. L'univers n'a alors pas de premier instant, comme la surface de la Terre n'a pas de bord au pôle Sud. Sans premier instant, il n'y a aucun moment où Dieu aurait mis le monde en route. D'où la question de Hawking : « Quelle place, alors, pour un créateur ? »
@@ -135,7 +136,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-079, version 2 (lot R-14)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Réfuté (Claude : réfuté ; Codex : réfuté). Il change.
 
 - **Résumé de la tentative :** L'argument garde son texte et sa cible. L'attaque montre qu'il n'écarte qu'un geste au premier instant. La défense admet que « Dieu créateur en général » n'est pas touché.
 - **Élément neuf :** Le petit livre de Thomas d'Aquin sur l'éternité du monde, qui pose et tranche la question exacte ; et le passage entier de Hawking, avec ses deux « si ».
@@ -145,6 +146,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** On invoque un créateur parce que le monde aurait commencé. Dans le modèle sans bord, l'univers est complet par lui-même : ni bord, ni état initial à fixer de l'extérieur, seulement ses lois. Il n'y a plus de moment où agir, ni de réglage de départ à choisir. Le rôle que l'on confiait au créateur a disparu ; rien, dans la description du monde, ne l'appelle encore.
 - **Faits contrôlés :** Thomas d'Aquin (De aeternitate mundi, vers 1270-1271) soutient qu'il n'est pas contradictoire d'être entièrement créé par Dieu et de ne pas avoir de commencement ; c'est une thèse de possibilité logique, non que le monde a toujours existé. [exact] ; Hawking écrit que, tant que l'univers avait un commencement, on pouvait supposer un créateur ; mais que, s'il est sans bord, il n'aurait ni commencement ni fin et existerait simplement. Il finit par une question. [exact] ; À la question de Hawking, John Polkinghorne répond « toute la place » : Dieu est celui qui soutient l'espace-temps et le créateur de ses lois quantiques. (Que ce soit la réponse la plus dangereuse est notre jugement, pas celui de la source, qui la discute ensuite.) [imprécis]
 - **Motif de Claude :** L'absence de premier instant n'exclut qu'un déclenchement au premier instant, pas une dépendance permanente envers un créateur. Contre la cible « créateur en général », la conclusion ne suit donc pas, et la réplique se replie sur l'appui que donnait le Big Bang.
+- **Motif de Codex :** Un univers sans premier instant pourrait dépendre d’une cause à chaque instant. Écarter une impulsion initiale ne permet donc pas d’écarter tout créateur, comme le reconnaît la réplique.
 - **Sources ajoutées :** S-3217, S-3218
 
 ## O-080 La science n'a pas prouvé que l'univers a commencé
@@ -179,7 +181,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-080, version 3 (lot R-16)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque rappelle d'où vient le mot « preuve » : d'un physicien, pas des croyants. La défense revient à l'article lui-même, qui prouve moins que la phrase célèbre.
 - **Élément neuf :** L'article de Borde, Guth et Vilenkin (2003) demande lui-même ce qu'il y a au-delà de la limite, et cite un début comme une possibilité parmi plusieurs. En face : la phrase de Vilenkin en 2006, « la preuve étant maintenant en place », et Kinney et Stein (2022).
@@ -190,6 +192,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Des défenseurs du kalam, dont William Craig, présentent le théorème de Borde, Guth et Vilenkin comme une preuve que l'univers a commencé. Or les auteurs du théorème écrivent que la phase d'expansion a une frontière dans le passé, puis demandent ce qu'il peut y avoir au-delà et citent plusieurs possibilités. La science n'a donc pas prouvé un commencement absolu.
 - **Faits contrôlés :** Craig cite Vilenkin (Many Worlds in One, 2006, p. 176) : la preuve étant en place, les cosmologistes ne peuvent plus se cacher derrière un passé éternel ; ils doivent affronter le problème d'un commencement cosmique. [exact] ; Kinney et Stein montrent que tout univers à rebonds qui dissipe l'entropie par la croissance du facteur d'échelle est nécessairement incomplet dans le passé, donc pas vraiment cyclique. [exact] ; Borde, Guth et Vilenkin écrivent que plusieurs possibilités ont été discutées au-delà de la frontière, dont celle qu'elle soit le début de l'univers par un événement de nucléation quantique ; une physique nouvelle est en tout cas nécessaire. [exact] ; Craig soutient que, frontière absolue ou région quantique au-delà, l'univers a commencé, et cite Vilenkin sur la preuve « en place ». [exact]
 - **Motif de Claude :** Le théorème de 2003 fixe une limite à l'expansion passée, sans établir que rien n'existait au-delà. La réponse parle elle-même d'un indice sérieux, ce qui n'est pas la preuve d'un commencement absolu.
+- **Motif de Codex :** Une limite à la description du passé par l’expansion ne date pas le début de tout état physique possible. Écarter certains modèles à rebonds laisse cette distinction intacte.
 - **Sources ajoutées :** S-3266, S-2371, S-3267
 
 ## O-081 L'énergie totale de l'univers est nulle, il n'a rien coûté
@@ -318,7 +321,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-085, version 3 (lot R-12)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** La demande des juges, « montrez qu'un autre trajet marche », reçoit une réponse mesurée. L'attaque rappelle que le nerf dessert aussi la trachée et l'œsophage, et que le trajet direct accompagne souvent une artère anormale.
 - **Élément neuf :** Un trajet direct du nerf existe chez environ 0,7 % des humains (synthèse de 53 études, 33 571 nerfs), le plus souvent sans trouble : on n'a plus à imaginer un autre plan, on l'observe.
@@ -329,6 +332,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Le nerf récurrent du larynx descend dans la poitrine puis remonte, chez tous les vertébrés à quatre membres, jusqu'à près de 5 mètres chez les plus grandes girafes. Un trajet court est possible : environ 0,7 % des humains l'ont à droite. Le détour s'explique par le développement de l'embryon et la parenté des espèces. Il ne ressemble pas à un plan choisi espèce par espèce pour être le meilleur.
 - **Faits contrôlés :** Le nerf laryngé récurrent innerve la plupart des muscles du larynx et donne aussi une part de la sensibilité de la trachée et de l'œsophage. [exact] ; Sur 33 571 nerfs droits (53 études), la prévalence estimée du nerf non récurrent est de 0,7 % (IC 95 % : 0,6-0,9) ; un nerf droit non récurrent s'accompagne d'une artère sous-clavière aberrante dans 86,7 % des cas. [exact] ; La conclusion le dit asymptomatique, mais associé à un risque accru de lésion chirurgicale, le plus souvent avec paralysie temporaire ou permanente d'une corde vocale. [exact]
 - **Motif de Claude :** Le détour du nerf suit la formation des vaisseaux et non un besoin du larynx, ce que la parenté des espèces explique bien. Un plan réutilisé reste imaginable, mais ce n'est plus le concepteur visé, qui choisirait le meilleur plan pour chaque espèce.
+- **Motif de Codex :** Le développement des artères explique bien le détour du nerf. Pour juger du meilleur plan possible, il manque une comparaison des effets du trajet direct sur l’ensemble de l’animal.
 - **Sources ajoutées :** S-244, S-3165, S-3166
 
 ## O-086 Des milliards d'années et des extinctions massives : un étrange chemin vers nous
@@ -347,7 +351,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-087 Les mutations sont dues au hasard, donc personne ne nous a voulus
 
-**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** Un Dieu qui a voulu l'apparition des humains (providence)
 - **L'objection** (Jacques Monod, 1970 ; Stephen Jay Gould, 1989) : L'évolution se nourrit de mutations, c'est-à-dire de changements de l'ADN qui se produisent au hasard par rapport aux besoins de l'être vivant. Stephen Jay Gould en tirait que, si l'on rejouait le film de la vie depuis le début, on n'obtiendrait presque sûrement rien de semblable aux formes actuelles. L'humain serait un accident de parcours, pas un projet.
@@ -361,7 +365,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-087, version 2 (lot R-14)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'argument garde son texte. Il passe du mot « hasard » à la fragilité de l'histoire. L'attaque montre qu'un événement peu probable peut être voulu ou non ; la défense garde un indice, pas une preuve.
 - **Élément neuf :** L'expérience de Lenski (2008), qui a vraiment « rejoué » l'évolution, et une revue de 2018 sur l'évolution qui se répète ou non. Du côté de l'attaque : peu probable ne veut pas dire non voulu.
@@ -371,6 +375,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Des mutations sans lien avec les besoins, puis des accidents d'histoire, décident de la suite. En laboratoire, sur douze populations identiques de bactéries, une seule a su utiliser le citrate après plus de 30 000 générations, et cela dépendait de son passé. Si une nouveauté tient à si peu, l'humain, au bout d'une chaîne immense de tels hasards, ressemble à un accident, pas à un but.
 - **Faits contrôlés :** Sober écrit que la théorie de l'évolution laisse ouverte la possibilité de variables cachées surnaturelles, sans dire qu'il faut y croire. [exact] ; Sur douze populations d'abord identiques, une seule a produit, au plus tard à la génération 31 500, une bactérie utilisant le citrate ; en rejouant l'évolution, les clones tardifs y arrivaient nettement plus souvent : cette nouveauté dépendait de l'histoire de la population. [exact]
 - **Motif de Claude :** Un résultat imprévisible par les causes naturelles peut quand même être voulu : le passage d'« accident » à « pas un projet » ne suit pas. Il reste un indice modeste, tiré de la fragilité du chemin, que la réplique présente elle-même comme non démonstratif.
+- **Motif de Codex :** La dépendance de l’évolution à des événements antérieurs fragilise l’idée que les lois garantissaient notre apparition. Pour en tirer un indice contre tout projet, il faut encore expliquer pourquoi Dieu aurait voulu obtenir le même résultat par plusieurs chemins.
 - **Sources ajoutées :** S-3219, S-3220
 
 ## O-088 La vie est née de la chimie, sans intervention
@@ -403,7 +408,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-089 Le monde physique est fermé et l'énergie se conserve : Dieu ne peut pas agir
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** Un Dieu qui agit dans le monde (miracles, réponses aux prières)
 - **L'objection** (Version classique depuis Leibniz contre l'action de l'âme sur le corps ; David Papineau, Evan Fales) : Chaque événement physique semble avoir une cause physique qui suffit à l'expliquer : on parle de clôture causale. De plus, l'énergie se conserve. Si Dieu déplaçait un seul atome, de l'énergie apparaîtrait sans source physique, ce qui n'a jamais été établi en laboratoire. Un Dieu qui agit dans le monde est donc exclu par la physique.
@@ -417,7 +422,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-089, version 2 (lot R-14)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : réfuté ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'argument est réparé sur un point (déplacer un atome ne crée pas forcément d'énergie), sans changer de conclusion. L'attaque montre qu'il tourne en rond ; la défense se replie sur l'observation.
 - **Élément neuf :** Le cercle est rendu exact : la conservation de l'énergie vaut là où rien d'extérieur n'agit (Cucu et Pitts, 2019). Ces auteurs indiquent eux-mêmes la seule voie recevable, l'observation.
@@ -428,6 +433,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** La loi de conservation ne prouve rien à elle seule. Mais la physique décrit avec un petit nombre de particules et de forces tout ce qui compose la vie courante, et aucune cause non physique n'a jamais dû y être ajoutée. Plus on a cherché, moins il est resté de place. Un Dieu qui agit dans le monde laisserait des écarts ; on n'en a établi aucun.
 - **Faits contrôlés :** Pitts explique que, s'il y a des lieux et des moments où une influence non physique brise la symétrie, la conservation y échoue et vaut ailleurs ; s'attendre à ce qu'elle vaille dans le cerveau, sans regarder, présuppose la fausseté du dualisme cartésien. [imprécis] ; Cucu et Pitts défendent la réponse selon laquelle l'énergie se conserve quand et où l'esprit n'agit pas sur le corps, et notent que des croyants l'ont appliquée à l'action divine. [exact] ; Cucu et Pitts jugent que la conservation dépend de symétries, donc n'exclut pas d'avance une action de l'esprit ; une objection correcte doit venir de l'étude du cerveau. Leur sujet est l'esprit et le corps, mais ils notent que des théistes ont donné la même réponse à l'objection contre l'action divine (Larmer 2014). [faux] ; Sean Carroll soutient que, dans le domaine de la vie courante, des particules ou forces inconnues seraient trop massives, trop brèves, trop faiblement couplées, trop faibles ou de trop courte portée pour influencer ce que nous voyons. [exact]
 - **Motif de Claude :** La conservation de l'énergie vaut là où rien d'extérieur n'agit : s'en servir pour exclure une action extérieure suppose ce qu'il faut prouver, et la réplique l'admet. L'absence d'anomalie observée est un indice, pas l'exclusion par la physique que l'argument affirme.
+- **Motif de Codex :** Invoquer la conservation pour exclure toute influence extérieure suppose déjà que le système est fermé. L’absence d’anomalie mesurée pèse surtout contre des interventions fréquentes qui auraient des effets détectables.
 - **Sources ajoutées :** S-3221, S-3222, S-3223
 
 ## O-090 La conscience dépend du cerveau, donc l'âme ne survit pas
@@ -462,7 +468,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-091 Le cerveau décide avant nous : ni libre arbitre, ni péché
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Le libre arbitre que supposent la responsabilité et le jugement devant Dieu
 - **L'objection** (Benjamin Libet, 1983, pour l'expérience ; Sam Harris, 2012, pour la conclusion) : En 1983, Benjamin Libet observe une activité du cerveau, le « potentiel de préparation », qui commence avant le moment où la personne dit avoir décidé de bouger. Le cerveau aurait donc décidé avant elle. Si le libre arbitre est une illusion, les idées de péché, de mérite et de jugement divin s'effondrent.
@@ -476,7 +482,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-091, version 2 (lot R-17)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il change.
 
 - **Résumé de la tentative :** L'expérience de Libet ne peut pas porter la conclusion : son auteur la refuse. L'argument repose maintenant sur les causes de nos choix, et la défense précise quelle responsabilité est visée.
 - **Élément neuf :** Benjamin Libet, dont l'expérience portait tout l'argument, conclut que le libre arbitre n'est pas exclu. L'argument passe de l'expérience à ce qu'elle illustre : nos choix dépendent de causes que nous n'avons pas choisies (Galen Strawson, 1994).
@@ -486,6 +492,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** Libet, dont l'expérience porte tout l'argument, en tire la conclusion opposée : la conscience peut arrêter l'acte, le libre arbitre n'est pas exclu et la responsabilité demeure. (type : source, force : decisive)
 - **Défense tentée :** Nul ne peut être la cause de soi. Or une responsabilité capable de justifier un enfer ou un paradis éternels exigerait d’être cause de ce qu’on est, au moins sur les points décisifs. Cette responsabilité n’existe donc pas, que le déterminisme soit vrai ou faux. Le mérite et le jugement divin perdent leur base (Strawson, « argument de base »).
 - **Faits contrôlés :** Libet conclut que la conscience peut arrêter l'acte et que le libre arbitre n'est pas exclu. [exact] ; Libet juge légitime de tenir les personnes pour responsables de leurs actes. [exact] ; Strawson soutient que rien ne peut être cause de soi et que la pleine responsabilité morale l’exigerait, que le déterminisme soit vrai ou faux. Il illustre cette responsabilité par le ciel et l’enfer. (Espaces rétablis dans l’extrait, mal numérisé.) [exact]
+- **Motif de Claude :** Tout dépend de ce qu'exige la responsabilité : agir selon sa propre volonté, ou être aussi à l'origine de ce que l'on est. Chaque camp rejette raisonnablement la définition de l'autre, et les expériences de Libet ne tranchent pas.
+- **Motif de Codex :** La préparation cérébrale d’un geste laisse encore place à son interruption. La réplique soulève une difficulté pour la justice d’une peine éternelle sans montrer que toute responsabilité disparaît.
 - **Sources ajoutées :** S-3289, S-3290
 
 ## O-092 La physique quantique montre des événements sans cause
@@ -518,7 +526,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-093 Les lois de la nature rendent les miracles impossibles
 
-**Verdict :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : réfuté ; juge 2, Codex : affaibli)
 
 - **Vise :** La possibilité même des miracles, si Dieu existe
 - **L'objection** (Voltaire, 1764 ; sous une autre forme, Spinoza, 1670) : Une loi de la nature ne souffre pas d'exception : c'est ce qui la distingue d'une simple habitude. Un miracle serait une violation de ces lois. Voltaire en concluait que l'idée même de miracle se contredit, car une loi ne peut pas être à la fois immuable et violée. Il n'y aurait donc même pas à examiner les témoignages.
@@ -532,7 +540,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-093, version 2 (lot R-15)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'argument reçoit sa version la plus forte, celle de Spinoza, sans changer de conclusion. L'attaque montre que « immuable » est mis d'avance dans le mot « loi », ou que l'on suppose un Dieu qui ne choisit pas.
 - **Élément neuf :** Spinoza et Voltaire lus dans le texte. Spinoza part de Dieu lui-même et répond d'avance à « au-dessus de la nature » ; Voltaire prête la formule sur la contradiction à « plusieurs physiciens » et doit y ajouter une thèse sur la sagesse de Dieu.
@@ -543,6 +551,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Selon Spinoza, les lois de la nature ne sont pas des habitudes que Dieu pourrait suspendre : elles sont ses propres décrets, qui découlent de sa nature parfaite. Un Dieu qui agirait contre elles agirait contre lui-même, ce qui est absurde. Et un miracle « au-dessus » de la nature revient au même, car il se produit dans la nature et en interrompt l'ordre fixé par Dieu. Même si Dieu existe, le miracle au sens strict est donc impossible.
 - **Faits contrôlés :** Voltaire prête l'argument à « plusieurs physiciens », fait suivre l'objection d'une loi suspendue par son auteur, et la réponse (« ils ») porte sur la sagesse de Dieu. La section se poursuit sur un ton ironique : les « philosophes chrétiens » disent croire par la foi, non par la raison. [exact] ; Chez Spinoza, l'absurdité du miracle découle de la thèse que les lois universelles de la nature sont de purs décrets de Dieu qui suivent de la nécessité et de la perfection de sa nature. [exact] ; Spinoza affirme que celui qui poserait que Dieu agit contre les lois de la nature serait forcé de poser aussi que Dieu agit contre sa propre nature, ce qui est le comble de l'absurde. [exact] ; Spinoza ne reconnaît aucune différence entre une œuvre contre la nature et une œuvre au-dessus d'elle : le miracle ainsi entendu est absurde dans les deux cas ; il garde le mot au sens d'une œuvre naturelle qui dépasse la compréhension des hommes. [exact]
 - **Motif de Claude :** L'impossibilité ne vaut que si les lois découlent nécessairement de la nature de Dieu, comme chez Spinoza. Un Dieu qui choisit librement l'ordre du monde peut y prévoir des exceptions, donc la cible générale n'est pas atteinte.
+- **Motif de Codex :** Chez Spinoza, Dieu ne peut contredire sa nature. Mais un Dieu qui aurait voulu dès le départ une exception à la règle ordinaire ne changerait pas d’avis en la réalisant.
 - **Sources ajoutées :** S-3227, S-3228
 
 ## O-094 Les essais cliniques montrent que la prière ne guérit pas
@@ -603,7 +612,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-095, version 3 (lot R-16)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Juges en désaccord (Claude : affaibli ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** L'argument ne repose plus sur un tribunal, mais sur l'absence de théorie, reconnue par un partisan. Monton a raison contre les critères de Dover ; il ne fait pas du dessein intelligent une théorie rivale.
 - **Élément neuf :** L'aveu de Paul Nelson, partisan du dessein intelligent (2004) : pas encore de « théorie générale ». Et la meilleure critique publiée, celle d'un athée, Bradley Monton (2009), contre les critères du procès de Dover.
@@ -614,6 +623,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Une théorie scientifique rivale doit dire quelque chose de positif et de vérifiable. Le dessein intelligent affirme surtout que l'évolution ne peut pas produire certains systèmes, ce que la réutilisation de pièces suffit à mettre en doute. Un de ses propres défenseurs, Paul Nelson, a reconnu qu'il n'avait pas de théorie générale. Il n'est donc pas une théorie scientifique rivale de l'évolution.
 - **Faits contrôlés :** Le résumé de Monton soutient que les critères du juge Jones sont défectueux (surtout le naturalisme méthodologique) et qu'on réfute le dessein intelligent en montrant que les preuves empiriques manquent. [exact] ; Paul Nelson (Touchstone, 2004, cité par Wikipédia) : le camp du dessein intelligent a des intuitions et quelques notions, « mais pas encore de théorie générale du dessein biologique ». [exact] ; Sarkar rapporte que Monton juge la décision de Dover défectueuse dans la mesure où elle reposait sur un critère net de démarcation entre science et non-science. [exact]
 - **Motif de Claude :** Monton montre que la conclusion « ce n'est pas une science » dépend d'un critère contesté et se confond avec le manque de preuves. Une version plus précise reste debout : faute de théorie générale, ce n'est pas une rivale de l'évolution.
+- **Motif de Codex :** La possibilité de réutiliser une pièce affaiblit l’objection à l’évolution. La contestation des critères du tribunal ne fournit toujours aucun modèle rival qui explique comment les systèmes se forment.
 - **Sources ajoutées :** S-3268, S-3269, S-3270
 
 ## O-096 Genèse 1 contredit la cosmologie
@@ -676,7 +686,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-097, version 3 (lot R-12)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Juges en désaccord (Claude : tient ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque montre que l'ancien calcul (190 000) ne touchait pas un couple créé avec un ADN varié. La défense apporte un calcul sur le brassage de l'ADN ; le contrôle en a corrigé l'hypothèse de départ.
 - **Élément neuf :** Un calcul qui vaut même pour un couple à l'ADN très varié, refait après contrôle : le lien entre variantes voisines tiendrait sur environ 150 000 lettres, contre 60 000 observées en Europe du Nord et moins de 5 000 au Nigeria (Reich et al., 2001).
@@ -687,6 +697,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Un couple unique vivant il y a 6 000 à 10 000 ans n'aurait transmis que quatre copies de chaque région de l'ADN. Même si ces copies étaient très variées, le brassage n'aurait pas eu le temps de les découper finement : les variantes resteraient liées sur des centaines de milliers de lettres. On observe des liens bien plus courts, environ 60 000 lettres en Europe du Nord et nettement moins au Nigeria. Un tel couple est donc exclu par les mécanismes connus.
 - **Faits contrôlés :** Sanford et ses coauteurs soutiennent, par simulation numérique, qu'un couple créé avec une diversité interne (allèles « conçus ») peut donner des distributions de fréquences alléliques du même type que celles d'aujourd'hui. Le résumé ne traite que des fréquences, pas des liens entre variantes. Swamidass, qui le commentait en 2018, notait que l'accord en 6 000 ans exigerait une population de taille variable et une forte sélection, sans l'avoir vérifié. [exact] ; Reich et al. : la « demi-longueur » (distance où le |D'| moyen passe sous 0,5) est d'environ 60 000 lettres chez des Américains d'origine nord-européenne (Utah), autour d'allèles fréquents, en moyenne sur 19 régions ; elle est bien plus courte au Nigeria. Le chiffre de 60 000 vient bien de la source. CALCULS DU LOT. Attaque : 3/4 × 1/1 000 = 1/1 333, exact ; suppose 4 copies toutes différentes, à parts égales, toutes à 1 différence pour 1 000 (valeur choisie, non déduite), sans perte par dérive, nouvelles mutations négligées. Défense : (1 - d × 10⁻⁸)^240 = 0,5 donne d = 289 000 (173 000 pour 400 générations), arithmétique exacte ; mais elle suppose que toutes les paires de variantes partent en liaison complète (D' = 1), avec 1 cM par million de lettres, 25 ans par génération, sans dérive. La première hypothèse est fragile : avec 4 copies créées, deux variantes peuvent exister dans les 4 combinaisons, donc D' = 0 dès le départ. Un couple « créé très varié » peut donc avoir des liens courts sans attendre le brassage : « la diversité de départ ne règle pas le problème » n'est pas démontré par ce calcul. [exact]
 - **Motif de Claude :** Des ancêtres à l'ADN très varié expliquent la quantité de différences, mais pas leur mélange, trop poussé pour quelques milliers d'années. Une répartition choisie exprès par le créateur est une hypothèse ajoutée, pas une lecture concurrente des données.
+- **Motif de Codex :** Le faible lien entre variantes voisines au Nigeria cadre mal avec quatre copies initiales réparties au hasard. Le calcul ne donne toutefois pas de limite valable pour toutes les répartitions de départ.
 - **Sources ajoutées :** S-3167, S-3168
 
 ## O-098 L'intelligence artificielle montre que l'esprit n'a pas besoin d'âme

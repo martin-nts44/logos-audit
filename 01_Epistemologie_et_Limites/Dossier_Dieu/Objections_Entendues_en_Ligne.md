@@ -19,14 +19,14 @@ tags: [recherche, dieu, dossier, contre]
 | O-177 | Sans Adam réel, le salut par Jésus n’a plus d’objet | Affaibli |
 | O-178 | Mourir trois jours n’est pas un vrai sacrifice | Affaibli |
 | O-179 | Ses contemporains juifs, les mieux placés pour juger, ne l’ont pas cru | Affaibli |
-| O-180 | Un Dieu infini ne peut pas dicter un texte à un homme fini | Affaibli |
+| O-180 | Un Dieu infini ne peut pas dicter un texte à un homme fini | Affaibli (version 2) |
 | O-181 | La flèche empoisonnée : la question de Dieu ne guérit personne | Affaibli |
 | O-182 | Un être divin peut se croire créateur et se tromper | Tient (version 2) |
-| O-183 | « Pourquoi quelque chose plutôt que rien ? » est une question mal posée | Affaibli |
+| O-183 | « Pourquoi quelque chose plutôt que rien ? » est une question mal posée | Ouvert (version 2) |
 | O-184 | Prouver Dieu par un livre qui tire son autorité de Dieu, c’est tourner en rond | Tient (version 2) |
 | O-185 | Dans la Genèse, les eaux sont déjà là avant la première parole | Tient (version 2) |
 | O-186 | Si Dieu est la nature elle-même, personne n’a créé le mal | Affaibli |
-| O-187 | Un Dieu bienveillant aurait donné des conseils qui sauvent des vies | Ouvert (version 2) |
+| O-187 | Un Dieu bienveillant aurait donné des conseils qui sauvent des vies | Ouvert (version 3) |
 | O-188 | Le bien viendrait de Dieu, et le mal seulement de moi | Affaibli (version 2) |
 
 ## O-176 La morale vient de l’évolution et de la vie en groupe
@@ -101,7 +101,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-180 Un Dieu infini ne peut pas dicter un texte à un homme fini
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : réfuté)
 
 - **Vise :** Un livre saint reçu mot à mot comme la pensée même de Dieu, sans rien d’humain
 - **L'objection** (Abraham Joshua Heschel et Karl Barth (XXe siècle), tous deux croyants. L’idée est parfois prêtée au Maharal de Prague, qui donne en fait d’autres raisons) : Toute parole humaine est limitée : elle appartient à une langue, à une époque, à un esprit. Ce qui est sans limite ne peut pas y entrer tel quel. Un texte reçu par un homme n’est donc jamais la pensée de Dieu à l’état pur, seulement ce que cet homme a pu en saisir. Des croyants le disent. Pour le rabbin Abraham Heschel, la Bible, qui raconte la révélation, en est déjà une interprétation. Pour le théologien protestant Karl Barth, elle n’est pas la révélation elle-même, mais le chemin par lequel Dieu peut se faire entendre.
@@ -115,7 +115,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-180, version 2 (lot R-15)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'argument reçoit sa version la plus forte, celle de Spinoza, sans changer de conclusion. L'attaque répond qu'un texte fini peut être exactement voulu ; la défense passe de la dictée à la compréhension.
 - **Élément neuf :** Un défenseur publié d'une version plus forte : Spinoza (Traité théologico-politique, chapitre IV, lu en latin), pour qui la forme du message est changée par celui qui le reçoit. Du côté de l'attaque : le Coran (18, 109 et 43, 3) dit lui-même être en arabe pour être compris, et ne pas épuiser les paroles de Dieu.
@@ -126,6 +126,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Spinoza donne la version la plus forte. Un message n'arrive pas seulement incomplet : il est reçu selon les idées de celui qui l'entend, et parfois changé par elles. Une vérité que Dieu connaît comme éternelle, Adam l'a comprise comme l'ordre d'un prince, faute de savoir. Les visions des prophètes varient selon leur caractère et leurs opinions. Un texte reçu par un homme n'est donc jamais la pensée de Dieu à l'état pur.
 - **Faits contrôlés :** Coran 18,109 : la mer changée en encre pour les paroles de mon Seigneur (kalimāt rabbī) s'épuiserait avant elles, même avec une mer de renfort. [exact] ; Coran 43,3 : « Nous en avons fait un Coran arabe, afin que vous raisonniez (ou compreniez) » (laʿallakum taʿqilūn). [exact] ; Pour Spinoza, la révélation faite à Adam ne fut une loi que pour lui, et seulement par défaut de connaissance ; pour la même raison le Décalogue ne fut une loi que pour les Hébreux. [exact]
 - **Motif de Claude :** Qu'un texte ne contienne pas toute la pensée d'un être infini n'empêche pas cet être d'en choisir chaque mot : l'impossibilité de dicter ne suit pas. Il reste que l'homme comprend ces mots avec ses propres idées.
+- **Motif de Codex :** Dieu pourrait choisir quelques mots que le destinataire reproduirait fidèlement tout en se trompant sur leur sens. Le risque d’une interprétation humaine ne prouve donc pas que la dictée exacte soit impossible.
 - **Sources ajoutées :** S-3239, S-3240, S-3241
 
 ## O-181 La flèche empoisonnée : la question de Dieu ne guérit personne
@@ -172,7 +173,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ## O-183 « Pourquoi quelque chose plutôt que rien ? » est une question mal posée
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** La question d’où part la preuve de Dieu par l’existence du monde
 - **L'objection** (Henri Bergson (1907) et Adolf Grünbaum (2004, 2009) pour la première raison ; Bertrand Russell pour le passage des choses au tout) : Trois raisons de la refuser. 1. Le néant n’est pas une vraie possibilité. Pour Bergson, supprimer une chose en pensée, c’est la remplacer par une autre : « plus rien du tout » est une idée vide. Et pourquoi le néant serait-il l’état normal, dont il faudrait expliquer l’absence ? demande Adolf Grünbaum. 2. « Pourquoi ? » suppose un but, donc quelqu’un qui l’a voulu : la réponse est cachée dans la question. 3. Nous sommes dans le monde. Ce qu’on peut demander d’une chose, on ne peut pas toujours le demander du tout, et personne ne le voit du dehors.
@@ -186,7 +187,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-183, version 2 (lot R-17)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il change.
 
 - **Résumé de la tentative :** L'idée que « pourquoi » suppose un but, qui ne tenait pas, est retirée. Maitzen répond d'avance à la reformulation des juges ; Leibniz avait pourtant déjà posé la question sans parler du rien.
 - **Élément neuf :** L'argument de Stephen Maitzen (2012, 2013) : « chose » ne désigne aucune sorte d'objet, donc la question n'a pas de réponse tant qu'on ne précise pas. En face, le texte français de Leibniz (1714, § 7), qui donne une seconde forme de la question, sans néant.
@@ -196,6 +197,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Attaque tentée :** « Pourquoi ? » change de sens en route : la question de Leibniz demande une raison suffisante, pas un but, et elle a une seconde forme qui ne parle pas du néant. (type : logique, force : forte)
 - **Défense tentée :** « Chose » est un mot passe-partout. Une question « pourquoi » a besoin d’une sorte précise : manchots, protons. Quand on la précise, elle relève des sciences ; quand on refuse de la préciser, elle est vide. Dire « choses contingentes » ne nomme pas davantage une sorte. Il n’y a donc pas de question restante à laquelle Dieu serait la réponse (Maitzen).
 - **Faits contrôlés :** Leibniz tire du principe de raison suffisante la question « Pourquoi il y a plutôt quelque chose que rien ? », puis ajoute une seconde exigence distincte : à supposer que des choses doivent exister, rendre raison de ce qu'elles existent ainsi et non autrement. [imprécis] ; Maitzen soutient qu’ajouter « physique », « concret » ou « contingent » ne sauve pas la question, car ces mots ne remédient pas au vide du mot « chose ». [exact]
+- **Motif de Claude :** Le désaccord porte sur un point de fond : une fois chaque sorte d'objet expliquée, reste-t-il un ensemble à expliquer ? Maitzen le nie, Leibniz et Pruss l'affirment, et aucun ne montre d'erreur évidente chez l'autre.
+- **Motif de Codex :** On peut savoir qu’on tient quelque chose sans décider si le capuchon compte séparément. Reste à discuter si les explications particulières suffisent, ce qui suppose déjà une question compréhensible.
 - **Sources ajoutées :** S-2070, S-3284
 
 ## O-184 Prouver Dieu par un livre qui tire son autorité de Dieu, c’est tourner en rond
@@ -298,7 +301,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-187, version 3 (lot R-14)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
 
 - **Résumé de la tentative :** L'exemple contesté (l'eau bouillie, déjà connue) disparaît. L'attaque montre que la Bible parle de mains rincées ; la défense retourne ce fait : le conseil était à portée de main.
 - **Élément neuf :** Lévitique 15, 11 lu en hébreu parle déjà de mains rincées à l'eau, et le chapitre 12 traite de l'accouchée : le geste et la situation sont dans le même livre sans être réunis. L'exemple de l'eau bouillie est retiré.
@@ -309,6 +312,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Le Lévitique connaît le geste : il parle de mains rincées à l'eau, mais pour une impureté rituelle. Le même livre légifère sur l'accouchée, sans demander à celui qui l'aide de se laver les mains. À Vienne, en 1847, un lavage au chlore fait passer les morts de 18,3 % en avril à 2,2 % en juin. Une phrase était donc à portée du texte, sur un sujet qu'il traite déjà.
 - **Faits contrôlés :** Lévitique 15, 11 (we-yadav lo shataf ba-mayim, verbe shataf : rincer, laver à grande eau) prévoit qu'une personne touchée par l'homme atteint d'un écoulement, sans qu'il se soit rincé les mains, devient impure jusqu'au soir. La lecture rabbinique (Sifra, Rachi) y voit toutefois l'immersion de tout le corps de cet homme, pas un simple lavage des mains. [exact] ; Lévitique 15, 11 parle de celui qui a un écoulement et touche quelqu'un sans s'être rincé les mains à l'eau ; la personne touchée doit laver ses vêtements, se baigner et reste impure jusqu'au soir (Rachi comprend « rincer les mains » comme l'immersion du corps entier). [exact] ; À la première clinique de Vienne, la mortalité est de 18,3 % en avril 1847 (57 sur 312) et de 2,2 % en juin (6 sur 268), après la règle de lavage de la mi-mai. Elle avait déjà été basse, de 1,9 à 3,6 %, de janvier à mars, quand les visites à la morgue étaient rares. [exact]
 - **Motif de Claude :** Le silence du Lévitique s'accorde bien avec des auteurs humains, mais il ne pèse contre Dieu que si un livre saint devait donner des conseils de santé. Le croyant peut refuser cette attente, et l'autre camp peut la juger naturelle, puisque le texte règle déjà l'accouchement.
+- **Motif de Codex :** Le livre traite déjà des mains et des accouchements, ce qui donne du poids à son silence. Le désaccord porte sur le conseil qu’un auteur bienveillant aurait dû inclure dans des règles rituelles et sur le secours réel qu’il aurait apporté.
 - **Sources ajoutées :** S-3210, S-3211, S-3212
 
 ## O-188 Le bien viendrait de Dieu, et le mal seulement de moi

@@ -3,7 +3,7 @@ titre: "Affirmations répandues contre Dieu, seconde série"
 domaine: "epistemologie"
 statut_epistemique: "debattu"
 auteur_initial: "claude"
-verifie_par: "aucun"
+verifie_par: "codex"
 confiance: "moyenne"
 derniere_maj: "2026-12-31"
 tags: [recherche, dieu, dossier, contre]
@@ -15,125 +15,145 @@ tags: [recherche, dieu, dossier, contre]
 
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
-| O-239 | Le Coran n'a pas changé d'une seule lettre : un palimpseste dit le contraire | Pas encore jugé |
-| O-240 | L'évangile de Barnabé serait le vrai évangile, et il annonce Muhammad | Pas encore jugé |
-| O-241 | Un papyrus ancien montre que Jésus avait une femme | Pas encore jugé |
-| O-242 | Un miracle ne prouve pas une doctrine : la Bible elle-même le dit | Pas encore jugé |
-| O-243 | La Torah est donnée pour toujours : aucun prophète ne peut venir l'annuler | Pas encore jugé |
-| O-244 | Que chaque chose ait une cause ne prouve pas que l'univers en ait une | Pas encore jugé |
-| O-245 | Le Coran se trompe sur la Trinité : il y met Marie | Pas encore jugé |
-| O-246 | On ne peut pas ordonner à quelqu'un de croire | Pas encore jugé |
-| O-247 | Un Dieu qui veut être compris ne laisserait pas ses fidèles aussi divisés | Pas encore jugé |
-| O-248 | Des caméras partout, et toujours aucun miracle filmé | Pas encore jugé |
+| O-239 | Le Coran n'a pas changé d'une seule lettre : un palimpseste dit le contraire | Tient |
+| O-240 | L'évangile de Barnabé serait le vrai évangile, et il annonce Muhammad | Réfuté |
+| O-241 | Un papyrus ancien montre que Jésus avait une femme | Réfuté |
+| O-242 | Un miracle ne prouve pas une doctrine : la Bible elle-même le dit | Tient |
+| O-243 | La Torah est donnée pour toujours : aucun prophète ne peut venir l'annuler | Ouvert |
+| O-244 | Que chaque chose ait une cause ne prouve pas que l'univers en ait une | Juges en désaccord |
+| O-245 | Le Coran se trompe sur la Trinité : il y met Marie | Affaibli |
+| O-246 | On ne peut pas ordonner à quelqu'un de croire | Juges en désaccord |
+| O-247 | Un Dieu qui veut être compris ne laisserait pas ses fidèles aussi divisés | Ouvert |
+| O-248 | Des caméras partout, et toujours aucun miracle filmé | Tient |
 
 ## O-239 Le Coran n'a pas changé d'une seule lettre : un palimpseste dit le contraire
 
-**Pas encore jugé**
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** L'affirmation que le texte du Coran est resté identique à la lettre près chez tous ceux qui l'ont écrit depuis Mahomet ; pas son origine divine, ni la fidélité du texte fixé sous Othman
 - **L'objection** (La thèse visée est enseignée par exemple par Dar al-Ifta, l'instance égyptienne des avis religieux ; le palimpseste a été édité par Behnam Sadeghi et Mohsen Goudarzi en 2012.) : À Sanaa, au Yémen, un parchemin porte deux Corans l'un sur l'autre. Le texte du dessous, effacé, date du VIIe siècle. C'est bien le Coran, mais avec des mots et des bouts de phrase ajoutés, retirés ou remplacés, et un autre ordre des sourates. Un texte transmis sans la moindre différence ne laisserait pas un tel témoin. La formule souvent répétée, pas une lettre changée depuis le Prophète, est donc fausse. Quelqu'un a choisi une version, et les autres ont été écartées.
 - **Réponse** (critique textuelle, histoire) : La tradition musulmane dit elle-même que des compagnons avaient leurs propres exemplaires, avec des différences, et qu'Othman a imposé un texte commun. Elle admet aussi plusieurs lectures. Le palimpseste confirme ce récit au lieu de le ruiner. Le texte du dessous a été effacé, et la version commune écrite par-dessus. Nicolai Sinai note que l'ordre des versets y est presque partout le même, que c'est reconnaissable comme le Coran, et qu'au moment où il écrit, en 2014, ce parchemin est le seul témoin matériel connu d'une autre version. La grande stabilité du texte commun dès le VIIe siècle reste remarquable.
 - **Réplique :** Cela sauve une thèse plus modeste, pas la formule. Si des compagnons du Prophète avaient des textes différents, alors des différences ont existé dès la première génération, et c'est une autorité politique qui a tranché. On peut croire que ce choix a été bien fait, mais c'est une affaire de confiance, pas un fait lu sur le parchemin. Ce qui reste solide pour le croyant : le texte d'Othman a été copié avec une fidélité rare. Ce qui tombe : l'idée qu'il n'y a jamais eu qu'un seul texte, lettre pour lettre.
 - **Ce qui changerait le verdict :** Asma Hilali soutient que le texte inférieur n'était qu'un exercice d'école, ce que Sinai conteste ; si cette thèse s'imposait, l'argument serait fort affaibli ; la découverte d'autres manuscrits anciens aux variantes plus larges le renforcerait.
+- **Motif du juge 1 :** Le texte effacé de Sanaa porte de vraies différences de mots, et la tradition reconnaît elle-même des exemplaires divergents. Cela suffit contre la formule d'une identité à la lettre chez tous, sans toucher au texte d'Othman.
+- **Motif du juge 2 :** Les différences de mots entre les deux textes de Sanaa suffisent à exclure l’identité de toutes les copies. La fixation ultérieure d’une version commune explique comment ces écarts ont pu disparaître.
 - **Sources :** S-5351, S-5352, S-5353
 
 ## O-240 L'évangile de Barnabé serait le vrai évangile, et il annonce Muhammad
 
-**Pas encore jugé**
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
 
 - **Vise :** L'authenticité de l'évangile de Barnabé comme témoignage du Ier siècle ; pas l'islam ni ce que le Coran dit de Jésus
 - **L'objection** (Rachid Rida en a lancé la traduction arabe en 1908 ; Abul Ala Maududi le jugeait plus authentique que les quatre évangiles. L'argument circule beaucoup en ligne.) : Un évangile attribué à Barnabé, compagnon des apôtres, raconte la vie de Jésus. Jésus y dit qu'il n'est pas Dieu, ne meurt pas sur la croix et annonce par son nom la venue de Muhammad. C'est exactement ce qu'enseigne l'islam. L'Église l'aurait écarté parce qu'il la contredisait, et les quatre évangiles retenus seraient les textes altérés. Ce livre prouverait donc que le christianisme s'est trompé sur Jésus et que le message d'origine annonçait l'islam.
 - **Réponse** (critique textuelle, histoire) : Le texte se date lui-même du Moyen Âge. Il parle d'un jubilé qui revient maintenant tous les cent ans. La loi juive le fixe à cinquante ans ; le pape Boniface VIII a lancé en 1300 un jubilé de cent ans. Un compagnon de Jésus ne pouvait pas écrire cela. Les manuscrits connus sont un italien de la fin du XVIe siècle et une copie espagnole du XVIIIe. Le livre contredit aussi le Coran : Marie y accouche sans douleur, alors que le Coran la montre dans les douleurs, et Jésus y refuse le titre de Messie, que le Coran lui donne, pour l'attribuer à Muhammad.
 - **Réplique :** Un défenseur peut dire que le manuscrit italien contient des ajouts médiévaux sur un fond ancien, et que de vieilles listes d'apocryphes citent un évangile de Barnabé. Mais ces listes ne donnent que le titre : rien ne montre qu'il s'agit du même livre. Et aucun manuscrit ancien, aucune citation ancienne ne contient le contenu actuel. On ne peut pas garder les passages utiles et déclarer ajoutés ceux qui gênent sans un témoin indépendant. La foi musulmane ne dépend pas de ce livre.
 - **Ce qui changerait le verdict :** La découverte d'un manuscrit ancien, daté des premiers siècles, portant ce même texte.
+- **Motif du juge 1 :** Le jubilé de cent ans trahit une rédaction postérieure à 1300, et aucun témoin ancien ne contient ce texte. Il ne peut donc pas être un témoignage du Ier siècle.
+- **Motif du juge 2 :** Le jubilé de cent ans situe au moins une partie du livre bien après les apôtres. Un titre ancien ne permet pas de faire remonter au Ier siècle les passages qui annoncent Muhammad.
 - **Sources :** S-5354, S-5355
 
 ## O-241 Un papyrus ancien montre que Jésus avait une femme
 
-**Pas encore jugé**
+**Verdict :** Réfuté (juge 1, Claude : réfuté ; juge 2, Codex : réfuté)
 
 - **Vise :** Ce papyrus comme preuve ancienne d'un Jésus marié ; pas la question de savoir si Jésus a été marié
 - **L'objection** (Karen King l'a défendu de 2012 à 2016 comme témoin de ce que croyaient certains chrétiens, en précisant qu'il ne prouvait rien sur Jésus lui-même ; la presse et le public sont allés plus loin.) : En 2012, une professeure de Harvard, Karen King, présente un petit papyrus copte. On y lit : « Jésus leur dit : ma femme… ». Elle le date d'abord du IVe siècle et y voit la trace d'un évangile grec du IIe siècle. Des analyses trouvent ensuite que le papyrus et l'encre paraissent anciens. Le texte montrerait que des chrétiens tenaient Jésus pour marié. Beaucoup en concluent que l'Église a caché ce mariage, et donc arrangé la figure de Jésus qu'elle enseigne.
 - **Réponse** (critique textuelle, histoire, archeologie) : C'est un faux moderne. Francis Watson et Andrew Bernhard ont montré que la phrase recoud des morceaux de l'évangile de Thomas, d'après une édition mise en ligne en 1997. Christian Askeland a relié le fragment à un autre, du même lot, qui est clairement faux. En 2016, le journaliste Ariel Sabar a remonté l'histoire du fragment jusqu'à Walter Fritz, ancien étudiant en égyptologie, et montré que les documents sur son origine ne tenaient pas. Karen King a alors déclaré pencher pour un faux. Un papyrus ancien ne prouve pas un texte ancien : on peut écrire aujourd'hui sur un support vieux.
 - **Réplique :** Fritz a nié avoir fabriqué le texte, et King n'a parlé que d'une probabilité. Mais le faisceau est lourd : langue, modèle copié, papiers d'origine douteux. Le papyrus ne peut plus servir de preuve. Il reste une question ouverte et distincte : les évangiles ne disent pas expressément que Jésus était célibataire. Ce silence ne montre pas non plus qu'il avait une femme. L'argument devrait donc être abandonné par les deux camps, sans rien trancher sur la vie de Jésus.
 - **Ce qui changerait le verdict :** Une preuve matérielle que le texte a été écrit dans l'Antiquité, ou un second témoin ancien indépendant du même passage.
+- **Motif du juge 1 :** La preuve avancée est un faux moderne : le texte recopie des morceaux de l'évangile de Thomas et ses papiers d'origine ne tiennent pas. L'âge du support ne date pas ce qui est écrit dessus.
+- **Motif du juge 2 :** Les emprunts à une édition moderne de Thomas et les failles du dossier d’origine retirent au fragment sa valeur de témoignage ancien. L’âge du support ne date pas la phrase sur la femme de Jésus.
 - **Sources :** S-5356, S-5357
 
 ## O-242 Un miracle ne prouve pas une doctrine : la Bible elle-même le dit
 
-**Pas encore jugé**
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** La preuve d'une doctrine ou d'une religion par le seul fait d'un miracle ; ni la possibilité des miracles, ni un dossier qui joint le miracle à d'autres raisons
 - **L'objection** (Maïmonide le soutient au XIIe siècle pour le judaïsme : un prodige peut venir de la magie, et Israël n'a pas cru Moïse pour cela.) : Dans l'Exode, les magiciens de Pharaon changent eux aussi leurs bâtons en serpents et l'eau en sang. Le Deutéronome (13, 2-6) va plus loin : si un prophète annonce un signe, que le signe se réalise, et qu'il appelle à suivre d'autres dieux, il ne faut pas l'écouter. Selon le texte même, un prodige réel peut donc accompagner une erreur. Celui qui dit « ce miracle a eu lieu, donc cet enseignement vient de Dieu » saute une étape. Il lui faut un autre moyen de juger l'enseignement, et c'est ce moyen qui décide, pas le prodige.
 - **Réponse** (theologie, philosophie) : Peu de défenseurs sérieux font du miracle une preuve à lui seul. Le miracle vaut comme signature quand l'enseignement est déjà compatible avec ce qu'on sait de Dieu, et quand le prodige dépasse ses rivaux : le bâton d'Aaron engloutit ceux des magiciens, qui finissent par reconnaître « le doigt de Dieu ». La résurrection serait un signe d'un autre ordre, que seul le maître de la vie peut donner. Le Deutéronome vise un cas précis, l'appel à d'autres dieux : ailleurs, les signes accréditent bien un envoyé.
 - **Réplique :** Cette réponse concède l'essentiel : il faut juger la doctrine d'abord, puis comparer les prodiges. Or le Deutéronome dit que Dieu peut permettre un signe réussi pour éprouver son peuple. Un signe plus fort ne tranche donc pas tout seul, et la comparaison suppose qu'on sache déjà ce qui est impossible à toute autre puissance. Les miracles peuvent ajouter du poids à une position défendue par ailleurs. Ils ne peuvent pas la fonder auprès de quelqu'un qui juge autrement la doctrine.
 - **Ce qui changerait le verdict :** Un critère, accepté d'avance par les deux camps, qui permette de reconnaître à coup sûr qu'un prodige vient de Dieu sans passer par le contenu enseigné.
+- **Motif du juge 1 :** Le Deutéronome admet un signe réussi au service d'une erreur : le prodige seul ne valide donc pas une doctrine. La réponse le concède en demandant d'abord une doctrine compatible avec ce qu'on sait de Dieu.
+- **Motif du juge 2 :** Le Deutéronome envisage un signe accompli dont il faut pourtant refuser le message. Pour distinguer ce cas d’un signe digne de foi, la réponse ajoute elle-même un jugement sur la doctrine ou sur l’auteur du prodige.
 - **Sources :** S-5358, S-5359, S-5370, S-5371, S-5372
 
 ## O-243 La Torah est donnée pour toujours : aucun prophète ne peut venir l'annuler
 
-**Pas encore jugé**
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Le christianisme et l'islam en tant qu'ils disent venir du Dieu de Moïse et remplacer des lois de la Torah ; pas l'existence de Dieu
 - **L'objection** (C'est la position classique du judaïsme, mise en règle par Maïmonide au XIIe siècle.) : La Torah demande de ne rien ajouter à ses commandements et de ne rien en retrancher, et répète que certaines lois valent pour toutes les générations. Elle prévient aussi qu'un prophète qui fait des signes mais détourne du chemin prescrit ne doit pas être suivi. Jésus, tel que le christianisme l'a compris, puis Muhammad, sont présentés comme ayant levé des lois de Moïse, par exemple sur la nourriture ou le sabbat, et le christianisme sur la circoncision. Selon la règle donnée par le Dieu qu'ils invoquent, leur message doit donc être refusé, quels que soient leurs signes.
 - **Réponse** (theologie, critique textuelle) : Le mot hébreu traduit par « pour toujours » ne veut pas toujours dire sans fin : l'esclave qui reste « pour toujours » (Exode 21, 6) meurt un jour. Jérémie annonce une alliance nouvelle, différente de celle de la sortie d'Égypte. Les chrétiens disent que Jésus accomplit la Loi au lieu de l'abolir, et les musulmans que Dieu peut remplacer une loi qu'il a lui-même donnée pour un temps. Enfin, le Deutéronome vise d'abord celui qui appelle à d'autres dieux, ce que ni Jésus ni Muhammad ne disent faire.
 - **Réplique :** L'alliance de Jérémie consiste à écrire la Torah dans les cœurs, pas à la changer. Que « pour toujours » soit parfois limité ne montre pas qu'il le soit ici. « Accomplir » doit être précisé : si l'on ne garde plus la loi, qu'est-ce qui la distingue d'une suppression ? Pour le juif, un appel à adorer Jésus tombe d'ailleurs sous l'interdit d'un autre dieu. Tout repose enfin sur la question de savoir qui interprète avec autorité : chaque camp a sa réponse, que les autres rejettent raisonnablement.
 - **Ce qui changerait le verdict :** Un argument accepté par un lecteur neutre montrant que la Torah annonce elle-même la fin de ses commandements, ou au contraire qu'aucune lecture de ses « pour toujours » ne permet de limite.
+- **Motif du juge 1 :** Le conflit porte sur le sens de « pour toujours », sur l'alliance nouvelle de Jérémie et sur l'autorité qui interprète. Les textes cités permettent plusieurs lectures, et chaque tradition rejette raisonnablement celle des autres.
+- **Motif du juge 2 :** L’interdit de modifier la Loi oblige les fidèles, mais sa portée sur une nouvelle parole de Dieu reste disputée. Les lectures de l’alliance annoncée par Jérémie divergent justement sur ce que Dieu s’engage à maintenir.
 - **Sources :** S-5359, S-5360, S-5373, S-5374, S-5375
 
 ## O-244 Que chaque chose ait une cause ne prouve pas que l'univers en ait une
 
-**Pas encore jugé**
+**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** Le passage de « les choses du monde sont causées ou pourraient ne pas exister » à « le monde entier l'est aussi », dans les preuves par la cause ou la contingence
 - **L'objection** (Bertrand Russell face au père Copleston, à la radio britannique en 1948 ; l'objection reste très employée.) : Une propriété des parties n'est pas forcément celle du tout. Chaque homme a une mère, mais l'humanité n'a pas de mère. De même, chaque chose dans l'univers peut dépendre d'une cause sans que l'univers entier en ait une. Passer de l'un à l'autre est un sophisme de composition. L'argument qui remonte du monde à une cause première commet ce saut : il applique à la totalité une règle observée seulement à l'intérieur. L'univers peut simplement être là, sans explication.
 - **Réponse** (logique, philosophie) : Passer des parties au tout n'est pas toujours une faute. Si chaque brique est petite, le mur n'est pas forcément petit ; mais si chaque brique est rouge, le mur est rouge. Il faut donc examiner la propriété en cause. Or « pouvoir ne pas exister » ressemble à la couleur : un assemblage de choses qui auraient pu manquer semble pouvoir manquer. Robert Koons formule l'argument à partir d'une seule partie contingente, sans ce saut. Et la version qui dit « tout ce qui commence a une cause » ne déduit rien des parties.
 - **Réplique :** L'objection interdit de tenir le passage pour automatique, et c'est son acquis. Elle ne suffit pas à ruiner les preuves cosmologiques : leur défenseur peut donner une raison propre pour le tout, ou partir d'un principe général de raison suffisante. Mais il doit alors défendre ce principe, que l'on peut refuser, comme il doit montrer que la contingence se comporte comme la couleur et non comme la petite taille. Le débat se déplace vers ces prémisses, où il reste ouvert.
 - **Ce qui changerait le verdict :** Une démonstration que la contingence se transmet toujours des parties au tout ôterait toute force à l'objection ; un exemple clair de tout nécessaire fait de parties contingentes la renforcerait.
+- **Motif du juge 1 :** L'argument montre que le passage des parties au tout n'est pas automatique, mais pas qu'il est toujours fautif : la contingence peut se comporter comme la couleur. Plusieurs preuves cosmologiques se passent d'ailleurs de ce saut.
+- **Motif du juge 2 :** Même si chaque chose a une cause, rien dans cette prémisse ne dit que les causes sortent de l’ensemble. Les preuves qui ajoutent un principe valable pour le tout évitent précisément le passage contesté.
 - **Sources :** S-5361, S-5376
 
 ## O-245 Le Coran se trompe sur la Trinité : il y met Marie
 
-**Pas encore jugé**
+**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** L'idée que le Coran vient d'un Dieu qui connaît exactement la foi chrétienne qu'il critique ; pas le monothéisme de l'islam
 - **L'objection** (Argument courant chez des apologistes chrétiens ; William Lane Craig le soutient dans une vidéo de son site.) : Au verset 5,116, Dieu demande à Jésus : « Est-ce toi qui as dit aux hommes : prenez-moi et ma mère pour deux dieux en dehors de Dieu ? » Dans la même sourate, le verset 5,73 condamne ceux qui disent que Dieu est « le troisième de trois ». Mis ensemble, ils donnent une Trinité faite de Dieu, de Jésus et de Marie. Or aucune grande Église n'a jamais enseigné cela : la troisième personne est l'Esprit saint. Un Dieu qui sait tout connaîtrait la doctrine qu'il réfute.
 - **Réponse** (theologie, critique textuelle) : Le verset 5,116 ne contient ni le mot « trois » ni le mot « Trinité ». Il rejette qu'on fasse de Jésus et de sa mère des objets de culte. La prière à Marie, appelée « Mère de Dieu », pouvait être vue ainsi de l'extérieur, et un reproche peut viser une pratique sans décrire un dogme. Le verset 5,73 parle de trois sans nommer Marie, et 4,171 dit « ne dites pas trois » en parlant de Jésus, appelé messager, parole de Dieu et esprit venu de lui. Le rapprochement est fait par le lecteur, pas par le texte.
 - **Réplique :** La lecture du culte de Marie est solide pour 5,116 pris seul. Mais 5,75, juste après la mention des trois, ajoute que Jésus et sa mère mangeaient de la nourriture : le texte semble bien les viser tous deux, et certains commentateurs musulmans comprennent ainsi, alors que d'autres voient dans les trois des réalités internes à Dieu. Cela ne suffit pas à prouver une erreur sur le dogme : le Coran peut répondre à des croyances locales mal connues de nous. Il reste que nulle part il n'expose la Trinité telle que les Églises la définissent.
 - **Ce qui changerait le verdict :** Un verset ou un témoignage ancien définissant clairement les trois comme Père, Fils et Marie confirmerait l'argument ; la preuve d'un groupe qui adorait réellement cette triade, connu en Arabie, le retirerait.
+- **Motif du juge 1 :** Aucun verset ne dit que la Trinité se compose de Dieu, de Jésus et de Marie : c'est un rapprochement du lecteur, et 5,116 peut viser un culte. Il reste que 5,75 rend ce rapprochement plausible et que le dogme des Églises n'est jamais exposé.
+- **Motif du juge 2 :** La proximité des versets sur les trois et sur Marie rend le rapprochement plausible. Elle ne suffit pas à montrer que le Coran décrit le dogme des Églises quand il critique le culte rendu à Marie.
 - **Sources :** S-5362, S-5363, S-5364, S-5377, S-5378
 
 ## O-246 On ne peut pas ordonner à quelqu'un de croire
 
-**Pas encore jugé**
+**Verdict :** Juges en désaccord (juge 1, Claude : affaibli ; juge 2, Codex : tient)
 
 - **Vise :** L'idée que Dieu commande de croire et juge coupable celui qui ne croit pas ; pas la foi elle-même ni l'existence de Dieu
 - **L'objection** (Le philosophe juif Hasdaï Crescas soutient au début du XVe siècle, contre l'école de Maïmonide, que croire ne dépend pas de la volonté ; il reste croyant et fait porter la récompense sur le désir et la joie de croire.) : Croire n'est pas une décision. Essayez de croire maintenant qu'il fait nuit en plein jour : vous ne le pouvez pas, même contre récompense. On devient convaincu quand les raisons nous convainquent. Or un devoir suppose un pouvoir : on ne peut pas exiger ce qui ne dépend pas de nous. Un commandement de croire n'a donc pas de sens, et punir quelqu'un parce qu'il ne croit pas serait le punir pour ce qu'il n'a pas choisi. Une religion qui fait dépendre le salut de la foi demande l'impossible.
 - **Réponse** (philosophie, theologie) : On ne choisit pas une croyance comme on lève le bras, mais on agit sur elle. On peut chercher ou fuir une question, lire ou refuser de lire, fréquenter des croyants, être honnête ou de mauvaise foi devant les raisons. Les philosophes admettent largement ce contrôle indirect. L'ordre de croire viserait alors cette conduite. De plus, la foi biblique ou coranique est souvent une confiance et une fidélité envers un Dieu déjà connu, et cela se refuse ou s'accorde librement.
 - **Réplique :** Cette réponse sauve le devoir de chercher, pas le devoir de conclure. Deux personnes aussi appliquées et honnêtes l'une que l'autre peuvent finir en désaccord : si le jugement porte sur le résultat, il porte sur ce qu'elles n'ont pas choisi. La doctrine tient donc si elle juge l'effort et la sincérité, ou si elle soutient que tout incroyant sait au fond que Dieu existe, thèse que les autres rejettent. Le débat porte sur ces deux points, et il reste ouvert.
 - **Ce qui changerait le verdict :** La preuve qu'on peut adopter une croyance par simple décision ferait tomber l'argument ; la preuve qu'aucune conduite n'influence nos convictions ruinerait la réponse.
+- **Motif du juge 1 :** Nous agissons indirectement sur nos croyances, et la foi peut aussi désigner une confiance : un commandement de croire n'est donc pas forcément absurde. L'argument garde sa force contre la condamnation d'une personne qui a cherché honnêtement.
+- **Motif du juge 2 :** On peut choisir de chercher honnêtement sans pouvoir garantir la conviction qui en résultera. Juger un refus de chercher ou de faire confiance change donc la faute reprochée à celui qui reste sans conviction.
 - **Sources :** S-5365, S-5366, S-5379
 
 ## O-247 Un Dieu qui veut être compris ne laisserait pas ses fidèles aussi divisés
 
-**Pas encore jugé**
+**Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
 
 - **Vise :** Un Dieu qui veut que ses fidèles connaissent clairement, dès cette vie, les vérités nécessaires au salut ; pas un Dieu qui n'aurait pas cette volonté
 - **L'objection** (Le philosophe Theodore Drange, sous le nom d'argument de la confusion, dans les années 1990.) : Les chrétiens ne s'accordent pas sur des points qu'ils jugent graves : qui est Jésus, ce qu'il faut faire pour être sauvé, quelles règles morales viennent de Dieu. Ils lisent le même livre, prient le même Dieu et demandent à être éclairés. Un Dieu qui sait tout, qui peut se faire comprendre et qui veut que les siens connaissent la vérité sur ces points aurait empêché une telle confusion. Elle existe. Un tel Dieu n'existe donc probablement pas. Le même raisonnement vaut pour les écoles rivales d'autres religions.
 - **Réponse** (philosophie, theologie) : Les désaccords cachent un large fonds commun : la plupart des Églises confessent le même Credo. Dieu peut tenir plus à la recherche, à l'humilité et à l'amour entre désunis qu'à l'accord sur chaque point. La liberté humaine, l'orgueil et la politique suffisent à expliquer bien des ruptures. Enfin, si le salut ne dépend pas d'avoir la bonne théorie, l'erreur ne perd personne, et Dieu peut corriger chacun plus tard.
 - **Réplique :** Le fonds commun ne couvre pas la question du salut : foi seule, sacrements, prédestination divisent depuis des siècles des gens sincères. Dire que ces points ne comptent pas répond à l'argument, mais contredit des Églises qui les ont tenus pour décisifs au point de rompre. La correction après la mort rend secondaire la révélation donnée ici. Le défenseur peut retenir la voie d'un Dieu indulgent envers l'erreur : elle est cohérente, mais Drange répond qu'elle rabaisse la vie présente et s'accorde mal avec le souci de vérité que l'Écriture prête à Dieu.
 - **Ce qui changerait le verdict :** Une raison indépendante de penser que Dieu préfère la recherche à la certitude affaiblirait l'argument ; un engagement explicite et reconnu de Dieu à garder tous les sincères dans la vérité le renforcerait.
+- **Motif du juge 1 :** La division sur le salut est réelle, mais le poids de l'argument dépend de ce que Dieu ferait passer en premier : la clarté dès cette vie, ou la liberté et la recherche. Chaque camp peut raisonnablement refuser la priorité posée par l'autre.
+- **Motif du juge 2 :** Des croyants sincères divergent sur les conditions du salut. Le poids de ces désaccords dépend de ce que chacun doit réellement comprendre dès cette vie et de la place que Dieu laisse à la recherche.
 - **Sources :** S-5367
 
 ## O-248 Des caméras partout, et toujours aucun miracle filmé
 
-**Pas encore jugé**
+**Verdict :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
 
 - **Vise :** Les miracles spectaculaires et publics qui seraient encore fréquents aujourd'hui ; pas les miracles anciens annoncés comme uniques, ni l'existence de Dieu
 - **L'objection** (Argument très répandu en ligne et en vidéo ; le dessinateur Randall Munroe l'a popularisé en 2013 pour les soucoupes volantes et les fantômes.) : Presque tout le monde porte aujourd'hui une caméra. Des milliards d'images montrent des accidents, des météores, des scènes rarissimes. Si des morts se relevaient, si la mer s'ouvrait ou si un membre repoussait, quelqu'un l'aurait filmé, et les images seraient vérifiées. Or rien de tel n'a été établi. Les prodiges les plus spectaculaires restent dans les récits d'époques sans appareils. La meilleure explication est qu'ils ne se produisent pas, et qu'ils ne se sont sans doute jamais produits.
 - **Réponse** (philosophie, sciences humaines) : La plupart des croyants ne disent pas que de tels prodiges sont fréquents. Un miracle est rare, libre et imprévisible : il n'a pas à se produire devant un objectif. Au Caire, de 1968 à 1971, des foules ont aussi vu des lumières sur une église de Zeitoun ; il en reste quelques photos discutées, mais aucune vidéo connue. Une vidéo ne suffirait pas, puisqu'on peut la truquer : on la rejetterait. Et l'absence d'images aujourd'hui ne dit rien d'un événement unique d'il y a deux mille ans.
 - **Réplique :** Contre des prodiges courants, l'argument porte : des images nombreuses, de plusieurs angles et contrôlées, seraient difficiles à truquer, et les cas avancés, comme Zeitoun, restent des lumières que l'on explique de plusieurs façons. Le saut vers le passé est en revanche trop grand. Qui tient les miracles pour exceptionnels ne prédit presque rien sur nos téléphones. L'argument vaut donc contre une version de la croyance, pas contre toutes.
 - **Ce qui changerait le verdict :** Un prodige public filmé sous plusieurs angles indépendants, examiné par des sceptiques et resté inexpliqué.
+- **Motif du juge 1 :** Si des prodiges publics et spectaculaires étaient fréquents, des images nombreuses et recoupées devraient exister, et la réponse n'en fournit pas. Le verdict vaut pour cette seule cible : la phrase finale sur le passé va trop loin.
+- **Motif du juge 2 :** Des prodiges publics fréquents devraient laisser de nombreuses images indépendantes que l’on pourrait recouper. La rareté invoquée en réponse abandonne justement la fréquence visée.
 - **Sources :** S-5368, S-5369
 
 ## Liens du coffre

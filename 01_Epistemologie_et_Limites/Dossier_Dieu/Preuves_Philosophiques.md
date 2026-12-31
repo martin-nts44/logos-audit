@@ -17,27 +17,27 @@ tags: [recherche, dieu, dossier, pour]
 | :--- | :--- | :--- |
 | P-001 | L'être tel que rien de plus grand ne peut être pensé | Affaibli |
 | P-002 | Si Dieu est possible, alors il existe | Affaibli (version 2) |
-| P-003 | La preuve ontologique de Gödel | Ouvert (version 2) |
+| P-003 | La preuve ontologique de Gödel | Tient (version 3) |
 | P-004 | Premier moteur et cause première | Affaibli (version 2) |
 | P-005 | Si tout pouvait disparaître, il n'y aurait plus rien (troisième voie) | Réfuté |
 | P-006 | Le plus et le moins supposent un maximum (quatrième voie) | Réfuté |
-| P-007 | L'ordre et la stabilité des lois de la nature | Ouvert (version 2) |
+| P-007 | L'ordre et la stabilité des lois de la nature | Ouvert (version 3) |
 | P-008 | Tout ce qui commence a une cause (kalam) | Affaibli (version 2) |
 | P-009 | Un passé infini serait impossible (hôtel de Hilbert, Faucheurs) | Affaibli |
 | P-010 | Pourquoi y a-t-il quelque chose plutôt que rien ? | Ouvert (version 2) |
-| P-011 | Sans Dieu, pas de devoirs moraux objectifs | Ouvert (version 2) |
+| P-011 | Sans Dieu, pas de devoirs moraux objectifs | Ouvert (version 3) |
 | P-012 | Le naturalisme scie la branche de la raison | Affaibli (version 2) |
 | P-013 | La conscience et son accord avec le corps | Ouvert (version 2) |
 | P-014 | L'efficacité étonnante des mathématiques | Affaibli (version 2) |
 | P-015 | Les vérités éternelles demandent un esprit éternel | Ouvert (version 2) |
 | P-016 | La beauté du monde et de la musique | Affaibli |
-| P-017 | Le désir d'infini et le besoin de sens | Affaibli |
+| P-017 | Le désir d'infini et le besoin de sens | Ouvert (version 2) |
 | P-018 | Des millions de personnes ont fait l'expérience de Dieu | Affaibli (version 2) |
 | P-019 | On peut croire en Dieu sans preuve et sans être irrationnel | Affaibli (version 2) |
 | P-020 | Presque toute l'humanité a cru au divin | Affaibli |
 | P-021 | Le pari de Pascal | Affaibli |
 | P-022 | Un faisceau d'indices qui rend Dieu probable | Affaibli (version 2) |
-| P-023 | Celui qui nie Dieu s'appuie déjà sur lui | Affaibli |
+| P-023 | Celui qui nie Dieu s'appuie déjà sur lui | Affaibli (version 2) |
 | P-024 | Le monde n'existe que perçu par un esprit (Berkeley, simulation) | Affaibli |
 | P-025 | Le théorème d'incomplétude prouverait Dieu | Réfuté |
 
@@ -114,7 +114,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-003, version 3 (lot R-12)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : ouvert ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** L'attaque prouve que les règles ne disent pas ce qu'est une perfection : un caillou les satisfait. La défense répond que le sens de « positif » vient de l'extérieur, et montre ce que la preuve démontre vraiment.
 - **Élément neuf :** Démontré en Lean, sans aucun axiome ajouté (fichier Caillou.lean) : quel que soit l'objet choisi, un caillou par exemple, on peut satisfaire toutes les règles de Gödel et Scott, ou d'Anderson, avec cet objet pour seul être « divin ». Et, du côté de la défense : deux perfections sont toujours compatibles, c'est démontré et non posé.
@@ -125,6 +125,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Défense tentée :** Si les propriétés positives respectent quelques règles simples, si l'ensemble de ces perfections est lui-même positif et si exister nécessairement en est une, alors un être divin existe nécessairement. La déduction est vérifiée par ordinateur, et des versions récentes évitent que toute vérité devienne nécessaire. Refuser la conclusion oblige à refuser un axiome précis.
 - **Faits contrôlés :** Selon la SEP, à moins qu'on dispose d'un moyen indépendant et sans pétition de principe de reconnaître les propriétés positives, les arguments de type gödelien semblent perdus ; les axiomes n'en disent pas le contenu, mais l'article examine ensuite des propositions (dont les cinq discutées par Pruss). La conclusion est conditionnelle. [imprécis] ; La variante simplifiée est valide dès les logiques K ou KT, sans effondrement modal et sans les prédicats d'essence et d'existence nécessaire ; l'auteur laisse à la philosophie et à la théologie la question de son pouvoir de persuasion. [exact]
 - **Motif de Claude :** La déduction est valide, et le caillou montre que les axiomes seuls ne disent pas ce qu'est une perfection. Si l'on fixe ce sens, il reste à accorder que les avoir toutes et exister nécessairement sont des perfections, ce que l'incroyant peut refuser sans erreur.
+- **Motif de Codex :** Le caillou du contre-exemple possède lui aussi toutes les propriétés définies comme positives dans ce modèle. Il illustre la limite du mot « positif » sans contredire la conclusion conditionnelle visée.
 - **Sources ajoutées :** S-024, S-3182
 
 ## P-004 Premier moteur et cause première
@@ -216,7 +217,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-007, version 3 (lot R-12)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
 
 - **Résumé de la tentative :** La formule « de loin le plus probable » disparaît. L'attaque montre qu'elle repose sur un compte qui interdirait toute science ; la défense compare des explications sans chiffre.
 - **Élément neuf :** Du côté de l'attaque, un pas de logique : le poids égal donné à tous les mondes, qui rend l'ordre étonnant, empêche aussi d'apprendre du passé. Du côté de la défense : la régularité fait partie du contenu de presque tout but, elle n'est pas un outil.
@@ -227,6 +228,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Défense tentée :** La nature suit partout des régularités stables, que la science décrit par des lois générales. Les théories rivales des lois les constatent, les posent au départ ou les expliquent mal. Une intelligence, elle, a une raison d'en vouloir : presque tous les buts d'un esprit, comme faire exister des êtres qui apprennent et choisissent, contiennent déjà de la régularité. L'ordre du monde est donc un indice en faveur d'une intelligence.
 - **Faits contrôlés :** La mesure m* de Carnap donne le même poids à chaque description de structure, donc plus de poids aux descriptions d'état homogènes, ce qui permet d'apprendre de l'expérience. [exact] ; La SEP, dans son exposé des critiques de Hildebrand et Metcalf contre les théories des lois, juge peu clair comment des dispositions, locales et instantanées, fonderaient des principes de moindre action qui sélectionnent un trajet entier. [exact] ; Hildebrand et Metcalf soutiennent que la grande majorité des buts d'ordre supérieur qu'un esprit pourrait avoir exigent des régularités. [exact]
 - **Motif de Claude :** Tout dépend du point où l'on accepte de s'arrêter : des lois premières ou une volonté première. La réplique admet que l'esprit est lui aussi un fait inexpliqué, et chaque camp peut raisonnablement préférer son point d'arrêt.
+- **Motif de Codex :** Un monde régulier convient à des êtres qui apprennent. Reste à savoir si prêter ce but à un esprit lui-même stable explique mieux l’ordre que de prendre les lois pour point de départ.
 - **Sources ajoutées :** S-3183, S-354
 
 ## P-008 Tout ce qui commence a une cause (kalam)
@@ -348,7 +350,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-011, version 3 (lot R-12)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : ouvert). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque vise la prémisse cachée, « un devoir est une exigence adressée par quelqu'un », avec le cas de l'incroyant de bonne foi. La défense répond par la version d'Adams, où l'ordre et le devoir sont une seule chose.
 - **Élément neuf :** Le problème des incroyants de bonne foi (Morriston, 2009), et la réponse publiée : on peut connaître un ordre de Dieu sans savoir qu'il vient de lui (Evans, encyclopédie de Stanford).
@@ -359,6 +361,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Défense tentée :** Il y a de vrais devoirs, valables quoi qu'en pensent les gens. Un devoir n'est pas seulement une bonne raison d'agir : il nous est réclamé, et le violer nous rend coupables envers quelqu'un. Les devoirs que nous connaissons le mieux naissent de liens entre personnes. Mais une société peut être mauvaise. Seul un être bon, en lien avec tous, aurait une autorité valable sur tous. Un Dieu bon explique donc bien ces devoirs.
 - **Faits contrôlés :** Morriston : les incroyants ont des obligations morales et en ont souvent conscience, mais on voit mal comment dire qu'ils « entendent » des ordres divins ; selon lui Adams n'en rend pas compte de façon satisfaisante. [exact] ; La version normative affirme qu'un état normatif existe (l'obligation d'obéir à Dieu), d'où découlent les autres ; la version métaéthique, elle, n'affirme l'existence d'aucun état normatif. [exact] ; Pour Adams, toute obligation est constituée par des exigences sociales ; les obligations morales sont en fait identiques aux commandements de Dieu (thèse ontologique, non sur le sens des mots). [exact]
 - **Motif de Claude :** L'incroyant peut poser des devoirs sans auteur, et le croyant peut dire que la conscience transmet un appel dont on ignore la source. Le choix entre les deux repose sur ce que chacun trouve le moins étrange.
+- **Motif de Codex :** On peut reconnaître un ordre sans en connaître l’auteur. Le désaccord porte sur la question de savoir si se sentir obligé suppose que quelqu’un nous adresse un ordre.
 - **Sources ajoutées :** S-3184, S-318, S-573
 
 ## P-012 Le naturalisme scie la branche de la raison
@@ -510,7 +513,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-017 Le désir d'infini et le besoin de sens
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Une réalité transcendante qui comble l'homme, identifiée à Dieu
 - **L'argument** (C. S. Lewis, XXe siècle ; Peter Kreeft ; William Lane Craig pour le sens de la vie) : Nos désirs naturels correspondent à quelque chose de réel : la faim à la nourriture, la soif à l'eau. Or nous portons un désir que rien ici-bas ne comble, un besoin de bonheur sans fin et de sens ultime. Le plus probable est donc que son objet existe au-delà de ce monde. Sans Dieu, ajoute-t-on souvent, la vie n'aurait finalement aucun sens, et personne ne peut vraiment vivre ainsi.
@@ -524,7 +527,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-017, version 2 (lot R-17)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : affaibli ; Codex : ouvert). Il change.
 
 - **Résumé de la tentative :** L'argument ne dépend plus de la règle tirée de la faim et de la soif : il compare deux hypothèses. L'attaque propose une autre origine à ce désir, par l'évolution.
 - **Élément neuf :** Une version par les probabilités (revue Sophia, 2022) qui se passe de la règle « tout désir naturel a un objet », rejetée par les deux juges. En face, un ami de l'argument, Steve Lovell, se dit enclin à admettre que cette règle manque d'appui.
@@ -534,6 +537,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** La règle « à tout désir naturel répond un objet réel » est tirée de désirs dont l'objet est déjà connu dans la nature ; elle ne dit rien d'un désir dont l'objet serait hors de la nature. (type : logique, force : forte)
 - **Défense tentée :** L’argument ne demande pas que tout désir naturel ait un objet. Il compare deux hypothèses : un désir durable d’infini est plus attendu si Dieu existe et veut être cherché que si la nature est seule. Il compte donc comme un indice en faveur de Dieu, même si l’on discute son caractère naturel ou appris (version bayésienne, Sophia, 2022).
 - **Faits contrôlés :** Lovell dit que Wielenberg juge sans appui la prémisse selon laquelle tout désir naturel et inné peut être satisfait, et qu'il est enclin à en convenir ; il soutient pourtant que la version « sinon la vie est absurde » n'est pas sans poids. [imprécis] ; Wielenberg objecte à la généralisation inductive sur les désirs naturels que l'objet de ce désir est surnaturel alors que ceux des autres désirs sont naturels. [exact] ; Un article de 2022 reformule l’argument avec le théorème de Bayes, ce qui évite en grande partie la question de savoir si ce désir est naturel ou artificiel. [exact]
+- **Motif de Claude :** Une insatisfaction utile à la survie peut expliquer une bonne part de ce désir, que tous ne ressentent pas et que certains tournent ailleurs que vers Dieu. Il reste au mieux un indice léger, loin de « l'explication la plus probable ».
+- **Motif de Codex :** Si le désir d’infini prolonge notre envie de toujours plus, il surprend peu dans un monde naturel. S’il vise un bien d’un tout autre ordre, l’idée d’un appel divin gagne du poids, et les exemples ne tranchent pas entre ces lectures.
 - **Sources ajoutées :** S-3278, S-348, S-3279
 
 ## P-018 Des millions de personnes ont fait l'expérience de Dieu
@@ -655,7 +660,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ## P-023 Celui qui nie Dieu s'appuie déjà sur lui
 
-**Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
+**Verdict de la version 1 :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
 
 - **Vise :** Le Dieu de la Bible comme seule condition possible de la raison
 - **L'argument** (Cornelius Van Til, Greg Bahnsen, XXe siècle) : Pour argumenter, il faut admettre les lois de la logique, la régularité de la nature et des valeurs comme l'honnêteté. Seul le Dieu chrétien donnerait un fondement à tout cela. L'athée emprunte donc à la vision chrétienne les outils avec lesquels il la combat. Dieu serait la condition même de toute pensée, et sa négation se détruirait elle-même.
@@ -670,7 +675,7 @@ tags: [recherche, dieu, dossier, pour]
 
 ### P-023, version 2 (lot R-17)
 
-**Pas encore rejugée** : le verdict de la version 1 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'argument garde sa conclusion. La critique la plus nette vient de son propre camp. La défense renvoie à une autre version, qui part de ce que sont les lois logiques, et non de nos besoins (voir P-015).
 - **Élément neuf :** La difficulté est décrite par un défenseur de l'argument, Michael Butler : sous sa forme courante, il montre au mieux que la vision chrétienne est nécessaire à notre expérience, pas qu'elle est vraie. Butler cherche ensuite une issue. En face, la version directe d'Anderson et Welty (2011).
@@ -680,6 +685,8 @@ tags: [recherche, dieu, dossier, pour]
 - **Attaque tentée :** Même si penser exigeait de croire au Dieu chrétien, il ne s'ensuivrait pas que ce Dieu existe ; l'argument passe de « il faut le croire » à « c'est vrai ». (type : logique, force : decisive)
 - **Défense tentée :** Au lieu de réfuter une à une toutes les visions du monde, Anderson et Welty raisonnent directement : lois logiques vraies, nécessaires, portant sur quelque chose, donc pensées ; pensées nécessaires, donc pensées d’un esprit nécessaire. Nier Dieu par un raisonnement utiliserait alors ce qui dépend de lui.
 - **Faits contrôlés :** Butler admet que, construit comme argument de « type B », l'argument ne prouve pas que la vision chrétienne est vraie ; mais il cherche ensuite une issue à cette difficulté et conclut que l'argument établit bien la vérité de la vision chrétienne. [imprécis] ; Anderson et Welty concluent que des pensées qui existent nécessairement ne peuvent appartenir qu’à un esprit qui existe nécessairement. [exact]
+- **Motif de Claude :** Avoir besoin d'une croyance pour penser ne la rend pas vraie, et rien n'écarte toutes les visions du monde rivales. Il reste une question sérieuse sur le fondement de la logique, qui mène au mieux à un esprit nécessaire, pas au seul Dieu de la Bible.
+- **Motif de Codex :** En partant du sens des vérités logiques, la réplique évite de confondre croyance nécessaire et vérité. Même si ces vérités exigeaient un esprit, rien ici ne le distinguerait d’un Dieu sans Trinité.
 - **Sources ajoutées :** S-3280, S-346
 
 ## P-024 Le monde n'existe que perçu par un esprit (Berkeley, simulation)

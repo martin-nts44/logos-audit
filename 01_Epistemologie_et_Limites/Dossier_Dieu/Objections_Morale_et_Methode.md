@@ -16,25 +16,25 @@ tags: [recherche, dieu, dossier, contre]
 | Réf. | Objection | Verdict |
 | :--- | :--- | :--- |
 | O-151 | C'est au croyant de prouver : la théière de Russell | Affaibli |
-| O-152 | Aucune preuve de Dieu, donc Dieu n'existe pas | Ouvert (version 2) |
+| O-152 | Aucune preuve de Dieu, donc Dieu n'existe pas | Affaibli (version 3) |
 | O-153 | Une affirmation extraordinaire demande des preuves extraordinaires | Affaibli (version 2) |
 | O-154 | Dieu est irréfutable, donc vide : le jardinier invisible et ses parodies | Affaibli |
-| O-155 | Dieu est une hypothèse inutile : le rasoir d'Ockham | Ouvert (version 2) |
+| O-155 | Dieu est une hypothèse inutile : le rasoir d'Ockham | Ouvert (version 3) |
 | O-156 | Le mot « Dieu » n'a aucun sens : le positivisme logique | Réfuté |
 | O-157 | Et qui a créé Dieu ? | Affaibli |
 | O-158 | La foi, c'est croire sans preuve | Affaibli |
 | O-159 | Des gens aussi compétents pensent le contraire | Affaibli (version 2) |
 | O-160 | Le pari de Pascal marche pour n'importe quel dieu | Tient (version 2) |
 | O-161 | Le dilemme d'Euthyphron | Affaibli |
-| O-162 | Le bien et le mal existent très bien sans Dieu | Tient (version 2) |
+| O-162 | Le bien et le mal existent très bien sans Dieu | Tient (version 3) |
 | O-163 | Une morale de carotte et de bâton | Affaibli (version 2) |
-| O-164 | Les croyants ne sont pas meilleurs que les autres | Juges en désaccord (version 2) |
+| O-164 | Les croyants ne sont pas meilleurs que les autres | Tient (version 3) |
 | O-165 | Adorer un Dieu, c'est renoncer à juger par soi-même | Affaibli |
 | O-166 | La religion est la cause de la plupart des guerres | Réfuté |
-| O-167 | Croisades, Inquisition, bûchers : on a tué au nom de Dieu | Ouvert (version 2) |
+| O-167 | Croisades, Inquisition, bûchers : on a tué au nom de Dieu | Affaibli (version 3) |
 | O-168 | L'Église contre la science : l'affaire Galilée | Affaibli |
 | O-169 | L'Église enseignait la Terre plate et a tué Hypatie pour sa science | Réfuté |
-| O-170 | Les Églises ont justifié l'esclavage | Juges en désaccord (version 2) |
+| O-170 | Les Églises ont justifié l'esclavage | Tient (version 3) |
 | O-171 | Les abus sexuels et leur couverture par l'Église | Tient (version 2) |
 | O-172 | Un Dieu masculin au service des hommes | Juges en désaccord (version 2) |
 | O-173 | Un Dieu d'amour ne condamnerait pas l'homosexualité | Ouvert (version 2) |
@@ -86,7 +86,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-152, version 3 (lot R-13)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
 
 - **Résumé de la tentative :** L'image de l'éléphant est remplacée par un calcul dont les hypothèses sont dites. L'attaque montre que la conclusion dépend du point de départ ; la défense montre ce qu'il faut soutenir pour y échapper.
 - **Élément neuf :** L'inégalité exacte est écrite : l'absence divise les chances selon (1 - p) / (1 - q). Elle donne le sens, la force, et le seuil à partir duquel « probablement pas » devient juste.
@@ -97,6 +97,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Ne pas trouver un signe baisse la probabilité d'une idée dès que ce signe était plus attendu si l'idée est vraie que si elle est fausse. Or un Dieu qui veut être connu de tous rend plus attendu un signe que chacun puisse reconnaître. Des personnes sincères cherchent et n'en trouvent pas. Ce Dieu-là devient donc moins probable. La force de la baisse dépend de la clarté attendue ; son sens, non.
 - **Faits contrôlés :** Sober montre que l'absence de preuve est parfois un indice d'absence, et demande quand cet indice est important et quand il est négligeable. [exact] ; Sober montre que le slogan est parfois vrai et parfois faux ; au-delà des cas où l'on est sûr d'avoir (ou de ne pas avoir) l'indice si la chose était vraie, il étudie les cas intermédiaires, où l'absence peut compter comme preuve d'absence, fortement ou de façon négligeable, selon les probabilités. [imprécis]
 - **Motif de Claude :** L'absence de signe pèse bien contre un Dieu qui veut être connu de tous, mais le « probablement pas » dépend d'un point de départ et d'un taux de 90 % qui ne sont pas établis. Il reste un indice réel, de force inconnue.
+- **Motif de Codex :** L’absence d’un signe attendu fait baisser la probabilité de ce Dieu. Pour la faire passer sous une chance sur deux, il faut encore justifier le point de départ et la probabilité du signe.
 - **Sources ajoutées :** S-3201
 
 ## O-153 Une affirmation extraordinaire demande des preuves extraordinaires
@@ -174,7 +175,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-155, version 3 (lot R-14)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Ouvert (Claude : ouvert ; Codex : affaibli). Il ne change pas.
 
 - **Résumé de la tentative :** L'attaque montre que « de trop » ne dit pas s'il faut nier Dieu ou se taire. La défense fournit le pas manquant : une affirmation plus chargée part avec moins de chances.
 - **Élément neuf :** Les deux rasoirs séparés par Elliott Sober (nier, ou suspendre son jugement), et l'argument des faibles probabilités de départ de Paul Draper, qui relie « de trop » à « improbable ».
@@ -185,6 +186,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Entre deux explications, on garde la moins chargée si elle rend compte des mêmes faits. « Le monde physique est premier » est une hypothèse courte. « Un esprit tout-puissant, qui sait tout et parfaitement bon est premier » en dit beaucoup plus, donc a plus de façons d'être faux. Si les faits ne la favorisent pas nettement, elle n'est pas seulement inutile : elle est improbable.
 - **Faits contrôlés :** Sober distingue le rasoir du déni et le rasoir du silence ; Velasco note qu'ils donnent des recommandations incompatibles quand les indices ne départagent pas l'existence et l'inexistence. [exact] ; Draper expose un argument selon lequel, si les indices sont ambigus ou absents, il s'ensuit que le théisme est très probablement faux, car sa probabilité de départ est très basse. [exact] ; Draper présente le théisme classique comme une version très précise de l'idée que l'esprit est premier, donc bien moins probable au départ que cette idée générale. [exact]
 - **Motif de Claude :** Tout dépend de deux prémisses disputées : que Dieu soit l'hypothèse la plus chargée, et que les faits ne la favorisent pas. Swinburne rejette la première avec des raisons, et la réplique admet que la seconde reste à examiner.
+- **Motif de Codex :** Un esprit parfaitement bon est une hypothèse plus précise qu’un esprit quelconque. Cette comparaison ne fixe ni sa probabilité face à un monde matériel premier ni le poids des faits en faveur de chacun.
 - **Sources ajoutées :** S-3205, S-026
 
 ## O-156 Le mot « Dieu » n'a aucun sens : le positivisme logique
@@ -334,7 +336,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-162, version 3 (lot R-15)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il ne change pas.
 
 - **Résumé de la tentative :** « Que Dieu existe ou non » supposait la conclusion : la phrase est remplacée par la raison du mal, la souffrance de l'enfant. L'attaque montre que bloquer une preuve n'est pas établir le contraire.
 - **Élément neuf :** Deux pas de logique : « vrai dans tous les cas » ne veut pas dire « indépendant de Dieu » ; et celui qui dit « sans Dieu, pas de morale » affirme une impossibilité, qu'une seule option cohérente suffit à bloquer.
@@ -345,6 +347,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** L'argument « sans Dieu, pas de morale » affirme que rien d'autre que Dieu ne peut fonder le bien et le mal. Pour lui ôter sa force de preuve, il suffit d'une autre explication cohérente et non réfutée. Elle existe : la torture d'un enfant est mauvaise à cause de ce qu'elle lui fait, et cette vérité est première, comme celles des mathématiques. Tant que cette option n'est pas écartée, le bien et le mal ne prouvent pas Dieu et n'obligent pas à l'admettre.
 - **Faits contrôlés :** Selon Wielenberg les vérités morales sont premières et ne dérivent d'aucun fait plus fondamental ; l'encyclopédie y voit une alternative importante, mais juge que ces faits bruts paraissent exposés à l'objection d'étrangeté de Mackie, peut-être davantage que les vues théistes. [exact] ; L'encyclopédie de Stanford présente la vision de Wielenberg comme une alternative importante à la morale du commandement divin, tout en lui adressant des critiques. [exact]
 - **Motif de Claude :** Contre la seule cible indiquée, il suffit qu'une explication de la morale sans Dieu reste possible, et la réponse l'accorde. Ses critiques visent le titre, plus ambitieux, et non le rejet de « sans Dieu, pas de morale ».
+- **Motif de Codex :** La réponse admet que des vérités morales premières offrent une explication cohérente. Tant que cette possibilité reste ouverte, on ne peut déduire de la morale que Dieu lui est indispensable.
 - **Sources ajoutées :** S-573
 
 ## O-163 Une morale de carotte et de bâton
@@ -408,7 +411,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-164, version 3 (lot R-12)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** Le chiffre de 0,06, qui compare des degrés de religiosité, ne portait pas sur la cible. Deux études plus directes le complètent, dont une qui va un peu en sens contraire et qui est dite.
 - **Élément neuf :** Deux mesures plus directes : 1 252 personnes suivies au quotidien (religieux et non religieux ne diffèrent pas), et des dons d'argent réel selon la croyance en Dieu (petit avantage aux croyants, lien d'environ 0,12).
@@ -419,6 +422,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** L'idée visée est qu'il faut croire en Dieu pour bien se conduire. Or, quand on a suivi 1 252 adultes dans leur vie de tous les jours, personnes religieuses et non religieuses ne différaient ni par la fréquence ni par la qualité de leurs actes moraux ou immoraux. D'autres tests trouvent un petit avantage chez les croyants, jamais un gouffre. La foi n'est donc pas une condition nécessaire pour bien agir.
 - **Faits contrôlés :** Sur 1 252 personnes interrogées à plusieurs reprises au quotidien, religieux et non religieux ne différaient ni par la probabilité ni par la qualité des actes moraux et immoraux commis (actes déclarés par les participants). [exact] ; Même phrase que pour le fait 21 : c'est la même étude et le même résultat. [exact] ; Étude 1 (N = 15 827) : r = 0,122 entre croyance et don, robuste aux données démographiques. Étude 2 (N = 2 334) : r = 0,106 ; le lien baisse de 34 % avec le style cognitif contrôlé, et devient non significatif en ajoutant les données démographiques. [exact]
 - **Motif de Claude :** Pour soutenir que croire est nécessaire, il faudrait que les incroyants se conduisent nettement plus mal, or les écarts mesurés sont faibles. Le léger avantage des croyants dans les dons corrige le titre, mais ne sauve pas l'idée visée.
+- **Motif de Codex :** Les dons observés chez des personnes sans croyance montrent qu’elles peuvent faire le bien. Un léger avantage moyen des croyants reste compatible avec ce constat.
 - **Sources ajoutées :** S-3178, S-3179
 
 ## O-165 Adorer un Dieu, c'est renoncer à juger par soi-même
@@ -482,7 +486,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-167, version 3 (lot R-14)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Affaibli (Claude : affaibli ; Codex : affaibli). Il change.
 
 - **Résumé de la tentative :** L'argument cite maintenant la règle, et non seulement les fautes. L'attaque demande ce que « guidée » promet au juste ; la défense répond que la règle elle-même était mauvaise.
 - **Élément neuf :** La loi 25 de la bulle Ad extirpanda (1252), qui ordonne la contrainte, et deux textes de l'Église sur elle-même : le Catéchisme, n° 2298, et Vatican II, Dignitatis humanae, n° 12.
@@ -493,6 +497,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** En 1252, la bulle Ad extirpanda ordonne aux dirigeants de forcer les hérétiques à avouer et à dénoncer. En 1520, une autre bulle condamne la thèse qui juge les bûchers contraires à l'Esprit. Le Catéchisme actuel reconnaît que ces pratiques étaient contraires aux droits de la personne. L'erreur vient donc des actes officiels de ceux qui se disaient guidés, sur une question morale grave et pendant des siècles.
 - **Faits contrôlés :** Vatican II reconnaît des conduites peu conformes ou même opposées à l'Évangile, mais affirme que la doctrine contre la contrainte en matière de foi est toujours restée ferme. [exact] ; Le Catéchisme reconnaît que des pasteurs de l'Église ont adopté dans leurs propres tribunaux les règles du droit romain sur la torture. [exact] ; La loi 25 d'Ad extirpanda (1252) ordonne au dirigeant de contraindre les hérétiques qu'il détient à avouer leurs erreurs et à en dénoncer d'autres, « sans mutilation ni danger de mort » (citra membri diminutionem et mortis periculum) ; « sans leur briser bras ou jambes » est la traduction anglaise, plus étroite que le latin. [imprécis] ; Le Catéchisme (n° 2298) dit que des pasteurs de l'Église ont adopté dans leurs tribunaux les prescriptions du droit romain sur la torture, qu'il est devenu évident « dans les temps récents » que ces pratiques cruelles n'étaient ni nécessaires à l'ordre public ni conformes aux droits légitimes de la personne, et que l'Église a toujours enseigné la clémence et la miséricorde. [exact]
 - **Motif de Claude :** Les deux bulles montrent une faute de l'autorité elle-même, pas seulement de mauvais fidèles, et cela pèse contre une conduite divine sûre. Mais elles ne concernent que l'Église catholique et n'excluent pas un guide mal suivi, alors que la cible parle des Églises en général.
+- **Motif de Codex :** Les ordres des papes cités mettent en cause la fiabilité des règles données aux fidèles jusque dans des affaires graves. Ils ne suffisent pas à exclure une aide divine que les autorités peuvent mal suivre ni à juger toutes les Églises.
 - **Sources ajoutées :** S-3206, S-3207, S-3208, S-3209
 
 ## O-168 L'Église contre la science : l'affaire Galilée
@@ -555,7 +560,7 @@ tags: [recherche, dieu, dossier, contre]
 
 ### O-170, version 3 (lot R-12)
 
-**Pas encore rejugée** : le verdict de la version 2 reste en vigueur.
+**Verdict en vigueur :** Tient (Claude : tient ; Codex : tient). Il change.
 
 - **Résumé de la tentative :** L'exemple du Vatican en 2023 (les terres) est remplacé par les bulles qui parlent bien d'esclavage. L'attaque ajoute les condamnations chrétiennes, de Grégoire de Nysse à Grégoire XVI.
 - **Élément neuf :** Le latin des bulles de Nicolas V (1452 et 1455) : « in perpetuam servitutem redigendi », réduire en servitude perpétuelle. Et la contre-preuve : Grégoire de Nysse au IVe siècle, Paul III en 1537.
@@ -567,6 +572,7 @@ tags: [recherche, dieu, dossier, contre]
 - **Défense tentée :** Posséder un être humain est un mal grave, et un guide moral sûr l'aurait dit nettement. Or en 1452 et 1455, des bulles du pape Nicolas V accordent au roi du Portugal le droit de réduire des musulmans et des païens « en servitude perpétuelle ». En 1845, la Convention baptiste du Sud naît en partie de la défense de l'esclavage. Ce sont des actes officiels d'Églises, pas des écarts de fidèles isolés.
 - **Faits contrôlés :** Romanus Pontifex (1455) rappelle la faculté déjà accordée au roi Alphonse de soumettre les Sarrasins, les païens et les autres ennemis du Christ et de « réduire leurs personnes en servitude perpétuelle » (illorumque personas in perpetuam servitutem redigendi) : la phrase ne vise pas des personnes quelconques. [imprécis] ; Grégoire de Nysse reproche au maître de condamner à l'esclavage un homme dont la nature est libre et douée de volonté propre, et de légiférer en concurrence avec Dieu en renversant sa loi pour l'espèce humaine. [exact] ; Romanus Pontifex rappelle cette faculté contre « les Sarrasins, les païens et les autres ennemis du Christ » ; la bulle du 18 juin 1452 (Dum Diversas), citée en note par Davenport d'après Jordão, l'accorde contre « les Sarrasins, les païens, les autres infidèles et ennemis du Christ » avec la même formule : illorumque personas in perpetuam servitutem redigendi, « et de réduire leurs personnes en servitude (esclavage) perpétuelle ». [exact]
 - **Motif de Claude :** Des bulles autorisant la servitude perpétuelle, puis des condamnations papales, suffisent à montrer que la direction donnée n'a pas été claire et sûre. Les voix opposées à l'esclavage confirment cette division au lieu de l'effacer.
+- **Motif de Codex :** Même limitée à un roi, l’autorisation papale de réduire des personnes en servitude engageait une autorité morale. Les condamnations prononcées par d’autres chefs chrétiens confirment que les fidèles recevaient des indications opposées.
 - **Sources ajoutées :** S-3180, S-3181
 
 ## O-171 Les abus sexuels et leur couverture par l'Église
