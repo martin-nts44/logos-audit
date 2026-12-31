@@ -45,23 +45,27 @@ J-03 à J-08 et R-12 à R-17 : les deux avis sont rangés. Prochaines feuilles :
 - 03:17 R-18 et R-19 : choix de texte écrits par _tmp/lots/choix1819.cjs (retouches dans choix1819_retouches.json), attendent le contrôle des faits.
 - 03:20 Quota Claude : 33 %. A31 et A32 lancés (fond, 8 et 8).
 
+- 03:25 R-18 et R-19 jugés par les deux juges : 13 désaccords résolus sur 18.
+- 03:27 A27 à A30 ajoutés après contrôle, J-10 jugée (23 accords sur 26). 7 cartes de plus (53 en tout).
+- 03:34 A31 et A32 ajoutés, J-11 jugée (23 accords sur 26). Dossier : 419 arguments, 82 contre et 82 pour ajoutés. Résolus : 248 sur 272 contre, 135 sur 147 pour. Quota Claude : 47 %.
+- 03:35 Site : 79 fiches traduites en ar et en ; version simple de 74 autres lancée.
+
 ## En cours (agents lancés, voir _tmp/lots/)
 | Tâche | Sortie attendue | Modèle |
 | :--- | :--- | :--- |
-| Contrôle des faits de R-18 et R-19 | R-18_controles.json, R-19_controles.json | Sonnet moyen |
-| Contrôle A28 | A28_controles.json | Sonnet moyen |
-| Contrôle A29 et A30 | A29_A30_controles.json | Sonnet moyen |
-| Contrôle A27 | A27_controles.json | Sonnet moyen |
-| Recherche A31 (8 contre) et A32 (8 pour) | A31.json, A32.json | Opus moyen |
-| Site : relecture de 83 fiches simples | _tmp/langues/fr-simple-4 | Opus bas |
+| Contrôle des faits de R-20 (textes prêts : _tmp/lots/choix20.cjs, retouches dans choix20_retouches.json) | R-20_controles.json | Sonnet moyen |
+| Thèses resserrées A33 (5 contre) et A34 (5 pour) | A33.json, A34.json | Opus moyen |
+| Site : traduction de 79 fiches (_tmp/langues/3-<code>) : es ru zh pt de id tr | data/langues | Haiku moyen |
+| Site : même série, hi ur bn, puis he el la | data/langues | Sonnet bas, 2 agents |
+| Site : version simple de 74 fiches | _tmp/langues/fr-simple-5 | Sonnet bas |
 
 Trois fichiers Lean faits (le maximum) : Caillou, Mal_Possible, Explication_Possible.
 
 ## Prochaine action exacte
-1. Contrôles reçus : `integrer_lot.mjs` pour A27, A28, A29, A30 ; ajouter Objections_Repandues_4, Preuves_Repandues_4, Objections_de_Fond_2, Preuves_de_Fond_2 à 00_INDEX.md ; `nouvelles J-10` ; commit ; juges Claude neuf et Codex.
-2. R-18, R-19 : retouches, `assembler`, `verifier`, `a_juger`, commit, juges.
-3. R-20 : désaccords de J-09, J-10. Cartes des nouveaux « ouverts ».
-4. Site : traduction des 83 fiches en 15 langues (Haiku moyen : en es pt de ru zh id tr ; Sonnet bas : ar he ur hi bn el la) ; une dernière série pour A25 à A32, R-18 à R-20 ; tableaux SUJETS de A27 à A32 ; phrases d'interface ; syriaque.
+1. R-20 : retouches, `node _tmp/lots/choix20.cjs`, `assembler`, `verifier`, `a_juger`, commit, juges.
+2. A33, A34 : relecture, contrôle Sonnet, `integrer_lot`, ajouter Objections_Resserrees_2 et Preuves_Resserrees_2 à 00_INDEX.md, feuille J-12, juges.
+3. R-21 : O-300, O-301, P-170 (désaccords de J-11) et ceux de J-12, si l'heure le permet (avant 5h20).
+4. Site : relecture de fr-simple-5 par Opus bas, traduction en 15 langues (dossiers 5-<code>), tableaux SUJETS de A33 et A34, phrases d'interface (`npm run build`, `langues.mjs catalogue`), syriaque si le quota le permet.
 5. Rapport, mémoire, journal à partir de 05:30.
 
 ## À traduire à la fin (interface du site)
