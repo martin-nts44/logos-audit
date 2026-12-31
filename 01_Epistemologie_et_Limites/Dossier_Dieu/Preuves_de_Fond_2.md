@@ -102,6 +102,16 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif de Codex :** Les deux camps admettent que le fruit doit correspondre à l’acte. Le désaccord porte sur la nécessité de connaître consciemment l’intention et l’auteur de l’acte pour que cette correspondance soit juste.
 - **Sources ajoutées :** S-3355, S-3356, S-3357
 
+### P-159, ce qui décide
+
+- **Prémisses :** Chaque acte reçoit un jour le fruit qu’il mérite, dans cette vie ou dans une autre : l’argument ne vaut que pour qui l’admet. ; L’acte disparaît aussitôt fait ; il peut au mieux laisser une trace, et cette trace ne pense pas. ; Le bon fruit doit aller à la bonne personne, au bon moment. ; Prémisse que personne ne dit : une correspondance régulière entre mérite et fruit ne peut pas être une loi de base, comme une loi de la nature ; quelqu’un doit la faire.
+- **Prémisse décisive :** Donner à chacun le fruit que ses actes méritent demande un être qui connaît ces actes ; une loi sans conscience n’y suffit pas.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Celui qui admet le karma avec un Seigneur suit Shankara. L’acte passe aussitôt, et sa trace est sans intelligence, comme un morceau de bois : elle n’agit pas si un être intelligent ne la meut. Seul le Seigneur, qui connaît les lieux et les temps, peut donner des fruits conformes au mérite.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Celui qui admet le karma sans Seigneur peut suivre Jaimini, maître de la Mimamsa : l’acte laisse un effet invisible qui porte son fruit. Une cause unique et uniforme expliquerait mal des sorts si variés. Des bouddhistes comme Vasubandhu tiennent aussi le karma pour une suite réglée de causes, sans intervention divine.
+- **Ce qui la rendrait plus probable :** Montrer que le mérite dépend de choses qu’aucune force aveugle ne peut suivre, comme l’intention exacte ou les circonstances, et que choisir un fruit qui convienne exige de les comprendre.
+- **Ce qui la rendrait moins probable :** Décrire un mécanisme sans esprit qui relie l’intention d’un acte à un fruit lointain et proportionné, par exemple une trace gardée dans la suite des pensées de la même personne. Rien d’observable ne tranche : ni le lien ni le Seigneur ne se constatent.
+- **Sources de la carte :** S-3357, S-3356, S-5808
+
 ## P-160 La bonté pousse en nous comme une plante, et c’est le Ciel qui l’a semée (Mengzi)
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)

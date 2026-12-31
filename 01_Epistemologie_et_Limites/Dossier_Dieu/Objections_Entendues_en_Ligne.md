@@ -273,6 +273,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Si le premier verset raconte un premier acte, les eaux peuvent déjà en être le résultat, tandis qu’un simple titre laisse leur origine en suspens. Les deux lectures ont des appuis dans la langue du récit.
 - **Sources ajoutées :** S-3387, S-3388, S-3389, S-3390
 
+### O-185, ce qui décide
+
+- **Prémisses :** Au verset 2, la terre informe, l’abîme et les eaux sont là avant la première parole de Dieu. ; Le texte ne dit jamais « que les eaux soient ». ; Le verset 1 peut se lire comme un début de phrase (« Quand Dieu commença à créer ») ou comme un titre du récit. ; Prémisse que personne ne dit : le verset 1 ne raconte pas lui-même un acte qui aurait produit la terre et les eaux du verset 2.
+- **Prémisse décisive :** Genèse 1.1 ouvre ou résume le récit ; il ne raconte pas un premier acte produisant la terre et les eaux du verset 2.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Celui qui lit ici une création à partir de rien suit Jeremy Lyon : le verset 1 est une phrase complète, le premier acte de Dieu. Le verset 2 décrit la terre telle qu’elle vient d’être créée. Sa tournure, « et la terre était », donne ailleurs un détail sur ce qui précède, comme en Juges 8.11 et Jonas 3.3.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Celui qui ne la lit pas ici, même s’il croit en Dieu, peut suivre l’hébraïsant Robert Holmstedt : seules deux analyses de la phrase sont plausibles, et aucune ne donne « Au commencement, Dieu créa ». De plus, le récit ne fait le ciel qu’au deuxième jour et la terre sèche qu’au troisième.
+- **Ce qui la rendrait plus probable :** Un témoin ancien qui lirait clairement « Quand Dieu commença à créer », ou des phrases hébraïques parallèles montrant que le premier mot demande cette lecture.
+- **Ce qui la rendrait moins probable :** Un témoin hébreu ancien qui lirait clairement « Au commencement », ou d’autres récits bibliques où une première phrase du même type raconte un acte, puis où « et la chose était » décrit son résultat.
+- **Sources de la carte :** S-3387, S-3389, S-3034
+
 ## O-186 Si Dieu est la nature elle-même, personne n’a créé le mal
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)

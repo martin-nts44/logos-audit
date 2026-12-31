@@ -272,8 +272,8 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 
 | | Résolus au départ | Résolus à la fin |
 | :--- | ---: | ---: |
-| Contre Dieu | 132 sur 190 | 253 sur 277 |
-| Pour Dieu | 55 sur 65 | 143 sur 152 |
+| Contre Dieu | 132 sur 190 | 256 sur 277 |
+| Pour Dieu | 55 sur 65 | 144 sur 152 |
 
 **Arguments nouveaux : 174** (87 contre, 87 pour), dont 174 jugés.
 
@@ -282,7 +282,7 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 | Contre Dieu | 10 | 28 | 15 | 28 | 6 |
 | Pour Dieu | 21 | 40 | 12 | 11 | 3 |
 
-**Second passage : 108 entrées**, 108 rejugées, 40 verdicts changent. Faits contrôlés : 334, dont 274 exacts, 57 imprécis, 3 faux, 0 non vérifiables. Cartes d'arguments ouverts : 53. Sans élément neuf : 2.
+**Second passage : 108 entrées**, 108 rejugées, 40 verdicts changent. Faits contrôlés : 334, dont 274 exacts, 57 imprécis, 3 faux, 0 non vérifiables. Cartes d'arguments ouverts : 57. Sans élément neuf : 2.
 
 Témoins, part des verdicts redonnés à l’identique :
 
@@ -443,6 +443,7 @@ Témoins, part des verdicts redonnés à l’identique :
 | O-141 | Jésus avait annoncé la fin pour sa génération | Dans Marc 13,30, « tout cela » comprend la fin du monde, et pas seulement la ruine du Temple. |
 | O-150 | Punir un innocent à la place des coupables est injuste | Une faute grave, avec la peine qu'elle mérite, peut être justement portée au compte d'un innocent qui se propose. |
 | O-173 | Un Dieu d'amour ne condamnerait pas l'homosexualité | Un acte sexuel aimant et consenti, qui ne fait de tort à personne, ne peut pas être moralement mauvais. |
+| O-185 | Dans la Genèse, les eaux sont déjà là avant la première parole | Genèse 1.1 ouvre ou résume le récit ; il ne raconte pas un premier acte produisant la terre et les eaux du verset 2. |
 | O-187 | Un Dieu bienveillant aurait donné des conseils qui sauvent des vies | Un livre inspiré par un Dieu bon devrait contenir des conseils qui sauvent la vie du corps, et pas seulement ce qui sert au salut. |
 | O-202 | Selon le Coran, le soleil se couche dans une source boueuse | Dans ce verset, « il le trouva se couchant » affirme où va réellement le soleil, et ne décrit pas seulement ce que voyait le voyageur. |
 | O-209 | Deux vies presque égales ne peuvent pas mériter deux sorts opposés | La justice de Dieu lui interdit de donner des sorts opposés à deux personnes presque pareilles, même si chacune reçoit au moins son dû. |
@@ -453,10 +454,12 @@ Témoins, part des verdicts redonnés à l’identique :
 | O-247 | Un Dieu qui veut être compris ne laisserait pas ses fidèles aussi divisés | Un Dieu qui veut guider les siens ferait passer, dès cette vie, la clarté sur le salut avant tout autre bien. |
 | O-258 | Le salut dépendrait trop de la chance | Une part de chance resterait dans le verdict éternel, même rendu par un juge qui sait tout et qui donne sa grâce. |
 | O-263 | Nul ne s'est fait lui-même : personne ne peut mériter l'enfer ni le ciel | Pour mériter un sort éternel, il faut avoir choisi soi-même les premiers traits de caractère qui guident nos choix. |
+| O-264 | La résurrection ne referait pas vous, mais une copie | Qu’un corps refait soit vous ne peut pas dépendre du fait qu’aucun second corps semblable n’a été refait. |
 | O-288 | Des vivants ne pouvaient observer qu’un univers vivable : le constater ne départage rien | Il faut tenir sa propre existence pour déjà connue quand on compare un créateur et le hasard. |
 | O-289 | Un Dieu qui connaît mille choses n’est plus « un à tous égards » | Un savoir sans aucune différence interne ne peut pas distinguer deux choses, comme le cheval et l’homme. |
 | O-292 | Si le devoir est un ordre de Dieu, celui qui n’a rien entendu n’aurait aucun devoir | Celui qui ressent un devoir, sans y reconnaître la parole de quelqu’un, n’a pas reçu d’ordre. |
 | O-293 | Ce qu’une personne libre aurait fait n’est ni vrai ni faux : même Dieu ne peut pas le savoir | Une phrase sur un choix libre jamais fait ne peut être vraie que si quelque chose de réel la rend vraie. |
+| O-300 | Rien ne fait être les choses : à l’origine, elles sont ainsi d’elles-mêmes (Guo Xiang) | Un monde qui aurait toujours existé n’aurait pas besoin d’une raison d’être située hors de lui. |
 | P-007 | L'ordre et la stabilité des lois de la nature | Un esprit pris comme point de départ explique mieux la régularité de la nature que des lois prises comme point de départ. |
 | P-010 | Pourquoi y a-t-il quelque chose plutôt que rien ? | Tout fait qui aurait pu ne pas être a une explication, même l’univers pris en entier. |
 | P-011 | Sans Dieu, pas de devoirs moraux objectifs | Être moralement obligé, c’est toujours être tenu par l’exigence de quelqu’un, et non par une vérité que personne n’adresse. |
@@ -469,6 +472,7 @@ Témoins, part des verdicts redonnés à l’identique :
 | P-124 | L’existence est une seule réalité, plus ou moins intense, et à son degré pur elle est Dieu (Mulla Sadra) | Exister a des degrés : une chose peut avoir plus ou moins d’existence, et pas seulement plus ou moins de pouvoirs. |
 | P-135 | À Calanda, en 1640, une jambe amputée a été rendue | L’homme amputé à Saragosse en 1637 et l’homme aux deux jambes de Calanda en 1640 sont une seule et même personne. |
 | P-157 | Quand la preuve ne tranche pas et que le choix presse, on a le droit de croire (William James) | Les biens que la foi promet demandent une vraie conviction : agir avec confiance en gardant son doute ne suffit pas. |
+| P-159 | Le karma ne peut pas juger tout seul : il lui faut un Seigneur qui sait (Shankara) | Donner à chacun le fruit que ses actes méritent demande un être qui connaît ces actes ; une loi sans conscience n’y suffit pas. |
 
 ### Rien de neuf trouvé
 

@@ -76,6 +76,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Deux doubles ne peuvent pas être tous les deux la personne disparue. Pour un seul double, le désaccord porte sur la question de savoir si l’identité peut dépendre de l’absence d’un autre successeur.
 - **Sources ajoutées :** S-3340, S-3341
 
+### O-264, ce qui décide
+
+- **Prémisses :** La cible tient que l’homme est seulement son corps : aucune âme ne fait le pont entre la mort et la résurrection. ; Après une destruction complète, Dieu ne ferait que fabriquer un corps semblable, avec les mêmes souvenirs. ; Dieu pourrait fabriquer deux corps ainsi, et deux corps distincts ne peuvent pas être tous deux la même personne. ; Prémisse que personne ne dit : si le premier corps est vous, il l’est par ce qu’il est et par son lien avec vous, qu’il existe ou non un second corps.
+- **Prémisse décisive :** Qu’un corps refait soit vous ne peut pas dépendre du fait qu’aucun second corps semblable n’a été refait.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Le croyant qui tient que l’homme est son corps peut refuser cette règle. Dean Zimmerman, qui croit pourtant à l’âme, lui conseille d’« apprendre à vivre avec » la théorie du plus proche successeur : vous continuez dans le corps qui vous prolonge le mieux, s’il n’a pas de rival égal. Deux corps poseraient problème, un seul non.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** L’incroyant peut reprendre la question de Harold Noonan : comment un événement qui assure votre survie vous détruirait-il parce qu’un second pareil a lieu ailleurs ? Rien n’a changé dans le premier corps. S’il n’est pas vous quand il a un double, il ne l’était pas non plus quand il était seul.
+- **Ce qui la rendrait plus probable :** Montrer que l’identité d’une chose ne dépend jamais que d’elle-même et de son propre passé, dans tous les cas clairs, sans exception pour les personnes.
+- **Ce qui la rendrait moins probable :** Trouver des cas clairs où l’identité dépend bien de l’absence d’un rival, ou un lien réel entre l’ancien corps et le nouveau qui ne puisse exister qu’une fois. Aucune observation ne peut trancher : un double et l’original auraient les mêmes souvenirs.
+- **Sources de la carte :** S-3340, S-3341, S-5553
+
 ## O-265 La naissance de Moïse reprend la légende de Sargon
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)

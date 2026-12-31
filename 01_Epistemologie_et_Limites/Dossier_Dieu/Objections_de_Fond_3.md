@@ -66,6 +66,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif de Codex :** Guo Xiang accepte que l’existence du monde n’ait aucune cause ultime. Pour Leibniz, même une suite éternelle de causes appelle une explication si elle aurait pu ne pas exister, et c’est cette exigence qui reste en débat.
 - **Sources ajoutées :** S-5854, S-3358, S-5902
 
+### O-300, ce qui décide
+
+- **Prémisses :** Le néant ne peut rien produire, et un être ne peut rien produire avant d’exister. ; Il faut donc admettre un être qui n’a pas été produit. ; Cet être sans auteur peut être le monde lui-même : les choses sont ainsi d’elles-mêmes. ; Prémisse que personne ne dit : quand on est remonté jusqu’à ce qui a toujours existé, il ne reste plus rien à expliquer, même si cela aurait pu ne pas exister.
+- **Prémisse décisive :** Un monde qui aurait toujours existé n’aurait pas besoin d’une raison d’être située hors de lui.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Face à Guo Xiang, celui qui croit en un créateur peut suivre Leibniz. Imaginez un livre copié depuis toujours sur un exemplaire plus ancien : on explique chaque copie, jamais pourquoi il y a de tels livres. De même, un monde éternel mais qui n’est pas nécessaire demande une raison hors de lui.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Guo Xiang répond qu’en remontant jusqu’au bout, on trouve des choses qui sont ainsi d’elles-mêmes, sans cause : il n’y a plus de « pourquoi » à poser. Bien plus tard, Bertrand Russell dit une chose proche : on peut chercher la cause de chaque chose, mais l’univers entier est « simplement là ».
+- **Ce qui la rendrait plus probable :** Montrer que le monde ne pouvait pas ne pas exister, ou trouver un fait dont on établirait qu’il n’a aucune raison. Un tel fait montrerait que tout n’exige pas une raison.
+- **Ce qui la rendrait moins probable :** Démontrer que tout ce qui aurait pu ne pas exister a une raison, et que le monde entier est dans ce cas. Observer un début de l’univers ne suffirait pas à trancher, car la question porte sur un monde même éternel.
+- **Sources de la carte :** S-5854, S-3358, S-5902
+
 ## O-301 Tous les univers possibles seraient plus simples à décrire qu’un seul : le multivers n’est pas un gaspillage
 
 **Verdict de la version 1 :** Tient (juge 1, Claude : ouvert ; juge 2, Codex : tient)

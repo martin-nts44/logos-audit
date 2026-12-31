@@ -493,6 +493,25 @@
   ]
  },
  {
+  "id": "O-185",
+  "premisses": [
+   "Au verset 2, la terre informe, l’abîme et les eaux sont là avant la première parole de Dieu.",
+   "Le texte ne dit jamais « que les eaux soient ».",
+   "Le verset 1 peut se lire comme un début de phrase (« Quand Dieu commença à créer ») ou comme un titre du récit.",
+   "Prémisse que personne ne dit : le verset 1 ne raconte pas lui-même un acte qui aurait produit la terre et les eaux du verset 2."
+  ],
+  "decisive": "Genèse 1.1 ouvre ou résume le récit ; il ne raconte pas un premier acte produisant la terre et les eaux du verset 2.",
+  "croyant": "Celui qui lit ici une création à partir de rien suit Jeremy Lyon : le verset 1 est une phrase complète, le premier acte de Dieu. Le verset 2 décrit la terre telle qu’elle vient d’être créée. Sa tournure, « et la terre était », donne ailleurs un détail sur ce qui précède, comme en Juges 8.11 et Jonas 3.3.",
+  "incroyant": "Celui qui ne la lit pas ici, même s’il croit en Dieu, peut suivre l’hébraïsant Robert Holmstedt : seules deux analyses de la phrase sont plausibles, et aucune ne donne « Au commencement, Dieu créa ». De plus, le récit ne fait le ciel qu’au deuxième jour et la terre sèche qu’au troisième.",
+  "plus": "Un témoin ancien qui lirait clairement « Quand Dieu commença à créer », ou des phrases hébraïques parallèles montrant que le premier mot demande cette lecture.",
+  "moins": "Un témoin hébreu ancien qui lirait clairement « Au commencement », ou d’autres récits bibliques où une première phrase du même type raconte un acte, puis où « et la chose était » décrit son résultat.",
+  "sources": [
+   "S-3387",
+   "S-3389",
+   "S-3034"
+  ]
+ },
+ {
   "id": "O-187",
   "premisses": [
    "Un Dieu qui sait tout savait comment les maladies se transmettent.",
@@ -684,6 +703,25 @@
   ]
  },
  {
+  "id": "O-264",
+  "premisses": [
+   "La cible tient que l’homme est seulement son corps : aucune âme ne fait le pont entre la mort et la résurrection.",
+   "Après une destruction complète, Dieu ne ferait que fabriquer un corps semblable, avec les mêmes souvenirs.",
+   "Dieu pourrait fabriquer deux corps ainsi, et deux corps distincts ne peuvent pas être tous deux la même personne.",
+   "Prémisse que personne ne dit : si le premier corps est vous, il l’est par ce qu’il est et par son lien avec vous, qu’il existe ou non un second corps."
+  ],
+  "decisive": "Qu’un corps refait soit vous ne peut pas dépendre du fait qu’aucun second corps semblable n’a été refait.",
+  "croyant": "Le croyant qui tient que l’homme est son corps peut refuser cette règle. Dean Zimmerman, qui croit pourtant à l’âme, lui conseille d’« apprendre à vivre avec » la théorie du plus proche successeur : vous continuez dans le corps qui vous prolonge le mieux, s’il n’a pas de rival égal. Deux corps poseraient problème, un seul non.",
+  "incroyant": "L’incroyant peut reprendre la question de Harold Noonan : comment un événement qui assure votre survie vous détruirait-il parce qu’un second pareil a lieu ailleurs ? Rien n’a changé dans le premier corps. S’il n’est pas vous quand il a un double, il ne l’était pas non plus quand il était seul.",
+  "plus": "Montrer que l’identité d’une chose ne dépend jamais que d’elle-même et de son propre passé, dans tous les cas clairs, sans exception pour les personnes.",
+  "moins": "Trouver des cas clairs où l’identité dépend bien de l’absence d’un rival, ou un lien réel entre l’ancien corps et le nouveau qui ne puisse exister qu’une fois. Aucune observation ne peut trancher : un double et l’original auraient les mêmes souvenirs.",
+  "sources": [
+   "S-3340",
+   "S-3341",
+   "S-5553"
+  ]
+ },
+ {
   "id": "O-288",
   "premisses": [
    "Un indice ne favorise une hypothèse que s’il est plus attendu avec elle qu’avec l’autre.",
@@ -759,6 +797,25 @@
    "S-3339",
    "S-5764",
    "S-5765"
+  ]
+ },
+ {
+  "id": "O-300",
+  "premisses": [
+   "Le néant ne peut rien produire, et un être ne peut rien produire avant d’exister.",
+   "Il faut donc admettre un être qui n’a pas été produit.",
+   "Cet être sans auteur peut être le monde lui-même : les choses sont ainsi d’elles-mêmes.",
+   "Prémisse que personne ne dit : quand on est remonté jusqu’à ce qui a toujours existé, il ne reste plus rien à expliquer, même si cela aurait pu ne pas exister."
+  ],
+  "decisive": "Un monde qui aurait toujours existé n’aurait pas besoin d’une raison d’être située hors de lui.",
+  "croyant": "Face à Guo Xiang, celui qui croit en un créateur peut suivre Leibniz. Imaginez un livre copié depuis toujours sur un exemplaire plus ancien : on explique chaque copie, jamais pourquoi il y a de tels livres. De même, un monde éternel mais qui n’est pas nécessaire demande une raison hors de lui.",
+  "incroyant": "Guo Xiang répond qu’en remontant jusqu’au bout, on trouve des choses qui sont ainsi d’elles-mêmes, sans cause : il n’y a plus de « pourquoi » à poser. Bien plus tard, Bertrand Russell dit une chose proche : on peut chercher la cause de chaque chose, mais l’univers entier est « simplement là ».",
+  "plus": "Montrer que le monde ne pouvait pas ne pas exister, ou trouver un fait dont on établirait qu’il n’a aucune raison. Un tel fait montrerait que tout n’exige pas une raison.",
+  "moins": "Démontrer que tout ce qui aurait pu ne pas exister a une raison, et que le monde entier est dans ce cas. Observer un début de l’univers ne suffirait pas à trancher, car la question porte sur un monde même éternel.",
+  "sources": [
+   "S-5854",
+   "S-3358",
+   "S-5902"
   ]
  },
  {
@@ -989,6 +1046,25 @@
    "S-5803",
    "S-5804",
    "S-5805"
+  ]
+ },
+ {
+  "id": "P-159",
+  "premisses": [
+   "Chaque acte reçoit un jour le fruit qu’il mérite, dans cette vie ou dans une autre : l’argument ne vaut que pour qui l’admet.",
+   "L’acte disparaît aussitôt fait ; il peut au mieux laisser une trace, et cette trace ne pense pas.",
+   "Le bon fruit doit aller à la bonne personne, au bon moment.",
+   "Prémisse que personne ne dit : une correspondance régulière entre mérite et fruit ne peut pas être une loi de base, comme une loi de la nature ; quelqu’un doit la faire."
+  ],
+  "decisive": "Donner à chacun le fruit que ses actes méritent demande un être qui connaît ces actes ; une loi sans conscience n’y suffit pas.",
+  "croyant": "Celui qui admet le karma avec un Seigneur suit Shankara. L’acte passe aussitôt, et sa trace est sans intelligence, comme un morceau de bois : elle n’agit pas si un être intelligent ne la meut. Seul le Seigneur, qui connaît les lieux et les temps, peut donner des fruits conformes au mérite.",
+  "incroyant": "Celui qui admet le karma sans Seigneur peut suivre Jaimini, maître de la Mimamsa : l’acte laisse un effet invisible qui porte son fruit. Une cause unique et uniforme expliquerait mal des sorts si variés. Des bouddhistes comme Vasubandhu tiennent aussi le karma pour une suite réglée de causes, sans intervention divine.",
+  "plus": "Montrer que le mérite dépend de choses qu’aucune force aveugle ne peut suivre, comme l’intention exacte ou les circonstances, et que choisir un fruit qui convienne exige de les comprendre.",
+  "moins": "Décrire un mécanisme sans esprit qui relie l’intention d’un acte à un fruit lointain et proportionné, par exemple une trace gardée dans la suite des pensées de la même personne. Rien d’observable ne tranche : ni le lien ni le Seigneur ne se constatent.",
+  "sources": [
+   "S-3357",
+   "S-3356",
+   "S-5808"
   ]
  }
 ]
