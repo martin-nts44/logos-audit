@@ -1,0 +1,347 @@
+[
+ {
+  "id": "O-252",
+  "resume": "La critique la plus sérieuse est ajoutée : le message avait une clé. La réplique montre que cette clé ne fixait pas le sens.",
+  "argument": "Sous les Han, des lettrés enseignent que le Ciel avertit les mauvais souverains : il envoie d’abord des calamités, puis des prodiges, avant de laisser venir la ruine. Wang Chong répond que ce Ciel-là serait bien maladroit. S’il peut réprimander exprès, il peut aussi exprès donner le trône à un sage, et n’avoir plus rien à corriger. Au lieu de cela, il ferait de mauvais princes, puis se fatiguerait à les gronder. Dira-t-on qu’il leur laisse le choix de changer ? Il faudrait alors qu’ils comprennent. Or une inondation ne nomme ni le coupable ni la faute, elle frappe des innocents, et à la cour des Han chaque faction lisait les signes à son avantage. Les choses naissent d’elles-mêmes, comme un enfant naît sans que ses parents l’aient façonné. Une catastrophe n’est donc pas une lettre à déchiffrer.",
+  "neuf": "Les lettrés avaient un code (froid pour les punitions, chaleur pour les récompenses), et une étude de Liang Cai montre que ces lectures servaient des luttes de factions.",
+  "reponse": "Les lettrés que combat Wang Chong avaient une clé de lecture : le froid répond à des punitions données hors de saison, la chaleur à des récompenses mal données. Le message n'était donc pas muet pour qui connaissait le code. Avertir plutôt que nommer des princes parfaits peut aussi se défendre : le prince reste libre, et il peut se corriger. Enfin, que des factions aient abusé des signes ne prouve pas qu'il n'y a pas de signes. L'argument garde pourtant une force que la clé n'enlève pas. Selon Wang Chong, un maître de musique qui entend une corde fausse la change. Un Ciel qui veut corriger un prince trop dur devrait envoyer l'effet contraire. Or il ajoute du froid au froid.",
+  "replique": "La liberté de se corriger suppose de savoir quoi corriger. Des classements existaient, mais ils n’ont pas fixé le sens. L’historienne Liang Cai a étudié ces lectures sous les Han de l’Ouest : sans règles d’interprétation communes, elles n’ont pas freiné le pouvoir, elles ont servi des luttes entre factions, parfois sanglantes. Un signe que chaque camp peut tourner contre l’autre n’avertit personne. La liberté explique pourquoi avertir, pas pourquoi avertir ainsi. Et la clé n’explique pas pourquoi l’inondation frappe des paysans qui n’ont rien décidé. L’argument repose sur ces deux points : l’obscurité du message et ses victimes.",
+  "attaque": "Dans la doctrine visée, l'avertissement n'est pas muet : un code relie le temps qu'il fait à la faute. Le reproche « une catastrophe ne dit pas quelle faute », sur lequel la réplique s'appuie, ne décrit donc pas l'adversaire de Wang Chong. (type : cible, force : moyenne)",
+  "defense": "Un avertissement n’a de sens que si celui qui le reçoit peut le comprendre. Une inondation ne dit ni qui est visé, ni pour quelle faute, et elle noie des paysans pour corriger un roi. Il faut des interprètes, qui se disputent. Un Ciel qui gouverne tout avait mieux : parler clairement, ou choisir de bons princes. Une catastrophe n’est donc pas une lettre à déchiffrer.",
+  "limite": "L’argument sur les désirs et les organes ne vaut pas contre un Dieu esprit. Une catastrophe annoncée et expliquée d’avance par une parole claire y échappe aussi.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "La doctrine visée relie chaque phénomène à une faute : punir hors de saison donne le froid, mal récompenser donne la chaleur",
+    "avance_par": "attaque",
+    "constat": "imprecis",
+    "phrase_juste": "La doctrine que le chapitre expose tient les calamités et les anomalies pour des réprimandes du Ciel envers un mauvais gouvernement ; par exemple, punir hors de saison amène le froid, récompenser à contretemps la chaleur. « Chaque phénomène » est trop large.",
+    "url": "https://www.gutenberg.org/cache/epub/25397/pg25397.txt"
+   },
+   {
+    "fait": "Wang Chong objecte que le Ciel, au lieu de changer le temps pour éveiller le prince, augmente le même temps et aggrave son erreur",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Wang Chong objecte que le Ciel, au lieu de changer le temps pour éveiller le prince, augmente le même temps et aggrave son erreur",
+    "url": "https://www.gutenberg.org/cache/epub/25397/pg25397.txt"
+   },
+   {
+    "fait": "Sous les Han de l’Ouest, l’interprétation des présages n’avait pas de règles communes et servait des luttes de factions.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Selon Liang Cai, sous les Han de l’Ouest, faute de savoir réservé, de règles d’interprétation communes et de postes établis, le discours des présages a servi le pouvoir ; il a accompagné de sanglantes luttes de factions.",
+    "url": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/hermeneutics-of-omens-the-bankruptcy-of-moral-cosmology-in-western-han-china-206-bce8-ce/B9F1F52D6CE7426A13342E6808E78B05"
+   }
+  ],
+  "sources": [
+   "S-3324",
+   "S-3325"
+  ]
+ },
+ {
+  "id": "P-104",
+  "resume": "Les chiffres séparent maintenant l'étiquette et la croyance. Le nombre est modeste, mais il suffit contre le mot « seulement ».",
+  "argument": "On dit souvent que l’on croit seulement parce qu’on nous l’a appris petits. Des adultes montrent le contraire. Aux États-Unis, 26 % des adultes élevés sans religion en ont une aujourd’hui ; interrogés en 2025, 61 % de ces convertis disent que croire à ses enseignements est une raison très importante. L’URSS offre un autre indice : un État officiellement athée, pendant des décennies. En Russie, 38 % des adultes disaient croire en Dieu en 1991, puis 56 % en 2008, même si certains cachaient peut-être leur foi. Et des tests rapides montrent que même des adultes non religieux, aux États-Unis et en Finlande, ont tendance à voir la nature comme faite exprès. L’éducation compte beaucoup, mais elle n’est pas toute l’explication.",
+  "neuf": "Une enquête du Pew Research Center de 2025 demande à des adultes élevés sans religion pourquoi ils en ont une : la croyance vient en premier (61 %).",
+  "reponse": "L'argument vise le mot « seulement », et sur ce point il a raison. Mais il pèse peu. Aux États-Unis, ces convertis font 3 % des adultes, et le rapport lui-même appelle ce passage « relativement rare ». Avoir été élevé sans étiquette ne veut pas dire sans aucun contact avec la religion, dans un pays où elle est partout. Les chiffres russes montrent encore moins : beaucoup ont pu garder une foi cachée, et ceux qui ont été élevés sans religion et se disent orthodoxes citent d'abord une société où la religion est mieux acceptée. Enfin, voir la nature comme faite exprès n'est pas encore croire en Dieu. L'enfance pèse donc lourd, même si elle ne décide pas de tout.",
+  "replique": "Il faut séparer l’étiquette et la croyance. Une enquête du Pew Research Center de 2025 le permet en partie. Elle interroge des Américains élevés sans religion qui en ont une aujourd’hui. La raison qu’ils jugent le plus souvent très importante est qu’ils croient à ses enseignements (61 %), avant les besoins spirituels (60 %). Pour la plupart, ce n’est donc pas une simple étiquette. Le nombre est modeste, 3 % des adultes, mais il suffit : la cible dit « seulement ». Il est vrai que ces personnes ont vécu dans un pays où la religion est partout. Cela montre l’influence de la culture et des rencontres à l’âge adulte, ce qui est autre chose que l’endoctrinement des enfants.",
+  "attaque": "Le chiffre « 38 % puis 56 % » ne porte pas sur des adultes élevés sans religion, et se dire orthodoxe n'est pas dire qu'on croit. Le bon fait existe, mais l'entrée ne le cite pas. (type : source, force : moyenne)",
+  "defense": "Si la foi venait seulement de ce qu’on inculque aux enfants, presque aucun adulte élevé sans religion n’en aurait une. Or, aux États-Unis, plus d’un quart de ceux qui ont été élevés sans religion en ont une aujourd’hui, environ 9 millions d’adultes. Parmi ces convertis, 61 % disent que croire à l’enseignement de leur religion est une raison importante. L’enfance compte beaucoup, mais elle n’est pas tout.",
+  "limite": "La plupart des gens élevés sans religion le restent : 73 % aux États-Unis en 2023-2024. L’enfance reste le facteur principal. Les enseignements d’une religion ne sont pas exactement « croire en Dieu ».",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Aux États-Unis, 3 % des adultes sont passés d'une enfance sans religion à une religion ; 61 % d'entre eux citent la croyance en ses enseignements comme raison extrêmement ou très importante ; ce passage est dit relativement rare",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "3 % des adultes américains sont passés d’une enfance sans religion à une religion, ce que Pew dit relativement rare ; 61 % d’entre eux jugent extrêmement ou très importante la raison « je crois à ses enseignements » (10 raisons proposées, enquête de mai 2025 auprès de 8 937 adultes ; effectif du sous-groupe non publié dans les pages lues).",
+    "url": "https://www.pewresearch.org/religion/2025/12/15/why-many-us-adults-are-nones-and-why-some-former-nones-have-joined-a-religion/"
+   },
+   {
+    "fait": "En Ukraine et en Russie, les adultes élevés sans religion et devenus orthodoxes citent le plus souvent une religion devenue mieux acceptée",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "En Ukraine et en Russie, les adultes élevés sans religion et devenus orthodoxes citent le plus souvent une religion devenue mieux acceptée",
+    "url": "https://www.pewresearch.org/religion/2017/05/10/religious-affiliation/"
+   },
+   {
+    "fait": "12,6 % des adultes américains ont été élevés sans religion ; 3,5 % de tous les adultes, environ 9 millions, ont depuis rejoint une religion. Calcul : 3,5 / 12,6 = 28 %.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "12,6 % des adultes ont été élevés sans religion ; 3,5 % de tous les adultes (environ 9 millions) ne se disent plus sans religion, en comptant quelques non-réponses. Pew donne lui-même la part de ceux qui ont une religion : 26 % des élevés sans religion (73 % sont restés sans), et non 28 %.",
+    "url": "https://www.pewresearch.org/religion/2025/02/26/religious-switching/"
+   },
+   {
+    "fait": "Parmi les adultes élevés sans religion qui en ont une aujourd’hui, 61 % jugent extrêmement ou très importante la raison « je crois à ses enseignements ».",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Parmi les adultes élevés sans religion qui en ont une aujourd’hui, 61 % jugent extrêmement ou très importante la raison « je crois à ses enseignements » (sous-groupe d’une enquête de 8 937 adultes, mai 2025 ; effectif propre non publié dans les pages lues).",
+    "url": "https://www.pewresearch.org/religion/2025/12/15/why-many-us-adults-are-nones-and-why-some-former-nones-have-joined-a-religion/"
+   }
+  ],
+  "sources": [
+   "S-3326",
+   "S-5268",
+   "S-3327"
+  ]
+ },
+ {
+  "id": "O-254",
+  "resume": "« Le monde n'a pas de début » ne répond pas à la question : elle revient à chaque nouvelle création. Une autre bonté que la pitié reste possible.",
+  "argument": "Un être intelligent agit par intérêt ou par bonté. Un Dieu qui a tout n’a pas d’intérêt à créer. Reste la bonté, comprise comme pitié. Or la pitié est le désir d’ôter la douleur d’un autre. Avant la création, les âmes n’avaient ni corps ni organes, donc aucune douleur : il n’y avait rien à soulager. Dire que les mondes se suivent sans commencement ne change rien : entre deux mondes, les âmes sont de nouveau sans corps et sans douleur. Dira-t-on que Dieu a eu pitié de ceux qui souffrent dans le monde ? On tourne en rond : la création viendrait de la pitié, et la pitié de la création. Enfin, un Dieu poussé par la pitié n’aurait fait que des êtres heureux. Le Samkhya préfère une nature sans pensée, qui agit comme le lait coule pour le veau.",
+  "neuf": "Les Brahma-sutras (2, 1, 35) invoquent un monde sans commencement pour un autre problème, celui des mérites inégaux. Et la même critique chez le bouddhiste Shantarakshita, au VIIIe siècle.",
+  "reponse": "L'argument annonce deux motifs, l'intérêt ou la bonté. Puis il réduit la bonté à la pitié, et ne réfute que la pitié. Or on peut vouloir un bien pour quelqu'un sans qu'il souffre. Contre la compassion seule, en revanche, l'argument est plus solide qu'on ne le dit. On répond souvent que le monde n'a pas de commencement. Mais dans les Brahma-sutras (2, 1, 35), cette réponse règle un autre problème : d'où viennent les mérites inégaux. Elle ne dit pas qui souffre quand le monde est dissous et que les âmes n'ont plus de corps. La difficulté revient donc à chaque nouvelle création. Il reste une sortie : avoir pitié d'âmes encore liées à leurs actes, même si elles ne sentent rien à ce moment-là.",
+  "replique": "Dire que le monde n’a pas de commencement ne suffit pas. Dans cette doctrine, les mondes se dissolvent, puis sont créés de nouveau. Entre deux mondes, les âmes n’ont pas de corps et ne souffrent pas. À chaque fois, la question revient : pourquoi les remettre au travail par pitié ? On répond que leurs actes passés doivent porter leurs fruits. Mais c’est alors une affaire de justice, non de pitié. Le bouddhiste Shantarakshita ajoutait, au VIIIe siècle, dans une critique du même genre : un être plein de pitié devrait plutôt ignorer ce destin qui mène à la douleur. Quant au don de la joie, il échappe au cercle, mais il rend plus lourde la dernière question : pourquoi alors tant de misère ?",
+  "attaque": "L'argument remplace la bonté par la pitié. Dans le texte de Vachaspati, on part de deux motifs, l'intérêt ou la bienveillance, puis seule la pitié est réfutée ; vouloir donner un bien n'est ni l'un ni l'autre. (type : logique, force : moyenne)",
+  "defense": "La pitié veut ôter une douleur qui existe. Avant la création, les âmes n’ont ni corps ni organes, donc aucune douleur : la pitié n’a pas d’objet. Et si le monde est sans commencement, le problème revient à chaque recréation, puisque les âmes y attendent sans corps. Enfin, un être plein de pitié aurait fait un monde heureux. La compassion n’explique donc pas la création.",
+  "limite": "Un Dieu qui crée par générosité, sans pitié ni manque, n’est pas touché par le cercle ; il reste seulement le problème du mal. Le passage de Shantarakshita vise un « Esprit » créateur, mais il renvoie lui-même à sa critique de Dieu.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Vachaspati pose deux motifs, égoïsme ou bienveillance, puis définit la pitié comme le désir d'ôter la douleur d'autrui",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Vachaspati pose deux motifs, égoïsme ou bienveillance, puis définit la pitié comme le désir d'ôter la douleur d'autrui",
+    "url": "https://archive.org/download/anenglishtransla00vaacuoft/anenglishtransla00vaacuoft_djvu.txt"
+   },
+   {
+    "fait": "Dans les Brahma-sutras 2, 1, 35, le monde sans commencement répond à l'objection sur le mérite et l'inégalité, pas à celle sur la pitié",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Brahma-sutra 2,1,35 répond par le monde sans commencement à l’objection qu’aucun mérite ne pouvait fonder l’inégalité lors de la première création ; il ne parle pas de la pitié. (La cruauté est traitée au sutra précédent, 2,1,34, par le mérite.)",
+    "url": "https://www.wisdomlib.org/hinduism/book/brahma-sutras-thibaut/d/doc63843.html"
+   },
+   {
+    "fait": "Shantarakshita, avant Vachaspati, avance le même argument : avant la création, il n’y a personne à prendre en pitié.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Shantarakshita (VIIIe siècle), à propos du Purusha créateur, objecte qu’avant la création il n’y a personne à prendre en pitié.",
+    "url": "https://www.wisdomlib.org/buddhism/book/tattvasangraha-english/d/doc242787.html"
+   },
+   {
+    "fait": "Il répond aussi à l’appel aux actes passés : un être de pitié devrait ignorer ce destin qui mène à la douleur.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Au verset 160, un Créateur compatissant devrait écarter le destin invisible (mérite et démérite) qui conduit à la douleur, au lieu d’en dépendre.",
+    "url": "https://www.wisdomlib.org/buddhism/book/tattvasangraha-english/d/doc242789.html"
+   }
+  ],
+  "sources": [
+   "S-5459",
+   "S-3328",
+   "S-3329",
+   "S-3330"
+  ]
+ },
+ {
+  "id": "P-105",
+  "resume": "Le texte ancien répond à l'avance à la meilleure objection. Mais pour les inégalités de naissance, le même canon parle bien d'actes passés.",
+  "argument": "On résume souvent le karma ainsi : si tu souffres, c’est que tu l’as mérité dans une autre vie. Un discours bouddhique ancien dit le contraire. On demande au Bouddha si tout ce que l’on ressent vient des actes passés. Il répond que ceux qui le pensent ont tort. Il cite d’autres causes : les troubles du corps, les saisons, les mauvais traitements ; le karma n’est qu’une cause parmi elles. Et ces causes ne sont pas un karma déguisé : dans les Questions de Milinda, le moine Nagasena rejette justement cette lecture. Du côté hindou, le Mahabharata donne aussi sa place à l’effort présent. D’autres textes, il est vrai, lient la naissance aux actes passés. Mais on peut croire au karma sans accuser chaque malade ou chaque pauvre d’une faute ancienne.",
+  "cible": "L’idée que croire au karma oblige à tenir tout malheur pour la suite d’une faute passée, et donc à accuser chaque victime ; pas les écoles qui expliquent toute inégalité de naissance par le mérite",
+  "neuf": "Les Questions de Milinda : le roi dit que toutes les causes de douleur viennent du karma, et le moine Nagasena le refuse. La cible est séparée en deux.",
+  "reponse": "Le discours à Sivaka dit clairement une chose : attribuer tout ce que l'on ressent aux actes passés est une erreur. Un autre discours donne la raison. Si tout vient du passé, même le meurtre en vient, et personne n'a plus de raison de faire un effort. « Tout malheur est mérité » n'est donc pas la doctrine de ces textes. Mais l'exemple de départ, naître handicapé, n'est pas sauvé pour autant. Le même canon (Majjhima 135) explique qu'une personne qui blesse les autres renaît maladive, et qu'une personne avare renaît pauvre. Pour les inégalités de naissance, la faute passée revient donc. L'argument réussit contre « tout malheur ». Il échoue contre « ce malheur de naissance ».",
+  "replique": "On peut objecter que les autres causes viendraient elles aussi du karma. Le roi Milinda le dit déjà, et Nagasena le rejette clairement : si toutes les maladies venaient du karma, rien ne permettrait de les distinguer, et il n’est donc pas juste de dire que toute douleur lui est due. Il l’applique au Bouddha lui-même, blessé au pied par un éclat de roche. Reste la naissance. Majjhima 135 dit que certains actes mènent à la maladie ou à la pauvreté ; il n’en suit pas que toute maladie ou toute pauvreté de naissance vient de là. Devant une personne malade ou handicapée, le croyant n’a donc aucun droit de conclure à une faute. Le texte explique une tendance, il ne donne pas un moyen d’accuser.",
+  "attaque": "La cible contient deux thèses. L'argument atteint « toute croyance au karma dit que tout malheur est mérité ». Il n'atteint pas l'exemple choisi, naître handicapé, que Majjhima 135 rattache bien aux actes passés. (type : cible, force : moyenne)",
+  "defense": "On peut croire au karma sans accuser chaque malade. Le Bouddha dit à Sivaka que rapporter tout ressenti aux actes passés est une erreur. Un texte bouddhique ancien, les Questions de Milinda, va plus loin : à qui objecte que les autres causes viennent elles aussi du karma, le moine Nagasena répond non. Il est même faux, dit-il, de tenir le karma pour la seule cause de la douleur.",
+  "limite": "L’argument ne défend pas les traditions qui lient toute naissance pauvre ou infirme au mérite passé : contre elles, le reproche tient. Il montre seulement que le karma n’oblige pas à le dire.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Un autre discours rejette l'idée que tout vient du passé, car elle ôterait toute raison d'agir",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "AN 3,61 rejette l’idée que tout ce qu’on éprouve vient des actes passés : s’y tenir ôte le désir et l’effort de faire ou de ne pas faire.",
+    "url": "https://www.accesstoinsight.org/tipitaka/an/an03/an03.061.than.html"
+   },
+   {
+    "fait": "Majjhima 135 rattache la mauvaise santé de naissance à des violences passées",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Majjhima 135 dit que celui qui blesse les êtres, s’il renaît humain, est maladif.",
+    "url": "https://www.accesstoinsight.org/tipitaka/mn/mn.135.nymo.html"
+   },
+   {
+    "fait": "Milinda objecte que les sept autres causes viennent aussi du karma ; Nagasena refuse cette lecture.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Milinda objecte que les sept autres causes viennent aussi du karma ; Nagasena refuse cette lecture.",
+    "url": "https://jainqq.org/explore/007681/247"
+   },
+   {
+    "fait": "Un autre discours range l’idée que tout vient des actes passés parmi trois doctrines qui mènent à l’inaction.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Le discours qui range l’idée que tout vient des actes passés parmi trois doctrines menant à l’inaction est le même que celui cité comme AN 3,61 (numéroté 3,62 sur dhammatalks.org) : ce n’est pas une seconde source.",
+    "url": "https://www.dhammatalks.org/suttas/AN/AN3_62.html"
+   }
+  ],
+  "sources": [
+   "S-2711",
+   "S-3331",
+   "S-3332",
+   "S-3333"
+  ]
+ },
+ {
+  "id": "O-256",
+  "resume": "Le dilemme à deux cas ne tenait pas. Avec un troisième cas, la question devient : quel signe permet de croire un messager ?",
+  "argument": "Un homme se présente avec un message de Dieu. Trois cas. Ou ce message s’accorde avec la raison : alors nous pouvions le trouver sans lui, et le prophète n’est pas nécessaire. Ou il la contredit : alors il faut le refuser, car la raison est ce que Dieu nous a donné pour juger. Ou il porte sur ce qu’elle ne peut pas juger, comme les rites : pourquoi honorer telle colline plutôt que sa voisine ? Alors rien dans le message ne montre qu’il vient de Dieu. Tout repose sur des miracles que peu de gens ont pu voir, et qu’un petit groupe a pu inventer. Dans les trois cas, on n’a pas de raison suffisante de dépendre de lui. Un Créateur peut exister, mais il n’a pas besoin de messagers.",
+  "neuf": "Le troisième cas, oublié par la première version : ce que la raison ne peut ni trouver ni exclure. Saadia Gaon le nomme dès le Xe siècle ; le livre d'Ibn al-Rawandi vise aussi les miracles.",
+  "reponse": "Le troisième cas ouvre une porte que l'argument ne ferme pas. Un message sur ce que Dieu a librement décidé n'est ni inutile ni absurde. Si un ami me donne rendez-vous à midi, rien de cela n'est contraire à la raison, et pourtant je ne pouvais pas le deviner. Saadia Gaon, au Xe siècle, distingue ainsi les lois que la raison peut trouver et celles qu'il faut entendre. L'argument répond que les miracles sont mal attestés. Mais c'est une autre question, qui se juge cas par cas : on ne peut pas la régler d'avance pour tout prophète. Et même dans le premier cas, ce que l'on pouvait trouver n'est pas toujours trouvé : un guide aide ceux qui n'ont ni le temps ni les moyens de chercher. « Tout prophète est inutile » ne suit donc pas.",
+  "replique": "Le troisième cas ne libère pas le prophète : il le laisse sans appui. Si la raison ne peut pas juger le contenu, elle ne peut pas y reconnaître la marque de Dieu. Il faut alors un signe extérieur. Or le même livre d’Ibn al-Rawandi attaquait ce point : peu de gens étaient assez près pour voir les miracles, et un petit groupe peut s’accorder pour mentir. Reste le guide : il fait gagner du temps, mais on vérifie ce qu’il dit. Un prophète que l’on vérifie est utile ; il n’est plus nécessaire. La cible, qui est la nécessité d’un livre révélé, est donc atteinte tant que le signe n’est pas établi. Il faut admettre que cette dernière condition se juge cas par cas.",
+  "attaque": "Le dilemme suppose que « conforme à la raison » veut dire « trouvable par la raison ». Ce qui ne contredit pas la raison peut lui rester inconnu : le premier cas mélange deux situations, et la conclusion générale tombe. (type : logique, force : decisive)",
+  "defense": "Le message est soit d’accord avec la raison, soit contre elle, soit hors de sa portée. S’il est d’accord, la raison suffit. S’il est contre, il faut le refuser. S’il est hors de portée, rien en lui ne montre qu’il vient de Dieu : tout repose sur un signe, vu par peu de gens et raconté par eux. Dans aucun des cas, on n’est tenu de suivre le prophète sur parole.",
+  "limite": "Le dilemme d’origine, à deux cas, est incomplet et ne peut pas être sauvé tel quel. « Tout prophète est inutile » ne suit pas : si un signe est solide, le troisième cas donne au prophète un vrai rôle.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Le dilemme a la forme donnée dans l'entrée, et il a obligé les théologiens à dire quelle connaissance seul un prophète pouvait apporter",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Dilemme des Barahima : ou le prophète enseigne ce qui s’accorde avec la raison, et il est superflu, ou ce qui la contredit, et il faut le rejeter. Il a poussé les théologiens à désigner un manque de connaissance que seul un prophète pouvait combler.",
+    "url": "https://api.openalex.org/works/W4394624279"
+   },
+   {
+    "fait": "Saadia Gaon distingue les lois accessibles à l'intelligence et les lois « entendues »",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Saadia distingue les lois de la raison et les lois « entendues » (sam‘iyyat), dites aussi de révélation ; la distinction est déjà dans les sources rabbiniques.",
+    "url": "https://plato.stanford.edu/archives/win2018/entries/saadya/"
+   },
+   {
+    "fait": "Le Livre de l’émeraude critiquait aussi les récits de miracles : trop peu de témoins, qui ont pu s’entendre pour mentir. Il visait aussi les rites du pèlerinage.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le Livre de l’émeraude critiquait aussi les récits de miracles : trop peu de témoins, qui ont pu s’entendre pour mentir. Il visait aussi les rites du pèlerinage.",
+    "url": "https://en.wikipedia.org/wiki/Ibn_al-Rawandi"
+   }
+  ],
+  "sources": [
+   "S-3334",
+   "S-3335",
+   "S-5466"
+  ]
+ },
+ {
+  "id": "P-108",
+  "resume": "L'argument sépare condition et source. La difficulté du matérialisme est réelle ; le passage à une vie antérieure reste sans appui.",
+  "argument": "Toute chose naît de plusieurs causes, mais l’expérience montre qu’il faut parmi elles une cause de même genre : la vache donne un veau, le lait donne le yaourt. Or le ressenti n’est d’aucun genre physique : aucune description du corps ne le contient. Un moment de pensée demande donc un moment de pensée qui le précède. Le corps est nécessaire mais ne suffit pas : sans terre ni eau pas d’arbre, mais il faut aussi la graine. La première conscience d’un nouveau-né vient donc d’une conscience d’avant cette naissance. La matière seule n’explique pas l’esprit, la renaissance est réelle, et l’entraînement de la compassion peut se poursuivre d’une vie à l’autre.",
+  "neuf": "Un pas de logique : le corps est comme la terre et l'eau, condition nécessaire mais pas source. La critique montre que même la règle accordée ne mène pas à la renaissance.",
+  "reponse": "Tout repose sur une règle : une conscience ne peut venir que d'une conscience. Mais c'est exactement ce que le matérialiste nie. Pour le convaincre, il faudrait une raison indépendante de la règle. L'argument n'en donne pas. On répond que personne ne sait expliquer le ressenti par le cerveau. C'est vrai, mais ne pas savoir comment une chose se produit ne montre pas qu'elle ne se produit pas. Et cela ne dit rien d'une vie antérieure. Même si l'on accordait la règle, un dernier pas manquerait : pourquoi la conscience d'avant serait-elle celle d'un mort, et non celle d'une autre source, comme les parents ou un esprit premier ? La difficulté du matérialisme est réelle. La renaissance n'en découle pas.",
+  "replique": "La règle n’est pas inventée pour l’occasion : elle s’appuie sur l’expérience. Une vache donne un veau, le lait fermenté donne du yaourt. Des choses nouvelles apparaissent, comme l’eau née de deux gaz, mais elles vont du physique au physique : on comprend, en principe, le passage. Pour le ressenti, personne n’a ce passage. Dharmakirti peut accorder tout ce que l’on sait du cerveau, y compris les lésions : le corps est une condition. Quant aux parents, ils donnent un corps, et l’on ne voit pas comment leur conscience passerait dans une autre. La difficulté du matérialiste est donc réelle. Mais il faut admettre que « pas encore expliqué » ne veut pas dire « impossible », et que le lien avec une vie passée précise reste à montrer.",
+  "attaque": "La règle « il faut une cause de même nature » est la conclusion sous une autre forme : l'admettre pour la conscience, c'est déjà nier qu'elle puisse naître du corps. Et le problème du ressenti montre une ignorance, pas cette règle. (type : logique, force : forte)",
+  "defense": "Dans la nature, on voit les choses naître de choses du même genre. Une description du corps, si complète soit-elle, ne contient aucun ressenti. Le corps peut donc être une condition de la pensée, comme la terre pour l’arbre, sans en être la source. Si la conscience ne vient que d’une conscience, la première pensée du nouveau-né en suit une autre, d’avant sa naissance.",
+  "limite": "On ne peut pas démontrer que chaque pensée exige une pensée antérieure, et l’anesthésie est un cas difficile. Le passage à une vie passée du même être reste sans preuve indépendante.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Richard Hayes relève que Dharmakirti n'envisage pas que la pensée ait une base physique autre que les cinq sens",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Richard Hayes relève que Dharmakirti n’envisage pas que les pensées aient une base physique autre que les cinq sens, comme le cœur selon certaines écoles bouddhistes.",
+    "url": "https://www.unm.edu/~rhayes/rebirth.pdf"
+   },
+   {
+    "fait": "La règle de Dharmakirti s’appuie sur l’observation : le semblable produit le semblable. Coseru note aussi que Dharmakirti ne détaille pas les conséquences absurdes de la thèse contraire.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Coseru, exposant la position de Dharmakirti, invoque l’observation que le semblable cause le semblable, et note que Dharmakirti parle de conséquences injustifiées de la thèse contraire sans dire lesquelles.",
+    "url": "https://austriaca.at/0xc1aa5572_0x003c19cd.pdf"
+   }
+  ],
+  "sources": [
+   "S-5401",
+   "S-3336"
+  ]
+ },
+ {
+  "id": "P-115",
+  "resume": "L'expérience décrite est réelle. Tout dépend de la confiance qu'on lui fait, et de ce que l'enfance suffit ou non à l'expliquer.",
+  "argument": "Quand nous trahissons notre conscience, nous n’avons pas seulement le sentiment d’une erreur. Nous avons honte, nous nous sentons responsables, nous craignons un reproche, même si l’acte est caché, agréable, utile, et ne fait aucun tort à la société. Quand nous agissons bien, nous avons la paix d’un enfant approuvé par son père. Or on n’a pas honte devant une chose : ces sentiments visent une personne. L’éducation les éveille, mais ils se retournent parfois contre ceux qui nous ont élevés et contre tout le groupe. Aucune personne visible ne suffit alors à les expliquer. Si l’on fait confiance à la conscience comme on fait confiance à ses sens, il y a quelqu’un au-delà, à qui nous avons à répondre.",
+  "neuf": "Newman lu dans son chapitre : il dit ne pas prouver Dieu ici, et il répond déjà à l'objection de l'éducation.",
+  "reponse": "La honte a la forme d'un regard : on a honte devant quelqu'un. Newman le décrit très bien. Mais que prouve-t-il ? Dans ce chapitre, il prévient lui-même qu'il ne propose pas ici de prouver que Dieu existe. Il explique comment un croyant passe d'une idée de Dieu à une image vivante. Il dit seulement que c'est là qu'il irait chercher la preuve. Or le pas décisif manque. Il compare la conscience au chagrin d'avoir blessé une mère et à la joie d'être loué par un père. Ces exemples montrent d'où cette forme peut venir : des premières personnes devant qui nous avons répondu. Il faudrait écarter cette origine pour conclure à quelqu'un au-delà des hommes. Le sentiment est réel. Le juge invisible reste à prouver.",
+  "replique": "Newman connaît l’objection de l’éducation et y répond. Il accorde que l’enfant a toujours déjà appris quelque chose de ceux qui l’élèvent. Mais s’il s’approprie si vite l’idée d’un maître invisible et juste, c’est au moins qu’elle convient singulièrement à son esprit. Le regard intériorisé explique la honte de décevoir ses parents. Il explique moins bien celui qui se sent coupable en suivant leurs règles, et juge ses parents eux-mêmes. Reste la confiance. Nous croyons au monde extérieur parce que nos sens nous le présentent, sans preuve plus profonde. Newman demande le même crédit pour la conscience. On peut le refuser, mais il faut dire pourquoi on l’accorde à la vue et non à elle.",
+  "attaque": "L'entrée présente comme une preuve un passage où Newman dit ne pas proposer ici de prouver l'existence de Dieu, et suppose sans l'établir que nous avons par nature une conscience. Le pas « ces sentiments visent une personne, donc elle existe » reste à défendre. (type : source, force : forte)",
+  "defense": "La conscience ne dit pas seulement « erreur ». Elle accuse, même quand l’acte est caché, utile, agréable et sans tort pour la société. On n’a pas honte devant une pierre : ce sentiment vise quelqu’un. Aucun témoin humain n’est là, et parfois tout le groupe approuve. Si l’on se fie à la conscience comme à nos sens, elle désigne quelqu’un au-delà, à qui nous répondons.",
+  "limite": "L’argument n’écarte pas l’explication par un regard humain devenu intérieur. Les sens se contrôlent entre plusieurs personnes ; la conscience, beaucoup moins. Newman dit d’ailleurs que ces sentiments servent à « imprimer dans l’imagination » l’image d’un juge.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Newman avertit qu'il ne propose pas ici de prouver l'existence de Dieu, tout en disant où il chercherait cette preuve",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Newman avertit qu'il ne propose pas ici de prouver l'existence de Dieu, tout en disant où il chercherait cette preuve",
+    "url": "https://www.newmanreader.org/works/grammar/chapter5-1.html"
+   },
+   {
+    "fait": "Il décrit la conscience par les sentiments éprouvés envers une mère et un père",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Il décrit la conscience par les sentiments éprouvés envers une mère et un père",
+    "url": "https://www.newmanreader.org/works/grammar/chapter5-1.html"
+   },
+   {
+    "fait": "Newman vise les cas où l’acte ne fait pas de tort à la société, est utile et agréable.",
+    "avance_par": "defense",
+    "constat": "imprecis",
+    "phrase_juste": "Newman dit que celui qui s’est laissé aller à une immoralité se sent responsable et coupable même si l’acte n’offense pas la société, même s’il lui est utile sur le moment, fort agréable ou sans témoins. Il décrit la conscience, il ne se limite pas à ces cas.",
+    "url": "https://www.newmanreader.org/works/grammar/chapter5-1.html"
+   },
+   {
+    "fait": "Newman admet que l’enfant a toujours déjà appris de ceux qui l’élèvent, et y répond.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Newman admet que l’enfant a toujours déjà appris de ceux qui l’élèvent, et y répond.",
+    "url": "https://www.newmanreader.org/works/grammar/chapter5-1.html"
+   }
+  ],
+  "sources": [
+   "S-5413"
+  ]
+ },
+ {
+  "id": "P-120",
+  "resume": "Le reproche de l'inertie touchait mal Platon. Le vrai point faible est ailleurs : une source première d'activité n'est pas forcément vivante.",
+  "argument": "Une chose en change une autre, qui en change une troisième : elle la déplace, la fait croître, la détruit. Mais ce qui n’agit que poussé par autre chose ne peut pas être le début du changement. Supposons, comme certains, que tout soit d’abord immobile : seul pourrait commencer ce qui se meut soi-même. Et si tout est déjà en mouvement, il faut encore une origine à ce que chacun reçoit et transmet. Or, quand nous voyons une chose se mouvoir d’elle-même, nous disons qu’elle vit, et ce qui la fait vivre s’appelle l’âme. L’âme est donc plus ancienne que les corps. La pensée et la volonté viennent avant le dur, le lourd et le chaud. Et comme le ciel suit un mouvement régulier, semblable à celui de l’intelligence, c’est la meilleure âme qui le conduit.",
+  "neuf": "Platon lu dans les Lois, livre X : le monde immobile est une supposition prêtée à ses adversaires, et « mouvement » y comprend la croissance et la destruction.",
+  "reponse": "On reproche souvent à Platon d'ignorer l'inertie. La critique est juste, mais il y a plus simple. L'image d'un monde immobile n'est pas sa thèse : il la prête à ses adversaires, pour leur demander ce qui bougerait en premier. Contre un monde toujours en mouvement, il lui reste une phrase : ce qui est mû par autre chose ne peut pas être le début. Mais cela suppose qu'il y ait un début. Et même si une source première existait, pourquoi serait-elle vivante ? Platon répond que nous appelons vivant ce qui se meut de soi-même. Cela décrit les animaux. Cela ne prouve pas que toute activité première pense et veut. L'argument, tel quel, n'arrive donc pas à une âme. Il laisse une question : d'où vient l'activité du monde ?",
+  "replique": "L’inertie touche moins Platon qu’on ne le dit. Le repos de départ n’est chez lui qu’une supposition prêtée à ses adversaires. Il ajoute que ce qui se meut soi-même vient en premier « parmi les choses au repos comme parmi les choses en mouvement ». Et il range dans le mouvement la croissance, la diminution, la naissance et la destruction. L’inertie explique qu’un corps continue tout droit ; elle n’explique aucun de ces changements, qui demandent une action. La question est donc encore bonne : une chaîne où chacun reçoit et transmet a-t-elle en elle l’origine de ce qu’elle transmet ? Il faut admettre que la physique répond par des forces, que rien n’oblige à dire vivantes. Le mot « âme » demande une autre preuve.",
+  "attaque": "Deux pas manquent. Se mouvoir soi-même ne veut pas dire être vivant et pensant. Et le tout immobile n'est qu'une hypothèse prêtée aux adversaires : sans elle, rien n'oblige à un premier mouvement. (type : logique, force : forte)",
+  "defense": "Platon parle de tout changement, pas du seul déplacement. Ce qui ne change que sous l’effet d’autre chose transmet le changement ; il n’en est pas l’origine. Cela vaut que tout parte du repos ou soit déjà en mouvement. L’origine doit donc agir d’elle-même. Platon appelle « âme » ce qui agit ainsi. Le premier principe est une activité propre, pas une matière passive.",
+  "limite": "Le passage de « ce qui agit de soi-même » à « vivant et pensant » ne peut pas être sauvé par le mouvement seul. Il dépend d’une définition et de l’exemple des êtres vivants. Je n’ai pas trouvé de défenseur récent de l’argument entier.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "L'immobilité de toutes choses est une hypothèse que Platon attribue à la plupart de ses adversaires",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Platon prête à la plupart de ces penseurs l’hypothèse que toutes choses pourraient être réunies et immobiles.",
+    "url": "https://classics.mit.edu/Plato/laws.10.x.html"
+   },
+   {
+    "fait": "Son autre raison est qu'une chose mue par une autre ne peut pas être le début du changement",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Son autre raison est qu'une chose mue par une autre ne peut pas être le début du changement",
+    "url": "https://classics.mit.edu/Plato/laws.10.x.html"
+   },
+   {
+    "fait": "Platon ne fait pas dépendre l’argument d’un repos initial : ce qui se meut soi-même est premier aussi parmi les choses en mouvement.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "La conclusion de Platon : le mouvement qui se meut soi-même est l’origine de tous, premier parmi les choses en repos comme parmi les choses en mouvement.",
+    "url": "https://classics.mit.edu/Plato/laws.10.x.html"
+   },
+   {
+    "fait": "Le mouvement comprend chez Platon la croissance, la diminution, la naissance et la destruction.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le mouvement comprend chez Platon la croissance, la diminution, la naissance et la destruction.",
+    "url": "https://classics.mit.edu/Plato/laws.10.x.html"
+   }
+  ],
+  "sources": [
+   "S-3337"
+  ]
+ }
+]
