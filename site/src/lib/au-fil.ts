@@ -186,15 +186,15 @@ P-120 danse_temps etoiles|P-121 cosmos sughrat|P-122 vinaigre moine|P-123 montee
 O-263 echecs narcisse|O-264 ani anatomie|O-265 mari scribe|O-266 ani temple|O-267 oeuf_dor orrery|O-268 istanbul_nasuh horizon|O-269 oiseaux ecrivain|O-270 raison medecin
 P-132 vanite horizon|P-133 aveugles socrate|P-134 ecrivain sughrat|P-135 medecin burnand|P-136 scribe burnand|P-137 anatomie moine|P-138 arjuna etoiles|P-139 munis vanite
 O-275 anatomie burnand|O-276 glaneuses scribe|O-277 pacioli temple|O-278 ani haggadah|O-279 lievre burnand|O-280 temple jerome|O-281 anatomie astronome|O-282 istanbul_nasuh colere|O-283 glaneuses cartes|O-284 mai raison
-P-144 scribe pacioli|P-145 pacioli lievre|P-146 vague orrery|P-147 balance medecin|P-148 dodo horizon|P-149 scribe abbaye|P-150 vanite abbaye|P-151 balance voyageur|P-152 etoiles guadalupe|P-153 mains medecin
+P-144 scribe pacioli|P-145 pacioli lievre|P-146 vague orrery|P-147 balance medecin|P-148 dodo horizon|P-149 scribe abbaye|P-150 vanite abbaye|P-151 balance voyageur|P-152 etoiles guadalupe|P-153 mains medecin|P-154 ecrivain pacioli|P-155 orrery horizon
 O-287 cartes cosmos|O-288 mai horizon|O-289 sughrat averroes|O-290 averroes danse_temps|O-291 mains aieul|O-292 voyageur moine|O-293 echecs cartes|O-294 theologien elephant
 P-156 orrery astronome|P-157 balance icare|P-158 shankara narcisse|P-159 balance gita|P-160 aieul vinaigre|P-161 sughrat icare|P-162 samaritain medecin|P-163 verite scribe
-O-299 philosophe balance|O-300 kakis vague|O-301 babel etoiles|O-302 jerome scribe|O-303 gita moine|O-304 sarajevo scribe|O-305 ani ecrivain|O-306 nicee theologien
-P-168 philosophe oeuf_dor|P-169 orrery cartes|P-170 aieul burnand|P-171 lievre sarajevo|P-172 shankara etoiles|P-173 gayumars anatomie|P-174 montee vanite|P-175 josue astronome
+O-299 philosophe balance|O-300 kakis vague|O-301 babel etoiles|O-302 jerome scribe|O-303 gita moine|O-304 sarajevo scribe|O-305 ani ecrivain|O-306 nicee theologien|O-307 narcisse arjuna|O-308 cosmos babel
+P-168 philosophe oeuf_dor|P-169 orrery cartes|P-170 aieul burnand|P-171 lievre sarajevo|P-172 shankara etoiles|P-173 gayumars anatomie|P-174 montee vanite|P-175 josue astronome|P-176 aieul oeuf_dor
 O-311 scribe gayumars|O-312 aieul echecs|O-313 mai samaritain|O-314 orrery icare|O-315 burnand jeremie
 P-180 echecs pacioli|P-181 aieul belz|P-182 menines anatomie|P-183 jeremie mer_rouge|P-184 balance gita
-P-192 mer_rouge vague|P-193 dodo lievre|P-194 avadana etoiles|P-195 scribe ecrivain|P-196 aveugles babel|P-197 gita medecin|P-198 oiseaux aieul|P-199 samaritain mains
-O-323 ecrivain nicee|O-324 avadana narcisse|O-325 cosmos munis|O-326 horizon burnand|O-327 scribe philosophe|O-328 shankara voyageur|O-329 philosophe socrate|O-330 ambassadeurs vanite`.trim().split(/[|\n]/).map((l) => { const [id, ...n] = l.split(' '); return [id, n.join(' ')]; }));
+P-192 mer_rouge vague|P-193 dodo lievre|P-194 avadana etoiles|P-195 scribe ecrivain|P-196 aveugles babel|P-197 gita medecin|P-198 oiseaux aieul|P-199 samaritain mains|P-200 verite josue
+O-323 ecrivain nicee|O-324 avadana narcisse|O-325 cosmos munis|O-326 horizon burnand|O-327 scribe philosophe|O-328 shankara voyageur|O-329 philosophe socrate|O-330 ambassadeurs vanite|O-331 scribe raison|O-332 burnand haggadah`.trim().split(/[|\n]/).map((l) => { const [id, ...n] = l.split(' '); return [id, n.join(' ')]; }));
 
 /** Nombre stable tiré d'un identifiant : deux pages voisines ne montrent pas les mêmes tableaux. */
 const rang = (id: string) => [...id].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);

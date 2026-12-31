@@ -1,0 +1,50 @@
+{
+ "lot": "A32",
+ "sources": [
+  {
+   "id": "S-5925",
+   "reference": "G. K. Chesterton, Orthodoxy, chapitre « The Ethics of Elfland », 1908, Projet Gutenberg",
+   "domaine": "philosophie",
+   "statut": "verifie",
+   "url": "https://www.gutenberg.org/cache/epub/16769/pg16769-images.html",
+   "controle": "2026-12-31, CLAUDE : texte ouvert ; passage lu : « The test of all happiness is gratitude », jusqu’à « the birthday present of birth »."
+  },
+  {
+   "id": "S-5926",
+   "reference": "« Gratitude », Stanford Encyclopedia of Philosophy",
+   "domaine": "philosophie",
+   "statut": "verifie",
+   "url": "https://plato.stanford.edu/entries/gratitude/",
+   "controle": "2026-12-31, CLAUDE : page ouverte ; lue la distinction entre gratitude envers quelqu’un et gratitude pour un état de choses (McAleer, 2012)."
+  },
+  {
+   "id": "S-5927",
+   "reference": "Michael Lacewing, « Can non-theists appropriately feel existential gratitude? », Religious Studies 52/2, 2016, résumé",
+   "domaine": "philosophie",
+   "statut": "verifie",
+   "url": "https://www.cambridge.org/core/journals/religious-studies/article/abs/can-nontheists-appropriately-feel-existential-gratitude/A2BB11293141FA3636FB31131490063F",
+   "controle": "2026-12-31, CLAUDE : résumé lu ; l’article entier n’a pas été ouvert."
+  }
+ ],
+ "entrees": [
+  {
+   "id": "P-176",
+   "titre": "On a envie de dire merci d’exister : il faut donc quelqu’un à remercier",
+   "argument": "Certains jours, on se sent reconnaissant d’être en vie, devant un enfant qui naît ou un beau matin. Chesterton le raconte : il se sentait reconnaissant, sans bien savoir envers qui. Les enfants remercient le père Noël pour des jouets. Ne pourrais-je remercier personne, demande-t-il, pour ce cadeau d’anniversaire qu’est la naissance ? Car remercier, c’est remercier quelqu’un. On ne dit pas merci à un hasard. Si cette reconnaissance est juste, et non une illusion, il faut quelqu’un à qui elle s’adresse, et qui ait voulu donner la vie. Ce sentiment si commun est donc un signe de Dieu.",
+   "defenseur": "G. K. Chesterton, Orthodoxy, 1908",
+   "cible": "L’idée que la reconnaissance d’exister se comprend aussi bien sans personne à remercier",
+   "natures": [
+    "philosophie"
+   ],
+   "reponse": "Les philosophes distinguent deux sortes de gratitude. La première s’adresse à quelqu’un : je te remercie de ton aide. La seconde dit seulement qu’on est heureux qu’une chose soit : je suis reconnaissant qu’il ait fait beau. Elle ne demande aucun donateur. Le philosophe Michael Lacewing étudie à quelles conditions on peut éprouver ce sentiment pour sa propre existence sans croire en Dieu. De plus, un sentiment ne prouve pas son objet : on peut avoir peur dans le noir sans qu’il y ait personne. Enfin, si une vie heureuse appelait un merci à quelqu’un, une vie détruite par la douleur appellerait un reproche à la même personne.",
+   "replique": "La distinction est juste, mais est-ce bien la même chose ? « Je suis content qu’il fasse beau » n’a pas la force d’un merci. Celui qui se sent comblé sans l’avoir mérité vit plutôt cela comme un cadeau. Lacewing lui-même termine en demandant si la foi n’offre pas un cadre plus riche pour comprendre ce sentiment. L’argument garde donc une valeur : la foi donne un sens complet à une expérience fréquente. Mais il ne va pas plus loin. Qu’un cadre rende un sentiment plus complet ne montre pas que ce cadre est vrai. Et la remarque sur le reproche est sérieuse : on ne peut pas compter les beaux jours comme des signes, et laisser les autres de côté.",
+   "changerait": "Une raison de penser que cette gratitude perd tout sens sans destinataire, ou qu’elle atteint d’ordinaire un objet réel, renforcerait l’argument.",
+   "verdict_auteur": "affaibli",
+   "sources": [
+    "S-5925",
+    "S-5926",
+    "S-5927"
+   ]
+  }
+ ]
+}

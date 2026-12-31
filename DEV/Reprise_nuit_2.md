@@ -71,11 +71,12 @@ J-03 à J-08 et R-12 à R-17 : les deux avis sont rangés. Prochaines feuilles :
 Trois fichiers Lean faits (le maximum) : Caillou, Mal_Possible, Explication_Possible.
 
 ## Prochaine action exacte
-1. Défauts signalés par Codex : contrôler à la source ceux qui sont graves ; `data/revisions/rectificatifs.json` ; le reste va dans le rapport.
-2. fr-simple-9 : relecture par Opus bas, puis traduction de ces 12 fiches en 15 langues (dossiers 9-<code>).
-3. Série 8 encore à lancer : ru zh id tr ur.
-4. Phrases d'interface : `npm run build`, `langues.mjs catalogue` une fois tout rangé (environ 22 titres de séries), 15 langues.
-5. Rapport, mémoire, journal, 00_INDEX, T-19 en NEEDS_REVIEW : au plus tard 05:30.
+Mis à jour à 04:38.
+1. Huit arguments nouveaux (O-307, O-308, O-331, O-332, P-176, P-200, P-154, P-155) : fichiers `_tmp/a37/A31.json, A35.json, A32.json, A36.json, A28.json`. Un vérificateur Codex écrit `_tmp/a37/controles.json`. Ensuite : `integrer_lot.mjs <fichier> _tmp/a37/controles.json` pour chacun, `revisions.mjs nouvelles J-14`, deux juges, `integrer_nouvelles J-14`, `dossier.mjs fiches`.
+2. Leurs versions simples : `_tmp/simple12.mjs` (à reporter si le vérificateur corrige), relecture par Codex, puis série 10 en 15 langues avec les six fiches de R-23 (déjà simples et rangées).
+3. Tout à la fin des traductions : repasser `langues.mjs ranger <code> ../_tmp/langues/9-<code>` puis `10-<code>`.
+4. Rapport : remplacer `@@SITE@@`, mettre les chiffres à jour (R-23, J-14). Contrôles finaux du site. Mémoire automatique.
+5. Plus aucun argument nouveau ni seconde tentative après ce lot. Quota Claude à 85 % à 04:38 : garder 5 % pour la fin.
 6. Syriaque : pas fait, trop cher pour ce quota. À dire dans le rapport.
 
 ## À traduire à la fin (interface du site)

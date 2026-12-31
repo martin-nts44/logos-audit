@@ -1,0 +1,113 @@
+{
+ "lot": "A28",
+ "sources": [
+  {
+   "id": "S-5728",
+   "reference": "Coran, texte arabe simple sans voyelles (api.alquran.cloud, édition quran-simple-clean)",
+   "domaine": "critique textuelle",
+   "statut": "verifie",
+   "url": "https://api.alquran.cloud/v1/quran/quran-simple-clean",
+   "controle": "2026-12-31, CLAUDE : comptage fait ici par script sur les 6 236 versets : « jour » 365 au singulier nu, 10 avec possessif, 3 au duel, 27 au pluriel, 70 « ce jour-là » ; « mois » 12 au singulier, 21 en tout ; « heure » 48."
+  },
+  {
+   "id": "S-5729",
+   "reference": "Quranic Arabic Corpus, dictionnaire, racine y-w-m",
+   "domaine": "critique textuelle",
+   "statut": "verifie",
+   "url": "https://corpus.quran.com/qurandictionary.jsp?q=ywm",
+   "controle": "2026-12-31, CLAUDE : page ouverte ; lu : 405 emplois du nom « yawm », ce qui confirme notre total."
+  },
+  {
+   "id": "S-5730",
+   "reference": "IslamQA, « Discussion of numerical miracles in the Qur’aan », réponse 69741, 2011",
+   "domaine": "theologie",
+   "statut": "verifie",
+   "url": "https://islamqa.info/en/answers/69741",
+   "controle": "2026-12-31, CLAUDE : page ouverte ; lu : comptes choisis pour obtenir le résultat voulu ; étude d’Ashraf Qatanah sur les livres de Nawfal et d’autres."
+  },
+  {
+   "id": "S-5731",
+   "reference": "Masjid Tucson, « Word “day” occurs in the Quran 365 times »",
+   "domaine": "critique textuelle",
+   "statut": "verifie",
+   "url": "https://masjidtucson.org/quran/miracle/word_day_occurs_Quran_365_times.html",
+   "controle": "2026-12-31, CLAUDE : page ouverte ; preuve d’usage de l’affirmation."
+  },
+  {
+   "id": "S-5732",
+   "reference": "Physics Forums, « Is Earth’s distance from the Sun fine-tuned for life? », 2014",
+   "domaine": "science",
+   "statut": "verifie",
+   "url": "https://www.physicsforums.com/threads/is-earths-distance-from-the-sun-fine-tuned-for-life.788956/",
+   "controle": "2026-12-31, CLAUDE : page ouverte ; preuve d’usage : la phrase prêtée à Newton y est citée et discutée. L’attribution n’a pas été vérifiée."
+  },
+  {
+   "id": "S-5733",
+   "reference": "R. K. Kopparapu et collègues, « Habitable Zones Around Main-Sequence Stars: New Estimates », 2013, arXiv 1301.6674",
+   "domaine": "science",
+   "statut": "verifie",
+   "url": "https://arxiv.org/abs/1301.6674",
+   "controle": "2026-12-31, CLAUDE : résumé lu : limites à 0,99 et 1,70 unité astronomique, la Terre près du bord intérieur ; modèle sans l’effet des nuages."
+  },
+  {
+   "id": "S-5734",
+   "reference": "« Earth’s orbit », Wikipédia en anglais",
+   "domaine": "science",
+   "statut": "verifie",
+   "url": "https://en.wikipedia.org/wiki/Earth%27s_orbit",
+   "controle": "2026-12-31, CLAUDE : page ouverte ; lu : point le plus proche en janvier, à 147,10 millions de km ; le plus loin en juillet."
+  },
+  {
+   "id": "S-5735",
+   "reference": "« Exoplanets », NASA Science",
+   "domaine": "science",
+   "statut": "verifie",
+   "url": "https://science.nasa.gov/exoplanets/",
+   "controle": "2026-12-31, CLAUDE : page ouverte ; lu : plus de 6 000 planètes confirmées, sur les milliards que l’on pense exister."
+  }
+ ],
+ "entrees": [
+  {
+   "id": "P-154",
+   "titre": "Le mot « jour » est écrit 365 fois dans le Coran",
+   "argument": "Une année a 365 jours. Or le mot « jour » est écrit 365 fois dans le Coran, et le mot « mois » douze fois. Abd al-Razzaq Nawfal a publié un livre sur ces accords de nombres, et ces deux comptes circulent partout en ligne. Le Coran a été récité par morceaux, pendant plus de vingt ans, dans des circonstances très diverses. Personne ne pouvait compter les mots à mesure, et encore moins viser ces nombres. Un tel accord avec le calendrier ne peut pas être dû au hasard. Il montre que l’auteur du livre est aussi l’auteur du monde.",
+   "defenseur": "Abd al-Razzaq Nawfal, auteur d’un livre sur le miracle des nombres dans le Coran ; repris par le site Masjid Tucson et partout en ligne",
+   "cible": "L’idée que ces comptes de mots pourraient être un hasard ou un choix ; pas la valeur religieuse du Coran",
+   "natures": [
+    "critique_textuelle",
+    "logique"
+   ],
+   "reponse": "Nous avons refait le compte sur le texte arabe. On trouve bien 365, mais avec une règle précise : le mot au singulier, sans « votre jour » ni « leur jour » (10 fois), sans « deux jours » (3 fois), sans les pluriels (27 fois) et sans « ce jour-là », écrit en un mot (70 fois). Avec tous les singuliers, on a 375. Avec le duel et les pluriels, 405. Avec « ce jour-là », 475. Une autre règle donne donc un autre nombre. Le mot « heure », lui, y est 48 fois, pas 24. De plus, l’année du Coran a douze mois lunaires, soit environ 354 jours. Des savants musulmans refusent aussi ces comptes : le site IslamQA cite une étude pour qui ce miracle des nombres n’est pas réel.",
+   "replique": "Le compte de 365 est exact, et celui de douze pour « mois » au singulier l’est aussi. La règle n’est pas absurde : compter un mot au singulier, sans rien d’attaché, se défend. Mais il faut l’annoncer avant de compter, puis l’appliquer à d’autres mots, comme « heure » ou « nuit ». Un livre contient des milliers de mots, et chacun peut se compter de plusieurs façons. Quelques accords frappants sont donc attendus, sans aucun plan. Et le Coran ne dit nulle part que ses mots ont été comptés. Reste une coïncidence réelle, facile à vérifier, mais choisie parmi beaucoup de comptes qui ne donnent rien. Cela n’enlève rien à ce que ce texte vaut pour un musulman.",
+   "changerait": "Une règle de comptage annoncée d’avance, qui donnerait le bon nombre pour une longue liste de mots choisis par d’autres.",
+   "verdict_auteur": "refute",
+   "sources": [
+    "S-5728",
+    "S-5729",
+    "S-5730",
+    "S-5731"
+   ]
+  },
+  {
+   "id": "P-155",
+   "titre": "La Terre est à la bonne distance du Soleil : quelqu’un l’a donc placée là",
+   "argument": "Une phrase très partagée, prêtée à Isaac Newton, dit que la Terre est à la bonne distance du Soleil pour recevoir la chaleur et la lumière qu’il lui faut, et que cela n’est pas arrivé par hasard. Plus près, l’eau s’évaporerait. Plus loin, elle gèlerait. Sans eau liquide, pas de vie comme la nôtre. Vénus, plus proche du Soleil, est une fournaise. Mars, plus loin, est un désert glacé. Une place aussi juste ne peut pas être un accident. Quelqu’un a donc mis la Terre au bon endroit.",
+   "defenseur": "Affirmation courante en ligne, sous une phrase prêtée à Isaac Newton",
+   "cible": "L’explication de la place de la Terre par le hasard et le grand nombre des planètes ; pas le réglage des lois de la physique, traité à part",
+   "natures": [
+    "science",
+    "logique"
+   ],
+   "reponse": "La place n’est pas exacte au mètre près. Au cours d’une année, notre distance au Soleil change déjà d’environ cinq millions de kilomètres, et c’est en janvier que nous en sommes le plus près. Selon un calcul de 2013, l’eau peut rester liquide entre 0,99 et 1,70 fois notre distance moyenne : la marge est large vers l’extérieur. Surtout, la NASA parle de milliards de planètes autour d’autres étoiles. Dans un si grand nombre, certaines tombent à la bonne distance sans que personne les y mette. Et des êtres vivants ne peuvent se poser la question que sur une planète où l’on peut vivre. S’étonner d’y être, c’est comme s’étonner que les poissons se trouvent là où il y a de l’eau.",
+   "replique": "Le défenseur a raison sur un point : vers le Soleil, la marge est mince. Dans ce même calcul, la limite n’est qu’à 1 % plus près, soit environ 1,5 million de kilomètres. Mais une marge mince ne demande un placeur que si l’on n’a qu’un seul essai. Avec des milliards de planètes, il y en a de bien placées. Un argument plus solide parle des lois de la physique elles-mêmes, qui sont les mêmes partout. Le grand nombre des planètes n’y répond pas, et c’est une autre question. Sur la seule distance de la Terre au Soleil, il n’y a rien à expliquer de plus que pour un numéro gagnant dans une très grande loterie.",
+   "changerait": "Montrer que les planètes à bonne distance sont bien plus rares que ce que donnerait le hasard, malgré leur nombre.",
+   "verdict_auteur": "refute",
+   "sources": [
+    "S-5732",
+    "S-5733",
+    "S-5734",
+    "S-5735"
+   ]
+  }
+ ]
+}
