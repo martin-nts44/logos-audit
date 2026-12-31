@@ -336,6 +336,8 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Les parallèles avec Moïse éclairent la rédaction du récit. Ni ces parallèles ni le silence de sources sélectives ne suffisent à établir son invention.
 - **Sources :** S-287, S-298, S-286
 
+- **Rectificatif du 2026-12-31 (juge Codex, contrôlé dans le verset) :** Matthieu 2, 16 parle de Bethléhem et de tout son territoire, pas du seul village. Le calcul de la réponse ne compte que le village. Le nombre de victimes serait donc un peu plus élevé, sans changer l'ordre de grandeur ni l'argument.
+
 ## O-137 Morts revenus et ténèbres : des prodiges que personne d’autre ne signale
 
 **Verdict de la version 1 :** Tient (juge 1, Claude : tient ; juge 2, Codex : tient)
