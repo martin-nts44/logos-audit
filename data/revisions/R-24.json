@@ -1,0 +1,128 @@
+[
+ {
+  "id": "O-308",
+  "resume": "Guillaume de Vaurouillon avait déjà accordé les deux idées au XVe siècle. La contradiction annoncée par Paine n’existe pas ; il reste une question ouverte pour les chrétiens.",
+  "cible": "L’idée que l’on ne peut pas croire à la fois au salut chrétien et à d’autres mondes habités sans se contredire ; pas l’existence de Dieu, ni les religions qui n’ont pas d’incarnation",
+  "neuf": "La réponse de Guillaume de Vaurouillon, franciscain mort en 1463 : la mort du Christ sur cette terre suffirait même pour une infinité de mondes.",
+  "reponse": "Paine pense que ces deux idées ne tiennent pas dans le même esprit. Or un théologien les avait déjà réunies trois siècles avant lui. Guillaume de Vaurouillon, un franciscain mort en 1463, se demandait si d’autres mondes pouvaient être habités. Pour lui, leurs habitants ne descendraient pas d’Adam et n’auraient pas hérité de son péché. Et la mort du Christ sur cette terre pourrait les racheter, même s’il existait une infinité de mondes, sans qu’il doive mourir de nouveau ailleurs. Les deux cas de Paine ne sont donc pas les seuls. José Funes, alors directeur de l’Observatoire du Vatican, donnait une réponse proche en 2008. On peut trouver cette réponse étrange. Elle ne contient pas de contradiction.",
+  "replique": "C’est exact, et la thèse forte de Paine tombe. Il faut pourtant voir ce qui reste. Montrer que deux idées peuvent aller ensemble ne montre pas qu’elles vont bien ensemble. Dans cette réponse, des peuples entiers seraient sauvés par un événement survenu sur une autre planète, qu’ils n’apprendraient sans doute jamais. Aucun texte fondateur ne le dit : c’est une solution de théologien. Il reste donc une question ouverte pour les chrétiens, et une surprise possible si l’on trouvait un jour d’autres êtres intelligents. Mais une question sans réponse dans les textes n’est pas une contradiction, et Paine annonçait une contradiction.",
+  "attaque": "Paine dit que les deux croyances ne tiennent pas dans le même esprit. Un théologien les a tenues ensemble trois siècles avant lui : une seule mort peut valoir pour une infinité de mondes. (type : fait, force : forte)",
+  "defense": "La foi chrétienne lie le salut à un événement survenu une fois, sur une planète. D’autres peuples ne l’apprendraient sans doute jamais. Rien dans les textes fondateurs ne dit ce qu’il en serait d’eux.",
+  "limite": "Une question sans réponse dans les textes n’est pas une contradiction.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Guillaume de Vaurouillon, mort en 1463, pense que la mort du Christ sur cette terre suffirait pour des mondes en nombre infini, sans nouvelle mort ailleurs.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Il écrit que le Christ peut racheter ces habitants, même si les mondes étaient infinis, et qu’il ne conviendrait pas qu’il meure de nouveau ailleurs.",
+    "url": "https://zygonjournal.org/article/12721/galley/25819/download"
+   },
+   {
+    "fait": "Selon lui, ces habitants ne descendraient pas d’Adam et n’auraient pas contracté son péché.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Ils n’auraient pas contracté le péché, puisque leur humanité ne vient pas d’Adam.",
+    "url": "https://zygonjournal.org/article/12721/galley/25819/download"
+   }
+  ],
+  "sources": [
+   "S-3420"
+  ]
+ },
+ {
+  "id": "O-331",
+  "resume": "Ni la foi en la résurrection, ni la prédication à des non-juifs ne commencent avec Paul. Il a beaucoup façonné le christianisme, il ne l’a pas inventé.",
+  "cible": "L’idée que la foi en la mort et la résurrection du Christ, prêchée aussi à des non-juifs, existait avant Paul ; pas l’existence de Dieu",
+  "neuf": "Le récit des Actes sur Antioche (11, 19-26) : des croyants y prêchent à des Grecs avant que Barnabas aille chercher Paul.",
+  "reponse": "Trois faits s’y opposent. D’abord, Paul persécutait des croyants avant de croire : leur foi existait donc avant lui. Ensuite, il cite aux Corinthiens un résumé de cette foi, la mort pour les péchés, la résurrection, l’apparition à Pierre et aux douze. Il précise qu’il l’a « aussi reçu », et que les autres apôtres prêchent la même chose (15, 3-11). Enfin, même l’ouverture aux non-juifs ne commence pas avec lui. Selon les Actes, des croyants de Chypre et de Cyrène annoncent Jésus à des Grecs, à Antioche. C’est seulement après que Barnabas va chercher Paul à Tarse. Et c’est dans cette ville que les disciples reçoivent le nom de chrétiens (11, 19-26). Paul rejoint donc un mouvement déjà en marche.",
+  "replique": "Les Actes sont écrits plus tard, par un auteur qui aime montrer l’accord entre tous. Leur récit sur Antioche peut être arrangé. Mais les lettres de Paul suffisent sur le point principal : il reçoit cette foi, il ne la crée pas, et il l’écrit à des gens qui connaissent Pierre au moins de nom. La part de vérité de Maccoby est ailleurs. Paul a donné à cette foi ses plus anciens écrits, il a défendu l’entrée des non-juifs sans toute la loi, et cela a pesé dans la séparation d’avec le judaïsme. On peut donc dire qu’il a beaucoup façonné le christianisme. On ne peut pas dire qu’il l’a inventé. La distance entre ce que Jésus annonçait et ce que l’on a cru de lui reste une vraie question, mais elle commence avant Paul.",
+  "attaque": "Selon les Actes, la prédication à des Grecs commence à Antioche avant l’arrivée de Paul, et des communautés croyaient déjà avant lui. (type : fait, force : forte)",
+  "defense": "Paul a donné à cette foi sa forme la plus durable et ses premiers écrits. Ce qui nous reste du début passe surtout par lui et par les Actes, favorables à l’accord.",
+  "limite": "« Inventé » ne tient pas : ni la foi en la résurrection, ni l’ouverture aux non-juifs ne commencent avec lui.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "À Antioche, des croyants de Chypre et de Cyrène prêchent à des Grecs avant que Barnabas aille chercher Paul.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Actes 11, 19-26 : annonce aux Grecs (20), envoi de Barnabas (22), recherche de Saul à Tarse (25), nom de chrétiens à Antioche (26).",
+    "url": "https://api.getbible.net/v2/ls1910/44/11.json"
+   },
+   {
+    "fait": "Paul dit avoir reçu le résumé de foi et prêcher la même chose que les autres apôtres.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "1 Corinthiens 15, 3-5 et 15, 11.",
+    "url": "https://api.getbible.net/v2/ls1910/46/15.json"
+   }
+  ],
+  "sources": [
+   "S-3421",
+   "S-6130"
+  ]
+ },
+ {
+  "id": "P-154",
+  "resume": "La règle qui donne 365 pour « jour » ne donne rien pour « nuit », « heure » ou « année ». L’accord est réel, mais choisi après coup : il ne prouve pas une intention.",
+  "cible": "L’idée que cet accord de nombres peut être un hasard trouvé après coup ; pas la valeur religieuse du Coran",
+  "neuf": "La même règle de comptage appliquée ici à d’autres mots du temps : « nuit » 87 fois, « heure » 48, « année » 16.",
+  "reponse": "Nous avons refait le compte sur le texte arabe. On trouve bien 365, mais avec une règle précise : le mot au singulier, sans « votre jour » ni « leur jour », sans « deux jours », sans les pluriels et sans « ce jour-là ». D’autres règles donnent 375, 405 ou 475. Appliquons alors la bonne règle aux autres mots du temps. « Nuit » y est 87 fois, et non 365. « Heure » y est 48 fois, et non 24. « Année » y est 16 fois. La règle ne suit donc pas le calendrier : elle réussit pour deux mots et échoue pour les autres. De plus, l’année du Coran a douze mois lunaires, soit environ 354 jours. Le site IslamQA cite lui-même une étude musulmane pour qui ce miracle des nombres n’est pas réel.",
+  "replique": "Les deux accords sont exacts, et ils sortent de la même règle : 365 pour « jour », douze pour « mois ». C’est ce qui frappe, et ce n’est pas une tricherie. Mais un défenseur devrait dire pourquoi cette règle vaut pour ces deux mots et pas pour « nuit » ou « heure ». Un livre contient des milliers de mots, et le monde ne manque pas de nombres connus. En cherchant longtemps, on trouve quelques accords, puis on ne parle que de ceux-là. Le Coran, lui, ne dit nulle part que ses mots ont été comptés. Il reste une curiosité réelle, facile à vérifier. Elle ne montre pas une intention. Et cela n’enlève rien à ce que ce texte vaut pour un musulman.",
+  "attaque": "La règle qui donne 365 pour « jour » donne 87 pour « nuit », 48 pour « heure » et 16 pour « année ». Elle ne suit donc pas le calendrier. (type : calcul, force : forte)",
+  "defense": "Deux nombres du calendrier sortent avec la même règle : 365 pour « jour » et 12 pour « mois ». Ce double accord est réel et facile à vérifier.",
+  "limite": "La règle a été choisie après coup, et elle échoue sur les autres mots du temps.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Avec la règle qui donne 365 pour « jour » (singulier, sans possessif), « nuit » apparaît 87 fois, « heure » 48 fois, « année » 16 fois.",
+    "avance_par": "attaque",
+    "constat": "exact",
+    "phrase_juste": "Comptage par script sur les 6 236 versets : layl et layla 87, sāʿa 48, sana 16 (et ʿām 7) ; « jour » 365, « mois » 12.",
+    "url": "https://api.alquran.cloud/v1/quran/quran-simple-clean"
+   },
+   {
+    "fait": "La même règle donne douze pour « mois ».",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "« Mois » au singulier : 12 fois ; 21 en comptant duel et pluriels.",
+    "url": "https://api.alquran.cloud/v1/quran/quran-simple-clean"
+   }
+  ],
+  "sources": [
+   "S-5728"
+  ]
+ },
+ {
+  "id": "P-176",
+  "resume": "Un vrai merci s’adresse à quelqu’un : le défenseur a raison sur le mot. Mais le sentiment ne prouve pas qu’il est à sa place, ni qu’il y a quelqu’un pour le recevoir.",
+  "cible": "L’idée que l’envie de dire merci d’exister ne prouve pas qu’il y ait quelqu’un à remercier",
+  "neuf": "L’accord signalé par l’encyclopédie de Stanford : la gratitude au sens propre s’adresse à quelqu’un, le reste s’appelle plutôt être content.",
+  "reponse": "Accordons au défenseur ce qu’il dit du mot. Selon l’encyclopédie de philosophie de Stanford, beaucoup de philosophes pensent qu’une vraie gratitude s’adresse à quelqu’un. Dire « je suis reconnaissant qu’il ait fait beau », c’est seulement dire qu’on en est content. Mais cela ne suffit pas. Il faut encore savoir si, devant la vie, notre sentiment est un vrai merci ou une grande joie. Et s’il est un merci, il peut se tromper d’adresse, comme on peut avoir peur dans le noir sans qu’il y ait personne. Le sentiment ne peut pas prouver lui-même qu’il est à sa place. Enfin, si une vie heureuse appelait un merci à quelqu’un, une vie détruite par la douleur appellerait un reproche à la même personne.",
+  "replique": "C’est vrai : un sentiment peut se tromper. Mais la remarque sur le mot a une conséquence. Celui qui ne croit à aucun donateur ne garde pas la même chose sous un autre nom : il garde une joie, et il doit renoncer au merci. Beaucoup de gens trouvent que c’est une perte, et que « content » dit trop peu. Michael Lacewing demande lui aussi si la foi n’offre pas un cadre plus riche pour ce sentiment. L’argument montre donc un prix de l’incroyance. Il ne montre pas que Dieu existe, car une idée peut nous manquer sans être vraie. Et le reproche reste la question la plus dure : les beaux jours ne peuvent pas compter seuls comme des signes.",
+  "attaque": "L’argument suppose que le sentiment est un vrai merci, et non une joie d’exister. C’est justement ce qu’il faudrait établir : le sentiment ne porte pas sa preuve. (type : logique, force : moyenne)",
+  "defense": "Les philosophes s’accordent de plus en plus à dire qu’une vraie gratitude s’adresse à quelqu’un. Celui qui refuse tout donateur ne garde donc pas la même chose : il garde une joie, pas un merci.",
+  "limite": "Que le mot demande un destinataire ne montre pas qu’il y en a un.",
+  "propositions": [],
+  "controles": [
+   {
+    "fait": "Un accord se forme pour dire que la gratitude au sens propre s’adresse à quelqu’un ; « être reconnaissant que » revient à peu près à être content.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "« A consensus is emerging » : l’analyse doit porter sur la gratitude envers quelqu’un ; l’autre sens est « more or less identical » à l’appréciation ou à la joie.",
+    "url": "https://plato.stanford.edu/entries/gratitude/"
+   },
+   {
+    "fait": "Lacewing demande si le théisme offre un cadre plus riche pour comprendre cette gratitude.",
+    "avance_par": "defense",
+    "constat": "exact",
+    "phrase_juste": "Le résumé se termine par cette question.",
+    "url": "https://www.cambridge.org/core/journals/religious-studies/article/abs/can-nontheists-appropriately-feel-existential-gratitude/A2BB11293141FA3636FB31131490063F"
+   }
+  ],
+  "sources": [
+   "S-5926",
+   "S-5927"
+  ]
+ }
+]
