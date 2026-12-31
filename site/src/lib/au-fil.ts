@@ -174,7 +174,11 @@ P-051 temeraire etoiles|P-052 danse_temps horizon|P-053 horizon etoiles|P-054 ha
 P-061 arjuna job|P-062 kakis moine|P-063 theologien ecrivain|P-064 narcisse haggadah|P-065 ani job
 O-197 etoiles nicee|O-198 mai negrier|O-199 galilee cosmos|O-200 mari sarajevo|O-201 balance pacioli|O-202 theologien orrery|O-203 theologien etoiles|O-204 ecrivain sughrat|O-205 gita arjuna|O-206 glaneuses balance
 O-221 oeuf_dor lievre|O-222 lievre horizon|O-223 anatomie orrery|O-224 anatomie melencolia|O-225 narcisse aieul|O-226 allegorie aieul
-P-072 astronome etoiles|P-073 dodo socrate|P-074 astronome orrery|P-075 mai temple|P-076 arche mari|P-077 pacioli theologien|P-078 horizon theologien|P-079 etoiles theologien|P-080 saraswati ambassadeurs|P-081 orrery oeuf_dor`.trim().split(/[|\n]/).map((l) => { const [id, ...n] = l.split(' '); return [id, n.join(' ')]; }));
+P-072 astronome etoiles|P-073 dodo socrate|P-074 astronome orrery|P-075 mai temple|P-076 arche mari|P-077 pacioli theologien|P-078 horizon theologien|P-079 etoiles theologien|P-080 saraswati ambassadeurs|P-081 orrery oeuf_dor
+O-209 colere balance|O-210 aieul colere|O-211 gayumars vague|O-212 oeuf_dor elephant|O-213 shankara gita|O-214 theologien sughrat|O-215 vague pacioli|O-216 theologien ecrivain|O-217 sarajevo scribe|O-218 anatomie menines
+O-227 ecrivain istanbul_nasuh|O-228 pacioli balance|O-229 dodo lievre|O-230 mer_rouge sarajevo|P-084 orrery oiseaux|P-085 lievre shankara|P-086 horizon cosmos|P-087 cosmos temeraire|P-088 etoiles philosophe|P-089 voyageur horizon
+P-090 menines anatomie|P-091 burnand scribe|P-092 theologien emir2|P-093 avadana narcisse|P-096 burnand verite|P-097 theologien ecrivain|P-098 sarajevo scribe|P-099 scribe jerome|P-100 kippour medecin|P-101 mer_rouge haggadah
+P-102 danse_temps echecs|P-103 verite samaritain|P-104 belz aieul|P-105 avadana medecin`.trim().split(/[|\n]/).map((l) => { const [id, ...n] = l.split(' '); return [id, n.join(' ')]; }));
 
 /** Nombre stable tiré d'un identifiant : deux pages voisines ne montrent pas les mêmes tableaux. */
 const rang = (id: string) => [...id].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
