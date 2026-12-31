@@ -1551,6 +1551,54 @@
   "alerte": ""
  },
  {
+  "id": "O-263",
+  "verdict": "ouvert",
+  "motif": "La suite sans fin des choix s’impose si mériter son sort exige d’avoir choisi les traits qui guident chaque décision. Reste à savoir si agir librement pour ses propres raisons suffit à fonder un mérite qui justifierait une peine éternelle.",
+  "alerte": ""
+ },
+ {
+  "id": "O-264",
+  "verdict": "affaibli",
+  "motif": "Les deux doubles montrent que la ressemblance du corps et des souvenirs ne suffit pas à désigner l’original. Que deux doubles ne puissent pas tous deux être la personne décédée ne prouve pas qu’un seul successeur, en l’absence de tout double, ne puisse être cette personne.",
+  "alerte": ""
+ },
+ {
+  "id": "O-265",
+  "verdict": "affaibli",
+  "motif": "L’ancienneté du roi Sargon ne date pas la légende de sa naissance. Le panier enduit de bitume et le fleuve suggèrent un motif commun, sans indiquer qui l’a repris ni exclure qu’il ait servi à raconter un fait réel.",
+  "alerte": ""
+ },
+ {
+  "id": "O-266",
+  "verdict": "affaibli",
+  "motif": "Même si le psaume a emprunté à l’hymne ses lions et ses bateaux, ces images ne disent rien de la transmission du culte d’un dieu unique. Le rôle prêté à Moïse dans cette transmission reste sans appui dans le dossier.",
+  "alerte": ""
+ },
+ {
+  "id": "O-267",
+  "verdict": "affaibli",
+  "motif": "Même si la singularité est réelle, le fait que les lois connues cessent de la décrire ne montre pas que n’importe quoi puisse en sortir. L’objection porte si le premier état laisse réellement la vie au hasard alors que Dieu veut qu’il la garantisse.",
+  "alerte": ""
+ },
+ {
+  "id": "O-268",
+  "verdict": "affaibli",
+  "motif": "Un alignement sur le lever du soleil peut expliquer un écart avec la direction de La Mecque. En retenant pour chaque mosquée la mieux placée de plusieurs villes, on améliore le résultat sans établir que les bâtisseurs visaient Pétra.",
+  "alerte": ""
+ },
+ {
+  "id": "O-269",
+  "verdict": "affaibli",
+  "motif": "L’écriture ancienne permet plusieurs lectures, mais il faut justifier les changements de points et de grammaire face à la récitation transmise. Les emprunts au syriaque s’expliquent déjà par les contacts entre communautés et ne suffisent pas à établir l’existence d’un livre chrétien à l’origine du Coran.",
+  "alerte": ""
+ },
+ {
+  "id": "O-270",
+  "verdict": "refute",
+  "motif": "Même si l’on écarte le critère culturel, tenir fermement une croyance supposée fausse ne suffit pas à établir un trouble mental. L’argument passe de l’erreur au diagnostic sans montrer en quoi la foi elle-même révèle un trouble.",
+  "alerte": ""
+ },
+ {
   "id": "P-001",
   "verdict": "affaibli",
   "motif": "Même si la perfection admet un maximum, il reste à montrer que penser ce maximum exige qu’il soit réalisé. La réponse sur les îles laisse ce passage sans justification.",
@@ -2253,6 +2301,54 @@
   "id": "P-127",
   "verdict": "affaibli",
   "motif": "Je peux reconnaître mes clés et me tromper sur leur emplacement. Même si chaque erreur exige une comparaison possible avec la réalité, rien n’exige qu’une seule pensée fasse toutes ces comparaisons.",
+  "alerte": ""
+ },
+ {
+  "id": "P-132",
+  "verdict": "affaibli",
+  "motif": "Choisir de compter des brins d’herbe ne donne pas en soi de la valeur à ce but. Pour en conclure que Dieu et une vie éternelle sont nécessaires, il faudrait encore expliquer pourquoi un bien comme la souffrance évitée perdrait sa valeur avec le temps ou dépendrait de Dieu.",
+  "alerte": ""
+ },
+ {
+  "id": "P-133",
+  "verdict": "refute",
+  "motif": "Dire que les jugements moraux dépendent de chacun ne pose aucune règle de conduite. La contradiction supposée exige qu’on ajoute une obligation universelle de tolérance, absente de la phrase jugée.",
+  "alerte": ""
+ },
+ {
+  "id": "P-134",
+  "verdict": "tient",
+  "motif": "Les désaccords signalés à Uthman illustrent comment des récitateurs pouvaient repérer des écarts. La présence de plusieurs lectures reste compatible avec ce contrôle de l’écrit par la mémoire dès les débuts de la transmission.",
+  "alerte": ""
+ },
+ {
+  "id": "P-135",
+  "verdict": "ouvert",
+  "motif": "La jambe cachée explique mal pourquoi deux soignants disent avoir vu l’amputation. Le jugement dépend du crédit accordé à leur identification du patient et à leur récit face à la possibilité d’une erreur ou d’une complaisance, désormais difficiles à vérifier.",
+  "alerte": ""
+ },
+ {
+  "id": "P-136",
+  "verdict": "ouvert",
+  "motif": "Si Jean et Luc puisent dans des souvenirs indépendants, le lien discret entre Philippe et le lieu du repas appuie le récit. Si Jean connaissait déjà le lieu par Luc, il pouvait construire la scène autour de Philippe, et la discrétion du lien ne tranche pas entre ces lectures.",
+  "alerte": ""
+ },
+ {
+  "id": "P-137",
+  "verdict": "refute",
+  "motif": "Le gel qui se liquéfie quand on le secoue puis se fige au repos fournit un contre-exemple à l’idée que seul un miracle peut produire cet effet. Il suffit à écarter cette preuve sans qu’on ait à identifier le contenu de la fiole.",
+  "alerte": ""
+ },
+ {
+  "id": "P-138",
+  "verdict": "affaibli",
+  "motif": "Le calcul peut retrouver un ciel compatible avec une lecture des versets, mais d’autres lectures donnent d’autres dates. Rien ne relie ce ciel à une observation faite à la naissance de Rama plutôt qu’à un horoscope idéal composé plus tard.",
+  "alerte": ""
+ },
+ {
+  "id": "P-139",
+  "verdict": "affaibli",
+  "motif": "Les cristaux observés au microscope ne suffisent pas à expliquer les billes visibles. Faute de chercher ces billes avec le même soin après des crémations comparables, on ignore même si elles sont plus fréquentes chez les maîtres.",
   "alerte": ""
  }
 ]

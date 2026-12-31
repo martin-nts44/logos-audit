@@ -1428,6 +1428,54 @@
   "alerte": ""
  },
  {
+  "id": "O-263",
+  "verdict": "ouvert",
+  "motif": "Tout repose sur l’idée que le mérite ultime exige d’être l’auteur de son propre caractère. Le compatibiliste et le partisan du libre arbitre la rejettent avec de bonnes raisons, sans montrer que Strawson se trompe pour une peine sans fin.",
+  "alerte": ""
+ },
+ {
+  "id": "O-264",
+  "verdict": "ouvert",
+  "motif": "Contre celui qui réduit l’homme à son corps, le problème des deux sosies est sérieux. Mais tout dépend de ce qui fait l’identité d’une personne, et les voies matérialistes citées, coûteuses, ne sont pas réfutées.",
+  "alerte": ""
+ },
+ {
+  "id": "O-265",
+  "verdict": "affaibli",
+  "motif": "L’ancienneté du roi Sargon ne date pas sa légende, connue par des tablettes du premier millénaire : l’emprunt n’est pas établi. La forme commune du panier et du fleuve invite tout de même à ne pas lire le récit comme un simple souvenir.",
+  "alerte": ""
+ },
+ {
+  "id": "O-266",
+  "verdict": "refute",
+  "motif": "La ressemblance entre un hymne et un psaume ne montre pas la transmission d’une doctrine, et le Moïse égyptien de Freud n’a aucun document pour lui. Une influence sur des images reste possible, mais ce n’est pas la thèse visée.",
+  "alerte": ""
+ },
+ {
+  "id": "O-267",
+  "verdict": "affaibli",
+  "motif": "Un Dieu peut garantir la vie en agissant directement, sans que le premier état la produise seul, et la singularité n’est peut-être qu’une limite de la théorie. Il reste au plus un léger indice, si le monde a vraiment commencé sans loi.",
+  "alerte": ""
+ },
+ {
+  "id": "O-268",
+  "verdict": "affaibli",
+  "motif": "Une direction qui manque La Mecque ne prouve pas qu’on visait Pétra, car les repères du ciel expliquent aussi ces écarts. Restent des orientations très variées et une étude discutée, donc une question à creuser et non une preuve.",
+  "alerte": ""
+ },
+ {
+  "id": "O-269",
+  "verdict": "refute",
+  "motif": "Des mots empruntés et quelques passages obscurs ne font pas un livre syriaque caché sous le texte. La méthode change points et grammaire pour obtenir ses lectures et écarte la récitation orale ; le défenseur admet que la conclusion globale ne suit pas.",
+  "alerte": ""
+ },
+ {
+  "id": "O-270",
+  "verdict": "refute",
+  "motif": "Une croyance, même fausse et tenace, n’est pas pour cela une maladie : il faudrait sinon soigner toute erreur obstinée. Que certains délires soient religieux ne fait pas de la foi en général un trouble.",
+  "alerte": ""
+ },
+ {
   "id": "P-001",
   "verdict": "affaibli",
   "motif": "La parodie de l'île montre que le même raisonnement prouverait trop, et comparer une chose pensée à une chose réelle est une prémisse non justifiée. Il reste une version plus modeste, fondée sur l'existence nécessaire, qui est un autre argument.",
@@ -2103,6 +2151,54 @@
   "id": "P-127",
   "verdict": "affaibli",
   "motif": "Pour qu’il y ait erreur, il suffit d’une réalité et d’un lien réel entre la pensée et elle ; un esprit qui sait tout n’est pas nécessaire. Il reste l’idée plus modeste d’une mesure du vrai hors de celui qui pense.",
+  "alerte": ""
+ },
+ {
+  "id": "P-132",
+  "verdict": "affaibli",
+  "motif": "Le choix seul ne suffit pas à rendre un but important : ce point reste debout. Mais l’argument saute la voie des biens valables par eux-mêmes et suppose, sans le montrer, que seul ce qui dure toujours compte.",
+  "alerte": ""
+ },
+ {
+  "id": "P-133",
+  "verdict": "refute",
+  "motif": "L’argument confond un jugement moral et un jugement sur la nature de la morale : on peut tenir le second pour objectivement vrai sans contradiction. La règle « ne m’impose pas ta morale » est un ajout, absent du simple énoncé visé.",
+  "alerte": ""
+ },
+ {
+  "id": "P-134",
+  "verdict": "tient",
+  "motif": "La cible se limite à une récitation qui accompagne l’écrit et protège le texte. La réponse montre des variantes avant Uthman, ce que la thèse admet déjà, et n’entame pas l’existence de cette double transmission.",
+  "alerte": ""
+ },
+ {
+  "id": "P-135",
+  "verdict": "ouvert",
+  "motif": "Des soignants attestent la coupe sous serment, et la thèse de la fraude reste une supposition. Mais aucun examen n’est possible, et le poids à donner à ces témoignages face à un fait aussi rare dépend de ce que chacun admet au départ.",
+  "alerte": ""
+ },
+ {
+  "id": "P-136",
+  "verdict": "affaibli",
+  "motif": "L’accord sur Philippe et Bethsaïde peut appuyer une information ancienne sur un détail. Il ne suffit pas à établir des souvenirs de témoins, car Jean a pu connaître les autres récits et les cas frappants sont triés.",
+  "alerte": ""
+ },
+ {
+  "id": "P-137",
+  "verdict": "refute",
+  "motif": "L’argument affirme qu’aucune cause naturelle ne peut produire l’effet, or un gel faisable au Moyen Âge le reproduit. Ignorer le contenu exact de la fiole ne permet pas de conclure à un signe de Dieu.",
+  "alerte": ""
+ },
+ {
+  "id": "P-138",
+  "verdict": "refute",
+  "motif": "Le ciel décrit emploie des signes du zodiaque et des exaltations bien plus tardifs que 5114 avant notre ère. Trouver par logiciel une date qui convient ne montre pas une observation, et les mêmes versets donnent d’autres dates.",
+  "alerte": ""
+ },
+ {
+  "id": "P-139",
+  "verdict": "refute",
+  "motif": "On passe de « objet surprenant » à « accomplissement spirituel » sans analyse des billes ni comparaison avec d’autres morts. Même si leur origine reste mal connue, cette ignorance ne prouve rien sur l’état spirituel du défunt.",
   "alerte": ""
  }
 ]
