@@ -148,7 +148,7 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** Celui qui affirme que seule la nature existe doit en donner des raisons. Celui qui suspend son jugement sur Dieu ne prend pas cet engagement, et l’absence de preuve complète ne mesure pas la part de foi de chacun.
 - **Sources :** S-5716
 
-- **Rectificatif du 2026-12-31 (relecture critique de Codex, erreur de rédaction) :** Le titre affiché dit « autant de foi ». C'est la conclusion de l'argument, et le titre du livre de Geisler et Turek, qui disent « plus de foi ».
+- **Rectificatif du 2026-12-31 (relecture critique de Codex, erreur de rédaction) :** Le titre affiché dit « autant de foi ». C'est la conclusion de l'argument, et le sens du titre du livre de Geisler et Turek, qui parlent de « plus de foi ».
 
 ## P-152 À Zeitoun, des foules ont vu la Vierge au-dessus d’une église
 
