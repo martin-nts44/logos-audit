@@ -37,6 +37,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** La suite sans fin des choix s’impose si mériter son sort exige d’avoir choisi les traits qui guident chaque décision. Reste à savoir si agir librement pour ses propres raisons suffit à fonder un mérite qui justifierait une peine éternelle.
 - **Sources :** S-5551, S-5552
 
+### O-263, ce qui décide
+
+- **Prémisses :** On agit selon ce que l’on est : ses désirs, ses valeurs, son caractère. ; Pour répondre au bout du compte de ses actes, il faut répondre aussi de ce que l’on est. ; Répondre de ce que l’on est demande de l’avoir choisi, avec des principes eux-mêmes choisis, et ainsi sans fin. ; Une suite sans fin de choix est impossible, que le monde soit déterminé ou non. ; Un ciel ou un enfer mérités supposent cette responsabilité ultime. ; Prémisse que personne ne dit : la responsabilité ne peut pas grandir peu à peu, elle est entière dès le départ ou elle n’existe pas.
+- **Prémisse décisive :** Pour mériter un sort éternel, il faut avoir choisi soi-même les premiers traits de caractère qui guident nos choix.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Le croyant peut reprendre Timothy O’Connor, qui ne parle pas ici de l’enfer. La liberté et la responsabilité ont des degrés et grandissent avec le temps. Nos choix passés façonnent peu à peu ce que nous sommes. On peut donc devenir vraiment responsable sans avoir choisi son point de départ.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Pour Galen Strawson, celui qui se transforme le fait avec des principes qu’il a déjà. S’il ne les a pas choisis, le problème recule d’un pas sans disparaître. Et l’enjeu est ici le plus haut possible : une responsabilité telle qu’un tourment éternel puisse être juste.
+- **Ce qui la rendrait plus probable :** Une démonstration que tout changement de soi, même libre et non déterminé, tire son mérite de traits reçus au départ. Ou un exemple où deux personnes ont fait les mêmes efforts, et où seul le point de départ non choisi explique l’écart de mérite.
+- **Ce qui la rendrait moins probable :** Une théorie du choix libre qui montre comment un mérite nouveau peut naître d’un point de départ non choisi, et qui tienne même pour une peine sans fin. La psychologie peut mesurer le poids du caractère reçu, mais aucune observation ne dit quel mérite suffit.
+- **Sources de la carte :** S-3338, S-5552, S-5551
+
 ## O-264 La résurrection ne referait pas vous, mais une copie
 
 **Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : affaibli)

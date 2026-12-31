@@ -663,6 +663,105 @@
   ]
  },
  {
+  "id": "O-263",
+  "premisses": [
+   "On agit selon ce que l’on est : ses désirs, ses valeurs, son caractère.",
+   "Pour répondre au bout du compte de ses actes, il faut répondre aussi de ce que l’on est.",
+   "Répondre de ce que l’on est demande de l’avoir choisi, avec des principes eux-mêmes choisis, et ainsi sans fin.",
+   "Une suite sans fin de choix est impossible, que le monde soit déterminé ou non.",
+   "Un ciel ou un enfer mérités supposent cette responsabilité ultime.",
+   "Prémisse que personne ne dit : la responsabilité ne peut pas grandir peu à peu, elle est entière dès le départ ou elle n’existe pas."
+  ],
+  "decisive": "Pour mériter un sort éternel, il faut avoir choisi soi-même les premiers traits de caractère qui guident nos choix.",
+  "croyant": "Le croyant peut reprendre Timothy O’Connor, qui ne parle pas ici de l’enfer. La liberté et la responsabilité ont des degrés et grandissent avec le temps. Nos choix passés façonnent peu à peu ce que nous sommes. On peut donc devenir vraiment responsable sans avoir choisi son point de départ.",
+  "incroyant": "Pour Galen Strawson, celui qui se transforme le fait avec des principes qu’il a déjà. S’il ne les a pas choisis, le problème recule d’un pas sans disparaître. Et l’enjeu est ici le plus haut possible : une responsabilité telle qu’un tourment éternel puisse être juste.",
+  "plus": "Une démonstration que tout changement de soi, même libre et non déterminé, tire son mérite de traits reçus au départ. Ou un exemple où deux personnes ont fait les mêmes efforts, et où seul le point de départ non choisi explique l’écart de mérite.",
+  "moins": "Une théorie du choix libre qui montre comment un mérite nouveau peut naître d’un point de départ non choisi, et qui tienne même pour une peine sans fin. La psychologie peut mesurer le poids du caractère reçu, mais aucune observation ne dit quel mérite suffit.",
+  "sources": [
+   "S-3338",
+   "S-5552",
+   "S-5551"
+  ]
+ },
+ {
+  "id": "O-288",
+  "premisses": [
+   "Un indice ne favorise une hypothèse que s’il est plus attendu avec elle qu’avec l’autre.",
+   "Un être vivant qui mesure les constantes les trouvera toujours compatibles avec la vie.",
+   "J’étais déjà en vie avant de faire la mesure.",
+   "Le résultat était donc attendu, avec un créateur comme avec le hasard.",
+   "Prémisse que personne ne dit : ma propre existence fait partie de ce que je sais d’avance, et non de ce que les deux hypothèses doivent expliquer."
+  ],
+  "decisive": "Il faut tenir sa propre existence pour déjà connue quand on compare un créateur et le hasard.",
+  "croyant": "Pour Jonathan Weisberg, on peut admettre d’avance « si j’observe, les constantes conviennent », mais pas « j’existe ». Notre existence n’était pas inévitable : elle peut donc nous apprendre quelque chose. La supposer d’avance revient à compter le même fait comme indice et comme donnée de départ.",
+  "incroyant": "Elliott Sober accorde que le condamné qui survit au peloton raisonne bien. Mais être en vie au moment du tir ne garantissait pas de l’être après. Moi, si je vis avant de mesurer, les constantes conviennent déjà. La mesure ne pouvait donc rien départager.",
+  "plus": "Une règle générale, justifiée sans parler de Dieu, qui oblige à compter tout ce que l’on sait avant une mesure, y compris que l’on est en vie. Elle devrait aussi donner la bonne réponse dans le cas du condamné.",
+  "moins": "Des cas ordinaires, vérifiables par des tirages répétés, où celui qui oublie d’expliquer sa propre présence se trompe plus souvent que les autres. Mesurer encore les constantes n’y changerait rien : le désaccord porte sur la règle de raisonnement, pas sur la physique.",
+  "sources": [
+   "S-5755",
+   "S-5754",
+   "S-5753"
+  ]
+ },
+ {
+  "id": "O-289",
+  "premisses": [
+   "Dieu est un à tous égards : rien en lui ne se distingue de rien.",
+   "Dieu connaît beaucoup de choses différentes, au moins leurs genres et leurs espèces.",
+   "Connaître une chose et se connaître soi-même peuvent se penser l’un sans l’autre.",
+   "Ce qui peut se penser séparément n’est pas une seule et même chose.",
+   "Prémisse que personne ne dit : à chaque différence entre les choses connues doit répondre une différence dans celui qui les connaît."
+  ],
+  "decisive": "Un savoir sans aucune différence interne ne peut pas distinguer deux choses, comme le cheval et l’homme.",
+  "croyant": "Ici, le croyant est celui qui tient un Dieu absolument simple, comme Avicenne. Thomas d’Aquin le défend : beaucoup de choses sont comprises, mais par un seul moyen, l’essence divine. En la connaissant, Dieu sait de combien de façons chaque créature peut l’imiter. La pluralité est dans les choses comprises.",
+  "incroyant": "L’autre côté croit aussi en Dieu, mais refuse cette simplicité absolue. Al-Ghazali demande si savoir tous les genres et se savoir soi-même font un seul savoir. Si non, il y a pluralité. Si oui, c’est absurde, car on peut penser l’un sans l’autre. Il préfère des attributs réels, ajoutés à l’essence.",
+  "plus": "Une démonstration que tout savoir précis contient autant de différences que les choses qu’il distingue, quel que soit l’esprit qui connaît, et pas seulement pour un esprit humain qui reçoit son savoir des choses.",
+  "moins": "Un modèle clair, sans contradiction, où un acte unique et sans parties distingue plusieurs objets. L’image du bâtisseur ne suffit pas, car l’esprit humain n’est pas simple. Aucune observation ne peut trancher : seule l’analyse de ce que veut dire « connaître » le peut.",
+  "sources": [
+   "S-5758",
+   "S-5756"
+  ]
+ },
+ {
+  "id": "O-292",
+  "premisses": [
+   "Être moralement obligé, c’est être commandé par Dieu.",
+   "Un ordre est une parole adressée à quelqu’un : s’il n’est pas reçu, il n’oblige pas.",
+   "Certaines personnes cherchent honnêtement et ne croient pas en Dieu.",
+   "Ces personnes ont pourtant de vrais devoirs, et elles le savent.",
+   "Prémisse que personne ne dit : la voix de la conscience, tant qu’on n’y reconnaît la parole de personne, ne compte pas comme un ordre reçu."
+  ],
+  "decisive": "Celui qui ressent un devoir, sans y reconnaître la parole de quelqu’un, n’a pas reçu d’ordre.",
+  "croyant": "C. Stephen Evans imagine un randonneur perdu qui lit : « Vous ne devez pas quitter ce sentier. » Il ignore qui commande, un État ou un propriétaire. Il peut pourtant se croire obligé, avec raison. La conscience pourrait transmettre un ordre de la même façon, même à celui qui n’en connaît pas l’auteur.",
+  "incroyant": "Pour Wes Morriston, donner un ordre, c’est le faire parvenir à son destinataire. Un billet sans signature qui demande de prêter sa voiture n’oblige à rien. Et l’incroyant honnête peut voir dans sa conscience un effet de l’évolution. Dieu n’a donc pas réussi à lui parler.",
+  "plus": "Une analyse des ordres ordinaires (loi, armée, famille) montrant qu’aucun n’oblige celui qui ne pouvait pas y voir un ordre. Des enquêtes montrant que les gens vivent le devoir comme un simple sentiment, et non comme un appel, iraient un peu dans ce sens.",
+  "moins": "Des cas clairs, admis par les deux camps, où un ordre oblige une personne qui l’a perçu sans savoir que c’en était un. Une étude montrant que le devoir est vécu partout comme une demande venue d’un autre aiderait aussi, sans prouver que cet autre est Dieu.",
+  "sources": [
+   "S-5763",
+   "S-5762"
+  ]
+ },
+ {
+  "id": "O-293",
+  "premisses": [
+   "Dieu ne peut savoir que ce qui est vrai.",
+   "Une phrase sur un choix libre jamais fait ne correspond à aucun événement réel.",
+   "Une cause qui imposerait le choix supprimerait la liberté.",
+   "Le caractère et les intentions rendent ce choix probable, jamais certain.",
+   "Prémisse que personne ne dit : une phrase de ce genre ne peut pas être vraie toute seule, sans rien dans la réalité qui la rende vraie."
+  ],
+  "decisive": "Une phrase sur un choix libre jamais fait ne peut être vraie que si quelque chose de réel la rend vraie.",
+  "croyant": "Ici, le croyant est celui qui suit Molina. William Lane Craig répond que rien n’oblige toute vérité à avoir un support réel. Il cite Alvin Plantinga : il est bien plus clair que certaines de ces phrases peuvent être vraies qu’il n’est clair que toute vérité doit être fondée de cette façon.",
+  "incroyant": "L’autre côté refuse la science moyenne, souvent en croyant en Dieu, comme Robert Adams. David a quitté Keïla : aucun siège n’a eu lieu qui rende la phrase vraie. Et un être libre peut agir contre son caractère. Il reste « Saül l’aurait probablement assiégée », ce qui ne donne pas un savoir infaillible.",
+  "plus": "Une bonne théorie de la vérité où toute vérité non nécessaire dépend de ce qui existe ou arrive, et qui explique aussi les phrases difficiles, comme « il n’y a pas de licornes » ou celles qui parlent du passé.",
+  "moins": "Des vérités admises par tous, non nécessaires, dont on montre qu’elles n’ont aucun support réel. Ou un support précis pour ces phrases, qui n’impose pas le choix. Rien d’observable ne peut trancher : par définition, le choix en question n’a jamais lieu.",
+  "sources": [
+   "S-3339",
+   "S-5764",
+   "S-5765"
+  ]
+ },
+ {
   "id": "P-007",
   "premisses": [
    "La nature suit partout des régularités stables.",
@@ -850,6 +949,46 @@
    "S-5512",
    "S-3301",
    "S-3302"
+  ]
+ },
+ {
+  "id": "P-135",
+  "premisses": [
+   "En 1637, une jambe a été coupée à un jeune homme à l’hôpital de Saragosse.",
+   "Ce jeune homme est Miguel Juan Pellicer, revu ensuite pendant deux ans avec une seule jambe.",
+   "Fin mars 1640, à Calanda, il a de nouveau ses deux jambes.",
+   "Aucune cause naturelle ne rend une jambe coupée.",
+   "Prémisse que personne ne dit : les témoins du procès n’ont ni confondu deux personnes, ni arrangé leur récit une fois le miracle annoncé."
+  ],
+  "decisive": "L’homme amputé à Saragosse en 1637 et l’homme aux deux jambes de Calanda en 1640 sont une seule et même personne.",
+  "croyant": "Tomás Domingo Pérez reproduit la sentence de 1641. Elle s’appuie sur trois témoins de l’hôpital pour la coupe et l’enterrement de la jambe. Cinq autres disent avoir vu et touché le moignon à Calanda, le soir même. Une jambe repliée ou une confusion de personne s’accorde mal avec ces deux séries.",
+  "incroyant": "Luigi Garlaschelli note qu’un patient ou un mendiant parmi beaucoup d’autres se reconnaît mal après coup. Il évoque un faux infirme, ou un frère ressemblant, car le procès ne cite qu’une sœur sur huit enfants. Il avoue que c’est une supposition, mais elle ne demande rien d’inconnu de la nature.",
+  "plus": "Un registre de l’hôpital daté de 1637, avec le nom de Pellicer et l’opération. Ou des restes identifiés dont l’os de la jambe droite porterait la trace d’une coupe à l’endroit décrit, quatre doigts sous le genou.",
+  "moins": "Un document d’avant mars 1640 montrant Pellicer avec ses deux jambes à Saragosse, ou un autre amputé soigné à la même date. La preuve qu’un frère lui ressemblait, ou que des témoins se sont accordés avant le procès, irait dans le même sens.",
+  "sources": [
+   "S-5622",
+   "S-5608",
+   "S-5607"
+  ]
+ },
+ {
+  "id": "P-157",
+  "premisses": [
+   "Les preuves ne tranchent pas la question de Dieu.",
+   "La question est vivante, importante et impossible à éviter : attendre, c’est déjà choisir.",
+   "Craindre l’erreur n’est pas plus sage qu’espérer la vérité.",
+   "Certains biens se perdent si l’on attend des garanties avant de faire confiance.",
+   "Prémisse que personne ne dit : pour obtenir ces biens, il faut croire vraiment, et non seulement essayer en gardant son doute."
+  ],
+  "decisive": "Les biens que la foi promet demandent une vraie conviction : agir avec confiance en gardant son doute ne suffit pas.",
+  "croyant": "William James part de l’amitié : si j’exige des preuves avant de croire qu’on m’aime, cette affection ne viendra sans doute jamais. La foi préalable aide à faire naître le fait. Si Dieu est une personne, celui qui attend des garanties pourrait perdre sa seule chance de le connaître.",
+  "incroyant": "William Clifford, qui parle des croyances en général, sépare agir et croire. On doit souvent agir sur de simples probabilités, sans avoir de quoi croire. C’est même ainsi que l’on obtient des preuves pour plus tard. On peut donc essayer sans se dire convaincu, et sans devenir crédule.",
+  "plus": "Des études sur l’amitié, la guérison ou l’effort montrant que la conviction obtient un résultat que la même conduite, menée avec un doute honnête, n’obtient pas. Une raison de penser qu’un Dieu personnel répondrait à la conviction et non à la recherche sincère compterait aussi.",
+  "moins": "Des études montrant que l’essai loyal, sans conviction, donne les mêmes liens et les mêmes effets. Des traditions religieuses qui accueillent pleinement celui qui prie en doutant iraient dans ce sens. Mais le bien final, connaître Dieu s’il existe, ne se mesure pas ainsi.",
+  "sources": [
+   "S-5803",
+   "S-5804",
+   "S-5805"
   ]
  }
 ]

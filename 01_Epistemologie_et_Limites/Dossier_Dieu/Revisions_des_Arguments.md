@@ -272,17 +272,17 @@ Le texte jugé n'est pas modifié. Ces points sont à corriger dans une version 
 
 | | Résolus au départ | Résolus à la fin |
 | :--- | ---: | ---: |
-| Contre Dieu | 132 sur 190 | 227 sur 254 |
-| Pour Dieu | 55 sur 65 | 126 sur 139 |
+| Contre Dieu | 132 sur 190 | 232 sur 254 |
+| Pour Dieu | 55 sur 65 | 128 sur 139 |
 
-**Arguments nouveaux : 148** (74 contre, 74 pour), dont 138 jugés.
+**Arguments nouveaux : 156** (82 contre, 74 pour), dont 138 jugés.
 
 | Nouveaux | Réfuté | Affaibli | Ouvert | Tient | Désaccord |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | Contre Dieu | 6 | 23 | 14 | 15 | 6 |
 | Pour Dieu | 18 | 35 | 12 | 7 | 2 |
 
-**Second passage : 85 entrées**, 85 rejugées, 35 verdicts changent. Faits contrôlés : 255, dont 207 exacts, 45 imprécis, 3 faux, 0 non vérifiables. Cartes d'arguments ouverts : 46. Sans élément neuf : 2.
+**Second passage : 85 entrées**, 85 rejugées, 35 verdicts changent. Faits contrôlés : 255, dont 207 exacts, 45 imprécis, 3 faux, 0 non vérifiables. Cartes d'arguments ouverts : 53. Sans élément neuf : 2.
 
 Témoins, part des verdicts redonnés à l’identique :
 
@@ -427,6 +427,11 @@ Témoins, part des verdicts redonnés à l’identique :
 | O-243 | La Torah est donnée pour toujours : aucun prophète ne peut venir l'annuler | Les « pour toujours » de la Torah excluent que Dieu lui-même, par un envoyé, lève un jour certains de ses commandements. |
 | O-247 | Un Dieu qui veut être compris ne laisserait pas ses fidèles aussi divisés | Un Dieu qui veut guider les siens ferait passer, dès cette vie, la clarté sur le salut avant tout autre bien. |
 | O-258 | Le salut dépendrait trop de la chance | Une part de chance resterait dans le verdict éternel, même rendu par un juge qui sait tout et qui donne sa grâce. |
+| O-263 | Nul ne s'est fait lui-même : personne ne peut mériter l'enfer ni le ciel | Pour mériter un sort éternel, il faut avoir choisi soi-même les premiers traits de caractère qui guident nos choix. |
+| O-288 | Des vivants ne pouvaient observer qu’un univers vivable : le constater ne départage rien | Il faut tenir sa propre existence pour déjà connue quand on compare un créateur et le hasard. |
+| O-289 | Un Dieu qui connaît mille choses n’est plus « un à tous égards » | Un savoir sans aucune différence interne ne peut pas distinguer deux choses, comme le cheval et l’homme. |
+| O-292 | Si le devoir est un ordre de Dieu, celui qui n’a rien entendu n’aurait aucun devoir | Celui qui ressent un devoir, sans y reconnaître la parole de quelqu’un, n’a pas reçu d’ordre. |
+| O-293 | Ce qu’une personne libre aurait fait n’est ni vrai ni faux : même Dieu ne peut pas le savoir | Une phrase sur un choix libre jamais fait ne peut être vraie que si quelque chose de réel la rend vraie. |
 | P-007 | L'ordre et la stabilité des lois de la nature | Un esprit pris comme point de départ explique mieux la régularité de la nature que des lois prises comme point de départ. |
 | P-010 | Pourquoi y a-t-il quelque chose plutôt que rien ? | Tout fait qui aurait pu ne pas être a une explication, même l’univers pris en entier. |
 | P-011 | Sans Dieu, pas de devoirs moraux objectifs | Être moralement obligé, c’est toujours être tenu par l’exigence de quelqu’un, et non par une vérité que personne n’adresse. |
@@ -437,6 +442,8 @@ Témoins, part des verdicts redonnés à l’identique :
 | P-089 | Toute limite demande une explication, donc la réalité première n’en a pas (Rasmussen) | Même au niveau premier, un degré précis de puissance réclame une raison, alors qu’une puissance sans limite n’en réclame pas. |
 | P-123 | Rien n’existe sans être un, donc tout dépend d’une source parfaitement simple (Plotin) | L’unité d’une chose composée lui vient d’une source distincte d’elle, et non de sa propre nature. |
 | P-124 | L’existence est une seule réalité, plus ou moins intense, et à son degré pur elle est Dieu (Mulla Sadra) | Exister a des degrés : une chose peut avoir plus ou moins d’existence, et pas seulement plus ou moins de pouvoirs. |
+| P-135 | À Calanda, en 1640, une jambe amputée a été rendue | L’homme amputé à Saragosse en 1637 et l’homme aux deux jambes de Calanda en 1640 sont une seule et même personne. |
+| P-157 | Quand la preuve ne tranche pas et que le choix presse, on a le droit de croire (William James) | Les biens que la foi promet demandent une vraie conviction : agir avec confiance en gardant son doute ne suffit pas. |
 
 ### Rien de neuf trouvé
 

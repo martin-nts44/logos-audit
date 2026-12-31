@@ -50,6 +50,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Si mon existence est déjà acquise, la mesure ne m’apprend rien de plus sur la possibilité de la vie. Le désaccord porte sur le droit de tenir cette existence pour acquise quand on compare les deux hypothèses.
 - **Sources :** S-5754, S-5755, S-5753
 
+### O-288, ce qui décide
+
+- **Prémisses :** Un indice ne favorise une hypothèse que s’il est plus attendu avec elle qu’avec l’autre. ; Un être vivant qui mesure les constantes les trouvera toujours compatibles avec la vie. ; J’étais déjà en vie avant de faire la mesure. ; Le résultat était donc attendu, avec un créateur comme avec le hasard. ; Prémisse que personne ne dit : ma propre existence fait partie de ce que je sais d’avance, et non de ce que les deux hypothèses doivent expliquer.
+- **Prémisse décisive :** Il faut tenir sa propre existence pour déjà connue quand on compare un créateur et le hasard.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Pour Jonathan Weisberg, on peut admettre d’avance « si j’observe, les constantes conviennent », mais pas « j’existe ». Notre existence n’était pas inévitable : elle peut donc nous apprendre quelque chose. La supposer d’avance revient à compter le même fait comme indice et comme donnée de départ.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Elliott Sober accorde que le condamné qui survit au peloton raisonne bien. Mais être en vie au moment du tir ne garantissait pas de l’être après. Moi, si je vis avant de mesurer, les constantes conviennent déjà. La mesure ne pouvait donc rien départager.
+- **Ce qui la rendrait plus probable :** Une règle générale, justifiée sans parler de Dieu, qui oblige à compter tout ce que l’on sait avant une mesure, y compris que l’on est en vie. Elle devrait aussi donner la bonne réponse dans le cas du condamné.
+- **Ce qui la rendrait moins probable :** Des cas ordinaires, vérifiables par des tirages répétés, où celui qui oublie d’expliquer sa propre présence se trompe plus souvent que les autres. Mesurer encore les constantes n’y changerait rien : le désaccord porte sur la règle de raisonnement, pas sur la physique.
+- **Sources de la carte :** S-5755, S-5754, S-5753
+
 ## O-289 Un Dieu qui connaît mille choses n’est plus « un à tous égards »
 
 **Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
@@ -62,6 +72,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** La distinction entre la pluralité des choses connues et celle de celui qui connaît évite la contradiction. Reste à savoir si un savoir sans aucune différence interne a encore un sens, et les deux camps partent ici de prémisses opposées.
 - **Motif du juge 2 :** Connaître plusieurs choses par un seul acte évite de compter un acte par objet. Le désaccord demeure sur la nécessité d’une différence au sein même de cet acte pour que Dieu distingue le cheval de l’homme.
 - **Sources :** S-5756, S-5757, S-5758
+
+### O-289, ce qui décide
+
+- **Prémisses :** Dieu est un à tous égards : rien en lui ne se distingue de rien. ; Dieu connaît beaucoup de choses différentes, au moins leurs genres et leurs espèces. ; Connaître une chose et se connaître soi-même peuvent se penser l’un sans l’autre. ; Ce qui peut se penser séparément n’est pas une seule et même chose. ; Prémisse que personne ne dit : à chaque différence entre les choses connues doit répondre une différence dans celui qui les connaît.
+- **Prémisse décisive :** Un savoir sans aucune différence interne ne peut pas distinguer deux choses, comme le cheval et l’homme.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Ici, le croyant est celui qui tient un Dieu absolument simple, comme Avicenne. Thomas d’Aquin le défend : beaucoup de choses sont comprises, mais par un seul moyen, l’essence divine. En la connaissant, Dieu sait de combien de façons chaque créature peut l’imiter. La pluralité est dans les choses comprises.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** L’autre côté croit aussi en Dieu, mais refuse cette simplicité absolue. Al-Ghazali demande si savoir tous les genres et se savoir soi-même font un seul savoir. Si non, il y a pluralité. Si oui, c’est absurde, car on peut penser l’un sans l’autre. Il préfère des attributs réels, ajoutés à l’essence.
+- **Ce qui la rendrait plus probable :** Une démonstration que tout savoir précis contient autant de différences que les choses qu’il distingue, quel que soit l’esprit qui connaît, et pas seulement pour un esprit humain qui reçoit son savoir des choses.
+- **Ce qui la rendrait moins probable :** Un modèle clair, sans contradiction, où un acte unique et sans parties distingue plusieurs objets. L’image du bâtisseur ne suffit pas, car l’esprit humain n’est pas simple. Aucune observation ne peut trancher : seule l’analyse de ce que veut dire « connaître » le peut.
+- **Sources de la carte :** S-5758, S-5756
 
 ## O-290 Si Dieu seul cause tout, sans intermédiaire, plus rien ne se connaît, pas même un créateur sage
 
@@ -102,6 +122,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 2 :** Le randonneur ignore qui a posé le panneau, mais il reconnaît une consigne. Tout dépend de savoir si une personne qui perçoit un devoir sans y reconnaître la parole de quiconque a tout de même reçu un ordre.
 - **Sources :** S-5762, S-5763
 
+### O-292, ce qui décide
+
+- **Prémisses :** Être moralement obligé, c’est être commandé par Dieu. ; Un ordre est une parole adressée à quelqu’un : s’il n’est pas reçu, il n’oblige pas. ; Certaines personnes cherchent honnêtement et ne croient pas en Dieu. ; Ces personnes ont pourtant de vrais devoirs, et elles le savent. ; Prémisse que personne ne dit : la voix de la conscience, tant qu’on n’y reconnaît la parole de personne, ne compte pas comme un ordre reçu.
+- **Prémisse décisive :** Celui qui ressent un devoir, sans y reconnaître la parole de quelqu’un, n’a pas reçu d’ordre.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** C. Stephen Evans imagine un randonneur perdu qui lit : « Vous ne devez pas quitter ce sentier. » Il ignore qui commande, un État ou un propriétaire. Il peut pourtant se croire obligé, avec raison. La conscience pourrait transmettre un ordre de la même façon, même à celui qui n’en connaît pas l’auteur.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Pour Wes Morriston, donner un ordre, c’est le faire parvenir à son destinataire. Un billet sans signature qui demande de prêter sa voiture n’oblige à rien. Et l’incroyant honnête peut voir dans sa conscience un effet de l’évolution. Dieu n’a donc pas réussi à lui parler.
+- **Ce qui la rendrait plus probable :** Une analyse des ordres ordinaires (loi, armée, famille) montrant qu’aucun n’oblige celui qui ne pouvait pas y voir un ordre. Des enquêtes montrant que les gens vivent le devoir comme un simple sentiment, et non comme un appel, iraient un peu dans ce sens.
+- **Ce qui la rendrait moins probable :** Des cas clairs, admis par les deux camps, où un ordre oblige une personne qui l’a perçu sans savoir que c’en était un. Une étude montrant que le devoir est vécu partout comme une demande venue d’un autre aiderait aussi, sans prouver que cet autre est Dieu.
+- **Sources de la carte :** S-5763, S-5762
+
 ## O-293 Ce qu’une personne libre aurait fait n’est ni vrai ni faux : même Dieu ne peut pas le savoir
 
 **Verdict :** Ouvert (juge 1, Claude : ouvert ; juge 2, Codex : ouvert)
@@ -114,6 +144,16 @@ tags: [recherche, dieu, dossier, contre]
 - **Motif du juge 1 :** L’argument exige que toute vérité ait un support, et le moliniste peut accepter des vérités premières sur les choix imaginaires. Adams parle lui-même d’incompréhension, non de contradiction prouvée.
 - **Motif du juge 2 :** Un choix futur aura lieu, tandis que le choix imaginé ne se produira jamais. La question reste de savoir si ce que Saül aurait fait peut être vrai par soi-même, sans aucun événement qui en décide.
 - **Sources :** S-5764, S-5765
+
+### O-293, ce qui décide
+
+- **Prémisses :** Dieu ne peut savoir que ce qui est vrai. ; Une phrase sur un choix libre jamais fait ne correspond à aucun événement réel. ; Une cause qui imposerait le choix supprimerait la liberté. ; Le caractère et les intentions rendent ce choix probable, jamais certain. ; Prémisse que personne ne dit : une phrase de ce genre ne peut pas être vraie toute seule, sans rien dans la réalité qui la rende vraie.
+- **Prémisse décisive :** Une phrase sur un choix libre jamais fait ne peut être vraie que si quelque chose de réel la rend vraie.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Ici, le croyant est celui qui suit Molina. William Lane Craig répond que rien n’oblige toute vérité à avoir un support réel. Il cite Alvin Plantinga : il est bien plus clair que certaines de ces phrases peuvent être vraies qu’il n’est clair que toute vérité doit être fondée de cette façon.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** L’autre côté refuse la science moyenne, souvent en croyant en Dieu, comme Robert Adams. David a quitté Keïla : aucun siège n’a eu lieu qui rende la phrase vraie. Et un être libre peut agir contre son caractère. Il reste « Saül l’aurait probablement assiégée », ce qui ne donne pas un savoir infaillible.
+- **Ce qui la rendrait plus probable :** Une bonne théorie de la vérité où toute vérité non nécessaire dépend de ce qui existe ou arrive, et qui explique aussi les phrases difficiles, comme « il n’y a pas de licornes » ou celles qui parlent du passé.
+- **Ce qui la rendrait moins probable :** Des vérités admises par tous, non nécessaires, dont on montre qu’elles n’ont aucun support réel. Ou un support précis pour ces phrases, qui n’impose pas le choix. Rien d’observable ne peut trancher : par définition, le choix en question n’a jamais lieu.
+- **Sources de la carte :** S-3339, S-5764, S-5765
 
 ## O-294 Si nos mots n’ont rien de commun avec Dieu, on ne peut plus rien prouver de lui
 

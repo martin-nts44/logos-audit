@@ -76,6 +76,16 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** La jambe cachée explique mal pourquoi deux soignants disent avoir vu l’amputation. Le jugement dépend du crédit accordé à leur identification du patient et à leur récit face à la possibilité d’une erreur ou d’une complaisance, désormais difficiles à vérifier.
 - **Sources :** S-5607, S-5608, S-5609, S-5621, S-5622, S-5623
 
+### P-135, ce qui décide
+
+- **Prémisses :** En 1637, une jambe a été coupée à un jeune homme à l’hôpital de Saragosse. ; Ce jeune homme est Miguel Juan Pellicer, revu ensuite pendant deux ans avec une seule jambe. ; Fin mars 1640, à Calanda, il a de nouveau ses deux jambes. ; Aucune cause naturelle ne rend une jambe coupée. ; Prémisse que personne ne dit : les témoins du procès n’ont ni confondu deux personnes, ni arrangé leur récit une fois le miracle annoncé.
+- **Prémisse décisive :** L’homme amputé à Saragosse en 1637 et l’homme aux deux jambes de Calanda en 1640 sont une seule et même personne.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** Tomás Domingo Pérez reproduit la sentence de 1641. Elle s’appuie sur trois témoins de l’hôpital pour la coupe et l’enterrement de la jambe. Cinq autres disent avoir vu et touché le moignon à Calanda, le soir même. Une jambe repliée ou une confusion de personne s’accorde mal avec ces deux séries.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** Luigi Garlaschelli note qu’un patient ou un mendiant parmi beaucoup d’autres se reconnaît mal après coup. Il évoque un faux infirme, ou un frère ressemblant, car le procès ne cite qu’une sœur sur huit enfants. Il avoue que c’est une supposition, mais elle ne demande rien d’inconnu de la nature.
+- **Ce qui la rendrait plus probable :** Un registre de l’hôpital daté de 1637, avec le nom de Pellicer et l’opération. Ou des restes identifiés dont l’os de la jambe droite porterait la trace d’une coupe à l’endroit décrit, quatre doigts sous le genou.
+- **Ce qui la rendrait moins probable :** Un document d’avant mars 1640 montrant Pellicer avec ses deux jambes à Saragosse, ou un autre amputé soigné à la même date. La preuve qu’un frère lui ressemblait, ou que des témoins se sont accordés avant le procès, irait dans le même sens.
+- **Sources de la carte :** S-5622, S-5608, S-5607
+
 ## P-136 Les Évangiles s’emboîtent sans l’avoir voulu : c’est la marque de témoins
 
 **Verdict :** Ouvert (juge 1, Claude : affaibli ; juge 2, Codex : ouvert)

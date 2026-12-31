@@ -50,6 +50,16 @@ tags: [recherche, dieu, dossier, pour]
 - **Motif du juge 2 :** James admet que certains biens se perdent si l’on attend pour y croire. Reste à décider si la confiance exige alors une conviction ou si l’on peut tenter l’expérience en gardant son doute, comme le permet la règle de Clifford.
 - **Sources :** S-5803, S-5804, S-5805
 
+### P-157, ce qui décide
+
+- **Prémisses :** Les preuves ne tranchent pas la question de Dieu. ; La question est vivante, importante et impossible à éviter : attendre, c’est déjà choisir. ; Craindre l’erreur n’est pas plus sage qu’espérer la vérité. ; Certains biens se perdent si l’on attend des garanties avant de faire confiance. ; Prémisse que personne ne dit : pour obtenir ces biens, il faut croire vraiment, et non seulement essayer en gardant son doute.
+- **Prémisse décisive :** Les biens que la foi promet demandent une vraie conviction : agir avec confiance en gardant son doute ne suffit pas.
+- **Pourquoi un croyant peut raisonnablement garder sa position :** William James part de l’amitié : si j’exige des preuves avant de croire qu’on m’aime, cette affection ne viendra sans doute jamais. La foi préalable aide à faire naître le fait. Si Dieu est une personne, celui qui attend des garanties pourrait perdre sa seule chance de le connaître.
+- **Pourquoi un incroyant peut raisonnablement garder la sienne :** William Clifford, qui parle des croyances en général, sépare agir et croire. On doit souvent agir sur de simples probabilités, sans avoir de quoi croire. C’est même ainsi que l’on obtient des preuves pour plus tard. On peut donc essayer sans se dire convaincu, et sans devenir crédule.
+- **Ce qui la rendrait plus probable :** Des études sur l’amitié, la guérison ou l’effort montrant que la conviction obtient un résultat que la même conduite, menée avec un doute honnête, n’obtient pas. Une raison de penser qu’un Dieu personnel répondrait à la conviction et non à la recherche sincère compterait aussi.
+- **Ce qui la rendrait moins probable :** Des études montrant que l’essai loyal, sans conviction, donne les mêmes liens et les mêmes effets. Des traditions religieuses qui accueillent pleinement celui qui prie en doutant iraient dans ce sens. Mais le bien final, connaître Dieu s’il existe, ne se mesure pas ainsi.
+- **Sources de la carte :** S-5803, S-5804, S-5805
+
 ## P-158 Se souvenir demande une conscience qui dure, et cette conscience est Shiva (Utpaladeva)
 
 **Verdict :** Affaibli (juge 1, Claude : affaibli ; juge 2, Codex : affaibli)
