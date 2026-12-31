@@ -79,6 +79,9 @@ Aussi : « Rectificatif » et sa note, titres des nouveaux lots.
 - O-080 : l'étude de Kinney et Stein est datée 2022, un ancien témoin dit 2021 (alerte du juge Claude).
 - P-017 : affaibli selon Claude, ouvert selon Codex, déjà rejugé cette nuit : reste non résolu.
 
+- R-18 et R-19 ont reçu les mêmes 10 témoins (feuilles faites en même temps) : leur stabilité n'est mesurée qu'une fois, pas deux.
+- P-103 : l'attaquant et le défenseur citaient tous deux Luc 7,48 dans la Bible de Jefferson ; c'est faux (réédition de 1902). Corrigé avant jugement.
+
 ## Choix faits à la place du responsable
 - R-18, R-19 : second passage sur des entrées nouvelles en désaccord (section 6, point 7 de la consigne).
 - Désaccords : 9 traités par une nouvelle version (le désaccord porte sur un fait ou un exemple), 3 par deux entrées resserrées (O-088, O-090, O-172).
