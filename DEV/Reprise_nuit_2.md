@@ -24,31 +24,30 @@ Consigne : `C:\Users\PC\.t3-personal\projects\logos-audit\Consigne_nuit_2.md`. C
 - 01:52 **Quota Claude épuisé** (fenêtre de 5 heures), revenu à 02:20. Environ 30 minutes perdues. Depuis : 4 ou 5 agents à la fois, chaque agent enregistre au fur et à mesure.
 - 02:24 A16 et A17 ajoutés après contrôle, feuille J-05. Avis de Claude sur R-14.
 
+- 02:38 A19 (10 pour) et A20 (4 contre), thèses modestes, ajoutées après contrôle. A21 (10 contre) et A22 (10 pour) écrits, contrôle en cours. Équilibre visé atteint : 40 contre, 40 pour.
+- 02:38 Site : 26 fiches traduites en 9 langues (en es pt de ru zh id tr ar).
+
 ## Feuilles des juges
 | Feuille | Claude | Codex |
 | :--- | :--- | :--- |
-| J-03 (A18, 6), J-04 (A14 et A15, 20) | fait | attend 03:02 |
-| R-12, R-13, R-14 (12 + 10 témoins chacune) | fait | attend 03:02 |
-| J-05 (A16 et A17, 20), R-15 (7 + 10 témoins) | fait | attend 03:02 |
+| J-03 (6), J-04 (20), J-05 (20) | fait | attend 03:02 |
+| R-12, R-13, R-14 (12 + 10 témoins), R-15 (7 + 10 témoins) | fait | attend 03:02 |
+| J-06 (A19 et A20, 14) | en cours | attend 03:02 |
 
 ## En cours (agents lancés, voir _tmp/lots/)
 | Tâche | Sortie attendue | Modèle |
 | :--- | :--- | :--- |
-| A21 contre et A22 pour (10 chacun) | A21.json, A22.json | Sonnet moyen |
-| A19, thèses modestes pour (10) | A19.json | Opus moyen |
-| A20, thèses modestes contre (4) : rendu, valide, PAS ENCORE contrôlé | A20.json | fait |
-| Site : 26 fiches en 8 langues (en es pt de ru zh id tr) ; arabe rangé ; restent ur he hi bn el la syc | data/langues/ | Haiku moyen |
+| Contrôle A21 et A22 (lots rendus et relus) | A21_A22_controles.json | Sonnet moyen |
+| Site : 26 fiches en he ur hi bn el la (reste syc) | data/langues/ | Sonnet bas |
 
 Trois fichiers Lean faits (le maximum) : Caillou, Mal_Possible, Explication_Possible.
 
 ## Prochaine action exacte
-1. R-15 : ajuster le choix, `assembler`, `verifier`, `a_juger`, commit, juge Claude neuf.
-2. A19 et A20 : un vérificateur Sonnet (consigne_controle_2.md), `integrer_lot.mjs`, `nouvelles J-06`, commit, juge Claude neuf.
-3. 03:04 : Codex sur toutes les feuilles en attente. Puis `integrer_nouvelles`, `fiches`, commit.
-4. Ouverts des deux juges : une carte pour chacun (consigne_cartes.md, `revisions.mjs cartes`).
-5. A21 et A22 (pistes prêtes dans _tmp/lots) : Sonnet, seulement si le quota le permet, avant 04:45.
-6. Site : langues restantes, puis seconde série (A16, A17, A19, A20, R-12 à R-15) après Codex.
-7. À dire dans le rapport : un vérificateur a fait un appel gratuit de découverte à Firecrawl, service exclu ; rien payé, rien utilisé.
+1. A21, A22 : `integrer_lot.mjs` avec A21_A22_controles.json, ajouter Objections_Repandues_2 et Preuves_Repandues_2 à 00_INDEX.md, `nouvelles J-07`, commit, juge Claude neuf.
+2. 03:04 : Codex (gpt-6.3-astra, high) sur toutes les feuilles. D'abord R-12 à R-15 et J-03 à J-05, puis J-06 et J-07. Puis `integrer_nouvelles J-NN`, `fiches`, commit.
+3. Ouverts des deux juges : une carte pour chacun (consigne_cartes.md, `revisions.mjs cartes`).
+4. Site : seconde série (tout ce qui est après A18, et R-12 à R-15) : version simple, relecture, tableaux SUJETS, 16 langues, puis catalogue des phrases d'interface.
+5. Rapport, mémoire, journal à partir de 05:30.
 
 ## À traduire à la fin (interface du site)
 « Ce qui décide » ; « Pourquoi un croyant peut garder sa position » ; « Pourquoi un incroyant peut garder la sienne » ; « Ce qui la rendrait plus probable » ; « Ce qui la rendrait moins probable » ; « Élément neuf ».
