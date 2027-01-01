@@ -34,14 +34,14 @@ export const TOUTES: readonly Langue[] = [
   { code: 'hi', nom: 'हिन्दी', francais: 'hindi', html: 'hi', dir: 'ltr', intl: 'hi-u-nu-latn' },
   { code: 'bn', nom: 'বাংলা', francais: 'bengali', html: 'bn', dir: 'ltr', intl: 'bn-u-nu-latn' },
   { code: 'id', nom: 'Bahasa Indonesia', francais: 'indonésien', html: 'id', dir: 'ltr', intl: 'id' },
-  { code: 'ar', attente: true, nom: 'العربية', francais: 'arabe', html: 'ar', dir: 'rtl', intl: 'ar-u-nu-latn' },
-  { code: 'ur', attente: true, nom: 'اردو', francais: 'ourdou', html: 'ur', dir: 'rtl', intl: 'ur-u-nu-latn' },
+  { code: 'ar', nom: 'العربية', francais: 'arabe', html: 'ar', dir: 'rtl', intl: 'ar-u-nu-latn' },
+  { code: 'ur', nom: 'اردو', francais: 'ourdou', html: 'ur', dir: 'rtl', intl: 'ur-u-nu-latn' },
   { code: 'tr', nom: 'Türkçe', francais: 'turc', html: 'tr', dir: 'ltr', intl: 'tr' },
-  { code: 'el', attente: true, nom: 'Ελληνικά', francais: 'grec', html: 'el', dir: 'ltr', intl: 'el' },
+  { code: 'el', nom: 'Ελληνικά', francais: 'grec', html: 'el', dir: 'ltr', intl: 'el' },
   { code: 'he', nom: 'עברית', francais: 'hébreu', html: 'he', dir: 'rtl', intl: 'he' },
-  { code: 'la', attente: true, nom: 'Latina', francais: 'latin', html: 'la', dir: 'ltr', intl: 'fr-FR', mois: 'Ianuarii Februarii Martii Aprilis Maii Iunii Iulii Augusti Septembris Octobris Novembris Decembris'.split(' ') },
+  { code: 'la', nom: 'Latina', francais: 'latin', html: 'la', dir: 'ltr', intl: 'fr-FR', mois: 'Ianuarii Februarii Martii Aprilis Maii Iunii Iulii Augusti Septembris Octobris Novembris Decembris'.split(' ') },
   // L'araméen écrit encore employé (Églises, écoles) est le syriaque classique.
-  { code: 'syc', attente: true, nom: 'ܐܪܡܝܐ', francais: 'araméen (syriaque)', html: 'syc', dir: 'rtl', intl: 'en-GB', mois: 'ܟܢܘܢ ܐܚܪܝ,ܫܒܛ,ܐܕܪ,ܢܝܣܢ,ܐܝܪ,ܚܙܝܪܢ,ܬܡܘܙ,ܐܒ,ܐܝܠܘܠ,ܬܫܪܝܢ ܩܕܝܡ,ܬܫܪܝܢ ܐܚܪܝ,ܟܢܘܢ ܩܕܝܡ'.split(',') },
+  { code: 'syc', nom: 'ܐܪܡܝܐ', francais: 'araméen (syriaque)', html: 'syc', dir: 'rtl', intl: 'en-GB', mois: 'ܟܢܘܢ ܐܚܪܝ,ܫܒܛ,ܐܕܪ,ܢܝܣܢ,ܐܝܪ,ܚܙܝܪܢ,ܬܡܘܙ,ܐܒ,ܐܝܠܘܠ,ܬܫܪܝܢ ܩܕܝܡ,ܬܫܪܝܢ ܐܚܪܝ,ܟܢܘܢ ܩܕܝܡ'.split(',') },
 ];
 /** Les langues que le site montre. */
 export const LANGUES: readonly Langue[] = TOUTES.filter(l => !l.attente);

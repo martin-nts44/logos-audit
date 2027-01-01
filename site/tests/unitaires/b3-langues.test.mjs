@@ -45,9 +45,14 @@ test('l’adresse dit la langue et la version', () => {
   assert.deepEqual(v('/arguments'), ['fr', false, '/arguments', '']);
   assert.deepEqual(v('/simple'), ['fr', true, '/', '/simple']);
   assert.deepEqual(v('/he/simple/arguments/O-001'), ['he', true, '/arguments/O-001', '/he/simple']);
+  assert.deepEqual(v('/syc'), ['syc', false, '/', '/syc']);
   for (const l of TOUTES.filter(l => l.attente)) assert.deepEqual(v(`/${l.code}/arguments`), ['fr', false, `/${l.code}/arguments`, ''], `${l.francais} attend sa relecture`);
   assert.deepEqual(v('/x-source/arguments'), ['fr', false, '/x-source/arguments', ''], 'la fausse langue des contrôles reste fermée');
   assert.deepEqual(v('/simplement'), ['fr', false, '/simplement', '']);
+});
+
+test('les langues demandées par le responsable sont montrées', () => {
+  for (const c of ['ar', 'tr', 'syc', 'he', 'el', 'la']) assert.ok(LANGUES.some(l => l.code === c), c);
 });
 
 // ---------- Rien ne manque ----------
