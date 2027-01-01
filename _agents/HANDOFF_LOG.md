@@ -161,3 +161,7 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 - **Attention :** les branches `jour-arguments-3` et `jour-arguments-4` ajoutent des arguments sans traduction. Avant leur fusion : version simple, puis 16 langues, puis relecture (`site/docs/Langues.md`).
 - **Fichiers touchés :** `data/langues/`, `site/src/lib/langues.ts`, `site/scripts/langues.mjs`, `site/tests/unitaires/b3-langues.test.mjs`, `site/docs/Langues.md`, `MEMOIRE/` (L-047), `_agents/TASK_QUEUE.md`
 - **Question fermée (HUMAIN) :** la branche `cinq-langues` est-elle fusionnée dans `main` et envoyée, ce qui met ces cinq langues en ligne, oui ou non ?
+
+### 2027-01-01 | HUMAIN → CLAUDE | cinq langues mises en ligne
+- **Décision :** « Met en ligne ». La branche `cinq-langues` est fusionnée dans `main` et envoyée : arabe, ourdou, grec, latin et araméen sont montrés sur le site.
+- **Reste :** relire en entier l'anglais, l'espagnol, le portugais, l'allemand et le russe ; traduire les arguments des sessions 3 et 4 avant leur fusion.
