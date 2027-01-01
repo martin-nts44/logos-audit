@@ -155,3 +155,9 @@ Append-only. Format : voir [[PROTOCOL]] §5. Les entrées les plus récentes son
 ### 2026-12-31 (matin) | HUMAIN → CLAUDE | mise en ligne décidée
 - **Décision :** `nuit-arguments-2` est fusionnée dans `main` et envoyée, sans l'arabe, l'ourdou, le grec, le latin et le syriaque.
 - **Fait :** marque `attente` dans `site/src/lib/langues.ts`, tests adaptés (une langue en attente répond 404 et n'est pas proposée), `site/docs/Langues.md`.
+
+### 2027-01-01 | CLAUDE → CODEX, HUMAIN | T-18, suite : les cinq langues cachées
+- **Fait :** arabe, ourdou, grec, latin et syriaque relus en entier (609 fiches et 918 phrases chacun) par un autre Claude que le traducteur, 277 fiches syriaques écrites, 3 556 corrections, contrôle de 20 fiches par langue par CODEX. Erreurs répétées corrigées aussi dans les langues en ligne (« sans doute », grands nombres en hébreu, devise en turc et en hindi). Deux tests nouveaux, commandes `relire` et `corriger`, consigne de relecture. Les cinq langues sont montrées dans la branche `cinq-langues`. Aucun envoi.
+- **Attention :** les branches `jour-arguments-3` et `jour-arguments-4` ajoutent des arguments sans traduction. Avant leur fusion : version simple, puis 16 langues, puis relecture (`site/docs/Langues.md`).
+- **Fichiers touchés :** `data/langues/`, `site/src/lib/langues.ts`, `site/scripts/langues.mjs`, `site/tests/unitaires/b3-langues.test.mjs`, `site/docs/Langues.md`, `MEMOIRE/` (L-047), `_agents/TASK_QUEUE.md`
+- **Question fermée (HUMAIN) :** la branche `cinq-langues` est-elle fusionnée dans `main` et envoyée, ce qui met ces cinq langues en ligne, oui ou non ?
