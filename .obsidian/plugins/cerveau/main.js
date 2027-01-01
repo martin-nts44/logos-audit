@@ -5,12 +5,14 @@
  * 1. lireFichier : une fiche Markdown -> points (O-038, V-04, S-196, la fiche...) et mentions.
  * 2. construire  : tous les fichiers  -> points, liens, catégories.
  * 3. disposer    : catégories         -> positions.
- * 4. VueCerveau  : dessin, souris, recherche.
+ * 4. Journaux    : journaux de Claude Code et de Codex -> ce que font les agents.
+ * 5. Scene       : animations (agents, naissances).
+ * 6. VueCerveau  : dessin, souris, recherche.
  *
  * Rien n'est écrit dans les fiches. Un nouveau fichier, un nouveau titre « ## O-191 ... » ou une
  * nouvelle ligne de source apparaît seul. Pour imposer une catégorie : « categorie: Nom » en tête de fiche.
  */
-const { Plugin, ItemView, setIcon, debounce } = require('obsidian');
+const { Plugin, ItemView, Notice, Platform, setIcon, debounce } = require('obsidian');
 
 const TYPE_VUE = 'cerveau';
 const IGNORER = /^(site|_tmp|node_modules|data)\/|\/node_modules\/|(^|\/)\./;
@@ -54,13 +56,16 @@ const CATEGORIES = [
 ];
 
 const lisible = (s) => s.replace(/^\d+_/, '').replace(/_/g, ' ').trim();
+// Les noms de fichiers n'ont pas d'accents ; les lots « X_2 », « X_3 » vont avec « X ».
+const ACCENTS = { Repandues: 'répandues', Resserrees: 'resserrées', Temoins: 'témoins' };
+const theme = (s) => lisible(s.replace(/_\d+$/, '').replace(/[A-Za-z]+/g, (m) => ACCENTS[m] || m));
 const propre = (s) => s.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').replace(/[*`#]/g, '').trim();
 
 function categorieDe(chemin, imposee) {
   if (imposee) return imposee;
   const m = /\/(Objections|Preuves)_([^/]+)\.md$/.exec(chemin);
   for (const [motif, nom] of CATEGORIES.slice(0, 7)) if (motif.test(chemin)) return nom;
-  if (m) return (m[1] === 'Objections' ? 'Contre : ' : 'Pour : ') + lisible(m[2]);
+  if (m) return (m[1] === 'Objections' ? 'Contre : ' : 'Pour : ') + theme(m[2]);
   for (const [motif, nom] of CATEGORIES.slice(7)) if (motif.test(chemin)) return nom;
   return lisible(chemin.split('/')[0]);
 }
@@ -179,7 +184,7 @@ function construire(fichiers) {
     else (groupes.get(p.cat) || groupes.set(p.cat, []).get(p.cat)).push(p);
   }
   for (const [c, l] of groupes) if (l.length < MIN_GROUPE) { groupes.delete(c); seuls.push(...l); }
-  return { points, liens, groupes, seuls, ponts };
+  return { points, liens, groupes, seuls, ponts, alias };
 }
 
 function hasard(graine) {
@@ -294,8 +299,407 @@ function disposer(g, anciennes) {
   return { R: R + rangs * 11, groupes };
 }
 
-const CLAIR = { fond: '#f5f4ef', lien: '120,112,98', source: '#5b2d91', idee: '#2f45e8', pont: '#22b8dc', texte: '#5d5a52', carte: 'rgba(255,255,255,.88)', titres: ['#2f45e8', '#5b2d91', '#1488c4'] };
-const SOMBRE = { fond: '#15151b', lien: '190,190,215', source: '#9a6be0', idee: '#6478ff', pont: '#38d3f5', texte: '#b9b7c4', carte: 'rgba(33,33,43,.9)', titres: ['#8b9aff', '#b58cf2', '#4fc3ee'] };
+const CLAIR = { fond: '#f5f4ef', lien: '120,112,98', source: '#5b2d91', idee: '#2f45e8', pont: '#22b8dc', texte: '#5d5a52', carte: 'rgba(255,255,255,.88)', plein: '#ffffff', fort: '#2c2a26', titres: ['#2f45e8', '#5b2d91', '#1488c4'] };
+const SOMBRE = { fond: '#15151b', lien: '190,190,215', source: '#9a6be0', idee: '#6478ff', pont: '#38d3f5', texte: '#b9b7c4', carte: 'rgba(33,33,43,.9)', plein: '#21212b', fort: '#eceaf4', titres: ['#8b9aff', '#b58cf2', '#4fc3ee'] };
+
+/* ---------- Agents au travail ----------
+ * Claude Code et Codex tiennent déjà un journal local de chaque session. On en lit la fin, en lecture
+ * seule : les agents n'ont rien à faire ni à savoir. Rien n'est copié, gardé ni envoyé.
+ */
+const AGENT_MUET_MS = 5 * 60 * 1000;
+const COULEURS = { claude: '#e0693e', codex: '#0f9d76' };
+
+/** Ce que fait un outil, en un mot. null : outil interne, sans intérêt ici. */
+function verbeDe(outil, texte) {
+  if (/ToolSearch|TodoWrite|task_status|capabilities|request_secret/i.test(outil)) return null;
+  if (/web_?(search|fetch)|firecrawl|perplexity/i.test(outil)) return 'cherche sur le web';
+  if (/^(Agent|Task)$|delegate_task|thread_send|spawn_agent/i.test(outil)) return 'confie une tâche';
+  if (/^(Edit|MultiEdit|Write|NotebookEdit)$|apply_patch/i.test(outil)) return 'écrit';
+  if (/^(Read|Grep|Glob)$/.test(outil)) return 'lit';
+  if (/bash|powershell|exec|shell/i.test(outil)) {
+    return /writeFile|apply_patch|Set-Content|Out-File|\btee\b|\bcat\s*>|sed -i|git commit/.test(texte) ? 'écrit' : 'consulte';
+  }
+  return 'travaille';
+}
+
+/** Une ligne de journal -> { modele, actions, fin }, ou null. */
+function lireLigne(ligne) {
+  let j;
+  try { j = JSON.parse(ligne); } catch { return null; }
+  const actions = [], ajouter = (outil, entree) => {
+    const texte = typeof entree === 'string' ? entree : JSON.stringify(entree || {});
+    const verbe = verbeDe(outil || '', texte);
+    if (verbe) actions.push({ verbe, texte });
+  };
+  if (j.message && (j.type === 'assistant' || j.type === 'user')) { // Claude Code
+    const c = Array.isArray(j.message.content) ? j.message.content : [];
+    for (const b of c) if (b.type === 'tool_use') ajouter(b.name, b.input);
+    return { modele: j.message.model, actions, fin: j.type === 'assistant' && j.message.stop_reason === 'end_turn' };
+  }
+  const p = j.payload;
+  if (!p) return null;
+  if (j.type === 'turn_context') return { modele: p.model, actions }; // Codex
+  if (j.type === 'event_msg') return { actions, fin: p.type === 'task_complete' || p.type === 'turn_aborted' };
+  if (j.type !== 'response_item') return null;
+  if (/^(custom_tool|function|local_shell)_call$/.test(p.type)) ajouter(p.name || 'shell', p.input || p.arguments || p.action);
+  if (p.type === 'web_search_call') ajouter('web_search', p.action);
+  return { actions };
+}
+
+/** Points du graphe cités par une action : numéros et noms de fiches, six au plus. */
+function ciblesDe(texte, carte) {
+  const vus = new Set(), fiches = [], idees = [], sources = [];
+  const prendre = (cle, liste) => {
+    const p = carte.points.get(carte.alias.get(cle) || cle);
+    if (p && !vus.has(p)) { vus.add(p); liste.push(p); }
+  };
+  const lecon = /MEMOIRE|memoire\.mjs/.test(texte);
+  for (const m of texte.matchAll(/([\w-]+)\.md\b/g)) prendre('fiche:' + m[1], fiches);
+  for (const m of texte.matchAll(REF)) {
+    if (m[1] === 'R') continue;
+    prendre((m[1] === 'L' && lecon ? 'lecon:' : '') + m[0], m[1] === 'S' ? sources : idees);
+  }
+  return [...fiches.slice(0, 2), ...idees, ...sources].slice(0, 6);
+}
+
+/** Suit la fin des journaux qui concernent ce coffre et ses copies de travail (logos-audit-...). */
+class Journaux {
+  constructor(nomCoffre) {
+    this.fs = require('fs'); this.path = require('path');
+    const maison = require('os').homedir();
+    this.nom = nomCoffre.toLowerCase();
+    this.claude = this.path.join(process.env.CLAUDE_CONFIG_DIR || this.path.join(maison, '.claude'), 'projects');
+    this.codex = this.path.join(process.env.CODEX_HOME || this.path.join(maison, '.codex'), 'sessions');
+    this.suivis = new Map();
+    this.hors = new Set();
+    this.recherche = 0;
+  }
+
+  async lister(dossier, garder, profondeur = 0, sortie = []) {
+    let l;
+    try { l = await this.fs.promises.readdir(dossier, { withFileTypes: true }); } catch { return sortie; }
+    for (const e of l) {
+      const p = this.path.join(dossier, e.name);
+      if (e.isDirectory()) { if (garder(e.name, profondeur)) await this.lister(p, garder, profondeur + 1, sortie); }
+      else if (e.name.endsWith('.jsonl')) sortie.push(p);
+    }
+    return sortie;
+  }
+
+  async decouvrir() {
+    const limite = Date.now() - AGENT_MUET_MS;
+    const claude = await this.lister(this.claude, (n, p) => p > 0 || n.toLowerCase().includes(this.nom));
+    // Codex range par jour ; une session reprise reste dans son jour de départ.
+    let codex = [];
+    for (let j = 0; j < 7; j++) {
+      const d = new Date(Date.now() - j * 864e5), deux = (n) => String(n).padStart(2, '0');
+      codex = codex.concat(await this.lister(this.path.join(this.codex, '' + d.getFullYear(), deux(d.getMonth() + 1), deux(d.getDate())), () => false));
+    }
+    for (const [liste, famille] of [[claude, 'claude'], [codex, 'codex']]) {
+      await Promise.all(liste.map(async (f) => {
+        if (this.suivis.has(f) || this.hors.has(f)) return;
+        const s = await this.fs.promises.stat(f).catch(() => null);
+        if (!s || s.mtimeMs < limite) return;
+        if (famille === 'codex') {
+          const debut = (await this.lire(f, 0, Math.min(s.size, 65536))).toString('utf8').toLowerCase();
+          if (!debut.includes(this.nom)) { if (s.size >= 65536) this.hors.add(f); return; }
+        }
+        this.suivis.set(f, { famille, pos: Math.max(0, s.size - 65536), couper: s.size > 65536, vu: Date.now() });
+      }));
+    }
+  }
+
+  async lire(f, debut, taille) {
+    const h = await this.fs.promises.open(f, 'r');
+    try {
+      const b = Buffer.alloc(taille), { bytesRead } = await h.read(b, 0, taille, debut);
+      return b.subarray(0, bytesRead);
+    } finally { await h.close(); }
+  }
+
+  /** Nouvelles lignes depuis le dernier passage : [{ cle, famille, ...lireLigne }]. */
+  async relever() {
+    const t = Date.now(), sortie = [];
+    if (t - this.recherche > 4000) { this.recherche = t; await this.decouvrir(); }
+    await Promise.all([...this.suivis].map(async ([f, s]) => {
+      const info = await this.fs.promises.stat(f).catch(() => null);
+      if (!info || t - s.vu > AGENT_MUET_MS) { this.suivis.delete(f); return; }
+      if (info.size < s.pos) s.pos = 0;
+      if (info.size === s.pos) return;
+      if (info.size - s.pos > 8e6) { s.pos = info.size - 65536; s.couper = true; }
+      const b = await this.lire(f, s.pos, info.size - s.pos).catch(() => null);
+      const fin = b ? b.lastIndexOf(10) : -1;
+      if (fin < 0) return; // ligne pas encore finie
+      s.pos += fin + 1; s.vu = t;
+      const lignes = b.subarray(0, fin).toString('utf8').split('\n');
+      if (s.couper) { lignes.shift(); s.couper = false; }
+      const lus = lignes.map(lireLigne).filter(Boolean);
+      const premier = !s.ouvert;
+      s.ouvert = true;
+      if (premier && lus.length && lus[lus.length - 1].fin) return; // déjà fini avant qu'on regarde
+      for (const e of lus) sortie.push({ cle: f, famille: s.famille, ...e });
+    }));
+    return sortie;
+  }
+}
+
+/** Chemin le plus court de lien en lien. Sans chemin raisonnable : tout droit. */
+function route(de, vers) {
+  if (!de || de === vers) return [vers];
+  const avant = new Map([[de, null]]);
+  let bord = [de];
+  for (let n = 0; n < 7 && bord.length; n++) {
+    const suite = [];
+    for (const p of bord) for (const v of p.voisins) {
+      if (avant.has(v)) continue;
+      avant.set(v, p);
+      if (v === vers) { const c = []; for (let q = v; q !== de; q = avant.get(q)) c.unshift(q); return c; }
+      suite.push(v);
+    }
+    bord = suite;
+  }
+  return [vers];
+}
+
+const doux = (u) => (u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2);
+const rebond = (u) => 1 + 2.7 * Math.pow(u - 1, 3) + 1.7 * Math.pow(u - 1, 2);
+const borne = (x) => Math.max(0, Math.min(1, x));
+const DUREE_NAISSANCE = 1900;
+
+/** Calque au-dessus de la carte : agents, naissances, glissement des groupes. */
+class Scene {
+  constructor(vue, toile) {
+    this.vue = vue; this.toile = toile;
+    this.agents = new Map();
+    this.naissances = []; this.halos = []; this.glisse = null;
+  }
+
+  get active() { return this.agents.size > 0 || this.naissances.length > 0 || this.halos.length > 0 || !!this.glisse; }
+
+  lancer() {
+    if (this.image || !this.active) return;
+    this.image = window.requestAnimationFrame((t) => {
+      this.image = 0;
+      // 60 images par seconde au plus : même vitesse sur tous les écrans, et moins de travail.
+      if (!(t - this.derniere < 15)) { this.derniere = t; this.trame(t); }
+      this.lancer();
+    });
+  }
+
+  arreter() {
+    if (this.image) window.cancelAnimationFrame(this.image);
+    this.image = 0;
+    for (const n of this.naissances) n.p.cache = false;
+    this.naissances = []; this.halos = []; this.glisse = null; this.agents.clear();
+    this.toile.getContext('2d').clearRect(0, 0, this.toile.width, this.toile.height);
+    this.vue.listerAgents();
+  }
+
+  /** Une nouvelle carte remplace l'ancienne : on retrouve les mêmes points et on fait glisser les groupes. */
+  changerCarte(avant, apres) {
+    const meme = (p) => p && apres.points.get(p.cle);
+    for (const a of this.agents.values()) {
+      a.point = meme(a.point) || null;
+      a.file = a.file.map(meme).filter(Boolean); a.chemin = a.chemin.map(meme).filter(Boolean);
+      if (a.seg) { const v = meme(a.seg.vers); if (v) a.seg.vers = v; else a.seg = null; }
+    }
+    this.halos = this.halos.filter((h) => (h.p = meme(h.p)));
+    this.naissances = this.naissances.filter((n) => { n.p = meme(n.p); if (n.p) n.p.cache = true; return n.p; });
+    if (!avant) return;
+    const liste = [];
+    for (const [cle, p] of apres.points) { const q = avant.points.get(cle); if (q && Math.hypot(q.x - p.x, q.y - p.y) > 0.5) liste.push([p, q.x, q.y, p.x, p.y]); }
+    for (const z of apres.groupes) { const q = avant.groupes.find((x) => x.nom === z.nom); if (q) liste.push([z, q.x, q.y, z.x, z.y]); }
+    for (const l of liste) { l[0].x = l[1]; l[0].y = l[2]; }
+    this.glisse = liste.length ? { t0: performance.now(), liste } : null;
+  }
+
+  naitre(points) {
+    const t = performance.now(), pas = Math.min(260, 6000 / points.length);
+    points.forEach((p, i) => { p.cache = true; this.naissances.push({ p, t0: t + 500 + i * pas, mot: points.length <= 12 }); });
+    this.lancer();
+  }
+
+  /** Une ligne de journal devient un déplacement. */
+  recevoir(e) {
+    let a = this.agents.get(e.cle);
+    const t = performance.now();
+    if (!a) {
+      if (e.fin || !e.actions.length && !e.modele) return;
+      const pris = new Set([...this.agents.values()].map((x) => x.nom));
+      const base = this.nommer(e);
+      let nom = base;
+      for (let i = 2; pris.has(nom); i++) nom = base + ' ' + i;
+      // Il entre par le bord, et y reste tant qu'il ne touche à aucune fiche.
+      const angle = hasard(e.cle)() * 6.2832, R = this.vue.carte.R;
+      a = { cle: e.cle, nom, base, famille: e.famille, x: R * Math.cos(angle), y: R * Math.sin(angle), point: null, file: [], chemin: [], seg: null, pause: 0, trace: [], alpha: 0, phase: angle, verbe: 'arrive', cible: '' };
+      this.agents.set(e.cle, a);
+    }
+    if (e.modele && a.base !== this.nommer(e)) { // le modèle est parfois connu après l'arrivée
+      a.base = this.nommer(e);
+      const pris = new Set([...this.agents.values()].filter((x) => x !== a).map((x) => x.nom));
+      a.nom = a.base;
+      for (let i = 2; pris.has(a.nom); i++) a.nom = a.base + ' ' + i;
+    }
+    a.vu = t; a.fin = e.fin ? t : 0;
+    if (e.fin) { a.verbe = 'a fini'; a.cible = ''; }
+    for (const x of e.actions) {
+      a.verbe = x.verbe; a.cible = ''; a.acte = t;
+      const c = ciblesDe(x.texte, this.vue.carte);
+      a.file = a.file.concat(c).slice(-8);
+      if (c.length) a.ecrit = x.verbe === 'écrit';
+    }
+    this.lancer();
+  }
+
+  nommer(e) {
+    const m = /(opus|sonnet|haiku|fable)/i.exec(e.modele || '');
+    return m ? m[1][0].toUpperCase() + m[1].slice(1).toLowerCase() : e.famille === 'codex' ? 'Codex' : 'Claude';
+  }
+
+  avancer(a, t, k) {
+    if (a.fin && t - a.fin > 9000 && !a.seg || t - a.vu > AGENT_MUET_MS) a.part = true;
+    a.alpha = borne(a.alpha + (a.part ? -0.02 : 0.03));
+    if (a.part && !a.alpha) { this.agents.delete(a.cle); return; }
+    if (!a.seg) {
+      if (!a.chemin.length && a.file.length && t > a.pause) a.chemin = route(a.point, a.file.shift());
+      if (a.chemin.length) {
+        const vers = a.chemin.shift(), d = Math.hypot(vers.x - a.x, vers.y - a.y);
+        a.seg = { x: a.x, y: a.y, vers, t0: t, d: Math.max(320, Math.min(1000, 250 + d * k * 1.5)), plie: (hasard(vers.cle)() - 0.5) * 0.3 };
+      }
+    }
+    if (a.seg) {
+      const s = a.seg, u = borne((t - s.t0) / s.d), e = doux(u), c = Math.sin(Math.PI * e) * s.plie;
+      const dx = s.vers.x - s.x, dy = s.vers.y - s.y;
+      a.x = s.x + dx * e - dy * c; a.y = s.y + dy * e + dx * c;
+      if (u >= 1) {
+        a.point = s.vers; a.seg = null;
+        const arret = !a.chemin.length;
+        this.halos.push({ p: a.point, t0: t, coul: COULEURS[a.famille], fort: arret && a.ecrit });
+        if (arret) { a.pause = t + 1100; a.cible = a.point.id || a.point.titre; }
+      }
+    } else if (a.point) { // il tourne doucement autour de son point
+      const r = a.point.r + 9 / k, w = a.phase + t / 900;
+      a.x += (a.point.x + r * Math.cos(w) - a.x) * 0.12; a.y += (a.point.y + r * Math.sin(w) - a.y) * 0.12;
+    }
+    a.trace.push([a.x, a.y]);
+    if (a.trace.length > 26) a.trace.shift();
+  }
+
+  trame(t) {
+    const v = this.vue, { toile } = this, l = toile.clientWidth, h = toile.clientHeight, dpr = window.devicePixelRatio || 1;
+    if (!l || !h || !v.carte) return;
+    if (toile.width !== Math.round(l * dpr) || toile.height !== Math.round(h * dpr)) { toile.width = Math.round(l * dpr); toile.height = Math.round(h * dpr); }
+    if (this.glisse) {
+      const u = borne((t - this.glisse.t0) / 900), e = doux(u);
+      for (const [o, x0, y0, x1, y1] of this.glisse.liste) { o.x = x0 + (x1 - x0) * e; o.y = y0 + (y1 - y0) * e; }
+      if (u >= 1) this.glisse = null;
+      v.dessiner();
+    }
+    const g = toile.getContext('2d'), { x, y, k } = v.vue, C = v.plugin.donnees.sombre ? SOMBRE : CLAIR;
+    const X = (p) => x + p.x * k, Y = (p) => y + p.y * k;
+    g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    g.clearRect(0, 0, l, h);
+
+    this.halos = this.halos.filter((o) => {
+      const u = borne((t - o.t0) / (o.fort ? 1700 : 900)), r = Math.max(4, o.p.r * k);
+      g.strokeStyle = o.coul; g.lineWidth = 2;
+      for (const d of o.fort ? [0, 0.22, 0.44] : [0]) {
+        const w = borne((u - d) / (1 - d));
+        if (w <= 0 || w >= 1) continue;
+        g.globalAlpha = (1 - w) * 0.8;
+        g.beginPath(); g.arc(X(o.p), Y(o.p), r + 3 + w * (o.fort ? 30 : 14), 0, 6.2832); g.stroke();
+      }
+      return u < 1;
+    });
+    g.globalAlpha = 1;
+    this.peindreNaissances(g, C, t, X, Y, k);
+    this.peindreAgents(g, C, t, x, y, k);
+    v.listerAgents();
+  }
+
+  peindreNaissances(g, C, t, X, Y, k) {
+    let finies = false;
+    const mots = [];
+    this.naissances = this.naissances.filter((n) => {
+      const p = n.p, u = (t - n.t0) / DUREE_NAISSANCE;
+      if (u < 0) return true;
+      const px = X(p), py = Y(p), r = Math.max(p.r * k, 2), large = Math.max(38, r * 3), coul = p.pont ? C.pont : C[p.genre];
+      if (u < 1) {
+        // 1. Des étincelles convergent. 2. Le point éclôt. 3. Ses liens poussent vers ses voisins.
+        const conv = borne(u / 0.38), al = hasard(p.cle);
+        g.fillStyle = C.pont;
+        for (let i = 0; conv < 1 && i < 10; i++) {
+          const a = i * 0.6283 + al() + conv * 1.6, d = large * (1 - conv * conv) * (0.6 + 0.4 * al());
+          g.globalAlpha = Math.min(1, conv * 3) * 0.9;
+          g.beginPath(); g.arc(px + d * Math.cos(a), py + d * Math.sin(a), 2, 0, 6.2832); g.fill();
+        }
+        const pousse = doux(borne((u - 0.45) / 0.4));
+        if (pousse > 0) {
+          g.strokeStyle = C.pont; g.lineWidth = 1.3; g.globalAlpha = 0.75 * (1 - borne((u - 0.85) / 0.15));
+          g.beginPath();
+          let i = 0;
+          for (const q of p.voisins) { if (i++ > 24) break; g.moveTo(px, py); g.lineTo(px + (X(q) - px) * pousse, py + (Y(q) - py) * pousse); }
+          g.stroke();
+        }
+        const onde = borne((u - 0.34) / 0.5);
+        if (onde > 0 && onde < 1) {
+          g.strokeStyle = C.pont; g.lineWidth = 2.5 * (1 - onde) + 0.5; g.globalAlpha = 1 - onde;
+          g.beginPath(); g.arc(px, py, r + onde * large, 0, 6.2832); g.stroke();
+        }
+        const taille = u < 0.32 ? 0 : rebond(borne((u - 0.32) / 0.35));
+        if (taille > 0) { g.globalAlpha = 1; g.fillStyle = coul; g.beginPath(); g.arc(px, py, Math.max(r, 5 * (1 - borne((u - 0.7) / 0.3))) * taille, 0, 6.2832); g.fill(); }
+      } else if (p.cache) { p.cache = false; finies = true; }
+      if (n.mot && u > 0.4) mots.push([p, px, py - r - 16, Math.min(borne((u - 0.4) * 5), borne((2.9 - u) * 2))]);
+      return u < (n.mot ? 2.9 : 1);
+    });
+    const pris = [];
+    for (const [p, px, py, a] of mots) {
+      const titre = p.titre.length > 52 ? p.titre.slice(0, 50) + '…' : p.titre;
+      this.pastille(g, C, '+ ' + (p.id ? p.id + '  ' : '') + titre, px, py, C.pont, a, pris);
+    }
+    g.globalAlpha = 1;
+    if (finies) this.vue.dessiner();
+  }
+
+  peindreAgents(g, C, t, x, y, k) {
+    const pris = [];
+    for (const a of [...this.agents.values()]) {
+      this.avancer(a, t, k);
+      const coul = COULEURS[a.famille], px = x + a.x * k, py = y + a.y * k;
+      g.fillStyle = coul;
+      a.trace.forEach(([tx, ty], i) => {
+        const f = (i + 1) / a.trace.length;
+        g.globalAlpha = a.alpha * f * f * 0.45;
+        g.beginPath(); g.arc(x + tx * k, y + ty * k, 1 + 4.5 * f, 0, 6.2832); g.fill();
+      });
+      const bat = 1 + 0.12 * Math.sin(t / 260 + a.phase);
+      g.globalAlpha = a.alpha * 0.22; g.beginPath(); g.arc(px, py, 14 * bat, 0, 6.2832); g.fill();
+      g.globalAlpha = a.alpha; g.beginPath(); g.arc(px, py, 7, 0, 6.2832); g.fill();
+      g.lineWidth = 2; g.strokeStyle = '#fff'; g.stroke();
+      this.pastille(g, C, a.nom + ' · ' + this.etat(a, t), px, py + 24, coul, a.alpha, pris);
+    }
+    g.globalAlpha = 1;
+  }
+
+  etat(a, t) {
+    if (a.fin) return 'a fini';
+    if (!a.seg && !a.file.length && t - (a.acte || a.vu) > 20000) return 'réfléchit';
+    if (a.seg || a.file.length) return a.verbe;
+    return a.cible && /lit|écrit|consulte/.test(a.verbe) ? a.verbe + ' ' + (a.cible.length > 34 ? a.cible.slice(0, 32) + '…' : a.cible) : a.verbe;
+  }
+
+  pastille(g, C, texte, cx, cy, coul, alpha, pris) {
+    if (cx < 0 || cy < 0 || cx > this.toile.clientWidth || cy > this.toile.clientHeight + 24) return;
+    g.font = '600 11px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    const L = g.measureText(texte).width + 16, H = 20;
+    cx = Math.max(L / 2 + 4, Math.min(this.toile.clientWidth - L / 2 - 4, cx));
+    for (let i = 0; i < 12 && pris.some((q) => Math.abs(q[0] - cx) < (q[2] + L) / 2 && Math.abs(q[1] - cy) < H + 2); i++) cy += H + 2;
+    pris.push([cx, cy, L]);
+    g.globalAlpha = alpha; g.fillStyle = C.plein; g.strokeStyle = coul; g.lineWidth = 1.2;
+    g.beginPath(); g.roundRect(cx - L / 2, cy - H / 2, L, H, 10); g.fill(); g.stroke();
+    g.fillStyle = C.fort; g.fillText(texte, cx, cy + 0.5);
+  }
+}
 
 class VueCerveau extends ItemView {
   constructor(leaf, plugin) {
@@ -313,6 +717,7 @@ class VueCerveau extends ItemView {
     c.empty();
     c.addClass('cerveau');
     this.toile = c.createEl('canvas');
+    this.scene = new Scene(this, c.createEl('canvas', { cls: 'cerveau-calque' }));
     const barre = c.createDiv('cerveau-barre');
     this.champ = barre.createEl('input', { type: 'search', placeholder: 'Chercher une idée, une source…' });
     this.bouton(barre, 'maximize', 'Tout voir', () => { this.fermerPanneau(); this.cadrer(); });
@@ -321,6 +726,12 @@ class VueCerveau extends ItemView {
       this.plugin.sauver();
       this.dessiner();
     });
+    this.boutonAnim = this.bouton(barre, 'sparkles', 'Animations', () => {
+      this.plugin.donnees.animer = !this.plugin.donnees.animer;
+      this.plugin.sauver();
+      this.reglerAnimations();
+    });
+    this.equipe = c.createDiv('cerveau-equipe');
     this.panneau = c.createDiv('cerveau-panneau');
     this.bulle = c.createDiv('cerveau-bulle');
     this.legende = c.createDiv('cerveau-legende');
@@ -353,20 +764,83 @@ class VueCerveau extends ItemView {
     this.registerDomEvent(this.toile, 'pointercancel', () => { tire = null; });
     this.registerDomEvent(this.toile, 'pointerleave', () => this.survoler(-1e6, -1e6));
     this.majCarte();
+    this.reglerAnimations();
+    this.registerInterval(window.setInterval(() => this.suivreAgents(), 1000));
+  }
+
+  get visible() { return !document.hidden && this.contentEl.isShown(); }
+
+  reglerAnimations() {
+    const oui = this.plugin.donnees.animer;
+    this.boutonAnim.toggleClass('cerveau-actif', oui);
+    this.boutonAnim.setAttribute('aria-pressed', String(oui));
+    if (!oui) { this.scene.arreter(); this.dessiner(); }
+  }
+
+  /** Une fois par seconde, et seulement si la carte est sous les yeux. */
+  async suivreAgents() {
+    if (!this.plugin.donnees.animer || !this.visible || !this.carte || this.releve) return;
+    this.feterNaissances();
+    if (!Platform.isDesktopApp) return;
+    this.releve = true;
+    try {
+      this.journaux = this.journaux || new Journaux(this.app.vault.adapter.getBasePath().split(/[\\/]/).pop());
+      for (const e of await this.journaux.relever()) this.scene.recevoir(e);
+    } catch (e) {
+      console.error('Cerveau : journaux des agents illisibles', e);
+    } finally { this.releve = false; }
+  }
+
+  /** Les points nés pendant que la carte était cachée attendent qu'on la regarde. */
+  feterNaissances() {
+    const l = this.plugin.aFeter.map((c) => this.carte.points.get(c)).filter(Boolean);
+    this.plugin.aFeter = [];
+    if (!l.length) return;
+    this.scene.naitre(l);
+    this.dessiner();
+    if (l.length > 12) new Notice(l.length + ' nouveaux points dans le cerveau');
+  }
+
+  /** Liste des agents présents ; un clic va voir l'agent. */
+  listerAgents() {
+    const t = performance.now(), l = [...this.scene.agents.values()].filter((a) => !a.part);
+    const cle = l.map((a) => a.nom + this.scene.etat(a, t)).join('|');
+    if (cle === this.cleEquipe) return;
+    this.cleEquipe = cle;
+    const haut = this.equipe.offsetHeight;
+    this.equipe.empty();
+    if (!l.length) { this.dessiner(); return; }
+    this.equipe.createEl('strong', { text: l.length + (l.length > 1 ? ' agents au travail' : ' agent au travail') });
+    for (const a of l.slice(0, 8)) {
+      const b = this.equipe.createEl('button');
+      b.createSpan().style.background = COULEURS[a.famille];
+      b.createEl('b', { text: a.nom });
+      b.appendText(' ' + this.scene.etat(a, t));
+      b.addEventListener('pointerdown', () => this.viser(a.x, a.y, 130)); // pas « click » : la liste se redessine
+    }
+    if (l.length > 8) this.equipe.createEl('strong', { text: '+ ' + (l.length - 8) + ' sur la carte' });
+    if (this.equipe.offsetHeight !== haut) this.dessiner();
   }
 
   bouton(parent, icone, nom, action) {
     const b = parent.createEl('button', { attr: { 'aria-label': nom } });
     setIcon(b, icone);
     b.addEventListener('click', action);
+    return b;
   }
 
   onResize() { if (this.navigation) this.dessiner(); else this.cadrer(); }
 
   /** Appelé après chaque relecture du coffre. Garde le zoom et la recherche en cours. */
   majCarte() {
+    const avant = this.carte;
     this.carte = this.plugin.carte;
     if (!this.toile || !this.carte) return;
+    if (this.plugin.donnees.animer) {
+      this.scene.changerCarte(avant, this.carte);
+      if (this.visible) this.feterNaissances();
+      this.scene.lancer();
+    }
     this.survol = null;
     if (this.champ.value) this.chercher(this.champ.value);
     else if (this.categorie) this.ouvrirCategorie(this.carte.groupes.find((x) => x.nom === this.categorie), false);
@@ -496,7 +970,7 @@ class VueCerveau extends ItemView {
     g.fillStyle = C.fond; g.fillRect(0, 0, l, h);
     g.setTransform(dpr * k, 0, 0, dpr * k, dpr * x, dpr * y);
 
-    const visibles = carte.liens;
+    const visibles = carte.liens.filter(([a, b]) => !a.cache && !b.cache);
     const vif = this.survol, zone = this.trouves;
     const trait = (filtre) => { g.beginPath(); for (const [a, b] of visibles) if (filtre(a, b)) { g.moveTo(a.x, a.y); g.lineTo(b.x, b.y); } g.stroke(); };
     const dedans = (a, b) => a.groupe && a.groupe === b.groupe && !a.pont && !b.pont;
@@ -521,6 +995,7 @@ class VueCerveau extends ItemView {
     const allume = (p) => (vif ? p === vif || vif.voisins.has(p) : zone ? zone.has(p) : true);
     const lots = new Map();
     for (const p of carte.points.values()) {
+      if (p.cache) continue; // en train de naître, dessiné par la scène
       const coul = p.pont ? C.pont : C[p.genre];
       const cle = coul + (allume(p) ? '|1' : '|0.16');
       (lots.get(cle) || lots.set(cle, []).get(cle)).push(p);
@@ -535,7 +1010,7 @@ class VueCerveau extends ItemView {
     g.globalAlpha = 1;
     // Ajouts des trois derniers jours : cerclés.
     g.strokeStyle = C.pont; g.lineWidth = 2 / k;
-    for (const p of carte.points.values()) if (p.nouveau) { g.beginPath(); g.arc(p.x, p.y, p.r + 2.5 / k, 0, 6.2832); g.stroke(); }
+    for (const p of carte.points.values()) if (p.nouveau && !p.cache) { g.beginPath(); g.arc(p.x, p.y, p.r + 2.5 / k, 0, 6.2832); g.stroke(); }
     if (vif) {
       g.strokeStyle = C.pont; g.lineWidth = 1.3 / k; g.globalAlpha = 0.75;
       g.beginPath(); for (const v of vif.voisins) { g.moveTo(vif.x, vif.y); g.lineTo(v.x, v.y); } g.stroke();
@@ -570,7 +1045,10 @@ class VueCerveau extends ItemView {
   }
 
   etiqueter(g, C, l, h) {
-    const { x, y, k } = this.vue, pris = [];
+    const { x, y, k } = this.vue;
+    // Place déjà prise par la barre, la légende et la liste des agents.
+    const pris = [this.champ.parentElement, this.legende, this.equipe].filter((e) => e.offsetHeight)
+      .map((e) => ({ x: e.offsetLeft, y: e.offsetTop, l: e.offsetWidth, h: e.offsetHeight }));
     const disques = this.carte.groupes.map((z) => ({ z, x: x + z.x * k, y: y + z.y * k, r: z.r * k }));
     this.etiquettes = [];
     disques.forEach((d, i) => {
@@ -628,13 +1106,14 @@ class VueCerveau extends ItemView {
     this.legende.createDiv({ text: c.points.size.toLocaleString('fr-FR') + ' points · ' + c.liens.length.toLocaleString('fr-FR') + ' liens' });
   }
 
-  async onClose() { if (this.image) window.cancelAnimationFrame(this.image); this.image = 0; }
+  async onClose() { this.scene.arreter(); if (this.image) window.cancelAnimationFrame(this.image); this.image = 0; }
 }
 
 class Cerveau extends Plugin {
   async onload() {
-    this.donnees = Object.assign({ sombre: false, positions: null, vus: null }, await this.loadData());
+    this.donnees = Object.assign({ sombre: false, animer: true, positions: null, vus: null }, await this.loadData());
     this.lus = new Map();
+    this.aFeter = [];
     this.registerView(TYPE_VUE, (leaf) => new VueCerveau(leaf, this));
     this.addRibbonIcon('brain', 'Ouvrir le cerveau', () => this.montrer());
     this.addCommand({ id: 'ouvrir', name: 'Ouvrir le cerveau', callback: () => this.montrer() });
@@ -683,9 +1162,11 @@ class Cerveau extends Plugin {
   async assembler() {
     const g = construire([...this.lus.values()].sort((a, b) => (a.chemin < b.chemin ? -1 : 1)));
     const d = disposer(g, this.donnees.positions);
-    const maintenant = Date.now(), avant = this.donnees.vus, vus = {};
+    // Un point retiré puis remis (changement de branche) n'est pas nouveau : on garde les anciens.
+    const maintenant = Date.now(), avant = this.donnees.vus, vus = { ...avant };
     for (const [cle, p] of g.points) {
       vus[cle] = avant ? avant[cle] ?? maintenant : 0; // premier lancement : rien n'est « nouveau »
+      if (avant && !(cle in avant)) this.aFeter.push(cle);
       p.nouveau = maintenant - vus[cle] < NOUVEAU_MS;
     }
     this.donnees.vus = vus;
@@ -699,4 +1180,4 @@ class Cerveau extends Plugin {
 }
 
 module.exports = Cerveau;
-module.exports.interne = { lireFichier, construire, disposer, IGNORER };
+module.exports.interne = { lireLigne, ciblesDe, route, Journaux, lireFichier, construire, disposer, IGNORER };
