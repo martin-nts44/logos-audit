@@ -6,6 +6,8 @@
  *   node scripts/langues.mjs catalogue               relit tout le site construit et met à jour la liste des phrases de l'interface
  *   node scripts/langues.mjs exporter <code> <dossier>   écrit ce qui reste à faire pour cette version, en petits fichiers
  *   node scripts/langues.mjs ranger <code> <dossier>     contrôle les fichiers rendus (rendu_*.json) et les range dans data/langues
+ *   node scripts/langues.mjs relire <code> <dossier> [O-012 P-003…]   écrit le français et la traduction côte à côte, pour une relecture
+ *   node scripts/langues.mjs corriger <code> <dossier> [essai]        applique les corrections rendues (corr_*.json) ; « essai » contrôle sans écrire
  *
  * <code> : fr-simple, en, ar… (src/lib/langues.ts).
  */
@@ -69,7 +71,7 @@ function etat(code) {
   return { perimes, absents, aFaire, fautes };
 }
 
-const [ordre = 'verifier', code, dossier] = process.argv.slice(2);
+const [ordre = 'verifier', code, dossier, ...suite] = process.argv.slice(2);
 const executer = {
   verifier() {
     let mal = 0;
@@ -130,6 +132,34 @@ const executer = {
     ecrire(fichier(code, 'contenu'), trier(contenu));
     ecrire(fichier(code, 'interface'), trier(phrases));
     console.log(`${code} : ${n} textes rangés, ${refus.length} refusés.`);
+    for (const r of refus.slice(0, 40)) console.log('  ' + r);
+    if (refus.length) process.exitCode = 1;
+  },
+  relire() {
+    if (!VERSIONS.includes(code) || code === SIMPLE || !dossier) throw new Error('Usage : relire <code> <dossier> [numéros]');
+    mkdirSync(dossier, { recursive: true });
+    const simple = lire(SIMPLE, 'contenu'), simples = lire(SIMPLE, 'interface'), t = lire(code, 'contenu'), ph = lire(code, 'interface'), cat = catalogue();
+    const ids = (suite.length ? suite : Object.keys(simple)).filter(id => t[id]), cles = suite.length ? [] : Object.keys(cat).filter(k => ph[k]);
+    const lots = (nom, l, n) => { for (let i = 0; i * n < l.length; i++) writeFileSync(resolve(dossier, `${nom}_${String(i + 1).padStart(2, '0')}.txt`), l.slice(i * n, (i + 1) * n).join('\n')); };
+    lots('fiches', ids.map(id => `### ${id}\n${['t', 'a', 'r', 'q'].filter(c => simple[id][c]).map(c => `FR ${c}: ${simple[id][c]}\n${code.toUpperCase()} ${c}: ${t[id][c]}\n`).join('')}`), 30);
+    lots('phrases', cles.map((k, i) => `### P${i + 1} (${cat[k].page})\nFR: ${simples[k] ?? k}\n${code.toUpperCase()}: ${ph[k]}\n`), 230);
+    ecrire(resolve(dossier, 'cles_relecture.json'), cles);
+    console.log(`${code} : ${ids.length} fiches et ${cles.length} phrases à relire, dans ${dossier}. Consigne : data/langues/consigne_relecture.md`);
+  },
+  corriger() {
+    if (!VERSIONS.includes(code) || code === SIMPLE || !dossier) throw new Error('Usage : corriger <code> <dossier> [essai]');
+    const simple = lire(SIMPLE, 'contenu'), t = lire(code, 'contenu'), ph = lire(code, 'interface'), cles = JSON.parse(readFileSync(resolve(dossier, 'cles_relecture.json'), 'utf8')), refus = [];
+    let n = 0;
+    for (const f of readdirSync(dossier).filter(f => /^corr_.*\.json$/.test(f)).sort()) for (const x of JSON.parse(readFileSync(resolve(dossier, f), 'utf8'))) {
+      const k = /^P\d+$/.test(x.id) ? cles[Number(x.id.slice(1)) - 1] : null, avant = (k ? ph[k] : t[x.id]?.[x.c])?.normalize('NFC'), de = (x.de ?? '').normalize('NFC');
+      const morceaux = avant && de ? avant.split(de) : [], apres = morceaux.join((x.vers ?? '').normalize('NFC'));
+      const mal = !avant ? 'texte inconnu' : morceaux.length !== 2 ? `extrait trouvé ${Math.max(0, morceaux.length - 1)} fois` : defaut(code, k ?? simple[x.id][x.c], apres);
+      if (mal) { refus.push(`${f} ${x.id} ${x.c ?? ''} : ${mal}`); continue; }
+      if (k) ph[k] = apres; else t[x.id][x.c] = apres;
+      n++;
+    }
+    if (!suite.includes('essai')) { ecrire(fichier(code, 'contenu'), t); ecrire(fichier(code, 'interface'), ph); }
+    console.log(`${code} : ${n} corrections ${suite.includes('essai') ? 'bonnes, rien d’écrit' : 'appliquées'}, ${refus.length} refusées.`);
     for (const r of refus.slice(0, 40)) console.log('  ' + r);
     if (refus.length) process.exitCode = 1;
   },
