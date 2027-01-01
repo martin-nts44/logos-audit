@@ -72,6 +72,24 @@ test('chaque traduction est dans la bonne écriture et garde ses repères', () =
   assert.deepEqual(mal.slice(0, 20), []);
 });
 
+test('de droite à gauche, un grand nombre ne se coupe pas', () => {
+  // « 603 550 » avec une espace simple s'affiche « 550 603 » en arabe ou en hébreu. Écrire « 603,550 ».
+  const mal = [];
+  for (const l of LANGUES.filter(l => l.dir === 'rtl')) for (const nom of ['contenu', 'interface']) for (const [k, x] of Object.entries(lire(l.code, nom))) {
+    for (const t of typeof x === 'string' ? [x] : ['t', 'a', 'r', 'q'].map(c => x[c] ?? '')) if (/(?<![\d.,])\d{1,3}(?: \d{3})+(?!\d)/.test(t)) mal.push(`${l.code} ${k.slice(0, 60)}`);
+  }
+  assert.deepEqual(mal.slice(0, 20), []);
+});
+test('« sans doute » veut dire « probablement », jamais « certainement »', () => {
+  const certain = { en: /undoubtedly|without (a )?doubt/i, es: /sin duda/i, pt: /sem dúvida/i, de: /zweifellos|ohne Zweifel/i, ru: /без сомнения|несомненно/i, la: /sine dubio|procul dubio/i, ar: /بلا شك|دون شك/, el: /χωρίς αμφιβολία|αναμφίβολα/i, ur: /بلا ?شبہ|بے شک/, tr: /şüphesiz|kuşkusuz/i, he: /ללא ספק|בלי ספק/ };
+  const simple = lire(SIMPLE, 'contenu'), mal = [];
+  for (const [code, re] of Object.entries(certain)) for (const [id, x] of Object.entries(lire(code, 'contenu'))) for (const c of ['t', 'a', 'r', 'q']) {
+    const fr = simple[id]?.[c] ?? '';
+    if (/sans doute/i.test(fr) && !/aucun doute|certain/i.test(fr) && re.test(x[c] ?? '')) mal.push(`${code} ${id} ${c}`);
+  }
+  assert.deepEqual(mal, []);
+});
+
 test('chaque langue dit que le texte complet est en français', () => {
   // Une traduction trop libre écrivait « en portugais » : le lecteur ouvrait un texte qu'il ne pouvait pas lire.
   const francais = { en: /French/, es: /francés/, pt: /francês/, de: /Französisch/, ru: /французск/, zh: /法语|法文/, hi: /फ़्रेंच/, bn: /ফরাসি/, id: /Prancis/, ar: /فرنسية/, ur: /فرانسیسی/, tr: /Fransızca/, el: /γαλλικά/, he: /צרפתית/, la: /Gallic/, syc: /ܦܪܢ/ };
