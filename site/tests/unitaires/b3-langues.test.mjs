@@ -45,9 +45,14 @@ test('l’adresse dit la langue et la version', () => {
   assert.deepEqual(v('/arguments'), ['fr', false, '/arguments', '']);
   assert.deepEqual(v('/simple'), ['fr', true, '/', '/simple']);
   assert.deepEqual(v('/he/simple/arguments/O-001'), ['he', true, '/arguments/O-001', '/he/simple']);
+  assert.deepEqual(v('/syc'), ['syc', false, '/', '/syc']);
   for (const l of TOUTES.filter(l => l.attente)) assert.deepEqual(v(`/${l.code}/arguments`), ['fr', false, `/${l.code}/arguments`, ''], `${l.francais} attend sa relecture`);
   assert.deepEqual(v('/x-source/arguments'), ['fr', false, '/x-source/arguments', ''], 'la fausse langue des contrôles reste fermée');
   assert.deepEqual(v('/simplement'), ['fr', false, '/simplement', '']);
+});
+
+test('les langues demandées par le responsable sont montrées', () => {
+  for (const c of ['ar', 'tr', 'syc', 'he', 'el', 'la']) assert.ok(LANGUES.some(l => l.code === c), c);
 });
 
 // ---------- Rien ne manque ----------
@@ -65,6 +70,24 @@ test('chaque traduction est dans la bonne écriture et garde ses repères', () =
     for (const [id, x] of Object.entries(lire(code, 'contenu'))) for (const c of ['t', 'a', 'r', 'q']) if (simple[id]?.[c]) { const d = defaut(code, simple[id][c], x[c]); if (d) mal.push(`${code} ${id} ${c} : ${d}`); }
   }
   assert.deepEqual(mal.slice(0, 20), []);
+});
+
+test('de droite à gauche, un grand nombre ne se coupe pas', () => {
+  // « 603 550 » avec une espace simple s'affiche « 550 603 » en arabe ou en hébreu. Écrire « 603,550 ».
+  const mal = [];
+  for (const l of LANGUES.filter(l => l.dir === 'rtl')) for (const nom of ['contenu', 'interface']) for (const [k, x] of Object.entries(lire(l.code, nom))) {
+    for (const t of typeof x === 'string' ? [x] : ['t', 'a', 'r', 'q'].map(c => x[c] ?? '')) if (/(?<![\d.,])\d{1,3}(?: \d{3})+(?!\d)/.test(t)) mal.push(`${l.code} ${k.slice(0, 60)}`);
+  }
+  assert.deepEqual(mal.slice(0, 20), []);
+});
+test('« sans doute » veut dire « probablement », jamais « certainement »', () => {
+  const certain = { en: /undoubtedly|without (a )?doubt/i, es: /sin duda/i, pt: /sem dúvida/i, de: /zweifellos|ohne Zweifel/i, ru: /без сомнения|несомненно/i, la: /sine dubio|procul dubio/i, ar: /بلا شك|دون شك/, el: /χωρίς αμφιβολία|αναμφίβολα/i, ur: /بلا ?شبہ|بے شک/, tr: /şüphesiz|kuşkusuz/i, he: /ללא ספק|בלי ספק/ };
+  const simple = lire(SIMPLE, 'contenu'), mal = [];
+  for (const [code, re] of Object.entries(certain)) for (const [id, x] of Object.entries(lire(code, 'contenu'))) for (const c of ['t', 'a', 'r', 'q']) {
+    const fr = simple[id]?.[c] ?? '';
+    if (/sans doute/i.test(fr) && !/aucun doute|certain/i.test(fr) && re.test(x[c] ?? '')) mal.push(`${code} ${id} ${c}`);
+  }
+  assert.deepEqual(mal, []);
 });
 
 test('chaque langue dit que le texte complet est en français', () => {

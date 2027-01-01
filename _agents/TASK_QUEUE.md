@@ -114,6 +114,7 @@ Demande directe de l'humain le 2026-12-29 : fusion dans `main`, peintures pour i
 
 ### T-18 (CLAUDE, session 10)
 Demande directe de l'humain le 2026-12-31 : un bouton pour une version simple de tout le site, des boutons de langue (langues les plus parlées, arabe, turc, araméen, hébreu, grec, latin), une règle permanente pour les ajouts futurs, et plus de 25 tableaux dans les fiches, philosophiques et accordés au sujet et à la religion. Mode d'emploi : `site/docs/Langues.md`. Travail dans la branche locale `langues-et-version-simple`, sans envoi.
+Suite le 2027-01-01, à la demande de l'humain (« Fais les langues encore non présente sur le site ») : arabe, ourdou, grec, latin et syriaque relus en entier, syriaque complété, marque `attente` retirée. Branche locale `cinq-langues`, partie de `main`.
 
 ### T-19 (CLAUDE, session 11)
 [[Revisions_des_Arguments]], sections 3 et 4. Demande directe de l'humain le 2026-12-31, qui dort : aucune question posée, choix prudents notés dans `DEV/Reprise_nuit_2.md`. Pour cette session seulement, l'humain lève les points 5, 6 et 7 de la section 4 du protocole pour les arguments, et autorise un second passage. CLAUDE écrit scripts et Lean, CODEX juge. Copie séparée (`D:\logos-audit-nuit-2`, branche `nuit-arguments-2`), aucun envoi.

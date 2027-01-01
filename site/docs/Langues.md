@@ -42,9 +42,20 @@ npm run build && npm test
 
 Dans une page : un texte normal n'a rien de spécial à faire. `data-brut` marque ce qui ne se traduit pas (nom d'auteur, texte de visiteur). Éviter les phrases assemblées (« Verdict : X, de Y ») : mettre chaque partie dans son `<span>`.
 
-## Langues traduites mais pas montrées
+## Cacher une langue
 
-L’arabe, l’ourdou, le grec, le latin et le syriaque portent la marque `attente: true` dans `src/lib/langues.ts` (décision du 2026-12-31 : trop peu relus). Leurs textes restent dans `data/langues`, `exporter` et `ranger` marchent, mais leurs adresses n’existent pas et le menu ne les propose pas. Pour en publier une : finir sa relecture, puis retirer la marque.
+La marque `attente: true`, dans `src/lib/langues.ts`, garde les textes d’une langue mais retire ses adresses et son bouton. L’arabe, l’ourdou, le grec, le latin et le syriaque l’ont portée du 31 décembre 2026 au 1er janvier 2027, le temps d’être relus en entier. Aucune langue ne la porte aujourd’hui.
+
+## Relire une traduction
+
+```bash
+node scripts/langues.mjs relire ar _tmp/r_ar              # français et arabe côte à côte, par lots de 30 fiches
+node scripts/langues.mjs relire ar _tmp/r_ar O-490 P-201  # seulement ces fiches
+node scripts/langues.mjs corriger ar _tmp/r_ar essai      # contrôle les corr_*.json sans rien écrire
+node scripts/langues.mjs corriger ar _tmp/r_ar            # les applique
+```
+
+Le relecteur n’est jamais le traducteur. Sa consigne, avec les pièges connus et les mots fixés : `data/langues/consigne_relecture.md`. Une erreur qui revient se cherche ensuite par script dans toutes les langues.
 
 ## Écrire la version simple
 
@@ -92,12 +103,33 @@ Environ 220 fiches ajoutées ou refaites par langue, traduites par Claude (Haiku
 | Espagnol, portugais | pas d’échantillon | lots 1 à 3 sur 7 ; aucune |
 | Grec, latin | pas d’échantillon | lot 1 sur 7 ; 3 et aucune rangée |
 
-Un lot compte 30 fiches. Le relecteur était plus sévère sur l’échantillon que sur les lots : les deux colonnes ne se comparent pas. **À faire avant de se fier à ces langues : relire l’arabe et l’ourdou (lots 4 à 7), le grec et le latin (lots 2 à 7), puis les langues d’Europe (lots 4 à 7). Claude, lecteur rapide, y a trouvé bien moins d’erreurs que Codex : ce n’est pas une garantie.** Le contrôle des mots à deux sens est utile : « violer un devoir » était devenu un viol en cinq langues (P-011).
+Un lot compte 30 fiches. Le relecteur était plus sévère sur l’échantillon que sur les lots : les deux colonnes ne se comparent pas. **À faire : relire en entier l’anglais, l’espagnol, le portugais, l’allemand et le russe. Claude, lecteur rapide, y a trouvé bien moins d’erreurs que Codex : ce n’est pas une garantie.** Le contrôle des mots à deux sens est utile : « violer un devoir » était devenu un viol en cinq langues (P-011).
+
+### Relecture complète de cinq langues, 1er janvier 2027
+
+Essai d’abord : les mêmes 24 fiches, en arabe et en latin, données à trois relecteurs. Erreurs de sens vues : Codex 67, Claude Opus 54, Claude Sonnet 30. **Aucun relecteur seul n’en voit beaucoup plus de la moitié** (estimation tirée de ce qu’ils ont trouvé en commun). Claude Opus a donc relu les 609 fiches et les 918 phrases de l’interface, puis Codex a mesuré ce qui restait, sur 20 autres fiches.
+
+| Langue | Corrections appliquées | Fiches avec une erreur de sens, avant | Après, selon Codex |
+| :--- | ---: | ---: | ---: |
+| Arabe | 542 | 13 sur 24 | 3 sur 20 |
+| Latin | 858 | 17 sur 24 | 3 sur 20 |
+| Grec | 528 | pas mesuré | 1 sur 20 |
+| Ourdou | 735 | pas mesuré | 5 sur 20 |
+| Araméen (syriaque) | 893 | pas mesuré | 7 sur 20 (Codex dit sa confiance moyenne) |
+
+Les deux mesures ne se comparent pas tout à fait : la seconde consigne demandait de ne pas compter les nuances de style. Les erreurs trouvées dans cet échantillon sont corrigées aussi. Il en reste donc ailleurs : environ une fiche sur huit en arabe, latin et grec, une sur quatre en ourdou, une sur trois en araméen.
+
+Trouvé en chemin, et corrigé partout :
+- **« Sans doute »** était devenu « certainement » en latin, et dans 29 champs déjà en ligne (espagnol, portugais, allemand, russe). Un test le refuse maintenant.
+- **« 603 550 » s’affichait « 550 603 »** en arabe, en ourdou et en hébreu, à cause d’une espace simple. Un test le refuse maintenant.
+- **« Incroyant »** se lisait « malhonnête » en ourdou, et « infidèle » en grec.
+- **La devise du site** était un ordre (« Crois ! ») en arabe, en turc et en hindi.
 
 ## Limites
 
 - Des IA ont écrit et traduit ces textes. Aucune personne parlant ces langues ne les a relus. Chaque page étrangère le dit.
 - Le syriaque et le latin sont les plus fragiles. Le syriaque est annoncé comme un essai.
-- **À relire en premier par un syriacisant :** les mots de l'interface (site ܫܘܦܐ, navigateur ܡܦܐܬܢܐ, favoris ܓܒܝ̈ܬܐ, lien ܐܣܪܐ, IA ܗܘܢܐ ܐܘܡܢܝܐ), pris au syriaque moderne ou inventés faute de mot classique ; et les verdicts, surtout « réfuté » (ܐܫܬܪܝ), qui veut aussi dire « résolu ».
+- **À relire en premier par un syriacisant :** les mots de l'interface (site ܫܘܦܐ, navigateur ܡܦܐܬܢܐ, projet ܬܪܡܝܬܐ, ordinateur ܚܫܘܒܬܐ, IA ܗܘܢܐ ܐܘܡܢܝܐ), pris au syriaque moderne ou inventés faute de mot classique ; le verdict « réfuté » (ܐܫܬܪܝ), qui veut aussi dire « résolu » ; les mots de science (singularité ܣܝܢܓܘܠܪܝܛܐ, réglage fin ܬܘܩܢܐ ܚܬܝܬܐ, mutation ܡܘܛܐܣܝܘܢ).
+- **À trancher par un locuteur :** en arabe, « personnes » de la Trinité et Ashéra ; en ourdou, برہم ou برہمن pour le brahman, et les noms modernes laissés en lettres latines ; en grec, « renaissance » et la numérotation des Psaumes ; en latin, « à l’aveugle » et « turban ».
 - **À relire par un hébraïsant :** Jésus est écrit ישו, la forme la plus courante ; des chrétiens préfèrent ישוע.
 - L'araméen a plusieurs formes. Le site emploie le syriaque classique, encore écrit et lu dans des Églises.

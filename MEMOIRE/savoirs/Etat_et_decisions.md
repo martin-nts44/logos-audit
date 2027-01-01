@@ -52,7 +52,7 @@ date: 2026-12-31
 - Plusieurs noms et dates du champ « qui le défend » viennent de la mémoire des modèles.
 - Le christianisme occupe encore la plus grande place. T-19 ajoute des arguments musulmans, juifs, hindous, bouddhistes, chinois, zoroastriens, sikhs et africains.
 - 15 remarques de la relecture critique de Codex restent à reprendre et 17 titres sont à décider (`data/revisions/relecture_codex.json`).
-- Le syriaque du site n'a pas suivi T-19 : ses fiches nouvelles ou révisées s'affichent en français. Le protestantisme n'est représenté par aucune vidéo.
+- Les 17 langues du site sont complètes depuis le 2027-01-01 (453 entrées). Anglais, espagnol, portugais, allemand et russe ne sont pas relus en entier, et aucune personne parlant ces langues n'a relu. Le protestantisme n'est représenté par aucune vidéo.
 - Le tri de T-10 dépend des lecteurs : 85 % d'accord entre deux Claude, 76 % entre Claude et Codex (kappa 0,46). Claude a arbitré.
 - Les traductions de T-11 n'ont été relues par aucun spécialiste. Les deux modèles ont pu réciter des versions connues : le test D-008 le mesurerait.
 - 48 arguments relevés dans les vidéos restent en « doute ». Les quatre sujets qui revenaient ont une entrée depuis le 2026-12-29 (O-189, O-190, P-064, P-065).
